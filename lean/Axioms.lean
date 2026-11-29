@@ -1,6 +1,8 @@
 module
 
 public import YangBounds
+public import YangBounds.K327Endsatz
+public import MatMulRank.Solution327
 
 @[expose] public section
 
@@ -69,3 +71,41 @@ Since S1-17 no proof is open; an occurrence of `sorryAx` here would be an error.
 #print axioms YangBounds.LemmaK444.folgerungK1_generisch
 #print axioms YangBounds.LemmaK444.folgerungK1_generischL
 #print axioms YangBounds.Transponiert444.rank_four_two_four_ge_26
+
+/-! S6-04: the statements G-01 to G-32 of the stage-6 skeleton for `⟨3,2,7⟩`
+(`lean/prosa/s6_327_bauplan.md`, Section 3). Unlike the lines above, `sorryAx` is expected here
+for every statement whose proof (or the proof of a statement it uses) is still open; it is not
+an error. The authoritative report is the job `lean-project.yml` (summary line `SKELETON`). -/
+
+#print axioms YangBounds.K327.restfall -- G-01
+#print axioms YangBounds.K327.scaled_basics -- G-02
+#print axioms YangBounds.K327.spaces -- G-03
+#print axioms YangBounds.K327.brent_groups -- G-04
+#print axioms YangBounds.K327.vector_w -- G-05
+#print axioms YangBounds.K327.decomposition -- G-06
+#print axioms YangBounds.K327.condition_D' -- G-07
+#print axioms YangBounds.K327.omega_mul_J -- G-08
+#print axioms YangBounds.K327.closing_lemma -- G-09
+#print axioms YangBounds.K327.shape_e3 -- G-10
+#print axioms YangBounds.K327.satzR_e3 -- G-11
+#print axioms YangBounds.K327.shape_e2 -- G-12
+#print axioms YangBounds.K327.satzR_e2 -- G-13
+#print axioms YangBounds.K327.koszul_deg2 -- G-14
+#print axioms YangBounds.K327.interpolation -- G-15
+#print axioms YangBounds.K327.fiber_decomposition -- G-16
+#print axioms YangBounds.K327.satzG_GM -- G-17
+#print axioms YangBounds.K327.satzG_G0_G3 -- G-18
+#print axioms YangBounds.K327.satzG_G4 -- G-19
+#print axioms YangBounds.K327.operators -- G-20
+#print axioms YangBounds.K327.local_contradiction -- G-21
+#print axioms YangBounds.K327.kern -- G-22
+#print axioms YangBounds.K327.scale_props -- G-23
+#print axioms YangBounds.K327.pair_forms -- G-24
+#print axioms YangBounds.K327.lemmaA_with_factor -- G-25
+#print axioms YangBounds.K327.apoint_change -- G-26
+#print axioms YangBounds.K327.no_zero_forms -- G-27
+#print axioms YangBounds.K327.frame -- G-28
+#print axioms YangBounds.K327.no_algorithm_34 -- G-29
+#print axioms YangBounds.K327.lower_bound_35 -- G-30
+#print axioms YangBounds.K327.rank_eq_35 -- G-31
+#print axioms MatMulRank.rank_three_two_seven_eq_35 -- G-32
