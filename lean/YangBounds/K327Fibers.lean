@@ -28,6 +28,7 @@ open Classical in
 /-- A coordinate in which two points of `K²` differ (when they differ). -/
 noncomputable def sepCoord (p q : Fin 2 → K) : Fin 2 := if p 0 ≠ q 0 then 0 else 1
 
+omit [Field K] in
 theorem sepCoord_ne {p q : Fin 2 → K} (h : p ≠ q) : p (sepCoord p q) ≠ q (sepCoord p q) := by
   unfold sepCoord
   split_ifs with h0
@@ -134,7 +135,6 @@ theorem fiberInd_eq_ev (a₁ a₂ : Fin r → K) (ξ : Fin 2 → K) :
   funext t
   rw [ev_apply, hP t]
   simp only [fiberInd]
-  congr
 
 theorem fiberInd_mul_mem (a₁ a₂ : Fin r → K) (M : Submodule K (Fin r → K))
     (hM : ∀ x ∈ M, a₁ * x ∈ M ∧ a₂ * x ∈ M) (ξ : Fin 2 → K) {v : Fin r → K} (hv : v ∈ M) :
@@ -271,9 +271,7 @@ theorem fiber_decomposition {r : ℕ} (a₁ a₂ : Fin r → K) (M : Submodule K
         refine ⟨?_, ?_⟩
         · rw [onSet_eq_sum a₁ a₂ X hX v]
           exact M.sum_mem fun ξ _ => hi1 ξ v hv
-        · rw [mem_KOn]
-          intro t ht
-          simp [onSet_apply, ht]
+        · exact mem_KOn.mpr fun t ht => by simp [onSet_apply, ht]
       · intro v hv
         refine ⟨v, hv.1, ?_⟩
         funext t
