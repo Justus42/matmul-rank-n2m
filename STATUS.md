@@ -6,7 +6,7 @@ Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der 
 
 ## Stand
 
-- **Stufe 8 läuft** (Protokoll 0.10, Abschnitt 3: untere Schranke für ⟨3,2,5k+2⟩ in Lean, Tor nach Runde 2), gestartet von Justus am 29.11.2026 um 14:58 UTC. Literaturwache S8-LW vergeben, Runde 1 folgt danach. Sammelzweig `stufe8` wird vor Runde 1 angelegt
+- **Stufe 8 läuft** (Protokoll 0.10, Abschnitt 3: untere Schranke für ⟨3,2,5k+2⟩ in Lean, Tor nach Runde 2), gestartet von Justus am 29.11.2026 um 14:58 UTC. Literaturwache S8-LW geliefert (PR 228). Sammelzweig `stufe8` angelegt (Kopf `678d592`). Runde 1 läuft seit etwa 15:06 UTC (S8-01 bis S8-04); Wegprüfung durch GPT 6.2 Astra als Batch gestellt
 - Stufe 7 ist beendet (Fertig-Kriterium erfüllt: Einschätzung `erkundung/s7-einschaetzung.md` liegt vor, PR 226; zugleich Budget von drei Runden verbraucht). Der Orchestrator hält an. Gestartet von Justus am 29.11.2026 um 13:58 UTC. Verbrauch: 11 Subagenten (Literaturwache 1, Runden 4, 4 und 1, Prüfer S7-P1 außerhalb der Runden), keine Fremdmodell-Anfrage aus dem Projekt, etwa 41 Minuten. Die Einschätzung empfiehlt „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5, Zielaussage 24k + 11 ≤ R_K(⟨3,2,5k+2⟩); nichts davon hat einen Status, alles ist ungeprüft
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
 - Protokoll: Version 0.10
