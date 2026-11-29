@@ -70,7 +70,7 @@ theorem g4_cVec_fiber (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
       exact ⟨rfl, rfl⟩
     · rcases hf t t' hEq htt with ha | ⟨hr, -⟩
       · exact ⟨g4_cVec_eq_of_alpha_eq alg ha 1, g4_cVec_eq_of_alpha_eq alg ha 2⟩
-      · exact absurd (Finset.mem_filter.2 ⟨Finset.mem_univ _, hr⟩) hY
+      · exact absurd (show t ∈ Yset alg from Finset.mem_filter.2 ⟨Finset.mem_univ t, hr⟩) hY
 
 /-- Step 2: a polynomial `C` with `ev C = c_i` for `i = 1, 2`. -/
 theorem g4_exists_poly (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
@@ -132,7 +132,7 @@ theorem g4_single_mem (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
   have hsingle : (Pi.single t (1 : K) : Fin 34 → K) ∈ KOn (Om alg) := by
     intro s hs'
     have hst : s ≠ t := fun h => hs' (h ▸ ht)
-    simp [Pi.single_apply, hst]
+    simp [hst]
   have hA := g4_KOn_le alg hs h2 hf hw hsingle
   have hiv := (fiber_decomposition (aVec alg 1) (aVec alg 2) (⊤ : Submodule K (Fin 34 → K))
     (fun _ _ => ⟨Submodule.mem_top, Submodule.mem_top⟩)).2.2.2.2.2.2 (aPoint alg t) w
@@ -145,7 +145,7 @@ theorem g4_single_mem (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
     by_cases hst : s = t
     · subst hst
       simp [chi, fiberInd, ← aPoint_eq_pointOf]
-    · simp [Pi.single_apply, hst]
+    · simp [hst]
   rw [hchi] at hmem
   exact Submodule.mem_span_singleton.1 hmem
 
@@ -177,7 +177,7 @@ theorem satzG_G4 (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
   have hcz := congrFun hc z
   simp [chi, fiberInd, ← aPoint_eq_pointOf] at hct
   have hzt : z ≠ t := fun h => hne h.symm
-  simp [chi, fiberInd, ← aPoint_eq_pointOf, ht, Pi.single_apply, hzt] at hcz
+  simp [chi, fiberInd, ← aPoint_eq_pointOf, ht, hzt] at hcz
   rcases hcz with h0 | h0
   · rw [h0, zero_mul] at hct
     exact zero_ne_one hct
