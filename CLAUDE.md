@@ -1,6 +1,6 @@
 # Hinweise für jede Claude-Sitzung in diesem Repo
 
-1. Lies zuerst `PROTOKOLL.md`, dann `STATUS.md` und `LOG.md`. Das Protokoll gilt vor allem anderen.
+1. Lies zuerst `PROTOKOLL.md`, dann `STATUS.md` und `LOG.md`. Das Protokoll gilt vor allem anderen. Status und Logbuch abgeschlossener Stufen liegen unter `archiv/`. Lies sie nur, wenn dein Auftrag es verlangt oder du etwas aus der Vorgeschichte brauchst.
    - **Ausnahme Prüfer:** Du liest nur Abschnitt 5 von `PROTOKOLL.md` und die Dateien der Positivliste in deinem Auftrag. `STATUS.md`, `LOG.md`, `pruefvermerke/` und `archiv/` sind für dich gesperrt.
    - **Ausnahme unabhängiger Sucher (früher Blind-Sucher):** Du liest nur diese Datei und die Problemstellung in deinem Auftrag.
 2. Du hast genau einen Auftrag und lieferst genau eine Datei, außer du bist der Orchestrator. Ein Portierungsauftrag der Stufe 5 oder ein Lean-Auftrag der Stufe 6 darf die Dateien ändern, die sein Auftrag nennt. Seine Zieldatei ist sein Bericht oder die Lean-Datei, die der Auftrag nennt.
@@ -9,7 +9,7 @@
 5. Nichts gilt als wahr, weil du es sagst oder weil es auf `main` liegt. Maßgeblich ist die Prüfung nach Abschnitt 5 des Protokolls.
 6. Verwende nur die fünf Statuswörter: vermutet, behauptet, geprüft, widerlegt, aufgegeben. Schreibe „bewiesen" oder „gelöst" nur bei Status geprüft. Den Status setzt nur der Orchestrator.
 7. Lies `versuche/`, bevor du einen Ansatz beginnst. Lege gescheiterte Ansätze dort ab, mit dem Grund des Scheiterns. Das gilt nicht für Prüfer und unabhängige Sucher.
-8. `LOG.md` wird nur ergänzt, nie umgeschrieben.
+8. `LOG.md` wird nur ergänzt, nie umgeschrieben. Nach dem Ende einer Stufe dürfen `STATUS.md` und `LOG.md` auf Anweisung von Justus unverändert nach `archiv/` verschoben werden. Archivdateien werden nicht mehr geändert.
 9. Keine Mails, keine Posts, keine Pull Requests oder Issues an fremde Repos. Keine Einreichung bei einem Register oder Archiv, auch nicht bei Palomar. Das Einreichformular ruft kein Agent auf.
 10. Fremder Code: nur nach der Lizenzregel in Abschnitt 11.3 des Protokolls.
 11. Sprache im Repo: Deutsch. Ausnahme: `README.md`, Lean-Code und Programmcode sind englisch.
