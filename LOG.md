@@ -3424,3 +3424,13 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 **Grundlage der Entscheidung für den kurzen Weg** (Lesung des Chats außerhalb des Projekts am Stand a7d676e, kein Prüfurteil, ändert keinen Status): K-35 und K-37 nennen nach ihrem Wortlaut keine Bedingung an e. Der lange Weg benutzt beide ebenfalls. K-7 bis K-18 haben Gegenstücke in `lean/YangBounds/YangN3Teil1.lean` bis `YangN3Teil3.lean`, deren Wortlaut noch nicht gegen die Glieder abgeglichen ist.
 
 **Hinweis zur Registrierung bei Palomar:** Der Chat außerhalb des Projekts hat am 29.11.2026 die Liste `https://data.palomar-registry.org/recent.json` über ein zusammenfassendes Abrufwerkzeug gelesen, nicht im Rohtext. Danach steht dort PALOMAR-2026-11-26-000064, Version 1, Satz `MatMulRank.rank_four_two_four_eq_26`, Commit 53e9608398bbeaaa7b9306d5b732f23ff6997171, Status „registered“. Als `published_at` nannte das Werkzeug 2026-11-26T23:15:51Z. Im Repo steht nach der Angabe von Justus 23:18:25 UTC. Der Unterschied ist nicht geklärt.
+
+
+## 29.11.2026 · Start Stufe 6 (Startnachricht von Justus, 08:21:36 UTC, Projektchat, Wortlaut)
+
+> Ich bin Justus. Protokoll 0.8 steht auf main (Commit 45a9c02b33b8b12751ef3a3a1e12d6db33ea6696). Lies PROTOKOLL.md und CLAUDE.md neu und bestätige mir die Version. Starte dann Stufe 6 nach Abschnitt 3: zuerst Literaturwache, dann Runde 1. Halte an, wenn eine Abbruchregel greift oder das Fertig-Kriterium erfüllt ist, und berichte in fünf Sätzen.
+
+- Bestätigung (Orchestrator, im Projektchat): `PROTOKOLL.md` und `CLAUDE.md` am Commit 45a9c02b33b8b12751ef3a3a1e12d6db33ea6696 neu gelesen, **Version 0.8, Stand 29.11.2026**. Die Schreibhand hat beide Dateien bei 45a9c02 ebenfalls neu gelesen: Kopf „Stand: 29.11.2026 · Version 0.8“; Abschnitt 3 „Stufe 6: 3×2×7 in Lean“; `CLAUDE.md` Regel 2 und 3 mit Sammelzweig `stufe6`.
+- Budget laut Abschnitt 6, Zeile Stufe 6: 12 Runden, je bis zu 6 Subagenten, höchstens 2 Fremdmodell-Anfragen (nur Aussagen-Abgleich des Endsatzes). Kein unabhängiger Sucher. Fortschrittsregel und Fertig-Kriterium nach Abschnitt 3, Stufe 6.
+- Reihenfolge (Orchestrator): Literaturwache S6-LW (vergeben etwa 08:27 UTC, Zieldatei `lit/WACHE.md`, PR an `main`), danach Runde 1. Runde 1 ist noch nicht vergeben.
+- Lesart (strengere, Orchestrator): Vor dem Ergebnis der Literaturwache vergibt der Orchestrator keinen Auftrag der Stufe. Das Anlegen des Sammelzweigs `stufe6` gilt als Vorbereitung durch den Orchestrator nach Abschnitt 3 („Der Orchestrator legt ihn aus `main` an und nimmt ihn in die Workflows auf“) und nicht als Auftrag einer Runde. Ausgeführt von der Schreibhand im Auftrag des Orchestrators: Zweig aus `main`, Workflow-Ergänzung als Pull Request an `stufe6`.

@@ -1,8 +1,12 @@
 # Status
 
-Zuletzt geändert: 29.11.2026 (Nacharbeit: Palomar-Kennung PALOMAR-2026-11-26-000064 eingetragen, Einreichungs-Commit 53e9608398bbeaaa7b9306d5b732f23ff6997171). Davor 26.11.2026 (Stufe 5 beendet nach Runde 6: beide Spuren fertig, B-034 geprüft; Orchestrator hält an)
+Zuletzt geändert: 29.11.2026 (Stufe 6 gestartet von Justus, 08:21:36 UTC; Protokoll 0.8). Davor 29.11.2026 (Nacharbeit: Palomar-Kennung PALOMAR-2026-11-26-000064 eingetragen, Einreichungs-Commit 53e9608398bbeaaa7b9306d5b732f23ff6997171). Davor 26.11.2026 (Stufe 5 beendet nach Runde 6: beide Spuren fertig, B-034 geprüft; Orchestrator hält an)
 
 ## Aktuelle Stufe
+
+**Stufe 6: 3×2×7 in Lean** (Protokoll 0.8, 45a9c02, Abschnitt 3): **läuft.** Von Justus gestartet am 29.11.2026, 08:21:36 UTC (Wortlaut im Logbuch); Version 0.8 vom Orchestrator bestätigt. Budget: 12 Runden, je bis zu 6 Subagenten, höchstens 2 Fremdmodell-Anfragen (nur Aussagen-Abgleich des Endsatzes). Ziel: `tensorRank K 3 2 7 = 35` (ersatzweise `35 ≤ tensorRank K 3 2 7`) auf dem kurzen Weg, Sammelzweig `stufe6`. Reihenfolge: Literaturwache S6-LW (vergeben etwa 08:27 UTC, `lit/WACHE.md`, PR an `main`), dann Runde 1 (noch nicht vergeben). Lesart: kein Auftrag der Stufe vor dem Ergebnis der Literaturwache; Anlegen von `stufe6` ist Vorbereitung des Orchestrators, kein Auftrag einer Runde. Verbrauch: 0 von 12 Runden, Fremdmodell 0 von 2
+
+### Stufe 5 (beendet)
 
 **Stufe 5: Portierung für Palomar (Spur P) und Festigung der Kette zu 3×2×7 ohne Lean (Spur K)** (Protokoll 0.7, Abschnitt 3): **beendet nach Runde 6, beide Spuren fertig, Budget verbraucht** (Zusammenfassung im Abschnitt „Abschluss Stufe 5“). Von Justus gestartet am 26.11.2026, 14:32:59 UTC (Wortlaut im Logbuch). Protokoll 0.7 (1c15770) von ihm bestätigt. Budget: 6 Runden (beide Spuren zusammen), je bis zu 6 Subagenten, höchstens 4 Fremdmodell-Anfragen. Reihenfolge: Abschluss Auflage 7 (A7-Z läuft, dann Textänderung), Literaturwache, dann Runde 1. Literaturwache S5-LW erledigt (PR #145). Tag `lean-4.19`: Push mit 403 abgewiesen. Nach Entscheidung von Justus (14:50 UTC, Wortlaut im Logbuch) statt des Tags der Zweig `lean-4.19` auf 71240f8, wird nie verändert. Zweig `portierung` steht ebenfalls auf 71240f8
 - ~~Lesart (j)~~ erledigt mit dem Zweig `lean-4.19`, Spur P darf starten. Früherer Wortlaut: Kein Auftrag der Spur P, bevor das Tag steht, auch nicht zu `palomar/ANFORDERUNGEN.md`. Runde 1 bleibt offen; Spur P kommt in dieselbe Runde, sobald das Tag steht und solange S5-01 läuft, sonst in Runde 2
