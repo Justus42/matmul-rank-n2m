@@ -31,41 +31,43 @@ variable {K : Type u} [Field K]
 /-- If `M 0 0 = 1` and the second column is `M 0 1` times the first, `M` has rank 1. -/
 theorem rank_eq_one_of_col (M : Matrix (Fin 3) (Fin 2) K) (h : M 0 0 = 1)
     (hc : M 1 1 - M 1 0 * M 0 1 = 0 ∧ M 2 1 - M 2 0 * M 0 1 = 0) : M.rank = 1 := by
-  have hcol : M.transpose 1 = M 0 1 • M.transpose 0 := by
+  have hcol : M.col 1 = M 0 1 • M.col 0 := by
     funext i
     fin_cases i
-    · simp [h]
-    · simp only [Matrix.transpose_apply, Pi.smul_apply, smul_eq_mul]
+    · show M 0 1 = M 0 1 * M 0 0
+      rw [h, mul_one]
+    · show M 1 1 = M 0 1 * M 1 0
       linear_combination hc.1
-    · simp only [Matrix.transpose_apply, Pi.smul_apply, smul_eq_mul]
+    · show M 2 1 = M 0 1 * M 2 0
       linear_combination hc.2
-  have hspan : Submodule.span K (Set.range M.transpose) = K ∙ M.transpose 0 := by
+  have hspan : Submodule.span K (Set.range M.col) = K ∙ M.col 0 := by
     apply le_antisymm
     · rw [Submodule.span_le]
       rintro _ ⟨j, rfl⟩
       fin_cases j
       · exact Submodule.mem_span_singleton_self _
-      · change M.transpose 1 ∈ _
+      · change M.col 1 ∈ _
         rw [hcol]
         exact Submodule.smul_mem _ _ (Submodule.mem_span_singleton_self _)
     · rw [Submodule.span_le, Set.singleton_subset_iff]
       exact Submodule.subset_span ⟨0, rfl⟩
-  have hne : M.transpose 0 ≠ 0 := by
+  have hne : M.col 0 ≠ 0 := by
     intro h0
-    have := congrFun h0 0
-    simp [h] at this
+    have h00 : M.col 0 0 = 0 := by rw [h0]; rfl
+    rw [Matrix.col_apply, h] at h00
+    exact one_ne_zero h00
   rw [Matrix.rank_eq_finrank_span_cols, hspan, finrank_span_singleton hne]
 
 /-- If `M 0 0 = 1` and the second column is not a multiple of the first, `M` has rank 2. -/
 theorem rank_eq_two_of_col (M : Matrix (Fin 3) (Fin 2) K) (h : M 0 0 = 1)
     (hc : ¬ (M 1 1 - M 1 0 * M 0 1 = 0 ∧ M 2 1 - M 2 0 * M 0 1 = 0)) : M.rank = 2 := by
-  have hli : LinearIndependent K M.transpose := by
+  have hli : LinearIndependent K M.col := by
     rw [Fintype.linearIndependent_iff]
     intro g hg
     have hrow : ∀ i, g 0 * M i 0 + g 1 * M i 1 = 0 := by
       intro i
       have := congrFun hg i
-      simpa [Fin.sum_univ_two, Matrix.transpose_apply] using this
+      simpa [Fin.sum_univ_two, Matrix.col_apply] using this
     have h0 := hrow 0
     have hg1 : g 1 = 0 := by
       rcases not_and_or.mp hc with hc1 | hc2
