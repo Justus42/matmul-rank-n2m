@@ -744,3 +744,80 @@ Zusätzliche Anfragen für Stufe 7 (⟨3,2,m⟩, ⟨n,2,m⟩, Rangschranken), gl
 | `abs:"Hopcroft" AND abs:"Kerr"` | 3 | 2609.14393v3, 2609.22054, 1209.2184 | nichts Neues |
 | `au:Tsyganov OR au:Shitov` | 233 | acht Einträge zu Euclid DR1 (Astronomie) | kein neuer Eintrag zur Matrixmultiplikation |
 | `au:Yang AND abs:"matrix multiplication"` | 131 | 2609.39816v2, 2611.32057, 2611.21049, 2611.18972, 2611.18275, 2611.08399, 2611.02154, 2610.20678v2 | keine neue Arbeit von J. Yang zu ⟨n,2,m⟩ |
+
+**5. FMM-Lille** (14:02 UTC)
+
+- `curl -s https://fmm.univ-lille.fr/2x3x7.html` → 200, 8754 Byte, `Last-Modified: Fri, 29 May 2026 18:30:16 GMT`. Überschrift „Description of fast matrix multiplication algorithm: ⟨2×3×7:35⟩“. Unverändert.
+- `curl -s https://fmm.univ-lille.fr/` → 200, 3487735 Byte, `Last-Modified: Sun, 29 Nov 2026 09:59:10 GMT` (neu gegenüber 24.11.2026). Zeilen der Familie ⟨2,3,m⟩ aus der Haupttabelle (Format, bester Rang, klassischer Rang, Herkunft):
+
+| Format | Rang | klassisch | Herkunft laut Tabelle |
+|---|---|---|---|
+| 2x3x3 | 15 | 18 | Hopcroft and Kerr 1971 |
+| 2x3x4 | 20 | 24 | Hopcroft and Kerr 1971 |
+| 2x3x5 | 25 | 30 | Hopcroft and Kerr 1971 |
+| 2x3x6 | 30 | 36 | ⟨1×1×2:2⟩ ⊗ ⟨2×3×3:15⟩ |
+| 2x3x7 | 35 | 42 | ⟨2×3×3:15⟩ + ⟨2×3×4:20⟩ |
+| 2x3x8 | 40 | 48 | ⟨1×1×2:2⟩ ⊗ ⟨2×3×4:20⟩ |
+| 2x3x9 | 45 | 54 | ⟨1×1×3:3⟩ ⊗ ⟨2×3×3:15⟩ |
+| 2x3x10 | 50 | 60 | ⟨1×1×2:2⟩ ⊗ ⟨2×3×5:25⟩ |
+| 2x3x11 | 55 | 66 | ⟨2×3×7:35⟩ + ⟨2×3×4:20⟩ |
+| 2x3x12 | 60 | 72 | (⟨1×1×2:2⟩ ⊗ 2) ⊗ ⟨2×3×…⟩ |
+
+Für m von 3 bis 12 steht überall 5m. Die Änderung der Haupttabelle vom 29.11.2026 betrifft nach dem Abgleich mit solven-eu/matmulcatalog `b6f31a8` (Punkt 2) Formate wie 4×11×16, nicht die Familie ⟨2,3,m⟩. Zur Kontrolle: 2x4x4 26 (Hopcroft and Kerr 1971), 2x4x5 32 (Novikov et ali, AlphaEvolve 2025), wie bisher.
+
+**6. Register Palomar** (ab 14:02 UTC)
+
+- `curl -sS https://palomar-registry.org/` → 200, 6683 Byte.
+- `curl -sS https://www.palomar-registry.org/` → `000`; mit `-v`: `HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)`. Weiter gesperrt, kein Umweg.
+- `curl -sS https://data.palomar-registry.org/recent.json` → 200, 450655 Byte, `schema_version` 2, 200 Einträge von PALOMAR-2026-11-29-000077 (`published_at` 2026-11-29T13:46:54Z) bis PALOMAR-2026-11-27-000086 (2026-11-27T22:51:39Z).
+- `curl -sS https://data.palomar-registry.org/feed.xml` → 200, 285590 Byte. `curl -sS https://palomar-registry.org/llms.txt` → 200, 3589 Byte.
+- Gesamtes Register über `https://data.palomar-registry.org/api/v1/results` ohne Filter, den `next`-Verweisen gefolgt (`?cursor=…`): 69 Seiten, 1702 Einträge, alle IDs verschieden, `totals` `{"results": 1702, "projects": 1295}`, `revision` 1584 (Nachtrag S6-LW-N: 1675 Einträge, `revision` 1556). Gekürzt wie zuvor nur PALOMAR-2026-11-27-000016.
+- Neu seit dem Nachtrag S6-LW-N (`published_at` nach 2026-11-29T08:27:50Z): 29 Einträge, PALOMAR-2026-11-29-000050 bis -000077 und eine neue Version von PALOMAR-2026-11-28-000040. Titel durchgesehen: Erdős-Probleme, Graphentheorie, Kombinatorik, Zahlentheorie, Quanten-Zeno-Effekt, QUBO-Kodierungen u. a. Keiner zur Matrixmultiplikation oder zum Tensorrang.
+- Über alle 1702 Einträge (ganzer JSON-Datensatz je Eintrag) zwei reguläre Ausdrücke, ohne Groß-/Kleinschreibung:
+  - Fach: `matrix multiplication|matrix-multiplication|matmul|tensor rank|bilinear (algorithm|complexity)|multiplication tensor|strassen|hopcroft|border rank|\(n, ?2, ?m\)|⟨n, ?2, ?m⟩|⟨3, ?2, ?m⟩|\(3, ?2, ?m\)`. Treffer: 2026-11-28-000095 (Lickteig), 2026-11-26-000064 (projekteigen, 4×2×4), 2026-11-21-000018, 2026-11-14-000006, 2026-11-14-000005, 2026-10-28-000017, 2026-10-28-000015, 2026-10-13-000009, 2026-10-11-000007, 2026-10-08-000005, 2026-10-07-000007, 2026-09-30-000014, 2026-09-01-000006. Dieselbe Liste wie im Nachtrag S6-LW-N, kein neuer Treffer.
+  - Format: jede Anordnung von 3, 2, 7 mit `x`, `×` oder Komma als Trenner. Treffer nur 2026-11-29-000005 und 2026-10-17-000018 („2, 3, 7“, Kreispackung und Moore-Graphen), wie zuvor.
+- Such-Schnittstelle `?q=<q>` (alle 200): `matrix multiplication` 17 (dieselben IDs wie im Nachtrag), `tensor rank` 17 (dieselben), `3x2x7` 0, `2x3x7` 0, `MatMulRank` 1 (2026-11-26-000064), `Hopcroft Kerr` 1 (dieselbe), `matmul` 2 (2026-11-26-000064, 2026-09-30-000014), `Justus42` 1 (2026-11-26-000064).
+- `curl -sS https://data.palomar-registry.org/versions/PALOMAR-2026-11-26-000064.json` → 200: weiter eine Version, `"status": "registered"`, `"version": 1`.
+- Kein Aufruf von submit.palomar-registry.org, kein Formular.
+
+**7. Weitere Quellen** (ab 14:03 UTC)
+
+- Zenodo-API `https://zenodo.org/api/records?q=<q>&sort=newest&size=6` (alle 200):
+  - `"matrix multiplication" AND rank` → 102 Treffer, neueste 24649271 (29.11., „OZIP / FZIP: Kernel-Verified Lean 4 Formalization of Zero-Stabilizer Algebra and Tensor Rank Separation“), 24645022, 24631521, 24616008, 24539185, 24404332. Beschreibung von 24649271 gelesen: eigene nicht-distributive Algebra, nichts zu ⟨n,2,m⟩.
+  - `"2x3x7" OR "3x2x7" OR "2x7x3"` → 0.
+  - `"tensor rank" AND "lower bound"` → 29, neueste 24649271, 22919848, 24647528 (29.11., „Lower bounds on the asymptotic rank of the tripartitioning tensors P_d“), 24645831 (4×4 über F_2 mindestens 35, schon in S6-LW), 24642439, 24629394. Beschreibung von 24647528 gelesen: asymptotischer Rang von P_d, nichts zu ⟨n,2,m⟩.
+  - `"(n,2,m)" OR "<3,2,m>" OR "3x2xm"` → 167, alle neuesten fachfremd (Zerlegung der Phrase).
+- Semantic Scholar: `https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.14393/citations?fields=title,externalIds,publicationDate&limit=50` → 200, eine zitierende Arbeit: arXiv:2609.22054 (18.09.2026). Dieselbe Abfrage zu arXiv:2609.22054 → 429 („Too Many Requests“), nach 20 s → 504. Nicht weiter versucht.
+- MathOverflow: `curl -s "https://mathoverflow.net/search?q=%22tensor+rank%22+%22matrix+multiplication%22&tab=newest"` → 200. Neueste Fragen: 518174 (⟨3,3,3⟩, S_4-äquivariant, geschlossen), 518171 (3×3-Verfahren), 518080 (Jacobi-Kerne bei Rang 23 für ⟨3,3,3⟩), danach 151058 (alt). Nichts zu ⟨n,2,m⟩.
+- ECCC: `curl -s https://eccc.weizmann.ac.il/reports/` ohne Browser-Kennung → `000`. Nach dem Auftrag kein Versuch mit Browser-Kennung. Nicht gesichtet.
+
+### Ergebnis für die Abbruchregel 3
+
+**Nicht gefunden:** keine neue Fassung von 2609.14393 oder 2609.22054, keine neue Arbeit zu unteren Schranken für ⟨3,2,m⟩ oder ⟨n,2,m⟩, keine Arbeit und kein Registereintrag zu R(⟨3,2,7⟩) in irgendeiner Permutation, kein Verfahren unter 5m für ⟨2,3,m⟩ mit m von 3 bis 12 (FMM-Lille, Stand 29.11.2026 09:59 UTC). Abbruchregel 3 ist nicht berührt, soweit die erreichbaren Quellen reichen. Den Status setzt der Orchestrator.
+
+### Pflichtpunkte nach Abschnitt 7
+
+- arXiv:2609.14393: Versionsliste direkt gelesen, v3 vom 12.10.2026 bleibt die neueste. arXiv:2609.22054: nur v1 vom 18.09.2026.
+- fallnlove/mm325_proof `759cf4a8`: unverändert.
+- openai/math `3344da59`: unverändert, also keine neuen Commits, Familien oder Verzeichnisse in `preprints/`.
+- cs.CC: seit der Liste vom 26.11.2026 keine neue Tagesliste; arXiv-API-Suchen ohne neuen Treffer zu ⟨n,2,m⟩.
+- Register Palomar: erreichbar (Startseite und Daten), 1702 Einträge durchgesehen, nichts zu ⟨3,2,7⟩ und außer dem projekteigenen Eintrag nichts zu ⟨n,2,m⟩. www.palomar-registry.org weiter gesperrt.
+- FMM-Lille 2x3x7: erreichbar, ⟨2×3×7:35⟩ unverändert; Haupttabelle am 29.11.2026 geändert, Familie ⟨2,3,m⟩ nicht betroffen.
+
+### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| arXiv (abs, list, export-API über https) | ja |
+| github.com über git | ja |
+| fmm.univ-lille.fr | ja |
+| palomar-registry.org, data.palomar-registry.org | ja (200) |
+| www.palomar-registry.org | nein: `HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)` |
+| zenodo.org (API) | ja |
+| mathoverflow.net | ja |
+| api.semanticscholar.org | erste Abfrage ja, zweite 429 und 504 (gedrosselt) |
+| eccc.weizmann.ac.il | ohne Browser-Kennung nein (`000`), mit Browser-Kennung nicht versucht |
+
+### Einschränkungen
+
+Keine Vollständigkeit garantiert. ECCC nicht gesichtet, Semantic Scholar nur für 2609.14393. Von Zenodo und MathOverflow nur die neuesten Treffer je Anfrage gesichtet. Palomar nur, was die Schnittstelle zum Stand `revision` 1584 liefert (je ID die neueste aktive Version, Felder ohne Lean-Quellen). Sehr neue Einreichungen bei arXiv erscheinen erst mit der nächsten Tagesliste (Montag, 30.11.2026).
