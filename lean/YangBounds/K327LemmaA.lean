@@ -21,6 +21,7 @@ universe u
 
 variable {K : Type u} [Field K]
 
+open Matrix in
 /-- **G-25** (K-11 with additional factor). Over an infinite field, let no `α_t` be zero and
 let `g` be a polynomial function in the 13 entries of `(S, T)` that does not vanish
 everywhere. Then there is a point `x` with `det S ≠ 0`, `det T ≠ 0` and `g(x) ≠ 0` at which
