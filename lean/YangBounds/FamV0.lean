@@ -118,6 +118,7 @@ theorem famV0_finrank_ker_le :
         obtain ⟨-, -, hd, -⟩ := delta_props alg h
         obtain ⟨h0, h1⟩ := hd.mp hk'
         have hc := mem_cube.mp hh
+        change h 2 ∈ V0 alg
         refine (famV0_mem_V0 alg).mpr ⟨hc 2, ?_, ?_⟩
         · have := (f0N alg).neg_mem (hc 1)
           rw [h1, neg_neg] at this
