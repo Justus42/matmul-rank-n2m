@@ -9,9 +9,11 @@
 # second submission of the same repository with selected project `lean`, Comparator path
 # `lean/comparator327.json` and metadata path `lean/palomar327/formalization.yaml`.
 #
-# Read against the Lean files and the records by a reviewing model instance (task S7-P1,
-# palomar/nacharbeit/n-08-bericht.md); its six remarks are worked in. The repository owner
-# approved naming the result on 29 November 2026 (LOG.md).
+# An earlier version of this file (commit 866ea29) was read against the Lean files and the
+# records by a reviewing model instance (task S7-P1, palomar/nacharbeit/n-08-bericht.md). Its
+# six remarks were worked in afterwards, together with small changes of wording (a reading by
+# a Gemini model, on readability only); no reviewer has read the changes. The repository
+# owner approved naming the result on 29 November 2026 (LOG.md).
 #
 # Before submission, to be confirmed by the repository owner:
 # - author, maintainer and the wording on novelty (carried over from the first entry);
@@ -196,5 +198,7 @@ review:
     (lean/prosa/s5_327_kette.md) was read link by link by reviewing model instances. The Lean
     proof formalises a shorter route through the links of that prose
     (lean/prosa/s6_327_bauplan.md); its correctness rests on the Lean kernel, not on the
-    prose. Before submission a further reviewing model instance read this file against the
-    Lean files and the records (palomar/nacharbeit/n-08-bericht.md).
+    prose. Before submission a further reviewing model instance read an earlier version of
+    this file (commit 866ea29) against the Lean files and the records
+    (palomar/nacharbeit/n-08-bericht.md); its six remarks and some changes of wording were
+    worked in afterwards, and no reviewer has read the resulting changes.
