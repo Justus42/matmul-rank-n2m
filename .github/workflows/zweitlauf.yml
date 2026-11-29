@@ -15,6 +15,7 @@
 #
 # S5-16: on the branch portierung the run also starts on every push that changes lean/**,
 # so the current state of portierung gets its second run without a manual dispatch.
+# Stage 6: the same holds for the branch stufe6 (protocol 0.8, section 3, "Zweig").
 #
 # Nothing under lean/ is changed. The existing workflows lean-project.yml and
 # lean-build.yml and their script are not used or touched.
@@ -32,7 +33,7 @@ on:
     paths:
       - ".github/workflows/zweitlauf.yml"
   push:
-    branches: [portierung]
+    branches: [portierung, stufe6]
     paths:
       - ".github/workflows/zweitlauf.yml"
       - "lean/**"
