@@ -52,7 +52,7 @@ theorem satzRE2_lin_eq_zero {c₀ c₁ c₂ : K}
   have e1 := congrArg (eval ![1, 0]) h
   have e2 := congrArg (eval ![0, 1]) h
   simp only [map_add, map_mul, eval_C, eval_X, map_zero, Matrix.cons_val_zero,
-    Matrix.cons_val_one, Matrix.head_cons] at e0 e1 e2
+    Matrix.cons_val_one] at e0 e1 e2
   refine ⟨by linear_combination e0, by linear_combination e1 - e0, by linear_combination e2 - e0⟩
 
 /-- A polynomial of degree `≤ 1` in `a_1, a_2` is `c_0 + c_1·a_1 + c_2·a_2`. -/
@@ -68,7 +68,7 @@ theorem satzRE2_eq_lin {l : MvPolynomial (Fin 2) K} (hl : l.totalDegree ≤ 1) :
     have := congrArg (fun f => f i) h
     simp at this
   ext m
-  simp only [MvPolynomial.coeff_add, coeff_C_mul, coeff_C, coeff_X]
+  simp only [AddMonoidAlgebra.coeff_add, Finsupp.coe_add, Pi.add_apply, coeff_C_mul, coeff_C, coeff_X]
   by_cases hm : l.coeff m = 0
   · rw [hm]
     split_ifs <;> subst_vars <;> simp_all
@@ -92,10 +92,10 @@ theorem satzRE2_eq_lin {l : MvPolynomial (Fin 2) K} (hl : l.totalDegree ≤ 1) :
         simp
       · omega
     rcases hcases with rfl | rfl | rfl
-    · simp [h0, Ne.symm (h0 _)]
-    · simp only [if_neg (h0 0), if_neg (Ne.symm h01), zero_add, add_zero]
+    · simp [Ne.symm (h0 _)]
+    · simp only [ite_eq_right (h0 0), ite_eq_right (Ne.symm h01), zero_add]
       simp
-    · simp only [if_neg (h0 1), if_neg h01, zero_add, add_zero]
+    · simp only [ite_eq_right (h0 1), ite_eq_right h01, zero_add]
       simp
 
 /-- Degree bound for `φ_0 + a_1·φ_1 + a_2·φ_2`. -/
