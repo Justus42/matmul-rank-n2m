@@ -11,8 +11,14 @@ public import YangBounds.K327Brent
 # G-06, G-07, G-08: decomposition, condition (D′), ω·J ⊆ K″ (K-24, K-25, K-26)
 
 Task S6-04 (stage 6, round 2): skeleton, statement G-06, G-07 and G-08 of `lean/prosa/s6_327_bauplan.md`
-(Section 3.3), chain link K-24, K-25 and K-26. The proof is open (`sorry`); a later proof task changes only
-this file. All three statements belong to one later proof task.
+(Section 3.3), chain link K-24, K-25 and K-26. Proofs: task S6-16 (stage 6, round 4, role:
+formaliser), after `lean/prosa/s5_327_kette.md` (links K-24 to K-26) with the corrections of the
+plan, Section 1.2.
+
+The proofs of G-06 and G-08 use only the Brent equations (through `S4BedingterAusschluss`) and
+(SC); in particular `dim K′ = 13` and the spanning part of (D) are proved here directly from the
+surjectivity of `W` (`decomp_W_surjective`). G-07 uses G-03 (`spaces`) for the linear
+independence of the `q_k` and for `K′ = J + a_1·J + a_2·J`.
 -/
 
 namespace YangBounds
@@ -180,7 +186,93 @@ theorem condition_D' (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
       Set.InjOn (Theta alg) (J30 alg) ∧
       Disjoint ((J30 alg).map (Theta alg)) (Kprime alg) ∧
       finrank K ((J30 alg).map (Theta alg)) = 8 := by
-  sorry
+  obtain ⟨-, hli, -, hK, -⟩ := spaces alg hs h2
+  -- `Θ` vanishes on `J³ ∩ ker W∘Θ` only at `0`
+  have hzero : ∀ j : Fin 3 → Fin 34 → K, (∀ i, j i ∈ Jspace alg) →
+      Theta alg j ∈ Kprime alg → j = 0 := fun j hj h =>
+    decomp_W_Theta_eq_zero alg hj (by rw [← Theta_apply]; exact h)
+  have hinj : Set.InjOn (Theta alg) (J30 alg) := by
+    intro j hj j' hj' heq
+    have hj1 := ((mem_J30 alg).mp hj).1
+    have hj1' := ((mem_J30 alg).mp hj').1
+    have := hzero (j - j') (fun i => Submodule.sub_mem _ (hj1 i) (hj1' i))
+      (by rw [map_sub, heq, sub_self]; exact Submodule.zero_mem _)
+    exact sub_eq_zero.mp this
+  have hinj' : Function.Injective ((Theta alg).comp (J30 alg).subtype) := by
+    intro x y hxy
+    exact Subtype.ext (hinj x.2 y.2 hxy)
+  have hmap : finrank K ((J30 alg).map (Theta alg)) = finrank K (J30 alg) := by
+    rw [← LinearMap.finrank_range_of_inj hinj', LinearMap.range_comp, Submodule.range_subtype]
+  -- `dim J³_0 = 8` by rank–nullity for `y ↦ Σ_i a_i·(Σ_k y_{ik} q_k)` on `K^{3×7}`
+  set Q : (Fin 3 → Fin 7 → K) →ₗ[K] (Fin 3 → Fin 34 → K) :=
+    LinearMap.pi fun i => (Fintype.linearCombination K (qVec alg)).comp (LinearMap.proj i)
+    with hQdef
+  have hQ : ∀ y i, Q y i = ∑ k, y i k • qVec alg k := fun y i => by
+    simp [hQdef, Fintype.linearCombination_apply]
+  have hQinj : Function.Injective Q := by
+    rw [← LinearMap.ker_eq_bot, LinearMap.ker_eq_bot']
+    intro y hy
+    funext i k
+    have h := congrFun hy i
+    rw [hQ] at h
+    exact Fintype.linearIndependent_iff.mp hli (y i) h k
+  have hQJ : ∀ y i, Q y i ∈ Jspace alg := fun y i => by
+    rw [hQ]; exact (mem_Jspace alg).mpr ⟨_, rfl⟩
+  have hJ30 : J30 alg = (LinearMap.ker ((syzMap alg).comp Q)).map Q := by
+    ext j
+    constructor
+    · intro hj
+      obtain ⟨hjJ, hsyz⟩ := (mem_J30 alg).mp hj
+      choose y hy using fun i => (mem_Jspace alg).mp (hjJ i)
+      have hQy : Q y = j := funext fun i => by rw [hQ, hy]
+      refine ⟨y, ?_, hQy⟩
+      show (syzMap alg).comp Q y = 0
+      rw [LinearMap.comp_apply, hQy, syzMap_apply]
+      exact hsyz
+    · rintro ⟨y, hy, rfl⟩
+      rw [mem_J30]
+      exact ⟨hQJ y, by rw [← syzMap_apply]; exact hy⟩
+  have hrange : LinearMap.range ((syzMap alg).comp Q) = Kprime alg := by
+    apply le_antisymm
+    · rintro _ ⟨y, rfl⟩
+      rw [LinearMap.comp_apply, syzMap_apply]
+      have h0 := decomp_J_le_Kprime alg hs (hQJ y 0)
+      have h1 := aVec_mul_mem_Kprime alg 1 (hQJ y 1)
+      have h2 := aVec_mul_mem_Kprime alg 2 (hQJ y 2)
+      exact Submodule.add_mem _ (Submodule.add_mem _ h0 h1) h2
+    · rw [hK]
+      intro x hx
+      obtain ⟨x01, hx01, x2, ⟨j2, hj2, rfl⟩, rfl⟩ := Submodule.mem_sup.mp hx
+      obtain ⟨j0, hj0, x1, ⟨j1, hj1, rfl⟩, rfl⟩ := Submodule.mem_sup.mp hx01
+      have hj : ∀ i, (![j0, j1, j2] : Fin 3 → Fin 34 → K) i ∈ Jspace alg := by
+        intro i; fin_cases i <;> assumption
+      choose y hy using fun i => (mem_Jspace alg).mp (hj i)
+      refine ⟨y, ?_⟩
+      have hQy : Q y = ![j0, j1, j2] := funext fun i => by rw [hQ, hy]
+      rw [LinearMap.comp_apply, hQy, syzMap_apply]
+      rfl
+  have hrn := LinearMap.finrank_range_add_finrank_ker ((syzMap alg).comp Q)
+  rw [hrange] at hrn
+  have h13 := decomp_finrank_Kprime alg
+  have hdim : finrank K (Fin 3 → Fin 7 → K) = 21 := by
+    rw [Module.finrank_pi_fintype]
+    simp
+  have hker : finrank K ((LinearMap.ker ((syzMap alg).comp Q)).map Q) =
+      finrank K (LinearMap.ker ((syzMap alg).comp Q)) :=
+    LinearEquiv.finrank_eq (Submodule.equivMapOfInjective Q hQinj _).symm
+  have h8 : finrank K (J30 alg) = 8 := by
+    rw [hJ30, hker]
+    omega
+  refine ⟨h8, ?_, hinj, ?_, by rw [hmap, h8]⟩
+  · intro j hj
+    obtain ⟨-, hsyz⟩ := (mem_J30 alg).mp hj
+    rw [Theta_apply, Fin.sum_univ_three]
+    simp only [cVec]
+    linear_combination bVec alg 0 * hsyz
+  · rw [Submodule.disjoint_def]
+    rintro _ ⟨j, hj, rfl⟩ hK'
+    have := hzero j ((mem_J30 alg).mp hj).1 hK'
+    rw [this, map_zero]
 
 /-- **G-08** (K-26). `ω_{ik}·j ∈ K″` for `j ∈ J`, with `ω_{ik} = a_i·b_k − a_k·b_i`
 (and `a_0 = 1` by (SC)). -/
