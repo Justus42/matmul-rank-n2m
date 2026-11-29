@@ -10,8 +10,9 @@ public import YangBounds.K327Koszul
 # G-11: Satz R for e = 3 (K-29)
 
 Task S6-04 (stage 6, round 2): skeleton, statement G-11 of `lean/prosa/s6_327_bauplan.md`
-(Section 3.3), chain link K-29. The proof is open (`sorry`); a later proof task changes only
-this file.
+(Section 3.3), chain link K-29. The proof was left as `sorry` in the skeleton.
+
+Task S6-19 (stage 6): proof of G-11; this file contains no `sorry`.
 -/
 
 namespace YangBounds

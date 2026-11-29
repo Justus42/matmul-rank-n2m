@@ -14,7 +14,7 @@ public import YangBounds.K327CaseE2SatzR
 
 Task S6-04 (stage 6, round 2): skeleton, composition G-17 of `lean/prosa/s6_327_bauplan.md`
 (Section 3.4), chain link K-35 (GM). This statement is **proved** here from G-05, G-06, G-09,
-G-11 and G-13 (which may still be open); it has no `sorry` of its own.
+G-11 and G-13 (each proved in its own file); it has no `sorry` of its own.
 -/
 
 namespace YangBounds
