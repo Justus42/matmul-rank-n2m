@@ -426,3 +426,11 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
 - **Auslegungen des Orchestrators** (jeweils strengere Lesart): (a) Keine gesonderte Literaturwache zu Beginn, weil 11.4 andere als die vier genannten Aufträge verbietet und das Budget vier Subagenten nennt; Auftrag 1 ist selbst Literaturarbeit, letzte Wache heute 15:00 UTC. (b) Der Prüfer wird erst nach „sauber“ vergeben.
 - Kein Statuswechsel.
 - **Nachgeführt auf Bitte von Justus:** Zeile zu B-035 in `pruefvermerke/README.md` und gleichlautend in der Tabelle „Hauptergebnisse“ in `STATUS.md`: registriert als PALOMAR-2026-11-29-000120, Version 1, nach Angabe von Justus; aus dem Repo heraus nicht im Register gelesen. Sonst keine Änderung an Status oder Vermerken.
+
+## 29.11.2026 · Fremdmodell-Anfrage außerhalb der Stufen: Fragen zur Erweiterung
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (Zustimmung „Go“, 29.11.2026, 23:04 MEZ). Der Orchestrator hat daran nicht mitgewirkt. Die Anfrage gehört zu keiner Stufe und zählt in kein Budget einer Stufe.
+
+- **Anfrage:** eine, an GPT 6.2 Astra über die Bridge, als Batch. Auftrag `erkundung/astra-erweiterung/auftrag.md`, dazu sechs Dateien aus `lean/prosa/` und `erkundung/` (Liste im Auftrag). Antwort `erkundung/astra-erweiterung/openrouter/antwort.md`. Kosten laut OpenRouter 0,63 US-$, Eingabe 101.339 Tokens, Ausgabe 10.986.
+- **Inhalt der Antwort, ohne Wertung:** (1) Für m = 5k + 3 und Länge 24k + 15 nennt sie drei Restfälle A, B, C und den ersten Bruch des Wegs bei Glied 2. (2) Für den Ausschluss von Länge 39 bei m = 8 sieht sie keinen vollständigen Weg. (3) Sie behauptet ein Lemma, dim f_0(Ŝ) ≤ 3·(2·dim K′ − |Y|) für jedes Verfahren mit (SC), und daraus 8r + 3e ≥ 39m mit e = Σ rk α_t − 6m. Sie nennt außerdem eine Stelle in `erkundung/s7-01-uebertragbarkeit.md` (Abschnitt 1 Nr. 6 und 4.4), die sie für berichtigungsbedürftig hält.
+- **Stand:** Alles daran ist ungeprüft und hat keinen Status. Niemand hat die Beweise der Antwort nachgelesen. In den sieben Verfahren aus `erkundung/s7-07-einordnung-gegenbeispiel.md` Abschnitt 3.2 ist dim Ŝ = 0; diese Daten können das Lemma deshalb nicht widerlegen und nicht stützen.
