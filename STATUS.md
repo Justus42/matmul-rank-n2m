@@ -1,12 +1,12 @@
 # Status
 
-Zuletzt geändert: 29.11.2026, Stufe 8 Runde 1 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
+Zuletzt geändert: 29.11.2026, Stufe 8 Runde 3 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
 
 Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der Runden gehören ins Logbuch.
 
 ## Stand
 
-- **Stufe 8 läuft** (Protokoll 0.10, Abschnitt 3: untere Schranke für ⟨3,2,5k+2⟩ in Lean, Tor nach Runde 2), gestartet von Justus am 29.11.2026 um 14:58 UTC. Sammelzweig `stufe8` (angelegt bei `678d592`). Runde 1 abgeschlossen: Aussagen-Datei `lean/MatMulRank/ChallengeFamily.lean` und Bauplan `lean/prosa/s8_familie_bauplan.md` auf `stufe8`, `kpp_dim_bound` in Pull Request 230 (Merge steht aus, bei Justus angefragt), Wegprüfung durch GPT 6.2 Astra ohne gemeldete Lücke. Runde 2 läuft seit etwa 15:28 UTC (S8-05, Prüfer S8-06, Aussagen-Abgleich durch GPT 6.2 Sol)
+- **Stufe 8 läuft** (Protokoll 0.10, Abschnitt 3: untere Schranke für ⟨3,2,5k+2⟩ in Lean, Tor nach Runde 2), gestartet von Justus am 29.11.2026 um 14:58 UTC. Sammelzweig `stufe8` (angelegt bei `678d592`, Kopf jetzt `be51e26`). Runde 1 und 2 abgeschlossen: auf `stufe8` liegen die Aussagen-Datei `lean/MatMulRank/ChallengeFamily.lean`, der Bauplan `lean/prosa/s8_familie_bauplan.md`, `kpp_dim_bound` (Pull Request 230, von Justus gemergt) und `lean/YangBounds/S8KppAnwendung.lean` mit `kpp_dim_bound_alg` und `kpp_finrank_eq_21` (Pull Request 234); Bau 46281236084 grün, SORRY 0, alle drei S8-Sätze nur Standard-Axiome. Wegprüfung (GPT 6.2 Astra) ohne gemeldete Lücke; Aussagen-Abgleich durch Prüfer S8-06 und GPT 6.2 Sol, beide übereinstimmend. Laut Feststellung des Orchestrators (16:04 UTC) ist das Tor nach Runde 2 erreicht. Runde 3 läuft seit etwa 16:04 UTC (S8-07, Gerüst F-01 bis F-25 mit `sorry`).
 - Stufe 7 ist beendet (Fertig-Kriterium erfüllt: Einschätzung `erkundung/s7-einschaetzung.md` liegt vor, PR 226; zugleich Budget von drei Runden verbraucht). Der Orchestrator hält an. Gestartet von Justus am 29.11.2026 um 13:58 UTC. Verbrauch: 11 Subagenten (Literaturwache 1, Runden 4, 4 und 1, Prüfer S7-P1 außerhalb der Runden), keine Fremdmodell-Anfrage aus dem Projekt, etwa 41 Minuten. Die Einschätzung empfiehlt „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5, Zielaussage 24k + 11 ≤ R_K(⟨3,2,5k+2⟩); nichts davon hat einen Status, alles ist ungeprüft
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
 - Protokoll: Version 0.10
@@ -46,7 +46,7 @@ Aus Stufe 7:
 
 Aus Stufe 8:
 
-12. Merge von Pull Request 230 (S8-01, `kpp_dim_bound`, an `stufe8`): Das Berechtigungssystem der Umgebung des Threads hat den Merge abgelehnt; der Orchestrator hat Justus am 29.11.2026 um 15:28 UTC im Projektchat darum gebeten.
+12. (Erledigt: Justus hat Pull Request 230 am 29.11.2026 gemergt, Merge `3b3a472`, 15:52:59 UTC.) Merge von Pull Request 230 (S8-01, `kpp_dim_bound`, an `stufe8`): Das Berechtigungssystem der Umgebung des Threads hat den Merge abgelehnt; der Orchestrator hat Justus am 29.11.2026 um 15:28 UTC im Projektchat darum gebeten.
 13. Freigabeliste: `releases.lean-lang.org` und `lakecache.blob.core.windows.net` (403, S8-01), Abruf von elan über `github.com/leanprover/elan/releases/latest` (403, S8-04). Die Freigabeliste ändert nur Justus.
 
 ## Offene Kleinigkeiten
