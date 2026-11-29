@@ -88,6 +88,8 @@ jobs:
 
       - name: Comparator runs for both pairs
         run: |
+          # The default shell of Actions runs with -e; the exit codes are collected instead.
+          set +e
           set -uo pipefail
           BWRAP="$(command -v bwrap)"
           fail=0
@@ -109,7 +111,7 @@ jobs:
             CH="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["challenge_module"])' "$cfg")"
             SO="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["solution_module"])' "$cfg")"
             echo "================ pair $tag: $cfg ($CH vs $SO)"
-            cat "$O/nanoda.json"
+            cat "$O/nanoda.json"; echo
 
             echo "---------------- run A (pair $tag): lake comparator, start $(date -u +%FT%TZ)"
             cp "$O/nanoda.json" "comparator-nanoda-$tag.json"
