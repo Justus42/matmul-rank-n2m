@@ -8,8 +8,7 @@ public import YangBounds.K327Defs
 # G-23: properties of the scaling (K-12, frame part)
 
 Task S6-04 (stage 6, round 2): skeleton, statement G-23 of `lean/prosa/s6_327_bauplan.md`
-(Section 3.3, frame), chain link K-12 (frame part). The proof is open (`sorry`); a later proof task changes
-only this file.
+(Section 3.3, frame), chain link K-12 (frame part). The proof was left as `sorry` in the skeleton.
 
 Task S6-23 (stage 6, round 6): proof of G-23. Helper lemmas carry the prefix `scale_`.
 -/

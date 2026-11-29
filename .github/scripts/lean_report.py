@@ -134,6 +134,14 @@ SKELETON = [
     ("G-32", "Palomar-style Solution: R<3,2,7> = 35 with the Challenge definitions (MatMulRank/Solution327.lean)", "MatMulRank.rank_three_two_seven_eq_35"),
 ]
 MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON]
+# S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
+# by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
+FINAL_327 = [
+    "MatMulRank.rank_three_two_seven_eq_35",
+    "YangBounds.K327.rank_eq_35",
+    "YangBounds.K327.lower_bound_35",
+    "YangBounds.Upper3x2x7.rank_three_two_seven_le_35",
+]
 # S5-14: the Challenge contains one deliberate `sorry` (the theorem Palomar asks to prove,
 # CONTRIBUTING.md: "Deliberate holes in Challenge declarations are allowed"). It is listed
 # separately and not counted as an open proof. The Challenge is not imported by the axiom
@@ -317,6 +325,19 @@ def axiom_report(check_log: Path) -> None:
            f"{n_std} without (STANDARD), {n_bad} OTHER or MISSING", "",
            "| Statement | Result | Lean name |", "|---|---|---|"]
     md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in sk]
+    md += [""]
+    # S6-28: the final theorem of <3,2,7> and the theorems behind it, by name.
+    by_row = {name: (status, axs) for _, name, status, axs, _ in rows}
+    fin = [(name, *by_row.get(name, ("MISSING", []))) for name in FINAL_327]
+    n_fin = sum(1 for _, st, _ in fin if st == "STANDARD")
+    print(f"FINAL <3,2,7>: {n_fin} of {len(fin)} named theorems STANDARD")
+    for name, st, axs in fin:
+        print(f"  FINAL-327|{name}|{st}|{', '.join(axs)}")
+    print("=" * 72)
+    md += [f"### Final theorem <3,2,7>: {n_fin} of {len(fin)} named theorems STANDARD", "",
+           "| Lean name | Result | Axioms |", "|---|---|---|"]
+    md += [f"| `{name}` | {icon[st]} **{st}** | {', '.join(f'`{a}`' for a in axs) or '–'} |"
+           for name, st, axs in fin]
     md += [""]
     summary("\n".join(md))
 

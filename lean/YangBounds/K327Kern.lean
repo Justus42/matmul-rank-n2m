@@ -12,8 +12,8 @@ public import YangBounds.K327Local
 # G-22: the core (Kern)
 
 Task S6-04 (stage 6, round 2): skeleton, composition G-22 of `lean/prosa/s6_327_bauplan.md`
-(Section 3.4). This statement is **proved** here from G-05, G-18, G-19 and G-21 (which may
-still be open); it has no `sorry` of its own.
+(Section 3.4). This statement is **proved** here from G-05, G-18, G-19 and G-21 (each
+proved in its own file); it has no `sorry` of its own.
 -/
 
 namespace YangBounds

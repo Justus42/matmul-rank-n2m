@@ -1,0 +1,6 @@
+{
+  "challenge_module": "MatMulRank.Challenge327",
+  "solution_module": "MatMulRank.Solution327",
+  "theorem_names": ["MatMulRank.rank_three_two_seven_eq_35"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

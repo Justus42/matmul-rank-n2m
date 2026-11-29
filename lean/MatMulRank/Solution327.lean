@@ -20,8 +20,8 @@ statement of `MatMulRank.rank_three_two_seven_eq_35` from the project's theorem
 `YangBounds.K327.rank_eq_35` (`YangBounds/K327Endsatz.lean`), transported along the bridge
 `MatMulRank.tensorRank_eq_yangBounds` (`MatMulRank/Solution.lean`).
 
-This file has no `sorry` of its own. As long as statements of the skeleton are open, the
-axiom report shows `sorryAx` for this theorem.
+This file has no `sorry` of its own. The statements of the skeleton (G-01 to G-32) are proved
+in their own files; the axiom report in Actions lists the axioms of this theorem.
 -/
 
 namespace MatMulRank

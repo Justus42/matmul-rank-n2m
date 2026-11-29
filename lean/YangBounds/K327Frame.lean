@@ -14,8 +14,8 @@ public import YangBounds.K327APoints
 
 Task S6-04 (stage 6, round 2): skeleton, statement G-27 (Section 3.3, chain links K-18 (c),
 K-9) and composition G-28 (Section 3.4, the frame) of
-`lean/prosa/s6_327_bauplan.md`. G-28 is **proved** here from G-23 to G-27 (which may still
-be open) and `YangN3Teil2.IsNonzeroPolyFun.prod`; it has no `sorry` of its own. Task S6-27
+`lean/prosa/s6_327_bauplan.md`. G-28 is **proved** here from G-23 to G-27 (each proved in its own
+file) and `YangN3Teil2.IsNonzeroPolyFun.prod`; it has no `sorry` of its own. Task S6-27
 (stage 6, round 6) proves G-27 from `YangN3Teil2.removeZeroAlpha` and `YangN3.yang_n3_infinite`.
 -/
 
