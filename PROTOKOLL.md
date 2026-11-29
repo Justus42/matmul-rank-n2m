@@ -1,6 +1,6 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 29.11.2026 · Version 0.9 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 29.11.2026 · Version 0.10 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
 
 ---
 
@@ -53,7 +53,7 @@ Alle Zahlen dieser Tabelle gelten als **ungeprüft übernommen**, bis Stufe 0 si
 
 Jede Stufe hat ein Fertig-Kriterium, das eine Maschine entscheidet. Eine Stufe gilt erst als erreicht, wenn die Prüfung nach Abschnitt 5 bestanden ist.
 
-**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an.
+**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an.
 
 ### Stufe 0: Nachbau und Bestandsaufnahme
 
@@ -224,7 +224,7 @@ Ausgangslage: R(⟨3,2,7⟩) = 35 ist geprüft (B-035). Der Kern des Beweises (`
 
 1. Übertragbarkeit. Welche der 32 Aussagen G-01 bis G-32 (`lean/prosa/s6_327_bauplan.md`) gelten nach ihrem Lean-Wortlaut oder mit kleiner Änderung für beliebiges m und beliebige Länge r, und welche hängen an m = 7 und r = 34? Was folgt aus den übertragbaren über die Zahl der Formen vom Rang 1 und vom Rang 2?
 2. Gleichheitsfall. Yangs Schranke geht für m ≡ 2 modulo 5 ohne Rest auf. Wie sieht der Restfall für m = 12 und Länge 58 aus (Ränge und Dimensionen wie in G-01)? Das ist eine Rechnung. Zwei Subagenten führen sie unabhängig voneinander durch. An welchem Glied bricht der Beweisweg von 3×2×7 zuerst, und ist ein Ersatz erkennbar?
-3. Gegenprobe. Welche Rangprofile (Ränge der Formen α_t und β_t als Matrizen) haben bekannte Verfahren kürzester bekannter Länge für ⟨3,2,m⟩ aus öffentlichen Quellen? Jedes Verfahren wird vor der Zählung mit einem Prüfprogramm aus `verfahren/` nachgerechnet, Quelle und Lizenz nach 11.3. Ein Verfahren der Länge 5m mit einem anderen Profil als 4m und m wird als Gegenbeispiel gemeldet. Es gibt keine eigene Suche nach Verfahren, die Sperre in `STATUS.md` bleibt
+3. Gegenprobe. Welche Rangprofile (Ränge der Formen α_t und β_t als Matrizen) haben bekannte Verfahren kürzester bekannter Länge für ⟨3,2,m⟩ aus öffentlichen Quellen? Jedes Verfahren wird vor der Zählung mit einem Prüfprogramm aus `pruefer/` nachgerechnet (bis Version 0.9 stand hier irrtümlich `verfahren/`), Quelle und Lizenz nach 11.3. Ein Verfahren der Länge 5m mit einem anderen Profil als 4m und m wird als Gegenbeispiel gemeldet. Es gibt keine eigene Suche nach Verfahren, die Sperre in `STATUS.md` bleibt
 4. Literatur. Wo werden untere Schranken über Rangprofile der Faktoren geführt (etwa arXiv:2609.18722 zu ⟨3,3,3⟩ über F_2), und was ist für ⟨n,2,m⟩ dazu bekannt oder widerlegt?
 
 **Ergebnis:** eine Einschätzung `erkundung/s7-einschaetzung.md` mit den Antworten auf die vier Fragen und der Empfehlung „Angriff lohnt“ oder „lohnt nicht“, mit Begründung. Bei „lohnt“ enthält sie eine genau formulierte Zielaussage (als Lean-Aussage oder in gleicher Genauigkeit), das erste Glied, das dafür neu zu beweisen wäre, und eine Gegenprobe, die die Zielaussage widerlegen könnte.
@@ -239,6 +239,45 @@ Ausgangslage: R(⟨3,2,7⟩) = 35 ist geprüft (B-035). Der Kern des Beweises (`
 **Daneben, außerhalb der Runden:** Der zweite Eintrag bei Palomar wird außerhalb des Projekts vorbereitet (Pull Request 215, `lean/palomar327/formalization.yaml`). Der Orchestrator lässt einen Prüfer den Abstract und die Angaben dieser Datei gegen die Lean-Dateien und die genannten Belege lesen, nach dem Muster von `palomar/nacharbeit/n-03-bericht.md`. Der Bericht liegt unter `palomar/nacharbeit/`. Der Orchestrator ändert die Datei nicht und mergt den Pull Request nicht. Das entscheidet Justus.
 
 **Fertig, wenn:** die Einschätzung vorliegt oder das Budget erschöpft ist. Danach hält der Orchestrator an.
+
+### Stufe 8: untere Schranke für die Familie ⟨3,2,5k+2⟩ in Lean
+
+Beschlossen von Justus mit Version 0.10. Stufe 8 beginnt mit seiner Startnachricht. Grundlage ist die Einschätzung `erkundung/s7-einschaetzung.md` aus Stufe 7 (Empfehlung „Angriff lohnt“, alles dort ohne Status). Stufe 8 sucht kein Verfahren und beweist nichts über Rangprofile oder andere Restklassen.
+
+**Ziel.** Der Lean-Satz
+
+```lean
+theorem lower_bound_family (K : Type u) [Field K] (k : ℕ) (hk : 1 ≤ k) :
+    24 * k + 11 ≤ tensorRank K 3 2 (5 * k + 2)
+```
+
+in einer eigenen Aussagen-Datei nach dem Muster von `lean/MatMulRank/Challenge327.lean` (nur Lean-Kern und Mathlib, Block der gemeinsamen Definitionen zeichengleich). Gegenprobe im Projekt: Für k = 1 folgt aus dem Endsatz `35 ≤ tensorRank K 3 2 7`. Das wird als Lean-Satz mitgeführt. Die Dateien der beiden Einreichungen zu 4×2×4 und 3×2×7 bleiben unverändert, neue Aussagen stehen in neuen Dateien.
+
+**Weg.** Die elf Glieder aus Abschnitt 5 der Einschätzung: Rahmen und Restfall für allgemeines m und r, die Dimensionsschranke (★), der Raum V_0 = f_0(Ŝ) an der Stelle des Vektors w, (KS′), Satz G mit den Zahlen der Familie, (G4′), (G21′) und der Kern mit vertauschten Quantoren. Die Gestaltsätze G-10 bis G-13 und das Koszul-Lemma G-14 werden nicht gebraucht.
+
+**Tor nach Runde 2.** Die Runden 1 und 2 enthalten nur:
+
+1. Die Dimensionsschranke (★) als Lean-Satz, im Wortlaut von Abschnitt 6 der Einschätzung (`kpp_dim_bound`), ohne `sorry`
+2. Ihre Anwendung auf jedes skalierte Verfahren und als Probe `finrank K (Kpp alg) = 21` für m = 7 und r = 34 aus (★), `spaces` und `decomposition`, ohne `shape_e3` und `shape_e2`
+3. Eine Wegprüfung durch ein Fremdmodell (siehe unten)
+4. Den Bauplan für die Familie in einem Stück (`lean/prosa/s8_familie_bauplan.md`): alle Glieder mit Wortlaut für allgemeines k, zu jedem das vorhandene Lean-Gegenstück oder „fehlt“. Ein zweiter Subagent rechnet die Zahlen und Glieder für k = 2 unabhängig nach, ohne den Bauplan zu sehen
+5. Die Aussagen-Datei, danach ihr Aussagen-Abgleich (ein Prüfer und ein Fremdmodell)
+
+Liegen 1 und 2 am Ende von Runde 2 nicht ohne `sorry` auf `stufe8`, endet die Stufe mit Bericht. Dasselbe gilt, wenn bis dahin eine Lücke im Weg bestätigt und nicht geschlossen ist.
+
+**Wegprüfung durch ein Fremdmodell.** Eine Anfrage an GPT 6.2 Astra über die Bridge (ist es dort nicht erreichbar: GPT 6.2 Sol mit hoher Denkstufe), in Runde 1. Gegenstand ist die Strecke nach K″: `erkundung/s7-08-kern-nach-k2.md` und die Abschnitte 4.5 bis 4.9 von `erkundung/s7-02-restfall-m12.md`, dazu die nötigen Definitionen. Die Frage lautet nur: An welcher Stelle folgt ein Schritt nicht? Erwünschtes Ergebnis und Vorgeschichte werden nicht mitgegeben. Nennt die Antwort eine bestimmte Stelle, ist das eine gemeldete Lücke im Sinn dieser Stufe. Nennt sie keine, ändert das keinen Status und ersetzt keinen Lean-Beweis. Das ist eine Anfrage nach 5.5 (Prosa-Beweis, der eine Abbruchregel berührt). Justus hebt dafür die Sperre „kein Gegenlesen von Prosa vor einer Formalisierung“ für diese eine Anfrage auf.
+
+**Nach dem Tor,** wie in Stufe 6: Gerüst aller Aussagen des Bauplans mit `sorry`, der Endsatz ohne eigenes `sorry` aus ihnen zusammengesetzt. Dann Beweise, zuerst die Strecke nach K″ (Satz G, (G4′), (G21′), Kern), dann Restfall und V_0, zuletzt der Rahmen. Der Orchestrator darf als Zwischenziel k = 2 mit festen Zahlen vorziehen, wenn der Bauplan das empfiehlt.
+
+**Zweig.** Sammelzweig `stufe8`, vom Orchestrator aus `main` angelegt und in die Workflows aufgenommen. Pull Requests, die Dateien unter `lean/` oder Workflows ändern, gehen dorthin. `main` bleibt unter `lean/` unverändert. Nach `main` gemergt wird erst, wenn der Endsatz ohne `sorry` bewiesen ist und Justus den Merge freigibt. Der Grund: Der Stand auf `main` ist für einen Eintrag bei Palomar eingereicht oder wird es.
+
+**Aussagen ändern, Lücken, Fortschritt:** wie in Stufe 6 (Abschnitte „Aussagen ändern“, „Lücken“ und „Fortschritt nach Abbruchregel 2 in Stufe 6“), mit `stufe8` an der Stelle von `stufe6`. Vor dem Gerüst zählt als Fortschritt einer Runde, dass einer der Punkte 1, 2, 4 oder 5 des Tors neu auf `stufe8` liegt.
+
+**Prüfung.** Zwischenaussagen erhalten keinen eigenen Status. Den Status geprüft erhält nur der Endsatz, nach 5.1, mit Bau, Axiom-Bericht, Zweitlauf und Comparator auf dem Commit, auf dem er liegt. Nichts aus Stufe 8 wird ohne Freigabe von Justus öffentlich als Ergebnis bezeichnet. README und `ergebnisse/` bleiben unverändert. Kein Agent reicht ein.
+
+**Fertig, wenn:** der Endsatz nach 5.1 geprüft ist; oder das Tor nach Runde 2 nicht erreicht ist; oder das Budget erschöpft ist; oder Abbruchregel 2 greift; oder eine gemeldete Lücke am Ende der zweiten Runde nach ihrer Meldung nicht geschlossen ist. In jedem Fall hält der Orchestrator an und berichtet.
+
+In Stufe 8 läuft kein unabhängiger Sucher. Fremdmodell: höchstens drei Anfragen, eine für die Wegprüfung und zwei für den Aussagen-Abgleich des Endsatzes (dieser mit GPT 6.2 Sol). Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier.
 
 ---
 
@@ -342,6 +381,7 @@ Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet 
 | 5 | 6 (beide Spuren zusammen), je bis zu 6 Subagenten, höchstens 4 Fremdmodell-Anfragen (eine für den Abgleich in Spur P, drei in Spur K) |
 | 6 | 12, je bis zu 6 Subagenten, höchstens 2 Fremdmodell-Anfragen (nur Aussagen-Abgleich des Endsatzes) |
 | 7 | 3, je bis zu 4 Subagenten, keine Fremdmodell-Anfrage. Dazu ein Prüfer außerhalb der Runden (Abschnitt 3) |
+| 8 | 10, je bis zu 6 Subagenten, höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung, zwei für den Aussagen-Abgleich des Endsatzes). Tor nach Runde 2 (Abschnitt 3) |
 
 Die Zahlen sind Startwerte. Nur Justus ändert sie.
 
@@ -352,7 +392,7 @@ Die Zahlen sind Startwerte. Nur Justus ändert sie.
    - a) ein neues Artefakt mit Status geprüft, das eine Schranke des Zielformats ändert oder einen benannten Fall der Fallunterscheidung ausschließt
    - b) eine neue Behauptung dieser Art mit Status behauptet, die ein Prüfer und ein Fremdmodell unabhängig voneinander bestätigt haben. Sie muss bis zum Ende der übernächsten Runde Status geprüft haben. Sonst zählt sie nachträglich nicht, und der Zähler wird neu berechnet
 
-   In den Stufen 5 und 6 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In Stufe 7 wird diese Regel nicht angewandt.
+   In den Stufen 5, 6 und 8 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In Stufe 7 wird diese Regel nicht angewandt.
 
    Die Bestätigung eines schon bekannten Werts zählt nicht. Jeder Runden-Eintrag im Logbuch nennt den Zählerstand je Spur und, bei Fortschritt nach b), die Frist.
 
@@ -436,6 +476,7 @@ Testweise seit 25.11.2026: Der Orchestrator führt das Projekt ohne Rückfragen 
 - Commit-Betreffe und Titel von Pull Requests nennen Auftragsnummer und Gegenstand. Sie nennen keine Zählerstände, Fristen, Budgets, Statuswörter oder Urteile, weil Prüfer die Git-Historie sehen. Das gilt auch für den Orchestrator und seine Schreibhand
 - In Spur P der Stufe 5 ist der Sammelzweig `portierung` das Ziel der Pull Requests
 - In Stufe 6 ist der Sammelzweig `stufe6` das Ziel aller Pull Requests, die Dateien unter `lean/` oder Workflows ändern
+- In Stufe 8 ist es der Sammelzweig `stufe8`
 
 ### 11.2 Rechte des Orchestrators
 
@@ -467,11 +508,11 @@ Auch der Orchestrator darf nicht:
 - PROTOKOLL.md oder CLAUDE.md ändern
 - selbst beweisen oder prüfen (Abschnitte 4 und 5)
 - etwas veröffentlichen oder nach außen Kontakt aufnehmen (Abschnitt 9)
-- über Stufe 7 hinaus weiterarbeiten, in Stufe 7 einen Beweisangriff beginnen oder bei einem Register etwas einreichen
+- über Stufe 8 hinaus weiterarbeiten, in Stufe 8 ein anderes Ziel als das dort genannte angreifen oder bei einem Register etwas einreichen
 
 Er hält an und berichtet an Justus, wenn:
 
 - eine Abbruchregel greift
-- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6 oder 7 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
+- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7 oder 8 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
 - die Plattform eine nötige Aktion verweigert und es keinen Ausweg nach diesem Protokoll gibt
 - eine Regel dieses Protokolls geändert werden müsste, um weiterzukommen

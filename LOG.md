@@ -157,3 +157,31 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - Verbrauch der Stufe: Literaturwache 1 Subagent, Runde 1 vier, Runde 2 vier, Runde 3 einer, dazu der eine Prüfer außerhalb der Runden (S7-P1), zusammen 11 Subagenten. Keine Fremdmodell-Anfrage aus dem Projekt. Dauer aus Git: Startnachricht 13:58:07 UTC bis Merge von S7-09 14:39:24 UTC, etwa 41 Minuten.
 - Der Orchestrator hält an (Abschnitt 11.4: kein Beweisangriff, nicht über Stufe 7 hinaus) und berichtet Justus in fünf Sätzen.
 - Offene Punkte für Justus: Entscheidung über einen Angriff nach der Einschätzung; Pull Request 215 gemergt ohne Prüfung der gemergten Fassung (Bericht n-08 deckt nur `866ea29`); gesperrte Domains `mathnet.ru`, `www.mathnet.ru`, `geodesic.mathdoc.fr`; Wortlaut „`verfahren/`“ gegen `pruefer/` in `PROTOKOLL.md` Abschnitt 3, Stufe 7, Frage 3.
+
+## 29.11.2026 · Regeländerung durch Justus: Protokoll 0.10
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach seiner Zustimmung vom 29.11.2026, 15:56 MEZ („Gern“ zum Vorschlag mit Wegprüfung). Der Orchestrator hat an dieser Änderung nicht mitgewirkt.
+
+**Anlass:** Stufe 7 ist beendet. Die Einschätzung `erkundung/s7-einschaetzung.md` empfiehlt den Angriff auf die Restklasse m ≡ 2 modulo 5.
+
+**Geändert in `PROTOKOLL.md`:**
+
+- Kopf: Version 0.10
+- Abschnitt 3, Stufenwechsel: Stufe 8 ist beschlossen und beginnt mit der Startnachricht von Justus, danach hält der Orchestrator an
+- Abschnitt 3, Stufe 7: Pfad der Prüfprogramme berichtigt (`pruefer/` statt `verfahren/`)
+- Abschnitt 3: neue Stufe 8. Ziel `24 * k + 11 ≤ tensorRank K 3 2 (5 * k + 2)` für jeden Körper und jedes k ≥ 1, mit k = 1 als Gegenprobe. Tor nach Runde 2: die Dimensionsschranke (★) in Lean und ihre Probe an m = 7. Eine Wegprüfung der Strecke nach K″ durch GPT 6.2 Astra. Danach Bauplan, Gerüst und Beweise nach den Regeln von Stufe 6. Sammelzweig `stufe8`, `main` bleibt unter `lean/` unverändert, Merge nur mit Freigabe von Justus
+- Abschnitt 6: Zeile der Budgettabelle zu Stufe 8. Die Fortschrittsregel aus Abschnitt 3 gilt auch für Stufe 8
+- Abschnitt 11.1: Sammelzweig `stufe8`
+- Abschnitt 11.4: Grenze jetzt Stufe 8. Der Orchestrator hält auch beim Fertig-Kriterium von Stufe 8 an
+
+**Entscheidung von Justus zu Fremdmodellen:** Für die eine Wegprüfung in Stufe 8 ist die Sperre „kein Gegenlesen von Prosa vor einer Formalisierung“ aufgehoben. Sonst bleibt sie. Angabe von Justus zu den Modellen: GPT 6.2 Astra ist das stärkere Modell für Mathematik, GPT 6.2 Sol das günstigere.
+
+**Geändert in `CLAUDE.md`:** Regel 2 und 3 nennen Stufe 8 und den Sammelzweig `stufe8`. Abschnitt für den Orchestrator auf Stufe 8 gebracht.
+
+**Geändert in `STATUS.md`:** Protokollversion, Stufe 8 beschlossen, vorgesehener Commit für den zweiten Eintrag bei Palomar.
+
+**Nicht geändert:** Abschnitt 5. Status aller Behauptungen. README, `ergebnisse/`, alle Dateien unter `lean/` und alle Workflows.
+
+**Nachgerechnet vom Chat außerhalb des Projekts** (kein Prüfurteil, ändert keinen Status): die Dimensionsschranke (★) aus Abschnitt 6 der Einschätzung von Hand, mit dem Ergebnis 3·13 − 3·7 + 3 = 21 für m = 7.
+
+**Zu Pull Request 215 und 227:** Die Änderungen an `lean/palomar327/formalization.yaml` nach der Lesung N-08 und beide Merges kamen von Justus und dem Chat außerhalb des Projekts. Pull Request 227 hält in der Datei fest, dass N-08 die Fassung 866ea29 gelesen hat.

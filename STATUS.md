@@ -8,7 +8,9 @@ Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der 
 
 - **Stufe 7 ist beendet** (Fertig-Kriterium erfüllt: Einschätzung `erkundung/s7-einschaetzung.md` liegt vor, PR 226; zugleich Budget von drei Runden verbraucht). Der Orchestrator hält an. Gestartet von Justus am 29.11.2026 um 13:58 UTC. Verbrauch: 11 Subagenten (Literaturwache 1, Runden 4, 4 und 1, Prüfer S7-P1 außerhalb der Runden), keine Fremdmodell-Anfrage aus dem Projekt, etwa 41 Minuten. Die Einschätzung empfiehlt „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5, Zielaussage 24k + 11 ≤ R_K(⟨3,2,5k+2⟩); nichts davon hat einen Status, alles ist ungeprüft
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
-- Protokoll: Version 0.9
+- **Stufe 8 ist beschlossen** (Protokoll 0.10, Abschnitt 3: untere Schranke für ⟨3,2,5k+2⟩ in Lean, Tor nach Runde 2) und beginnt mit der Startnachricht von Justus
+- Protokoll: Version 0.10
+- Für einen zweiten Eintrag bei Palomar vorgesehen: Commit 5880fa6fa84c4462b3fe8c2f993aaf220c37ff89 (Merge von Pull Request 227), Comparator-Pfad `lean/comparator327.json`, Metadaten `lean/palomar327/formalization.yaml`. Es reicht nur Justus ein
 - Lean-Stand auf `main`: Merge von `stufe6` bei 2b72fe7 (Bau, Zweitlauf und Comparator dort gelaufen, siehe `palomar/BELEGE-327.md`)
 
 ## Hauptergebnisse
