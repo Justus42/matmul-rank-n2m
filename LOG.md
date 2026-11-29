@@ -185,3 +185,13 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 **Nachgerechnet vom Chat außerhalb des Projekts** (kein Prüfurteil, ändert keinen Status): die Dimensionsschranke (★) aus Abschnitt 6 der Einschätzung von Hand, mit dem Ergebnis 3·13 − 3·7 + 3 = 21 für m = 7.
 
 **Zu Pull Request 215 und 227:** Die Änderungen an `lean/palomar327/formalization.yaml` nach der Lesung N-08 und beide Merges kamen von Justus und dem Chat außerhalb des Projekts. Pull Request 227 hält in der Datei fest, dass N-08 die Fassung 866ea29 gelesen hat.
+
+## 29.11.2026 · Start Stufe 8 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Startnachricht von Justus**, 29.11.2026, 14:58:13 UTC (Zeitstempel des Projektchats; der Orchestrator nennt 14:58:12 UTC), im Wortlaut: „Ich bin Justus. Protokoll 0.10 steht auf main (Commit 186646d512c34a38cce2ad5920616886f1fcb9ac). Lies PROTOKOLL.md, CLAUDE.md, STATUS.md und LOG.md neu und bestätige mir die Version. Starte dann Stufe 8 nach Abschnitt 3: zuerst Literaturwache, dann Runde 1 mit dem Tor nach Runde 2. Die Wegprüfung geht an GPT 6.2 Astra. Unter lean/ änderst du auf main nichts. Halte an, wenn eine Abbruchregel greift, das Tor nicht erreicht ist oder das Fertig-Kriterium erfüllt ist, und berichte in fünf Sätzen.“
+- Laut Orchestrator hat er `PROTOKOLL.md` und `CLAUDE.md` am Commit 186646d und `STATUS.md` und `LOG.md` auf `main` neu gelesen und Version 0.10 im Projektchat bestätigt. Von der Schreibhand nachgesehen: Der Kopf von `PROTOKOLL.md` bei 186646d nennt „Stand: 29.11.2026 · Version 0.10“.
+- **Vergeben** (Orchestrator, etwa 15:02 UTC; genaue Zeiten folgen aus Git): S8-LW, Literaturwache nach Abschnitt 7, ein Subagent, Zieldatei `lit/WACHE.md`, Pull Request an `main`. Vor ihrem Ergebnis wird nichts anderes vergeben.
+- **Vorgesehen für Runde 1** nach der Wache (noch nicht vergeben): (★) `kpp_dim_bound` in Lean; Bauplan `lean/prosa/s8_familie_bauplan.md`; unabhängige Nachrechnung für k = 2 ohne Sicht auf den Bauplan; Aussagen-Datei; dazu die eine Wegprüfung durch GPT 6.2 Astra über die Bridge, vom Orchestrator selbst gestellt. **Runde 2:** Anwendung und Probe zu (★) und der Aussagen-Abgleich.
+- **Auslegungen des Orchestrators:**
+  - (a) Den Sammelzweig `stufe8` legt nach Abschnitt 3 der Orchestrator an. Da er nicht selbst schreiben kann, lässt er das die Schreibhand vor Runde 1 tun. Das zählt er nicht als Auftrag der Runde.
+  - (b) Justus' Satz „Unter lean/ änderst du auf main nichts“ liest er streng: Auch `lean/prosa/s8_familie_bauplan.md` und die Aussagen-Datei gehen an `stufe8`, nicht an `main`. Berichte und Dateien außerhalb von `lean/` und Workflows gehen an `main`.

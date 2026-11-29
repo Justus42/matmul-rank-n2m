@@ -1,14 +1,14 @@
 # Status
 
-Zuletzt geändert: 29.11.2026, Abschluss von Stufe 7 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
+Zuletzt geändert: 29.11.2026, Start von Stufe 8 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
 
 Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der Runden gehören ins Logbuch.
 
 ## Stand
 
-- **Stufe 7 ist beendet** (Fertig-Kriterium erfüllt: Einschätzung `erkundung/s7-einschaetzung.md` liegt vor, PR 226; zugleich Budget von drei Runden verbraucht). Der Orchestrator hält an. Gestartet von Justus am 29.11.2026 um 13:58 UTC. Verbrauch: 11 Subagenten (Literaturwache 1, Runden 4, 4 und 1, Prüfer S7-P1 außerhalb der Runden), keine Fremdmodell-Anfrage aus dem Projekt, etwa 41 Minuten. Die Einschätzung empfiehlt „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5, Zielaussage 24k + 11 ≤ R_K(⟨3,2,5k+2⟩); nichts davon hat einen Status, alles ist ungeprüft
+- **Stufe 8 läuft** (Protokoll 0.10, Abschnitt 3: untere Schranke für ⟨3,2,5k+2⟩ in Lean, Tor nach Runde 2), gestartet von Justus am 29.11.2026 um 14:58 UTC. Literaturwache S8-LW vergeben, Runde 1 folgt danach. Sammelzweig `stufe8` wird vor Runde 1 angelegt
+- Stufe 7 ist beendet (Fertig-Kriterium erfüllt: Einschätzung `erkundung/s7-einschaetzung.md` liegt vor, PR 226; zugleich Budget von drei Runden verbraucht). Der Orchestrator hält an. Gestartet von Justus am 29.11.2026 um 13:58 UTC. Verbrauch: 11 Subagenten (Literaturwache 1, Runden 4, 4 und 1, Prüfer S7-P1 außerhalb der Runden), keine Fremdmodell-Anfrage aus dem Projekt, etwa 41 Minuten. Die Einschätzung empfiehlt „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5, Zielaussage 24k + 11 ≤ R_K(⟨3,2,5k+2⟩); nichts davon hat einen Status, alles ist ungeprüft
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
-- **Stufe 8 ist beschlossen** (Protokoll 0.10, Abschnitt 3: untere Schranke für ⟨3,2,5k+2⟩ in Lean, Tor nach Runde 2) und beginnt mit der Startnachricht von Justus
 - Protokoll: Version 0.10
 - Für einen zweiten Eintrag bei Palomar vorgesehen: Commit 5880fa6fa84c4462b3fe8c2f993aaf220c37ff89 (Merge von Pull Request 227), Comparator-Pfad `lean/comparator327.json`, Metadaten `lean/palomar327/formalization.yaml`. Es reicht nur Justus ein
 - Lean-Stand auf `main`: Merge von `stufe6` bei 2b72fe7 (Bau, Zweitlauf und Comparator dort gelaufen, siehe `palomar/BELEGE-327.md`)
@@ -39,10 +39,10 @@ Aus dem Abschluss von Stufe 6, im Wortlaut:
 
 Aus Stufe 7:
 
-8. Pull Request 215 am 29.11.2026 um 14:39 UTC gemergt (`dcde45b`, Kopf `c703418`); die gemergte Fassung der yaml hat im Projekt niemand gelesen; ob die Korrekturen aus n-08 drin sind und ob noch ein Prüfer liest, entscheidet Justus. Der Orchestrator hat keinen Auftrag vergeben, PR 215 zu ändern oder zu mergen; die Commits 25ec6fc und c703418, die genannte Lesung durch Gemini und der Merge stammen nicht aus dem Projekt (vermutlich aus dem Chat außerhalb des Projekts, in dem der Entwurf entstand). Der Bericht n-08 bezieht sich auf 866ea29 und deckt die gemergte Fassung nicht. Mit dem Merge liegen auch `README.md` und `ergebnisse/rang-327.md` auf `main`.
+8. (Laut Eintrag von Justus zu Protokoll 0.10 kamen die Änderungen und beide Merges von ihm und dem Chat außerhalb des Projekts; Pull Request 227 hält in der yaml fest, dass N-08 die Fassung 866ea29 gelesen hat.) Pull Request 215 am 29.11.2026 um 14:39 UTC gemergt (`dcde45b`, Kopf `c703418`); die gemergte Fassung der yaml hat im Projekt niemand gelesen; ob die Korrekturen aus n-08 drin sind und ob noch ein Prüfer liest, entscheidet Justus. Der Orchestrator hat keinen Auftrag vergeben, PR 215 zu ändern oder zu mergen; die Commits 25ec6fc und c703418, die genannte Lesung durch Gemini und der Merge stammen nicht aus dem Projekt (vermutlich aus dem Chat außerhalb des Projekts, in dem der Entwurf entstand). Der Bericht n-08 bezieht sich auf 866ea29 und deckt die gemergte Fassung nicht. Mit dem Merge liegen auch `README.md` und `ergebnisse/rang-327.md` auf `main`.
 9. Freigabeliste: `mathnet.ru`, `www.mathnet.ru` und `geodesic.mathdoc.fr` weist der Proxy mit 403 ab (S7-05). Nicht gelesen wurden deshalb Burichenko 2024 (Diskretn. Mat., dm1804), Alekseev 2015 (cheb433), Alekseev–Smirnov 2013 (spm47) und uzku1262. Die Freigabeliste ändert nur Justus.
-10. `PROTOKOLL.md` Abschnitt 3, Stufe 7, Frage 3 nennt „ein Prüfprogramm aus `verfahren/`“; die Prüfprogramme liegen unter `pruefer/` (Hinweis aus S7-07). Benutzt wurden die beiden unter `pruefer/`.
-11. Entscheidung über einen Angriff nach der Einschätzung `erkundung/s7-einschaetzung.md` (Empfehlung „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5; ungeprüft).
+10. (Erledigt mit Protokoll 0.10: Pfad berichtigt.) `PROTOKOLL.md` Abschnitt 3, Stufe 7, Frage 3 nennt „ein Prüfprogramm aus `verfahren/`“; die Prüfprogramme liegen unter `pruefer/` (Hinweis aus S7-07). Benutzt wurden die beiden unter `pruefer/`.
+11. (Entschieden: Stufe 8 nach Protokoll 0.10.) Entscheidung über einen Angriff nach der Einschätzung `erkundung/s7-einschaetzung.md` (Empfehlung „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5; ungeprüft).
 
 ## Offene Kleinigkeiten
 
