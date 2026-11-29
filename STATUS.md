@@ -1,6 +1,6 @@
 # Status
 
-Zuletzt geändert: 29.11.2026, Abschluss Stufe 8 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
+Zuletzt geändert: 29.11.2026, Protokoll 0.11 (Chat außerhalb des Projekts, im Auftrag von Justus); davor Abschluss Stufe 8 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
 
 Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der Runden gehören ins Logbuch.
 
@@ -9,7 +9,9 @@ Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der 
 - **Stufe 8 ist beendet** (nach Runde 7, Fertig-Kriterium erfüllt: Endsatz `MatMulRank.lower_bound_family` nach 5.1 geprüft, B-036). Gestartet von Justus am 29.11.2026 um 14:58 UTC. Der Orchestrator hält an. Der Satz liegt auf dem Sammelzweig `stufe8` (Schluss-Commit `3781880`, Kopf `5c19aa6`), nicht auf `main`; Bau, Zweitlauf und Comparator auf `3781880` grün, Belege in `lean/prosa/s8_19_schlusslauf.md` und `pruefvermerke/B-036.md`. Verbrauch: 7 von 10 Runden, 20 Subagenten (Literaturwache 1, Runden 4, 2, 1, 5, 5, 1, 1), 2 von 3 Fremdmodell-Anfragen (Astra 0,29 US-$, Sol 0,01 US-$), etwa 3 Stunden 38 Minuten. Keine Lücke gemeldet, keine Abbruchregel gegriffen. Kein Merge nach `main` ohne Freigabe von Justus.
 - Stufe 7 ist beendet (Fertig-Kriterium erfüllt: Einschätzung `erkundung/s7-einschaetzung.md` liegt vor, PR 226; zugleich Budget von drei Runden verbraucht). Der Orchestrator hält an. Gestartet von Justus am 29.11.2026 um 13:58 UTC. Verbrauch: 11 Subagenten (Literaturwache 1, Runden 4, 4 und 1, Prüfer S7-P1 außerhalb der Runden), keine Fremdmodell-Anfrage aus dem Projekt, etwa 41 Minuten. Die Einschätzung empfiehlt „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5, Zielaussage 24k + 11 ≤ R_K(⟨3,2,5k+2⟩); nichts davon hat einen Status, alles ist ungeprüft
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
-- Protokoll: Version 0.10
+- Protokoll: Version 0.11. Stufe 9 (Nacharbeit zum Familiensatz, eine Runde) ist beschlossen und beginnt mit der Startnachricht von Justus, frühestens nach dem Merge von `stufe8` nach `main`
+- Zweiter Eintrag bei Palomar (3×2×7): von Justus am 29.11.2026 eingereicht (Commit 5880fa6), Registrierung beantragt um 16:56:34 UTC (Angabe von Justus, Bildschirmfotos). In der Registerliste beim Nachsehen um 19:53 UTC noch nicht enthalten
+- Pull Request 249 (`stufe8` nach `main`) ist offen. Den Merge führt Justus selbst aus
 - Für einen zweiten Eintrag bei Palomar vorgesehen: Commit 5880fa6fa84c4462b3fe8c2f993aaf220c37ff89 (Merge von Pull Request 227), Comparator-Pfad `lean/comparator327.json`, Metadaten `lean/palomar327/formalization.yaml`. Es reicht nur Justus ein
 - Lean-Stand auf `main`: Merge von `stufe6` bei 2b72fe7 (Bau, Zweitlauf und Comparator dort gelaufen, siehe `palomar/BELEGE-327.md`)
 
@@ -41,7 +43,7 @@ Aus dem Abschluss von Stufe 6, im Wortlaut:
 Aus Stufe 7:
 
 8. (Laut Eintrag von Justus zu Protokoll 0.10 kamen die Änderungen und beide Merges von ihm und dem Chat außerhalb des Projekts; Pull Request 227 hält in der yaml fest, dass N-08 die Fassung 866ea29 gelesen hat.) Pull Request 215 am 29.11.2026 um 14:39 UTC gemergt (`dcde45b`, Kopf `c703418`); die gemergte Fassung der yaml hat im Projekt niemand gelesen; ob die Korrekturen aus n-08 drin sind und ob noch ein Prüfer liest, entscheidet Justus. Der Orchestrator hat keinen Auftrag vergeben, PR 215 zu ändern oder zu mergen; die Commits 25ec6fc und c703418, die genannte Lesung durch Gemini und der Merge stammen nicht aus dem Projekt (vermutlich aus dem Chat außerhalb des Projekts, in dem der Entwurf entstand). Der Bericht n-08 bezieht sich auf 866ea29 und deckt die gemergte Fassung nicht. Mit dem Merge liegen auch `README.md` und `ergebnisse/rang-327.md` auf `main`.
-9. Freigabeliste: `mathnet.ru`, `www.mathnet.ru` und `geodesic.mathdoc.fr` weist der Proxy mit 403 ab (S7-05). Nicht gelesen wurden deshalb Burichenko 2024 (Diskretn. Mat., dm1804), Alekseev 2015 (cheb433), Alekseev–Smirnov 2013 (spm47) und uzku1262. Die Freigabeliste ändert nur Justus.
+9. (Laut Justus am 29.11.2026 „in der Umgebung ergänzt“, vom Projekt aus noch nicht nachgesehen; die Arbeiten liest Auftrag 1 der Stufe 9.) Freigabeliste: `mathnet.ru`, `www.mathnet.ru` und `geodesic.mathdoc.fr` weist der Proxy mit 403 ab (S7-05). Nicht gelesen wurden deshalb Burichenko 2024 (Diskretn. Mat., dm1804), Alekseev 2015 (cheb433), Alekseev–Smirnov 2013 (spm47) und uzku1262. Die Freigabeliste ändert nur Justus.
 10. (Erledigt mit Protokoll 0.10: Pfad berichtigt.) `PROTOKOLL.md` Abschnitt 3, Stufe 7, Frage 3 nennt „ein Prüfprogramm aus `verfahren/`“; die Prüfprogramme liegen unter `pruefer/` (Hinweis aus S7-07). Benutzt wurden die beiden unter `pruefer/`.
 11. (Entschieden: Stufe 8 nach Protokoll 0.10.) Entscheidung über einen Angriff nach der Einschätzung `erkundung/s7-einschaetzung.md` (Empfehlung „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5; ungeprüft).
 
@@ -49,11 +51,11 @@ Aus Stufe 8:
 
 12. (Erledigt: Justus hat Pull Request 230 am 29.11.2026 gemergt, Merge `3b3a472`, 15:52:59 UTC.) Merge von Pull Request 230 (S8-01, `kpp_dim_bound`, an `stufe8`): Das Berechtigungssystem der Umgebung des Threads hat den Merge abgelehnt; der Orchestrator hat Justus am 29.11.2026 um 15:28 UTC im Projektchat darum gebeten.
 13. Freigabeliste: `releases.lean-lang.org` und `lakecache.blob.core.windows.net` (403, S8-01), Abruf von elan über `github.com/leanprover/elan/releases/latest` (403, S8-04). Die Freigabeliste ändert nur Justus.
-14. Freigabe des Merges von `stufe8` nach `main` (Schluss-Commit `3781880`, Kopf `5c19aa6`). Nur Justus.
-15. Freigabe, ob und wie B-036 öffentlich genannt wird. README, `ergebnisse/` und die Tabelle in PROTOKOLL.md Abschnitt 2 sind unverändert.
+14. (Entschieden am 29.11.2026: Freigabe erteilt, siehe Logbuch. Pull Request 249, den Merge führt Justus aus.) Freigabe des Merges von `stufe8` nach `main` (Schluss-Commit `3781880`, Kopf `5c19aa6`). Nur Justus.
+15. (Entschieden am 29.11.2026: Freigabe erteilt, siehe Logbuch. Die Tabelle im Protokoll nennt die Familie seit Version 0.11; README und `ergebnisse/` folgen mit dem Pull Request zum dritten Eintrag.) Freigabe, ob und wie B-036 öffentlich genannt wird. README, `ergebnisse/` und die Tabelle in PROTOKOLL.md Abschnitt 2 sind unverändert.
 16. Freigabeliste insgesamt: `releases.lean-lang.org`, `lakecache.blob.core.windows.net`, elan-Release (Punkt 13), Blob-Speicher der Actions-Logs, weiter `mathnet.ru` usw. (Punkt 9).
-17. Überholte Kommentare „no comparator configuration“ in `lean/MatMulRank/SolutionFamily.lean` (Zeile 23) und `.github/scripts/lean_report.py`; seit PR 247 gibt es `lean/comparatorFamily.json` (Hinweis S8-19, nicht geändert).
-18. Der Workflow-Schritt aus S5-08 vergleicht den Definitionsblock nur für `Challenge.lean` automatisch, nicht für `Challenge327.lean` und `ChallengeFamily.lean` (Hinweis S8-04).
+17. (Auftrag 3 der Stufe 9.) Überholte Kommentare „no comparator configuration“ in `lean/MatMulRank/SolutionFamily.lean` (Zeile 23) und `.github/scripts/lean_report.py`; seit PR 247 gibt es `lean/comparatorFamily.json` (Hinweis S8-19, nicht geändert).
+18. (Auftrag 4 der Stufe 9.) Der Workflow-Schritt aus S5-08 vergleicht den Definitionsblock nur für `Challenge.lean` automatisch, nicht für `Challenge327.lean` und `ChallengeFamily.lean` (Hinweis S8-04).
 19. Die beiden Hilfszweige der Bridge `s8-wegpruefung-antwort` und `s8-abgleich-antwort` stehen noch; ob sie gelöscht werden.
 
 ## Offene Kleinigkeiten

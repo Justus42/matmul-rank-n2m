@@ -1,6 +1,6 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 29.11.2026 · Version 0.10 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 29.11.2026 · Version 0.11 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
 
 ---
 
@@ -30,6 +30,7 @@ Stimmen beide überein, ist das Format gelöst. Unsere Ziele sind Formate, bei d
 | 3×2×5 | 25 | 25 | gelöst, Lean-Beweis (Tsyganov u. a.) |
 | 3×2×6 | 30 | 30 | gelöst laut Yang v3, **nicht formalisiert gefunden** |
 | 3×2×7 | 35 | 35 | gelöst: Lean-Satz in diesem Repo (B-035, `MatMulRank.rank_three_two_seven_eq_35`), untere und obere Schranke. Bis Version 0.8: 34 (Yang v3) und 35 (Verfahren nachgerechnet, B-020) |
+| 3×2×(5k+2), k ≥ 1 | 24k + 11 | 25k + 10 | untere Schranke: Lean-Satz in diesem Repo (B-036, `MatMulRank.lower_bound_family`), eins über Yang v3 (24k + 10). Obere: Formel von Hopcroft und Kerr (5m), hier nur für k = 1 nachgerechnet. Für k = 1 ist das die Zeile 3×2×7, für k ≥ 2 bleibt eine Lücke von k − 1. Seit Version 0.11 |
 | 4×2×4 | 26 | 26 | untere Schranke: Lean-Satz in diesem Repo (B-016), obere: Hopcroft-Kerr, hier nachgeprüft (B-010). Bis Version 0.4.1: 25 nach Yang v3 |
 | 4×2×5 | 31 | 32 | Yang v3; Quelle des 32er-Verfahrens in Stufe 0 nachtragen (Hopcroft-Kerr-Formel ergäbe 33) |
 
@@ -53,7 +54,7 @@ Alle Zahlen dieser Tabelle gelten als **ungeprüft übernommen**, bis Stufe 0 si
 
 Jede Stufe hat ein Fertig-Kriterium, das eine Maschine entscheidet. Eine Stufe gilt erst als erreicht, wenn die Prüfung nach Abschnitt 5 bestanden ist.
 
-**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an.
+**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an. Stufe 9 hat Justus mit Version 0.11 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe8` nach `main`. Nach Stufe 9 hält der Orchestrator an.
 
 ### Stufe 0: Nachbau und Bestandsaufnahme
 
@@ -279,6 +280,30 @@ Liegen 1 und 2 am Ende von Runde 2 nicht ohne `sorry` auf `stufe8`, endet die St
 
 In Stufe 8 läuft kein unabhängiger Sucher. Fremdmodell: höchstens drei Anfragen, eine für die Wegprüfung und zwei für den Aussagen-Abgleich des Endsatzes (dieser mit GPT 6.2 Sol). Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier.
 
+### Stufe 9: Nacharbeit zum Familiensatz
+
+Beschlossen von Justus mit Version 0.11. Stufe 9 beginnt mit seiner Startnachricht, frühestens nachdem `stufe8` nach `main` gemergt ist. Sie beweist nichts Neues und sucht kein Verfahren. Keine Aussage und kein Beweis in Lean ändert sich.
+
+Ausgangslage: Der Endsatz `MatMulRank.lower_bound_family` ist geprüft (B-036). Justus hat am 29.11.2026 den Merge von `stufe8` nach `main` und die öffentliche Nennung von B-036 freigegeben. Den Merge führt Justus selbst aus (Pull Request 249). Ein dritter Eintrag bei Palomar wird außerhalb des Projekts vorbereitet: eine eigene Datei `formalization.yaml` unter eigenem Pfad, eine Ergebnisseite unter `ergebnisse/` und die Angaben in der README, zusammen in einem Pull Request an `main`. Es reicht nur Justus ein.
+
+**Eine Runde mit vier Aufträgen:**
+
+1. Literatur. Ein Literaturwächter liest die Arbeiten, die in Stufe 7 nicht erreichbar waren (`erkundung/s7-05-literatur.md`: Burichenko 2024, dm1804; Alekseev 2015, cheb433; Alekseev und Smirnov 2013, spm47; uzku1262). Er beantwortet: Stehen dort untere Schranken oder exakte Werte für ⟨n,2,m⟩, die B-034, B-035 oder B-036 vorwegnehmen, übertreffen oder ihnen widersprechen? Welche Angabe zur Neuheit ist danach gedeckt? Der Bericht liegt mit Datum unter `lit/`. Ist eine Arbeit weiter nicht erreichbar, steht das im Bericht. Keine Sperre der Plattform wird umgangen. Nimmt eine Arbeit eines der drei Ergebnisse vorweg, gilt Abbruchregel 3
+2. Dritter Eintrag. Ein Prüfer liest den Abstract und die Angaben der Metadaten-Datei des dritten Eintrags gegen die Lean-Dateien und die genannten Belege, nach dem Muster von `palomar/nacharbeit/n-08-bericht.md`. Der Bericht liegt unter `palomar/nacharbeit/` und nennt den Commit der gelesenen Fassung. Der Orchestrator ändert die Datei nicht und mergt den Pull Request nicht. Das entscheidet Justus
+3. Kommentare. Die überholten Kommentare „no comparator configuration“ in `lean/MatMulRank/SolutionFamily.lean` und `.github/scripts/lean_report.py` werden berichtigt. In der Lean-Datei ändert sich nur der Kommentar
+4. Workflow. Der Schritt in `lean-project.yml`, der den Block der gemeinsamen Definitionen vergleicht, prüft neben `Challenge.lean` auch `Challenge327.lean` und `ChallengeFamily.lean`
+
+**Regeln der Stufe:**
+
+- Pull Requests gehen an `main`. Es gibt keinen Sammelzweig
+- Die drei Aussagen-Dateien, alle Beweise, die Comparator-Konfigurationen und die Metadaten der Einträge zu 4×2×4 und 3×2×7 bleiben unverändert
+- Nach den Aufträgen 3 und 4 laufen Bau, Zweitlauf und Comparator auf dem Kopf von `main`. Die Schreibhand hält die Belege im Logbuch fest. Das ändert keinen Status
+- Stufe 9 ändert weder die README noch `ergebnisse/`. Diese Texte kommen mit dem Pull Request zum dritten Eintrag
+- Kein unabhängiger Sucher, kein Fremdmodell. Abbruchregel 2 wird nicht angewandt, das Budget begrenzt die Stufe. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier
+- Kein Agent reicht ein
+
+**Fertig, wenn:** die vier Aufträge geliefert sind oder die Runde verbraucht ist. Danach hält der Orchestrator an und berichtet.
+
 ---
 
 ## 4. Rollen
@@ -382,6 +407,7 @@ Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet 
 | 6 | 12, je bis zu 6 Subagenten, höchstens 2 Fremdmodell-Anfragen (nur Aussagen-Abgleich des Endsatzes) |
 | 7 | 3, je bis zu 4 Subagenten, keine Fremdmodell-Anfrage. Dazu ein Prüfer außerhalb der Runden (Abschnitt 3) |
 | 8 | 10, je bis zu 6 Subagenten, höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung, zwei für den Aussagen-Abgleich des Endsatzes). Tor nach Runde 2 (Abschnitt 3) |
+| 9 | 1, bis zu 4 Subagenten, keine Fremdmodell-Anfrage |
 
 Die Zahlen sind Startwerte. Nur Justus ändert sie.
 
@@ -392,7 +418,7 @@ Die Zahlen sind Startwerte. Nur Justus ändert sie.
    - a) ein neues Artefakt mit Status geprüft, das eine Schranke des Zielformats ändert oder einen benannten Fall der Fallunterscheidung ausschließt
    - b) eine neue Behauptung dieser Art mit Status behauptet, die ein Prüfer und ein Fremdmodell unabhängig voneinander bestätigt haben. Sie muss bis zum Ende der übernächsten Runde Status geprüft haben. Sonst zählt sie nachträglich nicht, und der Zähler wird neu berechnet
 
-   In den Stufen 5, 6 und 8 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In Stufe 7 wird diese Regel nicht angewandt.
+   In den Stufen 5, 6 und 8 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In den Stufen 7 und 9 wird diese Regel nicht angewandt.
 
    Die Bestätigung eines schon bekannten Werts zählt nicht. Jeder Runden-Eintrag im Logbuch nennt den Zählerstand je Spur und, bei Fortschritt nach b), die Frist.
 
@@ -477,6 +503,7 @@ Testweise seit 25.11.2026: Der Orchestrator führt das Projekt ohne Rückfragen 
 - In Spur P der Stufe 5 ist der Sammelzweig `portierung` das Ziel der Pull Requests
 - In Stufe 6 ist der Sammelzweig `stufe6` das Ziel aller Pull Requests, die Dateien unter `lean/` oder Workflows ändern
 - In Stufe 8 ist es der Sammelzweig `stufe8`
+- In Stufe 9 gehen alle Pull Requests an `main`
 
 ### 11.2 Rechte des Orchestrators
 
@@ -508,11 +535,11 @@ Auch der Orchestrator darf nicht:
 - PROTOKOLL.md oder CLAUDE.md ändern
 - selbst beweisen oder prüfen (Abschnitte 4 und 5)
 - etwas veröffentlichen oder nach außen Kontakt aufnehmen (Abschnitt 9)
-- über Stufe 8 hinaus weiterarbeiten, in Stufe 8 ein anderes Ziel als das dort genannte angreifen oder bei einem Register etwas einreichen
+- über Stufe 9 hinaus weiterarbeiten, in Stufe 9 andere Aufträge vergeben als die dort genannten oder bei einem Register etwas einreichen
 
 Er hält an und berichtet an Justus, wenn:
 
 - eine Abbruchregel greift
-- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7 oder 8 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
+- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7, 8 oder 9 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
 - die Plattform eine nötige Aktion verweigert und es keinen Ausweg nach diesem Protokoll gibt
 - eine Regel dieses Protokolls geändert werden müsste, um weiterzukommen

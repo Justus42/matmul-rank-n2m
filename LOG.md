@@ -367,3 +367,34 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - Keine Lücke gemeldet. Keine Abbruchregel hat gegriffen (Zähler nach Runde 4 einmal 1, danach 0).
 - Der Orchestrator hält an und berichtet Justus in fünf Sätzen.
 - Offene Punkte für Justus: Freigabe des Merges von `stufe8` nach `main`; Freigabe zur öffentlichen Nennung; gesperrte Domains; überholte Kommentare „no comparator configuration“; Vergleich des Definitionsblocks nur für `Challenge.lean`; die beiden Hilfszweige der Bridge (siehe STATUS).
+
+## 29.11.2026 · Regeländerung durch Justus: Protokoll 0.11
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach seiner Nachricht vom 29.11.2026, 20:53 MEZ, im Wortlaut: „Protokoll freigegeben.“ Der Orchestrator hat an dieser Änderung nicht mitgewirkt.
+
+**Anlass:** Stufe 8 ist beendet, B-036 ist geprüft und liegt auf `stufe8`.
+
+**Entscheidungen von Justus vom 29.11.2026** (im Chat außerhalb des Projekts, Wortlaut „Freigegeben“ auf die Frage nach beidem): Der Merge von `stufe8` nach `main` ist freigegeben. B-036 darf öffentlich als Ergebnis genannt werden. Damit sind die Punkte 14 und 15 der Liste in `STATUS.md` entschieden. Den Merge führt Justus selbst aus (Pull Request 249, vom Chat außerhalb des Projekts angelegt).
+
+**Geändert in `PROTOKOLL.md`:**
+
+- Kopf: Version 0.11
+- Abschnitt 2: neue Zeile für die Familie 3×2×(5k+2) mit 24k + 11 (B-036) und 25k + 10 (Formel von Hopcroft und Kerr, hier nur für k = 1 nachgerechnet)
+- Abschnitt 3, Stufenwechsel: Stufe 9 ist beschlossen und beginnt mit der Startnachricht von Justus, frühestens nach dem Merge von `stufe8` nach `main`. Danach hält der Orchestrator an
+- Abschnitt 3: neue Stufe 9, Nacharbeit zum Familiensatz. Eine Runde mit vier Aufträgen: die in Stufe 7 nicht erreichbaren Arbeiten lesen (Burichenko, Alekseev, Alekseev und Smirnov, uzku1262), ein Prüfer für die Metadaten des dritten Eintrags bei Palomar, die überholten Kommentare „no comparator configuration“, der Vergleich des Definitionsblocks für alle drei Aussagen-Dateien. Keine Aussage und kein Beweis in Lean ändert sich. Pull Requests gehen an `main`
+- Abschnitt 6: Zeile der Budgettabelle zu Stufe 9 (eine Runde, bis zu vier Subagenten, keine Fremdmodell-Anfrage). Abbruchregel 2 wird in Stufe 9 nicht angewandt
+- Abschnitt 11.1: Ziel der Pull Requests in Stufe 9
+- Abschnitt 11.4: Grenze jetzt Stufe 9. Der Orchestrator hält auch beim Fertig-Kriterium von Stufe 9 an
+
+**Geändert in `CLAUDE.md`:** Regel 2 und 3 nennen Stufe 9. Abschnitt für den Orchestrator auf Stufe 9 gebracht.
+
+**Geändert in `STATUS.md`:** Protokollversion, Stufe 9 beschlossen, Stand des zweiten Eintrags bei Palomar, Pull Request 249, Vermerke an den Punkten 9, 14, 15, 17 und 18.
+
+**Nicht geändert:** Abschnitt 5 (mit Programm verglichen, bytegleich). Status aller Behauptungen. README, `ergebnisse/`, `pruefvermerke/`, alle Dateien unter `lean/` und alle Workflows.
+
+**Nachgesehen vom Chat außerhalb des Projekts** (kein Prüfurteil, ändert keinen Status):
+
+- Pull Request 249 (`stufe8` nach `main`, Kopf `5c19aa6`, 30 Dateien, keine davon `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md` oder `LOG.md`): Bau, Zweitlauf, Zweitlauf B-016 und Comparator enden auf dem Kopf mit success (Abfrage um etwa 19:53 UTC)
+- Zweiter Eintrag bei Palomar (3×2×7, Commit 5880fa6fa84c4462b3fe8c2f993aaf220c37ff89): von Justus selbst eingereicht. Nach seinen Bildschirmfotos: Prüfung bestanden um 16:00:47 UTC, automatische Durchsicht ohne Beanstandung um 16:42:30 UTC, Registrierung beantragt um 16:56:34 UTC. In `https://data.palomar-registry.org/recent.json` stand der Eintrag um etwa 19:53 UTC noch nicht. Die neueste Kennung dort war PALOMAR-2026-11-29-000106 von 18:31:05 UTC. Eine Kennung für 3×2×7 gibt es im Repo deshalb noch nicht
+
+**Offen bei Justus:** Merge von Pull Request 249. Startnachricht für Stufe 9, sobald der Entwurf zum dritten Eintrag als Pull Request vorliegt.
