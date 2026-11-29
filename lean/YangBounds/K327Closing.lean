@@ -63,7 +63,7 @@ theorem closing_aVec_mul_mem_wP (v : Fin r → K) {F : MvPolynomial (Fin 2) K}
 /-- `deg(Σ_k ψ_{ik}·a_k) ≤ 2` for `deg ψ_{ik} ≤ 1` (with `a_0 = 1`). -/
 theorem closing_totalDegree_sum (ψ : Fin 3 → MvPolynomial (Fin 2) K)
     (hψ : ∀ k, (ψ k).totalDegree ≤ 1) : (∑ k, ψ k * Xa k).totalDegree ≤ 2 := by
-  refine (totalDegree_finset_sum _ _).trans (Finset.sup_le fun k _ => ?_)
+  refine (totalDegree_finsetSum _ _).trans (Finset.sup_le fun k _ => ?_)
   refine (totalDegree_mul _ _).trans ?_
   have hX : (Xa k : MvPolynomial (Fin 2) K).totalDegree ≤ 1 := by
     fin_cases k <;> simp [Xa, totalDegree_X]
