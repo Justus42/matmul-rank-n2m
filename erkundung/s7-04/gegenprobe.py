@@ -84,7 +84,7 @@ def T(mat):
 # u is n x k, v is k x m, w is n x m (NOT transposed), C[i][l] += w[i][l]*a*b.
 
 
-def tensor_ok(dims, prods):
+def tensor_ok(dims, prods, p=None):
     """Internal quick test (only used to pick the orientation of a source
     format; the decision on correctness is the project checker's)."""
     n, k, m = dims
@@ -98,6 +98,8 @@ def tensor_ok(dims, prods):
                 for c in W:
                     key = (a[0], a[1], b[0], b[1], c[0], c[1])
                     acc[key] = acc.get(key, 0) + a[2] * b[2] * c[2]
+    if p:
+        acc = {key: val % p for key, val in acc.items()}
     for key, val in acc.items():
         i, j, j2, l, i2, l2 = key
         want = 1 if (i == i2 and j == j2 and l == l2) else 0
@@ -120,7 +122,9 @@ def tr(dims, prods):
 
 
 def to_32m(dims, prods):
-    """Return (scheme for <3,2,m>, description of the permutation)."""
+    """Return all (scheme for <3,2,m>, description of the permutation).
+    For m = 2 and m = 3 there are two embeddings that differ in which
+    factor of the source becomes alpha; both are returned."""
     cands = []
     d, p = dims, prods
     for t in range(2):
@@ -128,10 +132,7 @@ def to_32m(dims, prods):
             cands.append((d, p, ("T" if t else "") + "C" * c))
             d, p = cyc(d, p)
         d, p = tr(dims, prods)
-    for d, p, how in cands:
-        if d[0] == 3 and d[1] == 2:
-            return d, p, how or "id"
-    return None
+    return [(d, p, how or "id") for d, p, how in cands if d[0] == 3 and d[1] == 2]
 
 
 # ---------------------------------------------------------------- readers
@@ -169,11 +170,26 @@ def resolve_fresh(base_count, fresh, items):
     return res
 
 
+class Skip(Exception):
+    pass
+
+
 def read_perminov(path):
+    """Perminov format; also used for the catalogue of Lacelle (same keys,
+    entries may be strings "a/b", extra keys 'fields' and 'commutative')."""
     d = json.load(open(path))
+    if "u" not in d:
+        raise Skip("keine Koeffizienten in der Datei (nur Abstammung: " + str(d.get("lineage_compact", ""))[:60] + ")")
+    if d.get("commutative"):
+        raise Skip("kommutatives Verfahren (nicht bilinear)")
     n1, n2, n3 = d["n"]
     R = d["m"]
     ring = "GF(2)" if d.get("z2") else None
+    if "fields" in d and "Q" not in d["fields"] and "Z" not in d["fields"]:
+        if d["fields"] == ["F2"]:
+            ring = "GF(2)"
+        else:
+            raise Skip("Koerper " + ",".join(d["fields"]))
     if "u_fresh" in d:
         U = resolve_fresh(n1 * n2, d["u_fresh"], d["u"])
         V = resolve_fresh(n2 * n3, d["v_fresh"], d["v"])
@@ -194,9 +210,7 @@ def read_perminov(path):
             v = mat(V[r], n2, n3)
             w = mat(Wflat[r], n1, n3) if orient == "n1xn3" else T(mat(Wflat[r], n3, n1))
             prods.append((u, v, w))
-        if ring == "GF(2)":
-            return (n1, n2, n3), prods, ring, "w " + orient + " (GF(2), Richtung ungeprueft)"
-        if tensor_ok((n1, n2, n3), prods):
+        if tensor_ok((n1, n2, n3), prods, 2 if ring == "GF(2)" else None):
             return (n1, n2, n3), prods, ring, "w " + orient
     raise ValueError("no orientation of w fits: " + path)
 
@@ -302,6 +316,20 @@ def profile(prods):
         key = (rank_q(p[0]), rank_q(p[1]))
         joint[key] = joint.get(key, 0) + 1
     out["joint"] = joint
+    # rank-2 alpha_t up to a non-zero scalar factor (over Q): number of classes
+    # and the multiset of class sizes
+    classes = {}
+    for p in prods:
+        if rank_q(p[0]) != 2:
+            continue
+        flat = [Fraction(x) for r in p[0] for x in r]
+        lead = next(x for x in flat if x != 0)
+        key = tuple(x / lead for x in flat)
+        classes[key] = classes.get(key, 0) + 1
+    sizes = {}
+    for v in classes.values():
+        sizes[v] = sizes.get(v, 0) + 1
+    out["a2cls"] = f"{len(classes)} Klassen, Groessen " + hist_str(sizes) if classes else "-"
     return out
 
 
@@ -331,40 +359,47 @@ def main():
             jobs.append(("repo", os.path.join(repo, "verfahren", f), f"verfahren/{f}", read_project))
     for rel in open(os.path.join(data, "perm_liste.txt")).read().split():
         jobs.append(("perm", os.path.join(data, "perm", rel), "Perminov " + rel, read_perminov))
+    if os.path.exists(os.path.join(data, "lac_liste.txt")):
+        for rel in open(os.path.join(data, "lac_liste.txt")).read().split():
+            jobs.append(("lac", os.path.join(data, "lac", rel), "Lacelle " + rel, read_perminov))
     for f in sorted(os.listdir(os.path.join(data, "lille"))):
         if f.endswith("_tensor.mpl"):
             jobs.append(("lille", os.path.join(data, "lille", f), "FMM-Lille " + f, read_lille))
 
     print("\t".join(["quelle", "sha256_quelle", "format_quelle", "m", "laenge", "umformung", "ring",
                      "pruefer", "alpha_Q", "beta_Q", "w_Q", "alpha_F2", "alpha_F3", "beta_F2", "beta_F3",
-                     "alpha_beta_Q"]))
+                     "alpha_beta_Q", "alpha_rang2_klassen_Q"]))
     for kind, path, label, reader in jobs:
         sha = hashlib.sha256(open(path, "rb").read()).hexdigest()
         try:
             dims, prods, ring, how_read = reader(path)
+        except Skip as e:
+            print("\t".join([label, sha, "uebersprungen: " + str(e), "-", "-", "-", "-", "NICHT GEPRUEFT"]), flush=True)
+            continue
         except Parametric as e:
             print("\t".join([label, sha, "parametrisch (Eintrag " + str(e)[:40] + ")", "-", "-",
                              "-", "-", "NICHT GEPRUEFT (Pruefprogramm kennt keine Parameter)"]), flush=True)
             continue
-        conv = to_32m(dims, prods)
-        if conv is None:
+        convs = to_32m(dims, prods)
+        if not convs:
             print("\t".join([label, sha, "x".join(map(str, dims)), "-", str(len(prods)), "kein 3x2xm", "", "", ""]))
             continue
-        d, p, how = conv
-        short = short_name(kind, os.path.basename(path))
-        jpath, ring = write_project(outdir, short, d, p, ring, label)
-        res = subprocess.run([sys.executable, "-I", checker, jpath], capture_output=True, text=True)
-        first = res.stdout.splitlines()[0] if res.stdout else "(keine Ausgabe)"
-        verdict = first.split()[0]
-        row = [label, sha, "x".join(map(str, dims)) + " (" + how_read + ")", str(d[2]), str(len(p)), how, ring,
-               verdict + f" (rc={res.returncode})"]
-        if verdict == "ANGENOMMEN":
-            pr = profile(p)
-            row += [hist_str(pr[("a", "Q")]), hist_str(pr[("b", "Q")]), hist_str(pr[("c", "Q")]),
-                    hist_str(pr[("a", "F2")]), hist_str(pr[("a", "F3")]),
-                    hist_str(pr[("b", "F2")]), hist_str(pr[("b", "F3")]),
-                    hist_str({f"{k[0]}{k[1]}": v for k, v in pr["joint"].items()})]
-        print("\t".join(row), flush=True)
+        for e, (d, p, how) in enumerate(convs):
+            short = short_name(kind, os.path.basename(path)) + (f"-e{e + 1}" if len(convs) > 1 else "")
+            jpath, ring_e = write_project(outdir, short, d, p, ring, label)
+            res = subprocess.run([sys.executable, "-I", checker, jpath], capture_output=True, text=True)
+            first = res.stdout.splitlines()[0] if res.stdout else "(keine Ausgabe)"
+            verdict = first.split()[0]
+            row = [label + (f" [Einbettung {e + 1}]" if len(convs) > 1 else ""), sha,
+                   "x".join(map(str, dims)) + " (" + how_read + ")", str(d[2]), str(len(p)), how, ring_e,
+                   verdict + f" (rc={res.returncode})"]
+            if verdict == "ANGENOMMEN":
+                pr = profile(p)
+                row += [hist_str(pr[("a", "Q")]), hist_str(pr[("b", "Q")]), hist_str(pr[("c", "Q")]),
+                        hist_str(pr[("a", "F2")]), hist_str(pr[("a", "F3")]),
+                        hist_str(pr[("b", "F2")]), hist_str(pr[("b", "F3")]),
+                        hist_str({f"{k[0]}{k[1]}": v for k, v in pr["joint"].items()}), pr["a2cls"]]
+            print("\t".join(row), flush=True)
 
 
 if __name__ == "__main__":
