@@ -96,6 +96,9 @@ MAIN_THEOREMS = [
     ("Upper bound <3,2,7> <= 35, explicit algorithm B-020 (Upper3x2x7.lean)", "YangBounds.Upper3x2x7.rank_three_two_seven_le_35"),
     # S8-01: stage 8, gate item 1, the dimension bound (star) for K'' (abstract form).
     ("Stage 8, dimension bound (star) for K'' (S8KppDimBound.lean)", "YangBounds.S8.kpp_dim_bound"),
+    # S8-05: stage 8, gate item 2, (star) applied to a scaled algorithm, and the check dim K'' = 21 for 7/34.
+    ("Stage 8, (star) for a scaled algorithm, general m, r (S8KppAnwendung.lean)", "YangBounds.S8.kpp_dim_bound_alg"),
+    ("Stage 8, check dim K'' = 21 for <3,2,7>, length 34, without shape_e3/shape_e2 (S8KppAnwendung.lean)", "YangBounds.S8.kpp_finrank_eq_21"),
 ]
 # S6-04: one row per statement G-01 to G-32 of the stage-6 skeleton for <3,2,7>
 # (lean/prosa/s6_327_bauplan.md, Section 3; report lean/prosa/s6_04_geruest.md).

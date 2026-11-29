@@ -14,5 +14,6 @@ public import YangBounds.Transponiert444
 public import YangBounds.LemmaZ444
 public import YangBounds.LemmaK444
 public import YangBounds.S8KppDimBound
+public import YangBounds.S8KppAnwendung
 
 @[expose] public section
