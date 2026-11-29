@@ -1,0 +1,111 @@
+Schritt 4 — Frage 3 (Teil 2): Antwort, Hindernisse und Reichweite des
+G-Mechanismus
+Antwort auf Frage 3: Nein — ich sehe keinen Weg, eine allgemeine obere Schranke für \eta
+oder direkt für e bei kurzen Verfahren (r < 5m) zu beweisen (weder \eta = 0, noch \eta \le C
+\cdot (r - \lceil(24m+2)/5\rceil) + C', noch eine \eta-freie Schranke für e).
+
+1. Gegenbeispiele nahe 5m und Stand bei r \le 5m
+
+  ●​ Nahe 5m von oben (r = 5m + 1 und r = 5m + t) [bewiesen]: Die in Schritt 3 konstruierte
+     direkte Summe V = V_1 \oplus V_2(c) über \mathbb{C} (aus einem normalisierten
+     Verfahren V_1 der Länge 5(m-1) für \langle 3, 2, m-1 \rangle und einer generischen
+     Variante V_2(c) des 6-Verfahrens aus Teil B über P_c(X) = X^6 - X - c) liefert bereits bei
+     Länge r = 5m + 1 ein Verfahren mit (SC), (SN2), (FE) und \eta = \eta_1 + 1 \ge 1. Hat V_1
+     wie die Vergleichsverfahren in Teil C/D die Invarianten \delta_1 = e_1 = \eta_1 = 0 (dort
+     modulo p beobachtet für m - 1 \in \{3, 5, 6, 7, 10\}) [aus der Datei, Teil C 3.2 und Teil D
+     4.3], so gilt bei r = 5m + 1 sogar \delta = 2, \eta = 1 und e = 6 > 2\delta = 4 (und mit t
+     Blöcken bei r = 5m + t entsprechend \eta = t, \delta = 2t, e = 6t = 3\delta).
+  ●​ Bei r < 5m: Ein explizites Gegenbeispiel unterhalb von 5m ist nach heutigem Stand nicht
+     verfügbar, weil die beste bekannte obere Schranke für R_K(\langle 3, 2, m \rangle) selbst
+     5m beträgt (Hopcroft und Kerr) [aus der Datei, Abschnitt 1] — schon die Existenz
+     irgendeines Verfahrens mit r < 5m ist offen.
+  ●​ Bei r = 5m: Auch bei r = 5m ist mir kein Gegenbeispiel mit \eta > 0 bekannt; alle sieben
+     nachgerechneten Verfahren in Teil C haben \eta = 0 und e = \delta [aus der Datei, Teil C
+     3.2]. Die direkte Summenkonstruktion mit V_2(c) trägt bei r = 5m nicht, da der Restblock
+     bereits Länge 5(m - 1) - 1 < 5(m - 1) bräuchte.
+
+2. Woran alle drei Ansätze genau scheitern
+
+A. Scheitern von „\eta = 0“ und „\eta \le C \cdot (r - \lceil(24m+2)/5\rceil) + C'“
+(Erzeugerzahl vs. Moduldimension)
+Aus den in Schritt 3, Abschnitt 1A bewiesenen Identitäten erhält man für das bislang stärkste
+allgemeine Hilfsresultat das folgende Teilergebnis [bewiesen]:
+Satz (G-Kodimension). Für jeden Körper K, alle m \ge 1, r \ge 0 und jedes Verfahren V der
+Länge r für \langle 3, 2, m \rangle mit (SC) sei G := K' \oplus \Theta(\delta(f_0(N)^3)) und
+K''_{(1)} := K'' \cap a_1^{-1} K'' \cap a_2^{-1} K''. Dann gilt G \subseteq K''_{(1)} \subseteq K''
+und
+\dim(K'' / K''_{(1)}) \le \dim(K'' / G) = \bigl(\Delta - (n - s)\bigr) + (\delta - \gamma),
+wobei \gamma = (r - 4m) - \operatorname{rk} L \ge 0 und \delta \ge \gamma ist. Gilt zusätzlich
+(SN2) und r < 5m, so folgt
+\dim(K'' / K''_{(1)}) \le \dim(K'' / G) \le 5r - 24m - 2.
+Dieses Resultat erklärt exakt, warum der Gleichheitsfall m = 5k + 2, r = 24k + 10 (5r - 24m - 2 =
+0) sofort \dim(K'' / G) = 0 und damit \eta = 0 erzwingt — und zeigt zugleich präzise, wo die
+Methode abbricht, sobald 5r - 24m - 2 \ge 1 ist:
+   ●​ Wählt man ein Komplement K'' = G \oplus R mit \dim R = \dim(K'' / G) \le 5r - 24m - 2, so
+       ist M = K'' + \mathcal{A} \cdot R. Die obige Schranke kontrolliert die Anzahl der
+     \mathcal{A}-Erzeuger von M / K'' und den ersten Multiplikationsschritt (\dim((K'' + a_1 K''
+     + a_2 K'') / K'') \le 2\dim(K'' / G)), liefert aber keine obere Schranke für die Dimension des
+     erzeugten \mathcal{A}-Moduls \mathcal{A} \cdot R (und damit für \eta).
+  ●​ Konkreter Prüfstein am kleinstmöglichen Überschuss 5r - 24m - 2 = 1 (m = 5k + 3, r
+     = 24k + 15, k \ge 1) [bewiesen]: Hier ist r = \lceil(24m + 2)/5\rceil, q = 4k + 3, \dim K' = 9k
+     + 6 und 3m = 15k + 9. Die allgemeinen Ungleichungen (G) (h \le l - 2k), l \le q (n \ge 3k
+     \ge 3), Lemma I (l + 2 \le 2h), Lemma H (s \ge n - \Delta) und Lemma B (s \le n - 2 für s >
+     0) [aus der Datei, Teil F, K-13 bis K-17] lassen genau drei Restfälle zu (für k = 1, also m
+     = 8, r = 39, sind das exakt die drei Fälle aus Teil D, 5.1):
+        1.​ Fall 1 (l = 4k + 2, h = 2k + 2, n = 3k + 1, \Delta = 2, s = 3k - 1): Hier ist \gamma =
+            1, nach (\star) gilt \delta \le 3(9k+6) + (3k+1) - 6(5k+3) = 1, zusammen mit \delta \ge
+            \gamma = 1 also \delta = 1. Da \Delta - (n - s) = 0 und \delta - \gamma = 0, folgt
+            \dim(K''/G) = 0, also \eta = 0. Teil B gibt e \le 2\delta = 2, und die Verschärfung aus
+            Teil A (s \le 2e) ergibt 3k - 1 \le 4, also k \le 1. Für alle k \ge 2 ist Fall 1 vollständig
+            ausgeschlossen!
+        2.​ Fall 2a (l = 4k + 3, h = 2k + 3, n = 3k, \Delta = 3, s = 3k - 3): Hier ist \gamma = 0,
+            nach (\star) gilt \delta \le 3(9k+6) + 3k - 6(5k+3) = 0, also \delta = 0. Wegen \Delta -
+            (n - s) = 0 folgt wieder \dim(K''/G) = 0, also \eta = 0. Teil B gibt e \le 0, also e = 0,
+            und Teil A gibt 3k - 3 \le 0, also k \le 1. Auch Fall 2a ist für alle k \ge 2 vollständig
+            ausgeschlossen!
+        3.​ Fall 2b (l = 4k + 3, h = 2k + 3, n = 3k, \Delta = 3, s = 3k - 2): Hier ist \delta =
+            \gamma = 0, aber \Delta - (n - s) = 1, also \dim(K''/G) = 1: K'' = G \oplus K \cdot x^*
+            für einen einzigen Vektor x^* = \Theta(j^*) \in K^\Omega, und M = K' + K^\Omega
+            (wegen x^* \in K^\Omega und K^\Omega \subseteq M aus (FE)).
+               ■​ Aus den Faseridentitäten (Schritt 3, Abschnitt 1B) folgt wegen \varepsilon_M
+                   = 0 zwar \eta = D_Y(M) + d_1 und e = D_Y(M) + 2d_1, aus Teil A und Teil B
+                   aber nur 3k - 2 \le 2e \le 4\eta, also eine untere Schranke \eta \ge
+                   \lceil(3k-2)/4\rceil.
+               ■​ Für beliebiges k \ge 1 ist dagegen das folgende Zahltupel mit sämtlichen
+                   bekannten linearen und Faser-Relationen (einschließlich \dim(K''/G) = 1,
+                   \delta = 0, s \le 2e, e \le 2\eta, K'' = K' \oplus \Theta(J^3_0), M = K' +
+                   K^\Omega) verträglich: d_1 = 0, \quad \eta = e = D_Y(M) = 3k, \quad
+                   \vert{}\Omega\vert{} = 9k + 3, \quad \vert{}Y\vert{} = 15k + 12, \quad \dim M =
+                   18k + 9 \le r, \quad \dim(M\vert{}_Y) = 9k + 6 = \dim K' (realisierbar z. B. mit
+                   6k + 6 Y-Fasern der Größe (\vert{}T_\xi\vert{}, d_\xi) = (2, 1) und 3k Y-Fasern
+                   der Größe (1, 1)).
+               ■​ Genau hier scheitern die ersten beiden Stoßrichtungen: Schon bei r -
+                   \lceil(24m+2)/5\rceil = 0 und einem einzigen Erzeuger x^* \in K^\Omega fehlt
+                   jedes algebraische Argument, das den Grad bzw. die Trägergröße des
+                   zyklischen Moduls \mathcal{A} \cdot x^* modulo K'' kontrolliert.
+B. Scheitern einer direkten Schranke für e ohne \eta
+  ●​ Da e = 2(r - 3m) - \vert{}Y\vert{} = \vert{}\Omega\vert{} - (6m - r) gilt, ist eine obere
+     Schranke für e gleichbedeutend mit einer unteren Schranke für \vert{}Y\vert{}, die
+     Anzahl der Rang-1-Formen \alpha_t.
+  ●​ Die bisherigen Methoden (Abflachung sowie Injektivität von \Theta : J^3_0 \to K^\Omega,
+     Teil D, 4.1) erzwingen genau die umgekehrte Richtung, nämlich \vert{}\Omega\vert{} \ge
+     6m - r bzw. e \ge 0 [aus der Datei, Teil D 4.1].
+  ●​ Die Zerlegung K^r = K'' + b_0 K' allein liefert ohne Übergang zum \mathcal{A}-Modul M
+      unter (SC) nur \dim\{u \in K' : b_0 u \in K''\} = \delta und die in Schritt 3 gezeigte Identität e
+      = \delta + \eta_\Omega + d_1 - \varepsilon_{K''} \qquad \text{mit } \eta_\Omega :=
+      \dim\bigl(K^\Omega / (K^\Omega \cap K'')\bigr) \le \eta. Solange nicht geklärt ist, warum
+      K^\Omega \subseteq K'' (also \eta_\Omega = 0) gelten sollte, kann die zwischen den
+      \Omega-Fasern variierende Funktion b_0 den Raum K' aus K'' herausschieben (wie im
+      6m-Beispiel aus Teil B, wo K'' \subsetneq K^\Omega und e = 3\delta ist) [aus der Datei,
+      Teil B 1]. Ein direkter Weg zu einer oberen Schranke für e ohne Kontrolle von \eta (oder
+      zumindest \eta_\Omega) ist daher nicht sichtbar.
+
+3. Konkretes Fazit für den offenen Mechanismus
+
+Während eine allgemeine Schranke für \eta oder e bei r < 5m nicht in Sicht ist, zeigt der Satz
+über die G-Kodimension einen präzisen, kleinen Restengpass: Für die nächste Restklasse m
+= 5k + 3, r = 24k + 15 (k \ge 2) sind zwei von drei Restfällen bereits ohne jede Annahme über
+\eta widerlegt, und die gesamte offene Stelle reduziert sich dort auf den einzigen
+1-Erzeuger-Fall 2b (\dim(K''/G) = 1, \delta = 0, M = K' + K^\Omega).
+(Ich warte auf dein „weiter“ für Schritt 5.)
+

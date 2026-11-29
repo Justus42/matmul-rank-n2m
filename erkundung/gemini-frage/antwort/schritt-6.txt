@@ -1,0 +1,327 @@
+In Teil A fehlt die Definition von D_N, doch unter der naheliegenden Festlegung D_N := f_0(N)
+(oder J \cap a_1^{-1} J) folgen sämtliche vier Beweisschritte sowie die Verschärfung auf \dim
+V_0 \le 2e allein aus (SC) ohne einen echten Beweisfehler [bewiesen]. In Teil B sind sowohl
+das Gegenbeispiel der Länge 6m mit e = 6m und \delta = 2m als auch die unter (SC) und (FE)
+geltende Schranke e \le 2\delta + 2\eta vollständig korrekt [bewiesen]. Für Frage 3 sehe ich
+keinen Weg zu einer allgemeinen Schranke für \eta oder e bei kurzen Verfahren (r < 5m), denn
+schon bei r \le 5m + 1 erzwingt eine direkte Summe \eta \ge 1, und das stärkste allgemeine
+Hilfsmittel \dim(K''/G) \le 5r - 24m - 2 kontrolliert nur die Erzeugerzahl von M/K'', nicht aber die
+Dimension eines zyklischen Moduls \mathcal{A} \cdot x^* [bewiesen]. Dennoch schließt dieses
+G-Argument zusammen mit der Verschärfung \dim V_0 \le 2e für die nächste Restklasse m = 5k
++ 3 bei r = 24k + 15 (k \ge 2) bereits zwei von drei Yang-Restfällen vollständig aus und engt die
+offene Stelle auf einen einzigen Ein-Erzeuger-Fall mit \dim(K''/G) = 1 ein [bewiesen]. Als
+aussichtsreichste Erweiterungen des Lean-Satzes schlage ich erstens diesen verbleibenden
+Ein-Erzeuger-Fall für m = 5k + 3 (k \ge 2) und zweitens die horizontale Übertragung des Kerns
+samt Koszul-Schranke (\star)_4 auf \langle 4, 2, m \rangle vor [vermutet].
+
+Frage 1: Prüfung des Lemmas und der Verschärfung
+in Teil A
+Fehlende Definitionen und Schreibweisen
+  ●​ D_N (Teil A, Schritte 2–4 und Verschärfung) — kann ich nicht beurteilen, weil eine
+     Definition fehlt: Das Symbol D_N ist in der gesamten Datei nicht definiert [aus der
+     Datei, Abschnitt 2 und Teile A–F]. Formal sind die Schritte 2–4 und die Verschärfung
+     ohne Festlegung von D_N unvollständig. Für den Beweis werden genau die
+     Eigenschaften V_0 \subseteq D_N, a_1 V_0 \subseteq D_N und D_N \subseteq J \cap
+     a_1^{-1} J gebraucht [bewiesen]. Beide naheliegenden Festlegungen — D_N := f_0(N) =
+     J \cap a_1^{-1} J \cap a_2^{-1} J oder D_N := J \cap a_1^{-1} J — erfüllen diese
+     Bedingungen allein unter (SC), weil nach Teil E, 0-b (iv) V_0 = f_0(\widehat S) = \{g \in
+     f_0(N) : a_1 g, a_2 g \in f_0(N)\} gilt [aus der Datei, Teil E 0-b]. Im Folgenden wird D_N
+     := f_0(N) gesetzt (für D_N := J \cap a_1^{-1} J gilt alles wörtlich ebenso).
+  ●​ Weitere knappe Kurzzeichen in Teil A: p in Schritt 1 ist nicht definiert und meint \dim K'
+     = r - 3m (Abschnitt 2 schreibt e := 2\dim K' - \vert{}Y\vert{}); \mathrm{pr}_1 in Schritt 3
+     meint die Projektion D \to K', (u, t) \mapsto u; der erste Punkt in G \cdot F(a \cdot v)
+     (Verschärfung) steht für die Verkettung G(F(a \cdot v)), nicht für das komponentenweise
+     Produkt [aus der Datei, Abschnitt 2, Teil A, Teil F 0].
+
+Schrittweise Prüfung (keine Stelle vom Typ „folgt nicht“)
+  1.​ Schritt 1 (Dimension von D und Surjektivität) — folgt, ist aber knapp begründet.
+      [bewiesen] Betrachte die K-lineare Abbildung \Phi_1 : K' \times K' \to K^Y, (u, t) \mapsto
+      (b_0 u - t)\vert{}_Y, deren Kern D ist. Zu beliebigem y \in K^Y wähle eine Fortsetzung x \in
+      K^r. Nach Brent (D) und J = \operatorname{span}\{q_k\} gilt K^r = K' + b_0 J + b_1 J +
+      b_2 J [aus der Datei, Teil E 0-b (i), 0-c; Teil F K-22 (D)]. Schreibe x = x' + b_0 j_0 + b_1
+      j_1 + b_2 j_2 mit x' \in K' und j_0, j_1, j_2 \in J. Unter (SC) gilt a_0 = 1, jedes \alpha_t hat
+      Rang 1 oder 2, und auf Y gilt c_1\vert{}_Y = c_2\vert{}_Y = 0 [aus der Datei, Teil E 0-a;
+    Teil F K-33 (i)], also b_i\vert{}_Y = (b_0 a_i)\vert{}_Y für i = 0, 1, 2. Setze u := j_0 + a_1
+    j_1 + a_2 j_2 und t := -x'. Nach Brent (A) gilt a_i j_i \in K' für i = 0, 1, 2 [aus der Datei, Teil
+    E 0-c; Teil F K-22 (A)], somit u, t \in K' und (b_0 u - t)\vert{}_Y = (b_0 j_0 + b_0 a_1 j_1 +
+    b_0 a_2 j_2 + x')\vert{}_Y = (x' + b_0 j_0 + b_1 j_1 + b_2 j_2)\vert{}_Y = x\vert{}_Y = y.
+    Folglich ist \Phi_1 surjektiv (auch für Y = \emptyset), und mit \dim K' = r - 3m [aus der
+    Datei, Teil E 0-b (ii); Teil F K-7 (T3)] liefert der Rangsatz \dim D = 2\dim K' -
+    \vert{}Y\vert{}. Wegen \{1, \dots, r\} = Y \sqcup \Omega gilt zudem \sum_{t=1}^r
+    \operatorname{rk}\alpha_t - 6m = \vert{}Y\vert{} + 2(r - \vert{}Y\vert{}) - 6m = 2(r - 3m) -
+    \vert{}Y\vert{} = 2\dim K' - \vert{}Y\vert{} = e.
+2.​ Schritt 2 (u(h), t(h) \in K' und b u(h) - t(h) \in E) — ohne Definition von D_N nicht
+    beurteilbar; unter D_N = f_0(N): folgt, ist aber knapp begründet. [bewiesen] Unter
+    (SC) sind q_1, \dots, q_m linear unabhängig und bilden eine Basis von J [aus der Datei,
+    Teil E 0-b (i); Teil F K-21 (a)], also ist \pi : J \to K^r, q_k \mapsto p_k, wohldefiniert. Mit a
+    := a_1, b := b_0, c := c_1 liegen für h \in D_N sowohl h als auch ah in J. Einsetzen von
+    \pi(j) = \kappa(j) + bj [aus der Datei, Teil E 0-c; Teil F K-22] in u(h) := \pi(ah) - a\pi(h) +
+    ch ergibt u(h) = \bigl(\kappa(ah) + b a h\bigr) - a\bigl(\kappa(h) + b h\bigr) + c h =
+    \kappa(ah) + \bigl(c h - a\kappa(h)\bigr). Nach Teil E, 0-c (Teil F, K-22) liegen \kappa(ah)
+    und c_1 h - a_1\kappa(h) (Bedingung (C′)) in K', also u(h) \in K' [aus der Datei, Teil E
+    0-c; Teil F K-22]. Für t(h) := b_0 \pi(ah) - b_1 \pi(h) liegen beide Summanden nach Brent
+    (B) (b_i \pi(j) \in K' für j \in J) in K' [aus der Datei, Teil E 0-c; Teil F K-22 (B)], also t(h) \in
+    K'. Schließlich ergibt Ausmultiplizieren mit b_1 - ab = c: b u(h) - t(h) = b\pi(ah) - ab\pi(h) +
+    bch - b\pi(ah) + b_1\pi(h) = (b_1 - ab)\pi(h) + cbh = c\bigl(\pi(h) + bh\bigr). Wegen
+    c\vert{}_Y = 0 gilt (b u(h) - t(h))\vert{}_Y = 0, also (u(h), t(h)) \in D und c(\pi(h) + bh) \in E
+    := \{bu - t : (u, t) \in D\} mit \dim E \le \dim D = e.
+3.​ Schritt 3 (c^2 V_0 \subseteq c\,\mathrm{pr}_1 D + E + aE) — ohne Definition von
+    D_N nicht beurteilbar; unter D_N = f_0(N): folgt, ist aber knapp begründet.
+    [bewiesen] Für v \in V_0 liegen v und av in f_0(N) = D_N [aus der Datei, Teil E 0-b (iv)].
+    Einsetzen von u(v) = \pi(av) - a\pi(v) + cv ergibt c\,u(v) - c\bigl(\pi(av) + bav\bigr) +
+    a\,c\bigl(\pi(v) + bv\bigr) = \bigl(c\pi(av) - ac\pi(v) + c^2 v\bigr) - \bigl(c\pi(av) + abcv\bigr) +
+    \bigl(ac\pi(v) + abcv\bigr) = c^2 v. Nach Schritt 2 liegt c\,u(v) in c\,\mathrm{pr}_1 D,
+    -c(\pi(av) + bav) in E (mit h = av) und a\,c(\pi(v) + bv) in aE (mit h = v). Jeder der drei
+    Räume ist ein lineares Bild von D, also \dim(c^2 V_0) \le 3e.
+4.​ Schritt 4 (Injektivität von c^2\cdot auf V_0) — ohne Definition von D_N nicht
+    beurteilbar; unter D_N = f_0(N): folgt, ist aber knapp begründet. [bewiesen] Für h \in
+    D_N liegt j := (a_1 h, -h, 0) in J^3 und erfüllt j_0 + a_1 j_1 + a_2 j_2 = a_1 h - a_1 h = 0,
+    also j \in J^3_0 mit \Theta(j) = b_0 a_1 h - b_1 h = -c_1 h = -ch. Da \Theta auf J^3_0
+    injektiv ist [aus der Datei, Teil E 0-d (ii); Teil F K-25 (b), (d)], folgt aus ch = 0 direkt j = 0,
+    also h = 0. Weil K ein Körper (nullteilerfrei in jeder Charakteristik) ist, gilt
+    koordinatenweise c(t)^2 x(t) = 0 \iff c(t) x(t) = 0, also \ker(c^2 \cdot) = \ker(c \cdot). Auf
+    V_0 \subseteq D_N ist v \mapsto c^2 v daher injektiv und liefert \dim f_0(\widehat S) =
+    \dim V_0 = \dim(c^2 V_0) \le 3e.
+5.​ Behauptete Verschärfung (\dim V_0 \le 2e) — ohne Definition von D_N nicht
+    beurteilbar; unter D_N = f_0(N): folgt, ist aber knapp begründet. [bewiesen] Definiere
+    F : D_N \to D, h \mapsto (u(h), t(h)), sowie die beiden K-linearen Abbildungen G, H_1 : D
+    \to K^r durch G(u, t) := bu - t und H_1(u, t) := cu + aG(u, t) = b_1 u - at. Für v \in V_0 gilt
+    mit den Schritten 2 und 3 H_1(F(v)) - G(F(av)) = c\,u(v) + a\,c\bigl(\pi(v) + bv\bigr) -
+    c\bigl(\pi(av) + bav\bigr) = c^2 v. Daher liegt c^2 V_0 in H_1(D) + G(D), und es folgt \dim
+    V_0 = \dim(c^2 V_0) \le \dim H_1(D) + \dim G(D) \le 2\dim D = 2e.
+Prüfung der Voraussetzungen: Wird nur (SC) gebraucht?
+[bewiesen] Ja: Keine einzige Zutat — \dim K' = r - 3m, a_0 = 1 mit \operatorname{rk}\alpha_t
+\in \{1, 2\} und c_i\vert{}_Y = 0, Basis q_k von J und Wohldefiniertheit von \pi, die
+Charakterisierungen von f_0(N) und V_0, Brent (A)–(D) samt (C′), die Injektivität von \Theta auf
+J^3_0 sowie die Nullteilerfreiheit von K — benötigt (SN2), (FE), einen unendlichen Körper oder
+eine Charakteristikbedingung [aus der Datei, Teil E 0-a bis 0-d; Teil F K-7, K-21, K-22, K-25].
+
+Frage 2: Prüfung des Gegenbeispiels und der
+bedingten Schranke in Teil B
+Sowohl (a) als auch (b) in Teil B sind richtig [bewiesen].
+
+Prüfung von (a): Verfahren der Länge 6m über \mathbb{C}
+[bewiesen] Für m = 1 sei P(X) = X^6 - X - 1 \in \mathbb{C}[X], P'(X) = 6X^5 - 1. Eine
+gemeinsame Nullstelle t müsste t^5 = \frac{1}{6} und damit 0 = t \cdot \frac{1}{6} - t - 1 =
+-\frac{5}{6}t - 1, also t = -\frac{6}{5} erfüllen; wegen (-6/5)^5 = -7776/3125 \ne 1/6 hat P sechs
+paarweise verschiedene komplexe Nullstellen t mit P'(t) \ne 0. Mit u(X) = (X^2, X, 1)^{\mathsf T}
+und v(X) = (X^3, 1) sind die sechs Einträge von u(X)v(X) genau die Monome X^5, X^4, X^3
+(Spalte 0) und X^2, X, 1 (Spalte 1). Anwendung des Funktionals \lambda_A auf die
+Lagrange-Interpolationsformel f(X) = \sum_t f(t) \frac{P(X)}{P'(t)(X-t)} (\deg f \le 5) ergibt AB =
+\sum_t \alpha_t(A)\beta_t(B)C_t mit \alpha_t(A) = \lambda_A(P(X)/(X-t)), \beta_t(B) = v(t)B und
+C_t = u(t)/P'(t). Wegen t^6 = t + 1 gilt
+\frac{P(X)}{X - t} = X^5 + tX^4 + t^2 X^3 + t^3 X^2 + t^4 X + (t^5 - 1),
+also a(t) = (1, t, t^2)^{\mathsf T} und b(t) = (t^3, t^4, t^5 - 1)^{\mathsf T}. Daraus folgen:
+    ●​ (SC): a_0(t) = 1 für alle sechs t.
+    ●​ (FE): Die sechs Punkte \xi(t) = (t, t^2) sind paarweise verschieden.
+    ●​ Ränge: c_1(t) = 0 und c_2(t) = -1 \ne 0, also \operatorname{rk}\alpha_t = 2 für alle t, Y =
+       \emptyset, \vert{}\Omega\vert{} = 6.
+    ●​ (SN2): Für B = (B_0, B_1)^{\mathsf T} \ne 0 hat \beta_t(B) = B_0 t^3 + B_1 höchstens
+       drei Nullstellen, ist also an mindestens drei Stellen t ungleich null; dort sind die
+       Auswertungsvektoren von 1, t, t^2 nach Vandermonde linear unabhängig.
+    ●​ Invarianten (m = 1): Mit E_j := \{(f(t))_t : \deg f \le j\} (\dim E_j = j + 1 für j \le 5) gibt der
+       Koeffizient von X^5 in der Lagrange-Formel \sum_t f(t)/P'(t) = 0 für \deg f \le 4. Folglich gilt
+       E_2 \subseteq K'; wegen \dim K' = 6 - 3 = 3 = \dim E_2 ist K' = E_2, K'' = E_2 + X E_2 +
+       X^2 E_2 = E_4 (\dim K'' = 5) und M = \mathbb{C}[X]E_2 = E_5 = \mathbb{C}^6 (\dim M =
+       6). Also r = 6, e = 6, \delta = 2, \eta = 1.
+Für beliebiges m \ge 1 wird das Verfahren unabhängig auf jede der m Spalten von B
+angewandt: \tilde\alpha_{(k,t)} := \alpha_t, \tilde\beta_{(k,t)}(B) := v(t)B^{(k)}, \tilde C_{(k,t)} :=
+C_t e_k^{\mathsf T} (1 \le k \le m). Die Bedingungen (SC) und (FE) bleiben erhalten (gleiche
+a-Punkte bedeuten gleiches t, also identische \alpha_t), ebenso (SN2) (eine von 0 verschiedene
+Spalte von B prüft (SN2) im zugehörigen Block). Da W und die Multiplikation mit a_1, a_2
+blockweise wirken, gilt K' = E_2^m, K'' = E_4^m, M = \mathbb{C}^{6m}, also r = 6m, e = 6m,
+\delta = 2m, \eta = m. Damit ist e \le 2\delta im Allgemeinen falsch, und jede universelle
+Schranke e \le c\delta + c' erfordert c \ge 3.
+
+Prüfung von (b): e \le 2\delta + 2\eta unter (SC) und (FE)
+[bewiesen] Sei K ein beliebiger Körper, V ein Verfahren der Länge r für \langle 3, 2, m \rangle
+mit (SC) und (FE), M := K[a_1, a_2]K' und \eta := \dim M - \dim K'' \ge 0. Nach Teil E, 0-d (i) gilt
+unter (SC) allein K^r = K'' + b_0 K' [aus der Datei, Teil E 0-d (i); Teil F K-24], also K^r = M +
+b_0 M. Da \Pi endlich ist, zerfällt der \mathcal{A}-Modul M nach K-2 und K-6 (ii) in M =
+\bigoplus_{\xi \in \Pi} M_\xi mit M_\xi = \chi_\xi M = M \cap K^{T_\xi} [aus der Datei, Teil F K-2,
+K-6 (ii)]. Multiplikation von K^r = M + b_0 M mit \chi_\xi liefert K^{T_\xi} = M_\xi + b_0 M_\xi,
+also |T_\xi| \le 2\dim M_\xi und ganzzahlig 2(|T_\xi| - \dim M_\xi) \le |T_\xi|. Unter (SC) und (FE)
+liegt jede Faser ganz in Y oder ganz in \Omega, und auf jeder \Omega-Faser ist \alpha_t und
+damit b_0 konstant [aus der Datei, Teil E 0-a, 1.1; Teil F K-35 Schritt 1], sodass dort b_0
+M_\xi \subseteq M_\xi, also K^{T_\xi} = M_\xi und |T_\xi| - \dim M_\xi = 0 gilt. Summation über
+alle Fasern ergibt (in jeder Charakteristik)
+2(r - \dim M) = \sum_{\xi \in \Pi} 2\bigl(|T_\xi| - \dim M_\xi\bigr) = \sum_{T_\xi \subseteq Y}
+2\bigl(|T_\xi| - \dim M_\xi\bigr) \le |Y|.
+Mit \dim K' = r - 3m, e = 2(r - 3m) - |Y| und \dim M = 3m + \delta + \eta folgt e \le 2(\dim M - 3m)
+= 2\delta + 2\eta.
+(Zusatz zu Teil B, Abschnitt 2 [bewiesen]: Die dortige Herleitung von r \ge \lceil((24T - 9)m + 2T
+- 4)/(5T - 2)\rceil aus s \le T\delta für T \ge 2 stimmt; mit der in Frage 1 bewiesenen
+Verschärfung s \le 2e ergibt hypothetisches e \le 2\delta statt T = 6 sogar T = 4, also r \ge
+\lceil(87m + 4)/18\rceil \approx 4{,}833\,m.)
+
+Frage 3: Die offene Stelle (\eta bzw. e für kurze
+Verfahren)
+Antwort: Ich sehe keinen Weg, eine allgemeine obere Schranke für \eta oder direkt für e bei
+kurzen Verfahren (r < 5m) zu beweisen (weder \eta = 0, noch \eta \le C \cdot (r -
+\lceil(24m+2)/5\rceil) + C', noch eine \eta-freie Schranke für e).
+
+1. Gegenbeispiel nahe 5m (r \le 5m + 1)
+[bewiesen] Sei m \ge 3 und V_1 ein Verfahren der Länge r_1 \le 5(m - 1) für \langle 3, 2, m - 1
+\rangle über \mathbb{C} mit (SC), (SN2), (FE) (existiert nach Hopcroft–Kerr für r \le 5(m - 1),
+Streichen eventueller Nullformen nach K-9 und Normalisierung nach Teil E, Glied 1a [aus der
+Datei, Abschnitt 1, Teil E Glied 1a, Teil F K-9]). Für c \in \mathbb{C} sei P_c(X) := X^6 - X - c.
+Gemeinsame Nullstellen von P_c und P_c'(X) = 6X^5 - 1 schließen höchstens fünf Werte von c
+aus (t^5 = 1/6, c = -5t/6); jeder a-Punkt \xi_1(j) = (a_1^{(1)}(j), a_2^{(1)}(j)) von V_1 schließt über
+c = (a_1^{(1)}(j))^6 - a_1^{(1)}(j) höchstens einen weiteren Wert von c aus. Für jedes c \in
+\mathbb{C} außerhalb dieser endlichen Ausnahmemenge liefert die Konstruktion aus Frage 2
+mit P_c statt P ein Verfahren V_2(c) der Länge 6 für \langle 3, 2, 1 \rangle über \mathbb{C} mit
+(SC), (SN2), (FE), \delta_2 = 2, e_2 = 6, \eta_2 = 1, dessen sechs a-Punkte (t, t^2) paarweise
+verschieden und zu denen von V_1 disjunkt sind. Die spaltenweise direkte Summe V := V_1
+\oplus V_2(c) hat Länge r = r_1 + 6 \le 5m + 1, erfüllt (SC), (SN2) und (FE) und besitzt wegen
+der blockweisen Wirkung von W und a_1, a_2 die Invarianten
+\delta = \delta_1 + 2, \qquad e = e_1 + 6, \qquad \eta = \eta_1 + 1 \ge 1.
+Erfüllt V_1 zusätzlich \delta_1 = e_1 = \eta_1 = 0 (wie bei den Vergleichsverfahren in Teil C, 3.2
+und Teil D, 4.3 über \mathrm{GF}(p) für m - 1 \in \{3, 5, 6, 7, 10\} beobachtet [aus der Datei,
+Teil C 3.2, Teil D 4.3]), so entsteht bei r = 5m + 1 sogar e = 6 > 2\delta = 4 (und mit t Kopien bei
+r = 5m + t entsprechend \eta = t, \delta = 2t, e = 6t = 3\delta). Ein explizites Gegenbeispiel bei r
+< 5m ist nicht verfügbar, da schon die Existenz irgendeines Verfahrens mit r < 5m offen ist [aus
+der Datei, Abschnitt 1]; bei r = 5m haben alle sieben berechneten Verfahren aus Teil C \eta = 0
+und e = \delta [aus der Datei, Teil C 3.2].
+
+2. Exakte Diagnose: Was allgemein gilt und woran alle drei
+Stoßrichtungen scheitern
+A. Der \mathcal{A}-stabile Kern G \subseteq K'' und seine Kodimension [bewiesen]: Sei V
+ein Verfahren der Länge r für \langle 3, 2, m \rangle mit (SC). Setze q := r - 4m, l :=
+\operatorname{rk} L, \gamma := q - l \ge 0, n := \dim N = \dim f_0(N), s := \dim \widehat S = \dim
+V_0 und \Delta := 2\operatorname{rk} H - l = 2m - 2n - l.
+   1.​ Für j \in J^3_0 gilt \Theta(j) = c_1 j_1 + c_2 j_2 \in K'' (nach Teil E, 0-d (ii) und 0-d (iv) mit
+       c_i = a_0 b_i - a_i b_0 [aus der Datei, Teil E 0-d]). Wegen \Theta(J^3_0) \cap K' = 0 und
+       \dim \Theta(J^3_0) = 2m - l = 6m - r + \gamma [aus der Datei, Teil D 2.1, Teil E 0-d] gilt
+       K' \oplus \Theta(J^3_0) \subseteq K'', also \delta \ge \gamma.
+   2.​ Definiere G := K' \oplus \Theta(\delta(f_0(N)^3)) \subseteq K' \oplus \Theta(J^3_0)
+       \subseteq K''. Nach Teil E, 0-e (ii) ist \Theta(\delta(h)) = -(c_1 h_0 + c_2 h_1 +
+       \omega_{12} h_2) für h \in f_0(N)^3 [aus der Datei, Teil E 0-e]. Da a_i f_0(N) \subseteq J
+       für i = 1, 2 gilt [aus der Datei, Teil E 0-b (iii)], folgt aus Teil E, 0-d (iv) sofort a_i
+       \Theta(\delta(h)) \in K''. Mit a_i K' \subseteq K'' ergibt sich a_1 G \subseteq K'' und a_2 G
+       \subseteq K''. Insbesondere gilt: \dim(K''/G) = 0 \implies \eta = 0.
+   3.​ Wie in Teil E, Glied 5 ist \ker(\delta|_{f_0(N)^3}) = \{(a_2 g, -a_1 g, g) : g \in V_0\} \cong
+       V_0 (nur unter (SC)), also \dim G = \dim K' + 3n - s. Die Kodimension zerfällt in zwei
+       nichtnegative Defekte: \dim(K'' / G) = \underbrace{\bigl(\Delta - (n - s)\bigr)}_{\dim(J^3_0 /
+       \delta(f_0(N)^3)) \ge 0} + \underbrace{(\delta - \gamma)}_{\dim(K'' / (K' \oplus
+       \Theta(J^3_0))) \ge 0}, denn (2m - 2n - l) - n + s + (\dim K'' - 3m) - (r - 4m - l) = \dim K'' - (r
+       - 3m + 3n - s).
+   4.​ Gilt zusätzlich (SN2) und r < 5m (q < m), so geben (G) (2m + m - n \le l + 2q) und l \le q
+       zunächst n \ge 3(m - q) \ge 3 [aus der Datei, Teil F K-15], und damit s \le n - 2
+       ausnahmslos (für s > 0 nach Lemma B, K-13/K-17; für s = 0 wegen n \ge 3). Einsetzen
+       von (\star) (\dim K'' \le 3\dim K' + n - 3m [aus der Datei, Teil E Glied 3b]) liefert wegen
+       2\dim K' - 3m = 2q - m: \dim(K'' / G) \le 2q - m - 2n + s \le 2q - m - n - 2 \le 5q - 4m - 2 = 5r
+       - 24m - 2.
+(Hinweis: In den sieben Verfahren aus Teil C bei r = 5m ist dagegen \dim(K''/G) > 0, etwa 4 bzw.
+5 bei m = 7 und 9 bei m13 abw.; dort entsteht \eta = 0 nicht aus K'' = G, sondern aus der
+besonderen Eigenschaft K'' = K' \oplus K^\Omega [aus der Datei, Teil C 3.2].)
+B. Woran Stoßrichtung 1 (\eta = 0) und Stoßrichtung 2 (\eta \le C(r - \lceil(24m+2)/5\rceil) +
+C') scheitern [bewiesen]: Wählt man K'' = G \oplus R mit \dim R = \dim(K''/G) \le 5r - 24m - 2,
+so ist M = K'' + \mathcal{A} \cdot R. Die obige Schranke beschränkt die Erzeugerzahl von M/K'',
+aber bereits ein einziger Erzeuger x^* \in R kann einen zyklischen \mathcal{A}-Modul
+\mathcal{A} \cdot x^* erzeugen, dessen Dimension bis zu \Theta(m) groß sein kann.
+Das zeigt sich konkret am kleinstmöglichen positiven Überschuss 5r - 24m - 2 = 1, nämlich m =
+5k + 3, r = 24k + 15 = \lceil(24m + 2)/5\rceil (k \ge 1, q = 4k + 3, \dim K' = 9k + 6, 3m = 15k + 9):
+   ●​ (G) ergibt h \le l - 2k; mit l \le q = 4k + 3 folgt h \le 2k + 3 und n = m - h \ge 3k \ge 3.
+       Lemma I gibt l + 2 \le 2h \le 2l - 4k, also l \in \{4k + 2, 4k + 3\} [aus der Datei, Teil F K-15,
+       K-17]. Mit Lemma H (s \ge n - \Delta) und Lemma B (s \le n - 2 für s > 0) bleiben genau
+       drei Restfälle:
+          1.​ Fall 1 (l = 4k + 2, h = 2k + 2, n = 3k + 1, \Delta = 2, s = 3k - 1): \gamma = 1, (\star)
+              gibt \delta \le 1, also \delta = 1 und \dim(K''/G) = (2 - 2) + (1 - 1) = 0 \implies \eta = 0.
+              Teil B gibt e \le 2\delta = 2, die Verschärfung aus Frage 1 (s \le 2e) ergibt 3k - 1 \le 4
+              \implies k \le 1. Für alle k \ge 2 ausgeschlossen.
+          2.​ Fall 2a (l = 4k + 3, h = 2k + 3, n = 3k, \Delta = 3, s = 3k - 3): \gamma = 0, (\star)
+              gibt \delta \le 0, also \delta = 0 und \dim(K''/G) = (3 - 3) + (0 - 0) = 0 \implies \eta = 0.
+              Teil B gibt e = 0, Frage 1 ergibt 3k - 3 \le 0 \implies k \le 1. Für alle k \ge 2
+              ausgeschlossen.
+          3.​ Fall 2b (l = 4k + 3, h = 2k + 3, n = 3k, \Delta = 3, s = 3k - 2): \delta = \gamma = 0,
+              aber \dim(K''/G) = 1, also K'' = G \oplus K \cdot x^* mit x^* = \Theta(j^*) \in
+              K^\Omega und M = K' + K^\Omega. Hier erzwingen Frage 1 und Teil B nur die
+              untere Schranke 3k - 2 \le 2e \le 4\eta, und das Zahltupel d_1 = 0, \quad \eta = e =
+              D_Y(M) = 3k, \quad |\Omega| = 9k + 3, \quad |Y| = 15k + 12, \quad \dim M = 18k +
+              9 \le r, \quad \dim(M|_Y) = 9k + 6 = \dim K' (realisierbar etwa mit 6k + 6 Y-Fasern
+              (|T_\xi|, d_\xi) = (2, 1) und 3k Y-Fasern (1, 1)) verträgt sich für jedes k \ge 1 mit
+              allen bisherigen Gleichungen und Ungleichungen. Solange kein neues Argument
+              die Moduldimension von \mathcal{A} \cdot x^* auf \Omega kontrolliert, scheitern
+              beide \eta-Ansätze schon bei r - \lceil(24m+2)/5\rceil = 0.
+C. Woran Stoßrichtung 3 (direkte Schranke für e ohne \eta) scheitert [bewiesen]: Eine
+obere Schranke für e = 2(r - 3m) - |Y| = |\Omega| - (6m - r) ist gleichbedeutend mit einer
+unteren Schranke für die Zahl |Y| der Rang-1-Formen; Abflachungen und die Injektivität von
+\Theta liefern hingegen nur |\Omega| \ge 6m - r (e \ge 0) [aus der Datei, Teil D 4.1]. Mit d_1 :=
+\dim(K' \cap K^\Omega), \varepsilon_{K''} := \dim(K''|_Y) - \dim(K'|_Y) und \eta_\Omega :=
+\dim(K^\Omega / (K^\Omega \cap K'')) \le \eta ergibt sich unter (SC) allein über \dim K'' =
+\dim(K''|_Y) + \dim(K'' \cap K^\Omega) = (\dim K' - d_1 + \varepsilon_{K''}) + (|\Omega| -
+\eta_\Omega) und e = \dim K' + |\Omega| - 3m die exakte Identität
+e = \delta + \eta_\Omega + d_1 - \varepsilon_{K''}.
+Ohne Kontrolle von \eta_\Omega (also K^\Omega \subseteq K'', wofür der Übergang zu M mit
+Preis \eta dient) ist kein Weg zu einer oberen Schranke für e sichtbar.
+
+Frage 4: Zwei aussichtsreichere Wege zur Erweiterung
+des Lean-Satzes
+(Verworfen wurden \langle 3, 2, 8 \rangle — dort bleiben bei r = 39 alle drei Fälle einschließlich
+Fall 2a mit \widehat S = 0 offen [aus der Datei, Teil D 5.1] —, \langle 3, 2, 12 \rangle bei r = 59
+wegen 5r - 24m - 2 = 5, sowie Abflachungen, die nur \sum_t \operatorname{rk}\alpha_t \ge 6m
+geben [aus der Datei, Teil D 4.1].)
+
+Weg 1: Die nächste Restklasse m = 5k + 3 (k \ge 2) über den
+G-Kodimensionssatz und \dim V_0 \le 2e
+  ●​ Zielaussage [vermutet]: Für jeden Körper K und jede natürliche Zahl k \ge 2 gilt 24k +
+    16 \le R_K\bigl(\langle 3, 2, 5k + 3 \rangle\bigr).
+ ●​ Begründung [bewiesen]: Nach der Rechnung unter Frage 3 schließen (\star), der
+    G-Kodimensionssatz, Teil B (e \le 2\delta + 2\eta) und die Verschärfung aus Frage 1 (\dim
+    V_0 \le 2e) die Restfälle 1 und 2a für alle k \ge 2 bereits vollständig aus. Es bleibt allein
+    Fall 2b mit K' = J \cdot P_1, K'' = K' \oplus \Theta(J^3_0), \dim K'' = 15k + 9 (\delta = 0),
+    f_0(N) = V_0 \cdot P_1 (nach Lemma B, da \dim V_0 = 3k - 2 \ge 4 und \dim f_0(N) = 3k),
+    J^3_0 = \delta(f_0(N)^3) \oplus K \cdot j^* und K'' = G \oplus K \cdot x^* für einen einzigen
+    Vektor x^* = \Theta(j^*) \in K^\Omega.
+ ●​ Erstes neu zu beweisendes Lemma [vermutet]:Sei K ein Körper, k \ge 2 eine
+    natürliche Zahl und V ein Verfahren der Länge r = 24k + 15 für \langle 3, 2, 5k + 3 \rangle
+    über K mit (SC), (SN2) und (FE), das die Gleichungen von Fall 2b erfüllt
+    (\operatorname{rk} L = \dim Q = 4k + 3, \operatorname{rk} H = 2k + 3, \dim N = 3k, \dim
+    V_0 = 3k - 2, \dim K'' = 15k + 9, K'' = G \oplus K \cdot x^* mit x^* = \Theta(j^*) \in
+    K^\Omega). Für M := K[a_1, a_2]K' und \eta := \dim M - \dim K'' = \dim(\mathcal{A} \cdot
+    x^* / (K'' \cap \mathcal{A} \cdot x^*)) gilt4\eta < 3k - 2​
+    (insbesondere genügt \eta = 0, also $a_1 \Theta(j^), a_2 \Theta(j^) \in K''$).
+ ●​ Schluss auf die Zielaussage [bewiesen]: Mit Frage 1 und Teil B ergibt sich 3k - 2 = \dim
+    V_0 \le 2e \le 4\eta < 3k - 2, ein Widerspruch. Über den Rahmen (Teil E, Glied 1a/1b mit
+    yang_n3_infinite, da 24(5k + 3) + 2 = 120k + 74 > 120k + 70 = 5(24k + 14) [aus der
+    Datei, Teil E Glied 1]) folgt die Zielaussage für jeden Körper K.
+
+Weg 2: Horizontale Erweiterung des Kerns und der Koszul-Schranke
+(\star) auf \langle 4, 2, m \rangle
+ ●​ Struktureller Befund [bewiesen]: Die zweite Beweishälfte aus den Teilen D, E und F
+    trägt für jedes n \ge 3 wörtlich: Unter (SC) gilt K^r = K'' + b_0 K' (\dim K'' \ge nm), \Theta :
+    J^n_0 \to K^\Omega ist injektiv mit \Theta(J^n_0) \cap K' = 0, und aus (SC), (FE), (R1)_n
+    (K'' ist K[a_1, \dots, a_{n-1}]-Modul, \Theta(J^n_0) \subseteq K'', \dim K'' = nm) sowie
+    (R2)_n (J^n_0 \subseteq (W_2 \cdot P_2)^n) folgen wie in Teil D, 4.2 und 4.4 sowie Teil F,
+    K-36/K-37 (mit \ell^* := \sum_{i=1}^{n-1} \varepsilon_i (a_i - a_i(z)) für \sum_{i=1}^{n-1}
+    \varepsilon_i c_i(z) = 1) zwingend \Omega = \emptyset und r = 2nm.
+ ●​ Koszul-Schranke (\star)_4 für n = 4 [bewiesen]: Für Unterräume J \subseteq K'
+    \subseteq K^r mit a_1 J, a_2 J, a_3 J \subseteq K' definiere \sigma : (K')^4 \to K'', (x_i)
+    \mapsto x_0 + \sum_{i=1}^3 a_i x_i, und \delta_1 : J^6 \to (K')^4, \delta_1(h_{01}, h_{02},
+    h_{03}, h_{12}, h_{13}, h_{23}) := \bigl(a_1 h_{01} + a_2 h_{02} + a_3 h_{03},\ -h_{01} +
+    a_2 h_{12} + a_3 h_{13},\ -h_{02} - a_1 h_{12} + a_3 h_{23},\ -h_{03} - a_1 h_{13} - a_2
+    h_{23}\bigr). Direktes Ausmultiplizieren zeigt \sigma \circ \delta_1 = 0, also \delta_1(J^6)
+    \subseteq \ker \sigma. Aus \delta_1(h) = 0 folgen eindeutig h_{01} = a_2 h_{12} + a_3
+    h_{13}, h_{02} = -a_1 h_{12} + a_3 h_{23} und h_{03} = -a_1 h_{13} - a_2 h_{23}, wobei
+    die erste Komponente identisch verschwindet. Daher ist \ker(\delta_1|_{J^6}) isomorph zu
+    Z_2 := \bigl\{(h_{12}, h_{13}, h_{23}) \in J^3 : a_2 h_{12} + a_3 h_{13} \in J,\ -a_1 h_{12} +
+    a_3 h_{23} \in J,\ -a_1 h_{13} - a_2 h_{23} \in J\bigr\}. Beide Rangsätze ergeben \dim K'' =
+    4\dim K' - \dim\ker\sigma \le 4\dim K' - (6\dim J - \dim Z_2), also \dim K'' + 6m \le 4\dim K'
+    + \dim Z_2.
+ ●​ Fehlende Angabe in der Datei: Die explizite Schrankenformel r_4(m) und die
+    zugehörigen n = 4-Restfall-Ungleichungen aus yang_n4.md bzw. arXiv:2609.14393
+    stehen nicht in dieser Datei (sie werden dort nur namentlich erwähnt [aus der Datei,
+   Abschnitt 1, Teil F 12.3 und 14]) und müssen für die genaue Parametrisierung der
+   Gleichheits-Restklasse aus dem Projektbestand ergänzt werden.
+●​ Zielaussage [vermutet]: Sei r_4(m) Yangs untere Schranke für R_K(\langle 4, 2, m
+   \rangle) aus arXiv:2609.14393 (Theorem 1 / yang_n4.md). Für jeden Körper K und jedes
+   m in der Gleichheits-Restklasse von r_4(m) (ab einem Startwert m_0), in der Yangs n =
+   4-Restfall-Ungleichungen \operatorname{rk} L = \dim Q und W_2 \ne 0 erzwingen, gilt
+   r_4(m) + 1 \le R_K\bigl(\langle 4, 2, m \rangle\bigr).
+●​ Erstes neu zu beweisendes Lemma [vermutet]:Sei K ein Körper, m \ge m_0 in der
+   Gleichheits-Restklasse von r_4(m) und V ein Verfahren der Länge r = r_4(m) für \langle 4,
+   2, m \rangle über K mit (SC) und (SN2). Mit dem obigen Raum Z_2 \subseteq J^3 gilt\dim
+   Z_2 \le 10m - 4\dim K' = 26m - 4r​
+   (was zusammen mit (\star)_4 und \dim K'' \ge 4m sofort \dim K'' = 4m erzwingt und damit
+   das Tor für (R1)_4 und die Übertragung des gesamten Kerns auf n = 4 öffnet).
+

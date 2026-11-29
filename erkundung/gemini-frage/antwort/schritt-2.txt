@@ -1,0 +1,145 @@
+Schritt 2 — Frage 2: Prüfung des Gegenbeispiels und der bedingten
+Schranke in Teil B
+Sowohl Behauptung (a) als auch Behauptung (b) aus Teil B sind richtig [bewiesen]. Es findet
+sich in keinem der beiden Beweise ein Fehler; in (a) ist lediglich die blockweise Konstruktion für
+beliebiges m knapp notiert und wird im Folgenden explizit ausgeschrieben, und in (b) ist
+bemerkenswert, dass tatsächlich nur (SC) und (FE) (insbesondere weder (SN2) noch ein
+unendlicher Körper oder eine Einschränkung der Charakteristik) benötigt werden.
+
+1. Prüfung von Behauptung (a): Gegenbeispiel der Länge 6m über \mathbb{C}
+
+Fall m = 1 [bewiesen]:
+  ●​ Sechs verschiedene Nullstellen: Sei P(X) = X^6 - X - 1 \in \mathbb{C}[X], also P'(X) =
+      6X^5 - 1. Eine gemeinsame Nullstelle t \in \mathbb{C} müsste t^5 = \frac{1}{6} und damit
+      0 = t \cdot t^5 - t - 1 = -\frac{5}{6}t - 1, also t = -\frac{6}{5} erfüllen. Wegen
+      \left(-\frac{6}{5}\right)^5 = -\frac{7776}{3125} \ne \frac{1}{6} existiert keine gemeinsame
+      Nullstelle. Daher hat P sechs paarweise verschiedene komplexe Nullstellen t_1, \dots,
+      t_6, und es gilt P'(t) \ne 0 für alle sechs.
+  ●​ Korrektheit des Verfahrens: Für u(X) = (X^2, X, 1)^{\mathsf T} und v(X) = (X^3, 1) lautet
+      das äußere Produkt u(X)v(X) = \begin{pmatrix} X^5 & X^2 \\ X^4 & X \\ X^3 & 1
+      \end{pmatrix}. Seine sechs Einträge sind genau die Monome 1, X, \dots, X^5. Das lineare
+      Funktional \lambda_A : \mathbb{C}[X]_{\le 5} \to \mathbb{C} bildet f(X) = \sum_{d=0}^5
+      c_d X^d auf c_5 A_{00} + c_4 A_{10} + c_3 A_{20} + c_2 A_{01} + c_1 A_{11} + c_0
+      A_{21} ab. Die Lagrange-Interpolationsformel für jedes f \in \mathbb{C}[X]_{\le 5}, f(X) =
+      \sum_{t} f(t)\,\frac{P(X)}{P'(t)(X - t)}, ergibt nach Anwendung von \lambda_A auf jeden
+      Eintrag f = (u(X)v(X))_{ij} die Matrixidentität A = \sum_{t} \lambda_A\!\left(\frac{P(X)}{X -
+      t}\right)\frac{u(t)v(t)}{P'(t)}. Rechtsmultiplikation mit B \in \mathbb{C}^{2 \times 1} liefert AB
+      = \sum_t \alpha_t(A)\,\beta_t(B)\,C_t mit \alpha_t(A) := \lambda_A(P(X)/(X-t)), \beta_t(B)
+      := v(t)B und C_t := u(t)/P'(t). Das ist ein Verfahren der Länge 6 für \langle 3, 2, 1 \rangle.
+  ●​ Koeffizientenmatrix von \alpha_t: Für jede Nullstelle t von P gilt t^6 = t + 1, also liefert
+      Polynomdivision \frac{P(X)}{X - t} = X^5 + t X^4 + t^2 X^3 + t^3 X^2 + t^4 X + (t^5 - 1)
+      (Gegenprobe: (X - t)(X^5 + t X^4 + t^2 X^3 + t^3 X^2 + t^4 X + t^5 - 1) = X^6 - X - t^6 + t =
+      X^6 - X - 1). Ablesen der Koeffizienten von X^5, X^4, X^3 bzw. X^2, X, 1 ergibt die
+      Spalten von \alpha_t: a(t) = (1, t, t^2)^{\mathsf T}, \qquad b(t) = (t^3, t^4, t^5 - 1)^{\mathsf
+      T}.
+  ●​ Normalform-Bedingungen und Ränge:
+          ○​ (SC): a_0(t) = 1 für alle t.
+          ○​ (FE): Die a-Punkte \xi(t) = (t, t^2) sind wegen der paarweise verschiedenen t alle
+               verschieden; jede Faser ist einelementig, daher gilt (FE) leer.
+          ○​ Ränge: Es ist c_1(t) = t^4 - t \cdot t^3 = 0 und c_2(t) = (t^5 - 1) - t^2 \cdot t^3 = -1
+               \ne 0, also b(t) - t^3 a(t) = (0, 0, -1)^{\mathsf T} \ne 0. Alle sechs Formen \alpha_t
+               haben Rang 2; es ist Y = \emptyset und \vert{}\Omega\vert{} = 6.
+          ○​ (SN2): Sei B = (B_0, B_1)^{\mathsf T} \in \mathbb{C}^{2 \times 1} \setminus \{0\}.
+               Dann ist \beta_t(B) = B_0 t^3 + B_1. Ist B_0 = 0, so ist B_1 \ne 0 und \beta_t(B) \ne
+               0 an allen 6 Stellen; ist B_0 \ne 0, hat B_0 X^3 + B_1 höchstens 3 Nullstellen.
+               Somit ist \beta_t(B) \ne 0 auf einer Teilmenge S mit \vert{}S\vert{} \ge 3. Aus
+                 \sum_{i=0}^2 \gamma_i f_i(B) = 0 folgt wegen f_i(B)_t = t^i \beta_t(B) (Teil E, 0-a
+                 [aus der Datei]) für alle t \in S die Gleichung \gamma_0 + \gamma_1 t + \gamma_2
+                 t^2 = 0, und wegen \vert{}S\vert{} \ge 3 somit \gamma_0 = \gamma_1 = \gamma_2
+                 = 0.
+    ●​ Räume und Invarianten (m = 1): Sei E_j := \{(f(t))_t \in \mathbb{C}^6 : \deg f \le j\}; für 0
+        \le j \le 5 ist \dim E_j = j + 1. Für jedes f mit \deg f \le 4 ergibt der Koeffizientenvergleich
+        von X^5 in der Lagrange-Formel (da P(X)/(X - t) monisch vom Grad 5 ist) die Identität
+        \sum_t f(t)/P'(t) = 0. Für x = (g(t))_t \in E_2 haben t^2 g(t), t g(t), g(t) Grad \le 4, also W(x)
+        = \sum_t x_t u(t)/P'(t) = 0 und E_2 \subseteq K'. Da \dim K' = 6 - 3 = 3 = \dim E_2 (Teil F,
+        K-7 (T3) [aus der Datei]), gilt K' = E_2. Mit a_1(t) = t und a_2(t) = t^2 folgt K'' = E_2 + X
+        E_2 + X^2 E_2 = E_4 (\dim K'' = 5) sowie M = \mathbb{C}[X] E_2 = E_5 = \mathbb{C}^6
+        (\dim M = 6). Damit gilt für m = 1: r = 6, \qquad e = 2\dim K' - \vert{}Y\vert{} = 6, \qquad
+        \delta = \dim K'' - 3 = 2, \qquad \eta = \dim M - \dim K'' = 1.
+Erweiterung auf beliebiges m \ge 1 [bewiesen]: Verwende die Indexmenge \{1, \dots, m\}
+\times \{t_1, \dots, t_6\} der Länge r = 6m mit
+\tilde\alpha_{(k,t)}(A) := \alpha_t(A), \qquad \tilde\beta_{(k,t)}(B) := v(t)\,B^{(k)}, \qquad \tilde
+C_{(k,t)} := C_t\,e_k^{\mathsf T} \in \mathbb{C}^{3 \times m},
+wobei B^{(k)} die k-te Spalte von B \in \mathbb{C}^{2 \times m} ist.
+    ●​ Korrektheit: In Spalte k steht \sum_t \alpha_t(A) \beta_t(B^{(k)}) C_t = A B^{(k)},
+        insgesamt also AB.
+    ●​ (SC), (FE), Ränge: \tilde\alpha_{(k,t)}(e_{00}) = 1 ergibt (SC). Gilt \xi(k, t) = \xi(k', t'), so
+        folgt (t, t^2) = (t', t'^2), also t = t' und damit \tilde\alpha_{(k,t)} = \alpha_t =
+        \tilde\alpha_{(k',t')}; jede Faser hat Größe m mit identischen Rang-2-Formen, also gelten
+        (FE), Y = \emptyset und \vert{}\Omega\vert{} = 6m.
+    ●​ (SN2): Für B \ne 0 existiert eine Spalte k mit B^{(k)} \ne 0. Einschränkung von
+        \sum_{i=0}^2 \gamma_i \tilde f_i(B) = 0 auf den k-ten Block ergibt \sum_{i=0}^2 \gamma_i
+        f_i(B^{(k)}) = 0, also \gamma_0 = \gamma_1 = \gamma_2 = 0 nach (SN2) für m = 1.
+    ●​ Blockstruktur und Zahlen: Die Abbildung \tilde W und die Multiplikation mit \tilde a_1,
+        \tilde a_2 wirken identisch und unabhängig auf jedem der m Blöcke. Daher gilt K' =
+        (K'_1)^m (\dim K' = 3m), K'' = (K''_1)^m (\dim K'' = 5m) und M = (M_1)^m =
+        \mathbb{C}^{6m} (\dim M = 6m). Es folgt r = 6m, \qquad e = 6m, \qquad \delta = 2m,
+        \qquad \eta = m. Eine universelle Ungleichung e \le c\delta + c' für alle m \ge 1 mit festem
+        c' verlangt 6m \le 2cm + c', also tatsächlich c \ge 3; insbesondere ist e \le 2\delta im
+        Allgemeinen falsch.
+
+2. Prüfung von Behauptung (b): e \le 2\delta + 2\eta unter (SC) und (FE)
+
+Aussage [aus der Datei, Teil B, Abschnitt 1]: Für jeden Körper K, alle m \ge 1, r \ge 0 und
+jedes Verfahren der Länge r für \langle 3, 2, m \rangle mit (SC) und (FE) sei M := K[a_1, a_2]
+\cdot K' und \eta := \dim M - \dim K''. Dann gilt e \le 2\delta + 2\eta.
+Schrittweise Verifikation [bewiesen]:
+   1.​ Inklusion K^r = M + b_0 M und \eta \ge 0: Da M ein \mathcal{A}-Modul mit K' \subseteq
+       M ist, gilt K'' = K' + a_1 K' + a_2 K' \subseteq M, also \eta \ge 0. Nach Teil E, 0-d (i)
+       (allgemeine Fassung von Teil F, K-24, benötigt ausschließlich (SC) über Brent (A), (D)
+       und (C′)) gilt K^r = K'' + b_0 K' [aus der Datei]. Aus K' \subseteq K'' \subseteq M folgt K^r
+       = M + b_0 M.
+   2.​ Faserzerlegung von M: Da \Pi = \{\xi(t) : 1 \le t \le r\} \subseteq K^2 stets endlich ist,
+       existieren über jedem Körper K nach Teil F, K-2 die Faserindikatoren \chi_\xi \in
+      \mathcal{A} [aus der Datei]. Da M ein \mathcal{A}-Modul ist, zerfällt M nach Teil F, K-6 (ii)
+      direkt in M = \bigoplus_{\xi \in \Pi} M_\xi mit M_\xi := \chi_\xi M = M \cap K^{T_\xi} und \dim
+      M = \sum_{\xi \in \Pi} \dim M_\xi [aus der Datei].
+  3.​ Faserweise Abschätzung: Multiplikation von K^r = M + b_0 M mit \chi_\xi liefert K^{T_\xi}
+      = M_\xi + b_0 M_\xi, also für jede Faser \xi \in \Pi: \vert{}T_\xi\vert{} = \dim(M_\xi + b_0
+      M_\xi) \le 2 \dim M_\xi \iff 2\bigl(\vert{}T_\xi\vert{} - \dim M_\xi\bigr) \le \vert{}T_\xi\vert{}.
+  4.​ Anwendung von (FE) auf \Omega-Fasern: Unter (SC) hat jedes \alpha_t Rang 1 oder 2
+      (Teil E, 0-a [aus der Datei]). Enthält eine Faser T_\xi mindestens ein z \in \Omega
+      (\operatorname{rk}\alpha_z = 2), so schließt (FE) (Teil E, 1.1 [aus der Datei]) für jedes t
+      \in T_\xi \setminus \{z\} die Alternative „beide haben Rang 1“ aus und erzwingt \alpha_t =
+      \alpha_z. Folglich gilt:
+         ○​ Jede Faser liegt ganz in Y oder ganz in \Omega (dies ist (G0), das nur (SC) und
+             (FE) erfordert).
+         ○​ Auf jeder Faser T_\xi \subseteq \Omega ist b_0(t) = \alpha_t(e_{01}) konstant gleich
+             einem Skalar \beta_\xi \in K; damit ist b_0 M_\xi = \beta_\xi M_\xi \subseteq M_\xi,
+             also K^{T_\xi} = M_\xi und \vert{}T_\xi\vert{} - \dim M_\xi = 0.
+  5.​ Summation: Aufsummieren von 2(\vert{}T_\xi\vert{} - \dim M_\xi) über alle \xi \in \Pi ergibt
+      ganzzahlig (also unabhängig von \operatorname{char} K): 2(r - \dim M) = \sum_{\xi \in \Pi}
+      2\bigl(\vert{}T_\xi\vert{} - \dim M_\xi\bigr) = \sum_{T_\xi \subseteq Y}
+      2\bigl(\vert{}T_\xi\vert{} - \dim M_\xi\bigr) \le \sum_{T_\xi \subseteq Y} \vert{}T_\xi\vert{} =
+      \vert{}Y\vert{}. Umstellen und Subtraktion von 6m auf beiden Seiten liefern wegen \dim K'
+      = r - 3m (Teil E, 0-b (ii) [aus der Datei]), e = 2 \dim K' - \vert{}Y\vert{} (Schritt 1 / Teil E,
+      0-a) und \dim M = \dim K'' + \eta = 3m + \delta + \eta: e = 2(r - 3m) - \vert{}Y\vert{} \le
+      2(\dim M - 3m) = 2\delta + 2\eta.
+  6.​ Gegenprobe im Beispiel aus (a): Dort ist e = 6m, \delta = 2m, \eta = m und 2\delta +
+      2\eta = 6m = e; die Schranke ist also exakt.
+
+3. Plausibilitätscheck von Teil B, Abschnitt 2 (Arbeitsgrundlage für Frage 3)
+
+Die numerische Auswertung in Teil B, Abschnitt 2 wurde ebenfalls nachgerechnet und ist
+korrekt [bewiesen]:
+  ●​ Mit q = r - 4m, l = \operatorname{rk} L, h = \operatorname{rk} H, n = m - h, s = \dim
+      \widehat S und einer hypothetischen kombinierten Schranke s \le T\delta (mit T \ge 2)
+      liefern für r < 5m (also q < m) die allgemeinen Ungleichungen (G) (Teil F, K-15), l \le q,
+      Lemma H (K-16), Lemma I (K-17) und (★) (Teil E, Glied 3b) [aus der Datei]
+      nacheinander: l \ge 3m - n - 2q, \qquad n \ge 3(m - q) \ge 3, \qquad l \le 2m - 2n - 2,
+      \qquad n \le 2q - m - 2, s \ge 3n - 2m + l \ge 2n + m - 2q, \qquad \delta \le n + 3q - 3m.
+      Einsetzen in s \le T\delta gibt (3T + 1)m \le (3T + 2)q + (T - 2)n \le (5T - 2)q - (T - 2)(m + 2)
+      und mit q = r - 4m exakt r \ge \left\lceil \frac{(24T - 9)m + 2T - 4}{5T - 2} \right\rceil.
+  ●​ Für s \le 3e und e \le c\delta (T = 3c) stimmen alle Tabellenwerte in Teil B (etwa c = 2, T =
+      6: \lceil(135m + 8)/28\rceil, also 39, 59, 63, 290, 483 für m = 8, 12, 13, 60, 100).
+  ●​ Wichtiger Zusatz aus Schritt 1 [bewiesen]: Mit der in Schritt 1 verifizierten
+      Verschärfung s \le 2e sinkt T bei gleichem c von 3c auf 2c. Für hypothetisches e \le
+      2\delta (c = 2) ergibt sich damit T = 4 und r \ge \left\lceil \frac{87m + 4}{18} \right\rceil
+      \approx 4{,}833\,m (für m = 8, 12, 13, 60, 100: 39, 59, 64, 291, 484 statt 39, 59, 63, 290,
+      483).
+  ●​ Die Optimalitätskonstruktion für das reine Zahlensystem in Teil B (u = 5m - r, h = 2u + 2, l
+      = 4u + 2, n = m - 2u - 2, s = \max(0, n - 2), \delta = m - 5u - 2, e = \lceil s/3 \rceil) sowie
+      der Befund, dass e \le 2(\delta + \eta) ohne Kontrolle von \eta (wegen \eta \le r - 3m -
+      \delta) keine numerische Verbesserung über Yangs Schranke liefert, treffen ebenfalls zu.
+(Ich warte auf dein „weiter“ für Schritt 3.)
+

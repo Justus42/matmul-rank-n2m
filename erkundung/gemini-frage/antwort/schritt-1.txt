@@ -1,0 +1,201 @@
+Schritt 1 — Frage 1: Prüfung des Lemmas und der Verschärfung in
+Teil A
+1. Vorabprüfung: fehlende oder unklare Definitionen
+
+  ●​ D_N (Teil A, Schritte 2–4 und Verschärfung) — kann ich nicht beurteilen, weil eine
+     Definition fehlt: Der Raum D_N wird in der gesamten Datei (Abschnitt 2 und Teile A–F)
+     nirgends definiert. Formal lassen sich die Schritte 2, 3, 4 und die Verschärfung ohne
+     Festlegung von D_N nicht abschließend prüfen.
+        ○​ Benötigte Eigenschaften [bewiesen]: Aus dem Beweisgang liest man genau ab,
+           was über D_N verwendet wird: Schritt 2 benötigt D_N \subseteq J und a_1 \cdot
+           D_N \subseteq J (damit \pi(h) und \pi(a_1 h) definiert sind); Schritt 3 benötigt V_0
+           \subseteq D_N und a_1 \cdot V_0 \subseteq D_N; Schritt 4 benötigt D_N \subseteq
+           J \cap a_1^{-1} J (für (a_1 h, -h, 0) \in J^3_0) und V_0 \subseteq D_N.
+        ○​ Reparatur [bewiesen]: Beide naheliegenden Definitionen — entweder D_N :=
+           f_0(N) = J \cap a_1^{-1} J \cap a_2^{-1} J (passend zum Index N) oder maximal
+           D_N := J \cap a_1^{-1} J — erfüllen unter (SC) allein sämtliche benötigten
+           Inklusionen, da nach Teil E, 0-b (iii)–(iv) [aus der Datei] V_0 = f_0(\widehat S) = \{g
+           \in f_0(N) : a_1 g, a_2 g \in f_0(N)\} gilt. Die folgende Schritt-für-Schritt-Prüfung
+           arbeitet unter der Festlegung D_N := f_0(N) (sie gilt wörtlich genauso für D_N := J
+           \cap a_1^{-1} J).
+  ●​ Weitere nicht eigens eingeführte Symbole in Teil A:
+        ○​ p (Schritt 1): wird in Teil A nicht definiert (und kollidiert mit der ersten Zeile p von T
+           in Teil F, 1.3), meint aber offensichtlich \dim K' = r - 3m, verglichen mit e := 2 \dim K'
+           - \vert{}Y\vert{} in Abschnitt 2 [aus der Datei].
+        ○​ \mathrm{pr}_1 (Schritt 3 und Verschärfung): meint die erste Projektion D \to K', (u,
+           t) \mapsto u.
+        ○​ G \cdot F(a \cdot v) (Verschärfung): Der erste Punkt steht für die Verkettung G(F(a
+           \cdot v)), während der Punkt sonst in der gesamten Datei das komponentenweise
+           Produkt in K^r bezeichnet (Teil F, Abschnitt 0) [aus der Datei].
+
+2. Schritt-für-Schritt-Prüfung des Vier-Schritte-Beweises (\dim f_0(\widehat S) \le
+3e)
+
+Schritt 1 (Dimension von D und Surjektivität) — folgt, ist aber knapp begründet.
+  ●​ Behauptung [aus der Datei, Teil A, Schritt 1]: Für D := \{(u, t) \in K' \times K' : (b_0 u -
+      t)\vert{}_Y = 0\} gilt \dim D = 2 \dim K' - \vert{}Y\vert{} = \sum_t \operatorname{rk} \alpha_t
+      - 6m = e.
+  ●​ Prüfung der Surjektivität [bewiesen]: Betrachte die K-lineare Abbildung \Phi_1 : K'
+      \times K' \to K^Y, \qquad (u, t) \mapsto (b_0 u - t)\vert{}_Y, deren Kern genau D ist. Ist m
+      \ge 1 und V ein Verfahren der Länge r für \langle 3, 2, m \rangle, so ist r \ge 3m und \dim
+      K' = r - 3m (Teil F, K-7 (T3); Teil E, 0-b (ii)) [aus der Datei]. Nach Brent (D) (Teil E, 0-c;
+      Teil F, K-22 (D)) und J = \operatorname{span}\{q_k\} (Teil E, 0-b (i)) gilt K^r = K' + b_0 J +
+      b_1 J + b_2 J [aus der Datei]. Sei nun y \in K^Y beliebig; setze y zu einem Vektor x \in
+      K^r fort (etwa durch 0 außerhalb Y) und zerlege x = x' + b_0 j_0 + b_1 j_1 + b_2 j_2
+      \qquad (x' \in K',\ j_0, j_1, j_2 \in J). Unter (SC) ist a_0 = 1, jede Form \alpha_t hat Rang 1
+      oder 2, und für t \in Y gilt c_1(t) = c_2(t) = 0 (Teil E, 0-a; Teil F, K-33 (i)) [aus der Datei].
+      Wegen c_i = b_i - a_i b_0 folgt b_i\vert{}_Y = (b_0 a_i)\vert{}_Y für i = 0, 1, 2. Setze nun u
+      := j_0 + a_1 j_1 + a_2 j_2, \qquad t := -x'. Nach Brent (A) (Teil E, 0-c; Teil F, K-22 (A)) ist
+      a_i j_i \in K' für i = 0, 1, 2 (mit a_0 = 1 insbesondere j_0 \in J \subseteq K'), also u \in K',
+      und offensichtlich t \in K'. Es ergibt sich (b_0 u - t)\vert{}_Y = \bigl(b_0 j_0 + b_0 a_1 j_1 +
+      b_0 a_2 j_2 + x'\bigr)\big\vert{}_Y = \bigl(x' + b_0 j_0 + b_1 j_1 + b_2 j_2\bigr)\big\vert{}_Y
+      = x\vert{}_Y = y. Also ist \Phi_1 surjektiv (auch im Randfall Y = \emptyset, da K^\emptyset
+      = \{0\}). Der Rangsatz liefert \dim D = \dim(K' \times K') - \dim K^Y = 2 \dim K' -
+      \vert{}Y\vert{}.
+  ●​ Prüfung der zweiten Formel [bewiesen]: Unter (SC) gilt \{1, \dots, r\} = Y \sqcup
+      \Omega mit \operatorname{rk}\alpha_t = 1 auf Y und \operatorname{rk}\alpha_t = 2 auf
+      \Omega (Teil E, 0-a) [aus der Datei]. Also ist \sum_{t=1}^r \operatorname{rk}\alpha_t -
+      6m = \vert{}Y\vert{} + 2(r - \vert{}Y\vert{}) - 6m = 2(r - 3m) - \vert{}Y\vert{} = 2 \dim K' -
+      \vert{}Y\vert{} = e.
+  ●​ Warum „knapp begründet“: Neben dem undefinierten Symbol p überspringt der Text die
+      explizite Wahl u = j_0 + a_1 j_1 + a_2 j_2, t = -x' sowie den ausdrücklichen Verweis auf
+      Brent (A) und auf 0-a (c_i\vert{}_Y = 0).
+Schritt 2 (u(h), t(h) \in K' und die Gleichung für bu(h) - t(h)) — ohne Definition von D_N
+nicht beurteilbar; unter D_N = f_0(N) (oder J \cap a_1^{-1} J): folgt, ist aber knapp
+begründet.
+  ●​ Wohldefiniertheit von \pi [bewiesen]: Unter (SC) ist a_0 = 1, also gilt (SN1) (Teil E, 0-a)
+      [aus der Datei]; damit ist f_0 = \mathcal{B} injektiv (Teil F, K-7 (T1), (T4)), und die
+      Vektoren q_1, \dots, q_m bilden eine Basis von J = f_0(U) (Teil E, 0-b (i); unabhängig
+      davon folgt ihre lineare Unabhängigkeit bereits aus W(b_0 q_k) = e_{0k}^{(3 \times m)} in
+      Teil F, K-22). Daher ist die lineare Abbildung \pi : J \to K^r mit \pi(q_k) = p_k wohldefiniert,
+      und für h \in D_N sind wegen h \in J und a h \in J sowohl \pi(h) als auch \pi(ah)
+      wohldefiniert (mit a = a_1, b = b_0, c = c_1).
+  ●​ Prüfung von u(h) \in K' [bewiesen]: Nach Definition ist \kappa(j) = \pi(j) - b j für j \in J
+      (Teil F, K-22; Teil E, 0-c) [aus der Datei], also \pi(j) = \kappa(j) + b j. Einsetzen in u(h) =
+      \pi(ah) - a \pi(h) + c h ergibt (da die komponentenweise Multiplikation in K^r kommutativ
+      ist): u(h) = \bigl(\kappa(ah) + b a h\bigr) - a\bigl(\kappa(h) + b h\bigr) + c h = \kappa(ah) +
+      (c h - a \kappa(h)). Wegen a h \in J liegt \kappa(ah) nach Teil E, 0-c (bzw. Teil F, K-22) in
+      K'; wegen h \in J liegt c h - a \kappa(h) = c_1 h - a_1 \kappa(h) nach Bedingung (C′) (Teil
+      E, 0-c; Teil F, K-22) ebenfalls in K' [aus der Datei]. Da K' ein Unterraum ist, folgt u(h) \in
+      K'.
+  ●​ Prüfung von t(h) \in K' [bewiesen]: Es ist t(h) = b_0 \pi(ah) - b_1 \pi(h). Nach Brent (B)
+      (Teil E, 0-c; Teil F, K-22) liegt b_i \pi(j) für alle i \in \{0, 1, 2\} und alle j \in J in K' [aus der
+      Datei]. Mit i = 0, j = ah \in J und i = 1, j = h \in J liegen beide Summanden in K', also t(h)
+      \in K'.
+  ●​ Prüfung der Identität und Zugehörigkeit zu D und E [bewiesen]: Direktes
+      Ausmultiplizieren liefert \begin{aligned} b\,u(h) - t(h) &= b\bigl(\pi(ah) - a \pi(h) + c h\bigr) -
+      \bigl(b \pi(ah) - b_1 \pi(h)\bigr) \\ &= b \pi(ah) - a b \pi(h) + b c h - b \pi(ah) + b_1 \pi(h) \\
+      &= (b_1 - a b)\pi(h) + c b h \\ &= c\,\pi(h) + c\,b h = c\bigl(\pi(h) + b h\bigr), \end{aligned}
+      da c = c_1 = b_1 - a_1 b_0 = b_1 - a b. Auf Y gilt c\vert{}_Y = 0 (Teil E, 0-a), also (b u(h) -
+      t(h))\vert{}_Y = 0. Mit u(h), t(h) \in K' folgt (u(h), t(h)) \in D. Der Raum E = \{bu - t : (u, t) \in
+      D\} ist das Bild von D unter der K-linearen Abbildung (u, t) \mapsto b u - t, hat also \dim E
+      \le \dim D = e, und es gilt c(\pi(h) + b h) \in E.
+  ●​ Warum „knapp begründet“: Die Wohldefiniertheit von \pi und die ausgeschriebene
+      Umformung mit \pi(j) = \kappa(j) + bj fehlen im Text.
+Schritt 3 (Inklusion für c^2 V_0 und Schranke 3e) — ohne Definition von D_N nicht
+beurteilbar; unter D_N = f_0(N) (oder J \cap a_1^{-1} J): folgt, ist aber knapp begründet.
+  ●​ Voraussetzung v, a v \in D_N [bewiesen]: Nach Teil E, 0-b (iv) ist V_0 = f_0(\widehat S)
+      = \{g \in f_0(N) : a_1 g, a_2 g \in f_0(N)\} [aus der Datei]. Für v \in V_0 liegen also sowohl
+      v als auch a v = a_1 v in f_0(N) \subseteq J \cap a_1^{-1} J.
+  ●​ Prüfung der Identität [bewiesen]: Einsetzen von u(v) = \pi(av) - a \pi(v) + c v in die
+      rechte Seite ergibt \begin{aligned} &c\,u(v) - c\bigl(\pi(av) + b a v\bigr) + a\,c\bigl(\pi(v) + b
+      v\bigr) \\ &\quad = \bigl(c \pi(av) - a c \pi(v) + c^2 v\bigr) - \bigl(c \pi(av) + a b c v\bigr) +
+      \bigl(a c \pi(v) + a b c v\bigr) \\ &\quad = c^2 v. \end{aligned}
+  ●​ Inklusion und Dimensionsschranke [bewiesen]: Für jedes v \in V_0 gilt nach Schritt 2:
+         ○​ (u(v), t(v)) \in D, also c\,u(v) = c\,\mathrm{pr}_1(u(v), t(v)) \in c\,\mathrm{pr}_1 D;
+         ○​ mit h = av \in D_N: -c(\pi(av) + b a v) \in E;
+         ○​ mit h = v \in D_N: a\,c(\pi(v) + b v) \in a E. Folglich gilt c^2 V_0 \subseteq
+              c\,\mathrm{pr}_1 D + E + a E. Da c\,\mathrm{pr}_1 D, E und a E jeweils lineare
+              Bilder von D sind, hat jeder Summand Dimension höchstens \dim D = e, und somit
+              gilt \dim(c^2 V_0) \le 3e.
+Schritt 4 (Injektivität von c \cdot und c^2 \cdot auf V_0) — ohne Definition von D_N nicht
+beurteilbar; unter D_N = f_0(N) (oder J \cap a_1^{-1} J): folgt, ist aber knapp begründet.
+  ●​ Prüfung [bewiesen]: Sei h \in D_N (also h \in J und a_1 h \in J). Dann liegt das Tripel j :=
+      (a_1 h, -h, 0) in J^3 und erfüllt j_0 + a_1 j_1 + a_2 j_2 = a_1 h + a_1(-h) + a_2 \cdot 0 = 0,
+      gehört also zu J^3_0 (Teil E, 1.1; Teil F, 1.4) [aus der Datei]. Sein \Theta-Bild ist
+      \Theta(a_1 h, -h, 0) = b_0(a_1 h) + b_1(-h) + b_2 \cdot 0 = -(b_1 - a_1 b_0) h = -c_1 h =
+      -c h (in Übereinstimmung mit Teil E, 0-d (ii): \Theta(j) = c_1 j_1 + c_2 j_2) [aus der Datei].
+      Nach Teil E, 0-d (ii) (allgemeine Fassung von Teil F, K-25 (b), (d)) ist \Theta auf J^3_0
+      injektiv [aus der Datei] — im direkten Beweis: schreibt man j_i = \sum_k y_{ik} q_k, so
+      erzwingt \Theta(j) = \sum_{i,k} y_{ik} b_i q_k = 0 \in K' nach Brent (D) y_{ik} = 0 für alle i,
+      k, also j = 0. Aus c h = 0 folgt daher \Theta(a_1 h, -h, 0) = 0, somit (a_1 h, -h, 0) = 0 und h
+      = 0.
+  ●​ Übergang zu c^2 [bewiesen]: Über einem Körper K (nullteilerfrei in jeder Charakteristik,
+      auch \operatorname{char} K = 2) gilt koordinatenweise für jedes x \in K^r und jedes t \in
+      \{1, \dots, r\}: c(t)^2 x(t) = 0 \iff c(t) = 0 \text{ oder } x(t) = 0 \iff c(t) x(t) = 0. Also ist \ker(x
+      \mapsto c^2 x) = \ker(x \mapsto c x). Für v \in V_0 \subseteq D_N folgt aus c^2 v = 0
+      daher c v = 0 und somit v = 0. Die lineare Abbildung V_0 \to K^r, v \mapsto c^2 v, ist
+      injektiv; damit gilt \dim f_0(\widehat S) = \dim V_0 = \dim(c^2 V_0) \le 3e.
+
+3. Prüfung der behaupteten Verschärfung (\dim V_0 \le 2e)
+
+Urteil: ohne Definition von D_N nicht beurteilbar; unter D_N = f_0(N) (oder J \cap a_1^{-1}
+J): folgt, ist aber knapp begründet.
+   ●​ Prüfung der Identität und Linearität [bewiesen]: Mit F : D_N \to D, h \mapsto (u(h),
+       t(h)), und den beiden Abbildungen D \to K^r, G(u, t) := b\,u - t, \qquad H_1(u, t) := c\,u +
+       a\,G(u, t) = (c + a b)\,u - a\,t = b_1 u - a\,t, sind sowohl G als auch H_1 wegen der festen
+       Vektoren a, b, c, b_1 \in K^r offensichtlich K-linear. Für jedes v \in V_0 liegen v und a v in
+       D_N, also F(v) \in D und F(a v) \in D. Nach Schritt 2 und 3 gilt \begin{aligned} H_1(F(v)) -
+       G(F(a v)) &= \bigl(c\,u(v) + a\,(b u(v) - t(v))\bigr) - \bigl(b u(a v) - t(a v)\bigr) \\ &= c\,u(v) +
+       a\,c(\pi(v) + b v) - c(\pi(a v) + b a v) \\ &= c^2 v. \end{aligned} (Zur Gegenprobe auch direkt
+       über H_1(u,t) = b_1 u - a t: b_1 u(v) - a t(v) = b_1(\pi(av) - a\pi(v) + cv) - a(b\pi(av) -
+     b_1\pi(v)) = (b_1 - ab)\pi(av) + b_1 cv = c\pi(av) + b_1 cv; abzüglich G(F(av)) = c\pi(av) +
+     a b c v bleibt (b_1 - ab) c v = c^2 v.)
+  ●​ Schluss auf \dim V_0 \le 2e [bewiesen]: Da H_1(D) und G(D) feste Unterräume von K^r
+     der Dimension höchstens \dim D = e sind, folgt c^2 V_0 \subseteq H_1(D) + G(D) und
+     damit \dim V_0 = \dim(c^2 V_0) \le \dim H_1(D) + \dim G(D) \le 2 \dim D = 2e. (Die
+     Behauptung in der Verschärfung geht also tatsächlich durch; eine weitere Reduktion auf 1
+     \cdot e trägt dagegen nicht, weil F(v) und F(av) im Allgemeinen zwei verschiedene
+     Elemente von D sind.)
+
+4. Sonderprüfung: Wird wirklich nur (SC) gebraucht?
+
+Ja [bewiesen]. Überprüfung jeder einzelnen verwendeten Zutat gegen die Voraussetzungen:
+Zutat                  Verwendete          (SN2) nötig? (FE) nötig?      K unendlich /
+                       Voraussetzungen                                   \operatorname{cha
+                                                                         r} K?
+\dim K' = r - 3m       nur (Z)             nein         nein             nein
+(K-7 (T3), 0-b (ii))
+a_0 = 1, (SN1),        (Z) und (SC)        nein         nein             nein
+\operatorname{rk}\
+alpha_t \in \{1,2\}, t
+\in Y
+\Leftrightarrow
+c_1(t)=c_2(t)=0
+(0-a)
+J=                     (Z) und (SC)        nein         nein             nein
+\operatorname{spa
+n}\{q_k\}, q_k lin.
+unabh., \pi
+wohldefiniert (0-b
+(i), K-22)
+f_0(N) = J \cap        (Z) und (SC) (da nein            nein             nein
+a_1^{-1} J \cap        f_0 = \mathcal{B}
+a_2^{-1} J und         injektiv und f_i =
+V_0 = f_0(\widehat a_i f_0)
+S) = f_0(N) \cap
+a_1^{-1} f_0(N)
+\cap a_2^{-1}
+f_0(N) (0-b
+(iii)–(iv))
+Brent (A), (B), (C), (Z) und (SC)          nein         nein             nein
+(D), \kappa(j) \in
+K', (C′) (0-c, K-22)
+\Theta injektiv auf (Z) und (SC)           nein         nein             nein
+J^3_0 (0-d (ii),       (braucht nicht K' =
+K-25 (b))              J + a_1 J + a_2 J)
+\ker(c^2 \cdot) = K ist Körper             nein         nein             gilt für jeden
+\ker(c \cdot)          (nullteilerfrei)                                  Körper, auch
+Zutat              Verwendete      (SN2) nötig?          (FE) nötig?           K unendlich /
+                   Voraussetzungen                                             \operatorname{cha
+                                                                               r} K?
+                                                                               \operatorname{cha
+                                                                               r} K = 2
+Zwischenbefund zu Frage 1: Es gibt keine Stelle vom Typ „folgt nicht“. Der einzige echte
+formale Mangel ist die fehlende Definition von D_N (sowie die undefinierten Kurzzeichen p
+und \mathrm{pr}_1). Setzt man D_N := f_0(N) (oder D_N := J \cap a_1^{-1} J), so gelten sowohl
+das Lemma \dim f_0(\widehat S) \le 3e als auch die Verschärfung \dim f_0(\widehat S) \le 2e
+[bewiesen] für jeden Körper K, alle m \ge 1, r \ge 0 und jedes Verfahren für \langle 3, 2, m
+\rangle mit (SC) allein — ohne (SN2) und ohne (FE).
+(Ich warte auf dein „weiter“ für Schritt 2.)
+

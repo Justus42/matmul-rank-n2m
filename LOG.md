@@ -500,3 +500,21 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
 - **Zu Punkt 2, aus Git nachgesehen:** Pull Request 251 ist gemergt als `34e45d2` (23:33:13 UTC, Justus42), Kopf `2524705` (23:29:19 UTC). Aus dem Projekt wurde Pull Request 251 weder geändert noch gemergt. Die Fassung bei `2524705` hat kein Prüfer gelesen (Eintrag „Entwurf zum dritten Eintrag: Abweichungen aus N-09 eingearbeitet“).
 - **Zu Punkt 3:** Im Projektgedächtnis von der Schreibhand im Auftrag des Orchestrators gelöscht: `gemini-bridge` und `aussagen-abgleich-n3` (Angaben zur Bridge überholt, sie liest das Repo inzwischen selbst; übrige Angaben stehen im Index oder in anderen Einträgen). Berichtigt: `repo-schreibrechte` (Pull Requests an `main` und Merge eigener Pull Requests über den GitHub-MCP statt direktem Push, Lesen der Actions-Logs, Ort des Gedächtnis-Archivs). Der Index ist unverändert.
 - Kein Statuswechsel.
+
+## 29.11.2026 · Zwei weitere Fremdmodell-Anfragen außerhalb der Stufen
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (Zustimmung „Go“, 29.11.2026, 23:29 MEZ). Der Orchestrator hat daran nicht mitgewirkt. Die Anfragen gehören zu keiner Stufe und zählen in kein Budget einer Stufe.
+
+- **Anfrage an GPT 6.2 Sol** (Batch, 0,07 US-$): `erkundung/astra-erweiterung/auftrag-sol.md` mit `lemma-zur-pruefung.md` (Lemma und Beweis aus der ersten Antwort, ohne deren Kennzeichen) und zwei Dateien mit Bezeichnungen. Frage: an welcher Stelle folgt ein Schritt nicht. Antwort `openrouter/antwort-sol.md`, im Wortlaut: „Ich finde in den vier Schritten keine Stelle, an der die Folgerung nicht gilt.“ Benutzt werde nur (SC).
+- **Anfrage an GPT 6.2 Astra** (Batch, 0,89 US-$): `erkundung/astra-erweiterung/auftrag-2.md`. Antwort `openrouter/antwort-2.md`, Inhalt ohne Wertung: (1) e ≤ δ und e ≤ 2δ gelten nicht für beliebige Länge; angegeben ist ein Verfahren der Länge 6m mit (SC), (SN2), (FE), e = 6m und δ = 2m. (2) Behauptet wird unter (SC) und (FE) die Fassung e ≤ 2δ + 2η mit η = dim K[a_1,a_2]·K′ − dim K″. (3) Aus den Zahlenungleichungen allein folge damit keine Verbesserung über Yangs Schranke. Unter der unbewiesenen Annahme e ≤ 2δ ergäbe sich r ≥ (135m + 8)/28. (4) Der Beweis des Lemmas gebe sogar dim f_0(Ŝ) ≤ 2e.
+- **Die Überschlagsrechnung des Chats** außerhalb des Projekts, (183m + 12)/38, ist danach nicht die beste Folgerung und stand unter einer Annahme, die in dieser Allgemeinheit nicht gilt.
+- **Stand:** Alles ungeprüft und ohne Status. Zwei Modelle haben den Beweis des Lemmas in Prosa gelesen, eines davon ist sein Urheber. Lean hat nichts davon gesehen.
+- **Verbrauch der drei Anfragen zusammen:** 1,59 US-$ (0,63 + 0,07 + 0,89).
+
+## 30.11.2026 · Lesung durch Gemini außerhalb der Stufen
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt. Keine Anfrage über die Bridge, keine Kosten im Projekt: Justus hat die Datei `erkundung/gemini-frage/pruefdatei.md` selbst an seine Gemini-App gegeben und die Antwort in sechs Schritten als PDF zurückgebracht. Die Textauszüge liegen unter `erkundung/gemini-frage/antwort/` (mit `pdftotext` erzeugt, Formeln teils verstümmelt). Welches Gemini-Modell geantwortet hat, ist hier nicht festgehalten.
+
+- **Fehler in der Prüfdatei:** Beim Zusammenstellen fiel die Kopfzeile mit „D_N := f_0(N), p := dim K′“ weg. Die Antwort bemerkt das Fehlen und setzt D_N := f_0(N).
+- **Inhalt der Antwort, ohne Wertung:** (1) Im Lemma und in der Verschärfung auf dim V_0 ≤ 2e findet sie keine Stelle, an der ein Schritt nicht folgt; gebraucht werde nur (SC). (2) Das Gegenbeispiel der Länge 6m und e ≤ 2δ + 2η hält sie für richtig. (3) Einen Weg zu einer Schranke für η oder e bei Längen unter 5m sieht sie nicht; sie gibt ein weiteres Gegenbeispiel bei Länge 5m + 1 an und behauptet dim(K″/G) ≤ 5r − 24m − 2 für einen Unterraum G von K″. (4) Für m = 5k + 3 und Länge 24k + 15 seien damit für k ≥ 2 zwei der drei Restfälle ausgeschlossen, offen bleibe einer. (5) Als weiteren Weg nennt sie die Übertragung auf ⟨4,2,m⟩ mit einer Schranke dim K″ + 6·dim J ≤ 4·dim K′ + dim Z_2.
+- **Stand:** Alles ungeprüft und ohne Status. Das Lemma haben damit drei Modelle aus zwei Familien in Prosa gelesen; Lean hat nichts davon gesehen.
