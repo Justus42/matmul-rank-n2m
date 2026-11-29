@@ -57,3 +57,24 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - **Vergeben** (Orchestrator, etwa 14:01 UTC; genaue Zeiten folgen aus Git): S7-LW, Literaturwache nach Abschnitt 7, ein Subagent, Zieldatei `lit/WACHE.md`, Pull Request an `main`.
 - **Danach:** Runde 1 nach der Wache. Außerhalb der Runden ein Prüfer für Pull Request 215 (`lean/palomar327/formalization.yaml`, Kopf `866ea29a12ca93441df24dc95be7257b6e00f270`), nach Abschnitt 3 ohne Änderung der Datei und ohne Merge. Vor dessen Vergabe sieht die Schreibhand das Projektgedächtnis durch (Anweisung von Justus vom 25.11.2026).
 - **Vergeben außerhalb der Runden** (Orchestrator, etwa 14:02 UTC, nach der Meldung „sauber“ der Schreibhand zur Durchsicht des Projektgedächtnisses): S7-P1, Prüfer. Gegenstand `lean/palomar327/formalization.yaml` am Commit `866ea29` (Pull Request 215), Zieldatei `palomar/nacharbeit/n-08-bericht.md`, Pull Request an `main`. Positivliste: die von der Schreibhand genannten Lean-Dateien, Belege und Läufe, dazu `CLAUDE.md`, Abschnitt 5 von `PROTOKOLL.md` und das Muster `palomar/nacharbeit/n-03-bericht.md`. `archiv/LOG-bis-stufe-6.md` ist dem Prüfer ausdrücklich gesperrt. Er hält fest, was er deshalb nicht nachsehen konnte.
+
+## 29.11.2026 · Stufe 7: Literaturwache S7-LW geliefert, Runde 1 vergeben (Schreibhand, aus Git und der Meldung des Orchestrators)
+
+**S7-LW (Literaturwache nach Abschnitt 7)**
+
+- Geliefert: `lit/WACHE.md` (139 Zeilen angehängt, keine andere Datei), Pull Request 216, Merge `d2b1757` (14:05:03 UTC, Eltern `e72b40e` und `d517976`). Zwischen-Commits `510a368` (14:01:54 UTC, „Teil arXiv und Repos“) und `d517976` (14:04:35 UTC, „Teil FMM-Lille, Palomar und weitere Quellen“), beide auf Basis `2ad75cc`.
+- Ergebnis laut Bericht (Abschnitt „Ergebnis für die Abbruchregel 3“, wörtlich): „Abbruchregel 3 ist nicht berührt, soweit die erreichbaren Quellen reichen. Den Status setzt der Orchestrator.“ Keine neue Fassung von arXiv:2609.14393 (v3 vom 12.10.2026) oder 2609.22054 (v1), openai/math unverändert bei `3344da59`, Register Palomar: 1702 Einträge durchgesehen, außer dem projekteigenen Eintrag nichts zu ⟨n,2,m⟩.
+- Nicht erreichbar laut Bericht: `www.palomar-registry.org` („HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)“; `palomar-registry.org` und `data.palomar-registry.org` mit 200), ECCC ohne Browser-Kennung (`000`, mit Browser-Kennung nicht versucht), Semantic Scholar nach der ersten Abfrage 429 und 504.
+- Orchestrator: kein Anlass für Abbruchregel 3.
+- Verbrauch: ein Subagent, keine Fremdmodell-Anfrage. Dauer aus Git: Vergabe etwa 14:01 UTC (Angabe des Orchestrators), erster Zwischen-Commit 14:01:54 UTC, Merge 14:05:03 UTC, also etwa 4 Minuten. Hinweis ohne Wertung: Der erste Zwischen-Commit liegt weniger als eine Minute nach der genannten Vergabezeit.
+
+**Runde 1 der Stufe 7**
+
+- Vergeben (Orchestrator, etwa 14:06 UTC): vier Subagenten, keine Fremdmodell-Anfrage, Aufträge voneinander unabhängig, je eigene Zieldatei, Pull Requests an `main`:
+  - S7-01, Frage 1 (Übertragbarkeit von G-01 bis G-32 auf allgemeines m und r): `erkundung/s7-01-uebertragbarkeit.md`
+  - S7-02, Frage 2 (Restfall m = 12, Länge 58): `erkundung/s7-02-restfall-m12.md`
+  - S7-03, Frage 2 unabhängig ein zweites Mal: `erkundung/s7-03-restfall-m12.md`
+  - S7-04, Frage 3 (Gegenprobe an bekannten Verfahren): `erkundung/s7-04-gegenprobe.md`
+- S7-02 und S7-03 lesen einander und die anderen Aufträge nicht.
+- Vorgesehen: Frage 4 (Literatur) in Runde 2, die Einschätzung in Runde 3.
+- **Auslegung des Orchestrators:** Skripte eines Auftrags liegen neben der Zieldatei in einem eigenen Unterordner `erkundung/s7-0x/`. „Eine Zieldatei“ (CLAUDE.md Regel 2) liest er so, dass der Bericht die eine Datei ist und Rechenbelege dazugehören.
