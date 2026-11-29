@@ -1,0 +1,4 @@
+seed 20261129, 50 random data sets (z, beta, c) over Q
+  G in P2, c!=0: W forced to 0 in 50 of 50
+  G in P2, c=0: W forced to 0 in 0 of 50
+  G in P1, c!=0: W forced to 0 in 0 of 50
