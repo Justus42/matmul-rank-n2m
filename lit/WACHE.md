@@ -636,3 +636,49 @@ Alle 200 Einträge (Titel, Zusammenfassung, Satznamen, Klassifikation) mit dem r
 | `rank 35` | 2026-11-21-000005, 2026-10-19-000002 (beide fachfremd) |
 
 Dieselbe Schnittstelle mit `msc=<Code>`: `68Q17` → 22 Einträge ohne `next`, zur Matrixmultiplikation nur 2026-11-26-000064, 2026-10-13-000009, 2026-10-08-000005, 2026-10-07-000007, 2026-09-30-000014. `15A69` → 12, dieselben wie oben. `68W30` → 6, darunter 2026-11-14-000005/-000006. `68Q25` → erste Seite mit 25 Einträgen und `next` (nicht weiter verfolgt, siehe Punkt 5).
+
+**4. Eigener Eintrag PALOMAR-2026-11-26-000064 im Rohtext** (Abfragen 08:37 UTC)
+
+- `curl -sS https://data.palomar-registry.org/versions/PALOMAR-2026-11-26-000064.json` → 200, 332 Byte: eine Version, `"path": "entries/PALOMAR-2026-11-26-000064-v1.json"`, `"status": "registered"`, `"title": "The tensor rank of 4x2x4 matrix multiplication is 26 over every field"`, `"version": 1`.
+- `curl -sS https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000064-v1.json` → 200, 15173 Byte, `schema_version` 5. Wörtlich aus dem Rohtext:
+  - `"status": "registered"`, `"version": 1`, `"first_registered_on": "2026-11-26"`
+  - `"registered_at": "2026-11-26T23:15:51Z"`
+  - `"verification"`: `"verified_at": "2026-11-26T22:26:12Z"`, `"repository": "PalomarRegistry/PalomarSubmission"`, `"run_id": 45904241069`, `"workflow_run_attempt": 1`, Kerne `nanoda` und `con-ron`
+  - `"challenge_render"`: `"rendered_at": "2026-11-26T22:45:59Z"`
+  - `"review"`: `"outcome": "neutral"`, `"reviewed_at": "2026-11-26T23:11:57Z"`, `"reviewer_models": ["codex:gpt-6-sol"]`, `"warnings": []`
+  - `"preservation"`: `"archive_owner": "PalomarArchive"`, `"archived_at": "2026-11-26T23:16:12Z"`, Archiv-Repo `PalomarArchive/Justus42--matmul-rank-n2m--2ed839fcfc64`
+  - `"source"`: `"repository": "Justus42/matmul-rank-n2m"`, `"commit": "53e9608398bbeaaa7b9306d5b732f23ff6997171"`, `"project_path": "lean"`, Lizenz `Apache-2.0`
+  - `"formalization"`: `"theorem_names": ["MatMulRank.rank_four_two_four_eq_26"]`, `"challenge_path": "lean/MatMulRank/Challenge.lean"`, `"solution_path": "lean/MatMulRank/Solution.lean"`, `"lean_toolchain": "leanprover/lean4:v4.36.0"`, `"permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]`
+  - `"trust"`: `"level": "high"`, `"reasons": []`, `"challenge_lines": 97`
+  - `"classification"`: arXiv `cs.CC`, `math.AG`, `math.RA`; MSC `68Q17`, `15A69`, `14N07`
+  - `"submission"`: `"authorization": {"relationship": "maintainer"}`
+- `curl -sS "https://data.palomar-registry.org/api/v1/results?id=PALOMAR-2026-11-26-000064"` → 200, ein Eintrag, `"published_at":"2026-11-26T23:15:51Z"`, `"abbreviated": false`.
+- Die Zeichenfolge `23:18` kommt in keiner der drei Antworten und nicht in `feed.xml` vor. Ein Feld mit dem Wert 23:18:25 steht im Rohtext nicht.
+- `curl -sS "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1"` → 200, 2386 Byte, nur die Hülle „Reading registry entry…“ (Inhalt lädt per JavaScript), ohne Daten des Eintrags.
+
+**5. Gesamtes Register über die Such-Schnittstelle**
+
+`curl -sS https://data.palomar-registry.org/api/v1/results` ohne Filter, dann den `next`-Verweisen gefolgt (`?cursor=…`): 67 Seiten, 1675 Einträge, alle IDs verschieden (`totals` auf der ersten Seite `{"results": 1675, "projects": 1270}`, `revision` 1556; ein Eintrag mehr als bei den Abfragen unter 3). Ein Eintrag war gekürzt (`"abbreviated": true`): PALOMAR-2026-11-27-000016; dessen Volltext `…/entries/PALOMAR-2026-11-27-000016-v1.json` (200, „Tensor stability and flat orthogonal optimization“) ohne Bezug.
+
+Über alle 1675 Einträge zwei reguläre Ausdrücke (ohne Groß-/Kleinschreibung):
+- Fach: `matrix multiplication|matrix-multiplication|matmul|tensor rank|bilinear (algorithm|complexity)|multiplication tensor|strassen|hopcroft|<d,d,d>|⟨d,d,d⟩|(d,2,d)|d x d x d` (auch mit ×). Treffer zur Matrixmultiplikation: 2026-11-26-000064 (4×2×4), 2026-11-21-000018 (Strassen), 2026-11-14-000006 (9×11×11 ≤ 708), 2026-11-14-000005 (9×10×11 ≤ 640), 2026-10-28-000017, 2026-10-13-000009 (3×3 ≥ 21), 2026-10-11-000007 und 2026-10-08-000005 (ω ≤ 9/4), 2026-10-07-000007 (ω < 2.3710449), 2026-09-30-000014 (I/O-Schranken), 2026-09-01-000006. Sonst nur fachfremd: 2026-11-29-000023 („2 x 2 x 2“ bei Gitterfärbungen), 2026-11-28-000095 (Lickteig), 2026-11-26-000003 („(3, 2, 3)“ bei Booleschen Funktionen), 2026-10-28-000015.
+- Format: jede Anordnung von 3, 2, 7 mit `x`, `×` oder Komma als Trenner. Treffer nur 2026-11-29-000005 und 2026-10-17-000018, beide „2, 3, 7“ als Dreiecksgruppe bzw. Graphentheorie, ohne Bezug zur Matrixmultiplikation.
+
+#### Befund
+
+Im Register steht kein Eintrag zu ⟨3,2,7⟩ in irgendeiner Schreibweise: keine untere Schranke 35, kein Verfahren mit 34, keine Bestimmung des Rangs. Zu einem Format ⟨n,2,m⟩ steht dort nur der projekteigene Eintrag PALOMAR-2026-11-26-000064 (4×2×4). Die Einträge zur Matrixmultiplikation sind die unter 5 genannten. Für den eigenen Eintrag zeigt der Rohtext `"registered_at": "2026-11-26T23:15:51Z"` und in der Such-Schnittstelle `"published_at":"2026-11-26T23:15:51Z"`; der Wert 23:18:25 UTC kommt im Rohtext nicht vor.
+
+Für die Abbruchregel 3: Was das Register zeigt, enthält keinen Eintrag, der das Ziel zu ⟨3,2,7⟩ löst. Den Status setzt der Orchestrator.
+
+#### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| palomar-registry.org (Startseite, llms.txt, assets/app.js, entry.html) | ja (200) |
+| data.palomar-registry.org (recent.json, feed.xml, api/v1/results, versions/, entries/) | ja (200) |
+| www.palomar-registry.org | nein: `HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)` |
+| submit.palomar-registry.org | nicht abgefragt (nach Auftrag ausgeschlossen) |
+
+#### Einschränkungen
+
+Gelesen wurde nur, was die Schnittstelle zum Stand `revision` 1556 (29.11.2026, etwa 08:40 UTC) liefert: je ID die neueste aktive Version. Ältere Versionen fremder Einträge und zurückgezogene Einträge sind nicht durchgesehen. Die Suche über reguläre Ausdrücke erfasst nur die von der Schnittstelle gelieferten Felder (Titel, Zusammenfassung, Autoren, Satznamen, Klassifikation), nicht die Lean-Quellen der Einträge.
