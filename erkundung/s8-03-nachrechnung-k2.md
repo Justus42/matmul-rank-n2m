@@ -41,7 +41,7 @@ Wie Lage (L) im Bauplan zu 3×2×7 (Abschnitt 1.2) mit 7 → 12, 34 → 58: K is
 
 **δ** : f_0(N)³ → K^58 × K^58 × K^58, (n_01, n_02, n_12) ↦ (a_1n_01 + a_2n_02, −n_01 + a_2n_12, −n_02 − a_1n_12). Das ist die Koszul-Abbildung aus dem Beweis von K-3, mit Elementen von f_0(N) an der Stelle der Linearformen ψ_ik·w.
 
-Grundtatsachen, die ich aus der Kette für allgemeines m, r übernehme (dort für ein beliebiges Verfahren mit (SN1) oder (SC) bewiesen, ohne Gebrauch von 7 oder 34): K-7, K-12 (Kernteil: a_0 = 1, f_0 = ℬ, f_i = a_i·f_0), K-13 bis K-17, K-22 ((A) bis (D) mit 3m = 36 Vektoren b_iq_k, κ, (C′)), K-25 (b), (c), K-26, K-6, K-2. In den Beweisen dieser Glieder kommt m = 7 nur als Zahl der Indizes k vor; ich habe jede Stelle mit m = 12 nachgelesen.
+Grundtatsachen, die ich aus der Kette für allgemeines m, r übernehme (dort für ein beliebiges Verfahren mit (SN1) oder (SC) mit Beweis ausgeschrieben, ohne Gebrauch von 7 oder 34): K-7, K-12 (Kernteil: a_0 = 1, f_0 = ℬ, f_i = a_i·f_0), K-13 bis K-17, K-22 ((A) bis (D) mit 3m = 36 Vektoren b_iq_k, κ, (C′)), K-25 (b), (c), K-26, K-6, K-2. In den Beweisen dieser Glieder kommt m = 7 nur als Zahl der Indizes k vor; ich habe jede Stelle mit m = 12 nachgelesen.
 
 ---
 
@@ -116,7 +116,7 @@ r = 60 tuples: 82 tuples
 r = 61 tuples: 156 tuples
 ```
 
-Gefolgert wird nur: Das Programm stimmt mit 3.2 überein, für k = 1 bis 30 mit der geschlossenen Form. „without I: 1 tuple“ heißt: Lemma I folgt hier schon aus Lemma H und Lemma B für Ŝ (so wird es auch bewiesen). Die Spalten `Kpp_upper`, `Kpp_lower`, `delta_image` sind die Zahlen aus (★), dem Zerlegungssatz und (KS′) (Abschnitt 4).
+Gefolgert wird nur: Das Programm stimmt mit 3.2 überein, für k = 1 bis 30 mit der geschlossenen Form. „without I: 1 tuple“ heißt: Lemma I folgt hier schon aus Lemma H und Lemma B für Ŝ (so lautet auch der Beweis von K-17). Die Spalten `Kpp_upper`, `Kpp_lower`, `delta_image` sind die Zahlen aus (★), dem Zerlegungssatz und (KS′) (Abschnitt 4).
 
 ---
 
