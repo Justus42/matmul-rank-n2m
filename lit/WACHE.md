@@ -500,3 +500,100 @@ Offenlegung: Ein einzelner GET ohne Daten an `https://submit.palomar-registry.or
 ### Einschränkungen
 
 Register Palomar nur mittelbar geprüft. Keine Vollständigkeit garantiert.
+
+---
+
+## 29.11.2026 (zu Beginn von Stufe 6)
+
+Auftrag S6-LW (Rolle Literaturwächter), außerhalb der Runden. Zeiten aus den Git-Zeitstempeln der Commits auf dem Zweig `claude/project-thread-9hmwc2` (Ausgangspunkt `45a9c02`). Das wörtliche Suchprotokoll steht in diesem Eintrag, weil der Auftrag nur `lit/WACHE.md` freigibt. Ausführender Thread meldet als Modellbezeichnung claude-opus-5-5. Keine Subagenten, keine Abruf-Agenten, keine Fremdmodell-Anfrage.
+
+Vergleichsstand aus den letzten Einträgen: arXiv:2609.14393 v3 (12.10.2026), arXiv:2609.22054 v1 (18.09.2026), fallnlove/mm325_proof `759cf4a8`, openai/math `3344da59`, cs.CC zuletzt direkt gelesen am 26.11.2026.
+
+### Suchprotokoll
+
+Alle Abfragen am 29.11.2026 ab 08:23 UTC aus der Umgebung des Threads, mit curl über den Proxy der Umgebung, ohne geänderte Browser-Kennung.
+
+**1. arXiv:2609.14393 und arXiv:2609.22054, Versionslisten**
+
+- `curl -s https://arxiv.org/abs/2609.14393` → 200. Submission history: „[v1] Sun, 13 Sep 2026 09:06:39 UTC (5 KB)“, „[v2] Mon, 28 Sep 2026 08:46:13 UTC (7 KB)“, „[v3] Mon, 12 Oct 2026 02:22:15 UTC (9 KB)“. Keine neue Fassung.
+- `curl -s https://arxiv.org/abs/2609.22054` → 200. Submission history: „[v1] Fri, 18 Sep 2026 17:46:25 UTC (8 KB)“. Keine neue Fassung.
+
+**2. fallnlove/mm325_proof und weitere Repos (über git, nicht über die REST-API)**
+
+| Befehl `git ls-remote https://github.com/<repo> HEAD` | Ergebnis | gegenüber letztem Stand |
+|---|---|---|
+| fallnlove/mm325_proof | `759cf4a8524d4212e7832046204c90b9361ba2bb` | unverändert |
+| openai/math | `3344da59991ed94f9ba711217b29c1d760badfa6` | unverändert |
+| dronperminov/FastMatrixMultiplication | `f70078cd9d1674cbc9c27e71011d4d6dff771d40` | unverändert |
+| wcgbg/tensor-rank-lower-bound | `9db3d215267932ba3e8801a10655a2d538ed13d8` | unverändert |
+| mkauers/matrix-multiplication | `12c26b29a5458e173813911fb4f2c2865fba841e` | unverändert |
+| solven-eu/matmulcatalog | `4a63ff16e773b190b96f4ea067d9ffb7867e4b49` | neu (zuletzt `409563ec`) |
+
+solven-eu/matmulcatalog: `git fetch --filter=blob:none --shallow-since=2026-11-25 … HEAD`, dann `git log` und `git diff --stat 409563ec..4a63ff1`. Zwei neue Commits: `0966ca5` (26.11.2026 14:45 UTC, „Regenerate docs/*.json + upstream comparison reports“) und `4a63ff1` (28.11.2026 21:04 UTC, „Sync reference catalogs + import upstream schemes [skip ci]“). Geändert nur `docs/catalog.json` und `references/catalogs/upstream-repo-ranks.json`, keine neue Verfahrensdatei mit 2x3x7 oder einer Permutation im Namen. In `docs/catalog.json` (Stand `4a63ff1`) stehen zum Format fünf Einträge, alle mit Rang 35: `bud-bases/section7/2x3x7-r35-perminov_serbase_Q-6b81da2.json` (Q, R, C), `known/section7/2x3x7-r35-perminov_cr99_cn140_ZT_reduced-44379d2.json`, `known/section7/2x3x7-r35-perminov_ZT_v2-129ebee.json`, `constructed/section7/2x3x7-r35-hk71-d048b18.json`, `derived/section7/7x2x3-r35-derived-b590361.json` (je F2, F3, Z, Q, R, C), jeweils mit `"fmm_lille": {"best_rank": 35, …}`. `upstream-repo-ranks.json` enthält keine Zeile zu 2x3x7.
+
+**3. openai/math**
+
+HEAD `3344da59` wie im letzten Eintrag. Damit keine neuen Commits, keine neuen Familien in `CONTENTS.md` und keine neuen Verzeichnisse in `preprints/`. Nach dem letzten Eintrag steht dort nichts zu ⟨n,2,m⟩.
+
+**4. cs.CC und arXiv-Suche**
+
+- `curl -s https://arxiv.org/list/cs.CC/new` → 200, Kopf „Showing new listings for Thursday, 26 November 2026“ (7 neue, 10 Querlistungen, 10 Ersetzungen). Diese Liste war schon Gegenstand der Wache R4 vom 26.11.2026. Seither keine neue Tagesliste.
+- `curl -s "https://arxiv.org/list/cs.CC/recent?skip=0&show=500"` → 200, Tage 26., 25., 24., 23. und 20.11.2026 (17, 13, 14, 11, 9 Einträge, 64 zusammen), gleiche Zählung wie in Wache R4.
+- arXiv-API `https://export.arxiv.org/api/query?search_query=<q>&sortBy=submittedDate&sortOrder=descending&max_results=6` (über http zuerst 301, dann über https 200):
+  - `cat:cs.CC AND abs:"tensor rank"`: neuester Treffer 2611.01055 (31.10.2026), danach 2609.18722, 2609.14393v3, 2609.06725v2, 2608.16649, 2608.10179. Nichts Neues.
+  - `cat:cs.CC AND abs:"matrix multiplication"`: 2611.34814 und 2611.34664 (25.11.2026), 2611.09764, 2611.09716, 2611.07786, 2611.06608. Alle schon in früheren Wachen genannt oder ohne Bezug.
+  - `cat:cs.CC AND abs:"lower bound" AND abs:"matrix multiplication"`: 2611.34814, 2611.06608, 2611.02684, 2610.01639, 2609.06725v2, 2608.19092. Nichts zu ⟨n,2,m⟩.
+  - `abs:"tensor rank" AND abs:"matrix multiplication"` (alle Kategorien): 2609.18722, 2609.14393v3, 2609.06725v2, 2607.02241v2, 2605.21738v2, 2604.01386v2. Nichts Neues.
+  - `all:"2x3x7" OR all:"3x2x7" OR all:"2x7x3"`: kein Treffer.
+- Dieselbe API mit `sortBy=lastUpdatedDate&max_results=8`:
+  - `abs:"matrix multiplication" AND abs:rank`: neueste 2611.34814, 2611.34664 (25.11.), 2611.31963, 2611.31869, 2611.31155 (3×3, Rang 23), 2602.21797v2 (Ersetzung 23.11.), 2611.25826, 2610.27508v3. Kein Bezug zu ⟨n,2,m⟩.
+  - `ti:"matrix multiplication"`: 2601.07508v3, 2609.39816v2, 2611.31937 (alle 24.11.), 2602.21797v2, 2611.30275, 2405.06121v3, 2611.07622v2, 2610.42012v2. Kein Bezug.
+
+**5. Register Palomar**
+
+- `curl -sS https://palomar-registry.org/` → `curl: (56) CONNECT tunnel failed, response 403`
+- `curl -sS https://www.palomar-registry.org/` → dasselbe
+- `curl -sS https://data.palomar-registry.org/recent.json` → dasselbe; mit `-v`: `HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)`
+- `curl -sS "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1"` → dasselbe
+
+Das Register war nicht erreichbar. Nach dem Auftrag kein Ausweichen auf Umwege; die Archiv-Kopien bei GitHub (Wache S5) wurden diesmal nicht durchgesehen. Der projekteigene Eintrag PALOMAR-2026-11-26-000064 (4×2×4) ist nach Angabe von Justus registriert (LOG.md, 29.11.2026); gesehen hat ihn dieser Thread nicht.
+
+**6. FMM-Lille**
+
+- `curl -s https://fmm.univ-lille.fr/2x3x7.html` → 200, 8754 Byte, `Last-Modified: Fri, 29 May 2026 18:30:16 GMT`. Überschrift „Description of fast matrix multiplication algorithm: ⟨2×3×7:35⟩“, Zerlegung ⟨2×3×7:35⟩ = ⟨2×3×3:15⟩ + ⟨2×3×4:20⟩.
+- `curl -s https://fmm.univ-lille.fr/` → 200, `Last-Modified: Tue, 24 Nov 2026 12:04:40 GMT` (wie in Wache R4). Zeile `id="2x3x7"`: fast_tensor_rank 35, classical_tensor_rank 42.
+
+**7. Weitere Quellen (nicht im Auftrag verlangt)**
+
+- Zenodo-API `https://zenodo.org/api/records?q=<q>&sort=newest`: `"matrix multiplication" AND rank` → 200, neueste 24645022 (29.11.), 24631521 (28.11., Storm, „Unit-ZERO … Exact Matrix-Multiplication Constructions“, Beschreibung gelesen: Strassen-Atome und ein rationales Verfahren mit 48 Produkten, kein Bezug), 24616008, 24539185, 24404332 (4×4), weiter ältere. `"2x3x7" OR "3x2x7" OR "2x7x3"` → 0 Treffer. `"tensor rank" AND "lower bound"` → 27 Treffer, neueste 24645831 (29.11., „The rank of 4×4 matrix multiplication over F2 is at least 35“), 24642439, 24629394, 24612511, 24583539; kein Bezug zu ⟨n,2,m⟩.
+- ECCC: `curl -s https://eccc.weizmann.ac.il/reports/` ohne Browser-Kennung → `000`. Ein Abruf mit Browser-Kennung wurde von der Freigabeprüfung der Umgebung abgelehnt und nicht wiederholt. ECCC ist deshalb nicht gesichtet.
+- MathOverflow und Semantic Scholar: nicht abgefragt.
+
+### Ergebnis für die Abbruchregel 3
+
+**Nicht gefunden:** kein Beweis von R(⟨3,2,7⟩) ≥ 35 (in keiner Permutation, über keinem Körper), kein Verfahren mit 34 Multiplikationen, keine Bestimmung des Rangs. FMM-Lille (Haupttabelle Stand 24.11.2026 und 2x3x7.html) und solven-eu/matmulcatalog (`4a63ff1`, 28.11.2026) führen das Format weiter mit 35. Bester veröffentlichter Stand unverändert: untere Schranke 34 (2609.14393 v3), obere Schranke 35 (HK71). Abbruchregel 3 ist nicht berührt, soweit die erreichbaren Quellen reichen; das Register Palomar war nicht erreichbar. Status: behauptet.
+
+### Pflichtpunkte nach Abschnitt 7
+
+- arXiv:2609.14393: Versionsliste direkt gelesen, v3 vom 12.10.2026 bleibt die neueste. arXiv:2609.22054: nur v1 vom 18.09.2026.
+- fallnlove/mm325_proof `759cf4a8`: unverändert.
+- openai/math `3344da59`: unverändert, also keine neuen Commits, Familien oder Verzeichnisse in `preprints/`.
+- cs.CC: seit der Liste vom 26.11.2026 keine neue Tagesliste; arXiv-API-Suchen ohne neuen Treffer zu ⟨n,2,m⟩ oder zu einer Rangschranke eines festen Formats ⟨n,2,m⟩.
+- Register Palomar: nicht erreichbar (palomar-registry.org, www.palomar-registry.org, data.palomar-registry.org am Proxy gesperrt). Nicht geprüft.
+- FMM-Lille 2x3x7: erreichbar, ⟨2×3×7:35⟩ unverändert.
+
+### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| arXiv (abs, list, export-API über https) | ja |
+| github.com über git | ja |
+| fmm.univ-lille.fr | ja |
+| zenodo.org (API) | ja |
+| palomar-registry.org, www.palomar-registry.org, data.palomar-registry.org | nein: `HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)` |
+| eccc.weizmann.ac.il | ohne Browser-Kennung nein (`000`); mit Browser-Kennung nicht versucht, weil von der Freigabeprüfung der Umgebung abgelehnt |
+| mathoverflow.net, api.semanticscholar.org, Google Scholar | nicht abgefragt |
+
+### Einschränkungen
+
+Keine Vollständigkeit garantiert. Register Palomar und ECCC nicht gesichtet. Von Zenodo nur die neuesten Treffer je Anfrage gesichtet. Sehr neue Einreichungen bei arXiv erscheinen erst mit der nächsten Tagesliste.
