@@ -194,3 +194,226 @@ Summe 0 + 5 + 2 + 4 = 11. Dazu Glied 0: alle fünf Teile übertragen sich (0-a b
 2. **Die 7/34-Sätze stehen nicht in `variable {m r}`-Abschnitten.** Die Übertragungen (0-a bis 0-d, Glied 2, 7, 9, 10, 1) brauchen deshalb neue Sätze. Der einfachste Weg ist eine Kopie des Beweises mit geändertem Kopf; die Hilfssätze aus `K327*.lean`, die schon allgemein sind, werden importiert und nicht kopiert.
 3. **Die Dateien `K327*.lean` bleiben unverändert.** Sie gehören zur Lösung des Eintrags zu 3×2×7 (`MatMulRank/Solution327.lean` importiert `YangBounds.K327Endsatz`, und `lean/comparator327.json` nennt `MatMulRank.Solution327`); das Protokoll verlangt, dass die Dateien der beiden Einreichungen unverändert bleiben und neue Aussagen in neuen Dateien stehen. Ich lese das streng: Auch eine Verallgemeinerung von `restfall` auf `{m r}` in `K327Restfall.lean` ändert diese Dateien und unterbleibt (Abschnitt 7, Hinweis 1).
 4. **Zwei Fassungen von f_0(N).** Im Bestand ist f_0(N) `(N alg).map (φ alg 0)`, in (★) `J ⊓ J.comap (mulLeft a₁) ⊓ J.comap (mulLeft a₂)`. 0-b (iii) verbindet beide; das Gerüst benutzt im Familienteil durchweg die zweite Fassung über die Definition `f0N` (Abschnitt 3.2).
+
+---
+
+## 3. Vorgeschlagene Aussagen des Gerüsts
+
+### 3.1 Allgemeines
+
+- Namensraum `YangBounds.Fam`, Programmcode englisch (`CLAUDE.md` Regel 11). Jede neue Datei hat den Kopf `module`, nur `public import` und `@[expose] public section` wie die `K327*`-Dateien (Anforderungen aus `palomar/ANFORDERUNGEN.md`). Kein eigenes Axiom, kein `native_decide`.
+- **Neue Dateien, keine Änderung an `K327*.lean`** (Abschnitt 2, Hinweis 3). Allgemeine Hilfssätze aus `K327*.lean` werden importiert; Sätze, die dort nur für 7/34 stehen, bekommen hier einen neuen Satz für allgemeines m, r oder für die Familie.
+- **Eine Datei je späterem Beweisauftrag**, wie im Bauplan zu Stufe 6: Jede Aussage mit `sorry` liegt in der Datei, die ihr Beweisauftrag ändert (3.5). Jeder Beweisauftrag darf alle Aussagen des Gerüsts benutzen, auch solange sie `sorry` zeigen.
+- **Parametrisierung durch k.** Kontext der Familienaussagen, wenn nichts anderes steht:
+  `variable {K : Type u} [Field K] (k : ℕ) (hk : 1 ≤ k) (alg : BilinearAlgorithm K 3 2 (5 * k + 2) (24 * k + 10)) (hs : Scaled alg) (h2 : YangN3Teil3.SN2 alg)`. Kein `[Infinite K]` im Kern. Alle Zahlen sind lineare Ausdrücke in k; `omega` schließt jede Zählung. Größen mit Subtraktion (dim Ŝ = 3k − 2) werden ohne Subtraktion geschrieben (`finrank … + 2 = 3 * k`). Ersatz, falls der Bau mit `Fin (5 * k + 2)` Schwierigkeiten macht: allgemeine `{m r}` mit `(hmr : 5 * r = 24 * m + 2) (hm : 7 ≤ m)`; das ist eine Wortlautänderung nach „Aussagen ändern“, kein Wechsel zu k = 2 (Abschnitt 6).
+- „Lean-nah“ heißt wie im Bauplan zu Stufe 6: so nah an Lean, wie es ohne Bau geht. Genaue Typen legt der Gerüstauftrag fest; er darf Wortlaute ändern, wenn das Gerüst sonst nicht baut, mit altem und neuem Wortlaut im Bericht.
+
+### 3.2 Definitionen (Datei `YangBounds/FamDefs.lean`, ohne `sorry`)
+
+Wiederverwendet: alles aus `K327Defs.lean` (Abschnitt 2, Hinweis 1), `S4BedingterAusschluss.{aVec, bVec, pVec, qVec, Wmap, Kprime, Jspace, cVec, ev, mulP}`, `YangN3Teil3.{SN1, SN2, f, φ, J, Kbar, L, H, N, Ssub}`. Neu, alle für `alg : BilinearAlgorithm K 3 2 m r` mit beliebigen m, r:
+
+| Name | Bedeutung | Lean-nah |
+|---|---|---|
+| `f0N alg` | f_0(N) in der J-Fassung | `Jspace alg ⊓ (Jspace alg).comap (LinearMap.mulLeft K (aVec alg 1)) ⊓ (Jspace alg).comap (LinearMap.mulLeft K (aVec alg 2))` |
+| `V0 alg` | V_0 = f_0(Ŝ) in der J-Fassung | `f0N alg ⊓ (f0N alg).comap (mulLeft (aVec alg 1)) ⊓ (f0N alg).comap (mulLeft (aVec alg 2))` |
+| `subP1 alg X` | X·P_1 = X + a_1X + a_2X | `X ⊔ X.map (mulLeft (aVec alg 1)) ⊔ X.map (mulLeft (aVec alg 2))` |
+| `cube M` | M³ ⊆ (K^r)³ | `⨅ i : Fin 3, M.comap (pr i)` |
+| `delta alg` | δ | lineare Abbildung `(Fin 3 → Fin r → K) →ₗ[K] (Fin 3 → Fin r → K)`, `h ↦ ![aVec 1 * h 0 + aVec 2 * h 1, -h 0 + aVec 2 * h 2, -h 1 - aVec 1 * h 2]` |
+| `omega12 alg` | ω_12 | `aVec alg 1 * bVec alg 2 - aVec alg 2 * bVec alg 1` |
+
+`V0` und `f0N` sind bewusst ohne N und Ŝ erklärt: (★) spricht in der J-Fassung, und die Glieder 4 bis 10 brauchen N und Ŝ nur über ihre Dimensionen; die Verbindung gibt F-04.
+
+### 3.3 Aussagen
+
+**Aus dem Tor (vor dem Gerüst ohne `sorry`, Wortlaut und Dateien wie auf `stufe8`):**
+
+| Nr. | Name | Aussage (Lean-nah) | Glied |
+|---|---|---|---|
+| F-01 | `kpp_dim_bound` | Wortlaut aus Abschnitt 6 der Einschätzung (in Glied 3 (3a) wiedergegeben) | 3 (3a) |
+| F-02 | `kpp_dim_bound_alg` (Name nach Tor) | `{m r} (alg : BilinearAlgorithm K 3 2 m r) (hs : Scaled alg) : finrank K (Kpp alg) + 3 * m ≤ 3 * finrank K (Kprime alg) + finrank K (f0N alg)` | 3 (3b) |
+
+Die Probe `finrank K (Kpp alg) = 21` für 7/34 (Tor, Punkt 2) gehört nicht zum Weg der Familie und wird vom Gerüst nicht benutzt.
+
+**Mit `sorry` (17).** Spalte „hängt ab von“: Aussagen des Gerüsts und vorhandene Sätze, die der Beweis nach Abschnitt 1 benutzt.
+
+*Allgemein in m, r (Glied 0):*
+
+| Nr. | Name | Aussage (Lean-nah) | Glied | hängt ab von |
+|---|---|---|---|---|
+| F-03 | `scaled_basics_gen` | `{m r} (alg) (hs)`: wie `K327.scaled_basics` mit `Fin m` statt `Fin 7` | 0-a | – (Beweis von `scaled_basics`) |
+| F-04 | `spaces_gen` | `{m r} (alg) (hs)`: `YangN3Teil3.J alg = Jspace alg ∧ LinearIndependent K (qVec alg) ∧ finrank K (Jspace alg) = m ∧ (N alg).map (φ alg 0) = f0N alg ∧ (Ssub alg).map (φ alg 0) = V0 alg ∧ (∀ p, finrank K (p.map (φ alg 0)) = finrank K p) ∧ (finrank K (range (L alg)) = finrank K (Kbar alg) → Kprime alg = subP1 alg (Jspace alg))` | 0-b | F-03, `finrank_J`, `φ0_injective`, Beweise aus `K327Spaces.lean` |
+| F-05 | `brent_groups_gen` | `{m r} (alg) (hs)`: wie `K327.brent_groups` mit `Fin m` | 0-c | F-03, `decomp_W_bq_sum`, `W_aq`, `W_ap`, `W_bq`, `brent` |
+| F-06 | `decomp_gen` | `{m r} (alg) (hs)`: `Kpp alg ⊔ (Kprime alg).map (mulLeft (bVec alg 0)) = ⊤ ∧ r ≤ finrank K (Kpp alg) + finrank K (Kprime alg) ∧ (∀ j ∈ J30 alg, Theta alg j = cVec alg 1 * j 1 + cVec alg 2 * j 2) ∧ Set.InjOn (Theta alg) (J30 alg) ∧ Disjoint ((J30 alg).map (Theta alg)) (Kprime alg) ∧ (Kprime alg = subP1 alg (Jspace alg) → finrank K (J30 alg) + finrank K (Kprime alg) = 3 * m) ∧ ∀ i k, ∀ j ∈ Jspace alg, (aVec alg i * bVec alg k - aVec alg k * bVec alg i) * j ∈ Kpp alg` | 0-d | F-04, F-05, `decomp_*` (allgemein) |
+| F-07 | `delta_props` | `{m r} (alg) (h : Fin 3 → Fin r → K)`: `syzMap alg (delta alg h) = 0 ∧ Theta alg (delta alg h) = -(cVec alg 1 * h 0 + cVec alg 2 * h 1 + omega12 alg * h 2) ∧ (delta alg h = 0 ↔ h 0 = aVec alg 2 * h 2 ∧ h 1 = -(aVec alg 1 * h 2)) ∧ (h ∈ cube (f0N alg) → delta alg h ∈ cube (Jspace alg))` | 0-e | – (Rechnung, `ring`) |
+
+*Familie, Restfall und V_0 (Glieder 2, 4, 5):*
+
+| Nr. | Name | Aussage (Lean-nah) | Glied | hängt ab von |
+|---|---|---|---|---|
+| F-09 | `restfall_fam` | `(k) (hk) (alg) (h1 : SN1 alg) (h2)`: `finrank K (Kbar alg) = 4 * k + 2 ∧ finrank K (range (L alg)) = 4 * k + 2 ∧ finrank K (range (H alg)) = 2 * k + 2 ∧ finrank K (N alg) = 3 * k ∧ finrank K (Ssub alg) + 2 = 3 * k` | 2 | `finrank_Kbar`, `rank_L_le_q`, `ineq_G`, `lemma_H`, `lemma_I`, `restfall_Ssub_add_two_le` |
+| F-10 | `spaces_fam` | `(k) (hk) (alg) (hs) (h2)`: `finrank K (Kprime alg) = 9 * k + 4 ∧ Kprime alg = subP1 alg (Jspace alg) ∧ finrank K (f0N alg) = 3 * k ∧ finrank K (V0 alg) + 2 = 3 * k ∧ finrank K (J30 alg) = 6 * k + 2 ∧ finrank K ((J30 alg).map (Theta alg)) = 6 * k + 2` | 2 (Folgerungen) | F-03, F-04, F-06, F-09, `decomp_finrank_Kprime` |
+| F-11 | `V0_fam` | `(k) (hk) (alg) (hs) (h2)`: `f0N alg = subP1 alg (V0 alg) ∧ ∀ v ∈ V0 alg, wP alg v 2 ≤ Jspace alg` | 4 | F-03, F-04, F-10, `lemma_B`, `vectorW_mulP_succ`, `vectorW_mulP_zero` |
+| F-12 | `KS'_fam` | `(k) (hk) (alg) (hs) (h2)`: `J30 alg = (cube (f0N alg)).map (delta alg)` | 5 | F-07, F-10 |
+
+*Familie, Strecke nach K″ (Glieder 3c, 6 bis 10):*
+
+| Nr. | Name | Aussage (Lean-nah) | Glied | hängt ab von |
+|---|---|---|---|---|
+| F-13 | `theta_le_fam` | `(k) (hk) (alg) (hs) (h2)`: `(J30 alg).map (Theta alg) ≤ Kpp alg` | 6 (6a) | F-06 (ω·J), F-07, F-12 |
+| F-14 | `kpp_fam` | `(k) (hk) (alg) (hs) (h2)`: `finrank K (Kpp alg) = 15 * k + 6` | 3 (3c) | F-02, F-04, F-06, F-10 |
+| F-15 | `satzG_GM_fam` | `(k) (hk) (alg) (hs) (h2)`: `finrank K (Kpp alg) = 15 * k + 6 ∧ IsAModule alg (Kpp alg) ∧ Kpp alg = Kprime alg ⊔ (J30 alg).map (Theta alg) ∧ Disjoint (Kprime alg) ((J30 alg).map (Theta alg)) ∧ Kpp alg ⊔ (Kprime alg).map (mulLeft (bVec alg 0)) = ⊤` | 6 | F-06, F-07, F-10, F-12, F-13, F-14 |
+| F-16 | `satzG_G0_G3_fam` | `(k) (hk) (alg) (hs) (h2) (hf : FiberProp alg)`: wie `K327.satzG_G0_G3` ohne `IsW`, mit `(Yset alg).card = 18 * k + 8 ∧ (Om alg).card = 6 * k + 2` | 7 | F-03, F-06, F-10, F-15, `fiber_decomposition` |
+| F-17 | `G4'_fam` | `(k) (hk) (alg) (hs) (h2) (hf)`: `∀ z ∈ Om alg, ∃ v ∈ V0 alg, v z ≠ 0` | 8 | F-07, F-11, F-12, F-16 |
+| F-18 | `operators_fam` | `(k) (hk) (alg) (hs) (h2) (hf)`: wie `K327.operators` ohne `IsW`, mit `finrank K ((Kpp alg).map (onSet (Yset alg))) = 9 * k + 4` und `y : Fin (5 * k + 2) → K` | 9 | F-05, F-10, F-15, F-16, `split_operators` |
+| F-19 | `local_fam` | `(k) (hk) (alg) (hs) (h2) (hf)`: `∀ v ∈ V0 alg, ∀ z ∈ Om alg, v z = 0` | 10 | F-05, F-11, F-16, F-18, `local_exists_eta` |
+
+*Rahmen (Glied 1 (1b)):*
+
+| Nr. | Name | Aussage (Lean-nah) | Glied | hängt ab von |
+|---|---|---|---|---|
+| F-21 | `no_zero_forms_fam` | `[Infinite K] (k) (hk) (alg : BilinearAlgorithm K 3 2 (5 * k + 2) (24 * k + 10))`: `∀ t, alg.alpha t ≠ 0` | 1 (1b) | `removeZeroAlpha`, `noZero_card_filter_lt`, `yang_n3_infinite` |
+
+**Zusammensetzungen, die das Gerüst ohne `sorry` beweist (6):**
+
+| Nr. | Name | Aussage (Lean-nah) | Glied | folgt aus |
+|---|---|---|---|---|
+| F-08 | `frame_gen` | `[Infinite K] {m r} (alg : BilinearAlgorithm K 3 2 m r) (h0 : ∀ t, alg.alpha t ≠ 0) : ∃ alg' : BilinearAlgorithm K 3 2 m r, Scaled alg' ∧ SN2 alg' ∧ FiberProp alg'` | 1 (1a) | Beweis von `K327.frame` mit `Fin r` und `h0` an Stelle von `no_zero_forms`: `pair_forms`, `IsNonzeroPolyFun.prod`, `lemmaA_with_factor`, `sn2_of_stronglyNormalized`, `scale_props`, `apoint_change` |
+| F-20 | `kern_fam` | `(k) (hk) (alg) : Scaled alg → SN2 alg → FiberProp alg → False`, für jeden Körper | 11 | F-16 (`card Om = 6k + 2`, also ∃ z), F-17, F-19 |
+| F-22 | `no_algorithm_family` | `[Infinite K] (k : ℕ) (hk : 1 ≤ k) : IsEmpty (BilinearAlgorithm K 3 2 (5 * k + 2) (24 * k + 10))` | Endsatz (E-a) | F-21, F-08, F-20 |
+| F-23 | `lower_bound_family` | `(K : Type u) [Field K] (k : ℕ) (hk : 1 ≤ k) : 24 * k + 11 ≤ YangBounds.tensorRank K 3 2 (5 * k + 2)` | Endsatz (E-b) | `le_tensorRank_of_infinite`, `yang_n3_infinite` (m ≥ 2), F-22 |
+| F-24 | Lösung der Aussagen-Datei | der Satz der Aussagen-Datei, `24 * k + 11 ≤ MatMulRank.tensorRank K 3 2 (5 * k + 2)`, in `MatMulRank/SolutionFamily.lean` | Endsatz | F-23, `MatMulRank.tensorRank_eq_yangBounds` |
+| F-25 | Gegenprobe k = 1 | `(K : Type u) [Field K] : 35 ≤ MatMulRank.tensorRank K 3 2 7`, in `MatMulRank/FamilyCheck.lean` | Endsatz (E-c) | F-24 mit k = 1 (Abschnitt 4) |
+
+Zählung: 2 aus dem Tor + 17 mit `sorry` + 6 Zusammensetzungen = **25**.
+
+### 3.4 Dateien des Gerüsts
+
+| Datei | Inhalt | späterer Auftrag ändert |
+|---|---|---|
+| `YangBounds/FamDefs.lean` | 3.2 | – |
+| Datei(en) des Tors | F-01, F-02 | – (vor dem Gerüst fertig) |
+| `YangBounds/FamBasics.lean` | F-03, F-04 | ein Auftrag |
+| `YangBounds/FamBrent.lean` | F-05, F-06 | ein Auftrag |
+| `YangBounds/FamDelta.lean` | F-07 | ein Auftrag |
+| `YangBounds/FamRestfall.lean` | F-09, F-10 | ein Auftrag |
+| `YangBounds/FamV0.lean` | F-11, F-12 | ein Auftrag |
+| `YangBounds/FamGM.lean` | F-13, F-14, F-15 | ein Auftrag |
+| `YangBounds/FamSatzG.lean` | F-16 | ein Auftrag |
+| `YangBounds/FamG4.lean` | F-17 | ein Auftrag |
+| `YangBounds/FamOperators.lean` | F-18 | ein Auftrag |
+| `YangBounds/FamLocal.lean` | F-19 | ein Auftrag |
+| `YangBounds/FamKern.lean` | F-20 | – |
+| `YangBounds/FamFrame.lean` | F-08, F-21 | ein Auftrag (F-21) |
+| `YangBounds/FamEndsatz.lean` | F-22, F-23 | – |
+| `MatMulRank/SolutionFamily.lean` | F-24 | – |
+| `MatMulRank/FamilyCheck.lean` | F-25 | – |
+
+`lakefile.toml` muss nicht geändert werden (`globs = ["YangBounds.+"]`, `["MatMulRank.+"]` [L]). Für den Axiom-Bericht braucht jede der 25 Aussagen eine Zeile, damit „kein `sorryAx`“ je Aussage ablesbar ist; ob die Zeilen in `lean/Axioms.lean` angehängt oder in einer eigenen Datei stehen, entscheidet der Gerüstauftrag nach dem Workflow auf `stufe8` (bestehende Zeilen werden nicht geändert). Für den Schlusslauf (Comparator) braucht es eine eigene Konfiguration neben `lean/comparator327.json`, etwa `lean/comparatorFamily.json` mit der Aussagen-Datei als `challenge_module`, `MatMulRank.SolutionFamily` als `solution_module` und dem Satznamen der Aussagen-Datei.
+
+### 3.5 Wie der Endsatz folgt
+
+1. **Kern (F-20).** Gegeben `alg` der Familie mit (SC), (SN2), (FE) über einem Körper K. F-16 gibt `(Om alg).card = 6 * k + 2`, also ein z ∈ Ω (`Finset.card_pos`, `omega` mit hk). F-17 gibt v ∈ V_0 mit v z ≠ 0. F-19 gibt v z = 0. Widerspruch.
+2. **Rahmen (F-08, F-21).** Über unendlichem K: F-21 gibt „keine Nullform“, F-08 ein `alg'` derselben Länge mit (SC), (SN2), (FE).
+3. **F-22.** Ein Verfahren der Länge 24k + 10 gäbe nach 2. eines wie im Kern, F-20 schließt es aus.
+4. **F-23.** `le_tensorRank_of_infinite (fun L _ _ r' alg => …) K`: `yang_n3_infinite L (m := 5 * k + 2) (by omega) r' alg` gibt `24 * (5 * k + 2) + 2 ≤ 5 * r'`, also `24 * k + 10 ≤ r'` (`omega`); ist `r' = 24 * k + 10`, dann `subst` und F-22; sonst `24 * k + 11 ≤ r'`.
+5. **F-24.** `rw [MatMulRank.tensorRank_eq_yangBounds]` und F-23.
+6. **F-25.** Abschnitt 4.
+
+Damit ist der Endsatz im Gerüst ohne eigenes `sorry` aus F-01 bis F-21 zusammengesetzt.
+
+---
+
+## 4. Aussagen-Datei und Gegenprobe k = 1
+
+**Was das Gerüst von der Aussagen-Datei braucht** (sie schreibt ein eigener Auftrag derselben Runde; dieser Bauplan hängt nicht von ihr ab und kennt sie nicht):
+
+1. Namen und Wortlaut des Satzes, `(K : Type u) [Field K] (k : ℕ) (hk : 1 ≤ k) : 24 * k + 11 ≤ tensorRank K 3 2 (5 * k + 2)` mit `MatMulRank.tensorRank` aus dem Block der gemeinsamen Definitionen (Protokoll, Ziel). F-24 beweist genau diesen Satz.
+2. Zeichengleichheit des Blocks mit `MatMulRank/Challenge327.lean` (und damit mit `Challenge.lean`). Dann importiert `SolutionFamily.lean` `MatMulRank.Definitions` und `MatMulRank.Solution` (Brücke `tensorRank_eq_yangBounds`, allgemein in n, l, m [L]) und `YangBounds.FamEndsatz`, nicht die Aussagen-Datei selbst (gleicher Satzname), wie `Solution327.lean` [L].
+3. Kein Inhalt, der von `YangBounds` abhängt.
+
+**Gegenprobe k = 1 (F-25)**, als Lean-Satz in `MatMulRank/FamilyCheck.lean`:
+
+```lean
+theorem lower_bound_family_check_k_one (K : Type u) [Field K] :
+    35 ≤ MatMulRank.tensorRank K 3 2 7 := by
+  have h := lower_bound_family K 1 le_rfl   -- der Satz aus F-24
+  norm_num at h                              -- 24 * 1 + 11 = 35, 5 * 1 + 2 = 7
+  exact h
+```
+
+`lower_bound_family` steht hier für den Namen aus der Aussagen-Datei. Der Satz folgt nur aus dem Endsatz, nicht aus `K327`; er prüft, dass der Endsatz bei k = 1 die bekannte Schranke ergibt (Protokoll, Ziel). Er ist mit `MatMulRank.rank_three_two_seven_eq_35` verträglich, kann ihm also nicht widersprechen; als Gegenprobe gegen einen falschen Wortlaut (etwa vertauschte Faktoren 24/5 oder ein Versatz in k) taugt er trotzdem: Mit einem solchen Fehler würde `norm_num` nicht auf `35 ≤ tensorRank K 3 2 7` führen. `FamilyCheck.lean` importiert `MatMulRank.SolutionFamily`. Ob die Gegenprobe auch in den Axiom-Bericht kommt, entscheidet der Gerüstauftrag; empfohlen: ja, eine Zeile.
+
+Eine zweite, unabhängige Gegenprobe an k = 1 liefert das Tor (Punkt 2): `finrank K (Kpp alg) = 21` für 7/34 aus F-02, `spaces` und `decomposition`, gegen den auf anderem Weg (`shape_e3`, `shape_e2`) bewiesenen Wert. Sie prüft Glied 3 an der einzigen Stelle, an der ein unabhängiger Lean-Wert vorliegt.
+
+---
+
+## 5. Reihenfolge nach dem Tor und Verteilung auf Aufträge
+
+Grundsätze: höchstens 6 Aufträge je Runde, keine Abhängigkeit innerhalb einer Runde (Protokoll Abschnitt 6), jeder Auftrag ändert nur seine Datei aus 3.4 und seinen Bericht; jeder Beweisauftrag darf alle Aussagen des Gerüsts benutzen, auch mit `sorry`. Reihenfolge nach Protokoll (Stufe 8, „Nach dem Tor“): zuerst die Strecke nach K″ (Satz G, (G4′), (G21′), Kern), dann Restfall und V_0, zuletzt der Rahmen. Budget der Stufe: 10 Runden, davon sind 1 und 2 das Tor.
+
+| Runde | Aufträge | Aussagen |
+|---|---|---|
+| 1, 2 | Tor: (★) F-01, Anwendung F-02 mit Probe, Wegprüfung, dieser Bauplan, Nachrechnung k = 2, Aussagen-Datei und ihr Abgleich | F-01, F-02 |
+| 3 | **ein** Gerüstauftrag: alle Dateien aus 3.4, F-03 bis F-21 ohne F-08, F-20 mit `sorry`, F-08, F-20, F-22 bis F-25 bewiesen, `FamDefs.lean` ohne `sorry`, Zeilen im Axiom-Bericht, Bau grün in Actions auf `stufe8`. Daneben unabhängig möglich: was vom Aussagen-Abgleich aus dem Tor noch offen ist | Gerüst |
+| 4 | Strecke nach K″: (1) `FamGM` F-13, F-14, F-15; (2) `FamSatzG` F-16; (3) `FamG4` F-17; (4) `FamOperators` F-18; (5) `FamLocal` F-19 | 5 Aufträge, 7 Aussagen |
+| 5 | Restfall und V_0 mit ihren Grundlagen: (1) `FamRestfall` F-09, F-10; (2) `FamV0` F-11, F-12; (3) `FamBasics` F-03, F-04; (4) `FamBrent` F-05, F-06; (5) `FamDelta` F-07 | 5 Aufträge, 9 Aussagen |
+| 6 | Rahmen: (1) `FamFrame` F-21 | 1 Auftrag |
+| 7 bis 9 | Reserve: gemeldete Lücken (Schließen oder Bestätigen in der Folgerunde), gescheiterte Beweise, Wortlautänderungen | – |
+| 10 | Schlusslauf auf `stufe8` (Bau, Axiom-Bericht, Zweitlauf, Comparator), danach Bericht | – |
+
+Anmerkungen [E]:
+
+- Die Kernaussagen der Strecke nach K″ sind zum größten Teil Abschriften vorhandener Lean-Beweise mit anderen Zahlen (F-16, F-18, F-19 aus `satzG_G0_G3`, `operators`, `local_contradiction`). Neu zu denken sind nur F-13, F-15 (über δ) und F-17 (kurz).
+- Glied 0 (F-03 bis F-07) steht in Runde 5, weil es die Grundlage von Restfall und V_0 ist und nicht zur Strecke nach K″ gehört. Liest der Orchestrator die Reihenfolge nur als Vorrang, passt ein Auftrag aus Runde 5 auf den sechsten Platz von Runde 4 (am besten `FamDelta` F-07, weil F-13, F-15 und F-17 es benutzen); der Plan folgt der strengeren Lesung.
+- Liest er „zuletzt der Rahmen“ nur als Vorrang, kann F-21 (klein) schon in Runde 5 auf den sechsten Platz. Nach der strengeren Lesung erst in Runde 6; dann bleiben drei Runden Reserve vor dem Schlusslauf.
+- Größe nach Einschätzung (nicht gemessen): groß F-16, F-18, F-19, F-06; mittel F-04, F-05, F-12, F-15; klein F-03, F-07, F-09, F-10, F-11, F-13, F-14, F-17, F-21.
+- Jeder Beweisauftrag sollte die Lean-Datei, aus der er abschreibt, ausdrücklich genannt bekommen (Spalte „hängt ab von“), damit er nicht neu herleitet, was schon bewiesen ist.
+
+---
+
+## 6. Empfehlung zu k = 2 als Zwischenziel
+
+**Empfehlung: k = 2 nicht vorziehen.** Das Gerüst wird sofort für allgemeines k gebaut.
+
+Begründung [E]:
+
+1. **Die Familie bringt keinen neuen Schritt gegenüber k = 2.** Jeder Schritt in Abschnitt 1 ist entweder lineare Algebra ohne Zahlen (Glied 0, 3a, 4, 5, 6, 8, 10) oder eine Zählung, deren Zahlen lineare Ausdrücke in k sind (Zahlentafel 1.1). Die Lean-Beweise für 7/34 schließen diese Zählungen mit `omega` (`restfall`, `decomposition`, `condition_D'`, `satzG_G0_G3`, `operators` [L]); `omega` schließt dieselben Ungleichungen mit der Variablen k, solange sie linear bleiben, und das tun sie überall. Ein Zwischenziel mit festen Zahlen spart also keine Mathematik, nur das Wort `k` in den Köpfen.
+2. **Es kostet Runden.** Ein Zwischenziel k = 2 hieße ein zweites Gerüst oder ein Umschreiben aller Köpfe danach, mit erneutem Bau und erneuter Prüfung des Endsatzes. Bei 10 Runden, von denen 2 das Tor und 1 das Gerüst brauchen, bleiben nach Abschnitt 5 nur drei Runden Reserve; ein Umweg über k = 2 verbraucht etwa zwei davon.
+3. **k = 2 erfüllt das Ziel der Stufe nicht.** Das Ziel ist `lower_bound_family`. Ein Satz `59 ≤ tensorRank K 3 2 12` ist nach Protokoll nur als Zwischenziel zugelassen und beendet die Stufe nicht; was für ihn gebaut wird, müsste danach für k noch einmal gebaut werden.
+4. **Das Risiko, gegen das k = 2 schützen würde, ist klein und anders abzufangen.** Denkbar sind Schwierigkeiten mit Typen der Form `Fin (5 * k + 2)` (etwa wenn ein Beweis eine Summe über `Fin 7` ausrechnet). Im Bestand wird an keiner der zu übertragenden Stellen über die Indizes ausgerechnet, nur über Dimensionen (Abschnitt 2). Falls doch: Wortlautänderung auf `{m r}` mit `5 * r = 24 * m + 2` und `7 ≤ m` (3.1), nicht Wechsel zu festen Zahlen.
+5. **Eine unabhängige Nachrechnung von k = 2 läuft im Tor schon** (Protokoll, Tor Punkt 4, zweiter Satz). Sie prüft die Zahlen für k = 2 ohne Lean; einen weiteren Gewinn an Sicherheit brächte ein Lean-Zwischenziel nur, wenn die Familie an einer Stelle anders liefe als k = 2, und das schließt die Zahlentafel aus.
+
+Wer eine feste Zahl sehen will, bekommt sie nach dem Endsatz ohne Mehraufwand als Folgerung; das ist nicht Teil des Gerüsts und wird hier nicht vorgeschlagen.
+
+---
+
+## 7. Lücken
+
+**Keine gefunden.** Ich habe jedes Glied aus Abschnitt 1 Schritt für Schritt gegen seine Voraussetzungen nachgerechnet [H], besonders die Stellen, die neu sind oder an denen die Einschätzung selbst um Nachlesen bittet (Einschätzung Abschnitt 9):
+
+- **(★) (Glied 3).** σ, δ, σ ∘ δ = 0, Kern von δ auf J³ und beide Rangsätze; die Voraussetzungen J ⊆ K′ und a_iJ ⊆ K′ sind für jedes skalierte Verfahren Lean-Sätze für allgemeines m, r (`decomp_J_le_Kprime`, `aVec_mul_mem_Kprime` [L]); dim J = m aus `finrank_J` mit (SN1). Die Familienzahl 3(9k + 4) + 3k − 3(5k + 2) = 15k + 6 = 3m und die untere Schranke r − dim K′ = 15k + 6 stimmen.
+- **Restfall (Glied 2).** Die Kette der Ungleichungen geht für jedes k ≥ 1 auf; sie braucht dim N ≥ 2 (für `lemma_I`), das gilt wegen dim N = 3k ≥ 3, und Ŝ ≠ 0 (für `lemma_B`), das gilt wegen 3k − 2 ≥ 1. Für k = 0 (m = 2, r = 10) bräche sie (dim N = 0); deshalb ist k ≥ 1 im Wortlaut nötig, und das Ziel verlangt es.
+- **V_0 und (KS′) (Glieder 4, 5).** Die Gleichheit f_0(N) = V_0·P_1 braucht `lemma_B` mit der Gleichheit dim Ŝ + 2 = dim N, die der Restfall liefert; (KS′) braucht dim J³_0 = 3m − dim K′, also K′ = J + a_1J + a_2J, also rk L = dim Q aus dem Restfall. Beide Zählungen gehen genau auf (6k + 2 = 9k − (3k − 2)).
+- **Θ(δ(h)) und (6a), (6c).** Vorzeichen und ω_12 = a_1c_2 − a_2c_1 nachgerechnet (0-e); 0-d (iv) mit a_0 = 1 deckt c_1, c_2 und ω_12 als (a_ib_k − a_kb_i) ab.
+- **(G4′) (Glied 8).** Braucht nur e_z ∈ K^Ω = Θ(J³_0) (G3), (KS′) und f_0(N) = V_0·P_1; die Einelementigkeit der Fasern in Ω wird nirgends gebraucht (weder in Glied 9 noch in Glied 10 [L: `operators` und `local_contradiction` benutzen `satzG_G4` nicht]).
+- **(G21′) (Glied 10).** Der Lean-Beweis von `local_contradiction` entnimmt dem Vektor w nur w ∈ J und w·P_2 ⊆ J [L, Zeilen 90, 91, 247 bis 282]; für jedes v ∈ V_0 gilt beides (Glied 4 (4b)). `IsW` geht sonst nur über `satzG_G0_G3` und `operators` ein, deren Beweise `IsW` nur an `satzG_GM` weiterreichen [L, `K327SatzG.lean` Zeile 114, `K327Operators.lean` Zeile 216]; an diese Stelle tritt Glied 6.
+- **Satz G und Operatoren (Glieder 7, 9).** Die Zählungen mit 15k + 6, 9k + 4, 18k + 8, 6k + 2 gehen auf, und |Y| = 2·dim K″|_Y gilt (Voraussetzung von `split_operators`).
+- **Rahmen (Glied 1).** Keine Nullform für jedes k (120k + 50 > 120k + 45); `frame` benutzt sonst nur allgemeine Sätze.
+- **Endsatz.** `yang_n3_infinite` braucht m ≥ 2; 24m + 2 ≤ 5r′ gibt r′ ≥ 24k + 10 genau, weil 24m + 2 = 5(24k + 10).
+
+**Hinweise ohne Lückencharakter** (Lesarten und Formulierung, keine mathematischen Befunde):
+
+1. **Strenge Lesart „Dateien der Einreichungen bleiben unverändert“.** Ich zähle die `K327*.lean`-Dateien dazu, weil `MatMulRank/Solution327.lean` von ihnen abhängt (Abschnitt 2, Hinweis 3). Folge: Die Übertragungen sind neue Sätze in neuen Dateien, teils als Abschrift. Liest der Orchestrator die Regel nur für die in `comparator327.json` genannten Module, könnten die 7/34-Sätze in `K327*.lean` auf `{m r}` verallgemeinert werden; das spart Abschriften, ändert aber die Grundlage des Eintrags zu 3×2×7. Ich empfehle die strenge Lesart (nach der Regel zu Auslegungsfragen).
+2. **Wortlaut von (★).** F-01 und F-02 nehmen den Wortlaut, der nach dem Tor auf `stufe8` liegt. Ändert der Tor-Auftrag die Form (etwa `Submodule.map` statt einer anderen Schreibweise), muss F-02 die Form aus Glied 3 (3b) mit `f0N` liefern oder der Gerüstauftrag eine Brücke schreiben. Der Inhalt darf nicht schwächer werden.
+3. **V_0 in der J-Fassung.** `V0 alg` ist ohne Ŝ erklärt (3.2). Dass es f_0(Ŝ) ist (F-04), braucht nur Glied 2 (dim V_0) und Glied 4; der Kern benutzt Ŝ sonst nicht.
+4. **Subtraktion in ℕ.** dim Ŝ = 3k − 2 wird als `finrank … + 2 = 3 * k` geschrieben, damit `omega` und `simp` nicht an der abgeschnittenen Subtraktion hängen.
+
+Wird beim Gerüst oder in einem Beweis doch ein Schritt gefunden, der nicht folgt, gilt die Regel des Protokolls: Meldung mit Begründung in einer Datei, Schließen oder Bestätigen in der nächsten Runde.
+
+---
+
+## 8. Dateien und Verbrauch
+
+- Diese Datei: `lean/prosa/s8_familie_bauplan.md`. Keine andere Datei geändert.
+- Subagenten: keine. Fremdmodell-Anfragen: keine. Keine Rechnung mit einem Programm, kein Lean-Bau.
+- Dauer: aus den Git-Zeitstempeln des Zweigs `claude/project-thread-hxr7dh`.
