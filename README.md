@@ -4,7 +4,7 @@ How many multiplications are needed, at minimum, to multiply an n×2 matrix by a
 
 This repository works on the exact tensor rank of the small matrix multiplication formats ⟨n,2,m⟩ over arbitrary fields. Lower bounds here count only as machine-checked Lean proofs; upper bounds count only as schemes confirmed by two independent exact checkers (for ⟨4,2,4⟩ the upper bound is also a Lean theorem).
 
-**Status:** R(⟨4,2,4⟩) = 26 over every field, stated and proved as one Lean theorem, `MatMulRank.rank_four_two_four_eq_26`, on Lean 4.36.0 with Mathlib v4.36.0 (see the table and [the note](ergebnisse/rang-444.md)). Stage 5 has ended: the Lean library was ported from Lean 4.19.0 to Lean 4.36.0, and the files for an entry in the Palomar registry were prepared in `lean/`. The repository owner submitted the entry for ⟨4,2,4⟩ to the Palomar registry. It is registered as [PALOMAR-2026-11-26-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1), for commit `53e9608398bbeaaa7b9306d5b732f23ff6997171`, registered on 26 November 2026 at 23:18:25 UTC. According to the repository owner, Palomar's machine check passed and its automated review (review model `codex:gpt-6-sol`) reported no issues. This is a registration with machine checks, not a peer review or an expert opinion; human review: none. Palomar describes itself as still being in a test phase. The rank of ⟨3,2,7⟩ is open (34 ≤ R ≤ 35). See [STATUS.md](STATUS.md).
+**Status:** Two exact ranks are proved here as Lean theorems. R(⟨3,2,7⟩) = 35 over every field, `MatMulRank.rank_three_two_seven_eq_35` (29 November 2026, see the table and [the note](ergebnisse/rang-327.md); not registered in the Palomar registry at the time of writing; no human review). R(⟨4,2,4⟩) = 26 over every field, stated and proved as one Lean theorem, `MatMulRank.rank_four_two_four_eq_26`, on Lean 4.36.0 with Mathlib v4.36.0 (see the table and [the note](ergebnisse/rang-444.md)). Stage 5 has ended: the Lean library was ported from Lean 4.19.0 to Lean 4.36.0, and the files for an entry in the Palomar registry were prepared in `lean/`. The repository owner submitted the entry for ⟨4,2,4⟩ to the Palomar registry. It is registered as [PALOMAR-2026-11-26-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1), for commit `53e9608398bbeaaa7b9306d5b732f23ff6997171`, registered on 26 November 2026 at 23:18:25 UTC. According to the repository owner, Palomar's machine check passed and its automated review (review model `codex:gpt-6-sol`) reported no issues. This is a registration with machine checks, not a peer review or an expert opinion; human review: none. Palomar describes itself as still being in a test phase. See [STATUS.md](STATUS.md).
 
 ## Targets
 
@@ -12,7 +12,7 @@ This repository works on the exact tensor rank of the small matrix multiplicatio
 |---|---|---|---|
 | ⟨3,2,6⟩ | 30 | 30 | settled by Yang (v3); Lean formalization of Yang's bound in this repository (status geprüft). The theorem is Yang's |
 | ⟨4,2,4⟩ | **26** | 26 | **rank 26 over every field**, Lean theorem `MatMulRank.rank_four_two_four_eq_26` (status geprüft). Lower bound: to our knowledge the first proof (literature checks of 25 and 26 November 2026). Upper bound: the known value of the formula of Hopcroft–Kerr (technical report 1969, journal 1971), who also conjectured it to be optimal but proved no lower bound for this format. See [the note](ergebnisse/rang-444.md) |
-| ⟨3,2,7⟩ | 34 | 35 | open |
+| ⟨3,2,7⟩ | **35** | 35 | **rank 35 over every field**, Lean theorem `MatMulRank.rank_three_two_seven_eq_35` (status geprüft). Lower bound: to our knowledge the first proof (literature checks of 26 and 29 November 2026); the previously proved bound was Yang's 34. Upper bound: the known value of the Hopcroft–Kerr formula, here as a Lean theorem. See [the note](ergebnisse/rang-327.md) |
 | ⟨4,2,5⟩ | 31 | 32 (fields of characteristic ≠ 2); 33 (characteristic 2) | open. The scheme with 32 products has coefficients in ½ℤ; for characteristic 2 the best upper bound found in the literature check is 33 (Hopcroft–Kerr formula), see `lit/QUELLEN.md` |
 
 ### ⟨4,2,4⟩ in Lean
@@ -36,6 +36,16 @@ Machine checks on commit `a1e0deb6d5ef38032d64c5b3813ec7a96a49ace0` (Lean 4.36.0
 Between `a1e0deb` and the commit that added these run numbers, only `README.md`, `lean/README.md`, `ergebnisse/rang-444.md` and `palomar/BELEGE.md` changed; no Lean file, no Lake file, no workflow and no other file of the Palomar entry. The first runs of the Lean 4.36.0 state were on commit `676cdf5` (run 45869038515, job 140079318183, and run 45869043624, job 140079342228); since then the import lists of `YangBounds/Basic.lean` and `YangBounds/S4BedingterAusschluss.lean` were re-determined from this project's own build (task N-06; no statement, definition or proof changed) and `lean/formalization.yaml` was revised (task N-01). The statement of the Challenge was compared with the claim "R_K(⟨4,2,4⟩) = 26 for every field K" by one reviewing model instance and, independently, by a model of another family (GPT 6.2 Sol). Both found that it matches; their reservations are recorded in `pruefvermerke/B-034.md`. Human review: none.
 
 Runs on later commits: on `18556a7d92445399098077cdc59ecd0daa3401c5` (merge of task N-01), `lean-project.yml` run 45888679340, job 140145654900, and `zweitlauf.yml` run 45888693104, job 140145706348; on the registered commit `53e9608398bbeaaa7b9306d5b732f23ff6997171`, `lean-project.yml` run 45900126739, job 140183585299, and `zweitlauf.yml` run 45900130936, job 140183604264 ("CHECKED COMMIT: 53e9608398bbeaaa7b9306d5b732f23ff6997171", 32 of 32 modules OK, `--fresh` exit 0), all green with only the standard axioms. Between `a1e0deb` and the registered commit, apart from text files, only `lean/formalization.yaml` (page references) and comments in `lean/YangBounds/Basic.lean` and `lean/YangBounds/Endsatz444.lean` changed; no line of Lean code.
+
+### ⟨3,2,7⟩ in Lean
+
+The statement, in `lean/MatMulRank/Challenge327.lean` (line 95), with the same definitions as for ⟨4,2,4⟩:
+
+```lean
+theorem rank_three_two_seven_eq_35 (K : Type u) [Field K] : tensorRank K 3 2 7 = 35
+```
+
+The proof is in `lean/MatMulRank/Solution327.lean`; it transfers `YangBounds.K327.rank_eq_35`, which combines the lower bound `YangBounds.K327.lower_bound_35` and the upper bound `YangBounds.Upper3x2x7.rank_three_two_seven_le_35`. Machine checks on commit `2b72fe7` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/rang-327.md](ergebnisse/rang-327.md). Files prepared for a second Palomar entry: `lean/comparator327.json`, `lean/palomar327/formalization.yaml`, `palomar/BELEGE-327.md`. No agent submits.
 
 ### Palomar files
 
@@ -69,6 +79,8 @@ The other rows are taken from the literature and are not yet all re-verified her
 3. A short exploration of ⟨4,2,5⟩ and ⟨3,2,7⟩: does an attack on a further format pay off?
 4. A narrow attack on ⟨3,2,7⟩.
 5. Port of the Lean library for the Palomar registry, and a second reading of the written ⟨3,2,7⟩ argument without Lean.
+6. The ⟨3,2,7⟩ argument in Lean: rank 35.
+7. A short exploration: does the core of the ⟨3,2,7⟩ proof carry further in the family ⟨3,2,m⟩? It proves nothing by itself.
 
 The full working rules are in [PROTOKOLL.md](PROTOKOLL.md) (German).
 

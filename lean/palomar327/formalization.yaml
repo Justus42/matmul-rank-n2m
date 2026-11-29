@@ -1,0 +1,200 @@
+# DRAFT. formalization.yaml for a second Palomar entry, MatMulRank.rank_three_two_seven_eq_35.
+#
+# Written on 29 November 2026 by a Claude session outside the project, as instructed by the
+# repository owner. Not submitted. No agent submits. Modelled on lean/formalization.yaml (entry
+# PALOMAR-2026-11-26-000064), which stays unchanged.
+#
+# How this file is meant to be used (CONTRIBUTING.md of PalomarRegistry/PalomarPolicy at
+# 5bd35cddcfc940532bb5f55e399d68b49b0986a5, lines 121-127 and section 6.2): a second entry is a
+# second submission of the same repository with selected project `lean`, Comparator path
+# `lean/comparator327.json` and metadata path `lean/palomar327/formalization.yaml`.
+#
+# Read against the Lean files and the records by a reviewing model instance (task S7-P1,
+# palomar/nacharbeit/n-08-bericht.md); its six remarks are worked in. The repository owner
+# approved naming the result on 29 November 2026 (LOG.md).
+#
+# Before submission, to be confirmed by the repository owner:
+# - author, maintainer and the wording on novelty (carried over from the first entry);
+# - that the Lean sources of the submitted commit are those of 2b72fe7 (the runs named in
+#   review.notes ran on that commit), or the runs are repeated and the commit is replaced;
+# - a literature check on the day of submission.
+version: v0.4
+
+project:
+  name: "The tensor rank of 3x2x7 matrix multiplication is 35 over every field"
+  description: >-
+    For a field K, the tensor rank R_K(<n,l,m>) is the least number r of products in a bilinear
+    algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for the product of an n x l and an
+    l x m matrix over K (alpha_t, beta_t linear forms, C_t fixed matrices). This entry proves
+    in Lean 4 with Mathlib that R_K(<3,2,7>) = 35 for every field K, with no assumption on the
+    characteristic, finiteness or algebraic closedness of K. The upper bound 35 is the value
+    for p = 3, n = 7 of the formula ceil((3pn + max(n,p))/2) of Hopcroft and Kerr (Cornell
+    Technical Report 69-44, 1969, Theorem 1; SIAM J. Appl. Math. 20 (1971)); here it is proved
+    by an explicit algorithm with 35 products and integer coefficients in {-2, ..., 2}, built
+    by the project along the lines of their construction; the Lean kernel checks its identity
+    over the integers, without division, so it holds over every field. In
+    that report Hopcroft and Kerr conjectured (pp. 27-28) that their algorithm is optimal for
+    all p and n, which for <3,2,7> means 35 multiplications. To our knowledge, a proof of the
+    lower bound 35 is new (literature search recorded in lit/ of this repository); the
+    previously known proved lower bound was 34 (J. Yang, arXiv:2609.14393, Theorem 1:
+    ceil((24m+2)/5) for m >= n = 3, which the development also formalises).
+    For m = 7 the number (24m+2)/5 = 34 is an integer, so a decomposition of length 34 would
+    turn every inequality of Yang's argument into an equality. The proof of the lower bound
+    excludes this equality case. Lengths below 34 are excluded by Yang's Theorem 1. A
+    decomposition of length 34 is read over an infinite extension field, the field of rational
+    functions K(X). There no form alpha_t is zero (otherwise a shorter decomposition would
+    contradict Yang's bound), and a change of basis at a point outside the zero set of finitely
+    many nonzero polynomials, followed by a rescaling, gives a decomposition of length 34
+    that satisfies Yang's normalisation, has alpha_t(e_00) = 1 for every t (e_ij the matrix
+    units), and has the following fibre property: two indices t, t'
+    with the same point (alpha_t(e_10), alpha_t(e_20)) have equal forms alpha_t, alpha_t', or
+    both forms have rank 1 as 3 x 2 matrices (Lean theorem `YangBounds.K327.frame`). No such decomposition exists
+    over any field (Lean theorem `YangBounds.K327.kern`): the equality case fixes the ranks of Yang's maps L and H
+    (6 and 4) and gives a three-dimensional space N and a one-dimensional space S, hence a
+    distinguished vector w in K^34. The kernel K' of the map x -> sum_t x_t C_t (dimension 13) and
+    K'' = K' + a_1 K' + a_2 K' (dimension 21; entrywise products in K^34, with
+    a_i = (alpha_t(e_i0))_t) are described
+    through w and polynomials of bounded degree in a_1, a_2, in two cases according to the
+    dimension (6 or 5) of w times the polynomials in a_1, a_2 of degree at most 2; in both cases K'' is a
+    module over the polynomial functions in a_1, a_2. Decomposing K'' along the fibres of
+    t -> (a_1(t), a_2(t)) shows that exactly 26 of the forms alpha_t have rank 1 and 8 have
+    rank 2, and that w is nonzero at every index of rank 2. A local computation with the Brent
+    equations at such an index shows that w vanishes there. This contradiction excludes
+    length 34. The work was carried out by AI models directed by the repository owner; no
+    human mathematician has reviewed the proof.
+  authors:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+  responsible_maintainers:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+  license: Apache-2.0
+
+classification:
+  arxiv: [cs.CC, math.AG, math.RA]
+  msc2020: [68Q17, 15A69, 14N07]
+
+sources:
+  - title: "Lower bound 35 for the tensor rank of <3,2,7> over every field"
+    type: original-proof
+    relationship: other
+    note: "First presented in this repository (literature checks of 26 and 29 November 2026, recorded in lit/)."
+  - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
+    authors: ["Jason Yang"]
+    type: paper
+    id: "arXiv:2609.14393"
+    location: "version 3 of 12 October 2026; Theorem 1 and its proof for n = 3"
+    relationship: background
+    note: >-
+      Yang's Theorem 1 gives R(<3,2,m>) >= ceil((24m+2)/5) for m >= 3, i.e. the bound 34 for
+      <3,2,7>; it is formalised in this repository (YangBounds.yang_theorem_one; the proof
+      of this entry uses its form over infinite fields, YangBounds.YangN3.yang_n3_infinite)
+      and used to exclude lengths below 34. The proof of
+      the bound 35 uses the normalisation and the lemmas of Yang's proof for n = 3 and adds
+      the analysis of the equality case, which is not in Yang's paper.
+  - title: "On minimizing the number of multiplications necessary for matrix multiplication"
+    authors: ["J. E. Hopcroft", "L. R. Kerr"]
+    type: paper
+    id: "doi:10.1137/0120004"
+    location: "SIAM J. Appl. Math. 20(1) (1971), 30-36; read in the form of Cornell University, Department of Computer Science, Technical Report 69-44 (September 1969), hdl:1813/5902, Theorem 1 (p. 8), pp. 27-28"
+    relationship: background
+    note: >-
+      Technical Report 69-44, Theorem 1, states that ceil((3pn + max(n,p))/2) multiplications
+      are sufficient to compute the product of a p x 2 and a 2 x n matrix of indeterminates
+      without commutativity. For p = 3, n = 7 this gives 35. The upper bound 35 is part of the
+      compared statement. It is not proved by formalising the construction of the report:
+      YangBounds/Upper3x2x7.lean gives an explicit algorithm with 35 products
+      (verfahren/3x2x7-r35-hk71.json, built by the project along the lines of the
+      Hopcroft-Kerr construction, with parts found by the project's own search), and the
+      kernel checks its tensor identity. The report proves no lower bound for <3,2,7>; on
+      pp. 27-28 it conjectures that the algorithm of Theorem 1 "is optimal for all n and p".
+      The journal article itself was not read and was not compared with the report.
+  - title: "A lower bound for <3,2,m> matrix multiplication"
+    authors: ["Tsyganov", "Parkina", "Samsonov", "Rakhuba"]
+    type: paper
+    id: "arXiv:2609.22054"
+    relationship: other
+    note: >-
+      Proves that the rank of <3,2,5> is 25, with a Lean formalisation
+      (github.com/fallnlove/mm325_proof). Related work on the same family; not used in the
+      proof of this entry.
+  - title: "Determining the tensor rank of (2, 2, m) matrix multiplication with GPT-5.6 Sol."
+    authors: ["Yaroslav Shitov"]
+    type: paper
+    id: "doi:10.13140/RG.2.2.29432.61441"
+    relationship: background
+    note: "Starting point of Yang's method. The document itself was not read; cited after Yang."
+
+related_formalizations:
+  - id: "PALOMAR-2026-11-26-000064"
+    relationship: other
+    note: >-
+      Entry of the same repository: the tensor rank of <4,2,4> is 26 over every field. Both
+      entries use the same definitions MatMulRank.BilinearAlgorithm and MatMulRank.tensorRank;
+      the block of shared definitions of MatMulRank/Challenge327.lean is character for
+      character that of MatMulRank/Challenge.lean. The proofs are independent apart from the
+      shared library (definitions, base change, Yang's bounds and their lemmas).
+      MatMulRank/Solution327.lean imports MatMulRank/Solution.lean, the Solution of the first
+      entry, and uses from it only the bridge MatMulRank.tensorRank_eq_yangBounds between the
+      Challenge definitions and the project definitions.
+  - id: "https://github.com/fallnlove/mm325_proof"
+    relationship: other
+    note: >-
+      Lean formalisation of the rank of <3,2,5> by Tsyganov, Parkina, Samsonov and Rakhuba
+      (arXiv:2609.22054). Up to stage 5 this repository depended on it as a Lake package; the
+      dependency was removed when the library was ported to Lean 4.36.0. It is not a
+      dependency of this entry.
+
+automation:
+  methods:
+    - method: agent
+      models: ["claude-opus-5-5", "Claude Fable 5.2"]
+      framework: "Claude Code"
+      tool_setup: >-
+        An orchestrating Claude session (Anthropic) assigned single tasks to further Claude
+        sessions. These sessions wrote the prose proofs, the Lean formalisation, this Challenge
+        and Solution, the reviews and the literature checks. Model names are given only where
+        the project log records them: claude-opus-5-5 as the model reported by task sessions
+        in earlier stages, and Claude Fable 5.2 as co-author of commits by a Claude session.
+        The model of the other sessions, including the orchestrating session, is not recorded
+        there; they were Claude models (Anthropic).
+    - method: other
+      models: ["openai/gpt-6.2-sol"]
+      tool_setup: >-
+        GPT 6.2 Sol (OpenAI, openai/gpt-6.2-sol via OpenRouter, high reasoning effort, batch),
+        used only for independent cross-checks, among them the check of the statement of this
+        entry.
+    - method: other
+      models: ["gemini-4-carbon"]
+      tool_setup: "A Gemini model (Google), used for cross-checks in the early stages only."
+  notes: >-
+    The repository owner, who is not a mathematician, directed the work and set the rules
+    (PROTOKOLL.md). AI disclosure: ergebnisse/rang-327.md, section 7. Failed attempts:
+    versuche/. Review records: pruefvermerke/. Project log:
+    LOG.md and archiv/LOG-bis-stufe-6.md.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "Claude sessions in reviewer roles, separate from the authoring sessions"
+    - "GPT 6.2 Sol (OpenAI), statement check"
+  notes: >-
+    No human mathematician has reviewed the proof. The statement of the Challenge file
+    MatMulRank/Challenge327.lean, MatMulRank.rank_three_two_seven_eq_35
+    (tensorRank K 3 2 7 = 35), was compared with the claim independently by a reviewing model
+    instance and by GPT 6.2 Sol before the proof was written; both found that it matches
+    (pruefvermerke/S6-05-abgleich-endsatz-327.md, pruefvermerke/S6-FM1-abgleich-endsatz-327.md);
+    the file has not changed since. The proof was written in Lean from a list of 32
+    statements (lean/prosa/s6_327_bauplan.md); the intermediate statements were not reviewed
+    separately. On commit 2b72fe7 the library builds in GitHub Actions on Lean 4.36.0 with
+    Mathlib v4.36.0 (commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842) and was re-checked in a
+    fresh build with leanchecker; the theorem depends
+    only on propext, Classical.choice and Quot.sound; lake comparator, with Lean's kernel and
+    NanoDa, accepted the Solution against the Challenge, and con-ron accepted the Solution
+    export (run in GitHub Actions outside Palomar; record in palomar/BELEGE-327.md and
+    pruefvermerke/B-035.md). An earlier prose version of the proof
+    (lean/prosa/s5_327_kette.md) was read link by link by reviewing model instances. The Lean
+    proof formalises a shorter route through the links of that prose
+    (lean/prosa/s6_327_bauplan.md); its correctness rests on the Lean kernel, not on the
+    prose. Before submission a further reviewing model instance read this file against the
+    Lean files and the records (palomar/nacharbeit/n-08-bericht.md).
