@@ -66,7 +66,7 @@ theorem spaces_J_eq (hs : Scaled alg) : YangN3Teil3.J alg = Jspace alg := by
     rw [spaces_phi_zero alg hs, jv, Finset.sum_eq_single k]
     · simp
     · intro b _ hb
-      simp [Pi.single_apply, hb]
+      simp [hb]
     · intro hk
       exact absurd (Finset.mem_univ k) hk
 
@@ -179,7 +179,7 @@ theorem spaces_f0S_eq (hs : Scaled alg) :
   ext j
   constructor
   · rintro ⟨x, hx, rfl⟩
-    simp only [YangN3Teil3.Ssub, Submodule.mem_inf, Submodule.mem_comap] at hx
+    rw [YangN3Teil3.Ssub, Submodule.mem_inf, Submodule.mem_inf] at hx
     obtain ⟨⟨hN, hx1⟩, hx2⟩ := hx
     simp only [Submodule.mem_inf, Submodule.mem_comap, LinearMap.mulLeft_apply]
     rw [← spaces_phi_eq' alg hs 1 x, ← spaces_phi_eq' alg hs 2 x]
@@ -191,7 +191,7 @@ theorem spaces_f0S_eq (hs : Scaled alg) :
     rw [← spaces_phi_eq' alg hs 1 x] at hj1
     rw [← spaces_phi_eq' alg hs 2 x] at hj2
     refine ⟨x, ?_, rfl⟩
-    simp only [YangN3Teil3.Ssub, Submodule.mem_inf, Submodule.mem_comap]
+    rw [YangN3Teil3.Ssub, Submodule.mem_inf, Submodule.mem_inf]
     exact ⟨⟨hx, hj1⟩, hj2⟩
 
 /-- Dimensions are kept under the injective `f_0`. -/
