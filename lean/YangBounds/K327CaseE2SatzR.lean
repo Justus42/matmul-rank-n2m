@@ -58,7 +58,8 @@ theorem satzRE2_lin_eq_zero {c₀ c₁ c₂ : K}
 /-- A polynomial of degree `≤ 1` in `a_1, a_2` is `c_0 + c_1·a_1 + c_2·a_2`. -/
 theorem satzRE2_eq_lin {l : MvPolynomial (Fin 2) K} (hl : l.totalDegree ≤ 1) :
     ∃ c₀ c₁ c₂ : K, l = C c₀ + C c₁ * X 0 + C c₂ * X 1 := by
-  refine ⟨coeff 0 l, coeff (Finsupp.single 0 1) l, coeff (Finsupp.single 1 1) l, ?_⟩
+  refine ⟨MvPolynomial.coeff 0 l, MvPolynomial.coeff (Finsupp.single 0 1) l,
+    MvPolynomial.coeff (Finsupp.single 1 1) l, ?_⟩
   have h01 : (Finsupp.single (0 : Fin 2) 1 : Fin 2 →₀ ℕ) ≠ Finsupp.single 1 1 := by
     intro h
     have := congrArg (fun f => f 0) h
@@ -68,8 +69,9 @@ theorem satzRE2_eq_lin {l : MvPolynomial (Fin 2) K} (hl : l.totalDegree ≤ 1) :
     have := congrArg (fun f => f i) h
     simp at this
   ext m
-  simp only [coeff_add, coeff_C_mul, coeff_C, coeff_X']
-  by_cases hm : coeff m l = 0
+  simp only [MvPolynomial.coeff_add, MvPolynomial.coeff_C_mul, MvPolynomial.coeff_C,
+    MvPolynomial.coeff_X']
+  by_cases hm : MvPolynomial.coeff m l = 0
   · rw [hm]
     split_ifs <;> subst_vars <;> simp_all
   · have hsupp : m ∈ l.support := mem_support_iff.2 hm
