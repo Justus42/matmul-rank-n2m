@@ -496,3 +496,11 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (Zustim
 - **Die Überschlagsrechnung des Chats** außerhalb des Projekts, (183m + 12)/38, ist danach nicht die beste Folgerung und stand unter einer Annahme, die in dieser Allgemeinheit nicht gilt.
 - **Stand:** Alles ungeprüft und ohne Status. Zwei Modelle haben den Beweis des Lemmas in Prosa gelesen, eines davon ist sein Urheber. Lean hat nichts davon gesehen.
 - **Verbrauch der drei Anfragen zusammen:** 1,59 US-$ (0,63 + 0,07 + 0,89).
+
+## 30.11.2026 · Lesung durch Gemini außerhalb der Stufen
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt. Keine Anfrage über die Bridge, keine Kosten im Projekt: Justus hat die Datei `erkundung/gemini-frage/pruefdatei.md` selbst an seine Gemini-App gegeben und die Antwort in sechs Schritten als PDF zurückgebracht. Die Textauszüge liegen unter `erkundung/gemini-frage/antwort/` (mit `pdftotext` erzeugt, Formeln teils verstümmelt). Welches Gemini-Modell geantwortet hat, ist hier nicht festgehalten.
+
+- **Fehler in der Prüfdatei:** Beim Zusammenstellen fiel die Kopfzeile mit „D_N := f_0(N), p := dim K′“ weg. Die Antwort bemerkt das Fehlen und setzt D_N := f_0(N).
+- **Inhalt der Antwort, ohne Wertung:** (1) Im Lemma und in der Verschärfung auf dim V_0 ≤ 2e findet sie keine Stelle, an der ein Schritt nicht folgt; gebraucht werde nur (SC). (2) Das Gegenbeispiel der Länge 6m und e ≤ 2δ + 2η hält sie für richtig. (3) Einen Weg zu einer Schranke für η oder e bei Längen unter 5m sieht sie nicht; sie gibt ein weiteres Gegenbeispiel bei Länge 5m + 1 an und behauptet dim(K″/G) ≤ 5r − 24m − 2 für einen Unterraum G von K″. (4) Für m = 5k + 3 und Länge 24k + 15 seien damit für k ≥ 2 zwei der drei Restfälle ausgeschlossen, offen bleibe einer. (5) Als weiteren Weg nennt sie die Übertragung auf ⟨4,2,m⟩ mit einer Schranke dim K″ + 6·dim J ≤ 4·dim K′ + dim Z_2.
+- **Stand:** Alles ungeprüft und ohne Status. Das Lemma haben damit drei Modelle aus zwei Familien in Prosa gelesen; Lean hat nichts davon gesehen.

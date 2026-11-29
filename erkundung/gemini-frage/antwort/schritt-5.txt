@@ -1,0 +1,134 @@
+Schritt 5 — Frage 4: Zwei aussichtsreichere Wege zur Erweiterung
+des Lean-Satzes
+Vorab-Einordnung der verworfenen Richtungen
+
+  ●​ \langle 3, 2, 8 \rangle (39 auf 40) [bewiesen / aus der Datei]: Bei m = 8, r = 39 (k = 1 in
+     m = 5k + 3) greift die in Schritt 4 gezeigte Elimination über Teil A (s \le 2e) noch nicht: In
+     Fall 1 (6, 4, 4, 2, 2) ist s = 2 \le 4 weiterhin zulässig, und in Fall 2a (7, 5, 3, 3, 0) tritt sogar
+     \widehat S = 0 auf [aus der Datei, Teil D 5.1]. Ein Verfahren mit (R1) und \widehat S = 0
+     entzieht sich aber dem gesamten V_0-Kern — genau wie die existierenden
+     Hopcroft-Kerr-Verfahren bei r = 5m [aus der Datei, Teil D 4.3].
+  ●​ \langle 3, 2, 12 \rangle (59 auf 60) [bewiesen / aus der Datei]: 59 \le R_K(\langle 3, 2,
+     12 \rangle) ist bereits Teil des Lean-Satzes (k = 2) [aus der Datei, Abschnitt 1]. Für r =
+     59 ist 5r - 24m - 2 = 5, was eine große Zahl an Restfällen einschließlich vieler Fälle mit
+     \widehat S = 0 zulässt; der G-Mechanismus greift dort nicht.
+  ●​ Andere Restklassen modulo 5 (m \equiv 4, 0, 1 \pmod 5) [bewiesen]: An Yangs
+     Schranke r = \lceil(24m+2)/5\rceil beträgt der Überschuss 5r - 24m - 2 dort 2, 3 bzw. 4,
+     sodass mehr Restfälle und größere Kodimensionen \dim(K''/G) entstehen als bei m \equiv
+     3 \pmod 5.
+  ●​ Abflachungen / Border-Rang [aus der Datei / vermutet]: Die direkte
+     Tensor-Abflachung liefert bei \langle 3, 2, m \rangle nur \sum_t \operatorname{rk}\alpha_t
+     \ge 6m [aus der Datei, Teil D 4.1], und für Border-Rang-Schranken oberhalb von Yangs
+     4{,}8m ist kein Ansatz sichtbar [vermutet].
+
+Weg 1: Die nächste Restklasse m = 5k + 3 (k \ge 2) über den G-Kodimensionssatz
+und die Verschärfung aus Teil A
+
+Begründung der Aussichten: Nach Schritt 4 schließen die in dieser Prüfung bereits
+bewiesenen Werkzeuge — (\star), der G-Kodimensionssatz (\dim(K''/G) \le 5r - 24m - 2), Teil B
+(e \le 2\delta + 2\eta) und die Verschärfung aus Teil A (\dim V_0 \le 2e) — bei (m, r) = (5k + 3,
+24k + 15) für alle k \ge 2 zwei der drei Yang-Restfälle vollständig aus [bewiesen]. Es verbleibt
+ein einziger, nahezu vollständig starrer Restfall (Fall 2b: \delta = 0, \gamma = 0, K' = J \cdot
+P_1, K'' = K' \oplus \Theta(J^3_0), f_0(N) = V_0 \cdot P_1, \dim(K''/G) = 1), in dem die gesamte
+offene Arbeit an einem einzigen zusätzlichen Vektor j^* \in J^3_0 \setminus \delta(f_0(N)^3)
+hängt.
+   ●​ Zielaussage (genau) [vermutet]: Für jeden Körper K und jede natürliche Zahl k \ge 2 gilt
+       24k + 16 \le R_K\bigl(\langle 3, 2, 5k + 3 \rangle\bigr). (Das hebt Yangs Schranke
+       \lceil(24m+2)/5\rceil = 24k + 15 für alle m \equiv 3 \pmod 5 mit m \ge 13 um 1 an; sollte
+       sich im verbleibenden Fall nur eine Konstante \eta \le C statt \eta = 0 beweisen lassen, gilt
+       die Zielaussage immer noch für alle k > \frac{4C+2}{3}.)
+   ●​ Bereits bewiesene Vorstufe (in Lean neu zu formalisieren) [bewiesen]: Für jeden
+       Körper K, jedes k \ge 2 und jedes Verfahren V der Länge r = 24k + 15 für \langle 3, 2, 5k +
+       3 \rangle mit (SC), (SN2) und (FE) sind die Restfälle 1 und 2a unmöglich; es gelten
+       zwingend \operatorname{rk} L = \dim Q = 4k + 3, \quad \operatorname{rk} H = 2k + 3,
+       \quad \dim N = 3k, \quad \dim \widehat S = 3k - 2, \quad \dim K'' = 15k + 9\ (\delta = 0), K'
+       = J \cdot P_1, \quad K'' = K' \oplus \Theta(J^3_0), \quad f_0(N) = V_0 \cdot P_1, \quad
+     \dim(K'' / G) = 1, also J^3_0 = \delta(f_0(N)^3) \oplus K \cdot j^* für ein j^* \in J^3_0 und
+     K'' = G \oplus K \cdot \Theta(j^*) mit \Theta(j^*) \in K^\Omega.
+  ●​ Erstes neu zu beweisendes (mathematisch offenes) Lemma (genau) [vermutet]:Sei
+     K ein Körper, k \ge 2 eine natürliche Zahl und V ein Verfahren der Länge r = 24k + 15 für
+     \langle 3, 2, 5k + 3 \rangle über K mit (SC), (SN2) und (FE), das die obigen Gleichungen
+     von Fall 2b erfüllt (insbesondere \dim K'' = 15k + 9, K'' = G \oplus K \cdot x^* mit x^* =
+     \Theta(j^*) \in K^\Omega und \dim V_0 = 3k - 2). Sei M := K[a_1, a_2] \cdot K' und \eta :=
+     \dim M - \dim K'' = \dim\bigl(\mathcal{A} \cdot x^* / (K'' \cap \mathcal{A} \cdot x^*)\bigr).
+     Dann gilt4\eta < 3k - 2​
+     (hinreichend ist bereits \eta = 0, also $a_1 \Theta(j^), a_2 \Theta(j^) \in K''$).Schluss auf
+     die Zielaussage [bewiesen]: Aus 4\eta < 3k - 2 folgt mit Teil B (\delta = 0 \implies e \le
+     2\eta) und der Verschärfung aus Teil A (3k - 2 = \dim V_0 \le 2e) der Widerspruch 3k - 2
+     \le 2e \le 4\eta < 3k - 2. Der Rahmen (Glied 1a/1b mit yang_n3_infinite, da 24(5k+3) + 2 =
+     120k + 74 > 120k + 70 = 5(24k + 14)) liefert danach für jeden Körper K die Schranke 24k
+     + 16 \le R_K(\langle 3, 2, 5k + 3 \rangle).
+
+Weg 2: Horizontale Erweiterung des gesamten Kerns und der Koszul-Schranke
+(\star) auf n \ge 4 (zunächst n = 4: \langle 4, 2, m \rangle)
+
+Begründung der Aussichten: Die gesamte zweite Beweishälfte aus den Teilen D, E und F
+hängt strukturell nicht an n = 3, sondern gilt für jedes n \ge 3 [bewiesen]:
+  ●​ Für ein Verfahren der Länge r für \langle n, 2, m \rangle über einem Körper K mit (SC)
+      (a_0 = 1, a_1, \dots, a_{n-1}, b_0, \dots, b_{n-1} \in K^r, c_i := b_i - a_i b_0 für 1 \le i \le
+      n-1, K' = \ker W mit \dim K' = r - nm, K'' := K' + \sum_{i=1}^{n-1} a_i K', J^n_0 := \{(j_0,
+      \dots, j_{n-1}) \in J^n : j_0 + \sum_{i=1}^{n-1} a_i j_i = 0\}, \Theta(j) := \sum_{i=0}^{n-1} b_i
+      j_i = \sum_{i=1}^{n-1} c_i j_i und W_2 := \{v \in K^r : v \cdot P_2(a_1, \dots, a_{n-1})
+      \subseteq J\}) gelten wörtlich wie für n = 3:
+         1.​ K^r = K'' + b_0 K', also \dim K'' \ge nm (aus Brent (A), (D) und (C′)).
+         2.​ \Theta ist auf J^n_0 injektiv mit \Theta(J^n_0) \subseteq K^\Omega, \Theta(J^n_0)
+              \cap K' = 0 und \dim J^n_0 = (n-1)m - \operatorname{rk} L \ge (n-1)m - (r - (n+1)m)
+              = 2nm - r.
+         3.​ Allgemeines Ausschlussgerüst [(SC), (FE), (R1)_n, (R2)_n \implies r = 2nm]:
+              Ist K'' ein K[a_1, \dots, a_{n-1}]-Modul mit \Theta(J^n_0) \subseteq K'' und \dim K'' =
+              nm ((R1)_n), so liefert dieselbe Faserzählung wie in Teil D, 4.2 und Teil E, Glied 7
+              sofort \vert{}Y\vert{} = 2r - 2nm = 2\dim K', \vert{}\Omega\vert{} = 2nm - r,
+              \vert{}T_\xi\vert{} = 2d_\xi auf Y, K'' = K' \oplus K^\Omega, \Theta(J^n_0) =
+              K^\Omega und die Operatoren \tau, \nu auf K''\vert{}_Y. Der lokale Widerspruch
+              (Teil F, K-37) überträgt sich wörtlich mit \ell^* := \sum_{i=1}^{n-1} \varepsilon_i (a_i -
+              a_i(z)) (\sum_{i=1}^{n-1} \varepsilon_i c_i(z) = 1) und ergibt v(z) = 0 für alle v \in
+              W_2 und z \in \Omega. Gilt zusätzlich J^n_0 \subseteq (W_2 \cdot P_2)^n ((R2)_n),
+              folgt K^\Omega = \Theta(J^n_0) \subseteq \mathcal{A} \cdot W_2, also \Omega =
+              \emptyset und r = 2nm.
+  ●​ Überdies besitzt auch die Schlüsselungleichung (\star) (Teil E, Glied 3a) ein exaktes
+      Koszul-Analogon für n = 4 [bewiesen]: Für Unterräume J \subseteq K' \subseteq K^r mit
+      a_1 J, a_2 J, a_3 J \subseteq K' definiere \sigma : (K')^4 \to K'', (x_i) \mapsto x_0 +
+      \sum_{i=1}^3 a_i x_i, und den Koszul-Rand \delta_1 : J^6 \to (K')^4, \delta_1(h_{01},
+      h_{02}, h_{03}, h_{12}, h_{13}, h_{23}) := \bigl(a_1 h_{01} + a_2 h_{02} + a_3 h_{03},\
+      -h_{01} + a_2 h_{12} + a_3 h_{13},\ -h_{02} - a_1 h_{12} + a_3 h_{23},\ -h_{03} - a_1
+      h_{13} - a_2 h_{23}\bigr). Ausmultiplizieren ergibt \sigma \circ \delta_1 = 0, also
+      \delta_1(J^6) \subseteq \ker \sigma. Aus \delta_1(h) = 0 folgen eindeutig h_{01} = a_2
+      h_{12} + a_3 h_{13}, h_{02} = -a_1 h_{12} + a_3 h_{23}, h_{03} = -a_1 h_{13} - a_2
+      h_{23} (wobei die erste Komponente identisch verschwindet), sodass
+      \ker(\delta_1\vert{}_{J^6}) isomorph zum Unterraum Z_2 := \bigl\{(h_{12}, h_{13}, h_{23})
+      \in J^3 : a_2 h_{12} + a_3 h_{13} \in J,\ -a_1 h_{12} + a_3 h_{23} \in J,\ -a_1 h_{13} - a_2
+      h_{23} \in J\bigr\} ist. Beide Rangsätze liefern \dim K'' + 6 \dim J \le 4 \dim K' + \dim Z_2
+      \qquad \bigl((\star)_4\bigr).
+   ●​ Fehlende Information aus der Datei (gemäß Abschnitt 4): Die vorliegende Datei nennt
+      yang_n4.md in Teil F (Abschnitte 12.3 und 14) und Yangs Theorem 1 für (n, 2, m) in
+      Abschnitt 1 / Teil F (K-18) [aus der Datei], enthält aber nicht die explizite
+      Schrankenformel r_4(m) und die zugehörigen Restfall-Ungleichungen für \langle 4, 2, m
+      \rangle. Daher lässt sich die genaue arithmetische Gleichheitsfamilie (m, r_4(m)) aus
+      dieser Datei allein nicht ablesen und muss aus yang_n4.md (bzw. arXiv:2609.14393)
+      ergänzt werden.
+   ●​ Zielaussage (genau) [vermutet]: Sei r_4(m) Yangs untere Schranke für R_K(\langle 4,
+      2, m \rangle) aus arXiv:2609.14393 (Theorem 1 / yang_n4.md) [aus der Datei, Abschnitt
+      1 und Teil F, 14]. Für jeden Körper K und jede ganze Zahl m in derjenigen
+      Gleichheits-Restklasse von r_4(m) (oberhalb eines Startwerts m_0), in der Yangs n =
+      4-Restfall-Ungleichungen \operatorname{rk} L = \dim Q und W_2 \ne 0 erzwingen, gilt
+      r_4(m) + 1 \le R_K\bigl(\langle 4, 2, m \rangle\bigr).
+   ●​ Erstes neu zu beweisendes Lemma (genau) [bewiesen für (\star)_4 / vermutet für
+      die Z_2-Brücke]: Im Gegensatz zu n = 3 (wo \ker(\delta\vert{}_{J^3}) \cong f_0(N) direkt
+      eine Yang-Größe ist) gilt bei n = 4 im Allgemeinen f_0(N)^3 \subsetneq Z_2. Das erste
+      neu zu beweisende Lemma, das die bewiesene Koszul-Schranke (\star)_4 an Yangs n =
+      4-Maschine ankoppelt und die Dimensionsgleichheit \dim K'' = 4m (also (R1)_4) aus dem
+      Restfall erzwingt, lautet:
+             Sei K ein Körper, m \ge 1, r \ge 0 und V ein Verfahren der Länge r für \langle 4, 2, m
+             \rangle über K mit (SC) und (SN2). Sei Z_2 \subseteq J^3 wie oben definiert, f_0(N)
+             := \{g \in J : a_1 g, a_2 g, a_3 g \in J\} und W_2 := \{g \in f_0(N) : a_1 g, a_2 g, a_3
+             g \in f_0(N)\}. Dann gilt:
+         1.​ \dim K'' + 6m \le 4 \dim K' + \dim Z_2 (oben [bewiesen]);
+         2.​ (neu zu beweisender Schritt) im Gleichheits-Restfall r = r_4(m) für \langle 4, 2, m
+             \rangle gilt \dim Z_2 \le 10m - 4(r - 4m) = 26m - 4r (oder es liefert das direkte
+             Analogon des n = 3-Arguments über den Koszul-Rand \delta_1(Z_2) \subseteq
+             J^4_0 bereits \dim K'' = 4m und J^4_0 = \delta_1(Z_2)).
+(Das prüft sofort und klar vor jeder Lean-Arbeit, ob (\star)_4 im n = 4-Gleichheitsfall scharf
+genug ist — genau wie es (\star) im Tor von Stufe 8 für n = 3 war.)
+(Ich warte auf dein „weiter“ für Schritt 6: Zusammenführung & Audit nach den Regeln aus
+Abschnitt 4.)
+

@@ -1,0 +1,196 @@
+Schritt 3 — Frage 3 (Teil 1): Strukturanalyse der offenen Stelle (\eta
+bzw. e für kurze Verfahren)
+1. Exakte Strukturidentitäten und der \mathcal{A}-stabile Kern G \subseteq K''
+
+Zwei allgemeine Identitäten klären präzise, warum \eta = 0 in den Teilen C und E aus
+verschiedenen Gründen entsteht und woran allgemeine Schranken hängen.
+A. Der \mathcal{A}-stabile Kern G unter (SC) [bewiesen]: Sei V ein beliebiges Verfahren der
+Länge r für \langle 3, 2, m \rangle mit (SC). Setze q := r - 4m, l := \operatorname{rk} L, \gamma
+:= q - l \ge 0, n := \dim N = \dim f_0(N), s := \dim \widehat S = \dim V_0 und \Delta :=
+2\operatorname{rk} H - l = 2m - 2n - l.
+   1.​ \Theta(J^3_0) liegt stets in K'': Für jedes j = (j_0, j_1, j_2) \in J^3_0 gilt \Theta(j) = c_1
+        j_1 + c_2 j_2 nach Teil E, 0-d (ii) [aus der Datei]. Wegen a_0 = 1 ist c_i = a_0 b_i - a_i
+        b_0, also liegen c_1 j_1, c_2 j_2 nach Teil E, 0-d (iv) (Teil F, K-26) in K'' [aus der Datei].
+        Zusammen mit \Theta(J^3_0) \cap K' = 0 (0-d (ii)) und \dim \Theta(J^3_0) = 2m - l = 6m - r
+        + \gamma (Teil D, 2.1) folgt K' \oplus \Theta(J^3_0) \subseteq K'', \qquad \dim K'' \ge \dim
+        K' + \dim J^3_0 = 3m + \gamma \implies \delta \ge \gamma.
+   2.​ Definition und \mathcal{A}-Verhalten von G: Setze G := K' \oplus
+        \Theta\bigl(\delta(f_0(N)^3)\bigr) \subseteq K' \oplus \Theta(J^3_0) \subseteq K''. Nach
+        Teil E, 0-e (ii) gilt \Theta(\delta(h)) = -(c_1 h_0 + c_2 h_1 + \omega_{12} h_2) für h \in
+        f_0(N)^3 [aus der Datei]. Für i \in \{1, 2\} liegt a_i h_\nu nach Teil E, 0-b (iii) in J [aus der
+        Datei], also liegt a_i \cdot \Theta(\delta(h)) = -(c_1(a_i h_0) + c_2(a_i h_1) +
+        \omega_{12}(a_i h_2)) nach 0-d (iv) in K''. Da a_i K' \subseteq K'' nach Definition gilt, folgt
+        a_1 G \subseteq K'' \qquad \text{und} \qquad a_2 G \subseteq K''. Insbesondere gilt: Ist
+        \dim K'' = \dim G, so ist K'' = G ein \mathcal{A}-Modul (\eta = 0).
+   3.​ Exakte Kodimension von G in K'': Wie in Teil E, Glied 5 ist \ker(\delta\vert{}_{f_0(N)^3})
+        = \{(a_2 g, -a_1 g, g) : g \in V_0\} \cong V_0 (braucht nur 0-b (iii)–(iv) und 0-e, also nur
+        (SC)), folglich \dim \delta(f_0(N)^3) = 3n - s und \dim G = \dim K' + 3n - s. Die
+        Kodimension zerfällt in zwei nichtnegative Defekte: \dim(K'' / G) = \underbrace{\bigl(\Delta
+        - (n - s)\bigr)}_{\dim(J^3_0 / \delta(f_0(N)^3)) \ge 0} + \underbrace{(\delta -
+        \gamma)}_{\dim(K'' / (K' \oplus \Theta(J^3_0))) \ge 0}, denn (2m - 2n - l) - n + s + (\dim K''
+        - 3m) - (r - 4m - l) = \dim K'' - (r - 3m + 3n - s) = \dim K'' - \dim G. (Der erste Term ist exakt
+        der Spielraum in Lemma H, Teil F, K-16.)
+   4.​ Lineare Schranke für \dim(K''/G) bei r < 5m unter (SC) und (SN2): Aus (G) (Teil F,
+        K-15) und l \le q folgt 3m - n \le 3q, also n \ge 3(m - q) \ge 3 (wegen q < m) [aus der
+        Datei]. Damit gilt s \le n - 2 ausnahmslos (für s > 0 nach Lemma B, Teil F, K-13/K-17; für
+        s = 0 trivial wegen n \ge 3). Einsetzen von (\star) (Teil E, Glied 3b: \dim K'' \le 3\dim K' + n
+        - 3m) [aus der Datei] liefert wegen 2\dim K' - 3m = 2q - m: \dim(K'' / G) \le 2q - m - 2n + s
+        \le 2q - m - n - 2 \le 2q - m - (3m - 3q) - 2 = 5q - 4m - 2 = 5r - 24m - 2.
+B. Exakte Faseridentitäten unter (SC) und (FE) [bewiesen]: Setze d_1 := \dim(K' \cap
+K^\Omega), \varepsilon_M := \dim(M\vert{}_Y) - \dim(K'\vert{}_Y) \ge 0 und D_Y(M) :=
+\sum_{T_\xi \subseteq Y} (2\dim M_\xi - \vert{}T_\xi\vert{}) = 2\dim(M\vert{}_Y) - \vert{}Y\vert{}
+\ge 0.
+   1.​ Unter (SC) gilt stets e = 2\dim K' - \vert{}Y\vert{} = 2(r - 3m) - (r - \vert{}\Omega\vert{}) =
+        \dim K' + \vert{}\Omega\vert{} - 3m.
+   2.​ Nach Schritt 2 erzwingt (FE), dass M_\xi = K^{T_\xi} auf jeder \Omega-Faser gilt, also
+      K^\Omega \subseteq M. Mit der Faserzerlegung (Teil F, K-6 (iii) [aus der Datei]) ist \dim
+      M = \dim(M\vert{}_Y) + \vert{}\Omega\vert{}. Da \dim(M\vert{}_Y) = \dim(K'\vert{}_Y) +
+      \varepsilon_M = \dim K' - d_1 + \varepsilon_M, folgt durch Subtraktion von 3m und
+      Einsetzen von e: \delta + \eta = e + \varepsilon_M - d_1, \qquad e = D_Y(M) + 2d_1 -
+      2\varepsilon_M, \qquad \delta + \eta = D_Y(M) + d_1 - \varepsilon_M.
+  3.​ Hinreichendes Kriterium für \eta = 0: Gilt K'' = K' + K^\Omega, so ist K'' automatisch ein
+      \mathcal{A}-Modul (\eta = 0, sogar ohne (FE)), weil a_i K' \subseteq K'' und jeder
+      Koordinatenraum K^\Omega unter a_1, a_2 abgeschlossen ist. Gilt direkt K'' = K' \oplus
+      K^\Omega (also d_1 = 0), so folgt zudem \varepsilon_M = 0 und e = \delta = D_Y(M).
+
+2. Gegenüberstellung der drei Regime (Teile E, C und B)
+
+Die obigen Identitäten zeigen, dass \eta = 0 in Teil E und in Teil C strukturell verschiedene
+Ursachen hat:
+Größe / Mechanismus Teil E (Gleichheitsfall m Teil C (7 Verfahren bei r Teil B (Gegenbeispiel r
+                           = 5k+2, r = 24k+10)   = 5m)                        = 6m)
+5r - 24m - 2               0                     m-2                          6m - 2
+\dim(K'' / G)              0 (erzwungen)         > 0 (z. B. m7 Vgl.: 4;       2m (bei n = s = 0, G =
+                                                 m7 abw.: 5; m13 abw.: K')
+                                                 9)
+K^\Omega \subseteq ja (\Theta(J^3_0) =           ja (bei den 4 abw. Verf.: nein (K'' = E_4^m
+K''?                       K^\Omega)             \Theta(J^3_0)                \subsetneq
+                                                 \subsetneq K^\Omega \mathbb{C}^{6m} =
+                                                 \subseteq K'')               K^\Omega)
+d_1 = \dim(K' \cap         0                     0                            3m
+K^\Omega)
+\varepsilon_M, D_Y(M) 0, 0                       0, \delta (0, 1, 2)          0, 0
+\delta, \eta, e            0, 0, 0               \delta \in \{0, 1, 2\}, \eta 2m, m, 6m = 2(\delta +
+                                                 = 0, e = \delta              \eta)
+Ursache von \eta = 0 K'' = G durch               K'' = K' \oplus              K^\Omega
+bzw. \eta > 0              \dim(K''/G) = 0       K^\Omega (trotz G            \not\subseteq K'' und
+                                                 \subsetneq K'')              d_1 = 3m
+Zentrale Beobachtung: Dass in den sieben Verfahren aus Teil C (r = 5m) stets \eta = 0 und e =
+\delta gilt, folgt nicht aus dem G-Mechanismus von Teil E (dort ist G \subsetneq K'' mit
+wachsender Kodimension), sondern aus der speziellen Eigenschaft K'' = K' \oplus K^\Omega
+dieser konkreten Verfahren.
+
+3. Gegenbeispiel nahe 5m (bei Länge r = 5m + 1 bzw. r = 5m + t)
+
+Aussage [bewiesen]: Über \mathbb{C} widerlegt bereits die Länge r = 5m + 1 (für jedes m \ge
+4, für das ein Verfahren der Länge 5(m-1) ohne Nullformen für \langle 3, 2, m-1 \rangle existiert,
+z. B. m - 1 \in \{3, 5, 6, 7, 10\} nach Teil C/D [aus der Datei]) die Aussage \eta = 0 unter (SC),
+(SN2), (FE); und für jedes m - 1, bei dem ein solches Verfahren mit \delta_1 = e_1 = \eta_1 = 0
+existiert (in Teil C/D modulo p beobachtet für m - 1 \in \{3, 5, 6, 7, 10\} [aus der Datei]), liefert
+dieselbe Konstruktion bei Länge r = 5m + 1 auch \delta = 2, \eta = 1 und e = 6 > 2\delta = 4.
+Konstruktion und Beweis [bewiesen]:
+   1.​ Parametrisierte Variante V_2(c) des 6-Verfahrens für \langle 3, 2, 1 \rangle: Für c \in
+      \mathbb{C} setze P_c(X) := X^6 - X - c. Eine gemeinsame Nullstelle von P_c und P_c'(X)
+      = 6X^5 - 1 erfüllt t^5 = \frac{1}{6} und c = t^6 - t = -\frac{5}{6}t, was höchstens 5 Werte von
+      c ausschließt. Für jedes andere c hat P_c sechs verschiedene Nullstellen t, und
+      Polynomdivision gibt identisch wie in Schritt 2 \frac{P_c(X)}{X - t} = X^5 + tX^4 + t^2 X^3 +
+      t^3 X^2 + t^4 X + (t^5 - 1) (Gegenprobe: (X - t)(\cdots) = X^6 - X - (t^6 - t) = X^6 - X - c).
+      Damit liefert die Konstruktion aus Teil B ein Verfahren V_2(c) der Länge 6 für \langle 3, 2,
+      1 \rangle über \mathbb{C} mit (SC), (SN2), (FE), Y_2 = \emptyset, \delta_2 = 2, e_2 = 6,
+      \eta_2 = 1.
+  2.​ Blockweise direkte Summe V := V_1 \oplus V_2(c): Sei V_1 ein Verfahren der Länge
+      r_1 \le 5(m-1) für \langle 3, 2, m-1 \rangle über \mathbb{C} mit (SC), (SN2), (FE) (entsteht
+      aus jedem Verfahren der Länge 5(m-1) nach Streichen eventueller Nullformen durch Teil
+      E, Glied 1a [aus der Datei]). Jeder a-Punkt \xi_1(j) = (a_1^{(1)}(j), a_2^{(1)}(j)) von V_1
+      schließt über c = (a_1^{(1)}(j))^6 - a_1^{(1)}(j) höchstens einen Wert von c aus. Wähle c
+      \in \mathbb{C} außerhalb dieser endlichen Ausnahmemenge und der 5
+      Diskriminantenwerte; dann sind die sechs a-Punkte (t, t^2) von V_2(c) paarweise
+      verschieden und zu denen von V_1 disjunkt.
+  3.​ Verifikation der Normalform und Additivität: Setze V = V_1 \oplus V_2(c) auf
+      getrennten Spaltenblöcken B = (B_1 \mid B_2) der Länge r = r_1 + 6 \le 5m + 1:
+         ○​ (SC) gilt blockweise;
+         ○​ (FE) gilt wegen der Disjunktheit der a-Punktmengen von V_1 und V_2(c);
+         ○​ (SN2) gilt, weil für B = (B_1 \mid B_2) \ne 0 mindestens ein Block B_\nu \ne 0 ist
+             und dort f_0^{(\nu)}(B_\nu), f_1^{(\nu)}(B_\nu), f_2^{(\nu)}(B_\nu) linear unabhängig
+             sind;
+         ○​ W = W_1 \oplus W_2 und die koordinatenweise Multiplikation mit a_1, a_2 wirken
+             blockweise, also K' = K'_1 \oplus K'_2, K'' = K''_1 \oplus K''_2, M = M_1 \oplus M_2
+             und somit \delta = \delta_1 + 2, \qquad e = e_1 + 6, \qquad \eta = \eta_1 + 1 \ge 1.
+             (Mit t Kopien V_2(c_1), \dots, V_2(c_t) für generische c_j erhält man analog bei r =
+             5m + t stets \eta = \eta_1 + t \ge t, und bei \delta_1 = e_1 = \eta_1 = 0 exakt \eta = t,
+             \delta = 2t, e = 6t = 3\delta.)
+Konsequenz: Weder (SC), (SN2), (FE) noch eine Nähe zu 5m von oben erzwingen \eta = 0
+oder e \le 2\delta. Jeder Beweisansatz muss also zwingend Eigenschaften nutzen, die erst für r
+< 5m eintreten.
+
+4. Prüfung der drei Stoßrichtungen für kurze Verfahren (r < 5m)
+
+  1.​ Stoßrichtung 1 („\eta = 0 für alle r < 5m in Normalform“) und Stoßrichtung 2 („\eta
+      \le C \cdot (r - \lceil(24m+2)/5\rceil) + C'“):
+         ○​ Tragfähiger Teilmechanismus [bewiesen]: Die in Abschnitt 1A bewiesene
+             Schranke \dim(K'' / G) \le 5r - 24m - 2 \qquad (r < 5m) kontrolliert zwar die
+             Kodimension des \mathcal{A}-stabilen Kerns G in K'' exakt linear im Abstand r -
+             \frac{24m+2}{5} von Yangs Schranke.
+                ■​ Für 5r - 24m - 2 = 0 (m = 5k+2, r = 24k+10) erzwingt sie sofort K'' = G und
+                    \eta = 0.
+                ■​ Für 5r - 24m - 2 = 1 (die nächste Restklasse m = 5k+3, r = 24k+15 =
+                    \lceil(24m+2)/5\rceil) erzwingt sie bereits in zwei der drei Yang-Restfälle (l =
+                    4k+2, s = 3k-1 sowie l = 4k+3, s = 3k-3) ebenfalls \dim K'' = \dim G, also \eta
+                    = 0, was diese beiden Fälle für alle k \ge 2 (m \ge 13) mit Teil A (s \le 2e) und
+                    Teil B (e \le 2\delta + 2\eta) vollständig ausschließt!
+      ○​ Wo beide Stoßrichtungen scheitern [bewiesen / strukturelle Diagnose]: Sobald
+         \dim(K'' / G) \ge 1 zugelassen ist, zerfällt K'' = G \oplus R mit \dim R \le 5r - 24m - 2
+         und M = K'' + \mathcal{A} \cdot R. Schon ein einziger Erzeuger x^* \in R (\dim R =
+         1) kann aber einen zyklischen \mathcal{A}-Modul \mathcal{A} \cdot x^* erzeugen,
+         dessen Dimension nur durch die Zahl der Fasern im Träger von x^* beschränkt ist
+         — also bis zu \Theta(m) groß sein kann!
+      ○​ Konkreter Prüfstein ist genau der verbleibende dritte Restfall von m = 5k+3, r
+         = 24k+15 (l = q = 4k+3, h = 2k+3, n = 3k, \Delta = 3, s = 3k - 2, k \ge 2)
+         [bewiesen]:
+            ■​ Hier ist 5r - 24m - 2 = 1, \dim K'' = 15k + 9 = 3m (\delta = 0), K'' = K' \oplus
+                \Theta(J^3_0), K' = J \cdot P_1, f_0(N) = V_0 \cdot P_1, und \dim(K'' / G) = 1,
+                also K'' = G \oplus K \cdot x^* mit x^* = \Theta(j^*) \in K^\Omega.
+            ■​ Da x^* \in K^\Omega, gilt M = K'' + \mathcal{A} \cdot x^* = K'' + K^\Omega,
+                also M\vert{}_Y = K''\vert{}_Y = K'\vert{}_Y und \varepsilon_M = 0. Die
+                Faseridentitäten aus Abschnitt 1B liefern damit \eta = e - d_1 = D_Y(M) +
+                d_1, \qquad e = D_Y(M) + 2d_1.
+            ■​ Gleichzeitig erzwingt Teil A (s \le 2e) wegen s = 3k - 2 bereits e \ge \lceil
+                (3k-2)/2 \rceil und Teil B (e \le 2\eta, da \delta = 0) bereits \eta \ge \lceil
+                (3k-2)/4 \rceil!
+            ■​ Das heißt: Schon an der minimal möglichen Stelle 5r - 24m - 2 = 1 (mit r -
+                \lceil(24m+2)/5\rceil = 0 und \dim(K''/G) = 1) liefert keine der vorhandenen
+                Ungleichungen (Brent (A)–(D), (\star), (SN2), (FE)) eine obere Schranke für
+                \dim(\mathcal{A} \cdot x^* / (K'' \cap \mathcal{A} \cdot x^*)) = \eta. Eine
+                Schranke \eta \le C \cdot (r - \lceil(24m+2)/5\rceil) + C' mit konstantem C'
+                würde diesen Fall für großes k direkt ausschließen, verlangt aber ein neues
+                Argument, das das Minimalpolynom bzw. den Grad des Moduls \mathcal{A}
+                \cdot x^* auf \Omega kontrolliert.
+2.​ Stoßrichtung 3 („eine Schranke für e, die ohne \eta auskommt“):
+      ○​ Äquivalente Umformulierung [bewiesen]: Eine obere Schranke für e = 2\dim K' -
+         \vert{}Y\vert{} = \vert{}\Omega\vert{} - (6m - r) ist gleichbedeutend mit einer unteren
+         Schranke für \vert{}Y\vert{} (die Zahl der Rang-1-Formen \alpha_t).
+      ○​ Warum K^r = K'' + b_0 K' allein ohne \eta nicht ausreicht [bewiesen]: Die
+         surjektive Abbildung K' \to K^r / K'', u \mapsto [b_0 u], liefert zwar unter (SC) allein
+         exakt \dim\{u \in K' : b_0 u \in K''\} = \delta. Für (u, t) \in D (mit \dim D = e, Teil A)
+         liegt b_0 u - t aber nur in K^\Omega, nicht automatisch in K''; der Defekt ist
+         \eta_\Omega := \dim(K^\Omega / (K^\Omega \cap K'')) \le \eta, und man erhält
+         unter (SC) allein nur die Identität e = \delta + \eta_\Omega + d_1 - \varepsilon_{K''}
+         \qquad \bigl(\varepsilon_{K''} := \dim(K''\vert{}_Y) - \dim(K'\vert{}_Y)\bigr), wobei
+         \eta_\Omega = 0 (also K^\Omega \subseteq K'') erst wieder durch Modulabschluss
+         oder eine neue \Omega-Abschätzung kontrolliert werden müsste. Ohne
+         Lokalisierung von K'' auf Fasern (wofür der Übergang zu M mit Preis \eta nötig ist)
+         wirkt b_0 auf \Omega nicht als globaler Skalar, sondern variiert zwischen
+         \Omega-Fasern und kann K' aus K'' herausschieben (wie im 6m-Beispiel aus Teil B,
+         wo K''\vert{}_{T_\xi} = K^{T_\xi} auf jeder einzelnen Faser gilt, aber dennoch K''
+         \subsetneq K^\Omega und e = 3\delta ist).
+      ○​ Bekannte Abflachungsschranken (Teil D, 4.1) liefern umgekehrt nur eine untere
+         Schranke \sum_t \operatorname{rk}\alpha_t \ge 6m, also e \ge 0, nicht eine obere
+         Schranke für e.
+         ○​ Fazit zur Machbarkeit [vermutet]: Innerhalb des bisherigen Instrumentariums ist
+            kein Weg zu einer allgemeinen e- oder \eta-Schranke für alle r < 5m sichtbar; der
+            echte, erreichbare Hebel ist der G-Kern (\dim(K''/G) \le 5r - 24m - 2), der bei
+            kleinem Überschuss 5r - 24m - 2 die meisten Restfälle sofort auf \eta = 0 drückt und
+            das offene Problem auf die wenigen verbleibenden Fälle mit kleinem \dim(K''/G)
+            (wie den 1-Erzeuger-Fall bei m \equiv 3 \pmod 5) fokussiert.
+(Ich warte auf dein „weiter“ für Schritt 4.)
+
