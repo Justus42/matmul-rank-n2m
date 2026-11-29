@@ -487,6 +487,20 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
 - **Läufe auf `0a32d03b849b9edd4520cd3fac2432e6348d9310`, vom Chat außerhalb des Projekts in den Logs nachgesehen** (kein Prüfurteil, ändert keinen Status): Bau 46316022955, Job 141513048618: „commit: 0a32d03b…“, „shared definitions and imports identical in all three statement files“, „SORRY: 0 declaration(s) …“, „AXIOM-RESULT|MatMulRank.lower_bound_family|propext, Classical.choice, Quot.sound“, „SKELETON <3,2,5k+2> (F-01 to F-25): 0 with sorryAx, 25 without sorryAx (STANDARD)“. Zweitlauf 46316020050, Job 141513619777: „CHECKED COMMIT: 0a32d03b…“, „L4C-SUMMARY|checked=80|ok=80|failed=0“, „L4C-FRESH|MatMulRank.SolutionFamily|exit=0“. Comparator 46315994252, Job 141516470965: „COMPARATOR-SUMMARY|fam|MatMulRank.ChallengeFamily|MatMulRank.SolutionFamily|OK“, con-ron 21481, Kontrolle „exit=1 (expected non-zero)“, dazu 444 und 327 je „OK“. Alle drei Läufe sind von Hand gestartet (`workflow_dispatch`). Zwischen `0a32d03` und `main` (Kopf `a56a476`) ist unter `lean/` und `.github/` nichts geändert.
 - **Stand:** Die geänderte Fassung hat kein Prüfer gelesen. Kein Status geändert, keine Lean-Datei, kein Workflow.
 
+## 29.11.2026 · Nachtrag zu Stufe 9: Entscheidungen von Justus (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Nachricht von Justus**, 29.11.2026, 23:34:02 UTC (Zeitstempel des Projektchats), im Wortlaut: „Zu Stufe 9, drei Punkte:
+
+  1. Abruf mit Browser-Kennung: Ich werte das als Graubereich. Abschnitt 8 des Berichts bleibt als Protokoll stehen, aber es gilt der Stand der Abschnitte 1 bis 7. Künftig keine geänderte Kennung ohne meine Freigabe. Das gilt auch für ECCC (lit/WACHE-2026-11-26-S5.md). Bitte im Logbuch vermerken.
+  2. PR 251 hat der Chat außerhalb des Projekts überarbeitet (Kopf 2524705). Ich merge selbst.
+  3. Die drei veralteten Gedächtniseinträge bitte berichtigen oder löschen. Nur Tatsachen, keine Urteile.
+
+  Sonst nichts starten.“
+- **Zu Punkt 1:** Für `lit/LESUNG-2026-11-29-S9.md` gilt der Stand der Abschnitte 1 bis 7; Abschnitt 8 bleibt als Protokoll stehen. Ab jetzt keine geänderte Kennung (etwa Browser-Kennung) ohne Freigabe von Justus, auch nicht bei ECCC. Der Bericht selbst ist nicht geändert. Damit ist Auslegung (e) entschieden.
+- **Zu Punkt 2, aus Git nachgesehen:** Pull Request 251 ist gemergt als `34e45d2` (23:33:13 UTC, Justus42), Kopf `2524705` (23:29:19 UTC). Aus dem Projekt wurde Pull Request 251 weder geändert noch gemergt. Die Fassung bei `2524705` hat kein Prüfer gelesen (Eintrag „Entwurf zum dritten Eintrag: Abweichungen aus N-09 eingearbeitet“).
+- **Zu Punkt 3:** Im Projektgedächtnis von der Schreibhand im Auftrag des Orchestrators gelöscht: `gemini-bridge` und `aussagen-abgleich-n3` (Angaben zur Bridge überholt, sie liest das Repo inzwischen selbst; übrige Angaben stehen im Index oder in anderen Einträgen). Berichtigt: `repo-schreibrechte` (Pull Requests an `main` und Merge eigener Pull Requests über den GitHub-MCP statt direktem Push, Lesen der Actions-Logs, Ort des Gedächtnis-Archivs). Der Index ist unverändert.
+- Kein Statuswechsel.
+
 ## 29.11.2026 · Zwei weitere Fremdmodell-Anfragen außerhalb der Stufen
 
 Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (Zustimmung „Go“, 29.11.2026, 23:29 MEZ). Der Orchestrator hat daran nicht mitgewirkt. Die Anfragen gehören zu keiner Stufe und zählen in kein Budget einer Stufe.
