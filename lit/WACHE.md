@@ -568,3 +568,32 @@ Das Register war nicht erreichbar. Nach dem Auftrag kein Ausweichen auf Umwege; 
 - Zenodo-API `https://zenodo.org/api/records?q=<q>&sort=newest`: `"matrix multiplication" AND rank` → 200, neueste 24645022 (29.11.), 24631521 (28.11., Storm, „Unit-ZERO … Exact Matrix-Multiplication Constructions“, Beschreibung gelesen: Strassen-Atome und ein rationales Verfahren mit 48 Produkten, kein Bezug), 24616008, 24539185, 24404332 (4×4), weiter ältere. `"2x3x7" OR "3x2x7" OR "2x7x3"` → 0 Treffer. `"tensor rank" AND "lower bound"` → 27 Treffer, neueste 24645831 (29.11., „The rank of 4×4 matrix multiplication over F2 is at least 35“), 24642439, 24629394, 24612511, 24583539; kein Bezug zu ⟨n,2,m⟩.
 - ECCC: `curl -s https://eccc.weizmann.ac.il/reports/` ohne Browser-Kennung → `000`. Ein Abruf mit Browser-Kennung wurde von der Freigabeprüfung der Umgebung abgelehnt und nicht wiederholt. ECCC ist deshalb nicht gesichtet.
 - MathOverflow und Semantic Scholar: nicht abgefragt.
+
+### Ergebnis für die Abbruchregel 3
+
+**Nicht gefunden:** kein Beweis von R(⟨3,2,7⟩) ≥ 35 (in keiner Permutation, über keinem Körper), kein Verfahren mit 34 Multiplikationen, keine Bestimmung des Rangs. FMM-Lille (Haupttabelle Stand 24.11.2026 und 2x3x7.html) und solven-eu/matmulcatalog (`4a63ff1`, 28.11.2026) führen das Format weiter mit 35. Bester veröffentlichter Stand unverändert: untere Schranke 34 (2609.14393 v3), obere Schranke 35 (HK71). Abbruchregel 3 ist nicht berührt, soweit die erreichbaren Quellen reichen; das Register Palomar war nicht erreichbar. Status: behauptet.
+
+### Pflichtpunkte nach Abschnitt 7
+
+- arXiv:2609.14393: Versionsliste direkt gelesen, v3 vom 12.10.2026 bleibt die neueste. arXiv:2609.22054: nur v1 vom 18.09.2026.
+- fallnlove/mm325_proof `759cf4a8`: unverändert.
+- openai/math `3344da59`: unverändert, also keine neuen Commits, Familien oder Verzeichnisse in `preprints/`.
+- cs.CC: seit der Liste vom 26.11.2026 keine neue Tagesliste; arXiv-API-Suchen ohne neuen Treffer zu ⟨n,2,m⟩ oder zu einer Rangschranke eines festen Formats ⟨n,2,m⟩.
+- Register Palomar: nicht erreichbar (palomar-registry.org, www.palomar-registry.org, data.palomar-registry.org am Proxy gesperrt). Nicht geprüft.
+- FMM-Lille 2x3x7: erreichbar, ⟨2×3×7:35⟩ unverändert.
+
+### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| arXiv (abs, list, export-API über https) | ja |
+| github.com über git | ja |
+| fmm.univ-lille.fr | ja |
+| zenodo.org (API) | ja |
+| palomar-registry.org, www.palomar-registry.org, data.palomar-registry.org | nein: `HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)` |
+| eccc.weizmann.ac.il | ohne Browser-Kennung nein (`000`); mit Browser-Kennung nicht versucht, weil von der Freigabeprüfung der Umgebung abgelehnt |
+| mathoverflow.net, api.semanticscholar.org, Google Scholar | nicht abgefragt |
+
+### Einschränkungen
+
+Keine Vollständigkeit garantiert. Register Palomar und ECCC nicht gesichtet. Von Zenodo nur die neuesten Treffer je Anfrage gesichtet. Sehr neue Einreichungen bei arXiv erscheinen erst mit der nächsten Tagesliste.
