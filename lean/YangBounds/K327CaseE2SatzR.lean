@@ -93,8 +93,8 @@ theorem satzRE2_eq_lin {l : MvPolynomial (Fin 2) K} (hl : l.totalDegree ≤ 1) :
       · omega
     rcases hcases with rfl | rfl | rfl
     · simp [h0, Ne.symm (h0 _)]
-    · simp only [if_neg (h0 0), if_neg (Ne.symm h01), ↓reduceIte, zero_add, add_zero]
-    · simp only [if_neg (h0 1), if_neg h01, ↓reduceIte, zero_add, add_zero]
+    · simp only [if_neg (h0 0), if_neg (Ne.symm h01), if_pos rfl, zero_add, add_zero]
+    · simp only [if_neg (h0 1), if_neg h01, if_pos rfl, zero_add, add_zero]
 
 /-- Degree bound for `φ_0 + a_1·φ_1 + a_2·φ_2`. -/
 theorem satzRE2_totalDegree_syz (φ : Fin 3 → MvPolynomial (Fin 2) K)
