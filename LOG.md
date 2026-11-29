@@ -408,3 +408,13 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
 - **Nicht selbst nachgelesen:** Die Eintragsseite lädt nur mit JavaScript. Die Liste `https://data.palomar-registry.org/recent.json` endete beim Abruf um etwa 21:25 UTC noch bei PALOMAR-2026-11-29-000106.
 - **Geändert:** `README.md` (Statussatz und Abschnitt zu ⟨3,2,7⟩) und `ergebnisse/rang-327.md` (letzter Punkt von „what is not claimed“) nennen die Kennung statt „not registered“. `STATUS.md` nennt sie im Stand.
 - **Nicht geändert:** `pruefvermerke/`, der Status aller Behauptungen, die Tabelle „Hauptergebnisse“ in `STATUS.md` (Kopie der Übersicht, die der Orchestrator pflegt), alle Dateien unter `lean/`, alle Workflows.
+
+## 29.11.2026 · Entwurf zum dritten Eintrag bei Palomar (Familie)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt.
+
+- **Merges durch Justus** (aus Git): Pull Request 250 als `08cd25f`, Pull Request 249 (`stufe8` nach `main`) als `7701b36f676af0d3b718647ed263253eff994958`. Zwischen `3781880` und `7701b36` unterscheidet sich unter `lean/` und `.github/` nur `lean/prosa/s8_19_schlusslauf.md` (`git diff --name-only`).
+- **Läufe auf `7701b36`** (Abfrage um etwa 22:00 UTC): Bau 46313113319 und Comparator 46313113287 success, Zweitlauf B-016 46313113293 success, Zweitlauf 46313113279 lief noch.
+- **Neu:** `lean/palomarFamily/formalization.yaml` (Entwurf der Metadaten, nach dem Muster von `lean/palomar327/formalization.yaml`), `ergebnisse/schranke-familie.md` (Ergebnisseite). **Geändert:** `README.md` (Statussatz, Tabellenzeile, Abschnitt „⟨3,2,5k+2⟩ in Lean“, Plan-Punkte 8 und 9), `STATUS.md`.
+- **Stand der Texte:** Kein Prüfer hat sie gelesen. Die Angabe zur Neuheit („to our knowledge“, für k ≥ 2) ist als vorläufig gekennzeichnet, bis die in Stufe 7 nicht erreichbaren Arbeiten gelesen sind. Die Laufnummern gehören zu `3781880`; für den Commit der Einreichung sind sie zu ersetzen.
+- **Nicht geändert:** alle Lean-Dateien, alle Workflows, `pruefvermerke/`, der Status aller Behauptungen, die Dateien der Einträge zu 4×2×4 und 3×2×7.
