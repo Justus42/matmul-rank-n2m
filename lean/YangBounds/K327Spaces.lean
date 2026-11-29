@@ -179,7 +179,7 @@ theorem spaces_f0S_eq (hs : Scaled alg) :
   ext j
   constructor
   · rintro ⟨x, hx, rfl⟩
-    rw [YangN3Teil3.Ssub, Submodule.mem_inf, Submodule.mem_inf] at hx
+    simp only [YangN3Teil3.Ssub, Submodule.mem_inf, Submodule.mem_comap] at hx
     obtain ⟨⟨hN, hx1⟩, hx2⟩ := hx
     simp only [Submodule.mem_inf, Submodule.mem_comap, LinearMap.mulLeft_apply]
     rw [← spaces_phi_eq' alg hs 1 x, ← spaces_phi_eq' alg hs 2 x]
@@ -191,7 +191,7 @@ theorem spaces_f0S_eq (hs : Scaled alg) :
     rw [← spaces_phi_eq' alg hs 1 x] at hj1
     rw [← spaces_phi_eq' alg hs 2 x] at hj2
     refine ⟨x, ?_, rfl⟩
-    rw [YangN3Teil3.Ssub, Submodule.mem_inf, Submodule.mem_inf]
+    simp only [YangN3Teil3.Ssub, Submodule.mem_inf, Submodule.mem_comap]
     exact ⟨⟨hx, hj1⟩, hj2⟩
 
 /-- Dimensions are kept under the injective `f_0`. -/
