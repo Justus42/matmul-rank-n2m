@@ -67,7 +67,7 @@ theorem operators_fam (k : ℕ) (hk : 1 ≤ k)
     have hdisjYO : Disjoint Y (Om alg) := Finset.disjoint_left.mpr hYO
     have huniv : Y ∪ Om alg = Finset.univ := by
       apply Finset.eq_univ_of_card
-      rw [Finset.card_union_of_disjoint hdisjYO, hcardY, hcardO, Fintype.card_fin]
+      rw [Finset.card_union_of_disjoint hdisjYO, hcardY, hcardO, Fintype.card_fin]; ring
     intro t ht
     have : t ∈ Y ∪ Om alg := huniv ▸ Finset.mem_univ t
     rcases Finset.mem_union.mp this with h | h
