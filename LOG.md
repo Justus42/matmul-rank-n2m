@@ -195,3 +195,11 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - **Auslegungen des Orchestrators:**
   - (a) Den Sammelzweig `stufe8` legt nach Abschnitt 3 der Orchestrator an. Da er nicht selbst schreiben kann, lässt er das die Schreibhand vor Runde 1 tun. Das zählt er nicht als Auftrag der Runde.
   - (b) Justus' Satz „Unter lean/ änderst du auf main nichts“ liest er streng: Auch `lean/prosa/s8_familie_bauplan.md` und die Aussagen-Datei gehen an `stufe8`, nicht an `main`. Berichte und Dateien außerhalb von `lean/` und Workflows gehen an `main`.
+
+## 29.11.2026 · Stufe 8: Literaturwache S8-LW geliefert (Schreibhand, aus Git und der Meldung des Orchestrators)
+
+- Geliefert: `lit/WACHE.md` (114 Zeilen angehängt, keine andere Datei), Pull Request 228, Merge `1845fd9` (15:04:00 UTC, Eltern `b00e643` und `b0fc02b`). Zwischen-Commits auf Basis `186646d`: `4d0996a` (15:01:03 UTC, „arXiv und cs.CC“), `669d874` (15:01:18 UTC, „Repos mm325_proof, openai/math und Kataloge“), `9faa491` (15:02:24 UTC, „FMM-Lille und Register Palomar“), `b0fc02b` (15:03:34 UTC, „weitere Quellen und Zusammenfassung“).
+- Ergebnis laut Bericht (Meldung des Orchestrators): nichts, was Abbruchregel 3 berührt, soweit die erreichbaren Quellen reichen; FMM-Lille führt 2x3x12 weiter mit 60; ECCC nicht gesichtet; `www.palomar-registry.org` weiter 403.
+- Orchestrator: kein Anlass für Abbruchregel 3.
+- Verbrauch: ein Subagent, keine Fremdmodell-Anfrage. Dauer aus Git: erster Zwischen-Commit 15:01:03 UTC bis Merge 15:04:00 UTC, etwa 3 Minuten. Hinweis ohne Wertung: Der erste Zwischen-Commit liegt vor der vom Orchestrator genannten Vergabezeit „etwa 15:02 UTC“.
+- Danach: Auftrag an die Schreibhand, den Sammelzweig `stufe8` aus `main` anzulegen und in die Workflows aufzunehmen (Auslegung (a) des Orchestrators, kein Auftrag der Runde).
