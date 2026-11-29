@@ -92,13 +92,66 @@ MAIN_THEOREMS = [
     ("Upper bound <4,2,4> <= 26, explicit algorithm B-010 (Upper4x2x4.lean)", "YangBounds.Upper4x2x4.rank_four_two_four_le_26"),
     ("Rank <4,2,4> = 26, every field (Gleich444.lean)", "YangBounds.Gleich444.rank_four_two_four_eq_26"),
     ("Palomar Solution: R<4,2,4> = 26 with the Challenge definitions (MatMulRank/Solution.lean)", "MatMulRank.rank_four_two_four_eq_26"),
+    # S6-03: upper bound 35 for <3,2,7> by the explicit algorithm B-020.
+    ("Upper bound <3,2,7> <= 35, explicit algorithm B-020 (Upper3x2x7.lean)", "YangBounds.Upper3x2x7.rank_three_two_seven_le_35"),
+]
+# S6-04: one row per statement G-01 to G-32 of the stage-6 skeleton for <3,2,7>
+# (lean/prosa/s6_327_bauplan.md, Section 3; report lean/prosa/s6_04_geruest.md).
+# Open statements show SORRY (warning, not an error); the progress rule of stage 6
+# counts the statements without sorryAx (summary line SKELETON).
+SKELETON = [
+    ("G-01", "K-19 residual case (K327Restfall.lean)", "YangBounds.K327.restfall"),
+    ("G-02", "K-12 core, K-33 (i): basics of a scaled algorithm (K327Basics.lean)", "YangBounds.K327.scaled_basics"),
+    ("G-03", "K-21: the spaces J, K', f0(N), f0(S) (K327Spaces.lean)", "YangBounds.K327.spaces"),
+    ("G-04", "K-22: Brent groups (A) to (D), (C') (K327Brent.lean)", "YangBounds.K327.brent_groups"),
+    ("G-05", "K-23: the vector w and e (K327VectorW.lean)", "YangBounds.K327.vector_w"),
+    ("G-06", "K-24: K^34 = K'' + b0 K', dim K'' >= 21 (K327Decomp.lean)", "YangBounds.K327.decomposition"),
+    ("G-07", "K-25: condition (D') (K327Decomp.lean)", "YangBounds.K327.condition_D'"),
+    ("G-08", "K-26: omega J in K'' (K327Decomp.lean)", "YangBounds.K327.omega_mul_J"),
+    ("G-09", "K-27: closing lemma (K327Closing.lean)", "YangBounds.K327.closing_lemma"),
+    ("G-10", "K-28: shape for e = 3 (K327CaseE3Shape.lean)", "YangBounds.K327.shape_e3"),
+    ("G-11", "K-29: Satz R for e = 3 (K327CaseE3SatzR.lean)", "YangBounds.K327.satzR_e3"),
+    ("G-12", "K-30 (a), (c), (d): shape for e = 2 (K327CaseE2Shape.lean)", "YangBounds.K327.shape_e2"),
+    ("G-13", "K-31: Satz R for e = 2 (K327CaseE2SatzR.lean)", "YangBounds.K327.satzR_e2"),
+    ("G-14", "K-3: Koszul in degree 2, dehomogenised (K327Koszul.lean)", "YangBounds.K327.koszul_deg2"),
+    ("G-15", "K-2: interpolation (K327Fibers.lean)", "YangBounds.K327.interpolation"),
+    ("G-16", "K-6: fibre decomposition of an A-module (K327Fibers.lean)", "YangBounds.K327.fiber_decomposition"),
+    ("G-17", "K-35 (GM), composition (K327SatzGM.lean)", "YangBounds.K327.satzG_GM"),
+    ("G-18", "K-35 (G0) to (G3) (K327SatzG.lean)", "YangBounds.K327.satzG_G0_G3"),
+    ("G-19", "K-35 (G4) (K327SatzG4.lean)", "YangBounds.K327.satzG_G4"),
+    ("G-20", "K-36: operators tau, nu on Y (K327Operators.lean)", "YangBounds.K327.operators"),
+    ("G-21", "K-37: local contradiction (K327Local.lean)", "YangBounds.K327.local_contradiction"),
+    ("G-22", "core, composition (K327Kern.lean)", "YangBounds.K327.kern"),
+    ("G-23", "K-12 frame: properties of the scaling (K327Scale.lean)", "YangBounds.K327.scale_props"),
+    ("G-24", "K-32: pairs of forms, Lemma F corrected (K327PairForms.lean)", "YangBounds.K327.pair_forms"),
+    ("G-25", "K-11, K-1: Lemma A with additional factor (K327LemmaA.lean)", "YangBounds.K327.lemmaA_with_factor"),
+    ("G-26", "K-33 (iv), (v), K-10 rank: a-points under change of basis (K327APoints.lean)", "YangBounds.K327.apoint_change"),
+    ("G-27", "K-18 (c), K-9: no zero forms at length 34 (K327Frame.lean)", "YangBounds.K327.no_zero_forms"),
+    ("G-28", "frame, composition (K327Frame.lean)", "YangBounds.K327.frame"),
+    ("G-29", "no algorithm of length 34 over infinite fields, composition (K327Endsatz.lean)", "YangBounds.K327.no_algorithm_34"),
+    ("G-30", "K-41': 35 <= R<3,2,7>, composition (K327Endsatz.lean)", "YangBounds.K327.lower_bound_35"),
+    ("G-31", "R<3,2,7> = 35, project definitions, composition (K327Endsatz.lean)", "YangBounds.K327.rank_eq_35"),
+    ("G-32", "Palomar-style Solution: R<3,2,7> = 35 with the Challenge definitions (MatMulRank/Solution327.lean)", "MatMulRank.rank_three_two_seven_eq_35"),
+]
+MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON]
+# S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
+# by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
+FINAL_327 = [
+    "MatMulRank.rank_three_two_seven_eq_35",
+    "YangBounds.K327.rank_eq_35",
+    "YangBounds.K327.lower_bound_35",
+    "YangBounds.Upper3x2x7.rank_three_two_seven_le_35",
 ]
 # S5-14: the Challenge contains one deliberate `sorry` (the theorem Palomar asks to prove,
 # CONTRIBUTING.md: "Deliberate holes in Challenge declarations are allowed"). It is listed
 # separately and not counted as an open proof. The Challenge is not imported by the axiom
 # check because it declares the same theorem name as the Solution.
-CHALLENGE_FILE = "MatMulRank/Challenge.lean"
-SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution"]
+# S6-04: the statement file for <3,2,7> (MatMulRank/Challenge327.lean, task S6-02) has the
+# same kind of deliberate hole and is treated the same way; its Solution is
+# MatMulRank/Solution327.lean. Every other `sorry` (in particular those of the skeleton) is
+# counted and listed as open.
+CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean"]
+SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327"]
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -173,7 +226,8 @@ def sorry_report(lean_dir: Path, build_log: Path) -> None:
         if "declaration uses 'sorry'" in line or "declaration uses `sorry`" in line:
             m = re.search(r"([\w./-]+\.lean):(\d+):(\d+)", line)
             loc = f"lean/{os.path.normpath(m.group(1))}:{m.group(2)}" if m else line.strip()
-            target = intended if loc.startswith(f"lean/{CHALLENGE_FILE}:") else warns
+            is_challenge = any(loc.startswith(f"lean/{c}:") for c in CHALLENGE_FILES)
+            target = intended if is_challenge else warns
             if loc not in target:
                 target.append(loc)
     tokens, intended_tokens = [], []
@@ -184,7 +238,7 @@ def sorry_report(lean_dir: Path, build_log: Path) -> None:
         rel = p.relative_to(lean_dir).as_posix()
         for k, line in enumerate(code.splitlines(), 1):
             if re.search(r"(?<![\w.'])sorry(?![\w'])", line):
-                (intended_tokens if rel == CHALLENGE_FILE else tokens).append(f"lean/{rel}:{k}")
+                (intended_tokens if rel in CHALLENGE_FILES else tokens).append(f"lean/{rel}:{k}")
     print("=" * 72)
     print(f"SORRY: {len(warns)} declaration(s) with 'declaration uses sorry' in the build log")
     for w in warns:
@@ -193,7 +247,7 @@ def sorry_report(lean_dir: Path, build_log: Path) -> None:
     for t in tokens:
         print(f"  {t}")
     print(f"INTENDED: {len(intended)} declaration(s) and {len(intended_tokens)} token(s) in the "
-          f"Palomar Challenge ({CHALLENGE_FILE}), deliberate hole, not counted above")
+          f"statement files ({', '.join(CHALLENGE_FILES)}), deliberate holes, not counted above")
     for t in intended + intended_tokens:
         print(f"  {t}")
     print("=" * 72)
@@ -204,8 +258,11 @@ def sorry_report(lean_dir: Path, build_log: Path) -> None:
         md += ["Build warnings `declaration uses 'sorry'`:", ""] + [f"- `{w}`" for w in warns] + [""]
     if tokens:
         md += ["`sorry` in sources (outside comments):", ""] + [f"- `{t}`" for t in tokens] + [""]
-    md += [f"Deliberate hole of the Palomar Challenge (`lean/{CHALLENGE_FILE}`), not counted: "
+    md += ["Deliberate holes of the statement files ("
+           + ", ".join(f"`lean/{c}`" for c in CHALLENGE_FILES) + "), not counted: "
            f"{len(intended)} declaration(s), {len(intended_tokens)} token(s).", ""]
+    if intended or intended_tokens:
+        md += [f"- `{t}`" for t in intended + intended_tokens] + [""]
     summary("\n".join(md))
 
 
@@ -252,6 +309,36 @@ def axiom_report(check_log: Path) -> None:
         md.append(f"| {icon[status]} | **{status}** | {label} | `{name}` | {', '.join(f'`{a}`' for a in axs) or '–'} |")
     md += ["", "STANDARD = only `propext`, `Classical.choice`, `Quot.sound`. "
            "SORRY = additionally `sorryAx`. OTHER = further axioms. MISSING = name not found.", ""]
+    # S6-04: count for the statements G-01 to G-32 of the stage-6 skeleton.
+    by_name = {name: status for _, name, status, _, _ in rows}
+    sk = [(g, name, by_name.get(name, "MISSING")) for g, _, name in SKELETON]
+    n_sorry = sum(1 for _, _, st in sk if st == "SORRY")
+    n_std = sum(1 for _, _, st in sk if st == "STANDARD")
+    n_bad = len(sk) - n_sorry - n_std
+    print("=" * 72)
+    print(f"SKELETON <3,2,7> (G-01 to G-32): {n_sorry} with sorryAx, {n_std} without sorryAx "
+          f"(STANDARD), {n_bad} OTHER or MISSING, of {len(sk)}")
+    for g, name, st in sk:
+        print(f"  {g} [{st:8s}] {name}")
+    print("=" * 72)
+    md += [f"### Skeleton <3,2,7>: {n_sorry} of {len(sk)} statements with `sorryAx`, "
+           f"{n_std} without (STANDARD), {n_bad} OTHER or MISSING", "",
+           "| Statement | Result | Lean name |", "|---|---|---|"]
+    md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in sk]
+    md += [""]
+    # S6-28: the final theorem of <3,2,7> and the theorems behind it, by name.
+    by_row = {name: (status, axs) for _, name, status, axs, _ in rows}
+    fin = [(name, *by_row.get(name, ("MISSING", []))) for name in FINAL_327]
+    n_fin = sum(1 for _, st, _ in fin if st == "STANDARD")
+    print(f"FINAL <3,2,7>: {n_fin} of {len(fin)} named theorems STANDARD")
+    for name, st, axs in fin:
+        print(f"  FINAL-327|{name}|{st}|{', '.join(axs)}")
+    print("=" * 72)
+    md += [f"### Final theorem <3,2,7>: {n_fin} of {len(fin)} named theorems STANDARD", "",
+           "| Lean name | Result | Axioms |", "|---|---|---|"]
+    md += [f"| `{name}` | {icon[st]} **{st}** | {', '.join(f'`{a}`' for a in axs) or '–'} |"
+           for name, st, axs in fin]
+    md += [""]
     summary("\n".join(md))
 
 

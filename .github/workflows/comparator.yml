@@ -1,0 +1,160 @@
+# S6-28: Comparator in GitHub Actions for both Challenge/Solution pairs of lean/.
+#
+# Stage 5 ran `lake comparator` locally (palomar/BELEGE.md, section 1.7 and runall.sh in
+# section 9). This job repeats those steps in Actions, on the commit of the push or dispatch:
+#
+#   Run A    `lake comparator` builds and exports Challenge and Solution itself, with the
+#            external kernel NanoDa (as Palomar's protected configuration) and bwrap.
+#   Run B    as Palomar's judge: `leanexport` of Challenge and Solution with the export targets
+#            of run A, then `lake comparator --challenge-from-export --solution-from-export`
+#            in an empty directory with a minimal environment.
+#   con-ron  `con-ron --jobs=2 --verified` on the Solution export.
+#   control  run B again with `permitted_axioms` without `Classical.choice`; must be rejected.
+#
+# Pairs: `comparator.json` (<4,2,4>, unchanged) and `comparator327.json` (<3,2,7>). The
+# configuration files under lean/ are only read; the NanoDa variants are written to
+# $RUNNER_TEMP and copied into lean/ for run A only. Nothing is submitted anywhere.
+
+name: Comparator (Challenge vs Solution)
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/comparator.yml"
+      - "lean/comparator.json"
+      - "lean/comparator327.json"
+  push:
+    branches: [main, stufe6]
+    paths:
+      - ".github/workflows/comparator.yml"
+      - "lean/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: comparator-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  comparator:
+    name: lake comparator, NanoDa, con-ron
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Record commit, toolchain and configurations
+        run: |
+          set -euo pipefail
+          echo "CHECKED COMMIT: $(git rev-parse HEAD)"
+          tc="$(tr -d '[:space:]' < lean-toolchain)"
+          echo "lean-toolchain: $tc"
+          echo "LEAN_TOOLCHAIN=$tc" >> "$GITHUB_ENV"
+          sha256sum comparator.json comparator327.json MatMulRank/*.lean
+          cat comparator.json comparator327.json
+
+      - name: Install elan, toolchain and bubblewrap
+        run: |
+          set -euo pipefail
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          elan toolchain install "$LEAN_TOOLCHAIN"
+          lean --version
+          lake --version
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+          # Ubuntu 24.04 restricts unprivileged user namespaces, which bwrap needs.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          bwrap --version
+          bwrap --ro-bind / / true && echo "bwrap sandbox works"
+          B="$(dirname "$(elan which lean)")"
+          echo "B=$B" >> "$GITHUB_ENV"
+          ls "$B"
+          sha256sum "$B/lake" "$B/leanexport" "$B/nanoda_bin" "$B/con-ron" "$(command -v bwrap)"
+
+      - name: Fetch mathlib build cache
+        run: |
+          set -euo pipefail
+          lake exe cache get
+          git diff --exit-code -- lake-manifest.json lakefile.toml lean-toolchain
+
+      - name: Comparator runs for both pairs
+        run: |
+          # The default shell of Actions runs with -e; the exit codes are collected instead.
+          set +e
+          set -uo pipefail
+          BWRAP="$(command -v bwrap)"
+          fail=0
+          for pair in 444:comparator.json 327:comparator327.json; do
+            tag="${pair%%:*}"; cfg="${pair#*:}"
+            O="$RUNNER_TEMP/cmp$tag"; mkdir -p "$O/judge/home" "$O/judge/tmp"
+            python3 - "$cfg" "$O/nanoda.json" "$O/judge/control-axioms.json" "$B/nanoda_bin" <<'EOF'
+          import json, sys
+          src, out, ctl, nanoda = sys.argv[1:5]
+          c = json.load(open(src))
+          assert sorted(c) == ["challenge_module", "permitted_axioms", "solution_module", "theorem_names"], c
+          c["external_kernels"] = {"nanoda": [nanoda]}
+          json.dump(c, open(out, "w"), indent=2)
+          d = dict(c)
+          d["permitted_axioms"] = [a for a in c["permitted_axioms"] if a != "Classical.choice"]
+          json.dump(d, open(ctl, "w"), indent=2)
+          EOF
+            cp "$O/nanoda.json" "$O/judge/nanoda.json"
+            CH="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["challenge_module"])' "$cfg")"
+            SO="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["solution_module"])' "$cfg")"
+            echo "================ pair $tag: $cfg ($CH vs $SO)"
+            cat "$O/nanoda.json"; echo
+
+            echo "---------------- run A (pair $tag): lake comparator, start $(date -u +%FT%TZ)"
+            cp "$O/nanoda.json" "comparator-nanoda-$tag.json"
+            ( time COMPARATOR_BWRAP="$BWRAP" lake comparator --config "comparator-nanoda-$tag.json" ) > "$O/runA.log" 2>&1
+            rcA=$?
+            rm -f "comparator-nanoda-$tag.json"
+            grep -nE "sorry|Exporting|nanoda|kernel|okay|rror|real" "$O/runA.log" | cut -c1-400
+            echo "COMPARATOR-RESULT|$tag|runA|exit=$rcA"
+
+            T="$(grep -m1 -oP "^Exporting #\[\K[^]]*(?=\] from $CH\$)" "$O/runA.log" | tr -d ',')"
+            echo "export targets (pair $tag): $T"
+            echo "---------------- run B (pair $tag): exports and judge, start $(date -u +%FT%TZ)"
+            lake env "$B/leanexport" "$CH" -- $T > "$O/challenge.export"; echo "challenge export exit=$?"
+            lake env "$B/leanexport" "$SO" -- $T > "$O/solution.export"; echo "solution export exit=$?"
+            ( cd "$O" && sha256sum challenge.export solution.export && stat -c '%s %n' challenge.export solution.export )
+            ( cd "$O/judge" && time env -i PATH="$B:/usr/bin:/bin" HOME="$O/judge/home" TMPDIR="$O/judge/tmp" \
+                LEAN_ABORT_ON_PANIC=1 COMPARATOR_BWRAP="$BWRAP" "$B/lake" comparator --config nanoda.json \
+                --challenge-from-export "$O/challenge.export" --solution-from-export "$O/solution.export" ) 2>&1
+            rcB=$?
+            echo "COMPARATOR-RESULT|$tag|runB|exit=$rcB"
+
+            echo "---------------- con-ron (pair $tag)"
+            ( time "$B/con-ron" --jobs=2 --verified "$O/solution.export" ) 2>&1
+            rcC=$?
+            echo "COMPARATOR-RESULT|$tag|con-ron|exit=$rcC"
+
+            echo "---------------- control (pair $tag): permitted_axioms without Classical.choice"
+            ( cd "$O/judge" && env -i PATH="$B:/usr/bin:/bin" HOME="$O/judge/home" TMPDIR="$O/judge/tmp" \
+                LEAN_ABORT_ON_PANIC=1 COMPARATOR_BWRAP="$BWRAP" "$B/lake" comparator --config control-axioms.json \
+                --challenge-from-export "$O/challenge.export" --solution-from-export "$O/solution.export" ) 2>&1 | tail -2
+            rcX=${PIPESTATUS[0]}
+            echo "COMPARATOR-RESULT|$tag|control|exit=$rcX (expected non-zero)"
+
+            if [ $rcA -eq 0 ] && [ $rcB -eq 0 ] && [ $rcC -eq 0 ] && [ $rcX -ne 0 ] && [ -n "$T" ]; then
+              echo "COMPARATOR-SUMMARY|$tag|$CH|$SO|OK"
+              echo "- pair $tag (\`$CH\` vs \`$SO\`): run A exit $rcA, run B exit $rcB, con-ron exit $rcC, control exit $rcX: OK" >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "COMPARATOR-SUMMARY|$tag|$CH|$SO|FAILED"
+              echo "- pair $tag (\`$CH\` vs \`$SO\`): run A exit $rcA, run B exit $rcB, con-ron exit $rcC, control exit $rcX: FAILED" >> "$GITHUB_STEP_SUMMARY"
+              fail=1
+            fi
+            rm -f "$O/challenge.export" "$O/solution.export"
+          done
+          echo "working tree after the runs:"; git status --porcelain
+          git diff --exit-code
+          exit $fail
