@@ -87,3 +87,29 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - Offenlegung im Bericht: eingeblendet waren der Index des Projektgedächtnisses und ungefragt der Einzeleintrag `git-regeln.md`.
 - `lean/palomar327/formalization.yaml` und Pull Request 215 sind unverändert (Kopf weiter `866ea29`, von der Schreibhand nachgesehen). Über die Korrekturen und den Merge entscheidet Justus.
 - Verbrauch: der eine Prüfer außerhalb der Runden (damit verbraucht), keine Fremdmodell-Anfrage, kein lokaler Lean-Bau. Dauer aus Git: Vergabe etwa 14:02 UTC (Angabe des Orchestrators), Commit 14:07:06 UTC, also etwa 5 Minuten.
+
+## 29.11.2026 · Stufe 7, Runde 1 abgeschlossen, Runde 2 vergeben (Schreibhand, aus Git, Berichten und Meldung des Orchestrators)
+
+**Runde 1: geliefert** (alles Erkundung, ohne Status nach Abschnitt 3)
+
+| Auftrag | Zieldatei | Pull Request | erster Commit (UTC) | letzter Commit (UTC) | Merge (UTC) |
+|---|---|---|---|---|---|
+| S7-01 | `erkundung/s7-01-uebertragbarkeit.md`, Rechenbelege `erkundung/s7-01/` (4 Dateien) | 220 | `ea6115c` 14:07:52 | `b28f2f9` 14:14:59 | `5a63013` 14:15:17 |
+| S7-02 | `erkundung/s7-02-restfall-m12.md`, Rechenbelege `erkundung/s7-02/` (4 Dateien) | 219 | `864ca3a` 14:10:19 | `4da7637` 14:13:52 | `384f6a9` 14:14:10 |
+| S7-03 | `erkundung/s7-03-restfall-m12.md`, Rechenbelege `erkundung/s7-03/` (2 Dateien) | 218 | `d9dcbff` 14:09:59 | `6738aca` 14:11:42 | `49c031b` 14:11:56 |
+| S7-04 | `erkundung/s7-04-gegenprobe.md`, Rechenbelege `erkundung/s7-04/` (4 Dateien) | 221 | `798c12e` 14:11:41 | `625bb52` 14:18:40 | `f225272` 14:18:56 |
+
+- Von der Schreibhand am Diff nachgesehen: `git diff --stat 983e1ae f225272` zeigt 18 Dateien, alle unter `erkundung/`. Keine Datei unter `lean/`, keine Workflows, nichts unter `verfahren/`.
+- **S7-04, Gegenprobe:** Der Bericht meldet nach Abschnitt 3 Gegenbeispiele zum Profil „4m vom Rang 1, m vom Rang 2“ bei Länge 5m, im Wortlaut (Abschnitt 1, Punkt 1): „Gegenbeispiel: ja. Es gibt öffentliche Verfahren der Länge 5m für ⟨3,2,m⟩, deren Formen α_t nicht das Profil ‚4m vom Rang 1, m vom Rang 2‘ haben.“ Erstes genanntes: `schemes/results/ZT/2x3x7_m35_ZT_v2.json` aus dronperminov/FastMatrixMultiplication (Commit `f70078cd`, MIT), als ⟨3,2,7⟩ gelesen 27 Formen vom Rang 1 und 8 vom Rang 2; beide Prüfprogramme nehmen die Projektfassung an. Weitere laut Bericht für m = 3, 6, 7, 10, 11, 13, 14, 15, 16. 369 Dateien gelesen, 252 von `pruefer/python` und `pruefer/rust` angenommen.
+- **S7-04, Quellen und Lizenzen (11.3) laut Bericht:** Perminov (MIT), FMM-Lille (keine Lizenz angegeben) und solven-eu/matmulcatalog (Lacelle, keine Lizenzdatei) wurden außerhalb des Repos geladen (`erkundung/s7-04/holen.sh`). Ins Repo kamen nur Pfade, SHA-256 und Ergebnisse, keine fremden Verfahrensdateien und keine umgerechneten Dateien. Zehn Lille-Dateien mit Parametern blieben nach der strengeren Lesart der Sperre ohne Profil.
+- **Befund des Orchestrators aus den Berichten, ohne Wertung:** S7-02 und S7-03 stimmen im Restfall und im ersten Bruch (G-05) überein und gehen bei der Schranke für K″ (G-10 bis G-13) auseinander.
+- Verbrauch Runde 1: vier Subagenten, keine Fremdmodell-Anfrage. Dauer aus Git: Vergabe etwa 14:06 UTC (Angabe des Orchestrators), letzter Merge 14:18:56 UTC, also etwa 13 Minuten.
+
+**Runde 2: vergeben** (Orchestrator, etwa 14:21 UTC; vier Subagenten, keine Fremdmodell-Anfrage, voneinander unabhängig, Pull Requests an `main`)
+
+- S7-05, Frage 4 (Literatur): `erkundung/s7-05-literatur.md`
+- S7-06, Nachrechnen der Zählung zu K″ aus S7-02 Abschnitt 4.3 gegen S7-03: `erkundung/s7-06-zaehlung-k2.md`
+- S7-07, Einordnung der Gegenbeispiele aus S7-04: `erkundung/s7-07-einordnung-gegenbeispiel.md`
+- S7-08, Nachrechnen des geänderten Kerns nach K″ für m = 12 und allgemeines k: `erkundung/s7-08-kern-nach-k2.md`
+- Für Runde 3 vorgesehen: die Einschätzung `erkundung/s7-einschaetzung.md`.
+- **Auslegung des Orchestrators:** S7-06 und S7-08 sind Nachrechnungen durch Subagenten innerhalb der Erkundung, keine Prüfung nach Abschnitt 5 und kein Prüfer. Sie setzen keinen Status. Der eine Prüfer der Stufe ist mit S7-P1 verbraucht.

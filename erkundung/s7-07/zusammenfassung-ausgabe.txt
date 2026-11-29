@@ -1,0 +1,21 @@
+files: 98
+profile != 4m/m: 31
+SN2 true: 98
+FE true: 98
+Kpp_A_module true: 98
+Theta_in_Kpp true: 98
+G06_Kr_eq_Kpp_plus_b0Kp true: 98
+K^Omega in K'': 98
+dim S^ = 0: 98
+dim W2 = 0: 98
+rk L = dim Q = m: 98
+dim Theta(J30) = m: 98
+delta = excess + eps: 98
+|Om| - (6m-r) = D_Y - 2 eps: 98
+dim K'' = 3m (R1 dimension): 65
+delta = 0 <=> (4m/m and eps = 0): 98
+4m/m with eps > 0: 2
+!= 4m/m with eps = 0: 28
+!= 4m/m with eps > 0: 3
+profile 4m/m: 67
+skipped (not integer): ['3x2x7-r35-perm-m35-7eb3b298bd86083c27dce063b31571bb03c07bdb-q.json']

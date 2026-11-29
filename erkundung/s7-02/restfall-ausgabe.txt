@@ -1,0 +1,76 @@
+<3,2,7> r=33: q=dim Q=5, dim K'=12, Yang bound ceil((24m+2)/5)=34
+  0 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+<3,2,7> r=34: q=dim Q=6, dim K'=13, Yang bound ceil((24m+2)/5)=34
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (6, 4, 3, 2, 1)  dimJ30=8 koszul=8 dimK''<= 21 dimK''>= 21  => dimK''=21, |Y|=26, |Omega|=8
+<3,2,12> r=57: q=dim Q=9, dim K'=21, Yang bound ceil((24m+2)/5)=58
+  0 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+<3,2,12> r=58: q=dim Q=10, dim K'=22, Yang bound ceil((24m+2)/5)=58
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (10, 6, 6, 2, 4)  dimJ30=14 koszul=14 dimK''<= 36 dimK''>= 36  => dimK''=36, |Y|=44, |Omega|=14
+<3,2,12> r=59: q=dim Q=11, dim K'=23, Yang bound ceil((24m+2)/5)=58
+  27 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (6, 4, 8, 2, 6)
+    (7, 5, 7, 3, 4)
+    (7, 5, 7, 3, 5)
+    (8, 5, 7, 2, 5)
+    (8, 6, 6, 4, 2)
+    (8, 6, 6, 4, 3)
+    (8, 6, 6, 4, 4)
+    (9, 6, 6, 3, 3)
+    (9, 6, 6, 3, 4)
+    (9, 7, 5, 5, 0)
+    (9, 7, 5, 5, 1)
+    (9, 7, 5, 5, 2)
+    (9, 7, 5, 5, 3)
+    (10, 6, 6, 2, 4)
+    (10, 7, 5, 4, 1)
+    (10, 7, 5, 4, 2)
+    (10, 7, 5, 4, 3)
+    (10, 8, 4, 6, 0)
+    (10, 8, 4, 6, 1)
+    (10, 8, 4, 6, 2)
+    (11, 7, 5, 3, 2)  dimJ30=13 koszul=13 dimK''<= 38 dimK''>= 36
+    (11, 7, 5, 3, 3)  dimJ30=13 koszul=12 dimK''<= 38 dimK''>= 36
+    (11, 8, 4, 5, 0)  dimJ30=13 koszul=12 dimK''<= 37 dimK''>= 36
+    (11, 8, 4, 5, 1)  dimJ30=13 koszul=11 dimK''<= 37 dimK''>= 36
+    (11, 8, 4, 5, 2)  dimJ30=13 koszul=10 dimK''<= 37 dimK''>= 36
+    (11, 9, 3, 7, 0)  dimJ30=13 koszul=9 dimK''<= 36 dimK''>= 36  => dimK''=36, |Y|=46, |Omega|=13
+    (11, 9, 3, 7, 1)  dimJ30=13 koszul=8 dimK''<= 36 dimK''>= 36  => dimK''=36, |Y|=46, |Omega|=13
+equality family m = 2 mod 5, r = (24m+2)/5:
+<3,2,7> r=34: q=dim Q=6, dim K'=13, Yang bound ceil((24m+2)/5)=34
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (6, 4, 3, 2, 1)  dimJ30=8 koszul=8 dimK''<= 21 dimK''>= 21  => dimK''=21, |Y|=26, |Omega|=8
+<3,2,12> r=58: q=dim Q=10, dim K'=22, Yang bound ceil((24m+2)/5)=58
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (10, 6, 6, 2, 4)  dimJ30=14 koszul=14 dimK''<= 36 dimK''>= 36  => dimK''=36, |Y|=44, |Omega|=14
+<3,2,17> r=82: q=dim Q=14, dim K'=31, Yang bound ceil((24m+2)/5)=82
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (14, 8, 9, 2, 7)  dimJ30=20 koszul=20 dimK''<= 51 dimK''>= 51  => dimK''=51, |Y|=62, |Omega|=20
+<3,2,22> r=106: q=dim Q=18, dim K'=40, Yang bound ceil((24m+2)/5)=106
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (18, 10, 12, 2, 10)  dimJ30=26 koszul=26 dimK''<= 66 dimK''>= 66  => dimK''=66, |Y|=80, |Omega|=26
+<3,2,27> r=130: q=dim Q=22, dim K'=49, Yang bound ceil((24m+2)/5)=130
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (22, 12, 15, 2, 13)  dimJ30=32 koszul=32 dimK''<= 81 dimK''>= 81  => dimK''=81, |Y|=98, |Omega|=32
+<3,2,32> r=154: q=dim Q=26, dim K'=58, Yang bound ceil((24m+2)/5)=154
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (26, 14, 18, 2, 16)  dimJ30=38 koszul=38 dimK''<= 96 dimK''>= 96  => dimK''=96, |Y|=116, |Omega|=38
+<3,2,37> r=178: q=dim Q=30, dim K'=67, Yang bound ceil((24m+2)/5)=178
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (30, 16, 21, 2, 19)  dimJ30=44 koszul=44 dimK''<= 111 dimK''>= 111  => dimK''=111, |Y|=134, |Omega|=44
+<3,2,42> r=202: q=dim Q=34, dim K'=76, Yang bound ceil((24m+2)/5)=202
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (34, 18, 24, 2, 22)  dimJ30=50 koszul=50 dimK''<= 126 dimK''>= 126  => dimK''=126, |Y|=152, |Omega|=50
+<3,2,47> r=226: q=dim Q=38, dim K'=85, Yang bound ceil((24m+2)/5)=226
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (38, 20, 27, 2, 25)  dimJ30=56 koszul=56 dimK''<= 141 dimK''>= 141  => dimK''=141, |Y|=170, |Omega|=56
+<3,2,52> r=250: q=dim Q=42, dim K'=94, Yang bound ceil((24m+2)/5)=250
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (42, 22, 30, 2, 28)  dimJ30=62 koszul=62 dimK''<= 156 dimK''>= 156  => dimK''=156, |Y|=188, |Omega|=62
+<3,2,57> r=274: q=dim Q=46, dim K'=103, Yang bound ceil((24m+2)/5)=274
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (46, 24, 33, 2, 31)  dimJ30=68 koszul=68 dimK''<= 171 dimK''>= 171  => dimK''=171, |Y|=206, |Omega|=68
+<3,2,62> r=298: q=dim Q=50, dim K'=112, Yang bound ceil((24m+2)/5)=298
+  1 residual tuple(s) (rkL, rkH, dimN, Delta, dimS):
+    (50, 26, 36, 2, 34)  dimJ30=74 koszul=74 dimK''<= 186 dimK''>= 186  => dimK''=186, |Y|=224, |Omega|=74
