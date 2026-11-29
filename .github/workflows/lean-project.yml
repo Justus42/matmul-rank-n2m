@@ -83,15 +83,42 @@ jobs:
           # The manifest must stay untouched (no lake update).
           git diff --exit-code -- lake-manifest.json lakefile.toml lean-toolchain
 
-      - name: Shared definitions of Challenge and Solution are identical (S5-08)
+      - name: Shared definitions of all statement files and Solution are identical (S5-08, S9-04)
         run: |
           set -euo pipefail
           block() { sed -n '/^-- BEGIN SHARED DEFINITIONS/,/^-- END SHARED DEFINITIONS/p' "$1"; }
           hdr() { sed -n '1,/^@\[expose\] public section/p' "$1"; }
-          test -n "$(block MatMulRank/Challenge.lean)"
-          diff <(block MatMulRank/Challenge.lean) <(block MatMulRank/Definitions.lean)
-          diff <(hdr MatMulRank/Challenge.lean) <(hdr MatMulRank/Definitions.lean)
-          echo "shared definitions and imports identical"
+          ref=MatMulRank/Definitions.lean
+          fail=0
+          for f in "$ref" MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean; do
+            nb="$(grep -c '^-- BEGIN SHARED DEFINITIONS' "$f" || true)"
+            ne="$(grep -c '^-- END SHARED DEFINITIONS' "$f" || true)"
+            if [ "$nb" != 1 ] || [ "$ne" != 1 ]; then
+              echo "::error file=lean/$f::expected exactly one BEGIN and one END marker, found $nb and $ne"
+              fail=1
+            fi
+          done
+          for f in MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean; do
+            echo "== checking $f against $ref"
+            if [ -z "$(block "$f")" ]; then
+              echo "::error file=lean/$f::shared definitions block not found"
+              fail=1
+              continue
+            fi
+            if ! diff <(block "$f") <(block "$ref"); then
+              echo "::error file=lean/$f::shared definitions block differs from $ref"
+              fail=1
+            fi
+            if ! diff <(hdr "$f") <(hdr "$ref"); then
+              echo "::error file=lean/$f::header (imports) differs from $ref"
+              fail=1
+            fi
+            if [ "$fail" = 0 ]; then
+              echo "$f: shared definitions and imports identical ($(block "$f" | wc -l) block lines)"
+            fi
+          done
+          [ "$fail" = 0 ]
+          echo "shared definitions and imports identical in all three statement files"
 
       - name: Build libraries YangBounds and MatMulRank (all modules)
         run: |
