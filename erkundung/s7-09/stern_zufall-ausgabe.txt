@@ -1,0 +1,1 @@
+seed 20261129, trials 3000: (*) holds in 3000, with equality in 589
