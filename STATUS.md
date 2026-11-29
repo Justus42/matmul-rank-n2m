@@ -1,13 +1,13 @@
 # Status
 
-Zuletzt geändert: 29.11.2026 (gestrafft im Auftrag von Justus aus einem Chat außerhalb des Projekts). Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
+Zuletzt geändert: 29.11.2026, Start von Stufe 7 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
 
 Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der Runden gehören ins Logbuch.
 
 ## Stand
 
-- **Stufe 6 ist beendet** (nach Runde 7, Fertig-Kriterium erfüllt). Der Orchestrator hält an
-- **Stufe 7 ist beschlossen** (Protokoll 0.9, Abschnitt 3: Erkundung, 3 Runden) und beginnt mit der Startnachricht von Justus
+- **Stufe 7 läuft** (Protokoll 0.9, Abschnitt 3: Erkundung, 3 Runden), gestartet von Justus am 29.11.2026 um 13:58 UTC. Literaturwache S7-LW vergeben, Runde 1 folgt danach. Außerhalb der Runden folgt ein Prüfer für Pull Request 215
+- Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
 - Protokoll: Version 0.9
 - Lean-Stand auf `main`: Merge von `stufe6` bei 2b72fe7 (Bau, Zweitlauf und Comparator dort gelaufen, siehe `palomar/BELEGE-327.md`)
 
