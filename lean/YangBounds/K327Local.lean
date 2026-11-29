@@ -93,7 +93,7 @@ theorem local_contradiction (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled al
   have hKpp : Kprime alg ≤ Kpp alg := by
     unfold Kpp
     exact le_sup_left.trans le_sup_left
-  have hjK : ∀ y : Fin 7 → K, jv alg y ∈ Kprime alg := fun y => hJK (mem_Jspace.mpr ⟨y, rfl⟩)
+  have hjK : ∀ y : Fin 7 → K, jv alg y ∈ Kprime alg := fun y => hJK ((mem_Jspace alg).mpr ⟨y, rfl⟩)
   /- `Y ∪ Ω` is everything (G2 and disjointness of the two rank conditions). -/
   have hcover : ∀ t, t ∉ Om alg → t ∈ Yset alg := by
     have hd : Disjoint (Yset alg) (Om alg) := by
@@ -116,8 +116,7 @@ theorem local_contradiction (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled al
     rw [mem_KOn]
     intro t ht
     have h := congr_fun h0 t
-    rw [onSet_apply, if_pos (hcover t ht)] at h
-    exact h) z
+    simpa [onSet_apply, hcover t ht] using h) z
   /- A direction: `ε₁·c₁(z) + ε₂·c₂(z) = 1` (G1). -/
   obtain ⟨ε₁, ε₂, hε⟩ : ∃ ε₁ ε₂ : K, ε₁ * cVec alg 1 z + ε₂ * cVec alg 2 z = 1 := by
     rcases hcΩ z hz with h | h
@@ -248,7 +247,7 @@ theorem local_contradiction (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled al
       bVec alg 0 z * (w z * g z) - η (τ (g * ω)) + η (ν ((ℓ * g) * ω)) = 0 ∧
       bVec alg 0 z * (bVec alg 0 z * (w z * g z) - η (τ (g * ω))) + η (ν (g * ω)) = 0 := by
     intro g hg
-    obtain ⟨y, hy⟩ := mem_Jspace.mp hg
+    obtain ⟨y, hy⟩ := (mem_Jspace alg).mp hg
     have hjy : jv alg y = w * g := hy
     have hY : onSet (Yset alg) (jv alg y) = g * ω := by
       rw [hjy, mul_comm, onSet_mul, hω]
