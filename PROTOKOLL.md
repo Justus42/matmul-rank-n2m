@@ -1,6 +1,6 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 29.11.2026 · Version 0.8 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 29.11.2026 · Version 0.9 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
 
 ---
 
@@ -29,7 +29,7 @@ Stimmen beide überein, ist das Format gelöst. Unsere Ziele sind Formate, bei d
 |---|---|---|---|
 | 3×2×5 | 25 | 25 | gelöst, Lean-Beweis (Tsyganov u. a.) |
 | 3×2×6 | 30 | 30 | gelöst laut Yang v3, **nicht formalisiert gefunden** |
-| 3×2×7 | 34 | 35 | untere Schranke: folgt aus B-002 (Lean, geprüft). Obere: Verfahren hier nachgerechnet (B-020, geprüft). Bis Version 0.6: noch nicht nachgerechnet |
+| 3×2×7 | 35 | 35 | gelöst: Lean-Satz in diesem Repo (B-035, `MatMulRank.rank_three_two_seven_eq_35`), untere und obere Schranke. Bis Version 0.8: 34 (Yang v3) und 35 (Verfahren nachgerechnet, B-020) |
 | 4×2×4 | 26 | 26 | untere Schranke: Lean-Satz in diesem Repo (B-016), obere: Hopcroft-Kerr, hier nachgeprüft (B-010). Bis Version 0.4.1: 25 nach Yang v3 |
 | 4×2×5 | 31 | 32 | Yang v3; Quelle des 32er-Verfahrens in Stufe 0 nachtragen (Hopcroft-Kerr-Formel ergäbe 33) |
 
@@ -53,7 +53,7 @@ Alle Zahlen dieser Tabelle gelten als **ungeprüft übernommen**, bis Stufe 0 si
 
 Jede Stufe hat ein Fertig-Kriterium, das eine Maschine entscheidet. Eine Stufe gilt erst als erreicht, wenn die Prüfung nach Abschnitt 5 bestanden ist.
 
-**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an.
+**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an.
 
 ### Stufe 0: Nachbau und Bestandsaufnahme
 
@@ -212,6 +212,34 @@ Jeder Runden-Eintrag im Logbuch nennt, wie viele Aussagen des Gerüsts noch `sor
 
 In Stufe 6 läuft kein unabhängiger Sucher. Fremdmodell: höchstens zwei Anfragen, nur für den Aussagen-Abgleich des Endsatzes. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier. Nichts aus Stufe 6 wird ohne Freigabe von Justus öffentlich als Ergebnis bezeichnet. `ergebnisse/` bleibt unverändert, die README nennt nur den Stand.
 
+### Stufe 7: Erkundung, ob der Kern des Beweises zu 3×2×7 weiter trägt
+
+Beschlossen von Justus mit Version 0.9. Stufe 7 beginnt mit seiner Startnachricht. Sie ist eine kurze Erkundung nach dem Muster von Stufe 3. Sie beweist selbst nichts und sucht kein Verfahren.
+
+Ausgangslage: R(⟨3,2,7⟩) = 35 ist geprüft (B-035). Der Kern des Beweises (`YangBounds.K327.kern`) zeigt für ein Verfahren der Länge 34 in Normalform: 26 der Formen α_t haben Rang 1, 8 haben Rang 2, und daraus folgt ein Widerspruch. Für ⟨3,2,m⟩ mit m ≥ 3 liegt Yangs untere Schranke bei ⌈(24m+2)/5⌉, die Formel von Hopcroft und Kerr bei 5m. Die Lücke wächst mit m. Beobachtung ohne Prüfung (Zählung eines Chats außerhalb des Projekts): In den drei gespeicherten Verfahren `verfahren/3x2x5-r25-hk71.json`, `3x2x6-r30-hk71.json` und `3x2x7-r35-hk71.json` haben 4m der Formen α_t Rang 1 und m Rang 2.
+
+**Leitfrage:** Gibt es eine Aussage für eine ganze Familie ⟨3,2,m⟩, die sich mit den Mitteln des Kerns angreifen lässt?
+
+**Fragen:**
+
+1. Übertragbarkeit. Welche der 32 Aussagen G-01 bis G-32 (`lean/prosa/s6_327_bauplan.md`) gelten nach ihrem Lean-Wortlaut oder mit kleiner Änderung für beliebiges m und beliebige Länge r, und welche hängen an m = 7 und r = 34? Was folgt aus den übertragbaren über die Zahl der Formen vom Rang 1 und vom Rang 2?
+2. Gleichheitsfall. Yangs Schranke geht für m ≡ 2 modulo 5 ohne Rest auf. Wie sieht der Restfall für m = 12 und Länge 58 aus (Ränge und Dimensionen wie in G-01)? Das ist eine Rechnung. Zwei Subagenten führen sie unabhängig voneinander durch. An welchem Glied bricht der Beweisweg von 3×2×7 zuerst, und ist ein Ersatz erkennbar?
+3. Gegenprobe. Welche Rangprofile (Ränge der Formen α_t und β_t als Matrizen) haben bekannte Verfahren kürzester bekannter Länge für ⟨3,2,m⟩ aus öffentlichen Quellen? Jedes Verfahren wird vor der Zählung mit einem Prüfprogramm aus `verfahren/` nachgerechnet, Quelle und Lizenz nach 11.3. Ein Verfahren der Länge 5m mit einem anderen Profil als 4m und m wird als Gegenbeispiel gemeldet. Es gibt keine eigene Suche nach Verfahren, die Sperre in `STATUS.md` bleibt
+4. Literatur. Wo werden untere Schranken über Rangprofile der Faktoren geführt (etwa arXiv:2609.18722 zu ⟨3,3,3⟩ über F_2), und was ist für ⟨n,2,m⟩ dazu bekannt oder widerlegt?
+
+**Ergebnis:** eine Einschätzung `erkundung/s7-einschaetzung.md` mit den Antworten auf die vier Fragen und der Empfehlung „Angriff lohnt“ oder „lohnt nicht“, mit Begründung. Bei „lohnt“ enthält sie eine genau formulierte Zielaussage (als Lean-Aussage oder in gleicher Genauigkeit), das erste Glied, das dafür neu zu beweisen wäre, und eine Gegenprobe, die die Zielaussage widerlegen könnte.
+
+**Regeln der Stufe:**
+
+- Nichts aus Stufe 7 erhält einen Status über behauptet
+- Stufe 7 ändert keine Dateien unter `lean/` und keine Workflows. Lean-Versuche liegen unter `erkundung/` und gehören nicht zum Lean-Projekt. Pull Requests gehen an `main`
+- Kein unabhängiger Sucher, kein Fremdmodell. Abbruchregel 2 wird nicht angewandt, das Budget begrenzt die Stufe. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier
+- Nichts aus Stufe 7 wird öffentlich als Ergebnis bezeichnet
+
+**Daneben, außerhalb der Runden:** Der zweite Eintrag bei Palomar wird außerhalb des Projekts vorbereitet (Pull Request 215, `lean/palomar327/formalization.yaml`). Der Orchestrator lässt einen Prüfer den Abstract und die Angaben dieser Datei gegen die Lean-Dateien und die genannten Belege lesen, nach dem Muster von `palomar/nacharbeit/n-03-bericht.md`. Der Bericht liegt unter `palomar/nacharbeit/`. Der Orchestrator ändert die Datei nicht und mergt den Pull Request nicht. Das entscheidet Justus.
+
+**Fertig, wenn:** die Einschätzung vorliegt oder das Budget erschöpft ist. Danach hält der Orchestrator an.
+
 ---
 
 ## 4. Rollen
@@ -313,6 +341,7 @@ Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet 
 | 4 | 6, je bis zu 6 Subagenten, Fremdmodell nur nach 5.5 |
 | 5 | 6 (beide Spuren zusammen), je bis zu 6 Subagenten, höchstens 4 Fremdmodell-Anfragen (eine für den Abgleich in Spur P, drei in Spur K) |
 | 6 | 12, je bis zu 6 Subagenten, höchstens 2 Fremdmodell-Anfragen (nur Aussagen-Abgleich des Endsatzes) |
+| 7 | 3, je bis zu 4 Subagenten, keine Fremdmodell-Anfrage. Dazu ein Prüfer außerhalb der Runden (Abschnitt 3) |
 
 Die Zahlen sind Startwerte. Nur Justus ändert sie.
 
@@ -323,7 +352,7 @@ Die Zahlen sind Startwerte. Nur Justus ändert sie.
    - a) ein neues Artefakt mit Status geprüft, das eine Schranke des Zielformats ändert oder einen benannten Fall der Fallunterscheidung ausschließt
    - b) eine neue Behauptung dieser Art mit Status behauptet, die ein Prüfer und ein Fremdmodell unabhängig voneinander bestätigt haben. Sie muss bis zum Ende der übernächsten Runde Status geprüft haben. Sonst zählt sie nachträglich nicht, und der Zähler wird neu berechnet
 
-   In den Stufen 5 und 6 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3.
+   In den Stufen 5 und 6 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In Stufe 7 wird diese Regel nicht angewandt.
 
    Die Bestätigung eines schon bekannten Werts zählt nicht. Jeder Runden-Eintrag im Logbuch nennt den Zählerstand je Spur und, bei Fortschritt nach b), die Frist.
 
@@ -438,11 +467,11 @@ Auch der Orchestrator darf nicht:
 - PROTOKOLL.md oder CLAUDE.md ändern
 - selbst beweisen oder prüfen (Abschnitte 4 und 5)
 - etwas veröffentlichen oder nach außen Kontakt aufnehmen (Abschnitt 9)
-- über Stufe 6 hinaus weiterarbeiten, in Stufe 6 einen neuen Beweisangriff beginnen oder bei einem Register etwas einreichen
+- über Stufe 7 hinaus weiterarbeiten, in Stufe 7 einen Beweisangriff beginnen oder bei einem Register etwas einreichen
 
 Er hält an und berichtet an Justus, wenn:
 
 - eine Abbruchregel greift
-- das Fertig-Kriterium von Stufe 2, 3, 4, 5 oder 6 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
+- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6 oder 7 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
 - die Plattform eine nötige Aktion verweigert und es keinen Ausweg nach diesem Protokoll gibt
 - eine Regel dieses Protokolls geändert werden müsste, um weiterzukommen

@@ -26,3 +26,26 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 **Nicht geändert:** `PROTOKOLL.md` (Abschnitt 8 nennt das Logbuch weiter „nur anhängen, nie umschreiben“; das gilt für die neue Datei, und die Archivdatei bleibt, wie sie ist). Status aller Behauptungen. `pruefvermerke/`, `behauptungen/`, README, `ergebnisse/`, alle Lean-Dateien und Workflows. Für Prüfer und unabhängige Sucher bleiben `STATUS.md`, `LOG.md` und `archiv/` gesperrt.
 
 **Nachgesehen vom Chat außerhalb des Projekts** (kein Prüfurteil, ändert keinen Status): Auf 2b72fe7 enden vier Läufe in Actions mit success: `lean-project.yml` 46264702341, Zweitlauf 46264702335, Zweitlauf B-016 46264702358, Comparator 46264702337. Im Log des Comparators steht „COMPARATOR-SUMMARY|327|MatMulRank.Challenge327|MatMulRank.Solution327|OK“, davor „nanoda kernel accepts the solution“ und „Lean default kernel accepts the solution“. Die Gegenprobe ohne `Classical.choice` endet wie erwartet mit Fehler.
+
+## 29.11.2026 · Regeländerung durch Justus: Protokoll 0.9, Freigabe zu B-035
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach seiner Nachricht vom 29.11.2026, 14:54 MEZ, im Wortlaut: „Freigabe für Nennung analog zum ersten Palomar-Eintrag freigegeben, 0.9 bestätigt“. Der Orchestrator hat an dieser Änderung nicht mitgewirkt.
+
+**Freigabe:** Justus gibt frei, dass R(⟨3,2,7⟩) = 35 (B-035) öffentlich als Ergebnis genannt wird, in der Art des ersten Eintrags. README, eine Seite unter `ergebnisse/` und die Metadaten für einen zweiten Eintrag bei Palomar liegen als Entwurf in Pull Request 215 und sind noch nicht auf `main`. Über Merge und Einreichung entscheidet Justus. Kein Agent reicht ein.
+
+**Geändert in `PROTOKOLL.md`:**
+
+- Kopf: Version 0.9
+- Abschnitt 2: Zeile zu 3×2×7 nennt 35 und 35 mit B-035
+- Abschnitt 3, Stufenwechsel: Stufe 7 ist beschlossen und beginnt mit der Startnachricht von Justus, danach hält der Orchestrator an
+- Abschnitt 3: neue Stufe 7, eine Erkundung nach dem Muster von Stufe 3 mit vier Fragen (Übertragbarkeit der 32 Aussagen, Gleichheitsfall für m = 12, Gegenprobe an bekannten Verfahren, Literatur) und einer Einschätzung als Ergebnis. Kein Status über behauptet, keine Änderung unter `lean/`, keine eigene Suche nach Verfahren. Daneben liest ein Prüfer außerhalb der Runden die Metadaten in Pull Request 215
+- Abschnitt 6: Zeile der Budgettabelle zu Stufe 7. Abbruchregel 2 wird in Stufe 7 nicht angewandt
+- Abschnitt 11.4: Grenze jetzt Stufe 7, kein Beweisangriff. Der Orchestrator hält auch beim Fertig-Kriterium von Stufe 7 an
+
+**Geändert in `CLAUDE.md`:** Abschnitt für den Orchestrator auf Stufe 7 gebracht.
+
+**Geändert in `STATUS.md`:** Protokollversion, Stufe 7 beschlossen, Freigabe vermerkt.
+
+**Nicht geändert:** Abschnitt 5. Status aller Behauptungen. README, `ergebnisse/`, alle Dateien unter `lean/` und alle Workflows.
+
+**Nachgelesen vom Chat außerhalb des Projekts** (keine Wertung): PalomarRegistry/PalomarPolicy steht am 29.11.2026 weiter bei 5bd35cddcfc940532bb5f55e399d68b49b0986a5, dem Stand von `palomar/ANFORDERUNGEN.md`. PalomarRegistry/PalomarSubmission steht bei 351a8fde2398f75215fc3e4ada37061d0ef4f151 (drei Commits nach 0465543: vertrauliche Einreichungen, Darstellung der Aussagen-Datei, Bau nur der importierten Module); `toolchains.json` ist unverändert. Nach CONTRIBUTING.md Zeilen 121 bis 127 und Abschnitt 6.2 ist ein zweites Ergebnis ein eigener Eintrag mit eigener Comparator-Konfiguration, und der Pfad der Metadaten ist frei wählbar, solange die Datei `formalization.yaml` heißt.
