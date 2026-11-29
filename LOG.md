@@ -230,3 +230,36 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - Die Antwort nennt am Ende „Zwei Abgrenzungen außerhalb des Widerspruchsschlusses“: zu C 4.5 („Der dritte Punkt zeigt, dass der Ersatz genau den Raum V_0 braucht“) und zu C 5 („die Bijektion K′ → K″|_Y in K-37 ginge verloren“).
 - **Feststellung des Orchestrators:** Die Antwort nennt keine bestimmte Stelle, an der ein Schritt nicht folgt; nach Abschnitt 3 ist damit keine Lücke gemeldet, kein Status ändert sich, und das ersetzt keinen Lean-Beweis. Die beiden „Abgrenzungen“ am Ende der Antwort (Notwendigkeit von V_0 in C 4.5, Bijektion bei Spielraum in C 5) liegen laut Antwort außerhalb des Widerspruchsschlusses; der Orchestrator gibt sie als Hinweis an den Bauplan weiter, nicht als Lücke.
 - Verbrauch: Fremdmodell-Anfrage 1 von höchstens 3 der Stufe.
+
+## 29.11.2026 · Stufe 8, Runde 1 abgeschlossen, Runde 2 vergeben (Schreibhand, aus Git, Job-Logs und der Meldung des Orchestrators)
+
+**Läufe auf dem Kopf von `stufe8` beim Anlegen (`678d592`)**, von der Schreibhand im Log gelesen:
+
+- Bau `lean-project.yml` 46276410032, Job 141388539565: success, „Build completed successfully (4347 jobs)“, „SORRY: 0 declaration(s) …“ und „SORRY: 0 'sorry' token(s) …“, INTENDED 2 (Challenge.lean, Challenge327.lean), „TOTAL: STANDARD=98“, SKELETON 0 mit sorryAx von 32, „FINAL <3,2,7>: 4 of 4 named theorems STANDARD“, „shared definitions and imports identical“.
+- Comparator 46276410061, Job 141388538711: success. „COMPARATOR-SUMMARY|444|MatMulRank.Challenge|MatMulRank.Solution|OK“ und „COMPARATOR-SUMMARY|327|MatMulRank.Challenge327|MatMulRank.Solution327|OK“; Lauf A und B je „Your solution is okay!“ mit NanoDa und Leans Kern; con-ron „accepted 27008 declarations“ (444) und „accepted 21783 declarations“ (327); Kontrolle ohne `Classical.choice` je „Illegal axiom detected“, exit=1. sha256 von `Challenge327.lean` `30ce257a…7649da`, unverändert.
+- Zweitlauf B-016 46276410179: success (Log nicht gelesen).
+- Zweitlauf 46276410115: lief bei Redaktionsschluss noch (Schritt `leanchecker --fresh` für Solution327); Ergebnis folgt.
+
+**Runde 1: geliefert**
+
+| Auftrag | Zieldatei | Ziel | Pull Request | Commits (UTC) | Merge (UTC) |
+|---|---|---|---|---|---|
+| S8-04 | `lean/MatMulRank/ChallengeFamily.lean`, dazu `.github/scripts/lean_report.py` | `stufe8` | 229 | `7491bb0` 15:07:58 | `a1fac2e` 15:12:26 |
+| S8-03 | `erkundung/s8-03-nachrechnung-k2.md`, Rechenbelege `erkundung/s8-03/` (2 Dateien) | `main` | 231 | `8399ccd` 15:10:07, `7a304a7` 15:13:40, `04f0550` 15:13:47 | `1341991` 15:14:05 |
+| S8-02 | `lean/prosa/s8_familie_bauplan.md` | `stufe8` | 232 | `26e8b15` 15:14:03, `8546f5a` 15:16:59 | `61f787c` 15:17:16 |
+| S8-01 | `lean/YangBounds/S8KppDimBound.lean` (neu), je eine Zeile in `lean/YangBounds.lean`, `lean/Axioms.lean`, `.github/scripts/lean_report.py` | `stufe8` | 230 | `8935cc2` 15:08:35, `218394e` 15:23:04 | nicht gemergt |
+
+- Von der Schreibhand nachgesehen: Auf `main` ist seit `49cfdf8` nichts unter `lean/` und `.github/` geändert. PR 230 setzt auf `678d592` auf und ändert genau die vier genannten Dateien (209 Zeilen hinzu).
+- **S8-01** laut Orchestrator: Lauf im Pull Request 46278121570 grün; Axiom-Zeile laut Thread „AXIOM-RESULT|YangBounds.S8.kpp_dim_bound|propext, Classical.choice, Quot.sound“; Wortlaut unverändert, Namensraum `YangBounds.S8`; keine Lücke gemeldet. Den Merge hat das Berechtigungssystem der Umgebung des Threads abgelehnt, im Wortlaut: „Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions].“ Der Befehl hat GitHub nicht erreicht. Nach 11.2 hat der Orchestrator Justus um 15:28 UTC im Projektchat einmal um den Merge von PR 230 gebeten. Er lässt den Merge von keinem anderen Thread ausführen.
+- **Befunde laut Orchestrator:** S8-02 Bauplan mit 25 Aussagen, Empfehlung gegen ein Zwischenziel k = 2, keine Lücke gemeldet. S8-03 derselbe eine Restfall, alle elf Glieder folgen dort, keine Lücke gemeldet, Offenlegung zu vier mitgesehenen Zeilen aus Abschnitt 8.1 der Einschätzung. S8-04 Aussagen-Datei.
+- **Gesperrte Domains** laut S8-01: `releases.lean-lang.org`, `lakecache.blob.core.windows.net` (403); laut S8-04 auch der Abruf von elan über `github.com/leanprover/elan/releases/latest` (403). Als offener Punkt für Justus in `STATUS.md`.
+- **Fortschritt nach der Regel der Stufe** (Orchestrator): Punkte 4 und 5 (Datei) liegen neu auf `stufe8`; Punkt 1 liegt erst im Pull Request.
+- **Entscheidung:** kein Zwischenziel k = 2 (Empfehlung des Bauplans).
+- Verbrauch Runde 1: vier Subagenten (S8-01 bis S8-04), eine Fremdmodell-Anfrage (Wegprüfung, Astra). Dauer aus Git: Vergabe etwa 15:06 UTC (Angabe des Orchestrators), letzter Commit 15:23:04 UTC, letzter Merge 15:17:16 UTC, also etwa 17 Minuten bis zum letzten Commit.
+
+**Runde 2: vergeben** (Orchestrator, etwa 15:28 UTC; zwei Subagenten und eine Fremdmodell-Anfrage)
+
+- S8-05, Tor Punkt 2: Anwendung von (★) auf skalierte Verfahren und Probe `finrank K (Kpp alg) = 21` ohne `shape_e3`/`shape_e2`; baut auf dem Kopf von PR 230 auf, Pull Request an `stufe8`, Merge erst nach PR 230.
+- S8-06, Prüfer, Aussagen-Abgleich von `MatMulRank.lower_bound_family`. Positivliste: `CLAUDE.md`, `PROTOKOLL.md` Abschnitt 5, `lean/MatMulRank/ChallengeFamily.lean` und `lean/MatMulRank/Challenge327.lean` am Commit `a1fac2e`, Log des Jobs 141390674979 (Lauf 46277096118). Zieldatei `erkundung/s8-06-aussagen-abgleich.md`, Pull Request an `main`. Vergeben nach der Meldung „sauber“ der Schreibhand von 15:19 UTC zur Durchsicht des Projektgedächtnisses.
+- Fremdmodell, Anfrage 2 der Stufe (Aussagen-Abgleich des Endsatzes): `openai/gpt-6.2-sol`, high, Batch, 15:28 UTC, Kennung `openrouter:batch-1795966126-wye5N8Ohira8d0qDxLpZ`. Eingabe allein `lean/MatMulRank/ChallengeFamily.lean` am Commit `a1fac2e` (4.408 Zeichen) und der Auftragstext mit der Wortaussage. Die Antwort legt der Orchestrator erst im Repo ab, wenn der Prüfer S8-06 geliefert hat.
+- **Auslegungen des Orchestrators:** Runde 2 beginnt, obwohl der Merge von PR 230 aussteht; die Lieferung von Runde 1 liegt vor, und das Tor verlangt die Punkte 1 und 2 erst am Ende von Runde 2 auf `stufe8`. Der Aussagen-Abgleich läuft jetzt an der Aussagen-Datei („sobald die Aussagen-Datei steht“, wie in Stufe 6).
