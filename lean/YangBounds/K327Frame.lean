@@ -13,10 +13,10 @@ public import YangBounds.K327APoints
 # G-27, G-28: no zero forms, and the frame
 
 Task S6-04 (stage 6, round 2): skeleton, statement G-27 (Section 3.3, chain links K-18 (c),
-K-9; open, `sorry`) and composition G-28 (Section 3.4, the frame) of
+K-9) and composition G-28 (Section 3.4, the frame) of
 `lean/prosa/s6_327_bauplan.md`. G-28 is **proved** here from G-23 to G-27 (which may still
-be open) and `YangN3Teil2.IsNonzeroPolyFun.prod`; it has no `sorry` of its own. A later proof
-task for G-27 changes only this file.
+be open) and `YangN3Teil2.IsNonzeroPolyFun.prod`; it has no `sorry` of its own. Task S6-27
+(stage 6, round 6) proves G-27 from `YangN3Teil2.removeZeroAlpha` and `YangN3.yang_n3_infinite`.
 -/
 
 namespace YangBounds
@@ -28,11 +28,28 @@ universe u
 
 variable {K : Type u} [Field K]
 
+/-- Helper for G-27: a filter of `Fin r` that misses some `t` has fewer than `r` elements. -/
+theorem noZero_card_filter_lt {r : ℕ} (p : Fin r → Prop) [DecidablePred p] (t : Fin r)
+    (ht : ¬ p t) : (Finset.univ.filter p).card < r := by
+  calc (Finset.univ.filter p).card < (Finset.univ : Finset (Fin r)).card :=
+        Finset.card_lt_card (Finset.filter_ssubset.mpr ⟨t, Finset.mem_univ _, ht⟩)
+    _ = r := Finset.card_fin r
+
 /-- **G-27** (K-18 (c), K-9). Over an infinite field, no form `α_t` of an algorithm of length 34
 for `⟨3,2,7⟩` is zero. -/
 theorem no_zero_forms [Infinite K] (alg : BilinearAlgorithm K 3 2 7 34) :
     ∀ t, alg.alpha t ≠ 0 := by
-  sorry
+  classical
+  intro t ht
+  -- K-9: dropping the zero forms gives an algorithm of length `#{k | α_k ≠ 0}`, and `t` is
+  -- not counted, so this length is at most 33.
+  have hlt : (Finset.univ.filter fun k => alg.alpha k ≠ 0).card < 34 :=
+    noZero_card_filter_lt (fun k => alg.alpha k ≠ 0) t (not_not.mpr ht)
+  -- K-18 (b) over the infinite field `K`: `24 · 7 + 2 ≤ 5 r`, i.e. `34 ≤ r`.
+  have h : 24 * 7 + 2 ≤ 5 * (Finset.univ.filter fun k => alg.alpha k ≠ 0).card := by
+    convert YangN3.yang_n3_infinite K (by norm_num : 2 ≤ 7) _
+      (YangN3Teil2.removeZeroAlpha alg)
+  omega
 
 /-- **G-28** (the frame). Over an infinite field, every algorithm of length 34 for `⟨3,2,7⟩`
 gives one of length 34 that is scaled (SC), satisfies (SN2) and has the fibre property (FE):
