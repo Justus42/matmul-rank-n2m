@@ -5,6 +5,9 @@ public import YangBounds.K327Endsatz
 public import YangBounds.S8KppDimBound
 public import YangBounds.S8KppAnwendung
 public import MatMulRank.Solution327
+public import YangBounds.FamEndsatz
+public import MatMulRank.SolutionFamily
+public import MatMulRank.FamilyCheck
 
 @[expose] public section
 
@@ -121,3 +124,33 @@ an error. The authoritative report is the job `lean-project.yml` (summary line `
 
 #print axioms YangBounds.S8.kpp_dim_bound_alg
 #print axioms YangBounds.S8.kpp_finrank_eq_21
+
+/-! S8-07: the statements F-03 to F-25 of the stage-8 skeleton for the family `⟨3,2,5k+2⟩`
+(`lean/prosa/s8_familie_bauplan.md`, Section 3; F-01 and F-02 are the lines of S8-01 and S8-05
+above). `sorryAx` is expected for every statement whose proof (or the proof of a statement it
+uses) is still open; it is not an error. The authoritative report is the job `lean-project.yml`
+(summary line `SKELETON <3,2,5k+2>`). -/
+
+#print axioms YangBounds.Fam.scaled_basics_gen -- F-03
+#print axioms YangBounds.Fam.spaces_gen -- F-04
+#print axioms YangBounds.Fam.brent_groups_gen -- F-05
+#print axioms YangBounds.Fam.decomp_gen -- F-06
+#print axioms YangBounds.Fam.delta_props -- F-07
+#print axioms YangBounds.Fam.frame_gen -- F-08
+#print axioms YangBounds.Fam.restfall_fam -- F-09
+#print axioms YangBounds.Fam.spaces_fam -- F-10
+#print axioms YangBounds.Fam.V0_fam -- F-11
+#print axioms YangBounds.Fam.KS'_fam -- F-12
+#print axioms YangBounds.Fam.theta_le_fam -- F-13
+#print axioms YangBounds.Fam.kpp_fam -- F-14
+#print axioms YangBounds.Fam.satzG_GM_fam -- F-15
+#print axioms YangBounds.Fam.satzG_G0_G3_fam -- F-16
+#print axioms YangBounds.Fam.G4'_fam -- F-17
+#print axioms YangBounds.Fam.operators_fam -- F-18
+#print axioms YangBounds.Fam.local_fam -- F-19
+#print axioms YangBounds.Fam.kern_fam -- F-20
+#print axioms YangBounds.Fam.no_zero_forms_fam -- F-21
+#print axioms YangBounds.Fam.no_algorithm_family -- F-22
+#print axioms YangBounds.Fam.lower_bound_family -- F-23
+#print axioms MatMulRank.lower_bound_family -- F-24
+#print axioms MatMulRank.lower_bound_family_check_k_one -- F-25

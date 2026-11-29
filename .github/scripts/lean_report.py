@@ -139,6 +139,41 @@ SKELETON = [
     ("G-32", "Palomar-style Solution: R<3,2,7> = 35 with the Challenge definitions (MatMulRank/Solution327.lean)", "MatMulRank.rank_three_two_seven_eq_35"),
 ]
 MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON]
+# S8-07: one row per statement F-01 to F-25 of the stage-8 skeleton for the family <3,2,5k+2>
+# (lean/prosa/s8_familie_bauplan.md, Section 3). sorryAx is expected for every statement whose
+# proof (or the proof of a statement it uses) is still open; the summary line SKELETON <3,2,5k+2>
+# counts the statements without sorryAx. F-01 and F-02 are already rows of MAIN_THEOREMS (S8-01,
+# S8-05) and are not added a second time.
+SKELETON_FAMILY = [
+    ("F-01", "Glied 3 (3a): dimension bound (star), abstract form (S8KppDimBound.lean)", "YangBounds.S8.kpp_dim_bound"),
+    ("F-02", "Glied 3 (3b): (star) for a scaled algorithm (S8KppAnwendung.lean)", "YangBounds.S8.kpp_dim_bound_alg"),
+    ("F-03", "Glied 0-a: basics of a scaled algorithm, general m, r (FamBasics.lean)", "YangBounds.Fam.scaled_basics_gen"),
+    ("F-04", "Glied 0-b: the spaces J, K', f0(N), V0, general m, r (FamBasics.lean)", "YangBounds.Fam.spaces_gen"),
+    ("F-05", "Glied 0-c: Brent groups, general m, r (FamBrent.lean)", "YangBounds.Fam.brent_groups_gen"),
+    ("F-06", "Glied 0-d: decomposition, (D'), omega J, general m, r (FamBrent.lean)", "YangBounds.Fam.decomp_gen"),
+    ("F-07", "Glied 0-e: the map delta (FamDelta.lean)", "YangBounds.Fam.delta_props"),
+    ("F-08", "Glied 1 (1a): frame, general m, r, composition (FamFrame.lean)", "YangBounds.Fam.frame_gen"),
+    ("F-09", "Glied 2: residual case of the family (FamRestfall.lean)", "YangBounds.Fam.restfall_fam"),
+    ("F-10", "Glied 2: consequences, dimensions of the family (FamRestfall.lean)", "YangBounds.Fam.spaces_fam"),
+    ("F-11", "Glied 4: the space V0 (FamV0.lean)", "YangBounds.Fam.V0_fam"),
+    ("F-12", "Glied 5: (KS') J30 = delta(f0(N)^3) (FamV0.lean)", "YangBounds.Fam.KS'_fam"),
+    ("F-13", "Glied 6 (6a): Theta(J30) in K'' (FamGM.lean)", "YangBounds.Fam.theta_le_fam"),
+    ("F-14", "Glied 3 (3c): dim K'' = 15k + 6 (FamGM.lean)", "YangBounds.Fam.kpp_fam"),
+    ("F-15", "Glied 6: (GM) for the family (FamGM.lean)", "YangBounds.Fam.satzG_GM_fam"),
+    ("F-16", "Glied 7: Satz G (G0) to (G3) for the family (FamSatzG.lean)", "YangBounds.Fam.satzG_G0_G3_fam"),
+    ("F-17", "Glied 8: (G4') (FamG4.lean)", "YangBounds.Fam.G4'_fam"),
+    ("F-18", "Glied 9: operators tau, nu for the family (FamOperators.lean)", "YangBounds.Fam.operators_fam"),
+    ("F-19", "Glied 10: (G21') (FamLocal.lean)", "YangBounds.Fam.local_fam"),
+    ("F-20", "Glied 11: core for the family, composition (FamKern.lean)", "YangBounds.Fam.kern_fam"),
+    ("F-21", "Glied 1 (1b): no zero forms at length 24k + 10 (FamFrame.lean)", "YangBounds.Fam.no_zero_forms_fam"),
+    ("F-22", "Endsatz (E-a): no algorithm of length 24k + 10 over infinite fields, composition (FamEndsatz.lean)", "YangBounds.Fam.no_algorithm_family"),
+    ("F-23", "Endsatz (E-b): 24k + 11 <= R<3,2,5k+2>, project definitions, composition (FamEndsatz.lean)", "YangBounds.Fam.lower_bound_family"),
+    ("F-24", "Endsatz with the definitions of the statement file, composition (MatMulRank/SolutionFamily.lean)", "MatMulRank.lower_bound_family"),
+    ("F-25", "check k = 1: 35 <= R<3,2,7> from F-24, composition (MatMulRank/FamilyCheck.lean)", "MatMulRank.lower_bound_family_check_k_one"),
+]
+_main_names = {name for _, name in MAIN_THEOREMS}
+MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_FAMILY
+                  if name not in _main_names]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
@@ -156,11 +191,13 @@ FINAL_327 = [
 # MatMulRank/Solution327.lean. Every other `sorry` (in particular those of the skeleton) is
 # counted and listed as open.
 # S8-04: the statement file for the family <3,2,5k+2> (MatMulRank/ChallengeFamily.lean) has
-# the same kind of deliberate hole and is treated the same way; it has no Solution module and
-# no comparator configuration.
+# the same kind of deliberate hole and is treated the same way. S8-07: its Solution module is
+# MatMulRank/SolutionFamily.lean; there is no comparator configuration for it.
 CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
                    "MatMulRank/ChallengeFamily.lean"]
-SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327"]
+# S8-07: the Solution module of the family statement and the check k = 1.
+SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327",
+                    "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck"]
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -334,6 +371,21 @@ def axiom_report(check_log: Path) -> None:
            f"{n_std} without (STANDARD), {n_bad} OTHER or MISSING", "",
            "| Statement | Result | Lean name |", "|---|---|---|"]
     md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in sk]
+    md += [""]
+    # S8-07: count for the statements F-01 to F-25 of the stage-8 skeleton for the family.
+    skf = [(g, name, by_name.get(name, "MISSING")) for g, _, name in SKELETON_FAMILY]
+    f_sorry = sum(1 for _, _, st in skf if st == "SORRY")
+    f_std = sum(1 for _, _, st in skf if st == "STANDARD")
+    f_bad = len(skf) - f_sorry - f_std
+    print(f"SKELETON <3,2,5k+2> (F-01 to F-25): {f_sorry} with sorryAx, {f_std} without sorryAx "
+          f"(STANDARD), {f_bad} OTHER or MISSING, of {len(skf)}")
+    for g, name, st in skf:
+        print(f"  FAMILY|{g}|{st}|{name}")
+    print("=" * 72)
+    md += [f"### Skeleton <3,2,5k+2>: {f_sorry} of {len(skf)} statements with `sorryAx`, "
+           f"{f_std} without (STANDARD), {f_bad} OTHER or MISSING", "",
+           "| Statement | Result | Lean name |", "|---|---|---|"]
+    md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in skf]
     md += [""]
     # S6-28: the final theorem of <3,2,7> and the theorems behind it, by name.
     by_row = {name: (status, axs) for _, name, status, axs, _ in rows}
