@@ -3373,3 +3373,31 @@ Wortlaut Justus (26.11.2026, 14:32:59 UTC, über den Orchestrator weitergereicht
 
 - Meldung von N-01 (22:08 UTC, über den Orchestrator, nicht von der Schreibhand geprüft): Im Export `solution.export` des Comparator-Laufs B auf 53e9608 (laut N-01 27012 Deklarationen) kommt aus dem Namensraum `YangBounds.Endsatz444` nur `fall58_of_nichtSymmetrisch` vor; der neue Hinweis in `Endsatz444.lean` sei damit richtig. Der Export liegt nicht im Repo. Hinweis ohne Wertung: con-ron meldete für denselben Export „accepted 27008 declarations (--verified)“; laut seiner Ausgabe zählen 30 erzeugte Datensätze zu `Lean.Syntax` nicht mit.
 - Der Orchestrator hat Justus um 22:09 UTC den SHA **53e9608398bbeaaa7b9306d5b732f23ff6997171** genannt und angehalten. Weitere Aufträge gibt es nicht.
+
+## 29.11.2026 · Nacharbeit außerhalb der Runden: Registrierung bei Palomar eingetragen
+
+**Anweisung von Justus (06:47:18 UTC, Wortlaut)**
+
+> Ich bin Justus. Das Ergebnis zu 4×2×4 ist bei Palomar registriert: PALOMAR-2026-11-26-000064, Version 1, zum Commit 53e9608398bbeaaa7b9306d5b732f23ff6997171, registriert am 26.11.2026 um 23:18:25 UTC. Die maschinelle Prüfung ist bestanden, die automatische Prüfung meldet keine Probleme (Prüfmodell codex:gpt-6-sol). Eingereicht habe ich selbst. Link: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1
+>
+> Nacharbeit außerhalb der Runden, ein Subagent: Trage Kennung und Link in README.md, ergebnisse/rang-444.md, STATUS.md und LOG.md ein, und berichtige in STATUS.md den Einreichungs-Commit. Der Wortlaut bleibt nüchtern: registriert und maschinell geprüft, kein Gutachten, „Human review: none" bleibt, und Palomar nennt sich selbst noch Testphase. Keine Änderung unter lean/. Die vier Punkte der Liste für eine spätere Fassung darf der Thread miterledigen, soweit sie nur Texte außerhalb von lean/ betreffen.
+
+**Einordnung**
+
+- Nacharbeit außerhalb der Runden, keine Runde, kein Beweisangriff. Die Sperre für `ergebnisse/` ist nur für den Eintrag in `ergebnisse/rang-444.md` aufgehoben.
+- Die Angaben zur Registrierung stammen von Justus. Kein Agent hat den Eintrag bei Palomar gesehen: palomar-registry.org ist aus der Umgebung des Threads gesperrt (HTTP 403 am Proxy, 29.11.2026).
+- Liste für eine spätere Fassung: Gemeint ist die Liste im Eintrag „letzter Durchgang N-01“ vom 26.11.2026. Sie hat fünf durch Semikolon getrennte Punkte, nicht vier. Lesart des Threads: alle fünf, soweit außerhalb von `lean/`.
+
+**Umsetzung**
+
+- PR #180, Commit dde6af1 (Zweig `claude/project-thread-r5zn2d` von 913fbce), Merge fe171835acf1aade648f63414869a7338dbad0be. Geändert: `README.md`, `ergebnisse/rang-444.md`, `lit/QUELLEN.md`, `palomar/BELEGE.md` (neuer Abschnitt 10), neu `palomar/nacharbeit/n-01-laeufe-53e9608.md`. Keine Datei unter `lean/`, kein Workflow.
+- Registrierung: in `README.md` (Status und Abschnitt „Palomar files“) und `ergebnisse/rang-444.md` (Kopfzeile, Tabelle 2.1 neue Zeile „Palomar registry“, Abschnitt 5) mit Kennung, Version, Commit, Zeit und Link; „according to the repository owner“ für maschinelle und automatische Prüfung; „not a peer review or an expert opinion“; „Human review: none“ bleibt; Testphase genannt. Eingereicht hat „the repository owner“.
+- Liste für eine spätere Fassung:
+  1. „p. 28“ → „pp. 27–28“ in `README.md`, `ergebnisse/rang-444.md` (drei Stellen) und `lit/QUELLEN.md` („S. 27–28“, dazu Bearbeitungsdatum): erledigt.
+  2. Kommentaränderungen in `Basic.lean` und `Endsatz444.lean` erwähnt: in `README.md` und `ergebnisse/rang-444.md` erledigt; in `lean/README.md` liegen geblieben (keine Änderung unter `lean/`).
+  3. Läufe auf 18556a7 und 53e9608 genannt: in `README.md` und `ergebnisse/rang-444.md` erledigt.
+  4. Lokale Läufe auf 53e9608 im Repo: Ausgabe von N-01 unverändert als `palomar/nacharbeit/n-01-laeufe-53e9608.md`, Verweis in `palomar/BELEGE.md` Abschnitt 10: erledigt. Nicht neu gerechnet.
+  5. Hinweis auf die bedingte erste Freigabe in `ergebnisse/rang-444.md` Z. 3 (Bedingung und Eintritt am 25.11.2026, 23:08 UTC): erledigt.
+- `STATUS.md`: Kopfzeile, neuer Punkt zur Registrierung, Einreichungs-Commit im Abschnitt „Abschluss Stufe 5“ von 676cdf5 auf 53e9608398bbeaaa7b9306d5b732f23ff6997171 berichtigt, Hinweis zu späteren Commits.
+- Hinweis: PR #180 und dieser Logbuch-Commit liegen hinter 53e9608; die Registrierung gilt nur für 53e9608.
+- Verbrauch: 1 Subagent (dieser Thread), 0 Fremdmodell-Anfragen. Dauer nach Git: Anweisung 06:47 UTC bis Merge von PR #180.
