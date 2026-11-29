@@ -1415,3 +1415,18 @@ end: 2026-11-26T20:02:43Z
 Gegenprobe: `git status --porcelain` im gebauten Klon ist vor und nach dem Comparator leer;
 `grep -vc` über die 65 `AXIOM-RESULT`-Zeilen ergibt 0 Zeilen mit anderen Axiomen (Exit 1 von
 `grep` heißt hier „keine Zeile“). Der Kontrolllauf ohne `Classical.choice` lehnt ab, wie er soll.
+
+## 10. Nachtrag 29.11.2026: Läufe auf dem registrierten Commit `53e9608`
+
+Abschnitt 9 zeigt die lokalen Läufe auf `a1e0deb`. Auf dem Commit
+`53e9608398bbeaaa7b9306d5b732f23ff6997171` (Merge von PR #179, letzter Durchgang von N-01) liefen
+dieselben Schritte mit demselben Skript `runall.sh` noch einmal, lokal, außerhalb von Palomars
+Sandbox, durch einen Agenten. Ihre vollständige Ausgabe lag bisher nur außerhalb des Repos. Sie
+steht jetzt unverändert in `palomar/nacharbeit/n-01-laeufe-53e9608.md` (nicht neu gerechnet).
+
+| Gegenstand | Wert |
+| --- | --- |
+| Geprüfter Commit | `53e9608398bbeaaa7b9306d5b732f23ff6997171`. Gegenüber `a1e0deb` geändert: Textdateien, `lean/formalization.yaml` (Seitenangaben, Kopfkommentar, `review.notes`) und nur Kommentare in `lean/YangBounds/Basic.lean` und `lean/YangBounds/Endsatz444.lean`; keine Zeile Lean-Code, nicht Lakefile, Manifest, Toolchain, `comparator.json`, kein Workflow |
+| GitHub Actions auf `53e9608` | `lean-project.yml`: Lauf 45900126739, Job 140183585299, success, „TOTAL: STANDARD=65“. `zweitlauf.yml`: Lauf 45900130936, Job 140183604264, success, „CHECKED COMMIT: 53e9608398bbeaaa7b9306d5b732f23ff6997171“, „L4C-SUMMARY\|checked=32\|ok=32\|failed=0“, „L4C-FRESH\|YangBounds.Transponiert444\|exit=0“ |
+| Lokal laut Ausgabe von N-01 | 2026-11-26, 21:44:00Z bis 22:03:37Z. `lake build` exit 0, „SORRY: 0“ zweimal, 65 `AXIOM-RESULT` nur Standard-Axiome; leanchecker 32 von 32, `--fresh` exit 0; Lauf A und Lauf B „Your solution is okay!“ (NanoDa und Lean-Kern), Exporte SHA-256 `0abc445b…` und `1067d20d…` wie bei `a1e0deb`; `con-ron` „accepted 27008 declarations (--verified)“; Kontrolllauf ohne `Classical.choice` lehnt ab (exit 1); Palomars Prüffunktionen (PalomarSubmission `046554302064b2c83c2b924bea6db87fc5900c68`) alle „OK“, `issues: []` |
+| Registrierung | Laut dem Repository-Eigentümer, der selbst eingereicht hat: PALOMAR-2026-11-26-000064, Version 1, zu diesem Commit, registriert am 26.11.2026 um 23:18:25 UTC, <https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1>. Maschinelle Prüfung bestanden, automatische Prüfung ohne Befund (Prüfmodell `codex:gpt-6-sol`). Kein Gutachten; „Human review: none“. Palomar nennt sich selbst noch Testphase |

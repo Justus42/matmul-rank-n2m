@@ -4,7 +4,7 @@ How many multiplications are needed, at minimum, to multiply an n×2 matrix by a
 
 This repository works on the exact tensor rank of the small matrix multiplication formats ⟨n,2,m⟩ over arbitrary fields. Lower bounds here count only as machine-checked Lean proofs; upper bounds count only as schemes confirmed by two independent exact checkers (for ⟨4,2,4⟩ the upper bound is also a Lean theorem).
 
-**Status:** R(⟨4,2,4⟩) = 26 over every field, stated and proved as one Lean theorem, `MatMulRank.rank_four_two_four_eq_26`, on Lean 4.36.0 with Mathlib v4.36.0 (see the table and [the note](ergebnisse/rang-444.md)). Stage 5 has ended: the Lean library was ported from Lean 4.19.0 to Lean 4.36.0, and the files for an entry in the Palomar registry were prepared in `lean/`. Nothing has been submitted to Palomar. The rank of ⟨3,2,7⟩ is open (34 ≤ R ≤ 35). See [STATUS.md](STATUS.md).
+**Status:** R(⟨4,2,4⟩) = 26 over every field, stated and proved as one Lean theorem, `MatMulRank.rank_four_two_four_eq_26`, on Lean 4.36.0 with Mathlib v4.36.0 (see the table and [the note](ergebnisse/rang-444.md)). Stage 5 has ended: the Lean library was ported from Lean 4.19.0 to Lean 4.36.0, and the files for an entry in the Palomar registry were prepared in `lean/`. The repository owner submitted the entry for ⟨4,2,4⟩ to the Palomar registry. It is registered as [PALOMAR-2026-11-26-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1), for commit `53e9608398bbeaaa7b9306d5b732f23ff6997171`, registered on 26 November 2026 at 23:18:25 UTC. According to the repository owner, Palomar's machine check passed and its automated review (review model `codex:gpt-6-sol`) reported no issues. This is a registration with machine checks, not a peer review or an expert opinion; human review: none. Palomar describes itself as still being in a test phase. The rank of ⟨3,2,7⟩ is open (34 ≤ R ≤ 35). See [STATUS.md](STATUS.md).
 
 ## Targets
 
@@ -26,7 +26,7 @@ theorem rank_four_two_four_eq_26 (K : Type u) [Field K] : tensorRank K 4 2 4 = 2
 The Challenge file states the theorem with `sorry` on purpose: this is the format of the Palomar registry. The proof is in `lean/MatMulRank/Solution.lean`. It transfers the project theorem `YangBounds.Gleich444.rank_four_two_four_eq_26`, which combines
 
 - the lower bound `YangBounds.Transponiert444.rank_four_two_four_ge_26` (`26 ≤ tensorRank K 4 2 4`, `lean/YangBounds/Transponiert444.lean`), and
-- the upper bound `YangBounds.Upper4x2x4.rank_four_two_four_le_26` (`tensorRank K 4 2 4 ≤ 26`, `lean/YangBounds/Upper4x2x4.lean`): an explicit algorithm with 26 products, taken from the scheme `verfahren/4x2x4-r26-s001.json` (coefficients in {−1, 0, 1}), whose tensor identity is checked by the Lean kernel. The same scheme was accepted by two independently written exact checkers. The value 26 is the known upper bound of Hopcroft and Kerr (Cornell technical report 69-44, 1969, Theorem 1; SIAM J. Appl. Math. 1971). In that report they conjectured that their algorithm is optimal for all formats p×2 by 2×n (p. 28), which for ⟨4,2,4⟩ means 26; they proved lower bounds only for 2×2 by 2×n and 3×2 by 2×3 (see [the note](ergebnisse/rang-444.md), Section 1).
+- the upper bound `YangBounds.Upper4x2x4.rank_four_two_four_le_26` (`tensorRank K 4 2 4 ≤ 26`, `lean/YangBounds/Upper4x2x4.lean`): an explicit algorithm with 26 products, taken from the scheme `verfahren/4x2x4-r26-s001.json` (coefficients in {−1, 0, 1}), whose tensor identity is checked by the Lean kernel. The same scheme was accepted by two independently written exact checkers. The value 26 is the known upper bound of Hopcroft and Kerr (Cornell technical report 69-44, 1969, Theorem 1; SIAM J. Appl. Math. 1971). In that report they conjectured that their algorithm is optimal for all formats p×2 by 2×n (pp. 27–28), which for ⟨4,2,4⟩ means 26; they proved lower bounds only for 2×2 by 2×n and 3×2 by 2×3 (see [the note](ergebnisse/rang-444.md), Section 1).
 
 Machine checks on commit `a1e0deb6d5ef38032d64c5b3813ec7a96a49ace0` (Lean 4.36.0, Mathlib v4.36.0 = commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`):
 
@@ -35,9 +35,11 @@ Machine checks on commit `a1e0deb6d5ef38032d64c5b3813ec7a96a49ace0` (Lean 4.36.0
 
 Between `a1e0deb` and the commit that added these run numbers, only `README.md`, `lean/README.md`, `ergebnisse/rang-444.md` and `palomar/BELEGE.md` changed; no Lean file, no Lake file, no workflow and no other file of the Palomar entry. The first runs of the Lean 4.36.0 state were on commit `676cdf5` (run 45869038515, job 140079318183, and run 45869043624, job 140079342228); since then the import lists of `YangBounds/Basic.lean` and `YangBounds/S4BedingterAusschluss.lean` were re-determined from this project's own build (task N-06; no statement, definition or proof changed) and `lean/formalization.yaml` was revised (task N-01). The statement of the Challenge was compared with the claim "R_K(⟨4,2,4⟩) = 26 for every field K" by one reviewing model instance and, independently, by a model of another family (GPT 6.2 Sol). Both found that it matches; their reservations are recorded in `pruefvermerke/B-034.md`. Human review: none.
 
+Runs on later commits: on `18556a7d92445399098077cdc59ecd0daa3401c5` (merge of task N-01), `lean-project.yml` run 45888679340, job 140145654900, and `zweitlauf.yml` run 45888693104, job 140145706348; on the registered commit `53e9608398bbeaaa7b9306d5b732f23ff6997171`, `lean-project.yml` run 45900126739, job 140183585299, and `zweitlauf.yml` run 45900130936, job 140183604264 ("CHECKED COMMIT: 53e9608398bbeaaa7b9306d5b732f23ff6997171", 32 of 32 modules OK, `--fresh` exit 0), all green with only the standard axioms. Between `a1e0deb` and the registered commit, apart from text files, only `lean/formalization.yaml` (page references) and comments in `lean/YangBounds/Basic.lean` and `lean/YangBounds/Endsatz444.lean` changed; no line of Lean code.
+
 ### Palomar files
 
-The entry is prepared, not submitted. Only the repository owner submits.
+The repository owner submitted the entry; it is registered as [PALOMAR-2026-11-26-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1) for commit `53e9608` (see the status above). No agent submits.
 
 | File | Content |
 |---|---|
@@ -49,7 +51,7 @@ The entry is prepared, not submitted. Only the repository owner submits.
 | `palomar/ANFORDERUNGEN.md` | Palomar's requirements, with references to Palomar's rules (German) |
 | `palomar/BELEGE.md` | one piece of evidence (command and output) per requirement (German) |
 
-How to check them: build `lean/` as described in [lean/README.md](lean/README.md), or read the two job logs above. `palomar/BELEGE.md` records local runs, by an agent and outside Palomar's sandbox, of `lake comparator` (Lean kernel and NanoDa), of `con-ron` on the export, and of Palomar's own check functions (sections 1.7, 2 and 8, and again in section 9 on commit `a1e0deb`), with commands and output.
+How to check them: build `lean/` as described in [lean/README.md](lean/README.md), or read the two job logs above. `palomar/BELEGE.md` records local runs, by an agent and outside Palomar's sandbox, of `lake comparator` (Lean kernel and NanoDa), of `con-ron` on the export, and of Palomar's own check functions (sections 1.7, 2 and 8, and again in section 9 on commit `a1e0deb`), with commands and output. The same local runs on the registered commit `53e9608` are recorded, as output of task N-01, in `palomar/nacharbeit/n-01-laeufe-53e9608.md` (section 10 of `palomar/BELEGE.md`).
 
 ### Earlier state (Lean 4.19.0, lower bound only)
 
