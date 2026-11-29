@@ -682,3 +682,65 @@ Für die Abbruchregel 3: Was das Register zeigt, enthält keinen Eintrag, der da
 #### Einschränkungen
 
 Gelesen wurde nur, was die Schnittstelle zum Stand `revision` 1556 (29.11.2026, zwischen 08:37 und 08:39 UTC) liefert: je ID die neueste aktive Version. Ältere Versionen fremder Einträge und zurückgezogene Einträge sind nicht durchgesehen. Die Suche über reguläre Ausdrücke erfasst nur die von der Schnittstelle gelieferten Felder (Titel, Zusammenfassung, Autoren, Satznamen, Klassifikation), nicht die Lean-Quellen der Einträge.
+
+## 29.11.2026 (zu Beginn von Stufe 7)
+
+Auftrag S7-LW (Rolle Literaturwächter), außerhalb der Runden. Zeiten aus den Git-Zeitstempeln der Commits auf dem Zweig `claude/project-thread-bjpgqc` (Ausgangspunkt `2ad75cc`). Das wörtliche Suchprotokoll steht in diesem Eintrag, weil der Auftrag nur `lit/WACHE.md` freigibt. Ausführender Thread meldet als Modellbezeichnung claude-opus-5-5. Keine Subagenten, keine Abruf-Agenten, keine Fremdmodell-Anfrage. Nur lesende GET-Abfragen mit curl und git über den Proxy der Umgebung, ohne geänderte Browser-Kennung. Kein Formular, keine Anmeldung, keine Einreichung.
+
+Vergleichsstand aus den Einträgen vom 29.11.2026 (S6-LW und Nachtrag S6-LW-N): arXiv:2609.14393 v3 (12.10.2026), arXiv:2609.22054 v1 (18.09.2026), fallnlove/mm325_proof `759cf4a8`, openai/math `3344da59`, solven-eu/matmulcatalog `4a63ff16`, cs.CC-Tagesliste vom 26.11.2026, Register Palomar Stand `revision` 1556.
+
+Zusätzlich zu Abschnitt 7 hat der Auftrag verlangt, auf neue Arbeiten zu unteren Schranken für ⟨3,2,m⟩ oder ⟨n,2,m⟩ und zu R(⟨3,2,7⟩) zu achten. Die Literaturfrage 4 der Stufe 7 (Rangprofile) ist nicht Gegenstand dieser Wache.
+
+### Suchprotokoll
+
+Alle Abfragen am 29.11.2026 ab 14:00 UTC.
+
+**1. arXiv:2609.14393 und arXiv:2609.22054, Versionslisten** (14:00 UTC)
+
+- `curl -s https://arxiv.org/abs/2609.14393` → 200. Submission history: „[v1] Sun, 13 Sep 2026 09:06:39 UTC (5 KB)“, „[v2] Mon, 28 Sep 2026 08:46:13 UTC (7 KB)“, „[v3] Mon, 12 Oct 2026 02:22:15 UTC (9 KB)“. Keine neue Fassung.
+- `curl -s https://arxiv.org/abs/2609.22054` → 200. Submission history: „[v1] Fri, 18 Sep 2026 17:46:25 UTC (8 KB)“. Keine neue Fassung.
+
+**2. Repos über git (nicht über die REST-API)**
+
+| Befehl `git ls-remote https://github.com/<repo> HEAD` | Ergebnis | gegenüber letztem Stand |
+|---|---|---|
+| fallnlove/mm325_proof | `759cf4a8524d4212e7832046204c90b9361ba2bb` | unverändert |
+| openai/math | `3344da59991ed94f9ba711217b29c1d760badfa6` | unverändert |
+| dronperminov/FastMatrixMultiplication | `f70078cd9d1674cbc9c27e71011d4d6dff771d40` | unverändert |
+| wcgbg/tensor-rank-lower-bound | `9db3d215267932ba3e8801a10655a2d538ed13d8` | unverändert |
+| mkauers/matrix-multiplication | `12c26b29a5458e173813911fb4f2c2865fba841e` | unverändert |
+| solven-eu/matmulcatalog | `b6f31a8763b71b0e71ee1d26eea4ef77204abd30` | neu (zuletzt `4a63ff16`) |
+
+solven-eu/matmulcatalog: `git clone --filter=blob:none --no-checkout --shallow-since=2026-11-27`, dann `git log` und `git diff --stat 4a63ff1 HEAD`. Ein neuer Commit: `b6f31a8` (29.11.2026 12:05 UTC, „Sync reference catalogs + import upstream schemes [skip ci]“). Geändert nur `references/catalogs/fmm-lille-catalog.json` (33 Zeilen hinzu, 33 weg). Die geänderten Einträge betreffen die Formate 4×11×15 bis 4×11×32, 4×12×12, 11×16×31, 11×16×32, 11×17×17, 11×18×21 bis 11×18×23, 7×22×30 bis 7×22×32, 8×22×30 bis 8×24×24 (Ränge gesenkt, etwa ⟨4×11×16⟩ von 480 auf 477, Quelle „Sidebottom 2026“). Kein Format mit einer 2 unter den geänderten Einträgen, keine Zeile zu 2x3x7.
+
+**3. openai/math**
+
+HEAD `3344da59` wie im letzten Eintrag. Damit keine neuen Commits, keine neuen Familien in `CONTENTS.md` und keine neuen Verzeichnisse in `preprints/`.
+
+**4. cs.CC und arXiv-Suche** (ab 14:00 UTC)
+
+- `curl -s https://arxiv.org/list/cs.CC/new` → 200, Kopf „Showing new listings for Thursday, 26 November 2026“ (7 neue, 10 Querlistungen, 10 Ersetzungen). Seit der Wache S6-LW keine neue Tagesliste (27.11. ohne Ankündigung, dann Wochenende).
+- `curl -s "https://arxiv.org/list/cs.CC/recent?skip=0&show=500"` → 200, Tage 26., 25., 24., 23. und 20.11.2026 (17, 13, 14, 11, 9 Einträge), gleiche Zählung wie in S6-LW.
+- arXiv-API `https://export.arxiv.org/api/query?search_query=<q>&sortBy=<s>&sortOrder=descending&max_results=8` (alle 200):
+
+| q | sortBy | Gesamtzahl | neueste Treffer | Bewertung |
+|---|---|---|---|---|
+| `cat:cs.CC AND abs:"tensor rank"` | submittedDate | 54 | 2611.01055, 2609.18722, 2609.14393v3, 2609.06725v2, 2608.16649, 2608.10179, 2607.02241v2, 2605.21738v2 | wie S6-LW |
+| `cat:cs.CC AND abs:"matrix multiplication"` | submittedDate | 252 | 2611.34814, 2611.34664 (25.11.), 2611.09764, 2611.09716, 2611.07786, 2611.06608, 2611.05082, 2611.04680 | wie S6-LW |
+| `cat:cs.CC AND abs:"lower bound" AND abs:"matrix multiplication"` | submittedDate | 90 | 2611.34814, 2611.06608, 2611.02684, 2610.01639, 2609.06725v2, 2608.19092, 2606.08363, 2606.03975 | wie S6-LW |
+| `abs:"tensor rank" AND abs:"matrix multiplication"` | submittedDate | 31 | 2609.18722, 2609.14393v3, 2609.06725v2, 2607.02241v2, 2605.21738v2, 2604.01386v2, 2603.07280v11, 2602.11975 | wie S6-LW |
+| `all:"2x3x7" OR all:"3x2x7" OR all:"2x7x3"` | submittedDate | 0 | – | – |
+| `abs:"matrix multiplication" AND abs:rank` | lastUpdatedDate | 325 | 2611.34814, 2611.34664, 2611.31963, 2611.31869, 2611.31155, 2602.21797v2, 2611.25826, 2610.27508v3 | wie S6-LW |
+| `ti:"matrix multiplication"` | lastUpdatedDate | 660 | 2601.07508v3, 2609.39816v2, 2611.31937, 2602.21797v2, 2611.30275, 2405.06121v3, 2611.07622v2, 2610.42012v2 | wie S6-LW |
+
+Zusätzliche Anfragen für Stufe 7 (⟨3,2,m⟩, ⟨n,2,m⟩, Rangschranken), gleiche Schnittstelle, sortBy=lastUpdatedDate:
+
+| q | Gesamtzahl | neueste Treffer | Bewertung |
+|---|---|---|---|
+| `abs:"(n,2,m)" OR abs:"n x 2 x m" OR abs:"(3,2,m)" OR abs:"3 x 2 x m"` | 292 | 2611.34661, 2611.33216, 2505.14865v4, 2611.26732, 2611.20832, 2609.16914v2, 2611.20275, 2611.17484 | Phrasensuche greift nicht genau (Klammern und „x“ werden zerlegt), alle Treffer fachfremd |
+| `abs:"rectangular matrix multiplication" AND abs:"lower bound" AND abs:rank` | 0 | – | – |
+| `abs:"bilinear complexity" AND abs:"lower bound"` | 4 | 2609.06725v2, 2603.07280v11, 2402.04134, 1003.4679 | nichts Neues |
+| `abs:"substitution method" AND abs:"matrix multiplication"` | 5 | 2610.11823v3 (3×3 über F_2 ist 23, Ersetzung 19.10.), 2209.11040, 1705.09652, 1608.07486, 1601.08229 | nichts zu ⟨n,2,m⟩ |
+| `abs:"Hopcroft" AND abs:"Kerr"` | 3 | 2609.14393v3, 2609.22054, 1209.2184 | nichts Neues |
+| `au:Tsyganov OR au:Shitov` | 233 | acht Einträge zu Euclid DR1 (Astronomie) | kein neuer Eintrag zur Matrixmultiplikation |
+| `au:Yang AND abs:"matrix multiplication"` | 131 | 2609.39816v2, 2611.32057, 2611.21049, 2611.18972, 2611.18275, 2611.08399, 2611.02154, 2610.20678v2 | keine neue Arbeit von J. Yang zu ⟨n,2,m⟩ |
