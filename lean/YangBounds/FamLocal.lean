@@ -39,8 +39,7 @@ theorem local_fam (k : ℕ) (hk : 1 ≤ k)
     (alg : BilinearAlgorithm K 3 2 (5 * k + 2) (24 * k + 10)) (hs : Scaled alg)
     (h2 : YangN3Teil3.SN2 alg) (hf : FiberProp alg) :
     ∀ v ∈ V0 alg, ∀ z ∈ Om alg, v z = 0 := by
-  intro w hw
-  intro z hz
+  intro w hw z hz
   /- Inputs from the skeleton. -/
   obtain ⟨-, -, -, -, -, hJK, hκ, hbπ, -, hC⟩ := brent_groups_gen alg hs
   have hw2 : wP alg w 2 ≤ Jspace alg := ((V0_fam k hk alg hs h2).2 w hw)
