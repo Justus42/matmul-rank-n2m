@@ -3401,3 +3401,26 @@ Wortlaut Justus (26.11.2026, 14:32:59 UTC, über den Orchestrator weitergereicht
 - `STATUS.md`: Kopfzeile, neuer Punkt zur Registrierung, Einreichungs-Commit im Abschnitt „Abschluss Stufe 5“ von 676cdf5 auf 53e9608398bbeaaa7b9306d5b732f23ff6997171 berichtigt, Hinweis zu späteren Commits.
 - Hinweis: PR #180 und dieser Logbuch-Commit liegen hinter 53e9608; die Registrierung gilt nur für 53e9608.
 - Verbrauch: 1 Subagent (dieser Thread), 0 Fremdmodell-Anfragen. Dauer nach Git: Anweisung 06:47 UTC bis Merge von PR #180.
+
+## 29.11.2026 · Regeländerung durch Justus: Protokoll 0.8
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach seiner Zustimmung vom 29.11.2026, 09:14 MEZ. Der Orchestrator hat an dieser Änderung nicht mitgewirkt. Justus bestätigt die Version in seiner Startnachricht.
+
+**Anlass:** Stufe 5 ist beendet, Spur K ohne bestätigte Lücke. Version 0.7 sah Stufe 6 vor, ließ die Einzelheiten aber offen. Ohne Änderung hätten drei Regeln den Start verhindert: Abschnitt 11.4 und `CLAUDE.md` verboten Arbeit über Stufe 5 hinaus. Abbruchregel 2 hätte die Stufe nach drei Runden beendet, weil vor dem Endsatz nichts den Status geprüft erhält. Die Workflows liefen nur auf `main` und `portierung`.
+
+**Geändert in `PROTOKOLL.md`:**
+
+- Kopf: Version 0.8, Stand 29.11.2026
+- Abschnitt 3, Stufenwechsel: Stufe 6 ist beschlossen und beginnt mit der Startnachricht von Justus, danach hält der Orchestrator an
+- Abschnitt 3, Stufe 6 neu gefasst: Ziel `tensorRank K 3 2 7 = 35` mit den Definitionen der registrierten Aussagen-Datei, ersatzweise `35 ≤ tensorRank K 3 2 7`. Beweisweg ist der kurze Weg über K-35 und K-37 ohne die Fallunterscheidung nach e. Empfohlene Gliederung in Kern und Rahmen. Reihenfolge: Bauplan, Aussagen-Datei und obere Schranke, dann das Gerüst mit `sorry`, dann Beweise, zuerst K-35 bis K-37. Sammelzweig `stufe6`. Regeln für geänderte Aussagen und für Lücken. Eigene Fortschrittsregel für Abbruchregel 2. Status geprüft nur für den Endsatz, sein Aussagen-Abgleich früh. Kein unabhängiger Sucher
+- Abschnitt 6: Zeile der Budgettabelle zu Stufe 6 nennt die Fremdmodell-Anfragen. Die Fortschrittsregel aus Abschnitt 3 gilt für die Stufen 5 und 6
+- Abschnitt 11.1: Sammelzweig `stufe6` für Pull Requests, die Dateien unter `lean/` oder Workflows ändern
+- Abschnitt 11.4: Grenze jetzt Stufe 6, kein neuer Beweisangriff. Der Orchestrator hält auch beim Fertig-Kriterium von Stufe 6 an
+
+**Geändert in `CLAUDE.md`:** Ausnahme für Lean-Aufträge der Stufe 6 in Regel 2, Sammelzweig `stufe6` in Regel 3, Abschnitt für den Orchestrator auf Stufe 6 gebracht.
+
+**Nicht geändert:** Abschnitt 5. Die Rundenzahl und die Zahl der Subagenten je Runde für Stufe 6. Status aller Behauptungen. `STATUS.md`, README und `ergebnisse/`. Die Kettendateien.
+
+**Grundlage der Entscheidung für den kurzen Weg** (Lesung des Chats außerhalb des Projekts am Stand a7d676e, kein Prüfurteil, ändert keinen Status): K-35 und K-37 nennen nach ihrem Wortlaut keine Bedingung an e. Der lange Weg benutzt beide ebenfalls. K-7 bis K-18 haben Gegenstücke in `lean/YangBounds/YangN3Teil1.lean` bis `YangN3Teil3.lean`, deren Wortlaut noch nicht gegen die Glieder abgeglichen ist.
+
+**Hinweis zur Registrierung bei Palomar:** Der Chat außerhalb des Projekts hat am 29.11.2026 die Liste `https://data.palomar-registry.org/recent.json` über ein zusammenfassendes Abrufwerkzeug gelesen, nicht im Rohtext. Danach steht dort PALOMAR-2026-11-26-000064, Version 1, Satz `MatMulRank.rank_four_two_four_eq_26`, Commit 53e9608398bbeaaa7b9306d5b732f23ff6997171, Status „registered“. Als `published_at` nannte das Werkzeug 2026-11-26T23:15:51Z. Im Repo steht nach der Angabe von Justus 23:18:25 UTC. Der Unterschied ist nicht geklärt.

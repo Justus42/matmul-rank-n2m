@@ -1,6 +1,6 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 26.11.2026 · Version 0.7 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 29.11.2026 · Version 0.8 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
 
 ---
 
@@ -53,7 +53,7 @@ Alle Zahlen dieser Tabelle gelten als **ungeprüft übernommen**, bis Stufe 0 si
 
 Jede Stufe hat ein Fertig-Kriterium, das eine Maschine entscheidet. Eine Stufe gilt erst als erreicht, wenn die Prüfung nach Abschnitt 5 bestanden ist.
 
-**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 beginnt nur mit einer eigenen Startnachricht von Justus.
+**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an.
 
 ### Stufe 0: Nachbau und Bestandsaufnahme
 
@@ -168,9 +168,49 @@ Ziel: klären, ob die Kette aus Stufe 4 trägt, bevor jemand sie formalisiert. I
 
 In Stufe 5 läuft kein unabhängiger Sucher. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier. Nichts aus Stufe 5 wird ohne Freigabe von Justus öffentlich als Ergebnis bezeichnet. `ergebnisse/` bleibt unverändert, die README nennt nur den Stand.
 
-### Stufe 6: 3×2×7 in Lean (vorgesehen)
+### Stufe 6: 3×2×7 in Lean
 
-Stufe 6 beginnt nur mit einer Startnachricht von Justus nach dem Bericht zu Stufe 5, und nur, wenn Spur K ohne bestätigte Lücke geendet hat. Ziel ist ein Lean-Satz für die untere Schranke 35 über jedem Körper, geprüft nach 5.1, auf der Lean-Version aus Spur P. Einzelheiten legt Justus mit der Startnachricht fest.
+Beschlossen von Justus mit Version 0.8. Stufe 6 beginnt mit seiner Startnachricht. Sie ist eine Formalisierung. Sie ist kein neuer Beweisangriff und keine Suche nach einem Verfahren.
+
+Ausgangslage: Für die untere Schranke 35 liegt die Kette K-1 bis K-41 vor (`lean/prosa/s5_327_kette.md`, K-40 in der Fassung von `lean/prosa/s5_327_k40.md`), Status behauptet (B-033). Die obere Schranke 35 ist nach 5.2 geprüft (B-020), steht aber nicht in Lean. Für die Grundlagen der Kette gibt es auf `main` Lean-Sätze aus Stufe 1 (`lean/YangBounds/YangN3Teil1.lean` bis `YangN3Teil3.lean`: Körpererweiterung, Streichen von Nullformen, Basiswechsel, starke Normalisierung, Lemma B, Lemma 10 mit der Grundungleichung, Lemma H, Lemma I, untere Schranke 34). Ob ihr Wortlaut zu den Gliedern passt, klärt der Bauplan.
+
+**Ziel.** Der Lean-Satz `tensorRank K 3 2 7 = 35` für jeden Körper `K`, auf der Lean-Version von `main`. Er steht in einer eigenen Aussagen-Datei nach dem Muster von `lean/MatMulRank/Challenge.lean`: Sie baut nur auf Lean-Kern und Mathlib, und ihr Block der gemeinsamen Definitionen ist zeichengleich mit dem dortigen. Kommt die obere Schranke in Lean nicht zustande, lautet der Endsatz `35 ≤ tensorRank K 3 2 7`. Die Dateien der Einreichung zu 4×2×4 (`Challenge.lean`, `Definitions.lean`, `Solution.lean`, `comparator.json`, `formalization.yaml`) bleiben unverändert.
+
+**Beweisweg: der kurze Weg.** K-35 und K-37 gelten nach ihrem Wortlaut für jede Normalform zu (S, T) ∈ 𝒢* ∩ 𝒢_gen, ohne Bedingung an e (Abschnitt 12.16 der Kette, Strukturhinweis im Abschluss von Stufe 5). Formalisiert wird deshalb: Es gibt ein (S, T) ∈ 𝒢* ∩ 𝒢_gen (aus K-1, K-11, K-32). In der Normalform dazu ist Ω nicht leer (K-35 (G2)), und für z ∈ Ω ist w(z) ≠ 0 (K-35 (G4)) und w(z) = 0 (K-37). Nicht formalisiert wird, was nur der lange Weg braucht: K-4, K-5, K-20, K-34, K-38, K-40, von K-39 alles über die Existenz eines Punktes hinaus, dazu K-30 (b), K-33 (ii) und (iii), K-35 (G5). Der lange Weg benutzt K-35 und K-37 ebenfalls. Er ist deshalb kein Ausweg, wenn der kurze scheitert.
+
+**Gliederung** (Empfehlung, der Bauplan prüft sie):
+
+- **Kern:** Es gibt kein Verfahren der Länge 34 für ⟨3,2,7⟩ über einem Körper, das (SN1) und (SN2) erfüllt, auf α_t(e_{00}) = 1 skaliert ist und die Fasereigenschaft hat: Haben zwei verschiedene Indizes denselben a-Punkt, dann sind ihre Formen α_t gleich oder haben beide Rang 1. Das sind K-19, K-21 bis K-31, K-33 (i), K-35 bis K-37 mit K-2, K-3, K-6. Nach erster Lesung braucht der Kern weder einen unendlichen Körper noch die Zariski-Topologie
+- **Rahmen:** Jedes Verfahren der Länge 34 führt über einem unendlichen Erweiterungskörper zu einem Verfahren wie im Kern (K-1, K-8 bis K-12, K-18, K-32, K-33 (iv) und (v)). Hier wird der Lean-Bestand aus Stufe 1 wiederverwendet
+- Die Gliederung in Lean darf vom Zuschnitt der Glieder abweichen. Der Bauplan nennt zu jeder Lean-Aussage die Glieder, die sie abdeckt
+
+**Reihenfolge:**
+
+1. Bauplan `lean/prosa/s6_327_bauplan.md`: die Glieder des kurzen Wegs mit berichtigtem Wortlaut (Sammelliste in `pruefvermerke/B-033.md`), zu jedem das vorhandene Lean-Gegenstück oder „fehlt“. Dazu die Aussagen-Datei und die obere Schranke 35 als Lean-Satz, nach dem Muster von `lean/YangBounds/Upper3x2x6.lean`, aus `verfahren/3x2x7-r35-hk71.json`
+2. Gerüst: alle Aussagen des Bauplans in Lean, Beweise `sorry`, der Endsatz ohne eigenes `sorry` aus ihnen zusammengesetzt, Bau grün. Vorher wird kein Beweis der Kette gefüllt
+3. Beweise. Zuerst die Aussagen zu K-35 bis K-37, dann die übrigen des Kerns, zuletzt der Rahmen
+
+Die Kettendatei wird nicht mehr berichtigt. Maßgeblich sind ab dem Gerüst die Lean-Aussagen.
+
+**Zweig.** Die Arbeit läuft auf dem Sammelzweig `stufe6`. Der Orchestrator legt ihn aus `main` an und nimmt ihn in die Workflows auf. Pull Requests, die Dateien unter `lean/` oder Workflows ändern, gehen dorthin. `main` bleibt grün und ohne neues `sorry`. Der Sammelzweig wird erst nach `main` gemergt, wenn der Endsatz ohne `sorry` bewiesen ist. Endet die Stufe vorher, bleibt der Zweig stehen, und über einen Merge entscheidet Justus.
+
+**Aussagen ändern.** Aussagen und Definitionen des Gerüsts dürfen geändert werden, wenn ein Beweis es verlangt. Jede Änderung steht mit altem und neuem Wortlaut im Bericht des Auftrags und im Logbuch. Die Aussage des Endsatzes wird nach ihrem Abgleich nicht mehr geändert, außer beim Wechsel auf `35 ≤ tensorRank K 3 2 7`. Keine eigenen Axiome, kein `native_decide`.
+
+**Lücken.** Eine Lücke ist ein mathematischer Befund: Eine Aussage des Gerüsts ist falsch, oder ein Schritt im Prosa-Beweis ihres Glieds folgt nicht. Schwierigkeiten mit Lean allein sind keine Lücke. Die Meldung steht mit Begründung in einer Datei. In der nächsten Runde bekommt ein Auftrag die Lücke zum Schließen oder Bestätigen. Geschlossen ist sie, wenn die betroffene Aussage, geändert oder nicht, ohne `sorry` bewiesen ist und der Endsatz im Gerüst weiter aus den Aussagen folgt.
+
+**Fortschritt nach Abbruchregel 2 in Stufe 6.** Als Fortschritt einer Runde zählt nur:
+
+- vor dem Gerüst: Bauplan, Aussagen-Datei, obere Schranke oder Gerüst liegen neu auf `stufe6`, Lean-Dateien bei grünem Lauf in Actions
+- ab dem Gerüst: Mindestens eine Aussage des Gerüsts ist neu vollständig bewiesen. Das heißt: Der Lauf in Actions auf `stufe6` ist grün, und der Axiom-Bericht zeigt für sie kein `sorryAx`
+- oder: Eine Lücke wird neu gemeldet oder geschlossen
+
+Jeder Runden-Eintrag im Logbuch nennt, wie viele Aussagen des Gerüsts noch `sorryAx` zeigen und wie viele nicht.
+
+**Prüfung.** Zwischenaussagen erhalten keinen eigenen Status und keinen eigenen Aussagen-Abgleich. Den Status geprüft erhält nur der Endsatz, nach 5.1. Sein Aussagen-Abgleich (ein Prüfer und ein Fremdmodell) findet statt, sobald die Aussagen-Datei steht, nicht erst am Ende. Am Ende laufen auf dem Merge-Commit von `main` Bau, Axiom-Bericht und Zweitlauf, dazu Comparator wie in Stufe 5 (`palomar/BELEGE.md`). Die Anforderungen aus `palomar/ANFORDERUNGEN.md` gelten für alle neuen Lean-Dateien von Anfang an. Kein Agent reicht ein. Über einen zweiten Eintrag bei Palomar entscheidet Justus nach der Stufe.
+
+**Fertig, wenn:** der Endsatz nach 5.1 geprüft ist; oder das Budget erschöpft ist; oder Abbruchregel 2 greift; oder eine gemeldete Lücke am Ende der zweiten Runde nach ihrer Meldung nicht geschlossen ist. In jedem Fall hält der Orchestrator an und berichtet.
+
+In Stufe 6 läuft kein unabhängiger Sucher. Fremdmodell: höchstens zwei Anfragen, nur für den Aussagen-Abgleich des Endsatzes. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier. Nichts aus Stufe 6 wird ohne Freigabe von Justus öffentlich als Ergebnis bezeichnet. `ergebnisse/` bleibt unverändert, die README nennt nur den Stand.
 
 ---
 
@@ -272,7 +312,7 @@ Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet 
 | 3 | 2, je bis zu 6 Subagenten, keine Fremdmodell-Anfrage |
 | 4 | 6, je bis zu 6 Subagenten, Fremdmodell nur nach 5.5 |
 | 5 | 6 (beide Spuren zusammen), je bis zu 6 Subagenten, höchstens 4 Fremdmodell-Anfragen (eine für den Abgleich in Spur P, drei in Spur K) |
-| 6 | 12, je bis zu 6 Subagenten, erst nach Startnachricht von Justus |
+| 6 | 12, je bis zu 6 Subagenten, höchstens 2 Fremdmodell-Anfragen (nur Aussagen-Abgleich des Endsatzes) |
 
 Die Zahlen sind Startwerte. Nur Justus ändert sie.
 
@@ -283,7 +323,7 @@ Die Zahlen sind Startwerte. Nur Justus ändert sie.
    - a) ein neues Artefakt mit Status geprüft, das eine Schranke des Zielformats ändert oder einen benannten Fall der Fallunterscheidung ausschließt
    - b) eine neue Behauptung dieser Art mit Status behauptet, die ein Prüfer und ein Fremdmodell unabhängig voneinander bestätigt haben. Sie muss bis zum Ende der übernächsten Runde Status geprüft haben. Sonst zählt sie nachträglich nicht, und der Zähler wird neu berechnet
 
-   In Stufe 5 gilt stattdessen die Fortschrittsregel aus Abschnitt 3.
+   In den Stufen 5 und 6 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3.
 
    Die Bestätigung eines schon bekannten Werts zählt nicht. Jeder Runden-Eintrag im Logbuch nennt den Zählerstand je Spur und, bei Fortschritt nach b), die Frist.
 
@@ -366,6 +406,7 @@ Testweise seit 25.11.2026: Der Orchestrator führt das Projekt ohne Rückfragen 
 - Rückfragen gehen an den Orchestrator, nicht an Justus
 - Commit-Betreffe und Titel von Pull Requests nennen Auftragsnummer und Gegenstand. Sie nennen keine Zählerstände, Fristen, Budgets, Statuswörter oder Urteile, weil Prüfer die Git-Historie sehen. Das gilt auch für den Orchestrator und seine Schreibhand
 - In Spur P der Stufe 5 ist der Sammelzweig `portierung` das Ziel der Pull Requests
+- In Stufe 6 ist der Sammelzweig `stufe6` das Ziel aller Pull Requests, die Dateien unter `lean/` oder Workflows ändern
 
 ### 11.2 Rechte des Orchestrators
 
@@ -397,11 +438,11 @@ Auch der Orchestrator darf nicht:
 - PROTOKOLL.md oder CLAUDE.md ändern
 - selbst beweisen oder prüfen (Abschnitte 4 und 5)
 - etwas veröffentlichen oder nach außen Kontakt aufnehmen (Abschnitt 9)
-- über Stufe 5 hinaus weiterarbeiten, in Stufe 5 einen neuen Beweisangriff beginnen oder bei einem Register etwas einreichen
+- über Stufe 6 hinaus weiterarbeiten, in Stufe 6 einen neuen Beweisangriff beginnen oder bei einem Register etwas einreichen
 
 Er hält an und berichtet an Justus, wenn:
 
 - eine Abbruchregel greift
-- das Fertig-Kriterium von Stufe 2, 3, 4 oder 5 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
+- das Fertig-Kriterium von Stufe 2, 3, 4, 5 oder 6 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
 - die Plattform eine nötige Aktion verweigert und es keinen Ausweg nach diesem Protokoll gibt
 - eine Regel dieses Protokolls geändert werden müsste, um weiterzukommen

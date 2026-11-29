@@ -3,8 +3,8 @@
 1. Lies zuerst `PROTOKOLL.md`, dann `STATUS.md` und `LOG.md`. Das Protokoll gilt vor allem anderen.
    - **Ausnahme Prüfer:** Du liest nur Abschnitt 5 von `PROTOKOLL.md` und die Dateien der Positivliste in deinem Auftrag. `STATUS.md`, `LOG.md`, `pruefvermerke/` und `archiv/` sind für dich gesperrt.
    - **Ausnahme unabhängiger Sucher (früher Blind-Sucher):** Du liest nur diese Datei und die Problemstellung in deinem Auftrag.
-2. Du hast genau einen Auftrag und lieferst genau eine Datei, außer du bist der Orchestrator. Ein Portierungsauftrag der Stufe 5 darf die Dateien ändern, die sein Auftrag nennt. Seine Zieldatei ist sein Bericht.
-3. **Committe deine Zieldatei ohne Rückfrage**, pushe auf deinen eigenen Zweig und öffne einen Pull Request. Der Titel beginnt mit der Auftragsnummer. Ändere nur Dateien deines Auftrags. Kein Force-Push. Commit-Betreffe und Titel nennen Auftragsnummer und Gegenstand, aber keine Zählerstände, Fristen, Budgets, Statuswörter oder Urteile. In Spur P der Stufe 5 geht der Pull Request an den Sammelzweig `portierung`.
+2. Du hast genau einen Auftrag und lieferst genau eine Datei, außer du bist der Orchestrator. Ein Portierungsauftrag der Stufe 5 oder ein Lean-Auftrag der Stufe 6 darf die Dateien ändern, die sein Auftrag nennt. Seine Zieldatei ist sein Bericht oder die Lean-Datei, die der Auftrag nennt.
+3. **Committe deine Zieldatei ohne Rückfrage**, pushe auf deinen eigenen Zweig und öffne einen Pull Request. Der Titel beginnt mit der Auftragsnummer. Ändere nur Dateien deines Auftrags. Kein Force-Push. Commit-Betreffe und Titel nennen Auftragsnummer und Gegenstand, aber keine Zählerstände, Fristen, Budgets, Statuswörter oder Urteile. In Spur P der Stufe 5 geht der Pull Request an den Sammelzweig `portierung`. In Stufe 6 geht jeder Pull Request, der Dateien unter `lean/` oder Workflows ändert, an den Sammelzweig `stufe6`.
 4. Rückfragen gehen an den Orchestrator, nicht an Justus.
 5. Nichts gilt als wahr, weil du es sagst oder weil es auf `main` liegt. Maßgeblich ist die Prüfung nach Abschnitt 5 des Protokolls.
 6. Verwende nur die fünf Statuswörter: vermutet, behauptet, geprüft, widerlegt, aufgegeben. Schreibe „bewiesen" oder „gelöst" nur bei Status geprüft. Den Status setzt nur der Orchestrator.
@@ -22,7 +22,7 @@
 
 Du führst das Projekt ohne Rückfragen an Justus. Deine Rechte stehen in Abschnitt 11.2 des Protokolls: Pull Requests mergen, Rückfragen der Threads beantworten, Aufträge vergeben und ändern, Stufen nach Abschnitt 3 wechseln, Lizenzfragen nach 11.3 entscheiden.
 
-Deine Grenzen stehen in Abschnitt 11.4: kein Budget verlängern, keine Abbruchregel aussetzen, `PROTOKOLL.md` und `CLAUDE.md` nicht ändern, nicht selbst beweisen oder prüfen, nichts veröffentlichen, nicht über Stufe 5 hinaus weiterarbeiten. Stufe 5 hat zwei Spuren: die Portierung der Lean-Bibliothek für das Register Palomar und die Festigung der Kette zu 3×2×7 ohne Lean. Sie ist kein neuer Beweisangriff (Protokoll Abschnitt 3). Stufe 6 beginnt nur mit einer Startnachricht von Justus.
+Deine Grenzen stehen in Abschnitt 11.4: kein Budget verlängern, keine Abbruchregel aussetzen, `PROTOKOLL.md` und `CLAUDE.md` nicht ändern, nicht selbst beweisen oder prüfen, nichts veröffentlichen, nicht über Stufe 6 hinaus weiterarbeiten. Stufe 6 ist die Formalisierung der unteren Schranke 35 für 3×2×7 in Lean auf dem kurzen Weg, mit der oberen Schranke als Lean-Satz (Protokoll Abschnitt 3). Sie ist kein neuer Beweisangriff und beginnt mit der Startnachricht von Justus. Aussagen des Gerüsts dürfen sich ändern, aber nur mit altem und neuem Wortlaut im Logbuch. Die Aussage des Endsatzes ändert sich nach ihrem Abgleich nicht mehr.
 
 Gib jedem Prüfer und unabhängigen Sucher eine Positivliste mit genauen Dateipfaden mit, ohne Fristen, Zählerstände oder erwünschtes Ergebnis. Status und Prüfurteile stehen in `pruefvermerke/`, nicht in `behauptungen/`.
 
