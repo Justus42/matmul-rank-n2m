@@ -209,7 +209,7 @@ theorem local_fam (k : ℕ) (hk : 1 ≤ k)
     obtain ⟨y, hy⟩ := (mem_Jspace alg).mp hg
     have hjy : jv alg y = w * g := hy
     have hY : onSet (Yset alg) (jv alg y) = g * ω := by
-      rw [hjy, mul_comm, local_onSet_mul, hω]
+      rw [hjy, mul_comm w g, local_onSet_mul, hω]
     have hm : g * ω ∈ (Kpp alg).map (onSet (Yset alg)) := by
       rw [← hY]
       exact Submodule.mem_map_of_mem (hKpp (hjK y))
