@@ -1,12 +1,12 @@
 # Status
 
-Zuletzt geändert: 29.11.2026, Start von Stufe 7 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
+Zuletzt geändert: 29.11.2026, Abschluss von Stufe 7 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
 
 Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der Runden gehören ins Logbuch.
 
 ## Stand
 
-- **Stufe 7 läuft** (Protokoll 0.9, Abschnitt 3: Erkundung, 3 Runden), gestartet von Justus am 29.11.2026 um 13:58 UTC. Literaturwache S7-LW geliefert (PR 216, `lit/WACHE.md`). Runde 1 abgeschlossen (S7-01 bis S7-04, Berichte unter `erkundung/`). Runde 2 abgeschlossen (S7-05 bis S7-08). Runde 3, die letzte des Budgets, läuft seit etwa 14:31 UTC: S7-09 schreibt die Einschätzung `erkundung/s7-einschaetzung.md`. Prüfer außerhalb der Runden zu Pull Request 215 geliefert (S7-P1, `palomar/nacharbeit/n-08-bericht.md`)
+- **Stufe 7 ist beendet** (Fertig-Kriterium erfüllt: Einschätzung `erkundung/s7-einschaetzung.md` liegt vor, PR 226; zugleich Budget von drei Runden verbraucht). Der Orchestrator hält an. Gestartet von Justus am 29.11.2026 um 13:58 UTC. Verbrauch: 11 Subagenten (Literaturwache 1, Runden 4, 4 und 1, Prüfer S7-P1 außerhalb der Runden), keine Fremdmodell-Anfrage aus dem Projekt, etwa 41 Minuten. Die Einschätzung empfiehlt „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5, Zielaussage 24k + 11 ≤ R_K(⟨3,2,5k+2⟩); nichts davon hat einen Status, alles ist ungeprüft
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
 - Protokoll: Version 0.9
 - Lean-Stand auf `main`: Merge von `stufe6` bei 2b72fe7 (Bau, Zweitlauf und Comparator dort gelaufen, siehe `palomar/BELEGE-327.md`)
@@ -37,9 +37,10 @@ Aus dem Abschluss von Stufe 6, im Wortlaut:
 
 Aus Stufe 7:
 
-8. Pull Request 215 (`lean/palomar327/formalization.yaml`): Der Prüfer S7-P1 empfiehlt sechs Korrekturen am Wortlaut, mit englischen Vorschlägen in `palomar/nacharbeit/n-08-bericht.md` Abschnitt 5 (R11, R2, P15, R7, Q4, R8). Literatur, Neuheit, Modellnamen und Angaben aus dem Logbuch hat er nicht nachgesehen. Die yaml und der Pull Request sind unverändert; über Korrekturen und Merge entscheidet Justus.
+8. Pull Request 215 am 29.11.2026 um 14:39 UTC gemergt (`dcde45b`, Kopf `c703418`); die gemergte Fassung der yaml hat im Projekt niemand gelesen; ob die Korrekturen aus n-08 drin sind und ob noch ein Prüfer liest, entscheidet Justus. Der Orchestrator hat keinen Auftrag vergeben, PR 215 zu ändern oder zu mergen; die Commits 25ec6fc und c703418, die genannte Lesung durch Gemini und der Merge stammen nicht aus dem Projekt (vermutlich aus dem Chat außerhalb des Projekts, in dem der Entwurf entstand). Der Bericht n-08 bezieht sich auf 866ea29 und deckt die gemergte Fassung nicht. Mit dem Merge liegen auch `README.md` und `ergebnisse/rang-327.md` auf `main`.
 9. Freigabeliste: `mathnet.ru`, `www.mathnet.ru` und `geodesic.mathdoc.fr` weist der Proxy mit 403 ab (S7-05). Nicht gelesen wurden deshalb Burichenko 2024 (Diskretn. Mat., dm1804), Alekseev 2015 (cheb433), Alekseev–Smirnov 2013 (spm47) und uzku1262. Die Freigabeliste ändert nur Justus.
 10. `PROTOKOLL.md` Abschnitt 3, Stufe 7, Frage 3 nennt „ein Prüfprogramm aus `verfahren/`“; die Prüfprogramme liegen unter `pruefer/` (Hinweis aus S7-07). Benutzt wurden die beiden unter `pruefer/`.
+11. Entscheidung über einen Angriff nach der Einschätzung `erkundung/s7-einschaetzung.md` (Empfehlung „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5; ungeprüft).
 
 ## Offene Kleinigkeiten
 

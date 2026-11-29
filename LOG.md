@@ -134,3 +134,26 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 
 - S7-09 schreibt aus den acht Berichten S7-01 bis S7-08 die Einschätzung `erkundung/s7-einschaetzung.md` mit Empfehlung nach Abschnitt 3. Die Empfehlung ist nicht vorgegeben.
 - Mit ihrer Lieferung ist das Fertig-Kriterium der Stufe erfüllt. Dann hält der Orchestrator an.
+
+## 29.11.2026 · Stufe 7, Runde 3 und Abschluss der Stufe (Schreibhand, aus Git, Bericht und Meldung des Orchestrators)
+
+**Runde 3: geliefert** (Erkundung, ohne Status nach Abschnitt 3)
+
+- S7-09: `erkundung/s7-einschaetzung.md` (244 Zeilen), Rechenbelege `erkundung/s7-09/` (4 Dateien), Pull Request 226. Zwischen-Commits `7c88855` (14:31:30 UTC, Gerüst), `cdd38af` (14:35:24 UTC, Hilfsrechnungen), `1fc32f7` (14:38:55 UTC), Merge `55b3fba` (14:39:24 UTC). Von der Schreibhand am Diff nachgesehen: `git diff --stat e5edff8 55b3fba` zeigt 5 Dateien, alle unter `erkundung/`.
+- Empfehlung im Wortlaut (Abschnitt 1): „**Angriff lohnt.**“, beschränkt auf m ≡ 2 modulo 5. Zielaussage (Abschnitt 5) im Wortlaut: „24k + 11 ≤ R_K(⟨3,2,5k+2⟩) für jeden Körper K und jedes k ≥ 1“, zuerst R(⟨3,2,12⟩) ≥ 59. Erstes neu zu beweisendes Glied laut Orchestrator: dim K″ + 3·dim J ≤ 3·dim K′ + dim f_0(N). Gegenprobe (Abschnitt 7): ein Verfahren der Länge 24k + 10 für ⟨3,2,5k+2⟩, zuerst der Länge 58 für ⟨3,2,12⟩, in einem öffentlichen Katalog. Vorbehalte stehen in Abschnitt 4 der Datei, darunter wörtlich „Alles ist ungeprüft.“ Nichts davon hat einen Status.
+- Verbrauch Runde 3: ein Subagent, keine Fremdmodell-Anfrage. Dauer aus Git: Vergabe etwa 14:31 UTC (Angabe des Orchestrators), Merge 14:39:24 UTC, also etwa 8 Minuten.
+
+**Feststellung ohne Wertung: Pull Request 215 ist gemergt**
+
+- Merge `dcde45b` um 14:39:45 UTC (Autor Konto Justus42, Committer GitHub). Über dieses Konto laufen alle Merges, auch die der Threads; wer den Merge ausgelöst hat, ist aus Git nicht erkennbar.
+- Gemergt wurde der Kopf `c703418`, nicht `866ea29`. Seit dem Bericht n-08 kamen auf den Zweig `palomar-327-metadaten`: `86b7b9f` (Merge von `main`) und `25ec6fc` (14:13:43 UTC, Autor „Claude“, Betreff „Entwurf zu 3x2x7: Anmerkungen aus N-08 und einer Lesung durch Gemini eingearbeitet“), dann `fdc0b56` (Merge von `main`) und `c703418` (14:29:46 UTC, Autor „Claude“, Betreff „Entwurf zu 3x2x7: Index vereinheitlicht, Lean-Namen ausgeschrieben“).
+- Der Merge bringt auf `main`: `lean/palomar327/formalization.yaml` (200 Zeilen), `ergebnisse/rang-327.md` (77 Zeilen), `README.md` (16 Zeilen geändert). Die yaml weicht in 53 Zeilen von der Fassung `866ea29` ab, die S7-P1 gelesen hat.
+- Zusatz des Orchestrators im Wortlaut: „Der Orchestrator hat keinen Auftrag vergeben, PR 215 zu ändern oder zu mergen; die Commits 25ec6fc und c703418, die genannte Lesung durch Gemini und der Merge stammen nicht aus dem Projekt (vermutlich aus dem Chat außerhalb des Projekts, in dem der Entwurf entstand). Der Bericht n-08 bezieht sich auf 866ea29 und deckt die gemergte Fassung nicht.“
+- Die Lesung durch Gemini ist im Projekt nicht vergeben und zählt nicht zum Verbrauch der Stufe.
+
+**Abschluss Stufe 7**
+
+- Das Fertig-Kriterium nach Abschnitt 3 ist erfüllt: Die Einschätzung `erkundung/s7-einschaetzung.md` liegt vor. Zugleich ist das Budget von drei Runden verbraucht.
+- Verbrauch der Stufe: Literaturwache 1 Subagent, Runde 1 vier, Runde 2 vier, Runde 3 einer, dazu der eine Prüfer außerhalb der Runden (S7-P1), zusammen 11 Subagenten. Keine Fremdmodell-Anfrage aus dem Projekt. Dauer aus Git: Startnachricht 13:58:07 UTC bis Merge von S7-09 14:39:24 UTC, etwa 41 Minuten.
+- Der Orchestrator hält an (Abschnitt 11.4: kein Beweisangriff, nicht über Stufe 7 hinaus) und berichtet Justus in fünf Sätzen.
+- Offene Punkte für Justus: Entscheidung über einen Angriff nach der Einschätzung; Pull Request 215 gemergt ohne Prüfung der gemergten Fassung (Bericht n-08 deckt nur `866ea29`); gesperrte Domains `mathnet.ru`, `www.mathnet.ru`, `geodesic.mathdoc.fr`; Wortlaut „`verfahren/`“ gegen `pruefer/` in `PROTOKOLL.md` Abschnitt 3, Stufe 7, Frage 3.
