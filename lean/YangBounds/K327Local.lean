@@ -22,7 +22,7 @@ G-20 (`operators`). Two simplifications against the prose, both without new cont
 
 * The prose inverts the bijection `K′ → K″|_Y`. Here only its injectivity is used (from
   `K′ ∩ K^Ω = 0` and `Y ∪ Ω = {1, …, 34}`): the evaluation `x ↦ x(z)` on `K′` factors through
-  the restriction to `Y` by a linear form `η` on all of `K^34` (`exists_eta`). So
+  the restriction to `Y` by a linear form `η` on all of `K^34` (`local_exists_eta`). So
   `dim K′ = 13` and `dim K″|_Y = 13` are not needed.
 * The polynomials `G ∈ P_2` enter only through the vectors `G(a_1, a_2)`, namely `1`, `ℓ*` and
   `ℓ*²`; `w·G ∈ J` comes from `w·P_2 ⊆ J`.
@@ -42,13 +42,14 @@ section Helpers
 variable {r : ℕ}
 
 /-- Restriction to `X` commutes with multiplication by a vector. -/
-theorem onSet_mul (X : Finset (Fin r)) (a v : Fin r → K) :
+theorem local_onSet_mul (X : Finset (Fin r)) (a v : Fin r → K) :
     onSet X (a * v) = a * onSet X v := by
   funext t
   by_cases h : t ∈ X <;> simp [onSet_apply, h]
 
 /-- If `c` vanishes on `X`, then `(c·v)|_X = 0`. -/
-theorem onSet_mul_eq_zero (X : Finset (Fin r)) (c v : Fin r → K) (hc : ∀ t ∈ X, c t = 0) :
+theorem local_onSet_mul_eq_zero (X : Finset (Fin r)) (c v : Fin r → K)
+    (hc : ∀ t ∈ X, c t = 0) :
     onSet X (c * v) = 0 := by
   funext t
   by_cases h : t ∈ X
@@ -56,13 +57,13 @@ theorem onSet_mul_eq_zero (X : Finset (Fin r)) (c v : Fin r → K) (hc : ∀ t �
   · simp [onSet_apply, h]
 
 /-- The constant polynomial evaluated at the `a`-points. -/
-theorem ev_C' {T : Type*} (a₁ a₂ : T → K) (c : K) : ev a₁ a₂ (C c) = fun _ => c := by
+theorem local_ev_C {T : Type*} (a₁ a₂ : T → K) (c : K) : ev a₁ a₂ (C c) = fun _ => c := by
   funext t
   simp [ev]
 
 /-- If the restriction to `Y` is injective on `M`, then evaluation at `z` on `M` factors through
 the restriction: there is a linear form `η` with `x(z) = η(x|_Y)` for all `x ∈ M`. -/
-theorem exists_eta (M : Submodule K (Fin r → K)) (Y : Finset (Fin r))
+theorem local_exists_eta (M : Submodule K (Fin r → K)) (Y : Finset (Fin r))
     (hinj : ∀ x ∈ M, onSet Y x = 0 → x = 0) (z : Fin r) :
     ∃ η : (Fin r → K) →ₗ[K] K, ∀ x ∈ M, x z = η (onSet Y x) := by
   have hR : LinearMap.ker ((onSet Y).comp M.subtype) = ⊥ := by
@@ -111,7 +112,7 @@ theorem local_contradiction (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled al
     · exact h
     · exact absurd h ht
   /- The extension map: `x(z) = η(x|_Y)` for `x ∈ K′` (injectivity from (G3)). -/
-  obtain ⟨η, hη⟩ := exists_eta (Kprime alg) (Yset alg) (fun x hx h0 => by
+  obtain ⟨η, hη⟩ := local_exists_eta (Kprime alg) (Yset alg) (fun x hx h0 => by
     refine (Submodule.disjoint_def.mp hdisj) x hx ?_
     rw [mem_KOn]
     intro t ht
@@ -141,7 +142,7 @@ theorem local_contradiction (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled al
   have hℓ : ∀ t, ℓ t = ε₁ * (aVec alg 1 t - aVec alg 1 z) + ε₂ * (aVec alg 2 t - aVec alg 2 z) := by
     intro t
     rw [hℓdef, hLdef]
-    simp only [map_add, map_mul, map_sub, ev_X0, ev_X1, ev_C', Pi.add_apply, Pi.mul_apply,
+    simp only [map_add, map_mul, map_sub, ev_X0, ev_X1, local_ev_C, Pi.add_apply, Pi.mul_apply,
       Pi.sub_apply]
   have hℓz : ℓ z = 0 := by
     rw [hℓ]
@@ -196,7 +197,7 @@ theorem local_contradiction (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled al
       intro i hi hc
       have hres : onSet (Yset alg) (cVec alg i * jv alg y - aVec alg i * kappa alg y) =
           aVec alg i * τ jY := by
-        rw [map_sub, onSet_mul_eq_zero _ _ _ hc, onSet_mul, ho1]
+        rw [map_sub, local_onSet_mul_eq_zero _ _ _ hc, local_onSet_mul, ho1]
         ring
       have hx := hη _ (hC i hi y)
       rw [hres] at hx
@@ -219,7 +220,8 @@ theorem local_contradiction (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled al
         unfold cVec
         ring
       have hres : onSet (Yset alg) (bVec alg i * piv alg y) = -(aVec alg i * ν jY) := by
-        rw [hb, add_mul, map_add, onSet_mul_eq_zero _ _ _ hc, mul_assoc, onSet_mul, ho2]
+        rw [hb, add_mul, map_add, local_onSet_mul_eq_zero _ _ _ hc, mul_assoc, local_onSet_mul,
+          ho2]
         ring
       have hbz : bVec alg i z = cVec alg i z + aVec alg i z * bVec alg 0 z := by
         rw [hb, Pi.add_apply, Pi.mul_apply]
@@ -250,7 +252,7 @@ theorem local_contradiction (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled al
     obtain ⟨y, hy⟩ := (mem_Jspace alg).mp hg
     have hjy : jv alg y = w * g := hy
     have hY : onSet (Yset alg) (jv alg y) = g * ω := by
-      rw [hjy, mul_comm, onSet_mul, hω]
+      rw [hjy, mul_comm, local_onSet_mul, hω]
     have hm : g * ω ∈ (Kpp alg).map (onSet (Yset alg)) := by
       rw [← hY]
       exact Submodule.mem_map_of_mem (hKpp (hjK y))
