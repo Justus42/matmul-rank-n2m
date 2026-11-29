@@ -6,7 +6,7 @@ Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der 
 
 ## Stand
 
-- **Stufe 7 läuft** (Protokoll 0.9, Abschnitt 3: Erkundung, 3 Runden), gestartet von Justus am 29.11.2026 um 13:58 UTC. Literaturwache S7-LW geliefert (PR 216, `lit/WACHE.md`). Runde 1 läuft seit etwa 14:06 UTC (S7-01 bis S7-04). Prüfer außerhalb der Runden zu Pull Request 215 geliefert (S7-P1, `palomar/nacharbeit/n-08-bericht.md`)
+- **Stufe 7 läuft** (Protokoll 0.9, Abschnitt 3: Erkundung, 3 Runden), gestartet von Justus am 29.11.2026 um 13:58 UTC. Literaturwache S7-LW geliefert (PR 216, `lit/WACHE.md`). Runde 1 abgeschlossen (S7-01 bis S7-04, Berichte unter `erkundung/`). Runde 2 läuft seit etwa 14:21 UTC (S7-05 bis S7-08). Runde 3 ist für die Einschätzung `erkundung/s7-einschaetzung.md` vorgesehen. Prüfer außerhalb der Runden zu Pull Request 215 geliefert (S7-P1, `palomar/nacharbeit/n-08-bericht.md`)
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
 - Protokoll: Version 0.9
 - Lean-Stand auf `main`: Merge von `stufe6` bei 2b72fe7 (Bau, Zweitlauf und Comparator dort gelaufen, siehe `palomar/BELEGE-327.md`)
