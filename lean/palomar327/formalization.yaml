@@ -24,8 +24,8 @@ project:
   name: "The tensor rank of 3x2x7 matrix multiplication is 35 over every field"
   description: >-
     For a field K, the tensor rank R_K(<n,l,m>) is the least number r of products in a bilinear
-    algorithm A*B = sum_{k<r} alpha_k(A) beta_k(B) C_k for the product of an n x l and an
-    l x m matrix over K (alpha_k, beta_k linear forms, C_k fixed matrices). This entry proves
+    algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for the product of an n x l and an
+    l x m matrix over K (alpha_t, beta_t linear forms, C_t fixed matrices). This entry proves
     in Lean 4 with Mathlib that R_K(<3,2,7>) = 35 for every field K, with no assumption on the
     characteristic, finiteness or algebraic closedness of K. The upper bound 35 is the value
     for p = 3, n = 7 of the formula ceil((3pn + max(n,p))/2) of Hopcroft and Kerr (Cornell
@@ -48,14 +48,14 @@ project:
     that satisfies Yang's normalisation, has alpha_t(e_00) = 1 for every t (e_ij the matrix
     units), and has the following fibre property: two indices t, t'
     with the same point (alpha_t(e_10), alpha_t(e_20)) have equal forms alpha_t, alpha_t', or
-    both forms have rank 1 as 3 x 2 matrices (theorem `frame`). No such decomposition exists
-    over any field (theorem `kern`): the equality case fixes the ranks of Yang's maps L and H
+    both forms have rank 1 as 3 x 2 matrices (Lean theorem `YangBounds.K327.frame`). No such decomposition exists
+    over any field (Lean theorem `YangBounds.K327.kern`): the equality case fixes the ranks of Yang's maps L and H
     (6 and 4) and gives a three-dimensional space N and a one-dimensional space S, hence a
     distinguished vector w in K^34. The kernel K' of the map x -> sum_t x_t C_t (dimension 13) and
     K'' = K' + a_1 K' + a_2 K' (dimension 21; entrywise products in K^34, with
     a_i = (alpha_t(e_i0))_t) are described
     through w and polynomials of bounded degree in a_1, a_2, in two cases according to the
-    dimension (6 or 5) of w times the polynomials of degree at most 2; in both cases K'' is a
+    dimension (6 or 5) of w times the polynomials in a_1, a_2 of degree at most 2; in both cases K'' is a
     module over the polynomial functions in a_1, a_2. Decomposing K'' along the fibres of
     t -> (a_1(t), a_2(t)) shows that exactly 26 of the forms alpha_t have rank 1 and 8 have
     rank 2, and that w is nonzero at every index of rank 2. A local computation with the Brent
