@@ -150,7 +150,11 @@ FINAL_327 = [
 # same kind of deliberate hole and is treated the same way; its Solution is
 # MatMulRank/Solution327.lean. Every other `sorry` (in particular those of the skeleton) is
 # counted and listed as open.
-CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean"]
+# S8-04: the statement file for the family <3,2,5k+2> (MatMulRank/ChallengeFamily.lean) has
+# the same kind of deliberate hole and is treated the same way; it has no Solution module and
+# no comparator configuration.
+CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
+                   "MatMulRank/ChallengeFamily.lean"]
 SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327"]
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 
