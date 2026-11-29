@@ -5,6 +5,9 @@ Zuletzt geändert: 29.11.2026 (Stufe 6 gestartet von Justus, 08:21:36 UTC; Proto
 ## Aktuelle Stufe
 
 **Stufe 6: 3×2×7 in Lean** (Protokoll 0.8, 45a9c02, Abschnitt 3): **läuft.** Von Justus gestartet am 29.11.2026, 08:21:36 UTC (Wortlaut im Logbuch); Version 0.8 vom Orchestrator bestätigt. Budget: 12 Runden, je bis zu 6 Subagenten, höchstens 2 Fremdmodell-Anfragen (nur Aussagen-Abgleich des Endsatzes). Ziel: `tensorRank K 3 2 7 = 35` (ersatzweise `35 ≤ tensorRank K 3 2 7`) auf dem kurzen Weg, Sammelzweig `stufe6`. Reihenfolge: Literaturwache S6-LW (vergeben etwa 08:27 UTC, `lit/WACHE.md`, PR an `main`), dann Runde 1 (noch nicht vergeben). Lesart: kein Auftrag der Stufe vor dem Ergebnis der Literaturwache; Anlegen von `stufe6` ist Vorbereitung des Orchestrators, kein Auftrag einer Runde. Verbrauch: 0 von 12 Runden, Fremdmodell 0 von 2
+- Sammelzweig `stufe6` aus `main` bei 1467f4b, Workflows ergänzt (PR #181, Merge 2ea5e01 auf `stufe6`); `lean-project.yml` auf `stufe6` grün (Job 141282174214), `zweitlauf-b016.yml` grün, `zweitlauf.yml` Lauf 46242476081 läuft
+- Literaturwache S6-LW geliefert (PR #182, Merge 5d5bff8): nichts, was den Rang von ⟨3,2,7⟩ bestimmt, 35 als untere Schranke zeigt oder ein Verfahren mit 34 angibt; Abbruchregel 3 greift nicht. Palomar (403 am Proxy) und ECCC nicht gesichtet; Lesart: Wache ausgeführt, Punkt Palomar ungeprüft, Justus gemeldet 08:28 UTC
+- **Runde 1 von 12 vergeben etwa 08:29 UTC:** S6-01 Bauplan (`lean/prosa/s6_327_bauplan.md`), S6-02 Aussagen-Datei (`lean/MatMulRank/Challenge327.lean`), S6-03 obere Schranke 35 (`lean/YangBounds/Upper3x2x7.lean`), PRs an `stufe6`. 3 Subagenten, kein Fremdmodell. Aussagen-Abgleich des Endsatzes nach dem Merge von S6-02
 
 ### Stufe 5 (beendet)
 

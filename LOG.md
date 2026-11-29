@@ -3440,3 +3440,25 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - Zweig `stufe6` angelegt am 29.11.2026 um etwa 08:24 UTC aus `main` bei **1467f4b1d6a27f9fd836f3bfaa79b7668c8cbd09** (Logbuch-Commit „Start Stufe 6“; Inhalt unter `lean/` und `.github/` gleich 45a9c02). GitHub hat den Push angenommen.
 - Workflows nach dem Muster von `portierung` (c364523, 3226b86): PR #181 an `stufe6`, Commit eb2f712 (08:24:23 UTC), Merge **2ea5e016f3dc7273a8065c15f9b7e5e609562a8e** auf `stufe6`. `lean-project.yml` und `zweitlauf-b016.yml`: `push` auf `[main, portierung, stufe6]`; `zweitlauf.yml`: `push` auf `[portierung, stufe6]` mit Pfaden `zweitlauf.yml` und `lean/**`, dazu eine Kommentarzeile. `pull_request` hat in allen drei Workflows keinen Zweigfilter. Keine Änderung unter `lean/`. `main` nicht geändert.
 - Auf `stufe6` gestartet (push auf 2ea5e01, 08:24:48 UTC): `lean-project.yml` Lauf 46242476069, `zweitlauf.yml` Lauf 46242476081, `zweitlauf-b016.yml` Lauf 46242476091. Ergebnisse trägt die Schreibhand nach.
+
+**Stufe 6, Läufe auf `stufe6` nach PR #181 (Schreibhand, aus Job-Logs)**
+
+- `lean-project.yml` (push auf 2ea5e01): Lauf 46242476069, Job 141282174214, success (08:24:51–08:27:47 UTC). Log: „shared definitions and imports identical“, „Build completed successfully (4271 jobs).“, „SORRY: 0“ zweimal, „INTENDED: 1 … (MatMulRank/Challenge.lean)“, 65 Zeilen `AXIOM-RESULT` alle `propext, Classical.choice, Quot.sound`, „TOTAL: STANDARD=65“.
+- `zweitlauf-b016.yml` (push auf 2ea5e01): Lauf 46242476091, Job 141282174340, success (08:24:51–08:27:40 UTC); Log von der Schreibhand nicht gelesen.
+- `zweitlauf.yml` (push auf 2ea5e01): Lauf 46242476081, um 08:30 UTC noch in Arbeit. Ergebnis folgt.
+
+## 29.11.2026 · Stufe 6: Literaturwache S6-LW geliefert (Schreibhand, aus Git und `lit/WACHE.md`)
+
+- PR #182, Zwischen-Commits a86a91c (08:23:09 UTC, Kopf, Zweig von 45a9c02), 4ee4731 (08:26:41 UTC, Suchprotokoll), c01467c (08:26:55 UTC, Ergebnis und Erreichbarkeit); Merge **5d5bff82775730e5c822f6be74feb7bdc2416f24** (08:27:27 UTC). Nur `lit/WACHE.md` (97 Zeilen). Dauer nach Git etwa 4 Minuten. Hinweis ohne Wertung: Der erste Commit (08:23:09 UTC) liegt vor der im Start-Eintrag genannten Vergabe „etwa 08:27 UTC“ und vor dem Logbuch-Commit 1467f4b (08:24:03 UTC).
+- Ergebnis laut Eintrag: kein Beweis von R(⟨3,2,7⟩) ≥ 35 in irgendeiner Permutation, kein Verfahren mit 34 Multiplikationen, keine Bestimmung des Rangs. Versionslisten 2609.14393 (v3 vom 12.10.2026) und 2609.22054 (v1) unverändert; mm325_proof `759cf4a8` und openai/math `3344da59` unverändert; cs.CC seit der Liste vom 26.11.2026 keine neue Tagesliste, API-Suchen ohne neuen Treffer zu ⟨n,2,m⟩; FMM-Lille 2x3x7 unverändert (⟨2×3×7:35⟩). solven-eu/matmulcatalog neuer Kopf `4a63ff16`.
+- Nicht erreichbar: `palomar-registry.org`, `www.palomar-registry.org`, `data.palomar-registry.org` („HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)“), kein Umweg genommen. ECCC nicht gesichtet (ohne Browser-Kennung `000`, mit Browser-Kennung von der Freigabeprüfung abgelehnt). MathOverflow, Semantic Scholar nicht abgefragt.
+- Orchestrator: Abbruchregel 3 greift nicht. Lesart (strengere): Die Wache gilt als ausgeführt mit dem Vermerk, dass der Punkt Palomar aus Abschnitt 7 ungeprüft ist; Justus im Projektchat gemeldet (08:28 UTC), die Freigabe der Domains liegt bei ihm. Die Stufe läuft weiter, weil keine Abbruchregel berührt ist.
+
+## 29.11.2026 · Stufe 6, Runde 1 von 12 vergeben (Orchestrator)
+
+- Vergeben etwa 08:29 UTC, 3 Subagenten, kein Fremdmodell, kein Prüfer, alle Pull Requests an `stufe6`:
+  - S6-01 Bauplan, Zieldatei `lean/prosa/s6_327_bauplan.md`
+  - S6-02 Aussagen-Datei, Zieldatei `lean/MatMulRank/Challenge327.lean`
+  - S6-03 obere Schranke 35 als Lean-Satz, Zieldatei `lean/YangBounds/Upper3x2x7.lean`
+- Lesart (Orchestrator): Die drei Aufträge hängen nicht voneinander ab; der Bauplan beschreibt Aussagen-Datei und obere Schranke nur, soweit das Gerüst sie braucht. Der Aussagen-Abgleich des Endsatzes (ein Prüfer und ein Fremdmodell) folgt in der Runde nach dem Merge von S6-02. Das Gerüst folgt erst nach dem Bauplan.
+- Aussagen des Gerüsts mit `sorryAx`: noch keine (kein Gerüst).
