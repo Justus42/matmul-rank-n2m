@@ -23,7 +23,9 @@ For every file and seed it prints one JSON line with
       dim K^r vs dim(K'' + b0 K')   (G-06),
       per fibre xi: |T_xi|, d_xi = dim chi_xi K'', rank type of the fibre,
       dim(K'' cap K^Omega), dim Theta(J^3_0), dim(Theta + K'),
-      whether K'' = K' (+) Theta(J^3_0).
+      whether K'' = K' (+) Theta(J^3_0),
+      dim K''|_Y (restriction to Y) and eps = dim K''|_Y - dim K',
+      D_Y = sum over fibres in Y of (2 d_xi - |T_xi|).
 The normal form is built exactly as in hk_invarianten.analyse (same random
 generator, same consumption), so both parts refer to the same (S, T).
 """
@@ -144,6 +146,8 @@ def extra(path, seed):
         fibres.append(dict(size=len(ts), d=d_xi, typ=typ, alpha_equal=same_alpha,
                            b0_const=b0_const))
     fibres.sort(key=lambda f: (f["typ"], -f["size"], f["d"]))
+    KY = [[v[t] if t in Y else 0 for t in range(r)] for v in Kpp]
+    dimKY = hk.dim(KY)
     om_fib = [f for f in fibres if "O" in f["typ"]]
     y_fib = [f for f in fibres if f["typ"] == "Y"]
     return dict(
@@ -157,6 +161,8 @@ def extra(path, seed):
         sum_d_Omega_fibres=sum(f["d"] for f in om_fib),
         Y_fibres_bad=[(f["size"], f["d"]) for f in y_fib if f["size"] != 2 * f["d"]],
         sum_d_Y_fibres=sum(f["d"] for f in y_fib),
+        dim_KY=dimKY, eps=dimKY - len(Kp),
+        D_Y=sum(2 * f["d"] - f["size"] for f in y_fib),
         bound_Omega_upper=6 * m - r + 2 * (len(Kpp) - 3 * m),
     )
 
@@ -164,7 +170,7 @@ def extra(path, seed):
 COMPACT = ["file", "m", "r", "profile_Q", "excess", "SN2", "FE", "rkL", "dimQ", "dimS",
            "dimKpp", "delta", "Kpp_A_module", "Theta_in_Kpp", "dimTheta", "Om",
            "Kpp_eq_Kp_plus_KOmega", "Kpp_eq_Kp_plus_Theta", "G06_Kr_eq_Kpp_plus_b0Kp",
-           "Y_fibres_bad", "dimW2"]
+           "Y_fibres_bad", "dim_Kpp_cap_KOmega", "dim_KY", "eps", "D_Y", "dimW2"]
 
 
 def main():
@@ -180,7 +186,12 @@ def main():
             if d["rank"] != 5 * d["m"] or fname.endswith("-e2.json"):
                 continue
             path = os.path.join(outdir, fname)
-            res = hk.analyse(path, random.Random(s))
+            try:
+                res = hk.analyse(path, random.Random(s))
+            except ValueError:
+                # hk_invarianten reads integer coefficients only
+                print(json.dumps({"file": fname, "uebersprungen": "nicht ganzzahlig"}), flush=True)
+                continue
             res.update(extra(path, s))
             print(json.dumps({k: res[k] for k in COMPACT}), flush=True)
         return
