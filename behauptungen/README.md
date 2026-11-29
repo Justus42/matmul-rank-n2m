@@ -51,3 +51,4 @@ Eine Datei pro Behauptung, benannt `B-xxx.md`. Eine Behauptungsdatei enthält nu
 | B-033 | Kette zu R(⟨3,2,7⟩) ≥ 35 als ein Beweis, Glieder K-1 bis K-41 (S5-01, Spur K) |
 | B-034 | R(⟨4,2,4⟩) = 26 über jedem Körper, Lean `Gleich444.rank_four_two_four_eq_26`, Aussage der Palomar-Challenge (S5-17, Spur P) |
 | B-035 | R(⟨3,2,7⟩) = 35 über jedem Körper, Lean `MatMulRank.rank_three_two_seven_eq_35` zur Aussagen-Datei `Challenge327.lean` (Stufe 6, S6-01 bis S6-28) |
+| B-036 | 24k + 11 ≤ R(⟨3,2,5k+2⟩) über jedem Körper für k ≥ 1, Lean `MatMulRank.lower_bound_family` zur Aussagen-Datei `ChallengeFamily.lean` (Stufe 8, S8-01 bis S8-19, Zweig `stufe8`) |

@@ -1,12 +1,12 @@
 # Status
 
-Zuletzt geändert: 29.11.2026, Stufe 8 Runde 7 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
+Zuletzt geändert: 29.11.2026, Abschluss Stufe 8 (Schreibhand). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
 
 Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der Runden gehören ins Logbuch.
 
 ## Stand
 
-- **Stufe 8 läuft** (Protokoll 0.10, Abschnitt 3: untere Schranke für ⟨3,2,5k+2⟩ in Lean, Tor nach Runde 2), gestartet von Justus am 29.11.2026 um 14:58 UTC. Sammelzweig `stufe8` (angelegt bei `678d592`, Kopf jetzt `fb1bd71`). Runde 1 und 2 abgeschlossen: auf `stufe8` liegen die Aussagen-Datei `lean/MatMulRank/ChallengeFamily.lean`, der Bauplan `lean/prosa/s8_familie_bauplan.md`, `kpp_dim_bound` (Pull Request 230, von Justus gemergt) und `lean/YangBounds/S8KppAnwendung.lean` mit `kpp_dim_bound_alg` und `kpp_finrank_eq_21` (Pull Request 234); Bau 46281236084 grün, SORRY 0, alle drei S8-Sätze nur Standard-Axiome. Wegprüfung (GPT 6.2 Astra) ohne gemeldete Lücke; Aussagen-Abgleich durch Prüfer S8-06 und GPT 6.2 Sol, beide übereinstimmend. Laut Feststellung des Orchestrators (16:04 UTC) ist das Tor nach Runde 2 erreicht. Runde 3 abgeschlossen: Gerüst F-01 bis F-25 auf `stufe8` (S8-07, Pull Request 235), Bau 46283342126 grün, 17 Aussagen mit `sorry`, im Axiom-Bericht 22 von 25 mit `sorryAx`, 3 ohne (F-01, F-02, F-08). Runde 4 abgeschlossen: F-13 bis F-19 ohne eigenes `sorry` auf `stufe8` (S8-08 bis S8-12), Bau 46285854653 grün, 10 Erklärungen mit `sorry`, im Axiom-Bericht weiter 22 von 25 mit `sorryAx`. Laut Feststellung des Orchestrators (strenge Lesart) Runde ohne Fortschritt, Zähler 1 von 3. Runde 5 abgeschlossen: F-03 bis F-07 und F-09 bis F-12 ohne eigenes `sorry` eingereicht (S8-13 bis S8-17), Bau 46288437236 grün, noch 1 Erklärung mit `sorry` (`FamFrame.lean`, F-21), im Axiom-Bericht 20 von 25 ohne `sorryAx` (F-01 bis F-20), 5 mit (F-21 bis F-25). Laut Orchestrator Fortschritt nach der Regel der Stufe, Zähler wieder 0. Runde 6 abgeschlossen: F-21 ohne `sorry` (S8-18, Pull Request 246), Bau 46289236251 auf `fb1bd71` grün, „SORRY: 0“, im Axiom-Bericht 25 von 25 ohne `sorryAx`, darunter `MatMulRank.lower_bound_family` (nur Standard-Axiome). Einen Status für den Endsatz setzt der Orchestrator laut eigener Angabe erst nach dem Schlusslauf. Runde 7 läuft seit etwa 17:30 UTC (S8-19: Schlusslauf nach 5.1 auf `stufe8`). Kein Merge nach `main` ohne Freigabe von Justus.
+- **Stufe 8 ist beendet** (nach Runde 7, Fertig-Kriterium erfüllt: Endsatz `MatMulRank.lower_bound_family` nach 5.1 geprüft, B-036). Gestartet von Justus am 29.11.2026 um 14:58 UTC. Der Orchestrator hält an. Der Satz liegt auf dem Sammelzweig `stufe8` (Schluss-Commit `3781880`, Kopf `5c19aa6`), nicht auf `main`; Bau, Zweitlauf und Comparator auf `3781880` grün, Belege in `lean/prosa/s8_19_schlusslauf.md` und `pruefvermerke/B-036.md`. Verbrauch: 7 von 10 Runden, 20 Subagenten (Literaturwache 1, Runden 4, 2, 1, 5, 5, 1, 1), 2 von 3 Fremdmodell-Anfragen (Astra 0,29 US-$, Sol 0,01 US-$), etwa 3 Stunden 38 Minuten. Keine Lücke gemeldet, keine Abbruchregel gegriffen. Kein Merge nach `main` ohne Freigabe von Justus.
 - Stufe 7 ist beendet (Fertig-Kriterium erfüllt: Einschätzung `erkundung/s7-einschaetzung.md` liegt vor, PR 226; zugleich Budget von drei Runden verbraucht). Der Orchestrator hält an. Gestartet von Justus am 29.11.2026 um 13:58 UTC. Verbrauch: 11 Subagenten (Literaturwache 1, Runden 4, 4 und 1, Prüfer S7-P1 außerhalb der Runden), keine Fremdmodell-Anfrage aus dem Projekt, etwa 41 Minuten. Die Einschätzung empfiehlt „Angriff lohnt“, beschränkt auf m ≡ 2 mod 5, Zielaussage 24k + 11 ≤ R_K(⟨3,2,5k+2⟩); nichts davon hat einen Status, alles ist ungeprüft
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
 - Protokoll: Version 0.10
@@ -21,6 +21,7 @@ Kopie aus `pruefvermerke/README.md`, Stand 29.11.2026. Maßgeblich für den Stat
 |---|---|---|---|
 | B-034 | R(⟨4,2,4⟩) = 26 über jedem Körper, Lean `Gleich444.rank_four_two_four_eq_26` | geprüft | bei Palomar registriert als `MatMulRank.rank_four_two_four_eq_26` (PALOMAR-2026-11-26-000064, Commit 53e9608398bbeaaa7b9306d5b732f23ff6997171) |
 | B-035 | R(⟨3,2,7⟩) = 35 über jedem Körper, Lean `MatMulRank.rank_three_two_seven_eq_35` (`main`, 2b72fe7) | geprüft | nicht registriert. Freigabe zur öffentlichen Nennung erteilt von Justus am 29.11.2026, „analog zum ersten Palomar-Eintrag“; README und `ergebnisse/` folgen mit Pull Request 215 |
+| B-036 | 24k + 11 ≤ R(⟨3,2,5k+2⟩) über jedem Körper für k ≥ 1, Lean `MatMulRank.lower_bound_family` (`stufe8`, 3781880) | geprüft | liegt auf `stufe8`, nicht auf `main`; Merge nach `main` und öffentliche Nennung nur nach Freigabe von Justus |
 | B-033 | Kette zu R(⟨3,2,7⟩) ≥ 35 in Prosa, Glieder K-1 bis K-41 | behauptet | Kettendatei nicht berichtigt; der Lean-Beweis zu B-035 geht den kurzen Weg nach `lean/prosa/s6_327_bauplan.md` |
 
 Kein Mensch vom Fach hat einen der Beweise gelesen.
@@ -48,6 +49,12 @@ Aus Stufe 8:
 
 12. (Erledigt: Justus hat Pull Request 230 am 29.11.2026 gemergt, Merge `3b3a472`, 15:52:59 UTC.) Merge von Pull Request 230 (S8-01, `kpp_dim_bound`, an `stufe8`): Das Berechtigungssystem der Umgebung des Threads hat den Merge abgelehnt; der Orchestrator hat Justus am 29.11.2026 um 15:28 UTC im Projektchat darum gebeten.
 13. Freigabeliste: `releases.lean-lang.org` und `lakecache.blob.core.windows.net` (403, S8-01), Abruf von elan über `github.com/leanprover/elan/releases/latest` (403, S8-04). Die Freigabeliste ändert nur Justus.
+14. Freigabe des Merges von `stufe8` nach `main` (Schluss-Commit `3781880`, Kopf `5c19aa6`). Nur Justus.
+15. Freigabe, ob und wie B-036 öffentlich genannt wird. README, `ergebnisse/` und die Tabelle in PROTOKOLL.md Abschnitt 2 sind unverändert.
+16. Freigabeliste insgesamt: `releases.lean-lang.org`, `lakecache.blob.core.windows.net`, elan-Release (Punkt 13), Blob-Speicher der Actions-Logs, weiter `mathnet.ru` usw. (Punkt 9).
+17. Überholte Kommentare „no comparator configuration“ in `lean/MatMulRank/SolutionFamily.lean` (Zeile 23) und `.github/scripts/lean_report.py`; seit PR 247 gibt es `lean/comparatorFamily.json` (Hinweis S8-19, nicht geändert).
+18. Der Workflow-Schritt aus S5-08 vergleicht den Definitionsblock nur für `Challenge.lean` automatisch, nicht für `Challenge327.lean` und `ChallengeFamily.lean` (Hinweis S8-04).
+19. Die beiden Hilfszweige der Bridge `s8-wegpruefung-antwort` und `s8-abgleich-antwort` stehen noch; ob sie gelöscht werden.
 
 ## Offene Kleinigkeiten
 
