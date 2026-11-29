@@ -1,0 +1,12 @@
+dimJ dimf0N dimS dimW2 dimS*P1 f0N=S*P1  (i) W2=S, (ii) delta in J30, (iii) ker=dimS, (iv) Theta
+26   12      4    4     12      True      (True, True, True, True)
+27   12      4    4     12      True      (True, True, True, True)
+25   12      4    4     12      True      (True, True, True, True)
+24   12      4    4     12      True      (True, True, True, True)
+25   12      4    4     12      True      (True, True, True, True)
+25   12      4    4     12      True      (True, True, True, True)
+25   12      4    4     12      True      (True, True, True, True)
+27   12      4    4     12      True      (True, True, True, True)
+28   12      4    4     12      True      (True, True, True, True)
+25   12      4    4     12      True      (True, True, True, True)
+all checks (i)-(iv) hold: True
