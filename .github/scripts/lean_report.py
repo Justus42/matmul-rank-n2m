@@ -92,6 +92,8 @@ MAIN_THEOREMS = [
     ("Upper bound <4,2,4> <= 26, explicit algorithm B-010 (Upper4x2x4.lean)", "YangBounds.Upper4x2x4.rank_four_two_four_le_26"),
     ("Rank <4,2,4> = 26, every field (Gleich444.lean)", "YangBounds.Gleich444.rank_four_two_four_eq_26"),
     ("Palomar Solution: R<4,2,4> = 26 with the Challenge definitions (MatMulRank/Solution.lean)", "MatMulRank.rank_four_two_four_eq_26"),
+    # S6-03: upper bound 35 for <3,2,7> by the explicit algorithm B-020.
+    ("Upper bound <3,2,7> <= 35, explicit algorithm B-020 (Upper3x2x7.lean)", "YangBounds.Upper3x2x7.rank_three_two_seven_le_35"),
 ]
 # S5-14: the Challenge contains one deliberate `sorry` (the theorem Palomar asks to prove,
 # CONTRIBUTING.md: "Deliberate holes in Challenge declarations are allowed"). It is listed
