@@ -3682,3 +3682,39 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
   - S6-25: G-25 `lemmaA_with_factor`, `lean/YangBounds/K327LemmaA.lean`
   - S6-26: G-26 `apoint_change`, `lean/YangBounds/K327APoints.lean`
   - S6-27: G-27 `no_zero_forms`, `lean/YangBounds/K327Frame.lean` (G-28 in derselben Datei bleibt unverändert)
+
+## 29.11.2026 · Stufe 6, Runde 6 von 12 abgeschlossen (Schreibhand, aus Git und Job-Logs; Angaben der Berichte und Wertung des Orchestrators)
+
+- Verbrauch: 5 Subagenten (S6-23 bis S6-27), 0 Fremdmodell-Anfragen. Dauer nach Git: Vergabe etwa 11:20 bis 11:23 UTC (Angabe des Orchestrators), erster Commit cad76d5 um 11:21:14 UTC, letzter Merge eb399a2 um 11:38:03 UTC, also etwa 17 Minuten.
+- Laut Berichten (übermittelt vom Orchestrator): alle fünf Zieldateien ohne eigenes `sorry`, keine Wortlautänderung, kein Änderungsbedarf an fremden Dateien, keine Lücke. Der Bericht von S6-24 an den Orchestrator stand um 11:45 UTC noch aus. Von der Schreibhand nachgesehen auf `stufe6` bei eb399a2: In `K327PairForms.lean`, `K327LemmaA.lean` und `K327APoints.lean` kommt das Wort `sorry` nicht vor; in `K327Frame.lean` nur im Kommentar („it has no `sorry` of its own“). Hinweis ohne Wertung: In `K327Scale.lean` steht es im Kopfkommentar der Zeile 11, wörtlich „The proof is open (`sorry`); a late…“, ein Rest aus dem Gerüst wie in `K327CaseE3SatzR.lean`.
+- Merges auf `stufe6` (UTC):
+  - S6-23 G-23 `scale_props`: PR #208, Commit e86683f (11:21:54); Merge **86bb9ae** (11:25:26). Lauf `lean-project.yml` 46257171354 cancelled (vom nächsten Push abgelöst).
+  - S6-27 G-27 `no_zero_forms`: PR #209, Commit 508872e (11:22:05); Merge **c38d5d45173c1f0018b928900cb8bdd34f9efd68** (11:25:27); Lauf 46257172747, Job 141328334381, success (laut Orchestrator 8 mit `sorryAx`, 24 ohne).
+  - S6-25 G-25 `lemmaA_with_factor`: PR #207, Commits cad76d5 (11:21:14), da95385 (11:25:14); Merge **165ca9fec090fca4832b4fdb5374d052b8fc4b1c** (11:32:49); Lauf 46257780492, Job 141330266395, success (laut Orchestrator 7 mit, 25 ohne).
+  - S6-24 G-24 `pair_forms`: PR #211, Commit 3ffa058 (11:25:59); Merge **18fa0d09a22a6b34eb6c61ea7c8f0b35649778bc** (11:38:01). Lauf 46258210615 cancelled (vom nächsten Push zwei Sekunden später abgelöst); der Merge ist im folgenden Lauf enthalten.
+  - S6-26 G-26 `apoint_change`: PR #210, Commit 91816e7 (11:25:57); Merge **eb399a2c1b3cdf0dfb10419e264c1cfa58d57560** (11:38:03).
+- `stufe6` blieb in dieser Runde grün: Kein `lean-project.yml`-Lauf auf `stufe6` zwischen 86bb9ae und eb399a2 endete mit failure.
+- **Letzter Lauf der Runde:** `lean-project.yml` auf eb399a2, Lauf **46258212756**, Job **141331633569**, success (11:38:06–11:41:29). Log wörtlich:
+  - „commit: eb399a2c1b3cdf0dfb10419e264c1cfa58d57560“, „shared definitions and imports identical“, „Build completed successfully (4347 jobs).“
+  - Bauwarnungen: „warning: MatMulRank/Challenge327.lean:95:8: declaration uses `sorry`“, „warning: MatMulRank/Challenge.lean:94:8: declaration uses `sorry`“.
+  - „SORRY: 0 declaration(s) with 'declaration uses sorry' in the build log“, „SORRY: 0 'sorry' token(s) in the sources outside comments“.
+  - „INTENDED: 2 declaration(s) and 2 token(s) in the statement files (MatMulRank/Challenge.lean, MatMulRank/Challenge327.lean), deliberate holes, not counted above“, Fundstellen „lean/MatMulRank/Challenge327.lean:95“, „lean/MatMulRank/Challenge.lean:94“, „lean/MatMulRank/Challenge.lean:95“, „lean/MatMulRank/Challenge327.lean:96“.
+  - „TOTAL: STANDARD=98“.
+  - „SKELETON <3,2,7> (G-01 to G-32): 0 with sorryAx, 32 without sorryAx (STANDARD), 0 OTHER or MISSING, of 32“.
+  - Endsatz G-32: „'MatMulRank.rank_three_two_seven_eq_35' depends on axioms: [propext, Classical.choice, Quot.sound]“, „AXIOM-RESULT|MatMulRank.rank_three_two_seven_eq_35|propext, Classical.choice, Quot.sound“, „G-32 [STANDARD] MatMulRank.rank_three_two_seven_eq_35“. Ebenso G-31: „AXIOM-RESULT|YangBounds.K327.rank_eq_35|propext, Classical.choice, Quot.sound“.
+  - 98 Zeilen `AXIOM-RESULT`, alle nur `propext, Classical.choice, Quot.sound`.
+  - Hinweis ohne Wertung: Die Axiom-Zeile zu `MatMulRank.rank_three_two_seven_eq_35` stammt aus `MatMulRank/Solution327.lean`; der Bericht importiert `Challenge327` laut S6-04 nicht (gleicher Satzname).
+- Zweitläufe:
+  - auf f97db9d (aus Runde 5): Lauf 46256072776, success (bis 11:33:56 UTC; Log nicht gelesen).
+  - auf 165ca9f: Lauf 46257780454, success (bis 11:45:32 UTC; Log nicht gelesen).
+  - auf 86bb9ae (46257171349), c38d5d4 (46257172820) und 18fa0d0 (46258210583): cancelled, von späteren Pushes abgelöst.
+  - auf eb399a2: Lauf 46258212791, um 11:45 UTC noch in Arbeit. Ergebnis folgt.
+- Fortschritt (Orchestrator, Regel ab dem Gerüst): G-23 bis G-27 neu ohne `sorryAx`, damit auch G-28 bis G-32. Runde mit Fortschritt, Zähler ohne Fortschritt 0 von 3. Budget 6 von 12 Runden, Fremdmodell 1 von 2. Aussagen des Gerüsts: **0 mit `sorryAx`, 32 ohne** (am Log bestätigt). Keine Lücke offen, keine Abbruchregel greift.
+- **Wertung des Orchestrators:** Der Endsatz ist auf `stufe6` ohne `sorry` zusammengesetzt und der Lauf dort grün. Das ist noch kein Status. Das Fertig-Kriterium („der Endsatz nach 5.1 geprüft“) ist nicht erfüllt, solange der Schlusslauf auf dem Merge-Commit von `main` fehlt (Bau, Axiom-Bericht, Zweitlauf, Comparator; Protokoll Abschnitt 3, „Prüfung“). B-033 und alle anderen Status bleiben unverändert.
+
+## 29.11.2026 · Stufe 6, Runde 7 von 12 vergeben (Orchestrator)
+
+- Vergeben etwa 11:47 UTC, 1 Subagent, kein Fremdmodell, kein Prüfer:
+  - S6-28 Schlusslauf: Vorbereitung auf `stufe6` (Zweitlauf und Comparator für 3×2×7, Axiom-Bericht für den Endsatz, veraltete Kopfkommentare), Prüfung, dass `Challenge327.lean` bytegleich mit dem abgeglichenen Stand f1b1fab ist (sha256 30ce257a…7649da), Merge von `stufe6` nach `main`, Läufe auf dem Merge-Commit; Zieldatei `palomar/BELEGE-327.md`.
+- Lesart (Orchestrator, die weniger strenge, vermerkt und Justus im Abschlussbericht vorgelegt): Der Merge nach `main` ist nach Protokoll Abschnitt 3 („Zweig“) zulässig, weil der Endsatz ohne `sorry` bewiesen ist; das gewollte `sorry` der Aussagen-Datei `Challenge327.lean` kommt dabei wie bei `Challenge.lean` nach `main` und zählt nicht als neues `sorry` im Sinn von „main bleibt ohne neues sorry“. Begründung des Orchestrators: Die strengere Lesart würde den Merge und damit die Stufe unmöglich machen, weil das Protokoll selbst die Aussagen-Datei nach dem Muster von `Challenge.lean` verlangt.
+- README und `ergebnisse/` bleiben unverändert.
