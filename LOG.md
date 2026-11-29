@@ -3511,3 +3511,80 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - **Wertung des Orchestrators:** Der Aussagen-Abgleich des Endsatzes nach 5.1 Punkt 3 ist bestanden (ein Prüfer und ein Fremdmodell, unabhängig voneinander). Die Aussage des Endsatzes in `Challenge327.lean` wird ab jetzt nicht mehr geändert, außer beim Wechsel auf `35 ≤ tensorRank K 3 2 7` (Protokoll, „Aussagen ändern“). Kein Status ändert sich: 5.1 Punkte 1, 2 und 4 fehlen, der Endsatz ist nicht bewiesen.
 - **Hinweis für Justus** (Orchestrator): Sol merkt zum Kommentar von `BilinearAlgorithm` an, „`r` tensors of rank one“ müsste „`r` einfache Tensoren, von denen einige null sein dürfen“ heißen; das ändere den minimalen Rang nicht. Der Kommentar gehört zum Block der gemeinsamen Definitionen, der zeichengleich bleiben muss, und wird deshalb nicht geändert.
 - Fremdmodell-Anfragen Stufe 6: 1 von 2. S6-04 (Gerüst) läuft noch, PR #188 offen; der Orchestrator meldet die Runde nach dessen Merge.
+
+## 29.11.2026 · Stufe 6, Runde 2 von 12 abgeschlossen (Schreibhand, aus Git, Bericht und Job-Logs; Wertung des Orchestrators)
+
+- Verbrauch: 2 Subagenten (S6-04, S6-05), 1 Fremdmodell-Anfrage (Sol, Aussagen-Abgleich, schon eingetragen in eb21417). Dauer nach Git: Vergabe etwa 08:44 bis 08:46 UTC (Angabe des Orchestrators) bis zum letzten Merge c043a9a um 09:07:55 UTC, etwa 23 Minuten.
+- **S6-04 Gerüst** (PR #188 an `stufe6`, Zweig `claude/project-thread-z9nznw`): Commits 1bb7684 (08:59:33 UTC, Gerüst, Definitionen, Aussagen und Zusammensetzungen), b04cd79 (09:01:19 UTC, Axiom-Bericht mit je einer Zeile für G-01 bis G-32), 598c003 (09:03:49 UTC, Bericht), 4d0e0a9 (09:03:58 UTC, Bericht); Merge **c043a9ac7b203566ed60f8a5b2a3dd2f254a0d7f** auf `stufe6` (09:07:55 UTC). 30 Dateien, 2164 Zeilen neu, 6 entfernt: 26 Dateien `lean/YangBounds/K327*.lean`, `lean/MatMulRank/Solution327.lean`, geändert `lean/Axioms.lean` und `.github/scripts/lean_report.py`, Bericht `lean/prosa/s6_04_geruest.md` (642 Zeilen).
+  - Laut Bericht: 25 Aussagen mit eigenem `sorry` (G-01 bis G-16, G-18 bis G-21, G-23 bis G-27), 7 Zusammensetzungen ohne eigenes `sorry` (G-17, G-22, G-28 bis G-32), darunter der Endsatz G-31 `YangBounds.K327.rank_eq_35` und G-32 `MatMulRank.rank_three_two_seven_eq_35` in `Solution327.lean`. `K327Defs.lean` ohne `sorry`, `scaleAlg` mit Beweis von `correct`. 21 Abweichungen vom Bauplan, alle in der Form, stärker nur G-16 (A-09). Lücken: keine (Abschnitt 6).
+  - `lean_report.py` laut Bericht: neue Liste `SKELETON` (G-01 bis G-32) mit Zählzeile; `CHALLENGE_FILES` nennt jetzt `Challenge.lean` und `Challenge327.lean`, beide als `INTENDED`; `SOLUTION_MODULES` enthält `MatMulRank.Solution327`.
+  - Hinweis ohne Wertung: Der Bericht nennt für den lokalen Lauf den Mathlib-Cache (`lake exe cache get`, `cache.mathlib.org`) als erreichbar; frühere Berichte dieser Stufe (S6-03, S6-05) nennen `lakecache.blob.core.windows.net` als gesperrt.
+- **Lauf auf `stufe6` nach dem Merge c043a9a:** `lean-project.yml` Lauf **46245875886**, Job **141292780691**, success (Lauf 09:07:58–09:10:52 UTC). Log: „commit: c043a9ac7b203566ed60f8a5b2a3dd2f254a0d7f“, „shared definitions and imports identical“, „Build completed successfully (4347 jobs).“, „SORRY: 25 declaration(s) with 'declaration uses sorry' in the build log“, „SORRY: 25 'sorry' token(s) in the sources outside comments“, „INTENDED: 2 declaration(s) and 2 token(s) in the statement files (MatMulRank/Challenge.lean, MatMulRank/Challenge327.lean), deliberate holes, not counted above“, „TOTAL: SORRY=32, STANDARD=66“, „SKELETON <3,2,7> (G-01 to G-32): 32 with sorryAx, 0 without sorryAx (STANDARD), 0 OTHER or MISSING, of 32“. 98 Zeilen `AXIOM-RESULT`: 66 nur `propext, Classical.choice, Quot.sound`, 32 mit `sorryAx`.
+- `zweitlauf.yml` auf c043a9a: Lauf 46245875882, um 09:14 UTC noch in Arbeit. Ergebnis folgt.
+- Nachtrag der Zweitläufe aus Runde 1:
+  - Lauf 46243397969, Job 141285504559, success (08:38:19–08:48:43 UTC): „CHECKED COMMIT: f1b1fab076b81833b230eee59a2d360adf66a879“, „olean/ilean/trace files in fresh checkout: 0“, „Build completed successfully (4275 jobs).“, „lines with 'sorry': 2“, „lines with 'error': 0“, „L4C-SUMMARY|checked=34|ok=34|failed=0“, „L4C-FRESH|YangBounds.Transponiert444|exit=0“.
+  - Lauf 46243811461, Job 141288044412, success (08:48:48–09:00:35 UTC): „CHECKED COMMIT: 67a9855b397420d4bb4ad6c2e4e6a580235d2106“, „olean/ilean/trace files in fresh checkout: 0“, „Build completed successfully (4275 jobs).“, „lines with 'sorry': 2“, „lines with 'error': 0“, „L4C-SUMMARY|checked=34|ok=34|failed=0“, „L4C-FRESH|YangBounds.Transponiert444|exit=0“.
+  - Hinweis ohne Wertung: Der Schritt `leanchecker --fresh` des Zweitlaufs prüft weiter das Modul `YangBounds.Transponiert444` (Endsatz zu 4×2×4), kein Modul zu 3×2×7.
+- **Wortlaute der Abweichungen** (Regel „alter und neuer Wortlaut im Logbuch“): vollständig in `lean/prosa/s6_04_geruest.md`, Abschnitt 3, auf `stufe6` bei Commit c043a9a. Lesart des Orchestrators: der Verweis genügt, wenn die Liste dort vollständig ist; strenger ist die Abschrift. Die Schreibhand nimmt die strengere Lesart und hängt den Abschnitt unten wörtlich an.
+- Fortschritt (Orchestrator, Regel vor dem Gerüst): Das Gerüst liegt neu auf `stufe6` bei grünem Lauf, Runde mit Fortschritt, Zähler ohne Fortschritt 0 von 3. Budget 2 von 12 Runden, Fremdmodell 1 von 2. Aussagen des Gerüsts: **32 mit `sorryAx`, 0 ohne**. Kein Status geändert, kein Fertig-Kriterium erfüllt, keine Abbruchregel greift, keine Lücke offen.
+
+**Abschrift: `lean/prosa/s6_04_geruest.md`, Abschnitt 3, auf `stufe6` bei c043a9a (wörtlich)**
+
+> ## 3. Abweichungen vom Bauplan (alter und neuer Wortlaut)
+>
+> „Alt" ist der Lean-nahe Wortlaut des Bauplans (3.2 bis 3.4), „neu" der Wortlaut im Gerüst. Keine Abweichung macht eine Aussage leichter. Wo eine Aussage stärker geworden ist, steht es dabei.
+>
+> **A-01 (Definitionen, `J30`).** Alt: Unterraum `{j | (∀ i, j i ∈ Jspace alg) ∧ j 0 + aVec alg 1 * j 1 + aVec alg 2 * j 2 = 0}`. Neu: `(⨅ i : Fin 3, (Jspace alg).comap (pr i)) ⊓ LinearMap.ker (syzMap alg)` mit den neuen Hilfsdefinitionen `pr i` (Projektion) und `syzMap alg j = j 0 + aVec alg 1 * j 1 + aVec alg 2 * j 2`. Gleicher Inhalt; `mem_J30` gibt die alte Mengenform. Grund: kein Beweis der Unterraumaxiome in der Definition.
+>
+> **A-02 (Definitionen, `onSet`, `KOn`).** Alt: `onSet X v := fun t => if t ∈ X then v t else 0`; „K^X ist `{v | ∀ t ∉ X, v t = 0}`". Neu: `onSet X : (Fin r → K) →ₗ[K] (Fin r → K)` mit derselben Vorschrift (lineare Abbildung, weil G-20 `(Kpp alg).map (onSet (Yset alg))` braucht), und eine eigene Definition `KOn X : Submodule K (Fin r → K)` mit dem Träger `{v | ∀ t, t ∉ X → v t = 0}`, `X : Finset (Fin r)`.
+>
+> **A-03 (Definitionen, Fasern).** Alt: `chi alg ξ := fun t => if aPoint alg t = ξ then 1 else 0`; keine Definition der Faser. Neu: allgemeine Fassungen für beliebige `a₁ a₂ : Fin r → K` (für G-16): `pointOf a₁ a₂ t := ![a₁ t, a₂ t]`, `fiberSet a₁ a₂ ξ := univ.filter (pointOf a₁ a₂ · = ξ)`, `fiberInd a₁ a₂ ξ := fun t => if pointOf a₁ a₂ t = ξ then 1 else 0`; für das Verfahren `fiber alg ξ := fiberSet (aVec alg 1) (aVec alg 2) ξ` und `chi alg ξ := fiberInd (aVec alg 1) (aVec alg 2) ξ`. Wegen `aPoint alg t = pointOf (aVec alg 1) (aVec alg 2) t` (`rfl`) ist `chi` definitorisch die alte Vorschrift. `aPoint` ist unverändert.
+>
+> **A-04 (G-03).** Alt: `(N alg).map (φ alg 0) = {j ∈ Jspace | aVec 1 * j ∈ Jspace ∧ aVec 2 * j ∈ Jspace}` mit `finrank = 3`; `(Ssub alg).map (φ alg 0) = {j ∈ f₀N | aVec 1 * j ∈ f₀N ∧ aVec 2 * j ∈ f₀N}` mit `finrank = 1`. Neu: `Jspace alg ⊓ (Jspace alg).comap (LinearMap.mulLeft K (aVec alg 1)) ⊓ (Jspace alg).comap (LinearMap.mulLeft K (aVec alg 2))` bzw. dasselbe mit `f₀N := (YangN3Teil3.N alg).map (YangN3Teil3.φ alg 0)` ausgeschrieben, die Dimensionen als eigene Konjunktionsglieder. Gleicher Inhalt.
+>
+> **A-05 (G-04).** Alt: `∀ i ∈ {1,2}, cVec i * jv y - aVec i * kappa y ∈ Kprime`. Neu: `∀ i : Fin 3, i ≠ 0 → ∀ y : Fin 7 → K, …`. Gleicher Inhalt. Die übrigen Teile wie im Bauplan, mit `y : Fin 7 → K` ausdrücklich.
+>
+> **A-06 (G-05, G-24, G-26).** Alt: `∃ c ≠ 0, …`. Neu: `∃ c : K, c ≠ 0 ∧ …`. Gleicher Inhalt.
+>
+> **A-07 (G-10).** Alt: „(hs, h2), `IsW alg w`, `finrank (wP alg w 2) = 6`, `u ∈ Jspace`, `Jspace alg = wP alg w 2 ⊔ K ∙ u` ⟹ (Injektivität auf P_3 × P_1) `∧ finrank (Kpp alg) = 21`; dazu `∃ u ∈ Jspace, Jspace alg = wP alg w 2 ⊔ K ∙ u`". Neu: `(∃ u ∈ Jspace alg, Jspace alg = wP alg w 2 ⊔ K ∙ u) ∧ (∀ u ∈ Jspace alg, Jspace alg = wP alg w 2 ⊔ K ∙ u → Injektivität) ∧ finrank K (Kpp alg) = 21`. `finrank (Kpp) = 21` hängt nicht von u ab und steht deshalb außerhalb der Implikation. Gleichwertig, weil die Existenz von u Teil der Aussage ist.
+>
+> **A-08 (G-12).** Alt: `λ` als Name des Faktors, `∀ u₁ u₂ ∈ Jspace`, `deg Gᵢ ≤ 1`, die Aussagen über u nach dem ∃ g₀ gereiht. Neu: Faktor `l` (`λ` ist in Lean ein Schlüsselwort), `∀ u₁ ∈ Jspace alg, ∀ u₂ ∈ Jspace alg`, `G₁.totalDegree ≤ 1 → G₂.totalDegree ≤ 1`; alle Aussagen, die g₀ benutzen, stehen innerhalb desselben `∃ g₀`; danach die Existenz von u₁, u₂, `finrank K (Kpp alg) = 21` und `Kpp alg ⊓ (Kprime alg).map (LinearMap.mulLeft K (bVec alg 0)) = ⊥`. Gleicher Inhalt.
+>
+> **A-09 (G-16, stärker).** Alt: (i) `∀ v ∈ M, chi ξ * v ∈ M` und `∀ P, ev a₁ a₂ P * v ∈ M`; (ii) `M = ⨆ ξ, M ⊓ K^{T_ξ}` (direkt); (iii) für eine Vereinigung X von Fasern `finrank (M.map (onSet X)) = ∑ ξ ∈ Fasern in X, finrank (M ⊓ K^{T_ξ})` und `M ⊓ K^X = ⨆_{T_ξ ⊆ X} (M ⊓ K^{T_ξ})`; (iv) `(span von {ev P * v}).map (mulLeft (chi ξ)) = K ∙ (chi ξ * v)`. Neu (Wortlaut in Abschnitt 2): für beliebige `a₁ a₂ : Fin r → K` und `M` mit `∀ x ∈ M, a₁ * x ∈ M ∧ a₂ * x ∈ M`, mit `fiberInd`, `fiberSet`, `KOn`; „direkt" als `iSupIndep (fun ξ => M ⊓ KOn (fiberSet a₁ a₂ ξ))`; „X Vereinigung von Fasern" als Voraussetzung `∀ t t', pointOf a₁ a₂ t = pointOf a₁ a₂ t' → (t ∈ X ↔ t' ∈ X)`; „Fasern in X" als `X.image (pointOf a₁ a₂)`; (iv) mit `Submodule.span K (Set.range fun P => ev a₁ a₂ P * v)`. **Zusätzlich** (stärker als der Lean-nahe Wortlaut, aber Inhalt von K-6 (ii) und (iii) der Kette): in (i) `M.map (LinearMap.mulLeft K (fiberInd a₁ a₂ ξ)) = M ⊓ KOn (fiberSet a₁ a₂ ξ)` (Kette: „M_ξ := χ_ξ·M = M ∩ K^{T_ξ}"), und in (iii) `M.map (onSet X) = M ⊓ KOn X` (Kette: die Einschränkung bildet ⊕_{T_ξ⊆X} M_ξ bijektiv auf M|_X ab). Grund: G-18 misst d_ξ als `dim χ_ξ·K″`, (ii) und (iii) arbeiten mit `M ∩ K^{T_ξ}`; ohne die Gleichsetzung passen G-16 und G-18 nicht zusammen.
+>
+> **A-10 (G-18).** Alt: `Faser ⊆ Yset → card (Faser ξ) = 2 * finrank ((Kpp alg).map (mulLeft (chi ξ)))`, `K^Ω`. Neu: `fiber alg ξ ⊆ Yset alg → (fiber alg ξ).card = 2 * finrank K ((Kpp alg).map (LinearMap.mulLeft K (chi alg ξ)))`, `KOn (Om alg)`. Gleicher Inhalt. Die Teile (G0) bis (G3) stehen als zehn Konjunktionsglieder in der Reihenfolge des Bauplans.
+>
+> **A-11 (G-20).** Alt: `∃ τ ν : KY →ₗ[K] KY`, beide vertauschen mit `mulLeft (aVec 1)`, `mulLeft (aVec 2)` auf `KY`, `∀ m : KY, bVec 0 * bVec 0 * m = bVec 0 * τ m - ν m`, `onSet Y (kappa alg y) = -τ ⟨onSet Y (jv alg y), _⟩`, `onSet Y (bVec alg 0 * piv alg y) = -ν ⟨onSet Y (jv alg y), _⟩`. Neu: `∃ τ ν : (Fin 34 → K) →ₗ[K] (Fin 34 → K)` mit `∀ m ∈ KY, τ m ∈ KY ∧ ν m ∈ KY`, `∀ m ∈ KY, ∀ i : Fin 3, i ≠ 0 → τ (aVec alg i * m) = aVec alg i * τ m ∧ ν (aVec alg i * m) = aVec alg i * ν m`, `∀ m ∈ KY, bVec alg 0 * bVec alg 0 * m = bVec alg 0 * τ m - ν m` und `onSet Y (kappa alg y) = -τ (onSet Y (jv alg y))`, `onSet Y (bVec alg 0 * piv alg y) = -ν (onSet Y (jv alg y))`, dabei `KY = (Kpp alg).map (onSet (Yset alg))` ausgeschrieben. Gleichwertig: Abbildungen auf KY lassen sich (über ein Komplement) auf K^34 fortsetzen, und Abbildungen von K^34, die KY in sich abbilden, geben eingeschränkt Abbildungen auf KY. Grund: keine Untertypen und keine Mitgliedschaftsbeweise in der Aussage.
+>
+> **A-12 (G-09, G-17).** Alt: „`IsCompl`-Zerlegung `Kpp alg = Kprime alg ⊔ (J30 alg).map (Theta alg)` mit `Disjoint`" bzw. „`Kpp = Kprime ⊔ Θ(J30)` (disjunkt)". Neu: zwei Glieder `Kpp alg = Kprime alg ⊔ (J30 alg).map (Theta alg)` und `Disjoint (Kprime alg) ((J30 alg).map (Theta alg))`. Gleicher Inhalt.
+>
+> **A-13 (G-07).** Alt: `InjOn (Theta alg) (J30 alg)`. Neu: `Set.InjOn (Theta alg) (J30 alg)` (mit Koerzion auf die Menge). Gleich.
+>
+> **A-14 (G-22).** Alt: `(alg : BilinearAlgorithm K 3 2 7 34) → Scaled alg → SN2 alg → FiberProp alg → False`. Neu: dieselben Voraussetzungen als benannte Hypothesen `(hs : Scaled alg) (h2 : YangN3Teil3.SN2 alg) (hf : FiberProp alg) : False`. Gleich.
+>
+> **A-15 (G-26).** Alt: mit `alg' := changeBasis alg (matS x) (matT x) hS hT` und `â := scaleAlg alg' h1`. Neu: ohne `let`, beide Ausdrücke ausgeschrieben; „alg ohne Nullform" als Hypothese `h0 : ∀ t, alg.alpha t ≠ 0`; (v), (iv) für alle `t t'`. Gleicher Inhalt.
+>
+> **A-16 (G-25).** Alt: `∃ x hS hT, g x ≠ 0 ∧ YangN3Teil2.StronglyNormalized (changeBasis …)`. Neu: `∃ (x : YangN3Teil2.Var → K) (hS : IsUnit (matS x).det) (hT : IsUnit (matT x).det), g x ≠ 0 ∧ …`, Hypothese „∀ t, alg.alpha t ≠ 0" als `h`. Gleich.
+>
+> **A-17 (G-02, G-03, G-05, Kontext).** Alt: Kontext `(hs : Scaled alg) (h2 : YangN3Teil3.SN2 alg)` als `variable`. Neu: in jedem Satz ausdrücklich als Argumente; `alg : BilinearAlgorithm K 3 2 7 34` explizit. G-23, G-25, G-26 für allgemeine `m r`, wie im Bauplan.
+>
+> **A-18 (G-29).** Alt: `[Infinite K] ⟹ IsEmpty (BilinearAlgorithm K 3 2 7 34)`. Neu: `theorem no_algorithm_34 [Infinite K] : IsEmpty (BilinearAlgorithm K 3 2 7 34)` mit implizitem `K`. Gleich.
+>
+> **A-19 (G-32).** Bauplan: „z. B. `MatMulRank.rank_three_two_seven_eq_35 (K : Type u) [Field K] : tensorRank K 3 2 7 = 35`". Neu: genau so; das ist zeichengleich die Aussage in `Challenge327.lean` (Zeile 95). `Solution327.lean` importiert `MatMulRank.Solution` und benutzt `tensorRank_eq_yangBounds` (Bauplan Abschnitt 5, Punkt 2).
+>
+> **A-20 (Brückenlemmas).** Alt: `Wmap alg = YangN3Teil3.W alg`, `aVec alg i = YangN3Teil3.avec alg (e32 i 0)`. Neu: dieselben (`Wmap_eq_W`, `aVec_eq_avec`), dazu `Kprime_eq_ker_W` und die Hilfslemmas aus 2.1. Keine Aussage des Gerüsts.
+>
+> **A-21 (Beweis von G-28, keine Aussage).** Bauplan 3.6 wählt die Minoren für ungeordnete Paare. Der Beweis im Gerüst nimmt geordnete Paare `(t, t′) : Fin 34 × Fin 34` (für jedes Paar ohne (I) und (II) die Funktion aus G-24, sonst die Konstante 1) und das Produkt über alle. Das ändert keine Aussage.
+>
+
+## 29.11.2026 · Stufe 6, Runde 3 von 12 vergeben (Orchestrator)
+
+- Vergeben etwa 09:14 bis 09:17 UTC, 6 Subagenten, kein Fremdmodell, kein Prüfer, alle Pull Requests an `stufe6`, je Auftrag eine Lean-Datei:
+  - S6-06: G-18 `satzG_G0_G3`, `lean/YangBounds/K327SatzG.lean`
+  - S6-07: G-19 `satzG_G4`, `lean/YangBounds/K327SatzG4.lean`
+  - S6-08: G-20 `operators`, `lean/YangBounds/K327Operators.lean`
+  - S6-09: G-21 `local_contradiction`, `lean/YangBounds/K327Local.lean`
+  - S6-10: G-15 `interpolation` und G-16 `fiber_decomposition`, `lean/YangBounds/K327Fibers.lean`
+  - S6-11: G-02 `scaled_basics`, `lean/YangBounds/K327Basics.lean`
+- Lesart (Orchestrator): Die Aufträge hängen nicht voneinander ab, weil jeder die Wortlaute der anderen Aussagen benutzen darf, solange sie `sorry` zeigen, und keiner eine fremde Datei ändert. Ab jetzt zählt als Fortschritt nur eine Aussage, die im Axiom-Bericht auf `stufe6` kein `sorryAx` mehr zeigt, oder eine gemeldete oder geschlossene Lücke.
+- Strengere Lesart (Orchestrator): Eine Datei ohne eigenes `sorry`, deren Aussage wegen benutzter offener Aussagen noch `sorryAx` zeigt, zählt nicht als Fortschritt. In Runde 3 können danach nur G-15, G-16 und G-02 zählen, weil nur sie von keiner offenen Aussage abhängen (G-16 nur von G-15 im selben Auftrag). Die Reihenfolge „zuerst K-35 bis K-37“ gibt das Protokoll vor.
