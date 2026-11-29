@@ -36,6 +36,7 @@ variable {K : Type u} [Field K]
 def shapeE3_exps (d : ℕ) : Finset (ℕ × ℕ) :=
   ((Finset.range (d + 1)) ×ˢ (Finset.range (d + 1))).filter fun p => p.1 + p.2 ≤ d
 
+open Classical in
 /-- The monomials `a_1^i a_2^j` with `i + j ≤ d`. -/
 noncomputable def shapeE3_mons (d : ℕ) : Finset (MvPolynomial (Fin 2) K) :=
   (shapeE3_exps d).image fun p => monomial (Finsupp.single 0 p.1 + Finsupp.single 1 p.2) (1 : K)
@@ -52,16 +53,19 @@ theorem shapeE3_le_span (d : ℕ) :
   have hsplit : Finsupp.single 0 (n 0) + Finsupp.single 1 (n 1) = n := by
     ext i
     fin_cases i <;> simp
-  simp only [shapeE3_mons, Finset.coe_image, Set.mem_image, Finset.mem_coe]
+  rw [shapeE3_mons, Finset.coe_image]
   refine ⟨(n 0, n 1), ?_, ?_⟩
-  · simp only [shapeE3_exps, Finset.mem_filter, Finset.mem_product, Finset.mem_range]
+  · simp only [Finset.mem_coe, shapeE3_exps, Finset.mem_filter, Finset.mem_product,
+      Finset.mem_range]
     omega
-  · rw [hsplit]
+  · dsimp only
+    rw [hsplit]
 
 theorem shapeE3_finiteDimensional (d : ℕ) :
     FiniteDimensional K (restrictTotalDegree (Fin 2) K d) :=
   Submodule.finiteDimensional_of_le (shapeE3_le_span d)
 
+open Classical in
 /-- `dim P_d ≤ #{(i, j) : i + j ≤ d}`. -/
 theorem shapeE3_finrank_le (d : ℕ) :
     finrank K (restrictTotalDegree (Fin 2) K d) ≤ (shapeE3_exps d).card :=
@@ -108,8 +112,8 @@ theorem shapeE3_rep_le_range (w u : Fin 34 → K) (m n : ℕ) :
 theorem shapeE3_finrank_rep_le (w u : Fin 34 → K) (m n : ℕ) {M : Submodule K (Fin 34 → K)}
     (hM : M ≤ rep (aVec alg 1) (aVec alg 2) w u m n) :
     finrank K M ≤ (shapeE3_exps m).card + (shapeE3_exps n).card := by
-  haveI := shapeE3_finiteDimensional (K := K) m
-  haveI := shapeE3_finiteDimensional (K := K) n
+  have := shapeE3_finiteDimensional (K := K) m
+  have := shapeE3_finiteDimensional (K := K) n
   have h1 := Submodule.finrank_mono (hM.trans (shapeE3_rep_le_range alg w u m n))
   have h2 := LinearMap.finrank_range_le (shapeE3_eps alg w u m n)
   rw [Module.finrank_prod] at h2
@@ -176,8 +180,8 @@ theorem shape_e3 (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
       rw [shapeE3_card_four, shapeE3_card_two] at this
       exact this
     -- (c): `ε` is injective on `P_3 × P_1`, because its range contains `K′` (dimension 13)
-    haveI := shapeE3_finiteDimensional (K := K) 3
-    haveI := shapeE3_finiteDimensional (K := K) 1
+    have := shapeE3_finiteDimensional (K := K) 3
+    have := shapeE3_finiteDimensional (K := K) 1
     have hker : LinearMap.ker (shapeE3_eps alg w u 3 1) = ⊥ := by
       have h1 := LinearMap.finrank_range_add_finrank_ker (shapeE3_eps alg w u 3 1)
       rw [Module.finrank_prod] at h1
