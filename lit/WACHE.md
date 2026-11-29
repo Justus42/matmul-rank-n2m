@@ -597,3 +597,42 @@ Das Register war nicht erreichbar. Nach dem Auftrag kein Ausweichen auf Umwege; 
 ### Einschränkungen
 
 Keine Vollständigkeit garantiert. Register Palomar und ECCC nicht gesichtet. Von Zenodo nur die neuesten Treffer je Anfrage gesichtet. Sehr neue Einreichungen bei arXiv erscheinen erst mit der nächsten Tagesliste.
+
+### Nachtrag S6-LW-N: Register Palomar
+
+Auftrag S6-LW-N (Rolle Literaturwächter), Nachtrag nur zum Punkt Register Palomar, nachdem Justus die Domains freigegeben hat (Nachricht 29.11.2026, 08:35 UTC). Zweig `claude/project-thread-mwgqyf`, Ausgangspunkt `21137a7`. Zeiten aus den Git-Zeitstempeln. Ausführender Thread meldet als Modellbezeichnung claude-opus-5-5. Keine Subagenten, keine Abruf-Agenten, keine Fremdmodell-Anfrage. Nur lesende GET-Abfragen mit curl über den Proxy der Umgebung, ohne geänderte Browser-Kennung. Kein Formular, keine Anmeldung, keine Einreichung, kein Aufruf von submit.palomar-registry.org.
+
+#### Suchprotokoll (ab 08:36 UTC)
+
+**1. Erreichbarkeit**
+
+- `curl -sS https://palomar-registry.org/` → 200, 6683 Byte, `text/html`. Startseite „Palomar — Lean-verified mathematics“, „Registry of Lean-verified mathematics“. Die Liste lädt per JavaScript; Verweise auf `https://data.palomar-registry.org/recent.json`, `…/feed.xml`, `/llms.txt`.
+- `curl -sS https://www.palomar-registry.org/` → `curl: (56) CONNECT tunnel failed, response 403`; mit `-v`: `HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)`. Weiter gesperrt, kein Umweg genommen.
+- `curl -sS https://data.palomar-registry.org/recent.json` → 200, 454432 Byte, `application/json`. `schema_version` 2, 200 Einträge, von PALOMAR-2026-11-29-000049 bis PALOMAR-2026-11-27-000058, `published_at` von 2026-11-27T18:23:25Z bis 2026-11-29T08:27:50Z. Der Eintrag PALOMAR-2026-11-26-000064 steht nicht (mehr) in dieser Liste, weil sie nur die 200 neuesten enthält.
+- `curl -sS https://palomar-registry.org/llms.txt` → 200, 3589 Byte. Nennt die Such-Schnittstelle `https://data.palomar-registry.org/api/v1/results` (Parameter `q`, `arxiv`, `msc`, `id`, `cursor`, höchstens 25 Einträge je Antwort) und die Pfade `/versions/<ID>.json` und `/entries/<ID>-vN.json`.
+- `curl -sS https://data.palomar-registry.org/feed.xml` → 200, 291009 Byte, 200 `<item>`, `lastBuildDate` „Sun, 29 Nov 2026 08:27:50 +0000“. Enthält PALOMAR-2026-11-26-000064 nicht.
+
+**2. recent.json durchsucht**
+
+Alle 200 Einträge (Titel, Zusammenfassung, Satznamen, Klassifikation) mit dem regulären Ausdruck `matri|tensor|strassen|bilinear|3x2x7|2x3x7|2x7x3|3,2,7|matmul` (ohne Groß-/Kleinschreibung). Treffer nur auf „matri…“ oder „tensor“ in fachfremdem Zusammenhang, darunter PALOMAR-2026-11-28-000095 „Generic Rank of Complex Cubic Tensors (Lickteig 1985) in Lean 4“. Kein Eintrag zur Matrixmultiplikation, keiner zu ⟨3,2,7⟩.
+
+**3. Such-Schnittstelle `https://data.palomar-registry.org/api/v1/results?q=<q>`** (alle 200; `totals` jeweils `{"results": 1674, "projects": 1269}`)
+
+| q | Treffer (ID, Version, Titel gekürzt) |
+|---|---|
+| `matrix multiplication` | 17, ohne `next`: 2026-11-26-000064 v1 „The tensor rank of 4x2x4 matrix multiplication is 26 over every field“; 2026-11-21-000007 v2 (planar separator); 2026-11-21-000018 v1 „Strassen's algorithm, inversion in O(M(n)) …“; 2026-11-14-000019 (so(3,1)); 2026-11-14-000006 „Multiplying 9 × 11 by 11 × 11 matrices with 708 multiplications“; 2026-11-14-000005 „Multiplying 9 × 10 by 10 × 11 matrices with 640 multiplications“; 2026-11-02-000018; 2026-10-28-000017 (Set Cover, tensor powers); 2026-10-22-000030; 2026-10-15-000017; 2026-10-13-000009 „A lower bound of 21 for 3 × 3 matrix multiplication over every field“; 2026-10-11-000007 „omega at most 9/4 over every ring“; 2026-10-08-000005 „exponent at most 9/4 over arbitrary fields“; 2026-10-07-000007 „LeanMMBound: … below 2.3710449“; 2026-09-30-000014 (red-blue pebble game); 2026-09-02-000004; 2026-09-01-000006 |
+| `tensor rank` | 17: zusätzlich zu den obigen u. a. 2026-11-28-000095 (Lickteig), 2026-11-27-000017, 2026-11-21-000005, 2026-11-16-000011, 2026-11-10-000007; nichts zu ⟨n,2,m⟩ außer 2026-11-26-000064 |
+| `matrix multiplication rank` | 11, Teilmenge der ersten Zeile |
+| `bilinear complexity` | 2026-09-21-000005 v2 (Boolesche Polynommultiplikation), 2026-10-17-000016, 2026-10-13-000009 |
+| `border rank` | 2026-10-28-000017, 2026-10-13-000009, 2026-09-20-000012 |
+| `Strassen` | 2026-11-21-000018, 2026-10-28-000017, 2026-10-28-000015 |
+| `3x2x7`, `2x3x7`, `2x7x3` | je 0 Treffer |
+| `3 x 2 x 7`, `3×2×7`, `2 × 3 × 7`, `⟨3,2,7⟩`, `n x 2 x m` | je 0, Meldung „Enter a searchable word; common words are ignored.“ |
+| `35 multiplications`, `34 multiplications`, `rectangular matrix multiplication` | je 0 |
+| `MatMulRank`, `Hopcroft Kerr`, `multiplications lower bound` | je nur 2026-11-26-000064 |
+| `matmul` | 2026-11-26-000064, 2026-09-30-000014 |
+| `multiplication tensor` | 10, nur schon genannte oder fachfremde |
+| `tensor rank lower bound` | 7, nur schon genannte |
+| `rank 35` | 2026-11-21-000005, 2026-10-19-000002 (beide fachfremd) |
+
+Dieselbe Schnittstelle mit `msc=<Code>`: `68Q17` → 22 Einträge ohne `next`, zur Matrixmultiplikation nur 2026-11-26-000064, 2026-10-13-000009, 2026-10-08-000005, 2026-10-07-000007, 2026-09-30-000014. `15A69` → 12, dieselben wie oben. `68W30` → 6, darunter 2026-11-14-000005/-000006. `68Q25` → erste Seite mit 25 Einträgen und `next` (nicht weiter verfolgt, siehe Punkt 5).
