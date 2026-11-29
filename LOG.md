@@ -408,3 +408,21 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
 - **Nicht selbst nachgelesen:** Die Eintragsseite lädt nur mit JavaScript. Die Liste `https://data.palomar-registry.org/recent.json` endete beim Abruf um etwa 21:25 UTC noch bei PALOMAR-2026-11-29-000106.
 - **Geändert:** `README.md` (Statussatz und Abschnitt zu ⟨3,2,7⟩) und `ergebnisse/rang-327.md` (letzter Punkt von „what is not claimed“) nennen die Kennung statt „not registered“. `STATUS.md` nennt sie im Stand.
 - **Nicht geändert:** `pruefvermerke/`, der Status aller Behauptungen, die Tabelle „Hauptergebnisse“ in `STATUS.md` (Kopie der Übersicht, die der Orchestrator pflegt), alle Dateien unter `lean/`, alle Workflows.
+
+## 29.11.2026 · Start Stufe 9 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Startnachricht von Justus**, 29.11.2026, 21:59:45 UTC (Zeitstempel des Projektchats), im Wortlaut: „Start Stufe 9 nach Protokoll 0.11 (Abschnitt 3). stufe8 ist nach main gemergt (7701b36). Eine Runde, vier Aufträge, kein Fremdmodell.
+
+  Zu Auftrag 1: Ich habe die Domain für mathnet.ru in der Umgebung ergänzt. Prüfe zuerst, ob sie erreichbar ist. Wenn nicht, steht das im Bericht, keine Umwege.
+
+  Zu Auftrag 2: Der Entwurf ist Pull Request 251 (Kopf 2bc6141): lean/palomarFamily/formalization.yaml und ergebnisse/schranke-familie.md. Der Prüfer liest beide gegen die Lean-Dateien und nennt den gelesenen Commit. Du änderst und mergst PR 251 nicht.
+
+  Außerdem: Der zweite Eintrag ist registriert als PALOMAR-2026-11-29-000120, Version 1. Bitte die Zeile zu B-035 in pruefvermerke/README.md nachführen.
+
+  Danach anhalten und berichten.“
+- Der Orchestrator hat Protokoll **0.11** gelesen.
+- Von der Schreibhand in Git nachgesehen: `7701b36` ist der Merge von Pull Request 249 (`stufe8`, Kopf `5c19aa6`) nach `main`, 21:36:41 UTC. Davor `08cd25f` (Pull Request 250, Kennung des zweiten Eintrags) und `c7f2303` (Protokoll 0.11). Kopf von Pull Request 251 ist `2bc6141ee53588a8bbb21eaa695177d75047e705` (22:54:17 MEZ, Elter `7701b36`), ändert `LOG.md`, `README.md`, `STATUS.md`, `ergebnisse/schranke-familie.md` (neu) und `lean/palomarFamily/formalization.yaml` (neu).
+- **Vergeben** (Orchestrator): S9-01 (Literatur, Literaturwächter), S9-03 (Kommentare), S9-04 (Workflow). S9-02 (Prüfer für Pull Request 251, Kopf `2bc6141`) folgt nach der Durchsicht des Projektgedächtnisses durch die Schreibhand.
+- **Auslegungen des Orchestrators** (jeweils strengere Lesart): (a) Keine gesonderte Literaturwache zu Beginn, weil 11.4 andere als die vier genannten Aufträge verbietet und das Budget vier Subagenten nennt; Auftrag 1 ist selbst Literaturarbeit, letzte Wache heute 15:00 UTC. (b) Der Prüfer wird erst nach „sauber“ vergeben.
+- Kein Statuswechsel.
+- **Nachgeführt auf Bitte von Justus:** Zeile zu B-035 in `pruefvermerke/README.md` und gleichlautend in der Tabelle „Hauptergebnisse“ in `STATUS.md`: registriert als PALOMAR-2026-11-29-000120, Version 1, nach Angabe von Justus; aus dem Repo heraus nicht im Register gelesen. Sonst keine Änderung an Status oder Vermerken.
