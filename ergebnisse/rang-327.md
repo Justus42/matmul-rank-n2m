@@ -33,7 +33,7 @@ Lean 4.36.0, Mathlib v4.36.0 (commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`)
 
 Details, commands and output: `palomar/BELEGE-327.md` (German). Between `2b72fe7` and the commit that added this note, no Lean file, no Lake file and no workflow changed.
 
-The metadata file for a second Palomar entry (`lean/palomar327/formalization.yaml`) was read against the Lean files and these records by a reviewing model instance (`palomar/nacharbeit/n-08-bericht.md`).
+An earlier version (commit `866ea29`) of the metadata file for a second Palomar entry (`lean/palomar327/formalization.yaml`) was read against the Lean files and these records by a reviewing model instance (`palomar/nacharbeit/n-08-bericht.md`); its remarks were worked in afterwards, and no reviewer has read the resulting changes.
 
 Statement check: the statement of `Challenge327.lean` was compared with the claim independently by a reviewing model instance and by GPT 6.2 Sol before the proof was written (`pruefvermerke/S6-05-abgleich-endsatz-327.md`, `pruefvermerke/S6-FM1-abgleich-endsatz-327.md`); the file has not changed since. Status in this repository: geprüft (B-035, `pruefvermerke/B-035.md`).
 
