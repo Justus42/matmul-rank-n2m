@@ -356,6 +356,15 @@ und 4.376 Bytes, Solution327 37 Zeilen, die größte neue Datei `K327CaseE2Shape
 
 ## 5. Was nicht belegt ist
 
+Zusammengefasst in vier Punkten (Wortlaut wie im Bericht an den Orchestrator):
+
+- Palomars eigener Prüfcode ist nicht gelaufen. Es fehlen seine Sandbox und ein Bau ohne Netz.
+- `bwrap` war Version 0.11.1 auf Ubuntu 26.04, nicht 0.9.0 wie bei Palomar.
+- Lokale Läufe gab es nicht, weil `lakecache.blob.core.windows.net`, `mathlib4.lean-cache.cloud` und `releases.lean-lang.org` gesperrt sind.
+- `formalization.yaml` (P-29 bis P-42) enthält nichts zu 3×2×7 und ist nach Auftrag unverändert.
+
+Im Einzelnen:
+
 - Kein Lauf von Palomars Prüfcode (`PalomarSubmission`) auf `2b72fe7`; keine äußere Sandbox
   wie bei Palomar, kein Bau ohne Netz, kein Bau der Challenge unter einem Modul-Alias.
 - `bwrap` ist 0.11.1 aus Ubuntu (Runner-Image `ubuntu-26.04`), nicht 0.9.0 wie bei Palomar. Der
