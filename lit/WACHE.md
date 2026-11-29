@@ -893,3 +893,45 @@ openai/math: HEAD wie in S7-LW, damit keine neuen Commits, keine neuen Familien 
 - Such-Schnittstelle `?q=<q>` (alle 200, Zahl der gelieferten Einträge): `matrix multiplication` 17, `tensor rank` 17, `3x2x12` 0, `2x3x12` 0, `3x2x7` 0, `MatMulRank` 1 (2026-11-26-000064), `Hopcroft Kerr` 1 (dieselbe), `matmul` 2 (2026-11-26-000064, 2026-09-30-000014), `Justus42` 1 (2026-11-26-000064), `lower bound tensor` 10 (2026-11-28-000095 „Generic Rank of Complex Cubic Tensors (Lickteig 1985) in Lean 4“, 2026-11-27-000017, 2026-11-27-000016, 2026-11-26-000064, 2026-11-26-000043, 2026-11-17-000016, 2026-11-16-000011, 2026-10-21-000012, 2026-10-11-000007, 2026-10-08-000005; nach Titeln keiner zu ⟨3,2,m⟩).
 - `curl -sS https://data.palomar-registry.org/versions/PALOMAR-2026-11-26-000064.json` → 200: weiter eine Version, `"status": "registered"`, `"version": 1`.
 - Kein Aufruf von submit.palomar-registry.org, kein Formular.
+
+**6. Weitere Quellen** (ab 15:02 UTC)
+
+- Zenodo-API `https://zenodo.org/api/records?q=<q>&sort=newest&size=6` (alle 200):
+  - `"matrix multiplication" AND rank` → 103 Treffer (S7-LW: 102), neueste sechs wie in S7-LW (24649271, 24645022, 24631521, 24616008, 24539185, 24404332). Nachgefasst mit `created:[2026-11-29T00:00:00 TO *]` → 12 Treffer vom 29.11.2026. Beschreibungen der nach S7-LW angelegten oder dort nicht genannten gelesen: 24653429 (14:03 UTC, „Exact-Z/Q Strassen Spectral Interpolation, Flattening-Rank Interval Bounds, and Border-Rank Separation Certificates for the Asymptotic Spectrum of Tensors“, zu arXiv:2611.34664), 24652452 („… Border-Rank Witness Certificates, and Derandomized Matrix Product Complexity“, zu arXiv:2611.34814), 24651611 („Constructive Lean 4 Kernel and Exact Zero-Float Certificates for OpenAI's Matching Matrix Multiplication Lower Bound omega_F = 9/4“, bezieht sich laut Beschreibung auf „A November 24, 2026 companion preprint from OpenAI“ zum Exponenten ω, also Asymptotik), 24651271 („we-star: Machine-Verified Mathematical, Quantum, and Scientific Discovery Packages“). Keine nennt ⟨n,2,m⟩, ⟨3,2,m⟩, 3×2×… oder 2×3×….
+  - `"2x3x12" OR "3x2x12" OR "12x2x3"` → 0. `"2x3x7" OR "3x2x7"` → 0.
+  - `"tensor rank" AND "lower bound"` → 29, neueste sechs wie in S7-LW (24649271, 22919848, 24647528, 24645831, 24642439, 24629394).
+- MathOverflow: `curl -s "https://mathoverflow.net/search?q=%22tensor+rank%22+%22matrix+multiplication%22&tab=newest"` → 200. Neueste Fragen 518174, 518171, 518080 (alle ⟨3,3,3⟩), dann 492800, 458779 (alt). Wie in S7-LW, nichts zu ⟨n,2,m⟩.
+- Semantic Scholar: `https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.22054/citations?fields=title,externalIds,publicationDate&limit=50` → 200, `{"offset": 0, "data": []}`: keine zitierende Arbeit verzeichnet. (2609.14393 nicht erneut abgefragt, wegen der Drosselung.)
+- ECCC: `curl -s https://eccc.weizmann.ac.il/reports/` ohne Browser-Kennung → `000` (Proxy-Tunnel steht, „HTTP/1.1 200 Connection Established“, dann keine Antwort). Ein Abruf derselben Adresse mit Browser-Kennung → 200, 15800 Byte, Inhalt aber „ECCC - 404 page not found“. Der nächste Versuch (`/year/2026/` mit Browser-Kennung) wurde in der Umgebung vom Berechtigungssystem abgelehnt („Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]“). Nicht umgangen. ECCC nicht gesichtet.
+- openai/math: HEAD unverändert (Punkt 3). Das bei Zenodo genannte „companion preprint from OpenAI“ vom 24.11.2026 betrifft den Exponenten ω (Nicht-Ziel nach Abschnitt 1) und liegt nicht als neues Verzeichnis in `preprints/` vor, weil seit S7-LW kein Commit dazukam.
+
+### Ergebnis für die Abbruchregel 3
+
+**Nicht gefunden:** keine neue Fassung von 2609.14393 oder 2609.22054; keine neue Arbeit, kein Registereintrag und kein Repo-Commit zu unteren Schranken für ⟨3,2,m⟩ über Yang (⌈(24m+2)/5⌉) hinaus, insbesondere nichts zu 24k + 11 ≤ R(⟨3,2,5k+2⟩) oder R(⟨3,2,12⟩) ≥ 59; kein Verfahren der Länge 24k + 10 für ⟨3,2,5k+2⟩. FMM-Lille führt für 2x3x7, 2x3x12 und 2x3x17 die Ränge 35, 60 und 85 (5m), für 2x3x12 als Kronecker-Produkt ⟨1×1×2:2⟩ ⊗ ⟨2×3×6:30⟩, Seite unverändert seit 29.05.2026. Abbruchregel 3 ist nicht berührt, soweit die erreichbaren Quellen reichen. Den Status setzt der Orchestrator.
+
+### Pflichtpunkte nach Abschnitt 7
+
+- arXiv:2609.14393: Versionsliste direkt gelesen, v3 vom 12.10.2026 bleibt die neueste. arXiv:2609.22054: nur v1 vom 18.09.2026.
+- fallnlove/mm325_proof `759cf4a8`: unverändert.
+- openai/math `3344da59`: unverändert, also keine neuen Commits, Familien in `CONTENTS.md` oder Verzeichnisse in `preprints/`.
+- cs.CC: seit der Liste vom 26.11.2026 keine neue Tagesliste; arXiv-API-Suchen ohne neuen Treffer zu ⟨n,2,m⟩.
+- Register Palomar: erreichbar (Startseite und Daten), 1708 Einträge durchgesehen, sechs neue seit S7-LW, alle fachfremd; außer dem projekteigenen Eintrag nichts zu ⟨n,2,m⟩. www.palomar-registry.org weiter gesperrt.
+- FMM-Lille: Haupttabelle, 2x3x7 und 2x3x12 direkt gelesen, unverändert, für m von 3 bis 17 überall 5m.
+
+### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| arXiv (abs, list, export-API über https) | ja |
+| github.com über git | ja |
+| fmm.univ-lille.fr | ja (3x2x12.html gibt 404, die Seite heißt 2x3x12.html) |
+| palomar-registry.org, data.palomar-registry.org | ja (200) |
+| www.palomar-registry.org | nein: `HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)` |
+| zenodo.org (API) | ja |
+| mathoverflow.net | ja |
+| api.semanticscholar.org | ja (eine Abfrage) |
+| eccc.weizmann.ac.il | ohne Browser-Kennung nein (`000`); mit Browser-Kennung `/reports/` 200 mit 404-Seite, weiterer Abruf vom Berechtigungssystem der Umgebung abgelehnt |
+
+### Einschränkungen
+
+Keine Vollständigkeit garantiert. ECCC nicht gesichtet. Von Zenodo und MathOverflow nur die neuesten Treffer je Anfrage gesichtet. Palomar nur, was die Schnittstelle zum Stand `revision` 1590 liefert. Sehr neue Einreichungen bei arXiv erscheinen erst mit der nächsten Tagesliste (Montag, 30.11.2026).
