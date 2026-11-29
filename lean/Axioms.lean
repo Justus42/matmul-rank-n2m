@@ -3,6 +3,7 @@ module
 public import YangBounds
 public import YangBounds.K327Endsatz
 public import YangBounds.S8KppDimBound
+public import YangBounds.S8KppAnwendung
 public import MatMulRank.Solution327
 
 @[expose] public section
@@ -114,3 +115,9 @@ an error. The authoritative report is the job `lean-project.yml` (summary line `
 /-! S8-01: stage 8, gate item 1, the dimension bound (★) for `K″`. No `sorryAx` expected. -/
 
 #print axioms YangBounds.S8.kpp_dim_bound
+
+/-! S8-05: stage 8, gate item 2, (★) applied to a scaled algorithm, and the check
+`dim K″ = 21` for `⟨3,2,7⟩`, length 34. No `sorryAx` expected. -/
+
+#print axioms YangBounds.S8.kpp_dim_bound_alg
+#print axioms YangBounds.S8.kpp_finrank_eq_21
