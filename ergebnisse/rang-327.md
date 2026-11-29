@@ -17,7 +17,7 @@ theorem rank_three_two_seven_eq_35 (K : Type u) [Field K] : tensorRank K 3 2 7 =
 in namespace `MatMulRank`. The definitions `MatMulRank.BilinearAlgorithm` and `MatMulRank.tensorRank` are those of the first result of this repository ([rang-444.md](rang-444.md)): the block of shared definitions of `Challenge327.lean` is character for character that of `Challenge.lean`. The Solution transfers the project theorem `YangBounds.K327.rank_eq_35` (`lean/YangBounds/K327Endsatz.lean`, line 51), which combines
 
 - **Lower bound 35: to our knowledge the first proof of this bound (literature checks of 26 and 29 November 2026, `lit/`).** `YangBounds.K327.lower_bound_35 (K : Type u) [Field K] : 35 ≤ tensorRank K 3 2 7` (`lean/YangBounds/K327Endsatz.lean`, line 40).
-- **Upper bound 35: known.** R(⟨3,2,7⟩) ≤ 35 is the value of the formula ⌈(3pn + max(n,p))/2⌉ of Hopcroft and Kerr [HK69, Theorem 1; HK71] for p = 3, n = 7. In Lean: `YangBounds.Upper3x2x7.rank_three_two_seven_le_35` (`lean/YangBounds/Upper3x2x7.lean`, line 224), an explicit algorithm with 35 products and integer coefficients in {−2, …, 2} (`verfahren/3x2x7-r35-hk71.json`), built by the project along the lines of the Hopcroft–Kerr construction; its tensor identity is checked by the Lean kernel, and the scheme was accepted by two independently written exact checkers.
+- **Upper bound 35: known.** R(⟨3,2,7⟩) ≤ 35 is the value of the formula ⌈(3pn + max(n,p))/2⌉ of Hopcroft and Kerr [HK69, Theorem 1; HK71] for p = 3, n = 7. In Lean: `YangBounds.Upper3x2x7.rank_three_two_seven_le_35` (`lean/YangBounds/Upper3x2x7.lean`, line 224), an explicit algorithm with 35 products and integer coefficients in {−2, …, 2} (`verfahren/3x2x7-r35-hk71.json`), built by the project along the lines of the Hopcroft–Kerr construction; its tensor identity is checked by the Lean kernel over the integers, without division, so it holds over every field, including characteristic 2; and the scheme was accepted by two independently written exact checkers.
 
 Previously known: 34 ≤ R(⟨3,2,7⟩) ≤ 35, the proved lower bound being Yang's [Yang26, Theorem 1: R(⟨3,2,m⟩) ≥ ⌈(24m+2)/5⌉ for m ≥ 3]. Hopcroft and Kerr conjectured in their technical report [HK69, pp. 27–28] that their algorithm is optimal for all p and n, which for ⟨3,2,7⟩ means 35; they proved no lower bound for this format.
 
@@ -33,6 +33,8 @@ Lean 4.36.0, Mathlib v4.36.0 (commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`)
 
 Details, commands and output: `palomar/BELEGE-327.md` (German). Between `2b72fe7` and the commit that added this note, no Lean file, no Lake file and no workflow changed.
 
+The metadata file for a second Palomar entry (`lean/palomar327/formalization.yaml`) was read against the Lean files and these records by a reviewing model instance (`palomar/nacharbeit/n-08-bericht.md`).
+
 Statement check: the statement of `Challenge327.lean` was compared with the claim independently by a reviewing model instance and by GPT 6.2 Sol before the proof was written (`pruefvermerke/S6-05-abgleich-endsatz-327.md`, `pruefvermerke/S6-FM1-abgleich-endsatz-327.md`); the file has not changed since. Status in this repository: geprüft (B-035, `pruefvermerke/B-035.md`).
 
 ## 3. Proof outline (lower bound)
@@ -41,14 +43,14 @@ For m = 7 the number (24m+2)/5 = 34 is an integer, so a decomposition of length 
 
 1. **Lengths below 34** are excluded by Yang's Theorem 1, formalised in this repository (`YangBounds.YangN3.yang_n3_infinite`).
 2. **Reduction to an infinite field.** A lower bound for all infinite extension fields gives the bound over K (`le_tensorRank_of_infinite`, with the field of rational functions K(X)).
-3. **Frame** (`YangBounds.K327.frame`, `K327Frame.lean`, line 58). Over an infinite field, a decomposition of length 34 has no zero form α_t. A generic change of basis followed by a rescaling gives a decomposition of length 34 that satisfies Yang's normalisation, has α_t(e₀₀) = 1 for every t, and has the fibre property: two indices with the same point (α_t(e₁₀), α_t(e₂₀)) have equal forms α_t, or both forms have rank 1 as 3×2 matrices.
-4. **Core** (`YangBounds.K327.kern`, `K327Kern.lean`, line 30). Over any field there is no such decomposition:
+3. **Frame** (`YangBounds.K327.frame`, `K327Frame.lean`, line 58). Over an infinite field, a decomposition of length 34 has no zero form α_t. A change of basis at a point outside the zero set of finitely many nonzero polynomials, followed by a rescaling, gives a decomposition of length 34 that satisfies Yang's normalisation, has α_t(e₀₀) = 1 for every t (e_ij are the standard matrix units), and has the fibre property: two indices with the same point (α_t(e₁₀), α_t(e₂₀)) have equal forms α_t, or both forms have rank 1 as 3×2 matrices.
+4. **Core** (`YangBounds.K327.kern`, `K327Kern.lean`, line 30). Once a decomposition is in this form, the field no longer matters: no decomposition with these three properties exists, over any field. (The infinite field of step 2 is needed only for the frame.)
    - the equality case fixes the ranks of Yang's maps L and H (6 and 4) and gives a three-dimensional space N and a one-dimensional space S, hence a distinguished vector w ∈ K³⁴;
-   - the kernel K′ of the map x ↦ Σ_t x_t C_t (dimension 13) and K″ = K′ + a₁K′ + a₂K′ (dimension 21), with a_i = (α_t(e_{i0}))_t, are described through w and polynomials of bounded degree in a₁, a₂, in two cases; in both, K″ is a module over the polynomial functions in a₁, a₂;
+   - the kernel K′ of the map x ↦ Σ_t x_t C_t (dimension 13) and K″ = K′ + a₁K′ + a₂K′ (dimension 21; entrywise products in K³⁴, with a_i = (α_t(e_{i0}))_t) are described through w and polynomials of bounded degree in a₁, a₂, in two cases; in both, K″ is a module over the polynomial functions in a₁, a₂;
    - decomposing K″ along the fibres of t ↦ (a₁(t), a₂(t)) shows that exactly 26 of the forms α_t have rank 1 and 8 have rank 2, and that w is nonzero at every index of rank 2;
    - a local computation with the Brent equations at such an index shows that w vanishes there.
 
-The list of the 32 Lean statements with their dependencies is `lean/prosa/s6_327_bauplan.md` (German). An earlier prose version along a longer route is `lean/prosa/s5_327_kette.md`; the Lean proof does not depend on it.
+The list of the 32 Lean statements with their dependencies is `lean/prosa/s6_327_bauplan.md` (German). An earlier prose version is `lean/prosa/s5_327_kette.md`. The Lean proof formalises a shorter route through the links of that prose; its correctness rests on the Lean kernel, not on the prose.
 
 ## 4. What the result depends on
 
@@ -70,6 +72,6 @@ Lean's kernel, Mathlib v4.36.0, the axioms `propext`, `Classical.choice`, `Quot.
 
 ## 7. AI disclosure
 
-This work was done by AI models, directed by the repository owner, who is not a mathematician. An orchestrating Claude session (Anthropic) assigned single tasks to further Claude sessions, which wrote the prose proofs, the Lean formalisation, the statement and solution files, the reviews and the literature checks. Model names are given only where the repository records them; see [rang-444.md](rang-444.md), section 8. For stage 6 (the Lean proof of this result) the project log records no model names of the task sessions; commits by a Claude session outside the project name "Claude Fable 5.2". GPT 6.2 Sol (OpenAI) was used for the independent check of the statement.
+This work was done by AI models, directed by the repository owner, who is not a mathematician. An orchestrating Claude session (Anthropic) assigned single tasks to further Claude sessions, which wrote the prose proofs, the Lean formalisation, the statement and solution files, the reviews and the literature checks. Model names are given only where the repository records them; see [rang-444.md](rang-444.md), section 8. For stage 6 (the Lean proof of this result) the project log records no model names of the task sessions; commit trailers of a separate Claude session, which prepared the rules of stages 6 and 7 and this note, name "Claude Fable 5.2". GPT 6.2 Sol (OpenAI) was used for the independent check of the statement.
 
 All rules, failed attempts and review records are in the repository (`PROTOKOLL.md`, `versuche/`, `pruefvermerke/`, `LOG.md`, `archiv/`).
