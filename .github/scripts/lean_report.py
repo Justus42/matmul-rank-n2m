@@ -94,6 +94,8 @@ MAIN_THEOREMS = [
     ("Palomar Solution: R<4,2,4> = 26 with the Challenge definitions (MatMulRank/Solution.lean)", "MatMulRank.rank_four_two_four_eq_26"),
     # S6-03: upper bound 35 for <3,2,7> by the explicit algorithm B-020.
     ("Upper bound <3,2,7> <= 35, explicit algorithm B-020 (Upper3x2x7.lean)", "YangBounds.Upper3x2x7.rank_three_two_seven_le_35"),
+    # S8-01: stage 8, gate item 1, the dimension bound (star) for K'' (abstract form).
+    ("Stage 8, dimension bound (star) for K'' (S8KppDimBound.lean)", "YangBounds.S8.kpp_dim_bound"),
 ]
 # S6-04: one row per statement G-01 to G-32 of the stage-6 skeleton for <3,2,7>
 # (lean/prosa/s6_327_bauplan.md, Section 3; report lean/prosa/s6_04_geruest.md).
