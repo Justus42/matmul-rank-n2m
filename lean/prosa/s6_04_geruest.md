@@ -460,7 +460,7 @@ theorem rank_three_two_seven_eq_35 (K : Type u) [Field K] : tensorRank K 3 2 7 =
 
 ### 2.1 Definitionen (`lean/YangBounds/K327Defs.lean`)
 
-In den Abschnitten der Datei sind `variable {m r : ℕ} (alg : BilinearAlgorithm K 3 2 m r)` gesetzt; `Scaled`, `aPoint`, `FiberProp`, `Yset`, `Om`, `fiber`, `chi`, `jv`, `piv`, `kappa`, `Kpp`, `wP`, `IsAModule`, `pr`, `syzMap`, `J30`, `Theta`, `IsW` nehmen `alg` als erstes ausdrückliches Argument (`pr` nur `r` implizit). Wiederverwendet, nicht neu definiert: `S4BedingterAusschluss.{aVec, bVec, pVec, qVec, Wmap, Kprime, Jspace, cVec, ev, mulP}`, `YangN3Teil3.{SN1, SN2, f, φ, J, Kbar, L, H, N, Ssub, bvec, W, avec, e32}`, `YangN3Teil2.{Var, matS, matT, rowT, changeBasis, IsPolyFun, IsNonzeroPolyFun, StronglyNormalized}`.
+In den Abschnitten der Datei sind `variable {m r : ℕ} (alg : BilinearAlgorithm K 3 2 m r)` gesetzt; `Scaled`, `aPoint`, `FiberProp`, `Yset`, `Om`, `fiber`, `chi`, `jv`, `piv`, `kappa`, `Kpp`, `wP`, `IsAModule`, `syzMap`, `J30`, `Theta`, `IsW` nehmen `alg` als erstes ausdrückliches Argument (`pr` hat kein `alg`). Wiederverwendet, nicht neu definiert: `S4BedingterAusschluss.{aVec, bVec, pVec, qVec, Wmap, Kprime, Jspace, cVec, ev, mulP}`, `YangN3Teil3.{SN1, SN2, f, φ, J, Kbar, L, H, N, Ssub, bvec, W, avec, e32}`, `YangN3Teil2.{Var, matS, matT, rowT, changeBasis, IsPolyFun, IsNonzeroPolyFun, StronglyNormalized}`.
 
 ```lean
 def coeffMat {n l : ℕ} (α : Matrix (Fin n) (Fin l) K →ₗ[K] K) : Matrix (Fin n) (Fin l) K :=
