@@ -16,7 +16,7 @@
 - Aussagen F-01 bis F-25: **17 mit `sorry`** (F-03 bis F-07, F-09 bis F-19, F-21), **2 aus dem Tor ohne `sorry`** (F-01, F-02, unverändert), **6 zusammengesetzt ohne eigenes `sorry`** (F-08, F-20, F-22, F-23, F-24, F-25).
 - Der Endsatz (F-23 `YangBounds.Fam.lower_bound_family` und F-24 `MatMulRank.lower_bound_family` mit dem Wortlaut von `MatMulRank/ChallengeFamily.lean`) und die Gegenprobe k = 1 (F-25) haben kein eigenes `sorry`. Sie folgen im Gerüst aus F-01 bis F-21 und vorhandenen Sätzen.
 - `FamDefs.lean` enthält kein `sorry`.
-- Axiom-Bericht: AXIOM_BERICHT_PLATZHALTER
+- Axiom-Bericht (Lauf 46282659546, Job 141408130357, im Pull Request auf `d53fa9e`): **3 der 25 Aussagen ohne `sorryAx`** (F-01, F-02, F-08), **22 mit `sorryAx`** (die 17 offenen und die 5 Zusammensetzungen F-20, F-22 bis F-25, die über sie laufen), 0 mit anderen Axiomen oder fehlend. Maßgeblich ist der Lauf auf `stufe8` nach dem Merge (Abschnitt 6).
 - Abweichungen vom Bauplan: nur in der Form, keine macht eine Aussage leichter (Abschnitt 3).
 - Lücken im Sinn des Protokolls: **keine** (Abschnitt 5).
 
@@ -441,11 +441,19 @@ Keine zwei Aufträge teilen eine Datei. Ändert ein Beweis den Wortlaut seiner A
 - F-04, `φ_0(Ŝ) = V_0`: Ŝ = N ∩ φ_1^{-1}φ_0(N) ∩ φ_2^{-1}φ_0(N), unter (SC) ist φ_i = a_i·φ_0, φ_0 ist injektiv, und φ_0(N) = f_0(N); das Bild ist {g ∈ f_0(N) : a_ig ∈ f_0(N)} = V_0.
 - F-06: Injektivität von Θ auf J³_0 und Θ(J³_0) ∩ K′ = 0 kommen aus `decomp_W_Theta_eq_zero` (allgemein, ohne Voraussetzung); die Formel Θ = c_1j_1 + c_2j_2 auf J³_0 ist reine Rechnung mit c_i = b_i − a_ib_0.
 - F-07: Θ(δ(h)) = −(c_1h_0 + c_2h_1 + ω_12h_2) gilt ohne (SC), weil `cVec` als b_i − a_i·b_0 erklärt ist (`S4BedingterAusschluss.lean`, Zeile 359).
-- Endsatz: Er folgt im Gerüst aus F-01 bis F-21 (Lean-Bau, Abschnitt 6).
+- Endsatz: Er folgt im Gerüst aus F-01 bis F-21; der Bau ist grün, und die Zusammensetzungen F-20, F-22 bis F-25 haben kein eigenes `sorry` (Abschnitt 6).
 
 ## 6. Bau und Axiom-Bericht
 
-BAU_PLATZHALTER
+Lauf im Pull Request: `lean-project.yml` 46282659546, Job 141408130357, Kopf `d53fa9e`, success. Aus dem Log:
+
+- „shared definitions and imports identical“; „Build completed successfully (4385 jobs).“
+- „SORRY: 17 declaration(s) with 'declaration uses sorry' in the build log“ und „SORRY: 17 'sorry' token(s) in the sources outside comments“, alle in `FamBasics` (2), `FamBrent` (2), `FamDelta` (1), `FamRestfall` (2), `FamV0` (2), `FamGM` (3), `FamSatzG` (1), `FamG4` (1), `FamOperators` (1), `FamLocal` (1), `FamFrame` (1), also genau die 17 vorgesehenen. „INTENDED: 3 declaration(s) and 3 token(s)“ (die drei Aussagen-Dateien).
+- „TOTAL: SORRY=22, STANDARD=102“.
+- „SKELETON <3,2,5k+2> (F-01 to F-25): 22 with sorryAx, 3 without sorryAx (STANDARD), 0 OTHER or MISSING, of 25“. Ohne `sorryAx`: F-01 `YangBounds.S8.kpp_dim_bound`, F-02 `YangBounds.S8.kpp_dim_bound_alg`, F-08 `YangBounds.Fam.frame_gen`, je „propext, Classical.choice, Quot.sound“. Alle übrigen zeigen „propext, sorryAx, Classical.choice, Quot.sound“.
+- Unverändert: „SKELETON <3,2,7> (G-01 to G-32): 0 with sorryAx, 32 without sorryAx“, „FINAL <3,2,7>: 4 of 4 named theorems STANDARD“; `YangBounds.S8.kpp_finrank_eq_21` weiter ohne `sorryAx`.
+
+Lokal habe ich nicht fertig gebaut: Mathlib lief aus den Quellen und war beim Lauf in Actions noch nicht fertig; der Bau wurde danach abgebrochen. Maßgeblich ist der Lauf in Actions. Den Lauf auf `stufe8` nach dem Merge nennt die Meldung an den Orchestrator.
 
 ## 7. Dateien und Verbrauch
 
