@@ -466,3 +466,23 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (Zustim
 - **Feststellung des Orchestrators:** Das Fertig-Kriterium der Stufe 9 ist erfüllt (vier Aufträge geliefert, Beleg auf `0a32d03` eingetragen). Der Orchestrator hält an und berichtet Justus.
 - **Offen bei Justus:** die sechs Abweichungen aus `palomar/nacharbeit/n-09-bericht.md` zu Pull Request 251; die Bewertung der Auslegung (e) (Abruf von `www.mathnet.ru` mit Browser-Kennung); die drei veralteten Gedächtniseinträge.
 - Kein Statuswechsel an Behauptungen.
+
+## 29.11.2026 · Entwurf zum dritten Eintrag bei Palomar (Familie)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt.
+
+- **Merges durch Justus** (aus Git): Pull Request 250 als `08cd25f`, Pull Request 249 (`stufe8` nach `main`) als `7701b36f676af0d3b718647ed263253eff994958`. Zwischen `3781880` und `7701b36` unterscheidet sich unter `lean/` und `.github/` nur `lean/prosa/s8_19_schlusslauf.md` (`git diff --name-only`).
+- **Läufe auf `7701b36`** (Abfrage um etwa 22:00 UTC): Bau 46313113319 und Comparator 46313113287 success, Zweitlauf B-016 46313113293 success, Zweitlauf 46313113279 lief noch.
+- **Neu:** `lean/palomarFamily/formalization.yaml` (Entwurf der Metadaten, nach dem Muster von `lean/palomar327/formalization.yaml`), `ergebnisse/schranke-familie.md` (Ergebnisseite). **Geändert:** `README.md` (Statussatz, Tabellenzeile, Abschnitt „⟨3,2,5k+2⟩ in Lean“, Plan-Punkte 8 und 9), `STATUS.md`.
+- **Stand der Texte:** Kein Prüfer hat sie gelesen. Die Angabe zur Neuheit („to our knowledge“, für k ≥ 2) ist als vorläufig gekennzeichnet, bis die in Stufe 7 nicht erreichbaren Arbeiten gelesen sind. Die Laufnummern gehören zu `3781880`; für den Commit der Einreichung sind sie zu ersetzen.
+- **Nicht geändert:** alle Lean-Dateien, alle Workflows, `pruefvermerke/`, der Status aller Behauptungen, die Dateien der Einträge zu 4×2×4 und 3×2×7.
+
+## 30.11.2026 · Entwurf zum dritten Eintrag: Abweichungen aus N-09 eingearbeitet
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt.
+
+- **Grundlage:** `palomar/nacharbeit/n-09-bericht.md`, Abschnitt 6 (acht Punkte, gelesen am Commit `2bc6141`).
+- **Eingearbeitet in `lean/palomarFamily/formalization.yaml` und `ergebnisse/schranke-familie.md`:** (1) Die Neuheit stützt sich auf die Prüfungen vom 29.11.2026, die der Familie galten; die vom 26.11. betrafen ⟨3,2,7⟩ und ⟨4,2,4⟩. (2) Der Aussagen-Abgleich lag nach `kpp_dim_bound` und vor `kpp_dim_bound_alg`. (3) Tsyganov u. a. geben für m = 5k+2 ebenfalls 24k + 10. (4) Der Kopf der yaml nennt den Stand nach Stufe 9. (5) Modellangaben: Ausnahme für die Literaturwache der Stufe 7, Gemini-Zeile der Vorlage übernommen. (6) Voraussetzungen von `frame_gen` genannt. (7) Voller Name `YangBounds.le_tensorRank_of_infinite`. Punkt (8), Mathlib nur als Commit belegt, bleibt wie in der Vorlage: Der Commit steht dabei.
+- **Zu den vier Arbeiten auf mathnet.ru** sagen die Texte nur, welche Formate sie behandeln (⟨3,2,3⟩, ⟨m,2,2⟩, ⟨4,2,2⟩, ⟨5,2,2⟩). Das deckt `lit/LESUNG-2026-11-29-S9.md` schon nach Titeln und Abstracts (Abschnitte 1 bis 7) und ebenso nach dem Nachtrag in Abschnitt 8. Die Texte hängen deshalb nicht davon ab, wie Justus den Abruf mit Browser-Kennung wertet.
+- **Läufe auf `0a32d03b849b9edd4520cd3fac2432e6348d9310`, vom Chat außerhalb des Projekts in den Logs nachgesehen** (kein Prüfurteil, ändert keinen Status): Bau 46316022955, Job 141513048618: „commit: 0a32d03b…“, „shared definitions and imports identical in all three statement files“, „SORRY: 0 declaration(s) …“, „AXIOM-RESULT|MatMulRank.lower_bound_family|propext, Classical.choice, Quot.sound“, „SKELETON <3,2,5k+2> (F-01 to F-25): 0 with sorryAx, 25 without sorryAx (STANDARD)“. Zweitlauf 46316020050, Job 141513619777: „CHECKED COMMIT: 0a32d03b…“, „L4C-SUMMARY|checked=80|ok=80|failed=0“, „L4C-FRESH|MatMulRank.SolutionFamily|exit=0“. Comparator 46315994252, Job 141516470965: „COMPARATOR-SUMMARY|fam|MatMulRank.ChallengeFamily|MatMulRank.SolutionFamily|OK“, con-ron 21481, Kontrolle „exit=1 (expected non-zero)“, dazu 444 und 327 je „OK“. Alle drei Läufe sind von Hand gestartet (`workflow_dispatch`). Zwischen `0a32d03` und `main` (Kopf `a56a476`) ist unter `lean/` und `.github/` nichts geändert.
+- **Stand:** Die geänderte Fassung hat kein Prüfer gelesen. Kein Status geändert, keine Lean-Datei, kein Workflow.
