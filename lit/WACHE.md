@@ -872,3 +872,24 @@ Alle Abfragen am 29.11.2026 ab 14:59 UTC.
 | solven-eu/matmulcatalog | `b6f31a8763b71b0e71ee1d26eea4ef77204abd30` | unverändert |
 
 openai/math: HEAD wie in S7-LW, damit keine neuen Commits, keine neuen Familien in `CONTENTS.md` und keine neuen Verzeichnisse in `preprints/`. fallnlove/mm325_proof: keine neuen Commits.
+
+**4. FMM-Lille** (15:01 UTC)
+
+- `curl -s https://fmm.univ-lille.fr/` → 200, 3487735 Byte, `Last-Modified: Sun, 29 Nov 2026 09:59:10 GMT`, gleiche Größe und gleiches Datum wie in S7-LW.
+- `curl -s https://fmm.univ-lille.fr/2x3x12.html` → 200, 4215 Byte, `Last-Modified: Fri, 29 May 2026 18:30:59 GMT`. Wörtlich: „Description of fast matrix multiplication algorithm: ⟨2×3×12:60⟩“, „The algorithm ⟨2×3×12:60⟩ is the (Kronecker) tensor product of ⟨1×1×2:2⟩ with ⟨2×3×6:30⟩“.
+- `curl -s https://fmm.univ-lille.fr/3x2x12.html` → 404 (236 Byte). Der Katalog führt die Familie nur als 2x3xm.
+- `curl -s https://fmm.univ-lille.fr/2x3x7.html` → 200, 8754 Byte, `Last-Modified: Fri, 29 May 2026 18:30:16 GMT`, ⟨2×3×7:35⟩ unverändert.
+- Zeilen der Familie aus der Haupttabelle (Format: bester Rang / klassischer Rang): 2x3x3 15/18, 2x3x4 20/24, 2x3x5 25/30, 2x3x6 30/36, 2x3x7 35/42, 2x3x8 40/48, 2x3x9 45/54, 2x3x10 50/60, 2x3x11 55/66, 2x3x12 60/72, 2x3x13 65/78, 2x3x14 70/84, 2x3x15 75/90, 2x3x16 80/96, 2x3x17 85/102. Für m von 3 bis 17 überall 5m. Für m = 5k + 2 (7, 12, 17) also 35, 60, 85, kein Verfahren der Länge 24k + 10 (34, 58, 82).
+
+**5. Register Palomar** (ab 15:01 UTC)
+
+- `curl -sS https://palomar-registry.org/` → 200, 6683 Byte.
+- `curl -sS https://www.palomar-registry.org/` → `000`, „curl: (56) CONNECT tunnel failed, response 403“; mit `-v`: `HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)`. Weiter gesperrt, kein Umweg.
+- Gesamtes Register über `https://data.palomar-registry.org/api/v1/results` ohne Filter, den `next`-Verweisen gefolgt (`?cursor=…`): 69 Seiten, 1708 Einträge, alle IDs verschieden, `totals` `{"results": 1708, "projects": 1298}`, `revision` 1590 (S7-LW: 1702, `revision` 1584). Gekürzt wie zuvor nur PALOMAR-2026-11-27-000016.
+- Neu seit S7-LW (`published_at` nach 2026-11-29T13:46:54Z): sechs Einträge, PALOMAR-2026-11-29-000078 („Counting major star triples in marked Spectre subdivisions (A400813)“), -000079 („A cubic differential equation for pattern-avoiding labelled binary trees (A258969)“), -000080 („The Erdős similarity problem in the large“), -000081 („Selection, resonance and start-up in nanofluid boundary-layer energy equations“), -000082 („Generating function for square arrays with prescribed 2-by-2 sums (A159225)“), -000083 („A Counterexample to Wooley's L^1 Question for Beatty Sequences in Lean 4“). Keiner zur Matrixmultiplikation oder zum Tensorrang.
+- Über alle 1708 Einträge (ganzer JSON-Datensatz je Eintrag), ohne Groß-/Kleinschreibung:
+  - Fach: `matrix multiplication|matrix-multiplication|matmul|tensor rank|bilinear (algorithm|complexity)|multiplication tensor|strassen|hopcroft|border rank|\(n, ?2, ?m\)|⟨n, ?2, ?m⟩|⟨3, ?2, ?m⟩|\(3, ?2, ?m\)`. Treffer: 2026-11-28-000095, 2026-11-26-000064 (projekteigen, 4×2×4), 2026-11-21-000018, 2026-11-14-000006, 2026-11-14-000005, 2026-10-28-000017, 2026-10-28-000015, 2026-10-13-000009, 2026-10-11-000007, 2026-10-08-000005, 2026-10-07-000007, 2026-09-30-000014, 2026-09-01-000006. Dieselbe Liste wie in S7-LW.
+  - Format: drei ein- oder zweistellige Zahlen mit `x`, `×`, Komma oder `\times` als Trenner, als Menge {2,3,7}, {2,3,12} oder {2,3,17}. Treffer nur 2026-11-29-000005 und 2026-10-17-000018 („2, 3, 7“, fachfremd wie zuvor). Nichts zu {2,3,12} oder {2,3,17}.
+- Such-Schnittstelle `?q=<q>` (alle 200, Zahl der gelieferten Einträge): `matrix multiplication` 17, `tensor rank` 17, `3x2x12` 0, `2x3x12` 0, `3x2x7` 0, `MatMulRank` 1 (2026-11-26-000064), `Hopcroft Kerr` 1 (dieselbe), `matmul` 2 (2026-11-26-000064, 2026-09-30-000014), `Justus42` 1 (2026-11-26-000064), `lower bound tensor` 10 (2026-11-28-000095 „Generic Rank of Complex Cubic Tensors (Lickteig 1985) in Lean 4“, 2026-11-27-000017, 2026-11-27-000016, 2026-11-26-000064, 2026-11-26-000043, 2026-11-17-000016, 2026-11-16-000011, 2026-10-21-000012, 2026-10-11-000007, 2026-10-08-000005; nach Titeln keiner zu ⟨3,2,m⟩).
+- `curl -sS https://data.palomar-registry.org/versions/PALOMAR-2026-11-26-000064.json` → 200: weiter eine Version, `"status": "registered"`, `"version": 1`.
+- Kein Aufruf von submit.palomar-registry.org, kein Formular.
