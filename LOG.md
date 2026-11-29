@@ -3619,3 +3619,36 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
   - S6-16: G-06 `decomposition`, G-07 `condition_D'`, G-08 `omega_mul_J`, `lean/YangBounds/K327Decomp.lean`
   - S6-17: G-09 `closing_lemma`, `lean/YangBounds/K327Closing.lean`
 - Verteilung nach Bauplan Abschnitt 7, Runde 4 („übriger Kern I“).
+
+## 29.11.2026 · Stufe 6, Runde 4 von 12 abgeschlossen (Schreibhand, aus Git und Job-Logs; Angaben der Berichte und Wertung des Orchestrators)
+
+- Verbrauch: 6 Subagenten (S6-12 bis S6-17), 0 Fremdmodell-Anfragen. Dauer nach Git: Vergabe etwa 09:52 bis 09:55 UTC (Angabe des Orchestrators), erster Commit f509a9c um 09:52:51 UTC, letzter Merge 538dd53 um 10:27:04 UTC, also etwa 34 Minuten.
+- Laut Berichten (übermittelt vom Orchestrator): alle sechs Zieldateien ohne eigenes `sorry`, keine Wortlautänderung, kein Änderungsbedarf an fremden Dateien, keine Lücke. Von der Schreibhand nachgesehen auf `stufe6` bei 538dd53: In `K327Restfall.lean`, `K327Spaces.lean`, `K327Brent.lean`, `K327VectorW.lean`, `K327Decomp.lean` und `K327Closing.lean` kommt das Wort `sorry` nicht vor.
+- Merges auf `stufe6` (UTC) und `lean-project.yml` je Merge, alle success:
+  - S6-12 G-01 `restfall`: PR #196, Commit f509a9c (09:52:51); Merge **3d7c97b96ef10af542333a66d2ea8e6ef5913c5e** (09:57:01); Lauf 46249886391, Job 141305490599.
+  - S6-14 G-04 `brent_groups`: PR #197, Commit 0338400 (09:55:15); Merge **6e0c5f6150759593eff88e45bda15556ab767d2d** (10:02:50); Lauf 46250360961, Job 141306969782. Laut Bericht ohne G-02 und ohne `G3_finrank_ker_W`.
+  - S6-13 G-03 `spaces`: PR #198, Commits 5586918 (09:55:41), 0146942 (09:59:43), 54bdce3 (10:03:43); Merge **93b7d3c9dbb99d29e41b4335562bbe11dc91df08** (10:07:43); Lauf 46250767114, Job 141308251703.
+  - S6-17 G-09 `closing_lemma`: PR #199, Commits 393fa98 (09:57:11), 598a73d (10:00:40); Merge **f6fceafa36942ccac9e18dee38ea2b77b95eeb83** (10:11:20); Lauf 46251072192, Job 141309200862. Laut Bericht ohne Teilen durch 2.
+  - S6-16 G-06 `decomposition`, G-07 `condition_D'`, G-08 `omega_mul_J`: PR #200, Commits 335aab8 (09:57:53), b26bace (10:00:21); Merge **45e45af65fa2c68931ed018a9d10de811e01a24b** (10:22:42); Lauf 46252024587, Job 141312168379.
+  - S6-15 G-05 `vector_w`: PR #201, Commit a86421b (10:03:56); Merge **538dd53c2b22d64eddcf46f412cb1131d1b1a3cc** (10:27:04); Lauf 46252379958, Job 141313311524.
+  - Zusammenführungen der Arbeitszweige mit `stufe6` zwischen 09:59:14 und 10:22:56 UTC (1cbefad bis 9e4e5c1), ohne eigenen Inhalt laut Betreff.
+- `stufe6` blieb in dieser Runde grün: Kein `lean-project.yml`-Lauf auf `stufe6` zwischen 3d7c97b und 538dd53 endete mit failure.
+- **Letzter Lauf der Runde:** `lean-project.yml` auf 538dd53, Lauf **46252379958**, Job **141313311524**, success (10:27:07–10:30:07). Log: „commit: 538dd53c2b22d64eddcf46f412cb1131d1b1a3cc“, „shared definitions and imports identical“, „Build completed successfully (4347 jobs).“, „SORRY: 10 declaration(s) with 'declaration uses sorry' in the build log“, „SORRY: 10 'sorry' token(s) in the sources outside comments“, „INTENDED: 2 declaration(s) and 2 token(s) in the statement files (MatMulRank/Challenge.lean, MatMulRank/Challenge327.lean), deliberate holes, not counted above“, „TOTAL: SORRY=21, STANDARD=77“, „SKELETON <3,2,7> (G-01 to G-32): 21 with sorryAx, 11 without sorryAx (STANDARD), 0 OTHER or MISSING, of 32“. 98 Zeilen `AXIOM-RESULT`: 77 nur Standard, 21 mit `sorryAx`. Die elf Aussagen des Gerüsts ohne `sorryAx` laut Log: `restfall` (G-01), `scaled_basics` (G-02), `spaces` (G-03), `brent_groups` (G-04), `vector_w` (G-05), `decomposition` (G-06), `condition_D'` (G-07), `omega_mul_J` (G-08), `closing_lemma` (G-09), `interpolation` (G-15), `fiber_decomposition` (G-16).
+- Zweitläufe:
+  - auf 9400e9c (aus Runde 3): Lauf 46248984023, Job 141303685307, success (09:50:02–10:00:47): „CHECKED COMMIT: 9400e9c48add836f7ed8265b93c4e4ea8b16e329“, „olean/ilean/trace files in fresh checkout: 0“, „lines with 'sorry': 20“, „lines with 'error': 0“, „L4C-SUMMARY|checked=61|ok=61|failed=0“, „L4C-FRESH|YangBounds.Transponiert444|exit=0“.
+  - auf 3d7c97b: Lauf 46249886390, success (Log nicht gelesen).
+  - auf 6e0c5f6 (46250360955), 93b7d3c (46250767130) und 45e45af (46252024490): cancelled, von späteren Pushes abgelöst.
+  - auf f6fceaf: Lauf 46251072219, Job 141310370878, success (10:15:54–10:27:20): „CHECKED COMMIT: f6fceafa36942ccac9e18dee38ea2b77b95eeb83“, „olean/ilean/trace files in fresh checkout: 0“, „lines with 'sorry': 16“, „lines with 'error': 0“, „L4C-SUMMARY|checked=61|ok=61|failed=0“, „L4C-FRESH|YangBounds.Transponiert444|exit=0“.
+  - auf 538dd53: Lauf 46252380007, um 10:35 UTC noch in Arbeit. Ergebnis folgt.
+- Fortschritt (Orchestrator, Regel ab dem Gerüst): neu ohne `sorryAx` G-01, G-03, G-04, G-05, G-06, G-07, G-08 und G-09 (am Log bestätigt, siehe oben). Runde mit Fortschritt, Zähler ohne Fortschritt 0 von 3. Budget 4 von 12 Runden, Fremdmodell 1 von 2. Aussagen des Gerüsts: **21 mit `sorryAx`, 11 ohne**; eigene `sorry` noch in 10 Aussagen (G-10 bis G-14, G-23 bis G-27), passend zu „SORRY: 10“ im Bau. Kein Status geändert, kein Fertig-Kriterium erfüllt, keine Abbruchregel greift, keine Lücke offen.
+
+## 29.11.2026 · Stufe 6, Runde 5 von 12 vergeben (Orchestrator)
+
+- Vergeben etwa 10:35 bis 10:38 UTC, 5 Subagenten, kein Fremdmodell, kein Prüfer, alle Pull Requests an `stufe6`:
+  - S6-18: G-10 `shape_e3`, `lean/YangBounds/K327CaseE3Shape.lean`
+  - S6-19: G-11 `satzR_e3`, `lean/YangBounds/K327CaseE3SatzR.lean`
+  - S6-20: G-12 `shape_e2`, `lean/YangBounds/K327CaseE2Shape.lean`
+  - S6-21: G-13 `satzR_e2`, `lean/YangBounds/K327CaseE2SatzR.lean`
+  - S6-22: G-14 `koszul_deg2`, `lean/YangBounds/K327Koszul.lean`
+- Verteilung nach Bauplan Abschnitt 7, Runde 5 („übriger Kern II“).
+- Lesart (strengere, Orchestrator): Der sechste Platz bleibt leer; der Rahmen beginnt erst, wenn kein Kernauftrag mehr offen ist („zuletzt der Rahmen“).
