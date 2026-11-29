@@ -500,3 +500,15 @@ Offenlegung: Ein einzelner GET ohne Daten an `https://submit.palomar-registry.or
 ### Einschränkungen
 
 Register Palomar nur mittelbar geprüft. Keine Vollständigkeit garantiert.
+
+---
+
+## 29.11.2026 (zu Beginn von Stufe 6)
+
+Auftrag S6-LW (Rolle Literaturwächter), außerhalb der Runden. Zeiten aus den Git-Zeitstempeln der Commits auf dem Zweig `claude/project-thread-9hmwc2` (Ausgangspunkt `45a9c02`). Das wörtliche Suchprotokoll steht in diesem Eintrag, weil der Auftrag nur `lit/WACHE.md` freigibt. Ausführender Thread meldet als Modellbezeichnung claude-opus-5-5. Keine Subagenten, keine Abruf-Agenten, keine Fremdmodell-Anfrage.
+
+Vergleichsstand aus den letzten Einträgen: arXiv:2609.14393 v3 (12.10.2026), arXiv:2609.22054 v1 (18.09.2026), fallnlove/mm325_proof `759cf4a8`, openai/math `3344da59`, cs.CC zuletzt direkt gelesen am 26.11.2026.
+
+### Suchprotokoll
+
+(wird fortgeschrieben)
