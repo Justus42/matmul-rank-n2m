@@ -6,8 +6,9 @@ Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der 
 
 ## Stand
 
-- **Stufe 6 ist beendet** (nach Runde 7, Fertig-Kriterium erfüllt). Der Orchestrator hält an. Eine weitere Stufe gibt es nur mit neuer Protokollversion und Startnachricht von Justus
-- Protokoll: Version 0.8
+- **Stufe 6 ist beendet** (nach Runde 7, Fertig-Kriterium erfüllt). Der Orchestrator hält an
+- **Stufe 7 ist beschlossen** (Protokoll 0.9, Abschnitt 3: Erkundung, 3 Runden) und beginnt mit der Startnachricht von Justus
+- Protokoll: Version 0.9
 - Lean-Stand auf `main`: Merge von `stufe6` bei 2b72fe7 (Bau, Zweitlauf und Comparator dort gelaufen, siehe `palomar/BELEGE-327.md`)
 
 ## Hauptergebnisse
@@ -17,7 +18,7 @@ Kopie aus `pruefvermerke/README.md`, Stand 29.11.2026. Maßgeblich für den Stat
 | Nr. | Inhalt | Status | Stand |
 |---|---|---|---|
 | B-034 | R(⟨4,2,4⟩) = 26 über jedem Körper, Lean `Gleich444.rank_four_two_four_eq_26` | geprüft | bei Palomar registriert als `MatMulRank.rank_four_two_four_eq_26` (PALOMAR-2026-11-26-000064, Commit 53e9608398bbeaaa7b9306d5b732f23ff6997171) |
-| B-035 | R(⟨3,2,7⟩) = 35 über jedem Körper, Lean `MatMulRank.rank_three_two_seven_eq_35` (`main`, 2b72fe7) | geprüft | nicht registriert. Öffentlich als Ergebnis bezeichnet wird es erst nach Freigabe des Repository-Eigentümers |
+| B-035 | R(⟨3,2,7⟩) = 35 über jedem Körper, Lean `MatMulRank.rank_three_two_seven_eq_35` (`main`, 2b72fe7) | geprüft | nicht registriert. Freigabe zur öffentlichen Nennung erteilt von Justus am 29.11.2026, „analog zum ersten Palomar-Eintrag“; README und `ergebnisse/` folgen mit Pull Request 215 |
 | B-033 | Kette zu R(⟨3,2,7⟩) ≥ 35 in Prosa, Glieder K-1 bis K-41 | behauptet | Kettendatei nicht berichtigt; der Lean-Beweis zu B-035 geht den kurzen Weg nach `lean/prosa/s6_327_bauplan.md` |
 
 Kein Mensch vom Fach hat einen der Beweise gelesen.
@@ -26,7 +27,7 @@ Kein Mensch vom Fach hat einen der Beweise gelesen.
 
 Aus dem Abschluss von Stufe 6, im Wortlaut:
 
-1. Freigabe, ob und wie das Ergebnis öffentlich genannt wird. README und `ergebnisse/` sind unverändert; die Tabelle in PROTOKOLL.md Abschnitt 2 nennt für 3×2×7 weiter 34/35 und kann nur von ihm geändert werden.
+1. (Entschieden am 29.11.2026: Freigabe erteilt, siehe Logbuch.) Freigabe, ob und wie das Ergebnis öffentlich genannt wird. README und `ergebnisse/` sind unverändert; die Tabelle in PROTOKOLL.md Abschnitt 2 nennt für 3×2×7 weiter 34/35 und kann nur von ihm geändert werden.
 2. Zweiter Eintrag bei Palomar und `formalization.yaml` (enthält nichts zu 3×2×7).
 3. Lesart zum gewollten `sorry` der Aussagen-Datei `Challenge327.lean` auf `main` (weniger strenge Lesart des Orchestrators, Vergabe Runde 7).
 4. Zeitangabe des Eintrags zu 4×2×4: Register 2026-11-26T23:15:51Z gegen 23:18:25 UTC im Repo (S6-LW-N).

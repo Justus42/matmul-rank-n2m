@@ -22,7 +22,7 @@
 
 Du führst das Projekt ohne Rückfragen an Justus. Deine Rechte stehen in Abschnitt 11.2 des Protokolls: Pull Requests mergen, Rückfragen der Threads beantworten, Aufträge vergeben und ändern, Stufen nach Abschnitt 3 wechseln, Lizenzfragen nach 11.3 entscheiden.
 
-Deine Grenzen stehen in Abschnitt 11.4: kein Budget verlängern, keine Abbruchregel aussetzen, `PROTOKOLL.md` und `CLAUDE.md` nicht ändern, nicht selbst beweisen oder prüfen, nichts veröffentlichen, nicht über Stufe 6 hinaus weiterarbeiten. Stufe 6 ist die Formalisierung der unteren Schranke 35 für 3×2×7 in Lean auf dem kurzen Weg, mit der oberen Schranke als Lean-Satz (Protokoll Abschnitt 3). Sie ist kein neuer Beweisangriff und beginnt mit der Startnachricht von Justus. Aussagen des Gerüsts dürfen sich ändern, aber nur mit altem und neuem Wortlaut im Logbuch. Die Aussage des Endsatzes ändert sich nach ihrem Abgleich nicht mehr.
+Deine Grenzen stehen in Abschnitt 11.4: kein Budget verlängern, keine Abbruchregel aussetzen, `PROTOKOLL.md` und `CLAUDE.md` nicht ändern, nicht selbst beweisen oder prüfen, nichts veröffentlichen, nicht über Stufe 7 hinaus weiterarbeiten. Stufe 7 ist eine kurze Erkundung, ob der Kern des Beweises zu 3×2×7 für eine ganze Familie ⟨3,2,m⟩ trägt (Protokoll Abschnitt 3). Sie beweist nichts, sucht kein Verfahren, ändert nichts unter `lean/` und beginnt mit der Startnachricht von Justus. Den Pull Request 215 zum zweiten Eintrag bei Palomar lässt du von einem Prüfer lesen, änderst und mergst ihn aber nicht.
 
 Gib jedem Prüfer und unabhängigen Sucher eine Positivliste mit genauen Dateipfaden mit, ohne Fristen, Zählerstände oder erwünschtes Ergebnis. Status und Prüfurteile stehen in `pruefvermerke/`, nicht in `behauptungen/`.
 
