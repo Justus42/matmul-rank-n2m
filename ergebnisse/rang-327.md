@@ -61,7 +61,7 @@ Lean's kernel, Mathlib v4.36.0, the axioms `propext`, `Classical.choice`, `Quot.
 - No human mathematician has reviewed the proof. The intermediate Lean statements were not reviewed separately; only the final statement was compared with the claim.
 - Novelty is "to our knowledge": it rests on the literature checks recorded in `lit/`.
 - Nothing is claimed for other formats. In particular, the argument uses that Yang's bound is attained without rounding for m = 7; for ⟨3,2,m⟩ with larger m the gap between Yang's bound and the Hopcroft–Kerr formula grows with m.
-- The result is not registered in the Palomar registry at the time of this note. Palomar's own check has not been run on it.
+- The result is registered in the Palomar registry as [PALOMAR-2026-11-29-000120, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000120&version=1), registered on 29 November 2026 (added to this note the same day). The repository owner submitted it from commit `5880fa6fa84c4462b3fe8c2f993aaf220c37ff89`. According to the registry page, as shown in screenshots by the repository owner, Palomar's comparator run accepted the Solution against the Challenge with Lean's kernel and the independent kernels nanoda and con-ron, and an automated review compared the formal statement with the informal claim. The registry page says of itself that this is "not human peer review or a novelty certificate". No agent of this project read the registry record directly.
 
 ## 6. Sources
 
