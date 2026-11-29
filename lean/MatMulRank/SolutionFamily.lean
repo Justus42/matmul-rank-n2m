@@ -20,7 +20,7 @@ statement of `MatMulRank.lower_bound_family` from the project's theorem
 `YangBounds.Fam.lower_bound_family` (`YangBounds/FamEndsatz.lean`), transported along the bridge
 `MatMulRank.tensorRank_eq_yangBounds` (`MatMulRank/Solution.lean`).
 
-This file has no `sorry` of its own. No comparator configuration refers to it.
+This file has no `sorry` of its own. Its comparator configuration is `lean/comparatorFamily.json`.
 -/
 
 namespace MatMulRank

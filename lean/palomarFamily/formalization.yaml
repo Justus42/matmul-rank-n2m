@@ -9,16 +9,14 @@
 # a further submission of the same repository with selected project `lean`, Comparator path
 # `lean/comparatorFamily.json` and metadata path `lean/palomarFamily/formalization.yaml`.
 #
-# No reviewer has read this file yet. The repository owner approved naming the result on
-# 29 November 2026 (LOG.md).
+# An earlier version of this file (commit 2bc6141) was read against the Lean files and the
+# records by a reviewing model instance (task S9-02, palomar/nacharbeit/n-09-bericht.md). Its
+# remarks were worked in afterwards; no reviewer has read the changes. The repository owner
+# approved naming the result on 29 November 2026 (LOG.md).
 #
-# Before submission, to be done or confirmed by the repository owner:
-# - the reading of the sources that were not reachable in stage 7 (stage 9, task 1); the
-#   wording on novelty below is provisional until then;
-# - a reviewing model instance reads this file against the Lean files and the records
-#   (stage 9, task 2), and its remarks are worked in;
-# - the run numbers in review.notes are those of the commit that is submitted (stage 9 changes
-#   a comment in MatMulRank/SolutionFamily.lean and a workflow, so the runs will be repeated);
+# Before submission, to be confirmed by the repository owner:
+# - that the Lean sources and workflows of the submitted commit are those of 0a32d03 (the
+#   later runs named in review.notes ran on that commit), or the runs are repeated;
 # - author, maintainer and license (carried over from the earlier entries);
 # - a literature check on the day of submission.
 version: v0.4
@@ -36,8 +34,9 @@ project:
     formalises); for m = 5k+2 it equals 24k + 10, and this entry improves it by one. For
     k = 1 the statement is the lower bound 35 for <3,2,7> of entry PALOMAR-2026-11-29-000120,
     reached here by a different route, without the case distinction of that proof. To our
-    knowledge the bound is new for k >= 2 (literature search recorded in lit/ of this
-    repository). The entry does not determine the rank for k >= 2: the formula
+    knowledge the bound is new for k >= 2 (literature checks of 29 November 2026 aimed at
+    the family, recorded in lit/ of this repository; earlier checks of 26 November 2026
+    concerned <3,2,7> and <4,2,4>). The entry does not determine the rank for k >= 2: the formula
     ceil((3pn + max(n,p))/2) of Hopcroft and Kerr (Cornell Technical Report 69-44, 1969,
     Theorem 1) gives the upper bound 5m = 25k + 10, which is not formalised here for
     k >= 2; for k = 2 this leaves 59 <= R(<3,2,12>) <= 60.
@@ -52,7 +51,7 @@ project:
     matrix units), and has the following fibre property: two indices t, t' with the same
     point (alpha_t(e_10), alpha_t(e_20)) have equal forms alpha_t, alpha_t', or both forms
     have rank 1 as 3 x 2 matrices (Lean theorem `YangBounds.Fam.frame_gen`, stated for all m
-    and all lengths). No such decomposition exists over any field (Lean theorem
+    and all lengths, over infinite fields and for decompositions without zero forms). No such decomposition exists over any field (Lean theorem
     `YangBounds.Fam.kern_fam`): the equality case fixes the ranks of Yang's maps L and H
     (4k+2 and 2k+2) and the dimensions of two further spaces N and S (3k and 3k-2). The kernel K' of
     the map x -> sum_t x_t C_t has dimension 9k+4. Let K'' = K' + a_1 K' + a_2 K' (entrywise
@@ -86,9 +85,11 @@ sources:
     type: original-proof
     relationship: other
     note: >-
-      First presented in this repository (literature checks of 26 and 29 November 2026,
-      recorded in lit/). Provisional: four sources named in erkundung/s7-05-literatur.md
-      could not be reached in stage 7 and are read in stage 9.
+      First presented in this repository. Literature checks of 29 November 2026 aimed at
+      the family (lit/WACHE.md); earlier checks of 26 November 2026 concerned <3,2,7> and
+      <4,2,4>. Four sources that could not be reached at first (Burichenko 2024; Alekseev
+      2014 and 2015; Alekseev and Smirnov 2013) treat <3,2,3>, <m,2,2>, <4,2,2> and <5,2,2>
+      and no format of this entry (lit/LESUNG-2026-11-29-S9.md).
   - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
     authors: ["Jason Yang"]
     type: paper
@@ -123,7 +124,8 @@ sources:
     id: "arXiv:2609.22054"
     relationship: other
     note: >-
-      Proves that the rank of <3,2,5> is 25, with a Lean formalisation
+      Proves R(<3,2,m>) > 24m/5 for m >= 1, which for m = 5k+2 also gives 24k + 10, and
+      that the rank of <3,2,5> is 25, with a Lean formalisation
       (github.com/fallnlove/mm325_proof). Related work on the same family; not used in the
       proof of this entry.
   - title: "Determining the tensor rank of (2, 2, m) matrix multiplication with GPT-5.6 Sol."
@@ -185,6 +187,11 @@ automation:
         (erkundung/s8-wegpruefung/openrouter/antwort.md). GPT 6.2 Sol (OpenAI) compared the
         statement of this entry with the claim
         (erkundung/s8-abgleich/openrouter/antwort-sol.md).
+    - method: other
+      models: ["gemini-4-carbon"]
+      tool_setup: >-
+        A Gemini model (Google), used for cross-checks in the early stages only (stages 0
+        and 1, on which the shared library rests), not for the proof of this entry.
   notes: >-
     The repository owner, who is not a mathematician, directed the work and set the rules
     (PROTOKOLL.md). AI disclosure: ergebnisse/schranke-familie.md, section 7. Failed
@@ -200,8 +207,9 @@ review:
     No human mathematician has reviewed the proof. The statement of the Challenge file
     MatMulRank/ChallengeFamily.lean, MatMulRank.lower_bound_family
     (24 * k + 11 <= tensorRank K 3 2 (5 * k + 2) for 1 <= k), was compared with the claim
-    independently by a reviewing model instance and by GPT 6.2 Sol after the dimension bound
-    and before the rest of the proof was written; both found that it matches (erkundung/s8-06-aussagen-abgleich.md,
+    independently by a reviewing model instance and by GPT 6.2 Sol after the abstract
+    dimension bound YangBounds.S8.kpp_dim_bound and before the rest of the proof (including
+    its application kpp_dim_bound_alg) was written; both found that it matches (erkundung/s8-06-aussagen-abgleich.md,
     erkundung/s8-abgleich/openrouter/antwort-sol.md); the file has not changed since. The
     proof was written in Lean from a list of 25 statements
     (lean/prosa/s8_familie_bauplan.md); the intermediate statements were not reviewed
@@ -212,6 +220,13 @@ review:
     Quot.sound; lake comparator, with Lean's kernel and NanoDa, accepted the Solution
     against the Challenge, and con-ron accepted the Solution export (run in GitHub Actions
     outside Palomar; record in lean/prosa/s8_19_schlusslauf.md and pruefvermerke/B-036.md).
+    Stage 9 then corrected a comment in MatMulRank/SolutionFamily.lean and extended a check
+    in a workflow; no statement and no proof changed. On commit 0a32d03 (main) the three
+    checks were repeated with the same results (runs 46316022955, 46316020050 and
+    46315994252, record in LOG.md). An earlier version of this file (commit 2bc6141) was
+    read against the Lean files and the records by a reviewing model instance
+    (palomar/nacharbeit/n-09-bericht.md); its remarks were worked in afterwards, and no
+    reviewer has read the resulting changes.
     The exploration that preceded the Lean proof (erkundung/s7-einschaetzung.md and the
     reports named there) is prose without review status; the correctness of the result
     rests on the Lean kernel, not on that prose.

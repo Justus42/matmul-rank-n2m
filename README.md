@@ -13,7 +13,7 @@ This repository works on the exact tensor rank of the small matrix multiplicatio
 | ⟨3,2,6⟩ | 30 | 30 | settled by Yang (v3); Lean formalization of Yang's bound in this repository (status geprüft). The theorem is Yang's |
 | ⟨4,2,4⟩ | **26** | 26 | **rank 26 over every field**, Lean theorem `MatMulRank.rank_four_two_four_eq_26` (status geprüft). Lower bound: to our knowledge the first proof (literature checks of 25 and 26 November 2026). Upper bound: the known value of the formula of Hopcroft–Kerr (technical report 1969, journal 1971), who also conjectured it to be optimal but proved no lower bound for this format. See [the note](ergebnisse/rang-444.md) |
 | ⟨3,2,7⟩ | **35** | 35 | **rank 35 over every field**, Lean theorem `MatMulRank.rank_three_two_seven_eq_35` (status geprüft). Lower bound: to our knowledge the first proof (literature checks of 26 and 29 November 2026); the previously proved bound was Yang's 34. Upper bound: the known value of the Hopcroft–Kerr formula, here as a Lean theorem. See [the note](ergebnisse/rang-327.md) |
-| ⟨3,2,5k+2⟩, k ≥ 2 | **24k + 11** | 25k + 10 | open; for k = 2: 59 ≤ R(⟨3,2,12⟩) ≤ 60. **Lower bound over every field**, Lean theorem `MatMulRank.lower_bound_family` (status geprüft), one above Yang's 24k + 10; to our knowledge new (provisional, see the note). Upper bound: Hopcroft–Kerr formula, quoted, not formalised here. For k = 1 this is the row ⟨3,2,7⟩. See [the note](ergebnisse/schranke-familie.md) |
+| ⟨3,2,5k+2⟩, k ≥ 2 | **24k + 11** | 25k + 10 | open; for k = 2: 59 ≤ R(⟨3,2,12⟩) ≤ 60. **Lower bound over every field**, Lean theorem `MatMulRank.lower_bound_family` (status geprüft), one above Yang's 24k + 10; to our knowledge new for k ≥ 2 (literature checks of 29 November 2026). Upper bound: Hopcroft–Kerr formula, quoted, not formalised here. For k = 1 this is the row ⟨3,2,7⟩. See [the note](ergebnisse/schranke-familie.md) |
 | ⟨4,2,5⟩ | 31 | 32 (fields of characteristic ≠ 2); 33 (characteristic 2) | open. The scheme with 32 products has coefficients in ½ℤ; for characteristic 2 the best upper bound found in the literature check is 33 (Hopcroft–Kerr formula), see `lit/QUELLEN.md` |
 
 ### ⟨4,2,4⟩ in Lean
@@ -57,7 +57,7 @@ theorem lower_bound_family (K : Type u) [Field K] (k : ℕ) (hk : 1 ≤ k) :
     24 * k + 11 ≤ tensorRank K 3 2 (5 * k + 2)
 ```
 
-The proof is in `lean/MatMulRank/SolutionFamily.lean`; it transfers `YangBounds.Fam.lower_bound_family`. Machine checks on commit `3781880` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/schranke-familie.md](ergebnisse/schranke-familie.md). Files prepared for a third Palomar entry: `lean/comparatorFamily.json`, `lean/palomarFamily/formalization.yaml` (draft). No agent submits.
+The proof is in `lean/MatMulRank/SolutionFamily.lean`; it transfers `YangBounds.Fam.lower_bound_family`. Machine checks on commit `3781880`, repeated on `0a32d03` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/schranke-familie.md](ergebnisse/schranke-familie.md). Files prepared for a third Palomar entry: `lean/comparatorFamily.json`, `lean/palomarFamily/formalization.yaml` (draft). No agent submits.
 
 ### Palomar files
 
