@@ -49,3 +49,41 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 **Nicht geändert:** Abschnitt 5. Status aller Behauptungen. README, `ergebnisse/`, alle Dateien unter `lean/` und alle Workflows.
 
 **Nachgelesen vom Chat außerhalb des Projekts** (keine Wertung): PalomarRegistry/PalomarPolicy steht am 29.11.2026 weiter bei 5bd35cddcfc940532bb5f55e399d68b49b0986a5, dem Stand von `palomar/ANFORDERUNGEN.md`. PalomarRegistry/PalomarSubmission steht bei 351a8fde2398f75215fc3e4ada37061d0ef4f151 (drei Commits nach 0465543: vertrauliche Einreichungen, Darstellung der Aussagen-Datei, Bau nur der importierten Module); `toolchains.json` ist unverändert. Nach CONTRIBUTING.md Zeilen 121 bis 127 und Abschnitt 6.2 ist ein zweites Ergebnis ein eigener Eintrag mit eigener Comparator-Konfiguration, und der Pfad der Metadaten ist frei wählbar, solange die Datei `formalization.yaml` heißt.
+
+## 29.11.2026 · Start Stufe 7 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Startnachricht von Justus**, 29.11.2026, 13:58:07 UTC, im Projektchat, im Wortlaut: „Ich bin Justus. Protokoll 0.9 steht auf main (Commit 2ad75ccd54ad6a7937aeba1f92104ff20c8a6b4e). STATUS.md und LOG.md sind gestrafft, die alten Fassungen liegen unverändert unter archiv/. Lies PROTOKOLL.md, CLAUDE.md, STATUS.md und LOG.md neu und bestätige mir die Version. Starte dann Stufe 7 nach Abschnitt 3: zuerst Literaturwache, dann Runde 1. Vergib außerhalb der Runden den Prüfer für Pull Request 215. Halte an, wenn das Fertig-Kriterium erfüllt oder das Budget erschöpft ist, und berichte in fünf Sätzen.“
+- Laut Orchestrator hat er Version 0.9 im Projektchat bestätigt. Von der Schreibhand nachgesehen: `PROTOKOLL.md` auf `main` bei 2ad75cc nennt im Kopf „Stand: 29.11.2026 · Version 0.9“.
+- **Vergeben** (Orchestrator, etwa 14:01 UTC; genaue Zeiten folgen aus Git): S7-LW, Literaturwache nach Abschnitt 7, ein Subagent, Zieldatei `lit/WACHE.md`, Pull Request an `main`.
+- **Danach:** Runde 1 nach der Wache. Außerhalb der Runden ein Prüfer für Pull Request 215 (`lean/palomar327/formalization.yaml`, Kopf `866ea29a12ca93441df24dc95be7257b6e00f270`), nach Abschnitt 3 ohne Änderung der Datei und ohne Merge. Vor dessen Vergabe sieht die Schreibhand das Projektgedächtnis durch (Anweisung von Justus vom 25.11.2026).
+- **Vergeben außerhalb der Runden** (Orchestrator, etwa 14:02 UTC, nach der Meldung „sauber“ der Schreibhand zur Durchsicht des Projektgedächtnisses): S7-P1, Prüfer. Gegenstand `lean/palomar327/formalization.yaml` am Commit `866ea29` (Pull Request 215), Zieldatei `palomar/nacharbeit/n-08-bericht.md`, Pull Request an `main`. Positivliste: die von der Schreibhand genannten Lean-Dateien, Belege und Läufe, dazu `CLAUDE.md`, Abschnitt 5 von `PROTOKOLL.md` und das Muster `palomar/nacharbeit/n-03-bericht.md`. `archiv/LOG-bis-stufe-6.md` ist dem Prüfer ausdrücklich gesperrt. Er hält fest, was er deshalb nicht nachsehen konnte.
+
+## 29.11.2026 · Stufe 7: Literaturwache S7-LW geliefert, Runde 1 vergeben (Schreibhand, aus Git und der Meldung des Orchestrators)
+
+**S7-LW (Literaturwache nach Abschnitt 7)**
+
+- Geliefert: `lit/WACHE.md` (139 Zeilen angehängt, keine andere Datei), Pull Request 216, Merge `d2b1757` (14:05:03 UTC, Eltern `e72b40e` und `d517976`). Zwischen-Commits `510a368` (14:01:54 UTC, „Teil arXiv und Repos“) und `d517976` (14:04:35 UTC, „Teil FMM-Lille, Palomar und weitere Quellen“), beide auf Basis `2ad75cc`.
+- Ergebnis laut Bericht (Abschnitt „Ergebnis für die Abbruchregel 3“, wörtlich): „Abbruchregel 3 ist nicht berührt, soweit die erreichbaren Quellen reichen. Den Status setzt der Orchestrator.“ Keine neue Fassung von arXiv:2609.14393 (v3 vom 12.10.2026) oder 2609.22054 (v1), openai/math unverändert bei `3344da59`, Register Palomar: 1702 Einträge durchgesehen, außer dem projekteigenen Eintrag nichts zu ⟨n,2,m⟩.
+- Nicht erreichbar laut Bericht: `www.palomar-registry.org` („HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)“; `palomar-registry.org` und `data.palomar-registry.org` mit 200), ECCC ohne Browser-Kennung (`000`, mit Browser-Kennung nicht versucht), Semantic Scholar nach der ersten Abfrage 429 und 504.
+- Orchestrator: kein Anlass für Abbruchregel 3.
+- Verbrauch: ein Subagent, keine Fremdmodell-Anfrage. Dauer aus Git: Vergabe etwa 14:01 UTC (Angabe des Orchestrators), erster Zwischen-Commit 14:01:54 UTC, Merge 14:05:03 UTC, also etwa 4 Minuten. Hinweis ohne Wertung: Der erste Zwischen-Commit liegt weniger als eine Minute nach der genannten Vergabezeit.
+
+**Runde 1 der Stufe 7**
+
+- Vergeben (Orchestrator, etwa 14:06 UTC): vier Subagenten, keine Fremdmodell-Anfrage, Aufträge voneinander unabhängig, je eigene Zieldatei, Pull Requests an `main`:
+  - S7-01, Frage 1 (Übertragbarkeit von G-01 bis G-32 auf allgemeines m und r): `erkundung/s7-01-uebertragbarkeit.md`
+  - S7-02, Frage 2 (Restfall m = 12, Länge 58): `erkundung/s7-02-restfall-m12.md`
+  - S7-03, Frage 2 unabhängig ein zweites Mal: `erkundung/s7-03-restfall-m12.md`
+  - S7-04, Frage 3 (Gegenprobe an bekannten Verfahren): `erkundung/s7-04-gegenprobe.md`
+- S7-02 und S7-03 lesen einander und die anderen Aufträge nicht.
+- Vorgesehen: Frage 4 (Literatur) in Runde 2, die Einschätzung in Runde 3.
+- **Auslegung des Orchestrators:** Skripte eines Auftrags liegen neben der Zieldatei in einem eigenen Unterordner `erkundung/s7-0x/`. „Eine Zieldatei“ (CLAUDE.md Regel 2) liest er so, dass der Bericht die eine Datei ist und Rechenbelege dazugehören.
+
+## 29.11.2026 · Stufe 7: Prüfer S7-P1 außerhalb der Runden geliefert (Schreibhand, aus Git, Bericht und Meldung des Orchestrators)
+
+- Geliefert: `palomar/nacharbeit/n-08-bericht.md` (134 Zeilen, keine andere Datei), Commit `c86f147` (14:07:06 UTC, Basis `e72b40e`), Pull Request 217, Merge `bf044ae` (14:07:20 UTC). Gegenstand: `lean/palomar327/formalization.yaml` am Commit `866ea29` (Kopf von Pull Request 215), gelesen gegen die Lean-Dateien beim Merge `2b72fe7` und die Belege der Positivliste.
+- Ergebnis laut Bericht (Abschnitt 5, ohne Wertung der Schreibhand): Am Material der Positivliste bestätigt sind Name, Aussage und Annahmen des Satzes, Definitionsblock, Comparator-Konfiguration, gleiche Lean-Quellen bei `866ea29` und `2b72fe7`, das Verfahren mit 35 Produkten, die Schranke 34 nach Yang, die Gliederung in `frame` und `kern`, Bau, Axiome, Zweitlauf, Comparator, con-ron und die Aussagen-Abgleiche. Sechs Abweichungen mit englischen Vorschlägen: R11 (Z. 183–185, „does not depend on that prose“), R2 (Z. 128–129, „independent apart from the shared library“; `Solution327.lean` importiert `Solution.lean`), P15 (Z. 42–43, „generic change of basis“), R7 (Z. 178–179, „Mathlib v4.36.0“ nur als Commit `fc4f59e` belegt), Q4 (Z. 84–85, `yang_theorem_one` neben `yang_n3_infinite`), R8 (Z. 180, `leanchecker` statt „lean4checker“).
+- Nicht nachgesehen laut Bericht: Literatur- und Neuheitsangaben, Eintragsnummer des ersten Eintrags, Angaben zu `mm325_proof`, Modellnamen und alles, was sich auf das Logbuch stützt (insbesondere `archiv/LOG-bis-stufe-6.md`, für den Prüfer gesperrt), „intermediate statements were not reviewed separately“, Herkunft der Datei. Nur am Bauplan, nicht an `K327Defs.lean` und den Zahlenangaben des Kerns in Lean gelesen.
+- Offenlegung im Bericht: eingeblendet waren der Index des Projektgedächtnisses und ungefragt der Einzeleintrag `git-regeln.md`.
+- `lean/palomar327/formalization.yaml` und Pull Request 215 sind unverändert (Kopf weiter `866ea29`, von der Schreibhand nachgesehen). Über die Korrekturen und den Merge entscheidet Justus.
+- Verbrauch: der eine Prüfer außerhalb der Runden (damit verbraucht), keine Fremdmodell-Anfrage, kein lokaler Lean-Bau. Dauer aus Git: Vergabe etwa 14:02 UTC (Angabe des Orchestrators), Commit 14:07:06 UTC, also etwa 5 Minuten.
