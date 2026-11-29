@@ -29,7 +29,7 @@ Im Projektformat (`verfahren/README.md`) ist α_t das Feld `u` (3×2), β_t das 
 
 | Quelle | Stand | Lizenz | Was ins Repo kommt |
 |---|---|---|---|
-| `verfahren/3x2x5-r25-hk71.json`, `3x2x6-r30-hk71.json`, `3x2x7-r35-hk71.json` | `main` bei d2b1757 | eigenes Repo | – |
+| `verfahren/3x2x5-r25-hk71.json`, `3x2x6-r30-hk71.json`, `3x2x7-r35-hk71.json` | `main` bei 983e1ae | eigenes Repo | – |
 | github.com/dronperminov/FastMatrixMultiplication (Perminov) | Commit `f70078cd9d1674cbc9c27e71011d4d6dff771d40` (16.11.2026) | MIT (`LICENSE` gelesen, „Copyright (c) 2025 Andrew Perminov“) | nur Pfade, SHA-256 und Ergebnis. Übernahme wäre nach 11.3 erlaubt, braucht aber einen Eintrag in `lit/LIZENZEN.md`, den dieser Auftrag nicht ändern darf; deshalb keine Kopie |
 | fmm.univ-lille.fr (Sedoglavic), Dateien `2x2x3_tensor.mpl.bz2` und `2x3x3_tensor.mpl.bz2` bis `2x3x32_tensor.mpl.bz2` | abgerufen 29.11.2026; Haupttabelle `Last-Modified: Tue, 24 Nov 2026` | keine angegeben | nur Fundstelle, SHA-256 und Ergebnis |
 | github.com/solven-eu/matmulcatalog (Lacelle) | Commit `b6f31a8763b71b0e71ee1d26eea4ef77204abd30` (29.11.2026 12:05 UTC) | keine Lizenzdatei im Wurzelverzeichnis | nur Fundstelle, SHA-256 und Ergebnis |
