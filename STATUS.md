@@ -6,7 +6,7 @@ Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der 
 
 ## Stand
 
-- **Stufe 7 läuft** (Protokoll 0.9, Abschnitt 3: Erkundung, 3 Runden), gestartet von Justus am 29.11.2026 um 13:58 UTC. Literaturwache S7-LW geliefert (PR 216, `lit/WACHE.md`). Runde 1 abgeschlossen (S7-01 bis S7-04, Berichte unter `erkundung/`). Runde 2 läuft seit etwa 14:21 UTC (S7-05 bis S7-08). Runde 3 ist für die Einschätzung `erkundung/s7-einschaetzung.md` vorgesehen. Prüfer außerhalb der Runden zu Pull Request 215 geliefert (S7-P1, `palomar/nacharbeit/n-08-bericht.md`)
+- **Stufe 7 läuft** (Protokoll 0.9, Abschnitt 3: Erkundung, 3 Runden), gestartet von Justus am 29.11.2026 um 13:58 UTC. Literaturwache S7-LW geliefert (PR 216, `lit/WACHE.md`). Runde 1 abgeschlossen (S7-01 bis S7-04, Berichte unter `erkundung/`). Runde 2 abgeschlossen (S7-05 bis S7-08). Runde 3, die letzte des Budgets, läuft seit etwa 14:31 UTC: S7-09 schreibt die Einschätzung `erkundung/s7-einschaetzung.md`. Prüfer außerhalb der Runden zu Pull Request 215 geliefert (S7-P1, `palomar/nacharbeit/n-08-bericht.md`)
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
 - Protokoll: Version 0.9
 - Lean-Stand auf `main`: Merge von `stufe6` bei 2b72fe7 (Bau, Zweitlauf und Comparator dort gelaufen, siehe `palomar/BELEGE-327.md`)
@@ -38,6 +38,8 @@ Aus dem Abschluss von Stufe 6, im Wortlaut:
 Aus Stufe 7:
 
 8. Pull Request 215 (`lean/palomar327/formalization.yaml`): Der Prüfer S7-P1 empfiehlt sechs Korrekturen am Wortlaut, mit englischen Vorschlägen in `palomar/nacharbeit/n-08-bericht.md` Abschnitt 5 (R11, R2, P15, R7, Q4, R8). Literatur, Neuheit, Modellnamen und Angaben aus dem Logbuch hat er nicht nachgesehen. Die yaml und der Pull Request sind unverändert; über Korrekturen und Merge entscheidet Justus.
+9. Freigabeliste: `mathnet.ru`, `www.mathnet.ru` und `geodesic.mathdoc.fr` weist der Proxy mit 403 ab (S7-05). Nicht gelesen wurden deshalb Burichenko 2024 (Diskretn. Mat., dm1804), Alekseev 2015 (cheb433), Alekseev–Smirnov 2013 (spm47) und uzku1262. Die Freigabeliste ändert nur Justus.
+10. `PROTOKOLL.md` Abschnitt 3, Stufe 7, Frage 3 nennt „ein Prüfprogramm aus `verfahren/`“; die Prüfprogramme liegen unter `pruefer/` (Hinweis aus S7-07). Benutzt wurden die beiden unter `pruefer/`.
 
 ## Offene Kleinigkeiten
 

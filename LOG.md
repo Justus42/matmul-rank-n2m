@@ -113,3 +113,24 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - S7-08, Nachrechnen des geänderten Kerns nach K″ für m = 12 und allgemeines k: `erkundung/s7-08-kern-nach-k2.md`
 - Für Runde 3 vorgesehen: die Einschätzung `erkundung/s7-einschaetzung.md`.
 - **Auslegung des Orchestrators:** S7-06 und S7-08 sind Nachrechnungen durch Subagenten innerhalb der Erkundung, keine Prüfung nach Abschnitt 5 und kein Prüfer. Sie setzen keinen Status. Der eine Prüfer der Stufe ist mit S7-P1 verbraucht.
+
+## 29.11.2026 · Stufe 7, Runde 2 abgeschlossen, Runde 3 vergeben (Schreibhand, aus Git, Berichten und Meldung des Orchestrators)
+
+**Runde 2: geliefert** (alles Erkundung, ohne Status nach Abschnitt 3)
+
+| Auftrag | Zieldatei | Pull Request | erster Commit (UTC) | letzter Commit (UTC) | Merge (UTC) |
+|---|---|---|---|---|---|
+| S7-05 | `erkundung/s7-05-literatur.md`, Rechenbeleg `erkundung/s7-05/` (1 Datei) | 224 | `6686848` 14:23:12 | `5bb359f` 14:27:47 | `19c2885` 14:28:03 |
+| S7-06 | `erkundung/s7-06-zaehlung-k2.md`, Rechenbelege `erkundung/s7-06/` (2 Dateien) | 222 | `2431f71` 14:22:26 | `5c6d465` 14:25:10 | `c7a7131` 14:25:37 |
+| S7-07 | `erkundung/s7-07-einordnung-gegenbeispiel.md`, Rechenbelege `erkundung/s7-07/` (5 Dateien) | 225 | `e2c1250` 14:24:10 | `76b955e` 14:29:09 | `0c27c40` 14:29:25 |
+| S7-08 | `erkundung/s7-08-kern-nach-k2.md`, Rechenbelege `erkundung/s7-08/` (6 Dateien) | 223 | `e5e2c59` 14:24:33 | `dfbf993` 14:26:58 | `3bba3fb` 14:27:26 |
+
+- Von der Schreibhand am Diff nachgesehen: `git diff --stat d8a15e8 0c27c40` zeigt 18 Dateien, alle unter `erkundung/`. Keine Datei unter `lean/`, keine Workflows, nichts unter `verfahren/`.
+- **S7-05, nicht ladbar** (Bericht Abschnitt 5, wörtlich): `mathnet.ru` / `www.mathnet.ru`: „HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)“, betroffen Burichenko 2024 (dm1804), Alekseev 2015 (cheb433), Alekseev–Smirnov 2013 (spm47), uzku1262; `geodesic.mathdoc.fr`: 403 vom Proxy, betroffen Burichenko 2024. Als offener Punkt für Justus in `STATUS.md` vermerkt (die Freigabeliste ändert nur er).
+- **S7-07, Hinweis des Threads:** Die Prüfprogramme liegen unter `pruefer/`, nicht unter `verfahren/`. Der Auftrag des Orchestrators nannte „ein Prüfprogramm aus `verfahren/`“. Laut Orchestrator ein Fehler im Auftragstext, der auch S7-04 betrifft. Benutzt wurden in S7-04 und S7-07 `pruefer/python` und `pruefer/rust`. Hinweis der Schreibhand ohne Wertung: Derselbe Wortlaut „mit einem Prüfprogramm aus `verfahren/`“ steht in `PROTOKOLL.md` Abschnitt 3, Stufe 7, Frage 3.
+- Verbrauch Runde 2: vier Subagenten, keine Fremdmodell-Anfrage. Dauer aus Git: Vergabe etwa 14:21 UTC (Angabe des Orchestrators), letzter Merge 14:29:25 UTC, also etwa 8 Minuten.
+
+**Runde 3: vergeben** (Orchestrator, etwa 14:31 UTC; letzte Runde des Budgets; ein Subagent, keine Fremdmodell-Anfrage)
+
+- S7-09 schreibt aus den acht Berichten S7-01 bis S7-08 die Einschätzung `erkundung/s7-einschaetzung.md` mit Empfehlung nach Abschnitt 3. Die Empfehlung ist nicht vorgegeben.
+- Mit ihrer Lieferung ist das Fertig-Kriterium der Stufe erfüllt. Dann hält der Orchestrator an.
