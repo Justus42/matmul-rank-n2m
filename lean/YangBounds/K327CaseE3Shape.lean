@@ -41,6 +41,7 @@ open Classical in
 noncomputable def shapeE3_mons (d : ℕ) : Finset (MvPolynomial (Fin 2) K) :=
   (shapeE3_exps d).image fun p => monomial (Finsupp.single 0 p.1 + Finsupp.single 1 p.2) (1 : K)
 
+open Classical in
 /-- `P_d` is spanned by the monomials `a_1^i a_2^j` with `i + j ≤ d`. -/
 theorem shapeE3_le_span (d : ℕ) :
     restrictTotalDegree (Fin 2) K d ≤ Submodule.span K (shapeE3_mons (K := K) d : Set _) := by
@@ -147,7 +148,7 @@ theorem shape_e3 (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
       refine lt_of_le_of_ne hw2J fun h => ?_
       rw [h, hJ7] at he
       norm_num at he
-    obtain ⟨u, huJ, hu⟩ := SetLike.exists_of_lt hlt
+    obtain ⟨u, huJ, hu⟩ := IsConcreteLE.exists_of_lt hlt
     refine ⟨u, huJ, ?_⟩
     have hle : wP alg w 2 ⊔ K ∙ u ≤ Jspace alg :=
       sup_le hw2J ((Submodule.span_singleton_le_iff_mem _ _).mpr huJ)
