@@ -3462,3 +3462,9 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
   - S6-03 obere Schranke 35 als Lean-Satz, Zieldatei `lean/YangBounds/Upper3x2x7.lean`
 - Lesart (Orchestrator): Die drei Aufträge hängen nicht voneinander ab; der Bauplan beschreibt Aussagen-Datei und obere Schranke nur, soweit das Gerüst sie braucht. Der Aussagen-Abgleich des Endsatzes (ein Prüfer und ein Fremdmodell) folgt in der Runde nach dem Merge von S6-02. Das Gerüst folgt erst nach dem Bauplan.
 - Aussagen des Gerüsts mit `sorryAx`: noch keine (kein Gerüst).
+
+**Berichtigung (Orchestrator, 08:30 UTC) zu den Einträgen „Start Stufe 6“ und „Literaturwache S6-LW“**
+
+- Die Vergabe der Literaturwache S6-LW war nicht „etwa 08:27 UTC“, sondern etwa 08:22 UTC, unmittelbar nach der Startnachricht von 08:21:35 UTC (Angabe des Orchestrators; die frühere Zeit war geschätzt). Der erste Commit der Wache (08:23:09 UTC) passt dazu.
+- Runde 1 wurde nach der Meldung der Wache von 08:27:47 UTC vergeben, also etwa 08:28 bis 08:29 UTC.
+- Dauern werden weiter nur aus Git-Zeitstempeln bestimmt.
