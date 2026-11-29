@@ -17,8 +17,9 @@ Task S8-07 (stage 8, round 3): skeleton, composition F-08 and statement F-21 of
   `K327.no_zero_forms`. It uses only theorems that are already stated for arbitrary `m`, `r`
   (`pair_forms`, `IsNonzeroPolyFun.prod`, `lemmaA_with_factor`, `sn2_of_stronglyNormalized`,
   `scale_props`, `apoint_change`). It has no `sorry` of its own.
-* F-21 (`no_zero_forms_fam`): the proof is `sorry` in the skeleton; a later task proves it in
-  this file (model: `K327.no_zero_forms`).
+* F-21 (`no_zero_forms_fam`): proved by task S8-18 (stage 8, round 6) from
+  `YangN3Teil2.removeZeroAlpha`, `K327.noZero_card_filter_lt` and `YangN3.yang_n3_infinite`
+  (model: `K327.no_zero_forms`).
 -/
 
 namespace YangBounds
@@ -35,7 +36,18 @@ variable {K : Type u} [Field K]
 theorem no_zero_forms_fam [Infinite K] (k : ℕ) (hk : 1 ≤ k)
     (alg : BilinearAlgorithm K 3 2 (5 * k + 2) (24 * k + 10)) :
     ∀ t, alg.alpha t ≠ 0 := by
-  sorry
+  classical
+  intro t ht
+  -- Dropping the zero forms gives an algorithm of length `#{j | α_j ≠ 0}`, and `t` is not
+  -- counted, so this length is at most `24k + 9`.
+  have hlt : (Finset.univ.filter fun j => alg.alpha j ≠ 0).card < 24 * k + 10 :=
+    noZero_card_filter_lt (fun j => alg.alpha j ≠ 0) t (not_not.mpr ht)
+  -- Yang over the infinite field `K` (`m = 5k + 2 ≥ 2`): `24m + 2 ≤ 5r`.
+  have h : 24 * (5 * k + 2) + 2 ≤ 5 * (Finset.univ.filter fun j => alg.alpha j ≠ 0).card := by
+    convert YangN3.yang_n3_infinite K (by omega : 2 ≤ 5 * k + 2) _
+      (YangN3Teil2.removeZeroAlpha alg)
+  -- `5 (24k + 9) = 120k + 45 < 120k + 50`.
+  omega
 
 /-- **F-08** (Glied 1 (1a), the frame for arbitrary `m`, `r`). Over an infinite field, every
 algorithm of length `r` for `⟨3,2,m⟩` without zero forms gives one of length `r` that is scaled
