@@ -1,0 +1,6 @@
+{
+  "challenge_module": "MatMulRank.ChallengeFamily",
+  "solution_module": "MatMulRank.SolutionFamily",
+  "theorem_names": ["MatMulRank.lower_bound_family"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

@@ -16,10 +16,15 @@
 # S5-16: on the branch portierung the run also starts on every push that changes lean/**,
 # so the current state of portierung gets its second run without a manual dispatch.
 # Stage 6: the same holds for the branch stufe6 (protocol 0.8, section 3, "Zweig").
+# Stage 8: the same holds for the branch stufe8 (protocol 0.10, section 3, "Zweig").
 # S6-28: also on main, so that the merge commit of stufe6 gets its second run without a
 # manual dispatch. The theorems of <3,2,7> are added to `#print axioms`
 # (MatMulRank.rank_three_two_seven_eq_35 from MatMulRank.Solution327 and the project theorems
 # behind it), and `leanchecker --fresh` also runs on MatMulRank.Solution327.
+#
+# S8-19: the same for the family <3,2,5k+2>: `#print axioms` for MatMulRank.lower_bound_family
+# from MatMulRank.SolutionFamily and the project theorems behind it, and `leanchecker --fresh`
+# on MatMulRank.SolutionFamily.
 #
 # Nothing under lean/ is changed. The existing workflows lean-project.yml and
 # lean-build.yml and their script are not used or touched.
@@ -37,7 +42,7 @@ on:
     paths:
       - ".github/workflows/zweitlauf.yml"
   push:
-    branches: [main, portierung, stufe6]
+    branches: [main, portierung, stufe6, stufe8]
     paths:
       - ".github/workflows/zweitlauf.yml"
       - "lean/**"
@@ -54,6 +59,7 @@ env:
   FINAL_THEOREM: YangBounds.Transponiert444.rank_four_two_four_ge_26
   EXTRA_THEOREMS: YangBounds.Gleich444.rank_four_two_four_eq_26 MatMulRank.rank_four_two_four_eq_26
   THEOREMS_327: MatMulRank.rank_three_two_seven_eq_35 YangBounds.K327.rank_eq_35 YangBounds.K327.lower_bound_35 YangBounds.Upper3x2x7.rank_three_two_seven_le_35
+  THEOREMS_FAM: MatMulRank.lower_bound_family YangBounds.Fam.lower_bound_family YangBounds.Fam.no_algorithm_family
 
 jobs:
   zweitlauf:
@@ -175,7 +181,7 @@ jobs:
           echo "L4C-SUMMARY|checked=$((ok+bad))|ok=$ok|failed=$bad" > "$RUNNER_TEMP/l4c_summary.txt"
           [ $bad -eq 0 ]
 
-      - name: "#print axioms for the final theorems (4x2x4 and 3x2x7)"
+      - name: "#print axioms for the final theorems (4x2x4, 3x2x7 and the family)"
         if: always()
         working-directory: target/lean
         run: |
@@ -184,7 +190,8 @@ jobs:
           {
             printf 'import YangBounds.Transponiert444\nimport YangBounds.Gleich444\nimport MatMulRank.Solution\n'
             printf 'import YangBounds.Upper3x2x7\nimport YangBounds.K327Endsatz\nimport MatMulRank.Solution327\n'
-            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327; do
+            printf 'import YangBounds.FamEndsatz\nimport MatMulRank.SolutionFamily\n'
+            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327 $THEOREMS_FAM; do
               printf '#check @%s\n#print axioms %s\n' "$t" "$t"
             done
           } > "$f"
@@ -216,6 +223,19 @@ jobs:
           rc=$?
           echo "L4C-FRESH|MatMulRank.Solution327|exit=$rc"
           echo "L4C-FRESH|MatMulRank.Solution327|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
+          exit $rc
+
+      - name: leanchecker --fresh on the module of the family Solution (at most 30 minutes)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 30
+        working-directory: target/lean
+        run: |
+          set -uo pipefail
+          lake env "$L4C_BIN" --fresh MatMulRank.SolutionFamily
+          rc=$?
+          echo "L4C-FRESH|MatMulRank.SolutionFamily|exit=$rc"
+          echo "L4C-FRESH|MatMulRank.SolutionFamily|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
           exit $rc
 
       - name: Job summary
