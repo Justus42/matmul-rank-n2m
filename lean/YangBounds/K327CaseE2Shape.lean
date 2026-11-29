@@ -44,7 +44,7 @@ def shapeE2_exps (d : ℕ) : Finset (ℕ × ℕ) :=
   (Finset.range (d + 1) ×ˢ Finset.range (d + 1)).filter fun p => p.1 + p.2 ≤ d
 
 /-- Exponents of total degree `≤ d` in two variables are the pairs `(i, j)` with `i + j ≤ d`. -/
-def shapeE2_expEquiv (d : ℕ) :
+noncomputable def shapeE2_expEquiv (d : ℕ) :
     ({n | (n.sum fun _ e => e) ≤ d} : Set (Fin 2 →₀ ℕ)) ≃ {p : ℕ × ℕ // p ∈ shapeE2_exps d} where
   toFun n := ⟨(n.1 0, n.1 1), by
     have h : (n.1.sum fun _ e => e) ≤ d := n.2
@@ -76,6 +76,10 @@ theorem shapeE2_finrank_P (d : ℕ) :
   rw [restrictTotalDegree, Module.finrank_eq_nat_card_basis (basisRestrictSupport K _)]
   rw [Nat.card_congr (shapeE2_expEquiv d), Nat.card_eq_fintype_card, Fintype.card_coe]
 
+theorem shapeE2_mem {d : ℕ} {p : MvPolynomial (Fin 2) K} :
+    p ∈ restrictTotalDegree (Fin 2) K d ↔ p.totalDegree ≤ d :=
+  mem_restrictTotalDegree _ _ _
+
 /-! ## Evaluation at a point -/
 
 theorem shapeE2_ev_apply {T : Type*} (a₁ a₂ : T → K) (p : MvPolynomial (Fin 2) K) (t : T) :
@@ -93,7 +97,7 @@ theorem shapeE2_exists_one {V : Type*} [AddCommGroup V] [Module K V] [FiniteDime
     {p q : Submodule K V} (hle : p ≤ q) (hlt : finrank K p < finrank K q) :
     ∃ u ∈ q, p ⊔ K ∙ u ≤ q ∧ finrank K (p ⊔ K ∙ u : Submodule K V) = finrank K p + 1 := by
   have hpq : p < q := lt_of_le_of_ne hle (by rintro rfl; omega)
-  obtain ⟨u, huq, hup⟩ := SetLike.exists_of_lt hpq
+  obtain ⟨u, huq, hup⟩ := IsConcreteLE.exists_of_lt hpq
   have hu0 : u ≠ 0 := by
     rintro rfl
     exact hup p.zero_mem
@@ -170,8 +174,8 @@ theorem shapeE2_le_range_zero :
     rw [mem_restrictTotalDegree, totalDegree_one]
   refine sup_le (sup_le ?_ ?_) ?_
   · intro x hx
-    obtain ⟨F, hF, rfl⟩ := (mem_mulP a₁ a₂).mp hx
-    refine ⟨⟨⟨F, (mem_restrictTotalDegree _ _).2 hF⟩, 0, 0⟩, ?_⟩
+    obtain ⟨F, hF, rfl⟩ := mem_mulP.mp hx
+    refine ⟨⟨⟨F, shapeE2_mem.2 hF⟩, 0, 0⟩, ?_⟩
     simp [shapeE2_Psi_apply]
   · rw [Submodule.span_singleton_le_iff_mem]
     refine ⟨⟨0, ⟨1, h1⟩, 0⟩, ?_⟩
@@ -189,9 +193,9 @@ noncomputable def shapeE2_Z (hg : g₀.totalDegree ≤ 2) (e : ℕ) :
         restrictTotalDegree (Fin 2) K e) :=
   LinearMap.prod
     (LinearMap.codRestrict _ (LinearMap.mulLeft K g₀ ∘ₗ Submodule.subtype _) fun l => by
-      have hl := (mem_restrictTotalDegree _ _).1 l.2
+      have hl := shapeE2_mem.1 l.2
       show g₀ * (l : MvPolynomial (Fin 2) K) ∈ _
-      rw [mem_restrictTotalDegree]
+      rw [shapeE2_mem]
       exact (totalDegree_mul _ _).trans (by omega))
     0
 
@@ -236,16 +240,20 @@ end Psi
 
 /-! ## The kernel of `P_2 → K^r`, `g ↦ w·g` (K-30 (a)) -/
 
+/-- `g ↦ w·g` on `P_d`. -/
+noncomputable def shapeE2_phi {T : Type*} (a₁ a₂ w : T → K) (d : ℕ) :
+    restrictTotalDegree (Fin 2) K d →ₗ[K] (T → K) :=
+  ((LinearMap.mulLeft K w) ∘ₗ (ev a₁ a₂).toLinearMap) ∘ₗ Submodule.subtype _
+
 theorem shapeE2_kernel {T : Type*} (a₁ a₂ w : T → K) (h1 : finrank K (mulP a₁ a₂ w 1) = 3)
     (h2 : finrank K (mulP a₁ a₂ w 2) = 5) :
     ∃ g₀ : MvPolynomial (Fin 2) K, g₀.totalDegree = 2 ∧ w * ev a₁ a₂ g₀ = 0 ∧
       ∀ g : MvPolynomial (Fin 2) K, g.totalDegree ≤ 2 →
         (w * ev a₁ a₂ g = 0 ↔ ∃ c : K, g = c • g₀) := by
-  let φ : ∀ d, restrictTotalDegree (Fin 2) K d →ₗ[K] (T → K) := fun d =>
-    ((LinearMap.mulLeft K w) ∘ₗ (ev a₁ a₂).toLinearMap) ∘ₗ Submodule.subtype _
+  let φ : ∀ d, restrictTotalDegree (Fin 2) K d →ₗ[K] (T → K) := shapeE2_phi a₁ a₂ w
   have hrange : ∀ d, LinearMap.range (φ d) = mulP a₁ a₂ w d := by
     intro d
-    simp only [φ, LinearMap.range_comp, Submodule.range_subtype]
+    simp only [φ, shapeE2_phi, LinearMap.range_comp, Submodule.range_subtype]
     rfl
   have hr : ∀ d, finrank K (LinearMap.range (φ d)) + finrank K (LinearMap.ker (φ d)) =
       (shapeE2_exps d).card := by
@@ -261,30 +269,35 @@ theorem shapeE2_kernel {T : Type*} (a₁ a₂ w : T → K) (h1 : finrank K (mulP
     rw [hrange, h2] at this
     have h6 : (shapeE2_exps 2).card = 6 := by decide
     omega
-  obtain ⟨v, hv0, hv⟩ := finrank_eq_one_iff'.mp hk2
-  have hwv : w * ev a₁ a₂ ((v : restrictTotalDegree (Fin 2) K 2) : MvPolynomial (Fin 2) K) = 0 :=
-    LinearMap.mem_ker.mp v.2
-  refine ⟨((v : restrictTotalDegree (Fin 2) K 2) : MvPolynomial (Fin 2) K), ?_, hwv, ?_⟩
-  · have hle := (mem_restrictTotalDegree _ _).1 (v : restrictTotalDegree (Fin 2) K 2).2
-    have hnot : ¬ ((v : restrictTotalDegree (Fin 2) K 2) :
-        MvPolynomial (Fin 2) K).totalDegree ≤ 1 := by
+  let S : Submodule K (MvPolynomial (Fin 2) K) :=
+    (LinearMap.ker (φ 2)).map (Submodule.subtype _)
+  have hS : finrank K S = 1 := by
+    rw [← hk2]
+    exact (Submodule.equivMapOfInjective _ (Submodule.injective_subtype _) _).finrank_eq.symm
+  have memS : ∀ g : MvPolynomial (Fin 2) K, g ∈ S ↔ g.totalDegree ≤ 2 ∧ w * ev a₁ a₂ g = 0 := by
+    intro g
+    constructor
+    · rintro ⟨x, hx, rfl⟩
+      exact ⟨shapeE2_mem.1 x.2, hx⟩
+    · rintro ⟨h1, h2⟩
+      exact ⟨⟨g, shapeE2_mem.2 h1⟩, h2, rfl⟩
+  obtain ⟨v, hv0, hv⟩ := finrank_eq_one_iff'.mp hS
+  obtain ⟨hle, hwv⟩ := (memS v).1 v.2
+  refine ⟨(v : MvPolynomial (Fin 2) K), ?_, hwv, ?_⟩
+  · have hnot : ¬ (v : MvPolynomial (Fin 2) K).totalDegree ≤ 1 := by
       intro h
-      have hmem : (⟨_, (mem_restrictTotalDegree _ _).2 h⟩ : restrictTotalDegree (Fin 2) K 1) ∈
+      have hmem : (⟨_, shapeE2_mem.2 h⟩ : restrictTotalDegree (Fin 2) K 1) ∈
           LinearMap.ker (φ 1) := LinearMap.mem_ker.mpr hwv
       rw [hk1, Submodule.mem_bot] at hmem
       apply hv0
-      have hg : ((v : restrictTotalDegree (Fin 2) K 2) : MvPolynomial (Fin 2) K) = 0 :=
-        congrArg Subtype.val hmem
-      exact Subtype.ext (Subtype.ext hg)
+      have hg : (v : MvPolynomial (Fin 2) K) = 0 := congrArg Subtype.val hmem
+      exact Subtype.ext hg
     omega
   · intro g hg
     constructor
     · intro hg0
-      obtain ⟨c, hc⟩ := hv ⟨⟨g, (mem_restrictTotalDegree _ _).2 hg⟩, LinearMap.mem_ker.mpr hg0⟩
-      refine ⟨c, ?_⟩
-      have := congrArg (fun x : LinearMap.ker (φ 2) =>
-        ((x : restrictTotalDegree (Fin 2) K 2) : MvPolynomial (Fin 2) K)) hc
-      exact this.symm
+      obtain ⟨c, hc⟩ := hv ⟨g, (memS g).2 ⟨hg, hg0⟩⟩
+      exact ⟨c, (congrArg Subtype.val hc).symm⟩
     · rintro ⟨c, rfl⟩
       rw [map_smul, mul_smul_comm, hwv, smul_zero]
 
@@ -362,8 +375,8 @@ theorem shape_e2 (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
     have hc2 : (shapeE2_exps 1).card = 3 := by decide
     have hkerZ := shapeE2_range_Z (aVec alg 1) (aVec alg 2) w u₁ u₂ hg₀le hg₀ne hwg₀ 1
       (by rw [shapeE2_finrank_P]; omega)
-    have hmem : ((⟨⟨F, (mem_restrictTotalDegree _ _).2 hF⟩, ⟨G₁, (mem_restrictTotalDegree _ _).2 hG₁⟩,
-        ⟨G₂, (mem_restrictTotalDegree _ _).2 hG₂⟩⟩ :
+    have hmem : ((⟨⟨F, shapeE2_mem.2 hF⟩, ⟨G₁, shapeE2_mem.2 hG₁⟩,
+        ⟨G₂, shapeE2_mem.2 hG₂⟩⟩ :
           restrictTotalDegree (Fin 2) K (1 + 2) × restrictTotalDegree (Fin 2) K 1 ×
             restrictTotalDegree (Fin 2) K 1)) ∈
         LinearMap.ker (shapeE2_Psi (aVec alg 1) (aVec alg 2) w u₁ u₂ 1) :=
@@ -376,7 +389,7 @@ theorem shape_e2 (alg : BilinearAlgorithm K 3 2 7 34) (hs : Scaled alg)
       congrArg (fun x => (x.2.1 : MvPolynomial (Fin 2) K)) hl
     have hlG₂ : (0 : MvPolynomial (Fin 2) K) = G₂ :=
       congrArg (fun x => (x.2.2 : MvPolynomial (Fin 2) K)) hl
-    exact ⟨hlG₁.symm, hlG₂.symm, l, (mem_restrictTotalDegree _ _).1 l.2, hlF.symm⟩
+    exact ⟨hlG₁.symm, hlG₂.symm, l, shapeE2_mem.1 l.2, hlF.symm⟩
   -- existence of `u₁, u₂`
   obtain ⟨u₁, hu₁, u₂, hu₂, hJ⟩ :=
     shapeE2_exists_two (p := wP alg w 2) (q := Jspace alg) hw2J (by rw [hJ7, he])
