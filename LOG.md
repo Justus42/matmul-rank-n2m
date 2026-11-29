@@ -398,3 +398,13 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - Zweiter Eintrag bei Palomar (3×2×7, Commit 5880fa6fa84c4462b3fe8c2f993aaf220c37ff89): von Justus selbst eingereicht. Nach seinen Bildschirmfotos: Prüfung bestanden um 16:00:47 UTC, automatische Durchsicht ohne Beanstandung um 16:42:30 UTC, Registrierung beantragt um 16:56:34 UTC. In `https://data.palomar-registry.org/recent.json` stand der Eintrag um etwa 19:53 UTC noch nicht. Die neueste Kennung dort war PALOMAR-2026-11-29-000106 von 18:31:05 UTC. Eine Kennung für 3×2×7 gibt es im Repo deshalb noch nicht
 
 **Offen bei Justus:** Merge von Pull Request 249. Startnachricht für Stufe 9, sobald der Entwurf zum dritten Eintrag als Pull Request vorliegt.
+
+## 29.11.2026 · Zweiter Eintrag bei Palomar: Kennung nachgetragen
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt.
+
+- **Angabe von Justus** (Link und zwei Bildschirmfotos der Eintragsseite, 29.11.2026, 22:27 und 22:28 MEZ): Der Eintrag zu 3×2×7 steht im Register als **PALOMAR-2026-11-29-000120, Version 1**, `https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000120&version=1`. Auf den Fotos zu lesen: Titel „The tensor rank of 3x2x7 matrix multiplication is 35 over every field“, „Statement dependencies: Mathlib only“, die Aussage `tensorRank K 3 2 7 = 35`, „Registered on 29 November 2026“, geprüft mit dem Lean-Kern und den Kernen nanoda und con-ron, dazu eine automatische Durchsicht.
+- **Nicht auf den Fotos:** der Commit und die Uhrzeit der Registrierung. Eingereicht hat Justus nach eigener Angabe den Commit 5880fa6fa84c4462b3fe8c2f993aaf220c37ff89.
+- **Nicht selbst nachgelesen:** Die Eintragsseite lädt nur mit JavaScript. Die Liste `https://data.palomar-registry.org/recent.json` endete beim Abruf um etwa 21:25 UTC noch bei PALOMAR-2026-11-29-000106.
+- **Geändert:** `README.md` (Statussatz und Abschnitt zu ⟨3,2,7⟩) und `ergebnisse/rang-327.md` (letzter Punkt von „what is not claimed“) nennen die Kennung statt „not registered“. `STATUS.md` nennt sie im Stand.
+- **Nicht geändert:** `pruefvermerke/`, der Status aller Behauptungen, die Tabelle „Hauptergebnisse“ in `STATUS.md` (Kopie der Übersicht, die der Orchestrator pflegt), alle Dateien unter `lean/`, alle Workflows.
