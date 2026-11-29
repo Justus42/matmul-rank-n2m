@@ -435,6 +435,58 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (Zustim
 - **Inhalt der Antwort, ohne Wertung:** (1) Für m = 5k + 3 und Länge 24k + 15 nennt sie drei Restfälle A, B, C und den ersten Bruch des Wegs bei Glied 2. (2) Für den Ausschluss von Länge 39 bei m = 8 sieht sie keinen vollständigen Weg. (3) Sie behauptet ein Lemma, dim f_0(Ŝ) ≤ 3·(2·dim K′ − |Y|) für jedes Verfahren mit (SC), und daraus 8r + 3e ≥ 39m mit e = Σ rk α_t − 6m. Sie nennt außerdem eine Stelle in `erkundung/s7-01-uebertragbarkeit.md` (Abschnitt 1 Nr. 6 und 4.4), die sie für berichtigungsbedürftig hält.
 - **Stand:** Alles daran ist ungeprüft und hat keinen Status. Niemand hat die Beweise der Antwort nachgelesen. In den sieben Verfahren aus `erkundung/s7-07-einordnung-gegenbeispiel.md` Abschnitt 3.2 ist dim Ŝ = 0; diese Daten können das Lemma deshalb nicht widerlegen und nicht stützen.
 
+## 29.11.2026 · Runde 1 der Stufe 9: Vergabe S9-02, Beleg auf dem Kopf von `main`, Abschluss der Runde (Schreibhand, aus den Meldungen des Orchestrators)
+
+- **Vergabe S9-02** (Orchestrator, Meldung 22:04 UTC): Prüfer für Pull Request 251, Kopf `2bc6141ee53588a8bbb21eaa695177d75047e705`, nach „sauber“ der Schreibhand zur Durchsicht des Projektgedächtnisses. Positivliste mit genauen Dateipfaden, wie im Auftrag.
+- **Auslegungen des Orchestrators** (jeweils strengere Lesart), im Wortlaut:
+  - (c) „pruefvermerke/B-036.md bleibt für den Prüfer gesperrt, obwohl der Entwurf es zitiert; der Prüfer vermerkt den Verweis als ungeprüft.“
+  - (d) „Die Belege mit fremden Urteilen zum selben Satz (erkundung/s8-06-aussagen-abgleich.md, lit/WACHE.md) und der Statussatz in ergebnisse/schranke-familie.md sind Gegenstand der Prüfung, nicht Grundlage; der Prüfer liest zuerst gegen Lean-Dateien, Konfiguration und Läufe, hält das fest und öffnet die Belege erst danach, nur zum Abgleich der Wiedergabe.“ Hinweis der Schreibhand: Von Hand nachgesehen enthält nur `erkundung/s8-06-aussagen-abgleich.md` ein Urteil zum selben Satz, `lit/WACHE.md` nicht.
+  - (e) „Der Literaturwächter hat www.mathnet.ru nach Freigabe des Hosts mit Browser-Kennung im Abruf gelesen, weil der Server ohne sie 403 lieferte; kein anderer Host; die Bewertung, ob das unter "keine Umwege" fällt, liegt bei Justus, Abschnitt 8.6 des Berichts nennt die Folge der strengeren Lesart.“
+  - Die drei veralteten Gedächtniseinträge bleiben unberührt; sie gehen als Hinweis in den Schlussbericht an Justus (Orchestrator).
+- **Geliefert** (Zeiten aus Git, UTC):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S9-03 Kommentare | 252 | `807c326` 22:02:11 | `9271965` 22:06:43 |
+  | S9-04 Workflow | 253 | `dc4a526` 22:02:26 | `6cab72b` 22:06:52 |
+  | S9-01 Literatur | 255, Nachtrag 257 | `eb23761` 22:06:53; `a2e9496` 22:10:57, `4bb155e` 22:11:03 | `0a32d03` 22:07:18; `34666e4` 22:11:17 |
+  | S9-02 Prüfer (Bericht `palomar/nacharbeit/n-09-bericht.md`, gelesener Commit `2bc6141`) | 256 | `5d0f618` 22:09:00, `9f7dd51` 22:12:21 | `521c8a5` 22:12:26 |
+
+  S9-03 ändert nur Kommentarzeilen in `lean/MatMulRank/SolutionFamily.lean` (Zeile 23) und `.github/scripts/lean_report.py` (Zeile 195), S9-04 nur `.github/workflows/lean-project.yml`. Pull Request 251 ist nicht geändert und nicht gemergt.
+- **Beleg auf dem Kopf von `main`** (Auftrag des Orchestrators: Bau, Zweitlauf und Comparator auf einem Commit, der beide Merges `9271965` und `6cab72b` enthält, Zweitlauf und Comparator über `workflow_dispatch`). Kopf von `main` beim Auslösen war `0a32d03b849b9edd4520cd3fac2432e6348d9310` (Merge von Pull Request 255), er enthält beide Merges. Von der Schreibhand im Log gelesen:
+  - **Bau** `lean-project.yml`, Lauf 46316022955, Job 141513048618, `workflow_dispatch`: success. „commit: 0a32d03…“. Neuer Schritt aus S9-04: „MatMulRank/Challenge.lean: shared definitions and imports identical (33 block lines)“, dieselbe Zeile für `Challenge327.lean` und `ChallengeFamily.lean`, dazu „shared definitions and imports identical in all three statement files“. „Build completed successfully (4385 jobs).“ SORRY 0/0, INTENDED 3, „TOTAL: STANDARD=124“. F-23, F-24 und F-25 STANDARD. FINAL ⟨3,2,7⟩ 4/4.
+  - **Comparator** `comparator.yml`, Lauf 46315994252, Job 141516470965, `workflow_dispatch`: success, fertig 22:31:55. „CHECKED COMMIT: 0a32d03…“. Für 444, 327 und die Familie jeweils runA und runB „Your solution is okay!“, exit=0; con-ron nahm 27008, 21783 und 21481 Deklarationen an. Kontrolllauf: „Illegal axiom detected: 'Classical.choice'“, exit=1 (erwartet). „COMPARATOR-SUMMARY|…|OK“ für alle drei Paare. sha256 von `ChallengeFamily.lean` `0fb7bda2caf6f251e08ab62e9c395db01c697a66a31db7987c03d68a33c12289`, von der Schreibhand lokal nachgerechnet, gleich.
+  - **Zweitlauf** `zweitlauf.yml`, Lauf 46316020050, Job 141513619777, `workflow_dispatch` mit `ref` `0a32d03`: success, 22:10:02 bis 22:38:58. „CHECKED COMMIT: 0a32d03b849b9edd4520cd3fac2432e6348d9310“, „project .lake/build absent before build: OK“. Die drei beabsichtigten `sorry` in `Challenge.lean`, `Challenge327.lean`, `ChallengeFamily.lean`, sonst keins. „L4C-SUMMARY|checked=80|ok=80|failed=0“. `#print axioms` für `MatMulRank.rank_four_two_four_eq_26`, `MatMulRank.rank_three_two_seven_eq_35`, `MatMulRank.lower_bound_family` und die übrigen sieben genannten Sätze: jeweils „[propext, Classical.choice, Quot.sound]“. „L4C-FRESH|YangBounds.Transponiert444|exit=0“, „L4C-FRESH|MatMulRank.Solution327|exit=0“, „L4C-FRESH|MatMulRank.SolutionFamily|exit=0“.
+  - Abgebrochen und nicht Beleg: Zweitlauf 46315991321 (erster Auslöser der Schreibhand mit `ref` `6cab72b`, von ihr abgebrochen, als `0a32d03` Kopf wurde), Bau 46315927648 (push auf `6cab72b`, durch den Auslöser auf `0a32d03` abgebrochen), Bau 46315914537 und Zweitlauf 46315914536 (push auf `9271965`). Der Comparator 46315914551 (push auf `9271965`) endete mit success, enthält aber S9-04 nicht.
+- **Seit `0a32d03` auf `main` dazugekommen** (Stand `2ccfd58`): Pull Request 257 (`34666e4`, `lit/LESUNG-2026-11-29-S9.md`), Pull Request 256 (`521c8a5`, `palomar/nacharbeit/n-09-bericht.md`), Pull Request 258 (`2ccfd58`, gemergt von Justus42: `erkundung/astra-erweiterung/auftrag.md`, `erkundung/astra-erweiterung/openrouter/antwort.md` und der Logeintrag „Fremdmodell-Anfrage außerhalb der Stufen“). Nichts unter `lean/` und kein Workflow geändert; die Läufe auf `0a32d03` bleiben der Beleg. Ohne Wertung: Pull Request 258 ist eine Fremdmodell-Anfrage während Stufe 9, die nach eigenem Eintrag zu keiner Stufe gehört; Stufe 9 erlaubt keine.
+- **Abschluss der Runde:** vier Aufträge geliefert, vier Subagenten (S9-01 bis S9-04), keine Fremdmodell-Anfrage aus der Stufe, kein unabhängiger Sucher, kein Statuswechsel. Dauer aus Git: Startnachricht 21:59:45 bis zum letzten Merge der Lieferungen `521c8a5` 22:12:26, etwa 13 Minuten; mit dem Zweitlauf bis 22:38:58 etwa 39 Minuten.
+
+## 29.11.2026 · Ende der Stufe 9 (Schreibhand, aus der Meldung des Orchestrators, 22:52 UTC)
+
+- **Feststellung des Orchestrators:** Das Fertig-Kriterium der Stufe 9 ist erfüllt (vier Aufträge geliefert, Beleg auf `0a32d03` eingetragen). Der Orchestrator hält an und berichtet Justus.
+- **Offen bei Justus:** die sechs Abweichungen aus `palomar/nacharbeit/n-09-bericht.md` zu Pull Request 251; die Bewertung der Auslegung (e) (Abruf von `www.mathnet.ru` mit Browser-Kennung); die drei veralteten Gedächtniseinträge.
+- Kein Statuswechsel an Behauptungen.
+
+## 29.11.2026 · Entwurf zum dritten Eintrag bei Palomar (Familie)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt.
+
+- **Merges durch Justus** (aus Git): Pull Request 250 als `08cd25f`, Pull Request 249 (`stufe8` nach `main`) als `7701b36f676af0d3b718647ed263253eff994958`. Zwischen `3781880` und `7701b36` unterscheidet sich unter `lean/` und `.github/` nur `lean/prosa/s8_19_schlusslauf.md` (`git diff --name-only`).
+- **Läufe auf `7701b36`** (Abfrage um etwa 22:00 UTC): Bau 46313113319 und Comparator 46313113287 success, Zweitlauf B-016 46313113293 success, Zweitlauf 46313113279 lief noch.
+- **Neu:** `lean/palomarFamily/formalization.yaml` (Entwurf der Metadaten, nach dem Muster von `lean/palomar327/formalization.yaml`), `ergebnisse/schranke-familie.md` (Ergebnisseite). **Geändert:** `README.md` (Statussatz, Tabellenzeile, Abschnitt „⟨3,2,5k+2⟩ in Lean“, Plan-Punkte 8 und 9), `STATUS.md`.
+- **Stand der Texte:** Kein Prüfer hat sie gelesen. Die Angabe zur Neuheit („to our knowledge“, für k ≥ 2) ist als vorläufig gekennzeichnet, bis die in Stufe 7 nicht erreichbaren Arbeiten gelesen sind. Die Laufnummern gehören zu `3781880`; für den Commit der Einreichung sind sie zu ersetzen.
+- **Nicht geändert:** alle Lean-Dateien, alle Workflows, `pruefvermerke/`, der Status aller Behauptungen, die Dateien der Einträge zu 4×2×4 und 3×2×7.
+
+## 30.11.2026 · Entwurf zum dritten Eintrag: Abweichungen aus N-09 eingearbeitet
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt.
+
+- **Grundlage:** `palomar/nacharbeit/n-09-bericht.md`, Abschnitt 6 (acht Punkte, gelesen am Commit `2bc6141`).
+- **Eingearbeitet in `lean/palomarFamily/formalization.yaml` und `ergebnisse/schranke-familie.md`:** (1) Die Neuheit stützt sich auf die Prüfungen vom 29.11.2026, die der Familie galten; die vom 26.11. betrafen ⟨3,2,7⟩ und ⟨4,2,4⟩. (2) Der Aussagen-Abgleich lag nach `kpp_dim_bound` und vor `kpp_dim_bound_alg`. (3) Tsyganov u. a. geben für m = 5k+2 ebenfalls 24k + 10. (4) Der Kopf der yaml nennt den Stand nach Stufe 9. (5) Modellangaben: Ausnahme für die Literaturwache der Stufe 7, Gemini-Zeile der Vorlage übernommen. (6) Voraussetzungen von `frame_gen` genannt. (7) Voller Name `YangBounds.le_tensorRank_of_infinite`. Punkt (8), Mathlib nur als Commit belegt, bleibt wie in der Vorlage: Der Commit steht dabei.
+- **Zu den vier Arbeiten auf mathnet.ru** sagen die Texte nur, welche Formate sie behandeln (⟨3,2,3⟩, ⟨m,2,2⟩, ⟨4,2,2⟩, ⟨5,2,2⟩). Das deckt `lit/LESUNG-2026-11-29-S9.md` schon nach Titeln und Abstracts (Abschnitte 1 bis 7) und ebenso nach dem Nachtrag in Abschnitt 8. Die Texte hängen deshalb nicht davon ab, wie Justus den Abruf mit Browser-Kennung wertet.
+- **Läufe auf `0a32d03b849b9edd4520cd3fac2432e6348d9310`, vom Chat außerhalb des Projekts in den Logs nachgesehen** (kein Prüfurteil, ändert keinen Status): Bau 46316022955, Job 141513048618: „commit: 0a32d03b…“, „shared definitions and imports identical in all three statement files“, „SORRY: 0 declaration(s) …“, „AXIOM-RESULT|MatMulRank.lower_bound_family|propext, Classical.choice, Quot.sound“, „SKELETON <3,2,5k+2> (F-01 to F-25): 0 with sorryAx, 25 without sorryAx (STANDARD)“. Zweitlauf 46316020050, Job 141513619777: „CHECKED COMMIT: 0a32d03b…“, „L4C-SUMMARY|checked=80|ok=80|failed=0“, „L4C-FRESH|MatMulRank.SolutionFamily|exit=0“. Comparator 46315994252, Job 141516470965: „COMPARATOR-SUMMARY|fam|MatMulRank.ChallengeFamily|MatMulRank.SolutionFamily|OK“, con-ron 21481, Kontrolle „exit=1 (expected non-zero)“, dazu 444 und 327 je „OK“. Alle drei Läufe sind von Hand gestartet (`workflow_dispatch`). Zwischen `0a32d03` und `main` (Kopf `a56a476`) ist unter `lean/` und `.github/` nichts geändert.
+- **Stand:** Die geänderte Fassung hat kein Prüfer gelesen. Kein Status geändert, keine Lean-Datei, kein Workflow.
+
 ## 29.11.2026 · Zwei weitere Fremdmodell-Anfragen außerhalb der Stufen
 
 Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (Zustimmung „Go“, 29.11.2026, 23:29 MEZ). Der Orchestrator hat daran nicht mitgewirkt. Die Anfragen gehören zu keiner Stufe und zählen in kein Budget einer Stufe.

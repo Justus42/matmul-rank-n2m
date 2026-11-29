@@ -4,7 +4,7 @@ How many multiplications are needed, at minimum, to multiply an n×2 matrix by a
 
 This repository works on the exact tensor rank of the small matrix multiplication formats ⟨n,2,m⟩ over arbitrary fields. Lower bounds here count only as machine-checked Lean proofs; upper bounds count only as schemes confirmed by two independent exact checkers (for ⟨4,2,4⟩ the upper bound is also a Lean theorem).
 
-**Status:** Two exact ranks are proved here as Lean theorems. R(⟨3,2,7⟩) = 35 over every field, `MatMulRank.rank_three_two_seven_eq_35` (29 November 2026, see the table and [the note](ergebnisse/rang-327.md); registered in the Palomar registry as [PALOMAR-2026-11-29-000120, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000120&version=1) on 29 November 2026, submitted from commit `5880fa6fa84c4462b3fe8c2f993aaf220c37ff89`; no human review). R(⟨4,2,4⟩) = 26 over every field, stated and proved as one Lean theorem, `MatMulRank.rank_four_two_four_eq_26`, on Lean 4.36.0 with Mathlib v4.36.0 (see the table and [the note](ergebnisse/rang-444.md)). Stage 5 has ended: the Lean library was ported from Lean 4.19.0 to Lean 4.36.0, and the files for an entry in the Palomar registry were prepared in `lean/`. The repository owner submitted the entry for ⟨4,2,4⟩ to the Palomar registry. It is registered as [PALOMAR-2026-11-26-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1), for commit `53e9608398bbeaaa7b9306d5b732f23ff6997171`, registered on 26 November 2026 at 23:18:25 UTC. According to the repository owner, Palomar's machine check passed and its automated review (review model `codex:gpt-6-sol`) reported no issues. The repository owner reports the same for the ⟨3,2,7⟩ entry (machine check passed and automated review without issues on 29 November 2026). This is a registration with machine checks, not a peer review or an expert opinion; human review: none. Palomar describes itself as still being in a test phase. See [STATUS.md](STATUS.md).
+**Status:** Two exact ranks and one lower bound for an infinite family are proved here as Lean theorems. The family: R(⟨3,2,5k+2⟩) ≥ 24k + 11 over every field for every k ≥ 1, `MatMulRank.lower_bound_family` (29 November 2026, one above the previously proved bound; the rank itself stays open for k ≥ 2; see the table and [the note](ergebnisse/schranke-familie.md); not registered in the Palomar registry at the time of writing; no human review). The exact ranks: R(⟨3,2,7⟩) = 35 over every field, `MatMulRank.rank_three_two_seven_eq_35` (29 November 2026, see the table and [the note](ergebnisse/rang-327.md); registered in the Palomar registry as [PALOMAR-2026-11-29-000120, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000120&version=1) on 29 November 2026, submitted from commit `5880fa6fa84c4462b3fe8c2f993aaf220c37ff89`; no human review). R(⟨4,2,4⟩) = 26 over every field, stated and proved as one Lean theorem, `MatMulRank.rank_four_two_four_eq_26`, on Lean 4.36.0 with Mathlib v4.36.0 (see the table and [the note](ergebnisse/rang-444.md)). Stage 5 has ended: the Lean library was ported from Lean 4.19.0 to Lean 4.36.0, and the files for an entry in the Palomar registry were prepared in `lean/`. The repository owner submitted the entry for ⟨4,2,4⟩ to the Palomar registry. It is registered as [PALOMAR-2026-11-26-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1), for commit `53e9608398bbeaaa7b9306d5b732f23ff6997171`, registered on 26 November 2026 at 23:18:25 UTC. According to the repository owner, Palomar's machine check passed and its automated review (review model `codex:gpt-6-sol`) reported no issues. The repository owner reports the same for the ⟨3,2,7⟩ entry (machine check passed and automated review without issues on 29 November 2026). This is a registration with machine checks, not a peer review or an expert opinion; human review: none. Palomar describes itself as still being in a test phase. See [STATUS.md](STATUS.md).
 
 ## Targets
 
@@ -13,6 +13,7 @@ This repository works on the exact tensor rank of the small matrix multiplicatio
 | ⟨3,2,6⟩ | 30 | 30 | settled by Yang (v3); Lean formalization of Yang's bound in this repository (status geprüft). The theorem is Yang's |
 | ⟨4,2,4⟩ | **26** | 26 | **rank 26 over every field**, Lean theorem `MatMulRank.rank_four_two_four_eq_26` (status geprüft). Lower bound: to our knowledge the first proof (literature checks of 25 and 26 November 2026). Upper bound: the known value of the formula of Hopcroft–Kerr (technical report 1969, journal 1971), who also conjectured it to be optimal but proved no lower bound for this format. See [the note](ergebnisse/rang-444.md) |
 | ⟨3,2,7⟩ | **35** | 35 | **rank 35 over every field**, Lean theorem `MatMulRank.rank_three_two_seven_eq_35` (status geprüft). Lower bound: to our knowledge the first proof (literature checks of 26 and 29 November 2026); the previously proved bound was Yang's 34. Upper bound: the known value of the Hopcroft–Kerr formula, here as a Lean theorem. See [the note](ergebnisse/rang-327.md) |
+| ⟨3,2,5k+2⟩, k ≥ 2 | **24k + 11** | 25k + 10 | open; for k = 2: 59 ≤ R(⟨3,2,12⟩) ≤ 60. **Lower bound over every field**, Lean theorem `MatMulRank.lower_bound_family` (status geprüft), one above Yang's 24k + 10; to our knowledge new for k ≥ 2 (literature checks of 29 November 2026). Upper bound: Hopcroft–Kerr formula, quoted, not formalised here. For k = 1 this is the row ⟨3,2,7⟩. See [the note](ergebnisse/schranke-familie.md) |
 | ⟨4,2,5⟩ | 31 | 32 (fields of characteristic ≠ 2); 33 (characteristic 2) | open. The scheme with 32 products has coefficients in ½ℤ; for characteristic 2 the best upper bound found in the literature check is 33 (Hopcroft–Kerr formula), see `lit/QUELLEN.md` |
 
 ### ⟨4,2,4⟩ in Lean
@@ -46,6 +47,17 @@ theorem rank_three_two_seven_eq_35 (K : Type u) [Field K] : tensorRank K 3 2 7 =
 ```
 
 The proof is in `lean/MatMulRank/Solution327.lean`; it transfers `YangBounds.K327.rank_eq_35`, which combines the lower bound `YangBounds.K327.lower_bound_35` and the upper bound `YangBounds.Upper3x2x7.rank_three_two_seven_le_35`. Machine checks on commit `2b72fe7` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/rang-327.md](ergebnisse/rang-327.md). Files of the second Palomar entry: `lean/comparator327.json`, `lean/palomar327/formalization.yaml`, `palomar/BELEGE-327.md`. The repository owner submitted it; it is registered as [PALOMAR-2026-11-29-000120, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000120&version=1), submitted from commit `5880fa6`. No agent submits.
+
+### ⟨3,2,5k+2⟩ in Lean
+
+The statement, in `lean/MatMulRank/ChallengeFamily.lean` (line 97), with the same definitions as for ⟨4,2,4⟩:
+
+```lean
+theorem lower_bound_family (K : Type u) [Field K] (k : ℕ) (hk : 1 ≤ k) :
+    24 * k + 11 ≤ tensorRank K 3 2 (5 * k + 2)
+```
+
+The proof is in `lean/MatMulRank/SolutionFamily.lean`; it transfers `YangBounds.Fam.lower_bound_family`. Machine checks on commit `3781880`, repeated on `0a32d03` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/schranke-familie.md](ergebnisse/schranke-familie.md). Files prepared for a third Palomar entry: `lean/comparatorFamily.json`, `lean/palomarFamily/formalization.yaml` (draft). No agent submits.
 
 ### Palomar files
 
@@ -81,6 +93,8 @@ The other rows are taken from the literature and are not yet all re-verified her
 5. Port of the Lean library for the Palomar registry, and a second reading of the written ⟨3,2,7⟩ argument without Lean.
 6. The ⟨3,2,7⟩ argument in Lean: rank 35.
 7. A short exploration: does the core of the ⟨3,2,7⟩ proof carry further in the family ⟨3,2,m⟩? It proves nothing by itself.
+8. The lower bound 24k + 11 for the family ⟨3,2,5k+2⟩ in Lean.
+9. Follow-up: reading of sources that were not reachable, review of the files for a third registry entry, small corrections.
 
 The full working rules are in [PROTOKOLL.md](PROTOKOLL.md) (German).
 
