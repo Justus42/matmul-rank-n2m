@@ -1,10 +1,10 @@
 # Status
 
-Zuletzt geändert: 29.11.2026 (Stufe 6 gestartet von Justus, 08:21:36 UTC; Protokoll 0.8). Davor 29.11.2026 (Nacharbeit: Palomar-Kennung PALOMAR-2026-11-26-000064 eingetragen, Einreichungs-Commit 53e9608398bbeaaa7b9306d5b732f23ff6997171). Davor 26.11.2026 (Stufe 5 beendet nach Runde 6: beide Spuren fertig, B-034 geprüft; Orchestrator hält an)
+Zuletzt geändert: 29.11.2026 (Stufe 6 beendet nach Runde 7: Fertig-Kriterium erfüllt, B-035 geprüft; Orchestrator hält an). Davor 29.11.2026 (Stufe 6 gestartet von Justus, 08:21:36 UTC; Protokoll 0.8). Davor 29.11.2026 (Nacharbeit: Palomar-Kennung PALOMAR-2026-11-26-000064 eingetragen, Einreichungs-Commit 53e9608398bbeaaa7b9306d5b732f23ff6997171). Davor 26.11.2026 (Stufe 5 beendet nach Runde 6: beide Spuren fertig, B-034 geprüft; Orchestrator hält an)
 
 ## Aktuelle Stufe
 
-**Stufe 6: 3×2×7 in Lean** (Protokoll 0.8, 45a9c02, Abschnitt 3): **läuft.** Von Justus gestartet am 29.11.2026, 08:21:36 UTC (Wortlaut im Logbuch); Version 0.8 vom Orchestrator bestätigt. Budget: 12 Runden, je bis zu 6 Subagenten, höchstens 2 Fremdmodell-Anfragen (nur Aussagen-Abgleich des Endsatzes). Ziel: `tensorRank K 3 2 7 = 35` (ersatzweise `35 ≤ tensorRank K 3 2 7`) auf dem kurzen Weg, Sammelzweig `stufe6`. Reihenfolge: Literaturwache S6-LW (vergeben etwa 08:22 UTC, berichtigt, `lit/WACHE.md`, PR an `main`), dann Runden 1 bis 7 (Runde 7 vergeben). Lesart: kein Auftrag der Stufe vor dem Ergebnis der Literaturwache; Anlegen von `stufe6` ist Vorbereitung des Orchestrators, kein Auftrag einer Runde. Verbrauch: Runden 1 bis 6 abgeschlossen, Runde 7 läuft (Budget 6 von 12 Runden nach Runde 6), Fremdmodell 1 von 2, Zähler ohne Fortschritt 0 von 3. Aussagen des Gerüsts: 0 mit `sorryAx`, 32 ohne. Endsatz auf `stufe6` ohne `sorry` zusammengesetzt, kein Status; Schlusslauf auf `main` steht aus
+**Stufe 6: 3×2×7 in Lean** (Protokoll 0.8, 45a9c02, Abschnitt 3): **beendet nach Runde 7, Fertig-Kriterium erfüllt** (Zusammenfassung im Abschnitt „Abschluss Stufe 6“). Von Justus gestartet am 29.11.2026, 08:21:36 UTC (Wortlaut im Logbuch); Version 0.8 vom Orchestrator bestätigt. Budget: 12 Runden, je bis zu 6 Subagenten, höchstens 2 Fremdmodell-Anfragen (nur Aussagen-Abgleich des Endsatzes). Ziel: `tensorRank K 3 2 7 = 35` (ersatzweise `35 ≤ tensorRank K 3 2 7`) auf dem kurzen Weg, Sammelzweig `stufe6`. Reihenfolge: Literaturwache S6-LW (vergeben etwa 08:22 UTC, berichtigt, `lit/WACHE.md`, PR an `main`), dann Runden 1 bis 7. Lesart: kein Auftrag der Stufe vor dem Ergebnis der Literaturwache; Anlegen von `stufe6` ist Vorbereitung des Orchestrators, kein Auftrag einer Runde. Verbrauch: 7 von 12 Runden, Fremdmodell 1 von 2, Zähler ohne Fortschritt durchgehend 0 von 3. Aussagen des Gerüsts: 0 mit `sorryAx`, 32 ohne. B-035 geprüft
 - Sammelzweig `stufe6` aus `main` bei 1467f4b, Workflows ergänzt (PR #181, Merge 2ea5e01 auf `stufe6`); `lean-project.yml` auf `stufe6` grün (Job 141282174214), `zweitlauf-b016.yml` grün, `zweitlauf.yml` Lauf 46242476081 grün (L4C 32 von 32)
 - Literaturwache S6-LW geliefert (PR #182, Merge 5d5bff8): nichts, was den Rang von ⟨3,2,7⟩ bestimmt, 35 als untere Schranke zeigt oder ein Verfahren mit 34 angibt; Abbruchregel 3 greift nicht. Palomar (403 am Proxy) und ECCC nicht gesichtet; Lesart: Wache ausgeführt, Punkt Palomar ungeprüft, Justus gemeldet 08:28 UTC
 - **Runde 1 von 12 vergeben etwa 08:29 UTC:** S6-01 Bauplan (`lean/prosa/s6_327_bauplan.md`), S6-02 Aussagen-Datei (`lean/MatMulRank/Challenge327.lean`), S6-03 obere Schranke 35 (`lean/YangBounds/Upper3x2x7.lean`), PRs an `stufe6`. 3 Subagenten, kein Fremdmodell. Aussagen-Abgleich des Endsatzes nach dem Merge von S6-02
@@ -20,8 +20,10 @@ Zuletzt geändert: 29.11.2026 (Stufe 6 gestartet von Justus, 08:21:36 UTC; Proto
 - **Runde 5 von 12 vergeben etwa 10:35 bis 10:38 UTC:** S6-18 G-10, S6-19 G-11, S6-20 G-12, S6-21 G-13, S6-22 G-14 (Bauplan Abschnitt 7, „übriger Kern II“). 5 Subagenten, kein Fremdmodell. Lesart: sechster Platz leer, der Rahmen erst nach dem Kern
 - **Runde 5 abgeschlossen** (5 Subagenten, 0 Fremdmodell): G-11 (PR #202), G-10 (PR #203), G-12 (PR #206), G-14 (PR #205), G-13 (PR #204), alle Dateien ohne eigenes `sorry`, keine Lücke, `stufe6` durchgehend grün. Letzter Lauf `lean-project.yml` 46256072805 (Job 141324844226) auf f97db9d: „SKELETON <3,2,7> (G-01 to G-32): 10 with sorryAx, 22 without sorryAx“, „SORRY: 5“. Ohne `sorryAx` G-01 bis G-22, also der ganze Kern. Fortschritt ja. Zweitlauf 46256072776 grün
 - **Runde 6 von 12 vergeben etwa 11:20 bis 11:23 UTC** (Rahmen): S6-23 G-23, S6-24 G-24, S6-25 G-25, S6-26 G-26, S6-27 G-27. 5 Subagenten, kein Fremdmodell
-- **Runde 6 abgeschlossen** (5 Subagenten, 0 Fremdmodell): G-23 (PR #208), G-27 (PR #209), G-25 (PR #207), G-24 (PR #211), G-26 (PR #210), keine Lücke, `stufe6` durchgehend grün. Letzter Lauf `lean-project.yml` 46258212756 (Job 141331633569) auf eb399a2: „SKELETON <3,2,7> (G-01 to G-32): 0 with sorryAx, 32 without sorryAx“, „SORRY: 0“, nur die beiden gewollten Lücken in `Challenge.lean` und `Challenge327.lean`, „TOTAL: STANDARD=98“, „AXIOM-RESULT|MatMulRank.rank_three_two_seven_eq_35|propext, Classical.choice, Quot.sound“. Wertung des Orchestrators: noch kein Status, Fertig-Kriterium nicht erfüllt, solange der Schlusslauf auf dem Merge-Commit von `main` fehlt. Zweitlauf 46258212791 läuft
+- **Runde 6 abgeschlossen** (5 Subagenten, 0 Fremdmodell): G-23 (PR #208), G-27 (PR #209), G-25 (PR #207), G-24 (PR #211), G-26 (PR #210), keine Lücke, `stufe6` durchgehend grün. Letzter Lauf `lean-project.yml` 46258212756 (Job 141331633569) auf eb399a2: „SKELETON <3,2,7> (G-01 to G-32): 0 with sorryAx, 32 without sorryAx“, „SORRY: 0“, nur die beiden gewollten Lücken in `Challenge.lean` und `Challenge327.lean`, „TOTAL: STANDARD=98“, „AXIOM-RESULT|MatMulRank.rank_three_two_seven_eq_35|propext, Classical.choice, Quot.sound“. Wertung des Orchestrators: noch kein Status, Fertig-Kriterium nicht erfüllt, solange der Schlusslauf auf dem Merge-Commit von `main` fehlt. Bericht S6-24 nachgereicht, ohne Abweichung
 - **Runde 7 von 12 vergeben etwa 11:47 UTC:** S6-28 Schlusslauf (Vorbereitung auf `stufe6`, Bytegleichheit von `Challenge327.lean` mit f1b1fab, Merge von `stufe6` nach `main`, Läufe auf dem Merge-Commit, Zieldatei `palomar/BELEGE-327.md`). 1 Subagent, kein Fremdmodell. Lesart (weniger streng, Justus vorgelegt): Das gewollte `sorry` in `Challenge327.lean` darf wie bei `Challenge.lean` nach `main`
+- **Runde 7 abgeschlossen** (1 Subagent, 0 Fremdmodell): S6-28 Vorbereitung (PR #212, Merge f80bc98, Comparator-Workflow, `comparator327.json`, Block `FINAL <3,2,7>`, Kopfkommentare), Merge `stufe6` nach `main` (PR #213, Merge-Commit **2b72fe718150fa6c5b520711d25b8fa6321b0a65**), Belege `palomar/BELEGE-327.md` (PR #214, Merge ae8c156). Läufe auf 2b72fe7 grün: `lean-project.yml` 46264702341 (Job 141351960730, „SORRY: 0“, „TOTAL: STANDARD=98“, SKELETON 0 mit / 32 ohne `sorryAx`, Endsatz nur Standard-Axiome), `zweitlauf.yml` 46264702335 (Job 141351960673, L4C 61 von 61, fresh `MatMulRank.Solution327` exit=0), `comparator.yml` 46264702337 (Job 141351960595, Paar 327 in Lauf A und B angenommen, Gegenprobe abgelehnt). Nicht belegt: Palomars eigener Prüfcode, `bwrap` 0.9.0, lokale Läufe, `formalization.yaml` zu 3×2×7
+- **B-035 geprüft** (Orchestrator): R(⟨3,2,7⟩) = 35 über jedem Körper, Lean `MatMulRank.rank_three_two_seven_eq_35` auf `main` bei 2b72fe7 (`behauptungen/B-035.md`, `pruefvermerke/B-035.md`). B-033 behält seinen Status. **Fertig-Kriterium der Stufe 6 erfüllt, Stufe 6 endet nach Runde 7; Orchestrator hält an und berichtet Justus**
 
 ### Stufe 5 (beendet)
 
@@ -127,6 +129,47 @@ Zuletzt geändert: 29.11.2026 (Stufe 6 gestartet von Justus, 08:21:36 UTC; Proto
 - B-020 (R(⟨3,2,7⟩) ≤ 35 über ℤ, also über jedem Körper): **geprüft** nach 5.2, Läufe wiederholt durch S4-10. Kein Fortschritt nach Abbruchregel 2 (Lesart des Orchestrators)
 - Fertig mit einem Lean-Satz für die untere Schranke 35 über jedem Körper (geprüft nach 5.1 samt Abgleich des Endsatzes), einem nach 5.2 bestätigten Verfahren mit 34, erschöpftem Budget oder wenn eine Abbruchregel beide Spuren beendet
 - Kein Kontakt nach außen. README und `ergebnisse/` bleiben unverändert
+
+## Abschluss Stufe 6
+
+Zusammengestellt von der Schreibhand im Auftrag des Orchestrators, aus `LOG.md`, `pruefvermerke/` und den Job-Logs. Status setzt der Orchestrator.
+
+**Ende:** Stufe 6 endet nach Runde 7: Das Fertig-Kriterium („der Endsatz nach 5.1 geprüft“) ist nach Wertung des Orchestrators erfüllt. Budget 7 von 12 Runden verbraucht, Fremdmodell 1 von 2, Zähler nach Abbruchregel 2 durchgehend 0 von 3, keine Lücke gemeldet, keine Abbruchregel gegriffen.
+
+**Was geprüft ist:** B-035, R(⟨3,2,7⟩) = 35 über jedem Körper, Lean `MatMulRank.rank_three_two_seven_eq_35` in `lean/MatMulRank/Solution327.lean` zur Aussagen-Datei `lean/MatMulRank/Challenge327.lean` auf `main` bei 2b72fe7 (5.1: Bau Job 141351960730, Zweitlauf Job 141351960673, Comparator Job 141351960595; Abgleich S6-05 und Fremdmodell). Untere Schranke `YangBounds.K327.lower_bound_35`, obere Schranke `YangBounds.Upper3x2x7.rank_three_two_seven_le_35`, beide im Vermerk genannt, ohne eigene Nummer. Öffentlich als Ergebnis bezeichnet wird es erst nach Freigabe des Repository-Eigentümers. B-033 (Kette in Prosa) bleibt behauptet.
+
+**Behauptungen der Stufe 6:**
+
+| Nr. | Inhalt (kurz) | Status | Bestätigt von |
+|---|---|---|---|
+| B-035 | R(⟨3,2,7⟩) = 35 über jedem Körper, Lean `MatMulRank.rank_three_two_seven_eq_35` (`main`, 2b72fe7) | geprüft | Abgleich S6-05 und Fremdmodell (GPT 6.2 Sol, Anfrage 1), Comparator; Bau, Axiome und Zweitlauf auf 2b72fe7 |
+
+**Offene Punkte für Justus:**
+
+1. Freigabe, ob und wie das Ergebnis öffentlich genannt wird. README und `ergebnisse/` sind unverändert; die Tabelle in PROTOKOLL.md Abschnitt 2 nennt für 3×2×7 weiter 34/35 und kann nur von ihm geändert werden.
+2. Zweiter Eintrag bei Palomar und `formalization.yaml` (enthält nichts zu 3×2×7).
+3. Lesart zum gewollten `sorry` der Aussagen-Datei `Challenge327.lean` auf `main` (weniger strenge Lesart des Orchestrators, Vergabe Runde 7).
+4. Zeitangabe des Eintrags zu 4×2×4: Register 2026-11-26T23:15:51Z gegen 23:18:25 UTC im Repo (S6-LW-N).
+5. Vier veraltete Einzeleinträge im Projektgedächtnis (Durchsicht vor S6-05).
+6. Hinweis von Sol zum Kommentar „r tensors of rank one“ im Block der gemeinsamen Definitionen (zeichengleich, nicht geändert).
+7. Der Zweig `stufe6` steht noch; ob er gelöscht wird.
+
+Weitere Vermerke ohne Wertung: Nicht belegt sind Palomars eigener Prüfcode (Sandbox, Bau ohne Netz), `bwrap` 0.9.0 (gelaufen 0.11.1), lokale Läufe (gesperrte Domains). Vorfall in Runde 3: `stufe6` einmal rot (doppelter Name `onSet_mul`), behoben mit PR #195.
+
+**Verbrauch je Runde (Dauer nach Git):**
+
+| Runde | Subagenten | Fremdmodell | Dauer | Aussagen des Gerüsts mit / ohne `sorryAx` am Ende |
+|---|---|---|---|---|
+| vor Runde 1 | 1 (S6-LW, Literaturwache) | 0 | etwa 4 Minuten | – |
+| 1 | 3 (S6-01 bis S6-03) | 0 | etwa 13 Minuten | – (kein Gerüst) |
+| außerhalb | 1 (S6-LW-N, Nachtrag Palomar) | 0 | etwa 2 Minuten | – |
+| 2 | 2 (S6-04, S6-05) | 1 (0,01 US-$) | etwa 23 Minuten | 32 / 0 |
+| 3 | 6 (S6-06 bis S6-11) | 0 | etwa 31 Minuten | 29 / 3 |
+| 4 | 6 (S6-12 bis S6-17) | 0 | etwa 34 Minuten | 21 / 11 |
+| 5 | 5 (S6-18 bis S6-22) | 0 | etwa 35 Minuten | 10 / 22 |
+| 6 | 5 (S6-23 bis S6-27) | 0 | etwa 17 Minuten | 0 / 32 |
+| 7 | 1 (S6-28) | 0 | etwa 1 Stunde 40 Minuten bis zum letzten Merge | 0 / 32 |
+| **Summe** | **30** (davon 2 außerhalb der Runden) | **1 von 2** (0,01 US-$) | | |
 
 ## Abschluss Stufe 5
 

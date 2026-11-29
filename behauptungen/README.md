@@ -50,3 +50,4 @@ Eine Datei pro Behauptung, benannt `B-xxx.md`. Eine Behauptungsdatei enthält nu
 | B-032 | Verschärfung (7′) von Ungleichung (7) nach Tsyganov et al. bei r = 34: f = 5 ausgeschlossen (S4-35) |
 | B-033 | Kette zu R(⟨3,2,7⟩) ≥ 35 als ein Beweis, Glieder K-1 bis K-41 (S5-01, Spur K) |
 | B-034 | R(⟨4,2,4⟩) = 26 über jedem Körper, Lean `Gleich444.rank_four_two_four_eq_26`, Aussage der Palomar-Challenge (S5-17, Spur P) |
+| B-035 | R(⟨3,2,7⟩) = 35 über jedem Körper, Lean `MatMulRank.rank_three_two_seven_eq_35` zur Aussagen-Datei `Challenge327.lean` (Stufe 6, S6-01 bis S6-28) |
