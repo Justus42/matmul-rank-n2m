@@ -681,4 +681,4 @@ Für die Abbruchregel 3: Was das Register zeigt, enthält keinen Eintrag, der da
 
 #### Einschränkungen
 
-Gelesen wurde nur, was die Schnittstelle zum Stand `revision` 1556 (29.11.2026, etwa 08:40 UTC) liefert: je ID die neueste aktive Version. Ältere Versionen fremder Einträge und zurückgezogene Einträge sind nicht durchgesehen. Die Suche über reguläre Ausdrücke erfasst nur die von der Schnittstelle gelieferten Felder (Titel, Zusammenfassung, Autoren, Satznamen, Klassifikation), nicht die Lean-Quellen der Einträge.
+Gelesen wurde nur, was die Schnittstelle zum Stand `revision` 1556 (29.11.2026, zwischen 08:37 und 08:39 UTC) liefert: je ID die neueste aktive Version. Ältere Versionen fremder Einträge und zurückgezogene Einträge sind nicht durchgesehen. Die Suche über reguläre Ausdrücke erfasst nur die von der Schnittstelle gelieferten Felder (Titel, Zusammenfassung, Autoren, Satznamen, Klassifikation), nicht die Lean-Quellen der Einträge.
