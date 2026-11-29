@@ -203,3 +203,8 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - Orchestrator: kein Anlass für Abbruchregel 3.
 - Verbrauch: ein Subagent, keine Fremdmodell-Anfrage. Dauer aus Git: erster Zwischen-Commit 15:01:03 UTC bis Merge 15:04:00 UTC, etwa 3 Minuten. Hinweis ohne Wertung: Der erste Zwischen-Commit liegt vor der vom Orchestrator genannten Vergabezeit „etwa 15:02 UTC“.
 - Danach: Auftrag an die Schreibhand, den Sammelzweig `stufe8` aus `main` anzulegen und in die Workflows aufzunehmen (Auslegung (a) des Orchestrators, kein Auftrag der Runde).
+
+## 29.11.2026 · Stufe 8: Anfragetext der Wegprüfung zusammengestellt (Schreibhand, Auftrag des Orchestrators)
+
+- Datei `erkundung/s8-wegpruefung/auftrag.md` auf `main`: Kopf im Wortlaut des Orchestrators, dann wörtliche Auszüge nach Zeilenbereichen, je mit einer Zeile, die nur Datei und Zeilenbereich nennt. Teil A: `lean/prosa/s5_327_kette.md` Zeilen 32–106, 126–133, 165–180, 239–489, 571–590, 605–699; `lean/prosa/s6_327_bauplan.md` Zeilen 63–144; `erkundung/s7-02-restfall-m12.md` Zeilen 24–47. Teil B: `erkundung/s7-02-restfall-m12.md` Zeilen 130–207. Teil C: `erkundung/s7-08-kern-nach-k2.md` Zeilen 27–220. Stand der Quellen: Blobs `4c96c29c`, `63632cf7`, `1391b1da`, `ac81b943`, von der Schreibhand nachgesehen.
+- **Auslegung des Orchestrators:** „Erwünschtes Ergebnis und Vorgeschichte werden nicht mitgegeben“ (Abschnitt 3, Stufe 8) wird streng gelesen, deshalb Auszüge statt ganzer Dateien. Aus S7-08 bleiben Kopf, „Antwort in Kürze“, „Was offen bleibt“ und „Verbrauch“ weg.
