@@ -202,6 +202,11 @@ MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_FAMILY3
 # Fam.kern_fam proved a second time from Satz (K), in Fam3Probe.lean.
 MAIN_THEOREMS += [("D-14: probe, statement of Fam.kern_fam from Satz (K) (Fam3Probe.lean)",
                    "YangBounds.Fam3.kern_fam_via_K")]
+# S12-07: the gate statements L-07 (E1) and L-08 (side case |Y| = 29) of stage 12
+# (lean/prosa/s12_328_bauplan.md, Section 9.3), in R328E1.lean.
+MAIN_THEOREMS += [("L-07: (E1), general m, r (R328E1.lean)", "YangBounds.R328.e1"),
+                  ("L-08: side case |Y| = 29 for <3,2,8> (R328E1.lean)",
+                   "YangBounds.R328.nebenfall_Y29")]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [

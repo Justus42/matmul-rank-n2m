@@ -13,6 +13,7 @@ public import YangBounds.Fam3Endsatz
 public import MatMulRank.SolutionFamily3
 public import MatMulRank.Family3Check
 public import YangBounds.Fam3Probe
+public import YangBounds.R328E1
 
 @[expose] public section
 
@@ -189,3 +190,10 @@ statement it uses) is still open; it is not an error. The authoritative report i
 /-! S11-07: the probe D-14 (second proof of the statement of `Fam.kern_fam` from Satz (K)). -/
 
 #print axioms YangBounds.Fam3.kern_fam_via_K -- D-14
+
+/-! S12-07: the gate statements L-07 (E1) and L-08 (side case `|Y| = 29`) of stage 12
+(`lean/prosa/s12_328_bauplan.md`, Section 9.3, task C of Section 15.2). An occurrence of
+`sorryAx` here would be an error. -/
+
+#print axioms YangBounds.R328.e1 -- L-07
+#print axioms YangBounds.R328.nebenfall_Y29 -- L-08
