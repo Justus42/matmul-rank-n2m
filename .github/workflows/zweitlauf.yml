@@ -18,6 +18,7 @@
 # Stage 6: the same holds for the branch stufe6 (protocol 0.8, section 3, "Zweig").
 # Stage 8: the same holds for the branch stufe8 (protocol 0.10, section 3, "Zweig").
 # Stage 11: the same holds for the branch stufe11 (protocol 0.13, section 3, "Zweig").
+# Stage 12: the same holds for the branch stufe12 (protocol 0.14, section 3, "Zweig").
 # S6-28: also on main, so that the merge commit of stufe6 gets its second run without a
 # manual dispatch. The theorems of <3,2,7> are added to `#print axioms`
 # (MatMulRank.rank_three_two_seven_eq_35 from MatMulRank.Solution327 and the project theorems
@@ -47,7 +48,7 @@ on:
     paths:
       - ".github/workflows/zweitlauf.yml"
   push:
-    branches: [main, portierung, stufe6, stufe8, stufe11]
+    branches: [main, portierung, stufe6, stufe8, stufe11, stufe12]
     paths:
       - ".github/workflows/zweitlauf.yml"
       - "lean/**"
