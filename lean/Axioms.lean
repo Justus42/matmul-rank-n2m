@@ -12,6 +12,7 @@ public import YangBounds.Fam3SatzK
 public import YangBounds.Fam3Endsatz
 public import MatMulRank.SolutionFamily3
 public import MatMulRank.Family3Check
+public import YangBounds.Fam3Probe
 
 @[expose] public section
 
@@ -184,3 +185,7 @@ statement it uses) is still open; it is not an error. The authoritative report i
 #print axioms YangBounds.Fam3.lower_bound_family3 -- D-12
 #print axioms MatMulRank.lower_bound_family3 -- D-13
 #print axioms MatMulRank.lower_bound_family3_check_k_two -- D-15
+
+/-! S11-07: the probe D-14 (second proof of the statement of `Fam.kern_fam` from Satz (K)). -/
+
+#print axioms YangBounds.Fam3.kern_fam_via_K -- D-14
