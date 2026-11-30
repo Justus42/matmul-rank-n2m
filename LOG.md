@@ -630,3 +630,17 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - **Verbrauch Runde 2:** 4 Subagenten (S10-04 bis S10-07), keine Fremdmodell-Anfrage. Dauer aus Git: vom Merge von S10-03 (01:40:59 UTC, Ende Runde 1) bis zum letzten Merge der Runde (01:54:38 UTC) etwa 14 Minuten; erster Commit der Runde 01:45:05 UTC.
 - **Runde 3 vergeben** (Orchestrator, nach seiner Angabe etwa 01:56 UTC): S10-08, Einschätzung `erkundung/s10-einschaetzung.md` aus den sieben Berichten S10-01 bis S10-07 und dem letzten Eintrag in `lit/WACHE.md`. Die Empfehlungen sind nicht vorgegeben. Ein Subagent; die übrigen Plätze der Runde bleiben frei.
 - Nichts aus Stufe 10 hat einen Status über behauptet. Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 10, Runde 3 und Abschluss der Stufe (Schreibhand, aus der Meldung des Orchestrators)
+
+- **S10-08 geliefert** (Einschätzung): `erkundung/s10-einschaetzung.md` (272 Zeilen neu, sonst nichts), Commit `a7270cc` 01:59:36 UTC, Pull Request 278, Merge `4092e5c` 01:59:53 UTC.
+- **Aus der Meldung, ohne Wertung:** Beide Empfehlungen der Einschätzung lauten „lohnt nicht“ (Abschnitte 1.1 und 1.2), deshalb ohne Zielaussage, erstes Glied und Gegenprobe.
+  - (1) Lean-Stufe zum Lemma und zum kurzen Weg: Der kurze Weg führt nur zu B-036, ersetzt laut Einschätzung etwa 500 von rund 2400 Zeilen durch zehn neue Aussagen N-1 bis N-10 und bringt keine neue Schranke; e = 0 kommt aus der Faserzählung von Satz G; das Lemma für allgemeines n hat in der Stufe keine Anwendung gefunden, die eine Schranke verbessert.
+  - (2) Angriff auf ⟨4,2,m⟩ über 6m + 1 hinaus: Gegenprobe gescheitert, S10-05 und S10-06 finden unabhängig für m = 4 in keinem der vier Restfälle einen Widerspruch; die Schranke mit Z_2 stimmt nach beiden Berichten und ist als Zahlenungleichung gleichwertig zu Yangs Ungleichung (2).
+  - Benannte, nicht aufgelöste Abweichung zwischen S10-05 und S10-06: Fall (3;6,9) für m = 5; S10-05 lässt dim D_N ≤ 2 offen, S10-06 leitet dim D ≤ 1 her.
+- **Feststellung des Orchestrators:** Das Fertig-Kriterium der Stufe 10 ist erfüllt (die Einschätzung liegt vor). Der Orchestrator hält an und berichtet an Justus. Keine Abbruchregel hat gegriffen; kein Merge wurde vom Berechtigungssystem verweigert.
+- **Verbrauch Runde 3:** 1 Subagent (S10-08), keine Fremdmodell-Anfrage; aus Git vom letzten Merge der Runde 2 (01:54:38 UTC) bis zum Merge von S10-08 (01:59:53 UTC) etwa 5 Minuten.
+- **Verbrauch der Stufe:** 3 von 3 Runden, Subagenten 4, 4 und 1, zusammen 9 (darin die Literaturwache S10-LW und der Prüfer S10-03), keine Fremdmodell-Anfrage. Dauer aus Git: Startnachricht 00:34:01 UTC bis Merge von S10-08 01:59:53 UTC, etwa 1 Stunde 26 Minuten.
+- **Von der Schreibhand nachgesehen:** Zwischen `683f34b` (Protokoll 0.12) und `4092e5c` keine Änderung unter `lean/`, `.github/`, an `README.md` oder unter `ergebnisse/` (`git diff --stat` leer).
+- Nichts aus Stufe 10 hat einen Status über behauptet. Kein Statuswechsel. Am dritten Eintrag bei Palomar nichts geändert.
+- **Offen bei Justus** (in `STATUS.md`): Punkt 20 (abgebrochener Satz in Frage 1 des Protokolls) bleibt; neu die Entscheidung über beide Empfehlungen; die Abweichung zu (3;6,9); der Fehler in Abschnitt 5.4 der Niederschrift S10-01 laut Prüfbericht (nicht berichtigt); Review-Anfragen an Justus lehnt GitHub ab, weil die Pull Requests unter seinem Konto geöffnet werden.
