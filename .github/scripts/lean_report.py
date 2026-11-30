@@ -186,6 +186,10 @@ SKELETON_FAMILY3 = [
 _main_names = {name for _, name in MAIN_THEOREMS}
 MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_FAMILY3
                   if name not in _main_names]
+# S11-07: the probe D-14 (lean/prosa/s11_familie3_bauplan.md, Section 12): the statement of
+# Fam.kern_fam proved a second time from Satz (K), in Fam3Probe.lean.
+MAIN_THEOREMS += [("D-14: probe, statement of Fam.kern_fam from Satz (K) (Fam3Probe.lean)",
+                   "YangBounds.Fam3.kern_fam_via_K")]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [

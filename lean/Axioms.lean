@@ -9,6 +9,7 @@ public import YangBounds.FamEndsatz
 public import MatMulRank.SolutionFamily
 public import MatMulRank.FamilyCheck
 public import YangBounds.Fam3SatzK
+public import YangBounds.Fam3Probe
 
 @[expose] public section
 
@@ -164,3 +165,7 @@ job `lean-project.yml` (summary line `SKELETON <3,2,5k+3>`). -/
 #print axioms YangBounds.Fam3.k2 -- D-02
 #print axioms YangBounds.Fam3.k3 -- D-03
 #print axioms YangBounds.Fam3.satzK -- D-04
+
+/-! S11-07: the probe D-14 (second proof of the statement of `Fam.kern_fam` from Satz (K)). -/
+
+#print axioms YangBounds.Fam3.kern_fam_via_K -- D-14
