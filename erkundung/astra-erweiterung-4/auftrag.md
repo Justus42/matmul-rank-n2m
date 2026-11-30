@@ -1,6 +1,6 @@
-# Vierter Auftrag an ein Fremdmodell: der letzte Restfall für ⟨3,2,8⟩ bei Länge 39
+# Vierter Auftrag an ein Fremdmodell (GPT 6.2 Sol): der letzte Restfall für ⟨3,2,8⟩ bei Länge 39
 
-Entwurf vom 30.11.2026 aus einem Chat außerhalb des Projekts. Abgeschickt wird erst nach ausdrücklicher Zustimmung von Justus. Die Anfrage gehört zu keiner Stufe des Protokolls. Die Antwort ist eine Angabe, kein Beleg. Es gibt kein erwünschtes Ergebnis.
+Gestellt am 30.11.2026 von einem Chat außerhalb des Projekts, mit Zustimmung von Justus (15:36 MEZ, „Go, aber mit 6.2 Sol“). Empfänger: GPT 6.2 Sol. Die Anfrage gehört zu keiner Stufe des Protokolls. Die Antwort ist eine Angabe, kein Beleg. Es gibt kein erwünschtes Ergebnis.
 
 ## Lage und Dateien
 
@@ -9,7 +9,7 @@ Es geht um Verfahren der Länge r für ⟨3,2,m⟩ über einem Körper K (Tensor
 Angehängt, in dieser Reihenfolge:
 
 1. `lean/prosa/s11_familie3_bauplan.md`: Bezeichnungen (1.2, 1.3), Grundtatsachen (T1) bis (T14), die Glieder, Satz (K) mit Beweisgang. Was dort [L] trägt oder als Satz (K), (K1), (K2), (K3) steht, ist inzwischen in Lean bewiesen. Abschnitt 13.2 rechnet k = 1.
-2. `erkundung/astra-erweiterung-3/openrouter/antwort.md`: deine frühere Antwort, darin Abschnitt 4 mit der Restfallrechnung für k = 1.
+2. `erkundung/astra-erweiterung-3/openrouter/antwort.md`: frühere Antwort eines anderen Modells (GPT 6.2 Astra), ungeprüft, darin Abschnitt 4 mit der Restfallrechnung für k = 1.
 3. `erkundung/gemini-frage/antwort/schritt-8.txt`: Antwort eines anderen Modells (aus PDF gewonnen, Formeln teils verrutscht) mit „Stufenlemma“, „Satz 1“ und „Satz 2“. **Nur Prosa, nicht in Lean.**
 4. `erkundung/s10-01-lemma-ungleichung.md`: Lemma (A) dim V_0 ≤ 2e und Ungleichung (B) e ≤ 2δ + 2η. **Nur Prosa.**
 5. `lean/prosa/s5_327_kette.md`: ältere Kette, Nachschlagewerk für K-13 bis K-17, K-22, K-36, K-37. **Nur Prosa.**
