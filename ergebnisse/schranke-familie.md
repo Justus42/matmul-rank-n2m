@@ -70,7 +70,7 @@ Lean's kernel, Mathlib v4.36.0, the axioms `propext`, `Classical.choice`, `Quot.
 - Novelty is "to our knowledge": it rests on the literature checks recorded in `lit/`, which are not a complete survey. Four sources that could not be reached at first (Burichenko 2024; Alekseev 2014 and 2015; Alekseev and Smirnov 2013) treat ⟨3,2,3⟩, ⟨m,2,2⟩, ⟨4,2,2⟩ and ⟨5,2,2⟩ and no format of this note (`lit/LESUNG-2026-11-29-S9.md`).
 - The rank of ⟨3,2,5k+2⟩ is not determined for k ≥ 2 (section 1). Nothing is claimed for m not of the form 5k+2: the argument uses that Yang's bound is attained without rounding.
 - The upper bound 25k + 10 is quoted from [HK69], not proved here for k ≥ 2.
-- The result is not registered in the Palomar registry at the time of this note. Files prepared for an entry: `lean/comparatorFamily.json`, `lean/palomarFamily/formalization.yaml` (draft). No agent submits.
+- The result is registered in the Palomar registry as [PALOMAR-2026-11-30-000043, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000043&version=1) (added to this note on 30 November 2026). The repository owner submitted it on 30 November 2026 from commit `34e45d2a0e24d2a855e5a5e1efa89273cc0d42a5`, with `lean/comparatorFamily.json` and `lean/palomarFamily/formalization.yaml`. This is a registration with machine checks and an automated review, not human peer review and not a certificate of novelty. No agent of this project read the registry record directly; the identifier is taken from screenshots by the repository owner. No agent submits.
 
 ## 6. Sources
 

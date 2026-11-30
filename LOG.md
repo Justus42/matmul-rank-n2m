@@ -679,3 +679,13 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 **Nicht geändert:** Abschnitt 5 (mit Programm verglichen, bytegleich). Status aller Behauptungen. README, `ergebnisse/`, `pruefvermerke/`, alle Dateien unter `lean/` und alle Workflows.
 
 **Zu den Empfehlungen der Stufe 10:** Justus hat keinen Angriff auf ⟨4,2,m⟩ beschlossen. Zur Lean-Stufe hat er nach den Fremdmodell-Antworten vom 30.11.2026 anders entschieden als empfohlen; die Einschätzung selbst nennt die Bedingung dafür in Abschnitt 5.3.
+
+## 30.11.2026 · Dritter Eintrag bei Palomar: Kennung nachgetragen
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt.
+
+- **Angabe von Justus** (zwei Bildschirmfotos, 30.11.2026, 08:38 MEZ): Die Statusseite der Einreichung zeigt „Registered in the registry.“, Commit 34e45d2a0e24d2a855e5a5e1efa89273cc0d42a5, Projekt `lean`, `lean/comparatorFamily.json`, `lean/palomarFamily/formalization.yaml`, eingereicht 2026-11-30T00:26:44Z, Prüflauf 46328938142 und den Verweis auf `https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000043&version=1`. Die Eintragsseite zeigt **PALOMAR-2026-11-30-000043, v1**, „Statement dependencies: Mathlib only“, den Titel „A lower bound 24k+11 for the tensor rank of 3x2x(5k+2) matrix multiplication over every field“ und den Anfang des Abstracts.
+- **Nicht auf den Fotos:** der Wortlaut der automatischen Durchsicht und die Uhrzeit der Registrierung.
+- **Nicht selbst nachgelesen:** Die Eintragsseite lädt nur mit JavaScript; im gelesenen Anfang von `recent.json` (100.000 von rund 455.000 Zeichen, Abruf am 30.11.2026 gegen 05:00 UTC) kam das Repo nicht vor.
+- **Geändert:** `README.md` (Statussatz und Abschnitt zur Familie) und `ergebnisse/schranke-familie.md` (letzter Punkt von Abschnitt 5) nennen die Kennung. `STATUS.md` nennt sie im Stand.
+- **Nicht geändert:** `pruefvermerke/`, der Status aller Behauptungen, die Tabelle „Hauptergebnisse“ in `STATUS.md`, alle Dateien unter `lean/`, alle Workflows.
