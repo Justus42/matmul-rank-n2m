@@ -1,6 +1,6 @@
 # Status
 
-Zuletzt geändert: 30.11.2026, Protokoll 0.12 (Chat außerhalb des Projekts, im Auftrag von Justus); davor 29.11.2026, Nachtrag zu Stufe 9, Entscheidungen von Justus (Schreibhand); davor Protokoll 0.11 (Chat außerhalb des Projekts, im Auftrag von Justus). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
+Zuletzt geändert: 30.11.2026, Start Stufe 10 (Schreibhand); davor 30.11.2026, Protokoll 0.12 (Chat außerhalb des Projekts, im Auftrag von Justus); davor 29.11.2026, Nachtrag zu Stufe 9, Entscheidungen von Justus (Schreibhand); davor Protokoll 0.11 (Chat außerhalb des Projekts, im Auftrag von Justus). Gestrafft am selben Tag im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der vollständige Stand bis dahin steht unverändert in `archiv/STATUS-bis-stufe-6.md`.
 
 Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der Runden gehören ins Logbuch.
 
@@ -11,7 +11,8 @@ Diese Datei soll kurz bleiben: Stand, offene Punkte, Verweise. Einzelheiten der 
 - Stufe 6 ist beendet (nach Runde 7, Fertig-Kriterium erfüllt)
 - Entwurf zum dritten Eintrag (Pull Request 251): Die Abweichungen aus `palomar/nacharbeit/n-09-bericht.md` hat der Chat außerhalb des Projekts am 30.11.2026 eingearbeitet; die geänderte Fassung (Kopf `2524705`) hat kein Prüfer gelesen. Gemergt von Justus als `34e45d2`, 23:33:13 UTC. Es reicht nur Justus ein
 - **Stufe 9 ist beendet** (Feststellung des Orchestrators am 29.11.2026, 22:52 UTC: Fertig-Kriterium erfüllt). Der Orchestrator hält an. Danach von Justus entschieden (23:34 UTC, Logbuch): Browser-Kennung als Graubereich, es gilt Abschnitte 1 bis 7 von `lit/LESUNG-2026-11-29-S9.md`, künftig keine geänderte Kennung ohne seine Freigabe (auch ECCC); Pull Request 251 mergt er selbst; die drei veralteten Gedächtniseinträge sind berichtigt oder gelöscht. Runde 1: Gestartet von Justus am 29.11.2026 um 21:59:45 UTC nach dem Merge von `stufe8` nach `main` (`7701b36`). Vier Aufträge geliefert: S9-01 Literatur (`lit/LESUNG-2026-11-29-S9.md`), S9-02 Prüfer für Pull Request 251 bei `2bc6141` (`palomar/nacharbeit/n-09-bericht.md`), S9-03 Kommentare, S9-04 Definitionsvergleich im Workflow. Bau, Zweitlauf und Comparator auf `0a32d03` grün (Lauf- und Jobnummern im Logbuch). Verbrauch: 4 Subagenten, keine Fremdmodell-Anfrage aus der Stufe, etwa 13 Minuten bis zur letzten Lieferung. Kein Statuswechsel.
-- Protokoll: Version 0.12. Stufe 10 (Erkundung zum Lemma über V_0 und zu ⟨4,2,m⟩, drei Runden) ist beschlossen und beginnt mit der Startnachricht von Justus
+- **Stufe 10 läuft** (Erkundung zum Lemma über V_0 und zu ⟨4,2,m⟩, drei Runden, je bis zu vier Subagenten, kein Fremdmodell). Gestartet von Justus am 30.11.2026 um 00:34:01 UTC. Runde 1: Literaturwache S10-LW vergeben; weitere Vergaben nach ihrem Ergebnis (Logbuch)
+- Protokoll: Version 0.12
 - Dritter Eintrag bei Palomar (Familie): von Justus am 30.11.2026 um 00:26:44 UTC eingereicht (Bildschirmfoto: Commit 34e45d2a0e24d2a855e5a5e1efa89273cc0d42a5, Projekt `lean`, `lean/comparatorFamily.json`, `lean/palomarFamily/formalization.yaml`, Prüflauf 46328938142). Noch nicht registriert
 - Zweiter Eintrag bei Palomar (3×2×7): von Justus am 29.11.2026 eingereicht (Commit 5880fa6), Registrierung beantragt um 16:56:34 UTC (Angabe von Justus, Bildschirmfotos). **Registriert als PALOMAR-2026-11-29-000120, Version 1** (Link und Bildschirmfotos der Eintragsseite von Justus, 29.11.2026, 22:27 MEZ: „Registered on 29 November 2026“). Aus dem Repo heraus hat das niemand im Register selbst nachgelesen (Eintragsseite braucht JavaScript, die Liste `recent.json` endete um etwa 21:25 UTC noch bei 000106). README und `ergebnisse/rang-327.md` nennen die Kennung. Die Zeile zu B-035 in der Tabelle unten und in `pruefvermerke/README.md` nennt die Kennung seit Pull Request 254
 - Pull Request 249 (`stufe8` nach `main`) ist gemergt (`7701b36`, 21:36:41 UTC)
@@ -60,6 +61,10 @@ Aus Stufe 8:
 17. (Erledigt mit S9-03, Pull Request 252, `9271965`.) Überholte Kommentare „no comparator configuration“ in `lean/MatMulRank/SolutionFamily.lean` (Zeile 23) und `.github/scripts/lean_report.py`; seit PR 247 gibt es `lean/comparatorFamily.json` (Hinweis S8-19, nicht geändert).
 18. (Erledigt mit S9-04, Pull Request 253, `6cab72b`; im Bau auf `0a32d03` für alle drei Dateien „identical“.) Der Workflow-Schritt aus S5-08 vergleicht den Definitionsblock nur für `Challenge.lean` automatisch, nicht für `Challenge327.lean` und `ChallengeFamily.lean` (Hinweis S8-04).
 19. Die beiden Hilfszweige der Bridge `s8-wegpruefung-antwort` und `s8-abgleich-antwort` stehen noch; ob sie gelöscht werden.
+
+Aus Stufe 10:
+
+20. `PROTOKOLL.md` Abschnitt 3, Stufe 10, Frage 1 endet mitten im Satz: „Ein Prüfer liest die Niederschrift gegen“. Der Orchestrator liest es als: gegen die in der Niederschrift genannten Lean-Dateien aus `lean/YangBounds/` (Auslegung (c), Logbuch). Das Protokoll ändert nur Justus.
 
 ## Offene Kleinigkeiten
 
