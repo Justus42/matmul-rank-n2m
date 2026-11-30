@@ -785,3 +785,34 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
 - **Vermerk des Orchestrators**, im Wortlaut: „Das sind zwei Nachrichten in einer Runde; nach 11.2 wäre zu sammeln gewesen. Ich hatte PR 295 nicht zurückgehalten, bis S11-06 geliefert war. Ohne den Merge von PR 297 kann Runde 4 nicht beginnen; kein Umweg über einen anderen Thread.“
 - Pull Request 294 (S11-07, an `stufe11`) ist bereits gemergt: Merge `5a3b8a8`, 09:12:07 UTC, durch Justus. Der Runden-Eintrag zu Runde 3 folgt nach dem Merge von Pull Request 297.
 - Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 3 abgeschlossen, Vergabe Runde 4 (Schreibhand, aus den Meldungen des Orchestrators, in Git und Actions nachgesehen)
+
+- **Geliefert** (Zeiten aus Git, UTC; Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S11-07 Probe D-14 | 294 an `stufe11` | `b998fac` 09:01:26, `ac45ab0` 09:02:04, `ec3b494` 09:03:46, `bc361fa` 09:08:21 | `5a3b8a8` 09:12:07 (Justus) |
+  | S11-08 Prüfer Aussagen-Abgleich | 295 an `main` | `c5699cd` 09:02:36 | `9dacd71` 09:17:14 (Justus) |
+  | S11-06 Gerüst | 297 an `stufe11` | `f1b4ec9` 09:01:58, `9ca608e` 09:01:58, `deb87a9` 09:04:56, `c871cdf` 09:05:49, `4252667` 09:10:14, `1169e79` 09:15:23 (Merge von `stufe11` in den Zweig) | `7945e06` 10:14:07 (Justus) |
+
+  S11-07 ändert `lean/YangBounds/Fam3Probe.lean`, `lean/Axioms.lean`, `.github/scripts/lean_report.py` und `lean/prosa/s11_07_probe.md`. S11-06 ändert `lean/YangBounds/Fam3Frame.lean`, `Fam3Restfall.lean`, `Fam3J30.lean`, `Fam3Spaces.lean`, `Fam3Kpp.lean`, `Fam3Kern.lean`, `Fam3Endsatz.lean`, `lean/MatMulRank/Family3Check.lean`, `lean/MatMulRank/SolutionFamily3.lean`, `lean/comparatorFamily3.json`, `lean/Axioms.lean`, `.github/scripts/lean_report.py` und `lean/prosa/s11_06_geruest.md`. S11-08 ändert nur `pruefer/berichte/s11-08-abgleich.md`.
+- **S11-07:** `YangBounds.Fam3.kern_fam_via_K` ohne `sorry`, nur Standard-Axiome; benutzt laut Meldung direkt `Fam3.satzK`, `Fam.kpp_fam`, `Fam.spaces_fam`, mittelbar `Fam.restfall_fam`, `S8.kpp_dim_bound_alg`; nicht `Fam.kern_fam`, `Fam.satzG_G0_G3_fam`, `Fam.G4'_fam`, `Fam.local_fam`. Von der Schreibhand im Log nachgesehen (Lauf 46387751953, Job 141742258416, auf dem Merge-Commit `bcaa91a`): „SORRY: 0 declaration(s)“, „SORRY: 0 'sorry' token(s)“, „'YangBounds.Fam3.kern_fam_via_K' depends on axioms: [propext, Classical.choice, Quot.sound]“. Die Probe ändert keinen Status.
+- **S11-06:** D-05 bis D-09 mit `sorry` (in `Fam3Frame.lean`, `Fam3Restfall.lean`, `Fam3J30.lean`, `Fam3Spaces.lean`, `Fam3Kpp.lean`), D-10 bis D-13 und D-15 zusammengesetzt. Abweichungen im Wortlaut laut Meldung: nur `range` zu `LinearMap.range` (D-06, D-07) und ausgeschriebene Bindungstypen. Keine Lücke gemeldet. Workflows unverändert; `comparatorFamily3.json` kommt erst in die Schleife von `comparator.yml`, wenn kein `sorry` mehr offen ist. Von der Schreibhand im Log nachgesehen (Lauf 46388816888, Job 141745827159, auf dem Merge-Commit `e42b49e`): „SORRY: 5 declaration(s)“, „SORRY: 5 'sorry' token(s)“, „TOTAL: SORRY=10, STANDARD=129“, „SKELETON <3,2,5k+3> (D-01 to D-15): 10 with sorryAx, 4 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“. Die Zeile zählt 14 Aussagen; D-14 steht nach Angabe des Orchestrators getrennt (Probe S11-07, ohne `sorry`).
+- **S11-08 und Sol (Anfrage 2 von 3):** wie im Eintrag „Aussagen-Abgleich zu B-037“ oben; beide Urteile im Wortlaut „stimmt überein“, getrennt in `pruefvermerke/B-037.md`.
+- **Merge-Bitte:** wie im Eintrag „Bitte um Merge“ oben. Justus hat Pull Request 297 um 10:14:07 UTC gemergt.
+- **Läufe auf `stufe11`** (von der Schreibhand nachgesehen):
+  - `920e678`: Zweitlauf 46382305203 success (Job 141730431574, 08:44 bis 09:06 UTC).
+  - `8301e74`: Zweitlauf 46385874158 success (Job 141741029401, 09:06 bis 09:39 UTC, „lines with 'error': 0“, lean4checker auch über `MatMulRank.ChallengeFamily3`); Comparator 46385874230 success (Job 141737646729, Paare 327 und fam mit con-ron „OK“).
+  - `5a3b8a8`: Bau 46388313234, Comparator 46388313557 und Zweitlauf 46388313261 success (Zweitlauf bis 10:13 UTC).
+  - `7945e06`: Bau 46398074577, Comparator 46398074600 und Zweitlauf 46398074791 laufen seit 10:14 UTC. Ergebnisse trägt die Schreibhand nach.
+- **Fortschritt Runde 3** nach der Regel der Stufe, Angabe des Orchestrators: Das Gerüst liegt neu auf `stufe11`, der Aussagen-Abgleich (Punkt 5 des Tors) ist vollständig. Stand der Aussagen des Gerüsts laut Summenzeile: 10 mit `sorryAx`, 4 ohne, von 14; dazu D-14 ohne.
+- **Verbrauch Runde 3:** 3 Subagenten (S11-06, S11-07, S11-08), 1 Fremdmodell-Anfrage (2 von 3 verbraucht). Dauer aus Git: Vergabe 08:59 UTC bis zum Merge von Pull Request 297 (`7945e06`, 10:14:07 UTC) etwa 75 Minuten. Davon Arbeit bis zur Merge-Bitte um 09:20 UTC etwa 21 Minuten (letzter Commit der Runde `1169e79` 09:15:23 UTC), Wartezeit auf den Merge von Pull Request 297 09:20 bis 10:14 UTC etwa 54 Minuten.
+- **Vergabe Runde 4** (Orchestrator, 10:15 UTC), fünf Subagenten, alle an `stufe11`, jeder nur seine Datei und seinen Bericht:
+  - S11-09 D-05 `lean/YangBounds/Fam3Frame.lean`
+  - S11-10 D-06 `lean/YangBounds/Fam3Restfall.lean`
+  - S11-11 D-07 `lean/YangBounds/Fam3J30.lean`
+  - S11-12 D-08 `lean/YangBounds/Fam3Spaces.lean`
+  - S11-13 D-09 `lean/YangBounds/Fam3Kpp.lean`
+  - Begründung des Orchestrators, im Wortlaut: „Keiner hängt am Ergebnis eines anderen: D-08 und D-09 benutzen die Aussagen der anderen, solange sie `sorry` tragen (Bauplan 11.3).“
+- Kein Statuswechsel.
