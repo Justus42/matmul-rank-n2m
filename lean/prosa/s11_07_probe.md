@@ -60,7 +60,12 @@ Neue Zeile in `lean/Axioms.lean`: `#print axioms YangBounds.Fam3.kern_fam_via_K 
 
 ## 6. Lokaler Bau
 
-Lean 4.36.0 über das Archiv aus den GitHub-Releases von `leanprover/lean4`, eingebunden mit `elan toolchain link`. Mathlib-Cache über `lake exe cache get`. Ergebnis des lokalen Baus: siehe Abschnitt 7.
+Lean 4.36.0 (Commit `611c117`) über das Archiv aus den GitHub-Releases von `leanprover/lean4`, eingebunden mit `elan toolchain link`, weil `elan` die Toolchain sonst nicht selbst holt. Mathlib-Cache über `lake exe cache get` von `cache.mathlib.org` (9.117 Dateien, Exit-Code 0). Keine gesperrte Domain.
+
+- `lake build YangBounds.Fam3Probe`: `Build completed successfully (3997 jobs)`, 47 s Wanduhr. Keine Warnung und kein Fehler in `Fam3Probe.lean`; Warnungen nur aus vorhandenen Dateien (Linter `unusedSimpArgs`, etwa in `FamBasics.lean`).
+- Eine Prüfdatei außerhalb des Repos (nicht eingecheckt) mit `import YangBounds.Fam3Probe` gab aus:
+  - `'YangBounds.Fam3.kern_fam_via_K' depends on axioms: [propext, Classical.choice, Quot.sound]`
+  - In der transitiven Hülle der Konstanten, die der Beweis benutzt: `Fam3.satzK`, `Fam.kpp_fam`, `Fam.spaces_fam`, `Fam.restfall_fam`, `S8.kpp_dim_bound_alg` kommen vor; `Fam.kern_fam`, `Fam.satzG_G0_G3_fam`, `Fam.G4'_fam`, `Fam.local_fam` kommen nicht vor und sind in der Umgebung der Prüfdatei gar nicht vorhanden.
 
 ## 7. Ergebnis der Läufe
 
