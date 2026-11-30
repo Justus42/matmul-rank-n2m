@@ -34,6 +34,8 @@ def outer_factors(u):
 def split_rank1(P, rng, count):
     P = list(P)
     for _ in range(count):
+        if not any(A.rk([list(r) for r in u], 2) == 1 for u, _, _ in P):
+            raise ValueError("no product with rank alpha_t = 1")
         while True:
             t = rng.randrange(len(P))
             u, v, w = P[t]
