@@ -777,3 +777,11 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
 - **Feststellung des Orchestrators**, im Wortlaut: „5.1 Punkt 3 ist für die Aussage von `lower_bound_family3` von beiden Lesern unabhängig bestätigt. Status von B-037 bleibt vermutet, bis der Endsatz bewiesen und nach 5.1 vollständig geprüft ist.“
 - `pruefvermerke/B-037.md` führt beide Urteile getrennt; Zeile B-037 in `pruefvermerke/README.md` nachgeführt.
 - S11-06 und S11-07 laufen noch; der Runden-Eintrag folgt. Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 3: Bitte um Merge (Schreibhand, aus der Meldung des Orchestrators, in Git nachgesehen)
+
+- **Pull Request 295** (S11-08, `pruefer/berichte/s11-08-abgleich.md`, Kopf `c5699cd`): Der Orchestrator hat Justus um 09:14 UTC um den Merge gebeten. Justus hat ihn gemergt, Merge `9dacd71`, 09:17:14 UTC.
+- **Pull Request 297** (S11-06 Gerüst, an `stufe11`, Kopf `1169e79`): Das Berechtigungssystem hat dem Thread den Merge verweigert (Meldung an den Orchestrator 09:19 UTC). Kein Umweg über einen anderen Thread. Der Orchestrator hat Justus um 09:20 UTC in einem Nachtrag zu derselben Bitte um den Merge gebeten. Stand beim Eintrag: offen.
+- **Vermerk des Orchestrators**, im Wortlaut: „Das sind zwei Nachrichten in einer Runde; nach 11.2 wäre zu sammeln gewesen. Ich hatte PR 295 nicht zurückgehalten, bis S11-06 geliefert war. Ohne den Merge von PR 297 kann Runde 4 nicht beginnen; kein Umweg über einen anderen Thread.“
+- Pull Request 294 (S11-07, an `stufe11`) ist bereits gemergt: Merge `5a3b8a8`, 09:12:07 UTC, durch Justus. Der Runden-Eintrag zu Runde 3 folgt nach dem Merge von Pull Request 297.
+- Kein Statuswechsel.
