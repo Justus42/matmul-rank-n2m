@@ -1,0 +1,23 @@
+<4,2,4> r=25  dim K'=9  q=dim Q=5  cases=4  (with X1,X2: 4)
+  rho  rkL  rkH  dimZ2=3m-rkH  2m-4  slack(1)  delta_low  delta_high  s_max  N!=0 forced
+    3    3    6             6     4         0          2           2      0  yes
+    3    4    7             5     4         0          1           1      0  yes
+    3    5    7             5     4         1          0           1      0  yes
+    3    5    8             4     4         0          0           0      1  no
+
+<4,2,5> r=31  dim K'=11  q=dim Q=6  cases=7  (with X1,X2: 7)
+  rho  rkL  rkH  dimZ2=3m-rkH  2m-4  slack(1)  delta_low  delta_high  s_max  N!=0 forced
+    3    3    6             9     6         0          3           3      0  yes
+    3    4    7             8     6         0          2           2      0  yes
+    3    5    7             8     6         1          1           2      0  yes
+    3    5    8             7     6         0          1           1      1  no
+    3    6    8             7     6         1          0           1      0  yes
+    3    6    9             6     6         0          0           0      1  no
+    4    6    9             6     6         0          0           0      0  yes
+
+self-test: r = 6m gives no case for m = 1..12
+m=4: 4 cases at r=6m+1; with delta forced 0: [(3, 5, 8)]
+m=5: 7 cases at r=6m+1; with delta forced 0: [(3, 6, 9), (4, 6, 9)]
+m=6: 11 cases at r=6m+1; with delta forced 0: [(3, 7, 10), (4, 7, 10)]
+m=7: 16 cases at r=6m+1; with delta forced 0: [(3, 8, 11), (4, 8, 11)]
+m=8: 19 cases at r=6m+1; with delta forced 0: [(4, 9, 12), (5, 9, 12)]
