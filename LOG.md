@@ -645,6 +645,41 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 - Nichts aus Stufe 10 hat einen Status über behauptet. Kein Statuswechsel. Am dritten Eintrag bei Palomar nichts geändert.
 - **Offen bei Justus** (in `STATUS.md`): Punkt 20 (abgebrochener Satz in Frage 1 des Protokolls) bleibt; neu die Entscheidung über beide Empfehlungen; die Abweichung zu (3;6,9); der Fehler in Abschnitt 5.4 der Niederschrift S10-01 laut Prüfbericht (nicht berichtigt); Review-Anfragen an Justus lehnt GitHub ab, weil die Pull Requests unter seinem Konto geöffnet werden.
 
+## 30.11.2026 · Fremdmodell-Anfrage außerhalb der Stufen: Vermutung zum Fall δ = 0
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (Zustimmung „Go“, 30.11.2026, 08:02 MEZ). Der Orchestrator hat daran nicht mitgewirkt. Die Anfrage gehört zu keiner Stufe.
+
+- **Vorlauf:** Justus hat Gemini die Einschätzung der Stufe 10 vorgelegt; der Textauszug der Antwort liegt unter `erkundung/gemini-frage/antwort/schritt-8.txt`. Sie behauptet ein „Stufenlemma“, „Satz 1“ (bei e = 0 ist 3·dim f_0(N) ≤ m) und „Satz 2“ (dim V_0 ≤ 2e − 1 für e ≥ 1) und lässt für m = 5k + 3, r = 24k + 15 einen Restfall „2b“ offen.
+- **Vermutung des Chats außerhalb des Projekts:** (M0) aus δ = 0 folgt η = 0; (M1) aus δ = 0 folgt K′ ∩ K^Ω = 0; (M2) 2·d_1 ≤ 3·δ. Dazu eine eigene Rechnung an 31 Verfahren in 93 Normalformen, exakt über ℚ (`erkundung/astra-erweiterung-3/d1test.py`, Ausgabe daneben): kein Verstoß.
+- **Anfrage:** eine, an GPT 6.2 Astra über die Bridge, als Batch, 0,69 US-$. Auftrag `erkundung/astra-erweiterung-3/auftrag.md`, Antwort `openrouter/antwort.md`.
+- **Inhalt der Antwort, ohne Wertung:** (1) (M0) und (M1) gälten unter (SC) allein. Kern ist die Gleichung a_l·Θ(j) = Σ_i (a_l·b_i − a_i·b_l)·j_i für jedes j ∈ J³_0, deren Summanden in K″ liegen; bei dim K″ = dim K′ + dim J³_0 sei K″ damit ein 𝒜-Modul. (2) (M2) sei falsch; angegeben ist ein Verfahren mit (m, r, δ, d_1) = (1, 6, 1, 2). (3) Stufenlemma, Satz 1 und Satz 2 folgten; im Zusatz zu Satz 1 stehe ein Vorzeichenfehler. (4) Mit Lemma (A), Ungleichung (B), (★) und den Restfällen folge 24k + 16 ≤ R_K(⟨3,2,5k+3⟩) für alle k ≥ 2; für m = 8, r = 39 bleibe ein Restfall mit e = 2.
+- **Vom Chat außerhalb des Projekts nachgesehen** (kein Prüfurteil): Die Gleichung in (1) von Hand nachgerechnet. Zweite Rechnung an denselben 93 Normalformen, auch für n = 4 (`m0test.py`, Ausgabe daneben): die Summe K′ + Θ(J_0) ist überall direkt, a_l·Θ(J_0) ⊆ K″ überall erfüllt, und in den 14 Normalformen mit dim K″ = dim K′ + dim J_0 ist η = 0. Die Gegenprobe k = 0 (m = 3, Länge 15, dort gibt es Verfahren) von Hand: die Kette gibt dort keinen Widerspruch.
+- **Stand:** Alles ungeprüft und ohne Status. Verbrauch der fünf Anfragen außerhalb der Stufen zusammen: 2,42 US-$.
+
+## 30.11.2026 · Regeländerung durch Justus: Protokoll 0.13
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach seiner Nachricht vom 30.11.2026, 09:08 MEZ, im Wortlaut: „Protokoll freigegeben“. Der Orchestrator hat an dieser Änderung nicht mitgewirkt.
+
+**Anlass:** Nach Stufe 10 liegt als Prosa von Fremdmodellen eine zweite Anwendung des Lemmas über V_0 vor, die eine neue Schranke ergäbe (Einträge vom 30.11.2026). Nichts davon ist geprüft.
+
+**Geändert in `PROTOKOLL.md`:**
+
+- Kopf: Version 0.13
+- Abschnitt 3, Stufenwechsel: Stufe 11 ist beschlossen und beginnt mit der Startnachricht von Justus. Danach hält der Orchestrator an
+- Abschnitt 3, Stufe 10, Frage 1: der Satz „Ein Prüfer liest die Niederschrift gegen“ ist ausgeschrieben (Punkt 20 in `STATUS.md`); die Stufe ist beendet, die Auslegung des Orchestrators bleibt
+- Abschnitt 3: neue Stufe 11. Ziel ist der Lean-Satz `24 * k + 16 ≤ tensorRank K 3 2 (5 * k + 3)` für 2 ≤ k. Weg in sieben Gliedern; die Glieder 4 bis 6 werden als allgemeiner Satz (K) für alle m und r gefasst. Tor nach Runde 2: Bauplan, unabhängige Nachrechnung der Restfälle mit Gegenproben k = 0 und k = 1, (K1), (K2), (K3) und (K) ohne `sorry`, Wegprüfung, Aussagen-Datei mit Abgleich, Karte der Restklassen als Papierauftrag. Probe nach dem Tor: zweiter Beweis der Aussage von `Fam.kern_fam` aus (K). Sammelzweig `stufe11`. Die Prosa der Fremdmodelle gilt nicht als gegeben
+- Abschnitt 6: Zeile der Budgettabelle zu Stufe 11 (zehn Runden, je bis zu sechs Subagenten, höchstens drei Fremdmodell-Anfragen). In Stufe 11 gilt statt Abbruchregel 2 die Fortschrittsregel aus Abschnitt 3
+- Abschnitt 11.1: Sammelzweig `stufe11`
+- Abschnitt 11.4: Grenze jetzt Stufe 11. Der Orchestrator hält auch beim Fertig-Kriterium von Stufe 11 an
+
+**Geändert in `CLAUDE.md`:** Regel 2 und 3 nennen Stufe 11. Abschnitt für den Orchestrator auf Stufe 11 gebracht.
+
+**Geändert in `STATUS.md`:** Protokollversion, Stufe 11 beschlossen, Vermerk zu den Punkten 20 und 21.
+
+**Nicht geändert:** Abschnitt 5 (mit Programm verglichen, bytegleich). Status aller Behauptungen. README, `ergebnisse/`, `pruefvermerke/`, alle Dateien unter `lean/` und alle Workflows.
+
+**Zu den Empfehlungen der Stufe 10:** Justus hat keinen Angriff auf ⟨4,2,m⟩ beschlossen. Zur Lean-Stufe hat er nach den Fremdmodell-Antworten vom 30.11.2026 anders entschieden als empfohlen; die Einschätzung selbst nennt die Bedingung dafür in Abschnitt 5.3.
+
 ## 30.11.2026 · Dritter Eintrag bei Palomar: Kennung nachgetragen
 
 Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt.
