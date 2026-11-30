@@ -1159,3 +1159,43 @@ solven-eu/matmulcatalog (08:17 UTC): `git fetch --filter=blob:none https://githu
 - MathOverflow: `curl -s "https://mathoverflow.net/search?q=%22tensor+rank%22+%22matrix+multiplication%22&tab=newest"` → 200. Fragen 518174, 518171, 518080 (alle ⟨3,3,3⟩), 492800, 458779, 421890, 151058. Wie in S10-LW, nichts Neues.
 - ECCC: `curl -sS https://eccc.weizmann.ac.il/reports/` ohne gesetzten User-Agent → `000`, „curl: (52) Empty reply from server“, zweimal (08:20:22 und 08:20:26 UTC). Kein Versuch mit anderer Kennung (Entscheidung von Justus), kein Umweg. ECCC nicht gesichtet.
 - Semantic Scholar: `https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.14393/citations?fields=title,externalIds,publicationDate&limit=50` und dasselbe für arXiv:2609.22054 (08:20 UTC) → je 429 „Too Many Requests. Please wait and try again or apply for a key for higher rate limits.“ Nachschau in Punkt 7.
+
+**7. Nachschau Semantic Scholar** (08:21 UTC)
+
+- `https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.14393/citations?fields=title,externalIds,publicationDate&limit=50` → 200, eine zitierende Arbeit: arXiv:2609.22054 („A lower bound for ⟨3,2,m⟩ matrix multiplication“, 18.09.2026), schon bekannt.
+- `…/paper/arXiv:2609.22054/citations…` → 200, keine zitierende Arbeit.
+
+### Ergebnis für die Abbruchregel 3
+
+**Nicht gefunden:** keine neue Fassung von 2609.14393 oder 2609.22054; kein neuer Commit in fallnlove/mm325_proof oder openai/math; in der cs.CC-Liste vom 30.11.2026 (in S10-LW noch nicht erschienen) nur zwei Arbeiten zum asymptotischen Rang von Graphtensoren (2611.36285, 2611.37796), nichts zu ⟨n,2,m⟩; keine Arbeit, kein Registereintrag, kein Zenodo-Datensatz und kein Repo-Commit zu einer unteren Schranke für ⟨3,2,m⟩, zu ⟨3,2,8⟩ oder zum Ziel der Stufe 11 (24k + 16 ≤ R(⟨3,2,5k+3⟩), k ≥ 2). FMM-Lille hat die Haupttabelle am 30.11.2026 um 07:38 GMT geändert; für ⟨2×3×m⟩ steht dort weiter überall 5m, also für m = 5k + 3 die obere Schranke 25k + 15 und kein Verfahren unter 24k + 16. Der neue Commit in solven-eu/matmulcatalog betrifft nur große Formate. Abbruchregel 3 ist nicht berührt, soweit die erreichbaren Quellen reichen. Den Status setzt der Orchestrator.
+
+**Palomar:** Der dritte projekteigene Eintrag steht jetzt in den öffentlichen Daten des Registers: PALOMAR-2026-11-30-000043, Version 1, `registered`, `published_at` 2026-11-30T05:58:59Z, Commit `34e45d2a…`, Satz `MatMulRank.lower_bound_family`. Kennung und Commit stimmen mit der Angabe von Justus im Logbuch überein. Nur gelesen, nichts eingereicht, kein Formular aufgerufen. Die Zeile zu B-036 in `pruefvermerke/README.md` habe ich nicht geändert; das liegt außerhalb dieses Auftrags.
+
+### Pflichtpunkte nach Abschnitt 7
+
+- arXiv:2609.14393: Versionsliste direkt gelesen, v3 vom 12.10.2026 bleibt die neueste. arXiv:2609.22054: nur v1 vom 18.09.2026.
+- fallnlove/mm325_proof `759cf4a8`: unverändert.
+- openai/math `3344da59`: unverändert, also keine neuen Commits, Familien in `CONTENTS.md` oder Verzeichnisse in `preprints/`.
+- cs.CC: Tagesliste vom 30.11.2026 gelesen (13 neu, 11 übernommen, 11 ersetzt); Suchen ohne Treffer zu ⟨n,2,m⟩.
+- Register Palomar: erreichbar (Startseite und Daten), 1812 Einträge durchgesehen; neu und fachlich einschlägig nur der projekteigene Eintrag 000043. www.palomar-registry.org weiter gesperrt.
+- FMM-Lille: Haupttabelle (geändert am 30.11.2026), 2x3x7, 2x3x8 und 2x3x12 direkt gelesen.
+
+### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| arXiv (abs, list, export-API über https) | ja |
+| github.com über git | ja |
+| fmm.univ-lille.fr | ja (3x2x8.html gibt 404, die Seite heißt 2x3x8.html) |
+| palomar-registry.org, data.palomar-registry.org | ja (200) |
+| www.palomar-registry.org | nein: „curl: (56) CONNECT tunnel failed, response 403“ |
+| zenodo.org (API) | ja |
+| mathoverflow.net | ja |
+| api.semanticscholar.org | ja, nach einer Drosselung (429) beim ersten Versuch |
+| eccc.weizmann.ac.il | nein: ohne gesetzten User-Agent `000`, „curl: (52) Empty reply from server“; kein Versuch mit anderer Kennung |
+
+mathnet.ru gehört nicht zu den Pflichtquellen und wurde nicht abgefragt.
+
+### Einschränkungen
+
+Keine Vollständigkeit garantiert. ECCC nicht gesichtet. Von Zenodo und MathOverflow nur die neuesten Treffer je Anfrage gesichtet. Palomar nur, was die Schnittstelle zum Stand `revision` 1700 liefert. Die Änderung der FMM-Haupttabelle vom 30.11.2026 ist nicht eingegrenzt, nur die Zeilen zu ⟨2×3×m⟩ (m = 3 bis 32) und ⟨2×4×m⟩ sind gelesen.
