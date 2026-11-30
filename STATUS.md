@@ -87,6 +87,7 @@ Aus Stufe 11 (Angaben des Orchestrators):
 Aus Stufe 12:
 
 31. Abschnitt 11.4 von `PROTOKOLL.md` (Fassung 0.14) nennt Stufe 12 nicht in der Liste der Fertig-Kriterien, bei denen der Orchestrator anhält; Abschnitt 3 sagt für Stufe 12 „In jedem Fall hält der Orchestrator an und berichtet“. Der Orchestrator hält danach an (Auslegung (d), Logbuch). Das Protokoll ändert nur Justus.
+32. Pull Request 318 der Schreibhand hat den Workflow-Commit `01a19f3` (Aufnahme von `stufe12` in die Push-Zweige der vier Workflows) versehentlich nach `main` gebracht (Merge `fc3e06e`, 30.11.2026); nach Protokoll gehen Workflow-Änderungen an `stufe12`. Nicht zurückgenommen (Entscheidung des Orchestrators, Logbuch). Ob zurückgenommen wird, entscheidet Justus.
 
 ## Offene Kleinigkeiten
 

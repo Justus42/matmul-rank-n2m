@@ -941,3 +941,9 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
 ## 30.11.2026 · Stufe 12: Abweichung beim Start-Eintrag (Schreibhand)
 
 - Beim Anlegen des Pull Requests für den Start-Eintrag war der Push des Eintrags abgelehnt worden, weil der Arbeitszweig der Schreibhand noch auf dem Workflow-Commit `01a19f3` stand. Der danach angelegte und von der Schreibhand gemergte Pull Request 318 an `main` brachte deshalb nicht den Eintrag, sondern `01a19f3` nach `main` (Merge `fc3e06e`). Folge: `stufe12` steht auch auf `main` in den Push-Zweigen der vier Workflows, inhaltsgleich mit `stufe12` bei `6977f77`. Nach Protokoll gehen Pull Requests, die Workflows ändern, an `stufe12`. Nicht rückgängig gemacht; ob zurückgenommen wird, entscheidet der Orchestrator. `lean/` auf `main` unverändert. Der Start-Eintrag kommt mit einem eigenen Pull Request.
+
+## 30.11.2026 · Stufe 12: Entscheidung des Orchestrators zu Pull Request 318 (Schreibhand)
+
+- Entscheidung des Orchestrators (15:52 UTC), im Wortlaut: „Nimm nichts zurück. […] Ein Zurücknehmen wäre eine weitere Workflow-Änderung auf `main` und würde beim späteren Merge von `stufe12` nach `main` die Zeilen stillschweigend entfernen; die Abweichung vom Protokoll (Workflow-Änderungen gehen an `stufe12`) bleibt als Abweichung stehen, ich melde sie Justus, und er entscheidet, ob sie zurückgenommen wird.“
+- Als Punkt 32 in `STATUS.md` aufgenommen.
+- Anweisung an die Schreibhand: künftig vor jedem Pull Request an `main` den Diff gegen `main` ansehen.
