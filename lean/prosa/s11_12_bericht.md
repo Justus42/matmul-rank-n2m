@@ -1,0 +1,47 @@
+# S11-12: Beweis von D-08 (Stufe 11, Runde 4)
+
+> Dieser Bericht setzt keinen Status und enthält kein Prüfurteil. Den Status setzt nur der Orchestrator.
+
+- Auftrag: S11-12, Lean-Auftrag Beweis, Stufe 11, Runde 4. Aussage D-08 `YangBounds.Fam3.spaces_fam3` in `lean/YangBounds/Fam3Spaces.lean`, Basis `stufe11` bei `7945e06`.
+- Gelesen: `CLAUDE.md`; `PROTOKOLL.md` Abschnitt 3 (Stufe 11) und die Abschnitte „Aussagen ändern“ und „Lücken“ der Stufe 6; `STATUS.md`; `LOG.md` (Einträge zur Stufe 11); `versuche/README.md` und die Dateiliste von `versuche/` (nichts zu ⟨3,2,5k+3⟩); auf `stufe11` der Bauplan `lean/prosa/s11_familie3_bauplan.md` (Abschnitte 1 bis 8) und der Gerüstbericht `lean/prosa/s11_06_geruest.md`; als Vorlage `Fam.spaces_fam` (`FamRestfall.lean`), dazu `Fam.scaled_basics_gen`, `Fam.spaces_gen` (`FamBasics.lean`), `K327.decomp_finrank_Kprime` (`K327Decomp.lean`).
+- Eingeblendet waren der Index des Projektgedächtnisses und ungefragt die Einzeleinträge `lean-yang-bounds` und `git-regeln`. Benutzt habe ich daraus nichts.
+- Keine Subagenten, kein Fremdmodell. Keine eigenen Axiome, kein `native_decide`. Ins Projektgedächtnis nichts geschrieben.
+
+## 1. Geänderte Dateien
+
+- `lean/YangBounds/Fam3Spaces.lean`: Beweis an Stelle von `sorry`; im Modulkommentar der Satz zur Herkunft des Beweises. Importe unverändert.
+- `lean/prosa/s11_12_bericht.md`: dieser Bericht.
+
+Keine andere Datei geändert, insbesondere nicht `Fam3Frame.lean`, `Fam3Restfall.lean`, `Fam3J30.lean`, `Fam3Kpp.lean`.
+
+## 2. Wortlaut
+
+**Unverändert** gegenüber dem Gerüst (S11-06). Keine Stelle, an der D-08 benutzt wird, angepasst.
+
+## 3. Beweis
+
+Schrittfolge des Bauplans (Glied 2, Folgerungen unter (SC); Schritt (3.1)):
+
+1. (SN1) aus (SC): `Fam.scaled_basics_gen`, Teil 1.
+2. dim f_0(N) = dim N und dim V_0 = dim Ŝ: `Fam.spaces_gen`, Teile 4, 5, 6 (Bild unter φ_0 erhält die Dimension).
+3. dim K′ + 3m = r: `K327.decomp_finrank_Kprime`; mit m = 5k + 3, r = 24k + 15 also dim K′ = 9k + 6.
+4. dim J³_0 + rk L = 2m: D-07 `finrank_J30_add_rank_L` (im Gerüst mit `sorry`, als gegeben benutzt).
+5. Fallunterscheidung aus D-06 `restfall_fam3` (im Gerüst mit `sorry`, als gegeben benutzt): Fall 1 (rk L = 4k + 2, dim N = 3k + 1, dim Ŝ + 1 = 3k) gibt dim J³_0 = 10k + 6 − (4k + 2) = 6k + 4; Fall 2 (rk L = 4k + 3, dim N = 3k, dim Ŝ + 3 = 3k oder dim Ŝ + 2 = 3k) gibt dim J³_0 = 6k + 3. Jeder Fall mit `omega`.
+
+D-06 wird nur mit seinem zweiten Teil (Fallunterscheidung) benutzt, `dim Q` und `rk H` nicht.
+
+## 4. Lücken
+
+**Keine gemeldet.** Jeder Schritt ist eine Anwendung eines Lean-Satzes oder lineare Rechnung; die Aussage folgt aus D-06 und D-07 in deren Wortlaut im Gerüst.
+
+## 5. Lokaler Bau
+
+Lean 4.36.0 aus dem GitHub-Release (`lean-4.36.0-linux.zip`), Mathlib-Cache von `cache.mathlib.org` (9117 Dateien). Keine Domain gesperrt, die gebraucht wurde.
+
+- `lake build YangBounds.Fam3Spaces`: „Build completed successfully (3965 jobs).“ In `Fam3Spaces.lean` keine Warnung „declaration uses `sorry`“.
+- `lake build YangBounds.Fam3Endsatz MatMulRank.Family3Check`: „Build completed successfully (4365 jobs).“ `sorry`-Warnungen nur noch in `Fam3Restfall.lean:35`, `Fam3J30.lean:29`, `Fam3Kpp.lean:32`, `Fam3Frame.lean:29`.
+- `#print axioms YangBounds.Fam3.spaces_fam3`: `[propext, sorryAx, Classical.choice, Quot.sound]`. Das `sorryAx` kommt allein aus D-06 und D-07, die im Gerüst noch `sorry` tragen; der Beweis von D-08 trägt kein eigenes `sorry`. Sobald D-06 und D-07 bewiesen sind, sollte der Axiom-Bericht für D-08 kein `sorryAx` mehr zeigen.
+
+## 6. Lauf in GitHub Actions
+
+Siehe Abschnitt 7 (Nachtrag nach dem Lauf).
