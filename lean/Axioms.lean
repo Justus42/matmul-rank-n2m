@@ -13,6 +13,7 @@ public import YangBounds.Fam3Endsatz
 public import MatMulRank.SolutionFamily3
 public import MatMulRank.Family3Check
 public import YangBounds.Fam3Probe
+public import YangBounds.R328D
 public import YangBounds.R328E0
 
 @[expose] public section
@@ -190,6 +191,14 @@ statement it uses) is still open; it is not an error. The authoritative report i
 /-! S11-07: the probe D-14 (second proof of the statement of `Fam.kern_fam` from Satz (K)). -/
 
 #print axioms YangBounds.Fam3.kern_fam_via_K -- D-14
+
+/-! S12-05: the statements L-01 to L-04 of the stage-12 gate, the building blocks (D1) to (D4)
+for general `m`, `r` (`lean/prosa/s12_328_bauplan.md`, Sections 4 and 9.3). -/
+
+#print axioms YangBounds.R328.d1 -- L-01
+#print axioms YangBounds.R328.d2 -- L-02
+#print axioms YangBounds.R328.d3 -- L-03
+#print axioms YangBounds.R328.d4 -- L-04
 
 /-! S12-06: L-05 (E0) and L-06 (side case `dim V_0 = 0` for `⟨3,2,8⟩`, length 39) of the
 stage-12 gate (`lean/prosa/s12_328_bauplan.md`, Section 9.3). No `sorry`; `sorryAx` here would
