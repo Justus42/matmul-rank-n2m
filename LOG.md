@@ -823,3 +823,24 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
 - Lauf auf dem Pull Request, von der Schreibhand im Log nachgesehen (Lauf 46399600168, Job 141782317183, success, Merge-Commit `a73aa83`): „'YangBounds.Fam3.no_zero_forms_fam3' depends on axioms: [propext, Classical.choice, Quot.sound]“; Summenzeile „SKELETON <3,2,5k+3> (D-01 to D-15): 8 with sorryAx, 6 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“ (gebaut gegen einen Stand von `stufe11` vor den Merges von Pull Request 303, 305 und 306).
 - Die übrigen Pull Requests der Runde 4 sind gemergt: 302 (`4bf35e0`, 10:22:44 UTC), 303 (`358fd08`, 10:27:25 UTC), 305 (`b872d0b`, 10:29:15 UTC), 306 (`e0aabfa`, 10:41:12 UTC). Der Runden-Eintrag zu Runde 4 folgt nach dem Merge von Pull Request 304.
 - Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 4 abgeschlossen, Vergabe Runde 5 (Schreibhand, aus den Meldungen des Orchestrators, in Git und Actions nachgesehen)
+
+- **Geliefert** (Zeiten aus Git, UTC; alle an `stufe11`; Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Aussage | Pull Request | Commits | Merge |
+  |---|---|---|---|---|
+  | S11-10 | D-06 `Fam3.restfall_fam3` | 302 | `1fd26d3` 10:18:11, `0c14f26` 10:18:24 | `4bf35e0` 10:22:44 |
+  | S11-13 | D-09 `Fam3.kpp_fam3` | 303 | `de2942a` 10:16:05, `63f83e8` 10:18:48, `de726cf` 10:22:56 (Merge von `stufe11`), `40ea28f` 10:23:03 | `358fd08` 10:27:25 |
+  | S11-11 | D-07 | 305 | `87c4198` 10:19:19, `d963c6c` 10:19:57, `94f7352` 10:24:28 (Merge von `stufe11`), `d52cf62` 10:24:36 | `b872d0b` 10:29:15 |
+  | S11-12 | D-08 `Fam3.spaces_fam3` | 306 | `fdaf946` 10:20:58, `bff0c4e` 10:21:22, `ff4dc26` 10:25:35 (Merge von `stufe11`), `6168d6f` 10:31:54, `7ac2f2a` 10:36:12 (Merge von `stufe11`), `23fb9c0` 10:36:19 | `e0aabfa` 10:41:12 |
+  | S11-09 | D-05 `Fam3.no_zero_forms_fam3` | 304 | `2549986` 10:16:27, `4cc570c` 10:18:56, `71c1715` 10:23:44, `269f692` 10:23:45 (Merge von `stufe11`) | `c3bd427` 11:21:53 (Justus) |
+
+  Jeder Pull Request ändert nur seine Datei unter `lean/YangBounds/` (`Fam3Restfall.lean`, `Fam3Kpp.lean`, `Fam3J30.lean`, `Fam3Spaces.lean`, `Fam3Frame.lean`) und seinen Bericht `lean/prosa/s11_NN_bericht.md`.
+- Laut Meldung überall: Wortlaut der Aussagen unverändert, keine Lücke gemeldet. S11-12 waren der Index, `lean-yang-bounds` und `git-regeln` eingeblendet. Jobs auf den Pull Requests laut Meldung: 141779448477 (302), 141781939510 (303), 141782765808 (305), 141789130236 (306), 141782317183 (304).
+- **Bau auf `stufe11` bei `c3bd427`**, von der Schreibhand im Log nachgesehen (Lauf 46408643313, Job 141813437176, success), im Wortlaut: „commit: c3bd427a216b726ebc45c54c211860af43665a5d“; „Build completed successfully (4415 jobs).“; „SORRY: 0 declaration(s) with 'declaration uses sorry' in the build log“; „SORRY: 0 'sorry' token(s) in the sources outside comments“; „'YangBounds.Fam3.satzK' depends on axioms: [propext, Classical.choice, Quot.sound]“; „'YangBounds.Fam3.lower_bound_family3' depends on axioms: [propext, Classical.choice, Quot.sound]“; „'MatMulRank.lower_bound_family3' depends on axioms: [propext, Classical.choice, Quot.sound]“; „TOTAL: STANDARD=139“; „SKELETON <3,2,5k+3> (D-01 to D-15): 0 with sorryAx, 14 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“. Zweitlauf 46408643229 und Comparator 46408643257 auf `c3bd427` liefen beim Eintrag noch; sie gehören zum Schlusslauf S11-14.
+- **Läufe auf `7945e06`** (Merge der Runde 3): Bau 46398074577, Comparator 46398074600 und Zweitlauf 46398074791 success (Zweitlauf bis 10:48 UTC).
+- **Fortschritt Runde 4**, Angabe des Orchestrators: vier Aussagen des Gerüsts neu ohne `sorryAx` auf `stufe11` (D-06 bis D-09), D-05 mit dem Merge von Pull Request 304. Nach dem Bau auf `c3bd427` steht die Summenzeile bei 0 mit `sorryAx`, 14 ohne, von 14.
+- **Verbrauch Runde 4:** 5 Subagenten (S11-09 bis S11-13), keine Fremdmodell-Anfrage (weiter 2 von 3). Dauer aus Git: Vergabe 10:15 UTC bis zum Merge von Pull Request 304 (`c3bd427`, 11:21:53 UTC) etwa 67 Minuten. Davon Arbeit bis zur Merge-Bitte um 10:41 UTC etwa 26 Minuten (letzter Commit der Runde `23fb9c0` 10:36:19 UTC), Wartezeit auf den Merge von Pull Request 304 10:41 bis 11:22 UTC etwa 41 Minuten.
+- **Vergabe Runde 5** (Orchestrator, 11:23 UTC), ein Subagent: S11-14 Schlusslauf, Bericht `lean/prosa/s11_14_schlusslauf.md`. Er nimmt `lean/comparatorFamily3.json` in die Schleife von `comparator.yml` auf und belegt Bau, Axiom-Bericht, Zweitlauf und Comparator auf dem Merge-Commit, dazu die Bytegleichheit der Aussagen-Datei mit `fedb3f6`.
+- Kein Statuswechsel; der Orchestrator meldet ihn nach dem Schlusslauf.
