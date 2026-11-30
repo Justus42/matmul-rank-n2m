@@ -44,8 +44,16 @@ Lean 4.36.0 aus dem GitHub-Release (`github.com/leanprover/lean4/releases`, Arch
 
 ## 4. Lauf in GitHub Actions
 
-Nachtrag nach dem Lauf auf dem Pull Request (Abschnitt 5).
+Pull Request 304 an `stufe11` (Zweig `claude/project-thread-vno1ix`). Workflow „Lean build (own project lean/)“, Lauf 46398843662, Job 141779728472 „Build lean/ and report axioms“, auf dem Kopf `4cc570c` (gebaut als Merge-Commit `697ea39` des Pull Requests mit `stufe11` bei `7945e06`): `success`.
 
-## 5. Pull Request und Lauf
+Aus dem Log, wörtlich:
 
-(wird nachgetragen)
+- „shared definitions and imports identical in all four statement files“
+- „✔ [4310/4415] Built YangBounds.Fam3Frame (1.0s)“ (ohne Warnung)
+- „Build completed successfully (4415 jobs).“
+- „SORRY: 4 declaration(s) with 'declaration uses sorry' in the build log“ (vorher 5; die übrigen vier sind D-06 bis D-09 anderer Aufträge)
+- „'YangBounds.Fam3.no_zero_forms_fam3' depends on axioms: [propext, Classical.choice, Quot.sound]“
+- „FAMILY3|D-05|STANDARD|YangBounds.Fam3.no_zero_forms_fam3“
+- „SKELETON <3,2,5k+3> (D-01 to D-15): 9 with sorryAx, 5 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“
+
+D-05 hängt an keiner offenen Aussage anderer Aufträge. Merge-Commit und Lauf auf `stufe11` stehen in der Meldung an den Orchestrator, weil sie erst nach dem Merge feststehen.
