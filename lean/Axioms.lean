@@ -16,6 +16,8 @@ public import YangBounds.Fam3Probe
 public import YangBounds.R328D
 public import YangBounds.R328E0
 public import YangBounds.R328E1
+public import YangBounds.R328Zusatz
+public import MatMulRank.Solution328
 
 @[expose] public section
 
@@ -214,3 +216,37 @@ be an error. -/
 
 #print axioms YangBounds.R328.e1 -- L-07
 #print axioms YangBounds.R328.nebenfall_Y29 -- L-08
+
+/-! S12-10: the statements L-09 to L-36 of the stage-12 skeleton (`lean/prosa/s12_328_bauplan.md`,
+Section 11.2, and L-36 for the corrected step (5R.2)). `sorryAx` is expected for every statement
+whose proof (or the proof of a statement it uses) is still open; it is not an error. The
+authoritative report is the job `lean-project.yml` (summary line `SKELETON <3,2,8>`). -/
+
+#print axioms YangBounds.R328.pair_b0 -- L-09
+#print axioms YangBounds.R328.b0_change -- L-36
+#print axioms YangBounds.R328.frame_b0 -- L-10
+#print axioms YangBounds.R328.fibers_YO -- L-11
+#print axioms YangBounds.R328.k2_eq_fiber -- L-12
+#print axioms YangBounds.R328.dsp_eq_prod -- L-13
+#print axioms YangBounds.R328.Z_le_KOn_Om -- L-14
+#print axioms YangBounds.R328.KOn_Om_le_Kpp -- L-15
+#print axioms YangBounds.R328.KOn_Om_le_U_sup_Z -- L-16
+#print axioms YangBounds.R328.J30_eq_delta -- L-17
+#print axioms YangBounds.R328.f0N_eq_subP1 -- L-18
+#print axioms YangBounds.R328.chi_Z_le -- L-19
+#print axioms YangBounds.R328.chi_V0_le -- L-20
+#print axioms YangBounds.R328.pencil -- L-21
+#print axioms YangBounds.R328.fl_linear -- L-22
+#print axioms YangBounds.R328.key_zero -- L-23
+#print axioms YangBounds.R328.haupt_data -- L-24
+#print axioms YangBounds.R328.haupt_support -- L-25
+#print axioms YangBounds.R328.haupt_pencil -- L-26
+#print axioms YangBounds.R328.haupt -- L-27
+#print axioms YangBounds.R328.kern_328 -- L-28
+#print axioms YangBounds.R328.kern_328_infinite -- L-29
+#print axioms YangBounds.R328.no_algorithm_328 -- L-30
+#print axioms YangBounds.R328.lower_bound_328 -- L-31
+#print axioms YangBounds.Upper3x2x8.rank_three_two_eight_le_40 -- L-32
+#print axioms YangBounds.R328.rank_eq_40 -- L-33
+#print axioms MatMulRank.rank_three_two_eight_eq_40 -- L-34
+#print axioms YangBounds.R328.lower_bound_family3_ge_one -- L-35
