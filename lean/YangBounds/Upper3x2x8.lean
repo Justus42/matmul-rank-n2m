@@ -229,7 +229,7 @@ def algorithm (K : Type u) [Field K] : BilinearAlgorithm K 3 2 8 40 where
     simp only [tensor_identity]
     simp only [Matrix.mul_apply, apply_ite (Int.cast : ℤ → K), Int.cast_one, Int.cast_zero,
       mul_ite, mul_one, mul_zero, ite_and]
-    simp [Finset.sum_ite_eq, Finset.sum_ite_eq']
+    simp [Finset.sum_ite_eq']
 
 /-- **L-32** ((7b)). For every field `K`, `R_K(⟨3, 2, 8⟩) ≤ 40`. -/
 theorem rank_three_two_eight_le_40 (K : Type u) [Field K] : tensorRank K 3 2 8 ≤ 40 :=
