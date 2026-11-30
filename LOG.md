@@ -947,3 +947,49 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
 - Entscheidung des Orchestrators (15:52 UTC), im Wortlaut: „Nimm nichts zurück. […] Ein Zurücknehmen wäre eine weitere Workflow-Änderung auf `main` und würde beim späteren Merge von `stufe12` nach `main` die Zeilen stillschweigend entfernen; die Abweichung vom Protokoll (Workflow-Änderungen gehen an `stufe12`) bleibt als Abweichung stehen, ich melde sie Justus, und er entscheidet, ob sie zurückgenommen wird.“
 - Als Punkt 32 in `STATUS.md` aufgenommen.
 - Anweisung an die Schreibhand: künftig vor jedem Pull Request an `main` den Diff gegen `main` ansehen.
+
+## 30.11.2026 · Stufe 12, Runde 1 abgeschlossen, Vergabe Runde 2 (Schreibhand, aus der Meldung des Orchestrators, in Git nachgesehen)
+
+- **Geliefert** (Zeiten aus Git, UTC; Inhalt aus der Meldung, ohne Wertung):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S12-04 Aussagen-Datei | 319 an `stufe12` | `ffc8f75` 15:51:10, `168b7ee` 15:55:10 | `ece28cf` 16:00:00 |
+  | S12-LW Literaturwache | 323 an `main` | `85008a2` 15:52:15, `99ac7e3` 15:54:21 | `47e2f96` 15:54:50 |
+  | S12-03 Verfahren mit 40 Produkten | 322 an `stufe12` | `65b5c32` 15:52:53 | offen |
+  | S12-02 Gegenprobe mit dem Rechner | 324 an `main` | `0e0e2f1` 16:04:16, `20370a5` 16:04:32 (Merge von `main`), `4e1adaf` 16:08:30 | offen |
+  | S12-01 Bauplan | 325 an `stufe12` | `1751b47` 16:11:08, `72b5581` 16:12:24, `e9ef102` 16:12:25 (Merge von `stufe12`) | `cf4f875` 16:12:44 |
+
+  Dateien: S12-04 `lean/MatMulRank/Challenge328.lean`, `.github/scripts/lean_report.py`, `.github/workflows/lean-project.yml`, `lean/prosa/s12_04_bericht.md`. S12-LW nur `lit/WACHE.md`. S12-03 `verfahren/3x2x8-r40-hk71.json`, `lean/prosa/s12_03_verfahren.md`, `lean/prosa/s12_03_erzeuger.py`. S12-02 `erkundung/s12-02-gegenprobe.md` und acht Dateien unter `erkundung/s12-02/`. S12-01 nur `lean/prosa/s12_328_bauplan.md` und `lean/prosa/s12_wegpruefung_vorlage.md`.
+- **S12-LW:** kein Fund zu ⟨3,2,8⟩, Abbruchregel 3 nicht berührt; ECCC leer, www.palomar-registry.org 403, kein Umweg.
+- **S12-03:** `verfahren/3x2x8-r40-hk71.json`, sha256 `ec9d78c3…5770`, Koeffizienten −1, 0, 1; beide Prüfprogramme „ANGENOMMEN … rank=40 ring=Z“. Hinweis des Orchestrators ohne Wertung: Die Paarprodukte der Konstruktion stammen laut Bericht „aus einer eigenen Suche“ innerhalb der Bandkonstruktion von Hopcroft und Kerr; keine allgemeine Suche nach 39. Bau-Job auf dem Pull Request 141977031711 (Lauf 46455439168, `65b5c32`) success. Merge vom Berechtigungssystem verweigert.
+- **S12-04:** `lean/MatMulRank/Challenge328.lean` seit `ffc8f75`, sha256 `70ca3978…b784`; Bau-Job 141981738329 (Lauf 46456746195, `ece28cf`) success.
+- **S12-02:** Laut Meldung kein Verstoß und kein Befund zur Wohldefiniertheit an 150 Normalformen mit n = 3; |Y| = 2·dim K′ 50-mal, |Y| + 1 = 2·dim K′ 0-mal, D_N ≠ 0 20-mal, V_0 ≠ 0 0-mal; (D3) an keinem Vektor geprüft, (E1) nur leer; Zusatzsuche (1 343 weitere Normalformen) erreicht die Voraussetzung von (E1) 82-mal ohne Verstoß, V_0 auch dort nie ≠ 0. Eingeblendet waren ihm der Index, `lean-upper-3x2x6`, `hk-verfahren-a10`, `pruefer-python-s1-07` und kurz eine alte Fassung von `CLAUDE.md`. Er heißt nicht „blind“. Merge vom Berechtigungssystem verweigert. **Feststellung des Orchestrators:** „Die Gegenprobe findet keinen Verstoß; sie sagt zu (D3) und zu (E1) mit V_0 ≠ 0 nichts aus.“
+- **S12-01:** 35 Aussagen L-01 bis L-35, 19 ohne Gegenstück, keine Lücke gemeldet. Abschnitt 0 des Bauplans: „**Basiswechsel ersetzt** durch den stärkeren Rahmen (5R) (Begründung 6.4).“ Abschnitt 6.4, erster Satz: „Das Protokoll erlaubt, den Basiswechsel in Glied 5 durch eine stärkere Fassung des Rahmens zu ersetzen. Ich tue das.“ Abweichungen vom Protokoll, Abschnitt 9.4 des Bauplans im Wortlaut:
+
+  | Aussage | Protokoll | Lean hier | Art und Grund |
+  |---|---|---|---|
+  | (D1) | dim D = 2·dim K′ − |Y| | `finrank D + |Y| = 2 * finrank K′` | nur Form: keine abgeschnittene Subtraktion in ℕ; gleichwertig, weil dim D ≤ 2·dim K′ |
+  | (D2) | F_λ(h) ∈ D und b_0u − s = c·(π(h) + b_0h) | wörtlich, mit F_λ als lineare Abbildung `Fl` auf dem Unterraum D_N | nur Form |
+  | (D3) | für v ∈ V_0 | für jedes h ∈ D_N und jedes w ∈ D_N mit w = ℓ·h | stärker: V_0 wird nur gebraucht, damit ℓ·v ∈ D_N ist; (5.17) braucht die allgemeine Fassung nicht, sie ist aber nicht schwerer |
+  | (D4) | Multiplikation mit c injektiv | dazu Multiplikation mit c² injektiv | stärker: (E1), (5.17) brauchen c²; der Zusatz ist eine Zeile (wie `hcv` in `Fam3.k3`) |
+  | (D3), (D4) | „jedes Verfahren mit (SC)“ | ohne (SC) | stärker: beide Rechnungen brauchen (SC) nicht ((T7) gilt für jedes Verfahren). Braucht der Beweis doch `hs`, darf der Auftrag es ergänzen; das schwächt nichts, was später gebraucht wird |
+  | (E0), (E1) | | wörtlich | keine |
+  | Nebenfälle | „Ausschluss der beiden Nebenfälle aus Glied 3 und 4 für m = 8, r = 39“ | (N0) dim V_0 = 0 → False; (N1) |Y| = 29 → False, je unter (SC), (SN2), (FE) | Lesart: „Nebenfall aus Glied 3“ = der Fall dim V_0 = 0, „aus Glied 4“ = der Fall |Y| = 29 (Glied 1 des Protokolls). (N1) setzt dim V_0 = 2 nicht voraus, sondern schließt |Y| = 29 ganz aus; das ist stärker |
+  | Glied 6 | ohne (FB) | (6a) mit (FB), (6b) ohne (FB) | (6b) ist die Fassung des Protokolls und folgt aus (6a) und (5R) |
+
+- **Merge-Bitte Runde 1:** Der Orchestrator hat Justus einmal, um 16:14 UTC, um den Merge von Pull Request 322 und 324 gebeten, nachdem alle fünf Aufträge geliefert waren. Kein Umweg.
+- **Fortschritt Runde 1**, Angabe des Orchestrators: Die Punkte 1, 2 und 6 des Tors und die Aussagen-Datei aus Punkt 5 liegen neu vor.
+- **Verbrauch Runde 1:** 5 Subagenten (S12-LW, S12-01 bis S12-04), keine Fremdmodell-Anfrage. Dauer aus Git: Startnachricht 15:46:16 UTC bis zum letzten Commit der Runde (`e9ef102`, 16:12:25 UTC) etwa 26 Minuten, bis zum letzten Merge (`cf4f875`, 16:12:44 UTC) ebenso; Pull Request 322 und 324 offen.
+- **Läufe**, von der Schreibhand nachgesehen: auf `main` bei `2e1ca30` Zweitlauf 46452438723 success (bis 16:04:58 UTC) und Comparator 46452439616 success (bis 15:52:35 UTC). Auf `stufe12` bei `6977f77`: Bau 46454856391, Comparator 46454856191 und Zweitlauf B-016 46454859499 success; Zweitlauf 46454856505 lief beim Eintrag noch.
+- **Vorbereitung der Prüfer S12-08 und S12-09:** Durchsicht des Gedächtnisses durch die Schreibhand ohne Fund (Index und Einzeleinträge seit 15:47:47 UTC unverändert). Neue Datei `behauptungen/B-038.md` (nur Aussage, Herkunft, Artefakt) und `pruefvermerke/B-038.md` (Status vermutet), je eine Zeile in den Übersichten; Pull Request 326, Commit `62e7dea`, Merge `edce53e` auf `main`.
+- **Vergabe Runde 2** (Orchestrator, 16:14 UTC), alle an `stufe12`, Zuschnitt nach Bauplan 15.2:
+  - S12-05 Auftrag A: `R328Defs.lean`, `R328D.lean`, L-01 bis L-04.
+  - S12-06 Auftrag B: `R328E0.lean`, L-05, L-06.
+  - S12-07 Auftrag C: `R328E1.lean`, L-07, L-08.
+  - Es folgen zwei Prüfer: S12-08 Wegprüfung von Glied 5, S12-09 Aussagen-Abgleich.
+- **Fremdmodell-Anfragen**, beide um 16:14 UTC als Batch abgegeben:
+  - Wegprüfung von Glied 5 an GPT 6.2 Astra, Denkstufe high, eingelesen nur `lean/prosa/s12_wegpruefung_vorlage.md` bei `cf4f875`, Kennung `openrouter:batch-1796055260-565EAL2yf0g1WHhDSbBj`.
+  - Aussagen-Abgleich an GPT 6.2 Sol, Denkstufe high, eingelesen nur `lean/MatMulRank/Challenge328.lean` bei `ffc8f75`, Kennung `openrouter:batch-1796055262-HgSWu09AIIQnPjmXZl0t`.
+  - Damit 2 von 3 Fremdmodell-Anfragen der Stufe verbraucht.
+- Kein Statuswechsel.
