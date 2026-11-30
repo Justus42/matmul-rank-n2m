@@ -1,6 +1,6 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 29.11.2026 · Version 0.11 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 30.11.2026 · Version 0.12 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
 
 ---
 
@@ -54,7 +54,7 @@ Alle Zahlen dieser Tabelle gelten als **ungeprüft übernommen**, bis Stufe 0 si
 
 Jede Stufe hat ein Fertig-Kriterium, das eine Maschine entscheidet. Eine Stufe gilt erst als erreicht, wenn die Prüfung nach Abschnitt 5 bestanden ist.
 
-**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an. Stufe 9 hat Justus mit Version 0.11 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe8` nach `main`. Nach Stufe 9 hält der Orchestrator an.
+**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an. Stufe 9 hat Justus mit Version 0.11 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe8` nach `main`. Nach Stufe 9 hält der Orchestrator an. Stufe 10 hat Justus mit Version 0.12 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 10 hält der Orchestrator an.
 
 ### Stufe 0: Nachbau und Bestandsaufnahme
 
@@ -304,6 +304,42 @@ Ausgangslage: Der Endsatz `MatMulRank.lower_bound_family` ist geprüft (B-036). 
 
 **Fertig, wenn:** die vier Aufträge geliefert sind oder die Runde verbraucht ist. Danach hält der Orchestrator an und berichtet.
 
+### Stufe 10: Erkundung zum Lemma über V_0 und zu ⟨4,2,m⟩
+
+Beschlossen von Justus mit Version 0.12. Stufe 10 beginnt mit seiner Startnachricht. Sie ist eine kurze Erkundung nach dem Muster von Stufe 7. Sie beweist selbst nichts und sucht kein Verfahren.
+
+Ausgangslage: B-034, B-035 und B-036 sind geprüft. Außerhalb der Stufen haben drei Fremdmodelle Prosa geliefert (`erkundung/astra-erweiterung/`, `erkundung/gemini-frage/`, Einträge im Logbuch vom 29. und 30.11.2026). **Nichts davon ist geprüft, nichts davon hat einen Status, und keine Aussage daraus gilt in dieser Stufe als gegeben.** Behauptet wird dort unter anderem:
+
+- ein Lemma: für jedes Verfahren für ⟨3,2,m⟩ mit (SC) ist dim V_0 ≤ 2e, mit V_0 = f_0(Ŝ) und e = Σ_t rk α_t − 6m
+- eine Ungleichung: unter (SC) und (FE) ist e ≤ 2δ + 2η, mit δ = dim K″ − 3m und η = dim K[a_1,a_2]·K′ − dim K″
+- dass beides mit demselben Beweis für ⟨n,2,m⟩ mit jedem n gilt
+- eine Dimensionsschranke für ⟨4,2,m⟩: dim K″ + 6·dim J ≤ 4·dim K′ + dim Z_2
+
+**Fragen:**
+
+1. Allgemeines n. Gelten das Lemma und die Ungleichung, und gelten sie für ⟨n,2,m⟩ mit n ≥ 3? Ein Subagent schreibt beide Beweise Schritt für Schritt aus, zuerst für n = 3, und nennt zu jedem Schritt das Lean-Gegenstück aus `lean/YangBounds/` oder „fehlt“. Dann sagt er, was sich für allgemeines n ändert. Ein Prüfer liest die Niederschrift gegen
+2. Kurzer Weg für ⟨3,2,5k+2⟩. Wenn Frage 1 trägt: Welche Glieder aus `lean/prosa/s8_familie_bauplan.md` braucht ein Beweis von B-036, der mit e = 0 und dem Lemma schließt, und welche entfallen? Ergebnis ist ein Bauplan mit allen Aussagen im Wortlaut und dem Lean-Gegenstück oder „fehlt“
+3. ⟨4,2,m⟩ bei Länge 6m + 1, für m = 4 und m = 5. Zwei Subagenten rechnen unabhängig voneinander, ohne den Bericht des anderen zu sehen. Zuerst die Schranke mit Z_2 selbst nachrechnen. Dann für jeden Restfall aus Yangs Ungleichungen für n = 4 (Vorarbeit: `erkundung/s3-01-restfaelle-425.md`, `erkundung/s3-02-restfaelle-425.md` und die Lean-Dateien zu B-034): (a) Ist dim Z_2 ≤ 2m − 4 erzwungen, also dim K″ = 4m? (b) Ist K″ dann unter a_1, a_2, a_3 abgeschlossen? (c) Gibt es ein v ≠ 0 in J und eine Linearkombination ℓ der a_i mit ℓ·v ∈ J und ℓ²·v ∈ J? **Gegenprobe:** Für m = 4 ist Länge 25 nach B-034 unmöglich. Der Weg muss dort in jedem Restfall zum Widerspruch führen. Tut er das nicht, steht das als Befund im Bericht
+4. Rechnung. Das Programm `erkundung/s7-01/hk_invarianten.py` wird in einer Kopie unter `erkundung/` erweitert und gibt für die gespeicherten Verfahren aus `verfahren/` und die sieben aus `erkundung/s7-07-einordnung-gegenbeispiel.md` aus: dim J·P_d und dim K′·P_d für d = 0, 1, 2, … bis zum Stillstand, dazu e, δ, η, dim V_0 und das Rangprofil. Der Bericht sagt, ob ein Muster zu sehen ist oder nicht
+5. Literatur. Sind Hilbert-Funktionen, Koszul-Homologie oder Betti-Tabellen bei unteren Schranken für den Tensorrang von Matrixmultiplikations-Formaten schon benutzt worden, und was sagt Yang v3 genau über n = 4? Mit wörtlichem Suchprotokoll
+
+**Ergebnis:** eine Einschätzung `erkundung/s10-einschaetzung.md` mit den Antworten auf die fünf Fragen und zwei getrennten Empfehlungen „lohnt“ oder „lohnt nicht“, je mit Begründung:
+
+- für eine Lean-Stufe zum Lemma und zum kurzen Weg (Fragen 1 und 2)
+- für einen Angriff auf eine untere Schranke für ⟨4,2,m⟩ über Yangs 6m + 1 hinaus (Frage 3)
+
+Bei „lohnt“ enthält sie jeweils eine genau formulierte Zielaussage (als Lean-Aussage oder in gleicher Genauigkeit), das erste Glied, das dafür neu zu beweisen wäre, und eine Gegenprobe, die die Zielaussage widerlegen könnte.
+
+**Regeln der Stufe:**
+
+- Nichts aus Stufe 10 erhält einen Status über behauptet
+- Stufe 10 ändert keine Dateien unter `lean/` und keine Workflows. Lean-Versuche liegen unter `erkundung/` und gehören nicht zum Lean-Projekt. Pull Requests gehen an `main`
+- Kein unabhängiger Sucher, kein Fremdmodell. Abbruchregel 2 wird nicht angewandt, das Budget begrenzt die Stufe. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier
+- Abrufe aus dem Netz ohne geänderte Browser-Kennung (Entscheidung von Justus vom 30.11.2026, Logbuch)
+- Nichts aus Stufe 10 wird öffentlich als Ergebnis bezeichnet. README und `ergebnisse/` bleiben unverändert
+
+**Fertig, wenn:** die Einschätzung vorliegt oder das Budget erschöpft ist. Danach hält der Orchestrator an.
+
 ---
 
 ## 4. Rollen
@@ -408,6 +444,7 @@ Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet 
 | 7 | 3, je bis zu 4 Subagenten, keine Fremdmodell-Anfrage. Dazu ein Prüfer außerhalb der Runden (Abschnitt 3) |
 | 8 | 10, je bis zu 6 Subagenten, höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung, zwei für den Aussagen-Abgleich des Endsatzes). Tor nach Runde 2 (Abschnitt 3) |
 | 9 | 1, bis zu 4 Subagenten, keine Fremdmodell-Anfrage |
+| 10 | 3, je bis zu 4 Subagenten, keine Fremdmodell-Anfrage |
 
 Die Zahlen sind Startwerte. Nur Justus ändert sie.
 
@@ -418,7 +455,7 @@ Die Zahlen sind Startwerte. Nur Justus ändert sie.
    - a) ein neues Artefakt mit Status geprüft, das eine Schranke des Zielformats ändert oder einen benannten Fall der Fallunterscheidung ausschließt
    - b) eine neue Behauptung dieser Art mit Status behauptet, die ein Prüfer und ein Fremdmodell unabhängig voneinander bestätigt haben. Sie muss bis zum Ende der übernächsten Runde Status geprüft haben. Sonst zählt sie nachträglich nicht, und der Zähler wird neu berechnet
 
-   In den Stufen 5, 6 und 8 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In den Stufen 7 und 9 wird diese Regel nicht angewandt.
+   In den Stufen 5, 6 und 8 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In den Stufen 7, 9 und 10 wird diese Regel nicht angewandt.
 
    Die Bestätigung eines schon bekannten Werts zählt nicht. Jeder Runden-Eintrag im Logbuch nennt den Zählerstand je Spur und, bei Fortschritt nach b), die Frist.
 
@@ -503,7 +540,7 @@ Testweise seit 25.11.2026: Der Orchestrator führt das Projekt ohne Rückfragen 
 - In Spur P der Stufe 5 ist der Sammelzweig `portierung` das Ziel der Pull Requests
 - In Stufe 6 ist der Sammelzweig `stufe6` das Ziel aller Pull Requests, die Dateien unter `lean/` oder Workflows ändern
 - In Stufe 8 ist es der Sammelzweig `stufe8`
-- In Stufe 9 gehen alle Pull Requests an `main`
+- In den Stufen 9 und 10 gehen alle Pull Requests an `main`
 
 ### 11.2 Rechte des Orchestrators
 
@@ -535,11 +572,11 @@ Auch der Orchestrator darf nicht:
 - PROTOKOLL.md oder CLAUDE.md ändern
 - selbst beweisen oder prüfen (Abschnitte 4 und 5)
 - etwas veröffentlichen oder nach außen Kontakt aufnehmen (Abschnitt 9)
-- über Stufe 9 hinaus weiterarbeiten, in Stufe 9 andere Aufträge vergeben als die dort genannten oder bei einem Register etwas einreichen
+- über Stufe 10 hinaus weiterarbeiten, in Stufe 10 andere Fragen bearbeiten als die dort genannten oder bei einem Register etwas einreichen
 
 Er hält an und berichtet an Justus, wenn:
 
 - eine Abbruchregel greift
-- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7, 8 oder 9 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
+- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7, 8, 9 oder 10 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
 - die Plattform eine nötige Aktion verweigert und es keinen Ausweg nach diesem Protokoll gibt
 - eine Regel dieses Protokolls geändert werden müsste, um weiterzukommen

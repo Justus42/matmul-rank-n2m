@@ -530,3 +530,26 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (sein V
 ## 30.11.2026 · Nachtrag zur Gemini-Lesung (Schritt 7)
 
 Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Justus hat Gemini die Einordnung des Chats und die Antwort von Sol vorgelegt; der Textauszug der Erwiderung liegt unter `erkundung/gemini-frage/antwort/schritt-7.txt`. Inhalt, ohne Wertung: Gemini nimmt die drei Beanstandungen von Sol an. Es behauptet, Lemma (Teil A) und e ≤ 2δ + 2η (Teil B) gälten mit demselben Beweis für jedes n ≥ 2, im Gleichheitsfall für n = 3 entfielen damit die Glieder 4 und 8 bis 10 und der Teil (G3) von Glied 7, und für ⟨4,2,m⟩ bei Länge 6m + 1 sei die Schwelle dim Z_2 ≤ 2m − 4. Alles ungeprüft und ohne Status.
+
+## 30.11.2026 · Regeländerung durch Justus: Protokoll 0.12
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach seiner Nachricht vom 30.11.2026, 01:27 MEZ, im Wortlaut: „Freigabe v0.12 erteilt“. Der Orchestrator hat an dieser Änderung nicht mitgewirkt.
+
+**Anlass:** Die Antworten dreier Fremdmodelle außerhalb der Stufen (Einträge vom 29. und 30.11.2026) nennen ein Lemma über V_0, eine Ungleichung für den Überschuss e und einen Weg für ⟨4,2,m⟩. Nichts davon ist geprüft.
+
+**Geändert in `PROTOKOLL.md`:**
+
+- Kopf: Stand 30.11.2026, Version 0.12
+- Abschnitt 3, Stufenwechsel: Stufe 10 ist beschlossen und beginnt mit der Startnachricht von Justus. Danach hält der Orchestrator an
+- Abschnitt 3: neue Stufe 10, eine Erkundung nach dem Muster von Stufe 7 mit fünf Fragen: das Lemma und die Ungleichung für allgemeines n (mit Prüfer), der kurze Weg für ⟨3,2,5k+2⟩, ⟨4,2,m⟩ bei Länge 6m + 1 für m = 4 und 5 (zwei unabhängige Rechnungen, Gegenprobe an m = 4), eine Rechnung an den gespeicherten Verfahren, Literatur. Ergebnis ist eine Einschätzung mit zwei getrennten Empfehlungen. Die Prosa der Fremdmodelle gilt nicht als gegeben
+- Abschnitt 6: Zeile der Budgettabelle zu Stufe 10 (drei Runden, je bis zu vier Subagenten, keine Fremdmodell-Anfrage). Abbruchregel 2 wird in Stufe 10 nicht angewandt
+- Abschnitt 11.1: Ziel der Pull Requests in Stufe 10
+- Abschnitt 11.4: Grenze jetzt Stufe 10. Der Orchestrator hält auch beim Fertig-Kriterium von Stufe 10 an
+
+**Geändert in `CLAUDE.md`:** Regel 3 nennt Stufe 10. Abschnitt für den Orchestrator auf Stufe 10 gebracht.
+
+**Geändert in `STATUS.md`:** Protokollversion, Stufe 10 beschlossen, Stand des dritten Eintrags bei Palomar.
+
+**Nicht geändert:** Abschnitt 5 (mit Programm verglichen, bytegleich). Status aller Behauptungen. README, `ergebnisse/`, `pruefvermerke/`, alle Dateien unter `lean/` und alle Workflows.
+
+**Dritter Eintrag bei Palomar:** Justus hat am 30.11.2026 um 00:26:44 UTC selbst eingereicht. Nach seinem Bildschirmfoto: Commit 34e45d2a0e24d2a855e5a5e1efa89273cc0d42a5, Projekt `lean`, Comparator-Konfiguration `lean/comparatorFamily.json`, Metadaten `lean/palomarFamily/formalization.yaml`, Prüflauf 46328938142, Stand „Preparation and mechanical verification queued“. **Vorher vom Chat außerhalb des Projekts in den Logs nachgesehen** (kein Prüfurteil, ändert keinen Status), alle auf `34e45d2a…`, alle success: Bau 46323943196 (Job 141538265143: „SORRY: 0 declaration(s) …“, „AXIOM-RESULT|MatMulRank.lower_bound_family|propext, Classical.choice, Quot.sound“, „SKELETON <3,2,5k+2> (F-01 to F-25): 0 with sorryAx, 25 without sorryAx (STANDARD)“, „shared definitions and imports identical in all three statement files“), Zweitlauf 46323943175 (Job 141538264888: „L4C-SUMMARY|checked=80|ok=80|failed=0“, „L4C-FRESH|MatMulRank.SolutionFamily|exit=0“), Comparator 46323943187 (Job 141538265102: „COMPARATOR-SUMMARY|fam|MatMulRank.ChallengeFamily|MatMulRank.SolutionFamily|OK“, con-ron 21481, Kontrolle „exit=1 (expected non-zero)“).
