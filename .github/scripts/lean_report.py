@@ -174,6 +174,34 @@ SKELETON_FAMILY = [
 _main_names = {name for _, name in MAIN_THEOREMS}
 MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_FAMILY
                   if name not in _main_names]
+# S11-04: one row per statement D-01 to D-04 of the stage-11 gate for the family <3,2,5k+3>
+# (lean/prosa/s11_familie3_bauplan.md, Sections 6.2 and 8.2; Satz (K) and its parts (K1), (K2),
+# (K3)). The summary line SKELETON <3,2,5k+3> counts the statements without sorryAx.
+SKELETON_FAMILY3 = [
+    ("D-01", "Glied 4: (K1), general m, r (Fam3K1.lean)", "YangBounds.Fam3.k1"),
+    ("D-02", "Glied 5: (K2), general m, r (Fam3K2.lean)", "YangBounds.Fam3.k2"),
+    ("D-03", "Glied 6: (K3), general m, r (Fam3K3.lean)", "YangBounds.Fam3.k3"),
+    ("D-04", "Satz (K), general m, r, composition (Fam3SatzK.lean)", "YangBounds.Fam3.satzK"),
+    # S11-06: the statements D-05 to D-13 and D-15 of the stage-11 skeleton (Section 8.2 of the
+    # plan). D-14 (the probe, Fam3Probe.lean) is a separate task and adds its own row.
+    ("D-05", "Glied 1 (1b): no zero forms for the family (Fam3Frame.lean)", "YangBounds.Fam3.no_zero_forms_fam3"),
+    ("D-06", "Glied 2: residual cases of the family (Fam3Restfall.lean)", "YangBounds.Fam3.restfall_fam3"),
+    ("D-07", "Glied 3 (3.1): dim J30 + rk L = 2m, general m, r (Fam3J30.lean)", "YangBounds.Fam3.finrank_J30_add_rank_L"),
+    ("D-08", "Glied 2 consequences and (3.1): dimensions for the family (Fam3Spaces.lean)", "YangBounds.Fam3.spaces_fam3"),
+    ("D-09", "Glied 3: dim K'' = dim K' + dim J30 for the family (Fam3Kpp.lean)", "YangBounds.Fam3.kpp_fam3"),
+    ("D-10", "Glied 7 (7a): core for the family, composition (Fam3Kern.lean)", "YangBounds.Fam3.kern_fam3"),
+    ("D-11", "Glied 7 (7b): no algorithm of length 24k + 15 over infinite fields, composition (Fam3Endsatz.lean)", "YangBounds.Fam3.no_algorithm_family3"),
+    ("D-12", "Glied 7 (7c): 24k + 16 <= R<3,2,5k+3>, project definitions, composition (Fam3Endsatz.lean)", "YangBounds.Fam3.lower_bound_family3"),
+    ("D-13", "Endsatz with the definitions of the statement file, composition (MatMulRank/SolutionFamily3.lean)", "MatMulRank.lower_bound_family3"),
+    ("D-15", "check k = 2: 64 <= R<3,2,13> from D-13, composition (MatMulRank/Family3Check.lean)", "MatMulRank.lower_bound_family3_check_k_two"),
+]
+_main_names = {name for _, name in MAIN_THEOREMS}
+MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_FAMILY3
+                  if name not in _main_names]
+# S11-07: the probe D-14 (lean/prosa/s11_familie3_bauplan.md, Section 12): the statement of
+# Fam.kern_fam proved a second time from Satz (K), in Fam3Probe.lean.
+MAIN_THEOREMS += [("D-14: probe, statement of Fam.kern_fam from Satz (K) (Fam3Probe.lean)",
+                   "YangBounds.Fam3.kern_fam_via_K")]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
@@ -194,11 +222,16 @@ FINAL_327 = [
 # the same kind of deliberate hole and is treated the same way. S8-07: its Solution module is
 # MatMulRank/SolutionFamily.lean. S8-19: its comparator configuration is
 # lean/comparatorFamily.json (checked in comparator.yml, not by this script).
+# S11-05: the statement file for the family <3,2,5k+3> (MatMulRank/ChallengeFamily3.lean) has
+# the same kind of deliberate hole and is treated the same way.
 CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
-                   "MatMulRank/ChallengeFamily.lean"]
+                   "MatMulRank/ChallengeFamily.lean", "MatMulRank/ChallengeFamily3.lean"]
 # S8-07: the Solution module of the family statement and the check k = 1.
 SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327",
-                    "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck"]
+                    "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck",
+                    # S11-06: the Solution module of the family statement <3,2,5k+3> and the
+                    # check k = 2.
+                    "MatMulRank.SolutionFamily3", "MatMulRank.Family3Check"]
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -387,6 +420,21 @@ def axiom_report(check_log: Path) -> None:
            f"{f_std} without (STANDARD), {f_bad} OTHER or MISSING", "",
            "| Statement | Result | Lean name |", "|---|---|---|"]
     md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in skf]
+    md += [""]
+    # S11-04: count for the statements D-01 to D-04 of the stage-11 gate for <3,2,5k+3>.
+    skg = [(g, name, by_name.get(name, "MISSING")) for g, _, name in SKELETON_FAMILY3]
+    g_sorry = sum(1 for _, _, st in skg if st == "SORRY")
+    g_std = sum(1 for _, _, st in skg if st == "STANDARD")
+    g_bad = len(skg) - g_sorry - g_std
+    print(f"SKELETON <3,2,5k+3> (D-01 to {skg[-1][0]}): {g_sorry} with sorryAx, {g_std} without "
+          f"sorryAx (STANDARD), {g_bad} OTHER or MISSING, of {len(skg)}")
+    for g, name, st in skg:
+        print(f"  FAMILY3|{g}|{st}|{name}")
+    print("=" * 72)
+    md += [f"### Skeleton <3,2,5k+3>: {g_sorry} of {len(skg)} statements with `sorryAx`, "
+           f"{g_std} without (STANDARD), {g_bad} OTHER or MISSING", "",
+           "| Statement | Result | Lean name |", "|---|---|---|"]
+    md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in skg]
     md += [""]
     # S6-28: the final theorem of <3,2,7> and the theorems behind it, by name.
     by_row = {name: (status, axs) for _, name, status, axs, _ in rows}
