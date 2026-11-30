@@ -935,3 +935,45 @@ openai/math: HEAD wie in S7-LW, damit keine neuen Commits, keine neuen Familien 
 ### Einschränkungen
 
 Keine Vollständigkeit garantiert. ECCC nicht gesichtet. Von Zenodo und MathOverflow nur die neuesten Treffer je Anfrage gesichtet. Palomar nur, was die Schnittstelle zum Stand `revision` 1590 liefert. Sehr neue Einreichungen bei arXiv erscheinen erst mit der nächsten Tagesliste (Montag, 30.11.2026).
+
+## 30.11.2026 (zu Beginn von Stufe 10)
+
+Auftrag S10-LW (Rolle Literaturwächter), außerhalb der Runden. Zeiten aus den Git-Zeitstempeln der Commits auf dem Zweig `claude/project-thread-k78xti` (Ausgangspunkt `683f34b`, Protokoll 0.12). Das wörtliche Suchprotokoll steht in diesem Eintrag, weil der Auftrag nur `lit/WACHE.md` freigibt. Keine Subagenten, keine Fremdmodell-Anfrage. Nur lesende GET-Abfragen mit curl und git über den Proxy der Umgebung, ohne gesetzten User-Agent (keine geänderte Browser-Kennung, auch nicht bei ECCC). Kein Formular, keine Anmeldung, keine Einreichung.
+
+Stichtag ist der letzte Eintrag dieser Datei (S8-LW, 29.11.2026, Abfragen ab 14:59 UTC). Vergleichsstand von dort: arXiv:2609.14393 v3 (12.10.2026), arXiv:2609.22054 v1 (18.09.2026), fallnlove/mm325_proof `759cf4a8`, openai/math `3344da59`, cs.CC-Tagesliste vom 26.11.2026, FMM-Lille Haupttabelle `Last-Modified` 29.11.2026 09:59:10 GMT, Register Palomar 1708 Einträge, `revision` 1590.
+
+Besonderer Blick nach dem Auftrag: Arbeiten, Einträge oder Repos, die eine der geprüften Aussagen B-034 (R(⟨4,2,4⟩) = 26), B-035 (R(⟨3,2,7⟩) = 35), B-036 (24k + 11 ≤ R(⟨3,2,5k+2⟩)) oder die Fragen der Stufe 10 berühren: ein Lemma über V_0 für ⟨3,2,m⟩ und ⟨n,2,m⟩, untere Schranken für ⟨4,2,m⟩ über 6m + 1 hinaus (m = 4, 5), Hilbert-Funktionen, Koszul-Homologie oder Betti-Tabellen bei unteren Schranken für den Tensorrang. Dazu der dritte Eintrag bei Palomar (nur lesen).
+
+### Suchprotokoll
+
+Alle Abfragen am 30.11.2026 ab 00:35 UTC.
+
+**1. arXiv:2609.14393 und arXiv:2609.22054, Versionslisten** (00:35 UTC)
+
+- `curl -s https://arxiv.org/abs/2609.14393` → 200. Submission history: „[v1] Sun, 13 Sep 2026 09:06:39 UTC (5 KB) [v2] Mon, 28 Sep 2026 08:46:13 UTC (7 KB) [v3] Mon, 12 Oct 2026 02:22:15 UTC (9 KB)“. Keine neue Fassung.
+- `curl -s https://arxiv.org/abs/2609.22054` → 200. Submission history: „[v1] Fri, 18 Sep 2026 17:46:25 UTC (8 KB)“. Keine neue Fassung.
+
+**2. cs.CC und arXiv-Suche** (00:36 UTC)
+
+- `curl -s https://arxiv.org/list/cs.CC/new` → 200, Kopf „Showing new listings for Thursday, 26 November 2026“ (New submissions 7, Cross submissions 10, Replacement submissions 10). Keine neue Tagesliste seit S8-LW; die Liste für Montag, 30.11.2026, war um 00:36 UTC noch nicht erschienen (Nachschau in Punkt 7).
+- `curl -s "https://arxiv.org/list/cs.CC/recent?skip=0&show=500"` → 200, Tage „Thu, 26 Nov 2026 (17)“, „Wed, 25 Nov 2026 (13)“, „Tue, 24 Nov 2026 (14)“, „Mon, 23 Nov 2026 (11)“, „Fri, 20 Nov 2026 (9)“, wie in S8-LW.
+- arXiv-API `https://export.arxiv.org/api/query?search_query=<q>&sortBy=<s>&sortOrder=descending&max_results=8` (alle 200):
+
+| q | sortBy | Gesamtzahl | neueste Treffer | Bewertung |
+|---|---|---|---|---|
+| `cat:cs.CC AND abs:"tensor rank"` | submittedDate | 54 | 2611.01055, 2609.18722, 2609.14393v3, 2609.06725v2, 2608.16649, 2608.10179, 2607.02241v2, 2605.21738v2 | wie S8-LW |
+| `cat:cs.CC AND abs:"matrix multiplication"` | submittedDate | 252 | 2611.34814, 2611.34664, 2611.09764, 2611.09716, 2611.07786, 2611.06608, 2611.05082, 2611.04680 | wie S8-LW |
+| `cat:cs.CC AND abs:"lower bound" AND abs:"matrix multiplication"` | submittedDate | 90 | 2611.34814, 2611.06608, 2611.02684, 2610.01639, 2609.06725v2, 2608.19092, 2606.08363, 2606.03975 | wie S8-LW |
+| `abs:"tensor rank" AND abs:"matrix multiplication"` | submittedDate | 31 | 2609.18722, 2609.14393v3, 2609.06725v2, 2607.02241v2, 2605.21738v2, 2604.01386v2, 2603.07280v11, 2602.11975 | wie S8-LW |
+| `abs:"matrix multiplication" AND abs:rank` | lastUpdatedDate | 325 | 2611.34814, 2611.34664, 2611.31963, 2611.31869, 2611.31155, 2602.21797v2, 2611.25826, 2610.27508v3 | wie S8-LW |
+| `ti:"matrix multiplication"` | lastUpdatedDate | 660 | 2601.07508v3, 2609.39816v2, 2611.31937, 2602.21797v2, 2611.30275, 2405.06121v3, 2611.07622v2, 2610.42012v2 | wie S8-LW |
+| `abs:"Hopcroft" AND abs:"Kerr"` | lastUpdatedDate | 3 | 2609.14393v3, 2609.22054, 1209.2184 | wie S8-LW |
+| `abs:"bilinear complexity" AND abs:"lower bound"` | lastUpdatedDate | 4 | 2609.06725v2, 2603.07280v11, 2402.04134, 1003.4679 | wie S8-LW |
+| `au:Yang AND abs:"tensor rank"` | lastUpdatedDate | 19 | 2609.14393v3, 2609.18722, 2604.18785, 2601.01877, 2502.19578v3, 2411.14676, 2406.19995, 2305.06563v4 | wie S8-LW |
+| `abs:"substitution method" AND abs:"matrix multiplication"` | lastUpdatedDate | 5 | 2610.11823v3, 2209.11040, 1705.09652, 1608.07486, 1601.08229 | wie S8-LW |
+| `all:"4x2x5" OR all:"2x4x5" OR all:"4x5x2" OR all:"2x5x4"` | lastUpdatedDate | 0 | – | neu in dieser Wache |
+| `abs:"Hilbert function" AND abs:"tensor rank"` | lastUpdatedDate | 1 | 1609.00123 („Effective criteria for specific identifiability of tensors and forms“, 2016) | neu in dieser Wache; Identifizierbarkeit, nicht Matrixmultiplikation |
+| `abs:"Koszul" AND abs:"matrix multiplication"` | lastUpdatedDate | 6 | 2602.12762 („Nonlinear methods for tensors: determinantal equations for secant varieties beyond cactus“, 13.02.2026), 2411.14344v2, 2405.05895, 2105.08171, 1705.03866v2, 1608.07486 („A 2n²−log(n)−1 lower bound for the border rank of matrix multiplication“, 2016) | neu in dieser Wache; alle vor dem Stichtag, Grenzrang bzw. Sekantenvarietäten, nichts zu ⟨n,2,m⟩ |
+| `abs:"Betti" AND abs:"tensor rank"` | lastUpdatedDate | 0 | – | neu in dieser Wache |
+
+Titel der Treffer der drei neuen Anfragen über `https://export.arxiv.org/api/query?id_list=1609.00123,2602.12762,2411.14344,2405.05895,2105.08171,1705.03866,1608.07486` → 200. Keine dieser Arbeiten ist nach dem Stichtag erschienen oder geändert.
