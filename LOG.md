@@ -905,3 +905,14 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
 - `STATUS.md`: Stand ergänzt.
 - Stufe 12 beginnt erst mit der Startnachricht von Justus.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage (oben).
+
+## 30.11.2026 · Nach dem Merge von `stufe11`: Zeile zu B-037 und Läufe auf `main` (Schreibhand, im Auftrag des Orchestrators, in Git und Actions nachgesehen)
+
+- **Merges von Justus** (Zeiten aus Git, UTC): Pull Request 313 (`stufe11` nach `main`) als `2e1ca30`, 15:37:18; Pull Request 314 (Ergebnisseite und README zu B-037) als `bb9e76d`, 15:37:30; Pull Request 315 (`erkundung/astra-erweiterung-4/`: `auftrag.md`, `nachrechnung.md`, `openrouter/antwort-sol.md`, nur neue Dateien) als `db98026`, 15:45:56. Protokoll 0.14 (`4abd236`, 15:40:01) kam über den Zweig von Pull Request 315 auf `main` und ändert `PROTOKOLL.md`, `CLAUDE.md`, `LOG.md` und `STATUS.md`; Inhalt im Eintrag davor.
+- **Von der Schreibhand nachgesehen:** Pull Request 313 bringt die Dateien der Stufe 11 unter `lean/` und `.github/` (Lean-Dateien `Fam3*`, `ChallengeFamily3.lean`, `SolutionFamily3.lean`, `Family3Check.lean`, `comparatorFamily3.json`, Berichte `lean/prosa/s11_*`, Änderungen an `lean_report.py`, `Axioms.lean` und den vier Workflows). `lean/` und `.github/` auf `2e1ca30` sind gleich denen auf `76fdf7c`; seither auf `main` dort nichts geändert. `lean/MatMulRank/ChallengeFamily3.lean` auf `2e1ca30` sha256 `8a9e9b6faa6231ddaa1219130af5ef6d68bc29a4a7dbde731e874e72d0a9adfb`.
+- **Läufe auf `main` bei `2e1ca30`** (Push, 15:37 UTC):
+  - Bau 46452438665, Job 141966275345, success (15:37:26–15:41:05 UTC). Log wörtlich: „commit: 2e1ca30b557848870d6f735f210b64c568b40536“, „shared definitions and imports identical in all four statement files“, „Build completed successfully (4415 jobs).“, „SORRY: 0 declaration(s) with 'declaration uses sorry' in the build log“, „SORRY: 0 'sorry' token(s) in the sources outside comments“, „AXIOM-RESULT|MatMulRank.lower_bound_family3|propext, Classical.choice, Quot.sound“, „TOTAL: STANDARD=139“, „SKELETON <3,2,5k+3> (D-01 to D-15): 0 with sorryAx, 14 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“.
+  - Zweitlauf B-016 46452438295, Job 141966274286, success (15:37:26–15:39:44 UTC).
+  - Zweitlauf 46452438723 (Job 141966277758) und Comparator 46452439616 (Job 141966281194) liefen beim Eintrag noch. Ergebnisse trägt die Schreibhand nach.
+  - Auf `bb9e76d`, `4abd236` und `db98026` liefen keine Workflows (keine Änderung unter `lean/` oder `.github/`).
+- **Nachgeführt:** Zeile B-037 in `pruefvermerke/README.md` und in der Tabelle in `STATUS.md` (auf `main` seit `2e1ca30`, Läufe wie oben, Nennung im Repo freigegeben, bei keinem Register eingereicht); Punkt 26 in `STATUS.md` um den Merge von Pull Request 314 ergänzt. Kein Statuswechsel.
