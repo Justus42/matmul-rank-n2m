@@ -1040,3 +1040,43 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
   - S12-15 `R328HauptDaten`, `R328HauptBuendel`, `R328Haupt` (L-24 bis L-27)
   - S12-16 `Upper3x2x8` (L-32)
 - Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 12, Runde 4 abgeschlossen, Vergabe Runde 5 (Schreibhand, aus der Meldung des Orchestrators, in Git und Actions nachgesehen)
+
+- **Geliefert**, alle an `stufe12`, laut Meldung je vom Thread selbst gemergt, je ohne Abweichung vom Wortlaut und ohne gemeldete Lücke (Zeiten aus Git, UTC; Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S12-16 `Upper3x2x8` (L-32) | 338 | `e2709fa` 17:59:29, `28f5841` 18:04:01 | `65a69ea` 18:09:01 |
+  | S12-12 `R328Fasern` (L-11, L-12, L-13, L-15) | 341 | `f691b52` 18:05:02 | `708a07e` 18:09:49 |
+  | S12-14 `R328Einschr`, `R328Buendel` (L-19 bis L-23) | 342 | `be3f047` 18:05:16 | `956c31f` 18:10:26 |
+  | S12-11 `R328Frame` (L-09, L-10) | 340 | `a1cfad9` 18:03:30, `8558520` 18:08:42, `ed272d9` 18:14:01 (Merge von `stufe12`) | `32ef5dd` 18:18:10 |
+  | S12-15 `R328HauptDaten`, `R328HauptBuendel`, `R328Haupt` (L-24 bis L-27) | 343 | `db7429c` 18:08:09, `94b173b` 18:12:54 (Merge von `stufe12`) | `0c43b16` 18:22:08 |
+  | S12-13 `R328Raeume` (L-14, L-16, L-17, L-18) | 339 | `c559c4a` 18:03:28, `1b07031` 18:08:00, `3e06b2e` 18:12:44 (Merge von `stufe12`), `6ed20a5` 18:18:11 | `c18e4b7` 18:22:22 |
+
+  Dateien: S12-16 `lean/YangBounds/Upper3x2x8.lean`, `lean/prosa/s12_16_bericht.md`, `lean/prosa/s12_16_erzeuger.py`. S12-12 `lean/YangBounds/R328Fasern.lean`, `lean/prosa/s12_12_bericht.md`. S12-14 `lean/YangBounds/R328Buendel.lean`, `lean/YangBounds/R328Einschr.lean`, `lean/prosa/s12_14_bericht.md`. S12-11 `lean/YangBounds/R328Frame.lean`, `lean/prosa/s12_11_bericht.md`. S12-15 `lean/YangBounds/R328Haupt.lean`, `lean/YangBounds/R328HauptBuendel.lean`, `lean/YangBounds/R328HauptDaten.lean`, `lean/prosa/s12_15_bericht.md`. S12-13 `lean/YangBounds/R328Raeume.lean`, `lean/prosa/s12_13_bericht.md`.
+- **Angaben aus den Meldungen:**
+  - S12-16: `decide` mit `+kernel` über ℤ, kein `native_decide`; der Erzeuger `lean/prosa/s12_16_erzeuger.py` gleicht die Lean-Tabellen mit `verfahren/3x2x8-r40-hk71.json` ab. Nicht lokal gebaut (lakecache.blob.core.windows.net und releases.lean-lang.org nicht erreichbar).
+  - S12-12: Push-Lauf auf `708a07e` abgebrochen (Job 142069069887, cancelled; von der Schreibhand nachgesehen).
+  - S12-14: Linter meldet `hs` in L-19 unbenutzt, im Wortlaut belassen.
+  - S12-11: kürzerer Weg für (5R.1) als im Bauplan. Offenlegung des Threads: `STATUS.md`, `LOG.md`, Abschnitt 8 des S12-10-Berichts und die Texte der Wegprüfung nicht gelesen; der maßgebliche Lauf steht nicht in seinem Bericht.
+  - S12-15: L-25 bis L-27 im Lauf seines Pull Requests noch mit `sorryAx`, allein aus L-14, L-16 bis L-18.
+  - S12-13: zusätzlicher Import `R328Fasern` in `R328Raeume`; Linter meldet `hs` in L-17 unbenutzt.
+- **Bau-Läufe der Pull Requests**, von der Schreibhand im Log nachgesehen (je success; Zeilen „R328|L-…|STANDARD|…“ und „SKELETON <3,2,8>“ des Axiom-Berichts):
+
+  | Auftrag | Lauf / Job | Kopf | Aussagen des Auftrags | SKELETON <3,2,8> |
+  |---|---|---|---|---|
+  | S12-16 | 46480220077 / 142065206018 | `28f5841` | L-32 `Upper3x2x8.rank_three_two_eight_le_40` STANDARD | 26 mit `sorryAx`, 10 ohne |
+  | S12-12 | 46480402141 / 142065856805 | `f691b52` | L-11 `fibers_YO`, L-12 `k2_eq_fiber`, L-13 `dsp_eq_prod`, L-15 `KOn_Om_le_Kpp` STANDARD | 23 mit, 13 ohne |
+  | S12-14 | 46480469934 / 142066088359 | `be3f047` | L-19 `chi_Z_le`, L-20 `chi_V0_le`, L-21 `pencil`, L-22 `fl_linear`, L-23 `key_zero` STANDARD | 22 mit, 14 ohne |
+  | S12-11 | 46482037851 / 142071667865 | `ed272d9` | L-09 `pair_b0`, L-10 `frame_b0` STANDARD | 15 mit, 21 ohne |
+  | S12-15 | 46482747227 / 142074141044 | `94b173b` | L-24 `haupt_data` STANDARD; `haupt_support`, `haupt_pencil`, `haupt` mit `sorryAx` | 16 mit, 20 ohne |
+  | S12-13 | 46482814734 / 142074382813 | `6ed20a5` | L-14 `Z_le_KOn_Om`, L-16 `KOn_Om_le_U_sup_Z`, L-17 `J30_eq_delta`, L-18 `f0N_eq_subP1` STANDARD | 11 mit, 25 ohne |
+
+  Im Lauf zu S12-13 (Kopf ohne S12-15) steht „'MatMulRank.rank_three_two_eight_eq_40' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]“. Kein Lauf zeigt bisher einen Kopf mit allen sechs Pull Requests; die Push-Läufe auf `708a07e`, `32ef5dd` und `0c43b16` sind abgebrochen, auf `956c31f` lief nur der Bau durch (46481377011, success), auf `c18e4b7` liefen Bau 46483561434, Zweitlauf 46483561363 und Comparator 46483561413 beim Eintrag noch.
+- **Nachtrag zu `c47bc26` (Runde 3):** Comparator 46477988869, Job 142057252032, success (17:51:46–18:04:12 UTC): „CHECKED COMMIT: c47bc268167475957485d9853d16524d34adc54b“, Paare 444, 327, fam, fam3 je „OK“ (`comparator328.json` noch nicht in der Schleife). Zweitlauf 46477988639, Job 142057250707, lief beim Eintrag noch (gestartet 17:51:50 UTC; Bau, `leanchecker` über alle Module und `#print axioms` success, `leanchecker --fresh` für vier Module ab 18:08:53 UTC, der vierte seit 18:24:06 UTC).
+- **Aussagen-Datei:** `lean/MatMulRank/Challenge328.lean` ist auf `stufe12` seit dem Abgleich unverändert. In Git nachgesehen: Der einzige Commit, der die Datei berührt, ist `ffc8f75` (S12-04); auf dem Kopf `c18e4b7` ist sie Blob `7357b0c532d934778809986ee59c3bee83213f1e`, wie bei `ffc8f75` und in `behauptungen/B-038.md`.
+- **Verbrauch Runde 4:** 6 Subagenten (S12-11 bis S12-16), keine Fremdmodell-Anfrage. Zusammen 4 Runden, 17 Subagenten, 2 von 3 Anfragen. Dauer aus Git: Vergabe 17:58 UTC bis zum ersten Commit der Runde (`c559c4a`, 18:03:28 UTC) etwa 5 Minuten, bis zum letzten Merge (`c18e4b7`, 18:22:22 UTC) etwa 24 Minuten.
+- **Vergabe Runde 5** (Orchestrator, 18:24 UTC): S12-17 Schlusslauf für 3×2×8 auf `stufe12` (Paar 328 in die Comparator-Schleife; Bau, Axiom-Bericht, Zweitlauf und Comparator auf einem Commit; Bericht `lean/prosa/s12_17_schlusslauf.md`), ein Subagent, keine Fremdmodell-Anfrage. Die dritte Fremdmodell-Anfrage (Sol, Aussagen-Abgleich des Endsatzes) ist laut Orchestrator bisher nicht gestellt; der Abgleich von `Challenge328.lean` durch S12-09 und Sol liegt aus Runde 2 vor.
+- **Vorbereitung `pruefvermerke/B-038.md`:** Vermerk zum Schlusslauf angelegt, Laufnummern und Feststellung des Orchestrators offen.
+- Kein Statuswechsel.
