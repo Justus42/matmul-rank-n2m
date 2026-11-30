@@ -224,8 +224,11 @@ FINAL_327 = [
 # lean/comparatorFamily.json (checked in comparator.yml, not by this script).
 # S11-05: the statement file for the family <3,2,5k+3> (MatMulRank/ChallengeFamily3.lean) has
 # the same kind of deliberate hole and is treated the same way.
+# S12-04: the statement file for <3,2,8> (MatMulRank/Challenge328.lean) has the same kind of
+# deliberate hole and is treated the same way.
 CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
-                   "MatMulRank/ChallengeFamily.lean", "MatMulRank/ChallengeFamily3.lean"]
+                   "MatMulRank/ChallengeFamily.lean", "MatMulRank/ChallengeFamily3.lean",
+                   "MatMulRank/Challenge328.lean"]
 # S8-07: the Solution module of the family statement and the check k = 1.
 SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327",
                     "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck",
