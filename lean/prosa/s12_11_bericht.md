@@ -45,7 +45,18 @@ Maßgeblich ist der Lauf in Actions (Abschnitt 4).
 
 ## 4. Lauf in GitHub Actions
 
-(wird nach dem Lauf ergänzt)
+Lauf auf dem Pull Request #340 (an `stufe12`), Kopf `a1cfad9` (Stand vor diesem Nachtrag des Berichts, gleiche Lean-Dateien): Workflow „Build lean/ and report axioms“, Lauf 46480145472, Job 142064940900, Ergebnis success.
+
+- `SORRY: 18 declaration(s) with 'declaration uses sorry' in the build log`
+- `SORRY: 18 'sorry' token(s) in the sources outside comments`
+- `TOTAL: SORRY=25, STANDARD=150`
+- `SKELETON <3,2,8> (L-01 to L-36): 25 with sorryAx, 11 without sorryAx (STANDARD), 0 OTHER or MISSING, of 36`
+- `[STANDARD] YangBounds.R328.pair_b0`, `AXIOM-RESULT|YangBounds.R328.pair_b0|propext, Classical.choice, Quot.sound`
+- `[STANDARD] YangBounds.R328.frame_b0`, `AXIOM-RESULT|YangBounds.R328.frame_b0|propext, Classical.choice, Quot.sound`
+- `[STANDARD] YangBounds.R328.b0_change` (unverändert)
+- die übrigen Summenzeilen unverändert: `<3,2,7>` 32 STANDARD, `<3,2,5k+2>` 25 STANDARD, `<3,2,5k+3>` 14 STANDARD.
+
+Gegenüber dem Gerüst (S12-10: 20 `sorry`, 27 mit `sorryAx`) fallen genau die beiden `sorry` von L-09 und L-10 weg.
 
 ## 5. Geänderte Dateien
 
