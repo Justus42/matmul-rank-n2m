@@ -202,6 +202,14 @@ MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_FAMILY3
 # Fam.kern_fam proved a second time from Satz (K), in Fam3Probe.lean.
 MAIN_THEOREMS += [("D-14: probe, statement of Fam.kern_fam from Satz (K) (Fam3Probe.lean)",
                    "YangBounds.Fam3.kern_fam_via_K")]
+# S12-06: stage 12, gate item 3, L-05 (E0) and L-06 (side case dim V_0 = 0 for <3,2,8>,
+# length 39), lean/prosa/s12_328_bauplan.md, Section 9.3.
+MAIN_THEOREMS += [
+    ("L-05: (E0), |Y| = 2 dim K' implies 3 dim f0(N) <= m, general m, r (R328E0.lean)",
+     "YangBounds.R328.e0"),
+    ("L-06: side case dim V_0 = 0 excluded for <3,2,8>, length 39 (R328E0.lean)",
+     "YangBounds.R328.nebenfall_V0"),
+]
 # S12-07: the gate statements L-07 (E1) and L-08 (side case |Y| = 29) of stage 12
 # (lean/prosa/s12_328_bauplan.md, Section 9.3), in R328E1.lean.
 MAIN_THEOREMS += [("L-07: (E1), general m, r (R328E1.lean)", "YangBounds.R328.e1"),
