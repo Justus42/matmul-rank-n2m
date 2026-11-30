@@ -1,0 +1,23 @@
+eta <= 0*d: offen bleibt etwas bei m = [8, 9, 10, 11, 14, 15, 16, 20, 21, 26]
+eta <= 1*d: offen bleibt etwas bei m = [8, 9, 10, 11, 14, 15, 16, 19, 20, 21, 25, 26, 31]
+eta <= 2*d: offen bleibt etwas bei m = [8, 9, 10, 11, 14, 15, 16, 19, 20, 21, 24, 25, 26, 30, 31, 36, 41, 46]
+ohne (M3), nur Lean-Werkzeuge, alles zu bei m = [7, 12, 13, 17, 18, 22, 23, 27, 28, 32, 33, 37, 38, 42, 43, 47, 48, 52, 53, 57, 58]
+plus zwei? m 12 r 59 Restfaelle 27 offen unter (M3): 37 [(6, 4, 8, 6), (7, 5, 7, 4), (7, 5, 7, 5), (8, 5, 7, 5)]
+plus zwei? m 17 r 83 Restfaelle 33 offen unter (M3): 34 [(10, 6, 11, 9), (11, 7, 10, 7), (11, 7, 10, 8), (12, 7, 10, 8)]
+plus zwei? m 22 r 107 Restfaelle 34 offen unter (M3): 26 [(14, 8, 14, 12), (15, 9, 13, 10), (15, 9, 13, 11), (16, 9, 13, 11)]
+plus zwei? m 27 r 131 Restfaelle 34 offen unter (M3): 15 [(18, 10, 17, 15), (19, 11, 16, 13), (19, 11, 16, 14), (20, 11, 16, 14)]
+plus zwei? m 32 r 155 Restfaelle 34 offen unter (M3): 8 [(22, 12, 20, 18), (23, 13, 19, 16), (24, 13, 19, 17), (25, 14, 18, 15)]
+plus zwei? m 37 r 179 Restfaelle 34 offen unter (M3): 2 [(28, 15, 22, 20), (30, 16, 21, 19)]
+plus zwei? m 42 r 203 Restfaelle 34 offen unter (M3): 0 []
+plus zwei? m 47 r 227 Restfaelle 34 offen unter (M3): 0 []
+plus zwei? m 52 r 251 Restfaelle 34 offen unter (M3): 0 []
+plus zwei? m 62 r 299 Restfaelle 34 offen unter (M3): 0 []
+plus zwei? m 72 r 347 Restfaelle 34 offen unter (M3): 0 []
+--- groesster Zuschlag ueber Yang, bei dem unter (M3) alles schliesst
+m 32 Yang 154 geschlossen bis Laenge 154 also Schranke 155 = Yang + 1 ; 5m = 160 ; 29m/6 = 154.7
+m 42 Yang 202 geschlossen bis Laenge 203 also Schranke 204 = Yang + 2 ; 5m = 210 ; 29m/6 = 203.0
+m 62 Yang 298 geschlossen bis Laenge 299 also Schranke 300 = Yang + 2 ; 5m = 310 ; 29m/6 = 299.7
+m 102 Yang 490 geschlossen bis Laenge 492 also Schranke 493 = Yang + 3 ; 5m = 510 ; 29m/6 = 493.0
+m 152 Yang 730 geschlossen bis Laenge 734 also Schranke 735 = Yang + 5 ; 5m = 760 ; 29m/6 = 734.7
+m 202 Yang 970 geschlossen bis Laenge 975 also Schranke 976 = Yang + 6 ; 5m = 1010 ; 29m/6 = 976.3
+m 302 Yang 1450 geschlossen bis Laenge 1458 also Schranke 1459 = Yang + 9 ; 5m = 1510 ; 29m/6 = 1459.7
