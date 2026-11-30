@@ -871,3 +871,15 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
 ## 30.11.2026 · Stufe 11, Nachtrag: Läufe auf dem Kopf von `stufe11` (Schreibhand)
 
 - Auf `76fdf7c` (Merge von Pull Request 310, Kopf von `stufe11`), von der Schreibhand in Actions nachgesehen: Bau 46419778989 success (bis 12:37 UTC), Comparator 46419778915 success (bis 12:46 UTC), Zweitlauf 46419779203 success (bis 13:14 UTC). Kein Statuswechsel.
+
+## 30.11.2026 · Freigabe von Justus zu B-037: Merge nach `main` und Nennung im Repo (Chat außerhalb des Projekts)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
+
+- **Freigabe:** Justus am 30.11.2026 um 15:06 MEZ, im Wortlaut „Freigabe erteilt“, auf die Bitte des Chats um Freigabe „für Merge und Nennung im Repo“. Sie betrifft die Punkte 25 und 26 aus `STATUS.md`. Kein Statuswechsel; den Status von B-037 hat der Orchestrator gesetzt (`pruefvermerke/B-037.md`).
+- **Vom Chat vorher nachgesehen** (Git und Actions, gegen 14:10 UTC): Kopf von `stufe11` ist `76fdf7c`; dort Bau 46419778989, Comparator 46419778915 und Zweitlauf 46419779203 je success. `stufe11` ändert gegenüber dem gemeinsamen Vorfahren `c194805` nur Dateien unter `lean/` und `.github/`; `main` hat dort seit `c194805` nichts geändert. Probe `git merge-tree` von `main` (`5ee4ced`) und `stufe11`: ohne Konflikt.
+- **Pull Request 313** (`stufe11` nach `main`) vom Chat angelegt. Den Merge macht Justus.
+- **Nennung im Repo**, eigener Pull Request des Chats an `main`: neue Datei `ergebnisse/schranke-familie-3.md` (englisch, nach dem Muster von `ergebnisse/schranke-familie.md`); in `README.md` der Statusabsatz, eine Zeile der Tabelle „Targets“ und der Abschnitt „⟨3,2,5k+3⟩ in Lean“. Die Dateien, auf die sie verweisen, liegen erst nach dem Merge von 313 auf `main`; deshalb zuerst 313. Zahlen, Laufnummern und Satznamen sind aus `pruefvermerke/B-037.md`, `lean/prosa/s11_familie3_bauplan.md` und den Lean-Dateien auf `stufe11` abgelesen. Kein Prüfer hat die beiden Texte gelesen.
+- **Nicht geändert:** `PROTOKOLL.md` (auch die Tabelle in Abschnitt 2 nicht), `CLAUDE.md`, `pruefvermerke/`, `behauptungen/`, alles unter `lean/` und `.github/`.
+- **Palomar:** keine Einreichung. Justus will dort nicht täglich einreichen. Vorschlag des Chats: B-037 später zusammen mit weiteren Sätzen in einem Eintrag einreichen; Palomars Regeln (CONTRIBUTING.md, Stand vom 26.11.2026, vom Chat gelesen) lassen mehrere Satznamen je Comparator-Konfiguration und Verweise auf frühere Einträge zu. Zeitpunkt und Zuschnitt entscheidet Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
