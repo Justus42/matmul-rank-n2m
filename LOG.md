@@ -609,3 +609,24 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
   S10-05 und S10-06 lesen einander nicht (Vorgabe von Justus); beide Aufträge haben bis auf Nummer und Dateinamen denselben Wortlaut.
 - **Auslegungen des Orchestrators:** „Wenn Frage 1 trägt“ liest er nach der Niederschrift und dem Prüfbericht als erfüllt genug, um Frage 2 zu vergeben; das ist kein Status. S10-05 und S10-06 sind normale Subagenten der Erkundung, keine unabhängigen Sucher im Sinn von Abschnitt 4 (die Stufe hat keinen); sie dürfen Protokoll und Vorarbeiten lesen.
 - Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 10, Runde 2 abgeschlossen, Vergabe Runde 3 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Geliefert** (Zeiten aus Git, UTC; Angaben zum Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S10-04 (Frage 2) | 273 | `eab3d67` 01:46:00, `be16e9c` 01:49:22 | `211908d` 01:49:38 |
+  | S10-07 (Frage 4) | 274 | `f842873` 01:45:05, `1f785dd` 01:48:25, `766b281` 01:50:49 | `ef53b42` 01:51:05 |
+  | S10-05 (Frage 3) | 275 | `a78ae20` 01:46:57, `adf880d` 01:50:25, `e3a26ea` 01:53:19 | `5dbf754` 01:53:35 |
+  | S10-06 (Frage 3, unabhängig) | 276 | `45460de` 01:51:08, `869af93` 01:54:12 | `6fdfd2a` 01:54:38 |
+
+  Alle Änderungen liegen unter `erkundung/` (Bericht und Belege im jeweiligen Unterordner). Nichts unter `lean/`, kein Workflow.
+- **S10-04** (`erkundung/s10-04-kurzer-weg.md`): Laut Thread bricht der kurze Weg an keiner Stelle; e = 0 kommt aus der Faserzählung von Satz G (F-16), nicht aus dem Restfall; gebraucht 20 Glieder, entfallen 4 (F-11, F-17, F-18, F-19), ersetzt 1 (F-20), in Lean fehlen 10 (N-1 bis N-10), erstes N-1. Gegenprobe k = 1 und Rechnung an drei gespeicherten Verfahren ohne Verstoß. Eingeblendet waren ihm der Index und die Einträge `hk-verfahren-a10` und `lean-upper-3x2x6`.
+- **S10-05** (`erkundung/s10-05-n4-laenge-6m1.md`): Schranke mit Z_2 folgt laut Thread, „δ_1(Z_2)“ nicht wohldefiniert; zusammen mit einer unteren Schranke ergibt sich Yangs Ungleichung (2), kein Restfall wird ausgeschlossen. Restfälle: 4 für m = 4, 7 für m = 5. (a) nur in (3;5,8) für m = 4 und (3;6,9), (4;6,9) für m = 5 erzwungen; (b) überall offen; (c) nirgends erzwungen. Gegenprobe m = 4: in keinem der 4 Restfälle Widerspruch.
+- **S10-06** (`erkundung/s10-06-n4-laenge-6m1.md`): Schranke stimmt laut Thread, braucht nur (SC), ergibt mit einer neuen unteren Schranke genau Yangs Gleichung (2); „δ_1(Z_2)“ nicht definiert. Restfälle 4 und 7. (a) genau bei rk H = m + 4, erzwungen in denselben drei Fällen; (b) nicht herleitbar; (c) weder hergeleitet noch ausgeschlossen. Gegenprobe m = 4: in keinem der vier Restfälle Widerspruch. Laut Orchestrator ist das der Befund, den das Protokoll für diesen Fall im Bericht verlangt.
+- **Unabhängigkeit zu Frage 3:** Beide Threads melden, den Bericht des anderen nicht gesehen zu haben. Aus Git, ohne Wertung: Der Bericht von S10-05 lag ab 01:53:35 UTC auf `main`, der Bericht-Commit von S10-06 folgt um 01:54:12 UTC; die Programme von S10-06 (`45460de`) sind von 01:51:08 UTC, vor diesem Merge.
+- **S10-07** (`erkundung/s10-07-rechnung.md`, Programmkopie und Ausgaben unter `erkundung/s10-07/`): 11 Verfahren (4 aus `verfahren/`, 7 aus S7-07, außerhalb des Repos von Perminov geladen, MIT, `f70078cd`, vor der Rechnung mit beiden Prüfprogrammen angenommen), exakt über ℚ. Beide Ungleichungen gelten überall, dim V_0 überall 0; e bei den sieben: 1, 0, 1, 0, 2, 0, 2. Muster bei den zehn Verfahren für ⟨3,2,m⟩ laut Bericht, beim einen für n = 4 nicht. Die Review-Anfrage an Justus hat GitHub abgelehnt (Pull Request unter seinem Konto geöffnet).
+- **Verbrauch Runde 2:** 4 Subagenten (S10-04 bis S10-07), keine Fremdmodell-Anfrage. Dauer aus Git: vom Merge von S10-03 (01:40:59 UTC, Ende Runde 1) bis zum letzten Merge der Runde (01:54:38 UTC) etwa 14 Minuten; erster Commit der Runde 01:45:05 UTC.
+- **Runde 3 vergeben** (Orchestrator, nach seiner Angabe etwa 01:56 UTC): S10-08, Einschätzung `erkundung/s10-einschaetzung.md` aus den sieben Berichten S10-01 bis S10-07 und dem letzten Eintrag in `lit/WACHE.md`. Die Empfehlungen sind nicht vorgegeben. Ein Subagent; die übrigen Plätze der Runde bleiben frei.
+- Nichts aus Stufe 10 hat einen Status über behauptet. Kein Statuswechsel.
