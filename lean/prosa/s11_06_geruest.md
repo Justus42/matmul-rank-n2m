@@ -63,4 +63,12 @@ Lean 4.36.0 aus dem GitHub-Release, Mathlib-Cache von `cache.mathlib.org` (9117 
 
 ## 4. Lauf in GitHub Actions
 
-Maßgeblich ist der Lauf auf dem Pull Request; Nummern und Summenzeile siehe unten.
+Pull Request 297 an `stufe11`. Workflow „Lean build (own project lean/)“, Lauf 46387372625, Job 141740985788 „Build lean/ and report axioms“, auf Commit `c871cdf` (Kopf vor diesem Nachtrag): `success`.
+
+- „Build completed successfully (4413 jobs).“
+- `sorry`-Warnungen außerhalb der Aussagen-Dateien genau in `lean/YangBounds/Fam3Frame.lean:29`, `Fam3Restfall.lean:35`, `Fam3J30.lean:29`, `Fam3Spaces.lean:34`, `Fam3Kpp.lean:32`.
+- Definitionsblock: „shared definitions and imports identical in all four statement files“.
+- Summenzeile des Axiom-Berichts, wörtlich: `SKELETON <3,2,5k+3> (D-01 to D-15): 10 with sorryAx, 4 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14`
+- Ohne `sorryAx`: D-01, D-02, D-03, D-04. Mit `sorryAx`: D-05 bis D-13 und D-15.
+
+Der Comparator-Workflow lief auf dem Pull Request nicht (seine Pfadfilter für Pull Requests nennen `comparatorFamily3.json` nicht, Workflows unverändert, siehe Abschnitt 2).
