@@ -1062,3 +1062,72 @@ openai/math: HEAD wie in S8-LW, damit keine neuen Commits, keine neuen Familien 
 ### Einschränkungen
 
 Keine Vollständigkeit garantiert. ECCC nicht gesichtet. Von Zenodo und MathOverflow nur die neuesten Treffer je Anfrage gesichtet. Palomar nur, was die Schnittstelle zum Stand `revision` 1660 liefert. Die arXiv-Liste für Montag, 30.11.2026, war bis 01:20 UTC nicht erschienen und ist nicht gesichtet.
+
+## 30.11.2026 (zu Beginn von Stufe 11)
+
+Auftrag S11-LW (Rolle Literaturwächter), Runde 1 der Stufe 11. Zeiten aus den Git-Zeitstempeln der Commits auf dem Zweig `claude/project-thread-p3jtrl` (Ausgangspunkt `c194805`, Protokoll 0.13). Das wörtliche Suchprotokoll steht in diesem Eintrag, weil der Auftrag nur `lit/WACHE.md` freigibt. Keine Subagenten, keine Fremdmodell-Anfrage. Nur lesende GET-Abfragen mit curl und git über den Proxy der Umgebung, ohne gesetzten User-Agent (keine geänderte Browser-Kennung, auch nicht bei ECCC oder mathnet.ru). Kein Formular, keine Anmeldung, keine Einreichung.
+
+Stichtag ist der letzte Eintrag dieser Datei (S10-LW, 30.11.2026, Abfragen von 00:35 bis 01:20 UTC). Vergleichsstand von dort: arXiv:2609.14393 v3 (12.10.2026), arXiv:2609.22054 v1 (18.09.2026), fallnlove/mm325_proof `759cf4a8`, openai/math `3344da59`, cs.CC-Tagesliste vom 26.11.2026 (die Liste vom 30.11.2026 war bis 01:20 UTC nicht erschienen), FMM-Lille Haupttabelle `Last-Modified` 29.11.2026 09:59:10 GMT mit 3487735 Byte, Register Palomar 1774 Einträge, `revision` 1660.
+
+Besonderer Blick nach dem Auftrag: alles, was untere Schranken für ⟨3,2,m⟩ oder das Ziel der Stufe 11 berührt, also 24k + 16 ≤ R(⟨3,2,5k+3⟩) für k ≥ 2 (m = 13, 18, 23, …), dazu ⟨3,2,8⟩ und Lean-Formalisierungen zum Tensorrang. Ein Fund des Ziels anderswo wäre Abbruchregel 3.
+
+### Suchprotokoll
+
+Alle Abfragen am 30.11.2026 ab 08:16 UTC.
+
+**1. arXiv:2609.14393 und arXiv:2609.22054, Versionslisten** (08:16 UTC)
+
+- `curl -s https://arxiv.org/abs/2609.14393` → 200. Submission history: „[v1] Sun, 13 Sep 2026 09:06:39 UTC (5 KB) [v2] Mon, 28 Sep 2026 08:46:13 UTC (7 KB) [v3] Mon, 12 Oct 2026 02:22:15 UTC (9 KB)“. Keine neue Fassung.
+- `curl -s https://arxiv.org/abs/2609.22054` → 200. Submission history: „[v1] Fri, 18 Sep 2026 17:46:25 UTC (8 KB)“. Keine neue Fassung.
+
+**2. cs.CC und arXiv-Suche** (08:16 bis 08:17 UTC)
+
+- `curl -s https://arxiv.org/list/cs.CC/new` → 200, Kopf „Showing new listings for Monday, 30 November 2026“ (New submissions 13, Cross submissions 11, Replacement submissions 11). Das ist die in S10-LW noch fehlende Liste. Alle 35 Titel gelesen. Zum Tensorrang oder zur Matrixmultiplikation nur:
+  - 2611.36285 „The Asymptotic Rank of the Five-Cycle Tensor“ (26.11.2026; cs.CC, math.AG, math.CO, math.MG, quant-ph): asymptotischer Rang von Graphtensoren, Fünfeck zwischen n⁴ und n^{25/6}. Asymptotik, nicht ⟨n,2,m⟩.
+  - 2611.37796 „Three-Block Bounds for the Asymptotic Rank of Weighted Graph Tensors“ (27.11.2026; cs.CC): asymptotischer Rangexponent gewichteter Graphtensoren, Schranke über rechteckige Matrixmultiplikation (Exponent). Asymptotik, nicht ⟨n,2,m⟩.
+  - 2602.20023v2 „Fast and simple multiplication of bounded twin-width matrices“ (Ersetzung vom 27.11.2026; cs.DS): Algorithmen für Matrizen beschränkter Twin-Width, kein Tensorrang.
+  - Sonst fachfremd (u. a. 2611.36181 „Rank Bounds for Half-Duplex Communication …“, Kommunikationskomplexität; 2611.36120 „Graphical stability conditions for sparse matrix spaces …“, Hurwitz-Stabilität). Zusammenfassungen dieser fünf über `https://export.arxiv.org/api/query?id_list=2611.36285,2611.37796,2602.20023,2611.36181,2611.36120&max_results=10` → 200 gelesen.
+- arXiv-API `https://export.arxiv.org/api/query?search_query=<q>&sortBy=<s>&sortOrder=descending&max_results=8` (alle 200):
+
+| q | sortBy | Gesamtzahl | neueste Treffer | Bewertung |
+|---|---|---|---|---|
+| `cat:cs.CC AND abs:"tensor rank"` | submittedDate | 56 | 2611.37796, 2611.36285, 2611.01055, 2609.18722, 2609.14393v3, 2609.06725v2, 2608.16649, 2608.10179 | neu nur 2611.37796 und 2611.36285 (s. o.) |
+| `cat:cs.CC AND abs:"matrix multiplication"` | submittedDate | 253 | 2611.37796, 2611.36285, 2611.34814, 2611.34664, 2611.09764, 2611.09716, 2611.07786, 2611.06608 | neu nur die beiden (s. o.) |
+| `cat:cs.CC AND abs:"lower bound" AND abs:"matrix multiplication"` | submittedDate | 91 | 2611.37796, 2611.34814, 2611.06608, 2611.02684, 2610.01639, 2609.06725v2, 2608.19092, 2606.08363 | neu nur 2611.37796 |
+| `abs:"tensor rank" AND abs:"matrix multiplication"` | submittedDate | 33 | 2611.37796, 2611.36285, 2609.18722, 2609.14393v3, 2609.06725v2, 2607.02241v2, 2605.21738v2, 2604.01386v2 | neu nur die beiden |
+| `abs:"matrix multiplication" AND abs:rank` | lastUpdatedDate | 328 | 2611.37796, 2611.36285, 2611.36027, 2611.34814, 2611.34664, 2611.31963, 2611.31869, 2611.31155 | neu 2611.36027 „Fisher-Rao Geodesic Attention …“ (cs.LG, über `id_list=2611.36027` → 200 gelesen), fachfremd |
+| `ti:"matrix multiplication"` | lastUpdatedDate | 660 | 2601.07508v3, 2609.39816v2, 2611.31937, 2602.21797v2, 2611.30275, 2405.06121v3, 2611.07622v2, 2610.42012v2 | wie S10-LW |
+| `abs:"Hopcroft" AND abs:"Kerr"` | lastUpdatedDate | 3 | 2609.14393v3, 2609.22054, 1209.2184 | wie S10-LW |
+| `abs:"bilinear complexity" AND abs:"lower bound"` | lastUpdatedDate | 4 | 2609.06725v2, 2603.07280v11, 2402.04134, 1003.4679 | wie S10-LW |
+| `au:Yang AND abs:"tensor rank"` | lastUpdatedDate | 19 | 2609.14393v3, 2609.18722, 2604.18785, 2601.01877, 2502.19578v3, 2411.14676, 2406.19995, 2305.06563v4 | wie S10-LW |
+| `abs:"substitution method" AND abs:"matrix multiplication"` | lastUpdatedDate | 5 | 2610.11823v3, 2209.11040, 1705.09652, 1608.07486, 1601.08229 | wie S10-LW |
+| `all:"3x2x8" OR all:"2x3x8" OR all:"3x8x2" OR all:"2x8x3"` | lastUpdatedDate | 0 | – | neu in dieser Wache |
+| `abs:"5k+3" AND abs:"matrix multiplication"` | lastUpdatedDate | 0 | – | neu in dieser Wache |
+| `abs:"tensor rank" AND abs:"Lean"` | lastUpdatedDate | 2 | 2609.18722, 2608.16649 | neu in dieser Wache; beide vor dem Stichtag |
+| `abs:"matrix multiplication" AND abs:"formal verification"` | lastUpdatedDate | 4 | 2605.08938v2, 2507.19010, 2301.04060, 1301.0040 | neu in dieser Wache; alle vor dem Stichtag |
+| `cat:cs.CC AND submittedDate:[202611260000 TO 202612010000]` | submittedDate | 22 | 2611.37796, 2611.37771, 2611.37642, 2611.37552, 2611.37549, 2611.37170, 2611.37024, 2611.36843 | die Einreichungen der Montagsliste (s. o.) |
+
+**3. Repos über git (nicht über die REST-API)** (08:17 UTC)
+
+| Befehl `git ls-remote https://github.com/<repo> HEAD` | Ergebnis | gegenüber S10-LW |
+|---|---|---|
+| fallnlove/mm325_proof | `759cf4a8524d4212e7832046204c90b9361ba2bb` | unverändert |
+| openai/math | `3344da59991ed94f9ba711217b29c1d760badfa6` | unverändert |
+| dronperminov/FastMatrixMultiplication | `f70078cd9d1674cbc9c27e71011d4d6dff771d40` | unverändert |
+| wcgbg/tensor-rank-lower-bound | `9db3d215267932ba3e8801a10655a2d538ed13d8` | unverändert |
+| mkauers/matrix-multiplication | `12c26b29a5458e173813911fb4f2c2865fba841e` | unverändert |
+| solven-eu/matmulcatalog | `aa0294a56cea2a869892ae33cfb0bbf820d77e21` | neu (vorher `b6f31a87`) |
+
+openai/math: HEAD wie in S10-LW, damit keine neuen Commits, keine neuen Familien in `CONTENTS.md` und keine neuen Verzeichnisse in `preprints/`. fallnlove/mm325_proof: keine neuen Commits.
+
+solven-eu/matmulcatalog (08:17 UTC): `git fetch --filter=blob:none https://github.com/solven-eu/matmulcatalog HEAD` in ein leeres Verzeichnis. Ein neuer Commit seit `b6f31a8`: `aa0294a` (30.11.2026 04:11:46 UTC, github-actions[bot], „Regenerate docs/*.json + upstream comparison reports“). `git diff --stat b6f31a8 aa0294a`: vier Dateien (`docs/catalog.json`, `docs/comparison/fmm-gap-report.md`, `references/fmm-cross-check.md`, `references/reference-comparison.md`), 83 Zeilen hinzu, 116 weg. Kein geänderter Dateiname enthält 2x3x, 3x2x, 2x4x oder 4x2x; im Diff von `docs/catalog.json` keine Zeile dazu. Die Berichte nennen neue Abstände zu FMM-Lille nur bei großen Formaten (⟨11,16,32⟩, ⟨11,18,22⟩, ⟨4,11,m⟩, ⟨8,22,32⟩ u. a.). Nichts zu ⟨n,2,m⟩.
+
+**4. FMM-Lille** (08:17 UTC)
+
+- `curl -s https://fmm.univ-lille.fr/` → 200, 3487678 Byte, `Last-Modified: Mon, 30 Nov 2026 07:38:35 GMT`. Gegenüber S10-LW geändert (vorher 29.11.2026 09:59:10 GMT, 3487735 Byte). Eine alte Fassung liegt mir nicht vor; die Änderung selbst habe ich nicht eingegrenzt. Die Abstände im Bericht von matmulcatalog (Punkt 3) deuten auf Änderungen bei großen Formaten.
+- Zeilen der Haupttabelle für ⟨2×3×m⟩, m = 3 bis 32, gelesen: bester Rang überall 5m (klassisch 6m). Quellen: m = 3, 4, 5 „Hopcroft and Kerr 1971“, sonst Summen oder Kronecker-Produkte daraus, z. B. 2x3x13 65 „⟨2×3×3:15⟩ + ⟨2×3×10:50⟩“, 2x3x18 90 „⟨1×1×2:2⟩ ⊗ ⟨1×1×3:3⟩ ⊗ ⟨2×3×3:15⟩“, 2x3x23 115 „⟨2×3×3:15⟩ + ⟨2×3×20:100⟩“, 2x3x8 40 „⟨1×1×2:2⟩ ⊗ ⟨2×3×4:20⟩“. Für m = 5k + 3 mit k ≥ 2 liegt die beste bekannte obere Schranke damit bei 5m = 25k + 15, über dem Zielwert 24k + 16 der Stufe 11; kein Verfahren mit weniger als 24k + 16.
+- Zeilen für ⟨2×4×m⟩, m = 4 bis 8, wie in S10-LW: 26, 32, 39, 45, 51.
+- `curl -s https://fmm.univ-lille.fr/2x3x7.html` → 200, 8754 Byte, `Last-Modified: Fri, 29 May 2026 18:30:16 GMT`, unverändert.
+- `curl -s https://fmm.univ-lille.fr/2x3x8.html` → 200, 4583 Byte, `Last-Modified: Fri, 29 May 2026 18:30:30 GMT`, wörtlich „Description of fast matrix multiplication algorithm: ⟨2×3×8:40⟩“, „The algorithm ⟨2×3×8:40⟩ is the (Kronecker) tensor product of ⟨2×3×4:20⟩ with ⟨1×1×2:2⟩“. Neu in dieser Wache.
+- `curl -s https://fmm.univ-lille.fr/2x3x12.html` → 200, 4215 Byte, `Last-Modified: Fri, 29 May 2026 18:30:59 GMT`, unverändert.
+- `curl -s https://fmm.univ-lille.fr/3x2x8.html` → 404 (236 Byte); der Katalog führt die Familie als 2x3xm.
