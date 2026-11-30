@@ -174,6 +174,18 @@ SKELETON_FAMILY = [
 _main_names = {name for _, name in MAIN_THEOREMS}
 MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_FAMILY
                   if name not in _main_names]
+# S11-04: one row per statement D-01 to D-04 of the stage-11 gate for the family <3,2,5k+3>
+# (lean/prosa/s11_familie3_bauplan.md, Sections 6.2 and 8.2; Satz (K) and its parts (K1), (K2),
+# (K3)). The summary line SKELETON <3,2,5k+3> counts the statements without sorryAx.
+SKELETON_FAMILY3 = [
+    ("D-01", "Glied 4: (K1), general m, r (Fam3K1.lean)", "YangBounds.Fam3.k1"),
+    ("D-02", "Glied 5: (K2), general m, r (Fam3K2.lean)", "YangBounds.Fam3.k2"),
+    ("D-03", "Glied 6: (K3), general m, r (Fam3K3.lean)", "YangBounds.Fam3.k3"),
+    ("D-04", "Satz (K), general m, r, composition (Fam3SatzK.lean)", "YangBounds.Fam3.satzK"),
+]
+_main_names = {name for _, name in MAIN_THEOREMS}
+MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_FAMILY3
+                  if name not in _main_names]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
@@ -389,6 +401,21 @@ def axiom_report(check_log: Path) -> None:
            f"{f_std} without (STANDARD), {f_bad} OTHER or MISSING", "",
            "| Statement | Result | Lean name |", "|---|---|---|"]
     md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in skf]
+    md += [""]
+    # S11-04: count for the statements D-01 to D-04 of the stage-11 gate for <3,2,5k+3>.
+    skg = [(g, name, by_name.get(name, "MISSING")) for g, _, name in SKELETON_FAMILY3]
+    g_sorry = sum(1 for _, _, st in skg if st == "SORRY")
+    g_std = sum(1 for _, _, st in skg if st == "STANDARD")
+    g_bad = len(skg) - g_sorry - g_std
+    print(f"SKELETON <3,2,5k+3> (D-01 to D-{len(skg):02d}): {g_sorry} with sorryAx, {g_std} without "
+          f"sorryAx (STANDARD), {g_bad} OTHER or MISSING, of {len(skg)}")
+    for g, name, st in skg:
+        print(f"  FAMILY3|{g}|{st}|{name}")
+    print("=" * 72)
+    md += [f"### Skeleton <3,2,5k+3>: {g_sorry} of {len(skg)} statements with `sorryAx`, "
+           f"{g_std} without (STANDARD), {g_bad} OTHER or MISSING", "",
+           "| Statement | Result | Lean name |", "|---|---|---|"]
+    md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in skg]
     md += [""]
     # S6-28: the final theorem of <3,2,7> and the theorems behind it, by name.
     by_row = {name: (status, axs) for _, name, status, axs, _ in rows}
