@@ -69,7 +69,13 @@ Lean 4.36.0 (Commit `611c117`) über das Archiv aus den GitHub-Releases von `lea
 
 ## 7. Ergebnis der Läufe
 
-(wird nach dem Lauf ergänzt)
+GitHub Actions, Workflow `lean-project.yml` (Job „Build lean/ and report axioms“) auf dem Kopf `ec3b494` des Pull Requests 294: Lauf 46387067779, Job 141740036291, Ergebnis success. Aus dem Protokoll des Jobs:
+
+- `SORRY: 0 declaration(s) with 'declaration uses sorry' in the build log` (die Warnungen zu `sorry` in den Aussagen-Dateien `MatMulRank/Challenge*.lean` sind dort vorgesehen und werden vom Bericht nicht gezählt)
+- `'YangBounds.Fam3.kern_fam_via_K' depends on axioms: [propext, Classical.choice, Quot.sound]`, Zeile `[STANDARD] YangBounds.Fam3.kern_fam_via_K`
+- `SKELETON <3,2,5k+2> (F-01 to F-25): 0 with sorryAx, 25 without sorryAx (STANDARD)` und `SKELETON <3,2,5k+3> (D-01 to D-04): 0 with sorryAx, 4 without sorryAx (STANDARD)`, wie vor der Änderung
+
+Der Bericht wurde danach nur um diesen Abschnitt ergänzt; der Lauf auf dem neuen Kopf steht im Pull Request.
 
 ## 8. Was die Probe zeigt
 
