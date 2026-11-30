@@ -916,3 +916,28 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
   - Zweitlauf 46452438723 (Job 141966277758) und Comparator 46452439616 (Job 141966281194) liefen beim Eintrag noch. Ergebnisse trägt die Schreibhand nach.
   - Auf `bb9e76d`, `4abd236` und `db98026` liefen keine Workflows (keine Änderung unter `lean/` oder `.github/`).
 - **Nachgeführt:** Zeile B-037 in `pruefvermerke/README.md` und in der Tabelle in `STATUS.md` (auf `main` seit `2e1ca30`, Läufe wie oben, Nennung im Repo freigegeben, bei keinem Register eingereicht); Punkt 26 in `STATUS.md` um den Merge von Pull Request 314 ergänzt. Kein Statuswechsel.
+
+## 30.11.2026 · Start Stufe 12 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Startnachricht von Justus** (Projektchat, 30.11.2026, 15:46:16 UTC), im Wortlaut: „Startnachricht Stufe 12. Protokoll 0.14 liegt auf main (Commit 4abd236), bitte zuerst lesen. Pull Request 313, 314 und 315 sind gemergt. Vor Runde 1 bitte nachführen: die Zeile zu B-037 in pruefvermerke/README.md und in der Tabelle von STATUS.md (liegt jetzt auf main, Merge 2e1ca30) und die Laufnummern von Bau, Zweitlauf und Comparator auf main. Dann Stufe 12 nach Abschnitt 3: Sammelzweig stufe12 anlegen, Runde 1 und 2 nur die sechs Punkte des Tors. Die Prosa unter erkundung/astra-erweiterung-4/ gilt nicht als gegeben. Der Subagent für die Gegenprobe mit dem Rechner sieht weder Bauplan noch Sols Antwort noch die Nachrechnung. Kein README, keine Ergebnisseite, keine Einreichung. Am Tor und am Ende bitte Bericht mit Verbrauch.“
+- **Vor Runde 1:** Zeile B-037 und Läufe auf `main` nachgeführt (Eintrag davor, Pull Request 316, Merge `47f56d7`).
+- **Durchsicht des Projektgedächtnisses** durch die Schreibhand vor der Vergabe der Gegenprobe: Index (geschrieben 15:47:47 UTC) und 19 Einzeleinträge ohne Fund, der nicht dorthin gehört; einziger Treffer der Suche „Existenz bewiesen“ in `lean-yang-bounds` (Stufe 1), der nach der Entscheidung des Orchestrators vom 30.11.2026 bleibt. Nichts zum Inhalt von Bauplan, Antwort von Sol oder Nachrechnung.
+- **Sammelzweig `stufe12`** aus `main` bei `47f56d7` angelegt (Schreibhand, 15:49 UTC). Aufnahme in die Workflows: Pull Request 317 an `stufe12` (Commit `01a19f3`; `stufe12` in den Push-Zweigen von `lean-project.yml`, `zweitlauf.yml`, `zweitlauf-b016.yml` und `comparator.yml`, eine Kommentarzeile in `zweitlauf.yml`), Merge `6977f77`, 15:50:00 UTC. Läufe auf `6977f77`: Bau 46454856391, Zweitlauf 46454856505, Comparator 46454856191, Zweitlauf B-016 46454859499 (liefen beim Eintrag).
+- **Plan des Orchestrators für Runde 1**, fünf Subagenten:
+  - S12-LW Literaturwache (`lit/WACHE.md`, an `main`).
+  - S12-01 Bauplan (`lean/prosa/s12_328_bauplan.md` und die Vorlage für die Wegprüfung von Glied 5, `lean/prosa/s12_wegpruefung_vorlage.md`, an `stufe12`).
+  - S12-02 Gegenprobe mit dem Rechner (`erkundung/s12-02-gegenprobe.md` mit Programmen in `erkundung/s12-02/`, an `main`).
+  - S12-03 Verfahren mit 40 Produkten (`verfahren/3x2x8-r40-hk71.json`, von beiden Prüfprogrammen bestätigt, Bericht `lean/prosa/s12_03_verfahren.md`, an `stufe12`).
+  - S12-04 Aussagen-Datei `lean/MatMulRank/Challenge328.lean` (an `stufe12`).
+- **Runde 2 (Vorschau des Orchestrators):** Punkt 3 des Tors in Lean, die Wegprüfung von Glied 5 (Prüfer und eine Anfrage an Astra), der Aussagen-Abgleich (Prüfer und eine Anfrage an Sol).
+- **Auslegungen des Orchestrators**, im Wortlaut:
+  - (a) „Die Literaturwache zählt als Platz der Runde 1, wie in Stufe 10 und 11.“
+  - (b) „Der Subagent der Gegenprobe ist kein unabhängiger Sucher und heißt nicht „blind“. Er liest nur `CLAUDE.md`, seinen Auftrag mit dem Wortlaut von (D1) bis (D4), (E0), (E1) aus dem Protokoll, die Definitionen (Abschnitt 1 von `lean/prosa/s11_wegpruefung_vorlage.md`, nur dieser Abschnitt) und `erkundung/s10-01/gegenprobe.py` samt den Verfahrensdateien, die es liest. Gesperrt sind für ihn Protokoll, STATUS, LOG, `pruefvermerke/`, `archiv/`, alles übrige unter `erkundung/` (vor allem `astra-erweiterung-4/`), alle `lean/prosa/s12_*` und der Zweig `stufe12`.“
+  - (c) „Die Wegprüfung von Glied 5 kommt in Runde 2, weil sie den Bauplan voraussetzt (das Protokoll erlaubt Runde 1 oder 2).“
+  - (d) „Abschnitt 11.4 von Protokoll 0.14 nennt beim Anhalten die Stufe 12 nicht in der Liste der Fertig-Kriterien; Abschnitt 3 sagt für Stufe 12 „In jedem Fall hält der Orchestrator an und berichtet“. Ich halte danach an. Das Protokoll ändert nur Justus; bitte als Punkt für ihn in STATUS.“ (In `STATUS.md` als Punkt 31.)
+- Justus verlangt Bericht mit Verbrauch am Tor und am Ende.
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 12: Abweichung beim Start-Eintrag (Schreibhand)
+
+- Beim Anlegen des Pull Requests für den Start-Eintrag war der Push des Eintrags abgelehnt worden, weil der Arbeitszweig der Schreibhand noch auf dem Workflow-Commit `01a19f3` stand. Der danach angelegte und von der Schreibhand gemergte Pull Request 318 an `main` brachte deshalb nicht den Eintrag, sondern `01a19f3` nach `main` (Merge `fc3e06e`). Folge: `stufe12` steht auch auf `main` in den Push-Zweigen der vier Workflows, inhaltsgleich mit `stufe12` bei `6977f77`. Nach Protokoll gehen Pull Requests, die Workflows ändern, an `stufe12`. Nicht rückgängig gemacht; ob zurückgenommen wird, entscheidet der Orchestrator. `lean/` auf `main` unverändert. Der Start-Eintrag kommt mit einem eigenen Pull Request.
