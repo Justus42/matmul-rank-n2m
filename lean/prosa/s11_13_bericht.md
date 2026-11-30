@@ -43,4 +43,11 @@ Lean 4.36.0 aus dem GitHub-Release (`github.com/leanprover/lean4/releases`, Arch
 
 ## 4. Lauf in GitHub Actions
 
-Wird nach dem Lauf nachgetragen.
+Pull Request 303 an `stufe11`. Workflow „Lean build (own project lean/)“, Lauf 46398843005, Job 141779727935 „Build lean/ and report axioms“, auf Commit `63f83e8` (Kopf vor diesem Nachtrag): `success`.
+
+- „Build completed successfully (4415 jobs).“
+- `sorry`-Warnungen außerhalb der Aussagen-Dateien nur in `Fam3Frame.lean:29`, `Fam3Restfall.lean:35`, `Fam3J30.lean:29`, `Fam3Spaces.lean:34`; keine in `Fam3Kpp.lean`.
+- Zeile zu D-09 im Axiom-Bericht, wörtlich: `FAMILY3|D-09|SORRY|YangBounds.Fam3.kpp_fam3` („depends on sorryAx (open proof)“), aus dem in Abschnitt 3 genannten Grund (D-08 offen).
+- Summenzeile, wörtlich: `SKELETON <3,2,5k+3> (D-01 to D-15): 10 with sorryAx, 4 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14`
+
+Vor dem Merge ist `stufe11` bei `4bf35e0` (Pull Request 302, S11-10) eingemischt; der Lauf auf dem neuen Kopf steht in der Meldung an den Orchestrator.
