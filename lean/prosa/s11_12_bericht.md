@@ -53,4 +53,6 @@ Pull Request 306 an `stufe11`. Workflow „Lean build (own project lean/)“, La
 
 ## 7. Nach dem Einmischen von `stufe11`
 
-Vor dem Merge habe ich `stufe11` bei `4bf35e0` (darin D-06 aus S11-10, Pull Request 302) eingemischt, ohne Konflikt. Lokal danach: Bau grün, `sorry`-Warnungen nur noch in `Fam3J30.lean:29`, `Fam3Frame.lean:29`, `Fam3Kpp.lean:32`; `#print axioms YangBounds.Fam3.spaces_fam3` zeigt weiter `sorryAx`, jetzt allein aus D-07. Der Lauf auf dem Kopf nach dem Einmischen steht in der Meldung an den Orchestrator.
+Vor dem Merge habe ich `stufe11` bei `4bf35e0` (darin D-06 aus S11-10, Pull Request 302) eingemischt, ohne Konflikt. Lokal danach: Bau grün, `sorry`-Warnungen nur noch in `Fam3J30.lean:29`, `Fam3Frame.lean:29`, `Fam3Kpp.lean:32`; `#print axioms YangBounds.Fam3.spaces_fam3` zeigt weiter `sorryAx`, jetzt allein aus D-07. Lauf in Actions auf `6168d6f` (Pull-Request-Lauf, gebaut gegen `stufe11` bei `b872d0b`, darin auch D-07 aus S11-11 und D-09 aus S11-13): Lauf 46400888320, Job 141786753674, `success`. `sorry`-Warnung außerhalb der Aussagen-Dateien nur noch in `Fam3Frame.lean:29`. `AXIOM-RESULT|YangBounds.Fam3.spaces_fam3|propext, Classical.choice, Quot.sound`, also **D-08 ohne `sorryAx`**. Summenzeile: `SKELETON <3,2,5k+3> (D-01 to D-15): 5 with sorryAx, 9 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14`.
+
+Danach `stufe11` bei `b872d0b` noch einmal eingemischt, ohne Konflikt; der Lauf auf dem Kopf danach steht in der Meldung an den Orchestrator.
