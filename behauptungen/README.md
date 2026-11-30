@@ -52,3 +52,4 @@ Eine Datei pro Behauptung, benannt `B-xxx.md`. Eine Behauptungsdatei enthält nu
 | B-034 | R(⟨4,2,4⟩) = 26 über jedem Körper, Lean `Gleich444.rank_four_two_four_eq_26`, Aussage der Palomar-Challenge (S5-17, Spur P) |
 | B-035 | R(⟨3,2,7⟩) = 35 über jedem Körper, Lean `MatMulRank.rank_three_two_seven_eq_35` zur Aussagen-Datei `Challenge327.lean` (Stufe 6, S6-01 bis S6-28) |
 | B-036 | 24k + 11 ≤ R(⟨3,2,5k+2⟩) über jedem Körper für k ≥ 1, Lean `MatMulRank.lower_bound_family` zur Aussagen-Datei `ChallengeFamily.lean` (Stufe 8, S8-01 bis S8-19, Zweig `stufe8`) |
+| B-037 | 24k + 16 ≤ R(⟨3,2,5k+3⟩) über jedem Körper für k ≥ 2, Lean `MatMulRank.lower_bound_family3` zur Aussagen-Datei `ChallengeFamily3.lean` (Stufe 11, Zweig `stufe11`) |
