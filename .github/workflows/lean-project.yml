@@ -83,14 +83,14 @@ jobs:
           # The manifest must stay untouched (no lake update).
           git diff --exit-code -- lake-manifest.json lakefile.toml lean-toolchain
 
-      - name: Shared definitions of all statement files and Solution are identical (S5-08, S9-04)
+      - name: Shared definitions of all statement files and Solution are identical (S5-08, S9-04, S11-05)
         run: |
           set -euo pipefail
           block() { sed -n '/^-- BEGIN SHARED DEFINITIONS/,/^-- END SHARED DEFINITIONS/p' "$1"; }
           hdr() { sed -n '1,/^@\[expose\] public section/p' "$1"; }
           ref=MatMulRank/Definitions.lean
           fail=0
-          for f in "$ref" MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean; do
+          for f in "$ref" MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean; do
             nb="$(grep -c '^-- BEGIN SHARED DEFINITIONS' "$f" || true)"
             ne="$(grep -c '^-- END SHARED DEFINITIONS' "$f" || true)"
             if [ "$nb" != 1 ] || [ "$ne" != 1 ]; then
@@ -98,7 +98,7 @@ jobs:
               fail=1
             fi
           done
-          for f in MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean; do
+          for f in MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean; do
             echo "== checking $f against $ref"
             if [ -z "$(block "$f")" ]; then
               echo "::error file=lean/$f::shared definitions block not found"
@@ -118,7 +118,7 @@ jobs:
             fi
           done
           [ "$fail" = 0 ]
-          echo "shared definitions and imports identical in all three statement files"
+          echo "shared definitions and imports identical in all four statement files"
 
       - name: Build libraries YangBounds and MatMulRank (all modules)
         run: |
