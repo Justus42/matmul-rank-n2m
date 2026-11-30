@@ -8,6 +8,11 @@ public import MatMulRank.Solution327
 public import YangBounds.FamEndsatz
 public import MatMulRank.SolutionFamily
 public import MatMulRank.FamilyCheck
+public import YangBounds.Fam3SatzK
+public import YangBounds.Fam3Endsatz
+public import MatMulRank.SolutionFamily3
+public import MatMulRank.Family3Check
+public import YangBounds.Fam3Probe
 
 @[expose] public section
 
@@ -154,3 +159,33 @@ uses) is still open; it is not an error. The authoritative report is the job `le
 #print axioms YangBounds.Fam.lower_bound_family -- F-23
 #print axioms MatMulRank.lower_bound_family -- F-24
 #print axioms MatMulRank.lower_bound_family_check_k_one -- F-25
+
+/-! S11-04: the statements D-01 to D-04 of the stage-11 gate for the family `⟨3,2,5k+3⟩`
+(`lean/prosa/s11_familie3_bauplan.md`, Sections 6.2 and 8.2). The authoritative report is the
+job `lean-project.yml` (summary line `SKELETON <3,2,5k+3>`). -/
+
+#print axioms YangBounds.Fam3.k1 -- D-01
+#print axioms YangBounds.Fam3.k2 -- D-02
+#print axioms YangBounds.Fam3.k3 -- D-03
+#print axioms YangBounds.Fam3.satzK -- D-04
+
+/-! S11-06: the statements D-05 to D-13 and D-15 of the stage-11 skeleton for the family
+`⟨3,2,5k+3⟩` (`lean/prosa/s11_familie3_bauplan.md`, Section 8.2; D-14 belongs to the probe, a
+separate task). `sorryAx` is expected for every statement whose proof (or the proof of a
+statement it uses) is still open; it is not an error. The authoritative report is the job
+`lean-project.yml` (summary line `SKELETON <3,2,5k+3>`). -/
+
+#print axioms YangBounds.Fam3.no_zero_forms_fam3 -- D-05
+#print axioms YangBounds.Fam3.restfall_fam3 -- D-06
+#print axioms YangBounds.Fam3.finrank_J30_add_rank_L -- D-07
+#print axioms YangBounds.Fam3.spaces_fam3 -- D-08
+#print axioms YangBounds.Fam3.kpp_fam3 -- D-09
+#print axioms YangBounds.Fam3.kern_fam3 -- D-10
+#print axioms YangBounds.Fam3.no_algorithm_family3 -- D-11
+#print axioms YangBounds.Fam3.lower_bound_family3 -- D-12
+#print axioms MatMulRank.lower_bound_family3 -- D-13
+#print axioms MatMulRank.lower_bound_family3_check_k_two -- D-15
+
+/-! S11-07: the probe D-14 (second proof of the statement of `Fam.kern_fam` from Satz (K)). -/
+
+#print axioms YangBounds.Fam3.kern_fam_via_K -- D-14

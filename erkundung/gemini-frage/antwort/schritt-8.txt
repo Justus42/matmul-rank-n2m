@@ -1,0 +1,483 @@
+Auswertung Stufe 10: Befund zu ⟨4,2,4⟩, neue Angriffe
+und Tiefenanalyse von Fall 2b (Schritte 1–4)
+Grundlage: Einschätzung S10-08 (Stufe 10) und Prüfdatei aus github.com/Justus42/matmul-
+rank-n2m. Kennzeichnungen: [bewiesen] (vollständiger Beweis im Dokument), [aus der Datei]
+(mit Stellenangabe), [vermutet].
+
+
+
+1. Bewertung des Befunds zu ⟨4,2,4⟩
+Nein, dem Befund zu ⟨4,2,4⟩ aus S10-08 wird nicht widersprochen. Beide unabhängigen
+Rechnungen (S10-05 und S10-06) treffen die mathematische Lage genau; der vorherige Weg
+über Z_2 scheitert an der Gegenprobe m = 4, r = 25 aus echten strukturellen Gründen [aus der
+Datei, S10-08 3.2 und 3.4].
+
+
+1.1 Nachprüfung der Kernungleichungen und der vier Restfälle [bewiesen]
+Für jedes Verfahren der Länge r für ⟨4,2,m⟩ mit (SC) gilt dim K′ = r − 4m, dim Q = q := r − 5m
+und dim J⁴_0 = 3m − rk L.
+
+
+   ●​ Untere Schranke für δ := dim K″ − 4m: Wie bei n = 3 liefert (a_i·b_k − a_k·b_i)·J ⊆ K″
+       zusammen mit Θ(j) = c_1·j_1 + c_2·j_2 + c_3·j_3 und Θ(J⁴_0) ∩ K′ = 0 (aus Brent (D)) die
+       direkte Summe K′ ⊕ Θ(J⁴_0) ⊆ K″, also:​
+       δ = dim K″ − 4m ≥ (r − 4m) + (3m − rk L) − 4m = q − rk L.
+   ●​ Obere Schranke aus (★)_4: Da Z_2 = f_0³(ker H) für Yangs schiefsymmetrische
+       Abbildung H : U³ → Q³ gilt, ist dim Z_2 = 3m − rk H. Einsetzen in dim K″ + 6m ≤ 4·dim K′
+       + dim Z_2 ergibt:​
+       δ ≤ 4(r − 4m) − 10m + (3m − rk H) = 4r − 23m − rk H.
+   ●​ Identität mit Yangs Ungleichung (2): Die Fensterbreite beträgt:​
+       (4r − 23m − rk H) − (r − 5m − rk L) = 3r − 18m + rk L − rk H = (rk L + 3q) − (3m + rk H).​
+       Sie ist algebraisch identisch zum Spielraum in Yangs Grundungleichung (2); als
+       Zahlenungleichung kann (★)_4 also tatsächlich keinen einzigen Restfall streichen.
+   ●​ Gegenprobe m = 4, r = 25 (q = 5, also 5 − rk L ≤ δ ≤ 8 − rk H) [aus der Datei, S10-08 3.2
+       und 3.4 / bewiesen]:
+           ○​   Fall 4-1 (3; 3, 6): δ = 2 erzwungen — Schritt (a) (δ = 0) ist falsch.
+           ○​   Fall 4-2 (3; 4, 7): δ = 1 erzwungen — Schritt (a) ist falsch.
+           ○​   Fall 4-3 (3; 5, 7): δ ∈ {0, 1} bleibt offen.
+           ○​   Fall 4-4 (3; 5, 8): δ = 0 erzwungen, dim J⁴_0 = 12 − 5 = 7. Hier gilt aber dim D_N
+                ≤ m − ρ = 1, sodass dim δ_1(D_N⁶) ≤ 6 < 7 = dim J⁴_0 ist — der n = 3-
+                Abschlussmechanismus scheitert rein an der Dimension. Außerdem erzwingt
+                dim D_N ≤ 1 unter (SN2) sofort V_0 = 0 (jedes v ∈ V_0 \ {0} erzeugte vier linear
+                unabhängige Vektoren v, a_1·v, a_2·v, a_3·v ∈ D_N), sodass auch ein gerichteter
+                Raum V_1(ℓ) ≠ 0 aus den Invarianten allein nicht folgt.
+   ●​ Warum δ ≥ 1 bei m = 4, 5 unknackbar bleibt: Für jedes ℓ = γ_1·a_1 + γ_2·a_2 + γ_3·a_3 ≠ 0
+       liefert das Filtrationsargument aus K-13 unter (SN2) zweimal hintereinander — für V_1(ℓ)
+        + ℓ·V_1(ℓ) ⊆ D_ℓ und D_ℓ + ℓ·D_ℓ ⊆ J — die Schranke dim V_1(ℓ) ≤ m − 2 (sofern V_1(ℓ) ≠
+        0). Für m = 4 und m = 5 gilt m − 2 ≤ 3 < 4 ≤ 4δ + 4η, sodass (A_4) + (B_4) bei δ ≥ 1
+        niemals einen Widerspruch erzeugen können. (Präzisionshinweis zu S10-08 2.3 und 3.3
+        (4), der am Befund für m = 4, 5 nichts ändert: Das Argument m − 2 ≤ 4δ für alle δ ≥ 1
+        schließt einen Widerspruch bei δ = 1, η = 0 streng genommen nur für m ≤ 6 pauschal
+        aus, nicht für beliebiges m ≥ 7.)
+    ●​ Korrektur einer früheren Schreibweise: Die Kurzschreibweise „δ_1(Z_2)" war tatsächlich
+        nicht wohldefiniert, da δ_1 auf J⁶ operiert und die kanonische Hebung von Z_2 ⊆ J³
+        gerade in ker δ_1 liegt [aus der Datei, S10-08 3.2].
+
+
+1.2 Warum die Analogie von n = 3 auf n = 4 prinzipiell bricht [bewiesen]
+    1.​ Auch bei n = 3 war (★)_3 nur der Spielraum von (G): Dort ist δ_max − δ_min = (3q − 2m
+        − rk H) − (q − rk L) = (rk L + 2q) − (2m + rk H), also ebenfalls exakt der Spielraum von
+        Yangs Grundungleichung. Bei ⟨3,2,5k+2⟩ ging das nur deshalb auf, weil Yangs
+        Restfallungleichungen gleichzeitig rk L = q und Gleichheit in (G) erzwangen. Bei ⟨4,2,m⟩
+        und r = 6m + 1 bleiben dagegen Restfälle mit rk L < q übrig, die δ ≥ 1 erzwingen.
+    2.​ Entkopplung von ker H und D_N ab n = 4: Für n = 3 liegt ker H = N direkt in U (Λ⁰),
+        sodass ker(δ|_{J³}) = f_0(N) unmittelbar die Eingabe für δ(f_0(N)³) ⊆ J³_0 liefert. Für n
+        = 4 liegt ker H ≅ Z_2 hingegen in J³ (Λ² K³ ⊗ J) statt in D_N ⊆ J: dim Z_2 kann groß
+        sein (2m − 4), während dim D_N ≤ 1 bleibt — damit reißt die Brücke von (★)_4 zum
+        Modulabschluss von K″ ab.
+
+
+
+2. Neue Angriffe für eine neue untere Schranke (Rangfolge)
+
+2.1 Kandidat 1 (Rang 1): ⟨3,2,5k+3⟩ (k ≥ 3) über das Stufenlemma ohne η
+
+Ein neues Stufenlemma eliminiert η
+Der bisherige Hauptblocker bei ⟨3,2,5k+3⟩ (Fall 2b) war der globale Moduldefekt η = dim(M /
+K″). Unter der Zusatzbedingung K′ = J·P_1 (die in Fall 2b gilt) lässt sich η durch die erste
+Stufenhöhe η_1 := dim(K″·P_1) − dim K″ und d_1 := dim(K′ ∩ K^Ω) ersetzen — und zwar ohne
+(FE) und ohne (SN2).
+
+
+Stufenlemma [bewiesen]. Sei K ein Körper, m ≥ 1, r ≥ 0 und V ein Verfahren der Länge r für
+⟨3,2,m⟩ über K mit (SC) und K′ = J + a_1·J + a_2·J. Setze δ := dim K″ − 3m, η_1 := dim(K″ + a_1·K″
++ a_2·K″) − dim K″, d_1 := dim(K′ ∩ K^Ω) und V_1 := {v ∈ J : a_1·v ∈ J, a_1²·v ∈ J} (insbesondere
+V_0 ⊆ V_1). Dann gilt:​
+dim V_1 ≤ 2(δ + η_1 + d_1).
+
+
+Beweis [bewiesen]:
+
+
+    1.​ Nach Teil E, 0-d (i) der Prüfdatei gilt allein unter (SC) K^r = K″ + b_0·K′. Die lineare
+        Abbildung ψ : K′ → K^r / K″, u ↦ [b_0·u], ist daher surjektiv; wegen dim K′ = r − 3m und
+        dim(K^r / K″) = r − (3m + δ) = dim K′ − δ gilt dim ker ψ = δ.
+    2.​ Für U_1 := {u ∈ K′ : b_0·u ∈ K″·P_1} = ψ⁻¹(K″·P_1 / K″) folgt daraus dim U_1 = δ + η_1.
+   3.​ Sei D_1 := {(u, t) ∈ U_1 × K′ : (b_0·u − t)|_Y = 0}. Die erste Projektion D_1 → U_1 hat Kern
+       {(0, t) : t ∈ K′, t|_Y = 0} ≅ K′ ∩ K^Ω der Dimension d_1, also gilt dim D_1 ≤ δ + η_1 + d_1.​
+       |---|u(h) := π(a_1·h) − a_1·π(h) + c_1·h ∈ K′ und t(h) := b_0·π(a_1·h) − b_1·π(h) ∈ K′, die
+       b_0·u(h) − t(h) = c_1·(π(h) + b_0·h) erfüllen. Mit π(h) = b_0·h + κ(h) gilt π(h) + b_0·h =
+       2·π(h) − κ(h), also in jeder Charakteristik:​
+       b_0·u(h) = t(h) + 2·c_1·π(h) − c_1·κ(h).​
+       Hier liegt t(h) ∈ K′ ⊆ K″, und wegen Brent (B) liegt c_1·π(h) = b_1·π(h) − a_1·(b_0·π(h)) ∈
+       K′ + a_1·K′ ⊆ K″. Da κ(h) ∈ K′ = J + a_1·J + a_2·J gilt, gibt es w_0, w_1, w_2 ∈ J mit κ(h)
+       = w_0 + a_1·w_1 + a_2·w_2; wegen c_1·J = ω_01·J ⊆ K″ liegt c_1·κ(h) = c_1·w_0 + a_1·
+       (c_1·w_1) + a_2·(c_1·w_2) in K″·P_1. Folglich gilt b_0·u(h) ∈ K″·P_1, also u(h) ∈ U_1 und
+       (u(h), t(h)) ∈ D_1.
+   4.​ Für jedes v ∈ V_1 liegen F(v) := (u(v), t(v)) und F(a_1·v) in D_1. Wie in der Verschärfung
+       von Teil A gilt c_1²·v = H_1(F(v)) − G(F(a_1·v)) ∈ H_1(D_1) + G(D_1) mit G(u, t) = b_0·u − t
+       und H_1(u, t) = b_1·u − a_1·t, und v ↦ c_1²·v ist auf V_1 injektiv. Es folgt dim V_1 ≤ 2·dim D_1
+       ≤ 2(δ + η_1 + d_1). ■
+
+
+Wirkung auf ⟨3,2,5k+3⟩, r = 24k + 15 (k ≥ 3) [bewiesen]:
+
+
+   ●​ Die Restfälle 1 und 2a sind für alle k ≥ 2 bereits durch (★), Teil B (e ≤ 2δ + 2η) und Teil
+       A (dim V_0 ≤ 2e) ausgeschlossen.
+   ●​ Im einzigen verbleibenden Fall 2b gelten K′ = J·P_1, δ = 0, dim V_0 = 3k − 2 und K″ = G
+       ⊕ K·x* mit a_1·G, a_2·G ⊆ K″. Folglich ist K″·P_1 = K″ + K·a_1·x* + K·a_2·x*, also η_1 ≤ 2.
+   ●​ Das Stufenlemma erzwingt ohne jede Annahme über η:​
+       3k − 2 = dim V_0 ≤ 2(0 + 2 + d_1) = 4 + 2·d_1 ⇒ d_1 = dim(K′ ∩ K^Ω) ≥ ⌈(3k − 6)/2⌉.​
+       Insbesondere widerlegt das ein Zahltupel mit d_1 = 0 für alle k ≥ 3 und reduziert die
+       gesamte Restklasse auf eine obere Schranke für d_1 = dim(K′ ∩ K^Ω).
+
+Zielaussage und erstes neu zu beweisendes Lemma
+   ●​ Zielaussage [vermutet]: Für jeden Körper K und jede natürliche Zahl k ≥ 3 gilt:​
+       24k + 16 ≤ R_K(⟨3,2,5k+3⟩).​
+       (Hebt Yangs Schranke für m = 18, 23, 28, … über jedem Körper um 1 an.)
+   ●​ Erstes neu zu beweisendes Lemma [vermutet]: Sei K ein Körper, k ≥ 3 eine natürliche
+       Zahl und V ein Verfahren der Länge r = 24k + 15 für ⟨3,2,5k+3⟩ über K mit (SC), (SN2)
+       und (FE), das die Bedingungen von Fall 2b erfüllt (rk L = dim Q = 4k + 3, rk H = 2k + 3,
+       dim N = 3k, dim V_0 = 3k − 2, dim K″ = 15k + 9, also K^r = K″ ⊕ b_0·K′, K′ = J·P_1, K″ =
+       K′ ⊕ Θ(J³_0) = G ⊕ K·x* mit η_1 ≤ 2). Dann gilt für d_1 := dim(K′ ∩ K^Ω):​
+       2·d_1 < 3k − 6​
+       (insbesondere genügt d_1 = 0, also K′ ∩ K^Ω = {0}, oder jede feste Schranke d_1 ≤ C für
+       hinreichend großes k).​
+       Zusammen mit dem Stufenlemma liefert dies sofort 3k − 2 ≤ 4 + 2·d_1 < 3k − 2, also
+       den Widerspruch für Fall 2b, und über den Rahmen die Zielaussage [bewiesen].
+
+Gegenproben vor einem Beweisversuch
+   ●​ Gegenprobe an 3×2×7, Länge 34 (bekannt unmöglich) [bewiesen]: Dort gilt K′ = J·P_1, δ
+       = 0 und η_1 = 0. Das Stufenlemma erzwingt 1 = dim V_0 ≤ 2·d_1, also d_1 ≥ 1, während
+       (FE) dort wegen η = 0 genau e = 0 und somit d_1 = 0 gibt (Widerspruch). Der
+       Mechanismus stimmt mit 3×2×7 überein, testet aber η_1 ∈ {1, 2} nicht.
+   ●​ Gegenprobe an bekannten Verfahren der Länge 5m und an 4×2×4, Länge 26 [aus der
+       Datei / bewiesen]: In allen zehn untersuchten Verfahren der Länge 5m (auch den vier
+       abweichenden mit e = δ ∈ {1, 2}) gilt K′ = J·P_1 und d_1 = 0 (da K″ = K′ ⊕ K^Ω); ebenso
+       in 4x2x4-r26-s001 (wegen e = 0 und 2·d_1 ≤ e unter (FE)).
+   ●​ Scharfe Widerlegungsprobe [bewiesen / vermutet]: Das 6m-Verfahren aus Teil B (d_1 =
+       3m, δ = 2m, η_1 = m) und die direkte Summe V_1 ⊕ V_2(c) bei Länge 5m + 1 (d_1 = 3, δ
+       = 2, η_1 = 1) erfüllen (SC), (SN2), (FE) und K′ = J·P_1, haben aber d_1 > 0, weil dort δ > 0
+       ist. Ein Beweisversuch für d_1 muss daher zwingend δ = 0 (K^r = K″ ⊕ b_0·K′) und/oder
+       η_1 ≤ 2 nutzen. Vor Beweisarbeit sollte rechnerisch über 𝔽_p (analog zu S10-03 Anhang
+       B) an Verfahren beliebiger Länge r für ⟨3,2,m⟩ mit (SC), (SN2), (FE), K′ = J·P_1, δ = 0 und
+       η_1 ∈ {1, 2} geprüft werden, ob dort d_1 > 0 (oder wachsendes d_1) auftritt.
+
+
+2.2 Kandidat 2 (Rang 2): Exakter Rang R_K(⟨3,2,8⟩) = 40 über zwei neue
+Verschärfungen von Teil A
+
+Zwei neue Sätze unter (SC) allein
+Satz 1 (f_0(N)-Syzygiensatz bei e = 0) [bewiesen]. Sei K ein Körper, m ≥ 1, r ≥ 0 und V ein
+Verfahren der Länge r für ⟨3,2,m⟩ über K mit (SC) und e = 2·dim K′ − |Y| = 0. Dann gilt J³_0 ∩
+f_0(N)³ = {0}, gleichwertig dim(f_0(N) + a_1·f_0(N) + a_2·f_0(N)) = 3·dim f_0(N), und
+insbesondere:​
+3·dim f_0(N) ≤ m.​
+(Verallgemeinerung für beliebiges e: dim(J³_0 ∩ f_0(N)³) ≤ 6e, also 3·dim f_0(N) − m ≤ 6e;
+analog für ⟨n,2,m⟩ bei e_n = 0: n·dim D_N ≤ m.)
+
+
+Beweis [bewiesen]:
+
+
+   1.​ Nach Teil A, Schritt 1 gilt unter (SC) dim D = 2·dim K′ − |Y| = e = 0, also D = {(0, 0)}.
+   2.​ Nach Teil A, Schritt 2 (für i = 1 und symmetrisch für i = 2) liegen für jedes h ∈ f_0(N) die
+       Paare (u_i(h), t_i(h)) mit u_i(h) := π(a_i·h) − a_i·π(h) + c_i·h und t_i(h) := b_0·π(a_i·h) −
+       b_i·π(h) in D = {(0, 0)}. Damit gilt für alle h ∈ f_0(N) und i ∈ {1, 2}:​
+       u_i(h) = 0 und c_i·(π(h) + b_0·h) = b_0·u_i(h) − t_i(h) = 0.
+   3.​ Sei j = (h_0, h_1, h_2) ∈ J³_0 ∩ f_0(N)³, also h_0 + a_1·h_1 + a_2·h_2 = 0. Addition von
+       u_1(h_1) = 0 und u_2(h_2) = 0 ergibt mit π(a_1·h_1 + a_2·h_2) = −π(h_0) und Θ(j) = c_1·h_1
+       + c_2·h_2:​
+       Θ(j) = π(h_0) + a_1·π(h_1) + a_2·π(h_2).
+   4.​ Auswertung an jedem Index t ∈ {1, …, r}:
+          ○​ Für t ∈ Y gilt c_1(t) = c_2(t) = 0, also Θ(j)(t) = 0.
+          ○​ Für t ∈ Ω gilt (c_1(t), c_2(t)) ≠ (0, 0). Aus c_i(t)·(π(h_k)(t) + b_0(t)·h_k(t)) = 0 (i =
+                 1, 2) folgt im Körper K somit π(h_k)(t) = −b_0(t)·h_k(t) für k = 0, 1, 2, und
+                 Einsetzen gibt Θ(j)(t) = −b_0(t)·(h_0(t) + a_1(t)·h_1(t) + a_2(t)·h_2(t)) = 0.
+   5.​ Also gilt Θ(j) = 0 in K^r. Da Θ auf J³_0 injektiv ist, folgt j = 0. Damit ist die
+       Multiplikationsabbildung f_0(N)³ → J, (h_0, h_1, h_2) ↦ h_0 + a_1·h_1 + a_2·h_2, injektiv,
+       was 3·dim f_0(N) ≤ dim J = m ergibt. ■​
+        (Für die allgemeine e-Fassung ist Ψ : J³_0 ∩ f_0(N)³ → K^r × K^r, j ↦ (c_1·Θ(j), c_2·Θ(j)),
+        nach Schritt 4–5 injektiv, und aus Θ(j) = π(h_0) + a_1·π(h_1) + a_2·π(h_2) − u_1(h_1) −
+        u_2(h_2) samt Addition von c_i·b_0·(h_0 + a_1·h_1 + a_2·h_2) = 0 folgt Ψ(j) ∈ L_1(D) + …
+        + L_6(D) mit sechs festen linearen Abbildungen L_ν : D → K^r × K^r, also dim(J³_0 ∩
+        f_0(N)³) ≤ 6e [bewiesen].)
+
+
+Satz 2 (Verschärfung von Teil A auf 2e − 1) [bewiesen]. Sei K ein Körper, m ≥ 1, r ≥ 0 und V ein
+Verfahren der Länge r für ⟨3,2,m⟩ über K mit (SC) und e ≥ 1. Dann gilt:​
+dim V_0 ≤ 2e − 1.​
+Insbesondere folgt aus e = 1 bereits dim V_0 ≤ 1.
+
+
+Beweis [bewiesen]:​
+Sei E := G(D) = {b_0·u − t : (u, t) ∈ D} (dim E ≤ dim D = e). Angenommen dim V_0 ≥ 2e.
+
+
+    ●​ Ist E = {0}, so liefert Teil A, Schritt 3 für jedes v ∈ V_0 bereits c_1²·v = c_1·u_1(v) ∈
+        c_1·pr_1(D), also dim V_0 ≤ e < 2e, Widerspruch.
+    ●​ Ist E ≠ {0}, wähle x ∈ E \ {0} und z_0 mit x(z_0) ≠ 0. Wegen E ⊆ K^Ω ist z_0 ∈ Ω, also
+        (c_1(z_0), c_2(z_0)) ≠ (0, 0). Setze λ* := (c_2(z_0), −c_1(z_0)) ≠ (0, 0), ℓ := λ*_1·a_1 +
+        λ*_2·a_2, c_ℓ := λ*_1·c_1 + λ*_2·c_2 und F_ℓ := λ*_1·F_1 + λ*_2·F_2 : f_0(N) → D. Dann gilt
+        c_ℓ(z_0) = 0, G(F_ℓ(h)) = c_ℓ·(π(h) + b_0·h) und für alle v ∈ V_0 (da v, ℓ·v ∈ f_0(N)):​
+        c_ℓ²·v = c_ℓ·u_ℓ(v) + ℓ·G(F_ℓ(v)) − G(F_ℓ(ℓ·v)).​
+        Wie in Teil A, Schritt 4 ist c_ℓ· (und damit c_ℓ²·) auf f_0(N) injektiv, weil (ℓ·h, −λ*_1·h,
+        −λ*2·h) ∈ J³_0 das Θ-Bild −c_ℓ·h hat. Für W_0 := ker(F_ℓ|{V_0}) gilt dim W_0 ≥ dim V_0
+        − dim D ≥ e. Für jedes v ∈ W_0 folgt c_ℓ²·v = −G(F_ℓ(ℓ·v)) ∈ E, und wegen c_ℓ(z_0) = 0
+        liegt c_ℓ²·W_0 im echten Unterraum E_0 := {y ∈ E : y(z_0) = 0} der Dimension dim E − 1
+        ≤ e − 1. Die Injektivität von c_ℓ²· liefert e ≤ dim W_0 ≤ e − 1, Widerspruch. ■
+
+Neuer Stand bei ⟨3,2,8⟩, Länge 39 [bewiesen]
+Über jedem Körper gilt 39 ≤ R_K(⟨3,2,8⟩) ≤ 40 (Yang und Hopcroft–Kerr). Die drei Yang-
+Restfälle für m = 8, r = 39 (q = 7, dim K′ = 15, 3m = 24) aus Teil D, 5.1 reduzieren sich durch Satz
+1 und Satz 2 wie folgt:
+
+
+    ●​ Fall 2a (7, 5, 3, 3, 0) — vollständig ausgeschlossen: Hier gilt δ = γ = 0 und dim(K″/G) =
+        0, also η = 0 und unter (FE) e = 0. Satz 1 ergibt 3·dim f_0(N) = 9 ≤ 8, Widerspruch.
+    ●​ Fall 1 (6, 4, 4, 2, 2) — auf den starren Einzelfall e = 2 verengt: Hier gilt γ = 1, δ = 1 (dim
+        K″ = 25), dim(K″/G) = 0 ⇒ η = 0 (K″ = K′ ⊕ Θ(J³_0) ist ein 𝒜-Modul), J³_0 = δ(f_0(N)³),
+        f_0(N) = V_0·P_1 (dim V_0 = 2) und v·P_2 ⊆ J, v·P_3 ⊆ K′ für alle v ∈ V_0. Unter (FE) gilt
+        e ≤ 2δ = 2, und wegen |Ω| ≥ dim J³_0 = 10 folgt e = |Ω| − 9 ≥ 1. Satz 2 schließt e = 1
+        sofort aus (2 ≤ 1, Widerspruch). Es bleibt nur e = 2 mit extrem starrer Geometrie: |Ω| =
+        11, |Y| = 28, K^Ω ⊆ K″, dim(K″|_Y) = 14, also |Y| = 2·dim(K″|_Y) (die Operatoren τ, ν aus
+        K-36 existieren global auf K″|_Y), K′|_Y = K″|_Y und K′ ∩ K^Ω = K·x_0 (x_0 ≠ 0). Über
+        K-37 folgt zunächst |supp(x_0)| ≥ 10 und über das faserlokale Argument aus Abschnitt
+        3.3 sogar, dass alle 11 Ω-Fasern einelementig sind und x_0 auf ganz Ω nirgends
+        verschwindet.
+   ●​ Fall 2b (7, 5, 3, 3, 1) — offen (aber mit eindeutigem w): Hier gilt δ = 0, dim(K″/G) = 1, K′ =
+       J·P_1, dim V_0 = 1, also ein eindeutiger Vektor w mit f_0(N) = w·P_1 und w·P_2 ⊆ J (wie
+       bei 3×2×7, nur mit dim J = 8 und η_1 ∈ {1, 2}).
+
+Zielaussage, erstes neu zu beweisendes Lemma und Gegenproben
+   ●​ Zielaussage [vermutet]: Für jeden Körper K gilt R_K(⟨3,2,8⟩) = 40. (Nach Abschluss von
+       Fall 1 bleibt für die volle Zielaussage noch Fall 2b bei m = 8, r = 39; Fall 1 ist das
+       sauberste erste Lemma, weil dort η = 0 bereits bewiesen ist.)
+   ●​ Erstes neu zu beweisendes Lemma [vermutet]: Sei K ein Körper und V ein Verfahren
+       der Länge r = 39 für ⟨3,2,8⟩ über K mit (SC), (SN2) und (FE), das die Bedingungen von
+       Fall 1 mit e = 2 erfüllt (rk L = 6, rk H = 4, dim N = 4, dim V_0 = 2, dim K″ = 25, K″ = K′ ⊕
+       Θ(J³_0) ist ein 𝒜-Modul, |Ω| = 11, |Y| = 28 = 2·dim(K″|_Y), K′ ∩ K^Ω = K·x_0 mit 11
+       einelementigen Ω-Fasern und x_0(z) ≠ 0 für alle z ∈ Ω). Dann existiert kein solches
+       Verfahren (Widerspruch).
+   ●​ Gegenproben:
+         ○​ Gegenprobe 3×2×7, Länge 34 [bewiesen]: Satz 1 liefert wegen e = 0 sofort
+               3·dim f_0(N) = 9 ≤ 7 (Widerspruch) — und damit zugleich einen noch kürzeren
+               Zweitbeweis für die gesamte Familie m = 5k + 2, r = 24k + 10 (9k ≤ 5k + 2 falsch
+               für alle k ≥ 1), der nicht einmal V_0 im Schlussschritt benutzt.
+           ○​ Gegenprobe an bekannten 5m-Verfahren und Testdaten [aus der Datei /
+               bewiesen]: Alle bekannten 5m-Verfahren mit e = 0 erfüllen Satz 1 (m3 Vgl.: 3 ≤
+               3 exakt scharf; 3x2x5-r25-hk71: 3 ≤ 5; 3x2x6-r30-hk71: 0 ≤ 6; m7 Vgl.: 3 ≤ 7;
+               m10 Vgl.: 9 ≤ 10). Satz 2 ist in allen 17 450 Testverfahren aus S10-03 Anhang B
+               erfüllt (maximaler Quotient dim V_0 / 2e = 1/8). In den abweichenden 5m-
+               Verfahren mit e = 2 (m10 abw., m13 abw.) gilt δ = 2, d_1 = 0, dim V_0 = 0, also ein
+               anderes Regime.
+           ○​ Scharfe Widerlegungsprobe [vermutet]: Über kleinen endlichen Körpern 𝔽_p
+               (wie S10-03 Anhang B) an Verfahren beliebiger Länge r für ⟨3,2,m⟩ prüfen, ob
+               die Kombination (SC), (SN2), (FE), η = 0, δ = 1, e = 2 (also d_1 = 1 und |Y| =
+               2·dim(K″|_Y)) und dim V_0 ≥ 2 realisierbar ist.
+
+
+2.3 Abgrenzung: Kein dritter tragfähiger Kandidat
+Über die beiden n = 3-Kandidaten aus 2.1 und 2.2 hinaus ist auf Basis der vorliegenden Dateien
+und Werkzeuge kein dritter Angriff mit bestandener Vorab-Gegenprobe sichtbar:
+
+
+   ●​ ⟨4,2,m⟩ bei r = 6m + 1 (m ≥ 5) [bewiesen / aus der Datei]: Auch mit Satz 1 (4·dim D_N ≤
+       m bei e_4 = 0, wegen dim D_N ≤ 1 bei m = 4, 5 leer) bleibt die Gegenprobe m = 4, r = 25
+       ungelöst; für wachsendes m vergrößert sich das Problem wegen Restfällen mit δ = m −
+       2. Die alte 4×2×4-Kette (B-034) steht nicht in den Dateien und wurde in Stufe 3 für m =
+       5 negativ bewertet [aus der Datei, S10-08 3.4].
+   ●​ Nächste n = 3-Restklasse ⟨3,2,5k+4⟩ bei r = 24k + 20 [bewiesen]: Hier ist 5r − 24m − 2
+       = 2. Zwar fallen für k ≥ 3 erneut alle drei Restfälle mit dim(K″/G) = 0 — (4k+2, 2k+2,
+       3k+2, 2, 3k) über e ≤ 4 und Satz 2 (3k ≤ 7), (4k+3, 2k+3, 3k+1, 3, 3k−2) über e ≤ 2 und
+       Satz 2 (3k − 2 ≤ 3), sowie (4k+4, 2k+4, 3k, 4, 3k−4) über e = 0 und Satz 1 (9k ≤ 5k + 4)
+       —, aber es bleiben vier offene Unterfälle zurück: (4k+3, 2k+3, 3k+1, 3, 3k−1) mit γ = 1, δ
+        = 1, dim(K″/G) = 1; (4k+4, 2k+3, 3k+1, 2, 3k−1) mit γ = 0, δ = 1, dim(K″/G) = 1; (4k+4,
+        2k+4, 3k, 4, 3k−3) mit γ = 0, δ = 0, dim(K″/G) = 1; und (4k+4, 2k+4, 3k, 4, 3k−2) mit γ =
+        0, δ = 0, dim(K″/G) = 2 (nur η_1 ≤ 4). Damit ist dies eine strikt schwerere Variante von
+        Kandidat 1.
+    ●​ ⟨n,2,m⟩ für n ≥ 5, Grenzrang-/Abflachungswerkzeuge und 𝔽_2-Spezialmethoden [aus
+        der Datei / vermutet]: Für n ≥ 5 fehlen die Yang-Ungleichungen in den Dateien und die
+        Entkopplung zwischen ker H und D_N verschärft sich weiter. Koszul-Abflachungen und
+        Border-Apolarity betreffen den Grenzrang über ℂ und liefern bei ⟨4,2,m⟩ nur etwa 5m/2
+        [aus der Datei, S10-08 5.2]. Charakteristik-2-spezifische Argumente enthält der
+        Werkzeugkasten bisher nicht.
+
+
+
+3. Tiefenanalyse von Fall 2b (m = 5k + 3, r = 24k + 15)
+Vorab-Antwort: Es ist derzeit keine Gleichung sichtbar, die e ≥ (3k − 2)/2 in Fall 2b vollständig
+verbietet. Die drei untersuchten Werkzeuge verschieben die offene Stelle jedoch deutlich:
+Insbesondere Brent (B) und (C) schließen das Regime d_1 = 0 für k ≥ 3 aus und engen das
+Problem vollständig auf große Räume K′ ∩ K^Ω ein.
+
+
+3.1 Ausgangslage und der 𝒜-Modul K_Y [bewiesen]
+In Fall 2b (m = 5k + 3, r = 24k + 15, k ≥ 1) gelten unter (SC) und (SN2):​
+dim K′ = 9k + 6, dim J³_0 = 6k + 3, dim K″ = 15k + 9 = 3m (δ = 0), K^r = K″ ⊕ b_0·K′, K′ = J·P_1,
+K″ = K′ ⊕ Θ(J³_0) = G ⊕ K·x* (x* ∈ K^Ω), f_0(N) = V_0·P_1, dim V_0 = 3k − 2, η_1 ≤ 2.
+
+
+Da Θ(J³_0) ⊆ K^Ω auf Y verschwindet, liefert die Einschränkung von K″ = K′ ⊕ Θ(J³_0) auf Y
+sofort K″|_Y = K′|_Y =: K_Y. Wegen a_i·K′ ⊆ K″ folgt a_i·K_Y = (a_i·K′)|_Y ⊆ K″|_Y = K_Y für i = 1,
+2: K_Y ist allein unter (SC) und (SN2) ein 𝒜-Modul der Dimension dim K_Y = dim K′ − d_1 (mit
+d_1 := dim(K′ ∩ K^Ω)). Einschränkung von K^r = K″ ⊕ b_0·K′ auf Y ergibt K^Y = K_Y + b_0|
+_Y·K_Y; mit dem Y-Defekt D_Y := 2·dim K_Y − |Y| ≥ 0 zerfällt der Überschuss exakt in:​
+e = 2·dim K′ − |Y| = 2·d_1 + D_Y.
+
+
+Unter (FE) gilt zusätzlich K^Ω ⊆ M = 𝒜·K′ = K″ + 𝒜·x* ⊆ K′ + K^Ω, also M = K′ + K^Ω, M|_Y =
+K_Y und η = dim M − 3m = e − d_1 = d_1 + D_Y.
+
+
+3.2 Was Brent (B) und (C) liefern — und wo sie stehen bleiben
+    1.​ Verbot des Regimes d_1 = 0 für k ≥ 3 (Stufenlemma aus 2.1) [bewiesen]: Brent (B) (t_1(h)
+        ∈ K′, c_1·π(h) ∈ K″) und Brent (C) (c_1·κ(h) ∈ c_1·(J·P_1) ⊆ K″·P_1) liefern zusammen
+        ohne (FE):​
+        3k − 2 = dim V_0 ≤ 2(δ + η_1 + d_1) ≤ 4 + 2·d_1 ⇒ d_1 = dim(K′ ∩ K^Ω) ≥ ⌈(3k − 6)/2⌉.​
+        Damit ist die früher denkbare Konfiguration (d_1 = 0, D_Y = e = η = 3k) widerlegt: Die
+        zusätzlichen Rang-2-Formen können nicht allein aus Y-Fasern mit |T_ξ| < 2·d_ξ
+        stammen, sondern erzwingen linear wachsende Dimension von K′ ∩ K^Ω.
+    2.​ Starkes Rückabbildungsgesetz auf Ω im Fall D_Y = 0 [bewiesen]: Für jedes x ∈ K′ =
+        J·P_1 schreibe x = j_0 + a_1·j_1 + a_2·j_2 (j_i ∈ J) und setze y := π(j_0) + a_1·π(j_1) +
+        a_2·π(j_2) sowie w := κ(j_0) + a_1·κ(j_1) + a_2·κ(j_2) ∈ K″ (da κ(j_i) ∈ K′ nach Brent (C)).
+      Dann gilt y − w = b_0·x, und nach Brent (B) (b_l·π(j_i) ∈ K′) gilt b_0·y, b_1·y, b_2·y ∈ K′ +
+      a_1·K′ + a_2·K′ = K″.​
+      Sei nun D_Y = 0 (also K^Y = K_Y ⊕ b_0|_Y·K_Y direkt mit injektivem b_0|_Y auf K_Y)
+      und x ∈ K′ ∩ K^Ω:
+          ○​ Wegen x|_Y = 0 gilt y|_Y = w|_Y ∈ K_Y; wegen b_0·y ∈ K″ gilt b_0|_Y·(w|_Y) =
+              (b_0·y)|_Y ∈ K_Y.
+          ○​ Aus K_Y ∩ b_0|_Y·K_Y = {0} und der Injektivität von b_0|_Y folgt w|_Y = y|_Y = 0,
+              also w ∈ K″ ∩ K^Ω und y ∈ K^Ω.
+          ○​ Wegen K^r = K″ ⊕ b_0·K′ ist die Abbildung K′ ∩ K^Ω → K^Ω / (K″ ∩ K^Ω), x ↦ [y]
+              = [b_0·x], injektiv. Für U_out := {y ∈ K^Ω : b_0·y, b_1·y, b_2·y ∈ K″ ∩ K^Ω} gilt
+              somit dim(U_out / (U_out ∩ K″)) ≥ d_1.
+          ○​ Der Kern W_out := {y ∈ U_out : b_0·y ∈ G ∩ K^Ω} von U_out → K″/G ≅ K hat
+              Kodimension ≤ 1 in U_out, also dim(W_out / (W_out ∩ K″)) ≥ d_1 − 1. Da a_i·(G ∩
+              K^Ω) ⊆ K″ ∩ K^Ω gilt, liegen für alle y ∈ W_out alle drei Bilder b_0·y, c_1·y =
+              b_1·y − a_1·(b_0·y) und c_2·y = b_2·y − a_2·(b_0·y) in K″ ∩ K^Ω.
+   3.​ Warum Brent (B) und (C) allein noch keinen Widerspruch geben: Selbst bei D_Y = 0 hat
+      der Zielraum K″ ∩ K^Ω die Dimension 6k + 3 + d_1, sodass ein (d_1 − 1)-dimensionaler
+      Raum W_out rein dimensionsmäßig problemlos durch b_0, c_1, c_2 in K″ ∩ K^Ω
+      abgebildet werden kann (etwa solange 3(d_1 − 1) ≤ 6k + 3 + d_1, also d_1 ≤ 3k + 3). Auch
+      das 6m-Beispiel aus Teil B (K′ = J·P_1, b_l·y ∈ K″, d_1 = 3m) zeigt, dass Brent (B) und
+      (C) ohne schärfere Nutzung von δ = 0 großes d_1 nicht ausschließen.
+
+
+3.3 Was die lokale Rechnung an einem Punkt von Ω (K-36 / K-37) liefert
+   ●​ Falls D_Y > 0: Auf jeder Y-Faser T_ξ ⊆ Y mit |T_ξ| < 2·dim(K_Y)_ξ gilt (K_Y)_ξ ∩ b_0·
+      (K_Y)_ξ ≠ {0}; die Operatoren τ_ξ, ν_ξ aus K-36 sind dort nicht eindeutig definiert,
+      sodass K-37 in seiner bisherigen Form ausfällt.
+   ●​ Falls D_Y = 0 (verallgemeinertes faserlokales K-37) [bewiesen]: Unter (FE) ist Y eine
+      Vereinigung von Fasern, und auf jeder Y-Faser gilt |T_ξ| = 2·dim(K_Y)ξ; die Operatoren
+      τ, ν : K_Y → K_Y aus K-36 existieren global und vertauschen mit 𝒜. Sei T_ξ ⊆ Ω eine
+      beliebige Ω-Faser; nach (FE) nehmen a_1, a_2, b_0, c_1, c_2 dort konstante Werte z_1,
+      z_2, β_z, c_1(z), c_2(z) mit (c_1(z), c_2(z)) ≠ (0, 0) an. Für jedes Linearfunktional φ ∈
+      (K^{T_ξ})* (durch 0 außerhalb T_ξ auf K^r fortgesetzt), das auf (K′ ∩ K^Ω)|{T_ξ}
+      verschwindet, faktorisiert φ|{K′} über res_Y : K′ → K_Y zu einem Funktional η_φ : K_Y →
+      K mit φ(x) = η_φ(x|Y) für alle x ∈ K′. Da a_i, b_0, c_i auf T_ξ Skalarwerte sind, laufen
+      die Gleichungen (P_i), (Q_0), (Q_i) und das Einsetzen von j = v·G (v ∈ V_0, G ∈ {1, ℓ*,
+      (ℓ*)²}; zulässig wegen V_0·P_2 ⊆ J und V_0·P_3 ⊆ K′) wörtlich wie in K-37 durch und
+      erzwingen φ(v) = 0 für alle v ∈ V_0. Durch Dualität folgt für jede Ω-Faser T_ξ ⊆ Ω:​
+      V_0|{T_ξ} ⊆ (K′ ∩ K^Ω)|{T_ξ}.​
+      Mit f_0(N) = V_0·P_1 und der Konstanz von a_i, c_i, ω_12 auf T_ξ folgt Θ(δ(f_0(N)³))|{T_ξ}
+      ⊆ (K′ ∩ K^Ω)|{T_ξ}, also (G ∩ K^Ω)|{T_ξ} = (K′ ∩ K^Ω)|{T_ξ}. Da K^Ω ⊆ M = G + 𝒜·x*
+      und (𝒜·x*)|{T_ξ} = K·(x*|{T_ξ}) gilt, ergibt sich K^{T_ξ} = (K′ ∩ K^Ω)|{T_ξ} + K·(x*|{T_ξ})
+      und damit:​
+      |T_ξ| ≤ dim((K′ ∩ K^Ω)|_{T_ξ}) + 1 ≤ d_1 + 1.
+   ●​ Warum das keinen Widerspruch liefert: Sobald d_1 ≥ 1 ist und jede Ω-Faser z. B.
+      einelementig ist (|T_ξ| = 1) ohne gemeinsame Nullstelle von K′ ∩ K^Ω, existiert kein von
+      0 verschiedenes faserlokales Funktional φ auf (K′ ∩ K^Ω)^⊥. Führt man die globale
+      K-37-Rechnung mit einem Schnitt E : K_Y → K′ und Fehlerterm ρ(x) = x − E(x|_Y) ∈ K′ ∩
+      K^Ω durch, ergibt sich nur dim V_0 = O(d_1) — schwächer als das Stufenlemma dim V_0
+      ≤ 4 + 2·d_1 [bewiesen].
+   ●​ Nebenbefund für Kandidat 2 (Fall 1 bei m = 8, r = 39 mit e = 2, D_Y = 0, d_1 = 1, η = 0)
+      [bewiesen]: Dort liefert exakt dasselbe Argument ohne x*, dass K^{T_ξ} = K·(x_0|_{T_ξ})
+      gilt, also alle 11 Ω-Fasern einelementig sind und x_0 auf ganz Ω nirgends verschwindet.
+
+
+3.4 Was die anderen beiden Seiten des Tensors (β_t und C_t) liefern
+   ●​ Abflachungen auf der B- und C-Seite [bewiesen]: Aufspaltung jedes β_t ∈ K^{2×m} in
+      rk β_t Rang-1-Summanden mit Gruppierung (K^{3×2}, K^m) gegen (K², K^{3×m}) liefert
+      Abflachungsrang 6m; analog ergibt Aufspaltung von C_t ∈ K^{3×m} mit Gruppierung
+      (K^{3×2}, K^m) gegen (K^{2×m}, K³) denselben Rang 6m. Beide Seiten erzwingen
+      somit nur untere Schranken (∑_t rk β_t ≥ 6m und ∑_t rk C_t ≥ 6m), keine obere Schranke
+      für e = ∑_t rk α_t − 6m.
+   ●​ Substitutionsmethode in den anderen Rollen [bewiesen / vermutet]: In der
+      transponierten Rolle ⟨m,2,3⟩ hat U_2 nur Dimension 3, sodass Yangs Ungleichungen
+      weit unter 4,8·m bleiben; auf der C-Seite ⟨3,m,2⟩ ist die mittlere Dimension m statt 2,
+      wodurch die Zweispaltigkeit (Y ⊔ Ω, b_0) verloren geht.
+   ●​ Konkrete Übersetzung von d_1 auf die C-Seite [bewiesen]: Nach Definition von K′ = ker
+      W gilt K′ ∩ K^Ω = {x ∈ K^Ω : ∑_{z∈Ω} x_z·C_z = 0}. Die durch das Stufenlemma
+      erzwungene Schranke d_1 ≥ ⌈(3k − 6)/2⌉ besagt also, dass die Ausgabematrizen {C_z :
+      z ∈ Ω} mindestens ⌈(3k − 6)/2⌉ unabhängige lineare Relationen erfüllen müssen. Da
+      aber dim span{C_z : z ∈ Ω} = |Ω| − d_1 = 6k + 3 + d_1 + D_Y (z. B. bei d_1 = 3k/2, D_Y =
+      0 etwa 7,5k + 3) noch weit unter dim K^{3×m} = 15k + 9 liegt, verbietet keine bekannte
+      Gleichung der C-Seite diese Abhängigkeiten.
+
+
+
+4. Gesamtstatus, Grenzen und Entscheidungsgrundlage
+
+4.1 Wo ausdrücklich „Ich sehe keinen Weg" gilt
+   ●​ ⟨4,2,m⟩ bei r = 6m + 1 über Z_2, Modulstabilität und (A_4)+(B_4): Kein Widerspruch zu
+      S10-08 — der Ansatz ist an der Gegenprobe 4×2×4 (Länge 25) gescheitert, weil (★)_4
+      exakt dem Spielraum von Yangs Ungleichung (2) entspricht, in zwei von vier Restfällen
+      δ ≥ 1 erzwingt und wegen der Entkopplung von ker H ≅ Z_2 und D_N (dim D_N ≤ 1)
+      keinen Weg zu J·P_3 = J·P_2 liefert [bewiesen / aus der Datei, S10-08 3.2 und 3.4].
+   ●​ Vollständiger Ausschluss von Fall 2b (m = 5k + 3, r = 24k + 15): Trotz des neuen
+      Stufenlemmas ist derzeit keine Gleichung — weder aus Brent (B)/(C), noch aus der
+      faserlokalen Rechnung K-36/K-37, noch aus der B- oder C-Seite — sichtbar, die d_1 =
+      dim(K′ ∩ K^Ω) ≥ ⌈(3k − 6)/2⌉ in Fall 2b verbietet [bewiesen / vermutet].
+   ●​ Dritter Angriffskandidat: Jenseits von ⟨3,2,5k+3⟩ (Kandidat 1) und ⟨3,2,8⟩ (Kandidat 2) ist
+      auf Basis der vorliegenden Werkzeuge kein dritter Weg mit tragfähiger Gegenprobe
+      sichtbar [bewiesen / aus der Datei, S10-08 5.2 / vermutet].
+        4.2 Statusübersicht nach Kennzeichnungen
+
+Aussage / Baustein                     Status                              Kerninhalt und Einordnung
+
+Scheitern des Z_2-Wegs bei             [bewiesen] / [aus der Datei]        (★)_4 ist identisch zum Spielraum
+4×2×4 (r = 25)                                                             von Yangs (2); 4-1, 4-2 erzwingen
+                                                                           δ ≥ 1, 4-4 scheitert an dim D_N ≤ 1
+                                                                           (S10-08 3.2, 3.4)
+
+Kurzer Weg für ⟨3,2,5k+2⟩ spart        [aus der Datei]                     Strecke bis K″ und Faserzählung
+~503 von 2429 Zeilen                                                       bleiben nötig; nur F-11, F-17 bis
+                                                                           F-19 entfallen (S10-08 4.2)
+
+Stufenlemma: dim V_1 ≤ 2(δ + η_1       [bewiesen]                          Schaltet η in Fall 2b komplett aus
++ d_1) unter (SC) und K′ = J·P_1                                           und erzwingt d_1 ≥ ⌈(3k − 6)/2⌉;
+                                                                           widerlegt d_1 = 0 für k ≥ 3
+
+Satz 1 (f_0(N)-Syzygiensatz):          [bewiesen]                          Schließt Fall 2a bei m = 8, r = 39
+unter (SC) und e = 0 gilt 3·dim                                            (trotz Ŝ = 0) sofort aus; gibt bei m
+f_0(N) ≤ m (allg. 3·dim f_0(N) − m                                         = 5k + 2 nach e = 0 direkt 9k ≤ 5k
+≤ 6e)                                                                      + 2 (Widerspruch ohne V_0 im
+                                                                           Schlussschritt)
+
+Satz 2: unter (SC) und e ≥ 1 gilt      [bewiesen]                          Schließt e = 1 in Fall 1 bei m = 8, r
+dim V_0 ≤ 2e − 1                                                           = 39 sofort aus; verengt Fall 1 auf
+                                                                           e = 2, η = 0, d_1 = 1, D_Y = 0 mit 11
+                                                                           einelementigen Ω-Fasern
+
+Faserlokales K-37 bei D_Y = 0:         _{T_ξ} ⊆ (K′ ∩ K^Ω)                 _{T_ξ} und |T_ξ| ≤ d_1 + 1
+V_0
+
+24k + 16 ≤ R_K(⟨3,2,5k+3⟩) (k ≥ 3,     [vermutet]                          Offen ist allein 2·d_1 < 3k − 6 in
+Kandidat 1)                                                                Fall 2b; Restfälle 1 und 2a sind für
+                                                                           k ≥ 2 erledigt [bewiesen]
+
+R_K(⟨3,2,8⟩) = 40 (Kandidat 2)         [vermutet]                          Fall 2a erledigt [bewiesen]; offen
+                                                                           bleiben Fall 1 (e = 2, η = 0, d_1 = 1)
+                                                                           und Fall 2b (k = 1, eindeutiges w)
+
+
+
+        4.3 Konkrete Entscheidungsgrundlage
+        S10-08 liegt mit beiden „lohnt nicht"-Empfehlungen richtig: Weder eine Lean-Stufe für den
+        kurzen Weg allein noch ein Lean-Angriff auf ⟨4,2,m⟩ über Z_2 rechtfertigen derzeit den
+        Aufwand [aus der Datei, S10-08 1.1 und 1.2]. Sollte es vor einem sauberen Abschluss des
+        Projekts noch einen sinnvollen, sehr günstigen Zwischenschritt geben, dann keine neue Lean-
+        Stufe, sondern zwei kurze Rechen-Gegenproben über 𝔽_p (analog zu S10-03 Anhang B) an
+        den drei neuen Prosa-Sätzen:
+   1.​ Prüfen, ob Verfahren mit (SC), (SN2), (FE), K′ = J·P_1, δ = 0 und η_1 ∈ {1, 2} überhaupt
+       mit d_1 > 0 vorkommen (entscheidet Kandidat 1).
+   2.​ Prüfen, ob die starre Konfiguration η = 0, δ = 1, e = 2, d_1 = 1, dim V_0 ≥ 2 realisierbar ist
+       (entscheidet Fall 1 von Kandidat 2).
+
+
+Findet eine solche Probe Gegenbeispiele oder liefert sie kein klares Sperrmuster, ist genau hier
+der richtige Punkt, das erreichte, formal verifizierte Ergebnis (R_K(⟨3,2,7⟩) = 35 und 24k + 11 ≤
+R_K(⟨3,2,5k+2⟩) über jedem Körper) sauber zu bündeln und abzuschließen.
+

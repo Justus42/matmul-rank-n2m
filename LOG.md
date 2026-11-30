@@ -553,3 +553,397 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach s
 **Nicht geändert:** Abschnitt 5 (mit Programm verglichen, bytegleich). Status aller Behauptungen. README, `ergebnisse/`, `pruefvermerke/`, alle Dateien unter `lean/` und alle Workflows.
 
 **Dritter Eintrag bei Palomar:** Justus hat am 30.11.2026 um 00:26:44 UTC selbst eingereicht. Nach seinem Bildschirmfoto: Commit 34e45d2a0e24d2a855e5a5e1efa89273cc0d42a5, Projekt `lean`, Comparator-Konfiguration `lean/comparatorFamily.json`, Metadaten `lean/palomarFamily/formalization.yaml`, Prüflauf 46328938142, Stand „Preparation and mechanical verification queued“. **Vorher vom Chat außerhalb des Projekts in den Logs nachgesehen** (kein Prüfurteil, ändert keinen Status), alle auf `34e45d2a…`, alle success: Bau 46323943196 (Job 141538265143: „SORRY: 0 declaration(s) …“, „AXIOM-RESULT|MatMulRank.lower_bound_family|propext, Classical.choice, Quot.sound“, „SKELETON <3,2,5k+2> (F-01 to F-25): 0 with sorryAx, 25 without sorryAx (STANDARD)“, „shared definitions and imports identical in all three statement files“), Zweitlauf 46323943175 (Job 141538264888: „L4C-SUMMARY|checked=80|ok=80|failed=0“, „L4C-FRESH|MatMulRank.SolutionFamily|exit=0“), Comparator 46323943187 (Job 141538265102: „COMPARATOR-SUMMARY|fam|MatMulRank.ChallengeFamily|MatMulRank.SolutionFamily|OK“, con-ron 21481, Kontrolle „exit=1 (expected non-zero)“).
+
+## 30.11.2026 · Start Stufe 10 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Startnachricht von Justus**, 30.11.2026, 00:34:01 UTC (Zeitstempel des Projektchats), im Wortlaut: „Start Stufe 10 nach Protokoll 0.12 (Abschnitt 3). Erkundung, drei Runden, je bis zu vier Subagenten, kein Fremdmodell.
+
+  Reihenfolge nach deinem Ermessen, mit zwei Vorgaben: Frage 1 (Lemma und Ungleichung ausschreiben, dann Prüfer) gehört in Runde 1, weil die Fragen 2 und 3 darauf bauen. Bei Frage 3 rechnen die zwei Subagenten unabhängig, keiner sieht den Bericht des anderen.
+
+  Die Texte unter erkundung/astra-erweiterung/ und erkundung/gemini-frage/ sind ungeprüfte Prosa von Fremdmodellen. Prüfer bekommen daraus nur, was ihr Auftrag nennt, ohne die Urteile der anderen Modelle.
+
+  Der dritte Eintrag bei Palomar ist eingereicht (Commit 34e45d2), noch nicht registriert. Daran änderst du nichts.
+
+  Danach anhalten und berichten.“
+- **Gelesen vom Orchestrator vor der Vergabe:** `PROTOKOLL.md` (Version 0.12), `CLAUDE.md`, `STATUS.md`, `LOG.md` auf `main`. Kopf von `main` beim Eintrag: `683f34b` (Protokoll 0.12).
+- **Vergeben** (Orchestrator, nach seiner Angabe etwa 00:40 UTC; genaue Zeiten folgen aus Git): S10-LW, Literaturwache nach Abschnitt 7, ein Subagent, Zieldatei `lit/WACHE.md`, Pull Request an `main`. Vor ihrem Ergebnis wird nichts anderes vergeben.
+- **Geplante Aufteilung** (Orchestrator, kann sich ändern): Runde 1: S10-LW, S10-01 (Frage 1, Niederschrift), S10-02 (Frage 5, Literatur), S10-03 (Prüfer zur Niederschrift von S10-01). Runde 2: Frage 2, Frage 3 zweimal unabhängig, Frage 4. Runde 3: Einschätzung.
+- **Auslegungen des Orchestrators** (jeweils strengere Lesart), im Wortlaut:
+  - (a) „Abschnitt 7 verlangt die Literaturwache zu Beginn jeder Sitzung vor jeder anderen Arbeit; die Budgetzeile der Stufe 10 nennt je Runde bis zu vier Subagenten und anders als bei Stufe 7 keinen Platz außerhalb der Runden. Die Wache läuft deshalb und zählt als einer der vier Plätze von Runde 1.“
+  - (b) „Abschnitt 6 sagt, Aufträge einer Runde hängen nie voneinander ab. Justus schreibt in der Startnachricht, Frage 1 („Lemma und Ungleichung ausschreiben, dann Prüfer“) gehöre in Runde 1. Der Prüfer wird deshalb in Runde 1 nach der Lieferung von S10-01 vergeben und zählt dort als Platz. Das folgt der Anweisung von Justus; S10-02 hängt von nichts ab.“
+  - (c) „Der Satz zu Frage 1 in PROTOKOLL.md Abschnitt 3 bricht ab: „Ein Prüfer liest die Niederschrift gegen“. Gelesen als: gegen die in der Niederschrift genannten Lean-Dateien aus lean/YangBounds/, mit der Frage, ob jeder Schritt folgt und jedes genannte Lean-Gegenstück das Behauptete sagt. Der abgebrochene Satz ist ein Punkt für Justus in STATUS.md (das Protokoll ändert nur er).“ Von der Schreibhand in `PROTOKOLL.md` bei `683f34b` nachgesehen: Frage 1 endet mit „Ein Prüfer liest die Niederschrift gegen“.
+  - (d) „Auch der Prüfer der Stufe 10 ist ein Prüfer im Sinn der Positivlisten-Regel aus Abschnitt 4; nichts aus Stufe 10 erhält einen Status über behauptet.“
+- **Durchsicht des Projektgedächtnisses** (Schreibhand, vor der Vergabe an den Prüfer): Index (Fassung vom 30.11.2026, 00:35 UTC) und alle 19 Einzeleinträge. Kein Status, kein Prüfurteil, kein Zähler, kein Rundenverlauf. Zwei Zwischenstände auf Tatsachen gebracht: `pruefer-python-s1-07` (statt „Abgleich der beiden Prüfer noch offen“ jetzt Verweis auf das Abgleichwerkzeug unter `pruefer/abgleich/` seit S1-20; „drei Funde“ heißt jetzt „drei Änderungen über den Auftrag hinaus“) und `verfahren-datenformat` (statt „offen für Freigabe“ und „Justus muss bestätigen“ jetzt „vom Orchestrator am 24.11.2026 bestätigt“). Hinweis: Sechs Einträge (`yang-n3-teil1-lean`, `yang-n3-teil2-lean`, `yang-n3-teil3-lean`, `lean-yang-n3-zusammensetzung`, `lean-upper-3x2x6`, `lean-yang-bounds`) geben Satznamen, Hypothesen und Schnittstellen von Dateien unter `lean/YangBounds/` wieder, gegen die der Prüfer liest. **Entscheidung des Orchestrators:** „Die sechs Einträge zu lean/YangBounds/ bleiben stehen: Sie geben den Inhalt von Dateien wieder, enthalten kein Urteil und lagen bei den früheren Prüfern genauso vor. Der Prüfer legt nach CLAUDE.md Regel 12 offen, was ihm eingeblendet war.“
+- Am dritten Eintrag bei Palomar wird aus dem Projekt nichts geändert. Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 10, Runde 1: Literaturwache geliefert, Vergabe S10-01 und S10-02 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **S10-LW geliefert:** Pull Request 266, Merge `feca2b7` (01:21:07 UTC, Justus42), ändert nur `lit/WACHE.md` (127 Zeilen neu). Zwischen-Commits aus Git: `2c9bc0f` 00:37:28 (arXiv-Versionslisten und cs.CC), `756c826` 00:37:40 (Repos mm325_proof, openai/math und Kataloge), `25f9f37` 00:39:07 (FMM-Lille und Register Palomar), `2528b80` 00:40:04 (weitere Quellen), `6b9fc23` 01:20:42 (Nachschau cs.CC und Zusammenfassung). Der erste Commit liegt vor der vom Orchestrator genannten Vergabezeit (etwa 00:40 UTC).
+- **Aus der Meldung, ohne Wertung:** Kein Fund berührt B-034, B-035, B-036 oder die Fragen der Stufe 10; Abbruchregel 3 greift nicht. Die cs.CC-Liste vom 30.11. war um 01:20 UTC noch nicht online. www.palomar-registry.org: 403 vom Proxy. ECCC ohne gesetzte Kennung „Empty reply“, kein Versuch mit anderer Kennung.
+- **Register Palomar** (laut `lit/WACHE.md`, Abschnitte Suchprotokoll und Pflichtpunkte): PALOMAR-2026-11-29-000120 (3×2×7) steht in den Daten des Registers, `https://data.palomar-registry.org/versions/PALOMAR-2026-11-29-000120.json` → 200, eine Version, `"status": "registered"`, `"version": 1`; `published_at` 2026-11-29T20:25. Damit ist der Eintrag erstmals aus dem Repo heraus im Register gelesen. Der dritte Eintrag (Familie, Commit `34e45d2`) war um 00:38 UTC in den öffentlichen Daten nicht zu sehen.
+- **Nachgeführt:** In `STATUS.md` (Stand und Tabelle „Hauptergebnisse“) und in `pruefvermerke/README.md` (Zeile B-035) ist der Satz „aus dem Repo heraus nicht im Register gelesen“ durch die Angabe aus der Wache ersetzt. Am Status ändert das nichts.
+- **Vergeben** (Orchestrator, nach seiner Angabe etwa 01:23 UTC): S10-01, Frage 1, Niederschrift, Zieldatei `erkundung/s10-01-lemma-ungleichung.md`; S10-02, Frage 5, Literatur, Zieldatei `erkundung/s10-02-literatur.md`. Der Prüfer S10-03 folgt nach der Lieferung von S10-01.
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 10, Runde 1: S10-01 und S10-02 geliefert, Vergabe S10-03 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **S10-02 geliefert** (Frage 5, Literatur): `erkundung/s10-02-literatur.md` (238 Zeilen neu, sonst nichts), Commit `7eaa9f3` 01:30:34 UTC, Pull Request 268, Merge `52fe6e3` 01:31:00 UTC. Aus der Meldung, ohne Wertung: Hilbert-Funktionen nur bei Grenzrang über ℂ (border apolarity), Koszul nur als Koszul-Abflachungen, keine Koszul-Homologie oder Betti-Tabellen bei Rangschranken für Matrixmultiplikations-Formate gefunden; Yang v3 sagt zu n = 4 nur Satz 2 (R(⟨4,2,m⟩) ≥ 6m + 1 für m ≥ 4) mit Schluss in 4.2.1, keine Restfälle, nichts über r ≥ 6m + 1. Nicht erreichbar: Semantic Scholar (429), zwei arXiv-PDF-Adressen mit Versionsnummer (404, ohne Version erreichbar); ECCC nicht abgefragt. Abbruchregel 3 nicht berührt.
+- **S10-01 geliefert** (Frage 1, Niederschrift): `erkundung/s10-01-lemma-ungleichung.md` (383 Zeilen), Belege `erkundung/s10-01/gegenprobe.py` und `erkundung/s10-01/gegenprobe-ausgabe.txt`, Commits `3f7f905` 01:28:20 (Gegenprobe-Programm) und `6de418a` 01:31:27 UTC (Niederschrift), Pull Request 269, Merge `7f203ba` 01:31:44 UTC. Aus der Meldung, ohne Wertung: Schritte A1 bis A9 und B1 bis B8; der Thread nennt keine Stelle, an der ein Schritt nicht folgt, und kein Gegenbeispiel; für allgemeines n ändern sich laut Bericht nur Zahlen; die eigentlichen Schritte fehlen in Lean; Gegenprobe 240 Rechnungen ohne Verstoß, laut Thread mit wenig Aussagekraft (überall e = 0, V_0 = 0). Kein Lean-Bau. Nichts davon hat einen Status über behauptet.
+- **Vergeben** (Orchestrator, nach seiner Angabe etwa 01:33 UTC, nach dem „sauber“ der Schreibhand von 00:36 UTC; der Index des Gedächtnisses ist seit 00:35:50 UTC unverändert, Dateizeit von der Schreibhand nachgesehen): S10-03, Prüfer, Gegenstand `erkundung/s10-01-lemma-ungleichung.md` am Commit `7f203ba`, Zieldatei `erkundung/s10-03-pruefbericht.md`. Positivliste: `CLAUDE.md`, Abschnitt 5 von `PROTOKOLL.md`, die Niederschrift und aus `lean/YangBounds/` die Dateien `Basic.lean`, `S4BedingterAusschluss.lean`, `YangN3Teil3.lean`, `K327Defs.lean`, `K327Decomp.lean`, `K327Fibers.lean`, `S8KppAnwendung.lean`, `FamDefs.lean`, `FamBasics.lean`, `FamBrent.lean`, `FamV0.lean`, `FamSatzG.lean`, `YangN4Haupt.lean` (alle 13 auf `main` vorhanden, von der Schreibhand nachgesehen). Ausdrücklich gesperrt: `STATUS.md`, `LOG.md`, `pruefvermerke/`, `archiv/`, alle anderen Dateien unter `erkundung/` (auch `erkundung/s10-01/`, `erkundung/astra-erweiterung/`, `erkundung/gemini-frage/`), `lit/` und Texte von Pull Requests. Der Auftrag nennt kein erwünschtes Ergebnis, keine Frist, keinen Zähler.
+- Damit sind die vier Plätze von Runde 1 vergeben (S10-LW, S10-01, S10-02, S10-03).
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 10, Runde 1 abgeschlossen, Vergabe Runde 2 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **S10-03 geliefert** (Prüfer zur Niederschrift von S10-01 am Commit `7f203ba`): `erkundung/s10-03-pruefbericht.md` (447 Zeilen neu, sonst nichts), Commit `f666f14` 01:40:45 UTC, Pull Request 271, Merge `ce0c348` 01:40:59 UTC.
+- **Aus der Meldung des Orchestrators, im Kern wörtlich und ohne Wertung:** Jeder Schritt (G1–G7, A1–A9, die beiden Zusätze, B1–B8) folgt laut Prüfer, für n = 3 und für allgemeines n; bei G3 (i) sei die Begründung ungenau. Lean für n = 3: alle genannten Deklarationen vorhanden, Wortlaut stimmt, kleine Ungenauigkeiten bei G2, G5, `cVec alg 0 = 0` und den Voraussetzungen von `satzG_G0_G3_fam`; wo „fehlt“ steht, fehlt es. Fehler der Niederschrift: Abschnitt 5.4 sagt, für allgemeines n fehle in Lean jedes Gegenstück; `YangN4Haupt.lean` enthält aber Sätze zu G3 (ii), (i), (iii) und G5 für ⟨d+1,2,m⟩ (`G2`, `G3`, `φ_mem_ker`, `J_le_ker`, `finrank_J`, `φ0_injective`). Eigene Gegenrechnung des Prüfers an rund 17 000 Verfahren über GF(p) ohne Verstoß. Nicht nachgesehen: `S8KppDimBound.lean`, `K327CaseE2*`/`K327CaseE3*` (nicht auf der Positivliste), daher die Angaben zum „anderen e“ und zu `S8.kappa` ungeprüft.
+- **Eingeblendet war dem Prüfer** nach seinem Bericht der Index des Gedächtnisses und der Einzeleintrag `yang-n3-prosa`, beide wörtlich im Bericht. Von der Schreibhand nachgesehen (Auftrag des Orchestrators, nur Befund): `yang-n3-prosa` nennt nur, dass die Prosa zu Yang v3 Satz 1 (n = 3) aus S1-02 in `lean/prosa/yang_n3.md` liegt (Pull Request 13, Merge `d003ed0`), und rät, sie Formalisierern als Vorlage zu nennen. Kein Urteil, kein Stand und nichts zur Niederschrift S10-01, zum Lemma über V_0 oder zur Ungleichung. Nicht geändert.
+- **Entscheidung des Orchestrators:** Kein Status wird gesetzt; nichts aus Stufe 10 erhält einen Status über behauptet. Die Niederschrift S10-01 wird nicht berichtigt, die Aufträge der Runde 2 bekommen den Prüfbericht mit.
+- **Verbrauch Runde 1:** 4 Subagenten (S10-LW, S10-01, S10-02, S10-03), keine Fremdmodell-Anfrage. Dauer aus Git: Startnachricht 00:34:01 UTC bis Merge von S10-03 01:40:59 UTC, etwa 67 Minuten.
+- **Runde 2 vergeben** (Orchestrator, nach seiner Angabe etwa 01:44 UTC), vier Subagenten, voneinander unabhängig:
+  - S10-04, Frage 2, `erkundung/s10-04-kurzer-weg.md`
+  - S10-05, Frage 3, `erkundung/s10-05-n4-laenge-6m1.md`
+  - S10-06, Frage 3 unabhängig ein zweites Mal, `erkundung/s10-06-n4-laenge-6m1.md`
+  - S10-07, Frage 4, `erkundung/s10-07-rechnung.md`, Programmkopie unter `erkundung/s10-07/`
+
+  S10-05 und S10-06 lesen einander nicht (Vorgabe von Justus); beide Aufträge haben bis auf Nummer und Dateinamen denselben Wortlaut.
+- **Auslegungen des Orchestrators:** „Wenn Frage 1 trägt“ liest er nach der Niederschrift und dem Prüfbericht als erfüllt genug, um Frage 2 zu vergeben; das ist kein Status. S10-05 und S10-06 sind normale Subagenten der Erkundung, keine unabhängigen Sucher im Sinn von Abschnitt 4 (die Stufe hat keinen); sie dürfen Protokoll und Vorarbeiten lesen.
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 10, Runde 2 abgeschlossen, Vergabe Runde 3 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Geliefert** (Zeiten aus Git, UTC; Angaben zum Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S10-04 (Frage 2) | 273 | `eab3d67` 01:46:00, `be16e9c` 01:49:22 | `211908d` 01:49:38 |
+  | S10-07 (Frage 4) | 274 | `f842873` 01:45:05, `1f785dd` 01:48:25, `766b281` 01:50:49 | `ef53b42` 01:51:05 |
+  | S10-05 (Frage 3) | 275 | `a78ae20` 01:46:57, `adf880d` 01:50:25, `e3a26ea` 01:53:19 | `5dbf754` 01:53:35 |
+  | S10-06 (Frage 3, unabhängig) | 276 | `45460de` 01:51:08, `869af93` 01:54:12 | `6fdfd2a` 01:54:38 |
+
+  Alle Änderungen liegen unter `erkundung/` (Bericht und Belege im jeweiligen Unterordner). Nichts unter `lean/`, kein Workflow.
+- **S10-04** (`erkundung/s10-04-kurzer-weg.md`): Laut Thread bricht der kurze Weg an keiner Stelle; e = 0 kommt aus der Faserzählung von Satz G (F-16), nicht aus dem Restfall; gebraucht 20 Glieder, entfallen 4 (F-11, F-17, F-18, F-19), ersetzt 1 (F-20), in Lean fehlen 10 (N-1 bis N-10), erstes N-1. Gegenprobe k = 1 und Rechnung an drei gespeicherten Verfahren ohne Verstoß. Eingeblendet waren ihm der Index und die Einträge `hk-verfahren-a10` und `lean-upper-3x2x6`.
+- **S10-05** (`erkundung/s10-05-n4-laenge-6m1.md`): Schranke mit Z_2 folgt laut Thread, „δ_1(Z_2)“ nicht wohldefiniert; zusammen mit einer unteren Schranke ergibt sich Yangs Ungleichung (2), kein Restfall wird ausgeschlossen. Restfälle: 4 für m = 4, 7 für m = 5. (a) nur in (3;5,8) für m = 4 und (3;6,9), (4;6,9) für m = 5 erzwungen; (b) überall offen; (c) nirgends erzwungen. Gegenprobe m = 4: in keinem der 4 Restfälle Widerspruch.
+- **S10-06** (`erkundung/s10-06-n4-laenge-6m1.md`): Schranke stimmt laut Thread, braucht nur (SC), ergibt mit einer neuen unteren Schranke genau Yangs Gleichung (2); „δ_1(Z_2)“ nicht definiert. Restfälle 4 und 7. (a) genau bei rk H = m + 4, erzwungen in denselben drei Fällen; (b) nicht herleitbar; (c) weder hergeleitet noch ausgeschlossen. Gegenprobe m = 4: in keinem der vier Restfälle Widerspruch. Laut Orchestrator ist das der Befund, den das Protokoll für diesen Fall im Bericht verlangt.
+- **Unabhängigkeit zu Frage 3:** Beide Threads melden, den Bericht des anderen nicht gesehen zu haben. Aus Git, ohne Wertung: Der Bericht von S10-05 lag ab 01:53:35 UTC auf `main`, der Bericht-Commit von S10-06 folgt um 01:54:12 UTC; die Programme von S10-06 (`45460de`) sind von 01:51:08 UTC, vor diesem Merge.
+- **S10-07** (`erkundung/s10-07-rechnung.md`, Programmkopie und Ausgaben unter `erkundung/s10-07/`): 11 Verfahren (4 aus `verfahren/`, 7 aus S7-07, außerhalb des Repos von Perminov geladen, MIT, `f70078cd`, vor der Rechnung mit beiden Prüfprogrammen angenommen), exakt über ℚ. Beide Ungleichungen gelten überall, dim V_0 überall 0; e bei den sieben: 1, 0, 1, 0, 2, 0, 2. Muster bei den zehn Verfahren für ⟨3,2,m⟩ laut Bericht, beim einen für n = 4 nicht. Die Review-Anfrage an Justus hat GitHub abgelehnt (Pull Request unter seinem Konto geöffnet).
+- **Verbrauch Runde 2:** 4 Subagenten (S10-04 bis S10-07), keine Fremdmodell-Anfrage. Dauer aus Git: vom Merge von S10-03 (01:40:59 UTC, Ende Runde 1) bis zum letzten Merge der Runde (01:54:38 UTC) etwa 14 Minuten; erster Commit der Runde 01:45:05 UTC.
+- **Runde 3 vergeben** (Orchestrator, nach seiner Angabe etwa 01:56 UTC): S10-08, Einschätzung `erkundung/s10-einschaetzung.md` aus den sieben Berichten S10-01 bis S10-07 und dem letzten Eintrag in `lit/WACHE.md`. Die Empfehlungen sind nicht vorgegeben. Ein Subagent; die übrigen Plätze der Runde bleiben frei.
+- Nichts aus Stufe 10 hat einen Status über behauptet. Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 10, Runde 3 und Abschluss der Stufe (Schreibhand, aus der Meldung des Orchestrators)
+
+- **S10-08 geliefert** (Einschätzung): `erkundung/s10-einschaetzung.md` (272 Zeilen neu, sonst nichts), Commit `a7270cc` 01:59:36 UTC, Pull Request 278, Merge `4092e5c` 01:59:53 UTC.
+- **Aus der Meldung, ohne Wertung:** Beide Empfehlungen der Einschätzung lauten „lohnt nicht“ (Abschnitte 1.1 und 1.2), deshalb ohne Zielaussage, erstes Glied und Gegenprobe.
+  - (1) Lean-Stufe zum Lemma und zum kurzen Weg: Der kurze Weg führt nur zu B-036, ersetzt laut Einschätzung etwa 500 von rund 2400 Zeilen durch zehn neue Aussagen N-1 bis N-10 und bringt keine neue Schranke; e = 0 kommt aus der Faserzählung von Satz G; das Lemma für allgemeines n hat in der Stufe keine Anwendung gefunden, die eine Schranke verbessert.
+  - (2) Angriff auf ⟨4,2,m⟩ über 6m + 1 hinaus: Gegenprobe gescheitert, S10-05 und S10-06 finden unabhängig für m = 4 in keinem der vier Restfälle einen Widerspruch; die Schranke mit Z_2 stimmt nach beiden Berichten und ist als Zahlenungleichung gleichwertig zu Yangs Ungleichung (2).
+  - Benannte, nicht aufgelöste Abweichung zwischen S10-05 und S10-06: Fall (3;6,9) für m = 5; S10-05 lässt dim D_N ≤ 2 offen, S10-06 leitet dim D ≤ 1 her.
+- **Feststellung des Orchestrators:** Das Fertig-Kriterium der Stufe 10 ist erfüllt (die Einschätzung liegt vor). Der Orchestrator hält an und berichtet an Justus. Keine Abbruchregel hat gegriffen; kein Merge wurde vom Berechtigungssystem verweigert.
+- **Verbrauch Runde 3:** 1 Subagent (S10-08), keine Fremdmodell-Anfrage; aus Git vom letzten Merge der Runde 2 (01:54:38 UTC) bis zum Merge von S10-08 (01:59:53 UTC) etwa 5 Minuten.
+- **Verbrauch der Stufe:** 3 von 3 Runden, Subagenten 4, 4 und 1, zusammen 9 (darin die Literaturwache S10-LW und der Prüfer S10-03), keine Fremdmodell-Anfrage. Dauer aus Git: Startnachricht 00:34:01 UTC bis Merge von S10-08 01:59:53 UTC, etwa 1 Stunde 26 Minuten.
+- **Von der Schreibhand nachgesehen:** Zwischen `683f34b` (Protokoll 0.12) und `4092e5c` keine Änderung unter `lean/`, `.github/`, an `README.md` oder unter `ergebnisse/` (`git diff --stat` leer).
+- Nichts aus Stufe 10 hat einen Status über behauptet. Kein Statuswechsel. Am dritten Eintrag bei Palomar nichts geändert.
+- **Offen bei Justus** (in `STATUS.md`): Punkt 20 (abgebrochener Satz in Frage 1 des Protokolls) bleibt; neu die Entscheidung über beide Empfehlungen; die Abweichung zu (3;6,9); der Fehler in Abschnitt 5.4 der Niederschrift S10-01 laut Prüfbericht (nicht berichtigt); Review-Anfragen an Justus lehnt GitHub ab, weil die Pull Requests unter seinem Konto geöffnet werden.
+
+## 30.11.2026 · Fremdmodell-Anfrage außerhalb der Stufen: Vermutung zum Fall δ = 0
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts (Zustimmung „Go“, 30.11.2026, 08:02 MEZ). Der Orchestrator hat daran nicht mitgewirkt. Die Anfrage gehört zu keiner Stufe.
+
+- **Vorlauf:** Justus hat Gemini die Einschätzung der Stufe 10 vorgelegt; der Textauszug der Antwort liegt unter `erkundung/gemini-frage/antwort/schritt-8.txt`. Sie behauptet ein „Stufenlemma“, „Satz 1“ (bei e = 0 ist 3·dim f_0(N) ≤ m) und „Satz 2“ (dim V_0 ≤ 2e − 1 für e ≥ 1) und lässt für m = 5k + 3, r = 24k + 15 einen Restfall „2b“ offen.
+- **Vermutung des Chats außerhalb des Projekts:** (M0) aus δ = 0 folgt η = 0; (M1) aus δ = 0 folgt K′ ∩ K^Ω = 0; (M2) 2·d_1 ≤ 3·δ. Dazu eine eigene Rechnung an 31 Verfahren in 93 Normalformen, exakt über ℚ (`erkundung/astra-erweiterung-3/d1test.py`, Ausgabe daneben): kein Verstoß.
+- **Anfrage:** eine, an GPT 6.2 Astra über die Bridge, als Batch, 0,69 US-$. Auftrag `erkundung/astra-erweiterung-3/auftrag.md`, Antwort `openrouter/antwort.md`.
+- **Inhalt der Antwort, ohne Wertung:** (1) (M0) und (M1) gälten unter (SC) allein. Kern ist die Gleichung a_l·Θ(j) = Σ_i (a_l·b_i − a_i·b_l)·j_i für jedes j ∈ J³_0, deren Summanden in K″ liegen; bei dim K″ = dim K′ + dim J³_0 sei K″ damit ein 𝒜-Modul. (2) (M2) sei falsch; angegeben ist ein Verfahren mit (m, r, δ, d_1) = (1, 6, 1, 2). (3) Stufenlemma, Satz 1 und Satz 2 folgten; im Zusatz zu Satz 1 stehe ein Vorzeichenfehler. (4) Mit Lemma (A), Ungleichung (B), (★) und den Restfällen folge 24k + 16 ≤ R_K(⟨3,2,5k+3⟩) für alle k ≥ 2; für m = 8, r = 39 bleibe ein Restfall mit e = 2.
+- **Vom Chat außerhalb des Projekts nachgesehen** (kein Prüfurteil): Die Gleichung in (1) von Hand nachgerechnet. Zweite Rechnung an denselben 93 Normalformen, auch für n = 4 (`m0test.py`, Ausgabe daneben): die Summe K′ + Θ(J_0) ist überall direkt, a_l·Θ(J_0) ⊆ K″ überall erfüllt, und in den 14 Normalformen mit dim K″ = dim K′ + dim J_0 ist η = 0. Die Gegenprobe k = 0 (m = 3, Länge 15, dort gibt es Verfahren) von Hand: die Kette gibt dort keinen Widerspruch.
+- **Stand:** Alles ungeprüft und ohne Status. Verbrauch der fünf Anfragen außerhalb der Stufen zusammen: 2,42 US-$.
+
+## 30.11.2026 · Regeländerung durch Justus: Protokoll 0.13
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts, nach seiner Nachricht vom 30.11.2026, 09:08 MEZ, im Wortlaut: „Protokoll freigegeben“. Der Orchestrator hat an dieser Änderung nicht mitgewirkt.
+
+**Anlass:** Nach Stufe 10 liegt als Prosa von Fremdmodellen eine zweite Anwendung des Lemmas über V_0 vor, die eine neue Schranke ergäbe (Einträge vom 30.11.2026). Nichts davon ist geprüft.
+
+**Geändert in `PROTOKOLL.md`:**
+
+- Kopf: Version 0.13
+- Abschnitt 3, Stufenwechsel: Stufe 11 ist beschlossen und beginnt mit der Startnachricht von Justus. Danach hält der Orchestrator an
+- Abschnitt 3, Stufe 10, Frage 1: der Satz „Ein Prüfer liest die Niederschrift gegen“ ist ausgeschrieben (Punkt 20 in `STATUS.md`); die Stufe ist beendet, die Auslegung des Orchestrators bleibt
+- Abschnitt 3: neue Stufe 11. Ziel ist der Lean-Satz `24 * k + 16 ≤ tensorRank K 3 2 (5 * k + 3)` für 2 ≤ k. Weg in sieben Gliedern; die Glieder 4 bis 6 werden als allgemeiner Satz (K) für alle m und r gefasst. Tor nach Runde 2: Bauplan, unabhängige Nachrechnung der Restfälle mit Gegenproben k = 0 und k = 1, (K1), (K2), (K3) und (K) ohne `sorry`, Wegprüfung, Aussagen-Datei mit Abgleich, Karte der Restklassen als Papierauftrag. Probe nach dem Tor: zweiter Beweis der Aussage von `Fam.kern_fam` aus (K). Sammelzweig `stufe11`. Die Prosa der Fremdmodelle gilt nicht als gegeben
+- Abschnitt 6: Zeile der Budgettabelle zu Stufe 11 (zehn Runden, je bis zu sechs Subagenten, höchstens drei Fremdmodell-Anfragen). In Stufe 11 gilt statt Abbruchregel 2 die Fortschrittsregel aus Abschnitt 3
+- Abschnitt 11.1: Sammelzweig `stufe11`
+- Abschnitt 11.4: Grenze jetzt Stufe 11. Der Orchestrator hält auch beim Fertig-Kriterium von Stufe 11 an
+
+**Geändert in `CLAUDE.md`:** Regel 2 und 3 nennen Stufe 11. Abschnitt für den Orchestrator auf Stufe 11 gebracht.
+
+**Geändert in `STATUS.md`:** Protokollversion, Stufe 11 beschlossen, Vermerk zu den Punkten 20 und 21.
+
+**Nicht geändert:** Abschnitt 5 (mit Programm verglichen, bytegleich). Status aller Behauptungen. README, `ergebnisse/`, `pruefvermerke/`, alle Dateien unter `lean/` und alle Workflows.
+
+**Zu den Empfehlungen der Stufe 10:** Justus hat keinen Angriff auf ⟨4,2,m⟩ beschlossen. Zur Lean-Stufe hat er nach den Fremdmodell-Antworten vom 30.11.2026 anders entschieden als empfohlen; die Einschätzung selbst nennt die Bedingung dafür in Abschnitt 5.3.
+
+## 30.11.2026 · Dritter Eintrag bei Palomar: Kennung nachgetragen
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Orchestrator hat daran nicht mitgewirkt.
+
+- **Angabe von Justus** (zwei Bildschirmfotos, 30.11.2026, 08:38 MEZ): Die Statusseite der Einreichung zeigt „Registered in the registry.“, Commit 34e45d2a0e24d2a855e5a5e1efa89273cc0d42a5, Projekt `lean`, `lean/comparatorFamily.json`, `lean/palomarFamily/formalization.yaml`, eingereicht 2026-11-30T00:26:44Z, Prüflauf 46328938142 und den Verweis auf `https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000043&version=1`. Die Eintragsseite zeigt **PALOMAR-2026-11-30-000043, v1**, „Statement dependencies: Mathlib only“, den Titel „A lower bound 24k+11 for the tensor rank of 3x2x(5k+2) matrix multiplication over every field“ und den Anfang des Abstracts.
+- **Nicht auf den Fotos:** der Wortlaut der automatischen Durchsicht und die Uhrzeit der Registrierung.
+- **Nicht selbst nachgelesen:** Die Eintragsseite lädt nur mit JavaScript; im gelesenen Anfang von `recent.json` (100.000 von rund 455.000 Zeichen, Abruf am 30.11.2026 gegen 05:00 UTC) kam das Repo nicht vor.
+- **Geändert:** `README.md` (Statussatz und Abschnitt zur Familie) und `ergebnisse/schranke-familie.md` (letzter Punkt von Abschnitt 5) nennen die Kennung. `STATUS.md` nennt sie im Stand.
+- **Nicht geändert:** `pruefvermerke/`, der Status aller Behauptungen, die Tabelle „Hauptergebnisse“ in `STATUS.md`, alle Dateien unter `lean/`, alle Workflows.
+
+## 30.11.2026 · Start Stufe 11 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Startnachricht von Justus**, 30.11.2026, 08:12:41 UTC (Zeitstempel des Projektchats), im Wortlaut: „Start Stufe 11 nach Protokoll 0.13 (Abschnitt 3). Ziel ist der Lean-Satz MatMulRank.lower_bound_family3. Zehn Runden, je bis zu sechs Subagenten, höchstens drei Fremdmodell-Anfragen an Sol. Tor nach Runde 2.
+
+  Zu den Empfehlungen der Stufe 10: Den Angriff auf <4,2,m> lasse ich. Zur Lean-Stufe habe ich anders entschieden, weil seither eine zweite Anwendung des Lemmas als Prosa vorliegt (Logbuch vom 30.11.). Diese Prosa ist ungeprüft und gilt nicht als gegeben.
+
+  Runde 1: Bauplan, die unabhängige Nachrechnung der Restfälle mit beiden Gegenproben, die Wegprüfung und die Karte der Restklassen. Der Subagent der Nachrechnung sieht weder den Bauplan noch die Texte der Fremdmodelle.
+
+  Der dritte Eintrag ist registriert als PALOMAR-2026-11-30-000043, Version 1. Bitte die Zeile zu B-036 in pruefvermerke/README.md nachführen.
+
+  Am Ende anhalten und berichten.“
+- Kopf von `main` beim Start der Arbeit der Schreibhand: `c194805` (Merge von Pull Request 281, 08:12:12 UTC), davor `6481894` (Protokoll 0.13).
+- **Durchsicht des Projektgedächtnisses** (Schreibhand, vor der Vergabe von S11-02): Index (Dateizeit 08:15:25 UTC, vom Orchestrator auf Protokoll 0.13 und Stufe 11 gebracht) und alle 19 Einzeleinträge, diese unverändert seit 30.11.2026, 00:36 UTC. Nichts gefunden, was nicht hingehört; nichts geändert. Hinweis wie in Stufe 10: Die sechs Einträge zu `lean/YangBounds/` (Satznamen, Hypothesen) bleiben nach der Entscheidung des Orchestrators vom 30.11.2026 stehen und werden dem Subagenten der Nachrechnung eingeblendet.
+- **Sammelzweig `stufe11`** von der Schreibhand im Auftrag des Orchestrators aus `main` bei `c194805` angelegt. Aufnahme in die Workflows (push-Auslöser von `lean-project.yml`, `zweitlauf.yml`, `zweitlauf-b016.yml`, `comparator.yml`, wie bei `stufe8` in `678d592`): Pull Request 282 an `stufe11` (Zweig `claude/s11-workflows`, Commit `b3c6592`), Merge `7bfcbc4` 08:16:14 UTC. Nichts unter `lean/`, kein Workflow auf `main` geändert.
+- **Zeile zu B-036 nachgeführt** in `pruefvermerke/README.md` und gleichlautend in der Tabelle „Hauptergebnisse“ in `STATUS.md`: auf `main` seit dem Merge von `stufe8` (Pull Request 249, `7701b36`, 29.11.2026); bei Palomar registriert als PALOMAR-2026-11-30-000043, Version 1, eingereichter Commit `34e45d2` (Angabe von Justus, 30.11.2026; aus dem Repo heraus nicht im Register gelesen). Von der Schreibhand in Git nachgesehen: `3781880` ist Vorfahr von `7701b36`, dieser von `34e45d2`, dieser von `main`. Der Satz „liegt nicht auf `main`“ in der Prüfvermerk-Spalte ist entfernt. Kein Statuswechsel.
+- **Plan des Orchestrators für Runde 1:** S11-01 Bauplan (`lean/prosa/s11_familie3_bauplan.md`, dazu die Vorlage `lean/prosa/s11_wegpruefung_vorlage.md`, an `stufe11`); S11-02 unabhängige Nachrechnung von Glied 2 und 3 mit den Gegenproben k = 0 und k = 1 (`erkundung/s11-02-nachrechnung.md`, an `main`); S11-03 Karte der Restklassen (`erkundung/s11-restklassen.md`, an `main`); Literaturwache S11-LW nach Abschnitt 7 (`lit/WACHE.md`); Wegprüfung S11-W (eine Anfrage an Sol, die der Orchestrator selbst stellt). Vier Subagenten auf die sechs Plätze der Runde; die Schreibhand zählt nicht.
+- **Auslegungen des Orchestrators**, im Wortlaut:
+  - (a) „Die Literaturwache zählt wie in Stufe 10 als Platz der Runde 1.“
+  - (b) „Die Wegprüfung hat nach dem Protokoll die Glieder 3 bis 7 „in der Fassung des Bauplans“ zum Gegenstand und gehört nach Protokoll und Startnachricht in Runde 1. Ich stelle die Anfrage deshalb, sobald der Bauplan auf `stufe11` liegt, in derselben Runde. Die Regel „Aufträge einer Runde hängen nie voneinander ab“ lese ich für die Aufträge an Subagenten; die Anfrage ans Fremdmodell ist kein solcher Auftrag. Eine strengere Lesart (Wegprüfung erst in Runde 2) widerspräche dem Wortlaut der Stufe.“
+  - (c) „Der Subagent der Nachrechnung ist kein unabhängiger Sucher im Sinn von Abschnitt 4 (in Stufe 11 läuft keiner) und heißt nicht „blind“. Ich behandle ihn bei den Leseregeln trotzdem wie einen: nur `CLAUDE.md`, die Problemstellung im Auftrag und eine Positivliste mit genauen Pfaden; `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/`, `archiv/`, der Bauplan und die drei Ordner der Fremdmodelle sind für ihn gesperrt, weil Logbuch und Protokoll deren Inhalt wiedergeben. Deshalb auch die Durchsicht des Gedächtnisses vorab.“
+  - (d) „Runde 1 enthält genau die vier von Justus genannten Dinge und die Literaturwache. Die Punkte 3 und 5 des Tors ((K1), (K2), (K3), (K) in Lean und die Aussagen-Datei) folgen in Runde 2.“
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 1: Bitte um Merge (Schreibhand, aus der Meldung des Orchestrators)
+
+- Das Berechtigungssystem hat den Threads S11-02 und S11-03 den Merge ihrer Pull Requests an `main` verweigert (Pull Request 284, `erkundung/s11-02-nachrechnung.md`; Pull Request 286, `erkundung/s11-restklassen.md`). Kein Umweg.
+- Der Orchestrator hat Justus am 30.11.2026 um 08:28 UTC im Projektchat einmal für diese Runde um den Merge von Pull Request 284 und Pull Request 286 gebeten (Protokoll 11.2). Niemand merget sie über einen anderen Thread.
+- Der Eintrag zur übrigen Runde 1 folgt nach der Antwort der Wegprüfung.
+
+## 30.11.2026 · Stufe 11, Runde 1 abgeschlossen, Vergabe Runde 2 (Schreibhand, aus den Meldungen des Orchestrators)
+
+- **Geliefert** (Zeiten aus Git, UTC; Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S11-LW Literaturwache | 285 an `main` | `76269bc` 08:18:42, `43cccb6` 08:20:54, `6c44217` 08:21:28 | `c22042d` 08:21:58 |
+  | S11-02 Nachrechnung | 284 an `main` | `ed6c965` 08:18:52, `75efc0e` 08:20:20 | offen |
+  | S11-03 Karte der Restklassen | 286 an `main` | `fc12e6d` 08:22:33 | offen |
+  | S11-01 Bauplan | 287 an `stufe11` | `064b730` 08:29:04, `66eb89d` 08:29:56 | `920e678` 08:30:30 |
+
+  S11-LW ändert nur `lit/WACHE.md`; S11-01 nur `lean/prosa/s11_familie3_bauplan.md` und `lean/prosa/s11_wegpruefung_vorlage.md`. Pull Request 284 bringt `erkundung/s11-02-nachrechnung.md` und `erkundung/s11-02/restfaelle.py`, Pull Request 286 `erkundung/s11-restklassen.md` und vier Dateien unter `erkundung/s11-03/`. Beide sind offen; das Berechtigungssystem hat den Threads den Merge verweigert, die Bitte an Justus steht im Eintrag davor.
+- **S11-LW:** Kein Fund zum Ziel, Abbruchregel 3 greift nicht. ECCC ohne geänderte Kennung „Empty reply“, www.palomar-registry.org 403, kein Umweg. Dritter Eintrag im Register gelesen; von der Schreibhand in `lit/WACHE.md` nachgesehen: `versions/PALOMAR-2026-11-30-000043.json` → 200, eine Version, `"status": "registered"`, `"version": 1`; laut Zusammenfassung `published_at` 2026-11-30T05:58:59Z, Commit `34e45d2a…`, Satz `MatMulRank.lower_bound_family`. Die Zeile zu B-036 in `pruefvermerke/README.md` und in `STATUS.md` ist entsprechend ergänzt.
+- **S11-02:** Eingeblendet waren dem Subagenten der Index und (Nachtrag) `hk-verfahren-a10`, `verfahren-datenformat`, `pruefer-python-s1-07`, `pruefer-rust`, `pruefer-abgleich-s1-20`; er heißt nicht „blind“. Aus der Meldung: drei Restfälle für k ≥ 1; dim K″ liegt jeweils auf dim K′ + dim J³_0 fest; mit (K) als Annahme schließt der Weg alle Restfälle genau für k ≥ 2; k = 0 kein Widerspruch; k = 1 schließt nur R1. Θ(J³_0) ⊆ K″ steht in den Dateien seiner Positivliste nicht als allgemeiner Satz. **Feststellung des Orchestrators:** Die Nachrechnung nennt keinen Restfall, den der Weg für k ≥ 2 nicht schließt.
+- **S11-03:** Karte ohne Status; Inhalt in der Datei nach dem Merge.
+- **S11-01:** 15 Aussagen D-01 bis D-15, keine Lücke gemeldet, Wortlaut von (K) wie im Protokoll. Abweichungen der Form bei (K1) und (K2), im Wortlaut aus Abschnitt 6.5 des Bauplans: „**(K1)** enthält über das Protokoll hinaus l = 0 (also Θ(J³_0) ⊆ K″), die Disjunktheit und die Ungleichung dim K′ + dim J³_0 ≤ dim K″. Grund: Glied 3 braucht diese Ungleichung, und sie steht im selben Beweis. Der Inhalt aus dem Protokoll (a_l·Θ(j) ∈ K″ für l = 1, 2; Abschluss bei Gleichheit) ist enthalten, nicht abgeschwächt.“ „**(K2)** steht als `2 * r ≤ 2 * finrank K (Kpp alg) + (Yset alg).card` statt 2·(r − dim K″) ≤ |Y|. Grund: keine abgeschnittene Subtraktion in ℕ. Gleichwertig, weil dim K″ ≤ r (`Submodule.finrank_le`, `Module.finrank_fin_fun`).“
+- **S11-W (Wegprüfung):** eine Anfrage an GPT 6.2 Sol, Denkstufe high, Batch, abgegeben um 08:31 UTC, Kennung `openrouter:batch-1796027465-c2WjMcI9rXjag6IAG3S4`. Eingelesen nur `lean/prosa/s11_wegpruefung_vorlage.md` bei `920e678`. Frage: „An welcher Stelle folgt ein Schritt nicht?“, ohne Vorgeschichte, erwünschtes Ergebnis oder Urteile. Batch fertig 08:32 UTC, 0,01 US-$, 9.054 Tokens, finish_reason stop. Antwort abgelegt von der Bridge auf dem Hilfszweig `s11-wegpruefung-antwort` (aus `main`), `erkundung/s11-wegpruefung/openrouter/antwort.md`, Commit `a85c8ba` 08:36:27 UTC; abgeholt vom Orchestrator um 08:36 UTC. Die Schreibhand bringt nur diese Datei mit einem eigenen Pull Request nach `main`. Inhalt ohne Wertung: „Ich finde in Abschnitt 4 keinen logisch ungültigen Schritt“; genannt wird ein Vorwärtsverweis in 4.1, Schritt (3.2), auf Glied 4 (ii), ausdrücklich „kein Zirkelschluss“; ein Punkt in (5.3) „knapp, aber korrekt“. **Feststellung des Orchestrators:** Die Antwort nennt keine Stelle, an der ein Schritt nicht folgt, also keine gemeldete Lücke; das ändert keinen Status und ersetzt keinen Lean-Beweis. Den Hilfszweig merget der Orchestrator nicht.
+- **Sammelzweig `stufe11`:** Läufe auf `7bfcbc4` (Aufnahme in die Workflows): Bau 46380247231, Comparator 46380247363 und Zweitlauf B-016 46380247170 success; Zweitlauf 46380247163 lief beim Eintrag noch. Auf `920e678` (Bauplan): Bau 46382305316 success, Comparator 46382305562 und Zweitlauf 46382305203 liefen noch.
+- **Fortschritt Runde 1** nach der Regel der Stufe (vor dem Gerüst), Angabe des Orchestrators: Punkt 1 (Bauplan) und Punkt 2 (Nachrechnung, Pull Request offen) liegen neu vor. Keine Lücke gemeldet.
+- **Verbrauch Runde 1:** 4 Subagenten (S11-LW, S11-01, S11-02, S11-03), 1 Fremdmodell-Anfrage (1 von 3, 0,01 US-$). Dauer aus Git: Startnachricht 08:12:41 UTC bis zum letzten Merge der Runde (`920e678`, 08:30:30 UTC) etwa 18 Minuten; die Antwort der Wegprüfung kam um 08:36:27 UTC. Pull Request 284 und 286 sind noch offen und warten auf Justus.
+- **Vergabe Runde 2** (Orchestrator, 08:37 UTC), zwei Subagenten, beide an `stufe11`:
+  - S11-04 Satz (K): D-01 bis D-04 (`Fam3K1.lean`, `Fam3K2.lean`, `Fam3K3.lean`, `Fam3SatzK.lean`, Zeilen im Axiom-Bericht, Bericht `lean/prosa/s11_04_bericht.md`) in einem Auftrag, wie Abschnitt 11.2 des Bauplans begründet (kein Schnitt ohne Abhängigkeit innerhalb der Runde liefert (K) selbst).
+  - S11-05 Aussagen-Datei `lean/MatMulRank/ChallengeFamily3.lean` mit Definitionsvergleich im Workflow (Bericht `lean/prosa/s11_05_bericht.md`).
+  - Der Aussagen-Abgleich folgt in Runde 3, weil er an der Aussagen-Datei hängt.
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 2 abgeschlossen, Tor erreicht, Vergabe Runde 3 (Schreibhand, aus den Meldungen des Orchestrators)
+
+- **Merge-Bitte aus Runde 1 erledigt:** Justus hat Pull Request 284 (S11-02, Merge `6a97522`, 08:47:15 UTC) und Pull Request 286 (S11-03, Merge `ea3e613`, 08:47:33 UTC) nach `main` gemergt.
+- **Geliefert** (Zeiten aus Git, UTC; Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S11-05 Aussagen-Datei | 291 an `stufe11` | `fedb3f6` 08:38:33, `c12168c` 08:41:59 | `7c18ccd` 08:46:09 |
+  | S11-04 Satz (K) | 292 an `stufe11` | `c80ae98` 08:40:55, `bb0dbba` 08:41:41, `3a3f557` 08:48:34, `da54d16` 08:48:55, `3e21ed3` 08:49:35, `203b141` 08:50:22 | `8301e74` 08:55:35 |
+
+  S11-05 ändert `lean/MatMulRank/ChallengeFamily3.lean`, `lean_report.py`, `.github/workflows/lean-project.yml` und `lean/prosa/s11_05_bericht.md`. S11-04 ändert `lean_report.py`, `lean/YangBounds/Axioms.lean`, `lean/YangBounds/Fam3K1.lean`, `Fam3K2.lean`, `Fam3K3.lean`, `Fam3SatzK.lean` und `lean/prosa/s11_04_bericht.md`.
+- **S11-05:** Aussage `MatMulRank.lower_bound_family3` in `lean/MatMulRank/ChallengeFamily3.lean` (Zeile 99, `sorry` in Zeile 101 bei `fedb3f6`), mit Definitionsvergleich im Workflow. Lokal nicht gebaut; laut Bericht weist der Proxy `lakecache.blob.core.windows.net` mit 403 ab, `mathlib4.lean-lang.org` und `reservoir.lean-lang.org` waren nicht erreichbar. Als Bau gilt nach dem Auftrag der Lauf in Actions. Kein Umweg.
+- **S11-04:** `YangBounds.Fam3.k1`, `k2`, `k3` und `satzK` ohne `sorry`, ohne eigenes Axiom, ohne `native_decide` (Angabe des Berichts). Lokal gebaut mit der Toolchain `v4.36.0` von `github.com/leanprover/lean4/releases` und dem Mathlib-Cache von `cache.mathlib.org`; `github.com/leanprover/elan/releases/latest` antwortete mit 403, `releases.lean-lang.org` nicht, beides nicht gebraucht. Eingeblendet waren ihm der Index des Gedächtnisses und `lean-yang-bounds`, `lean-upper-3x2x6`, `lean-build-cloud`, `git-regeln`.
+- **Bau auf `stufe11` bei `8301e74`**, von der Schreibhand im Log nachgesehen (Lauf 46385874065, Job 141735929554, success): „commit: 8301e749a12fc5bc54c36516a12560d408797068“; „shared definitions and imports identical in all four statement files“; „Build completed successfully (4395 jobs).“; „SORRY: 0 declaration(s)“ und „SORRY: 0 'sorry' token(s)“; „INTENDED: 4 declaration(s) and 4 token(s)“; „'YangBounds.Fam3.satzK' depends on axioms: [propext, Classical.choice, Quot.sound]“; „AXIOM-RESULT|YangBounds.Fam3.k1|propext, Classical.choice, Quot.sound“; „TOTAL: STANDARD=128“. Pull-Request-Lauf 46385144390 (Job 141733604694) auf `203b141` success.
+- **Weitere Läufe auf `stufe11`** (Stand 09:02 UTC): Zweitlauf 46380247163 auf `7bfcbc4` success (08:16 bis 08:44 UTC). Auf `920e678`: Comparator 46382305562 success, Zweitlauf 46382305203 läuft seit 08:44 UTC. Auf `7c18ccd`: Bau 46384537844 und Comparator 46384537888 success, Zweitlauf 46384537942 abgebrochen (Concurrency-Gruppe `zweitlauf-refs/heads/stufe11`, `cancel-in-progress: false`; ein wartender Lauf wird vom nächsten ersetzt). Auf `8301e74`: Zweitlauf 46385874158 wartet hinter 46382305203, Comparator 46385874230 läuft. Ergebnisse trägt die Schreibhand nach.
+- **Feststellung des Orchestrators**, im Wortlaut: „Das Tor nach Runde 2 ist erreicht“.
+- **Fortschritt Runde 2**, Angabe des Orchestrators: Punkt 3 des Tors ((K) in Lean ohne `sorry`) und der erste Teil von Punkt 5 (Aussagen-Datei) liegen neu vor.
+- **Verbrauch Runde 2:** 2 Subagenten (S11-04, S11-05), keine Fremdmodell-Anfrage (weiter 1 von 3). Dauer aus Git: Vergabe 08:37 UTC bis zum letzten Merge der Runde (`8301e74`, 08:55:35 UTC) etwa 19 Minuten.
+- **Vergabe Runde 3** (Orchestrator, 08:59 UTC), an `stufe11`:
+  - S11-06 Gerüst: D-05 bis D-09 mit `sorry`, D-10 bis D-13 und D-15 zusammengesetzt, `lean/comparatorFamily3.json`, Bericht `lean/prosa/s11_06_geruest.md`.
+  - S11-07 Probe D-14: `lean/YangBounds/Fam3Probe.lean`, Bericht `lean/prosa/s11_07_probe.md`.
+  - Es folgen der Prüfer S11-08 und die Sol-Anfrage 2 von 3 (Aussagen-Abgleich).
+- **Vorbereitung S11-08:** Durchsicht des Gedächtnisses durch die Schreibhand ohne Fund, der nicht dorthin gehört (gemeldet). Neue Datei `behauptungen/B-037.md` (nur Aussage, Herkunft, Artefakt) und `pruefvermerke/B-037.md` (Status vermutet), Zeile B-037 in `pruefvermerke/README.md`; Pull Request 293, Commit `172ee79`, Merge `c42219d` auf `main`.
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 3: Aussagen-Abgleich zu B-037 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Sol (Anfrage 2 von 3):** GPT 6.2 Sol, Denkstufe high, Batch `openrouter:batch-1796029198-yVh8zNFSIRmjhRSBGoD0`, abgegeben 08:59 UTC, fertig 09:01 UTC, abgeholt 09:06 UTC, 3.489 Tokens, unter 0,01 US-$, finish_reason stop. Eingelesen nur `lean/MatMulRank/ChallengeFamily3.lean` bei `fedb3f6`; mitgegeben nur die Aussage in Worten, kein Urteil, kein erwünschtes Ergebnis, keine Vorgeschichte. Antwort auf dem Hilfszweig `s11-abgleich-antwort`, `erkundung/s11-abgleich/openrouter/antwort.md`, Commit `e5df3dc` (09:06:16 UTC). Urteil im Wortlaut: „stimmt überein“. Von der Schreibhand bytegleich nach `main` gebracht: Pull Request 298, Commit `dc4dcf1`, Merge `f9f2edd`. Den Hilfszweig merget niemand.
+- **Prüfer S11-08:** Urteil im Wortlaut „stimmt überein“, Bericht `pruefer/berichte/s11-08-abgleich.md`, Commit `c5699cd` (09:02:36 UTC), Pull Request 295 an `main`, offen: Das Berechtigungssystem hat ihm den Merge verweigert, kein Umweg; der Orchestrator bittet Justus in der Merge-Bitte dieser Runde darum. Eingeblendet waren ihm der Index und der Eintrag `lean-yang-bounds`. Zwei kleine Abweichungen laut Bericht, ohne Einfluss auf die Aussage: Job 141727970806 baute den Merge-Commit `5b10692` mit gleichem Baum statt `fedb3f6` selbst; ein Kommentar am BEGIN-Marker nennt andere Dateien als der Docstring. Der Prüfer hat die Antwort von Sol nicht gesehen; die Anfrage an Sol war vor seinem Urteil abgegeben und enthielt es nicht.
+- **Feststellung des Orchestrators**, im Wortlaut: „5.1 Punkt 3 ist für die Aussage von `lower_bound_family3` von beiden Lesern unabhängig bestätigt. Status von B-037 bleibt vermutet, bis der Endsatz bewiesen und nach 5.1 vollständig geprüft ist.“
+- `pruefvermerke/B-037.md` führt beide Urteile getrennt; Zeile B-037 in `pruefvermerke/README.md` nachgeführt.
+- S11-06 und S11-07 laufen noch; der Runden-Eintrag folgt. Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 3: Bitte um Merge (Schreibhand, aus der Meldung des Orchestrators, in Git nachgesehen)
+
+- **Pull Request 295** (S11-08, `pruefer/berichte/s11-08-abgleich.md`, Kopf `c5699cd`): Der Orchestrator hat Justus um 09:14 UTC um den Merge gebeten. Justus hat ihn gemergt, Merge `9dacd71`, 09:17:14 UTC.
+- **Pull Request 297** (S11-06 Gerüst, an `stufe11`, Kopf `1169e79`): Das Berechtigungssystem hat dem Thread den Merge verweigert (Meldung an den Orchestrator 09:19 UTC). Kein Umweg über einen anderen Thread. Der Orchestrator hat Justus um 09:20 UTC in einem Nachtrag zu derselben Bitte um den Merge gebeten. Stand beim Eintrag: offen.
+- **Vermerk des Orchestrators**, im Wortlaut: „Das sind zwei Nachrichten in einer Runde; nach 11.2 wäre zu sammeln gewesen. Ich hatte PR 295 nicht zurückgehalten, bis S11-06 geliefert war. Ohne den Merge von PR 297 kann Runde 4 nicht beginnen; kein Umweg über einen anderen Thread.“
+- Pull Request 294 (S11-07, an `stufe11`) ist bereits gemergt: Merge `5a3b8a8`, 09:12:07 UTC, durch Justus. Der Runden-Eintrag zu Runde 3 folgt nach dem Merge von Pull Request 297.
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 3 abgeschlossen, Vergabe Runde 4 (Schreibhand, aus den Meldungen des Orchestrators, in Git und Actions nachgesehen)
+
+- **Geliefert** (Zeiten aus Git, UTC; Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S11-07 Probe D-14 | 294 an `stufe11` | `b998fac` 09:01:26, `ac45ab0` 09:02:04, `ec3b494` 09:03:46, `bc361fa` 09:08:21 | `5a3b8a8` 09:12:07 (Justus) |
+  | S11-08 Prüfer Aussagen-Abgleich | 295 an `main` | `c5699cd` 09:02:36 | `9dacd71` 09:17:14 (Justus) |
+  | S11-06 Gerüst | 297 an `stufe11` | `f1b4ec9` 09:01:58, `9ca608e` 09:01:58, `deb87a9` 09:04:56, `c871cdf` 09:05:49, `4252667` 09:10:14, `1169e79` 09:15:23 (Merge von `stufe11` in den Zweig) | `7945e06` 10:14:07 (Justus) |
+
+  S11-07 ändert `lean/YangBounds/Fam3Probe.lean`, `lean/Axioms.lean`, `.github/scripts/lean_report.py` und `lean/prosa/s11_07_probe.md`. S11-06 ändert `lean/YangBounds/Fam3Frame.lean`, `Fam3Restfall.lean`, `Fam3J30.lean`, `Fam3Spaces.lean`, `Fam3Kpp.lean`, `Fam3Kern.lean`, `Fam3Endsatz.lean`, `lean/MatMulRank/Family3Check.lean`, `lean/MatMulRank/SolutionFamily3.lean`, `lean/comparatorFamily3.json`, `lean/Axioms.lean`, `.github/scripts/lean_report.py` und `lean/prosa/s11_06_geruest.md`. S11-08 ändert nur `pruefer/berichte/s11-08-abgleich.md`.
+- **S11-07:** `YangBounds.Fam3.kern_fam_via_K` ohne `sorry`, nur Standard-Axiome; benutzt laut Meldung direkt `Fam3.satzK`, `Fam.kpp_fam`, `Fam.spaces_fam`, mittelbar `Fam.restfall_fam`, `S8.kpp_dim_bound_alg`; nicht `Fam.kern_fam`, `Fam.satzG_G0_G3_fam`, `Fam.G4'_fam`, `Fam.local_fam`. Von der Schreibhand im Log nachgesehen (Lauf 46387751953, Job 141742258416, auf dem Merge-Commit `bcaa91a`): „SORRY: 0 declaration(s)“, „SORRY: 0 'sorry' token(s)“, „'YangBounds.Fam3.kern_fam_via_K' depends on axioms: [propext, Classical.choice, Quot.sound]“. Die Probe ändert keinen Status.
+- **S11-06:** D-05 bis D-09 mit `sorry` (in `Fam3Frame.lean`, `Fam3Restfall.lean`, `Fam3J30.lean`, `Fam3Spaces.lean`, `Fam3Kpp.lean`), D-10 bis D-13 und D-15 zusammengesetzt. Abweichungen im Wortlaut laut Meldung: nur `range` zu `LinearMap.range` (D-06, D-07) und ausgeschriebene Bindungstypen. Keine Lücke gemeldet. Workflows unverändert; `comparatorFamily3.json` kommt erst in die Schleife von `comparator.yml`, wenn kein `sorry` mehr offen ist. Von der Schreibhand im Log nachgesehen (Lauf 46388816888, Job 141745827159, auf dem Merge-Commit `e42b49e`): „SORRY: 5 declaration(s)“, „SORRY: 5 'sorry' token(s)“, „TOTAL: SORRY=10, STANDARD=129“, „SKELETON <3,2,5k+3> (D-01 to D-15): 10 with sorryAx, 4 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“. Die Zeile zählt 14 Aussagen; D-14 steht nach Angabe des Orchestrators getrennt (Probe S11-07, ohne `sorry`).
+- **S11-08 und Sol (Anfrage 2 von 3):** wie im Eintrag „Aussagen-Abgleich zu B-037“ oben; beide Urteile im Wortlaut „stimmt überein“, getrennt in `pruefvermerke/B-037.md`.
+- **Merge-Bitte:** wie im Eintrag „Bitte um Merge“ oben. Justus hat Pull Request 297 um 10:14:07 UTC gemergt.
+- **Läufe auf `stufe11`** (von der Schreibhand nachgesehen):
+  - `920e678`: Zweitlauf 46382305203 success (Job 141730431574, 08:44 bis 09:06 UTC).
+  - `8301e74`: Zweitlauf 46385874158 success (Job 141741029401, 09:06 bis 09:39 UTC, „lines with 'error': 0“, lean4checker auch über `MatMulRank.ChallengeFamily3`); Comparator 46385874230 success (Job 141737646729, Paare 327 und fam mit con-ron „OK“).
+  - `5a3b8a8`: Bau 46388313234, Comparator 46388313557 und Zweitlauf 46388313261 success (Zweitlauf bis 10:13 UTC).
+  - `7945e06`: Bau 46398074577, Comparator 46398074600 und Zweitlauf 46398074791 laufen seit 10:14 UTC. Ergebnisse trägt die Schreibhand nach.
+- **Fortschritt Runde 3** nach der Regel der Stufe, Angabe des Orchestrators: Das Gerüst liegt neu auf `stufe11`, der Aussagen-Abgleich (Punkt 5 des Tors) ist vollständig. Stand der Aussagen des Gerüsts laut Summenzeile: 10 mit `sorryAx`, 4 ohne, von 14; dazu D-14 ohne.
+- **Verbrauch Runde 3:** 3 Subagenten (S11-06, S11-07, S11-08), 1 Fremdmodell-Anfrage (2 von 3 verbraucht). Dauer aus Git: Vergabe 08:59 UTC bis zum Merge von Pull Request 297 (`7945e06`, 10:14:07 UTC) etwa 75 Minuten. Davon Arbeit bis zur Merge-Bitte um 09:20 UTC etwa 21 Minuten (letzter Commit der Runde `1169e79` 09:15:23 UTC), Wartezeit auf den Merge von Pull Request 297 09:20 bis 10:14 UTC etwa 54 Minuten.
+- **Vergabe Runde 4** (Orchestrator, 10:15 UTC), fünf Subagenten, alle an `stufe11`, jeder nur seine Datei und seinen Bericht:
+  - S11-09 D-05 `lean/YangBounds/Fam3Frame.lean`
+  - S11-10 D-06 `lean/YangBounds/Fam3Restfall.lean`
+  - S11-11 D-07 `lean/YangBounds/Fam3J30.lean`
+  - S11-12 D-08 `lean/YangBounds/Fam3Spaces.lean`
+  - S11-13 D-09 `lean/YangBounds/Fam3Kpp.lean`
+  - Begründung des Orchestrators, im Wortlaut: „Keiner hängt am Ergebnis eines anderen: D-08 und D-09 benutzen die Aussagen der anderen, solange sie `sorry` tragen (Bauplan 11.3).“
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 4: Bitte um Merge (Schreibhand, aus der Meldung des Orchestrators, in Git nachgesehen)
+
+- **Pull Request 304** (S11-09, D-05 `Fam3.no_zero_forms_fam3`, an `stufe11`, Kopf `269f692`): Das Berechtigungssystem hat dem Thread den Merge verweigert. Kein Umweg über einen anderen Thread. Der Orchestrator hat Justus am 30.11.2026 um 10:41 UTC einmal für diese Runde um den Merge gebeten (Protokoll 11.2). Stand beim Eintrag: offen.
+- Lauf auf dem Pull Request, von der Schreibhand im Log nachgesehen (Lauf 46399600168, Job 141782317183, success, Merge-Commit `a73aa83`): „'YangBounds.Fam3.no_zero_forms_fam3' depends on axioms: [propext, Classical.choice, Quot.sound]“; Summenzeile „SKELETON <3,2,5k+3> (D-01 to D-15): 8 with sorryAx, 6 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“ (gebaut gegen einen Stand von `stufe11` vor den Merges von Pull Request 303, 305 und 306).
+- Die übrigen Pull Requests der Runde 4 sind gemergt: 302 (`4bf35e0`, 10:22:44 UTC), 303 (`358fd08`, 10:27:25 UTC), 305 (`b872d0b`, 10:29:15 UTC), 306 (`e0aabfa`, 10:41:12 UTC). Der Runden-Eintrag zu Runde 4 folgt nach dem Merge von Pull Request 304.
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 4 abgeschlossen, Vergabe Runde 5 (Schreibhand, aus den Meldungen des Orchestrators, in Git und Actions nachgesehen)
+
+- **Geliefert** (Zeiten aus Git, UTC; alle an `stufe11`; Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Aussage | Pull Request | Commits | Merge |
+  |---|---|---|---|---|
+  | S11-10 | D-06 `Fam3.restfall_fam3` | 302 | `1fd26d3` 10:18:11, `0c14f26` 10:18:24 | `4bf35e0` 10:22:44 |
+  | S11-13 | D-09 `Fam3.kpp_fam3` | 303 | `de2942a` 10:16:05, `63f83e8` 10:18:48, `de726cf` 10:22:56 (Merge von `stufe11`), `40ea28f` 10:23:03 | `358fd08` 10:27:25 |
+  | S11-11 | D-07 | 305 | `87c4198` 10:19:19, `d963c6c` 10:19:57, `94f7352` 10:24:28 (Merge von `stufe11`), `d52cf62` 10:24:36 | `b872d0b` 10:29:15 |
+  | S11-12 | D-08 `Fam3.spaces_fam3` | 306 | `fdaf946` 10:20:58, `bff0c4e` 10:21:22, `ff4dc26` 10:25:35 (Merge von `stufe11`), `6168d6f` 10:31:54, `7ac2f2a` 10:36:12 (Merge von `stufe11`), `23fb9c0` 10:36:19 | `e0aabfa` 10:41:12 |
+  | S11-09 | D-05 `Fam3.no_zero_forms_fam3` | 304 | `2549986` 10:16:27, `4cc570c` 10:18:56, `71c1715` 10:23:44, `269f692` 10:23:45 (Merge von `stufe11`) | `c3bd427` 11:21:53 (Justus) |
+
+  Jeder Pull Request ändert nur seine Datei unter `lean/YangBounds/` (`Fam3Restfall.lean`, `Fam3Kpp.lean`, `Fam3J30.lean`, `Fam3Spaces.lean`, `Fam3Frame.lean`) und seinen Bericht `lean/prosa/s11_NN_bericht.md`.
+- Laut Meldung überall: Wortlaut der Aussagen unverändert, keine Lücke gemeldet. S11-12 waren der Index, `lean-yang-bounds` und `git-regeln` eingeblendet. Jobs auf den Pull Requests laut Meldung: 141779448477 (302), 141781939510 (303), 141782765808 (305), 141789130236 (306), 141782317183 (304).
+- **Bau auf `stufe11` bei `c3bd427`**, von der Schreibhand im Log nachgesehen (Lauf 46408643313, Job 141813437176, success), im Wortlaut: „commit: c3bd427a216b726ebc45c54c211860af43665a5d“; „Build completed successfully (4415 jobs).“; „SORRY: 0 declaration(s) with 'declaration uses sorry' in the build log“; „SORRY: 0 'sorry' token(s) in the sources outside comments“; „'YangBounds.Fam3.satzK' depends on axioms: [propext, Classical.choice, Quot.sound]“; „'YangBounds.Fam3.lower_bound_family3' depends on axioms: [propext, Classical.choice, Quot.sound]“; „'MatMulRank.lower_bound_family3' depends on axioms: [propext, Classical.choice, Quot.sound]“; „TOTAL: STANDARD=139“; „SKELETON <3,2,5k+3> (D-01 to D-15): 0 with sorryAx, 14 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“. Zweitlauf 46408643229 und Comparator 46408643257 auf `c3bd427` liefen beim Eintrag noch; sie gehören zum Schlusslauf S11-14.
+- **Läufe auf `7945e06`** (Merge der Runde 3): Bau 46398074577, Comparator 46398074600 und Zweitlauf 46398074791 success (Zweitlauf bis 10:48 UTC).
+- **Fortschritt Runde 4**, Angabe des Orchestrators: vier Aussagen des Gerüsts neu ohne `sorryAx` auf `stufe11` (D-06 bis D-09), D-05 mit dem Merge von Pull Request 304. Nach dem Bau auf `c3bd427` steht die Summenzeile bei 0 mit `sorryAx`, 14 ohne, von 14.
+- **Verbrauch Runde 4:** 5 Subagenten (S11-09 bis S11-13), keine Fremdmodell-Anfrage (weiter 2 von 3). Dauer aus Git: Vergabe 10:15 UTC bis zum Merge von Pull Request 304 (`c3bd427`, 11:21:53 UTC) etwa 67 Minuten. Davon Arbeit bis zur Merge-Bitte um 10:41 UTC etwa 26 Minuten (letzter Commit der Runde `23fb9c0` 10:36:19 UTC), Wartezeit auf den Merge von Pull Request 304 10:41 bis 11:22 UTC etwa 41 Minuten.
+- **Vergabe Runde 5** (Orchestrator, 11:23 UTC), ein Subagent: S11-14 Schlusslauf, Bericht `lean/prosa/s11_14_schlusslauf.md`. Er nimmt `lean/comparatorFamily3.json` in die Schleife von `comparator.yml` auf und belegt Bau, Axiom-Bericht, Zweitlauf und Comparator auf dem Merge-Commit, dazu die Bytegleichheit der Aussagen-Datei mit `fedb3f6`.
+- Kein Statuswechsel; der Orchestrator meldet ihn nach dem Schlusslauf.
+
+## 30.11.2026 · Stufe 11, Runde 5 und Ende der Stufe (Schreibhand, aus der Meldung des Orchestrators, in Git und Actions nachgesehen)
+
+- **Geliefert:** S11-14 Schlusslauf, an `stufe11`:
+
+  | Pull Request | Inhalt | Commits | Merge |
+  |---|---|---|---|
+  | 308 | Paar `fam3` in `comparator.yml`, Ergänzungen in `zweitlauf.yml`, Bericht `lean/prosa/s11_14_schlusslauf.md` | `a7b685a` 11:23:41 | `ba6273f` 11:52:42 |
+  | 310 | Bericht um die Läufe auf dem Merge-Commit ergänzt (nur `lean/prosa/s11_14_schlusslauf.md`) | `2a6b1b5` 12:29:04 | `76fdf7c` 12:33:24 |
+
+- **Läufe auf `ba6273f`**, von der Schreibhand im Log nachgesehen (Wortlaut in `pruefvermerke/B-037.md`):
+  - Bau 46413313532, Job 141829549336, success: „SORRY: 0 declaration(s)“, „SORRY: 0 'sorry' token(s)“, „AXIOM-RESULT|MatMulRank.lower_bound_family3|propext, Classical.choice, Quot.sound“, „TOTAL: STANDARD=139“, „SKELETON <3,2,5k+3> (D-01 to D-15): 0 with sorryAx, 14 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“.
+  - Zweitlauf 46413313393, Job 141829548450, success: „L4C-SUMMARY|checked=95|ok=95|failed=0“, „L4C-FRESH|MatMulRank.SolutionFamily3|exit=0“, „lines with 'error': 0“.
+  - Comparator 46413313516, Job 141829549595, success: „COMPARATOR-SUMMARY|fam3|MatMulRank.ChallengeFamily3|MatMulRank.SolutionFamily3|OK“, Gegenprobe ohne `Classical.choice` mit exit=1.
+  - `ChallengeFamily3.lean` auf `ba6273f` bytegleich mit `fedb3f6` (sha256 `8a9e9b6f…adfb`). Laut Bericht S11-14: Satzkopf der Lösung zeichengleich, kein eigenes Axiom, kein `native_decide`; von der Schreibhand nachgesehen: kein `axiom`-Befehl in den Family3- und Fam3-Dateien, `native_decide` nur in Kommentaren; `lean/` auf `main` seit `c194805` unverändert.
+  - Weitere Läufe: Zweitlauf 46408643229 und Comparator 46408643257 auf `c3bd427` success. Auf `76fdf7c` liefen Bau, Comparator und Zweitlauf beim Eintrag noch (46419778989, 46419778915, 46419779203).
+- **Hinweis des Orchestrators:** Der Bericht S11-06 ist in dem Punkt überholt, dass das Paar nicht in der Schleife sei; nicht geändert.
+- **Statuswechsel, vom Orchestrator gesetzt:** B-037 (`MatMulRank.lower_bound_family3`, 24k + 16 ≤ R_K(⟨3,2,5k+3⟩) für jeden Körper K und k ≥ 2) erhält den Status **geprüft** nach 5.1, auf `stufe11` bei `ba6273f`: Punkt 1 und 2 durch Bau und Axiom-Bericht, Punkt 3 durch die unabhängigen Urteile von S11-08 und GPT 6.2 Sol an der bytegleichen Aussagen-Datei, Punkt 4 durch die Läufe in Actions, dazu Zweitlauf und Comparator. Stand: liegt auf `stufe11`, nicht auf `main`; Merge nach `main` und öffentliche Nennung nur nach Freigabe von Justus; kein Mensch vom Fach hat den Beweis gelesen. Zwischenaussagen, auch Satz (K) und die Probe, erhalten keinen Status. Eingetragen in `pruefvermerke/B-037.md`, `pruefvermerke/README.md` und in der Tabelle in `STATUS.md`.
+- **Feststellung des Orchestrators:** Das Fertig-Kriterium der Stufe 11 ist erfüllt (Endsatz nach 5.1 geprüft). Der Orchestrator hält an und berichtet.
+- **Verbrauch Runde 5:** 1 Subagent (S11-14), keine Fremdmodell-Anfrage. Dauer aus Git: Vergabe 11:23 UTC bis zum Schluss-Commit `ba6273f` (11:52:42 UTC) etwa 30 Minuten, bis zum Merge des Berichts (`76fdf7c`, 12:33:24 UTC) etwa 70 Minuten.
+- **Verbrauch der Stufe:** 5 von 10 Runden; Subagenten 4, 2, 3, 5, 1, zusammen 15; 2 von 3 Fremdmodell-Anfragen (beide Sol, zusammen etwa 0,02 US-$); keine Lücke gemeldet, keine Abbruchregel gegriffen; Tor nach Runde 2 erreicht. Merge-Bitten an Justus: Runde 1 (PR 284, 286), Runde 3 (PR 295, Nachtrag PR 297), Runde 4 (PR 304).
+- **Dauer der Stufe aus Git:** Startnachricht 08:12:41 UTC bis zum Schluss-Commit `ba6273f` 11:52:42 UTC etwa 3 Stunden 40 Minuten, bis zum Merge des Berichts `76fdf7c` 12:33:24 UTC etwa 4 Stunden 21 Minuten. Davon Wartezeit auf Merges durch Justus, die eine Runde aufhielt: Runde 3 09:20 bis 10:14 UTC (etwa 54 Minuten), Runde 4 10:41 bis 11:22 UTC (etwa 41 Minuten), zusammen etwa 1 Stunde 35 Minuten. Die Wartezeit auf PR 284 und 286 (Bitte 08:28 UTC, Merges 08:47 UTC) lief neben Runde 2 und ist nicht abgezogen. Ohne die beiden Wartezeiten etwa 2 Stunden 46 Minuten bis zum Merge des Berichts.
+- **Offene Punkte für Justus** in `STATUS.md` neu unter „Aus Stufe 11“ (Punkte 25 bis 30): Merge von `stufe11` nach `main`; öffentliche Nennung von B-037; verweigerte Merges der Threads (fünf Fälle); Hilfszweige `s11-wegpruefung-antwort` und `s11-abgleich-antwort`; überholter Satz im Bericht S11-06; offene Restfälle der Karte `erkundung/s11-restklassen.md` und k = 1 (m = 8), nicht Ziel der Stufe und nicht bearbeitet.
+
+## 30.11.2026 · Stufe 11, Nachtrag: Läufe auf dem Kopf von `stufe11` (Schreibhand)
+
+- Auf `76fdf7c` (Merge von Pull Request 310, Kopf von `stufe11`), von der Schreibhand in Actions nachgesehen: Bau 46419778989 success (bis 12:37 UTC), Comparator 46419778915 success (bis 12:46 UTC), Zweitlauf 46419779203 success (bis 13:14 UTC). Kein Statuswechsel.
+
+## 30.11.2026 · Freigabe von Justus zu B-037: Merge nach `main` und Nennung im Repo (Chat außerhalb des Projekts)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
+
+- **Freigabe:** Justus am 30.11.2026 um 15:06 MEZ, im Wortlaut „Freigabe erteilt“, auf die Bitte des Chats um Freigabe „für Merge und Nennung im Repo“. Sie betrifft die Punkte 25 und 26 aus `STATUS.md`. Kein Statuswechsel; den Status von B-037 hat der Orchestrator gesetzt (`pruefvermerke/B-037.md`).
+- **Vom Chat vorher nachgesehen** (Git und Actions, gegen 14:10 UTC): Kopf von `stufe11` ist `76fdf7c`; dort Bau 46419778989, Comparator 46419778915 und Zweitlauf 46419779203 je success. `stufe11` ändert gegenüber dem gemeinsamen Vorfahren `c194805` nur Dateien unter `lean/` und `.github/`; `main` hat dort seit `c194805` nichts geändert. Probe `git merge-tree` von `main` (`5ee4ced`) und `stufe11`: ohne Konflikt.
+- **Pull Request 313** (`stufe11` nach `main`) vom Chat angelegt. Den Merge macht Justus.
+- **Nennung im Repo**, eigener Pull Request des Chats an `main`: neue Datei `ergebnisse/schranke-familie-3.md` (englisch, nach dem Muster von `ergebnisse/schranke-familie.md`); in `README.md` der Statusabsatz, eine Zeile der Tabelle „Targets“ und der Abschnitt „⟨3,2,5k+3⟩ in Lean“. Die Dateien, auf die sie verweisen, liegen erst nach dem Merge von 313 auf `main`; deshalb zuerst 313. Zahlen, Laufnummern und Satznamen sind aus `pruefvermerke/B-037.md`, `lean/prosa/s11_familie3_bauplan.md` und den Lean-Dateien auf `stufe11` abgelesen. Kein Prüfer hat die beiden Texte gelesen.
+- **Nicht geändert:** `PROTOKOLL.md` (auch die Tabelle in Abschnitt 2 nicht), `CLAUDE.md`, `pruefvermerke/`, `behauptungen/`, alles unter `lean/` und `.github/`.
+- **Palomar:** keine Einreichung. Justus will dort nicht täglich einreichen. Vorschlag des Chats: B-037 später zusammen mit weiteren Sätzen in einem Eintrag einreichen; Palomars Regeln (CONTRIBUTING.md, Stand vom 26.11.2026, vom Chat gelesen) lassen mehrere Satznamen je Comparator-Konfiguration und Verweise auf frühere Einträge zu. Zeitpunkt und Zuschnitt entscheidet Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+
+## 30.11.2026 · Protokoll 0.14: Stufe 12 (3×2×8 in Lean); davor eine Anfrage an GPT 6.2 Sol (Chat außerhalb des Projekts)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
+
+**Anfrage an GPT 6.2 Sol, außerhalb der Stufen.**
+
+- Zustimmung von Justus am 30.11.2026 um 15:36 MEZ, im Wortlaut „Go, aber mit 6.2 Sol“. Gegenstand: der Restfall für m = 8, Länge 39, den der Satz (K) offen lässt. Auftrag `erkundung/astra-erweiterung-4/auftrag.md`, mitgegeben `lean/prosa/s11_familie3_bauplan.md`, `erkundung/astra-erweiterung-3/openrouter/antwort.md`, `erkundung/gemini-frage/antwort/schritt-8.txt`, `erkundung/s10-01-lemma-ungleichung.md`, `lean/prosa/s5_327_kette.md` (zusammen 228.414 Zeichen), gelesen vom Arbeitszweig `claude/astra-frage-4`.
+- Batch `openrouter:batch-1796049432-0ucuCy3Bim8pPLbiCh3E`, Denkstufe xhigh (vom Chat gewählt, nicht von Justus vorgegeben), abgegeben 15:37, fertig 15:48 MEZ, 111.874 Tokens, 0,16 US-$, finish_reason stop. Antwort `erkundung/astra-erweiterung-4/openrouter/antwort-sol.md` (Commit `6c3ca8a`).
+- Inhalt der Antwort, als Angabe: Ausschluss aller drei Fälle bei Länge 39 ohne Satz 1, Satz 2, Stufenlemma, (A) und (B); für den Hauptfall (|Y| = 28) ein Büschel von Abbildungen D_N → K² vom Rang höchstens 1.
+- Der Chat hat die Antwort von Hand nachgerechnet und keinen Fehler gefunden (`erkundung/astra-erweiterung-4/nachrechnung.md`, mit Vorbehalten). Das ist keine Prüfung nach Abschnitt 5 und setzt keinen Status.
+- Die drei Dateien liegen in Pull Request 315 an `main`; er ändert das Logbuch nicht. Den Merge macht Justus.
+- Fremdmodell-Anfragen außerhalb der Stufen bisher: 0,63 + 0,07 + 0,89 + 0,14 + 0,69 + 0,16 = 2,58 US-$.
+
+**Protokoll 0.14.**
+
+- Freigabe von Justus am 30.11.2026 um 16:39 MEZ, im Wortlaut „Freigabe 0.14“, auf den Entwurf des Chats mit drei genannten Punkten (Budget, Wegprüfung mit GPT 6.2 Astra, Tabelle in Abschnitt 2), ohne Änderung.
+- `PROTOKOLL.md`: Version 0.14. Neu Abschnitt 3 „Stufe 12: 3×2×8 in Lean“ (Ziel `rank_three_two_eight_eq_40`, sieben Glieder, allgemeine Bausteine (D1) bis (D4), (E0), (E1), Tor nach Runde 2, Wegprüfung des Hauptfalls durch einen Prüfer und GPT 6.2 Astra, Sammelzweig `stufe12`). Abschnitt 2: zwei Tabellenzeilen (zweite Familie mit B-037; 3×2×8). Stufenwechsel, Budgettabelle (Abschnitt 6), Fortschrittsregel, 11.1 und 11.4 um Stufe 12 ergänzt. **Abschnitt 5 ist bytegleich** (sha256 des Abschnitts vor und nach der Änderung gleich, beginnend `f94bf49716401a9d`).
+- `CLAUDE.md`: Regeln 2 und 3 um Stufe 12 ergänzt, Absatz zu den Grenzen des Orchestrators auf Stufe 12 gestellt.
+- `STATUS.md`: Stand ergänzt.
+- Stufe 12 beginnt erst mit der Startnachricht von Justus.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage (oben).
+
+## 30.11.2026 · Nach dem Merge von `stufe11`: Zeile zu B-037 und Läufe auf `main` (Schreibhand, im Auftrag des Orchestrators, in Git und Actions nachgesehen)
+
+- **Merges von Justus** (Zeiten aus Git, UTC): Pull Request 313 (`stufe11` nach `main`) als `2e1ca30`, 15:37:18; Pull Request 314 (Ergebnisseite und README zu B-037) als `bb9e76d`, 15:37:30; Pull Request 315 (`erkundung/astra-erweiterung-4/`: `auftrag.md`, `nachrechnung.md`, `openrouter/antwort-sol.md`, nur neue Dateien) als `db98026`, 15:45:56. Protokoll 0.14 (`4abd236`, 15:40:01) kam über den Zweig von Pull Request 315 auf `main` und ändert `PROTOKOLL.md`, `CLAUDE.md`, `LOG.md` und `STATUS.md`; Inhalt im Eintrag davor.
+- **Von der Schreibhand nachgesehen:** Pull Request 313 bringt die Dateien der Stufe 11 unter `lean/` und `.github/` (Lean-Dateien `Fam3*`, `ChallengeFamily3.lean`, `SolutionFamily3.lean`, `Family3Check.lean`, `comparatorFamily3.json`, Berichte `lean/prosa/s11_*`, Änderungen an `lean_report.py`, `Axioms.lean` und den vier Workflows). `lean/` und `.github/` auf `2e1ca30` sind gleich denen auf `76fdf7c`; seither auf `main` dort nichts geändert. `lean/MatMulRank/ChallengeFamily3.lean` auf `2e1ca30` sha256 `8a9e9b6faa6231ddaa1219130af5ef6d68bc29a4a7dbde731e874e72d0a9adfb`.
+- **Läufe auf `main` bei `2e1ca30`** (Push, 15:37 UTC):
+  - Bau 46452438665, Job 141966275345, success (15:37:26–15:41:05 UTC). Log wörtlich: „commit: 2e1ca30b557848870d6f735f210b64c568b40536“, „shared definitions and imports identical in all four statement files“, „Build completed successfully (4415 jobs).“, „SORRY: 0 declaration(s) with 'declaration uses sorry' in the build log“, „SORRY: 0 'sorry' token(s) in the sources outside comments“, „AXIOM-RESULT|MatMulRank.lower_bound_family3|propext, Classical.choice, Quot.sound“, „TOTAL: STANDARD=139“, „SKELETON <3,2,5k+3> (D-01 to D-15): 0 with sorryAx, 14 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“.
+  - Zweitlauf B-016 46452438295, Job 141966274286, success (15:37:26–15:39:44 UTC).
+  - Zweitlauf 46452438723 (Job 141966277758) und Comparator 46452439616 (Job 141966281194) liefen beim Eintrag noch. Ergebnisse trägt die Schreibhand nach.
+  - Auf `bb9e76d`, `4abd236` und `db98026` liefen keine Workflows (keine Änderung unter `lean/` oder `.github/`).
+- **Nachgeführt:** Zeile B-037 in `pruefvermerke/README.md` und in der Tabelle in `STATUS.md` (auf `main` seit `2e1ca30`, Läufe wie oben, Nennung im Repo freigegeben, bei keinem Register eingereicht); Punkt 26 in `STATUS.md` um den Merge von Pull Request 314 ergänzt. Kein Statuswechsel.
+
+## 30.11.2026 · Start Stufe 12 (Schreibhand, aus der Meldung des Orchestrators)
+
+- **Startnachricht von Justus** (Projektchat, 30.11.2026, 15:46:16 UTC), im Wortlaut: „Startnachricht Stufe 12. Protokoll 0.14 liegt auf main (Commit 4abd236), bitte zuerst lesen. Pull Request 313, 314 und 315 sind gemergt. Vor Runde 1 bitte nachführen: die Zeile zu B-037 in pruefvermerke/README.md und in der Tabelle von STATUS.md (liegt jetzt auf main, Merge 2e1ca30) und die Laufnummern von Bau, Zweitlauf und Comparator auf main. Dann Stufe 12 nach Abschnitt 3: Sammelzweig stufe12 anlegen, Runde 1 und 2 nur die sechs Punkte des Tors. Die Prosa unter erkundung/astra-erweiterung-4/ gilt nicht als gegeben. Der Subagent für die Gegenprobe mit dem Rechner sieht weder Bauplan noch Sols Antwort noch die Nachrechnung. Kein README, keine Ergebnisseite, keine Einreichung. Am Tor und am Ende bitte Bericht mit Verbrauch.“
+- **Vor Runde 1:** Zeile B-037 und Läufe auf `main` nachgeführt (Eintrag davor, Pull Request 316, Merge `47f56d7`).
+- **Durchsicht des Projektgedächtnisses** durch die Schreibhand vor der Vergabe der Gegenprobe: Index (geschrieben 15:47:47 UTC) und 19 Einzeleinträge ohne Fund, der nicht dorthin gehört; einziger Treffer der Suche „Existenz bewiesen“ in `lean-yang-bounds` (Stufe 1), der nach der Entscheidung des Orchestrators vom 30.11.2026 bleibt. Nichts zum Inhalt von Bauplan, Antwort von Sol oder Nachrechnung.
+- **Sammelzweig `stufe12`** aus `main` bei `47f56d7` angelegt (Schreibhand, 15:49 UTC). Aufnahme in die Workflows: Pull Request 317 an `stufe12` (Commit `01a19f3`; `stufe12` in den Push-Zweigen von `lean-project.yml`, `zweitlauf.yml`, `zweitlauf-b016.yml` und `comparator.yml`, eine Kommentarzeile in `zweitlauf.yml`), Merge `6977f77`, 15:50:00 UTC. Läufe auf `6977f77`: Bau 46454856391, Zweitlauf 46454856505, Comparator 46454856191, Zweitlauf B-016 46454859499 (liefen beim Eintrag).
+- **Plan des Orchestrators für Runde 1**, fünf Subagenten:
+  - S12-LW Literaturwache (`lit/WACHE.md`, an `main`).
+  - S12-01 Bauplan (`lean/prosa/s12_328_bauplan.md` und die Vorlage für die Wegprüfung von Glied 5, `lean/prosa/s12_wegpruefung_vorlage.md`, an `stufe12`).
+  - S12-02 Gegenprobe mit dem Rechner (`erkundung/s12-02-gegenprobe.md` mit Programmen in `erkundung/s12-02/`, an `main`).
+  - S12-03 Verfahren mit 40 Produkten (`verfahren/3x2x8-r40-hk71.json`, von beiden Prüfprogrammen bestätigt, Bericht `lean/prosa/s12_03_verfahren.md`, an `stufe12`).
+  - S12-04 Aussagen-Datei `lean/MatMulRank/Challenge328.lean` (an `stufe12`).
+- **Runde 2 (Vorschau des Orchestrators):** Punkt 3 des Tors in Lean, die Wegprüfung von Glied 5 (Prüfer und eine Anfrage an Astra), der Aussagen-Abgleich (Prüfer und eine Anfrage an Sol).
+- **Auslegungen des Orchestrators**, im Wortlaut:
+  - (a) „Die Literaturwache zählt als Platz der Runde 1, wie in Stufe 10 und 11.“
+  - (b) „Der Subagent der Gegenprobe ist kein unabhängiger Sucher und heißt nicht „blind“. Er liest nur `CLAUDE.md`, seinen Auftrag mit dem Wortlaut von (D1) bis (D4), (E0), (E1) aus dem Protokoll, die Definitionen (Abschnitt 1 von `lean/prosa/s11_wegpruefung_vorlage.md`, nur dieser Abschnitt) und `erkundung/s10-01/gegenprobe.py` samt den Verfahrensdateien, die es liest. Gesperrt sind für ihn Protokoll, STATUS, LOG, `pruefvermerke/`, `archiv/`, alles übrige unter `erkundung/` (vor allem `astra-erweiterung-4/`), alle `lean/prosa/s12_*` und der Zweig `stufe12`.“
+  - (c) „Die Wegprüfung von Glied 5 kommt in Runde 2, weil sie den Bauplan voraussetzt (das Protokoll erlaubt Runde 1 oder 2).“
+  - (d) „Abschnitt 11.4 von Protokoll 0.14 nennt beim Anhalten die Stufe 12 nicht in der Liste der Fertig-Kriterien; Abschnitt 3 sagt für Stufe 12 „In jedem Fall hält der Orchestrator an und berichtet“. Ich halte danach an. Das Protokoll ändert nur Justus; bitte als Punkt für ihn in STATUS.“ (In `STATUS.md` als Punkt 31.)
+- Justus verlangt Bericht mit Verbrauch am Tor und am Ende.
+- Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 12: Abweichung beim Start-Eintrag (Schreibhand)
+
+- Beim Anlegen des Pull Requests für den Start-Eintrag war der Push des Eintrags abgelehnt worden, weil der Arbeitszweig der Schreibhand noch auf dem Workflow-Commit `01a19f3` stand. Der danach angelegte und von der Schreibhand gemergte Pull Request 318 an `main` brachte deshalb nicht den Eintrag, sondern `01a19f3` nach `main` (Merge `fc3e06e`). Folge: `stufe12` steht auch auf `main` in den Push-Zweigen der vier Workflows, inhaltsgleich mit `stufe12` bei `6977f77`. Nach Protokoll gehen Pull Requests, die Workflows ändern, an `stufe12`. Nicht rückgängig gemacht; ob zurückgenommen wird, entscheidet der Orchestrator. `lean/` auf `main` unverändert. Der Start-Eintrag kommt mit einem eigenen Pull Request.
+
+## 30.11.2026 · Stufe 12: Entscheidung des Orchestrators zu Pull Request 318 (Schreibhand)
+
+- Entscheidung des Orchestrators (15:52 UTC), im Wortlaut: „Nimm nichts zurück. […] Ein Zurücknehmen wäre eine weitere Workflow-Änderung auf `main` und würde beim späteren Merge von `stufe12` nach `main` die Zeilen stillschweigend entfernen; die Abweichung vom Protokoll (Workflow-Änderungen gehen an `stufe12`) bleibt als Abweichung stehen, ich melde sie Justus, und er entscheidet, ob sie zurückgenommen wird.“
+- Als Punkt 32 in `STATUS.md` aufgenommen.
+- Anweisung an die Schreibhand: künftig vor jedem Pull Request an `main` den Diff gegen `main` ansehen.

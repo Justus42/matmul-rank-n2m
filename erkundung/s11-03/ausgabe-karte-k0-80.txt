@@ -1,0 +1,65 @@
+=== m = 5k + 0
+  rkL=4k-2 rkH=2k+0 dimN=3k+0 dimV0=3k-2  k in [1,80]  open-K-no: k=1..4; K: k=5..80  | at k=80: dimK''in[1203,1203] K:5038vs4812
+  rkL=4k-1 rkH=2k+1 dimN=3k-1 dimV0=3k-4  k in [2,80]  open-K-no: k=2..4; K: k=5..80  | at k=80: dimK''in[1202,1202] K:5036vs4808
+  rkL=4k-1 rkH=2k+1 dimN=3k-1 dimV0=3k-3  k in [1,80]  open-K-no: k=1..3; K: k=4..80  | at k=80: dimK''in[1202,1202] K:5037vs4808
+  rkL=4k+0 rkH=2k+1 dimN=3k-1 dimV0=3k-3  k in [1,80]  open: k=1..2; open-sub: k=3..80  | at k=80: dimK''in[1201,1202] K:5037vs4804
+  rkL=4k+0 rkH=2k+2 dimN=3k-2 dimV0=3k-6  k in [2,80]  open-K-no: k=2..3; K: k=4..80  | at k=80: dimK''in[1201,1201] K:5034vs4804
+  rkL=4k+0 rkH=2k+2 dimN=3k-2 dimV0=3k-5  k in [2,80]  open-K-no: k=2..3; K: k=4..80  | at k=80: dimK''in[1201,1201] K:5035vs4804
+  rkL=4k+0 rkH=2k+2 dimN=3k-2 dimV0=3k-4  k in [2,80]  open-K-no: k=2..2; K: k=3..80  | at k=80: dimK''in[1201,1201] K:5036vs4804
+  rkL=4k+0 rkH=2k+2 dimN=3k-2 dimV0=3k-3  k in [1,1]  open-K-no: k=1..1  | at k=1: dimK''in[16,16] K:60vs64
+  rkL=4k+1 rkH=2k+2 dimN=3k-2 dimV0=3k-5  k in [2,80]  open-sub: k=2..80  | at k=80: dimK''in[1200,1201] K:5035vs4800
+  rkL=4k+1 rkH=2k+2 dimN=3k-2 dimV0=3k-4  k in [2,80]  open-sub: k=2..80  | at k=80: dimK''in[1200,1201] K:5036vs4800
+  rkL=4k+1 rkH=2k+2 dimN=3k-2 dimV0=3k-3  k in [1,1]  open: k=1..1  | at k=1: dimK''in[15,16] K:60vs60
+  rkL=4k+1 rkH=2k+3 dimN=3k-3 dimV0=3k-8  k in [3,80]  K: k=3..80  | at k=80: dimK''in[1200,1200] K:5032vs4800
+  rkL=4k+1 rkH=2k+3 dimN=3k-3 dimV0=3k-7  k in [3,80]  K: k=3..80  | at k=80: dimK''in[1200,1200] K:5033vs4800
+  rkL=4k+1 rkH=2k+3 dimN=3k-3 dimV0=3k-6  k in [2,80]  open-K-no: k=2..2; K: k=3..80  | at k=80: dimK''in[1200,1200] K:5034vs4800
+  rkL=4k+1 rkH=2k+3 dimN=3k-3 dimV0=3k-5  k in [2,80]  K: k=2..80  | at k=80: dimK''in[1200,1200] K:5035vs4800
+  rkL=4k+1 rkH=2k+3 dimN=3k-3 dimV0=3k-3  k in [1,1]  open-K-no: k=1..1  | at k=1: dimK''in[15,15] K:60vs60
+=== m = 5k + 1
+  rkL=4k-2 rkH=2k+0 dimN=3k+1 dimV0=3k-1  k in [1,80]  open-K-no: k=1..5; K: k=6..80  | at k=80: dimK''in[1207,1207] K:5051vs4828
+  rkL=4k-1 rkH=2k+1 dimN=3k+0 dimV0=3k-3  k in [1,80]  open-K-no: k=1..5; K: k=6..80  | at k=80: dimK''in[1206,1206] K:5049vs4824
+  rkL=4k-1 rkH=2k+1 dimN=3k+0 dimV0=3k-2  k in [1,80]  open-K-no: k=1..4; K: k=5..80  | at k=80: dimK''in[1206,1206] K:5050vs4824
+  rkL=4k+0 rkH=2k+1 dimN=3k+0 dimV0=3k-2  k in [1,80]  open: k=1..3; open-sub: k=4..80  | at k=80: dimK''in[1205,1206] K:5050vs4820
+  rkL=4k+0 rkH=2k+2 dimN=3k-1 dimV0=3k-5  k in [2,80]  open-K-no: k=2..4; K: k=5..80  | at k=80: dimK''in[1205,1205] K:5047vs4820
+  rkL=4k+0 rkH=2k+2 dimN=3k-1 dimV0=3k-4  k in [2,80]  open-K-no: k=2..4; K: k=5..80  | at k=80: dimK''in[1205,1205] K:5048vs4820
+  rkL=4k+0 rkH=2k+2 dimN=3k-1 dimV0=3k-3  k in [1,80]  open-K-no: k=1..3; K: k=4..80  | at k=80: dimK''in[1205,1205] K:5049vs4820
+  rkL=4k+1 rkH=2k+2 dimN=3k-1 dimV0=3k-4  k in [2,80]  open: k=2..2; open-sub: k=3..80  | at k=80: dimK''in[1204,1205] K:5048vs4816
+  rkL=4k+1 rkH=2k+2 dimN=3k-1 dimV0=3k-3  k in [1,80]  open: k=1..2; open-sub: k=3..80  | at k=80: dimK''in[1204,1205] K:5049vs4816
+  rkL=4k+1 rkH=2k+3 dimN=3k-2 dimV0=3k-7  k in [3,80]  open-K-no: k=3..3; K: k=4..80  | at k=80: dimK''in[1204,1204] K:5045vs4816
+  rkL=4k+1 rkH=2k+3 dimN=3k-2 dimV0=3k-6  k in [2,80]  open-K-no: k=2..3; K: k=4..80  | at k=80: dimK''in[1204,1204] K:5046vs4816
+  rkL=4k+1 rkH=2k+3 dimN=3k-2 dimV0=3k-5  k in [2,80]  open-K-no: k=2..3; K: k=4..80  | at k=80: dimK''in[1204,1204] K:5047vs4816
+  rkL=4k+1 rkH=2k+3 dimN=3k-2 dimV0=3k-4  k in [2,80]  open-K-no: k=2..2; K: k=3..80  | at k=80: dimK''in[1204,1204] K:5048vs4816
+  rkL=4k+1 rkH=2k+3 dimN=3k-2 dimV0=3k-3  k in [1,1]  open-K-no: k=1..1  | at k=1: dimK''in[19,19] K:72vs76
+  rkL=4k+2 rkH=2k+2 dimN=3k-1 dimV0=3k-3  k in [1,80]  open: k=1..1; open-sub: k=2..80  | at k=80: dimK''in[1203,1205] K:5049vs4812
+  rkL=4k+2 rkH=2k+3 dimN=3k-2 dimV0=3k-6  k in [2,80]  open: k=2..2; open-sub: k=3..80  | at k=80: dimK''in[1203,1204] K:5046vs4812
+  rkL=4k+2 rkH=2k+3 dimN=3k-2 dimV0=3k-5  k in [2,80]  open-sub: k=2..80  | at k=80: dimK''in[1203,1204] K:5047vs4812
+  rkL=4k+2 rkH=2k+3 dimN=3k-2 dimV0=3k-4  k in [2,80]  open-sub: k=2..80  | at k=80: dimK''in[1203,1204] K:5048vs4812
+  rkL=4k+2 rkH=2k+3 dimN=3k-2 dimV0=3k-3  k in [1,1]  open: k=1..1  | at k=1: dimK''in[18,19] K:72vs72
+  rkL=4k+2 rkH=2k+4 dimN=3k-3 dimV0=3k-9  k in [3,80]  open-K-no: k=3..3; K: k=4..80  | at k=80: dimK''in[1203,1203] K:5043vs4812
+  rkL=4k+2 rkH=2k+4 dimN=3k-3 dimV0=3k-8  k in [3,80]  K: k=3..80  | at k=80: dimK''in[1203,1203] K:5044vs4812
+  rkL=4k+2 rkH=2k+4 dimN=3k-3 dimV0=3k-7  k in [3,80]  K: k=3..80  | at k=80: dimK''in[1203,1203] K:5045vs4812
+  rkL=4k+2 rkH=2k+4 dimN=3k-3 dimV0=3k-6  k in [2,80]  open-K-no: k=2..2; K: k=3..80  | at k=80: dimK''in[1203,1203] K:5046vs4812
+  rkL=4k+2 rkH=2k+4 dimN=3k-3 dimV0=3k-5  k in [2,80]  K: k=2..80  | at k=80: dimK''in[1203,1203] K:5047vs4812
+  rkL=4k+2 rkH=2k+4 dimN=3k-3 dimV0=3k-3  k in [1,1]  open-K-no: k=1..1  | at k=1: dimK''in[18,18] K:72vs72
+=== m = 5k + 2
+  rkL=4k+1 rkH=2k+1 dimN=3k+1 dimV0=3k+0  k in [0,0]  open-K-no: k=0..0  | at k=0: dimK''in[7,7] K:24vs28
+  rkL=4k+2 rkH=2k+2 dimN=3k+0 dimV0=3k-2  k in [1,80]  K: k=1..80  | at k=80: dimK''in[1206,1206] K:5062vs4824
+  rkL=4k+2 rkH=2k+2 dimN=3k+0 dimV0=3k+0  k in [0,0]  open-K-no: k=0..0  | at k=0: dimK''in[6,6] K:24vs24
+=== m = 5k + 3
+  rkL=4k+2 rkH=2k+2 dimN=3k+1 dimV0=3k-1  k in [1,80]  open-K-no: k=1..1; K: k=2..80  | at k=80: dimK''in[1210,1210] K:5075vs4840
+  rkL=4k+2 rkH=2k+2 dimN=3k+1 dimV0=3k+0  k in [0,0]  open-K-no: k=0..0  | at k=0: dimK''in[10,10] K:36vs40
+  rkL=4k+3 rkH=2k+2 dimN=3k+1 dimV0=3k+0  k in [0,0]  open: k=0..0  | at k=0: dimK''in[9,10] K:36vs36
+  rkL=4k+3 rkH=2k+3 dimN=3k+0 dimV0=3k-3  k in [1,80]  open-K-no: k=1..1; K: k=2..80  | at k=80: dimK''in[1209,1209] K:5073vs4836
+  rkL=4k+3 rkH=2k+3 dimN=3k+0 dimV0=3k-2  k in [1,80]  K: k=1..80  | at k=80: dimK''in[1209,1209] K:5074vs4836
+  rkL=4k+3 rkH=2k+3 dimN=3k+0 dimV0=3k+0  k in [0,0]  open-K-no: k=0..0  | at k=0: dimK''in[9,9] K:36vs36
+=== m = 5k + 4
+  rkL=4k+2 rkH=2k+2 dimN=3k+2 dimV0=3k+0  k in [0,80]  open-K-no: k=0..2; K: k=3..80  | at k=80: dimK''in[1214,1214] K:5088vs4856
+  rkL=4k+3 rkH=2k+3 dimN=3k+1 dimV0=3k-2  k in [1,80]  open-K-no: k=1..2; K: k=3..80  | at k=80: dimK''in[1213,1213] K:5086vs4852
+  rkL=4k+3 rkH=2k+3 dimN=3k+1 dimV0=3k-1  k in [1,80]  open-K-no: k=1..1; K: k=2..80  | at k=80: dimK''in[1213,1213] K:5087vs4852
+  rkL=4k+3 rkH=2k+3 dimN=3k+1 dimV0=3k+0  k in [0,0]  open-K-no: k=0..0  | at k=0: dimK''in[13,13] K:48vs52
+  rkL=4k+4 rkH=2k+3 dimN=3k+1 dimV0=3k-1  k in [1,80]  open-sub: k=1..80  | at k=80: dimK''in[1212,1213] K:5087vs4848
+  rkL=4k+4 rkH=2k+3 dimN=3k+1 dimV0=3k+0  k in [0,0]  open: k=0..0  | at k=0: dimK''in[12,13] K:48vs48
+  rkL=4k+4 rkH=2k+4 dimN=3k+0 dimV0=3k-4  k in [2,80]  K: k=2..80  | at k=80: dimK''in[1212,1212] K:5084vs4848
+  rkL=4k+4 rkH=2k+4 dimN=3k+0 dimV0=3k-3  k in [1,80]  open-K-no: k=1..1; K: k=2..80  | at k=80: dimK''in[1212,1212] K:5085vs4848
+  rkL=4k+4 rkH=2k+4 dimN=3k+0 dimV0=3k-2  k in [1,80]  K: k=1..80  | at k=80: dimK''in[1212,1212] K:5086vs4848
+  rkL=4k+4 rkH=2k+4 dimN=3k+0 dimV0=3k+0  k in [0,0]  open-K-no: k=0..0  | at k=0: dimK''in[12,12] K:48vs48

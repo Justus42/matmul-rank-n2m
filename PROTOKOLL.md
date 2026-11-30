@@ -1,6 +1,6 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 30.11.2026 · Version 0.12 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 30.11.2026 · Version 0.14 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
 
 ---
 
@@ -31,6 +31,8 @@ Stimmen beide überein, ist das Format gelöst. Unsere Ziele sind Formate, bei d
 | 3×2×6 | 30 | 30 | gelöst laut Yang v3, **nicht formalisiert gefunden** |
 | 3×2×7 | 35 | 35 | gelöst: Lean-Satz in diesem Repo (B-035, `MatMulRank.rank_three_two_seven_eq_35`), untere und obere Schranke. Bis Version 0.8: 34 (Yang v3) und 35 (Verfahren nachgerechnet, B-020) |
 | 3×2×(5k+2), k ≥ 1 | 24k + 11 | 25k + 10 | untere Schranke: Lean-Satz in diesem Repo (B-036, `MatMulRank.lower_bound_family`), eins über Yang v3 (24k + 10). Obere: Formel von Hopcroft und Kerr (5m), hier nur für k = 1 nachgerechnet. Für k = 1 ist das die Zeile 3×2×7, für k ≥ 2 bleibt eine Lücke von k − 1. Seit Version 0.11 |
+| 3×2×(5k+3), k ≥ 2 | 24k + 16 | 25k + 15 | untere Schranke: Lean-Satz in diesem Repo (B-037, `MatMulRank.lower_bound_family3`), eins über Yang v3 (24k + 15). Obere: Formel von Hopcroft und Kerr (5m), hier nicht nachgerechnet. Es bleibt eine Lücke von k − 1. Seit Version 0.14 |
+| 3×2×8 | 39 | 40 | Yang v3 und Formel von Hopcroft und Kerr, beide übernommen; im Repo weder Verfahren noch Lean-Satz zur oberen Schranke. Ziel der Stufe 12 |
 | 4×2×4 | 26 | 26 | untere Schranke: Lean-Satz in diesem Repo (B-016), obere: Hopcroft-Kerr, hier nachgeprüft (B-010). Bis Version 0.4.1: 25 nach Yang v3 |
 | 4×2×5 | 31 | 32 | Yang v3; Quelle des 32er-Verfahrens in Stufe 0 nachtragen (Hopcroft-Kerr-Formel ergäbe 33) |
 
@@ -54,7 +56,7 @@ Alle Zahlen dieser Tabelle gelten als **ungeprüft übernommen**, bis Stufe 0 si
 
 Jede Stufe hat ein Fertig-Kriterium, das eine Maschine entscheidet. Eine Stufe gilt erst als erreicht, wenn die Prüfung nach Abschnitt 5 bestanden ist.
 
-**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an. Stufe 9 hat Justus mit Version 0.11 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe8` nach `main`. Nach Stufe 9 hält der Orchestrator an. Stufe 10 hat Justus mit Version 0.12 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 10 hält der Orchestrator an.
+**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an. Stufe 9 hat Justus mit Version 0.11 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe8` nach `main`. Nach Stufe 9 hält der Orchestrator an. Stufe 10 hat Justus mit Version 0.12 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 10 hält der Orchestrator an. Stufe 11 hat Justus mit Version 0.13 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 11 hält der Orchestrator an. Stufe 12 hat Justus mit Version 0.14 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe11` nach `main`. Nach Stufe 12 hält der Orchestrator an.
 
 ### Stufe 0: Nachbau und Bestandsaufnahme
 
@@ -317,7 +319,7 @@ Ausgangslage: B-034, B-035 und B-036 sind geprüft. Außerhalb der Stufen haben 
 
 **Fragen:**
 
-1. Allgemeines n. Gelten das Lemma und die Ungleichung, und gelten sie für ⟨n,2,m⟩ mit n ≥ 3? Ein Subagent schreibt beide Beweise Schritt für Schritt aus, zuerst für n = 3, und nennt zu jedem Schritt das Lean-Gegenstück aus `lean/YangBounds/` oder „fehlt“. Dann sagt er, was sich für allgemeines n ändert. Ein Prüfer liest die Niederschrift gegen
+1. Allgemeines n. Gelten das Lemma und die Ungleichung, und gelten sie für ⟨n,2,m⟩ mit n ≥ 3? Ein Subagent schreibt beide Beweise Schritt für Schritt aus, zuerst für n = 3, und nennt zu jedem Schritt das Lean-Gegenstück aus `lean/YangBounds/` oder „fehlt“. Dann sagt er, was sich für allgemeines n ändert. Ein Prüfer liest die Niederschrift gegen die darin genannten Lean-Dateien (so vom Orchestrator ausgelegt; mit Version 0.13 ausgeschrieben)
 2. Kurzer Weg für ⟨3,2,5k+2⟩. Wenn Frage 1 trägt: Welche Glieder aus `lean/prosa/s8_familie_bauplan.md` braucht ein Beweis von B-036, der mit e = 0 und dem Lemma schließt, und welche entfallen? Ergebnis ist ein Bauplan mit allen Aussagen im Wortlaut und dem Lean-Gegenstück oder „fehlt“
 3. ⟨4,2,m⟩ bei Länge 6m + 1, für m = 4 und m = 5. Zwei Subagenten rechnen unabhängig voneinander, ohne den Bericht des anderen zu sehen. Zuerst die Schranke mit Z_2 selbst nachrechnen. Dann für jeden Restfall aus Yangs Ungleichungen für n = 4 (Vorarbeit: `erkundung/s3-01-restfaelle-425.md`, `erkundung/s3-02-restfaelle-425.md` und die Lean-Dateien zu B-034): (a) Ist dim Z_2 ≤ 2m − 4 erzwungen, also dim K″ = 4m? (b) Ist K″ dann unter a_1, a_2, a_3 abgeschlossen? (c) Gibt es ein v ≠ 0 in J und eine Linearkombination ℓ der a_i mit ℓ·v ∈ J und ℓ²·v ∈ J? **Gegenprobe:** Für m = 4 ist Länge 25 nach B-034 unmöglich. Der Weg muss dort in jedem Restfall zum Widerspruch führen. Tut er das nicht, steht das als Befund im Bericht
 4. Rechnung. Das Programm `erkundung/s7-01/hk_invarianten.py` wird in einer Kopie unter `erkundung/` erweitert und gibt für die gespeicherten Verfahren aus `verfahren/` und die sieben aus `erkundung/s7-07-einordnung-gegenbeispiel.md` aus: dim J·P_d und dim K′·P_d für d = 0, 1, 2, … bis zum Stillstand, dazu e, δ, η, dim V_0 und das Rangprofil. Der Bericht sagt, ob ein Muster zu sehen ist oder nicht
@@ -339,6 +341,111 @@ Bei „lohnt“ enthält sie jeweils eine genau formulierte Zielaussage (als Lea
 - Nichts aus Stufe 10 wird öffentlich als Ergebnis bezeichnet. README und `ergebnisse/` bleiben unverändert
 
 **Fertig, wenn:** die Einschätzung vorliegt oder das Budget erschöpft ist. Danach hält der Orchestrator an.
+
+### Stufe 11: untere Schranke für die Familie ⟨3,2,5k+3⟩ in Lean
+
+Beschlossen von Justus mit Version 0.13. Stufe 11 beginnt mit seiner Startnachricht. Sie sucht kein Verfahren. Zum Ziel gehören weder ⟨3,2,8⟩ noch andere Restklassen.
+
+Ausgangslage: Die Einschätzung der Stufe 10 empfahl für eine Lean-Stufe zum Lemma „lohnt nicht“ und nannte als Bedingung für eine Änderung eine zweite Anwendung des Lemmas, die eine neue Schranke ergibt (`erkundung/s10-einschaetzung.md`, Abschnitt 5.3). Eine solche Anwendung liegt seither als Prosa von Fremdmodellen vor (`erkundung/astra-erweiterung-3/openrouter/antwort.md`, `erkundung/gemini-frage/antwort/schritt-8.txt`, Logbuch vom 30.11.2026). **Diese Prosa ist ungeprüft, hat keinen Status und gilt in dieser Stufe nicht als gegeben.** Ungeprüft sind insbesondere das Lemma (A) dim V_0 ≤ 2e und die Ungleichung (B) e ≤ 2δ + 2η aus `erkundung/s10-01-lemma-ungleichung.md`, die Liste der Restfälle und die Gleichung a_l·Θ(j) = Σ_i (a_l·b_i − a_i·b_l)·j_i.
+
+**Ziel.** Der Lean-Satz
+
+```lean
+theorem lower_bound_family3 (K : Type u) [Field K] (k : ℕ) (hk : 2 ≤ k) :
+    24 * k + 16 ≤ tensorRank K 3 2 (5 * k + 3)
+```
+
+in einer eigenen Aussagen-Datei nach dem Muster von `lean/MatMulRank/ChallengeFamily.lean` (nur Lean-Kern und Mathlib, Block der gemeinsamen Definitionen zeichengleich), mit eigener Lösungsdatei und eigener Comparator-Konfiguration. Die Dateien der drei Einträge zu 4×2×4, 3×2×7 und zur Familie ⟨3,2,5k+2⟩ bleiben unverändert, neue Aussagen stehen in neuen Dateien.
+
+**Weg in sieben Gliedern:**
+
+1. Rahmen: Normalform mit (SC), (SN2), (FE) und keine Nullformen bei Länge 24k + 15, über einem unendlichen Körper (`Fam.frame_gen` liegt für alle m und r vor)
+2. Restfälle für m = 5k + 3, r = 24k + 15 aus Yangs Ungleichungen: die Werte von rk L, rk H, dim N und dim V_0
+3. dim K″ in jedem Restfall, aus (★) (`S8.kpp_dim_bound_alg`) und K′ ⊕ Θ(J³_0) ⊆ K″
+4. (K1) Für jedes Verfahren mit (SC), jedes j ∈ J³_0 und l = 1, 2 liegt a_l·Θ(j) in K″. Ist dim K″ = dim K′ + dim J³_0, so ist K″ unter a_1 und a_2 abgeschlossen
+5. (K2) Für jedes Verfahren mit (SC) und (FE), dessen K″ unter a_1 und a_2 abgeschlossen ist, gilt 2·(r − dim K″) ≤ |Y|
+6. (K3) Für jedes Verfahren mit (SC) gilt dim V_0 + 2·|Y| ≤ 4·dim K′ (das ist dim V_0 ≤ 2e)
+7. Kern und Endsatz: In jedem Restfall widerspricht (K) den Zahlen aus Glied 2, sobald k ≥ 2 ist. Daraus der Endsatz über jedem Körper wie in Stufe 8
+
+**Der allgemeine Satz (K).** Die Glieder 4 bis 6 werden für alle m und r formuliert und zu einem Satz zusammengesetzt: Für jeden Körper K, alle m, r und jedes Verfahren der Länge r für ⟨3,2,m⟩ mit (SC) und (FE) gilt: Ist dim K″ = dim K′ + dim J³_0, so ist dim V_0 + 12m ≤ 4·dim K″. Der Wortlaut in Lean steht im Bauplan. Weicht er von dieser Fassung ab, steht die Abweichung mit Grund im Bauplan und im Logbuch.
+
+**Tor nach Runde 2.** Die Runden 1 und 2 enthalten nur:
+
+1. Den Bauplan in einem Stück (`lean/prosa/s11_familie3_bauplan.md`): alle Glieder mit Wortlaut für allgemeines k, (K1), (K2), (K3) und (K) für allgemeine m und r, zu jeder Aussage das vorhandene Lean-Gegenstück oder „fehlt“
+2. Eine unabhängige Nachrechnung von Glied 2 und Glied 3 durch einen zweiten Subagenten, der den Bauplan und die Prosa der Fremdmodelle nicht sieht, mit zwei Gegenproben: k = 0 (m = 3, Länge 15, dort gibt es Verfahren, der Weg darf keinen Widerspruch liefern) und k = 1 (m = 8, Länge 39; der Bericht sagt, welche Restfälle der Weg dort nicht schließt)
+3. (K1), (K2), (K3) und (K) als Lean-Sätze ohne `sorry`
+4. Eine Wegprüfung durch ein Fremdmodell (siehe unten)
+5. Die Aussagen-Datei, danach ihr Aussagen-Abgleich (ein Prüfer und ein Fremdmodell)
+6. Eine Karte der Restklassen als Papierauftrag (`erkundung/s11-restklassen.md`): Für m ≡ 0, 1, 2, 3, 4 mod 5 bei Länge ⌈(24m+2)/5⌉, welche Restfälle der Satz (K) schließt und welche offen bleiben. Sie beweist nichts und gehört nicht zum Ziel
+
+Liegt Punkt 3 am Ende von Runde 2 nicht ohne `sorry` auf `stufe11`, endet die Stufe mit Bericht. Dasselbe gilt, wenn bis dahin eine Lücke im Weg bestätigt und nicht geschlossen ist, oder wenn die Nachrechnung aus Punkt 2 einen Restfall findet, den der Weg für k ≥ 2 nicht schließt.
+
+**Wegprüfung durch ein Fremdmodell.** Eine Anfrage an GPT 6.2 Sol mit hoher Denkstufe über die Bridge, in Runde 1. Gegenstand sind die Glieder 3 bis 7 in der Fassung des Bauplans mit den nötigen Definitionen. Die Frage lautet nur: An welcher Stelle folgt ein Schritt nicht? Erwünschtes Ergebnis, Vorgeschichte und die Urteile anderer Modelle werden nicht mitgegeben. Nennt die Antwort eine bestimmte Stelle, ist das eine gemeldete Lücke im Sinn dieser Stufe. Nennt sie keine, ändert das keinen Status und ersetzt keinen Lean-Beweis. Justus hebt dafür die Sperre „kein Gegenlesen von Prosa vor einer Formalisierung“ für diese eine Anfrage auf.
+
+**Nach dem Tor,** wie in Stufe 8: Gerüst aller Aussagen des Bauplans mit `sorry`, der Endsatz ohne eigenes `sorry` aus ihnen zusammengesetzt, dann die Beweise. **Probe:** ein zweiter Beweis der Aussage von `Fam.kern_fam` (Familie ⟨3,2,5k+2⟩) aus (K), in einer eigenen Datei, ohne die Dateien zu B-036 zu ändern. Die Probe ändert keinen Status.
+
+**Zweig.** Sammelzweig `stufe11`, vom Orchestrator aus `main` angelegt und in die Workflows aufgenommen. Pull Requests, die Dateien unter `lean/` oder Workflows ändern, gehen dorthin. `main` bleibt unter `lean/` unverändert. Nach `main` gemergt wird erst, wenn der Endsatz ohne `sorry` bewiesen ist und Justus den Merge freigibt.
+
+**Aussagen ändern, Lücken, Fortschritt:** wie in Stufe 6 (Abschnitte „Aussagen ändern“, „Lücken“ und „Fortschritt nach Abbruchregel 2 in Stufe 6“), mit `stufe11` an der Stelle von `stufe6`. Vor dem Gerüst zählt als Fortschritt einer Runde, dass einer der Punkte 1, 2, 3 oder 5 des Tors neu vorliegt.
+
+**Prüfung.** Zwischenaussagen erhalten keinen eigenen Status, auch der Satz (K) nicht. Den Status geprüft erhält nur der Endsatz, nach 5.1, mit Bau, Axiom-Bericht, Zweitlauf und Comparator auf dem Commit, auf dem er liegt. Nichts aus Stufe 11 wird ohne Freigabe von Justus öffentlich als Ergebnis bezeichnet. README und `ergebnisse/` bleiben unverändert. Kein Agent reicht ein.
+
+**Fertig, wenn:** der Endsatz nach 5.1 geprüft ist; oder das Tor nach Runde 2 nicht erreicht ist; oder das Budget erschöpft ist; oder Abbruchregel 2 greift; oder eine gemeldete Lücke am Ende der zweiten Runde nach ihrer Meldung nicht geschlossen ist. In jedem Fall hält der Orchestrator an und berichtet.
+
+In Stufe 11 läuft kein unabhängiger Sucher. Fremdmodell: höchstens drei Anfragen, eine für die Wegprüfung und zwei für den Aussagen-Abgleich des Endsatzes (alle mit GPT 6.2 Sol). Abrufe aus dem Netz ohne geänderte Browser-Kennung. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier.
+
+### Stufe 12: 3×2×8 in Lean
+
+Beschlossen von Justus mit Version 0.14. Stufe 12 beginnt mit seiner Startnachricht, frühestens wenn `stufe11` nach `main` gemergt ist und `erkundung/astra-erweiterung-4/` auf `main` liegt. Sie sucht kein Verfahren mit 39 Produkten. Zum Ziel gehören keine anderen Formate und keine anderen Restklassen.
+
+Ausgangslage: Der Satz der Stufe 11 gilt für k ≥ 2 (B-037). Für k = 1, also m = 8 und Länge 39, schließt der Satz (K) nur einen der drei Restfälle (`lean/prosa/s11_familie3_bauplan.md`, Abschnitt 13.2). Seither liegt Prosa von GPT 6.2 Sol vor, die alle Restfälle auszuschließen behauptet (`erkundung/astra-erweiterung-4/openrouter/antwort-sol.md`), dazu eine Nachrechnung von Hand aus einem Chat außerhalb des Projekts (`erkundung/astra-erweiterung-4/nachrechnung.md`). **Beides ist ungeprüft, hat keinen Status und gilt in dieser Stufe nicht als gegeben.** Die obere Schranke 40 ist die Formel von Hopcroft und Kerr; im Repo liegt dazu weder ein Verfahren noch ein Lean-Satz.
+
+**Ziel.** Der Lean-Satz
+
+```lean
+theorem rank_three_two_eight_eq_40 (K : Type u) [Field K] : tensorRank K 3 2 8 = 40
+```
+
+in einer eigenen Aussagen-Datei nach dem Muster von `lean/MatMulRank/Challenge327.lean` (nur Lean-Kern und Mathlib, Block der gemeinsamen Definitionen zeichengleich), mit eigener Lösungsdatei und eigener Comparator-Konfiguration. Die Dateien der vier vorhandenen Aussagen bleiben unverändert, neue Aussagen stehen in neuen Dateien.
+
+**Weg in sieben Gliedern:**
+
+1. Vorhanden aus Stufe 11, dort für k ≥ 1 bewiesen: Rahmen, Restfälle, dim K″ = dim K′ + dim J³_0, und der Ausschluss des Restfalls mit dim V_0 = 1 durch (K). Aus (K2) und (K3) bleiben für m = 8, r = 39: der Fall dim V_0 = 0 mit |Y| = 30 und der Fall dim V_0 = 2 mit |Y| = 28 oder |Y| = 29
+2. Allgemeine Bausteine, für alle m und r und jedes Verfahren mit (SC). Sei D der Raum der Paare (u, s) ∈ K′ × K′, für die b_0·u − s auf Y verschwindet. Für h ∈ D_N und λ ∈ K² seien ℓ = λ_1a_1 + λ_2a_2, c = λ_1c_1 + λ_2c_2 und F_λ(h) = (π(ℓh) − ℓπ(h) + ch, b_0π(ℓh) − (ℓb_0 + c)π(h)).
+   - (D1) dim D = 2·dim K′ − |Y|
+   - (D2) F_λ(h) liegt in D, und für F_λ(h) = (u, s) ist b_0u − s = c·(π(h) + b_0h)
+   - (D3) Für v ∈ V_0 ist c²·v = c·u + ℓ·g − g′, mit (u, s) = F_λ(v), g = b_0u − s und g′ der entsprechende Ausdruck für F_λ(ℓv)
+   - (D4) Für λ ≠ 0 ist die Multiplikation mit c auf D_N injektiv
+3. (E0), für alle m und r: Ist |Y| = 2·dim K′, so ist 3·dim D_N ≤ m. Das schließt den Fall dim V_0 = 0
+4. (E1), für alle m und r: Ist |Y| + 1 = 2·dim K′, so ist dim V_0 ≤ 1. Das schließt |Y| = 29
+5. Hauptfall |Y| = 28: der Gleichheitsfall von (K2); D = U × U mit U = K′ ∩ K^Ω und dim U = 1; D_N = V_0 + a_1V_0 + a_2V_0; jede Faser in Ω hat ein Element, und ein Erzeuger von U ist auf ganz Ω ungleich null; b_0 ist auf Ω ohne Einschränkung paarweise verschieden; daraus ein Büschel X·R − S von Abbildungen D_N → K², das für elf Werte von X Rang höchstens 1 hat; daraus ein Widerspruch zu dim V_0 = 2. Der Bauplan zerlegt dieses Glied in Einzelschritte. Er darf den Basiswechsel durch eine stärkere Fassung des Rahmens ersetzen
+6. Kern und untere Schranke: Über keinem unendlichen Körper gibt es ein Verfahren der Länge 39 mit (SC), (SN2), (FE). Daraus 40 ≤ R_K(⟨3,2,8⟩) über jedem Körper wie in den Stufen 8 und 11
+7. Obere Schranke: ein Verfahren mit 40 Produkten und ganzzahligen Koeffizienten, abgelegt unter `verfahren/`, von den beiden vorhandenen Prüfprogrammen nach 5.2 bestätigt, und daraus ein Lean-Satz R_K(⟨3,2,8⟩) ≤ 40 über jedem Körper nach dem Muster von `lean/YangBounds/Upper3x2x7.lean`. Der Endsatz folgt aus Glied 6 und 7
+
+**Tor nach Runde 2.** Die Runden 1 und 2 enthalten nur:
+
+1. Den Bauplan in einem Stück (`lean/prosa/s12_328_bauplan.md`): alle Glieder mit Wortlaut, (D1) bis (D4), (E0) und (E1) für allgemeine m und r, Glied 5 in Einzelschritten, zu jeder Aussage das vorhandene Lean-Gegenstück oder „fehlt“
+2. Eine Gegenprobe mit dem Rechner durch einen zweiten Subagenten, der den Bauplan, die Antwort von Sol und die Nachrechnung nicht sieht. Er erhält nur die Definitionen und den Wortlaut von (D1) bis (D4), (E0) und (E1) und rechnet sie exakt über ℚ an den Verfahren und Normalformen aus `erkundung/s10-01/gegenprobe.py` nach. Der Bericht nennt jeden Verstoß und sagt, an wie vielen Verfahren jede Voraussetzung überhaupt erfüllt war
+3. (D1) bis (D4), (E0) und (E1) als Lean-Sätze ohne `sorry`, dazu der Ausschluss der beiden Nebenfälle aus Glied 3 und 4 für m = 8, r = 39
+4. Die Wegprüfung von Glied 5 (siehe unten)
+5. Die Aussagen-Datei, danach ihr Aussagen-Abgleich (ein Prüfer und ein Fremdmodell)
+6. Das Verfahren mit 40 Produkten als Datei, von beiden Prüfprogrammen bestätigt
+
+Liegt Punkt 3 am Ende von Runde 2 nicht ohne `sorry` auf `stufe12`, endet die Stufe mit Bericht. Dasselbe gilt, wenn bis dahin eine Lücke im Weg bestätigt und nicht geschlossen ist, oder wenn die Gegenprobe aus Punkt 2 einen Verstoß findet.
+
+**Wegprüfung von Glied 5.** Zwei Leser, unabhängig voneinander, in Runde 1 oder 2: ein Prüfer und eine Anfrage an GPT 6.2 Astra mit hoher Denkstufe über die Bridge, als Batch. Astra und nicht Sol, weil die Vorlage von Sol stammt. Gegenstand ist Glied 5 in der Fassung des Bauplans mit den nötigen Definitionen und den Aussagen, die es aus den Gliedern 1 und 2 benutzt. Die Frage lautet nur: An welcher Stelle folgt ein Schritt nicht? Herkunft, erwünschtes Ergebnis, Vorgeschichte und die Urteile anderer Leser werden nicht mitgegeben. Nennt ein Leser eine bestimmte Stelle, ist das eine gemeldete Lücke im Sinn dieser Stufe. Nennt keiner eine, ändert das keinen Status und ersetzt keinen Lean-Beweis. Justus hebt dafür die Sperre „kein Gegenlesen von Prosa vor einer Formalisierung“ für diese beiden Leser auf.
+
+**Nach dem Tor,** wie in Stufe 8: Gerüst aller noch fehlenden Aussagen des Bauplans mit `sorry`, der Endsatz ohne eigenes `sorry` aus ihnen zusammengesetzt, dann die Beweise. **Zusatz ohne Status:** der Satz 24k + 16 ≤ R_K(⟨3,2,5k+3⟩) für k ≥ 1 in der Projektbibliothek, zusammengesetzt aus dem Satz der Stufe 11 und Glied 6, in einer eigenen Datei, ohne die Dateien zu B-037 zu ändern.
+
+**Zweig.** Sammelzweig `stufe12`, vom Orchestrator aus `main` angelegt und in die Workflows aufgenommen. Pull Requests, die Dateien unter `lean/`, `verfahren/` oder Workflows ändern, gehen dorthin. `main` bleibt unter `lean/` unverändert. Nach `main` gemergt wird erst, wenn der Endsatz ohne `sorry` bewiesen ist und Justus den Merge freigibt.
+
+**Aussagen ändern, Lücken, Fortschritt:** wie in Stufe 6 (Abschnitte „Aussagen ändern“, „Lücken“ und „Fortschritt nach Abbruchregel 2 in Stufe 6“), mit `stufe12` an der Stelle von `stufe6`. Vor dem Gerüst zählt als Fortschritt einer Runde, dass einer der Punkte 1, 2, 3, 5 oder 6 des Tors neu vorliegt.
+
+**Prüfung.** Zwischenaussagen erhalten keinen eigenen Status, auch (D1) bis (D4), (E0), (E1), die untere und die obere Schranke nicht. Den Status geprüft erhält nur der Endsatz, nach 5.1, mit Bau, Axiom-Bericht, Zweitlauf und Comparator auf dem Commit, auf dem er liegt. Nichts aus Stufe 12 wird ohne Freigabe von Justus öffentlich als Ergebnis bezeichnet. README und `ergebnisse/` bleiben unverändert. Kein Agent reicht ein.
+
+**Fertig, wenn:** der Endsatz nach 5.1 geprüft ist; oder das Tor nach Runde 2 nicht erreicht ist; oder das Budget erschöpft ist; oder Abbruchregel 2 greift; oder eine gemeldete Lücke am Ende der zweiten Runde nach ihrer Meldung nicht geschlossen ist. In jedem Fall hält der Orchestrator an und berichtet. Der Bericht nennt auch, welche Glieder ohne `sorry` vorliegen, wenn der Endsatz nicht erreicht ist.
+
+In Stufe 12 läuft kein unabhängiger Sucher. Fremdmodell: höchstens drei Anfragen, eine an GPT 6.2 Astra für die Wegprüfung und zwei an GPT 6.2 Sol für den Aussagen-Abgleich des Endsatzes. Abrufe aus dem Netz ohne geänderte Browser-Kennung. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier.
 
 ---
 
@@ -445,6 +552,8 @@ Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet 
 | 8 | 10, je bis zu 6 Subagenten, höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung, zwei für den Aussagen-Abgleich des Endsatzes). Tor nach Runde 2 (Abschnitt 3) |
 | 9 | 1, bis zu 4 Subagenten, keine Fremdmodell-Anfrage |
 | 10 | 3, je bis zu 4 Subagenten, keine Fremdmodell-Anfrage |
+| 11 | 10, je bis zu 6 Subagenten, höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung, zwei für den Aussagen-Abgleich des Endsatzes). Tor nach Runde 2 (Abschnitt 3) |
+| 12 | 10, je bis zu 6 Subagenten, höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung mit GPT 6.2 Astra, zwei für den Aussagen-Abgleich des Endsatzes mit GPT 6.2 Sol). Tor nach Runde 2 (Abschnitt 3) |
 
 Die Zahlen sind Startwerte. Nur Justus ändert sie.
 
@@ -455,7 +564,7 @@ Die Zahlen sind Startwerte. Nur Justus ändert sie.
    - a) ein neues Artefakt mit Status geprüft, das eine Schranke des Zielformats ändert oder einen benannten Fall der Fallunterscheidung ausschließt
    - b) eine neue Behauptung dieser Art mit Status behauptet, die ein Prüfer und ein Fremdmodell unabhängig voneinander bestätigt haben. Sie muss bis zum Ende der übernächsten Runde Status geprüft haben. Sonst zählt sie nachträglich nicht, und der Zähler wird neu berechnet
 
-   In den Stufen 5, 6 und 8 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In den Stufen 7, 9 und 10 wird diese Regel nicht angewandt.
+   In den Stufen 5, 6, 8, 11 und 12 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In den Stufen 7, 9 und 10 wird diese Regel nicht angewandt.
 
    Die Bestätigung eines schon bekannten Werts zählt nicht. Jeder Runden-Eintrag im Logbuch nennt den Zählerstand je Spur und, bei Fortschritt nach b), die Frist.
 
@@ -540,6 +649,8 @@ Testweise seit 25.11.2026: Der Orchestrator führt das Projekt ohne Rückfragen 
 - In Spur P der Stufe 5 ist der Sammelzweig `portierung` das Ziel der Pull Requests
 - In Stufe 6 ist der Sammelzweig `stufe6` das Ziel aller Pull Requests, die Dateien unter `lean/` oder Workflows ändern
 - In Stufe 8 ist es der Sammelzweig `stufe8`
+- In Stufe 11 ist es der Sammelzweig `stufe11`
+- In Stufe 12 ist es der Sammelzweig `stufe12`, auch für Dateien unter `verfahren/`
 - In den Stufen 9 und 10 gehen alle Pull Requests an `main`
 
 ### 11.2 Rechte des Orchestrators
@@ -572,11 +683,11 @@ Auch der Orchestrator darf nicht:
 - PROTOKOLL.md oder CLAUDE.md ändern
 - selbst beweisen oder prüfen (Abschnitte 4 und 5)
 - etwas veröffentlichen oder nach außen Kontakt aufnehmen (Abschnitt 9)
-- über Stufe 10 hinaus weiterarbeiten, in Stufe 10 andere Fragen bearbeiten als die dort genannten oder bei einem Register etwas einreichen
+- über Stufe 12 hinaus weiterarbeiten, in Stufe 12 ein anderes Ziel als das dort genannte angreifen oder bei einem Register etwas einreichen
 
 Er hält an und berichtet an Justus, wenn:
 
 - eine Abbruchregel greift
-- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7, 8, 9 oder 10 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
+- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7, 8, 9, 10 oder 11 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
 - die Plattform eine nötige Aktion verweigert und es keinen Ausweg nach diesem Protokoll gibt
 - eine Regel dieses Protokolls geändert werden müsste, um weiterzukommen

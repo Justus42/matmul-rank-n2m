@@ -11,7 +11,7 @@ on:
       - ".github/workflows/zweitlauf-b016.yml"
       - "lean/Zweitlauf/**"
   push:
-    branches: [main, portierung, stufe6, stufe8]
+    branches: [main, portierung, stufe6, stufe8, stufe11, stufe12]
     paths:
       - ".github/workflows/zweitlauf-b016.yml"
       - "lean/Zweitlauf/**"
