@@ -816,3 +816,10 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
   - S11-13 D-09 `lean/YangBounds/Fam3Kpp.lean`
   - Begründung des Orchestrators, im Wortlaut: „Keiner hängt am Ergebnis eines anderen: D-08 und D-09 benutzen die Aussagen der anderen, solange sie `sorry` tragen (Bauplan 11.3).“
 - Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 4: Bitte um Merge (Schreibhand, aus der Meldung des Orchestrators, in Git nachgesehen)
+
+- **Pull Request 304** (S11-09, D-05 `Fam3.no_zero_forms_fam3`, an `stufe11`, Kopf `269f692`): Das Berechtigungssystem hat dem Thread den Merge verweigert. Kein Umweg über einen anderen Thread. Der Orchestrator hat Justus am 30.11.2026 um 10:41 UTC einmal für diese Runde um den Merge gebeten (Protokoll 11.2). Stand beim Eintrag: offen.
+- Lauf auf dem Pull Request, von der Schreibhand im Log nachgesehen (Lauf 46399600168, Job 141782317183, success, Merge-Commit `a73aa83`): „'YangBounds.Fam3.no_zero_forms_fam3' depends on axioms: [propext, Classical.choice, Quot.sound]“; Summenzeile „SKELETON <3,2,5k+3> (D-01 to D-15): 8 with sorryAx, 6 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14“ (gebaut gegen einen Stand von `stufe11` vor den Merges von Pull Request 303, 305 und 306).
+- Die übrigen Pull Requests der Runde 4 sind gemergt: 302 (`4bf35e0`, 10:22:44 UTC), 303 (`358fd08`, 10:27:25 UTC), 305 (`b872d0b`, 10:29:15 UTC), 306 (`e0aabfa`, 10:41:12 UTC). Der Runden-Eintrag zu Runde 4 folgt nach dem Merge von Pull Request 304.
+- Kein Statuswechsel.
