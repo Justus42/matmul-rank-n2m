@@ -1,4 +1,4 @@
-# S6-28: Comparator in GitHub Actions for both Challenge/Solution pairs of lean/.
+# S6-28: Comparator in GitHub Actions for the Challenge/Solution pairs of lean/ (listed below).
 #
 # Stage 5 ran `lake comparator` locally (palomar/BELEGE.md, section 1.7 and runall.sh in
 # section 9). This job repeats those steps in Actions, on the commit of the push or dispatch:
@@ -11,9 +11,11 @@
 #   con-ron  `con-ron --jobs=2 --verified` on the Solution export.
 #   control  run B again with `permitted_axioms` without `Classical.choice`; must be rejected.
 #
-# Pairs: `comparator.json` (<4,2,4>, unchanged), `comparator327.json` (<3,2,7>) and, from S8-19
-# on, `comparatorFamily.json` (the family <3,2,5k+2>, MatMulRank.ChallengeFamily against
-# MatMulRank.SolutionFamily, same steps and the same control as the pair 327). The
+# Pairs: `comparator.json` (<4,2,4>, unchanged), `comparator327.json` (<3,2,7>), from S8-19
+# on `comparatorFamily.json` (the family <3,2,5k+2>, MatMulRank.ChallengeFamily against
+# MatMulRank.SolutionFamily, same steps and the same control as the pair 327) and, from S11-14
+# on, `comparatorFamily3.json` (the family <3,2,5k+3>, MatMulRank.ChallengeFamily3 against
+# MatMulRank.SolutionFamily3, same steps and the same control). The
 # configuration files under lean/ are only read; the NanoDa variants are written to
 # $RUNNER_TEMP and copied into lean/ for run A only. Nothing is submitted anywhere.
 
@@ -27,8 +29,9 @@ on:
       - "lean/comparator.json"
       - "lean/comparator327.json"
       - "lean/comparatorFamily.json"
+      - "lean/comparatorFamily3.json"
   push:
-    branches: [main, stufe6, stufe8]
+    branches: [main, stufe6, stufe8, stufe11]
     paths:
       - ".github/workflows/comparator.yml"
       - "lean/**"
@@ -59,8 +62,8 @@ jobs:
           tc="$(tr -d '[:space:]' < lean-toolchain)"
           echo "lean-toolchain: $tc"
           echo "LEAN_TOOLCHAIN=$tc" >> "$GITHUB_ENV"
-          sha256sum comparator.json comparator327.json comparatorFamily.json MatMulRank/*.lean
-          cat comparator.json comparator327.json comparatorFamily.json
+          sha256sum comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json MatMulRank/*.lean
+          cat comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json
 
       - name: Install elan, toolchain and bubblewrap
         run: |
@@ -96,7 +99,7 @@ jobs:
           set -uo pipefail
           BWRAP="$(command -v bwrap)"
           fail=0
-          for pair in 444:comparator.json 327:comparator327.json fam:comparatorFamily.json; do
+          for pair in 444:comparator.json 327:comparator327.json fam:comparatorFamily.json fam3:comparatorFamily3.json; do
             tag="${pair%%:*}"; cfg="${pair#*:}"
             O="$RUNNER_TEMP/cmp$tag"; mkdir -p "$O/judge/home" "$O/judge/tmp"
             python3 - "$cfg" "$O/nanoda.json" "$O/judge/control-axioms.json" "$B/nanoda_bin" <<'EOF'
