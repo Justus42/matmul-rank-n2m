@@ -27,6 +27,10 @@
 # from MatMulRank.SolutionFamily and the project theorems behind it, and `leanchecker --fresh`
 # on MatMulRank.SolutionFamily.
 #
+# S11-14: the same for the family <3,2,5k+3>: `#print axioms` for MatMulRank.lower_bound_family3
+# from MatMulRank.SolutionFamily3 and the project theorems behind it, and `leanchecker --fresh`
+# on MatMulRank.SolutionFamily3.
+#
 # Nothing under lean/ is changed. The existing workflows lean-project.yml and
 # lean-build.yml and their script are not used or touched.
 
@@ -61,6 +65,7 @@ env:
   EXTRA_THEOREMS: YangBounds.Gleich444.rank_four_two_four_eq_26 MatMulRank.rank_four_two_four_eq_26
   THEOREMS_327: MatMulRank.rank_three_two_seven_eq_35 YangBounds.K327.rank_eq_35 YangBounds.K327.lower_bound_35 YangBounds.Upper3x2x7.rank_three_two_seven_le_35
   THEOREMS_FAM: MatMulRank.lower_bound_family YangBounds.Fam.lower_bound_family YangBounds.Fam.no_algorithm_family
+  THEOREMS_FAM3: MatMulRank.lower_bound_family3 YangBounds.Fam3.lower_bound_family3 YangBounds.Fam3.no_algorithm_family3
 
 jobs:
   zweitlauf:
@@ -182,7 +187,7 @@ jobs:
           echo "L4C-SUMMARY|checked=$((ok+bad))|ok=$ok|failed=$bad" > "$RUNNER_TEMP/l4c_summary.txt"
           [ $bad -eq 0 ]
 
-      - name: "#print axioms for the final theorems (4x2x4, 3x2x7 and the family)"
+      - name: "#print axioms for the final theorems (4x2x4, 3x2x7 and the families)"
         if: always()
         working-directory: target/lean
         run: |
@@ -192,7 +197,8 @@ jobs:
             printf 'import YangBounds.Transponiert444\nimport YangBounds.Gleich444\nimport MatMulRank.Solution\n'
             printf 'import YangBounds.Upper3x2x7\nimport YangBounds.K327Endsatz\nimport MatMulRank.Solution327\n'
             printf 'import YangBounds.FamEndsatz\nimport MatMulRank.SolutionFamily\n'
-            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327 $THEOREMS_FAM; do
+            printf 'import YangBounds.Fam3Endsatz\nimport MatMulRank.SolutionFamily3\n'
+            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327 $THEOREMS_FAM $THEOREMS_FAM3; do
               printf '#check @%s\n#print axioms %s\n' "$t" "$t"
             done
           } > "$f"
@@ -237,6 +243,19 @@ jobs:
           rc=$?
           echo "L4C-FRESH|MatMulRank.SolutionFamily|exit=$rc"
           echo "L4C-FRESH|MatMulRank.SolutionFamily|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
+          exit $rc
+
+      - name: leanchecker --fresh on the module of the family 5k+3 Solution (at most 30 minutes)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 30
+        working-directory: target/lean
+        run: |
+          set -uo pipefail
+          lake env "$L4C_BIN" --fresh MatMulRank.SolutionFamily3
+          rc=$?
+          echo "L4C-FRESH|MatMulRank.SolutionFamily3|exit=$rc"
+          echo "L4C-FRESH|MatMulRank.SolutionFamily3|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
           exit $rc
 
       - name: Job summary
