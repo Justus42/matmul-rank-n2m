@@ -1,0 +1,87 @@
+Claudes Einordnung und Priorisierung sind sehr nüchtern und treffen den Kern — und Sols drei
+Beanstandungen an meiner vorigen Antwort sind sämtlich berechtigt.
+
+Zu Sols Kritik
+  ●​ „\mathcal{A}-stabiler Kern G“: Sol hat recht — bewiesen war nur a_1 G, a_2 G
+     \subseteq K'' (also G \subseteq K''_{(1)}), nicht a_i G \subseteq G. Erst bei \dim(K''/G) = 0
+     wird G = K'' tatsächlich stabil. Die Schlüsse bleiben intakt, die Bezeichnung war unsauber.
+  ●​ „Wörtlich übertragbar auf n = 4“ und das 4 \times 2 \times m-Lemma: Beides war zu
+     stark abgekürzt. Nur K^r = K'' + b_0 K' war ausgeschrieben, der Rest skizziert, und ein
+     Lemma mit offenen Platzhaltern r_4(m), m_0 ist formal nicht wohldefiniert.
+
+Zu Claudes Idee 1 (kürzerer Beweis) — der eigentliche Volltreffer
+Idee 1 trägt mathematisch vollständig und ist sogar noch stärker, als Claude sie beschreibt:
+  ●​ Was im n = 3-Beweis alles wegfällt: Nicht nur die letzten drei Glieder (G4′, Operatoren
+      \tau, \nu, lokaler Widerspruch G21′), sondern auch Glied 4 (f_0(N) = V_0 \cdot P_1 und v
+      \cdot P_2 \subseteq J) sowie der (G3)-Teil von Glied 7. Aus Glied 2, 3, 5 und 6 folgen
+      \dim K'' = 3m (\delta = 0) und K'' ist \mathcal{A}-Modul (\eta = 0). Die fünfzeilige
+      Faserzählung aus Teil B gibt unter (FE) sofort e = 0, also D = \{0\}. Dann braucht man von
+      Teil A nicht einmal die Dimensionsschranke 2e: Aus D = \{0\} folgt direkt u(v) = 0,
+      c_1(\pi(v) + b_0 v) = 0 und c_1(\pi(a_1 v) + b_0 a_1 v) = 0, also c_1^2 v = 0 und v = 0 —
+      Widerspruch zu \dim V_0 = 3k - 2 \ge 1. (Schöne Gegenprobe aus Teil C: In m7 Vgl. gilt e
+      = 0 und \dim N = 1, aber \dim \widehat S = 0. Der Widerspruch braucht also wirklich v,
+      a_1 v \in J \cap a_1^{-1} J, nicht nur f_0(N) \ne 0.)
+  ●​ Die entscheidende Brücke zu 4 \times 2 \times m: Sowohl Teil A als auch Teil B gelten
+      unverändert für jedes n \ge 2:
+         ○​ In Teil B nutzt K^r = K'' + b_0 K' \subseteq M + b_0 M und die Konstanz von b_0 auf
+             \Omega-Fasern die Zahl 3 nirgends; es folgt e = 2(r - nm) - \vert{}Y\vert{} \le 2\delta
+             + 2\eta für jedes n.
+         ○​ In Teil A nutzt der gesamte Beweis nur eine einzige Koordinate a_1, b_0, c_1:
+             \Phi_1(u, t) = (b_0 u - t)\vert{}_Y bleibt surjektiv (da K^r = K' + \sum_{i=0}^{n-1} b_i
+             J und c_i\vert{}_Y = 0 für alle i), (a_1 h, -h, 0, \dots, 0) \in J^n_0 hat \Theta-Bild -c_1
+             h, und Brent (D) gibt die Injektivität von \Theta. Damit gilt für jedes n \ge 2 allein
+             unter (SC): \dim\bigl\{v \in J : a_1 v \in J,\ a_1^2 v \in J\bigr\} \le 2e.
+         ○​ Konsequenz: Damit löst sich Sols Hauptkritik an der 4 \times 2 \times
+             m-Übertragung in Luft auf. Für n = 4 müssen weder \tau, \nu noch (G4′) noch der
+             lokale Widerspruch K-37 übertragen werden. Sobald im n = 4-Restfall \delta = 0,
+             \eta = 0 und die Existenz eines einzigen Vektors v \in J \setminus \{0\} mit a_1 v,
+             a_1^2 v \in J (erst recht V_0 \ne 0) feststehen, schlägt die Kombination aus Teil B
+             und Teil A den Fall sofort tot.
+
+Zu Claudes Idee 2 (Hilbert-Funktion / Betti-Tabelle / Boij–Söderberg)
+Die Strukturerkennung ist scharfsinnig, aber bei der Hoffnung auf Boij–Söderberg wäre ich
+deutlich skeptischer:
+  ●​ Was stimmt: Die Filtrierung J \subseteq J \cdot P_1 \subseteq J \cdot P_2 \subseteq
+       \dots \subseteq M liefert über das assoziierte graduierte Modul tatsächlich eine
+     Hilbert-Funktion, und die Faktoren 3 = \binom{3}{2} bzw. 6 = \binom{4}{2} sind exakt die
+     Koszul-Ränge.
+  ●​ Wo der grundsätzliche Haken liegt: Ein 0-dimensionaler K[a_1, a_2]-Modul mit einem
+     zusätzlichen Erzeuger x^* darf nach den scharfen Sätzen der kommutativen Algebra
+     (Macaulay / Gotzmann) und innerhalb des Boij–Söderberg-Kegels problemlos eine
+     beliebig lange konstante Stufenfolge 1, 1, \dots, 1 haben — genau wie im verbleibenden
+     Fall 2b bei m = 5k + 3, wenn x^* auf 3k Punkten in \Omega lebt. Der Grund ist prinzipiell:
+     Die reine K[a_1, a_2]-Modulstruktur kennt b_0 und die Brent-Gleichungen nicht (was
+     Teil B und das 5m + 1-Beispiel bereits belegen). Boij–Söderberg wird daher sehr
+     wahrscheinlich keine obere Schranke für \eta erzwingen, sondern höchstens schärfere
+     Koszul-/Syzygien-Ungleichungen zwischen den niedrigen Stufen (J, K', K'', f_0(N), V_0).
+  ●​ Trotzdem sinnvoll: Claudes Vorschlag, die Stufenhöhen \dim(J \cdot P_d) und \dim(K'
+     \cdot P_d) billig an den vorhandenen Verfahren mitauszugeben und bei Gelegenheit
+     einen Fachmann (oder Yang) danach zu fragen, kostet fast nichts und trennt schnell
+     zwischen echtem Muster und Zufall.
+
+Zu Claudes Idee 3 (andere Rollen des Tensors)
+Zu Recht am niedrigsten priorisiert. Die isolierten Abflachungen der anderen beiden Seiten
+liefern ebenfalls nur die untere Schranke 6m, und die transponierte Rolle \langle m, 2, 3 \rangle
+gibt schwächere Yang-Schranken. Ein Gewinn entstünde nur durch eine gekoppelte
+Ungleichung, die das Rangprofil der \alpha_t direkt gegen das der \beta_t oder C_t ausspielt —
+dafür liegt bisher kein Kandidat vor.
+
+Zum Fahrplan und zur 4 \times 2 \times m-Erkundung
+Claudes Plan (erst Eintrag 3 sauber abschließen, dann eine knappe Erkundung zu 4 \times 2
+\times 4 und 4 \times 2 \times 5) ist genau die richtige Reihenfolge. Zwei konkrete Punkte dafür:
+   1.​ Scharfe Zielzahl für die Erkundung: Für r = 6m + 1 (also 4 \times 2 \times 4 bei r = 25
+       und 4 \times 2 \times 5 bei r = 31) ist \dim K' = 2m + 1, sodass (\star)_4 genau \dim K'' \le
+       2m + 4 + \dim Z_2 liefert. Um \dim K'' = 4m (\delta = 0) zu erzwingen, lautet die exakte
+       Schwelle \dim Z_2 \le 2m - 4 \qquad (\text{also } \le 4 \text{ bei } m = 4,\ \le 6 \text{ bei } m
+       = 5). Dabei ist Z_2 gerade der Kern der schiefsymmetrischen Abbildung H_4 : J^3 \to
+       Q^3, (h_{12}, h_{13}, h_{23}) \mapsto ([a_2 h_{12} + a_3 h_{13}], [-a_1 h_{12} + a_3
+       h_{23}], [-a_1 h_{13} - a_2 h_{23}]) — das direkte n = 4-Analogon von Yangs H : J \to
+       Q^2. Bei m = 4, r = 25 (\dim Q = 5) muss H_4 : K^{12} \to K^{15} also mindestens Rang 8
+       haben; bei m = 5, r = 31 (\dim Q = 6) muss H_4 : K^{15} \to K^{18} mindestens Rang 9
+       haben. Das lässt sich direkt gegen die Restfall-Ungleichungen aus yang_n4.md prüfen.
+   2.​ Einordnung der Lean-Stufe für Teil A: Sie hinter die 4 \times 2 \times m-Erkundung zu
+       stellen, bleibt richtig — aber wenn die Erkundung positiv ausfällt, gewinnt eine allgemeine
+       {n m r}-Formalisierung von Teil A und Teil B enorm an Wert: Sie liefert dann nicht nur den
+       kürzeren Zweitbeweis für n = 3, sondern spart bei n = 4 den gesamten schweren Teil des
+       Kerns ein.
+
