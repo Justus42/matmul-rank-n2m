@@ -11,8 +11,8 @@ public import YangBounds.S8KppAnwendung
 
 Task S11-06 (stage 11, round 3): skeleton, statement D-08 of
 `lean/prosa/s11_familie3_bauplan.md` (Section 8.2, consequences of Glied 2 and step (3.1)).
-The proof is `sorry` in the skeleton; a later task proves it in this file (from D-06, D-07,
-`Fam.scaled_basics_gen`, `Fam.spaces_gen`, `K327.decomp_finrank_Kprime`).
+Task S11-12 (stage 11, round 4): proof of D-08 from D-06, D-07, `Fam.scaled_basics_gen`,
+`Fam.spaces_gen`, `K327.decomp_finrank_Kprime`.
 
 Numbers of the family: `m = 5k + 3`, `r = 24k + 15`, `k ≥ 1`.
 -/
@@ -40,7 +40,16 @@ theorem spaces_fam3 (k : ℕ) (hk : 1 ≤ k)
         (finrank K (f0N alg) = 3 * k ∧
           (finrank K (V0 alg) + 3 = 3 * k ∨ finrank K (V0 alg) + 2 = 3 * k) ∧
           finrank K (J30 alg) = 6 * k + 3)) := by
-  sorry
+  have h1 : YangN3Teil3.SN1 alg := (scaled_basics_gen alg hs).1
+  obtain ⟨-, -, -, hf0N, hV0, hfin, -⟩ := spaces_gen alg hs
+  have hN : finrank K (f0N alg) = finrank K (YangN3Teil3.N alg) := by rw [← hf0N, hfin]
+  have hS : finrank K (V0 alg) = finrank K (YangN3Teil3.Ssub alg) := by rw [← hV0, hfin]
+  have hKp := decomp_finrank_Kprime alg
+  have hJ := finrank_J30_add_rank_L alg hs
+  refine ⟨by omega, ?_⟩
+  rcases (restfall_fam3 k hk alg h1 h2).2 with ⟨hL, -, hN', hS'⟩ | ⟨hL, -, hN', hS'⟩
+  · exact Or.inl ⟨by omega, by omega, by omega⟩
+  · exact Or.inr ⟨by omega, by omega, by omega⟩
 
 end Fam3
 end YangBounds
