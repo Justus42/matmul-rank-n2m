@@ -16,7 +16,7 @@ Wortlaut unverändert wie im Gerüst (S11-06, `Fam3Restfall.lean`). Keine Änder
 Wie `Fam.restfall_fam`, mit den Zahlen dieser Familie. Benutzt werden nur `YangN3Teil3.finrank_Kbar` (dim Q + 4m = r), `rank_L_le_q`, `ineq_G`, `lemma_I`, `lemma_H`, `K327.restfall_Ssub_add_two_le` (Ŝ ≠ 0 ⇒ dim Ŝ + 2 ≤ dim N) und der Rangsatz für H. Alle gelten für allgemeines m, r und tragen kein `sorry`.
 
 1. dim Q = 4k + 3; aus (G) und rk L ≤ dim Q folgt rk H ≤ 2k + 3, also dim N ≥ 3k ≥ 2 und min(2, dim N) = 2 in (I).
-2. Ŝ = 0: (H) gibt 3k + rk L ≤ … nur mit rk L = 4k + 3 und k = 1; dann ist dim Ŝ = 0 = 3k − 3 (Fall 2a).
+2. Ŝ = 0: (H) gibt dim N + rk L ≤ 2·rk H. Bei rk L = 4k + 2 hieße das (3k + 1) + (4k + 2) ≤ 4k + 4, also 3k ≤ 1, unmöglich für k ≥ 1. Also rk L = 4k + 3 und 3k + (4k + 3) ≤ 4k + 6, also k = 1 und dim Ŝ = 0 = 3k − 3 (Fall 2a).
 3. Ŝ ≠ 0: Fallunterscheidung rk L = 4k + 2 (Fall 1) oder nicht (dann rk L = 4k + 3, Fall 2a oder 2b).
 
 Jeder Schritt ist lineare Arithmetik (`omega`). Das deckt sich mit der Rechnung in Abschnitt 3 des Bauplans (Glied 2). **Keine Lücke gefunden.**
