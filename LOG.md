@@ -937,3 +937,7 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
   - (d) „Abschnitt 11.4 von Protokoll 0.14 nennt beim Anhalten die Stufe 12 nicht in der Liste der Fertig-Kriterien; Abschnitt 3 sagt für Stufe 12 „In jedem Fall hält der Orchestrator an und berichtet“. Ich halte danach an. Das Protokoll ändert nur Justus; bitte als Punkt für ihn in STATUS.“ (In `STATUS.md` als Punkt 31.)
 - Justus verlangt Bericht mit Verbrauch am Tor und am Ende.
 - Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 12: Abweichung beim Start-Eintrag (Schreibhand)
+
+- Beim Anlegen des Pull Requests für den Start-Eintrag war der Push des Eintrags abgelehnt worden, weil der Arbeitszweig der Schreibhand noch auf dem Workflow-Commit `01a19f3` stand. Der danach angelegte und von der Schreibhand gemergte Pull Request 318 an `main` brachte deshalb nicht den Eintrag, sondern `01a19f3` nach `main` (Merge `fc3e06e`). Folge: `stufe12` steht auch auf `main` in den Push-Zweigen der vier Workflows, inhaltsgleich mit `stufe12` bei `6977f77`. Nach Protokoll gehen Pull Requests, die Workflows ändern, an `stufe12`. Nicht rückgängig gemacht; ob zurückgenommen wird, entscheidet der Orchestrator. `lean/` auf `main` unverändert. Der Start-Eintrag kommt mit einem eigenen Pull Request.
