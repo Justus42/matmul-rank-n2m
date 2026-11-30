@@ -1098,3 +1098,14 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
 - **Verbrauch Stufe 12:** 5 von 10 Runden; 18 Subagenten (5, 5, 1, 6, 1); 2 von 3 Fremdmodell-Anfragen (Astra 0,07 US-$, Sol unter 0,01 US-$), die dritte (Sol, Aussagen-Abgleich des Endsatzes) nicht gestellt. Dauer aus Git und Actions: Startnachricht 15:46:16 UTC bis Ende des Zweitlaufs auf `14f8ea4` 19:49:24 UTC, etwa 4 Stunden 3 Minuten. Darin Wartezeit auf Merges durch Justus etwa 6 Minuten: PR 322 und 324 (Bitte 16:14 UTC, Merges 16:15:44 und 16:16:01 UTC, etwa 2 Minuten) und PR 329 (Bitte 16:47 UTC, Merge 16:50:52 UTC, etwa 4 Minuten). Weitere Merge-Bitten an Justus sind in dieser Stufe nicht gemeldet; der Merger ist aus Git nicht unterscheidbar.
 - **Offene Punkte für Justus** in `STATUS.md`: 32 (Workflow-Commit aus PR 318 auf `main`), 33 (Merge von `stufe12` nach `main`), 34 (öffentliche Nennung von B-038), 35 (Gegenprobe zu (D3) und (E1)), 36 (Offenlegung von S12-11), 37 (Hilfszweige der Bridge).
 - Der Orchestrator hält an und berichtet.
+
+## 30.11.2026 · Stufe 12, Nachtrag nach dem Ende der Stufe (Schreibhand, aus der Meldung des Orchestrators, in Git und Actions nachgesehen)
+
+- S12-17 hat nach dem Schlusslauf seinen Bericht mit Pull Request 346 nach `stufe12` gemergt: Commit `42ed89e` 19:50:24 UTC, Merge `938b5a6` 19:54:56 UTC. Der Kopf von `stufe12` liegt damit einen Commit hinter dem geprüften Commit `14f8ea4`.
+- In Git nachgesehen: Pull Request 346 ändert nur `lean/prosa/s12_17_schlusslauf.md` (Diff `14f8ea4`..`938b5a6`: eine Datei). `lean/MatMulRank/Challenge328.lean` (Blob `7357b0c`) und `lean/MatMulRank/Solution328.lean` (Blob `5069c70`) sind auf `14f8ea4` und `938b5a6` gleich.
+- Läufe auf `938b5a6`, von der Schreibhand im Log nachgesehen:
+  - Bau 46500424188, Job 142136622296, success (19:55:05–19:59:01 UTC): „commit: 938b5a684e485949ca4cdeb1e4a463f3bb14524f“, SORRY 0 (Deklarationen und Tokens), „TOTAL: STANDARD=175“, „SKELETON <3,2,8> (L-01 to L-36): 0 with sorryAx, 36 without sorryAx (STANDARD), 0 OTHER or MISSING, of 36“, „'MatMulRank.rank_three_two_eight_eq_40' depends on axioms: [propext, Classical.choice, Quot.sound]“.
+  - Comparator 46500423771, Job 142136620455, success (19:55:04–20:11:36 UTC): „CHECKED COMMIT: 938b5a6…“, Paare 444, 327, fam, fam3 und 328 je „OK“, Gegenprobe zu 328 „exit=1 (expected non-zero)“.
+  - Zweitlauf 46500423748, Job 142136620864, success (19:55:04–20:37:36 UTC): „lines with 'error': 0“, „L4C-SUMMARY|checked=113|ok=113|failed=0“, „L4C-FRESH|MatMulRank.Solution328|exit=0“, Endsatz nur `propext`, `Classical.choice`, `Quot.sound`.
+- Schlussmeldung von S12-17 zum Zweitlauf auf `14f8ea4` (Lauf 46487499873, Job 142105115844, 19:06:20 bis 19:49:21 UTC) laut Orchestrator gleich der Lesung der Schreibhand.
+- Kein Statuswechsel.
