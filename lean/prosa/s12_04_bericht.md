@@ -45,4 +45,11 @@ Lokal nicht gebaut. Nach dem Auftrag gilt der Lauf in GitHub Actions auf dem Pul
 
 ## 5. Läufe
 
-Werden nach dem Lauf auf dem Pull Request nachgetragen.
+Workflow `lean-project.yml` („Lean build (own project lean/)“, Job „Build lean/ and report axioms“) auf dem Pull Request 319, Kopf `ffc8f7558fdd46899f77add4aeb1e68870a80c54` (Aussagen-Datei, Workflow, Skript, Bericht in der ersten Fassung), gebaut auf dem Prüf-Merge `6b8d977147f2a0df23b13ef07923f364557d646e` mit `stufe12`: Lauf 46455117450, Job 141975868536, Ergebnis `success` (15:51:27–15:54:28 UTC). Aus dem Job-Log:
+
+- Definitionsvergleich: `MatMulRank/Challenge328.lean: shared definitions and imports identical (33 block lines)`, Schlusszeile `shared definitions and imports identical in all five statement files`.
+- Bau: `Built MatMulRank.Challenge328`, Warnung `MatMulRank/Challenge328.lean:97:8: declaration uses sorry` (das gewollte Loch), `Build completed successfully (4417 jobs).`
+- `sorry`-Bericht: `SORRY: 0 declaration(s) with 'declaration uses sorry' in the build log`, `SORRY: 0 'sorry' token(s) in the sources outside comments`, `INTENDED: 5 declaration(s) and 5 token(s) in the statement files`, darunter `lean/MatMulRank/Challenge328.lean:97` und `:98`.
+- Axiom-Bericht: `TOTAL: STANDARD=139`.
+
+Der Commit mit diesem Nachtrag ändert nur den Bericht; der Lauf auf ihm steht im Pull Request.
