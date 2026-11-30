@@ -40,8 +40,12 @@ Voller Hash des Blocks der neuen Datei: `9adb1396197999ae47594f42cf24aace40d942f
 
 Lokal nicht gebaut: Der Proxy dieser Umgebung weist `lakecache.blob.core.windows.net` (Mathlib-Cache) mit 403 ab („no rule or network setting allows this host“), ebenso sind `mathlib4.lean-lang.org` und `reservoir.lean-lang.org` nicht erreichbar. Erreichbar waren `raw.githubusercontent.com` und die Releases von `github.com`. Nach dem Auftrag gilt der Lauf in GitHub Actions auf dem Pull Request als Bau.
 
-Lauf- und Jobnummern: siehe Abschnitt 5 (nachgetragen nach dem Lauf).
-
 ## 5. Läufe
 
-(wird nach dem Lauf nachgetragen)
+Workflow `lean-project.yml` („Build lean/ and report axioms“) auf dem Pull Request 291, Commit `fedb3f6bd95f4e7c94fd55691c3228c3eb674de6` (Aussagen-Datei, Workflow, Skript, Bericht in der ersten Fassung): Lauf 46383486933, Job 141727970806, Ergebnis `success`. Aus dem Job-Log:
+
+- Definitionsvergleich: `MatMulRank/ChallengeFamily3.lean: shared definitions and imports identical (33 block lines)`, Schlusszeile `shared definitions and imports identical in all four statement files`.
+- Bau: `Built MatMulRank.ChallengeFamily3`, Warnung `MatMulRank/ChallengeFamily3.lean:99:8: declaration uses sorry` (das gewollte Loch), `Build completed successfully (4387 jobs).`
+- `sorry`-Bericht: `SORRY: 0 declaration(s)`, `SORRY: 0 'sorry' token(s)`, `INTENDED: 4 declaration(s) and 4 token(s) in the statement files`, darunter `lean/MatMulRank/ChallengeFamily3.lean:99` und `:101`.
+
+Der Commit mit diesem Nachtrag ändert nur den Bericht; der Lauf auf ihm steht im Pull Request.
