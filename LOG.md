@@ -883,3 +883,25 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
 - **Nicht geändert:** `PROTOKOLL.md` (auch die Tabelle in Abschnitt 2 nicht), `CLAUDE.md`, `pruefvermerke/`, `behauptungen/`, alles unter `lean/` und `.github/`.
 - **Palomar:** keine Einreichung. Justus will dort nicht täglich einreichen. Vorschlag des Chats: B-037 später zusammen mit weiteren Sätzen in einem Eintrag einreichen; Palomars Regeln (CONTRIBUTING.md, Stand vom 26.11.2026, vom Chat gelesen) lassen mehrere Satznamen je Comparator-Konfiguration und Verweise auf frühere Einträge zu. Zeitpunkt und Zuschnitt entscheidet Justus.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+
+## 30.11.2026 · Protokoll 0.14: Stufe 12 (3×2×8 in Lean); davor eine Anfrage an GPT 6.2 Sol (Chat außerhalb des Projekts)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
+
+**Anfrage an GPT 6.2 Sol, außerhalb der Stufen.**
+
+- Zustimmung von Justus am 30.11.2026 um 15:36 MEZ, im Wortlaut „Go, aber mit 6.2 Sol“. Gegenstand: der Restfall für m = 8, Länge 39, den der Satz (K) offen lässt. Auftrag `erkundung/astra-erweiterung-4/auftrag.md`, mitgegeben `lean/prosa/s11_familie3_bauplan.md`, `erkundung/astra-erweiterung-3/openrouter/antwort.md`, `erkundung/gemini-frage/antwort/schritt-8.txt`, `erkundung/s10-01-lemma-ungleichung.md`, `lean/prosa/s5_327_kette.md` (zusammen 228.414 Zeichen), gelesen vom Arbeitszweig `claude/astra-frage-4`.
+- Batch `openrouter:batch-1796049432-0ucuCy3Bim8pPLbiCh3E`, Denkstufe xhigh (vom Chat gewählt, nicht von Justus vorgegeben), abgegeben 15:37, fertig 15:48 MEZ, 111.874 Tokens, 0,16 US-$, finish_reason stop. Antwort `erkundung/astra-erweiterung-4/openrouter/antwort-sol.md` (Commit `6c3ca8a`).
+- Inhalt der Antwort, als Angabe: Ausschluss aller drei Fälle bei Länge 39 ohne Satz 1, Satz 2, Stufenlemma, (A) und (B); für den Hauptfall (|Y| = 28) ein Büschel von Abbildungen D_N → K² vom Rang höchstens 1.
+- Der Chat hat die Antwort von Hand nachgerechnet und keinen Fehler gefunden (`erkundung/astra-erweiterung-4/nachrechnung.md`, mit Vorbehalten). Das ist keine Prüfung nach Abschnitt 5 und setzt keinen Status.
+- Die drei Dateien liegen in Pull Request 315 an `main`; er ändert das Logbuch nicht. Den Merge macht Justus.
+- Fremdmodell-Anfragen außerhalb der Stufen bisher: 0,63 + 0,07 + 0,89 + 0,14 + 0,69 + 0,16 = 2,58 US-$.
+
+**Protokoll 0.14.**
+
+- Freigabe von Justus am 30.11.2026 um 16:39 MEZ, im Wortlaut „Freigabe 0.14“, auf den Entwurf des Chats mit drei genannten Punkten (Budget, Wegprüfung mit GPT 6.2 Astra, Tabelle in Abschnitt 2), ohne Änderung.
+- `PROTOKOLL.md`: Version 0.14. Neu Abschnitt 3 „Stufe 12: 3×2×8 in Lean“ (Ziel `rank_three_two_eight_eq_40`, sieben Glieder, allgemeine Bausteine (D1) bis (D4), (E0), (E1), Tor nach Runde 2, Wegprüfung des Hauptfalls durch einen Prüfer und GPT 6.2 Astra, Sammelzweig `stufe12`). Abschnitt 2: zwei Tabellenzeilen (zweite Familie mit B-037; 3×2×8). Stufenwechsel, Budgettabelle (Abschnitt 6), Fortschrittsregel, 11.1 und 11.4 um Stufe 12 ergänzt. **Abschnitt 5 ist bytegleich** (sha256 des Abschnitts vor und nach der Änderung gleich, beginnend `f94bf49716401a9d`).
+- `CLAUDE.md`: Regeln 2 und 3 um Stufe 12 ergänzt, Absatz zu den Grenzen des Orchestrators auf Stufe 12 gestellt.
+- `STATUS.md`: Stand ergänzt.
+- Stufe 12 beginnt erst mit der Startnachricht von Justus.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage (oben).
