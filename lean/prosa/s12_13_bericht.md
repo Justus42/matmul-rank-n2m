@@ -48,4 +48,17 @@ Keine anderen Dateien geändert (`Axioms.lean`, `lean_report.py`, Workflows, Aus
 
 ## 5. Lauf in GitHub Actions
 
-Wird nach dem Lauf auf dem Pull Request nachgetragen.
+Lauf auf dem Pull Request #339 am Commit `c559c4a` (Beweise und erste Fassung dieses Berichts): Workflow „Lean build (own project lean/)“, Lauf 46480143028, Job 142064932296 „Build lean/ and report axioms“, Ergebnis success. Danach wurde nur dieser Abschnitt des Berichts nachgetragen; der Lauf auf dem letzten Commit des Pull Requests steht in der Meldung an den Orchestrator.
+
+- `SORRY: 16 declaration(s) with 'declaration uses sorry' in the build log` (vorher 20)
+- `SORRY: 16 'sorry' token(s) in the sources outside comments`
+- `TOTAL: SORRY=24, STANDARD=151`
+- `SKELETON <3,2,8> (L-01 to L-36): 24 with sorryAx, 12 without sorryAx (STANDARD), 0 OTHER or MISSING, of 36`
+- übrige Summenzeilen unverändert: `<3,2,7>` 32, `<3,2,5k+2>` 25, `<3,2,5k+3>` 14 STANDARD.
+
+Zeilen des Axiom-Berichts zu den vier Sätzen:
+
+- `R328|L-14|STANDARD|YangBounds.R328.Z_le_KOn_Om`
+- `R328|L-16|SORRY|YangBounds.R328.KOn_Om_le_U_sup_Z` (allein über L-15: `R328|L-15|SORRY|YangBounds.R328.KOn_Om_le_Kpp`)
+- `R328|L-17|STANDARD|YangBounds.R328.J30_eq_delta`
+- `R328|L-18|STANDARD|YangBounds.R328.f0N_eq_subP1`
