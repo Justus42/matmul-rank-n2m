@@ -1,0 +1,357 @@
+m=2 (m mod 5 = 2, k=0) r=10 slack 5r-(24m+2)=0 q=2 cases=2
+   rkL=1 rkH=1 dimN=1 dimV0=0 | dimK'=4 dimJ30=3 | dimK'' in [7,7] | (K): 24 <= 28? -> open-K-no
+   rkL=2 rkH=2 dimN=0 dimV0=0 | dimK'=4 dimJ30=2 | dimK'' in [6,6] | (K): 24 <= 24? -> open-K-no
+m=3 (m mod 5 = 3, k=0) r=15 slack 5r-(24m+2)=1 q=3 cases=3
+   rkL=2 rkH=2 dimN=1 dimV0=0 | dimK'=6 dimJ30=4 | dimK'' in [10,10] | (K): 36 <= 40? -> open-K-no
+   rkL=3 rkH=2 dimN=1 dimV0=0 | dimK'=6 dimJ30=3 | dimK'' in [9,10] | (K): 36 <= 36? -> open
+   rkL=3 rkH=3 dimN=0 dimV0=0 | dimK'=6 dimJ30=3 | dimK'' in [9,9] | (K): 36 <= 36? -> open-K-no
+m=4 (m mod 5 = 4, k=0) r=20 slack 5r-(24m+2)=2 q=4 cases=4
+   rkL=2 rkH=2 dimN=2 dimV0=0 | dimK'=8 dimJ30=6 | dimK'' in [14,14] | (K): 48 <= 56? -> open-K-no
+   rkL=3 rkH=3 dimN=1 dimV0=0 | dimK'=8 dimJ30=5 | dimK'' in [13,13] | (K): 48 <= 52? -> open-K-no
+   rkL=4 rkH=3 dimN=1 dimV0=0 | dimK'=8 dimJ30=4 | dimK'' in [12,13] | (K): 48 <= 48? -> open
+   rkL=4 rkH=4 dimN=0 dimV0=0 | dimK'=8 dimJ30=4 | dimK'' in [12,12] | (K): 48 <= 48? -> open-K-no
+m=5 (m mod 5 = 0, k=1) r=25 slack 5r-(24m+2)=3 q=5 cases=6
+   rkL=2 rkH=2 dimN=3 dimV0=1 | dimK'=10 dimJ30=8 | dimK'' in [18,18] | (K): 61 <= 72? -> open-K-no
+   rkL=3 rkH=3 dimN=2 dimV0=0 | dimK'=10 dimJ30=7 | dimK'' in [17,17] | (K): 60 <= 68? -> open-K-no
+   rkL=4 rkH=3 dimN=2 dimV0=0 | dimK'=10 dimJ30=6 | dimK'' in [16,17] | (K): 60 <= 64? -> open
+   rkL=4 rkH=4 dimN=1 dimV0=0 | dimK'=10 dimJ30=6 | dimK'' in [16,16] | (K): 60 <= 64? -> open-K-no
+   rkL=5 rkH=4 dimN=1 dimV0=0 | dimK'=10 dimJ30=5 | dimK'' in [15,16] | (K): 60 <= 60? -> open
+   rkL=5 rkH=5 dimN=0 dimV0=0 | dimK'=10 dimJ30=5 | dimK'' in [15,15] | (K): 60 <= 60? -> open-K-no
+m=6 (m mod 5 = 1, k=1) r=30 slack 5r-(24m+2)=4 q=6 cases=10
+   rkL=2 rkH=2 dimN=4 dimV0=2 | dimK'=12 dimJ30=10 | dimK'' in [22,22] | (K): 74 <= 88? -> open-K-no
+   rkL=3 rkH=3 dimN=3 dimV0=0 | dimK'=12 dimJ30=9 | dimK'' in [21,21] | (K): 72 <= 84? -> open-K-no
+   rkL=3 rkH=3 dimN=3 dimV0=1 | dimK'=12 dimJ30=9 | dimK'' in [21,21] | (K): 73 <= 84? -> open-K-no
+   rkL=4 rkH=3 dimN=3 dimV0=1 | dimK'=12 dimJ30=8 | dimK'' in [20,21] | (K): 73 <= 80? -> open
+   rkL=4 rkH=4 dimN=2 dimV0=0 | dimK'=12 dimJ30=8 | dimK'' in [20,20] | (K): 72 <= 80? -> open-K-no
+   rkL=5 rkH=4 dimN=2 dimV0=0 | dimK'=12 dimJ30=7 | dimK'' in [19,20] | (K): 72 <= 76? -> open
+   rkL=5 rkH=5 dimN=1 dimV0=0 | dimK'=12 dimJ30=7 | dimK'' in [19,19] | (K): 72 <= 76? -> open-K-no
+   rkL=6 rkH=4 dimN=2 dimV0=0 | dimK'=12 dimJ30=6 | dimK'' in [18,20] | (K): 72 <= 72? -> open
+   rkL=6 rkH=5 dimN=1 dimV0=0 | dimK'=12 dimJ30=6 | dimK'' in [18,19] | (K): 72 <= 72? -> open
+   rkL=6 rkH=6 dimN=0 dimV0=0 | dimK'=12 dimJ30=6 | dimK'' in [18,18] | (K): 72 <= 72? -> open-K-no
+m=7 (m mod 5 = 2, k=1) r=34 slack 5r-(24m+2)=0 q=6 cases=1
+   rkL=6 rkH=4 dimN=3 dimV0=1 | dimK'=13 dimJ30=8 | dimK'' in [21,21] | (K): 85 <= 84? -> K
+m=8 (m mod 5 = 3, k=1) r=39 slack 5r-(24m+2)=1 q=7 cases=3
+   rkL=6 rkH=4 dimN=4 dimV0=2 | dimK'=15 dimJ30=10 | dimK'' in [25,25] | (K): 98 <= 100? -> open-K-no
+   rkL=7 rkH=5 dimN=3 dimV0=0 | dimK'=15 dimJ30=9 | dimK'' in [24,24] | (K): 96 <= 96? -> open-K-no
+   rkL=7 rkH=5 dimN=3 dimV0=1 | dimK'=15 dimJ30=9 | dimK'' in [24,24] | (K): 97 <= 96? -> K
+m=9 (m mod 5 = 4, k=1) r=44 slack 5r-(24m+2)=2 q=8 cases=6
+   rkL=6 rkH=4 dimN=5 dimV0=3 | dimK'=17 dimJ30=12 | dimK'' in [29,29] | (K): 111 <= 116? -> open-K-no
+   rkL=7 rkH=5 dimN=4 dimV0=1 | dimK'=17 dimJ30=11 | dimK'' in [28,28] | (K): 109 <= 112? -> open-K-no
+   rkL=7 rkH=5 dimN=4 dimV0=2 | dimK'=17 dimJ30=11 | dimK'' in [28,28] | (K): 110 <= 112? -> open-K-no
+   rkL=8 rkH=5 dimN=4 dimV0=2 | dimK'=17 dimJ30=10 | dimK'' in [27,28] | (K): 110 <= 108? -> open-sub
+   rkL=8 rkH=6 dimN=3 dimV0=0 | dimK'=17 dimJ30=10 | dimK'' in [27,27] | (K): 108 <= 108? -> open-K-no
+   rkL=8 rkH=6 dimN=3 dimV0=1 | dimK'=17 dimJ30=10 | dimK'' in [27,27] | (K): 109 <= 108? -> K
+m=10 (m mod 5 = 0, k=2) r=49 slack 5r-(24m+2)=3 q=9 cases=11
+   rkL=6 rkH=4 dimN=6 dimV0=4 | dimK'=19 dimJ30=14 | dimK'' in [33,33] | (K): 124 <= 132? -> open-K-no
+   rkL=7 rkH=5 dimN=5 dimV0=2 | dimK'=19 dimJ30=13 | dimK'' in [32,32] | (K): 122 <= 128? -> open-K-no
+   rkL=7 rkH=5 dimN=5 dimV0=3 | dimK'=19 dimJ30=13 | dimK'' in [32,32] | (K): 123 <= 128? -> open-K-no
+   rkL=8 rkH=5 dimN=5 dimV0=3 | dimK'=19 dimJ30=12 | dimK'' in [31,32] | (K): 123 <= 124? -> open
+   rkL=8 rkH=6 dimN=4 dimV0=0 | dimK'=19 dimJ30=12 | dimK'' in [31,31] | (K): 120 <= 124? -> open-K-no
+   rkL=8 rkH=6 dimN=4 dimV0=1 | dimK'=19 dimJ30=12 | dimK'' in [31,31] | (K): 121 <= 124? -> open-K-no
+   rkL=8 rkH=6 dimN=4 dimV0=2 | dimK'=19 dimJ30=12 | dimK'' in [31,31] | (K): 122 <= 124? -> open-K-no
+   rkL=9 rkH=6 dimN=4 dimV0=1 | dimK'=19 dimJ30=11 | dimK'' in [30,31] | (K): 121 <= 120? -> open-sub
+   rkL=9 rkH=6 dimN=4 dimV0=2 | dimK'=19 dimJ30=11 | dimK'' in [30,31] | (K): 122 <= 120? -> open-sub
+   rkL=9 rkH=7 dimN=3 dimV0=0 | dimK'=19 dimJ30=11 | dimK'' in [30,30] | (K): 120 <= 120? -> open-K-no
+   rkL=9 rkH=7 dimN=3 dimV0=1 | dimK'=19 dimJ30=11 | dimK'' in [30,30] | (K): 121 <= 120? -> K
+m=11 (m mod 5 = 1, k=2) r=54 slack 5r-(24m+2)=4 q=10 cases=18
+   rkL=6 rkH=4 dimN=7 dimV0=5 | dimK'=21 dimJ30=16 | dimK'' in [37,37] | (K): 137 <= 148? -> open-K-no
+   rkL=7 rkH=5 dimN=6 dimV0=3 | dimK'=21 dimJ30=15 | dimK'' in [36,36] | (K): 135 <= 144? -> open-K-no
+   rkL=7 rkH=5 dimN=6 dimV0=4 | dimK'=21 dimJ30=15 | dimK'' in [36,36] | (K): 136 <= 144? -> open-K-no
+   rkL=8 rkH=5 dimN=6 dimV0=4 | dimK'=21 dimJ30=14 | dimK'' in [35,36] | (K): 136 <= 140? -> open
+   rkL=8 rkH=6 dimN=5 dimV0=1 | dimK'=21 dimJ30=14 | dimK'' in [35,35] | (K): 133 <= 140? -> open-K-no
+   rkL=8 rkH=6 dimN=5 dimV0=2 | dimK'=21 dimJ30=14 | dimK'' in [35,35] | (K): 134 <= 140? -> open-K-no
+   rkL=8 rkH=6 dimN=5 dimV0=3 | dimK'=21 dimJ30=14 | dimK'' in [35,35] | (K): 135 <= 140? -> open-K-no
+   rkL=9 rkH=6 dimN=5 dimV0=2 | dimK'=21 dimJ30=13 | dimK'' in [34,35] | (K): 134 <= 136? -> open
+   rkL=9 rkH=6 dimN=5 dimV0=3 | dimK'=21 dimJ30=13 | dimK'' in [34,35] | (K): 135 <= 136? -> open
+   rkL=9 rkH=7 dimN=4 dimV0=0 | dimK'=21 dimJ30=13 | dimK'' in [34,34] | (K): 132 <= 136? -> open-K-no
+   rkL=9 rkH=7 dimN=4 dimV0=1 | dimK'=21 dimJ30=13 | dimK'' in [34,34] | (K): 133 <= 136? -> open-K-no
+   rkL=9 rkH=7 dimN=4 dimV0=2 | dimK'=21 dimJ30=13 | dimK'' in [34,34] | (K): 134 <= 136? -> open-K-no
+   rkL=10 rkH=6 dimN=5 dimV0=3 | dimK'=21 dimJ30=12 | dimK'' in [33,35] | (K): 135 <= 132? -> open-sub
+   rkL=10 rkH=7 dimN=4 dimV0=0 | dimK'=21 dimJ30=12 | dimK'' in [33,34] | (K): 132 <= 132? -> open
+   rkL=10 rkH=7 dimN=4 dimV0=1 | dimK'=21 dimJ30=12 | dimK'' in [33,34] | (K): 133 <= 132? -> open-sub
+   rkL=10 rkH=7 dimN=4 dimV0=2 | dimK'=21 dimJ30=12 | dimK'' in [33,34] | (K): 134 <= 132? -> open-sub
+   rkL=10 rkH=8 dimN=3 dimV0=0 | dimK'=21 dimJ30=12 | dimK'' in [33,33] | (K): 132 <= 132? -> open-K-no
+   rkL=10 rkH=8 dimN=3 dimV0=1 | dimK'=21 dimJ30=12 | dimK'' in [33,33] | (K): 133 <= 132? -> K
+m=12 (m mod 5 = 2, k=2) r=58 slack 5r-(24m+2)=0 q=10 cases=1
+   rkL=10 rkH=6 dimN=6 dimV0=4 | dimK'=22 dimJ30=14 | dimK'' in [36,36] | (K): 148 <= 144? -> K
+m=13 (m mod 5 = 3, k=2) r=63 slack 5r-(24m+2)=1 q=11 cases=3
+   rkL=10 rkH=6 dimN=7 dimV0=5 | dimK'=24 dimJ30=16 | dimK'' in [40,40] | (K): 161 <= 160? -> K
+   rkL=11 rkH=7 dimN=6 dimV0=3 | dimK'=24 dimJ30=15 | dimK'' in [39,39] | (K): 159 <= 156? -> K
+   rkL=11 rkH=7 dimN=6 dimV0=4 | dimK'=24 dimJ30=15 | dimK'' in [39,39] | (K): 160 <= 156? -> K
+m=14 (m mod 5 = 4, k=2) r=68 slack 5r-(24m+2)=2 q=12 cases=7
+   rkL=10 rkH=6 dimN=8 dimV0=6 | dimK'=26 dimJ30=18 | dimK'' in [44,44] | (K): 174 <= 176? -> open-K-no
+   rkL=11 rkH=7 dimN=7 dimV0=4 | dimK'=26 dimJ30=17 | dimK'' in [43,43] | (K): 172 <= 172? -> open-K-no
+   rkL=11 rkH=7 dimN=7 dimV0=5 | dimK'=26 dimJ30=17 | dimK'' in [43,43] | (K): 173 <= 172? -> K
+   rkL=12 rkH=7 dimN=7 dimV0=5 | dimK'=26 dimJ30=16 | dimK'' in [42,43] | (K): 173 <= 168? -> open-sub
+   rkL=12 rkH=8 dimN=6 dimV0=2 | dimK'=26 dimJ30=16 | dimK'' in [42,42] | (K): 170 <= 168? -> K
+   rkL=12 rkH=8 dimN=6 dimV0=3 | dimK'=26 dimJ30=16 | dimK'' in [42,42] | (K): 171 <= 168? -> K
+   rkL=12 rkH=8 dimN=6 dimV0=4 | dimK'=26 dimJ30=16 | dimK'' in [42,42] | (K): 172 <= 168? -> K
+m=15 (m mod 5 = 0, k=3) r=73 slack 5r-(24m+2)=3 q=13 cases=13
+   rkL=10 rkH=6 dimN=9 dimV0=7 | dimK'=28 dimJ30=20 | dimK'' in [48,48] | (K): 187 <= 192? -> open-K-no
+   rkL=11 rkH=7 dimN=8 dimV0=5 | dimK'=28 dimJ30=19 | dimK'' in [47,47] | (K): 185 <= 188? -> open-K-no
+   rkL=11 rkH=7 dimN=8 dimV0=6 | dimK'=28 dimJ30=19 | dimK'' in [47,47] | (K): 186 <= 188? -> open-K-no
+   rkL=12 rkH=7 dimN=8 dimV0=6 | dimK'=28 dimJ30=18 | dimK'' in [46,47] | (K): 186 <= 184? -> open-sub
+   rkL=12 rkH=8 dimN=7 dimV0=3 | dimK'=28 dimJ30=18 | dimK'' in [46,46] | (K): 183 <= 184? -> open-K-no
+   rkL=12 rkH=8 dimN=7 dimV0=4 | dimK'=28 dimJ30=18 | dimK'' in [46,46] | (K): 184 <= 184? -> open-K-no
+   rkL=12 rkH=8 dimN=7 dimV0=5 | dimK'=28 dimJ30=18 | dimK'' in [46,46] | (K): 185 <= 184? -> K
+   rkL=13 rkH=8 dimN=7 dimV0=4 | dimK'=28 dimJ30=17 | dimK'' in [45,46] | (K): 184 <= 180? -> open-sub
+   rkL=13 rkH=8 dimN=7 dimV0=5 | dimK'=28 dimJ30=17 | dimK'' in [45,46] | (K): 185 <= 180? -> open-sub
+   rkL=13 rkH=9 dimN=6 dimV0=1 | dimK'=28 dimJ30=17 | dimK'' in [45,45] | (K): 181 <= 180? -> K
+   rkL=13 rkH=9 dimN=6 dimV0=2 | dimK'=28 dimJ30=17 | dimK'' in [45,45] | (K): 182 <= 180? -> K
+   rkL=13 rkH=9 dimN=6 dimV0=3 | dimK'=28 dimJ30=17 | dimK'' in [45,45] | (K): 183 <= 180? -> K
+   rkL=13 rkH=9 dimN=6 dimV0=4 | dimK'=28 dimJ30=17 | dimK'' in [45,45] | (K): 184 <= 180? -> K
+m=16 (m mod 5 = 1, k=3) r=78 slack 5r-(24m+2)=4 q=14 cases=22
+   rkL=10 rkH=6 dimN=10 dimV0=8 | dimK'=30 dimJ30=22 | dimK'' in [52,52] | (K): 200 <= 208? -> open-K-no
+   rkL=11 rkH=7 dimN=9 dimV0=6 | dimK'=30 dimJ30=21 | dimK'' in [51,51] | (K): 198 <= 204? -> open-K-no
+   rkL=11 rkH=7 dimN=9 dimV0=7 | dimK'=30 dimJ30=21 | dimK'' in [51,51] | (K): 199 <= 204? -> open-K-no
+   rkL=12 rkH=7 dimN=9 dimV0=7 | dimK'=30 dimJ30=20 | dimK'' in [50,51] | (K): 199 <= 200? -> open
+   rkL=12 rkH=8 dimN=8 dimV0=4 | dimK'=30 dimJ30=20 | dimK'' in [50,50] | (K): 196 <= 200? -> open-K-no
+   rkL=12 rkH=8 dimN=8 dimV0=5 | dimK'=30 dimJ30=20 | dimK'' in [50,50] | (K): 197 <= 200? -> open-K-no
+   rkL=12 rkH=8 dimN=8 dimV0=6 | dimK'=30 dimJ30=20 | dimK'' in [50,50] | (K): 198 <= 200? -> open-K-no
+   rkL=13 rkH=8 dimN=8 dimV0=5 | dimK'=30 dimJ30=19 | dimK'' in [49,50] | (K): 197 <= 196? -> open-sub
+   rkL=13 rkH=8 dimN=8 dimV0=6 | dimK'=30 dimJ30=19 | dimK'' in [49,50] | (K): 198 <= 196? -> open-sub
+   rkL=13 rkH=9 dimN=7 dimV0=2 | dimK'=30 dimJ30=19 | dimK'' in [49,49] | (K): 194 <= 196? -> open-K-no
+   rkL=13 rkH=9 dimN=7 dimV0=3 | dimK'=30 dimJ30=19 | dimK'' in [49,49] | (K): 195 <= 196? -> open-K-no
+   rkL=13 rkH=9 dimN=7 dimV0=4 | dimK'=30 dimJ30=19 | dimK'' in [49,49] | (K): 196 <= 196? -> open-K-no
+   rkL=13 rkH=9 dimN=7 dimV0=5 | dimK'=30 dimJ30=19 | dimK'' in [49,49] | (K): 197 <= 196? -> K
+   rkL=14 rkH=8 dimN=8 dimV0=6 | dimK'=30 dimJ30=18 | dimK'' in [48,50] | (K): 198 <= 192? -> open-sub
+   rkL=14 rkH=9 dimN=7 dimV0=3 | dimK'=30 dimJ30=18 | dimK'' in [48,49] | (K): 195 <= 192? -> open-sub
+   rkL=14 rkH=9 dimN=7 dimV0=4 | dimK'=30 dimJ30=18 | dimK'' in [48,49] | (K): 196 <= 192? -> open-sub
+   rkL=14 rkH=9 dimN=7 dimV0=5 | dimK'=30 dimJ30=18 | dimK'' in [48,49] | (K): 197 <= 192? -> open-sub
+   rkL=14 rkH=10 dimN=6 dimV0=0 | dimK'=30 dimJ30=18 | dimK'' in [48,48] | (K): 192 <= 192? -> open-K-no
+   rkL=14 rkH=10 dimN=6 dimV0=1 | dimK'=30 dimJ30=18 | dimK'' in [48,48] | (K): 193 <= 192? -> K
+   rkL=14 rkH=10 dimN=6 dimV0=2 | dimK'=30 dimJ30=18 | dimK'' in [48,48] | (K): 194 <= 192? -> K
+   rkL=14 rkH=10 dimN=6 dimV0=3 | dimK'=30 dimJ30=18 | dimK'' in [48,48] | (K): 195 <= 192? -> K
+   rkL=14 rkH=10 dimN=6 dimV0=4 | dimK'=30 dimJ30=18 | dimK'' in [48,48] | (K): 196 <= 192? -> K
+m=17 (m mod 5 = 2, k=3) r=82 slack 5r-(24m+2)=0 q=14 cases=1
+   rkL=14 rkH=8 dimN=9 dimV0=7 | dimK'=31 dimJ30=20 | dimK'' in [51,51] | (K): 211 <= 204? -> K
+m=18 (m mod 5 = 3, k=3) r=87 slack 5r-(24m+2)=1 q=15 cases=3
+   rkL=14 rkH=8 dimN=10 dimV0=8 | dimK'=33 dimJ30=22 | dimK'' in [55,55] | (K): 224 <= 220? -> K
+   rkL=15 rkH=9 dimN=9 dimV0=6 | dimK'=33 dimJ30=21 | dimK'' in [54,54] | (K): 222 <= 216? -> K
+   rkL=15 rkH=9 dimN=9 dimV0=7 | dimK'=33 dimJ30=21 | dimK'' in [54,54] | (K): 223 <= 216? -> K
+m=19 (m mod 5 = 4, k=3) r=92 slack 5r-(24m+2)=2 q=16 cases=7
+   rkL=14 rkH=8 dimN=11 dimV0=9 | dimK'=35 dimJ30=24 | dimK'' in [59,59] | (K): 237 <= 236? -> K
+   rkL=15 rkH=9 dimN=10 dimV0=7 | dimK'=35 dimJ30=23 | dimK'' in [58,58] | (K): 235 <= 232? -> K
+   rkL=15 rkH=9 dimN=10 dimV0=8 | dimK'=35 dimJ30=23 | dimK'' in [58,58] | (K): 236 <= 232? -> K
+   rkL=16 rkH=9 dimN=10 dimV0=8 | dimK'=35 dimJ30=22 | dimK'' in [57,58] | (K): 236 <= 228? -> open-sub
+   rkL=16 rkH=10 dimN=9 dimV0=5 | dimK'=35 dimJ30=22 | dimK'' in [57,57] | (K): 233 <= 228? -> K
+   rkL=16 rkH=10 dimN=9 dimV0=6 | dimK'=35 dimJ30=22 | dimK'' in [57,57] | (K): 234 <= 228? -> K
+   rkL=16 rkH=10 dimN=9 dimV0=7 | dimK'=35 dimJ30=22 | dimK'' in [57,57] | (K): 235 <= 228? -> K
+m=20 (m mod 5 = 0, k=4) r=97 slack 5r-(24m+2)=3 q=17 cases=13
+   rkL=14 rkH=8 dimN=12 dimV0=10 | dimK'=37 dimJ30=26 | dimK'' in [63,63] | (K): 250 <= 252? -> open-K-no
+   rkL=15 rkH=9 dimN=11 dimV0=8 | dimK'=37 dimJ30=25 | dimK'' in [62,62] | (K): 248 <= 248? -> open-K-no
+   rkL=15 rkH=9 dimN=11 dimV0=9 | dimK'=37 dimJ30=25 | dimK'' in [62,62] | (K): 249 <= 248? -> K
+   rkL=16 rkH=9 dimN=11 dimV0=9 | dimK'=37 dimJ30=24 | dimK'' in [61,62] | (K): 249 <= 244? -> open-sub
+   rkL=16 rkH=10 dimN=10 dimV0=6 | dimK'=37 dimJ30=24 | dimK'' in [61,61] | (K): 246 <= 244? -> K
+   rkL=16 rkH=10 dimN=10 dimV0=7 | dimK'=37 dimJ30=24 | dimK'' in [61,61] | (K): 247 <= 244? -> K
+   rkL=16 rkH=10 dimN=10 dimV0=8 | dimK'=37 dimJ30=24 | dimK'' in [61,61] | (K): 248 <= 244? -> K
+   rkL=17 rkH=10 dimN=10 dimV0=7 | dimK'=37 dimJ30=23 | dimK'' in [60,61] | (K): 247 <= 240? -> open-sub
+   rkL=17 rkH=10 dimN=10 dimV0=8 | dimK'=37 dimJ30=23 | dimK'' in [60,61] | (K): 248 <= 240? -> open-sub
+   rkL=17 rkH=11 dimN=9 dimV0=4 | dimK'=37 dimJ30=23 | dimK'' in [60,60] | (K): 244 <= 240? -> K
+   rkL=17 rkH=11 dimN=9 dimV0=5 | dimK'=37 dimJ30=23 | dimK'' in [60,60] | (K): 245 <= 240? -> K
+   rkL=17 rkH=11 dimN=9 dimV0=6 | dimK'=37 dimJ30=23 | dimK'' in [60,60] | (K): 246 <= 240? -> K
+   rkL=17 rkH=11 dimN=9 dimV0=7 | dimK'=37 dimJ30=23 | dimK'' in [60,60] | (K): 247 <= 240? -> K
+m=21 (m mod 5 = 1, k=4) r=102 slack 5r-(24m+2)=4 q=18 cases=22
+   rkL=14 rkH=8 dimN=13 dimV0=11 | dimK'=39 dimJ30=28 | dimK'' in [67,67] | (K): 263 <= 268? -> open-K-no
+   rkL=15 rkH=9 dimN=12 dimV0=9 | dimK'=39 dimJ30=27 | dimK'' in [66,66] | (K): 261 <= 264? -> open-K-no
+   rkL=15 rkH=9 dimN=12 dimV0=10 | dimK'=39 dimJ30=27 | dimK'' in [66,66] | (K): 262 <= 264? -> open-K-no
+   rkL=16 rkH=9 dimN=12 dimV0=10 | dimK'=39 dimJ30=26 | dimK'' in [65,66] | (K): 262 <= 260? -> open-sub
+   rkL=16 rkH=10 dimN=11 dimV0=7 | dimK'=39 dimJ30=26 | dimK'' in [65,65] | (K): 259 <= 260? -> open-K-no
+   rkL=16 rkH=10 dimN=11 dimV0=8 | dimK'=39 dimJ30=26 | dimK'' in [65,65] | (K): 260 <= 260? -> open-K-no
+   rkL=16 rkH=10 dimN=11 dimV0=9 | dimK'=39 dimJ30=26 | dimK'' in [65,65] | (K): 261 <= 260? -> K
+   rkL=17 rkH=10 dimN=11 dimV0=8 | dimK'=39 dimJ30=25 | dimK'' in [64,65] | (K): 260 <= 256? -> open-sub
+   rkL=17 rkH=10 dimN=11 dimV0=9 | dimK'=39 dimJ30=25 | dimK'' in [64,65] | (K): 261 <= 256? -> open-sub
+   rkL=17 rkH=11 dimN=10 dimV0=5 | dimK'=39 dimJ30=25 | dimK'' in [64,64] | (K): 257 <= 256? -> K
+   rkL=17 rkH=11 dimN=10 dimV0=6 | dimK'=39 dimJ30=25 | dimK'' in [64,64] | (K): 258 <= 256? -> K
+   rkL=17 rkH=11 dimN=10 dimV0=7 | dimK'=39 dimJ30=25 | dimK'' in [64,64] | (K): 259 <= 256? -> K
+   rkL=17 rkH=11 dimN=10 dimV0=8 | dimK'=39 dimJ30=25 | dimK'' in [64,64] | (K): 260 <= 256? -> K
+   rkL=18 rkH=10 dimN=11 dimV0=9 | dimK'=39 dimJ30=24 | dimK'' in [63,65] | (K): 261 <= 252? -> open-sub
+   rkL=18 rkH=11 dimN=10 dimV0=6 | dimK'=39 dimJ30=24 | dimK'' in [63,64] | (K): 258 <= 252? -> open-sub
+   rkL=18 rkH=11 dimN=10 dimV0=7 | dimK'=39 dimJ30=24 | dimK'' in [63,64] | (K): 259 <= 252? -> open-sub
+   rkL=18 rkH=11 dimN=10 dimV0=8 | dimK'=39 dimJ30=24 | dimK'' in [63,64] | (K): 260 <= 252? -> open-sub
+   rkL=18 rkH=12 dimN=9 dimV0=3 | dimK'=39 dimJ30=24 | dimK'' in [63,63] | (K): 255 <= 252? -> K
+   rkL=18 rkH=12 dimN=9 dimV0=4 | dimK'=39 dimJ30=24 | dimK'' in [63,63] | (K): 256 <= 252? -> K
+   rkL=18 rkH=12 dimN=9 dimV0=5 | dimK'=39 dimJ30=24 | dimK'' in [63,63] | (K): 257 <= 252? -> K
+   rkL=18 rkH=12 dimN=9 dimV0=6 | dimK'=39 dimJ30=24 | dimK'' in [63,63] | (K): 258 <= 252? -> K
+   rkL=18 rkH=12 dimN=9 dimV0=7 | dimK'=39 dimJ30=24 | dimK'' in [63,63] | (K): 259 <= 252? -> K
+m=22 (m mod 5 = 2, k=4) r=106 slack 5r-(24m+2)=0 q=18 cases=1
+   rkL=18 rkH=10 dimN=12 dimV0=10 | dimK'=40 dimJ30=26 | dimK'' in [66,66] | (K): 274 <= 264? -> K
+m=23 (m mod 5 = 3, k=4) r=111 slack 5r-(24m+2)=1 q=19 cases=3
+   rkL=18 rkH=10 dimN=13 dimV0=11 | dimK'=42 dimJ30=28 | dimK'' in [70,70] | (K): 287 <= 280? -> K
+   rkL=19 rkH=11 dimN=12 dimV0=9 | dimK'=42 dimJ30=27 | dimK'' in [69,69] | (K): 285 <= 276? -> K
+   rkL=19 rkH=11 dimN=12 dimV0=10 | dimK'=42 dimJ30=27 | dimK'' in [69,69] | (K): 286 <= 276? -> K
+m=24 (m mod 5 = 4, k=4) r=116 slack 5r-(24m+2)=2 q=20 cases=7
+   rkL=18 rkH=10 dimN=14 dimV0=12 | dimK'=44 dimJ30=30 | dimK'' in [74,74] | (K): 300 <= 296? -> K
+   rkL=19 rkH=11 dimN=13 dimV0=10 | dimK'=44 dimJ30=29 | dimK'' in [73,73] | (K): 298 <= 292? -> K
+   rkL=19 rkH=11 dimN=13 dimV0=11 | dimK'=44 dimJ30=29 | dimK'' in [73,73] | (K): 299 <= 292? -> K
+   rkL=20 rkH=11 dimN=13 dimV0=11 | dimK'=44 dimJ30=28 | dimK'' in [72,73] | (K): 299 <= 288? -> open-sub
+   rkL=20 rkH=12 dimN=12 dimV0=8 | dimK'=44 dimJ30=28 | dimK'' in [72,72] | (K): 296 <= 288? -> K
+   rkL=20 rkH=12 dimN=12 dimV0=9 | dimK'=44 dimJ30=28 | dimK'' in [72,72] | (K): 297 <= 288? -> K
+   rkL=20 rkH=12 dimN=12 dimV0=10 | dimK'=44 dimJ30=28 | dimK'' in [72,72] | (K): 298 <= 288? -> K
+m=25 (m mod 5 = 0, k=5) r=121 slack 5r-(24m+2)=3 q=21 cases=13
+   rkL=18 rkH=10 dimN=15 dimV0=13 | dimK'=46 dimJ30=32 | dimK'' in [78,78] | (K): 313 <= 312? -> K
+   rkL=19 rkH=11 dimN=14 dimV0=11 | dimK'=46 dimJ30=31 | dimK'' in [77,77] | (K): 311 <= 308? -> K
+   rkL=19 rkH=11 dimN=14 dimV0=12 | dimK'=46 dimJ30=31 | dimK'' in [77,77] | (K): 312 <= 308? -> K
+   rkL=20 rkH=11 dimN=14 dimV0=12 | dimK'=46 dimJ30=30 | dimK'' in [76,77] | (K): 312 <= 304? -> open-sub
+   rkL=20 rkH=12 dimN=13 dimV0=9 | dimK'=46 dimJ30=30 | dimK'' in [76,76] | (K): 309 <= 304? -> K
+   rkL=20 rkH=12 dimN=13 dimV0=10 | dimK'=46 dimJ30=30 | dimK'' in [76,76] | (K): 310 <= 304? -> K
+   rkL=20 rkH=12 dimN=13 dimV0=11 | dimK'=46 dimJ30=30 | dimK'' in [76,76] | (K): 311 <= 304? -> K
+   rkL=21 rkH=12 dimN=13 dimV0=10 | dimK'=46 dimJ30=29 | dimK'' in [75,76] | (K): 310 <= 300? -> open-sub
+   rkL=21 rkH=12 dimN=13 dimV0=11 | dimK'=46 dimJ30=29 | dimK'' in [75,76] | (K): 311 <= 300? -> open-sub
+   rkL=21 rkH=13 dimN=12 dimV0=7 | dimK'=46 dimJ30=29 | dimK'' in [75,75] | (K): 307 <= 300? -> K
+   rkL=21 rkH=13 dimN=12 dimV0=8 | dimK'=46 dimJ30=29 | dimK'' in [75,75] | (K): 308 <= 300? -> K
+   rkL=21 rkH=13 dimN=12 dimV0=9 | dimK'=46 dimJ30=29 | dimK'' in [75,75] | (K): 309 <= 300? -> K
+   rkL=21 rkH=13 dimN=12 dimV0=10 | dimK'=46 dimJ30=29 | dimK'' in [75,75] | (K): 310 <= 300? -> K
+m=26 (m mod 5 = 1, k=5) r=126 slack 5r-(24m+2)=4 q=22 cases=22
+   rkL=18 rkH=10 dimN=16 dimV0=14 | dimK'=48 dimJ30=34 | dimK'' in [82,82] | (K): 326 <= 328? -> open-K-no
+   rkL=19 rkH=11 dimN=15 dimV0=12 | dimK'=48 dimJ30=33 | dimK'' in [81,81] | (K): 324 <= 324? -> open-K-no
+   rkL=19 rkH=11 dimN=15 dimV0=13 | dimK'=48 dimJ30=33 | dimK'' in [81,81] | (K): 325 <= 324? -> K
+   rkL=20 rkH=11 dimN=15 dimV0=13 | dimK'=48 dimJ30=32 | dimK'' in [80,81] | (K): 325 <= 320? -> open-sub
+   rkL=20 rkH=12 dimN=14 dimV0=10 | dimK'=48 dimJ30=32 | dimK'' in [80,80] | (K): 322 <= 320? -> K
+   rkL=20 rkH=12 dimN=14 dimV0=11 | dimK'=48 dimJ30=32 | dimK'' in [80,80] | (K): 323 <= 320? -> K
+   rkL=20 rkH=12 dimN=14 dimV0=12 | dimK'=48 dimJ30=32 | dimK'' in [80,80] | (K): 324 <= 320? -> K
+   rkL=21 rkH=12 dimN=14 dimV0=11 | dimK'=48 dimJ30=31 | dimK'' in [79,80] | (K): 323 <= 316? -> open-sub
+   rkL=21 rkH=12 dimN=14 dimV0=12 | dimK'=48 dimJ30=31 | dimK'' in [79,80] | (K): 324 <= 316? -> open-sub
+   rkL=21 rkH=13 dimN=13 dimV0=8 | dimK'=48 dimJ30=31 | dimK'' in [79,79] | (K): 320 <= 316? -> K
+   rkL=21 rkH=13 dimN=13 dimV0=9 | dimK'=48 dimJ30=31 | dimK'' in [79,79] | (K): 321 <= 316? -> K
+   rkL=21 rkH=13 dimN=13 dimV0=10 | dimK'=48 dimJ30=31 | dimK'' in [79,79] | (K): 322 <= 316? -> K
+   rkL=21 rkH=13 dimN=13 dimV0=11 | dimK'=48 dimJ30=31 | dimK'' in [79,79] | (K): 323 <= 316? -> K
+   rkL=22 rkH=12 dimN=14 dimV0=12 | dimK'=48 dimJ30=30 | dimK'' in [78,80] | (K): 324 <= 312? -> open-sub
+   rkL=22 rkH=13 dimN=13 dimV0=9 | dimK'=48 dimJ30=30 | dimK'' in [78,79] | (K): 321 <= 312? -> open-sub
+   rkL=22 rkH=13 dimN=13 dimV0=10 | dimK'=48 dimJ30=30 | dimK'' in [78,79] | (K): 322 <= 312? -> open-sub
+   rkL=22 rkH=13 dimN=13 dimV0=11 | dimK'=48 dimJ30=30 | dimK'' in [78,79] | (K): 323 <= 312? -> open-sub
+   rkL=22 rkH=14 dimN=12 dimV0=6 | dimK'=48 dimJ30=30 | dimK'' in [78,78] | (K): 318 <= 312? -> K
+   rkL=22 rkH=14 dimN=12 dimV0=7 | dimK'=48 dimJ30=30 | dimK'' in [78,78] | (K): 319 <= 312? -> K
+   rkL=22 rkH=14 dimN=12 dimV0=8 | dimK'=48 dimJ30=30 | dimK'' in [78,78] | (K): 320 <= 312? -> K
+   rkL=22 rkH=14 dimN=12 dimV0=9 | dimK'=48 dimJ30=30 | dimK'' in [78,78] | (K): 321 <= 312? -> K
+   rkL=22 rkH=14 dimN=12 dimV0=10 | dimK'=48 dimJ30=30 | dimK'' in [78,78] | (K): 322 <= 312? -> K
+m=27 (m mod 5 = 2, k=5) r=130 slack 5r-(24m+2)=0 q=22 cases=1
+   rkL=22 rkH=12 dimN=15 dimV0=13 | dimK'=49 dimJ30=32 | dimK'' in [81,81] | (K): 337 <= 324? -> K
+m=28 (m mod 5 = 3, k=5) r=135 slack 5r-(24m+2)=1 q=23 cases=3
+   rkL=22 rkH=12 dimN=16 dimV0=14 | dimK'=51 dimJ30=34 | dimK'' in [85,85] | (K): 350 <= 340? -> K
+   rkL=23 rkH=13 dimN=15 dimV0=12 | dimK'=51 dimJ30=33 | dimK'' in [84,84] | (K): 348 <= 336? -> K
+   rkL=23 rkH=13 dimN=15 dimV0=13 | dimK'=51 dimJ30=33 | dimK'' in [84,84] | (K): 349 <= 336? -> K
+m=29 (m mod 5 = 4, k=5) r=140 slack 5r-(24m+2)=2 q=24 cases=7
+   rkL=22 rkH=12 dimN=17 dimV0=15 | dimK'=53 dimJ30=36 | dimK'' in [89,89] | (K): 363 <= 356? -> K
+   rkL=23 rkH=13 dimN=16 dimV0=13 | dimK'=53 dimJ30=35 | dimK'' in [88,88] | (K): 361 <= 352? -> K
+   rkL=23 rkH=13 dimN=16 dimV0=14 | dimK'=53 dimJ30=35 | dimK'' in [88,88] | (K): 362 <= 352? -> K
+   rkL=24 rkH=13 dimN=16 dimV0=14 | dimK'=53 dimJ30=34 | dimK'' in [87,88] | (K): 362 <= 348? -> open-sub
+   rkL=24 rkH=14 dimN=15 dimV0=11 | dimK'=53 dimJ30=34 | dimK'' in [87,87] | (K): 359 <= 348? -> K
+   rkL=24 rkH=14 dimN=15 dimV0=12 | dimK'=53 dimJ30=34 | dimK'' in [87,87] | (K): 360 <= 348? -> K
+   rkL=24 rkH=14 dimN=15 dimV0=13 | dimK'=53 dimJ30=34 | dimK'' in [87,87] | (K): 361 <= 348? -> K
+m=30 (m mod 5 = 0, k=6) r=145 slack 5r-(24m+2)=3 q=25 cases=13
+   rkL=22 rkH=12 dimN=18 dimV0=16 | dimK'=55 dimJ30=38 | dimK'' in [93,93] | (K): 376 <= 372? -> K
+   rkL=23 rkH=13 dimN=17 dimV0=14 | dimK'=55 dimJ30=37 | dimK'' in [92,92] | (K): 374 <= 368? -> K
+   rkL=23 rkH=13 dimN=17 dimV0=15 | dimK'=55 dimJ30=37 | dimK'' in [92,92] | (K): 375 <= 368? -> K
+   rkL=24 rkH=13 dimN=17 dimV0=15 | dimK'=55 dimJ30=36 | dimK'' in [91,92] | (K): 375 <= 364? -> open-sub
+   rkL=24 rkH=14 dimN=16 dimV0=12 | dimK'=55 dimJ30=36 | dimK'' in [91,91] | (K): 372 <= 364? -> K
+   rkL=24 rkH=14 dimN=16 dimV0=13 | dimK'=55 dimJ30=36 | dimK'' in [91,91] | (K): 373 <= 364? -> K
+   rkL=24 rkH=14 dimN=16 dimV0=14 | dimK'=55 dimJ30=36 | dimK'' in [91,91] | (K): 374 <= 364? -> K
+   rkL=25 rkH=14 dimN=16 dimV0=13 | dimK'=55 dimJ30=35 | dimK'' in [90,91] | (K): 373 <= 360? -> open-sub
+   rkL=25 rkH=14 dimN=16 dimV0=14 | dimK'=55 dimJ30=35 | dimK'' in [90,91] | (K): 374 <= 360? -> open-sub
+   rkL=25 rkH=15 dimN=15 dimV0=10 | dimK'=55 dimJ30=35 | dimK'' in [90,90] | (K): 370 <= 360? -> K
+   rkL=25 rkH=15 dimN=15 dimV0=11 | dimK'=55 dimJ30=35 | dimK'' in [90,90] | (K): 371 <= 360? -> K
+   rkL=25 rkH=15 dimN=15 dimV0=12 | dimK'=55 dimJ30=35 | dimK'' in [90,90] | (K): 372 <= 360? -> K
+   rkL=25 rkH=15 dimN=15 dimV0=13 | dimK'=55 dimJ30=35 | dimK'' in [90,90] | (K): 373 <= 360? -> K
+m=31 (m mod 5 = 1, k=6) r=150 slack 5r-(24m+2)=4 q=26 cases=22
+   rkL=22 rkH=12 dimN=19 dimV0=17 | dimK'=57 dimJ30=40 | dimK'' in [97,97] | (K): 389 <= 388? -> K
+   rkL=23 rkH=13 dimN=18 dimV0=15 | dimK'=57 dimJ30=39 | dimK'' in [96,96] | (K): 387 <= 384? -> K
+   rkL=23 rkH=13 dimN=18 dimV0=16 | dimK'=57 dimJ30=39 | dimK'' in [96,96] | (K): 388 <= 384? -> K
+   rkL=24 rkH=13 dimN=18 dimV0=16 | dimK'=57 dimJ30=38 | dimK'' in [95,96] | (K): 388 <= 380? -> open-sub
+   rkL=24 rkH=14 dimN=17 dimV0=13 | dimK'=57 dimJ30=38 | dimK'' in [95,95] | (K): 385 <= 380? -> K
+   rkL=24 rkH=14 dimN=17 dimV0=14 | dimK'=57 dimJ30=38 | dimK'' in [95,95] | (K): 386 <= 380? -> K
+   rkL=24 rkH=14 dimN=17 dimV0=15 | dimK'=57 dimJ30=38 | dimK'' in [95,95] | (K): 387 <= 380? -> K
+   rkL=25 rkH=14 dimN=17 dimV0=14 | dimK'=57 dimJ30=37 | dimK'' in [94,95] | (K): 386 <= 376? -> open-sub
+   rkL=25 rkH=14 dimN=17 dimV0=15 | dimK'=57 dimJ30=37 | dimK'' in [94,95] | (K): 387 <= 376? -> open-sub
+   rkL=25 rkH=15 dimN=16 dimV0=11 | dimK'=57 dimJ30=37 | dimK'' in [94,94] | (K): 383 <= 376? -> K
+   rkL=25 rkH=15 dimN=16 dimV0=12 | dimK'=57 dimJ30=37 | dimK'' in [94,94] | (K): 384 <= 376? -> K
+   rkL=25 rkH=15 dimN=16 dimV0=13 | dimK'=57 dimJ30=37 | dimK'' in [94,94] | (K): 385 <= 376? -> K
+   rkL=25 rkH=15 dimN=16 dimV0=14 | dimK'=57 dimJ30=37 | dimK'' in [94,94] | (K): 386 <= 376? -> K
+   rkL=26 rkH=14 dimN=17 dimV0=15 | dimK'=57 dimJ30=36 | dimK'' in [93,95] | (K): 387 <= 372? -> open-sub
+   rkL=26 rkH=15 dimN=16 dimV0=12 | dimK'=57 dimJ30=36 | dimK'' in [93,94] | (K): 384 <= 372? -> open-sub
+   rkL=26 rkH=15 dimN=16 dimV0=13 | dimK'=57 dimJ30=36 | dimK'' in [93,94] | (K): 385 <= 372? -> open-sub
+   rkL=26 rkH=15 dimN=16 dimV0=14 | dimK'=57 dimJ30=36 | dimK'' in [93,94] | (K): 386 <= 372? -> open-sub
+   rkL=26 rkH=16 dimN=15 dimV0=9 | dimK'=57 dimJ30=36 | dimK'' in [93,93] | (K): 381 <= 372? -> K
+   rkL=26 rkH=16 dimN=15 dimV0=10 | dimK'=57 dimJ30=36 | dimK'' in [93,93] | (K): 382 <= 372? -> K
+   rkL=26 rkH=16 dimN=15 dimV0=11 | dimK'=57 dimJ30=36 | dimK'' in [93,93] | (K): 383 <= 372? -> K
+   rkL=26 rkH=16 dimN=15 dimV0=12 | dimK'=57 dimJ30=36 | dimK'' in [93,93] | (K): 384 <= 372? -> K
+   rkL=26 rkH=16 dimN=15 dimV0=13 | dimK'=57 dimJ30=36 | dimK'' in [93,93] | (K): 385 <= 372? -> K
+m=32 (m mod 5 = 2, k=6) r=154 slack 5r-(24m+2)=0 q=26 cases=1
+   rkL=26 rkH=14 dimN=18 dimV0=16 | dimK'=58 dimJ30=38 | dimK'' in [96,96] | (K): 400 <= 384? -> K
+m=33 (m mod 5 = 3, k=6) r=159 slack 5r-(24m+2)=1 q=27 cases=3
+   rkL=26 rkH=14 dimN=19 dimV0=17 | dimK'=60 dimJ30=40 | dimK'' in [100,100] | (K): 413 <= 400? -> K
+   rkL=27 rkH=15 dimN=18 dimV0=15 | dimK'=60 dimJ30=39 | dimK'' in [99,99] | (K): 411 <= 396? -> K
+   rkL=27 rkH=15 dimN=18 dimV0=16 | dimK'=60 dimJ30=39 | dimK'' in [99,99] | (K): 412 <= 396? -> K
+m=34 (m mod 5 = 4, k=6) r=164 slack 5r-(24m+2)=2 q=28 cases=7
+   rkL=26 rkH=14 dimN=20 dimV0=18 | dimK'=62 dimJ30=42 | dimK'' in [104,104] | (K): 426 <= 416? -> K
+   rkL=27 rkH=15 dimN=19 dimV0=16 | dimK'=62 dimJ30=41 | dimK'' in [103,103] | (K): 424 <= 412? -> K
+   rkL=27 rkH=15 dimN=19 dimV0=17 | dimK'=62 dimJ30=41 | dimK'' in [103,103] | (K): 425 <= 412? -> K
+   rkL=28 rkH=15 dimN=19 dimV0=17 | dimK'=62 dimJ30=40 | dimK'' in [102,103] | (K): 425 <= 408? -> open-sub
+   rkL=28 rkH=16 dimN=18 dimV0=14 | dimK'=62 dimJ30=40 | dimK'' in [102,102] | (K): 422 <= 408? -> K
+   rkL=28 rkH=16 dimN=18 dimV0=15 | dimK'=62 dimJ30=40 | dimK'' in [102,102] | (K): 423 <= 408? -> K
+   rkL=28 rkH=16 dimN=18 dimV0=16 | dimK'=62 dimJ30=40 | dimK'' in [102,102] | (K): 424 <= 408? -> K
+m=35 (m mod 5 = 0, k=7) r=169 slack 5r-(24m+2)=3 q=29 cases=13
+   rkL=26 rkH=14 dimN=21 dimV0=19 | dimK'=64 dimJ30=44 | dimK'' in [108,108] | (K): 439 <= 432? -> K
+   rkL=27 rkH=15 dimN=20 dimV0=17 | dimK'=64 dimJ30=43 | dimK'' in [107,107] | (K): 437 <= 428? -> K
+   rkL=27 rkH=15 dimN=20 dimV0=18 | dimK'=64 dimJ30=43 | dimK'' in [107,107] | (K): 438 <= 428? -> K
+   rkL=28 rkH=15 dimN=20 dimV0=18 | dimK'=64 dimJ30=42 | dimK'' in [106,107] | (K): 438 <= 424? -> open-sub
+   rkL=28 rkH=16 dimN=19 dimV0=15 | dimK'=64 dimJ30=42 | dimK'' in [106,106] | (K): 435 <= 424? -> K
+   rkL=28 rkH=16 dimN=19 dimV0=16 | dimK'=64 dimJ30=42 | dimK'' in [106,106] | (K): 436 <= 424? -> K
+   rkL=28 rkH=16 dimN=19 dimV0=17 | dimK'=64 dimJ30=42 | dimK'' in [106,106] | (K): 437 <= 424? -> K
+   rkL=29 rkH=16 dimN=19 dimV0=16 | dimK'=64 dimJ30=41 | dimK'' in [105,106] | (K): 436 <= 420? -> open-sub
+   rkL=29 rkH=16 dimN=19 dimV0=17 | dimK'=64 dimJ30=41 | dimK'' in [105,106] | (K): 437 <= 420? -> open-sub
+   rkL=29 rkH=17 dimN=18 dimV0=13 | dimK'=64 dimJ30=41 | dimK'' in [105,105] | (K): 433 <= 420? -> K
+   rkL=29 rkH=17 dimN=18 dimV0=14 | dimK'=64 dimJ30=41 | dimK'' in [105,105] | (K): 434 <= 420? -> K
+   rkL=29 rkH=17 dimN=18 dimV0=15 | dimK'=64 dimJ30=41 | dimK'' in [105,105] | (K): 435 <= 420? -> K
+   rkL=29 rkH=17 dimN=18 dimV0=16 | dimK'=64 dimJ30=41 | dimK'' in [105,105] | (K): 436 <= 420? -> K
+m=36 (m mod 5 = 1, k=7) r=174 slack 5r-(24m+2)=4 q=30 cases=22
+   rkL=26 rkH=14 dimN=22 dimV0=20 | dimK'=66 dimJ30=46 | dimK'' in [112,112] | (K): 452 <= 448? -> K
+   rkL=27 rkH=15 dimN=21 dimV0=18 | dimK'=66 dimJ30=45 | dimK'' in [111,111] | (K): 450 <= 444? -> K
+   rkL=27 rkH=15 dimN=21 dimV0=19 | dimK'=66 dimJ30=45 | dimK'' in [111,111] | (K): 451 <= 444? -> K
+   rkL=28 rkH=15 dimN=21 dimV0=19 | dimK'=66 dimJ30=44 | dimK'' in [110,111] | (K): 451 <= 440? -> open-sub
+   rkL=28 rkH=16 dimN=20 dimV0=16 | dimK'=66 dimJ30=44 | dimK'' in [110,110] | (K): 448 <= 440? -> K
+   rkL=28 rkH=16 dimN=20 dimV0=17 | dimK'=66 dimJ30=44 | dimK'' in [110,110] | (K): 449 <= 440? -> K
+   rkL=28 rkH=16 dimN=20 dimV0=18 | dimK'=66 dimJ30=44 | dimK'' in [110,110] | (K): 450 <= 440? -> K
+   rkL=29 rkH=16 dimN=20 dimV0=17 | dimK'=66 dimJ30=43 | dimK'' in [109,110] | (K): 449 <= 436? -> open-sub
+   rkL=29 rkH=16 dimN=20 dimV0=18 | dimK'=66 dimJ30=43 | dimK'' in [109,110] | (K): 450 <= 436? -> open-sub
+   rkL=29 rkH=17 dimN=19 dimV0=14 | dimK'=66 dimJ30=43 | dimK'' in [109,109] | (K): 446 <= 436? -> K
+   rkL=29 rkH=17 dimN=19 dimV0=15 | dimK'=66 dimJ30=43 | dimK'' in [109,109] | (K): 447 <= 436? -> K
+   rkL=29 rkH=17 dimN=19 dimV0=16 | dimK'=66 dimJ30=43 | dimK'' in [109,109] | (K): 448 <= 436? -> K
+   rkL=29 rkH=17 dimN=19 dimV0=17 | dimK'=66 dimJ30=43 | dimK'' in [109,109] | (K): 449 <= 436? -> K
+   rkL=30 rkH=16 dimN=20 dimV0=18 | dimK'=66 dimJ30=42 | dimK'' in [108,110] | (K): 450 <= 432? -> open-sub
+   rkL=30 rkH=17 dimN=19 dimV0=15 | dimK'=66 dimJ30=42 | dimK'' in [108,109] | (K): 447 <= 432? -> open-sub
+   rkL=30 rkH=17 dimN=19 dimV0=16 | dimK'=66 dimJ30=42 | dimK'' in [108,109] | (K): 448 <= 432? -> open-sub
+   rkL=30 rkH=17 dimN=19 dimV0=17 | dimK'=66 dimJ30=42 | dimK'' in [108,109] | (K): 449 <= 432? -> open-sub
+   rkL=30 rkH=18 dimN=18 dimV0=12 | dimK'=66 dimJ30=42 | dimK'' in [108,108] | (K): 444 <= 432? -> K
+   rkL=30 rkH=18 dimN=18 dimV0=13 | dimK'=66 dimJ30=42 | dimK'' in [108,108] | (K): 445 <= 432? -> K
+   rkL=30 rkH=18 dimN=18 dimV0=14 | dimK'=66 dimJ30=42 | dimK'' in [108,108] | (K): 446 <= 432? -> K
+   rkL=30 rkH=18 dimN=18 dimV0=15 | dimK'=66 dimJ30=42 | dimK'' in [108,108] | (K): 447 <= 432? -> K
+   rkL=30 rkH=18 dimN=18 dimV0=16 | dimK'=66 dimJ30=42 | dimK'' in [108,108] | (K): 448 <= 432? -> K
+m=37 (m mod 5 = 2, k=7) r=178 slack 5r-(24m+2)=0 q=30 cases=1
+   rkL=30 rkH=16 dimN=21 dimV0=19 | dimK'=67 dimJ30=44 | dimK'' in [111,111] | (K): 463 <= 444? -> K
+m=38 (m mod 5 = 3, k=7) r=183 slack 5r-(24m+2)=1 q=31 cases=3
+   rkL=30 rkH=16 dimN=22 dimV0=20 | dimK'=69 dimJ30=46 | dimK'' in [115,115] | (K): 476 <= 460? -> K
+   rkL=31 rkH=17 dimN=21 dimV0=18 | dimK'=69 dimJ30=45 | dimK'' in [114,114] | (K): 474 <= 456? -> K
+   rkL=31 rkH=17 dimN=21 dimV0=19 | dimK'=69 dimJ30=45 | dimK'' in [114,114] | (K): 475 <= 456? -> K
+m=39 (m mod 5 = 4, k=7) r=188 slack 5r-(24m+2)=2 q=32 cases=7
+   rkL=30 rkH=16 dimN=23 dimV0=21 | dimK'=71 dimJ30=48 | dimK'' in [119,119] | (K): 489 <= 476? -> K
+   rkL=31 rkH=17 dimN=22 dimV0=19 | dimK'=71 dimJ30=47 | dimK'' in [118,118] | (K): 487 <= 472? -> K
+   rkL=31 rkH=17 dimN=22 dimV0=20 | dimK'=71 dimJ30=47 | dimK'' in [118,118] | (K): 488 <= 472? -> K
+   rkL=32 rkH=17 dimN=22 dimV0=20 | dimK'=71 dimJ30=46 | dimK'' in [117,118] | (K): 488 <= 468? -> open-sub
+   rkL=32 rkH=18 dimN=21 dimV0=17 | dimK'=71 dimJ30=46 | dimK'' in [117,117] | (K): 485 <= 468? -> K
+   rkL=32 rkH=18 dimN=21 dimV0=18 | dimK'=71 dimJ30=46 | dimK'' in [117,117] | (K): 486 <= 468? -> K
+   rkL=32 rkH=18 dimN=21 dimV0=19 | dimK'=71 dimJ30=46 | dimK'' in [117,117] | (K): 487 <= 468? -> K
+m=40 (m mod 5 = 0, k=8) r=193 slack 5r-(24m+2)=3 q=33 cases=13
+   rkL=30 rkH=16 dimN=24 dimV0=22 | dimK'=73 dimJ30=50 | dimK'' in [123,123] | (K): 502 <= 492? -> K
+   rkL=31 rkH=17 dimN=23 dimV0=20 | dimK'=73 dimJ30=49 | dimK'' in [122,122] | (K): 500 <= 488? -> K
+   rkL=31 rkH=17 dimN=23 dimV0=21 | dimK'=73 dimJ30=49 | dimK'' in [122,122] | (K): 501 <= 488? -> K
+   rkL=32 rkH=17 dimN=23 dimV0=21 | dimK'=73 dimJ30=48 | dimK'' in [121,122] | (K): 501 <= 484? -> open-sub
+   rkL=32 rkH=18 dimN=22 dimV0=18 | dimK'=73 dimJ30=48 | dimK'' in [121,121] | (K): 498 <= 484? -> K
+   rkL=32 rkH=18 dimN=22 dimV0=19 | dimK'=73 dimJ30=48 | dimK'' in [121,121] | (K): 499 <= 484? -> K
+   rkL=32 rkH=18 dimN=22 dimV0=20 | dimK'=73 dimJ30=48 | dimK'' in [121,121] | (K): 500 <= 484? -> K
+   rkL=33 rkH=18 dimN=22 dimV0=19 | dimK'=73 dimJ30=47 | dimK'' in [120,121] | (K): 499 <= 480? -> open-sub
+   rkL=33 rkH=18 dimN=22 dimV0=20 | dimK'=73 dimJ30=47 | dimK'' in [120,121] | (K): 500 <= 480? -> open-sub
+   rkL=33 rkH=19 dimN=21 dimV0=16 | dimK'=73 dimJ30=47 | dimK'' in [120,120] | (K): 496 <= 480? -> K
+   rkL=33 rkH=19 dimN=21 dimV0=17 | dimK'=73 dimJ30=47 | dimK'' in [120,120] | (K): 497 <= 480? -> K
+   rkL=33 rkH=19 dimN=21 dimV0=18 | dimK'=73 dimJ30=47 | dimK'' in [120,120] | (K): 498 <= 480? -> K
+   rkL=33 rkH=19 dimN=21 dimV0=19 | dimK'=73 dimJ30=47 | dimK'' in [120,120] | (K): 499 <= 480? -> K
