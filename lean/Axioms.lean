@@ -15,6 +15,7 @@ public import MatMulRank.Family3Check
 public import YangBounds.Fam3Probe
 public import YangBounds.R328D
 public import YangBounds.R328E0
+public import YangBounds.R328E1
 
 @[expose] public section
 
@@ -206,3 +207,10 @@ be an error. -/
 
 #print axioms YangBounds.R328.e0 -- L-05
 #print axioms YangBounds.R328.nebenfall_V0 -- L-06
+
+/-! S12-07: the gate statements L-07 (E1) and L-08 (side case `|Y| = 29`) of stage 12
+(`lean/prosa/s12_328_bauplan.md`, Section 9.3, task C of Section 15.2). An occurrence of
+`sorryAx` here would be an error. -/
+
+#print axioms YangBounds.R328.e1 -- L-07
+#print axioms YangBounds.R328.nebenfall_Y29 -- L-08
