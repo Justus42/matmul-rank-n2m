@@ -9,6 +9,9 @@ public import YangBounds.FamEndsatz
 public import MatMulRank.SolutionFamily
 public import MatMulRank.FamilyCheck
 public import YangBounds.Fam3SatzK
+public import YangBounds.Fam3Endsatz
+public import MatMulRank.SolutionFamily3
+public import MatMulRank.Family3Check
 
 @[expose] public section
 
@@ -164,3 +167,20 @@ job `lean-project.yml` (summary line `SKELETON <3,2,5k+3>`). -/
 #print axioms YangBounds.Fam3.k2 -- D-02
 #print axioms YangBounds.Fam3.k3 -- D-03
 #print axioms YangBounds.Fam3.satzK -- D-04
+
+/-! S11-06: the statements D-05 to D-13 and D-15 of the stage-11 skeleton for the family
+`⟨3,2,5k+3⟩` (`lean/prosa/s11_familie3_bauplan.md`, Section 8.2; D-14 belongs to the probe, a
+separate task). `sorryAx` is expected for every statement whose proof (or the proof of a
+statement it uses) is still open; it is not an error. The authoritative report is the job
+`lean-project.yml` (summary line `SKELETON <3,2,5k+3>`). -/
+
+#print axioms YangBounds.Fam3.no_zero_forms_fam3 -- D-05
+#print axioms YangBounds.Fam3.restfall_fam3 -- D-06
+#print axioms YangBounds.Fam3.finrank_J30_add_rank_L -- D-07
+#print axioms YangBounds.Fam3.spaces_fam3 -- D-08
+#print axioms YangBounds.Fam3.kpp_fam3 -- D-09
+#print axioms YangBounds.Fam3.kern_fam3 -- D-10
+#print axioms YangBounds.Fam3.no_algorithm_family3 -- D-11
+#print axioms YangBounds.Fam3.lower_bound_family3 -- D-12
+#print axioms MatMulRank.lower_bound_family3 -- D-13
+#print axioms MatMulRank.lower_bound_family3_check_k_two -- D-15
