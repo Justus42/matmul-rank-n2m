@@ -210,6 +210,14 @@ MAIN_THEOREMS += [
     ("L-03: (D3), c^2 h = c u + l g - g', general m, r (R328D.lean)", "YangBounds.R328.d3"),
     ("L-04: (D4), multiplication by c, c^2 injective on D_N, general m, r (R328D.lean)", "YangBounds.R328.d4"),
 ]
+# S12-06: stage 12, gate item 3, L-05 (E0) and L-06 (side case dim V_0 = 0 for <3,2,8>,
+# length 39), lean/prosa/s12_328_bauplan.md, Section 9.3.
+MAIN_THEOREMS += [
+    ("L-05: (E0), |Y| = 2 dim K' implies 3 dim f0(N) <= m, general m, r (R328E0.lean)",
+     "YangBounds.R328.e0"),
+    ("L-06: side case dim V_0 = 0 excluded for <3,2,8>, length 39 (R328E0.lean)",
+     "YangBounds.R328.nebenfall_V0"),
+]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
