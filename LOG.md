@@ -712,3 +712,9 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
   - (c) „Der Subagent der Nachrechnung ist kein unabhängiger Sucher im Sinn von Abschnitt 4 (in Stufe 11 läuft keiner) und heißt nicht „blind“. Ich behandle ihn bei den Leseregeln trotzdem wie einen: nur `CLAUDE.md`, die Problemstellung im Auftrag und eine Positivliste mit genauen Pfaden; `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/`, `archiv/`, der Bauplan und die drei Ordner der Fremdmodelle sind für ihn gesperrt, weil Logbuch und Protokoll deren Inhalt wiedergeben. Deshalb auch die Durchsicht des Gedächtnisses vorab.“
   - (d) „Runde 1 enthält genau die vier von Justus genannten Dinge und die Literaturwache. Die Punkte 3 und 5 des Tors ((K1), (K2), (K3), (K) in Lean und die Aussagen-Datei) folgen in Runde 2.“
 - Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 1: Bitte um Merge (Schreibhand, aus der Meldung des Orchestrators)
+
+- Das Berechtigungssystem hat den Threads S11-02 und S11-03 den Merge ihrer Pull Requests an `main` verweigert (Pull Request 284, `erkundung/s11-02-nachrechnung.md`; Pull Request 286, `erkundung/s11-restklassen.md`). Kein Umweg.
+- Der Orchestrator hat Justus am 30.11.2026 um 08:28 UTC im Projektchat einmal für diese Runde um den Merge von Pull Request 284 und Pull Request 286 gebeten (Protokoll 11.2). Niemand merget sie über einen anderen Thread.
+- Der Eintrag zur übrigen Runde 1 folgt nach der Antwort der Wegprüfung.
