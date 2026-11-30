@@ -57,4 +57,12 @@ Ein erster Versuch scheiterte nur an der Schlussrechnung (`omega` nach einem zu 
 
 ## 5. Lauf in GitHub Actions
 
-Siehe Nachtrag unten.
+Pull Request 305 an `stufe11`. Workflow „Lean build (own project lean/)“, Lauf 46399003167, Job 141780269800 „Build lean/ and report axioms“, auf Commit `d963c6c` (Kopf vor dem Einmischen von `stufe11` und diesem Nachtrag): `success`.
+
+- „Build completed successfully (4415 jobs).“
+- `sorry`-Warnungen außerhalb der Aussagen-Dateien nur noch in `Fam3Frame.lean:29`, `Fam3Restfall.lean:35`, `Fam3Spaces.lean:34`, `Fam3Kpp.lean:32`; keine in `Fam3J30.lean`.
+- Definitionsblock: „shared definitions and imports identical in all four statement files“.
+- Zeile zu D-07, wörtlich: `D-07: Glied 3 (3.1): dim J30 + rk L = 2m, general m, r (Fam3J30.lean): only propext, Classical.choice, Quot.sound`
+- Summenzeile, wörtlich: `SKELETON <3,2,5k+3> (D-01 to D-15): 9 with sorryAx, 5 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14`
+
+Danach `stufe11` bei `4bf35e0` eingemischt (bringt nur `lean/prosa/s11_10_bericht.md`, keine Lean-Datei); der Lauf auf dem neuen Kopf steht im Pull Request.
