@@ -1,90 +1,173 @@
 #!/usr/bin/env python3
-"""S7-01, auxiliary computation 2 (exploration only, proves nothing).
+"""S10-07 (stage 10, question 4): extended copy of erkundung/s7-01/hk_invarianten.py.
+Exploration only, proves nothing.
 
-Reads the stored algorithms verfahren/3x2x{5,6,7}-r{25,30,35}-hk71.json, reduces
-them modulo a large prime p, applies a random change of basis (S, T) as in K-10,
-scales as in K-12 and computes the objects of the 3x2x7 core for the result:
-SN1, SN2, (FE), |Y|, |Omega|, dim Q, rk L, rk H, dim N, Delta, dim S-hat,
-dim K', dim(J + a1 J + a2 J), dim K'', whether K'' is an A-module,
-dim J^3_0, whether Theta(J^3_0) lies in K'', and the space
-W2 = {v in J : v * P_2 subset of J} (for m = 7, r = 34 this is K * w).
+Changes against the original (which stays unchanged in erkundung/s7-01/):
+  * exact arithmetic over Q (fractions.Fraction) instead of GF(2^31 - 1);
+  * any n (formats <n,2,m>), not only n = 3;
+  * random change of basis (S, T) with small integer entries in [-3, 3],
+    repeated until every alpha'_t(e_00) != 0, then scaling (SC) as in K-12;
+  * new output: the Hilbert-type sequences dim J*P_d and dim K'*P_d for
+    d = 0, 1, 2, ... until they stop growing, the excess e, delta, eta,
+    dim D_N, dim V_0, the rank profiles of alpha, beta, w, and checks of
+    dim V_0 <= 2e (lemma (A_n)) and e <= 2 delta + 2 eta (inequality (B_n))
+    in the notation of erkundung/s10-01-lemma-ungleichung.md.
+  * structural checks: J*P_1 = K' (as spaces), K^Omega inside K'',
+    dim(K' cap K^Omega), where K^Omega = vectors supported on {t : rk alpha_t = 2};
+  * the old SN2 / Delta / Theta / W2 quantities of S7-01 are dropped.
 
-Everything is computed over GF(p) with random (S, T). This is a heuristic
-picture of a generic normal form over an infinite field, nothing more.
-Usage: python3 hk_invarianten.py [seed]   (run from the repository root)
+Definitions (as computed below; notation of s10-01, sections 1.3 and 5.1):
+  after (S, T) and scaling, a_i(t) = alpha_t(e_{i0}), b_i(t) = alpha_t(e_{i1}),
+  p_k(t) = beta_t(e_{0k}), q_k(t) = beta_t(e_{1k}); a_0 = 1 by (SC).
+  W : Q^r -> Q^{n x m}, W(v) = sum_t v(t) C_t;  K' = ker W;  J = span{q_k}.
+  P_d = polynomials of degree <= d in x_1, ..., x_{n-1}; f acts on Q^r by
+  (f.v)(t) = f(a_1(t), ..., a_{n-1}(t)) v(t).  For a subspace X,
+  X*P_d = span{f.x : x in X, deg f <= d}; computed as
+  X*P_0 = X, X*P_{d+1} = X*P_d + a_1 X*P_d + ... + a_{n-1} X*P_d.
+  Once dim X*P_{d+1} = dim X*P_d the sequence is constant ("Stillstand").
+  K'' = K'*P_1, M = K'*P_infinity (smallest A-module containing K').
+  e = sum_t rk alpha_t - 2nm, delta = dim K'' - nm, eta = dim M - dim K''.
+  D_N = {g in J : a_i g in J for all i >= 1},
+  V_0 = {g in D_N : a_i g in D_N for all i >= 1}.
+  (FE): t != t', xi(t) = xi(t')  =>  alpha_t = alpha_t' or both of rank 1,
+  with xi(t) = (a_1(t), ..., a_{n-1}(t)) after scaling.
+
+Usage (from the repository root):
+  python3 -I erkundung/s10-07/hk_invarianten.py [--range=N] SEEDS FILE...
+SEEDS is a comma separated list of integers.  Every FILE must be a project
+format file (verfahren/README.md) that pruefer/ has accepted; foreign files
+stay outside the repository (PROTOKOLL.md 11.3).  One JSON line per file and
+seed is printed.  The output contains no coefficients of the algorithm.
 """
+import hashlib
 import json
 import random
 import sys
+from fractions import Fraction as Fr
 
-P = 2147483647  # prime 2^31 - 1
-
-
-def inv(a):
-    return pow(a % P, P - 2, P)
+sys.set_int_max_str_digits(0)
 
 
-def rref(rows):
-    """Row-reduce a list of vectors over GF(p); return list of pivot rows."""
-    rows = [[x % P for x in r] for r in rows]
-    basis = []  # list of (pivot, row)
-    for r in rows:
-        for piv, b in basis:
-            if r[piv]:
-                c = r[piv]
-                r = [(x - c * y) % P for x, y in zip(r, b)]
-        nz = next((i for i, x in enumerate(r) if x), None)
+# ----------------------------------------------------------- linear algebra
+
+class Echelon:
+    """Incrementally built reduced echelon basis of a subspace of Q^r."""
+
+    def __init__(self, r):
+        self.r = r
+        self.rows = {}  # pivot -> row (pivot entry 1, zero in other pivots)
+
+    def reduce(self, v):
+        v = list(v)
+        for piv, row in self.rows.items():
+            c = v[piv]
+            if c:
+                v = [x - c * y for x, y in zip(v, row)]
+        return v
+
+    def add(self, v):
+        v = self.reduce(v)
+        nz = next((i for i, x in enumerate(v) if x), None)
         if nz is None:
-            continue
-        c = inv(r[nz])
-        r = [(x * c) % P for x in r]
-        new = []
-        for piv, b in basis:
-            if b[nz]:
-                d = b[nz]
-                b = [(x - d * y) % P for x, y in zip(b, r)]
-            new.append((piv, b))
-        basis = new + [(nz, r)]
-    return basis
+            return False
+        c = v[nz]
+        v = [x / c for x in v]
+        for piv in list(self.rows):
+            row = self.rows[piv]
+            d = row[nz]
+            if d:
+                self.rows[piv] = [x - d * y for x, y in zip(row, v)]
+        self.rows[nz] = v
+        return True
+
+    def contains(self, v):
+        return not any(self.reduce(v))
+
+    def basis(self):
+        return [self.rows[p] for p in sorted(self.rows)]
+
+    def __len__(self):
+        return len(self.rows)
 
 
-def span(vecs):
-    return [b for _, b in rref(vecs)]
+def span(vecs, r):
+    E = Echelon(r)
+    for v in vecs:
+        E.add(v)
+    return E
 
 
-def dim(vecs):
-    return len(rref(vecs))
+def rank_of(rows):
+    if not rows:
+        return 0
+    return len(span(rows, len(rows[0])))
 
 
-def contains(basis_vecs, v):
-    return dim(basis_vecs + [v]) == dim(basis_vecs)
-
-
-def subset(A, B):
-    return all(contains(B, a) for a in A)
-
-
-def nullspace(M, ncols):
-    """Kernel of the matrix M (list of rows) acting on column vectors."""
-    basis = rref(M)
-    pivs = [p for p, _ in basis]
-    free = [j for j in range(ncols) if j not in pivs]
+def nullspace(rows, ncols):
+    """Column vectors x with rows . x = 0."""
+    E = span(rows, ncols)
+    pivs = set(E.rows)
     out = []
-    for f in free:
-        v = [0] * ncols
-        v[f] = 1
-        for piv, row in basis:
-            v[piv] = (-row[f]) % P
-        out.append(v)
+    for f in range(ncols):
+        if f in pivs:
+            continue
+        x = [Fr(0)] * ncols
+        x[f] = Fr(1)
+        for piv, row in E.rows.items():
+            x[piv] = -row[f]
+        out.append(x)
     return out
 
 
 def mul(a, b):
-    return [(x * y) % P for x, y in zip(a, b)]
+    return [x * y for x, y in zip(a, b)]
 
+
+def preimage(basis, conds, r):
+    """{v in span(basis) : c * v in span(target) for every (c, target)}."""
+    if not basis:
+        return []
+    rows_all = []
+    for c, target in conds:
+        funcs = nullspace(target, r) if target else [
+            [Fr(int(i == j)) for i in range(r)] for j in range(r)]
+        for phi in funcs:
+            rows_all.append([sum(phi[t] * c[t] * bv[t] for t in range(r)) for bv in basis])
+    if not rows_all:
+        return list(basis)
+    ker = nullspace(rows_all, len(basis))
+    return span([[sum(x[i] * basis[i][t] for i in range(len(basis))) for t in range(r)]
+                 for x in ker], r).basis()
+
+
+def hilbert(X, avecs, r, dmax=200):
+    """dims of X*P_0, X*P_1, ... until two consecutive values agree."""
+    E = span(X, r)
+    dims = [len(E)]
+    frontier = E.basis()
+    for _ in range(dmax):
+        new = []
+        for v in frontier:
+            for a in avecs:
+                w = mul(a, v)
+                if E.add(w):
+                    new.append(w)
+        dims.append(len(E))
+        if dims[-1] == dims[-2]:
+            return dims, E
+        frontier = new
+    raise RuntimeError("no standstill")
+
+
+# The incremental step above is correct: X*P_{d+1} = X*P_d + sum_i a_i (X*P_d)
+# and X*P_d = X*P_{d-1} + span(new vectors of step d), while a_i X*P_{d-1}
+# is already contained in X*P_d; so multiplying only the new vectors suffices.
+
+
+# ------------------------------------------------------------- algorithms
 
 def matmul(A, B):
-    return [[sum(A[i][k] * B[k][j] for k in range(len(B))) % P for j in range(len(B[0]))]
+    return [[sum(A[i][k] * B[k][j] for k in range(len(B))) for j in range(len(B[0]))]
             for i in range(len(A))]
 
 
@@ -92,204 +175,156 @@ def transpose(A):
     return [list(r) for r in zip(*A)]
 
 
-def inv2(T):
-    d = (T[0][0] * T[1][1] - T[0][1] * T[1][0]) % P
-    di = inv(d)
-    return [[T[1][1] * di % P, -T[0][1] * di % P], [-T[1][0] * di % P, T[0][0] * di % P]]
+def inverse(A):
+    n = len(A)
+    M = [list(A[i]) + [Fr(int(i == j)) for j in range(n)] for i in range(n)]
+    for c in range(n):
+        piv = next((i for i in range(c, n) if M[i][c] != 0), None)
+        if piv is None:
+            return None
+        M[c], M[piv] = M[piv], M[c]
+        s = M[c][c]
+        M[c] = [x / s for x in M[c]]
+        for i in range(n):
+            if i != c and M[i][c] != 0:
+                f = M[i][c]
+                M[i] = [x - f * y for x, y in zip(M[i], M[c])]
+    return [row[n:] for row in M]
 
 
-def inv3(S):
-    # adjugate / det
-    a = S
-    det = (a[0][0] * (a[1][1] * a[2][2] - a[1][2] * a[2][1])
-           - a[0][1] * (a[1][0] * a[2][2] - a[1][2] * a[2][0])
-           + a[0][2] * (a[1][0] * a[2][1] - a[1][1] * a[2][0])) % P
-    di = inv(det)
-    cof = [[0] * 3 for _ in range(3)]
-    for i in range(3):
-        for j in range(3):
-            mi = [[a[x][y] for y in range(3) if y != j] for x in range(3) if x != i]
-            cof[i][j] = ((-1) ** (i + j)) * (mi[0][0] * mi[1][1] - mi[0][1] * mi[1][0])
-    return [[cof[j][i] * di % P for j in range(3)] for i in range(3)], det
+def load(path):
+    raw = open(path, "rb").read()
+    d = json.loads(raw)
+    n, k, m, r = d["n"], d["k"], d["m"], d["rank"]
+    assert k == 2 and d["ring"] in ("Z", "Q"), "only <n,2,m> over Z or Q"
+    P = []
+    for pr in d["products"]:
+        P.append(tuple([[Fr(x) for x in row] for row in pr[key]] for key in ("u", "v", "w")))
+    assert len(P) == r
+    return n, m, r, P, hashlib.sha256(raw).hexdigest()
 
 
-def brent_ok(al, be, C, m):
-    r = len(al)
-    for i in range(3):
+def brent_ok(n, m, P):
+    for i in range(n):
         for j in range(2):
-            for k in range(2):
+            for j2 in range(2):
                 for l in range(m):
-                    for i2 in range(3):
-                        for l2 in range(m):
-                            s = sum(al[t][i][j] * be[t][k][l] * C[t][i2][l2] for t in range(r)) % P
-                            want = 1 if (j == k and i == i2 and l == l2) else 0
-                            if s != want:
+                    for i3 in range(n):
+                        for l3 in range(m):
+                            s = sum(u[i][j] * v[j2][l] * w[i3][l3] for u, v, w in P)
+                            if s != (1 if (j == j2 and i == i3 and l == l3) else 0):
                                 return False
     return True
 
 
-def rank_mat(M):
-    return dim([list(r) for r in M])
+def change(P, S, T):
+    """alpha'(A) = alpha(S A T), beta'(B) = beta(T^-1 B), C' = S^-1 C."""
+    Si, Ti = inverse(S), inverse(T)
+    St, Tt, Tit = transpose(S), transpose(T), transpose(Ti)
+    return [(matmul(matmul(St, u), Tt), matmul(Tit, v), matmul(Si, w)) for u, v, w in P]
 
 
-def analyse(path, rng):
-    d = json.load(open(path))
-    m, r = d["m"], d["rank"]
-    al = [[[int(x) % P for x in row] for row in pr["u"]] for pr in d["products"]]
-    be = [[[int(x) % P for x in row] for row in pr["v"]] for pr in d["products"]]
-    C = [[[int(x) % P for x in row] for row in pr["w"]] for pr in d["products"]]
-    assert brent_ok(al, be, C, m), "input fails Brent equations mod p"
-    ranks_before = [rank_mat(a) for a in al]
-    # random change of basis (K-10)
+def scale(P):
+    out = []
+    for u, v, w in P:
+        s = u[0][0]
+        out.append(([[x / s for x in row] for row in u], v, [[x * s for x in row] for row in w]))
+    return out
+
+
+RANGE = 3  # entries of S, T in [-RANGE, RANGE]; option --range=N
+
+
+def rand_inv(n, rng):
     while True:
-        S = [[rng.randrange(P) for _ in range(3)] for _ in range(3)]
-        T = [[rng.randrange(P) for _ in range(2)] for _ in range(2)]
-        Si, detS = inv3(S)
-        if detS and (T[0][0] * T[1][1] - T[0][1] * T[1][0]) % P:
+        A = [[Fr(rng.randint(-RANGE, RANGE)) for _ in range(n)] for _ in range(n)]
+        if inverse(A) is not None:
+            return A
+
+
+def hist(ranks):
+    h = {}
+    for x in ranks:
+        h[x] = h.get(x, 0) + 1
+    return "/".join(f"{k}:{h[k]}" for k in sorted(h))
+
+
+# ------------------------------------------------------------- analysis
+
+def analyse(path, seed):
+    n, m, r, P0, sha = load(path)
+    assert brent_ok(n, m, P0), "input fails the Brent equations over Q"
+    ra = [rank_of(u) for u, _, _ in P0]
+    rb = [rank_of(v) for _, v, _ in P0]
+    rw = [rank_of(w) for _, _, w in P0]
+    rng = random.Random(seed)
+    tries = 0
+    while True:
+        tries += 1
+        S, T = rand_inv(n, rng), rand_inv(2, rng)
+        P1 = change(P0, S, T)
+        if all(u[0][0] != 0 for u, _, _ in P1):
             break
-    Ti = inv2(T)
-    al2 = [matmul(matmul(transpose(S), a), transpose(T)) for a in al]
-    be2 = [matmul(transpose(Ti), b) for b in be]
-    C2 = [matmul(Si, c) for c in C]
-    assert brent_ok(al2, be2, C2, m)
-    # SN1 and scaling (K-12)
-    sn1 = all(a[0][0] for a in al2)
-    assert sn1, "SN1 fails for this (S, T); rerun with another seed"
-    alh = [[[x * inv(a[0][0]) % P for x in row] for row in a] for a in al2]
-    Ch = [[[x * a[0][0] % P for x in row] for row in c] for a, c in zip(al2, C2)]
-    beh = be2
-    assert brent_ok(alh, beh, Ch, m)
-    ranks = [rank_mat(a) for a in alh]
-    assert ranks == ranks_before
-    a = [[alh[t][i][0] for t in range(r)] for i in range(3)]
-    b = [[alh[t][i][1] for t in range(r)] for i in range(3)]
-    p_ = [[beh[t][0][k] for t in range(r)] for k in range(m)]
-    q_ = [[beh[t][1][k] for t in range(r)] for k in range(m)]
-    pts = [(a[1][t], a[2][t]) for t in range(r)]
-    Y = [t for t in range(r) if ranks[t] == 1]
-    Om = [t for t in range(r) if ranks[t] == 2]
-    # (FE)
+    P = scale(P1)
+    assert brent_ok(n, m, P), "normal form fails the Brent equations"
+    assert [rank_of(u) for u, _, _ in P] == ra
+    a = [[u[i][0] for u, _, _ in P] for i in range(n)]
+    q = [[v[1][k] for _, v, _ in P] for k in range(m)]
+    assert all(x == 1 for x in a[0])
+    avecs = a[1:]
+    # (FE), fibres
+    pts = [tuple(a[i][t] for i in range(1, n)) for t in range(r)]
     fe = True
     for t in range(r):
         for t2 in range(t + 1, r):
-            if pts[t] == pts[t2] and not (alh[t] == alh[t2] or (ranks[t] == 1 and ranks[t2] == 1)):
+            if pts[t] == pts[t2] and not (P[t][0] == P[t2][0] or (ra[t] == 1 and ra[t2] == 1)):
                 fe = False
-    # SN2: for every line through two distinct a-points, beta restricted to the
-    # complement must be injective on K^{2 x m}
-    Bmat = [[beh[t][j][l] for j in range(2) for l in range(m)] for t in range(r)]
-    distinct = sorted(set(pts))
-    sn2 = True
-    lines = set()
-    if len(distinct) == 1:
-        lines.add(tuple(range(r)))
-    for i1 in range(len(distinct)):
-        for i2 in range(i1 + 1, len(distinct)):
-            (x1, y1), (x2, y2) = distinct[i1], distinct[i2]
-            # line g0 + g1 x + g2 y = 0 through both points
-            g1, g2 = (y2 - y1) % P, (x1 - x2) % P
-            g0 = (-(g1 * x1 + g2 * y1)) % P
-            Z = tuple(t for t in range(r) if (g0 + g1 * pts[t][0] + g2 * pts[t][1]) % P == 0)
-            lines.add(Z)
-    for Z in lines:
-        rows = [Bmat[t] for t in range(r) if t not in Z]
-        if dim(rows) < 2 * m:
-            sn2 = False
-    # W and K'
-    Wrows = [[Ch[t][i][l] for t in range(r)] for i in range(3) for l in range(m)]
+    nfib = len(set(pts))
+    # K', J
+    Wrows = [[w[i][l] for _, _, w in P] for i in range(n) for l in range(m)]
     Kp = nullspace(Wrows, r)
-    J = span(q_)
-    dimJ = len(J)
-    aJ = span(J + [mul(a[1], j) for j in J] + [mul(a[2], j) for j in J])
-    dimQ = len(Kp) - dimJ
-    rkL = len(aJ) - dimJ
-    # N via coordinates y: j(y) = sum y_k q_k; a_i * j(y) in J
-    # compute f0(N) = {j in J : a1 j in J, a2 j in J}
-    # parametrise J by its basis (J has dim m if q_k independent)
-    Jb = J
-    def in_J_condition_space(basis, conds):
-        # subspace of span(basis) of vectors v with c*v in target for each (c, target)
-        n = len(basis)
-        # unknown coefficients x in K^n; for each (c, target): c*(sum x_i b_i) in span(target)
-        # use complement test: build matrix whose kernel is the solution
-        rows_all = []
-        for c, target in conds:
-            tb = span(target)
-            # projection modulo span(target): find linear functionals vanishing on target
-            # functionals = nullspace of target (as rows) acting on K^r
-            funcs = nullspace(tb, r) if tb else [[1 if i == j else 0 for i in range(r)] for j in range(r)]
-            # nullspace(tb) gives vectors x with tb x = 0; we need functionals phi with phi(target)=0:
-            # those are exactly rows phi with tb . phi = 0, i.e. phi in nullspace(tb)
-            for phi in funcs:
-                rows_all.append([sum(phi[t] * c[t] * bv[t] for t in range(r)) % P for bv in basis])
-        if not rows_all:
-            return basis
-        ker = nullspace(rows_all, n)
-        return span([[sum(x[i] * basis[i][t] for i in range(n)) % P for t in range(r)] for x in ker])
-    f0N = in_J_condition_space(Jb, [(a[1], J), (a[2], J)])
-    dimN = len(f0N)
-    rkH = m - dimN
-    f0S = in_J_condition_space(f0N, [(a[1], f0N), (a[2], f0N)]) if f0N else []
-    dimS = len(f0S)
-    # W2 = {v in J : v*P_2 in J}: v, a_i v, a_i a_k v in J
-    ones = [1] * r
-    monos2 = [ones, a[1], a[2], mul(a[1], a[1]), mul(a[1], a[2]), mul(a[2], a[2])]
-    W2 = in_J_condition_space(J, [(mo, J) for mo in monos2[1:]])
-    # K'' and A-module property
-    Kpp = span(Kp + [mul(a[1], v) for v in Kp] + [mul(a[2], v) for v in Kp])
-    amod = subset([mul(a[1], v) for v in Kpp] + [mul(a[2], v) for v in Kpp], Kpp)
-    # J^3_0 and Theta
-    # J^3_0 = kernel of (j0,j1,j2) -> j0 + a1 j1 + a2 j2 on J^3
-    n = dimJ
-    gens = J + [mul(a[1], j) for j in J] + [mul(a[2], j) for j in J]
-    M = [[gens[c][t] for c in range(3 * n)] for t in range(r)]
-    ker = nullspace(M, 3 * n)
-    dimJ30 = len(ker)
-    theta = []
-    for x in ker:
-        j = [[sum(x[i * n + c] * J[c][t] for c in range(n)) % P for t in range(r)] for i in range(3)]
-        theta.append([sum(b[i][t] * j[i][t] for i in range(3)) % P for t in range(r)])
-    theta_in_Kpp = subset(theta, Kpp)
-    dimTheta = dim(theta)
-    theta_cap_Kp = dimTheta + len(Kp) - dim(theta + Kp)
-    # Theta(J^3_0) inside K^Omega ?
-    theta_on_Om = all(all(v[t] == 0 for t in Y) for v in theta)
-    # does W2 vanish on Omega ?
-    W2_on_Om_zero = all(all(v[t] == 0 for t in Om) for v in W2)
-    fibres = {}
-    for t in range(r):
-        fibres.setdefault(pts[t], []).append(t)
-    om_fibre_sizes = sorted(len(v) for v in fibres.values() if v[0] in Om)
-    y_fibre_ok = True
-    for xi, ts in fibres.items():
-        if ts[0] in Y:
-            M = [[v[t] if t in ts else 0 for t in range(r)] for v in Kpp]
-            if len(ts) != 2 * dim(M):
-                y_fibre_ok = False
-    KOm = [[1 if t == z else 0 for t in range(r)] for z in Om]
-    Kp_cap_KOm = len(Kp) + len(KOm) - dim(Kp + KOm)
-    Kpp_eq_Kp_plus_KOm = dim(Kp + KOm) == len(Kpp) and subset(Kp + KOm, Kpp)
-    res = dict(
-        file=path.split("/")[-1], m=m, r=r, SN1=sn1, SN2=sn2, FE=fe,
-        Y=len(Y), Om=len(Om), fibres=len(fibres),
-        max_fibre=max(len(v) for v in fibres.values()),
-        dimJ=dimJ, dimKp=len(Kp), dimQ=dimQ, rkL=rkL, rkH=rkH, dimN=dimN,
-        Delta=2 * rkH - rkL, dimS=dimS, dim_J_aJ=len(aJ),
-        dimKpp=len(Kpp), Kpp_A_module=amod, dimJ30=dimJ30, dimTheta=dimTheta,
-        Theta_cap_Kp=theta_cap_Kp, Theta_in_Kpp=theta_in_Kpp, Theta_in_KOmega=theta_on_Om,
-        dimW2=len(W2), W2_zero_on_Omega=W2_on_Om_zero,
-        Omega_fibre_sizes=om_fibre_sizes, Y_fibres_size_2d=y_fibre_ok,
-        Kp_cap_KOmega=Kp_cap_KOm, Kpp_eq_Kp_plus_KOmega=Kpp_eq_Kp_plus_KOm,
+    J = span(q, r).basis()
+    hJ, _ = hilbert(J, avecs, r)
+    hK, ME = hilbert(Kp, avecs, r)
+    dimKp, dimKpp, dimM = hK[0], hK[1], hK[-1]
+    e = sum(ra) - 2 * n * m
+    delta = dimKpp - n * m
+    eta = dimM - dimKpp
+    # structural checks: J*P_1 = K' as spaces? K^Omega inside K''? K' cap K^Omega
+    KpE = span(Kp, r)
+    JP1 = span(J + [mul(ai, j) for ai in avecs for j in J], r)
+    JP1_eq_Kp = len(JP1) == dimKp and all(KpE.contains(v) for v in JP1.basis())
+    Om = [t for t in range(r) if ra[t] == 2]
+    KOm = [[Fr(int(t == z)) for t in range(r)] for z in Om]
+    KppE = span(Kp + [mul(ai, v) for ai in avecs for v in Kp], r)
+    KOm_in_Kpp = all(KppE.contains(v) for v in KOm)
+    Kp_cap_KOm = dimKp + len(KOm) - len(span(Kp + KOm, r))
+    DN = preimage(J, [(ai, J) for ai in avecs], r)
+    V0 = preimage(DN, [(ai, DN) for ai in avecs], r) if DN else []
+    return dict(
+        file=path.split("/")[-1], sha256=sha, seed=seed, range=RANGE, tries=tries,
+        n=n, m=m, r=r, nm=n * m,
+        profile_alpha=hist(ra), profile_beta=hist(rb), profile_w=hist(rw),
+        sum_rk_alpha=sum(ra), Y=ra.count(1), Omega=r - ra.count(1),
+        FE=fe, fibres=nfib,
+        dimJ=hJ[0], dimKp=dimKp, hilbert_J=hJ, hilbert_Kp=hK,
+        dimKpp=dimKpp, dimM=dimM, M_is_whole_space=(dimM == r),
+        JP1_eq_Kp=JP1_eq_Kp, KOmega_in_Kpp=KOm_in_Kpp, dim_Kp_cap_KOmega=Kp_cap_KOm,
+        e=e, delta=delta, eta=eta, dimDN=len(DN), dimV0=len(V0),
+        lemmaA_dimV0_le_2e=(len(V0) <= 2 * e),
+        ineqB_e_le_2delta_2eta=(e <= 2 * delta + 2 * eta),
     )
-    return res
 
 
 def main():
-    seed = int(sys.argv[1]) if len(sys.argv) > 1 else 1
-    rng = random.Random(seed)
-    for f in ["verfahren/3x2x5-r25-hk71.json", "verfahren/3x2x6-r30-hk71.json",
-              "verfahren/3x2x7-r35-hk71.json"]:
-        res = analyse(f, rng)
-        print(json.dumps(res))
+    global RANGE
+    args = sys.argv[1:]
+    if args[0].startswith("--range="):
+        RANGE = int(args.pop(0).split("=")[1])
+    seeds = [int(s) for s in args[0].split(",")]
+    for f in args[1:]:
+        for s in seeds:
+            print(json.dumps(analyse(f, s)), flush=True)
 
 
 if __name__ == "__main__":
