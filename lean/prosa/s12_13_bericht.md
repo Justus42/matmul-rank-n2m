@@ -62,3 +62,5 @@ Zeilen des Axiom-Berichts zu den vier Sätzen:
 - `R328|L-16|SORRY|YangBounds.R328.KOn_Om_le_U_sup_Z` (allein über L-15: `R328|L-15|SORRY|YangBounds.R328.KOn_Om_le_Kpp`)
 - `R328|L-17|STANDARD|YangBounds.R328.J30_eq_delta`
 - `R328|L-18|STANDARD|YangBounds.R328.f0N_eq_subP1`
+
+**Nachtrag nach dem Einholen von `stufe12`.** Nach dem Lauf oben wurde `stufe12` bei `956c31f` per gewöhnlichem Merge in den Zweig geholt; dort liegt L-15 inzwischen bewiesen (S12-12). Lokal zeigt `#print axioms` danach für alle vier Sätze, auch L-16, nur propext, Classical.choice, Quot.sound. Maßgeblich ist der Lauf auf dem letzten Commit des Pull Requests; seine Lauf- und Jobnummer und die Zeilen des Axiom-Berichts stehen in der Meldung an den Orchestrator.
