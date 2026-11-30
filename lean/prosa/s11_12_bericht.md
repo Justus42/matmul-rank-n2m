@@ -44,4 +44,13 @@ Lean 4.36.0 aus dem GitHub-Release (`lean-4.36.0-linux.zip`), Mathlib-Cache von 
 
 ## 6. Lauf in GitHub Actions
 
-Siehe Abschnitt 7 (Nachtrag nach dem Lauf).
+Pull Request 306 an `stufe11`. Workflow „Lean build (own project lean/)“, Lauf 46399228003, Job 141781036052 „Build lean/ and report axioms“, auf Commit `bff0c4e` (Basis `stufe11` bei `7945e06`): `success`.
+
+- „Build completed successfully (4415 jobs).“
+- `sorry`-Warnungen außerhalb der Aussagen-Dateien nur in `Fam3Frame.lean:29`, `Fam3Restfall.lean:35`, `Fam3J30.lean:29`, `Fam3Kpp.lean:32`; keine in `Fam3Spaces.lean`.
+- `AXIOM-RESULT|YangBounds.Fam3.spaces_fam3|propext, sorryAx, Classical.choice, Quot.sound`. Grund wie in Abschnitt 5: D-06 und D-07 waren auf dieser Basis noch offen.
+- Summenzeile: `SKELETON <3,2,5k+3> (D-01 to D-15): 10 with sorryAx, 4 without sorryAx (STANDARD), 0 OTHER or MISSING, of 14`.
+
+## 7. Nach dem Einmischen von `stufe11`
+
+Vor dem Merge habe ich `stufe11` bei `4bf35e0` (darin D-06 aus S11-10, Pull Request 302) eingemischt, ohne Konflikt. Lokal danach: Bau grün, `sorry`-Warnungen nur noch in `Fam3J30.lean:29`, `Fam3Frame.lean:29`, `Fam3Kpp.lean:32`; `#print axioms YangBounds.Fam3.spaces_fam3` zeigt weiter `sorryAx`, jetzt allein aus D-07. Der Lauf auf dem Kopf nach dem Einmischen steht in der Meldung an den Orchestrator.
