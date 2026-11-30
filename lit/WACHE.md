@@ -1024,3 +1024,41 @@ openai/math: HEAD wie in S8-LW, damit keine neuen Commits, keine neuen Familien 
 - MathOverflow: `curl -s "https://mathoverflow.net/search?q=%22tensor+rank%22+%22matrix+multiplication%22&tab=newest"` → 200. Neueste Fragen 518174, 518171, 518080 (alle ⟨3,3,3⟩), dann 492800, 458779, 421890 (alt). Wie in S8-LW, nichts Neues.
 - Semantic Scholar: `https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.14393/citations?fields=title,externalIds,publicationDate&limit=50` → 200, eine zitierende Arbeit: arXiv:2609.22054 („A lower bound for ⟨3,2,m⟩ matrix multiplication“, 18.09.2026), schon bekannt. `…/arXiv:2609.22054/citations…` → 200, `{"offset": 0, "data": []}`.
 - ECCC: `curl -sS https://eccc.weizmann.ac.il/reports/` ohne gesetzten User-Agent → `000`, „curl: (52) Empty reply from server“ (Proxy-Tunnel steht: „HTTP/1.1 200 Connection Established“, dann leere Antwort). Kein zweiter Versuch mit anderer Kennung (Entscheidung von Justus), kein Umweg. ECCC nicht gesichtet.
+
+**7. Nachschau cs.CC** (00:40 bis 01:20 UTC)
+
+- Von 00:40 bis 01:20 UTC einmal je Minute `curl -s https://arxiv.org/list/cs.CC/new` abgefragt, ob die Liste für Montag, 30.11.2026, erscheint. Letzte Abfrage um 01:20:15 UTC → 200, Kopf weiter „Showing new listings for Thursday, 26 November 2026“ (7, 10, 10). Die Montagsliste war bis dahin nicht erschienen; ich habe nicht länger gewartet.
+- `https://export.arxiv.org/api/query?search_query=cat:cs.CC&sortBy=submittedDate&sortOrder=descending&max_results=12` → 200. Neueste Einreichung 2611.34921 (25.11.2026, 18:58 UTC), dann 2611.34897, 2611.34814 („Deterministic Verification and Computation of Real Matrix Products Have the Same Arithmetic …“, schon in S7-LW und S8-LW), 2611.34803, 2611.34740, 2611.34734, 2611.34728, 2611.34664 („The asymptotic spectrum of tensors is connected“, schon bekannt), 2611.34501, 2611.34242, 2611.34138, 2611.34107. `…search_query=cat:cs.CC AND submittedDate:[202611260000 TO 202612010000]` → 200, 0 Treffer. In den öffentlichen Daten von arXiv ist damit seit dem Stichtag keine neue Arbeit in cs.CC erschienen.
+
+### Ergebnis für die Abbruchregel 3
+
+**Nicht gefunden:** keine neue Fassung von 2609.14393 oder 2609.22054; kein neuer Commit in fallnlove/mm325_proof oder openai/math; keine neue arXiv-Arbeit in cs.CC seit dem Stichtag; keine Arbeit, kein Registereintrag, kein Zenodo-Datensatz und kein Repo-Commit, der B-034 (R(⟨4,2,4⟩) = 26), B-035 (R(⟨3,2,7⟩) = 35) oder B-036 (24k + 11 ≤ R(⟨3,2,5k+2⟩)) bestätigt, widerspricht oder überholt; nichts zu einem Lemma über V_0, zu unteren Schranken für ⟨4,2,m⟩ über 6m + 1 hinaus oder zu Hilbert-Funktionen, Koszul-Homologie oder Betti-Tabellen bei Schranken für Matrixmultiplikations-Formate nach dem Stichtag. FMM-Lille unverändert; dort steht für ⟨2×4×5⟩ die obere Schranke 32 (AlphaEvolve 2025), schon vor dem Stichtag. Abbruchregel 3 ist nicht berührt, soweit die erreichbaren Quellen reichen. Den Status setzt der Orchestrator.
+
+**Palomar:** Der zweite projekteigene Eintrag PALOMAR-2026-11-29-000120 (3×2×7, Commit `5880fa6f…`, `MatMulRank.rank_three_two_seven_eq_35`, Version 1, `registered`) steht jetzt in den Daten des Registers. Der dritte Eintrag (Familie, Commit `34e45d2`) ist um 00:38 UTC in den öffentlichen Daten nicht zu sehen; daran ist nichts Neues. Nur gelesen, nichts eingereicht, kein Formular aufgerufen.
+
+### Pflichtpunkte nach Abschnitt 7
+
+- arXiv:2609.14393: Versionsliste direkt gelesen, v3 vom 12.10.2026 bleibt die neueste. arXiv:2609.22054: nur v1 vom 18.09.2026.
+- fallnlove/mm325_proof `759cf4a8`: unverändert.
+- openai/math `3344da59`: unverändert, also keine neuen Commits, Familien in `CONTENTS.md` oder Verzeichnisse in `preprints/`.
+- cs.CC: keine neue Tagesliste seit der vom 26.11.2026 (bis 01:20 UTC), keine neue Einreichung laut API; Suchen ohne neuen Treffer zu ⟨n,2,m⟩.
+- Register Palomar: erreichbar (Startseite und Daten), 1774 Einträge durchgesehen; neu und fachlich einschlägig nur der projekteigene Eintrag 000120. www.palomar-registry.org weiter gesperrt.
+- FMM-Lille: Haupttabelle, 2x3x7, 2x3x12, 2x4x4 und 2x4x5 direkt gelesen, unverändert.
+
+### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| arXiv (abs, list, export-API über https) | ja |
+| github.com über git | ja |
+| fmm.univ-lille.fr | ja (4x2x4.html und 4x2x5.html geben 404, die Seiten heißen 2x4x4.html und 2x4x5.html) |
+| palomar-registry.org, data.palomar-registry.org | ja (200) |
+| www.palomar-registry.org | nein: „curl: (56) CONNECT tunnel failed, response 403“ |
+| zenodo.org (API) | ja |
+| mathoverflow.net | ja |
+| api.semanticscholar.org | ja (zwei Abfragen) |
+| eccc.weizmann.ac.il | nein: ohne gesetzten User-Agent `000`, „curl: (52) Empty reply from server“; kein Versuch mit anderer Kennung |
+
+### Einschränkungen
+
+Keine Vollständigkeit garantiert. ECCC nicht gesichtet. Von Zenodo und MathOverflow nur die neuesten Treffer je Anfrage gesichtet. Palomar nur, was die Schnittstelle zum Stand `revision` 1660 liefert. Die arXiv-Liste für Montag, 30.11.2026, war bis 01:20 UTC nicht erschienen und ist nicht gesichtet.
