@@ -1,0 +1,61 @@
+variants=300 seed=99 lambda_seed=100 max_splits=2
+3|standard-3x2x2+split0+r1split0|2|12|6|12|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+8|3x2x7-r35-hk71.json+split0+r1split1|7|36|15|29|1|1|0|True|True|True|True|False|True|True|True|6|0|6
+18|3x2x6-r30-hk71.json+split0+r1split1|6|31|13|25|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+19|3x2x7-r35-hk71.json+split0+r1split1|7|36|15|29|1|1|0|True|True|True|True|False|True|True|True|6|0|6
+22|3x2x5-r25-hk71.json+split0+r1split1|5|26|11|21|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+30|standard-3x2x3+split0+r1split0|3|18|9|18|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+36|3x2x5-r25-hk71.json+split0+r1split0|5|25|10|20|0|1|0|True|True|True|True|True|True|False|True|6|0|6
+44|standard-3x2x2+split0+r1split1|2|13|7|13|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+51|standard-3x2x3+split0+r1split0|3|18|9|18|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+53|3x2x5-r25-hk71.json+split0+r1split0|5|25|10|20|0|1|0|True|True|True|True|True|True|False|True|6|0|6
+55|standard-3x2x3+split0+r1split1|3|19|10|19|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+57|standard-3x2x3+split0+r1split1|3|19|10|19|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+59|3x2x5-r25-hk71.json+split0+r1split1|5|26|11|21|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+62|standard-3x2x3+split0+r1split1|3|19|10|19|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+74|standard-3x2x3+split0+r1split0|3|18|9|18|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+75|3x2x7-r35-hk71.json+split0+r1split1|7|36|15|29|1|1|0|True|True|True|True|False|True|True|True|6|0|6
+80|standard-3x2x3+split0+r1split0|3|18|9|18|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+82|3x2x6-r30-hk71.json+split1+r1split0|6|31|13|25|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+83|3x2x7-r35-hk71.json+split0+r1split1|7|36|15|29|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+95|standard-3x2x2+split0+r1split0|2|12|6|12|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+103|standard-3x2x1+split0+r1split0|1|6|3|6|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+123|3x2x7-r35-hk71.json+split0+r1split0|7|35|14|28|0|1|0|True|True|True|True|True|True|False|True|6|0|6
+124|3x2x7-r35-hk71.json+split0+r1split1|7|36|15|29|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+132|3x2x7-r35-hk71.json+split0+r1split2|7|37|16|30|2|1|0|True|True|True|True|False|True|False|True|6|0|6
+136|3x2x5-r25-hk71.json+split0+r1split0|5|25|10|20|0|1|0|True|True|True|True|True|True|False|True|6|0|6
+139|standard-3x2x3+split0+r1split1|3|19|10|19|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+162|3x2x6-r30-hk71.json+split0+r1split1|6|31|13|25|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+164|standard-3x2x3+split0+r1split0|3|18|9|18|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+166|standard-3x2x3+split0+r1split0|3|18|9|18|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+181|standard-3x2x2+split0+r1split0|2|12|6|12|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+182|standard-3x2x2+split0+r1split1|2|13|7|13|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+183|standard-3x2x3+split0+r1split0|3|18|9|18|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+193|3x2x7-r35-hk71.json+split0+r1split1|7|36|15|29|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+197|3x2x5-r25-hk71.json+split0+r1split0|5|25|10|20|0|1|0|True|True|True|True|True|True|False|True|6|0|6
+200|3x2x7-r35-hk71.json+split0+r1split1|7|36|15|29|1|1|0|True|True|True|True|False|True|True|True|6|0|6
+224|3x2x6-r30-hk71.json+split0+r1split0|6|30|12|24|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+231|3x2x7-r35-hk71.json+split0+r1split1|7|36|15|29|1|1|0|True|True|True|True|False|True|True|True|6|0|6
+234|3x2x7-r35-hk71.json+split0+r1split1|7|36|15|29|1|1|0|True|True|True|True|False|True|True|True|6|0|6
+245|standard-3x2x1+split0+r1split1|1|7|4|7|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+252|standard-3x2x1+split0+r1split0|1|6|3|6|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+257|3x2x5-r25-hk71.json+split0+r1split0|5|25|10|20|0|1|0|True|True|True|True|True|True|False|True|6|0|6
+260|3x2x5-r25-hk71.json+split0+r1split2|5|27|12|22|2|1|0|True|True|True|True|False|True|False|True|6|0|6
+263|standard-3x2x2+split0+r1split1|2|13|7|13|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+265|standard-3x2x2+split0+r1split1|2|13|7|13|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+273|standard-3x2x1+split0+r1split0|1|6|3|6|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+274|standard-3x2x3+split0+r1split0|3|18|9|18|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+277|standard-3x2x1+split0+r1split0|1|6|3|6|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+281|standard-3x2x3+split0+r1split0|3|18|9|18|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+288|3x2x7-r35-hk71.json+split0+r1split0|7|35|14|28|0|1|0|True|True|True|True|True|True|False|True|6|0|6
+290|standard-3x2x2+split0+r1split1|2|13|7|13|1|0|0|True|True|True|True|False|True|True|True|0|0|0
+291|3x2x7-r35-hk71.json+split0+r1split0|7|35|14|28|0|1|0|True|True|True|True|True|True|False|True|6|0|6
+297|standard-3x2x1+split0+r1split0|1|6|3|6|0|0|0|True|True|True|True|True|True|False|True|0|0|0
+stats (E0pre, E1pre, D_N!=0, V_0!=0): count
+  (False, False, False, False): 247
+  (False, False, True, False): 2
+  (False, True, False, False): 18
+  (False, True, True, False): 6
+  (True, False, False, False): 18
+  (True, False, True, False): 8
+summary variants=300 violations=0
