@@ -744,3 +744,28 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Der Or
   - S11-05 Aussagen-Datei `lean/MatMulRank/ChallengeFamily3.lean` mit Definitionsvergleich im Workflow (Bericht `lean/prosa/s11_05_bericht.md`).
   - Der Aussagen-Abgleich folgt in Runde 3, weil er an der Aussagen-Datei hängt.
 - Kein Statuswechsel.
+
+## 30.11.2026 · Stufe 11, Runde 2 abgeschlossen, Tor erreicht, Vergabe Runde 3 (Schreibhand, aus den Meldungen des Orchestrators)
+
+- **Merge-Bitte aus Runde 1 erledigt:** Justus hat Pull Request 284 (S11-02, Merge `6a97522`, 08:47:15 UTC) und Pull Request 286 (S11-03, Merge `ea3e613`, 08:47:33 UTC) nach `main` gemergt.
+- **Geliefert** (Zeiten aus Git, UTC; Inhalt aus den Meldungen, ohne Wertung):
+
+  | Auftrag | Pull Request | Commits | Merge |
+  |---|---|---|---|
+  | S11-05 Aussagen-Datei | 291 an `stufe11` | `fedb3f6` 08:38:33, `c12168c` 08:41:59 | `7c18ccd` 08:46:09 |
+  | S11-04 Satz (K) | 292 an `stufe11` | `c80ae98` 08:40:55, `bb0dbba` 08:41:41, `3a3f557` 08:48:34, `da54d16` 08:48:55, `3e21ed3` 08:49:35, `203b141` 08:50:22 | `8301e74` 08:55:35 |
+
+  S11-05 ändert `lean/MatMulRank/ChallengeFamily3.lean`, `lean_report.py`, `.github/workflows/lean-project.yml` und `lean/prosa/s11_05_bericht.md`. S11-04 ändert `lean_report.py`, `lean/YangBounds/Axioms.lean`, `lean/YangBounds/Fam3K1.lean`, `Fam3K2.lean`, `Fam3K3.lean`, `Fam3SatzK.lean` und `lean/prosa/s11_04_bericht.md`.
+- **S11-05:** Aussage `MatMulRank.lower_bound_family3` in `lean/MatMulRank/ChallengeFamily3.lean` (Zeile 99, `sorry` in Zeile 101 bei `fedb3f6`), mit Definitionsvergleich im Workflow. Lokal nicht gebaut; laut Bericht weist der Proxy `lakecache.blob.core.windows.net` mit 403 ab, `mathlib4.lean-lang.org` und `reservoir.lean-lang.org` waren nicht erreichbar. Als Bau gilt nach dem Auftrag der Lauf in Actions. Kein Umweg.
+- **S11-04:** `YangBounds.Fam3.k1`, `k2`, `k3` und `satzK` ohne `sorry`, ohne eigenes Axiom, ohne `native_decide` (Angabe des Berichts). Lokal gebaut mit der Toolchain `v4.36.0` von `github.com/leanprover/lean4/releases` und dem Mathlib-Cache von `cache.mathlib.org`; `github.com/leanprover/elan/releases/latest` antwortete mit 403, `releases.lean-lang.org` nicht, beides nicht gebraucht. Eingeblendet waren ihm der Index des Gedächtnisses und `lean-yang-bounds`, `lean-upper-3x2x6`, `lean-build-cloud`, `git-regeln`.
+- **Bau auf `stufe11` bei `8301e74`**, von der Schreibhand im Log nachgesehen (Lauf 46385874065, Job 141735929554, success): „commit: 8301e749a12fc5bc54c36516a12560d408797068“; „shared definitions and imports identical in all four statement files“; „Build completed successfully (4395 jobs).“; „SORRY: 0 declaration(s)“ und „SORRY: 0 'sorry' token(s)“; „INTENDED: 4 declaration(s) and 4 token(s)“; „'YangBounds.Fam3.satzK' depends on axioms: [propext, Classical.choice, Quot.sound]“; „AXIOM-RESULT|YangBounds.Fam3.k1|propext, Classical.choice, Quot.sound“; „TOTAL: STANDARD=128“. Pull-Request-Lauf 46385144390 (Job 141733604694) auf `203b141` success.
+- **Weitere Läufe auf `stufe11`** (Stand 09:02 UTC): Zweitlauf 46380247163 auf `7bfcbc4` success (08:16 bis 08:44 UTC). Auf `920e678`: Comparator 46382305562 success, Zweitlauf 46382305203 läuft seit 08:44 UTC. Auf `7c18ccd`: Bau 46384537844 und Comparator 46384537888 success, Zweitlauf 46384537942 abgebrochen (Concurrency-Gruppe `zweitlauf-refs/heads/stufe11`, `cancel-in-progress: false`; ein wartender Lauf wird vom nächsten ersetzt). Auf `8301e74`: Zweitlauf 46385874158 wartet hinter 46382305203, Comparator 46385874230 läuft. Ergebnisse trägt die Schreibhand nach.
+- **Feststellung des Orchestrators**, im Wortlaut: „Das Tor nach Runde 2 ist erreicht“.
+- **Fortschritt Runde 2**, Angabe des Orchestrators: Punkt 3 des Tors ((K) in Lean ohne `sorry`) und der erste Teil von Punkt 5 (Aussagen-Datei) liegen neu vor.
+- **Verbrauch Runde 2:** 2 Subagenten (S11-04, S11-05), keine Fremdmodell-Anfrage (weiter 1 von 3). Dauer aus Git: Vergabe 08:37 UTC bis zum letzten Merge der Runde (`8301e74`, 08:55:35 UTC) etwa 19 Minuten.
+- **Vergabe Runde 3** (Orchestrator, 08:59 UTC), an `stufe11`:
+  - S11-06 Gerüst: D-05 bis D-09 mit `sorry`, D-10 bis D-13 und D-15 zusammengesetzt, `lean/comparatorFamily3.json`, Bericht `lean/prosa/s11_06_geruest.md`.
+  - S11-07 Probe D-14: `lean/YangBounds/Fam3Probe.lean`, Bericht `lean/prosa/s11_07_probe.md`.
+  - Es folgen der Prüfer S11-08 und die Sol-Anfrage 2 von 3 (Aussagen-Abgleich).
+- **Vorbereitung S11-08:** Durchsicht des Gedächtnisses durch die Schreibhand ohne Fund, der nicht dorthin gehört (gemeldet). Neue Datei `behauptungen/B-037.md` (nur Aussage, Herkunft, Artefakt) und `pruefvermerke/B-037.md` (Status vermutet), Zeile B-037 in `pruefvermerke/README.md`; Pull Request 293, Commit `172ee79`, Merge `c42219d` auf `main`.
+- Kein Statuswechsel.
