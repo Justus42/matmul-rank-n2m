@@ -1,0 +1,530 @@
+Tensorrang von ⟨3,2,m⟩: Vollständige
+Zusammenfassung (Aufgaben A und B)
+Grundlage und Kennzeichnung
+Vollständig eingegangene und ausgewertete Projektdateien:
+●​ ergebnisse/rang-328.md (Abschnitte 1–7)
+●​ ergebnisse/schranke-familie-3.md (Abschnitte 1–7)
+●​ erkundung/m3-vermutung/notiz.md (Abschnitte 1–5)
+●​ erkundung/s11-restklassen.md (Abschnitte 0–7)
+●​ lean/prosa/s12_328_bauplan.md (Abschnitte 0–18)
+●​ erkundung/s10-01-lemma-ungleichung.md (Abschnitte 0–8)
+●​ erkundung/gemini-frage/antwort/schritt-8.txt (Abschnitte 1–4.3)
+Kennzeichnungen:
+●​ [bewiesen]: vollständige Herleitung mit allen Teilschritten im Dokument
+●​ [Skizze]: strukturelle Argumentation oder Einordnung ohne geschlossenen
+Widerspruchsbeweis
+●​ [Vermutung]: unbewiesener Vorschlag oder empirischer Schnelltest
+Gegenproben-Regel: Jede allgemeine Behauptung wird gegen die Hopcroft–KerrVerfahren der Länge 5m geprüft; die widerlegte Vermutung „η ≤ d" (notiz.md Abschnitt
+3) wird nirgends verwendet.
+
+Teil I: Aufgabe A — Der offene Restfall für
+m = 5k + 4, r = 24k + 20
+Schritt 1: Exakte Struktur des Restfalls und der Operator
+Ψ
+Sei K ein Körper, k ≥ 1, m = 5k + 4, r = 24k + 20 und V ein Verfahren der Länge r für
+⟨3,2,m⟩ über K mit (SC) und (SN2) im offenen Restfall aus notiz.md 2.3:​
+ℓ = q = 4k + 4, h = 2k + 3, n = dim D_N = 3k + 1, s = dim V₀ = 3k − 1,​
+dim J = 5k + 4, dim K′ = 9k + 8, dim J³₀ = 6k + 4, dim K″ = 15k + 13 = 3m + 1.​
+Wir setzen Z := Θ(J³₀) und G := K′ ⊕ Z ⊆ K″ (dim G = 3m = 15k + 12, dim(K″/G) = 1)
+sowie W_c := c₁·J + c₂·J + ω₁₂·J. Die Eigenschaft (FE) wird in diesem Schritt noch nicht
+benötigt.
+
+1.1 Die vier Raumgleichheiten aus den Gleichheitsbedingungen
+[bewiesen]
+1.​ K′ = J + a₁·J + a₂·J: Nach (T4) gilt J + a₁·J + a₂·J ⊆ K′. Unter (SC) ist (J + a₁·J +
+a₂·J)/J das Bild von L, also dim(J + a₁·J + a₂·J) = dim J + ℓ = (5k + 4) + (4k + 4)
+= 9k + 8 = dim K′. Aus Inklusion und Dimensionsgleichheit folgt K′ = J + a₁·J +
+a₂·J.
+2.​ D_N = V₀ + a₁·V₀ + a₂·V₀: Nach Definition von V₀ gilt V₀ + a₁·V₀ + a₂·V₀ ⊆ D_N.
+Wegen k ≥ 1 ist dim V₀ = 3k − 1 ≥ 2, also V₀ ≠ 0. Nach (T15) (lemma_B unter (SC)
+und (SN2)) gilt dim(V₀ + a₁·V₀ + a₂·V₀) ≥ dim V₀ + 2 = 3k + 1 = dim D_N, also
+Gleichheit.
+3.​ J³₀ = δ(D_N³): Nach (T16) bildet δ(h₀, h₁, h₂) = (a₁·h₀ + a₂·h₁, −h₀ + a₂·h₂, −h₁ −
+a₁·h₂) den Raum D_N³ nach J³₀ ab. Es gilt δ(h) = 0 ⇔ h₀ = a₂·h₂ und h₁ = −a₁·h₂.
+Für h ∈ D_N³ ist dies äquivalent zu h₂ ∈ V₀ (mit eindeutig bestimmten h₀, h₁),
+sodass dim ker(δ|_{D_N³}) = dim V₀ = 3k − 1. Damit ist dim δ(D_N³) = 3·dim D_N
+− dim V₀ = 3(3k + 1) − (3k − 1) = 6k + 4 = dim J³₀, also J³₀ = δ(D_N³).
+4.​ Gleichheit in (★) erzwingt ker μ = δ(J³): Betrachte die surjektive lineare
+Abbildung μ : (K′)³ → K″, μ(k₀, k₁, k₂) := k₀ + a₁·k₁ + a₂·k₂. Für j ∈ J³ liegen alle
+drei Komponenten von δ(j) in J + a₁·J + a₂·J = K′, und nach (T16) ist μ(δ(j)) = 0,
+also δ(J³) ⊆ ker μ. Ein Tripel j ∈ J³ liegt genau dann in ker δ, wenn j₀ = a₂·j₂ ∈
+J und j₁ = −a₁·j₂ ∈ J, also j₂ ∈ D_N (mit eindeutig bestimmten j₀, j₁). Daher ist
+dim ker(δ|_{J³}) = dim D_N = 3k + 1 und dim δ(J³) = 3m − n = (15k + 12) − (3k +
+
+1) = 12k + 11. Andererseits liefert der Rangsatz für μ: dim ker μ = 3·dim K′ − dim
+K″ = 3(9k + 8) − (15k + 13) = 12k + 11. Aus δ(J³) ⊆ ker μ und
+Dimensionsgleichheit folgt ker μ = δ(J³).
+
+1.2 Kanonische Darstellung von x* und U₀ = K·u* [bewiesen]
+1.​ Zerlegung K^r = K′ ⊕ Θ(J³): Nach (T6) gilt K′ + Θ(J³) = K^r, nach (T7) ist Θ : J³
+→ K^r injektiv mit K′ ∩ Θ(J³) = 0. Also K^r = K′ ⊕ Θ(J³).
+2.​ Eindeutige Erweiterung J̃ ⊃neq J³₀: Wegen K′ ⊆ K″ ⊆ K′ ⊕ Θ(J³) liefert das
+modulare Gesetz K″ = K′ ⊕ (K″ ∩ Θ(J³)) = K′ ⊕ Θ(J̃) mit J̃ := {j ∈ J³ : Θ(j) ∈
+K″}. Es gilt J³₀ ⊆ J̃ (da Z ⊆ K″) und wegen der Injektivität von Θ: dim J̃ = dim K″
+− dim K′ = 6k + 5 = dim J³₀ + 1. Wähle j* = (j₀*, j₁*, j₂*) ∈ J̃ \ J³₀ und setze x* :=
+Θ(j*) ∈ K″ \ G sowie u* := σ(j*) := j₀* + a₁·j₁* + a₂·j₂* ∈ K′. Wegen j* ∉ J³₀ = ker
+σ ist u* ≠ 0, und es gilt K″ = G ⊕ K·x*.
+3.​ Kopplung an U₀ := {u ∈ K′ : b₀·u ∈ K″}: Nach (T8) gilt K^r = K″ + b₀·K′. Die
+Abbildung ψ : K′ → K^r/K″, u ↦ [b₀·u], ist daher surjektiv mit dim U₀ = dim ker ψ
+= dim K′ − (r − dim K″) = (9k + 8) − (9k + 7) = 1. Andererseits gilt für jedes j =
+(j₀, j₁, j₂) ∈ J³ wegen a_i·b₀ = b_i − c_i (i = 1, 2): b₀·σ(j) = b₀·j₀ + (b₁ − c₁)·j₁ + (b₂
+− c₂)·j₂ = Θ(j) − c₁·j₁ − c₂·j₂. Nach (T5) / (C′) gilt für jedes j′ ∈ J und i ∈ {1, 2}:
+c_i·j′ = a_i·κ(j′) + (c_i·j′ − a_i·κ(j′)) ∈ a_i·K′ + K′ ⊆ K″. Also ist b₀·σ(j) ≡ Θ(j) mod
+K″. Da σ : J³ → K′ nach 1.1(1) surjektiv ist, gilt für jedes j ∈ J³: σ(j) ∈ U₀ ⇔ Θ(j)
+∈ K″ ⇔ j ∈ J̃. Insbesondere ist U₀ = σ(J̃) = K·u* mit b₀·u* = x* − c₁·j₁* − c₂·j₂*
+∈ K″.
+
+1.3 Äquivalenz der 𝒜-Moduleigenschaft von K″ [bewiesen]
+1.​ Inklusion W_c ⊆ K″: Für jedes j′ ∈ J liegen c₁·j′, c₂·j′ ∈ K″ (1.2(3)). Für ω₁₂ =
+a₁·b₂ − a₂·b₁ = a₁·c₂ − a₂·c₁ gilt mit (C′): ω₁₂·j′ = a₁·(c₂·j′ − a₂·κ(j′)) − a₂·(c₁·j′ −
+a₁·κ(j′)) ∈ a₁·K′ + a₂·K′ ⊆ K″. Also W_c = c₁·J + c₂·J + ω₁₂·J ⊆ K″.
+2.​ Stufenhöhe η₁ ≤ 2: Es gilt a_l·K′ ⊆ K″ (l = 1, 2). Für jedes j ∈ J³₀ gilt wie in (K1):
+a_l·Θ(j) = a_l·(∑_{i=0}² b_i·j_i) − b_l·(∑_{i=0}² a_i·j_i) = ∑_{i=0}² (a_l·b_i −
+a_i·b_l)·j_i ∈ W_c ⊆ K″ (da ∑ a_i·j_i = 0). Also gilt a_l·G ⊆ K″ für l = 1, 2, und
+damit K″·P₁ = K″ + K·a₁·x* + K·a₂·x*, insbesondere η₁ := dim(K″·P₁) − dim K″ ≤ 2.
+3.​ Übersetzung auf u*: Dieselbe algebraische Identität für j* ∈ J̃ (mit ∑_{i=0}²
+a_i·j_i* = u*) ergibt für l = 1, 2: a_l·x* − b_l·u* = a_l·Θ(j*) − b_l·σ(j*) = ∑_{i=0}²
+(a_l·b_i − a_i·b_l)·j_i* ∈ W_c ⊆ K″. Daher gilt a_l·x* ≡ b_l·u* mod K″, und somit:
+K″ ist ein 𝒜-Modul ⇔ b₁·u* ∈ K″ und b₂·u* ∈ K″.
+
+1.4 Der aus ker μ = δ(J³) induzierte Operator Ψ : K″ → K^r / K″
+[bewiesen]
+Die Gleichheit in (★) liefert eine kanonische Fortsetzung von ψ : K′ → K^r/K″ auf ganz
+K″:
+1.​ Wohldefiniertheit von Ψ: Betrachte Θ|_{(K′)³} : (K′)³ → K^r, (k₀, k₁, k₂) ↦ b₀·k₀ +
+b₁·k₁ + b₂·k₂. Ist (k₀, k₁, k₂) ∈ ker μ, so existiert nach 1.1(4) ein j = (j₀, j₁, j₂) ∈ J³
+mit (k₀, k₁, k₂) = δ(j). Nach (T16) ist Θ(k₀, k₁, k₂) = Θ(δ(j)) = −(c₁·j₀ + c₂·j₁ + ω₁₂·j₂)
+∈ W_c ⊆ K″. Die Komposition (K′)³ → K^r → K^r/K″ verschwindet also auf ker μ
+und faktorisiert eindeutig über μ : (K′)³ ↠ K″ zu einer surjektiven linearen
+Abbildung Ψ : K″ → K^r/K″, Ψ(k₀ + a₁·k₁ + a₂·k₂) = [b₀·k₀ + b₁·k₁ + b₂·k₂].
+Insbesondere gilt für jedes k ∈ K′: Ψ(k) = [b₀·k], Ψ(a₁·k) = [b₁·k], Ψ(a₂·k) =
+[b₂·k]. Die Modulbedingung aus 1.3(3) lautet damit äquivalent: K″ ist ein 𝒜Modul ⇔ a₁·u*, a₂·u* ∈ ker Ψ.
+2.​ Verschwinden von Ψ auf W_c: Für jedes j ∈ J berechnen wir Ψ an den drei
+Erzeugern von W_c über ihre expliziten Zerlegungen in K′ + a₁·K′ + a₂·K′ aus
+1.2(3) und 1.3(1):
+○​ Für c₁·j = (c₁·j − a₁·κ(j)) + a₁·κ(j): Ψ(c₁·j) = [b₀·(c₁·j − a₁·κ(j)) + b₁·κ(j)] =
+[c₁·b₀·j + (b₁ − a₁·b₀)·κ(j)] = [c₁·(b₀·j + κ(j))] = [c₁·π(j)] = 0, da c₁·π(j) =
+b₁·π(j) − a₁·(b₀·π(j)) ∈ K′ + a₁·K′ ⊆ K″ nach (T5).
+○​ Symmetrisch: Ψ(c₂·j) = [c₂·π(j)] = 0.
+○​ Für ω₁₂·j = a₁·(c₂·j − a₂·κ(j)) − a₂·(c₁·j − a₁·κ(j)): Ψ(ω₁₂·j) = [b₁·(c₂·j − a₂·κ(j))
+− b₂·(c₁·j − a₁·κ(j))] = [(b₁·c₂ − b₂·c₁)·j + ω₁₂·κ(j)]. Wegen b₁·c₂ − b₂·c₁ =
+(a₁·b₀ + c₁)·c₂ − (a₂·b₀ + c₂)·c₁ = b₀·(a₁·c₂ − a₂·c₁) = b₀·ω₁₂ folgt Ψ(ω₁₂·j) =
+[ω₁₂·(b₀·j + κ(j))] = [ω₁₂·π(j)] = [a₁·(b₂·π(j)) − a₂·(b₁·π(j))] = 0, wieder nach
+(T5).​
+Also gilt Z ⊆ W_c ⊆ ker Ψ (und zusätzlich W_c ⊆ K^Ω, da c₁ = c₂ = ω₁₂
+= 0 auf Y nach (T1)).
+3.​ Kern-Dimension von Ψ: Weil Ψ|_{K′} = ψ bereits surjektiv auf K^r/K″ ist, liefert
+der Rangsatz dim ker Ψ = dim K″ − (r − dim K″) = (15k + 13) − (9k + 7) = 6k + 6
+= dim Z + 2. Da U₀ = K·u* ⊆ K′ ∩ ker Ψ und K′ ∩ Z = 0, liegt der (6k + 5)dimensionale Unterraum U₀ ⊕ Z in ker Ψ. Über U₀ ⊕ Z hat ker Ψ also nur
+noch Kodimension 1.
+
+Gegenprobe gegen r = 5m: Keine dieser Identitäten erzeugt einen Widerspruch zu 5mVerfahren, da sie allein auf ℓ = q, δ = 1 und Gleichheit in (★) beruhen und noch
+keinerlei obere Schranke an dim V₀ nutzen.
+
+Schritt 2: Fallunterscheidung, Beweise und Sitz der
+Blockade
+2a. Fallunterscheidung
+Im offenen Restfall aus Schritt 1 (m = 5k + 4, r = 24k + 20, k ≥ 1, mit (SC), (SN2), (FE))
+setzen wir η₁ := dim(K″·P₁ / K″) ∈ {0, 1, 2}, K_Y := K′|_Y und d₁ := dim(K′ ∩ K^Ω). Die
+Lage zerfällt vollständig und disjunkt in vier Fälle:
+●​ Fall I (η₁ = 0): K″ ist ein 𝒜-Modul, äquivalent a₁·u*, a₂·u* ∈ ker Ψ bzw. b₁·u*,
+b₂·u* ∈ K″.
+Ergebnis: Für alle k ≥ 2 (m ≥ 14) unter (SC), (SN2) und (FE) ausgeschlosse
+n [bewiesen]; für k = 1 (m = 9) bleibt hier zunächst nur der Randfall e = 2, |Y| = 32
+offen [bewiesen] (dieser wird in Schritt 4.1 unter (FB) ebenfalls geschlossen).​
+|---|1 < 3k − 1 (insbesondere stets d₁ = 0 für alle k ≥ 3).​
+Ergebnis: Unter (SC) und (SN2) (auch ohne (FE)) vollständig ausgeschlossen
+[bewiesen].
+●​ Fall IIb (η₁ ∈ {1, 2}, großes d₁, K_Y ist 𝒜-Modul): Es gilt x*|_Y ∈ K_Y
+(äquivalent K″|_Y = K_Y, also K_Y ist ein 𝒜-Modul) sowie d₁ ≥ (3k − 2 − 2·η₁)/2
+(bzw. d₁ ≥ (3k − 2)/2 falls W_c ⊆ G).​
+Ergebnis: Offen; die Methode aus Ψ, Stufenlemma, (D1)–(D4) und K-36/K-37
+liefert hier keinen Widerspruch [Skizze].
+●​ Fall IIc (η₁ ∈ {1, 2}, großes d₁, K_Y ist kein 𝒜-Modul): Es gilt x*|_Y ∉ K_Y
+(äquivalent K″|_Y = K_Y ⊕ K·(x*|_Y); dies erzwingt W_c ⊆ G) sowie d₁ ≥ 3k/2.​
+Ergebnis: Offen; obwohl u_λ(h) = 0 für alle h ∈ D_N und λ ∈ K² erzwungen
+wird, schließt das vorliegende Werkzeug linear wachsendes d₁ nicht aus
+[Skizze].
+
+2b. Beweis von Fall I (η₁ = 0)
+Vorausgesetzt ist der Restfall aus Schritt 1 mit m = 5k + 4, r = 24k + 20 (k ≥ 1), dim K′ =
+9k + 8, dim K″ = 15k + 13, dim D_N = 3k + 1, dim V₀ = 3k − 1 unter (SC), (SN2) und (FE),
+sowie η₁ = 0.
+1.​ 𝒜-Modul-Eigenschaft [bewiesen]: Aus η₁ = dim(K″·P₁ / K″) = 0 folgt a₁·K″ ⊆ K″
+und a₂·K″ ⊆ K″; K″ ist also ein 𝒜-Modul (äquivalent a₁·u*, a₂·u* ∈ ker Ψ nach
+Schritt 1.3 und 1.4).
+2.​ Obere Schranke für e [bewiesen]: Da K″ ein 𝒜-Modul ist und (SC) sowie (FE)
+gelten, liefert (K2) die Ungleichung 2·(r − dim K″) ≤ |Y|. Mit r − dim K″ = (24k +
+20) − (15k + 13) = 9k + 7 folgt |Y| ≥ 18k + 14. Für e := 2·dim K′ − |Y| ergibt sich e
+= (18k + 16) − |Y| ≤ 2.
+3.​ Ausschluss von k ≥ 2 [bewiesen]: Unter (SC) liefert (K3) die Ungleichung dim
+V₀ + 2·|Y| ≤ 4·dim K′, gleichwertig dim V₀ ≤ 2·e. Einsetzen von dim V₀ = 3k − 1
+und e ≤ 2 gibt 3k − 1 ≤ 4, also 3k ≤ 5. Für alle k ≥ 2 (m ≥ 14) ist dies ein
+Widerspruch.
+4.​ Randfall k = 1 (m = 9, r = 44) [bewiesen]: Hier gelten dim K′ = 17, dim K″ = 28,
+dim D_N = 4, dim V₀ = 2 und e = 34 − |Y| ≤ 2.
+○​ e = 0 (|Y| = 34 = 2·dim K′) widerspricht (K3) (2 ≤ 0) sowie (E0) (3·dim
+D_N = 12 ≤ 9).
+○​ e = 1 (|Y| = 33 = 2·dim K′ − 1) widerspricht (E1) (dim V₀ ≤ 1 gegen dim V₀
+= 2).​
+Es bleibt bei k = 1 einzig e = 2, |Y| = 32 (|Ω| = 12) mit Gleichheit in (K2)
+offen. (Anders als bei m = 8 erzwingt K″ = K′ ⊕ Z ⊕ K·x* hier nur K^Ω
+⊆ U + Z + K·x* statt U + Z, sodass das Büschel-Argument aus Schritt
+(5.12) nicht direkt greift; die allgemeine Fassung in Schritt 4.1 schließt
+diesen Randfall dann jedoch vollständig.)
+
+2c. Beweis von Fall IIa (η₁ ∈ {1, 2}, kleines d₁)
+Vorausgesetzt ist Schritt 1 unter (SC) und (SN2) (ohne (FE)): K′ = J·P₁, K″ = G ⊕ K·x*,
+dim U₀ = 1, dim U₁ = 1 + η₁ und dim V₀ = 3k − 1 ≥ 2.
+̃ ⊆ D [bewiesen]: Sei D
+̃ ⊆ D ein Unterraum der Dimension d mit
+1.​ Reduktion auf D
+̃ für alle λ ∈ K² und E := G(D
+̃ ) ⊆ K^Ω (dim E ≤ d). Ist E = 0, gibt
+F_λ(D_N) ⊆ D
+(D3) für λ = (1, 0) auf V₀ sofort c₁²·v = c₁·u₁(v), mit (D4) also dim V₀ ≤ d (d = 0
+widerspricht 3k − 1 ≥ 2). Ist E ≠ 0, wähle z₀ ∈ Ω mit x(z₀) ≠ 0 (x ∈ E). Nach (T1)
+
+ist λ* := (c₂(z₀), −c₁(z₀)) ≠ 0 mit c_{λ*}(z₀) = 0. Der Kern W₀ := ker(F_{λ*}|{V₀})
+hat dim W₀ ≥ dim V₀ − d. Für v ∈ W₀ liegt ℓ{λ*}·v ∈ D_N; (D3) liefert c_{λ*}²·v =
+−G(F_{λ*}(ℓ_{λ*}·v)) ∈ E₀ := {y ∈ E : y(z₀) = 0} (dim E₀ = dim E − 1 ≤ d − 1).
+Nach (D4) ist c_{λ*}²· injektiv, also 3k − 1 = dim V₀ ≤ 2d − 1.
+̃ [bewiesen]: Für h ∈ D_N gibt (D2) mit π(h) = b₀·h + κ(h) in jeder
+2.​ Wahl von D
+Charakteristik b₀·u_λ(h) = s_λ(h) + 2·c_λ·π(h) − c_λ·κ(h). Dabei liegen s_λ(h) ∈
+K′ und c_λ·π(h) = (λ₁·b₁ + λ₂·b₂)·π(h) − ℓ_λ·(b₀·π(h)) ∈ K″ nach (T5). Wegen κ(h)
+∈ K′ = J·P₁ ist c_λ·κ(h) = c_λ·w₀ + a₁·(c_λ·w₁) + a₂·(c_λ·w₂) (w_i ∈ J).
+○​ (i) Allgemein: Wegen c_λ·w_i ∈ W_c ⊆ K″ gilt b₀·u_λ(h) ∈ K″·P₁, also
+F_λ(D_N) ⊆ D₁ := {(u, s) ∈ U₁ × K′ : (b₀·u − s)|_Y = 0}. Projektion D₁ → U₁
+(Kern {0} × (K′ ∩ K^Ω)) liefert d ≤ 1 + η₁ + d₁, also 3k − 1 ≤ 2·d₁ + 2·η₁ + 1.
+○​ (ii) W_c ⊆ G: Wegen a_l·G ⊆ K″ (1.3) liegt c_λ·κ(h) ∈ K″, also F_λ(D_N)
+⊆ D₀ := {(u, s) ∈ U₀ × K′ : (b₀·u − s)|_Y = 0} mit d ≤ 1 + d₁, also 3k − 1 ≤
+2·d₁ + 1.
+○​ (iii) x*|_Y ∉ K_Y: Wegen W_c|_Y = 0 und G|_Y = K_Y (da Z ⊆ K^Ω) folgt
+W_c ⊆ G und F_λ(D_N) ⊆ D₀. Aus (b₀·u*)|_Y = x*|_Y ∉ K_Y (1.2) folgt für
+(β·u*, s) ∈ D₀ sofort β = 0, also D₀ = {0} × (K′ ∩ K^Ω), d = d₁ und 3k − 1 ≤
+2·d₁ − 1.
+Jede Schranke in IIa liefert damit einen Widerspruch (insbesondere d₁ = 0 für k ≥ 3
+wegen 5 < 3k − 1).
+
+2d. Fälle IIb, IIc und exakter Sitz der Blockade
+In beiden offenen Fällen gilt η₁ ∈ {1, 2} und großes d₁ := dim U mit U := K′ ∩ K^Ω (d₁ ≥
+3k/2 − O(1)).
+●​ Fall IIb (x|_Y ∈ K_Y, K_Y ist 𝒜-Modul) [Skizze]:* Hier gilt e = 2·d₁ + D_Y mit
+D_Y := 2·dim K_Y − |Y| ≥ 0. Bei D_Y > 0 versagen die K-36-Operatoren τ, ν. Bei
+D_Y = 0 liefert faserlokales K-37 (wie in schritt-8.txt) nur V₀|{T_ξ} ⊆ U|{T_ξ}
+und |T_ξ| ≤ d₁ + 1. Für wachsendes d₁ sind einelementige Ω-Fasern damit
+verträglich; das Büschel-Argument aus m = 8 bricht ab, weil es dim U = 1
+verlangt.
+●​ Fall IIc (x|_Y ∉ K_Y, W_c ⊆ G) [bewiesen / Skizze]:* Nach 2c(iii) gilt F_λ(D_N) ⊆
+{0} × U, also u_λ(h) = 0 und s_λ(h) = −c_λ·(π(h) + b₀·h) ∈ U für alle h ∈ D_N
+und λ ∈ K² [bewiesen]. Dennoch greift (E0) nicht, weil s_λ(h) nicht
+
+verschwindet, sondern in U (d₁ ≥ 3k/2) landet; (D3) gibt c_λ²·v = s_λ(ℓ_λ·v) −
+ℓ_λ·s_λ(v) ∈ U + ℓ_λ·U, was mit dim V₀ = 3k − 1 verträglich bleibt [Skizze].
+Exakter Sitz der Blockade [Skizze]:
+1.​ Gleichheit in (★) bindet über Ψ nur K″ an K^r/K″ (dim ker Ψ = dim Z + 2), liefert
+aber keine Gleichung für a_l·x* ∈ K″·P₁.
+2.​ Alle D-/F_λ-Argumente beschränken dim V₀ nur linear durch d₁ (dim V₀ ≤ 2·d₁ +
+O(1)).
+3.​ Eine obere Schranke für d₁ liefert allein (FE) über e ≤ 2δ + 2η. Solange η₁ ∈ {1,
+2} das globale η nicht begrenzt, kann 𝒜·x* linear viele Dimensionen in K^Ω
+aufspannen (d₁, η ~ 3k/2), ohne eine bekannte Gleichung zu verletzen.
+
+Schritt 3: Gegenprobe, Risikoanalyse und Fazit zu
+Aufgabe A
+3.1 Gegenprobe gegen bekannte Verfahren [bewiesen / Skizze]
+●​ Hopcroft–Kerr-Verfahren (Länge 5m): Hier gilt in den bekannten Verfahren V₀
+= 0, sodass alle Schranken aus Fall IIa (dim V₀ ≤ 2·d₁ + 2·η₁ + 1 bzw. 2·d₁ + 1
+bzw. 2·d₁ − 1) trivial erfüllt sind (für E = 0 gilt dim V₀ ≤ d = 0) [bewiesen]. Auch
+der Operator Ψ aus Schritt 1.4 erzeugt keinen Widerspruch: Bei 5m-Verfahren
+mit ℓ = q = m und δ = n = 0 (z. B. m = 6, r = 30) gilt Gleichheit in (★) mit K″ = G,
+η₁ = 0 und ker Ψ = Z [bewiesen].
+●​ Beispiele mit d = 1, η = 1 unter (FE) aus m3probe.py: Die 18 gefundenen
+Verfahren haben r ≥ 5m und V₀ = 0; sie widersprechen weder Schritt 1 noch Fall
+IIa, weil die Schranken in IIa erst ab dim V₀ ≥ 2 greifen [bewiesen]. (Zudem wird
+die widerlegte Ungleichung η ≤ d nirgends benutzt.)
+
+3.2 Antwort auf Aufgabe A und schwächste Stelle [bewiesen / Skizze]
+●​ Ergebnis: Mit den vorliegenden Mitteln (Gleichheit in (★), K′ = J·P₁, dim V₀ =
+dim D_N − 2, (D1)–(D4), Stufenlemma, K-36/K-37) lässt sich der Restfall aus
+notiz.md 2.3 auf zwei klar umrissene offene Regimes verengen — Fall IIb und
+Fall IIc (η₁ ∈ {1, 2}, d₁ = dim(K′ ∩ K^Ω) ≥ 3k/2 − O(1)) —, aber nicht vollständig
+schließen [Skizze]. Weder folgt die 𝒜-Modul-Eigenschaft von K″ (Fall I), noch
+entsteht ein direkter Widerspruch bei großem d₁.
+
+●​ Schwächste Stelle für jeden weiteren Schließungsversuch: Gleichheit in (★)
+liefert zwar den globalen Operator Ψ : K″ → K^r/K″, bindet aber a₁·x*, a₂·x* ∈
+K″·P₁ nicht mehr an K″. Selbst die scharfe Zusatzidentität u_λ(D_N) = 0 in Fall IIc
+ergibt über c_i·Θ(j) ∈ U + a₁·U + a₂·U (für j ∈ δ(V₀³) ⊆ J³₀ ∩ D_N³) nur 6k − 2 ≤
+6·d₁, was schwächer als d₁ ≥ 3k/2 aus 2c(iii) bleibt [bewiesen]. Ohne ein neues
+Argument, das d₁ (oder η) bei η₁ ∈ {1, 2} direkt von oben begrenzt, bleibt die
+Lücke offen [Skizze].
+
+3.3 Schnelltest zur Eingrenzung [Vermutung]
+●​ Test über ℚ oder 𝔽_p (Erweiterung von m3probe.py): Erzeuge Verfahren für
+⟨3,2,m⟩ beliebiger Länge r mit (SC), (SN2), (FE), ℓ = q (also K′ = J·P₁), d = 1 und
+Gleichheit in (★) (ker μ = δ(J³)). Prüfe, ob η₁ ∈ {1, 2} überhaupt auftritt und
+welche Werte d₁ sowie x*|_Y ∈/∉ K_Y dabei annehmen.
+●​ Aussagekraft: Tritt bereits ein Beispiel mit ker μ = δ(J³), K′ = J·P₁, d = 1 und η₁ ≥
+1 auf, widerlegt dies sofort jeden Versuch, η₁ = 0 ohne explizite Nutzung von
+dim V₀ = dim D_N − 2 zu beweisen [bewiesen].
+
+Teil II: Aufgabe B — Fälle m = 9, 10, 11 und
+Steigung über 24/5
+Schritt 4: Engpassanalyse und zwei neue Ansätze für m =
+9 (Länge 44)
+Bei m = 9, r = 44 (dim K′ = 17, 2·dim K′ = 34) lässt notiz.md 2.2 fünf Restfälle offen: (7,
+5, 4, 2), (8, 5, 4, 2), (8, 6, 3, 0), (7, 5, 4, 1) und (6, 4, 5, 3). Zwei neue Bausteine
+schließen den ersten Fall ganz, erledigen den Modul-Teilfall des zweiten (und damit
+Fall I von Aufgabe A nun auch für k = 1) und greifen den Gleichheitsfall (8, 6, 3, 0)
+direkt an.
+
+4.1 Allgemeiner Büschel-Satz ohne Schritt (5.8) [bewiesen]
+Satz: Sei K ein Körper, m ≥ 1, r ≥ 0 und V ein Verfahren der Länge r für ⟨3,2,m⟩ über K
+mit (SC), (SN2), (FE) und (FB). Ist K″ ein 𝒜-Modul mit Gleichheit in (K2) (2r = 2·dim K″
++ |Y|) und e := 2·dim K′ − |Y| = 2, dann gilt dim V₀ ≤ 1.
+
+Beweis [bewiesen]: Angenommen dim V₀ ≥ 2.
+1.​ Nach Bauplan (5.1)–(5.3) (gültig für alle m, r unter (SC), (FE), 𝒜-Modul K″ und 2r
+= 2·dim K″ + |Y|) liegt jede Faser ganz in Y oder in Ω, auf jeder Ω-Faser sind a_i,
+b_i, c_i konstant mit (c₁(T), c₂(T)) ≠ (0, 0), und es gilt D = U × U mit U := K′ ∩
+K^Ω.
+2.​ Nach (D1) ist dim D = e = 2, also dim U = 1; wähle x ∈ U mit U = K·x, x ≠ 0.
+3.​ Nach Bauplan (5.11) (gültig für alle m, r unter (SC), (FE), D = U × U, (D2), (D3))
+gilt χ_T·V₀ ⊆ K·(χ_T·x) für jede Faser T ⊆ Ω.
+4.​ Setze P := V₀ + a₁·V₀ + a₂·V₀ ⊆ D_N. Da V₀ ⊆ J und V₀ ≠ 0, liefert (T15) unter
+(SC) und (SN2): dim P ≥ dim V₀ + 2 ≥ 4.
+5.​ Da a₁, a₂ auf jeder Faser T ⊆ Ω konstant sind, folgt aus (3) für jede Faser T ⊆
+Ω: χ_T·P ⊆ χ_T·V₀ ⊆ K·(χ_T·x). Sei ℱ die Menge aller Fasern T ⊆ Ω mit χ_T·x ≠
+0. Die nichtnullen Vektoren χ_T·x (T ∈ ℱ) haben paarweise disjunkte Träger,
+also hat E_x := ⊕_{T ∈ ℱ} K·(χ_T·x) ⊆ K^Ω Dimension |ℱ|, und res_Ω : P → E_x,
+p ↦ p|_Ω, ist wohldefiniert.
+6.​ Ist p ∈ P mit p|_Ω = 0, so gilt c₁·p = 0 auf ganz {1, …, r} (wegen c₁|_Y = 0 nach
+(T1)). Da P ⊆ D_N, erzwingt (D4) mit λ = (1, 0) sofort p = 0. Also ist res_Ω
+injektiv und |ℱ| = dim E_x ≥ dim P ≥ 4 ≥ 3.
+7.​ Wähle drei verschiedene Fasern T₁, T₂, T₃ ∈ ℱ und je ein z_j ∈ T_j mit x(z_j) ≠
+0. Da ξ(z₁), ξ(z₂), ξ(z₃) paarweise verschieden sind, sind X_j := b₀(z_j) (j = 1, 2,
+3) nach (FB) paarweise verschieden.
+8.​ Wie in Bauplan (5.14)–(5.18) (ohne Abhängigkeit von m = 8) liefert F_{e_i}(h) =
+(R_i(h)·x, S_i(h)·x) lineare Abbildungen R, S : D_N → K², und Auswertung von
+(D2) an z₁, z₂, z₃ samt Division durch x(z_j) ≠ 0 ergibt det((X_j·R − S)(h), (X_j·R
+− S)(h′)) = 0 für alle h, h′ ∈ D_N und j = 1, 2, 3. Das Büschel-Lemma (5.16) liefert
+(A1) oder (A2), die beide über (5.17) ((D3) + (D4)) der Annahme dim V₀ ≥ 2
+widersprechen. ∎
+Wirkung auf m = 9, r = 44 [bewiesen]: Über den Rahmen (5R) (R328.frame_b0, gültig
+für alle m, r über unendlichen Körpern) schließt dieser Satz ohne (5.8) sofort:
+●​ Fall (7, 5, 4, 2) vollständig (hier blieb in notiz.md 2.2 nur e = 2 mit Gleichheit in
+(K2) und dim V₀ = 2 offen).
+●​ Fall (8, 5, 4, 2), Teilfall dim K″ = 28 mit η₁ = 0 (schließt den einzigen bei k = 1
+offenen Rest aus Portion 2b).
+
+Gegenprobe an 5m-Verfahren: Alle bekannten 5m-Verfahren haben V₀ = 0 ≤ 1; kein
+Widerspruch.
+
+4.2 Neuer Ansatz für (8, 6, 3, 0) bei m = 9, r = 44: Quadratische
+Syzygie bei e = 0
+Im Fall (8, 6, 3, 0) gelten dim J = 9, dim K′ = 17, dim K″ = 27 (𝒜-Modul), dim J³₀ = 10,
+dim D_N = 3, dim V₀ = 0, e = 0, |Y| = 34, |Ω| = 10.
+1.​ Eindeutige quadratische Relation [bewiesen]: Wegen e = 0 gilt Gleichheit in
+(E0): σ : D_N³ → J, (h₀, h₁, h₂) ↦ h₀ + a₁·h₁ + a₂·h₂, ist ein Isomorphismus, also J
+= D_N ⊕ a₁·D_N ⊕ a₂·D_N. Mit ℓ = q = 8 folgt K′ = D_N·P₂. Wegen V₀ = 0 ist δ :
+D_N³ → J³₀ injektiv (dim δ(D_N³) = 9 = dim J³₀ − 1). Wähle j* = (j₀*, j₁*, j₂*) ∈ J³₀
+\ δ(D_N³) und schreibe j_l* = h_{l,0} + a₁·h_{l,1} + a₂·h_{l,2} (h_{l,k} ∈ D_N
+eindeutig). In einer Basis h₁, h₂, h₃ von D_N definiert ∑_{l,k} X_l·X_k·h_{l,k} =
+∑_{m=1}³ Q_m(X)·h_m drei homogene quadratische Formen Q₁, Q₂, Q₃ ∈ K[X₀,
+X₁, X₂]₂, nicht alle null (sonst wäre h_{l,l} = 0 und h_{l,k} + h_{k,l} = 0, also j* =
+δ(h_{0,1}, h_{0,2}, h_{1,2}) ∈ δ(D_N³), auch in char K = 2).
+2.​ Verschwinden auf der vollen Ebene span{a(z), b(z)} für jedes z ∈ Ω
+[bewiesen]: Wegen e = 0 gilt D = 0, also K′ ∩ K^Ω = 0, K_Y := K′|_Y = K″|_Y (dim
+K_Y = 17), K^Y = K_Y ⊕ b₀|_Y·K_Y (mit injektivem b₀|_Y), und für alle h ∈ D_N
+nach (E0.2)–(E0.3) sowohl π(h)|_Ω = −b₀·h|_Ω als auch π(a_i·h) = a_i·π(h) − c_i·h
+(i = 1, 2). Daraus folgt π(j_l*)|Ω = −∑_k b_k·h{l,k}|_Ω. Setze S* := ∑_l b_l·π(j_l*)
+∈ K′ und M* := ∑_l (a_l·π(j_l*) − b_l·j_l*) ∈ K′ (beide in K′ nach (T5) / (G4)).
+○​ Auf Y ist b_l = a_l·b₀ und ∑ a_l·j_l* = 0, also S*|_Y = b₀|_Y·(∑_l a_l·κ(j_l*))|
+_Y ∈ K_Y ∩ b₀|_Y·K_Y = 0; wegen K′ ∩ K^Ω = 0 folgt S* = 0, und aus der
+Injektivität von b₀|_Y folgt (∑_l a_l·κ(j_l*))|_Y = 0.
+○​ Auf Y ist M*|_Y = (∑_l a_l·κ(j_l*))|_Y = 0; wegen K′ ∩ K^Ω = 0 folgt M* =
+0.
+○​ Für jedes z ∈ Ω sei a(z) = (1, a₁(z), a₂(z)), b(z) = (b₀(z), b₁(z), b₂(z)) und
+q_z(X) := ∑_{m=1}³ h_m(z)·Q_m(X). Dann gelten (in jeder Charakteristik)
+q_z(a(z)) = (∑ a_l·j_l*)(z) = 0, q_z(b(z)) = −S*(z) = 0 und q_z(a(z) + b(z))
+− q_z(a(z)) − q_z(b(z)) = −M*(z) = 0. Also verschwindet q_z identisch
+auf der 2-Ebene H_z := span{a(z), b(z)} ⊆ K³ und zerfällt über K als
+q_z(X) = L_z(X)·ℓ_z(X) mit L_z(X) = ω₁₂(z)·X₀ − c₂(z)·X₁ + c₁(z)·X₂.
+
+3.​ Erster Ausschluss [bewiesen]: Die Formen Q₁, Q₂, Q₃ können weder einen
+gemeinsamen Linearfaktor L besitzen noch einen 1-dimensionalen Raum
+aufspannen. Denn wäre Q_m = L·M_m (M_m nicht alle 0), so wäre j := ∑ M_m(1,
+a₁, a₂)·h_m ∈ J \ {0} (wegen J = D_N ⊕ a₁·D_N ⊕ a₂·D_N) mit L(1, a₁, a₂)·j = 0,
+im Widerspruch zu (T15). Bei dim span{Q₁, Q₂, Q₃} = 1 (Q_m = γ_m·Q) existiert
+wegen (D4) ein z ∈ Ω mit (∑ γ_m·h_m)(z) ≠ 0, sodass Q = L_z·L′ zerfällt, was
+auf denselben Widerspruch führt.
+Gegenprobe an 5m-Verfahren: Bei m = 3, r = 15 und 3·⟨3,2,3⟩ mit r = 45 ist dim J³₀ =
+dim δ(D_N³), es existiert kein j* und keine quadratische Relation; kein Widerspruch.
+
+4.3 Verbleibende Engpässe bei m = 9, schwächste Stelle und
+Schnelltest
+●​ Reststatus m = 9 (r = 44): Noch offen sind (8, 6, 3, 0) (für dim span{Q₁, Q₂, Q₃}
+∈ {2, 3} ohne gemeinsamen Faktor), (7, 5, 4, 1) (im Büschel-Satz scheitert bei
+dim V₀ = 1 nur Alternative (A2), bei e = 1 ist (E1) scharf), (6, 4, 5, 3) (e ∈ {2, 3,
+4}; Gleichheit in (K2) erst bei e = 4 mit dim U = 2) und (8, 5, 4, 2) mit η₁ ∈ {1, 2}
+(Aufgabe A).
+●​ Schwächste Stelle von 4.2 [Skizze / Vermutung]: Für dim span{Q₁, Q₂, Q₃} = 3
+kann die Determinanten-Kubik det(q_z) = 0 in ℙ² über unendlichen Körpern
+leicht 10 Punkte v(z) = (h₁(z), h₂(z), h₃(z)) enthalten; allein aus det(q_z) = 0 folgt
+noch kein Widerspruch, solange nicht die Kopplung von L_z(X) (den 10 Ebenen
+H_z) an die C-Seite oder an K_Y = (D_N|_Y)·P₂ ausgenutzt wird.
+●​ Schnelltest für 4.2 [Vermutung]: Ein rein algebraischer Test über 𝔽_p (ohne
+ganzes Verfahren): Wähle 3 quadratische Formen Q₁, Q₂, Q₃ ohne gemeinsamen
+Faktor und 10 Punkte z ∈ Ω mit H_z = span{a(z), b(z)} so, dass (h₁(z), h₂(z),
+h₃(z)) ≠ 0 und L_z | q_z gilt, und prüfe, ob sich 17 Y-Punkte finden lassen, die
+mit demselben Q₁, Q₂, Q₃ verträglich sind und dim(D_N·P₂) = 17, dim(D_N·P₃) =
+27 erfüllen. Gelingt das, reicht 4.2 allein nicht ohne zusätzliche BrentGleichungen (B)/(C).
+
+Schritt 5: Diagnose der 24/5-Barriere und die GL₂Deformationsmethode
+5.1 Strukturdiagnose: Warum das bisherige System bei 24/5 (und 29/6)
+stehenbleibt [bewiesen]
+Für jedes Verfahren der Länge r für ⟨3,2,m⟩ mit (SC) und (SN2) folgen aus Yangs
+Ungleichungen (I1)–(I4) und (R) (n = m − h) zunächst zwei reine Linear-Kombinationen:
+1.​ Linearer V₀-Zwang unterhalb 39/8 = 4,875 [bewiesen]:
+○​ 3·(I2): 6m + 3h ≤ 3ℓ + 6q.
+○​ 1·(I4) mit n = m − h: m + ℓ − s ≤ 3h.
+○​ Addition gibt 7m − s ≤ 2ℓ + 6q; mit 2·(I1) (2ℓ ≤ 2q) und q = r − 4m folgt
+39m − 8r ≤ s = dim V₀.
+○​ Analog geben 2·(I2) + 1·(I4) + 1·(I1) die Differenzschranke n − s ≤ 5r −
+24m.
+○​ Der einzige Grund, warum Yangs Ungleichungen bei 24m/5 statt 39m/8
+enden, ist das Fehlen einer oberen Schranke für dim V₀.
+2.​ Exakte 29/6-Identität mit η [bewiesen]:​
+Sei γ₂ := (ℓ + 2q) − (2m + h) ≥ 0 das Spiel in (I2), d := dim K″ − (r − m − ℓ) ∈ [0,
+γ₂] und η := dim(𝒜·K′) − dim K″. Unter (SC), (SN2), (FE) und n ≥ 2 liefern (A)+
+(B) (s ≤ 2e ≤ 4(q − ℓ + d + η)), (I4), (I2) und (I3):
+○​ 1·(A+B): s − 4q + 4ℓ − 4d − 4η ≤ 0.
+○​ 1·(I4): m + ℓ − s − 3h ≤ 0.
+○​ 7·(I2): 14m + 7h − 7ℓ − 14q + 7γ₂ = 0.
+○​ 2·(I3): 2ℓ + 4 − 4h ≤ 0.
+○​ Addition eliminiert s, h und ℓ exakt: 15m + 4 + 7γ₂ − 4d ≤ 18q + 4η, also
+mit q = r − 4m: 87m + 4 + 3γ₂ + 4(γ₂ − d) ≤ 18r + 4η (insbesondere 87m
++ 4 ≤ 18r + 4η).
+○​ (Für n ≤ 1 ist h ≥ m − 1, und (I2)+(I1) geben 3m − 1 ≤ 3q = 3r − 12m, also r
+≥ 5m − 1/3.)
+Befund aus 5.1 [bewiesen]:
+
+●​ Die Steigung 29/6 = 4,8333… erfordert weder d = 0 noch η = 0; bereits η ≤
+(3/4)·γ₂ würde sie erzwingen. Solange aber η global unbeschränkt bleibt, lässt
+(A)+(B) jede Steigung > 24/5 offen.
+●​ Selbst bei η = 0 ist 29/6 eine harte Mauer für (A)+(B)+(I1)–(I5): Der
+Extremalpunkt q = 5m/6, ℓ = 2m/3, h = m/3, n = 2m/3, s = 2m/3, d = 0, η = 0, δ
+= m/6, e = m/3 erfüllt alle Ungleichungen (inklusive Gleichheit in (I2), (I3), (I4),
+(K2) und (K3)).
+Gegenprobe an 5m-Verfahren [bewiesen]: Für r = 5m gilt 39m − 40m = −m ≤ 0 und
+90m ≥ 87m + 4 ab m ≥ 2; kein Widerspruch.
+
+5.2 Neue Idee: Infinitesimale GL₂-Deformation (Tangential-Lift-Lemma)
+Bisher wird der Basiswechsel (S, T) ∈ GL₃(K) × GL₂(K) nur statisch an einem Punkt
+genutzt (für (SC), (SN2), (FE), (FB)). Nutzt man stattdessen, dass dim D_N (und dim V₀)
+im generischen Rahmen minimal sind, und differenziert längs der unipotenten
+Einparameter-Untergruppe T_t = T · [[1, t], [0, 1]], entstehen neue algebraische
+Relationen für F_λ(D_N) ganz ohne K″ oder η.
+Tangential-Lift-Lemma [bewiesen]: Sei K ein unendlicher Körper und V ein Verfahren
+der Länge r für ⟨3,2,m⟩ über K ohne Nullform. Dann existiert ein äquivalentes Verfahren
+derselben Länge mit (SC), (SN2), (FE), (FB), in dem zusätzlich gilt:
+1.​ (Stufe 1) Zu jedem h ∈ D_N existiert ein j₁ ∈ J mit u₁(h) − a₁·j₁ ∈ J und u₂(h) −
+a₂·j₁ ∈ J (insbesondere ([u₁(h)], [u₂(h)]) = H(j₁) ∈ im(H) ⊆ Q²). Die Abbildung
+α : D_N → J / D_N, h ↦ [j₁], ist wohldefiniert; ihr Kern K₀ := ker α hat Dimension
+dim K₀ ≥ n − h = 2n − m und erfüllt u₁(K₀), u₂(K₀) ⊆ J.
+2.​ (Stufe 2) Für jedes h ∈ K₀ mit u₁(h) = u₂(h) = 0 existiert ein j₂ ∈ J mit s₁(h) +
+a₁·j₂ ∈ J und s₂(h) + a₂·j₂ ∈ J.
+Beweis [bewiesen]:
+1.​ Auf der nichtleeren Zariski-offenen Menge U₁ ⊆ GL₃(K) × GL₂(K), auf der
+V_{S,T} die Bedingungen (SN1), (SN2), (FE), (FB) erfüllt, wird D_N(S, T) nach
+Skalierung auf (SC) als Kern der 2r × 3m-Matrix ℳ(S, T) zum linearen System
+a₁·j_y − j_{y₁} = 0, a₂·j_y − j_{y₂} = 0 in (y, y₁, y₂) ∈ (K^m)³ beschrieben; wegen
+der linearen Unabhängigkeit der q_k (T3) gilt rk ℳ(S, T) = 3m − dim D_N(S, T).
+
+2.​ Sei R_max das Maximum von rk ℳ(S, T) auf U₁. Die Menge U₂ := {(S, T) ∈ U₁ : rk
+ℳ(S, T) = R_max} ist nichtleer und Zariski-offen; wähle (S, T) ∈ U₂ und benenne
+das skalierte Verfahren wieder V.
+3.​ Für T_t := T · [[1, t], [0, 1]] (über dem diskreten Bewertungsring R := K[t](t))
+liegen die Einträge von ℳ(t) := ℳ(S, T_t) in R. Es gilt rk{K(t)} ℳ(t) ≥ rk_K ℳ(0) =
+R_max (Spezialisierung t = 0) und rk_{K(t)} ℳ(t) ≤ R_max (sonst lieferte ein
+nichtverschwindender (R_max + 1)-Minor wegen K unendlich ein t₀ ∈ K mit (S,
+T_{t₀}) ∈ U₁ und Rang > R_max). Also gilt rk_{K(t)} ℳ(t) = rk_K ℳ(0) = R_max.
+4.​ Eine R_max × R_max-Teilmatrix von ℳ(t) mit nichtverschwindender
+Determinante bei t = 0 ist über R invertierbar; Block-Elimination zeigt, dass das
+Schur-Komplement über K(t) (und damit über R) verschwindet und ker_R ℳ(t)
+bei t ↦ 0 surjektiv auf ker_K ℳ(0) abbildet.
+5.​ Unter A ↦ A·[[1, t], [0, 1]], B ↦ [[1, −t], [0, 1]]·B und Skalierung durch (1 + t·b₀)⁻¹
+gehen a_i in (a_i + t·b_i)/(1 + t·b₀) und j_y in j_y − t·π(j_y) über. Multiplikation der
+Gleichung a_i^{(t)}·j_{y(t)}^{(t)} = j_{y_i(t)}^{(t)} mit (1 + t·b₀) liefert für jedes h ∈
+D_N Reihen j(t) = h + t·j₁ + t²·j₂ + … und j_i(t) = a_i·h + t·w_i + t²·z_i + … in J[t]_(t)
+mit (a_i + t·b_i)·(j(t) − t·π(j(t))) = (1 + t·b₀)·(j_i(t) − t·π(j_i(t))) (i = 1, 2).
+6.​ Der Koeffizient von t¹ lautet a_i·j₁ + b_i·h − a_i·π(h) = w_i + b₀·a_i·h − π(a_i·h),
+umgeformt u_i(h) = π(a_i·h) − a_i·π(h) + c_i·h = a_i·j₁ − w_i (i = 1, 2). Ist j₁′ eine
+zweite Lösung, so gilt a_i·(j₁′ − j₁) ∈ J für i = 1, 2, also j₁′ − j₁ ∈ D_N; α : D_N →
+J/D_N ist wohldefiniert mit dim ker α ≥ n − (m − n) = 2n − m, und für h ∈ K₀
+liegt j₁ ∈ D_N, also u_i(h) = a_i·j₁ − w_i ∈ J.
+7.​ Gilt zusätzlich u₁(h) = u₂(h) = 0, so liegt j₁ in D_N = ker ℳ(0) und besitzt nach
+Schritt 4 einen Lift ̃ j(t) = j₁ + O(t) ∈ ker_R ℳ(t). Ersetzen von j(t) durch j(t) − t·j̃(t)
+ändert h nicht und macht j₁ = 0 sowie w₁ = w₂ = 0. Der t²-Koeffizient lautet dann
+a_i·j₂ − b_i·π(h) = z_i − b₀·π(a_i·h), also s_i(h) = b₀·π(a_i·h) − b_i·π(h) = z_i −
+a_i·j₂ (i = 1, 2). ∎
+Nullschnitt-Lemma [bewiesen]: Unter (SC) und (SN2) gilt für U := K′ ∩ K^Ω: Ist dim U
+≤ 2, so ist J ∩ U = {0}.​
+Beweis: Jedes v ∈ J ∩ U \ {0} erfüllt v, a₁·v, a₂·v ∈ K′ ∩ K^Ω = U (nach (T4), da v|_Y =
+0), und diese drei Vektoren sind nach (T15) linear unabhängig, also dim U ≥ 3. ∎
+
+5.3 Wirkung auf m = 9 und Steigung > 24/5, Gegenprobe, schwächste
+Stelle und Schnelltest
+●​ Konkrete Hebelwirkung [bewiesen / Skizze]:
+
+○​ Bei m = 9, r = 44, Fall (6, 4, 5, 3) mit e = 4 (Gleichheit in (K2), D = U × U,
+dim U = 2): Hier ist dim K₀ ≥ 5 − 4 = 1 und J ∩ U = {0}, sodass Stufe 1
+u₁(K₀) = u₂(K₀) = 0 erzwingt [bewiesen] und Stufe 2 sofort s_i(h) + a_i·j₂
+∈ J für h ∈ K₀ gibt [bewiesen].
+○​ Für die Steigung > 24/5 (ohne η): Wegen n ≥ 15m − 3r gilt dim K₀ ≥ 29m
+− 6r > 0 unterhalb 29/6 und wegen h ≤ 3r − 14m sogar dim(V₀ ∩ K₀) ≥ s
+− h ≥ 53m − 11r > 0 unterhalb 53/11 = 4,818… [bewiesen]. Auf V₀ ∩ K₀
+landet die erste Komponente u_λ von F_λ(h) vollständig in J statt nur in
+K′. Analog greift am 29/6-Extremalpunkt (n = s = 2m/3, h = m/3, D = U ×
+U, dim U = m/6) die Kette dim(V₀ ∩ K₀) ≥ m/3 gegen dim(J ∩ U) ≤ dim U
+− 2 = m/6 − 2, was mindestens m/6 Dimensionen mit u₁(h) = 0 (und
+damit Stufe 2) erzwingt [Skizze].
+○​ Ausbauprogramm [Skizze / Vermutung]: Derselbe Lift-Mechanismus
+lässt sich (a) auf V₀ selbst anwenden (minimales dim V₀ im generischen
+Rahmen, sodass v(t) ∈ V₀(t) auch für a_i·v₀ Relationen zwischen w_i und
+u_k(a_i·v₀) erzwingt) und (b) auf die höheren t^d-Koeffizienten
+fortsetzen, um F_λ(V₀ ∩ K₀) ohne den Umweg über M = 𝒜·K′ gegen
+(D3)+(D4) zu drücken.
+●​ Gegenprobe gegen Hopcroft–Kerr (r = 5m) [bewiesen]: In bekannten 5mVerfahren gilt e = 0, also u_i = s_i = 0; die Stufen 1 und 2 sind mit j₁ = w_i = j₂ =
+z_i = 0 trivial erfüllt, und 2n − m ≤ 0 sowie 53m − 55m < 0 sind leer. Auch bei
+der direkten Summe HK(m − 1) ⊕ Interp(1) (Länge 5m + 1, e = 6, d₁ = 3) liegt
+D_N ganz auf dem HK-Block mit u_i = s_i = 0. Kein Widerspruch.
+●​ Schwächste Stelle der Idee [Skizze]:
+a.​ Für (D3) braucht man F_λ(v) und F_λ(ℓ_λ·v) zugleich; aus v ∈ V₀ ∩ K₀
+folgt jedoch nicht automatisch ℓ_λ·v ∈ K₀. Um einen echten
+Widerspruch über (D3)+(D4) zu erzeugen, muss man entweder K₀ ∩
+a₁⁻¹K₀ ∩ a₂⁻¹K₀ kontrollieren (was erst nach einer weiteren
+Quotientenbildung gegen J/D_N nichttrivial bleibt) oder zusätzlich eine
+obere Schranke für dim(J ∩ K^Ω) gewinnen.
+b.​ Solange dim(J ∩ U) linear wachsen darf (z. B. ≈ m/6 am 29/6-Punkt oder
+≈ k in Aufgabe A), schrumpft Stufe 1 zwar das Bild von u_i, beseitigt aber
+s_i(h) ∈ U noch nicht automatisch.
+●​ Schnelltest zur Widerlegung [Vermutung]:
+a.​ Rechner-Test an echten Verfahren (Erweiterung von m3probe.py): Baue
+durch gekoppelte Aufspaltungen / Flips an einem 5m-Verfahren mit dim
+
+D_N ≥ 1 (z. B. ⟨3,2,5⟩ oder ⟨3,2,7⟩) ein Verfahren mit D_N ≠ 0 und u_i(D_N)
+≠ 0, bringe es per zufälligem (S, T) in generische Lage und prüfe über ℚ
+oder 𝔽_p: (i) als Plausibilitätstest die Existenz von j₁ ∈ J mit u_i(h) − a_i·j₁
+∈ J; (ii) ob im generischen Rahmen dim(J ∩ U) klein bleibt oder linear
+mit d₁ wächst und ob ℓ_λ·(V₀ ∩ K₀) häufig aus K₀ herausfällt.
+b.​ Abstrakter Engpasstest für 29/6: Prüfe über 𝔽_p an einem rein linearen
+Modell (V₀, D_N, J, U, K′ mit dim V₀ = dim D_N = 2m/3, dim U = m/6,
+dim(J ∩ U) = m/6 − 2), ob die Gleichungen aus Stufe 1, Stufe 2 und
+(D3)+(D4) gemeinsam lösbar bleiben. Gelingt ein solches Modell bereits
+für kleines m (z. B. m = 12 oder 18), reicht die T_t-Deformation ohne
+Kopplung an die C-Seite allein nicht über 29/6 (bzw. 24/5) hinaus.
+
+
