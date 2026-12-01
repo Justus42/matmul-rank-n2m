@@ -2,6 +2,8 @@
 
 *30 November 2026. Approved as a result of this repository by the repository owner on 30 November 2026. No human mathematician has reviewed the proof. Not submitted to any registry.*
 
+*Addendum, 30 November 2026: the case k = 1 that this note leaves open, ⟨3,2,8⟩, has since been settled in this repository by a separate Lean theorem, R(⟨3,2,8⟩) = 40; see [rang-328.md](rang-328.md). The text below is unchanged and describes the state before that result.*
+
 ## 1. Statement
 
 Let R_K(⟨n,l,m⟩) be the tensor rank of the bilinear map that multiplies an n×l matrix by an l×m matrix over a field K, i.e. the smallest r such that there are linear forms α_t, β_t and matrices C_t (t < r) with A·B = Σ_t α_t(A) β_t(B) C_t for all A, B.
