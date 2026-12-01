@@ -32,6 +32,10 @@
 # from MatMulRank.SolutionFamily3 and the project theorems behind it, and `leanchecker --fresh`
 # on MatMulRank.SolutionFamily3.
 #
+# S12-17: the same for <3,2,8>: `#print axioms` for MatMulRank.rank_three_two_eight_eq_40
+# from MatMulRank.Solution328, the lower and the upper bound and the project final theorem
+# behind it, and `leanchecker --fresh` on MatMulRank.Solution328.
+#
 # Nothing under lean/ is changed. The existing workflows lean-project.yml and
 # lean-build.yml and their script are not used or touched.
 
@@ -67,6 +71,7 @@ env:
   THEOREMS_327: MatMulRank.rank_three_two_seven_eq_35 YangBounds.K327.rank_eq_35 YangBounds.K327.lower_bound_35 YangBounds.Upper3x2x7.rank_three_two_seven_le_35
   THEOREMS_FAM: MatMulRank.lower_bound_family YangBounds.Fam.lower_bound_family YangBounds.Fam.no_algorithm_family
   THEOREMS_FAM3: MatMulRank.lower_bound_family3 YangBounds.Fam3.lower_bound_family3 YangBounds.Fam3.no_algorithm_family3
+  THEOREMS_328: MatMulRank.rank_three_two_eight_eq_40 YangBounds.R328.rank_eq_40 YangBounds.R328.lower_bound_328 YangBounds.Upper3x2x8.rank_three_two_eight_le_40
 
 jobs:
   zweitlauf:
@@ -188,7 +193,7 @@ jobs:
           echo "L4C-SUMMARY|checked=$((ok+bad))|ok=$ok|failed=$bad" > "$RUNNER_TEMP/l4c_summary.txt"
           [ $bad -eq 0 ]
 
-      - name: "#print axioms for the final theorems (4x2x4, 3x2x7 and the families)"
+      - name: "#print axioms for the final theorems (4x2x4, 3x2x7, the families and 3x2x8)"
         if: always()
         working-directory: target/lean
         run: |
@@ -199,7 +204,8 @@ jobs:
             printf 'import YangBounds.Upper3x2x7\nimport YangBounds.K327Endsatz\nimport MatMulRank.Solution327\n'
             printf 'import YangBounds.FamEndsatz\nimport MatMulRank.SolutionFamily\n'
             printf 'import YangBounds.Fam3Endsatz\nimport MatMulRank.SolutionFamily3\n'
-            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327 $THEOREMS_FAM $THEOREMS_FAM3; do
+            printf 'import YangBounds.Upper3x2x8\nimport YangBounds.R328Endsatz\nimport MatMulRank.Solution328\n'
+            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327 $THEOREMS_FAM $THEOREMS_FAM3 $THEOREMS_328; do
               printf '#check @%s\n#print axioms %s\n' "$t" "$t"
             done
           } > "$f"
@@ -257,6 +263,19 @@ jobs:
           rc=$?
           echo "L4C-FRESH|MatMulRank.SolutionFamily3|exit=$rc"
           echo "L4C-FRESH|MatMulRank.SolutionFamily3|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
+          exit $rc
+
+      - name: leanchecker --fresh on the module of the 3x2x8 Solution (at most 30 minutes)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 30
+        working-directory: target/lean
+        run: |
+          set -uo pipefail
+          lake env "$L4C_BIN" --fresh MatMulRank.Solution328
+          rc=$?
+          echo "L4C-FRESH|MatMulRank.Solution328|exit=$rc"
+          echo "L4C-FRESH|MatMulRank.Solution328|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
           exit $rc
 
       - name: Job summary

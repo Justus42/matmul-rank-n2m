@@ -15,7 +15,9 @@
 # on `comparatorFamily.json` (the family <3,2,5k+2>, MatMulRank.ChallengeFamily against
 # MatMulRank.SolutionFamily, same steps and the same control as the pair 327) and, from S11-14
 # on, `comparatorFamily3.json` (the family <3,2,5k+3>, MatMulRank.ChallengeFamily3 against
-# MatMulRank.SolutionFamily3, same steps and the same control). The
+# MatMulRank.SolutionFamily3, same steps and the same control) and, from S12-17 on,
+# `comparator328.json` (<3,2,8>, MatMulRank.Challenge328 against MatMulRank.Solution328, same
+# steps and the same control). The
 # configuration files under lean/ are only read; the NanoDa variants are written to
 # $RUNNER_TEMP and copied into lean/ for run A only. Nothing is submitted anywhere.
 
@@ -30,6 +32,7 @@ on:
       - "lean/comparator327.json"
       - "lean/comparatorFamily.json"
       - "lean/comparatorFamily3.json"
+      - "lean/comparator328.json"
   push:
     branches: [main, stufe6, stufe8, stufe11, stufe12]
     paths:
@@ -62,8 +65,8 @@ jobs:
           tc="$(tr -d '[:space:]' < lean-toolchain)"
           echo "lean-toolchain: $tc"
           echo "LEAN_TOOLCHAIN=$tc" >> "$GITHUB_ENV"
-          sha256sum comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json MatMulRank/*.lean
-          cat comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json
+          sha256sum comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json comparator328.json MatMulRank/*.lean
+          cat comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json comparator328.json
 
       - name: Install elan, toolchain and bubblewrap
         run: |
@@ -99,7 +102,7 @@ jobs:
           set -uo pipefail
           BWRAP="$(command -v bwrap)"
           fail=0
-          for pair in 444:comparator.json 327:comparator327.json fam:comparatorFamily.json fam3:comparatorFamily3.json; do
+          for pair in 444:comparator.json 327:comparator327.json fam:comparatorFamily.json fam3:comparatorFamily3.json 328:comparator328.json; do
             tag="${pair%%:*}"; cfg="${pair#*:}"
             O="$RUNNER_TEMP/cmp$tag"; mkdir -p "$O/judge/home" "$O/judge/tmp"
             python3 - "$cfg" "$O/nanoda.json" "$O/judge/control-axioms.json" "$B/nanoda_bin" <<'EOF'
