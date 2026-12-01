@@ -1,0 +1,2 @@
+12 59 Kerntupel 37 erweitert 71086 eD-Werte [0, 1, 2, 3, 4, 5]
+13 64 Kerntupel 60 erweitert 187857 eD-Werte [0, 1, 2, 3, 4, 5]
