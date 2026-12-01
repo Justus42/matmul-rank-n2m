@@ -1145,3 +1145,14 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Keine 
 - Schwellen, vom Chat ausgerechnet und ungeprüft: Träfen die Prosa-Beweise und die Auszählung zu, läge die untere Schranke eins über Yang für m ≡ 4 mod 5 ab m = 24, für m ≡ 0 ab m = 220, für m ≡ 1 ab m = 476.
 - Verbrauch: keine Subagenten; drei Fremdmodell-Anfragen, zusammen 0,69 US-$. Außerhalb der Stufen damit bisher 3,84 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README. Ob daraus eine Stufe wird, entscheidet Justus.
+
+## 01.12.2026 · Erkundung außerhalb der Stufen, dritter Teil: Prosa-Beweis einer Steigung über 24/5 in Charakteristik ≠ 2 (Chat außerhalb des Projekts)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Keine Stufe, kein Status, keine Prüfung nach Abschnitt 5; alles Folgende ist ungeprüfte Prosa.
+
+- **GPT 6.2 Astra** („Go Astra für die 2 offenen Fragen“ von Justus, 12:00 MEZ; 0,61 US-$): `erkundung/astra-erweiterung-7/auftrag.md`, Antwort `openrouter/antwort.md`. Behauptet wird: Über Körpern der Charakteristik ≠ 2 gilt in einem Rahmen mit einer freien Variablen z (Spaltenwechsel A_i + z·B_i, über K(z)) dim V_0 ≤ 6ε; zusammen mit den Dimensionsgleichungen aus `erkundung/astra-erweiterung-6/openrouter/hebel-sol.md` folgt 5r − 24m ≥ 3m/88, also r ≥ (24/5 + 3/440)·m für jedes Verfahren der Länge r für ⟨3,2,m⟩. Für Charakteristik 2 nur ein Teilergebnis und eine Vermutung.
+- **GPT 6.2 Sol, Wegprüfung** („Go Sol (Batch)“, 13:07 MEZ; 0,08 US-$): `auftrag-wegpruefung.md`, Antwort `openrouter/wegpruefung-sol.md`. Urteil dort: keine Lücke außer einer von Sol selbst geschlossenen Ergänzung zum Fehlerraum; die Dimensionsgleichungen brauchen nur (SC).
+- **Gemini (App, von Justus befragt, Text nicht im Repo):** findet in fünf Portionen keine Lücke; Nebenbefund dim V_0 ≤ 4ε.
+- Der Chat hat den Kern (Ableitungsformel, Abbruch der Zweierkette, beide totalen Ableitungen, Längenrechnung) einmal Formel für Formel nachgerechnet und keinen Fehler gefunden. Das ersetzt weder eine Prüfung nach Abschnitt 5 noch Lean. An echten Verfahren lässt sich die Aussage nicht testen.
+- Verbrauch: keine Subagenten; zwei Fremdmodell-Anfragen, zusammen 0,69 US-$. Außerhalb der Stufen damit bisher 4,53 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README. Nichts davon ist öffentlich als Ergebnis genannt. Ob daraus eine Stufe wird, entscheidet Justus.
