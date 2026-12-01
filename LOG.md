@@ -1199,3 +1199,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Festzuhalten: Der Steigungsbeweis schließt bei Länge knapp unter 5m nichts aus, weil sein Hauptterm (3m−8x)/5 dort negativ ist; das steht auch in `antwort.md`. Für 3×2×12 und 3×2×13 bräuchte es strukturelle Argumente je Profil oder ein einheitliches.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,53 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 01.12.2026 · Erkundung außerhalb der Stufen, achter Teil: Fälle mit d = 0 der Defektklassifikation (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/defektklassifikation/`: `buendel.md` (Prosa von ChatGPT: Identität dim U = p − g bei d = 0 und ein Büschel-Hilfssatz „d = 0, g = 1, p = 2 ⇒ s ≤ 1"), erweitertes Skript mit hier erzeugter Ausgabe, Nachtrag in `notiz.md`. Kerntupel mit d = 0: 22 → 18 (m = 12), 32 → 27 (m = 13).
+- Vom Chat gelesen, nicht geprüft; Einzelheiten im Nachtrag der Notiz. Bei g = 0 bleiben Fälle, die keines der vorhandenen Werkzeuge erreicht. Die Linie ruht, Entscheidung von Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,53 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
