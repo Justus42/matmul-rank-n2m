@@ -1,0 +1,15 @@
+Verfahren 410 | K' + Theta(J30) nicht direkt: 0 | Sekunden 9
+Haeufigkeit (d, eta): [((0, 0), 65), ((1, 0), 52), ((1, 1), 18), ((2, 0), 52), ((2, 1), 41), ((2, 2), 5), ((2, 4), 1), ((2, 5), 2), ((3, 0), 84), ((3, 1), 4), ((3, 2), 1), ((3, 6), 2), ((3, 7), 1), ((3, 8), 1), ((4, 0), 13), ((4, 1), 4), ((4, 2), 26), ((4, 5), 1), ((4, 6), 1), ((5, 0), 9), ((5, 1), 11), ((5, 4), 1), ((5, 6), 1), ((6, 0), 11), ((6, 4), 1), ((6, 5), 1), ((6, 6), 1)]
+davon mit (FE): 398 | Haeufigkeit (d, eta) unter (FE): [((0, 0), 62), ((1, 0), 52), ((1, 1), 18), ((2, 0), 51), ((2, 1), 41), ((2, 2), 5), ((2, 4), 1), ((2, 5), 2), ((3, 0), 82), ((3, 1), 4), ((3, 2), 1), ((3, 6), 1), ((3, 7), 1), ((4, 0), 12), ((4, 1), 4), ((4, 2), 26), ((4, 5), 1), ((4, 6), 1), ((5, 0), 8), ((5, 1), 11), ((6, 0), 11), ((6, 4), 1), ((6, 5), 1), ((6, 6), 1)]
+Verfahren mit dim V_0 > 0: 0
+Verstoesse eta > d: 10 | davon mit (FE): 7
+   ('3x2x5-r25-hk71.json', 5, 26, {'dimKp': 11, 'dimJ0': 5, 'direct': True, 'delta': 3, 'd': 2, 'eta': 4, 'Y': 21, 'FE': True, 'e': 1, 'dimV0': 0})
+   ('3x2x5-r25-hk71.json', 5, 26, {'dimKp': 11, 'dimJ0': 5, 'direct': True, 'delta': 3, 'd': 2, 'eta': 5, 'Y': 21, 'FE': True, 'e': 1, 'dimV0': 0})
+   ('3x2x5-r25-hk71.json', 5, 26, {'dimKp': 11, 'dimJ0': 5, 'direct': True, 'delta': 3, 'd': 2, 'eta': 5, 'Y': 21, 'FE': True, 'e': 1, 'dimV0': 0})
+   ('3x2x5-r25-hk71.json', 5, 27, {'dimKp': 12, 'dimJ0': 4, 'direct': True, 'delta': 4, 'd': 3, 'eta': 6, 'Y': 22, 'FE': True, 'e': 2, 'dimV0': 0})
+   ('3x2x5-r25-hk71.json', 5, 27, {'dimKp': 12, 'dimJ0': 4, 'direct': True, 'delta': 4, 'd': 3, 'eta': 7, 'Y': 21, 'FE': True, 'e': 3, 'dimV0': 0})
+   ('3x2x5-r25-hk71.json', 5, 27, {'dimKp': 12, 'dimJ0': 4, 'direct': True, 'delta': 5, 'd': 4, 'eta': 5, 'Y': 20, 'FE': True, 'e': 4, 'dimV0': 0})
+   ('3x2x5-r25-hk71.json', 5, 28, {'dimKp': 13, 'dimJ0': 3, 'direct': True, 'delta': 5, 'd': 4, 'eta': 6, 'Y': 23, 'FE': True, 'e': 3, 'dimV0': 0})
+   ('3x2x5-r25-hk71.json', 5, 27, {'dimKp': 12, 'dimJ0': 4, 'direct': True, 'delta': 4, 'd': 3, 'eta': 8, 'Y': 21, 'FE': False, 'e': 3, 'dimV0': 0})
+   ('3x2x5-r25-hk71.json', 5, 27, {'dimKp': 12, 'dimJ0': 4, 'direct': True, 'delta': 4, 'd': 3, 'eta': 6, 'Y': 21, 'FE': False, 'e': 3, 'dimV0': 0})
+   ('3x2x5-r25-hk71.json', 5, 29, {'dimKp': 14, 'dimJ0': 4, 'direct': True, 'delta': 8, 'd': 5, 'eta': 6, 'Y': 22, 'FE': False, 'e': 6, 'dimV0': 0})
