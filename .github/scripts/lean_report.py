@@ -202,6 +202,72 @@ MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_FAMILY3
 # Fam.kern_fam proved a second time from Satz (K), in Fam3Probe.lean.
 MAIN_THEOREMS += [("D-14: probe, statement of Fam.kern_fam from Satz (K) (Fam3Probe.lean)",
                    "YangBounds.Fam3.kern_fam_via_K")]
+# S12-05: the statements L-01 to L-04 of the stage-12 gate, the building blocks (D1) to (D4)
+# for general m, r (lean/prosa/s12_328_bauplan.md, Sections 4 and 9.3), in R328D.lean.
+MAIN_THEOREMS += [
+    ("L-01: (D1), dim D + |Y| = 2 dim K', general m, r (R328D.lean)", "YangBounds.R328.d1"),
+    ("L-02: (D2), F_lambda(h) in D, general m, r (R328D.lean)", "YangBounds.R328.d2"),
+    ("L-03: (D3), c^2 h = c u + l g - g', general m, r (R328D.lean)", "YangBounds.R328.d3"),
+    ("L-04: (D4), multiplication by c, c^2 injective on D_N, general m, r (R328D.lean)", "YangBounds.R328.d4"),
+]
+# S12-06: stage 12, gate item 3, L-05 (E0) and L-06 (side case dim V_0 = 0 for <3,2,8>,
+# length 39), lean/prosa/s12_328_bauplan.md, Section 9.3.
+MAIN_THEOREMS += [
+    ("L-05: (E0), |Y| = 2 dim K' implies 3 dim f0(N) <= m, general m, r (R328E0.lean)",
+     "YangBounds.R328.e0"),
+    ("L-06: side case dim V_0 = 0 excluded for <3,2,8>, length 39 (R328E0.lean)",
+     "YangBounds.R328.nebenfall_V0"),
+]
+# S12-07: the gate statements L-07 (E1) and L-08 (side case |Y| = 29) of stage 12
+# (lean/prosa/s12_328_bauplan.md, Section 9.3), in R328E1.lean.
+MAIN_THEOREMS += [("L-07: (E1), general m, r (R328E1.lean)", "YangBounds.R328.e1"),
+                  ("L-08: side case |Y| = 29 for <3,2,8> (R328E1.lean)",
+                   "YangBounds.R328.nebenfall_Y29")]
+# S12-10: the stage-12 skeleton for <3,2,8>, statements L-01 to L-35 of
+# lean/prosa/s12_328_bauplan.md (Section 11.2) and L-36 (step (5R.2) with the corrected
+# quantifier, addendum to Section 6.2 of the plan). The summary line SKELETON <3,2,8> counts the
+# statements without sorryAx. Rows L-01 to L-08 are already listed above and not repeated.
+SKELETON_328 = [
+    ("L-01", "(D1) (R328D.lean)", "YangBounds.R328.d1"),
+    ("L-02", "(D2) (R328D.lean)", "YangBounds.R328.d2"),
+    ("L-03", "(D3) (R328D.lean)", "YangBounds.R328.d3"),
+    ("L-04", "(D4) (R328D.lean)", "YangBounds.R328.d4"),
+    ("L-05", "(E0) (R328E0.lean)", "YangBounds.R328.e0"),
+    ("L-06", "side case dim V_0 = 0 (R328E0.lean)", "YangBounds.R328.nebenfall_V0"),
+    ("L-07", "(E1) (R328E1.lean)", "YangBounds.R328.e1"),
+    ("L-08", "side case |Y| = 29 (R328E1.lean)", "YangBounds.R328.nebenfall_Y29"),
+    ("L-09", "(5R.1), (5R.3): numerator of b_0(t) - b_0(t') is a nonzero polynomial function (R328Frame.lean)", "YangBounds.R328.pair_b0"),
+    ("L-10", "(5R): frame with (SC), (SN2), (FE), (FB) (R328Frame.lean)", "YangBounds.R328.frame_b0"),
+    ("L-11", "(5.1): fibres in Y or in Omega, alpha constant on fibres in Omega (R328Fasern.lean)", "YangBounds.R328.fibers_YO"),
+    ("L-12", "(5.2): equality case of (K2) on fibres in Y (R328Fasern.lean)", "YangBounds.R328.k2_eq_fiber"),
+    ("L-13", "(5.3): D = U x U (R328Fasern.lean)", "YangBounds.R328.dsp_eq_prod"),
+    ("L-14", "(5.5): Theta(J30) in K^Omega (R328Raeume.lean)", "YangBounds.R328.Z_le_KOn_Om"),
+    ("L-15", "(5.6): K^Omega in K'' (R328Fasern.lean)", "YangBounds.R328.KOn_Om_le_Kpp"),
+    ("L-16", "(5.7): K^Omega in U + Z (R328Raeume.lean)", "YangBounds.R328.KOn_Om_le_U_sup_Z"),
+    ("L-17", "(5.8): J30 = delta(D_N^3) (R328Raeume.lean)", "YangBounds.R328.J30_eq_delta"),
+    ("L-18", "(5.9): D_N = V_0 + a_1 V_0 + a_2 V_0 (R328Raeume.lean)", "YangBounds.R328.f0N_eq_subP1"),
+    ("L-19", "(5.10): chi_T Z in chi_T V_0 (R328Einschr.lean)", "YangBounds.R328.chi_Z_le"),
+    ("L-20", "(5.11): chi_T V_0 in chi_T U (R328Einschr.lean)", "YangBounds.R328.chi_V0_le"),
+    ("L-21", "(5.16): pencil lemma (R328Buendel.lean)", "YangBounds.R328.pencil"),
+    ("L-22", "(5.14): F_lambda linear in lambda (R328Einschr.lean)", "YangBounds.R328.fl_linear"),
+    ("L-23", "(5.17): key step (R328Einschr.lean)", "YangBounds.R328.key_zero"),
+    ("L-24", "(5.0): numbers in the main case |Y| = 28 (R328HauptDaten.lean)", "YangBounds.R328.haupt_data"),
+    ("L-25", "(5.4), (5.12): U = K x, x nonzero on Omega, singleton fibres (R328HauptDaten.lean)", "YangBounds.R328.haupt_support"),
+    ("L-26", "(5.13), (5.15): the pencil X R - S (R328HauptBuendel.lean)", "YangBounds.R328.haupt_pencil"),
+    ("L-27", "(5H): main case |Y| = 28 impossible (R328Haupt.lean)", "YangBounds.R328.haupt"),
+    ("L-28", "(6a): core with (FB), composition (R328Kern.lean)", "YangBounds.R328.kern_328"),
+    ("L-29", "(6b): core over infinite fields, composition (R328Endsatz.lean)", "YangBounds.R328.kern_328_infinite"),
+    ("L-30", "(6c): no algorithm of length 39 over infinite fields, composition (R328Endsatz.lean)", "YangBounds.R328.no_algorithm_328"),
+    ("L-31", "(6d): 40 <= R<3,2,8>, composition (R328Endsatz.lean)", "YangBounds.R328.lower_bound_328"),
+    ("L-32", "(7b): R<3,2,8> <= 40 (Upper3x2x8.lean)", "YangBounds.Upper3x2x8.rank_three_two_eight_le_40"),
+    ("L-33", "Endsatz R<3,2,8> = 40, project definitions, composition (R328Endsatz.lean)", "YangBounds.R328.rank_eq_40"),
+    ("L-34", "Endsatz with the definitions of the statement file, composition (MatMulRank/Solution328.lean)", "MatMulRank.rank_three_two_eight_eq_40"),
+    ("L-35", "addendum 24k + 16 <= R<3,2,5k+3> for k >= 1, composition (R328Zusatz.lean)", "YangBounds.R328.lower_bound_family3_ge_one"),
+    ("L-36", "(5R.2), corrected quantifier: b_0 after change of basis under (SN1) (R328Frame.lean)", "YangBounds.R328.b0_change"),
+]
+_main_names = {name for _, name in MAIN_THEOREMS}
+MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_328
+                  if name not in _main_names]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
@@ -224,14 +290,19 @@ FINAL_327 = [
 # lean/comparatorFamily.json (checked in comparator.yml, not by this script).
 # S11-05: the statement file for the family <3,2,5k+3> (MatMulRank/ChallengeFamily3.lean) has
 # the same kind of deliberate hole and is treated the same way.
+# S12-04: the statement file for <3,2,8> (MatMulRank/Challenge328.lean) has the same kind of
+# deliberate hole and is treated the same way.
 CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
-                   "MatMulRank/ChallengeFamily.lean", "MatMulRank/ChallengeFamily3.lean"]
+                   "MatMulRank/ChallengeFamily.lean", "MatMulRank/ChallengeFamily3.lean",
+                   "MatMulRank/Challenge328.lean"]
 # S8-07: the Solution module of the family statement and the check k = 1.
 SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327",
                     "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck",
                     # S11-06: the Solution module of the family statement <3,2,5k+3> and the
                     # check k = 2.
-                    "MatMulRank.SolutionFamily3", "MatMulRank.Family3Check"]
+                    "MatMulRank.SolutionFamily3", "MatMulRank.Family3Check",
+                    # S12-10: the Solution module of the statement <3,2,8>.
+                    "MatMulRank.Solution328"]
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -435,6 +506,21 @@ def axiom_report(check_log: Path) -> None:
            f"{g_std} without (STANDARD), {g_bad} OTHER or MISSING", "",
            "| Statement | Result | Lean name |", "|---|---|---|"]
     md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in skg]
+    md += [""]
+    # S12-10: count for the statements L-01 to L-36 of the stage-12 skeleton for <3,2,8>.
+    skh = [(g, name, by_name.get(name, "MISSING")) for g, _, name in SKELETON_328]
+    h_sorry = sum(1 for _, _, st in skh if st == "SORRY")
+    h_std = sum(1 for _, _, st in skh if st == "STANDARD")
+    h_bad = len(skh) - h_sorry - h_std
+    print(f"SKELETON <3,2,8> (L-01 to L-36): {h_sorry} with sorryAx, {h_std} without sorryAx "
+          f"(STANDARD), {h_bad} OTHER or MISSING, of {len(skh)}")
+    for g, name, st in skh:
+        print(f"  R328|{g}|{st}|{name}")
+    print("=" * 72)
+    md += [f"### Skeleton <3,2,8>: {h_sorry} of {len(skh)} statements with `sorryAx`, "
+           f"{h_std} without (STANDARD), {h_bad} OTHER or MISSING", "",
+           "| Statement | Result | Lean name |", "|---|---|---|"]
+    md += [f"| {g} | {icon[st]} **{st}** | `{name}` |" for g, name, st in skh]
     md += [""]
     # S6-28: the final theorem of <3,2,7> and the theorems behind it, by name.
     by_row = {name: (status, axs) for _, name, status, axs, _ in rows}
