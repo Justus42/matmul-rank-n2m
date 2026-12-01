@@ -1178,3 +1178,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vom Chat nicht nachgeprüft: dass die Datei durch Lean läuft (Angabe von Codex im Bericht); ein Mathlib-Bau wäre hier zu teuer.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex lief über das ChatGPT-Abo von Justus. Außerhalb der Stufen weiter 4,53 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 01.12.2026 · Erkundung außerhalb der Stufen, sechster Teil: Paket A des Bauplans in Lean (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **PR 360** (Zweig `codex/steigung-polynome`, von Justus über Codex beauftragt, Prompt vom Chat; von Justus gemergt): `erkundung/steigung-bauplan/paket-a/` mit `SlopePolynomial.lean` und `bericht.md`. Inhalt: S-01 bis S-04 des Bauplans, darunter S-03, eine k-Derivation auf `RatFunc k` mit D X = 1 ohne Annahme an die Charakteristik.
+- Vom Chat nachgesehen: nur die zwei neuen Dateien; in der Lean-Datei kein `sorry`, `admit`, `native_decide`, `axiom`, `opaque`; `variable` nur für Körper und Indexmenge. Satzköpfe von S-01 bis S-03 und die Definitionen `aff` und `jet` wie im Bauplan; in S-04 ist die Auswertungsstelle ausdrücklich `RatFunc.X`. `#print axioms` laut Bericht nur `propext`, `Classical.choice`, `Quot.sound`.
+- Vom Chat nicht nachgeprüft: der Lean-Lauf (Angabe von Codex: Exitcode 0 aus `lean/`, Lean 4.36.0, Mathlib `fc4f59e`).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex lief über das ChatGPT-Abo von Justus. Außerhalb der Stufen weiter 4,53 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
