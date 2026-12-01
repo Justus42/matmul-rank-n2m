@@ -1121,3 +1121,15 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts.
 - **Nicht geändert:** `PROTOKOLL.md` (auch die Tabelle in Abschnitt 2 nicht), `CLAUDE.md`, `pruefvermerke/`, `behauptungen/`, alles unter `lean/`, `verfahren/` und `.github/`.
 - **Palomar:** keine Einreichung. Zeitpunkt und Zuschnitt eines gemeinsamen Eintrags entscheidet Justus.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+
+## 01.12.2026 · Erkundung außerhalb der Stufen: Restfälle nach Stufe 12, Gemini, Astra und Sol zum Restfall m ≡ 4 mod 5 (Chat außerhalb des Projekts)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Keine Stufe, kein Status, keine Prüfung nach Abschnitt 5; alles Folgende ist ungeprüfte Prosa oder Rechnung.
+
+- **Pull Request 351** (30.11., von Justus gemergt): `erkundung/m3-vermutung/` (Auszählung der Restfälle mit den Werkzeugen aus Stufe 11 und 12; die Vermutung η ≤ d des Chats, durch `m3probe.py` widerlegt) und `versuche/V-M3-moduldefekt.md`. Der Logbuch-Eintrag dazu fehlte bis hierher.
+- **Gemini (App, von Justus selbst befragt, ohne Kosten über die Bridge):** Analyse des einen Restfalls für m = 5k + 4 und Ideen zu m = 9; Text unter `erkundung/astra-erweiterung-5/gemini-zusammenfassung.txt`, Nachtrag des Chats in `gemini-nachtrag.md`. Gemini schließt den Restfall nicht.
+- **GPT 6.2 Astra** (Bridge, Batch, „Jetzt ein Astra Auftrag dazu“ von Justus am 01.12., 09:02 MEZ; 0,48 US-$): Auftrag `erkundung/astra-erweiterung-5/auftrag.md`, Antwort `openrouter/antwort.md`. Astra gibt einen Prosa-Beweis an, dass der Restfall (rk L = q, rk H = 2k + 3, dim D_N = 3k + 1, dim V_0 = 3k − 1, dim K″ = dim K′ + dim J³_0 + 1) für k ≥ 4 auf einen Widerspruch führt (Kegelschnitt durch die Punkte, auf denen V_0 lebt).
+- **GPT 6.2 Sol** (Bridge, Batch, „Go.“ von Justus am 01.12., 09:29 MEZ; 0,09 US-$): Wegprüfung, Auftrag `auftrag-wegpruefung.md`, Antwort `openrouter/wegpruefung-sol.md`. Urteil dort: jeder Schritt folgt, eine Ergänzung zur Glattheit des Kegelschnitts, keine offene Lücke.
+- Der Chat hat Astras Text einmal gegen den Bauplan gelesen ((T15), (D2) nachgeschlagen) und keine Lücke gefunden. Das ersetzt keine Prüfung und kein Lean. Dass für k ≥ 3 nur dieser Restfall bleibt, stammt aus der Auszählung, nicht aus Lean.
+- Verbrauch: keine Subagenten; zwei Fremdmodell-Anfragen, zusammen 0,57 US-$. Außerhalb der Stufen damit bisher 3,15 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README. Ob daraus eine Stufe wird, entscheidet Justus.
