@@ -1188,3 +1188,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vom Chat nicht nachgeprüft: der Lean-Lauf (Angabe von Codex: Exitcode 0 aus `lean/`, Lean 4.36.0, Mathlib `fc4f59e`).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex lief über das ChatGPT-Abo von Justus. Außerhalb der Stufen weiter 4,53 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 01.12.2026 · Erkundung außerhalb der Stufen, siebter Teil: Defektklassifikation für 3×2×12 und 3×2×13 (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/defektklassifikation/`: Skript von ChatGPT (normaler Chat von Justus, kein Codex, keine Bridge), das die ganzzahligen Defekttupel aus den Dimensionsbedingungen von `hebel-sol.md` und `antwort.md` (Steigung) für m = 12, r = 59 und m = 13, r = 64 aufzählt. Dazu Ausgabe, ein Zusatztest mit (E0) und (E1) und eine Notiz.
+- Vom Chat nachgelaufen (`python3 -I -B`): 37 und 60 Kerntupel im normalisierten Rahmen, gleich der Angabe von ChatGPT. Acht zitierte Bedingungen gegen die Quellzeilen gehalten, alle passend. Mit (E0) und (E1) fällt kein Kerntupel weg.
+- Nicht nachgeprüft: die eigenen Herleitungen von ChatGPT im Skript (markiert mit „D") und die Prosasätze selbst.
+- Festzuhalten: Der Steigungsbeweis schließt bei Länge knapp unter 5m nichts aus, weil sein Hauptterm (3m−8x)/5 dort negativ ist; das steht auch in `antwort.md`. Für 3×2×12 und 3×2×13 bräuchte es strukturelle Argumente je Profil oder ein einheitliches.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,53 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
