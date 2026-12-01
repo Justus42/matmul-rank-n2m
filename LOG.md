@@ -1168,3 +1168,13 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Keine 
 - Aus dem Bauplan festzuhalten: Für rationale Funktionen hat der Bauplan in Mathlib keine fertige Ableitung gefunden (S-03, dort als groß geschätzt). Wegen `Fam.frame_gen` braucht der Weg zwei Körpererweiterungen nacheinander. Das Fehlerbudget ε ≤ 3(g+d) muss am bewegten Verfahren bewiesen werden (S-10 bis S-13).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex lief über das ChatGPT-Abo von Justus. Außerhalb der Stufen weiter 4,53 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README. Ob daraus eine Stufe wird, entscheidet Justus.
+
+## 01.12.2026 · Erkundung außerhalb der Stufen, fünfter Teil: Paket D des Bauplans in Lean (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **PR 358** (Zweig `codex/steigung-fehlerraum`, von Justus über Codex beauftragt, nach seiner Angabe GPT 6.2 Sol, Stufe hoch; von ihm gemergt): `erkundung/steigung-bauplan/paket-d/` mit `SlopeErrorSpace.lean` und `bericht.md`. Inhalt: S-07, S-10, S-11, S-12 und S-13 des Bauplans, also dim E ≤ 3·(g+d) allein aus (SC).
+- Vom Chat in der Lean-Datei nachgesehen: kein `sorry`, kein `admit`, kein `native_decide`, kein `axiom`, keine zusätzliche Hypothese über `variable`; Definitionen wie im Bauplan.
+- Vom Chat nicht nachgeprüft: dass die Datei durch Lean läuft (Angabe von Codex im Bericht); ein Mathlib-Bau wäre hier zu teuer.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex lief über das ChatGPT-Abo von Justus. Außerhalb der Stufen weiter 4,53 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
