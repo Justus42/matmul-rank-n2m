@@ -1,0 +1,190 @@
+# DRAFT. formalization.yaml for a Palomar entry, MatMulRank.lower_bound_family3.
+#
+# Written on 1 December 2026 by a Claude session outside the project, as instructed by the
+# repository owner. Not submitted. No agent submits. Modelled on
+# lean/palomarFamily/formalization.yaml (entry PALOMAR-2026-11-30-000043), which stays unchanged.
+#
+# How this file is meant to be used (as for the earlier entries): a further submission of the
+# same repository with selected project `lean`, Comparator path `lean/comparatorFamily3.json`
+# and metadata path `lean/palomarFamily3/formalization.yaml`.
+#
+# No reviewer has read this file yet.
+#
+# Before submission, to be confirmed by the repository owner:
+# - that the Lean sources and workflows of the submitted commit are those of 7cfdd4b (main),
+#   on which the three checks named in review.notes ran, or the runs are repeated;
+# - author, maintainer and license (carried over from the earlier entries);
+# - the literature check of 1 December 2026 (sources, first entry), or a new one.
+version: v0.4
+
+project:
+  name: "A lower bound 24k+16 for the tensor rank of 3x2x(5k+3) matrix multiplication over every field"
+  description: >-
+    For a field K, the tensor rank R_K(<n,l,m>) is the least number r of products in a bilinear
+    algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for the product of an n x l and an
+    l x m matrix over K (alpha_t, beta_t linear forms, C_t fixed matrices). This entry proves
+    in Lean 4 with Mathlib that 24k + 16 <= R_K(<3,2,5k+3>) for every field K and every
+    natural number k >= 2, with no assumption on the characteristic, finiteness or algebraic
+    closedness of K. The previously known proved lower bound for <3,2,m>, m >= 3, is
+    ceil((24m+2)/5) (J. Yang, arXiv:2609.14393, Theorem 1, which the development also
+    formalises); for m = 5k+3 it equals 24k + 15, and this entry improves it by one. To our
+    knowledge the bound is new (literature checks recorded in lit/ of this repository). The
+    entry does not determine the rank: the formula ceil((3pn + max(n,p))/2) of Hopcroft and
+    Kerr gives the upper bound 5m = 25k + 15, which is not formalised here for these formats;
+    for k = 2 this leaves 64 <= R(<3,2,13>) <= 65. The case k = 1, <3,2,8>, is the subject of
+    a separate entry submitted together with this one.
+    For m = 5k+3 and r = 24k+15 one has 24m + 2 = 5r - 1: Yang's bound is attained up to a
+    rest of 1. The proof excludes a decomposition of length r; shorter lengths are excluded by
+    Yang's Theorem 1. A decomposition of length r is read over an infinite extension field, and
+    the frame theorem of entry PALOMAR-2026-11-30-000043 (`YangBounds.Fam.frame_gen`) gives one
+    of the same length with Yang's normalisation (SN2), alpha_t(e_00) = 1 for every t (SC), and
+    the fibre property (FE). The rest of 1 leaves three residual cases for the ranks of Yang's
+    maps L and H and the dimensions of the spaces N and V_0 (`YangBounds.Fam3.restfall_fam3`);
+    the kernel K' of x -> sum_t x_t C_t has dimension 9k+6. Let a_i = (alpha_t(e_i0))_t,
+    b_i = (alpha_t(e_i1))_t, K'' = K' + a_1 K' + a_2 K' (entrywise products in K^r), J the span
+    of the vectors (beta_t(e_1j))_t, J^3_0 the triples (j_0, j_1, j_2) in J^3 with
+    j_0 + a_1 j_1 + a_2 j_2 = 0, and Theta(j) = b_0 j_0 + b_1 j_1 + b_2 j_2. In each residual
+    case dim K'' = dim K' + dim J^3_0 (`kpp_fam3`). Theorem (K) (`YangBounds.Fam3.satzK`),
+    stated for all m and all lengths: for a decomposition of <3,2,m> with (SC) and (FE), if
+    dim K'' = dim K' + dim J^3_0, then dim V_0 + 12m <= 4 dim K''. Its proof has three parts:
+    K'' = K' + Theta(J^3_0) is then a direct sum and a module over the polynomial functions in
+    a_1, a_2 (K1); for such a module 2(r - dim K'') <= |Y|, where Y is the set of indices whose
+    form alpha_t has rank 1 (K2); and dim V_0 + 2|Y| <= 4 dim K' (K3). In the three residual
+    cases 4 dim K'' - 12m is 4, 0 and 0, while dim V_0 is 3k-1, 3k-3 and 3k-2; for k >= 2 each
+    case contradicts (K) (`YangBounds.Fam3.kern_fam3`). The work was carried out by AI models
+    directed by the repository owner; no human mathematician has reviewed the proof.
+  authors:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+  responsible_maintainers:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+  license: Apache-2.0
+
+classification:
+  arxiv: [cs.CC, math.AG, math.RA]
+  msc2020: [68Q17, 15A69, 14N07]
+
+sources:
+  - title: "Lower bound 24k+16 for the tensor rank of <3,2,5k+3> over every field"
+    type: original-proof
+    relationship: other
+    note: >-
+      First presented in this repository (ergebnisse/schranke-familie-3.md). Literature watch
+      of 30 November 2026 aimed at this family and at <3,2,8> (lit/WACHE.md, task S11-LW); a
+      short web search on 1 December 2026 for lower bounds on <3,2,m> found no further work
+      beyond the sources below.
+  - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
+    authors: ["Jason Yang"]
+    type: paper
+    id: "arXiv:2609.14393"
+    location: "version 3 of 12 October 2026; Theorem 1 and its proof for n = 3"
+    relationship: background
+    note: >-
+      Yang's Theorem 1 gives R(<3,2,m>) >= ceil((24m+2)/5) for m >= 3, i.e. 24k + 15 for
+      m = 5k+3; it is formalised in this repository (YangBounds.yang_theorem_one; the proof of
+      this entry uses its form over infinite fields, YangBounds.YangN3.yang_n3_infinite) and
+      used to exclude shorter lengths. The proof of the bound 24k + 16 uses the normalisation
+      and lemmas of Yang's proof for n = 3 and adds the analysis of the near-equality case,
+      which is not in Yang's paper.
+  - title: "On minimizing the number of multiplications necessary for matrix multiplication"
+    authors: ["J. E. Hopcroft", "L. R. Kerr"]
+    type: paper
+    id: "doi:10.1137/0120004"
+    location: "SIAM J. Appl. Math. 20(1) (1971), 30-36; read in the form of Cornell University, Department of Computer Science, Technical Report 69-44 (September 1969), hdl:1813/5902, Theorem 1 (p. 8), pp. 27-28"
+    relationship: background
+    note: >-
+      Technical Report 69-44, Theorem 1, gives ceil((3pn + max(n,p))/2) multiplications for the
+      product of a p x 2 and a 2 x n matrix; for p = 3, n = 5k+3 this is 25k + 15. This upper
+      bound is not part of the compared statement and is not formalised here for k >= 2. On
+      pp. 27-28 the report conjectures that the algorithm is optimal for all n and p; this
+      entry does not decide that conjecture for k >= 2. The journal article itself was not read.
+  - title: "A lower bound for <3,2,m> matrix multiplication"
+    authors: ["Tsyganov", "Parkina", "Samsonov", "Rakhuba"]
+    type: paper
+    id: "arXiv:2609.22054"
+    relationship: other
+    note: >-
+      Proves R(<3,2,m>) > 24m/5 for m >= 1 and that the rank of <3,2,5> is 25, with a Lean
+      formalisation. Related work on the same family; not used in the proof.
+
+related_formalizations:
+  - id: "PALOMAR-2026-11-30-000043"
+    relationship: other
+    note: >-
+      Entry of the same repository: 24k+11 <= R(<3,2,5k+2>), the first family. This entry
+      reuses its frame theorem YangBounds.Fam.frame_gen and the dimension bound
+      YangBounds.S8.kpp_dim_bound_alg (upper bound for dim K''). As a test of Theorem (K), the
+      core of that entry is proved a second time from it (YangBounds.Fam3.kern_fam_via_K).
+      Same definitions MatMulRank.BilinearAlgorithm and MatMulRank.tensorRank; the block of
+      shared definitions of MatMulRank/ChallengeFamily3.lean is character for character that of
+      the other statement files (checked in every build).
+  - id: "PALOMAR-2026-11-29-000120"
+    relationship: other
+    note: "Entry of the same repository: the tensor rank of <3,2,7> is 35. Same definitions and shared library."
+  - id: "PALOMAR-2026-11-26-000064"
+    relationship: other
+    note: "Entry of the same repository: the tensor rank of <4,2,4> is 26. Same definitions and shared library."
+  - id: "https://github.com/Justus42/matmul-rank-n2m/blob/main/lean/palomar328/formalization.yaml"
+    relationship: other
+    note: >-
+      Companion entry of the same repository, submitted together with this one: the tensor
+      rank of <3,2,8>, the case k = 1 of this family, is 40. It uses the dimension analysis and
+      Theorem (K) of this entry. Together they give 24k + 16 <= R(<3,2,5k+3>) for every k >= 1
+      (library theorem YangBounds.R328.lower_bound_family3_ge_one, not part of either compared
+      statement).
+
+automation:
+  methods:
+    - method: agent
+      models: ["claude-opus-5-5", "Claude Fable 5.2"]
+      framework: "Claude Code"
+      tool_setup: >-
+        An orchestrating Claude session (Anthropic) assigned single tasks to further Claude
+        sessions. These sessions wrote the plan of the proof, the Lean formalisation, this
+        Challenge and Solution, the reviews and the literature checks. Model names are given
+        only where the project log records them; the other sessions were Claude models
+        (Anthropic).
+    - method: other
+      models: ["openai/gpt-6.2-astra", "openai/gpt-6.2-sol", "Gemini (Google), version not recorded"]
+      tool_setup: >-
+        Before the stage, prose explorations by GPT 6.2 Astra and GPT 6.2 Sol (OpenAI) and a Gemini model
+        (Google) contributed an identity and a lemma that entered Theorem (K)
+        (erkundung/astra-erweiterung/, erkundung/astra-erweiterung-3/, erkundung/gemini-frage/;
+        no review status). In the stage, GPT 6.2 Sol read a prose version of the proof with the
+        single question at which step an inference fails
+        (erkundung/s11-wegpruefung/openrouter/antwort.md) and compared the statement of this
+        entry with the claim (erkundung/s11-abgleich/openrouter/antwort.md).
+  notes: >-
+    The repository owner, who is not a mathematician, directed the work and set the rules
+    (PROTOKOLL.md). Result page: ergebnisse/schranke-familie-3.md. Failed attempts: versuche/.
+    Review records: pruefvermerke/B-037.md. Project log: LOG.md and archiv/.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "Claude sessions in reviewer roles, separate from the authoring sessions"
+    - "GPT 6.2 Sol (OpenAI), statement check"
+  notes: >-
+    No human mathematician has reviewed the proof. The statement of the Challenge file
+    MatMulRank/ChallengeFamily3.lean, MatMulRank.lower_bound_family3
+    (24 * k + 16 <= tensorRank K 3 2 (5 * k + 3) for 2 <= k), was compared with the claim
+    independently by a reviewing model instance (pruefer/berichte/s11-08-abgleich.md) and by
+    GPT 6.2 Sol (erkundung/s11-abgleich/openrouter/antwort.md) before the proof was written;
+    both found that it matches; the file has not changed since (sha256
+    8a9e9b6faa6231ddaa1219130af5ef6d68bc29a4a7dbde731e874e72d0a9adfb). The proof was written in
+    Lean from a list of 15 statements (lean/prosa/s11_familie3_bauplan.md); the intermediate
+    statements were not reviewed separately. On commit ba6273f (branch stufe11, later merged
+    into main) the library builds in GitHub Actions on Lean 4.36.0 with Mathlib v4.36.0 (commit
+    fc4f59e577feb1a4956671bc04ac18aaaf8cd842) without sorry outside the statement files (run
+    46413313532); a fresh build re-checked with leanchecker accepted 95 of 95 project modules
+    (run 46413313393); lake comparator, with Lean's kernel and NanoDa, accepted the Solution
+    against the Challenge, con-ron accepted the Solution export, and a control run without
+    Classical.choice among the permitted axioms failed as expected (run 46413313516). The
+    theorem depends only on propext, Classical.choice and Quot.sound. Record:
+    lean/prosa/s11_14_schlusslauf.md and pruefvermerke/B-037.md. On commit 7cfdd4b (main) the
+    three checks were repeated with the same results (runs 46578903510, 46578903442 and
+    46578903424); between ba6273f and 7cfdd4b the Lean library grew by the proof of the
+    <3,2,8> entry, and the files of this entry did not change. The explorations that preceded
+    the Lean proof are prose without review status; the correctness of the result rests on the
+    Lean kernel, not on that prose.
