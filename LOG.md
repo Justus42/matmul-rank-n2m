@@ -1133,3 +1133,15 @@ Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Keine 
 - Der Chat hat Astras Text einmal gegen den Bauplan gelesen ((T15), (D2) nachgeschlagen) und keine Lücke gefunden. Das ersetzt keine Prüfung und kein Lean. Dass für k ≥ 3 nur dieser Restfall bleibt, stammt aus der Auszählung, nicht aus Lean.
 - Verbrauch: keine Subagenten; zwei Fremdmodell-Anfragen, zusammen 0,57 US-$. Außerhalb der Stufen damit bisher 3,15 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README. Ob daraus eine Stufe wird, entscheidet Justus.
+
+## 01.12.2026 · Erkundung außerhalb der Stufen, zweiter Teil: allgemeine Schranke für dim V_0 und die Frage nach der Steigung (Chat außerhalb des Projekts)
+
+Eingetragen im Auftrag von Justus aus einem Chat außerhalb des Projekts. Keine Stufe, kein Status, keine Prüfung nach Abschnitt 5; alles Folgende ist ungeprüfte Prosa.
+
+- **Gemini (App, von Justus befragt):** wendet den Kegelschnitt-Beweis auf die Restklassen m ≡ 0 und m ≡ 1 mod 5 an; danach bleiben für große k vier Restfälle, alle mit dim(V_0·P_1) ≥ dim V_0 + 3. Geminis Texte dazu liegen nicht im Repo; die Lage steht in `erkundung/astra-erweiterung-6/auftrag.md`.
+- **GPT 6.2 Astra** („Go“ von Justus, 10:56 MEZ; 0,49 US-$): `erkundung/astra-erweiterung-6/auftrag.md`, Antwort `openrouter/antwort.md`. Prosa-Beweis einer Schranke dim V_0 ≤ (5t + ε)·B + t²(t − 1) mit t = dim(V_0·P_1) − dim V_0 und B = t(t+1)/2; dazu ein Verfahren in Charakteristik 2, das Geminis allgemeine Fassung für t = 2 bei dim V_0 = 1 widerlegt.
+- **GPT 6.2 Sol, Wegprüfung** („Go Sol“, 11:25 MEZ; 0,08 US-$): `auftrag-wegpruefung.md`, Antwort `openrouter/wegpruefung-sol.md`. Urteil dort: keine offene Folgerungslücke nach Ergänzungen an fünf Stellen.
+- **GPT 6.2 Sol, Frage nach einer linearen Schranke** („Go Sol.“, 11:39 MEZ; 0,12 US-$): `auftrag-hebel.md`, Antwort `openrouter/hebel-sol.md`. Ergebnis dort: Eine Schranke dim V_0 ≤ C·(t + ε) folgt aus den im Beweis benutzten Eigenschaften nicht; Gegenbeispiel in Charakteristik 2 mit ε = 0 und dim V_0 = t(t−1)/2 aus sehr langen Zerlegungen. Die vier Hilfsungleichungen des Chats (39m − 8r ≤ dim V_0 und drei weitere) gelten mit einer Einschränkung bei der vierten.
+- Schwellen, vom Chat ausgerechnet und ungeprüft: Träfen die Prosa-Beweise und die Auszählung zu, läge die untere Schranke eins über Yang für m ≡ 4 mod 5 ab m = 24, für m ≡ 0 ab m = 220, für m ≡ 1 ab m = 476.
+- Verbrauch: keine Subagenten; drei Fremdmodell-Anfragen, zusammen 0,69 US-$. Außerhalb der Stufen damit bisher 3,84 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README. Ob daraus eine Stufe wird, entscheidet Justus.
