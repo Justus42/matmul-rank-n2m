@@ -1313,3 +1313,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Parallel: Anfrage an GPT 6.2 Astra über die Bridge (Batch) zu Wegen über die Steigung 4,875 hinaus, Arbeitszweig `claude/astra-lage-2`; Ergebnis und Kosten folgen.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (siehe oben).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, achtzehnter Teil: Lean-Paket 1 zur Steigung und Astras Wege über 4,875 (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 386 (Codex, Sol, Prompt vom Chat): `erkundung/steigung-150-31/lean/` mit `bauplan.md` (T-01 bis T-33 in vier Paketen), `bericht.md` und `paket-1/SlopeBrentFixed.lean` (T-01 bis T-13: Ξ und L1, T17, a_l·Z ⊆ K″, gerichtete Projektion P2, Brent-Paare auf H_λ samt D2*). Laut Codex Dateilauf mit Exitcode 0, Axiome nur `propext`, `Classical.choice`, `Quot.sound`; Satzköpfe der Pakete 2 bis 4 elaborieren, Beweise stehen aus.
+- Vom Chat nachgesehen: nur Dateien im erlaubten Ordner; in der Lean-Datei kein `sorry`, `admit`, `native_decide`, `axiom`, `opaque`; `variable` nur Körper, Größen und Verfahren; Satzköpfe von L1 (`finrank_S_inf_L0`: dim(S ⊓ L₀) = d) und P2 (`projected_direction_bound`: ≤ g + d) passen zur Übergabe. Nicht nachgeprüft: der Lean-Lauf selbst, kein Lauf in der CI.
+- Bridge: GPT 6.2 Astra (Batch, 0,45 US-$), `erkundung/astra-lage-2/` mit Auftrag und Antwort. Vorschläge: (A) Verlust von E2 auf echten quadratischen Nullrelationen t₂ ≤ 4(g + d), daraus Steigung 210/43 bei 2 ≠ 0; (B) Ergänzungsrang der Abflachung mit Tomars Korrektur, daraus l ≤ m + p und Steigung 5; (C) Einschrittrelationen mit zweitem Scherwert, n − f ≤ g + d, daraus 44/9 in jeder Charakteristik. Alle drei Rangsätze offen; die Konstanten in (A) und (C) sind gewählt, nicht begründet. Vom Chat nachgerechnet: die Folgerungen (A) ⇒ 210/43 und (C) ⇒ 44/9 aus DIM1 und DIM3.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (0,45 US-$). Außerhalb der Stufen damit 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
