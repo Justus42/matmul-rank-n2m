@@ -1,7 +1,7 @@
 # DRAFT. formalization.yaml for a Palomar entry, MatMulRank.rank_three_two_eight_eq_40.
 #
 # Written on 1 December 2026 by a Claude session outside the project, as instructed by the
-# repository owner. Not submitted. No agent submits. Modelled on
+# repository owner. Not submitted at the time of writing; only the repository owner submits. Modelled on
 # lean/palomarFamily/formalization.yaml (entry PALOMAR-2026-11-30-000043), which stays unchanged.
 #
 # How this file is meant to be used (as for the earlier entries): a further submission of the
@@ -116,8 +116,9 @@ related_formalizations:
   - id: "PALOMAR-2026-11-30-000043"
     relationship: other
     note: >-
-      Entry of the same repository: 24k+11 <= R(<3,2,5k+2>). This entry reuses its frame
-      theorem YangBounds.Fam.frame_gen (inside frame_b0) and the dimension bound
+      Entry of the same repository: 24k+11 <= R(<3,2,5k+2>). The frame theorem of this entry,
+      YangBounds.R328.frame_b0, follows the proof of its frame theorem YangBounds.Fam.frame_gen
+      with one more condition; this entry also uses its dimension bound
       YangBounds.S8.kpp_dim_bound_alg. Same definitions MatMulRank.BilinearAlgorithm and
       MatMulRank.tensorRank; the block of shared definitions of MatMulRank/Challenge328.lean is
       character for character that of the other statement files (checked in every build).

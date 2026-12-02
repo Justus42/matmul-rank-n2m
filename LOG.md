@@ -1218,3 +1218,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Nächster Schritt nach Entscheidung von Justus: Lean-Fassung von (E2) durch Codex unter `erkundung/defektklassifikation/e2-lean/`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,53 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Außerhalb der Stufen: Steigung in Lean (Pakete B, C, E, F), Palomar-Metadaten, Gegenlesen durch Sol (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **PR 366 bis 370** (Codex über das ChatGPT-Abo von Justus, Prompts vom Chat; von Justus gemergt): `erkundung/steigung-bauplan/paket-b/` (S-05, S-06), `paket-c/` (S-08, S-09, mit markierter Kopie aus Paket D), `paket-e/` (S-14 bis S-20) und `paket-f/` (gemeinsamer Bau der Pakete, S-21 bis S-25, `ChallengeSlope.lean`, `SolutionSlope.lean`). Endsatz `MatMulRank.rank_three_two_slope_lower_bound`: 2115·m ≤ 440·R(⟨3,2,m⟩) bei 2 ≠ 0.
+- Vom Chat je PR nachgesehen: nur Dateien im erlaubten Ordner; kein `sorry` außer dem Satzplatz in `ChallengeSlope.lean`; kein `admit`, `native_decide`, `axiom`, `opaque`; keine Annahmen über `variable`; Satzköpfe gegen den Bauplan; `Moves` feldweise wie im Bauplan; die Kopie aus Paket D in C zeichengleich; sha256 der für den Lauf kopierten Pakete gleich den Dateien auf `main`; `ChallengeSlope.lean` zeichengleich mit dem Lean-Block in Abschnitt 1 des Bauplans, Definitionsblock gleich `Challenge328.lean`.
+- Vom Chat nicht nachgeprüft: alle Lean-Läufe (Angaben von Codex, auch der gemeinsame Bau mit Exitcode 0 und den Axiomen `propext`, `Classical.choice`, `Quot.sound`). Kein Lauf in der CI des Projekts, kein Zweitlauf, kein Comparator, kein Aussagen-Abgleich.
+- **PR 365:** Entwürfe `lean/palomar328/formalization.yaml` und `lean/palomarFamily3/formalization.yaml` für die Einreichung von B-038 und B-037 als zwei Einträge (Entscheidung von Justus, die Steigung später als eigener Eintrag). Grundlage vom Chat nachgesehen: Lean-Dateien beider Einträge auf `main` gleich den geprüften Commits; Bau, Zweitlauf und Comparator auf `main` bei `7cfdd4b` grün (Läufe 46578903510, 46578903442, 46578903424), beide Paare OK, 113 von 113 Modulen. Literatursuche am 01.12.2026 (zwei Websuchen zu unteren Schranken für ⟨3,2,8⟩ und ⟨3,2,m⟩): nichts Neues über die angegebenen Quellen hinaus.
+- **Gegenlesen der Entwürfe** durch GPT 6.2 Sol über die Bridge (`erkundung/palomar-metadaten/openrouter/antwort-sol.md`, 0,13 US-$, Go von Justus). Übernommen: Kopfkommentar zum Einreichungsstand, Verweis auf `Fam.frame_gen` (frame_b0 folgt dessen Beweis, ruft ihn nicht auf), Formulierung zu Yangs allgemeiner Schranke. Nicht übernommen, weil vom Chat an Quellen außerhalb der Anhänge belegt: Läufe auf `7cfdd4b`, Satznamen, Palomar-Nummern, Literaturangaben.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen damit 4,66 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, Lean-Dateien, `ergebnisse/`, README.
