@@ -1,0 +1,22 @@
+3x2x5-r25-hk71.json: r=25, N=30, p=0; Rang 1/2: 20/5
+  Tensor und LR=Pi: je 900 Einträge bestätigt; R Pi^-1 L=I: 900 Einträge bestätigt.
+  Blöcke nach (rho_t,rho_u): (1,1)=400, (1,2)=100, (2,1)=100, (2,2)=25.
+  Spann der Rang-eins-Matrizen aus beiden B-Zeilen: 10 = 3m-l über Q.
+  Rang der alternierenden Vektoren über Q: 5 von 5.
+3x2x6-r30-hk71.json: r=30, N=36, p=0; Rang 1/2: 24/6
+  Tensor und LR=Pi: je 1296 Einträge bestätigt; R Pi^-1 L=I: 1296 Einträge bestätigt.
+  Blöcke nach (rho_t,rho_u): (1,1)=576, (1,2)=144, (2,1)=144, (2,2)=36.
+  Spann der Rang-eins-Matrizen aus beiden B-Zeilen: 12 = 3m-l über Q.
+  Rang der alternierenden Vektoren über Q: 4 von 6.
+  Nullrelation (JSON-Produkt ab 1, Koeffizient): [(7, -1), (12, 1), (15, -1)]
+3x2x7-r35-hk71.json: r=35, N=42, p=0; Rang 1/2: 28/7
+  Tensor und LR=Pi: je 1764 Einträge bestätigt; R Pi^-1 L=I: 1764 Einträge bestätigt.
+  Blöcke nach (rho_t,rho_u): (1,1)=784, (1,2)=196, (2,1)=196, (2,2)=49.
+  Spann der Rang-eins-Matrizen aus beiden B-Zeilen: 14 = 3m-l über Q.
+  Rang der alternierenden Vektoren über Q: 7 von 7.
+3x2x8-r40-hk71.json: r=40, N=48, p=0; Rang 1/2: 32/8
+  Tensor und LR=Pi: je 2304 Einträge bestätigt; R Pi^-1 L=I: 2304 Einträge bestätigt.
+  Blöcke nach (rho_t,rho_u): (1,1)=1024, (1,2)=256, (2,1)=256, (2,2)=64.
+  Spann der Rang-eins-Matrizen aus beiden B-Zeilen: 16 = 3m-l über Q.
+  Rang der alternierenden Vektoren über Q: 7 von 8.
+  Nullrelation (JSON-Produkt ab 1, Koeffizient): [(17, -1), (22, 1), (23, 1), (28, -1), (29, -1), (34, 1), (35, 1), (40, -1)]

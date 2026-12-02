@@ -1,0 +1,9 @@
+m=4, F_5, Ziel l=5, Zeitgrenze 1790 s
+Stufe 1: 1 Bahnen getestet, 1 verträglich (vollständig)
+Stufe 2: 6 Bahnen getestet, 3 verträglich (vollständig)
+Stufe 3: 68 Bahnen getestet, 8 verträglich (vollständig)
+Stufe 4: 1225 Bahnen getestet, 3 verträglich (vollständig)
+Positivkontrolle: 16 Blöcke eines Zeugen für l=4 nachgerechnet.
+Stufe 5: 3534 Bahnen getestet, 0 verträglich (vollständig)
+Zielstufe vollständig.
+Laufzeit: 1.21 s
