@@ -1,0 +1,4 @@
+m=6: 36 Bloecke stimmen; Rang A: [2, 2, 2, 2, 2, 2]; Rang B: [2, 2, 2, 2, 2, 2].
+Rang der 18 sl2-Erzeuger: 11; mit den sechs M_u: 17.
+m=4: 36 Bloecke stimmen; Rang A: [2, 2, 2, 2, 2, 2]; Rang B: [1, 1, 2, 2, 2, 2].
+Rang der gemeinsamen Korrektur: 1; q^T p im Kern: 0.

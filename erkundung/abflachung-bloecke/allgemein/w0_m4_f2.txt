@@ -1,0 +1,8 @@
+m=4, F_2, Ziel l=5, Zeitgrenze 1790 s
+Stufe 1: 1 getestet, 1 verträglich, dim W_0: {3: 1} (vollständig)
+Stufe 2: 6 getestet, 3 verträglich, dim W_0: {5: 1, 6: 2} (vollständig)
+Stufe 3: 68 getestet, 8 verträglich, dim W_0: {6: 1, 7: 3, 8: 3, 9: 1} (vollständig)
+Stufe 4: 847 getestet, 3 verträglich, dim W_0: {8: 3} (vollständig)
+Stufe 5: 735 getestet, 0 verträglich, dim W_0: {} (vollständig)
+Zielstufe vollständig.
+Laufzeit: 0.08 s
