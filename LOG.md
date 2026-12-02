@@ -1372,3 +1372,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/gemini-7-gegner.md` (Gemini-App, Gegnerauftrag): Familie mit v = 1, n = 3L, g = d = e = h* = 0, die π-Brent-Gleichungen, Scherrahmen und Kernungleichung verletzt. Einordnung des Chats: Die Familie hat a₂ = 0 auf Rang-zwei-Stellen und verletzt damit auch K35; sie bedroht n ≤ C·v nicht.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, vierundzwanzigster Teil: Restfall für ⟨3,2,9⟩ (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-5-m9.md` (ChatGPT-Chat): Prosabeweis-Kandidat, dass es bei 2 ≠ 0 kein Verfahren der Länge 44 für ⟨3,2,9⟩ gibt. Neue Bausteine: Wachstumslemma und K42 (Fälle 1–7), Faseridentität mit E2 (Fall 8), Starrheitslemma K43 (Fall 9). Dazu eine korrigierte Fassung von E2.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m9-restfall.md` (Chat): Gegenlesen. In den neuen Schritten kein Fehler gefunden. Offen sind die gemeinsame Rahmenwahl (bewegter Rahmen zugleich mit FE und FB, abzugleichen mit `exists_moving_frame` und `frame_b0`) und die übernommenen Bausteine ohne Lean. Das korrigierte E2 verbessert die Steigung nicht. Literatur: Tsyganov u. a. leiten nicht nach dem Parameter ab und haben keine Wachstums- oder Kettenschranken.
+- `erkundung/steigung-150-31/quadratisch/gemini-8-gegner.md` (Gemini-App, Schritt 3): Das reine Polynommodell erzwingt g ≥ n − 1 und taugt nicht als Gegenbeispiel; offen bleibt ein Schlupfwinkel mit großem h*.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
