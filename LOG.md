@@ -1293,3 +1293,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Einordnung: Der Hebel über W₀ ist für allgemeines m erledigt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, sechzehnter Teil: Steigung 150/31 und numerische Gegenprobe (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 383: `erkundung/steigung-150-31/uebergabe-chatgpt.md` (ChatGPT mit Teilen von Gemini: Prosabeweis für 150m ≤ 31r bei 2 ≠ 0 über den bewegten Rahmen, Lemmata L1 bis L7, S2) und `pruefnotiz.md`. Die Kette L1 bis L7 und die Arithmetik haben zwei Chats unabhängig gelesen und nachgerechnet, ohne Fehler zu finden. Nicht nachgesehen: der bewegte Rahmen selbst (aus PR 370), Charakteristik 2, Neuheit.
+- PR 384 (Codex, Sol, Prompt vom Chat): `erkundung/steigung-150-31/test/`, numerische Gegenprobe über 𝔽_p mit zufälligem z und T: 12 Verfahren × 5 Seeds, 1260 Vergleiche zu L1 bis L7, S2, DIM1 bis DIM3, keine Verletzung, keine Abweichung zwischen Seeds. Vom Chat selbst laufen lassen, Ausgaben zeichengleich.
+- Einordnung: Die Gegenprobe fängt grobe Fehler (Vorzeichen, falsche Räume). Nicht trivial getestet sind die Ungleichungen nur an künstlichen Verfahren mit großen Defekten, weit weg von Länge um 4,84m; s > 0 kommt nur in einem Verfahren vor.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.

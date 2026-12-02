@@ -1,0 +1,1261 @@
+Verfahren	Seed	Formel	Vergleich	Links	Op.	Rechts	Ergebnis
+3x2x5-r25-hk71	7	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x5-r25-hk71	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71	7	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	7	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	7	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x5-r25-hk71	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	7	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x5-r25-hk71	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	155	≤	155	ok
+3x2x5-r25-hk71	7	DIM1	x = v + g + 2d + 2e + h_*	5	=	5	ok
+3x2x5-r25-hk71	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71	7	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x5-r25-hk71	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	40	ok
+3x2x5-r25-hk71	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71	31	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x5-r25-hk71	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71	31	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	31	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	31	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x5-r25-hk71	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	31	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x5-r25-hk71	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	155	≤	155	ok
+3x2x5-r25-hk71	31	DIM1	x = v + g + 2d + 2e + h_*	5	=	5	ok
+3x2x5-r25-hk71	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71	31	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x5-r25-hk71	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	40	ok
+3x2x5-r25-hk71	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71	83	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x5-r25-hk71	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71	83	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	83	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	83	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x5-r25-hk71	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	83	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x5-r25-hk71	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	155	≤	155	ok
+3x2x5-r25-hk71	83	DIM1	x = v + g + 2d + 2e + h_*	5	=	5	ok
+3x2x5-r25-hk71	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71	83	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x5-r25-hk71	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	40	ok
+3x2x5-r25-hk71	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71	370	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x5-r25-hk71	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71	370	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	370	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	370	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x5-r25-hk71	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	370	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x5-r25-hk71	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	155	≤	155	ok
+3x2x5-r25-hk71	370	DIM1	x = v + g + 2d + 2e + h_*	5	=	5	ok
+3x2x5-r25-hk71	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71	370	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x5-r25-hk71	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	40	ok
+3x2x5-r25-hk71	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71	20261202	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x5-r25-hk71	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	20261202	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x5-r25-hk71	20261202	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x5-r25-hk71	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x5-r25-hk71	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	155	≤	155	ok
+3x2x5-r25-hk71	20261202	DIM1	x = v + g + 2d + 2e + h_*	5	=	5	ok
+3x2x5-r25-hk71	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x5-r25-hk71	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	40	ok
+3x2x5-r25-hk71	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Split	7	L1	dim(S ∩ L₀) = d	2	=	2	ok
+3x2x5-r25-hk71-Split	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	7	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	7	L3a	q_err ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	7	L3b	ε_λ ≤ g + 2d	0	≤	5	ok
+3x2x5-r25-hk71-Split	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Split	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Split	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	7	L7	3ε_λ ≤ 3g + 6d	0	≤	15	ok
+3x2x5-r25-hk71-Split	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	160	≤	310	ok
+3x2x5-r25-hk71-Split	7	DIM1	x = v + g + 2d + 2e + h_*	10	=	10	ok
+3x2x5-r25-hk71-Split	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Split	7	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71-Split	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	3	ok
+3x2x5-r25-hk71-Split	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	115	ok
+3x2x5-r25-hk71-Split	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Split	31	L1	dim(S ∩ L₀) = d	2	=	2	ok
+3x2x5-r25-hk71-Split	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	31	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	31	L3a	q_err ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	31	L3b	ε_λ ≤ g + 2d	0	≤	5	ok
+3x2x5-r25-hk71-Split	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Split	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Split	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	31	L7	3ε_λ ≤ 3g + 6d	0	≤	15	ok
+3x2x5-r25-hk71-Split	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	160	≤	310	ok
+3x2x5-r25-hk71-Split	31	DIM1	x = v + g + 2d + 2e + h_*	10	=	10	ok
+3x2x5-r25-hk71-Split	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Split	31	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71-Split	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	3	ok
+3x2x5-r25-hk71-Split	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	115	ok
+3x2x5-r25-hk71-Split	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Split	83	L1	dim(S ∩ L₀) = d	2	=	2	ok
+3x2x5-r25-hk71-Split	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	83	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	83	L3a	q_err ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	83	L3b	ε_λ ≤ g + 2d	0	≤	5	ok
+3x2x5-r25-hk71-Split	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Split	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Split	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	83	L7	3ε_λ ≤ 3g + 6d	0	≤	15	ok
+3x2x5-r25-hk71-Split	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	160	≤	310	ok
+3x2x5-r25-hk71-Split	83	DIM1	x = v + g + 2d + 2e + h_*	10	=	10	ok
+3x2x5-r25-hk71-Split	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Split	83	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71-Split	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	3	ok
+3x2x5-r25-hk71-Split	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	115	ok
+3x2x5-r25-hk71-Split	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Split	370	L1	dim(S ∩ L₀) = d	2	=	2	ok
+3x2x5-r25-hk71-Split	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	370	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	370	L3a	q_err ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	370	L3b	ε_λ ≤ g + 2d	0	≤	5	ok
+3x2x5-r25-hk71-Split	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Split	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Split	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	370	L7	3ε_λ ≤ 3g + 6d	0	≤	15	ok
+3x2x5-r25-hk71-Split	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	160	≤	310	ok
+3x2x5-r25-hk71-Split	370	DIM1	x = v + g + 2d + 2e + h_*	10	=	10	ok
+3x2x5-r25-hk71-Split	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Split	370	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71-Split	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	3	ok
+3x2x5-r25-hk71-Split	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	115	ok
+3x2x5-r25-hk71-Split	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Split	20261202	L1	dim(S ∩ L₀) = d	2	=	2	ok
+3x2x5-r25-hk71-Split	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	20261202	L3a	q_err ≤ 2g + 3d	0	≤	8	ok
+3x2x5-r25-hk71-Split	20261202	L3b	ε_λ ≤ g + 2d	0	≤	5	ok
+3x2x5-r25-hk71-Split	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Split	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Split	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Split	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Split	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	15	ok
+3x2x5-r25-hk71-Split	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	160	≤	310	ok
+3x2x5-r25-hk71-Split	20261202	DIM1	x = v + g + 2d + 2e + h_*	10	=	10	ok
+3x2x5-r25-hk71-Split	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Split	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x5-r25-hk71-Split	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	3	ok
+3x2x5-r25-hk71-Split	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	40	≤	115	ok
+3x2x5-r25-hk71-Split	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Split	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	7	L1	dim(S ∩ L₀) = d	9	=	9	ok
+3x2x5-r25-hk71-Redundanz	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	7	L3a	dim u(J³₀) ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	7	L3a	q_err ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	7	L3b	ε_λ ≤ g + 2d	0	≤	21	ok
+3x2x5-r25-hk71-Redundanz	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	7	L7	3ε_λ ≤ 3g + 6d	0	≤	63	ok
+3x2x5-r25-hk71-Redundanz	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	455	≤	1085	ok
+3x2x5-r25-hk71-Redundanz	7	DIM1	x = v + g + 2d + 2e + h_*	35	=	35	ok
+3x2x5-r25-hk71-Redundanz	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	7	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	7	P2	dim P(c_λ K′) ≤ g + d	3	≤	12	ok
+3x2x5-r25-hk71-Redundanz	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	115	≤	430	ok
+3x2x5-r25-hk71-Redundanz	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	31	L1	dim(S ∩ L₀) = d	9	=	9	ok
+3x2x5-r25-hk71-Redundanz	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	31	L3a	dim u(J³₀) ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	31	L3a	q_err ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	31	L3b	ε_λ ≤ g + 2d	0	≤	21	ok
+3x2x5-r25-hk71-Redundanz	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	31	L7	3ε_λ ≤ 3g + 6d	0	≤	63	ok
+3x2x5-r25-hk71-Redundanz	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	455	≤	1085	ok
+3x2x5-r25-hk71-Redundanz	31	DIM1	x = v + g + 2d + 2e + h_*	35	=	35	ok
+3x2x5-r25-hk71-Redundanz	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	31	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	31	P2	dim P(c_λ K′) ≤ g + d	3	≤	12	ok
+3x2x5-r25-hk71-Redundanz	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	115	≤	430	ok
+3x2x5-r25-hk71-Redundanz	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	83	L1	dim(S ∩ L₀) = d	9	=	9	ok
+3x2x5-r25-hk71-Redundanz	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	83	L3a	dim u(J³₀) ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	83	L3a	q_err ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	83	L3b	ε_λ ≤ g + 2d	0	≤	21	ok
+3x2x5-r25-hk71-Redundanz	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	83	L7	3ε_λ ≤ 3g + 6d	0	≤	63	ok
+3x2x5-r25-hk71-Redundanz	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	455	≤	1085	ok
+3x2x5-r25-hk71-Redundanz	83	DIM1	x = v + g + 2d + 2e + h_*	35	=	35	ok
+3x2x5-r25-hk71-Redundanz	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	83	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	83	P2	dim P(c_λ K′) ≤ g + d	3	≤	12	ok
+3x2x5-r25-hk71-Redundanz	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	115	≤	430	ok
+3x2x5-r25-hk71-Redundanz	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	370	L1	dim(S ∩ L₀) = d	9	=	9	ok
+3x2x5-r25-hk71-Redundanz	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	370	L3a	dim u(J³₀) ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	370	L3a	q_err ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	370	L3b	ε_λ ≤ g + 2d	0	≤	21	ok
+3x2x5-r25-hk71-Redundanz	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	370	L7	3ε_λ ≤ 3g + 6d	0	≤	63	ok
+3x2x5-r25-hk71-Redundanz	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	455	≤	1085	ok
+3x2x5-r25-hk71-Redundanz	370	DIM1	x = v + g + 2d + 2e + h_*	35	=	35	ok
+3x2x5-r25-hk71-Redundanz	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	370	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	370	P2	dim P(c_λ K′) ≤ g + d	3	≤	12	ok
+3x2x5-r25-hk71-Redundanz	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	115	≤	430	ok
+3x2x5-r25-hk71-Redundanz	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	L1	dim(S ∩ L₀) = d	9	=	9	ok
+3x2x5-r25-hk71-Redundanz	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	20261202	L3a	q_err ≤ 2g + 3d	2	≤	33	ok
+3x2x5-r25-hk71-Redundanz	20261202	L3b	ε_λ ≤ g + 2d	0	≤	21	ok
+3x2x5-r25-hk71-Redundanz	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	63	ok
+3x2x5-r25-hk71-Redundanz	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	455	≤	1085	ok
+3x2x5-r25-hk71-Redundanz	20261202	DIM1	x = v + g + 2d + 2e + h_*	35	=	35	ok
+3x2x5-r25-hk71-Redundanz	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	P2	dim P(c_λ K′) ≤ g + d	3	≤	12	ok
+3x2x5-r25-hk71-Redundanz	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	115	≤	430	ok
+3x2x5-r25-hk71-Redundanz	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x5-r25-hk71-Redundanz	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x6-r30-hk71	7	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x6-r30-hk71	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x6-r30-hk71	7	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	7	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	7	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x6-r30-hk71	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x6-r30-hk71	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x6-r30-hk71	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x6-r30-hk71	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	7	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x6-r30-hk71	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	186	≤	186	ok
+3x2x6-r30-hk71	7	DIM1	x = v + g + 2d + 2e + h_*	6	=	6	ok
+3x2x6-r30-hk71	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x6-r30-hk71	7	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x6-r30-hk71	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x6-r30-hk71	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	48	≤	48	ok
+3x2x6-r30-hk71	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x6-r30-hk71	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x6-r30-hk71	31	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x6-r30-hk71	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x6-r30-hk71	31	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	31	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	31	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x6-r30-hk71	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x6-r30-hk71	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x6-r30-hk71	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x6-r30-hk71	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	31	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x6-r30-hk71	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	186	≤	186	ok
+3x2x6-r30-hk71	31	DIM1	x = v + g + 2d + 2e + h_*	6	=	6	ok
+3x2x6-r30-hk71	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x6-r30-hk71	31	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x6-r30-hk71	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x6-r30-hk71	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	48	≤	48	ok
+3x2x6-r30-hk71	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x6-r30-hk71	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x6-r30-hk71	83	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x6-r30-hk71	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x6-r30-hk71	83	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	83	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	83	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x6-r30-hk71	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x6-r30-hk71	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x6-r30-hk71	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x6-r30-hk71	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	83	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x6-r30-hk71	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	186	≤	186	ok
+3x2x6-r30-hk71	83	DIM1	x = v + g + 2d + 2e + h_*	6	=	6	ok
+3x2x6-r30-hk71	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x6-r30-hk71	83	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x6-r30-hk71	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x6-r30-hk71	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	48	≤	48	ok
+3x2x6-r30-hk71	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x6-r30-hk71	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x6-r30-hk71	370	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x6-r30-hk71	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x6-r30-hk71	370	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	370	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	370	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x6-r30-hk71	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x6-r30-hk71	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x6-r30-hk71	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x6-r30-hk71	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	370	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x6-r30-hk71	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	186	≤	186	ok
+3x2x6-r30-hk71	370	DIM1	x = v + g + 2d + 2e + h_*	6	=	6	ok
+3x2x6-r30-hk71	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x6-r30-hk71	370	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x6-r30-hk71	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x6-r30-hk71	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	48	≤	48	ok
+3x2x6-r30-hk71	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x6-r30-hk71	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x6-r30-hk71	20261202	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x6-r30-hk71	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x6-r30-hk71	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	20261202	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x6-r30-hk71	20261202	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x6-r30-hk71	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x6-r30-hk71	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x6-r30-hk71	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x6-r30-hk71	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x6-r30-hk71	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x6-r30-hk71	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x6-r30-hk71	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	186	≤	186	ok
+3x2x6-r30-hk71	20261202	DIM1	x = v + g + 2d + 2e + h_*	6	=	6	ok
+3x2x6-r30-hk71	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x6-r30-hk71	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+3x2x6-r30-hk71	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x6-r30-hk71	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	48	≤	48	ok
+3x2x6-r30-hk71	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x6-r30-hk71	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x7-r35-hk71	7	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x7-r35-hk71	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x7-r35-hk71	7	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	7	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	7	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x7-r35-hk71	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x7-r35-hk71	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x7-r35-hk71	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x7-r35-hk71	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	7	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x7-r35-hk71	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	217	≤	217	ok
+3x2x7-r35-hk71	7	DIM1	x = v + g + 2d + 2e + h_*	7	=	7	ok
+3x2x7-r35-hk71	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x7-r35-hk71	7	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x7-r35-hk71	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x7-r35-hk71	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	56	≤	56	ok
+3x2x7-r35-hk71	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x7-r35-hk71	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x7-r35-hk71	31	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x7-r35-hk71	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x7-r35-hk71	31	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	31	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	31	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x7-r35-hk71	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x7-r35-hk71	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x7-r35-hk71	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x7-r35-hk71	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	31	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x7-r35-hk71	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	217	≤	217	ok
+3x2x7-r35-hk71	31	DIM1	x = v + g + 2d + 2e + h_*	7	=	7	ok
+3x2x7-r35-hk71	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x7-r35-hk71	31	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x7-r35-hk71	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x7-r35-hk71	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	56	≤	56	ok
+3x2x7-r35-hk71	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x7-r35-hk71	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x7-r35-hk71	83	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x7-r35-hk71	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x7-r35-hk71	83	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	83	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	83	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x7-r35-hk71	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x7-r35-hk71	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x7-r35-hk71	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x7-r35-hk71	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	83	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x7-r35-hk71	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	217	≤	217	ok
+3x2x7-r35-hk71	83	DIM1	x = v + g + 2d + 2e + h_*	7	=	7	ok
+3x2x7-r35-hk71	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x7-r35-hk71	83	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x7-r35-hk71	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x7-r35-hk71	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	56	≤	56	ok
+3x2x7-r35-hk71	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x7-r35-hk71	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x7-r35-hk71	370	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x7-r35-hk71	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x7-r35-hk71	370	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	370	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	370	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x7-r35-hk71	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x7-r35-hk71	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x7-r35-hk71	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x7-r35-hk71	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	370	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x7-r35-hk71	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	217	≤	217	ok
+3x2x7-r35-hk71	370	DIM1	x = v + g + 2d + 2e + h_*	7	=	7	ok
+3x2x7-r35-hk71	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x7-r35-hk71	370	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x7-r35-hk71	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x7-r35-hk71	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	56	≤	56	ok
+3x2x7-r35-hk71	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x7-r35-hk71	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x7-r35-hk71	20261202	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x7-r35-hk71	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x7-r35-hk71	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	20261202	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x7-r35-hk71	20261202	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x7-r35-hk71	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x7-r35-hk71	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x7-r35-hk71	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x7-r35-hk71	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x7-r35-hk71	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x7-r35-hk71	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x7-r35-hk71	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	217	≤	217	ok
+3x2x7-r35-hk71	20261202	DIM1	x = v + g + 2d + 2e + h_*	7	=	7	ok
+3x2x7-r35-hk71	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x7-r35-hk71	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x7-r35-hk71	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x7-r35-hk71	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	56	≤	56	ok
+3x2x7-r35-hk71	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x7-r35-hk71	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x8-r40-hk71	7	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x8-r40-hk71	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x8-r40-hk71	7	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	7	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	7	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x8-r40-hk71	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x8-r40-hk71	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x8-r40-hk71	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x8-r40-hk71	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	7	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x8-r40-hk71	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	248	≤	248	ok
+3x2x8-r40-hk71	7	DIM1	x = v + g + 2d + 2e + h_*	8	=	8	ok
+3x2x8-r40-hk71	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x8-r40-hk71	7	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x8-r40-hk71	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x8-r40-hk71	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	64	≤	64	ok
+3x2x8-r40-hk71	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x8-r40-hk71	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x8-r40-hk71	31	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x8-r40-hk71	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x8-r40-hk71	31	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	31	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	31	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x8-r40-hk71	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x8-r40-hk71	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x8-r40-hk71	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x8-r40-hk71	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	31	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x8-r40-hk71	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	248	≤	248	ok
+3x2x8-r40-hk71	31	DIM1	x = v + g + 2d + 2e + h_*	8	=	8	ok
+3x2x8-r40-hk71	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x8-r40-hk71	31	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x8-r40-hk71	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x8-r40-hk71	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	64	≤	64	ok
+3x2x8-r40-hk71	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x8-r40-hk71	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x8-r40-hk71	83	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x8-r40-hk71	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x8-r40-hk71	83	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	83	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	83	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x8-r40-hk71	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x8-r40-hk71	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x8-r40-hk71	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x8-r40-hk71	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	83	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x8-r40-hk71	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	248	≤	248	ok
+3x2x8-r40-hk71	83	DIM1	x = v + g + 2d + 2e + h_*	8	=	8	ok
+3x2x8-r40-hk71	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x8-r40-hk71	83	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x8-r40-hk71	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x8-r40-hk71	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	64	≤	64	ok
+3x2x8-r40-hk71	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x8-r40-hk71	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x8-r40-hk71	370	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x8-r40-hk71	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x8-r40-hk71	370	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	370	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	370	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x8-r40-hk71	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x8-r40-hk71	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x8-r40-hk71	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x8-r40-hk71	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	370	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x8-r40-hk71	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	248	≤	248	ok
+3x2x8-r40-hk71	370	DIM1	x = v + g + 2d + 2e + h_*	8	=	8	ok
+3x2x8-r40-hk71	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x8-r40-hk71	370	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x8-r40-hk71	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x8-r40-hk71	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	64	≤	64	ok
+3x2x8-r40-hk71	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x8-r40-hk71	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+3x2x8-r40-hk71	20261202	L1	dim(S ∩ L₀) = d	0	=	0	ok
+3x2x8-r40-hk71	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+3x2x8-r40-hk71	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	20261202	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+3x2x8-r40-hk71	20261202	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+3x2x8-r40-hk71	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+3x2x8-r40-hk71	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+3x2x8-r40-hk71	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+3x2x8-r40-hk71	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+3x2x8-r40-hk71	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+3x2x8-r40-hk71	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+3x2x8-r40-hk71	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	248	≤	248	ok
+3x2x8-r40-hk71	20261202	DIM1	x = v + g + 2d + 2e + h_*	8	=	8	ok
+3x2x8-r40-hk71	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+3x2x8-r40-hk71	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	5	=	5	ok
+3x2x8-r40-hk71	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+3x2x8-r40-hk71	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	64	≤	64	ok
+3x2x8-r40-hk71	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+3x2x8-r40-hk71	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m3	7	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m3	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m3	7	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	7	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	7	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m3	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m3	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m3	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m3	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m3	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m3	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m3	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m3	7	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m3	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	558	≤	558	ok
+Naiv-m3	7	DIM1	x = v + g + 2d + 2e + h_*	18	=	18	ok
+Naiv-m3	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m3	7	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m3	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m3	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	144	≤	144	ok
+Naiv-m3	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m3	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m3	31	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m3	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m3	31	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	31	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	31	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m3	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m3	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m3	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m3	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m3	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m3	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m3	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m3	31	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m3	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	558	≤	558	ok
+Naiv-m3	31	DIM1	x = v + g + 2d + 2e + h_*	18	=	18	ok
+Naiv-m3	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m3	31	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m3	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m3	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	144	≤	144	ok
+Naiv-m3	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m3	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m3	83	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m3	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m3	83	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	83	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	83	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m3	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m3	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m3	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m3	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m3	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m3	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m3	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m3	83	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m3	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	558	≤	558	ok
+Naiv-m3	83	DIM1	x = v + g + 2d + 2e + h_*	18	=	18	ok
+Naiv-m3	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m3	83	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m3	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m3	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	144	≤	144	ok
+Naiv-m3	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m3	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m3	370	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m3	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m3	370	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	370	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	370	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m3	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m3	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m3	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m3	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m3	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m3	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m3	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m3	370	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m3	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	558	≤	558	ok
+Naiv-m3	370	DIM1	x = v + g + 2d + 2e + h_*	18	=	18	ok
+Naiv-m3	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m3	370	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m3	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m3	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	144	≤	144	ok
+Naiv-m3	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m3	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m3	20261202	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m3	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m3	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	20261202	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m3	20261202	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m3	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m3	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m3	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m3	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m3	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m3	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m3	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m3	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m3	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	558	≤	558	ok
+Naiv-m3	20261202	DIM1	x = v + g + 2d + 2e + h_*	18	=	18	ok
+Naiv-m3	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m3	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m3	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m3	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	144	≤	144	ok
+Naiv-m3	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m3	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m4	7	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m4	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m4	7	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	7	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	7	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m4	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m4	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m4	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m4	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m4	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m4	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m4	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m4	7	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m4	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	744	≤	744	ok
+Naiv-m4	7	DIM1	x = v + g + 2d + 2e + h_*	24	=	24	ok
+Naiv-m4	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m4	7	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m4	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m4	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	192	≤	192	ok
+Naiv-m4	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m4	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m4	31	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m4	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m4	31	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	31	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	31	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m4	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m4	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m4	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m4	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m4	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m4	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m4	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m4	31	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m4	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	744	≤	744	ok
+Naiv-m4	31	DIM1	x = v + g + 2d + 2e + h_*	24	=	24	ok
+Naiv-m4	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m4	31	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m4	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m4	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	192	≤	192	ok
+Naiv-m4	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m4	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m4	83	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m4	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m4	83	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	83	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	83	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m4	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m4	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m4	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m4	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m4	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m4	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m4	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m4	83	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m4	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	744	≤	744	ok
+Naiv-m4	83	DIM1	x = v + g + 2d + 2e + h_*	24	=	24	ok
+Naiv-m4	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m4	83	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m4	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m4	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	192	≤	192	ok
+Naiv-m4	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m4	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m4	370	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m4	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m4	370	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	370	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	370	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m4	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m4	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m4	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m4	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m4	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m4	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m4	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m4	370	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m4	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	744	≤	744	ok
+Naiv-m4	370	DIM1	x = v + g + 2d + 2e + h_*	24	=	24	ok
+Naiv-m4	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m4	370	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m4	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m4	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	192	≤	192	ok
+Naiv-m4	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m4	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m4	20261202	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m4	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m4	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	20261202	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m4	20261202	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m4	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m4	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m4	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m4	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m4	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m4	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m4	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m4	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m4	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	744	≤	744	ok
+Naiv-m4	20261202	DIM1	x = v + g + 2d + 2e + h_*	24	=	24	ok
+Naiv-m4	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m4	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m4	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m4	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	192	≤	192	ok
+Naiv-m4	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m4	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m5	7	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m5	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m5	7	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	7	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	7	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m5	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m5	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m5	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m5	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m5	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m5	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m5	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m5	7	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m5	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	930	≤	930	ok
+Naiv-m5	7	DIM1	x = v + g + 2d + 2e + h_*	30	=	30	ok
+Naiv-m5	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m5	7	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m5	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m5	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	240	≤	240	ok
+Naiv-m5	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m5	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m5	31	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m5	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m5	31	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	31	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	31	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m5	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m5	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m5	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m5	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m5	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m5	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m5	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m5	31	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m5	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	930	≤	930	ok
+Naiv-m5	31	DIM1	x = v + g + 2d + 2e + h_*	30	=	30	ok
+Naiv-m5	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m5	31	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m5	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m5	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	240	≤	240	ok
+Naiv-m5	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m5	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m5	83	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m5	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m5	83	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	83	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	83	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m5	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m5	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m5	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m5	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m5	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m5	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m5	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m5	83	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m5	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	930	≤	930	ok
+Naiv-m5	83	DIM1	x = v + g + 2d + 2e + h_*	30	=	30	ok
+Naiv-m5	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m5	83	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m5	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m5	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	240	≤	240	ok
+Naiv-m5	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m5	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m5	370	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m5	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m5	370	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	370	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	370	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m5	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m5	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m5	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m5	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m5	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m5	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m5	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m5	370	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m5	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	930	≤	930	ok
+Naiv-m5	370	DIM1	x = v + g + 2d + 2e + h_*	30	=	30	ok
+Naiv-m5	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m5	370	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m5	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m5	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	240	≤	240	ok
+Naiv-m5	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m5	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m5	20261202	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m5	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m5	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	20261202	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m5	20261202	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m5	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m5	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m5	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m5	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m5	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m5	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m5	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m5	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m5	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	930	≤	930	ok
+Naiv-m5	20261202	DIM1	x = v + g + 2d + 2e + h_*	30	=	30	ok
+Naiv-m5	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m5	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m5	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m5	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	240	≤	240	ok
+Naiv-m5	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m5	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m6	7	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m6	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m6	7	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	7	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	7	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m6	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m6	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m6	7	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m6	7	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m6	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m6	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m6	7	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m6	7	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m6	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	1116	≤	1116	ok
+Naiv-m6	7	DIM1	x = v + g + 2d + 2e + h_*	36	=	36	ok
+Naiv-m6	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m6	7	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m6	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m6	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	288	≤	288	ok
+Naiv-m6	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m6	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m6	31	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m6	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m6	31	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	31	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	31	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m6	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m6	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m6	31	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m6	31	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m6	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m6	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m6	31	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m6	31	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m6	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	1116	≤	1116	ok
+Naiv-m6	31	DIM1	x = v + g + 2d + 2e + h_*	36	=	36	ok
+Naiv-m6	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m6	31	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m6	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m6	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	288	≤	288	ok
+Naiv-m6	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m6	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m6	83	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m6	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m6	83	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	83	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	83	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m6	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m6	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m6	83	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m6	83	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m6	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m6	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m6	83	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m6	83	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m6	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	1116	≤	1116	ok
+Naiv-m6	83	DIM1	x = v + g + 2d + 2e + h_*	36	=	36	ok
+Naiv-m6	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m6	83	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m6	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m6	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	288	≤	288	ok
+Naiv-m6	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m6	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m6	370	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m6	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m6	370	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	370	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	370	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m6	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m6	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m6	370	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m6	370	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m6	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m6	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m6	370	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m6	370	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m6	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	1116	≤	1116	ok
+Naiv-m6	370	DIM1	x = v + g + 2d + 2e + h_*	36	=	36	ok
+Naiv-m6	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m6	370	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m6	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m6	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	288	≤	288	ok
+Naiv-m6	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m6	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Naiv-m6	20261202	L1	dim(S ∩ L₀) = d	0	=	0	ok
+Naiv-m6	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Naiv-m6	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	20261202	L3a	q_err ≤ 2g + 3d	0	≤	0	ok
+Naiv-m6	20261202	L3b	ε_λ ≤ g + 2d	0	≤	0	ok
+Naiv-m6	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Naiv-m6	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Naiv-m6	20261202	L5	b_e + r_e = rk F_λ|H	0	=	0	ok
+Naiv-m6	20261202	L5	rk F_λ|H ≤ 2ε_λ	0	≤	0	ok
+Naiv-m6	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	0	ok
+Naiv-m6	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	0	≤	0	ok
+Naiv-m6	20261202	L7	s ≤ 3ε_λ	0	≤	0	ok
+Naiv-m6	20261202	L7	3ε_λ ≤ 3g + 6d	0	≤	0	ok
+Naiv-m6	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	1116	≤	1116	ok
+Naiv-m6	20261202	DIM1	x = v + g + 2d + 2e + h_*	36	=	36	ok
+Naiv-m6	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Naiv-m6	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	0	=	0	ok
+Naiv-m6	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	0	ok
+Naiv-m6	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	288	≤	288	ok
+Naiv-m6	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Naiv-m6	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Auswertung-quadratisch	7	L1	dim(S ∩ L₀) = d	46	=	46	ok
+Auswertung-quadratisch	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-quadratisch	7	L3a	dim u(J³₀) ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	7	L3a	q_err ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	7	L3b	ε_λ ≤ g + 2d	3	≤	168	ok
+Auswertung-quadratisch	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	7	L5	b_e + r_e = rk F_λ|H	3	=	3	ok
+Auswertung-quadratisch	7	L5	rk F_λ|H ≤ 2ε_λ	3	≤	6	ok
+Auswertung-quadratisch	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	2	≤	4	ok
+Auswertung-quadratisch	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	4	≤	4	ok
+Auswertung-quadratisch	7	L7	s ≤ 3ε_λ	1	≤	9	ok
+Auswertung-quadratisch	7	L7	3ε_λ ≤ 3g + 6d	9	≤	504	ok
+Auswertung-quadratisch	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	8858	≤	13888	ok
+Auswertung-quadratisch	7	DIM1	x = v + g + 2d + 2e + h_*	448	=	448	ok
+Auswertung-quadratisch	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	5	=	5	ok
+Auswertung-quadratisch	7	DIM3	5n = 3m − 3x + 5(g + d + e)	15	=	15	ok
+Auswertung-quadratisch	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	122	ok
+Auswertung-quadratisch	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	2139	≤	4654	ok
+Auswertung-quadratisch	7	Rang	max_i rk(u_i|H_e) ≤ r_e	1	≤	1	ok
+Auswertung-quadratisch	7	Koszul	rk(c₁W + c₂W) = 2 dim W	2	=	2	ok
+Auswertung-quadratisch	31	L1	dim(S ∩ L₀) = d	46	=	46	ok
+Auswertung-quadratisch	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-quadratisch	31	L3a	dim u(J³₀) ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	31	L3a	q_err ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	31	L3b	ε_λ ≤ g + 2d	3	≤	168	ok
+Auswertung-quadratisch	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	31	L5	b_e + r_e = rk F_λ|H	3	=	3	ok
+Auswertung-quadratisch	31	L5	rk F_λ|H ≤ 2ε_λ	3	≤	6	ok
+Auswertung-quadratisch	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	2	≤	4	ok
+Auswertung-quadratisch	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	4	≤	4	ok
+Auswertung-quadratisch	31	L7	s ≤ 3ε_λ	1	≤	9	ok
+Auswertung-quadratisch	31	L7	3ε_λ ≤ 3g + 6d	9	≤	504	ok
+Auswertung-quadratisch	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	8858	≤	13888	ok
+Auswertung-quadratisch	31	DIM1	x = v + g + 2d + 2e + h_*	448	=	448	ok
+Auswertung-quadratisch	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	5	=	5	ok
+Auswertung-quadratisch	31	DIM3	5n = 3m − 3x + 5(g + d + e)	15	=	15	ok
+Auswertung-quadratisch	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	122	ok
+Auswertung-quadratisch	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	2139	≤	4654	ok
+Auswertung-quadratisch	31	Rang	max_i rk(u_i|H_e) ≤ r_e	1	≤	1	ok
+Auswertung-quadratisch	31	Koszul	rk(c₁W + c₂W) = 2 dim W	2	=	2	ok
+Auswertung-quadratisch	83	L1	dim(S ∩ L₀) = d	46	=	46	ok
+Auswertung-quadratisch	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-quadratisch	83	L3a	dim u(J³₀) ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	83	L3a	q_err ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	83	L3b	ε_λ ≤ g + 2d	3	≤	168	ok
+Auswertung-quadratisch	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	83	L5	b_e + r_e = rk F_λ|H	3	=	3	ok
+Auswertung-quadratisch	83	L5	rk F_λ|H ≤ 2ε_λ	3	≤	6	ok
+Auswertung-quadratisch	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	2	≤	4	ok
+Auswertung-quadratisch	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	4	≤	4	ok
+Auswertung-quadratisch	83	L7	s ≤ 3ε_λ	1	≤	9	ok
+Auswertung-quadratisch	83	L7	3ε_λ ≤ 3g + 6d	9	≤	504	ok
+Auswertung-quadratisch	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	8858	≤	13888	ok
+Auswertung-quadratisch	83	DIM1	x = v + g + 2d + 2e + h_*	448	=	448	ok
+Auswertung-quadratisch	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	5	=	5	ok
+Auswertung-quadratisch	83	DIM3	5n = 3m − 3x + 5(g + d + e)	15	=	15	ok
+Auswertung-quadratisch	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	122	ok
+Auswertung-quadratisch	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	2139	≤	4654	ok
+Auswertung-quadratisch	83	Rang	max_i rk(u_i|H_e) ≤ r_e	1	≤	1	ok
+Auswertung-quadratisch	83	Koszul	rk(c₁W + c₂W) = 2 dim W	2	=	2	ok
+Auswertung-quadratisch	370	L1	dim(S ∩ L₀) = d	46	=	46	ok
+Auswertung-quadratisch	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-quadratisch	370	L3a	dim u(J³₀) ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	370	L3a	q_err ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	370	L3b	ε_λ ≤ g + 2d	3	≤	168	ok
+Auswertung-quadratisch	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	370	L5	b_e + r_e = rk F_λ|H	3	=	3	ok
+Auswertung-quadratisch	370	L5	rk F_λ|H ≤ 2ε_λ	3	≤	6	ok
+Auswertung-quadratisch	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	2	≤	4	ok
+Auswertung-quadratisch	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	4	≤	4	ok
+Auswertung-quadratisch	370	L7	s ≤ 3ε_λ	1	≤	9	ok
+Auswertung-quadratisch	370	L7	3ε_λ ≤ 3g + 6d	9	≤	504	ok
+Auswertung-quadratisch	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	8858	≤	13888	ok
+Auswertung-quadratisch	370	DIM1	x = v + g + 2d + 2e + h_*	448	=	448	ok
+Auswertung-quadratisch	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	5	=	5	ok
+Auswertung-quadratisch	370	DIM3	5n = 3m − 3x + 5(g + d + e)	15	=	15	ok
+Auswertung-quadratisch	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	122	ok
+Auswertung-quadratisch	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	2139	≤	4654	ok
+Auswertung-quadratisch	370	Rang	max_i rk(u_i|H_e) ≤ r_e	1	≤	1	ok
+Auswertung-quadratisch	370	Koszul	rk(c₁W + c₂W) = 2 dim W	2	=	2	ok
+Auswertung-quadratisch	20261202	L1	dim(S ∩ L₀) = d	46	=	46	ok
+Auswertung-quadratisch	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-quadratisch	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	20261202	L3a	q_err ≤ 2g + 3d	8	≤	290	ok
+Auswertung-quadratisch	20261202	L3b	ε_λ ≤ g + 2d	3	≤	168	ok
+Auswertung-quadratisch	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-quadratisch	20261202	L5	b_e + r_e = rk F_λ|H	3	=	3	ok
+Auswertung-quadratisch	20261202	L5	rk F_λ|H ≤ 2ε_λ	3	≤	6	ok
+Auswertung-quadratisch	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	2	≤	4	ok
+Auswertung-quadratisch	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	4	≤	4	ok
+Auswertung-quadratisch	20261202	L7	s ≤ 3ε_λ	1	≤	9	ok
+Auswertung-quadratisch	20261202	L7	3ε_λ ≤ 3g + 6d	9	≤	504	ok
+Auswertung-quadratisch	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	8858	≤	13888	ok
+Auswertung-quadratisch	20261202	DIM1	x = v + g + 2d + 2e + h_*	448	=	448	ok
+Auswertung-quadratisch	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	5	=	5	ok
+Auswertung-quadratisch	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	15	=	15	ok
+Auswertung-quadratisch	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	122	ok
+Auswertung-quadratisch	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	2139	≤	4654	ok
+Auswertung-quadratisch	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	1	≤	1	ok
+Auswertung-quadratisch	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	2	=	2	ok
+Auswertung-Zweitfehler	7	L1	dim(S ∩ L₀) = d	21	=	21	ok
+Auswertung-Zweitfehler	7	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-Zweitfehler	7	L3a	dim u(J³₀) ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	7	L3a	q_err ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	7	L3b	ε_λ ≤ g + 2d	1	≤	78	ok
+Auswertung-Zweitfehler	7	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	7	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	7	L5	b_e + r_e = rk F_λ|H	2	=	2	ok
+Auswertung-Zweitfehler	7	L5	rk F_λ|H ≤ 2ε_λ	2	≤	2	ok
+Auswertung-Zweitfehler	7	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	2	ok
+Auswertung-Zweitfehler	7	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	2	≤	2	ok
+Auswertung-Zweitfehler	7	L7	s ≤ 3ε_λ	0	≤	3	ok
+Auswertung-Zweitfehler	7	L7	3ε_λ ≤ 3g + 6d	3	≤	234	ok
+Auswertung-Zweitfehler	7	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	3984	≤	6324	ok
+Auswertung-Zweitfehler	7	DIM1	x = v + g + 2d + 2e + h_*	204	=	204	ok
+Auswertung-Zweitfehler	7	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Auswertung-Zweitfehler	7	DIM3	5n = 3m − 3x + 5(g + d + e)	10	=	10	ok
+Auswertung-Zweitfehler	7	P2	dim P(c_λ K′) ≤ g + d	0	≤	57	ok
+Auswertung-Zweitfehler	7	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	957	≤	2127	ok
+Auswertung-Zweitfehler	7	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Auswertung-Zweitfehler	7	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Auswertung-Zweitfehler	31	L1	dim(S ∩ L₀) = d	21	=	21	ok
+Auswertung-Zweitfehler	31	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-Zweitfehler	31	L3a	dim u(J³₀) ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	31	L3a	q_err ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	31	L3b	ε_λ ≤ g + 2d	1	≤	78	ok
+Auswertung-Zweitfehler	31	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	31	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	31	L5	b_e + r_e = rk F_λ|H	2	=	2	ok
+Auswertung-Zweitfehler	31	L5	rk F_λ|H ≤ 2ε_λ	2	≤	2	ok
+Auswertung-Zweitfehler	31	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	2	ok
+Auswertung-Zweitfehler	31	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	2	≤	2	ok
+Auswertung-Zweitfehler	31	L7	s ≤ 3ε_λ	0	≤	3	ok
+Auswertung-Zweitfehler	31	L7	3ε_λ ≤ 3g + 6d	3	≤	234	ok
+Auswertung-Zweitfehler	31	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	3984	≤	6324	ok
+Auswertung-Zweitfehler	31	DIM1	x = v + g + 2d + 2e + h_*	204	=	204	ok
+Auswertung-Zweitfehler	31	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Auswertung-Zweitfehler	31	DIM3	5n = 3m − 3x + 5(g + d + e)	10	=	10	ok
+Auswertung-Zweitfehler	31	P2	dim P(c_λ K′) ≤ g + d	0	≤	57	ok
+Auswertung-Zweitfehler	31	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	957	≤	2127	ok
+Auswertung-Zweitfehler	31	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Auswertung-Zweitfehler	31	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Auswertung-Zweitfehler	83	L1	dim(S ∩ L₀) = d	21	=	21	ok
+Auswertung-Zweitfehler	83	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-Zweitfehler	83	L3a	dim u(J³₀) ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	83	L3a	q_err ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	83	L3b	ε_λ ≤ g + 2d	1	≤	78	ok
+Auswertung-Zweitfehler	83	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	83	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	83	L5	b_e + r_e = rk F_λ|H	2	=	2	ok
+Auswertung-Zweitfehler	83	L5	rk F_λ|H ≤ 2ε_λ	2	≤	2	ok
+Auswertung-Zweitfehler	83	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	2	ok
+Auswertung-Zweitfehler	83	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	2	≤	2	ok
+Auswertung-Zweitfehler	83	L7	s ≤ 3ε_λ	0	≤	3	ok
+Auswertung-Zweitfehler	83	L7	3ε_λ ≤ 3g + 6d	3	≤	234	ok
+Auswertung-Zweitfehler	83	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	3984	≤	6324	ok
+Auswertung-Zweitfehler	83	DIM1	x = v + g + 2d + 2e + h_*	204	=	204	ok
+Auswertung-Zweitfehler	83	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Auswertung-Zweitfehler	83	DIM3	5n = 3m − 3x + 5(g + d + e)	10	=	10	ok
+Auswertung-Zweitfehler	83	P2	dim P(c_λ K′) ≤ g + d	0	≤	57	ok
+Auswertung-Zweitfehler	83	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	957	≤	2127	ok
+Auswertung-Zweitfehler	83	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Auswertung-Zweitfehler	83	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Auswertung-Zweitfehler	370	L1	dim(S ∩ L₀) = d	21	=	21	ok
+Auswertung-Zweitfehler	370	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-Zweitfehler	370	L3a	dim u(J³₀) ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	370	L3a	q_err ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	370	L3b	ε_λ ≤ g + 2d	1	≤	78	ok
+Auswertung-Zweitfehler	370	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	370	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	370	L5	b_e + r_e = rk F_λ|H	2	=	2	ok
+Auswertung-Zweitfehler	370	L5	rk F_λ|H ≤ 2ε_λ	2	≤	2	ok
+Auswertung-Zweitfehler	370	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	2	ok
+Auswertung-Zweitfehler	370	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	2	≤	2	ok
+Auswertung-Zweitfehler	370	L7	s ≤ 3ε_λ	0	≤	3	ok
+Auswertung-Zweitfehler	370	L7	3ε_λ ≤ 3g + 6d	3	≤	234	ok
+Auswertung-Zweitfehler	370	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	3984	≤	6324	ok
+Auswertung-Zweitfehler	370	DIM1	x = v + g + 2d + 2e + h_*	204	=	204	ok
+Auswertung-Zweitfehler	370	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Auswertung-Zweitfehler	370	DIM3	5n = 3m − 3x + 5(g + d + e)	10	=	10	ok
+Auswertung-Zweitfehler	370	P2	dim P(c_λ K′) ≤ g + d	0	≤	57	ok
+Auswertung-Zweitfehler	370	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	957	≤	2127	ok
+Auswertung-Zweitfehler	370	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Auswertung-Zweitfehler	370	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
+Auswertung-Zweitfehler	20261202	L1	dim(S ∩ L₀) = d	21	=	21	ok
+Auswertung-Zweitfehler	20261202	L2	rk(u(J³₀) mod S) = 0	0	=	0	ok
+Auswertung-Zweitfehler	20261202	L3a	dim u(J³₀) ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	20261202	L3a	q_err ≤ 2g + 3d	3	≤	135	ok
+Auswertung-Zweitfehler	20261202	L3b	ε_λ ≤ g + 2d	1	≤	78	ok
+Auswertung-Zweitfehler	20261202	L4	rk(Q(ker u) mod (E_all ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	20261202	L4	rk(w_λ(ker u_λ) mod (E_λ ∩ U)) = 0	0	=	0	ok
+Auswertung-Zweitfehler	20261202	L5	b_e + r_e = rk F_λ|H	2	=	2	ok
+Auswertung-Zweitfehler	20261202	L5	rk F_λ|H ≤ 2ε_λ	2	≤	2	ok
+Auswertung-Zweitfehler	20261202	L6	2 dim(V₀ ∩ H_e) ≤ b_e + dim E_e	0	≤	2	ok
+Auswertung-Zweitfehler	20261202	L6	b_e + dim E_e ≤ b_e + min(d, 2r_e)	2	≤	2	ok
+Auswertung-Zweitfehler	20261202	L7	s ≤ 3ε_λ	0	≤	3	ok
+Auswertung-Zweitfehler	20261202	L7	3ε_λ ≤ 3g + 6d	3	≤	234	ok
+Auswertung-Zweitfehler	20261202	S2	6m + 15v + 60e + 25h_* + 5g ≤ 31x	3984	≤	6324	ok
+Auswertung-Zweitfehler	20261202	DIM1	x = v + g + 2d + 2e + h_*	204	=	204	ok
+Auswertung-Zweitfehler	20261202	DIM2	5s = 3m − 8x + 10g + 15d + 15e + 5h_*	0	=	0	ok
+Auswertung-Zweitfehler	20261202	DIM3	5n = 3m − 3x + 5(g + d + e)	10	=	10	ok
+Auswertung-Zweitfehler	20261202	P2	dim P(c_λ K′) ≤ g + d	0	≤	57	ok
+Auswertung-Zweitfehler	20261202	S1	3m + 15e + 5h_* ≤ 8x + 5g + 15d	957	≤	2127	ok
+Auswertung-Zweitfehler	20261202	Rang	max_i rk(u_i|H_e) ≤ r_e	0	≤	0	ok
+Auswertung-Zweitfehler	20261202	Koszul	rk(c₁W + c₂W) = 2 dim W	0	=	0	ok
