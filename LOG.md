@@ -1244,3 +1244,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Nicht nachgeprüft: der Lean-Lauf (nur Angabe von Codex: Exitcode 0, Axiome nur `propext`, `Classical.choice`, `Quot.sound`). Kein Lauf in der CI, kein Zweitlauf, kein Comparator. Die Datei liegt nicht im Lake-Projekt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, elfter Teil: Lage und Richtungen nach Astra (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 376 (Codex, Modell Astra, Prompt vom Chat): `erkundung/astra-lage/antwort.md`, Lagebild und drei Richtungen. Vorrang hat die Blockfrage aus der Abflachung: Gilt B_u C_tᵀ A_u = δ_tu·I₂ für l Rang-zwei-Summanden, so l ≤ m? Bei p = 0 folgte daraus Länge ≥ 5m.
+- Vom Chat nachgerechnet: die Abflachung (Zeilen (i, j′, k), Spalten (j, k′, i′); Summand vom Rang rk A_t; bei p = 0 exakte Blockorthogonalität), die Fälle m = 2 (höchstens ein Block) und m = 3 (l ≤ 3) von Hand, zwei Zitate stichprobenartig. Nicht nachgeprüft: Astras endliche Rechnung bei m = 4 über 𝔽₂, Richtung 1.
+- Neu im Ordner: `abflachung_p.py` mit Ausgabe. Die vier Verfahren unter `verfahren/` für m = 5 bis 8 haben alle p = 0 und genau m Rang-zwei-Summanden; die vermutete Schranke wäre dort scharf.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
