@@ -1,0 +1,8 @@
+m=6, F_2, Ziel l=7, Zeitgrenze 1790 s
+Stufe 1: 1 Bahnen getestet, 1 verträglich (vollständig)
+Stufe 2: 6 Bahnen getestet, 3 verträglich (vollständig)
+Stufe 3: 96 Bahnen getestet, 31 verträglich (vollständig)
+Stufe 4: 5321 Bahnen getestet, 1047 verträglich (vollständig)
+Stufe 5: 994156 Bahnen getestet, 55455 verträglich (vollständig)
+Zeitgrenze auf Stufe 6: 9005422 vollständig getestet, 6396 verträglich (Teilzählung); Rest nicht abgedeckt.
+Laufzeit: 508.16 s
