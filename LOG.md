@@ -1230,3 +1230,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Gegenlesen der Entwürfe** durch GPT 6.2 Sol über die Bridge (`erkundung/palomar-metadaten/openrouter/antwort-sol.md`, 0,13 US-$, Go von Justus). Übernommen: Kopfkommentar zum Einreichungsstand, Verweis auf `Fam.frame_gen` (frame_b0 folgt dessen Beweis, ruft ihn nicht auf), Formulierung zu Yangs allgemeiner Schranke. Nicht übernommen, weil vom Chat an Quellen außerhalb der Anhänge belegt: Läufe auf `7cfdd4b`, Satznamen, Palomar-Nummern, Literaturangaben.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen damit 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, Lean-Dateien, `ergebnisse/`, README.
+
+## 02.12.2026 · Vor der Palomar-Einreichung: Modulpflicht (Chat außerhalb des Projekts)
+
+- `erkundung/steigung-bauplan/QuadraticJet.lean` (PR 356, ohne Modulkopf) in `QuadraticJet.lean.txt` umbenannt, Inhalt unverändert, mit `HINWEIS-QuadraticJet.txt`. Grund: Palomar verlangt das Modulsystem für jede `.lean`-Datei im Repo (`palomar/ANFORDERUNGEN.md`, P-13, OF-1); Vorgehen wie bei `versuche/s2-19-abgleich/Check.lean.txt`. Alle übrigen `.lean`-Dateien außerhalb von `lean/` beginnen mit `module` (vom Chat nachgesehen).
