@@ -20,7 +20,7 @@ Neue Ordner bitte hier mit einer Zeile ergänzen.
 | `steigung-bauplan/` | Bauplan der Lean-Fassung der Steigung, S-01 bis S-25 in Paketen A bis F | Codex, PR 356 | in Arbeit |
 | `steigung-bauplan/paket-a/` | S-01 bis S-04, darunter eine Derivation auf `RatFunc` | Codex, PR 360 | Lean ohne `sorry`, nicht im Projekt gebaut |
 | `steigung-bauplan/paket-d/` | S-07, S-10 bis S-13, Fehlerraum dim E ≤ 3(g+d) | Codex, PR 358 | Lean ohne `sorry`, nicht im Projekt gebaut |
-| `defektklassifikation/` | Defekttupel für ⟨3,2,12⟩ bei Länge 59 und ⟨3,2,13⟩ bei Länge 64, Fälle mit d = 0, Büschel-Hilfssatz | ChatGPT, PR 362 und 363 | ruht (Grenze bei g = 0) |
+| `defektklassifikation/` | Defekttupel für ⟨3,2,12⟩ bei Länge 59 und ⟨3,2,13⟩ bei Länge 64, Fälle mit d = 0, Büschel-Hilfssatz; Unterordner `brent-kopplung/` mit (E2) | ChatGPT, Gemini, PR 362, 363 und folgende | Tupelarbeit ruht; (E2) soll nach Lean |
 
 ## Aufträge der Stufen
 

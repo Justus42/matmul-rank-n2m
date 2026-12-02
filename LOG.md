@@ -1208,3 +1208,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vom Chat gelesen, nicht geprüft; Einzelheiten im Nachtrag der Notiz. Bei g = 0 bleiben Fälle, die keines der vorhandenen Werkzeuge erreicht. Die Linie ruht, Entscheidung von Justus.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,53 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, neunter Teil: Brent-Kopplung und (E2) (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/defektklassifikation/brent-kopplung/`: Analyse von Gemini zu den Fällen g = 0 mit abstraktem Gegenmodell, Notiz von ChatGPT zur Kopplung über π mit dem Satz (E2) (6·dim D_N ≤ dim K′ bei D = 0 und 2 ≠ 0), Audit von Gemini, zwei Antworten von ChatGPT, eine Prüfnotiz des Chats.
+- Vom Chat nachgerechnet: der Beweis von (E2) und die zitierten Lean-Signaturen; Einzelheiten und alles nicht Nachgesehene in `pruefnotiz.md`. Bei g = 0 fällt damit eines der vier Kerntupel, nur in Charakteristik ≠ 2.
+- Nächster Schritt nach Entscheidung von Justus: Lean-Fassung von (E2) durch Codex unter `erkundung/defektklassifikation/e2-lean/`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,53 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
