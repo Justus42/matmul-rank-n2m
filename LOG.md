@@ -1408,3 +1408,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/pruefung-k45-m10.md` (Chat): K45 sowie die Fälle 3 und 4 nachgerechnet, kein Fehler gefunden; L1, L2, L4, L5 übernommen. Nebenbefund: Nach denselben Filtern bleibt für m = 14 erst ab r = 69 und für m = 20 erst ab r = 98 ein Tupel.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, siebenundzwanzigster Teil: K52, Schranken für ⟨3,2,14⟩ und ⟨3,2,20⟩ (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-7-k52.md` (ChatGPT-Chat): K52 (bei d = 0 verschwinden alle Brent-Fehler im bewegten Rahmen, daher 6n ≤ k − g und s = 0; bei 2 ≠ 0). Damit fällt Fall 5 für m = 10; die Fälle 1 und 2 bleiben offen. Prosabeweis-Kandidaten bei 2 ≠ 0: R(⟨3,2,14⟩) ≥ 69 und R(⟨3,2,20⟩) ≥ 98; kürzerer Weg für R(⟨3,2,9⟩) ≥ 45 über K52. Dazu eine Abhängigkeitsliste für Lean.
+- `erkundung/steigung-150-31/quadratisch/pruefung-k52.md` (Chat): K52 und die Folgerungen nachgerechnet, kein Fehler gefunden; die Schranken für m = 14 und m = 20 brauchen nur Kernungleichung, K35a und das Wachstumslemma I.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
