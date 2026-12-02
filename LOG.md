@@ -1391,3 +1391,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Damit zwei Lesungen ohne Fund (Claude, Gemini), kein Mensch vom Fach, kein Lean.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+## 02.12.2026 · Palomar: Einreichung von B-038, Familie 3 zurückgestellt (Chat außerhalb des Projekts)
+
+- **Eingereicht von Justus** (07:37 UTC): B-038, Commit `f67037cec70e5164d8e637f07d1e0e9590ce7183`, Projekt `lean`, Comparator `lean/comparator328.json`, Metadaten `lean/palomar328/formalization.yaml`. Lean-Dateien und Workflows dieses Commits gleich `7cfdd4b`; Bau, Zweitlauf und Comparator dort und auf `f085524` (gleiche Lean-Dateien) grün. Palomar: mechanische Prüfung bestanden (Lauf 46834245372), Challenge darstellbar; die KI-Prüfung brach mehrfach ab („could not be completed"). Grund laut Palomar-Statusseite und Zulip-Kanal: Palomar fehlen derzeit API-Guthaben, nach starkem Anstieg der Einreichungen. Kein Fehler im Repo. Noch keine Eintragsnummer.
+- **Zurückgestellt (Entscheidung von Justus):** B-037 (Familie 3) wird nicht einzeln eingereicht. Plan: zusammen mit der Steigung in einem gebündelten Eintrag, sobald diese im Projekt geprüft ist, um Palomar Prüfkosten zu sparen. `lean/palomarFamily3/formalization.yaml` bleibt bis dahin Entwurf.
+- Rückfallwege, falls Palomar länger ausfällt: Zenodo-DOI für einen Stand des Repos, Lean-Zulip, Kontakt zu Fachleuten, arXiv. Kontakt nach außen nur durch Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage. Außerhalb der Stufen weiter 4,66 US-$.
