@@ -1323,3 +1323,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Bridge: GPT 6.2 Astra (Batch, 0,45 US-$), `erkundung/astra-lage-2/` mit Auftrag und Antwort. Vorschläge: (A) Verlust von E2 auf echten quadratischen Nullrelationen t₂ ≤ 4(g + d), daraus Steigung 210/43 bei 2 ≠ 0; (B) Ergänzungsrang der Abflachung mit Tomars Korrektur, daraus l ≤ m + p und Steigung 5; (C) Einschrittrelationen mit zweitem Scherwert, n − f ≤ g + d, daraus 44/9 in jeder Charakteristik. Alle drei Rangsätze offen; die Konstanten in (A) und (C) sind gewählt, nicht begründet. Vom Chat nachgerechnet: die Folgerungen (A) ⇒ 210/43 und (C) ⇒ 44/9 aus DIM1 und DIM3.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (0,45 US-$). Außerhalb der Stufen damit 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, neunzehnter Teil: Lean-Paket 2, Rangtests, quadratische Relationsanalyse (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 389 (Codex, Sol, Prompt vom Chat): `erkundung/steigung-150-31/lean/paket-2/SlopeBrentMoving.lean` und `bericht-2.md`: im bewegten Rahmen L2, L3a, L3b, L4 in beiden Fassungen, RANK, PAIR. Laut Codex Dateilauf und Modulbau mit Exitcode 0, Axiome nur `propext`, `Classical.choice`, `Quot.sound`. Vom Chat nachgesehen: nur die zwei Dateien; kein `sorry`, `admit`, `native_decide`, `axiom`, `opaque`; `variable` ohne Annahmen; `moving_direction_bound` lautet ε ≤ g + 2d; die Richtung in L4 ist ein konstantes λ über k. Lauf nicht nachgeprüft.
+- PR 388 (Codex, Sol, Prompt vom Chat): `erkundung/astra-lage-2/test/`, Rangtests zu Astras Vorschlägen (A) und (C): 17 Verfahren × 5 Seeds, nicht trivial (A) in 25, (C) in 35 Rahmen, keine Verletzung. Vom Chat selbst laufen lassen, Messwerte zeichengleich. Einordnung: In allen nicht trivialen Rahmen zu (A) war t₂ = 0; der Test ist dort schwach.
+- `erkundung/steigung-150-31/quadratisch/`: Texte von ChatGPT (Steigungen 339/70 und 606/125 bei 2 ≠ 0, Ausrichtungsdefekt) und Gemini (Charakteristik 2, Audit, Ideen) mit Prüfnotiz. Q17 bis Q21 und die Arithmetik zu 606/125 vom Chat nachgerechnet, kein Fehler gefunden; Einzelheiten und Nichtgeprüftes in `pruefnotiz.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
