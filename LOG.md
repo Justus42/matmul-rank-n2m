@@ -1343,3 +1343,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Parallel: Gegenlesen von 606/125 durch Antigravity (Gemini), freier Forschungsauftrag an Astra über Codex.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, einundzwanzigster Teil: Gegenlesen zur quadratischen Rangkopplung (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 392 (Urheber im PR nicht genannt, der Dateiname nennt Astra): `erkundung/steigung-150-31/quadratisch/gegenlesen-astra.md`. Gegenlesen des Prosabeweises für 606m ≤ 125r (bei 2 ≠ 0) als Gegner, fünf Punkte (Q17, Q18, Q20, gemeinsamer Rahmen und gemeinsame Richtung, Arithmetik bis Q21 und zur Länge): jeweils kein Fehler gefunden. Kein Lean-Lauf.
+- Vom Chat nachgesehen: nur die eine neue Datei im PR. Von Hand nachgerechnet: Q2 und der Schluss von j = 0 auf M = 0 in Q17, die Spaltenzerlegung in Q18, die drei Koszul-Identitäten, das Minorenargument und der Kern von δ in Q20, die Arithmetik bis Q21 und zur Länge; die Schlussidentität zusätzlich mit Zufallszahlen aus DIM1 und DIM3. Kein Fehler gefunden. Nicht nachgeprüft: die Definitionen und Vorlaufsätze der zitierten Dateien (K′, T7, Brent-Gruppen, DIM1 bis DIM3, L2 bis L5) und die Aussage, dass die richtungsunabhängigen Räume schon über K₁(z) definiert sind.
+- Anmerkungen: Die Datei führt den Schluss von j = 0 auf M = 0 aus (Zeilen in J³₀, Θ-Injektivität zeilenweise); die Quelle verweist dort nur auf Q3. Sie wählt die Richtung transzendent, λ = (1, T); Lean-Paket 3 wählt einen konstanten Parameter aus dem unendlichen Grundkörper (`exists_good_direction`). Beide Wege zielen auf dieselbe Rangdominanz auf H mit Ausgabe auf Y. Laut Datei wird L3a für Q21 nicht gebraucht; das passt zum geplanten Kopf von `quadratic_master`, der nur ε ≤ g + 2d voraussetzt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
