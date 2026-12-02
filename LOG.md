@@ -1231,6 +1231,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen damit 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, Lean-Dateien, `ergebnisse/`, README.
 
+## 02.12.2026 · Vor der Palomar-Einreichung: Modulpflicht (Chat außerhalb des Projekts)
+
+- `erkundung/steigung-bauplan/QuadraticJet.lean` (PR 356, ohne Modulkopf) in `QuadraticJet.lean.txt` umbenannt, Inhalt unverändert, mit `HINWEIS-QuadraticJet.txt`. Grund: Palomar verlangt das Modulsystem für jede `.lean`-Datei im Repo (`palomar/ANFORDERUNGEN.md`, P-13, OF-1); Vorgehen wie bei `versuche/s2-19-abgleich/Check.lean.txt`. Alle übrigen `.lean`-Dateien außerhalb von `lean/` beginnen mit `module` (vom Chat nachgesehen).
+
 ## 02.12.2026 · Erkundung außerhalb der Stufen, zehnter Teil: Lean-Fassung von (E2) (Chat außerhalb des Projekts)
 
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
@@ -1238,5 +1242,5 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - PR 372 (Codex): `erkundung/defektklassifikation/e2-lean/R328E2.lean` mit `e2_brent_n1`, `e2_brent_n3`, `e2` (unter `Scaled`, |Y| = 2·dim K′, 2 ≠ 0: 6·dim D_N ≤ dim(J·P₁)), `e2_kprime`, `e2_m12`, dazu `bericht.md`. Die Annahme d = 0 wird nicht gebraucht.
 - Vom Chat nachgesehen: nur erlaubte Dateien, kein `sorry`, `admit`, `native_decide`, `axiom`, `opaque`, keine eigenen Definitionen, keine versteckten `variable`-Annahmen, Satzkopf von `e2` zeichengleich mit dem Auftrag, lokale Kopie von `e0_triple` mit unveränderter Aussage.
 - Nicht nachgeprüft: der Lean-Lauf (nur Angabe von Codex: Exitcode 0, Axiome nur `propext`, `Classical.choice`, `Quot.sound`). Kein Lauf in der CI, kein Zweitlauf, kein Comparator. Die Datei liegt nicht im Lake-Projekt.
-- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,53 US-$.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
