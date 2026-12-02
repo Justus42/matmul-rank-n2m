@@ -1417,3 +1417,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/pruefung-k52.md` (Chat): K52 und die Folgerungen nachgerechnet, kein Fehler gefunden; die Schranken für m = 14 und m = 20 brauchen nur Kernungleichung, K35a und das Wachstumslemma I.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, achtundzwanzigster Teil: Faserprojektion bei positivem Defekt (Astra über Codex, Prüfung durch den Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 400 (Astra, Nachtrag vom Chat): `erkundung/astra-lage-3/` mit Antwort, Zwischenstand und drei Skripten. Kern: Zerlegung d = d_Ω + d_Y; K52 gilt schon bei d_Ω = 0 (über B(E) = P(b₀Z)), auch wenn die Faserinklusion scheitert; ein geteiltes HK-Verfahren realisiert d = 2, d_Ω = 0, τ = 1. Allgemein 6n ≤ dim S + 12(d_Ω + t_λ) + h* − 2ν mit t_λ ≤ d_Ω + g, also 24d in C-E2b durch 24d_Ω ersetzbar. Die allgemeine Steigung bleibt 606/125; bedingte Steigungen 161/33 und 39/8 hängen an der offenen Rangschranke (9).
+- Vom Chat nachgesehen: nur neue Dateien unter `erkundung/astra-lage-3/`; Skripte nur Standardbibliothek; alle drei selbst laufen lassen (Exitcode 0), Ausgaben zeichengleich. Nachgerechnet: B(E) = P(b₀Z) und der Schluss d_Ω = 0 ⇒ E = 0 (M_Ω = U ⊕ Z ist a-invariant, b₀ ist auf Ω ein Polynom in ℓ). Nicht nachgerechnet: die Zerlegung (3), (4b), (4c), die Ungleichung (1) im Einzelnen und die Zertifikate.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
