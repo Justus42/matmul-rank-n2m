@@ -1353,3 +1353,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Anmerkungen: Die Datei führt den Schluss von j = 0 auf M = 0 aus (Zeilen in J³₀, Θ-Injektivität zeilenweise); die Quelle verweist dort nur auf Q3. Sie wählt die Richtung transzendent, λ = (1, T); Lean-Paket 3 wählt einen konstanten Parameter aus dem unendlichen Grundkörper (`exists_good_direction`). Beide Wege zielen auf dieselbe Rangdominanz auf H mit Ausgabe auf Y. Laut Datei wird L3a für Q21 nicht gebraucht; das passt zum geplanten Kopf von `quadratic_master`, der nur ε ≤ g + 2d voraussetzt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, zweiundzwanzigster Teil: invariante Unterräume, Fallliste für ⟨3,2,9⟩, Literatur (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/pruefung-invariant-m9.md`, vom Chat geschrieben. Nachrechnung des Satzes v = 0 ⇒ n = 0 aus `chatgpt-3-ausrichtung.md` §1 (allgemeiner: J enthält keinen von 0 verschiedenen a-invarianten Unterraum), kein Fehler gefunden; nicht nachgeprüft sind die übernommenen Bausteine und die Proportionalität der Formen auf einer Faser. Fallliste für m = 9, r = 44 bei 2 ≠ 0 aus DIM1, DIM3, Kernungleichung und diesem Satz: neun Defekt-Tupel, alle mit v ≥ 1. Kurzer Literaturcheck: keine Steigung über 24/5 für ⟨3,2,m⟩ gefunden; das Argument mit invariantem Unterraum bei Tsyganov u. a. (arXiv:2609.22054) liegt dem Mechanismus nahe.
+- Anlass: Codex im Nutzungslimit; Arbeit für ChatGPT-Chat, Gemini-App und Antigravity vorbereitet (quantitative Fassung n ≤ C·v, Gegnerkonstruktion, Messlauf mit Defektprofilen und Kette V_k).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
