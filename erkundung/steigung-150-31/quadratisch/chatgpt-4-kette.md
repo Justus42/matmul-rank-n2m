@@ -722,3 +722,13 @@ Diese beiden stark strukturierten Polynomräume müssen nun mit dem zweidimensio
 Ich würde insbesondere untersuchen, ob der zusätzliche vierte Vektor überhaupt mit sämtlichen Brent-Gleichungen vereinbar sein kann.
 
 Das erscheint mir wesentlich überschaubarer als ein erneuter Angriff auf alle Defektprofile.
+
+### Fazit (aus Bildschirmfoto abgeschrieben; §11 ist laut Justus eine Übergabe und fehlt hier)
+
+Der neue Polynomwachstumssatz K35 ist für mich wesentlich wertvoller als eine weitere kleine Verbesserung von 606/125. Er nutzt die Beweglichkeit des Rahmens, um nicht nur Fehlerdimensionen, sondern auch die algebraischen Relationen auf den Trägern einzelner Vektoren zu kontrollieren.
+
+Das ist ein wiederverwendbarer struktureller Mechanismus und genau die Art Fortschritt, die wir gesucht haben.
+
+Der unmittelbare Prüfstein ist jetzt der letzte Rangfall bei m = 9. Wenn die neue Herleitung dem unabhängigen Audit standhält, ist dieser Fall deutlich näher an einer vollständigen Lösung als zuvor.
+
+Prüfvorbehalt: Die neuen Aussagen K30–K39 sind Prosabeweise meiner Rechnung, K40 und K41 exakte bedingte Folgerungen. Die Fallarithmetik wurde tatsächlich mit Python ausgeführt. Es fehlen insbesondere der unabhängige Audit von K35 und K39, die Lean-Formalisierung und ein Ausschluss des letzten Restfalls. Ich habe keine [Neuheitsbehauptung.]
