@@ -1283,3 +1283,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Befund: Blockorthogonalität und Defektkorrektur vom Rang Δ sind bekannt (Yang u. a. arXiv:2609.18722, Prop. 5.3; Tomar arXiv:2610.11823, Abschnitt 4.2, vom Chat an der Quelle nachgesehen). Die Schranke l ≤ m für Rang-zwei-Blöcke bei 3×2 fand Gemini nicht. Nachgerechnet: Geminis Familie mit Grenzwert bei m = 2 und die Umformulierung über sl₂. Keine eigene Literaturprüfung.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, fünfzehnter Teil: Spurdualität und Defekt eins (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 382 (Codex, Sol, Prompt vom Chat): `erkundung/abflachung-bloecke/allgemein/`. Die Vermutung dim W₀ ≥ 2l ist falsch: bei m = l = 6 über 𝔽₂ gibt es exakte Blöcke mit dim W₀ = 11. Bei m = 4, 5 über 𝔽₂ und 𝔽₃ gilt sie auf allen verträglichen Bahnen. Kürzere Beweise für m = 4 und für den Rang-drei-Ausschluss bei m = 5. Defekt eins: In vollständigen Abflachungen gilt l ≤ m + 1 bei m = 3, 4 über 𝔽₂; ein isolierter Sechserkern bei m = 4 lässt sich nicht ergänzen. Allgemeine Schranken offen.
+- Vom Chat nachgesehen: nur Dateien im erlaubten Ordner; `zeugen.py` selbst laufen lassen, Ausgabe zeichengleich (Gegenbeispiel mit dim W₀ = 11, Kern bei Defekt eins). Nicht nachgerechnet: die übrigen Suchen, die Prosa.
+- Einordnung: Der Hebel über W₀ ist für allgemeines m erledigt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
