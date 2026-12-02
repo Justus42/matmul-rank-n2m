@@ -695,3 +695,30 @@ Da sämtliche beteiligten Ränge ganzzahlig sind, folgt in beiden Fällen
 \\tag{K41}
 
 Insbesondere würde eine Komb
+---
+
+Nachtrag (vom Chat aus Bildschirmfotos abgeschrieben, Formeln in Textform; §11 fehlt weiterhin):
+
+…Insbesondere würde eine Kombination θ_λ = 0, ζ ≥ 1 beide Restfälle ausschließen.
+
+Aber bislang besitzen wir keinen Satz, der diese Kombination erzwingt. Die numerische Wahl θ_λ = ζ = 0 bleibt mit den genannten Ungleichungen verträglich.
+
+Das bedeutet nicht, dass eine solche Tensorzerlegung existiert.
+
+Status: bedingte exakte Auswertung von Q27. Der Ausschluss über K39 und E2 hängt nicht von Q27 ab. Ich würde Q27 erst nach dem gesonderten Audit seiner Beweiskette als weiteren gesicherten Baustein behandeln.
+
+### 10. Mein Vorschlag für den unmittelbar nächsten Forschungsangriff
+
+Ich würde den verbliebenen Rangfall jetzt vor einer weiteren allgemeinen Steigungsverbesserung priorisieren.
+
+Die Situation ist außergewöhnlich konkret: d = 0, g = 1, p = 2, U = Kw, dim H = 4, dim H_e = 2, V₀ = Kh₀.
+
+Wir wissen, dass h₀P₁ ⊆ H, dim h₀P₁ = 3. Also existiert genau ein zusätzlicher Basisvektor h′_*, sodass H = h₀P₁ ⊕ Kh′_*.
+
+Zugleich liefert K35: dim h₀P₂ = 6, dim h₀P₃ = 10.
+
+Diese beiden stark strukturierten Polynomräume müssen nun mit dem zweidimensionalen Brent-Fehlerraum Kw × Kw gekoppelt werden.
+
+Ich würde insbesondere untersuchen, ob der zusätzliche vierte Vektor überhaupt mit sämtlichen Brent-Gleichungen vereinbar sein kann.
+
+Das erscheint mir wesentlich überschaubarer als ein erneuter Angriff auf alle Defektprofile.
