@@ -1230,3 +1230,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Gegenlesen der Entwürfe** durch GPT 6.2 Sol über die Bridge (`erkundung/palomar-metadaten/openrouter/antwort-sol.md`, 0,13 US-$, Go von Justus). Übernommen: Kopfkommentar zum Einreichungsstand, Verweis auf `Fam.frame_gen` (frame_b0 folgt dessen Beweis, ruft ihn nicht auf), Formulierung zu Yangs allgemeiner Schranke. Nicht übernommen, weil vom Chat an Quellen außerhalb der Anhänge belegt: Läufe auf `7cfdd4b`, Satznamen, Palomar-Nummern, Literaturangaben.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen damit 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, Lean-Dateien, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, zehnter Teil: Lean-Fassung von (E2) (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 372 (Codex): `erkundung/defektklassifikation/e2-lean/R328E2.lean` mit `e2_brent_n1`, `e2_brent_n3`, `e2` (unter `Scaled`, |Y| = 2·dim K′, 2 ≠ 0: 6·dim D_N ≤ dim(J·P₁)), `e2_kprime`, `e2_m12`, dazu `bericht.md`. Die Annahme d = 0 wird nicht gebraucht.
+- Vom Chat nachgesehen: nur erlaubte Dateien, kein `sorry`, `admit`, `native_decide`, `axiom`, `opaque`, keine eigenen Definitionen, keine versteckten `variable`-Annahmen, Satzkopf von `e2` zeichengleich mit dem Auftrag, lokale Kopie von `e0_triple` mit unveränderter Aussage.
+- Nicht nachgeprüft: der Lean-Lauf (nur Angabe von Codex: Exitcode 0, Axiome nur `propext`, `Classical.choice`, `Quot.sound`). Kein Lauf in der CI, kein Zweitlauf, kein Comparator. Die Datei liegt nicht im Lake-Projekt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,53 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
