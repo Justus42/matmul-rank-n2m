@@ -1264,3 +1264,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Einordnung: Auch der volle Satz erfasst nur Verfahren mit p = 0; für Länge 59 bei m = 12 reicht er allein nicht.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, dreizehnter Teil: Blockorthogonalität bei fünf Spalten (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 380 (Codex, Sol, Prompt vom Chat): `erkundung/abflachung-bloecke/m5/`. Prosabeweis für l ≤ 5 bei m = 5 über jedem Körper (Rang drei von Cₜ ausgeschlossen, bei Rang zwei drei Zweierzyklen, Widerspruch über die Bildebenen); Suchen ohne Fund für l = 6 bei m = 5 über 𝔽₃ und für l = 7 bei m = 6 über 𝔽₂; Struktur der 240 Bahnen bei m = 5 über 𝔽₂. Ab m = 6 offen, Stelle benannt.
+- Vom Chat nachgesehen: nur Dateien im erlaubten Ordner; die Suche m = 5 über 𝔽₃ selbst laufen lassen, Ausgabe zeichengleich; den Beweis Schritt für Schritt gelesen, keine Lücke gefunden. Nicht nachgerechnet: Lauf m = 6 über 𝔽₂, Strukturtabelle. Keine Literaturprüfung.
+- Einordnung: Für m ≤ 5 ist 5m als untere Schranke schon bekannt; Wert hat die Linie nur, wenn ein Argument für alle m gelingt, und auch dann nur für Verfahren mit p = 0.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.

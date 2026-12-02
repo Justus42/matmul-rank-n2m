@@ -1,0 +1,11 @@
+m=6, F_2, Ziel l=7, Zeitgrenze 1200 s (binaerer Stapeltest)
+Stufe 1: 1 Bahnen getestet, 1 verträglich (vollständig)
+Stufe 2: 6 Bahnen getestet, 3 verträglich (vollständig)
+Stufe 3: 96 Bahnen getestet, 31 verträglich (vollständig)
+Stufe 4: 5321 Bahnen getestet, 1047 verträglich (vollständig)
+Stufe 5: 994156 Bahnen getestet, 55455 verträglich (vollständig)
+Stufe 6: 191239650 Bahnen getestet, 74490 verträglich (vollständig)
+Positivkontrolle: 36 Blöcke eines Zeugen für l=6 nachgerechnet.
+Stufe 7: 339450930 Bahnen getestet, 0 verträglich (vollständig)
+Zielstufe vollständig.
+Laufzeit: 148.23 s
