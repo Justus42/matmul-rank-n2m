@@ -1397,3 +1397,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Zurückgestellt (Entscheidung von Justus):** B-037 (Familie 3) wird nicht einzeln eingereicht. Plan: zusammen mit der Steigung in einem gebündelten Eintrag, sobald diese im Projekt geprüft ist, um Palomar Prüfkosten zu sparen. `lean/palomarFamily3/formalization.yaml` bleibt bis dahin Entwurf.
 - Rückfallwege, falls Palomar länger ausfällt: Zenodo-DOI für einen Stand des Repos, Lean-Zulip, Kontakt zu Fachleuten, arXiv. Kontakt nach außen nur durch Justus.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage. Außerhalb der Stufen weiter 4,66 US-$.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, sechsundzwanzigster Teil: K35 geprüft, Fall m = 10, Messlauf zum Polynomwachstum (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-10-pruefung-k35.md` (Gemini-App, Prüfauftrag vom Chat): K35, K36, K37 Schritt für Schritt, kein Fehler gefunden, auch für p | q und in Charakteristik 2. Hinweise für Lean: Nenner A₀ + zB₀ ≠ 0 im unskalierten Rahmen, Randfall q = 1, n = dim H.
+- PR 397 (Antigravity, Prompt vom Chat): `erkundung/k35-test/`. Über 66 000 Vektoren aus J und über 14 000 aus H in 85 Rahmen über 𝔽ₚ, keine Abweichung von K35 (D = 1 und D = 2); Aufzählung der Defekt-Tupel für m = 9 bis 20. Vom Chat nachgesehen: nur neue Dateien, Standardbibliothek, sha256 wie angegeben, beide Skripte selbst laufen lassen (Exitcode 0), im Bericht weichen nur die Laufzeiten ab. Die Aufzählung stimmt mit der eigenen überein.
+- `erkundung/steigung-150-31/quadratisch/chatgpt-6-m10.md` (ChatGPT-Chat): m = 10, r = 49; neuer Satz K45 (d = 0 ⇒ b_e, q_Y ≤ 2g − p bei 2 ≠ 0), zwei von fünf Fällen ausgeschlossen, drei offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-k45-m10.md` (Chat): K45 sowie die Fälle 3 und 4 nachgerechnet, kein Fehler gefunden; L1, L2, L4, L5 übernommen. Nebenbefund: Nach denselben Filtern bleibt für m = 14 erst ab r = 69 und für m = 20 erst ab r = 98 ein Tupel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
