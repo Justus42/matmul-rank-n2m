@@ -1303,3 +1303,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Einordnung: Die Gegenprobe fängt grobe Fehler (Vorzeichen, falsche Räume). Nicht trivial getestet sind die Ungleichungen nur an künstlichen Verfahren mit großen Defekten, weit weg von Länge um 4,84m; s > 0 kommt nur in einem Verfahren vor.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, siebzehnter Teil: Gegenlesen der Steigung durch Astra (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 385 (Codex, Astra, Prompt vom Chat): `erkundung/steigung-150-31/gegenlesen-astra.md`. Gegenlesen des Prosabeweises für 150m ≤ 31r (bei 2 ≠ 0) als Gegner, fünf Punkte (bewegter Rahmen, Ableitung nach z, generische Richtung, Rangzählung, Schluss auf die Länge): jeweils kein Fehler gefunden. Damit drei unabhängige Lesungen ohne Fund. Kein Lean-Lauf.
+- Vom Chat nachgesehen: nur die eine Datei im PR; Gliederung und die Stelle zum bewegten Rahmen (Verweis auf `exists_moving_frame` und `moving_frame_coordinates` in `paket-b/SlopeFrame.lean`) gelesen.
+- Parallel: Anfrage an GPT 6.2 Astra über die Bridge (Batch) zu Wegen über die Steigung 4,875 hinaus, Arbeitszweig `claude/astra-lage-2`; Ergebnis und Kosten folgen.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (siehe oben).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
