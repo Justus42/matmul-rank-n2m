@@ -1382,3 +1382,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/gemini-8-gegner.md` (Gemini-App, Schritt 3): Das reine Polynommodell erzwingt g ≥ n − 1 und taugt nicht als Gegenbeispiel; offen bleibt ein Schlupfwinkel mit großem h*.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, fünfundzwanzigster Teil: zweite Lesung zum Restfall für ⟨3,2,9⟩ (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-9-pruefung-m9.md` (Gemini-App, Prüfauftrag vom Chat, fünf Schritte): Rahmenwahl, K43, Restfall, Fälle 1–8 und Fazit. Kein Fehler gefunden. Gemini rechnet zusätzlich D2* für die Koordinatenrichtungen, T8, D1, a_iZ ⊆ K″ und die quadratische Kopplung bei E_e = 0 direkt nach. Hinweise: E_e ⊆ S braucht den bewegten Rahmen (L2); im Kopf von K43 fehlen „K unendlich“ und K35; nicht geprüft wurden K35, der Ausgangsrahmen aus `R328Frame.lean` und die Kernungleichung samt Fallliste.
+- Damit zwei Lesungen ohne Fund (Claude, Gemini), kein Mensch vom Fach, kein Lean.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
