@@ -1333,3 +1333,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/`: Texte von ChatGPT (Steigungen 339/70 und 606/125 bei 2 ≠ 0, Ausrichtungsdefekt) und Gemini (Charakteristik 2, Audit, Ideen) mit Prüfnotiz. Q17 bis Q21 und die Arithmetik zu 606/125 vom Chat nachgerechnet, kein Fehler gefunden; Einzelheiten und Nichtgeprüftes in `pruefnotiz.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, zwanzigster Teil: Lean-Paket 3 zur Steigung 606/125 (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 391 (Codex, Sol, Prompt vom Chat): `erkundung/steigung-150-31/lean/bauplan-606.md`, `bericht-3.md`, `paket-3/SlopeQuadratic.lean`. Neues Ziel 606m ≤ 125·R_K bei 2 ≠ 0 statt 150/31; L6 und L7 entfallen. Formalisiert: Q12 (`quadratic_target_bound`), Q17 und Q18 (`quadratic_kernel_bound`), Q19 (`moving_joint_budget`), Q20 (`Y_error_bound`), L5, dim E_e ≤ 2r_e, Wahl einer konstanten Richtung (`GoodDirection`, `exists_good_direction` über unendlichem k). Laut Codex Dateilauf und Modulbau mit Exitcode 0, Axiome nur `propext`, `Classical.choice`, `Quot.sound`. Satzköpfe für Q21 und den Endsatz elaborieren; Zusammensetzung und Rangbrücke folgen in Paket 4.
+- Vom Chat nachgesehen: nur die drei Dateien; kein `sorry`, `admit`, `native_decide`, `axiom`, `opaque`; `variable` ohne Annahmen; `GoodDirection` ist eine ausdrückliche Hypothese mit Existenzsatz. Hinweis für Paket 4: Q20 ist mit ν auf H formuliert, Q19 mit ν auf H_λ; die Kombination braucht ν_H ≤ ν_λ. Lauf nicht nachgeprüft.
+- Parallel: Gegenlesen von 606/125 durch Antigravity (Gemini), freier Forschungsauftrag an Astra über Codex.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
