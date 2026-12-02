@@ -1362,3 +1362,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Anlass: Codex im Nutzungslimit; Arbeit für ChatGPT-Chat, Gemini-App und Antigravity vorbereitet (quantitative Fassung n ≤ C·v, Gegnerkonstruktion, Messlauf mit Defektprofilen und Kette V_k).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, dreiundzwanzigster Teil: Messlauf Defektprofile, Kettenwachstum, Gegnerkonstruktion (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 394 (Antigravity, Prompt vom Chat): `erkundung/defektprofile/` mit Skript, Messwerten und Bericht. 85 Rahmen über 𝔽ₚ, 75 über 𝔽_{2^16}: DIM1 und DIM3 exakt, Schlupf der Kernungleichung und von Q21 nie negativ, jede Kette V_k endet bei 0. Vom Chat nachgesehen: nur die drei neuen Dateien; Skript nur mit Standardbibliothek, sha256 wie im Bericht; selbst laufen lassen, Exitcode 0, `messwerte.txt` zeichengleich, im Bericht weicht nur die Laufzeit ab. Einordnung: In allen Rahmen ist n ≤ 3 und fast immer s = 0; der Test der Kette ist schwach.
+- `erkundung/steigung-150-31/quadratisch/chatgpt-4-kette.md` (ChatGPT-Chat): Wachstum der Kette (K31 bis K34, darunter dim(V₀/V₁) ≤ Δ_H), Satz über Polynomwachstum K35 (aus hP_{D−1} ⊆ J folgt dim hP_D = (D+2 über 2), ohne 2 ≠ 0), daraus m ≤ 9 ⇒ V₁ = 0, und Ausschluss von acht der neun Fälle für m = 9, r = 44; offen bleibt (v, g, d, h*, n, s) = (3, 1, 0, 0, 4, 1). Außerdem: Auch n ≤ C·v liefert mit DIM1, DIM3 und Q21 höchstens 39/8, weil das reine v-Profil (s = 0, n = v = x = 3m/8) zulässig bleibt. Vom Chat nachgerechnet: K32, K33 und K35, kein Fehler gefunden; damit fallen die Fälle 1 bis 4 schon durch K33 und K37. Nicht nachgeprüft: K39 (trägt die Fälle 5 bis 7), die Voraussetzung |Y| = 2k für E2 im Fall 8, §8 zum Restfall.
+- `erkundung/steigung-150-31/quadratisch/gemini-7-gegner.md` (Gemini-App, Gegnerauftrag): Familie mit v = 1, n = 3L, g = d = e = h* = 0, die π-Brent-Gleichungen, Scherrahmen und Kernungleichung verletzt. Einordnung des Chats: Die Familie hat a₂ = 0 auf Rang-zwei-Stellen und verletzt damit auch K35; sie bedroht n ≤ C·v nicht.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
