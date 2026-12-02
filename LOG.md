@@ -1274,3 +1274,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Einordnung: Für m ≤ 5 ist 5m als untere Schranke schon bekannt; Wert hat die Linie nur, wenn ein Argument für alle m gelingt, und auch dann nur für Verfahren mit p = 0.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, vierzehnter Teil: Literatur zur Abflachung (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/abflachung-bloecke/literatur/`: Bericht von Gemini Deep Research (Gemini-App, Prompt vom Chat) und Einordnung des Chats.
+- Befund: Blockorthogonalität und Defektkorrektur vom Rang Δ sind bekannt (Yang u. a. arXiv:2609.18722, Prop. 5.3; Tomar arXiv:2610.11823, Abschnitt 4.2, vom Chat an der Quelle nachgesehen). Die Schranke l ≤ m für Rang-zwei-Blöcke bei 3×2 fand Gemini nicht. Nachgerechnet: Geminis Familie mit Grenzwert bei m = 2 und die Umformulierung über sl₂. Keine eigene Literaturprüfung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
