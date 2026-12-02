@@ -1,0 +1,4 @@
+3x2x5-r25-hk71 r 25 N 30 p 0 rank2 5 m 5
+3x2x6-r30-hk71 r 30 N 36 p 0 rank2 6 m 6
+3x2x7-r35-hk71 r 35 N 42 p 0 rank2 7 m 7
+3x2x8-r40-hk71 r 40 N 48 p 0 rank2 8 m 8
