@@ -1254,3 +1254,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neu im Ordner: `abflachung_p.py` mit Ausgabe. Die vier Verfahren unter `verfahren/` für m = 5 bis 8 haben alle p = 0 und genau m Rang-zwei-Summanden; die vermutete Schranke wäre dort scharf.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, zwölfter Teil: Blockorthogonalität der Abflachung (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 378 (Codex, Prompt vom Chat): `erkundung/abflachung-bloecke/`. Blockidentität an den vier bekannten Verfahren exakt nachgerechnet (auch Rang-eins-Blöcke); Suche nach l = m + 1 Rang-zwei-Blöcken ohne Fund bei m = 4 über 𝔽₃ und 𝔽₅ und bei m = 5 über 𝔽₂; Prosabeweis für l ≤ m bei m ≤ 4 über jedem Körper. Für m ≥ 5 offen, Stelle benannt.
+- Vom Chat nachgesehen: beide Skripte selbst laufen lassen, alle Ausgaben zeichengleich; den Beweis für m = 4 Schritt für Schritt gelesen, keine Lücke gefunden. Keine Literaturprüfung.
+- Einordnung: Auch der volle Satz erfasst nur Verfahren mit p = 0; für Länge 59 bei m = 12 reicht er allein nicht.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 4,66 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
