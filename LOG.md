@@ -1363,6 +1363,34 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
 
+## 02.12.2026 · Erkundung außerhalb der Stufen, dreiundzwanzigster Teil: Messlauf Defektprofile, Kettenwachstum, Gegnerkonstruktion (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 394 (Antigravity, Prompt vom Chat): `erkundung/defektprofile/` mit Skript, Messwerten und Bericht. 85 Rahmen über 𝔽ₚ, 75 über 𝔽_{2^16}: DIM1 und DIM3 exakt, Schlupf der Kernungleichung und von Q21 nie negativ, jede Kette V_k endet bei 0. Vom Chat nachgesehen: nur die drei neuen Dateien; Skript nur mit Standardbibliothek, sha256 wie im Bericht; selbst laufen lassen, Exitcode 0, `messwerte.txt` zeichengleich, im Bericht weicht nur die Laufzeit ab. Einordnung: In allen Rahmen ist n ≤ 3 und fast immer s = 0; der Test der Kette ist schwach.
+- `erkundung/steigung-150-31/quadratisch/chatgpt-4-kette.md` (ChatGPT-Chat): Wachstum der Kette (K31 bis K34, darunter dim(V₀/V₁) ≤ Δ_H), Satz über Polynomwachstum K35 (aus hP_{D−1} ⊆ J folgt dim hP_D = (D+2 über 2), ohne 2 ≠ 0), daraus m ≤ 9 ⇒ V₁ = 0, und Ausschluss von acht der neun Fälle für m = 9, r = 44; offen bleibt (v, g, d, h*, n, s) = (3, 1, 0, 0, 4, 1). Außerdem: Auch n ≤ C·v liefert mit DIM1, DIM3 und Q21 höchstens 39/8, weil das reine v-Profil (s = 0, n = v = x = 3m/8) zulässig bleibt. Vom Chat nachgerechnet: K32, K33 und K35, kein Fehler gefunden; damit fallen die Fälle 1 bis 4 schon durch K33 und K37. Nicht nachgeprüft: K39 (trägt die Fälle 5 bis 7), die Voraussetzung |Y| = 2k für E2 im Fall 8, §8 zum Restfall.
+- `erkundung/steigung-150-31/quadratisch/gemini-7-gegner.md` (Gemini-App, Gegnerauftrag): Familie mit v = 1, n = 3L, g = d = e = h* = 0, die π-Brent-Gleichungen, Scherrahmen und Kernungleichung verletzt. Einordnung des Chats: Die Familie hat a₂ = 0 auf Rang-zwei-Stellen und verletzt damit auch K35; sie bedroht n ≤ C·v nicht.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, vierundzwanzigster Teil: Restfall für ⟨3,2,9⟩ (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-5-m9.md` (ChatGPT-Chat): Prosabeweis-Kandidat, dass es bei 2 ≠ 0 kein Verfahren der Länge 44 für ⟨3,2,9⟩ gibt. Neue Bausteine: Wachstumslemma und K42 (Fälle 1–7), Faseridentität mit E2 (Fall 8), Starrheitslemma K43 (Fall 9). Dazu eine korrigierte Fassung von E2.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m9-restfall.md` (Chat): Gegenlesen. In den neuen Schritten kein Fehler gefunden. Offen sind die gemeinsame Rahmenwahl (bewegter Rahmen zugleich mit FE und FB, abzugleichen mit `exists_moving_frame` und `frame_b0`) und die übernommenen Bausteine ohne Lean. Das korrigierte E2 verbessert die Steigung nicht. Literatur: Tsyganov u. a. leiten nicht nach dem Parameter ab und haben keine Wachstums- oder Kettenschranken.
+- `erkundung/steigung-150-31/quadratisch/gemini-8-gegner.md` (Gemini-App, Schritt 3): Das reine Polynommodell erzwingt g ≥ n − 1 und taugt nicht als Gegenbeispiel; offen bleibt ein Schlupfwinkel mit großem h*.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 02.12.2026 · Erkundung außerhalb der Stufen, fünfundzwanzigster Teil: zweite Lesung zum Restfall für ⟨3,2,9⟩ (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-9-pruefung-m9.md` (Gemini-App, Prüfauftrag vom Chat, fünf Schritte): Rahmenwahl, K43, Restfall, Fälle 1–8 und Fazit. Kein Fehler gefunden. Gemini rechnet zusätzlich D2* für die Koordinatenrichtungen, T8, D1, a_iZ ⊆ K″ und die quadratische Kopplung bei E_e = 0 direkt nach. Hinweise: E_e ⊆ S braucht den bewegten Rahmen (L2); im Kopf von K43 fehlen „K unendlich“ und K35; nicht geprüft wurden K35, der Ausgangsrahmen aus `R328Frame.lean` und die Kernungleichung samt Fallliste.
+- Damit zwei Lesungen ohne Fund (Claude, Gemini), kein Mensch vom Fach, kein Lean.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
 ## 02.12.2026 · Palomar: Einreichung von B-038, Familie 3 zurückgestellt (Chat außerhalb des Projekts)
 
 - **Eingereicht von Justus** (07:37 UTC): B-038, Commit `f67037cec70e5164d8e637f07d1e0e9590ce7183`, Projekt `lean`, Comparator `lean/comparator328.json`, Metadaten `lean/palomar328/formalization.yaml`. Lean-Dateien und Workflows dieses Commits gleich `7cfdd4b`; Bau, Zweitlauf und Comparator dort und auf `f085524` (gleiche Lean-Dateien) grün. Palomar: mechanische Prüfung bestanden (Lauf 46834245372), Challenge darstellbar; die KI-Prüfung brach mehrfach ab („could not be completed"). Grund laut Palomar-Statusseite und Zulip-Kanal: Palomar fehlen derzeit API-Guthaben, nach starkem Anstieg der Einreichungen. Kein Fehler im Repo. Noch keine Eintragsnummer.
