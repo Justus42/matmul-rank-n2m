@@ -1592,3 +1592,33 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `README.md`, Abschnitt „How this project works“: Ein Absatz ergänzt. Er sagt, dass die Liste die Stufen beschreibt, und wie die Erkundung seit dem 01.12.2026 arbeitet: koordinierender Claude-Chat, Prosa von ChatGPT-Chat und Gemini-App, Pull Requests von Codex und Antigravity, gegenseitiges Gegenlesen, Entscheidungen bei Justus, kein Status. Übrige Abschnitte unverändert.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, fünfundvierzigster Teil: Restfall von (V1) bei ⟨3,2,9⟩ in Charakteristik 2 (Gemini-App)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-16-char2-m9-v1-restfall.md` (Gemini-App, Auftrag vom Chat):
+  - H_{K′} = J, über die Koszul-Surjektivität (e = 0) und die einzige quadratische Relation.
+  - Exakte Äquivalenzen für (V1).
+  - dim(J|_Ω + π(J)|_Ω) ≥ 7, damit (V1) bis auf den Restfall r₀ = 7 mit dim J₀ = 2.
+  - Weitere Struktursätze (N = M∘S₀, Faserschranke N₂ ≤ 4 bei rk M = 10) und die Gleichungsliste (R1)–(R9) des Restfalls.
+  - Fall A bleibt offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-m9-v1-restfall.md` (Lesung des Chats, von Hand): kein Fehler in Schritt 1 und Schritt 3.1 gefunden. Nicht nachgerechnet: 3.2, (R1)–(R9) und die GF(64)-Läufe (kein Skript).
+- Entscheidung von Justus zu den nächsten Aufträgen: Rangschranke (9) über die Bridge (Astra; Kosten werden vorher geschätzt, Anfrage erst nach „Go“), alles Übrige über Codex.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, sechsundvierzigster Teil: m = 10, Fall 1, Richtungsabschluss und Inzidenzen (ChatGPT-Chat)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-17-m10-inzidenzen-richtungsabschluss.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - (16.5) neu hergeleitet.
+  - Generischer Richtungsabschluss in den Fällen 1a und 1b trotz h* = 2, damit H_{K′} = J; der t = 8-Haushalt mit dim H_{K′} = 11 entfällt.
+  - Konikenbedingung (17.3) aus den drei Graphzeilen; bei (V1) mindestens drei aktive Y-Punkte je Ω-Gerade, auch bei 2 ≠ 0.
+  - Spektral- und Faserfilter, Rohkonstanz, Gruppenrang je Ω-Gerade, Koeffizientenrang ≥ 2 und Teilergrad ≤ 1 für κ₀, konstante Hyperebene C_J in beiden t = 8-Zweigen.
+  - Drei Haushalte bleiben offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-inzidenzen.md` (Lesung des Chats, von Hand): kein Fehler gefunden in §1, §2 und §3.1. Nicht nachgerechnet: §3.2, §3.3, §4, §5, §7.
+- Beide Dateien liegen auf demselben Zweig wie der fünfundvierzigste Teil (PR 422), weil dieser PR LOG.md bereits ändert und noch offen ist.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
