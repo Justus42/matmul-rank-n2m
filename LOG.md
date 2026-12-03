@@ -1523,3 +1523,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vom Chat formuliert, noch ohne Antwort: Auftrag an den ChatGPT-Chat zum Tupel (4,0,1,0,0,7,3) bei m = 16 und zu Fall 1 bei m = 10.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, neununddreißigster Teil: m = 16 und m = 10, Fall 1 (ChatGPT-Chat)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-13-m16-m10-restfaelle.md` (ChatGPT-Chat, Auftrag vom Chat): Für das Tupel (4,0,1,0,0,7,3) bei m = 16 eine eigenständige Herleitung des Fehlerhaushalts. Dazu der gesättigte Haushalt mit E = E_λ = W_λ, dim E = 2 und ein Kopplungssatz (A-K): Faktorisiert u_μ nicht durch u_λ, so gilt v₀P₁ ⊆ E. Damit wird der Zweig dim V₁ = 1 ausgeschlossen. Übrig bleibt der Zweig V₁ = 0 mit dem Gleichheitshaushalt b_e = 4, r_e = 0, dim H_e = 3, K₂(H_e) = 0, H_eP₂ = HP₂. Bei m = 10, Fall 1 (3,0,0,0,2,3,0) bleibt genau eine kubische Relation κ₀ auf H; laut Text verschwindet sie auf jeder Rang-zwei-Stelle auf der Ebene ⟨a, b⟩. Die Übertragung auf m = 11 gelingt nicht unmittelbar.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m16-m10-restfaelle.md` (Lesung des Chats, von Hand): kein Fehler gefunden. Nachgerechnet sind A0, A1, (A-K), A3, A4 mit A4.1 und A4.2 (einschließlich des Abschlusses in einer Richtung über h* = 0 und e = 0) sowie B1, B2 und die Fundstellenkorrektur zu K36. Hinweis: Die Gleichheit in A0 wird für den Ausschluss nicht gebraucht. Nicht nachgerechnet: B3. Dazu ein Vorschlag des Chats für den Zweig V₁ = 0 bei m = 16.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
