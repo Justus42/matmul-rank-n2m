@@ -1704,3 +1704,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Abgelegt auf einem eigenen Zweig. Ein versehentlicher Push desselben Commits auf den bereits gemergten Zweig von PR 429 bleibt dort ohne Wirkung auf main.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, zweiundfünfzigster Teil: m = 10, Fall 2 abgeschlossen (ChatGPT-Chat); Zweig (V1) in Charakteristik 2 (Antigravity)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-21-m10-bewegter-block-abschluss.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Für den bewegten FP5-Block: die Identitäten (21.3)–(21.5) mit konstantem Punkt P* und eine korrigierte Ableitung für die z-abhängige Richtung μ, (21.6) und (21.7).
+  - Damit entfallen (ν, ω) = (2, 0) und (1, 0). Laut Text ist Fall 2 (3,0,1,0,0,4,1) bei m = 10 damit vollständig ausgeschlossen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-bewegter-block.md` (Lesung des Chats, von Hand): kein Fehler gefunden in §2 bis §5. Als gegeben genommen: L4 und (21.1).
+- PR 431 (Antigravity, Gemini 4 Neon, Reasoning high, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/antigravity-char2-rang-neun.md`.
+  - Teil 1: Ausschluss des Zweigs (V1) von Fall A bei ⟨3,2,9⟩ in Charakteristik 2, über Ausrichtung eindimensionaler Fasern, lokale Rangschranken auf L_ω, eine Vandermonde-Dichotomie und eine globale Zählung.
+  - Teil 2: Orientierungsrechnung über GF(2^k).
+  - Vom Chat nachgesehen: eine neue Datei, Statuszeile vorhanden, kein „bewiesen“; Script 1 mit `python3 -I -B` wiederholt, Exitcode 0.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-geradentraeger.md` (Lesung des Chats zu PR 431, von Hand): kein Fehler gefunden in Teil 1. Offen bleibt bei Fall A nur der Zweig r₀ = 7, (R1)–(R9).
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und die vier Tupel bei m = 11 offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
