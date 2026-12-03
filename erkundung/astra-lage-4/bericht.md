@@ -177,3 +177,11 @@ sed -E '/^Eigenhash /s/[0-9a-f]{64}$/0000000000000000000000000000000000000000000
 ## offen – Reichweite
 
 Der Zweig mit Geradenträger in Charakteristik zwei verbleibt bei Graphenrang neun. Das gewichtete Blockfunktional in `schluss.md` bezeichnet die fehlende Aussage für seinen vollständigen Ausschluss. Der Restfall ohne (V1) und die drei Haushalte bei m=10, Fall eins, erhalten hier keinen vollständigen Ausschluss. Die Lean-Prioritäten sind eine Skizze.
+
+## Nachtrag zum Stand von main
+
+Stand `80ea7156de171c323526e37edc237db77bc314fb`. Die Prüfsummen oben beziehen sich auf die Fassung bei `d09dac6`. Beide nachfolgenden Fundstellen liegen unter `erkundung/steigung-150-31/quadratisch/`.
+
+`chatgpt-18-m10-korrektur-fehlerzweige-graph.md`, Teil A, bestätigt die Richtungskorrektur zu chatgpt-15 A2.1. Bei konstantem L bestimmen die Linearfaktoren des quadratischen Leitteils die Ausnahmerichtungen. A1.2 korrigiert den Koszul-Abschluss, A3 streicht (ν,ω)=(0,0). Für Fall eins leitet B1 bei 2 ≠ 0 die Invertierbarkeit von T im generischen Scherparameter aus einer Faserdeterminante her, siehe (18.10). In Charakteristik zwei kann ihr entscheidender Leitkoeffizient verschwinden.
+
+`antigravity-char2-rang-neun.md`, §§1.1–1.5, schließt den Zweig (V1) von Fall A in Charakteristik zwei durch eine Doppelzählung der Faserinzidenzen aus. Die Zählung braucht den Zwischenbefund rk M = 9 aus schluss.md nicht. Damit entfällt für diesen Zweig auch die dort offengebliebene Frage nach der gewichteten Blocksumme.
