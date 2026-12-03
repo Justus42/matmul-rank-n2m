@@ -1,6 +1,6 @@
 # The tensor rank of ⟨3,2,8⟩ is 40 over every field: a machine-checked proof
 
-*30 November 2026. Approved as a result of this repository by the repository owner on 30 November 2026. No human mathematician has reviewed the proof.*
+*30 November 2026. Approved as a result of this repository by the repository owner on 30 November 2026. No human mathematician has reviewed the proof. Registered in the Palomar registry as [PALOMAR-2026-12-03-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000032&version=1) on 3 December 2026.*
 
 ## 1. Statement
 
@@ -66,7 +66,7 @@ Lean's kernel, Mathlib v4.36.0, the axioms `propext`, `Classical.choice`, `Quot.
 - Novelty is "to our knowledge": it rests on the literature checks recorded in `lit/`, which are not a complete survey.
 - Nothing is claimed for other formats. For ⟨3,2,m⟩ with m ≥ 9 the rank is not determined here: every proved lower bound stays below the Hopcroft–Kerr value 5m, and the lower bounds of this repository improve on Yang's bound only for m ≡ 2, 3 mod 5.
 - A computer cross-check of the building blocks on known decompositions (`erkundung/s12-02-gegenprobe.md`) found no violation, but it could not test (D3) on any vector, because V₀ was zero in every decomposition tried, and it reached the hypothesis of (E1) only in an additional search. It is not part of the proof.
-- The result is not submitted to the Palomar registry or to any other registry or archive. The files `lean/comparator328.json` and the statement and solution files have the form such an entry would need; there is no metadata file for one. No agent submits.
+- Registered in the Palomar registry as [PALOMAR-2026-12-03-000032, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000032&version=1) on 3 December 2026, submitted by the repository owner from commit `f67037cec70e5164d8e637f07d1e0e9590ce7183` (Comparator configuration `lean/comparator328.json`, metadata `lean/palomar328/formalization.yaml`). Palomar's machine check passed and its automated review reported no problems. This is a registration with machine checks, not a peer review or a novelty certificate. Not submitted to any other registry or archive. No agent submits.
 
 ## 6. Sources
 

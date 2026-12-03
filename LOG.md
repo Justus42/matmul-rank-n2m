@@ -1640,3 +1640,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/astra-rangschranke/pruefung.md` (Lesung des Chats): kein Fehler in (K), (G1)/(G) und in der Steigungsrechnung, exakt nachgerechnet. Nicht nachgerechnet: g-Aussage, (G2), (A-K) als Unterraumaussage, (Q), Verallgemeinerung von A15.2, B.7-Rechnung.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Astra-Batch, 0,72 US-$). Außerhalb der Stufen jetzt 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+## 03.12.2026 · Palomar: B-038 und B-037 registriert (Chat außerhalb des Projekts)
+
+- **B-038** (⟨3,2,8⟩ = 40): registriert als PALOMAR-2026-12-03-000032, Version 1, am 3. Dezember 2026, eingereicht von Justus am 2. Dezember aus Commit `f67037cec70e5164d8e637f07d1e0e9590ce7183` (`lean/comparator328.json`, `lean/palomar328/formalization.yaml`). Mechanische Prüfung bestanden (Lauf 46834245372), KI-Prüfung nach Wiederherstellung der Palomar-Guthaben ohne Beanstandung.
+- **B-037** (24k+16 ≤ R(⟨3,2,5k+3⟩), k ≥ 2): entgegen dem Eintrag vom 02.12. doch einzeln eingereicht (Entscheidung von Justus), weil die Metadaten von B-038 den Begleiteintrag als „submitted together" nennen. Registriert als PALOMAR-2026-12-03-000060, Version 1, gleicher Commit (`lean/comparatorFamily3.json`, `lean/palomarFamily3/formalization.yaml`), mechanische Prüfung Lauf 47077710368, KI-Prüfung ohne Beanstandung.
+- README, `ergebnisse/rang-328.md` und `ergebnisse/schranke-familie-3.md` nennen die Einträge. Die Steigung bleibt für einen eigenen späteren Eintrag.
+- Rezeption, Websuche vom 03.12.: AI Proof Watch führt ⟨4,2,4⟩ = 26 als eigene Seite; sonst nichts gefunden.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
