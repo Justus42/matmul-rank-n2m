@@ -1691,3 +1691,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - PR 426 (Landkarte) und PR 428 sind gemergt; PR 423 bleibt offen, bis Codex weiterarbeitet.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, einundfünfzigster Teil: m = 10, Fall 2, fester Block (ChatGPT-Chat)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-20-m10-fester-block-y-transfer.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Der feste FP5-Block (Grad 0) ist bei g = 0, d = d_Ω = R = 1, t_λ > 0, s > 0 unmöglich ((20.2)–(20.5)). Weg: u_μ(H) = 0 über Ξ, dann w_μ(H) = 0 über L4 in der konstanten Richtung μ, dann ein Widerspruch zu T7 auf der Kette.
+  - Zusammen mit dem Ausschluss des bewegten Blocks entfallen bei m = 10, Fall 2 die Zweige (0, 1) und (1, 1). Offen bleiben (1, 0) und (2, 0), nur mit bewegtem Block.
+  - Für diese zwei Zweige ist der fehlende Relationstransfer auf Y-Fasern lokalisiert ((20.6)–(20.8)).
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-fester-block.md` (Lesung des Chats, von Hand): kein Fehler gefunden in (19.12) und in §2, und (20.6) nachgerechnet. Nicht nachgerechnet: der Ausschluss des bewegten Blocks bei (0, 1) im Einzelnen, (20.7), (20.8) und §3.4.
+- Beide Dateien liegen auf demselben Zweig wie der fünfzigste Teil (PR 429), weil dieser PR LOG.md bereits ändert und noch offen ist.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
