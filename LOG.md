@@ -1512,3 +1512,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/chatgpt-12-d1-vier-luecken.md` (ChatGPT-Chat, Auftrag vom Chat; eigener PR): Für d = 1 ein Haushalt max(6n − (k − g), 5s + 3Δ_H) ≤ min(12(g+2) + h* − 2ν, 13g + 25 − 5ν), daraus s ≤ 3 bei g = 0 (D1c), dazu dim(hP₂ ∩ h′P₂) ≤ 3 für unabhängige h, h′ ∈ V₁, also n ≤ 8 ⇒ dim V₁ ≤ 1 (D1e, braucht K35 für Grad 4, nur Prosa). Damit fallen m = 15 ganz und zwei der drei Tupel von m = 16. Offen: m = 10 (zwei Tupel), m = 11 (vier Tupel), m = 16 (4,0,1,0,0,7,3). Vom Chat nachgerechnet: D1c, D1e (Schnittschranke über ggT-Kürzung) und die Tabelle; kein Fehler gefunden. Die Ausschlüsse hängen nicht an der Starrheitsverschärfung D1a, die der Chat nur überflogen hat.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, achtunddreißigster Teil: Ausschnitte der Gemini-App zur Y↔Ω-Kopplung in Charakteristik 2 (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-14-char2-m9-kopplung-fragmente.md` (Gemini-App, Auftrag vom Chat): vier Python-Ausschnitte aus Geminis Denkschritten zu ⟨3,2,9⟩, Fall A, von Justus gesichert und unverändert eingefügt. Die Antwort wurde abgebrochen, die Prosa dazu liegt nicht vor.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-m9-kopplung.md` (Lesung des Chats): Die Ausschnitte enthalten weder einen Ausschluss von Fall A noch eine vollständige Gleichungsliste. Vom Chat wiederholt (`python3 -I -B`, Exitcode 0): Rang Sym³ = 10, Rang J|Ω = 8, Rang K′|Ω = 10 im Beispiel über GF(64); die zehn Geraden einer Desargues-Konfiguration liegen in neun Läufen auf einer dualen Kubik. Von Hand nachgerechnet: die Formel L = M∘T mit D_c und die Zwei-Punkte-Rechnung (mindestens drei Punkte von Y auf jeder Geraden L_ω), diese nur unter zwei Voraussetzungen, die in den Ausschnitten nicht hergeleitet sind (T blockdiagonal; m_ω auf den Fasern über L_ω getragen). Fall A bleibt wie in gemini-13 offen.
+- PR 410 und 411 sind gemergt. Der README-Nachtrag dazu ist auf Wunsch von Justus zurückgestellt, bis dort weiteres zu ändern ist.
+- Vom Chat formuliert, noch ohne Antwort: Auftrag an den ChatGPT-Chat zum Tupel (4,0,1,0,0,7,3) bei m = 16 und zu Fall 1 bei m = 10.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
