@@ -1456,3 +1456,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/pruefung-char2-m14.md` (Chat): Geminis Lemmata L1–L3 und die Schranke s ≤ 2·dim U nachgerechnet, kein Fehler gefunden; dim U ≤ g kürzer über S ∩ L₀ = 0. Vorschlag für K35 vom Grad 2 in Charakteristik 2 über das Quadrat eines Minors. Bauplan stichprobenartig abgeglichen; Fall 2 nicht nachgerechnet.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, zweiunddreißigster Teil: m = 10 Fall 2 weiter eingegrenzt, ⟨3,2,9⟩ in Charakteristik 2 begonnen (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-10-m10-fall2-kopplung.md` (ChatGPT-Chat): m = 10, Fall 2, t_λ = 0. Proportionale erste Fehlerfunktionale ausgeschlossen; im unabhängigen Fall bleibt eine enge Konstellation (E = v₀P₁ ⊆ U, dim U ≥ 3, t_all = 2, d_C = 0, zwei Minorenrichtungen). Präzisierung von Geminis L3 für positiven Defekt. Vom Chat nicht nachgerechnet.
+- `erkundung/steigung-150-31/quadratisch/gemini-12-char2-m9-schritt1.md` (Gemini-App, Auftrag vom Chat): Für ⟨3,2,9⟩ in Charakteristik 2 bleiben zwei Fälle; in Fall B gilt dim U = 1, und das im Auftrag gesetzte Ziel dim K₂(H) ≤ 7 war falsch (Fehler des Chats). Schritt 2 brach wegen Umfang ab.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
