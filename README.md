@@ -134,12 +134,13 @@ The following results come from an exploration outside the project's stages (a s
 
 | Format | Claim | Fields | Lean files (exploration) | Previously proved |
 |---|---|---|---|---|
-| ⟨3,2,9⟩ | R = 45 | characteristic ≠ 2 (upper bound: every field) | statement `erkundung/steigung-150-31/lean/paket-8/Challenge329.lean`, proof `Solution329.lean`; lower bound `paket-7/SmallRanksNine.lean`, upper bound `paket-8/Upper3x2x9.lean` | 44 (Yang) |
+| ⟨3,2,9⟩ | R = 45 | characteristic ≠ 2 (upper bound: every field) | statement `paket-8/Challenge329.lean`, proof `Solution329.lean`; lower bound `paket-7/SmallRanksNine.lean`, upper bound `paket-8/Upper3x2x9.lean` | 44 (Yang) |
 | ⟨3,2,14⟩ | R ≥ 69 | every field | `paket-8/Challenge3214.lean`, `Solution3214.lean`, `paket-7/SmallRanksAnyChar.lean` | 68 (Yang) |
 | ⟨3,2,20⟩ | R ≥ 98 | characteristic ≠ 2 | `paket-8/Challenge3220.lean`, `Solution3220.lean`, `paket-5/SmallRanks.lean` | 97 (Yang) |
 | ⟨3,2,m⟩ | 606 m ≤ 125 R, i.e. slope 606/125 ≈ 4.848 | characteristic ≠ 2 | `paket-8/ChallengeQuadraticSlope.lean`, `SolutionQuadraticSlope.lean`, `SlopeQuadraticRank.lean` | slope 24/5 (Yang; Tsyganov et al.) |
+| ⟨3,2,m⟩, m ≥ 17 | 24 m + 7 ≤ 5 R, i.e. one above Yang's bound | characteristic ≠ 2 | `paket-9/ChallengeYangPlusOne.lean`, `SolutionYangPlusOne.lean`, `YangPlusOne.lean` | ⌈(24m+2)/5⌉ (Yang); for m ≡ 2, 3 (mod 5) the family bounds above already give this |
 
-All paths are relative to `erkundung/steigung-150-31/lean/`. The written arguments, their second readings by other models and the reports of the Lean runs are in `erkundung/steigung-150-31/` (in German); `LOG.md` lists them in order. A literature check of 3 December 2026 (web search, arXiv, alphaXiv; not exhaustive) found no lower bounds for ⟨3,2,m⟩ beyond ⌈(24m+2)/5⌉ (Yang) and > 24m/5 (Tsyganov, Parkina, Samsonov, Rakhuba). Work in progress: a lower bound one above Yang's for every m ≥ 17, the format ⟨3,2,10⟩, and characteristic 2 for ⟨3,2,9⟩.
+All paths are relative to `erkundung/steigung-150-31/lean/`. The written arguments, their second readings by other models and the reports of the Lean runs are in `erkundung/steigung-150-31/` (in German); `LOG.md` lists them in order. A literature check of 3 December 2026 (web search, arXiv, alphaXiv; not exhaustive) found no lower bounds for ⟨3,2,m⟩ beyond ⌈(24m+2)/5⌉ (Yang) and > 24m/5 (Tsyganov, Parkina, Samsonov, Rakhuba). Work in progress: a bound one above Yang's for m = 10, 11, 15, 16 (characteristic ≠ 2; for 15 and 16 only written arguments so far), and characteristic 2 for ⟨3,2,9⟩.
 
 ## Stages
 

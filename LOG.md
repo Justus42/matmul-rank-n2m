@@ -1563,3 +1563,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/pruefung-char2-m9-v1-v2.md` (Lesung des Chats, von Hand): kein Fehler gefunden in Schritt 1, im Beweis von (V2) und in der Herleitung von (D). Die Zahlenbeispiele über GF(64) und GF(16) sind nicht wiederholt, weil kein Skript vorliegt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, dreiundvierzigster Teil: README-Nachtrag zu den Erkundungsergebnissen (Chat außerhalb des Projekts, auf Anweisung von Justus)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `README.md`, Abschnitt „Exploratory results (outside the stages, unchecked)“:
+  - Neue Zeile für 24m + 7 ≤ 5R bei m ≥ 17 und Charakteristik ≠ 2 (Paket 9), mit dem Hinweis, dass die Familienschranken für m ≡ 2, 3 (mod 5) dasselbe schon geben.
+  - Der Pfad in der Zeile zu ⟨3,2,9⟩ ist jetzt relativ wie die übrigen.
+  - „Work in progress“ nennt jetzt m = 10, 11, 15, 16 (Charakteristik ≠ 2; für 15 und 16 bisher nur Prosa) und Charakteristik 2 für ⟨3,2,9⟩.
+  - Tabelle „Targets“ und übrige Abschnitte unverändert.
+- Berichtigung zum zweiundvierzigsten Teil: Paket 10 (PR 418) liefert keine neue Schranke. R ≥ 59 bei m = 12 und R ≥ 64 bei m = 13 sind die Fälle k = 2 der geprüften Familienschranken 24k + 11 (`MatMulRank.lower_bound_family`) und 24k + 16 (`MatMulRank.lower_bound_family3`). Der Chat hatte das bei der Empfehlung des Auftrags übersehen. Deshalb keine README-Zeile für Paket 10.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`.
