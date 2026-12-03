@@ -1465,3 +1465,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/gemini-12-char2-m9-schritt1.md` (Gemini-App, Auftrag vom Chat): Für ⟨3,2,9⟩ in Charakteristik 2 bleiben zwei Fälle; in Fall B gilt dim U = 1, und das im Auftrag gesetzte Ziel dim K₂(H) ≤ 7 war falsch (Fehler des Chats). Schritt 2 brach wegen Umfang ab.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, dreiunddreißigster Teil: Lean-Pakete 6 und 7 (Sol über Codex, Prüfung durch den Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 404 (Codex, Stufe high, Prompt vom Chat nach `bauplan-k52-m9.md`): `erkundung/steigung-150-31/lean/paket-6/SlopeGrowthTwo.lean` (K35b `degree_two_independent` ohne 2 ≠ 0 über den Frobenius-Minor, Schnittlemma, Wachstumslemma II, K39b `large_s_defect`), `paket-6/SlopeFiberK52.lean` (FE unter Scherung `moving_fiberProp`, Faserinklusion, K52 `zero_d_quadratic_bound`, `usp_le_g`, `c_comb_injective`, `zero_d_s_bound` ohne 2 ≠ 0), `paket-7/SmallRanksNine.lean` (`rank_3_2_9`: 45 ≤ tensorRank K 3 2 9 bei (2 : K) ≠ 0), `paket-7/SmallRanksAnyChar.lean` (`rank_3_2_14_any`: 69 ≤ tensorRank K 3 2 14 über jedem Körper), `bericht-6.md`. Laut Bericht vier Dateiläufe mit Exitcode 0, Axiome nur propext, Classical.choice, Quot.sound.
+- Vom Chat nachgesehen: genau fünf neue Dateien; keine `sorry`, `admit`, `native_decide`, `axiom`, `opaque`; `variable`-Zeilen nur Körper, Längen und Verfahren; Köpfe der Endsätze und der zentralen Sätze wie im Auftrag, `degree_two_independent` ohne Annahme an die Charakteristik; SHA-256 der vier Lean-Dateien stimmen mit dem Bericht. Kein eigener Lean-Lauf. Öffentlicher Satz im Format `MatMulRank` mit Aussagen-Abgleich fehlt noch.
+- Damit liegen als Lean-Dateiläufe vor: 45 ≤ R(⟨3,2,9⟩) bei 2 ≠ 0 (mit Hopcroft–Kerr also R = 45), 69 ≤ R(⟨3,2,14⟩) über jedem Körper, 98 ≤ R(⟨3,2,20⟩) bei 2 ≠ 0.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
