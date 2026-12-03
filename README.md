@@ -167,6 +167,14 @@ This is an experiment in AI-driven mathematical research, run by a non-mathemati
 - The mathematical work is done by AI models: an orchestrating Claude session (Anthropic) that assigns single tasks to further Claude sessions. Task sessions that reported their model reported `claude-opus-5-5` (`LOG.md`); the commit trailers mostly name Claude Opus 5.5. Models from other families are used only for cross-checks: GPT 6.2 Sol (OpenAI, via OpenRouter) for independent statement checks and second readings, and earlier a Gemini model (Google). The full AI disclosure for ⟨4,2,4⟩ is in Section 8 of [the note](ergebnisse/rang-444.md). No human mathematician has reviewed the results.
 - No claim counts because a model says so. A lower bound counts only with a Lean proof that builds without `sorry`, uses only standard axioms, and whose statement was independently compared with the claim. A scheme counts only if two independently written exact-arithmetic checkers accept it.
 - Failed approaches are kept in `versuche/`.
+
+The list above describes the stages (Stages 0 to 12, from the start of the project to 30 November 2026). Since then, from 1 December 2026, the work continues as an exploration outside the stages, organised differently:
+
+- A separate Claude chat coordinates. It writes the tasks, reads every result against its sources, recomputes what it can by hand or with small scripts, and records each step in `LOG.md`.
+- Written arguments come from a ChatGPT chat and the Gemini app. Lean files, enumeration scripts and second readings come as pull requests from coding agents: Codex (OpenAI) and Antigravity (Google). Each agent's report names the model and the commands it ran.
+- Different models read each other's arguments. A chain counts as read twice only when a second model or the coordinating chat has gone through it step by step.
+- Justus decides what is merged, what is published and what is submitted. No agent contacts anyone outside the repository.
+- None of this has a status in the sense below. The results are listed separately under "Exploratory results"; the written arguments are in `erkundung/` (in German).
 - The words "proved" and "solved" are used only for items with status **geprüft** (verified).
 
 ## Status words
