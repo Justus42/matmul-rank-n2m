@@ -1494,3 +1494,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/gemini-13-char2-m9-fallA.md` (Gemini-App, Auftrag vom Chat): In Charakteristik 2 reduziert sich Fall A (3,0,0,0,1,3,0) auf eine einzige reine Quadratrelation h₀ + a₁²h₁₁ + a₂²h₂₂ = 0 mit H = ⟨h₀, h₁₁, h₂₂⟩; mit den bisherigen lokalen Werkzeugen nicht ausschließbar. Vom Chat nicht nachgerechnet.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, sechsunddreißigster Teil: README-Abschnitt zu den Erkundungsergebnissen (Chat außerhalb des Projekts, auf Anweisung von Justus)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `README.md`: neuer, getrennter Abschnitt „Exploratory results (outside the stages, unchecked)“ mit ⟨3,2,9⟩, ⟨3,2,14⟩, ⟨3,2,20⟩ und der Steigung 606/125, Verweisen auf die Lean-Dateien unter `erkundung/steigung-150-31/lean/` und dem Literaturcheck vom 03.12.2026. Tabelle „Targets“ und übrige Abschnitte unverändert.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`.
