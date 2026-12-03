@@ -1721,3 +1721,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und die vier Tupel bei m = 11 offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, dreiundfünfzigster Teil: m = 10, Fall 1, drei Haushalte (ChatGPT-Chat)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-22-m10-fall1-haushalte.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Neue Schranken für Ω-Zeilen durch einen Punkt ((22.1)–(22.3)) und eine lokale Vandermonde-Dichotomie, die von der binären ggT-Struktur abhängt ((22.4)–(22.8)).
+  - Drei bedingte Ausschlüsse unter der Annahme, dass alle Y-Fasern eindimensional sind (§1.3).
+  - Eine konstante Fassung der Graphkopplung ohne die Operatoren T, S₀ ((22.9)–(22.12)).
+  - Für die beiden Haushalte mit t = 8: Koeffizientenkopplung (22.13), verschärfte Filter für dünne Blöcke (22.15) und eine gemeinsame Zeilenquadrik auf dem φ-Träger (22.16), (22.17).
+  - Im Haushalt mit einer fehlenden guten Dimension ein virtueller Schnittpunkt (22.18), (22.19).
+  - Laut Text bleiben alle drei Haushalte offen. Er gibt Suchlisten an.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-haushalte.md` (Lesung des Chats, von Hand): kein Fehler gefunden in (22.1)–(22.8), §1.3 einschließlich des Ganzzahlbeispiels (mit `python3 -I -B` nachgezählt), (22.13), (22.15)–(22.19). Nur in der Struktur gelesen: (22.9)–(22.12). Ein Fehler im Auftrag des Chats (dünner Kernfilter pauschal 2 statt 5 bei t = 9) ist dort vermerkt.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und die vier Tupel bei m = 11 offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
