@@ -1678,3 +1678,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - PR 426 (Claude Code, Sonnet), zweiter Commit „Erkundung: Landkarte fortgeschrieben“ auf demselben Zweig, mit main nach PR 427 zusammengeführt. `stand.md` enthält jetzt die Astra-Befunde, die Rangschranke und chatgpt-18; die Dateien aus PR 423 sind vom Zweig `codex/astra-lage-gegenlesung` gelesen und als noch nicht auf main vermerkt. Vom Chat nachgesehen: weiterhin genau eine Datei im PR, Betreff ohne Zahlen. chatgpt-19 ist darin noch nicht berücksichtigt. Inhaltlich nicht gegengelesen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, fünfzigster Teil: ⟨3,2,9⟩ in Charakteristik 2, Zweig (V1), Rang neun (Gemini-App)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-17-char2-m9-rang-neun.md` (Gemini-App, Auftrag vom Chat, ohne Repo-Zugriff):
+  - Schritt 1 bestätigt Astras Herleitung von W_P ∩ W_even = 0, T invertierbar und rk M = 9 im Zweig (V1); dazu die Anmerkung, dass N(w*) = 0 tragend ist.
+  - Teilschritt 2a: rk M = 9 ist gleichbedeutend mit 18 Bedingungen E(m, i) = 0 auf den Ω-Daten, mit genau einer universellen Relation; es bleiben 17.
+  - Zwei Anläufe zu Schritt 2 bzw. 2b sind abgebrochen; Denkzusammenfassungen und Code sind beigefügt.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-m9-rang-neun.md` (Lesung des Chats): Schritt 1 und die Umformulierung in 2a halten. Der vom Chat vorgeschlagene reine Ω-Weg reicht nach Parameterzählung nicht für einen Ausschluss. Der Zweig bleibt offen.
+- PR 426 (Landkarte) und PR 428 sind gemergt; PR 423 bleibt offen, bis Codex weiterarbeitet.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
