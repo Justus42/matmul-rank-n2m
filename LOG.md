@@ -1502,3 +1502,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `README.md`: neuer, getrennter Abschnitt „Exploratory results (outside the stages, unchecked)“ mit ⟨3,2,9⟩, ⟨3,2,14⟩, ⟨3,2,20⟩ und der Steigung 606/125, Verweisen auf die Lean-Dateien unter `erkundung/steigung-150-31/lean/` und dem Literaturcheck vom 03.12.2026. Tabelle „Targets“ und übrige Abschnitte unverändert.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, siebenunddreißigster Teil: Familienschranke eins über Yang (Sol über Codex), Defekt d = 1 und die Lücken m = 10, 11, 15, 16 (ChatGPT-Chat)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 410 (Codex, Sol, Prompt vom Chat): `erkundung/steigung-150-31/lean/paket-9/` mit `YangPlusOne.lean` (`YangBounds.lower_bound_yang_plus_one`: 24 * m + 7 ≤ 5 * tensorRank K 3 2 m für 17 ≤ m bei (2 : K) ≠ 0), Challenge- und Solution-Datei für `MatMulRank.rank_three_two_yang_plus_one`, Bericht `bericht-9.md`. Weg: reiner Arithmetiksatz über die Defekte (DIM1, DIM3, Kernungleichung ohne ν, K39a, K39b, K52 als 6n ≤ r − 3m − g); d = 0 über K52, d = 1 über die Teilbarkeit von m − x durch fünf. Laut Bericht drei abschließende Dateiläufe mit Exitcode 0, Satzköpfe und Definitionsblock bytegleich.
+- Vom Chat nachgesehen: vier neue Dateien nur unter `paket-9/`; ein `sorry` nur auf dem Challenge-Satzplatz, sonst keine `sorry`, `admit`, `native_decide`, `axiom`, `opaque`, `variable`, `set_option`; Satzköpfe wie im Auftrag; SHA-256 der drei Lean-Dateien stimmen mit dem Bericht. Kein eigener Lean-Lauf.
+- `erkundung/steigung-150-31/quadratisch/chatgpt-12-d1-vier-luecken.md` (ChatGPT-Chat, Auftrag vom Chat; eigener PR): Für d = 1 ein Haushalt max(6n − (k − g), 5s + 3Δ_H) ≤ min(12(g+2) + h* − 2ν, 13g + 25 − 5ν), daraus s ≤ 3 bei g = 0 (D1c), dazu dim(hP₂ ∩ h′P₂) ≤ 3 für unabhängige h, h′ ∈ V₁, also n ≤ 8 ⇒ dim V₁ ≤ 1 (D1e, braucht K35 für Grad 4, nur Prosa). Damit fallen m = 15 ganz und zwei der drei Tupel von m = 16. Offen: m = 10 (zwei Tupel), m = 11 (vier Tupel), m = 16 (4,0,1,0,0,7,3). Vom Chat nachgerechnet: D1c, D1e (Schnittschranke über ggT-Kürzung) und die Tabelle; kein Fehler gefunden. Die Ausschlüsse hängen nicht an der Starrheitsverschärfung D1a, die der Chat nur überflogen hat.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
