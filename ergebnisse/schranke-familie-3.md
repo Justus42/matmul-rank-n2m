@@ -1,6 +1,6 @@
 # A lower bound for the tensor rank of ⟨3,2,5k+3⟩ over every field: 24k + 16, machine-checked
 
-*30 November 2026. Approved as a result of this repository by the repository owner on 30 November 2026. No human mathematician has reviewed the proof. Not submitted to any registry.*
+*30 November 2026. Approved as a result of this repository by the repository owner on 30 November 2026. No human mathematician has reviewed the proof. Registered in the Palomar registry as [PALOMAR-2026-12-03-000060](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000060&version=1) on 3 December 2026.*
 
 *Addendum, 30 November 2026: the case k = 1 that this note leaves open, ⟨3,2,8⟩, has since been settled in this repository by a separate Lean theorem, R(⟨3,2,8⟩) = 40; see [rang-328.md](rang-328.md). The text below is unchanged and describes the state before that result.*
 
@@ -84,7 +84,7 @@ Lean's kernel, Mathlib v4.36.0, the axioms `propext`, `Classical.choice`, `Quot.
 - Novelty is "to our knowledge": it rests on the literature checks recorded in `lit/`, which are not a complete survey.
 - The rank of ⟨3,2,5k+3⟩ is not determined (section 1). Nothing is claimed for k = 1 (⟨3,2,8⟩) and nothing for m ≡ 0, 1, 4 mod 5. An unreviewed survey of what the method of this note leaves open in those classes is `erkundung/s11-restklassen.md` (German).
 - The upper bound 25k + 15 is quoted from [HK69], not proved here.
-- The result is not submitted to the Palomar registry or to any other registry or archive. The files `lean/comparatorFamily3.json` and the statement and solution files have the form such an entry would need; there is no metadata file for one. No agent submits.
+- Registered in the Palomar registry as [PALOMAR-2026-12-03-000060, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000060&version=1) on 3 December 2026, submitted by the repository owner from commit `f67037cec70e5164d8e637f07d1e0e9590ce7183` (Comparator configuration `lean/comparatorFamily3.json`, metadata `lean/palomarFamily3/formalization.yaml`). Palomar's machine check passed and its automated review reported no problems. This is a registration with machine checks, not a peer review or a novelty certificate. Not submitted to any other registry or archive. No agent submits.
 
 ## 6. Sources
 

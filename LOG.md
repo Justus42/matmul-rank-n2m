@@ -1622,3 +1622,118 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Beide Dateien liegen auf demselben Zweig wie der fünfundvierzigste Teil (PR 422), weil dieser PR LOG.md bereits ändert und noch offen ist.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, siebenundvierzigster Teil: Gegenlesung und gemeinsames Gerüst (Astra über Codex), Rangschranke (9) (Astra über die Bridge)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 423 (Codex, GPT 6.2 Astra, Reasoning xhigh, Prompt vom Chat; Zwischenstand wegen Nutzungslimit): `erkundung/astra-lage-4/` mit `gegenlesen.md`, `geruest.md`, `schluss.md`, `bericht.md`.
+  - `gegenlesen.md`: Die vom Chat nicht nachgerechneten Schritte aus chatgpt-15 bis -17 werden einzeln beurteilt. Zwei Fehler in chatgpt-15 A2.1: Bei konstanter Schnittrelation L sind Ausnahmerichtungen möglich, mit einem Polynommodell als Gegenbeispiel zur Folgerung. Daraus folgt eine Lücke in A2.2 („f₁ = f₂“) und in der Zusatzspalte von A3. Ein Fehler in einer Randbemerkung von chatgpt-15 B3. Eine Lücke in B1 beim Übergang zu „E = v₀P₁“. Die geprüften Teile von chatgpt-16 §4 und chatgpt-17 §3.2 bis §4.2 halten.
+  - `geruest.md`: gemeinsame Bausteine der drei Fälle mit d = 0, p = 0, |Y| = 2k.
+  - `schluss.md`: Bei ⟨3,2,9⟩ in Charakteristik 2 im Zweig (V1) folgt W_P ∩ W_even = 0, also T invertierbar und rk M = 9; der Unterfall rk M = 10 entfällt. Für rk M = 9 bleibt eine gewichtete Summe von höchstens vier Zeilen je Faser als fehlende Aussage. Dazu eine Skizze für einen Einstieg in Lean.
+  - Vom Chat nachgesehen: vier neue Dateien nur unter `erkundung/astra-lage-4/`; jede beginnt mit der Statuszeile; kein „bewiesen“. Das eingebettete Skript wurde mit `python3 -I -B` wiederholt, Exitcode 0. SHA-256 von Skript, Ausgabe und den drei Fachdateien sowie der normierte Eigenhash des Berichts stimmen. Inhaltlich nicht gegengelesen.
+- `erkundung/astra-rangschranke/openrouter/antwort.md` (GPT 6.2 Astra über OpenRouter, Batch, Denkstufe high, Auftrag vom Chat, Go von Justus; Eingabe 64.421, Ausgabe 22.982 Tokens):
+  - Lokale Fassung von D1a: Blöcke mit δ_B = 1 und R_B = 1 liegen auf einer Geraden.
+  - Richtungsabschluss mit Rest (K) und die Geradenschranke t_λ ≤ L(v + h*).
+  - Daraus im Stratum „beitragende Blöcke auf L Geraden“ die Steigung 606/125 + 54/(125(16 + 50L)), also 267/55 bei L = 1.
+  - (9) ist nicht hergeleitet, keine neue allgemeine Steigung. B.6 bleibt unberührt, B.7 entfällt bei fester Geradenzahl.
+- `erkundung/astra-rangschranke/pruefung.md` (Lesung des Chats): kein Fehler in (K), (G1)/(G) und in der Steigungsrechnung, exakt nachgerechnet. Nicht nachgerechnet: g-Aussage, (G2), (A-K) als Unterraumaussage, (Q), Verallgemeinerung von A15.2, B.7-Rechnung.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Astra-Batch, 0,72 US-$). Außerhalb der Stufen jetzt 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+## 03.12.2026 · Palomar: B-038 und B-037 registriert (Chat außerhalb des Projekts)
+
+- **B-038** (⟨3,2,8⟩ = 40): registriert als PALOMAR-2026-12-03-000032, Version 1, am 3. Dezember 2026, eingereicht von Justus am 2. Dezember aus Commit `f67037cec70e5164d8e637f07d1e0e9590ce7183` (`lean/comparator328.json`, `lean/palomar328/formalization.yaml`). Mechanische Prüfung bestanden (Lauf 46834245372), KI-Prüfung nach Wiederherstellung der Palomar-Guthaben ohne Beanstandung.
+- **B-037** (24k+16 ≤ R(⟨3,2,5k+3⟩), k ≥ 2): entgegen dem Eintrag vom 02.12. doch einzeln eingereicht (Entscheidung von Justus), weil die Metadaten von B-038 den Begleiteintrag als „submitted together" nennen. Registriert als PALOMAR-2026-12-03-000060, Version 1, gleicher Commit (`lean/comparatorFamily3.json`, `lean/palomarFamily3/formalization.yaml`), mechanische Prüfung Lauf 47077710368, KI-Prüfung ohne Beanstandung.
+- README, `ergebnisse/rang-328.md` und `ergebnisse/schranke-familie-3.md` nennen die Einträge. Die Steigung bleibt für einen eigenen späteren Eintrag.
+- Rezeption, Websuche vom 03.12.: AI Proof Watch führt ⟨4,2,4⟩ = 26 als eigene Seite; sonst nichts gefunden.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, achtundvierzigster Teil: Korrektur zu chatgpt-15 und m = 10 (ChatGPT-Chat), Landkarte (Claude Code, Sonnet)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-18-m10-korrektur-fehlerzweige-graph.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Bestätigt Astras Befunde zu chatgpt-15 A2.1 (Ausnahmerichtungen bei konstantem L), A2.2, A3, B1 und B3 und fasst den Richtungsabschluss korrigiert neu.
+  - m = 10, Fall 2: Aus der Faktorisierung und dem korrigierten Abschluss folgt dim HP₁ = 8 und dim HP₂ = 13. Der Zweig (ν, ω) = (0, 0) entfällt (18.9), fünf Zweige bleiben offen. Ein unterwegs angekündigter Ausschluss von (0, 2) ist im Text zurückgenommen.
+  - m = 10, Fall 1: T ist im generischen Rahmen bei 2 ≠ 0 invertierbar (18.10), durch Determinantenvergleich und ohne Frobenius. Einen Ausschluss des Haushalts t = 9 gibt das nicht.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-korrektur.md` (Lesung des Chats, von Hand): kein Fehler gefunden in (18.1), (18.2), (18.9) und (18.10). Nicht nachgerechnet: A1.1 im nichtkonstanten Fall, (18.4), (18.6), die Zweige (0, 1) und (1, 1), (18.12) und (18.13).
+- PR 426 (Claude Code, Sonnet, Prompt vom Chat): `erkundung/steigung-150-31/stand.md`, eine Landkarte mit Fällen, Bausteinkatalog samt Prüfstand, gemeinsamer Struktur, Lean-Stand, Lücken und Widersprüchen.
+  - Vom Chat nachgesehen: eine neue Datei; Statuszeile vorhanden; kein „bewiesen“.
+  - Stand: main bei `8eb254b`. Die Angaben aus `erkundung/astra-lage-4/` (PR 423, beim Lauf noch offen) und `erkundung/astra-rangschranke/` (PR 424, beim Lauf noch nicht gemergt) fehlen; damit fehlen auch die von Astra gemeldeten Fehler in chatgpt-15. Die Angabe, `astra-lage-4/` liege auf keinem Zweig, trifft nicht zu (Zweig `codex/astra-lage-gegenlesung`).
+  - Inhaltlich nicht gegengelesen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, neunundvierzigster Teil: m = 10, Fall 2, Ξ-Kopplung (ChatGPT-Chat); Landkarte fortgeschrieben (Claude Code, Sonnet)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-19-m10-ausnahmeblock-kopplung.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Neue Kopplung (19.1) zwischen Ξ(b₀x) und P(c_λx) auf S.
+  - Trägerlemma (19.3): v₀ ∈ U trifft mindestens zwei Fasern des Ausnahmeblocks.
+  - Dritte Koszul-Familie für den zweiten Fehler (19.5); daraus: A ≠ 0 ⇒ Ξ(b₀v₀) = v₀, r_e = 1 ⇒ A = 0.
+  - Bei m = 10, Fall 2 entfällt der Zweig (0, 2). Für (0, 1) und (1, 1) wird jeweils der feste FP5-Block (Grad 0) erzwungen. Für die ω = 0-Zweige gilt: nichtverschwindender Y-Fehler und bewegte Relationslinie.
+  - Vier Zweige bleiben offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-kopplung.md` (Lesung des Chats, von Hand): kein Fehler gefunden in (19.1)–(19.7) und im Ausschluss von (0, 2). Nicht nachgerechnet: §1.2 im Einzelnen, §3 ((19.8)–(19.11)), (19.12) mit dem Ausschluss des bewegten Blocks, §4.2, §6.
+- PR 426 (Claude Code, Sonnet), zweiter Commit „Erkundung: Landkarte fortgeschrieben“ auf demselben Zweig, mit main nach PR 427 zusammengeführt. `stand.md` enthält jetzt die Astra-Befunde, die Rangschranke und chatgpt-18; die Dateien aus PR 423 sind vom Zweig `codex/astra-lage-gegenlesung` gelesen und als noch nicht auf main vermerkt. Vom Chat nachgesehen: weiterhin genau eine Datei im PR, Betreff ohne Zahlen. chatgpt-19 ist darin noch nicht berücksichtigt. Inhaltlich nicht gegengelesen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, fünfzigster Teil: ⟨3,2,9⟩ in Charakteristik 2, Zweig (V1), Rang neun (Gemini-App)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-17-char2-m9-rang-neun.md` (Gemini-App, Auftrag vom Chat, ohne Repo-Zugriff):
+  - Schritt 1 bestätigt Astras Herleitung von W_P ∩ W_even = 0, T invertierbar und rk M = 9 im Zweig (V1); dazu die Anmerkung, dass N(w*) = 0 tragend ist.
+  - Teilschritt 2a: rk M = 9 ist gleichbedeutend mit 18 Bedingungen E(m, i) = 0 auf den Ω-Daten, mit genau einer universellen Relation; es bleiben 17.
+  - Zwei Anläufe zu Schritt 2 bzw. 2b sind abgebrochen; Denkzusammenfassungen und Code sind beigefügt.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-m9-rang-neun.md` (Lesung des Chats): Schritt 1 und die Umformulierung in 2a halten. Der vom Chat vorgeschlagene reine Ω-Weg reicht nach Parameterzählung nicht für einen Ausschluss. Der Zweig bleibt offen.
+- PR 426 (Landkarte) und PR 428 sind gemergt; PR 423 bleibt offen, bis Codex weiterarbeitet.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, einundfünfzigster Teil: m = 10, Fall 2, fester Block (ChatGPT-Chat)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-20-m10-fester-block-y-transfer.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Der feste FP5-Block (Grad 0) ist bei g = 0, d = d_Ω = R = 1, t_λ > 0, s > 0 unmöglich ((20.2)–(20.5)). Weg: u_μ(H) = 0 über Ξ, dann w_μ(H) = 0 über L4 in der konstanten Richtung μ, dann ein Widerspruch zu T7 auf der Kette.
+  - Zusammen mit dem Ausschluss des bewegten Blocks entfallen bei m = 10, Fall 2 die Zweige (0, 1) und (1, 1). Offen bleiben (1, 0) und (2, 0), nur mit bewegtem Block.
+  - Für diese zwei Zweige ist der fehlende Relationstransfer auf Y-Fasern lokalisiert ((20.6)–(20.8)).
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-fester-block.md` (Lesung des Chats, von Hand): kein Fehler gefunden in (19.12) und in §2, und (20.6) nachgerechnet. Nicht nachgerechnet: der Ausschluss des bewegten Blocks bei (0, 1) im Einzelnen, (20.7), (20.8) und §3.4.
+- Abgelegt auf einem eigenen Zweig. Ein versehentlicher Push desselben Commits auf den bereits gemergten Zweig von PR 429 bleibt dort ohne Wirkung auf main.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, zweiundfünfzigster Teil: m = 10, Fall 2 abgeschlossen (ChatGPT-Chat); Zweig (V1) in Charakteristik 2 (Antigravity)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-21-m10-bewegter-block-abschluss.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Für den bewegten FP5-Block: die Identitäten (21.3)–(21.5) mit konstantem Punkt P* und eine korrigierte Ableitung für die z-abhängige Richtung μ, (21.6) und (21.7).
+  - Damit entfallen (ν, ω) = (2, 0) und (1, 0). Laut Text ist Fall 2 (3,0,1,0,0,4,1) bei m = 10 damit vollständig ausgeschlossen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-bewegter-block.md` (Lesung des Chats, von Hand): kein Fehler gefunden in §2 bis §5. Als gegeben genommen: L4 und (21.1).
+- PR 431 (Antigravity, Gemini 4 Neon, Reasoning high, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/antigravity-char2-rang-neun.md`.
+  - Teil 1: Ausschluss des Zweigs (V1) von Fall A bei ⟨3,2,9⟩ in Charakteristik 2, über Ausrichtung eindimensionaler Fasern, lokale Rangschranken auf L_ω, eine Vandermonde-Dichotomie und eine globale Zählung.
+  - Teil 2: Orientierungsrechnung über GF(2^k).
+  - Vom Chat nachgesehen: eine neue Datei, Statuszeile vorhanden, kein „bewiesen“; Script 1 mit `python3 -I -B` wiederholt, Exitcode 0.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-geradentraeger.md` (Lesung des Chats zu PR 431, von Hand): kein Fehler gefunden in Teil 1. Offen bleibt bei Fall A nur der Zweig r₀ = 7, (R1)–(R9).
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und die vier Tupel bei m = 11 offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, dreiundfünfzigster Teil: m = 10, Fall 1, drei Haushalte (ChatGPT-Chat)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-22-m10-fall1-haushalte.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Neue Schranken für Ω-Zeilen durch einen Punkt ((22.1)–(22.3)) und eine lokale Vandermonde-Dichotomie, die von der binären ggT-Struktur abhängt ((22.4)–(22.8)).
+  - Drei bedingte Ausschlüsse unter der Annahme, dass alle Y-Fasern eindimensional sind (§1.3).
+  - Eine konstante Fassung der Graphkopplung ohne die Operatoren T, S₀ ((22.9)–(22.12)).
+  - Für die beiden Haushalte mit t = 8: Koeffizientenkopplung (22.13), verschärfte Filter für dünne Blöcke (22.15) und eine gemeinsame Zeilenquadrik auf dem φ-Träger (22.16), (22.17).
+  - Im Haushalt mit einer fehlenden guten Dimension ein virtueller Schnittpunkt (22.18), (22.19).
+  - Laut Text bleiben alle drei Haushalte offen. Er gibt Suchlisten an.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-haushalte.md` (Lesung des Chats, von Hand): kein Fehler gefunden in (22.1)–(22.8), §1.3 einschließlich des Ganzzahlbeispiels (mit `python3 -I -B` nachgezählt), (22.13), (22.15)–(22.19). Nur in der Struktur gelesen: (22.9)–(22.12). Ein Fehler im Auftrag des Chats (dünner Kernfilter pauschal 2 statt 5 bei t = 9) ist dort vermerkt.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und die vier Tupel bei m = 11 offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.

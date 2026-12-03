@@ -14,7 +14,7 @@ Status **geprüft** (verified by the project's rules), Lean 4.36.0 with Mathlib 
 | ⟨3,2,7⟩ | R = **35** | 34 (Yang) | `MatMulRank.rank_three_two_seven_eq_35` | [PALOMAR-2026-11-29-000120](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000120&version=1) | [rang-327](ergebnisse/rang-327.md) |
 | ⟨3,2,8⟩ | R = **40** | 39 (Yang) | `MatMulRank.rank_three_two_eight_eq_40` | [PALOMAR-2026-12-03-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000032&version=1) | [rang-328](ergebnisse/rang-328.md) |
 | ⟨3,2,5k+2⟩, k ≥ 1 | R ≥ **24k + 11** | 24k + 10 (Yang) | `MatMulRank.lower_bound_family` | [PALOMAR-2026-11-30-000043](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000043&version=1) | [schranke-familie](ergebnisse/schranke-familie.md) |
-| ⟨3,2,5k+3⟩, k ≥ 2 | R ≥ **24k + 16** | 24k + 15 (Yang) | `MatMulRank.lower_bound_family3` | submitted 3 December 2026, review pending | [schranke-familie-3](ergebnisse/schranke-familie-3.md) |
+| ⟨3,2,5k+3⟩, k ≥ 2 | R ≥ **24k + 16** | 24k + 15 (Yang) | `MatMulRank.lower_bound_family3` | [PALOMAR-2026-12-03-000060](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000060&version=1) | [schranke-familie-3](ergebnisse/schranke-familie-3.md) |
 
 - The upper bounds 26, 35 and 40 are the values of the formula of Hopcroft and Kerr (technical report 1969, journal 1971), who conjectured that their algorithms are optimal for all formats p×2 by 2×n; here they are Lean theorems with explicit algorithms. The lower bounds are, to our knowledge, proved here for the first time (literature checks recorded in the notes).
 - The two family bounds are one above Yang's bound ⌈(24m+2)/5⌉; the ranks themselves stay open (for k = 2: 59 ≤ R(⟨3,2,12⟩) ≤ 60 and 64 ≤ R(⟨3,2,13⟩) ≤ 65; upper bounds from the Hopcroft–Kerr formula, quoted, not formalised here).
@@ -101,7 +101,7 @@ theorem lower_bound_family3 (K : Type u) [Field K] (k : ℕ) (hk : 2 ≤ k) :
     24 * k + 16 ≤ tensorRank K 3 2 (5 * k + 3)
 ```
 
-The proof is in `lean/MatMulRank/SolutionFamily3.lean`; it transfers `YangBounds.Fam3.lower_bound_family3`. Machine checks on commit `ba6273f`, repeated on `76fdf7c` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/schranke-familie-3.md](ergebnisse/schranke-familie-3.md). Files of the Palomar entry: `lean/comparatorFamily3.json`, `lean/palomarFamily3/formalization.yaml`. The repository owner submitted it on 3 December 2026 from commit `f67037c`; the automated review is pending. No agent submits.
+The proof is in `lean/MatMulRank/SolutionFamily3.lean`; it transfers `YangBounds.Fam3.lower_bound_family3`. Machine checks on commit `ba6273f`, repeated on `76fdf7c` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/schranke-familie-3.md](ergebnisse/schranke-familie-3.md). Files of the Palomar entry: `lean/comparatorFamily3.json`, `lean/palomarFamily3/formalization.yaml`. The repository owner submitted it; it is registered as [PALOMAR-2026-12-03-000060, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000060&version=1), submitted from commit `f67037c`. No agent submits.
 
 ### Files of the first Palomar entry (⟨4,2,4⟩)
 
