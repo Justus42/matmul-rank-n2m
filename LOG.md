@@ -1484,3 +1484,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuheitscheck (Websuche, arXiv, alphaXiv; nicht erschöpfend): Für ⟨3,2,9⟩, ⟨3,2,14⟩ und ⟨3,2,20⟩ keine Schranken über Yang (⌈(24m+2)/5⌉) und Tsyganov u. a. gefunden; arXiv:2603.07280 betrifft ⟨2,3,4⟩ über 𝔽₂ und ändert nichts.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, fünfunddreißigster Teil: öffentliche Sätze und Obergrenze (Sol über Codex), ⟨3,2,9⟩ in Charakteristik 2, Fall A (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 407 (Codex, Stufe high, Prompt vom Chat): `erkundung/steigung-150-31/lean/paket-8/` mit `Upper3x2x9.lean` (Verfahren der Länge 45 über jedem Körper aus zwei Hopcroft–Kerr-Spaltenblöcken), Challenge- und Solution-Dateien für `rank_three_two_nine_eq_45` (bei (2 : K) ≠ 0), `rank_three_two_fourteen_ge_69` (jeder Körper), `rank_three_two_twenty_ge_98` (bei (2 : K) ≠ 0) und `rank_three_two_quadratic_slope_lower_bound` (606 * m ≤ 125 * tensorRank K 3 2 m bei (2 : K) ≠ 0) samt `SlopeQuadraticRank.lean`, Bericht `bericht-8.md`. Laut Bericht zehn Dateiläufe mit Exitcode 0, Satzkopfvergleiche und Bytevergleiche der Definitionsblöcke gleich.
+- Vom Chat nachgesehen: elf neue Dateien nur unter `paket-8/`; je ein `sorry` nur auf den vier Challenge-Satzplätzen, sonst keine `sorry`, `admit`, `native_decide`, `axiom`, `opaque`; `variable` nur Körper; Köpfe der Challenge-Sätze wie im Auftrag; SHA-256 aller zehn Lean-Dateien stimmen mit dem Bericht; Definitionsblock aller vier Challenge-Dateien bytegleich mit `lean/MatMulRank/Challenge.lean` (eigener Vergleich). Kein eigener Lean-Lauf.
+- `erkundung/steigung-150-31/quadratisch/gemini-13-char2-m9-fallA.md` (Gemini-App, Auftrag vom Chat): In Charakteristik 2 reduziert sich Fall A (3,0,0,0,1,3,0) auf eine einzige reine Quadratrelation h₀ + a₁²h₁₁ + a₂²h₂₂ = 0 mit H = ⟨h₀, h₁₁, h₂₂⟩; mit den bisherigen lokalen Werkzeugen nicht ausschließbar. Vom Chat nicht nachgerechnet.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
