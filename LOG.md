@@ -1436,3 +1436,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Einordnung des Chats: Mit skalaren Ungleichungen allein ist über 606/125 nicht mehr hinauszukommen; eine bessere Steigung braucht Struktur der Fehlerräume oder Fasern.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, dreißigster Teil: Lean-Pakete 4 (schlank) und 5 (Sol über Codex, Prüfung durch den Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 402 (Codex, Stufe high, Prompt vom Chat): `erkundung/steigung-150-31/lean/paket-4/SlopeQuadraticBound.lean` (T-49, T-50, Kernungleichung `quadratic_kernel_inequality`), `paket-5/SlopeGrowth.lean` (`alpha_derivative`, K35a `degree_one_independent`, Wachstumslemma I `degree_one_growth`, K39a `positive_s_defect`), `paket-5/SmallRanks.lean` (Endsätze `rank_3_2_14`: 69 ≤ tensorRank K 3 2 14 und `rank_3_2_20`: 98 ≤ tensorRank K 3 2 20, jeweils bei (2 : K) ≠ 0) und `bericht-4.md`. Laut Bericht Lean 4.36.0, Mathlib v4.36.0, drei Dateiläufe mit Exitcode 0, Axiome nur propext, Classical.choice, Quot.sound; T-51 ausgelassen.
+- Vom Chat nachgesehen: genau vier neue Dateien; keine `sorry`, `admit`, `native_decide`, `axiom`, `opaque`; `variable`-Zeilen ohne versteckte Annahmen; Köpfe von T-49, T-50, Kernungleichung und Endsätzen wie im Auftrag; SHA-256 der drei neuen und der Paket-1–3-Dateien stimmen mit dem Bericht überein. Kein eigener Lean-Lauf. Der Endsatz nutzt `YangBounds.tensorRank`; ein öffentlicher Satz im Format von `MatMulRank` mit Aussagen-Abgleich fehlt noch.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
