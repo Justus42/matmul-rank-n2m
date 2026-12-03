@@ -1779,3 +1779,31 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand Charakteristik 2, ⟨3,2,9⟩ (Prosa): Bei Fall A ist nur der Zweig r₀ = 7 offen, jetzt stark eingeengt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, sechsundfünfzigster Teil: m = 10 Fall 1, höherdimensionale Fasern (ChatGPT-Chat); zwei Tupel bei m = 11 (GPT 6.2 Sol)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-23-m10-fall1-zweidimensionale-fasern.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Neu:
+    - Konkurrenzschranke auch am Basispunkt P* ((23.1)) und ein Differentialfilter ((23.3)).
+    - Rang-eins-Form und Spektralpaar je Block ((23.5)–(23.7)).
+    - Ein lokales Gegenmodell über Q: vier ausgerichtete Zeilen an einem 2er-Block, verträglich mit den lokalen Gleichungen.
+    - Klassen-Doppelzählung (23.10). Sie schließt beliebige Faserverteilungen bei vollständiger Ausrichtung und einfachen gemeinsamen Spektralräumen aus.
+    - Höchstens eine teilerfreie, nicht ausgerichtete Zeile in der B-Alternative.
+    - Eine Ganzzahl-Restliste (§3.1).
+  - Laut Text bleiben alle drei Haushalte offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-zweidimensionale-fasern.md` (Lesung des Chats, von Hand): kein Fehler gefunden in (23.1)–(23.6), im Spektralpaar, im Viererbeispiel, in §2.1, §2.2 und der Tabelle §3.1 (Skript aus dem Text mit `python3 -I -B` wiederholt). Nicht nachgerechnet: §1.4, (23.13), das Sechserbeispiel und §4.
+- PR 437 (Codex, GPT 6.2 Sol, Reasoning high, Prompt vom Chat): `erkundung/sol-m11/herleitung.md` und `bericht.md`.
+  - P(c_μκ(J)) = 0 im festen und im bewegten Block (5).
+  - Neue Rechnung (6)–(8): u_λ hat auf H Rang höchstens eins, mit demselben Funktional wie u_μ.
+  - Laut Text sind damit bei r = 54 die Tupel (3,1,1,0,0,5,2) (gegen ε ≥ 2) und (3,0,1,0,1,4,1) (gegen (A15.2)) ausgeschlossen.
+  - Vom Chat nachgesehen: zwei neue Dateien, Statuszeilen, keine Urteilswörter.
+- `erkundung/steigung-150-31/quadratisch/pruefung-sol-m11.md` (Lesung des Chats, von Hand):
+  - Kein Fehler gefunden in (5)–(8), im Rang-eins-Schluss und in beiden Abschlüssen.
+  - Nicht nachgerechnet: t_all > 0 für Tupel B im Nullzweig, die Kopplung (2) im Einzelnen und die Eingänge aus C15.
+  - Vermerkt ist ein Fehler im Auftrag des Chats: Die Länge bei m = 11 ist 54, nicht 55.
+- Antigravity (Gemini 4 Neon, Reasoning high) hat die Fortsetzung zu PR 436 wegen eines Zeitkontingents abgebrochen, ohne eine Datei abzulegen. Laut Zwischenstand ist die Lücke in Satz 5 bei N₂ = 3 in Prosa geschlossen, aber noch nicht aufgeschrieben.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 sind die Tupel (3,0,0,0,3,3,0) und (4,0,1,0,0,4,0) offen. Die Rechnung (6)–(8) ist noch nicht unabhängig gegengelesen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
