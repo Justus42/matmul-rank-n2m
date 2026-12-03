@@ -1663,3 +1663,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Inhaltlich nicht gegengelesen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, neunundvierzigster Teil: m = 10, Fall 2, Ξ-Kopplung (ChatGPT-Chat); Landkarte fortgeschrieben (Claude Code, Sonnet)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-19-m10-ausnahmeblock-kopplung.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Neue Kopplung (19.1) zwischen Ξ(b₀x) und P(c_λx) auf S.
+  - Trägerlemma (19.3): v₀ ∈ U trifft mindestens zwei Fasern des Ausnahmeblocks.
+  - Dritte Koszul-Familie für den zweiten Fehler (19.5); daraus: A ≠ 0 ⇒ Ξ(b₀v₀) = v₀, r_e = 1 ⇒ A = 0.
+  - Bei m = 10, Fall 2 entfällt der Zweig (0, 2). Für (0, 1) und (1, 1) wird jeweils der feste FP5-Block (Grad 0) erzwungen. Für die ω = 0-Zweige gilt: nichtverschwindender Y-Fehler und bewegte Relationslinie.
+  - Vier Zweige bleiben offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-kopplung.md` (Lesung des Chats, von Hand): kein Fehler gefunden in (19.1)–(19.7) und im Ausschluss von (0, 2). Nicht nachgerechnet: §1.2 im Einzelnen, §3 ((19.8)–(19.11)), (19.12) mit dem Ausschluss des bewegten Blocks, §4.2, §6.
+- PR 426 (Claude Code, Sonnet), zweiter Commit „Erkundung: Landkarte fortgeschrieben“ auf demselben Zweig, mit main nach PR 427 zusammengeführt. `stand.md` enthält jetzt die Astra-Befunde, die Rangschranke und chatgpt-18; die Dateien aus PR 423 sind vom Zweig `codex/astra-lage-gegenlesung` gelesen und als noch nicht auf main vermerkt. Vom Chat nachgesehen: weiterhin genau eine Datei im PR, Betreff ohne Zahlen. chatgpt-19 ist darin noch nicht berücksichtigt. Inhaltlich nicht gegengelesen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
