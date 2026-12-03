@@ -1607,3 +1607,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Entscheidung von Justus zu den nächsten Aufträgen: Rangschranke (9) über die Bridge (Astra; Kosten werden vorher geschätzt, Anfrage erst nach „Go“), alles Übrige über Codex.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, sechsundvierzigster Teil: m = 10, Fall 1, Richtungsabschluss und Inzidenzen (ChatGPT-Chat)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-17-m10-inzidenzen-richtungsabschluss.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - (16.5) neu hergeleitet.
+  - Generischer Richtungsabschluss in den Fällen 1a und 1b trotz h* = 2, damit H_{K′} = J; der t = 8-Haushalt mit dim H_{K′} = 11 entfällt.
+  - Konikenbedingung (17.3) aus den drei Graphzeilen; bei (V1) mindestens drei aktive Y-Punkte je Ω-Gerade, auch bei 2 ≠ 0.
+  - Spektral- und Faserfilter, Rohkonstanz, Gruppenrang je Ω-Gerade, Koeffizientenrang ≥ 2 und Teilergrad ≤ 1 für κ₀, konstante Hyperebene C_J in beiden t = 8-Zweigen.
+  - Drei Haushalte bleiben offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-inzidenzen.md` (Lesung des Chats, von Hand): kein Fehler gefunden in §1, §2 und §3.1. Nicht nachgerechnet: §3.2, §3.3, §4, §5, §7.
+- Beide Dateien liegen auf demselben Zweig wie der fünfundvierzigste Teil (PR 422), weil dieser PR LOG.md bereits ändert und noch offen ist.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
