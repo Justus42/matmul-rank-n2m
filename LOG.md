@@ -1576,3 +1576,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Berichtigung zum zweiundvierzigsten Teil: Paket 10 (PR 418) liefert keine neue Schranke. R ≥ 59 bei m = 12 und R ≥ 64 bei m = 13 sind die Fälle k = 2 der geprüften Familienschranken 24k + 11 (`MatMulRank.lower_bound_family`) und 24k + 16 (`MatMulRank.lower_bound_family3`). Der Chat hatte das bei der Empfehlung des Auftrags übersehen. Deshalb keine README-Zeile für Paket 10.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, vierundvierzigster Teil: m = 10, Fall 1 (ChatGPT-Chat); Arbeitsweise im README (Chat außerhalb des Projekts, auf Anregung von Justus)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-16-m10-kubische-relation-y-transfer.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Die Identität B3 aus chatgpt-13 wird vollständig hergeleitet.
+  - Charakteristikfreier Transfer jeder Polynomrelation von J auf Y auf die π-Bilder, aus D = 0 und |Y| = 2k.
+  - Zwei blockdiagonale Operatoren S₀ und T.
+  - Neue Schranke 8 ≤ dim(J|_Ω + π(J)|_Ω) ≤ 9, dazu der exakte Kern der Ω-Paarabbildung und Bedingungen an die einzige kubische Relation in den Fällen 1a und 1b.
+  - Bei m = 11, d = 0 gilt ebenfalls p = 0 und |Y| = 2k.
+  - Kein Ausschluss.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-y-transfer.md` (Lesung des Chats, von Hand): kein Fehler gefunden in §1, §2, §3 und im Schluss auf p = 0 in §6. Nicht nachgerechnet: (16.5), §4, §4.1.
+- `README.md`, Abschnitt „How this project works“: Ein Absatz ergänzt. Er sagt, dass die Liste die Stufen beschreibt, und wie die Erkundung seit dem 01.12.2026 arbeitet: koordinierender Claude-Chat, Prosa von ChatGPT-Chat und Gemini-App, Pull Requests von Codex und Antigravity, gegenseitiges Gegenlesen, Entscheidungen bei Justus, kein Status. Übrige Abschnitte unverändert.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`.
