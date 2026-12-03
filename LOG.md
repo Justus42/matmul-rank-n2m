@@ -1532,3 +1532,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/pruefung-m16-m10-restfaelle.md` (Lesung des Chats, von Hand): kein Fehler gefunden. Nachgerechnet sind A0, A1, (A-K), A3, A4 mit A4.1 und A4.2 (einschließlich des Abschlusses in einer Richtung über h* = 0 und e = 0) sowie B1, B2 und die Fundstellenkorrektur zu K36. Hinweis: Die Gleichheit in A0 wird für den Ausschluss nicht gebraucht. Nicht nachgerechnet: B3. Dazu ein Vorschlag des Chats für den Zweig V₁ = 0 bei m = 16.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, vierzigster Teil: Abschluss bei m = 16 und Kopplung bei m = 10 (ChatGPT-Chat)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-14-m16-abschluss-m10-kopplung.md` (ChatGPT-Chat, Auftrag vom Chat): Im Zweig V₁ = 0 von (4,0,1,0,0,7,3) bei m = 16 faktorisiert u_μ nicht durch u_λ. Grund ist eine Zählung mit dem Q17-Zeugen auf dem gemeinsamen Fehlerkern: 12 ≤ dim K₂(C) ≤ 10. Dazu ein Abschluss in generischer Richtung: dim V₀P₁ = 7 und D_ℓ(H) = V₀. Mit (A-K) und K35a ist der Zweig ausgeschlossen. Laut Text ist m = 16 bei 2 ≠ 0 damit abgeschlossen, unter der vorgegebenen Restliste. Für m = 10, Fall 2 mit t_λ = 1 ist die Faktorisierung von u_μ durch u_λ notwendig; dieser Fall bleibt offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m16-abschluss.md` (Lesung des Chats, von Hand): kein Fehler gefunden in §1 bis §3. Nachgerechnet sind die Zeilenfehlerformel aus u_j und D2*, der Multiplikator f = c_μ/c_λ, die gemeinsame Diagonalisierung, die Zählung 12 ≤ 10, die Determinanten- und Kreuzproduktrechnung in §2.1, das Büschellemma (mit den Kronecker-Blöcken verträglich), §2.3 und §3. Übernommen und nicht neu hergeleitet: R1, L4 und D2*. §4 nur gelesen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
