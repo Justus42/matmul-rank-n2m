@@ -1445,3 +1445,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vom Chat nachgesehen: genau vier neue Dateien; keine `sorry`, `admit`, `native_decide`, `axiom`, `opaque`; `variable`-Zeilen ohne versteckte Annahmen; Köpfe von T-49, T-50, Kernungleichung und Endsätzen wie im Auftrag; SHA-256 der drei neuen und der Paket-1–3-Dateien stimmen mit dem Bericht überein. Kein eigener Lean-Lauf. Der Endsatz nutzt `YangBounds.tensorRank`; ein öffentlicher Satz im Format von `MatMulRank` mit Aussagen-Abgleich fehlt noch.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, einunddreißigster Teil: ⟨3,2,14⟩ in Charakteristik 2, Bauplan für ⟨3,2,9⟩, m = 10 Fall 2 (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-11-char2-m14.md` (Gemini-App, Auftrag vom Chat): ohne 2 ≠ 0 folgt bei d = 0 die Schranke s ≤ 2·dim U ≤ 2g; damit fallen für m = 14, r = 68 alle Tupel. Prosabeweis-Kandidat R(⟨3,2,14⟩) ≥ 69 über jedem Körper.
+- `erkundung/steigung-150-31/lean/bauplan-k52-m9.md` (ChatGPT-Chat): Bauplan T-60 bis T-77 für 45 ≤ tensorRank K 3 2 9 bei (2 : K) ≠ 0 über K52; nutzt die vorhandene Faserinklusion L-15.
+- `erkundung/steigung-150-31/quadratisch/chatgpt-9-m10-fall2.md` (ChatGPT-Chat): m = 10, Fall 2, Unterfall t_λ = 0 bis auf einen Haushalt eingegrenzt.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-m14.md` (Chat): Geminis Lemmata L1–L3 und die Schranke s ≤ 2·dim U nachgerechnet, kein Fehler gefunden; dim U ≤ g kürzer über S ∩ L₀ = 0. Vorschlag für K35 vom Grad 2 in Charakteristik 2 über das Quadrat eines Minors. Bauplan stichprobenartig abgeglichen; Fall 2 nicht nachgerechnet.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
