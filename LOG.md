@@ -1552,3 +1552,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-150-31/quadratisch/pruefung-m10-m11-fehlerkerne.md` (Lesung des Chats, von Hand): kein Fehler in A15.2 gefunden, einschließlich der ψ-Identität und der Q17-Zeugen in A1.2 und A1.3. A2, A3 und Teil B sind weitgehend nur gelesen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, zweiundvierzigster Teil: Schranken bei m = 12 und m = 13 (Sol über Codex), Charakteristik 2 bei ⟨3,2,9⟩, Fall A (Gemini-App)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 418 (Codex, Sol, Prompt vom Chat): `erkundung/steigung-150-31/lean/paket-10/` mit `YangPlusOneSmall.lean` (`YangBounds.lower_bound_yang_plus_one_small`: 24 * m + 7 ≤ 5 * tensorRank K 3 2 m für m = 12 ∨ m = 13 bei (2 : K) ≠ 0), Challenge- und Solution-Dateien für `MatMulRank.rank_three_two_twelve_ge_59` und `MatMulRank.rank_three_two_thirteen_ge_64`, Bericht `bericht-10.md`. Weg: der Beweis aus Paket 9. Laut Bericht dient 17 ≤ m dort außerhalb des Arithmetikteils nur zur Herleitung von 3 ≤ m für Yangs Satz. Grundlage ist die leere Aufzählung aus PR 415. Laut Bericht fünf Lean-Läufe mit Exitcode 0. Diese PR ändert LOG.md nicht; der Eintrag steht hier.
+- Vom Chat nachgesehen: sechs neue Dateien nur unter `paket-10/`. Je ein `sorry` nur auf den beiden Challenge-Satzplätzen; sonst keine `sorry`, `admit`, `native_decide`, `axiom`, `opaque`, `variable`, `set_option`. Satzköpfe wie im Auftrag. SHA-256 aller fünf Lean-Dateien stimmen mit dem Bericht. Definitionsblock beider Challenge-Dateien bytegleich mit `lean/MatMulRank/Challenge.lean`. Die Solution-Sätze hängen laut Bericht nur von propext, Classical.choice und Quot.sound ab. Kein eigener Lean-Lauf.
+- `erkundung/steigung-150-31/quadratisch/gemini-15-char2-m9-v1-v2.md` (Gemini-App, Auftrag vom Chat): (V2) folgt aus D = 0 und b₀π(h) ∈ K′. (V1) folgt nur unter einer Dimensionsbedingung. (D) folgt aus (V1) und (V2). Dazu eine endliche Suchfrage (S1)–(S10) für den Zweig mit (V1). Fall A bleibt offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-m9-v1-v2.md` (Lesung des Chats, von Hand): kein Fehler gefunden in Schritt 1, im Beweis von (V2) und in der Herleitung von (D). Die Zahlenbeispiele über GF(64) und GF(16) sind nicht wiederholt, weil kein Skript vorliegt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
