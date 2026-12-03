@@ -1592,3 +1592,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `README.md`, Abschnitt „How this project works“: Ein Absatz ergänzt. Er sagt, dass die Liste die Stufen beschreibt, und wie die Erkundung seit dem 01.12.2026 arbeitet: koordinierender Claude-Chat, Prosa von ChatGPT-Chat und Gemini-App, Pull Requests von Codex und Antigravity, gegenseitiges Gegenlesen, Entscheidungen bei Justus, kein Status. Übrige Abschnitte unverändert.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, fünfundvierzigster Teil: Restfall von (V1) bei ⟨3,2,9⟩ in Charakteristik 2 (Gemini-App)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-16-char2-m9-v1-restfall.md` (Gemini-App, Auftrag vom Chat):
+  - H_{K′} = J, über die Koszul-Surjektivität (e = 0) und die einzige quadratische Relation.
+  - Exakte Äquivalenzen für (V1).
+  - dim(J|_Ω + π(J)|_Ω) ≥ 7, damit (V1) bis auf den Restfall r₀ = 7 mit dim J₀ = 2.
+  - Weitere Struktursätze (N = M∘S₀, Faserschranke N₂ ≤ 4 bei rk M = 10) und die Gleichungsliste (R1)–(R9) des Restfalls.
+  - Fall A bleibt offen.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-m9-v1-restfall.md` (Lesung des Chats, von Hand): kein Fehler in Schritt 1 und Schritt 3.1 gefunden. Nicht nachgerechnet: 3.2, (R1)–(R9) und die GF(64)-Läufe (kein Skript).
+- Entscheidung von Justus zu den nächsten Aufträgen: Rangschranke (9) über die Bridge (Astra; Kosten werden vorher geschätzt, Anfrage erst nach „Go“), alles Übrige über Codex.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
