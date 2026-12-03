@@ -1426,3 +1426,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vom Chat nachgesehen: nur neue Dateien unter `erkundung/astra-lage-3/`; Skripte nur Standardbibliothek; alle drei selbst laufen lassen (Exitcode 0), Ausgaben zeichengleich. Nachgerechnet: B(E) = P(b₀Z) und der Schluss d_Ω = 0 ⇒ E = 0 (M_Ω = U ⊕ Z ist a-invariant, b₀ ist auf Ω ein Polynom in ℓ). Nicht nachgerechnet: die Zerlegung (3), (4b), (4c), die Ungleichung (1) im Einzelnen und die Zertifikate.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, neunundzwanzigster Teil: Rangschranke (9) und Grenze der skalaren Methode (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-8-rangschranke.md` (ChatGPT-Chat, Prompt vom Chat): Kurzprüfung von Astras (3), (4c) und (1), kein Fehler gefunden. Die Rangschranke (9) bleibt offen. Neu als Prosa: FP1–FP7 (Ableitung und fester Minorenraum, konstantes Büschel, Stabilisatorblöcke, Ausnahmeblock bei d_Ω = 1, projizierter zweiter Fehler). Dazu ganzzahlige Gegenprofile: für m = 10, r = 49 und als Folge mit r/m → 606/125, verträglich mit allen bisherigen skalaren Ungleichungen samt Kettenschranken, aber ohne Brent-Zerlegung. Bedingte Steigungen für t_λ − d_Y ≤ c·d + βg und für t_W ≤ α·t_λ.
+- Vom Chat nachgesehen: Die Python-Anlage (nur `fractions`, `math`) selbst laufen lassen, alle Prüfungen bestanden, Steigungstabelle reproduziert. FP1–FP7 nicht im Einzelnen nachgerechnet.
+- Einordnung des Chats: Mit skalaren Ungleichungen allein ist über 606/125 nicht mehr hinauszukommen; eine bessere Steigung braucht Struktur der Fehlerräume oder Fasern.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
