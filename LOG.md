@@ -1475,3 +1475,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Damit liegen als Lean-Dateiläufe vor: 45 ≤ R(⟨3,2,9⟩) bei 2 ≠ 0 (mit Hopcroft–Kerr also R = 45), 69 ≤ R(⟨3,2,14⟩) über jedem Körper, 98 ≤ R(⟨3,2,20⟩) bei 2 ≠ 0.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, vierunddreißigster Teil: Starrheitslemma bei d_Ω = 1, Neuheitscheck (Chat außerhalb des Projekts)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-11-m10-starrheit.md` (ChatGPT-Chat): Starrheitslemma (d_Ω = 1, T₁ und T₂ unabhängig ⇒ N = U ⊕ Z ist a-invariant und b₀N ⊆ N); damit fällt der Unterfall t_λ = 0 von m = 10, Fall 2. Vom Chat nachgerechnet (Kommutativität modulo M, Unabhängigkeit über K35a und Kern L₀ von B, Klasse von b₀v₀ in M/N ungleich null), kein Fehler gefunden. Offen für m = 10: Fall 2 mit t_λ = 1 und Fall 1.
+- Neuheitscheck (Websuche, arXiv, alphaXiv; nicht erschöpfend): Für ⟨3,2,9⟩, ⟨3,2,14⟩ und ⟨3,2,20⟩ keine Schranken über Yang (⌈(24m+2)/5⌉) und Tsyganov u. a. gefunden; arXiv:2603.07280 betrifft ⟨2,3,4⟩ über 𝔽₂ und ändert nichts.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
