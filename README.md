@@ -2,21 +2,37 @@
 
 How many multiplications are needed, at minimum, to multiply an n×2 matrix by a 2×m matrix?
 
-This repository works on the exact tensor rank of the small matrix multiplication formats ⟨n,2,m⟩ over arbitrary fields. Lower bounds here count only as machine-checked Lean proofs; upper bounds count only as schemes confirmed by two independent exact checkers (for ⟨4,2,4⟩ the upper bound is also a Lean theorem).
+This repository works on the exact tensor rank of the small matrix multiplication formats ⟨n,2,m⟩ over arbitrary fields. Lower bounds count only as machine-checked Lean proofs whose statement was independently compared with the claim; upper bounds count only as schemes confirmed by two independent exact checkers, or as Lean theorems. No human mathematician has reviewed the results. Details of the rules: [How this project works](#how-this-project-works).
 
-**Status:** Three exact ranks and lower bounds for two infinite families are proved here as Lean theorems. The newest: R(⟨3,2,8⟩) = 40 over every field, `MatMulRank.rank_three_two_eight_eq_40` (30 November 2026; the previously proved lower bound was 39; see the table and [the note](ergebnisse/rang-328.md); not submitted to a registry; no human review). The second family: R(⟨3,2,5k+3⟩) ≥ 24k + 16 over every field for every k ≥ 2, `MatMulRank.lower_bound_family3` (30 November 2026, one above the previously proved bound; the rank itself stays open; see the table and [the note](ergebnisse/schranke-familie-3.md); not submitted to a registry; no human review). The first family: R(⟨3,2,5k+2⟩) ≥ 24k + 11 over every field for every k ≥ 1, `MatMulRank.lower_bound_family` (29 November 2026, one above the previously proved bound; the rank itself stays open for k ≥ 2; see the table and [the note](ergebnisse/schranke-familie.md); registered in the Palomar registry as [PALOMAR-2026-11-30-000043, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000043&version=1), submitted from commit `34e45d2a0e24d2a855e5a5e1efa89273cc0d42a5`; no human review). The earlier exact ranks: R(⟨3,2,7⟩) = 35 over every field, `MatMulRank.rank_three_two_seven_eq_35` (29 November 2026, see the table and [the note](ergebnisse/rang-327.md); registered in the Palomar registry as [PALOMAR-2026-11-29-000120, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000120&version=1) on 29 November 2026, submitted from commit `5880fa6fa84c4462b3fe8c2f993aaf220c37ff89`; no human review). R(⟨4,2,4⟩) = 26 over every field, stated and proved as one Lean theorem, `MatMulRank.rank_four_two_four_eq_26`, on Lean 4.36.0 with Mathlib v4.36.0 (see the table and [the note](ergebnisse/rang-444.md)). Stage 5 has ended: the Lean library was ported from Lean 4.19.0 to Lean 4.36.0, and the files for an entry in the Palomar registry were prepared in `lean/`. The repository owner submitted the entry for ⟨4,2,4⟩ to the Palomar registry. It is registered as [PALOMAR-2026-11-26-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1), for commit `53e9608398bbeaaa7b9306d5b732f23ff6997171`, registered on 26 November 2026 at 23:18:25 UTC. According to the repository owner, Palomar's machine check passed and its automated review (review model `codex:gpt-6-sol`) reported no issues. The repository owner reports the same for the ⟨3,2,7⟩ entry (machine check passed and automated review without issues on 29 November 2026). This is a registration with machine checks, not a peer review or an expert opinion; human review: none. Palomar describes itself as still being in a test phase. See [STATUS.md](STATUS.md).
+## Results
 
-## Targets
+Status **geprüft** (verified by the project's rules), Lean 4.36.0 with Mathlib v4.36.0, over every field:
+
+| Format | Result | Previously proved | Lean theorem | Palomar registry | Note |
+|---|---|---|---|---|---|
+| ⟨4,2,4⟩ | R = **26** | 25 (Yang) | `MatMulRank.rank_four_two_four_eq_26` | [PALOMAR-2026-11-26-000064](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1) | [rang-444](ergebnisse/rang-444.md) |
+| ⟨3,2,7⟩ | R = **35** | 34 (Yang) | `MatMulRank.rank_three_two_seven_eq_35` | [PALOMAR-2026-11-29-000120](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000120&version=1) | [rang-327](ergebnisse/rang-327.md) |
+| ⟨3,2,8⟩ | R = **40** | 39 (Yang) | `MatMulRank.rank_three_two_eight_eq_40` | [PALOMAR-2026-12-03-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000032&version=1) | [rang-328](ergebnisse/rang-328.md) |
+| ⟨3,2,5k+2⟩, k ≥ 1 | R ≥ **24k + 11** | 24k + 10 (Yang) | `MatMulRank.lower_bound_family` | [PALOMAR-2026-11-30-000043](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000043&version=1) | [schranke-familie](ergebnisse/schranke-familie.md) |
+| ⟨3,2,5k+3⟩, k ≥ 2 | R ≥ **24k + 16** | 24k + 15 (Yang) | `MatMulRank.lower_bound_family3` | submitted 3 December 2026, review pending | [schranke-familie-3](ergebnisse/schranke-familie-3.md) |
+
+- The upper bounds 26, 35 and 40 are the values of the formula of Hopcroft and Kerr (technical report 1969, journal 1971), who conjectured that their algorithms are optimal for all formats p×2 by 2×n; here they are Lean theorems with explicit algorithms. The lower bounds are, to our knowledge, proved here for the first time (literature checks recorded in the notes).
+- The two family bounds are one above Yang's bound ⌈(24m+2)/5⌉; the ranks themselves stay open (for k = 2: 59 ≤ R(⟨3,2,12⟩) ≤ 60 and 64 ≤ R(⟨3,2,13⟩) ≤ 65; upper bounds from the Hopcroft–Kerr formula, quoted, not formalised here).
+- Palomar entries are registrations with machine checks (Lean kernel, NanoDa, con-ron) and an AI-mediated comparison of statement and claim. Palomar states that this is neither human peer review nor a novelty certificate, and describes itself as still being in a test phase. The repository owner submits; no agent does.
+- Day-to-day state of the project: [STATUS.md](STATUS.md); the log: [LOG.md](LOG.md).
+
+## Other formats
 
 | Format | Lower bound | Upper bound | State |
 |---|---|---|---|
-| ⟨3,2,6⟩ | 30 | 30 | settled by Yang (v3); Lean formalization of Yang's bound in this repository (status geprüft). The theorem is Yang's |
-| ⟨4,2,4⟩ | **26** | 26 | **rank 26 over every field**, Lean theorem `MatMulRank.rank_four_two_four_eq_26` (status geprüft). Lower bound: to our knowledge the first proof (literature checks of 25 and 26 November 2026). Upper bound: the known value of the formula of Hopcroft–Kerr (technical report 1969, journal 1971), who also conjectured it to be optimal but proved no lower bound for this format. See [the note](ergebnisse/rang-444.md) |
-| ⟨3,2,7⟩ | **35** | 35 | **rank 35 over every field**, Lean theorem `MatMulRank.rank_three_two_seven_eq_35` (status geprüft). Lower bound: to our knowledge the first proof (literature checks of 26 and 29 November 2026); the previously proved bound was Yang's 34. Upper bound: the known value of the Hopcroft–Kerr formula, here as a Lean theorem. See [the note](ergebnisse/rang-327.md) |
-| ⟨3,2,8⟩ | **40** | 40 | **rank 40 over every field**, Lean theorem `MatMulRank.rank_three_two_eight_eq_40` (status geprüft). Lower bound: to our knowledge the first proof (literature watch of 30 November 2026); the previously proved bound was Yang's 39. Upper bound: the known value of the Hopcroft–Kerr formula, here as a Lean theorem. See [the note](ergebnisse/rang-328.md) |
-| ⟨3,2,5k+2⟩, k ≥ 2 | **24k + 11** | 25k + 10 | open; for k = 2: 59 ≤ R(⟨3,2,12⟩) ≤ 60. **Lower bound over every field**, Lean theorem `MatMulRank.lower_bound_family` (status geprüft), one above Yang's 24k + 10; to our knowledge new for k ≥ 2 (literature checks of 29 November 2026). Upper bound: Hopcroft–Kerr formula, quoted, not formalised here. For k = 1 this is the row ⟨3,2,7⟩. See [the note](ergebnisse/schranke-familie.md) |
-| ⟨3,2,5k+3⟩, k ≥ 2 | **24k + 16** | 25k + 15 | open; for k = 2: 64 ≤ R(⟨3,2,13⟩) ≤ 65. **Lower bound over every field**, Lean theorem `MatMulRank.lower_bound_family3` (status geprüft), one above Yang's 24k + 15; to our knowledge new (literature watch of 30 November 2026). Upper bound: Hopcroft–Kerr formula, quoted, not formalised here. The theorem does not cover k = 1; that case is the row ⟨3,2,8⟩. See [the note](ergebnisse/schranke-familie-3.md) |
-| ⟨4,2,5⟩ | 31 | 32 (fields of characteristic ≠ 2); 33 (characteristic 2) | open. The scheme with 32 products has coefficients in ½ℤ; for characteristic 2 the best upper bound found in the literature check is 33 (Hopcroft–Kerr formula), see `lit/QUELLEN.md` |
+| ⟨3,2,6⟩ | 30 | 30 | settled by Yang (v3); his lower bound is formalised in this repository (status geprüft). The theorem is Yang's |
+| ⟨4,2,5⟩ | 31 | 32 (characteristic ≠ 2); 33 (characteristic 2) | open. The scheme with 32 products has coefficients in ½ℤ; for characteristic 2 the best upper bound found in the literature check is 33 (Hopcroft–Kerr formula), see `lit/QUELLEN.md` |
+
+These rows are taken from the literature and are not all re-verified here.
+
+## The theorems in Lean
+
+All statements use the definitions `MatMulRank.BilinearAlgorithm` and `MatMulRank.tensorRank` of `lean/MatMulRank/Challenge.lean`, which import only Mathlib. Each Challenge file states its theorem with `sorry` on purpose (the format of the Palomar registry); the proof is in the matching Solution file. How to build: [lean/README.md](lean/README.md).
 
 ### ⟨4,2,4⟩ in Lean
 
@@ -31,6 +47,9 @@ The Challenge file states the theorem with `sorry` on purpose: this is the forma
 - the lower bound `YangBounds.Transponiert444.rank_four_two_four_ge_26` (`26 ≤ tensorRank K 4 2 4`, `lean/YangBounds/Transponiert444.lean`), and
 - the upper bound `YangBounds.Upper4x2x4.rank_four_two_four_le_26` (`tensorRank K 4 2 4 ≤ 26`, `lean/YangBounds/Upper4x2x4.lean`): an explicit algorithm with 26 products, taken from the scheme `verfahren/4x2x4-r26-s001.json` (coefficients in {−1, 0, 1}), whose tensor identity is checked by the Lean kernel. The same scheme was accepted by two independently written exact checkers. The value 26 is the known upper bound of Hopcroft and Kerr (Cornell technical report 69-44, 1969, Theorem 1; SIAM J. Appl. Math. 1971). In that report they conjectured that their algorithm is optimal for all formats p×2 by 2×n (pp. 27–28), which for ⟨4,2,4⟩ means 26; they proved lower bounds only for 2×2 by 2×n and 3×2 by 2×3 (see [the note](ergebnisse/rang-444.md), Section 1).
 
+<details>
+<summary>Machine checks and later runs for ⟨4,2,4⟩</summary>
+
 Machine checks on commit `a1e0deb6d5ef38032d64c5b3813ec7a96a49ace0` (Lean 4.36.0, Mathlib v4.36.0 = commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`):
 
 - `lean-project.yml`, run 45886015262, job 140136780218: build successful, no `sorry` except the intended one in the Challenge, and `MatMulRank.rank_four_two_four_eq_26`, `YangBounds.Gleich444.rank_four_two_four_eq_26`, `YangBounds.Upper4x2x4.rank_four_two_four_le_26` and `YangBounds.Transponiert444.rank_four_two_four_ge_26` depend only on the axioms `propext`, `Classical.choice`, `Quot.sound`.
@@ -39,6 +58,8 @@ Machine checks on commit `a1e0deb6d5ef38032d64c5b3813ec7a96a49ace0` (Lean 4.36.0
 Between `a1e0deb` and the commit that added these run numbers, only `README.md`, `lean/README.md`, `ergebnisse/rang-444.md` and `palomar/BELEGE.md` changed; no Lean file, no Lake file, no workflow and no other file of the Palomar entry. The first runs of the Lean 4.36.0 state were on commit `676cdf5` (run 45869038515, job 140079318183, and run 45869043624, job 140079342228); since then the import lists of `YangBounds/Basic.lean` and `YangBounds/S4BedingterAusschluss.lean` were re-determined from this project's own build (task N-06; no statement, definition or proof changed) and `lean/formalization.yaml` was revised (task N-01). The statement of the Challenge was compared with the claim "R_K(⟨4,2,4⟩) = 26 for every field K" by one reviewing model instance and, independently, by a model of another family (GPT 6.2 Sol). Both found that it matches; their reservations are recorded in `pruefvermerke/B-034.md`. Human review: none.
 
 Runs on later commits: on `18556a7d92445399098077cdc59ecd0daa3401c5` (merge of task N-01), `lean-project.yml` run 45888679340, job 140145654900, and `zweitlauf.yml` run 45888693104, job 140145706348; on the registered commit `53e9608398bbeaaa7b9306d5b732f23ff6997171`, `lean-project.yml` run 45900126739, job 140183585299, and `zweitlauf.yml` run 45900130936, job 140183604264 ("CHECKED COMMIT: 53e9608398bbeaaa7b9306d5b732f23ff6997171", 32 of 32 modules OK, `--fresh` exit 0), all green with only the standard axioms. Between `a1e0deb` and the registered commit, apart from text files, only `lean/formalization.yaml` (page references) and comments in `lean/YangBounds/Basic.lean` and `lean/YangBounds/Endsatz444.lean` changed; no line of Lean code.
+
+</details>
 
 ### ⟨3,2,7⟩ in Lean
 
@@ -49,6 +70,16 @@ theorem rank_three_two_seven_eq_35 (K : Type u) [Field K] : tensorRank K 3 2 7 =
 ```
 
 The proof is in `lean/MatMulRank/Solution327.lean`; it transfers `YangBounds.K327.rank_eq_35`, which combines the lower bound `YangBounds.K327.lower_bound_35` and the upper bound `YangBounds.Upper3x2x7.rank_three_two_seven_le_35`. Machine checks on commit `2b72fe7` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/rang-327.md](ergebnisse/rang-327.md). Files of the second Palomar entry: `lean/comparator327.json`, `lean/palomar327/formalization.yaml`, `palomar/BELEGE-327.md`. The repository owner submitted it; it is registered as [PALOMAR-2026-11-29-000120, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000120&version=1), submitted from commit `5880fa6`. No agent submits.
+
+### ⟨3,2,8⟩ in Lean
+
+The statement, in `lean/MatMulRank/Challenge328.lean` (line 97), with the same definitions as for ⟨4,2,4⟩:
+
+```lean
+theorem rank_three_two_eight_eq_40 (K : Type u) [Field K] : tensorRank K 3 2 8 = 40
+```
+
+The proof is in `lean/MatMulRank/Solution328.lean`; it transfers `YangBounds.R328.rank_eq_40`, which combines the lower bound `YangBounds.R328.lower_bound_328` and the upper bound `YangBounds.Upper3x2x8.rank_three_two_eight_le_40`. Machine checks on commit `14f8ea4` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/rang-328.md](ergebnisse/rang-328.md). Files of the Palomar entry: `lean/comparator328.json`, `lean/palomar328/formalization.yaml`. The repository owner submitted it; it is registered as [PALOMAR-2026-12-03-000032, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000032&version=1), submitted from commit `f67037c`. No agent submits.
 
 ### ⟨3,2,5k+2⟩ in Lean
 
@@ -70,19 +101,9 @@ theorem lower_bound_family3 (K : Type u) [Field K] (k : ℕ) (hk : 2 ≤ k) :
     24 * k + 16 ≤ tensorRank K 3 2 (5 * k + 3)
 ```
 
-The proof is in `lean/MatMulRank/SolutionFamily3.lean`; it transfers `YangBounds.Fam3.lower_bound_family3`. Machine checks on commit `ba6273f`, repeated on `76fdf7c` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/schranke-familie-3.md](ergebnisse/schranke-familie-3.md). The comparator configuration is `lean/comparatorFamily3.json`. This result is not submitted to the Palomar registry. No agent submits.
+The proof is in `lean/MatMulRank/SolutionFamily3.lean`; it transfers `YangBounds.Fam3.lower_bound_family3`. Machine checks on commit `ba6273f`, repeated on `76fdf7c` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/schranke-familie-3.md](ergebnisse/schranke-familie-3.md). Files of the Palomar entry: `lean/comparatorFamily3.json`, `lean/palomarFamily3/formalization.yaml`. The repository owner submitted it on 3 December 2026 from commit `f67037c`; the automated review is pending. No agent submits.
 
-### ⟨3,2,8⟩ in Lean
-
-The statement, in `lean/MatMulRank/Challenge328.lean` (line 97), with the same definitions as for ⟨4,2,4⟩:
-
-```lean
-theorem rank_three_two_eight_eq_40 (K : Type u) [Field K] : tensorRank K 3 2 8 = 40
-```
-
-The proof is in `lean/MatMulRank/Solution328.lean`; it transfers `YangBounds.R328.rank_eq_40`, which combines the lower bound `YangBounds.R328.lower_bound_328` and the upper bound `YangBounds.Upper3x2x8.rank_three_two_eight_le_40`. Machine checks on commit `14f8ea4` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa), the proof outline and what is not claimed: [ergebnisse/rang-328.md](ergebnisse/rang-328.md). The comparator configuration is `lean/comparator328.json`. This result is not submitted to the Palomar registry. No agent submits.
-
-### Palomar files
+### Files of the first Palomar entry (⟨4,2,4⟩)
 
 The repository owner submitted the entry; it is registered as [PALOMAR-2026-11-26-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1) for commit `53e9608` (see the status above). No agent submits.
 
@@ -98,13 +119,14 @@ The repository owner submitted the entry; it is registered as [PALOMAR-2026-11-2
 
 How to check them: build `lean/` as described in [lean/README.md](lean/README.md), or read the two job logs above. `palomar/BELEGE.md` records local runs, by an agent and outside Palomar's sandbox, of `lake comparator` (Lean kernel and NanoDa), of `con-ron` on the export, and of Palomar's own check functions (sections 1.7, 2 and 8, and again in section 9 on commit `a1e0deb`), with commands and output. The same local runs on the registered commit `53e9608` are recorded, as output of task N-01, in `palomar/nacharbeit/n-01-laeufe-53e9608.md` (section 10 of `palomar/BELEGE.md`).
 
-### Earlier state (Lean 4.19.0, lower bound only)
+<details>
+<summary>Earlier state (Lean 4.19.0, lower bound only)</summary>
 
 Up to stage 5 the project ran on Lean 4.19.0 with mathlib `c44e0c8`, and the result was the lower bound `YangBounds.Transponiert444.rank_four_two_four_ge_26` alone; the equality combined it with the known upper bound outside Lean. The project then also depended on the Lean package `fallnlove/mm325_proof` (package `mm325_lower_bound`); up to commit `ce94c42` the module `YangBounds/Basic.lean` imported it; commit `62c3dc6` replaced that import by the 21 Mathlib imports of the former dependency module, after which only a separate bridge module imported the package and no module in the import chain of the final theorem did. Stage 5 removed the bridge and the dependency, and task N-06 re-determined the import list of `Basic.lean` from this project's own build (now only `Mathlib.Data.Matrix.Basic`). This state is kept on the branch [`lean-4.19`](https://github.com/Justus42/matmul-rank-n2m/tree/lean-4.19) (commit `71240f81988ae10323af035c3273a45b5038ac3a`). Its machine checks: GitHub Actions run 45699204903, job 139504538345 (source state `c3c3884`); fresh-checkout build with lean4checker v4.19.0, 27 of 27 modules OK (run 45706606136, job 139530090202, commit `667df45`); the statement in a fresh file `lean/Zweitlauf/B016Aussage.lean` (run 45708303302, job 139535849738); repeated at `62c3dc6`, 29 of 29 modules OK (run 45833618872, job 139956567190). Details in [the note](ergebnisse/rang-444.md), section 2.
 
 One public catalogue line already states this bound without proof; see "Related claims" in [the note](ergebnisse/rang-444.md).
 
-The other rows are taken from the literature and are not yet all re-verified here.
+</details>
 
 ## Exploratory results (outside the stages, unchecked)
 
@@ -119,7 +141,7 @@ The following results come from an exploration outside the project's stages (a s
 
 All paths are relative to `erkundung/steigung-150-31/lean/`. The written arguments, their second readings by other models and the reports of the Lean runs are in `erkundung/steigung-150-31/` (in German); `LOG.md` lists them in order. A literature check of 3 December 2026 (web search, arXiv, alphaXiv; not exhaustive) found no lower bounds for ⟨3,2,m⟩ beyond ⌈(24m+2)/5⌉ (Yang) and > 24m/5 (Tsyganov, Parkina, Samsonov, Rakhuba). Work in progress: a lower bound one above Yang's for every m ≥ 17, the format ⟨3,2,10⟩, and characteristic 2 for ⟨3,2,9⟩.
 
-## Plan
+## Stages
 
 0. Rebuild the existing Lean proof for ⟨3,2,5⟩ and confirm the starting table.
 1. Formalize the bounds of Yang's third version in Lean.
@@ -128,9 +150,12 @@ All paths are relative to `erkundung/steigung-150-31/lean/`. The written argumen
 4. A narrow attack on ⟨3,2,7⟩.
 5. Port of the Lean library for the Palomar registry, and a second reading of the written ⟨3,2,7⟩ argument without Lean.
 6. The ⟨3,2,7⟩ argument in Lean: rank 35.
-7. A short exploration: does the core of the ⟨3,2,7⟩ proof carry further in the family ⟨3,2,m⟩? It proves nothing by itself.
+7. A short exploration: does the core of the ⟨3,2,7⟩ proof carry further in the family ⟨3,2,m⟩?
 8. The lower bound 24k + 11 for the family ⟨3,2,5k+2⟩ in Lean.
 9. Follow-up: reading of sources that were not reachable, review of the files for a third registry entry, small corrections.
+10. An attempt on the formats ⟨4,2,m⟩, starting with ⟨4,2,5⟩; it did not reach a result (see the log).
+11. The lower bound 24k + 16 for the family ⟨3,2,5k+3⟩ in Lean.
+12. The rank 40 of ⟨3,2,8⟩ in Lean.
 
 The full working rules are in [PROTOKOLL.md](PROTOKOLL.md) (German).
 
