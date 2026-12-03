@@ -1622,3 +1622,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Beide Dateien liegen auf demselben Zweig wie der fünfundvierzigste Teil (PR 422), weil dieser PR LOG.md bereits ändert und noch offen ist.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, siebenundvierzigster Teil: Gegenlesung und gemeinsames Gerüst (Astra über Codex), Rangschranke (9) (Astra über die Bridge)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 423 (Codex, GPT 6.2 Astra, Reasoning xhigh, Prompt vom Chat; Zwischenstand wegen Nutzungslimit): `erkundung/astra-lage-4/` mit `gegenlesen.md`, `geruest.md`, `schluss.md`, `bericht.md`.
+  - `gegenlesen.md`: Die vom Chat nicht nachgerechneten Schritte aus chatgpt-15 bis -17 werden einzeln beurteilt. Zwei Fehler in chatgpt-15 A2.1: Bei konstanter Schnittrelation L sind Ausnahmerichtungen möglich, mit einem Polynommodell als Gegenbeispiel zur Folgerung. Daraus folgt eine Lücke in A2.2 („f₁ = f₂“) und in der Zusatzspalte von A3. Ein Fehler in einer Randbemerkung von chatgpt-15 B3. Eine Lücke in B1 beim Übergang zu „E = v₀P₁“. Die geprüften Teile von chatgpt-16 §4 und chatgpt-17 §3.2 bis §4.2 halten.
+  - `geruest.md`: gemeinsame Bausteine der drei Fälle mit d = 0, p = 0, |Y| = 2k.
+  - `schluss.md`: Bei ⟨3,2,9⟩ in Charakteristik 2 im Zweig (V1) folgt W_P ∩ W_even = 0, also T invertierbar und rk M = 9; der Unterfall rk M = 10 entfällt. Für rk M = 9 bleibt eine gewichtete Summe von höchstens vier Zeilen je Faser als fehlende Aussage. Dazu eine Skizze für einen Einstieg in Lean.
+  - Vom Chat nachgesehen: vier neue Dateien nur unter `erkundung/astra-lage-4/`; jede beginnt mit der Statuszeile; kein „bewiesen“. Das eingebettete Skript wurde mit `python3 -I -B` wiederholt, Exitcode 0. SHA-256 von Skript, Ausgabe und den drei Fachdateien sowie der normierte Eigenhash des Berichts stimmen. Inhaltlich nicht gegengelesen.
+- `erkundung/astra-rangschranke/openrouter/antwort.md` (GPT 6.2 Astra über OpenRouter, Batch, Denkstufe high, Auftrag vom Chat, Go von Justus; Eingabe 64.421, Ausgabe 22.982 Tokens):
+  - Lokale Fassung von D1a: Blöcke mit δ_B = 1 und R_B = 1 liegen auf einer Geraden.
+  - Richtungsabschluss mit Rest (K) und die Geradenschranke t_λ ≤ L(v + h*).
+  - Daraus im Stratum „beitragende Blöcke auf L Geraden“ die Steigung 606/125 + 54/(125(16 + 50L)), also 267/55 bei L = 1.
+  - (9) ist nicht hergeleitet, keine neue allgemeine Steigung. B.6 bleibt unberührt, B.7 entfällt bei fester Geradenzahl.
+- `erkundung/astra-rangschranke/pruefung.md` (Lesung des Chats): kein Fehler in (K), (G1)/(G) und in der Steigungsrechnung, exakt nachgerechnet. Nicht nachgerechnet: g-Aussage, (G2), (A-K) als Unterraumaussage, (Q), Verallgemeinerung von A15.2, B.7-Rechnung.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Astra-Batch, 0,72 US-$). Außerhalb der Stufen jetzt 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
