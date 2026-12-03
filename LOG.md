@@ -1622,3 +1622,44 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Beide Dateien liegen auf demselben Zweig wie der fünfundvierzigste Teil (PR 422), weil dieser PR LOG.md bereits ändert und noch offen ist.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,11 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, siebenundvierzigster Teil: Gegenlesung und gemeinsames Gerüst (Astra über Codex), Rangschranke (9) (Astra über die Bridge)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 423 (Codex, GPT 6.2 Astra, Reasoning xhigh, Prompt vom Chat; Zwischenstand wegen Nutzungslimit): `erkundung/astra-lage-4/` mit `gegenlesen.md`, `geruest.md`, `schluss.md`, `bericht.md`.
+  - `gegenlesen.md`: Die vom Chat nicht nachgerechneten Schritte aus chatgpt-15 bis -17 werden einzeln beurteilt. Zwei Fehler in chatgpt-15 A2.1: Bei konstanter Schnittrelation L sind Ausnahmerichtungen möglich, mit einem Polynommodell als Gegenbeispiel zur Folgerung. Daraus folgt eine Lücke in A2.2 („f₁ = f₂“) und in der Zusatzspalte von A3. Ein Fehler in einer Randbemerkung von chatgpt-15 B3. Eine Lücke in B1 beim Übergang zu „E = v₀P₁“. Die geprüften Teile von chatgpt-16 §4 und chatgpt-17 §3.2 bis §4.2 halten.
+  - `geruest.md`: gemeinsame Bausteine der drei Fälle mit d = 0, p = 0, |Y| = 2k.
+  - `schluss.md`: Bei ⟨3,2,9⟩ in Charakteristik 2 im Zweig (V1) folgt W_P ∩ W_even = 0, also T invertierbar und rk M = 9; der Unterfall rk M = 10 entfällt. Für rk M = 9 bleibt eine gewichtete Summe von höchstens vier Zeilen je Faser als fehlende Aussage. Dazu eine Skizze für einen Einstieg in Lean.
+  - Vom Chat nachgesehen: vier neue Dateien nur unter `erkundung/astra-lage-4/`; jede beginnt mit der Statuszeile; kein „bewiesen“. Das eingebettete Skript wurde mit `python3 -I -B` wiederholt, Exitcode 0. SHA-256 von Skript, Ausgabe und den drei Fachdateien sowie der normierte Eigenhash des Berichts stimmen. Inhaltlich nicht gegengelesen.
+- `erkundung/astra-rangschranke/openrouter/antwort.md` (GPT 6.2 Astra über OpenRouter, Batch, Denkstufe high, Auftrag vom Chat, Go von Justus; Eingabe 64.421, Ausgabe 22.982 Tokens):
+  - Lokale Fassung von D1a: Blöcke mit δ_B = 1 und R_B = 1 liegen auf einer Geraden.
+  - Richtungsabschluss mit Rest (K) und die Geradenschranke t_λ ≤ L(v + h*).
+  - Daraus im Stratum „beitragende Blöcke auf L Geraden“ die Steigung 606/125 + 54/(125(16 + 50L)), also 267/55 bei L = 1.
+  - (9) ist nicht hergeleitet, keine neue allgemeine Steigung. B.6 bleibt unberührt, B.7 entfällt bei fester Geradenzahl.
+- `erkundung/astra-rangschranke/pruefung.md` (Lesung des Chats): kein Fehler in (K), (G1)/(G) und in der Steigungsrechnung, exakt nachgerechnet. Nicht nachgerechnet: g-Aussage, (G2), (A-K) als Unterraumaussage, (Q), Verallgemeinerung von A15.2, B.7-Rechnung.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Astra-Batch, 0,72 US-$). Außerhalb der Stufen jetzt 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+## 03.12.2026 · Palomar: B-038 und B-037 registriert (Chat außerhalb des Projekts)
+
+- **B-038** (⟨3,2,8⟩ = 40): registriert als PALOMAR-2026-12-03-000032, Version 1, am 3. Dezember 2026, eingereicht von Justus am 2. Dezember aus Commit `f67037cec70e5164d8e637f07d1e0e9590ce7183` (`lean/comparator328.json`, `lean/palomar328/formalization.yaml`). Mechanische Prüfung bestanden (Lauf 46834245372), KI-Prüfung nach Wiederherstellung der Palomar-Guthaben ohne Beanstandung.
+- **B-037** (24k+16 ≤ R(⟨3,2,5k+3⟩), k ≥ 2): entgegen dem Eintrag vom 02.12. doch einzeln eingereicht (Entscheidung von Justus), weil die Metadaten von B-038 den Begleiteintrag als „submitted together" nennen. Registriert als PALOMAR-2026-12-03-000060, Version 1, gleicher Commit (`lean/comparatorFamily3.json`, `lean/palomarFamily3/formalization.yaml`), mechanische Prüfung Lauf 47077710368, KI-Prüfung ohne Beanstandung.
+- README, `ergebnisse/rang-328.md` und `ergebnisse/schranke-familie-3.md` nennen die Einträge. Die Steigung bleibt für einen eigenen späteren Eintrag.
+- Rezeption, Websuche vom 03.12.: AI Proof Watch führt ⟨4,2,4⟩ = 26 als eigene Seite; sonst nichts gefunden.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, achtundvierzigster Teil: Korrektur zu chatgpt-15 und m = 10 (ChatGPT-Chat), Landkarte (Claude Code, Sonnet)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-18-m10-korrektur-fehlerzweige-graph.md` (ChatGPT-Chat, Auftrag vom Chat):
+  - Bestätigt Astras Befunde zu chatgpt-15 A2.1 (Ausnahmerichtungen bei konstantem L), A2.2, A3, B1 und B3 und fasst den Richtungsabschluss korrigiert neu.
+  - m = 10, Fall 2: Aus der Faktorisierung und dem korrigierten Abschluss folgt dim HP₁ = 8 und dim HP₂ = 13. Der Zweig (ν, ω) = (0, 0) entfällt (18.9), fünf Zweige bleiben offen. Ein unterwegs angekündigter Ausschluss von (0, 2) ist im Text zurückgenommen.
+  - m = 10, Fall 1: T ist im generischen Rahmen bei 2 ≠ 0 invertierbar (18.10), durch Determinantenvergleich und ohne Frobenius. Einen Ausschluss des Haushalts t = 9 gibt das nicht.
+- `erkundung/steigung-150-31/quadratisch/pruefung-m10-korrektur.md` (Lesung des Chats, von Hand): kein Fehler gefunden in (18.1), (18.2), (18.9) und (18.10). Nicht nachgerechnet: A1.1 im nichtkonstanten Fall, (18.4), (18.6), die Zweige (0, 1) und (1, 1), (18.12) und (18.13).
+- PR 426 (Claude Code, Sonnet, Prompt vom Chat): `erkundung/steigung-150-31/stand.md`, eine Landkarte mit Fällen, Bausteinkatalog samt Prüfstand, gemeinsamer Struktur, Lean-Stand, Lücken und Widersprüchen.
+  - Vom Chat nachgesehen: eine neue Datei; Statuszeile vorhanden; kein „bewiesen“.
+  - Stand: main bei `8eb254b`. Die Angaben aus `erkundung/astra-lage-4/` (PR 423, beim Lauf noch offen) und `erkundung/astra-rangschranke/` (PR 424, beim Lauf noch nicht gemergt) fehlen; damit fehlen auch die von Astra gemeldeten Fehler in chatgpt-15. Die Angabe, `astra-lage-4/` liege auf keinem Zweig, trifft nicht zu (Zweig `codex/astra-lage-gegenlesung`).
+  - Inhaltlich nicht gegengelesen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
