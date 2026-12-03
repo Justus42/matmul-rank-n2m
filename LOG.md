@@ -1754,3 +1754,28 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und die vier Tupel bei m = 11 offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex-Läufe über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 03.12.2026 · Erkundung außerhalb der Stufen, fünfundfünfzigster Teil: Restzweig r₀ = 7 in Charakteristik 2 (Antigravity)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 436 (Antigravity, Gemini 4 Neon, Reasoning high, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/antigravity-char2-r0-sieben.md` mit Skript `antigravity-char2-r0-sieben-pruefung.py`.
+  - Im Zweig (R1)–(R9) bei ⟨3,2,9⟩, Fall A:
+    - rk M = 10 (Satz 1).
+    - N₂ ≤ 4 (Bézout, Hilfssatz 0c).
+    - Rang-eins-Zerlegung des (V1)-Defekts (§3.1).
+    - Ausschluss von η∘T = 0 und d_η = 1 (Sätze 2 und 4).
+    - Ausrichtungsstarrheit (Satz 3).
+    - dim ker T = 1 (Satz 5).
+    - Daraus Korollare 5a und 5b.
+  - Ausschlüsse über GF(2), GF(4) und für das GF(64)-Beispiel trial=6.
+  - Laut Text ist der Zweig über allgemeinen Körpern offen. Eine reine Zählung lässt 199 Profile übrig.
+  - Vom Chat nachgesehen: zwei neue Dateien, Statuszeile vorhanden. Skript mit `python3 -I -B` wiederholt: Exitcode 0, sha256 wie im Bericht.
+- `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben.md` (Lesung des Chats, von Hand):
+  - Kein Fehler gefunden in Hilfssatz 0a, 0c, Satz 1, §3.1, Satz 4, Satz 3 Teil 5 und den Korollaren 5a, 5b.
+  - Idealdimensionen in Satz 5 mit eigenem Skript nachgerechnet.
+  - Lücke in Satz 5 bei N₂ = 3: Eine 1-dim Faser als gemeinsamer affiner Eigenpunkt von E₁ und E₂ ist nicht ausgeschlossen. Dann reicht die Rangschranke nicht.
+  - Nicht nachgerechnet: Satz 2, Satz 3 Teile 1–4, §6 und §7.
+- Stand Charakteristik 2, ⟨3,2,9⟩ (Prosa): Bei Fall A ist nur der Zweig r₀ = 7 offen, jetzt stark eingeengt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
