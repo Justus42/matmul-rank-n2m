@@ -2297,3 +2297,27 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Der Auftrag C36 an ChatGPT, nämlich (A9.10) für (11,14), läuft.
 - Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code und ChatGPT über die Abos von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, dreiundachtzigster Teil: Charakteristik 2, Lesung der Änderungen in A8 (chatgpt-37); Stand N₂ = 3
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Formfehler: PR 475 wurde normal gemergt, nicht per Squash. Der Commit-Betreff `Fassung Charakteristik zwei, Restzweig sieben: …` auf `main` enthält damit das Zahlwort „sieben“, entgegen der Regel „ohne Zahlen“. Ohne Force-Push lässt sich das nicht mehr ändern. Inhaltlich hat es keine Folgen.
+- `erkundung/steigung-150-31/quadratisch/chatgpt-37-char2-n2-drei-aenderungen.md` (ChatGPT, GPT 6.2 Sol, frisches Fenster mit Positivliste, Prompt vom Chat, Auftrag C37): Lesung der Änderungen von `claudecode-char2-r0-sieben-8.md` (A8) gegenüber A7.
+  - Nachgerechnet:
+    - (35.1)–(35.7) mit Fall A 8, 4, 6, 3 und Fall B 8;
+    - (35.10) mit dem Wert 3 auf q₁p*;
+    - der maximale GCD-Grad in Teil E;
+    - der Anstieg bei Jordan D = Y, c₁ = 0 von 7 auf 8. A8 hat damit gegenüber der Zusammenfassung von C35 recht; dessen Anhang enthielt den Wert bereits.
+  - Ein exakter Textvergleich zeigt: Die Abschnitte außerhalb der Änderungsliste sind wörtlich gleich.
+  - Die SHA-256 des Originalskripts stimmt. Die drei Korrekturen stehen im Quelltext. Den Originallauf konnte ChatGPT nicht ausführen.
+  - Sprachliche Präzisierung in A8 §9.3(b), Absatz zum GCD: Z′ muss als gemeinsamer Faktor vorausgesetzt werden. Ein neuer Zahlenfall entsteht dadurch nicht.
+  - Übernommen und nicht neu hergeleitet: S′ ⊆ {Φ̃₂^(1) = 0} (A8 §14 Punkt 8). Das ist dieselbe Gleichung (E2) aus `-4.md`, die für jedes v ∈ U₀ in der ganzen Kette verwendet wird.
+- Den Originallauf hat der Chat gemacht (Teil 82): `claudecode-char2-r0-sieben-8-pruefung.py` mit Exitcode 0 und SHA-256 `0158652f…`. Damit ist der offene Punkt aus C37 §5 abgedeckt.
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa):
+  - N₂ = 4 ausgeschlossen (Teil 67).
+  - N₂ = 3 ausgeschlossen. Es gibt eine zusammengeführte Fassung A8 mit Prüfskript (Autor Claude Code). Ein anderes Modell als der Autor hat sie dreimal gelesen: C33 zur alten Kette, C35 zu A7, C37 zu den Änderungen. Hinzu kommen die Lesungen des Chats.
+  - N₂ = 2 und 1 offen.
+- README: Der Satz zu Charakteristik 2 ist entsprechend angepasst.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`. README nur der Satz zu Charakteristik 2.
