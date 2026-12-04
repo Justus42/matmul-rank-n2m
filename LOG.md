@@ -1914,6 +1914,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
 
+## 04.12.2026 · Erkundung außerhalb der Stufen, dreiundsechzigster Teil: Isomorphie aus Satz 7 im Restzweig der Charakteristik 2 nachgerechnet
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Nachtrag zur Lesung `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben-2.md` (PR 446, Antigravity).
+  - Für alle drei Normalformen von E* (diag(0,1,μ), J₂ ⊕ J₁, J₃) hat der Chat die Abbildung E ↦ det(P, EP, E*P) ausgerechnet. Der Rang ist jeweils 7, der Kern ⟨I, E*⟩. Daraus folgen W_even/⟨w*⟩ ≅ I₃* sowie gcd(Q*) = 1, dim I₂* = 3 und dim I₃* = 7. Die Zurückführung auf drei Normalformen nutzt Satz 7.
+  - Ebenso nachgerechnet: die Auswertung w|_P ∝ C_w(P)² auf den 1-dimensionalen Fasern außerhalb von Z(E*), mit dem Fasermodell der Vorgängerdatei.
+  - Kein Fehler gefunden. Damit ist der meistgenutzte, bisher nur gelesene Eingang von Teil 2 nachgerechnet.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
 ## 04.12.2026 · Rezeption der Palomar-Einträge (Chat außerhalb des Projekts)
 
 Gefunden per Websuche und von Justus; nur gelesen, kein Kontakt aufgenommen.
