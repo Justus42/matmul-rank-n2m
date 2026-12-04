@@ -1932,3 +1932,21 @@ Gefunden per Websuche und von Justus; nur gelesen, kein Kontakt aufgenommen.
 - **Mathfell** (mathfell.com, Verzeichnis mathematischer Behauptungen mit KI-Beteiligung): Eintrag vom 26.11. zu ⟨4,2,4⟩ = 26 und ⟨3,2,7⟩ = 35, Status „Claimed" mit Fragezeichen; Hinweis, dass außer der eigenen CI und Palomar keine Prüfung von außen gefunden wurde. 3×2×8 und die Familien fehlen dort.
 - **Wolfram MathWorld**, Artikel „Matrix Multiplication" (Stand 03.12.): zitiert Jeserigk (2026a) ⟨4,2,4⟩ = 26, (2026b) die erste Familie und (2026c) ⟨3,2,8⟩ = 40, jeweils als „reported a Lean proof", mit den Palomar-Einträgen als Quellen. ⟨3,2,7⟩ und die zweite Familie fehlen.
 - Folgerung: Die registrierten Ergebnisse werden zitiert, eine menschliche Fachprüfung gibt es weiterhin nicht. Keine Änderung am Repo nötig.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, vierundsechzigster Teil: zwei unabhängige Zweitlesungen zum Tupel (4,0,1,0,0,4,0) bei m = 11
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 450 (Codex, GPT 6.2 Astra, Reasoning high, Prompt vom Chat): `erkundung/astra-lage-7/gegenlesung-m11-restprofile.md` und `bericht.md`. Gegenstand sind die unabhängige Gegenlesung von `erkundung/sol-m11-zwei/herleitung.md` (SOL2) und `chatgpt-24-m11-restprofile.md` (C24).
+  - Ausgeschlossen waren laut Auftrag alle Lesungen des Chats, LOG.md, STATUS.md, `pruefvermerke/`, die Landkarte und `erkundung/astra-lage-6/`. Laut Bericht lief die Lektüre in einem auf die Positivliste beschränkten Checkout.
+  - Ergebnis: Zu fast allen Abschnitten lautet das Urteil „nachgerechnet, kein Einwand“. Darunter sind die kubische Kernbeschreibung für ρ ≤ 2, beide Nullzweige t_all = 0, die Übertragung von (1)–(8) auf s = 0, der Ausschluss der festen Rohnormale durch (24.1)–(24.4) und die Normierung vor (24.5).
+  - Zwei Einwände betreffen Begründungen, nicht Ergebnisse. In SOL2 („Feste Rohnormale“) ist das Skalarprodukt mit der vollen Rohnormalen gemeint. In C24 §3.2 (Z. 211) folgt die Sättigung für Relationen auf J aus h* = 0, nicht aus e = 0. (24.14)–(24.16) bleiben gültig. Ein Hinweis trennt den Eigenwert t_* vom Eigenvektor ζ. Der Verweis auf C8 lag außerhalb der Positivliste. Die Blockaussagen stehen auch in C12 und C19.
+  - Vom Chat nachgesehen: zwei neue Dateien mit Statuszeile, Abschnittstabelle und Einwandstellen. Die SHA-256 der Eingänge im Bericht für SOL2 und SOL1 stimmen mit den Werten aus Teil 58 überein.
+- `erkundung/steigung-150-31/quadratisch/gemini-18-m11-zweitlesung.md` (Gemini-App, Prompt vom Chat): unabhängige Zweitlesung der drei kurzen Ausschlüsse. Gegenstände sind die konstante Eingabebasis von C (C26 §1), der Ausschluss von (1,1,0,1,1) (C25 §2.3) und der Teilausschluss q_Y = 2 und a_y = 0 im echten Rangabfall von (1,1,1,1,1) (C26 §3.1).
+  - Grundlage war ein Unterlagendokument mit Auszügen aus der Übergabe sowie SOL1, SOL2, C24, C25 und C26, ohne die Lesungen des Chats.
+  - Ergebnis: alle drei „nachgerechnet, kein Einwand“. Die Datei trennt selbst Nachgerechnetes von übernommenen Eingängen.
+  - Das Dokument wurde unverändert abgelegt, umbenannt auf den im Auftrag genannten Namen.
+- Damit sind bei (4,0,1,0,0,4,0) die Ausschlüsse aus SOL2 und C24 zweimal gelesen, vom Chat und von Astra. Die Ausschlüsse aus C25 §2.3 und C26 §3.1 sind ebenfalls zweimal gelesen, vom Chat und von Gemini. Keine der Lesungen fand einen Fehler im Ergebnis.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, von (4,0,1,0,0,4,0) die Profile (1,1,1,1,1) (reiner Lift sowie echter Rangabfall mit q_Y = 1), (1,1,1,1,2) und (1,1,0,1,2).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex und die Gemini-App über die Abos von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
