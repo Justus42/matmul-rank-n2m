@@ -1859,3 +1859,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, (4,0,1,0,0,4,0) nur noch in zwei Profilen mit bewegter Rohnormale.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, sechzigster Teil: bewegte Restprofile des Tupels (4,0,1,0,0,4,0) bei m = 11 (chatgpt-25)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-25-m11-bewegte-restprofile.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat): die beiden Restzeilen mit bewegter Rohnormale aus chatgpt-24.
+  - Der Normierungsfaktor in der Ableitungsidentität vor (24.5) ist eins.
+  - Laut Text entfällt (1,1,0,1,1). Die Ableitung ∇ in Eingabekoordinaten macht aus der einzigen gerichteten Relation eine zweite, unabhängige lineare Relation auf H, (25.21) und (25.22). Das widerspricht ρ = 1.
+  - Bei (1,1,0,1,2) sind die Relationsbasis und der Q17-Zeuge festgelegt, und es folgt b_d ≠ 0.
+  - Bei (1,1,1,1,ρ) ist die Alternative aus (24.15) enger gefasst. Im reinen Lift ist P_c ein fester Y-Faserpunkt, im echten Rangabfall ist P_c′ ≠ 0.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-bewegte-restprofile.md`. Kein Fehler gefunden.
+  - Nachgerechnet: (25.18), (25.1), (25.2), die Kommutatoridentität für u_δ(m₀k), damit auch (24.7), weiter der Ausschluss (25.21)–(25.22), (25.23)–(25.25) und (25.10).
+  - Nur gelesen: die bezüglich z konstante Eingabebasis von C aus SOL2, die der Ausschluss braucht. Weiter die Ableitungsidentität (21.6) für die bewegte Nullrichtung, D2*, T7, ganz §1 außer (25.10) sowie (25.26) und (25.27).
+- Die Gegenlesung von SOL2 und chatgpt-24 durch GPT 6.2 Astra (Codex) läuft. Ein PR liegt noch nicht vor.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, von (4,0,1,0,0,4,0) die Profile (1,1,1,1,1), (1,1,1,1,2) und (1,1,0,1,2).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT und Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
