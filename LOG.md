@@ -2277,3 +2277,23 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - N₂ = 2 und 1 offen.
 - **Verbrauch:** keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT läuft über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, zweiundachtzigster Teil: Charakteristik 2, korrigierte Fassung von N₂ = 3 (Claude Code)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 475 (Claude Code, Opus 5.5, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/claudecode-char2-r0-sieben-8.md` (A8) und `claudecode-char2-r0-sieben-8-pruefung.py`. Das ist A7 mit den drei Korrekturen aus chatgpt-35 §7, nämlich §9.3(b) nach (35.1)–(35.7), §6.5 mit (35.10) und Teil E mit dem maximalen GCD-Grad.
+  - Laut Text hat Claude Code jede Korrektur selbst nachgerechnet und in das Originalskript eingebaut. Alle Maxima aus C35 Anhang A stimmen mit dem Lauf überein.
+  - Abweichung von C35: Auch Jordan D = Y, c₁ = 0 steigt von 7 auf 8, wegen (35.10) bei h = 3, 4. Das bleibt unter der zulässigen Grenze.
+  - Ohne Spielraum sind zwei Unterfälle von Satz 17: diag D = Z′, c₁c₂ ≠ 0 und diag D = Z′, c₂ = 0.
+  - Übernommen, nicht neu hergeleitet: S′ ⊆ {Φ̃₂^(1) = 0} im nichtkollinearen Jordan-Fall (§14 Punkt 8).
+- Formale Kontrolle des Chats, keine inhaltliche Lesung:
+  - Beide Dateien beginnen mit der Statuszeile. „bewiesen“ und „gelöst“ kommen nicht vor. Es gibt nur neue Dateien in einem Ordner.
+  - Das Skript lief im Chat mit `python3 -I -B`: Exitcode 0, 0,5 s, „D: 50 explicit bounds recomputed, 0 above their threshold“, „open … 0“, „all checks passed“.
+  - SHA-256 `0158652f17e3989ee2d4db6bee20462fe0e81f693734812c09426d106f73ec3f`. Nur Standardbibliothek.
+  - Der Commit-Betreff enthält das Zahlwort „sieben“, der PR-Titel nicht. Beim Mergen mit Squash lässt sich der Betreff ändern.
+- Die Lesung der drei Änderungen übernimmt ein anderes Modell als der Autor, nämlich ChatGPT in einem frischen Fenster mit Positivliste (Auftrag C37).
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen. N₂ = 3: Die korrigierte Fassung A8 liegt vor, die Lesung der Änderungen steht aus. N₂ = 2 und 1 offen.
+- Der Auftrag C36 an ChatGPT, nämlich (A9.10) für (11,14), läuft.
+- Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code und ChatGPT über die Abos von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
