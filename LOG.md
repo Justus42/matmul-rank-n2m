@@ -2256,3 +2256,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - m = 10 Fall 1: offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, einundachtzigster Teil: Charakteristik 2, Lesung der zusammengeführten Fassung von N₂ = 3 (chatgpt-35)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Formfehler:** PR 471 wurde normal gemergt, nicht per Squash. Der Commit-Betreff auf `main` enthält deshalb „N₂“, entgegen der Regel „ohne Zahlen“. Claude Code hatte das vorab gemeldet. Ohne Force-Push lässt sich der Betreff nicht ändern. Inhaltlich hat das keine Folgen.
+- **Neue Datei** `erkundung/steigung-150-31/quadratisch/chatgpt-35-char2-n2-drei-fassung.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat, Auftrag C35). Sie ist eine Lesung von `claudecode-char2-r0-sieben-7.md` (A7).
+  - Bestätigt: die Befunde (i) bis (vi) aus C33, soweit eingearbeitet; die Teilerliste; Hilfssatz 16a; die Sonderregeln T, E1 und E2; die Abweichungen in A7 §12.
+  - Drei weitere Stellen, jede mit lokaler Reparatur:
+    1. A7 §9.3(b): falsche Quartikordnungen, ersetzt durch (35.3)–(35.7) mit Höchstzahl 8.
+    2. A7 §6.5: Im nichtkollinearen Jordan-Fall greift der Teilbarkeitsschluss für q₁p* nicht. Ersatzschranke (35.10) ist 3, die Maxima bleiben [8,8,7,8,9].
+    3. Skript Teil E: Der maximale GCD-Grad fehlt. Mit ihm steigt diag D = Z′, c₂ = 0 auf 8, die Schwelle ist 9.
+  - Empfehlung von C35: die Korrekturen einarbeiten und das Originalskript neu laufen lassen. ChatGPT konnte das Original nicht ausführen. Die SHA-256 stimmt.
+- **Lesung des Chats:** `erkundung/steigung-150-31/quadratisch/pruefung-char2-n2-drei-fassung.md`.
+  - Nachgerechnet: (35.3), (35.5), die Bézout-Zahlen in §1.2, der Fall c₁ = 0, (35.10) und das Polynombeispiel in §4.3.
+- **Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa):**
+  - N₂ = 4 ausgeschlossen (Teil 67).
+  - N₂ = 3: zusammengeführte Fassung und zwei Lesungen liegen vor, drei lokale Korrekturen stehen aus. Bis dahin offen.
+  - N₂ = 2 und 1 offen.
+- **Verbrauch:** keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT läuft über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`, README.
