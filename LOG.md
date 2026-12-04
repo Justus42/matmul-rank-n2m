@@ -2055,12 +2055,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Teil 0: eigenständige Herleitung von Hilfssatz 2(1), Σ_{P∈L} d_P ≤ 8.
   - Laut Text ist der kollineare Fall p*, q₁, q₂ ∈ L₀ bei N₂ = 3 ausgeschlossen: für E* = diag₃ in beiden Lagen von q₃ (Satz 14) und für J₂ ⊕ J₁ (Satz 15). Das Werkzeug sind Grad-5-Minoren, die Klassifikation ihrer Teiler und eine Grundungleichung aus Bézout mit Schnittvielfachheiten.
   - Im nichtkollinearen Fall sind der teilerfremde Hauptfall und weitere Zweige ausgeschlossen (Satz 16). Entartete Restzweige bleiben offen (§4.2).
-- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben-4.md`. In den gelesenen Teilen kein Fehler gefunden.
-  - Nachgerechnet: Teil 0, die Hilfssätze 14a und 14b, §1.1 teilweise, die Aufstellung von Φ̂₂ und Φ̂₃ und die Grundungleichung mit den Fällen d ≤ 3.
-  - Nur gelesen: §2.1, §2.2 und der Fall d = 4.
-  - Nicht gelesen: §3, §4 und §5.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben-4.md`. **Lücke in Satz 14 und Satz 15.**
+  - Die Klassifikation der irreduziblen Teiler von Φ̂₂ und Φ̂₃ übersieht nichtlineare Faktoren mit einer verschwindenden partiellen Ableitung, etwa X′² + Z′Y′ in Satz 14 und Y² + ZX in Satz 15.
+  - Für solche Faktoren ist die Schranke je Faktor in der Grundungleichung nur bei m₁(F) ≥ m₂(F) belegt. Der Ausschluss des kollinearen Falls trägt deshalb in der vorliegenden Form nicht, die Reparatur ist offen.
+  - Nachgerechnet: Teil 0 (Hilfssatz 2(1)), die Hilfssätze 14a und 14b, die Aufstellungen und Grundungleichungen von Satz 14 und Satz 15 mit den Fällen d ≤ 3.
+  - Nur gelesen: die Unterfälle in §2.1 und §2.2, die Fälle d = 4 und §3.1.
+  - Nicht gelesen: §4 und §5.
   - Vom Chat nachgesehen: Skript mit Exitcode 0, SHA-256 stimmt mit dem PR überein.
-- Eine unabhängige Zweitlesung von Satz 14 und Satz 15 steht aus.
-- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). Bei N₂ = 3 ist der kollineare Fall laut Text ausgeschlossen, der nichtkollineare teilweise offen. N₂ = 2 und 1 sind offen.
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). N₂ = 3 ist offen. Der kollineare Fall braucht die Reparatur der Teilerklassifikation, der nichtkollineare ist teilweise offen. N₂ = 2 und 1 sind offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
