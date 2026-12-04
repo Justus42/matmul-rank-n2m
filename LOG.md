@@ -1950,3 +1950,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, von (4,0,1,0,0,4,0) die Profile (1,1,1,1,1) (reiner Lift sowie echter Rangabfall mit q_Y = 1), (1,1,1,1,2) und (1,1,0,1,2).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex und die Gemini-App über die Abos von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, fünfundsechzigster Teil: Profil (1,1,0,1,2) des Tupels (4,0,1,0,0,4,0) bei m = 11 (chatgpt-27)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-27-m11-profil-rho-zwei.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat): drei Hebel für das letzte bewegte Profil mit t_λ = 0.
+  - (a) Ableitung von r₂: Sie ergibt die neue Bedingung m₀²k + v₀ ∈ HP₁, aber keine dritte unabhängige Relation.
+  - (b) Zweiter Fehler im ganzen Syzygienkern: Q(ker u) = Fg_δ. L4 liefert hier nichts Weiteres.
+  - (c) Quotientenoperator: Laut Text entfällt das Profil (1,1,0,1,2). Der Y-Träger von v₀ liegt wegen b_d ≠ 0 auf einer einzigen festen Faser P_Y. Deren m₀-Niveau ist über die Quotientenklasse P(b₀v₀|_Y) = −P(b₀v₀|_Ω) ≠ 0 gleich t_*. Daraus folgen P_Y = P_* und t_δ = d_*, im Widerspruch zu (25.26).
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-profil-rho-zwei.md`. Kein Fehler gefunden.
+  - Nachgerechnet: Hebel (c) vollständig, also v₀|_Ω ∈ N, (27.13)–(27.15), die einzige Y-Faser, μ(P_Y) = t_* und P_Y = P_*.
+  - Nur gelesen: die Blockzerlegung von M hinter (25.10), die konstanten a-Punkte auf Y und die Hebel (a) und (b).
+- Von (4,0,1,0,0,4,0) sind damit vier von sechs Profilen ausgeschlossen. Offen bleiben die beiden Profile mit t_λ = 1, (1,1,1,1,1) und (1,1,1,1,2). Bei (1,1,1,1,1) entfällt im echten Rangabfall der Unterfall q_Y = 2. Eine unabhängige Zweitlesung von chatgpt-27 §3 steht aus.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 sind (3,0,0,0,3,3,0) und die beiden Profile oben offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
