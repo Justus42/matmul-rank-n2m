@@ -2209,3 +2209,33 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - m = 11, (3,0,0,0,3,3,0): Im Nullüberschuss ist nur (11,14) offen. Die Zweige t = 9, 10 und ε_C = 1 sind offen.
 - Verbrauch: keine Subagenten. Eine Fremdmodell-Anfrage über die Bridge, 0,96 US-$. Außerhalb der Stufen damit 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, neunundsiebzigster Teil: Charakteristik 2, zusammengeführte Fassung von N₂ = 3 (Claude Code)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 471 (Claude Code, Opus 5.5, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/claudecode-char2-r0-sieben-7.md` und `claudecode-char2-r0-sieben-7-pruefung.py`. Das ist die zusammengeführte Fassung des Ausschlusses N₂ = 3, kollinear und nichtkollinear, mit den Befunden (i) bis (vi) aus chatgpt-33.
+  - Laut Text schließt jeder Teilfall der Schlusstabelle (§15) unter den übernommenen Eingängen. Welche das sind, steht in §14: die Grundlagen aus A2/A3, die Ordnungstabelle, die Rechnung mit L_ν in q₃, die Ordnungen von K und N in Satz 17 und die Restriktionsrechnung im proportionalen Unterzweig der Geraden.
+  - (i) Hergeleitet ist ℓ = c₂²ℓ₁ + c₁²ℓ₂. Das Skript findet Gegenbeispiele für die nicht quadrierte Form.
+  - (ii) Eine vollständige Teilerliste mit Vollständigkeitsargument (§5), einschließlich der Geraden durch q₃ aus (33.4) und L = Z + sX mit s = 0.
+  - (iii) Bézout nur auf Paare mit begründeter Teilerfremdheit.
+  - (iv) Der binäre Kubikzweig gibt ≤ 9.
+  - (v) Jede Komponente von G wird einmal gezählt, jede lokale Ordnung geht einmal ein.
+  - (vi) Restfaktoren werden getrennt gezählt.
+  - Abweichungen von chatgpt-33 (§12):
+    - Im kollinearen Fall mit zwei aktiven Seiten ist die Zwischenzahl 4 (oder 2 über eine andere Vergleichskurve), nicht 3. Der Ausschluss bleibt.
+    - Satz 17 mit D = Z′ schließt genau auf der Schwelle 8.
+    - Ohne die Teilung durch eine Koordinatenseite, die S-Punkte trägt, käme der kollineare Diagonalfall bei d = 4 auf 11. Dieser Schritt steht jetzt als eigene Regel da.
+    - Eine Gerade durch q₃, die Q₃ nicht teilt, hat im nichtkollinearen Fall die Schranke 4 − 2m_p.
+  - Claude Code meldet eine weitere Lücke in A4 §2.1, Unterfall Y′ | L₃: Die Ordnungen dort sind falsch.
+- Formale Kontrolle des Chats, keine inhaltliche Lesung:
+  - Beide Dateien beginnen mit der Statuszeile. Die Wörter „bewiesen“ und „gelöst“ kommen nicht vor.
+  - Nur neue Dateien in einem Ordner.
+  - Skript im Chat mit `python3 -I -B` gelaufen, Exitcode 0, Laufzeit 0,3 s, Ausgabe „open … 0“ und „all checks passed“.
+  - SHA-256 `c7abcf129e8c24c73e6349bc484c4a1e26f34a8680a9423ae6db9a7904cc3a15`, stimmt mit der Meldung überein.
+  - Nur Standardbibliothek.
+  - Der Commit-Betreff enthält „N₂“. Claude Code hat das selbst gemeldet und keinen Force-Push gemacht. Beim Mergen mit Squash lässt sich der Betreff ändern.
+- Die Lesung übernimmt ein anderes Modell als der Autor, nämlich ChatGPT (Auftrag C35).
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). N₂ = 3 hat eine zusammengeführte Fassung ohne Lesung, ist also bis zur Lesung offen. N₂ = 2 und 1 offen.
+- Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
