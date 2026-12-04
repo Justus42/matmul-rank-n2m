@@ -69,3 +69,43 @@ Gegenstand: `erkundung/steigung-150-31/quadratisch/antigravity-char2-r0-sieben-2
 ## Formales
 
 Der PR enthält zwei neue Dateien, die Markdown-Datei mit Statuszeile. „bewiesen“ und „gelöst“ kommen nicht vor. Der Titel „Erkundung: Charakteristik zwei, Restzweig, Fortsetzung“ enthält keine Ziffern und kein Urteil. Im PR-Text steht „Vollständige Schließung der Lücke“. Das ist ein Urteil in eigener Sache, gehört aber zur Beschreibung, nicht zum Titel.
+
+## Nachtrag: Isomorphie aus Satz 7 nachgerechnet (04.12.2026)
+
+**Ergebnis:** Kein Fehler gefunden. Die Isomorphie W_even/⟨w*⟩ ≅ I₃* trägt nach meiner Rechnung. Damit ist der meistgenutzte, bisher nur gelesene Eingang aus Teil 2 nachgerechnet.
+
+- **Zurückführung auf Normalformen.** Die Abbildung E ↦ det(P, EP, E*P) = (EP)·Q* ist linear in E. Ihr Bild liegt in I₃*, weil jeder Summand ein Vielfaches eines Q*_i mit einer Linearform ist. Ersetzt man E* durch E* + λI, ändert sich der Wert nicht, denn det(P, EP, P) = 0. Skalierung und Konjugation mit GL₃ ändern Rang und Kerndimension nicht. Bis auf diese Operationen gibt es über F̄ genau fünf Fälle: diagonal mit drei verschiedenen Eigenwerten, diagonal mit doppeltem Eigenwert, J₂ ⊕ J₁ mit verschiedenen Eigenwerten, J₂ ⊕ J₁ mit gleichem Eigenwert und J₃. Im zweiten und vierten Fall hat E* + λI für passendes λ den Rang eins, und diese Fälle schließt Satz 7 aus. Es bleiben drei Normalformen.
+- **diag(0, 1, μ), μ ∉ {0, 1}:** Q* = ((μ+1)XY, μYZ, XZ), und I₃* wird von allen Kubiken außer X³, Y³ und Z³ aufgespannt, Dimension 7. Die Koeffizienten von (EP)·Q* sind:
+  - XYZ: (μ+1)e₀₀ + μe₁₁ + e₂₂
+  - X²Y: (μ+1)e₀₁
+  - XY²: (μ+1)e₀₂
+  - YZ²: μe₁₀
+  - Y²Z: μe₁₂
+  - X²Z: e₂₀
+  - XZ²: e₂₁
+
+  Der Rang ist 7, der Kern ist ⟨I, E*⟩, die Abbildung ist surjektiv.
+- **J₂ ⊕ J₁ mit E*P = (X, 0, Y):** Q* = (XY, XY + YZ, X²), I₃* = ⟨XYZ, X²Y, XY², YZ², Y²Z, X²Z, X³⟩. Die Koeffizienten sind:
+  - XYZ: e₀₀ + e₁₀ + e₁₁
+  - X²Y: e₀₁ + e₁₁ + e₂₂
+  - XY²: e₀₂ + e₁₂
+  - YZ²: e₁₀
+  - Y²Z: e₁₂
+  - X²Z: e₂₀
+  - X³: e₂₁
+
+  Rang 7, Kern ⟨I, E*⟩.
+- **J₃ mit E*P = (X, Y, 0):** Q* = (Y², XY, YZ + X²). Die Koeffizienten sind:
+  - Y²Z: e₀₀ + e₂₂
+  - XY²: e₀₁ + e₁₂
+  - Y³: e₀₂
+  - XYZ: e₁₀ + e₂₁
+  - X²Y: e₁₁ + e₂₂
+  - Z(YZ + X²): e₂₀
+  - X³: e₂₁
+
+  Rang 7, Kern ⟨I, E*⟩.
+- In allen drei Fällen gelten gcd(Q*₀, Q*₁, Q*₂) = 1, dim I₂* = 3 und dim I₃* = 7.
+- Über D = E^{[2]} entspricht M₃/F̄·I bijektiv W_even. Die Abbildung ist damit Frobenius-semilinear, wie es im Text angemerkt ist.
+- **Auswertung auf den 1-dimensionalen Fasern.** Für P ∈ P₁ \ Z(E*) liegt μ_P im Kern von P^{[2]} (wegen R) und von E*^{[2]}P^{[2]} (wegen w*|_P = 0). Also ist μ_P parallel zu (P × E*P)^{[2]} = Q*(P)^{[2]}. Für w = w_D folgt w|_P ∝ (DP^{[2]})·Q*(P)^{[2]} = ((EP)·Q*(P))² = C_w(P)². Das ist die in §4 benutzte Formel. Das Fasermodell, also wie w|_P durch f(P) und μ_P gegeben ist, stammt aus der Vorgängerdatei.
+- **Weiterhin nur gelesen:** K₂ für J₂ ⊕ J₁ in Satz 9 und die übrigen Eingänge aus der Vorgängerdatei (Liste oben).
