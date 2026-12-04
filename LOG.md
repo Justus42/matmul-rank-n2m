@@ -2339,3 +2339,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 und N₂ = 3 ausgeschlossen. N₂ = 2 offen, ohne Rand bei d = 0. N₂ = 1 offen.
 - Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, fünfundachtzigster Teil: Charakteristik 2, Hebel für N₂ = 2 und N₂ = 1 (Claude Code)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 480 (Claude Code, Opus 5.5, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/claudecode-char2-r0-sieben-hebel.md` und `.py`. Es ist eine Erkundung, kein Ausschluss.
+  - Satz 11 (A3 §1.1) ist nachgerechnet und trägt. Offen ist, ob Ψ_{Ω,i} ≡ 0 oder Ψ_{Ω,1} ∥ Ψ_{Ω,2} sein kann.
+  - Hebel H2: Die Leitteile von Ψ_{Ω,1} und Ψ_{Ω,2} in q sind B(a, b) und B(T′b, b). Dabei ist B eine alternierende Form auf dem zweidimensionalen Raum F³/⟨q⟩. Das Büschelelement Ψ₊ hat deshalb in q eine Ordnung mehr.
+  - N₂ = 2, d = 0: Der Rand ist in jeder Lage mindestens +1. In den kollinearen Lagen gilt das nur im Zweig „L teilt das Büschel nicht“, sonst −1 bis −3. Bestes Paar ist M_q × Ψ₊.
+  - Hebel H1: Die Plücker-Verknüpfung bringt keinen Gewinn. Die Ableitungsstruktur in p* hebt die beste Lage des Bauplans auf +1.
+  - Tangentenregel H4: An jedem gewöhnlichen Eigenpunkt in P₁ gewinnt jedes Paar eine Einheit. In einem gewichteten Eigenpunkt J ist H4 offen.
+  - N₂ = 1: Das Paar Ψ_{Ω,1} × Ψ_{Ω,2} gibt 12 gegen zulässige 14 − k. Der Rand ist +1 mit H4 und −1 ohne.
+  - Einschätzung: Ein Abschluss ist möglich, aber nicht sicher. Die Ausarbeitung hätte für N₂ = 2 und N₂ = 1 zusammen etwa 1500 bis 2500 Zeilen.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-hebel.md`.
+  - Nachgerechnet: die alternierende Form, die Leitteile von Ψ_{Ω,1} und Ψ_{Ω,2}, die Kernzahlen 9, 10 und 12 sowie die Schnittzahlbegründung von H4.
+  - Das Skript lief im Chat mit Exitcode 0, die SHA-256 stimmt.
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 und N₂ = 3 ausgeschlossen. N₂ = 2 und N₂ = 1 offen, mit positivem Rand bei d = 0 unter offenen Zweigen.
+- Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
