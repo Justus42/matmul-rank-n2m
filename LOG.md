@@ -2012,3 +2012,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen, mit der neuen Bedingung an die Rohsteigungen. Bei m = 11 ist (3,0,0,0,3,3,0) offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, neunundsechzigster Teil: Zweitlesung des Quotientenschlusses bei m = 11 (Gemini-App)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/gemini-19-m11-quotient.md` (Gemini-App, Prompt vom Chat): unabhängige Zweitlesung der Blockzerlegung und von (25.10), von chatgpt-27 §3 und von chatgpt-28.
+  - Grundlage war ein Unterlagendokument mit Auszügen aus der Übergabe, C8 ab §B.3, C12 §1 und C19 sowie SOL1, SOL2, C24 §0–1, C25 §1.3, C27 und C28. Die Lesungen des Chats waren nicht enthalten.
+  - Ergebnis: Zu allen Gegenständen lautet das Urteil „nachgerechnet, kein Einwand“, jeweils relativ zu ausdrücklich aufgelisteten übernommenen Eingängen. Die Blockzerlegung M_Ω = ⊕_B M_B wird aus der Stabilisatoralgebra und Lagrange-Interpolation hergeleitet, (25.10) aus T7 und T17 mit g = 0.
+  - Die Prüfung, ob der Schluss zu viel zeigt, ergibt keinen Fall, den die Quellen als möglich ausweisen. Die Datei nennt die Grenzen: g ≥ 1, fester Ausnahmeblock (β_d = 0), Nullzweige und reiner Lift für B(j). Mit G = (d_δ − d_*)v₀ erfasst dieselbe Rechnung auch die bewegten Profile mit t_λ = 0. Das ist mit C27 verträglich.
+  - Das Dokument wurde unverändert abgelegt, umbenannt auf den im Auftrag genannten Namen.
+- Damit sind die Ausschlüsse von C27 §3 und C28 und ihr gemeinsamer Eingang (25.10) zweimal gelesen, vom Chat und von Gemini. Keine Lesung fand einen Fehler.
+- **Stand (Prosa):** Für das Tupel (4,0,1,0,0,4,0) bei m = 11, r = 54 bleibt laut SOL2 und C24–C28 kein Profil offen. Alle Ausschlüsse sind zweimal gelesen. Bei m = 11 bleibt (3,0,0,0,3,3,0) offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Gemini-App über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
