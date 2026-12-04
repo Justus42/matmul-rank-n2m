@@ -2239,3 +2239,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). N₂ = 3 hat eine zusammengeführte Fassung ohne Lesung, ist also bis zur Lesung offen. N₂ = 2 und 1 offen.
 - Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, achtzigster Teil: zweite Lesung der Astra-Antwort und Reichweite des Quotientenverfahrens (chatgpt-34)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-34-m11-quotient.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat, Auftrag C34).
+  - Zweite Lesung von A9 §1–§3 ohne Fehler. Bestätigt sind die Raumgleichheit (A9.2), das Quotientenverfahren und der Gleichheitsfall M = 10, auch für Stellen mit c̄_ω = 0.
+  - Neu: (34.13), der rechte Ω-Kern liegt in I_in² ohne Sättigung. Daraus folgt (34.17) I_col = I in allen Zweigen von (3,0,0,0,3,3,0) und bei m = 10 Fall 1.
+  - Neu: Der Gleichheitsschluss bei t = 8, ε_C = 1 gilt ohne Sättigung, (34.16).
+  - Kein ganzer Zweig fällt. Das fehlende Kriterium für allgemeine Ausgabeprojektionen ist (34.20).
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-quotient.md`.
+  - Nachgerechnet: (34.14), (34.15), die Zahlen zu N − t ∈ {2, 3, 4}, die Dimensionsgleichheit in (34.16) und die Tabelle in §2.4.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa):
+  - m = 11, (3,0,0,0,3,3,0): Im Nullüberschuss ist nur (11,14) offen. Der Ausschluss der übrigen acht Verteilungen ist zweimal gelesen, von Chat und ChatGPT, Autor ist Astra. Die Zweige t = 9, 10 und ε_C = 1 sind offen.
+  - m = 10 Fall 1: offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
