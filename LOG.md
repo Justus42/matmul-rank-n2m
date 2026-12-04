@@ -2102,3 +2102,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag C31 an ChatGPT (Prompt vom Chat): Kopplung des Überlappungsfilters (30.19)/(30.20) mit der gemischten Relationsmatrix aus C29 bei t = 8, ε_C = 0, zuerst im Spezialfall k_θ = 1, d_P = 1. Abbruch, wenn kein Haushalt fällt. Justus hat vor dem Parken des d = 0-Typs diese Runde gewünscht.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity und ChatGPT über die Abos von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`. README über PR 462 und einen Satz in diesem PR.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, vierundsiebzigster Teil: Nullüberschuss bei t = 8 für (3,0,0,0,3,3,0), m = 11 (chatgpt-31)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-31-m11-nullueberschuss.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat, Auftrag C31 aus Teil 73).
+  - Laut Text ist der Spezialfall aus C30 §2.4 ausgeschlossen (14 Gruppen mit k_θ = 1, 21 Fasern mit d_P = 1), für alle fünf Haushalte mit t = 8, ε_C = 0.
+  - Weg: Die Relationen zerfallen nach Komponenten des Steigungsgraphen, (31.4). Die Ω-Terme lassen sich je Komponente komprimieren, (31.7). Die allgemeine Schranke 150m′ ≤ 31r′ (Übergabe §7) verlangt dann mehr als zwölf Ω-Stellen.
+  - Allgemein: exakte Kopplung (31.12) der gesättigten Gruppen an die volle Paarabbildung und Kompressionslänge 3m_C + (3/2)K_C, (31.14).
+  - Fehlend: der Zwang (31.18) zu einer Komponente, die zu kurz ist. Die ungeteilte Komponente (K = 14, m = 11) hat Länge 54 = ⌈1650/31⌉, also kein Widerspruch.
+  - Eine lokale Gegenrechnung über ℚ, (31.15)–(31.17), zeigt, dass eine zweidimensionale Faser die eindeutige Fortsetzung entlang einer Kante verliert.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-nullueberschuss.md`. In den nachgerechneten Teilen kein Fehler gefunden.
+  - Nachgerechnet: (31.5), (31.6), die Aufrundungen in §1.4, (31.14) und (31.15)–(31.17) mit exakter Arithmetik.
+  - Nur gelesen: (31.1)–(31.4), die Zulässigkeit der Kompression sowie (31.8)–(31.13).
+  - Anmerkung: Rein zahlenmäßig lässt die Kompression im allgemeinen Fall viele Zerlegungen zu.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, der Spezialfall aus C30 §2.4 ausgeschlossen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
