@@ -144,7 +144,7 @@ All paths are relative to `erkundung/steigung-150-31/lean/`. The written argumen
 
 - A bound one above Yang's for m = 10 and 11 (characteristic ≠ 2). With the Hopcroft–Kerr upper bounds this would give R(⟨3,2,10⟩) = 50 and R(⟨3,2,11⟩) = 55. For m = 11 the case analysis ends in two configurations: one is excluded by a written argument that a second model and the coordinating chat have read step by step; the other is open. For m = 10 one configuration is open. Both open configurations are of the same kind (a cubic relation of the same type); several rounds on it have so far given only partial exclusions.
 - The same bound for m = 15 and 16, so far only as written arguments.
-- Characteristic 2 for ⟨3,2,9⟩, i.e. R = 45 over every field. Within one case of the analysis the argument splits by a number N₂ between 1 and 4. N₂ = 4 is excluded by a written argument read by the coordinating chat. For N₂ = 3 there is a written argument, but a second reading by another model found gaps, each with a proposed local repair; until the repairs are merged and read, N₂ = 3 counts as open. N₂ = 2 and 1 are open.
+- Characteristic 2 for ⟨3,2,9⟩, i.e. R = 45 over every field. Within one case of the analysis the argument splits by a number N₂ between 1 and 4. N₂ = 4 and N₂ = 3 are excluded by written arguments. For N₂ = 3 the gaps found by a second reading were repaired in a consolidated version with a checking script, which another model than its author read in three rounds. N₂ = 2 and 1 are open.
 
 ## Stages
 
