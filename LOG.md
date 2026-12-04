@@ -2120,3 +2120,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, der Spezialfall aus C30 §2.4 ausgeschlossen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, fünfundsiebzigster Teil: Charakteristik 2, N₂ = 3, nichtkollinearer Fall
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 466 (Antigravity, Gemini 4 Neon, high, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/antigravity-char2-r0-sieben-6.md` und `antigravity-char2-r0-sieben-6-pruefung.py`. Der PR wurde vor der Lesung gemergt.
+  - Hilfssatz 16a: Das Funktional φ_{p*}(w) = C_w(p*)² auf der zweidimensionalen Faser in p* gibt Q̃₃(p*) ≠ 0 und Φ̃₂^(v)(p*) = Φ̃₃^(v)(p*) = 0 für alle v ∈ U₀.
+  - Satz 17: Der Proportionalitätszweig c₁M̃₁ + c₂M̃₂ ≡ 0 fällt, mit |S′| ≤ 8 bzw. 9.
+  - §3: Die Grenzfälle 4 + 2 + 4 = 10 aus `-4.md` §4.2 fallen, weil p* eine Nullstelle verbraucht (9 < 10).
+  - Satz 18: alle Zerlegungen G = gcd(M̃₁, M̃₂) mit d = 1 bis 4, einschließlich der Teilertypen aus `-5.md`.
+  - Laut Text ist der nichtkollineare Fall von N₂ = 3 ausgeschlossen.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben-6.md`. In den nachgerechneten Teilen kein Fehler gefunden.
+  - Nachgerechnet: Hilfssatz 16a, §2.1, Teile von §2.2, die Grenzfälle in §3, die Reserven in §4.1 (d = 3, 4) und §4.2 (d = 3 und ein Unterfall d = 4).
+  - Nur gelesen: die Randfälle in §2.2(3) und §2.3, die Liste in §3.3 und mehrere Unterfälle in §4.
+  - Vom Chat selbst gelaufen: Skript mit Exitcode 0, SHA-256 stimmt.
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). N₂ = 3 ausgeschlossen (Teile 73 und 75), einmal gelesen. N₂ = 2 und 1 offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- README: Der Satz zur Charakteristik 2 nennt jetzt N₂ = 4 und 3 als ausgeschlossen (schriftlich, vom Chat gelesen), N₂ = 2 und 1 als offen.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`.
