@@ -1997,3 +1997,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Vom Chat nachgesehen: Das Skript lief mit Exitcode 0 in 3,6 s, und die SHA-256 stimmt mit dem PR überein.
 - Verbrauch beider Teile: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT und Antigravity über die Abos von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, achtundsechzigster Teil: m = 10 Fall 1, Rohsteigungen (GPT 6.2 Astra, Codex)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 455 (Codex, GPT 6.2 Astra, Reasoning high, Prompt vom Chat): `erkundung/astra-lage-8/m10-fall1.md` und `bericht.md`. Der Auftrag suchte einen neuen Ansatz für m = 10 Fall 1 (kubische Relation, r = 49).
+  - Der Quotientenhebel aus m = 11 greift bei d = 0 nicht, weil F^Ω ⊆ K″ gilt und eine nichtverschwindende Ω-Klasse fehlt.
+  - Neuer Ansatz: der Kern des linearen Büschels auf C_J an jeder Rohsteigung θ. Daraus folgt die notwendige Bedingung Σ_θ ⌊N_θ/3⌋ ≥ 20 − t über die Gruppengrößen N_θ der 38 Y-Stellen.
+  - Teilausschluss laut Text: Bei mindestens 15 verschiedenen Rohsteigungen entfallen beide Haushalte mit t = 8, bei mindestens 17 auch t = 9. Bei weniger Rohsteigungen bleibt der Fall offen.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m10-rohsteigungen.md`. Kein Fehler gefunden.
+  - Nachgerechnet: Träger und Injektivität, die Ordnung k_θ der Minoren, Gleichheit Σk_θ = 20 − t, N_θ ≥ 3k_θ, der kollineare Fall und die Zählung.
+  - Nur gelesen: die Eingänge aus C13, C16, C17 und C22.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen, mit der neuen Bedingung an die Rohsteigungen. Bei m = 11 ist (3,0,0,0,3,3,0) offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
