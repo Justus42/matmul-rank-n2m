@@ -1904,7 +1904,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben-2.md`. In Teil 1 kein Fehler gefunden.
   - Nachgerechnet: |S₁₂| ≤ 2, der Z′-Trick samt Nichtkollinearität und Teilbarkeiten, die Schranke 4 < 5 und der Ausschluss des Rang-eins-Typs in Satz 7.
   - Nur gelesen: die Isomorphie W_even/⟨w*⟩ ≅ I₃* in Satz 7.
-  - Nicht gelesen: Teil 2 (§§3–5).
+  - Teil 2 (Sätze 8–10): kein Fehler gefunden. Nachgerechnet sind die Hilfssätze 8a, 8b und 9a, beide Schritte von Satz 8 mit allen Fällen, Satz 9 (Bézout, K₂ für diag₃ und jordan₃) und Satz 10. Nur gelesen sind die Eingänge aus der Vorgängerdatei und die Zuordnung zu den Kubiken über die Isomorphie aus Satz 7. §6.2 nicht gelesen.
   - Vom Chat nachgesehen: Das Skript lief mit Exitcode 0 in 1,2 s, und die SHA-256 stimmt mit dem PR überein.
 - Nachtrag zu Teil 61: Zwei Schritte, die der Chat bei chatgpt-26 nur gelesen hatte, sind inzwischen geklärt.
   - L4 für Syzygientripel steht wörtlich im ersten Teil von Lemma L4 der Übergabe (Q(j) = −u(j′)/2 ∈ U).
