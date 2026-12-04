@@ -2137,4 +2137,5 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Vom Chat selbst gelaufen: Skript mit Exitcode 0, SHA-256 stimmt.
 - Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). N₂ = 3 ausgeschlossen (Teile 73 und 75), einmal gelesen. N₂ = 2 und 1 offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
-- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+- README: Der Satz zur Charakteristik 2 nennt jetzt N₂ = 4 und 3 als ausgeschlossen (schriftlich, vom Chat gelesen), N₂ = 2 und 1 als offen.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`.
