@@ -2046,3 +2046,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und bei m = 11 das Tupel (3,0,0,0,3,3,0) offen. Beide sind vom Typ der kubischen Relation mit d = 0.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, einundsiebzigster Teil: Charakteristik 2, Restzweig r₀ = 7, N₂ = 3 (Antigravity)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 459 (Antigravity, Gemini 4 Neon, high, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/antigravity-char2-r0-sieben-4.md` und `antigravity-char2-r0-sieben-4-pruefung.py`.
+  - Teil 0: eigenständige Herleitung von Hilfssatz 2(1), Σ_{P∈L} d_P ≤ 8.
+  - Laut Text ist der kollineare Fall p*, q₁, q₂ ∈ L₀ bei N₂ = 3 ausgeschlossen: für E* = diag₃ in beiden Lagen von q₃ (Satz 14) und für J₂ ⊕ J₁ (Satz 15). Das Werkzeug sind Grad-5-Minoren, die Klassifikation ihrer Teiler und eine Grundungleichung aus Bézout mit Schnittvielfachheiten.
+  - Im nichtkollinearen Fall sind der teilerfremde Hauptfall und weitere Zweige ausgeschlossen (Satz 16). Entartete Restzweige bleiben offen (§4.2).
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben-4.md`. In den gelesenen Teilen kein Fehler gefunden.
+  - Nachgerechnet: Teil 0, die Hilfssätze 14a und 14b, §1.1 teilweise, die Aufstellung von Φ̂₂ und Φ̂₃ und die Grundungleichung mit den Fällen d ≤ 3.
+  - Nur gelesen: §2.1, §2.2 und der Fall d = 4.
+  - Nicht gelesen: §3, §4 und §5.
+  - Vom Chat nachgesehen: Skript mit Exitcode 0, SHA-256 stimmt mit dem PR überein.
+- Eine unabhängige Zweitlesung von Satz 14 und Satz 15 steht aus.
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). Bei N₂ = 3 ist der kollineare Fall laut Text ausgeschlossen, der nichtkollineare teilweise offen. N₂ = 2 und 1 sind offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
