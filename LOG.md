@@ -1893,3 +1893,23 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, von (4,0,1,0,0,4,0) die Profile (1,1,1,1,1) (reiner Lift sowie echter Rangabfall mit q_Y = 1), (1,1,1,1,2) und (1,1,0,1,2).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT und Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, zweiundsechzigster Teil: Charakteristik 2, Restzweig r₀ = 7, Fortsetzung (Antigravity)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 446 (Antigravity, Gemini 4 Neon, high, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/antigravity-char2-r0-sieben-2.md` und `antigravity-char2-r0-sieben-2-pruefung.py`.
+  - Teil 1: Die Lücke in Satz 5 bei N₂ = 3 wird über S₁₂ = Z(E₁) ∩ Z(E₂) ∩ P_Y und den Z′-Trick geschlossen. Er trägt bei |S₁₂| = 2 unabhängig von der Faserdimension und deckt auch N₂ = 4 ab. Laut Text gelten Satz 5, die Korollare 5a und 5b und §7 damit für alle N₂ ∈ {1,2,3,4}. Dazu kommt Satz 7: E* hat keinen Rang-eins-Typ.
+  - Teil 2: die Sätze 8–10 (r_λ = 3, das GCD-Lemma mit Ausschluss proportionaler Kubiken, die Kopplung von Korollar 5a mit (R4) und J₀). Der Restzweig bleibt laut Text über allgemeinen Körpern der Charakteristik 2 offen, enger gefasst in §6.1.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben-2.md`. In Teil 1 kein Fehler gefunden.
+  - Nachgerechnet: |S₁₂| ≤ 2, der Z′-Trick samt Nichtkollinearität und Teilbarkeiten, die Schranke 4 < 5 und der Ausschluss des Rang-eins-Typs in Satz 7.
+  - Nur gelesen: die Isomorphie W_even/⟨w*⟩ ≅ I₃* in Satz 7.
+  - Teil 2 (Sätze 8–10): kein Fehler gefunden. Nachgerechnet sind die Hilfssätze 8a, 8b und 9a, beide Schritte von Satz 8 mit allen Fällen, Satz 9 (Bézout, K₂ für diag₃ und jordan₃) und Satz 10. Nur gelesen sind die Eingänge aus der Vorgängerdatei und die Zuordnung zu den Kubiken über die Isomorphie aus Satz 7. §6.2 nicht gelesen.
+  - Vom Chat nachgesehen: Das Skript lief mit Exitcode 0 in 1,2 s, und die SHA-256 stimmt mit dem PR überein.
+- Nachtrag zu Teil 61: Zwei Schritte, die der Chat bei chatgpt-26 nur gelesen hatte, sind inzwischen geklärt.
+  - L4 für Syzygientripel steht wörtlich im ersten Teil von Lemma L4 der Übergabe (Q(j) = −u(j′)/2 ∈ U).
+  - (25.8) hat der Chat nachgerechnet: Die Ableitung von r₁ = Dx − F_L y, ausgewertet an P_c, gibt Ḋ(P_c) = a_c a_y und τ₀′ = a_c a_x.
+  - Damit hängt der Teilausschluss q_Y = 2 in (1,1,1,1,1) an keinem nur gelesenen Schritt mehr.
+- Eine Zweitlesung der kurzen Ausschlüsse aus chatgpt-25 §2.3 und chatgpt-26 (§1, §3.1) in der Gemini-App läuft.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
