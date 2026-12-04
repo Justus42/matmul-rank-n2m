@@ -2139,3 +2139,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - README: Der Satz zur Charakteristik 2 nennt jetzt N₂ = 4 und 3 als ausgeschlossen (schriftlich, vom Chat gelesen), N₂ = 2 und 1 als offen.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, sechsundsiebzigster Teil: Komponentenbudget für (3,0,0,0,3,3,0), m = 11 (chatgpt-32)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-32-m11-komponenten.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat, Auftrag C32).
+  - Zählfilter je Steigungskomponente: (32.1) K gerade, m ≤ K < 2m. (32.2) 38m ≤ 31K. (32.5) Überlappung auf allen Teilmengen. (32.6) Gruppenrang.
+  - Global: (32.4) 9 ≤ M ≤ 11.
+  - Neun Verteilungen bleiben, drei ungeteilt und sechs geteilt. Für (3,4)+(3,4)+(4,6) gibt es ein Y-seitiges Modell.
+  - m = 10 Fall 1: Die Kompression gilt nur für gesättigte Komponenten, mit der Korrektur ½ν_C, (32.7). Die ungeteilte Komponente ist nicht gesättigt. Kein neuer Ausschluss.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-komponenten.md`. In den nachgerechneten Teilen kein Fehler gefunden.
+  - Nachgerechnet: (32.1), (32.2), (32.4), die Aufzählung (Skript im Chat neu gelaufen, gleiche Ausgabe) und (32.7) in der Zählung.
+  - Nur gelesen: (32.5), (32.6) und §3.
+- Anmerkung des Chats: Die Kompression liefert ein Verfahren für ⟨3,2,m_C⟩. Damit greifen die bekannten exakten Ränge. (3,4)+(8,10) fällt, weil die Komponente (8,10) Länge 39 < 40 = R(⟨3,2,8⟩) hätte. Es bleiben acht Verteilungen. Ein zweites Modell hat das nicht gelesen.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen. Im Nullüberschuss t = 8, ε_C = 0 bleiben acht Komponentenverteilungen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
