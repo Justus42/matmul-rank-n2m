@@ -1913,3 +1913,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Eine Zweitlesung der kurzen Ausschlüsse aus chatgpt-25 §2.3 und chatgpt-26 (§1, §3.1) in der Gemini-App läuft.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Rezeption der Palomar-Einträge (Chat außerhalb des Projekts)
+
+Gefunden per Websuche und von Justus; nur gelesen, kein Kontakt aufgenommen.
+
+- **AI Proof Watch** (aiproofwatch.com, betrieben von Cheng Yang mit KI-Hilfe): eigene Seite zu ⟨4,2,4⟩ = 26 mit den Einstufungen „AI-led", „Notable", „Formal (Lean)", menschliches Verständnis „Few". ⟨3,2,7⟩ und die erste Familie in der Sichtung als „Eligible; record pending" (Stand 03.12.).
+- **Mathfell** (mathfell.com, Verzeichnis mathematischer Behauptungen mit KI-Beteiligung): Eintrag vom 26.11. zu ⟨4,2,4⟩ = 26 und ⟨3,2,7⟩ = 35, Status „Claimed" mit Fragezeichen; Hinweis, dass außer der eigenen CI und Palomar keine Prüfung von außen gefunden wurde. 3×2×8 und die Familien fehlen dort.
+- **Wolfram MathWorld**, Artikel „Matrix Multiplication" (Stand 03.12.): zitiert Jeserigk (2026a) ⟨4,2,4⟩ = 26, (2026b) die erste Familie und (2026c) ⟨3,2,8⟩ = 40, jeweils als „reported a Lean proof", mit den Palomar-Einträgen als Quellen. ⟨3,2,7⟩ und die zweite Familie fehlen.
+- Folgerung: Die registrierten Ergebnisse werden zitiert, eine menschliche Fachprüfung gibt es weiterhin nicht. Keine Änderung am Repo nötig.
