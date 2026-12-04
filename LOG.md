@@ -1807,3 +1807,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 sind die Tupel (3,0,0,0,3,3,0) und (4,0,1,0,0,4,0) offen. Die Rechnung (6)–(8) ist noch nicht unabhängig gegengelesen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, siebenundfünfzigster Teil: Gegenlesung der beiden Tupel bei m = 11 durch GPT 6.2 Astra (Codex)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 439 (Codex, GPT 6.2 Astra, Reasoning high, Prompt vom Chat): `erkundung/astra-lage-6/gegenlesung-sol-m11.md` und `bericht.md`.
+  - Unabhängige Gegenlesung von `erkundung/sol-m11/herleitung.md` (PR 437). Die Lesungen des Chats, LOG.md, STATUS.md und die Landkarte waren laut Auftrag ausgeschlossen, und der Bericht nennt sie nicht.
+  - Zu (5)–(8) lautet das Urteil „nachgerechnet, kein Einwand“. Im festen Block endet die Rechnung für beide Tupel an T7. Im bewegten Block ergibt sie ein gemeinsames Fehlerfunktional auf H. Das widerspricht bei (3,1,1,0,0,5,2) der Ungleichung 16 ≤ 12ε, bei (3,0,1,0,1,4,1) der Bedingung (A15.2).
+  - Kontrollrechnung an m = 10, Fall 2: Der kurze Abschluss trägt dort ebenfalls, Widerspruch (A15.2). t_all > 0 und der positive erste Rang auf H folgen vor der Aufteilung nach (ν, ω). Keine erst in den Zweigen hergestellte Voraussetzung wird gebraucht.
+  - Vom Chat nachgesehen: zwei neue Dateien, Statuszeile vorhanden.
+- Damit sind die Rechnungen (5)–(8) zweimal gelesen, vom Chat (Teil 56) und von Astra, unabhängig voneinander. Beide Lesungen finden keinen Einwand. m = 10, Fall 2 ist jetzt auf zwei Wegen in Prosa abgeschlossen.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 sind die Tupel (3,0,0,0,3,3,0) und (4,0,1,0,0,4,0) offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
