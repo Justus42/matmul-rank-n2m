@@ -1821,3 +1821,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 sind die Tupel (3,0,0,0,3,3,0) und (4,0,1,0,0,4,0) offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, achtundfünfzigster Teil: Tupel (4,0,1,0,0,4,0) bei m = 11, Blockrechnung ohne Kette (GPT 6.2 Sol, Codex)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 441 (Codex, GPT 6.2 Sol, Reasoning high, Prompt vom Chat): `erkundung/sol-m11-zwei/herleitung.md` und `bericht.md`.
+  - Gegenstand ist das Tupel (4,0,1,0,0,4,0) bei m = 11 und r = 54 mit s = 0, also V₀ = 0. Die Kette h₀P₁ und (A15.2) stehen dort nicht zur Verfügung.
+  - Laut Text entfallen beide Nullzweige t_all = 0 (R = 0 und R = 1). Das Tupel bleibt offen.
+  - Fester Block: μ ist die spezielle, bezüglich z konstante Nullrichtung der Rohnormalen. u_μ(H) = 0 ist deshalb mit ε_H ≥ 1 verträglich. Der letzte Schritt der Vorlage gibt bei s = 0 den Richtungsabschluss D_{m₀}(H) = 0.
+  - Bewegter Block: (5)–(8) tragen und erzwingen ε_H = 1. Q14 und Q17 beschränken beide Blockarten auf ρ ∈ {1,2}.
+  - Verbleibende Profile (R, t_all, t_λ, ε_H, ρ): (1,1,0,1,ρ) mit bewegter Rohnormale und (1,1,1,1,ρ) mit fester oder bewegter Rohnormale, jeweils ρ ∈ {1,2}. Die Herleitung nennt je Zeile die fehlende Aussage.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-sol-m11-zwei.md`. Kein Fehler gefunden.
+  - Nachgerechnet: DIM1, die Dimensionen, der Richtungsabschluss über die Koszul-Familien, die kubische Kernbeschreibung für ρ ≤ 2, die Schlüsse in beiden Blockarten und in beiden Nullzweigen, die Zählung der Restprofile.
+  - Nur gelesen: die Übertragung von (1)–(8) auf g = 0, h* = 0, s = 0, die Eingänge D2*, L4, T7, T17, Q17, R3, FE und das Trägerlemma, dazu der Absatz zur konstanten Eingabebasis von C.
+  - Zwei Anmerkungen zur Darstellung (Fundstelle von K35a, Begründung von v₀|_Y ≠ 0) und eine eigene, nicht weiterverfolgte Beobachtung (p ∈ J in der Zeile zur festen Rohnormale).
+  - Vom Chat nachgesehen: zwei neue Dateien, Statuszeile vorhanden, SHA-256 stimmen mit Bericht und PR-Beschreibung überein.
+- Fehler im Auftrag des Chats: Das Repo war nicht genannt.
+- Eine unabhängige Zweitlesung von PR 441 steht aus.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 sind die Tupel (3,0,0,0,3,3,0) und (4,0,1,0,0,4,0) offen, das zweite nur noch in den genannten Profilen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
