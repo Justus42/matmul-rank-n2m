@@ -2321,3 +2321,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - README: Der Satz zu Charakteristik 2 ist entsprechend angepasst.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`. README nur der Satz zu Charakteristik 2.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, vierundachtzigster Teil: Charakteristik 2, Bauplan für N₂ = 2 (Claude Code)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 478 (Claude Code, Opus 5.5, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/claudecode-char2-r0-sieben-n2-zwei-bauplan.md` und `.py`. Das ist ein Bauplan, kein Ausschluss.
+  - N₁ = 13. Alle drei Normalformen sind zulässig, jordan₃ kommt neu dazu. Es gibt 23 Lagen von p* und q.
+  - Die Polynome auf S sind das Netz M_x (Grad 6) und Φ_{u,x}, Φ_{w,x} (Grad 7).
+  - Zahlenübersicht bei d = 0: Der Rand gegen die zulässige Höchstzahl liegt höchstens bei 0, meist zwischen −1 und −7. Die kollinearen Lagen und die mit Jordanpunkt in P₂ liegen am weitesten weg.
+  - Einschätzung: Die Methode von A8 reicht voraussichtlich nicht. Kandidaten für einen Hebel: H1 (drei Kurven zugleich, Plücker-Relation), H2 (Ω-Kubiken aus Satz 11), H3 (Gegenstück zu Satz 13), H4 (Tangentenregel an Eigenpunkten in P₁), H5 (Ω-Seite).
+  - Größe einer Ausarbeitung mit Hebel: etwa das Zwei- bis Dreifache von A8.
+  - Dazu eine Prüfliste mit zehn Punkten aus den Fehlern der N₂ = 3-Kette.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-n2-zwei-bauplan.md`.
+  - Nachgerechnet: die Faserzahlen, die Kernzahl 42 − 30 = 12 und die Zulässigkeit von jordan₃.
+  - Das Skript lief im Chat mit Exitcode 0, die SHA-256 stimmt.
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 und N₂ = 3 ausgeschlossen. N₂ = 2 offen, ohne Rand bei d = 0. N₂ = 1 offen.
+- Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
