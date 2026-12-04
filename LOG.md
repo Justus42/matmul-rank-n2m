@@ -2026,3 +2026,23 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Stand (Prosa):** Für das Tupel (4,0,1,0,0,4,0) bei m = 11, r = 54 bleibt laut SOL2 und C24–C28 kein Profil offen. Alle Ausschlüsse sind zweimal gelesen. Bei m = 11 bleibt (3,0,0,0,3,3,0) offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Gemini-App über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, siebzigster Teil: Tupel (3,0,0,0,3,3,0) bei m = 11 (chatgpt-29)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-29-m11-zweites-tupel.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat): das d = 0-Tupel bei r = 54.
+  - Teil 1: Bei d = 0 gelten F^Ω ⊆ K″, U = D = 0, |Y| = 42 und |Ω| = 12. Die Quotientenoperatoren sind verfügbar. Die Ω-Kopplung aus C28 fehlt, ebenso wie Astra es bei m = 10 festgestellt hat (PR 455).
+  - Neue Struktur:
+    - eine gemischte Präsentation bis Grad drei mit zwei Ergänzungen, (29.3)–(29.7), dim HP₃ ∈ {27, 29, 30};
+    - die Injektivität der Graphen auf jeder Y-Faser;
+    - 11 ≤ h_K ≤ 12, (29.18);
+    - die gesättigte Zweiminor-Abbildung (29.20) mit Drittminor-Rang 12 − t;
+    - die Konkurrenzschranke (29.10).
+  - Ausgeschlossen laut Text sind nur Teillagen: Rang < 3 der gemischten Matrix, bei t = 10 die vollständig dünne Blocklage, bei t = 8 der Abschluss h_K = 13, dazu bedingte Ausschlüsse bei t = 10. Alle drei Haushalte t = 10, 9 und 8 bleiben offen.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-zweites-tupel.md`. In den nachgerechneten Teilen kein Fehler gefunden.
+  - Nachgerechnet: §1, die Dimensionen in (29.4), (29.12), (29.19)–(29.20) samt Tabellen und die Ranglisten.
+  - Nur gelesen: (29.3), (29.5)–(29.11), (29.13)–(29.18), (29.21)–(29.25) und §2.8.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und bei m = 11 das Tupel (3,0,0,0,3,3,0) offen. Beide sind vom Typ der kubischen Relation mit d = 0.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
