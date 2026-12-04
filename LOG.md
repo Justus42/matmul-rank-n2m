@@ -2098,7 +2098,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Nur gelesen: der Schritt e′ → Z′ | M₂ im Fall ε_Z = 1.
   - Vom Chat selbst gelaufen: Skript mit Exitcode 0, SHA-256 stimmt mit dem PR überein.
 - Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). N₂ = 3 kollinear ausgeschlossen, einmal gelesen. N₂ = 3 nichtkollinear: Restzweige aus `-4.md` §4.2 offen. N₂ = 2 und 1 offen.
-- README (PR 462, auf Anweisung von Justus): Der Satz „Work in progress“ unter „Exploratory results“ ist ersetzt durch einen Stand vom 04.12.2026 zu m = 10 und 11, m = 15 und 16 sowie Charakteristik 2 für ⟨3,2,9⟩. Er wurde vor dieser Lesung geschrieben. Für N₂ = 3 nennt er die Lücke noch als „in Reparatur“.
+- README (PR 462, auf Anweisung von Justus): Der Satz „Work in progress“ unter „Exploratory results“ ist ersetzt durch einen Stand vom 04.12.2026 zu m = 10 und 11, m = 15 und 16 sowie Charakteristik 2 für ⟨3,2,9⟩. Mit diesem PR ist der Satz zu N₂ = 3 an die Lesung angepasst: kollinear durch die Reparatur geschlossen, nichtkollinear teilweise offen.
 - Auftrag C31 an ChatGPT (Prompt vom Chat): Kopplung des Überlappungsfilters (30.19)/(30.20) mit der gemischten Relationsmatrix aus C29 bei t = 8, ε_C = 0, zuerst im Spezialfall k_θ = 1, d_P = 1. Abbruch, wenn kein Haushalt fällt. Justus hat vor dem Parken des d = 0-Typs diese Runde gewünscht.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity und ChatGPT über die Abos von Justus. Außerhalb der Stufen weiter 5,83 US-$.
-- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`. README nur über PR 462.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`. README über PR 462 und einen Satz in diesem PR.
