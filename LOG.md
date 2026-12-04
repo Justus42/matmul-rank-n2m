@@ -1876,3 +1876,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, von (4,0,1,0,0,4,0) die Profile (1,1,1,1,1), (1,1,1,1,2) und (1,1,0,1,2).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT und Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, einundsechzigster Teil: zweite Relation im Profil (1,1,1,1,1) bei m = 11 (chatgpt-26)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-26-m11-zweite-relation.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat).
+  - Teil 0: Die Eingabebasis von C ist bezüglich z konstant, hergeleitet aus L4 über das identische Verschwinden der Rohpolynome, (26.1)–(26.2). Damit stützt sich der Ausschluss von (1,1,0,1,1) aus chatgpt-25 nicht mehr auf einen nur gelesenen Eingang.
+  - (1,1,1,1,1): Die Ableitung der einzigen Relation erzwingt keine zweite, unabhängige Relation. Im reinen Lift fängt der j-Term sie auf, im echten Rangabfall erzwingt die Proportionalität die Bedingungen (26.12).
+  - Neuer Hebel: der zweite Fehler der verschobenen Syzygie s = s_{F_L,D}(h). Im echten Rangabfall ist Q(s) = a_c(a_x v₀ − a_y p) ∈ U. Laut Text entfallen dort q_Y = 2 und a_y = 0.
+  - Im reinen Lift kommt ein Rohgeradenträgerfilter hinzu: Mindestens zwei Ω-Fasern des Ausnahmeblocks liegen auf festen Rohgeraden durch P_c.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-zweite-relation.md`. Kein Fehler gefunden.
+  - Nachgerechnet: Teil 0 vollständig, die erste Fehlerformel in (26.13), (26.14)–(26.17).
+  - Nur gelesen: L4 für ganze Syzygientripel und (25.8). Beides trägt den neuen Teilausschluss. Ebenfalls nur gelesen: §2, §3.2 und §3.3.
+- Die Gegenlesung von SOL2 und chatgpt-24 durch GPT 6.2 Astra (Codex) läuft. Ein PR liegt noch nicht vor.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, von (4,0,1,0,0,4,0) die Profile (1,1,1,1,1) (reiner Lift sowie echter Rangabfall mit q_Y = 1), (1,1,1,1,2) und (1,1,0,1,2).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT und Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
