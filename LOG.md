@@ -2156,3 +2156,32 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen. Im Nullüberschuss t = 8, ε_C = 0 bleiben acht Komponentenverteilungen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, siebenundsiebzigster Teil: Charakteristik 2, zweite Lesung von N₂ = 3 (chatgpt-33); Astra-Batch
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-33-char2-n2-drei-lesung.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat, Auftrag C33): unabhängige zweite Lesung von `antigravity-char2-r0-sieben-4.md`, `-5.md` und `-6.md`.
+  - Bestätigt: Hilfssatz 16a (A_i wirkt mit p*_i), Hilfssatz 14a, Teil 0, Satz 16 bedingt, die Tangentenrechnung in q₃, die Grenzfälle mit p* und alle elementaren Minima (eigenes Skript, Exitcode 0).
+  - Gefunden:
+    - (i) die Frobenius-Skalierung in Hilfssatz 14b und den Proportionalitätszweigen;
+    - (ii) eine fehlende Geradenfamilie aX′ + bZ′ durch q₃ bei diag₃, (33.4), auch im Skript zu `-6.md`;
+    - (iii) fehlende Teilerfremdheit vor Bézout in `-4.md` §2.1 und §3.1;
+    - (iv) einen nicht behandelten binären Kubikzweig;
+    - (v) die Buchführung mehrfacher Koordinatenseiten und der Reserve bei p*;
+    - (vi) fehlende Teilerfremdheit bei den letzten Quotientenkurven in `-6.md` §4.1.
+  - Zu jedem Befund gibt es eine lokale Reparatur. Laut Text trägt (33.4) keinen Überschuss.
+  - Keine Freigabe der jetzigen Fassung.
+  - Die Originalskripte konnte ChatGPT nicht ausführen. Die SHA-256 hat es unabhängig berechnet, und sie stimmen.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-n2-drei-zweitlesung.md`.
+  - Nachgerechnet: das Beispiel zu (33.4) mit seinen Schranken 3 und 2 sowie die Ersatzschranken 7, 10 und 7 in (iii).
+  - Die Lesungen des Chats in den Teilen 73 und 75 haben (ii) und (iii) übersehen.
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). N₂ = 3: Es gibt eine schriftliche Herleitung, aber Lücken mit Reparaturvorschlägen. Bis zu einer zusammengeführten und gelesenen Fassung ist N₂ = 3 offen. N₂ = 2 und 1 offen.
+- README: Der Satz zu N₂ = 3 ist entsprechend angepasst.
+- Astra-Batch über die Bridge auf ausdrücklichen Wunsch von Justus: GPT 6.2 Astra, Reasoning high, Batch `openrouter:batch-1796393430-JewYi9eN5xG8PDzYi7zI`, abgegeben am 04.12.2026 um 15:10.
+  - Gegenstand: der d = 0-Typ (m = 10 Fall 1, (3,0,0,0,3,3,0) bei m = 11).
+  - Mitgeschickt: 11 Dateien mit 375.138 Zeichen (Übergabe, C15–C17, C22, C23, C29–C32, A8).
+  - Ergebnis steht aus. Kosten folgen mit dem Ergebnis.
+- Antigravity ist für einige Tage im Nutzungslimit. Die Arbeit läuft ohne Antigravity weiter, über Claude Code, Codex und ChatGPT.
+- Verbrauch: keine Subagenten. Eine Fremdmodell-Anfrage über die Bridge (Astra-Batch, Kosten offen). ChatGPT über das Abo von Justus. Außerhalb der Stufen bisher 5,83 US-$ zuzüglich des Astra-Batchs.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`. README nur der Satz zu Charakteristik 2.
