@@ -1966,3 +1966,34 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 sind (3,0,0,0,3,3,0) und die beiden Profile oben offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, sechsundsechzigster Teil: letzte Profile des Tupels (4,0,1,0,0,4,0) bei m = 11 (chatgpt-28)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-28-m11-lift-und-rangabfall.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat): die beiden Profile mit t_λ = 1, (1,1,1,1,1) und (1,1,1,1,2).
+  - Doppelte Lokalisierung (28.7): Die verschiedenen Y-Fasern haben verschiedene m₀-Niveaus. Deshalb tragen für x ∈ E die Klassen P(x_Y) und P(b₀x_Y) nur auf der Faser P_* bei.
+  - Für G = p − b(ℓ_* + τ₀)v₀ verschwindet der Anteil auf P_*. Daraus folgen P(G_Ω) = 0 und P(b₀G_Ω) = bζ ≠ 0. Die Blockidentität auf B_* gibt dagegen P(b₀G_Ω) = 0.
+  - Laut Text entfallen damit beide Profile in allen vier Fällen (Lift oder Rangabfall, ρ = 1 oder 2), unabhängig von q_Y.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-lift-und-rangabfall.md`. Kein Fehler gefunden.
+  - Nachgerechnet: (28.3)–(28.16) Schritt für Schritt.
+  - Nur gelesen: die Blockzerlegung von M und T7, auf denen (25.10) und damit C27 und C28 stehen, sowie die konstanten a-Punkte auf Y.
+- **Stand (Prosa):** Mit SOL2 und C24–C28 bleibt für das Tupel (4,0,1,0,0,4,0) bei m = 11, r = 54 laut Text kein Profil offen. Unabhängige Zweitlesungen liegen vor für SOL2 und C24 (Astra, PR 450) sowie für C25 §2.3 und C26 (Gemini, Teil 64). Für C27 §3 und C28 steht sie aus, ebenso für (25.10).
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, siebenundsechzigster Teil: Charakteristik 2, Restzweig r₀ = 7, Kopplung (Antigravity)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 453 (Antigravity, Gemini 4 Neon, high, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/antigravity-char2-r0-sieben-3.md` und `antigravity-char2-r0-sieben-3-pruefung.py`.
+  - Teil 0: K₂ für J₂ ⊕ J₁ in beiden Lagen, mit einer Korrektur der Punktbezeichnung aus PR 446.
+  - Satz 11 koppelt j* aus Satz 10 an Y.
+  - Satz 12: Laut Text ist N₂ = 4 über jedem Körper der Charakteristik 2 ausgeschlossen. Fall A (p* in allgemeiner Lage) geht über das Kegelschnittbüschel durch die vier Punkte von P₂, Bézout mit Schnittvielfachheiten und r_λ = 3. Fall B (p* kollinear mit zwei q_k) geht über die Dreiecksseiten und eine kubische Gleichung im Inneren.
+  - N₂ = 3: jordan₃ ist ausgeschlossen, der kollineare Unterfall reduziert (Satz 13). N₂ = 3, 2 und 1 bleiben offen.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben-3.md`. In §0.1 und Satz 12 kein Fehler gefunden.
+  - Nachgerechnet: Satz 12 mit allen Unterfällen A1–A3, B1 und B2.
+  - Nur gelesen: Hilfssatz 2(1), die Zuordnung L·R ↔ L(A)²h_R aus §0.2 und Korollar 5b.
+  - Nicht gelesen: §0.2, §1, §§3–6.
+  - Vom Chat nachgesehen: Das Skript lief mit Exitcode 0 in 3,6 s, und die SHA-256 stimmt mit dem PR überein.
+- Verbrauch beider Teile: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT und Antigravity über die Abos von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
