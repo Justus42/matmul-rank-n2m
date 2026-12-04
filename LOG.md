@@ -1842,3 +1842,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 sind die Tupel (3,0,0,0,3,3,0) und (4,0,1,0,0,4,0) offen, das zweite nur noch in den genannten Profilen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Codex über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, neunundfünfzigster Teil: Restprofile des Tupels (4,0,1,0,0,4,0) bei m = 11 (chatgpt-24)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-24-m11-restprofile.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat): die drei Restzeilen aus `erkundung/sol-m11-zwei/herleitung.md`.
+  - Neuer Hebel: Der von m₀ auf F^r/K″ induzierte Operator ist diagonalisierbar. Dazu kommt das Lemma L ∩ J = 0 für beide Blockarten.
+  - Laut Text entfällt die feste Rohnormale (1,1,1,1,ρ) für ρ = 1, 2. Im bewegten Profil (1,1,0,1,ρ) entfällt der Unterfall v₀ ∈ J.
+  - Offen bleiben die bewegte Rohnormale mit (1,1,0,1,ρ) und v₀ ∉ J sowie mit (1,1,1,1,ρ), jeweils ρ ∈ {1,2}. Dafür liefert der Text weitere notwendige Bedingungen: (24.5)–(24.9) mit dim D_{a_δ}(H) = 1 und q_Y = 1, außerdem p, v₀ ∉ J, die Alternative Lift oder Rangabfall in (24.15)–(24.16) und die Nichtinzidenz (24.18).
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-restprofile.md`. Kein Fehler gefunden.
+  - Nachgerechnet: (24.1)–(24.4) und damit beide Ausschlüsse, §2.2, die Umformung zu (24.7) und (24.8), dim D_{a_δ}(H) = 1, §3.1, (24.17)–(24.19).
+  - Nur gelesen: der Normierungsfaktor in der Ableitungsidentität vor (24.5), die Kommutatoridentität in §2.3, (24.9), (24.10), (24.12) und die Division in (24.15)–(24.16).
+  - Im Lift-Fall habe ich selbst nachgesehen, dass der Trick aus §1 dort keinen Widerspruch gibt.
+- Eine unabhängige Zweitlesung von SOL2 (PR 441) und chatgpt-24 zusammen steht aus.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 offen. Bei m = 11 ist (3,0,0,0,3,3,0) offen, (4,0,1,0,0,4,0) nur noch in zwei Profilen mit bewegter Rohnormale.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
