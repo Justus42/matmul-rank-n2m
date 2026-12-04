@@ -2185,3 +2185,27 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Antigravity ist für einige Tage im Nutzungslimit. Die Arbeit läuft ohne Antigravity weiter, über Claude Code, Codex und ChatGPT.
 - Verbrauch: keine Subagenten. Eine Fremdmodell-Anfrage über die Bridge (Astra-Batch, Kosten offen). ChatGPT über das Abo von Justus. Außerhalb der Stufen bisher 5,83 US-$ zuzüglich des Astra-Batchs.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`. README nur der Satz zu Charakteristik 2.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, achtundsiebzigster Teil: Astra-Batch zum d = 0-Typ, Nullüberschuss bei m = 11
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/astra-lage-9/openrouter/astra-m11-nullueberschuss.md`: GPT 6.2 Astra über die Bridge, Batch `openrouter:batch-1796393430-JewYi9eN5xG8PDzYi7zI`, Reasoning high. Prompt vom Chat, Teil 77.
+  - Tokens 127.879 + 22.349, Kosten 0,96 US-$.
+  - Die Bridge hat die Antwort selbst gespeichert, mit ihrem Kopf.
+- Inhalt (laut Text):
+  - Im Nullüberschuss t = 8, ε_C = 0 von (3,0,0,0,3,3,0) bleibt nur die ungeteilte Verteilung (11,14).
+  - Quotientenverfahren (A9.4): R(⟨3,2,11 − M⟩) ≤ 26 − 2M. Damit fällt M = 9, denn ⟨3,2,2⟩ bräuchte höchstens 8.
+  - Gleichheitsanalyse bei M = 10, (A9.5)–(A9.7): Die Ω-Stellen zerfallen nach drei Ausgabegeraden, und die linken Formen jeder Gruppe hätten Rang eins statt zwei.
+  - (3,4)+(8,10) fällt über R(⟨3,2,8⟩) = 40, übernommen aus Teil 76.
+  - Für (11,14) nennt der Text eine hinreichende Aussage (A9.10): Ein explizit gebildeter Raum (A9.9) braucht mindestens zwölf zerlegbare Tensoren.
+  - In (31.12)–(31.14), der Kompression C31 §1.3 und (32.4) findet Astra keinen Fehler.
+- Lesung des Chats: `erkundung/astra-lage-9/pruefung-astra-m11-nullueberschuss.md`. In den nachgerechneten Teilen kein Fehler gefunden.
+  - Nachgerechnet: (A9.3)–(A9.7), der Zerfall des Kerns nach Blöcken, ker C = S und die Zuordnung der Verteilungen.
+  - Nur gelesen: die Bildgleichheit (A9.2) (Eingänge aus C29 und C31), die Kontrolle von (32.4) und §4.
+  - Das Quotientenverfahren setzt die Sättigung aller Gruppen voraus. Für t = 9, 10, ε_C = 1 und m = 10 greift es nicht ohne Weiteres.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa):
+  - m = 10 Fall 1 offen.
+  - m = 11, (3,0,0,0,3,3,0): Im Nullüberschuss ist nur (11,14) offen. Die Zweige t = 9, 10 und ε_C = 1 sind offen.
+- Verbrauch: keine Subagenten. Eine Fremdmodell-Anfrage über die Bridge, 0,96 US-$. Außerhalb der Stufen damit 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
