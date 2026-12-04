@@ -2083,3 +2083,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und (3,0,0,0,3,3,0) bei m = 11 offen. Beide sind vom Typ d = 0 mit kubischer Relation.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, dreiundsiebzigster Teil: Charakteristik 2, Reparatur der Teilerklassifikation bei N₂ = 3; README; Auftrag C31
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 463 (Antigravity, Gemini 4 Neon, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/antigravity-char2-r0-sieben-5.md` und `antigravity-char2-r0-sieben-5-pruefung.py`. Das ist die Reparatur der in Teil 71 gefundenen Lücke.
+  - Gradschranke in der „toten“ Variable: höchstens 2. Ein Teiler mit verschwindender Ableitung hat dort genau Grad 2.
+  - Neue Teilertypen F₂, F₃ (diag₃) bzw. A und B (J₂ ⊕ J₁) mit Vielfachheit k − 2, die das jeweils andere Polynom nicht teilen.
+  - Überschüsse für d = 0 bis 4. Die positiven Einzelfälle fallen über m₁(G), w₁(G), m₂(G) bei d = 4 und über die Reserven der Grundungleichung bei d = 3.
+  - Satz 16 hat die Lücke laut Text nicht. Satz 16(3b) wird auf die neuen Typen erweitert.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-char2-r0-sieben-5.md`. In den nachgerechneten Teilen kein Fehler gefunden.
+  - Nachgerechnet: Gradschranken, Klassifikation, alle Überschussformeln und Reserven, die Schnittmultiplizität in q₃, §1.3, §2.3 und §3.2.
+  - Nur gelesen: der Schritt e′ → Z′ | M₂ im Fall ε_Z = 1.
+  - Vom Chat selbst gelaufen: Skript mit Exitcode 0, SHA-256 stimmt mit dem PR überein.
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). N₂ = 3 kollinear ausgeschlossen, einmal gelesen. N₂ = 3 nichtkollinear: Restzweige aus `-4.md` §4.2 offen. N₂ = 2 und 1 offen.
+- README (PR 462, auf Anweisung von Justus): Der Satz „Work in progress“ unter „Exploratory results“ ist ersetzt durch einen Stand vom 04.12.2026 zu m = 10 und 11, m = 15 und 16 sowie Charakteristik 2 für ⟨3,2,9⟩. Mit diesem PR ist der Satz zu N₂ = 3 an die Lesung angepasst: kollinear durch die Reparatur geschlossen, nichtkollinear teilweise offen.
+- Auftrag C31 an ChatGPT (Prompt vom Chat): Kopplung des Überlappungsfilters (30.19)/(30.20) mit der gemischten Relationsmatrix aus C29 bei t = 8, ε_C = 0, zuerst im Spezialfall k_θ = 1, d_P = 1. Abbruch, wenn kein Haushalt fällt. Justus hat vor dem Parken des d = 0-Typs diese Runde gewünscht.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity und ChatGPT über die Abos von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`. README über PR 462 und einen Satz in diesem PR.
