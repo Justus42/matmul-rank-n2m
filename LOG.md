@@ -2065,3 +2065,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 ausgeschlossen (Teil 67). N₂ = 3 ist offen. Der kollineare Fall braucht die Reparatur der Teilerklassifikation, der nichtkollineare ist teilweise offen. N₂ = 2 und 1 sind offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Antigravity über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 04.12.2026 · Erkundung außerhalb der Stufen, zweiundsiebzigster Teil: Rohsteigungsbudget für (3,0,0,0,3,3,0) bei m = 11 (chatgpt-30)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-30-m11-rohsteigungen.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat): Übertragung des Rohsteigungsbudgets aus `erkundung/astra-lage-8/m10-fall1.md` auf das d = 0-Tupel bei m = 11.
+  - Bei ε_C = 0 ist die Übertragung exakt: 42 Y-Stellen, rechter Ω-Kern der Dimension 22 − t, Überschuss 3t − 24, also 6, 3 und 0. Ausgeschlossen sind Verteilungen ab 19, 17 bzw. 15 Rohsteigungen für t = 10, 9, 8.
+  - Bei ε_C = 1 ist die zusätzliche Dimension ein Stabilitätsdefekt des rechten Ω-Kerns, (30.8). Er erzeugt eine nichtinvariante Kette der Länge l ≥ 1, und der Überschuss steigt auf 3t − 24 + 3l.
+  - Neu sind die Ausgabespanne gesättigter Gruppen und ein Überlappungsfilter (30.19)–(30.20): Zwei gesättigte Gruppen haben nicht denselben nichtnulligen Eingaberaum.
+  - Laut Text ist kein Haushalt ausgeschlossen.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-rohsteigungen.md`. In den nachgerechneten Teilen kein Fehler gefunden.
+  - Nachgerechnet: die Zählungen (30.1), (30.11), (30.12) und (30.21).
+  - Nur gelesen: (30.2)–(30.10), (30.14)–(30.20) und (30.22).
+- Fehler im Auftrag des Chats: Die Überschusshypothese 6, 3, 0 hatte ε_C = 1 nicht berücksichtigt.
+- Die Stoppregel aus Teil 70 greift, weil kein Haushalt gefallen ist. Vorschlag des Chats: den d = 0-Typ (m = 10 Fall 1 und (3,0,0,0,3,3,0) bei m = 11) vorerst parken. Die Entscheidung liegt bei Justus.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): m = 10 Fall 1 und (3,0,0,0,3,3,0) bei m = 11 offen. Beide sind vom Typ d = 0 mit kubischer Relation.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 5,83 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
