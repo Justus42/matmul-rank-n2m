@@ -2647,4 +2647,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Speziallage über GF(32): 16 Paare mit gemeinsamem Kern, höchstens sechs unabhängige Schnittzeugen. Fall A bleibt offen.
   - Kontrolle: Der Chat hat das Skript aus §4.4 laufen lassen, Ausgabe wie abgedruckt. Lesenotiz: `pruefung-chatgpt-schnittzahl.md`.
 - **Aufträge** (von Justus freigegeben): Lean-Paket ohne 2 ≠ 0 für m = 12, 13 und eins über Yang bei m ≡ 4 (mod 5) an Claude Code (`erkundung/char2-allgemein/auftrag-lean-p11.md`); Kernungleichung ohne 2 ≠ 0 bei d ≥ 1 an ChatGPT (`erkundung/char2-allgemein/auftrag-kernungleichung.md`).
+- **`erkundung/astra-lage-10/openrouter/astra-m11-rho.md`** (GPT 6.2 Astra über die Bridge, Batch `openrouter:batch-1796467195-sDLtUKkcrhxAYD45ox9T`, Denkstufe xhigh, Prompt vom Chat, Teil 98):
+  - rk ρ ≥ 3 bei u = 3 gilt, wenn die zwölf Normalen auf einem glatten Kegelschnitt liegen, auch in Charakteristik 2.
+  - Allgemein nur notwendige Relationen für rk ρ ≤ 2; der Ausschluss bleibt offen.
+  - Lesenotiz: `erkundung/astra-lage-10/pruefung-astra-m11-rho.md`.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
