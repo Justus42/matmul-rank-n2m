@@ -2501,3 +2501,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Auftrag an Claude Code zu V₊ ≠ 0 statt (F2).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage. Außerhalb der Stufen weiterhin 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, dreiundneunzigster Teil: Lesung C40 zur Dimensionsschranke beim Tupel, Vektorpaar in gerader Charakteristik (PR 494)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`chatgpt-40-m11-dinv-lesung.md`** (ChatGPT, frisches Fenster mit Positivliste, anderes Modell als der Autor):
+  - Bestätigt §§2–4 und §5.1–5.4 der Herleitung zu D_inv. Der Fall u = 4 hat damit eine Lesung durch ein anderes Modell.
+  - Neu ist, dass generisch U^(c) = U gilt. Dazu kommen die Identität (40.7), die in Charakteristik ≠ 2 den Rang 0 von ρ ausschließt, und der Ausschluss von Rang 0 auch in Charakteristik 2.
+  - Offen bleibt rk ρ ≥ 3 bei u = 3, also der Ausschluss der Ränge 1 und 2.
+  - Der Chat hat (40.1), (40.2) und (40.7) nachgerechnet. Nachtrag in `pruefung-m11-dinv.md`, mit dem Hinweis auf die Umformung Ψ = Id − N, tr N = 3.
+- **PR 494** (`claudecode-char2-r0-sieben-vplus.md` und `.py`, Claude Code):
+  - V₊ ≠ 0 über das Vektorpaar ist nicht ausgeschlossen. Die fehlende Aussage ist (V).
+  - Bei Zufallspaaren und Modellen sind alle drei Fälle ausgeschlossen.
+  - Skript reproduziert, die Nichtentartung in p* nachgerechnet. Lesenotiz: `pruefung-char2-vplus.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage. Außerhalb der Stufen weiterhin 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
