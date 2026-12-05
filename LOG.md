@@ -2715,3 +2715,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kontrolle des Chats: drei Schritte der ChatGPT-Antwort nachgerechnet. Lesenotiz: `pruefung-p-lambda-messung.md`.
 - Verbrauch: eine Claude-Code-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundsiebter Teil: Kegelschnitt-Argument bei m = 11
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/astra-lage-10/chatgpt-m11-kegelschnitt.md`** (ChatGPT, neues Fenster, Erweiterung von Astras Kegelschnitt-Argument):
+  - Bis zu zwei Normalen außerhalb eines glatten Kegelschnitts zulässig: rk ρ ≥ 3 bei u = 3, in jeder Charakteristik; erfasst Fables scharfe Instanz.
+  - Sechs Stellen, u = 1: rk ρ ≥ 3 allgemein, damit Fables Teilaussage (2,1) und der Ausschluss des Kandidaten 6+6.
+  - Allgemeiner Zwölf-Stellen-Fall offen; ab drei Ausnahmen trägt die lokale Elimination nicht.
+- Kontrolle des Chats: §1, §2 und §3.2 nachgerechnet. Lesenotiz: `pruefung-chatgpt-m11-kegelschnitt.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
