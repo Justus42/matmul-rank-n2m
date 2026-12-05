@@ -278,7 +278,7 @@ def run(args):
         it = 0
         while time.time() - t0 < args.seconds and it - last_imp < args.patience:
             it += 1
-            t = int(S.rng.integers(len(S.par)))
+            t = int(S.rng.integers(S.nO if args.freeze_omega else 0, len(S.par)))
             res, ng = S.move(t, s)
             if res is None or it % 50 == 0:
                 s, r1, r2 = S.score()
@@ -314,6 +314,7 @@ if __name__ == "__main__":
     ap.add_argument("--omega_limit", type=int, default=1 << 15)
     ap.add_argument("--p_rand", type=float, default=0.3)
     ap.add_argument("--cubic", action="store_true", help="keep the cubic rank of the n_omega at 10 (necessary for (S))")
+    ap.add_argument("--freeze_omega", action="store_true", help="choose Omega data once per restart (with --cubic: cubic rank 10), then move only Y summands")
     ap.add_argument("--out", default=None)
     ap.add_argument("--log", default=None)
     run(ap.parse_args())
