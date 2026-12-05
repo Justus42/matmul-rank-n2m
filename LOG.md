@@ -2796,3 +2796,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag an Antigravity (von Justus angeregt, Gemini 4 Neon, Reasoning hoch): Suche nach Formalisierungen der für uns maßgeblichen Arbeiten (Hopcroft–Kerr, Bläser, Yang, Tsyganov et al., Wang u. a.), deren Axiome, Notizen und Definitionen sowie möglicher Nutzen (Vorlage für ein Spaltenlemma). Datei: `erkundung/formal-papers/auftrag-antigravity.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundvierzehnter Teil: Spaltenlemma und Formal Papers
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/spaltenlemma/chatgpt-spaltenlemma.md`** (ChatGPT, Auftrag `auftrag-chatgpt.md`):
+  - 3k ≤ R(m+k) − R(m) ≤ R(k) über jedem Körper; R = 5m für alle m ≥ 3 ist gleichwertig zu R ≥ 5m − o(m).
+  - Direkte Extraktion einer Spalte löscht an den optimalen HK-Verfahren (m = 5, 8) über GF(2) höchstens vier Summanden; Rangungleichung davon unberührt.
+  - Kleinster offener Test: R(⟨3,2,9⟩) ≥ 45.
+- **`erkundung/formal-papers/bericht-antigravity.md`** (Antigravity, Gemini 4 Neon, PR #524, von Justus eröffnet): keine unserer Stützarbeiten in Formal Papers; PaperLib mit gleicher Toolchain und Lizenz Apache 2.0; mögliche Randwerkzeuge (Unterräume beschränkten Rangs, Kronecker-Normalform), keine Spaltenlemma-Vorlage.
+- Kontrolle des Chats: Skript zur Löschzählung lokal ausgeführt, Ausgabe identisch; Gleichwertigkeit 5m − o(m) nachvollzogen. Lesenotizen: `erkundung/spaltenlemma/pruefung-chatgpt-spaltenlemma.md`, `erkundung/formal-papers/pruefung-bericht-antigravity.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
