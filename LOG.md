@@ -2737,6 +2737,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Gegenbeispiel (SC/FE über GF(4)(z), m = 1, r = 12) zu U ⊆ L₀ und F^Ω ⊆ K″; widerlegt die Vermutung aus Teil 106.
   - Kernungleichung mit K ≤ 3, ⟨3,2,20⟩ und 606/125 in jeder Charakteristik bleiben offen.
 - Kontrolle des Chats: Hauptkette (5)–(12) und (26)–(27) nachgerechnet. Lesenotiz: `pruefung-chatgpt-omega-defekt.md`.
-- Auftrag für den Lean-Bau an Claude Code (von Justus gewünscht): `erkundung/char2-allgemein/auftrag-lean-198-41.md`.
+- Auftrag für den Lean-Bau an Claude Code (vom Chat vorbereitet, Start durch Justus): `erkundung/char2-allgemein/auftrag-lean-198-41.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
