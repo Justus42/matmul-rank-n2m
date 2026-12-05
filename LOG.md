@@ -2617,5 +2617,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Lesenotiz: `erkundung/astra-lage-10/pruefung-astra-char2-k52.md`.
 - **Literatur:** Wu–Peng (arXiv 2612.00461) behandeln ein Hexagon-Verfahren für ⟨3,4,4⟩ und ⟨4,4,4⟩ über F₂, ohne Berührung mit ⟨3,2,m⟩.
 - Verbrauch: keine Subagenten. Eine Astra-Anfrage abgeholt, die zweite (m = 11, rk ρ) läuft noch.
+- **Aufträge zu Fall A** (von Justus gewünscht, parallel): Rechnersuche über GF(2^k) an Claude Code (`erkundung/char2-fallA/auftrag-suche.md`) und Schnittzahl-Argument an ChatGPT (`erkundung/char2-fallA/auftrag-schnittzahl.md`).
 - Die Übergabedatei des Begleitchats kommt mit diesem Pull Request auf `main`; sie war nach dem Merge von #502 nur auf dem Zweig.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
