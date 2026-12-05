@@ -2464,3 +2464,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Einordnung des Chats: Die Erkundungsergebnisse ohne Status mit Lean-Dateien, nämlich die Steigung 606/125 und R(⟨3,2,9⟩) = 45 in Charakteristik ≠ 2, wären nach diesem Bericht neu. Ihnen fehlt das Prüfverfahren nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Gemini über das Abo von Justus. Außerhalb der Stufen weiterhin 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, einundneunzigster Teil: Lesung C39 zur Zweig-Erkundung N₂ = 2 und 1, Nachprüfung der Literatur
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-39-char2-zweige-lesung.md`: Lesung durch ChatGPT im frischen Fenster mit Positivliste, anderes Modell als der Autor. Dazu `pruefung-char2-zweige-lesung.md` (Notiz des Chats).
+  - Die Zweig-Datei trägt mit Präzisierungen.
+  - Echte Lücke im allgemeinen Wortlaut von (Z8) bei höheren tatsächlichen Ordnungen. Repariert durch (Z8′) mit den garantierten Ordnungen 2r; das genügt für alle Tabellenzeilen.
+  - Der Leitteil von Ψ₅ ist nicht gesichert und wird nicht benutzt.
+  - (F2) gehört über den algebraischen Abschluss und ist hinreichend, nicht notwendig.
+  - Die Ränder der beiden nachgerechneten Zeilen stimmen. Der Chat hat (39.11), das Gegenbeispiel zu (Z8) und die Zählung N₂ = 2 nachgerechnet.
+  - Offen: (F2_K), M_q ≢ 0, Teilerfremdheit, d > 0.
+- `erkundung/literatur/literatur-nachpruefung.md`: Nachprüfung der im Gemini-Bericht offenen Quellen.
+  - Gesucht wurde in arXiv seit August 2026, im OpenAI-Preprint zum Exponenten, bei Landsberg, in DOI-Auflösungen und im aktuellen Palomar-Feed. Kein Treffer, der eine Projektaussage zu ⟨3,2,m⟩ vorwegnimmt oder ihr widerspricht.
+  - Offen: der Volltext von Nazarov 2023 (endliche Körper, n×s mal s×m, Formel ungelesen) sowie ältere Palomar-Einträge und Quellen außerhalb von arXiv.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiterhin 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
