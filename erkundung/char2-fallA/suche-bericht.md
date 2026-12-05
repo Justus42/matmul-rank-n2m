@@ -1,0 +1,75 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Rechnersuche zu Fall A in Charakteristik 2: Bericht
+
+Auftrag: `erkundung/char2-fallA/auftrag-suche.md`. Gelesen: `CLAUDE.md`, der Auftrag, `erkundung/fable-char2/fable-char2-fallA-antwort.md` (im Folgenden F), `erkundung/fable-char2/chatgpt-42-fallA-lesung.md` (im Folgenden C42), die Dateinamen unter `versuche/`. Keine der Dateien unter `versuche/` behandelt (A*) oder Fall A in Charakteristik 2; geöffnet habe ich keine davon. Zusätzlich gelesen, als Baustein für die Positivkontrolle von Prüfer (b): `verfahren/3x2x6-r30-hk71.json` und die Feldbeschreibung in `verfahren/README.md`. Keine Subagenten, keine Fremdmodelle.
+
+Code: `erkundung/char2-fallA/suche/`. Datenformat in `system.py`.
+
+## 0. Ergebnis
+
+__ERGEBNIS__
+
+## 1. Kleinster sinnvoller Körper
+
+hergeleitet (Prosa). Bezeichnungen wie in F §3 und C42 §5: V = F³⊗F³⊗F³, W = span(w_t) ⊆ V⁴, D = {(x,0,0,x)}, P(x₀₀,x₀₁,x₁₀,x₁₁) = (x₀₀+x₁₁, x₀₁, x₁₀), ker P = D in Charakteristik 2. Gilt (S), dann ist dim(W ∩ D) = dim W − dim P(W) = 44 − 17 = 27, also D ⊆ W. Die Projektion ψ auf die Komponente (11) bildet D auf ganz V ab. Also spannen die 44 Vektoren ψ(w_t) den Raum V (Dimension 27) auf. Für t ∈ Y ist ψ(w_t) = b₀·a⊗a⊗h ∈ a⊗a⊗(a^{[2]})^⊥, ein Raum der Dimension höchstens 2, der nur vom Punkt a abhängt. Die zehn Ω-Summanden tragen höchstens 10 bei. Daraus folgt 27 ≤ 2·(Zahl der verschiedenen Punkte a_t, t ∈ Y) + 10, also braucht jede Lösung mindestens 9 verschiedene Y-Punkte in der affinen Ebene {1} × F².
+
+hergeleitet (Prosa). Über GF(2) gibt es nur 4 affine Punkte. Also ist (A*) über GF(2) leer. Unabhängig davon verlangt (S) nach C42 §6.2 (übernommen (C42, (14))), dass die zehn Punkte n_ω = a_ω × b_ω unabhängige Bedingungen an die Kubiken stellen. Dafür braucht man zehn verschiedene Punkte in ℙ²(F); ℙ²(GF(2)) hat nur 7.
+
+hergeleitet (Prosa). Über GF(4) greifen beide Schranken nicht: 16 affine Punkte ≥ 9, 21 Punkte in ℙ²(GF(4)) ≥ 10. Fables Aussage aus F §3, (S) sei über GF(4) leer, weil mindestens 13 verschiedene F-rationale Y-Punkte nötig seien, kann ich nicht nachvollziehen. Die Zahl 13 leite ich nicht her, und selbst 13 ≤ 16 schlösse GF(4) nicht aus. Beide Teilbedingungen sind über GF(4) einzeln erfüllbar: Kontrolle K1 (Abschnitt 3) findet über GF(4) zehn Ω-Daten mit Kubikenrang 10, und die Konstruktion `planted_y.py` gibt über GF(4) Y-Daten mit Rang 34 und 17. Das sagt nichts darüber, ob beide zusammen erfüllbar sind.
+
+offen. Ob (A*) über GF(4) leer ist, bleibt offen. Für die Suche heißt das: Kleinster Körper, auf dem eine Suche überhaupt Lösungen haben kann, ist nach meiner Herleitung GF(4) (k = 2). Gesucht habe ich über GF(4), GF(8) und GF(16).
+
+## 2. Die zwei Prüfer
+
+hergeleitet (Prosa). Prüfer (a), `check_ranks.py`: baut aus den Daten von (A*) die Vektoren w_t ∈ F¹⁰⁸ und w̄_t ∈ F⁸¹ nach F §3 (Reihenfolge (00), (01), (10), (11)), prüft die Nebenbedingungen (g, h ⊥ a^{[2]} auf Y, a × b ≠ 0 auf Ω) und berechnet rang(w_t), rang(w̄_t) und den Kubikenrang. (S) gilt, wenn 10 Ω- und 34 Y-Summanden vorliegen und die Ränge 44 und 17 sind. Arithmetik: Logarithmentafeln für GF(2^k), Gauß-Elimination in numpy (`gf.py`).
+
+hergeleitet (Prosa). Prüfer (b), `check_brent.py`: teilt keinen Code mit (a). Eigene Körpermultiplikation (Schieben und Reduzieren), eigenes Kreuzprodukt, eigene Elimination in reinem Python. Er bildet aus den Daten die 44 Produkte nach (N6): u_t = α_t (3×2, Spalten a und b₀a auf Y, a und b auf Ω), v_t = β_t (2×9, Zeilen p und q; F⁹ = F³⊗F³ mit Index 3i + j). Dann löst er für jeden der 27 Ausgabeeinträge das lineare System für die Ausgabekoeffizienten w_t und prüft alle 108 · 27 Brent-Gleichungen Σ_t u_t[i][j] v_t[j′][l] w_t[i′][l′] = [i=i′][j=j′][l=l′] durch Aufsummieren. Zusätzlich gibt er rang(u_t⊗v_t) und dim(span ∩ Zielraum) aus. Daraus folgt ein zweiter, unabhängig berechneter Wert für rang(w̄_t) (C42, (12)).
+
+hergeleitet (Prosa). Übereinstimmung: Auf jedem geprüften Datensatz stimmen rang(w_t), rang(w̄_t) und das Urteil „(S) gilt“ beziehungsweise „gültiges Verfahren“ zwischen (a) und (b) überein (12 von 12 Datensätzen: Zufallsdaten und Suchzustände mit s > 0 über GF(4), GF(8), GF(16); dazu jeder gespeicherte beste Zustand der Suchblöcke, siehe Abschnitt 5).
+
+## 3. Positivkontrollen
+
+hergeleitet (Prosa). Prüfer (b) mit einem bekannten Verfahren der Länge 45 für ⟨3,2,9⟩. Ich habe es gebaut (`build_hk45.py`): alle 30 Produkte von `verfahren/3x2x6-r30-hk71.json` auf den Spalten 0–5, dazu dieselbe Datei eingeschränkt auf die Spalten 0–2 (15 Produkte überleben), verschoben auf die Spalten 6–8. Die Einträge liegen in {−1, 0, 1} und werden modulo 2 gelesen. Ergebnis (`controls.py`):
+
+| Kontrolle | Ergebnis |
+|---|---|
+| (b) mit gegebenen Ausgabekoeffizienten, über GF(2), GF(4), GF(8) | angenommen, 0 verletzte Gleichungen |
+| (b) mit gelösten Ausgabekoeffizienten, über GF(2), GF(4), GF(8) | angenommen |
+| (b) nach Störung eines Eintrags (`hk45_perturbed.json`) | verworfen, mit gegebenen und mit gelösten Koeffizienten |
+| (b) nach 20 zufälligen Einzelstörungen in u, v, w | 20 von 20 verworfen |
+| (a) und (b) auf 12 Zufalls- und Suchzuständen | 12 von 12 übereinstimmend |
+
+hergeleitet (Prosa). Abgeschwächtes System für das Suchverfahren. Ich habe zwei Abschwächungen gewählt, beide sind notwendige Teilbedingungen von (S):
+
+- K1, nur Ω mit voller Kubikenbedingung: zehn (a_ω, b_ω) mit Kubikenrang 10. Notwendig nach C42 §6.2. Trivial; zufällige Daten treffen über GF(4) nach 39, über GF(8) nach 4 Ziehungen.
+- K2, nur Y: 34 Y-Summanden mit rang(w_t) = 34 und rang(w̄_t) = 17. Notwendig: Unter (S) ist W_Y ∩ D = D(𝒦) mit dim W_Y = 34 (C42, (15) und §7, übernommen), also rang(w̄_t : t ∈ Y) = 34 − 17 = 17. Diese Abschwächung prüft genau den Teil der Suche, der die meiste Arbeit macht: Y-Daten so zu finden, dass die w̄_t in einem 17-dimensionalen Raum bleiben, während die w_t unabhängig bleiben. Dass das abgeschwächte System lösbar ist, zeigt eine explizite Konstruktion (`planted_y.py`: neun Punkte, je eine Basis von X_P und zwei verschiedene Werte b₀); Prüfer (a) bestätigt Rang 34 und 17 über GF(4), GF(8), GF(16).
+
+hergeleitet (Prosa). Ergebnis K2: Das Suchverfahren (unverändert, nur mit 0 Ω-Plätzen und Ziel s = 17) findet aus Zufallsstart über GF(8) mit Startwert 2 nach 61 s und 1857 Zügen eine Lösung; Datei `suche/ergebnisse_suche/K2_yonly_k3_seed2.json`, Prüfer (a): Rang 34 und 17. Die gefundene Lösung ist nicht die Konstruktion: Sie verteilt die 34 Summanden auf 11 Punkte (sechs mit 4, fünf mit 2 Summanden). In den Vorläufen ohne Speichern kamen drei weitere Startwerte in 150 s auf s = 15 oder 16. Die Kontrolle gilt als bestanden; die Trefferquote je Lauf ist mäßig.
+
+## 4. Methode
+
+hergeleitet (Prosa). Zielgröße ist s = rang(w_t) − rang(w̄_t) = dim(W ∩ D) (C42, (12)). s = 27 mit 44 Summanden ist genau (S); rang 44 folgt dann aus der Yang-Schranke und wird von Prüfer (a) ohnehin geprüft. Die Suche (`search.py`) ist eine lokale Suche mit Neustarts:
+
+- Zustand: 10 Ω- und 34 Y-Summanden, zufällig gestartet.
+- Zug: einen Summanden t entfernen und unter allen Ersatzwerten genau die bestimmen, die s gegenüber den übrigen 43 um eins erhöhen, das heißt w̄_t ∈ span(w̄ der übrigen) und w_t ∉ span(w der übrigen). Einer davon wird zufällig gewählt.
+  - Y-Platz: exakt. Für jedes (a, b₀) ∈ F² × F ist w̄_t linear in (h, g) ∈ U_a × U_a (U_a = (a^{[2]})^⊥, Dimension 2). Die Bedingung ist ein lineares System in vier Unbekannten. Vorfilter mit zwei zufälligen 4×4-Determinanten, dann exakter Kern.
+  - Ω-Platz: alle (a, b) ∈ F² × F³ mit a × b ≠ 0, falls q⁵ ≤ 32768 (GF(4), GF(8)), sonst eine Zufallsauswahl von 8192 (GF(16)).
+- Gibt es keinen solchen Ersatz und trägt t nichts bei, wird t mit Wahrscheinlichkeit 0,3 durch einen Zufallssummanden ersetzt (Zug auf der Ebene).
+- Neustart nach 3000 (GF(4)) beziehungsweise 1500 (GF(8), GF(16)) Zügen ohne neuen Bestwert des Laufs.
+
+hergeleitet (Prosa). Die Operatorform aus F §3 habe ich nicht als Suchraum benutzt, nur als Deutung: Unter (S) ist P(W) der Graph von L*, N* auf 𝒦. Die Suche arbeitet nur mit den Rängen aus (S), wie es Fehler 3 in C42 verlangt.
+
+## 5. Rechenblöcke
+
+__BLOECKE__
+
+## 6. Kandidaten
+
+__KANDIDATEN__
+
+## 7. Grenzen dieser Suche
+
+hergeleitet (Prosa). Keine Lösung zu finden beweist nichts. Die Suche ist unvollständig: lokale Suche, über GF(16) mit Stichproben auf den Ω-Plätzen, und die Rechenzeit ist klein gegen den Suchraum.
+
+offen. Ob (A*) über GF(4) leer ist (Abschnitt 1), und ob ein Suchraum, der die Operatorform oder eine Faserzerlegung fest vorgibt, weiter kommt.
