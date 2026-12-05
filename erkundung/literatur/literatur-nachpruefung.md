@@ -41,3 +41,32 @@ Der Chat hat die Lesung nachgerechnet:
   1. Der Ansatz zählt über einem festen endlichen Körper. Untere Schranken über F₂ übertragen sich nicht auf F₄ oder auf algebraisch abgeschlossene Körper, denn es gilt nur R_E ≤ R_K für E ⊇ K. Ein Ausschluss über F₂ ergäbe also höchstens R_{F₂}(⟨3,2,9⟩) = 45, nicht Charakteristik 2 allgemein. Das Projektziel „jeder Körper“ erreicht er nicht.
   2. Die vorgeschlagene Erweiterung, alle Unterräume L mit Restriktionsschranke ρ_m(L) durchzugehen, ist im Kern Wangs automatisiertes Verfahren (arXiv:2603.07280: Restriktionsklassen bis auf Symmetrie, Substitution). Sie ist also kein neuer Ansatz. Bisher ist sie nur für kleine Formate durchgerechnet.
 - **Folgerung des Chats:** Kein neuer Strang. Der Weg in Charakteristik 2 über den algebraischen Abschluss bleibt der Hauptweg. Ein F₂-Strang à la Wang wäre ein Nebenergebnis, kein Ersatz.
+
+## Nachtrag: Deep Research zu Quellen außerhalb von arXiv (`gemini-literatur-nicht-arxiv.pdf`)
+
+Der Bericht stammt von Gemini Deep Research und ist auf den 05.12.2026 datiert. Der Chat hat ihn gelesen, die Einzelangaben aber nicht geprüft.
+
+- **Was durchsucht wurde und mit welchem Ergebnis:**
+  - Palomar über die Such-API, auch ältere Einträge.
+  - GitHub-Repositorien und Kataloge.
+  - ResearchGate, Zenodo und HAL.
+  - Russische Zeitschriften (Math-Net, Diskretnaya Matematika, Vestnik MGU, Matematicheskie Zametki).
+  - Chinesische Zeitschriften, ohne CNKI-Volltexte.
+  - CCC, STOC, FOCS und ISSAC 2025–2026.
+  - Mathfell, IsItSolved, Hexagon, ECCC und Blogs.
+
+  Ergebnis: Es gibt keinen Fund zu exakten Rängen für m = 9 bis 13, keine Steigung über 24/5 und keine Schranke in Charakteristik 2 für m ≥ 7.
+- **Was zwar gefunden wurde, aber schwächer ist:**
+  - Grenzrang-Schranken über ℂ: Landsberg–Ottaviani mit etwa 18m/5 und Conner–Harper–Landsberg für m = 2, 3.
+  - Historische Vorläufer: Lafon–Winograd und Takche 1984.
+  - Donahue, Palomar 12-04-000034: klassische Schranken neu formalisiert.
+- **Eine Arbeit konnte nicht im Volltext geprüft werden:** V. P. Burichenko, „Truncated matrices of size 4×2n and applications to fast matrix multiplication“, Diskretnaya Matematika 37(3) (2025) 6–49, doi:10.4213/dm1857. Der Titel deutet auf ⟨4,2,n⟩ hin, nicht auf ⟨3,2,m⟩. Sie könnte für den eigenen Eintrag ⟨4,2,4⟩ = 26 relevant sein.
+
+## Nachtrag: Burichenko 2025 (dm1857) gelesen
+
+Das russische Original hat Justus über ChatGPT beschafft. Es ist wegen des Urheberrechts nicht abgelegt. Der Chat hat die Hauptaussagen gelesen.
+
+- **Theorem 1.** Für den Raum L der blockskalaren abgeschnittenen 4×2n-Matrizen X(A,0,A), A ∈ M_{2,n}, gilt r(2) = 7, r(3) = 11, r(4) = 14 und r(n) ≥ 3n+2 für n ≥ 5. Der Rang wird bezüglich zerlegbarer abgeschnittener Matrizen gemessen. Der Beweis setzt einen unendlichen Körper voraus, die unteren Schranken übertragen sich auf endliche Körper (Bemerkung 1).
+- **Bezug.** Es gilt r_K(m,2,p) ≥ r(m,p). Hier ist m = 2, das Ergebnis betrifft also ⟨2,2,n⟩ und liefert r_K(2,2,n) ≥ 3n+2. Das ist schwächer als die bekannten Schranken (Alekseyev, Shitov 7n/2). Weder ⟨3,2,m⟩ noch ⟨4,2,n⟩ sind betroffen. Die Vermutung im Deep-Research-Bericht, es gehe um ⟨4,2,n⟩, trifft nicht zu.
+- **Zweck nach dem Autor.** Die Arbeit ist eine Methodenstudie zur „Methode der abgeschnittenen Matrizen“ (aus Burichenko 2024, r(3,3) ≥ 15) mit Blick auf ⟨2,2,5⟩. Schon r(2,3) bereitet nach dem Autor unerwartete Schwierigkeiten.
+- **Einordnung des Chats.** Keine Projektaussage ist berührt. Die Methode arbeitet ohne Bedingung an die Charakteristik, ist aber bisher nur für sehr kleine Formate durchgeführt. Ein Nutzen für m = 9 in Charakteristik 2 ist nicht erkennbar.
