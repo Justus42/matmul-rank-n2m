@@ -2740,3 +2740,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag für den Lean-Bau an Claude Code (vom Chat vorbereitet, Start durch Justus): `erkundung/char2-allgemein/auftrag-lean-198-41.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundneunter Teil: Paket 13, Restprofile und Steigung 150/31
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Paket 13** (Claude Code, Opus, PR #517, Auftrag `erkundung/char2-allgemein/auftrag-lean-198-41.md`):
+  - Lean-Satz über jedem Körper: 198m ≤ 41·R(⟨3,2,m⟩); dazu q_Ω ≤ g + d, p_λ ≤ g + d, ε + σ ≤ 2g + 4d, s ≤ 4g + 8d.
+  - `omega_projection_bound` mit `[Infinite K]`; der Hauptsatz braucht das nicht.
+  - Der erste Commit-Betreff enthält ein Zahlwort; Merge per Squash mit dem PR-Titel empfohlen.
+- **`erkundung/char2-allgemein/chatgpt-restprofile.md`** (ChatGPT, vierte Antwort im Fenster der Kernungleichung):
+  - s ≤ 3g + 6d und die Steigung 150m ≤ 31R in jeder Charakteristik.
+  - Eins über Yang für alle m ≥ 17 mit m ≡ 0, 1 (mod 5) in jeder Charakteristik; m = 21 über eine Lift- und Frobenius-Rechnung.
+  - Offen: m = 15, 16 und kleinere m.
+- Kontrolle des Chats: Schritte (13) bis (16) und die Arithmetik zu 150/31 nachgerechnet; §4 nicht. Lesenotiz: `pruefung-paket-13-restprofile.md`.
+- Auftrag für den Lean-Bau (Paket 14) an Claude Code, vom Chat vorbereitet: `erkundung/char2-allgemein/auftrag-lean-150-31.md`.
+- Verbrauch: eine Claude-Code-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
