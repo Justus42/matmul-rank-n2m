@@ -2701,3 +2701,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Lesenotiz: `erkundung/char2-fallA/pruefung-suche.md`.
 - Verbrauch: eine Claude-Code-Sitzung mit drei Blöcken, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundsechster Teil: p_λ, δ_T und Messung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-p-lambda.md`** (ChatGPT, Folgefrage im Fenster der Kernungleichung):
+  - P(b₀²W_λ) ⊆ P(c_λK′) in Charakteristik 2; p_λ reduziert auf einen konstanten Transport q^tr.
+  - δ_T ≤ 2v + b_E ≤ 2x + p_λ; s ≤ 4x + 2q^tr. Keine unbedingte Schranke.
+- **`erkundung/char2-allgemein/messung-p-delta.md`** (Claude Code, Opus, PR #513, Auftrag `auftrag-messung-p-delta.md`):
+  - 41 Zerlegungen mit d ≥ 1: p_λ = δ_T = 0, keine Prüfung verletzt; Daten entartet (s ≤ 1, K₂ = 0), Frage nicht entschieden.
+  - Beobachtet: U ⊆ L₀ in allen Datensätzen mit d ≥ 1.
+- Kontrolle des Chats: drei Schritte der ChatGPT-Antwort nachgerechnet. Lesenotiz: `pruefung-p-lambda-messung.md`.
+- Verbrauch: eine Claude-Code-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
