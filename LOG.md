@@ -2358,3 +2358,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa): N₂ = 4 und N₂ = 3 ausgeschlossen. N₂ = 2 und N₂ = 1 offen, mit positivem Rand bei d = 0 unter offenen Zweigen.
 - Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, sechsundachtzigster Teil: Zwischenstand zu (A9.10) bei m = 11 (chatgpt-36)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-36-m11-a910.md` (ChatGPT, GPT 6.2 Sol, Prompt vom Chat, Auftrag C36). Justus hat den Auftrag nach etwa zehn Stunden Laufzeit abgebrochen. Die Datei ist der Zwischenbericht, den er danach angefordert hat.
+  - Ergebnis: kein Gegenbeispiel zu (A9.10) und keine Herleitung.
+  - Korrektur an der Vorbemerkung des Chats im Auftrag C36: dim 𝒟(U_H) ≤ 11 gilt nur im vollständigen Verfahren, (36.2), nicht unter den isolierten Voraussetzungen von (A9.10). Der Weg über den gewöhnlichen Rang zwölf ist deshalb zulässig.
+  - Ansatz (36.4), nicht kontrolliert: 𝒟(U_H) = D_inv. Danach lägen die H-Paare schon im Raum der inversen Paare.
+  - Ausdrücklich vermerkt: Exakte Rechnungen, die ChatGPT in seinen Arbeitsmeldungen erwähnt hatte, sind ohne Code und Ausgabe nicht belegt. Es gibt keinen numerischen Befund.
+- Lesung des Chats: `erkundung/steigung-150-31/quadratisch/pruefung-m11-a910.md`. Die Vorbemerkung des Chats war zu stark, ChatGPT hat recht.
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): Bei m = 11, (3,0,0,0,3,3,0), ist im Nullüberschuss nur (11,14) offen, Ziel (A9.10). Die Zweige t = 9, 10 und ε_C = 1 sind offen. m = 10 Fall 1 ist offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
