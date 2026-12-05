@@ -18,7 +18,8 @@ from gf import GF
 
 
 class Search:
-    def __init__(self, k, nO, nY, seed, omega_limit=1 << 15, p_rand=0.3):
+    def __init__(self, k, nO, nY, seed, omega_limit=1 << 15, p_rand=0.3, cubic=False):
+        self.cubic = cubic
         self.F = F = GF(k)
         self.q = F.q
         self.nO, self.nY = nO, nY
@@ -81,10 +82,38 @@ class Search:
         w, wb = self.y_vec(p, b0, hc, gc)
         return ("Y", p, b0, hc, gc), w, wb
 
+    def cubics(self, n):
+        """(B,3) -> (B,10) values of the ten cubic monomials."""
+        M = self.F.MT
+        cols = []
+        for i in range(3):
+            for j in range(i, 3):
+                for l in range(j, 3):
+                    cols.append(M[M[n[:, i], n[:, j]], n[:, l]])
+        return np.stack(cols, 1)
+
+    def n_of(self, d):
+        F = self.F; M = F.MT
+        a = [1] + [int(x) for x in d[1]]; b = [int(x) for x in d[2]]
+        return np.array([[M[a[1], b[2]] ^ M[a[2], b[1]], M[a[2], b[0]] ^ M[a[0], b[2]],
+                          M[a[0], b[1]] ^ M[a[1], b[0]]]], F.dt)
+
+    def cubic_check_row(self, t):
+        """Parity row c with c.mon(n) != 0 iff n keeps the cubic rank 10 together with the other omegas."""
+        others = [self.cubics(self.n_of(d))[0] for i, d in enumerate(self.par) if d[0] == "O" and i != t]
+        H = self.F.parity_check(np.array(others, self.F.dt), 10)
+        return H
+
     def init_state(self):
         self.par, W, Wb = [], [], []
         for i in range(self.nO + self.nY):
-            d, w, wb = self.random_omega() if i < self.nO else self.random_y()
+            while True:
+                d, w, wb = self.random_omega() if i < self.nO else self.random_y()
+                if i >= self.nO or not self.cubic:
+                    break
+                mons = np.array([self.cubics(self.n_of(dd))[0] for dd in self.par] + [self.cubics(self.n_of(d))[0]], self.F.dt)
+                if self.F.rank(mons) == len(mons):
+                    break
             self.par.append(d); W.append(w); Wb.append(wb)
         self.W = np.array(W, self.F.dt); self.Wb = np.array(Wb, self.F.dt)
 
@@ -151,6 +180,13 @@ class Search:
             gg = g[s0:s0 + (1 << 15)]
             w, wb, n = self.omega_batch(gg[:, :2], gg[:, 2:])
             keep = n.any(1)
+            if self.cubic:
+                Hc = self._Hc
+                acc = np.zeros((len(gg), Hc.shape[0]), F.dt)
+                mons = self.cubics(n)
+                for c in range(10):
+                    acc ^= M[mons[:, c][:, None], Hc[:, c][None, :]]
+                keep &= acc.any(1)
             # progressive filter on rows of HS
             idx = np.nonzero(keep)[0]
             for r0 in range(0, HS.shape[0], 4):
@@ -181,13 +217,23 @@ class Search:
                 self.set(t, d, w, wb)
                 return sp + 1, len(gains)
         else:
+            if self.cubic:
+                self._Hc = self.cubic_check_row(t)
             gains = self.omega_gains(HS, HW)
             if gains:
                 a12, b, w, wb = gains[self.rng.integers(len(gains))]
                 self.set(t, ("O", a12, b), w, wb)
                 return sp + 1, len(gains)
         if sp == s and self.rng.random() < self.p_rand:
-            d, w, wb = self.random_omega() if self.par[t][0] == "O" else self.random_y()
+            if self.par[t][0] == "O":
+                while True:
+                    d, w, wb = self.random_omega()
+                    if not self.cubic:
+                        break
+                    if F.matmul(self._Hc, self.cubics(self.n_of(d)).T).any():
+                        break
+            else:
+                d, w, wb = self.random_y()
             self.set(t, d, w, wb)
             return None, 0
         return s, 0
@@ -212,7 +258,7 @@ class Search:
 
 
 def run(args):
-    S = Search(args.k, args.nO, args.nY, args.seed, args.omega_limit, args.p_rand)
+    S = Search(args.k, args.nO, args.nY, args.seed, args.omega_limit, args.p_rand, args.cubic)
     t0 = time.time()
     target = 27 if args.nO else 17
     best = (-1,)
@@ -267,6 +313,7 @@ if __name__ == "__main__":
     ap.add_argument("--patience", type=int, default=3000)
     ap.add_argument("--omega_limit", type=int, default=1 << 15)
     ap.add_argument("--p_rand", type=float, default=0.3)
+    ap.add_argument("--cubic", action="store_true", help="keep the cubic rank of the n_omega at 10 (necessary for (S))")
     ap.add_argument("--out", default=None)
     ap.add_argument("--log", default=None)
     run(ap.parse_args())
