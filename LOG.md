@@ -2587,3 +2587,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Fable zu Fall A in Charakteristik 2:** Der erste Lauf hat das Ausgabebudget von 128.000 Tokens mit Nachdenken verbraucht und keine Antwort geliefert. Kosten laut Console 6,16 US-$. Ein Folgeauftrag läuft.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Zwei Astra-Batches laufen noch.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, achtundneunzigster Teil: Antwort von Fable zu Fall A in Charakteristik 2
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/fable-char2/fable-char2-fallA-antwort.md`** (Claude Fable 5.2 über die Claude Console, Folgeauftrag im selben Verlauf, von Justus gestellt):
+  - Der Ausschluss von Fall A gelingt nicht.
+  - Fable gibt eine rahmenfreie Normalform (N1)–(N6) aller 44 Summanden an. Damit ist Fall A gleichwertig zu einem endlichen Rangsystem (S) mit Koeffizienten in GF(2), Fassung (A*).
+  - `NoCaseA` für alle Körper der Charakteristik 2 ist damit gleichwertig zum Ziel selbst. Eine Suche über GF(2^k) könnte Fall A nur widerlegen.
+  - Korrektur zu §4 der früheren Antwort: Für den Lean-Weg zu K₂(H) braucht es eine Variante `c_comb_injective'` mit Einträgen in J.
+- **Kontrolle:** Der Chat hat dim 𝒦 = 17, dim 𝒳 = 10, h⁰(E(2)) = 17, h⁰(E(3)) = 27 und das Argument über endliche Körper nachgerechnet. Der Schritt zu GF(4) trägt nicht, ist aber für die Hauptlinie unerheblich. (N3), (N4) und die Gleichwertigkeit in §3 sind nicht nachgerechnet. Lesenotiz: `pruefung-fable-char2-fallA.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Zwei Astra-Batches laufen noch.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
