@@ -2601,3 +2601,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Zwei Astra-Batches laufen noch.
 - **`erkundung/begleitchat-uebergabe.md`:** Übergabe des Begleitchats an den nächsten Chatverlauf mit Regeln, Stand, ausstehenden Batches und offenen Punkten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, neunundneunzigster Teil: Lesung C42 und Astra zu Charakteristik 2
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/fable-char2/chatgpt-42-fallA-lesung.md`** (ChatGPT, frisches Fenster, zweites Nicht-Claude-Modell an dieser Strecke):
+  - (N3), (N4) und das Rangsystem (S) tragen. Fall A ist damit bestätigt gleichwertig zum Ziel.
+  - Präzisierungen: Faktor λ_ω in (N5); die Rückrichtung nutzt die Untergrenze 44 von Yang; die Rangäquivalenz nutzt Rang 17 der projizierten Tensoren.
+  - Fehler in der Operatorform: Verschiedene Lösungen der Eigenprobleme ergeben keine Basis. Gegenbeispiel über GF(2), vom Chat nachgerechnet.
+  - In der kopierten Fassung fehlen die Inline-Formeln. Lesenotiz: `pruefung-chatgpt-42.md`.
+- **`erkundung/astra-lage-10/openrouter/astra-char2-k52.md`** (GPT 6.2 Astra über die Bridge, Batch `openrouter:batch-1796467194-7jzEJBIueWoFCYlaPw6s`, Denkstufe xhigh, Prompt vom Chat, Teil 98):
+  - Unabhängig derselbe Weg wie Fable §3 und Paket 11: zweite Hasse-Ableitung, w(ker u) ⊆ S ∩ U, bei d = 0 dann s = 0. Fall B ausgeschlossen, Fall A nicht.
+  - Lücke in Fall A: Quelle der quadratischen Auswertung 18, Bild in S mit 17. Ein Kernplatz reicht.
+  - Lesenotiz: `erkundung/astra-lage-10/pruefung-astra-char2-k52.md`.
+- **Literatur:** Wu–Peng (arXiv 2612.00461) behandeln ein Hexagon-Verfahren für ⟨3,4,4⟩ und ⟨4,4,4⟩ über F₂, ohne Berührung mit ⟨3,2,m⟩.
+- Verbrauch: keine Subagenten. Eine Astra-Anfrage abgeholt, die zweite (m = 11, rk ρ) läuft noch.
+- Die Übergabedatei des Begleitchats kommt mit diesem Pull Request auf `main`; sie war nach dem Merge von #502 nur auf dem Zweig.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
