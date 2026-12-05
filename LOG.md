@@ -2372,3 +2372,31 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa): Bei m = 11, (3,0,0,0,3,3,0), ist im Nullüberschuss nur (11,14) offen, Ziel (A9.10). Die Zweige t = 9, 10 und ε_C = 1 sind offen. m = 10 Fall 1 ist offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, siebenundachtzigster Teil: Charakteristik 2, Lesung des Hebels (chatgpt-38)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/quadratisch/chatgpt-38-char2-hebel-lesung.md` (ChatGPT, GPT 6.2 Sol, frisches Fenster mit Positivliste, Prompt vom Chat, Auftrag C38). Unabhängige Lesung von `claudecode-char2-r0-sieben-hebel.md`.
+  - Nachgerechnet:
+    - Satz 11 einschließlich Konstantenfreiheit, der Eingänge aus Satz 5 (mit A2 §2.2; Kodimension 19 − 7 per GF(2)-Rang für alle drei Normalformen), Korollar 5a und Satz 10(2);
+    - ι_e, T′ als lineare Abbildung, (Q1)–(Q4), die alternierende Form B und die Leitteile;
+    - H4 an gewöhnlichen Eigenpunkten in P₁;
+    - die Kernzahlen 9, 10 und 12, die kollineare Diagonalzeile und eine Jordanzeile für N₂ = 1;
+    - das Schnittzahllemma mit Gewicht (1,3).
+  - Neu:
+    - (38.11): Aus r_λ = 3 folgt det(a,b) ≠ 0. Der Koeffizientenvektor von Ψ₊ ist damit nie null.
+    - (38.14): B₀ = 0 gilt genau dann, wenn T′ skalar ist. Bei nichtskalarem T′ ist Ψ₁ ≠ 0. Bei skalarem T′ haben beide Ψ_i die Zusatzordnung.
+    - (38.18): Der kollineare Zweig „L teilt das Büschel“ ist äquivalent zu n_L T′ ∈ K n_L, also zur Invarianz einer dualen Faserrichtung unter T′.
+  - Korrekturen an der Erkundung:
+    - §1.3 nennt exakte Ordnungen, gesichert sind nur untere Schranken.
+    - Die Aussage, im Zweig Ψ₊ ≡ 0 bleibe nur die Ordnung 2b(q), gilt nur bei nichtskalarem T′.
+    - Der Rückfall auf Rand −1 gilt nur bei k = 0, sonst −2 bzw. −3.
+    - Der Satz „keine weiteren erzwungenen Teilbarkeiten“ folgt aus der Skriptabfrage nicht.
+  - Offen bleiben der Proportionalitätszweig bei N₂ = 1 sowie bei N₂ = 2 mit nichtskalarem T′, die Invarianz in (38.18), die Teilerfremdheit und H4 im Jordanpunkt.
+  - Die beiden SHA-256 hat ChatGPT aus den GitHub-Bytes nachgerechnet, sie stimmen. Einen eigenen Originallauf hat es nicht gemacht. Den Originallauf hat der Chat in Teil 85 gemacht.
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa):
+  - N₂ = 4 und N₂ = 3 sind ausgeschlossen.
+  - N₂ = 2 und N₂ = 1 sind offen. Der Hebel ist zweimal gelesen (Chat, ChatGPT), Autor Claude Code. Die offenen Zweige sind genau benannt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`, README.
