@@ -2686,5 +2686,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Fables Instanz liegt nicht auf einem Kegelschnitt (elf von zwölf Normalen schon).
   - Keine Lage mit rk ρ ≤ 2 in 1490 Lagen über sechs Körpern; J_{c,d} als Kriterium grob.
   - Lesenotiz: `erkundung/astra-lage-10/pruefung-m11-kontrollen.md`.
+- Auftrag zur Messung von p_λ und δ_T an Claude Code (von Justus gewünscht): `erkundung/char2-allgemein/auftrag-messung-p-delta.md`.
 - Verbrauch: zwei Claude-Code-Sitzungen, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
