@@ -2599,4 +2599,5 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Korrektur zu §4 der früheren Antwort: Für den Lean-Weg zu K₂(H) braucht es eine Variante `c_comb_injective'` mit Einträgen in J.
 - **Kontrolle:** Der Chat hat dim 𝒦 = 17, dim 𝒳 = 10, h⁰(E(2)) = 17, h⁰(E(3)) = 27 und das Argument über endliche Körper nachgerechnet. Der Schritt zu GF(4) trägt nicht, ist aber für die Hauptlinie unerheblich. (N3), (N4) und die Gleichwertigkeit in §3 sind nicht nachgerechnet. Lesenotiz: `pruefung-fable-char2-fallA.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Zwei Astra-Batches laufen noch.
+- **`erkundung/begleitchat-uebergabe.md`:** Übergabe des Begleitchats an den nächsten Chatverlauf mit Regeln, Stand, ausstehenden Batches und offenen Punkten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
