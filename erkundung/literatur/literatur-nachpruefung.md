@@ -61,3 +61,12 @@ Der Bericht stammt von Gemini Deep Research und ist auf den 05.12.2026 datiert. 
   - Historische Vorläufer: Lafon–Winograd und Takche 1984.
   - Donahue, Palomar 12-04-000034: klassische Schranken neu formalisiert.
 - **Eine Arbeit konnte nicht im Volltext geprüft werden:** V. P. Burichenko, „Truncated matrices of size 4×2n and applications to fast matrix multiplication“, Diskretnaya Matematika 37(3) (2025) 6–49, doi:10.4213/dm1857. Der Titel deutet auf ⟨4,2,n⟩ hin, nicht auf ⟨3,2,m⟩. Sie könnte für den eigenen Eintrag ⟨4,2,4⟩ = 26 relevant sein.
+
+## Nachtrag: Burichenko 2025 (dm1857) gelesen
+
+Das russische Original hat Justus über ChatGPT beschafft. Es ist wegen des Urheberrechts nicht abgelegt. Der Chat hat die Hauptaussagen gelesen.
+
+- **Theorem 1.** Für den Raum L der blockskalaren abgeschnittenen 4×2n-Matrizen X(A,0,A), A ∈ M_{2,n}, gilt r(2) = 7, r(3) = 11, r(4) = 14 und r(n) ≥ 3n+2 für n ≥ 5. Der Rang wird bezüglich zerlegbarer abgeschnittener Matrizen gemessen. Der Beweis setzt einen unendlichen Körper voraus, die unteren Schranken übertragen sich auf endliche Körper (Bemerkung 1).
+- **Bezug.** Es gilt r_K(m,2,p) ≥ r(m,p). Hier ist m = 2, das Ergebnis betrifft also ⟨2,2,n⟩ und liefert r_K(2,2,n) ≥ 3n+2. Das ist schwächer als die bekannten Schranken (Alekseyev, Shitov 7n/2). Weder ⟨3,2,m⟩ noch ⟨4,2,n⟩ sind betroffen. Die Vermutung im Deep-Research-Bericht, es gehe um ⟨4,2,n⟩, trifft nicht zu.
+- **Zweck nach dem Autor.** Die Arbeit ist eine Methodenstudie zur „Methode der abgeschnittenen Matrizen“ (aus Burichenko 2024, r(3,3) ≥ 15) mit Blick auf ⟨2,2,5⟩. Schon r(2,3) bereitet nach dem Autor unerwartete Schwierigkeiten.
+- **Einordnung des Chats.** Keine Projektaussage ist berührt. Die Methode arbeitet ohne Bedingung an die Charakteristik, ist aber bisher nur für sehr kleine Formate durchgeführt. Ein Nutzen für m = 9 in Charakteristik 2 ist nicht erkennbar.
