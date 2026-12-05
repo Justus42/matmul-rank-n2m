@@ -2766,3 +2766,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kontrolle des Chats: Rechnung nachvollzogen (6m ≤ 41x − 25v − 5g − 80e − 35h*, Fallunterscheidung s ≥ 2 mit K39b und s ≤ 1 mit x ≥ 4, dann 990m + 75 ≤ 205r). Dieselbe Rechnung mit s ≤ 3g + 6d ergibt 6m ≤ 31x − 15v − 5g − 60e − 25h* und daraus 150m + 9 ≤ 31R für m ≥ 10.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundelfter Teil: Fernschuss Spaltenlemma
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Von Justus gewünscht: eine Erkundung, ob sich R(⟨3,2,m⟩) = 5m für alle m über ein Spaltenlemma (R(m+1) ≥ R(m) + 5) oder eine Blockfassung angehen lässt. Auftrag an ChatGPT (neues Fenster): `erkundung/spaltenlemma/auftrag-chatgpt.md`.
+- Einordnung des Chats: Die Defektbuchhaltung liefert bisher etwa x ≥ 0,19m; für 5m wäre x ≥ m nötig. Erwartung gering, Ziel ist, Querverbindungen zwischen Einzel- und Familienergebnissen zu finden.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
