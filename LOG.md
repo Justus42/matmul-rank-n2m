@@ -2689,3 +2689,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag zur Messung von p_λ und δ_T an Claude Code (von Justus gewünscht): `erkundung/char2-allgemein/auftrag-messung-p-delta.md`.
 - Verbrauch: zwei Claude-Code-Sitzungen, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundfünfter Teil: Rechnersuche zu Fall A
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-fallA/suche-bericht.md`** und `suche/` (Claude Code, Opus, PR #512, Auftrag `auftrag-suche.md`):
+  - Über GF(2) ist (A*) leer; „über GF(4) leer“ ist nicht nachvollzogen.
+  - Suche über GF(4), GF(8), GF(16): kein Kandidat, Bestwert s = 19 von nötigen 27; Engpass die Kopplung der Ω-Summanden.
+  - Zwei unabhängige Prüfer, Positivkontrollen bestanden.
+  - Lesenotiz: `erkundung/char2-fallA/pruefung-suche.md`.
+- Verbrauch: eine Claude-Code-Sitzung mit drei Blöcken, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
