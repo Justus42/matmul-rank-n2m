@@ -2482,3 +2482,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiterhin 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 - Nachtrag am selben Tag: Das russische Original von Nazarov 2023 ist gelesen, aber wegen des Urheberrechts nicht abgelegt. Die Schranke für ⟨2,3,m⟩ über F_K lautet 4(1 + K⁻³)·m, also höchstens 4,5·m (über F₂). Damit ist dieser offene Punkt erledigt, ohne dass eine Projektaussage betroffen ist. Siehe `erkundung/literatur/literatur-nachpruefung.md`.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, zweiundneunzigster Teil: Dimensionsschranke beim Tupel (PR 490), fehlende Aussage in gerader Charakteristik (PR 491)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **PR 490** (`claudecode-m11-dinv.md` und `.py`, Claude Code):
+  - Herleitung von dim D_inv = 3u + rk ρ mit u = dim U_max.
+  - Im Fall u = 4 gilt D_inv = Koszul-Raum mit genau 12 Dimensionen. Dieser Zweig von (11,14) entfällt unter den ungeprüften Eingängen A9, C34 und C36.
+  - Im Fall u = 3 fehlt rk ρ ≥ 3.
+  - Der Chat hat §§2–4 und §5.4 nachgerechnet und das Skript reproduziert: 712 Instanzen, bei u = 3 stets rk ρ ≥ 4. Lesenotiz: `pruefung-m11-dinv.md`.
+- **PR 491** (`claudecode-char2-r0-sieben-f2.md` und `.py`, Claude Code):
+  - (F2) ist offen. Nach dem Einzelvektor-Hilfssatz braucht ein Ausschluss den zweiten Vektor, |S| ≥ 11 oder Ω.
+  - Skript reproduziert.
+  - Einordnung des Chats mit C39 §5: Das schwächere Ziel V₊ ≠ 0 betrifft von vornherein das Paar v¹, v² und ist der bessere nächste Angriffspunkt. Lesenotiz: `pruefung-char2-f2.md`.
+- Nächste Schritte:
+  - Lesung von PR 490 durch ChatGPT im frischen Fenster samt Versuch zu rk ρ ≥ 3.
+  - Auftrag an Claude Code zu V₊ ≠ 0 statt (F2).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage. Außerhalb der Stufen weiterhin 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
