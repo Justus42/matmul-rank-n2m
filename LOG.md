@@ -2672,6 +2672,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - K ≤ 3 nicht erreicht; offen sind δ_T und p_λ.
 - Kontrolle: Der Chat hat Identität (18) nachgerechnet. Lesenotiz: `pruefung-chatgpt-kernungleichung.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
 ## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundvierter Teil: Paket 12 und Kontrollen zu m = 11
 
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
