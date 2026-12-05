@@ -41,3 +41,23 @@ Der Chat hat die Lesung nachgerechnet:
   1. Der Ansatz zählt über einem festen endlichen Körper. Untere Schranken über F₂ übertragen sich nicht auf F₄ oder auf algebraisch abgeschlossene Körper, denn es gilt nur R_E ≤ R_K für E ⊇ K. Ein Ausschluss über F₂ ergäbe also höchstens R_{F₂}(⟨3,2,9⟩) = 45, nicht Charakteristik 2 allgemein. Das Projektziel „jeder Körper“ erreicht er nicht.
   2. Die vorgeschlagene Erweiterung, alle Unterräume L mit Restriktionsschranke ρ_m(L) durchzugehen, ist im Kern Wangs automatisiertes Verfahren (arXiv:2603.07280: Restriktionsklassen bis auf Symmetrie, Substitution). Sie ist also kein neuer Ansatz. Bisher ist sie nur für kleine Formate durchgerechnet.
 - **Folgerung des Chats:** Kein neuer Strang. Der Weg in Charakteristik 2 über den algebraischen Abschluss bleibt der Hauptweg. Ein F₂-Strang à la Wang wäre ein Nebenergebnis, kein Ersatz.
+
+## Nachtrag: Deep Research zu Quellen außerhalb von arXiv (`gemini-literatur-nicht-arxiv.pdf`)
+
+Der Bericht stammt von Gemini Deep Research und ist auf den 05.12.2026 datiert. Der Chat hat ihn gelesen, die Einzelangaben aber nicht geprüft.
+
+- **Was durchsucht wurde und mit welchem Ergebnis:**
+  - Palomar über die Such-API, auch ältere Einträge.
+  - GitHub-Repositorien und Kataloge.
+  - ResearchGate, Zenodo und HAL.
+  - Russische Zeitschriften (Math-Net, Diskretnaya Matematika, Vestnik MGU, Matematicheskie Zametki).
+  - Chinesische Zeitschriften, ohne CNKI-Volltexte.
+  - CCC, STOC, FOCS und ISSAC 2025–2026.
+  - Mathfell, IsItSolved, Hexagon, ECCC und Blogs.
+
+  Ergebnis: Es gibt keinen Fund zu exakten Rängen für m = 9 bis 13, keine Steigung über 24/5 und keine Schranke in Charakteristik 2 für m ≥ 7.
+- **Was zwar gefunden wurde, aber schwächer ist:**
+  - Grenzrang-Schranken über ℂ: Landsberg–Ottaviani mit etwa 18m/5 und Conner–Harper–Landsberg für m = 2, 3.
+  - Historische Vorläufer: Lafon–Winograd und Takche 1984.
+  - Donahue, Palomar 12-04-000034: klassische Schranken neu formalisiert.
+- **Eine Arbeit konnte nicht im Volltext geprüft werden:** V. P. Burichenko, „Truncated matrices of size 4×2n and applications to fast matrix multiplication“, Diskretnaya Matematika 37(3) (2025) 6–49, doi:10.4213/dm1857. Der Titel deutet auf ⟨4,2,n⟩ hin, nicht auf ⟨3,2,m⟩. Sie könnte für den eigenen Eintrag ⟨4,2,4⟩ = 26 relevant sein.

@@ -2517,3 +2517,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Skript reproduziert, die Nichtentartung in p* nachgerechnet. Lesenotiz: `pruefung-char2-vplus.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage. Außerhalb der Stufen weiterhin 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, vierundneunzigster Teil: Literaturrecherche außerhalb von arXiv, Restbilanz in gerader Charakteristik (PR 496), Aufträge an Astra und Gemini
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Literaturrecherche:** `erkundung/literatur/gemini-literatur-nicht-arxiv.pdf`, ein Bericht von Gemini Deep Research. Er durchsucht Palomar, GitHub, ResearchGate, Zenodo, HAL, russische und chinesische Zeitschriften, Konferenzbände und Tracker. Ergebnis: kein Fund, der eine Projektaussage zu ⟨3,2,m⟩ vorwegnimmt. Offen ist allein der Volltext von Burichenko 2025 (dm1857, 4×2n). Nachtrag in `literatur-nachpruefung.md`.
+- **PR 496** (`claudecode-char2-restbilanz.md`, Claude Code) listet die offenen Aussagen für R(⟨3,2,9⟩) ≥ 45 in Charakteristik 2:
+  - **Fall B**, Profil (3,1,0,0,0,4,1), ist unbearbeitet. Dafür braucht es einen neuen Gedanken.
+  - **Zweig D** braucht die Aussage (V).
+  - Groß nach Umfang ist die Teilerliste für d > 0. Mittel sind M_q und die Gesamtfassung.
+  - **Lean:** Die Profilreduktion ist klein, für Fall A fehlt ein Satz von Bézout.
+  - Einordnung des Chats: In Charakteristik ≠ 2 sterben beide Profile an der Zählung K52, die 2 ≠ 0 braucht. Die Frage nach einem Ersatz dafür in Charakteristik 2 hat den größten Hebel.
+- **Aufträge an Fremdmodelle (Freigabe durch Justus):**
+  - Astra (gpt-6.2-astra, xhigh, Batch) zu einem Ersatz für K52 in Charakteristik 2 bzw. zu Fall B. Kennung `openrouter:batch-1796467194-7jzEJBIueWoFCYlaPw6s`.
+  - Astra zu rk ρ ≥ 3 bei u = 3 (m = 11). Kennung `openrouter:batch-1796467195-sDLtUKkcrhxAYD45ox9T`.
+  - Gemini (gemini-4-neon, Batch) mit einer Zweitlesung von C40 §§4.1, 4.4, 4.5. Kennung `gemini:batches/68c0n6rbtzx2jjideejqm80rkl4rpek7z2xc`. Ein vorheriger Direktaufruf brach mit einer Zeitüberschreitung ab und wurde möglicherweise trotzdem berechnet.
+  - Fable über die Claude Console, von Justus per Hand gestellt, zur selben Frage wie der erste Astra-Auftrag.
+- **Verbrauch:** keine Subagenten, drei Fremdmodell-Aufträge über die Bridge plus ein abgebrochener. Die Kosten stehen erst mit den Ergebnissen fest.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
