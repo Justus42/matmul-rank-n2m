@@ -2661,6 +2661,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten. Eine Astra-Anfrage abgeholt, keine neue gestellt.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertunddritter Teil: Kernungleichung ohne 2 ≠ 0
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-kernungleichung.md`** (ChatGPT, Auftrag `auftrag-kernungleichung.md`):
+  - Neuer oberer Dreieckszeuge ohne Faktor 2: W2a entfällt, Restverlust δ_T = dim D_*.
+  - W1: σ ≤ d + p_λ mit dem Quotientenrang p_λ.
+  - Weg ohne W2: s ≤ 3x + 2p_λ; schon p_λ = O(x) gäbe eine Steigung über Yang in jeder Charakteristik.
+  - K ≤ 3 nicht erreicht; offen sind δ_T und p_λ.
+- Kontrolle: Der Chat hat Identität (18) nachgerechnet. Lesenotiz: `pruefung-chatgpt-kernungleichung.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 ## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundvierter Teil: Paket 12 und Kontrollen zu m = 11
 
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
