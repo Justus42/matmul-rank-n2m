@@ -2673,3 +2673,31 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kontrolle: Der Chat hat Identität (18) nachgerechnet. Lesenotiz: `pruefung-chatgpt-kernungleichung.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundvierter Teil: Paket 12 und Kontrollen zu m = 11
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Paket 12** (Claude Code, Opus, PR #508, Auftrag `erkundung/char2-allgemein/auftrag-lean-p11.md`):
+  - Lean-Sätze ohne 2 ≠ 0: 59 ≤ R(⟨3,2,12⟩), 64 ≤ R(⟨3,2,13⟩), 24m + 7 ≤ 5R(⟨3,2,m⟩) für m ≥ 14 mit m ≡ 4 (mod 5), über jedem Körper.
+  - Weg über d = 0 und `zero_d_s_eq_zero` (Paket 11); Kernungleichung und K52 kommen nicht vor.
+  - Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-12.md`. Kein eigener Build des Chats.
+- **Kontrollen zu m = 11** (Claude Code, Opus, PR #510, Auftrag `erkundung/astra-lage-10/auftrag-m11-kegelschnitt.md`):
+  - Fables Instanz liegt nicht auf einem Kegelschnitt (elf von zwölf Normalen schon).
+  - Keine Lage mit rk ρ ≤ 2 in 1490 Lagen über sechs Körpern; J_{c,d} als Kriterium grob.
+  - Lesenotiz: `erkundung/astra-lage-10/pruefung-m11-kontrollen.md`.
+- Auftrag zur Messung von p_λ und δ_T an Claude Code (von Justus gewünscht): `erkundung/char2-allgemein/auftrag-messung-p-delta.md`.
+- Verbrauch: zwei Claude-Code-Sitzungen, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundfünfter Teil: Rechnersuche zu Fall A
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-fallA/suche-bericht.md`** und `suche/` (Claude Code, Opus, PR #512, Auftrag `auftrag-suche.md`):
+  - Über GF(2) ist (A*) leer; „über GF(4) leer“ ist nicht nachvollzogen.
+  - Suche über GF(4), GF(8), GF(16): kein Kandidat, Bestwert s = 19 von nötigen 27; Engpass die Kopplung der Ω-Summanden.
+  - Zwei unabhängige Prüfer, Positivkontrollen bestanden.
+  - Lesenotiz: `erkundung/char2-fallA/pruefung-suche.md`.
+- Verbrauch: eine Claude-Code-Sitzung mit drei Blöcken, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
