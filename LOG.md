@@ -2449,3 +2449,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - N₂ = 2 und N₂ = 1 offen. Bei d = 0 ist der Rand überall positiv, außer im Zweig D, der an (F2) hängt. Offen sind außerdem M_q ≢ 0, die Teilerfremdheit und alle d > 0.
 - Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, neunzigster Teil: Literaturabgleich zu ⟨3,2,m⟩ (Gemini Deep Research)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/literatur/gemini-literatur-32m.pdf`: Gemini Deep Research in der Gemini-App, Prompt vom Chat, Bericht mit 24 Seiten, unverändert abgelegt. Dazu `erkundung/literatur/gemini-literatur-32m-notiz.md` (Notiz des Chats).
+- Kern des Berichts (Stand 5. Dezember 2026):
+  - Es ist kein Algorithmus für ⟨3,2,m⟩ unter 5m bekannt.
+  - Die Vermutung von Hopcroft und Kerr für ⟨3,2,m⟩ ist bis m = 8 bestätigt (m = 7, 8 durch die Palomar-Einträge dieses Projekts, als unbegutachtet gekennzeichnet). Ab m = 9 ist sie offen, m = 9 ist der kleinste offene Fall.
+  - Eine Steigung über 4,8 ist nicht bekannt.
+  - Für ⟨p,2,n⟩ mit p ≥ 4 ist die Vermutung widerlegt, für p = 2 gezeigt (Shitov).
+- Kontrolle des Chats: Eine Websuche bestätigt die Kernquellen (Yang, Tsyganov et al., Wang, D'Ambrosio). Einzelangaben sind nicht geprüft. In `lit/QUELLEN.md` fehlen mehrere Quellen; die Ergänzung bleibt den Stufen bzw. dem Palomar-Chat überlassen.
+- Einordnung des Chats: Die Erkundungsergebnisse ohne Status mit Lean-Dateien, nämlich die Steigung 606/125 und R(⟨3,2,9⟩) = 45 in Charakteristik ≠ 2, wären nach diesem Bericht neu. Ihnen fehlt das Prüfverfahren nach Abschnitt 5.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Gemini über das Abo von Justus. Außerhalb der Stufen weiterhin 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
