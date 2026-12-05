@@ -2400,3 +2400,31 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - N₂ = 2 und N₂ = 1 sind offen. Der Hebel ist zweimal gelesen (Chat, ChatGPT), Autor Claude Code. Die offenen Zweige sind genau benannt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. ChatGPT über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, achtundachtzigster Teil: Rechnerische Erkundung von (A9.10) bei m = 11 (Claude Code)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 484 (Claude Code, Opus 5.5, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/claudecode-m11-a910-erkundung.md` und `.py`.
+  - Konstruktion: Die Bedingung A_iU_H, B_iU_H ⊆ V ist gleichwertig damit, dass die zwölf Rang-eins-Tensoren κ^ω ⊗ u^ω höchstens acht Dimensionen aufspannen. Zufällige Daten erfüllen sie nie, zulässige Daten sind immer Sonderlagen. Elf Familien liefern zulässige Daten, vier Familien scheitern, jeweils mit Grund.
+  - Prosa (§1.2):
+    - (36.4) 𝒟(U_H) = D_inv gilt allgemein. Grund: L⁻¹(n_i x, 0) = τ_i(x) und L⁻¹(0, n_i x) = σ_i(x) sind explizit bekannt.
+    - Aus der Bijektivität von 𝓛 folgt dim U_max ≤ 4. Die Unabhängigkeit der neun n_i u_l folgt dann von selbst.
+    - Der Kern von Θ_i ist n_i U^(i), wenn n_i keine Nullkoordinate hat.
+  - Messung über GF(2³¹ − 1) an 660 zulässigen Instanzen: dim 𝒟 ∈ {12, 15, 16}, nie ≤ 11. Bei dim U_max = 4 gilt genau 12.
+  - Einschätzung: (A9.10) ist plausibel wahr, aber ohne Reserve. Zu leiten bleibt die rein lineare Aussage „dim D_inv ≥ 12 für alle zulässigen Daten“. Sie widerspräche (36.2), dim W_I ≤ 11. Damit entfiele (11,14) unter den Eingängen A9 und C34.
+- Kontrolle des Chats:
+  - Beide Dateien beginnen mit der Statuszeile. Die Wörter „bewiesen“ und „gelöst“ kommen nicht vor. PR-Titel und Commit-Betreff sind gleich und regelkonform.
+  - Das Skript lief im Chat mit `python3 -I -B`, Exitcode 0. Die SHA-256 `bdad4c89…` stimmt. Die Ausgabe nennt die Verteilung {12: 240, 15: 120, 16: 300} und „dim ≤ 11: 0“.
+  - Nachgerechnet:
+    - die Koszul-Tripel 𝓛(τ_i(x)) = (n_i x, 0), 𝓛(σ_i(x)) = (0, n_i x);
+    - die drei Gleichungen für Θ_j(n_i u);
+    - die Injektivität von U_max³ → F¹² mit der Folge dim U_max ≤ 4.
+  - Nur gelesen: die Familien in §1.3 und die Aussage ker Θ_i = n_i U^(i).
+- Stand der Länge ⌈(24m+2)/5⌉ bei 2 ≠ 0 (Prosa):
+  - m = 11, (3,0,0,0,3,3,0), Nullüberschuss: Nur (11,14) ist offen. Ziel ist jetzt die lineare Aussage dim D_inv ≥ 12.
+  - Die Zweige t = 9, 10 und ε_C = 1 sind offen.
+  - m = 10 Fall 1 ist offen.
+- Parallel vergeben: der Auftrag an eine zweite Claude-Code-Sitzung zu den offenen Zweigen des Hebels in Charakteristik 2, außerdem ein Literaturabgleich zu ⟨3,2,m⟩ per Gemini Deep Research in der Gemini-App.
+- Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code läuft über das Abo von Justus. Außerhalb der Stufen weiterhin 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`, README.
