@@ -2651,4 +2651,5 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - rk ρ ≥ 3 bei u = 3 gilt, wenn die zwölf Normalen auf einem glatten Kegelschnitt liegen, auch in Charakteristik 2.
   - Allgemein nur notwendige Relationen für rk ρ ≤ 2; der Ausschluss bleibt offen.
   - Lesenotiz: `erkundung/astra-lage-10/pruefung-astra-m11-rho.md`.
+  - Auftrag für Rechnerkontrollen an Claude Code (von Justus gewünscht): `erkundung/astra-lage-10/auftrag-m11-kegelschnitt.md`.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
