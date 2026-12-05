@@ -2757,3 +2757,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag für den Lean-Bau (Paket 14) an Claude Code, vom Chat vorbereitet: `erkundung/char2-allgemein/auftrag-lean-150-31.md`.
 - Verbrauch: eine Claude-Code-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundzehnter Teil: Defektterm in der Steigung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-defektterm.md`** (ChatGPT, neues Fenster): 198m + 15 ≤ 41R(⟨3,2,m⟩) für m ≥ 10 über jedem Körper, durch Behalten des Defektterms; gibt eins über Yang bei m = 25, 30, 31.
+- Kontrolle des Chats: Rechnung nachvollzogen (6m ≤ 41x − 25v − 5g − 80e − 35h*, Fallunterscheidung s ≥ 2 mit K39b und s ≤ 1 mit x ≥ 4, dann 990m + 75 ≤ 205r). Dieselbe Rechnung mit s ≤ 3g + 6d ergibt 6m ≤ 31x − 15v − 5g − 60e − 25h* und daraus 150m + 9 ≤ 31R für m ≥ 10.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
