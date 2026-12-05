@@ -8,7 +8,9 @@ Code: `erkundung/char2-fallA/suche/`. Datenformat in `system.py`.
 
 ## 0. Ergebnis
 
-__ERGEBNIS__
+hergeleitet (Prosa). Kein Kandidat. Beide Positivkontrollen sind bestanden: Prüfer (b) nimmt ein Verfahren der Länge 45 für ⟨3,2,9⟩ an und verwirft jede geprüfte Störung, und die Suche löst das abgeschwächte System K2 aus Zufallsstart. Bester erreichter Stand in drei Blöcken: rang(w_t) = 44 und rang(w̄_t) = 25, also s = dim(W ∩ D) = 19 von 27, über GF(4), mit Kubikenrang 10. Über GF(8) bestenfalls 44 und 27 (s = 17), über GF(16) 44 und 28 (s = 16). Block 3 hat den Bestwert aus Block 2 nicht verbessert. Die Prüfer (a) und (b) stimmen auf allen 13 gespeicherten Zuständen und auf 12 weiteren Kontrollzuständen überein.
+
+hergeleitet (Prosa). Kleinster Körper: Über GF(2) ist (A*) leer. Dafür gebe ich in Abschnitt 1 zwei elementare Gründe. Für GF(4) konnte ich Fables Leerheitsaussage nicht nachvollziehen; dort beginnt die Suche.
 
 ## 1. Kleinster sinnvoller Körper
 
@@ -26,11 +28,11 @@ hergeleitet (Prosa). Prüfer (a), `check_ranks.py`: baut aus den Daten von (A*) 
 
 hergeleitet (Prosa). Prüfer (b), `check_brent.py`: teilt keinen Code mit (a). Eigene Körpermultiplikation (Schieben und Reduzieren), eigenes Kreuzprodukt, eigene Elimination in reinem Python. Er bildet aus den Daten die 44 Produkte nach (N6): u_t = α_t (3×2, Spalten a und b₀a auf Y, a und b auf Ω), v_t = β_t (2×9, Zeilen p und q; F⁹ = F³⊗F³ mit Index 3i + j). Dann löst er für jeden der 27 Ausgabeeinträge das lineare System für die Ausgabekoeffizienten w_t und prüft alle 108 · 27 Brent-Gleichungen Σ_t u_t[i][j] v_t[j′][l] w_t[i′][l′] = [i=i′][j=j′][l=l′] durch Aufsummieren. Zusätzlich gibt er rang(u_t⊗v_t) und dim(span ∩ Zielraum) aus. Daraus folgt ein zweiter, unabhängig berechneter Wert für rang(w̄_t) (C42, (12)).
 
-hergeleitet (Prosa). Übereinstimmung: Auf jedem geprüften Datensatz stimmen rang(w_t), rang(w̄_t) und das Urteil „(S) gilt“ beziehungsweise „gültiges Verfahren“ zwischen (a) und (b) überein (12 von 12 Datensätzen: Zufallsdaten und Suchzustände mit s > 0 über GF(4), GF(8), GF(16); dazu jeder gespeicherte beste Zustand der Suchblöcke, siehe Abschnitt 5).
+hergeleitet (Prosa). Übereinstimmung: Auf jedem geprüften Datensatz stimmen rang(w_t), rang(w̄_t) und das Urteil „(S) gilt“ beziehungsweise „gültiges Verfahren“ zwischen (a) und (b) überein (12 von 12 Datensätzen in `controls.py`: Zufallsdaten und Suchzustände mit s > 0 über GF(4), GF(8), GF(16); dazu 13 von 13 gespeicherten Zuständen in `suche/ergebnisse_suche/nachrechnung.txt`).
 
 ## 3. Positivkontrollen
 
-hergeleitet (Prosa). Prüfer (b) mit einem bekannten Verfahren der Länge 45 für ⟨3,2,9⟩. Ich habe es gebaut (`build_hk45.py`): alle 30 Produkte von `verfahren/3x2x6-r30-hk71.json` auf den Spalten 0–5, dazu dieselbe Datei eingeschränkt auf die Spalten 0–2 (15 Produkte überleben), verschoben auf die Spalten 6–8. Die Einträge liegen in {−1, 0, 1} und werden modulo 2 gelesen. Ergebnis (`controls.py`):
+hergeleitet (Prosa). Prüfer (b) mit einem bekannten Verfahren der Länge 45 für ⟨3,2,9⟩. Ich habe es gebaut (`build_hk45.py`): alle 30 Produkte von `verfahren/3x2x6-r30-hk71.json` auf den Spalten 0–5, dazu dieselbe Datei eingeschränkt auf die Spalten 0–2 (15 Produkte überleben), verschoben auf die Spalten 6–8. Die Einträge liegen in {−1, 0, 1} und werden modulo 2 gelesen. Ergebnis (`controls.py`, Ausgabe in `suche/ergebnisse_suche/controls.txt`):
 
 | Kontrolle | Ergebnis |
 |---|---|
@@ -57,16 +59,44 @@ hergeleitet (Prosa). Zielgröße ist s = rang(w_t) − rang(w̄_t) = dim(W ∩ D
   - Ω-Platz: alle (a, b) ∈ F² × F³ mit a × b ≠ 0, falls q⁵ ≤ 32768 (GF(4), GF(8)), sonst eine Zufallsauswahl von 8192 (GF(16)).
 - Gibt es keinen solchen Ersatz und trägt t nichts bei, wird t mit Wahrscheinlichkeit 0,3 durch einen Zufallssummanden ersetzt (Zug auf der Ebene).
 - Neustart nach 3000 (GF(4)) beziehungsweise 1500 (GF(8), GF(16)) Zügen ohne neuen Bestwert des Laufs.
+- Optionen ab Block 2: `--cubic` hält den Kubikenrang der zehn n_ω bei 10 (jeder Ω-Ersatz muss mit den übrigen neun unabhängig bleiben). `--freeze_omega` (Block 3) lässt die Ω-Daten nach dem Start fest und bewegt nur Y-Summanden.
 
 hergeleitet (Prosa). Die Operatorform aus F §3 habe ich nicht als Suchraum benutzt, nur als Deutung: Unter (S) ist P(W) der Graph von L*, N* auf 𝒦. Die Suche arbeitet nur mit den Rängen aus (S), wie es Fehler 3 in C42 verlangt.
 
 ## 5. Rechenblöcke
 
-__BLOECKE__
+hergeleitet (Prosa). Jeder Block lief 1770 s auf 4 Kernen, je ein Prozess pro Kern. Uhrzeiten UTC am 05.12.2026, aus `suche/ergebnisse_suche/block*_start.txt`. Angegeben ist der beste Zustand je Lauf, mit (a) und (b) nachgerechnet (`suche/ergebnisse_suche/nachrechnung.txt`).
+
+| Block | Zeit | Einstellung | Körper, Startwert | bestes s | rang w_t | rang w̄_t | Kubikenrang |
+|---|---|---|---|---|---|---|---|
+| 1 | 14:37–15:07 | Grundverfahren | GF(4), 1 | 19 | 44 | 25 | 4 |
+| 1 | | | GF(4), 2 | 19 | 44 | 25 | 4 |
+| 1 | | | GF(8), 1 | 16 | 44 | 28 | 10 |
+| 1 | | | GF(16), 1 | 16 | 44 | 28 | 10 |
+| 2 | 15:07–15:36 | `--cubic` | GF(4), 3 | 19 | 44 | 25 | 10 |
+| 2 | | | GF(4), 4 | 18 | 44 | 26 | 10 |
+| 2 | | | GF(8), 2 | 17 | 44 | 27 | 10 |
+| 2 | | | GF(16), 2 | 16 | 44 | 28 | 10 |
+| 3 | 15:37–16:07 | `--cubic --freeze_omega` | GF(4), 31 | 17 | 44 | 27 | 10 |
+| 3 | | `--cubic --freeze_omega` | GF(4), 32 | 17 | 44 | 27 | 10 |
+| 3 | | `--cubic --freeze_omega` | GF(8), 33 | 16 | 44 | 28 | 10 |
+| 3 | | `--cubic`, p_rand = 0,5 | GF(4), 34 | 19 | 44 | 25 | 10 |
+
+hergeleitet (Prosa). Zu den Einstellungen:
+
+- Block 1, Grundverfahren wie in Abschnitt 4. Über GF(4) kam die Suche auf s = 19, aber nur mit Kubikenrang 4. Sie nutzte also entartete Ω-Punkte, die nach C42 §6.2 keine Lösung tragen können. Der beste zulässige Wert in Block 1 ist s = 16.
+- Block 2, `--cubic`: Jeder Ω-Zug und jeder Start hält den Kubikenrang der n_ω bei 10 (notwendig nach C42 (14)). Das ist eine Einschränkung auf eine notwendige Bedingung, keine Heuristik. Fortschritt gegenüber Block 1: s = 19 jetzt mit Kubikenrang 10.
+- Block 3, `--freeze_omega`: Ω-Daten werden einmal je Neustart mit Kubikenrang 10 gezogen, danach bewegt die Suche nur die Y-Summanden. Das entspricht dem Vorschlag im Auftrag. Dazu ein Lauf wie Block 2 mit mehr Zügen auf der Ebene. Kein Fortschritt über s = 19.
+
+hergeleitet (Prosa). Wo die Suche hängt, am besten Zustand von Block 2 (GF(4), Startwert 3) und am Zustand GF(8), Startwert 2: Der Y-Teil allein hat s_Y = rang(w_Y) − rang(w̄_Y) = 16 beziehungsweise 17, also fast oder ganz D(𝒦). Die Y-Punkte sind 11 verschiedene, mit 2 bis 5 Summanden je Punkt. Von den zehn Ω-Summanden liegen höchstens drei mit w̄_ω im Spann der übrigen w̄. Der Engpass ist also die Kopplung der Ω-Summanden an den Graphen P(W_Y), nicht der Y-Teil. Das passt zur Zählung in F §3 (pro ω etwa 34 Gleichungen bei 5 Parametern). Das ist eine Beobachtung an zwei Zuständen, keine Herleitung.
+
+hergeleitet (Prosa). Rechenzeit außerhalb der drei Blöcke, der Vollständigkeit halber: Vor Block 1 liefen Funktionstests und Vorläufe der Kontrolle K2 (vier Läufe zu 150 s parallel, dazu einzelne Läufe von 20 bis 100 s auf einem Kern), zusammen etwa 6 Minuten Wanduhrzeit. Zwischen den Blöcken liefen kurze Tests der neuen Optionen (unter 30 s), am Ende die Nachrechnung und `controls.py` (unter 1 Minute). Die eigentliche Suche lief nur in den drei Blöcken.
+
+hergeleitet (Prosa). Abbruchregel: Block 2 brachte Fortschritt beim besten zulässigen Rang (s von 16 auf 19 bei Kubikenrang 10). Block 3 brachte keinen. Die Regel „zwei Blöcke ohne Fortschritt“ hat nicht gegriffen. Beendet ist die Suche, weil die drei Blöcke verbraucht sind.
 
 ## 6. Kandidaten
 
-__KANDIDATEN__
+hergeleitet (Prosa). Keine. Kein gespeicherter Zustand erfüllt (S); Prüfer (a) meldet `S_holds: false`, Prüfer (b) `valid_scheme: false`, bei übereinstimmenden Rängen. Die besten Zustände liegen als Daten unter `suche/ergebnisse_suche/` (`block2_k2_s3.json` und `block3_k2_s34.json` mit s = 19 und Kubikenrang 10).
 
 ## 7. Grenzen dieser Suche
 
