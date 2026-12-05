@@ -2536,3 +2536,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Fable über die Claude Console, von Justus per Hand gestellt, zur selben Frage wie der erste Astra-Auftrag.
 - **Verbrauch:** keine Subagenten, drei Fremdmodell-Aufträge über die Bridge plus ein abgebrochener. Die Kosten stehen erst mit den Ergebnissen fest.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, fünfundneunzigster Teil: Gemini-Zweitlesung von C40, Antwort von Fable zum Ersatz für K52
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/steigung-150-31/quadratisch/gemini/gemini-c40-zweitlesung.md`** (gemini-4-neon, Batch, etwa 0,29 US-$):
+  - C40 §4.1 und §4.4 korrekt und ohne Lücke, §4.5 korrekt bis (40.10).
+  - Die Antwort brach an der Längengrenze ab. (40.11) und der Interpolationsschritt sind ungeprüft.
+- **`erkundung/fable-char2/fable-char2-k52-antwort.md`** (Claude Fable 5.2 über die Claude Console, von Justus gestellt, Guthaben der Console):
+  - Mit der zweiten Hasse-Ableitung gibt es eine Fassung von `moving_second_brent_range` ohne 2 ≠ 0. Damit gilt bei d = 0 s = 0, und Fall B (3,1,0,0,0,4,1) fällt.
+  - Fall A fällt durch Zählung nicht, denn K52′ gilt dort mit Gleichheit.
+  - Dazu kommt eine neue Fassung von Fall A ohne bewegten Rahmen.
+  - Lesenotiz des Chats: `pruefung-fable-char2-k52.md`. (H2) ist nachgerechnet, die Stelle der 2 in T-42 bestätigt. Die Übersetzung (H2) → (H2′) ist offen.
+- **Nächster Schritt:** eine Lean-Fassung von `moving_second_brent_range'` und `zero_d_s_eq_zero` im Erkundungsordner.
+- **Verbrauch:** keine Subagenten, ein Fremdmodell-Batch (Gemini). Fable lief über die Console. Außerhalb der Stufen über OpenRouter weiterhin 6,79 US-$ zuzüglich der laufenden Astra-Batches.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
