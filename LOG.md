@@ -2620,3 +2620,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Aufträge zu Fall A** (von Justus gewünscht, parallel): Rechnersuche über GF(2^k) an Claude Code (`erkundung/char2-fallA/auftrag-suche.md`) und Schnittzahl-Argument an ChatGPT (`erkundung/char2-fallA/auftrag-schnittzahl.md`).
 - Die Übergabedatei des Begleitchats kommt mit diesem Pull Request auf `main`; sie war nach dem Merge von #502 nur auf dem Zweig.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertster Teil: Lesung C42 mit Formeln
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/fable-char2/chatgpt-42-fallA-lesung.md`** durch die Fassung mit Formeln ersetzt (von Justus übergeben). Inhalt unverändert; der Hinweis auf fehlende Formeln in der Lesenotiz entfällt.
+- **Charakteristik 2 allgemein:** Nach Durchsicht der Signaturen stammt jede Voraussetzung 2 ≠ 0 aus zwei Stellen (Division in `SlopeBrentMoving`, Diagonale der Kernschranke in `SlopeQuadratic`). Auftrag zur Bestandsaufnahme und Reserve-Tabelle an Claude Code: `erkundung/char2-allgemein/auftrag-bestandsaufnahme.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
