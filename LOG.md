@@ -2428,3 +2428,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Parallel vergeben: der Auftrag an eine zweite Claude-Code-Sitzung zu den offenen Zweigen des Hebels in Charakteristik 2, außerdem ein Literaturabgleich zu ⟨3,2,m⟩ per Gemini Deep Research in der Gemini-App.
 - Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code läuft über das Abo von Justus. Außerhalb der Stufen weiterhin 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, neunundachtzigster Teil: Charakteristik 2, offene Zweige des Hebels (Claude Code)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR 486 (Claude Code, zweite Sitzung, Opus 5.5, Prompt vom Chat): `erkundung/steigung-150-31/quadratisch/claudecode-char2-r0-sieben-zweige.md` und `.py`. Alle Ergebnisse gelten nur bei d = 0.
+  - Teil 1: Die Korrekturen aus C38 sind als Liste übernommen.
+  - Teil 2, Zweig (a), N₂ = 2: Drei weitere Quintiken verschwinden auf S und haben in q denselben Leitteil bis auf einen Faktor. Daraus entsteht ein Ersatzelement mit den Ordnungen von Ψ₊, außer in einem Restzweig D. D erfordert ein v mit `rep(Tv) = Σ[T²v]_k C_k(v)`. Dass es ein solches v nicht gibt, ist die fehlende Aussage (F2). Bis dahin liegt der Rand in D bei −1.
+  - Teil 3, Zweig (b), kollineare Lagen: Durch Interpolation auf L gilt |S ∩ L| ≤ 1 immer. Außerhalb der Invarianz (38.18) ist S ∩ L leer. Der Rand ist in jeder kollinearen Lage mindestens +1, auch ohne Ausschluss von (38.18).
+  - Teil 4, N₂ = 1: Der Proportionalitätszweig hängt ebenfalls an (F2). H4 überträgt sich auf den gewichteten Jordanpunkt, siehe (Z8). Mit (Z8) ist der Rand +2. (Z8) ist neu.
+  - Alle Ränder setzen M_q ≢ 0 und Teilerfremdheit voraus. Beides ist offen.
+- Kontrolle des Chats:
+  - Beide Dateien beginnen mit der Statuszeile. Die Wörter „bewiesen“ und „gelöst“ kommen nicht vor. PR-Titel und Commit-Betreff sind gleich und regelkonform.
+  - Das Skript lief im Chat mit `python3 -I -B`, Exitcode 0, „violations: 0“. Die SHA-256 `1cd572e9…` stimmt.
+  - Nachgerechnet: §3.1 (i)–(v). Für v⁽²⁾ gilt (t + t_q)λ_kμ₀² = 0. Für v⁽¹⁾ folgt t_qδ²t² + (n_L a)²t + t_qγ² = 0, mit der Wurzel t_q und höchstens einer weiteren. Daraus folgt b_L ≤ 1, und S ∩ L ≠ ∅ erzwingt (38.18).
+  - Nur gelesen: §2 (Quintikenfamilie, Ersatzelement, Zweig D) und §4.2 (Z8).
+- Stand Charakteristik 2, ⟨3,2,9⟩, Fall A, Restzweig r₀ = 7 (Prosa):
+  - N₂ = 4 und N₂ = 3 ausgeschlossen.
+  - N₂ = 2 und N₂ = 1 offen. Bei d = 0 ist der Rand überall positiv, außer im Zweig D, der an (F2) hängt. Offen sind außerdem M_q ≢ 0, die Teilerfremdheit und alle d > 0.
+- Verbrauch: keine Subagenten des Chats, keine Fremdmodell-Anfrage über die Bridge. Claude Code über das Abo von Justus. Außerhalb der Stufen weiter 6,79 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `ergebnisse/`, README.
