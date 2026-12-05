@@ -1,0 +1,39 @@
+ergebnisse_suche/K2_yonly_k3_seed2.json
+{"side_conditions": true, "n_omega": 0, "n_Y": 34, "rank_w": 34, "rank_wbar": 17, "cubic_rank": 0, "S_holds": false}
+{"n_products": 34, "rank_products": 34, "dim_W_meet_D": 17, "implied_rank_wbar": 17, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block1_k2_s1.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 25, "cubic_rank": 4, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 19, "implied_rank_wbar": 25, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block1_k2_s2.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 25, "cubic_rank": 4, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 19, "implied_rank_wbar": 25, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block1_k3_s1.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 28, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 16, "implied_rank_wbar": 28, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block1_k4_s1.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 28, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 16, "implied_rank_wbar": 28, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block2_k2_s3.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 25, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 19, "implied_rank_wbar": 25, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block2_k2_s4.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 26, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 18, "implied_rank_wbar": 26, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block2_k3_s2.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 27, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 17, "implied_rank_wbar": 27, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block2_k4_s2.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 28, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 16, "implied_rank_wbar": 28, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block3_k2_s31.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 27, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 17, "implied_rank_wbar": 27, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block3_k2_s32.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 27, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 17, "implied_rank_wbar": 27, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block3_k2_s34.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 25, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 19, "implied_rank_wbar": 25, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}
+ergebnisse_suche/block3_k3_s33.json
+{"side_conditions": true, "n_omega": 10, "n_Y": 34, "rank_w": 44, "rank_wbar": 28, "cubic_rank": 10, "S_holds": false}
+{"n_products": 44, "rank_products": 44, "dim_W_meet_D": 16, "implied_rank_wbar": 28, "outputs_solvable": false, "brent_violations": null, "valid_scheme": false}

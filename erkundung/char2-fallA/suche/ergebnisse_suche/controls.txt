@@ -1,0 +1,8 @@
+["b_accepts_hk45_k1", true, true]
+["b_accepts_hk45_k2", true, true]
+["b_accepts_hk45_k3", true, true]
+["b_rejects_single_entry_flips", 20, 20]
+["b_rejects_hk45_perturbed", true, true]
+["a_b_agree_random_and_search_states", 12, 12]
+["K1_omega_cubic_rank10_k2", "found after 39 random draws"]
+["K1_omega_cubic_rank10_k3", "found after 4 random draws"]
