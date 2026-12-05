@@ -16,10 +16,21 @@ Status **geprüft** (verified by the project's rules), Lean 4.36.0 with Mathlib 
 | ⟨3,2,5k+2⟩, k ≥ 1 | R ≥ **24k + 11** | 24k + 10 (Yang) | `MatMulRank.lower_bound_family` | [PALOMAR-2026-11-30-000043](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000043&version=1) | [schranke-familie](ergebnisse/schranke-familie.md) |
 | ⟨3,2,5k+3⟩, k ≥ 2 | R ≥ **24k + 16** | 24k + 15 (Yang) | `MatMulRank.lower_bound_family3` | [PALOMAR-2026-12-03-000060](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000060&version=1) | [schranke-familie-3](ergebnisse/schranke-familie-3.md) |
 
-- The upper bounds 26, 35 and 40 are the values of the formula of Hopcroft and Kerr (technical report 1969, journal 1971), who conjectured that their algorithms are optimal for all formats p×2 by 2×n; here they are Lean theorems with explicit algorithms. The lower bounds are, to our knowledge, proved here for the first time (literature checks recorded in the notes).
+- The upper bounds 26, 35 and 40 are the values of the formula ⌈(3pn + max(n,p))/2⌉ of Hopcroft and Kerr (technical report 1969, journal 1971); here they are Lean theorems with explicit algorithms. Hopcroft and Kerr conjectured that their algorithms are optimal for all formats p×2 by 2×n. This is false in general: Kauers and Moosbauer (arXiv:2306.00882) found a scheme with 56 products for ⟨2,6,6⟩, one below the Hopcroft–Kerr value 57, and the row ⟨4,2,5⟩ below is a further case (characteristic ≠ 2). For p = 3 every exact rank known so far equals the Hopcroft–Kerr value 5m. The lower bounds in the table are, to our knowledge, proved here for the first time (literature checks recorded in the notes).
 - The two family bounds are one above Yang's bound ⌈(24m+2)/5⌉; the ranks themselves stay open (for k = 2: 59 ≤ R(⟨3,2,12⟩) ≤ 60 and 64 ≤ R(⟨3,2,13⟩) ≤ 65; upper bounds from the Hopcroft–Kerr formula, quoted, not formalised here).
 - Palomar entries are registrations with machine checks (Lean kernel, NanoDa, con-ron) and an AI-mediated comparison of statement and claim. Palomar states that this is neither human peer review nor a novelty certificate, and describes itself as still being in a test phase. The repository owner submits; no agent does.
 - Day-to-day state of the project: [STATUS.md](STATUS.md); the log: [LOG.md](LOG.md).
+
+### ⟨3,2,m⟩ at a glance
+
+| m | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| R(⟨3,2,m⟩) | 11 | 15 | 20 | 25 | 30 | **35** | **40** | 44–45 | 49–50 | 54–55 | **59**–60 | **64**–65 |
+| lower bound from | Alekseyev¹ | Burichenko¹ | Yang | Yang; Tsyganov et al. | Yang | here | here | Yang | Yang | Yang | here | here |
+
+Upper bounds: the Hopcroft–Kerr value 5m for every m ≥ 3 (11 for m = 2). Bold: proved in this repository (status geprüft). Together, Yang's bound and the two family bounds give R(⟨3,2,m⟩) ≥ ⌈(24m+4)/5⌉ over every field for every m ≥ 4; for m ≢ 2, 3 (mod 5) this equals Yang's ⌈(24m+2)/5⌉. The smallest open case is m = 9. Candidates beyond this table are listed, without status, under [Exploratory results](#exploratory-results-outside-the-stages-unchecked).
+
+¹ Taken from a literature report of 5 December 2026 (`erkundung/literatur/`), not checked here: V. B. Alekseyev (1985) for m = 2, V. P. Burichenko (2024) for m = 3.
 
 ## Other formats
 
@@ -191,6 +202,10 @@ The list above describes the stages (Stages 0 to 12, from the start of the proje
 | widerlegt | refuted |
 | aufgegeben | stopped, with the reason recorded |
 
+## Maintainer and citation
+
+Maintained by Justus Jeserigk, ORCID [0000-0002-4796-075X](https://orcid.org/0000-0002-4796-075X). To cite a result, cite its Palomar entry; each entry page offers a BibTeX record under "Cite this".
+
 ## Credit
 
 The results this project builds on belong to their authors:
@@ -199,6 +214,7 @@ The results this project builds on belong to their authors:
 - J. Yang, *New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6*, arXiv:2609.14393
 - A. Tsyganov, U. Parkina, S. Samsonov, M. Rakhuba, *A lower bound for ⟨3,2,m⟩ matrix multiplication*, arXiv:2609.22054
 - C. Wang, *Automated Lower Bounds for Bilinear Complexity over Finite Fields*, arXiv:2603.07280
+- M. Kauers, J. Moosbauer, *Some New Non-Commutative Matrix Multiplication Algorithms of Size (n,m,6)*, arXiv:2306.00882
 
 A Lean formalization of someone else's theorem remains their theorem.
 
