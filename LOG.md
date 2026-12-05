@@ -2481,3 +2481,4 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Offen: der Volltext von Nazarov 2023 (endliche Körper, n×s mal s×m, Formel ungelesen) sowie ältere Palomar-Einträge und Quellen außerhalb von arXiv.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Außerhalb der Stufen weiterhin 6,79 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+- Nachtrag am selben Tag: Das russische Original von Nazarov 2023 ist gelesen, aber wegen des Urheberrechts nicht abgelegt. Die Schranke für ⟨2,3,m⟩ über F_K lautet 4(1 + K⁻³)·m, also höchstens 4,5·m (über F₂). Damit ist dieser offene Punkt erledigt, ohne dass eine Projektaussage betroffen ist. Siehe `erkundung/literatur/literatur-nachpruefung.md`.

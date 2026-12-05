@@ -19,9 +19,9 @@ Anlass ist der Gemini-Bericht `gemini-literatur-32m.pdf` und seine nicht geprüf
 
 ## Offen
 
-- **Nazarov 2023**, „A Lower Bound for Bilinear Complexity of Matrix Multiplication over a Finite Field“, DOI 10.3103/S0278641923040155:
-  - Der DOI löst auf, es gibt keine freie Kopie (OpenAlex).
-  - Nach der Zusammenfassung gilt die Schranke für n×s mal s×m über einem Körper mit K Elementen, 2 ≤ n ≤ s. Sie verbessert die frühere Schranke für großes m bei festen n, s, K.
-  - Damit fällt ⟨2,3,m⟩ in den Bereich des Satzes. Die Formel ist ungelesen.
-  - Sie betrifft nur endliche Körper. Ob sie über einem F_q mit q ungerade oder über F₂ mehr als 24/5 oder 606/125 als Steigung gibt, ist offen. Das braucht den Volltext.
+- **Nazarov 2023 – erledigt (Russisches Original gelesen):** Вестник МГУ, Сер. 15, 2023, № 4, S. 41–53, DOI 10.55959/MSU/0137–0782–15–2023–47–4–41–53 (englisch 10.3103/S0278641923040155). Den Volltext hat Justus über ChatGPT beschafft. Er ist nicht im Repo abgelegt (Urheberrecht).
+  - **Theorem:** Für s ≥ n ≥ 2 über F_K gilt d ≥ (n+s−1)(1 + 1/(f−1))·m. Für s > n = 2 ist f = K^s + 1, die Schranke also (s+1)(1 + K^{−s})·m.
+  - **Für ⟨2,3,m⟩** (n = 2, s = 3) ergibt das 4(1 + K^{−3})·m: über F₂ 4,5·m, über F₃ etwa 4,15·m, darüber weniger.
+  - **Andere Anordnungen** mit m als fester Dimension geben höchstens etwa 3m.
+  - **Ergebnis:** Die Schranke liegt unter 24/5 und sogar unter Ja'Ja'–Takche (105/23 ≈ 4,565 über F₂). Sie berührt keine Projektaussage.
 - **Ältere Palomar-Einträge und Nicht-arXiv-Quellen** (ResearchGate, Zenodo, russische Zeitschriften): nicht systematisch durchsucht.
