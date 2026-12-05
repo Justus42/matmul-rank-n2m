@@ -2573,3 +2573,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Offen bleibt Fall A.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Die Astra-Batches laufen noch.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, siebenundneunzigster Teil: Antwort von Fable zu rk ρ bei m = 11
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/fable-m11/fable-m11-rho-antwort.md`** (Claude Fable 5.2 über die Claude Console, von Justus gestellt):
+  - rk ρ ≥ 3 bei u = 3 ist nicht hergeleitet.
+  - Fable gibt eine zulässige Instanz mit u = 3, rk ρ = 3 und dim D_inv = 12 an. Die Schranke ist also scharf, und „stets ≥ 4“ war ein Stichprobeneffekt.
+  - Dazu kommen eine Blockungleichung für dichte Stellenmengen, eine duale Beschreibung und die fehlende Aussage in drei Fassungen.
+  - Die kleinste offene Teilaussage hat sechs Stellen, dim V = 4 und u = 1.
+- **Kontrolle:** Der Chat hat die Instanz mit den Funktionen aus `claudecode-m11-dinv.py` nachgerechnet und (3, 12, 3) bestätigt (`pruefung-instanz.py`). Lesenotiz: `pruefung-fable-m11-rho.md`.
+- **Fable zu Fall A in Charakteristik 2:** Der erste Lauf hat das Ausgabebudget von 128.000 Tokens mit Nachdenken verbraucht und keine Antwort geliefert. Kosten laut Console 6,16 US-$. Ein Folgeauftrag läuft.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Zwei Astra-Batches laufen noch.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
