@@ -2629,3 +2629,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Charakteristik 2 allgemein:** Nach Durchsicht der Signaturen stammt jede Voraussetzung 2 ≠ 0 aus zwei Stellen (Division in `SlopeBrentMoving`, Diagonale der Kernschranke in `SlopeQuadratic`). Auftrag zur Bestandsaufnahme und Reserve-Tabelle an Claude Code: `erkundung/char2-allgemein/auftrag-bestandsaufnahme.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertunderster Teil: Bestandsaufnahme zu 2 ≠ 0
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/bestandsaufnahme.md`** und `reserve.py` (Claude Code, Opus, PR #505, Auftrag `auftrag-bestandsaufnahme.md`):
+  - Drei Ursprünge der Voraussetzung 2 ≠ 0: W1 (Division in `SlopeBrentMoving`), W2 (Kernschranke in `SlopeQuadratic`, zwei Stellen), W3 (`eq_zero_of_quadratic_jet`, nur Steigung 2115/440).
+  - Ohne 2 ≠ 0 erreichbar, wenn K52 durch `zero_d_s_eq_zero` (Paket 11) ersetzt wird: m = 12 und 13 sowie eins über Yang für m ≡ 4 (mod 5), m ≥ 14.
+  - Für ⟨3,2,20⟩, eins über Yang bei m ≡ 0, 1 (mod 5) und die Steigung 606/125 fehlt eine Kernungleichung bei d ≥ 1 ohne 2 ≠ 0; mit Zusatz bis 3 würde sie reichen (Steigung dann mit additiver Konstante).
+  - ⟨3,2,9⟩ hat keine Reserve und hängt allein an `NoCaseA`.
+- Kontrolle: Der Chat hat `reserve.py` laufen lassen, Ausgabe wie im Bericht. Lesenotiz: `pruefung-bestandsaufnahme.md`.
+- Verbrauch: eine Claude-Code-Sitzung, keine Fremdmodell-Anfrage.
+- **`erkundung/char2-fallA/chatgpt-schnittzahl.md`** (ChatGPT, Auftrag `auftrag-schnittzahl.md`):
+  - Die Zahl neun folgt nur aus der nicht hergeleiteten Schranke p ≥ 13; ein Zählbeispiel mit (n₁, n₂) = (1, 8) erfüllt die lokalen Bedingungen.
+  - Die Bedingung über gemeinsame Kerne ist strikt schwächer als (S); die Porteous-Klasse ist null und beschränkt nichts.
+  - Speziallage über GF(32): 16 Paare mit gemeinsamem Kern, höchstens sechs unabhängige Schnittzeugen. Fall A bleibt offen.
+  - Kontrolle: Der Chat hat das Skript aus §4.4 laufen lassen, Ausgabe wie abgedruckt. Lesenotiz: `pruefung-chatgpt-schnittzahl.md`.
+- **Aufträge** (von Justus freigegeben): Lean-Paket ohne 2 ≠ 0 für m = 12, 13 und eins über Yang bei m ≡ 4 (mod 5) an Claude Code (`erkundung/char2-allgemein/auftrag-lean-p11.md`); Kernungleichung ohne 2 ≠ 0 bei d ≥ 1 an ChatGPT (`erkundung/char2-allgemein/auftrag-kernungleichung.md`).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
