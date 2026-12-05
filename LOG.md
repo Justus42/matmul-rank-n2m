@@ -2552,3 +2552,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nächster Schritt:** eine Lean-Fassung von `moving_second_brent_range'` und `zero_d_s_eq_zero` im Erkundungsordner.
 - **Verbrauch:** keine Subagenten, ein Fremdmodell-Batch (Gemini). Fable lief über die Console. Außerhalb der Stufen über OpenRouter weiterhin 6,79 US-$ zuzüglich der laufenden Astra-Batches.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, sechsundneunzigster Teil: Lean-Paket zur Hasse-Ableitung (PR 499), Lesung C41
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **PR 499** (`erkundung/steigung-150-31/lean/paket-11/`, Claude Code): Lean-Umsetzung von Fables Ansatz, ohne `hTwo`, ohne `sorry`, Standardaxiome, Build mit der Toolchain des Projekts (Lean 4.36.0).
+  - `moving_second_brent_range'`, `zero_d_brentQ` und `zero_d_s_eq_zero`.
+  - Fall B ist ausgeschlossen, und für Länge 44 bleibt in jeder Charakteristik nur Profil A (`nine_short_profile_any`).
+  - Bedingter Endsatz `rank_3_2_9_of_noCaseA`: 45 ≤ tensorRank K 3 2 9 unter `NoCaseA (RatFunc K)`.
+  - Kurze Aussagenkontrolle des Chats ohne Befund. Ein eigener Build fehlt.
+- **`erkundung/fable-char2/chatgpt-41-char2-hasse-lesung.md`** (ChatGPT, frisches Fenster mit Positivliste, erstes Nicht-Claude-Modell an dieser Strecke):
+  - Die Konstruktion des Hasse-Paars trägt, ebenso (H2), (H2′), T-17′, die Folgen bei d = 0, die Profilreduktion, `NoCaseA` und die Rangbrücke.
+  - Fables §4 trägt: die K₂(H)-Formel, κ = 1, J³₀ = Koszul-Bild ⊕ F·R, c₁²h₁₁ + c₂²h₂₂ = 0 und die Fassung über 𝒳 mit dim 𝒳 = 10.
+  - Präzisierungen:
+    - T-17′ zielt auf S ∩ Usp, nicht auf range brentU ∩ Usp, und T-18 ist nicht ersetzt.
+    - Die Voraussetzung lautet `NoCaseA (RatFunc K)`, nicht `NoCaseA K`.
+    - Der alte allgemeine Zeugenbeweis (T-42) braucht 2 ≠ 0 an zwei Stellen.
+    - Die „Konstanz“ von J³₀, H und R gilt in den Eingabekoordinaten.
+  - Offen bleibt Fall A.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge. Die Astra-Batches laufen noch.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
