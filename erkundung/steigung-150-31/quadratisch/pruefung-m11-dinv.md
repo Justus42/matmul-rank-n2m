@@ -38,3 +38,21 @@ Der Chat außerhalb der Stufen hat die Datei am 05.12.2026 gelesen. Das ist kein
 
 - Titel und Commit-Betreff sind identisch und ohne Ziffern.
 - Die Datei beginnt mit der Statuszeile.
+
+## Nachtrag: Lesung C40 (ChatGPT, anderes Modell als der Autor)
+
+`chatgpt-40-m11-dinv-lesung.md` bestätigt §§2–4 und §5.1–5.4. Die Herleitung im Fall u = 4 hat damit zwei Lesungen, eine davon durch ein anderes Modell. Neu und vom Chat nachgerechnet:
+
+- **(40.1) und (40.2).** Mindestens eine der Richtungen e₀, e₁, e₂, e₀+e₁+e₂ erfüllt U^(c) = U.
+  - Wären alle vier Schnitte nichttrivial, so wäre T₀ = F³ ⊗ F z̄.
+  - Dann lägen e_i z für alle i in 𝒯, und die Kreuzprodukte erzwängen z ∈ U.
+  - Das gilt auch in Charakteristik 2.
+  - Folgerung: Generisch gilt U^(c) = U. Der Zweig y = 0 von (S_c) ist damit generisch erledigt.
+- **(40.6) und (40.7).** Es gilt n×(c×t) = c(n·t) − t(n·c), und die Summe der Diagonalkomponenten ergibt 3q − q = 2q. In Charakteristik ≠ 2, dem Fall von m = 11, gibt es deshalb kein [t] ≠ 0 im rechten Radikal, und rk ρ ≥ 1.
+- **§4.5.** Rang 0 ist auch in Charakteristik 2 ausgeschlossen. Den Interpolationsschritt hat der Chat nur überflogen.
+- **Hinweis des Chats.** Mit Ψ = Id − N auf dem neundimensionalen Raum F³⊗Q gilt rk ρ ≥ rk Ψ. Dabei ist der Block (j,i) von N gleich N_i T_j, und Σ_i N_i T_i = id_Q. Daraus folgt tr N = 3.
+  - Hinreichend für rk ρ ≥ 3 wäre dim ker(Id − N) ≤ 6.
+  - Das ist eine Eigenwertfrage an eine einzelne 9×9-Matrix und vielleicht der kürzeste Weg. Nicht verfolgt.
+- **Offen.** Rang 1 und 2 bei u = 3.
+
+Die eigene Suche in C40 §6 (GF(2), GF(3)) fand kein Gegenbeispiel. Das ist ein Stichprobenbefund.
