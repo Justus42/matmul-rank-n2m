@@ -2660,3 +2660,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag für Rechnerkontrollen an Claude Code (von Justus gewünscht): `erkundung/astra-lage-10/auftrag-m11-kegelschnitt.md`.
 - Verbrauch: keine Subagenten. Eine Astra-Anfrage abgeholt, keine neue gestellt.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundvierter Teil: Paket 12 und Kontrollen zu m = 11
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Paket 12** (Claude Code, Opus, PR #508, Auftrag `erkundung/char2-allgemein/auftrag-lean-p11.md`):
+  - Lean-Sätze ohne 2 ≠ 0: 59 ≤ R(⟨3,2,12⟩), 64 ≤ R(⟨3,2,13⟩), 24m + 7 ≤ 5R(⟨3,2,m⟩) für m ≥ 14 mit m ≡ 4 (mod 5), über jedem Körper.
+  - Weg über d = 0 und `zero_d_s_eq_zero` (Paket 11); Kernungleichung und K52 kommen nicht vor.
+  - Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-12.md`. Kein eigener Build des Chats.
+- **Kontrollen zu m = 11** (Claude Code, Opus, PR #510, Auftrag `erkundung/astra-lage-10/auftrag-m11-kegelschnitt.md`):
+  - Fables Instanz liegt nicht auf einem Kegelschnitt (elf von zwölf Normalen schon).
+  - Keine Lage mit rk ρ ≤ 2 in 1490 Lagen über sechs Körpern; J_{c,d} als Kriterium grob.
+  - Lesenotiz: `erkundung/astra-lage-10/pruefung-m11-kontrollen.md`.
+- Verbrauch: zwei Claude-Code-Sitzungen, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
