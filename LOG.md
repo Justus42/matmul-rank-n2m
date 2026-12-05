@@ -2775,3 +2775,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Einordnung des Chats: Die Defektbuchhaltung liefert bisher etwa x ≥ 0,19m; für 5m wäre x ≥ m nötig. Erwartung gering, Ziel ist, Querverbindungen zwischen Einzel- und Familienergebnissen zu finden.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundzwölfter Teil: Paket 14
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Paket 14** (Claude Code, Opus, PR #521, Auftrag `erkundung/char2-allgemein/auftrag-lean-150-31.md`):
+  - Lean-Sätze über jedem Körper: 150m ≤ 31·R(⟨3,2,m⟩) und 24m + 7 ≤ 5·R(⟨3,2,m⟩) für alle m ≥ 17 mit m ≡ 0, 1 (mod 5), einschließlich m = 21.
+  - Zusammen mit Paket 12 und den Familien gilt eins über Yang damit in jeder Charakteristik für alle m ≥ 17 und für m = 12, 13, 14.
+  - Kein Prosa-Schritt gescheitert; mehrere Schritte kommen mit weniger Voraussetzungen aus als die Prosa.
+- Kontrolle des Chats: Aussagen und Fallunterscheidung nach 2 = 0 gesehen. Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-14.md`.
+- Verbrauch: eine Claude-Code-Sitzung, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
