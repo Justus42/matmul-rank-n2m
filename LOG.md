@@ -2727,3 +2727,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kontrolle des Chats: §1, §2 und §3.2 nachgerechnet. Lesenotiz: `pruefung-chatgpt-m11-kegelschnitt.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 05.12.2026 · Erkundung außerhalb der Stufen, hundertundachter Teil: Ω-Quotient und Steigung 198/41
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-omega-defekt.md`** (ChatGPT, dritte Antwort im Fenster der Kernungleichung):
+  - q_Ω ≤ g + d über jedem Körper, ohne FE; daraus p_λ ≤ g + d, s ≤ 4g + 8d und 198m ≤ 41R(⟨3,2,m⟩) für jeden Körper.
+  - Gegenbeispiel (SC/FE über GF(4)(z), m = 1, r = 12) zu U ⊆ L₀ und F^Ω ⊆ K″; widerlegt die Vermutung aus Teil 106.
+  - Kernungleichung mit K ≤ 3, ⟨3,2,20⟩ und 606/125 in jeder Charakteristik bleiben offen.
+- Kontrolle des Chats: Hauptkette (5)–(12) und (26)–(27) nachgerechnet. Lesenotiz: `pruefung-chatgpt-omega-defekt.md`.
+- Auftrag für den Lean-Bau an Claude Code (von Justus gewünscht): `erkundung/char2-allgemein/auftrag-lean-198-41.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
