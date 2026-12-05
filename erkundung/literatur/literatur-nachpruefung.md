@@ -25,3 +25,19 @@ Anlass ist der Gemini-Bericht `gemini-literatur-32m.pdf` und seine nicht geprüf
   - **Andere Anordnungen** mit m als fester Dimension geben höchstens etwa 3m.
   - **Ergebnis:** Die Schranke liegt unter 24/5 und sogar unter Ja'Ja'–Takche (105/23 ≈ 4,565 über F₂). Sie berührt keine Projektaussage.
 - **Ältere Palomar-Einträge und Nicht-arXiv-Quellen** (ResearchGate, Zenodo, russische Zeitschriften): nicht systematisch durchsucht.
+
+## Nachtrag: Lesung von Nazarov durch ChatGPT (`chatgpt-nazarov-lesung.md`)
+
+Der Chat hat die Lesung nachgerechnet:
+
+- **Die Zahlen stimmen.**
+  - Schranke ⌈4m(1+q⁻³)⌉; über F₂ ergibt das 41, 45, 50, 68, 72, 90 für m = 9, 10, 11, 15, 16, 20.
+  - Lemma 4 lautet für n = 2, s = 3 bei beiden Typen r ≥ 4m + k.
+  - Die Unterräume L* = {(a b c; −c 0 0)} und L@ = {(b c 0; a −b −c)} stimmen mit den Basen V*, V@ aus dem Artikel überein.
+  - Rangverteilung über F₂: Gesamtraum 21/42, L* 3/4, L@ 1/6.
+  - Unterraumzahlen von F₂⁶: 63, 651, 1395, zusammen 2825.
+- **Die Einordnung als „kein Ausschluss für m = 9“ ist richtig.** Bei paarweise verschiedenen Koeffizientenmatrizen liegen höchstens 7 in einem solchen Unterraum, also k ≤ 7 < 8.
+- **Einschränkungen, die die Lesung zu schwach betont:**
+  1. Der Ansatz zählt über einem festen endlichen Körper. Untere Schranken über F₂ übertragen sich nicht auf F₄ oder auf algebraisch abgeschlossene Körper, denn es gilt nur R_E ≤ R_K für E ⊇ K. Ein Ausschluss über F₂ ergäbe also höchstens R_{F₂}(⟨3,2,9⟩) = 45, nicht Charakteristik 2 allgemein. Das Projektziel „jeder Körper“ erreicht er nicht.
+  2. Die vorgeschlagene Erweiterung, alle Unterräume L mit Restriktionsschranke ρ_m(L) durchzugehen, ist im Kern Wangs automatisiertes Verfahren (arXiv:2603.07280: Restriktionsklassen bis auf Symmetrie, Substitution). Sie ist also kein neuer Ansatz. Bisher ist sie nur für kleine Formate durchgerechnet.
+- **Folgerung des Chats:** Kein neuer Strang. Der Weg in Charakteristik 2 über den algebraischen Abschluss bleibt der Hauptweg. Ein F₂-Strang à la Wang wäre ein Nebenergebnis, kein Ersatz.
