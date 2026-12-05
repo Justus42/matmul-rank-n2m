@@ -2787,3 +2787,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kontrolle des Chats: Aussagen und Fallunterscheidung nach 2 = 0 gesehen. Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-14.md`.
 - Verbrauch: eine Claude-Code-Sitzung, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertunddreizehnter Teil: Formal Papers von Google DeepMind
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Google DeepMind hat Anfang Dezember 2026 „Formal Papers“ veröffentlicht (KI-erzeugte Lean-4-Formalisierungen von rund 28 000 Arbeiten, Bibliothek PaperLib, unbewiesene Zitate als `@[megatheorem]`-Axiome).
+- Auftrag an Antigravity (von Justus angeregt, Gemini 4 Neon, Reasoning hoch): Suche nach Formalisierungen der für uns maßgeblichen Arbeiten (Hopcroft–Kerr, Bläser, Yang, Tsyganov et al., Wang u. a.), deren Axiome, Notizen und Definitionen sowie möglicher Nutzen (Vorlage für ein Spaltenlemma). Datei: `erkundung/formal-papers/auftrag-antigravity.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
