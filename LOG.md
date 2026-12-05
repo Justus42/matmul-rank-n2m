@@ -2626,5 +2626,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **`erkundung/fable-char2/chatgpt-42-fallA-lesung.md`** durch die Fassung mit Formeln ersetzt (von Justus übergeben). Inhalt unverändert; der Hinweis auf fehlende Formeln in der Lesenotiz entfällt.
+- **Charakteristik 2 allgemein:** Nach Durchsicht der Signaturen stammt jede Voraussetzung 2 ≠ 0 aus zwei Stellen (Division in `SlopeBrentMoving`, Diagonale der Kernschranke in `SlopeQuadratic`). Auftrag zur Bestandsaufnahme und Reserve-Tabelle an Claude Code: `erkundung/char2-allgemein/auftrag-bestandsaufnahme.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
