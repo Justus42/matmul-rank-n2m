@@ -2905,3 +2905,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kontrolle des Chats: Abzählskript ausgeführt, Ausgabe zeichengleich; Formel (4) nachgerechnet. Lesenotiz: `erkundung/char2-allgemein/pruefung-b10-b11-gram.md`. Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundvierundzwanzigster Teil: Gegenlesung zu E₁₁ und Astras Rangtest
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/gegenlesung-e11-astra-antigravity.md`** (Antigravity, Gemini 4 Neon, Reasoning hoch; PR #539): Gegenlesung außerhalb von OpenAI. Nach Antigravity tragen alle vier Kontrollpunkte zu E₁₁ mit Δ_A = 1 und beide zu Astras Rangtest einschließlich des Inzidenzausschlusses bei A₉. Dazu Präzisierungen: dim 𝒟 = Δ_A allgemein, F̄ in (G24) wesentlich, rk(π₀|𝒱) = m ohne Spektraltest, ein fehlender Satz zur reduziblen Kubik bei drei kollinearen vierfach markierten Punkten.
+- Kontrolle des Chats: alle drei Skripte ausgeführt, Ausgaben zeilengleich (bis auf eine angefügte Zeile `exitcode=0` im Bericht); dim 𝒟 = Δ_A, das Gegenbeispiel zu j_H = 3 und die Markierungsbilanz von Hand nachgerechnet. Lesenotiz: `erkundung/char2-allgemein/pruefung-gegenlesung-e11-astra.md`. Lagebild und Übergabe nachgeführt.
+- Offen bleibt die Gegenlesung zu `chatgpt-b10-b11-deltaA-zwei-gram.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
