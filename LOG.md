@@ -3396,3 +3396,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertdreiundfünfzigster Teil: Abgleich von Paket 16 durch Antigravity
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Antigravity** (Gemini 4 Neon, Reasoning hoch, PR #594, `paket-16/antigravity-abgleich-paket-16.md`): Hauptaussage, Zusammenbau, Fall 2 = 0 bei B = 3 und Bericht stimmen überein. Der Fall 2 ≠ 0 stimmt mit einer nicht störenden Abweichung (direkter Aufruf von `c16_B_ne_three`). Kein eigener Lean-Lauf.
+- **Lesenotiz** `paket-16/pruefung-antigravity-abgleich-paket-16.md`.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
