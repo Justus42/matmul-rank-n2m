@@ -1,0 +1,6 @@
+{
+  "challenge_module": "MatMulRank.ChallengeSlope40283",
+  "solution_module": "MatMulRank.SolutionSlope40283",
+  "theorem_names": ["MatMulRank.rank_three_two_slope_402_83"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
