@@ -3147,3 +3147,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertdreiundvierzigster Teil: Ecke der Steigung, linearer Schnitt und 1647/340
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **ChatGPT** (`erkundung/steigung-150-31/quadratisch/chatgpt-ecke-deltaA-vier.md`):
+  - Fables Steigungsprogramm Zeile für Zeile belegt, Bezugswerte und Ecke bei 402/83 exakt bestätigt.
+  - Schicht Δ_A = 4: B + R ≤ 3 nur für B₁₀/B₁₁, E₁₁ mit acht gesättigten Hilfstupeln.
+  - K2 trägt.
+  - Neuer linearer Schnitt (N0)/(N1) aus dem Paarraum 𝒟_S, daraus 1647m ≤ 340R_K(⟨3,2,m⟩) über jedem Körper, in Prosa, mit ganzzahligem Zertifikat. Die kleinen Profile schließt der Schnitt nicht.
+- **Lesenotiz** `pruefung-chatgpt-ecke-deltaA-vier.md`:
+  - beide Skripte nachgelaufen, Optimalwerte identisch, Duale nicht eindeutig;
+  - Zertifikate (3) und (23) symbolisch bestätigt;
+  - (10) bis (19) von Hand gelesen, kein Fehler gefunden.
+
+  Offen: S-Wertigkeit im bewegten Rahmen, zweite gute Richtung, a″_S ≥ R.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
