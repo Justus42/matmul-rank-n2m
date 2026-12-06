@@ -3383,6 +3383,167 @@ theorem c16_B_ne_four_of_alg (hsa : Scaled alg) (hfa : FiberProp alg) (hm : Move
 
 end Ratio
 
+section Koszul
+
+variable {k : Type v} [Field k] {m r : ℕ}
+variable {alg : BilinearAlgorithm k 3 2 m r}
+variable {M : BilinearAlgorithm (RatFunc k) 3 2 m r}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin r → F)
+local notation "H" => S8.f0N
+
+/-- The linear form `l₀x₀ + l₁x₁ + l₂x₂`. -/
+def linE (l : Fin 3 → F) (x : Fin 3 → F) : F := l 0 * x 0 + l 1 * x 1 + l 2 * x 2
+
+/-- The rows of the gradient matrix: `∂ᵢQ(x) = linE (gradLin Q i) x`. -/
+def gradLin (q : Fin 6 → F) : Fin 3 → Fin 3 → F :=
+  ![![2 * q 0, q 1, q 2], ![q 1, 2 * q 3, q 4], ![q 2, q 4, 2 * q 5]]
+
+/-- The cubic `x ↦ κ(Q,Q')(x, eᵢ)` as a coefficient vector in the order of `toP10`. -/
+def commCoeff (q q' : Fin 6 → F) (i : Fin 3) : Fin 10 → F :=
+  lqCoeff (gradLin q' i) q - lqCoeff (gradLin q i) q'
+
+theorem eval_commCoeff (q q' : Fin 6 → F) (i : Fin 3) (x : Fin 3 → F) :
+    MvPolynomial.eval x (toP10 (commCoeff q q' i)) =
+      quadForm q x * linE (gradLin q' i) x - quadForm q' x * linE (gradLin q i) x := by
+  rw [commCoeff, toP10_sub, toP10_lqCoeff, toP10_lqCoeff, map_sub, map_mul, map_mul,
+    eval_toP3, eval_toP3, eval_toP6, eval_toP6]
+  simp only [quadForm, linE]
+  ring
+
+theorem eval_toP10_comb (a b : F) (c c' : Fin 10 → F) (x : Fin 3 → F) :
+    MvPolynomial.eval x (toP10 (a • c + b • c')) =
+      a * MvPolynomial.eval x (toP10 c) + b * MvPolynomial.eval x (toP10 c') := by
+  simp only [toP10, Pi.add_apply, Pi.smul_apply, smul_eq_mul, map_add, map_mul,
+    MvPolynomial.eval_C, MvPolynomial.eval_X]
+  ring
+
+theorem eval_toP10_zero (x : Fin 3 → F) : MvPolynomial.eval x (toP10 (0 : Fin 10 → F)) = 0 := by
+  simp [toP10]
+
+/-- `κ(Q,Q')(x,v) = Σᵢ vᵢ κ(Q,Q')(x,eᵢ)`. -/
+theorem quadComm_eq (q q' : Fin 6 → F) (x v : Fin 3 → F) :
+    quadComm q q' x v = ∑ i, v i * (quadForm q x * linE (gradLin q' i) x -
+      quadForm q' x * linE (gradLin q i) x) := by
+  simp only [quadComm, quadDir, quadForm, linE, gradLin, Fin.sum_univ_three,
+    Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.head_cons,
+    Matrix.tail_cons]
+  ring
+
+/-- `q ↦ Σ_b q_b (P₂)_b h₀ ∈ H` for `h₀ ∈ I`: the quadrics times `h₀`. -/
+def quadP {h₀ : V} (hI : h₀ ∈ Isp M) : (Fin 6 → F) →ₗ[F] H M :=
+  Fintype.linearCombination F (fun b => (⟨quadWeight M b * h₀, quad_mul_mem_H hI b⟩ : H M))
+
+theorem quadP_apply {h₀ : V} (hI : h₀ ∈ Isp M) (q : Fin 6 → F) (t : Fin r) :
+    ((quadP hI q : H M) : V) t = h₀ t * quadForm q (ptv M t) := by
+  rw [quadP, Fintype.linearCombination_apply, Submodule.coe_sum, Finset.sum_apply,
+    Fin.sum_univ_six]
+  simp only [Submodule.coe_smul, Pi.smul_apply, smul_eq_mul, Pi.mul_apply, quadWeight, ptv,
+    quadForm, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+    Matrix.cons_val, Matrix.head_cons, Matrix.tail_cons, Pi.one_apply]
+  ring
+
+/-- §3.1 of `chatgpt-c16.md`, step 2 (`2 ≠ 0`): three independent quadrics `Q` with
+`Q·h₀ ∈ H_e` for `0 ≠ h₀ ∈ I` are impossible in the branch `ν = 0`, `q_Y = 0`, `dim EE = 1`.
+The Koszul tuples `Q_j Q_i h₀ − Q_i Q_j h₀` lie in `K₂(E)`; their gradient tuples are
+`h₀ κ(Q_i,Q_j)(·, eₐ)`; `grad_pair_dependent` and (10) give a linear relation between
+`κ(Q₀,Q₁)` and `κ(Q₀,Q₂)`, which `quad_triple_false` forbids. -/
+theorem koszul_false (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) ≠ 0)
+    (hY0 : ∀ i : Fin 2, ∀ h : H M, onSet (Yset M) (uOnH M (direction i) h) = 0)
+    (hqY : qY M = 0) (hEE : finrank F (EE M) = 1) {h₀ : V} (hI : h₀ ∈ Isp M) (h0 : h₀ ≠ 0)
+    {Q : Fin 3 → Fin 6 → F} (hQ : LinearIndependent F Q)
+    (hE : ∀ i, psi M (quadP hI (Q i)) = 0) : False := by
+  classical
+  let Pe : Fin 3 → HE M := fun i => ⟨quadP hI (Q i), LinearMap.mem_ker.mpr (hE i)⟩
+  let xs : Fin 3 → Fin 3 → Fin 6 → HE M := fun i j b => Q j b • Pe i - Q i b • Pe j
+  have hval (i j : Fin 3) (b : Fin 6) (t : Fin r) :
+      (((xs i j b : HE M) : H M) : V) t =
+        h₀ t * (Q j b * quadForm (Q i) (ptv M t) - Q i b * quadForm (Q j) (ptv M t)) := by
+    simp only [xs, Pe, Submodule.coe_sub, Submodule.coe_smul, Pi.sub_apply, Pi.smul_apply,
+      smul_eq_mul, quadP_apply]
+    ring
+  have hx (i j : Fin 3) : ∑ b, quadWeight M b * (((xs i j b : HE M) : H M) : V) = 0 := by
+    funext t
+    rw [Finset.sum_apply, Fin.sum_univ_six]
+    simp only [Pi.mul_apply, hval, quadWeight, quadForm, ptv, Matrix.cons_val_zero,
+      Matrix.cons_val_one, Matrix.cons_val_two, Matrix.cons_val, Matrix.head_cons,
+      Matrix.tail_cons, Pi.one_apply, Pi.zero_apply]
+    ring
+  have hgrad (i j : Fin 3) (a : Fin 3) (t : Fin r) :
+      gradV M (fun b => (((xs i j b : HE M) : H M) : V)) a t =
+        h₀ t * (quadForm (Q i) (ptv M t) * linE (gradLin (Q j) a) (ptv M t) -
+          quadForm (Q j) (ptv M t) * linE (gradLin (Q i) a) (ptv M t)) := by
+    fin_cases a <;>
+    · simp only [gradV, linE, gradLin, ptv, Pi.add_apply, Pi.mul_apply, Pi.smul_apply,
+        smul_eq_mul, hval, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+        Matrix.head_cons, Matrix.tail_cons, Fin.zero_eta, Fin.mk_one,
+        Fin.reduceFinMk]
+      ring
+  obtain ⟨l₁, l₂, hl, hrel⟩ :=
+    grad_pair_dependent hs hY0 hqY hEE (xs 0 1) (xs 0 2) (hx 0 1) (hx 0 2)
+  have hcub (a : Fin 3) (x : Fin 3 → F) :
+      l₁ * (quadForm (Q 0) x * linE (gradLin (Q 1) a) x -
+          quadForm (Q 1) x * linE (gradLin (Q 0) a) x) +
+        l₂ * (quadForm (Q 0) x * linE (gradLin (Q 2) a) x -
+          quadForm (Q 2) x * linE (gradLin (Q 0) a) x) = 0 := by
+    have hc0 := cubic_form_zero hm (Isp_le_V0 hI) h0
+      (l₁ • commCoeff (Q 0) (Q 1) a + l₂ • commCoeff (Q 0) (Q 2) a) (fun t => by
+        rw [eval_toP10_comb, eval_commCoeff, eval_commCoeff]
+        have := congrFun (congrFun hrel a) t
+        simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul, Pi.zero_apply, hgrad] at this
+        linear_combination this)
+    have := eval_toP10_comb l₁ l₂ (commCoeff (Q 0) (Q 1) a) (commCoeff (Q 0) (Q 2) a) x
+    rw [hc0, eval_toP10_zero, eval_commCoeff, eval_commCoeff] at this
+    linear_combination -this
+  refine quad_triple_false hTwo hQ (α := l₁) (β := l₂) (γ := 0)
+    (by rcases hl with h | h <;> tauto) (fun x v => ?_)
+  rw [quadComm_eq, quadComm_eq, Fin.sum_univ_three, Fin.sum_univ_three]
+  linear_combination v 0 * hcub 0 x + v 1 * hcub 1 x + v 2 * hcub 2 x
+
+/-- §3.1 of `chatgpt-c16.md` (`2 ≠ 0`): in profile C16, `B = 3` is impossible. -/
+theorem c16_B_ne_three (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) ≠ 0) (hg : g M = 0)
+    (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3) : bE M ≠ 3 := by
+  classical
+  intro hB
+  obtain ⟨l, hgood, hI1, -, -, hEE, hqY, hYl, -, -⟩ := c16_B3_branch hm hs hTwo hg hd hn hsv hB
+  have hY0 : ∀ i : Fin 2, ∀ h : H M, onSet (Yset M) (uOnH M (direction i) h) = 0 := by
+    have hz : finrank F (LinearMap.range ((onSet (Yset M)).comp (uOnH M l))) = 0 := by
+      have : LinearMap.range ((onSet (Yset M)).comp (uOnH M l)) = ⊥ := by
+        rw [LinearMap.range_eq_bot]
+        ext h
+        exact congrFun (hYl h) _
+      rw [this, finrank_bot]
+    intro i h
+    have hi := (hgood.2.2 i).trans hz.le
+    have hbot := LinearMap.range_eq_bot.mp
+      (Submodule.finrank_eq_zero.mp (Nat.le_zero.mp hi))
+    exact LinearMap.congr_fun hbot h
+  have : Nontrivial (Isp M) := Module.nontrivial_of_finrank_pos (R := F) (by rw [hI1]; norm_num)
+  obtain ⟨⟨h₀, hI⟩, hne⟩ := exists_ne (0 : Isp M)
+  have h0 : h₀ ≠ 0 := fun h => hne (Subtype.ext h)
+  let φ : (Fin 6 → F) →ₗ[F] V := (psi M).comp (quadP hI)
+  have hrange : finrank F (LinearMap.range φ) ≤ 3 := by
+    rw [← hB]
+    exact Submodule.finrank_mono (LinearMap.range_comp_le_range _ _)
+  have hker : 3 ≤ finrank F (LinearMap.ker φ) := by
+    have := LinearMap.finrank_range_add_finrank_ker φ
+    rw [Module.finrank_fin_fun] at this
+    omega
+  let b := Module.finBasis F (LinearMap.ker φ)
+  let Q : Fin 3 → Fin 6 → F := fun i => (b (Fin.castLE hker i) : Fin 6 → F)
+  have hQ : LinearIndependent F Q := by
+    have h1 := (b.linearIndependent.comp _ (Fin.castLE_injective hker)).map'
+      (LinearMap.ker φ).subtype (Submodule.ker_subtype _)
+    exact h1
+  have hE : ∀ i, psi M (quadP hI (Q i)) = 0 := fun i => by
+    have h2 := (b (Fin.castLE hker i)).2
+    rw [LinearMap.mem_ker] at h2
+    exact h2
+  exact koszul_false hm hs hTwo hY0 hqY hEE hI h0 hQ hE
+
+end Koszul
+
 end YangBounds.Slope.Brent
 
 open YangBounds.Slope.Brent in
@@ -3398,6 +3559,8 @@ open YangBounds.Slope.Brent in
 #print axioms YangBounds.Slope.Brent.grad_pair_dependent
 #print axioms YangBounds.Slope.Brent.quad_gradient
 #print axioms YangBounds.Slope.Brent.quad_triple_false
+#print axioms YangBounds.Slope.Brent.koszul_false
+#print axioms YangBounds.Slope.Brent.c16_B_ne_three
 #print axioms YangBounds.Slope.Brent.pencil_minor
 #print axioms YangBounds.Slope.Brent.pencil_kernel_all
 #print axioms YangBounds.Slope.Brent.c16_B_ne_four
