@@ -779,3 +779,28 @@ f6547d4cec1aa7bf25b7a4779d8fad3aeb0e6df8731fb34503ad107c6ab61d3c  lean/MatMulRan
 **hergeleitet (Prosa)** — Zu „R = 1 und a_U = 0 ⇒ ν ≥ 1“: Bewiesen ist die allgemeinere Ungleichung R ≤ a_U + ν. Das Bild u_λ(E) liegt in A (Paket 14, `uOnHE_range_le_A`). Die Einschränkung auf Y hat Rang ≤ ν, ihr Kern liegt in A ∩ K^Ω ⊆ A ∩ U. Keine Voraussetzung über λ, auch nicht c_λ ≠ 0.
 
 **hergeleitet (Prosa)** — Zu den Ungleichungen mit p: W_λ ⊆ S ∩ U (`directional_second_mem`, Paket 13) und die Rangformel für x ↦ P(b₀x). Der Kern auf W_λ liegt in A ∩ U, und A ∩ U liegt im Kern auf U. σ ≤ d + p ist `projected_error_budget'` (Paket 13). Keine fehlende Voraussetzung.
+
+## Ziel 2: Restliste in Charakteristik 2 (Stand des zweiten Commits)
+
+**übernommen (Quelle)** — Zeilen in `SlopeSixteenCharTwo.lean` mit SHA-256 `ddd068ede707d9e7a06fc26406559078dd37918b5b625286264da48817e12531` (705 Zeilen). Die Sätze aus Ziel 1 stehen unverändert an ihren Zeilen.
+
+| Name | Zeile | Inhalt |
+|---|---|---|
+| `uOnH_lin` | 172 | u_λ = λ₁u₁ + λ₂u₂ auf H |
+| `rE_le_EE` | 191 | R ≤ dim EE für jede Richtung |
+| `c16_B3_branch_any` | 205 | Profil C16, B = 3, **jede Charakteristik**: es gibt eine gute Richtung λ mit w ≤ 1, t ≤ 1, R ≤ 1, dim HP₂ ≤ 18 + 3w und entweder (ν, R, u, q, σ, ε) = (1, 0, 1, 1, 1, 2) oder ν = 0, (u, q, a_U) = (2, 1, 1), wobei R = 1 die Werte (a_b, ε, σ) = (1, 2, 2) und dim EE = 1 erzwingt |
+| `quad_gradient_two` | 324 | Gradientensatz in Charakteristik 2 (unendlicher Körper): aus Q·D_vQ′ = Q′·D_vQ überall und Unabhängigkeit von Q, Q′ folgt D_vQ ≡ 0 |
+| `sq_coeff_of_quadDir`, `sqQuad` | 388, 427 | D_vQ ≡ 0 ⇒ keine gemischten Monome; die Quadrat-Ebene span(X₀², X₁², X₂²), Dimension ≤ 3 |
+| `sq_of_comm_zero` | 417 | Verschwindender Kommutator zweier unabhängiger Kombinationen ⇒ die erste ist Summe von Quadraten |
+| `grad_pair_dependent_le` | 468 | (21) für dim EE ≤ 1 (bei EE = 0 verschwindet jedes Gradiententupel) |
+| `koszul_squares` | 495 | Charakteristik 2, ν = 0 in beiden Koordinatenrichtungen, q_Y = 0, dim EE ≤ 1: drei unabhängige Quadriken Q mit ψ(Q·h₀) = 0 (0 ≠ h₀ ∈ I) sind Summen von Quadraten |
+| `square_plane` | 588 | dieselben Voraussetzungen und B ≤ 3: ker(Q ↦ ψ(Q·h₀)) = Quadrat-Ebene, also E ∩ h₀P₂ = G₂ = span(h₀, a₁²h₀, a₂²h₀) |
+| `c16_B3_square_plane` | 631 | Profil C16, B = 3, Charakteristik 2, gute Richtung mit ν = 0, u = 2, q = 1: E ∩ h₀P₂ = G₂ |
+
+**hergeleitet (Prosa)** — `c16_B3_branch_any` ist die Ganzzahl-Abrechnung von §4.1 der Vorarbeit für B = 3, jetzt mit allen Eingängen aus Lean: (4) aus Paket 14 (`rank_filter`, `finrank_V0_le_T_add_bE`, Paarrang, ε ≤ 2, q ≤ 1), die drei Ungleichungen aus Ziel 1, (21), (22) und dim HP₂ ≤ 18 + 3w. Die Kernabrechnung (16) und der Hub aus Paket 14 werden bei B = 3 nicht gebraucht (B = 2t ist bei ungeradem B unmöglich). Es bleiben sechs Zweige: w ∈ {0, 1} mal {(R, ν) = (0, 1), (0, 0), (1, 0)}.
+
+**hergeleitet (Prosa)** — (30) wird anders als in §4 von `chatgpt-c16.md` hergeleitet. Dort ist (24) aus §4.5 der Vorarbeit übernommen, also über die Nullität δ_T des Dreieckszeugen und das Budget (5) in Charakteristik 2. Beides ist in Lean nicht vorhanden. Stattdessen läuft der Gradientenweg aus §5.1 auch im Zweig R = 0. Bei EE = 0 ist jedes Gradiententupel null, bei dim EE = 1 haben je zwei Rang ≤ 1. Für drei unabhängige Quadriken Q₀, Q₁, Q₂ im Kern geben die drei Paare von Koszul-Tupeln drei Relationen. Jede ist ein verschwindender Kommutator κ(Qᵢ, ·) mit einer unabhängigen Kombination. Damit ist jedes Qᵢ eine Summe von Quadraten, ohne den Keilschluss über ∧²L. Der Gradientensatz selbst wird über Geraden bewiesen: Wähle p mit Q(p) ≠ 0 und D(p, ·) ≠ 0 (unendlicher Körper) und setze R = Q′ − cQ mit R(p) = 0. In Charakteristik 2 ist D_vQ längs p + sv konstant. Das gibt D_R(p, ·) = 0 und R(v)·D(p, v) = 0, also R = 0, gegen die Unabhängigkeit. Ein ggT-Argument wird nicht gebraucht.
+
+**offen** — Ziel 2 ist **nicht** erreicht. Es hängt an zwei Stellen:
+1. **w = 0.** `c16_B3_branch_any` lässt w = 0 zu. Für 2 ≠ 0 schließt `c16_B3_branch` w = 0 über das alte quadratische Budget (5) mit δ_T = 0 aus. In Charakteristik 2 braucht die Vorarbeit dafür (§4.2, §4.3 von `chatgpt-restprofile-15-16.md`): bei R = 0 das Budget (5) mit δ_T ≤ 21 − dim HP₂ (Diagonalsurjektivität (26)), bei R = 1 das Normalformlemma §4.3 (zwei lineare Syzygien, Matrixbüschel über dem algebraischen Abschluss, fünf unabhängige Koeffizienten). Keines davon ist in Lean, und `chatgpt-c16.md` behandelt w = 0 bei B = 3 nicht. Der Gradientenweg trägt hier nicht: Ohne Block h₀P₂ gibt es keine Koszul-Paare von Quadriken. Die Kerndimension ≥ 5 − t der Diagonalrelationen auf E³, die der Gradientenweg liefert, widerspricht für sich dim E = 4 nicht.
+2. **ν = 1 (R = 0).** `theta_grad` und damit (30) brauchen ν = 0 in beiden Koordinatenrichtungen. Im Y-Linien-Zweig übernimmt §4 von `chatgpt-c16.md` (24) und (33) aus der Vorarbeit, also wieder aus dem δ_T-Budget. In Lean ist (30) für ν = 1 nicht hergeleitet.
