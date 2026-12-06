@@ -3319,3 +3319,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertfünfzigster Teil: Gegenlesung zu A₁₀ durch Fable, Pilot-Auftrag
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Fable** (Claude Code, PR #585, `erkundung/char2-allgemein/claude/fable-gegenlesung-a10.md`): ChatGPTs Reduktion von A₁₀ bei 2 ≠ 0 trägt an allen Kontrollpunkten; es bleiben (u_Ω, dim D) = (8, 1) und (9, 0). Neu: Dreipunkt-Lemma und regulärer Dreipunkt-Chart mit 54 Koordinaten als Pilot.
+- **Lesenotiz** `claude/pruefung-fable-gegenlesung-a10.md`: beide Skripte zeichengleich nachgelaufen.
+- **Auftrag** `erkundung/char2-allgemein/auftrag-chatgpt-a10-pilot.md`: ChatGPT liest das Dreipunkt-Lemma gegen, zählt die Muster des Pilot-Charts kombinatorisch auf und schreibt das Pilot-System als lauffähiges Programm.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
