@@ -3089,3 +3089,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundvierzigster Teil: Abgleich von Paket 17 durch ChatGPT, C16-Gegenlesung durch Claude Code
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgleich Paket 17** (ChatGPT): `erkundung/steigung-150-31/quadratisch/chatgpt-abgleich-paket-17.md`. Hauptaussage, Voraussetzungen und Bericht nach ChatGPT übereinstimmend; Definitionen und Satz-für-Satz mit Abweichungen der Darstellung (κ als Bilddimension, Q19 nur äußere Ungleichung, linear fortgesetzte Paarinverse). Importierte Defekt-Definitionen früherer Pakete nicht in der Leseliste. Lesenotiz mit Handrechnung der Eliminationen: `pruefung-chatgpt-abgleich-paket-17.md`.
+- **Gegenlesung der C16-Prosa in Charakteristik 2** (Claude Code, zweite Sitzung, PR #561, `erkundung/char2-allgemein/gegenlesung-c16-char2-claude.md`): kein Rechenfehler gefunden; Kontrollpunkt 4 (Normalformlemma, Übergang zum algebraischen Abschluss) und 7 (Lean-Liste) tragen mit Korrektur. Offen: ob der Lean-Satz zur kubischen Unabhängigkeit Vektoren aus I verlangt (Zweig w = 0). Nach Lesung des Chats gilt `sq_minors_independent` in `SlopeSixteen.lean` Z. 514 für die Koordinatenrichtungen, wie Claude Code vermutet; die kubische Frage ist für den Lean-Auftrag mitzunehmen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
