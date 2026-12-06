@@ -1065,6 +1065,30 @@ theorem c16_R0_nu0_false (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
     exact this.trans finrank_sqQuad_le
   omega
 
+/-- The branch list of `B = 3` in characteristic 2, sharpened by `c16_R0_nu0_false`: if
+`w = dim I = 1`, the good direction of `c16_B3_branch_any` is in the `Y`-line branch
+(`ν = 1`, `R = 0`) or in the branch `ν = 0`, `R = 1`. -/
+theorem c16_B3_branch_two (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hg : g M = 0) (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3) (hB : bE M = 3)
+    (hw : finrank F (Isp M) = 1) :
+    ∃ l : Fin 2 → F, GoodDirection M l ∧ finrank F (Tsp M) ≤ 1 ∧
+      finrank F (HP2 M) ≤ 21 ∧
+      ((nuL M l = 1 ∧ rE M l = 0 ∧ uDim M = 1 ∧ qDim M = 1 ∧ sigL M l = 1 ∧ epsL M l = 2) ∨
+       (nuL M l = 0 ∧ rE M l = 1 ∧ uDim M = 2 ∧ qDim M = 1 ∧ aU M = 1 ∧ aB M = 1 ∧
+         epsL M l = 2 ∧ sigL M l = 2 ∧ finrank F (EE M) = 1)) := by
+  obtain ⟨l, hgood, -, hT, hR1, hHP, hbr⟩ := c16_B3_branch_any hm hs hg hd hn hsv hB
+  refine ⟨l, hgood, hT, by omega, ?_⟩
+  rcases hbr with h1 | ⟨hν, hu, hq, haU, hR⟩
+  · exact Or.inl h1
+  · right
+    obtain ⟨h₀, hI, h0⟩ : ∃ h₀ ∈ Isp M, h₀ ≠ 0 :=
+      Submodule.exists_mem_ne_zero_of_ne_bot (fun hb => by rw [hb, finrank_bot] at hw; omega)
+    rcases Nat.lt_or_ge (rE M l) 1 with h | h
+    · exact (c16_R0_nu0_false hm hs hTwo hg hd hB hgood hν hu hq (by omega) hI h0).elim
+    · have hr : rE M l = 1 := by omega
+      obtain ⟨h1, h2, h3, h4⟩ := hR hr
+      exact ⟨hν, hr, hu, hq, haU, h1, h2, h3, h4⟩
+
 end BranchRZero
 
 end YangBounds.Slope.Brent
@@ -1115,3 +1139,5 @@ open YangBounds.Slope.Brent in
 #print axioms f_zero_of_sq_span
 open YangBounds.Slope.Brent in
 #print axioms c16_R0_nu0_false
+open YangBounds.Slope.Brent in
+#print axioms c16_B3_branch_two

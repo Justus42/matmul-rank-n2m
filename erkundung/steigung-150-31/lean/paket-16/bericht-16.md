@@ -804,3 +804,81 @@ f6547d4cec1aa7bf25b7a4779d8fad3aeb0e6df8731fb34503ad107c6ab61d3c  lean/MatMulRan
 **offen** — Ziel 2 ist **nicht** erreicht. Es hängt an zwei Stellen:
 1. **w = 0.** `c16_B3_branch_any` lässt w = 0 zu. Für 2 ≠ 0 schließt `c16_B3_branch` w = 0 über das alte quadratische Budget (5) mit δ_T = 0 aus. In Charakteristik 2 braucht die Vorarbeit dafür (§4.2, §4.3 von `chatgpt-restprofile-15-16.md`): bei R = 0 das Budget (5) mit δ_T ≤ 21 − dim HP₂ (Diagonalsurjektivität (26)), bei R = 1 das Normalformlemma §4.3 (zwei lineare Syzygien, Matrixbüschel über dem algebraischen Abschluss, fünf unabhängige Koeffizienten). Keines davon ist in Lean, und `chatgpt-c16.md` behandelt w = 0 bei B = 3 nicht. Der Gradientenweg trägt hier nicht: Ohne Block h₀P₂ gibt es keine Koszul-Paare von Quadriken. Die Kerndimension ≥ 5 − t der Diagonalrelationen auf E³, die der Gradientenweg liefert, widerspricht für sich dim E = 4 nicht.
 2. **ν = 1 (R = 0).** `theta_grad` und damit (30) brauchen ν = 0 in beiden Koordinatenrichtungen. Im Y-Linien-Zweig übernimmt §4 von `chatgpt-c16.md` (24) und (33) aus der Vorarbeit, also wieder aus dem δ_T-Budget. In Lean ist (30) für ν = 1 nicht hergeleitet.
+
+## Ziel 3: §4, w = 1, B = 3, R = 0 (Stand des dritten und vierten Commits)
+
+**übernommen (Quelle)** — Zeilen in `SlopeSixteenCharTwo.lean` mit SHA-256 `8b4b2ffc1683ef242c83e49b69fe30a6a8e9b64eb0a6f1a1ee888c3bf1d44eda` (1143 Zeilen). Die Sätze aus Ziel 1 und Ziel 2 stehen unverändert an ihren Zeilen. Die neuen Sätze liegen im Abschnitt `BranchRZero`.
+
+| Name | Zeile | Inhalt |
+|---|---|---|
+| `Y_zero_of_good` | 677 | gute Richtung mit ν = 0 ⇒ u_i hat für beide Koordinatenrichtungen keinen Y-Anteil |
+| `quadP_single` | 699 | Q·h₀ für ein Einheitsmonom ist das Gewicht mal h₀ |
+| `c16_R0_first_errors` | 707 | (25) und §4.1, erster Satz, Charakteristik 2, ν = 0, R = 0: ψ(a_i h₀) = −c_i h₀, u_i(a_i h₀) = 0, c_i²h₀ ∈ U, also U = span(c₁²h₀, c₂²h₀) |
+| `uOnH_liftH_comm` | 793 | (4) auf Hebungen, jede Charakteristik: u_λ(ℓ_μh) + ℓ_λu_μ(h) = u_μ(ℓ_λh) + ℓ_μu_λ(h) für h ∈ V₀ |
+| `f_zero_of_sq_span` | 809 | §4.1, letzter Satz (L2 mit Form (9), Charakteristik 2): U = span(c₁²h, c₂²h), f, a₁f, a₂f ∈ U ⇒ f = 0 |
+| `c16_R0_nu0_false` | 913 | **eigener Satz:** Profil C16, B = 3, Charakteristik 2, gute Richtung mit ν = 0, R = 0, u = 2, q = 1, 0 ≠ h₀ ∈ I: `False` |
+| `c16_B3_branch_two` | 1071 | Restliste in Charakteristik 2 für w = 1: es bleiben nur (ν, R) = (1, 0) mit (u, q, σ, ε) = (1, 1, 1, 2) und (ν, R) = (0, 1) mit (u, q, a_U, a_b, ε, σ) = (2, 1, 1, 1, 2, 2), dim EE = 1; dazu t ≤ 1 und dim HP₂ ≤ 21 |
+
+**hergeleitet (Prosa)** — Damit gilt in Lean: **B = 3 fällt in Charakteristik 2 im Zweig w = 1, R = 0, ν = 0.** Der Weg folgt §4 und §4.1 von `chatgpt-c16.md`, mit drei Abweichungen:
+1. (24) ist nicht übernommen. Es kommt aus `c16_B3_square_plane` (Ziel 2, Gradientenweg). Aus E ∩ h₀P₂ = G₂ folgen ψ(h₀) = ψ(a_i²h₀) = 0. u_i(E) = 0 folgt aus R = 0 und der zweiten Klausel von `GoodDirection`.
+2. Die Koordinaten werden nicht gewechselt. Gerechnet wird in den Koordinatenrichtungen. `GoodDirection` liefert dafür alles Nötige: R und ν der Koordinaten sind höchstens die der guten Richtung. L2 in der Fassung `support_line_ratio` braucht c_i ≠ 0 auf Ω nicht. Punkte mit c₁ = 0 werden getrennt behandelt (bei β ≠ 0 ist dort auch c₂ = 0, bei β = 0 tauschen die Rollen von λ und μ).
+3. Der Schluss §4.3 läuft ohne (28). Bei ν = 0 liegt jeder erste Fehler in U ⊆ K^Ω. Darum gelten (25) und (26) global, nicht nur auf Ω. Nach f = 0 verschwinden u₁, u₂ auf allen sechs Monomen von h₀P₂, also auch u_λ = λ₁u₁ + λ₂u₂ (`uOnH_lin`). Für die gute Richtung λ ist dann w_λ = −c_λψ auf h₀P₂ mit Bild in U, also Rang ≤ 2. Weil c_λ ≠ 0 auf Ω und ψ auf Ω getragen ist, hat q ↦ c_λψ(Q·h₀) denselben Kern wie ψ, also die Quadrat-Ebene mit Dimension ≤ 3. Der Rang ist damit ≥ 3. Widerspruch. Die Unabhängigkeit der drei Vektoren in (28) (K35a) wird so nicht gebraucht.
+
+**hergeleitet (Prosa)** — Kein Prosaschritt von §4.1 und §4.3 hat sich als falsch erwiesen. In Charakteristik 2 ergibt (25) in Lean w_i(a_ih₀) = c_i·c_i·h₀ ohne Vorzeichen, da e_i = 0.
+
+**offen** — §4.2 (ν = 1, R = 0) ist nicht formalisiert. Es hängt an (24) für ν = 1. `c16_B3_square_plane` braucht ν = 0 in beiden Koordinatenrichtungen, weil `theta_grad` (Paket 15) nur dann Θ(j_∇) ∈ U liefert. §4 von `chatgpt-c16.md` übernimmt (24) und die Y-Bedingung (33) für ν = 1 aus §4.5 der Vorarbeit, also aus dem δ_T-Budget. Das steht weder in Lean noch in `chatgpt-c16.md`. Nach der Prosa folgen aus (24) für ν = 1 dann (25)–(27) und f = 0 wie bei ν = 0. Das ist in Lean nicht geprüft. Für den Schluss braucht man dann statt U ⊆ K^Ω die Abrechnung „Rang des zweiten Fehlers ≤ dim U + ν = 2“ aus §4.3.
+
+## Ziel 4: §5, w = 1, B = 3, R = 1
+
+**offen** — Nicht formalisiert. Vorhanden ist (30) für diesen Zweig (`c16_B3_square_plane` gilt für ν = 0 unabhängig von R). Es hängt an einer Stelle vor §5.2: Die Paragraphen §5.2 („für unendlich viele Richtungen ist u_λ(h) ein nichtnulliges Vielfaches von f₀“, „zwei unabhängige gute Richtungen“) und §5.4 (Ratio-Invarianz (10) von D = U + b₀U unter r_c = c₂/c₁) brauchen die Werte ν = 0, R = 1, B + R = 4 für mindestens zwei unabhängige Richtungen gleichzeitig. In Lean sind sie nur für die eine gute Richtung aus `c16_B3_branch_any` bekannt. Für B = 4 lieferte `c16_B4_hypotheses` sie für jede Richtung mit c_λ ≠ 0, weil B = 4 sie erzwingt. Bei B = 3 kann eine andere Richtung in einem anderen Zweig liegen. `c16_R0_nu0_false` schließt (ν, R) = (0, 0) nur für Richtungen aus, die `GoodDirection` erfüllen. Es fehlt ein Lemma der Art „im Zweig R = 1 haben alle Richtungen (1, t) bis auf endlich viele ν = 0 und R = 1“ (Halbstetigkeit der Ränge). Danach wären `pair_saturation`, `ratio_invariant`, `support_W`, `card_pairs_le`, `support_line_ratio` und `support_two_lines` aus `SlopeSixteen.lean` für §5.4 verwendbar. §5.3 bis zu f₁₂ = 0 ginge mit `uOnH_liftH_comm` und `f_zero_of_sq_span` wie in Ziel 3, wenn u_i(h₀) = 0 gilt. §5.2 braucht zusätzlich die Faserlage von f₀ und L1.
+
+## Ziel 5: Hauptsatz ohne Charakteristik-Annahme
+
+**offen** — Nicht erreicht. Es fehlen in Charakteristik 2 bei B = 3 noch: w = 0 (beide R, siehe Ziel 2), w = 1 mit (ν, R) = (1, 0) (Ziel 3) und w = 1 mit (ν, R) = (0, 1) (Ziel 4). Deshalb gibt es keine neue Challenge, keine neue Solution und keinen Aussagen-Abgleich. Die vorhandenen Dateien mit `(2 : K) ≠ 0` sind unverändert.
+
+## Build, Axiome, Probe (Charakteristik 2)
+
+**übernommen (Quelle)** — Kopiert wurden wie in Paket 15 die 17 Abhängigkeiten und `SlopeSixteen.lean` nach `lean/YangBounds/` (Kopierliste wie im Abschnitt „Build, Axiome, Probe (Ende des dritten Blocks)“), dazu `SlopeSixteenCharTwo.lean`. Während der Arbeit lief `lake env lean YangBounds/SlopeSixteenCharTwo.lean` (je etwa 15 s). Abschluss:
+
+| Befehl (in `lean/`) | Exitcode | Dauer |
+|---|---|---|
+| `timeout 1700 lake build YangBounds.SlopeSixteenCharTwo` (vorher `.lake/build/{lib/lean,ir}/YangBounds/SlopeSixteenCharTwo.*` gelöscht) | 0 | unter 1 min, davon `Built YangBounds.SlopeSixteenCharTwo (14s)` |
+| `lake env lean <Probe>/Char2Check.lean` | 0 | unter 30 s |
+
+Schluss der Bau-Ausgabe:
+
+```
+info: YangBounds/SlopeSixteenCharTwo.lean:1135:0: 'YangBounds.Slope.Brent.c16_R0_first_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteenCharTwo.lean:1137:0: 'YangBounds.Slope.Brent.uOnH_liftH_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteenCharTwo.lean:1139:0: 'YangBounds.Slope.Brent.f_zero_of_sq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteenCharTwo.lean:1141:0: 'YangBounds.Slope.Brent.c16_R0_nu0_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteenCharTwo.lean:1143:0: 'YangBounds.Slope.Brent.c16_B3_branch_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5391 jobs).
+```
+
+**übernommen (Quelle)** — Warnungen und Axiome:
+- Die Bau-Ausgabe enthält keine Warnung zu `SlopeSixteenCharTwo.lean`.
+- Die Datei hat 24 Zeilen mit `depends on axioms`, alle mit genau `[propext, Classical.choice, Quot.sound]`. Darunter sind alle Hauptsätze der Ziele 1 bis 3.
+- `grep -nE "sorry|admit|native_decide|^axiom|opaque"` auf die Datei: Exitcode 1, keine Treffer.
+
+**übernommen (Quelle)** — Probe über `ZMod 2`. Die Datei lag außerhalb des Repos (Notizordner der Sitzung) und wurde mit `lake env lean` aus `lean/` übersetzt. Inhalt:
+- `import YangBounds.SlopeSixteenCharTwo`, `import Mathlib.Algebra.Field.ZMod`;
+- `example : (2 : RatFunc (ZMod 2)) = 0`, bewiesen über `RatFunc.C` und `map_ofNat`, also ist die Voraussetzung `hTwo` der neuen Sätze über `ZMod 2` erfüllbar;
+- `#check` für `c16_R0_nu0_false (ZMod 2)`, `c16_B3_branch_two (ZMod 2)`, `c16_B3_square_plane (ZMod 2)`, `c16_B3_branch_any (ZMod 2)`.
+
+Exitcode 0, 83 Ausgabezeilen ohne `error` und ohne `warning`. SHA-256 der Probe: `d9ae4b565beddf85b5cb71447c9a737227c6692bbf6c06145bb933d95f7660d9`.
+
+## Prüfsummen (SHA-256, Charakteristik 2)
+
+```
+8b4b2ffc1683ef242c83e49b69fe30a6a8e9b64eb0a6f1a1ee888c3bf1d44eda  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwo.lean
+938d3004289e91b06d812da8236bbb65033e4a48035a030f8d070d2126cc5c73  erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean
+```
+
+## Aufräumen (Charakteristik 2)
+
+**übernommen (Quelle)** — Die 19 Kopien unter `lean/YangBounds/` wurden mit `cmp` gegen ihre Quellen geprüft (alle gleich) und gelöscht. `git status` zeigt unter `lean/` keine Änderung.
+
+## Verbrauch (Charakteristik 2)
+
+**übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Ein Block ab 14:04 UTC, Abschluss vor 14:35 UTC. Kein Lean-Lauf dauerte länger als 30 Minuten.
