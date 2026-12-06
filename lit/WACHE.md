@@ -1413,3 +1413,82 @@ solven-eu/matmulcatalog: ebenso geholt. Drei neue Commits, alle github-actions[b
 - `curl -s https://fmm.univ-lille.fr/2x3x7.html` → 200, 8754 Byte, `Last-Modified: Fri, 29 May 2026 18:30:16 GMT`, unverändert.
 - `curl -s https://fmm.univ-lille.fr/2x3x8.html` → 200, 4583 Byte, `Last-Modified: Fri, 29 May 2026 18:30:30 GMT`, unverändert.
 - `curl -s https://fmm.univ-lille.fr/2x3x12.html` → 200, 4215 Byte, `Last-Modified: Fri, 29 May 2026 18:30:59 GMT`, unverändert.
+
+**5. Register Palomar** (19:09 bis 19:10 UTC)
+
+- `curl -sS https://palomar-registry.org/` → 200, 6683 Byte.
+- `curl -sS https://www.palomar-registry.org/` → `000`, „curl: (56) CONNECT tunnel failed, response 403“. Weiter gesperrt, kein Umweg.
+- Gesamtes Register über `https://data.palomar-registry.org/api/v1/results` ohne Filter, weiter mit `?cursor=<next>` bis kein `next` mehr kam: 89 Seiten, alle 200, 2202 Einträge, alle IDs verschieden, `totals` `{"results": 2202, "projects": 1670}`, `revision` 2126, `dropped` leer (S12-LW: 1815, `revision` 1703).
+- Mit `published_at` nach dem neuesten Eintrag aus S12-LW (PALOMAR-2026-11-30-000046, 14:12:32Z): 406 Einträge.
+- Über alle 2202 Einträge (ganzer JSON-Datensatz je Eintrag), ohne Groß-/Kleinschreibung, dasselbe Fachmuster wie in S12-LW (`matrix multiplication|matrix-multiplication|matmul|tensor rank|bilinear (algorithm|complexity)|multiplication tensor|strassen|hopcroft|border rank|\(n, ?2, ?m\)|⟨n, ?2, ?m⟩|⟨3, ?2, ?m⟩|\(3, ?2, ?m\)|<3, ?2, ?m>|⟨4, ?2, ?m⟩|5k ?\+ ?[23]|24k|3x2x|2x3x|3×2×|2×3×`): 19 Treffer, davon 16 wie in S12-LW und drei neu:
+  - PALOMAR-2026-12-03-000032 (09:15:06Z) „The tensor rank of 3x2x8 matrix multiplication is 40 over every field“ und PALOMAR-2026-12-03-000060 (13:01:38Z) „A lower bound 24k+16 for the tensor rank of 3x2x(5k+3) matrix multiplication over every field“: beide mit `source.repository` = `Justus42/matmul-rank-n2m`, Commit `f67037ce`, also Einträge zu diesem Repo. Keine Steigung über 24/5.
+  - PALOMAR-2026-12-04-000034 (09:15:00Z) „Zero-Mathlib Lean 4.35.0 Formalization of Blaser's 5/2 m^2 - 3m Matrix-Multiplication Rank Bound, Strassen-Winograd Rank 7, …“ (fremdes Repo `0thernes/coded-pir-mlwe-complexity-lab`): Zusammenfassung gelesen; quadratische Formate ⟨m,m,m⟩, ⟨2,2,2⟩ und Substitutionsschranken 2m² − m. Nichts zu ⟨n,2,m⟩.
+- Muster zur Zusatzfrage über alle 2202 Einträge: `402 ?/ ?83|402 ?\\?cdot ?m|402\s*\*\s*m|slope_402|24/5|4\.8\b|606 ?/ ?125|150 ?/ ?31|rank_three_two_slope|asymptotic (lower )?bound.*\(?3, ?2`. Treffer nur über „4.8“ in Satznummern fachfremder Einträge (2026-11-29-000143, 2026-11-28-000066, 2026-11-22-000002, 2026-11-17-000005, 2026-10-19-000003, 2026-10-14-000005; Fundstellen gelesen, etwa „Lemma 4.8“, „Remark 4.8“). Nichts zu ⟨n,2,m⟩.
+- Such-Schnittstelle `?q=<q>` (alle 200, Zahl der gelieferten Einträge): `matrix multiplication` 23, `tensor rank` 22 (neu gegenüber S12-LW jeweils nur die drei oben und 2026-12-02-000005, „Determine A217990(20) …“, Boolesche Matrixpotenzen, fachfremd), `MatMulRank` 5, `Justus42` 5, `Hopcroft Kerr` 5 (jeweils die fünf Einträge zu diesem Repo), `3x2xm` 0, `402/83` 0, `lower bound slope` 4 (2026-12-06-000012 Sendov, 2026-12-04-000012 und 2026-12-03-000105 Mischnetze, 2026-11-29-000083 Beatty-Folgen; fachfremd), `24/5` 25 mit weiterer Seite (unscharfe Volltextsuche; nicht einzeln gelesen, die Musterprüfung über alle Einträge oben deckt sie ab).
+- `curl -sS https://data.palomar-registry.org/recent.json` → 200, 522287 Byte; neuester Eintrag PALOMAR-2026-12-06-000061 (18:32:57Z).
+- Kein Aufruf von submit.palomar-registry.org, kein Formular.
+
+**6. Weitere Quellen** (19:10 bis 19:13 UTC)
+
+- Zenodo-API `https://zenodo.org/api/records?q=<q>&sort=newest&size=<n>` (alle 200; ohne Schlüssel höchstens 25 je Seite, eine Anfrage mit `size=100` → 400):
+  - `"matrix multiplication" AND rank` (6) → 156, neueste 24808628, 24798718, 24776315, 24658627, 24631521, 24539185.
+  - `"tensor rank" AND "lower bound"` (6) → 41, neueste 24699561, 24658627, 22919848, 24902423, 24877807, 24866756.
+  - `"3x2x" OR "2x3x" OR "<3,2,m>" OR "(3,2,m)"` (6) → 143, die gelieferten sechs fachfremd (Bauwesen, Landwirtschaft, Geodaten, Folgen).
+  - `"Hopcroft" AND "Kerr"` (6) → 3: 13268071 und 3342161 (Meeresbiologie), 21895176 („The Exact F2-Rank of 2x3 by 3x4 Matrix Multiplication“, 11.08.2026, vor dem Stichtag, nur ⟨2,3,4⟩ über F₂).
+  - Alle Datensätze seit dem Stichtag zu drei Anfragen vollständig seitenweise geholt: `"matrix multiplication" AND created:[2026-11-30T15:00:00 TO *]` (106), `"tensor rank" AND created:[…]` (64), `"bilinear" AND "rank" AND created:[…]` (76); zusammen 151 verschiedene Datensätze. Ganze Metadaten je Datensatz durchsucht nach `⟨ ?[34n] ?, ?2 ?,|<[34n] ?, ?2 ?,|\([34n] ?, ?2 ?, ?[m0-9]|\b[34n] ?[x×] ?2 ?[x×]|\b2 ?[x×] ?[34n] ?[x×] ?[m0-9]|n2m|Hopcroft|24 ?/ ?5|402 ?/ ?83|24m|slope`. Drei Treffer:
+    - 24732045 (01.12.2026), Stapleton, „Universal Arbitrary-Field Matrix Multiplication Tensor Rank Lower Bounds: R_K(<3,3,m>) >= 6m + 1 and R_K(<n,l,m>) >= (n+l)m + n - 2“. Beschreibung gelesen: Satz A betrifft ⟨3,3,m⟩, Satz B gilt wörtlich nur „for all n >= 4, l >= 3, n-1 <= (l-1)m“. Der Fall l = 2, also ⟨n,2,m⟩, ist ausgeschlossen. Eine Schranke für ⟨3,3,m⟩ gibt keine untere Schranke für ⟨3,2,m⟩. Für die Zusatzfrage ohne Belang. Nicht weiter geprüft.
+    - 24731850 und 24806674: „slope“ in fachfremdem Zusammenhang (Irrfahrten, Billard).
+  - Außerdem Beschreibungen gelesen: 24836644 („Lower bounds of 32 and 39 for binary matrix multiplication“, ⟨3,4,4⟩ und ⟨4,4,4⟩ über F₂), 24874614 (strukturierte Produkte 3×3 und 4×4), 24793763 (strukturierte Matrixmultiplikation), 24829787 (De-Groote-Äquivalenz), 24776315 (⟨3,3,3⟩ mit 25 Termen), 24891762 („AI and Mathematics Research: Monthly Report, November 2026“, Musterprüfung ohne Treffer). Nichts zu ⟨n,2,m⟩.
+- MathOverflow: `curl -s "https://mathoverflow.net/search?q=%22tensor+rank%22+%22matrix+multiplication%22&tab=newest"` → 200. Fragen 518174, 518171, 518080, 492800, 458779, 421890, 151058, wie in S12-LW. `…search?q=%22Hopcroft%22+%22Kerr%22&tab=newest` → 200: 126164, 57725 (Strassen, alt). Nichts Neues.
+- ECCC: `curl -sS https://eccc.weizmann.ac.il/reports/` ohne gesetzten User-Agent → `000`, „curl: (52) Empty reply from server“ (19:11 UTC). Kein Versuch mit anderer Kennung, kein Umweg. ECCC nicht gesichtet.
+- mathnet.ru (keine Pflichtquelle, für die Zusatzfrage versucht): `curl -sS https://www.mathnet.ru/` → 403; `https://www.mathnet.ru/php/search.phtml?…` → 403 (11485 Byte); `https://mathnet.ru/` → 301. Ohne gesetzten User-Agent; kein Versuch mit anderer Kennung, kein Umweg. Nicht gesichtet.
+- Semantic Scholar: `https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.14393/citations?fields=title,externalIds,publicationDate&limit=50` → 200, eine zitierende Arbeit: arXiv:2609.22054, schon bekannt. Dasselbe für arXiv:2609.22054 → 200, keine zitierende Arbeit. Die Stichwortsuche `…/paper/search?query=…` → zweimal 429 (gedrosselt, ohne Schlüssel); nicht gesichtet.
+- hexagonmath.org und cairn-commons.com (im Radar unter `erkundung/radar/` genannt, keine Pflichtquellen): `curl -sS https://hexagonmath.org/search?advanced=1&msc=15A69` und `curl -sS https://cairn-commons.com/problems/matmul-3x3-rank` → `000`, der Proxy der Umgebung lehnt die Verbindung ab (403). Kein Umweg, nicht gesichtet.
+- Allgemeine Websuche (Suchwerkzeug der Sitzung, keine Seite abgerufen), wörtlich: „lower bound tensor rank <3,2,m> matrix multiplication slope better than 24/5“ und „"(n,2,m)" OR "3x2xm" matrix multiplication rank lower bound 2026 new“. Treffer nur arXiv:2609.14393 (Fassungen v1 und aktuell), arXiv:2609.22054, fallnlove/mm325_proof, arXiv:2603.07280, 1206.1530, 1706.04225, 2610.01639, 1804.09124, 1102.0072. Keine Arbeit mit einer Steigung über 24/5 für ⟨3,2,m⟩ oder ⟨n,2,m⟩.
+
+### Zusatzfrage: Steigung über 24/5
+
+**Nicht gefunden.** In den erreichbaren Quellen (arXiv bis zur cs.CC-Liste vom 04.12.2026 und der API, Register Palomar mit 2202 Einträgen, Zenodo seit dem Stichtag, openai/math, FMM-Lille, MathOverflow, Semantic Scholar über Zitate, allgemeine Websuche) nennt keine fremde Arbeit eine untere Schranke für den Rang von ⟨3,2,m⟩ oder ⟨n,2,m⟩, deren Steigung in m über 24/5 liegt, also auch keine mit Steigung von mindestens 402/83 ≈ 4,8434.
+
+Was sich fand, nur zur Einordnung, nicht geprüft:
+
+- Yang, arXiv:2609.14393 v3: ⌈(24m+2)/5⌉ für ⟨3,2,m⟩, Steigung 24/5; (n+2)m + n − 3 für m ≥ n ≥ 4, Steigung n + 2 in m für festes n. Für n = 3 wäre n + 2 = 5, die Formel gilt aber erst ab n ≥ 4 und betrifft ⟨3,2,m⟩ nicht.
+- Tsyganov u. a., arXiv:2609.22054 v1: R(⟨3,2,m⟩) > 24m/5, Steigung 24/5 (Gewinn nur in der Konstante).
+- Zenodo 24732045: (n+l)m + n − 2 nur für l ≥ 3; ⟨n,2,m⟩ ausgeschlossen.
+- Einträge dieses Repos bei Palomar (24k+11, 24k+16, m = 7, 8): Steigung 24/5. Sie sind keine fremden Arbeiten.
+- Die Vorarbeit unter `erkundung/literatur/` nennt weitere ältere Schranken (Ja'Ja'–Takche ⌈105m/23⌉ nur über F₂, Nazarov 2023 mit 4(1 + q⁻³)·m über F_q, Grenzrangschranken um 18m/5), alle unter 24/5. Diese Quellen wurden in dieser Wache nicht selbst nachgesehen.
+
+Für ⟨n,2,m⟩ mit n ≥ 4 ist die Steigung in m schon bei Yang n + 2 > 24/5. Die Zusatzfrage ist hier nach dem Ziel der Stufe gelesen (strengere Lesart wäre: jede Steigung über 24/5 für irgendein n). Für n ≥ 4 ist das bekannt (Yang) und berührt das Ziel der Stufe 13 für ⟨3,2,m⟩ nicht, weil eine Schranke für ⟨n,2,m⟩ mit größerem n keine untere Schranke für ⟨3,2,m⟩ gibt. Den Fall stelle ich dem Orchestrator zur Entscheidung, Abbruchregel 3 sehe ich darin nicht.
+
+### Ergebnis für die Abbruchregel 3
+
+Nicht gefunden: keine neue Fassung von 2609.14393 oder 2609.22054; kein neuer Commit in fallnlove/mm325_proof; in openai/math nur eine fachfremde neue Familie (Nr. 381, vierdimensionale Topologie) und sechs fachfremde neue Verzeichnisse in `preprints/`; keine cs.CC-Arbeit zu ⟨n,2,m⟩ seit S12-LW; kein Registereintrag, kein Zenodo-Datensatz und kein Repo-Commit mit einer Steigung über 24/5 für ⟨3,2,m⟩, und keiner mit einer Steigung von mindestens 402/83. Die neuen Verfahren in dronperminov/FastMatrixMultiplication für ⟨2,3,10⟩, ⟨2,3,11⟩, ⟨2,3,13⟩ haben 5m Produkte. Abbruchregel 3 ist nicht berührt, soweit die erreichbaren Quellen reichen. Den Status setzt der Orchestrator.
+
+### Pflichtpunkte nach Abschnitt 7
+
+- arXiv:2609.14393: Versionsliste direkt gelesen, v3 vom 12.10.2026 bleibt die neueste. arXiv:2609.22054: nur v1 vom 18.09.2026.
+- fallnlove/mm325_proof `759cf4a8`: unverändert.
+- openai/math: neu `231fff3d` (zwei Commits vom 04.12.2026), eine neue Familie in `CONTENTS.md` (Nr. 381), sechs neue Verzeichnisse in `preprints/`, alle fachfremd.
+- cs.CC: Tageslisten vom 01.12. bis 04.12.2026 vollständig nach Titeln gelesen (die neueste Liste ist die vom Freitag, 04.12.2026); nichts zu ⟨n,2,m⟩.
+- Register Palomar: erreichbar (Startseite und Daten), 2202 Einträge durchgesehen; drei neue Fachtreffer, zwei davon Einträge zu diesem Repo, einer zu quadratischen Formaten. www.palomar-registry.org weiter gesperrt.
+- FMM-Lille: Haupttabelle (geändert am 01.12.2026 10:29 GMT, alle ⟨2×3×m⟩ bis m = 32 weiter mit 5m), Seiten 2x3x7, 2x3x8 und 2x3x12 direkt gelesen, unverändert.
+
+### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| arXiv (abs, list, export-API über https) | ja |
+| github.com über git | ja |
+| fmm.univ-lille.fr | ja |
+| palomar-registry.org, data.palomar-registry.org | ja (200) |
+| www.palomar-registry.org | nein: „curl: (56) CONNECT tunnel failed, response 403“ |
+| zenodo.org (API) | ja (ohne Schlüssel höchstens 25 Datensätze je Seite) |
+| mathoverflow.net | ja |
+| api.semanticscholar.org | Zitate ja; Stichwortsuche nein (429, gedrosselt) |
+| eccc.weizmann.ac.il | nein: ohne gesetzten User-Agent `000`, „curl: (52) Empty reply from server“; kein Versuch mit anderer Kennung |
+| www.mathnet.ru | nein: 403 ohne gesetzten User-Agent; kein Versuch mit anderer Kennung |
+| hexagonmath.org, cairn-commons.com | nein: vom Proxy der Umgebung abgelehnt (403) |
+
+### Einschränkungen
+
+Keine Vollständigkeit garantiert. ECCC, mathnet.ru, hexagonmath.org und cairn-commons.com nicht gesichtet. Von Zenodo nur Datensätze, die die drei Anfragen liefern; von MathOverflow nur die neuesten Treffer. Palomar nur, was die Schnittstelle zum Stand `revision` 2126 liefert. Die Volltexte von Yang und Tsyganov u. a. wurden in dieser Wache nicht neu gelesen; die Einordnung ihrer Steigung stammt aus den Zusammenfassungen und früheren Einträgen dieser Datei. Die cs.CC-Liste für Montag, 07.12.2026, war zur Zeit der Wache nicht erschienen.
