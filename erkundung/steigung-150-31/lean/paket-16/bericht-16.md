@@ -843,7 +843,7 @@ f6547d4cec1aa7bf25b7a4779d8fad3aeb0e6df8731fb34503ad107c6ab61d3c  lean/MatMulRan
 | Befehl (in `lean/`) | Exitcode | Dauer |
 |---|---|---|
 | `timeout 1700 lake build YangBounds.SlopeSixteenCharTwo` (vorher `.lake/build/{lib/lean,ir}/YangBounds/SlopeSixteenCharTwo.*` gelöscht) | 0 | unter 1 min, davon `Built YangBounds.SlopeSixteenCharTwo (14s)` |
-| `lake env lean <Probe>/Char2Check.lean` | 0 | nicht gemessen |
+| `lake env lean <Probe>/Char2Check.lean` | 0 | unter 30 s |
 
 Schluss der Bau-Ausgabe:
 
