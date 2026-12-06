@@ -843,7 +843,7 @@ f6547d4cec1aa7bf25b7a4779d8fad3aeb0e6df8731fb34503ad107c6ab61d3c  lean/MatMulRan
 | Befehl (in `lean/`) | Exitcode | Dauer |
 |---|---|---|
 | `timeout 1700 lake build YangBounds.SlopeSixteenCharTwo` (vorher `.lake/build/{lib/lean,ir}/YangBounds/SlopeSixteenCharTwo.*` gelöscht) | 0 | unter 1 min, davon `Built YangBounds.SlopeSixteenCharTwo (14s)` |
-| `lake env lean <Probe>/Char2Check.lean` | 0 | unter 30 s |
+| `lake env lean <Probe>/Char2Check.lean` | 0 | nicht gemessen |
 
 Schluss der Bau-Ausgabe:
 
@@ -1172,3 +1172,123 @@ fc2c1e3968f67c5b114f94a9078fa67bccc321402728925a52b62a023530c247  erkundung/stei
 ### Verbrauch
 
 **übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Zwei Blöcke ab 18:33 UTC, Abschluss gegen 19:10 UTC. Kein Lean-Lauf dauerte länger als 30 Minuten. Nicht gelesen habe ich `versuche/`, weil der Auftrag das Lesen auf die genannten Dateien beschränkt.
+
+## Letzter Zweig w = 0, R = 1 und Hauptsatz über jedem Körper (Auftrag `auftrag-lean-c16-w0-r1.md`)
+
+**übernommen (Quelle)** — Auftrag: `erkundung/char2-allgemein/auftrag-lean-c16-w0-r1.md`. Prosa: `erkundung/char2-allgemein/chatgpt-c16-w0-r1.md`, §§1, 2 und 4. Einzelne Sitzung außerhalb der Stufen, ohne Subagenten und ohne Fremdmodelle. Neue Dateien in diesem Ordner: `SlopeSixteenCharTwoWzeroR1.lean` (Modul `YangBounds.SlopeSixteenCharTwoWzeroR1`, importiert `YangBounds.SlopeSixteenCharTwoWzero` und `Mathlib.Algebra.Module.Submodule.Union`), `ChallengeYangPlusOneSixteenAny.lean`, `SolutionYangPlusOneSixteenAny.lean` und die Probe `SlopeSixteenCharTwoWzeroR1Probe.lean`. Bestehende Dateien unter `lean/`, die Pakete 1 bis 15 und die bestehenden Dateien und Sätze von Paket 16 sind unverändert. Die Zeilenangaben beziehen sich auf `SlopeSixteenCharTwoWzeroR1.lean`.
+
+**übernommen (Quelle)** — Offenlegung zur Leseliste. Über die genannten Dateien hinaus habe ich Signaturen und einzelne Zeilen per `grep` und `sed` gelesen: `degree_one_independent` und `degree_one_growth` (`paket-5/SlopeGrowth.lean`), `degree_two_growth` (`paket-6/SlopeGrowthTwo.lean`), `Isp`, `mem_V0_iff`, `mem_Isp_iff`, `H_mem_J`, `sixteen_short_profile` (`paket-15/SlopeFifteen.lean`), `psi`, `HE`, `bE` und die Rang-Kern-Zeile in `paket-3/SlopeQuadratic.lean`, die Fundstellen von `basics_aVec_zero` (`lean/YangBounds/FamBasics.lean`) und `infinite_ratFunc` (`lean/YangBounds/YangN3Teil1.lean`) sowie Mathlib-Quellen. Von `versuche/` habe ich `README.md` und die Dateien `V-*.md` gelesen, nicht die Rundenberichte `s2-*` und `s4-*`. Geändert wurde keine dieser Dateien.
+
+### Ziel 1: Ausschluss des Zweigs (§§1, 2, 4)
+
+**hergeleitet (Prosa)** — Umgesetzt ist die bevorzugte Variante `c16_w0_no_small_DE` aus §4. Die Prosa trägt an jeder Stelle. Ich habe keinen Schritt umgangen. Abweichungen in der Form, nicht im Inhalt:
+
+1. Die Büschelabbildungen A, B werden nicht als Abbildungen nach W angelegt. Stattdessen steht ⟨v, z⟩ = Σⱼ vⱼzⱼ für v ∈ F³ und eine Syzygie z (`pairV`). Den Koordinatenwechsel beschreibt eine invertierbare Matrix R mit den Zeilen p, q, r. Die neuen Formen sind bᵢ = Σⱼ (R⁻¹)ⱼᵢ aⱼ (`bF`), b₀ ist beliebig. Daraus folgen Σᵢ Rᵢⱼ bᵢ = aⱼ (`sum_R_bF`), Σⱼ aⱼzⱼ = Σᵢ bᵢ⟨Rᵢ, z⟩ (`ev_eq_bF`) und K35a für jedes bᵢ (`bF_cancel`).
+2. (4) steht in der Form „verschwindet ⟨·, z⟩ auf zwei unabhängigen Vektoren, so ist z = 0“ (`syz_pair_zero`, `ker_pairR_le_one`). Der Beweis ergänzt die zwei Vektoren mit dem Kreuzprodukt zu einer Basis (`exists_det_ne`) und kürzt b₂ nach K35a.
+3. (5) ist `syz_two_false`: Zwei unabhängige Syzygien über einem X ≤ W mit dim X ≤ 2 gibt es nicht. Für dim X = 2 kommt das aus `syz_bound` und `degree_two_growth`, für dim X = 1 aus `degree_one_growth`.
+4. §1.2 (`singular_pencil_false`) folgt (6)–(10). Die Determinante wird in Koordinaten auf W gerechnet. Dazu dient eine lineare Abbildung κ : V → F³, die auf W injektiv ist (`exists_coordW`, `zMat`). Für die zwei Werte T in (7) nehme ich nicht das Paar (x, y), sondern (x, x + y) mit zwei Werten T ∉ {0, −1}. Grund: Aus „det(A + tB) = 0 für alle t“ folgt det B = 0 nicht ohne Koeffizientenvergleich, und in Charakteristik 2 fallen T = 1 und T = −1 zusammen. Im unabhängigen Fall von (7) liegen alle sechs Koeffizienten in span(u, v) (`third_mem_of_det`), gegen (5). Im abhängigen Fall gibt der Vektor h aus (9) nach zweimaligem Kürzen ein h ≠ 0 in I.
+5. §1.3 (`bad_lines`): Bei det(A + tB) ≢ 0 (als Polynom über F) sind die schlechten Geraden ker⟨·, y⟩ und ker⟨·, x + ty⟩ für die Nullstellen t. Im identisch singulären Fall gibt es nach §1.2 einen gemeinsamen Kernvektor p von x und y, und jede schlechte Gerade ist F·p. Die Ebene (`good_plane`) wird mit `Submodule.exists_forall_notMem_of_forall_ne_top` aus Mathlib gewählt (endliche Vereinigung echter Unterräume über unendlichem Körper). Statt W_p ≠ W_q liefert `good_plane` direkt dim(W_p ∩ W_q) ≤ 1.
+6. §2: Statt (F²)³ ist der Parameterraum K ⊆ Syz(W)³ (`syzCube`, `sumD`). Gebraucht wird nur dim K ≥ 3 (Rang und Kern), nicht dim K = 3. Den Kern von ev_b (14) liefert `evb_kernel` über R⁻¹. (18) ist `hComp_sum_sq` mit beliebigem b₀ und gewöhnlichem `linear_combination`; `syz_pair_triple_mem_DH` wird nicht benutzt. (19) und das Inverse durch eintragsweises Quadrieren stehen in `frob_inv`, `diag_of_new`, `back_of_new` und `new_mem_E`.
+
+| Satz | Zeile | Inhalt |
+|---|---|---|
+| `sum_R_bF`, `ev_eq_bF`, `comp_eq_pair` | 84, 94, 104 | Koordinatenwechsel: Σᵢ Rᵢⱼbᵢ = aⱼ, Σⱼ aⱼzⱼ = Σᵢ bᵢ⟨Rᵢ, z⟩, zⱼ = Σᵢ (R⁻¹)ⱼᵢ⟨Rᵢ, z⟩ |
+| `bF_cancel` | 121 | K35a für bᵢ: bᵢw = 0, w ∈ J ⇒ w = 0 |
+| `syz_pair_zero` | 149 | (4): ⟨R₀, z⟩ = ⟨R₁, z⟩ = 0, R invertierbar ⇒ z = 0 |
+| `exists_det_ne` | 163 | Ergänzung zweier unabhängiger Vektoren zu einer invertierbaren Matrix |
+| `syz_two_false` | 177 | (5): keine zwei unabhängigen Syzygien über X ≤ W, dim X ≤ 2 |
+| `exists_coordW` | 205 | Koordinaten V → F³, injektiv auf W |
+| `third_mem_of_det` | 244 | det(b, a, c) = 0, a, b unabhängig ⇒ c ∈ span(a, b) |
+| `singular_pencil_false` | 277 | §1.2, (6)–(10): verschiedene Kerngeraden im singulären Büschel ⇒ Widerspruch zu w = 0 |
+| `ker_pairR_le_one` | 463 | dim ker⟨·, z⟩ ≤ 1 für z ≠ 0 |
+| `finrank_syzW_two` | 483 | dim Syz(W) = 2 |
+| `bad_lines` | 517 | §1.3: endlich viele Geraden enthalten alle Kernvektoren nichtnulliger Syzygien |
+| `good_plane` | 663 | (11)/(12): R mit ⟨p, ·⟩, ⟨q, ·⟩ injektiv, ⟨p, z⟩, ⟨q, z⟩ unabhängig für z ≠ 0, dim(W_p ∩ W_q) ≤ 1 |
+| `frob_inv` | 768 | Σⱼ Rₖⱼ²(R⁻¹)ⱼᵢ² = δₖᵢ in Charakteristik 2 |
+| `diag_of_new` | 791 | (19): Σᵢ bᵢ²hᵢ = 0 ⇒ (Σᵢ (R⁻¹)ⱼᵢ²hᵢ)ⱼ ist eine Diagonalrelation |
+| `new_mem_E` | 810 | §2.2: dann liegt jedes hᵢ in E |
+| `evb_kernel` | 825 | (14): Kern von ev_b auf W³ |
+| `hComp_sum_sq` | 899 | (17)/(18) mit beliebigem b₀ |
+| `c16_w0_no_small_DE` | 935 | §4: `Moves`, `Scaled`, 2 = 0, dim H = 7, dim W = 3, dim I = 0, E ≤ H mit allen Komponenten von D_H ⇒ 5 ≤ dim E |
+| `c16_w0_R1_false` | 1063 | Eingänge von `c16_w0_R1_DE_eq_DH'` ⇒ `False` (5 ≤ dim E = 7 − 3) |
+
+### Ziel 2: Zweigliste für B = 3
+
+**hergeleitet (Prosa)** — `c16_B3_char_two_false` (1085): B = 3, 2 = 0, `FiberProp M` ⇒ `False`. `c16_B3_char_two_w_zero` gibt w = 0, `c16_B3_branch_any` eine gute Richtung mit R ≤ 1. R = 0 fällt mit `c16_B3_char_two_R0_false`. Bei R = 1 ist der Y-Linien-Zweig (R = 0) ausgeschlossen, und der Zweig ν = 0 liefert u = 2, q = 1 und dim EE = 1 für `c16_w0_R1_false`. Dazu `c16_B3_char_two_false_of_alg` (1098) mit `FiberProp alg`. `c16_B_ne_three_any` (1105) setzt das mit `c16_B_ne_three` (2 ≠ 0) zu B ≠ 3 über jedem Körper zusammen. B = 2 und B = 4 schließen `c16_B_ne_two` und `c16_B_ne_four_of_alg` ohne Annahme an die Charakteristik aus.
+
+### Ziel 3: Hauptsatz über jedem Körper
+
+**hergeleitet (Prosa)** — `YangBounds.yang_plus_one_sixteen_algorithm_length_any` (1123) und `YangBounds.lower_bound_yang_plus_one_sixteen_any` (1135): 24·16 + 7 ≤ 5·R_K(⟨3,2,16⟩) für jeden Körper K. Der Beweis folgt `yang_plus_one_sixteen_algorithm_length` aus `SlopeSixteen.lean`. Die Fallunterscheidung nach 2 = 0 steckt in `c16_B_ne_three_any` und läuft über dem Körper des bewegten Rahmens. `lower_bound_yang_plus_one_sixteen` wird daher nicht aufgerufen, sein Beweisgang aber übernommen.
+
+**hergeleitet (Prosa)** — Challenge `ChallengeYangPlusOneSixteenAny.lean` und Solution `SolutionYangPlusOneSixteenAny.lean` nach dem Muster der Pakete 14 und 17. Satz `MatMulRank.rank_three_two_yang_plus_one_sixteen_any (K : Type u) [Field K] : 24 * 16 + 7 ≤ 5 * tensorRank K 3 2 16`, ohne `(2 : K) ≠ 0`. Die Challenge unterscheidet sich von `ChallengeYangPlusOneSixteen.lean` nur in Kopfzeile, Satzname und Wegfall von `hTwo` (`diff`: Zeilen 10, 50, 56, 57).
+
+### Build, Axiome, Probe
+
+**übernommen (Quelle)** — Toolchain v4.36.0 als Archiv `lean-4.36.0-linux.tar.zst` von den GitHub-Releases, im Notizordner entpackt und vorn in den `PATH` gesetzt. Mathlib `fc4f59e` über `lake exe cache get`, `lakefile.toml` und `lake-manifest.json` unverändert. Nach `lean/YangBounds/` kopiert: die 22 Dateien der Kopierliste des Abschnitts „Restlücken in Charakteristik 2“ (mit `paket-f/SlopeDimensionsIntegrated.lean` als `SlopeDimensions.lean`, dazu `SlopeSixteenCharTwo`, `-Close`, `-Yline`, `-Wzero`) und die neue Datei. Challenge und Solution nach `lean/MatMulRank/`. Befehle aus `lean/`:
+
+| Befehl | Exitcode | Dauer |
+|---|---|---|
+| `timeout 1700 lake build YangBounds.SlopeSixteenCharTwoWzero` (Abhängigkeiten) | 0 | 3 min 43 s |
+| `timeout 1700 lake build YangBounds.SlopeSixteenCharTwoWzeroR1 MatMulRank.SolutionYangPlusOneSixteenAny` (vorher `.lake/build/{lib/lean,ir}/YangBounds/SlopeSixteenCharTwoWzeroR1.*` gelöscht) | 0 | 1 min 22 s, davon `Built YangBounds.SlopeSixteenCharTwoWzeroR1 (15s)` |
+| `lake env lean MatMulRank/ChallengeYangPlusOneSixteenAny.lean` | 0 | nicht gemessen |
+| `lake env lean MatMulRank/SolutionYangPlusOneSixteenAny.lean` | 0 | nicht gemessen |
+| `lake env lean ../erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoWzeroR1Probe.lean` | 0 | nicht gemessen |
+
+Schluss der Bau-Ausgabe:
+
+```
+info: MatMulRank/SolutionYangPlusOneSixteenAny.lean:22:0: MatMulRank.rank_three_two_yang_plus_one_sixteen_any.{u} (K : Type u) [Field K] :
+  24 * 16 + 7 ≤ 5 * MatMulRank.tensorRank K 3 2 16
+info: MatMulRank/SolutionYangPlusOneSixteenAny.lean:23:0: 'MatMulRank.rank_three_two_yang_plus_one_sixteen_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5459 jobs).
+```
+
+**übernommen (Quelle)** — Warnungen und Axiome:
+- Die Bau-Ausgabe enthält keine Warnung zu `SlopeSixteenCharTwoWzeroR1.lean` oder `SolutionYangPlusOneSixteenAny.lean`. Die übrigen Warnungen stammen aus vorhandenen Dateien unter `lean/YangBounds/`.
+- `SlopeSixteenCharTwoWzeroR1.lean` hat ab Zeile 1141 26 `#print axioms`-Zeilen, alle mit genau `[propext, Classical.choice, Quot.sound]`: `pairV_mem`, `bF_cancel`, `bF_mul_mem`, `syz_pair_zero`, `exists_det_ne`, `syz_two_false`, `exists_coordW`, `third_mem_of_det`, `singular_pencil_false`, `ker_pairR_le_one`, `finrank_syzW_two`, `bad_lines`, `good_plane`, `frob_inv`, `back_of_new`, `diag_of_new`, `new_mem_E`, `evb_kernel`, `hComp_sum_sq`, `c16_w0_no_small_DE`, `c16_w0_R1_false`, `c16_B3_char_two_false`, `c16_B3_char_two_false_of_alg`, `c16_B_ne_three_any`, `YangBounds.yang_plus_one_sixteen_algorithm_length_any`, `YangBounds.lower_bound_yang_plus_one_sixteen_any`. Die Solution meldet für `rank_three_two_yang_plus_one_sixteen_any` ebenfalls genau diese drei Axiome.
+- `grep -nE "sorry|admit|native_decide|^axiom|opaque"` auf `SlopeSixteenCharTwoWzeroR1.lean` und `SolutionYangPlusOneSixteenAny.lean`: Exitcode 1, keine Treffer.
+- Die Challenge enthält wie vorgesehen genau ein `sorry` (Zeile 52), mit der Warnung `declaration uses 'sorry'` und der Axiomzeile `[propext, sorryAx, Classical.choice, Quot.sound]`.
+
+### Aussagen-Abgleich
+
+**übernommen (Quelle)**:
+- Aus den getrennten Läufen von Challenge und Solution wurde die `#check`-Ausgabe (zwei Zeilen, ohne Dateipräfix und ohne Axiomzeile) herausgeschnitten. `cmp` endete mit Exitcode 0. Gemeinsame Ausgabe:
+
+```
+MatMulRank.rank_three_two_yang_plus_one_sixteen_any.{u} (K : Type u) [Field K] :
+  24 * 16 + 7 ≤ 5 * MatMulRank.tensorRank K 3 2 16
+```
+
+- Der Block von `-- BEGIN SHARED DEFINITIONS` bis `-- END SHARED DEFINITIONS` (33 Zeilen) in `ChallengeYangPlusOneSixteenAny.lean` ist bytegleich mit `lean/MatMulRank/Challenge.lean`, `lean/MatMulRank/Definitions.lean` und `paket-17/ChallengeSlope40283.lean` (`cmp`, je Exitcode 0). SHA-256 des Blocks ohne abschließenden Zeilenumbruch: `7403d8085c34213b33f9d9bd588a82d5aa64f251f2281188fb47f7e4035967de`, wie in den Berichten 14 und 17.
+
+### Probe über ZMod 2 und ZMod 3
+
+**übernommen (Quelle)** — `SlopeSixteenCharTwoWzeroR1Probe.lean` (nicht Teil des Builds) importiert `MatMulRank.SolutionYangPlusOneSixteenAny` und `Mathlib.Algebra.Field.ZMod`. Inhalt: `(2 : ZMod 2) = 0` und `(2 : ZMod 3) ≠ 0` per `decide`; `example` mit `MatMulRank.rank_three_two_yang_plus_one_sixteen_any` und `YangBounds.lower_bound_yang_plus_one_sixteen_any` je für `ZMod 2` und `ZMod 3`; `#check` mit `ZMod 2` für `c16_w0_no_small_DE`, `c16_w0_R1_false`, `c16_B3_char_two_false`, `c16_B3_char_two_false_of_alg`, `c16_B_ne_three_any`, `singular_pencil_false`, `good_plane`, `new_mem_E` und mit `ZMod 3` für `c16_B_ne_three_any`, `good_plane`. Exitcode 0, 138 Ausgabezeilen ohne `error`, `warning` und `sorry`. Anders als in den früheren Proben ist der Hauptsatz für `ZMod 2` und `ZMod 3` hier selbst instanziiert.
+
+### Prüfsummen (SHA-256)
+
+```
+79557733f5a8631ec6bf19f6ef5184702ac5a9977784b2e1fe291de1c6fcad19  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoWzeroR1.lean
+0341cd9b33a80c123af2c947b8613deaba54477e92daa28199d85c3a80571c4e  erkundung/steigung-150-31/lean/paket-16/ChallengeYangPlusOneSixteenAny.lean
+cc25361f5cde1609a6534af03b92d6eeefd96aa5e9f3ee35ae0bb6f8fecb7fa6  erkundung/steigung-150-31/lean/paket-16/SolutionYangPlusOneSixteenAny.lean
+bc8a185314d221b96982a5bc0cbf8865928709500e93c5290a0499fc98c03d2b  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoWzeroR1Probe.lean
+92fe929ab9bb9ce8415ec3473e091eae0c675e554b5793f2f91d861c7ffedcbb  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoWzero.lean
+fc2c1e3968f67c5b114f94a9078fa67bccc321402728925a52b62a023530c247  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoYline.lean
+06bfe1d32303a880df0b5e94626367e2c782f35252d44a5b852a2344c3fcf6f7  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoClose.lean
+3681b3b14f67da837154cd27f5ab86a30a8cb5b7d8ff69117364498c9717d62c  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwo.lean
+938d3004289e91b06d812da8236bbb65033e4a48035a030f8d070d2126cc5c73  erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean
+```
+
+**übernommen (Quelle)** — Die letzten fünf Dateien sind unverändert, ihre Prüfsummen stimmen mit denen des vorigen Abschnitts überein.
+
+### Aufräumen
+
+**übernommen (Quelle)** — Die 25 Kopien unter `lean/` (22 Abhängigkeiten, die neue Datei, Challenge und Solution) wurden mit `cmp` gegen ihre Quellen geprüft (alle gleich) und gelöscht. Unter `lean/` zeigt `git status` danach keine Änderung.
+
+### Offen
+
+**offen** — Die Prosa und die neuen Lean-Sätze sind ungeprüft. Ein Prüfer nach Abschnitt 5 des Protokolls hat weder die Aussagen noch den Build nachvollzogen. Der Build lief nur in dieser Sitzung, nicht in Actions.
+
+### Verbrauch
+
+**übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Ein Block ab 19:30 UTC, Abschluss gegen 20:00 UTC. Kein Lean-Lauf dauerte länger als 30 Minuten.
