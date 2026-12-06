@@ -3344,3 +3344,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Läufe auf `63fc0bd`** (Start-Eintrag): Bau 47689045778, Zweitlauf B-016 47689045780, Comparator 47689045890 und Zweitlauf 47689045710 success.
 - **Stand des Tors** (Feststellung des Orchestrators): Punkt 1 (Portierung, Bau grün ohne `sorry`, Axiom-Bericht) liegt vor; Punkt 2 (Aussagen-Datei, Lösungsdatei, Comparator-Konfiguration auf `stufe13`) liegt vor, der Aussagen-Abgleich fehlt noch; Punkt 3 (Wegdatei) liegt vor; Punkt 4 (Wegprüfung) fehlt; Punkt 5 (Literaturwache) liegt vor. Kein Statuswechsel.
 - **Verbrauch Runde 1:** 3 Aufträge, 0 Subagenten, 0 Fremdmodell-Anfragen. Dauer aus Git: erster Commit der Runde 19:07:19 UTC bis Merge des letzten Berichts 20:00:02 UTC, etwa 53 Minuten; seit der Startnachricht (19:00:31 UTC) etwa 60 Minuten.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hunderteinundfünfzigster Teil: Yang + 1 für m = 16 über jedem Körper in Lean
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lean-Paket 16, Abschluss** (Claude Code, Opus 5.5, PR #588, `paket-16/SlopeSixteenCharTwoWzeroR1.lean`, `ChallengeYangPlusOneSixteenAny.lean`, `SolutionYangPlusOneSixteenAny.lean`, Probe):
+  - `c16_w0_R1_false` nach ChatGPTs elementarem Weg.
+  - `c16_B3_char_two_false` und `c16_B_ne_three_any`.
+  - Hauptsatz `lower_bound_yang_plus_one_sixteen_any`: 24·16 + 7 ≤ 5·R_K(⟨3,2,16⟩) für jeden Körper K.
+  - Kein `sorry` außer dem Platzhalter der Challenge, 26 `#print axioms` mit Standardaxiomen, `cmp` der `#check`-Ausgaben gleich, Probe über ZMod 2 und ZMod 3.
+  - Abweichungen der Form von der Prosa sind im Bericht vermerkt, keine des Inhalts.
+- **Kontrolle des Chats:** Dateiliste, Schlüsselwortsuche, Satzköpfe von Challenge, Solution und Hauptsatz nachgesehen. Kein eigener Build.
+- **Auftrag** `erkundung/steigung-150-31/auftrag-antigravity-abgleich-paket-16.md`: Antigravity gleicht die Lean-Aussagen und den Zusammenbau gegen die Prosa ab.
+- Lagebild und Übergabe nachgeführt. Mit Paket 16 liegt Yang + 1 für jedes m ≥ 12 über jedem Körper in Lean vor, außerhalb der Stufen und ungeprüft.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
