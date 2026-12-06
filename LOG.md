@@ -2915,3 +2915,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Offen bleibt die Gegenlesung zu `chatgpt-b10-b11-deltaA-zwei-gram.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundfünfundzwanzigster Teil: A₉ bei u_Ω = 7, Zusammenbau von Paket 16, Aufträge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-a9-uomega7-defektgerade.md`** (ChatGPT): A₉ in Charakteristik 2 bei u_Ω = 7, unterschieden nach ρ = dim⟨k, Tk, Nk⟩. In Prosa fallen fünf Teilfälle (ρ = 1 mit einer defekten Geraden oder nur Ausnahmegeraden, ρ = 2 ohne reguläre defekte Gerade oder mit kollinearem K, ρ = 3 mit kollinearem K). Offen bleiben ρ = 1 mit t ≥ 2, ρ = 2 und ρ = 3 jeweils mit nicht kollinearem K. Lesenotiz: `erkundung/char2-allgemein/pruefung-a9-uomega7.md` (Kapazitätsschranken in §4.1, §4.2, §5.1, §5.2 nachgerechnet).
+- **Paket 16** (Claude Code, PR #531): Nach dem Bericht kompiliert 24·16 + 7 ≤ 5·R_K(⟨3,2,16⟩) für Körper mit 2 ≠ 0 ohne `sorry`, mit Challenge, Solution und Aussagen-Abgleich. Charakteristik 2 nicht begonnen. Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-16-zusammenbau.md` (Dateien, Schlüsselwörter und Aussage des Hauptsatzes nachgesehen, kein eigener Build).
+- Aufträge: `auftrag-gegenlesung-b10-a9-claude.md` (Claude Code, frische Sitzung, Gegenlesung beider ChatGPT-Texte zu B₁₀/B₁₁ und A₉) und `auftrag-fable-a9-rho3.md` (Fable über die Bridge, noch nicht abgeschickt).
+- Lagebild und Übergabe nachgeführt; `ask_claude` als neues Werkzeug der Bridge vermerkt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
