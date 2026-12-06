@@ -9,7 +9,7 @@ Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den 
 | m | Charakteristik ≠ 2 | Charakteristik 2 | Fundstelle |
 |---|---|---|---|
 | 9 | Yang + 1 in Lean (Pakete bis 11) | Fall B in Lean ausgeschlossen; **Fall A = A₉ offen** | `steigung-150-31/lean/`, `fable-char2/`, `char2-allgemein/` |
-| 10 | **offen:** A₁₀ (reduziert auf u_Ω ∈ {8, 9}, `chatgpt-a10-ungerade.md`) | **offen:** A₁₀, B₁₀; C₁₀ in Prosa ausgeschlossen | `char2-allgemein/chatgpt-restprofile-9-11.md` |
+| 10 | **offen:** A₁₀ (reduziert auf u_Ω ∈ {8, 9}, `chatgpt-a10-ungerade.md`, von Fable gegengelesen) | **offen:** A₁₀, B₁₀; C₁₀ in Prosa ausgeschlossen | `char2-allgemein/chatgpt-restprofile-9-11.md` |
 | 11 | **offen:** A₁₁, E₁₁ | **offen:** A₁₁, E₁₁, B₁₁, C₁₁; D₁₁, F₁₁ in Prosa ausgeschlossen | ebenda |
 | 12–15 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 15 |
 | 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean für 2 ≠ 0 ohne `sorry` (PR #531, nicht gegengelesen) | Prosa jetzt geschlossen (`chatgpt-c16-char2-abschluss.md`, nicht gegengelesen); Lean: alles außer w = 0, R = 1; dafür elementarer Weg in Prosa (`chatgpt-c16-w0-r1.md`), Lean beauftragt | `chatgpt-c16.md`, PR #531 |
