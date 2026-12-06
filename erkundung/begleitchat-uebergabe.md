@@ -19,7 +19,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil.
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundneunundzwanzigste**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertunddreißigste**.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
@@ -50,7 +50,7 @@ Siehe `erkundung/lage-n2m.md` (Lagebild, wird überschrieben). Das Inhaltsverzei
 ## Ausstehend
 
 - **Steigung (Aufträge vom 06.12.2026):** Claude Code, 606/125 in Charakteristik 2 (`steigung-150-31/auftrag-claudecode-606-char2.md`); Antigravity, Rangschranke (9) für 39/8 bei 2 ≠ 0 (`steigung-150-31/auftrag-antigravity-rangschranke.md`). Über Stufe 13 entscheidet Justus, wenn die laufenden Aufträge zurück sind.
-- **Laufend (Aufträge vom 06.12.2026):** Astra über Codex, A₉ bei ρ = 3 (`char2-allgemein/auftrag-astra-a9-rho3.md`); ChatGPT, A₉ bei ρ = 1 und ρ = 2 samt Korrekturen (`auftrag-chatgpt-a9-rho1-rho2.md`); Claude Code, Paket 16 in Charakteristik 2 (`auftrag-lean-c16-char2.md`). Astras Antwort liest Claude oder Gemini gegen, die Lean-Arbeit ein Nicht-Claude-Modell.
+- **A₉ bei u_Ω = 7:** ChatGPT (ρ = 1, 2) und Astra (ρ = 3, PR #548) sind zurück, ohne Abschluss; Lesenotiz `char2-allgemein/pruefung-a9-rho.md`. Gegenlesung beider Texte durch Claude Code oder Antigravity ausstehend. Laufend: Claude Code, Paket 16 in Charakteristik 2 (`auftrag-lean-c16-char2.md`).
 - **Paket 16** (PR #531): Hauptsatz für 2 ≠ 0 ohne `sorry`, Lesenotiz `char2-allgemein/pruefung-paket-16-zusammenbau.md`. Gegenlesung der Lean-Aussagen gegen `chatgpt-c16.md` nur durch ein Nicht-Claude-Modell. Charakteristik 2 für m = 16 nicht begonnen.
 - **Gegenlesung durch Claude Code** zu B₁₀/B₁₁ und A₉ bei u_Ω = 7 liegt als PR #544 vor, Lesenotiz `char2-allgemein/pruefung-gegenlesung-b10-a9.md`. Kleine Korrekturen an beiden ChatGPT-Texten stehen dort. Antigravity bleibt für Texte von Fable und Claude Code.
 - **Fable über die Bridge:** Der erste Lauf (`claude:msgbatch_01EJ8XTz33GXmkknkf2wMEYZ`, Auftrag `char2-allgemein/auftrag-fable-a9-rho3.md`, `ref` `claude/a9-paket16-auftraege` bei `177b93a`) hat alle 128.000 Tokens zum Denken verbraucht und keinen Text geliefert (rund 2,85 US-$). Im Bridge-Projekt wird eine Fortsetzung `continue_from` über die Batch-ID geplant; das Ergebnis ist bis etwa 04.01.2027 abrufbar. Ein neuer Lauf nur nach Freigabe durch Justus. Fables Antwort braucht eine Gegenlesung durch ein Nicht-Claude-Modell.
