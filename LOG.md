@@ -2846,3 +2846,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kontrolle des Chats: Aufzählungsskript ausgeführt, Zählwerte identisch; (11) und die Defektrechnung nachvollzogen. Lesenotiz: `pruefung-restprofile-9-11-c16-gegenlesung.md`.
 - Verbrauch: eine Antigravity-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundachtzehnter Teil: Radar und Methodentransfer
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/radar/radar-2026-12-06.md`** (ChatGPT, Wochenbericht): keine neue externe Untergrenze für ⟨3,2,m⟩; methodisch interessant das Starrheitsargument zu 3×3 über 𝔽₂. Lesenotiz: `erkundung/radar/pruefung-radar-2026-12-06.md` (dort auch Wu–Peng als vermutlicher Hexagon-Eintrag).
+- Auftrag an Antigravity (von Justus angeregt, Gemini 4 Neon, Reasoning hoch): Teilschritte aus vier neueren Arbeiten auf die Restfälle A-Familie, E₁₁, B₁₀, B₁₁, C₁₁ abbilden. Datei: `erkundung/radar/auftrag-methodentransfer-antigravity.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
