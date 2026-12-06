@@ -40,3 +40,11 @@ Nicht öffnen: Dateien `pruefung-*.md`, `LOG.md`, `STATUS.md`, `erkundung/lage-n
 - Absätze mit Marke **hergeleitet (Prosa)**, **übernommen (Quelle)** oder **offen**; die Wörter „bewiesen“ und „gelöst“ nicht verwenden.
 - Skripte vollständig mit Rohausgabe im Anhang.
 - Am Ende der Kernsatz mit Z7 in eigenständiger Form, ohne Projektnotation, sodass ein anderes Modell ihn ohne die übrigen Dateien angreifen kann.
+
+## Nachtrag nach der Opus-Gegenlesung
+
+**übernommen (Quelle)** — `claude/opus-gegenlesung-a10-kern.md` §2 trägt Z7 und korrigiert das Peeling an zwei Stellen:
+- Schon bei höchstens zwei aktiven Stellen ist ein Relationsraum der Dimension mindestens zwei ausgeschlossen, denn jedes v_ω ist ungleich null. Erst ab drei aktiven Stellen bleibt etwas zu prüfen.
+- Mit nicht festgelegten h-Klassen ist das Peeling nicht monoton. Gültig sind nur zwei Formen: alle zulässigen Klassenergänzungen durchlaufen, oder das klassenfreie Peeling aus Opus §2.2.
+
+Verwende in Aufgabe 2 eine dieser beiden Formen mit der Schwelle „höchstens zwei aktive Stellen“. Lies dazu Opus §2.
