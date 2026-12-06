@@ -1,0 +1,39 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lagebild ⟨3,2,m⟩ außerhalb der Stufen (Stand 06.12.2026, mittags)
+
+Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den Stand der Erkundung wieder und setzt keinen Status. Geprüft nach Abschnitt 5 ist nur, was in `STATUS.md` so steht, zuletzt B-038: R(⟨3,2,8⟩) = 40 über jedem Körper. Ziel ist R(⟨3,2,m⟩) = 5m, also Yang + 1 (24m + 7 ≤ 5R), für m = 9, 10, 11 genau 5m.
+
+## Stand nach m
+
+| m | Charakteristik ≠ 2 | Charakteristik 2 | Fundstelle |
+|---|---|---|---|
+| 9 | Yang + 1 in Lean (Pakete bis 11) | Fall B in Lean ausgeschlossen; **Fall A = A₉ offen** | `steigung-150-31/lean/`, `fable-char2/`, `char2-allgemein/` |
+| 10 | **offen:** A₁₀ | **offen:** A₁₀, B₁₀; C₁₀ in Prosa ausgeschlossen | `char2-allgemein/chatgpt-restprofile-9-11.md` |
+| 11 | **offen:** A₁₁, E₁₁ | **offen:** A₁₁, E₁₁, B₁₁, C₁₁; D₁₁, F₁₁ in Prosa ausgeschlossen | ebenda |
+| 12–15 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 15 |
+| 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean in Arbeit | ebenso, Lean nicht begonnen | `chatgpt-c16.md`, PR #531 |
+| ≥ 17 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 14 |
+
+Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠ 0; 150m + 9 ≤ 31R für m ≥ 10 in Prosa.
+
+## Offene Fälle im Einzelnen
+
+- **A-Familie** (3,0,0,0,m−8,3,0), m = 9, 10, 11:
+  - Exaktes Blocksystem ohne Ausgabevektoren (`chatgpt-a-familie-9-11.md` §3).
+  - Rangtest u_Ω ≤ m − 1 (Astra).
+  - Für A₉ in Charakteristik 2: vollständige Inzidenz ausgeschlossen, notwendig u_Ω ≤ 7 (Astra).
+  - Brücke (38) zu A₉ nur bei δ_H = 0; aus der Y-Struktur allein folgt das nicht.
+  - Kern des Problems: die nichtinzidente Kopplung.
+- **E₁₁**: Δ_A ≤ 1 in Prosa ausgeschlossen (`chatgpt-e11-deltaA-eins-gram.md`), Gegenlesung ausstehend; offen ist Δ_A ≥ 2.
+- **B₁₀, B₁₁** (Δ_A ≥ 2) und **C₁₁** (Δ_A ≥ 3), nur Charakteristik 2: seit der Restprofil-Arbeit nicht weiter bearbeitet.
+
+## Werkzeuge, die sich bewährt haben
+
+- Lineares Kernlemma, Diagonalkern (dim ≤ 1 in Charakteristik 2), Annullatorverbot, Faserverbot.
+- Split-Flattening-Überschuss Δ_A = g + u + d_Ω + q mit Gram-Form.
+- Für A₉ nicht weiterführend: Sättigung allein (erfüllt auch Hopcroft–Kerr), Substitution m = 9 → 8 (redundant zur Normalform), Schnittzahlweg, lokale Suche.
+
+## Lesenotizen
+
+Jede Ablage hat eine Lesenotiz `pruefung-*.md` im selben Ordner. Sie hält fest, was der Begleitchat nachgerechnet hat und was nicht.
