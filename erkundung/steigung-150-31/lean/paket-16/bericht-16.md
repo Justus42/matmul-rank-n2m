@@ -748,3 +748,34 @@ f6547d4cec1aa7bf25b7a4779d8fad3aeb0e6df8731fb34503ad107c6ab61d3c  lean/MatMulRan
 ## Regelabweichung (Nachtrag)
 
 **übernommen (Quelle)** — Im Abschnitt „Nachtrag zu Punkt 3: Glieder 3 und 4 von §3.1“ steht im ersten Absatz „hergeleitet (Prosa)“ das Wort „bewiesen“. Gemeint ist der Weg der Prosa zum Gradientensatz, kein Status. Weil der Bericht nur ergänzt wird, bleibt die Stelle stehen.
+
+---
+
+# Nachtrag: Charakteristik 2 (Auftrag `auftrag-lean-c16-char2.md`, gleicher Zweig, gleicher Pull Request)
+
+**übernommen (Quelle)** — Auftrag: `erkundung/char2-allgemein/auftrag-lean-c16-char2.md` (Zweig `claude/auftraege-a9-c16-char2`, inzwischen auf `main`). PR #531 war zu Beginn noch offen, deshalb geht die Arbeit auf `claude/auftrag-lean-c16-22b6od` weiter. Die neuen Sätze stehen in der neuen Datei `SlopeSixteenCharTwo.lean` (Modul `YangBounds.SlopeSixteenCharTwo`, `public import YangBounds.SlopeSixteen`). `SlopeSixteen.lean` und die Challenge-/Solution-Dateien sind nicht geändert. Keine Subagenten, keine Fremdmodelle. Erster Block ab 14:04 UTC.
+
+## Ziel 1: die drei offenen Ungleichungen (Stand des ersten Commits)
+
+**übernommen (Quelle)** — Zeilen in `SlopeSixteenCharTwo.lean` mit SHA-256 `d596d2d1dd9faa697da57bb0a18cb3c5d5291b344ee21803039218a7450c52a6` (308 Zeilen). Alle Sätze gelten über jedem Körper `k` im bewegten Rahmen über `RatFunc k`, ohne Annahme über die Charakteristik.
+
+| Name | Zeile | Inhalt |
+|---|---|---|
+| `nu_eq_nuL` | 43 | `nu` aus Paket 3 und `nuL` aus Paket 16 sind gleich |
+| `nuL_add_sigL_le` | 49 | ν + σ ≤ g + 2d, wenn c_λ ≠ 0 auf Ω |
+| `nuL_add_sigL_le_q` | 57 | schärfer, für jede Richtung: ν + σ ≤ g + d + q |
+| `rE_le_aU_add_nuL` | 66 | R ≤ a_U + ν für jede Richtung |
+| `nu_pos_of_rE_aU` | 86 | R = 1 und a_U = 0 ⇒ ν ≥ 1 |
+| `pL` | 92 | p = dim P(b₀W_λ) |
+| `sigL_le_d_add_pL` | 100 | σ ≤ d + p |
+| `pL_le_qDim` | 108 | p ≤ q |
+| `pL_le_sigL` | 112 | p ≤ σ |
+| `sigL_sub_pL_le_aU` | 129 | σ − p ≤ a_U |
+| `sigL_add_aU_le` | 142 | σ + a_U − u ≤ σ − p |
+| `pL_add_aU_le_uDim` | 158 | p ≤ u − a_U |
+
+**hergeleitet (Prosa)** — Zu ν + σ ≤ g + 2d: Die Ungleichung stand schon in Paket 14 als `nu_add_sigma_le` ((12) dort), mit `nu` statt `nuL`. Es fehlte nur die Gleichheit der beiden ν (`LinearMap.range_comp`). Die Voraussetzung c_λ ≠ 0 auf Ω ist nötig, weil der Beweis in Paket 14 P(K^Ω) ⊆ P(c_λV) benutzt. Ohne sie gilt für jede Richtung die schärfere Form ν + σ ≤ ℓ + u = g + d + q (`nu_le_ell`, `sig_le_u`, `ell_eq`).
+
+**hergeleitet (Prosa)** — Zu „R = 1 und a_U = 0 ⇒ ν ≥ 1“: Bewiesen ist die allgemeinere Ungleichung R ≤ a_U + ν. Das Bild u_λ(E) liegt in A (Paket 14, `uOnHE_range_le_A`). Die Einschränkung auf Y hat Rang ≤ ν, ihr Kern liegt in A ∩ K^Ω ⊆ A ∩ U. Keine Voraussetzung über λ, auch nicht c_λ ≠ 0.
+
+**hergeleitet (Prosa)** — Zu den Ungleichungen mit p: W_λ ⊆ S ∩ U (`directional_second_mem`, Paket 13) und die Rangformel für x ↦ P(b₀x). Der Kern auf W_λ liegt in A ∩ U, und A ∩ U liegt im Kern auf U. σ ≤ d + p ist `projected_error_budget'` (Paket 13). Keine fehlende Voraussetzung.
