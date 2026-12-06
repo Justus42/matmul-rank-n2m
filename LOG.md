@@ -2980,3 +2980,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundeinunddreißigster Teil: Steigung in Charakteristik 2
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/steigung-150-31/quadratisch/claudecode-606-char2.md`** (Claude Code, Opus 5.5; PR #551, mit `char2_lp.py` und `gf2k_check.py`): In der Kette zu 606/125 wird 2 ≠ 0 nur bei Q17/Q18 und L4 ⇒ Q19 gebraucht. Q19 ist charakteristikfrei ersetzbar, Q17/Q18 nicht (Verlust 2δ_T, Schranke (D)). Neues charakteristikfreies Lemma R43: s ≤ t + 3κ + 4ν. Mit R43 ergibt das exakte LP die Steigung 402/83 ≈ 4,8434 über jedem Körper. Befund zur Vorlage: Der Restkern des Dreieckszeugen ist nur bei T_E = 0 rein diagonal.
+- Kontrolle des Chats: beide Skripte ausgeführt, Ausgaben zeichengleich; R43 von Hand nachgerechnet, kein Fehler gefunden. Die alte Abzählung für Charakteristik 2 mit der schwächeren δ_T-Schranke neu gerechnet: B₁₀, B₁₁, E₁₁ und die A-Familie unverändert, bei C₁₁ im ungünstigsten Fall 258 Tupel mehr. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-claudecode-606-char2.md`.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
