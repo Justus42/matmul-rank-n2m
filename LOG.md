@@ -3021,3 +3021,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten; eine weitere Fremdmodell-Anfrage über die Console (Kosten bei Abfassung nicht bekannt).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundfünfunddreißigster Teil: Gegenlesung zu R43 und Steigung 402/83
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/steigung-150-31/quadratisch/chatgpt-gegenlesung-r43.md`** (ChatGPT): R43 trägt charakteristikfrei; direkte Elimination (C1) gibt 402m ≤ 83·R_K(⟨3,2,m⟩) über jedem Körper. Claudes Einwand gegen den rein diagonalen Restkern trägt nicht: Im vollständigen Dreieckszeugen erzwingt f₀ = 0 schon y = 0; die alten Kappen der Restprofile gelten. Zusätzlich 1806/373 in Charakteristik 2 ohne R43. LP-Optima mit unabhängigem Zertifikatscheck bestätigt. Lean-Bauplan für 402/83.
+- Kontrolle des Chats: Prüfskript ausgeführt, Ausgabe zeichengleich; Elimination zu (C1) und der Schritt y = 0 von Hand nachgerechnet. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-chatgpt-gegenlesung-r43.md`.
+- Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-fable-a9.md`: ChatGPT liest Fables Sätze A bis C zu A₉ gegen, Satz C zuerst.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

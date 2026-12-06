@@ -15,7 +15,7 @@ Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den 
 | 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean für 2 ≠ 0 ohne `sorry` (PR #531, nicht gegengelesen) | Prosa (w = 0 nur in `chatgpt-restprofile-15-16.md`); Lean teilweise: R = 0, ν = 0 fällt; offen w = 0, ν = 1, R = 1 | `chatgpt-c16.md`, PR #531 |
 | ≥ 17 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 14 |
 
-Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠ 0; 150m + 9 ≤ 31R für m ≥ 10 in Prosa. Neu in Prosa, nicht gegengelesen: 402/83 ≈ 4,8434 über jedem Körper, falls das Lemma R43 trägt (`steigung-150-31/quadratisch/claudecode-606-char2.md`, PR #551).
+Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠ 0; 150m + 9 ≤ 31R für m ≥ 10 in Prosa. Neu in Prosa, von ChatGPT gegengelesen: 402/83 ≈ 4,8434 über jedem Körper über das Lemma R43 (`steigung-150-31/quadratisch/claudecode-606-char2.md`, `chatgpt-gegenlesung-r43.md`); ohne R43 in Charakteristik 2 auch 1806/373. Lean nicht begonnen.
 
 ## Offene Fälle im Einzelnen
 
