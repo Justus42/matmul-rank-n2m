@@ -1,0 +1,249 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Paket 16: Kernabrechnung (16), Stützlemmata, Dreieckskopplung und Restliste von C16
+
+**übernommen (Quelle)** — Auftrag: `erkundung/char2-allgemein/auftrag-lean-c16.md`. Grundlage ist `main` bei `9e85e50c5d008834aeef5d802ef33395b352778d` (Merge von PR #529). Gearbeitet hat eine Claude-Code-Sitzung außerhalb der Stufen, ohne Subagenten und ohne Fremdmodelle. Prosa-Vorlagen: `erkundung/char2-allgemein/chatgpt-c16.md` (§2 bis §5, L1 bis L3, (20)) und `erkundung/char2-allgemein/chatgpt-restprofile-15-16.md` (§0, §2 bis §5, (16), (20) bis (22), Anhang). Lesenotiz: `pruefung-paket-15-c16.md`. Lean-Muster: `paket-15/SlopeFifteen.lean`, auf dem die neue Datei aufbaut.
+
+## Ergebnis in Kürze
+
+**hergeleitet (Prosa)** — Ziel 1 ist vollständig in Lean umgesetzt, über jedem Körper. Von Ziel 3 sind L1 (beide Formen und die Zwei-Geraden-Form), der erste Teil von L2, die Faserkonstanz und der Eigenvektorteil von L3, die Dreieckskopplung (20) und die Normalform des Büschels aus §2.2 umgesetzt. Von Ziel 2 sind die Grobschranken von C16 umgesetzt: 2 ≤ B ≤ 4, η ≤ 1, w ≤ 1, im Zweig I ≠ 0 dim HP₂ ≤ 21 und B ≠ 2. Dazu kommt die Ganzzahl-Abrechnung von §4.1 als endliche Fallprüfung. Deren Ungleichungen sind dort aber Voraussetzungen und nicht aus dem Algorithmus hergeleitet. Ziel 4, der Hauptsatz 24·16 + 7 ≤ 5·R(⟨3,2,16⟩), ist **nicht** erreicht. Deshalb gibt es keine Challenge- und Solution-Datei und keinen Aussagen-Abgleich für einen Hauptsatz; siehe „Was offen bleibt“. Kein Satz enthält `sorry`. `#print axioms` nennt für jeden der 21 aufgeführten Sätze genau `[propext, Classical.choice, Quot.sound]`.
+
+- Ziel 1, (16): dim K₂(E) ≤ h* + 3B + 3η − s und 6(n − B) ≤ dim HP₂ + h* + 3B + 3η − s, für jeden Körper und jedes skalierte Verfahren (`kernel_count`, `six_n_sub_B_le`). Dieselbe Schranke gilt für den Kern `K2` aus Paket 3 (`kernel_count_K2`).
+- Ziel 2: siehe oben. Offen sind der Ausschluss von B = 2 für w = 0, die Budgets (20) bis (22) als Sätze über das Verfahren, die Sättigung (35)/(10) und (24), (32) bis (34).
+- Ziel 3: siehe oben. Offen sind der zweite Teil von L2 (Form (9)), der Interpolationsteil von L3 (a_λ-Invarianz ⇒ b₀-Invarianz), der Gradientensatz und (21)/(23) aus §3.1 sowie die Ausschlüsse der §2 (B = 4), §4 und §5.
+- Ziel 4: nicht erreicht.
+
+## Neue Dateien
+
+**übernommen (Quelle)** — Unter `erkundung/steigung-150-31/lean/paket-16/`:
+
+- `SlopeSixteen.lean`: Modul `YangBounds.SlopeSixteen`, 1088 Zeilen, `public import YangBounds.SlopeFifteen`. Namensräume `YangBounds.Slope.Brent` (Abschnitte `Fixed` über einem beliebigen Körper `K` und `Support` über `F = RatFunc k`) und `YangBounds` (`c16_integer_filter`).
+- `bericht-16.md`: dieser Bericht.
+
+## Sätze (Datei `SlopeSixteen.lean`, Zeile)
+
+### Allgemeine Hilfsmittel
+
+**übernommen (Quelle)** — 
+
+- Z. 46 `pencil_rank_one`: Ist dim U = 2 und haben M₁, M₂ und M₁ + M₂ jeweils Rang ≤ 1, so haben M₁ und M₂ einen gemeinsamen Kernvektor ≠ 0, oder dim(Bild M₁ + Bild M₂) ≤ 1. Das ist die Normalform von §2.2.
+- Z. 234 `finrank_inf_ker_add`: dim(P ⊓ ker f) + dim f(P) = dim P, für einen Unterraum P und eine lineare Abbildung f.
+
+### Kernabrechnung (16), Abschnitt `Fixed`
+
+**übernommen (Quelle)** — Definitionen: `ZH` (Z. 120, Vektoren auf Ω mit Nullstellen außerhalb), `EEOm` (Z. 124, Bild von EE auf Ω), `eta` (Z. 127, η = dim(EE|Ω ∩ Z_H)), `Epow` (Z. 130, E⁶ in H⁶), `K2E` (Z. 133, Kern der quadratischen Auswertung auf E⁶), `jSyz` (Z. 155), `deltaH` (Z. 189), `Xpair` (Z. 204), `koszulDiff` (Z. 207), `Dsp` (Z. 212), `Mspace` (Z. 215), `psiCube` (Z. 261), `Mzero` (Z. 266), `rowsLHS` (Z. 278), `epowEquiv` (Z. 483), `k2Equiv` (Z. 585).
+
+- Z. 171 `jSyz_mem_J30`, Z. 198 `deltaH_mem_J30`: Beide Seiten der Syzygiengleichung liegen in J³.
+- Z. 243 `finrank_Mspace_ge`: dim K₂(E) − h* + s ≤ dim M.
+- Z. 268 `finrank_Mspace_le`: dim M ≤ 3B + dim M₀.
+- Z. 323 `rows_mem`, Z. 399 `rows_injective`: Die drei Zeilen von (15) liegen in EE|Ω ∩ Z_H, und die Zeilenabbildung ist auf M₀ injektiv.
+- Z. 445 `finrank_Mzero_le`: dim M₀ ≤ 3η.
+- Z. 469 **`kernel_count`**: `(finrank K (K2E M) : ℤ) ≤ hStar M + 3 * bE M + 3 * eta M - s M`.
+- Z. 491 `finrank_Epow`: dim E⁶ = 6·dim E.
+- Z. 497 **`six_n_sub_B_le`**: `6 * (n M - bE M) ≤ (finrank K (HP2 M) : ℤ) + hStar M + 3 * bE M + 3 * eta M - s M`.
+- Z. 600 `finrank_K2_eq`, Z. 603 **`kernel_count_K2`**: Der Kern `K2` aus Paket 3 hat dieselbe Dimension wie `K2E`, also gilt (16) auch für ihn.
+
+### L2, (20) und L3, Abschnitt `Fixed`
+
+**übernommen (Quelle)** — 
+
+- Z. 512 **`sq_minors_independent`** (`[CharP K 2]`): Für 0 ≠ h ∈ H sind c₁²h und c₂²h linear unabhängig. Das ist der erste Teil von L2.
+- Z. 532 `row_identity`: Für jede Fortsetzung g von π und jedes Tripel v aus E gilt auf Ω die Zeilengleichung g(Σ a_k v_k) + Σ b_k v_k = u(δ₀)(v₁) + u(δ₁)(v₂).
+- Z. 570 **`triangle_coupling`**: (20) auf Ω für jede 3×3-Matrix T mit Einträgen in E, in jeder Charakteristik.
+- Z. 609 `brentU_eq_ext`: Der Brent-Fehler hängt nicht von der Wahl der Fortsetzung g ab.
+- Z. 621 **`fiber_b_const`**: Unter `FiberProp` tragen Punkte von Ω mit demselben a-Punkt dieselben b_i.
+- Z. 638 **`fiber_b_mul`**: Ist f auf Ω getragen und Eigenvektor eines trennenden a_λ, so ist f Eigenvektor jedes b_i.
+
+### L1 und C16, Abschnitt `Support` (F = RatFunc k)
+
+**übernommen (Quelle)** — 
+
+- Z. 690 `cLam_mul_eq_zero`: Für β ≠ 0 und y ∈ H folgt aus c_β·y = 0 auf Ω schon y = 0.
+- Z. 716 **`support_line`** (L1): Für 0 ≠ h ∈ V₀, eine affine Form l und β ≠ 0 folgt aus c_β·l·h = 0 auf Ω schon l = 0.
+- Z. 737 **`support_line_ratio`** (L1, Quotientenform): Für unabhängige λ, μ und ein festes r₀ folgt aus „l·h = 0 oder c_μ = r₀·c_λ“ an jedem Punkt von Ω schon l = 0.
+- Z. 760 `prodCoeff_eq_zero`: Das Produkt zweier affiner Formen ist nur dann null, wenn eine von ihnen null ist.
+- Z. 802 **`support_two_lines`** (L1, zwei Geraden): Für 0 ≠ h ∈ I folgt aus c_β·l·l′·h = 0 auf Ω schon l = 0 oder l′ = 0.
+- Z. 823 **`c16_restriction`**: Bei g = 0, d = 1, h* = 0, n = 7, s = 3 gilt 2 ≤ B ≤ 4, η ≤ 1, 6(7 − B) ≤ dim HP₂ + 3B + 3η − 3, und B = 2 erzwingt dim HP₂ ≥ 24.
+- Z. 862 `inner_dim_le_one`: s ≤ 4 ⇒ dim I ≤ 1, also w ≤ 1.
+- Z. 914 `HP2_le_of_inner`: dim H = 7 und 0 ≠ h₀ ∈ I ⇒ dim HP₂ ≤ 21 (Grundlage: `quad_mul_quad`, Z. 872, 36 Fälle).
+- Z. 979 **`c16_inner_B_ne_two`**: In C16 mit 0 ≠ h₀ ∈ I gilt B ≠ 2.
+
+### Ganzzahl-Abrechnung, Namensraum `YangBounds`
+
+**übernommen (Quelle)** — Z. 1045 **`c16_integer_filter`**: endliche Fallprüfung (`omega`) über ganzen Zahlen. Voraussetzungen sind die in §4.1 zitierten Ungleichungen: (4) mit g = 0, d = 1, s = 3; (16) mit h* = 0, n = 7 und η ≤ 1; dim HP₂ ≤ 21; (21) mit ℓ = 1 + q − u und a_U ≤ d = 1; (22) und das Paarbild B + R ≤ 2u für ν = 0; „R = 1 und a_U = 0 ⇒ ν ≥ 1“; der Hub aus Paket 14 für R = ν = 0, B = 2t. Schluss: B ∈ {3, 4}, t ≤ 1, für ν > 0 genau (u, q, ν, σ, ε, B, R) = (1, 1, 1, 1, 2, 3, 0), für ν = 0 (u, q, a_U) = (2, 1, 1), R = 1 ⇒ (B, ε, σ, a_b) = (3, 2, 2, 1) und B = 4 ⇒ (R, ε, σ, a_b) = (0, 2, 2, 0).
+
+## Lean-Weg zu den einzelnen Zielen
+
+### Ziel 1: (16)
+
+**hergeleitet (Prosa)** — Statt des verschachtelten Raums K₂ ⊆ E⁶ arbeitet die Datei mit Unterräumen von H⁶ und H⁶ × H³ (`K2E`, `Dsp`, `Mspace`, `Mzero`). Der Grund: Lean fand für Produkte über verschachtelten Unterräumen die Instanzen `AddCommGroup` und `Module.Free` nicht. `finrank_K2_eq` überträgt das Ergebnis auf `K2` aus Paket 3. Die Kette ist dim K₂(E) − h* + s ≤ dim M ≤ 3B + dim M₀ ≤ 3B + 3η. Die erste Ungleichung kommt aus der Syzygie in J³ (`jSyz_mem_J30`, `deltaH_mem_J30`) und der Kodimension h* − s des Bildes. Die zweite kommt aus ψ³ auf M, deren Bild in (Bild ψ)³ liegt. Die dritte nutzt die Zeilen von (15) in EE|Ω ∩ Z_H und deren Injektivität auf M₀. (16) in der zweiten Form folgt mit dim E⁶ = 6(n − B) und dim E⁶ ≤ dim HP₂ + dim K₂(E).
+
+### Ziel 2: Restliste von C16
+
+**hergeleitet (Prosa)** — `c16_restriction` setzt (16), die Schranke η ≤ e_Ω ≤ d und die Wachstumssätze der Pakete 5 und 15 zusammen. `inner_dim_le_one` nutzt das Wachstum vom Grad zwei (`degree_two_growth`) mit V₀ ⊇ I·P₁. Für B = 2 verlangt (16) dim HP₂ ≥ 24. Im Zweig I ≠ 0 ist H = h₀P₂ ⊕ Fh′, und `quad_mul_quad` zeigt dann dim HP₂ ≤ 21. Damit entfällt B = 2 dort. Im Zweig w = 0 fehlt die Schranke dim HP₂ ≤ 18 aus den zwei linearen Syzygien von §3.2 und (25). Die Ganzzahl-Abrechnung ist als reine Fallprüfung umgesetzt. Die Budgets (20) bis (22) selbst sind nicht formalisiert, weil U, A, M_Y, Y, ν, q_Y und a_b in Lean noch nicht als Objekte des Verfahrens definiert sind.
+
+### Ziel 3: L1 bis L3 und (20)
+
+**hergeleitet (Prosa)** — L1 läuft über `cLam_mul_eq_zero`: Auf Ω ist c_β y = 0 nur für y = 0 möglich, weil c_β als Minor der skalierten Spalten keine Nullstelle auf Ω hat. Danach wirken die Unabhängigkeitssätze vom Grad eins (`degree_one_independent`, für h ∈ V₀) und zwei (`degree_two_independent`, für h ∈ I). Für die Quotientenform werden die Punkte mit c_μ = r₀c_λ über die Unabhängigkeit von λ und μ wieder auf c_β·l·h = 0 mit β = μ − r₀λ zurückgeführt. L2 nutzt die Frobenius-Unabhängigkeit (`pow_columns_independent`) in Charakteristik 2. Für (20) wird die Zeilengleichung (`row_identity`) mit a_i gewichtet und summiert. Θ fängt dabei den antisymmetrischen Teil auf.
+
+## Befunde zur Prosa
+
+**hergeleitet (Prosa)** — 
+
+1. (20) braucht keine obere Dreiecksgestalt der Matrix. Die Formel gilt auf Ω für jede 3×3-Matrix mit Einträgen in E, in jeder Charakteristik (`triangle_coupling`).
+2. L1 gilt mit einem beliebigen c_β (β ≠ 0), nicht nur mit c_λ für gute Richtungen. In der Quotientenform genügt die Unabhängigkeit von λ und μ, und r₀ darf ein beliebiges Element von F sein.
+3. §4.1 leitet a_U = 1 her. Dazu braucht die Fallprüfung a_U ≤ d = 1. Das folgt aus a_U = dim(A ∩ U) ≤ dim A = d und steht im Skript des Anhangs (`aU>min(d,u)`), aber nicht in (21). Ohne diese Zeile findet `omega` ein Gegenbeispiel. Die Ungleichungen σ ≤ 1 + p, p ≤ q, u − a_U ≤ q, a_b ≤ a_U, σ − p ≤ a_U und p ≤ u − a_U braucht der Schluss von §4.1 nicht.
+4. t ≤ 1 im Zweig ν = 0 stützt sich auf den Hub aus Paket 14. Für B = 4, R = 0 schließt erst „B = 2t ⇒ s ≤ t“ den Fall t = 2 aus.
+
+## Abweichungen und vorsichtigere Lesarten
+
+**hergeleitet (Prosa)** — `c16_integer_filter` setzt die zitierten Ungleichungen voraus und leitet sie nicht her. Der Satz zeigt nur, dass die Liste von §4.1 aus ihnen folgt. Ebenso setzt `fiber_b_mul` die Trennungseigenschaft von a_λ auf Ω voraus. Den Interpolationsschritt von L3, also dass a_λ-invariante Räume auch b₀-invariant sind, enthält die Datei nicht.
+
+## Build
+
+**übernommen (Quelle)** — Umgebung:
+
+- Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+- Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+- Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (`git -C .lake/packages/mathlib rev-parse HEAD`), wie in `lean/lake-manifest.json`
+- `lean/lakefile.toml` und `lean/lake-manifest.json` unverändert
+
+**übernommen (Quelle)** — Der Server `release.lean-lang.org` antwortete mit 403. Deshalb wurde das Archiv `lean-4.36.0-linux` von den GitHub-Releases von `leanprover/lean4` geladen und mit Python (`zstandard`) entpackt. Danach wurde es mit `elan toolchain link` eingebunden und für `lean/` als Override gesetzt. Der Override steht in `~/.elan`, nicht im Repo.
+
+**übernommen (Quelle)** — Die Abhängigkeiten und die neue Datei wurden wie in Bericht 15 nur für die Läufe nach `lean/` kopiert. Danach wurden sie mit `cmp` als bytegleich bestätigt und entfernt. Zuletzt gab `git status --porcelain` nur `?? erkundung/steigung-150-31/lean/paket-16/` aus, und `git diff --exit-code HEAD` endete mit Exitcode 0. Kopien (Quelle → Ziel unter `lean/`):
+
+```text
+erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean → YangBounds/SlopePolynomial.lean
+erkundung/steigung-bauplan/paket-b/SlopeFrame.lean → YangBounds/SlopeFrame.lean
+erkundung/steigung-bauplan/paket-d/SlopeErrorSpace.lean → YangBounds/SlopeErrorSpace.lean
+erkundung/steigung-bauplan/paket-e/SlopeMovingRelations1.lean → YangBounds/SlopeMovingRelations1.lean
+erkundung/steigung-bauplan/paket-f/SlopeDimensionsIntegrated.lean → YangBounds/SlopeDimensions.lean
+erkundung/steigung-150-31/lean/paket-1/SlopeBrentFixed.lean → YangBounds/SlopeBrentFixed.lean
+erkundung/steigung-150-31/lean/paket-2/SlopeBrentMoving.lean → YangBounds/SlopeBrentMoving.lean
+erkundung/steigung-150-31/lean/paket-3/SlopeQuadratic.lean → YangBounds/SlopeQuadratic.lean
+erkundung/steigung-150-31/lean/paket-4/SlopeQuadraticBound.lean → YangBounds/SlopeQuadraticBound.lean
+erkundung/steigung-150-31/lean/paket-5/SlopeGrowth.lean → YangBounds/SlopeGrowth.lean
+erkundung/steigung-150-31/lean/paket-6/SlopeGrowthTwo.lean → YangBounds/SlopeGrowthTwo.lean
+erkundung/steigung-150-31/lean/paket-6/SlopeFiberK52.lean → YangBounds/SlopeFiberK52.lean
+erkundung/steigung-150-31/lean/paket-11/SlopeHasse.lean → YangBounds/SlopeHasse.lean
+erkundung/steigung-150-31/lean/paket-13/SlopeOmega.lean → YangBounds/SlopeOmega.lean
+erkundung/steigung-150-31/lean/paket-14/SlopeRestProfiles.lean → YangBounds/SlopeRestProfiles.lean
+erkundung/steigung-150-31/lean/paket-14/SlopeTwentyOne.lean → YangBounds/SlopeTwentyOne.lean
+erkundung/steigung-150-31/lean/paket-15/SlopeFifteen.lean → YangBounds/SlopeFifteen.lean
+erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean → YangBounds/SlopeSixteen.lean
+```
+
+**übernommen (Quelle)** — Letzter Lauf, im Verzeichnis `lean/`, nachdem die Build-Produkte von `SlopeSixteen` gelöscht waren (die Abhängigkeiten waren in dieser Sitzung schon gebaut):
+
+```text
+$ timeout 1800 lake build YangBounds.SlopeSixteen
+ℹ [5384/5385] Built YangBounds.SlopeSixteen (8.2s)
+Build completed successfully (5385 jobs).
+real 0m10.128s   Exitcode 0
+
+$ timeout 1800 lake env lean YangBounds/SlopeSixteen.lean
+real 0m8.549s    Exitcode 0
+```
+
+**übernommen (Quelle)** — Die Ausgabe von `lake env lean` enthält genau 21 Zeilen, alle von `#print axioms`, und keinen Fehler und keine Warnung. Die Warnungen im Protokoll von `lake build` stammen aus älteren Dateien unter `lean/YangBounds/` (`Basic.lean`, `YangN3Teil2.lean`, `YangN3Teil3.lean` u. a.), nicht aus `SlopeSixteen.lean`. `grep -nE "sorry|admit|native_decide|^axiom|[^a-z]axiom |opaque|implemented_by|extern"` über die neue Datei findet außer den `#print axioms`-Zeilen nichts.
+
+### Probe über ZMod 2
+
+**übernommen (Quelle)** — `Char2Check16.lean` lag nur im Scratch-Verzeichnis und während des Laufs unter `lean/MatMulRank/`. Danach wurde die Datei entfernt. Inhalt: Import von `YangBounds.SlopeSixteen` und `Mathlib.Algebra.Field.ZMod`, Instanz `Fact (Nat.Prime 2)`, `#check` von `kernel_count`, `kernel_count_K2`, `six_n_sub_B_le`, `sq_minors_independent`, `triangle_coupling`, `fiber_b_mul` (je mit `K := ZMod 2`), `pencil_rank_one` (`F := ZMod 2`), `support_line`, `support_two_lines`, `c16_restriction`, `c16_inner_B_ne_two`, `HP2_le_of_inner` (je mit `k := ZMod 2`), dazu `example : CharP (ZMod 2) 2 := inferInstance`. Befehl `timeout 1800 lake env lean MatMulRank/Char2Check16.lean`, Exitcode 0, ohne Fehler und Warnung, real 2,46 s. SHA-256 der Probe: `f07744aa5b7ab0a018a0784b1c70ecbbd90b5baa1cba0b7490d8c34928396a25`. Erste Ausgabe:
+
+```text
+kernel_count : ∀ (M : YangBounds.BilinearAlgorithm (ZMod 2) 3 2 ?m.4 ?m.5),
+  YangBounds.K327.Scaled M →
+    ↑(Module.finrank (ZMod 2) ↥(K2E M)) ≤ YangBounds.Slope.hStar M + 3 * ↑(bE M) + 3 * ↑(eta M) - YangBounds.Slope.s M
+```
+
+## Aussagen-Abgleich
+
+**offen** — Es gibt keinen Hauptsatz und deshalb keine Challenge- und Solution-Datei. Ein Abgleich entfällt.
+
+## Axiome
+
+**übernommen (Quelle)** — Ausgabe von `lake env lean YangBounds/SlopeSixteen.lean`, sortiert:
+
+```text
+'YangBounds.Slope.Brent.HP2_le_of_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.brentU_eq_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.c16_inner_B_ne_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.c16_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.cLam_mul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.fiber_b_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.fiber_b_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.finrank_K2_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.inner_dim_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.kernel_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.kernel_count_K2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.pencil_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.prodCoeff_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.row_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.six_n_sub_B_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.sq_minors_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.support_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.support_line_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.support_two_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.Slope.Brent.triangle_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangBounds.c16_integer_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## Prüfsummen (SHA-256)
+
+**übernommen (Quelle)** — Neue Datei:
+
+```text
+f35c304982e2cb7ee509ec31ce2e8329ebea4a5bd98a5a955c6b9ebf0fef3df7  erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean
+```
+
+**übernommen (Quelle)** — Auftrag, Prosa-Vorlagen und Werkzeugdateien:
+
+```text
+f8f60ff377cdbe02d8dc17c4ce727c8b9f4bcda414016c753902c82aef841fbb  erkundung/char2-allgemein/auftrag-lean-c16.md
+9adcdcab248c234c41018ad31be3d27968931d527e05a3d1fc6dd9c4351c3ef4  erkundung/char2-allgemein/chatgpt-c16.md
+3aa61ef1c32b65ff442bd3d16ef383aa36c43c7d54bc6e2089e90ec38d28fb46  erkundung/char2-allgemein/chatgpt-restprofile-15-16.md
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean/lean-toolchain
+22ace114bd4f99c8096152e07a78c0f4eb5d227c42b9207e6f8fef30456c074c  lean/lake-manifest.json
+a19ec469f17e5d2b5ac0edf557f2ccd00fc4a85fb762d931088519d5fbc17787  lean/lakefile.toml
+```
+
+**übernommen (Quelle)** — Vorlagen (kopierte Abhängigkeiten):
+
+```text
+e4db8dd3292f573b42b433c28f283007d7a4cb9d7651978a86c2d32f0239c42d  erkundung/steigung-bauplan/paket-a/SlopePolynomial.lean
+f32a01f9b4f1658c76b095431bcc92f51a7440165468ab8b04c47ce6618ca416  erkundung/steigung-bauplan/paket-b/SlopeFrame.lean
+f830efcb9976278a3b1d006b5b6f4037bb69d416c0681f5e0036a21b999b14c4  erkundung/steigung-bauplan/paket-d/SlopeErrorSpace.lean
+ff999968ba60be21654392fd549b4c16e4a5fc12793cc6a8e50910c9f584b0ba  erkundung/steigung-bauplan/paket-e/SlopeMovingRelations1.lean
+8c40912a400b90330f5b270432d281ffc60e1970fa6e8d4301663b923d47f3d8  erkundung/steigung-bauplan/paket-f/SlopeDimensionsIntegrated.lean
+d0b09190df9c41d028ad06557b7ee265402dbff23ccce46d46ab37dc2996c85b  erkundung/steigung-150-31/lean/paket-1/SlopeBrentFixed.lean
+a02403d57c8fb0943125e7281dbe88556838b7ecccf804a95eb13dab65e6bc66  erkundung/steigung-150-31/lean/paket-2/SlopeBrentMoving.lean
+018d3bad30cc7054ca72ac58bf5dcce2f1c07a5344fe7b6559d37b0b71ff5001  erkundung/steigung-150-31/lean/paket-3/SlopeQuadratic.lean
+58227ac8c822bf994eafe399fa75accb345e035897ea3242b57fefafbc4f449a  erkundung/steigung-150-31/lean/paket-4/SlopeQuadraticBound.lean
+879ed0f6655cedb31aabd5bb36cef2312808f360ab6cb85a34522731be1baafe  erkundung/steigung-150-31/lean/paket-5/SlopeGrowth.lean
+67c3cc72b79ae979dcafdbc19b661da2e6c11d7c4417ba776b51427da6aa6042  erkundung/steigung-150-31/lean/paket-6/SlopeGrowthTwo.lean
+9d69951041c41c746cfb90e36e1d8f11bb63b730ffc6f9fa6b53316d5c47ff5c  erkundung/steigung-150-31/lean/paket-6/SlopeFiberK52.lean
+70402386a3db183770f52f8e31a682aedb9855d201085e3a138dcc38142a136f  erkundung/steigung-150-31/lean/paket-11/SlopeHasse.lean
+a99df51d1cb15d8514f294f3433046e2062ff2a68843aedfc3c3201e35b65137  erkundung/steigung-150-31/lean/paket-13/SlopeOmega.lean
+e473a55dfe98876df401e442fac30067ffe99a14e203f731f6589d3b5123c7f5  erkundung/steigung-150-31/lean/paket-14/SlopeRestProfiles.lean
+d148b252cb29e399145639c19c4cd0d42b3b2c1749f90a2ac7bad24e87d164a8  erkundung/steigung-150-31/lean/paket-14/SlopeTwentyOne.lean
+4f0df89fe52e293b6d47954835be58da75881d2e56a2efae34e18ca34b49421b  erkundung/steigung-150-31/lean/paket-15/SlopeFifteen.lean
+```
+
+**übernommen (Quelle)** — Probe `Char2Check16.lean` (entfernt): `f07744aa5b7ab0a018a0784b1c70ecbbd90b5baa1cba0b7490d8c34928396a25`.
+
+## Verbrauch
+
+**übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Zwei Rechenblöcke: der erste von etwa 07:59 bis 08:29 UTC (Lean-Arbeit), der zweite ab 08:29 UTC (letzter Build, Probe, Aufräumen, Bericht). Kein Lean-Lauf dauerte länger als wenige Minuten.
+
+## Was offen bleibt
+
+**offen** — Der Hauptsatz 24·16 + 7 ≤ 5·R(⟨3,2,16⟩) ist nicht erreicht. Es fehlen genau diese Schritte:
+
+1. **B = 2 bei w = 0.** (16) verlangt dann dim HP₂ ≥ 24 (`c16_restriction`). Die Prosa (§3.2, (25)) schließt das mit dim HP₂ ≤ 18 aus den zwei linearen Syzygien von [W | a₁W | a₂W] (Rang 7) aus. Dazu fehlen in Lean die Syzygien als Objekte, ihre 3×2-Polynommatrix und die Schranke für HP₂.
+2. **Budgets (20) bis (22) als Sätze über das Verfahren.** U, A, a_U, a_b, M_Y, Y, ν, q_Y, ε, σ und p sind in Lean nicht definiert. `c16_integer_filter` zeigt nur, dass die Liste von §4.1 aus diesen Ungleichungen folgt.
+3. **Sättigung (35)/(10), (24) und (32) bis (34).** Sie sind nicht formalisiert.
+4. **Ausschlüsse von `chatgpt-c16.md`.** §2 (B = 4, mit der Normalform `pencil_rank_one` als erstem Schritt), der Gradientensatz und (21)/(23) aus §3.1, §4 und §5 fehlen. Von ihren Stützlemmata sind L1, der erste Teil von L2, die Faserteile von L3 und (20) vorhanden. Es fehlen der zweite Teil von L2 (Form (9)) und die Interpolation in L3 (a_λ-Invarianz ⇒ b₀-Invarianz).
+5. **Zusammenbau.** Wie in Paket 15 wäre zuletzt die Zählung über m = 16 bis zur Aussage über `MatMulRank.tensorRank` zu führen, mit Challenge, Solution und Aussagen-Abgleich.
+
+**hergeleitet (Prosa)** — Keiner der offenen Schritte ist an einem Prosa-Schritt gescheitert, der sich als falsch erwiesen hätte. Sie sind aus Zeitgründen nicht begonnen. Die Befunde 1 bis 4 oben sind Ergänzungen oder Präzisierungen, keine Widersprüche zur Prosa.
