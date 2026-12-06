@@ -471,3 +471,31 @@ f8f60ff377cdbe02d8dc17c4ce727c8b9f4bcda414016c753902c82aef841fbb  erkundung/char
 ## Verbrauch (dritter Block)
 
 **übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Ein Block, von 10:09 UTC bis zum Abschluss vor 10:25 UTC. Jeder Lean-Lauf dauerte unter einer Minute.
+
+---
+
+# Nachtrag: vierte Folge (bis zu drei Blöcke, gleicher Zweig, gleicher Pull Request)
+
+**übernommen (Quelle)** — Auftrag von Justus, in dieser Reihenfolge: (1) Satz „B ≠ 4“ mit drei guten Richtungen, Fallunterscheidung aus §2, Rang ≤ 1 aus den Kernvektoren, Anschluss von `pencil_rank_one` an `common_kernel_false` und `image_line_false`, Fasereigenschaft über `moving_fiberProp`, trennende Richtung und W ≠ 0. (2) Zweig B = 3: die drei fehlenden Ungleichungen, dann B ≠ 3. (3) §3 und Zusammenbau bis 24·16 + 7 ≤ 5·R(⟨3,2,16⟩) für Körper mit 2 ≠ 0, Challenge/Solution und Aussagen-Abgleich. Charakteristik 2 nicht anfangen. Nach jedem erreichten Punkt committen und pushen. Beginn 10:35 UTC.
+
+## Punkt 1: B ≠ 4 (Stand des ersten Commits dieser Folge)
+
+**übernommen (Quelle)** — Zeilen in `SlopeSixteen.lean` in der Fassung mit SHA-256 `bfef5f4b2fa362f12570ae13fa61176b230695284b88ee2f7db1b143205d86c8`. Die Einfügungen verschieben die Zeilen ab 2186 gegenüber dem dritten Nachtrag.
+
+| Name | Zeile | Inhalt |
+|---|---|---|
+| `mulQ`, `mulQ_apply` | 2186, 2189 | M_a : U → V/U, y ↦ a y + U |
+| `rank_le_one_of_ker` | 2193 | dim U = 2 und ein Kernvektor ≠ 0 ⇒ Rang ≤ 1 |
+| `indep_dir` | 2202 | (1, t), (1, t′) mit t ≠ t′ sind unabhängig |
+| `exists_bad_c` | 2680 | endliche Ausnahmemenge: außerhalb ist c_{(1,t)} ≠ 0 auf ganz Ω (je Punkt von Ω höchstens ein t, `Scaled` schließt c₁ = c₂ = 0 auf Ω aus) |
+| `exists_bad_sep` | 2697 | endliche Ausnahmemenge: außerhalb trennt (1, t) die a-Punkte von Ω (je Paar verschiedener Punkte höchstens ein t) |
+| `c16_B_ne_four` | 2718 | `Moves alg M`, `Scaled M`, `FiberProp M`, g = 0, d = 1, s = 3 ⇒ B ≠ 4 |
+| `c16_B_ne_four_of_alg` | 2825 | dasselbe mit `Scaled alg`, `FiberProp alg` statt `FiberProp M` (über `moving_fiberProp`) |
+
+**hergeleitet (Prosa)** — Gang von `c16_B_ne_four`:
+- **W ≠ 0:** aus s = 3 gibt es h ∈ V₀ mit h ≠ 0.
+- **Drei Richtungen:** Weil RatFunc k unendlich ist, liegt eine Menge T von drei Werten außerhalb beider Ausnahmemengen. Jedes t ∈ T ist gut und trennend. `c16_B4_hypotheses` gibt für jedes solche t: ν = 0, u = 2, B + R = 4, a_b = 0.
+- **Fall §2.1:** Ist U für ein Paar t ≠ t′ aus T r_c-invariant, greift `ratio_invariant_branch_false`.
+- **Andernfalls:** Für jedes t ∈ T gibt es ein x ∈ U mit r_c x ∉ U, mit einem t′ ∈ T, t′ ≠ t. `pencil_kernel` liefert dann einen Kernvektor von M_{(1,t)}, `pencil_kernel_all` einen für jedes Glied. `rank_le_one_of_ker` gibt Rang ≤ 1 für M₁, M₂ und M₁ + M₂, und `pencil_rank_one` teilt in zwei Fälle. Gemeinsamer Kernvektor f: a₁f, a₂f ∈ U, dann `common_kernel_false`. Gemeinsame Bildgerade: (UP₁)/U liegt in Bild M₁ + Bild M₂, also dim UP₁ ≤ 2 + 1 = 3 (`finrank_map_mkQ_add`), dann `image_line_false`.
+
+**hergeleitet (Prosa)** — Damit ist B = 4 im Profil von C16 in jeder Charakteristik ausgeschlossen, unter `FiberProp` (über `moving_fiberProp` aus `FiberProp alg`). Gebraucht wird keine Annahme über die Charakteristik. `#print axioms` meldet für beide Sätze genau `[propext, Classical.choice, Quot.sound]`. Die Datei kompiliert mit `lake env lean` ohne Warnung und ohne Fehler. Der vollständige Build folgt am Ende dieser Folge.

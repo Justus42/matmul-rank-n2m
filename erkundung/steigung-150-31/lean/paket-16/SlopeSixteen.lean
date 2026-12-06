@@ -2182,6 +2182,34 @@ theorem pencil_kernel_all {U : Submodule K (Fin r → K)} (hU : finrank K U = 2)
     simp only [Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul]
     ring
 
+/-- `y ↦ a y + U` on `U`. -/
+def mulQ (U : Submodule K (Fin r → K)) (a : Fin r → K) : ↥U →ₗ[K] (Fin r → K) ⧸ U :=
+  U.mkQ ∘ₗ LinearMap.mulLeft K a ∘ₗ U.subtype
+
+theorem mulQ_apply (U : Submodule K (Fin r → K)) (a : Fin r → K) (y : ↥U) :
+    mulQ U a y = U.mkQ (a * y) := rfl
+
+/-- A map on a plane with a nonzero kernel vector has rank at most one. -/
+theorem rank_le_one_of_ker {U : Submodule K (Fin r → K)} {Q : Type*} [AddCommGroup Q]
+    [Module K Q] (f : ↥U →ₗ[K] Q) (hU : finrank K U = 2) {y : ↥U} (hy : y ≠ 0)
+    (hf : f y = 0) : finrank K (LinearMap.range f) ≤ 1 := by
+  have h := LinearMap.finrank_range_add_finrank_ker f
+  have hne : LinearMap.ker f ≠ ⊥ := fun hb => hy ((Submodule.eq_bot_iff _).mp hb y hf)
+  have := Submodule.finrank_eq_zero.not.mpr hne
+  omega
+
+/-- Two directions `(1, t)`, `(1, t')` with `t ≠ t'` are independent. -/
+theorem indep_dir {t t' : K} (h : t ≠ t') :
+    LinearIndependent K ![(![1, t] : Fin 2 → K), ![1, t']] := by
+  rw [LinearIndependent.pair_iff]
+  intro a b hab
+  have e0 := congrFun hab 0
+  have e1 := congrFun hab 1
+  simp at e0 e1
+  have hb : b * (t' - t) = 0 := by linear_combination e1 - t * e0
+  have hb0 := (mul_eq_zero.mp hb).resolve_right (sub_ne_zero.mpr (Ne.symm h))
+  exact ⟨by linear_combination e0 - hb0, hb0⟩
+
 end Interp
 
 section L3
@@ -2648,6 +2676,156 @@ theorem image_line_false (hm : Moves alg M) (hs : Scaled M) (hF : FiberProp M)
     rw [← hUdef] at hDdim
     omega
 
+/-- On `Ω`, `c_{(1,t)}` vanishes for at most finitely many `t`. -/
+theorem exists_bad_c (hs : Scaled M) :
+    ∃ Bad : Finset F, ∀ t ∉ Bad, ∀ p ∈ Om M, cLam M ![1, t] p ≠ 0 := by
+  classical
+  refine ⟨(Om M).image fun p => -cVec M 1 p / cVec M 2 p, fun t ht p hp h => ?_⟩
+  have he : cLam M ![1, t] p = cVec M 1 p + t * cVec M 2 p := by simp [cLam]
+  rw [he] at h
+  by_cases h2 : cVec M 2 p = 0
+  · have h1 : cVec M 1 p = 0 := by simpa [h2] using h
+    have hY := ((scaled_basics_gen M hs).2.2.2.2 p).mpr ⟨h1, h2⟩
+    have hO := satzG_mem_Om.mp hp
+    omega
+  · apply ht
+    refine Finset.mem_image.mpr ⟨p, hp, ?_⟩
+    rw [div_eq_iff h2]
+    linear_combination -h
+
+/-- All but finitely many directions `(1, t)` separate the `a`-points of `Ω`. -/
+theorem exists_bad_sep :
+    ∃ Bad : Finset F, ∀ t ∉ Bad, ∀ p ∈ Om M, ∀ p' ∈ Om M,
+      lVec M ![1, t] p = lVec M ![1, t] p' →
+        aVec M 1 p = aVec M 1 p' ∧ aVec M 2 p = aVec M 2 p' := by
+  classical
+  refine ⟨(Om M ×ˢ Om M).image fun q =>
+      -(aVec M 1 q.1 - aVec M 1 q.2) / (aVec M 2 q.1 - aVec M 2 q.2),
+    fun t ht p hp p' hp' h => ?_⟩
+  have he (q : Fin r) : lVec M ![1, t] q = aVec M 1 q + t * aVec M 2 q := by simp [lVec]
+  rw [he, he] at h
+  by_cases h2 : aVec M 2 p = aVec M 2 p'
+  · rw [h2] at h
+    exact ⟨by linear_combination h, h2⟩
+  · exfalso
+    apply ht
+    refine Finset.mem_image.mpr ⟨(p, p'), Finset.mem_product.mpr ⟨hp, hp'⟩, ?_⟩
+    rw [div_eq_iff (sub_ne_zero.mpr h2)]
+    linear_combination -h
+
+/-- §2 of `chatgpt-c16.md`, assembled: in the profile `g = 0`, `d = 1`, `s = 3`, with the
+fibre property, the defect `B = 4` is impossible (every characteristic). -/
+theorem c16_B_ne_four (hm : Moves alg M) (hs : Scaled M) (hF : FiberProp M) (hg : g M = 0)
+    (hd : d M = 1) (hsv : s M = 3) : bE M ≠ 4 := by
+  classical
+  intro hB
+  let : Infinite F := infinite_ratFunc k
+  set U := R328.Usp M with hUdef
+  -- `W ≠ 0`
+  obtain ⟨h, hW, h0⟩ : ∃ h ∈ V0 M, h ≠ 0 := by
+    have hfr : finrank F (V0 M) ≠ 0 := by
+      have : s M = (finrank F (V0 M) : ℤ) := rfl
+      omega
+    exact Submodule.exists_mem_ne_zero_of_ne_bot (fun hb => hfr (by rw [hb, finrank_bot]))
+  -- three good, separating directions `(1, t)`
+  obtain ⟨B1, hB1⟩ := exists_bad_c (M := M) hs
+  obtain ⟨B2, hB2⟩ := exists_bad_sep (M := M)
+  have hinf : (Set.univ \ (↑(B1 ∪ B2) : Set F)).Infinite :=
+    Set.infinite_univ.sdiff (Finset.finite_toSet _)
+  obtain ⟨T, hTsub, hTcard⟩ := hinf.exists_subset_card_eq 3
+  have good (t : F) (ht : t ∈ T) :
+      (∀ p ∈ Om M, cLam M ![1, t] p ≠ 0) ∧
+        (∀ p ∈ Om M, ∀ p' ∈ Om M, lVec M ![1, t] p = lVec M ![1, t] p' →
+          aVec M 1 p = aVec M 1 p' ∧ aVec M 2 p = aVec M 2 p') := by
+    have hn : t ∉ B1 ∪ B2 := by
+      have := (hTsub ht).2
+      simpa using this
+    exact ⟨hB1 t (fun h' => hn (Finset.mem_union_left _ h')),
+      hB2 t (fun h' => hn (Finset.mem_union_right _ h'))⟩
+  have hyp (t : F) (ht : t ∈ T) := c16_B4_hypotheses hm hs hg hd ![1, t] (good t ht).1 hB
+  have hlv (t : F) : lVec M ![1, t] = aVec M 1 + t • aVec M 2 := by
+    funext p; simp [lVec]
+  obtain ⟨t₀, ht₀⟩ : ∃ t, t ∈ T := Finset.card_pos.mp (by omega)
+  obtain ⟨t₁, ht₁, h01⟩ := Finset.exists_mem_ne (by omega : 1 < T.card) t₀
+  obtain ⟨hν₀, hu, hBR₀, haB⟩ := hyp t₀ ht₀
+  by_cases hA : ∃ t ∈ T, ∃ t' ∈ T, t ≠ t' ∧
+      ∀ x ∈ U, (fun p => cLam M ![1, t'] p / cLam M ![1, t] p) * x ∈ U
+  · -- §2.1
+    obtain ⟨t, ht, t', ht', hne, hinv⟩ := hA
+    obtain ⟨hν, -, hBR, -⟩ := hyp t ht
+    obtain ⟨hν', -, -, -⟩ := hyp t' ht'
+    exact ratio_invariant_branch_false hm hs (indep_dir hne) (good t ht).1 hν hν' hu hBR haB
+      hinv hW h0
+  · push Not at hA
+    have hU2 : finrank F U = 2 := hu
+    -- every good direction has a kernel vector (§2.2, first step)
+    have hker : ∀ t ∈ T, ∃ y ∈ U, y ≠ 0 ∧ (aVec M 1 + t • aVec M 2) * y ∈ U := by
+      intro t ht
+      obtain ⟨t', ht', hne⟩ := Finset.exists_mem_ne (by omega : 1 < T.card) t
+      obtain ⟨x, hx, hnot⟩ := hA t ht t' ht' (Ne.symm hne)
+      obtain ⟨hν, -, hBR, -⟩ := hyp t ht
+      obtain ⟨hν', -, -, -⟩ := hyp t' ht'
+      obtain ⟨y, hy, hy0, hly⟩ := pencil_kernel M hs (good t ht).1 hν hν' hu hBR hx hnot
+      exact ⟨y, hy, hy0, by rwa [hlv] at hly⟩
+    have hall := pencil_kernel_all hU2 (aVec M 1) (aVec M 2) (by omega : 2 < T.card) hker
+    -- rank ≤ 1 for `M₁`, `M₂`, `M₁ + M₂`
+    have rk (x z : F) : finrank F (LinearMap.range (x • mulQ U (aVec M 1) + z • mulQ U (aVec M 2)))
+        ≤ 1 := by
+      obtain ⟨y, hy, hy0, hya⟩ := hall x z
+      refine rank_le_one_of_ker _ hU2 (y := ⟨y, hy⟩) (fun e => hy0 (congrArg Subtype.val e)) ?_
+      rw [LinearMap.add_apply, LinearMap.smul_apply, LinearMap.smul_apply, mulQ_apply,
+        mulQ_apply, ← map_smul, ← map_smul, ← map_add, Submodule.mkQ_apply,
+        Submodule.Quotient.mk_eq_zero]
+      convert hya using 1
+      funext p
+      simp only [Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul]
+      ring
+    have r1 : finrank F (LinearMap.range (mulQ U (aVec M 1))) ≤ 1 := by
+      have := rk 1 0
+      rwa [one_smul, zero_smul, add_zero] at this
+    have r2 : finrank F (LinearMap.range (mulQ U (aVec M 2))) ≤ 1 := by
+      have := rk 0 1
+      rwa [one_smul, zero_smul, zero_add] at this
+    have r12 : finrank F (LinearMap.range (mulQ U (aVec M 1) + mulQ U (aVec M 2))) ≤ 1 := by
+      have := rk 1 1
+      rwa [one_smul, one_smul] at this
+    rcases pencil_rank_one hU2 _ _ r1 r2 r12 with ⟨x, hx0, h1, h2⟩ | hline
+    · -- §2.3
+      have m1 : aVec M 1 * (x : V) ∈ U := by
+        rw [mulQ_apply, Submodule.mkQ_apply, Submodule.Quotient.mk_eq_zero] at h1
+        exact h1
+      have m2 : aVec M 2 * (x : V) ∈ U := by
+        rw [mulQ_apply, Submodule.mkQ_apply, Submodule.Quotient.mk_eq_zero] at h2
+        exact h2
+      obtain ⟨hν, -, hBR, -⟩ := hyp t₀ ht₀
+      exact common_kernel_false hm hs hF (good t₀ ht₀).2 (good t₀ ht₀).1 hν hu hBR haB x.2
+        (fun e => hx0 (Subtype.ext e)) m1 m2 hW h0
+    · -- §2.4
+      have hmap : (subP1 M U).map U.mkQ ≤
+          LinearMap.range (mulQ U (aVec M 1)) ⊔ LinearMap.range (mulQ U (aVec M 2)) := by
+        rw [subP1, Submodule.map_sup, Submodule.map_sup]
+        refine sup_le (sup_le ?_ ?_) ?_
+        · rintro _ ⟨y, hy, rfl⟩
+          rw [Submodule.mkQ_apply, (Submodule.Quotient.mk_eq_zero U).mpr hy]
+          exact Submodule.zero_mem _
+        · rintro _ ⟨_, ⟨y, hy, rfl⟩, rfl⟩
+          exact Submodule.mem_sup_left ⟨⟨y, hy⟩, rfl⟩
+        · rintro _ ⟨_, ⟨y, hy, rfl⟩, rfl⟩
+          exact Submodule.mem_sup_right ⟨⟨y, hy⟩, rfl⟩
+      have hle : U ≤ subP1 M U := le_sup_left.trans le_sup_left
+      have hq := YangN3Teil3.finrank_map_mkQ_add (subP1 M U) U hle
+      have hm' := Submodule.finrank_mono hmap
+      have hP1 : finrank F (subP1 M U) ≤ 3 := by omega
+      obtain ⟨hν, -, hBR, -⟩ := hyp t₀ ht₀
+      exact image_line_false hm hs hF (indep_dir (Ne.symm h01)) (good t₀ ht₀).2
+        (good t₀ ht₀).1 hν hu hBR haB hP1 hW h0
+
+/-- `c16_B_ne_four` with the fibre property of the moving frame from that of `alg`
+(`moving_fiberProp`, package 6/15). -/
+theorem c16_B_ne_four_of_alg (hsa : Scaled alg) (hfa : FiberProp alg) (hm : Moves alg M)
+    (hs : Scaled M) (hg : g M = 0) (hd : d M = 1) (hsv : s M = 3) : bE M ≠ 4 :=
+  c16_B_ne_four hm hs (moving_fiberProp hsa hfa hs hm) hg hd hsv
+
 end Ratio
 
 end YangBounds.Slope.Brent
@@ -2660,6 +2838,8 @@ open YangBounds.Slope.Brent in
 #print axioms YangBounds.Slope.Brent.c16_B4_hypotheses
 #print axioms YangBounds.Slope.Brent.pencil_minor
 #print axioms YangBounds.Slope.Brent.pencil_kernel_all
+#print axioms YangBounds.Slope.Brent.c16_B_ne_four
+#print axioms YangBounds.Slope.Brent.c16_B_ne_four_of_alg
 open YangBounds.Slope.Brent in
 #print axioms polyAt_mul_mem
 open YangBounds.Slope.Brent in
