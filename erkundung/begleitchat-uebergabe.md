@@ -19,7 +19,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil.
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundsiebenunddreißigste**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundachtunddreißigste**.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
@@ -50,6 +50,7 @@ Siehe `erkundung/lage-n2m.md` (Lagebild, wird überschrieben). Das Inhaltsverzei
 
 ## Ausstehend
 
+- **Laufend (Aufträge vom 06.12.2026, parallel):** Claude Code, Lean-Paket 17 für 402/83 (`steigung-150-31/auftrag-lean-402-83.md`); ChatGPT, geschlossene Prosa für C16 in Charakteristik 2 (`char2-allgemein/auftrag-chatgpt-c16-char2-abschluss.md`); ChatGPT in einem eigenen Chat, Gegenlesung zu Fables A₉-Text.
 - **Steigung:** 402/83 über jedem Körper, von Claude Code hergeleitet und von ChatGPT gegengelesen (Lesenotizen `steigung-150-31/quadratisch/pruefung-claudecode-606-char2.md`, `pruefung-chatgpt-gegenlesung-r43.md`). Nächster Schritt: Lean nach ChatGPTs Bauplan (§6). Antigravity, Rangschranke (9) für 39/8 bei 2 ≠ 0, laufend oder offen.
 - **A₉ bei u_Ω = 7:** ChatGPT (ρ = 1, 2), Astra (ρ = 3, PR #548) und Fable (Console, `char2-allgemein/claude/fable-a9-interpolation.md`) ohne Abschluss. Neu von Fable: Sätze A bis C für alle ρ zugleich, darunter Σ_β δ_β ≥ 11. Lesenotizen `pruefung-a9-rho.md` und `claude/pruefung-fable-a9-interpolation.md`. Nächster sinnvoller Schritt: Gegenlesung von Fables Satz C durch ChatGPT oder Antigravity und die dort vorgeschlagenen endlichen Rechnungen. Gegenlesung von Fables Text durch ChatGPT beauftragt (`char2-allgemein/claude/auftrag-chatgpt-gegenlesung-fable-a9.md`).
 - **Paket 16** (PR #531): Hauptsatz für 2 ≠ 0 ohne `sorry`. In Charakteristik 2 fehlen in Lean nur noch w = 0 bei B = 3 und der Y-Linien-Zweig ν = 1; dort ist auch die Prosa nicht in sich geschlossen. ChatGPTs Kappen aus `chatgpt-gegenlesung-r43.md` §2–§3 könnten für w = 0 helfen. Lesenotizen `pruefung-paket-16-zusammenbau.md`, `pruefung-paket-16-char2.md`, `pruefung-paket-16-char2-rest.md`. Gegenlesung der Lean-Aussagen nur durch ein Nicht-Claude-Modell.

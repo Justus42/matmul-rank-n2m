@@ -2977,6 +2977,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Paket 16 in Charakteristik 2** (Claude Code, PR #531, `SlopeSixteenCharTwo.lean`): die drei offenen Ungleichungen in Lean; Zweigliste bei B = 3 in jeder Charakteristik; Quadrat-Ebene (30) für ν = 0 über einen Gradientensatz; der Zweig w = 1, B = 3, R = 0, ν = 0 fällt. Offen: w = 0 (Prosa nur in `chatgpt-restprofile-15-16.md`), ν = 1, R = 1, Hauptsatz über jedem Körper. Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-16-char2.md` (Datei, Prüfsumme, Schlüsselwörter und Sätze nachgesehen, kein eigener Build).
 - **Auftrag an Fable:** `erkundung/char2-allgemein/auftrag-fable-a9-interpolation.md` enthält Prompt, Problemstellung und Auszüge der vier Quellen zu A₉ bei u_Ω = 7 in einer Datei, zum Einfügen in die Claude Console. Gesucht ist eine strukturelle Idee für das gekoppelte Interpolationsproblem.
 - Auftrag `erkundung/char2-allgemein/auftrag-lean-c16-char2-rest.md` an Claude Code: Halbstetigkeit der Ränge, w = 0, ν = 1, R = 1 und Hauptsatz für m = 16 über jedem Körper.
+- Aufträge: `erkundung/steigung-150-31/auftrag-lean-402-83.md` (Claude Code, Lean-Paket 17 für 402/83 nach ChatGPTs Bauplan) und `erkundung/char2-allgemein/auftrag-chatgpt-c16-char2-abschluss.md` (ChatGPT, geschlossene Prosa für w = 0 und den Y-Linien-Zweig).
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -2987,6 +2988,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **`erkundung/steigung-150-31/quadratisch/claudecode-606-char2.md`** (Claude Code, Opus 5.5; PR #551, mit `char2_lp.py` und `gf2k_check.py`): In der Kette zu 606/125 wird 2 ≠ 0 nur bei Q17/Q18 und L4 ⇒ Q19 gebraucht. Q19 ist charakteristikfrei ersetzbar, Q17/Q18 nicht (Verlust 2δ_T, Schranke (D)). Neues charakteristikfreies Lemma R43: s ≤ t + 3κ + 4ν. Mit R43 ergibt das exakte LP die Steigung 402/83 ≈ 4,8434 über jedem Körper. Befund zur Vorlage: Der Restkern des Dreieckszeugen ist nur bei T_E = 0 rein diagonal.
 - Kontrolle des Chats: beide Skripte ausgeführt, Ausgaben zeichengleich; R43 von Hand nachgerechnet, kein Fehler gefunden. Die alte Abzählung für Charakteristik 2 mit der schwächeren δ_T-Schranke neu gerechnet: B₁₀, B₁₁, E₁₁ und die A-Familie unverändert, bei C₁₁ im ungünstigsten Fall 258 Tupel mehr. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-claudecode-606-char2.md`.
+- Aufträge: `erkundung/steigung-150-31/auftrag-lean-402-83.md` (Claude Code, Lean-Paket 17 für 402/83 nach ChatGPTs Bauplan) und `erkundung/char2-allgemein/auftrag-chatgpt-c16-char2-abschluss.md` (ChatGPT, geschlossene Prosa für w = 0 und den Y-Linien-Zweig).
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -3029,6 +3031,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **`erkundung/steigung-150-31/quadratisch/chatgpt-gegenlesung-r43.md`** (ChatGPT): R43 trägt charakteristikfrei; direkte Elimination (C1) gibt 402m ≤ 83·R_K(⟨3,2,m⟩) über jedem Körper. Claudes Einwand gegen den rein diagonalen Restkern trägt nicht: Im vollständigen Dreieckszeugen erzwingt f₀ = 0 schon y = 0; die alten Kappen der Restprofile gelten. Zusätzlich 1806/373 in Charakteristik 2 ohne R43. LP-Optima mit unabhängigem Zertifikatscheck bestätigt. Lean-Bauplan für 402/83.
 - Kontrolle des Chats: Prüfskript ausgeführt, Ausgabe zeichengleich; Elimination zu (C1) und der Schritt y = 0 von Hand nachgerechnet. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-chatgpt-gegenlesung-r43.md`.
 - Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-fable-a9.md`: ChatGPT liest Fables Sätze A bis C zu A₉ gegen, Satz C zuerst.
+- Aufträge: `erkundung/steigung-150-31/auftrag-lean-402-83.md` (Claude Code, Lean-Paket 17 für 402/83 nach ChatGPTs Bauplan) und `erkundung/char2-allgemein/auftrag-chatgpt-c16-char2-abschluss.md` (ChatGPT, geschlossene Prosa für w = 0 und den Y-Linien-Zweig).
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -3038,6 +3041,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Paket 16 in Charakteristik 2** (Claude Code, PR #531, Auftrag `auftrag-lean-c16-char2-rest.md`): Halbstetigkeit der Ränge und unendlich viele gute Richtungen in Lean; R = 1 (§5) fällt unter `FiberProp`; bei w = 1 bleibt nur der Y-Linien-Zweig ν = 1. Offen: w = 0 und ν = 1, damit kein Hauptsatz über jedem Körper. Befund: §4.2 von `chatgpt-c16.md` ist nicht in sich geschlossen. Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-16-char2-rest.md` (Datei, Prüfsumme, Schlüsselwörter und Sätze nachgesehen, kein eigener Build).
+- Aufträge: `erkundung/steigung-150-31/auftrag-lean-402-83.md` (Claude Code, Lean-Paket 17 für 402/83 nach ChatGPTs Bauplan) und `erkundung/char2-allgemein/auftrag-chatgpt-c16-char2-abschluss.md` (ChatGPT, geschlossene Prosa für w = 0 und den Y-Linien-Zweig).
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
