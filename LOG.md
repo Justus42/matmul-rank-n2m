@@ -3533,3 +3533,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertzweiundsechzigster Teil: Aufträge zum Relationsfilter von A₁₀ und zu kurzen Verfahren für die Rangschranke
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Auftrag** `erkundung/char2-allgemein/auftrag-chatgpt-a10-z7-kern.md`: ChatGPT sucht das Kernmodell zusammen mit dem Relationsfilter Z7 für n = 11 bis 14 vollständig durch, einschließlich freiwilliger h-Gleichheiten, und rechnet die offenen Doppelgeraden-Fälle für n = 13 zu Ende.
+- **Auftrag** `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a10-kern.md`: Opus liest Z7, das Peeling, Lemma D, Z6 und die Modelltreue von K(n) gegen und prüft die vier Blätter mit eigenem Skript.
+- **Auftrag** `erkundung/steigung-150-31/auftrag-antigravity-kurzverfahren-tlambda.md`: Antigravity (Gemini 4 Neon, Reasoning hoch) sucht echte Verfahren mit t_λ > 0 und kleinem Abstand zu (9), vorrangig im reinen d-Stratum.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
