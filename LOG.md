@@ -2866,3 +2866,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag an GPT 6.2 Astra, abgesprochen mit Justus als Rückfall nach ChatGPT: `erkundung/char2-allgemein/openrouter/auftrag-astra-a-familie.md`. Abgabe als Batch über die Bridge, Antwort folgt unter `openrouter/`.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Batch).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundzwanzigster Teil: Paket 16, Zwischenstand
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Paket 16** (Claude Code, Opus, PR #531, Folgeauftrag im selben Zweig): B ≠ 2 in beiden Zweigen in Lean; Budgets, Sättigung und Ratio-Invarianz; die Zweige §2.1, §2.3 und §2.4 sind unter Annahmen ausgeschlossen, die noch nicht hergeleitet sind. Der Hauptsatz für m = 16 fehlt. Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-16-teil.md`.
+- Nachtrag zu Teil 119: Der Astra-Batch zur A-Familie ging ohne ausdrückliche Freigabe von Justus für diese Anfrage hinaus. Justus will jede Anfrage über die Bridge einzeln freigeben.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
