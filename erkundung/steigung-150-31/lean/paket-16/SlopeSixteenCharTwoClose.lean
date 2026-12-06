@@ -750,4 +750,115 @@ theorem c16_w0_R1_DE_eq_DH (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 
 
 end DiagSurj
 
+section YLine
+
+variable {k : Type v} [Field k] {m r : ℕ}
+variable {alg : BilinearAlgorithm k 3 2 m r}
+variable {M : BilinearAlgorithm (RatFunc k) 3 2 m r}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin r → F)
+local notation "H" => S8.f0N
+
+theorem inner_mul_mem_H {h₀ : V} (hI : h₀ ∈ Isp M) :
+    h₀ ∈ H M ∧ aVec M 1 * h₀ ∈ H M ∧ aVec M 2 * h₀ ∈ H M ∧ aVec M 1 * aVec M 1 * h₀ ∈ H M ∧
+      aVec M 1 * aVec M 2 * h₀ ∈ H M ∧ aVec M 2 * aVec M 2 * h₀ ∈ H M := by
+  have hq (b : Fin 6) : quadWeight M b * h₀ ∈ H M := quad_mul_mem_H hI b
+  refine ⟨?_, hq 1, hq 2, hq 3, hq 4, hq 5⟩
+  simpa [quadWeight] using hq 0
+
+/-- (A18), `w = 1`: with `0 ≠ h₀ ∈ I` and `dim H = 7`, the diagonal image has codimension at
+most three in `HP₂`. Every quartic multiple of `h₀` is a square times a quadratic multiple, and
+`H = h₀P₂ ⊕ Fh′`; only `a₁h′`, `a₂h′`, `a₁a₂h′` may be missing. -/
+theorem HP2_le_diag_add_three (hm : Moves alg M) (hn : finrank F (H M) = 7) {h₀ : V}
+    (hI : h₀ ∈ Isp M) (h0 : h₀ ≠ 0) :
+    finrank F (HP2 M) ≤ finrank F (LinearMap.range (diagEval M)) + 3 := by
+  classical
+  set R := LinearMap.range (diagEval M) with hRdef
+  obtain ⟨q0, q1, q2, q3, q4, q5⟩ := inner_mul_mem_H hI
+  have hR {v w : V} (e : v = w) (hw : w ∈ R) : v ∈ R := e ▸ hw
+  -- `a₁y, a₂y, a₁a₂y ∈ R` for `y ∈ h₀P₂`
+  let S : Submodule F V := R.comap (LinearMap.mulLeft F (aVec M 1)) ⊓
+    R.comap (LinearMap.mulLeft F (aVec M 2)) ⊓ R.comap (LinearMap.mulLeft F (aVec M 1 * aVec M 2))
+  have hS : quadSpan M h₀ ≤ S := by
+    rw [quadSpan, Submodule.span_le]
+    rintro _ ⟨b, rfl⟩
+    show (aVec M 1 * (quadWeight M b * h₀) ∈ R ∧ aVec M 2 * (quadWeight M b * h₀) ∈ R) ∧
+      aVec M 1 * aVec M 2 * (quadWeight M b * h₀) ∈ R
+    fin_cases b <;> simp only [quadWeight, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk,
+      Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.cons_val,
+      Matrix.vecHead, Matrix.vecTail, Function.comp_apply, one_mul]
+    · exact ⟨⟨diag_mem0 q1, diag_mem0 q2⟩, diag_mem0 q4⟩
+    · exact ⟨⟨hR (by ring) (diag_mem1 q0), diag_mem0 (by rw [← mul_assoc, mul_comm (aVec M 2)]; exact q4)⟩,
+        hR (by ring) (diag_mem1 q2)⟩
+    · exact ⟨⟨diag_mem0 (by rw [← mul_assoc]; exact q4),
+        hR (by simp only [Matrix.cons_val_succ, Matrix.cons_val_zero]; ring) (diag_mem2 q0)⟩,
+        hR (by simp only [Matrix.cons_val_succ, Matrix.cons_val_zero]; ring) (diag_mem2 q1)⟩
+    · exact ⟨⟨hR (by ring) (diag_mem1 q1), hR (by ring) (diag_mem1 q2)⟩, hR (by ring) (diag_mem1 q4)⟩
+    · exact ⟨⟨hR (by ring) (diag_mem1 q2), hR (by ring) (diag_mem2 q1)⟩, hR (by ring) (diag_mem1 q5)⟩
+    · exact ⟨⟨hR (by ring) (diag_mem2 q1), hR (by ring) (diag_mem2 q2)⟩, hR (by ring) (diag_mem2 q4)⟩
+  -- `H = h₀P₂ ⊕ Fh′`
+  have hQH : quadSpan M h₀ ≤ H M := quadSpan_le_H hI
+  have hQ6 : finrank F (quadSpan M h₀) = 6 := finrank_quadSpan hm q0 h0
+  have hlt : quadSpan M h₀ < H M := lt_of_le_of_ne hQH (fun h => by
+    rw [h, hn] at hQ6; omega)
+  obtain ⟨h', hh'H, hh'Q⟩ := IsConcreteLE.exists_of_lt hlt
+  have hHsup : H M ≤ quadSpan M h₀ ⊔ Submodule.span F {h'} := by
+    have hle : quadSpan M h₀ ⊔ Submodule.span F {h'} ≤ H M :=
+      sup_le hQH (Submodule.span_le.mpr (Set.singleton_subset_iff.mpr hh'H))
+    have hlt' : quadSpan M h₀ < quadSpan M h₀ ⊔ Submodule.span F {h'} :=
+      lt_of_le_of_ne le_sup_left (fun h => hh'Q (h ▸ Submodule.mem_sup_right
+        (Submodule.mem_span_singleton_self h')))
+    have h1 := Submodule.finrank_lt_finrank_of_lt hlt'
+    have h2 := Submodule.finrank_mono hle
+    exact (Submodule.eq_of_le_of_finrank_eq hle (by omega)).ge
+  -- the three possibly missing vectors
+  set P' := Submodule.span F (Set.range ![aVec M 1 * h', aVec M 2 * h', aVec M 1 * aVec M 2 * h'])
+  let Tg : Submodule F V := ⨅ b : Fin 6, (R ⊔ P').comap (LinearMap.mulLeft F (quadWeight M b))
+  have hTg : H M ≤ Tg := by
+    refine hHsup.trans (sup_le ?_ ?_)
+    · intro y hy
+      have hyS := hS hy
+      have hyH := hQH hy
+      obtain ⟨⟨s1, s2⟩, s4⟩ := hyS
+      refine Submodule.mem_iInf _ |>.mpr fun b => ?_
+      show quadWeight M b * y ∈ R ⊔ P'
+      fin_cases b <;> simp only [quadWeight, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk,
+        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.cons_val, one_mul]
+      · exact Submodule.mem_sup_left (diag_mem0 hyH)
+      · exact Submodule.mem_sup_left s1
+      · exact Submodule.mem_sup_left s2
+      · exact Submodule.mem_sup_left (diag_mem1 hyH)
+      · exact Submodule.mem_sup_left s4
+      · exact Submodule.mem_sup_left (diag_mem2 hyH)
+    · rw [Submodule.span_le, Set.singleton_subset_iff]
+      refine Submodule.mem_iInf _ |>.mpr fun b => ?_
+      show quadWeight M b * h' ∈ R ⊔ P'
+      fin_cases b <;> simp only [quadWeight, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk,
+        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.cons_val, one_mul]
+      · exact Submodule.mem_sup_left (diag_mem0 hh'H)
+      · exact Submodule.mem_sup_right (Submodule.subset_span ⟨0, rfl⟩)
+      · exact Submodule.mem_sup_right (Submodule.subset_span ⟨1, rfl⟩)
+      · exact Submodule.mem_sup_left (diag_mem1 hh'H)
+      · exact Submodule.mem_sup_right (Submodule.subset_span ⟨2, rfl⟩)
+      · exact Submodule.mem_sup_left (diag_mem2 hh'H)
+  have hHP : HP2 M ≤ R ⊔ P' := by
+    rintro _ ⟨x, rfl⟩
+    rw [quadraticEval_H_apply]
+    have hx (b b' : Fin 6) : quadWeight M b' * (x b : V) ∈ R ⊔ P' :=
+      (Submodule.mem_iInf _).mp (hTg (x b).2) b'
+    have e0 : (x 0 : V) = quadWeight M 0 * (x 0 : V) := by simp [quadWeight]
+    refine add_mem (add_mem (add_mem (add_mem (add_mem ?_ (hx 1 1)) (hx 2 2)) (hx 3 3))
+      (hx 4 4)) (hx 5 5)
+    rw [e0]; exact hx 0 0
+  have hP' : finrank F P' ≤ 3 := by
+    have := finrank_range_le_card (R := F)
+      (b := ![aVec M 1 * h', aVec M 2 * h', aVec M 1 * aVec M 2 * h'])
+    exact this
+  have h1 := Submodule.finrank_mono hHP
+  have h2 := Submodule.finrank_add_le_finrank_add_finrank R P'
+  omega
+
+end YLine
+
 end YangBounds.Slope.Brent
