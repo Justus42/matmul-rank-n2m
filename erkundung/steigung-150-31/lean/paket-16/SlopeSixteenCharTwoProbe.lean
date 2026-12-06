@@ -27,3 +27,5 @@ example : (2 : ZMod 3) ≠ 0 := by decide
 #check @YangBounds.Slope.Brent.c16_B3_char_two_R0_false_of_alg (ZMod 2)
 #check @YangBounds.Slope.Brent.H_le_WP1_of_w0 (ZMod 3)
 #check @YangBounds.Slope.Brent.det_cubic (ZMod 3)
+#check @YangBounds.Slope.Brent.syz_pair_triple_mem_DH (ZMod 2)
+#check @YangBounds.Slope.Brent.syz_pair_triple_mem_DH (ZMod 3)

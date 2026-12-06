@@ -25,7 +25,8 @@ independence theorems:
 * `c16_w0_R0_false`, `c16_w0_R1_DE_eq_DH'`: the two presentation-conditional theorems of
   `SlopeSixteenCharTwoClose` without the hypothesis `H ⊆ WP₁`.
 * `c16_B3_char_two_R0_false`: `B = 3`, characteristic 2, `FiberProp`: no good direction with
-  `R = 0`. -/
+  `R = 0`.
+* `syz_pair_triple_mem_DH`: the construction (A12) of §1.3 in the frame. -/
 
 noncomputable section
 
@@ -483,6 +484,48 @@ theorem c16_B3_char_two_R0_false_of_alg (hsa : Scaled alg) (hfa : FiberProp alg)
     (hgood : GoodDirection M l) (hR : rE M l = 0) : False :=
   c16_B3_char_two_R0_false hm hs (moving_fiberProp hsa hfa hs hm) hTwo hg hd hn hsv hB hgood hR
 
+/-- (A12) in the frame, any characteristic: two syzygies `x, y` of `W` and coefficient vectors
+`r, s` with `Σᵢ (rᵢxᵢ + sᵢyᵢ) = 0` give a triple of `D_H`. Its entries are the evaluated
+coefficients of `X₀², X₁², X₂²` in `Q_r·L_x + Q_s·L_y` with `Q_r = r₀X₁X₂ + r₁X₀X₂ + r₂X₀X₁`. -/
+theorem syz_pair_triple_mem_DH {x y : Fin 3 → V} (hx : x ∈ SyzW M) (hy : y ∈ SyzW M)
+    (r s : Fin 3 → F) (hrs : ∑ i, (r i • x i + s i • y i) = 0) :
+    ∃ e ∈ DH M,
+      (e 0 : V) = r 2 • (aVec M 1 * x 0) + r 1 • (aVec M 2 * x 0) +
+        s 2 • (aVec M 1 * y 0) + s 1 • (aVec M 2 * y 0) ∧
+      (e 1 : V) = r 2 • x 1 + r 0 • (aVec M 2 * x 1) + s 2 • y 1 + s 0 • (aVec M 2 * y 1) ∧
+      (e 2 : V) = r 1 • x 2 + r 0 • (aVec M 1 * x 2) + s 1 • y 2 + s 0 • (aVec M 1 * y 2) := by
+  have hxm (i : Fin 3) := mem_V0_iff.mp (syz_mem hx i)
+  have hym (i : Fin 3) := mem_V0_iff.mp (syz_mem hy i)
+  have m0 : r 2 • (aVec M 1 * x 0) + r 1 • (aVec M 2 * x 0) +
+      s 2 • (aVec M 1 * y 0) + s 1 • (aVec M 2 * y 0) ∈ H M :=
+    add_mem (add_mem (add_mem (Submodule.smul_mem _ _ (hxm 0).2.1)
+      (Submodule.smul_mem _ _ (hxm 0).2.2)) (Submodule.smul_mem _ _ (hym 0).2.1))
+      (Submodule.smul_mem _ _ (hym 0).2.2)
+  have m1 : r 2 • x 1 + r 0 • (aVec M 2 * x 1) + s 2 • y 1 + s 0 • (aVec M 2 * y 1) ∈ H M :=
+    add_mem (add_mem (add_mem (Submodule.smul_mem _ _ (hxm 1).1)
+      (Submodule.smul_mem _ _ (hxm 1).2.2)) (Submodule.smul_mem _ _ (hym 1).1))
+      (Submodule.smul_mem _ _ (hym 1).2.2)
+  have m2 : r 1 • x 2 + r 0 • (aVec M 1 * x 2) + s 1 • y 2 + s 0 • (aVec M 1 * y 2) ∈ H M :=
+    add_mem (add_mem (add_mem (Submodule.smul_mem _ _ (hxm 2).1)
+      (Submodule.smul_mem _ _ (hxm 2).2.1)) (Submodule.smul_mem _ _ (hym 2).1))
+      (Submodule.smul_mem _ _ (hym 2).2.1)
+  refine ⟨![⟨_, m0⟩, ⟨_, m1⟩, ⟨_, m2⟩], ?_, rfl, rfl, rfl⟩
+  rw [DH, LinearMap.mem_ker, diagEval_apply]
+  have ex := syz_rel hx
+  have ey := syz_rel hy
+  funext t
+  have ext := congrFun ex t
+  have eyt := congrFun ey t
+  have ert := congrFun hrs t
+  simp only [Fin.sum_univ_three, Pi.add_apply, Pi.smul_apply, Pi.mul_apply, smul_eq_mul,
+    Pi.zero_apply] at ext eyt ert
+  simp only [Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.head_cons,
+    Matrix.tail_cons, Pi.add_apply, Pi.smul_apply, Pi.mul_apply, smul_eq_mul, Pi.zero_apply]
+  linear_combination
+    (r 0 * aVec M 1 t * aVec M 2 t + r 1 * aVec M 2 t + r 2 * aVec M 1 t) * ext +
+    (s 0 * aVec M 1 t * aVec M 2 t + s 1 * aVec M 2 t + s 2 * aVec M 1 t) * eyt -
+    aVec M 1 t * aVec M 2 t * ert
+
 end SyzW
 
 end YangBounds.Slope.Brent
@@ -516,3 +559,5 @@ open YangBounds.Slope.Brent in
 #print axioms c16_B3_char_two_R0_false
 open YangBounds.Slope.Brent in
 #print axioms c16_B3_char_two_R0_false_of_alg
+open YangBounds.Slope.Brent in
+#print axioms syz_pair_triple_mem_DH

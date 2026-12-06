@@ -1073,3 +1073,102 @@ timeout 1700 lake build YangBounds.SlopeSixteenCharTwoClose
 ### Verbrauch
 
 **übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Zwei Blöcke ab 16:29 UTC, Abschluss gegen 17:10 UTC. Kein Lean-Lauf dauerte länger als 30 Minuten.
+
+## Restlücken in Charakteristik 2 (Auftrag `auftrag-lean-c16-char2-abschluss-2.md`)
+
+**übernommen (Quelle)** — Gegenstand: die Restlücken des vorigen Abschnitts. Prosa: `erkundung/char2-allgemein/chatgpt-c16-char2-abschluss.md` (§1.1, §1.3, §2.3, §2.4, §3). Gegenlesung: `erkundung/char2-allgemein/gegenlesung-c16-char2-claude.md` (§2, §4.4, §6, §7, §8). Neue Dateien in diesem Ordner: `SlopeSixteenCharTwoYline.lean` (importiert `SlopeSixteenCharTwoClose`), `SlopeSixteenCharTwoWzero.lean` (importiert `SlopeSixteenCharTwoYline`) und die Probe `SlopeSixteenCharTwoProbe.lean`. Bestehende Dateien unter `lean/`, die Pakete 1 bis 15 und die bestehenden Sätze von Paket 16 sind unverändert. Die Bezeichnungen sind die des Rahmens: F = RatFunc k, H = `S8.f0N`, W = `V0`, I = `Isp`, U = `R328.Usp`, w = dim I.
+
+### Ziel 1: w = 0 ⇒ H ⊆ WP₁ (§1.1, (A9))
+
+**hergeleitet (Prosa)** — Der Weg der Prosa über primitive Kreuzprodukte und ggT wird nicht gebraucht. Ich habe einen linear-algebraischen Weg gewählt, der nur `cubic_form_zero` (kubische Unabhängigkeit), `syz_bound` und `degree_two_growth` benutzt. Syz(W) bezeichnet die linearen Syzygien (x₀, x₁, x₂) ∈ W³ mit x₀ + a₁x₁ + a₂x₂ = 0.
+
+1. Determinantentrick (`no_syz_section`, `syz_proj_not_inj`): Ist dim Syz(W) ≥ 3 = dim W, so gibt es zu jedem μ ∈ F³ eine Syzygie x ≠ 0 mit Σ μᵢxᵢ = 0. Andernfalls ist x ↦ Σ μᵢxᵢ ein Isomorphismus Syz(W) → W. Seine Umkehrung liefert Matrizen X₀, X₁, X₂ mit Σ μᵢXᵢ = 1. Die Kubik p ↦ det(Σ pᵢXᵢ) (`det_cubic`) tötet nach der Adjunktenformel jeden Vektor von W an jeder Koordinate. Nach `cubic_form_zero` ist sie null, hat bei μ aber den Wert 1.
+2. Vier Syzygien (`false_of_syz_of_Isp_zero`): Sei I = 0. Mit μ = e₂, e₁, e₁ − e₂ und c e₁ − e₂ (c ∉ {0, 1}, F ist unendlich) erhält man Syzygien p, q, r, s mit p₂ = 0, q₁ = 0, r₁ = r₂ und s₂ = c s₁. Setze u = p₁, v = q₂, y = r₁. Wegen I = 0 sind u, v unabhängig, und y ist kein Vielfaches von u. Daraus folgt, dass p, q, r unabhängig sind. Liegt y in X = span(u, v), so liegen p, q, r in D = {x ∈ Syz(W) : x₁, x₂ ∈ X}. Es gilt aber dim D ≤ dim Syz(X) + dim W/X ≤ 1 + 1, denn `syz_bound` und `degree_two_growth` geben dim Syz(X) ≤ 6 − 5. Liegt y nicht in X, so sind u, v, y unabhängig. Dann sind p, q, r, s unabhängig, gegen dim Syz(W) ≤ 9 − 6 = 3.
+3. `H_le_WP1_of_w0`: Ist H ⊄ WP₁, so gilt dim WP₁ ≤ 6, weil WP₁ ⊆ H. Nach Rang und Kern von (x₀, x₁, x₂) ↦ x₀ + a₁x₁ + a₂x₂ auf W³ ist dann dim Syz(W) ≥ 9 − 6 = 3. Schritt 2 gibt den Widerspruch.
+
+**hergeleitet (Prosa)** — Damit gelten der Ausschluss w = 0, R = 0 und (A11) ohne die Präsentationsvoraussetzung. Primitivität und ggT kommen in diesem Weg nicht vor.
+
+| Satz | Datei, Zeile | Inhalt |
+|---|---|---|
+| `det_cubic` | `SlopeSixteenCharTwoWzero.lean`, 52 | p ↦ det(Σ pᵢXᵢ) ist eine Kubik `toP10 c`, über jedem Körper |
+| `SyzW` (abbrev) | 80 | Syz(W) = cube W ⊓ ker ev3 |
+| `no_syz_section` | 85 | kein linearer Schnitt ρ : W → Syz(W) mit Σ μᵢρ(w)ᵢ = w |
+| `syz_proj_not_inj` | 150 | dim W = 3, dim Syz(W) ≥ 3 ⇒ zu jedem μ eine Syzygie x ≠ 0 mit Σ μᵢxᵢ = 0 |
+| `syz_mem`, `syz_rel`, `syz_ext`, `solve_smul` | 183, 186, 191, 200 | Hilfssätze |
+| `false_of_syz_of_Isp_zero` | 207 | dim W = 3, dim Syz(W) ≥ 3, dim I = 0 ⇒ False |
+| `H_le_WP1_of_w0` | 418 | dim H = 7, dim W = 3, dim I = 0 ⇒ H ≤ WP₁ |
+| `c16_w0_R0_false` | 445 | `c16_w0_R0_false_of_WP1` mit `hw : finrank F (Isp M) = 0` statt `hWH` |
+| `c16_w0_R1_DE_eq_DH'` | 459 | `c16_w0_R1_DE_eq_DH` mit `hw` statt `hWH` |
+| `c16_B3_char_two_R0_false` | 473 | B = 3, 2 = 0, `FiberProp M`: keine gute Richtung mit R = 0 |
+| `c16_B3_char_two_R0_false_of_alg` | 480 | dasselbe mit `Scaled alg`, `FiberProp alg` |
+| `syz_pair_triple_mem_DH` | 490 | (A12) im Rahmen, jede Charakteristik: zwei Syzygien x, y und r, s mit Σᵢ (rᵢxᵢ + sᵢyᵢ) = 0 geben ein Tripel von D_H (Ziel 2, Schritt 3) |
+
+### Ziel 2: Normalformlemma §1.3 und w = 0, R = 1
+
+**offen** — Das Normalformlemma ist nicht formalisiert, und der Fall w = 0, R = 1 ist in Lean nicht ausgeschlossen. Verfügbar sind (A11) in der Form `c16_w0_R1_DE_eq_DH'` (D_E = D_H), jetzt ohne die Präsentationsvoraussetzung, und die Konstruktion (A12) im Rahmen (`syz_pair_triple_mem_DH`). Es fehlen genau diese Schritte:
+
+1. Der Matrixsatz nach Weg 1 der Gegenlesung §4.4: Zu M₁, M₂ ∈ F^{3×3} mit rk[M₁|M₂] = 3, mit unabhängigen Komponenten des Kreuzprodukts M₁X × M₂X und ohne gemeinsamen Linearfaktor hat der Spann der Formen (A12) modulo span(L₁, L₂) Dimension ≥ 5. Dazu gehören die Fallteilung regulär/singulär, die Normalformen (A13) und (A15) über dem algebraischen Abschluss und die Minoren (A14)/(A16). Für die Rückkehr nach F braucht man die Rang-Invarianz bei Körpererweiterung und die ggT-Invarianz über das lineare Kriterium Af = Bg. Nichts davon liegt in Lean vor.
+2. Die Brücke vom Rahmen zu den Voraussetzungen des Matrixsatzes. Der Weg von Ziel 1 liefert H ⊆ WP₁, also dim Syz(W) = 2 bei dim H = 7. Er liefert aber keine Teilerfremdheit des Kreuzprodukts und keine Unabhängigkeit seiner Komponenten. Diese beiden Voraussetzungen müssten eigens aus dem Rahmen hergeleitet werden, etwa aus `cubic_form_zero`, `degree_one_growth` und `degree_two_growth`. Eine solche Herleitung habe ich nicht.
+3. Die Übersetzung in die Matrixsprache. Dass die Tripel (ℋ₀(r)(a), ℋ₁(r)(a), ℋ₂(r)(a)) aus (A12) in D_H liegen, zeigt `syz_pair_triple_mem_DH`, und zwar in jeder Charakteristik. Die Gleichung ℋ₀ + a₁²ℋ₁ + a₂²ℋ₂ = 0 ist die Identität Q_x·L_x + Q_y·L_y − a₁a₂·Σᵢ (rᵢxᵢ + sᵢyᵢ) an jeder Koordinate. Es fehlt der Schluss vom Matrixsatz zu „Komponentenspann in H ≥ 5“. Dazu braucht man, dass der Kern der Auswertung W ⊗ P₁ → H genau Syz(W) ist (dim 2), und die Wahl einer Basis von W. Daraus folgt der Widerspruch zu D_H ⊆ E³ mit dim E = 4.
+
+### Ziel 3: Y-Linien-Zweig, zweite Hälfte von (A23) und (A24)–(A30)
+
+**hergeleitet (Prosa)** — Geschlossen in `SlopeSixteenCharTwoYline.lean`. Für 𝓛 genügt eine eigene Definition `Lsp` = {f ∈ K′ : f|_Y ∈ M_Y} mit der oberen Schranke dim 𝓛 ≤ u + ℓ. Die Zerlegung (A23) wird nur in der Form „jedes f ∈ 𝓛 ist U-Teil plus Vielfaches eines festen y₀“ gebraucht (`Lsp_split`, `Lsp_split_parts`). (A24) liefert aus der Abhängigkeit der beiden quadratischen Fehler einen von null verschiedenen Vektor β c₁²h₀ − α c₂²h₀ in U. Bei u = 1 ist U also sein Spann. (A27), f = 0, folgt aus `f_zero_of_sq_mem`. Das ist eine Fassung von `f_zero_of_sq_span` mit u ≤ 2 und f im Spann von c₁²h, c₂²h, mit demselben Beweisgang. Für (A28) zeigt `psi_quad_rank` direkt, dass q ↦ ψ(q·h₀) Rang ≥ 3 hat. Der Rangwiderspruch (A29)/(A30) steht in `rank_contra_of_Om_zero`: Der Teil, der auf Y verschwindet, liegt in U, und der Y-Teil liegt in b₀·M_Y. Zwei generische gute Richtungen (`generic_good_directions`) braucht man nicht.
+
+| Satz | Datei, Zeile | Inhalt |
+|---|---|---|
+| `cLam_zero_off_Om`, `psi_zero_off_Om` | `SlopeSixteenCharTwoYline.lean`, 42, 47 | c_λ und ψ verschwinden außerhalb Ω |
+| `pair_rel` | 52 | b₀u_λ − w_λ = c_λψ global |
+| `dirW_mem_Kprime` | 68 | w_λ(x) ∈ K′ |
+| `Lsp` (def), `finrank_Lsp_le` | 74, 77 | 𝓛 und dim 𝓛 ≤ u + ℓ |
+| `Usp_le_Lsp`, `uOnH_mem_Lsp` | 95, 104 | U ⊆ 𝓛, erste Fehler in 𝓛 |
+| `Lsp_split`, `Lsp_split_parts` | 116, 141 | (A23), zweite Hälfte |
+| `f_zero_of_sq_mem` | 153 | (A27) |
+| `rank_contra_of_Om_zero` | 256 | (A28)–(A30), Rangwiderspruch |
+| `psi_quad_rank` | 314 | (A28), Rang ≥ 3 |
+| `c16_Yline_false` | 376 | w = 1, B = 3, R = 0, u = q = 1, 2 = 0, h₀ ∈ I, h₀ ≠ 0 ⇒ False |
+| `c16_B3_w1_false` | 597 | B = 3, 2 = 0, `FiberProp M`, dim I = 1 ⇒ False (über `c16_B3_w1_Yline`) |
+| `c16_B3_w1_false_of_alg` | 606 | dasselbe mit `Scaled alg`, `FiberProp alg` |
+| `c16_B3_char_two_w_zero` | 613 | B = 3, 2 = 0, `FiberProp M` ⇒ dim I = 0 |
+| `c16_B3_char_two_w_zero_of_alg` | 622 | dasselbe mit `Scaled alg`, `FiberProp alg` |
+
+**hergeleitet (Prosa)** — Stand für B = 3 in Charakteristik 2 mit `FiberProp`: w = 1 ist ausgeschlossen, also w = 0. Für w = 0 ist R = 0 ausgeschlossen (`c16_B3_char_two_R0_false`). Offen bleibt nur w = 0, R = 1 (Ziel 2). `FiberProp` geht nur über `c16_B3_w1_Yline` ein.
+
+### Ziel 4: Hauptsatz über jedem Körper
+
+**offen** — Nicht erreicht, weil Ziel 2 offen ist. Neue Challenge- und Solution-Dateien ohne `(2 : K) ≠ 0` gibt es daher nicht, und der Aussagen-Abgleich mit `cmp` entfällt.
+
+### Build, Axiome, Probe
+
+**übernommen (Quelle)** — Gebaut wie in Paket 16: Toolchain v4.36.0, Mathlib `fc4f59e`, `lake exe cache get`. `elan` ließ sich nicht installieren, weil die Abfrage der neuesten Version bei GitHub mit 403 scheiterte. Ich habe daher das Archiv `lean-4.36.0-linux.tar.zst` direkt von den GitHub-Releases geladen, im Notizordner entpackt und vorn in den `PATH` gesetzt. Die 20 Abhängigkeiten aus dem vorigen Abschnitt (mit `paket-f/SlopeDimensionsIntegrated.lean` als `SlopeDimensions.lean`) und die beiden neuen Dateien wurden nach `lean/YangBounds/` kopiert. Die alten Build-Produkte der neuen Dateien habe ich vorher gelöscht. Befehl aus `lean/`:
+
+```
+timeout 1700 lake build YangBounds.SlopeSixteenCharTwoWzero
+```
+
+**übernommen (Quelle)** — Ausgabe: Exitcode 0, `Built YangBounds.SlopeSixteenCharTwoYline (6.9s)`, `Built YangBounds.SlopeSixteenCharTwoWzero (5.5s)`, letzte Zeile `Build completed successfully (5401 jobs).`, Gesamtzeit 14,3 s. Alle Warnungen der Ausgabe stammen aus bestehenden Dateien unter `lean/YangBounds/` (`Basic`, `FamBasics`, `K327*`, `S4BedingterAusschluss`, `YangN3Teil1` bis `YangN4Haupt`). Zu den beiden neuen Dateien gibt es keine Warnung. `grep -nE "sorry|admit|native_decide|^axiom|opaque"` auf beide Dateien liefert keine Treffer.
+
+**übernommen (Quelle)** — `#print axioms`: `SlopeSixteenCharTwoYline.lean` ab Zeile 631 (15 Sätze: `cLam_zero_off_Om`, `pair_rel`, `finrank_Lsp_le`, `Usp_le_Lsp`, `uOnH_mem_Lsp`, `Lsp_split`, `Lsp_split_parts`, `f_zero_of_sq_mem`, `rank_contra_of_Om_zero`, `psi_quad_rank`, `c16_Yline_false`, `c16_B3_w1_false`, `c16_B3_w1_false_of_alg`, `c16_B3_char_two_w_zero`, `c16_B3_char_two_w_zero_of_alg`). `SlopeSixteenCharTwoWzero.lean` ab Zeile 533 (16 Sätze: `toP10_add'`, `toP10_sub'`, `det_cubic`, `no_syz_section`, `syz_proj_not_inj`, `syz_mem`, `syz_rel`, `syz_ext`, `solve_smul`, `false_of_syz_of_Isp_zero`, `H_le_WP1_of_w0`, `c16_w0_R0_false`, `c16_w0_R1_DE_eq_DH'`, `c16_B3_char_two_R0_false`, `c16_B3_char_two_R0_false_of_alg`, `syz_pair_triple_mem_DH`). Jede Zeile meldet genau `[propext, Classical.choice, Quot.sound]`.
+
+**übernommen (Quelle)** — Probe `SlopeSixteenCharTwoProbe.lean` (`lake env lean` aus `lean/`, nicht Teil des Builds): die Fakten `(2 : ZMod 2) = 0` und `(2 : ZMod 3) ≠ 0` per `decide`. Dazu `#check` mit `ZMod 2` für `c16_Yline_false`, `c16_B3_w1_false`, `c16_B3_w1_false_of_alg`, `c16_B3_char_two_w_zero`, `c16_B3_char_two_w_zero_of_alg`, `f_zero_of_sq_mem`, `rank_contra_of_Om_zero`, `Lsp_split`, `det_cubic`, `H_le_WP1_of_w0`, `false_of_syz_of_Isp_zero`, `c16_w0_R0_false`, `c16_w0_R1_DE_eq_DH'`, `c16_B3_char_two_R0_false`, `c16_B3_char_two_R0_false_of_alg` und `syz_pair_triple_mem_DH`. Mit `ZMod 3` kommen `pair_rel`, `psi_quad_rank`, `finrank_Lsp_le`, `H_le_WP1_of_w0`, `det_cubic` und `syz_pair_triple_mem_DH` hinzu. Exitcode 0, 261 Ausgabezeilen ohne Fehlermeldung und ohne Warnung. Die Probe zeigt nur, dass sich die Aussagen über diesen Körpern instanziieren lassen. Ein Hauptsatz für ZMod 2 oder ZMod 3 liegt nicht vor.
+
+### Prüfsummen (SHA-256)
+
+```
+fc2c1e3968f67c5b114f94a9078fa67bccc321402728925a52b62a023530c247  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoYline.lean
+92fe929ab9bb9ce8415ec3473e091eae0c675e554b5793f2f91d861c7ffedcbb  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoWzero.lean
+25ea2276011f146115e1898bf07b5edc632c871bd6a9a337a10bb0aac1b8d5b6  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoProbe.lean
+06bfe1d32303a880df0b5e94626367e2c782f35252d44a5b852a2344c3fcf6f7  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoClose.lean
+3681b3b14f67da837154cd27f5ab86a30a8cb5b7d8ff69117364498c9717d62c  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwo.lean
+938d3004289e91b06d812da8236bbb65033e4a48035a030f8d070d2126cc5c73  erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean
+```
+
+**übernommen (Quelle)** — Die letzten drei Dateien sind unverändert, ihre Prüfsummen stimmen mit denen des vorigen Abschnitts überein.
+
+### Aufräumen
+
+**übernommen (Quelle)** — Die Kopien unter `lean/YangBounds/` wurden mit `cmp` gegen ihre Quellen geprüft und gelöscht. Unter `lean/` zeigt `git status` danach keine Änderung.
+
+### Verbrauch
+
+**übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Zwei Blöcke ab 18:33 UTC, Abschluss gegen 19:10 UTC. Kein Lean-Lauf dauerte länger als 30 Minuten. Nicht gelesen habe ich `versuche/`, weil der Auftrag das Lesen auf die genannten Dateien beschränkt.
