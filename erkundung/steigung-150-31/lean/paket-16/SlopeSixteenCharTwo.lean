@@ -1974,6 +1974,55 @@ theorem generic_good_directions (hs : Scaled M) :
       exact this
     · exact hg₂
 
+/-- Branch list of `B = 3` for `w = 1` in characteristic 2, with Goal 4: the branch `ν = 0`,
+`R = 1` falls (§5.2 by `c16_R1_u_ne_false`, §5.3/§5.4 by `c16_R1_u0_false`, with two generic
+good directions from `generic_good_directions`), as does `ν = 0`, `R = 0`
+(`c16_R0_nu0_false`). Only the `Y`-line branch `(ν, R, u, q, σ, ε) = (1, 0, 1, 1, 1, 2)`
+remains, for every generic good direction. -/
+theorem c16_B3_w1_Yline (hm : Moves alg M) (hs : Scaled M) (hF : FiberProp M)
+    (hTwo : (2 : F) = 0) (hg : g M = 0) (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3)
+    (hB : bE M = 3) (hw : finrank F (Isp M) = 1) :
+    ∃ l : Fin 2 → F, GoodDirection M l ∧ nuL M l = 1 ∧ rE M l = 0 ∧ uDim M = 1 ∧
+      qDim M = 1 ∧ sigL M l = 1 ∧ epsL M l = 2 := by
+  classical
+  let : Infinite F := infinite_ratFunc k
+  obtain ⟨S, hS⟩ := generic_good_directions (M := M) hs
+  obtain ⟨t, ht⟩ := Infinite.exists_notMem_finset S
+  obtain ⟨t', ht'⟩ := Infinite.exists_notMem_finset (insert t S)
+  rw [Finset.mem_insert, not_or] at ht'
+  obtain ⟨htt, ht'S⟩ := ht'
+  obtain ⟨hgood, -, hYeq⟩ := hS t t' ht ht'S
+  have hgood' := (hS t' t ht'S ht).1
+  obtain ⟨h₀, hI, h0⟩ : ∃ h₀ ∈ Isp M, h₀ ≠ 0 :=
+    Submodule.exists_mem_ne_zero_of_ne_bot (fun hb => by rw [hb, finrank_bot] at hw; omega)
+  obtain ⟨-, -, hR1, -, hbr⟩ := c16_B3_branch_of_good hm hs hg hd hn hsv hB _ hgood
+  rcases hbr with hY | ⟨hν, hu, hq, -, -⟩
+  · exact ⟨_, hgood, hY⟩
+  exfalso
+  rcases Nat.lt_or_ge (rE M ![1, t]) 1 with h | h
+  · exact c16_R0_nu0_false hm hs hTwo hg hd hB hgood hν hu hq (by omega) hI h0
+  have hR : rE M ![1, t] = 1 := by omega
+  have hY' : ∀ y : H M, onSet (Yset M) (uOnH M ![1, t'] y) = 0 := by
+    have hz : finrank F (LinearMap.range ((onSet (Yset M)).comp (uOnH M ![1, t]))) = 0 := by
+      have : LinearMap.range ((onSet (Yset M)).comp (uOnH M ![1, t])) = ⊥ := by
+        rw [LinearMap.range_eq_bot]
+        refine LinearMap.ext fun y => ?_
+        show onSet (Yset M) (uOnH M ![1, t] y) = 0
+        have hbot := Submodule.finrank_eq_zero.mp hν
+        have : onSet (Yset M) (uOnH M ![1, t] y) ∈
+            (LinearMap.range (directionalU M ![1, t])).map (onSet (Yset M)) :=
+          ⟨_, ⟨_, rfl⟩, rfl⟩
+        rw [hbot] at this
+        exact (Submodule.mem_bot F).mp this
+      rw [this, finrank_bot]
+    rw [hYeq] at hz
+    have hbot := LinearMap.range_eq_bot.mp (Submodule.finrank_eq_zero.mp hz)
+    exact fun y => LinearMap.congr_fun hbot y
+  by_cases hu0 : ∀ (hV : h₀ ∈ V0 M) (i : Fin 2),
+      uOnH M (direction i) ⟨h₀, (mem_V0_iff.mp hV).1⟩ = 0
+  · exact c16_R1_u0_false hm hs hTwo hg hd hB (Ne.symm htt) hgood hgood'.1 hν hY' hu hq hI h0 hu0
+  · exact c16_R1_u_ne_false hm hs hF hTwo hg hd hB hgood hν hR hu hq hI h0 hu0
+
 end Generic
 
 end YangBounds.Slope.Brent
@@ -2042,3 +2091,5 @@ open YangBounds.Slope.Brent in
 #print axioms c16_R1_u0_false
 open YangBounds.Slope.Brent in
 #print axioms c16_R1_u_ne_false
+open YangBounds.Slope.Brent in
+#print axioms c16_B3_w1_Yline
