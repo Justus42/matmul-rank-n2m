@@ -3514,3 +3514,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsechzigster Teil: ChatGPT zum kombinatorischen Kern von A₁₀
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/char2-allgemein/chatgpt-a10-dreipunkt-kern.md` (ChatGPT, Auftrag `auftrag-chatgpt-a10-dreipunkt-kern.md`): Gegenlesung Z1 bis Z7, Kernmodell K(n) für die reguläre Dreipunkt-Familie, Rechnertest n = 10 bis 14, Lemma D zu Doppelgeraden, Relationsfilter Z7 mit Trägerabbau, Ausblick auf Rohgeraden durch P_*.
+- **Lesenotiz** `erkundung/char2-allgemein/pruefung-chatgpt-a10-dreipunkt-kern.md`: Programme hier ausgeführt, Ausgaben stimmen überein (bei den Zeitlimit-Zweigen bis auf laufzeitabhängige Zähler); Zählschritte von Lemma D nachgezählt; Gegenlesung durch eine andere Modellfamilie steht aus.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
