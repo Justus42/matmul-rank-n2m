@@ -663,6 +663,410 @@ theorem c16_B3_square_plane (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) =
 
 end KoszulTwo
 
+section BranchRZero
+
+variable {k : Type v} [Field k] {m r : ℕ}
+variable {alg : BilinearAlgorithm k 3 2 m r}
+variable {M : BilinearAlgorithm (RatFunc k) 3 2 m r}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin r → F)
+local notation "H" => S8.f0N
+
+/-- A good direction with `ν = 0` forces `ν = 0` in both coordinate directions. -/
+theorem Y_zero_of_good {l : Fin 2 → F} (hgood : GoodDirection M l) (hν : nuL M l = 0) :
+    ∀ i : Fin 2, ∀ h : H M, onSet (Yset M) (uOnH M (direction i) h) = 0 := by
+  have hYl : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0 := by
+    have hbot := Submodule.finrank_eq_zero.mp hν
+    intro h
+    have : onSet (Yset M) (uOnH M l h) ∈
+        (LinearMap.range (directionalU M l)).map (onSet (Yset M)) :=
+      ⟨_, ⟨_, rfl⟩, rfl⟩
+    rw [hbot] at this
+    exact (Submodule.mem_bot F).mp this
+  have hz : finrank F (LinearMap.range ((onSet (Yset M)).comp (uOnH M l))) = 0 := by
+    have : LinearMap.range ((onSet (Yset M)).comp (uOnH M l)) = ⊥ := by
+      rw [LinearMap.range_eq_bot]
+      ext h
+      exact congrFun (hYl h) _
+    rw [this, finrank_bot]
+  intro i h
+  have hi := (hgood.2.2 i).trans hz.le
+  have hbot := LinearMap.range_eq_bot.mp
+    (Submodule.finrank_eq_zero.mp (Nat.le_zero.mp hi))
+  exact LinearMap.congr_fun hbot h
+
+theorem quadP_single {h₀ : V} (hI : h₀ ∈ Isp M) (b : Fin 6) :
+    ((quadP hI (Pi.single b 1) : H M) : V) = quadWeight M b * h₀ := by
+  rw [quadP, Fintype.linearCombination_apply_single, one_smul]
+
+/-- (25) of `chatgpt-c16.md` for `ν = 0`, `R = 0` in characteristic 2, together with the first
+sentence of §4.1: for `0 ≠ h₀ ∈ I` and both coordinate directions `i`,
+`ψ(a_i h₀) = -c_i h₀`, `u_i(a_i h₀) = 0` and `w_i(a_i h₀) = c_i² h₀ ∈ U`; hence
+`U = span(c₁² h₀, c₂² h₀)`. -/
+theorem c16_R0_first_errors (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hg : g M = 0) (hd : d M = 1) (hB : bE M = 3) {l : Fin 2 → F} (hgood : GoodDirection M l)
+    (hν : nuL M l = 0) (hu : uDim M = 2) (hq : qDim M = 1) (hR : rE M l = 0) {h₀ : V}
+    (hI : h₀ ∈ Isp M) (h0 : h₀ ≠ 0) :
+    ∃ (hV : h₀ ∈ V0 M), (∀ i : Fin 2,
+      psi M (liftH M (direction i) ⟨h₀, (mem_V0_iff.mp hV).1⟩ hV) = -(cVec M i.succ * h₀) ∧
+      uOnH M (direction i) (liftH M (direction i) ⟨h₀, (mem_V0_iff.mp hV).1⟩ hV) = 0 ∧
+      cVec M i.succ * cVec M i.succ * h₀ ∈ R328.Usp M) ∧
+    R328.Usp M = Submodule.span F
+      (Set.range ![cVec M 1 * cVec M 1 * h₀, cVec M 2 * cVec M 2 * h₀]) := by
+  classical
+  obtain ⟨hV, hV1, hV2⟩ := mem_Isp_iff.mp hI
+  have hker := c16_B3_square_plane hm hs hTwo hg hd hB hgood hν hu hq hI h0
+  have hsq : ∀ b : Fin 6, b = 0 ∨ b = 3 ∨ b = 5 → psi M (quadP hI (Pi.single b 1)) = 0 := by
+    intro b hb
+    have : Pi.single b (1 : F) ∈ LinearMap.ker ((psi M).comp (quadP hI)) := by
+      rw [hker, mem_sqQuad]
+      rcases hb with rfl | rfl | rfl <;> simp
+    exact this
+  have hY0 := Y_zero_of_good hgood hν
+  set h : H M := ⟨h₀, (mem_V0_iff.mp hV).1⟩
+  have hψh : psi M h = 0 := by
+    have e : h = quadP hI (Pi.single 0 1) := Subtype.ext (by
+      rw [quadP_single]; simp [h, quadWeight])
+    rw [e]; exact hsq 0 (Or.inl rfl)
+  have huh : ∀ i : Fin 2, uOnH M (direction i) h = 0 := by
+    intro i
+    have hr : rE M (direction i) = 0 := Nat.le_zero.mp ((hgood.2.1 i).trans hR.le)
+    have hbot := LinearMap.range_eq_bot.mp (Submodule.finrank_eq_zero.mp hr)
+    exact LinearMap.congr_fun hbot ⟨h, hψh⟩
+  have hTwoV : (2 : V) = 0 := by funext t; simp [hTwo]
+  have key : ∀ i : Fin 2,
+      psi M (liftH M (direction i) h hV) = -(cVec M i.succ * h₀) ∧
+      uOnH M (direction i) (liftH M (direction i) h hV) = 0 ∧
+      cVec M i.succ * cVec M i.succ * h₀ ∈ R328.Usp M := by
+    intro i
+    set x := liftH M (direction i) h hV
+    have hx : (x : V) = aVec M i.succ * h₀ := by
+      simp only [x, liftH, lVec_direction]; rfl
+    have hψx : psi M x = -(cVec M i.succ * h₀) := by
+      rw [psi_liftH_eq M hs, hψh, huh i, map_zero, cLam_direction]
+      simp [h]
+    have hxV : (x : V) ∈ V0 M := by
+      rw [hx]; fin_cases i
+      · exact hV1
+      · exact hV2
+    set y := liftH M (direction i) x hxV
+    have hψy : psi M y = 0 := by
+      have e : y = quadP hI (Pi.single (if i = 0 then 3 else 5) 1) := Subtype.ext (by
+        rw [quadP_single]
+        simp only [y, liftH, lVec_direction, hx]
+        fin_cases i <;> simp [quadWeight, mul_assoc])
+      rw [e]
+      exact hsq _ (by fin_cases i <;> simp)
+    have hy := psi_liftH_eq M hs (direction i) x hxV
+    change psi M y = _ at hy
+    rw [hψy, hψx, cLam_direction, lVec_direction, hx] at hy
+    have hOm : onSet (Om M) (uOnH M (direction i) x) = 0 := by
+      linear_combination -hy + (aVec M i.succ * cVec M i.succ * h₀) * hTwoV
+    obtain ⟨hU, hW, hrel⟩ := pair_in_U M hs (direction i) (hY0 i) x
+    have hu0 : uOnH M (direction i) x = 0 := by
+      rw [← onSet_of_mem_KOn (Submodule.mem_inf.mp hU).2, hOm]
+    refine ⟨hψx, hu0, ?_⟩
+    rw [hu0, mul_zero, zero_sub, hψx, cLam_direction] at hrel
+    have : directionalW M (direction i)
+        (Submodule.inclusion (f0N_le_HLambda M (direction i)) x) =
+        cVec M i.succ * cVec M i.succ * h₀ := by
+      linear_combination -hrel
+    rw [← this]; exact hW
+  refine ⟨hV, key, ?_⟩
+  have : CharP F 2 := CharTwo.of_one_ne_zero_of_two_eq_zero one_ne_zero hTwo
+  have hind := sq_minors_independent M hs (mem_V0_iff.mp hV).1 h0
+  have hle : Submodule.span F
+      (Set.range ![cVec M 1 * cVec M 1 * h₀, cVec M 2 * cVec M 2 * h₀]) ≤ R328.Usp M := by
+    rw [Submodule.span_le]
+    rintro _ ⟨j, rfl⟩
+    fin_cases j
+    · exact (key 0).2.2
+    · exact (key 1).2.2
+  refine (Submodule.eq_of_le_of_finrank_le hle ?_).symm
+  rw [finrank_span_eq_card hind]
+  simp [uDim] at hu
+  simp [hu]
+
+/-- (4) of `chatgpt-restprofile-15-16.md` on lifts: for `h ∈ V₀` and two directions,
+`u_λ(ℓ_μ h) + ℓ_λ u_μ(h) = u_μ(ℓ_λ h) + ℓ_μ u_λ(h)`. -/
+theorem uOnH_liftH_comm (l l' : Fin 2 → F) (h : H M) (hv : (h : V) ∈ V0 M) :
+    uOnH M l (liftH M l' h hv) + lVec M l * uOnH M l' h =
+      uOnH M l' (liftH M l h hv) + lVec M l' * uOnH M l h := by
+  have e1 : R328.piNl M l (liftH M l' h hv) = R328.piNl M l' (liftH M l h hv) := by
+    rw [R328.piNl_apply, R328.piNl_apply]
+    congr 1
+    apply Subtype.ext
+    simp only [liftH]
+    ring
+  have e2 : ∀ l₀ : Fin 2 → F, R328.piN M (liftH M l₀ h hv) = R328.piNl M l₀ h := fun _ => rfl
+  rw [uOnH_formula' M l, uOnH_formula' M l', uOnH_formula' M l', uOnH_formula' M l, e1, e2, e2]
+  simp only [liftH]
+  ring
+
+/-- §4.1 of `chatgpt-c16.md`, last step (L2 with form (9), characteristic 2): if
+`U = span(c₁²h, c₂²h)` for `0 ≠ h ∈ V₀` and `f, a₁f, a₂f ∈ U`, then `f = 0`. -/
+theorem f_zero_of_sq_span (hm : Moves alg M) (hs : Scaled M) [CharP F 2] {h : V}
+    (hW : h ∈ V0 M) (h0 : h ≠ 0) (hu : uDim M = 2)
+    (hspan : R328.Usp M = Submodule.span F
+      (Set.range ![cVec M 1 * cVec M 1 * h, cVec M 2 * cVec M 2 * h]))
+    {f : V} (hf : f ∈ R328.Usp M) (hf1 : aVec M 1 * f ∈ R328.Usp M)
+    (hf2 : aVec M 2 * f ∈ R328.Usp M) : f = 0 := by
+  classical
+  by_contra hne
+  -- three vectors in the plane `U` are dependent
+  obtain ⟨L, hL, hL0⟩ : ∃ L : Fin 3 → F, (∀ t, affEval M L t * f t = 0) ∧ L ≠ 0 := by
+    let v : Fin 3 → R328.Usp M := ![⟨f, hf⟩, ⟨aVec M 1 * f, hf1⟩, ⟨aVec M 2 * f, hf2⟩]
+    have hdep : ¬ LinearIndependent F v := by
+      intro hli
+      have := hli.fintype_card_le_finrank
+      simp only [Fintype.card_fin] at this
+      have hu' : finrank F (R328.Usp M) = 2 := hu
+      omega
+    obtain ⟨g, hg, i, hi⟩ := Fintype.not_linearIndependent_iff.mp hdep
+    refine ⟨g, fun t => ?_, fun e => hi (by rw [e]; rfl)⟩
+    have := congrArg (fun x : R328.Usp M => (x : V) t) hg
+    simp only [Fin.sum_univ_three, v, Submodule.coe_add, Submodule.coe_smul, Pi.add_apply,
+      Pi.smul_apply, smul_eq_mul, Matrix.cons_val_zero, Matrix.cons_val_one,
+      Matrix.cons_val_two, Matrix.head_cons, Matrix.tail_cons, Pi.mul_apply,
+      Submodule.coe_zero, Pi.zero_apply] at this
+    simp only [affEval]
+    linear_combination this
+  -- the form (9)
+  have hfm : f ∈ Submodule.span F
+      (Set.range ![cVec M 1 * cVec M 1 * h, cVec M 2 * cVec M 2 * h]) := hspan ▸ hf
+  obtain ⟨cf, hcf⟩ := Submodule.mem_span_range_iff_exists_fun F |>.mp hfm
+  set α := cf 0
+  set β := cf 1
+  have hft : ∀ t, f t = (α * (cVec M 1 t * cVec M 1 t) + β * (cVec M 2 t * cVec M 2 t)) * h t := by
+    intro t
+    rw [← hcf]
+    simp [Fin.sum_univ_two, α, β]
+    ring
+  have hf9 : f = (α • (cVec M 1 * cVec M 1) + β • (cVec M 2 * cVec M 2)) * h := by
+    funext t; rw [hft]; simp
+  have hpair : ∀ (a b : Fin 2 → F), a = direction 0 → b = direction 1 →
+      LinearIndependent F ![a, b] ∧ LinearIndependent F ![b, a] := by
+    rintro _ _ rfl rfl
+    constructor <;> refine LinearIndependent.pair_iff.mpr fun s u hsu => ?_ <;>
+      have e0 := congrFun hsu 0 <;> have e1 := congrFun hsu 1 <;>
+      simp [direction] at e0 e1 <;> exact ⟨by assumption, by assumption⟩
+  obtain ⟨hind01, hind10⟩ := hpair _ _ rfl rfl
+  have hc1 : ∀ t, cLam M (direction 0) t = cVec M 1 t := fun t => by
+    rw [cLam_direction]; rfl
+  have hc2 : ∀ t, cLam M (direction 1) t = cVec M 2 t := fun t => by
+    rw [cLam_direction]; rfl
+  have hAff : ∀ t, f t ≠ 0 → affEval M L t = 0 := fun t ht =>
+    (mul_eq_zero.mp (hL t)).resolve_right ht
+  have hc2z : ∀ t, h t ≠ 0 → f t = 0 → cVec M 1 t = 0 → β ≠ 0 → cVec M 2 t = 0 := by
+    intro t hh hf0 hc hβ
+    rw [hft, hc] at hf0
+    have : β * (cVec M 2 t * cVec M 2 t) = 0 := by
+      have := (mul_eq_zero.mp hf0).resolve_right hh
+      linear_combination this
+    have := (mul_eq_zero.mp this).resolve_left hβ
+    exact mul_self_eq_zero.mp this
+  by_cases hβ : β = 0
+  · have hα : α ≠ 0 := by
+      intro hα
+      apply hne
+      rw [hf9, hα, hβ]
+      simp
+    have := support_line_ratio hm hs hW h0 L hind10 0 (fun t ht => by
+      by_cases hh : h t = 0
+      · left; simp [hh]
+      · by_cases hc : cVec M 1 t = 0
+        · right; rw [hc1, hc]; simp
+        · left
+          have hft0 : f t ≠ 0 := by rw [hft, hβ]; simp [hα, hc, hh]
+          rw [hAff t hft0, zero_mul])
+    exact hL0 this
+  · obtain ⟨r₀, hr₀⟩ : ∃ r₀ : F, ∀ t, cVec M 1 t ≠ 0 → h t ≠ 0 → f t = 0 →
+        cVec M 2 t = r₀ * cVec M 1 t := by
+      by_cases hex : ∃ t₀, cVec M 1 t₀ ≠ 0 ∧ h t₀ ≠ 0 ∧ f t₀ = 0
+      · obtain ⟨t₀, hc₀, hh₀, hf₀⟩ := hex
+        refine ⟨cVec M 2 t₀ / cVec M 1 t₀, fun t hc hh hf0 => ?_⟩
+        have hf0' : (α • (cVec M 1 * cVec M 1) + β • (cVec M 2 * cVec M 2)) * h ≠ 0 :=
+          hf9 ▸ hne
+        have e := L2_ratio_const hf0' hc hc₀ hh hh₀ (by rw [← hf9]; exact hf0)
+          (by rw [← hf9]; exact hf₀)
+        rw [← e]
+        field_simp
+      · push Not at hex
+        exact ⟨0, fun t hc hh hf0 => absurd hf0 (hex t hc hh)⟩
+    have := support_line_ratio hm hs hW h0 L hind01 r₀ (fun t ht => by
+      by_cases hh : h t = 0
+      · left; simp [hh]
+      · by_cases hf0 : f t = 0
+        · right
+          rw [hc1, hc2]
+          by_cases hc : cVec M 1 t = 0
+          · rw [hc2z t hh hf0 hc hβ, hc, mul_zero]
+          · exact hr₀ t hc hh hf0
+        · left; rw [hAff t hf0, zero_mul])
+    exact hL0 this
+
+/-- §4 of `chatgpt-c16.md`, branch `w = 1`, `B = 3`, `R = 0`, `ν = 0`, in characteristic 2:
+impossible. After (25) and §4.1 (`f = 0`) all first errors vanish on `h₀P₂`; then for the good
+direction `w_λ = -c_λψ` on `h₀P₂`, whose rank is `6 - dim G₂ = 3`, while the second errors lie
+in `U` of dimension 2. -/
+theorem c16_R0_nu0_false (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hg : g M = 0) (hd : d M = 1) (hB : bE M = 3) {l : Fin 2 → F} (hgood : GoodDirection M l)
+    (hν : nuL M l = 0) (hu : uDim M = 2) (hq : qDim M = 1) (hR : rE M l = 0) {h₀ : V}
+    (hI : h₀ ∈ Isp M) (h0 : h₀ ≠ 0) : False := by
+  classical
+  have : CharP F 2 := CharTwo.of_one_ne_zero_of_two_eq_zero one_ne_zero hTwo
+  obtain ⟨hV, key, hspan⟩ := c16_R0_first_errors hm hs hTwo hg hd hB hgood hν hu hq hR hI h0
+  have hker := c16_B3_square_plane hm hs hTwo hg hd hB hgood hν hu hq hI h0
+  have hY0 := Y_zero_of_good hgood hν
+  obtain ⟨-, hV1, hV2⟩ := mem_Isp_iff.mp hI
+  have hsq : ∀ b : Fin 6, b = 0 ∨ b = 3 ∨ b = 5 → psi M (quadP hI (Pi.single b 1)) = 0 := by
+    intro b hb
+    have : Pi.single b (1 : F) ∈ LinearMap.ker ((psi M).comp (quadP hI)) := by
+      rw [hker, mem_sqQuad]
+      rcases hb with rfl | rfl | rfl <;> simp
+    exact this
+  have hEu : ∀ (i : Fin 2) (y : H M), psi M y = 0 → uOnH M (direction i) y = 0 := by
+    intro i y hy
+    have hr : rE M (direction i) = 0 := Nat.le_zero.mp ((hgood.2.1 i).trans hR.le)
+    have hbot := LinearMap.range_eq_bot.mp (Submodule.finrank_eq_zero.mp hr)
+    exact LinearMap.congr_fun hbot ⟨y, hy⟩
+  have heq : ∀ (b : Fin 6) (y : H M), (y : V) = quadWeight M b * h₀ →
+      y = quadP hI (Pi.single b 1) := fun b y hy => Subtype.ext (by rw [quadP_single, hy])
+  set h : H M := ⟨h₀, (mem_V0_iff.mp hV).1⟩
+  set x0 := liftH M (direction 0) h hV
+  set x1 := liftH M (direction 1) h hV
+  have hx0 : (x0 : V) = aVec M 1 * h₀ := by simp only [x0, liftH, lVec_direction]; rfl
+  have hx1 : (x1 : V) = aVec M 2 * h₀ := by simp only [x1, liftH, lVec_direction]; rfl
+  have hx0V : (x0 : V) ∈ V0 M := by rw [hx0]; exact hV1
+  have hx1V : (x1 : V) ∈ V0 M := by rw [hx1]; exact hV2
+  set y00 := liftH M (direction 0) x0 hx0V
+  set y11 := liftH M (direction 1) x1 hx1V
+  set y10 := liftH M (direction 1) x0 hx0V
+  set y01 := liftH M (direction 0) x1 hx1V
+  have hy00 : (y00 : V) = quadWeight M 3 * h₀ := by
+    have : (y00 : V) = aVec M 1 * (x0 : V) := by simp only [y00, liftH, lVec_direction]; rfl
+    rw [this, hx0]; simp [quadWeight, mul_assoc]
+  have hy11 : (y11 : V) = quadWeight M 5 * h₀ := by
+    have : (y11 : V) = aVec M 2 * (x1 : V) := by simp only [y11, liftH, lVec_direction]; rfl
+    rw [this, hx1]; simp [quadWeight, mul_assoc]
+  have hy10 : (y10 : V) = quadWeight M 4 * h₀ := by
+    have : (y10 : V) = aVec M 2 * (x0 : V) := by simp only [y10, liftH, lVec_direction]; rfl
+    rw [this, hx0]; simp [quadWeight]; ring
+  have hy01 : y01 = y10 := Subtype.ext (by
+    have : (y01 : V) = aVec M 1 * (x1 : V) := by simp only [y01, liftH, lVec_direction]; rfl
+    rw [this, hx1, hy10]; simp [quadWeight]; ring)
+  have hψh : psi M h = 0 := by
+    rw [heq 0 h (by simp [h, quadWeight])]; exact hsq 0 (by simp)
+  have hψ00 : psi M y00 = 0 := by rw [heq 3 y00 hy00]; exact hsq 3 (by simp)
+  have hψ11 : psi M y11 = 0 := by rw [heq 5 y11 hy11]; exact hsq 5 (by simp)
+  -- the commutation (4) on `h`, `a₁h`, `a₂h`
+  have l0 : lVec M (direction 0) = aVec M 1 := by rw [lVec_direction]; rfl
+  have l1 : lVec M (direction 1) = aVec M 2 := by rw [lVec_direction]; rfl
+  have c1 : uOnH M (direction 0) x1 + lVec M (direction 0) * uOnH M (direction 1) h =
+      uOnH M (direction 1) x0 + lVec M (direction 1) * uOnH M (direction 0) h :=
+    uOnH_liftH_comm (direction 0) (direction 1) h hV
+  have c2 : uOnH M (direction 0) y10 + lVec M (direction 0) * uOnH M (direction 1) x0 =
+      uOnH M (direction 1) y00 + lVec M (direction 1) * uOnH M (direction 0) x0 :=
+    uOnH_liftH_comm (direction 0) (direction 1) x0 hx0V
+  have c3 : uOnH M (direction 1) y01 + lVec M (direction 1) * uOnH M (direction 0) x1 =
+      uOnH M (direction 0) y11 + lVec M (direction 0) * uOnH M (direction 1) x1 :=
+    uOnH_liftH_comm (direction 1) (direction 0) x1 hx1V
+  have k0 : uOnH M (direction 0) x0 = 0 := (key 0).2.1
+  have k1 : uOnH M (direction 1) x1 = 0 := (key 1).2.1
+  rw [hEu 1 h hψh, hEu 0 h hψh] at c1
+  rw [hEu 1 y00 hψ00, k0, l0, l1] at c2
+  rw [hEu 0 y11 hψ11, k1, hy01, l0, l1] at c3
+  have e1 : uOnH M (direction 0) x1 = uOnH M (direction 1) x0 := by
+    linear_combination c1
+  set f := uOnH M (direction 1) x0
+  have e2 : uOnH M (direction 0) y10 = -(aVec M 1 * f) := by linear_combination c2
+  have e3 : uOnH M (direction 1) y10 = -(aVec M 2 * f) := by
+    rw [e1] at c3; linear_combination c3
+  have hfU : f ∈ R328.Usp M := (pair_in_U M hs (direction 1) (hY0 1) x0).1
+  have hf1 : aVec M 1 * f ∈ R328.Usp M := by
+    have e : aVec M 1 * f = -uOnH M (direction 0) y10 := by rw [e2, neg_neg]
+    rw [e]; exact (R328.Usp M).neg_mem (pair_in_U M hs (direction 0) (hY0 0) y10).1
+  have hf2 : aVec M 2 * f ∈ R328.Usp M := by
+    have e : aVec M 2 * f = -uOnH M (direction 1) y10 := by rw [e3, neg_neg]
+    rw [e]; exact (R328.Usp M).neg_mem (pair_in_U M hs (direction 1) (hY0 1) y10).1
+  have hf0 : f = 0 := f_zero_of_sq_span hm hs hV h0 hu hspan hfU hf1 hf2
+  -- both first errors vanish on `h₀P₂`
+  have u0 : ∀ i : Fin 2, uOnH M (direction i) (quadP hI (Pi.single 0 1)) = 0 := fun i => by
+    rw [← heq 0 h (by simp [h, quadWeight])]; exact hEu i h hψh
+  have u1 : ∀ i : Fin 2, uOnH M (direction i) (quadP hI (Pi.single 1 1)) = 0 := fun i => by
+    rw [← heq 1 x0 (by rw [hx0]; simp [quadWeight])]
+    fin_cases i
+    · exact k0
+    · exact hf0
+  have u2 : ∀ i : Fin 2, uOnH M (direction i) (quadP hI (Pi.single 2 1)) = 0 := fun i => by
+    rw [← heq 2 x1 (by rw [hx1]; simp [quadWeight])]
+    fin_cases i
+    · change uOnH M (direction 0) x1 = 0; rw [e1]; exact hf0
+    · exact k1
+  have u3 : ∀ i : Fin 2, uOnH M (direction i) (quadP hI (Pi.single 3 1)) = 0 := fun i => by
+    rw [← heq 3 y00 hy00]; exact hEu i y00 hψ00
+  have u4 : ∀ i : Fin 2, uOnH M (direction i) (quadP hI (Pi.single 4 1)) = 0 := fun i => by
+    rw [← heq 4 y10 hy10]
+    fin_cases i
+    · change uOnH M (direction 0) y10 = 0
+      rw [e2, hf0, mul_zero, neg_zero]
+    · change uOnH M (direction 1) y10 = 0
+      rw [e3, hf0, mul_zero, neg_zero]
+  have u5 : ∀ i : Fin 2, uOnH M (direction i) (quadP hI (Pi.single 5 1)) = 0 := fun i => by
+    rw [← heq 5 y11 hy11]; exact hEu i y11 hψ11
+  have hU0 : ∀ i : Fin 2, ∀ b : Fin 6, uOnH M (direction i) (quadP hI (Pi.single b 1)) = 0 := by
+    intro i b
+    fin_cases b
+    exacts [u0 i, u1 i, u2 i, u3 i, u4 i, u5 i]
+  have hUl : ∀ q : Fin 6 → F, uOnH M l (quadP hI q) = 0 := by
+    have hz : (uOnH M l).comp (quadP hI) = 0 := by
+      refine LinearMap.pi_ext' fun b => LinearMap.ext_ring ?_
+      simp only [LinearMap.comp_apply, LinearMap.zero_comp, LinearMap.zero_apply]
+      rw [show (LinearMap.single F (fun _ : Fin 6 => F) b) 1 = Pi.single b 1 from rfl,
+        uOnH_lin, hU0 0 b, hU0 1 b, smul_zero, smul_zero, add_zero]
+    exact fun q => LinearMap.congr_fun hz q
+  -- the rank count
+  have hYl : ∀ y : H M, onSet (Yset M) (uOnH M l y) = 0 := by
+    have hbot := Submodule.finrank_eq_zero.mp hν
+    intro y
+    have : onSet (Yset M) (uOnH M l y) ∈
+        (LinearMap.range (directionalU M l)).map (onSet (Yset M)) :=
+      ⟨_, ⟨_, rfl⟩, rfl⟩
+    rw [hbot] at this
+    exact (Submodule.mem_bot F).mp this
+  set φ : (Fin 6 → F) →ₗ[F] V := (LinearMap.mulLeft F (cLam M l)).comp ((psi M).comp (quadP hI))
+  have hrange : LinearMap.range φ ≤ R328.Usp M := by
+    rintro _ ⟨q, rfl⟩
+    obtain ⟨-, hW, hrel⟩ := pair_in_U M hs l hYl (quadP hI q)
+    rw [hUl q, mul_zero, zero_sub] at hrel
+    have e : φ q = -directionalW M l
+        (Submodule.inclusion (f0N_le_HLambda M l) (quadP hI q)) := by
+      simp only [φ, LinearMap.comp_apply, LinearMap.mulLeft_apply]
+      linear_combination -hrel
+    rw [e]; exact (R328.Usp M).neg_mem hW
+  have hkerle : LinearMap.ker φ ≤ LinearMap.ker ((psi M).comp (quadP hI)) := by
+    intro q hq
+    rw [LinearMap.mem_ker] at hq ⊢
+    funext t
+    by_cases ht : t ∈ Om M
+    · have := congrFun hq t
+      simp only [φ, LinearMap.comp_apply, LinearMap.mulLeft_apply, Pi.mul_apply,
+        Pi.zero_apply] at this
+      exact (mul_eq_zero.mp this).resolve_left (hgood.1 t ht)
+    · simp only [LinearMap.comp_apply, psi, onSet_apply, ht, ↓reduceIte, Pi.zero_apply]
+  have h1 := LinearMap.finrank_range_add_finrank_ker φ
+  rw [Module.finrank_fin_fun] at h1
+  have h2 : finrank F (LinearMap.range φ) ≤ 2 :=
+    (Submodule.finrank_mono hrange).trans (le_of_eq hu)
+  have h3 : finrank F (LinearMap.ker φ) ≤ 3 := by
+    have := Submodule.finrank_mono hkerle
+    rw [hker] at this
+    exact this.trans finrank_sqQuad_le
+  omega
+
+end BranchRZero
+
 end YangBounds.Slope.Brent
 
 open YangBounds.Slope.Brent in
@@ -703,3 +1107,11 @@ open YangBounds.Slope.Brent in
 #print axioms square_plane
 open YangBounds.Slope.Brent in
 #print axioms c16_B3_square_plane
+open YangBounds.Slope.Brent in
+#print axioms c16_R0_first_errors
+open YangBounds.Slope.Brent in
+#print axioms uOnH_liftH_comm
+open YangBounds.Slope.Brent in
+#print axioms f_zero_of_sq_span
+open YangBounds.Slope.Brent in
+#print axioms c16_R0_nu0_false
