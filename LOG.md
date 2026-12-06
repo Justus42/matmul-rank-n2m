@@ -3032,3 +3032,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundsechsunddreißigster Teil: Paket 16 in Charakteristik 2, zweiter Auftrag
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Paket 16 in Charakteristik 2** (Claude Code, PR #531, Auftrag `auftrag-lean-c16-char2-rest.md`): Halbstetigkeit der Ränge und unendlich viele gute Richtungen in Lean; R = 1 (§5) fällt unter `FiberProp`; bei w = 1 bleibt nur der Y-Linien-Zweig ν = 1. Offen: w = 0 und ν = 1, damit kein Hauptsatz über jedem Körper. Befund: §4.2 von `chatgpt-c16.md` ist nicht in sich geschlossen. Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-16-char2-rest.md` (Datei, Prüfsumme, Schlüsselwörter und Sätze nachgesehen, kein eigener Build).
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
