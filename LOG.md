@@ -2817,5 +2817,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Damit eins über Yang bei m = 15 in jeder Charakteristik (Prosa).
   - Offen: C16 = (4,0,1,0,0,7,3), auch in Charakteristik ≠ 2; Restzweige genau beschrieben.
 - Kontrolle des Chats: Skript ausgeführt, Ausgabe identisch; Ausschlüsse A15/A16 und D16 nachvollzogen. Lesenotiz: `pruefung-restprofile-15-16.md`.
+- Aufträge (von Justus gewünscht, laufen über Nacht): Gegenlesung von (10) und (16) an Antigravity (`auftrag-gegenlesung-15-16.md`), Lean-Paket 15 an Claude Code (`auftrag-lean-15-16.md`), Folgefrage zu C16 an ChatGPT (`auftrag-chatgpt-c16.md`), alle in `erkundung/char2-allgemein/`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
