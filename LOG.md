@@ -3375,3 +3375,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Tor nach Runde 2** (Feststellung des Orchestrators): Alle fünf Punkte liegen vor. Punkt 1 Portierung (Runde 1), Punkt 2 Aussagen-, Lösungsdatei und Comparator-Konfiguration samt Aussagen-Abgleich (beide Leser bestätigen), Punkt 3 Wegdatei, Punkt 4 Wegprüfung (beide Leser: keine Stelle), Punkt 5 Literaturwache. Kein Statuswechsel.
 - **Verbrauch Runde 2:** 2 Aufträge, 0 Subagenten, 2 Fremdmodell-Anfragen (Sol < 0,01 US-$, Astra 0,14 US-$). Dauer aus Git: Merge von Pull Request 589 (20:01:44 UTC) bis Commit der Antwort von Astra (21:04:35 UTC), etwa 63 Minuten, davon etwa 57 Minuten Wartezeit auf den Batch von Astra.
 - **Verbrauch der Stufe bis zum Tor:** 2 von 5 Runden (Budgettabelle Abschnitt 6: 5 Runden; die Meldung des Orchestrators nannte „2 von 10“, maßgeblich ist das Protokoll), 5 Aufträge, 0 Subagenten, 2 von 3 Fremdmodell-Anfragen (Sol 1, Astra 1; zusammen etwa 0,15 US-$). Dauer aus Git: Startnachricht 19:00:31 UTC bis 21:04:35 UTC, etwa 2 Stunden 4 Minuten.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertzweiundfünfzigster Teil: Steigung 1647/340 in Lean, Pilot-Chart von A₁₀ leer
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lean-Paket 18** (Claude Code, Opus 5.5, PR #593, `erkundung/steigung-150-31/lean/paket-18/`):
+  - `lower_bound_slope_1647_340`: 1647·m ≤ 340·R_K(⟨3,2,m⟩) für jeden Körper.
+  - Kein `sorry` außer dem Platzhalter der Challenge, Standardaxiome, `cmp` gleich, Probe über ZMod 2 und ZMod 3.
+  - Abweichungen der Form: d statt d_Ω, die Kappe (8) über zwei Ersatzungleichungen, ein anderer Unterraum statt V₃. Ob sie der Prosa gleichwertig sind, steht im Bericht als offen.
+  - Regelabweichung: Der erste Commit-Betreff enthält ein Zahlwort und eine Ziffer, im Bericht vermerkt.
+  - Kontrolle des Chats: Dateiliste, Schlüsselwortsuche, Satzköpfe von Challenge und Solution.
+- **ChatGPT, Pilot-Chart** (`erkundung/char2-allgemein/chatgpt-a10-pilot.md`):
+  - Fables Dreipunkt-Lemma trägt.
+  - Der reguläre Dreipunkt-Pilot-Chart von A₁₀ bei 2 ≠ 0 ist leer, über die neuen Filter G1 bis G6 und eine vollständige Enumeration: 98 Inzidenztypen, keine Steigungsblätter. Das ist nur ein Teilfall.
+- **Lesenotiz** `pruefung-chatgpt-a10-pilot.md`: C++-Programme kompiliert und zeichengleich nachgelaufen (bis auf Zeitangaben), Selbsttest des Generators nachgelaufen.
+- **Aufträge:**
+  - `erkundung/char2-allgemein/claude/auftrag-fable-gegenlesung-a10-pilot.md`: Fable liest G1 bis G6 und die Enumeration gegen und plant die Überdeckung von A₁₀.
+  - `erkundung/steigung-150-31/auftrag-chatgpt-abgleich-paket-18.md`: ChatGPT gleicht Paket 18 gegen seine Prosa ab.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
