@@ -72,7 +72,7 @@ def isCounted (n : Name) : MetaM Bool := do
   if isMatcherCore env n then return false
   return (← findDeclarationRanges? n).isSome
 
-def main : MetaM Unit := do
+def depsMain : MetaM Unit := do
   let env ← getEnv
   unless env.contains startConst do
     throwError "start constant {startConst} not found"
@@ -128,4 +128,4 @@ def main : MetaM Unit := do
   IO.println s!"DEPS-TOTAL|used={totUsed}|unused={totUnused}"
   IO.println "DEPS-END"
 
-#eval main
+#eval depsMain

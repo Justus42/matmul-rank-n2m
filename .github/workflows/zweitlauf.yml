@@ -225,6 +225,32 @@ jobs:
           echo "-----"
           lake env lean "$f" 2>&1 | tee "$RUNNER_TEMP/axioms.txt"
 
+      - name: Dependency list of the slope 402/83 final theorem (S13-R3-A)
+        if: always()
+        working-directory: target/lean
+        run: |
+          set -euo pipefail
+          prog=../.github/scripts/s13_dependencies.lean
+          echo "program: .github/scripts/s13_dependencies.lean sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
+          mkdir -p "$RUNNER_TEMP/deps"
+          cp "$prog" "$RUNNER_TEMP/deps/s13_dependencies.lean"
+          {
+            echo "CHECKED COMMIT: $TARGET_SHA"
+            echo "program sha256: $(sha256sum "$prog" | cut -d' ' -f1)"
+            lake env lean "$prog"
+          } 2>&1 | tee "$RUNNER_TEMP/deps/s13_dependencies.txt"
+          grep -q '^DEPS-END$' "$RUNNER_TEMP/deps/s13_dependencies.txt"
+          git status --porcelain
+          git diff --exit-code
+
+      - name: Keep the dependency list as artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: s13-dependencies
+          path: ${{ runner.temp }}/deps/
+          if-no-files-found: warn
+
       - name: leanchecker --fresh on the final theorem's module (at most 30 minutes)
         if: always()
         continue-on-error: true
@@ -302,32 +328,6 @@ jobs:
           echo "L4C-FRESH|MatMulRank.SolutionSlope40283|exit=$rc"
           echo "L4C-FRESH|MatMulRank.SolutionSlope40283|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
           exit $rc
-
-      - name: Dependency list of the slope 402/83 final theorem (S13-R3-A)
-        if: always()
-        working-directory: target/lean
-        run: |
-          set -euo pipefail
-          prog=../.github/scripts/s13_dependencies.lean
-          echo "program: .github/scripts/s13_dependencies.lean sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
-          mkdir -p "$RUNNER_TEMP/deps"
-          cp "$prog" "$RUNNER_TEMP/deps/s13_dependencies.lean"
-          {
-            echo "CHECKED COMMIT: $TARGET_SHA"
-            echo "program sha256: $(sha256sum "$prog" | cut -d' ' -f1)"
-            lake env lean "$prog"
-          } 2>&1 | tee "$RUNNER_TEMP/deps/s13_dependencies.txt"
-          grep -q '^DEPS-END$' "$RUNNER_TEMP/deps/s13_dependencies.txt"
-          git status --porcelain
-          git diff --exit-code
-
-      - name: Keep the dependency list as artifact
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: s13-dependencies
-          path: ${{ runner.temp }}/deps/
-          if-no-files-found: warn
 
       - name: Job summary
         if: always()
