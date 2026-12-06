@@ -3111,3 +3111,29 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hunderteinundvierzigster Teil: Definitionsabgleich zu 402/83, Lean-Rest von Paket 16, Querschnitt der Restfälle
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Definitionsabgleich zu 402/83** (ChatGPT): `erkundung/steigung-150-31/quadratisch/chatgpt-definitionen-402-83.md`. Rahmen, Defekte und Rangbrücke übereinstimmend; Räume (ψ nur auf H) und Richtungsgrößen (`GoodDirection` als Dominanz gegenüber den Koordinatenrichtungen) mit unschädlicher Abweichung. Lesenotiz mit Nachrechnung von DIM1/DIM2: `pruefung-chatgpt-definitionen-402-83.md`.
+- **Lean-Rest von Paket 16** (Claude Code, Opus 5.5, PR #564, `paket-16/SlopeSixteenCharTwoClose.lean`): kein `sorry`, nur Standardaxiome. Erreicht:
+  - kubische Unabhängigkeit liegt schon für jedes 0 ≠ h ∈ W vor;
+  - Dreieckszeuge;
+  - (A10) und der Ausschluss w = 0, R = 0, sowie (A11), beides unter der Voraussetzung H ⊆ WP₁;
+  - (A18) bis (A22) und die erste Hälfte von (A23).
+
+  Offen:
+  - w = 0 ⇒ dim WP₁ = 7;
+  - das Normalformlemma als Matrixsatz;
+  - (A23) zweite Hälfte bis (A30).
+
+  Kein Hauptsatz, keine Challenge.
+- **Querschnitt m = 9 bis 11** (Fable in Claude Code, PR #565, `erkundung/char2-allgemein/claude/fable-querschnitt-9-11.md`, dazu zwei Einträge unter `versuche/`). Kein Rest geschlossen. Drei Lemma-Kandidaten:
+  - K1, Diagonalkern;
+  - K2, δ-Lemma, verkleinert alle positiven Reste geringfügig;
+  - K3, Spektralbudget der A-Familie.
+
+  Keiner ändert die Steigung. Nach Fables Rechnung (Gleitkomma, zurückgerundet) liegt die Ecke des Steigungsprogramms bei 402/83 bei u = 2d, ν = 0. Das ist für d = 1 genau die offene Schicht Δ_A = 4 von B₁₀, B₁₁ und E₁₁. Eine Schranke u ≤ d gäbe rechnerisch 228/47.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
