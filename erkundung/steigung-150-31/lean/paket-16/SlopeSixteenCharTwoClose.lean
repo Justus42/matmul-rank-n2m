@@ -1108,6 +1108,84 @@ theorem c16_Yline_lift (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
       rw [e]; exact p2
   exact lift_square_Om hTwo i ⟨h₀, q0⟩ hx hxx hψ hu hψ2 ht
 
+/-- (A2), third line, when the first error vanishes: if `uᵢ(x) = 0` then the second directional
+error is `wᵢ(x) = −cᵢψ(x)`, and it lies in `K′`. -/
+theorem w_of_u_zero (hs : Scaled M) (i : Fin 2) (x : H M) (hu : uOnH M (direction i) x = 0) :
+    directionalW M (direction i) (Submodule.inclusion (f0N_le_HLambda M (direction i)) x) =
+        -(cVec M i.succ * psi M x) ∧
+      directionalW M (direction i) (Submodule.inclusion (f0N_le_HLambda M (direction i)) x) ∈
+        Kprime M := by
+  have hd := directional_d2 M hs (direction i)
+    (Submodule.inclusion (f0N_le_HLambda M (direction i)) x)
+  refine ⟨?_, (Submodule.mem_inf.mp hd.1).1.2⟩
+  have hg := hd.2
+  rw [R328.Gmap_apply] at hg
+  have hU : (directionalF M (direction i)
+      (Submodule.inclusion (f0N_le_HLambda M (direction i)) x)).1 = uOnH M (direction i) x := rfl
+  have hW : (directionalF M (direction i)
+      (Submodule.inclusion (f0N_le_HLambda M (direction i)) x)).2 =
+      directionalW M (direction i) (Submodule.inclusion (f0N_le_HLambda M (direction i)) x) :=
+    rfl
+  rw [hU, hW, hu, mul_zero, zero_sub, cLam_direction'] at hg
+  have hB : piBase M (direction i) (Submodule.inclusion (f0N_le_HLambda M (direction i)) x) =
+      R328.piN M x := rfl
+  rw [hB] at hg
+  funext t
+  have := congrFun hg t
+  simp only [Pi.neg_apply, Pi.mul_apply, Pi.add_apply, Submodule.coe_inclusion] at this ⊢
+  by_cases ht : t ∈ Om M
+  · have e2 : psi M x t = R328.piN M x t + bVec M 0 t * (x : V) t := by
+      change onSet (Om M) (R328.piN M x + bVec M 0 * (x : V)) t = _
+      simp only [onSet_apply, ht, ite_true, Pi.add_apply, Pi.mul_apply]
+    rw [e2]
+    linear_combination -this
+  · have hc := cVec_zero_off_Om M hs ht i.succ
+    rw [hc] at this ⊢
+    linear_combination -this
+
+/-- (A23), first half, in the coordinate directions (§2.3, `ν = 1`, `u = 1`): the two first
+errors `e₁ = u₁(a₁h₀)`, `e₂ = u₂(a₂h₀)` do not both vanish. Otherwise
+`wᵢ(aᵢh₀) = cᵢ²h₀` (by (A22)) would put the two independent squares (`sq_minors_independent`)
+into `U = K′ ∩ F^Ω`, against `dim U = 1`. -/
+theorem c16_Yline_errors_not_both_zero (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hg : g M = 0) (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3) (hB : bE M = 3)
+    {l : Fin 2 → F} (hgood : GoodDirection M l) (hR : rE M l = 0) (hu1 : uDim M = 1)
+    {h₀ : V} (hI : h₀ ∈ Isp M) (h0 : h₀ ≠ 0)
+    (hx : ∀ i : Fin 2, aVec M i.succ * h₀ ∈ H M) :
+    ¬ (uOnH M (direction 0) ⟨_, hx 0⟩ = 0 ∧ uOnH M (direction 1) ⟨_, hx 1⟩ = 0) := by
+  rintro ⟨z0, z1⟩
+  have hsq (i : Fin 2) (hz : uOnH M (direction i) ⟨_, hx i⟩ = 0) :
+      cVec M i.succ * cVec M i.succ * h₀ ∈ R328.Usp M := by
+    obtain ⟨hw, hK⟩ := w_of_u_zero hs i ⟨_, hx i⟩ hz
+    have hψ : psi M ⟨_, hx i⟩ = -(cVec M i.succ * h₀) := by
+      funext t
+      by_cases ht : t ∈ Om M
+      · exact (c16_Yline_lift hm hs hTwo hg hd hn hsv hB hgood hR hI h0 i (hx i) ht).1
+      · have h1 : psi M ⟨_, hx i⟩ t = 0 := by
+          change onSet (Om M) _ t = 0
+          simp [onSet_apply, ht]
+        rw [h1]
+        simp [cVec_zero_off_Om M hs ht]
+    have he : directionalW M (direction i)
+        (Submodule.inclusion (f0N_le_HLambda M (direction i)) ⟨_, hx i⟩) =
+        cVec M i.succ * cVec M i.succ * h₀ := by
+      rw [hw, hψ]; ring
+    refine Submodule.mem_inf.mpr ⟨he ▸ hK, mem_KOn.mpr fun t ht => ?_⟩
+    simp [cVec_zero_off_Om M hs ht]
+  have : CharP F 2 := CharTwo.of_one_ne_zero_of_two_eq_zero one_ne_zero hTwo
+  have hli := sq_minors_independent M hs (inner_mul_mem_H hI).1 h0
+  have hle : Submodule.span F (Set.range ![cVec M 1 * cVec M 1 * h₀, cVec M 2 * cVec M 2 * h₀]) ≤
+      R328.Usp M := by
+    rw [Submodule.span_le]
+    rintro _ ⟨j, rfl⟩
+    fin_cases j
+    · exact hsq 0 z0
+    · exact hsq 1 z1
+  have h2 := Submodule.finrank_mono hle
+  rw [finrank_span_eq_card hli, Fintype.card_fin] at h2
+  have : uDim M = finrank F (R328.Usp M) := rfl
+  omega
+
 end YLine
 
 end YangBounds.Slope.Brent
