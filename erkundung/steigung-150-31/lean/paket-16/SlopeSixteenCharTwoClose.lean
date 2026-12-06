@@ -1189,3 +1189,43 @@ theorem c16_Yline_errors_not_both_zero (hm : Moves alg M) (hs : Scaled M) (hTwo 
 end YLine
 
 end YangBounds.Slope.Brent
+open YangBounds.Slope.Brent in
+#print axioms theta_grad_ker
+open YangBounds.Slope.Brent in
+#print axioms offdiag_zero
+open YangBounds.Slope.Brent in
+#print axioms witness_kernel_diag
+open YangBounds.Slope.Brent in
+#print axioms triangle_witness
+open YangBounds.Slope.Brent in
+#print axioms V0_le_midSet
+open YangBounds.Slope.Brent in
+#print axioms HP2_le_diag
+open YangBounds.Slope.Brent in
+#print axioms finrank_DH_add_HP2_le
+open YangBounds.Slope.Brent in
+#print axioms six_E_le
+open YangBounds.Slope.Brent in
+#print axioms c16_w0_R0_false_of_WP1
+open YangBounds.Slope.Brent in
+#print axioms c16_w0_R1_DE_eq_DH
+open YangBounds.Slope.Brent in
+#print axioms HP2_le_diag_add_three
+open YangBounds.Slope.Brent in
+#print axioms cong_point
+open YangBounds.Slope.Brent in
+#print axioms DH_le_DE_add_one
+open YangBounds.Slope.Brent in
+#print axioms Yline_square_plane_in_E
+open YangBounds.Slope.Brent in
+#print axioms c16_Yline_square_plane
+open YangBounds.Slope.Brent in
+#print axioms psi_lift
+open YangBounds.Slope.Brent in
+#print axioms lift_square_Om
+open YangBounds.Slope.Brent in
+#print axioms c16_Yline_lift
+open YangBounds.Slope.Brent in
+#print axioms w_of_u_zero
+open YangBounds.Slope.Brent in
+#print axioms c16_Yline_errors_not_both_zero
