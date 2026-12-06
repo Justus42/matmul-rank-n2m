@@ -3045,3 +3045,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundsiebenunddreißigster Teil: Rangschranke (9)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/steigung-150-31/quadratisch/antigravity-rangschranke.md`** (Antigravity, Gemini 4 Neon, Reasoning hoch; PR #555): (9) bleibt offen. Astra 3 nachgerechnet, kein Fehler. Bedingte Schranken: 73/15 im Stratum d_Ω = 1, 243/50 bei d_Ω = o(m), schwächere hinreichende Bedingung (9′). Erstes echtes Verfahren mit t_λ = 1 (⟨3,2,15⟩, Länge 151, über 𝔽₅). Kleinste offene Teilaussage auf eine endliche Rechnung reduziert. Abweichung: drei Websuchen nach der Hopcroft–Kerr-Formel.
+- Kontrolle des Chats: beide Skripte ausgeführt, Ausgaben zeichengleich; Arithmetik von 73/15 nachgerechnet. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-antigravity-rangschranke.md`.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
