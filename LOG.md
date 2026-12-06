@@ -3432,6 +3432,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertvierundfünfzigster Teil: Abgleich von Paket 18 durch ChatGPT
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **ChatGPT** (`erkundung/steigung-150-31/quadratisch/chatgpt-abgleich-paket-18.md`):
+  - Hauptaussage, Definitionen und Kette von Paket 18 stimmen.
+  - Die drei Ersatzschritte (d statt d_Ω, Kappen, W' statt V₃) gelten.
+  - Das Zertifikat (23) trägt mit den Lean-Zeilen.
+  - Zusatzbefund: Andere Gewichtung derselben Lean-Zeilen ergibt 591/122.
+- **Lesenotiz** `pruefung-chatgpt-abgleich-paket-18.md`: Zertifikat für 591/122 symbolisch bestätigt. Empfehlung, Mikroverbesserungen ohne neue Mathematik nicht einzeln zu formalisieren.
+- Lagebild und Übergabe nachgeführt.
+
 ## 06.12.2026 · Erkundung außerhalb der Stufen, hundertfünfundfünfzigster Teil: Auftrag zur Grenzanalyse der Steigungsmethode
 
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
