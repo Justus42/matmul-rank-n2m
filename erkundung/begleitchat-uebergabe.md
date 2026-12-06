@@ -19,7 +19,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil.
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundsechsundzwanzigste**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundsiebenundzwanzigste**.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
@@ -50,8 +50,8 @@ Siehe `erkundung/lage-n2m.md` (Lagebild, wird überschrieben). Das Inhaltsverzei
 ## Ausstehend
 
 - **Paket 16** (PR #531): Hauptsatz für 2 ≠ 0 ohne `sorry`, Lesenotiz `char2-allgemein/pruefung-paket-16-zusammenbau.md`. Gegenlesung der Lean-Aussagen gegen `chatgpt-c16.md` nur durch ein Nicht-Claude-Modell. Charakteristik 2 für m = 16 nicht begonnen.
-- **Gegenlesung durch Claude Code** (frische Sitzung, Auftrag `char2-allgemein/auftrag-gegenlesung-b10-a9-claude.md`): B₁₀/B₁₁ bei Δ_A = 2 und A₉ bei u_Ω = 7. Zulässig, weil beide Texte von ChatGPT stammen. Antigravity bleibt für Texte von Fable und Claude Code.
-- **Fable-Test über die Bridge** (`ask_claude`, Batch): Auftrag `char2-allgemein/auftrag-fable-a9-rho3.md`, Abschicken nur nach Freigabe dieser Anfrage durch Justus. Die Antwort braucht eine Gegenlesung durch ein Nicht-Claude-Modell.
+- **Gegenlesung durch Claude Code** zu B₁₀/B₁₁ und A₉ bei u_Ω = 7 liegt als PR #544 vor, Lesenotiz `char2-allgemein/pruefung-gegenlesung-b10-a9.md`. Kleine Korrekturen an beiden ChatGPT-Texten stehen dort. Antigravity bleibt für Texte von Fable und Claude Code.
+- **Fable über die Bridge:** Der erste Lauf (`claude:msgbatch_01EJ8XTz33GXmkknkf2wMEYZ`, Auftrag `char2-allgemein/auftrag-fable-a9-rho3.md`, `ref` `claude/a9-paket16-auftraege` bei `177b93a`) hat alle 128.000 Tokens zum Denken verbraucht und keinen Text geliefert (rund 2,85 US-$). Im Bridge-Projekt wird eine Fortsetzung `continue_from` über die Batch-ID geplant; das Ergebnis ist bis etwa 04.01.2027 abrufbar. Ein neuer Lauf nur nach Freigabe durch Justus. Fables Antwort braucht eine Gegenlesung durch ein Nicht-Claude-Modell.
 - **Offener Punkt aus PR #539:** der fehlende Satz zur reduziblen Kubik in `openrouter/astra-a-familie.md`.
 - **Vorschlag an Justus:** Stufe 13 „Übernahme der Erkundungspakete 12 bis 15“ (Prüfung nach Abschnitt 5) und ein Abschnitt zur Erkundung im Protokoll. Ein Entwurf für Protokoll 0.15 kommt vom Begleitchat; beschließen kann nur Justus.
 - **LOG.md** hat rund 2900 Zeilen; Archivierung der Stufen 7 bis 12 nach Regel 8 nur auf Anweisung von Justus.

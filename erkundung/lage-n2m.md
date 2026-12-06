@@ -25,10 +25,10 @@ Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠
   - Für A₉ in Charakteristik 2: vollständige Inzidenz ausgeschlossen, notwendig u_Ω ≤ 7 (Astra; von Antigravity gegengelesen, ein Satz zur reduziblen Kubik fehlt noch).
   - Brücke (38) zu A₉ nur bei δ_H = 0; aus der Y-Struktur allein folgt das nicht.
   - Kern des Problems: die nichtinzidente Kopplung.
-  - A₉, u_Ω = 7, nach ρ = dim⟨k,Tk,Nk⟩ (`chatgpt-a9-uomega7-defektgerade.md`, nicht gegengelesen): in Prosa ausgeschlossen sind ρ = 1 mit einer defekten Geraden oder nur Ausnahmegeraden, ρ = 2 ohne reguläre defekte Gerade oder mit kollinearem K, ρ = 3 mit kollinearem K. Offen: ρ = 1 mit t ≥ 2 und regulärer defekter Gerade, ρ = 2 und ρ = 3 mit nicht kollinearem K.
+  - A₉, u_Ω = 7, nach ρ = dim⟨k,Tk,Nk⟩ (`chatgpt-a9-uomega7-defektgerade.md`, von Claude Code gegengelesen, PR #544): in Prosa ausgeschlossen sind ρ = 1 mit einer defekten Geraden oder nur Ausnahmegeraden, ρ = 2 ohne reguläre defekte Gerade oder mit kollinearem K, ρ = 3 mit kollinearem K. Offen: ρ = 1 mit t ≥ 2 und regulärer defekter Gerade, ρ = 2 und ρ = 3 mit nicht kollinearem K.
 - **E₁₁**: Δ_A ≤ 1 in Prosa ausgeschlossen (`chatgpt-e11-deltaA-eins-gram.md`), von Antigravity gegengelesen (PR #539, Lesenotiz `pruefung-gegenlesung-e11-astra.md`); offen ist Δ_A ≥ 2.
 - **E₁₁, Δ_A = 2** (Charakteristik 2): 6 von 66 Hilfstupeln in Prosa ausgeschlossen, 60 offen (`chatgpt-b10-b11-deltaA-zwei-gram.md` §7).
-- **B₁₀, B₁₁** (nur Charakteristik 2): Δ_A = 2 in Prosa ausgeschlossen (`chatgpt-b10-b11-deltaA-zwei-gram.md`), offen ist Δ_A ≥ 3.
+- **B₁₀, B₁₁** (nur Charakteristik 2): Δ_A = 2 in Prosa ausgeschlossen (`chatgpt-b10-b11-deltaA-zwei-gram.md`, von Claude Code gegengelesen, PR #544), offen ist Δ_A ≥ 3; bei Δ_A = 3 scheitert die Sättigung an u = 1.
 - **C₁₁** (nur Charakteristik 2, Δ_A ≥ 3): nicht weiter bearbeitet.
 
 ## Werkzeuge, die sich bewährt haben
