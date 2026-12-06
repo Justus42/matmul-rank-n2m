@@ -3166,3 +3166,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertvierundvierzigster Teil: Aufträge zur Gegenlesung des linearen Schnitts und zu A₁₀ bei 2 ≠ 0
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Auftrag `erkundung/steigung-150-31/auftrag-antigravity-gegenlesung-ecke.md`: Antigravity (Gemini 4 Neon, Reasoning hoch) liest ChatGPTs Schnitt (N0)/(N1) und die Steigung 1647/340 gegen, mit Schwerpunkt auf der S-Wertigkeit, den Hebekosten und der zweiten guten Richtung.
+- Auftrag `erkundung/char2-allgemein/auftrag-chatgpt-a10-ungerade.md`: ChatGPT zu A₁₀ bei 2 ≠ 0, dem letzten offenen Restprofil für m = 10 in Charakteristik ≠ 2; Bestandsaufnahme, Übertragung der A₉-Werkzeuge, Ausschlussversuch, sonst Reduktion und Rechenplan.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
