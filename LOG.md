@@ -3396,3 +3396,28 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Stufe 13: Entscheidungen von Justus zum Torbericht, Push in S13-R1-A, Verbrauch nach Threads (Schreibhand, im Auftrag des Orchestrators, in Git nachgesehen)
+
+- **Nachricht von Justus** (Projektchat, 06.12.2026, 21:24:45 UTC), im Wortlaut:
+
+  > Zum Torbericht, drei Punkte.
+  >
+  > 1. Der Prüfer von S13-R2-A hat nach 5.4 offengelegt, dass er das erwünschte Ergebnis kannte. Diese Prüfung ist nach 5.4 ungültig und zählt nicht für 5.1. Sols Abgleich bleibt gültig. Bitte in Runde 3 den Aussagen-Abgleich durch einen neuen Prüfer wiederholen, aber erst, wenn CLAUDE.md das Ziel nicht mehr nennt (Pull Request von mir folgt) und der Gedächtnisindex zu Stufe 13 weder Ziel noch Stand enthält. Positivliste: nur die Aussagen-Datei und die Aussage in Worten. Bis dahin kein Statuswechsel für den Endsatz.
+  >
+  > 2. Bitte in Git nachsehen, ob der Push mit -f in S13-R1-A ein reiner Fast-Forward war, und das Ergebnis ins Logbuch. Die Änderung an lean_report.py außerhalb des Auftrags gehört in den Schlussbericht.
+  >
+  > 3. Threads zählen für das Budget wie Subagenten. Bitte den Verbrauch so nachtragen und künftig so melden.
+
+- **Zu Punkt 1:** Die Prüfung S13-R2-A (Pull Request 591, `lean/prosa/s13_r2_aussagenabgleich_pruefer.md`) ist nach 5.4 ungültig und zählt nicht für 5.1. Der Abgleich durch GPT 6.2 Sol (`lean/prosa/openrouter/s13_r2_aussagenabgleich_sol.md`, Commit `78b7309`) bleibt gültig. Wiederholung durch einen neuen Prüfer in Runde 3, erst nach dem Pull Request von Justus zu `CLAUDE.md` und wenn der Gedächtnisindex zu Stufe 13 weder Ziel noch Stand enthält; Positivliste nur Aussagen-Datei und Aussage in Worten. Bis dahin kein Statuswechsel für den Endsatz. Die Angabe im Eintrag zu Runde 2 und Tor, beide Leser des Aussagen-Abgleichs bestätigten, ist damit für 5.1 überholt: gültig bestätigt hat bisher nur Sol.
+- **Zu Punkt 2, Push in S13-R1-A** (Zweig `claude/project-thread-e7w0zw`), in Git und der Aktivitäts-Schnittstelle von GitHub (`GET /repos/…/activity?ref=refs/heads/claude/project-thread-e7w0zw`) nachgesehen:
+  - Aktivität des Zweigs: `branch_creation` 19:07:21 UTC (vorher `0000000`, nachher `8ce6c87`), danach `push` 19:59:45 UTC (vorher `8ce6c87`, nachher `9dc6256`). GitHub führt den zweiten Push als `push`, nicht als `force_push`.
+  - `9dc6256` hat den Vorgänger `0cbfe3b` (Merge von Pull Request 574), dessen zweiter Vorgänger `8ce6c87` ist; `git merge-base --is-ancestor 8ce6c87 9dc6256` ist wahr.
+  - **Ergebnis:** Der Push mit `-f` war ein reiner Fast-Forward von `8ce6c87` auf `9dc6256`; kein Commit ging verloren.
+  - Die Änderung an `.github/scripts/lean_report.py` außerhalb des Auftrags (Eintrag zu Runde 1) gehört nach der Entscheidung von Justus in den Schlussbericht der Stufe.
+- **Zu Punkt 3, Verbrauch mit Threads wie Subagenten gezählt** (Angaben des Orchestrators, mit Git abgeglichen):
+  - Vor Runde 1: 1 Thread (Vorbereitung und Schreibhand: Pull Requests 571, 572, 573).
+  - Runde 1: 3 Threads (S13-R1-A, S13-R1-B, S13-R1-C).
+  - Runde 2: 2 Threads (S13-R2-A, S13-R2-B).
+  - Runde 3 bisher: 1 Thread (Schlusslauf).
+  - Zusammen bisher 7 Threads, 0 Subagenten der Threads, 2 von 3 Fremdmodell-Anfragen. Die Angaben „0 Subagenten“ in den Einträgen zu Runde 1 und zu Runde 2 und Tor zählten die Threads nicht; maßgeblich sind die Zahlen hier. Künftige Meldungen zählen Threads mit.
