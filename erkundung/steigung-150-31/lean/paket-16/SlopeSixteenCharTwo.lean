@@ -2023,6 +2023,15 @@ theorem c16_B3_w1_Yline (hm : Moves alg M) (hs : Scaled M) (hF : FiberProp M)
   · exact c16_R1_u0_false hm hs hTwo hg hd hB (Ne.symm htt) hgood hgood'.1 hν hY' hu hq hI h0 hu0
   · exact c16_R1_u_ne_false hm hs hF hTwo hg hd hB hgood hν hR hu hq hI h0 hu0
 
+/-- `c16_B3_w1_Yline` with the fibre property of the moving frame from that of `alg`
+(`moving_fiberProp`), as in `c16_B_ne_four_of_alg`. -/
+theorem c16_B3_w1_Yline_of_alg (hsa : Scaled alg) (hfa : FiberProp alg) (hm : Moves alg M)
+    (hs : Scaled M) (hTwo : (2 : F) = 0) (hg : g M = 0) (hd : d M = 1) (hn : n M = 7)
+    (hsv : s M = 3) (hB : bE M = 3) (hw : finrank F (Isp M) = 1) :
+    ∃ l : Fin 2 → F, GoodDirection M l ∧ nuL M l = 1 ∧ rE M l = 0 ∧ uDim M = 1 ∧
+      qDim M = 1 ∧ sigL M l = 1 ∧ epsL M l = 2 :=
+  c16_B3_w1_Yline hm hs (moving_fiberProp hsa hfa hs hm) hTwo hg hd hn hsv hB hw
+
 end Generic
 
 section GradE
@@ -2241,3 +2250,5 @@ open YangBounds.Slope.Brent in
 #print axioms c16_B3_w1_Yline
 open YangBounds.Slope.Brent in
 #print axioms theta_grad_E0
+open YangBounds.Slope.Brent in
+#print axioms c16_B3_w1_Yline_of_alg

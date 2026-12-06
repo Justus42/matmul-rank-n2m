@@ -882,3 +882,93 @@ Exitcode 0, 83 Ausgabezeilen ohne `error` und ohne `warning`. SHA-256 der Probe:
 ## Verbrauch (Charakteristik 2)
 
 **übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Ein Block ab 14:04 UTC, Abschluss vor 14:35 UTC. Kein Lean-Lauf dauerte länger als 30 Minuten.
+
+## Restzweige in Charakteristik 2 (Auftrag `auftrag-lean-c16-char2-rest.md`)
+
+**übernommen (Quelle)** — Alle neuen Sätze liegen in `SlopeSixteenCharTwo.lean`, SHA-256 `3681b3b14f67da837154cd27f5ab86a30a8cb5b7d8ff69117364498c9717d62c` (2254 Zeilen). Die Sätze der früheren Abschnitte stehen unverändert an ihren alten Zeilen (bis Zeile 1071). Keiner wurde abgeschwächt. Andere Dateien unter `lean/` und in den Paketen 1 bis 16 wurden nicht verändert.
+
+| Name | Zeile | Abschnitt | Inhalt |
+|---|---|---|---|
+| `first_errors_of_u_zero` | 1094 | `BranchRZero` | (25) und die ersten Fehler von `c16_R0_first_errors`, aber mit „u_i(h₀) = 0 für beide Koordinaten“ statt R = 0 |
+| `rank_contra_of_u_zero` | 1178 | `BranchRZero` | der Schluss von `c16_R0_nu0_false` als eigener Satz: u_λ verschwindet auf allen Q·h₀ ⇒ `False` |
+| `c16_R1_u0_false` | 1220 | `BranchRZero` | §5.3/§5.4, Charakteristik 2, ν = 0, R = 1, u = 2, q = 1, zwei verschiedene Richtungen (1, t), (1, t′), beide mit c ≠ 0 auf Ω, die zweite ohne Y-Anteil, u_i(h₀) = 0: `False` |
+| `exists_smul_of_finrank_le_one` | 1469 | `BranchRZero` | Hilfssatz: in einem Raum der Dimension ≤ 1 ist jedes x ein Vielfaches eines e ≠ 0 |
+| `c16_R1_u_ne_false` | 1496 | `BranchRZero` | §5.2, Charakteristik 2, `FiberProp`, gute Richtung mit ν = 0, R = 1, u = 2, q = 1, nicht beide u_i(h₀) null: `False` |
+| `pencil_rank_lsc` | 1737 | `Pencil` | Ziel 1, allgemein: im Büschel f + t·g fällt der Rang nur an endlich vielen t unter seinen Wert bei t₀ |
+| `pencil_rank_generic` | 1805 | `Pencil` | Ziel 1, allgemein, unendlicher Körper: generischer Rang, Ausnahmen endlich, rk g ≤ generischer Rang |
+| `c16_B3_branch_of_good` | 1850 | `Generic` | `c16_B3_branch_any` für eine beliebige gute Richtung λ (gleicher Beweis) |
+| `uOnHE_pencil`, `uY_pencil` | 1921, 1928 | `Generic` | u_{(1,t)} = u_{(1,0)} + t·u_{(0,1)} auf E und für den Y-Teil auf H |
+| `generic_good_directions` | 1940 | `Generic` | Ziel 1 für C16: außerhalb einer endlichen Menge ist jede Richtung (1, t) gut, und alle haben dasselbe R und denselben Y-Rang |
+| `c16_B3_w1_Yline` | 1982 | `Generic` | **Restliste für w = 1 in Charakteristik 2 mit `FiberProp`:** (ν, R) = (0, 0) und (0, 1) fallen; es bleibt nur der Y-Linien-Zweig (ν, R, u, q, σ, ε) = (1, 0, 1, 1, 1, 2) |
+| `c16_B3_w1_Yline_of_alg` | 2028 | `Generic` | dasselbe mit `FiberProp` aus `alg` über `moving_fiberProp`, wie `c16_B_ne_four_of_alg` |
+| `theta_grad_E0` | 2051 | `GradE` | Gradientenweg ohne ν = 0: verschwinden beide Koordinaten-Fehler auf E und gilt q_Y = 0, so ist jedes j_∇(x), x ∈ K₂(E), null |
+
+### Ziel 1: Halbstetigkeit der Ränge
+
+**hergeleitet (Prosa)** — Erreicht. `pencil_rank_lsc` wählt einen r × r-Minor von f + t₀g, der nicht verschwindet. Nach Wahl dualer Koordinaten (`LinearMap.exists_extend`) ist er ein Polynom in t, das nicht null ist und deshalb nur endlich viele Nullstellen hat. `pencil_rank_generic` nimmt t₀ mit maximalem Rang. Die Ausnahmen sind dann die endlich vielen t mit kleinerem Rang. Für rk g ≤ rk(f + t₀g) benutzt der Beweis die Halbstetigkeit des Büschels g + s·f bei s = 0 und rk(g + s·f) = rk(f + s⁻¹g) für s ≠ 0. Dabei wird s außerhalb beider endlicher Ausnahmemengen gewählt. `generic_good_directions` wendet das zweimal an: auf u|_E (Rang R) und auf den Y-Teil von u|_H (Rang ν). Dazu kommt die endliche Ausnahmemenge für c_{(1,t)} ≠ 0 auf Ω (`exists_bad_c`). So erhält man unendlich viele gute Richtungen mit denselben Werten R und ν, insbesondere zwei unabhängige.
+
+### Ziel 2: w = 0 bei B = 3
+
+**offen** — Nicht erreicht. Zuerst wurde geprüft, ob es schon vorliegt. In Paket 15 und 16 steht dazu nichts: `bericht-15.md` vermerkt die Diagonalschranke (18) aus §2.3 der Vorarbeit als nicht umgesetzt, und `c16_B3_branch_any` lässt w = 0 offen. §2.1, §2.3, §4.2 und §4.3 von `chatgpt-restprofile-15-16.md` brauchen das Budget (5) mit δ_T, die Diagonalsurjektivität (26) und die Normalform §3.2 (zwei lineare Syzygien, primitives Kreuzprodukt, Matrixbüschel über dem algebraischen Abschluss). Nichts davon ist in Lean vorhanden. Der Auftrag reichte für keinen dieser Bausteine. Der Gradientenweg (`theta_grad`, `theta_grad_E0`) hilft hier nicht, weil bei w = 0 der Block h₀P₂ fehlt.
+
+### Ziel 3: ν = 1 bei w = 1, B = 3, R = 0
+
+**hergeleitet (Prosa)** — Teilweise. `theta_grad_E0` ist der Gradientenweg aus §5.1 ohne die Voraussetzung ν = 0. Bei R = 0 verschwinden die Fehler beider Koordinatenrichtungen auf E (zweite Klausel von `GoodDirection`), also sind die Zeilenfehler e_i von `theta_grad` null. Auf Ω gilt dann Θ(j_∇) = −u(j) wie in `theta_grad`. Außerhalb von Ω ist Θ(j_∇)(t) = 0, weil dort b_i = a_i b₀ gilt und in Charakteristik 2 der Faktor 2 die quadratische Relation tötet. Mit q_Y = 0 verschwindet auch u(j) außerhalb von Ω. Dann ist Θ(j_∇) = −u(j) ∈ K′, und `syzygy_zero_of_Theta_mem` gibt j_∇ = 0.
+
+**offen** — Der fehlende Schritt ist genau (24) für ν = 1. Ohne q_Y = 0 gilt nur Θ(j_∇) = −u(j) + 1_{Ω^c}·u(j). Der Zusatz ist der Anteil des ersten Brent-Fehlers des Dreieckszeugen außerhalb von Ω. Er liegt im Bild von 1_{Y}∘u, also in einem Raum der Dimension q_Y ≤ 1, aber nicht in K′. Die Gradiententupel verschwinden also nur auf einem Unterraum der Kodimension ≤ q_Y der Diagonalrelationen. §4.5 von `chatgpt-restprofile-15-16.md` schließt von genau dieser Kodimension auf (32) = (24): Mindestens zwei der drei Quadrat-Koszulrelationen liegen in D_*, und ihre alternierenden Koeffizientenmatrizen spannen G₂. Dieses Argument ist in Lean nicht vorhanden. Für q_Y = 1 bräuchte man eine Fassung von `koszul_squares` mit nur zwei unabhängigen Relationen und dem Kongruenzschluss für alternierende 3 × 3-Matrizen in Charakteristik 2.
+
+**offen** — Befund zur Prosa: §4 von `chatgpt-c16.md` übernimmt im ν = 1-Zweig (33), also L = U ⊕ Y₀, ausdrücklich „als notwendige Bedingung“. Es sagt selbst, (33) sei „nicht als FE-Folgerung für beliebige Verfahren zu verstehen“. In §4.5 der Vorarbeit wird (33) aus „L enthält sämtliche ersten Fehler“ und dim L = 2 hergeleitet. Beides hängt wieder an (24). §4.2/§4.3 sind darum in Lean nicht angefangen. Ein Prosaschritt hat sich nicht als falsch erwiesen. Er ist nur nicht in sich geschlossen.
+
+### Ziel 4: R = 1 bei w = 1, B = 3
+
+**hergeleitet (Prosa)** — Erreicht, mit `FiberProp` als Voraussetzung (wie `c16_B_ne_four`; aus `alg` über `c16_B3_w1_Yline_of_alg`). Für die Richtungen werden mit Ziel 1 zwei generische t ≠ t′ gewählt. Beide sind gut und haben dasselbe R. Liegt das generische R bei 0, fällt der Zweig ν = 0 durch `c16_R0_nu0_false`. Für R = 1 hat die zweite Richtung keinen Y-Anteil: der Y-Rang ist generisch gleich, und bei ν = 0 ist er null. Dann wird nach u_i(h₀) getrennt:
+1. **Nicht beide u_i(h₀) null (§5.2), `c16_R1_u_ne_false`.** Wie in der Prosa entsteht aus (31)/(32) koordinatenweise ein Vektor e ≠ 0 mit eP₁ ⊆ U. Dann gilt entweder U ⊆ span(e, a₁e, a₂e), und `support_W` mit `support_line_ratio` gibt den Widerspruch. Oder e liegt auf einer Faser, `fiber_b_const` legt die Quadrate c_i²h₀ in U, und `f_zero_of_sq_span` gibt den Widerspruch.
+2. **Beide u_i(h₀) null (§5.3/§5.4), `c16_R1_u0_false`.** `first_errors_of_u_zero` liefert (25) und f₁₂ = 0 wie in Ziel 3. Statt der Ratio-Klassen aus §5.4 läuft ein Rangschluss über die Paarabbildung. Für jede der beiden Richtungen λ hat Q ↦ u_λ(Q·h₀) Rang ≤ 1, weil das Bild in EE liegt und dim EE ≤ 1 ist. Q ↦ w_λ(Q·h₀) hat Rang ≤ 2, weil das Bild in U liegt und u = 2 ist. Nach der Paaridentität b₀u_λ − w_λ = c_λψ und c_λ ≠ 0 auf Ω liegt der Schnitt beider Kerne im Kern von ψ(Q·h₀), also in der Quadrat-Ebene. Der Schnitt hat Dimension ≥ 5 + 4 − 6 = 3. Damit ist er die Quadrat-Ebene, und u_λ verschwindet auf allen Quadraten. Aus den zwei verschiedenen Richtungen folgt u₁ = u₂ = 0 auf den Quadraten, und `rank_contra_of_u_zero` schließt.
+
+**hergeleitet (Prosa)** — Abweichungen von §5: (a) die Ratio-Gruppen von §5.4 werden durch den Rangschluss ersetzt; (b) „unendlich viele Richtungen mit denselben Werten“ kommt aus Ziel 1 statt aus der Prosa; (c) `FiberProp` ist Voraussetzung, wie bei B = 4. Ein Prosaschritt von §5.2 bis §5.4 hat sich nicht als falsch erwiesen.
+
+### Ziel 5: Hauptsatz über jedem Körper
+
+**offen** — Nicht erreicht. In Charakteristik 2 fehlen bei B = 3 noch w = 0 (Ziel 2) und bei w = 1 der Y-Linien-Zweig (ν, R) = (1, 0) (Ziel 3). `c16_B3_w1_Yline_of_alg` lässt genau diesen Zweig übrig. Darum gibt es keine neue Challenge- oder Solution-Datei ohne `(2 : K) ≠ 0` und keinen Aussagen-Abgleich mit `cmp`. Die vorhandenen Dateien sind unverändert.
+
+### Build, Axiome, Probe
+
+**übernommen (Quelle)** — Gebaut wie in Paket 15: 18 Dateien (17 Abhängigkeiten und `SlopeSixteen.lean`) und dazu `SlopeSixteenCharTwo.lean` nach `lean/YangBounds/` kopiert, Kopierliste wie oben. Während der Arbeit lief `lake env lean YangBounds/SlopeSixteenCharTwo.lean` (15 bis 30 s). Abschluss:
+
+| Befehl (in `lean/`) | Exitcode | Dauer |
+|---|---|---|
+| `timeout 1700 lake build YangBounds.SlopeSixteenCharTwo` (vorher `.lake/build/{lib/lean,ir}/YangBounds/SlopeSixteenCharTwo.*` gelöscht) | 0 | 27 s, davon `Built YangBounds.SlopeSixteenCharTwo (24s)` |
+| `lake env lean <Probe>/Char2Check.lean` | 0 | unter 1 min |
+
+Schluss der Bau-Ausgabe:
+
+```
+info: YangBounds/SlopeSixteenCharTwo.lean:2246:0: 'YangBounds.Slope.Brent.c16_R1_u0_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteenCharTwo.lean:2248:0: 'YangBounds.Slope.Brent.c16_R1_u_ne_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteenCharTwo.lean:2250:0: 'YangBounds.Slope.Brent.c16_B3_w1_Yline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteenCharTwo.lean:2252:0: 'YangBounds.Slope.Brent.theta_grad_E0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteenCharTwo.lean:2254:0: 'YangBounds.Slope.Brent.c16_B3_w1_Yline_of_alg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5391 jobs).
+```
+
+**übernommen (Quelle)** — Warnungen und Axiome:
+- Die Bau-Ausgabe enthält keine Warnung zu `SlopeSixteenCharTwo.lean`.
+- Die Datei hat 35 Zeilen mit `depends on axioms`, alle mit genau `[propext, Classical.choice, Quot.sound]`. Darunter sind alle neuen Sätze der Tabelle bis auf die drei kleinen Hilfssätze `exists_smul_of_finrank_le_one`, `uOnHE_pencil` und `uY_pencil`, die nur in den Beweisen verwendet werden.
+- `grep -nE "sorry|admit|native_decide|^axiom|opaque"` auf die Datei: Exitcode 1, keine Treffer.
+
+**übernommen (Quelle)** — Probe über `ZMod 2`. Es ist dieselbe Datei wie im Abschnitt „Build, Axiome, Probe (Charakteristik 2)“ (Notizordner, `lake env lean` aus `lean/`), ergänzt um `#check` für `c16_R1_u0_false`, `c16_R1_u_ne_false`, `c16_B3_w1_Yline`, `generic_good_directions`, `theta_grad_E0`, `pencil_rank_generic` und `c16_B3_w1_Yline_of_alg`, jeweils mit `ZMod 2`. Exitcode 0, 190 Ausgabezeilen ohne `error` und ohne `warning`. SHA-256 der Probe: `1e29581ac47bebe40613138c0aa7cf897303e7d6b43bd6ab3e76375854b3db6b`.
+
+### Prüfsummen (SHA-256)
+
+```
+3681b3b14f67da837154cd27f5ab86a30a8cb5b7d8ff69117364498c9717d62c  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwo.lean
+938d3004289e91b06d812da8236bbb65033e4a48035a030f8d070d2126cc5c73  erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean
+```
+
+### Aufräumen
+
+**übernommen (Quelle)** — Die Kopien unter `lean/YangBounds/` wurden mit `cmp` gegen ihre Quellen geprüft (alle gleich) und gelöscht. `git status` zeigt unter `lean/` keine Änderung.
+
+### Verbrauch
+
+**übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Zwei Blöcke ab 14:40 UTC, Abschluss vor 15:20 UTC. Kein Lean-Lauf dauerte länger als 30 Minuten.
