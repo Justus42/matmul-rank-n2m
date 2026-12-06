@@ -3240,3 +3240,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Läufe auf `63fc0bd`** (Push, 19:03:35 UTC): Bau 47689045778, Zweitlauf 47689045710, Zweitlauf B-016 47689045780, Comparator 47689045890; liefen beim Eintrag noch.
 - **Vorgaben von Justus zur Stufe** (aus der Startnachricht oben): Runde 1 und 2 nur die fünf Punkte des Tors; zeichengleiche Portierung, nichts gekürzt, umbenannt oder überarbeitet; `lean/` auf `main` und alles unter `erkundung/` unverändert, Pull Requests der laufenden Erkundung nicht Sache der Stufe; nichts unter `erkundung/` gilt als gegeben, die Abgleiche durch ChatGPT, die Lesenotizen `pruefung-*.md`, die Paketberichte und `erkundung/lage-n2m.md` stehen auf keiner Positivliste; höchstens drei Fremdmodell-Anfragen (eine an Astra für die Wegprüfung, bis zu zwei an Sol für den Aussagen-Abgleich, die zweite nur bei geänderter Aussagen-Datei); kein README, keine Ergebnisseite, keine Einreichung; Merge von `stufe13` nach `main` nur nach Freigabe von Justus; Bericht mit Verbrauch am Tor und am Ende.
 - Verbrauch bis hier: keine Subagenten, keine Fremdmodell-Anfrage. Dauer aus Git: Startnachricht 19:00:31 UTC bis Merge von Pull Request 572 19:03:32 UTC, etwa 3 Minuten.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertfünfundvierzigster Teil: Lean-Paket 16, Zweig w = 0 und Y-Linie
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lean-Paket 16** (Claude Code, Opus 5.5, PR #575, `paket-16/SlopeSixteenCharTwoWzero.lean`, `SlopeSixteenCharTwoYline.lean`, Probe). Kein `sorry`, 31 neue `#print axioms` mit Standardaxiomen.
+  - **Erreicht:**
+    - `H_le_WP1_of_w0`: elementar, ohne ggT, über einen Determinantentrick mit `cubic_form_zero` und Wachstumssätze.
+    - Damit `c16_w0_R0_false` und D_E = D_H bei w = 0, R = 1 ohne Zusatzvoraussetzung.
+    - `c16_Yline_false` und `c16_B3_char_two_w_zero`: In Charakteristik 2 bei B = 3 bleibt nur w = 0, R = 1.
+  - **Offen:** das Normalformlemma als Matrixsatz und die Brücke zu seinen Voraussetzungen, also primitives Kreuzprodukt und unabhängige Komponenten. Claude Codes Weg zu Ziel 1 liefert sie nicht. Kein Hauptsatz.
+  - Abweichung: `versuche/` nicht gelesen, weil der Auftrag die Leseliste beschränkte; im Bericht vermerkt.
+- Kontrolle des Chats: Dateiliste, Satzköpfe, Schlüsselwortsuche nach `sorry`, `admit`, `axiom`. Kein eigener Build.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
