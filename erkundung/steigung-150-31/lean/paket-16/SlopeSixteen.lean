@@ -1,6 +1,8 @@
 module
 
 public import YangBounds.SlopeFifteen
+public import YangBounds.K327Operators
+public import Mathlib.LinearAlgebra.Lagrange
 
 @[expose] public section
 
@@ -660,6 +662,704 @@ theorem fiber_b_mul (hF : FiberProp M) {lam : Fin 2 → K}
   · obtain ⟨e1, e2⟩ := hsep t (hOm t ht) t₀ (hOm t₀ ht₀) (by rw [hl t ht, hl t₀ ht₀])
     rw [fiber_b_const M hF (hOm t ht) e1 e2 i]
 
+/-! ### The quantities of (20)–(22) -/
+
+/-- `A = S ∩ L₀`. -/
+def Asp : Submodule K V := subP1 M (J M) ⊓ L0 M
+
+/-- `u = dim U`, `U = K′ ∩ K^Ω`. -/
+def uDim : ℕ := finrank K (R328.Usp M)
+
+/-- `a_U = dim (A ∩ U)`. -/
+def aU : ℕ := finrank K ↥(Asp M ⊓ R328.Usp M)
+
+/-- `{f ∈ U : b₀f ∈ U}`. -/
+def bInv : Submodule K V :=
+  R328.Usp M ⊓ (R328.Usp M).comap (LinearMap.mulLeft K (bVec M 0))
+
+/-- `a_b = dim {f ∈ U : b₀f ∈ U}`. -/
+def aB : ℕ := finrank K (bInv M)
+
+/-- `q = dim P(K^Ω)`, `P : V → V/C`. -/
+def qDim : ℕ := finrank K ((KOn (Om M)).map (Kpp M).mkQ)
+
+/-- `K′_Y`, `C_Y`: the restrictions of `K′` and `C` to `Y`. -/
+def KpY : Submodule K V := (Kprime M).map (onSet (Yset M))
+
+def CY : Submodule K V := (Kpp M).map (onSet (Yset M))
+
+/-- `M_Y = {f ∈ K′_Y : b₀f ∈ C_Y}` of (20), and `ℓ = dim M_Y`. -/
+def MY : Submodule K V := KpY M ⊓ (CY M).comap (LinearMap.mulLeft K (bVec M 0))
+
+def ell : ℕ := finrank K (MY M)
+
+/-- `a_U ≤ u`. -/
+theorem aU_le_uDim : aU M ≤ uDim M := Submodule.finrank_mono inf_le_right
+
+/-- `a_U ≤ d`, directly from `A ∩ U ⊆ A`. -/
+theorem aU_le_d (hs : Scaled M) : (aU M : ℤ) ≤ d M := by
+  have h1 : aU M ≤ finrank K (Asp M) := Submodule.finrank_mono inf_le_left
+  have h2 : (finrank K (Asp M) : ℤ) = d M := finrank_S_inf_L0 M hs
+  omega
+
+/-- `u ≤ dim (U ∩ L₀) + q`: the map `f ↦ P(b₀f)` on `U` lands in `P(K^Ω)`, and its kernel
+on `U` is `U ∩ L₀`. -/
+theorem uDim_le_inf_L0_add_q : uDim M ≤ finrank K ↥(R328.Usp M ⊓ L0 M) + qDim M := by
+  let φ : V →ₗ[K] V ⧸ Kpp M := (Kpp M).mkQ ∘ₗ LinearMap.mulLeft K (bVec M 0)
+  have hr := YangN3Teil3.finrank_map_add_finrank_inf_ker φ (R328.Usp M)
+  have hmap : (R328.Usp M).map φ ≤ (KOn (Om M)).map (Kpp M).mkQ := by
+    rintro _ ⟨x, hx, rfl⟩
+    refine ⟨bVec M 0 * x, ?_, rfl⟩
+    have hx' := (mem_KOn).mp (Submodule.mem_inf.mp hx).2
+    exact (mem_KOn).mpr fun t ht => by simp [hx' t ht]
+  have hker : R328.Usp M ⊓ LinearMap.ker φ ≤ R328.Usp M ⊓ L0 M := by
+    rintro x ⟨hx, hk⟩
+    refine ⟨hx, (Submodule.mem_inf.mp hx).1, ?_⟩
+    have : (Kpp M).mkQ (bVec M 0 * x) = 0 := hk
+    show bVec M 0 * x ∈ Kpp M
+    exact (Submodule.Quotient.mk_eq_zero (Kpp M)).mp this
+  have h1 := Submodule.finrank_mono hmap
+  have h2 := Submodule.finrank_mono hker
+  unfold uDim qDim
+  omega
+
+/-- With `g = 0` the space `S` is all of `K′`. -/
+theorem S_eq_Kprime (hs : Scaled M) (hg : g M = 0) : subP1 M (J M) = Kprime M := by
+  have hle : subP1 M (J M) ≤ Kprime M := (syzygy_dimension M hs).1
+  have hdim : finrank K (subP1 M (J M)) = finrank K (Kprime M) := by
+    have : g M = (finrank K (Kprime M) : ℤ) - finrank K (subP1 M (J M)) := rfl
+    omega
+  exact Submodule.eq_of_le_of_finrank_eq hle hdim
+
+/-- With `g = 0`: `U ∩ L₀ = A ∩ U`. -/
+theorem Usp_inf_L0_le (hs : Scaled M) (hg : g M = 0) :
+    R328.Usp M ⊓ L0 M ≤ Asp M ⊓ R328.Usp M := by
+  rintro x ⟨hx, hL⟩
+  refine ⟨⟨?_, hL⟩, hx⟩
+  rw [S_eq_Kprime M hs hg]
+  exact (Submodule.mem_inf.mp hx).1
+
+/-- (21) with `g = 0`: `u − a_U ≤ q`. -/
+theorem uDim_le_aU_add_q (hs : Scaled M) (hg : g M = 0) : uDim M ≤ aU M + qDim M := by
+  have h1 := uDim_le_inf_L0_add_q M
+  have h2 := Submodule.finrank_mono (Usp_inf_L0_le M hs hg)
+  unfold aU
+  omega
+
+/-- (21) with `g = 0`: `u ≤ d + q`. -/
+theorem uDim_le_d_add_q (hs : Scaled M) (hg : g M = 0) : (uDim M : ℤ) ≤ d M + qDim M := by
+  have h1 := uDim_le_aU_add_q M hs hg
+  have h2 := aU_le_d M hs
+  omega
+
+/-- (21) with `g = 0`: `a_b ≤ a_U`. -/
+theorem aB_le_aU (hs : Scaled M) (hg : g M = 0) : aB M ≤ aU M := by
+  have hle : bInv M ≤ R328.Usp M ⊓ L0 M := by
+    rintro x ⟨hx, hb⟩
+    have hb' : bVec M 0 * x ∈ R328.Usp M := hb
+    refine ⟨hx, (Submodule.mem_inf.mp hx).1, ?_⟩
+    exact decomp_Kprime_le_Kpp M (Submodule.mem_inf.mp hb').1
+  exact (Submodule.finrank_mono hle).trans (Submodule.finrank_mono (Usp_inf_L0_le M hs hg))
+
+/-- (22): `dim (U + b₀U) + a_b = 2u`. -/
+theorem finrank_U_sup_bU :
+    finrank K ↥(R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0))) + aB M =
+      2 * uDim M := by
+  set U := R328.Usp M with hU
+  let φ : V →ₗ[K] V ⧸ U := U.mkQ ∘ₗ LinearMap.mulLeft K (bVec M 0)
+  have hr := YangN3Teil3.finrank_map_add_finrank_inf_ker φ U
+  have hk : U ⊓ LinearMap.ker φ = bInv M := by
+    ext x
+    simp only [Submodule.mem_inf, LinearMap.mem_ker, bInv, Submodule.mem_comap, φ,
+      LinearMap.comp_apply, Submodule.mkQ_apply, Submodule.Quotient.mk_eq_zero,
+      LinearMap.mulLeft_apply, hU]
+  have hp := YangN3Teil3.finrank_map_mkQ_add
+    (U ⊔ U.map (LinearMap.mulLeft K (bVec M 0))) U le_sup_left
+  rw [Submodule.map_sup] at hp
+  have hzero : U.map U.mkQ = ⊥ := by simp
+  rw [hzero, bot_sup_eq, ← Submodule.map_comp] at hp
+  change finrank K (U.map φ) + _ = _ at hp
+  rw [hk] at hr
+  unfold aB uDim
+  rw [← hU]
+  omega
+
+/-- The global Brent sum `V = C + b₀K′`. -/
+theorem brent_sum_top (hs : Scaled M) :
+    Kpp M ⊔ (Kprime M).map (LinearMap.mulLeft K (bVec M 0)) = ⊤ := by
+  rw [eq_top_iff, ← decomp_Kprime_sup_span M]
+  refine sup_le (decomp_Kprime_le_Kpp M |>.trans le_sup_left) ?_
+  rw [Submodule.span_le]
+  rintro _ ⟨⟨i, k⟩, rfl⟩
+  have hb : bVec M 0 * (aVec M i * qVec M k) ∈
+      (Kprime M).map (LinearMap.mulLeft K (bVec M 0)) :=
+    ⟨_, aVec_mul_mem_Kprime M i (Submodule.subset_span ⟨k, rfl⟩), rfl⟩
+  have h0 := decomp_mul_mem_Kpp M hs i (decomp_C M 0 k)
+  have hi := decomp_Kprime_le_Kpp M (decomp_C M i k)
+  have ha0 := decomp_aVec_zero M hs
+  have heq : bVec M i * qVec M k =
+      (aVec M i * (aVec M 0 * pVec M k - bVec M 0 * qVec M k) -
+        (aVec M i * pVec M k - bVec M i * qVec M k)) +
+        bVec M 0 * (aVec M i * qVec M k) := by
+    rw [ha0]
+    ring
+  show bVec M i * qVec M k ∈ _
+  rw [heq]
+  exact Submodule.add_mem_sup (Submodule.sub_mem _ h0 hi) hb
+
+/-- For `X` with `X ⊓ (Ω-supported) ` the kernel of the restriction to `Y` is the part
+supported on `Ω`. -/
+theorem inf_ker_onSet_Y (hs : Scaled M) (X : Submodule K V) :
+    X ⊓ LinearMap.ker (onSet (Yset M)) = X ⊓ KOn (Om M) := by
+  ext x
+  simp only [Submodule.mem_inf, LinearMap.mem_ker, mem_KOn]
+  refine and_congr_right fun _ => ⟨fun h t ht => ?_, fun h => funext fun t => ?_⟩
+  · rcases R328.fas_mem_Y_or_Om M hs t with hY | hO
+    · have := congrFun h t
+      simpa [onSet_apply, hY] using this
+    · exact absurd hO ht
+  · rw [onSet_apply]
+    split_ifs with hY
+    · exact h t fun hO => R328.fas_not_mem_Y_of_Om M hO hY
+    · rfl
+
+theorem onSet_mul (X : Finset (Fin r)) (b v : V) :
+    onSet X (b * v) = b * onSet X v := by
+  funext t
+  simp only [onSet_apply, Pi.mul_apply]
+  split_ifs <;> simp
+
+/-- (20): `ℓ = g + d + q − u`. -/
+theorem ell_eq (hs : Scaled M) :
+    (ell M : ℤ) = g M + d M + qDim M - uDim M := by
+  classical
+  set ρY := onSet (K := K) (Yset M) with hρ
+  set Cy := CY M
+  set Ky := KpY M
+  set bK := Ky.map (LinearMap.mulLeft K (bVec M 0))
+  -- the Brent sum restricted to `Y`
+  have htop : Cy ⊔ bK = LinearMap.range ρY := by
+    apply le_antisymm
+    · refine sup_le ?_ ?_
+      · rintro _ ⟨x, -, rfl⟩
+        exact ⟨x, rfl⟩
+      · rintro _ ⟨_, ⟨x, -, rfl⟩, rfl⟩
+        exact ⟨bVec M 0 * x, by simp [hρ, onSet_mul]⟩
+    · rintro _ ⟨v, rfl⟩
+      have hv : v ∈ Kpp M ⊔ (Kprime M).map (LinearMap.mulLeft K (bVec M 0)) := by
+        rw [brent_sum_top M hs]; trivial
+      obtain ⟨c, hc, _, ⟨y, hy, rfl⟩, rfl⟩ := Submodule.mem_sup.mp hv
+      rw [map_add]
+      refine Submodule.add_mem_sup ⟨c, hc, rfl⟩ ⟨ρY y, ⟨y, hy, rfl⟩, ?_⟩
+      simp [hρ, onSet_mul]
+  -- rank–nullity for `f ↦ b₀f + C_Y` on `K′_Y`
+  let φ : V →ₗ[K] V ⧸ Cy := Cy.mkQ ∘ₗ LinearMap.mulLeft K (bVec M 0)
+  have hr := YangN3Teil3.finrank_map_add_finrank_inf_ker φ Ky
+  have hk : Ky ⊓ LinearMap.ker φ = MY M := by
+    ext x
+    simp only [Submodule.mem_inf, LinearMap.mem_ker, MY, Submodule.mem_comap, φ,
+      LinearMap.comp_apply, Submodule.mkQ_apply, Submodule.Quotient.mk_eq_zero,
+      LinearMap.mulLeft_apply]
+    rfl
+  have hp := YangN3Teil3.finrank_map_mkQ_add (Cy ⊔ bK) Cy le_sup_left
+  rw [Submodule.map_sup] at hp
+  have hzero : Cy.map Cy.mkQ = ⊥ := by simp
+  rw [hzero, bot_sup_eq, ← Submodule.map_comp] at hp
+  change finrank K (Ky.map φ) + _ = _ at hp
+  rw [htop] at hp
+  have hrange : finrank K (LinearMap.range ρY) = (Yset M).card := by
+    have : LinearMap.range ρY = KOn (Yset M) := by
+      apply le_antisymm
+      · rintro _ ⟨v, rfl⟩
+        exact mem_KOn.mpr fun t ht => by simp [hρ, onSet_apply, ht]
+      · intro v hv
+        refine ⟨v, funext fun t => ?_⟩
+        simp only [hρ, onSet_apply]
+        split_ifs with ht
+        · rfl
+        · exact (mem_KOn.mp hv t ht).symm
+    rw [this, finrank_KOn]
+  -- `dim K′_Y = dim K′ − u` and `dim C_Y = dim C − dim (C ∩ K^Ω)`
+  have hK := YangN3Teil3.finrank_map_add_finrank_inf_ker ρY (Kprime M)
+  have hC := YangN3Teil3.finrank_map_add_finrank_inf_ker ρY (Kpp M)
+  rw [inf_ker_onSet_Y M hs] at hK hC
+  have hq := YangN3Teil3.finrank_map_add_finrank_inf_ker (Kpp M).mkQ (KOn (K := K) (Om M))
+  rw [Submodule.ker_mkQ, finrank_KOn] at hq
+  have hqC : KOn (K := K) (Om M) ⊓ Kpp M = Kpp M ⊓ KOn (Om M) := inf_comm _ _
+  rw [hqC] at hq
+  -- the cardinalities of `Y` and `Ω`
+  have hcard : (Yset M).card + (Om M).card = r := by
+    have hdisj : Disjoint (Yset M) (Om M) := Finset.disjoint_left.mpr fun t hY hO =>
+      R328.fas_not_mem_Y_of_Om M hO hY
+    have hunion : Yset M ∪ Om M = Finset.univ := Finset.eq_univ_of_forall fun t =>
+      Finset.mem_union.mpr (R328.fas_mem_Y_or_Om M hs t)
+    rw [← Finset.card_union_of_disjoint hdisj, hunion, Finset.card_univ, Fintype.card_fin]
+  -- global dimensions
+  have hK3 := decomp_finrank_Kprime M
+  have hsyz := (syzygy_dimension M hs).2
+  have hgdef : g M = (finrank K (Kprime M) : ℤ) - finrank K (subP1 M (J M)) := rfl
+  have hddef : d M = (finrank K (Kpp M) : ℤ) - finrank K (Kprime M) - finrank K (J30 M) := rfl
+  have hKy : finrank K Ky = finrank K ((Kprime M).map ρY) := rfl
+  have hCy : finrank K Cy = finrank K ((Kpp M).map ρY) := rfl
+  have e1 : ell M = finrank K ↥(Ky ⊓ LinearMap.ker φ) := by rw [hk]; rfl
+  have e2 : uDim M = finrank K ↥(Kprime M ⊓ KOn (Om M)) := rfl
+  have e3 : qDim M = finrank K ↥((KOn (K := K) (Om M)).map (Kpp M).mkQ) := rfl
+  rw [e1, e2, e3]
+  omega
+
+/-- The Brent pair of a syzygy: both errors lie in `K′`, and `b₀u − q` vanishes on `Y`. -/
+theorem brent_pair_facts (hs : Scaled M) (j : J30 M) :
+    brentU M j ∈ Kprime M ∧ brentQ M j ∈ Kprime M ∧
+      onSet (Yset M) (bVec M 0 * brentU M j - brentQ M j) = 0 := by
+  obtain ⟨h12, h3⟩ := Submodule.mem_inf.mp (brent_pair_mem M hs j)
+  obtain ⟨h1, h2⟩ := Submodule.mem_prod.mp h12
+  refine ⟨h1, h2, ?_⟩
+  have h3' := LinearMap.mem_ker.mp h3
+  rwa [LinearMap.comp_apply, R328.Gmap_apply] at h3'
+
+/-- Every first Brent error, restricted to `Y`, lies in `M_Y`. -/
+theorem brentU_Y_mem (hs : Scaled M) (j : J30 M) : onSet (Yset M) (brentU M j) ∈ MY M := by
+  obtain ⟨h1, h2, h3⟩ := brent_pair_facts M hs j
+  refine Submodule.mem_inf.mpr ⟨⟨brentU M j, h1, rfl⟩, ?_⟩
+  refine ⟨brentQ M j, decomp_Kprime_le_Kpp M h2, ?_⟩
+  rw [map_sub, onSet_mul, sub_eq_zero] at h3
+  simpa [LinearMap.mulLeft_apply] using h3.symm
+
+theorem dirU_eq (hs : Scaled M) (l : Fin 2 → K) (h : HLambda M l) :
+    directionalU M l h = -brentU M (directionSyzygy M l h) ∧
+      directionalW M l h = -brentQ M (directionSyzygy M l h) := by
+  have hf := directional_factor M hs l h
+  exact ⟨by simpa [directionalF] using congrArg Prod.fst hf,
+    by simpa [directionalF] using congrArg Prod.snd hf⟩
+
+/-- `ε = rk u_λ`, `ν = rk (u_λ|_Y)`, `W_λ = w_λ(ker u_λ)`, `σ = dim W_λ`. -/
+def epsL (l : Fin 2 → K) : ℕ := finrank K (LinearMap.range (directionalU M l))
+
+def nuL (l : Fin 2 → K) : ℕ :=
+  finrank K ((LinearMap.range (directionalU M l)).map (onSet (Yset M)))
+
+def WLam (l : Fin 2 → K) : Submodule K V :=
+  (LinearMap.ker (directionalU M l)).map (directionalW M l)
+
+def sigL (l : Fin 2 → K) : ℕ := finrank K (WLam M l)
+
+/-- (21): `ν ≤ ℓ`. -/
+theorem nu_le_ell (hs : Scaled M) (l : Fin 2 → K) : nuL M l ≤ ell M := by
+  apply Submodule.finrank_mono
+  rintro _ ⟨_, ⟨h, rfl⟩, rfl⟩
+  rw [(dirU_eq M hs l h).1, map_neg]
+  exact (MY M).neg_mem (brentU_Y_mem M hs _)
+
+/-- (21): `d − a_U ≤ ℓ`; the restriction of `A` to `Y` lies in `M_Y`. -/
+theorem d_sub_aU_le_ell (hs : Scaled M) : d M ≤ (aU M : ℤ) + ell M := by
+  have hmap : (Asp M).map (onSet (Yset M)) ≤ MY M := by
+    rintro _ ⟨f, ⟨-, hK, hb⟩, rfl⟩
+    refine Submodule.mem_inf.mpr ⟨⟨f, hK, rfl⟩, ?_⟩
+    refine ⟨bVec M 0 * f, hb, ?_⟩
+    simp [onSet_mul]
+  have hr := YangN3Teil3.finrank_map_add_finrank_inf_ker (onSet (K := K) (Yset M)) (Asp M)
+  rw [inf_ker_onSet_Y M hs] at hr
+  have hle : Asp M ⊓ KOn (Om M) ≤ Asp M ⊓ R328.Usp M := by
+    rintro x ⟨hA, hO⟩
+    exact ⟨hA, (Submodule.mem_inf.mp (Submodule.mem_inf.mp hA).2).1, hO⟩
+  have h1 := Submodule.finrank_mono hmap
+  have h2 := Submodule.finrank_mono hle
+  have h3 : (finrank K (Asp M) : ℤ) = d M := finrank_S_inf_L0 M hs
+  unfold aU ell
+  omega
+
+/-- (21): `ε − ν ≤ u`. -/
+theorem eps_le_nu_add_u (hs : Scaled M) (l : Fin 2 → K) : epsL M l ≤ nuL M l + uDim M := by
+  have hr := YangN3Teil3.finrank_map_add_finrank_inf_ker (onSet (K := K) (Yset M))
+    (LinearMap.range (directionalU M l))
+  rw [inf_ker_onSet_Y M hs] at hr
+  have hle : LinearMap.range (directionalU M l) ⊓ KOn (Om M) ≤ R328.Usp M := by
+    rintro _ ⟨⟨h, rfl⟩, hO⟩
+    refine ⟨?_, hO⟩
+    rw [(dirU_eq M hs l h).1]
+    exact (Kprime M).neg_mem (brent_pair_facts M hs _).1
+  have h1 := Submodule.finrank_mono hle
+  unfold epsL nuL uDim
+  omega
+
+/-- (21): `σ ≤ u`; `W_λ ⊆ U`. -/
+theorem sig_le_u (hs : Scaled M) (l : Fin 2 → K) : sigL M l ≤ uDim M := by
+  apply Submodule.finrank_mono
+  rintro _ ⟨h, hk, rfl⟩
+  have hu0 : directionalU M l h = 0 := hk
+  obtain ⟨eu, ew⟩ := dirU_eq M hs l h
+  obtain ⟨-, h2, h3⟩ := brent_pair_facts M hs (directionSyzygy M l h)
+  have hb : brentU M (directionSyzygy M l h) = 0 := by
+    have := eu.symm.trans hu0
+    simpa using this
+  have hY : onSet (Yset M) (directionalW M l h) = 0 := by
+    rw [hb, mul_zero, zero_sub, map_neg, neg_eq_zero] at h3
+    rw [ew, map_neg, h3, neg_zero]
+  have hK : directionalW M l h ∈ Kprime M := by rw [ew]; exact (Kprime M).neg_mem h2
+  have := (Submodule.ext_iff.mp (inf_ker_onSet_Y M hs (Kprime M)) _).mp ⟨hK, hY⟩
+  exact this
+
+theorem onSet_of_mem_KOn {X : Finset (Fin r)} {x : V} (hx : x ∈ KOn X) : onSet X x = x := by
+  funext t
+  rw [onSet_apply]
+  split_ifs with ht
+  · rfl
+  · exact (mem_KOn.mp hx t ht).symm
+
+/-- For `ν = 0` (no first error on `Y`), both directional errors of `h ∈ H` lie in `U`, and
+`b₀u_λ(h) − w_λ(h) = c_λ ψ(h)`. -/
+theorem pair_in_U (hs : Scaled M) (l : Fin 2 → K)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0) (h : H M) :
+    uOnH M l h ∈ R328.Usp M ∧
+      directionalW M l (Submodule.inclusion (f0N_le_HLambda M l) h) ∈ R328.Usp M ∧
+      bVec M 0 * uOnH M l h - directionalW M l (Submodule.inclusion (f0N_le_HLambda M l) h) =
+        cLam M l * psi M h := by
+  set h' := Submodule.inclusion (f0N_le_HLambda M l) h
+  have hu' : uOnH M l h = directionalU M l h' := rfl
+  obtain ⟨eu, ew⟩ := dirU_eq M hs l h'
+  obtain ⟨h1, h2, h3⟩ := brent_pair_facts M hs (directionSyzygy M l h')
+  have hY := hν h
+  have hKu : uOnH M l h ∈ Kprime M := by rw [hu', eu]; exact (Kprime M).neg_mem h1
+  have hKw : directionalW M l h' ∈ Kprime M := by rw [ew]; exact (Kprime M).neg_mem h2
+  have hU : uOnH M l h ∈ R328.Usp M :=
+    (Submodule.ext_iff.mp (inf_ker_onSet_Y M hs (Kprime M)) _).mp ⟨hKu, hY⟩
+  have hYw : onSet (Yset M) (directionalW M l h') = 0 := by
+    have e : bVec M 0 * directionalU M l h' - directionalW M l h' =
+        -(bVec M 0 * brentU M (directionSyzygy M l h') - brentQ M (directionSyzygy M l h')) := by
+      rw [eu, ew]; ring
+    have h3' : onSet (Yset M) (bVec M 0 * directionalU M l h' - directionalW M l h') = 0 := by
+      rw [e, map_neg, h3, neg_zero]
+    rw [map_sub, onSet_mul, ← hu', hY, mul_zero, zero_sub, neg_eq_zero] at h3'
+    exact h3'
+  have hW : directionalW M l h' ∈ R328.Usp M :=
+    (Submodule.ext_iff.mp (inf_ker_onSet_Y M hs (Kprime M)) _).mp ⟨hKw, hYw⟩
+  refine ⟨hU, hW, ?_⟩
+  have hG := (directional_d2 M hs l h').2
+  rw [R328.Gmap_apply] at hG
+  change bVec M 0 * uOnH M l h - directionalW M l h' =
+    cLam M l * (R328.piN M h + bVec M 0 * (h : V)) at hG
+  have hsupp : bVec M 0 * uOnH M l h - directionalW M l h' ∈ KOn (Om M) := by
+    refine (KOn (K := K) (Om M)).sub_mem ?_ (Submodule.mem_inf.mp hW).2
+    exact mem_KOn.mpr fun t ht => by simp [(mem_KOn.mp (Submodule.mem_inf.mp hU).2) t ht]
+  calc _ = onSet (Om M) (bVec M 0 * uOnH M l h - directionalW M l h') :=
+        (onSet_of_mem_KOn hsupp).symm
+    _ = _ := by rw [hG, onSet_mul]; rfl
+
+/-- (22), first part: for `ν = 0` and `c_λ ≠ 0` on `Ω`, `B ≤ dim (U + b₀U)`. -/
+theorem bE_le_U_sup_bU (hs : Scaled M) (l : Fin 2 → K) (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0) :
+    bE M ≤ finrank K ↥(R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0))) := by
+  let c := LinearMap.mulLeft K (cLam M l)
+  have hr := YangN3Teil3.finrank_map_add_finrank_inf_ker c (LinearMap.range (psi M))
+  have hbot : LinearMap.range (psi M) ⊓ LinearMap.ker c = ⊥ := by
+    rw [eq_bot_iff]
+    rintro _ ⟨⟨h, rfl⟩, hk⟩
+    have hk' : cLam M l * psi M h = 0 := hk
+    rw [Submodule.mem_bot]
+    funext t
+    by_cases ht : t ∈ Om M
+    · exact (mul_eq_zero.mp (congrFun hk' t)).resolve_left (hnz t ht)
+    · change onSet (Om M) _ t = 0
+      simp [onSet_apply, ht]
+  rw [hbot, finrank_bot] at hr
+  have hmap : (LinearMap.range (psi M)).map c ≤
+      R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0)) := by
+    rintro _ ⟨_, ⟨h, rfl⟩, rfl⟩
+    obtain ⟨hu, hw, he⟩ := pair_in_U M hs l hν h
+    change cLam M l * psi M h ∈ _
+    rw [← he, sub_eq_add_neg, add_comm]
+    exact Submodule.add_mem_sup ((R328.Usp M).neg_mem hw) ⟨_, hu, rfl⟩
+  have := Submodule.finrank_mono hmap
+  unfold bE
+  omega
+
+/-- (22), second part: for `ν = 0`, `R ≤ a_b`. -/
+theorem rE_le_aB (hs : Scaled M) (l : Fin 2 → K)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0) : rE M l ≤ aB M := by
+  apply Submodule.finrank_mono
+  rintro _ ⟨e, rfl⟩
+  obtain ⟨hu, hw, he⟩ := pair_in_U M hs l hν e.1
+  have hpsi : psi M e.1 = 0 := e.2
+  rw [hpsi, mul_zero, sub_eq_zero] at he
+  refine ⟨hu, ?_⟩
+  change bVec M 0 * uOnH M l e.1 ∈ R328.Usp M
+  rw [he]
+  exact hw
+
+theorem finrank_prod_self (U : Submodule K V) : finrank K ↥(U.prod U) = 2 * finrank K U := by
+  let e : ↥(U.prod U) ≃ₗ[K] ↥U × ↥U :=
+    { toFun := fun z => (⟨z.1.1, (Submodule.mem_prod.mp z.2).1⟩,
+        ⟨z.1.2, (Submodule.mem_prod.mp z.2).2⟩)
+      invFun := fun p => ⟨(p.1.1, p.2.1), Submodule.mem_prod.mpr ⟨p.1.2, p.2.2⟩⟩
+      map_add' := fun _ _ => rfl
+      map_smul' := fun _ _ => rfl
+      left_inv := fun _ => rfl
+      right_inv := fun _ => rfl }
+  rw [e.finrank_eq, Module.finrank_prod]
+  ring
+
+/-- §1 of `chatgpt-c16.md`, saturation: for `ν = 0`, `u = 2` and `B + R = 4`, the pair image
+of a good direction on `H` is all of `U²`; moreover `c_λ𝓑 = U + b₀U` (this is (10), with
+`dim (U + b₀U) = B` and `a_b = R`). -/
+theorem pair_saturation (hs : Scaled M) (l : Fin 2 → K) (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0) (hu : uDim M = 2)
+    (hBR : bE M + rE M l = 4) :
+    LinearMap.range (directionalOnH M l) = (R328.Usp M).prod (R328.Usp M) ∧
+      (LinearMap.range (psi M)).map (LinearMap.mulLeft K (cLam M l)) =
+        R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0)) ∧
+      finrank K ↥(R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0))) = bE M ∧
+      aB M = rE M l := by
+  have hrank := rank_directional_H_eq M hs l hnz
+  have hle : LinearMap.range (directionalOnH M l) ≤ (R328.Usp M).prod (R328.Usp M) := by
+    rintro _ ⟨h, rfl⟩
+    obtain ⟨h1, h2, -⟩ := pair_in_U M hs l hν h
+    exact Submodule.mem_prod.mpr ⟨h1, h2⟩
+  have hp := finrank_prod_self (R328.Usp M)
+  have hsat : LinearMap.range (directionalOnH M l) = (R328.Usp M).prod (R328.Usp M) := by
+    apply Submodule.eq_of_le_of_finrank_eq hle
+    unfold uDim at hu
+    omega
+  have hB := bE_le_U_sup_bU M hs l hnz hν
+  have hR := rE_le_aB M hs l hν
+  have hD := finrank_U_sup_bU M
+  have hDeq : finrank K ↥(R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0))) =
+      bE M := by omega
+  refine ⟨hsat, ?_, hDeq, by omega⟩
+  -- `c_λ𝓑 ⊆ U + b₀U`, and both have dimension `B`
+  let c := LinearMap.mulLeft K (cLam M l)
+  have hmap : (LinearMap.range (psi M)).map c ≤
+      R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0)) := by
+    rintro _ ⟨_, ⟨h, rfl⟩, rfl⟩
+    obtain ⟨hu, hw, he⟩ := pair_in_U M hs l hν h
+    change cLam M l * psi M h ∈ _
+    rw [← he, sub_eq_add_neg, add_comm]
+    exact Submodule.add_mem_sup ((R328.Usp M).neg_mem hw) ⟨_, hu, rfl⟩
+  have hr := YangN3Teil3.finrank_map_add_finrank_inf_ker c (LinearMap.range (psi M))
+  have hbot : LinearMap.range (psi M) ⊓ LinearMap.ker c = ⊥ := by
+    rw [eq_bot_iff]
+    rintro _ ⟨⟨h, rfl⟩, hk⟩
+    have hk' : cLam M l * psi M h = 0 := hk
+    rw [Submodule.mem_bot]
+    funext t
+    by_cases ht : t ∈ Om M
+    · exact (mul_eq_zero.mp (congrFun hk' t)).resolve_left (hnz t ht)
+    · change onSet (Om M) _ t = 0
+      simp [onSet_apply, ht]
+  rw [hbot, finrank_bot] at hr
+  apply Submodule.eq_of_le_of_finrank_eq hmap
+  unfold bE at hDeq
+  omega
+
+/-- §1 of `chatgpt-c16.md`: `U + b₀U` is invariant under the ratio `r_c = c_μ/c_λ` of a
+second direction `μ` that also satisfies the hypotheses. -/
+theorem ratio_invariant (hs : Scaled M) {l l' : Fin 2 → K}
+    (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0) (hnz' : ∀ t ∈ Om M, cLam M l' t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0)
+    (hν' : ∀ h : H M, onSet (Yset M) (uOnH M l' h) = 0) (hu : uDim M = 2)
+    (hBR : bE M + rE M l = 4) (hBR' : bE M + rE M l' = 4) {x : V}
+    (hx : x ∈ R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0))) :
+    (fun t => cLam M l' t / cLam M l t) * x ∈
+      R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0)) := by
+  obtain ⟨-, e, -⟩ := pair_saturation M hs l hnz hν hu hBR
+  obtain ⟨-, e', -⟩ := pair_saturation M hs l' hnz' hν' hu hBR'
+  rw [← e] at hx
+  obtain ⟨_, ⟨h, rfl⟩, rfl⟩ := hx
+  rw [← e']
+  refine ⟨psi M h, ⟨h, rfl⟩, ?_⟩
+  funext t
+  simp only [LinearMap.mulLeft_apply, Pi.mul_apply]
+  by_cases ht : t ∈ Om M
+  · field_simp [hnz t ht]
+  · have : psi M h t = 0 := by
+      change onSet (Om M) _ t = 0
+      simp [onSet_apply, ht]
+    simp [this]
+
+/-- (11) of `chatgpt-c16.md`: under the saturation hypotheses, every `h ∈ W = V₀` vanishes at
+each point of `Ω` where all of `U` vanishes, i.e. `supp (h|_Ω) ⊆ supp U`. -/
+theorem support_W (hs : Scaled M) (l : Fin 2 → K) (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0) (hu : uDim M = 2)
+    (hBR : bE M + rE M l = 4) {h : V} (hW : h ∈ V0 M) {t : Fin r} (ht : t ∈ Om M)
+    (hU : ∀ x ∈ R328.Usp M, x t = 0) : h t = 0 := by
+  obtain ⟨-, e, -⟩ := pair_saturation M hs l hnz hν hu hBR
+  have hD : ∀ x ∈ R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0)), x t = 0 := by
+    intro x hx
+    obtain ⟨y, hy, z, ⟨w, hw, rfl⟩, rfl⟩ := Submodule.mem_sup.mp hx
+    simp [hU y hy, hU w hw]
+  have hpsi (y : H M) : psi M y t = 0 := by
+    have hm : cLam M l * psi M y ∈
+        R328.Usp M ⊔ (R328.Usp M).map (LinearMap.mulLeft K (bVec M 0)) := by
+      rw [← e]; exact ⟨psi M y, ⟨y, rfl⟩, rfl⟩
+    exact (mul_eq_zero.mp (hD _ hm)).resolve_left (hnz t ht)
+  simp only [V0, Submodule.mem_inf, Submodule.mem_comap, LinearMap.mulLeft_apply] at hW
+  obtain ⟨⟨hH, h1⟩, h2⟩ := hW
+  have hlH : R328.lVec M l * h ∈ H M := by
+    have : R328.lVec M l * h = l 0 • (aVec M 1 * h) + l 1 • (aVec M 2 * h) := by
+      funext t; simp [R328.lVec]; ring
+    rw [this]
+    exact (H M).add_mem ((H M).smul_mem _ h1) ((H M).smul_mem _ h2)
+  let y : H M := ⟨h, hH⟩
+  let y' : H M := ⟨R328.lVec M l * h, hlH⟩
+  have E0 : uOnH M l y t = 0 := hU _ (pair_in_U M hs l hν y).1
+  have E1 : uOnH M l y t =
+      R328.piN M y' t - R328.lVec M l t * R328.piN M y t + cLam M l t * h t := rfl
+  have E2 : psi M y t = R328.piN M y t + bVec M 0 t * h t := by
+    change onSet (Om M) _ t = _
+    simp [onSet_apply, ht, y]
+  have E3 : psi M y' t = R328.piN M y' t + bVec M 0 t * (R328.lVec M l t * h t) := by
+    change onSet (Om M) _ t = _
+    simp [onSet_apply, ht, y']
+  have Z2 := hpsi y
+  have Z3 := hpsi y'
+  have key : cLam M l t * h t = 0 := by
+    linear_combination -E1 + E0 + E3 - Z3 - R328.lVec M l t * E2 + R328.lVec M l t * Z2
+  exact (mul_eq_zero.mp key).resolve_left (hnz t ht)
+
+/-- (5)/(7) of `chatgpt-c16.md`: `a_λu_μ(h) − a_μu_λ(h)` is the first Brent error of the
+syzygy `(0, λ₁a_μh − μ₁a_λh, λ₂a_μh − μ₂a_λh)`; for `ν = 0` in both directions it lies in `U`. -/
+theorem mix_mem_U (hs : Scaled M) (l l' : Fin 2 → K)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0)
+    (hν' : ∀ h : H M, onSet (Yset M) (uOnH M l' h) = 0) (h : H M) :
+    R328.lVec M l * uOnH M l' h - R328.lVec M l' * uOnH M l h ∈ R328.Usp M := by
+  set x : V := (h : V)
+  have hA : R328.lVec M l' * x ∈ J M := R328.lVec_mul_mem_J M l' h.2
+  have hB : R328.lVec M l * x ∈ J M := R328.lVec_mul_mem_J M l h.2
+  let j : Fin 3 → V := ![0, l 0 • (R328.lVec M l' * x) - l' 0 • (R328.lVec M l * x),
+    l 1 • (R328.lVec M l' * x) - l' 1 • (R328.lVec M l * x)]
+  have hj1 : j 1 ∈ J M := (J M).sub_mem ((J M).smul_mem _ hA) ((J M).smul_mem _ hB)
+  have hj2 : j 2 ∈ J M := (J M).sub_mem ((J M).smul_mem _ hA) ((J M).smul_mem _ hB)
+  have hj : j ∈ J30 M := by
+    refine (mem_J30 M).mpr ⟨fun i => ?_, ?_⟩
+    · fin_cases i
+      · exact (J M).zero_mem
+      · exact hj1
+      · exact hj2
+    · funext t
+      simp [j, R328.lVec]
+      ring
+  have hpi0 : piSyzygy M 0 ⟨j, hj⟩ = 0 := by
+    change piJ M ⟨j 0, _⟩ = 0
+    have : (⟨j 0, ((mem_J30 M).mp hj).1 0⟩ : J M) = 0 := rfl
+    rw [this, map_zero]
+  have hpi (i : Fin 2) : piSyzygy M i.succ ⟨j, hj⟩ =
+      l i • piJ M ⟨_, hA⟩ - l' i • piJ M ⟨_, hB⟩ := by
+    rw [← map_smul, ← map_smul, ← map_sub]
+    fin_cases i <;> rfl
+  have hU : brentU M ⟨j, hj⟩ =
+      R328.lVec M l * uOnH M l' h - R328.lVec M l' * uOnH M l h := by
+    rw [brentU_apply, Fin.sum_univ_three, hpi0]
+    have h1 := hpi 0
+    have h2 := hpi 1
+    simp only [Fin.succ_zero_eq_one, Fin.succ_one_eq_two] at h1 h2
+    rw [h1, h2, Theta_apply, Fin.sum_univ_three]
+    have eu (l'' : Fin 2 → K) (hC : R328.lVec M l'' * x ∈ J M) : uOnH M l'' h =
+        piJ M ⟨_, hC⟩ - R328.lVec M l'' * R328.piN M h + cLam M l'' * x := rfl
+    rw [eu l' hA, eu l hB]
+    funext t
+    simp [j, R328.lVec, cLam, cVec, decomp_aVec_zero M hs]
+    ring
+  have hK : brentU M ⟨j, hj⟩ ∈ Kprime M := (brent_pair_facts M hs _).1
+  rw [hU] at hK
+  refine (Submodule.ext_iff.mp (inf_ker_onSet_Y M hs (Kprime M)) _).mp ⟨hK, ?_⟩
+  change onSet (Yset M) _ = 0
+  rw [map_sub, onSet_mul, onSet_mul, hν, hν', mul_zero, mul_zero, sub_zero]
+
+/-- (13) of `chatgpt-c16.md`: if `U` is invariant under `r_c = c_μ/c_λ` and `a_b = 0`, then
+`u_μ = r_c u_λ` on `H`. -/
+theorem uOnH_ratio (hs : Scaled M) {l l' : Fin 2 → K} (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0)
+    (hν' : ∀ h : H M, onSet (Yset M) (uOnH M l' h) = 0) (haB : aB M = 0)
+    (hinv : ∀ x ∈ R328.Usp M, (fun t => cLam M l' t / cLam M l t) * x ∈ R328.Usp M)
+    (h : H M) : uOnH M l' h = (fun t => cLam M l' t / cLam M l t) * uOnH M l h := by
+  set rc : V := fun t => cLam M l' t / cLam M l t
+  obtain ⟨hu, hw, he⟩ := pair_in_U M hs l hν h
+  obtain ⟨hu', hw', he'⟩ := pair_in_U M hs l' hν' h
+  set w := directionalW M l (Submodule.inclusion (f0N_le_HLambda M l) h)
+  set w' := directionalW M l' (Submodule.inclusion (f0N_le_HLambda M l') h)
+  have hratio : cLam M l' * psi M h = rc * (cLam M l * psi M h) := by
+    funext t
+    simp only [Pi.mul_apply, rc]
+    by_cases ht : t ∈ Om M
+    · field_simp [hnz t ht]
+    · have : psi M h t = 0 := by
+        change onSet (Om M) _ t = 0
+        simp [onSet_apply, ht]
+      simp [this]
+  have hdiff : bVec M 0 * (uOnH M l' h - rc * uOnH M l h) = w' - rc * w := by
+    have := he'.trans (hratio.trans (congrArg (rc * ·) he.symm))
+    linear_combination this
+  have hmem : uOnH M l' h - rc * uOnH M l h ∈ bInv M := by
+    refine ⟨(R328.Usp M).sub_mem hu' (hinv _ hu), ?_⟩
+    change bVec M 0 * _ ∈ R328.Usp M
+    rw [hdiff]
+    exact (R328.Usp M).sub_mem hw' (hinv _ hw)
+  have hbot : bInv M = ⊥ := Submodule.finrank_eq_zero.mp haB
+  rw [hbot, Submodule.mem_bot, sub_eq_zero] at hmem
+  exact hmem
+
+/-- §2.1 of `chatgpt-c16.md`: under the hypotheses of `uOnH_ratio` and the saturation
+hypotheses for `λ`, `U` is invariant under `a_μ − r_c a_λ`. -/
+theorem ell_invariant (hs : Scaled M) {l l' : Fin 2 → K} (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0)
+    (hν' : ∀ h : H M, onSet (Yset M) (uOnH M l' h) = 0) (hu : uDim M = 2)
+    (hBR : bE M + rE M l = 4) (haB : aB M = 0)
+    (hinv : ∀ x ∈ R328.Usp M, (fun t => cLam M l' t / cLam M l t) * x ∈ R328.Usp M)
+    {x : V} (hx : x ∈ R328.Usp M) :
+    (R328.lVec M l' - (fun t => cLam M l' t / cLam M l t) * R328.lVec M l) * x ∈
+      R328.Usp M := by
+  obtain ⟨hsat, -⟩ := pair_saturation M hs l hnz hν hu hBR
+  have hx0 : (x, (0 : V)) ∈ LinearMap.range (directionalOnH M l) := by
+    rw [hsat]; exact Submodule.mem_prod.mpr ⟨hx, (R328.Usp M).zero_mem⟩
+  obtain ⟨h, hh⟩ := hx0
+  have hxu : uOnH M l h = x := congrArg Prod.fst hh
+  have hmix := mix_mem_U M hs l l' hν hν' h
+  rw [uOnH_ratio M hs hnz hν hν' haB hinv h, hxu] at hmix
+  have : (R328.lVec M l' - (fun t => cLam M l' t / cLam M l t) * R328.lVec M l) * x =
+      -(R328.lVec M l * ((fun t => cLam M l' t / cLam M l t) * x) - R328.lVec M l' * x) := by
+    ring
+  rw [this]
+  exact (R328.Usp M).neg_mem hmix
+
+/-- §2.2 of `chatgpt-c16.md`, first step: if `U` is not invariant under `r_c = c_μ/c_λ`, then
+multiplication by `a_λ`, as a map `U → V/U`, has a nonzero kernel vector. -/
+theorem pencil_kernel (hs : Scaled M) {l l' : Fin 2 → K} (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0)
+    (hν' : ∀ h : H M, onSet (Yset M) (uOnH M l' h) = 0) (hu : uDim M = 2)
+    (hBR : bE M + rE M l = 4) {x : V} (hx : x ∈ R328.Usp M)
+    (hnot : (fun t => cLam M l' t / cLam M l t) * x ∉ R328.Usp M) :
+    ∃ y ∈ R328.Usp M, y ≠ 0 ∧ R328.lVec M l * y ∈ R328.Usp M := by
+  obtain ⟨hsat, -⟩ := pair_saturation M hs l hnz hν hu hBR
+  have h0x : ((0 : V), x) ∈ LinearMap.range (directionalOnH M l) := by
+    rw [hsat]; exact Submodule.mem_prod.mpr ⟨(R328.Usp M).zero_mem, hx⟩
+  obtain ⟨h, hh⟩ := h0x
+  have hu0 : uOnH M l h = 0 := congrArg Prod.fst hh
+  have hw0 : directionalW M l (Submodule.inclusion (f0N_le_HLambda M l) h) = x :=
+    congrArg Prod.snd hh
+  obtain ⟨-, -, he⟩ := pair_in_U M hs l hν h
+  obtain ⟨hy, hw', he'⟩ := pair_in_U M hs l' hν' h
+  rw [hu0, hw0, mul_zero, zero_sub] at he
+  refine ⟨uOnH M l' h, hy, fun hy0 => hnot ?_, ?_⟩
+  · rw [hy0, mul_zero, zero_sub] at he'
+    have : (fun t => cLam M l' t / cLam M l t) * x =
+        directionalW M l' (Submodule.inclusion (f0N_le_HLambda M l') h) := by
+      funext t
+      have e1 := congrFun he t
+      have e2 := congrFun he' t
+      simp only [Pi.neg_apply, Pi.mul_apply] at e1 e2 ⊢
+      by_cases ht : t ∈ Om M
+      · field_simp [hnz t ht]
+        rw [neg_eq_iff_eq_neg.mp e2, neg_eq_iff_eq_neg.mp e1]
+        ring
+      · have hp : psi M h t = 0 := by
+          change onSet (Om M) _ t = 0
+          simp [onSet_apply, ht]
+        have hxt : x t = 0 := mem_KOn.mp (Submodule.mem_inf.mp hx).2 t ht
+        rw [hp, mul_zero, neg_eq_zero] at e2
+        simp [hxt, e2]
+    rw [this]; exact hw'
+  · have hmix := mix_mem_U M hs l l' hν hν' h
+    rwa [hu0, mul_zero, sub_zero] at hmix
+
 end Fixed
 
 end YangBounds.Slope.Brent
@@ -987,12 +1687,817 @@ theorem c16_inner_B_ne_two (hm : Moves alg M) (hs : Scaled M) (hg : g M = 0) (hd
   have h21 := HP2_le_of_inner hm hn' hI h0
   omega
 
+/-- The Koszul bound behind (8): `dim HP₂ + 3n ≤ 3·dim HP₁ + s`. The sum map
+`(HP₁)³ → V`, `(x₀,x₁,x₂) ↦ x₀ + a₁x₁ + a₂x₂`, covers `HP₂`, and its kernel contains `Δ(H³)`,
+whose dimension is at least `3n − s`. -/
+theorem finrank_HP2_add_le :
+    finrank F (HP2 M) + 3 * finrank F (H M) ≤
+      3 * finrank F (subP1 M (H M)) + finrank F (V0 M) := by
+  classical
+  let σ := syzMap M
+  let A := cube (subP1 M (H M))
+  have m0 {x : V} (hx : x ∈ H M) : x ∈ subP1 M (H M) :=
+    Submodule.mem_sup_left (Submodule.mem_sup_left hx)
+  have m1 {x : V} (hx : x ∈ H M) : aVec M 1 * x ∈ subP1 M (H M) :=
+    Submodule.mem_sup_left (Submodule.mem_sup_right ⟨x, hx, rfl⟩)
+  have m2 {x : V} (hx : x ∈ H M) : aVec M 2 * x ∈ subP1 M (H M) :=
+    Submodule.mem_sup_right ⟨x, hx, rfl⟩
+  have hsurj : HP2 M ≤ A.map σ := by
+    rintro _ ⟨x, rfl⟩
+    have hx (i : Fin 6) : (x i : V) ∈ H M := (x i).2
+    refine ⟨![(x 0 : V) + aVec M 1 * (x 1 : V) + aVec M 2 * (x 2 : V),
+      aVec M 1 * (x 3 : V) + aVec M 2 * (x 4 : V), aVec M 2 * (x 5 : V)], ?_, ?_⟩
+    · refine mem_cube.mpr fun i => ?_
+      fin_cases i
+      · exact (subP1 M (H M)).add_mem ((subP1 M (H M)).add_mem (m0 (hx 0)) (m1 (hx 1)))
+          (m2 (hx 2))
+      · exact (subP1 M (H M)).add_mem (m1 (hx 3)) (m2 (hx 4))
+      · exact m2 (hx 5)
+    · rw [quadraticEval_H_apply]
+      have e2 : (![(x 0 : V) + aVec M 1 * (x 1 : V) + aVec M 2 * (x 2 : V),
+          aVec M 1 * (x 3 : V) + aVec M 2 * (x 4 : V), aVec M 2 * (x 5 : V)] : Fin 3 → V) 2 =
+          aVec M 2 * (x 5 : V) := rfl
+      simp only [σ, syzMap_apply, Matrix.cons_val_zero, Matrix.cons_val_one, e2]
+      ring
+  have hΔ : (cube (H M)).map (delta M) ≤ A ⊓ LinearMap.ker σ := by
+    rintro _ ⟨f, hf, rfl⟩
+    have hc := mem_cube.mp hf
+    refine ⟨mem_cube.mpr fun i => ?_, (delta_props M f).1⟩
+    rw [delta_apply]
+    fin_cases i
+    · exact (subP1 M (H M)).add_mem (m1 (hc 0)) (m2 (hc 1))
+    · exact (subP1 M (H M)).add_mem (m0 ((H M).neg_mem (hc 0))) (m2 (hc 2))
+    · exact (subP1 M (H M)).sub_mem (m0 ((H M).neg_mem (hc 1))) (m1 (hc 2))
+  have hker : finrank F ↥(cube (H M) ⊓ LinearMap.ker (delta M)) ≤ finrank F (V0 M) := by
+    set B := cube (H M) ⊓ LinearMap.ker (delta M) with hB
+    let p2 : (Fin 3 → V) →ₗ[F] V := LinearMap.proj 2
+    have hrk := YangN3Teil3.finrank_map_add_finrank_inf_ker p2 B
+    have hmap : B.map p2 ≤ V0 M := by
+      rintro _ ⟨f, ⟨hf, hk⟩, rfl⟩
+      obtain ⟨e0, e1⟩ := (delta_props M f).2.2.1.mp hk
+      have hc := mem_cube.mp hf
+      refine mem_V0_iff.mpr ⟨hc 2, ?_, ?_⟩
+      · have : aVec M 1 * f 2 = -(f 1) := by rw [e1, neg_neg]
+        change aVec M 1 * f 2 ∈ H M
+        rw [this]
+        exact (H M).neg_mem (hc 1)
+      · change aVec M 2 * f 2 ∈ H M
+        rw [← e0]
+        exact hc 0
+    have hbot : B ⊓ LinearMap.ker p2 = ⊥ := by
+      rw [eq_bot_iff]
+      rintro f ⟨⟨-, hk⟩, h2⟩
+      obtain ⟨e0, e1⟩ := (delta_props M f).2.2.1.mp hk
+      have h2' : f 2 = 0 := h2
+      rw [h2', mul_zero] at e0 e1
+      rw [Submodule.mem_bot]
+      funext i
+      fin_cases i
+      · exact e0
+      · simpa using e1
+      · exact h2'
+    rw [hbot, finrank_bot] at hrk
+    have := Submodule.finrank_mono hmap
+    omega
+  have hr1 := YangN3Teil3.finrank_map_add_finrank_inf_ker σ A
+  have hr2 := YangN3Teil3.finrank_map_add_finrank_inf_ker (delta M) (cube (H M))
+  rw [j30_finrank_cube] at hr1 hr2
+  have h1 := Submodule.finrank_mono hsurj
+  have h2 := Submodule.finrank_mono hΔ
+  omega
+
+/-- (25)/(27) for the profile of `C16`: `n = 7`, `s = 3` give `dim HP₂ ≤ 18 + 3w`, so
+`dim HP₂ ≤ 18` for `w = 0` and `dim HP₂ ≤ 21` in general. -/
+theorem c16_HP2_le (hm : Moves alg M) (hn : finrank F (H M) = 7) (hsv : finrank F (V0 M) = 3) :
+    finrank F (HP2 M) ≤ 18 + 3 * finrank F (Isp M) ∧ finrank F (Isp M) ≤ 1 := by
+  have h1 := finrank_HP1_le (M := M)
+  have h2 := finrank_HP2_add_le (M := M)
+  have hw : finrank F (Isp M) ≤ 1 := inner_dim_le_one hm (by
+    have : s M = (finrank F (V0 M) : ℤ) := rfl
+    omega)
+  omega
+
+/-- In `C16` the defect `B = 2` is impossible in both branches `w = 0` and `w = 1`. -/
+theorem c16_B_ne_two (hm : Moves alg M) (hs : Scaled M) (hg : g M = 0) (hd : d M = 1)
+    (hh : hStar M = 0) (hn : n M = 7) (hsv : s M = 3) : bE M ≠ 2 := by
+  intro h2
+  have h24 := (c16_restriction hm hs hg hd hh hn hsv).2.2.2.2 h2
+  have hn' : finrank F (H M) = 7 := by
+    have : n M = (finrank F (H M) : ℤ) := rfl
+    omega
+  have hs' : finrank F (V0 M) = 3 := by
+    have : s M = (finrank F (V0 M) : ℤ) := rfl
+    omega
+  have := c16_HP2_le hm hn' hs'
+  omega
+
 end Support
+
+end YangBounds.Slope.Brent
+
+
+namespace YangBounds.Slope.Brent
+
+open S4BedingterAusschluss K327 Fam Module
+open R328 (lVec cLam)
+
+section Interp
+
+variable {K : Type u} [Field K] {r : ℕ}
+
+/-- Coordinatewise evaluation of a polynomial at a vector. -/
+def polyAt (p : Polynomial K) (a : Fin r → K) : Fin r → K := fun t => p.eval (a t)
+
+/-- Finite interpolation: if `b` is a function of `a` on `S`, then `b = p(a)` on `S` for a
+polynomial `p`. -/
+theorem exists_interp (S : Finset (Fin r)) (a b : Fin r → K)
+    (hab : ∀ t ∈ S, ∀ t' ∈ S, a t = a t' → b t = b t') :
+    ∃ p : Polynomial K, ∀ t ∈ S, p.eval (a t) = b t := by
+  classical
+  let T := S.image a
+  let f : K → K := fun y => if h : ∃ t ∈ S, a t = y then b h.choose else 0
+  refine ⟨Lagrange.interpolate T id f, fun t ht => ?_⟩
+  have hT : a t ∈ T := Finset.mem_image_of_mem a ht
+  have h1 := Lagrange.eval_interpolate_at_node (v := id) (r := f) (s := T)
+    (Set.injOn_id _) hT
+  simp only [id] at h1
+  rw [h1]
+  have hex : ∃ t' ∈ S, a t' = a t := ⟨t, ht, rfl⟩
+  simp only [f, hex, ↓reduceDIte]
+  exact hab _ hex.choose_spec.1 _ ht hex.choose_spec.2
+
+/-- A subspace invariant under multiplication by `a` is invariant under every `p(a)`. -/
+theorem polyAt_mul_mem {U : Submodule K (Fin r → K)} {a : Fin r → K}
+    (ha : ∀ x ∈ U, a * x ∈ U) (p : Polynomial K) {x : Fin r → K} (hx : x ∈ U) :
+    polyAt p a * x ∈ U := by
+  induction p using Polynomial.induction_on' with
+  | add p q hp hq =>
+    have : polyAt (p + q) a * x = polyAt p a * x + polyAt q a * x := by
+      funext t; simp [polyAt, add_mul]
+    rw [this]
+    exact U.add_mem hp hq
+  | monomial n c =>
+    have hpow : ∀ k : ℕ, a ^ k * x ∈ U := by
+      intro k
+      induction k with
+      | zero => simpa using hx
+      | succ k ih =>
+        have : a ^ (k + 1) * x = a * (a ^ k * x) := by ring
+        rw [this]
+        exact ha _ ih
+    have : polyAt (Polynomial.monomial n c) a * x = c • (a ^ n * x) := by
+      funext t; simp [polyAt, Polynomial.eval_monomial, mul_assoc]
+    rw [this]
+    exact U.smul_mem c (hpow n)
+
+/-- Interpolation transfer: if `U` is supported on `S`, invariant under `a`, and `b` is a
+function of `a` on `S`, then `U` is invariant under `b`. -/
+theorem mul_mem_of_interp {U : Submodule K (Fin r → K)} {S : Finset (Fin r)} {a b : Fin r → K}
+    (hUS : U ≤ KOn S) (ha : ∀ x ∈ U, a * x ∈ U)
+    (hab : ∀ t ∈ S, ∀ t' ∈ S, a t = a t' → b t = b t') {x : Fin r → K} (hx : x ∈ U) :
+    b * x ∈ U := by
+  obtain ⟨p, hp⟩ := exists_interp S a b hab
+  have : b * x = polyAt p a * x := by
+    funext t
+    by_cases ht : t ∈ S
+    · simp [polyAt, hp t ht]
+    · simp [mem_KOn.mp (hUS hx) t ht]
+  rw [this]
+  exact polyAt_mul_mem ha p hx
+
+/-- Eigenvalue classes: a subspace invariant under multiplication by `a` meets at most
+`dim U` distinct values of `a` on its support. -/
+theorem card_values_le [DecidableEq K] {U : Submodule K (Fin r → K)} {a : Fin r → K}
+    (ha : ∀ x ∈ U, a * x ∈ U) (S : Finset (Fin r)) (hS : ∀ t ∈ S, ∃ x ∈ U, x t ≠ 0) :
+    (S.image a).card ≤ finrank K U := by
+  classical
+  let T := S.image a
+  have hpt (y : T) : ∃ t ∈ S, a t = y := Finset.mem_image.mp y.2
+  let tt : T → Fin r := fun y => (hpt y).choose
+  have htt (y : T) : tt y ∈ S ∧ a (tt y) = y := (hpt y).choose_spec
+  let xx : T → Fin r → K := fun y => (hS _ (htt y).1).choose
+  have hxx (y : T) : xx y ∈ U ∧ xx y (tt y) ≠ 0 := (hS _ (htt y).1).choose_spec
+  have hind (y : T) : ∃ p : Polynomial K, ∀ t ∈ (Finset.univ : Finset (Fin r)),
+      p.eval (a t) = if a t = (y : K) then 1 else 0 :=
+    exists_interp Finset.univ a _ fun t _ t' _ h => by simp [h]
+  let pp : T → Polynomial K := fun y => (hind y).choose
+  have hpp (y : T) (t : Fin r) : (pp y).eval (a t) = if a t = (y : K) then 1 else 0 :=
+    (hind y).choose_spec t (Finset.mem_univ t)
+  let e : T → U := fun y => ⟨polyAt (pp y) a * xx y, polyAt_mul_mem ha _ (hxx y).1⟩
+  have he (y z : T) : (e y : Fin r → K) (tt z) = if y = z then xx y (tt z) else 0 := by
+    change (pp y).eval (a (tt z)) * xx y (tt z) = _
+    rw [hpp, (htt z).2]
+    by_cases hyz : y = z
+    · subst hyz; simp
+    · have : (z : K) ≠ (y : K) := fun h => hyz (Subtype.ext h.symm)
+      simp [this, hyz]
+  have hli : LinearIndependent K e := by
+    rw [Fintype.linearIndependent_iff]
+    intro c hc z
+    have := congrArg (fun w : U => (w : Fin r → K) (tt z)) hc
+    simp only [Submodule.coe_sum, Submodule.coe_smul, Finset.sum_apply, Pi.smul_apply,
+      smul_eq_mul, he, mul_ite, mul_zero, Finset.sum_ite_eq', Finset.mem_univ, ite_true,
+      ZeroMemClass.coe_zero, Pi.zero_apply] at this
+    exact (mul_eq_zero.mp this).resolve_right (hxx z).2
+  have := hli.fintype_card_le_finrank
+  simpa [T] using this
+
+/-- Joint eigenvalue classes: a subspace invariant under multiplication by `a` and by `b`
+meets at most `dim U` distinct pairs `(a t, b t)` on its support. -/
+theorem card_pairs_le [DecidableEq K] {U : Submodule K (Fin r → K)} {a b : Fin r → K}
+    (ha : ∀ x ∈ U, a * x ∈ U) (hb : ∀ x ∈ U, b * x ∈ U) (S : Finset (Fin r))
+    (hS : ∀ t ∈ S, ∃ x ∈ U, x t ≠ 0) :
+    (S.image fun t => (a t, b t)).card ≤ finrank K U := by
+  classical
+  let T := S.image fun t => (a t, b t)
+  have hpt (y : T) : ∃ t ∈ S, (a t, b t) = y := Finset.mem_image.mp y.2
+  let tt : T → Fin r := fun y => (hpt y).choose
+  have htt (y : T) : tt y ∈ S ∧ (a (tt y), b (tt y)) = y := (hpt y).choose_spec
+  let xx : T → Fin r → K := fun y => (hS _ (htt y).1).choose
+  have hxx (y : T) : xx y ∈ U ∧ xx y (tt y) ≠ 0 := (hS _ (htt y).1).choose_spec
+  have hindA (y : T) : ∃ p : Polynomial K, ∀ t ∈ (Finset.univ : Finset (Fin r)),
+      p.eval (a t) = if a t = (y : K × K).1 then 1 else 0 :=
+    exists_interp Finset.univ a _ fun t _ t' _ h => by simp [h]
+  have hindB (y : T) : ∃ p : Polynomial K, ∀ t ∈ (Finset.univ : Finset (Fin r)),
+      p.eval (b t) = if b t = (y : K × K).2 then 1 else 0 :=
+    exists_interp Finset.univ b _ fun t _ t' _ h => by simp [h]
+  let pp : T → Polynomial K := fun y => (hindA y).choose
+  let qq : T → Polynomial K := fun y => (hindB y).choose
+  have hpp (y : T) (t : Fin r) : (pp y).eval (a t) = if a t = (y : K × K).1 then 1 else 0 :=
+    (hindA y).choose_spec t (Finset.mem_univ t)
+  have hqq (y : T) (t : Fin r) : (qq y).eval (b t) = if b t = (y : K × K).2 then 1 else 0 :=
+    (hindB y).choose_spec t (Finset.mem_univ t)
+  let e : T → U := fun y => ⟨polyAt (pp y) a * (polyAt (qq y) b * xx y),
+    polyAt_mul_mem ha _ (polyAt_mul_mem hb _ (hxx y).1)⟩
+  have he (y z : T) : (e y : Fin r → K) (tt z) = if y = z then xx y (tt z) else 0 := by
+    change (pp y).eval (a (tt z)) * ((qq y).eval (b (tt z)) * xx y (tt z)) = _
+    rw [hpp, hqq]
+    have hz := (htt z).2
+    by_cases hyz : y = z
+    · subst hyz
+      rw [← hz]
+      simp
+    · have hne : (a (tt z), b (tt z)) ≠ (y : K × K) := by
+        rw [hz]; exact fun h => hyz (Subtype.ext h.symm)
+      by_cases h1 : a (tt z) = (y : K × K).1
+      · have h2 : b (tt z) ≠ (y : K × K).2 := fun h2 => hne (Prod.ext h1 h2)
+        simp [h2, hyz]
+      · simp [h1, hyz]
+  have hli : LinearIndependent K e := by
+    rw [Fintype.linearIndependent_iff]
+    intro c hc z
+    have := congrArg (fun w : U => (w : Fin r → K) (tt z)) hc
+    simp only [Submodule.coe_sum, Submodule.coe_smul, Finset.sum_apply, Pi.smul_apply,
+      smul_eq_mul, he, mul_ite, mul_zero, Finset.sum_ite_eq', Finset.mem_univ, ite_true,
+      ZeroMemClass.coe_zero, Pi.zero_apply] at this
+    exact (mul_eq_zero.mp this).resolve_right (hxx z).2
+  have := hli.fintype_card_le_finrank
+  simpa [T] using this
+
+/-- Support lemma L2, second part (form (9) of `chatgpt-c16.md`, characteristic 2): for
+`f = (α c² + β c'²) h ≠ 0`, the ratio `c'/c` takes one value on all points where `c`, `h` do
+not vanish but `f` does (`α + βX²` has at most one root in characteristic 2). -/
+theorem L2_ratio_const [CharP K 2] {α β : K} {c c' hv : Fin r → K}
+    (hf0 : (α • (c * c) + β • (c' * c')) * hv ≠ 0) {t t' : Fin r}
+    (hc : c t ≠ 0) (hc' : c t' ≠ 0) (hh : hv t ≠ 0) (hh' : hv t' ≠ 0)
+    (ht : ((α • (c * c) + β • (c' * c')) * hv) t = 0)
+    (ht' : ((α • (c * c) + β • (c' * c')) * hv) t' = 0) :
+    c' t / c t = c' t' / c t' := by
+  simp only [Pi.mul_apply, Pi.add_apply, Pi.smul_apply, smul_eq_mul] at ht ht'
+  have e (s : Fin r) (hcs : c s ≠ 0) (hs : (α * (c s * c s) + β * (c' s * c' s)) * hv s = 0)
+      (hhs : hv s ≠ 0) : α + β * (c' s / c s) ^ 2 = 0 := by
+    have h1 := (mul_eq_zero.mp hs).resolve_right hhs
+    field_simp
+    linear_combination h1
+  have e1 := e t hc ht hh
+  have e2 := e t' hc' ht' hh'
+  have hβ : β ≠ 0 := by
+    rintro rfl
+    simp only [zero_mul, add_zero] at e1
+    subst e1
+    apply hf0
+    simp
+  have hsq : (c' t / c t) ^ 2 = (c' t' / c t') ^ 2 := by
+    have := e1.trans e2.symm
+    have h3 : β * ((c' t / c t) ^ 2 - (c' t' / c t') ^ 2) = 0 := by linear_combination this
+    exact sub_eq_zero.mp ((mul_eq_zero.mp h3).resolve_left hβ)
+  have h2 : (2 : K) = 0 := CharTwo.two_eq_zero
+  have hdiff : (c' t / c t - c' t' / c t') ^ 2 = 0 := by
+    linear_combination hsq + ((c' t' / c t') ^ 2 - (c' t / c t) * (c' t' / c t')) * h2
+  exact sub_eq_zero.mp (pow_eq_zero_iff (n := 2) (by norm_num) |>.mp hdiff)
+
+/-- Finite interpolation with degree bound: `deg p < #a(S)`. -/
+theorem exists_interp_deg [DecidableEq K] (S : Finset (Fin r)) (a b : Fin r → K)
+    (hab : ∀ t ∈ S, ∀ t' ∈ S, a t = a t' → b t = b t') :
+    ∃ p : Polynomial K, p.degree < ((S.image a).card : WithBot ℕ) ∧
+      ∀ t ∈ S, p.eval (a t) = b t := by
+  classical
+  let T := S.image a
+  let f : K → K := fun y => if h : ∃ t ∈ S, a t = y then b h.choose else 0
+  refine ⟨Lagrange.interpolate T id f, ?_, fun t ht => ?_⟩
+  · exact Lagrange.degree_interpolate_lt f (Set.injOn_id _)
+  have hT : a t ∈ T := Finset.mem_image_of_mem a ht
+  have h1 := Lagrange.eval_interpolate_at_node (v := id) (r := f) (s := T)
+    (Set.injOn_id _) hT
+  simp only [id] at h1
+  rw [h1]
+  have hex : ∃ t' ∈ S, a t' = a t := ⟨t, ht, rfl⟩
+  simp only [f, hex, ↓reduceDIte]
+  exact hab _ hex.choose_spec.1 _ ht hex.choose_spec.2
+
+end Interp
+
+section L3
+
+variable {K : Type u} [Field K] {m r : ℕ} (M : BilinearAlgorithm K 3 2 m r)
+
+/-- Support lemma L3, interpolation part: under `FiberProp`, a space supported on `Ω` that is
+invariant under a direction `a_λ` separating the `a`-points of `Ω` is invariant under every
+`b_i`. -/
+theorem L3_interp (hF : FiberProp M) {lam : Fin 2 → K}
+    (hsep : ∀ t ∈ Om M, ∀ t' ∈ Om M, lVec M lam t = lVec M lam t' →
+      aVec M 1 t = aVec M 1 t' ∧ aVec M 2 t = aVec M 2 t')
+    {U : Submodule K (Fin r → K)} (hUS : U ≤ KOn (Om M))
+    (ha : ∀ x ∈ U, lVec M lam * x ∈ U) (i : Fin 3) {x : Fin r → K} (hx : x ∈ U) :
+    bVec M i * x ∈ U :=
+  mul_mem_of_interp hUS ha (fun t ht t' ht' h => by
+    obtain ⟨e1, e2⟩ := hsep t ht t' ht' h
+    exact fiber_b_const M hF ht e1 e2 i) hx
+
+end L3
+
+section Ratio
+
+variable {k : Type v} [Field k] {m r : ℕ}
+variable {alg : BilinearAlgorithm k 3 2 m r}
+variable {M : BilinearAlgorithm (RatFunc k) 3 2 m r}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin r → F)
+local notation "H" => S8.f0N
+
+/-- §2.1 of `chatgpt-c16.md` (every characteristic): the branch in which `U` is invariant under
+the ratio `r_c = c_μ/c_λ` of two independent directions is impossible. Hypotheses: both
+directions have `c ≠ 0` on `Ω` and `ν = 0`, `dim U = 2`, `B + R_λ = 4`, `a_b = 0`, and `W ≠ 0`. -/
+theorem ratio_invariant_branch_false (hm : Moves alg M) (hs : Scaled M) {l l' : Fin 2 → F}
+    (hind : LinearIndependent F ![l, l']) (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0)
+    (hν' : ∀ h : H M, onSet (Yset M) (uOnH M l' h) = 0) (hu : uDim M = 2)
+    (hBR : bE M + rE M l = 4) (haB : aB M = 0)
+    (hinv : ∀ x ∈ R328.Usp M, (fun t => cLam M l' t / cLam M l t) * x ∈ R328.Usp M)
+    {h : V} (hW : h ∈ V0 M) (h0 : h ≠ 0) : False := by
+  classical
+  set rc : V := fun t => cLam M l' t / cLam M l t with hrc
+  set lv : V := R328.lVec M l' - rc * R328.lVec M l with hlv
+  have hc (t : Fin r) (ht : t ∈ Om M) : cLam M l' t = rc t * cLam M l t := by
+    simp only [rc]; field_simp [hnz t ht]
+  -- the support of `h` on `Ω`
+  let S : Finset (Fin r) := Finset.univ.filter fun t => t ∈ Om M ∧ h t ≠ 0
+  have hS : ∀ t ∈ S, ∃ x ∈ R328.Usp M, x t ≠ 0 := by
+    intro t ht
+    obtain ⟨htO, hht⟩ := (Finset.mem_filter.mp ht).2
+    by_contra hcon
+    push Not at hcon
+    exact hht (support_W M hs l hnz hν hu hBR hW htO hcon)
+  have hcard := card_pairs_le (fun x hx => hinv x hx)
+    (fun x hx => ell_invariant M hs hnz hν hν' hu hBR haB hinv hx) S hS
+  rw [show finrank F (R328.Usp M) = 2 from hu] at hcard
+  have hmemS {t : Fin r} (ht : t ∈ Om M) (hh : h t ≠ 0) : t ∈ S :=
+    Finset.mem_filter.mpr ⟨Finset.mem_univ t, ht, hh⟩
+  by_cases hA : ∃ r₀ : F, ∀ t ∈ S, rc t = r₀
+  · -- one ratio value: `c_μ h = r₀ c_λ h` on `Ω`
+    obtain ⟨r₀, hr₀⟩ := hA
+    have := support_line_ratio hm hs hW h0 ![1, 0, 0] hind r₀ (fun t ht => by
+      by_cases hh : h t = 0
+      · left; simp [hh]
+      · right; rw [hc t ht, hr₀ t (hmemS ht hh)])
+    exact one_ne_zero (congrFun this 0)
+  · -- two ratio values: one class lies on the line `a_μ − r₁a_λ = ℓ₁`
+    push Not at hA
+    obtain ⟨t₁, ht₁, -⟩ := hA 0
+    obtain ⟨t₂, ht₂, hne⟩ := hA (rc t₁)
+    set p : Fin r → F × F := fun t => (rc t, lv t)
+    have hthird : ∀ t ∈ S, p t = p t₁ ∨ p t = p t₂ := by
+      intro t ht
+      by_contra hcon
+      push Not at hcon
+      have h12 : p t₂ ≠ p t₁ := fun e => hne (congrArg Prod.fst e)
+      have hsub : ({p t₁, p t₂, p t} : Finset (F × F)) ⊆ S.image p := by
+        intro z hz
+        simp only [Finset.mem_insert, Finset.mem_singleton] at hz
+        rcases hz with rfl | rfl | rfl
+        · exact Finset.mem_image_of_mem p ht₁
+        · exact Finset.mem_image_of_mem p ht₂
+        · exact Finset.mem_image_of_mem p ht
+      have h3 : ({p t₁, p t₂, p t} : Finset (F × F)).card = 3 := by
+        rw [Finset.card_insert_of_notMem, Finset.card_pair hcon.2.symm]
+        simp only [Finset.mem_insert, Finset.mem_singleton, not_or]
+        exact ⟨h12.symm, hcon.1.symm⟩
+      have := Finset.card_le_card hsub
+      have hc2 : (S.image p).card ≤ 2 := hcard
+      omega
+    obtain ⟨r₁, hr₁⟩ : ∃ r₁, r₁ = rc t₁ := ⟨_, rfl⟩
+    obtain ⟨ℓ₁, hℓ₁⟩ : ∃ ℓ₁, ℓ₁ = lv t₁ := ⟨_, rfl⟩
+    let L : Fin 3 → F := ![-ℓ₁, l' 0 - r₁ * l 0, l' 1 - r₁ * l 1]
+    have hL := support_line_ratio hm hs hW h0 L hind (rc t₂) (fun t ht => by
+      by_cases hh : h t = 0
+      · left; simp [hh]
+      · rcases hthird t (hmemS ht hh) with e | e
+        · left
+          have e1 : rc t = r₁ := (congrArg Prod.fst e).trans hr₁.symm
+          have e2 : lv t = ℓ₁ := (congrArg Prod.snd e).trans hℓ₁.symm
+          have : affEval M L t = 0 := by
+            simp only [affEval, L, Matrix.cons_val_zero, Matrix.cons_val_one,
+              Matrix.cons_val_two, Matrix.head_cons, Matrix.tail_cons]
+            have e2' : R328.lVec M l' t - rc t * R328.lVec M l t = ℓ₁ := e2
+            rw [e1] at e2'
+            simp only [R328.lVec, Pi.add_apply, Pi.smul_apply, smul_eq_mul] at e2'
+            linear_combination e2'
+          rw [this, zero_mul]
+        · right
+          have e1 : rc t = rc t₂ := congrArg Prod.fst e
+          rw [hc t ht, e1])
+    have h1 : l' 0 = r₁ * l 0 := by
+      have := congrFun hL 1
+      simp [L] at this
+      linear_combination this
+    have h2 : l' 1 = r₁ * l 1 := by
+      have := congrFun hL 2
+      simp [L] at this
+      linear_combination this
+    have hdep : l' = r₁ • l := by
+      funext i; fin_cases i
+      · simpa using h1
+      · simpa using h2
+    have := LinearIndependent.pair_iff.mp hind r₁ (-1) (by
+      rw [hdep]; simp)
+    exact one_ne_zero (neg_eq_zero.mp this.2)
+
+/-- §2.3 of `chatgpt-c16.md` (every characteristic): a common kernel vector of the pencil,
+`0 ≠ f ∈ U` with `fP₁ ⊆ U`, is impossible. Hypotheses: `FiberProp`, a direction `λ` with
+`c_λ ≠ 0` on `Ω` that separates the `a`-points of `Ω`, `ν = 0`, `dim U = 2`, `B + R_λ = 4`,
+`a_b = 0`, and `W ≠ 0`. -/
+theorem common_kernel_false (hm : Moves alg M) (hs : Scaled M) (hF : FiberProp M)
+    {l : Fin 2 → F}
+    (hsep : ∀ t ∈ Om M, ∀ t' ∈ Om M, lVec M l t = lVec M l t' →
+      aVec M 1 t = aVec M 1 t' ∧ aVec M 2 t = aVec M 2 t')
+    (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0) (hu : uDim M = 2)
+    (hBR : bE M + rE M l = 4) (haB : aB M = 0) {f : V} (hf : f ∈ R328.Usp M) (hf0 : f ≠ 0)
+    (h1 : aVec M 1 * f ∈ R328.Usp M) (h2 : aVec M 2 * f ∈ R328.Usp M)
+    {h : V} (hW : h ∈ V0 M) (h0 : h ≠ 0) : False := by
+  classical
+  have hfΩ : ∀ t, t ∉ Om M → f t = 0 := mem_KOn.mp (Submodule.mem_inf.mp hf).2
+  have hbot : bInv M = ⊥ := Submodule.finrank_eq_zero.mp haB
+  have hlf : lVec M l * f ∈ R328.Usp M := by
+    have : lVec M l * f = l 0 • (aVec M 1 * f) + l 1 • (aVec M 2 * f) := by
+      funext t; simp [R328.lVec]; ring
+    rw [this]
+    exact (R328.Usp M).add_mem ((R328.Usp M).smul_mem _ h1) ((R328.Usp M).smul_mem _ h2)
+  -- `f` and `a_λ f` are independent: otherwise `b₀f ∈ U` by L3, against `a_b = 0`
+  have hind : LinearIndependent F ![f, lVec M l * f] := by
+    rw [LinearIndependent.pair_iff]
+    intro c d hcd
+    by_cases hd : d = 0
+    · subst hd
+      simp only [zero_smul, add_zero] at hcd
+      exact ⟨(smul_eq_zero.mp hcd).resolve_right hf0, rfl⟩
+    · exfalso
+      have heig : lVec M l * f = (-c / d) • f := by
+        have : d • (lVec M l * f) = -(c • f) := eq_neg_of_add_eq_zero_right hcd
+        funext t
+        have ht := congrFun this t
+        simp only [Pi.smul_apply, smul_eq_mul, Pi.neg_apply, Pi.mul_apply] at ht ⊢
+        field_simp
+        linear_combination ht
+      obtain ⟨e, he⟩ := fiber_b_mul M hF hsep hfΩ heig 0
+      have hmem : f ∈ bInv M := ⟨hf, by
+        change bVec M 0 * f ∈ R328.Usp M
+        rw [he]; exact (R328.Usp M).smul_mem _ hf⟩
+      rw [hbot, Submodule.mem_bot] at hmem
+      exact hf0 hmem
+  -- hence `U = span (f, a_λ f)`, and `U` vanishes wherever `f` does
+  have hspan : Submodule.span F (Set.range ![f, lVec M l * f]) = R328.Usp M := by
+    apply Submodule.eq_of_le_of_finrank_eq
+    · rw [Submodule.span_le]
+      rintro _ ⟨i, rfl⟩
+      fin_cases i
+      · exact hf
+      · exact hlf
+    · rw [finrank_span_eq_card hind]
+      unfold uDim at hu
+      simpa using hu.symm
+  have hvan : ∀ t, f t = 0 → ∀ x ∈ R328.Usp M, x t = 0 := by
+    intro t ht x hx
+    rw [← hspan, Submodule.mem_span_range_iff_exists_fun] at hx
+    obtain ⟨c, rfl⟩ := hx
+    simp [Fin.sum_univ_two, ht]
+  -- `f, a₁f, a₂f` are dependent in the plane `U`
+  let v : Fin 3 → R328.Usp M := ![⟨f, hf⟩, ⟨_, h1⟩, ⟨_, h2⟩]
+  have hdep : ¬ LinearIndependent F v := by
+    intro hv
+    have := hv.fintype_card_le_finrank
+    simp only [Fintype.card_fin] at this
+    unfold uDim at hu
+    omega
+  rw [Fintype.not_linearIndependent_iff] at hdep
+  obtain ⟨L, hL, i₀, hi₀⟩ := hdep
+  have hLf : ∀ t, affEval M L t * f t = 0 := by
+    intro t
+    have := congrArg (fun w : R328.Usp M => (w : V) t) hL
+    simp only [affEval]
+    simp [Fin.sum_univ_three, v] at this
+    linear_combination this
+  -- `l ≠ 0`, since `f ≠ 0` is supported on `Ω`
+  have hl : l ≠ 0 := by
+    intro hl0
+    obtain ⟨t, ht⟩ := Function.ne_iff.mp hf0
+    have htΩ : t ∈ Om M := by by_contra hc; exact ht (hfΩ t hc)
+    apply hnz t htΩ
+    simp [hl0, cLam]
+  have hL0 := support_line hm hs hW h0 L hl (fun t ht => by
+    by_cases hft : f t = 0
+    · rw [support_W M hs l hnz hν hu hBR hW ht (hvan t hft), mul_zero, mul_zero]
+    · rw [(mul_eq_zero.mp (hLf t)).resolve_right hft, zero_mul, mul_zero])
+  exact hi₀ (congrFun hL0 i₀)
+
+/-- §2.4 of `chatgpt-c16.md` (every characteristic): the common image line, `dim UP₁ ≤ 3`, is
+impossible under the hypotheses of `common_kernel_false` and a second direction `μ`
+independent of `λ`. -/
+theorem image_line_false (hm : Moves alg M) (hs : Scaled M) (hF : FiberProp M)
+    {l l' : Fin 2 → F} (hind : LinearIndependent F ![l, l'])
+    (hsep : ∀ t ∈ Om M, ∀ t' ∈ Om M, lVec M l t = lVec M l t' →
+      aVec M 1 t = aVec M 1 t' ∧ aVec M 2 t = aVec M 2 t')
+    (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0)
+    (hν : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0) (hu : uDim M = 2)
+    (hBR : bE M + rE M l = 4) (haB : aB M = 0)
+    (hP1 : finrank F (subP1 M (R328.Usp M)) ≤ 3)
+    {h : V} (hW : h ∈ V0 M) (h0 : h ≠ 0) : False := by
+  classical
+  set U := R328.Usp M with hUdef
+  set a := lVec M l with ha
+  set a' := lVec M l' with ha'
+  have hUΩ : U ≤ KOn (Om M) := inf_le_right
+  have hbot : bInv M = ⊥ := Submodule.finrank_eq_zero.mp haB
+  have hlv (l'' : Fin 2 → F) (x : V) :
+      lVec M l'' * x = l'' 0 • (aVec M 1 * x) + l'' 1 • (aVec M 2 * x) := by
+    funext t; simp [R328.lVec]; ring
+  have m0 {x : V} (hx : x ∈ U) : x ∈ subP1 M U := Submodule.mem_sup_left (Submodule.mem_sup_left hx)
+  have mL (l'' : Fin 2 → F) {x : V} (hx : x ∈ U) : lVec M l'' * x ∈ subP1 M U := by
+    rw [hlv]
+    exact (subP1 M U).add_mem ((subP1 M U).smul_mem _
+      (Submodule.mem_sup_left (Submodule.mem_sup_right ⟨x, hx, rfl⟩)))
+      ((subP1 M U).smul_mem _ (Submodule.mem_sup_right ⟨x, hx, rfl⟩))
+  have hfΩ {f : V} (hf : f ∈ U) : ∀ t, t ∉ Om M → f t = 0 := mem_KOn.mp (hUΩ hf)
+  -- (i) `U` is not invariant under `a_λ`: otherwise L3 gives `b₀U ⊆ U`
+  have hnot : ¬ ∀ x ∈ U, a * x ∈ U := by
+    intro hinv
+    have hle : U ≤ bInv M := fun x hx => ⟨hx, L3_interp M hF hsep hUΩ hinv 0 hx⟩
+    rw [hbot, le_bot_iff] at hle
+    have : uDim M = 0 := by unfold uDim; rw [← hUdef, hle, finrank_bot]
+    omega
+  -- (ii) a kernel vector `f` of `x ↦ a_λx + U`
+  let φ : V →ₗ[F] V ⧸ U := U.mkQ ∘ₗ LinearMap.mulLeft F a
+  have hr := YangN3Teil3.finrank_map_add_finrank_inf_ker φ U
+  have hmapφ : U.map φ ≤ (subP1 M U).map U.mkQ := by
+    rintro _ ⟨x, hx, rfl⟩
+    exact ⟨a * x, mL l hx, rfl⟩
+  have hp := YangN3Teil3.finrank_map_mkQ_add (subP1 M U) U fun x hx => m0 hx
+  have h1 := Submodule.finrank_mono hmapφ
+  have hUdim : finrank F U = 2 := hu
+  have hne : U ⊓ LinearMap.ker φ ≠ ⊥ := by
+    intro hb
+    rw [hb, finrank_bot] at hr
+    omega
+  obtain ⟨f, ⟨hf, hfk⟩, hf0⟩ := Submodule.exists_mem_ne_zero_of_ne_bot hne
+  have haf : a * f ∈ U := by
+    have : U.mkQ (a * f) = 0 := hfk
+    exact (Submodule.Quotient.mk_eq_zero U).mp this
+  -- (iii) `U = span (f, a f)`
+  have hind2 : LinearIndependent F ![f, a * f] := by
+    rw [LinearIndependent.pair_iff]
+    intro c d hcd
+    by_cases hd : d = 0
+    · subst hd
+      simp only [zero_smul, add_zero] at hcd
+      exact ⟨(smul_eq_zero.mp hcd).resolve_right hf0, rfl⟩
+    · exfalso
+      have heig : lVec M l * f = (-c / d) • f := by
+        have : d • (a * f) = -(c • f) := eq_neg_of_add_eq_zero_right hcd
+        funext t
+        have ht := congrFun this t
+        simp only [Pi.smul_apply, smul_eq_mul, Pi.neg_apply, Pi.mul_apply] at ht ⊢
+        field_simp
+        linear_combination ht
+      obtain ⟨e, he⟩ := fiber_b_mul M hF hsep (hfΩ hf) heig 0
+      have hmem : f ∈ bInv M := ⟨hf, by
+        change bVec M 0 * f ∈ R328.Usp M
+        rw [he]; exact (R328.Usp M).smul_mem _ hf⟩
+      rw [hbot, Submodule.mem_bot] at hmem
+      exact hf0 hmem
+  have hspan : Submodule.span F (Set.range ![f, a * f]) = U := by
+    apply Submodule.eq_of_le_of_finrank_eq
+    · rw [Submodule.span_le]
+      rintro _ ⟨i, rfl⟩
+      fin_cases i
+      · exact hf
+      · exact haf
+    · rw [finrank_span_eq_card hind2]
+      simpa using hUdim.symm
+  have hUmem {x : V} (hx : x ∈ U) : ∃ c₀ c₁ : F, x = c₀ • f + c₁ • (a * f) := by
+    rw [← hspan, Submodule.mem_span_range_iff_exists_fun] at hx
+    obtain ⟨c, rfl⟩ := hx
+    exact ⟨c 0, c 1, by simp [Fin.sum_univ_two]⟩
+  have hvan : ∀ t, f t = 0 → ∀ x ∈ U, x t = 0 := by
+    intro t ht x hx
+    obtain ⟨c₀, c₁, rfl⟩ := hUmem hx
+    simp [ht]
+  -- (iv) `a² f ∉ U`
+  have ha2 : a * (a * f) ∉ U := by
+    intro h2
+    apply hnot
+    intro x hx
+    obtain ⟨c₀, c₁, rfl⟩ := hUmem hx
+    have : a * (c₀ • f + c₁ • (a * f)) = c₀ • (a * f) + c₁ • (a * (a * f)) := by
+      funext t; simp; ring
+    rw [this]
+    exact U.add_mem (U.smul_mem _ haf) (U.smul_mem _ h2)
+  -- (v) `UP₁ = span (f, a f, a² f)`
+  set S3 := Submodule.span F (Set.range ![f, a * f, a * (a * f)]) with hS3
+  have hfS3 : f ∈ S3 := Submodule.subset_span ⟨0, rfl⟩
+  have hafS3 : a * f ∈ S3 := Submodule.subset_span ⟨1, rfl⟩
+  have ha2S3 : a * (a * f) ∈ S3 := Submodule.subset_span ⟨2, rfl⟩
+  have hUS3 : U ≤ S3 := by
+    intro x hx
+    obtain ⟨c₀, c₁, rfl⟩ := hUmem hx
+    exact S3.add_mem (S3.smul_mem _ hfS3) (S3.smul_mem _ hafS3)
+  have hS3P : S3 ≤ subP1 M U := by
+    rw [hS3, Submodule.span_le]
+    rintro _ ⟨i, rfl⟩
+    fin_cases i
+    · exact m0 hf
+    · exact m0 haf
+    · exact mL l haf
+  have hlt : U < S3 := lt_of_le_of_ne hUS3 fun e => ha2 (e ▸ ha2S3)
+  have h3 := Submodule.finrank_lt_finrank_of_lt hlt
+  have hS3eq : S3 = subP1 M U := by
+    apply Submodule.eq_of_le_of_finrank_le hS3P
+    omega
+  have hS3mem {x : V} (hx : x ∈ S3) :
+      ∃ c : Fin 3 → F, x = c 0 • f + c 1 • (a * f) + c 2 • (a * (a * f)) := by
+    rw [hS3, Submodule.mem_span_range_iff_exists_fun] at hx
+    obtain ⟨c, rfl⟩ := hx
+    exact ⟨c, by simp [Fin.sum_univ_three]⟩
+  -- the support of `f`
+  let S : Finset (Fin r) := Finset.univ.filter fun t => f t ≠ 0
+  have hSΩ {t : Fin r} (ht : t ∈ S) : t ∈ Om M := by
+    by_contra hc
+    exact (Finset.mem_filter.mp ht).2 (hfΩ hf t hc)
+  have hfS {t : Fin r} (ht : t ∈ S) : f t ≠ 0 := (Finset.mem_filter.mp ht).2
+  by_cases hN : 4 ≤ (S.image a).card
+  · -- (vi) many `a`-values: `a_μ = c₀ + c₁a_λ` on the support of `f`
+    obtain ⟨c, hc⟩ := hS3mem (hS3eq ▸ mL l' hf : a' * f ∈ S3)
+    obtain ⟨d, hd⟩ := hS3mem (hS3eq ▸ mL l' haf : a' * (a * f) ∈ S3)
+    have pc (t : Fin r) (ht : t ∈ S) : a' t = c 0 + c 1 * a t + c 2 * a t ^ 2 := by
+      have := congrFun hc t
+      simp only [Pi.mul_apply, Pi.add_apply, Pi.smul_apply, smul_eq_mul] at this
+      have hft := hfS ht
+      have e : (a' t - (c 0 + c 1 * a t + c 2 * a t ^ 2)) * f t = 0 := by
+        linear_combination this
+      exact sub_eq_zero.mp ((mul_eq_zero.mp e).resolve_right hft)
+    have pd (t : Fin r) (ht : t ∈ S) : a' t * a t = d 0 + d 1 * a t + d 2 * a t ^ 2 := by
+      have := congrFun hd t
+      simp only [Pi.mul_apply, Pi.add_apply, Pi.smul_apply, smul_eq_mul] at this
+      have hft := hfS ht
+      have e : (a' t * a t - (d 0 + d 1 * a t + d 2 * a t ^ 2)) * f t = 0 := by
+        linear_combination this
+      exact sub_eq_zero.mp ((mul_eq_zero.mp e).resolve_right hft)
+    let Pc : Polynomial F := Polynomial.C (c 2) * Polynomial.X ^ 3 +
+      Polynomial.C (c 1 - d 2) * Polynomial.X ^ 2 + Polynomial.C (c 0 - d 1) * Polynomial.X +
+        Polynomial.C (-d 0)
+    have hPc : Pc = 0 := by
+      apply Polynomial.eq_zero_of_natDegree_lt_card_of_eval_eq_zero Pc
+        (f := fun y : ↥(S.image a) => (y : F)) Subtype.val_injective
+      · rintro ⟨y, hy⟩
+        obtain ⟨t, ht, rfl⟩ := Finset.mem_image.mp hy
+        simp only [Pc, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_C,
+          Polynomial.eval_pow, Polynomial.eval_X]
+        linear_combination pd t ht - a t * pc t ht
+      · have : Pc.natDegree ≤ 3 := Polynomial.natDegree_cubic_le
+        simp only [Fintype.card_coe]
+        omega
+    have hc2 : c 2 = 0 := by
+      have := congrArg (fun P : Polynomial F => P.coeff 3) hPc
+      simp only [Pc, Polynomial.coeff_add, Polynomial.coeff_C_mul_X_pow,
+        Polynomial.coeff_C_mul_X, Polynomial.coeff_C, Polynomial.coeff_zero] at this
+      norm_num at this
+      exact this
+    let L : Fin 3 → F := ![-c 0, l' 0 - c 1 * l 0, l' 1 - c 1 * l 1]
+    have hl : l ≠ 0 := by
+      intro hl0
+      obtain ⟨t, ht⟩ := Function.ne_iff.mp hf0
+      have htΩ : t ∈ Om M := by by_contra hc'; exact ht (hfΩ hf t hc')
+      apply hnz t htΩ
+      simp [hl0, cLam]
+    have hL0 := support_line hm hs hW h0 L hl (fun t ht => by
+      by_cases hft : f t = 0
+      · rw [support_W M hs l hnz hν hu hBR hW ht (hvan t hft), mul_zero, mul_zero]
+      · have e := pc t (Finset.mem_filter.mpr ⟨Finset.mem_univ t, hft⟩)
+        rw [hc2] at e
+        have : affEval M L t = 0 := by
+          simp only [affEval, L, Matrix.cons_val_zero, Matrix.cons_val_one,
+            Matrix.cons_val_two, Matrix.head_cons, Matrix.tail_cons]
+          simp only [ha', ha, R328.lVec, Pi.add_apply, Pi.smul_apply, smul_eq_mul] at e
+          linear_combination e
+        rw [this, zero_mul, mul_zero])
+    have e1 : l' 0 = c 1 * l 0 := by
+      have := congrFun hL0 1
+      simp [L] at this
+      linear_combination this
+    have e2 : l' 1 = c 1 * l 1 := by
+      have := congrFun hL0 2
+      simp [L] at this
+      linear_combination this
+    have hdep : l' = c 1 • l := by
+      funext i; fin_cases i
+      · simpa using e1
+      · simpa using e2
+    have := LinearIndependent.pair_iff.mp hind (c 1) (-1) (by rw [hdep]; simp)
+    exact one_ne_zero (neg_eq_zero.mp this.2)
+  · -- (vii) few `a`-values: `b₀f, b₀af ∈ span (f, af, a²f)`, so `dim (U + b₀U) ≤ 3`
+    push Not at hN
+    have hfun (g : V) (hg : ∀ t ∈ S, ∀ t' ∈ S, a t = a t' → g t = g t') : g * f ∈ S3 := by
+      obtain ⟨p, hpdeg, hp⟩ := exists_interp_deg S a g hg
+      have hnat : p.natDegree < 3 := by
+        by_cases hp0 : p = 0
+        · simp [hp0]
+        · have : p.degree < 3 := lt_of_lt_of_le hpdeg (by exact_mod_cast (by omega : (S.image a).card ≤ 3))
+          exact (Polynomial.natDegree_lt_iff_degree_lt hp0).mpr this
+      have : g * f = p.coeff 0 • f + p.coeff 1 • (a * f) + p.coeff 2 • (a * (a * f)) := by
+        funext t
+        simp only [Pi.mul_apply, Pi.add_apply, Pi.smul_apply, smul_eq_mul]
+        by_cases hft : f t = 0
+        · simp [hft]
+        · rw [← hp t (Finset.mem_filter.mpr ⟨Finset.mem_univ t, hft⟩),
+            Polynomial.eval_eq_sum_range' hnat]
+          simp [Finset.sum_range_succ]
+          ring
+      rw [this]
+      exact S3.add_mem (S3.add_mem (S3.smul_mem _ hfS3) (S3.smul_mem _ hafS3))
+        (S3.smul_mem _ ha2S3)
+    have hb0const : ∀ t ∈ S, ∀ t' ∈ S, a t = a t' → bVec M 0 t = bVec M 0 t' := by
+      intro t ht t' ht' e
+      obtain ⟨e1, e2⟩ := hsep t (hSΩ ht) t' (hSΩ ht') e
+      exact fiber_b_const M hF (hSΩ ht) e1 e2 0
+    have hb1 : bVec M 0 * f ∈ S3 := hfun _ hb0const
+    have hb2 : bVec M 0 * (a * f) ∈ S3 := by
+      have : bVec M 0 * (a * f) = (bVec M 0 * a) * f := by ring
+      rw [this]
+      exact hfun _ fun t ht t' ht' e => by
+        simp only [Pi.mul_apply]; rw [hb0const t ht t' ht' e, e]
+    have hD : U ⊔ U.map (LinearMap.mulLeft F (bVec M 0)) ≤ S3 := by
+      refine sup_le hUS3 ?_
+      rintro _ ⟨x, hx, rfl⟩
+      obtain ⟨c₀, c₁, rfl⟩ := hUmem hx
+      have : bVec M 0 * (c₀ • f + c₁ • (a * f)) =
+          c₀ • (bVec M 0 * f) + c₁ • (bVec M 0 * (a * f)) := by
+        funext t; simp; ring
+      change bVec M 0 * (c₀ • f + c₁ • (a * f)) ∈ S3
+      rw [this]
+      exact S3.add_mem (S3.smul_mem _ hb1) (S3.smul_mem _ hb2)
+    obtain ⟨-, -, hDdim, hab⟩ := pair_saturation M hs l hnz hν hu hBR
+    have h4 := Submodule.finrank_mono hD
+    have h5 := Submodule.finrank_mono hS3P
+    rw [← hUdef] at hDdim
+    omega
+
+end Ratio
 
 end YangBounds.Slope.Brent
 
 open YangBounds.Slope.Brent in
 #print axioms pencil_rank_one
+open YangBounds.Slope.Brent in
+#print axioms exists_interp
+#print axioms YangBounds.Slope.Brent.exists_interp_deg
+open YangBounds.Slope.Brent in
+#print axioms polyAt_mul_mem
+open YangBounds.Slope.Brent in
+#print axioms mul_mem_of_interp
+open YangBounds.Slope.Brent in
+#print axioms card_values_le
+open YangBounds.Slope.Brent in
+#print axioms card_pairs_le
+open YangBounds.Slope.Brent in
+#print axioms L2_ratio_const
+open YangBounds.Slope.Brent in
+#print axioms L3_interp
+open YangBounds.Slope.Brent in
+#print axioms ratio_invariant_branch_false
+open YangBounds.Slope.Brent in
+#print axioms common_kernel_false
+open YangBounds.Slope.Brent in
+#print axioms image_line_false
 open YangBounds.Slope.Brent in
 #print axioms kernel_count
 open YangBounds.Slope.Brent in
@@ -1031,6 +2536,54 @@ open YangBounds.Slope.Brent in
 #print axioms HP2_le_of_inner
 open YangBounds.Slope.Brent in
 #print axioms c16_inner_B_ne_two
+open YangBounds.Slope.Brent in
+#print axioms finrank_HP2_add_le
+open YangBounds.Slope.Brent in
+#print axioms c16_HP2_le
+open YangBounds.Slope.Brent in
+#print axioms c16_B_ne_two
+open YangBounds.Slope.Brent in
+#print axioms aU_le_d
+open YangBounds.Slope.Brent in
+#print axioms uDim_le_aU_add_q
+open YangBounds.Slope.Brent in
+#print axioms uDim_le_d_add_q
+open YangBounds.Slope.Brent in
+#print axioms aB_le_aU
+open YangBounds.Slope.Brent in
+#print axioms finrank_U_sup_bU
+open YangBounds.Slope.Brent in
+#print axioms brent_sum_top
+open YangBounds.Slope.Brent in
+#print axioms ell_eq
+open YangBounds.Slope.Brent in
+#print axioms brentU_Y_mem
+open YangBounds.Slope.Brent in
+#print axioms nu_le_ell
+open YangBounds.Slope.Brent in
+#print axioms d_sub_aU_le_ell
+open YangBounds.Slope.Brent in
+#print axioms eps_le_nu_add_u
+open YangBounds.Slope.Brent in
+#print axioms sig_le_u
+open YangBounds.Slope.Brent in
+#print axioms bE_le_U_sup_bU
+open YangBounds.Slope.Brent in
+#print axioms rE_le_aB
+open YangBounds.Slope.Brent in
+#print axioms pair_saturation
+open YangBounds.Slope.Brent in
+#print axioms ratio_invariant
+open YangBounds.Slope.Brent in
+#print axioms support_W
+open YangBounds.Slope.Brent in
+#print axioms mix_mem_U
+open YangBounds.Slope.Brent in
+#print axioms uOnH_ratio
+open YangBounds.Slope.Brent in
+#print axioms ell_invariant
+open YangBounds.Slope.Brent in
+#print axioms pencil_kernel
 
 namespace YangBounds
 
