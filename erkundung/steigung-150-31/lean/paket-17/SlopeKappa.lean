@@ -284,4 +284,45 @@ theorem s_le_R43 (hs : Scaled M) (l : Fin 2 → K) (hgood : GoodDirection M l) :
 
 end Fixed
 
+/-! ### The moving frame -/
+
+section Moving
+
+variable {k : Type u} [Field k] {m r : ℕ}
+variable {alg : BilinearAlgorithm k 3 2 m r} {M : BilinearAlgorithm (RatFunc k) 3 2 m r}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin r → F)
+local notation "H" => S8.f0N
+
+/-- Step 3, Q19 without halving: `B + R ≤ ε + σ ≤ 2g + 4d - ν` for a direction with `c_λ ≠ 0`
+on `Ω`, from the pair rank (`rank_directional_H_eq`, `finrank_pair_eq'`), `ε ≤ g + 2d`
+(`moving_direction_bound`) and `ν + σ ≤ g + 2d` (`nu_add_sigma_le`). -/
+theorem bE_add_rE_le_nu (hm : Moves alg M) (hs : Scaled M) (l : Fin 2 → F)
+    (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0) :
+    (bE M : ℤ) + rE M l ≤ 2 * g M + 4 * d M - nu M l := by
+  have he := rank_directional_H_eq M hs l hnz
+  have hle := Submodule.finrank_mono
+    (LinearMap.range_comp_le_range (Submodule.inclusion (f0N_le_HLambda M l)) (directionalF M l))
+  change finrank F (LinearMap.range (directionalOnH M l)) ≤ _ at hle
+  have hp := finrank_pair_eq' (directionalU M l) (directionalW M l)
+  change finrank F (LinearMap.range (directionalF M l)) = _ at hp
+  have hε := moving_direction_bound hm hs l
+  unfold epsilon at hε
+  have hνσ := nu_add_sigma_le hm hs l hnz
+  omega
+
+end Moving
+
 end YangBounds.Slope.Brent
+
+open YangBounds.Slope.Brent in
+#print axioms finrank_CT
+open YangBounds.Slope.Brent in
+#print axioms kappa_le_bE
+open YangBounds.Slope.Brent in
+#print axioms kappa_add_two_T_le
+open YangBounds.Slope.Brent in
+#print axioms s_le_R43
+open YangBounds.Slope.Brent in
+#print axioms bE_add_rE_le_nu
