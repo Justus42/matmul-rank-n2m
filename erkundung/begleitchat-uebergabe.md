@@ -19,7 +19,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil.
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundachtundzwanzigste**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundneunundzwanzigste**.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
@@ -49,6 +49,7 @@ Siehe `erkundung/lage-n2m.md` (Lagebild, wird überschrieben). Das Inhaltsverzei
 
 ## Ausstehend
 
+- **Steigung (Aufträge vom 06.12.2026):** Claude Code, 606/125 in Charakteristik 2 (`steigung-150-31/auftrag-claudecode-606-char2.md`); Antigravity, Rangschranke (9) für 39/8 bei 2 ≠ 0 (`steigung-150-31/auftrag-antigravity-rangschranke.md`). Über Stufe 13 entscheidet Justus, wenn die laufenden Aufträge zurück sind.
 - **Laufend (Aufträge vom 06.12.2026):** Astra über Codex, A₉ bei ρ = 3 (`char2-allgemein/auftrag-astra-a9-rho3.md`); ChatGPT, A₉ bei ρ = 1 und ρ = 2 samt Korrekturen (`auftrag-chatgpt-a9-rho1-rho2.md`); Claude Code, Paket 16 in Charakteristik 2 (`auftrag-lean-c16-char2.md`). Astras Antwort liest Claude oder Gemini gegen, die Lean-Arbeit ein Nicht-Claude-Modell.
 - **Paket 16** (PR #531): Hauptsatz für 2 ≠ 0 ohne `sorry`, Lesenotiz `char2-allgemein/pruefung-paket-16-zusammenbau.md`. Gegenlesung der Lean-Aussagen gegen `chatgpt-c16.md` nur durch ein Nicht-Claude-Modell. Charakteristik 2 für m = 16 nicht begonnen.
 - **Gegenlesung durch Claude Code** zu B₁₀/B₁₁ und A₉ bei u_Ω = 7 liegt als PR #544 vor, Lesenotiz `char2-allgemein/pruefung-gegenlesung-b10-a9.md`. Kleine Korrekturen an beiden ChatGPT-Texten stehen dort. Antigravity bleibt für Texte von Fable und Claude Code.

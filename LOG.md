@@ -2949,3 +2949,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundachtundzwanzigster Teil: Aufträge zur Steigung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/auftrag-claudecode-606-char2.md`: Claude Code soll jeden Schritt der Kette zu 606/125 finden, der durch 2 teilt, ihn mit den Werkzeugen für Charakteristik 2 ersetzen oder den Verlust beziffern und die beste Steigung über jedem Körper ausrechnen.
+- `erkundung/steigung-150-31/auftrag-antigravity-rangschranke.md`: Antigravity (Gemini 4 Neon, Reasoning hoch) soll die Rangschranke (9) aus `astra-lage-3/antwort.md` für 2 ≠ 0 herleiten oder die kleinste offene Teilaussage benennen; daran hängt die bedingte Steigung 39/8.
+- Übergabe nachgeführt. Über Stufe 13 entscheidet Justus nach Rückkehr der laufenden Aufträge.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
