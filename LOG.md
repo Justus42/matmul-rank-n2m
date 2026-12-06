@@ -3544,3 +3544,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertdreiundsechzigster Teil: Lesenotiz zur Opus-Gegenlesung des Kerns von A₁₀
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a10-kern.md` zur Gegenlesung durch Opus (PR #615). Beide Skripte hier ausgeführt, Ausgaben stimmen überein.
+- **Nachtrag** im Auftrag `erkundung/char2-allgemein/auftrag-chatgpt-a10-z7-kern.md`: schärfere Schwelle beim Peeling und die beiden gültigen Formen bei nicht festgelegten Klassen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
