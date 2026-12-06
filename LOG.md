@@ -2796,3 +2796,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag an Antigravity (von Justus angeregt, Gemini 4 Neon, Reasoning hoch): Suche nach Formalisierungen der für uns maßgeblichen Arbeiten (Hopcroft–Kerr, Bläser, Yang, Tsyganov et al., Wang u. a.), deren Axiome, Notizen und Definitionen sowie möglicher Nutzen (Vorlage für ein Spaltenlemma). Datei: `erkundung/formal-papers/auftrag-antigravity.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundfünfzehnter Teil: Restprofile bei m = 15, 16
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-restprofile-15-16.md`** (ChatGPT, Fenster der Restprofile):
+  - Vier von fünf Profilen fallen in jeder Charakteristik (A15, A16, B16 über Innenraum und kubische Unabhängigkeit, D16 über eine Koszul-Kernabrechnung).
+  - Damit eins über Yang bei m = 15 in jeder Charakteristik (Prosa).
+  - Offen: C16 = (4,0,1,0,0,7,3), auch in Charakteristik ≠ 2; Restzweige genau beschrieben.
+- Kontrolle des Chats: Skript ausgeführt, Ausgabe identisch; Ausschlüsse A15/A16 und D16 nachvollzogen. Lesenotiz: `pruefung-restprofile-15-16.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
