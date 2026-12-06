@@ -3306,3 +3306,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertneunundvierzigster Teil: Gegenlesung des linearen Schnitts durch Antigravity
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Antigravity** (Gemini 4 Neon, Reasoning hoch, PR #582, `erkundung/steigung-150-31/quadratisch/antigravity-gegenlesung-ecke.md`): alle fünf Kontrollpunkte zu (N0), (N1) und 1647/340 tragen, ohne Annahme an die Charakteristik.
+  - S-Wertigkeit der ersten Fehler aus der Ableitungsidentität, zusätzlich an bewegten Zerlegungen geprüft.
+  - Die zweite Richtung braucht nur Unabhängigkeit.
+- **Lesenotiz** `pruefung-antigravity-gegenlesung-ecke.md`: beide Skripte zeichengleich nachgelaufen; Hinweis für Lean zur zweiten Richtung.
+- **Auftrag** `erkundung/steigung-150-31/auftrag-lean-1647-340.md`: Claude Code, Lean-Paket 18 mit (N1) und 1647·m ≤ 340·R_K(⟨3,2,m⟩) über jedem Körper.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
