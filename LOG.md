@@ -3464,3 +3464,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertsiebenundfünfzigster Teil: Grenzanalyse der Steigung, Auftrag zum Kern des A₁₀-Piloten
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **ChatGPT, Grenzanalyse** (`erkundung/steigung-150-31/quadratisch/chatgpt-grenzanalyse-steigung.md`):
+  - Alle homogenen Zeilen zusammen ergeben exakt 591/122 über jedem Körper und 606/125 bei 2 ≠ 0; die Methode ist ausgereizt.
+  - Die Rangschranke (9) gäbe 39/8 bei 2 ≠ 0.
+  - Für 4,9 und 5 reicht keine einzelne Nullsetzung.
+  - Weg (c) liefert zwei neue Koszul-Identitäten.
+  - Empfehlung: (b) zuerst bei 2 ≠ 0.
+- **Lesenotiz** `pruefung-chatgpt-grenzanalyse-steigung.md`: beide Skripte zeichengleich nachgelaufen.
+- **Auftrag** `erkundung/char2-allgemein/auftrag-chatgpt-a10-dreipunkt-kern.md`: ChatGPT liest Fables Z1 bis Z7 gegen, formuliert den kombinatorischen Kern des Pilot-Ausschlusses, testet die Dreipunkt-Familie n = 10 bis 14 und versucht einen partitionsfreien Beweis.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
