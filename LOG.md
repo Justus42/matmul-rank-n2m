@@ -2832,3 +2832,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge, vom Chat vorbereitet: Lean-Paket 16 zu C16 und R(⟨3,2,16⟩) ≥ 79 (`auftrag-lean-c16.md`), Gegenlesung von `chatgpt-c16.md` durch Antigravity (`auftrag-gegenlesung-c16.md`).
 - Verbrauch: eine Claude-Code-Sitzung, eine Antigravity-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundsiebzehnter Teil: Restprofile bei m = 9, 10, 11 und Gegenlesung C16
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Gegenlesung von `chatgpt-c16.md`** (Antigravity, Gemini 4 Neon, PR #530, Auftrag `auftrag-gegenlesung-c16.md`): alle Abschnitte tragen.
+- **`erkundung/char2-allgemein/chatgpt-restprofile-9-11.md`** (ChatGPT, Fenster der Restprofile):
+  - Charakteristikfrei fallen C₁₀, D₁₁, F₁₁.
+  - Offen: A₉ (Charakteristik 2, Fall A), A₁₀, A₁₁, E₁₁ in jeder Charakteristik; B₁₀, B₁₁, C₁₁ in Charakteristik 2.
+  - A₉, A₁₀, A₁₁ bilden eine Familie (3,0,0,0,m−8,3,0) mit Diagonalkern höchstens eindimensional in Charakteristik 2.
+- **`erkundung/char2-allgemein/chatgpt-defektterm-150-31.md`** (ChatGPT): 150m + 9 ≤ 31R für m ≥ 10 über jedem Körper.
+- Kontrolle des Chats: Aufzählungsskript ausgeführt, Zählwerte identisch; (11) und die Defektrechnung nachvollzogen. Lesenotiz: `pruefung-restprofile-9-11-c16-gegenlesung.md`.
+- Verbrauch: eine Antigravity-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
