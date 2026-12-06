@@ -1004,6 +1004,110 @@ theorem Yline_square_plane_in_E (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : 
     exact cong_point a1 a2 a3 b1 b2 b3 hcross
   refine ⟨funext fun t => (pt t).1, funext fun t => (pt t).2.1, funext fun t => (pt t).2.2⟩
 
+/-- (A21) in the branch form, §2, `w = 1`, `B = 3`, `R = 0`, characteristic 2: for every
+`0 ≠ h₀ ∈ I` the square plane `⟨h₀, a₁²h₀, a₂²h₀⟩` lies in `E`. The hypotheses `EE = 0`,
+`dim E = 4` and `q_Y ≤ ℓ ≤ 1` are taken from `rank_EE_le`, `finrank_HE_add_bE`, `qY_le_ell`,
+`ell_eq` and the residual list `c16_B3_branch_any`. -/
+theorem c16_Yline_square_plane (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hg : g M = 0) (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3) (hB : bE M = 3)
+    {l : Fin 2 → F} (hgood : GoodDirection M l) (hR : rE M l = 0)
+    {h₀ : V} (hI : h₀ ∈ Isp M) (h0 : h₀ ≠ 0) :
+    psi M ⟨h₀, (inner_mul_mem_H hI).1⟩ = 0 ∧
+      psi M ⟨aVec M 1 * aVec M 1 * h₀, (inner_mul_mem_H hI).2.2.2.1⟩ = 0 ∧
+      psi M ⟨aVec M 2 * aVec M 2 * h₀, (inner_mul_mem_H hI).2.2.2.2.2⟩ = 0 := by
+  have hn' : finrank F (H M) = 7 := by
+    have : n M = (finrank F (H M) : ℤ) := rfl
+    omega
+  have hE := finrank_HE_add_bE M
+  have hEE := rank_EE_le M l hgood
+  have hqY := qY_le_ell hs
+  have hell := ell_eq M hs
+  obtain ⟨l', -, -, -, -, -, hbr⟩ := c16_B3_branch_any hm hs hg hd hn hsv hB
+  have hu : 1 ≤ uDim M ∧ qDim M = 1 := by
+    rcases hbr with h | h
+    · exact ⟨h.2.2.1.ge, h.2.2.2.1⟩
+    · exact ⟨by rw [h.2.1]; omega, h.2.2.1⟩
+  exact Yline_square_plane_in_E hm hs hTwo hn' (by omega) (by omega) (by omega) hI h0
+
+/-- (A2), second line, on `Ω`: `ψ_J(aᵢx) = aᵢψ(x) + uᵢ(x) − cᵢx` for `x, aᵢx ∈ H`. -/
+theorem psi_lift (i : Fin 2) (x : H M) (hx : aVec M i.succ * (x : V) ∈ H M) {t : Fin r}
+    (ht : t ∈ Om M) :
+    psi M ⟨_, hx⟩ t = aVec M i.succ t * psi M x t + uOnH M (direction i) x t -
+      cVec M i.succ t * (x : V) t := by
+  have hP : R328.piNl M (direction i) x = R328.piN M ⟨_, hx⟩ := by
+    change piJ M ⟨_, _⟩ = piJ M ⟨_, _⟩
+    congr 1
+    exact Subtype.ext (show lVec M (direction i) * (x : V) = aVec M i.succ * (x : V) by
+      rw [lVec_direction'])
+  have e1 : psi M ⟨_, hx⟩ t = R328.piN M ⟨_, hx⟩ t + bVec M 0 t * (aVec M i.succ t * (x : V) t) := by
+    change onSet (Om M) (R328.piN M _ + bVec M 0 * _) t = _
+    simp only [onSet_apply, ht, ite_true, Pi.add_apply, Pi.mul_apply]
+    rfl
+  have e2 : psi M x t = R328.piN M x t + bVec M 0 t * (x : V) t := by
+    change onSet (Om M) (R328.piN M x + bVec M 0 * (x : V)) t = _
+    simp only [onSet_apply, ht, ite_true, Pi.add_apply, Pi.mul_apply]
+  rw [e1, e2, uOnH_formula', hP, lVec_direction', cLam_direction']
+  simp only [Pi.add_apply, Pi.sub_apply, Pi.mul_apply]
+  ring
+
+/-- (A22), characteristic 2, on `Ω`: for `h ∈ E` with `uᵢ(h) = 0`, `aᵢh ∈ H` and
+`ψ(aᵢ²h) = 0` one has `ψ(aᵢh) = −cᵢh` and `uᵢ(aᵢh)|_Ω = 0`. -/
+theorem lift_square_Om (hTwo : (2 : F) = 0) (i : Fin 2) (x : H M)
+    (hx : aVec M i.succ * (x : V) ∈ H M)
+    (hxx : aVec M i.succ * (aVec M i.succ * (x : V)) ∈ H M)
+    (hψ : psi M x = 0) (hu : uOnH M (direction i) x = 0)
+    (hψ2 : psi M ⟨_, hxx⟩ = 0) {t : Fin r} (ht : t ∈ Om M) :
+    psi M ⟨_, hx⟩ t = -(cVec M i.succ t * (x : V) t) ∧
+      uOnH M (direction i) ⟨_, hx⟩ t = 0 := by
+  have l1 := psi_lift i x hx ht
+  have l2 := psi_lift (x := ⟨_, hx⟩) i hxx ht
+  rw [hψ, hu] at l1
+  rw [hψ2] at l2
+  simp only [Pi.zero_apply, mul_zero, zero_add, Pi.mul_apply] at l1 l2
+  refine ⟨by rw [l1]; ring, ?_⟩
+  rw [l1] at l2
+  have h2 : (2 : F) * (aVec M i.succ t * (cVec M i.succ t * (x : V) t)) = 0 := by
+    rw [hTwo, zero_mul]
+  linear_combination -l2 + h2
+
+/-- (A22) in the branch form (§2, `w = 1`, `B = 3`, `R = 0`, characteristic 2): for
+`0 ≠ h₀ ∈ I` and each coordinate direction, `ψ(aᵢh₀) = −cᵢh₀` and the first directional error
+`uᵢ(aᵢh₀)` vanishes on `Ω`. The input `uᵢ(h₀) = 0` comes from `EE = 0` (`rank_EE_le`, `R = 0`),
+and `ψ(aᵢ²h₀) = 0` from `c16_Yline_square_plane`. -/
+theorem c16_Yline_lift (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hg : g M = 0) (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3) (hB : bE M = 3)
+    {l : Fin 2 → F} (hgood : GoodDirection M l) (hR : rE M l = 0)
+    {h₀ : V} (hI : h₀ ∈ Isp M) (h0 : h₀ ≠ 0) (i : Fin 2) (hx : aVec M i.succ * h₀ ∈ H M)
+    {t : Fin r} (ht : t ∈ Om M) :
+    psi M ⟨_, hx⟩ t = -(cVec M i.succ t * h₀ t) ∧ uOnH M (direction i) ⟨_, hx⟩ t = 0 := by
+  obtain ⟨q0, -, -, q3, -, q5⟩ := inner_mul_mem_H hI
+  obtain ⟨p0, p1, p2⟩ := c16_Yline_square_plane hm hs hTwo hg hd hn hsv hB hgood hR hI h0
+  have hEE : EE M = ⊥ := by
+    have := rank_EE_le M l hgood
+    rw [hR] at this
+    exact Submodule.finrank_eq_zero.mp (by omega)
+  have hψ : psi M ⟨h₀, q0⟩ = 0 := p0
+  have hu : uOnH M (direction i) ⟨h₀, q0⟩ = 0 := by
+    have hmem : uOnH M (direction i) ⟨h₀, q0⟩ ∈ EE M := by
+      fin_cases i
+      · exact Submodule.mem_sup_left ⟨⟨⟨h₀, q0⟩, hψ⟩, rfl⟩
+      · exact Submodule.mem_sup_right ⟨⟨⟨h₀, q0⟩, hψ⟩, rfl⟩
+    rw [hEE] at hmem
+    exact (Submodule.mem_bot F).mp hmem
+  have hxx : aVec M i.succ * (aVec M i.succ * ((⟨h₀, q0⟩ : H M) : V)) ∈ H M := by
+    fin_cases i
+    · simpa [mul_assoc] using q3
+    · simpa [mul_assoc] using q5
+  have hψ2 : psi M ⟨_, hxx⟩ = 0 := by
+    fin_cases i
+    · have e : (⟨_, hxx⟩ : H M) = ⟨aVec M 1 * aVec M 1 * h₀, q3⟩ :=
+        Subtype.ext (by simp [mul_assoc])
+      rw [e]; exact p1
+    · have e : (⟨_, hxx⟩ : H M) = ⟨aVec M 2 * aVec M 2 * h₀, q5⟩ :=
+        Subtype.ext (by simp [mul_assoc])
+      rw [e]; exact p2
+  exact lift_square_Om hTwo i ⟨h₀, q0⟩ hx hxx hψ hu hψ2 ht
+
 end YLine
 
 end YangBounds.Slope.Brent
