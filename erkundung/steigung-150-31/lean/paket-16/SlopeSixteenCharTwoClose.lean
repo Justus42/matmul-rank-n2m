@@ -461,4 +461,269 @@ theorem triangle_witness (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
 
 end Witness
 
+section DiagSurj
+
+variable {k : Type v} [Field k] {m r : ℕ}
+variable {alg : BilinearAlgorithm k 3 2 m r}
+variable {M : BilinearAlgorithm (RatFunc k) 3 2 m r}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin r → F)
+local notation "H" => S8.f0N
+
+variable (M) in
+/-- The evaluation `W ⊗ P₁ → V`, `(x₀, x₁, x₂) ↦ x₀ + a₁x₁ + a₂x₂`. -/
+def ev3 : (Fin 3 → V) →ₗ[F] V where
+  toFun x := x 0 + aVec M 1 * x 1 + aVec M 2 * x 2
+  map_add' x y := by
+    funext t
+    simp only [Pi.add_apply, Pi.mul_apply]
+    ring
+  map_smul' c x := by
+    funext t
+    simp only [Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul, RingHom.id_apply]
+    ring
+
+theorem ev3_apply (x : Fin 3 → V) : ev3 M x = x 0 + aVec M 1 * x 1 + aVec M 2 * x 2 := rfl
+
+/-- `X³` inside `V³`. -/
+def cube (X : Submodule F V) : Submodule F (Fin 3 → V) := ⨅ i : Fin 3, X.comap (LinearMap.proj i)
+
+theorem mem_cube {X : Submodule F V} {x : Fin 3 → V} : x ∈ cube X ↔ ∀ i, x i ∈ X := by
+  simp only [cube, Submodule.mem_iInf, Submodule.mem_comap, LinearMap.proj_apply]
+
+/-- `(Fin 3 → X) ≃ X³`. -/
+def cubeEquiv (X : Submodule F V) : (Fin 3 → X) ≃ₗ[F] cube X where
+  toFun y := ⟨fun i => y i, mem_cube.mpr fun i => (y i).2⟩
+  invFun x := fun i => ⟨(x : Fin 3 → V) i, mem_cube.mp x.2 i⟩
+  map_add' _ _ := rfl
+  map_smul' _ _ := rfl
+  left_inv _ := rfl
+  right_inv _ := rfl
+
+theorem finrank_cube (X : Submodule F V) : finrank F (cube X) = 3 * finrank F X := by
+  rw [← (cubeEquiv X).finrank_eq, Module.finrank_pi_fintype]
+  simp
+
+theorem subP1_le_map_cube (X : Submodule F V) : subP1 M X ≤ (cube X).map (ev3 M) := by
+  refine sup_le (sup_le ?_ ?_) ?_
+  · intro x hx
+    refine ⟨![x, 0, 0], mem_cube.mpr fun i => ?_, by simp [ev3_apply]⟩
+    fin_cases i <;> simp [hx]
+  · rintro _ ⟨x, hx, rfl⟩
+    refine ⟨![0, x, 0], mem_cube.mpr fun i => ?_, by simp [ev3_apply]⟩
+    fin_cases i <;> simp
+    exact hx
+  · rintro _ ⟨x, hx, rfl⟩
+    refine ⟨![0, 0, x], mem_cube.mpr fun i => ?_, by simp [ev3_apply]⟩
+    fin_cases i <;> simp
+    exact hx
+
+/-- The linear syzygies of `X`: `dim Syz(X) + dim XP₁ ≤ 3·dim X`. -/
+theorem syz_bound (X : Submodule F V) :
+    finrank F ↥(cube X ⊓ LinearMap.ker (ev3 M)) + finrank F (subP1 M X) ≤ 3 * finrank F X := by
+  have h := finrank_inf_ker_add (cube X) (ev3 M)
+  have h2 := Submodule.finrank_mono (subP1_le_map_cube (M := M) X)
+  rw [finrank_cube] at h
+  omega
+
+/-- `dim W = 3`, `dim H = 7`: `W` has at least two linear syzygies, because `WP₁ ⊆ H`. -/
+theorem two_le_syz (hn : finrank F (H M) = 7) (hW : finrank F (V0 M) = 3) :
+    2 ≤ finrank F ↥(cube (V0 M) ⊓ LinearMap.ker (ev3 M)) := by
+  have h := finrank_inf_ker_add (cube (V0 M)) (ev3 M)
+  have hle : (cube (V0 M)).map (ev3 M) ≤ H M := by
+    rintro _ ⟨x, hx, rfl⟩
+    have hx' := mem_cube.mp hx
+    have h0 := (mem_V0_iff.mp (hx' 0)).1
+    have h1 := (mem_V0_iff.mp (hx' 1)).2.1
+    have h2 := (mem_V0_iff.mp (hx' 2)).2.2
+    rw [ev3_apply]
+    exact add_mem (add_mem h0 h1) h2
+  have h2 := Submodule.finrank_mono hle
+  rw [finrank_cube, hW] at h
+  omega
+
+variable (M) in
+/-- The `w` with `a₁a₂w` in the diagonal image `H + a₁²H + a₂²H`. -/
+def midSet : Submodule F V :=
+  (LinearMap.range (diagEval M)).comap (LinearMap.mulLeft F (aVec M 1 * aVec M 2))
+
+theorem diag_mem0 {v : V} (hv : v ∈ H M) : v ∈ LinearMap.range (diagEval M) :=
+  ⟨![⟨v, hv⟩, 0, 0], by simp [diagEval_apply]⟩
+
+theorem diag_mem1 {v : V} (hv : v ∈ H M) :
+    aVec M 1 * aVec M 1 * v ∈ LinearMap.range (diagEval M) :=
+  ⟨![0, ⟨v, hv⟩, 0], by simp [diagEval_apply]⟩
+
+theorem diag_mem2 {v : V} (hv : v ∈ H M) :
+    aVec M 2 * aVec M 2 * v ∈ LinearMap.range (diagEval M) :=
+  ⟨![0, 0, ⟨v, hv⟩], by simp [diagEval_apply]⟩
+
+/-- (A10), first step: the coefficients of a linear syzygy of `W` lie in `midSet`. Multiply
+`x₀ + a₁x₁ + a₂x₂ = 0` by `a₁a₂`, `a₂` and `a₁`. -/
+theorem syz_mem_midSet {x : Fin 3 → V} (hx : x ∈ cube (V0 M) ⊓ LinearMap.ker (ev3 M))
+    (i : Fin 3) : x i ∈ midSet M := by
+  obtain ⟨hc, hk⟩ := Submodule.mem_inf.mp hx
+  have hc' := mem_cube.mp hc
+  rw [LinearMap.mem_ker, ev3_apply] at hk
+  have hV (j : Fin 3) := mem_V0_iff.mp (hc' j)
+  change aVec M 1 * aVec M 2 * x i ∈ LinearMap.range (diagEval M)
+  fin_cases i
+  · have e : aVec M 1 * aVec M 2 * x 0 =
+        aVec M 1 * aVec M 1 * (-(aVec M 2 * x 1)) + aVec M 2 * aVec M 2 * (-(aVec M 1 * x 2)) := by
+      have : x 0 = -(aVec M 1 * x 1 + aVec M 2 * x 2) := eq_neg_of_add_eq_zero_left (by
+        rw [← hk]; ring)
+      rw [this]; ring
+    simp only [Fin.zero_eta]
+    rw [e]
+    exact add_mem (diag_mem1 (neg_mem (hV 1).2.2)) (diag_mem2 (neg_mem (hV 2).2.1))
+  · have e : aVec M 1 * aVec M 2 * x 1 = -(aVec M 2 * x 0) + aVec M 2 * aVec M 2 * (-(x 2)) := by
+      have : aVec M 2 * (x 0 + aVec M 1 * x 1 + aVec M 2 * x 2) = 0 := by rw [hk, mul_zero]
+      linear_combination this
+    simp only [Fin.mk_one]
+    rw [e]
+    exact add_mem (diag_mem0 (neg_mem (hV 0).2.2)) (diag_mem2 (neg_mem (hV 2).1))
+  · have e : aVec M 1 * aVec M 2 * x 2 = -(aVec M 1 * x 0) + aVec M 1 * aVec M 1 * (-(x 1)) := by
+      have : aVec M 1 * (x 0 + aVec M 1 * x 1 + aVec M 2 * x 2) = 0 := by rw [hk, mul_zero]
+      linear_combination this
+    simp only [Fin.reduceFinMk]
+    rw [e]
+    exact add_mem (diag_mem0 (neg_mem (hV 0).2.1)) (diag_mem1 (neg_mem (hV 1).1))
+
+/-- (A10), second step: the syzygy coefficients span `W`, so `a₁a₂W` lies in the diagonal
+image. A proper subspace `X ⊊ W` carries at most one linear syzygy by the growth bounds of
+degree one and two (`degree_one_growth`, `degree_two_growth`), but `W` has two. -/
+theorem V0_le_midSet (hm : Moves alg M) (hn : finrank F (H M) = 7)
+    (hW : finrank F (V0 M) = 3) : V0 M ≤ midSet M := by
+  set X := V0 M ⊓ midSet M with hX
+  by_contra hne
+  have hlt : X < V0 M := lt_of_le_of_ne inf_le_left (fun h => hne (h ▸ inf_le_right))
+  have hXd := Submodule.finrank_lt_finrank_of_lt hlt
+  rw [hW] at hXd
+  have hsyz : cube (V0 M) ⊓ LinearMap.ker (ev3 M) ≤ cube X ⊓ LinearMap.ker (ev3 M) := by
+    intro x hx
+    refine Submodule.mem_inf.mpr ⟨mem_cube.mpr fun i => ?_, (Submodule.mem_inf.mp hx).2⟩
+    exact Submodule.mem_inf.mpr ⟨mem_cube.mp (Submodule.mem_inf.mp hx).1 i, syz_mem_midSet hx i⟩
+  have h1 := Submodule.finrank_mono hsyz
+  have h2 := two_le_syz hn hW
+  have hb := syz_bound (M := M) X
+  have hXH : X ≤ H M := inf_le_left.trans (inf_le_left.trans inf_le_left)
+  rcases Nat.lt_or_ge (finrank F X) 2 with hlt2 | hge
+  · rcases Nat.eq_zero_or_pos (finrank F X) with h0 | hpos
+    · omega
+    · have hne0 : X ≠ ⊥ := fun h => by rw [h, finrank_bot] at hpos; omega
+      have hg := degree_one_growth hm X (hXH.trans (famV0_f0N_le_J M)) hne0
+      omega
+  · have hg := degree_two_growth hm X hXH hge
+    omega
+
+/-- (A10): if `H = WP₁`, the diagonal image `H + a₁²H + a₂²H` is all of `HP₂`. -/
+theorem HP2_le_diag (hm : Moves alg M) (hn : finrank F (H M) = 7)
+    (hW : finrank F (V0 M) = 3) (hWH : H M ≤ subP1 M (V0 M)) :
+    HP2 M ≤ LinearMap.range (diagEval M) := by
+  set R := LinearMap.range (diagEval M)
+  have hC := V0_le_midSet hm hn hW
+  have hmid {w : V} (hw : w ∈ V0 M) : aVec M 1 * aVec M 2 * w ∈ R := hC hw
+  let Tsub : Submodule F V := R ⊓ R.comap (LinearMap.mulLeft F (aVec M 1)) ⊓
+    R.comap (LinearMap.mulLeft F (aVec M 2)) ⊓
+    R.comap (LinearMap.mulLeft F (aVec M 1 * aVec M 1)) ⊓
+    R.comap (LinearMap.mulLeft F (aVec M 1 * aVec M 2)) ⊓
+    R.comap (LinearMap.mulLeft F (aVec M 2 * aVec M 2))
+  have hT {v : V} (h0 : v ∈ R) (h1 : aVec M 1 * v ∈ R) (h2 : aVec M 2 * v ∈ R)
+      (h3 : aVec M 1 * aVec M 1 * v ∈ R) (h4 : aVec M 1 * aVec M 2 * v ∈ R)
+      (h5 : aVec M 2 * aVec M 2 * v ∈ R) : v ∈ Tsub :=
+    ⟨⟨⟨⟨⟨h0, h1⟩, h2⟩, h3⟩, h4⟩, h5⟩
+  have hsub : subP1 M (V0 M) ≤ Tsub := by
+    refine sup_le (sup_le ?_ ?_) ?_
+    · intro w hw
+      obtain ⟨hw0, hw1, hw2⟩ := mem_V0_iff.mp hw
+      exact hT (diag_mem0 hw0) (diag_mem0 hw1) (diag_mem0 hw2) (diag_mem1 hw0) (hmid hw)
+        (diag_mem2 hw0)
+    · rintro _ ⟨w, hw, rfl⟩
+      obtain ⟨hw0, hw1, hw2⟩ := mem_V0_iff.mp hw
+      simp only [LinearMap.mulLeft_apply]
+      refine hT (diag_mem0 hw1) ?_ ?_ ?_ ?_ (diag_mem2 hw1)
+      · rw [← mul_assoc]; exact diag_mem1 hw0
+      · have : aVec M 2 * (aVec M 1 * w) = aVec M 1 * aVec M 2 * w := by ring
+        rw [this]; exact hmid hw
+      · exact diag_mem1 hw1
+      · have : aVec M 1 * aVec M 2 * (aVec M 1 * w) = aVec M 1 * aVec M 1 * (aVec M 2 * w) := by
+          ring
+        rw [this]; exact diag_mem1 hw2
+    · rintro _ ⟨w, hw, rfl⟩
+      obtain ⟨hw0, hw1, hw2⟩ := mem_V0_iff.mp hw
+      simp only [LinearMap.mulLeft_apply]
+      refine hT (diag_mem0 hw2) ?_ ?_ (diag_mem1 hw2) ?_
+        (diag_mem2 hw2)
+      · rw [← mul_assoc]; exact hmid hw
+      · rw [← mul_assoc]; exact diag_mem2 hw0
+      · have : aVec M 1 * aVec M 2 * (aVec M 2 * w) = aVec M 2 * aVec M 2 * (aVec M 1 * w) := by
+          ring
+        rw [this]; exact diag_mem2 hw1
+  rintro _ ⟨x, rfl⟩
+  rw [quadraticEval_H_apply]
+  have hx (b : Fin 6) : (x b : V) ∈ Tsub := hsub (hWH (x b).2)
+  have m := fun b => Submodule.mem_inf.mp (Submodule.mem_inf.mp (Submodule.mem_inf.mp
+    (Submodule.mem_inf.mp (Submodule.mem_inf.mp (hx b)).1).1).1).1
+  refine add_mem (add_mem (add_mem (add_mem (add_mem ?_ ?_) ?_) ?_) ?_) ?_
+  · exact (m 0).1
+  · exact (m 1).2
+  · exact (Submodule.mem_inf.mp (Submodule.mem_inf.mp (Submodule.mem_inf.mp
+      (Submodule.mem_inf.mp (hx 2)).1).1).1).2
+  · exact (Submodule.mem_inf.mp (Submodule.mem_inf.mp (Submodule.mem_inf.mp (hx 3)).1).1).2
+  · exact (Submodule.mem_inf.mp (Submodule.mem_inf.mp (hx 4)).1).2
+  · exact (Submodule.mem_inf.mp (hx 5)).2
+
+/-- (A10) in dimension form: `dim D_H + dim HP₂ ≤ 3n`. -/
+theorem finrank_DH_add_HP2_le (hm : Moves alg M) (hn : finrank F (H M) = 7)
+    (hW : finrank F (V0 M) = 3) (hWH : H M ≤ subP1 M (V0 M)) :
+    finrank F (DH M) + finrank F (HP2 M) ≤ 21 := by
+  have h := finrank_inf_ker_add (⊤ : Submodule F (Fin 3 → H M)) (diagEval M)
+  rw [Submodule.map_top, top_inf_eq, finrank_top, Module.finrank_pi_fintype] at h
+  simp only [hn, Finset.sum_const, Finset.card_univ, Fintype.card_fin, smul_eq_mul] at h
+  have h2 := Submodule.finrank_mono (HP2_le_diag hm hn hW hWH)
+  change finrank F (LinearMap.range (diagEval M)) + finrank F (DH M) = 21 at h
+  omega
+
+/-- `6·dim E ≤ dim HP₂ + dim K₂(E)` (the second form of (16) before the kernel count). -/
+theorem six_E_le (M : BilinearAlgorithm F 3 2 m r) :
+    6 * finrank F (HE M) ≤ finrank F (HP2 M) + finrank F (K2E M) := by
+  have hrn := finrank_inf_ker_add (Epow M) (quadraticEval M (H M).subtype)
+  have hr := Submodule.finrank_mono
+    (show (Epow M).map (quadraticEval M (H M).subtype) ≤ HP2 M from LinearMap.map_le_range)
+  change _ + finrank F (K2E M) = _ at hrn
+  have hP := finrank_Epow M
+  omega
+
+/-- §1.2, `w = 0`, `R = 0` (both `ν`-branches), characteristic 2, **under the presentation
+`H ⊆ WP₁`** of §1.1: a good direction with `R = 0` is impossible. With `EE = 0` and
+`q_Y ≤ ℓ ≤ 1` the witness gives `24 ≤ dim HP₂ + 1 + dim D_H`, and (A10) gives
+`dim D_H + dim HP₂ ≤ 21`. -/
+theorem c16_w0_R0_false_of_WP1 (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hg : g M = 0) (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3) (hB : bE M = 3)
+    (hWH : H M ≤ subP1 M (V0 M)) {l : Fin 2 → F} (hgood : GoodDirection M l)
+    (hR : rE M l = 0) : False := by
+  have hn' : finrank F (H M) = 7 := by
+    have : n M = (finrank F (H M) : ℤ) := rfl
+    omega
+  have hs' : finrank F (V0 M) = 3 := by
+    have : s M = (finrank F (V0 M) : ℤ) := rfl
+    omega
+  have hE := finrank_HE_add_bE M
+  have h6 := six_E_le M
+  have hw := triangle_witness hm hs hTwo
+  have hEE := rank_EE_le M l hgood
+  have hDE := Submodule.finrank_mono (DE_le_DH (M := M))
+  have hDH := finrank_DH_add_HP2_le hm hn' hs' hWH
+  have hqY := qY_le_ell hs
+  have hell := ell_eq M hs
+  obtain ⟨l', -, -, -, -, -, hbr⟩ := c16_B3_branch_any hm hs hg hd hn hsv hB
+  have hu : 1 ≤ uDim M ∧ qDim M = 1 := by
+    rcases hbr with h | h
+    · exact ⟨h.2.2.1.ge, h.2.2.2.1⟩
+    · exact ⟨by rw [h.2.1]; omega, h.2.2.1⟩
+  omega
+
+end DiagSurj
+
 end YangBounds.Slope.Brent
