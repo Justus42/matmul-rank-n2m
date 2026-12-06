@@ -347,6 +347,35 @@ end Moving
 
 end YangBounds.Slope.Brent
 
+namespace YangBounds
+
+open Slope Slope.Brent K327 Module
+
+universe u
+
+/-- Step 5: every algorithm for `⟨3,2,m⟩` over any field has length `r` with `402 m ≤ 83 r`. -/
+theorem slope_402_83_algorithm_length (K : Type u) [Field K] {m r : ℕ}
+    (alg : BilinearAlgorithm K 3 2 m r) : 402 * m ≤ 83 * r := by
+  classical
+  let : Infinite (RatFunc K) := infinite_ratFunc K
+  let base := alg.baseChange (RatFunc K)
+  let r' := (Finset.univ.filter fun i => base.alpha i ≠ 0).card
+  let trimmed : BilinearAlgorithm (RatFunc K) 3 2 m r' := YangN3Teil2.removeZeroAlpha base
+  have htrimmed : ∀ i, trimmed.alpha i ≠ 0 := YangN3Teil2.removeZeroAlpha_alpha_ne_zero base
+  have hUpper : r' ≤ r := YangN3Teil2.removeZeroAlpha_length_le base
+  obtain ⟨scaled, hs, -, -⟩ := Fam.frame_gen trimmed htrimmed
+  obtain ⟨M, hsM, hMoves⟩ := exists_moving_frame scaled hs
+  have h := slope_402_83_moving hMoves hsM
+  omega
+
+/-- Main theorem: `402 m ≤ 83 R_K(⟨3,2,m⟩)` over every field. -/
+theorem lower_bound_slope_402_83 (K : Type u) [Field K] (m : ℕ) :
+    402 * m ≤ 83 * YangBounds.tensorRank K 3 2 m := by
+  obtain ⟨alg⟩ := tensorRank_attained (K := K) (n := 3) (l := 2) (m := m)
+  exact slope_402_83_algorithm_length K alg
+
+end YangBounds
+
 open YangBounds.Slope.Brent in
 #print axioms finrank_CT
 open YangBounds.Slope.Brent in
@@ -363,3 +392,5 @@ open YangBounds.Slope.Brent in
 #print axioms weighted_C1
 open YangBounds.Slope.Brent in
 #print axioms slope_402_83_moving
+#print axioms YangBounds.slope_402_83_algorithm_length
+#print axioms YangBounds.lower_bound_slope_402_83
