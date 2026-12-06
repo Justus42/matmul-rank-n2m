@@ -607,6 +607,126 @@ theorem N0_moving (hm : Moves alg M) (hs : Scaled M) (l : Fin 2 → F) (hl : l 0
   unfold dS uS at *
   omega
 
+
+/-- (N1), with `d` in place of `d_Ω` (`d_Ω ≤ d`): `2s + B + 3R ≤ 3g + 4u_S + 3d + 3q + 3ν`. -/
+theorem N1_moving (hm : Moves alg M) (hs : Scaled M) (l : Fin 2 → F) (hl : l 0 = 1)
+    (hgood : GoodDirection M l) :
+    2 * s M + bE M + 3 * rE M l ≤ 3 * g M + 4 * uS M + 3 * d M + 3 * qOm M + 3 * nu M l := by
+  have h0 := N0_moving hm hs l hl hgood
+  have hR := rE_le_aS hm hs l
+  have h1 := dS_le M hs
+  have h3 := uU_le M hs
+  unfold s
+  omega
+
+/-- The row `u + ν ≤ g + d + q` (§1, `ν ≤ ℓ₀`, with `d` in place of `d_Ω`). -/
+theorem uU_add_nu_le (hm : Moves alg M) (hs : Scaled M) (l : Fin 2 → F) :
+    (uU M : ℤ) + nu M l ≤ g M + d M + qOm M := by
+  have h1 := le_dS hm hs l
+  have h2 := dS_le M hs
+  have h3 := uU_le M hs
+  omega
+
+/-- The row `u_S ≤ d + q` (§1), in the stronger form `u_S + ν ≤ d + q`. -/
+theorem uS_add_nu_le (hm : Moves alg M) (hs : Scaled M) (l : Fin 2 → F) :
+    (uS M : ℤ) + nu M l ≤ d M + qOm M := by
+  have h1 := le_dS hm hs l
+  have h2 := dS_le M hs
+  omega
+
+/-- The row `u_S ≤ u`. -/
+theorem uS_le_uU : uS M ≤ uU M :=
+  Submodule.finrank_mono inf_le_right
+
+/-- The row `q ≤ g + d`. -/
+theorem qOm_le (hs : Scaled M) : (qOm M : ℤ) ≤ g M + d M := by
+  let : Infinite F := infinite_ratFunc k
+  exact omega_projection_bound M hs
+
+/-- (N2), from the certificate (23): `15m + 28v + 131e + 53h* + 13R ≤ 68x`. -/
+theorem weighted_N2 (hm : Moves alg M) (hs : Scaled M) (l : Fin 2 → F) (hl : l 0 = 1)
+    (hgood : GoodDirection M l) :
+    15 * (m : ℤ) + 28 * v M + 131 * e M + 53 * hStar M + 13 * rE M l ≤ 68 * x M := by
+  have hN1 := N1_moving hm hs l hl hgood
+  have hell := uU_add_nu_le hm hs l
+  have husq := uS_add_nu_le hm hs l
+  have husu : (uS M : ℤ) ≤ uU M := by exact_mod_cast uS_le_uU
+  have hq := qOm_le hs
+  have h43 := s_le_R43 M hs l hgood
+  have hκ := kappa_add_two_T_le M hs
+  have hsB := finrank_V0_le_T_add_bE M
+  have hEE := rank_EE_le M l hgood
+  have hQ := bE_add_rE_le_nu hm hs l hgood.1
+  obtain ⟨hDIM1, hDIM2⟩ := slope_dimension_identities M hs
+  unfold s at *
+  omega
+
+/-- The slope 1647/340 in the moving frame, without an assumption on the characteristic. -/
+theorem slope_1647_340_moving (hm : Moves alg M) (hs : Scaled M) :
+    1647 * (m : ℤ) ≤ 340 * (r : ℤ) := by
+  let : Infinite F := infinite_ratFunc k
+  obtain ⟨t, hgood⟩ := exists_good_direction M (k := F) hs
+  have hN2 := weighted_N2 hm hs _ (by simp) hgood
+  obtain ⟨hv, hg, hd, he, hh⟩ := koszul_defects_nonneg M hs
+  have hx : x M = 5 * (r : ℤ) - 24 * (m : ℤ) := rfl
+  omega
+
 end Moving
 
 end YangBounds.Slope.Brent
+
+namespace YangBounds
+
+open Slope Slope.Brent K327 Module
+
+universe u
+
+/-- Every algorithm for `⟨3,2,m⟩` over any field has length `r` with `1647 m ≤ 340 r`. -/
+theorem slope_1647_340_algorithm_length (K : Type u) [Field K] {m r : ℕ}
+    (alg : BilinearAlgorithm K 3 2 m r) : 1647 * m ≤ 340 * r := by
+  classical
+  let : Infinite (RatFunc K) := infinite_ratFunc K
+  let base := alg.baseChange (RatFunc K)
+  let r' := (Finset.univ.filter fun i => base.alpha i ≠ 0).card
+  let trimmed : BilinearAlgorithm (RatFunc K) 3 2 m r' := YangN3Teil2.removeZeroAlpha base
+  have htrimmed : ∀ i, trimmed.alpha i ≠ 0 := YangN3Teil2.removeZeroAlpha_alpha_ne_zero base
+  have hUpper : r' ≤ r := YangN3Teil2.removeZeroAlpha_length_le base
+  obtain ⟨scaled, hs, -, -⟩ := Fam.frame_gen trimmed htrimmed
+  obtain ⟨M, hsM, hMoves⟩ := exists_moving_frame scaled hs
+  have h := slope_1647_340_moving hMoves hsM
+  omega
+
+/-- Main theorem: `1647 m ≤ 340 R_K(⟨3,2,m⟩)` over every field. -/
+theorem lower_bound_slope_1647_340 (K : Type u) [Field K] (m : ℕ) :
+    1647 * m ≤ 340 * YangBounds.tensorRank K 3 2 m := by
+  obtain ⟨alg⟩ := tensorRank_attained (K := K) (n := 3) (l := 2) (m := m)
+  exact slope_1647_340_algorithm_length K alg
+
+end YangBounds
+
+open YangBounds.Slope.Brent in
+#print axioms mixed_identity
+open YangBounds.Slope.Brent in
+#print axioms brentU_mix_eq
+open YangBounds.Slope.Brent in
+#print axioms finrank_Mcal_add_aS
+open YangBounds.Slope.Brent in
+#print axioms dS_le
+open YangBounds.Slope.Brent in
+#print axioms uU_le
+open YangBounds.Slope.Brent in
+#print axioms rE_le_aS
+open YangBounds.Slope.Brent in
+#print axioms le_dS
+open YangBounds.Slope.Brent in
+#print axioms c2_mem_Xcal
+open YangBounds.Slope.Brent in
+#print axioms N0_moving
+open YangBounds.Slope.Brent in
+#print axioms N1_moving
+open YangBounds.Slope.Brent in
+#print axioms weighted_N2
+open YangBounds.Slope.Brent in
+#print axioms slope_1647_340_moving
+#print axioms YangBounds.slope_1647_340_algorithm_length
+#print axioms YangBounds.lower_bound_slope_1647_340
