@@ -1,0 +1,5 @@
+GF(2^2) lift(14) bad: 0 | triangle(8) bad: 0 | diag psi bad: 0 | kerG char2 bad: 0 | diag n^[2] bad: 0
+GF(2^4) lift(14) bad: 0 | triangle(8) bad: 0 | diag psi bad: 0 | kerG char2 bad: 0 | diag n^[2] bad: 0
+GF(2^8) lift(14) bad: 0 | triangle(8) bad: 0 | diag psi bad: 0 | kerG char2 bad: 0 | diag n^[2] bad: 0
+GF(7) lift(14) bad: 0 | triangle(8) bad: 0 | diag psi bad: 0
+GF(7): char-2 kernel shape gives G != 0 in 1989 of 2000 trials

@@ -1,0 +1,114 @@
+== S0  2!=0: chain + Q21 (delta=0)
+   x*/m = 6/25   slope = 606/125 = 4.8480000
+   vertex (per m): {'d': Fraction(3, 25), 's': Fraction(72, 125), 'n': Fraction(72, 125), 'x': Fraction(6, 25), 'B': Fraction(21, 50), 'R': Fraction(3, 50), 'eps': Fraction(6, 25), 'sig': Fraction(6, 25), 't': Fraction(39, 250), 'EE': Fraction(3, 25)}
+   dual multipliers (x >= value certified):
+      9/25  * [s<=t+B]
+      6/25  * [EE<=2R]
+      12/25  * [B+R<=eps+sig]
+      12/25  * [eps<=g+2d]
+      12/25  * [nu+sig<=g+2d]
+      9/25  * [t<=n-B]
+      2/25  * [Q18+Q12+Q20 with delta]
+      2/25  * [delta=0 (2!=0)]
+      9/25  * [DIM1]
+      2/25  * [DIM2]
+      1/25  * [n=s+v]
+== S1  any char: Paket-14 chain only
+   x*/m = 6/31   slope = 150/31 = 4.8387097
+   vertex (per m): {'d': Fraction(3, 31), 's': Fraction(18, 31), 'n': Fraction(18, 31), 'x': Fraction(6, 31), 'B': Fraction(12, 31), 'eps': Fraction(6, 31), 'sig': Fraction(6, 31), 't': Fraction(6, 31)}
+   dual multipliers (x >= value certified):
+      25/31  * [s<=t+B]
+      5/31  * [2t<=B+2nu]
+      15/31  * [B+R<=eps+sig]
+      15/31  * [eps<=g+2d]
+      15/31  * [nu+sig<=g+2d]
+      15/31  * [t<=n-B]
+      15/31  * [DIM1]
+      2/31  * [DIM2]
+      -15/31  * [n=s+v]
+== S2  char 2: chain + Q18 with delta<=min(h+v+2B,h+v+B+t)
+   x*/m = 6/31   slope = 150/31 = 4.8387097
+   vertex (per m): {'d': Fraction(3, 31), 's': Fraction(18, 31), 'n': Fraction(18, 31), 'x': Fraction(6, 31), 'B': Fraction(12, 31), 'eps': Fraction(6, 31), 'sig': Fraction(6, 31), 't': Fraction(6, 31), 'dl': Fraction(18, 31)}
+   dual multipliers (x >= value certified):
+      10/31  * [s<=t+B]
+      15/62  * [EE<=2R]
+      15/31  * [B+R<=eps+sig]
+      15/31  * [eps<=g+2d]
+      15/31  * [nu+sig<=g+2d]
+      25/62  * [t<=n-B]
+      5/62  * [Q18+Q12+Q20 with delta]
+      5/62  * [delta<=h+v+B+t]
+      15/31  * [DIM1]
+      2/31  * [DIM2]
+== S3  char 2: chain + Q18 with delta<=h+v+B (t-part assumed 0)
+   x*/m = 6/29   slope = 702/145 = 4.8413793
+   vertex (per m): {'d': Fraction(3, 29), 's': Fraction(84, 145), 'n': Fraction(84, 145), 'x': Fraction(6, 29), 'B': Fraction(12, 29), 'eps': Fraction(6, 29), 'sig': Fraction(6, 29), 't': Fraction(24, 145), 'dl': Fraction(12, 29)}
+   dual multipliers (x >= value certified):
+      11/29  * [s<=t+B]
+      6/29  * [EE<=2R]
+      14/29  * [B+R<=eps+sig]
+      14/29  * [eps<=g+2d]
+      14/29  * [nu+sig<=g+2d]
+      11/29  * [t<=n-B]
+      2/29  * [Q18+Q12+Q20 with delta]
+      2/29  * [delta<=h+v+B (only if t-part vanishes)]
+      13/29  * [DIM1]
+      2/29  * [DIM2]
+      -1/29  * [n=s+v]
+== S4  any char: chain + R43
+   x*/m = 18/83   slope = 402/83 = 4.8433735
+   vertex (per m): {'d': Fraction(9, 83), 's': Fraction(48, 83), 'n': Fraction(48, 83), 'x': Fraction(18, 83), 'B': Fraction(36, 83), 'eps': Fraction(18, 83), 'sig': Fraction(18, 83), 't': Fraction(12, 83)}
+   dual multipliers (x >= value certified):
+      60/83  * [s<=t+B]
+      15/83  * [EE<=2R]
+      40/83  * [B+R<=eps+sig]
+      40/83  * [eps<=g+2d]
+      40/83  * [nu+sig<=g+2d]
+      35/83  * [t<=n-B]
+      5/83  * [R43a: s<=3B+3EE-5t+4nu]
+      35/83  * [DIM1]
+      6/83  * [DIM2]
+      -35/83  * [n=s+v]
+== S5  char 2: chain + R43 + Q18 delta<=min(h+v+2B,h+v+B+t)
+   x*/m = 18/83   slope = 402/83 = 4.8433735
+   vertex (per m): {'d': Fraction(9, 83), 's': Fraction(48, 83), 'n': Fraction(48, 83), 'x': Fraction(18, 83), 'B': Fraction(36, 83), 'eps': Fraction(18, 83), 'sig': Fraction(18, 83), 't': Fraction(12, 83), 'dl': Fraction(48, 83)}
+   dual multipliers (x >= value certified):
+      60/83  * [s<=t+B]
+      15/83  * [EE<=2R]
+      40/83  * [B+R<=eps+sig]
+      40/83  * [eps<=g+2d]
+      40/83  * [nu+sig<=g+2d]
+      35/83  * [t<=n-B]
+      5/83  * [R43a: s<=3B+3EE-5t+4nu]
+      35/83  * [DIM1]
+      6/83  * [DIM2]
+      -35/83  * [n=s+v]
+== S6  2!=0: chain + R43 + Q21
+   x*/m = 6/25   slope = 606/125 = 4.8480000
+   vertex (per m): {'d': Fraction(3, 25), 's': Fraction(72, 125), 'n': Fraction(72, 125), 'x': Fraction(6, 25), 'B': Fraction(21, 50), 'R': Fraction(3, 50), 'eps': Fraction(6, 25), 'sig': Fraction(6, 25), 't': Fraction(39, 250), 'EE': Fraction(3, 25)}
+   dual multipliers (x >= value certified):
+      9/25  * [s<=t+B]
+      6/25  * [EE<=2R]
+      12/25  * [B+R<=eps+sig]
+      12/25  * [eps<=g+2d]
+      12/25  * [nu+sig<=g+2d]
+      9/25  * [t<=n-B]
+      2/25  * [Q18+Q12+Q20 with delta]
+      2/25  * [delta=0 (2!=0)]
+      9/25  * [DIM1]
+      2/25  * [DIM2]
+      1/25  * [n=s+v]
+== S7  char 2: chain + R43 + Q18 delta<=h+v+B (t-part assumed 0)
+   x*/m = 18/83   slope = 402/83 = 4.8433735
+   vertex (per m): {'d': Fraction(9, 83), 's': Fraction(48, 83), 'n': Fraction(48, 83), 'x': Fraction(18, 83), 'B': Fraction(36, 83), 'eps': Fraction(18, 83), 'sig': Fraction(18, 83), 't': Fraction(12, 83), 'dl': Fraction(36, 83)}
+   dual multipliers (x >= value certified):
+      60/83  * [s<=t+B]
+      15/83  * [EE<=2R]
+      40/83  * [B+R<=eps+sig]
+      40/83  * [eps<=g+2d]
+      40/83  * [nu+sig<=g+2d]
+      35/83  * [t<=n-B]
+      5/83  * [R43a: s<=3B+3EE-5t+4nu]
+      35/83  * [DIM1]
+      6/83  * [DIM2]
+      -35/83  * [n=s+v]
