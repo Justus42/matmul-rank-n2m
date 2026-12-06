@@ -1328,3 +1328,88 @@ mathnet.ru gehört nicht zu den Pflichtquellen und wurde nicht abgefragt.
 ### Einschränkungen
 
 Keine Vollständigkeit garantiert. ECCC nicht gesichtet. Von Zenodo und MathOverflow nur die neuesten Treffer je Anfrage gesichtet. Palomar nur, was die Schnittstelle zum Stand `revision` 1703 liefert. Die cs.CC-Liste für Dienstag, 01.12.2026, war zur Zeit der Wache nicht erschienen und ist nicht gesichtet. Zwischen S11-LW und dieser Wache liegen nur gut sieben Stunden.
+
+## 06.12.2026 (zu Beginn von Stufe 13)
+
+Auftrag S13-R1-C (Rolle Literaturwächter), Runde 1 der Stufe 13, Tor-Punkt 5. Zeiten aus den Git-Zeitstempeln der Commits auf dem Zweig `claude/project-thread-mhzh8l` (Ausgangspunkt `8c51d69`, Protokoll 0.15). Das wörtliche Suchprotokoll steht in diesem Eintrag. Keine Subagenten, keine Fremdmodell-Anfrage. Nur lesende GET-Abfragen mit curl und git über den Proxy der Umgebung, ohne gesetzten User-Agent (keine geänderte Browser-Kennung, auch nicht bei ECCC oder mathnet.ru). Kein Formular, keine Anmeldung, keine Einreichung, kein Kontakt nach außen.
+
+Stichtag ist der letzte Eintrag dieser Datei (S12-LW, 30.11.2026, Abfragen von 15:49 bis 15:53 UTC). Vergleichsstand von dort: arXiv:2609.14393 v3 (12.10.2026), arXiv:2609.22054 v1 (18.09.2026), fallnlove/mm325_proof `759cf4a8`, openai/math `3344da59`, dronperminov/FastMatrixMultiplication `2cf5f1dd`, wcgbg/tensor-rank-lower-bound `9db3d215`, mkauers/matrix-multiplication `12c26b29`, solven-eu/matmulcatalog `b6dcdcfe`, cs.CC-Tagesliste vom 30.11.2026, FMM-Lille Haupttabelle `Last-Modified` 30.11.2026 07:38:35 GMT mit 3487678 Byte, Register Palomar 1815 Einträge, `revision` 1703.
+
+Zusatzfrage aus Stufe 13 (Protokoll Abschnitt 3, Tor-Punkt 5): Ist für ⟨3,2,m⟩ oder ⟨n,2,m⟩ eine untere Schranke für den Rang bekannt, deren Steigung in m über 24/5 liegt? Nennt eine fremde Arbeit eine Steigung von mindestens 402/83 (≈ 4,8434), gilt Abbruchregel 3. Vorarbeit ohne Status, nur gelesen: `erkundung/radar/radar-2026-12-06.md`, `erkundung/literatur/literatur-nachpruefung.md`, `erkundung/literatur/gemini-literatur-32m-notiz.md`. Was dort steht, gilt hier nicht als gegeben; es dient nur als Liste von Stellen, die nachzusehen sind.
+
+### Suchprotokoll
+
+Alle Abfragen am 06.12.2026 ab 19:06 UTC.
+
+**1. arXiv:2609.14393 und arXiv:2609.22054, Versionslisten** (19:06 UTC)
+
+- `curl -s https://arxiv.org/abs/2609.14393` → 200. Submission history: „[v1] Sun, 13 Sep 2026 09:06:39 UTC (5 KB) [v2] Mon, 28 Sep 2026 08:46:13 UTC (7 KB) [v3] Mon, 12 Oct 2026 02:22:15 UTC (9 KB)“. Keine neue Fassung.
+- `curl -s https://arxiv.org/abs/2609.22054` → 200. Submission history: „[v1] Fri, 18 Sep 2026 17:46:25 UTC (8 KB)“. Keine neue Fassung.
+
+**2. cs.CC und arXiv-Suche** (19:06 bis 19:08 UTC)
+
+- `curl -s https://arxiv.org/list/cs.CC/new` → 200, Kopf „Showing new listings for Friday, 4 December 2026“ (New submissions 10, Cross submissions 9, Replacement submissions 8).
+- `curl -s "https://arxiv.org/list/cs.CC/pastweek?skip=0&show=500"` → 200. Alle Titel der Tage seit dem Stichtag gelesen: Di 01.12.2026 (21 Einträge), Mi 02.12.2026 (21), Do 03.12.2026 (6), Fr 04.12.2026 (19); Mo 30.11.2026 (24) war schon in S12-LW gelesen. Zum Gegenstand nahe Titel, Zusammenfassung über `https://export.arxiv.org/api/query?id_list=2612.03901,2612.00999,2611.38525,2612.05835` → 200 gelesen:
+  - 2612.03901 „Flip Graphs in Higher Dimensions: Searching for One-Step Multiplication Algorithms“: Verfahrenssuche (obere Schranken) für Produkte mehrerer Eingaben über GF(2), Tensoren der Ordnung bis 8. Keine untere Schranke für ⟨n,2,m⟩.
+  - 2612.00999 „Coefficient-space computation and arithmetic tensor complexity …“: Identitätstests, asymptotischer Rang über Ringen. Nichts zu ⟨n,2,m⟩.
+  - 2611.38525 „Asymptotic Spectral Geometry and the Complexity of Tensors“ (v2): asymptotischer Rang. Nichts zu ⟨n,2,m⟩.
+  - 2612.05835 „New Perspectives on Depth-2 Linear Circuits“: fachfremd (Kompatibilitätsmatrizen).
+  - Die übrigen Titel sind fachfremd (Beweiskomplexität, Graphen, Spiele, Quanten, Schaltkreise).
+- arXiv-API `https://export.arxiv.org/api/query?search_query=<q>&sortBy=<s>&sortOrder=descending&max_results=8` (alle 200):
+
+| q | sortBy | Gesamtzahl | neueste Treffer | Bewertung |
+|---|---|---|---|---|
+| `cat:cs.CC AND abs:"tensor rank"` | submittedDate | 56 | 2611.37796, 2611.36285, 2611.01055, 2609.18722, 2609.14393v3, 2609.06725v2, 2608.16649, 2608.10179 | wie S12-LW |
+| `cat:cs.CC AND abs:"matrix multiplication"` | submittedDate | 256 | 2612.03901v2, 2612.02236, 2612.02080, 2611.37796, 2611.36285, 2611.34814, 2611.34664, 2611.09764 | drei neu, s. o. bzw. fachfremd (Stabilisatorrang, Schiebe-Additions-Folgen) |
+| `cat:cs.CC AND abs:"lower bound" AND abs:"matrix multiplication"` | submittedDate | 91 | 2611.37796, 2611.34814, 2611.06608, 2611.02684, 2610.01639, 2609.06725v2, 2608.19092, 2606.08363 | wie S12-LW |
+| `abs:"tensor rank" AND abs:"matrix multiplication"` | submittedDate | 33 | 2611.37796, 2611.36285, 2609.18722, 2609.14393v3, 2609.06725v2, 2607.02241v2, 2605.21738v2, 2604.01386v2 | wie S12-LW |
+| `abs:"matrix multiplication" AND abs:rank` | lastUpdatedDate | 330 | 2612.05934, 2602.23105v2, 2612.02236, 2611.31869v2, 2611.37796, 2611.36285, 2611.36027, 2611.34814 | neue Treffer fachfremd (Homologie, Empfehlungssysteme, Stabilisatorrang, Serving) |
+| `ti:"matrix multiplication"` | lastUpdatedDate | 663 | 2612.05729, 2611.40250, 2611.38484, 2601.07508v3, 2609.39816v2, 2611.31937, 2602.21797v2, 2611.30275 | 2612.05729 (ACL2-Formalisierung des Zusammenhangs des Flip-Graphen über F₂, Zusammenfassung gelesen): keine Rangschranke. Übrige neue Treffer: Kommunikation, GEMM |
+| `abs:"Hopcroft" AND abs:"Kerr"` | lastUpdatedDate | 3 | 2609.14393v3, 2609.22054, 1209.2184 | wie S12-LW |
+| `abs:"bilinear complexity" AND abs:"lower bound"` | lastUpdatedDate | 4 | 2609.06725v2, 2603.07280v11, 2402.04134, 1003.4679 | wie S12-LW |
+| `au:Yang AND abs:"tensor rank"` | lastUpdatedDate | 19 | 2609.14393v3, 2609.18722, 2604.18785, 2601.01877, 2502.19578v3, 2411.14676, 2406.19995, 2305.06563v4 | wie S12-LW |
+| `abs:"substitution method" AND abs:"matrix multiplication"` | lastUpdatedDate | 5 | 2610.11823v3, 2209.11040, 1705.09652, 1608.07486, 1601.08229 | wie S12-LW |
+| `abs:"tensor rank" AND abs:"Lean"` | lastUpdatedDate | 2 | 2609.18722, 2608.16649 | wie S12-LW |
+| `cat:cs.CC AND submittedDate:[202611301600 TO 202612070000]` (max_results=50) | submittedDate | 49 | alle 49 Titel gelesen; dieselben wie in den Tageslisten oben | keine weitere |
+
+Zusatzfrage, weitere Abfragen derselben Schnittstelle (alle 200):
+
+| q | sortBy | Gesamtzahl | neueste Treffer | Bewertung |
+|---|---|---|---|---|
+| `abs:"lower bound" AND abs:"rectangular matrix multiplication" AND abs:rank` | lastUpdatedDate | 1 | 2611.37796 | asymptotischer Rang, keine Rangschranke für ⟨n,2,m⟩ |
+| `ti:"lower bound" AND abs:"matrix multiplication"` | lastUpdatedDate | 58 | 2612.02236, 2611.39095v2, 2611.40250, 2610.24377, 2609.14393v3, 2610.15426, 2610.01639, 2609.38835 | zu ⟨n,2,m⟩ nur Yang (2609.14393v3) |
+| `abs:"rank" AND abs:"2 x m" AND abs:"matrix multiplication"` | lastUpdatedDate | 0 | – | – |
+| `abs:"multiplicative complexity" AND abs:"matrix"` | lastUpdatedDate | 16 | 2610.32987, 2607.02241v2, 2603.02398, 2501.08889, 2411.14601, 2401.17968, 2208.01078, 2107.08564 | keine Rangschranke für ⟨n,2,m⟩ |
+| `abs:"tensor rank" AND abs:"lower bound"` | lastUpdatedDate | 52 | 2509.11834v16, 2612.02956, 2611.37796, 2611.01028v2, 2611.01055, 2609.33025, 2411.11729v5, 2609.06725v2 | neue Treffer fachfremd (Topologie, Hopf-Algebren) |
+| `abs:"bilinear" AND abs:"matrix multiplication" AND abs:"lower bound"` | lastUpdatedDate | 11 | 2611.34814, 2609.06725v2, 2603.07280v11, 2511.17236v2, 2107.09834v4, 1707.04618v2, 2105.08171, 1711.04427v2 | keine Rangschranke für ⟨n,2,m⟩ |
+| `all:Alekseyev AND abs:"matrix multiplication"` | lastUpdatedDate | 0 | – | – |
+| `abs:"Ja'Ja'" OR abs:"JaJa"` | lastUpdatedDate | 2 | 2402.09117v4, 1611.01559 | fachfremd bzw. allgemein |
+| `abs:"rank" AND abs:"3 x 2" AND abs:"multiplication"` | lastUpdatedDate | 0 | – | – |
+
+**3. Repos über git (nicht über die REST-API)** (19:08 bis 19:09 UTC)
+
+| Befehl `git ls-remote https://github.com/<repo> HEAD` | Ergebnis | gegenüber S12-LW |
+|---|---|---|
+| fallnlove/mm325_proof | `759cf4a8524d4212e7832046204c90b9361ba2bb` | unverändert |
+| openai/math | `231fff3d84657fd4e36282e32c099d048bbe6b68` | neu (vorher `3344da59`) |
+| dronperminov/FastMatrixMultiplication | `b9778e84aaeb0e145ad3c873a47235975b3bc52a` | neu (vorher `2cf5f1dd`) |
+| wcgbg/tensor-rank-lower-bound | `9db3d215267932ba3e8801a10655a2d538ed13d8` | unverändert |
+| mkauers/matrix-multiplication | `12c26b29a5458e173813911fb4f2c2865fba841e` | unverändert |
+| solven-eu/matmulcatalog | `703a136b2aa1aaeb130e30acad681b3e64af660e` | neu (vorher `b6dcdcfe`) |
+
+openai/math: `git fetch --filter=blob:none https://github.com/openai/math HEAD` in ein leeres Verzeichnis. Zwei neue Commits seit `3344da5`: `14ea6ca` (04.12.2026 16:56:16 −0800, dr-openai, „Add six manuscripts on exotic four-spheres and the accompanying Lean formalization“) und der Merge `231fff3` (17:03:54 −0800, James R Lee, „Merge pull request #7 from openai/codex/update-12-04“). 2669 Dateien geändert, davon 2545 unter `lean/OAI`. `CONTENTS.md`: Kopfzeile von „730 manuscripts covering 375 result families“ auf „736 manuscripts covering 376 result families“; eine neue Familie, Nr. 381 „Exotic four-spheres and the smooth Poincaré conjecture“. Sechs neue Verzeichnisse in `preprints/`, alle vom 04.12.2026: `A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-…`, `Exotic-four-spheres-detected-by-Khovanov-homology-…`, `Gluing-sweep-operators-and-skein-width-in-dimension-four-…`, `Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-…`, `The-connected-sum-monoid-of-smooth-homotopy-four-spheres-…`, `The-exact-Yamabe-invariant-of-an-exotic-four-sphere-…`. Alle fachfremd (vierdimensionale Topologie). Im Diff von `CONTENTS.md`, `README.md` und `history.md` keine hinzugefügte Zeile mit „matrix multiplication“, „tensor rank“, „matmul“, „bilinear“ oder „Hopcroft“; die 23 geänderten Dateinamen mit „matri“, „tensor“ oder „rank“ liegen alle unter `lean/OAI/Yamabe/` oder `lean/OAI/Analysis/Sard/`.
+
+fallnlove/mm325_proof: keine neuen Commits.
+
+dronperminov/FastMatrixMultiplication: ebenso geholt. Neun neue Commits seit `2cf5f1d`, 01.12. bis 04.12.2026, alle von dronperminov: `b0c1311` „add minimumnz's schemes“, `cb61011` „add 2x3x11_m55 scheme with 135 additions“, `8f3d3e9` „add Mizar-107's schemes“, `c5b36d2` „add 4x7x9_m187 scheme with 655 additions“, `0cb9907` „add reduced forms for some old decompositions“, `eaaeea0` „add viftode4's schemes“, `2741de2` „add 3x6x7_m96 scheme by viftode4 and it improved version“, `20a379e` „add 2x3x10_m50_cr119, 2x3x13_m65_cr151 and 2x4x15_m96_cr290 schemes by viftode4“, `b9778e8` „add new viftode4's schemes“. 40 Dateien, 18672 Zeilen hinzu, 46 weg. Neue Dateien zu 2x3x: `2x3x10_m50` (zwei Fassungen), `2x3x11_m55` (zwei), `2x3x13_m65` (zwei), alle mit 5m Produkten und weniger Additionen (`ZT_reduced`); dazu 2x2x10_m35, 2x2x11_m39, 2x2x14_m49, 2x2x15_m53. Kein Verfahren für ⟨2,3,m⟩ mit weniger als 5m Produkten. Obere Schranken, für die Zusatzfrage ohne Belang.
+
+solven-eu/matmulcatalog: ebenso geholt. Drei neue Commits, alle github-actions[bot]: `e91feec` (01.12.2026 04:11:51 UTC, „Regenerate docs/*.json + upstream comparison reports“), `714257e` (01.12.2026 09:05:27 UTC, „Sync reference catalogs + import upstream schemes [skip ci]“), `703a136` (02.12.2026 04:10:54 UTC, „Regenerate docs/*.json + upstream comparison reports“). Fünf Dateien, 215 Zeilen hinzu, 108 weg; kein Dateiname mit 2x3x, 3x2x, 4x2x oder 2x2x.
+
+**4. FMM-Lille** (19:08 UTC)
+
+- `curl -s https://fmm.univ-lille.fr/` → 200, 3487367 Byte, `Last-Modified: Tue, 01 Dec 2026 10:29:32 GMT`, MD5 `9821513288ffbdaba5c34b1ea4eea97e`. Gegenüber S12-LW geändert (vorher 3487678 Byte, 30.11.2026 07:38:35 GMT).
+- Zeile `2x3x7` der Haupttabelle wörtlich (Tags entfernt): „⟨2×3×7:35⟩ 35 42 ⟨2×3×3:15⟩ + ⟨2×3×4:20⟩ … C 1“. Unverändert.
+- Alle Einträge der Haupttabelle mit den Kanten 2 und 3 (in jeder Reihenfolge) ausgelesen: von ⟨2×3×3:15⟩ bis ⟨2×3×32:160⟩ und alle Permutationen, jeweils genau 5m Produkte, keiner darunter.
+- `curl -s https://fmm.univ-lille.fr/2x3x7.html` → 200, 8754 Byte, `Last-Modified: Fri, 29 May 2026 18:30:16 GMT`, unverändert.
+- `curl -s https://fmm.univ-lille.fr/2x3x8.html` → 200, 4583 Byte, `Last-Modified: Fri, 29 May 2026 18:30:30 GMT`, unverändert.
+- `curl -s https://fmm.univ-lille.fr/2x3x12.html` → 200, 4215 Byte, `Last-Modified: Fri, 29 May 2026 18:30:59 GMT`, unverändert.
