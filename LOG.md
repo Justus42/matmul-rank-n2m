@@ -3524,3 +3524,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hunderteinundsechzigster Teil: Lesenotiz zur Rangschranke, Empirie und Herleitungsversuch
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/steigung-150-31/quadratisch/pruefung-rangschranke-empirie-fable.md` zu Antigravitys Empirie (PR #610) und Fables Herleitungsversuch (PR #611). Skripte beider Berichte hier ausgeführt, Ausgaben stimmen überein; Antigravitys Rechnung zu k₂ nachgerechnet.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
