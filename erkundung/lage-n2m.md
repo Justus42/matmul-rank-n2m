@@ -12,7 +12,7 @@ Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den 
 | 10 | **offen:** A₁₀ | **offen:** A₁₀, B₁₀; C₁₀ in Prosa ausgeschlossen | `char2-allgemein/chatgpt-restprofile-9-11.md` |
 | 11 | **offen:** A₁₁, E₁₁ | **offen:** A₁₁, E₁₁, B₁₁, C₁₁; D₁₁, F₁₁ in Prosa ausgeschlossen | ebenda |
 | 12–15 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 15 |
-| 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean für 2 ≠ 0 ohne `sorry` (PR #531, nicht gegengelesen) | Prosa wie links; Lean nicht begonnen | `chatgpt-c16.md`, PR #531 |
+| 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean für 2 ≠ 0 ohne `sorry` (PR #531, nicht gegengelesen) | Prosa (w = 0 nur in `chatgpt-restprofile-15-16.md`); Lean teilweise: R = 0, ν = 0 fällt; offen w = 0, ν = 1, R = 1 | `chatgpt-c16.md`, PR #531 |
 | ≥ 17 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 14 |
 
 Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠ 0; 150m + 9 ≤ 31R für m ≥ 10 in Prosa.
