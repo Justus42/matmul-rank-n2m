@@ -608,6 +608,22 @@ theorem c16_B3_w1_false_of_alg (hsa : Scaled alg) (hfa : FiberProp alg) (hm : Mo
     (hsv : s M = 3) (hB : bE M = 3) (hw : finrank F (Isp M) = 1) : False :=
   c16_B3_w1_false hm hs (moving_fiberProp hsa hfa hs hm) hTwo hg hd hn hsv hB hw
 
+/-- Remainder list for `B = 3` in characteristic 2 with `FiberProp`: only `w = 0` is left
+(`c16_B3_branch_any` gives `w ≤ 1`, `c16_B3_w1_false` excludes `w = 1`). -/
+theorem c16_B3_char_two_w_zero (hm : Moves alg M) (hs : Scaled M) (hF : FiberProp M)
+    (hTwo : (2 : F) = 0) (hg : g M = 0) (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3)
+    (hB : bE M = 3) : finrank F (Isp M) = 0 := by
+  obtain ⟨-, -, hw, -⟩ := c16_B3_branch_any hm hs hg hd hn hsv hB
+  rcases Nat.lt_or_ge (finrank F (Isp M)) 1 with h | h
+  · omega
+  · exact (c16_B3_w1_false hm hs hF hTwo hg hd hn hsv hB (by omega)).elim
+
+/-- `c16_B3_char_two_w_zero` with the fibre property of the moving frame from that of `alg`. -/
+theorem c16_B3_char_two_w_zero_of_alg (hsa : Scaled alg) (hfa : FiberProp alg)
+    (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0) (hg : g M = 0) (hd : d M = 1)
+    (hn : n M = 7) (hsv : s M = 3) (hB : bE M = 3) : finrank F (Isp M) = 0 :=
+  c16_B3_char_two_w_zero hm hs (moving_fiberProp hsa hfa hs hm) hTwo hg hd hn hsv hB
+
 end YLineClose
 
 end YangBounds.Slope.Brent
@@ -637,3 +653,7 @@ open YangBounds.Slope.Brent in
 #print axioms c16_B3_w1_false
 open YangBounds.Slope.Brent in
 #print axioms c16_B3_w1_false_of_alg
+open YangBounds.Slope.Brent in
+#print axioms c16_B3_char_two_w_zero
+open YangBounds.Slope.Brent in
+#print axioms c16_B3_char_two_w_zero_of_alg
