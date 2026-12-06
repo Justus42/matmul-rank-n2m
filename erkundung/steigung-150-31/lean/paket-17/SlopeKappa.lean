@@ -312,6 +312,37 @@ theorem bE_add_rE_le_nu (hm : Moves alg M) (hs : Scaled M) (l : Fin 2 → F)
   have hνσ := nu_add_sigma_le hm hs l hnz
   omega
 
+/-- Step 4, (C8): `3s ≤ 8g + 16d - 2ν - R` for a good direction. -/
+theorem three_s_le (hm : Moves alg M) (hs : Scaled M) (l : Fin 2 → F)
+    (hgood : GoodDirection M l) :
+    3 * s M ≤ 8 * g M + 16 * d M - 2 * nu M l - rE M l := by
+  have h43 := s_le_R43 M hs l hgood
+  have hκ := kappa_add_two_T_le M hs
+  have hsB := finrank_V0_le_T_add_bE M
+  have hEE := rank_EE_le M l hgood
+  have hQ := bE_add_rE_le_nu hm hs l hgood.1
+  unfold s
+  omega
+
+/-- Step 4, (C1): `18m + 35v + 15g + 160e + 65h* + 20ν + 10R ≤ 83x` for a good direction. -/
+theorem weighted_C1 (hm : Moves alg M) (hs : Scaled M) (l : Fin 2 → F)
+    (hgood : GoodDirection M l) :
+    18 * (m : ℤ) + 35 * v M + 15 * g M + 160 * e M + 65 * hStar M + 20 * nu M l +
+      10 * rE M l ≤ 83 * x M := by
+  have hC8 := three_s_le hm hs l hgood
+  obtain ⟨hDIM1, hDIM2⟩ := slope_dimension_identities M hs
+  omega
+
+/-- The slope 402/83 in the moving frame, without an assumption on the characteristic. -/
+theorem slope_402_83_moving (hm : Moves alg M) (hs : Scaled M) :
+    402 * (m : ℤ) ≤ 83 * (r : ℤ) := by
+  let : Infinite F := infinite_ratFunc k
+  obtain ⟨t, hgood⟩ := exists_good_direction M (k := F) hs
+  have hC1 := weighted_C1 hm hs _ hgood
+  obtain ⟨hv, hg, hd, he, hh⟩ := koszul_defects_nonneg M hs
+  have hx : x M = 5 * (r : ℤ) - 24 * (m : ℤ) := rfl
+  omega
+
 end Moving
 
 end YangBounds.Slope.Brent
@@ -326,3 +357,9 @@ open YangBounds.Slope.Brent in
 #print axioms s_le_R43
 open YangBounds.Slope.Brent in
 #print axioms bE_add_rE_le_nu
+open YangBounds.Slope.Brent in
+#print axioms three_s_le
+open YangBounds.Slope.Brent in
+#print axioms weighted_C1
+open YangBounds.Slope.Brent in
+#print axioms slope_402_83_moving
