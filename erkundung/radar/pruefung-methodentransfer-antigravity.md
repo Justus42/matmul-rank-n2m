@@ -22,4 +22,6 @@ Damit stimmt die Abgrenzung: Die Sättigung allein schließt nichts aus, Hopcrof
 - die Δ_A-Bereiche für E₁₁, B₁₀, B₁₁ und C₁₁ und die Gleichsetzung mit g + u + d_Ω + q;
 - die Substitutionsschranken in §2.3, insbesondere die Zahl von drei γ-Pivots je Richtung v.
 
-Die Schlupf-1-Schranke setzt R(⟨3,2,8⟩) = 40 über dem jeweiligen Körper voraus, also auch in Charakteristik 2. Vor jeder Verwendung ist festzustellen, für welche Körper dieser Wert vorliegt.
+Die Schlupf-1-Schranke setzt R(⟨3,2,8⟩) = 40 über dem jeweiligen Körper voraus, also auch in Charakteristik 2.
+
+**übernommen (Quelle)** — `STATUS.md`: B-038, R(⟨3,2,8⟩) = 40 über jedem Körper, Status geprüft, auf `stufe12`. Die Voraussetzung der Schlupf-1-Schranke liegt damit auch in Charakteristik 2 vor.
