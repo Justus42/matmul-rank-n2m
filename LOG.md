@@ -3468,3 +3468,30 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Prüfvermerk:** Neue Behauptung B-039 (`behauptungen/B-039.md`, nur Aussage, Herkunft, Artefakt) und `pruefvermerke/B-039.md` mit den drei Urteilen zum Aussagen-Abgleich (Sol gültig; S13-R2-A nach 5.4 ungültig; S13-R3-B zählt für 5.1) und der Offenlegung des Prüfers S13-R3-B (eingeblendet `MEMORY.md` und `CLAUDE.md`; Comparator-Zeile „OK“ im Log von Job 146216633473 gesehen; laut Meldung des Orchestrators nach dem Urteil eine `CLAUDE.md` mit der Zielaussage eingeblendet, im Bericht nicht erwähnt). Je eine Zeile in den Übersichten. Status bei Anlage vermutet; **kein Statuswechsel für den Endsatz**, der Schlusslauf fehlt noch.
 - **Punkt für Justus** in `STATUS.md` (Punkt 40): Abschnitt 5.4 ist für Aussagen-Abgleiche bei eingeblendeter `CLAUDE.md` zu klären.
 - **S13-R3-A** (Abhängigkeitsliste `lean/prosa/s13_abhaengigkeiten.md`): erzeugt die Liste in Actions, weil `release.lean-lang.org` und `lakecache.blob.core.windows.net` aus dem Thread mit 403 antworten (Meldung des Orchestrators; Regel von Justus vom 26.11.2026: gesperrte Domains nennen).
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertsechsundfünfzigster Teil: Gegenlesung des A₁₀-Piloten und Überdeckungsplan
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Fable** (Claude Code, PR #604, `erkundung/char2-allgemein/claude/fable-gegenlesung-a10-pilot.md`): Dreipunkt-Lemma, G1 bis G6 und die Enumeration tragen; eigener Nachbau ohne Symmetriereduktion ebenfalls ohne Blatt. Tragend ist allein die Klassenregel.
+- **Überdeckungsplan:** sieben neue Hilfsaussagen Z1 bis Z7 und neun Kartentypen. Eine grobe Zählung ergibt 10⁵ bis 10⁶ Zahlentypen. Hoffnung auf ein einheitliches Prosa-Argument für die Dreipunkt-Familie; für s_ω ≠ 0 fehlt ein Gedanke.
+- **Lesenotiz** `claude/pruefung-fable-gegenlesung-a10-pilot.md`.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertsiebenundfünfzigster Teil: Grenzanalyse der Steigung, Auftrag zum Kern des A₁₀-Piloten
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **ChatGPT, Grenzanalyse** (`erkundung/steigung-150-31/quadratisch/chatgpt-grenzanalyse-steigung.md`):
+  - Alle homogenen Zeilen zusammen ergeben exakt 591/122 über jedem Körper und 606/125 bei 2 ≠ 0; die Methode ist ausgereizt.
+  - Die Rangschranke (9) gäbe 39/8 bei 2 ≠ 0.
+  - Für 4,9 und 5 reicht keine einzelne Nullsetzung.
+  - Weg (c) liefert zwei neue Koszul-Identitäten.
+  - Empfehlung: (b) zuerst bei 2 ≠ 0.
+- **Lesenotiz** `pruefung-chatgpt-grenzanalyse-steigung.md`: beide Skripte zeichengleich nachgelaufen.
+- **Auftrag** `erkundung/char2-allgemein/auftrag-chatgpt-a10-dreipunkt-kern.md`: ChatGPT liest Fables Z1 bis Z7 gegen, formuliert den kombinatorischen Kern des Pilot-Ausschlusses, testet die Dreipunkt-Familie n = 10 bis 14 und versucht einen partitionsfreien Beweis.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
