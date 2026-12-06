@@ -2926,3 +2926,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt; `ask_claude` als neues Werkzeug der Bridge vermerkt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundsechsundzwanzigster Teil: Gegenlesung zu B₁₀/B₁₁ und A₉, Fable-Lauf ohne Text
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/gegenlesung-b10-a9-claude.md`** (Claude Code, Opus 5.5, frische Sitzung; PR #544): Gegenlesung der beiden ChatGPT-Texte zu B₁₀/B₁₁ bei Δ_A = 2 und zu A₉ bei u_Ω = 7. Nach Claude Code tragen alle Kontrollpunkte, drei davon mit kleinen Korrekturen (Begründung der Sättigung bei Δ_A = 3, Formulierung „Fernpunkt“ mit Zusatz τ ≠ 0, „mindestens vier“). Präzisierung: Q ist nur bei ρ = 2 kein Y-Blockpunkt. Nebenbefund: Vier kollineare Zweierblöcke spannen in Charakteristik 2 nur sieben Dimensionen.
+- Kontrolle des Chats: fünf Skripte ausgeführt, Ausgaben zeichengleich; τ ≠ 0 und eine Zeile der Tabelle zu (C16) von Hand nachgerechnet. Lesenotiz: `erkundung/char2-allgemein/pruefung-gegenlesung-b10-a9.md`.
+- **Fable über die Bridge** (Auftrag `erkundung/char2-allgemein/auftrag-fable-a9-rho3.md`, freigegeben von Justus): Der Lauf endete mit `stop_reason: max_tokens`, 128.000 Ausgabe-Tokens nur Denken, kein Text, nichts abgelegt. Eine Fortsetzung über die Batch-ID wird im Bridge-Projekt geplant.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch, rund 2,85 US-$ nach Schätzung der Bridge).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
