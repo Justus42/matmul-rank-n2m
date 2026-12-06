@@ -21,6 +21,22 @@ Neue Ordner bitte hier mit einer Zeile ergänzen.
 | `steigung-bauplan/paket-a/` | S-01 bis S-04, darunter eine Derivation auf `RatFunc` | Codex, PR 360 | Lean ohne `sorry`, nicht im Projekt gebaut |
 | `steigung-bauplan/paket-d/` | S-07, S-10 bis S-13, Fehlerraum dim E ≤ 3(g+d) | Codex, PR 358 | Lean ohne `sorry`, nicht im Projekt gebaut |
 | `defektklassifikation/` | Defekttupel für ⟨3,2,12⟩ bei Länge 59 und ⟨3,2,13⟩ bei Länge 64, Fälle mit d = 0, Büschel-Hilfssatz; Unterordner `brent-kopplung/` mit (E2) | ChatGPT, Gemini, PR 362, 363 und folgende | Tupelarbeit ruht; (E2) soll nach Lean |
+| `lage-n2m.md` | Lagebild der Fälle von ⟨3,2,m⟩ außerhalb der Stufen (wird überschrieben, nicht fortgeschrieben) | Begleitchat | Übersicht, verweist auf die Dateien |
+| `begleitchat-uebergabe.md` | Übergabe für den nächsten Verlauf des Begleitchats | Begleitchat | wird überschrieben |
+| `steigung-150-31/` | bewegter Rahmen, Restlisten, Lean-Pakete 1 bis 16 (`lean/paket-N/`): m = 9 bei 2 ≠ 0, Steigungen 198/41 und 150/31, Yang + 1 für m ≥ 12 | Claude Code, ChatGPT, Astra | Lean ohne `sorry` außerhalb der Stufen, nicht nach Abschnitt 5 geprüft; Paket 16 in Arbeit (PR #531) |
+| `astra-lage/` bis `astra-lage-10/` | Aufträge und Antworten von GPT 6.2 Astra und Kontrollen dazu (Rangschranken, Faserprojektion, Restprofile, kubische Restrelation, rk ρ bei m = 11) | Bridge, Claude Code | Prosa |
+| `astra-rangschranke/` | frühe Rangschranke von Astra | Bridge | Prosa |
+| `abflachung-bloecke/` | Spurdualität und Abflachungsdefekt | ChatGPT | Prosa |
+| `defektprofile/`, `k35-test/` | Messläufe zu Defektprofilen, K35 und Defekt-Tupeln | Claude Code | Rechnung |
+| `fable-char2/` | Claude Fable zu Charakteristik 2 (K52, Fall A, Normalform N1–N6), Lesungen C41 und C42 durch ChatGPT | Console, ChatGPT | Prosa |
+| `fable-m11/`, `sol-m11/`, `sol-m11-zwei/` | m = 11: rk ρ (Fable, mit nachgerechneter Instanz), Blockrechnungen (Sol) | Console, Bridge | Prosa |
+| `char2-fallA/` | Fall A in Charakteristik 2: Schnittzahl-Argument, lokale Rechnersuche (`suche/`, darin `hk45.json`) | ChatGPT, Claude Code | Schnittzahlweg trägt nicht, Suche ohne Fund |
+| `char2-allgemein/` | Charakteristik 2 allgemein und Restprofile m = 9 bis 11: Bestandsaufnahme, Kernungleichung, Restprofile, C16, A-Familie, E₁₁, Lesenotizen, Lean-Aufträge; `openrouter/` mit Astra | ChatGPT, Claude Code, Antigravity, Bridge | Prosa; Lesenotizen `pruefung-*.md` |
+| `spaltenlemma/` | Fernschuss Spaltenlemma für 5m | ChatGPT | direkter Weg trägt nicht |
+| `formal-papers/` | Durchsicht von DeepMind „Formal Papers“ | Antigravity | keine einschlägige Vorarbeit |
+| `radar/` | Wochenradar der Forschung, Methodentransfer aus neueren Arbeiten | ChatGPT, Antigravity | Bericht |
+| `literatur/` | Literaturprüfung (Nachprüfung, Nazarov-Lesung, Gemini-Notizen) | Chat, ChatGPT, Gemini | keine Vorwegnahme gefunden |
+| `palomar-metadaten/` | Antwort von GPT 6.2 Sol zu Metadaten für ein Register | Bridge | keine Einreichung (CLAUDE.md Regel 9) |
 
 ## Aufträge der Stufen
 

@@ -2884,3 +2884,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kontrolle des Chats: an `hk45.json` Brent, Sättigung (54 = 6m) und alle Kreuzidentitäten über ℚ nachgerechnet. Lesenotiz: `erkundung/radar/pruefung-methodentransfer-antigravity.md`.
 - Verbrauch: eine Antigravity-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundzweiundzwanzigster Teil: E₁₁, Substitution bei A₉, Astra zur A-Familie, Inhaltsverzeichnis und Lagebild
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-e11-deltaA-eins-gram.md`** (ChatGPT): Alle Zweige von E₁₁ mit Δ_A = 1 führen in Prosa zum Widerspruch, ebenso Δ_A = 0. Offen bleibt Δ_A ≥ 2.
+- **`erkundung/char2-allgemein/chatgpt-a9-substitutionspivot.md`** (ChatGPT): Die Substitutionsschranken bei A₉ sind korrekt, aber redundant zur Blocknormalform; kein Ausschluss.
+- **`erkundung/char2-allgemein/openrouter/astra-a-familie.md`** (GPT 6.2 Astra, Batch aus Teil 119): Rangtest u_Ω ≤ m − 1; für A₉ in Charakteristik 2 ist vollständige Inzidenz ausgeschlossen; Gegenbeispiel zur Invarianz δ_H = 0 aus der Y-Struktur allein; der GF(7)-Kandidat für A₁₀ fällt.
+- Kontrolle des Chats: Abzählskript zu E₁₁ ausgeführt, Ausgabe identisch; Spurschluss und (G3) nachvollzogen; Astras GF(7)-Rang (10) nachgerechnet. Lesenotiz: `erkundung/char2-allgemein/pruefung-a9-e11-astra.md`.
+- Dokumentation: `erkundung/README.md` um die fehlenden Ordner ergänzt; neues Lagebild `erkundung/lage-n2m.md`; `erkundung/begleitchat-uebergabe.md` neu gefasst.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (die aus Teil 119, 0,67 US-$, jetzt abgeholt).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
