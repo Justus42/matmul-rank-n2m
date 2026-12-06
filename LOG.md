@@ -3272,3 +3272,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertsiebenundvierzigster Teil: Aufträge zum letzten Zweig von C16 und zur Gegenlesung von A₁₀
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Auftrag `erkundung/char2-allgemein/auftrag-chatgpt-c16-w0-r1.md`: ChatGPT sucht einen elementaren Weg für den letzten Lean-Zweig von m = 16 in Charakteristik 2 (w = 0, R = 1), ohne Normalformen, ggT und algebraischen Abschluss, mit Lean-Fahrplan.
+- Auftrag `erkundung/char2-allgemein/claude/auftrag-fable-gegenlesung-a10.md`: Fable in Claude Code liest ChatGPTs Reduktion von A₁₀ bei 2 ≠ 0 gegen, mit Schwerpunkt auf S⁽¹⁾ = J, dem Paar-Rang und dem Spektralbudget, und nennt einen kleinsten Chart für einen Pilotlauf.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
