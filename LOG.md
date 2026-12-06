@@ -3137,3 +3137,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   Keiner ändert die Steigung. Nach Fables Rechnung (Gleitkomma, zurückgerundet) liegt die Ecke des Steigungsprogramms bei 402/83 bei u = 2d, ν = 0. Das ist für d = 1 genau die offene Schicht Δ_A = 4 von B₁₀, B₁₁ und E₁₁. Eine Schranke u ≤ d gäbe rechnerisch 228/47.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertzweiundvierzigster Teil: Aufträge zur Ecke der Steigung und zum Lean-Rest von Paket 16
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Auftrag `erkundung/char2-allgemein/auftrag-lean-c16-char2-abschluss-2.md`: Claude Code, die drei Restlücken von Paket 16 (w = 0 ⇒ H ⊆ WP₁, Normalformlemma als Matrixsatz, Y-Linien-Zweig ab (A23)) und der Hauptsatz für m = 16 über jedem Körper.
+- Auftrag `erkundung/steigung-150-31/auftrag-chatgpt-ecke-deltaA-vier.md`: ChatGPT liest Fables Transfertest gegen, liefert ein exaktes Zertifikat der Ecke bei 402/83 und versucht ein in d lineares Lemma gegen volle Ratio-Sättigung bei u = 2d, ν = 0, zuerst an der Schicht Δ_A = 4 von B₁₀, B₁₁, E₁₁.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
