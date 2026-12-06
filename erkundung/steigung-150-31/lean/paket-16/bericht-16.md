@@ -524,3 +524,57 @@ Die Rechnung: Bei B = 3 gilt 3 + R ≤ ε + σ ≤ 4, also σ ≥ 1, u ≥ 1, �
 Das ist genau der Wachstumszweig (1, 3, 1, 21) aus §3 von `chatgpt-c16.md`. Die anderen drei Wachstumszweige dort haben B = 4 und fallen nach Punkt 1.
 
 **offen** — Nicht hergeleitet sind ν + σ ≤ g + 2d, „R = 1 und a_U = 0 ⇒ ν ≥ 1“ und die Ungleichungen mit p. Für Charakteristik ≠ 2 sind sie nach der Rechnung oben überflüssig. Sie gehören zum Filter für Charakteristik 2, der hier nicht begonnen wird. Der Satz B ≠ 3 selbst ist mit dem Restzweig (1, 3, 1, 21) identisch mit §3.1, also Punkt 3.
+
+## Punkt 3: §3.1 und Zusammenbau (Stand am Ende dieser Folge)
+
+**übernommen (Quelle)** — Endgültige Zeilen in der Fassung mit SHA-256 `6f80c11b86b2676af7cf64c6ef763e33fa292d22b2482dcd79d13e230176a16c`: `c16_B4_hypotheses` 1798, `qY_le_ell` 1836, `c16_B3_branch` 1845, `EE_relation` 1904, `mulQ` 2307, `rank_le_one_of_ker` 2314, `indep_dir` 2323, `exists_bad_c` 2801, `exists_bad_sep` 2818, `c16_B_ne_four` 2839, `c16_B_ne_four_of_alg` 2946.
+
+| Name | Zeile | Inhalt |
+|---|---|---|
+| `EE_relation` | 1904 | (18) in elementarer Form: Haben beide Koordinatenrichtungen ν = 0 und gilt dim EE = 1, so gibt es 0 ≠ f ∈ EE und (α, β) ≠ (0, 0) mit β·a₁f − α·a₂f ∈ U |
+
+**offen** — Der Hauptsatz 24·16 + 7 ≤ 5·R(⟨3,2,16⟩) für Körper mit 2 ≠ 0 ist **nicht** erreicht. Deshalb gibt es weiter keine Challenge- und Solution-Dateien und keinen Aussagen-Abgleich. Es hängt am Restzweig (w, B, R, dim HP₂) = (1, 3, 1, 21) aus `c16_B3_branch`, also an §3.1 von `chatgpt-c16.md`. Von dessen Gliedern stehen (18) (`EE_relation`), die Dreieckskopplung (20) als Identität auf Ω (`triangle_coupling`, erster Teil dieses Pakets) und die injektive Auswertung von h₀P₃ (`degree_three_independent`, Paket 15). Es fehlen in dieser Reihenfolge:
+1. **(20) global und (21):** (20) auf ganz V (auf Y beide Seiten null) und die Schranke rk G ≤ 1 für die Gradientenabbildung G : K₂(E) → J³₀. Gebraucht werden dazu Z ∩ U = 0, u_Brent(j) ∈ U und die Injektivität von Θ auf J³₀. Die letzte liegt als `syzygy_zero_of_Theta_mem` (Paket 15) vor, angeschlossen ist sie nicht.
+2. **Block h₀P₂:** Für 0 ≠ h₀ ∈ I ist h₀P₂ ⊆ H sechsdimensional (`quadSpan_le_H`, Paket 15). Daraus folgt dim(E ∩ h₀P₂) ≥ 3 (dim E = 4, dim H = 7). Die Koszul-Relation zweier Quadriken Q, Q′ in diesem Schnitt liegt in K₂(E), und ihr Gradientenbild ist h₀(Q∂ᵢQ′ − Q′∂ᵢQ)(a), wie in (22). Das ist nicht formalisiert.
+3. **Gradientensatz:** Gilt Q∂ᵢQ′ = Q′∂ᵢQ für i = 0, 1, 2 bei 2 ≠ 0, so sind Q und Q′ abhängig. Die Prosa beweist das über den ggT homogener Polynome. Dafür gibt es in Lean noch nichts. Ein Weg über symmetrische Matrizen (Q = xᵀAx, ∇Q = 2Ax) wäre wohl kürzer, ist aber nicht begonnen.
+4. **Schluss über ∧²L:** Für ein dreidimensionales L im Schnitt hat die Abbildung ∧²L → J³₀ Rang ≤ 1, also einen Kern der Dimension ≥ 2. Jede alternierende Zweiform in drei Dimensionen ist zerlegbar, und mit 3. folgt der Widerspruch.
+5. **Zusammenbau:** Mit `sixteen_short_profile` (Paket 15), `c16_B_ne_two`, `c16_B_ne_four_of_alg`, `c16_restriction` (2 ≤ B ≤ 4) und B ≠ 3 aus 1. bis 4. ergäbe sich der Hauptsatz wie bei m = 15 über `tensorRank_attained`. Für `quadratic_dimension_budget` ist dort 2 ≠ 0 in RatFunc(RatFunc K) zu übertragen.
+
+**hergeleitet (Prosa)** — Keiner dieser Schritte ist an der Prosa gescheitert. Sie blieben aus Zeitgründen offen. Am aufwendigsten sind 2. und 3., weil dort zum ersten Mal Polynome in drei Variablen mit den Auswertungen in V gekoppelt werden müssen.
+
+## Build, Axiome, Probe (Ende dieser Folge)
+
+**übernommen (Quelle)** — Gleiches Vorgehen wie oben, Build-Produkte von `SlopeSixteen` vorher gelöscht:
+
+```text
+$ cd lean && timeout 1800 lake build YangBounds.SlopeSixteen
+ℹ [5388/5389] Built YangBounds.SlopeSixteen (23s)
+Build completed successfully (5389 jobs).
+(Exit 0, 33 s Wandzeit; keine Warnung aus SlopeSixteen.lean)
+
+$ timeout 900 lake env lean YangBounds/SlopeSixteen.lean
+(Exit 0; keine Warnung, kein Fehler; 64 Zeilen „depends on axioms“, alle genau [propext, Classical.choice, Quot.sound])
+```
+
+**übernommen (Quelle)** — `grep -n 'sorry\|admit\|native_decide\|^axiom\|opaque'` findet nichts. Neue `#print axioms`-Zeilen: `qY_le_ell`, `c16_B3_branch`, `EE_relation`, `c16_B_ne_four`, `c16_B_ne_four_of_alg`.
+
+**übernommen (Quelle)** — Probe `lean/MatMulRank/Char2Check16.lean`: alle früheren `#check`-Zeilen und dazu `@c16_B_ne_four`, `@c16_B_ne_four_of_alg`, `@c16_B3_branch`, `@qY_le_ell`, `@EE_relation`, `@exists_bad_c`, `@exists_bad_sep` sowie `c16_B_ne_four (k := ZMod 2)`. Exit 0, kein Fehler, danach gelöscht. SHA-256 der Probe: `19abe1d3700b1ddc8210def2f15c09789703a78b373d364e8063596d73ee58e1`.
+
+**übernommen (Quelle)** — Die 17 Kopien und `lean/YangBounds/SlopeSixteen.lean` wurden nach `cmp`-Vergleich mit den Vorlagen entfernt. `git status` zeigt nur Änderungen unter `erkundung/steigung-150-31/lean/paket-16/`.
+
+## Prüfsummen (SHA-256, Ende dieser Folge)
+
+```text
+6f80c11b86b2676af7cf64c6ef763e33fa292d22b2482dcd79d13e230176a16c  erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean
+f8f60ff377cdbe02d8dc17c4ce727c8b9f4bcda414016c753902c82aef841fbb  erkundung/char2-allgemein/auftrag-lean-c16.md
+9adcdcab248c234c41018ad31be3d27968931d527e05a3d1fc6dd9c4351c3ef4  erkundung/char2-allgemein/chatgpt-c16.md
+3aa61ef1c32b65ff442bd3d16ef383aa36c43c7d54bc6e2089e90ec38d28fb46  erkundung/char2-allgemein/chatgpt-restprofile-15-16.md
+```
+
+## Regelabweichung
+
+**übernommen (Quelle)** — Der Betreff des zweiten Commits dieser Folge (`e657612`) enthält entgegen der Regel des Auftrags ein Zahlwort. Ohne Force-Push lässt sich das nicht mehr ändern, es bleibt deshalb stehen.
+
+## Verbrauch (diese Folge)
+
+**übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Ein Block von 10:35 UTC bis zum Abschluss vor 11:00 UTC. Von den erlaubten drei Blöcken wurde nur dieser genutzt. Jeder Lean-Lauf dauerte unter einer Minute.

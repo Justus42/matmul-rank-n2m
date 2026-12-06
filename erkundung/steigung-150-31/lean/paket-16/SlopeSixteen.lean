@@ -1898,6 +1898,61 @@ theorem c16_B3_branch (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) ≠ 0) 
   have hRa := rE_le_aB M hs l hY
   exact ⟨l, hgood, hw1, hR1, by omega, by omega, by omega, hY, hu2, by omega⟩
 
+/-- (18) of `chatgpt-c16.md` in elementary form: if both coordinate directions have `ν = 0`
+and `dim EE = 1`, then for `0 ≠ f` spanning `EE` the classes `a₁f + U`, `a₂f + U` satisfy a
+nontrivial linear relation. -/
+theorem EE_relation (hs : Scaled M)
+    (hν0 : ∀ i : Fin 2, ∀ h : H M, onSet (Yset M) (uOnH M (direction i) h) = 0)
+    (hEE : finrank F (EE M) = 1) :
+    ∃ f ∈ EE M, f ≠ 0 ∧ ∃ α β : F, (α ≠ 0 ∨ β ≠ 0) ∧
+      β • (aVec M 1 * f) - α • (aVec M 2 * f) ∈ R328.Usp M := by
+  classical
+  set u₁ := uOnHE M (direction 0)
+  set u₂ := uOnHE M (direction 1)
+  have hd0 : (direction 0 : Fin 2 → F) = ![1, 0] := rfl
+  have hd1 : (direction 1 : Fin 2 → F) = ![0, 1] := rfl
+  -- some `e ∈ H_E` has a nonzero error
+  obtain ⟨e, he⟩ : ∃ e : HE M, u₁ e ≠ 0 ∨ u₂ e ≠ 0 := by
+    by_contra hcon
+    push Not at hcon
+    have : EE M = ⊥ := by
+      rw [eq_bot_iff, EE, ← hd0, ← hd1]
+      refine sup_le ?_ ?_
+      · rintro _ ⟨e, rfl⟩; exact (Submodule.mem_bot F).mpr (hcon e).1
+      · rintro _ ⟨e, rfl⟩; exact (Submodule.mem_bot F).mpr (hcon e).2
+    rw [this, finrank_bot] at hEE
+    exact zero_ne_one hEE
+  have hx : u₁ e ∈ EE M := Submodule.mem_sup_left ⟨e, rfl⟩
+  have hy : u₂ e ∈ EE M := Submodule.mem_sup_right ⟨e, rfl⟩
+  have hmix := mix_mem_U M hs (direction 0) (direction 1) (hν0 0) (hν0 1) e.1
+  have hl0 : R328.lVec M (direction 0) = aVec M 1 := by
+    funext t; simp [R328.lVec, hd0]
+  have hl1 : R328.lVec M (direction 1) = aVec M 2 := by
+    funext t; simp [R328.lVec, hd1]
+  rw [hl0, hl1] at hmix
+  change aVec M 1 * u₂ e - aVec M 2 * u₁ e ∈ R328.Usp M at hmix
+  -- write both errors as multiples of a nonzero one
+  have key (f : V) (hf : f ∈ EE M) (hf0 : f ≠ 0) (w : V) (hw : w ∈ EE M) :
+      ∃ c : F, w = c • f := by
+    have hne : (⟨f, hf⟩ : EE M) ≠ 0 := fun h => hf0 (congrArg Subtype.val h)
+    obtain ⟨c, hc⟩ := (finrank_eq_one_iff_of_ne_zero' _ hne).mp hEE ⟨w, hw⟩
+    exact ⟨c, (congrArg Subtype.val hc).symm⟩
+  rcases he with h1 | h2
+  · obtain ⟨β, hβ⟩ := key _ hx h1 _ hy
+    refine ⟨u₁ e, hx, h1, 1, β, Or.inl one_ne_zero, ?_⟩
+    convert hmix using 1
+    rw [hβ, one_smul]
+    funext t
+    simp only [Pi.sub_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul]
+    ring
+  · obtain ⟨α, hα⟩ := key _ hy h2 _ hx
+    refine ⟨u₂ e, hy, h2, α, 1, Or.inr one_ne_zero, ?_⟩
+    convert hmix using 1
+    rw [hα, one_smul]
+    funext t
+    simp only [Pi.sub_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul]
+    ring
+
 end Support
 
 end YangBounds.Slope.Brent
@@ -2904,6 +2959,7 @@ open YangBounds.Slope.Brent in
 #print axioms YangBounds.Slope.Brent.c16_B4_hypotheses
 #print axioms YangBounds.Slope.Brent.qY_le_ell
 #print axioms YangBounds.Slope.Brent.c16_B3_branch
+#print axioms YangBounds.Slope.Brent.EE_relation
 #print axioms YangBounds.Slope.Brent.pencil_minor
 #print axioms YangBounds.Slope.Brent.pencil_kernel_all
 #print axioms YangBounds.Slope.Brent.c16_B_ne_four
