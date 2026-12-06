@@ -3495,3 +3495,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertachtundfünfzigster Teil: Auftrag zur projizierten Rangschranke
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Auftrag `erkundung/steigung-150-31/auftrag-fable-rangschranke.md`: Fable in Claude Code leitet die Rangschranke (9) bei 2 ≠ 0 her, als relativen Rangverlust. Ziel ist 39/8; ersatzweise genügt eine schwächere Form über 606/125. Dazu kommt eine Bewertung, was in Charakteristik 2 zusätzlich nötig wäre (Diagonalkernkappe, Fehlerkopplung).
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
