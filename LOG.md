@@ -2938,3 +2938,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch, rund 2,85 US-$ nach Schätzung der Bridge).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 - Regelabweichung: Der Betreff des ersten Commits dieses Teils enthält ein Zahlwort. Ohne Force-Push lässt er sich nicht ändern; der PR-Titel ist korrigiert.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundsiebenundzwanzigster Teil: Aufträge an Astra, ChatGPT und Claude Code
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/char2-allgemein/auftrag-astra-a9-rho3.md`: Astra über Codex, A₉ bei u_Ω = 7 im Fall ρ = 3 mit nicht kollinearem K (dieselbe Frage wie der Fable-Lauf ohne Text).
+- `erkundung/char2-allgemein/auftrag-chatgpt-a9-rho1-rho2.md`: ChatGPT, die Zweige ρ = 1 (t ≥ 2) und ρ = 2 (K nicht kollinear), dazu die Korrekturen aus der Gegenlesung von Claude Code und der fehlende Satz zur Kubik bei Astra.
+- `erkundung/char2-allgemein/auftrag-lean-c16-char2.md`: Claude Code, Paket 16 in Charakteristik 2 bis zum Hauptsatz über jedem Körper.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
