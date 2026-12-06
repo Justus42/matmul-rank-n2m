@@ -2807,5 +2807,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Kleinster offener Test: R(⟨3,2,9⟩) ≥ 45.
 - **`erkundung/formal-papers/bericht-antigravity.md`** (Antigravity, Gemini 4 Neon, PR #524, von Justus eröffnet): keine unserer Stützarbeiten in Formal Papers; PaperLib mit gleicher Toolchain und Lizenz Apache 2.0; mögliche Randwerkzeuge (Unterräume beschränkten Rangs, Kronecker-Normalform), keine Spaltenlemma-Vorlage.
 - Kontrolle des Chats: Skript zur Löschzählung lokal ausgeführt, Ausgabe identisch; Gleichwertigkeit 5m − o(m) nachvollzogen. Lesenotizen: `erkundung/spaltenlemma/pruefung-chatgpt-spaltenlemma.md`, `erkundung/formal-papers/pruefung-bericht-antigravity.md`.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundfünfzehnter Teil: Restprofile bei m = 15, 16
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-restprofile-15-16.md`** (ChatGPT, Fenster der Restprofile):
+  - Vier von fünf Profilen fallen in jeder Charakteristik (A15, A16, B16 über Innenraum und kubische Unabhängigkeit, D16 über eine Koszul-Kernabrechnung).
+  - Damit eins über Yang bei m = 15 in jeder Charakteristik (Prosa).
+  - Offen: C16 = (4,0,1,0,0,7,3), auch in Charakteristik ≠ 2; Restzweige genau beschrieben.
+- Kontrolle des Chats: Skript ausgeführt, Ausgabe identisch; Ausschlüsse A15/A16 und D16 nachvollzogen. Lesenotiz: `pruefung-restprofile-15-16.md`.
+- Aufträge (von Justus gewünscht, laufen über Nacht): Gegenlesung von (10) und (16) an Antigravity (`auftrag-gegenlesung-15-16.md`), Lean-Paket 15 an Claude Code (`auftrag-lean-15-16.md`), Folgefrage zu C16 an ChatGPT (`auftrag-chatgpt-c16.md`), alle in `erkundung/char2-allgemein/`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
