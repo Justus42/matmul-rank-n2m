@@ -3292,3 +3292,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Nachgeführt:** Punkt 38 in `STATUS.md` (Satz zu Abbruchregel 3 in Abschnitt 3, Stufe 13, unscharf formuliert). `PROTOKOLL.md` nicht geändert; das Protokoll ändert nur Justus. Kein Statuswechsel.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertachtundvierzigster Teil: elementarer Weg für den letzten Zweig von C16
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **ChatGPT** (`erkundung/char2-allgemein/chatgpt-c16-w0-r1.md`):
+  - Ausschluss von w = 0, R = 1 in Charakteristik 2 ohne Normalformlemma, ggT oder algebraischen Abschluss.
+  - Der Weg: ein Syzygienbüschel auf einem dreidimensionalen Richtungsraum, eine gute Ebene und zwei Komponentenbilder der Dimension 3 mit Schnitt ≤ 1 in E der Dimension 4.
+  - Dazu ein Lean-Fahrplan.
+- **Lesenotiz** `pruefung-chatgpt-c16-w0-r1.md`: Skript zeichengleich nachgelaufen, die neuen Schritte (7) bis (10), (19) und (21) von Hand nachgerechnet, kein Fehler gefunden.
+- **Auftrag** `erkundung/char2-allgemein/auftrag-lean-c16-w0-r1.md`: Claude Code formalisiert den Zweig und den Hauptsatz für m = 16 über jedem Körper. Der Lean-Bau übernimmt die Kontrolle der Prosa.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
