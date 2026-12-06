@@ -3504,3 +3504,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertneunundfünfzigster Teil: Auftrag zur Empirie der Rangschranke, Zenodo vorgemerkt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Auftrag** `erkundung/steigung-150-31/auftrag-antigravity-empirie-rangschranke.md`: Antigravity (Gemini 4 Neon, Reasoning hoch, Lauf über Nacht) prüft die Rangschranke (9) und die beiden neuen Koszul-Identitäten der Grenzanalyse an echten Zerlegungen. Testmenge: HK-Baustein, das Beispiel für m = 15, bewegte Zerlegungen, Summen, zufällige Basiswechsel. Ein Gegenbeispiel würde Fables parallelen Beweisversuch sparen.
+- **Vorgemerkt:** Zu den Palomar-Einreichungen sollen später Manuskripte auf Zenodo folgen, nur für geprüfte Ergebnisse, Upload durch Justus. Palomar hat Vorrang.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
