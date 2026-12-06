@@ -3010,3 +3010,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt (Werkzeuge, Ausstehend).
 - Verbrauch: keine Subagenten; Fremdmodell-Anfragen über die Console, nicht über die Bridge: ein Hauptlauf und sechs Folgeaufrufe. Geschätzte Kosten zum Standardpreis (8 bzw. 40 US-$ je Million Tokens, abgeleitet aus dem Batch-Preis der Bridge): Hauptlauf rund 5,52 US-$, fünf Ablehnungen zusammen rund 7,13 US-$, der kleine Aufruf rund 0,02 US-$, zusammen rund 12,67 US-$.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundvierunddreißigster Teil: Fables Antwort zu A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/claude/fable-a9-interpolation.md`** (Claude Fable, Console; im selben Verlauf wie Teil 133 nach dem neutralen Folgeauftrag „Liefere die Antwort“, Denkzeit 36 Sekunden): Der Relationenraum der zehn gepaarten Ω-Zeilen liefert für ρ = 1, 2, 3 zugleich: Rang der zehn Ω-Rahmen höchstens 5 (Satz A), einen globalen Tensor Υ, der T_P und N_P auf allen Y-Blöcken bindet (Satz B), und Σ_β δ_β ≥ 11 (Satz C); damit fällt der Fall mit 34 verschiedenen Eigenwerten β_t. Kein Zweig vollständig ausgeschlossen.
+- Kontrolle des Chats: Lemma 1 im Fall dreier konkurrenter Geraden und Satz A (ohne den Viererfall) von Hand nachgerechnet, kein Fehler gefunden. Lesenotiz: `erkundung/char2-allgemein/claude/pruefung-fable-a9-interpolation.md`.
+- Ein Versuch mit Fable in Claude Code wurde von Justus nach zwei Minuten abgebrochen; nichts abgelegt.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten; eine weitere Fremdmodell-Anfrage über die Console (Kosten bei Abfassung nicht bekannt).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
