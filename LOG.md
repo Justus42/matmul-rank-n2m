@@ -3453,3 +3453,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Stufe 13, Runde 3: Entscheidung von Justus zu S13-R3-B, Prüfvermerk B-039, Abhängigkeitsliste in Actions (Schreibhand, im Auftrag des Orchestrators)
+
+- **Entscheidung von Justus** (Projektchat, 06.12.2026, 22:02:02 UTC), im Wortlaut:
+
+  > Entscheidung zur Auslegungsfrage: Die Prüfung S13-R3-B zählt für 5.1.
+  >
+  > Begründung: Der Prüfer hat vor seinem Urteil kein Urteil zum Aussagen-Abgleich gesehen. Sein Wissen aus der eingeblendeten CLAUDE.md, dass der Satz zum Ziel der Stufe gehört, ist bei einem Aussagen-Abgleich schon mit dem Auftrag gegeben und macht ihn nicht ungültig, wenn es offengelegt ist. Die Comparator-Zeile ist kein Urteil zur selben Frage. S13-R2-A bleibt ungültig.
+  >
+  > Bitte die Entscheidung im Wortlaut ins Logbuch, die Offenlegung des Prüfers in den Prüfvermerk, und als Punkt für mich in STATUS.md: Abschnitt 5.4 ist für Aussagen-Abgleiche bei eingeblendeter CLAUDE.md zu klären. PR 602 merge ich am Ende der Runde.
+
+- **S13-R3-B** (Aussagen-Abgleich durch einen neuen Prüfer): Pull Request 602 an `stufe13` (Zweig `claude/project-thread-ii3ubp`, Commit `649ab8e`, 21:37:49 UTC), Bericht `lean/prosa/s13_r3_aussagenabgleich_pruefer.md`, Urteil „bestätigt“. Beim Eintrag nicht gemergt; Justus mergt ihn am Ende der Runde.
+- **Prüfvermerk:** Neue Behauptung B-039 (`behauptungen/B-039.md`, nur Aussage, Herkunft, Artefakt) und `pruefvermerke/B-039.md` mit den drei Urteilen zum Aussagen-Abgleich (Sol gültig; S13-R2-A nach 5.4 ungültig; S13-R3-B zählt für 5.1) und der Offenlegung des Prüfers S13-R3-B (eingeblendet `MEMORY.md` und `CLAUDE.md`; Comparator-Zeile „OK“ im Log von Job 146216633473 gesehen; laut Meldung des Orchestrators nach dem Urteil eine `CLAUDE.md` mit der Zielaussage eingeblendet, im Bericht nicht erwähnt). Je eine Zeile in den Übersichten. Status bei Anlage vermutet; **kein Statuswechsel für den Endsatz**, der Schlusslauf fehlt noch.
+- **Punkt für Justus** in `STATUS.md` (Punkt 40): Abschnitt 5.4 ist für Aussagen-Abgleiche bei eingeblendeter `CLAUDE.md` zu klären.
+- **S13-R3-A** (Abhängigkeitsliste `lean/prosa/s13_abhaengigkeiten.md`): erzeugt die Liste in Actions, weil `release.lean-lang.org` und `lakecache.blob.core.windows.net` aus dem Thread mit 403 antworten (Meldung des Orchestrators; Regel von Justus vom 26.11.2026: gesperrte Domains nennen).
