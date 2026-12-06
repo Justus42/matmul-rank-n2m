@@ -3282,3 +3282,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Stufe 13: Entscheidung von Justus zur Auslegung von Abbruchregel 3 (Schreibhand, im Auftrag des Orchestrators)
+
+- **Anlass:** Zusatzfrage der Literaturwache S13-R1-C (Pull Request 578, Merge `0e5b8c7`, 19:14:05 UTC) nach Abschnitt 3, Stufe 13, Punkt 5 des Tors.
+- **Entscheidung von Justus** (Projektchat, 06.12.2026, 19:16:56 UTC), im Wortlaut:
+
+  > Entscheidung zur Auslegungsfrage: Abbruchregel 3 greift in Stufe 13 nur, wenn eine fremde Arbeit für <3,2,m> eine untere Schranke mit Steigung von mindestens 402/83 nennt, oder eine Aussage, aus der das für n = 3 folgt. Yangs Schranke (n+2)m + n − 3 für n ≥ 4 ist kein solcher Fall: Untere Schranken für <n,2,m> mit n ≥ 4 geben nichts für <3,2,m> her. Die Stufe läuft weiter. Bitte die Entscheidung im Wortlaut ins Logbuch und als Punkt in STATUS.md: Der Satz zu Abbruchregel 3 in Abschnitt 3, Stufe 13, ist unscharf formuliert.
+
+- **Nachgeführt:** Punkt 38 in `STATUS.md` (Satz zu Abbruchregel 3 in Abschnitt 3, Stufe 13, unscharf formuliert). `PROTOKOLL.md` nicht geändert; das Protokoll ändert nur Justus. Kein Statuswechsel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
