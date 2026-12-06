@@ -19,7 +19,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil.
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertunddreiunddreißigste**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundvierunddreißigste**.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
@@ -42,6 +42,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - **Claude Console (Fable):** Justus fügt den Auftrag von Hand ins Playground ein.
   - Einstellungen: Modell `claude-fable-5-2`, max tokens 128000, Aufwand „Hoch“. Das Aufgabenbudget (Beta) ist zu empfehlen.
   - Ohne Aufgabenbudget hat ein Lauf alles mit Nachdenken verbraucht und keine Antwort geliefert. Ein Folgeauftrag im selben Verlauf hat dann funktioniert.
+  - **Keine Folgeaufträge, die nach dem Denken oder Zwischenstand fragen.** Am 06.12.2026 wurde ein solcher Folgeauftrag („auf Grundlage deiner bisherigen Überlegungen“) fünfmal mit `stop_reason: refusal`, Kategorie `reasoning_extraction`, abgelehnt (Nutzungsbedingungen); jeder Versuch kostet die volle Eingabe samt Denkblock. Nach einem Lauf ohne Text frisch neu anfangen, mit Aufgabenbudget. Dasselbe gilt für eine Fortsetzung `continue_from` in der Bridge.
 
 ## Ziele und Stand
 
@@ -50,7 +51,7 @@ Siehe `erkundung/lage-n2m.md` (Lagebild, wird überschrieben). Das Inhaltsverzei
 ## Ausstehend
 
 - **Steigung:** Claude Code liefert 402/83 über jedem Körper, falls R43 trägt (PR #551, Lesenotiz `steigung-150-31/quadratisch/pruefung-claudecode-606-char2.md`). Gegenlesung von R43, (D) und LP durch ChatGPT beauftragt (`steigung-150-31/auftrag-chatgpt-gegenlesung-r43.md`). Antigravity, Rangschranke (9) für 39/8 bei 2 ≠ 0 (`steigung-150-31/auftrag-antigravity-rangschranke.md`), laufend oder offen.
-- **A₉ bei u_Ω = 7:** ChatGPT (ρ = 1, 2) und Astra (ρ = 3, PR #548) ohne Abschluss, Lesenotiz `char2-allgemein/pruefung-a9-rho.md`. Vorschlag des Begleitchats: A₉ ruht. Ausnahme: Fable über die Console mit `char2-allgemein/auftrag-fable-a9-interpolation.md` (Prompt und alle Quellen in einer Datei), nach Freigabe durch Justus. Gegenlesung der ρ-Texte erst, wenn A₉ wieder aufgenommen wird.
+- **A₉ bei u_Ω = 7:** ChatGPT (ρ = 1, 2) und Astra (ρ = 3, PR #548) ohne Abschluss, Lesenotiz `char2-allgemein/pruefung-a9-rho.md`. Fable über die Console (`auftrag-fable-a9-interpolation.md`) lieferte keinen Text. Vorschlag des Begleitchats: A₉ ruht; höchstens noch ein frischer Lauf mit Opus 5.5 und Aufgabenbudget, nach Freigabe durch Justus.
 - **Paket 16** (PR #531): Hauptsatz für 2 ≠ 0 ohne `sorry`. In Charakteristik 2 ist R = 0, ν = 0 gefallen; offen sind w = 0 (Prosa nur in `chatgpt-restprofile-15-16.md`), ν = 1 und R = 1. Lesenotizen `pruefung-paket-16-zusammenbau.md` und `pruefung-paket-16-char2.md`. Gegenlesung der Lean-Aussagen nur durch ein Nicht-Claude-Modell.
 - **Gegenlesung durch Claude Code** zu B₁₀/B₁₁ und A₉ bei u_Ω = 7 liegt als PR #544 vor, Lesenotiz `char2-allgemein/pruefung-gegenlesung-b10-a9.md`. Kleine Korrekturen an beiden ChatGPT-Texten stehen dort. Antigravity bleibt für Texte von Fable und Claude Code.
 - **Fable über die Bridge:** Der erste Lauf (`claude:msgbatch_01EJ8XTz33GXmkknkf2wMEYZ`, Auftrag `char2-allgemein/auftrag-fable-a9-rho3.md`, `ref` `claude/a9-paket16-auftraege` bei `177b93a`) hat alle 128.000 Tokens zum Denken verbraucht und keinen Text geliefert (rund 2,85 US-$). Im Bridge-Projekt wird eine Fortsetzung `continue_from` über die Batch-ID geplant; das Ergebnis ist bis etwa 04.01.2027 abrufbar. Ein neuer Lauf nur nach Freigabe durch Justus. Fables Antwort braucht eine Gegenlesung durch ein Nicht-Claude-Modell.

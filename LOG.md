@@ -2999,3 +2999,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertunddreiunddreißigster Teil: Fable über die Console ohne Text
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Fable über die Claude Console** (von Justus von Hand gestartet, Auftrag `erkundung/char2-allgemein/auftrag-fable-a9-interpolation.md`): Der Lauf verbrauchte 50.199 Eingabe- und 128.000 Ausgabe-Tokens, nur Denken, kein Text (1259 s).
+- Ein Folgeauftrag, den der Begleitchat vorgeschlagen hatte, bat um einen Zwischenstand „auf Grundlage der bisherigen Überlegungen“. Er wurde in fünf Versuchen mit `stop_reason: refusal`, Kategorie `reasoning_extraction`, abgelehnt: Die Bitte, das interne Denken herauszuschreiben, verstößt gegen die Nutzungsbedingungen. Dazu kam ein kleiner Aufruf mit 2.220 Eingabe-Tokens ohne Ausgabe. Die Formulierung des Folgeauftrags war ein Fehler des Begleitchats; die Übergabe vermerkt jetzt, solche Folgeaufträge zu unterlassen.
+- Kein Ergebnis zu A₉. Vorschlag des Begleitchats: A₉ ruht.
+- Übergabe nachgeführt (Werkzeuge, Ausstehend).
+- Verbrauch: keine Subagenten; Fremdmodell-Anfragen über die Console, nicht über die Bridge: ein Hauptlauf und sechs Folgeaufrufe. Geschätzte Kosten zum Standardpreis (8 bzw. 40 US-$ je Million Tokens, abgeleitet aus dem Batch-Preis der Bridge): Hauptlauf rund 5,52 US-$, fünf Ablehnungen zusammen rund 7,13 US-$, der kleine Aufruf rund 0,02 US-$, zusammen rund 12,67 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
