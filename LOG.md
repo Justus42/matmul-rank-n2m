@@ -2856,3 +2856,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundneunzehnter Teil: A-Familie
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-a-familie-9-11.md`** (ChatGPT, Fenster der Restprofile): kein Ausschluss. Neu sind die einheitliche Präsentation, das Faserverbot für einzelne a-Punkte, ein Blocksystem ohne Ausgabevektoren und ohne einzelne Y-Summanden, die Quartik (31) für A₁₀ in Charakteristik 2, die Brücke (38) zu A₉ und die Kopplung (39) für A₁₁ mit ℓ-Rang eins.
+- Kontrolle des Chats: beide Anhangsskripte ausgeführt, Ausgaben identisch; (36)–(39) nachvollzogen. Lesenotiz: `erkundung/char2-allgemein/pruefung-a-familie-9-11.md`.
+- Auftrag an GPT 6.2 Astra, abgesprochen mit Justus als Rückfall nach ChatGPT: `erkundung/char2-allgemein/openrouter/auftrag-astra-a-familie.md`. Abgabe als Batch über die Bridge, Antwort folgt unter `openrouter/`.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
