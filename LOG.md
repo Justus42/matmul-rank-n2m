@@ -2999,3 +2999,36 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertunddreiunddreißigster Teil: Fable über die Console ohne Text
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Fable über die Claude Console** (von Justus von Hand gestartet, Auftrag `erkundung/char2-allgemein/auftrag-fable-a9-interpolation.md`): Der Lauf verbrauchte 50.199 Eingabe- und 128.000 Ausgabe-Tokens, nur Denken, kein Text (1259 s).
+- Ein Folgeauftrag, den der Begleitchat vorgeschlagen hatte, bat um einen Zwischenstand „auf Grundlage der bisherigen Überlegungen“. Er wurde in fünf Versuchen mit `stop_reason: refusal`, Kategorie `reasoning_extraction`, abgelehnt: Die Bitte, das interne Denken herauszuschreiben, verstößt gegen die Nutzungsbedingungen. Dazu kam ein kleiner Aufruf mit 2.220 Eingabe-Tokens ohne Ausgabe. Die Formulierung des Folgeauftrags war ein Fehler des Begleitchats; die Übergabe vermerkt jetzt, solche Folgeaufträge zu unterlassen.
+- Kein Ergebnis zu A₉. Vorschlag des Begleitchats: A₉ ruht.
+- Übergabe nachgeführt (Werkzeuge, Ausstehend).
+- Verbrauch: keine Subagenten; Fremdmodell-Anfragen über die Console, nicht über die Bridge: ein Hauptlauf und sechs Folgeaufrufe. Geschätzte Kosten zum Standardpreis (8 bzw. 40 US-$ je Million Tokens, abgeleitet aus dem Batch-Preis der Bridge): Hauptlauf rund 5,52 US-$, fünf Ablehnungen zusammen rund 7,13 US-$, der kleine Aufruf rund 0,02 US-$, zusammen rund 12,67 US-$.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundvierunddreißigster Teil: Fables Antwort zu A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/claude/fable-a9-interpolation.md`** (Claude Fable, Console; im selben Verlauf wie Teil 133 nach dem neutralen Folgeauftrag „Liefere die Antwort“, Denkzeit 36 Sekunden): Der Relationenraum der zehn gepaarten Ω-Zeilen liefert für ρ = 1, 2, 3 zugleich: Rang der zehn Ω-Rahmen höchstens 5 (Satz A), einen globalen Tensor Υ, der T_P und N_P auf allen Y-Blöcken bindet (Satz B), und Σ_β δ_β ≥ 11 (Satz C); damit fällt der Fall mit 34 verschiedenen Eigenwerten β_t. Kein Zweig vollständig ausgeschlossen.
+- Kontrolle des Chats: Lemma 1 im Fall dreier konkurrenter Geraden und Satz A (ohne den Viererfall) von Hand nachgerechnet, kein Fehler gefunden. Lesenotiz: `erkundung/char2-allgemein/claude/pruefung-fable-a9-interpolation.md`.
+- Ein Versuch mit Fable in Claude Code wurde von Justus nach zwei Minuten abgebrochen; nichts abgelegt.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten; eine weitere Fremdmodell-Anfrage über die Console (Kosten bei Abfassung nicht bekannt).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundfünfunddreißigster Teil: Gegenlesung zu R43 und Steigung 402/83
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/steigung-150-31/quadratisch/chatgpt-gegenlesung-r43.md`** (ChatGPT): R43 trägt charakteristikfrei; direkte Elimination (C1) gibt 402m ≤ 83·R_K(⟨3,2,m⟩) über jedem Körper. Claudes Einwand gegen den rein diagonalen Restkern trägt nicht: Im vollständigen Dreieckszeugen erzwingt f₀ = 0 schon y = 0; die alten Kappen der Restprofile gelten. Zusätzlich 1806/373 in Charakteristik 2 ohne R43. LP-Optima mit unabhängigem Zertifikatscheck bestätigt. Lean-Bauplan für 402/83.
+- Kontrolle des Chats: Prüfskript ausgeführt, Ausgabe zeichengleich; Elimination zu (C1) und der Schritt y = 0 von Hand nachgerechnet. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-chatgpt-gegenlesung-r43.md`.
+- Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-fable-a9.md`: ChatGPT liest Fables Sätze A bis C zu A₉ gegen, Satz C zuerst.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
