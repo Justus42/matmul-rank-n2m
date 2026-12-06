@@ -724,6 +724,30 @@ theorem c16_w0_R0_false_of_WP1 (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F
     · exact ⟨by rw [h.2.1]; omega, h.2.2.1⟩
   omega
 
+/-- (A11), §1.2, `w = 0`, `R = 1`, characteristic 2, **under the presentation `H ⊆ WP₁`**:
+with `u = 2`, `q = 1` (so `ℓ = 0`, `q_Y = 0`) and `dim EE = 1` the witness gives
+`24 ≤ dim HP₂ + 3 + dim D_E`, and (A10) forces full diagonal saturation `D_E = D_H`,
+i.e. every triple of `D_H` has its three entries in `E`. -/
+theorem c16_w0_R1_DE_eq_DH (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hg : g M = 0) (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3) (hB : bE M = 3)
+    (hWH : H M ≤ subP1 M (V0 M)) (hu : uDim M = 2) (hq : qDim M = 1)
+    (hEE : finrank F (EE M) = 1) : DE M = DH M := by
+  have hn' : finrank F (H M) = 7 := by
+    have : n M = (finrank F (H M) : ℤ) := rfl
+    omega
+  have hs' : finrank F (V0 M) = 3 := by
+    have : s M = (finrank F (V0 M) : ℤ) := rfl
+    omega
+  have hE := finrank_HE_add_bE M
+  have h6 := six_E_le M
+  have hw := triangle_witness hm hs hTwo
+  have hDE := Submodule.finrank_mono (DE_le_DH (M := M))
+  have hDH := finrank_DH_add_HP2_le hm hn' hs' hWH
+  have hqY := qY_le_ell hs
+  have hell := ell_eq M hs
+  have heq : finrank F (DE M) = finrank F (DH M) := by omega
+  exact Submodule.eq_of_le_of_finrank_eq (DE_le_DH (M := M)) heq
+
 end DiagSurj
 
 end YangBounds.Slope.Brent
