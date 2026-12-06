@@ -3453,3 +3453,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertsechsundfünfzigster Teil: Gegenlesung des A₁₀-Piloten und Überdeckungsplan
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Fable** (Claude Code, PR #604, `erkundung/char2-allgemein/claude/fable-gegenlesung-a10-pilot.md`): Dreipunkt-Lemma, G1 bis G6 und die Enumeration tragen; eigener Nachbau ohne Symmetriereduktion ebenfalls ohne Blatt. Tragend ist allein die Klassenregel.
+- **Überdeckungsplan:** sieben neue Hilfsaussagen Z1 bis Z7 und neun Kartentypen. Eine grobe Zählung ergibt 10⁵ bis 10⁶ Zahlentypen. Hoffnung auf ein einheitliches Prosa-Argument für die Dreipunkt-Familie; für s_ω ≠ 0 fehlt ein Gedanke.
+- **Lesenotiz** `claude/pruefung-fable-gegenlesung-a10-pilot.md`.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

@@ -9,7 +9,7 @@ Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den 
 | m | Charakteristik ≠ 2 | Charakteristik 2 | Fundstelle |
 |---|---|---|---|
 | 9 | Yang + 1 in Lean (Pakete bis 11) | Fall B in Lean ausgeschlossen; **Fall A = A₉ offen** | `steigung-150-31/lean/`, `fable-char2/`, `char2-allgemein/` |
-| 10 | **offen:** A₁₀ (reduziert auf u_Ω ∈ {8, 9}, `chatgpt-a10-ungerade.md`, von Fable gegengelesen; regulärer Dreipunkt-Pilot leer, `chatgpt-a10-pilot.md`) | **offen:** A₁₀, B₁₀; C₁₀ in Prosa ausgeschlossen | `char2-allgemein/chatgpt-restprofile-9-11.md` |
+| 10 | **offen:** A₁₀ (reduziert auf u_Ω ∈ {8, 9}, `chatgpt-a10-ungerade.md`, von Fable gegengelesen; regulärer Dreipunkt-Pilot leer, `chatgpt-a10-pilot.md`, von Fable gegengelesen; volle Überdeckung grob 10⁵ bis 10⁶ Zahlentypen) | **offen:** A₁₀, B₁₀; C₁₀ in Prosa ausgeschlossen | `char2-allgemein/chatgpt-restprofile-9-11.md` |
 | 11 | **offen:** A₁₁, E₁₁ | **offen:** A₁₁, E₁₁, B₁₁, C₁₁; D₁₁, F₁₁ in Prosa ausgeschlossen | ebenda |
 | 12–15 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 15 |
 | 16 | Yang + 1 in Lean über jedem Körper (Pakete 16, PR #531, #564, #575, #588), ohne `sorry` | ebenso | `paket-16/`, Aussagen von Antigravity abgeglichen (PR #594) |
