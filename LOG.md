@@ -3186,3 +3186,57 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **`STATUS.md`:** Stand-Zeile zu Protokoll 0.15 ergänzt, die Zeile zu 0.14 als „Protokoll davor“ belassen.
 - Nicht nachgeführt, weil nicht Gegenstand des Auftrags: die Zeile zu B-037 in der Tabelle von `STATUS.md` und in `pruefvermerke/README.md` nennt noch „bei keinem Register eingereicht“, laut Logbuch (03.12.2026) ist B-037 als PALOMAR-2026-12-03-000060 registriert.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+
+## 06.12.2026 · Start Stufe 13 (Schreibhand, im Auftrag des Orchestrators, in Git und Actions nachgesehen)
+
+- **Startnachricht von Justus** (Projektchat, 06.12.2026, 19:00:31 UTC), im Wortlaut:
+
+  > Startnachricht Stufe 13. Protokoll 0.15 liegt auf main (Pull Request 570, Merge 2e0ed0e). Lies PROTOKOLL.md, CLAUDE.md, STATUS.md und LOG.md neu und bestätige mir die Version.
+  >
+  > Vor Runde 1 bitte nachführen:
+  > - den Logbuch-Eintrag und die Stand-Zeile in STATUS.md zu Protokoll 0.15 (fehlen beide noch)
+  > - die Zeile zu B-038 in pruefvermerke/README.md und in der Tabelle von STATUS.md: liegt seit Pull Request 348 auf main (Merge 7cfdd4b, 01.12.2026), Registerstand nach dem Logbuch
+  >
+  > Dann Stufe 13 nach Abschnitt 3:
+  > - Sammelzweig stufe13 aus main anlegen und in die Workflows aufnehmen. Workflow-Änderungen gehen an stufe13, nicht an main.
+  > - Im Start-Eintrag die SHA-256-Summen der 19 Quelldateien festhalten und gegen den Stand von main bei 42fbe80 vergleichen. Weicht eine Datei ab, halte an und frag mich.
+  > - Runde 1 und 2 nur die fünf Punkte des Tors. Die Portierung ist zeichengleich; nichts wird gekürzt, umbenannt oder überarbeitet.
+  > - lean/ auf main und alles unter erkundung/ bleiben unverändert. Pull Requests der laufenden Erkundung sind nicht deine Sache.
+  >
+  > Was nicht als gegeben gilt: alles unter erkundung/, auch die Lean-Dateien der Kette, die Paketberichte und die Prosa. Die Abgleiche durch ChatGPT, die Lesenotizen pruefung-*.md, die Paketberichte und erkundung/lage-n2m.md stehen auf keiner Positivliste.
+  >
+  > Fremdmodelle: Die drei Anfragen aus Abschnitt 3 sind mit dem Protokoll freigegeben (eine an Astra für die Wegprüfung, bis zu zwei an Sol für den Aussagen-Abgleich, die zweite nur bei geänderter Aussagen-Datei). Mehr nicht.
+  >
+  > Kein README, keine Ergebnisseite, keine Einreichung. Der Merge von stufe13 nach main wartet auf meine Freigabe. Am Tor und am Ende bitte Bericht mit Verbrauch.
+
+- **Version:** `PROTOKOLL.md` und `CLAUDE.md` auf `main` bei `2e0ed0e` gelesen: Version 0.15 (Stand 06.12.2026).
+- **Vor Runde 1:** Logbuch-Eintrag und Stand-Zeile zu Protokoll 0.15 und Zeile B-038 nachgeführt (Eintrag davor; Pull Request 571, Commit `5ed9f5e`, Merge `c01a840507654322e807096574365194a5b3e312`, 19:02:54 UTC).
+- **SHA-256 der 19 Quelldateien** (Pfade unter `erkundung/`, Ziel unter `lean/` nach Abschnitt 3), berechnet mit `git show <commit>:<pfad> | sha256sum` bei `42fbe80` (`42fbe80c8a221aca6e45e106439f3fe9727f681a`, Ausgangsstand nach Abschnitt 3), bei `2e0ed0e` (Merge von Protokoll 0.15), bei `c01a840` (`main` beim Anlegen des Sammelzweigs) und bei `63fc0bd` (`stufe13` nach Aufnahme in die Workflows):
+
+| Nr. | Quelle | Ziel | SHA-256 bei `42fbe80` | Vergleich |
+|---|---|---|---|---|
+| 1 | `steigung-bauplan/paket-a/SlopePolynomial.lean` | `YangBounds/SlopePolynomial.lean` | `e4db8dd3292f573b42b433c28f283007d7a4cb9d7651978a86c2d32f0239c42d` | gleich |
+| 2 | `steigung-bauplan/paket-b/SlopeFrame.lean` | `YangBounds/SlopeFrame.lean` | `f32a01f9b4f1658c76b095431bcc92f51a7440165468ab8b04c47ce6618ca416` | gleich |
+| 3 | `steigung-bauplan/paket-d/SlopeErrorSpace.lean` | `YangBounds/SlopeErrorSpace.lean` | `f830efcb9976278a3b1d006b5b6f4037bb69d416c0681f5e0036a21b999b14c4` | gleich |
+| 4 | `steigung-bauplan/paket-e/SlopeMovingRelations1.lean` | `YangBounds/SlopeMovingRelations1.lean` | `ff999968ba60be21654392fd549b4c16e4a5fc12793cc6a8e50910c9f584b0ba` | gleich |
+| 5 | `steigung-bauplan/paket-f/SlopeDimensionsIntegrated.lean` | `YangBounds/SlopeDimensions.lean` | `8c40912a400b90330f5b270432d281ffc60e1970fa6e8d4301663b923d47f3d8` | gleich |
+| 6 | `steigung-150-31/lean/paket-1/SlopeBrentFixed.lean` | `YangBounds/SlopeBrentFixed.lean` | `d0b09190df9c41d028ad06557b7ee265402dbff23ccce46d46ab37dc2996c85b` | gleich |
+| 7 | `steigung-150-31/lean/paket-2/SlopeBrentMoving.lean` | `YangBounds/SlopeBrentMoving.lean` | `a02403d57c8fb0943125e7281dbe88556838b7ecccf804a95eb13dab65e6bc66` | gleich |
+| 8 | `steigung-150-31/lean/paket-3/SlopeQuadratic.lean` | `YangBounds/SlopeQuadratic.lean` | `018d3bad30cc7054ca72ac58bf5dcce2f1c07a5344fe7b6559d37b0b71ff5001` | gleich |
+| 9 | `steigung-150-31/lean/paket-4/SlopeQuadraticBound.lean` | `YangBounds/SlopeQuadraticBound.lean` | `58227ac8c822bf994eafe399fa75accb345e035897ea3242b57fefafbc4f449a` | gleich |
+| 10 | `steigung-150-31/lean/paket-5/SlopeGrowth.lean` | `YangBounds/SlopeGrowth.lean` | `879ed0f6655cedb31aabd5bb36cef2312808f360ab6cb85a34522731be1baafe` | gleich |
+| 11 | `steigung-150-31/lean/paket-6/SlopeGrowthTwo.lean` | `YangBounds/SlopeGrowthTwo.lean` | `67c3cc72b79ae979dcafdbc19b661da2e6c11d7c4417ba776b51427da6aa6042` | gleich |
+| 12 | `steigung-150-31/lean/paket-6/SlopeFiberK52.lean` | `YangBounds/SlopeFiberK52.lean` | `9d69951041c41c746cfb90e36e1d8f11bb63b730ffc6f9fa6b53316d5c47ff5c` | gleich |
+| 13 | `steigung-150-31/lean/paket-11/SlopeHasse.lean` | `YangBounds/SlopeHasse.lean` | `70402386a3db183770f52f8e31a682aedb9855d201085e3a138dcc38142a136f` | gleich |
+| 14 | `steigung-150-31/lean/paket-13/SlopeOmega.lean` | `YangBounds/SlopeOmega.lean` | `a99df51d1cb15d8514f294f3433046e2062ff2a68843aedfc3c3201e35b65137` | gleich |
+| 15 | `steigung-150-31/lean/paket-14/SlopeRestProfiles.lean` | `YangBounds/SlopeRestProfiles.lean` | `e473a55dfe98876df401e442fac30067ffe99a14e203f731f6589d3b5123c7f5` | gleich |
+| 16 | `steigung-150-31/lean/paket-14/SlopeTwentyOne.lean` | `YangBounds/SlopeTwentyOne.lean` | `d148b252cb29e399145639c19c4cd0d42b3b2c1749f90a2ac7bad24e87d164a8` | gleich |
+| 17 | `steigung-150-31/lean/paket-17/SlopeKappa.lean` | `YangBounds/SlopeKappa.lean` | `271e43771eef44f810489b137d19cd4703b7518cbab56eb93d2e1d7af5d546ec` | gleich |
+| 18 | `steigung-150-31/lean/paket-17/ChallengeSlope40283.lean` | `MatMulRank/ChallengeSlope40283.lean` | `ed0adda2f33dad8216f2ed6f236bb2674fe2e24c53cd4494846ccd1021237d9f` | gleich |
+| 19 | `steigung-150-31/lean/paket-17/SolutionSlope40283.lean` | `MatMulRank/SolutionSlope40283.lean` | `9c01c160a762dc48faa650368f3bc334fb274721b670c62bb7e05ead7fc3f98f` | gleich |
+
+- **Ergebnis des Vergleichs:** Alle 19 Summen sind bei `2e0ed0e`, `c01a840` und `63fc0bd` gleich denen bei `42fbe80`. Keine Abweichung, kein Anhalten. `git diff 42fbe80 c01a840` zeigt unter `erkundung/steigung-bauplan/`, `erkundung/steigung-150-31/lean/` und `lean/` keine Änderung.
+- **Sammelzweig `stufe13`** aus `main` bei `c01a840` angelegt (Schreibhand, per `git push`, 19:03 UTC). Aufnahme in die Workflows: Pull Request 572 an `stufe13` (Commit `f6f8948`; `stufe13` in den Push-Zweigen von `lean-project.yml`, `zweitlauf.yml`, `zweitlauf-b016.yml` und `comparator.yml`, eine Kommentarzeile in `zweitlauf.yml`), Merge `63fc0bd9db054c7058e31c79dd55090a9f61f467`, 19:03:32 UTC. Auf `main` ändert sich an den Workflows nichts.
+- **Läufe auf `63fc0bd`** (Push, 19:03:35 UTC): Bau 47689045778, Zweitlauf 47689045710, Zweitlauf B-016 47689045780, Comparator 47689045890; liefen beim Eintrag noch.
+- **Vorgaben von Justus zur Stufe** (aus der Startnachricht oben): Runde 1 und 2 nur die fünf Punkte des Tors; zeichengleiche Portierung, nichts gekürzt, umbenannt oder überarbeitet; `lean/` auf `main` und alles unter `erkundung/` unverändert, Pull Requests der laufenden Erkundung nicht Sache der Stufe; nichts unter `erkundung/` gilt als gegeben, die Abgleiche durch ChatGPT, die Lesenotizen `pruefung-*.md`, die Paketberichte und `erkundung/lage-n2m.md` stehen auf keiner Positivliste; höchstens drei Fremdmodell-Anfragen (eine an Astra für die Wegprüfung, bis zu zwei an Sol für den Aussagen-Abgleich, die zweite nur bei geänderter Aussagen-Datei); kein README, keine Ergebnisseite, keine Einreichung; Merge von `stufe13` nach `main` nur nach Freigabe von Justus; Bericht mit Verbrauch am Tor und am Ende.
+- Verbrauch bis hier: keine Subagenten, keine Fremdmodell-Anfrage. Dauer aus Git: Startnachricht 19:00:31 UTC bis Merge von Pull Request 572 19:03:32 UTC, etwa 3 Minuten.
