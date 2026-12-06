@@ -1091,6 +1091,256 @@ theorem c16_B3_branch_two (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0
 
 end BranchRZero
 
+section Pencil
+
+variable {K : Type*} [Field K] {V W : Type*} [AddCommMonoid V] [Module K V] [AddCommGroup W]
+  [Module K W] [FiniteDimensional K W]
+
+/-- Lower semicontinuity of the rank in a pencil: outside finitely many `t`, the rank of
+`f + t g` is at least its value at `t₀`. Proof with one nonvanishing `r × r` minor of
+`f + t₀ g`, which is a polynomial in `t`. -/
+theorem pencil_rank_lsc (f g : V →ₗ[K] W) (t₀ : K) :
+    {t : K | finrank K (LinearMap.range (f + t • g)) <
+      finrank K (LinearMap.range (f + t₀ • g))}.Finite := by
+  classical
+  set L₀ := f + t₀ • g
+  set r := finrank K (LinearMap.range L₀)
+  let b : Module.Basis (Fin r) K (LinearMap.range L₀) := Module.finBasis K _
+  have hpre : ∀ j, ∃ y, L₀ y = (b j : W) := fun j => (b j).2
+  choose v hv using hpre
+  obtain ⟨φ, hφ⟩ := LinearMap.exists_extend (b.equivFun.toLinearMap)
+  have hφb : ∀ j, φ (b j : W) = Pi.single j 1 := by
+    intro j
+    have := LinearMap.congr_fun hφ (b j)
+    simp only [LinearMap.comp_apply, Submodule.subtype_apply, LinearEquiv.coe_coe] at this
+    rw [this]
+    funext i
+    simp [Pi.single_apply, eq_comm]
+  let Pm : Matrix (Fin r) (Fin r) (Polynomial K) := fun i j =>
+    Polynomial.C (φ (f (v j)) i) + Polynomial.X * Polynomial.C (φ (g (v j)) i)
+  let A : K → Matrix (Fin r) (Fin r) K := fun t i j => φ ((f + t • g) (v j)) i
+  have hev : ∀ t, (Pm.det).eval t = (A t).det := by
+    intro t
+    have := RingHom.map_det (Polynomial.evalRingHom t) Pm
+    rw [Polynomial.coe_evalRingHom] at this
+    rw [this]
+    congr 1
+    ext i j
+    change Polynomial.evalRingHom t (Pm i j) = _
+    simp only [Pm, A, Polynomial.coe_evalRingHom, Polynomial.eval_mul,
+      Polynomial.eval_C, Polynomial.eval_X, LinearMap.add_apply, LinearMap.smul_apply, map_add,
+      map_smul, Pi.add_apply, Pi.smul_apply, smul_eq_mul]
+  have hA0 : A t₀ = 1 := by
+    ext i j
+    simp only [A]
+    change φ (L₀ (v j)) i = _
+    rw [hv, hφb, Pi.single_apply, Matrix.one_apply]
+  have hD : Pm.det ≠ 0 := by
+    intro h
+    have := hev t₀
+    rw [h, Polynomial.eval_zero, hA0, Matrix.det_one] at this
+    exact zero_ne_one this
+  refine (Polynomial.finite_setOfPred_isRoot hD).subset fun t ht => ?_
+  simp only [Set.mem_ofPred_eq] at ht ⊢
+  by_contra hne
+  have hdet : (A t).det ≠ 0 := by rw [← hev]; exact hne
+  let w : Fin r → LinearMap.range (f + t • g) := fun j => ⟨(f + t • g) (v j), ⟨v j, rfl⟩⟩
+  have hli : LinearIndependent K w := by
+    rw [Fintype.linearIndependent_iff]
+    intro c hc
+    have hc' : ∑ j, c j • (f + t • g) (v j) = 0 := by
+      have := congrArg Subtype.val hc
+      simpa [w] using this
+    have hm : (A t).mulVec c = 0 := by
+      funext i
+      have := congrFun (congrArg φ hc') i
+      simp only [map_sum, map_smul, Finset.sum_apply, Pi.smul_apply, smul_eq_mul,
+        map_zero, Pi.zero_apply] at this
+      simp only [Matrix.mulVec, dotProduct, A, Pi.zero_apply]
+      rw [← this]
+      exact Finset.sum_congr rfl fun j _ => mul_comm _ _
+    exact congrFun (Matrix.eq_zero_of_mulVec_eq_zero hdet hm)
+  have := hli.fintype_card_le_finrank
+  simp only [Fintype.card_fin] at this
+  omega
+
+/-- The generic rank of a pencil: there is `t₀` with maximal rank, every `t` outside a finite
+set has exactly this rank, and over an infinite field the rank of `g` (the direction `(0, 1)`)
+is at most the generic rank. -/
+theorem pencil_rank_generic [Infinite K] (f g : V →ₗ[K] W) :
+    ∃ t₀ : K, (∀ t : K, finrank K (LinearMap.range (f + t • g)) ≤
+        finrank K (LinearMap.range (f + t₀ • g))) ∧
+      {t : K | finrank K (LinearMap.range (f + t • g)) ≠
+        finrank K (LinearMap.range (f + t₀ • g))}.Finite ∧
+      finrank K (LinearMap.range g) ≤ finrank K (LinearMap.range (f + t₀ • g)) := by
+  classical
+  set rk : K → ℕ := fun t => finrank K (LinearMap.range (f + t • g))
+  have hbd : ∀ t, rk t ≤ finrank K W := fun t => Submodule.finrank_le _
+  let P : ℕ → Prop := fun n => ∃ t, rk t = n
+  have hN := Nat.findGreatest_spec (P := P) (hbd 0) ⟨0, rfl⟩
+  obtain ⟨t₀, ht₀⟩ := hN
+  have hmax : ∀ t, rk t ≤ rk t₀ := fun t => by
+    rw [ht₀]; exact Nat.le_findGreatest (hbd t) ⟨t, rfl⟩
+  have hfin : {t : K | rk t ≠ rk t₀}.Finite :=
+    (pencil_rank_lsc f g t₀).subset fun t ht => lt_of_le_of_ne (hmax t) ht
+  refine ⟨t₀, hmax, hfin, ?_⟩
+  -- the direction `(0, 1)`
+  have hS' := pencil_rank_lsc g f 0
+  have hT : (Inv.inv ⁻¹' {t : K | rk t ≠ rk t₀}).Finite :=
+    hfin.preimage (inv_injective.injOn)
+  have hU := ((hS'.union hT).union (Set.finite_singleton (0 : K)))
+  obtain ⟨s, -, hs⟩ := ((Set.infinite_univ (α := K)).sdiff hU).nonempty
+  simp only [Set.mem_union, Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_singleton_iff,
+    not_or, not_lt, not_not] at hs
+  obtain ⟨⟨h1, h2⟩, hs0⟩ := hs
+  have e : g + s • f = s • (f + s⁻¹ • g) := by
+    rw [smul_add, smul_smul, mul_inv_cancel₀ hs0, one_smul, add_comm]
+  rw [zero_smul, add_zero, e, LinearMap.range_smul _ _ hs0] at h1
+  calc finrank K (LinearMap.range g) ≤ rk s⁻¹ := h1
+    _ = rk t₀ := h2
+
+end Pencil
+
+section Generic
+
+variable {k : Type v} [Field k] {m r : ℕ}
+variable {alg : BilinearAlgorithm k 3 2 m r}
+variable {M : BilinearAlgorithm (RatFunc k) 3 2 m r}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin r → F)
+local notation "H" => S8.f0N
+
+/-- `c16_B3_branch_any` for an arbitrary good direction `λ` (same proof). -/
+theorem c16_B3_branch_of_good (hm : Moves alg M) (hs : Scaled M) (hg : g M = 0) (hd : d M = 1)
+    (hn : n M = 7) (hsv : s M = 3) (hB : bE M = 3) (l : Fin 2 → F) (hgood : GoodDirection M l) :
+    finrank F (Isp M) ≤ 1 ∧ finrank F (Tsp M) ≤ 1 ∧
+      rE M l ≤ 1 ∧ finrank F (HP2 M) ≤ 18 + 3 * finrank F (Isp M) ∧
+      ((nuL M l = 1 ∧ rE M l = 0 ∧ uDim M = 1 ∧ qDim M = 1 ∧ sigL M l = 1 ∧ epsL M l = 2) ∨
+       (nuL M l = 0 ∧ uDim M = 2 ∧ qDim M = 1 ∧ aU M = 1 ∧
+         (rE M l = 1 → aB M = 1 ∧ epsL M l = 2 ∧ sigL M l = 2 ∧ finrank F (EE M) = 1))) := by
+  have hnz := hgood.1
+  have hn' : finrank F (H M) = 7 := by
+    have : n M = (finrank F (H M) : ℤ) := rfl
+    omega
+  have hs' : finrank F (V0 M) = 3 := by
+    have : s M = (finrank F (V0 M) : ℤ) := rfl
+    omega
+  obtain ⟨hHP, hw⟩ := c16_HP2_le hm hn' hs'
+  have hst := finrank_V0_le_T_add_bE M
+  have htt := rank_filter hm hs l hgood
+  have hm1 := min_le_left (d M) (min (2 * (rE M l : ℤ)) (2 * (nu M l : ℤ)))
+  have hm2 := (min_le_right (d M) (min (2 * (rE M l : ℤ)) (2 * (nu M l : ℤ)))).trans
+    (min_le_left _ _)
+  have hm3 := (min_le_right (d M) (min (2 * (rE M l : ℤ)) (2 * (nu M l : ℤ)))).trans
+    (min_le_right _ _)
+  rw [nu_eq_nuL] at hm1 hm2 hm3 htt
+  have hEEd := finrank_EE_le_d hm hs
+  have hEER := rank_EE_le M l hgood
+  have he := rank_directional_H_eq M hs l hnz
+  have hle := Submodule.finrank_mono
+    (LinearMap.range_comp_le_range (Submodule.inclusion (f0N_le_HLambda M l)) (directionalF M l))
+  change finrank F (LinearMap.range (directionalOnH M l)) ≤ _ at hle
+  have hpair := finrank_pair_eq' (directionalU M l) (directionalW M l)
+  change finrank F (LinearMap.range (directionalF M l)) = _ at hpair
+  have hε := moving_direction_bound hm hs l
+  have hq := omega_projection_bound_of_dir M hs l hnz
+  have hq' : (qDim M : ℤ) = finrank F ((KOn (Om M)).map (P M)) := rfl
+  have hud := uDim_le_d_add_q M hs hg
+  have hℓ := ell_eq M hs
+  have hν := nu_le_ell M hs l
+  have hdℓ := d_sub_aU_le_ell M hs
+  have haU := aU_le_d M hs
+  have hεν := eps_le_nu_add_u M hs l
+  have hσu := sig_le_u M hs l
+  have hνσ := nuL_add_sigL_le hm hs l hnz
+  have hRA := rE_le_aU_add_nuL hm hs l
+  have heps : epsilon M l = epsL M l := rfl
+  have heps' : finrank F (LinearMap.range (directionalU M l)) = epsL M l := rfl
+  have hsig : finrank F ((LinearMap.ker (directionalU M l)).map (directionalW M l)) = sigL M l :=
+    rfl
+  have hsdef : s M = (finrank F (V0 M) : ℤ) := rfl
+  have hR1 : rE M l ≤ 1 := by omega
+  by_cases hν0 : nuL M l = 0
+  · have hY : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0 := by
+      have hbot := Submodule.finrank_eq_zero.mp hν0
+      intro h
+      have : onSet (Yset M) (uOnH M l h) ∈
+          (LinearMap.range (directionalU M l)).map (onSet (Yset M)) :=
+        ⟨_, ⟨_, rfl⟩, rfl⟩
+      rw [hbot] at this
+      exact (Submodule.mem_bot F).mp this
+    have hB2 := bE_le_U_sup_bU M hs l hnz hY
+    have hsup := finrank_U_sup_bU M
+    have hRa := rE_le_aB M hs l hY
+    have hab := aB_le_aU M hs hg
+    refine ⟨hw, by omega, hR1, hHP, Or.inr ⟨hν0, by omega, by omega, by omega, ?_⟩⟩
+    intro hR
+    have hEE1 : 1 ≤ finrank F (EE M) := by
+      have : rE M l ≤ finrank F (EE M) := rE_le_EE l
+      omega
+    refine ⟨by omega, by omega, by omega, by omega⟩
+  · refine ⟨hw, by omega, hR1, hHP, Or.inl ⟨by omega, by omega, by omega, by omega,
+      by omega, by omega⟩⟩
+
+theorem uOnHE_pencil (t : F) :
+    uOnHE M ![1, t] = uOnHE M (direction 0) + t • uOnHE M (direction 1) := by
+  ext h
+  simp only [uOnHE, LinearMap.domRestrict_apply, LinearMap.add_apply, LinearMap.smul_apply]
+  rw [uOnH_lin]
+  simp
+
+theorem uY_pencil (t : F) :
+    (onSet (Yset M)).comp (uOnH M ![1, t]) =
+      (onSet (Yset M)).comp (uOnH M (direction 0)) +
+        t • (onSet (Yset M)).comp (uOnH M (direction 1)) := by
+  refine LinearMap.ext fun h => ?_
+  simp only [LinearMap.comp_apply, LinearMap.add_apply, LinearMap.smul_apply]
+  rw [uOnH_lin, map_add, map_smul, map_smul]
+  simp
+
+/-- Goal 1 applied to `C16`: outside a finite set of `t`, every direction `(1, t)` is good, and
+all of them have the same `R` and the same rank of the `Y`-part of the first error on `H`
+(the generic values). -/
+theorem generic_good_directions (hs : Scaled M) :
+    ∃ S : Finset F, ∀ t t' : F, t ∉ S → t' ∉ S →
+      GoodDirection M ![1, t] ∧ rE M ![1, t] = rE M ![1, t'] ∧
+      finrank F (LinearMap.range ((onSet (Yset M)).comp (uOnH M ![1, t]))) =
+        finrank F (LinearMap.range ((onSet (Yset M)).comp (uOnH M ![1, t']))) := by
+  classical
+  let : Infinite F := infinite_ratFunc k
+  obtain ⟨S₁, hS₁⟩ := exists_bad_c (M := M) hs
+  obtain ⟨t₁, hmax₁, hfin₁, hg₁⟩ := pencil_rank_generic (uOnHE M (direction 0))
+    (uOnHE M (direction 1))
+  obtain ⟨t₂, hmax₂, hfin₂, hg₂⟩ := pencil_rank_generic
+    ((onSet (Yset M)).comp (uOnH M (direction 0))) ((onSet (Yset M)).comp (uOnH M (direction 1)))
+  refine ⟨S₁ ∪ hfin₁.toFinset ∪ hfin₂.toFinset, fun t t' ht ht' => ?_⟩
+  simp only [Finset.mem_union, Set.Finite.mem_toFinset, Set.mem_ofPred_eq, not_or,
+    not_not] at ht ht'
+  obtain ⟨⟨hc, hR⟩, hY⟩ := ht
+  obtain ⟨⟨-, hR'⟩, hY'⟩ := ht'
+  have eR : ∀ u : F, rE M ![1, u] =
+      finrank F (LinearMap.range (uOnHE M (direction 0) + u • uOnHE M (direction 1))) :=
+    fun u => by rw [rE, uOnHE_pencil]
+  have eY : ∀ u : F, finrank F (LinearMap.range ((onSet (Yset M)).comp (uOnH M ![1, u]))) =
+      finrank F (LinearMap.range ((onSet (Yset M)).comp (uOnH M (direction 0)) +
+        u • (onSet (Yset M)).comp (uOnH M (direction 1)))) := fun u => by rw [uY_pencil]
+  refine ⟨⟨hS₁ t hc, fun i => ?_, fun i => ?_⟩, by rw [eR, eR, hR, hR'], by rw [eY, eY, hY, hY']⟩
+  · rw [eR, hR]
+    fin_cases i
+    · have := hmax₁ 0
+      rw [zero_smul, add_zero] at this
+      exact this
+    · exact hg₁
+  · rw [eY, hY]
+    fin_cases i
+    · have := hmax₂ 0
+      rw [zero_smul, add_zero] at this
+      exact this
+    · exact hg₂
+
+end Generic
+
 end YangBounds.Slope.Brent
 
 open YangBounds.Slope.Brent in
@@ -1141,3 +1391,11 @@ open YangBounds.Slope.Brent in
 #print axioms c16_R0_nu0_false
 open YangBounds.Slope.Brent in
 #print axioms c16_B3_branch_two
+open YangBounds.Slope.Brent in
+#print axioms pencil_rank_lsc
+open YangBounds.Slope.Brent in
+#print axioms pencil_rank_generic
+open YangBounds.Slope.Brent in
+#print axioms c16_B3_branch_of_good
+open YangBounds.Slope.Brent in
+#print axioms generic_good_directions
