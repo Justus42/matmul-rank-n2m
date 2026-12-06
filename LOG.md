@@ -3256,3 +3256,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertsechsundvierzigster Teil: A₁₀ bei 2 ≠ 0
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **ChatGPT** (`erkundung/char2-allgemein/chatgpt-a10-ungerade.md`):
+  - Kernidentität S⁽¹⁾ = J.
+  - Paar-Rang u_Ω = 9 − dim D.
+  - Spektralbudget Σδ_β = 20 − u_Ω, m_β ≥ 3δ_β, also Fables K3 für A₁₀ hergeleitet.
+  - Geradenträgertest.
+  - Es bleiben die Zweige u_Ω = 8 (dim D = 1) und u_Ω = 9 (D = 0); kein Ausschluss.
+  - Exaktes Chartproblem mit Spektralgleichung und Plan für eine Gröbnerbasis über ℚ samt Übertragung auf jede Charakteristik ≠ 2.
+- **Lesenotiz** `pruefung-chatgpt-a10-ungerade.md`: Skript zeichengleich nachgelaufen, zwei Schritte von Hand nachgerechnet; neue Eingänge (4), (6) bis (9), (12), (13) nicht gelesen.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
