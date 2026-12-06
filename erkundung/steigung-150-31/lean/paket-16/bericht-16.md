@@ -972,3 +972,104 @@ Build completed successfully (5391 jobs).
 ### Verbrauch
 
 **übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Zwei Blöcke ab 14:40 UTC, Abschluss vor 15:20 UTC. Kein Lean-Lauf dauerte länger als 30 Minuten.
+
+## Abschluss in Charakteristik 2 (Auftrag `auftrag-lean-c16-char2-abschluss.md`)
+
+**übernommen (Quelle)** — Einzelne Sitzung außerhalb der Stufen, ohne Subagenten und ohne Fremdmodelle. Die neuen Sätze liegen in der neuen Datei `SlopeSixteenCharTwoClose.lean` (1231 Zeilen). Sie importiert `YangBounds.SlopeSixteenCharTwo` und `Mathlib.LinearAlgebra.CrossProduct`. Bestehende Dateien in `paket-16/` und anderswo blieben unverändert. Die Zeilenangaben unten beziehen sich auf `SlopeSixteenCharTwoClose.lean`. Wo nichts anderes steht, nehmen die Sätze die Voraussetzungen des bewegten Rahmens (`Moves alg M`, `Scaled M`) und `(2 : F) = 0` an.
+
+**übernommen (Quelle)** — Offenlegung zur Leseliste. Um die Schnittstellen zu klären, habe ich über die genannten Dateien hinaus Signaturen und einzelne Beweiszeilen per `grep` und `sed` gelesen. Gelesen habe ich in `paket-1/SlopeBrentFixed.lean`, `paket-3/SlopeQuadratic.lean`, `paket-6/SlopeGrowthTwo.lean`, `paket-14/SlopeRestProfiles.lean`, `paket-14/SlopeTwentyOne.lean`, `paket-15/SlopeFifteen.lean` und `paket-16/SlopeSixteen.lean`, in den Definitionen unter `lean/YangBounds/` (`R328Defs.lean`, `R328D.lean`, `K327Defs.lean`, `SlopeErrorSpace.lean`, `S4BedingterAusschluss.lean`) sowie in Mathlib-Quellen. Geändert wurde keine dieser Dateien.
+
+### Ziel 1: Schnittstelle der kubischen Unabhängigkeit
+
+**übernommen (Quelle)** — Befund: Die Schnittstelle gilt schon in der benötigten Fassung. `degree_three_independent` (`paket-15/SlopeFifteen.lean`:441) und `cubic_form_zero` (ebenda :837) setzen `h ∈ V0 M` und `h ≠ 0` voraus, also 0 ≠ h ∈ W = V₀, nicht h ∈ I. Ein neuer Satz war nicht nötig. Der Zweig w = 0 hat damit seinen Eingang.
+
+### Ziel 2: Dreieckszeuge mit (A6)
+
+**hergeleitet (Prosa)** — Formalisiert ist der Zeuge 𝒟 ↪ D_E ⊆ D_H in der Zählform. Die Kappen (A8), η = 0 und L = 18 sind nicht verwendet.
+
+| Satz | Zeile | Inhalt |
+|---|---|---|
+| `diagEval`, `DH`, `DE`, `mem_DE` | 44–72 | (A7): Diagonalauswertung (e₀,e₁,e₂) ↦ e₀ + a₁²e₁ + a₂²e₂ auf H³, D_H = Kern, D_E = D_H ∩ E³ |
+| `theta_grad_ker` | 94 | Gradient Θ(j_∇) = 0 für x ∈ E⁶ mit quadratischer Relation, verschwindenden Zeilenfehlern und verschwindendem Y-Teil von u_B(Ma) |
+| `offdiag_zero` | 236 | (A5)–(A7): Gradient null und erster Zeilenfehler null ⇒ x₀₁ = x₀₂ = x₁₂ = 0 (über (A3) `c_comb_Kprime` und K35a) |
+| `witness_kernel_diag` | 356 | Auf dem Kern der Zeilenfehler und des Y-Teils liegt die Diagonale (x₀₀, x₁₁, x₂₂) in D_E, die übrigen Einträge sind null |
+| `triangle_witness` | 380 | dim K₂(E) ≤ q_Y + 3·dim EE + dim D_E |
+
+### Ziel 3: w = 0, R = 0
+
+**hergeleitet (Prosa)** — Formalisiert ist §1.1 ab „Damit ist dim WP₁ = 7, H = WP₁“, also unter der Voraussetzung `hWH : H M ≤ subP1 M (V0 M)`. Das ist (A10) mit dim D_H + L ≤ 21. Der Schritt „Die sechs Koeffizienten d_i^a spannen W“ ist in Lean ohne ggT-Argument geführt. `two_le_syz` (532) liefert aus `syz_bound` und dim WP₁ = 7 mindestens zwei unabhängige lineare Syzygien von W. `V0_le_midSet` (597) zeigt a₁a₂W ⊆ H + a₁²H + a₂²H über die Wachstumssätze `degree_one_growth` und `degree_two_growth`: Wäre der Spann der Koeffizienten ein echter Teilraum von W, widerspräche das der Wachstumsschranke. Primitivität und Kreuzprodukt werden dafür nicht gebraucht.
+
+| Satz | Zeile | Inhalt |
+|---|---|---|
+| `two_le_syz` | 532 | dim H = 7, dim W = 3 ⇒ der Raum der linearen Syzygien von W hat Dimension ≥ 2 |
+| `V0_le_midSet` | 597 | a₁a₂·W ⊆ Bild der Diagonalauswertung |
+| `HP2_le_diag` | 622 | unter `hWH`: HP₂ ⊆ H + a₁²H + a₂²H (A10) |
+| `finrank_DH_add_HP2_le` | 679 | unter `hWH`: dim D_H + L ≤ 21 |
+| `six_E_le` | 690 | 6·dim E ≤ L + dim K₂(E) |
+| `c16_w0_R0_false_of_WP1` | 703 | unter `hWH`: g = 0, d = 1, n = 7, s = 3, B = 3, gute Richtung mit R = 0 ⇒ `False` (24 ≤ 22) |
+
+**offen** — Der erste Teil von §1.1 ist nicht formalisiert: w = 0 ⇒ dim WP₁ = 7 (Ausschluss von dim WP₁ = 6). Die Prosa braucht dafür drei Syzygien, das Verschwinden ihrer Determinante über `cubic_form_zero`, den Rang über dem Bruchkörper, ein primitives Kreuzprodukt und ggT-Argumente in F[X₀,X₁,X₂]. Die Lean-Lücke ist genau die Aussage `hWH : H M ≤ subP1 M (V0 M)` unter w = 0. Nur über sie geht die Bedingung w = 0 in die Sätze von Ziel 3 und 4 ein. Ohne sie ist der Zweig w = 0, R = 0 in Lean nicht ausgeschlossen.
+
+### Ziel 4: w = 0, R = 1
+
+**hergeleitet (Prosa)** — Formalisiert ist (A11), D_* = D_H, und zwar in der Form D_E = D_H:
+
+| Satz | Zeile | Inhalt |
+|---|---|---|
+| `c16_w0_R1_DE_eq_DH` | 732 | unter `hWH`, u = 2, q = 1, dim EE = 1: D_E = D_H |
+
+**offen** — Das Normalformlemma §1.3 ist nicht begonnen: der Matrixsatz rk[M₁|M₂] = 3, primitives Kreuzprodukt, unabhängige Komponenten ⇒ Koeffizientenspann ≥ 5, mit algebraischem Abschluss nur für diese Matrizen. Damit ist auch der Schluss §1.4 für R = 1 offen.
+
+### Ziel 5: Y-Linien-Zweig, (A17)–(A30)
+
+**hergeleitet (Prosa)** — Formalisiert sind (A18) bis (A22) und die erste Hälfte von (A23). Für q_Y ≤ 1 verwende ich `qY_le_ell` und `ell_eq` mit u ≥ 1 und q = 1 aus `c16_B3_branch_any`. Die Fassung von (A19) ist eine Zählform. Aus (16), dem Dreieckszeugen und (A18) folgt codim_{D_H} D_E ≤ 1. Statt dim K_sq = 3 genügt die Abbildung F³ → H³, c ↦ Σcᵢ·Tᵢ, und ihr Urbild von D_E hat Dimension ≥ 2. Die Unabhängigkeit der drei Tripel wird nicht gebraucht. Das Kongruenzlemma ist punktweise und ohne Charakteristik-Annahme formuliert: Zwei Koeffiziententripel mit Kreuzprodukt ≠ 0 (über `crossProduct_ne_zero_iff_linearIndependent` aus Mathlib) erzwingen x = y = z = 0. Dabei sind (x, y, z) die Werte von ψ(g₀), ψ(g₁), ψ(g₂) an einer Stelle t. Die Fallunterscheidung x ≠ 0, y ≠ 0, z ≠ 0 läuft mit `linear_combination`. Die Matrix-Normalform der Prosa (Kongruenz alternierender Matrizen) wird nicht benutzt.
+
+| Satz | Zeile | Inhalt |
+|---|---|---|
+| `inner_mul_mem_H` | 764 | h₀ ∈ I ⇒ h₀, aᵢh₀, aᵢaⱼh₀ ∈ H |
+| `HP2_le_diag_add_three` | 774 | (A18): 0 ≠ h₀ ∈ I, dim H = 7 ⇒ L ≤ dim(H + a₁²H + a₂²H) + 3 |
+| `cong_point` | 866 | (A20), Kongruenzlemma, punktweise, über jedem Körper |
+| `DH_le_DE_add_one` | 904 | (A19): dim H = 7, dim E = 4, EE = 0, q_Y ≤ 1, 0 ≠ h₀ ∈ I ⇒ dim D_H ≤ dim D_E + 1 |
+| `Yline_square_plane_in_E` | 922 | (A21) unter den Voraussetzungen von `DH_le_DE_add_one`: ψ(h₀) = ψ(a₁²h₀) = ψ(a₂²h₀) = 0 |
+| `c16_Yline_square_plane` | 1011 | (A21) in Zweigform: g = 0, d = 1, n = 7, s = 3, B = 3, gute Richtung mit R = 0, 0 ≠ h₀ ∈ I ⇒ G₂ ⊆ E |
+| `psi_lift` | 1033 | (A2), zweite Zeile, auf Ω: ψ(aᵢx) = aᵢψ(x) + uᵢ(x) − cᵢx |
+| `lift_square_Om` | 1055 | (A22), Rechenkern: ψ(x) = 0, uᵢ(x) = 0, ψ(aᵢ²x) = 0 ⇒ auf Ω ψ(aᵢx) = −cᵢx und uᵢ(aᵢx) = 0 |
+| `c16_Yline_lift` | 1077 | (A22) in Zweigform, Koordinatenrichtungen i = 1, 2 |
+| `w_of_u_zero` | 1113 | (A2), dritte Zeile: uᵢ(x) = 0 ⇒ wᵢ(x) = −cᵢψ(x) und wᵢ(x) ∈ K′ |
+| `c16_Yline_errors_not_both_zero` | 1150 | (A23), erste Hälfte, Zweigform mit u = 1: u₁(a₁h₀) und u₂(a₂h₀) verschwinden nicht beide |
+
+**hergeleitet (Prosa)** — Befund zu (A22)/(A23): Für die erste Hälfte von (A23) braucht man keine zwei generischen guten Richtungen. In den Koordinatenrichtungen gilt wᵢ(aᵢh₀) = cᵢ²h₀ global (`w_of_u_zero`; außerhalb Ω ist cᵢ = 0). `sq_minors_independent` gilt genau für diese Richtungen. Die Invertierbarkeit von cᵢ auf Ω wird an dieser Stelle nicht gebraucht.
+
+**offen** — Nicht formalisiert sind die zweite Hälfte von (A23) (𝓛 = U ⊕ Y₀ mit dim 𝓛 = u + ℓ = 2, dafür die Y-Projektion der ersten Fehler in M_Y nach `brentU_Y_mem`), (A24), die Vertauschung (A25)/(A26) mit `uOnH_liftH_comm`, das Trägerargument (A27) für f = 0 (mit `support_line_ratio` beziehungsweise `L2_ratio_const` für c₁ = 0 auf Teilen von Ω) und der Rangwiderspruch (A28)–(A30). Der Y-Linien-Zweig ist in Lean also noch nicht ausgeschlossen.
+
+### Ziel 6: Hauptsatz über jedem Körper
+
+**offen** — Nicht erreicht, weil die Ziele 3 bis 5 Lücken haben (siehe oben). Neue Challenge- und Solution-Dateien ohne `(2 : K) ≠ 0` gibt es daher nicht, und der Aussagen-Abgleich mit `cmp` entfällt.
+
+### Build, Axiome, Probe
+
+**übernommen (Quelle)** — Gebaut wie in Paket 16: Toolchain v4.36.0, Mathlib `fc4f59e`, `lake exe cache get`. Die 19 Abhängigkeiten (die 17 Pakete aus dem Bericht sowie `SlopeSixteen.lean` und `SlopeSixteenCharTwo.lean`) und die neue Datei wurden nach `lean/YangBounds/` kopiert. Die alten Build-Produkte der neuen Datei habe ich vorher gelöscht. Befehl aus `lean/`:
+
+```
+timeout 1700 lake build YangBounds.SlopeSixteenCharTwoClose
+```
+
+**übernommen (Quelle)** — Ausgabe: Exitcode 0, letzte Zeile `Build completed successfully (5397 jobs).`. Die Datei selbst wurde in 8,5 s gebaut. Zur neuen Datei enthält die Ausgabe keine Warnung. Die 20 `#print axioms`-Zeilen am Dateiende (Zeilen 1193–1231) melden alle genau `[propext, Classical.choice, Quot.sound]`. Das gilt für `theta_grad_ker`, `offdiag_zero`, `witness_kernel_diag`, `triangle_witness`, `V0_le_midSet`, `HP2_le_diag`, `finrank_DH_add_HP2_le`, `six_E_le`, `c16_w0_R0_false_of_WP1`, `c16_w0_R1_DE_eq_DH`, `HP2_le_diag_add_three`, `cong_point`, `DH_le_DE_add_one`, `Yline_square_plane_in_E`, `c16_Yline_square_plane`, `psi_lift`, `lift_square_Om`, `c16_Yline_lift`, `w_of_u_zero` und `c16_Yline_errors_not_both_zero`. `grep -nE "sorry|admit|native_decide|^axiom|opaque"` auf die Datei liefert keine Treffer.
+
+**übernommen (Quelle)** — Probe (Notizordner, `lake env lean` aus `lean/`): `#check` von `c16_Yline_square_plane`, `c16_Yline_errors_not_both_zero`, `c16_w0_R0_false_of_WP1` und `cong_point` mit `ZMod 2` sowie von `triangle_witness` mit `ZMod 3`. Dazu kommen die Fakten `(2 : ZMod 2) = 0` und `(2 : ZMod 3) ≠ 0` per `decide`. Exitcode 0, 93 Ausgabezeilen ohne Fehlermeldung und ohne Warnung. SHA-256 der Probe: `571c31bc06a05b9694fdd457185556f750c7c970079ce69d4d5f76f267c0b726`. Die Probe zeigt nur, dass sich die Aussagen über diesen Körpern instanziieren lassen. Ein Hauptsatz für ZMod 2 oder ZMod 3 liegt nicht vor.
+
+### Prüfsummen (SHA-256)
+
+```
+06bfe1d32303a880df0b5e94626367e2c782f35252d44a5b852a2344c3fcf6f7  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwoClose.lean
+3681b3b14f67da837154cd27f5ab86a30a8cb5b7d8ff69117364498c9717d62c  erkundung/steigung-150-31/lean/paket-16/SlopeSixteenCharTwo.lean
+938d3004289e91b06d812da8236bbb65033e4a48035a030f8d070d2126cc5c73  erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean
+```
+
+### Aufräumen
+
+**übernommen (Quelle)** — Die Kopien unter `lean/YangBounds/` wurden mit `cmp` gegen ihre Quellen geprüft und gelöscht. Unter `lean/` zeigt `git status` danach keine Änderung.
+
+### Verbrauch
+
+**übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Zwei Blöcke ab 16:29 UTC, Abschluss gegen 17:10 UTC. Kein Lean-Lauf dauerte länger als 30 Minuten.
