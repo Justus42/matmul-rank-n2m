@@ -2820,3 +2820,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge (von Justus gewünscht, laufen über Nacht): Gegenlesung von (10) und (16) an Antigravity (`auftrag-gegenlesung-15-16.md`), Lean-Paket 15 an Claude Code (`auftrag-lean-15-16.md`), Folgefrage zu C16 an ChatGPT (`auftrag-chatgpt-c16.md`), alle in `erkundung/char2-allgemein/`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundsechzehnter Teil: m = 15 in Lean, Gegenlesung, C16
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Paket 15** (Claude Code, Opus, PR #528, Auftrag `erkundung/char2-allgemein/auftrag-lean-15-16.md`): Lean-Satz über jedem Körper R(⟨3,2,15⟩) ≥ 74 (eins über Yang); dazu (10), (7), die Ausschlüsse A15, A16, B16, D16 und die Rückführung von m = 16 auf das Profil C16. Die allgemeine Kernabrechnung (16) fehlt in Lean.
+- **Gegenlesung** (Antigravity, Gemini 4 Neon, PR #527, Auftrag `auftrag-gegenlesung-15-16.md`): (7)–(17) der Vorarbeit tragen in jeder Charakteristik, mit exakter Kontrollrechnung.
+- **`erkundung/char2-allgemein/chatgpt-c16.md`** (ChatGPT, Fenster der Restprofile): alle Restzweige von C16 fallen in jeder Charakteristik; damit in Prosa R(⟨3,2,16⟩) ≥ 79.
+- Kontrolle des Chats: Aussagen von Paket 15 und Fallunterscheidung nach 2 = 0 gesehen; bei C16 Trägerlemma L1 und Gradientensatz nachvollzogen. Lesenotiz: `pruefung-paket-15-c16.md`.
+- Aufträge, vom Chat vorbereitet: Lean-Paket 16 zu C16 und R(⟨3,2,16⟩) ≥ 79 (`auftrag-lean-c16.md`), Gegenlesung von `chatgpt-c16.md` durch Antigravity (`auftrag-gegenlesung-c16.md`).
+- Verbrauch: eine Claude-Code-Sitzung, eine Antigravity-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
