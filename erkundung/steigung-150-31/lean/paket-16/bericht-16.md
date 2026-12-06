@@ -612,3 +612,139 @@ f8f60ff377cdbe02d8dc17c4ce727c8b9f4bcda414016c753902c82aef841fbb  erkundung/char
 - **Zugehörigkeit zu U:** u_Brent(j) liegt in K′ und hat Träger in Ω, also in U.
 
 Gang von `grad_pair_dependent`: Modulo U ist Θ(j_∇(x)) ≡ c₁a₁f + c₂a₂f, mit EE = span f (dim EE = 1). Nach `EE_relation` erfüllen a₁f und a₂f modulo U eine nichttriviale Relation, also gibt es (l₁, l₂) ≠ 0 mit Θ(l₁j_∇(x) + l₂j_∇(y)) ∈ U ⊆ K′. Mit `syzygy_zero_of_Theta_mem` (Paket 15) folgt l₁j_∇(x) + l₂j_∇(y) = 0. Für `theta_grad` ist der Linter für unbenutzte simp-Argumente abgeschaltet (`set_option linter.unusedSimpArgs false in`), weil eine gemeinsame simp-Liste für alle Fälle von `fin_cases` dient.
+
+## Nachtrag zu Punkt 2 und 3: Glied 2 von §3.1, B ≠ 3 und Zusammenbau (dritter Block dieser Folge)
+
+**übernommen (Quelle)** — Der dritte erlaubte Block begann nach dem Commit `070f3e4` um 11:05 UTC. Die Glieder 2 und 5 der Liste oben stehen jetzt ohne `sorry` in Lean, ebenso der Satz B ≠ 3 und der Hauptsatz für Körper mit 2 ≠ 0. Die Liste „Wo es hängt“ im Abschnitt Punkt 3 dieser Folge ist damit für Charakteristik ≠ 2 abgearbeitet. Zeilen in der Fassung mit SHA-256 `938d3004289e91b06d812da8236bbb65033e4a48035a030f8d070d2126cc5c73` (3764 Zeilen):
+
+| Name | Zeile | Inhalt |
+|---|---|---|
+| `c16_restriction` | 1523 | unverändert: 2 ≤ B ≤ 4 im Profil C16 |
+| `c16_B_ne_two` | 1781 | unverändert |
+| `c16_B3_branch` | 1845 | unverändert, Restzweig (w, B, R, dim HP₂) = (1, 3, 1, 21) |
+| `EE_relation` | 1904 | unverändert |
+| `gradV`, `theta_grad`, `grad_pair_dependent` | 1957, 1966, 2105 | unverändert (Glied 1) |
+| `quad_triple_false` | 2706 | unverändert (Glieder 3 und 4) |
+| `c16_B_ne_four_of_alg` | 3380 | unverändert (Punkt 1) |
+| `linE`, `gradLin` | 3397, 3400 | Linearform l·x und die Zeilen der Gradientenmatrix einer Quadrik: ∂ᵢQ(x) = linE (gradLin Q i) x |
+| `commCoeff`, `eval_commCoeff` | 3404, 3407 | die Kubik x ↦ κ(Q,Q′)(x, eᵢ) als Koeffizientenvektor in der Reihenfolge von `toP10` (über `lqCoeff`, Paket 15), mit Auswertungsformel |
+| `eval_toP10_comb`, `eval_toP10_zero` | 3415, 3422 | Linearität der Auswertung von `toP10` |
+| `quadComm_eq` | 3426 | κ(Q,Q′)(x, v) = Σᵢ vᵢ·κ(Q,Q′)(x, eᵢ) |
+| `quadP`, `quadP_apply` | 3435, 3438 | für h₀ ∈ I die lineare Abbildung q ↦ Σ_b q_b·(P₂)_b·h₀ nach H (`quad_mul_mem_H`, Paket 15), punktweise h₀(t)·Q(1, a₁(t), a₂(t)) |
+| `koszul_false` | 3452 | Glied 2 mit Schluss: Im Zweig ν = 0 (beide Koordinatenrichtungen), q_Y = 0, dim EE = 1, mit 2 ≠ 0, gibt es kein 0 ≠ h₀ ∈ I mit drei unabhängigen Quadriken Q₀, Q₁, Q₂, für die ψ(Qᵢh₀) = 0 gilt |
+| `c16_B_ne_three` | 3505 | (2 ≠ 0) Im Profil C16 (g = 0, d = 1, n = 7, s = 3) gilt B ≠ 3 |
+| `two_ne_zero_ratFunc₂` | Namensraum `YangBounds`, 3733 | 2 ≠ 0 geht von K auf K(z)(w) über |
+| `yang_plus_one_sixteen_algorithm_length` | 3742 | (2 ≠ 0) jeder Algorithmus für ⟨3,2,16⟩ der Länge r erfüllt 24·16 + 7 ≤ 5r |
+| `lower_bound_yang_plus_one_sixteen` | 3755 | (2 ≠ 0) 24·16 + 7 ≤ 5·R_K(⟨3,2,16⟩) |
+
+**hergeleitet (Prosa)** — Gang von `koszul_false` (Glied 2 der Liste):
+- **Koszul-Tupel:** Für unabhängige Quadriken Qᵢ, Qⱼ mit Qᵢh₀, Qⱼh₀ ∈ E = ker ψ liegt x_b = (Qⱼ)_b·Qᵢh₀ − (Qᵢ)_b·Qⱼh₀ koordinatenweise in E. Punktweise gilt Σ_b quadWeight_b·x_b = h₀·(Qⱼ(p)Qᵢ(p) − Qᵢ(p)Qⱼ(p)) = 0 mit p = (1, a₁, a₂). Also liegt x in K₂(E).
+- **Gradiententupel:** Punktweise ist gradV(x)ₐ = h₀·(Qᵢ(p)·∂ₐQⱼ(p) − Qⱼ(p)·∂ₐQᵢ(p)) = h₀·κ(Qᵢ,Qⱼ)(p, eₐ). Das ist (22) für den Block h₀P₂.
+- **Kopplung:** `grad_pair_dependent` für die Paare (0,1) und (0,2) gibt (l₁, l₂) ≠ 0 mit l₁·gradV(x₀₁) + l₂·gradV(x₀₂) = 0.
+- **Auswertung:** Für jedes a ist das eine Kubik in p, die h₀ längs des Rahmens tötet. `cubic_form_zero` (Paket 15, über `degree_three_independent`) gibt ihre Koeffizienten null. Also gilt l₁·κ(Q₀,Q₁)(x, eₐ) + l₂·κ(Q₀,Q₂)(x, eₐ) = 0 für alle x, und mit `quadComm_eq` für alle (x, v).
+- **Schluss:** `quad_triple_false` mit (α, β, γ) = (l₁, l₂, 0) widerspricht der Unabhängigkeit.
+
+**hergeleitet (Prosa)** — Gang von `c16_B_ne_three`. Angenommen ist B = 3. Dann gibt `c16_B3_branch` eine gute Richtung λ mit ν_λ = 0, dazu dim I = 1, dim EE = 1 und q_Y = 0. Die dritte Klausel von `GoodDirection` verlangt rk(Y ∘ u_{eᵢ}) ≤ rk(Y ∘ u_λ) = 0. Deshalb gilt ν = 0 auch für beide Koordinatenrichtungen, wie `theta_grad` es braucht. Wähle 0 ≠ h₀ ∈ I. Das Bild von ψ ∘ `quadP` liegt im Bild von ψ und hat daher Dimension ≤ B = 3. Nach der Rangformel hat der Kern in F⁶ Dimension ≥ 3. Drei Vektoren einer Basis des Kerns (`Module.finBasis`, `Fin.castLE`) liefern die Quadriken für `koszul_false`. Gegenüber Glied 2 der Liste oben genügt also die Schranke dim ker ≥ 6 − B, ohne dim H = 7 und ohne `quadSpan_le_H`.
+
+**hergeleitet (Prosa)** — Zusammenbau (Glied 5), wie bei m = 15. Angenommen ist 5r ≤ 24·16 + 6. Dann liefert `sixteen_short_profile` (Paket 15) einen skalierten Algorithmus mit FiberProp und einen bewegten Rahmen M über K(z)(w) im Profil C16. `c16_restriction` gibt 2 ≤ B ≤ 4. Die Fälle fallen so weg:
+- B = 2 durch `c16_B_ne_two`;
+- B = 4 durch `c16_B_ne_four_of_alg`, in jeder Charakteristik;
+- B = 3 durch `c16_B_ne_three`, mit 2 ≠ 0 in K(z)(w) aus `two_ne_zero_ratFunc₂`.
+
+Die Schranke für R_K folgt über `tensorRank_attained`.
+
+**hergeleitet (Prosa)** — Zu Punkt 2 des Auftrags: Die drei dort genannten Ungleichungen (ν + σ ≤ g + 2d; R = 1 und a_U = 0 ⇒ ν ≥ 1; die Ungleichungen mit p) wurden nicht formalisiert. Der Weg zu B ≠ 3 für 2 ≠ 0 braucht sie nicht. Der Grund steht im Abschnitt Punkt 2 dieser Folge. Sie bleiben **offen** für den Filter in Charakteristik 2, der nach dem Auftrag nicht begonnen wurde.
+
+## Challenge, Solution und Aussagen-Abgleich (dritter Block dieser Folge)
+
+**übernommen (Quelle)** — Neue Dateien in diesem Paket:
+
+| Datei | Inhalt | Zeilen |
+|---|---|---|
+| `ChallengeYangPlusOneSixteen.lean` | Hauptsatz zu m = 16 mit Voraussetzung `(2 : K) ≠ 0`, mit `sorry` | 57 |
+| `SolutionYangPlusOneSixteen.lean` | derselbe Satz, Beweis über `YangBounds.lower_bound_yang_plus_one_sixteen` | 23 |
+
+Die Challenge-Datei ist eine Kopie von `paket-15/ChallengeYangPlusOneFifteen.lean`. Laut `diff` sind nur diese Zeilen geändert:
+- die Titelzeile 10;
+- die Satzzeilen 50 und 51, mit neuem Namen, der Voraussetzung `(hTwo : (2 : K) ≠ 0)` und 16 statt 15;
+- die Zeilen 56 und 57 für `#check` und `#print axioms`.
+
+Der Satz:
+
+```lean
+theorem rank_three_two_yang_plus_one_sixteen (K : Type u) [Field K] (hTwo : (2 : K) ≠ 0) :
+    24 * 16 + 7 ≤ 5 * tensorRank K 3 2 16 := by
+```
+
+**übernommen (Quelle)** — Aussagen-Abgleich, wie in Bericht 15:
+- **`#check`-Ausgaben:** Aus den getrennten Läufen von Challenge und Solution wurde jeweils die `#check`-Ausgabe samt Fortsetzungszeile herausgeschnitten, mit `sed` vom Satznamen bis vor die Axiomzeile. `cmp` ergab Exitcode 0.
+- **Definitionsblock:** Der Block von `-- BEGIN SHARED DEFINITIONS` bis `-- END SHARED DEFINITIONS` hat 33 Zeilen. Er stimmt in `ChallengeYangPlusOneSixteen.lean` mit `lean/MatMulRank/Challenge.lean` und mit `lean/MatMulRank/Definitions.lean` überein (`cmp`, je Exitcode 0).
+- **Prüfsumme:** SHA-256 des Blocks ohne abschließenden Zeilenumbruch: `7403d8085c34213b33f9d9bd588a82d5aa64f251f2281188fb47f7e4035967de`, wie in den Berichten 14 und 15.
+
+Gemeinsame `#check`-Ausgabe:
+
+```
+MatMulRank.rank_three_two_yang_plus_one_sixteen.{u} (K : Type u) [Field K] (hTwo : 2 ≠ 0) :
+  24 * 16 + 7 ≤ 5 * MatMulRank.tensorRank K 3 2 16
+```
+
+Die Ausgabe zeigt `2 ≠ 0` ohne Typangabe. Im Quelltext beider Dateien steht `(2 : K) ≠ 0`.
+
+## Build, Axiome, Probe (Ende des dritten Blocks)
+
+**übernommen (Quelle)** — Kopiert wurde wie in Bericht 15: die 17 Abhängigkeiten nach `lean/YangBounds/`, `SlopeSixteen.lean` nach `lean/YangBounds/`, Challenge und Solution nach `lean/MatMulRank/`.
+
+| Befehl (in `lean/`) | Exitcode | Dauer |
+|---|---|---|
+| `timeout 1800 lake build YangBounds.SlopeSixteen MatMulRank.SolutionYangPlusOneSixteen` (vorher `.lake/build/{lib/lean,ir}/YangBounds/SlopeSixteen.*` gelöscht) | 0 | 32 s, davon `Built YangBounds.SlopeSixteen (28s)` |
+| `lake env lean MatMulRank/ChallengeYangPlusOneSixteen.lean` | 0 | 2,0 s |
+| `lake env lean MatMulRank/SolutionYangPlusOneSixteen.lean` | 0 | 2,8 s |
+
+Schluss der Bau-Ausgabe:
+
+```
+info: YangBounds/SlopeSixteen.lean:3762:0: 'YangBounds.two_ne_zero_ratFunc₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteen.lean:3763:0: 'YangBounds.yang_plus_one_sixteen_algorithm_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: YangBounds/SlopeSixteen.lean:3764:0: 'YangBounds.lower_bound_yang_plus_one_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5442/5443] Built MatMulRank.SolutionYangPlusOneSixteen (1.7s)
+info: MatMulRank/SolutionYangPlusOneSixteen.lean:22:0: MatMulRank.rank_three_two_yang_plus_one_sixteen.{u} (K : Type u) [Field K] (hTwo : 2 ≠ 0) :
+  24 * 16 + 7 ≤ 5 * MatMulRank.tensorRank K 3 2 16
+info: MatMulRank/SolutionYangPlusOneSixteen.lean:23:0: 'MatMulRank.rank_three_two_yang_plus_one_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5443 jobs).
+```
+
+**übernommen (Quelle)** — Warnungen und Axiome:
+- Die Bau-Ausgabe enthält keine Warnung zu `SlopeSixteen.lean` oder zu den neuen MatMulRank-Dateien. Die übrigen Warnungen stammen aus vorhandenen Dateien.
+- Die Challenge meldet in Zeile 50 die vorgesehene Warnung `declaration uses 'sorry'`. Ihre Axiomzeile nennt `sorryAx`, wie vorgesehen.
+- `SlopeSixteen.lean` hat 73 Zeilen mit `depends on axioms`, alle mit genau `[propext, Classical.choice, Quot.sound]`. Neu sind darunter `koszul_false`, `c16_B_ne_three` und die drei Sätze im Namensraum `YangBounds`.
+- In `SlopeSixteen.lean` und `SolutionYangPlusOneSixteen.lean` wurde mit `grep -nE` nach `sorry|admit|native_decide|^axiom|opaque` gesucht. Exitcode 1, keine Treffer.
+
+**übernommen (Quelle)** — Probe über `ZMod 2`. Die Datei `Char2Check16e.lean` ist die Probe `Char2Check16d.lean` aus dem vorigen Stand. Sie importiert zusätzlich `MatMulRank.SolutionYangPlusOneSixteen` und hat diese neuen Zeilen:
+- `#check` für `theta_grad`, `grad_pair_dependent`, `quad_gradient (K := ZMod 2)`, `quad_triple_false (K := ZMod 2)`, `koszul_false`, `c16_B_ne_three`, `c16_B_ne_three (k := ZMod 2)`, `yang_plus_one_sixteen_algorithm_length (ZMod 2)` und `lower_bound_yang_plus_one_sixteen (ZMod 2)`;
+- `example : ¬ ((2 : ZMod 2) ≠ 0) := by decide`, also ist die Voraussetzung des Hauptsatzes über `ZMod 2` falsch;
+- mit `Fact (Nat.Prime 3)` die Anwendung `MatMulRank.rank_three_two_yang_plus_one_sixteen (ZMod 3) (by decide)`.
+
+Der Lauf mit `lake env lean` ergab Exitcode 0 und 410 Ausgabezeilen ohne `error` und ohne `warning`. Die Sätze werden über `ZMod 2` angenommen, verlangen dort aber 2 ≠ 0 im jeweiligen Körper. SHA-256 der Probe: `6fab9414b01c59b18da21c74de90049d5ee7be197972c8c735a32f0d0dfcb130`. Danach wurde sie gelöscht.
+
+## Prüfsummen (SHA-256, Ende des dritten Blocks)
+
+```
+938d3004289e91b06d812da8236bbb65033e4a48035a030f8d070d2126cc5c73  erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean
+80b9796f508043a86e63fdefa4c8a470847dce2034d1eaf1be18cc49ede830a9  erkundung/steigung-150-31/lean/paket-16/ChallengeYangPlusOneSixteen.lean
+ec14ca7caf53285eeb55b79e6382390ac481e1dfbbc32813218d9dcce2cf0885  erkundung/steigung-150-31/lean/paket-16/SolutionYangPlusOneSixteen.lean
+66607db89055830218d4fce093498b587723eae650cbed65abfd96b0edc79b23  lean/MatMulRank/Challenge.lean
+98eb2347b1c741c3683414fc0eb24547b3e1f6335901cecc1087cdbae656bb44  lean/MatMulRank/Definitions.lean
+f6547d4cec1aa7bf25b7a4779d8fad3aeb0e6df8731fb34503ad107c6ab61d3c  lean/MatMulRank/Solution.lean
+```
+
+## Aufräumen (Ende des dritten Blocks)
+
+**übernommen (Quelle)** — Die Kopien unter `lean/YangBounds/` und `lean/MatMulRank/` wurden nach dem Abgleich (`cmp`, Exitcode 0) wieder gelöscht. `git status` zeigt unter `lean/` keine Änderung. Charakteristik 2 wurde nicht begonnen.
+
+## Verbrauch (ganze Folge, ersetzt die Angaben oben)
+
+**übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Drei Blöcke ab 10:35 UTC, der dritte von 11:05 UTC bis zum Abschluss vor 11:30 UTC. Kein Lean-Lauf dauerte länger als eine Minute.
+
+## Regelabweichung (Nachtrag)
+
+**übernommen (Quelle)** — Im Abschnitt „Nachtrag zu Punkt 3: Glieder 3 und 4 von §3.1“ steht im ersten Absatz „hergeleitet (Prosa)“ das Wort „bewiesen“. Gemeint ist der Weg der Prosa zum Gradientensatz, kein Status. Weil der Bericht nur ergänzt wird, bleibt die Stelle stehen.
