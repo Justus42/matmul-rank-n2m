@@ -3724,3 +3724,41 @@ theorem c16_integer_filter {B R ν t u q aU ab ε σ HP2 η : ℤ}
 end YangBounds
 
 #print axioms YangBounds.c16_integer_filter
+
+namespace YangBounds
+
+open YangBounds.Slope.Brent
+
+/-- `2 ≠ 0` passes from `K` to `K(z)(w)`. -/
+theorem two_ne_zero_ratFunc₂ (K : Type*) [Field K] (hTwo : (2 : K) ≠ 0) :
+    (2 : RatFunc (RatFunc K)) ≠ 0 := by
+  have h := ((algebraMap (RatFunc K) (RatFunc (RatFunc K))).comp
+    (algebraMap K (RatFunc K))).injective.ne hTwo
+  rwa [map_ofNat, map_zero] at h
+
+/-- Goal of `auftrag-lean-c16.md` for fields with `2 ≠ 0`: every algorithm for `⟨3,2,16⟩`
+has `24·16 + 7 ≤ 5r`. Paket 15 reduces a short algorithm to profile C16 with
+`2 ≤ B ≤ 4`; `B = 2`, `B = 4` and (for `2 ≠ 0`) `B = 3` are excluded above. -/
+theorem yang_plus_one_sixteen_algorithm_length (K : Type*) [Field K] (hTwo : (2 : K) ≠ 0)
+    {r : ℕ} (alg : BilinearAlgorithm K 3 2 16 r) : 24 * 16 + 7 ≤ 5 * r := by
+  by_contra! hShort
+  obtain ⟨r', scaled, M, -, hs, hf, hm, hsM, -, -, hg, hd, -, hh, hn, hsv⟩ :=
+    sixteen_short_profile K alg (by omega)
+  have hTwo' := two_ne_zero_ratFunc₂ K hTwo
+  obtain ⟨hB2, hB4, -⟩ := c16_restriction hm hsM hg hd hh hn hsv
+  have h2 := c16_B_ne_two hm hsM hg hd hh hn hsv
+  have h3 := c16_B_ne_three hm hsM hTwo' hg hd hn hsv
+  have h4 := c16_B_ne_four_of_alg hs hf hm hsM hg hd hsv
+  omega
+
+/-- `24·16 + 7 ≤ 5 R_K(⟨3,2,16⟩)`, so `R_K(⟨3,2,16⟩) ≥ 79`, for every field with `2 ≠ 0`. -/
+theorem lower_bound_yang_plus_one_sixteen (K : Type*) [Field K] (hTwo : (2 : K) ≠ 0) :
+    24 * 16 + 7 ≤ 5 * YangBounds.tensorRank K 3 2 16 := by
+  obtain ⟨alg⟩ := tensorRank_attained (K := K) (n := 3) (l := 2) (m := 16)
+  exact yang_plus_one_sixteen_algorithm_length K hTwo alg
+
+end YangBounds
+
+#print axioms YangBounds.two_ne_zero_ratFunc₂
+#print axioms YangBounds.yang_plus_one_sixteen_algorithm_length
+#print axioms YangBounds.lower_bound_yang_plus_one_sixteen
