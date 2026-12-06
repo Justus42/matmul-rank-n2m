@@ -2875,3 +2875,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Nachtrag zu Teil 119: Der Astra-Batch zur A-Familie ging ohne ausdrückliche Freigabe von Justus für diese Anfrage hinaus. Justus will jede Anfrage über die Bridge einzeln freigeben.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundeinundzwanzigster Teil: Methodentransfer
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/radar/methodentransfer-antigravity.md`** (Antigravity, Gemini 4 Neon, PR #535): Die Sättigung des Split Flattening ist für die A-Familie exakt, liefert aber nur Fables (★) und keinen Widerspruch. Am höchsten eingeschätzt ist Tomars Gram-Form für E₁₁ mit Überschuss eins; mittel die Substitution m = 9 → 8 mit Schlupf 1 bei A₉.
+- Kontrolle des Chats: an `hk45.json` Brent, Sättigung (54 = 6m) und alle Kreuzidentitäten über ℚ nachgerechnet. Lesenotiz: `erkundung/radar/pruefung-methodentransfer-antigravity.md`.
+- Verbrauch: eine Antigravity-Sitzung, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
