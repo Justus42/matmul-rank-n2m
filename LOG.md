@@ -2937,3 +2937,4 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch, rund 2,85 US-$ nach Schätzung der Bridge).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+- Regelabweichung: Der Betreff des ersten Commits dieses Teils enthält ein Zahlwort. Ohne Force-Push lässt er sich nicht ändern; der PR-Titel ist korrigiert.
