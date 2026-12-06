@@ -1,6 +1,7 @@
 module
 
 public import YangBounds.SlopeSixteenCharTwo
+public import Mathlib.LinearAlgebra.CrossProduct
 
 @[expose] public section
 
@@ -858,6 +859,150 @@ theorem HP2_le_diag_add_three (hm : Moves alg M) (hn : finrank F (H M) = 7) {h�
   have h1 := Submodule.finrank_mono hHP
   have h2 := Submodule.finrank_add_le_finrank_add_finrank R P'
   omega
+
+/-- (A20), pointwise congruence lemma (any field): if two coefficient triples with nonzero cross
+product both annihilate `(x, y, z)` through the three relations of the square syzygies, then
+`x = y = z = 0`. -/
+theorem cong_point {K' : Type*} [Field K'] {α β γ α' β' γ' x y z : K'}
+    (e1 : α * y + β * z = 0) (e2 : α * x + γ * z = 0) (e3 : β * x + γ * y = 0)
+    (e1' : α' * y + β' * z = 0) (e2' : α' * x + γ' * z = 0) (e3' : β' * x + γ' * y = 0)
+    (hc : crossProduct ![α, β, γ] ![α', β', γ'] ≠ 0) : x = 0 ∧ y = 0 ∧ z = 0 := by
+  by_contra hne
+  apply hc
+  have hm : β * γ' - γ * β' = 0 ∧ γ * α' - α * γ' = 0 ∧ α * β' - β * α' = 0 := by
+    by_cases hx : x = 0
+    · by_cases hy : y = 0
+      · have hz : z ≠ 0 := fun hz => hne ⟨hx, hy, hz⟩
+        have m3 : z * (α * β' - β * α') = 0 := by linear_combination α * e1' - α' * e1
+        have m2 : z * (γ * α' - α * γ') = 0 := by linear_combination α' * e2 - α * e2'
+        have m1 : z ^ 2 * (β * γ' - γ * β') = 0 := by
+          linear_combination (γ' * z) * e1 - (α * y) * e2' - (γ * z) * e1' + (α' * y) * e2
+        exact ⟨(mul_eq_zero.mp m1).resolve_left (pow_ne_zero 2 hz),
+          (mul_eq_zero.mp m2).resolve_left hz, (mul_eq_zero.mp m3).resolve_left hz⟩
+      · have m3 : y * (α * β' - β * α') = 0 := by linear_combination β' * e1 - β * e1'
+        have m1 : y * (β * γ' - γ * β') = 0 := by linear_combination β * e3' - β' * e3
+        have m2 : y ^ 2 * (γ * α' - α * γ') = 0 := by
+          linear_combination (β * z) * e3' - (γ' * y) * e1 + (γ * y) * e1' - (β' * z) * e3
+        exact ⟨(mul_eq_zero.mp m1).resolve_left hy,
+          (mul_eq_zero.mp m2).resolve_left (pow_ne_zero 2 hy), (mul_eq_zero.mp m3).resolve_left hy⟩
+    · have m2 : x * (γ * α' - α * γ') = 0 := by linear_combination γ * e2' - γ' * e2
+      have m1 : x * (β * γ' - γ * β') = 0 := by linear_combination γ' * e3 - γ * e3'
+      have m3 : x ^ 2 * (α * β' - β * α') = 0 := by
+        linear_combination (β' * x) * e2 - (γ * z) * e3' - (β * x) * e2' + (γ' * z) * e3
+      exact ⟨(mul_eq_zero.mp m1).resolve_left hx,
+        (mul_eq_zero.mp m2).resolve_left hx, (mul_eq_zero.mp m3).resolve_left (pow_ne_zero 2 hx)⟩
+  obtain ⟨m1, m2, m3⟩ := hm
+  rw [cross_apply]
+  ext i
+  fin_cases i
+  · simpa using m1
+  · simpa using m2
+  · simpa using m3
+
+/-- `D_E` has codimension at most one in `D_H` in the `Y`-line setting (`w = 1`, `dim H = 7`,
+`dim E = 4`, `EE = 0`, `q_Y ≤ 1`): from (16), the triangle witness and (A18). -/
+theorem DH_le_DE_add_one (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hn : finrank F (H M) = 7) (hHE : finrank F (HE M) = 4) (hEE : finrank F (EE M) = 0)
+    (hqY : qY M ≤ 1) {h₀ : V} (hI : h₀ ∈ Isp M) (h0 : h₀ ≠ 0) :
+    finrank F (DH M) ≤ finrank F (DE M) + 1 := by
+  have h := finrank_inf_ker_add (⊤ : Submodule F (Fin 3 → H M)) (diagEval M)
+  rw [Submodule.map_top, top_inf_eq, finrank_top, Module.finrank_pi_fintype] at h
+  simp only [hn, Finset.sum_const, Finset.card_univ, Fintype.card_fin, smul_eq_mul] at h
+  change finrank F (LinearMap.range (diagEval M)) + finrank F (DH M) = 21 at h
+  have h18 := HP2_le_diag_add_three hm hn hI h0
+  have h16 := six_E_le M
+  have hw := triangle_witness hm hs hTwo
+  omega
+
+/-- (A19)–(A21), `Y`-line branch: with `0 ≠ h₀ ∈ I`, the square plane
+`G₂ = ⟨h₀, a₁²h₀, a₂²h₀⟩` lies in `E`. The square syzygies `T₁ = (a₁²h₀, h₀, 0)`,
+`T₂ = (a₂²h₀, 0, h₀)`, `T₃ = (0, a₂²h₀, a₁²h₀)` lie in `D_H` (characteristic 2); since `D_E` has
+codimension at most one, a two-dimensional space of coefficient triples lands in `D_E`, and the
+congruence lemma `cong_point` kills `ψ` on all three vectors pointwise. -/
+theorem Yline_square_plane_in_E (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) = 0)
+    (hn : finrank F (H M) = 7) (hHE : finrank F (HE M) = 4) (hEE : finrank F (EE M) = 0)
+    (hqY : qY M ≤ 1) {h₀ : V} (hI : h₀ ∈ Isp M) (h0 : h₀ ≠ 0) :
+    psi M ⟨h₀, (inner_mul_mem_H hI).1⟩ = 0 ∧
+      psi M ⟨aVec M 1 * aVec M 1 * h₀, (inner_mul_mem_H hI).2.2.2.1⟩ = 0 ∧
+      psi M ⟨aVec M 2 * aVec M 2 * h₀, (inner_mul_mem_H hI).2.2.2.2.2⟩ = 0 := by
+  classical
+  set g0 : H M := ⟨h₀, (inner_mul_mem_H hI).1⟩ with hg0
+  set g1 : H M := ⟨aVec M 1 * aVec M 1 * h₀, (inner_mul_mem_H hI).2.2.2.1⟩ with hg1
+  set g2 : H M := ⟨aVec M 2 * aVec M 2 * h₀, (inner_mul_mem_H hI).2.2.2.2.2⟩ with hg2
+  let T0 : Fin 3 → H M := ![g1, g0, 0]
+  let T1 : Fin 3 → H M := ![g2, 0, g0]
+  let T2 : Fin 3 → H M := ![0, g2, g1]
+  have two (v : V) : v + v = 0 := by
+    funext t; simp only [Pi.add_apply, Pi.zero_apply]; linear_combination v t * hTwo
+  have hT0 : T0 ∈ DH M := by
+    show diagEval M T0 = 0
+    rw [diagEval_apply]; simp [T0, g0, g1, two]
+  have hT1 : T1 ∈ DH M := by
+    show diagEval M T1 = 0
+    rw [diagEval_apply]; simp [T1, g0, g2, two]
+  have hT2 : T2 ∈ DH M := by
+    show diagEval M T2 = 0
+    rw [diagEval_apply]
+    simp only [T2, g1, g2, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+      Matrix.head_cons, Matrix.tail_cons, ZeroMemClass.coe_zero, zero_add]
+    have e : aVec M 1 * aVec M 1 * (aVec M 2 * aVec M 2 * h₀) =
+        aVec M 2 * aVec M 2 * (aVec M 1 * aVec M 1 * h₀) := by ring
+    rw [e]; exact two _
+  let φ : (Fin 3 → F) →ₗ[F] (Fin 3 → H M) :=
+    (LinearMap.proj 0).smulRight T0 + (LinearMap.proj 1).smulRight T1 +
+      (LinearMap.proj 2).smulRight T2
+  have hφ (c : Fin 3 → F) : φ c = c 0 • T0 + c 1 • T1 + c 2 • T2 := rfl
+  have hφDH (c : Fin 3 → F) : φ c ∈ DH M := by
+    rw [hφ]
+    exact add_mem (add_mem (Submodule.smul_mem _ _ hT0) (Submodule.smul_mem _ _ hT1))
+      (Submodule.smul_mem _ _ hT2)
+  -- the coefficient triples landing in `D_E`
+  set C := (DE M).comap φ with hCdef
+  have hC : 2 ≤ finrank F C := by
+    let f := (DE M).mkQ.comp φ
+    have h1 := finrank_inf_ker_add (⊤ : Submodule F (Fin 3 → F)) f
+    rw [finrank_top, Module.finrank_fin_fun, top_inf_eq] at h1
+    have hker : LinearMap.ker f = C := by
+      rw [LinearMap.ker_comp, Submodule.ker_mkQ]
+    rw [hker] at h1
+    have h2 := finrank_inf_ker_add (DH M) (DE M).mkQ
+    rw [Submodule.ker_mkQ, inf_eq_right.mpr (DE_le_DH (M := M))] at h2
+    have hle : (⊤ : Submodule F (Fin 3 → F)).map f ≤ (DH M).map (DE M).mkQ := by
+      rintro _ ⟨c, -, rfl⟩
+      exact ⟨φ c, hφDH c, rfl⟩
+    have h3 := Submodule.finrank_mono hle
+    have h4 := DH_le_DE_add_one hm hs hTwo hn hHE hEE hqY hI h0
+    omega
+  -- pointwise relations
+  have key (c : Fin 3 → F) (hc : c ∈ C) (t : Fin r) :
+      c 0 * psi M g1 t + c 1 * psi M g2 t = 0 ∧ c 0 * psi M g0 t + c 2 * psi M g2 t = 0 ∧
+        c 1 * psi M g0 t + c 2 * psi M g1 t = 0 := by
+    have hE := (mem_DE.mp (show φ c ∈ DE M from hc)).2
+    have e0 := congrFun (hE 0) t
+    have e1 := congrFun (hE 1) t
+    have e2 := congrFun (hE 2) t
+    simp only [hφ, T0, T1, T2, Pi.add_apply, Pi.smul_apply, Matrix.cons_val_zero,
+      Matrix.cons_val_one, Matrix.cons_val_two, Matrix.head_cons, Matrix.tail_cons, smul_zero,
+      add_zero, zero_add, map_add, map_smul, smul_eq_mul, Pi.zero_apply] at e0 e1 e2
+    exact ⟨e0, e1, e2⟩
+  -- two independent coefficient triples
+  obtain ⟨x, hx0⟩ : ∃ x : C, x ≠ 0 := by
+    have : Nontrivial C := Module.nontrivial_of_finrank_pos (show 0 < finrank F C by omega)
+    exact exists_ne 0
+  obtain ⟨y, hxy⟩ := exists_linearIndependent_pair_of_one_lt_finrank (show 1 < finrank F C by omega) hx0
+  have hind : LinearIndependent F ![(x : Fin 3 → F), (y : Fin 3 → F)] := by
+    have := hxy.map' C.subtype (Submodule.ker_subtype C)
+    convert this using 1
+    funext i; fin_cases i <;> rfl
+  have hcross := (crossProduct_ne_zero_iff_linearIndependent).mpr hind
+  have hvec (u : Fin 3 → F) : u = ![u 0, u 1, u 2] := by
+    funext i; fin_cases i <;> rfl
+  rw [hvec (x : Fin 3 → F), hvec (y : Fin 3 → F)] at hcross
+  have pt (t : Fin r) := by
+    obtain ⟨a1, a2, a3⟩ := key x x.2 t
+    obtain ⟨b1, b2, b3⟩ := key y y.2 t
+    exact cong_point a1 a2 a3 b1 b2 b3 hcross
+  refine ⟨funext fun t => (pt t).1, funext fun t => (pt t).2.1, funext fun t => (pt t).2.2⟩
 
 end YLine
 
