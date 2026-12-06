@@ -2979,6 +2979,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag `erkundung/char2-allgemein/auftrag-lean-c16-char2-rest.md` an Claude Code: Halbstetigkeit der Ränge, w = 0, ν = 1, R = 1 und Hauptsatz für m = 16 über jedem Körper.
 - Aufträge: `erkundung/steigung-150-31/auftrag-lean-402-83.md` (Claude Code, Lean-Paket 17 für 402/83 nach ChatGPTs Bauplan) und `erkundung/char2-allgemein/auftrag-chatgpt-c16-char2-abschluss.md` (ChatGPT, geschlossene Prosa für w = 0 und den Y-Linien-Zweig).
 - Auftrag `erkundung/char2-allgemein/auftrag-gegenlesung-c16-char2-claude.md`: Gegenlesung der C16-Prosa durch eine zweite, frische Claude-Code-Sitzung.
+- Auftrag `erkundung/steigung-150-31/auftrag-chatgpt-abgleich-paket-17.md`: ChatGPT gleicht die Lean-Aussagen von Paket 17 gegen die Prosa ab.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -2991,6 +2992,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kontrolle des Chats: beide Skripte ausgeführt, Ausgaben zeichengleich; R43 von Hand nachgerechnet, kein Fehler gefunden. Die alte Abzählung für Charakteristik 2 mit der schwächeren δ_T-Schranke neu gerechnet: B₁₀, B₁₁, E₁₁ und die A-Familie unverändert, bei C₁₁ im ungünstigsten Fall 258 Tupel mehr. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-claudecode-606-char2.md`.
 - Aufträge: `erkundung/steigung-150-31/auftrag-lean-402-83.md` (Claude Code, Lean-Paket 17 für 402/83 nach ChatGPTs Bauplan) und `erkundung/char2-allgemein/auftrag-chatgpt-c16-char2-abschluss.md` (ChatGPT, geschlossene Prosa für w = 0 und den Y-Linien-Zweig).
 - Auftrag `erkundung/char2-allgemein/auftrag-gegenlesung-c16-char2-claude.md`: Gegenlesung der C16-Prosa durch eine zweite, frische Claude-Code-Sitzung.
+- Auftrag `erkundung/steigung-150-31/auftrag-chatgpt-abgleich-paket-17.md`: ChatGPT gleicht die Lean-Aussagen von Paket 17 gegen die Prosa ab.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -3035,6 +3037,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-fable-a9.md`: ChatGPT liest Fables Sätze A bis C zu A₉ gegen, Satz C zuerst.
 - Aufträge: `erkundung/steigung-150-31/auftrag-lean-402-83.md` (Claude Code, Lean-Paket 17 für 402/83 nach ChatGPTs Bauplan) und `erkundung/char2-allgemein/auftrag-chatgpt-c16-char2-abschluss.md` (ChatGPT, geschlossene Prosa für w = 0 und den Y-Linien-Zweig).
 - Auftrag `erkundung/char2-allgemein/auftrag-gegenlesung-c16-char2-claude.md`: Gegenlesung der C16-Prosa durch eine zweite, frische Claude-Code-Sitzung.
+- Auftrag `erkundung/steigung-150-31/auftrag-chatgpt-abgleich-paket-17.md`: ChatGPT gleicht die Lean-Aussagen von Paket 17 gegen die Prosa ab.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -3046,6 +3049,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Paket 16 in Charakteristik 2** (Claude Code, PR #531, Auftrag `auftrag-lean-c16-char2-rest.md`): Halbstetigkeit der Ränge und unendlich viele gute Richtungen in Lean; R = 1 (§5) fällt unter `FiberProp`; bei w = 1 bleibt nur der Y-Linien-Zweig ν = 1. Offen: w = 0 und ν = 1, damit kein Hauptsatz über jedem Körper. Befund: §4.2 von `chatgpt-c16.md` ist nicht in sich geschlossen. Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-16-char2-rest.md` (Datei, Prüfsumme, Schlüsselwörter und Sätze nachgesehen, kein eigener Build).
 - Aufträge: `erkundung/steigung-150-31/auftrag-lean-402-83.md` (Claude Code, Lean-Paket 17 für 402/83 nach ChatGPTs Bauplan) und `erkundung/char2-allgemein/auftrag-chatgpt-c16-char2-abschluss.md` (ChatGPT, geschlossene Prosa für w = 0 und den Y-Linien-Zweig).
 - Auftrag `erkundung/char2-allgemein/auftrag-gegenlesung-c16-char2-claude.md`: Gegenlesung der C16-Prosa durch eine zweite, frische Claude-Code-Sitzung.
+- Auftrag `erkundung/steigung-150-31/auftrag-chatgpt-abgleich-paket-17.md`: ChatGPT gleicht die Lean-Aussagen von Paket 17 gegen die Prosa ab.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -3057,6 +3061,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **`erkundung/steigung-150-31/quadratisch/antigravity-rangschranke.md`** (Antigravity, Gemini 4 Neon, Reasoning hoch; PR #555): (9) bleibt offen. Astra 3 nachgerechnet, kein Fehler. Bedingte Schranken: 73/15 im Stratum d_Ω = 1, 243/50 bei d_Ω = o(m), schwächere hinreichende Bedingung (9′). Erstes echtes Verfahren mit t_λ = 1 (⟨3,2,15⟩, Länge 151, über 𝔽₅). Kleinste offene Teilaussage auf eine endliche Rechnung reduziert. Abweichung: drei Websuchen nach der Hopcroft–Kerr-Formel.
 - Kontrolle des Chats: beide Skripte ausgeführt, Ausgaben zeichengleich; Arithmetik von 73/15 nachgerechnet. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-antigravity-rangschranke.md`.
 - Auftrag `erkundung/char2-allgemein/auftrag-gegenlesung-c16-char2-claude.md`: Gegenlesung der C16-Prosa durch eine zweite, frische Claude-Code-Sitzung.
+- Auftrag `erkundung/steigung-150-31/auftrag-chatgpt-abgleich-paket-17.md`: ChatGPT gleicht die Lean-Aussagen von Paket 17 gegen die Prosa ab.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -3069,6 +3074,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **`erkundung/char2-allgemein/claude/chatgpt-gegenlesung-fable-a9.md`** (ChatGPT): Fables Satz C trägt und wird verschärft (Σ δ_β = 11, m_β ≥ 3δ_β, höchstens zwölf Eigenwerte); Satz A trägt mit Normierungskorrektur, Satz B trägt. Kein Zweig von u_Ω = 7 geschlossen. Lesenotiz: `erkundung/char2-allgemein/claude/pruefung-chatgpt-gegenlesung-fable-a9.md`.
 - Kontrolle des Chats: beide Skripte ausgeführt (das erste mit SymPy), Ausgaben zeichengleich; Zählung bei w = 0, Kongruenzlemma, (A30), (G5) und (G6) von Hand nachgerechnet.
 - Auftrag `erkundung/char2-allgemein/auftrag-gegenlesung-c16-char2-claude.md`: Gegenlesung der C16-Prosa durch eine zweite, frische Claude-Code-Sitzung.
+- Auftrag `erkundung/steigung-150-31/auftrag-chatgpt-abgleich-paket-17.md`: ChatGPT gleicht die Lean-Aussagen von Paket 17 gegen die Prosa ab.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundneununddreißigster Teil: Lean-Paket 17, Steigung 402/83
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lean-Paket 17** (Claude Code, Opus 5.5, PR #559, `erkundung/steigung-150-31/lean/paket-17/`): `lower_bound_slope_402_83`, also 402·m ≤ 83·R_K(⟨3,2,m⟩) für jeden Körper K, ohne `sorry`, nur Standardaxiome, mit Challenge, Solution, Aussagen-Abgleich und Probe über ZMod 2 und ZMod 3. R43 als eigener Satz. Regelabweichung: zwei Commit-Betreffe mit Zahlwort bzw. Ziffern, im Bericht vermerkt.
+- Kontrolle des Chats: Dateien, Prüfsumme, Schlüsselwörter, Aussage des Hauptsatzes und der Challenge nachgesehen, kein eigener Build. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-paket-17.md`.
+- Auftrag `erkundung/steigung-150-31/auftrag-chatgpt-abgleich-paket-17.md`: ChatGPT gleicht die Lean-Aussagen von Paket 17 gegen die Prosa ab.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

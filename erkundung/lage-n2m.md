@@ -15,7 +15,7 @@ Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den 
 | 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean für 2 ≠ 0 ohne `sorry` (PR #531, nicht gegengelesen) | Prosa jetzt geschlossen (`chatgpt-c16-char2-abschluss.md`, nicht gegengelesen); Lean: alles außer w = 0 und dem Y-Linien-Zweig ν = 1 | `chatgpt-c16.md`, PR #531 |
 | ≥ 17 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 14 |
 
-Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠ 0; 150m + 9 ≤ 31R für m ≥ 10 in Prosa. Neu in Prosa, von ChatGPT gegengelesen: 402/83 ≈ 4,8434 über jedem Körper über das Lemma R43 (`steigung-150-31/quadratisch/claudecode-606-char2.md`, `chatgpt-gegenlesung-r43.md`); ohne R43 in Charakteristik 2 auch 1806/373. Lean nicht begonnen. Rangschranke (9) für 39/8 bei 2 ≠ 0 weiter offen; bedingt auf Strata 73/15 (d_Ω = 1) und 243/50 (d_Ω = o(m)) nach Antigravity (PR #555, nicht gegengelesen).
+Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠ 0; 150m + 9 ≤ 31R für m ≥ 10 in Prosa. Neu: 402/83 ≈ 4,8434 über jedem Körper, in Lean ohne `sorry` (Paket 17, PR #559), Prosa von Claude Code mit Gegenlesung durch ChatGPT; ohne R43 in Charakteristik 2 auch 1806/373 in Prosa. Rangschranke (9) für 39/8 bei 2 ≠ 0 weiter offen; bedingt auf Strata 73/15 (d_Ω = 1) und 243/50 (d_Ω = o(m)) nach Antigravity (PR #555, nicht gegengelesen).
 
 ## Offene Fälle im Einzelnen
 
