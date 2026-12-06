@@ -394,3 +394,80 @@ f8f60ff377cdbe02d8dc17c4ce727c8b9f4bcda414016c753902c82aef841fbb  erkundung/char
 ## Verbrauch (Folgeauftrag)
 
 **übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Zwei der drei erlaubten Blöcke wurden genutzt: der erste von 09:11 bis 09:41 UTC, der zweite ab 09:41 UTC bis zum Abschluss vor 10:05 UTC. Zu Beginn des ersten Blocks wurde der Container neu gestartet. Lean hing danach im Lesen der .olean-Dateien, bis diese vorab eingelesen waren. Ein einzelner Lean-Lauf dauerte höchstens wenige Minuten.
+
+---
+
+# Nachtrag: dritter Block (gleicher Zweig, gleicher Pull Request)
+
+**übernommen (Quelle)** — Auftrag von Justus für den dritten Block, in dieser Reihenfolge: (1) die Annahmen der Ausschlüsse §2.1, §2.3, §2.4 (ν = 0, u = 2, B + R = 4, a_b = 0) aus den Budgets und (4) von Paket 14 herleiten oder genau benennen, welche Ungleichung fehlt. (2) §2.2, zweiter Schritt, über die 2×2-Minoren, wobei mehr Richtungen als der Grad der Minoren genügen. (3) §3 und Zusammenbau bis 24·16 + 7 ≤ 5·R(⟨3,2,16⟩) für Körper mit 2 ≠ 0, dazu Challenge, Solution und Aussagen-Abgleich. Charakteristik 2 nicht anfangen.
+
+**übernommen (Quelle)** — Die Datei ist wieder nur ergänzt worden. Durch die Einfügungen haben sich die Zeilen ab 1798 verschoben. Die Zeilenangaben dieses Nachtrags gelten für die neue Fassung (Prüfsumme unten). Neue Zeilen der Sätze aus dem ersten Nachtrag, soweit verschoben: `exists_interp` 1854, `polyAt_mul_mem` 1871, `mul_mem_of_interp` 1896, `card_values_le` 1911, `card_pairs_le` 1948, `L2_ratio_const` 2001, `exists_interp_deg` 2031, `L3_interp` 2194, `ratio_invariant_branch_false` 2219, `common_kernel_false` 2317, `image_line_false` 2404. Die Sätze bis Zeile 1797 stehen unverändert an ihrer Stelle.
+
+## Ergebnis in Kürze
+
+**übernommen (Quelle)** — Punkt 1 ist für den Zweig B = 4 erreicht, und zwar ohne fehlende Ungleichung (`c16_B4_hypotheses`). Punkt 2 ist als allgemeiner Satz über Multiplikationsbüschel erreicht (`pencil_minor`, `pencil_kernel_all`). Er ist noch nicht mit den Ausschlüssen zu einem Satz „B ≠ 4“ verbunden. Punkt 3 ist **nicht** begonnen. Der Hauptsatz für Körper mit 2 ≠ 0 fehlt weiter, deshalb gibt es weiter keine Challenge- und Solution-Dateien und keinen Aussagen-Abgleich. Die Datei enthält kein `sorry`.
+
+## Neue Sätze (Datei `SlopeSixteen.lean`, Zeile)
+
+| Name | Zeile | Inhalt |
+|---|---|---|
+| `c16_B4_hypotheses` | 1798 | g = 0, d = 1, B = 4, c_λ ≠ 0 auf Ω ⇒ ν_λ = 0 (als `∀ h, onSet Y (uOnH λ h) = 0`), u = 2, B + R_λ = 4, a_b = 0 |
+| `minor_eq_zero_of_not_li` | 2050 | zwei abhängige Vektoren haben unter je zwei Linearformen verschwindenden 2×2-Minor |
+| `pencil_minor` | 2072 | ist das Paar (a₁ + t b₁, a₂ + t b₂) für drei verschiedene t abhängig, so ist (x a₁ + y b₁, x a₂ + y b₂) für alle x, y abhängig |
+| `pencil_kernel_all` | 2131 | dim U = 2: hat y ↦ (a₁ + t a₂)y + U für drei verschiedene t einen Kernvektor ≠ 0, so hat jedes Glied x a₁ + z a₂ einen |
+
+## Punkt 1: Annahmen der Ausschlüsse aus den Budgets
+
+**hergeleitet (Prosa)** — Für B = 4 und g = 0, d = 1 genügen diese Ungleichungen, alle schon in Lean: B + R ≤ ε + σ (`rank_directional_H_eq` und `finrank_pair_eq'`), ε ≤ g + 2d (`moving_direction_bound`), σ ≤ g + 2d (`sigma_bound`), σ ≤ u (`sig_le_u`), q ≤ g + d (`omega_projection_bound_of_dir`), u ≤ d + q (`uDim_le_d_add_q`), ν ≤ ℓ = g + d + q − u (`nu_le_ell`, `ell_eq`) und (22) (`bE_le_U_sup_bU`, `finrank_U_sup_bU`). Die Kette lautet: 4 + R ≤ ε + σ ≤ 4 ergibt R = 0 und σ = 2. Mit σ ≤ u ≤ 1 + q ≤ 2 folgt u = 2 und q = 1. Dann gilt ν ≤ 1 + 1 − 2 = 0. Mit ν = 0 gibt (22) 4 ≤ 2u − a_b = 4 − a_b, also a_b = 0.
+
+**hergeleitet (Prosa)** — Gebraucht werden weder die Kernabrechnung (16) noch t noch η. Aus (4) von Paket 14 wird nur B + R ≤ ε + σ verwendet. Für den Zweig B = 4 **fehlt keine Ungleichung**. Nicht in Lean sind dagegen drei Voraussetzungen von `c16_integer_filter`: ν + σ ≤ g + 2d, die Folgerung „R = 1 und a_U = 0 ⇒ ν ≥ 1“ und die Grassmann-Ungleichungen mit p. Diese drei braucht nur der Zweig B = 3, nicht B = 4.
+
+**offen** — Die übrigen Voraussetzungen der Ausschlüsse sind nicht aus dem Profil hergeleitet:
+- **Fasereigenschaft:** `FiberProp M` liefert für das bewegte Verfahren voraussichtlich die Reduktion von Paket 15 (`moving_fiberProp`, eingebunden in `SlopeFifteen.lean` ab Zeile 1372). Angeschlossen ist sie hier nicht.
+- **Trennende Richtung:** Eine Richtung, die die a-Punkte von Ω trennt, ist nicht hergeleitet.
+- **W ≠ 0:** Das ist aus s = 3 sofort klar, aber nicht als Satz eingebunden.
+
+## Punkt 2: §2.2 über die Minoren
+
+**hergeleitet (Prosa)** — `pencil_minor` folgt dem Hinweis im Auftrag. Sind die beiden Bildvektoren für (x, y) unabhängig, so gibt es zwei Linearformen mit Minor 1 (Basis des Spanns, Fortsetzung mit `LinearMap.exists_extend`). Unter diesen Formen ist der Minor von (a₁ + t b₁, a₂ + t b₂) ein Polynom vom Grad ≤ 2 in t. Er verschwindet an drei verschiedenen Stellen und ist daher null (direkt über die Differenzen, ohne Polynomring). Dann ist auch x²c₀ + xy c₁ + y²c₂ = 0, ein Widerspruch zum Minor 1. `pencil_kernel_all` überträgt das auf y ↦ a y + U mit einer Basis von U (dim U = 2). Das gilt über jedem Körper. Drei Richtungen genügen.
+
+**offen** — Es fehlt der Anschluss an das Verfahren, genau diese Glieder:
+1. **Drei gute Richtungen:** drei Werte t mit c_{(1,t)} ≠ 0 auf Ω, für die zusammen mit einer unabhängigen Richtung μ die Voraussetzungen von `pencil_kernel` gelten. Nach `c16_B4_hypotheses` sind ν = 0, u = 2, B + R = 4 und a_b = 0 für jede solche Richtung erfüllt. Es fehlt nur die Zählung, dass auf Ω je Punkt höchstens ein t ausfällt, und dass `Scaled` dabei c₁ = c₂ = 0 an einem Punkt von Ω ausschließt.
+2. **Fallunterscheidung von §2:** entweder ist U für ein unabhängiges Paar r_c-invariant (dann `ratio_invariant_branch_false`), oder für keines (dann liefert `pencil_kernel` für jede der drei Richtungen einen Kernvektor). Sie ist nicht als Satz geschrieben.
+3. **Vom Kernvektor zum Rang:** Aus „jedes Glied hat einen Kernvektor ≠ 0“ folgt mit dim U = 2 der Rang ≤ 1 für M₁, M₂ und M₁ + M₂ (Rang-Defekt). Das ist die Eingabe von `pencil_rank_one` (Zeile 48). Ihre zwei Ausgänge sind noch an die Ausschlüsse anzuschließen: ein gemeinsamer Kernvektor f ergibt a₁f, a₂f ∈ U (`common_kernel_false`), eine gemeinsame Bildgerade ergibt dim UP₁ ≤ dim U + 1 = 3 (`image_line_false`).
+
+## Punkt 3
+
+**offen** — §3 (Gradientensatz, Abschluss der Wachstumszweige in Charakteristik ≠ 2) und der Zusammenbau bis 24·16 + 7 ≤ 5·R(⟨3,2,16⟩) sind nicht begonnen. Darum gibt es weiter keine Challenge, keine Solution und keinen Aussagen-Abgleich. Charakteristik 2 wurde wie verlangt nicht angefangen.
+
+## Build, Axiome, Probe
+
+**übernommen (Quelle)** — Gleiches Vorgehen wie oben, Build-Produkte von `SlopeSixteen` vorher gelöscht:
+
+```text
+$ cd lean && timeout 1800 lake build YangBounds.SlopeSixteen
+ℹ [5388/5389] Built YangBounds.SlopeSixteen (17s)
+Build completed successfully (5389 jobs).
+(Exit 0, 20 s Wandzeit; keine Warnung aus SlopeSixteen.lean)
+
+$ timeout 900 lake env lean YangBounds/SlopeSixteen.lean
+(Exit 0; keine Warnung, kein Fehler; 59 Zeilen „depends on axioms“, alle genau [propext, Classical.choice, Quot.sound])
+```
+
+**übernommen (Quelle)** — Neue `#print axioms`-Zeilen: `c16_B4_hypotheses`, `pencil_minor`, `pencil_kernel_all`. `minor_eq_zero_of_not_li` geht in `pencil_minor` ein. `grep -n 'sorry\|admit\|native_decide\|^axiom\|opaque'` findet nichts.
+
+**übernommen (Quelle)** — Probe `lean/MatMulRank/Char2Check16.lean`: alle `#check`-Zeilen des ersten Nachtrags und dazu `c16_B4_hypotheses (k := ZMod 2)`, `pencil_minor (K := ZMod 2)`, `pencil_kernel_all (K := ZMod 2)`. Exit 0, kein Fehler, danach gelöscht. SHA-256 der Probe: `0870ab1dff05ec8141dbc582e810ef5194ff40ac506493c37fbdcc8b8e33487e`.
+
+**übernommen (Quelle)** — Die 17 Kopien und `lean/YangBounds/SlopeSixteen.lean` wurden nach `cmp`-Vergleich mit den Vorlagen entfernt. `git status` zeigt nur Änderungen unter `erkundung/steigung-150-31/lean/paket-16/`.
+
+## Prüfsummen (SHA-256)
+
+```text
+ec8b69c21ca4ce8707e24a7ac73ef8c8567c174c3f6b9c7259e6669e96a7f7c2  erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean
+f8f60ff377cdbe02d8dc17c4ce727c8b9f4bcda414016c753902c82aef841fbb  erkundung/char2-allgemein/auftrag-lean-c16.md
+9adcdcab248c234c41018ad31be3d27968931d527e05a3d1fc6dd9c4351c3ef4  erkundung/char2-allgemein/chatgpt-c16.md
+```
+
+## Verbrauch (dritter Block)
+
+**übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Ein Block, von 10:09 UTC bis zum Abschluss vor 10:25 UTC. Jeder Lean-Lauf dauerte unter einer Minute.

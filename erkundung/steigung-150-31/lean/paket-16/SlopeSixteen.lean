@@ -1791,6 +1791,47 @@ theorem c16_B_ne_two (hm : Moves alg M) (hs : Scaled M) (hg : g M = 0) (hd : d M
   have := c16_HP2_le hm hn' hs'
   omega
 
+/-- Branch hypotheses of §2 of `chatgpt-c16.md` from the budgets: for `g = 0`, `d = 1` and
+`B = 4`, every direction `λ` with `c_λ ≠ 0` on `Ω` has `ν_λ = 0`, `R_λ = 0`, `u = 2` and
+`a_b = 0`. Used: `B + R ≤ ε + σ`, `ε, σ ≤ g + 2d`, `σ ≤ u`, `q ≤ g + d`, `u ≤ d + q`,
+`ν ≤ ℓ = g + d + q − u`, and (22). -/
+theorem c16_B4_hypotheses (hm : Moves alg M) (hs : Scaled M) (hg : g M = 0) (hd : d M = 1)
+    (l : Fin 2 → F) (hnz : ∀ t ∈ Om M, cLam M l t ≠ 0) (hB : bE M = 4) :
+    (∀ h : H M, onSet (Yset M) (uOnH M l h) = 0) ∧ uDim M = 2 ∧ bE M + rE M l = 4 ∧
+      aB M = 0 := by
+  have he := rank_directional_H_eq M hs l hnz
+  have hle := Submodule.finrank_mono
+    (LinearMap.range_comp_le_range (Submodule.inclusion (f0N_le_HLambda M l)) (directionalF M l))
+  change finrank F (LinearMap.range (directionalOnH M l)) ≤ _ at hle
+  have hpair := finrank_pair_eq' (directionalU M l) (directionalW M l)
+  change finrank F (LinearMap.range (directionalF M l)) = _ at hpair
+  have hε := moving_direction_bound hm hs l
+  have hσ := sigma_bound hm hs l
+  have hσu := sig_le_u M hs l
+  have hq := omega_projection_bound_of_dir M hs l hnz
+  have hq' : (qDim M : ℤ) = finrank F ((KOn (Om M)).map (P M)) := rfl
+  have hud := uDim_le_d_add_q M hs hg
+  have hℓ := ell_eq M hs
+  have hν := nu_le_ell M hs l
+  have heps : epsilon M l = epsL M l := rfl
+  have heps' : finrank F (LinearMap.range (directionalU M l)) = epsL M l := rfl
+  have hsig : finrank F ((LinearMap.ker (directionalU M l)).map (directionalW M l)) = sigL M l :=
+    rfl
+  have hR0 : rE M l = 0 := by omega
+  have hu2 : uDim M = 2 := by omega
+  have hν0 : nuL M l = 0 := by omega
+  have hY : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0 := by
+    have hbot := Submodule.finrank_eq_zero.mp hν0
+    intro h
+    have : onSet (Yset M) (uOnH M l h) ∈
+        (LinearMap.range (directionalU M l)).map (onSet (Yset M)) :=
+      ⟨_, ⟨_, rfl⟩, rfl⟩
+    rw [hbot] at this
+    exact (Submodule.mem_bot F).mp this
+  have hB2 := bE_le_U_sup_bU M hs l hnz hY
+  have hsup := finrank_U_sup_bU M
+  refine ⟨hY, hu2, by omega, by omega⟩
+
 end Support
 
 end YangBounds.Slope.Brent
@@ -2004,6 +2045,142 @@ theorem exists_interp_deg [DecidableEq K] (S : Finset (Fin r)) (a b : Fin r → 
   have hex : ∃ t' ∈ S, a t' = a t := ⟨t, ht, rfl⟩
   simp only [f, hex, ↓reduceDIte]
   exact hab _ hex.choose_spec.1 _ ht hex.choose_spec.2
+
+/-- Two dependent vectors have vanishing `2 × 2` minor under any two linear forms. -/
+theorem minor_eq_zero_of_not_li {Q : Type*} [AddCommGroup Q] [Module K Q] {u₁ u₂ : Q}
+    (hdep : ¬ LinearIndependent K ![u₁, u₂]) (φ₁ φ₂ : Q →ₗ[K] K) :
+    φ₁ u₁ * φ₂ u₂ - φ₁ u₂ * φ₂ u₁ = 0 := by
+  rw [LinearIndependent.pair_iff] at hdep
+  push Not at hdep
+  obtain ⟨s, t, hst, hne⟩ := hdep
+  have e1 := congrArg φ₁ hst
+  have e2 := congrArg φ₂ hst
+  simp only [map_add, map_smul, smul_eq_mul, map_zero] at e1 e2
+  by_cases hs : s = 0
+  · have ht := hne hs
+    have : t * (φ₁ u₁ * φ₂ u₂ - φ₁ u₂ * φ₂ u₁) = 0 := by
+      rw [hs] at e1 e2
+      linear_combination φ₁ u₁ * e2 - φ₂ u₁ * e1
+    exact (mul_eq_zero.mp this).resolve_left ht
+  · have : s * (φ₁ u₁ * φ₂ u₂ - φ₁ u₂ * φ₂ u₁) = 0 := by
+      linear_combination φ₂ u₂ * e1 - φ₁ u₂ * e2
+    exact (mul_eq_zero.mp this).resolve_left hs
+
+/-- §2.2 of `chatgpt-c16.md`, second step (2 × 2 minors): if the pencil member `A + t B`
+(evaluated on two vectors) is degenerate for three distinct values `t`, then every member
+`x A + y B` is degenerate. The minors are quadratic in `t`; three zeros suffice. -/
+theorem pencil_minor {Q : Type*} [AddCommGroup Q] [Module K Q] (a₁ a₂ b₁ b₂ : Q)
+    {T : Finset K} (hT : 2 < T.card)
+    (hdep : ∀ t ∈ T, ¬ LinearIndependent K ![a₁ + t • b₁, a₂ + t • b₂]) (x y : K) :
+    ¬ LinearIndependent K ![x • a₁ + y • b₁, x • a₂ + y • b₂] := by
+  intro hli
+  obtain ⟨t₁, t₂, t₃, h₁, h₂, h₃, h12, h13, h23⟩ := Finset.two_lt_card_iff.mp hT
+  set v : Fin 2 → Q := ![x • a₁ + y • b₁, x • a₂ + y • b₂] with hv
+  let bs := Basis.span hli
+  obtain ⟨φ₁, hφ₁⟩ := LinearMap.exists_extend (bs.coord 0)
+  obtain ⟨φ₂, hφ₂⟩ := LinearMap.exists_extend (bs.coord 1)
+  have hmem (j : Fin 2) : v j ∈ Submodule.span K (Set.range v) := Submodule.subset_span ⟨j, rfl⟩
+  have q1 (j : Fin 2) : φ₁ (v j) = Finsupp.single j (1 : K) 0 := by
+    have hb : bs j = ⟨v j, hmem j⟩ := Basis.span_apply hli j
+    have : φ₁ (v j) = bs.coord 0 ⟨v j, hmem j⟩ := by rw [← hφ₁]; rfl
+    rw [this, ← hb, Basis.coord_apply, Basis.repr_self]
+  have q2 (j : Fin 2) : φ₂ (v j) = Finsupp.single j (1 : K) 1 := by
+    have hb : bs j = ⟨v j, hmem j⟩ := Basis.span_apply hli j
+    have : φ₂ (v j) = bs.coord 1 ⟨v j, hmem j⟩ := by rw [← hφ₂]; rfl
+    rw [this, ← hb, Basis.coord_apply, Basis.repr_self]
+  have d00 : φ₁ (v 0) = 1 := by rw [q1]; simp
+  have d01 : φ₁ (v 1) = 0 := by rw [q1]; simp
+  have d10 : φ₂ (v 0) = 0 := by rw [q2]; simp
+  have d11 : φ₂ (v 1) = 1 := by rw [q2]; simp
+  simp only [hv, Matrix.cons_val_zero, Matrix.cons_val_one, map_add, map_smul,
+    smul_eq_mul] at d00 d01 d10 d11
+  set A11 := φ₁ a₁; set A12 := φ₁ a₂; set A21 := φ₂ a₁; set A22 := φ₂ a₂
+  set B11 := φ₁ b₁; set B12 := φ₁ b₂; set B21 := φ₂ b₁; set B22 := φ₂ b₂
+  have ev (t : K) (ht : t ∈ T) :
+      (A11 * A22 - A12 * A21) + (A11 * B22 + B11 * A22 - A12 * B21 - B12 * A21) * t +
+        (B11 * B22 - B12 * B21) * t ^ 2 = 0 := by
+    have := minor_eq_zero_of_not_li (hdep t ht) φ₁ φ₂
+    simp only [map_add, map_smul, smul_eq_mul] at this
+    linear_combination this
+  set c0 := A11 * A22 - A12 * A21 with hc0d
+  set c1 := A11 * B22 + B11 * A22 - A12 * B21 - B12 * A21 with hc1d
+  set c2 := B11 * B22 - B12 * B21 with hc2d
+  have e1 := ev t₁ h₁
+  have e2 := ev t₂ h₂
+  have e3 := ev t₃ h₃
+  have k12 : c1 + c2 * (t₁ + t₂) = 0 := by
+    have : (t₁ - t₂) * (c1 + c2 * (t₁ + t₂)) = 0 := by linear_combination e1 - e2
+    exact (mul_eq_zero.mp this).resolve_left (sub_ne_zero.mpr h12)
+  have k13 : c1 + c2 * (t₁ + t₃) = 0 := by
+    have : (t₁ - t₃) * (c1 + c2 * (t₁ + t₃)) = 0 := by linear_combination e1 - e3
+    exact (mul_eq_zero.mp this).resolve_left (sub_ne_zero.mpr h13)
+  have hc2 : c2 = 0 := by
+    have : (t₂ - t₃) * c2 = 0 := by linear_combination k12 - k13
+    exact (mul_eq_zero.mp this).resolve_left (sub_ne_zero.mpr h23)
+  have hc1 : c1 = 0 := by linear_combination k12 - (t₁ + t₂) * hc2
+  have hc0 : c0 = 0 := by linear_combination e1 - t₁ * hc1 - t₁ ^ 2 * hc2
+  have : (1 : K) = 0 := by
+    linear_combination (-(x * A22 + y * B22)) * d00 - d11 + (x * A21 + y * B21) * d01 +
+      x ^ 2 * hc0 + x * y * hc1 + y ^ 2 * hc2 - x ^ 2 * hc0d - x * y * hc1d - y ^ 2 * hc2d
+  exact one_ne_zero this
+
+/-- §2.2, second step, for multiplication operators: let `dim U = 2` and suppose that for three
+distinct `t` the map `y ↦ (a₁ + t a₂) y + U` on `U` has a nonzero kernel vector. Then every
+member `x a₁ + z a₂` of the pencil has a nonzero kernel vector, i.e. the pencil has rank
+at most one. -/
+theorem pencil_kernel_all {U : Submodule K (Fin r → K)} (hU : finrank K U = 2)
+    (a₁ a₂ : Fin r → K) {T : Finset K} (hT : 2 < T.card)
+    (hker : ∀ t ∈ T, ∃ y ∈ U, y ≠ 0 ∧ (a₁ + t • a₂) * y ∈ U) (x z : K) :
+    ∃ y ∈ U, y ≠ 0 ∧ (x • a₁ + z • a₂) * y ∈ U := by
+  let bs := Module.finBasisOfFinrankEq K U hU
+  set y₁ : Fin r → K := (bs 0 : Fin r → K)
+  set y₂ : Fin r → K := (bs 1 : Fin r → K)
+  have hy₁ : y₁ ∈ U := (bs 0).2
+  have hy₂ : y₂ ∈ U := (bs 1).2
+  have hli (α β : K) (h : α • y₁ + β • y₂ = 0) : α = 0 ∧ β = 0 := by
+    have h' : α • bs 0 + β • bs 1 = 0 := Subtype.ext (by simpa using h)
+    have := Fintype.linearIndependent_iff.mp bs.linearIndependent ![α, β]
+      (by rw [Fin.sum_univ_two]; simpa using h')
+    exact ⟨by simpa using this 0, by simpa using this 1⟩
+  let π := U.mkQ
+  have hnd : ∀ t ∈ T, ¬ LinearIndependent K
+      ![π (a₁ * y₁) + t • π (a₂ * y₁), π (a₁ * y₂) + t • π (a₂ * y₂)] := by
+    intro t ht hind
+    obtain ⟨y, hy, hy0, hya⟩ := hker t ht
+    obtain ⟨c, hc⟩ : ∃ c, c = bs.repr ⟨y, hy⟩ := ⟨_, rfl⟩
+    have hsum : y = c 0 • y₁ + c 1 • y₂ := by
+      have := bs.sum_repr ⟨y, hy⟩
+      rw [Fin.sum_univ_two] at this
+      have := congrArg Subtype.val this
+      simpa [hc, y₁, y₂] using this.symm
+    have hzero : c 0 • (π (a₁ * y₁) + t • π (a₂ * y₁)) +
+        c 1 • (π (a₁ * y₂) + t • π (a₂ * y₂)) = 0 := by
+      have : π ((a₁ + t • a₂) * y) = 0 := (Submodule.Quotient.mk_eq_zero U).mpr hya
+      rw [hsum] at this
+      rw [← this]
+      simp only [π, ← map_smul, ← map_add]
+      congr 1
+      funext i
+      simp only [Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul]
+      ring
+    obtain ⟨h0, h1⟩ := LinearIndependent.pair_iff.mp hind _ _ hzero
+    exact hy0 (by rw [hsum, h0, h1, zero_smul, zero_smul, add_zero])
+  have := pencil_minor (π (a₁ * y₁)) (π (a₁ * y₂)) (π (a₂ * y₁)) (π (a₂ * y₂)) hT hnd x z
+  rw [LinearIndependent.pair_iff] at this
+  push Not at this
+  obtain ⟨α, β, hab, hne⟩ := this
+  refine ⟨α • y₁ + β • y₂, U.add_mem (U.smul_mem _ hy₁) (U.smul_mem _ hy₂), ?_, ?_⟩
+  · intro h0
+    obtain ⟨h1, h2⟩ := hli α β h0
+    exact hne h1 h2
+  · apply (Submodule.Quotient.mk_eq_zero U).mp
+    change π _ = 0
+    rw [← hab]
+    simp only [π, ← map_smul, ← map_add]
+    congr 1
+    funext i
+    simp only [Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul]
+    ring
 
 end Interp
 
@@ -2480,6 +2657,9 @@ open YangBounds.Slope.Brent in
 open YangBounds.Slope.Brent in
 #print axioms exists_interp
 #print axioms YangBounds.Slope.Brent.exists_interp_deg
+#print axioms YangBounds.Slope.Brent.c16_B4_hypotheses
+#print axioms YangBounds.Slope.Brent.pencil_minor
+#print axioms YangBounds.Slope.Brent.pencil_kernel_all
 open YangBounds.Slope.Brent in
 #print axioms polyAt_mul_mem
 open YangBounds.Slope.Brent in
