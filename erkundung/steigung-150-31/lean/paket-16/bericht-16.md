@@ -379,7 +379,7 @@ $ timeout 900 lake env lean YangBounds/SlopeSixteen.lean
 
 ## Aufräumen
 
-**übernommen (Quelle)** — Jede der 17 Kopien wurde vor dem Löschen mit `cmp` gegen ihre Vorlage geprüft (keine Abweichung). Danach wurden sie und `lean/YangBounds/SlopeSixteen.lean` entfernt. `git status` zeigt nur Änderungen unter `erkundung/steigung-150-31/lean/paket-16/`.
+**übernommen (Quelle)** — Jede der 17 Kopien wurde vor dem Löschen mit `cmp` mit ihrer Vorlage verglichen (keine Abweichung). Danach wurden sie und `lean/YangBounds/SlopeSixteen.lean` entfernt. `git status` zeigt nur Änderungen unter `erkundung/steigung-150-31/lean/paket-16/`.
 
 ## Prüfsummen (SHA-256)
 
