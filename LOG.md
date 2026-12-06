@@ -3055,3 +3055,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundachtunddreißigster Teil: C16 in Charakteristik 2 geschlossen in Prosa, Gegenlesung zu Fable
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-c16-char2-abschluss.md`** (ChatGPT): Beide Restzweige von C16 bei B = 3 in Charakteristik 2 in Prosa ausgeschlossen. w = 0 über L = 18, neu hergeleitete Diagonalsurjektivität und Normalformlemma; der Y-Linien-Zweig über die Abrechnung des Y-Anteils, ein Kongruenzlemma für alternierende Matrizen, (24), (33) und einen Rangwiderspruch. Mit Lean-Fahrplan. Lesenotiz: `erkundung/char2-allgemein/pruefung-c16-char2-abschluss.md`.
+- **`erkundung/char2-allgemein/claude/chatgpt-gegenlesung-fable-a9.md`** (ChatGPT): Fables Satz C trägt und wird verschärft (Σ δ_β = 11, m_β ≥ 3δ_β, höchstens zwölf Eigenwerte); Satz A trägt mit Normierungskorrektur, Satz B trägt. Kein Zweig von u_Ω = 7 geschlossen. Lesenotiz: `erkundung/char2-allgemein/claude/pruefung-chatgpt-gegenlesung-fable-a9.md`.
+- Kontrolle des Chats: beide Skripte ausgeführt (das erste mit SymPy), Ausgaben zeichengleich; Zählung bei w = 0, Kongruenzlemma, (A30), (G5) und (G6) von Hand nachgerechnet.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
