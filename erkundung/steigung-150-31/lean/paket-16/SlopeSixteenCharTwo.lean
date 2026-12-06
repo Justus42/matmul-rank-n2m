@@ -2025,6 +2025,152 @@ theorem c16_B3_w1_Yline (hm : Moves alg M) (hs : Scaled M) (hF : FiberProp M)
 
 end Generic
 
+section GradE
+
+variable {k : Type v} [Field k] {m r : ℕ}
+variable {alg : BilinearAlgorithm k 3 2 m r}
+variable {M : BilinearAlgorithm (RatFunc k) 3 2 m r}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin r → F)
+local notation "H" => S8.f0N
+
+set_option linter.unusedSimpArgs false in
+/-- The gradient route for `R = 0` without `ν = 0`: if the first errors of both coordinate
+directions vanish on `E` and `q_Y = 0`, every gradient tuple `j_∇(x)`, `x ∈ K₂(E)`, vanishes.
+The row errors `eᵢ` of `theta_grad` are then zero, so `Θ(j_∇) = −u(j) ∈ K′`. -/
+theorem theta_grad_E0 (hs : Scaled M)
+    (hE0 : ∀ i : Fin 2, ∀ y : HE M, uOnHE M (direction i) y = 0)
+    (hqY : qY M = 0) (x : Fin 6 → HE M)
+    (hx : ∑ b, quadWeight M b * ((x b : H M) : V) = 0) :
+    gradV M (fun b => ((x b : H M) : V)) = 0 := by
+  classical
+  have ha0 : aVec M 0 = 1 := basics_aVec_zero M hs
+  set X : Fin 6 → V := fun b => ((x b : H M) : V) with hXdef
+  have hXH (b : Fin 6) : X b ∈ H M := (x b : H M).2
+  have hxs : X 0 + aVec M 1 * X 1 + aVec M 2 * X 2 + aVec M 1 * aVec M 1 * X 3 +
+      aVec M 1 * aVec M 2 * X 4 + aVec M 2 * aVec M 2 * X 5 = 0 := by
+    rw [← hx]
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, quadWeight, hXdef]
+    simp [add_assoc]
+  have hJ (h : V) (hh : h ∈ H M) (i : Fin 3) : aVec M i * h ∈ S4BedingterAusschluss.Jspace M :=
+    a_mul_H_mem_J M hs i ⟨h, hh⟩
+  have hJ0 (h : V) (hh : h ∈ H M) : h ∈ S4BedingterAusschluss.Jspace M := by
+    simpa [ha0] using hJ h hh 0
+  have hgradJ : gradV M X ∈ J30 M := by
+    refine (mem_J30 M).mpr ⟨fun i => ?_, ?_⟩
+    · fin_cases i <;> simp only [gradV, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk,
+        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.vecHead,
+        Matrix.vecTail, Function.comp_apply, Fin.succ_zero_eq_one]
+      · exact add_mem (add_mem (Submodule.smul_mem _ _ (hJ0 _ (hXH 0))) (hJ _ (hXH 1) 1))
+          (hJ _ (hXH 2) 2)
+      · exact add_mem (add_mem (hJ0 _ (hXH 1)) (Submodule.smul_mem _ _ (hJ _ (hXH 3) 1)))
+          (hJ _ (hXH 4) 2)
+      · exact add_mem (add_mem (hJ0 _ (hXH 2)) (hJ _ (hXH 4) 1))
+          (Submodule.smul_mem _ _ (hJ _ (hXH 5) 2))
+    · funext t
+      have := congrFun hxs t
+      simp only [gradV, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+        Matrix.vecHead, Matrix.vecTail, Function.comp_apply, Fin.succ_zero_eq_one,
+        Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul, Pi.zero_apply] at this ⊢
+      linear_combination 2 * this
+  apply syzygy_zero_of_Theta_mem hs hgradJ
+  -- the extension `g` of `π`
+  obtain ⟨g, hg'⟩ := LinearMap.exists_extend (piJ M)
+  have hg : ∀ (v : V) (hv : v ∈ S4BedingterAusschluss.Jspace M), g v = piJ M ⟨v, hv⟩ :=
+    fun v hv => by rw [← hg']; rfl
+  -- the triangle
+  let TE : Fin 3 → Fin 3 → HE M := ![![x 0, x 1, x 2], ![0, x 3, x 4], ![0, 0, x 5]]
+  let T : Fin 3 → Fin 3 → H M := fun i k => (TE i k : H M)
+  have hT : ∀ i k, psi M (T i k) = 0 := fun i k => (TE i k).2
+  let e : Fin 3 → V := fun i => uOnHE M (direction 0) (TE i 1) + uOnHE M (direction 1) (TE i 2)
+  have hd0 : (direction 0 : Fin 2 → F) = ![1, 0] := rfl
+  have hd1 : (direction 1 : Fin 2 → F) = ![0, 1] := rfl
+  have he0 (i : Fin 3) : e i = 0 := by
+    simp only [e, hE0, add_zero]
+  -- the syzygy `j = T a`
+  let j : Fin 3 → V := fun i => ∑ k, aVec M k * (T i k : V)
+  have hjJ : j ∈ J30 M := by
+    refine (mem_J30 M).mpr ⟨fun i => Submodule.sum_mem _ fun k _ => hJ _ (T i k).2 k, ?_⟩
+    funext t
+    have := congrFun hxs t
+    simp only [j, T, TE, Fin.sum_univ_three, ha0, Matrix.cons_val_zero, Matrix.cons_val_one,
+      Matrix.cons_val_two, Matrix.vecHead, Matrix.vecTail, Function.comp_apply,
+      Fin.succ_zero_eq_one, Pi.add_apply, Pi.mul_apply, Pi.one_apply, Pi.zero_apply,
+      ZeroMemClass.coe_zero, hXdef] at this ⊢
+    linear_combination this
+  -- `brentU j ∈ U`
+  have hbY : onSet (Yset M) (brentU M ⟨j, hjJ⟩) = 0 := by
+    have hbot : LinearMap.range ((onSet (Yset M)).comp (brentU M)) = ⊥ :=
+      Submodule.finrank_eq_zero.mp hqY
+    have : onSet (Yset M) (brentU M ⟨j, hjJ⟩) ∈
+        LinearMap.range ((onSet (Yset M)).comp (brentU M)) := ⟨_, rfl⟩
+    rw [hbot] at this
+    exact (Submodule.mem_bot F).mp this
+  have hbU : brentU M ⟨j, hjJ⟩ ∈ R328.Usp M :=
+    ⟨(brent_pair_facts M hs _).1, (onSet_Om_of_Y_zero M hs hbY).1⟩
+  have hsum : Theta M (gradV M X) = Theta M (gradV M X) - ∑ i, aVec M i * e i := by
+    simp [he0]
+  rw [hsum]
+  convert (Kprime M).neg_mem hbU.1 using 1
+  funext t
+  by_cases ht : t ∈ Om M
+  · have htri := triangle_coupling M hs hg T hT ht
+    have hbr : brentU M ⟨j, hjJ⟩ t =
+        ∑ i, aVec M i t * g (j i) t - Theta M j t := by
+      have hpi (i : Fin 3) : piSyzygy M i ⟨j, hjJ⟩ = g (j i) := by
+        rw [hg _ ((mem_J30 M).mp hjJ |>.1 i)]
+        rfl
+      simp only [brentU, LinearMap.sub_apply, LinearMap.sum_apply,
+        LinearMap.comp_apply, LinearMap.mulLeft_apply, hpi, LinearMap.domRestrict_apply,
+        Pi.sub_apply, Finset.sum_apply, Pi.mul_apply]
+    have hgr : (fun i => ∑ k, aVec M k * ((T i k : V) + (T k i : V))) = gradV M X := by
+      funext i
+      fin_cases i <;>
+      · simp only [T, TE, Fin.sum_univ_three, Matrix.cons_val_zero, Matrix.cons_val_one,
+          Matrix.cons_val_two, Matrix.vecHead, Matrix.vecTail, Function.comp_apply,
+          Fin.succ_zero_eq_one, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk, ZeroMemClass.coe_zero,
+          ha0, gradV, hXdef, add_zero, mul_zero, one_mul]
+        funext t'
+        simp only [Pi.add_apply, Pi.mul_apply, Pi.smul_apply, Pi.one_apply, smul_eq_mul,
+          Pi.zero_apply, zero_mul, zero_add, add_zero]
+        ring
+    rw [hgr] at htri
+    simp only [Pi.sub_apply, Pi.neg_apply, Finset.sum_apply, Pi.mul_apply, e,
+      Pi.add_apply]
+    rw [hbr]
+    change _ = -(∑ i, aVec M i t * g (j i) t - Theta M j t)
+    have e0' : ∀ i, uOnHE M (direction 0) (TE i 1) = uOnH M (direction 0) (T i 1) :=
+      fun _ => rfl
+    have e1' : ∀ i, uOnHE M (direction 1) (TE i 2) = uOnH M (direction 1) (T i 2) :=
+      fun _ => rfl
+    simp only [e0', e1']
+    linear_combination -htri
+  · have hr1 : (coeffMat (M.alpha t)).rank = 1 := by
+      have := (scaled_basics_gen M hs).2.2.2.1 t
+      have hO : ¬ (coeffMat (M.alpha t)).rank = 2 := fun h => ht (satzG_mem_Om.mpr h)
+      omega
+    have hc := ((scaled_basics_gen M hs).2.2.2.2 t).mp hr1
+    have hbi (i : Fin 3) : bVec M i t = aVec M i t * bVec M 0 t := by
+      fin_cases i
+      · simp [ha0]
+      · have := hc.1; simp [cVec] at this; simpa using (sub_eq_zero.mp this)
+      · have := hc.2; simp [cVec] at this; simpa using (sub_eq_zero.mp this)
+    have heO (i : Fin 3) : e i t = 0 := by rw [he0 i]; rfl
+    have hbO : brentU M ⟨j, hjJ⟩ t = 0 := mem_KOn.mp hbU.2 t ht
+    simp only [Pi.sub_apply, Pi.neg_apply, Finset.sum_apply, Pi.mul_apply, heO, mul_zero,
+      Finset.sum_const_zero, sub_zero, hbO, neg_zero, Theta_apply, Fin.sum_univ_three]
+    simp only [Pi.add_apply, Pi.mul_apply, heO, mul_zero, add_zero, sub_zero]
+    rw [hbi 1, hbi 2]
+    have := congrFun hxs t
+    simp only [gradV, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+      Matrix.vecHead, Matrix.vecTail, Function.comp_apply, Fin.succ_zero_eq_one,
+      Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul, Pi.zero_apply, ha0,
+      Pi.one_apply] at this ⊢
+    linear_combination 2 * bVec M 0 t * this
+
+end GradE
+
 end YangBounds.Slope.Brent
 
 open YangBounds.Slope.Brent in
@@ -2093,3 +2239,5 @@ open YangBounds.Slope.Brent in
 #print axioms c16_R1_u_ne_false
 open YangBounds.Slope.Brent in
 #print axioms c16_B3_w1_Yline
+open YangBounds.Slope.Brent in
+#print axioms theta_grad_E0
