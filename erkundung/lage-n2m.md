@@ -12,7 +12,7 @@ Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den 
 | 10 | **offen:** A₁₀ (reduziert auf u_Ω ∈ {8, 9}, `chatgpt-a10-ungerade.md`, von Fable gegengelesen; regulärer Dreipunkt-Pilot leer, `chatgpt-a10-pilot.md`) | **offen:** A₁₀, B₁₀; C₁₀ in Prosa ausgeschlossen | `char2-allgemein/chatgpt-restprofile-9-11.md` |
 | 11 | **offen:** A₁₁, E₁₁ | **offen:** A₁₁, E₁₁, B₁₁, C₁₁; D₁₁, F₁₁ in Prosa ausgeschlossen | ebenda |
 | 12–15 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 15 |
-| 16 | Yang + 1 in Lean über jedem Körper (Pakete 16, PR #531, #564, #575, #588), ohne `sorry` | ebenso | `paket-16/`, Abgleich durch Antigravity beauftragt |
+| 16 | Yang + 1 in Lean über jedem Körper (Pakete 16, PR #531, #564, #575, #588), ohne `sorry` | ebenso | `paket-16/`, Aussagen von Antigravity abgeglichen (PR #594) |
 | ≥ 17 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 14 |
 
 Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠ 0; 150m + 9 ≤ 31R für m ≥ 10 in Prosa. Neu: 402/83 ≈ 4,8434 über jedem Körper, in Lean ohne `sorry` (Paket 17, PR #559), Prosa von Claude Code mit Gegenlesung durch ChatGPT; ohne R43 in Charakteristik 2 auch 1806/373 in Prosa. Neu in Prosa: 1647/340 ≈ 4,8441 über jedem Körper aus einem linearen Schnitt im Paarraum 𝒟_S (`quadratisch/chatgpt-ecke-deltaA-vier.md`, von Antigravity gegengelesen: trägt; in Lean über jedem Körper, PR #593, Abgleich ausstehend). Rangschranke (9) für 39/8 bei 2 ≠ 0 weiter offen; bedingt auf Strata 73/15 (d_Ω = 1) und 243/50 (d_Ω = o(m)) nach Antigravity (PR #555, nicht gegengelesen).

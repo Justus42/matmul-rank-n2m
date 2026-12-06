@@ -3421,3 +3421,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Runde 2: 2 Threads (S13-R2-A, S13-R2-B).
   - Runde 3 bisher: 1 Thread (Schlusslauf).
   - Zusammen bisher 7 Threads, 0 Subagenten der Threads, 2 von 3 Fremdmodell-Anfragen. Die Angaben „0 Subagenten“ in den Einträgen zu Runde 1 und zu Runde 2 und Tor zählten die Threads nicht; maßgeblich sind die Zahlen hier. Künftige Meldungen zählen Threads mit.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertdreiundfünfzigster Teil: Abgleich von Paket 16 durch Antigravity
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Antigravity** (Gemini 4 Neon, Reasoning hoch, PR #594, `paket-16/antigravity-abgleich-paket-16.md`): Hauptaussage, Zusammenbau, Fall 2 = 0 bei B = 3 und Bericht stimmen überein. Der Fall 2 ≠ 0 stimmt mit einer nicht störenden Abweichung (direkter Aufruf von `c16_B_ne_three`). Kein eigener Lean-Lauf.
+- **Lesenotiz** `paket-16/pruefung-antigravity-abgleich-paket-16.md`.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
