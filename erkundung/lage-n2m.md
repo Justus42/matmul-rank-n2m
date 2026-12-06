@@ -12,7 +12,7 @@ Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den 
 | 10 | **offen:** A₁₀ | **offen:** A₁₀, B₁₀; C₁₀ in Prosa ausgeschlossen | `char2-allgemein/chatgpt-restprofile-9-11.md` |
 | 11 | **offen:** A₁₁, E₁₁ | **offen:** A₁₁, E₁₁, B₁₁, C₁₁; D₁₁, F₁₁ in Prosa ausgeschlossen | ebenda |
 | 12–15 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 15 |
-| 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean für 2 ≠ 0 ohne `sorry` (PR #531, nicht gegengelesen) | Prosa nicht ganz geschlossen (w = 0 und ν = 1 hängen an (24) und am δ_T-Budget der Vorarbeit); Lean: alles außer w = 0 und dem Y-Linien-Zweig ν = 1 | `chatgpt-c16.md`, PR #531 |
+| 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean für 2 ≠ 0 ohne `sorry` (PR #531, nicht gegengelesen) | Prosa jetzt geschlossen (`chatgpt-c16-char2-abschluss.md`, nicht gegengelesen); Lean: alles außer w = 0 und dem Y-Linien-Zweig ν = 1 | `chatgpt-c16.md`, PR #531 |
 | ≥ 17 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 14 |
 
 Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠ 0; 150m + 9 ≤ 31R für m ≥ 10 in Prosa. Neu in Prosa, von ChatGPT gegengelesen: 402/83 ≈ 4,8434 über jedem Körper über das Lemma R43 (`steigung-150-31/quadratisch/claudecode-606-char2.md`, `chatgpt-gegenlesung-r43.md`); ohne R43 in Charakteristik 2 auch 1806/373. Lean nicht begonnen. Rangschranke (9) für 39/8 bei 2 ≠ 0 weiter offen; bedingt auf Strata 73/15 (d_Ω = 1) und 243/50 (d_Ω = o(m)) nach Antigravity (PR #555, nicht gegengelesen).
@@ -27,7 +27,7 @@ Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠
   - Kern des Problems: die nichtinzidente Kopplung.
   - A₉, u_Ω = 7, nach ρ = dim⟨k,Tk,Nk⟩ (`chatgpt-a9-uomega7-defektgerade.md`, von Claude Code gegengelesen, PR #544): in Prosa ausgeschlossen sind ρ = 1 mit einer defekten Geraden oder nur Ausnahmegeraden, ρ = 2 ohne reguläre defekte Gerade oder mit kollinearem K, ρ = 3 mit kollinearem K. Offen: ρ = 1 mit t ≥ 2 und regulärer defekter Gerade, ρ = 2 und ρ = 3 mit nicht kollinearem K.
   - Folgearbeiten ohne neuen Abschluss (`chatgpt-a9-rho1-rho2.md`, `openrouter/astra-a9-rho3.md`, PR #548; nicht gegengelesen): ρ = 1 höchstens sieben reguläre defekte Geraden, t ≤ 9; ρ = 2 d_K ≥ 6; ρ = 3 Quartiktest R_Φ ≤ 6, |K| ≥ 6, über GF(8) alle Neunpunkt-Systeme ausgeschlossen. Alle drei offenen Zweige laufen auf ein gekoppeltes Interpolationsproblem hinaus.
-  - Fable (`claude/fable-a9-interpolation.md`, nicht gegengelesen): für alle ρ zugleich Rang der zehn Ω-Rahmen ≤ 5, ein globaler Tensor Υ, und Σ_β δ_β ≥ 11; damit fällt der Fall mit lauter verschiedenen Eigenwerten β_t. Kein Zweig geschlossen.
+  - Fable (`claude/fable-a9-interpolation.md`), von ChatGPT gegengelesen und verschärft (`claude/chatgpt-gegenlesung-fable-a9.md`): für alle ρ zugleich Rang der zehn Ω-Rahmen ≤ 5, globaler Tensor Υ, Σ_β δ_β = 11 und m_β ≥ 3δ_β, also höchstens zwölf verschiedene Eigenwerte. Kein Zweig geschlossen.
 - **E₁₁**: Δ_A ≤ 1 in Prosa ausgeschlossen (`chatgpt-e11-deltaA-eins-gram.md`), von Antigravity gegengelesen (PR #539, Lesenotiz `pruefung-gegenlesung-e11-astra.md`); offen ist Δ_A ≥ 2.
 - **E₁₁, Δ_A = 2** (Charakteristik 2): 6 von 66 Hilfstupeln in Prosa ausgeschlossen, 60 offen (`chatgpt-b10-b11-deltaA-zwei-gram.md` §7).
 - **B₁₀, B₁₁** (nur Charakteristik 2): Δ_A = 2 in Prosa ausgeschlossen (`chatgpt-b10-b11-deltaA-zwei-gram.md`, von Claude Code gegengelesen, PR #544), offen ist Δ_A ≥ 3; bei Δ_A = 3 scheitert die Sättigung an u = 1.
