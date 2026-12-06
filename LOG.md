@@ -3431,3 +3431,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertfünfundfünfzigster Teil: Auftrag zur Grenzanalyse der Steigungsmethode
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Auftrag `erkundung/steigung-150-31/auftrag-chatgpt-grenzanalyse.md`: ChatGPT listet alle homogenen Ungleichungen der Steigungsmethode und bestimmt das beste Ergebnis, das die Methode erreichen kann. Dazu kommt, welche Zusatzannahme für 4,85, 4,875, 4,9 und 5 nötig wäre und ob die vorhandenen Größen dafür überhaupt reichen. Bewertet werden zwei Fernschüsse: die Rangschranke (9) und die nächste Koszul-Schicht.
+- Anlass: Die letzten Verbesserungen der Steigung lagen bei Tausendsteln; vor weiterer Arbeit soll die Grenze der Methode feststehen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
