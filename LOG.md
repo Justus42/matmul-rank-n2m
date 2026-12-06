@@ -2976,6 +2976,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Paket 16 in Charakteristik 2** (Claude Code, PR #531, `SlopeSixteenCharTwo.lean`): die drei offenen Ungleichungen in Lean; Zweigliste bei B = 3 in jeder Charakteristik; Quadrat-Ebene (30) für ν = 0 über einen Gradientensatz; der Zweig w = 1, B = 3, R = 0, ν = 0 fällt. Offen: w = 0 (Prosa nur in `chatgpt-restprofile-15-16.md`), ν = 1, R = 1, Hauptsatz über jedem Körper. Lesenotiz: `erkundung/char2-allgemein/pruefung-paket-16-char2.md` (Datei, Prüfsumme, Schlüsselwörter und Sätze nachgesehen, kein eigener Build).
 - **Auftrag an Fable:** `erkundung/char2-allgemein/auftrag-fable-a9-interpolation.md` enthält Prompt, Problemstellung und Auszüge der vier Quellen zu A₉ bei u_Ω = 7 in einer Datei, zum Einfügen in die Claude Console. Gesucht ist eine strukturelle Idee für das gekoppelte Interpolationsproblem.
+- Auftrag `erkundung/char2-allgemein/auftrag-lean-c16-char2-rest.md` an Claude Code: Halbstetigkeit der Ränge, w = 0, ν = 1, R = 1 und Hauptsatz für m = 16 über jedem Körper.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
