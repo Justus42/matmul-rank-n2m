@@ -2959,3 +2959,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt. Über Stufe 13 entscheidet Justus nach Rückkehr der laufenden Aufträge.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundneunundzwanzigster Teil: A₉ bei u_Ω = 7, Zweige nach ρ
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-a9-rho1-rho2.md`** (ChatGPT): Korrekturen aus der Gegenlesung eingearbeitet, Prosa-Argument für den Rang sieben bei vier kollinearen Zweierblöcken, Kubiksatz bei Astra ergänzt. ρ = 1: Rangtest an den beiden Parametern, höchstens sieben reguläre defekte Geraden, t = 10 fällt. ρ = 2: d_K ≥ 6, Rangtest mit Ableitung. Beide Zweige offen.
+- **`erkundung/char2-allgemein/openrouter/astra-a9-rho3.md`** (GPT 6.2 Astra über Codex, PR #548): Quartiktest R_Φ ≤ 6, |K| ≥ 6, über GF(8) alle Neunpunkt-Systeme ausgeschlossen, Gegenrechnung über GF(16). ρ = 3 mit nicht kollinearem K offen.
+- Kontrolle des Chats: drei Programme ausgeführt (darunter Astras C++), Ausgaben zeichengleich; (6), (13) und (I) von Hand nachgerechnet. Lesenotiz: `erkundung/char2-allgemein/pruefung-a9-rho.md`. Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
