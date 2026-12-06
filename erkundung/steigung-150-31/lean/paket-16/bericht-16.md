@@ -578,3 +578,20 @@ f8f60ff377cdbe02d8dc17c4ce727c8b9f4bcda414016c753902c82aef841fbb  erkundung/char
 ## Verbrauch (diese Folge)
 
 **übernommen (Quelle)** — Keine Subagenten, keine Fremdmodell-Anfragen. Ein Block von 10:35 UTC bis zum Abschluss vor 11:00 UTC. Von den erlaubten drei Blöcken wurde nur dieser genutzt. Jeder Lean-Lauf dauerte unter einer Minute.
+
+## Nachtrag zu Punkt 3: Glieder 3 und 4 von §3.1 (zweiter Block dieser Folge)
+
+**übernommen (Quelle)** — Nach dem Commit `6e17330` ging die Arbeit im zweiten erlaubten Block weiter (ab 10:52 UTC). Der Abschnitt „Verbrauch (diese Folge)“ oben ist damit überholt, der neue Stand folgt am Ende. Zeilen in der Fassung mit SHA-256 `618a4b607e91d159a850b3efaf68b14a9a80211cd11ced44f0304722e8000fd7`:
+
+| Name | Zeile | Inhalt |
+|---|---|---|
+| `quadForm`, `quadDir` | 2336, 2341 | ternäre Quadrik Q(x) mit Koeffizienten in der Monomreihenfolge X₀², X₀X₁, X₀X₂, X₁², X₁X₂, X₂², und ihre Richtungsableitung D_vQ(x) = Σ vᵢ∂ᵢQ(x) |
+| `quadForm_line`, `quadDir_line` | 2345, 2350 | Einschränkung auf die Gerade p + s·v |
+| `quadForm_eq_zero` | 2356 | verschwindet Q an jedem Punkt, so sind die Koeffizienten null (Auswertung an eᵢ und eᵢ + eⱼ, ohne Annahme an den Körper) |
+| `quad_gradient` | 2379 | Gradientensatz (2 ≠ 0): aus Q(x)·D_vQ′(x) = Q′(x)·D_vQ(x) für alle x, v und Q ≠ 0 folgt Q′ = c·Q |
+| `quadComm`, `quadComm_comb` | 2417, 2422 | Kommutator κ(Q, Q′); auf Kombinationen dreier Quadriken durch die 2×2-Minoren gegeben |
+| `quad_triple_false` | 2435 | (2 ≠ 0) Für drei unabhängige Quadriken erfüllen κ(Q₀,Q₁), κ(Q₀,Q₂), κ(Q₁,Q₂) keine nichttriviale lineare Relation |
+
+**hergeleitet (Prosa)** — Der Gradientensatz wird nicht wie in der Prosa über den ggT bewiesen, sondern über die Einschränkung auf Geraden. Wähle p mit Q(p) ≠ 0 und setze R = Q′ − cQ mit c = Q′(p)/Q(p). Dann gilt R(p) = 0, und die Voraussetzung gilt auch für (Q, R). Auf der Geraden p + s·v ist Q(p+sv)·D_vR(p+sv) − R(p+sv)·D_vQ(p+sv) = Q(p)·D_vR(p) + 2Q(p)·R(v)·s + (…)·s². Auswerten bei s = 0, 1, −1 ergibt D_vR(p) = 0 und 4Q(p)·R(v) = 0. Mit 2 ≠ 0 folgt R(v) = 0 für jedes v, also R = 0. Dieser Weg braucht weder Polynomringe noch Faktorisierung.
+
+**hergeleitet (Prosa)** — `quad_triple_false` ist Glied 4. Jedes Element (α, β, γ) ≠ 0 von ∧² eines dreidimensionalen Raums ist ein Keil a ∧ b unabhängiger Koeffizientenvektoren, mit expliziter Wahl je nach dem ersten von null verschiedenen Eintrag. Der Kommutator der beiden Kombinationen ist dann die gegebene Relation, und `quad_gradient` widerspricht der Unabhängigkeit. Damit fehlen für §3.1 noch die Glieder 1 und 2: die Kopplung, die (21) liefert, und die Übersetzung der Koszul-Relation im Block h₀P₂ in den Kommutator κ, also (22) zusammen mit `degree_three_independent`. Danach fehlt der Zusammenbau (Glied 5).

@@ -2331,6 +2331,169 @@ theorem indep_dir {t t' : K} (h : t ≠ t') :
   have hb0 := (mul_eq_zero.mp hb).resolve_right (sub_ne_zero.mpr (Ne.symm h))
   exact ⟨by linear_combination e0 - hb0, hb0⟩
 
+/-- A ternary quadratic form with coefficients in the monomial order
+`X₀², X₀X₁, X₀X₂, X₁², X₁X₂, X₂²`. -/
+def quadForm (q : Fin 6 → K) (x : Fin 3 → K) : K :=
+  q 0 * x 0 ^ 2 + q 1 * x 0 * x 1 + q 2 * x 0 * x 2 + q 3 * x 1 ^ 2 + q 4 * x 1 * x 2 +
+    q 5 * x 2 ^ 2
+
+/-- Its directional derivative `∑ vᵢ ∂ᵢQ(x)`. -/
+def quadDir (q : Fin 6 → K) (x v : Fin 3 → K) : K :=
+  2 * q 0 * x 0 * v 0 + q 1 * (x 0 * v 1 + v 0 * x 1) + q 2 * (x 0 * v 2 + v 0 * x 2) +
+    2 * q 3 * x 1 * v 1 + q 4 * (x 1 * v 2 + v 1 * x 2) + 2 * q 5 * x 2 * v 2
+
+theorem quadForm_line (q : Fin 6 → K) (p v : Fin 3 → K) (s : K) :
+    quadForm q (p + s • v) = quadForm q p + s * quadDir q p v + s ^ 2 * quadForm q v := by
+  simp only [quadForm, quadDir, Pi.add_apply, Pi.smul_apply, smul_eq_mul]
+  ring
+
+theorem quadDir_line (q : Fin 6 → K) (p v : Fin 3 → K) (s : K) :
+    quadDir q (p + s • v) v = quadDir q p v + 2 * s * quadForm q v := by
+  simp only [quadForm, quadDir, Pi.add_apply, Pi.smul_apply, smul_eq_mul]
+  ring
+
+/-- A quadratic form vanishing at every point has zero coefficients. -/
+theorem quadForm_eq_zero {q : Fin 6 → K} (h : ∀ x, quadForm q x = 0) : q = 0 := by
+  have e (a b c : K) := h ![a, b, c]
+  simp only [quadForm, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two] at e
+  have h0 := e 1 0 0
+  have h3 := e 0 1 0
+  have h5 := e 0 0 1
+  have h1 := e 1 1 0
+  have h2 := e 1 0 1
+  have h4 := e 0 1 1
+  norm_num at h0 h3 h5 h1 h2 h4
+  funext i
+  fin_cases i <;> simp
+  · exact h0
+  · linear_combination h1 - h0 - h3
+  · linear_combination h2 - h0 - h5
+  · exact h3
+  · linear_combination h4 - h3 - h5
+  · exact h5
+
+/-- §3.1 of `chatgpt-c16.md`, gradient theorem for two quadrics (`2 ≠ 0`): if
+`Q ∂ᵢQ′ = Q′ ∂ᵢQ` (here in directional form at every point) and `Q ≠ 0`, then `Q′` is a
+multiple of `Q`. Proof by restriction to lines: for `R = Q′ − cQ` with `R(p) = 0 ≠ Q(p)`,
+`Q(p + sv) R′(s) − R(p + sv) Q′(s) = Q(p)R_v(p) + 2Q(p)R(v)s + (…)s²` vanishes identically. -/
+theorem quad_gradient (hTwo : (2 : K) ≠ 0) {q q' : Fin 6 → K}
+    (h : ∀ x v, quadForm q x * quadDir q' x v = quadForm q' x * quadDir q x v) (hq : q ≠ 0) :
+    ∃ c : K, q' = c • q := by
+  obtain ⟨p, hp⟩ : ∃ p, quadForm q p ≠ 0 := by
+    by_contra hc
+    push Not at hc
+    exact hq (quadForm_eq_zero hc)
+  set c := quadForm q' p / quadForm q p
+  refine ⟨c, ?_⟩
+  set R := q' - c • q with hRdef
+  have hRf (x : Fin 3 → K) : quadForm R x = quadForm q' x - c * quadForm q x := by
+    simp only [hRdef, quadForm, Pi.sub_apply, Pi.smul_apply, smul_eq_mul]; ring
+  have hRd (x v : Fin 3 → K) : quadDir R x v = quadDir q' x v - c * quadDir q x v := by
+    simp only [hRdef, quadDir, Pi.sub_apply, Pi.smul_apply, smul_eq_mul]; ring
+  have hR (x v : Fin 3 → K) : quadForm q x * quadDir R x v = quadForm R x * quadDir q x v := by
+    rw [hRf, hRd]
+    linear_combination h x v
+  have hRp : quadForm R p = 0 := by
+    rw [hRf, div_mul_cancel₀ _ hp, sub_self]
+  have hzero (v : Fin 3 → K) : quadForm R v = 0 := by
+    have e (s : K) := hR (p + s • v) v
+    simp only [quadForm_line, quadDir_line, hRp] at e
+    have e0 := e 0
+    have e1 := e 1
+    have e2 := e (-1)
+    have g1 : quadDir R p v = 0 := by
+      have : quadForm q p * quadDir R p v = 0 := by linear_combination e0
+      exact (mul_eq_zero.mp this).resolve_left hp
+    have : (2 * 2 * quadForm q p) * quadForm R v = 0 := by
+      rw [g1] at e1 e2
+      linear_combination e1 - e2
+    have h4 : (2 * 2 * quadForm q p) ≠ 0 := mul_ne_zero (mul_ne_zero hTwo hTwo) hp
+    exact (mul_eq_zero.mp this).resolve_left h4
+  have := quadForm_eq_zero hzero
+  rw [hRdef, sub_eq_zero] at this
+  exact this
+
+/-- The gradient commutator `κ(Q, Q′)(x, v) = Q(x)·D_vQ′(x) − Q′(x)·D_vQ(x)`. -/
+def quadComm (q q' : Fin 6 → K) (x v : Fin 3 → K) : K :=
+  quadForm q x * quadDir q' x v - quadForm q' x * quadDir q x v
+
+/-- `κ` is bilinear and alternating: on combinations of three quadrics it is given by the
+`2 × 2` minors of the coefficient vectors. -/
+theorem quadComm_comb (Q : Fin 3 → Fin 6 → K) (a b : Fin 3 → K) (x v : Fin 3 → K) :
+    quadComm (∑ i, a i • Q i) (∑ i, b i • Q i) x v =
+      (a 0 * b 1 - a 1 * b 0) * quadComm (Q 0) (Q 1) x v +
+        (a 0 * b 2 - a 2 * b 0) * quadComm (Q 0) (Q 2) x v +
+          (a 1 * b 2 - a 2 * b 1) * quadComm (Q 1) (Q 2) x v := by
+  simp only [quadComm, quadForm, quadDir, Fin.sum_univ_three, Pi.add_apply, Pi.smul_apply,
+    smul_eq_mul]
+  ring
+
+/-- §3.1 of `chatgpt-c16.md`, last step (`2 ≠ 0`): for three independent quadrics, the
+commutators `κ(Q₀,Q₁)`, `κ(Q₀,Q₂)`, `κ(Q₁,Q₂)` satisfy no nontrivial linear relation.
+(A nonzero element of `∧²` of a three-dimensional space is decomposable, and the gradient
+theorem forbids a vanishing commutator of two independent quadrics.) -/
+theorem quad_triple_false (hTwo : (2 : K) ≠ 0) {Q : Fin 3 → Fin 6 → K}
+    (hQ : LinearIndependent K Q) {α β γ : K} (hne : α ≠ 0 ∨ β ≠ 0 ∨ γ ≠ 0)
+    (hrel : ∀ x v, α * quadComm (Q 0) (Q 1) x v + β * quadComm (Q 0) (Q 2) x v +
+      γ * quadComm (Q 1) (Q 2) x v = 0) : False := by
+  -- a decomposable representative `a ∧ b` of `(α, β, γ)`
+  obtain ⟨a, b, ha, hb, hmin⟩ : ∃ a b : Fin 3 → K, a ≠ 0 ∧ (∀ c : K, b ≠ c • a) ∧
+      ∀ x v, quadComm (∑ i, a i • Q i) (∑ i, b i • Q i) x v = 0 := by
+    by_cases hα : α = 0
+    · by_cases hβ : β = 0
+      · have hγ : γ ≠ 0 := by tauto
+        refine ⟨![0, 1, 0], ![0, 0, γ], fun h => by simpa using congrFun h 1,
+          fun c h => hγ (by simpa using congrFun h 2), fun x v => ?_⟩
+        rw [quadComm_comb]
+        have := hrel x v
+        simp only [Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+          Matrix.vecHead, Matrix.vecTail, hα, hβ] at this ⊢
+        simp only [Function.comp_apply, Fin.succ_zero_eq_one,
+          Matrix.cons_val_zero, Matrix.cons_val_one] at this ⊢
+        linear_combination this
+      · refine ⟨![1, γ / β, 0], ![0, 0, β], fun h => by simpa using congrFun h 0,
+          fun c h => ?_, fun x v => ?_⟩
+        · have h0 := congrFun h 0
+          have h2 := congrFun h 2
+          simp at h0 h2
+          exact hβ h2
+        · rw [quadComm_comb]
+          have := hrel x v
+          simp only [Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+            Matrix.vecHead, Matrix.vecTail, hα] at this ⊢
+          simp only [Function.comp_apply, Fin.succ_zero_eq_one,
+            Matrix.cons_val_zero, Matrix.cons_val_one] at this ⊢
+          have e : γ / β * β = γ := div_mul_cancel₀ γ hβ
+          linear_combination this + quadComm (Q 1) (Q 2) x v * e
+    · refine ⟨![1, 0, -γ / α], ![0, α, β], fun h => by simpa using congrFun h 0,
+        fun c h => ?_, fun x v => ?_⟩
+      · have h0 := congrFun h 0
+        have h1 := congrFun h 1
+        simp at h0 h1
+        exact hα h1
+      · rw [quadComm_comb]
+        have := hrel x v
+        simp only [Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+          Matrix.vecHead, Matrix.vecTail] at this ⊢
+        simp only [Function.comp_apply, Fin.succ_zero_eq_one,
+          Matrix.cons_val_zero, Matrix.cons_val_one] at this ⊢
+        have e : -γ / α * α = -γ := div_mul_cancel₀ (-γ) hα
+        linear_combination this - quadComm (Q 1) (Q 2) x v * e
+  -- the two combinations are independent; the gradient theorem gives a contradiction
+  have hP0 : ∑ i, a i • Q i ≠ 0 := by
+    intro h0
+    exact ha (funext fun i => Fintype.linearIndependent_iff.mp hQ a h0 i)
+  obtain ⟨c, hc⟩ := quad_gradient hTwo (q := ∑ i, a i • Q i) (q' := ∑ i, b i • Q i)
+    (fun x v => by have := hmin x v; unfold quadComm at this; linear_combination this) hP0
+  have hlin := Fintype.linearIndependent_iff.mp hQ (b - c • a) (by
+    simp only [Pi.sub_apply, Pi.smul_apply, smul_eq_mul, sub_smul, mul_smul,
+      Finset.sum_sub_distrib, ← Finset.smul_sum]
+    rw [hc, sub_self])
+  exact hb c (funext fun i => by
+    have := hlin i
+    simp only [Pi.sub_apply, Pi.smul_apply, smul_eq_mul] at this
+    simpa [sub_eq_zero] using this)
+
 end Interp
 
 section L3
@@ -2960,6 +3123,8 @@ open YangBounds.Slope.Brent in
 #print axioms YangBounds.Slope.Brent.qY_le_ell
 #print axioms YangBounds.Slope.Brent.c16_B3_branch
 #print axioms YangBounds.Slope.Brent.EE_relation
+#print axioms YangBounds.Slope.Brent.quad_gradient
+#print axioms YangBounds.Slope.Brent.quad_triple_false
 #print axioms YangBounds.Slope.Brent.pencil_minor
 #print axioms YangBounds.Slope.Brent.pencil_kernel_all
 #print axioms YangBounds.Slope.Brent.c16_B_ne_four
