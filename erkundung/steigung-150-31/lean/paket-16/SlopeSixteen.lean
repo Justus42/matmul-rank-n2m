@@ -1832,6 +1832,72 @@ theorem c16_B4_hypotheses (hm : Moves alg M) (hs : Scaled M) (hg : g M = 0) (hd 
   have hsup := finrank_U_sup_bU M
   refine ⟨hY, hu2, by omega, by omega⟩
 
+/-- (21): `q_Y ≤ ℓ`; every first Brent error restricted to `Y` lies in `M_Y`. -/
+theorem qY_le_ell (hs : Scaled M) : qY M ≤ ell M := by
+  apply Submodule.finrank_mono
+  rintro _ ⟨j, rfl⟩
+  exact brentU_Y_mem M hs j
+
+/-- The branch `B = 3` in characteristic `≠ 2` for `C16`: the old quadratic budget (5),
+`dim HP₂ ≤ 18 + 3w`, `EE ≤ min(d, 2R)`, `q_Y ≤ ℓ` and the budgets of §3.1 leave only the
+growth branch `(w, B, R, dim HP₂) = (1, 3, 1, 21)`, with `ν = 0`, `u = 2`, `a_b = 1`,
+`dim EE = 1`, `q_Y = 0`. -/
+theorem c16_B3_branch (hm : Moves alg M) (hs : Scaled M) (hTwo : (2 : F) ≠ 0) (hg : g M = 0)
+    (hd : d M = 1) (hn : n M = 7) (hsv : s M = 3) (hB : bE M = 3) :
+    ∃ l : Fin 2 → F, GoodDirection M l ∧ finrank F (Isp M) = 1 ∧ rE M l = 1 ∧
+      finrank F (HP2 M) = 21 ∧ finrank F (EE M) = 1 ∧ qY M = 0 ∧
+      (∀ h : H M, onSet (Yset M) (uOnH M l h) = 0) ∧ uDim M = 2 ∧ aB M = 1 := by
+  let : Infinite F := infinite_ratFunc k
+  obtain ⟨t, hgood⟩ := exists_good_direction M (k := F) hs
+  set l : Fin 2 → F := ![1, algebraMap F F t]
+  have hnz := hgood.1
+  have hn' : finrank F (H M) = 7 := by
+    have : n M = (finrank F (H M) : ℤ) := rfl
+    omega
+  have hs' : finrank F (V0 M) = 3 := by
+    have : s M = (finrank F (V0 M) : ℤ) := rfl
+    omega
+  obtain ⟨hHP, hw⟩ := c16_HP2_le hm hn' hs'
+  have hbud := quadratic_dimension_budget M hs hTwo
+  have hEEd := finrank_EE_le_d hm hs
+  have hEER := rank_EE_le M l hgood
+  have hqY := qY_le_ell hs
+  have he := rank_directional_H_eq M hs l hnz
+  have hle := Submodule.finrank_mono
+    (LinearMap.range_comp_le_range (Submodule.inclusion (f0N_le_HLambda M l)) (directionalF M l))
+  change finrank F (LinearMap.range (directionalOnH M l)) ≤ _ at hle
+  have hpair := finrank_pair_eq' (directionalU M l) (directionalW M l)
+  change finrank F (LinearMap.range (directionalF M l)) = _ at hpair
+  have hε := moving_direction_bound hm hs l
+  have hσ := sigma_bound hm hs l
+  have hσu := sig_le_u M hs l
+  have hq := omega_projection_bound_of_dir M hs l hnz
+  have hq' : (qDim M : ℤ) = finrank F ((KOn (Om M)).map (P M)) := rfl
+  have hud := uDim_le_d_add_q M hs hg
+  have hℓ := ell_eq M hs
+  have hν := nu_le_ell M hs l
+  have heps : epsilon M l = epsL M l := rfl
+  have heps' : finrank F (LinearMap.range (directionalU M l)) = epsL M l := rfl
+  have hsig : finrank F ((LinearMap.ker (directionalU M l)).map (directionalW M l)) = sigL M l :=
+    rfl
+  have hnE : n M = (finrank F (H M) : ℤ) := rfl
+  have hR1 : rE M l = 1 := by omega
+  have hw1 : finrank F (Isp M) = 1 := by omega
+  have hu2 : uDim M = 2 := by omega
+  have hν0 : nuL M l = 0 := by omega
+  have hY : ∀ h : H M, onSet (Yset M) (uOnH M l h) = 0 := by
+    have hbot := Submodule.finrank_eq_zero.mp hν0
+    intro h
+    have : onSet (Yset M) (uOnH M l h) ∈
+        (LinearMap.range (directionalU M l)).map (onSet (Yset M)) :=
+      ⟨_, ⟨_, rfl⟩, rfl⟩
+    rw [hbot] at this
+    exact (Submodule.mem_bot F).mp this
+  have hB2 := bE_le_U_sup_bU M hs l hnz hY
+  have hsup := finrank_U_sup_bU M
+  have hRa := rE_le_aB M hs l hY
+  exact ⟨l, hgood, hw1, hR1, by omega, by omega, by omega, hY, hu2, by omega⟩
+
 end Support
 
 end YangBounds.Slope.Brent
@@ -2836,6 +2902,8 @@ open YangBounds.Slope.Brent in
 #print axioms exists_interp
 #print axioms YangBounds.Slope.Brent.exists_interp_deg
 #print axioms YangBounds.Slope.Brent.c16_B4_hypotheses
+#print axioms YangBounds.Slope.Brent.qY_le_ell
+#print axioms YangBounds.Slope.Brent.c16_B3_branch
 #print axioms YangBounds.Slope.Brent.pencil_minor
 #print axioms YangBounds.Slope.Brent.pencil_kernel_all
 #print axioms YangBounds.Slope.Brent.c16_B_ne_four

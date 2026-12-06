@@ -499,3 +499,28 @@ f8f60ff377cdbe02d8dc17c4ce727c8b9f4bcda414016c753902c82aef841fbb  erkundung/char
 - **Andernfalls:** Für jedes t ∈ T gibt es ein x ∈ U mit r_c x ∉ U, mit einem t′ ∈ T, t′ ≠ t. `pencil_kernel` liefert dann einen Kernvektor von M_{(1,t)}, `pencil_kernel_all` einen für jedes Glied. `rank_le_one_of_ker` gibt Rang ≤ 1 für M₁, M₂ und M₁ + M₂, und `pencil_rank_one` teilt in zwei Fälle. Gemeinsamer Kernvektor f: a₁f, a₂f ∈ U, dann `common_kernel_false`. Gemeinsame Bildgerade: (UP₁)/U liegt in Bild M₁ + Bild M₂, also dim UP₁ ≤ 2 + 1 = 3 (`finrank_map_mkQ_add`), dann `image_line_false`.
 
 **hergeleitet (Prosa)** — Damit ist B = 4 im Profil von C16 in jeder Charakteristik ausgeschlossen, unter `FiberProp` (über `moving_fiberProp` aus `FiberProp alg`). Gebraucht wird keine Annahme über die Charakteristik. `#print axioms` meldet für beide Sätze genau `[propext, Classical.choice, Quot.sound]`. Die Datei kompiliert mit `lake env lean` ohne Warnung und ohne Fehler. Der vollständige Build folgt am Ende dieser Folge.
+
+## Punkt 2: Zweig B = 3 (Stand des zweiten Commits dieser Folge)
+
+**übernommen (Quelle)** — Zeilen in der Fassung mit SHA-256 `38b8941cede866d52b172b959ba1c3b96c6f6b436c648829bd5af2e9b75e6f65`. Die Sätze aus Punkt 1 stehen jetzt bei `c16_B_ne_four` 2784 und `c16_B_ne_four_of_alg` 2891.
+
+| Name | Zeile | Inhalt |
+|---|---|---|
+| `qY_le_ell` | 1836 | (21): q_Y ≤ ℓ, weil jeder erste Brent-Fehler auf Y in M_Y liegt (`brentU_Y_mem`) |
+| `c16_B3_branch` | 1845 | 2 ≠ 0, g = 0, d = 1, n = 7, s = 3, B = 3 ⇒ es gibt eine gute Richtung λ mit w = 1, R_λ = 1, dim HP₂ = 21, dim EE = 1, q_Y = 0, ν_λ = 0, u = 2, a_b = 1 |
+
+**hergeleitet (Prosa)** — Der Weg weicht vom Auftrag ab. Die drei im zweiten Nachtrag genannten Ungleichungen braucht man in Charakteristik ≠ 2 gar nicht. Gebraucht werden:
+- das alte quadratische Budget (5) mit δ_T = 0, in Lean schon vorhanden als `quadratic_dimension_budget` (Paket 4, mit 2 ≠ 0): 6(n − B) ≤ dim HP₂ + q_Y + 3·dim EE;
+- dim HP₂ ≤ 18 + 3w mit w ≤ 1 (`c16_HP2_le`);
+- dim EE ≤ d (`finrank_EE_le_d`) und dim EE ≤ 2R (`rank_EE_le`);
+- q_Y ≤ ℓ (neu);
+- die Budgets aus Punkt 1 des dritten Nachtrags.
+
+Die Rechnung: Bei B = 3 gilt 3 + R ≤ ε + σ ≤ 4, also σ ≥ 1, u ≥ 1, ℓ = 1 + q − u ≤ 1 und q_Y ≤ 1. Mit 24 ≤ dim HP₂ + q_Y + 3·dim EE ergibt sich:
+- R = 0 gibt EE = 0 und 24 ≤ 21 + 1, unmöglich.
+- R = 1 und w = 0 gibt 24 ≤ 18 + 1 + 3, unmöglich.
+- Es bleibt w = 1, R = 1. Dann gilt ε = σ = 2, u = 2, q = 1, ℓ = 0, ν = q_Y = 0, dim EE = 1 und dim HP₂ = 21. Aus (22) folgt a_b = 1.
+
+Das ist genau der Wachstumszweig (1, 3, 1, 21) aus §3 von `chatgpt-c16.md`. Die anderen drei Wachstumszweige dort haben B = 4 und fallen nach Punkt 1.
+
+**offen** — Nicht hergeleitet sind ν + σ ≤ g + 2d, „R = 1 und a_U = 0 ⇒ ν ≥ 1“ und die Ungleichungen mit p. Für Charakteristik ≠ 2 sind sie nach der Rechnung oben überflüssig. Sie gehören zum Filter für Charakteristik 2, der hier nicht begonnen wird. Der Satz B ≠ 3 selbst ist mit dem Restzweig (1, 3, 1, 21) identisch mit §3.1, also Punkt 3.
