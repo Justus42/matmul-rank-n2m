@@ -12,7 +12,7 @@ Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den 
 | 10 | **offen:** A₁₀ | **offen:** A₁₀, B₁₀; C₁₀ in Prosa ausgeschlossen | `char2-allgemein/chatgpt-restprofile-9-11.md` |
 | 11 | **offen:** A₁₁, E₁₁ | **offen:** A₁₁, E₁₁, B₁₁, C₁₁; D₁₁, F₁₁ in Prosa ausgeschlossen | ebenda |
 | 12–15 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 15 |
-| 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean in Arbeit | ebenso, Lean nicht begonnen | `chatgpt-c16.md`, PR #531 |
+| 16 | Yang + 1 in Prosa (C16 ausgeschlossen); Lean für 2 ≠ 0 ohne `sorry` (PR #531, nicht gegengelesen) | Prosa wie links; Lean nicht begonnen | `chatgpt-c16.md`, PR #531 |
 | ≥ 17 | Yang + 1 in Lean | Yang + 1 in Lean | Pakete 12, 14 |
 
 Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠ 0; 150m + 9 ≤ 31R für m ≥ 10 in Prosa.
@@ -25,6 +25,7 @@ Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠
   - Für A₉ in Charakteristik 2: vollständige Inzidenz ausgeschlossen, notwendig u_Ω ≤ 7 (Astra; von Antigravity gegengelesen, ein Satz zur reduziblen Kubik fehlt noch).
   - Brücke (38) zu A₉ nur bei δ_H = 0; aus der Y-Struktur allein folgt das nicht.
   - Kern des Problems: die nichtinzidente Kopplung.
+  - A₉, u_Ω = 7, nach ρ = dim⟨k,Tk,Nk⟩ (`chatgpt-a9-uomega7-defektgerade.md`, nicht gegengelesen): in Prosa ausgeschlossen sind ρ = 1 mit einer defekten Geraden oder nur Ausnahmegeraden, ρ = 2 ohne reguläre defekte Gerade oder mit kollinearem K, ρ = 3 mit kollinearem K. Offen: ρ = 1 mit t ≥ 2 und regulärer defekter Gerade, ρ = 2 und ρ = 3 mit nicht kollinearem K.
 - **E₁₁**: Δ_A ≤ 1 in Prosa ausgeschlossen (`chatgpt-e11-deltaA-eins-gram.md`), von Antigravity gegengelesen (PR #539, Lesenotiz `pruefung-gegenlesung-e11-astra.md`); offen ist Δ_A ≥ 2.
 - **E₁₁, Δ_A = 2** (Charakteristik 2): 6 von 66 Hilfstupeln in Prosa ausgeschlossen, 60 offen (`chatgpt-b10-b11-deltaA-zwei-gram.md` §7).
 - **B₁₀, B₁₁** (nur Charakteristik 2): Δ_A = 2 in Prosa ausgeschlossen (`chatgpt-b10-b11-deltaA-zwei-gram.md`), offen ist Δ_A ≥ 3.

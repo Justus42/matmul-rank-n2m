@@ -19,7 +19,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil.
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundfünfundzwanzigste**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **hundertundsechsundzwanzigste**.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
@@ -37,7 +37,8 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - **Gemini-Bridge:**
   - `ask_openrouter` mit Modell `openai/gpt-6.2-astra`, `batch: true` und Dateien aus dem Repo.
   - `ask_gemini` mit `gemini-4-neon` im Batch, `max_output` ≤ 32768. Synchrone Aufrufe brachen mit HTTP 524 ab.
-  - Abholen mit `batch_job`: `id`, `repo`, `ref`, `save_to` (Ordner `openrouter` oder `gemini`).
+  - `ask_claude` (seit 06.12.2026) mit `claude-fable-5-2` oder `claude-opus-5-5`, `batch: true`, Dateien aus dem Repo; bezahlt über das Console-Guthaben.
+  - Abholen mit `batch_job`: `id`, `repo`, `ref`, `save_to` (Ordner `openrouter`, `gemini` oder `claude`).
 - **Claude Console (Fable):** Justus fügt den Auftrag von Hand ins Playground ein.
   - Einstellungen: Modell `claude-fable-5-2`, max tokens 128000, Aufwand „Hoch“. Das Aufgabenbudget (Beta) ist zu empfehlen.
   - Ohne Aufgabenbudget hat ein Lauf alles mit Nachdenken verbraucht und keine Antwort geliefert. Ein Folgeauftrag im selben Verlauf hat dann funktioniert.
@@ -48,8 +49,9 @@ Siehe `erkundung/lage-n2m.md` (Lagebild, wird überschrieben). Das Inhaltsverzei
 
 ## Ausstehend
 
-- **Paket 16** (Claude Code, PR #531, Zweig `claude/auftrag-lean-c16-22b6od`): Für „B ≠ 4“ fehlt das Zusammenstecken (drei gute Richtungen, Fallunterscheidung §2, Anschluss von `pencil_rank_one` an `common_kernel_false` und `image_line_false`). Danach B = 3, §3, Zusammenbau. Lesenotiz bis zum dritten Block: `char2-allgemein/pruefung-paket-16-teil.md`.
-- **Laufend bei ChatGPT:** A₉, Fall u_Ω = 7 mit dim D = 1 (Fenster A-Familie). Laufend bei Claude Code: Paket 16, Etappen B ≠ 4, B ≠ 3, Zusammenbau für 2 ≠ 0.
-- **Gegenlesung außerhalb von OpenAI:** Die erste (E₁₁ mit Δ_A = 1, Astras Rangtest) liegt als PR #539 vor, Lesenotiz `char2-allgemein/pruefung-gegenlesung-e11-astra.md`. Ausstehend ist dieselbe Gegenlesung für `chatgpt-b10-b11-deltaA-zwei-gram.md` (Antigravity, Gemini 4 Neon, Reasoning hoch). Offener Punkt daraus: der fehlende Satz zur reduziblen Kubik in `openrouter/astra-a-familie.md`.
+- **Paket 16** (PR #531): Hauptsatz für 2 ≠ 0 ohne `sorry`, Lesenotiz `char2-allgemein/pruefung-paket-16-zusammenbau.md`. Gegenlesung der Lean-Aussagen gegen `chatgpt-c16.md` nur durch ein Nicht-Claude-Modell. Charakteristik 2 für m = 16 nicht begonnen.
+- **Gegenlesung durch Claude Code** (frische Sitzung, Auftrag `char2-allgemein/auftrag-gegenlesung-b10-a9-claude.md`): B₁₀/B₁₁ bei Δ_A = 2 und A₉ bei u_Ω = 7. Zulässig, weil beide Texte von ChatGPT stammen. Antigravity bleibt für Texte von Fable und Claude Code.
+- **Fable-Test über die Bridge** (`ask_claude`, Batch): Auftrag `char2-allgemein/auftrag-fable-a9-rho3.md`, Abschicken nur nach Freigabe dieser Anfrage durch Justus. Die Antwort braucht eine Gegenlesung durch ein Nicht-Claude-Modell.
+- **Offener Punkt aus PR #539:** der fehlende Satz zur reduziblen Kubik in `openrouter/astra-a-familie.md`.
 - **Vorschlag an Justus:** Stufe 13 „Übernahme der Erkundungspakete 12 bis 15“ (Prüfung nach Abschnitt 5) und ein Abschnitt zur Erkundung im Protokoll. Ein Entwurf für Protokoll 0.15 kommt vom Begleitchat; beschließen kann nur Justus.
 - **LOG.md** hat rund 2900 Zeilen; Archivierung der Stufen 7 bis 12 nach Regel 8 nur auf Anweisung von Justus.
