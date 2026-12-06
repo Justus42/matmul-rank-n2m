@@ -54,3 +54,4 @@ Eine Datei pro Behauptung, benannt `B-xxx.md`. Eine Behauptungsdatei enthält nu
 | B-036 | 24k + 11 ≤ R(⟨3,2,5k+2⟩) über jedem Körper für k ≥ 1, Lean `MatMulRank.lower_bound_family` zur Aussagen-Datei `ChallengeFamily.lean` (Stufe 8, S8-01 bis S8-19, Zweig `stufe8`) |
 | B-037 | 24k + 16 ≤ R(⟨3,2,5k+3⟩) über jedem Körper für k ≥ 2, Lean `MatMulRank.lower_bound_family3` zur Aussagen-Datei `ChallengeFamily3.lean` (Stufe 11, Zweig `stufe11`) |
 | B-038 | R(⟨3,2,8⟩) = 40 über jedem Körper, Lean `MatMulRank.rank_three_two_eight_eq_40` zur Aussagen-Datei `Challenge328.lean` (Stufe 12, Zweig `stufe12`) |
+| B-039 | 402·m ≤ 83·R_K(⟨3,2,m⟩) über jedem Körper, Lean `MatMulRank.rank_three_two_slope_402_83` zur Aussagen-Datei `ChallengeSlope40283.lean` (Stufe 13, Zweig `stufe13`) |
