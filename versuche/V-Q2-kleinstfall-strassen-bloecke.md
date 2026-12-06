@@ -1,0 +1,7 @@
+# V-Q2: δ-Lemma an Strassen-Block-Zerlegungen von ⟨3,2,m⟩ vorprüfen
+
+- Ziel: einen endlichen Test für die Ungleichung dim(c₁ℬ+c₂ℬ) + a″ ≤ Δ_A (Kandidat K2 in `erkundung/char2-allgemein/claude/fable-querschnitt-9-11.md`) an echten Brent-Zerlegungen über GF(2⁸). Gehört zu keiner Stufe.
+- Idee: ⟨3,2,m⟩ für m = 2, 4, 6 aus Strassen-Blöcken auf zwei Zeilen und trivialen Produkten für die dritte (Länge 11m/2), zufälliger Basiswechsel, Normierung a₀ = 1; für einen nicht trivialen Paarraum zusätzlich Summanden aufspalten (α = (α+ρ)+ρ mit Rang-2-Anteil).
+- Woran es scheiterte: In allen 22 Läufen ist H = 0, also ℬ = 0, und alle Brent-Fehler auf J³₀ verschwinden (Ausgabe im Anhang A.3 der genannten Datei: `n=0 B=0`, „J30-Elemente mit Fehler ungleich 0: 0“). Die reinen Block-Zerlegungen haben Δ_A = 0 und g = d = 0; die Aufspaltungen erhöhen g, d und a″ je um eins und Δ_A um zwei, erzeugen aber keine Fehler. Der Test bestätigt deshalb nur dim 𝒟 = r+|Ω|−6m, u = |Ω|−rk γ_Ω, dim δ(𝒟) = dim 𝒟−a″ und Z∩K′ = 0, nicht den Teil der Ungleichung, der ℬ betrifft.
+- Was man daraus lernt: Wie bei V-M3 sind bekannte kurze Verfahren für Aussagen über H und ℬ unbrauchbar, weil dort H = 0 ist. Ein aussagekräftiger Test bräuchte Zerlegungen nahe der Länge 5m−1 oder ein abstraktes Modell (Räume J, K′ mit den Brent-Folgerungen a_iJ ⊆ K′, b_iπ(J) ⊆ K′, a_iπ(j)−b_ij ∈ K′), das nicht aus einem Verfahren stammt.
+- Runde und Datum: außerhalb der Stufen, 06.12.2026.
