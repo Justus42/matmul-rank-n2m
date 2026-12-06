@@ -2946,6 +2946,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/char2-allgemein/auftrag-astra-a9-rho3.md`: Astra über Codex, A₉ bei u_Ω = 7 im Fall ρ = 3 mit nicht kollinearem K (dieselbe Frage wie der Fable-Lauf ohne Text).
 - `erkundung/char2-allgemein/auftrag-chatgpt-a9-rho1-rho2.md`: ChatGPT, die Zweige ρ = 1 (t ≥ 2) und ρ = 2 (K nicht kollinear), dazu die Korrekturen aus der Gegenlesung von Claude Code und der fehlende Satz zur Kubik bei Astra.
 - `erkundung/char2-allgemein/auftrag-lean-c16-char2.md`: Claude Code, Paket 16 in Charakteristik 2 bis zum Hauptsatz über jedem Körper.
+- Aufträge:
+  - `erkundung/char2-allgemein/auftrag-lean-c16-char2-abschluss.md`: Claude Code, Lean-Abschluss von Paket 16 mit den Korrekturen der Gegenlesung.
+  - `erkundung/steigung-150-31/auftrag-chatgpt-definitionen-402-83.md`: ChatGPT, Definitionsabgleich der importierten Größen der Kette zu 402/83.
+  - `erkundung/char2-allgemein/claude/auftrag-fable-querschnitt-9-11.md`: Fable in Claude Code, Strukturkarte der offenen Reste m = 9 bis 11 mit Lemma-Kandidaten und Transfertest zur Steigung.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -3002,6 +3006,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - `erkundung/steigung-150-31/auftrag-chatgpt-gegenlesung-r43.md`: ChatGPT liest R43, die Verlustschranke (D), den Befund zu §0 (4) der Restprofile, den Ersatz von Q19 und das LP aus `claudecode-606-char2.md` gegen.
+- Aufträge:
+  - `erkundung/char2-allgemein/auftrag-lean-c16-char2-abschluss.md`: Claude Code, Lean-Abschluss von Paket 16 mit den Korrekturen der Gegenlesung.
+  - `erkundung/steigung-150-31/auftrag-chatgpt-definitionen-402-83.md`: ChatGPT, Definitionsabgleich der importierten Größen der Kette zu 402/83.
+  - `erkundung/char2-allgemein/claude/auftrag-fable-querschnitt-9-11.md`: Fable in Claude Code, Strukturkarte der offenen Reste m = 9 bis 11 mit Lemma-Kandidaten und Transfertest zur Steigung.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
@@ -3096,6 +3104,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Abgleich Paket 17** (ChatGPT): `erkundung/steigung-150-31/quadratisch/chatgpt-abgleich-paket-17.md`. Hauptaussage, Voraussetzungen und Bericht nach ChatGPT übereinstimmend; Definitionen und Satz-für-Satz mit Abweichungen der Darstellung (κ als Bilddimension, Q19 nur äußere Ungleichung, linear fortgesetzte Paarinverse). Importierte Defekt-Definitionen früherer Pakete nicht in der Leseliste. Lesenotiz mit Handrechnung der Eliminationen: `pruefung-chatgpt-abgleich-paket-17.md`.
 - **Gegenlesung der C16-Prosa in Charakteristik 2** (Claude Code, zweite Sitzung, PR #561, `erkundung/char2-allgemein/gegenlesung-c16-char2-claude.md`): kein Rechenfehler gefunden; Kontrollpunkt 4 (Normalformlemma, Übergang zum algebraischen Abschluss) und 7 (Lean-Liste) tragen mit Korrektur. Offen: ob der Lean-Satz zur kubischen Unabhängigkeit Vektoren aus I verlangt (Zweig w = 0). Nach Lesung des Chats gilt `sq_minors_independent` in `SlopeSixteen.lean` Z. 514 für die Koordinatenrichtungen, wie Claude Code vermutet; die kubische Frage ist für den Lean-Auftrag mitzunehmen.
+- Aufträge:
+  - `erkundung/char2-allgemein/auftrag-lean-c16-char2-abschluss.md`: Claude Code, Lean-Abschluss von Paket 16 mit den Korrekturen der Gegenlesung.
+  - `erkundung/steigung-150-31/auftrag-chatgpt-definitionen-402-83.md`: ChatGPT, Definitionsabgleich der importierten Größen der Kette zu 402/83.
+  - `erkundung/char2-allgemein/claude/auftrag-fable-querschnitt-9-11.md`: Fable in Claude Code, Strukturkarte der offenen Reste m = 9 bis 11 mit Lemma-Kandidaten und Transfertest zur Steigung.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
