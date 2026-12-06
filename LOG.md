@@ -2896,3 +2896,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Dokumentation: `erkundung/README.md` um die fehlenden Ordner ergänzt; neues Lagebild `erkundung/lage-n2m.md`; `erkundung/begleitchat-uebergabe.md` neu gefasst.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (die aus Teil 119, 0,67 US-$, jetzt abgeholt).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertunddreiundzwanzigster Teil: B₁₀ und B₁₁ bei Überschuss zwei
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **`erkundung/char2-allgemein/chatgpt-b10-b11-deltaA-zwei-gram.md`** (ChatGPT): In Charakteristik 2 führen alle 24 Hilfstupel von B₁₀ und B₁₁ mit Δ_A = 2 in Prosa zum Widerspruch (Gram-Form vom Rang zwei, Ratio-Sättigung, Lift auf V₀). Bei E₁₁ mit Δ_A = 2 fallen 6 von 66 Hilfstupeln. Offen bleibt bei B₁₀ und B₁₁ Δ_A ≥ 3.
+- Kontrolle des Chats: Abzählskript ausgeführt, Ausgabe zeichengleich; Formel (4) nachgerechnet. Lesenotiz: `erkundung/char2-allgemein/pruefung-b10-b11-gram.md`. Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Lagebild ⟨3,2,m⟩ außerhalb der Stufen (Stand 06.12.2026, mittags)
+# Lagebild ⟨3,2,m⟩ außerhalb der Stufen (Stand 06.12.2026, 12 Uhr)
 
 Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den Stand der Erkundung wieder und setzt keinen Status. Geprüft nach Abschnitt 5 ist nur, was in `STATUS.md` so steht, zuletzt B-038: R(⟨3,2,8⟩) = 40 über jedem Körper. Ziel ist R(⟨3,2,m⟩) = 5m, also Yang + 1 (24m + 7 ≤ 5R), für m = 9, 10, 11 genau 5m.
 
@@ -26,12 +26,14 @@ Steigungen: 198/41 und 150/31 in Lean über jedem Körper; 606/125 nur bei 2 ≠
   - Brücke (38) zu A₉ nur bei δ_H = 0; aus der Y-Struktur allein folgt das nicht.
   - Kern des Problems: die nichtinzidente Kopplung.
 - **E₁₁**: Δ_A ≤ 1 in Prosa ausgeschlossen (`chatgpt-e11-deltaA-eins-gram.md`), Gegenlesung ausstehend; offen ist Δ_A ≥ 2.
-- **B₁₀, B₁₁** (Δ_A ≥ 2) und **C₁₁** (Δ_A ≥ 3), nur Charakteristik 2: seit der Restprofil-Arbeit nicht weiter bearbeitet.
+- **E₁₁, Δ_A = 2** (Charakteristik 2): 6 von 66 Hilfstupeln in Prosa ausgeschlossen, 60 offen (`chatgpt-b10-b11-deltaA-zwei-gram.md` §7).
+- **B₁₀, B₁₁** (nur Charakteristik 2): Δ_A = 2 in Prosa ausgeschlossen (`chatgpt-b10-b11-deltaA-zwei-gram.md`), offen ist Δ_A ≥ 3.
+- **C₁₁** (nur Charakteristik 2, Δ_A ≥ 3): nicht weiter bearbeitet.
 
 ## Werkzeuge, die sich bewährt haben
 
 - Lineares Kernlemma, Diagonalkern (dim ≤ 1 in Charakteristik 2), Annullatorverbot, Faserverbot.
-- Split-Flattening-Überschuss Δ_A = g + u + d_Ω + q mit Gram-Form.
+- Split-Flattening-Überschuss Δ_A = g + u + d_Ω + q mit Gram-Form: Paarraum der Dimension 2u + ℓ₀ = Δ_A, trägt bei kleinem Überschuss (E₁₁ bei 1, B₁₀ und B₁₁ bei 2).
 - Für A₉ nicht weiterführend: Sättigung allein (erfüllt auch Hopcroft–Kerr), Substitution m = 9 → 8 (redundant zur Normalform), Schnittzahlweg, lokale Suche.
 
 ## Lesenotizen
