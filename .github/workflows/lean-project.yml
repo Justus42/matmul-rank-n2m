@@ -15,12 +15,16 @@ on:
       - ".github/workflows/lean-project.yml"
       - ".github/scripts/lean_report.py"
       - "lean/**"
+      - "erkundung/steigung-bauplan/**"
+      - "erkundung/steigung-150-31/lean/**"
   push:
     branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13]
     paths:
       - ".github/workflows/lean-project.yml"
       - ".github/scripts/lean_report.py"
       - "lean/**"
+      - "erkundung/steigung-bauplan/**"
+      - "erkundung/steigung-150-31/lean/**"
 
 permissions:
   contents: read
@@ -83,14 +87,14 @@ jobs:
           # The manifest must stay untouched (no lake update).
           git diff --exit-code -- lake-manifest.json lakefile.toml lean-toolchain
 
-      - name: Shared definitions of all statement files and Solution are identical (S5-08, S9-04, S11-05, S12-04)
+      - name: Shared definitions of all statement files and Solution are identical (S5-08, S9-04, S11-05, S12-04, S13-R1-A)
         run: |
           set -euo pipefail
           block() { sed -n '/^-- BEGIN SHARED DEFINITIONS/,/^-- END SHARED DEFINITIONS/p' "$1"; }
           hdr() { sed -n '1,/^@\[expose\] public section/p' "$1"; }
           ref=MatMulRank/Definitions.lean
           fail=0
-          for f in "$ref" MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean MatMulRank/Challenge328.lean; do
+          for f in "$ref" MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean MatMulRank/Challenge328.lean MatMulRank/ChallengeSlope40283.lean; do
             nb="$(grep -c '^-- BEGIN SHARED DEFINITIONS' "$f" || true)"
             ne="$(grep -c '^-- END SHARED DEFINITIONS' "$f" || true)"
             if [ "$nb" != 1 ] || [ "$ne" != 1 ]; then
@@ -98,7 +102,7 @@ jobs:
               fail=1
             fi
           done
-          for f in MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean MatMulRank/Challenge328.lean; do
+          for f in MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean MatMulRank/Challenge328.lean MatMulRank/ChallengeSlope40283.lean; do
             echo "== checking $f against $ref"
             if [ -z "$(block "$f")" ]; then
               echo "::error file=lean/$f::shared definitions block not found"
@@ -118,7 +122,60 @@ jobs:
             fi
           done
           [ "$fail" = 0 ]
-          echo "shared definitions and imports identical in all five statement files"
+          echo "shared definitions and imports identical in all six statement files"
+
+      - name: The 19 files of stage 13 are identical to their sources under erkundung/ (S13-R1-A)
+        run: |
+          set -euo pipefail
+          fail=0
+          n=0
+          while read -r src dst; do
+            n=$((n+1))
+            if [ ! -f "../erkundung/$src" ]; then
+              echo "::error file=erkundung/$src::source file missing"; fail=1; continue
+            fi
+            if [ ! -f "$dst" ]; then
+              echo "::error file=lean/$dst::ported file missing"; fail=1; continue
+            fi
+            hs="$(sha256sum < "../erkundung/$src" | cut -d' ' -f1)"
+            hd="$(sha256sum < "$dst" | cut -d' ' -f1)"
+            if cmp -s "../erkundung/$src" "$dst"; then
+              echo "PORT-COMPARE|lean/$dst|erkundung/$src|$hd|IDENTICAL"
+            else
+              echo "PORT-COMPARE|lean/$dst|erkundung/$src|$hd != $hs|DIFFERS"
+              echo "::error file=lean/$dst::differs from erkundung/$src"
+              diff "../erkundung/$src" "$dst" || true
+              fail=1
+            fi
+          done <<'EOF'
+          steigung-bauplan/paket-a/SlopePolynomial.lean YangBounds/SlopePolynomial.lean
+          steigung-bauplan/paket-b/SlopeFrame.lean YangBounds/SlopeFrame.lean
+          steigung-bauplan/paket-d/SlopeErrorSpace.lean YangBounds/SlopeErrorSpace.lean
+          steigung-bauplan/paket-e/SlopeMovingRelations1.lean YangBounds/SlopeMovingRelations1.lean
+          steigung-bauplan/paket-f/SlopeDimensionsIntegrated.lean YangBounds/SlopeDimensions.lean
+          steigung-150-31/lean/paket-1/SlopeBrentFixed.lean YangBounds/SlopeBrentFixed.lean
+          steigung-150-31/lean/paket-2/SlopeBrentMoving.lean YangBounds/SlopeBrentMoving.lean
+          steigung-150-31/lean/paket-3/SlopeQuadratic.lean YangBounds/SlopeQuadratic.lean
+          steigung-150-31/lean/paket-4/SlopeQuadraticBound.lean YangBounds/SlopeQuadraticBound.lean
+          steigung-150-31/lean/paket-5/SlopeGrowth.lean YangBounds/SlopeGrowth.lean
+          steigung-150-31/lean/paket-6/SlopeGrowthTwo.lean YangBounds/SlopeGrowthTwo.lean
+          steigung-150-31/lean/paket-6/SlopeFiberK52.lean YangBounds/SlopeFiberK52.lean
+          steigung-150-31/lean/paket-11/SlopeHasse.lean YangBounds/SlopeHasse.lean
+          steigung-150-31/lean/paket-13/SlopeOmega.lean YangBounds/SlopeOmega.lean
+          steigung-150-31/lean/paket-14/SlopeRestProfiles.lean YangBounds/SlopeRestProfiles.lean
+          steigung-150-31/lean/paket-14/SlopeTwentyOne.lean YangBounds/SlopeTwentyOne.lean
+          steigung-150-31/lean/paket-17/SlopeKappa.lean YangBounds/SlopeKappa.lean
+          steigung-150-31/lean/paket-17/ChallengeSlope40283.lean MatMulRank/ChallengeSlope40283.lean
+          steigung-150-31/lean/paket-17/SolutionSlope40283.lean MatMulRank/SolutionSlope40283.lean
+          EOF
+          echo "compared $n files"
+          [ "$n" = 19 ] || { echo "::error::expected 19 pairs, found $n"; fail=1; }
+          if [ "$fail" = 0 ]; then
+            echo "- stage 13: all 19 ported files identical to their sources under erkundung/" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "- stage 13: at least one ported file differs from its source (see log)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          [ "$fail" = 0 ]
 
       - name: Build libraries YangBounds and MatMulRank (all modules)
         run: |

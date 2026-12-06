@@ -268,6 +268,21 @@ SKELETON_328 = [
 _main_names = {name for _, name in MAIN_THEOREMS}
 MAIN_THEOREMS += [(f"{g}: {label}", name) for g, label, name in SKELETON_328
                   if name not in _main_names]
+# S13-R1-A: stage 13, the final theorem 402 m <= 83 R<3,2,m> (SlopeKappa.lean) and its form with
+# the definitions of the statement file (MatMulRank/SolutionSlope40283.lean). The two theorems
+# carried along as intermediate statements (protocol 0.15, stage 13) are listed too; they get
+# no status of their own.
+_main_names = {name for _, name in MAIN_THEOREMS}
+MAIN_THEOREMS += [(label, name) for label, name in [
+    ("S13: final theorem 402 m <= 83 R<3,2,m>, project definitions (SlopeKappa.lean)",
+     "YangBounds.lower_bound_slope_402_83"),
+    ("S13: final theorem with the definitions of the statement file (MatMulRank/SolutionSlope40283.lean)",
+     "MatMulRank.rank_three_two_slope_402_83"),
+    ("S13: intermediate statement 150 m <= 31 R<3,2,m> (SlopeRestProfiles.lean)",
+     "YangBounds.lower_bound_slope_150_31"),
+    ("S13: intermediate statement Yang + 1 for m >= 17 (SlopeTwentyOne.lean)",
+     "YangBounds.lower_bound_yang_plus_one_seventeen_all"),
+] if name not in _main_names]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
@@ -294,7 +309,9 @@ FINAL_327 = [
 # deliberate hole and is treated the same way.
 CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
                    "MatMulRank/ChallengeFamily.lean", "MatMulRank/ChallengeFamily3.lean",
-                   "MatMulRank/Challenge328.lean"]
+                   "MatMulRank/Challenge328.lean",
+                   # S13-R1-A: the statement file of stage 13, same kind of deliberate hole.
+                   "MatMulRank/ChallengeSlope40283.lean"]
 # S8-07: the Solution module of the family statement and the check k = 1.
 SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327",
                     "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck",
@@ -302,7 +319,9 @@ SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank
                     # check k = 2.
                     "MatMulRank.SolutionFamily3", "MatMulRank.Family3Check",
                     # S12-10: the Solution module of the statement <3,2,8>.
-                    "MatMulRank.Solution328"]
+                    "MatMulRank.Solution328",
+                    # S13-R1-A: the Solution module of the statement of stage 13.
+                    "MatMulRank.SolutionSlope40283"]
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 
 
