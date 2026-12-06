@@ -595,3 +595,20 @@ f8f60ff377cdbe02d8dc17c4ce727c8b9f4bcda414016c753902c82aef841fbb  erkundung/char
 **hergeleitet (Prosa)** — Der Gradientensatz wird nicht wie in der Prosa über den ggT bewiesen, sondern über die Einschränkung auf Geraden. Wähle p mit Q(p) ≠ 0 und setze R = Q′ − cQ mit c = Q′(p)/Q(p). Dann gilt R(p) = 0, und die Voraussetzung gilt auch für (Q, R). Auf der Geraden p + s·v ist Q(p+sv)·D_vR(p+sv) − R(p+sv)·D_vQ(p+sv) = Q(p)·D_vR(p) + 2Q(p)·R(v)·s + (…)·s². Auswerten bei s = 0, 1, −1 ergibt D_vR(p) = 0 und 4Q(p)·R(v) = 0. Mit 2 ≠ 0 folgt R(v) = 0 für jedes v, also R = 0. Dieser Weg braucht weder Polynomringe noch Faktorisierung.
 
 **hergeleitet (Prosa)** — `quad_triple_false` ist Glied 4. Jedes Element (α, β, γ) ≠ 0 von ∧² eines dreidimensionalen Raums ist ein Keil a ∧ b unabhängiger Koeffizientenvektoren, mit expliziter Wahl je nach dem ersten von null verschiedenen Eintrag. Der Kommutator der beiden Kombinationen ist dann die gegebene Relation, und `quad_gradient` widerspricht der Unabhängigkeit. Damit fehlen für §3.1 noch die Glieder 1 und 2: die Kopplung, die (21) liefert, und die Übersetzung der Koszul-Relation im Block h₀P₂ in den Kommutator κ, also (22) zusammen mit `degree_three_independent`. Danach fehlt der Zusammenbau (Glied 5).
+
+## Nachtrag zu Punkt 3: Glied 1 von §3.1
+
+**übernommen (Quelle)** — Zeilen in der Fassung, die mit diesem Commit eingecheckt wird (Prüfsumme am Ende der Folge):
+
+| Name | Inhalt |
+|---|---|
+| `gradV` | j_∇ = (T_x + T_xᵀ)(1, a₁, a₂)ᵀ für sechs Koeffizienten, wie in (19) |
+| `theta_grad` | (20) global mit (7): Sei x ∈ K₂(E) (Koeffizienten in E = ker ψ mit Σ quadWeight·x = 0), und beide Koordinatenrichtungen haben ν = 0, dazu q_Y = 0. Dann ist j_∇ ∈ J³₀, und es gibt Zeilenfehler eᵢ ∈ EE ∩ U mit Θ(j_∇) − Σ aᵢeᵢ ∈ U |
+| `grad_pair_dependent` | (21) in Zwei-Vektor-Form: Unter denselben Voraussetzungen und dim EE = 1 sind je zwei Gradiententupel j_∇(x), j_∇(y) linear abhängig |
+
+**hergeleitet (Prosa)** — Gang von `theta_grad`:
+- **Auf Ω:** `triangle_coupling` mit einer Fortsetzung g von π (`LinearMap.exists_extend`). Für j = T_x·a ∈ J³₀ ist Σ aᵢ g(jᵢ) − Θ(j) = u_Brent(j).
+- **Auf Y:** dort gilt c₁ = c₂ = 0, also bᵢ = aᵢb₀ und Θ(j_∇) = b₀·Σ aᵢ(j_∇)ᵢ = 2b₀·Σ quadWeight·x = 0. Die eᵢ und u_Brent(j) verschwinden auf Y, Letzteres wegen q_Y = 0.
+- **Zugehörigkeit zu U:** u_Brent(j) liegt in K′ und hat Träger in Ω, also in U.
+
+Gang von `grad_pair_dependent`: Modulo U ist Θ(j_∇(x)) ≡ c₁a₁f + c₂a₂f, mit EE = span f (dim EE = 1). Nach `EE_relation` erfüllen a₁f und a₂f modulo U eine nichttriviale Relation, also gibt es (l₁, l₂) ≠ 0 mit Θ(l₁j_∇(x) + l₂j_∇(y)) ∈ U ⊆ K′. Mit `syzygy_zero_of_Theta_mem` (Paket 15) folgt l₁j_∇(x) + l₂j_∇(y) = 0. Für `theta_grad` ist der Linter für unbenutzte simp-Argumente abgeschaltet (`set_option linter.unusedSimpArgs false in`), weil eine gemeinsame simp-Liste für alle Fälle von `fin_cases` dient.

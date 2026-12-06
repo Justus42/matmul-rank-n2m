@@ -1953,6 +1953,277 @@ theorem EE_relation (hs : Scaled M)
     simp only [Pi.sub_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul]
     ring
 
+/-- The gradient tuple `j_∇ = (T_x + T_xᵀ)(1, a₁, a₂)ᵀ` of (19), for six coefficients. -/
+def gradV (M : BilinearAlgorithm F 3 2 m r) (x : Fin 6 → V) : Fin 3 → V :=
+  ![(2 : F) • x 0 + aVec M 1 * x 1 + aVec M 2 * x 2,
+    x 1 + (2 : F) • (aVec M 1 * x 3) + aVec M 2 * x 4,
+    x 2 + aVec M 1 * x 4 + (2 : F) • (aVec M 2 * x 5)]
+
+set_option linter.unusedSimpArgs false in
+/-- (20) globally, with (7): for `x ∈ K₂(E)` the tuple `j_∇` is a syzygy and
+`Θ(j_∇) − Σ aᵢ eᵢ ∈ U` with row errors `eᵢ ∈ EE ∩ U`, provided both coordinate directions have
+`ν = 0` and `q_Y = 0`. -/
+theorem theta_grad (hs : Scaled M)
+    (hY0 : ∀ i : Fin 2, ∀ h : H M, onSet (Yset M) (uOnH M (direction i) h) = 0)
+    (hqY : qY M = 0) (x : Fin 6 → HE M)
+    (hx : ∑ b, quadWeight M b * ((x b : H M) : V) = 0) :
+    gradV M (fun b => ((x b : H M) : V)) ∈ J30 M ∧
+      ∃ e : Fin 3 → V, (∀ i, e i ∈ EE M) ∧ (∀ i, e i ∈ R328.Usp M) ∧
+        Theta M (gradV M fun b => ((x b : H M) : V)) - ∑ i, aVec M i * e i ∈ R328.Usp M := by
+  classical
+  have ha0 : aVec M 0 = 1 := basics_aVec_zero M hs
+  set X : Fin 6 → V := fun b => ((x b : H M) : V) with hXdef
+  have hXH (b : Fin 6) : X b ∈ H M := (x b : H M).2
+  have hxs : X 0 + aVec M 1 * X 1 + aVec M 2 * X 2 + aVec M 1 * aVec M 1 * X 3 +
+      aVec M 1 * aVec M 2 * X 4 + aVec M 2 * aVec M 2 * X 5 = 0 := by
+    rw [← hx]
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, quadWeight, hXdef]
+    simp [add_assoc]
+  have hJ (h : V) (hh : h ∈ H M) (i : Fin 3) : aVec M i * h ∈ S4BedingterAusschluss.Jspace M :=
+    a_mul_H_mem_J M hs i ⟨h, hh⟩
+  have hJ0 (h : V) (hh : h ∈ H M) : h ∈ S4BedingterAusschluss.Jspace M := by
+    simpa [ha0] using hJ h hh 0
+  have hgradJ : gradV M X ∈ J30 M := by
+    refine (mem_J30 M).mpr ⟨fun i => ?_, ?_⟩
+    · fin_cases i <;> simp only [gradV, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk,
+        Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.vecHead,
+        Matrix.vecTail, Function.comp_apply, Fin.succ_zero_eq_one]
+      · exact add_mem (add_mem (Submodule.smul_mem _ _ (hJ0 _ (hXH 0))) (hJ _ (hXH 1) 1))
+          (hJ _ (hXH 2) 2)
+      · exact add_mem (add_mem (hJ0 _ (hXH 1)) (Submodule.smul_mem _ _ (hJ _ (hXH 3) 1)))
+          (hJ _ (hXH 4) 2)
+      · exact add_mem (add_mem (hJ0 _ (hXH 2)) (hJ _ (hXH 4) 1))
+          (Submodule.smul_mem _ _ (hJ _ (hXH 5) 2))
+    · funext t
+      have := congrFun hxs t
+      simp only [gradV, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+        Matrix.vecHead, Matrix.vecTail, Function.comp_apply, Fin.succ_zero_eq_one,
+        Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul, Pi.zero_apply] at this ⊢
+      linear_combination 2 * this
+  refine ⟨hgradJ, ?_⟩
+  -- the extension `g` of `π`
+  obtain ⟨g, hg'⟩ := LinearMap.exists_extend (piJ M)
+  have hg : ∀ (v : V) (hv : v ∈ S4BedingterAusschluss.Jspace M), g v = piJ M ⟨v, hv⟩ :=
+    fun v hv => by rw [← hg']; rfl
+  -- the triangle
+  let TE : Fin 3 → Fin 3 → HE M := ![![x 0, x 1, x 2], ![0, x 3, x 4], ![0, 0, x 5]]
+  let T : Fin 3 → Fin 3 → H M := fun i k => (TE i k : H M)
+  have hT : ∀ i k, psi M (T i k) = 0 := fun i k => (TE i k).2
+  let e : Fin 3 → V := fun i => uOnHE M (direction 0) (TE i 1) + uOnHE M (direction 1) (TE i 2)
+  have hd0 : (direction 0 : Fin 2 → F) = ![1, 0] := rfl
+  have hd1 : (direction 1 : Fin 2 → F) = ![0, 1] := rfl
+  have heEE (i : Fin 3) : e i ∈ EE M := by
+    refine add_mem (Submodule.mem_sup_left ⟨TE i 1, ?_⟩) (Submodule.mem_sup_right ⟨TE i 2, ?_⟩)
+    · rw [hd0]
+    · rw [hd1]
+  have huU (l : Fin 2) (h : H M) : uOnH M (direction l) h ∈ R328.Usp M := by
+    have h1 := uOnH_mem_Usp M hs (direction l) h (hY0 l h)
+    rwa [(onSet_Om_of_Y_zero M hs (hY0 l h)).2] at h1
+  have heU (i : Fin 3) : e i ∈ R328.Usp M := add_mem (huU 0 _) (huU 1 _)
+  refine ⟨e, heEE, heU, ?_⟩
+  -- the syzygy `j = T a`
+  let j : Fin 3 → V := fun i => ∑ k, aVec M k * (T i k : V)
+  have hjJ : j ∈ J30 M := by
+    refine (mem_J30 M).mpr ⟨fun i => Submodule.sum_mem _ fun k _ => hJ _ (T i k).2 k, ?_⟩
+    funext t
+    have := congrFun hxs t
+    simp only [j, T, TE, Fin.sum_univ_three, ha0, Matrix.cons_val_zero, Matrix.cons_val_one,
+      Matrix.cons_val_two, Matrix.vecHead, Matrix.vecTail, Function.comp_apply,
+      Fin.succ_zero_eq_one, Pi.add_apply, Pi.mul_apply, Pi.one_apply, Pi.zero_apply,
+      ZeroMemClass.coe_zero, hXdef] at this ⊢
+    linear_combination this
+  -- `brentU j ∈ U`
+  have hbY : onSet (Yset M) (brentU M ⟨j, hjJ⟩) = 0 := by
+    have hbot : LinearMap.range ((onSet (Yset M)).comp (brentU M)) = ⊥ :=
+      Submodule.finrank_eq_zero.mp hqY
+    have : onSet (Yset M) (brentU M ⟨j, hjJ⟩) ∈
+        LinearMap.range ((onSet (Yset M)).comp (brentU M)) := ⟨_, rfl⟩
+    rw [hbot] at this
+    exact (Submodule.mem_bot F).mp this
+  have hbU : brentU M ⟨j, hjJ⟩ ∈ R328.Usp M :=
+    ⟨(brent_pair_facts M hs _).1, (onSet_Om_of_Y_zero M hs hbY).1⟩
+  convert (R328.Usp M).neg_mem hbU using 1
+  funext t
+  by_cases ht : t ∈ Om M
+  · have htri := triangle_coupling M hs hg T hT ht
+    have hbr : brentU M ⟨j, hjJ⟩ t =
+        ∑ i, aVec M i t * g (j i) t - Theta M j t := by
+      have hpi (i : Fin 3) : piSyzygy M i ⟨j, hjJ⟩ = g (j i) := by
+        rw [hg _ ((mem_J30 M).mp hjJ |>.1 i)]
+        rfl
+      simp only [brentU, LinearMap.sub_apply, LinearMap.sum_apply,
+        LinearMap.comp_apply, LinearMap.mulLeft_apply, hpi, LinearMap.domRestrict_apply,
+        Pi.sub_apply, Finset.sum_apply, Pi.mul_apply]
+    have hgr : (fun i => ∑ k, aVec M k * ((T i k : V) + (T k i : V))) = gradV M X := by
+      funext i
+      fin_cases i <;>
+      · simp only [T, TE, Fin.sum_univ_three, Matrix.cons_val_zero, Matrix.cons_val_one,
+          Matrix.cons_val_two, Matrix.vecHead, Matrix.vecTail, Function.comp_apply,
+          Fin.succ_zero_eq_one, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk, ZeroMemClass.coe_zero,
+          ha0, gradV, hXdef, add_zero, mul_zero, one_mul]
+        funext t'
+        simp only [Pi.add_apply, Pi.mul_apply, Pi.smul_apply, Pi.one_apply, smul_eq_mul,
+          Pi.zero_apply, zero_mul, zero_add, add_zero]
+        ring
+    rw [hgr] at htri
+    simp only [Pi.sub_apply, Pi.neg_apply, Finset.sum_apply, Pi.mul_apply, e,
+      Pi.add_apply]
+    rw [hbr]
+    change _ = -(∑ i, aVec M i t * g (j i) t - Theta M j t)
+    have e0' : ∀ i, uOnHE M (direction 0) (TE i 1) = uOnH M (direction 0) (T i 1) :=
+      fun _ => rfl
+    have e1' : ∀ i, uOnHE M (direction 1) (TE i 2) = uOnH M (direction 1) (T i 2) :=
+      fun _ => rfl
+    simp only [e0', e1']
+    linear_combination -htri
+  · have hr1 : (coeffMat (M.alpha t)).rank = 1 := by
+      have := (scaled_basics_gen M hs).2.2.2.1 t
+      have hO : ¬ (coeffMat (M.alpha t)).rank = 2 := fun h => ht (satzG_mem_Om.mpr h)
+      omega
+    have hc := ((scaled_basics_gen M hs).2.2.2.2 t).mp hr1
+    have hbi (i : Fin 3) : bVec M i t = aVec M i t * bVec M 0 t := by
+      fin_cases i
+      · simp [ha0]
+      · have := hc.1; simp [cVec] at this; simpa using (sub_eq_zero.mp this)
+      · have := hc.2; simp [cVec] at this; simpa using (sub_eq_zero.mp this)
+    have heO (i : Fin 3) : e i t = 0 := mem_KOn.mp (heU i).2 t ht
+    have hbO : brentU M ⟨j, hjJ⟩ t = 0 := mem_KOn.mp hbU.2 t ht
+    simp only [Pi.sub_apply, Pi.neg_apply, Finset.sum_apply, Pi.mul_apply, heO, mul_zero,
+      Finset.sum_const_zero, sub_zero, hbO, neg_zero, Theta_apply, Fin.sum_univ_three]
+    simp only [Pi.add_apply, Pi.mul_apply, heO, mul_zero, add_zero, sub_zero]
+    rw [hbi 1, hbi 2]
+    have := congrFun hxs t
+    simp only [gradV, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+      Matrix.vecHead, Matrix.vecTail, Function.comp_apply, Fin.succ_zero_eq_one,
+      Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul, Pi.zero_apply, ha0,
+      Pi.one_apply] at this ⊢
+    linear_combination 2 * bVec M 0 t * this
+
+/-- (21) of `chatgpt-c16.md` in two-vector form: under the hypotheses of `theta_grad` and
+`dim EE = 1`, any two gradient tuples `j_∇(x)`, `j_∇(y)` of `x, y ∈ K₂(E)` are linearly
+dependent (`Z ∩ K′ = 0`, injectivity of `Θ` on `J³₀`, and (18)). -/
+theorem grad_pair_dependent (hs : Scaled M)
+    (hY0 : ∀ i : Fin 2, ∀ h : H M, onSet (Yset M) (uOnH M (direction i) h) = 0)
+    (hqY : qY M = 0) (hEE : finrank F (EE M) = 1) (x y : Fin 6 → HE M)
+    (hx : ∑ b, quadWeight M b * ((x b : H M) : V) = 0)
+    (hy : ∑ b, quadWeight M b * ((y b : H M) : V) = 0) :
+    ∃ l₁ l₂ : F, (l₁ ≠ 0 ∨ l₂ ≠ 0) ∧
+      l₁ • gradV M (fun b => ((x b : H M) : V)) + l₂ • gradV M (fun b => ((y b : H M) : V)) =
+        0 := by
+  classical
+  set U := R328.Usp M
+  obtain ⟨f, hfE, hf0, α, β, hαβ, hw⟩ := EE_relation hs hY0 hEE
+  have key (w : V) (hw : w ∈ EE M) : ∃ c : F, w = c • f := by
+    have hne : (⟨f, hfE⟩ : EE M) ≠ 0 := fun h => hf0 (congrArg Subtype.val h)
+    obtain ⟨c, hc⟩ := (finrank_eq_one_iff_of_ne_zero' _ hne).mp hEE ⟨w, hw⟩
+    exact ⟨c, (congrArg Subtype.val hc).symm⟩
+  have hfU : f ∈ U := by
+    obtain ⟨e, -, heU, -⟩ := (theta_grad hs hY0 hqY x hx).2
+    -- `EE ⊆ U`: every element of `EE` lies in `U`
+    have hEEU : EE M ≤ U := by
+      rw [EE]
+      refine sup_le ?_ ?_
+      · rintro _ ⟨z, rfl⟩
+        have h1 := uOnH_mem_Usp M hs (direction 0) z.1 (hY0 0 z.1)
+        rwa [(onSet_Om_of_Y_zero M hs (hY0 0 z.1)).2] at h1
+      · rintro _ ⟨z, rfl⟩
+        have h1 := uOnH_mem_Usp M hs (direction 1) z.1 (hY0 1 z.1)
+        rwa [(onSet_Om_of_Y_zero M hs (hY0 1 z.1)).2] at h1
+    exact hEEU hfE
+  -- the class of `Θ(j_∇)` modulo `U`
+  have cls (z : Fin 6 → HE M) (hz : ∑ b, quadWeight M b * ((z b : H M) : V) = 0) :
+      ∃ c₁ c₂ : F, Theta M (gradV M fun b => ((z b : H M) : V)) -
+        (c₁ • (aVec M 1 * f) + c₂ • (aVec M 2 * f)) ∈ U := by
+    obtain ⟨-, e, heE, heU, hT⟩ := theta_grad hs hY0 hqY z hz
+    obtain ⟨c₁, hc₁⟩ := key _ (heE 1)
+    obtain ⟨c₂, hc₂⟩ := key _ (heE 2)
+    refine ⟨c₁, c₂, ?_⟩
+    have := U.add_mem hT (heU 0)
+    convert this using 1
+    rw [Fin.sum_univ_three, basics_aVec_zero M hs, hc₁, hc₂]
+    funext t
+    simp only [Pi.sub_apply, Pi.add_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul,
+      Pi.one_apply]
+    ring
+  obtain ⟨c₁, c₂, hcx⟩ := cls x hx
+  obtain ⟨d₁, d₂, hcy⟩ := cls y hy
+  have hxJ := (theta_grad hs hY0 hqY x hx).1
+  have hyJ := (theta_grad hs hY0 hqY y hy).1
+  -- a nontrivial combination of the two classes vanishes modulo `U`
+  set w := β • (aVec M 1 * f) - α • (aVec M 2 * f)
+  obtain ⟨l₁, l₂, hne, hcomb⟩ : ∃ l₁ l₂ : F, (l₁ ≠ 0 ∨ l₂ ≠ 0) ∧
+      l₁ • (c₁ • (aVec M 1 * f) + c₂ • (aVec M 2 * f)) +
+        l₂ • (d₁ • (aVec M 1 * f) + d₂ • (aVec M 2 * f)) ∈ U := by
+    rcases hαβ with hα | hβ
+    · -- `α (a₂ f) ≡ β (a₁ f)`
+      set sx := c₁ * α + c₂ * β
+      set sy := d₁ * α + d₂ * β
+      by_cases hs0 : sx = 0 ∧ sy = 0
+      · refine ⟨α, 0, Or.inl hα, ?_⟩
+        have : α • (c₁ • (aVec M 1 * f) + c₂ • (aVec M 2 * f)) +
+            (0 : F) • (d₁ • (aVec M 1 * f) + d₂ • (aVec M 2 * f)) =
+              sx • (aVec M 1 * f) - c₂ • w := by
+          funext t; simp only [Pi.add_apply, Pi.sub_apply, Pi.smul_apply, Pi.mul_apply,
+            smul_eq_mul, w, sx]; ring
+        rw [this, hs0.1, zero_smul, zero_sub]
+        exact U.neg_mem (U.smul_mem _ hw)
+      · refine ⟨sy * α, -(sx * α), ?_, ?_⟩
+        · by_contra hc
+          push Not at hc
+          apply hs0
+          exact ⟨by
+            have := hc.2; rw [neg_eq_zero] at this
+            exact (mul_eq_zero.mp this).resolve_right hα,
+            (mul_eq_zero.mp hc.1).resolve_right hα⟩
+        · have : (sy * α) • (c₁ • (aVec M 1 * f) + c₂ • (aVec M 2 * f)) +
+              (-(sx * α)) • (d₁ • (aVec M 1 * f) + d₂ • (aVec M 2 * f)) =
+                (sx * d₂ - sy * c₂) • w := by
+            funext t; simp only [Pi.add_apply, Pi.sub_apply, Pi.smul_apply, Pi.mul_apply,
+              smul_eq_mul, w, sx, sy]; ring
+          rw [this]
+          exact U.smul_mem _ hw
+    · -- `β (a₁ f) ≡ α (a₂ f)`
+      set sx := c₁ * α + c₂ * β
+      set sy := d₁ * α + d₂ * β
+      by_cases hs0 : sx = 0 ∧ sy = 0
+      · refine ⟨β, 0, Or.inl hβ, ?_⟩
+        have : β • (c₁ • (aVec M 1 * f) + c₂ • (aVec M 2 * f)) +
+            (0 : F) • (d₁ • (aVec M 1 * f) + d₂ • (aVec M 2 * f)) =
+              sx • (aVec M 2 * f) + c₁ • w := by
+          funext t; simp only [Pi.add_apply, Pi.sub_apply, Pi.smul_apply, Pi.mul_apply,
+            smul_eq_mul, w, sx]; ring
+        rw [this, hs0.1, zero_smul, zero_add]
+        exact U.smul_mem _ hw
+      · refine ⟨sy * β, -(sx * β), ?_, ?_⟩
+        · by_contra hc
+          push Not at hc
+          apply hs0
+          exact ⟨by
+            have := hc.2; rw [neg_eq_zero] at this
+            exact (mul_eq_zero.mp this).resolve_right hβ,
+            (mul_eq_zero.mp hc.1).resolve_right hβ⟩
+        · have : (sy * β) • (c₁ • (aVec M 1 * f) + c₂ • (aVec M 2 * f)) +
+              (-(sx * β)) • (d₁ • (aVec M 1 * f) + d₂ • (aVec M 2 * f)) =
+                (sy * c₁ - sx * d₁) • w := by
+            funext t; simp only [Pi.add_apply, Pi.sub_apply, Pi.smul_apply, Pi.mul_apply,
+              smul_eq_mul, w, sx, sy]; ring
+          rw [this]
+          exact U.smul_mem _ hw
+  refine ⟨l₁, l₂, hne, ?_⟩
+  have hJ : l₁ • gradV M (fun b => ((x b : H M) : V)) +
+      l₂ • gradV M (fun b => ((y b : H M) : V)) ∈ J30 M :=
+    add_mem (Submodule.smul_mem _ _ hxJ) (Submodule.smul_mem _ _ hyJ)
+  apply syzygy_zero_of_Theta_mem hs hJ
+  have hU : Theta M (l₁ • gradV M (fun b => ((x b : H M) : V)) +
+      l₂ • gradV M (fun b => ((y b : H M) : V))) ∈ U := by
+    have := U.add_mem (U.add_mem (U.smul_mem l₁ hcx) (U.smul_mem l₂ hcy)) hcomb
+    convert this using 1
+    rw [map_add, map_smul, map_smul]
+    funext t
+    simp only [Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul]
+    ring
+  exact (Submodule.mem_inf.mp hU).1
+
 end Support
 
 end YangBounds.Slope.Brent
@@ -3123,6 +3394,8 @@ open YangBounds.Slope.Brent in
 #print axioms YangBounds.Slope.Brent.qY_le_ell
 #print axioms YangBounds.Slope.Brent.c16_B3_branch
 #print axioms YangBounds.Slope.Brent.EE_relation
+#print axioms YangBounds.Slope.Brent.theta_grad
+#print axioms YangBounds.Slope.Brent.grad_pair_dependent
 #print axioms YangBounds.Slope.Brent.quad_gradient
 #print axioms YangBounds.Slope.Brent.quad_triple_false
 #print axioms YangBounds.Slope.Brent.pencil_minor
