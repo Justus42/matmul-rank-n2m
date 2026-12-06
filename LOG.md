@@ -3072,3 +3072,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lagebild und Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 06.12.2026 · Erkundung außerhalb der Stufen, hundertundneununddreißigster Teil: Lean-Paket 17, Steigung 402/83
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lean-Paket 17** (Claude Code, Opus 5.5, PR #559, `erkundung/steigung-150-31/lean/paket-17/`): `lower_bound_slope_402_83`, also 402·m ≤ 83·R_K(⟨3,2,m⟩) für jeden Körper K, ohne `sorry`, nur Standardaxiome, mit Challenge, Solution, Aussagen-Abgleich und Probe über ZMod 2 und ZMod 3. R43 als eigener Satz. Regelabweichung: zwei Commit-Betreffe mit Zahlwort bzw. Ziffern, im Bericht vermerkt.
+- Kontrolle des Chats: Dateien, Prüfsumme, Schlüsselwörter, Aussage des Hauptsatzes und der Challenge nachgesehen, kein eigener Build. Lesenotiz: `erkundung/steigung-150-31/quadratisch/pruefung-paket-17.md`.
+- Lagebild und Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
