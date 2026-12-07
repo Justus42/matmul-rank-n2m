@@ -3820,3 +3820,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch bis zum Tor:** 2 von 5 Runden; 7 Threads (vor Runde 1: 1, Runde 1: 4, Runde 2: 2), 0 Subagenten der Threads; 2 von 3 Fremdmodell-Anfragen (zusammen 0,27 US-$), die zweite Anfrage an Sol nicht gestellt. Dauer aus Git: Startnachricht 07:25:49 UTC bis zur letzten Lieferung der Runde 2 (09:07:44 UTC), etwa 1 Stunde 42 Minuten.
 - **Kein Statuswechsel.** Beide Endsätze bleiben vermutet bis zum Schlusslauf. Zwischenaussagen ohne Status.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `lean/` auf `main`, alles unter `erkundung/`, `ergebnisse/`, `README.md`.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertachtzigster Teil: Opus-Gegenlesung des Grad-1-Ausschlusses
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/steigung-150-31/quadratisch/pruefung-opus-gegenlesung-iteration.md` zu Opus' zweiter Gegenlesung (PR #654): Alle Kontrollpunkte tragen; die duale Regel und die Zerlegung aus den Ausgabeidentitäten sind damit von zwei Modellfamilien gelesen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
