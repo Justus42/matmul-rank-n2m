@@ -24,6 +24,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
 - Urheberrechtlich geschützte PDFs kommen nicht ins öffentliche Repo.
+- **Zuschnitt von ChatGPT-Aufträgen** (Absprache mit Justus vom 07.12.2026, nach zwei überlangen Läufen): ein Ziel pro Auftrag, Rechnung oder Beweis, nicht beides. Höchstens zwei Teilfragen, mit Abbruchregel („liefere den Zwischenstand, wenn Schritt X nicht schließt“). LP- und andere Rechnungen gehen an Claude Code. Nachhaken in einem hängenden Lauf zählt nicht als Folgelauf.
 
 ## Arbeitsweise mit Git
 
