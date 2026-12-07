@@ -3793,3 +3793,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertneunundsiebzigster Teil: Auftrag zur Rangschranke über mehrere Blöcke
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Auftrag an ChatGPT** `erkundung/steigung-150-31/auftrag-chatgpt-rangschranke-bloecke.md`: die Werkzeuge aus dem Atomtest (duale Regel, Lokalisierung) auf mehrere Stabilisatorblöcke übertragen, mit dem Ziel einer mitwachsenden Schranke im reinen Defektstratum.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
