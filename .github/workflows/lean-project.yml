@@ -14,6 +14,7 @@ on:
     paths:
       - ".github/workflows/lean-project.yml"
       - ".github/scripts/lean_report.py"
+      - ".github/scripts/s14_probe.lean"
       - "lean/**"
       - "erkundung/steigung-bauplan/**"
       - "erkundung/steigung-150-31/lean/**"
@@ -22,6 +23,7 @@ on:
     paths:
       - ".github/workflows/lean-project.yml"
       - ".github/scripts/lean_report.py"
+      - ".github/scripts/s14_probe.lean"
       - "lean/**"
       - "erkundung/steigung-bauplan/**"
       - "erkundung/steigung-150-31/lean/**"
@@ -242,6 +244,39 @@ jobs:
 
       - name: Axiom result per main theorem
         run: python3 ../.github/scripts/lean_report.py axiom-report "$RUNNER_TEMP/axioms.txt"
+
+      - name: Probe of both stage 14 final theorems over ZMod 2 and ZMod 3 (S14-R3-A)
+        run: |
+          set -euo pipefail
+          prog=../.github/scripts/s14_probe.lean
+          echo "commit: $(git rev-parse HEAD)"
+          echo "program: .github/scripts/s14_probe.lean sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
+          rc=0
+          lake env lean "$prog" > "$RUNNER_TEMP/probe.txt" 2>&1 || rc=$?
+          cat "$RUNNER_TEMP/probe.txt"
+          echo "PROBE-EXIT|$rc"
+          fail=0
+          [ "$rc" = 0 ] || { echo "::error file=.github/scripts/s14_probe.lean::lean exited with $rc"; fail=1; }
+          if grep -qiE 'error|warning|sorry' "$RUNNER_TEMP/probe.txt"; then
+            echo "::error file=.github/scripts/s14_probe.lean::output contains error, warning or sorry"; fail=1
+          fi
+          for t in MatMulRank.rank_three_two_yang_plus_one MatMulRank.rank_three_two_slope_1647_340; do
+            if grep -qF "'$t' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/probe.txt"; then
+              echo "PROBE-AXIOMS|$t|STANDARD"
+            else
+              echo "PROBE-AXIOMS|$t|NOT STANDARD"; fail=1
+            fi
+          done
+          git status --porcelain
+          git diff --exit-code
+          if [ "$fail" = 0 ]; then
+            echo "PROBE-RESULT|OK"
+            echo "- probe over ZMod 2 and ZMod 3: both final theorems applied, standard axioms only" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "PROBE-RESULT|FAILED"
+            echo "- probe over ZMod 2 and ZMod 3: FAILED (see log)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          [ "$fail" = 0 ]
 
       - name: Summary header and raw output
         if: always()
