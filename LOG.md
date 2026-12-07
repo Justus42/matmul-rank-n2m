@@ -3609,3 +3609,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertachtundsechzigster Teil: Lesenotiz zu Antigravitys kurzen Verfahren für die Rangschranke
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/steigung-150-31/quadratisch/pruefung-antigravity-kurzverfahren-tlambda.md` zu Antigravitys Bericht (PR #622). Beide Skripte hier ausgeführt, Ausgaben zeilengleich mit den Rohausgaben. Einwände: Die Dimensionsschranke betrifft dim H, nicht dim H_λ; die Flip-Wanderungen bei ungerader Charakteristik haben die Startlänge nie verlassen.
+- **Leseliste** des Auftrags zur Wegekarte um Antigravitys Bericht ergänzt.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
