@@ -3658,3 +3658,23 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hunderteinundsiebzigster Teil: ChatGPTs Wegekarte zur Steigung fünf
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/chatgpt-wegekarte-steigung-fuenf.md` (ChatGPT, von Justus übergeben) mit Lesenotiz `erkundung/pruefung-chatgpt-wegekarte-steigung-fuenf.md`. Nachgerechnet: Äquivalenz der drei Zielstärken über Subadditivität, Defizit-Identität D = 3(5m − r), Form der Koszul-Schicht bei k₂ = 0, Tabelle der Blockkappen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertzweiundsiebzigster Teil: drei Aufträge aus der Wegekarte
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Auftrag an ChatGPT** `erkundung/steigung-150-31/auftrag-chatgpt-atomtest-rangschranke.md`: kleinster Fall der projizierten Rangschranke (9), Herleitung oder vollständiges Gegenverfahren.
+- **Auftrag an Antigravity** `erkundung/abflachung-bloecke/auftrag-antigravity-ergaenzung.md`: Ergänzungstest der Blockroute bei kleinem Abflachungsdefekt, Rechnung und Versuch einer allgemeinen Schranke.
+- **Auftrag an Fable** `erkundung/steigung-150-31/auftrag-fable-koszul-kette.md`: nächste Koszul-Schicht in der Steigungsabrechnung, neue Kettenzeile und exaktes LP.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
