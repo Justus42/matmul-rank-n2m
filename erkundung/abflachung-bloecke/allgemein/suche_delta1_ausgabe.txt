@@ -1,0 +1,38 @@
+=== DELTA_A = 1, ell = m + 2 ERGAENZUNGSSPANNE (m = 4..8; F_2, F_3, F_5, F_10007) ===
+m4_F2_vollst_max (3168 Kerne)        m=4 F_2     ell= 6 rk1B=2 n=3168    | R0= 5 col=10 col_adm=10 row_adm= 9 / req=13 (hqa=0, hpa=0)
+m4_F3_alle_rkB2 (rk1B=0)             m=4 F_3     ell= 6 rk1B=0 n=10+     | R0= 5 col=10 col_adm=10 row_adm=11 / req=13 (hqa=0, hpa=1)
+m4_F3_4zyklus (rk1B=2)               m=4 F_3     ell= 6 rk1B=2 n=66      | R0= 6 col=12 col_adm=12 row_adm= 9 / req=13 (hqa=0, hpa=0)
+m4_F5_alle_rkB2 (rk1B=0)             m=4 F_5     ell= 6 rk1B=0 n=7       | R0= 6 col=13 col_adm=13 row_adm=13 / req=13 (hqa=1, hpa=1)
+  [Expliziter Zeuge m=4 F_5 alle-rkB2] 13/13 unabhaengige zulaessige Spalten+Zeilen direkt verifiziert; Kernspur=4, Rang-1-Spur=2, Summe=1 (Soll 1); nichtnull (1,1)-Kreuzbloecke=82/156 -> KEIN Brent-Verfahren.
+  [Expliziter Dual-Zeuge m=4 F_5 alle-rkB2] 13/13 unabhaengige zulaessige DUALZEILEN direkt verifiziert (p_s != 0 vorhanden: True).
+m4_F10007_alle_rkB2 (rk1B=0)         m=4 F_10007 ell= 6 rk1B=0 n=1       | R0= 6 col=13 col_adm=13 row_adm=13 / req=13 (hqa=1, hpa=1)
+  [Expliziter Zeuge m=4 F_10007 alle-rkB2] 13/13 unabhaengige zulaessige Spalten+Zeilen direkt verifiziert; Kernspur=4714, Rang-1-Spur=5856, Summe=563 (Soll 1); nichtnull (1,1)-Kreuzbloecke=78/156 -> KEIN Brent-Verfahren.
+  [Expliziter Dual-Zeuge m=4 F_10007 alle-rkB2] 13/13 unabhaengige zulaessige DUALZEILEN direkt verifiziert (p_s != 0 vorhanden: True).
+m4_F10007_4zyklus (rk1B=2)           m=4 F_10007 ell= 6 rk1B=2 n=25      | R0= 6 col=13 col_adm=13 row_adm=12 / req=13 (hqa=1, hpa=0)
+  [Expliziter Zeuge m=4 F_10007 4-Zyklus] 13/13 unabhaengige zulaessige Spalten+Zeilen direkt verifiziert; Kernspur=2, Rang-1-Spur=0, Summe=2 (Soll 1); nichtnull (1,1)-Kreuzbloecke=66/156 -> KEIN Brent-Verfahren.
+m5_F2_Orbit24 (vollst. 354240->14)   m=5 F_2     ell= 7 rk1B=2 n=2       | R0= 6 col=12 col_adm=12 row_adm=11 / req=17 (hqa=0, hpa=0)
+m5_F3_Orbit24_Zlift (rk1B=2)         m=5 F_3     ell= 7 rk1B=2 n=56      | R0= 6 col=14 col_adm=14 row_adm=16 / req=17 (hqa=1, hpa=0)
+m5_F5_Orbit24_Zlift (rk1B=2)         m=5 F_5     ell= 7 rk1B=2 n=59      | R0= 8 col=17 col_adm=17 row_adm=16 / req=17 (hqa=1, hpa=0)
+m5_F10007_Orbit24_Zlift (rk1B=2)     m=5 F_10007 ell= 7 rk1B=2 n=15      | R0= 8 col=17 col_adm=17 row_adm=16 / req=17 (hqa=1, hpa=0)
+  [Expliziter Zeuge m=5 F_10007 Orbit24-Lift] 17/17 unabhaengige zulaessige Spalten+Zeilen direkt verifiziert; Kernspur=2, Rang-1-Spur=0, Summe=2 (Soll 1); nichtnull (1,1)-Kreuzbloecke=136/272 -> KEIN Brent-Verfahren.
+m6_F2_aus_dimW0_11 (rk1B=2)          m=6 F_2     ell= 8 rk1B=2 n=7       | R0= 9 col=18 col_adm=18 row_adm=16 / req=21 (hqa=0, hpa=0)
+m6_F3_6zyklus (rk1B=2)               m=6 F_3     ell= 8 rk1B=2 n=15      | R0= 9 col=18 col_adm=18 row_adm=18 / req=21 (hqa=0, hpa=0)
+m6_F5_6zyklus (rk1B=2)               m=6 F_5     ell= 8 rk1B=2 n=34      | R0= 9 col=20 col_adm=20 row_adm=20 / req=21 (hqa=1, hpa=0)
+m6_F10007_6zyklus (rk1B=2)           m=6 F_10007 ell= 8 rk1B=2 n=15      | R0=10 col=21 col_adm=21 row_adm=20 / req=21 (hqa=1, hpa=0)
+m7_F2_summe_4+3 (rk1B=2)             m=7 F_2     ell= 9 rk1B=2 n=1       | R0=11 col=22 col_adm=22 row_adm=20 / req=25 (hqa=0, hpa=0)
+m7_F3_summe_4+3 (rk1B=2)             m=7 F_3     ell= 9 rk1B=2 n=1       | R0=12 col=24 col_adm=24 row_adm=21 / req=25 (hqa=0, hpa=0)
+m7_F3_summe_4rk2+3 (rk1B=0)          m=7 F_3     ell= 9 rk1B=0 n=1       | R0=11 col=22 col_adm=22 row_adm=23 / req=25 (hqa=0, hpa=1)
+m7_F5_summe_4rk2+3 (rk1B=0)          m=7 F_5     ell= 9 rk1B=0 n=1       | R0=12 col=25 col_adm=25 row_adm=25 / req=25 (hqa=1, hpa=1)
+m7_F10007_summe_4+3 (rk1B=2)         m=7 F_10007 ell= 9 rk1B=2 n=1       | R0=12 col=25 col_adm=25 row_adm=24 / req=25 (hqa=1, hpa=0)
+m7_F10007_summe_4rk2+3 (rk1B=0)      m=7 F_10007 ell= 9 rk1B=0 n=1       | R0=12 col=25 col_adm=25 row_adm=25 / req=25 (hqa=1, hpa=1)
+m8_F2_summe_4+4 (rk1B=2)             m=8 F_2     ell=10 rk1B=2 n=1       | R0=13 col=26 col_adm=26 row_adm=23 / req=29 (hqa=0, hpa=0)
+m8_F3_summe_4+4 (rk1B=2)             m=8 F_3     ell=10 rk1B=2 n=1       | R0=14 col=28 col_adm=28 row_adm=25 / req=29 (hqa=0, hpa=0)
+m8_F3_summe_4rk2+4 (rk1B=0)          m=8 F_3     ell=10 rk1B=0 n=1       | R0=13 col=26 col_adm=26 row_adm=27 / req=29 (hqa=0, hpa=1)
+m8_F5_summe_4rk2+4 (rk1B=0)          m=8 F_5     ell=10 rk1B=0 n=1       | R0=14 col=29 col_adm=29 row_adm=29 / req=29 (hqa=1, hpa=1)
+m8_F10007_summe_4rk2+4 (rk1B=0)      m=8 F_10007 ell=10 rk1B=0 n=1       | R0=14 col=29 col_adm=29 row_adm=29 / req=29 (hqa=1, hpa=1)
+m8_F10007_8zyklus (rk1B=2)           m=8 F_10007 ell=10 rk1B=2 n=15      | R0=14 col=29 col_adm=29 row_adm=28 / req=29 (hqa=1, hpa=0)
+m8_F3_2verschAnker (rk1B=2)          m=8 F_3     ell=10 rk1B=2 n=3       | R0=11 col=27 col_adm=27 row_adm=27 / req=29 (hqa=1, hpa=1)
+m8_F10007_2verschAnker (rk1B=2)      m=8 F_10007 ell=10 rk1B=2 n=1       | R0=14 col=29 col_adm=29 row_adm=29 / req=29 (hqa=1, hpa=1)
+  [Expliziter Zeuge m=8 F_10007 2-versch-Anker] 29/29 unabhaengige zulaessige Spalten+Zeilen direkt verifiziert; Kernspur=2, Rang-1-Spur=0, Summe=2 (Soll 1); nichtnull (1,1)-Kreuzbloecke=409/812 -> KEIN Brent-Verfahren.
+  [Expliziter Dual-Zeuge m=8 F_10007 2-versch-Anker] 29/29 unabhaengige zulaessige DUALZEILEN direkt verifiziert (p_s != 0 vorhanden: True).
+Gesamtlaufzeit: 86.73 s
