@@ -18,7 +18,7 @@ on:
       - "erkundung/steigung-bauplan/**"
       - "erkundung/steigung-150-31/lean/**"
   push:
-    branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13]
+    branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14]
     paths:
       - ".github/workflows/lean-project.yml"
       - ".github/scripts/lean_report.py"

@@ -37,7 +37,7 @@ on:
       - "lean/comparator328.json"
       - "lean/comparatorSlope40283.json"
   push:
-    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13]
+    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14]
     paths:
       - ".github/workflows/comparator.yml"
       - "lean/**"
