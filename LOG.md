@@ -4095,3 +4095,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Abgelegt** `erkundung/radar/chatgpt-strategie-2026-12-07.md`, eine strategische Einschätzung von ChatGPT, von Justus weitergegeben.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Astra, 0,51 US-$).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, zweihundertster Teil: Fable zur Kappe im Diagonalkern
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/char2-allgemein/claude/pruefung-fable-zweiv.md` zum Bericht von Claude Fable (Pull Request 693). Beide Skripte sind nachgerechnet, die Ausgaben zeilengleich.
+  - Die Kappe ist nicht hergeleitet.
+  - Neu ist der offene Schritt S: T₀ = E₀ ∩ W hat an zwei Scherwerten trivialen Schnitt. Aus S folgt 2t ≤ N + 2R.
+  - Unabhängig nachgerechnet: Diese Zeile allein gibt im GA-Modell 1392/287 über jedem Körper, ohne Kappe für δ_T. Im ungeraden Modell gibt sie 747/154.
+- **Folgeauftrag** an dieselbe Fable-Sitzung, nur zu S, als Text an Justus.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage. Der Fable-Lauf lief in Claude Code ohne Kosten je Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
