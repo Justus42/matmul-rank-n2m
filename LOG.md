@@ -3567,3 +3567,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kein Statuswechsel (Meldung des Orchestrators).
 - **Verbrauch Runde 3:** 2 Threads (S13-R3-A, S13-R3-B), 0 Subagenten der Threads, 0 Fremdmodell-Anfragen. Dauer aus Git: erster Commit der Runde (`4b2c82e`, 06.12.2026, 21:08:04 UTC) bis Merge von Pull Request 617 (00:03:37 UTC), etwa 2 Stunden 56 Minuten; davon Zweitlauf auf `a946f8b` etwa 64 Minuten.
 - **Verbrauch der Stufe bisher:** 3 von 5 Runden; Threads je Runde: vor Runde 1: 1, Runde 1: 3, Runde 2: 2, Runde 3: 2, zusammen 8 nach dieser Aufstellung (die Meldung des Orchestrators nennt 9; die Abweichung ist nicht geklärt); 2 von 3 Fremdmodell-Anfragen (etwa 0,15 US-$). Dauer aus Git: Startnachricht (06.12.2026, 19:00:31 UTC) bis 00:03:37 UTC, etwa 5 Stunden 3 Minuten.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertvierundsechzigster Teil: ChatGPT zum Relationsfilter von A₁₀, Vorarbeit für ein Bündel bei Palomar
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/char2-allgemein/chatgpt-a10-z7-kern.md` (ChatGPT): kombinatorische Fassung des Relationsfilters Z7, vollständige Enumeration einer aktiven Obermenge für n = 11 bis 14, die drei offenen Doppelgeradenfälle für n = 13, Quotientenzählung für K₀. Lesenotiz `erkundung/char2-allgemein/pruefung-chatgpt-a10-z7-kern.md`: beide Programme hier ausgeführt, Ausgaben stimmen überein.
+- **Auftrag** `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a10-z7.md`: Gegenlesung durch Opus.
+- **Entscheidung von Justus:** Yang + 1 ab m = 12 und die beste Steigung kommen gebündelt in einen Palomar-Eintrag; m = 9 bis 11 später als eigene Einträge.
+- **Vorarbeit** `erkundung/stufe14-vorbereitung.md`: Ziel, Abdeckung nach Restklassen, Import-Abschluss (neun neue Dateien über die Kette aus Stufe 13 hinaus), offene Entscheidungen für den Protokolltext. **Auftrag** `erkundung/steigung-150-31/auftrag-lean-paket-19-buendel.md`: Bündelsatz in Lean.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
