@@ -3945,3 +3945,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Ende der Stufe 14** (Feststellung des Orchestrators): Fertig-Kriterium erfüllt, beide Endsätze nach 5.1 geprüft. Wegdateien (`lean/prosa/s14_steigung_weg.md`, `lean/prosa/s14_yang_plus_one_uebersicht.md`), Wegprüfung (Prüfer S14-R2-B keine Stelle; GPT 6.2 Astra zwei Stellen in stärkerer Lesart, mit S14-R3-B in PR 658 berichtigt, keine Abweichung von Lean), Abhängigkeitsliste und Probe über `ZMod 2` und `ZMod 3` liegen vor. Keine Abweichung gemeldet, keine Abbruchregel gegriffen. Der Orchestrator hält an.
 - **Verbrauch der Stufe 14:** 3 von 5 Runden; 9 Threads (vor Runde 1: 1, Runde 1: 4, Runde 2: 2, Runde 3: 2), 0 Subagenten der Threads; 2 von 3 Fremdmodell-Anfragen (Sol 0,01 US-$, Astra 0,26 US-$, zusammen 0,27 US-$), die zweite Anfrage an Sol nicht gestellt. Dauer aus Git und Actions: Runde 3 vom Ende der Runde 2 (09:07:44 UTC) bis zur letzten Lieferung (`d256f2d`, 10:15:39 UTC) etwa 68 Minuten, bis zum Merge von PR 659 (10:25:10 UTC) etwa 77 Minuten; die Stufe von der Startnachricht (07:25:49 UTC) bis zum Ende des Zweitlaufs auf `524a011` (11:50:11 UTC) etwa 4 Stunden 24 Minuten.
 - Nicht geändert: `lean/` auf `main` (seit `adff120` unverändert), alle Dateien unter `erkundung/`, README, `ergebnisse/`, `PROTOKOLL.md`, `CLAUDE.md`. Kein Merge von `stufe14` nach `main`, keine Einreichung, keine öffentliche Nennung; beides nur nach Freigabe von Justus (Punkte 43 und 44 in `STATUS.md`). Kein Mensch vom Fach hat die Beweise gelesen.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertneunundachtzigster Teil: Gegenlesung, Trägerdaten und Literatursuche beauftragt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Neue Aufträge, von Justus gewählt:**
+  - `erkundung/char2-allgemein/auftrag-opus-gegenlesung-diagonalkern.md` (Opus, Gegenlesung der Diagonalkern-Zeile);
+  - `erkundung/auftrag-claudecode-traeger-deltaA0.md` (Claude Code, Trägertabellen für Verfahren mit Δ_A = 0, statt Antigravity wegen dessen Kapazität);
+  - `erkundung/literatur/auftrag-gemini-deep-research-gleichheitsfaelle.md` (Gemini Deep Research, Gleichheitsfälle von Abflachungsschranken).
+- Fable erst, wenn ein Ansatzpunkt vorliegt. Keine Anfragen an Menschen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
