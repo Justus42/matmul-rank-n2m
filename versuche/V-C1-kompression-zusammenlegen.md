@@ -1,0 +1,30 @@
+# V-C1: Steigung 5 über Kompression von HK-Verfahren und gemeinsame Ergänzung
+
+- **Ziel:** ein struktureller Weg zur Steigung 5 für ⟨3,2,m⟩, also zu R = 5m, durch Kompression. Gehört zu keiner Stufe; Erkundung außerhalb der Stufen.
+  - (A) Aus einem HK-Verfahren der Länge 5m entsteht durch eine formatgetreue Restriktion der Kodimension k mit Löschen und Zusammenlegen ein Verfahren für m − k. Dabei sollen mehr als 5k Terme wegfallen. Ein solcher Zeuge widerspräche der Vermutung.
+  - (B) Ein Kern mit Δ_A ≥ 1 wird durch Rang-eins-Summanden zu einem Verfahren der Länge unter 5m ergänzt.
+- **Idee:**
+  - Kriterium (C), κ = a + b − p ≤ k, und die exakte Gewinnformel g = r − Σ_G h_G für Gruppen mit gemeinsamer Faktorlinie (`erkundung/chatgpt-kompression.md`, `erkundung/chatgpt-ergaenzung-kompression.md` §A).
+  - Für (B) die Kennzeichnung einer Ergänzung als P = Σ c_i d_i über dem Projektor P = I − L₀R₀ mit c_i ∈ E_x und d_i ∈ F_y (Zwischenbericht §B).
+- **Woran es scheiterte:**
+  - Die Rechnung steht in `erkundung/claudecode-zusammenlegen-ergaenzung.md` und `.py`, Pull Request 684, nachgerechnet in `erkundung/pruefung-claudecode-zusammenlegen-ergaenzung.md`.
+  - Reines Löschen gibt M_k = 5k − 1. Der fehlende Summand ist ein Ω-Summand (`erkundung/claudecode-traeger-deltaA0.md`, Vermutung V3).
+  - **Ausgewertete Fälle:**
+    - Für k = 1 wurden bei HK5 bis HK8, s422e und hk5+hk3 alle Restriktionen der Kandidatenliste exakt ausgewertet, mit Zusammenlegen in allen drei Slots (bei HK8 6946). Der beste Gewinn ist überall g = 4.
+    - Für k = 2 ist der beste ausgewertete Gewinn g = 9. Für m ≥ 7 wurde dabei nur eine reduzierte Ebenenliste durchsucht.
+  - **Kein Zusatzgewinn:** Zusammenlegen bringt nie mehr als reines Löschen. Jede gewinnbringende Gruppe besteht aus einem Ω- und zwei Y-Summanden mit rk{u} = 2. Das ersetzt die Löschung am Ausgang und fügt nichts hinzu.
+  - **Der im Chat gemeldete Abbau 40 → 35 bei m = 8 existiert in diesem Raum nicht.** Die dort genannte Restriktion gibt g = 4.
+  - **(B), Projektortest:** Der Test ist leer. Der Spann der Produkte ist wegen der Bilinearität (Σ E_x) ⊗ (Σ F_y). Bei vollen Summenräumen liegt vec(P) also immer in H.
+  - **(B), Biorthogonalitätsfilter:** Der iterierte Filter (d_i annulliert zwölf unabhängige c_j und umgekehrt) schließt den Kern `m=4 F_5 alle-rkB2` für die Länge 13 aus.
+    - Von 43 Spalten bleiben 9 mit Spann 5, von 251 Zeilen bleibt eine.
+    - Der Kern führt über F₅ also nicht unter 20.
+    - Positivkontrolle: An HK5 modulo 5 überleben alle 20 bekannten Paare.
+- **Was man daraus lernt:**
+  - Formatgetreue Restriktionen mit Zusammenlegen sind im Kandidatenraum an HK-Verfahren genau so stark wie Löschen. Der Engpass ist der eine Ω-Summand je Restriktion, nicht die Gruppierung.
+  - Ein linearer Test über Produkträume sieht nur die Summenräume. Für die Ergänzung braucht man nichtlineare Bedingungen wie die Biorthogonalität.
+  - **Nicht abgedeckt**, Ansatzpunkte für einen neuen Anlauf:
+    - Vollständigkeit über alle Restriktionen über ℚ, weil (C) für das Zusammenlegen keine endliche Liste gibt;
+    - k = 2 vollständig für m ≥ 7;
+    - Restriktionen, die nicht formatgetreu sind;
+    - andere Kerne, Erweiterungskörper von F₅ und F₁₀₀₀₇.
+- **Runde und Datum:** außerhalb der Stufen, 07.12.2026. Auf Beschluss von Justus als Versuch abgelegt.
