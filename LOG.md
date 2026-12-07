@@ -3679,6 +3679,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertdreiundsiebzigster Teil: ChatGPTs Atomtest der Rangschranke
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/steigung-150-31/quadratisch/chatgpt-atomtest-rangschranke.md` (ChatGPT, von Justus übergeben) mit Lesenotiz `erkundung/steigung-150-31/quadratisch/pruefung-chatgpt-atomtest-rangschranke.md`. Der kleinste Fall bleibt offen; neu ist eine charakteristikfreie notwendige Bedingung an ein Gegenverfahren (Faserzahl auf der Ausnahmegeraden). Den Kernschluss hat der Chat nachgelesen und das Skript des lokalen Testobjekts in Claude Science neu ausgeführt; die Ausgabe stimmt.
+- Übergabe nachgeführt, dabei Protokoll 0.16 vermerkt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
 ## 07.12.2026 · Protokoll 0.16 und Nachträge zu B-039 vor Stufe 14 (Schreibhand, im Auftrag des Orchestrators, in Git nachgesehen)
 
 - **Protokoll: Version 0.16** liegt auf `main`. Pull Request 633 (`claude/protokoll-stufe-vierzehn`), Merge-Commit `4bc2028`; darin die Commits `1299837` (Protokoll: neue Stufe zu Yang plus eins und Steigungsschranke im Hauptbaum) und `fcf4cfb` (`CLAUDE.md`: Regeln und Orchestrator-Absatz auf die neue Stufe gestellt). Vom Logbuch-Thread der Stufe 14 neu gelesen: `PROTOKOLL.md` (Kopfzeile „Stand: 07.12.2026 · Version 0.16“), `CLAUDE.md`, `STATUS.md`, `LOG.md`.
