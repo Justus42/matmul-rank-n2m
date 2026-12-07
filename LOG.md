@@ -3997,3 +3997,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertdreiundneunzigster Teil: Gegenlesung der Rückkehrzeile, Deep Research zu Gleichheitsfällen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/char2-allgemein/pruefung-opus-gegenlesung-ret.md` zur Opus-Gegenlesung aus Pull Request 679. Die Zeile trägt. Es gibt eine Bedingung an die Lesart von R.
+- **Abgelegt** `erkundung/literatur/gemini-gleichheitsfaelle.pdf` (Gemini Deep Research) mit Notiz. Die Literatur war fast ganz schon bekannt, neu sind einige eigene Transferanalysen des Berichts.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
