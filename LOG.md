@@ -3598,3 +3598,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsiebenundsechzigster Teil: ChatGPTs Aussagen-Abgleich zum Lean-Bündel
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/steigung-150-31/quadratisch/chatgpt-abgleich-paket-19.md` (ChatGPT, von Justus übergeben): Aussagen, Definitionen, Solution und Comparator-Konfiguration, Fallunterscheidung und Bericht zu Paket 19 abgeglichen. Lesenotiz `erkundung/steigung-150-31/quadratisch/pruefung-chatgpt-abgleich-paket-19.md`: Restklassenrechnung und der Zusatzhinweis zum Vergleich der Schranken nachgerechnet.
+- **Berichtigt** in `erkundung/stufe14-vorbereitung.md` §1: Vergleich der Steigung mit Yang + 1 für die rationalen und die aufgerundeten Schranken getrennt.
+- **Entscheidung von Justus:** Der Auftrag zur Wegekarte geht erst nach dem laufenden Gemini-Deep-Research-Bericht an ChatGPT.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

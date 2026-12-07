@@ -18,7 +18,7 @@ theorem rank_three_two_yang_plus_one (K : Type u) [Field K] (m : ℕ) (hm : 12 �
 
 Namensraum `MatMulRank`, Aussagen-Datei nach dem Muster von `lean/MatMulRank/Challenge328.lean`, eine Comparator-Konfiguration mit beiden Namen in `theorem_names` (zulässig nach `palomar/ANFORDERUNGEN.md`, Abschnitt zu `comparator.json`).
 
-**hergeleitet (Prosa)** — Warum das Bündel trägt: Die Steigung 1647/340 ist erst ab m ≥ 32 stärker als Yang + 1; zwischen 12 und 31 ist Yang + 1 die bessere Schranke. Die registrierten Einträge B-036 (m ≡ 2 mod 5) und B-037 (m ≡ 3 mod 5) sind Spezialfälle von Yang + 1: Für m = 5k + 2 ist 24m + 7 ≤ 5R gleichwertig zu 24k + 11 ≤ R, für m = 5k + 3 zu 24k + 16 ≤ R.
+**hergeleitet (Prosa)** — Warum das Bündel trägt: Die rationalen Schranken 1647m/340 und (24m + 7)/5 kreuzen sich zwischen 31 und 32. Für die ganzzahligen Schranken an R ist die Steigung ab m ≥ 32 mindestens so stark wie Yang + 1 und Yang + 1 für 12 ≤ m ≤ 31 mindestens so stark; nach dem Aufrunden gibt es auf beiden Seiten Gleichstände (etwa m = 33, beide 160). Berichtigt nach dem Hinweis in `steigung-150-31/quadratisch/chatgpt-abgleich-paket-19.md`. Die registrierten Einträge B-036 (m ≡ 2 mod 5) und B-037 (m ≡ 3 mod 5) sind Spezialfälle von Yang + 1: Für m = 5k + 2 ist 24m + 7 ≤ 5R gleichwertig zu 24k + 11 ≤ R, für m = 5k + 3 zu 24k + 16 ≤ R.
 
 ## 2. Abdeckung von Yang + 1 für m ≥ 12 (alle über jedem Körper)
 
