@@ -3579,3 +3579,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertfünfundsechzigster Teil: Lesenotiz zum Lean-Bündel, Auftrag zum Aussagen-Abgleich
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/steigung-150-31/quadratisch/pruefung-paket-19.md` zu Paket 19 (PR #620, Claude Code): Aussagen in Challenge und Solution, Definitionsblock, Satzköpfe der Bausteine und die Fallunterscheidung nach m mod 5 nachgesehen. Die 17 Kettendateien sind blobgleich mit den Dateien unter `lean/YangBounds/` auf `stufe13`. Kein eigener Lean-Lauf.
+- **Auftrag** `erkundung/steigung-150-31/auftrag-chatgpt-abgleich-paket-19.md`: ChatGPT gleicht die beiden Aussagen und die Fallunterscheidung ab, nach dem Merge von PR #620.
+- Übergabe nachgeführt, dabei die Nummer des nächsten LOG-Teils berichtigt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
