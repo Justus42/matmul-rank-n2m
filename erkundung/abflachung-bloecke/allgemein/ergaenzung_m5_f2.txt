@@ -1,0 +1,17 @@
+=== VOLLSTAENDIGE ENUMERATION m=5, F_2, Delta_A=1, ell=7 (req=17) ===
+Exakte Bahnen: 240; neue Rang-2-B-Anker: 0; Bahnen mit Rang-1-B-Anker: 60
+Kerne gesamt: 354240
+Profile (Anzahl Rang-1-B, Kernspur q^T p): {(2, 0): 354240}
+dim_col Histogramm: {8: 7920, 9: 14400, 10: 55440, 11: 34560, 12: 86400, 14: 155520}
+dim_adm Histogramm: {7: 5760, 8: 38160, 9: 8640, 10: 25200, 11: 34560, 12: 86400, 14: 155520}
+MAX dim_adm = 14 / req = 17
+Detail (dim_R0, dim_col, dim_adm, has_q_col, has_q_adm): Kerne:
+  (3, 9, 7, True, True): 5760
+  (4, 8, 8, False, False): 7920
+  (4, 9, 9, True, True): 8640
+  (4, 10, 8, True, False): 30240
+  (5, 10, 10, False, False): 25200
+  (5, 11, 11, True, True): 34560
+  (6, 12, 12, False, False): 86400
+  (7, 14, 14, False, False): 155520
+Laufzeit: 546.83 s
