@@ -1,0 +1,6 @@
+{
+  "challenge_module": "MatMulRank.ChallengeBundle",
+  "solution_module": "MatMulRank.SolutionBundle",
+  "theorem_names": ["MatMulRank.rank_three_two_yang_plus_one", "MatMulRank.rank_three_two_slope_1647_340"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
