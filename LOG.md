@@ -4007,3 +4007,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertvierundneunzigster Teil: Messung des Diagonalkerns, Zwischenstand Kompression
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Stufe 14 auf `main`:** Pull Request 676 ist gemergt, Merge-Commit `bc7d252`, Merge-Commit-Verfahren. Auf `bc7d252` sind grün: Lean-Bau (Lauf 516), Comparator (Lauf 99) und Zweitlauf B-016 (Lauf 30). Der Zweitlauf mit lean4checker (Lauf 149) lief bei Ablage noch.
+- **Lesenotiz** `erkundung/char2-allgemein/pruefung-antigravity-diagonalkern-messung.md` zum Bericht von Antigravity (Pull Request 681):
+  - Für δ_T > 2v + h* liegt eine Nullmessung vor.
+  - Neu ist die Familie `AltS(a, b)` mit geschlossener Form δ_T = 3t, N = v. Daraus folgt δ_T > N ab m = 1605, dort aber ungerechnet.
+  - Blöcke 1 und 3 sind nachgerechnet.
+  - Den Zusatzfall `AltS(1,1)` habe ich selbst gerechnet, als ersten Fall mit b > 0: Brent erfüllt, Werte wie vorhergesagt.
+  - Kein Widerspruch zur RET-Zeile.
+- **Abgelegt** `erkundung/chatgpt-ergaenzung-kompression.md`, Zwischenbericht von ChatGPT. Der Chat hing danach. Lesenotiz `erkundung/pruefung-chatgpt-ergaenzung-kompression.md`:
+  - Das Anhangskript ist zeichengleich nachgerechnet.
+  - Der früher gemeldete Abbau 40 → 35 ist nicht reproduziert.
+  - Im Koordinatenraum bringt das Zusammenlegen nichts.
+  - Der Projektortest ist nicht ausgewertet.
+- **Auftrag** `erkundung/auftrag-claudecode-zusammenlegen-ergaenzung.md` an Claude Code, mit dem Rest aus A1/A3 und B5.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
