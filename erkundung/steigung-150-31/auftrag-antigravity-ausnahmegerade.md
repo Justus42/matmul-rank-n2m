@@ -13,13 +13,19 @@ Ergebnisdatei `erkundung/steigung-150-31/quadratisch/antigravity-ausnahmegerade.
 - Im FP5-Grad 1 sind dafür mindestens sechs Ω-Fasern im Ausnahmeblock nötig.
 - Im Grad 0 mit genau drei Ω-Fasern braucht es mindestens vier Y-Fasern auf derselben Geraden.
 
+**übernommen (Quelle)** — Nachtrag aus `quadratisch/chatgpt-atomtest-iteration.md`:
+- **FP5-Grad 1 ist über jedem Körper ausgeschlossen (IT4).** Nicht mehr suchen.
+- **Grad 0 (IT7):** Die Rohmatrizen auf dem Träger von L, also Ausnahmeblock und Y-Fasern der Geraden, müssen den ganzen vierdimensionalen Raum der Matrizen mit beiden Spalten in der festen linken Ebene aufspannen.
+- **Grad 0 mit drei einfachen Ω-Fasern (IT14):** Die Y-Fasern in der Ebene V₀ auf der Geraden brauchen zusammen mindestens fünf Kopplungsdimensionen. Drei einfache Ω- und genau vier einfache Y-Fasern gehen nicht.
+
 **übernommen (Quelle)** — Deine Kurzverfahren-Suche (`quadratisch/antigravity-kurzverfahren-tlambda.md`) fand in diesem Profil nur Charakteristik-2-Verfahren mit t_λ = 0. Keine Wanderung bei ungerader Charakteristik verließ die Startlänge. Solche langen Geraden hat bisher keine Suche gezielt erzeugt.
 
 ## Ziel
 
 1. **Gezielte Konstruktion:**
    - Baue Verfahren in genau diesem Profil (d = d_Ω = 1, g = d_Y = 0) mit einer Ausnahmegerade, die viele Fasern trägt.
-   - Zuerst Grad 0 mit drei Ω-Fasern und vier oder mehr Y-Fasern auf der Geraden. Dann Grad 1 mit sechs oder mehr Ω-Fasern im Ausnahmeblock.
+   - Nur Grad 0. Zuerst drei einfache Ω-Fasern mit fünf oder mehr Y-Fasern in V₀ auf der Geraden. Dann Ausnahmeblöcke mit mehr als drei Ω-Fasern oder mehrfach besetzten Ω-Fasern.
+   - Prüfe vor jeder teuren Rechnung die notwendigen Bedingungen: Rohspann vier (IT7), Rang 7 in (AT), bei drei einfachen Ω-Fasern die Summe der Kopplungsränge (IT14).
    - Länge zunächst egal; als Ziel r möglichst nahe an 5m.
    - Ansätze: Blöcke mit vielen kollinearen a-Punkten von Hand setzen, dann mit Flips oder lokaler Suche zu einem vollständigen Verfahren ergänzen. Oder bestehende Verfahren so umbauen, dass Y-Fasern auf die Gerade wandern.
 2. **Prüfung jedes Kandidaten:**
@@ -36,6 +42,7 @@ Ergebnisdatei `erkundung/steigung-150-31/quadratisch/antigravity-ausnahmegerade.
 
 - `CLAUDE.md`, `versuche/README.md`, `versuche/V-R9-relativer-rangverlust.md`
 - `erkundung/steigung-150-31/quadratisch/chatgpt-atomtest-rangschranke.md` §0, §2, §3, §4, §6
+- `erkundung/steigung-150-31/quadratisch/chatgpt-atomtest-iteration.md` §0 bis §4, §6
 - `erkundung/steigung-150-31/quadratisch/antigravity-kurzverfahren-tlambda.md` mit den Skripten `antigravity-kurzverfahren-*.py` und `antigravity-empirie-*.py`
 - `erkundung/steigung-150-31/quadratisch/chatgpt-8-rangschranke.md` B.4, B.4.1 (FP3 bis FP5)
 - `erkundung/steigung-150-31/quadratisch/antigravity-rangschranke.md` §3, §5
