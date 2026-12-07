@@ -4083,3 +4083,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertneunundneunzigster Teil: Astra zur Kappe im Diagonalkern, strategische Einschätzung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Neue Aufträge** an Fable (Claude Code) und an Astra zur Kappe im Diagonalkern (Pull Request 690). Die Batch-Kennung steht in der Übergabe (Pull Request 691). Die Astra-Anfrage hat Justus freigegeben.
+- **Abgelegt** `erkundung/char2-allgemein/openrouter/astra-zweiv.md` mit Lesenotiz `pruefung-astra-zweiv.md`.
+  - Die Kappe ist nicht hergeleitet. Astra gibt eine genaue Restbilanz über zwei Scherwerte.
+  - Neu und nachgerechnet: Im GA-Modell genügt für 606/125 schon δ_T ≤ (9/2)v + h*. Der LP-Lauf gibt 606/125 für 2, 3, 4 und 9/2 vor v, erst bei 5 fällt der Wert.
+- **Abgelegt** `erkundung/radar/chatgpt-strategie-2026-12-07.md`, eine strategische Einschätzung von ChatGPT, von Justus weitergegeben.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Astra, 0,51 US-$).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
