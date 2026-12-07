@@ -44,6 +44,15 @@
 # which lists the declarations of YangBounds and MatMulRank the final theorem depends on
 # (source of lean/prosa/s13_abhaengigkeiten.md); its output is kept as a run artifact.
 #
+# S14-R3-A: the same for the two final theorems of stage 14 (Yang + 1 for m >= 12 and the slope
+# 1647/340 for <3,2,m>): `#print axioms` for MatMulRank.rank_three_two_yang_plus_one and
+# MatMulRank.rank_three_two_slope_1647_340 from MatMulRank.SolutionBundle and for the project
+# theorems behind them (MatMulRank.yang_plus_one_from_twelve, YangBounds.lower_bound_slope_1647_340),
+# and `leanchecker --fresh` on MatMulRank.SolutionBundle. A further step runs
+# .github/scripts/s14_dependencies.lean, which lists the declarations of YangBounds and
+# MatMulRank each of the two final theorems depends on (source of
+# lean/prosa/s14_abhaengigkeiten.md); its output is kept as a run artifact.
+#
 # Nothing under lean/ is changed. The existing workflows lean-project.yml and
 # lean-build.yml and their script are not used or touched.
 
@@ -60,11 +69,13 @@ on:
     paths:
       - ".github/workflows/zweitlauf.yml"
       - ".github/scripts/s13_dependencies.lean"
+      - ".github/scripts/s14_dependencies.lean"
   push:
     branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14]
     paths:
       - ".github/workflows/zweitlauf.yml"
       - ".github/scripts/s13_dependencies.lean"
+      - ".github/scripts/s14_dependencies.lean"
       - "lean/**"
 
 permissions:
@@ -83,6 +94,7 @@ env:
   THEOREMS_FAM3: MatMulRank.lower_bound_family3 YangBounds.Fam3.lower_bound_family3 YangBounds.Fam3.no_algorithm_family3
   THEOREMS_328: MatMulRank.rank_three_two_eight_eq_40 YangBounds.R328.rank_eq_40 YangBounds.R328.lower_bound_328 YangBounds.Upper3x2x8.rank_three_two_eight_le_40
   THEOREMS_SLOPE: MatMulRank.rank_three_two_slope_402_83 YangBounds.lower_bound_slope_402_83
+  THEOREMS_S14: MatMulRank.rank_three_two_yang_plus_one MatMulRank.rank_three_two_slope_1647_340 MatMulRank.yang_plus_one_from_twelve YangBounds.lower_bound_slope_1647_340
 
 jobs:
   zweitlauf:
@@ -204,7 +216,7 @@ jobs:
           echo "L4C-SUMMARY|checked=$((ok+bad))|ok=$ok|failed=$bad" > "$RUNNER_TEMP/l4c_summary.txt"
           [ $bad -eq 0 ]
 
-      - name: "#print axioms for the final theorems (4x2x4, 3x2x7, the families, 3x2x8 and the slope 402/83)"
+      - name: "#print axioms for the final theorems (4x2x4, 3x2x7, the families, 3x2x8, the slope 402/83 and stage 14)"
         if: always()
         working-directory: target/lean
         run: |
@@ -217,7 +229,8 @@ jobs:
             printf 'import YangBounds.Fam3Endsatz\nimport MatMulRank.SolutionFamily3\n'
             printf 'import YangBounds.Upper3x2x8\nimport YangBounds.R328Endsatz\nimport MatMulRank.Solution328\n'
             printf 'import YangBounds.SlopeKappa\nimport MatMulRank.SolutionSlope40283\n'
-            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327 $THEOREMS_FAM $THEOREMS_FAM3 $THEOREMS_328 $THEOREMS_SLOPE; do
+            printf 'import YangBounds.SlopePairSpace\nimport MatMulRank.YangPlusOneBundle\nimport MatMulRank.SolutionBundle\n'
+            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327 $THEOREMS_FAM $THEOREMS_FAM3 $THEOREMS_328 $THEOREMS_SLOPE $THEOREMS_S14; do
               printf '#check @%s\n#print axioms %s\n' "$t" "$t"
             done
           } > "$f"
@@ -249,6 +262,32 @@ jobs:
         with:
           name: s13-dependencies
           path: ${{ runner.temp }}/deps/
+          if-no-files-found: warn
+
+      - name: Dependency list of the two stage 14 final theorems (S14-R3-A)
+        if: always()
+        working-directory: target/lean
+        run: |
+          set -euo pipefail
+          prog=../.github/scripts/s14_dependencies.lean
+          echo "program: .github/scripts/s14_dependencies.lean sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
+          mkdir -p "$RUNNER_TEMP/deps14"
+          cp "$prog" "$RUNNER_TEMP/deps14/s14_dependencies.lean"
+          {
+            echo "CHECKED COMMIT: $TARGET_SHA"
+            echo "program sha256: $(sha256sum "$prog" | cut -d' ' -f1)"
+            lake env lean "$prog"
+          } 2>&1 | tee "$RUNNER_TEMP/deps14/s14_dependencies.txt"
+          grep -q '^DEPS-ALL-END$' "$RUNNER_TEMP/deps14/s14_dependencies.txt"
+          git status --porcelain
+          git diff --exit-code
+
+      - name: Keep the stage 14 dependency list as artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: s14-dependencies
+          path: ${{ runner.temp }}/deps14/
           if-no-files-found: warn
 
       - name: leanchecker --fresh on the final theorem's module (at most 30 minutes)
@@ -327,6 +366,19 @@ jobs:
           rc=$?
           echo "L4C-FRESH|MatMulRank.SolutionSlope40283|exit=$rc"
           echo "L4C-FRESH|MatMulRank.SolutionSlope40283|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
+          exit $rc
+
+      - name: leanchecker --fresh on the module of the stage 14 Solution (at most 30 minutes)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 30
+        working-directory: target/lean
+        run: |
+          set -uo pipefail
+          lake env "$L4C_BIN" --fresh MatMulRank.SolutionBundle
+          rc=$?
+          echo "L4C-FRESH|MatMulRank.SolutionBundle|exit=$rc"
+          echo "L4C-FRESH|MatMulRank.SolutionBundle|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
           exit $rc
 
       - name: Job summary
