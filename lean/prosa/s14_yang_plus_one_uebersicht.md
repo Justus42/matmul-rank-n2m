@@ -101,7 +101,7 @@ Schreibe m = 5k + 3 mit k = m / 5. Aus m ≥ 12 folgt 5k ≥ 9, also k ≥ 2 (k 
 
   24k + 16 ≤ R, also 5R ≥ 120k + 80.
 
-Andererseits ist 24m + 7 = 24(5k + 3) + 7 = 120k + 79 = 5(24k + 16) − 1. Also 24m + 7 ≤ 5R − 1 < 5R. In dieser Restklasse ist B-037 um eins stärker als die Aussage. Lean schließt mit `omega` aus `hB := lower_bound_family3 K k (by omega)`.
+Andererseits ist 24m + 7 = 24(5k + 3) + 7 = 120k + 79 = 5(24k + 16) − 1. Also 24m + 7 ≤ 5R − 1 < 5R. Für ganzzahliges R sind 5R ≥ 120k + 79 und 5R ≥ 120k + 80 gleichwertig, denn 5R ist durch 5 teilbar und 120k + 79 nicht. In dieser Restklasse ist die Aussage also gleichwertig zu B-037. Lean schließt mit `omega` aus `hB := lower_bound_family3 K k (by omega)`.
 
 ### 2.4 Restklasse 4
 
