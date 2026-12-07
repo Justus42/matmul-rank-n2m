@@ -49,7 +49,7 @@ Lies gründlich. Was du nur überflogen hast, sag ausdrücklich.
 - `erkundung/s7-einschaetzung.md`, `erkundung/s10-einschaetzung.md`
 - `erkundung/steigung-150-31/quadratisch/chatgpt-grenzanalyse-steigung.md` (ganz, mit Anhängen)
 - `erkundung/steigung-150-31/quadratisch/chatgpt-ecke-deltaA-vier.md`
-- `erkundung/steigung-150-31/quadratisch/chatgpt-8-rangschranke.md`, `antigravity-rangschranke.md`, `antigravity-empirie-rangschranke.md`, `fable-rangschranke.md`, `gemini-5-kronecker.md`
+- `erkundung/steigung-150-31/quadratisch/chatgpt-8-rangschranke.md`, `antigravity-rangschranke.md`, `antigravity-empirie-rangschranke.md`, `antigravity-kurzverfahren-tlambda.md`, `fable-rangschranke.md`, `gemini-5-kronecker.md`
 - `erkundung/steigung-bauplan/bauplan.md`
 - `erkundung/char2-allgemein/bestandsaufnahme.md`; `erkundung/char2-allgemein/chatgpt-restprofile-9-11.md` §0
 - `erkundung/abflachung-bloecke/antwort.md`, `erkundung/abflachung-bloecke/allgemein/antwort.md`, `erkundung/abflachung-bloecke/literatur/einordnung.md`
