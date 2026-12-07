@@ -87,14 +87,14 @@ jobs:
           # The manifest must stay untouched (no lake update).
           git diff --exit-code -- lake-manifest.json lakefile.toml lean-toolchain
 
-      - name: Shared definitions of all statement files and Solution are identical (S5-08, S9-04, S11-05, S12-04, S13-R1-A)
+      - name: Shared definitions of all statement files and Solution are identical (S5-08, S9-04, S11-05, S12-04, S13-R1-A, S14-R1-A)
         run: |
           set -euo pipefail
           block() { sed -n '/^-- BEGIN SHARED DEFINITIONS/,/^-- END SHARED DEFINITIONS/p' "$1"; }
           hdr() { sed -n '1,/^@\[expose\] public section/p' "$1"; }
           ref=MatMulRank/Definitions.lean
           fail=0
-          for f in "$ref" MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean MatMulRank/Challenge328.lean MatMulRank/ChallengeSlope40283.lean; do
+          for f in "$ref" MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean MatMulRank/Challenge328.lean MatMulRank/ChallengeSlope40283.lean MatMulRank/ChallengeBundle.lean; do
             nb="$(grep -c '^-- BEGIN SHARED DEFINITIONS' "$f" || true)"
             ne="$(grep -c '^-- END SHARED DEFINITIONS' "$f" || true)"
             if [ "$nb" != 1 ] || [ "$ne" != 1 ]; then
@@ -102,7 +102,7 @@ jobs:
               fail=1
             fi
           done
-          for f in MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean MatMulRank/Challenge328.lean MatMulRank/ChallengeSlope40283.lean; do
+          for f in MatMulRank/Challenge.lean MatMulRank/Challenge327.lean MatMulRank/ChallengeFamily.lean MatMulRank/ChallengeFamily3.lean MatMulRank/Challenge328.lean MatMulRank/ChallengeSlope40283.lean MatMulRank/ChallengeBundle.lean; do
             echo "== checking $f against $ref"
             if [ -z "$(block "$f")" ]; then
               echo "::error file=lean/$f::shared definitions block not found"
@@ -122,7 +122,7 @@ jobs:
             fi
           done
           [ "$fail" = 0 ]
-          echo "shared definitions and imports identical in all six statement files"
+          echo "shared definitions and imports identical in all seven statement files"
 
       - name: The 19 files of stage 13 are identical to their sources under erkundung/ (S13-R1-A)
         run: |
@@ -174,6 +174,53 @@ jobs:
             echo "- stage 13: all 19 ported files identical to their sources under erkundung/" >> "$GITHUB_STEP_SUMMARY"
           else
             echo "- stage 13: at least one ported file differs from its source (see log)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          [ "$fail" = 0 ]
+
+      - name: The 13 files of stage 14 are identical to their sources under erkundung/ (S14-R1-A)
+        run: |
+          set -euo pipefail
+          fail=0
+          n=0
+          while read -r src dst; do
+            n=$((n+1))
+            if [ ! -f "../erkundung/$src" ]; then
+              echo "::error file=erkundung/$src::source file missing"; fail=1; continue
+            fi
+            if [ ! -f "$dst" ]; then
+              echo "::error file=lean/$dst::ported file missing"; fail=1; continue
+            fi
+            hs="$(sha256sum < "../erkundung/$src" | cut -d' ' -f1)"
+            hd="$(sha256sum < "$dst" | cut -d' ' -f1)"
+            if cmp -s "../erkundung/$src" "$dst"; then
+              echo "PORT-COMPARE-S14|lean/$dst|erkundung/$src|$hd|IDENTICAL"
+            else
+              echo "PORT-COMPARE-S14|lean/$dst|erkundung/$src|$hd != $hs|DIFFERS"
+              echo "::error file=lean/$dst::differs from erkundung/$src"
+              diff "../erkundung/$src" "$dst" || true
+              fail=1
+            fi
+          done <<'EOF'
+          steigung-150-31/lean/paket-12/YangPlusOneAnyChar.lean YangBounds/YangPlusOneAnyChar.lean
+          steigung-150-31/lean/paket-15/SlopeFifteen.lean YangBounds/SlopeFifteen.lean
+          steigung-150-31/lean/paket-16/SlopeSixteen.lean YangBounds/SlopeSixteen.lean
+          steigung-150-31/lean/paket-16/SlopeSixteenCharTwo.lean YangBounds/SlopeSixteenCharTwo.lean
+          steigung-150-31/lean/paket-16/SlopeSixteenCharTwoClose.lean YangBounds/SlopeSixteenCharTwoClose.lean
+          steigung-150-31/lean/paket-16/SlopeSixteenCharTwoWzero.lean YangBounds/SlopeSixteenCharTwoWzero.lean
+          steigung-150-31/lean/paket-16/SlopeSixteenCharTwoYline.lean YangBounds/SlopeSixteenCharTwoYline.lean
+          steigung-150-31/lean/paket-16/SlopeSixteenCharTwoWzeroR1.lean YangBounds/SlopeSixteenCharTwoWzeroR1.lean
+          steigung-150-31/lean/paket-18/SlopePairSpace.lean YangBounds/SlopePairSpace.lean
+          steigung-150-31/lean/paket-19/YangPlusOneBundle.lean MatMulRank/YangPlusOneBundle.lean
+          steigung-150-31/lean/paket-19/ChallengeBundle.lean MatMulRank/ChallengeBundle.lean
+          steigung-150-31/lean/paket-19/SolutionBundle.lean MatMulRank/SolutionBundle.lean
+          steigung-150-31/lean/paket-19/comparatorBundle.json comparatorBundle.json
+          EOF
+          echo "compared $n files"
+          [ "$n" = 13 ] || { echo "::error::expected 13 pairs, found $n"; fail=1; }
+          if [ "$fail" = 0 ]; then
+            echo "- stage 14: all 13 ported files identical to their sources under erkundung/" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "- stage 14: at least one ported file differs from its source (see log)" >> "$GITHUB_STEP_SUMMARY"
           fi
           [ "$fail" = 0 ]
 
