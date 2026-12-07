@@ -3958,3 +3958,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertneunzigster Teil: Opus-Gegenlesung des Diagonalkerns und zwei Folgeaufträge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/char2-allgemein/pruefung-opus-gegenlesung-diagonalkern.md` zur Opus-Gegenlesung aus Pull Request 673. Die Diagonalkern-Zeile trägt. Eine Begründung in DK §1 ist lückenhaft und wird durch K35a über F ersetzt, das damit ausdrücklicher Eingang wird.
+- **Folgeaufträge an ChatGPT:**
+  - `erkundung/char2-allgemein/auftrag-chatgpt-diagonalkern-2.md`;
+  - `erkundung/auftrag-chatgpt-dk-bausteine-ungerade.md`.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
