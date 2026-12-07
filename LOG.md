@@ -3696,3 +3696,32 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Offene Punkte in `STATUS.md`:** Punkt 41 (Freigabe des Merges von `stufe13` nach `main`) ist erledigt: Freigabe erteilt und von Justus mit Pull Request 629 ausgeführt. Punkt 42 (öffentliche Nennung von B-039) ist teilweise erledigt: Die Nennung in der Tabelle von `PROTOKOLL.md` Abschnitt 2 ist mit Version 0.16 freigegeben. `README.md` und `ergebnisse/` bleiben unverändert, keine Einreichung bei einem Register; was darüber hinausgeht, entscheidet Justus.
 - Verbrauch: 1 Thread (Logbuch- und Vorbereitungsthread der Stufe 14), 0 Subagenten, 0 Fremdmodell-Anfragen.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `erkundung/`, `ergebnisse/` und `lit/`, `README.md`, `pruefvermerke/B-039.md`.
+
+## 07.12.2026 · Start der Stufe 14: Sammelzweig, Workflows und Prüfsummen der 13 Quelldateien (Schreibhand, im Auftrag des Orchestrators, in Git nachgesehen)
+
+- **Startnachricht von Justus** am 07.12.2026 um 07:25:49 UTC im Projektchat. Protokoll 0.16 liegt auf `main` (Pull Request 633, Merge `4bc2028`). Der Logbuch- und Vorbereitungsthread hat `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md` und `LOG.md` auf `main` neu gelesen und die Version bestätigt.
+- **Sammelzweig `stufe14`** aus `main` bei `eeaedc2` angelegt (Kopf von `main` nach dem Merge von Pull Request 635 mit den Nachträgen zu 0.16 und B-039). In die Push-Zweige der vier Workflows aufgenommen mit Pull Request 636 (`lean-project.yml`, `zweitlauf.yml`, `zweitlauf-b016.yml`, `comparator.yml`), Merge `ad49144` auf `stufe14`. Nichts sonst geändert: keine Pfadlisten, keine Schritte, keine Datei unter `lean/` oder `erkundung/`. Die Pfadliste von `lean-project.yml` deckt `erkundung/steigung-150-31/lean/**` schon ab. Anpassungen für die Comparator-Konfiguration `lean/comparatorBundle.json`, für `.github/scripts/lean_report.py` und für die Probe über `ZMod 2` und `ZMod 3` gehören zum Portierungsauftrag; der Auftrag nennt sie ausdrücklich.
+- **Prüfsummen der 13 Quelldateien** (Protokoll Abschnitt 3, Stufe 14). Vergleich zwischen dem Ausgangsstand `main` bei `a8c9f1e` und dem Stand beim Anlegen des Sammelzweigs (`origin/stufe14` bei `ad49144`, gleich `main` bei `eeaedc2`). Alle Pfade unter `erkundung/steigung-150-31/lean/`:
+
+| Quelldatei | SHA-256 | Zeilen | Vergleich mit `a8c9f1e` |
+|---|---|---|---|
+| `paket-12/YangPlusOneAnyChar.lean` | `dae808d31f891fba2378f20a3d4fe271876c217cec49811c6eb4ec511ea9e88d` | 104 | gleich |
+| `paket-15/SlopeFifteen.lean` | `4f0df89fe52e293b6d47954835be58da75881d2e56a2efae34e18ca34b49421b` | 1520 | gleich |
+| `paket-16/SlopeSixteen.lean` | `938d3004289e91b06d812da8236bbb65033e4a48035a030f8d070d2126cc5c73` | 3764 | gleich |
+| `paket-16/SlopeSixteenCharTwo.lean` | `3681b3b14f67da837154cd27f5ab86a30a8cb5b7d8ff69117364498c9717d62c` | 2254 | gleich |
+| `paket-16/SlopeSixteenCharTwoClose.lean` | `06bfe1d32303a880df0b5e94626367e2c782f35252d44a5b852a2344c3fcf6f7` | 1231 | gleich |
+| `paket-16/SlopeSixteenCharTwoWzero.lean` | `92fe929ab9bb9ce8415ec3473e091eae0c675e554b5793f2f91d861c7ffedcbb` | 563 | gleich |
+| `paket-16/SlopeSixteenCharTwoYline.lean` | `fc2c1e3968f67c5b114f94a9078fa67bccc321402728925a52b62a023530c247` | 659 | gleich |
+| `paket-16/SlopeSixteenCharTwoWzeroR1.lean` | `79557733f5a8631ec6bf19f6ef5184702ac5a9977784b2e1fe291de1c6fcad19` | 1190 | gleich |
+| `paket-18/SlopePairSpace.lean` | `e5c637f5b255fdfac4da793fa62b169a0f0c67ac23d8c8c2589c8313cbc148c4` | 732 | gleich |
+| `paket-19/YangPlusOneBundle.lean` | `3ea96a30ed3b8c584843500386e1914892040a25a2139e5d9156f1890887307b` | 76 | gleich |
+| `paket-19/ChallengeBundle.lean` | `56465c5d7a8b077aa37edcf46316861dcb31265ea163dd38b404f19f9d730f2f` | 110 | gleich |
+| `paket-19/SolutionBundle.lean` | `42d286d3f295baf8fcfd10835c4245a0b64faf3484a8df3ca2b79a2a5ec94cc0` | 47 | gleich |
+| `paket-19/comparatorBundle.json` | `0801ba709b14552e37600df619d7f99f6050b3ec9600f47f15fc2057d3c1b2a2` | 6 | gleich |
+
+- **Ergebnis des Vergleichs:** 13 von 13 Quelldateien sind gleich dem Ausgangsstand `a8c9f1e`. Keine Abweichung, kein Anhalten nach Protokoll Abschnitt 3, Stufe 14.
+- **Rahmen der Stufe, zur Erinnerung an die Aufträge:** `lean/` auf `main` und alle Dateien unter `erkundung/` bleiben unverändert; die 17 Kettendateien aus Stufe 13 und alle übrigen Dateien unter `lean/` bleiben unverändert; die Portierung ist zeichengleich, nichts wird gekürzt, umbenannt oder überarbeitet; Pull Requests, die Dateien unter `lean/` oder Workflows ändern, gehen an `stufe14`; kein Push mit `-f`; Threads vergeben keine eigenen Subagenten (`CLAUDE.md` Regel 14). Nichts unter `erkundung/` gilt als gegeben, auch die Lean-Dateien, die Paketberichte und die Prosa nicht; als gegeben gelten nur die geprüften Sätze des Hauptbaums, hier B-036 und B-037. Ohne Positivliste bleiben die Abgleiche und Gegenlesungen durch ChatGPT und Antigravity, die Lesenotizen `pruefung-*.md`, die Paketberichte, `erkundung/stufe14-vorbereitung.md`, `erkundung/begleitchat-uebergabe.md` und `erkundung/lage-n2m.md`. Runden 1 und 2 enthalten nur die fünf Punkte des Tors. Fremdmodell: höchstens drei Anfragen (eine an GPT 6.2 Astra für die Wegprüfung, bis zu zwei an GPT 6.2 Sol für den Aussagen-Abgleich, die zweite nur bei geänderter Aussagen-Datei). Kein README, keine Ergebnisseite, keine Einreichung. Einen Merge von `stufe14` nach `main` gibt nur Justus frei.
+- **Zum Aussagen-Abgleich** (Vorgabe von Justus in der Startnachricht): Jeder Leser urteilt über beide Sätze je für sich und prüft ausdrücklich, dass in der Aussagen-Datei keine Annahme an die Charakteristik steht. Der Prüfer liest keine Job-Logs. Für die Gültigkeit nach 5.4 gilt die Regel im Stufenabschnitt; der Orchestrator fragt Justus nur, wenn ein Prüfer ein fremdes Urteil zur selben Frage gesehen hat.
+- Verbrauch vor Runde 1: 1 Thread (dieser Logbuch- und Vorbereitungsthread), 0 Subagenten, 0 Fremdmodell-Anfragen. Dauer von der Startnachricht (07:25:49 UTC) bis zu diesem Eintrag aus den Git-Zeitstempeln.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `erkundung/`, `ergebnisse/` und `lit/`, `README.md`.
