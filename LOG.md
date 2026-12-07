@@ -3745,3 +3745,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsechsundsiebzigster Teil: Lesenotiz zum Ergänzungstest, Auftrag zur Ausnahmegerade
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/abflachung-bloecke/allgemein/pruefung-antigravity-ergaenzung.md` zu Antigravitys Bericht (PR #646). Zwei Skripte hat der Chat in Claude Science neu ausgeführt, die Ausgaben sind zeilengleich. Einordnung: Der lineare Ergänzungstest besteht auch dort, wo der exakte Rang bekannt ist und eine Ergänzung ausschließt; als alleiniges Kriterium trägt er nicht.
+- **Auftrag an Antigravity** `erkundung/steigung-150-31/auftrag-antigravity-ausnahmegerade.md`: gezielte Suche nach Verfahren im kleinsten Fall der Rangschranke mit langer Ausnahmegerade.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
