@@ -3632,3 +3632,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Ende der Stufe 13** (Feststellung des Orchestrators): Fertig-Kriterium erfüllt, der Endsatz `MatMulRank.rank_three_two_slope_402_83` ist nach 5.1 geprüft. Wegdatei (`lean/prosa/s13_steigung_weg.md`), Wegprüfung (Prüfer S13-R2-B und GPT 6.2 Astra, keine Stelle, an der ein Schritt nicht folgt) und Abhängigkeitsliste (`lean/prosa/s13_abhaengigkeiten.md`) liegen vor. Keine Abweichung gemeldet, keine Abbruchregel gegriffen (Abbruchregel 3 nach Entscheidung von Justus nicht). Für den Schlussbericht: Die Änderung an `.github/scripts/lean_report.py` in S13-R1-A (PR 574) lag außerhalb des Auftrags (Punkt 39 in `STATUS.md`); der Push mit `-f` dort war ein reiner Fast-Forward. Der Orchestrator hält an.
 - **Verbrauch der Stufe 13:** 3 von 5 Runden; 8 Threads (vor Runde 1: 1, Runde 1: 3, Runde 2: 2, Runde 3: 2), 0 Subagenten der Threads; 2 von 3 Fremdmodell-Anfragen (Sol < 0,01 US-$, Astra 0,14 US-$), die zweite Anfrage an Sol nicht gestellt. Die im Eintrag zu Runde 3 als ungeklärt vermerkte Abweichung (Meldung 9 Threads) ist **geklärt**: Zählfehler des Orchestrators, richtig ist 8. Dauer aus Git und Actions: Startnachricht 06.12.2026, 19:00:31 UTC bis Ende des Zweitlaufs auf `9491c97` (07.12.2026, 01:49:55 UTC), etwa 6 Stunden 49 Minuten; darin Wartezeit auf den Merge von Pull Request 602 durch Justus von der letzten Lieferung der Runde (00:03:37 UTC) bis 00:47:32 UTC, etwa 44 Minuten.
 - Nicht geändert: `lean/` auf `main` (seit `42fbe80` unverändert), alle 19 Quelldateien unter `erkundung/` (Summen bei `origin/main` gleich denen bei `42fbe80`), README, `ergebnisse/`, `PROTOKOLL.md`, `CLAUDE.md`. Kein Merge von `stufe13` nach `main`, keine Einreichung, keine öffentliche Nennung; beides nur nach Freigabe von Justus.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertneunundsechzigster Teil: Deep-Research-Bericht zu Barrieren, Lesenotiz zur Opus-Gegenlesung von A₁₀
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/literatur/gemini-deep-research-barrieren.pdf` (Gemini Deep Research, von Justus übergeben) mit Notiz `erkundung/literatur/gemini-deep-research-barrieren-notiz.md`. Kernbefund: Grenzrang-Decke R̲(⟨3,2,m⟩) ≤ 14m/3 + 4/3 aus R̲(⟨2,3,3⟩) = 14; den Wert hat der Chat bei Conner–Harper–Landsberg nachgesehen, die Herleitung nachgerechnet. Viele Quellen von 2026 nicht nachgeprüft.
+- **Auftrag zur Wegekarte** um den Bericht und eine Prüffrage zur Grenzrang-Decke ergänzt; er kann an ChatGPT gehen.
+- **Lesenotiz** `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a10-z7.md` zu Opus' Gegenlesung des Z7-Kerns (PR #626).
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; eine Websuche.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

@@ -30,7 +30,7 @@ Trenne dabei drei Zielstärken und sage bei jedem Weg, welche er höchstens erre
    - (b) **LP- oder Relaxationsgrenze:** mit den heute bekannten Zeilen nicht mehr, neue Zeilen könnten helfen;
    - (c) **fehlender Fortschritt ohne bekannte Grenze.**
    Was nur Art (b) oder (c) hat, ist kein Ausschlussgrund für Steigung 5.
-3. **Grenzrang.** Welche der Werkzeuge im Repo sind abgeschlossen unter Grenzwerten (gelten also auch für den Grenzrang von ⟨3,2,m⟩), welche nicht? Was ist über den Grenzrang von ⟨3,2,m⟩ oder ⟨n,2,m⟩ bekannt? Liegt er asymptotisch unter 5m, dann deckelt er jede grenzrangfeste Methode; sage, welche Wege das betrifft.
+3. **Grenzrang.** Welche der Werkzeuge im Repo sind abgeschlossen unter Grenzwerten (gelten also auch für den Grenzrang von ⟨3,2,m⟩), welche nicht? Was ist über den Grenzrang von ⟨3,2,m⟩ oder ⟨n,2,m⟩ bekannt? Liegt er asymptotisch unter 5m, dann deckelt er jede grenzrangfeste Methode; sage, welche Wege das betrifft. Der Deep-Research-Bericht (Leseliste) nennt R̲_ℂ(⟨3,2,m⟩) ≤ 14m/3 + 4/3 aus R̲(⟨2,3,3⟩) = 14; prüfe diese Herleitung und ihre Reichweite (über ℂ, über anderen Körpern).
 4. **Ist 5 die richtige Zielgröße?** Was spricht dafür und dagegen, dass R(⟨3,2,m⟩) asymptotisch 5m ist: bekannte Gleichheiten (m = 2, 3, 7, 8 im Repo), Verfahren über anderen Körpern, Ergebnisse von Suchläufen, Vermutungen in der Literatur. Würde ein Verfahren für ⟨3,2,k⟩ mit weniger als 5k Multiplikationen die Steigung 5 für alle m widerlegen? Was wäre nötig, um das auszuschließen?
 5. **Charakteristik.** Welche Wege hängen an 2 ≠ 0, und gibt es Gründe, dass Charakteristik 2 eine andere Steigung hat oder nur andere Beweise braucht?
 6. **Übrig bleibende Wege.** Für jeden Weg, der nicht ausgeschlossen ist:
@@ -57,6 +57,7 @@ Lies gründlich. Was du nur überflogen hast, sag ausdrücklich.
 - `erkundung/radar/radar-2026-12-06.md`, `erkundung/radar/methodentransfer-antigravity.md`
 - `erkundung/literatur/literatur-nachpruefung.md`, `erkundung/literatur/gemini-literatur-32m-notiz.md`, `erkundung/s7-05-literatur.md`, `erkundung/s10-02-literatur.md`, `lit/QUELLEN.md`
 - `versuche/README.md` und alle Dateien `versuche/V-*.md`
+- `erkundung/literatur/gemini-deep-research-barrieren.pdf` (Gemini Deep Research zu Barrieren, Grenzrang und den beiden Blockaden; Quellen von 2026 dort sind nicht nachgeprüft, lies eine im Volltext, bevor du dich auf sie stützt)
 
 Du darfst im Netz nach Literatur suchen, besonders zu Grenzrang, Barrieren für Rangmethoden (Abflachungen, Koszul-Abflachungen, Substitutionsmethode) und zu ⟨n,2,m⟩. Gib jede Quelle mit Autor, Titel, Jahr und Link an und sag, ob du den Volltext oder nur eine Zusammenfassung gelesen hast. Erfinde keine Quellen.
 
