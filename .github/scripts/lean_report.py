@@ -283,6 +283,21 @@ MAIN_THEOREMS += [(label, name) for label, name in [
     ("S13: intermediate statement Yang + 1 for m >= 17 (SlopeTwentyOne.lean)",
      "YangBounds.lower_bound_yang_plus_one_seventeen_all"),
 ] if name not in _main_names]
+# S14-R1-A: stage 14 (protocol 0.16), gate item 1: the project theorem behind the slope
+# 1647/340 (SlopePairSpace.lean) and the bundle theorem Yang + 1 for m >= 12
+# (MatMulRank/YangPlusOneBundle.lean); then the two final theorems with the definitions of the
+# statement file (MatMulRank/SolutionBundle.lean). Intermediate statements get no status.
+_main_names = {name for _, name in MAIN_THEOREMS}
+MAIN_THEOREMS += [(label, name) for label, name in [
+    ("S14: slope 1647 m <= 340 R<3,2,m>, project definitions (SlopePairSpace.lean)",
+     "YangBounds.lower_bound_slope_1647_340"),
+    ("S14: Yang + 1 for m >= 12, bundle theorem (MatMulRank/YangPlusOneBundle.lean)",
+     "MatMulRank.yang_plus_one_from_twelve"),
+    ("S14: final theorem Yang + 1 for m >= 12 with the definitions of the statement file (MatMulRank/SolutionBundle.lean)",
+     "MatMulRank.rank_three_two_yang_plus_one"),
+    ("S14: final theorem 1647 m <= 340 R<3,2,m> with the definitions of the statement file (MatMulRank/SolutionBundle.lean)",
+     "MatMulRank.rank_three_two_slope_1647_340"),
+] if name not in _main_names]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
@@ -311,7 +326,9 @@ CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
                    "MatMulRank/ChallengeFamily.lean", "MatMulRank/ChallengeFamily3.lean",
                    "MatMulRank/Challenge328.lean",
                    # S13-R1-A: the statement file of stage 13, same kind of deliberate hole.
-                   "MatMulRank/ChallengeSlope40283.lean"]
+                   "MatMulRank/ChallengeSlope40283.lean",
+                   # S14-R1-A: the statement file of stage 14, two deliberate holes.
+                   "MatMulRank/ChallengeBundle.lean"]
 # S8-07: the Solution module of the family statement and the check k = 1.
 SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327",
                     "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck",
@@ -321,7 +338,9 @@ SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank
                     # S12-10: the Solution module of the statement <3,2,8>.
                     "MatMulRank.Solution328",
                     # S13-R1-A: the Solution module of the statement of stage 13.
-                    "MatMulRank.SolutionSlope40283"]
+                    "MatMulRank.SolutionSlope40283",
+                    # S14-R1-A: the bundle theorem and the Solution module of stage 14.
+                    "MatMulRank.YangPlusOneBundle", "MatMulRank.SolutionBundle"]
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 
 
