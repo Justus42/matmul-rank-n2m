@@ -3658,3 +3658,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hunderteinundsiebzigster Teil: ChatGPTs Wegekarte zur Steigung fünf
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/chatgpt-wegekarte-steigung-fuenf.md` (ChatGPT, von Justus übergeben) mit Lesenotiz `erkundung/pruefung-chatgpt-wegekarte-steigung-fuenf.md`. Nachgerechnet: Äquivalenz der drei Zielstärken über Subadditivität, Defizit-Identität D = 3(5m − r), Form der Koszul-Schicht bei k₂ = 0, Tabelle der Blockkappen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
