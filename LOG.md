@@ -3762,3 +3762,13 @@ Vier Aufträge, je ein Thread, keiner hängt von einem anderen ab.
 - **Verbrauch Runde 1:** 4 Threads, 0 Subagenten der Threads, 0 Fremdmodell-Anfragen. Dauer aus Git: vom Start-Eintrag (Merge `331e17b`, 07:33:06 UTC) bis zur letzten Lieferung (`8eaf2bf`, 08:09:04 UTC) etwa 36 Minuten, bis zum letzten Merge der Runde (`53a7cb1`, 08:20:54 UTC) etwa 48 Minuten. **Stufe 14 bisher:** 1 von 5 Runden, 5 Threads (vor Runde 1: 1, Runde 1: 4), 0 von 3 Fremdmodell-Anfragen.
 - Kein Statuswechsel. Zwischenaussagen ohne Status.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `lean/` auf `main`, alles unter `erkundung/`, `ergebnisse/`, `README.md`, `pruefvermerke/`.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsechsundsiebzigster Teil: Lesenotiz zum Ergänzungstest, Auftrag zur Ausnahmegerade
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/abflachung-bloecke/allgemein/pruefung-antigravity-ergaenzung.md` zu Antigravitys Bericht (PR #646). Zwei Skripte hat der Chat in Claude Science neu ausgeführt, die Ausgaben sind zeilengleich. Einordnung: Der lineare Ergänzungstest besteht auch dort, wo der exakte Rang bekannt ist und eine Ergänzung ausschließt; als alleiniges Kriterium trägt er nicht.
+- **Auftrag an Antigravity** `erkundung/steigung-150-31/auftrag-antigravity-ausnahmegerade.md`: gezielte Suche nach Verfahren im kleinsten Fall der Rangschranke mit langer Ausnahmegerade.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
