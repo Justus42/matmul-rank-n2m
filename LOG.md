@@ -3643,3 +3643,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; eine Websuche.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsiebzigster Teil: Merge von stufe13 nach main und Läufe auf dem Merge-Commit
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5. Vom Begleitchat in Git und Actions nachgesehen.
+
+- **Merge** von `stufe13` nach `main` durch Justus mit Pull Request 629, Merge-Commit `adff120` (Merge-Commit-Verfahren). `9491c97`, der Commit der Prüfung von B-039, liegt in der Geschichte von `main`. Der Pull Request brachte 35 Dateien unter `lean/` und `.github/`; dort hatte sich `main` seit der Abzweigung bei `c01a840` nicht geändert.
+- **Läufe auf `adff120`**, aus den Job-Logs:
+  - Lean-Bau (Lauf 47754164281): success; „Build completed successfully (5525 jobs).“, „SORRY: 0“ in Log und Quellen; `MatMulRank.rank_three_two_slope_402_83` hängt nur von `propext`, `Classical.choice`, `Quot.sound` ab.
+  - Zweitlauf (Lauf 47754164247): success; „L4C-SUMMARY|checked=132|ok=132|failed=0“.
+  - Comparator (Lauf 47754164229): success; die Paare 444, 327, fam, fam3, 328 und slope je „OK“.
+  - Zweitlauf B-016 (Lauf 47754164160): success.
+- Damit ist Voraussetzung 1 aus `erkundung/stufe14-vorbereitung.md` §4 erfüllt.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
