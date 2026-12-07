@@ -3839,3 +3839,4 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+- Neuer Auftrag an ChatGPT zum globalen Preis der aktiven Blöcke: `erkundung/steigung-150-31/auftrag-chatgpt-globale-kopplung.md`.
