@@ -3983,3 +3983,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertzweiundneunzigster Teil: Rückkehrzeile, DK-Bausteine und Trägertabellen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/char2-allgemein/chatgpt-diagonalkern-2.md` (ChatGPT) mit Lesenotiz.
+  - Neue Zeile in Charakteristik 2 (RET-v). Im LP der Grenzanalyse steigt die Prosa-Steigung über jedem Körper auf 63/13.
+  - Die Hauptschritte hat der Chat nachgelesen, das LP neu ausgeführt, die Ausgabe ist identisch.
+- **Abgelegt** `erkundung/chatgpt-dk-bausteine.md` (ChatGPT) mit Lesenotiz. Kein Steigungsgewinn, neue Bildzählungen. Das LP neu ausgeführt, die Ausgabe ist identisch.
+- **Lesenotiz** `erkundung/pruefung-claudecode-traeger-deltaA0.md` zum Bericht aus Pull Request 677. Drei Vermutungen an 24 Verfahren mit verschwindendem Δ_A. Das Skript neu ausgeführt, die Ausgabe ist zeilengleich.
+- **Neuer Auftrag** `erkundung/char2-allgemein/auftrag-opus-gegenlesung-ret.md` (Opus).
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
