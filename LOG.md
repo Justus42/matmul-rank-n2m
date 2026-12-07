@@ -3859,3 +3859,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertdreiundachtzigster Teil: ChatGPT zum globalen Preis der aktiven Blöcke
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/steigung-150-31/quadratisch/chatgpt-globale-kopplung.md` (ChatGPT, von Justus übergeben) mit Lesenotiz `erkundung/steigung-150-31/quadratisch/pruefung-chatgpt-globale-kopplung.md`.
+  - Urteil offen in beiden Charakteristiken, das Abbruchkriterium des Auftrags ist ausgelöst.
+  - Die Erhaltungsidentität GK1 hat der Chat nachgerechnet.
+  - Beide Skripte in Claude Science neu ausgeführt, die Ausgaben stimmen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
