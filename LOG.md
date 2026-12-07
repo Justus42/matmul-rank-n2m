@@ -3906,3 +3906,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/`, `lit/` und `palomar/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsiebenundachtzigster Teil: ChatGPT zum Kompressionsweg
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/chatgpt-kompression.md` (ChatGPT, von Justus übergeben) mit Lesenotiz `erkundung/pruefung-chatgpt-kompression.md`.
+  - Urteil (c): exaktes Trägerkriterium für Spaltenrestriktionen, kein Mechanismus über 24/5.
+  - Gegenprobe an den HK-Dateien: Verlustfreier Abbau gelingt nur bei m = 6.
+  - Schlupf-Identität und Notwendigkeit des Kriteriums hat der Chat nachgerechnet. Das Suchskript (Node) neu ausgeführt, Ausgabe identisch.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
