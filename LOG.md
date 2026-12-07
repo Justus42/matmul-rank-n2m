@@ -4055,3 +4055,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsiebenundneunzigster Teil: Kappe 2v in Charakteristik 2
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Übergabe:** neue Regel zum Zuschnitt von ChatGPT-Aufträgen (Pull Request 687). Ein Ziel pro Auftrag, höchstens zwei Teilfragen mit Abbruchregel, Rechnungen gehen an Claude Code.
+- **Abgelegt** `erkundung/char2-allgemein/chatgpt-zweiv.md` mit Lesenotiz `pruefung-chatgpt-zweiv.md`. Alle Anhangsrechnungen sind nachgerechnet, die Ausgaben zeichengleich.
+  - δ_T ≤ 2v + h* genügt für 606/125, hergeleitet ist die Kappe aber nicht.
+  - Die neue Zeile SQY bringt mit RET nur 63/13.
+  - CopyY zeigt bei festem Scherwert δ_T > 2v mit lösbarem Brent-Test, generisch dagegen nicht. Ein Beweis muss also die Bewegung in z benutzen.
+- **Folgeauftrag** `erkundung/char2-allgemein/auftrag-chatgpt-zweiv-2.md`: nur die Restlücke dim 𝒟_K ≤ 2v über die Bewegung in z. Es ist der letzte Lauf zu dieser Kappe.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
