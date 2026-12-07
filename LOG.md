@@ -3736,3 +3736,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertfünfundsiebzigster Teil: Lesenotiz zu Fables Koszul-Kette
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/steigung-150-31/quadratisch/pruefung-fable-koszul-kette.md` zu Fables Bericht (PR #643). Das LP-Skript aus dem Anhang hat der Chat in Claude Science neu ausgeführt; die Ausgabe ist zeilengleich. Die Zählung der neuen Turm-Zeile ist nachgelesen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
