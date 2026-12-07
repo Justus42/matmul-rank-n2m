@@ -3678,3 +3678,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertdreiundsiebzigster Teil: ChatGPTs Atomtest der Rangschranke
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/steigung-150-31/quadratisch/chatgpt-atomtest-rangschranke.md` (ChatGPT, von Justus übergeben) mit Lesenotiz `erkundung/steigung-150-31/quadratisch/pruefung-chatgpt-atomtest-rangschranke.md`. Der kleinste Fall bleibt offen; neu ist eine charakteristikfreie notwendige Bedingung an ein Gegenverfahren (Faserzahl auf der Ausnahmegeraden). Den Kernschluss hat der Chat nachgelesen und das Skript des lokalen Testobjekts in Claude Science neu ausgeführt; die Ausgabe stimmt.
+- Übergabe nachgeführt, dabei Protokoll 0.16 vermerkt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
