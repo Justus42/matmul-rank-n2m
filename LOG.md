@@ -3871,3 +3871,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertvierundachtzigster Teil: Aufträge zum Diagonalkern in Charakteristik 2
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **LP der Grenzanalyse** (Anhang A) in Claude Science mit Zusatzzeilen zu δ_T ausgeführt, Modell über jedem Körper.
+  - δ_T ≤ N gibt 63/13.
+  - δ_T ≤ 2v oder δ_T ≤ h* + v gibt 606/125.
+  - δ_T ≤ B gibt nichts.
+- **Neue Aufträge:**
+  - `erkundung/char2-allgemein/auftrag-chatgpt-diagonalkern.md` (ChatGPT);
+  - `erkundung/char2-allgemein/auftrag-antigravity-diagonalkern-messung.md` (Antigravity).
+- **Berichtigung** in der Lesenotiz `erkundung/steigung-150-31/quadratisch/pruefung-chatgpt-globale-kopplung.md`: Die erweiterten LP-Werte gelten nur im reinen Stratum, und e_Ω ≤ EE steht schon im globalen LP.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
