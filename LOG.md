@@ -3725,3 +3725,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch vor Runde 1: 1 Thread (dieser Logbuch- und Vorbereitungsthread), 0 Subagenten, 0 Fremdmodell-Anfragen. Dauer von der Startnachricht (07:25:49 UTC) bis zu diesem Eintrag aus den Git-Zeitstempeln.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `erkundung/`, `ergebnisse/` und `lit/`, `README.md`.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertvierundsiebzigster Teil: Folgeaufträge zum Atomtest
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Auftrag an Opus** `erkundung/steigung-150-31/auftrag-opus-gegenlesung-atomtest.md`: Gegenlesung des Sieben-Faser-Tests aus ChatGPTs Atomtest.
+- **Auftrag an ChatGPT** `erkundung/steigung-150-31/auftrag-chatgpt-atomtest-iteration.md`: Restlücke des Atomtests, Herleitung oder vollständiges Gegenverfahren.
+- **Geplant** nach dem laufenden Auftrag an Antigravity zur Blockroute: gezielte Suche nach Verfahren mit langer Ausnahmegerade. Noch nicht geschrieben.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
