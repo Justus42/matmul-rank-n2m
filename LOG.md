@@ -3755,3 +3755,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsiebenundsiebzigster Teil: ChatGPT zur Restlücke des Atomtests
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/steigung-150-31/quadratisch/chatgpt-atomtest-iteration.md` (ChatGPT, von Justus übergeben) mit Lesenotiz `erkundung/steigung-150-31/quadratisch/pruefung-chatgpt-atomtest-iteration.md`. Eine der beiden Normalformen im kleinsten Fall der Rangschranke ist nach ChatGPT über jedem Körper ausgeschlossen; den Kernschluss hat der Chat nachgelesen und das Skript des lokalen Versuchs in Claude Science neu ausgeführt, die Ausgabe stimmt.
+- **Auftrag an Antigravity zur Ausnahmegerade** an die neuen notwendigen Bedingungen angepasst (vor seinem Start).
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
