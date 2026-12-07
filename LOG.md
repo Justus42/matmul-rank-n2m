@@ -3589,3 +3589,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt, dabei die Nummer des nächsten LOG-Teils berichtigt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsechsundsechzigster Teil: Auftrag zur Wegekarte für Steigung fünf
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Auftrag** `erkundung/auftrag-chatgpt-wegekarte-steigung-fuenf.md`: ChatGPT stellt die bisherigen Wege zusammen und trennt, welche die Steigung 5 nicht erreichen können (Barrieresatz, LP-Grenze, fehlender Fortschritt) und welche übrig bleiben; dazu Grenzrang, Zielgröße und Charakteristik 2.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
