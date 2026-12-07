@@ -3667,3 +3667,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertzweiundsiebzigster Teil: drei Aufträge aus der Wegekarte
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Auftrag an ChatGPT** `erkundung/steigung-150-31/auftrag-chatgpt-atomtest-rangschranke.md`: kleinster Fall der projizierten Rangschranke (9), Herleitung oder vollständiges Gegenverfahren.
+- **Auftrag an Antigravity** `erkundung/abflachung-bloecke/auftrag-antigravity-ergaenzung.md`: Ergänzungstest der Blockroute bei kleinem Abflachungsdefekt, Rechnung und Versuch einer allgemeinen Schranke.
+- **Auftrag an Fable** `erkundung/steigung-150-31/auftrag-fable-koszul-kette.md`: nächste Koszul-Schicht in der Steigungsabrechnung, neue Kettenzeile und exaktes LP.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
