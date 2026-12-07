@@ -3918,3 +3918,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertachtundachtzigster Teil: ChatGPT zum B-Anteil des Diagonalkerns
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/char2-allgemein/chatgpt-diagonalkern.md` (ChatGPT, von Justus übergeben) mit Lesenotiz `erkundung/char2-allgemein/pruefung-chatgpt-diagonalkern.md`.
+- **Inhalt:** neue Zeile in Charakteristik 2 für den Kern des Dreieckszeugen, über einen Hasse-Lift zweiter Ordnung und die Überlappungsdimension ℓ₀. Im LP der Grenzanalyse steigt die Grenze über jedem Körper von 591/122 auf 1347/278.
+- **Nachgerechnet** hat der Chat die Identität für ℓ₀ und die Zusammensetzung der Zeilen. LP-Skript und lokales Modell in Claude Science neu ausgeführt, die Ausgaben sind identisch. Die Herleitung ist nicht gegengelesen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
