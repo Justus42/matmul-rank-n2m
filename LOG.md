@@ -3849,3 +3849,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **S14-R3-A** (Schlusslauf, Probe über `ZMod 2` und `ZMod 3`, Abhängigkeitsliste) läuft noch. Der Orchestrator hat dem Auftrag zusätzlich `.github/scripts/s14_dependencies.lean` und Änderungen an `.github/workflows/zweitlauf.yml` erlaubt.
 - Kein Statuswechsel. Verbrauch, Dauer und Abschluss der Runde 3 folgen mit dem nächsten Eintrag.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `lean/` auf `main`, alles unter `erkundung/`, `ergebnisse/`, `README.md`.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertzweiundachtzigster Teil: Antigravity zur langen Ausnahmegeraden
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Lesenotiz** `erkundung/steigung-150-31/quadratisch/pruefung-antigravity-ausnahmegerade.md` zum Antigravity-Bericht aus PR #663. Nullmessung im Zielprofil, kein Verstoß gegen die Rangschranke. Rechenblock 1 in Claude Science neu ausgeführt, die Ausgabe stimmt.
+- **Auftrag** `erkundung/steigung-150-31/auftrag-chatgpt-globale-kopplung.md` angepasst: Ergebnis der Suche, Überschuss-Weg, Charakteristik 2 gleichrangig mit Verwertung bei 2 = 0.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
