@@ -1,0 +1,36 @@
+=== POSITIVKONTROLLEN: Echte Hopcroft-Kerr-Verfahren (Delta_A = 0 und Delta_A = 1) ===
+Verfahren             m K       Delta ell dim_R0 dim_col dim_adm  req Status
+HK71                  4 F_2         0   4      8      16      16   16     OK
+HK71                  4 F_3         0   4      8      16      16   16     OK
+HK71                  4 F_10007     0   4      8      16      16   16     OK
+HK71-split            4 F_2         1   4      8      17      17   17     OK
+HK71-split            4 F_3         1   4      8      17      17   17     OK
+HK71-split            4 F_10007     1   4      8      17      17   17     OK
+HK71                  5 F_2         0   5     10      20      20   20     OK
+HK71                  5 F_3         0   5     10      20      20   20     OK
+HK71                  5 F_10007     0   5     10      20      20   20     OK
+HK71-split            5 F_2         1   5     10      21      21   21     OK
+HK71-split            5 F_3         1   5     10      21      21   21     OK
+HK71-split            5 F_10007     1   5     10      21      21   21     OK
+HK71                  6 F_2         0   6     12      24      24   24     OK
+HK71                  6 F_3         0   6     12      24      24   24     OK
+HK71                  6 F_10007     0   6     12      24      24   24     OK
+HK71-split            6 F_2         1   6     12      25      25   25     OK
+HK71-split            6 F_3         1   6     12      25      25   25     OK
+HK71-split            6 F_10007     1   6     12      25      25   25     OK
+HK71                  7 F_2         0   7     14      28      28   28     OK
+HK71                  7 F_3         0   7     14      28      28   28     OK
+HK71                  7 F_10007     0   7     14      28      28   28     OK
+HK71-split            7 F_2         1   7     14      29      29   29     OK
+HK71-split            7 F_3         1   7     14      29      29   29     OK
+HK71-split            7 F_10007     1   7     14      29      29   29     OK
+HK71                  8 F_2         0   8     16      32      32   32     OK
+HK71                  8 F_3         0   8     16      32      32   32     OK
+HK71                  8 F_10007     0   8     16      32      32   32     OK
+HK71-split            8 F_2         1   8     16      33      33   33     OK
+HK71-split            8 F_3         1   8     16      33      33   33     OK
+HK71-split            8 F_10007     1   8     16      33      33   33     OK
+
+=== ZUSATZKONTROLLE: Alle 30 exakten dim W_0 = 11 Kerne (m=6, Delta_A=0, ell=6, F_2) ===
+Anzahl Kerne: 30, (dim_R0, dim_col, dim_adm): {(12, 24, 24): 30} (req=24)
+Laufzeit: 11.33 s
