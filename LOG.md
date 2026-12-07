@@ -4028,3 +4028,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertfünfundneunzigster Teil: Zusammenlegen und Ausschlusstest, Auftrag zur Kappe 2v
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Stufe 14 auf `main`:** Auf `bc7d252` ist auch der Zweitlauf mit lean4checker grün (Lauf 149). Damit sind alle vier Läufe grün.
+- **Auftrag** `erkundung/char2-allgemein/auftrag-chatgpt-zweiv.md` (Pull Request 683): Beweisversuch für δ_T ≤ 2v in Charakteristik 2 und LP für schwächere Kappen. Zeitrahmen ist höchstens ein Folgelauf, danach entscheidet Justus über 63/13 in Lean.
+- **Lesenotiz** `erkundung/pruefung-claudecode-zusammenlegen-ergaenzung.md` zum Bericht von Claude Code (Pull Request 684). Ich habe alle drei Modi nachgerechnet, die Ausgaben sind zeilengleich mit dem Bericht.
+  - Der Zeuge für 40 → 35 existiert im Kandidatenraum nicht.
+  - Zusammenlegen bringt für k = 1 und k = 2 nichts über reines Löschen hinaus.
+  - Der Projektortest aus dem Zwischenbericht ist leer. Dazu steht ein Nachtrag in `pruefung-chatgpt-ergaenzung-kompression.md`.
+  - Der iterierte Biorthogonalitätsfilter schließt den F₅-Kern `m=4 alle-rkB2` für Länge 13 aus. Die Positivkontrolle an HK5 besteht.
+  - Vorschlag an Justus: die Kompressionslinie als Versuch ablegen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

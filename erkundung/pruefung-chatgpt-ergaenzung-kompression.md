@@ -22,3 +22,7 @@ Das Anhangskript (Koordinatentest und HK5-Kontrolle) lief aus dem Repo-Wurzelver
 ## Folge
 
 Offen bleiben A1/A3 außerhalb der Koordinatenrestriktionen und B5. Beide gehen als Neuvergabe an Claude Code: `erkundung/auftrag-claudecode-zusammenlegen-ergaenzung.md`.
+
+## Nachtrag (07.12.2026, nach Pull Request 684)
+
+Der Projektortest aus §B ist leer. Der Spann der Produkte ist (Σ E_x) ⊗ (Σ F_y), also liegt vec(P) bei vollen Summenräumen immer in H. Das hat Claude Code gezeigt (`claudecode-zusammenlegen-ergaenzung.md` §6, Lesenotiz `pruefung-claudecode-zusammenlegen-ergaenzung.md`). Punkt 4 oben ist entsprechend zu lesen.
