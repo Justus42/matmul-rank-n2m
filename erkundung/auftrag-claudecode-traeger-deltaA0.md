@@ -49,3 +49,7 @@ Nicht öffnen: Dateien `pruefung-*.md`, `opus-gegenlesung-*.md`, `LOG.md`, `STAT
 - Absätze mit Marke **hergeleitet (Prosa)**, **übernommen (Quelle)** oder **offen**.
 - Skript mit Standardbibliothek oder SymPy, Aufruf `python3 -I -B`, exakte rationale Arithmetik, Rohausgabe unverändert im Anhang.
 - Am Anfang: Zahl der Verfahren mit Δ_A = 0, beste und schlechteste Gruppenrate, die Vermutungen.
+
+## Nachtrag (07.12.2026, Begleitchat)
+
+**übernommen (Quelle)** — ChatGPT meldet für `verfahren/3x2x8-r40-hk71.json` einen Abbau 40 → 35: vier Terme gelöscht, drei Terme mit gemeinsamem erstem Faktor durch zwei ersetzt. Das ist noch nicht im Repo belegt. Falls die Sitzung noch nicht begonnen hat, gilt zusätzlich zu Ziel 2: Gib neben den reinen Löschungen auch den Gewinn durch Zusammenlegen an. Für jede Gruppe mit gemeinsamem Faktor in einem Slot ist das |G| minus der Rang des eingeschränkten Gruppenanteils.

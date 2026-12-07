@@ -3970,3 +3970,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hunderteinundneunzigster Teil: Auftrag zu Kompression mit Zusammenlegen und biorthogonaler Ergänzung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Anlass:** ChatGPT hat nach ungenutztem Potential im Repo gesucht. Gemeldet wurden zwei Dinge:
+  - ein Abbau 40 → 35 im HK-Verfahren m = 8 durch vier Löschungen und Zusammenlegen dreier Terme mit gemeinsamem erstem Faktor (im Repo noch nicht belegt);
+  - der Vorschlag, für den F₅-Kern der Blockroute eine gemeinsame biorthogonale Ergänzung zu entscheiden.
+- **Neuer Auftrag:** `erkundung/auftrag-chatgpt-ergaenzung-kompression.md`.
+- **Nachtrag** in `erkundung/auftrag-claudecode-traeger-deltaA0.md`: zusätzlich den Gewinn durch Zusammenlegen angeben.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
