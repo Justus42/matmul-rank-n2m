@@ -1492,3 +1492,78 @@ Nicht gefunden: keine neue Fassung von 2609.14393 oder 2609.22054; kein neuer Co
 ### Einschränkungen
 
 Keine Vollständigkeit garantiert. ECCC, mathnet.ru, hexagonmath.org und cairn-commons.com nicht gesichtet. Von Zenodo nur Datensätze, die die drei Anfragen liefern; von MathOverflow nur die neuesten Treffer. Palomar nur, was die Schnittstelle zum Stand `revision` 2126 liefert. Die Volltexte von Yang und Tsyganov u. a. wurden in dieser Wache nicht neu gelesen; die Einordnung ihrer Steigung stammt aus den Zusammenfassungen und früheren Einträgen dieser Datei. Die cs.CC-Liste für Montag, 07.12.2026, war zur Zeit der Wache nicht erschienen.
+
+---
+
+## 07.12.2026 (zu Beginn von Stufe 14)
+
+Auftrag S14-R1-D (Rolle Literaturwächter), Runde 1 der Stufe 14, Tor-Punkt 5. Zeiten aus den Git-Zeitstempeln der Commits auf dem Zweig `claude/project-thread-dk8d92` (Ausgangspunkt `331e17b`, Protokoll 0.16). Das wörtliche Suchprotokoll steht in diesem Eintrag. Keine Subagenten, keine Fremdmodell-Anfrage. Nur lesende GET-Abfragen mit curl und git über den Proxy der Umgebung, ohne gesetzten User-Agent (keine geänderte Browser-Kennung, auch nicht bei ECCC oder mathnet.ru). Kein Formular, keine Anmeldung, keine Einreichung, kein Kontakt nach außen.
+
+Stichtag ist der letzte Eintrag dieser Datei (S13-R1-C, 06.12.2026, Abfragen von 19:06 bis 19:13 UTC). Vergleichsstand von dort: arXiv:2609.14393 v3 (12.10.2026), arXiv:2609.22054 v1 (18.09.2026), fallnlove/mm325_proof `759cf4a8`, openai/math `231fff3d`, dronperminov/FastMatrixMultiplication `b9778e84`, wcgbg/tensor-rank-lower-bound `9db3d215`, mkauers/matrix-multiplication `12c26b29`, solven-eu/matmulcatalog `703a136b`, cs.CC-Tagesliste vom 04.12.2026, FMM-Lille Haupttabelle `Last-Modified` 01.12.2026 10:29:32 GMT mit 3487367 Byte, Register Palomar 2202 Einträge, `revision` 2126, neuester Eintrag PALOMAR-2026-12-06-000061 (18:32:57Z).
+
+Zusatzfrage aus Stufe 14 (Protokoll Abschnitt 3, Tor-Punkt 5): Ist für das Format ⟨3,2,m⟩ eine untere Schranke für den Rang bekannt, die für ein m ≥ 12 über ⌈(24m+2)/5⌉ liegt oder deren Steigung in m über 24/5 liegt, und über welchen Körpern? Maßstab für Abbruchregel 3 (Stufe 14): eine fremde Arbeit, die für ⟨3,2,m⟩ selbst 24m + 7 ≤ 5·R für jedes m ≥ 12 über jedem Körper oder eine Steigung von mindestens 1647/340 (≈ 4,8441) über jedem Körper enthält, oder eine Aussage, aus der das für n = 3 folgt; ein Teilfund (einzelne m, bestimmte Körper) ist sofort zu melden. Vorarbeit ohne Status, nur gelesen: `erkundung/literatur/literatur-nachpruefung.md`, `erkundung/literatur/gemini-deep-research-barrieren-notiz.md`, `erkundung/literatur/chatgpt-nazarov-lesung.md` (Anfang). Was dort steht, gilt hier nicht als gegeben; es dient nur als Liste von Stellen, die nachzusehen sind.
+
+### Suchprotokoll
+
+Alle Abfragen am 07.12.2026 ab 07:35 UTC.
+
+**1. arXiv:2609.14393 und arXiv:2609.22054, Versionslisten** (07:35 UTC)
+
+- `curl -s https://arxiv.org/abs/2609.14393` → 200. Submission history: „[v1] Sun, 13 Sep 2026 09:06:39 UTC (5 KB) [v2] Mon, 28 Sep 2026 08:46:13 UTC (7 KB) [v3] Mon, 12 Oct 2026 02:22:15 UTC (9 KB)“. Keine neue Fassung.
+- `curl -s https://arxiv.org/abs/2609.22054` → 200. Submission history: „[v1] Fri, 18 Sep 2026 17:46:25 UTC (8 KB)“. Keine neue Fassung.
+
+**2. cs.CC und arXiv-Suche** (07:35 bis 07:37 UTC)
+
+- `curl -s https://arxiv.org/list/cs.CC/new` → 200, Kopf „Showing new listings for Monday, 7 December 2026“ (New submissions 6, Cross submissions 5, Replacement submissions 7). Alle 18 Titel gelesen:
+  - neu: 2612.06348 (temporale Homomorphismen), 2612.06725 (Raz, „Exponential Lower Bounds for Non-Commutative Circuits“), 2612.07561 (lokal korrigierbare Codes), 2612.07697 (Sparsität von Faktoren), 2612.07749 (Bin Packing), 2612.07975 (Lee, „Optimal Bilinear Complexity for Thin Rectangular Matrix Multiplication“);
+  - Querverweise: 2612.06342, 2612.07293, 2612.07629, 2612.07662, 2612.07873 (Optimierung, Spiele, Packungen, Quanten);
+  - Ersetzungen: 2602.10948, 2612.04069, 2507.03687, 2607.03278, 2609.21567, 2611.13347, 2611.31831 (fachfremd).
+- Zusammenfassungen über `https://export.arxiv.org/api/query?id_list=2612.07975,2612.06725,2612.07697` → 200 gelesen:
+  - 2612.07975 (Keewoo Lee, eingereicht 04.12.2026 18:58:18Z, v1): bilinearer Rang Θ_α(N²) für N×N mal N×⌊N^α⌋ über jedem Körper, für festes 0 ≤ α < 2/(5 log 5). Obere Schranke in der Asymptotik, die untere ist die triviale N². Nichts zu ⟨3,2,m⟩.
+  - 2612.06725 (Raz): nichtkommutative Schaltkreise. Fachfremd.
+  - 2612.07697: Sparsität von Faktoren. Fachfremd.
+- arXiv-API `https://export.arxiv.org/api/query?search_query=<q>&sortBy=<s>&sortOrder=descending&max_results=8` (alle 200):
+
+| q | sortBy | Gesamtzahl | neueste Treffer | Bewertung |
+|---|---|---|---|---|
+| `cat:cs.CC AND abs:"tensor rank"` | submittedDate | 56 | 2611.37796, 2611.36285, 2611.01055, 2609.18722, 2609.14393v3, 2609.06725v2, 2608.16649, 2608.10179 | wie S13-R1-C |
+| `cat:cs.CC AND abs:"matrix multiplication"` | submittedDate | 256 | 2612.03901v2, 2612.02236, 2612.02080, 2611.37796, 2611.36285, 2611.34814, 2611.34664, 2611.09764 | wie S13-R1-C |
+| `cat:cs.CC AND abs:"lower bound" AND abs:"matrix multiplication"` | submittedDate | 91 | 2611.37796, 2611.34814, 2611.06608, 2611.02684, 2610.01639, 2609.06725v2, 2608.19092, 2606.08363 | wie S13-R1-C |
+| `abs:"tensor rank" AND abs:"matrix multiplication"` | submittedDate | 33 | 2611.37796, 2611.36285, 2609.18722, 2609.14393v3, 2609.06725v2, 2607.02241v2, 2605.21738v2, 2604.01386v2 | wie S13-R1-C |
+| `abs:"matrix multiplication" AND abs:rank` | lastUpdatedDate | 330 | 2612.05934, 2602.23105v2, 2612.02236, 2611.31869v2, 2611.37796, 2611.36285, 2611.36027, 2611.34814 | wie S13-R1-C |
+| `ti:"matrix multiplication"` | lastUpdatedDate | 664 | 2612.07975, 2606.04652v2, 2612.05729, 2611.40250, 2611.38484, 2601.07508v3, 2609.39816v2, 2611.31937 | neu: 2612.07975 (s. o.), 2606.04652v2 (Kommunikation im Niedrigbandbreiten-Modell, fachfremd) |
+| `abs:"Hopcroft" AND abs:"Kerr"` | lastUpdatedDate | 3 | 2609.14393v3, 2609.22054, 1209.2184 | wie S13-R1-C |
+| `abs:"bilinear complexity" AND abs:"lower bound"` | lastUpdatedDate | 4 | 2609.06725v2, 2603.07280v11, 2402.04134, 1003.4679 | wie S13-R1-C |
+| `au:Yang AND abs:"tensor rank"` | lastUpdatedDate | 19 | 2609.14393v3, 2609.18722, 2604.18785, 2601.01877, 2502.19578v3, 2411.14676, 2406.19995, 2305.06563v4 | wie S13-R1-C |
+| `abs:"substitution method" AND abs:"matrix multiplication"` | lastUpdatedDate | 5 | 2610.11823v3, 2209.11040, 1705.09652, 1608.07486, 1601.08229 | wie S13-R1-C |
+| `abs:"tensor rank" AND abs:"Lean"` | lastUpdatedDate | 2 | 2609.18722, 2608.16649 | wie S13-R1-C |
+| `ti:"lower bound" AND abs:"matrix multiplication"` | lastUpdatedDate | 58 | 2612.02236, 2611.39095v2, 2611.40250, 2610.24377, 2609.14393v3, 2610.15426, 2610.01639, 2609.38835 | wie S13-R1-C; zu ⟨n,2,m⟩ nur Yang |
+| `abs:"tensor rank" AND abs:"lower bound"` | lastUpdatedDate | 52 | 2509.11834v16, 2612.02956, 2611.37796, 2611.01028v2, 2611.01055, 2609.33025, 2411.11729v5, 2609.06725v2 | wie S13-R1-C |
+| `abs:"bilinear" AND abs:"matrix multiplication" AND abs:"lower bound"` | lastUpdatedDate | 11 | 2611.34814, 2609.06725v2, 2603.07280v11, 2511.17236v2, 2107.09834v4, 1707.04618v2, 2105.08171, 1711.04427v2 | wie S13-R1-C |
+| `abs:"multiplicative complexity" AND abs:"matrix"` | lastUpdatedDate | 16 | 2610.32987, 2607.02241v2, 2603.02398, 2501.08889, 2411.14601, 2401.17968, 2208.01078, 2107.08564 | wie S13-R1-C |
+| `abs:"rectangular matrix multiplication" AND abs:"lower bound"` | lastUpdatedDate | 8 | 2606.04652v2, 2611.37796, 2609.24780, 2003.03019v2, 2307.09258v2, 2209.07016, 1708.05622v2, 1209.2184 | keine Rangschranke für ⟨3,2,m⟩ |
+| `abs:"rank" AND abs:"3 x 2" AND abs:"multiplication"` | lastUpdatedDate | 0 | – | – |
+| `abs:"bilinear rank" AND abs:"lower bound"` | lastUpdatedDate | 1 | 2612.07975 | s. o., nichts zu ⟨3,2,m⟩ |
+| `cat:cs.CC AND submittedDate:[202612041900 TO 202612080000]` (max_results=50) | submittedDate | 0 | – | die Montagsliste oben deckt den Zeitraum ab |
+
+**3. Repos über git (nicht über die REST-API)** (07:37 UTC)
+
+| Befehl `git ls-remote https://github.com/<repo> HEAD` | Ergebnis | gegenüber S13-R1-C |
+|---|---|---|
+| fallnlove/mm325_proof | `759cf4a8524d4212e7832046204c90b9361ba2bb` | unverändert |
+| openai/math | `231fff3d84657fd4e36282e32c099d048bbe6b68` | unverändert |
+| dronperminov/FastMatrixMultiplication | `b9778e84aaeb0e145ad3c873a47235975b3bc52a` | unverändert |
+| wcgbg/tensor-rank-lower-bound | `9db3d215267932ba3e8801a10655a2d538ed13d8` | unverändert |
+| mkauers/matrix-multiplication | `12c26b29a5458e173813911fb4f2c2865fba841e` | unverändert |
+| solven-eu/matmulcatalog | `703a136b2aa1aaeb130e30acad681b3e64af660e` | unverändert |
+
+openai/math: HEAD unverändert, also keine neuen Commits, keine neue Familie in `CONTENTS.md` und kein neues Verzeichnis in `preprints/` seit S13-R1-C (dort: 736 Manuskripte, 376 Familien). fallnlove/mm325_proof: keine neuen Commits.
+
+**4. FMM-Lille** (07:37 UTC)
+
+- `curl -s https://fmm.univ-lille.fr/` → 200, 3487367 Byte, `Last-Modified: Tue, 01 Dec 2026 10:29:32 GMT`, MD5 `9821513288ffbdaba5c34b1ea4eea97e`. Unverändert gegenüber S13-R1-C.
+- Zeile `2x3x7` der Haupttabelle wörtlich (Tags entfernt): „⟨2×3×7:35⟩ 35 42 ⟨2×3×3:15⟩ + ⟨2×3×4:20⟩ .8333333333 2.853661579 C 1“. Unverändert.
+- Alle 30 Einträge der Haupttabelle mit den Kanten 2 und 3 ausgelesen (m bis 32): jeweils genau 5m Produkte, keiner darunter.
+- `curl -s https://fmm.univ-lille.fr/2x3x7.html` → 200, 8754 Byte, `Last-Modified: Fri, 29 May 2026 18:30:16 GMT`, unverändert.
+- `curl -s https://fmm.univ-lille.fr/2x3x8.html` → 200, 4583 Byte, `Last-Modified: Fri, 29 May 2026 18:30:30 GMT`, unverändert.
+- `curl -s https://fmm.univ-lille.fr/2x3x12.html` → 200, 4215 Byte, `Last-Modified: Fri, 29 May 2026 18:30:59 GMT`, unverändert.
