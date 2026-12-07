@@ -4108,3 +4108,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage. Der Fable-Lauf lief in Claude Code ohne Kosten je Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, zweihunderterster Teil: Gegenlesung der Fable-Werkzeuge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Neuer Auftrag** `erkundung/char2-allgemein/auftrag-chatgpt-gegenlesung-fable-zweiv.md` (Pull Request 695).
+- **Abgelegt** `erkundung/char2-allgemein/claude/chatgpt-gegenlesung-fable-zweiv.md` mit Lesenotiz `pruefung-chatgpt-gegenlesung-fable-zweiv.md`.
+  - Die Reduktion FR (S ⇒ 2t ≤ N + 2R), FE und FP unter (G1)/(G2) tragen.
+  - Eine Korrektur: Die feste Fassung bei 0 und ∞ ist für S nur hinreichend.
+  - Offen sind S selbst und die Rahmenfrage zu (G1)/(G2).
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
