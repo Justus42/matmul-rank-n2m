@@ -4044,3 +4044,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsechsundneunzigster Teil: Kompressionslinie abgelegt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Pull Requests 684 und 685 sind gemergt.
+- Auf Beschluss von Justus ist die Kompressionslinie als Versuch abgelegt: `versuche/V-C1-kompression-zusammenlegen.md`. Der Eintrag nennt den Grund des Scheiterns und die nicht abgedeckten Teile.
+- Aktiv bleibt die Kappe δ_T ≤ 2v in Charakteristik 2 (`erkundung/char2-allgemein/auftrag-chatgpt-zweiv.md`).
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
