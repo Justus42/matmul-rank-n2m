@@ -33,6 +33,12 @@ Gegenstand: `chatgpt-globale-kopplung.md` (ChatGPT, Auftrag `../auftrag-chatgpt-
   - Der Hebel für Charakteristik 2 liegt also nicht in der Blockschranke, sondern in den quadratischen Zeilen und im Diagonalkern δ_T.
 - **Bemerkenswert:** Schon ohne (i) gibt die erweiterte Relaxation 1652/341 ≈ 4,8446. Ob die Lesart e_Ω ≤ EE trägt, ist daher eine eigene, kleinere Frage. Sie würde die charakteristikfreie Grenze ganz ohne Blockschranke leicht anheben.
 
+**hergeleitet (Prosa)** — Berichtigung des Chats (07.12.2026, nach der Ablage). Die beiden letzten Punkte der Einordnung oben sind falsch:
+- Das „erweiterte LP“ des Berichts gilt nur für das reine Stratum (g = d_Y = 0). Die Werte 1652/341, 160/33 und 33614/6933 sind deshalb keine globalen Grenzen.
+- e_Ω ≤ EE ist keine offene Lesart. Mit e_Ω = dim(EE|_Ω) folgt es aus der Definition, und die Grenzanalyse führt es als charakteristikfrei (§1.4, „P/alle“). Es steckt schon im globalen LP mit 591/122.
+- Auch GK11 (B + R ≤ ε + σ mit ε ≤ d_Ω + t_λ) ist dort schon enthalten.
+- Global hebt also nur eine Verbesserung von δ_T die Grenze über jedem Körper: δ_T ≤ N gibt 63/13, δ_T ≤ 2v oder δ_T ≤ h* + v gibt 606/125. Nachgerechnet mit dem LP aus Grenzanalyse Anhang A. Dazu ist der Auftrag `../../char2-allgemein/auftrag-chatgpt-diagonalkern.md` geschrieben.
+
 **offen** — Zwei Dinge bleiben offen:
 - Die Herleitung von GK7 im Einzelnen sowie GK9 und GK10 sind nicht gegengelesen.
-- Ob e_Ω ≤ EE aus den bestehenden Paketen folgt, hat ChatGPT selbst als Lesart, nicht als Herleitung ausgewiesen.
+- Ob GK1 und GK8 im globalen LP mit neuen Variablen etwas bewirken, ist nicht gerechnet.
