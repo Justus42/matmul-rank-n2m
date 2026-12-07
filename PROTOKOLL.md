@@ -1,6 +1,6 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 06.12.2026 · Version 0.15 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 07.12.2026 · Version 0.16 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
 
 ---
 
@@ -33,7 +33,7 @@ Stimmen beide überein, ist das Format gelöst. Unsere Ziele sind Formate, bei d
 | 3×2×(5k+2), k ≥ 1 | 24k + 11 | 25k + 10 | untere Schranke: Lean-Satz in diesem Repo (B-036, `MatMulRank.lower_bound_family`), eins über Yang v3 (24k + 10). Obere: Formel von Hopcroft und Kerr (5m), hier nur für k = 1 nachgerechnet. Für k = 1 ist das die Zeile 3×2×7, für k ≥ 2 bleibt eine Lücke von k − 1. Seit Version 0.11 |
 | 3×2×(5k+3), k ≥ 2 | 24k + 16 | 25k + 15 | untere Schranke: Lean-Satz in diesem Repo (B-037, `MatMulRank.lower_bound_family3`), eins über Yang v3 (24k + 15). Obere: Formel von Hopcroft und Kerr (5m), hier nicht nachgerechnet. Es bleibt eine Lücke von k − 1. Seit Version 0.14 |
 | 3×2×8 | 40 | 40 | gelöst: Lean-Satz in diesem Repo (B-038, `MatMulRank.rank_three_two_eight_eq_40`), untere und obere Schranke. Bis Version 0.14: 39 (Yang v3) und 40 (Formel von Hopcroft und Kerr) |
-| 3×2×m, m ≥ 3 | ⌈(24m+2)/5⌉ | 5m | Yang v3 und Formel von Hopcroft und Kerr, beide übernommen; für einzelne m stehen bessere Werte in den Zeilen darüber. Ziel der Stufe 13: 402·m ≤ 83·R_K(⟨3,2,m⟩) für jeden Körper K und jedes m. Das läge für m = 12, 17 bis 19, 22 bis 25 und alle m ≥ 27 über Yangs Schranke (Rechnung eines Chats außerhalb des Projekts). Seit Version 0.15 |
+| 3×2×m, m ≥ 3 | ⌈(24m+2)/5⌉ | 5m | Yang v3 und Formel von Hopcroft und Kerr, beide übernommen; für einzelne m stehen bessere Werte in den Zeilen darüber. Dazu als Lean-Satz in diesem Repo (B-039, `MatMulRank.rank_three_two_slope_402_83`): 402·m ≤ 83·R_K(⟨3,2,m⟩) für jeden Körper K und jedes m. Ziel der Stufe 14: 24m + 7 ≤ 5·R_K(⟨3,2,m⟩) für m ≥ 12 und 1647·m ≤ 340·R_K(⟨3,2,m⟩) für jedes m, beide für jeden Körper K. Seit Version 0.15, geändert mit Version 0.16 |
 | 4×2×4 | 26 | 26 | untere Schranke: Lean-Satz in diesem Repo (B-016), obere: Hopcroft-Kerr, hier nachgeprüft (B-010). Bis Version 0.4.1: 25 nach Yang v3 |
 | 4×2×5 | 31 | 32 | Yang v3; Quelle des 32er-Verfahrens in Stufe 0 nachtragen (Hopcroft-Kerr-Formel ergäbe 33) |
 
@@ -57,7 +57,7 @@ Alle Zahlen dieser Tabelle gelten als **ungeprüft übernommen**, bis Stufe 0 si
 
 Jede Stufe hat ein Fertig-Kriterium, das eine Maschine entscheidet. Eine Stufe gilt erst als erreicht, wenn die Prüfung nach Abschnitt 5 bestanden ist.
 
-**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an. Stufe 9 hat Justus mit Version 0.11 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe8` nach `main`. Nach Stufe 9 hält der Orchestrator an. Stufe 10 hat Justus mit Version 0.12 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 10 hält der Orchestrator an. Stufe 11 hat Justus mit Version 0.13 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 11 hält der Orchestrator an. Stufe 12 hat Justus mit Version 0.14 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe11` nach `main`. Nach Stufe 12 hält der Orchestrator an. Stufe 13 hat Justus mit Version 0.15 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 13 hält der Orchestrator an.
+**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an. Stufe 9 hat Justus mit Version 0.11 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe8` nach `main`. Nach Stufe 9 hält der Orchestrator an. Stufe 10 hat Justus mit Version 0.12 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 10 hält der Orchestrator an. Stufe 11 hat Justus mit Version 0.13 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 11 hält der Orchestrator an. Stufe 12 hat Justus mit Version 0.14 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe11` nach `main`. Nach Stufe 12 hält der Orchestrator an. Stufe 13 hat Justus mit Version 0.15 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 13 hält der Orchestrator an. Stufe 14 hat Justus mit Version 0.16 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 14 hält der Orchestrator an.
 
 ### Stufe 0: Nachbau und Bestandsaufnahme
 
@@ -526,6 +526,96 @@ Liegt Punkt 1 am Ende von Runde 2 nicht vor, endet die Stufe mit Bericht.
 
 In Stufe 13 läuft kein unabhängiger Sucher. Fremdmodell: höchstens drei Anfragen, eine an GPT 6.2 Astra für die Wegprüfung und zwei an GPT 6.2 Sol für den Aussagen-Abgleich des Endsatzes. Abrufe aus dem Netz ohne geänderte Browser-Kennung. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier.
 
+### Stufe 14: Yang + 1 ab m = 12 und Steigung 1647/340 für ⟨3,2,m⟩ im Hauptbaum
+
+Beschlossen von Justus mit Version 0.16. Stufe 14 beginnt mit seiner Startnachricht, frühestens wenn Version 0.16 auf `main` liegt. Sie überführt vorhandene Lean-Dateien in den Hauptbaum `lean/` und prüft zwei Endsätze nach 5.1. Sie ist kein neuer Beweisangriff und sucht kein Verfahren. Zum Ziel gehören nicht: Yang + 1 für m = 9, 10 oder 11, die Fälle m = 7 und 8, eine bessere Steigung als 1647/340, die Steigung 606/125 (sie gilt nur bei 2 ≠ 0), andere Formate.
+
+Ausgangslage: Stufe 13 ist beendet, B-039 ist geprüft, und die 17 Kettendateien liegen seit dem Merge von `stufe13` (Pull Request 629, Merge `adff120`) unter `lean/YangBounds/`. Außerhalb der Stufen liegen unter `erkundung/steigung-150-31/lean/` neun weitere Lean-Dateien und Paket 19 mit Bündeldatei, Aussagen-Datei, Lösungsdatei und Comparator-Konfiguration (Liste unten, Berichte `paket-18/bericht-18.md` und `paket-19/bericht-19.md`, Vorarbeit `erkundung/stufe14-vorbereitung.md`). Gebaut hat sie nur Claude Code in eigenen Sitzungen. Ein Lauf in Actions, ein Zweitlauf und Comparator fehlen. Dazu gehören Prosa unter `erkundung/steigung-150-31/quadratisch/` und `erkundung/char2-allgemein/`, Abgleiche und Gegenlesungen durch ChatGPT und Antigravity (`chatgpt-abgleich-paket-18.md`, `chatgpt-abgleich-paket-19.md`, `antigravity-gegenlesung-ecke.md`, `paket-16/antigravity-abgleich-paket-16.md`) und Lesenotizen eines Chats außerhalb des Projekts (`pruefung-*.md`). **Nichts davon ist geprüft, nichts davon hat einen Status, und nichts davon gilt in dieser Stufe als gegeben.** Der Abgleich der Aussagen-Datei durch ChatGPT zählt nicht als Urteil nach 5.1. Als gegeben gelten nur die geprüften Sätze des Hauptbaums, hier B-036 und B-037, die der Bündelsatz benutzt.
+
+**Ziel.** Die beiden Lean-Sätze
+
+```lean
+theorem rank_three_two_yang_plus_one (K : Type u) [Field K] (m : ℕ) (hm : 12 ≤ m) :
+    24 * m + 7 ≤ 5 * tensorRank K 3 2 m
+
+theorem rank_three_two_slope_1647_340 (K : Type u) [Field K] (m : ℕ) :
+    1647 * m ≤ 340 * tensorRank K 3 2 m
+```
+
+im Namensraum `MatMulRank`, in der einen Aussagen-Datei `lean/MatMulRank/ChallengeBundle.lean` nach dem Muster von `lean/MatMulRank/Challenge328.lean` (nur Lean-Kern und Mathlib, Block der gemeinsamen Definitionen zeichengleich), mit der Lösungsdatei `lean/MatMulRank/SolutionBundle.lean` und der einen Comparator-Konfiguration `lean/comparatorBundle.json`, die beide Namen in `theorem_names` führt. Ziel sind genau diese zwei Sätze. Die Dateien der sechs vorhandenen Aussagen bleiben unverändert, auch die zu B-039.
+
+**Charakteristik 2.** Beide Sätze gelten für jeden Körper, Charakteristik 2 eingeschlossen. Die Aussagen-Datei enthält keine Annahme an die Charakteristik, weder als Voraussetzung noch als Instanz.
+
+- Sechs der neun neuen Dateien (Paket 16) behandeln m = 16, getrennt nach 2 ≠ 0 und Charakteristik 2. Auch B-036 und B-037 gelten über jedem Körper
+- Zwischenaussagen, die 2 ≠ 0 voraussetzen, kommen mit, etwa `YangBounds.lower_bound_yang_plus_one_sixteen`. Sie gelten nur unter dieser Voraussetzung und werden nirgends als Aussage über jedem Körper geführt
+- Die Leser des Aussagen-Abgleichs prüfen ausdrücklich, dass beide Sätze ohne Annahme an die Charakteristik formuliert sind
+- Zum Schlusslauf gehört eine Probe, die beide Sätze der Lösungsdatei auf `ZMod 2` und `ZMod 3` anwendet (Vorbild: Abschnitt „Probe über ZMod 2 und ZMod 3“ in `bericht-19.md`). Sie liegt unter `.github/scripts/`, nicht unter `lean/`, und läuft als Schritt im Workflow. Sie setzt keinen Status. Läuft sie nicht durch, hält der Orchestrator an und fragt Justus
+
+**Portierung.** Die 13 Dateien kommen zeichengleich nach `lean/`:
+
+| Quelle unter `erkundung/steigung-150-31/lean/` | Ziel unter `lean/` |
+|---|---|
+| `paket-12/YangPlusOneAnyChar.lean` | `YangBounds/YangPlusOneAnyChar.lean` |
+| `paket-15/SlopeFifteen.lean` | `YangBounds/SlopeFifteen.lean` |
+| `paket-16/SlopeSixteen.lean` | `YangBounds/SlopeSixteen.lean` |
+| `paket-16/SlopeSixteenCharTwo.lean` | `YangBounds/SlopeSixteenCharTwo.lean` |
+| `paket-16/SlopeSixteenCharTwoClose.lean` | `YangBounds/SlopeSixteenCharTwoClose.lean` |
+| `paket-16/SlopeSixteenCharTwoWzero.lean` | `YangBounds/SlopeSixteenCharTwoWzero.lean` |
+| `paket-16/SlopeSixteenCharTwoYline.lean` | `YangBounds/SlopeSixteenCharTwoYline.lean` |
+| `paket-16/SlopeSixteenCharTwoWzeroR1.lean` | `YangBounds/SlopeSixteenCharTwoWzeroR1.lean` |
+| `paket-18/SlopePairSpace.lean` | `YangBounds/SlopePairSpace.lean` |
+| `paket-19/YangPlusOneBundle.lean` | `MatMulRank/YangPlusOneBundle.lean` |
+| `paket-19/ChallengeBundle.lean` | `MatMulRank/ChallengeBundle.lean` |
+| `paket-19/SolutionBundle.lean` | `MatMulRank/SolutionBundle.lean` |
+| `paket-19/comparatorBundle.json` | `comparatorBundle.json` |
+
+- Ausgangsstand ist `main` bei `a8c9f1e`. Der Orchestrator hält die SHA-256-Summen der 13 Quelldateien im Start-Eintrag fest. Weicht eine Quelldatei beim Anlegen des Sammelzweigs von diesem Stand ab, hält er an und fragt
+- Nichts wird gekürzt, umbenannt oder überarbeitet. Die 17 Kettendateien aus Stufe 13 und alle übrigen Dateien unter `lean/` bleiben unverändert
+- Der Bündelsatz bleibt in der Form von Paket 19: im Namensraum `MatMulRank`, mit den Sätzen `MatMulRank.lower_bound_family` (B-036) und `MatMulRank.lower_bound_family3` (B-037) aus den Lösungsdateien des Hauptbaums
+- Verlangt der Bau im Hauptbaum eine Änderung an einer der 13 Dateien, ist das eine Abweichung (siehe unten). Keine eigenen Axiome, kein `native_decide`
+- Ein Schritt im Workflow vergleicht jede der 13 Dateien unter `lean/` mit ihrer Quelle und meldet jede Abweichung. Der Vergleich der 19 Dateien aus Stufe 13 bleibt bestehen. Der Schritt, der den Block der gemeinsamen Definitionen vergleicht, prüft auch die neue Aussagen-Datei
+- Die neuen Dateien enthalten mehr, als die Endsätze brauchen, darunter `YangBounds.lower_bound_yang_plus_one_small_any`. Solche Sätze kommen als Zwischenaussagen mit. Sie erhalten keinen Status und keine eigene Aussagen-Datei. Die Dateien `*Probe.lean` aus Paket 16 und die Aussagen- und Lösungsdateien der Pakete 12, 15, 16 und 18 werden nicht portiert
+- Ein Portierungsauftrag darf die Dateien unter `lean/` und `.github/` ändern, die sein Auftrag nennt. Der Auftrag nennt die Workflows und `.github/scripts/lean_report.py` ausdrücklich, wenn sie angepasst werden müssen. Seine Zieldatei ist sein Bericht. Die Anforderungen aus `palomar/ANFORDERUNGEN.md` gelten für alle neuen Lean-Dateien
+
+**Wegdateien.** Es gibt zwei. Weicht die Prosa von einer Lean-Aussage ab, steht die Abweichung in der Wegdatei. Maßgeblich ist Lean. Die Wegdateien setzen keinen Status.
+
+- `lean/prosa/s14_steigung_weg.md` setzt `lean/prosa/s13_steigung_weg.md` fort und enthält den Weg von dort bis 1647·m ≤ 340·r: den kleineren Paarraum, den linearen Schnitt (N1), das Zertifikat und die Rangbrücke. Zu jedem Schritt stehen Wortlaut, Beweis in Prosa und Name und Datei der Lean-Aussage. Quellen sind `erkundung/steigung-150-31/quadratisch/chatgpt-ecke-deltaA-vier.md` §0 bis §5 und Anhang A, `paket-18/bericht-18.md` (Abschnitt „Abweichungen“) und `YangBounds/SlopePairSpace.lean`
+- `lean/prosa/s14_yang_plus_one_uebersicht.md` enthält den Beweis des Bündelsatzes in einem Stück: die Fallunterscheidung nach m mod 5, je Restklasse den benutzten Lean-Satz mit Datei, die Umrechnungen für B-036 und B-037 und den Nachweis, dass jedes m ≥ 12 erfasst ist. Je Restklasse nennt sie, wo Charakteristik 2 eigens behandelt wird, und verweist auf die Prosa unter `erkundung/`. Sie ersetzt keine Beweisprosa der einzelnen Restklassen
+
+**Tor nach Runde 2.** Die Runden 1 und 2 enthalten nur:
+
+1. Die Portierung: Die neun neuen Dateien unter `YangBounds/` und `MatMulRank/YangPlusOneBundle.lean` liegen auf `stufe14`, der Bau in Actions ist grün und ohne `sorry`, und der Axiom-Bericht zeigt für `YangBounds.lower_bound_slope_1647_340` und `MatMulRank.yang_plus_one_from_twelve` nur Standard-Axiome
+2. Die Aussagen-Datei, die Lösungsdatei und die Comparator-Konfiguration auf `stufe14`, danach den Aussagen-Abgleich (siehe unten)
+3. Die beiden Wegdateien
+4. Die Wegprüfung (siehe unten)
+5. Die Literaturwache nach Abschnitt 7 mit einer Zusatzfrage: Ist für das Format ⟨3,2,m⟩ eine untere Schranke für den Rang bekannt, die für ein m ≥ 12 über ⌈(24m+2)/5⌉ liegt oder deren Steigung in m über 24/5 liegt, und über welchen Körpern? Vorarbeit ohne Status: `erkundung/radar/` und `erkundung/literatur/`
+
+Liegt Punkt 1 am Ende von Runde 2 nicht vor, endet die Stufe mit Bericht.
+
+**Abbruchregel 3.** Sie greift nur, wenn eine fremde Arbeit für das Format ⟨3,2,m⟩ selbst einen der beiden Endsätze oder eine stärkere Aussage enthält: 24m + 7 ≤ 5·R für jedes m ≥ 12 über jedem Körper, oder eine untere Schranke mit Steigung von mindestens 1647/340 über jedem Körper. Dem steht eine Aussage gleich, aus der das für n = 3 folgt. Schranken für ⟨n,2,m⟩ mit n ≥ 4 sind kein solcher Fall, denn untere Schranken für das größere Format geben nichts für ⟨3,2,m⟩ her. Deckt ein Fund nur einen Teil ab, etwa einzelne m oder nur bestimmte Körper, hält der Orchestrator an und fragt Justus.
+
+**Aussagen-Abgleich.** Zwei Leser, unabhängig voneinander, an der Aussagen-Datei auf `stufe14`: ein Prüfer und eine Anfrage an GPT 6.2 Sol mit hoher Denkstufe über die Bridge, als Batch. Jeder Leser urteilt über beide Sätze je für sich. Herkunft, Vorgeschichte und die Urteile anderer Leser werden nicht mitgegeben. Die Aussagen der Endsätze werden nicht geändert. Bestätigt ein Leser den Abgleich für einen der beiden Sätze nicht, hält der Orchestrator an und berichtet. Eine zweite Anfrage an Sol gibt es nur, wenn sich die Aussagen-Datei nach dem ersten Abgleich ändert.
+
+Für die Gültigkeit nach 5.4 gilt in dieser Stufe die Entscheidung von Justus vom 06.12.2026 (Logbuch, 22:02:02 UTC): Weiß ein Prüfer aus der eingeblendeten `CLAUDE.md`, dass ein Satz zum Ziel der Stufe gehört, macht das seinen Aussagen-Abgleich nicht ungültig, wenn er es offenlegt. Ungültig bleibt der Abgleich, wenn der Prüfer vorher ein Urteil zur selben Frage gesehen hat. Der Prüfer liest keine Job-Logs. Dass die gelesene Datei die gebaute ist, stellt der Orchestrator über die Prüfsumme fest.
+
+**Wegprüfung.** Zwei Leser, unabhängig voneinander: ein Prüfer und eine Anfrage an GPT 6.2 Astra mit hoher Denkstufe über die Bridge, als Batch. Gegenstand sind die beiden Wegdateien, dazu `lean/prosa/s13_steigung_weg.md` als Grundlage der ersten. Die Frage lautet nur: An welcher Stelle folgt ein Schritt nicht? Herkunft, erwünschtes Ergebnis, Vorgeschichte und die Urteile anderer Leser werden nicht mitgegeben. Nennt ein Leser eine bestimmte Stelle, vergleicht ein Auftrag der nächsten Runde sie mit der Lean-Aussage des Schritts und berichtigt die Wegdatei oder hält fest, warum die Stelle trägt. Die Wegprüfung erstreckt sich nicht auf die Beweise der einzelnen Restklassen von Yang + 1. Sie ändert keinen Status. Sie gehört nicht zur Bedingung des Tors und beendet die Stufe nicht, denn den Beweis prüft Lean. Justus hebt dafür die Sperre „kein Gegenlesen von Prosa vor einer Formalisierung“ für diese beiden Leser auf.
+
+**Positivlisten.** Jeder Prüfer bekommt eine Positivliste nach Abschnitt 4. Die Abgleiche und Gegenlesungen durch ChatGPT und Antigravity, die Lesenotizen `pruefung-*.md`, die Berichte der Pakete, `erkundung/stufe14-vorbereitung.md`, `erkundung/begleitchat-uebergabe.md` und `erkundung/lage-n2m.md` stehen auf keiner Positivliste.
+
+**Schlusslauf.** Auf einem Commit von `stufe14` laufen Bau, Axiom-Bericht, Zweitlauf und Comparator, dazu der Vergleich der 13 Dateien mit ihren Quellen und die Probe über `ZMod 2` und `ZMod 3`. Das Paar aus Aussagen- und Lösungsdatei steht in der Schleife des Comparators, mit beiden Namen und mit Gegenprobe. Zum Schlusslauf gehört die **Abhängigkeitsliste** `lean/prosa/s14_abhaengigkeiten.md`: je Endsatz eine von Lean erzeugte Liste der Deklarationen aus `YangBounds` und `MatMulRank`, von denen er abhängt, nach Dateien geordnet, mit dem Programm, das sie erzeugt hat, und je Datei der Zahl der benutzten und der nicht benutzten Deklarationen. Sie setzt keinen Status und ändert keine Lean-Datei.
+
+**Zweig.** Sammelzweig `stufe14`, vom Orchestrator aus `main` angelegt und in die Workflows aufgenommen. Pull Requests, die Dateien unter `lean/` oder Workflows ändern, gehen dorthin. `main` bleibt unter `lean/` unverändert. Das gilt während der Stufe auch für Arbeiten außerhalb der Stufen. Ändert sich `lean/` auf `main` doch, weil Justus es freigegeben hat, mergt der Orchestrator `main` nach `stufe14` und wiederholt Bau, Zweitlauf und Comparator. Nach `main` gemergt wird erst, wenn beide Endsätze nach 5.1 geprüft sind und Justus den Merge freigibt. Einen Merge von `stufe14` nach `main` gibt nur Justus frei.
+
+**Laufende Erkundung.** Außerhalb der Stufen laufen Arbeiten unter `erkundung/` weiter, etwa zu m = 9, 10 und 11 und zu einer besseren Steigung. Die Stufe ändert keine Datei unter `erkundung/`. Ergebnisse der Erkundung gelten in der Stufe nicht als gegeben und ändern ihr Ziel nicht. Eine bessere Steigung aus der Erkundung ist kein Fall von Abbruchregel 3 und nicht Teil der Stufe 14.
+
+**Abweichungen und Fortschritt.** Eine Abweichung liegt vor, wenn eine der 13 Dateien unter `lean/` nicht zeichengleich mit ihrer Quelle ist oder nicht baut, oder wenn der Bau in Actions ein `sorry`, ein eigenes Axiom oder ein anderes als die Standard-Axiome zeigt. Die beiden gewollten `sorry` der Aussagen-Datei zählen nicht. Die Meldung steht mit Begründung in einer Datei. In der nächsten Runde bekommt ein Auftrag die Abweichung zum Beheben. Geschlossen ist sie, wenn der Bau grün ist und jede Änderung mit altem und neuem Wortlaut im Bericht des Auftrags und im Logbuch steht. Aussagen und Definitionen der neuen Dateien dürfen dabei nur geändert werden, wenn der Bau es verlangt. Als Fortschritt einer Runde nach Abbruchregel 2 zählt nur: Einer der Punkte 1 bis 4 des Tors liegt neu vor; oder eine Abweichung wird neu gemeldet oder geschlossen; oder der Schlusslauf ist auf einem Commit grün.
+
+**Prüfung.** Zwischenaussagen erhalten keinen eigenen Status, auch der Schnitt (N1), der Bündelsatz `MatMulRank.yang_plus_one_from_twelve` und die Sätze der einzelnen Restklassen nicht. Den Status geprüft erhalten nur die beiden Endsätze, jeder für sich, nach 5.1, mit Bau, Axiom-Bericht, Zweitlauf und Comparator auf dem Commit, auf dem sie liegen. Nichts aus Stufe 14 wird ohne Freigabe von Justus öffentlich als Ergebnis bezeichnet. README und `ergebnisse/` bleiben unverändert. Kein Agent reicht ein. Beide Sätze stehen in einer Aussagen-Datei mit einer Comparator-Konfiguration, damit sie ein Eintrag bei einem Register sein können. Ob es dazu kommt, entscheidet Justus nach der Stufe.
+
+**Fertig, wenn:** beide Endsätze nach 5.1 geprüft sind; oder das Tor nach Runde 2 nicht erreicht ist; oder ein Leser den Aussagen-Abgleich nicht bestätigt; oder das Budget erschöpft ist; oder Abbruchregel 2 oder 3 greift; oder eine gemeldete Abweichung am Ende der zweiten Runde nach ihrer Meldung nicht geschlossen ist. In jedem Fall hält der Orchestrator an und berichtet. Der Bericht nennt auch, ob Wegdateien, Wegprüfung, Abhängigkeitsliste und Probe vorliegen.
+
+In Stufe 14 läuft kein unabhängiger Sucher. Threads zählen für das Budget wie Subagenten. Fremdmodell: höchstens drei Anfragen, eine an GPT 6.2 Astra für die Wegprüfung und zwei an GPT 6.2 Sol für den Aussagen-Abgleich der Endsätze. Abrufe aus dem Netz ohne geänderte Browser-Kennung. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier.
+
 ---
 
 ## 4. Rollen
@@ -634,6 +724,7 @@ Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet 
 | 11 | 10, je bis zu 6 Subagenten, höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung, zwei für den Aussagen-Abgleich des Endsatzes). Tor nach Runde 2 (Abschnitt 3) |
 | 12 | 10, je bis zu 6 Subagenten, höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung mit GPT 6.2 Astra, zwei für den Aussagen-Abgleich des Endsatzes mit GPT 6.2 Sol). Tor nach Runde 2 (Abschnitt 3) |
 | 13 | 5, je bis zu 4 Subagenten, höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung mit GPT 6.2 Astra, zwei für den Aussagen-Abgleich des Endsatzes mit GPT 6.2 Sol). Tor nach Runde 2 (Abschnitt 3) |
+| 14 | 5, je bis zu 4 Subagenten (Threads zählen wie Subagenten), höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung mit GPT 6.2 Astra, zwei für den Aussagen-Abgleich der Endsätze mit GPT 6.2 Sol). Tor nach Runde 2 (Abschnitt 3) |
 
 Die Zahlen sind Startwerte. Nur Justus ändert sie.
 
@@ -644,7 +735,7 @@ Die Zahlen sind Startwerte. Nur Justus ändert sie.
    - a) ein neues Artefakt mit Status geprüft, das eine Schranke des Zielformats ändert oder einen benannten Fall der Fallunterscheidung ausschließt
    - b) eine neue Behauptung dieser Art mit Status behauptet, die ein Prüfer und ein Fremdmodell unabhängig voneinander bestätigt haben. Sie muss bis zum Ende der übernächsten Runde Status geprüft haben. Sonst zählt sie nachträglich nicht, und der Zähler wird neu berechnet
 
-   In den Stufen 5, 6, 8, 11, 12 und 13 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In den Stufen 7, 9 und 10 wird diese Regel nicht angewandt.
+   In den Stufen 5, 6, 8, 11, 12, 13 und 14 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In den Stufen 7, 9 und 10 wird diese Regel nicht angewandt.
 
    Die Bestätigung eines schon bekannten Werts zählt nicht. Jeder Runden-Eintrag im Logbuch nennt den Zählerstand je Spur und, bei Fortschritt nach b), die Frist.
 
@@ -732,6 +823,7 @@ Testweise seit 25.11.2026: Der Orchestrator führt das Projekt ohne Rückfragen 
 - In Stufe 11 ist es der Sammelzweig `stufe11`
 - In Stufe 12 ist es der Sammelzweig `stufe12`, auch für Dateien unter `verfahren/`
 - In Stufe 13 ist es der Sammelzweig `stufe13`
+- In Stufe 14 ist es der Sammelzweig `stufe14`
 - In den Stufen 9 und 10 gehen alle Pull Requests an `main`
 
 ### 11.2 Rechte des Orchestrators
@@ -764,11 +856,11 @@ Auch der Orchestrator darf nicht:
 - PROTOKOLL.md oder CLAUDE.md ändern
 - selbst beweisen oder prüfen (Abschnitte 4 und 5)
 - etwas veröffentlichen oder nach außen Kontakt aufnehmen (Abschnitt 9)
-- über Stufe 13 hinaus weiterarbeiten, in Stufe 13 ein anderes Ziel als das dort genannte angreifen oder bei einem Register etwas einreichen
+- über Stufe 14 hinaus weiterarbeiten, in Stufe 14 ein anderes Ziel als das dort genannte angreifen oder bei einem Register etwas einreichen
 
 Er hält an und berichtet an Justus, wenn:
 
 - eine Abbruchregel greift
-- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 oder 13 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
+- das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 oder 14 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
 - die Plattform eine nötige Aktion verweigert und es keinen Ausweg nach diesem Protokoll gibt
 - eine Regel dieses Protokolls geändert werden müsste, um weiterzukommen
