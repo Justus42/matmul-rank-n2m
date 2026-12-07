@@ -3929,3 +3929,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertneunundachtzigster Teil: Gegenlesung, Trägerdaten und Literatursuche beauftragt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Neue Aufträge, von Justus gewählt:**
+  - `erkundung/char2-allgemein/auftrag-opus-gegenlesung-diagonalkern.md` (Opus, Gegenlesung der Diagonalkern-Zeile);
+  - `erkundung/auftrag-claudecode-traeger-deltaA0.md` (Claude Code, Trägertabellen für Verfahren mit Δ_A = 0, statt Antigravity wegen dessen Kapazität);
+  - `erkundung/literatur/auftrag-gemini-deep-research-gleichheitsfaelle.md` (Gemini Deep Research, Gleichheitsfälle von Abflachungsschranken).
+- Fable erst, wenn ein Ansatzpunkt vorliegt. Keine Anfragen an Menschen.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
