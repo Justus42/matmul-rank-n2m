@@ -3896,3 +3896,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertsechsundachtzigster Teil: GitHub-Abgleich vor der nächsten Palomar-Einreichung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/literatur/github-abgleich-2026-12-07.md`. Darin der erste Abgleich von ChatGPT (von Justus übergeben) und eine eigene GitHub-Codesuche des Chats; fremde Repos nur gelesen.
+- **Ergebnis:** Für 1647/340 und Yang + 1 ab m = 12 wurde kein Vorläufer gefunden. Das ist kein Neuheitsbeleg. Gefunden wurde eine frühere unabhängige Lean-Formalisierung von Yangs Schranke ⌈(24m+2)/5⌉ über jedem Körper (`Sergio280/lean-kronecker-tensor-rank`, Oktober 2026). Sie ist im Repo bisher nicht erwähnt.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/`, `lit/` und `palomar/`, README.
