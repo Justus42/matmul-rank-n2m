@@ -4069,3 +4069,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertachtundneunzigster Teil: zweiter Lauf zur Kappe 2v
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Abgelegt** `erkundung/char2-allgemein/chatgpt-zweiv-2.md` mit Lesenotiz `pruefung-chatgpt-zweiv-2.md`. Beide Anhangsrechnungen sind nachgerechnet, die Ausgaben zeichengleich.
+  - Es gibt jetzt genaue Hasse-Tests für das Verlassen des tiefen Kerns.
+  - Bei CopyY verschwindet der tiefe Kern generisch.
+  - Bei AltS(1,1) bleibt er generisch erhalten, ein allgemeiner Nullschluss über die Bewegung ist damit widerlegt.
+  - Die Kappe ist nicht hergeleitet. Der fehlende Schritt ist eine gemeinsame Rangkopplung.
+- Nach der Absprache war dies der letzte Lauf zu dieser Kappe. Gemeinsamer Prosastand bleibt 63/13.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
