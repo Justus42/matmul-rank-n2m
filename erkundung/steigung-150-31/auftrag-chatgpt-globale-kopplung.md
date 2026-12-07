@@ -18,35 +18,41 @@ Offen bleibt der Viertelverlust. Ein aktiver kollinearer Block ist eine feste Ro
 - (i) 4·rk(F_{λ,B})_B ≤ d_Ω,
 - (ii) 12·rk(F_{λ,B})_B ≤ 3d_Ω + 15e + 4h* + 2ν, jeweils bei g = d_Y = 0.
 
-**übernommen (Quelle)** — Antigravity sucht parallel gezielt eine lange Grad-0-Gerade im Profil d = d_Ω = 1, g = d_Y = 0 (Auftrag `auftrag-antigravity-ausnahmegerade.md`). Ein solches Verfahren mit t_λ = 1 würde (i) dort widerlegen.
+**übernommen (Quelle)** — Antigravity hat im Profil d = d_Ω = 1, g = d_Y = 0 gezielt nach einer langen Grad-0-Geraden gesucht (`quadratisch/antigravity-ausnahmegerade.md`). Das Ergebnis ist eine Nullmessung: Alle geprüften Verfahren haben t_λ = 0, auch in Charakteristik 2 bei dim H_λ bis 3. Drei Befunde sind für dich wichtig:
+- **Träger statt Gerade:** Rang 7 der Matrix (AT) auf der ganzen Geraden reicht nicht. Entscheidend ist der Rang auf dem Träger E(L) der dualen Form. In den Familien `4Om+…` fällt er auf 4.
+- **Kleinster lokal aktiver Kern:** Drei einfache Ω-Fasern und sechs einfache Y-Fasern bestehen alle lokalen Tests. Mit fünf Y-Fasern gilt IT14 = 5, aber IT13 (dim G(S) = 4 < 5) scheitert.
+- **Erhaltungsrechnung (§5, Prosa):** Der Kern hat drei Summanden Überschuss gegenüber der Schulbuchrate. Jede ausgabedisjunkte Ergänzung, die diesen Überschuss wieder einspart, erzeugt neue Ω-Defekte. Die Vollendungen landen bei d_Ω = 5 (t_all = 1, t_λ = 0) oder bei g = 42, d_Ω = 20 (t_λ = 1).
 
 ## Ziel
 
-1. **Ergebnis der Suche einbeziehen:** Liegt auf `main` die Datei `quadratisch/antigravity-ausnahmegerade.md`, lies sie zuerst ganz.
-   - **Fall A:** Sie enthält ein Verfahren im reinen Stratum mit t_λ ≥ 1. Dann prüfe, ob es sich wie in deinem §6.1 fasergetrennt kopieren lässt, ohne g oder d_Y zu erzeugen. Prüfe außerdem, ob (ii) für die Kopien gilt, also ob jede Kopie genug e, h* oder ν mitbringt. Ziel ist dann (ii) allein, oder ein Gegenmodell auch zu (ii).
-   - **Fall B:** Die Datei fehlt oder findet nichts. Dann gilt Punkt 2 für (i) und (ii).
-2. **Globale Kopplung:** Leite (i) oder (ii) her oder nenne die genaue Stelle, an der es scheitert. Zwei Wege:
-   - **Ressourcen zählen:** Jeder aktive Block braucht Trägerressourcen: sieben passende Fasern auf seiner festen Ebene (BL6), Y-Kopplung nach IT14 bzw. BL7, vollen Rohspann bei Nichtkollinearität. Können sich zwei aktive Blöcke diese Ressourcen teilen?
-     - Wenn nicht, lassen sich die getrennten Ressourcen dann auf e, h*, ν oder auf den Rang r abwälzen, so dass (ii) folgt?
-     - Wenn doch, beschreibe die kleinste geteilte Konfiguration.
+1. **Globale Kopplung:** Leite (i) oder (ii) her oder nenne die genaue Stelle, an der es scheitert. Drei Wege:
+   - **Überschuss (neu, aus Antigravity §5):** Verallgemeinere die Erhaltungsrechnung. Zeige, wenn möglich: Jeder Block mit t_B ≥ 1 erzwingt einen festen Summandenüberschuss. Im reinen Stratum (r ≤ 6m − ρ_J) muss der Rest diesen Überschuss einsparen, und jede Einsparung kostet Ω-Defekt. Gilt das auch für Ergänzungen, die mit dem Block Ausgaben teilen? Genau diese hat Antigravity nicht konstruiert.
+   - **Ressourcen zählen:** Jeder aktive Block braucht Trägerressourcen: sieben passende Fasern auf dem Träger E(L) (BL6, Antigravitys L_AT), Y-Kopplung nach IT13/IT14 bzw. BL7, vollen Rohspann bei Nichtkollinearität. Können sich zwei aktive Blöcke diese Ressourcen teilen?
+     - Wenn nicht: Lassen sich die getrennten Ressourcen auf e, h*, ν oder r abwälzen, so dass (ii) folgt?
+     - Wenn doch: Beschreibe die kleinste geteilte Konfiguration.
    - **Gemeinsame Liftkarten:** Schätze den Rang der gemeinsamen Y-Liftkarten aller aktiven Blöcke ab, wie in deinem §7 vorgeschlagen. Nimm dabei keine Unabhängigkeit der Projektionen an (§5.1).
+2. **Charakteristik 2 gleichrangig:** Gesucht ist vorrangig eine Aussage über jedem Körper.
+   - Führe jeden Schritt charakteristikfrei. Wo ein Faktor 2 gebraucht wird, sag es und gib, wenn möglich, den Ersatz (Hasse-Ableitung, IT3, zweite Anwendung wie in BL5).
+   - **Verwertung:** Die Verwertung von (9) über (7a) zu 39/8 gilt nur bei 2 ≠ 0 (Wegekarte §5). Rechne aus, welche Steigung (i) oder (ii) bei 2 = 0 zusammen mit den charakteristikfreien Zeilen liefert (Q19, R43, N0/N1, das Dual zu 591/122). Gibt es eine charakteristikfreie Zeile, die (7a) ersetzt? Gib das LP mit Code und Ausgabe an.
 3. **Kleinster Prüffall:** zwei aktive feste Ebenen mit je δ_B = 1, also d_Ω = 2 (dein §5.4, offener Teilfall). Gilt dort t_λ ≤ 1? Wenn nicht, gib ein Modell an, das die vollen Brent-Identitäten erfüllt, oder zeige, warum lokale Modelle nicht ausreichen.
 4. **Prüfsteine:**
    - Die vier Charakteristik-2-Profile (#3, #6, #8, #16) bleiben zulässig.
+   - Antigravitys Charakteristik-2-Familie `4Om+k·HK` (d_Ω = 1, g = d_Y = 0, dim H_λ = k bis 3, t_λ = 0) bleibt zulässig.
    - Die AG-Kopienfamilie aus deinem §6.1 bleibt zulässig.
-   - Im Fall A alle Verfahren aus Antigravitys Bericht, mit ihren Größen g, d_Ω, d_Y, t_λ.
+   - `Active_3Om6Y_Comp` (m = 8, r = 87, g = 42, d_Ω = 20, d_Y = 0, t_λ = 1) erfüllt (9). Prüfe, ob eine neue Aussage es auch tut.
 5. **Abbruch:** Ein weiterer Ausschluss einzelner Blocktypen ist kein Ergebnis im Sinne dieses Auftrags. Gelingt weder (i) noch (ii) noch ein Gegenmodell, dann ist das Ergebnis eine genaue Restlücke. Dazu gehört die kleinste Konfiguration aktiver Blöcke, für die keine gemeinsame Abschätzung vorliegt.
 
 ## Lies
 
 - `CLAUDE.md`, `versuche/README.md`, `versuche/V-R9-relativer-rangverlust.md`, `versuche/V-Q1-diagonalkern-rang-drei.md`, `versuche/V-K1-koszul-kette-untere-schranke.md`
-- `erkundung/chatgpt-wegekarte-steigung-fuenf.md` §1.3, §5, §6.1, §7 und die Größenliste (e, h*, ν, Q19, N0/N1)
+- `erkundung/chatgpt-wegekarte-steigung-fuenf.md` §1.3, §5, §6.1, §7 und die Größenliste (e, h*, ν, Q19, R43, N0/N1, Dual zu 591/122)
 - `erkundung/steigung-150-31/quadratisch/chatgpt-rangschranke-bloecke.md` (ganz)
+- `erkundung/steigung-150-31/quadratisch/antigravity-ausnahmegerade.md` (ganz), Skripte bei Bedarf
 - `erkundung/steigung-150-31/quadratisch/chatgpt-atomtest-iteration.md` (ganz)
 - `erkundung/steigung-150-31/quadratisch/chatgpt-atomtest-rangschranke.md` §4 bis §6
 - `erkundung/steigung-150-31/quadratisch/chatgpt-8-rangschranke.md` B.3 bis B.5, C.1 bis C.3
 - `erkundung/steigung-150-31/quadratisch/antigravity-rangschranke.md` §2, §3
-- falls vorhanden `erkundung/steigung-150-31/quadratisch/antigravity-ausnahmegerade.md` und die dort genannten Skripte
+- bei Bedarf `erkundung/char2-allgemein/bestandsaufnahme.md`
 
 Nicht öffnen: Dateien `pruefung-*.md`, `opus-gegenlesung-*.md`, `LOG.md`, `STATUS.md`, `erkundung/lage-n2m.md`, `erkundung/begleitchat-uebergabe.md`.
 
@@ -54,10 +60,10 @@ Nicht öffnen: Dateien `pruefung-*.md`, `opus-gegenlesung-*.md`, `LOG.md`, `STAT
 
 - Erste Zeile „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze mit Marke **hergeleitet (Prosa)**, **übernommen (Quelle)** oder **offen**. Die Wörter „bewiesen“ und „gelöst“ nicht verwenden.
-- Am Anfang ein Urteil, eines von vier:
+- Am Anfang ein Urteil, eines von vier, getrennt für 2 ≠ 0 und 2 = 0:
   - (i) hergeleitet;
   - (ii) hergeleitet;
   - Gegenmodell zu (i) oder (ii) im reinen Stratum;
   - offen, mit genauer Restlücke.
-  - Dazu: Fall A oder B.
+  - Dazu die Steigung, die jeweils folgt.
 - Jeder Schritt nennt die benutzte Gleichung (Brent, FE, SC, Symmetrie, T7, IT3, BL-Nummer). Rechnungen mit Code und Rohausgabe im Anhang.
