@@ -3696,3 +3696,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Offene Punkte in `STATUS.md`:** Punkt 41 (Freigabe des Merges von `stufe13` nach `main`) ist erledigt: Freigabe erteilt und von Justus mit Pull Request 629 ausgeführt. Punkt 42 (öffentliche Nennung von B-039) ist teilweise erledigt: Die Nennung in der Tabelle von `PROTOKOLL.md` Abschnitt 2 ist mit Version 0.16 freigegeben. `README.md` und `ergebnisse/` bleiben unverändert, keine Einreichung bei einem Register; was darüber hinausgeht, entscheidet Justus.
 - Verbrauch: 1 Thread (Logbuch- und Vorbereitungsthread der Stufe 14), 0 Subagenten, 0 Fremdmodell-Anfragen.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `erkundung/`, `ergebnisse/` und `lit/`, `README.md`, `pruefvermerke/B-039.md`.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertvierundsiebzigster Teil: Folgeaufträge zum Atomtest
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Auftrag an Opus** `erkundung/steigung-150-31/auftrag-opus-gegenlesung-atomtest.md`: Gegenlesung des Sieben-Faser-Tests aus ChatGPTs Atomtest.
+- **Auftrag an ChatGPT** `erkundung/steigung-150-31/auftrag-chatgpt-atomtest-iteration.md`: Restlücke des Atomtests, Herleitung oder vollständiges Gegenverfahren.
+- **Geplant** nach dem laufenden Auftrag an Antigravity zur Blockroute: gezielte Suche nach Verfahren mit langer Ausnahmegerade. Noch nicht geschrieben.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
