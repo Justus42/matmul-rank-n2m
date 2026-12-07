@@ -177,7 +177,7 @@ Ab hier ist k ein Körper, alg ein Verfahren über k, F = k(z), und M ein Verfah
 
 **15d. Wortlaut (Kappe).** Für jede Richtung λ ∈ F² gilt u + u_S + ν(λ) ≤ D_S.
 
-**Beweis.** Rang-Nullität der ersten Projektion (f, w) ↦ f auf 𝒟_S: Ihr Kern enthält 0 × U, denn (0, w) mit w ∈ U liegt in D (w ∈ K′, w|_Y = 0). Auf dem Bild der ersten Projektion Rang-Nullität der Einschränkung f ↦ f|_Y: Der Kern enthält U_S, denn (f, 0) mit f ∈ U_S liegt in 𝒟_S (b₀f verschwindet auf Y). Das Bild enthält u_λ(H_λ)|_Y, denn F_λ(h) ∈ 𝒟_S (V3, 15a); seine Dimension ist ν(λ). Zusammen D_S ≥ u + u_S + ν(λ). □
+**Beweis.** Rang-Nullität der ersten Projektion (f, w) ↦ f auf 𝒟_S: Ihr Kern enthält 0 × U, denn (0, w) mit w ∈ U liegt in D (w ∈ K′, w|_Y = 0). Auf dem Bild der ersten Projektion Rang-Nullität der Einschränkung f ↦ f|_Y: Der Kern enthält U_S, denn (f, 0) mit f ∈ U_S liegt in 𝒟_S (b₀f verschwindet auf Y). Das Bild enthält den Unterraum u_λ(H_λ)|_Y, denn F_λ(h) ∈ 𝒟_S (V3, 15a). Dieser Unterraum hat die Dimension ν(λ), also hat das Bild die Dimension mindestens ν(λ). Zusammen D_S ≥ u + u_S + ν(λ). □
 
 **Lean.** `le_dS`.
 
