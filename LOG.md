@@ -3887,3 +3887,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 07.12.2026 · Erkundung außerhalb der Stufen, hundertfünfundachtzigster Teil: Erkundungsauftrag zum Kompressionsweg
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Neuer Auftrag an ChatGPT:** `erkundung/auftrag-chatgpt-kompression.md`. Er betrifft den Kompressions- und Induktionsweg aus Wegekarte §6.4. Darin: Analogie zu ⟨2,2,m⟩, Eliminationsrate statt fester Rate 5, Gegenprobe an den Hopcroft–Kerr-Verfahren, Abbruchkriterium.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
