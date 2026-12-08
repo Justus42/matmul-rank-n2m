@@ -239,11 +239,17 @@ jobs:
             done
           } > "$f"
           cat "$f"
-          # S15-R1-A: MatMulRank.SolutionBundle and MatMulRank.SolutionBundle6313 both declare
-          # MatMulRank.rank_three_two_yang_plus_one and are never imported in one file.
-          if grep -qx 'import MatMulRank.SolutionBundle' "$f" && grep -qx 'import MatMulRank.SolutionBundle6313' "$f"; then
-            echo "::error::$f imports both MatMulRank.SolutionBundle and MatMulRank.SolutionBundle6313"; exit 1
+          # S15-R1-A: MatMulRank.SolutionBundle, MatMulRank.SolutionBundle6313 and the statement
+          # files MatMulRank.ChallengeBundle and MatMulRank.ChallengeBundle6313 all declare
+          # MatMulRank.rank_three_two_yang_plus_one; at most one of them is imported in one file.
+          nb=0
+          for mod in MatMulRank.SolutionBundle MatMulRank.SolutionBundle6313 MatMulRank.ChallengeBundle MatMulRank.ChallengeBundle6313; do
+            if grep -qx "import $mod" "$f"; then nb=$((nb+1)); fi
+          done
+          if [ "$nb" -gt 1 ]; then
+            echo "::error::$f imports more than one of the four bundle modules"; exit 1
           fi
+          echo "BUNDLE-IMPORTS|$nb"
           echo "-----"
           lake env lean "$f" 2>&1 | tee "$RUNNER_TEMP/axioms.txt"
 

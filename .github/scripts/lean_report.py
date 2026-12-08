@@ -349,7 +349,9 @@ CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
                    # S13-R1-A: the statement file of stage 13, same kind of deliberate hole.
                    "MatMulRank/ChallengeSlope40283.lean",
                    # S14-R1-A: the statement file of stage 14, two deliberate holes.
-                   "MatMulRank/ChallengeBundle.lean"]
+                   "MatMulRank/ChallengeBundle.lean",
+                   # S15-R1-A: the statement file of stage 15 (S15-R1-B), two deliberate holes.
+                   "MatMulRank/ChallengeBundle6313.lean"]
 # S8-07: the Solution module of the family statement and the check k = 1.
 SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327",
                     "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck",
@@ -371,7 +373,13 @@ STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 # which imports only the modules in SOLUTION_MODULES_S15 and reports MAIN_THEOREMS_S15.
 # `import-guard FILE...` fails if any of the given files imports both modules of a pair below;
 # gen-check applies the same test to the file it writes.
-EXCLUSIVE_IMPORTS = [("MatMulRank.SolutionBundle", "MatMulRank.SolutionBundle6313")]
+# The two statement files of stages 14 and 15 declare the same two names as their solution
+# modules (and MatMulRank.rank_three_two_yang_plus_one both), so every pair of these four
+# modules is excluded. The statement files are never imported by any generated check.
+_YANG_PLUS_ONE_MODULES = ["MatMulRank.SolutionBundle", "MatMulRank.SolutionBundle6313",
+                          "MatMulRank.ChallengeBundle", "MatMulRank.ChallengeBundle6313"]
+EXCLUSIVE_IMPORTS = [(a, b) for i, a in enumerate(_YANG_PLUS_ONE_MODULES)
+                     for b in _YANG_PLUS_ONE_MODULES[i + 1:]]
 S15_SOLUTION_FILE = "MatMulRank/SolutionBundle6313.lean"
 SOLUTION_MODULES_S15 = ["MatMulRank.Definitions", "YangBounds.SlopeSixtyThreeFinal",
                         "MatMulRank.SolutionBundle6313"]

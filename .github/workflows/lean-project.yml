@@ -285,11 +285,12 @@ jobs:
       - name: Axiom result per main theorem
         run: python3 ../.github/scripts/lean_report.py axiom-report "$RUNNER_TEMP/axioms.txt"
 
-      - name: MatMulRank.SolutionBundle and MatMulRank.SolutionBundle6313 never imported together (S15-R1-A)
+      - name: The bundle modules of stages 14 and 15 are never imported together (S15-R1-A)
         run: |
           set -euo pipefail
-          # Requirement 2 of the stage-15 start message: both modules declare
-          # MatMulRank.rank_three_two_yang_plus_one. Checked: the generated main check, the
+          # Requirement 2 of the stage-15 start message: MatMulRank.SolutionBundle,
+          # MatMulRank.SolutionBundle6313, MatMulRank.ChallengeBundle and
+          # MatMulRank.ChallengeBundle6313 all declare MatMulRank.rank_three_two_yang_plus_one. Checked: the generated main check, the
           # Lean programs under .github/scripts/ and every Lean file under lean/.
           python3 ../.github/scripts/lean_report.py import-guard "$RUNNER_TEMP/MainAxioms.lean" \
             ../.github/scripts/*.lean $(find . -path ./.lake -prune -o -name '*.lean' -print | sort)
