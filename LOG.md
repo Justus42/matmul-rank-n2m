@@ -4565,3 +4565,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-f12-pol.md`: Relationsträger in Λ und (FL) außerhalb von Λ.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierzigster Teil: Übergaben nach Ende der Stufe 15
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/stufe15-uebergabe.md` und `erkundung/begleitchat-uebergabe.md` nachgeführt: Stufe 15 beendet, B-042 geprüft; Einreichung bei Palomar in einem eigenen Chatfenster. Entscheidung von Justus vom 08.12.2026: Der Palomar-Eintrag steht für sich und ist nicht an einen Zenodo-Artikel gekoppelt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

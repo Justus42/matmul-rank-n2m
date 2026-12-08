@@ -10,7 +10,7 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 - Geprüfte Ergebnisse: B-039 (402/83), B-040 (Yang + 1 ab m = 12), B-041 (1647/340).
 - Ziel von Stufe 15 nach Absprache mit Justus vom 07./08.12.2026: **63/13 über jedem Körper in Lean.** Prosa: GA-LP plus Rückkehrzeile RET-v (`char2-allgemein/chatgpt-diagonalkern-2.md`), von Opus gegengelesen (`opus-gegenlesung-ret.md`).
 - 606/125 und 1392/287 sind nicht erreicht. Die Linie ist abgelegt (`versuche/V-Z2-kappe-zwei-v.md`).
-- Einreichung bei Palomar und Zenodo erst nach Stufe 15. Das CA-Projekt reicht zuerst ein. In den Metadaten ist `Sergio280/lean-kronecker-tensor-rank` zu nennen (`literatur/github-abgleich-2026-12-07.md`).
+- Einreichung bei Palomar erst nach Stufe 15. Das CA-Projekt hat eingereicht (Stand 08.12.2026), jetzt ist n2m dran. **Entscheidung von Justus (08.12.2026):** Der Palomar-Eintrag steht für sich und ist nicht an einen Zenodo-Artikel gekoppelt; ein Artikel kommt ggf. erst viel später, gebündelt mit anderen Ergebnissen. In den Metadaten ist `Sergio280/lean-kronecker-tensor-rank` zu nennen (`literatur/github-abgleich-2026-12-07.md`).
 
 ## Bestandsaufnahme (`char2-allgemein/opus-kette-63-13.md`, PR #704)
 
