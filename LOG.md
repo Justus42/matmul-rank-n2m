@@ -4384,6 +4384,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundzwanzigster Teil: Lesenotiz zur Gegenlesung der Profil-Werkzeuge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-profile.md` zu PR #742: alle fünf Kontrollpunkte tragen, eine Begründungslücke in (A2)/(A3). Neu: Eine gesättigte Klasse mit Korang vier erzwingt ρ ≤ 2.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundzwanzigster Teil: Auftrag zur gesättigten Klasse mit Korang vier
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-korang-vier.md`: Ausschluss einer gesättigten Klasse (4,12) bei A₉, getrennt nach ρ = 2 und ρ = 1. Sie kommt in 31 der 83 übrigen Spektralprofile vor (eigene Zählung).
+
 ## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundzwanzigster Teil: Lesenotiz zur Gröbner-Probe, Vermerk zu Toeplitz-Rängen
 
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
