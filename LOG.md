@@ -4573,3 +4573,93 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stufe15-uebergabe.md` und `erkundung/begleitchat-uebergabe.md` nachgeführt: Stufe 15 beendet, B-042 geprüft; Einreichung bei Palomar in einem eigenen Chatfenster. Entscheidung von Justus vom 08.12.2026: Der Palomar-Eintrag steht für sich und ist nicht an einen Zenodo-Artikel gekoppelt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundvierzigster Teil: Kern m = 24, Gegenlesung zur Steigung 5, Paarrelationen bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-kern-24.md` zu PR #768: Kern m = 24, ℓ = 25 über F₂ exakt gebaut; über F₂ kein Konik-Rahmen, aber als Kleinkörpereffekt (auch die Sechserkerne scheitern dort); über F₄ offen.
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-gegenlesung-fable-rang-zwei.md` (ChatGPT, unverändert), Lesenotiz daneben: alle fünf Kontrollpunkte tragen.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-f12-pol.md` (ChatGPT, unverändert), Lesenotiz daneben: bei ρ ≤ 2 r ≤ 7 und Λ-Paare unabhängig; Gegenstücke zu (FL) außerhalb von Λ; fehlend ein Mischrelations-Ranglemma.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundvierzigster Teil: zwei Aufträge und Übergabe an einen neuen Begleitchat
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-kern-24-f4.md`: Entscheidung, ob der Kern m = 24, ℓ = 25 über F₄ einen Konik-Rahmen trägt.
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-f12-pol.md`: Gegenlesung von (FP1) bis (FP18).
+- `erkundung/begleitchat-uebergabe.md` auf den Stand vom 08.12.2026, 20:30 Uhr gebracht; der Begleitchat wird in einem frischen Fenster fortgesetzt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundvierzigster Teil: mathematischer Stand in der Übergabe
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/begleitchat-uebergabe.md`: neuer Abschnitt „Mathematischer Stand“ (A₉ und Steigung 5: was steht, was gescheitert ist, offene Lücke, Lesereihenfolge), Stand 20:45 Uhr.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundvierzigster Teil: Gegenlesung zu kurzen Paarrelationen bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-f12-pol.md` zu PR #771 (Opus-Gegenlesung von `chatgpt-a9-f12-pol.md`): alle fünf Kontrollpunkte tragen unter den übernommenen Eingängen; bei ρ ≤ 2 r ≤ 7 und Λ-Paare unabhängig (FP9). Korrekturen an (FP4), (FP6), (FP7), (FP9) und (FP18); ρ ≤ 2 geht nur über dim 𝒞 ≤ 2 ein. Rechenblock vom Chat neu ausgeführt, gleiche Ausgabe.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundvierzigster Teil: Auftrag zum Mischrelations-Ranglemma bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-mischrelation.md`: Mischrelations-Ranglemma zu (FP18) bei ρ ≤ 2, erst r = 7 (Einheitsrelation einer äußeren Geraden), dann r ≤ 6; Abbruchregel nach Teilfrage 1.
+- Lesenotiz `pruefung-opus-gegenlesung-a9-f12-pol.md` ergänzt: Die Tabelle aus DQ §3 war in PR #544 Kontrollpunkt und trägt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundvierzigster Teil: Mischrelations-Ranglemma bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-mischrelation.md` (ChatGPT, unverändert), Lesenotiz `pruefung-chatgpt-a9-mischrelation.md` daneben: beide Teilfragen nach ChatGPT konditional geschlossen, also dim R = 3 bei ρ ≤ 2 unverträglich; Werkzeuge (MR1) bis (MR7) an einer gemeinsamen Defektwurzel. Gegenlesung außerhalb von ChatGPT steht aus; Beobachtung des Chats, dass §3 den Fall r = 7 schon selbst deckt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundvierzigster Teil: Kern m = 24 über F₄
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-kern-24-f4.md` zu PR #776: Rahmen über F₄ nicht entschieden; ausgeschlossen sind Rahmen mit Zeilen nur in F₂-rationalen y-Punkten; Positivkontrolle nur mit auf F₂ beschränkten y-Punkten erfüllt; Kern-Instanz nicht gestartet. Kein weiterer Rechenlauf ohne strukturelle Aussage (Lokalisierung von Rahmen entlang der Blockzerlegung).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundvierzigster Teil: Gegenlesung der Mischrelation und Lokalisierung von Rahmen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-mischrelation.md`: Gegenlesung von (MR1) bis (MR7) und der Frage, ob §3 den Fall r = 7 schon deckt; ein Rechenblock zu (MR2) und Büscheltest erlaubt.
+- Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-rahmen-lokalisierung.md`: Lassen sich Konik-Rahmen auf Blocksummen entlang der Summanden lokalisieren? Abbruchregel nach Teilfrage 1; Hinweis auf Shitovs Gegenbeispiel zur Direktsummen-Vermutung.
+- Kein Folgelauf von Claude Code zum Kern über F₄ ohne strukturelle Aussage.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundvierzigster Teil: Lokalisierung von Konik-Rahmen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-rahmen-lokalisierung.md` (ChatGPT, unverändert), Lesenotiz `pruefung-chatgpt-rahmen-lokalisierung.md` daneben: Teilfrage 1 schließt nicht. Lineare Daten zerfallen, Biorthogonalität nicht; kleinster Projektionsfehler schon bei zwei Gruppen der Breite eins (vom Chat nachgerechnet), kein Gegenbeispiel zur Lokalisierung selbst. Fehlend das Lemma (LR), eine Rangadditivität für die Etikettenräume.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfzigster Teil: Ideenhebel und Literaturauftrag zur Steigung 5
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Entscheidung von Justus vom 08.12.2026: Der Strang Steigung 5 ruht nicht; zuerst die Ideenhebel Fable und Astra.
+- Neue Begleitdatei `erkundung/steigung-fuenf/begleitdatei-konik-rahmen.md`: in sich geschlossene Darstellung von Problem, Konik-Rahmen, gleichwertigen Formen und gescheiterten Wegen, für Modelle ohne Repozugang.
+- Neue Aufträge: an Fable `erkundung/steigung-fuenf/auftrag-fable-biorthogonalitaet.md` (Mechanismus aus (iii) und (KR) für eine skalierende Schranke), an Astra `erkundung/steigung-fuenf/auftrag-astra-biorthogonalitaet.md` (Gegenseite: (LR) und der Kern m = 24), an die Gemini-App `erkundung/steigung-fuenf/auftrag-gemini-app-konik-rahmen.md` (in Teilschritten mit OK), an ChatGPT `erkundung/literatur/auftrag-chatgpt-direktsummen.md` (Rangadditivität auf direkten Summen; Ersatz für Gemini Deep Research).
+- Die Batches an Fable und Astra sind bezahlt und gehen erst nach Freigabe der einzelnen Anfrage durch Justus ab.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

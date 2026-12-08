@@ -21,7 +21,11 @@
 # 402/83 for <3,2,m>, MatMulRank.ChallengeSlope40283 against MatMulRank.SolutionSlope40283, same
 # steps and the same control) and, from S14-R1-A on, `comparatorBundle.json` (stage 14, Yang + 1
 # for m >= 12 and the slope 1647/340 for <3,2,m>, both names in theorem_names,
-# MatMulRank.ChallengeBundle against MatMulRank.SolutionBundle, same steps and the same control). The
+# MatMulRank.ChallengeBundle against MatMulRank.SolutionBundle, same steps and the same control) and,
+# from S15-R2-A on, `comparatorBundle6313.json` (stage 15, Yang + 1 for m >= 12 and the slope
+# 63/13 for <3,2,m>, both names in theorem_names, MatMulRank.ChallengeBundle6313 against
+# MatMulRank.SolutionBundle6313, same steps and the same control). Each pair is handled with its
+# own configuration only, so the two bundle pairs are never imported together. The
 # configuration files under lean/ are only read; the NanoDa variants are written to
 # $RUNNER_TEMP and copied into lean/ for run A only. Nothing is submitted anywhere.
 
@@ -39,8 +43,9 @@ on:
       - "lean/comparator328.json"
       - "lean/comparatorSlope40283.json"
       - "lean/comparatorBundle.json"
+      - "lean/comparatorBundle6313.json"
   push:
-    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14]
+    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15]
     paths:
       - ".github/workflows/comparator.yml"
       - "lean/**"
@@ -71,8 +76,8 @@ jobs:
           tc="$(tr -d '[:space:]' < lean-toolchain)"
           echo "lean-toolchain: $tc"
           echo "LEAN_TOOLCHAIN=$tc" >> "$GITHUB_ENV"
-          sha256sum comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json comparator328.json comparatorSlope40283.json comparatorBundle.json MatMulRank/*.lean
-          cat comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json comparator328.json comparatorSlope40283.json comparatorBundle.json
+          sha256sum comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json comparator328.json comparatorSlope40283.json comparatorBundle.json comparatorBundle6313.json MatMulRank/*.lean
+          cat comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json comparator328.json comparatorSlope40283.json comparatorBundle.json comparatorBundle6313.json
 
       - name: Install elan, toolchain and bubblewrap
         run: |
@@ -108,7 +113,7 @@ jobs:
           set -uo pipefail
           BWRAP="$(command -v bwrap)"
           fail=0
-          for pair in 444:comparator.json 327:comparator327.json fam:comparatorFamily.json fam3:comparatorFamily3.json 328:comparator328.json slope:comparatorSlope40283.json bundle:comparatorBundle.json; do
+          for pair in 444:comparator.json 327:comparator327.json fam:comparatorFamily.json fam3:comparatorFamily3.json 328:comparator328.json slope:comparatorSlope40283.json bundle:comparatorBundle.json bundle6313:comparatorBundle6313.json; do
             tag="${pair%%:*}"; cfg="${pair#*:}"
             O="$RUNNER_TEMP/cmp$tag"; mkdir -p "$O/judge/home" "$O/judge/tmp"
             python3 - "$cfg" "$O/nanoda.json" "$O/judge/control-axioms.json" "$B/nanoda_bin" <<'EOF'
