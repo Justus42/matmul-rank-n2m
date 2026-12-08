@@ -2,11 +2,17 @@
 """Helper for .github/workflows/lean-project.yml (task S1-14).
 
 Subcommands:
-  gen-check LEAN_DIR OUT_FILE
+  gen-check LEAN_DIR OUT_FILE [main|s15]
       Write a Lean file that imports every module of the library under
       LEAN_DIR/YangBounds and, for each main theorem, runs `#print axioms`
       and logs one machine-readable line `AXIOM-RESULT|<name>|<axioms>`.
       Missing theorems are reported as `AXIOM-RESULT|<name>|MISSING`.
+      With `s15` (S15-R1-A) the file imports only SOLUTION_MODULES_S15 and
+      reports MAIN_THEOREMS_S15; it never imports MatMulRank.SolutionBundle.
+  import-guard FILE...
+      Fail if a file imports both modules of a pair in EXCLUSIVE_IMPORTS.
+  axiom-report-s15 CHECK_LOG
+      Classify the theorems of MAIN_THEOREMS_S15 from the separate check.
   sorry-report LEAN_DIR BUILD_LOG
       Print every `declaration uses 'sorry'` warning of the build log and every
       `sorry` token in the Lean sources outside comments.
@@ -298,6 +304,21 @@ MAIN_THEOREMS += [(label, name) for label, name in [
     ("S14: final theorem 1647 m <= 340 R<3,2,m> with the definitions of the statement file (MatMulRank/SolutionBundle.lean)",
      "MatMulRank.rank_three_two_slope_1647_340"),
 ] if name not in _main_names]
+# S15-R1-A: stage 15 (protocol 0.17), gate item 1: the project theorem 63 m <= 13 R<3,2,m> over
+# every field (SlopeSixtyThreeFinal.lean). The other three rows are intermediate statements that
+# come along with the six ported files; two of them assume 2 != 0 and hold only under that
+# hypothesis. None of them gets a status of its own.
+_main_names = {name for _, name in MAIN_THEOREMS}
+MAIN_THEOREMS += [(label, name) for label, name in [
+    ("S15: slope 63 m <= 13 R<3,2,m>, every field, project definitions (SlopeSixtyThreeFinal.lean)",
+     "YangBounds.lower_bound_slope_63_13"),
+    ("S15: intermediate statement, algorithm length, every field (SlopeSixtyThreeFinal.lean)",
+     "YangBounds.slope_63_13_algorithm_length"),
+    ("S15: intermediate statement, only under the hypothesis 2 != 0 (SlopeSixtyThree.lean)",
+     "YangBounds.lower_bound_slope_63_13_ne_two"),
+    ("S15: intermediate statement, algorithm length, only under the hypothesis 2 != 0 (SlopeSixtyThree.lean)",
+     "YangBounds.slope_63_13_algorithm_length_ne_two"),
+] if name not in _main_names]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
@@ -342,6 +363,28 @@ SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank
                     # S14-R1-A: the bundle theorem and the Solution module of stage 14.
                     "MatMulRank.YangPlusOneBundle", "MatMulRank.SolutionBundle"]
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
+# S15-R1-A (protocol 0.17, stage 15; requirement 2 of the repository owner's start message):
+# MatMulRank.SolutionBundle and the stage-15 solution module MatMulRank.SolutionBundle6313 both
+# declare MatMulRank.rank_three_two_yang_plus_one, so no generated file may import both. The
+# stage-15 solution module is therefore NOT in SOLUTION_MODULES (the main check, which imports
+# MatMulRank.SolutionBundle). It is checked in a separate file, `gen-check LEAN_DIR OUT s15`,
+# which imports only the modules in SOLUTION_MODULES_S15 and reports MAIN_THEOREMS_S15.
+# `import-guard FILE...` fails if any of the given files imports both modules of a pair below;
+# gen-check applies the same test to the file it writes.
+EXCLUSIVE_IMPORTS = [("MatMulRank.SolutionBundle", "MatMulRank.SolutionBundle6313")]
+S15_SOLUTION_FILE = "MatMulRank/SolutionBundle6313.lean"
+SOLUTION_MODULES_S15 = ["MatMulRank.Definitions", "YangBounds.SlopeSixtyThreeFinal",
+                        "MatMulRank.SolutionBundle6313"]
+MAIN_THEOREMS_S15 = [
+    ("S15: slope 63 m <= 13 R<3,2,m>, every field, project definitions (SlopeSixtyThreeFinal.lean)",
+     "YangBounds.lower_bound_slope_63_13"),
+    ("S15: Yang + 1 for m >= 12, bundle theorem (MatMulRank/YangPlusOneBundle.lean)",
+     "MatMulRank.yang_plus_one_from_twelve"),
+    ("S15: Yang + 1 for m >= 12 with the definitions of the statement file (MatMulRank/SolutionBundle6313.lean)",
+     "MatMulRank.rank_three_two_yang_plus_one"),
+    ("S15: slope 63 m <= 13 R<3,2,m> with the definitions of the statement file (MatMulRank/SolutionBundle6313.lean)",
+     "MatMulRank.rank_three_two_slope_63_13"),
+]
 
 
 def summary(text: str) -> None:
@@ -361,10 +404,47 @@ def modules(lean_dir: Path) -> list[str]:
     return mods + SOLUTION_MODULES
 
 
-def gen_check(lean_dir: Path, out: Path) -> None:
-    lines = [f"import {m}" for m in modules(lean_dir)]
+def imported_modules(text: str) -> set[str]:
+    """Module names of all `import` / `public import` lines of a Lean file."""
+    mods = set()
+    for line in text.splitlines():
+        m = re.match(r"\s*(?:public\s+)?(?:meta\s+)?import\s+(.*)$", line)
+        if m:
+            mods.update(m.group(1).split())
+    return mods
+
+
+def exclusive_violations(mods: set[str]) -> list[tuple[str, str]]:
+    return [(a, b) for a, b in EXCLUSIVE_IMPORTS if a in mods and b in mods]
+
+
+def import_guard(files: list[Path]) -> None:
+    fail = False
+    for f in files:
+        bad = exclusive_violations(imported_modules(f.read_text(encoding="utf-8")))
+        for a, b in bad:
+            print(f"::error file={f}::imports both {a} and {b}")
+            print(f"IMPORT-GUARD|{f}|{a} + {b}|BOTH")
+            fail = True
+        if not bad:
+            print(f"IMPORT-GUARD|{f}|OK")
+    if fail:
+        sys.exit(1)
+
+
+def gen_check(lean_dir: Path, out: Path, which: str = "main") -> None:
+    if which == "main":
+        mods, theorems = modules(lean_dir), MAIN_THEOREMS
+    elif which == "s15":
+        mods, theorems = list(SOLUTION_MODULES_S15), MAIN_THEOREMS_S15
+    else:
+        sys.exit(f"unknown check set {which}")
+    bad = exclusive_violations(set(mods))
+    if bad:
+        sys.exit(f"gen-check {which}: would import both modules of {bad}")
+    lines = [f"import {m}" for m in mods]
     lines += ["", "open Lean Elab Command", "", "run_cmd do", "  let env ← getEnv"]
-    for _, name in MAIN_THEOREMS:
+    for _, name in theorems:
         lines += [
             f"  if env.contains `{name} then",
             f"    elabCommand (← `(#print axioms $(mkIdent `{name})))",
@@ -453,6 +533,37 @@ def sorry_report(lean_dir: Path, build_log: Path) -> None:
     if intended or intended_tokens:
         md += [f"- `{t}`" for t in intended + intended_tokens] + [""]
     summary("\n".join(md))
+
+
+def axiom_report_s15(check_log: Path) -> None:
+    """Axiom result for the separate stage-15 check (MatMulRank.SolutionBundle6313)."""
+    log = check_log.read_text(encoding="utf-8", errors="replace")
+    found = {}
+    for m in re.finditer(r"AXIOM-RESULT\|([^|\n]+)\|([^\n]*)", log):
+        found[m.group(1).strip()] = m.group(2).strip()
+    md = ["### Axioms, separate check of `MatMulRank.SolutionBundle6313` (stage 15)", "",
+          "| Result | Theorem | Lean name | Axioms |", "|---|---|---|---|"]
+    counts = {}
+    print("=" * 72)
+    print("AXIOM RESULT, STAGE 15 SOLUTION MODULE (separate file)")
+    for label, name in MAIN_THEOREMS_S15:
+        raw = found.get(name)
+        if raw is None or raw == "MISSING":
+            status, axs = "MISSING", []
+        else:
+            axs = sorted({a.strip() for a in raw.split(",") if a.strip()})
+            extra = [a for a in axs if a not in STANDARD and a != "sorryAx"]
+            status = "OTHER" if extra else ("SORRY" if "sorryAx" in axs else "STANDARD")
+        counts[status] = counts.get(status, 0) + 1
+        print(f"  S15-AXIOMS|{name}|{status}|{', '.join(axs)}")
+        if status == "SORRY":
+            print(f"::warning title=SORRY {name}::{label}")
+        elif status in ("OTHER", "MISSING"):
+            print(f"::error title={status} {name}::{label}")
+        md.append(f"| **{status}** | {label} | `{name}` | {', '.join(f'`{a}`' for a in axs) or '–'} |")
+    print("S15-TOTAL: " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
+    print("=" * 72)
+    summary("\n".join(md + [""]))
 
 
 def axiom_report(check_log: Path) -> None:
@@ -579,7 +690,11 @@ def axiom_report(check_log: Path) -> None:
 def main() -> None:
     cmd, args = sys.argv[1], sys.argv[2:]
     if cmd == "gen-check":
-        gen_check(Path(args[0]), Path(args[1]))
+        gen_check(Path(args[0]), Path(args[1]), args[2] if len(args) > 2 else "main")
+    elif cmd == "import-guard":
+        import_guard([Path(a) for a in args])
+    elif cmd == "axiom-report-s15":
+        axiom_report_s15(Path(args[0]))
     elif cmd == "sorry-report":
         sorry_report(Path(args[0]), Path(args[1]))
     elif cmd == "axiom-report":
