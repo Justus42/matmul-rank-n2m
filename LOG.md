@@ -4366,3 +4366,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Versuch `versuche/V-C4-a9-koeffizientenspann.md`, Text aus §3 des Berichts, nach Absprache mit Justus vom 08.12.2026.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundzwanzigster Teil: Spektralprofile von A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-profile.md` (ChatGPT, von Justus übergeben, unverändert), Lesenotiz `pruefung-chatgpt-a9-profile.md` und Nachrechnung `pruefung-chatgpt-a9-profile.py` daneben. Die Aufzählung (195 Profile, 83 übrig) ist mit einem eigenen Programm nachgerechnet und stimmt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
