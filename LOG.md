@@ -4618,3 +4618,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz `pruefung-opus-gegenlesung-a9-f12-pol.md` ergänzt: Die Tabelle aus DQ §3 war in PR #544 Kontrollpunkt und trägt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundvierzigster Teil: Mischrelations-Ranglemma bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-mischrelation.md` (ChatGPT, unverändert), Lesenotiz `pruefung-chatgpt-a9-mischrelation.md` daneben: beide Teilfragen nach ChatGPT konditional geschlossen, also dim R = 3 bei ρ ≤ 2 unverträglich; Werkzeuge (MR1) bis (MR7) an einer gemeinsamen Defektwurzel. Gegenlesung außerhalb von ChatGPT steht aus; Beobachtung des Chats, dass §3 den Fall r = 7 schon selbst deckt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
