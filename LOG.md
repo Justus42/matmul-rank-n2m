@@ -4357,3 +4357,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-profile.md`: alle Spektralprofile von A₉ aufzählen und mit Eigenwertbudget und Produktrangfilter auf das bearbeitete Profil zurückführen oder ausschließen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundzwanzigster Teil: Route über C₄ bei A₉ als Versuch abgelegt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-c4-ablage.md` (ChatGPT, von Justus übergeben, unverändert), Lesenotiz `pruefung-chatgpt-c4-ablage.md` daneben. ChatGPT rät zur Ablage.
+- Neuer Versuch `versuche/V-C4-a9-koeffizientenspann.md`, Text aus §3 des Berichts, nach Absprache mit Justus vom 08.12.2026.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
