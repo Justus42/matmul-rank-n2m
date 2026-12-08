@@ -40,7 +40,7 @@
 # S13-R3-A: the same for the slope 402/83 for <3,2,m> (stage 13): `#print axioms` for
 # MatMulRank.rank_three_two_slope_402_83 from MatMulRank.SolutionSlope40283 and for the project
 # final theorem YangBounds.lower_bound_slope_402_83 behind it, and `leanchecker --fresh` on
-# MatMulRank.SolutionSlope40283. A further step runs .github/scripts/s13_dependencies.lean,
+# MatMulRank.SolutionSlope40283. A further step runs .github/scripts/s13_dependencies.lean.txt,
 # which lists the declarations of YangBounds and MatMulRank the final theorem depends on
 # (source of lean/prosa/s13_abhaengigkeiten.md); its output is kept as a run artifact.
 #
@@ -49,7 +49,7 @@
 # MatMulRank.rank_three_two_slope_1647_340 from MatMulRank.SolutionBundle and for the project
 # theorems behind them (MatMulRank.yang_plus_one_from_twelve, YangBounds.lower_bound_slope_1647_340),
 # and `leanchecker --fresh` on MatMulRank.SolutionBundle. A further step runs
-# .github/scripts/s14_dependencies.lean, which lists the declarations of YangBounds and
+# .github/scripts/s14_dependencies.lean.txt, which lists the declarations of YangBounds and
 # MatMulRank each of the two final theorems depends on (source of
 # lean/prosa/s14_abhaengigkeiten.md); its output is kept as a run artifact.
 #
@@ -74,16 +74,16 @@ on:
   pull_request:
     paths:
       - ".github/workflows/zweitlauf.yml"
-      - ".github/scripts/s13_dependencies.lean"
-      - ".github/scripts/s14_dependencies.lean"
-      - ".github/scripts/s15_dependencies.lean"
+      - ".github/scripts/s13_dependencies.lean.txt"
+      - ".github/scripts/s14_dependencies.lean.txt"
+      - ".github/scripts/s15_dependencies.lean.txt"
   push:
     branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15]
     paths:
       - ".github/workflows/zweitlauf.yml"
-      - ".github/scripts/s13_dependencies.lean"
-      - ".github/scripts/s14_dependencies.lean"
-      - ".github/scripts/s15_dependencies.lean"
+      - ".github/scripts/s13_dependencies.lean.txt"
+      - ".github/scripts/s14_dependencies.lean.txt"
+      - ".github/scripts/s15_dependencies.lean.txt"
       - "lean/**"
 
 permissions:
@@ -311,8 +311,8 @@ jobs:
         working-directory: target/lean
         run: |
           set -euo pipefail
-          prog=../.github/scripts/s13_dependencies.lean
-          echo "program: .github/scripts/s13_dependencies.lean sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
+          prog=../.github/scripts/s13_dependencies.lean.txt
+          echo "program: .github/scripts/s13_dependencies.lean.txt sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
           mkdir -p "$RUNNER_TEMP/deps"
           cp "$prog" "$RUNNER_TEMP/deps/s13_dependencies.lean"
           {
@@ -337,8 +337,8 @@ jobs:
         working-directory: target/lean
         run: |
           set -euo pipefail
-          prog=../.github/scripts/s14_dependencies.lean
-          echo "program: .github/scripts/s14_dependencies.lean sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
+          prog=../.github/scripts/s14_dependencies.lean.txt
+          echo "program: .github/scripts/s14_dependencies.lean.txt sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
           mkdir -p "$RUNNER_TEMP/deps14"
           cp "$prog" "$RUNNER_TEMP/deps14/s14_dependencies.lean"
           {
@@ -363,12 +363,12 @@ jobs:
         working-directory: target/lean
         run: |
           set -euo pipefail
-          prog=../.github/scripts/s15_dependencies.lean
+          prog=../.github/scripts/s15_dependencies.lean.txt
           if [ ! -f MatMulRank/SolutionBundle6313.lean ]; then
             echo "S15-DEPS|MatMulRank/SolutionBundle6313.lean not present on this commit, step skipped"
             exit 0
           fi
-          echo "program: .github/scripts/s15_dependencies.lean sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
+          echo "program: .github/scripts/s15_dependencies.lean.txt sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
           # Requirement of the repository owner: MatMulRank.SolutionBundle6313 and
           # MatMulRank.SolutionBundle are never imported together. The program imports exactly
           # MatMulRank.SolutionBundle6313 of the four bundle modules.
