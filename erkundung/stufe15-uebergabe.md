@@ -50,6 +50,7 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 - Paket E als Lean-Paket 24 beauftragt: `steigung-150-31/auftrag-lean-paket-24-endsatz.md`: (20) für 𝒟′, Zählung, (21), RET-v, Endsätze über jedem Körper, Kopierliste für die Portierung.
 - **Paket 24 liegt vor** (PR #722, Lesenotiz `steigung-150-31/lean/pruefung-paket-24.md`): `slope_63_13_moving`, `slope_63_13_algorithm_length`, `lower_bound_slope_63_13` über jedem Körper, ohne offene Annahme. Sechs Dateien zur Portierung in Bau-Reihenfolge: `SlopeSixtyThree`, `SlopeSixtyThreeCharTwo` (Paket 20), `SlopeConstantInputs` (21), `SlopeQuotientKappa` (22), `SlopeQuadraticReturn` (23), `SlopeSixtyThreeFinal` (24). Die Lean-Erkundung ist damit abgeschlossen; als Nächstes kommt Schritt 2 des Ablaufs, der Protokollentwurf.
 - **Protokollentwurf liegt vor:** `erkundung/stufe15-protokollentwurf.md`, mit fünf offenen Entscheidungen in Abschnitt 4. Beschließen kann nur Justus.
+- **Version 0.17 vorbereitet:** Pull Request des Begleitchats mit `PROTOKOLL.md` und `CLAUDE.md`, auf Freigabe von Justus vom 08.12.2026. Stufe 15 als Bündel aus Yang + 1 ab m = 12 und 63/13; Ausgangsstand `main` bei `2b69539`. Nach dem Merge folgt die Startnachricht von Justus.
 - **Entscheidung von Justus (08.12.2026):** In die Einreichung kommt nur, was über jedem Körper gilt, also auch in Charakteristik 2. Der Zusatz 2070/427 bei 2 ≠ 0 aus Paket 20 entfällt.
 
 ## Arbeitsweise mit Justus

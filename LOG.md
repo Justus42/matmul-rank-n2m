@@ -4289,3 +4289,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Auf Anweisung von Justus geändert: `lit/QUELLEN.md`.** Neue Zeile Alejos26 für `Sergio280/lean-kronecker-tensor-rank`, dazu ein Nachtrag bei den offenen Quellenfragen. Gelesen wurden README und Kopf des Satzes in einem flachen Klon; nichts ausgeführt, nichts gebaut, kein Code übernommen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/` und `ergebnisse/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtzehnter Teil: Protokoll 0.17 mit Stufe 15 als Pull Request vorbereitet
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Auf Freigabe von Justus vom 08.12.2026 geändert: `PROTOKOLL.md` und `CLAUDE.md`.** Beschlossen ist der Text erst mit dem Merge durch Justus.
+- `PROTOKOLL.md`: Version 0.17; neuer Abschnitt zu Stufe 15 nach `erkundung/stufe15-protokollentwurf.md` (zweite Fassung), Ausgangsstand `main` bei `2b69539`; dazu der Satz unter „Stufenwechsel“, das Ziel der Stufe in der Zeile 3×2×m von Abschnitt 2, die Budgetzeile und die Liste der Fortschrittsregeln in Abschnitt 6, der Sammelzweig in 11.1 und die Grenzen in 11.4.
+- `CLAUDE.md`: Punkte 2 und 3 und der Absatz für den Orchestrator auf Stufe 15 umgestellt. Der Absatz nennt den zweiten Satz der Aussagen-Datei nicht beim Namen und nennt keinen Prüfstand, weil Prüfer die Datei eingeblendet bekommen.
+- Gegenüber dem Entwurf im Protokolltext geändert: die Importangabe zur Portierung genauer gefasst, die Regel zur Gültigkeit nach 5.4 ausgeschrieben, der Bündelsatz als Zwischenaussage ohne Status benannt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
