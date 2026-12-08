@@ -29,25 +29,27 @@ project:
     For a field K, the tensor rank R_K(<n,l,m>) is the least number r of products in a bilinear
     algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for the product of an n x l and an
     l x m matrix over K (alpha_t, beta_t linear forms, C_t fixed matrices). This entry proves
-    two statements in Lean 4 with Mathlib, both for every field K, with no assumption on the
-    characteristic of K, or on whether K is finite or algebraically closed:
+    two statements in Lean 4 with Mathlib (statements in MatMulRank/ChallengeBundle6313.lean,
+    proofs in MatMulRank/SolutionBundle6313.lean), both for every field K, with no assumption
+    on the characteristic of K, or on whether K is finite or algebraically closed:
     (A) 24m + 7 <= 5 R_K(<3,2,m>) for every natural number m >= 12;
     (B) 63m <= 13 R_K(<3,2,m>) for every natural number m.
     Background. Yang's lower bound for <3,2,m>, m >= 3, is ceil((24m + 2)/5) (J. Yang,
     arXiv:2609.14393, Theorem 1), and Tsyganov, Parkina, Samsonov and Rakhuba prove
     R > 24m/5 (arXiv:2609.22054). Both have slope 24/5 in m. Hopcroft and Kerr's formula
-    gives the upper bound 5m.
+    gives the upper bound 5m for m >= 3.
     What the entry adds. Statement (A) is Yang's bound plus one, ceil((24m + 7)/5), for every
-    m >= 12. For m = 5k + 2 and m = 5k + 3 this is the content of entries
+    m >= 12. For m = 5k + 2 and m = 5k + 3 with m >= 12 this is the content of entries
     PALOMAR-2026-11-30-000043 and PALOMAR-2026-12-03-000060 in the same repository; new in (A)
     are the residue classes 0, 1 and 4 modulo 5. Statement (B) has slope 63/13 = 4.846...
     instead of 24/5 = 4.8; the difference is 3/65. It is a small step, and it holds in every
     characteristic. As integer bounds, (A) is at least as strong as (B) for 12 <= m <= 31;
     (B) first exceeds (A) at m = 32, and does so for every m >= 47; for 3 <= m <= 11, (B)
     gives Yang's value, and nothing new is claimed for m <= 11.
-    Limitations. The entry does not determine any rank: the upper bound 5m is not formalised
-    here for these formats and is not part of the compared statements, and the gap between
-    the bounds grows linearly in m. A literature search conducted on 8 December 2026
+    Limitations. The entry does not determine any new rank. For 3 <= m <= 6 the bound (B),
+    like Yang's, equals the upper bound 5m; these ranks were known. For larger m a gap to the
+    upper bound remains and grows linearly in m. The upper bound is not formalised here for
+    these formats and is not part of the compared statements. A literature search conducted on 8 December 2026
     (lit/LESUNG-2026-12-08-S15.md in the repository) found, among the accessible sources,
     neither a lower bound for <3,2,m> with slope above 24/5 over any field nor a bound above
     ceil((24m + 2)/5) for any m >= 12. The search is not exhaustive; whether the two bounds
@@ -100,8 +102,9 @@ sources:
     type: original-proof
     relationship: other
     note: >-
-      First presented in this repository (ergebnisse/schranken-32m.md). The proofs are not
-      taken from a published source. Literature search of 8 December 2026
+      First written down in this repository (ergebnisse/schranken-32m.md); this describes the
+      history of the repository and is no claim of priority. The proofs are not taken from a
+      published source. Literature search of 8 December 2026
       (lit/LESUNG-2026-12-08-S15.md): neither a lower bound for <3,2,m> with slope above 24/5
       nor a bound above ceil((24m + 2)/5) for m >= 12 was found among the accessible sources.
       The search is not exhaustive. Novelty is not established, and no priority is claimed.
