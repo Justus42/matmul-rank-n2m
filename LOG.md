@@ -4694,3 +4694,12 @@ Außerhalb der Stufen. Setzt keinen Status. Einreichen tut nur Justus; kein Agen
 - **Fremdmodelle** (jede Anfrage von Justus einzeln freigegeben, 21:14 UTC): Gemini 4 Neon, Sprachkontrolle der Metadaten, `palomar/nacharbeit/gemini/b6313-sprache.md`, etwa 0,17 US-$; GPT 6.2 Sol (high, Batch `openrouter:batch-1796764562-1LjxFGVpJ0AjSmL0uNhV`), Probelauf zu Text und Aussagen, `palomar/nacharbeit/openrouter/b6313-probelauf-sol.md`, 0,04 US-$. Beide außerhalb der Fälle von Abschnitt 5.5, auf ausdrückliche Entscheidung von Justus. Sol: beide Sätze stimmen mit den Formeln überein; berichtigt wurden die Obergrenze 5m (erst ab m ≥ 3) und der Satz zu den Rängen (für 3 ≤ m ≤ 6 trifft 63/13 den bekannten Rang 5m). Die Anmerkungen zu Docstrings der Aussagen-Datei sind nicht umgesetzt (Entscheidung von Justus): kein Fehler der Aussage, und die Datei bleibt unverändert.
 - **Verbrauch:** keine Subagenten; zwei Fremdmodell-Anfragen, zusammen etwa 0,21 US-$.
 - Nicht geändert: alle Dateien unter `lean/YangBounds/` und `lean/MatMulRank/`, `CLAUDE.md`, `PROTOKOLL.md` außer der genannten Tabellenzeile, `pruefvermerke/`, `behauptungen/`. Keine Einreichung.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundfünfzigster Teil: ρ = 3 bei A₉ und Literatur zur Rangadditivität
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-rho3-ersatz.md` (ChatGPT, unverändert), Lesenotiz `pruefung-chatgpt-a9-rho3-ersatz.md` daneben: kein Ersatz für die gemeinsame Defektwurzel im Sinn von (MR1); exakte wurzelfreie Quotientengleichung (RE5) und Konsistenzoperator (RE6, RE7); Deckungsbedingung (RE9), Injektivität vom Chat nachgerechnet; kleinster offener Fall (9, 1, 0) mit leerer Defektgerade, fehlend (RE11).
+- Neue Datei `erkundung/literatur/chatgpt-direktsummen.md` (ChatGPT mit Websuche, unverändert), Notiz `chatgpt-direktsummen-notiz.md` daneben: positive Fälle der Direktsummen-Additivität und Shitovs Gegenbeispiele; zu (LR) nichts Einschlägiges; Hinweis aus der Büscheltheorie auf eine Endomorphismus-Fassung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
