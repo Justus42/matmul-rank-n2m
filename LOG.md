@@ -4583,3 +4583,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-f12-pol.md` (ChatGPT, unverändert), Lesenotiz daneben: bei ρ ≤ 2 r ≤ 7 und Λ-Paare unabhängig; Gegenstücke zu (FL) außerhalb von Λ; fehlend ein Mischrelations-Ranglemma.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundvierzigster Teil: zwei Aufträge und Übergabe an einen neuen Begleitchat
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-kern-24-f4.md`: Entscheidung, ob der Kern m = 24, ℓ = 25 über F₄ einen Konik-Rahmen trägt.
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-f12-pol.md`: Gegenlesung von (FP1) bis (FP18).
+- `erkundung/begleitchat-uebergabe.md` auf den Stand vom 08.12.2026, 20:30 Uhr gebracht; der Begleitchat wird in einem frischen Fenster fortgesetzt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
