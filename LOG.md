@@ -4626,3 +4626,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-mischrelation.md` (ChatGPT, unverändert), Lesenotiz `pruefung-chatgpt-a9-mischrelation.md` daneben: beide Teilfragen nach ChatGPT konditional geschlossen, also dim R = 3 bei ρ ≤ 2 unverträglich; Werkzeuge (MR1) bis (MR7) an einer gemeinsamen Defektwurzel. Gegenlesung außerhalb von ChatGPT steht aus; Beobachtung des Chats, dass §3 den Fall r = 7 schon selbst deckt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundvierzigster Teil: Kern m = 24 über F₄
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-kern-24-f4.md` zu PR #776: Rahmen über F₄ nicht entschieden; ausgeschlossen sind Rahmen mit Zeilen nur in F₂-rationalen y-Punkten; Positivkontrolle nur mit auf F₂ beschränkten y-Punkten erfüllt; Kern-Instanz nicht gestartet. Kein weiterer Rechenlauf ohne strukturelle Aussage (Lokalisierung von Rahmen entlang der Blockzerlegung).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
