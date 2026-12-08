@@ -4750,3 +4750,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/steigung-fuenf/gemini-app-konik-rahmen.md` (Gemini-App, unverändert), Notiz daneben: Begleitoperator T; unabhängige Herleitung der Paarzerlegung; offener Fall Rang-zwei-B_s als nichtkommutatives (A, B).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundfünfzigster Teil: Aufträge zu Rang-zwei-Spalten und zu den Sechserkernen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-rang-zwei-spalten.md`: Schranke (B2) für Konik-Rahmen mit Rang-zwei-B_s, Anwendung auf den Kern m = 24 über F₄. Fable als Rückfall nach Absprache mit Justus (09.12.2026).
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-paartest-sechserkerne.md`: Schnitttest (P1) am einzelnen Sechserkern und an allen dreißig Sechserkernen über F₄ und F₁₆.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
