@@ -4348,3 +4348,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch Runde 1:** 4 Threads, 0 Subagenten der Threads, 0 Fremdmodell-Anfragen. Dauer aus Git: vom Start-Eintrag (Merge `9b755e5`, 13:54:16 UTC) bis zur letzten Lieferung (`3a41ea3`, 14:21:40 UTC) etwa 27 Minuten, bis zum letzten Merge der Runde (`bdeedbd`, 14:30:28 UTC) etwa 36 Minuten. **Stufe 15 bisher:** 1 Runde, 5 Threads (vor Runde 1: 1, Runde 1: 4), 0 von 3 Fremdmodell-Anfragen.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` auf `main`, `erkundung/`, `ergebnisse/` und `lit/`, `README.md`.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertzwanzigster Teil: Forschungsanalyse zu m = 9 bis 11, Auftrag zu den Spektralprofilen von A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/chatgpt-forschungsanalyse-m9-11.md`: Forschungsanalyse von ChatGPT, von Justus übergeben, unverändert abgelegt. Lesenotiz `erkundung/pruefung-chatgpt-forschungsanalyse-m9-11.md`.
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-profile.md`: alle Spektralprofile von A₉ aufzählen und mit Eigenwertbudget und Produktrangfilter auf das bearbeitete Profil zurückführen oder ausschließen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
