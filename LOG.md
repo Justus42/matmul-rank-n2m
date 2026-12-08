@@ -4300,3 +4300,29 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Gegenüber dem Entwurf im Protokolltext geändert: die Importangabe zur Portierung genauer gefasst, die Regel zur Gültigkeit nach 5.4 ausgeschrieben, der Bündelsatz als Zwischenaussage ohne Status benannt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Start der Stufe 15: Sammelzweig, Workflows und Prüfsummen der sechs Quelldateien (Schreibhand, im Auftrag des Orchestrators, in Git nachgesehen)
+
+- **Startnachricht von Justus** am 08.12.2026 um 13:50:59 UTC im Projekt. Protokoll 0.17 liegt auf `main` (Pull Request 726, Merge `7d6e7d2`, 13:50:37 UTC). Der Orchestrator hat `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md` und `LOG.md` auf `main` neu gelesen und die Version bestätigt; die Schreibhand hat sie ebenfalls auf `main` gelesen (Kopfzeile von `PROTOKOLL.md`: „Version 0.17“).
+- **Vorgaben von Justus in der Startnachricht, im Wortlaut:**
+  1. „Im Aussagen-Abgleich urteilt jeder Leser über beide Sätze je für sich und prüft ausdrücklich, dass in der Aussagen-Datei keine Annahme an die Charakteristik steht.“
+  2. „Die neue Lösungsdatei und MatMulRank/SolutionBundle.lean werden nirgends zusammen importiert. Lass das in Runde 1 für alle Workflows und Skripte nachsehen.“
+  3. „Kein Merge von stufe15 nach main ohne meine Freigabe.“
+- **Gedächtnisprüfung vor der Stufe** (Anweisung von Justus vom 25.11.2026): Index und alle 19 Einzeleinträge durchgesehen. Nichts über Behauptungen, Beweise, Ansätze, Status, Zähler, Rundenverlauf oder Ziel und Stand einer Stufe. Auf Bestätigung des Orchestrators berichtigt: im Index Version und Stufe in zwei Zeilen (0.16 zu 0.17, Stufe 14 zu Stufe 15) und der Name des Vorbereitungsthreads; der Eintrag `yang-n3-teil3-lean` nach der strengeren Lesart auf Datei und Pull Request gekürzt (er nannte Name und Aussage eines Lean-Satzes aus Stufe 1).
+- **Prüfsummen der sechs Quelldateien** (Protokoll Abschnitt 3, Stufe 15). Vergleich zwischen dem Ausgangsstand `main` bei `2b69539` und dem Stand beim Anlegen des Sammelzweigs (`main` bei `7d6e7d2`, nachgesehen auch auf `origin/stufe15` bei `eb0b05e`). Alle Pfade unter `erkundung/steigung-150-31/lean/`:
+
+| Quelldatei | SHA-256 | Zeilen | Vergleich mit `2b69539` |
+|---|---|---|---|
+| `paket-20/SlopeSixtyThree.lean` | `2b527312d1e112ff02d2e460d494577e967fbd4d70198f99a61a09f7b2af2f1f` | 383 | gleich |
+| `paket-20/SlopeSixtyThreeCharTwo.lean` | `03bd1ddc718de0c2f92f362c546b278634b0209473c405d81070fbc55824b9e1` | 270 | gleich |
+| `paket-21/SlopeConstantInputs.lean` | `22f872d2b144f3aeab6e165364385d979e8588ed13d0c3e0e54dfbdaeaf9b4a7` | 1020 | gleich |
+| `paket-22/SlopeQuotientKappa.lean` | `57e5830a6220905cabccbd0151880047fb222bdc23ea1f653b90c1344c0d2243` | 340 | gleich |
+| `paket-23/SlopeQuadraticReturn.lean` | `c975d798614636916d6ff27a3f4856ed029622127729304d63c7f891c8ffe40e` | 488 | gleich |
+| `paket-24/SlopeSixtyThreeFinal.lean` | `ef43bdbc65bf0b38ef01c504179f6ffa74249412c42c76c18c2853ce1f14ad7b` | 333 | gleich |
+
+- **Ergebnis des Vergleichs:** 6 von 6 Quelldateien sind gleich dem Ausgangsstand `2b69539`. Keine Abweichung, kein Anhalten nach Protokoll Abschnitt 3, Stufe 15.
+- **Sammelzweig `stufe15`** aus `main` bei `7d6e7d2` angelegt (Kopf von `main` nach dem Merge von Pull Request 726). In die Push-Zweige der vier Workflows aufgenommen mit Pull Request 727 (`lean-project.yml`, `zweitlauf.yml`, `zweitlauf-b016.yml`, `comparator.yml`), Merge `eb0b05e` auf `stufe15` (13:53:10 UTC). Nichts sonst geändert: keine Pfadlisten, keine Schritte, keine Datei unter `lean/` oder `erkundung/`. Anpassungen für die Comparator-Konfiguration `lean/comparatorBundle6313.json`, den Vergleich der sechs Dateien mit ihren Quellen, den Vergleich des Definitionsblocks, die Probe `.github/scripts/s15_probe.lean` und `.github/scripts/lean_report.py` gehören zu den Aufträgen der Stufe; der jeweilige Auftrag nennt sie ausdrücklich.
+- **Rahmen der Stufe, zur Erinnerung an die Aufträge:** `lean/` auf `main` und alle Dateien unter `erkundung/` bleiben unverändert; die Dateien aus den Stufen 13 und 14 und alle übrigen Dateien unter `lean/` bleiben unverändert, auch `MatMulRank/YangPlusOneBundle.lean`, `ChallengeBundle.lean` und `SolutionBundle.lean`; die Portierung ist zeichengleich, nichts wird gekürzt, umbenannt oder überarbeitet; Pull Requests, die Dateien unter `lean/` oder Workflows ändern, gehen an `stufe15`; kein Push mit `-f`; Threads vergeben keine eigenen Subagenten (`CLAUDE.md` Regel 14). Nichts unter `erkundung/` gilt als gegeben; als gegeben gilt nur B-040. Runden 1 und 2 enthalten nur die fünf Punkte des Tors. In Stufe 15 läuft kein unabhängiger Sucher. Fremdmodell: höchstens drei Anfragen (eine an GPT 6.2 Astra für die Wegprüfung, bis zu zwei an GPT 6.2 Sol für den Aussagen-Abgleich, die zweite nur bei geänderter Aussagen-Datei). Kein Abruf mit geänderter Browser-Kennung. Kein README, keine Ergebnisseite, keine Einreichung. Einen Merge von `stufe15` nach `main` gibt nur Justus frei.
+- Verbrauch vor Runde 1: 1 Thread (dieser Vorbereitungsthread), 0 Subagenten, 0 Fremdmodell-Anfragen. Dauer von der Startnachricht (13:50:59 UTC) bis zu diesem Eintrag aus den Git-Zeitstempeln.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `erkundung/`, `ergebnisse/` und `lit/`, `README.md`.
