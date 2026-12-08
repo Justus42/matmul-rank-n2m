@@ -95,6 +95,9 @@ env:
   THEOREMS_328: MatMulRank.rank_three_two_eight_eq_40 YangBounds.R328.rank_eq_40 YangBounds.R328.lower_bound_328 YangBounds.Upper3x2x8.rank_three_two_eight_le_40
   THEOREMS_SLOPE: MatMulRank.rank_three_two_slope_402_83 YangBounds.lower_bound_slope_402_83
   THEOREMS_S14: MatMulRank.rank_three_two_yang_plus_one MatMulRank.rank_three_two_slope_1647_340 MatMulRank.yang_plus_one_from_twelve YangBounds.lower_bound_slope_1647_340
+  # S15-R1-A: the project theorem of stage 15 (YangBounds only; the stage-15 solution module is
+  # never imported in the same file as MatMulRank.SolutionBundle).
+  THEOREMS_S15: YangBounds.lower_bound_slope_63_13
 
 jobs:
   zweitlauf:
@@ -216,7 +219,7 @@ jobs:
           echo "L4C-SUMMARY|checked=$((ok+bad))|ok=$ok|failed=$bad" > "$RUNNER_TEMP/l4c_summary.txt"
           [ $bad -eq 0 ]
 
-      - name: "#print axioms for the final theorems (4x2x4, 3x2x7, the families, 3x2x8, the slope 402/83 and stage 14)"
+      - name: "#print axioms for the final theorems (4x2x4, 3x2x7, the families, 3x2x8, the slope 402/83, stage 14 and the stage 15 project theorem)"
         if: always()
         working-directory: target/lean
         run: |
@@ -230,11 +233,23 @@ jobs:
             printf 'import YangBounds.Upper3x2x8\nimport YangBounds.R328Endsatz\nimport MatMulRank.Solution328\n'
             printf 'import YangBounds.SlopeKappa\nimport MatMulRank.SolutionSlope40283\n'
             printf 'import YangBounds.SlopePairSpace\nimport MatMulRank.YangPlusOneBundle\nimport MatMulRank.SolutionBundle\n'
-            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327 $THEOREMS_FAM $THEOREMS_FAM3 $THEOREMS_328 $THEOREMS_SLOPE $THEOREMS_S14; do
+            printf 'import YangBounds.SlopeSixtyThreeFinal\n'
+            for t in $FINAL_THEOREM $EXTRA_THEOREMS $THEOREMS_327 $THEOREMS_FAM $THEOREMS_FAM3 $THEOREMS_328 $THEOREMS_SLOPE $THEOREMS_S14 $THEOREMS_S15; do
               printf '#check @%s\n#print axioms %s\n' "$t" "$t"
             done
           } > "$f"
           cat "$f"
+          # S15-R1-A: MatMulRank.SolutionBundle, MatMulRank.SolutionBundle6313 and the statement
+          # files MatMulRank.ChallengeBundle and MatMulRank.ChallengeBundle6313 all declare
+          # MatMulRank.rank_three_two_yang_plus_one; at most one of them is imported in one file.
+          nb=0
+          for mod in MatMulRank.SolutionBundle MatMulRank.SolutionBundle6313 MatMulRank.ChallengeBundle MatMulRank.ChallengeBundle6313; do
+            if grep -qx "import $mod" "$f"; then nb=$((nb+1)); fi
+          done
+          if [ "$nb" -gt 1 ]; then
+            echo "::error::$f imports more than one of the four bundle modules"; exit 1
+          fi
+          echo "BUNDLE-IMPORTS|$nb"
           echo "-----"
           lake env lean "$f" 2>&1 | tee "$RUNNER_TEMP/axioms.txt"
 

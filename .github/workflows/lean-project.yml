@@ -226,6 +226,46 @@ jobs:
           fi
           [ "$fail" = 0 ]
 
+      - name: The 6 files of stage 15 are identical to their sources under erkundung/ (S15-R1-A)
+        run: |
+          set -euo pipefail
+          fail=0
+          n=0
+          while read -r src dst; do
+            n=$((n+1))
+            if [ ! -f "../erkundung/$src" ]; then
+              echo "::error file=erkundung/$src::source file missing"; fail=1; continue
+            fi
+            if [ ! -f "$dst" ]; then
+              echo "::error file=lean/$dst::ported file missing"; fail=1; continue
+            fi
+            hs="$(sha256sum < "../erkundung/$src" | cut -d' ' -f1)"
+            hd="$(sha256sum < "$dst" | cut -d' ' -f1)"
+            if cmp -s "../erkundung/$src" "$dst"; then
+              echo "PORT-COMPARE-S15|lean/$dst|erkundung/$src|$hd|IDENTICAL"
+            else
+              echo "PORT-COMPARE-S15|lean/$dst|erkundung/$src|$hd != $hs|DIFFERS"
+              echo "::error file=lean/$dst::differs from erkundung/$src"
+              diff "../erkundung/$src" "$dst" || true
+              fail=1
+            fi
+          done <<'EOF'
+          steigung-150-31/lean/paket-20/SlopeSixtyThree.lean YangBounds/SlopeSixtyThree.lean
+          steigung-150-31/lean/paket-20/SlopeSixtyThreeCharTwo.lean YangBounds/SlopeSixtyThreeCharTwo.lean
+          steigung-150-31/lean/paket-21/SlopeConstantInputs.lean YangBounds/SlopeConstantInputs.lean
+          steigung-150-31/lean/paket-22/SlopeQuotientKappa.lean YangBounds/SlopeQuotientKappa.lean
+          steigung-150-31/lean/paket-23/SlopeQuadraticReturn.lean YangBounds/SlopeQuadraticReturn.lean
+          steigung-150-31/lean/paket-24/SlopeSixtyThreeFinal.lean YangBounds/SlopeSixtyThreeFinal.lean
+          EOF
+          echo "compared $n files"
+          [ "$n" = 6 ] || { echo "::error::expected 6 pairs, found $n"; fail=1; }
+          if [ "$fail" = 0 ]; then
+            echo "- stage 15: all 6 ported files identical to their sources under erkundung/" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "- stage 15: at least one ported file differs from its source (see log)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          [ "$fail" = 0 ]
+
       - name: Build libraries YangBounds and MatMulRank (all modules)
         run: |
           set -euo pipefail
@@ -244,6 +284,34 @@ jobs:
 
       - name: Axiom result per main theorem
         run: python3 ../.github/scripts/lean_report.py axiom-report "$RUNNER_TEMP/axioms.txt"
+
+      - name: The bundle modules of stages 14 and 15 are never imported together (S15-R1-A)
+        run: |
+          set -euo pipefail
+          # Requirement 2 of the stage-15 start message: MatMulRank.SolutionBundle,
+          # MatMulRank.SolutionBundle6313, MatMulRank.ChallengeBundle and
+          # MatMulRank.ChallengeBundle6313 all declare MatMulRank.rank_three_two_yang_plus_one. Checked: the generated main check, the
+          # Lean programs under .github/scripts/ and every Lean file under lean/.
+          python3 ../.github/scripts/lean_report.py import-guard "$RUNNER_TEMP/MainAxioms.lean" \
+            ../.github/scripts/*.lean $(find . -path ./.lake -prune -o -name '*.lean' -print | sort)
+          if grep -qx 'import MatMulRank.SolutionBundle6313' "$RUNNER_TEMP/MainAxioms.lean"; then
+            echo "::error::the main check imports MatMulRank.SolutionBundle6313"; exit 1
+          fi
+          echo "IMPORT-GUARD-RESULT|OK"
+
+      - name: "#print axioms for the stage 15 solution module, separate file (S15-R1-A)"
+        run: |
+          set -euo pipefail
+          if [ ! -f MatMulRank/SolutionBundle6313.lean ]; then
+            echo "S15-CHECK|MatMulRank/SolutionBundle6313.lean not present on this commit, step skipped"
+            echo "- stage 15 solution module: not present on this commit, separate axiom check skipped" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          check="$RUNNER_TEMP/S15Axioms.lean"
+          python3 ../.github/scripts/lean_report.py gen-check . "$check" s15
+          python3 ../.github/scripts/lean_report.py import-guard "$check"
+          lake env lean "$check" 2>&1 | tee "$RUNNER_TEMP/axioms_s15.txt"
+          python3 ../.github/scripts/lean_report.py axiom-report-s15 "$RUNNER_TEMP/axioms_s15.txt"
 
       - name: Probe of both stage 14 final theorems over ZMod 2 and ZMod 3 (S14-R3-A)
         run: |
