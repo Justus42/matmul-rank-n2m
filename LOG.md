@@ -4138,3 +4138,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertdritter Teil: zwei Läufe zu S, Opus zu A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Neue Aufträge** (Pull Request 700): zwei parallele ChatGPT-Läufe zu S (Zeilenfassung und (HH)) und eine Opus-Gegenlesung zu A₉.
+- **Abgelegt** `erkundung/char2-allgemein/claude/chatgpt-s-zeilen.md` und `chatgpt-s-hh.md` mit Lesenotiz `pruefung-chatgpt-s.md`.
+  - S-1: Gemeinsame Vektoren zweier Zeilen haben in jeder Zeile Grad mindestens 2. Der Bigrad (2,2) ist äquivalent zu einer Quartik-Bedingung. Offen.
+  - S-2: ein Brent-Modell mit m = 9, in dem (HH) falsch ist. Dort ist G₀ = 0, also ist weder S noch die Zeile verletzt. Kontrollskript nachgerechnet.
+- **Lesenotiz** `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-saettigung.md` zur Opus-Gegenlesung (Pull Request 701). Alle sieben Kontrollpunkte tragen, es gibt nur Darstellungskorrekturen. Skript nachgerechnet.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
