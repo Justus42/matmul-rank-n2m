@@ -4452,3 +4452,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-korang-vier.md` zu PR #748: alle fünf Kontrollpunkte tragen, Korrekturen nur an Zitaten und einer Teilbegründung. Unter den übernommenen Eingängen bleiben 52 der 83 Spektralprofile von A₉.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreißigster Teil: Auftrag zu Spektralklassen mit Korang drei
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-korang-drei.md`: Klassen mit Korang drei bei A₉ ausschließen (35 der 52 übrigen Profile). Enthält einen ungeprüften Vorschlag des Begleitchats: Lokalisierung der Ω-Pfade modulo Q_β = M(β)K_β, dim Q_β = 8 − (m_β − δ_β).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
