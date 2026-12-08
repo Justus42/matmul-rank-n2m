@@ -46,3 +46,10 @@ theorem rank_three_two_slope_63_13 (K : Type u) [Field K] (m : ℕ) :
 
 Lean lief in dieser Sitzung nicht lokal (keine Toolchain installiert). Gebaut wird in Actions auf dem Pull Request an `stufe15`; Lauf und Job stehen unten.
 
+Workflow „Lean build (own project lean/)“, Lauf 48075583580 (Nummer 539), Job 147509560283 „Build lean/ and report axioms“, auf Commit `e5477e838f5b7b298dbaf37ab05f8060c430d99f`, Ergebnis success.
+
+- Blockvergleich: `MatMulRank/ChallengeBundle6313.lean: shared definitions and imports identical (33 block lines)`, Schlusszeile `shared definitions and imports identical in all eight statement files`.
+- Bau: `Built MatMulRank.ChallengeBundle6313`, Warnungen `declaration uses sorry` nur an den zwei gewollten Stellen (Zeilen 100 und 107 der Datei, die beiden Sätze).
+- Sorry-Bericht: Wie oben unter „Offener Punkt“ beschrieben, zählt er genau diese zwei gewollten Stellen (Deklarationen Zeilen 100 und 107, Token Zeilen 102 und 109) als offen, weil die Datei nicht in `CHALLENGE_FILES` steht. Sonst keine `sorry` außerhalb der Aussagen-Dateien.
+
+Der Commit mit diesem Nachtrag ändert nur den Bericht; sein Lauf steht im Pull Request.
