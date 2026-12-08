@@ -4601,3 +4601,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/begleitchat-uebergabe.md`: neuer Abschnitt „Mathematischer Stand“ (A₉ und Steigung 5: was steht, was gescheitert ist, offene Lücke, Lesereihenfolge), Stand 20:45 Uhr.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundvierzigster Teil: Gegenlesung zu kurzen Paarrelationen bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-f12-pol.md` zu PR #771 (Opus-Gegenlesung von `chatgpt-a9-f12-pol.md`): alle fünf Kontrollpunkte tragen unter den übernommenen Eingängen; bei ρ ≤ 2 r ≤ 7 und Λ-Paare unabhängig (FP9). Korrekturen an (FP4), (FP6), (FP7), (FP9) und (FP18); ρ ≤ 2 geht nur über dim 𝒞 ≤ 2 ein. Rechenblock vom Chat neu ausgeführt, gleiche Ausgabe.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
