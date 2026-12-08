@@ -4555,3 +4555,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Antwort zur Steigung 5 abgeholt und von der Bridge abgelegt: `erkundung/steigung-fuenf/claude/fable-rang-zwei-kosten.md` (Batch `claude:msgbatch_018es78iuHcdGZQoCLq3SckD`, vollständig, geschätzt ~2,61 US-$), Lesenotiz daneben. Kandidat Konik-Rahmen-Satz; exakter Blockkern mit m = 24, ℓ = 25 über F₂ als Hindernis für eine Kappe aus den Blockgleichungen allein; fehlende Bedingung (KR).
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Fable-Batch zur Steigung 5).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertneununddreißigster Teil: drei Aufträge zu Steigung 5 und A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-kern-24.md`: Fables Blockkern m = 24, ℓ = 25 über F₂ bauen, lineare Tests, Prüfung auf einen Konik-Rahmen; Positivkontrolle an einem Hopcroft–Kerr-Verfahren.
+- Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-gegenlesung-fable-rang-zwei.md`: Gegenlesung von Fables Text zur Steigung 5.
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-f12-pol.md`: Relationsträger in Λ und (FL) außerhalb von Λ.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
