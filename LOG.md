@@ -4272,3 +4272,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Die Lean-Erkundung zur Vorbereitung von Stufe 15 ist abgeschlossen. Nächster Schritt ist der Protokollentwurf.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechzehnter Teil: Protokollentwurf für Stufe 15
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Entwurf `erkundung/stufe15-protokollentwurf.md`: vorgeschlagener Wortlaut für den Abschnitt zu Stufe 15 nach dem Muster von Stufe 14, Portierung der sechs Dateien der Pakete 20 bis 24 mit dem Endsatz 63/13, dazu Prüfsummen, Folgeänderungen und fünf offene Entscheidungen. Kein Protokolltext; beschließen kann nur Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebzehnter Teil: Protokollentwurf mit gebündelter Aussagen-Datei, Quelle Alejos26 in `lit/`
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/stufe15-protokollentwurf.md` in zweiter Fassung, nach den Entscheidungen von Justus vom 08.12.2026: eine gebündelte Aussagen-Datei mit Yang + 1 ab m = 12 und 63/13, geschrieben in der Stufe; drei Fremdmodell-Anfragen wie in Stufe 14.
+- **Auf Anweisung von Justus geändert: `lit/QUELLEN.md`.** Neue Zeile Alejos26 für `Sergio280/lean-kronecker-tensor-rank`, dazu ein Nachtrag bei den offenen Quellenfragen. Gelesen wurden README und Kopf des Satzes in einem flachen Klon; nichts ausgeführt, nichts gebaut, kein Code übernommen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/` und `ergebnisse/`, README.
