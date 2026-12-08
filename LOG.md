@@ -4397,6 +4397,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-korang-vier.md`: Ausschluss einer gesättigten Klasse (4,12) bei A₉, getrennt nach ρ = 2 und ρ = 1. Sie kommt in 31 der 83 übrigen Spektralprofile vor (eigene Zählung).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
 ## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundzwanzigster Teil: Lesenotiz zur Gröbner-Probe, Vermerk zu Toeplitz-Rängen
 
