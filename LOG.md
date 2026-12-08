@@ -4374,3 +4374,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-profile.md` (ChatGPT, von Justus übergeben, unverändert), Lesenotiz `pruefung-chatgpt-a9-profile.md` und Nachrechnung `pruefung-chatgpt-a9-profile.py` daneben. Die Aufzählung (195 Profile, 83 übrig) ist mit einem eigenen Programm nachgerechnet und stimmt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundzwanzigster Teil: Gegenlesung der Profil-Werkzeuge, Literaturfrage zu Eigenwertklassen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-profile.md`: Gegenlesung von (E1), (P1)/(P2), (A2)/(A3) und nachrangig (A1) aus `chatgpt-a9-profile.md`, als Grundlage für ein Lemma zu gesättigten Klassen mit Korang ≥ 2.
+- Neuer Auftrag an Gemini Deep Research `erkundung/literatur/auftrag-gemini-deep-research-korang-zwei.md`: Vorbilder in der Theorie der Büschel und quadratischen Matrixpolynome, optimaler Zerlegungen kleiner Tensoren und gruppierender Beweise für ⟨n,2,m⟩.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
