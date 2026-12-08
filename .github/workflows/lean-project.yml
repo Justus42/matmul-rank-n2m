@@ -293,9 +293,9 @@ jobs:
           # Requirement 2 of the stage-15 start message: MatMulRank.SolutionBundle,
           # MatMulRank.SolutionBundle6313, MatMulRank.ChallengeBundle and
           # MatMulRank.ChallengeBundle6313 all declare MatMulRank.rank_three_two_yang_plus_one. Checked: the generated main check, the
-          # Lean programs under .github/scripts/ and every Lean file under lean/.
+          # Lean programs under .github/scripts/ (kept as *.lean.txt) and every Lean file under lean/.
           python3 ../.github/scripts/lean_report.py import-guard "$RUNNER_TEMP/MainAxioms.lean" \
-            ../.github/scripts/*.lean $(find . -path ./.lake -prune -o -name '*.lean' -print | sort)
+            ../.github/scripts/*.lean.txt $(find . -path ./.lake -prune -o -name '*.lean' -print | sort)
           if grep -qx 'import MatMulRank.SolutionBundle6313' "$RUNNER_TEMP/MainAxioms.lean"; then
             echo "::error::the main check imports MatMulRank.SolutionBundle6313"; exit 1
           fi
