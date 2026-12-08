@@ -15,6 +15,7 @@ on:
       - ".github/workflows/lean-project.yml"
       - ".github/scripts/lean_report.py"
       - ".github/scripts/s14_probe.lean"
+      - ".github/scripts/s15_probe.lean"
       - "lean/**"
       - "erkundung/steigung-bauplan/**"
       - "erkundung/steigung-150-31/lean/**"
@@ -24,6 +25,7 @@ on:
       - ".github/workflows/lean-project.yml"
       - ".github/scripts/lean_report.py"
       - ".github/scripts/s14_probe.lean"
+      - ".github/scripts/s15_probe.lean"
       - "lean/**"
       - "erkundung/steigung-bauplan/**"
       - "erkundung/steigung-150-31/lean/**"
@@ -307,9 +309,19 @@ jobs:
             echo "- stage 15 solution module: not present on this commit, separate axiom check skipped" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
+          echo "S15-CHECK|MatMulRank/SolutionBundle6313.lean present, separate check runs"
           check="$RUNNER_TEMP/S15Axioms.lean"
           python3 ../.github/scripts/lean_report.py gen-check . "$check" s15
+          cat "$check"
           python3 ../.github/scripts/lean_report.py import-guard "$check"
+          # S15-R2-A: the separate file must import the stage-15 solution module and none of the
+          # other three bundle modules.
+          grep -qx 'import MatMulRank.SolutionBundle6313' "$check"
+          for mod in MatMulRank.SolutionBundle MatMulRank.ChallengeBundle MatMulRank.ChallengeBundle6313; do
+            if grep -qx "import $mod" "$check"; then
+              echo "::error::the separate stage-15 check imports $mod"; exit 1
+            fi
+          done
           lake env lean "$check" 2>&1 | tee "$RUNNER_TEMP/axioms_s15.txt"
           python3 ../.github/scripts/lean_report.py axiom-report-s15 "$RUNNER_TEMP/axioms_s15.txt"
 
@@ -343,6 +355,41 @@ jobs:
           else
             echo "PROBE-RESULT|FAILED"
             echo "- probe over ZMod 2 and ZMod 3: FAILED (see log)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          [ "$fail" = 0 ]
+
+      - name: Probe of both stage 15 theorems over ZMod 2 and ZMod 3 (S15-R2-A)
+        run: |
+          set -euo pipefail
+          prog=../.github/scripts/s15_probe.lean
+          echo "commit: $(git rev-parse HEAD)"
+          echo "program: .github/scripts/s15_probe.lean sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
+          # The probe imports MatMulRank.SolutionBundle6313 only, never MatMulRank.SolutionBundle.
+          python3 ../.github/scripts/lean_report.py import-guard "$prog"
+          rc=0
+          lake env lean "$prog" > "$RUNNER_TEMP/probe15.txt" 2>&1 || rc=$?
+          cat "$RUNNER_TEMP/probe15.txt"
+          echo "PROBE15-EXIT|$rc"
+          fail=0
+          [ "$rc" = 0 ] || { echo "::error file=.github/scripts/s15_probe.lean::lean exited with $rc"; fail=1; }
+          if grep -qiE 'error|warning|sorry' "$RUNNER_TEMP/probe15.txt"; then
+            echo "::error file=.github/scripts/s15_probe.lean::output contains error, warning or sorry"; fail=1
+          fi
+          for t in MatMulRank.rank_three_two_yang_plus_one MatMulRank.rank_three_two_slope_63_13; do
+            if grep -qF "'$t' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/probe15.txt"; then
+              echo "PROBE15-AXIOMS|$t|STANDARD"
+            else
+              echo "PROBE15-AXIOMS|$t|NOT STANDARD"; fail=1
+            fi
+          done
+          git status --porcelain
+          git diff --exit-code
+          if [ "$fail" = 0 ]; then
+            echo "PROBE15-RESULT|OK"
+            echo "- stage 15 probe over ZMod 2 and ZMod 3: both theorems applied, standard axioms only" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "PROBE15-RESULT|FAILED"
+            echo "- stage 15 probe over ZMod 2 and ZMod 3: FAILED (see log)" >> "$GITHUB_STEP_SUMMARY"
           fi
           [ "$fail" = 0 ]
 
