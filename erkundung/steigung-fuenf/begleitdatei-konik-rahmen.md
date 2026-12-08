@@ -15,9 +15,9 @@ Diese Datei ist in sich geschlossen. Sie ist für Modelle ohne Zugang zum Repo g
 ## 2. Aufspaltung eines Verfahrens
 
 **übernommen (Quelle)** —
-- Ein Verfahren der Länge r ist eine Zerlegung des Tensors in r Terme α ⊗ β ⊗ γ mit α ∈ K^{3×2}, β ∈ K^{2×m}, γ ∈ K^{m×3}. Der α-Faktor hat Rang 1 oder 2.
-- Ω ist die Menge der ℓ Terme mit Rang α = 2, geschrieben (A_t, B_t, C_t). Die übrigen r − ℓ Terme haben α_s = x_s y_sᵀ mit x_s ∈ K³, y_s ∈ K² und die Faktoren B_s, C_s.
-- Bilanz der Split-Abflachung: r + ℓ = 6m + Δ_A mit einem Defekt Δ_A ≥ 0.
+- Ein Verfahren der Länge r ist eine Zerlegung des Tensors in r Terme α ⊗ β ⊗ γ mit α ∈ K^{3×2}, β ∈ K^{2×m}, γ ∈ K^{m×3}. Der α-Faktor hat Rang 1 oder 2. Konvention: y ist ein Zeilenvektor in K^{1×2}, Zeilen b von β werden als Spaltenvektoren in K^m gelesen, x bᵀ ∈ K^{3×m}.
+- Ω ist die Menge der ℓ Terme mit Rang α = 2, geschrieben (A_t, B_t, C_t). Die übrigen r − ℓ Terme haben α_s = x_s y_s mit x_s ∈ K³ (Spalte), y_s ∈ K^{1×2} (Zeile) und die Faktoren B_s, C_s.
+- Bilanz der Split-Abflachung: Die gesplittete Abflachung P ist eine invertierbare 6m×6m-Matrix und faktorisiert als P = LR über K^N mit N = r + ℓ (Rang-zwei-Terme zählen doppelt). Δ_A := N − 6m ≥ 0 ist der Rang von Π = I_N − R P⁻¹ L. Also r + ℓ = 6m + Δ_A. Bei Δ_A = 0 folgt die Blockorthogonalität unten.
 - r ≥ 5m ⇔ ℓ ≤ m + Δ_A. Eine Kappe ℓ ≤ m + cΔ_A führt erst bei c < 7/6 über 63/13 hinaus.
 
 ## 3. Der Fall Δ_A = 0: exakter Kern plus Konik-Rahmen
@@ -26,12 +26,12 @@ Diese Datei ist in sich geschlossen. Sie ist für Modelle ohne Zugang zum Repo g
 - **Exakter Blockkern:** ℓ Tripel (A_t, B_t, C_t) mit B_u C_t A_u = δ_{tu} I₂ für alle t, u.
 - Setze S = span{C_t} und X = S^⊥ = {N ∈ K^{3×m} : tr(C_t N) = 0 für alle t}. Dann ist dim X = 3m − ℓ.
 - W₀ = Σ_u A_u sl₂ B_u liegt in X.
-- **Konikschar:** Für y ∈ K^{1×2} sei w_y ≠ 0 mit y w_y = 0. Setze W_y = span{A_t w_y y B_t : t ∈ Ω} ⊂ W₀ ⊂ X. Der Erzeuger ist quadratisch in y.
+- **Konikschar:** Für y ∈ K^{1×2}, y ≠ 0, sei w_y ≠ 0 mit y w_y = 0. Alle Größen hängen nur vom projektiven Punkt [y] ∈ P¹(K) ab; Gruppierungen nach y und x laufen über projektive Punkte. Setze W_y = span{A_t w_y y B_t : t ∈ Ω} ⊂ W₀ ⊂ X. Der Erzeuger ist quadratisch in y.
 - **Konik-Rahmen:** n = 2 dim X Daten (x_s, B_s; y_s, c̄_s) mit
   - (i) x_s b_{s,j}ᵀ ∈ X für beide Zeilen b_{s,j} von B_s,
   - (ii) c̄_s ∈ X^*, c̄_s ⊥ W_{y_s},
   - (iii) c̄_s(x_{s′} · y_s B_{s′}) = δ_{ss′}.
-- **Äquivalenz:** Ein Verfahren mit Δ_A = 0 und ℓ Rang-zwei-Termen ist dasselbe wie ein exakter Blockkern plus ein Konik-Rahmen. Seine Länge ist r = 6m − ℓ, und r < 5m ⇔ ℓ > m ⇔ dim X < 2m.
+- **Äquivalenz (übernommen, hier nicht nachzuprüfen):** Ein Verfahren mit Δ_A = 0 und ℓ Rang-zwei-Termen ist dasselbe wie ein exakter Blockkern plus ein Konik-Rahmen. Seine Länge ist r = 6m − ℓ, und r < 5m ⇔ ℓ > m ⇔ dim X < 2m.
 - **Kandidat K₀:** Trägt ein exakter Blockkern einen Konik-Rahmen, so gilt ℓ ≤ m. Allgemeiner Kandidat K: (r − ℓ) + Δ_A ≥ 4m.
 
 ## 4. Gleichwertige Formen
@@ -41,9 +41,9 @@ Diese Datei ist in sich geschlossen. Sie ist für Modelle ohne Zugang zum Repo g
 - **Reine Zeilen:** R_y = Z_y^⊥ ⊂ V^* mit Z_y = κ_y⁻¹(W_y).
 - **Basisform:** Ein Rahmen ist eine Basis (c_s) von V mit c_s ∈ P_{x_s}, deren duale Basis d_s ∈ R_{y_s} erfüllt.
 - **(U):** V = ⊕_y U_y mit U_y = span{c_s : y_s = y}, jedes U_y von reinen Spalten aufgespannt, und Z_y ⊂ ⊕_{y′≠y} U_{y′}.
-- **(KR):** Für jeden benutzten Punkt y gilt X = X_y ⊕ G_y mit G_y = κ_y(U_y), X_y = κ_y(⊕_{y′≠y} U_{y′}) und W_y ⊂ X_y. Diese Bedingung hängt von der Gruppierung nach y ab, nicht nur von Summenräumen.
+- **(KR):** Für jeden benutzten Punkt y gilt X = X_y ⊕ G_y mit G_y = κ_y(U_y), X_y = κ_y(⊕_{y′≠y} U_{y′}), W_y ⊂ X_y **und dim G_y = dim U_y** (κ_y ist auf U_y injektiv). Ohne die Dimensionsbedingung folgt (U) nicht; mit ihr ist (KR) für alle benutzten y zusammen mit V = ⊕ U_y gleichwertig zu (U). Diese Bedingung hängt von der Gruppierung nach y ab, nicht nur von Summenräumen.
 - **Zerlegung der Eins:** Id_V = Σ_{x,y} M_{xy} mit M_{xy} ∈ P_x ⊗ R_y und Σ rank M_{xy} = n.
-- **Erzwungene Teile:** K_y := ∩_{y′≠y} Z_{y′} ⊂ U_y, also f_y := dim U_y ≥ dim K_y.
+- **Erzwungene Teile (K endlich):** K_y := ∩ Z_{y′} über alle Punkte y′ ∈ P¹(K) ∖ {y}, benutzt oder nicht. Ist y benutzt, gilt K_y ⊂ U_y, also f_y := dim U_y ≥ dim K_y. Ist K_y ≠ 0, muss y benutzt werden.
 
 ## 5. Was gescheitert ist (bitte nicht wiederholen)
 
@@ -68,4 +68,4 @@ Diese Datei ist in sich geschlossen. Sie ist für Modelle ohne Zugang zum Repo g
 **übernommen (Quelle)** —
 - **Zeilenbüschel:** Λ_y : C ↦ (y B_t C A_t)_t ist ein lineares Büschel von 2ℓ×3m-Matrizen in y. Der Spann aller reinen Zeilen ist genau dann voll, wenn die Kronecker-Form nur rechte Minimalblöcke L_ε (mit |K| ≥ ε + 1), 1×1-Blöcke mit K-rationalem Eigenwert und L₁ᵀ enthält.
 - **Ω-Netz:** Jeder m-Minor von [C_t x] ist durch ∏ ν_t teilbar, wobei ν_t die Linearform mit Kern im A_t ist.
-- In Charakteristik 2 liegt I₂ in sl₂; man nimmt dann E₁₁ statt I₂.
+- In Charakteristik 2 liegt I₂ in sl₂. Als Komplement von sl₂ in K^{2×2} nimmt man dann E₁₁ statt I₂ (K^{2×2} = sl₂ ⊕ K·E₁₁). Die Blockgleichung B_u C_t A_u = δ_{tu} I₂ bleibt unverändert.
