@@ -4151,3 +4151,32 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierter Teil: Astra zum Gradabstieg, Bestandsaufnahme der Kette, A₉ Typ III
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Neue Aufträge** (Pull Request 703): Astra zum Gradabstieg, ChatGPT zu A₉ Typ III, Opus zur Kette zu 63/13.
+- **Astra:** Batch `openrouter:batch-1796706031-ZtHMtFtjmeoZSZ8w1C5O`, von Justus freigegeben, 0,45 US-$. Abgelegt `erkundung/char2-allgemein/openrouter/astra-s-gradabstieg.md` mit Lesenotiz.
+  - Astra gibt ein Brent-Modell mit m = 420 und G₀ ≠ 0 an, in dem (Q0) und damit die Zeilenfassung (K5) falsch sind.
+  - Die Zeile 2t₀ ≤ N₀ ist damit nicht entschieden.
+  - Das Modell ist ungeprüft. Vorschlag: numerische Gegenprobe durch Claude Code.
+- **Lesenotiz** `erkundung/char2-allgemein/pruefung-opus-kette-63-13.md` zur Bestandsaufnahme von Opus (Pull Request 704). LP-Skript nachgerechnet, zeilengleich.
+  - Alle GA-Zeilen des Zertifikats stehen in Lean.
+  - Für 2 ≠ 0 lässt sich 63/13 aus vorhandenen Sätzen zusammensetzen.
+  - Für 2 = 0 fehlt die Rückkehrkette, geschätzt vier bis sechs Lean-Aufträge.
+  - R ist in Lean eine feste gute Richtung.
+- **Abgelegt** `erkundung/char2-allgemein/claude/chatgpt-a9-typ3.md` mit Lesenotiz. Für das Profil 10 × (1,3) + 1 × (1,4) sind ρ = 1 und ρ = 2 ausgeschlossen. Fehlender Satz: dim C₄ ≥ 7 bei zwei Typ-III-Blöcken.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Astra, 0,45 US-$).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfter Teil: Linie zur Kappe abgelegt, Übergabe für Stufe 15
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Auf Beschluss von Justus ist die Linie zur Kappe 2v + h* und zu Schritt S als Versuch abgelegt, ohne weitere Gegenlesung: `versuche/V-Z2-kappe-zwei-v.md`.
+- Neue Übergabe `erkundung/stufe15-uebergabe.md` für ein frisches Chatfenster, das Stufe 15 vorbereitet. Ziel ist 63/13 über jedem Körper in Lean.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-typ3.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

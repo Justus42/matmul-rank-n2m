@@ -1,0 +1,30 @@
+# V-Z2: Kappe δ_T ≤ 2v + h* und Schritt S in Charakteristik 2 (Steigung 606/125 bzw. 1392/287)
+
+- **Ziel:** die gemeinsame Prosa-Steigung über jedem Körper über 63/13 heben, außerhalb der Stufen.
+  - **Erster Weg:** die Kappe δ_T ≤ 2v + h* in Charakteristik 2. Sie gibt im GA-LP 606/125; nach Astra genügt schon δ_T ≤ (9/2)v + h*.
+  - **Zweiter Weg:** die Zeile 2t ≤ N + 2R über Schritt S. Sie gäbe allein 1392/287.
+- **Idee:**
+  - Der Diagonalkern ist in Charakteristik 2 ganz Diagonalanteil.
+  - Ein Beweis muss die Bewegung des Scherwerts z und der ersten linken Zeile benutzen. CopyY und `Tri` zeigen, dass ein fester Rahmen nicht reicht.
+  - Hinreichende Fassungen von S:
+    - (HH): q_u⁻¹(H) ∩ q_{u′}⁻¹(H′) = G₀;
+    - die Zeilenfassung (K5): T₀(x,u) ∩ T₀(y,u) = 0 für zwei generische Zeilen.
+- **Woran es scheiterte:**
+  - **Die Kappe:** in keinem Lauf hergeleitet (`chatgpt-zweiv.md`, `chatgpt-zweiv-2.md`, `openrouter/astra-zweiv.md`, `claude/fable-zweiv.md`).
+    - Ein Nullschluss über Hasse-Ableitungen ist durch AltS(1,1) ausgeschlossen, dort bleibt der tiefe Kern generisch.
+    - Es fehlt eine gemeinsame Rangkopplung. Astras Bilanz (4) benennt sie genau.
+  - **Schritt S:** offen (`claude/fable-zweiv-2.md`).
+    - (HH) ist durch ein Brent-Modell mit m = 9 widerlegt (`claude/chatgpt-s-hh.md`, Kontrollskript nachgerechnet). Dort ist G₀ = 0, also ist S selbst nicht verletzt.
+    - (K5) ist laut Astra durch ein Modell mit m = 420 und G₀ ≠ 0 widerlegt (`openrouter/astra-s-gradabstieg.md`, nur symbolisch, nicht nachgerechnet). Damit gibt es auch keinen allgemeinen Gradabstieg ab Bigrad (2,2).
+    - Die Teilergebnisse von S-1 (`claude/chatgpt-s-zeilen.md`: Grad mindestens 2 in jeder Zeile, Quadratteilbarkeit) bleiben gültig, schließen aber nicht.
+  - Auf Beschluss von Justus am 08.12.2026 ohne weitere Gegenlesung abgelegt.
+- **Was man daraus lernt:**
+  - Brauchbare Werkzeuge, ungeprüft: FE, FP, FN, FR, die Reduktion S ⇒ 2t ≤ N + 2R (von ChatGPT gegengelesen) und die LP-Lockerung auf (9/2)v + h* (nachgerechnet).
+  - Transversalitätsaussagen über zwei Scherwerte oder zwei Zeilen sind zu stark. Ein neuer Anlauf müsste 2t₀ ≤ N₀ oder die Kappe als reine Dimensionsschranke angreifen, nicht über einen trivialen Schnitt.
+  - Die generische erste linke Zeile ist im Rahmen erlaubt (`Fam.frame_gen`, `K327.lemmaA_with_factor`).
+  - N, t und t₀ hängen von der linken Zeile ab, n, s, v und N₀ nicht.
+- **Nicht abgedeckt:**
+  - eine numerische Prüfung von Astras Modell zu (K5);
+  - ob 2t₀ ≤ N₀ in Astras Modell verletzt ist;
+  - die ungerade Fassung der Schichtskizze.
+- **Runde und Datum:** außerhalb der Stufen, 07. und 08.12.2026. Alle Dateien liegen unter `erkundung/char2-allgemein/`.

@@ -1,0 +1,50 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Übergabe für ein frisches Chatfenster: Vorbereitung von Stufe 15 (Stand 08.12.2026)
+
+Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CLAUDE.md` und `LOG.md`. Für Rolle und Regeln des Begleitchats gilt `erkundung/begleitchat-uebergabe.md`.
+
+## Rahmen
+
+- Stufe 14 ist auf `main` (PR #676, Merge-Commit `bc7d252`). Alle vier Läufe sind grün: Lean-Bau 516, Comparator 99, Zweitlauf B-016 30 und Zweitlauf 149.
+- Geprüfte Ergebnisse: B-039 (402/83), B-040 (Yang + 1 ab m = 12), B-041 (1647/340).
+- Ziel von Stufe 15 nach Absprache mit Justus vom 07./08.12.2026: **63/13 über jedem Körper in Lean.** Prosa: GA-LP plus Rückkehrzeile RET-v (`char2-allgemein/chatgpt-diagonalkern-2.md`), von Opus gegengelesen (`opus-gegenlesung-ret.md`).
+- 606/125 und 1392/287 sind nicht erreicht. Die Linie ist abgelegt (`versuche/V-Z2-kappe-zwei-v.md`).
+- Einreichung bei Palomar und Zenodo erst nach Stufe 15. Das CA-Projekt reicht zuerst ein. In den Metadaten ist `Sergio280/lean-kronecker-tensor-rank` zu nennen (`literatur/github-abgleich-2026-12-07.md`).
+
+## Bestandsaufnahme (`char2-allgemein/opus-kette-63-13.md`, PR #704)
+
+- Das kurze Zertifikat (78x ≥ 18m + 5v + 150e + 60h* + 5a″_S + 5ℓ) braucht nur die Zeilen in der Tabelle dort. Nachgerechnet; die Gleichung für ℓ ist entbehrlich.
+- **Alle GA-Zeilen des Zertifikats stehen in Lean auf `main`.** K35a steht als `degree_one_independent` (`SlopeGrowth.lean`), über RatFunc k, für jeden Körper.
+- Rahmenlemmata:
+  - Br und T7: `brent_groups_gen`, `decomp_gen`.
+  - T-17′: `moving_second_brent_range'`.
+  - DK3 wird nicht gebraucht.
+- **Für 2 ≠ 0** lässt sich 63/13 aus vorhandenen Sätzen zusammensetzen.
+- **Für 2 = 0 fehlt die Rückkehrkette** aus RET §2 und §3: der konstante fehlerfreie Eingaberaum mit Hasse-Lift, ∇-Stabilität H1, KJ, die Quadrat-Rückkehr und die Fehlerkappe (21). Opus schätzt grob 2500 bis 4000 Lean-Zeilen in vier bis sechs Lean-Aufträgen.
+- Kleine Umbauten:
+  - R ist in Lean der Rang einer festen guten Richtung l = (1, t) (`GoodDirection`). RET (21) braucht t ≠ 0, also eine Variante von `exists_good_direction`.
+  - `triangle_witness` beschränkt in Charakteristik 2 nur D_E statt 𝒟. Die Fehlerbedingungen stehen im Beweis schon.
+
+## Vorschlag für den Ablauf
+
+1. Lean-Erkundung in `erkundung/` mit Claude Code, wie bei den Paketen vor Stufe 13 und 14:
+   - Paket A: Zusammensetzen für 2 ≠ 0 und die beiden Umbauten.
+   - Pakete B bis E: die Rückkehrkette in Charakteristik 2, Schritt für Schritt nach RET §2 und §3.
+   - Jedes Paket baut ohne `sorry` in Actions.
+2. Danach den Protokollentwurf für Stufe 15 schreiben, als Portierung der fertigen Dateien in den Hauptbaum mit Endsatz 63/13. Das Protokoll beschließt Justus.
+3. Fremdmodell nur nach Abschnitt 5.5. Kostenpflichtige Anfragen nur nach Freigabe der konkreten Anfrage.
+
+## Arbeitsweise mit Justus
+
+- Er muss diese Woche mit der Claude-Kapazität sparsam sein.
+  - Kurze Antworten.
+  - Rechnungen nur nachrechnen, wenn sie billig sind.
+  - Aufträge möglichst klein.
+- ChatGPT-Aufträge: ein Ziel, höchstens zwei Teilfragen, Abbruchregel.
+- Antigravity ist nahe an der Kapazitätsgrenze, Claude Code ist vorzuziehen.
+
+## Parallel offen
+
+- A₉, u_Ω = 7: Opus-Gegenlesung von `claude/chatgpt-a9-typ3.md` beauftragt (`claude/auftrag-opus-gegenlesung-a9-typ3.md`).
+- Weitere offene Punkte stehen in `begleitchat-uebergabe.md` unter „Ausstehend“.
