@@ -4468,3 +4468,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-korang-drei.md` (ChatGPT, von Justus übergeben, unverändert), Lesenotiz daneben. Kein Ausschluss; neue ungeprüfte Bedingungen (KD1) bis (KD16), darunter: drei volle Bildblöcke einer Klasse liegen kollinear (KD11), und H_β ∩ H_γ = 0 (KD14). Fehlender Satz benannt, am konkretesten im Teilfall (3,10) mit e_β = 0.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiunddreißigster Teil: Auftrag zum Schlupfträger ohne Defektwurzel
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-schlupftraeger.md`: Teilfall (3,10) mit e_β = 0 bei A₉ ausschließen oder auf ein explizites Polynomsystem über einem Körper der Charakteristik 2 zurückführen, das später mit Singular oder msolve geprüft werden kann.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
