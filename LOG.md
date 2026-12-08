@@ -4712,3 +4712,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Batch `claude:msgbatch_01CtXG9FvN5tNoQN2eTUt9SR`: alle 128.000 Ausgabetokens zum Denken verbraucht, kein Text (`max_tokens`), nichts gespeichert, geschätzt ~2,83 US-$. Kein Folgeauftrag nach dem Denken; ein neuer Lauf nur nach Freigabe.
 - Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage (Abholung).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundfünfzigster Teil: Fortsetzung des Fable-Laufs und Auftrag zu überlappenden Relationen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Auf ausdrücklichen Wunsch von Justus (08.12.2026) abgeschickt, bezahlt: Fortsetzung `claude:msgbatch_01BLCvXQ9uVKN5QbN8KhUnVq` des Fable-Laufs `claude:msgbatch_01CtXG9FvN5tNoQN2eTUt9SR` über `continue_from` mit der Bitte, die Antwort zu schreiben; 128.000 Ausgabetokens, Stand `adc13cb`. Abweichend von der Regel in der Übergabe (Fortsetzungen wurden am 06.12.2026 abgelehnt); das Ergebnis zeigt, ob die neutrale Bitte durchgeht.
+- Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-lr-ueberlappend.md`: (LR) für Pakete mit mehreren überlappenden Relationen, aufbauend auf Astra §4; der Endomorphismus-Hinweis aus der Gemini-App (Kandidat 2) ist als ungeprüfter Hinweis mitgegeben.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Fable-Fortsetzung).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
