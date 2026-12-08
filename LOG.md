@@ -4493,3 +4493,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Fable über die Bridge `erkundung/char2-allgemein/claude/auftrag-fable-a9-einheitlicher-hebel.md`: einheitliches Argument gegen gesättigte Klassen mit Korang zwei und drei. Bezahlt; wird erst nach Freigabe der konkreten Anfrage durch Justus abgeschickt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfunddreißigster Teil: Lesenotiz zur Gegenlesung der Werkzeuge für Korang drei, Vermerk zur Steigung 5
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-kd-st.md` zu PR #759: alle sechs Kontrollpunkte tragen, eine Begründungslücke in (KD10).
+- Fable-Batch zum einheitlichen Hebel für Korang zwei und drei abgeschickt (Freigabe von Justus, 08.12.2026): `claude:msgbatch_01PYxYZyA1ze5awsuEFeq5vb`, Stand `4da887e`, acht Dateien.
+- Vermerk in `erkundung/begleitchat-uebergabe.md` zu einem Vorschlag von ChatGPT für Steigung 5: Der vorgeschlagene erste Test (Identität im Spann der gemeinsam zulässigen Rang-eins-Projektoren) ist der Projektortest aus `versuche/V-C1-kompression-zusammenlegen.md` (B) und dort als leer festgestellt; der Biorthogonalitätsfilter ist schon gelaufen.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Fable-Batch, Kosten stehen mit dem Ergebnis fest).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
