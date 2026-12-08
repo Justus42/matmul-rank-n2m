@@ -4573,3 +4573,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stufe15-uebergabe.md` und `erkundung/begleitchat-uebergabe.md` nachgeführt: Stufe 15 beendet, B-042 geprüft; Einreichung bei Palomar in einem eigenen Chatfenster. Entscheidung von Justus vom 08.12.2026: Der Palomar-Eintrag steht für sich und ist nicht an einen Zenodo-Artikel gekoppelt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundvierzigster Teil: Kern m = 24, Gegenlesung zur Steigung 5, Paarrelationen bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-kern-24.md` zu PR #768: Kern m = 24, ℓ = 25 über F₂ exakt gebaut; über F₂ kein Konik-Rahmen, aber als Kleinkörpereffekt (auch die Sechserkerne scheitern dort); über F₄ offen.
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-gegenlesung-fable-rang-zwei.md` (ChatGPT, unverändert), Lesenotiz daneben: alle fünf Kontrollpunkte tragen.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-f12-pol.md` (ChatGPT, unverändert), Lesenotiz daneben: bei ρ ≤ 2 r ≤ 7 und Λ-Paare unabhängig; Gegenstücke zu (FL) außerhalb von Λ; fehlend ein Mischrelations-Ranglemma.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
