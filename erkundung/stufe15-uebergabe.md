@@ -46,6 +46,8 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 - Paket C als Lean-Paket 22 beauftragt: `steigung-150-31/auftrag-lean-paket-22-quotient.md`. KJ darf Annahme bleiben, wenn es nicht schließt.
 - Paket 22 liegt vor (PR #718, Lesenotiz `steigung-150-31/lean/pruefung-paket-22.md`): (9), T, (11), (12), H2 und KJ ohne Annahme.
 - Paket D als Lean-Paket 23 beauftragt: `steigung-150-31/auftrag-lean-paket-23-rueckkehr.md`. Ziel 0 stimmt v und q_Y der Prosa mit `v M` und `qY M` des Zertifikats ab; schließt das nicht, bricht das Paket ab.
+- Paket 23 liegt vor (PR #720, Lesenotiz `steigung-150-31/lean/pruefung-paket-23.md`): Abstimmung ohne Lücke, (15) bis (19), RET0, `ret0_v`.
+- Paket E als Lean-Paket 24 beauftragt: `steigung-150-31/auftrag-lean-paket-24-endsatz.md`: (20) für 𝒟′, Zählung, (21), RET-v, Endsätze über jedem Körper, Kopierliste für die Portierung.
 - **Entscheidung von Justus (08.12.2026):** In die Einreichung kommt nur, was über jedem Körper gilt, also auch in Charakteristik 2. Der Zusatz 2070/427 bei 2 ≠ 0 aus Paket 20 entfällt.
 
 ## Arbeitsweise mit Justus

@@ -4254,3 +4254,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/steigung-150-31/auftrag-lean-paket-23-rueckkehr.md`: Abstimmung von v und q_Y mit dem Zertifikat, dann (15) bis (19) und RET0.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierzehnter Teil: Lesenotiz zu Lean-Paket 23, Auftrag für Paket 24
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-150-31/lean/pruefung-paket-23.md` zu PR #720. Die Abstimmung von v und q_Y mit dem Zertifikat schließt ohne Lücke; RET0 steht.
+- Neuer Auftrag an Claude Code `erkundung/steigung-150-31/auftrag-lean-paket-24-endsatz.md`: Fehlerkappe, RET-v und Endsätze 63/13 über jedem Körper.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
