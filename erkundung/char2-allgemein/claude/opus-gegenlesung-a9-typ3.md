@@ -263,4 +263,4 @@ restriction to a random line, coefficients x^0..x^8: [21, 33, 125, 241, 124, 213
 scalar Upsilon (Ups_e_i = l_i I) gives R == 0: True
 ```
 
-**hergeleitet (Prosa)** — Lesehinweis: „monomial matrix rank 15“ heißt, dass die vierzig Stützstellen die fünfzehn Quartikkoeffizienten bestimmen. Der Spann der Werte F₄(n) ist dann gleich C₄. Die Ausgabe zum skalaren Υ steht hinter dem Doppelpunkt der vorangehenden Zeile.
+**hergeleitet (Prosa)** — Lesehinweis: „monomial matrix rank 15“ heißt, dass die vierzig Stützstellen die fünfzehn Quartikkoeffizienten bestimmen. Der Spann der Werte F₄(n) ist dann gleich C₄.
