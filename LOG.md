@@ -4741,3 +4741,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-gegenlesung-fable-paarzerlegung.md`: Gegenlesung von Lemma A bis C und (P1) bis (P3).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundfünfzigster Teil: Gegenlesung der Paarzerlegung und Ergebnis der Gemini-App
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-gegenlesung-fable-paarzerlegung.md` (ChatGPT, unverändert), Lesenotiz daneben: alle fünf Kontrollpunkte tragen; Lemma C und (P1) gegengelesen; mit den Zahlen aus PR #792 trägt der Kern m = 24 über F₄ keinen Rahmen mit lauter Rang-eins-B_s.
+- Neue Datei `erkundung/steigung-fuenf/gemini-app-konik-rahmen.md` (Gemini-App, unverändert), Notiz daneben: Begleitoperator T; unabhängige Herleitung der Paarzerlegung; offener Fall Rang-zwei-B_s als nichtkommutatives (A, B).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
