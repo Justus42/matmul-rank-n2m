@@ -4690,3 +4690,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/literatur/chatgpt-direktsummen.md` (ChatGPT mit Websuche, unverändert), Notiz `chatgpt-direktsummen-notiz.md` daneben: positive Fälle der Direktsummen-Additivität und Shitovs Gegenbeispiele; zu (LR) nichts Einschlägiges; Hinweis aus der Büscheltheorie auf eine Endomorphismus-Fassung.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundfünfzigster Teil: Ergebnisse der Ideenhebel zur Steigung 5
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Astra-Batch `openrouter:batch-1796766634-QmV6G5REe1XnQszSz3Bg` abgeholt: `erkundung/steigung-fuenf/openrouter/astra-biorthogonalitaet.md` (vollständig, 0,48 US-$), Lesenotiz daneben. Rahmen als Rangsumme in den Originalfaktoren; Unterquotientenkriterium für Kopien; Körpererweiterung als einziger kommutativer Mischmechanismus; ein Paket gemischter Terme mit nur einer Relation lokalisiert ohne Mehrkosten. Offen: überlappende Relationen.
+- Fable-Batch `claude:msgbatch_01CtXG9FvN5tNoQN2eTUt9SR`: alle 128.000 Ausgabetokens zum Denken verbraucht, kein Text (`max_tokens`), nichts gespeichert, geschätzt ~2,83 US-$. Kein Folgeauftrag nach dem Denken; ein neuer Lauf nur nach Freigabe.
+- Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage (Abholung).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
