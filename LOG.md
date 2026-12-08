@@ -4778,3 +4778,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Entscheidung von Justus (09.12.2026): Steigung 5 wird mit Ideensuche über Fable, Astra und Sol in einem neuen Chat fortgesetzt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundsechzigster Teil: Begleitdatei ergänzt, Ideensuche zur eingeengten Frage
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-fuenf/begleitdatei-konik-rahmen.md` um §7 (Paarzerlegung, Begleitoperator, B-Bilanz, (B2), Messungen an HK, Sechserkernen und Kern 24, Kopien, Vermutungen V1 und V2) und §8 (eingeengte Frage) ergänzt.
+- Neue Aufträge zur Ideensuche: Fable `erkundung/steigung-fuenf/auftrag-fable-gemeinsame-groesse.md` (Beweisrichtung, Δ_A = 0), Astra `erkundung/steigung-fuenf/auftrag-astra-defekt-b-seite.md` (Gegenseite, Struktur von T₆), Sol `erkundung/steigung-fuenf/auftrag-sol-kandidaten.md` (Kandidaten und Quelle zu Hopcroft–Kerr über F₂). Jede Anfrage gibt Justus einzeln frei.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
