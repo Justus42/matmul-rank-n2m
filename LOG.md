@@ -4484,3 +4484,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-schlupftraeger.md` (ChatGPT, von Justus übergeben, unverändert), Lesenotiz daneben. Kein Ausschluss; neue Alternative für den Fehlerträger (genau drei Punkte in Normalenrichtung oder mindestens fünf transversal), Zielpunkte defekter Geraden sind Einerblöcke außerhalb K; explizites Polynomsystem mit etwa 278 Primärvariablen für eine spätere Gröbner-Prüfung.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierunddreißigster Teil: Gegenlesung der Werkzeuge für Korang drei, Fable-Auftrag zu einem einheitlichen Hebel
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-kd-st.md`: Gegenlesung von (KD1) bis (KD14) und (ST3), (ST7), (ST8).
+- Neuer Auftrag an Fable über die Bridge `erkundung/char2-allgemein/claude/auftrag-fable-a9-einheitlicher-hebel.md`: einheitliches Argument gegen gesättigte Klassen mit Korang zwei und drei. Bezahlt; wird erst nach Freigabe der konkreten Anfrage durch Justus abgeschickt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
