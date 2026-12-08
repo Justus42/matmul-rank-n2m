@@ -53,6 +53,12 @@
 # MatMulRank each of the two final theorems depends on (source of
 # lean/prosa/s14_abhaengigkeiten.md); its output is kept as a run artifact.
 #
+# S15-R2-A: for the stage-15 solution module MatMulRank.SolutionBundle6313 (Yang + 1 for m >= 12
+# and the slope 63/13): `#print axioms` in a separate file that imports none of
+# MatMulRank.SolutionBundle, MatMulRank.ChallengeBundle, MatMulRank.ChallengeBundle6313, and
+# `leanchecker --fresh` on MatMulRank.SolutionBundle6313. Both steps are skipped on commits
+# without lean/MatMulRank/SolutionBundle6313.lean.
+#
 # Nothing under lean/ is changed. The existing workflows lean-project.yml and
 # lean-build.yml and their script are not used or touched.
 
@@ -253,6 +259,51 @@ jobs:
           echo "-----"
           lake env lean "$f" 2>&1 | tee "$RUNNER_TEMP/axioms.txt"
 
+      - name: "#print axioms for the stage 15 solution module, separate file (S15-R2-A)"
+        if: always()
+        working-directory: target/lean
+        run: |
+          set -euo pipefail
+          if [ ! -f MatMulRank/SolutionBundle6313.lean ]; then
+            echo "S15-SECOND-RUN|MatMulRank/SolutionBundle6313.lean not present on this commit, step skipped"
+            exit 0
+          fi
+          # Requirement of the repository owner: MatMulRank.SolutionBundle6313 and
+          # MatMulRank.SolutionBundle are never imported together. This file imports the stage-15
+          # solution module and none of the other three bundle modules (checked with grep, without
+          # lean_report.py, as in the step above).
+          f="$RUNNER_TEMP/ZweitlaufAxiomsS15.lean"
+          {
+            printf 'import YangBounds.SlopeSixtyThreeFinal\nimport MatMulRank.YangPlusOneBundle\nimport MatMulRank.SolutionBundle6313\n'
+            for t in MatMulRank.rank_three_two_yang_plus_one MatMulRank.rank_three_two_slope_63_13 MatMulRank.yang_plus_one_from_twelve YangBounds.lower_bound_slope_63_13; do
+              printf '#check @%s\n#print axioms %s\n' "$t" "$t"
+            done
+          } > "$f"
+          cat "$f"
+          nb=0
+          for mod in MatMulRank.SolutionBundle MatMulRank.SolutionBundle6313 MatMulRank.ChallengeBundle MatMulRank.ChallengeBundle6313; do
+            if grep -qx "import $mod" "$f"; then nb=$((nb+1)); fi
+          done
+          grep -qx 'import MatMulRank.SolutionBundle6313' "$f"
+          if [ "$nb" -ne 1 ]; then
+            echo "::error::$f imports $nb of the four bundle modules, expected exactly MatMulRank.SolutionBundle6313"; exit 1
+          fi
+          echo "BUNDLE-IMPORTS-S15|$nb"
+          echo "-----"
+          lake env lean "$f" 2>&1 | tee "$RUNNER_TEMP/axioms_s15.txt"
+          fail=0
+          if grep -qiE 'error|sorry' "$RUNNER_TEMP/axioms_s15.txt"; then fail=1; fi
+          for t in MatMulRank.rank_three_two_yang_plus_one MatMulRank.rank_three_two_slope_63_13 MatMulRank.yang_plus_one_from_twelve YangBounds.lower_bound_slope_63_13; do
+            if grep -qF "'$t' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/axioms_s15.txt"; then
+              echo "S15-SECOND-RUN-AXIOMS|$t|STANDARD"
+            else
+              echo "S15-SECOND-RUN-AXIOMS|$t|NOT STANDARD"; fail=1
+            fi
+          done
+          git status --porcelain
+          git diff --exit-code
+          [ "$fail" = 0 ]
+
       - name: Dependency list of the slope 402/83 final theorem (S13-R3-A)
         if: always()
         working-directory: target/lean
@@ -394,6 +445,23 @@ jobs:
           rc=$?
           echo "L4C-FRESH|MatMulRank.SolutionBundle|exit=$rc"
           echo "L4C-FRESH|MatMulRank.SolutionBundle|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
+          exit $rc
+
+      - name: leanchecker --fresh on the module of the stage 15 Solution (at most 30 minutes)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 30
+        working-directory: target/lean
+        run: |
+          set -uo pipefail
+          if [ ! -f MatMulRank/SolutionBundle6313.lean ]; then
+            echo "L4C-FRESH|MatMulRank.SolutionBundle6313|not present on this commit, skipped"
+            exit 0
+          fi
+          lake env "$L4C_BIN" --fresh MatMulRank.SolutionBundle6313
+          rc=$?
+          echo "L4C-FRESH|MatMulRank.SolutionBundle6313|exit=$rc"
+          echo "L4C-FRESH|MatMulRank.SolutionBundle6313|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
           exit $rc
 
       - name: Job summary

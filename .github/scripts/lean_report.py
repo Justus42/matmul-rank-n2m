@@ -572,6 +572,10 @@ def axiom_report_s15(check_log: Path) -> None:
     print("S15-TOTAL: " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
     print("=" * 72)
     summary("\n".join(md + [""]))
+    # S15-R2-A: the separate check runs only when the solution file exists; then every row
+    # must be STANDARD, otherwise the step fails.
+    if set(counts) != {"STANDARD"}:
+        sys.exit(f"axiom-report-s15: not every theorem is STANDARD: {counts}")
 
 
 def axiom_report(check_log: Path) -> None:
