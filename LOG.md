@@ -4652,3 +4652,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/steigung-fuenf/chatgpt-rahmen-lokalisierung.md` (ChatGPT, unverändert), Lesenotiz `pruefung-chatgpt-rahmen-lokalisierung.md` daneben: Teilfrage 1 schließt nicht. Lineare Daten zerfallen, Biorthogonalität nicht; kleinster Projektionsfehler schon bei zwei Gruppen der Breite eins (vom Chat nachgerechnet), kein Gegenbeispiel zur Lokalisierung selbst. Fehlend das Lemma (LR), eine Rangadditivität für die Etikettenräume.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfzigster Teil: Ideenhebel und Literaturauftrag zur Steigung 5
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Entscheidung von Justus vom 08.12.2026: Der Strang Steigung 5 ruht nicht; zuerst die Ideenhebel Fable und Astra.
+- Neue Begleitdatei `erkundung/steigung-fuenf/begleitdatei-konik-rahmen.md`: in sich geschlossene Darstellung von Problem, Konik-Rahmen, gleichwertigen Formen und gescheiterten Wegen, für Modelle ohne Repozugang.
+- Neue Aufträge: an Fable `erkundung/steigung-fuenf/auftrag-fable-biorthogonalitaet.md` (Mechanismus aus (iii) und (KR) für eine skalierende Schranke), an Astra `erkundung/steigung-fuenf/auftrag-astra-biorthogonalitaet.md` (Gegenseite: (LR) und der Kern m = 24), an die Gemini-App `erkundung/steigung-fuenf/auftrag-gemini-app-konik-rahmen.md` (in Teilschritten mit OK), an ChatGPT `erkundung/literatur/auftrag-chatgpt-direktsummen.md` (Rangadditivität auf direkten Summen; Ersatz für Gemini Deep Research).
+- Die Batches an Fable und Astra sind bezahlt und gehen erst nach Freigabe der einzelnen Anfrage durch Justus ab.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

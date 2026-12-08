@@ -1,0 +1,71 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Begleitdatei: Konik-Rahmen und die Steigung 5 bei ⟨3,2,m⟩
+
+Diese Datei ist in sich geschlossen. Sie ist für Modelle ohne Zugang zum Repo gedacht und fasst den Stand vom 08.12.2026 zusammen. Alle Aussagen sind ungeprüfte Prosa verschiedener Modelle; einige sind von einem zweiten Modell gegengelesen.
+
+## 1. Problem
+
+**übernommen (Quelle)** —
+- Gegenstand ist der Rang R(⟨3,2,m⟩) des Tensors der Multiplikation einer 3×2- mit einer 2×m-Matrix über einem Körper K.
+- Oben gilt R ≤ 5m (Hopcroft–Kerr). Die Rangfunktion ist subadditiv in m, deshalb ist „Steigung 5“, also R ≥ 5m − o(m), dasselbe wie R = 5m für alle m ≥ 3: ein seit 1971 offenes Problem.
+- Bekannte untere Schranken im Projekt: Yang ⌈(24m+2)/5⌉, eine um eins bessere Schranke ab m = 12, und die Steigung 63/13 über jedem Körper (in Lean).
+- Ziel ist ein Mechanismus, der mit m skaliert und über 63/13 hinausführt, im besten Fall bis 5.
+
+## 2. Aufspaltung eines Verfahrens
+
+**übernommen (Quelle)** —
+- Ein Verfahren der Länge r ist eine Zerlegung des Tensors in r Terme α ⊗ β ⊗ γ mit α ∈ K^{3×2}, β ∈ K^{2×m}, γ ∈ K^{m×3}. Der α-Faktor hat Rang 1 oder 2.
+- Ω ist die Menge der ℓ Terme mit Rang α = 2, geschrieben (A_t, B_t, C_t). Die übrigen r − ℓ Terme haben α_s = x_s y_sᵀ mit x_s ∈ K³, y_s ∈ K² und die Faktoren B_s, C_s.
+- Bilanz der Split-Abflachung: r + ℓ = 6m + Δ_A mit einem Defekt Δ_A ≥ 0.
+- r ≥ 5m ⇔ ℓ ≤ m + Δ_A. Eine Kappe ℓ ≤ m + cΔ_A führt erst bei c < 7/6 über 63/13 hinaus.
+
+## 3. Der Fall Δ_A = 0: exakter Kern plus Konik-Rahmen
+
+**übernommen (Quelle)** —
+- **Exakter Blockkern:** ℓ Tripel (A_t, B_t, C_t) mit B_u C_t A_u = δ_{tu} I₂ für alle t, u.
+- Setze S = span{C_t} und X = S^⊥ = {N ∈ K^{3×m} : tr(C_t N) = 0 für alle t}. Dann ist dim X = 3m − ℓ.
+- W₀ = Σ_u A_u sl₂ B_u liegt in X.
+- **Konikschar:** Für y ∈ K^{1×2} sei w_y ≠ 0 mit y w_y = 0. Setze W_y = span{A_t w_y y B_t : t ∈ Ω} ⊂ W₀ ⊂ X. Der Erzeuger ist quadratisch in y.
+- **Konik-Rahmen:** n = 2 dim X Daten (x_s, B_s; y_s, c̄_s) mit
+  - (i) x_s b_{s,j}ᵀ ∈ X für beide Zeilen b_{s,j} von B_s,
+  - (ii) c̄_s ∈ X^*, c̄_s ⊥ W_{y_s},
+  - (iii) c̄_s(x_{s′} · y_s B_{s′}) = δ_{ss′}.
+- **Äquivalenz:** Ein Verfahren mit Δ_A = 0 und ℓ Rang-zwei-Termen ist dasselbe wie ein exakter Blockkern plus ein Konik-Rahmen. Seine Länge ist r = 6m − ℓ, und r < 5m ⇔ ℓ > m ⇔ dim X < 2m.
+- **Kandidat K₀:** Trägt ein exakter Blockkern einen Konik-Rahmen, so gilt ℓ ≤ m. Allgemeiner Kandidat K: (r − ℓ) + Δ_A ≥ 4m.
+
+## 4. Gleichwertige Formen
+
+**übernommen (Quelle)** — Sei V = K² ⊗ X und κ_y : V → X die y-Kontraktion.
+- **Reine Spalten:** P_x = {(x b₀ᵀ, x b₁ᵀ) : x bⱼᵀ ∈ X}.
+- **Reine Zeilen:** R_y = Z_y^⊥ ⊂ V^* mit Z_y = κ_y⁻¹(W_y).
+- **Basisform:** Ein Rahmen ist eine Basis (c_s) von V mit c_s ∈ P_{x_s}, deren duale Basis d_s ∈ R_{y_s} erfüllt.
+- **(U):** V = ⊕_y U_y mit U_y = span{c_s : y_s = y}, jedes U_y von reinen Spalten aufgespannt, und Z_y ⊂ ⊕_{y′≠y} U_{y′}.
+- **(KR):** Für jeden benutzten Punkt y gilt X = X_y ⊕ G_y mit G_y = κ_y(U_y), X_y = κ_y(⊕_{y′≠y} U_{y′}) und W_y ⊂ X_y. Diese Bedingung hängt von der Gruppierung nach y ab, nicht nur von Summenräumen.
+- **Zerlegung der Eins:** Id_V = Σ_{x,y} M_{xy} mit M_{xy} ∈ P_x ⊗ R_y und Σ rank M_{xy} = n.
+- **Erzwungene Teile:** K_y := ∩_{y′≠y} Z_{y′} ⊂ U_y, also f_y := dim U_y ≥ dim K_y.
+
+## 5. Was gescheitert ist (bitte nicht wiederholen)
+
+**übernommen (Quelle)** —
+- **Lineare Tests sehen nur Summenräume.** Projektortest, Spanntests für Spalten und Zeilen und Ergänzungstests sind bei vollen Summenräumen leer. Jeder Beweis muss die Biorthogonalität (iii) beziehungsweise (KR) benutzen.
+- **Blockgleichungen allein erzwingen keine Kappe.** Über F₂ gibt es einen exakten Sechserkern m = ℓ = 6 mit dim W₀ = 11. Vier gedrehte Kopien in getrennten Spaltengruppen plus ein angebautes Rang-zwei-Paar ergeben einen exakten Blockkern mit m = 24, ℓ = 25, über direkte Summen also ℓ = 25m/24.
+- **Rechnung an diesem Kern:**
+  - Über F₂ trägt er keinen Rahmen; das ist ein Kleinkörpereffekt, auch die Sechserkerne selbst scheitern über F₂.
+  - Über F₄ ist es offen. Ein Rahmen müsste alle fünf Punkte von P¹(F₄) benutzen; Zeilen nur in F₂-rationalen Punkten sind ausgeschlossen.
+  - Das Problem zerfällt bis auf einen Rest der Dimension 6 in vier lokale Stücke der Dimension 22.
+  - Eine SAT-Suche ist ohne strukturelle Aussage aussichtslos; sie findet schon bekannte Rahmen kleiner Fälle mit allen fünf y-Punkten nicht.
+- **Lokalisierung auf direkten Summen:**
+  - Für zwei exakte Kerne in getrennten Spaltengruppen zerfallen X, W_y, P_x, Z_y und R_y direkt, also auch alle linearen Tests. Zwei lokale Rahmen ergeben einen globalen.
+  - Die Umkehrung ist offen. Ein globaler Rahmen definiert komplementäre Projektoren Q₁, Q₂ in Rahmenkoordinaten; er ist genau dann lokal, wenn Q₁ diagonal ist.
+  - Schon bei zwei Gruppen der Breite eins gibt es einen globalen Rahmen, der nach Projektion (KR) und (iii) verliert. Lokale Rahmen existieren dort aber trotzdem.
+  - Fehlend ist das **Lemma (LR):** Aus Σ M_{xy} = Id mit Rangsumme n₁ + n₂ folgen lokale Zerlegungen Σ N_{i,xy} = Id_{V_i} mit Rangsumme höchstens n₁ + n₂, gegebenenfalls mit anderen Etiketten.
+  - Warnung: Strassens Direktsummen-Vermutung ist allgemein falsch (Shitov). Ein Beweis von (LR) muss die Herkunft der Räume aus den Blockgleichungen benutzen.
+- **Weitere ausgereizte Wege:** LP-Methoden über Zählzeilen (bei 591/122 bzw. 606/125), Grenzrang-Werkzeuge (Decke 14/3), Kompression durch Löschen und Zusammenlegen von Termen.
+
+## 6. Nützliche Einzelheiten
+
+**übernommen (Quelle)** —
+- **Zeilenbüschel:** Λ_y : C ↦ (y B_t C A_t)_t ist ein lineares Büschel von 2ℓ×3m-Matrizen in y. Der Spann aller reinen Zeilen ist genau dann voll, wenn die Kronecker-Form nur rechte Minimalblöcke L_ε (mit |K| ≥ ε + 1), 1×1-Blöcke mit K-rationalem Eigenwert und L₁ᵀ enthält.
+- **Ω-Netz:** Jeder m-Minor von [C_t x] ist durch ∏ ν_t teilbar, wobei ν_t die Linearform mit Kern im A_t ist.
+- In Charakteristik 2 liegt I₂ in sl₂; man nimmt dann E₁₁ statt I₂.
