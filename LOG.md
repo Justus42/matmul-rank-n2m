@@ -4644,3 +4644,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kein Folgelauf von Claude Code zum Kern über F₄ ohne strukturelle Aussage.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundvierzigster Teil: Lokalisierung von Konik-Rahmen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-rahmen-lokalisierung.md` (ChatGPT, unverändert), Lesenotiz `pruefung-chatgpt-rahmen-lokalisierung.md` daneben: Teilfrage 1 schließt nicht. Lineare Daten zerfallen, Biorthogonalität nicht; kleinster Projektionsfehler schon bei zwei Gruppen der Breite eins (vom Chat nachgerechnet), kein Gegenbeispiel zur Lokalisierung selbst. Fehlend das Lemma (LR), eine Rangadditivität für die Etikettenräume.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
