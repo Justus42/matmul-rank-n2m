@@ -4383,3 +4383,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Gemini Deep Research `erkundung/literatur/auftrag-gemini-deep-research-korang-zwei.md`: Vorbilder in der Theorie der Büschel und quadratischen Matrixpolynome, optimaler Zerlegungen kleiner Tensoren und gruppierender Beweise für ⟨n,2,m⟩.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundzwanzigster Teil: Lesenotiz zur Gröbner-Probe, Vermerk zu Toeplitz-Rängen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-claudecode-a9-groebner.md` zu PR #745: kein Zertifikat für A₉; der direkte Weg ist zu groß, rechenbar wird es erst nach Elimination der Operatoren durch Prosa-Folgerungen. Teilergebnis nur für das Blocksystem B*.
+- Vermerk in `erkundung/begleitchat-uebergabe.md`: Die Idee, Ränge der Rückkehrmatrix modulo z² und z³ als Filter zu nutzen (Block-Toeplitz-Ränge), gibt für A₉ nichts Neues, weil M(x) und Dmat an jedem Eigenwert halbeinfach sind. Ungeprüft bleibt die rechteckige Matrix π₀M(x). Kein Auftrag, Absprache mit Justus vom 08.12.2026.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
