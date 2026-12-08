@@ -4512,3 +4512,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-fable-a9-hebel.md`: Gegenlesung von Fables Werkzeugen durch ein Nicht-Claude-Modell.
 - Verbrauch: keine Subagenten; die Fremdmodell-Anfrage ist im zweihundertfünfunddreißigsten Teil gezählt.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenunddreißigster Teil: Fable-Auftrag zur Steigung 5
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Fable über die Bridge `erkundung/steigung-fuenf/auftrag-fable-rang-zwei-kosten.md`: ein mit m und Δ_A skalierender Kandidatensatz für die Kosten der Rang-zwei-Blöcke, mit Prüfstand an Hopcroft–Kerr-Verfahren und bekannten Gegenzeugen. Bezahlt; wird erst nach Freigabe der konkreten Anfrage durch Justus abgeschickt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
