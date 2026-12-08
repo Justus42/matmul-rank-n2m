@@ -4664,6 +4664,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundfünfzigster Teil: Gegenlesung der Mischrelation bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-mischrelation.md` zu PR #783 (Opus-Gegenlesung von `chatgpt-a9-mischrelation.md`): alle sechs Kontrollpunkte tragen; bei ρ ≤ 2 dim R = 3 unverträglich für jedes r ≤ 7; §3 deckt r = 7 schon selbst. Der offene Punkt (Definition der Markierung) ist durch DQ §2 erledigt. Rechenblock vom Chat neu ausgeführt, gleiche Ausgabe.
+- Nach Freigabe durch Justus abgeschickt (bezahlt, über die Bridge, Stand `adc13cb`): Fable `claude:msgbatch_01CtXG9FvN5tNoQN2eTUt9SR` (`auftrag-fable-biorthogonalitaet.md`) und Astra `openrouter:batch-1796766634-QmV6G5REe1XnQszSz3Bg` (`auftrag-astra-biorthogonalitaet.md`).
+- Verbrauch: keine Subagenten, zwei Fremdmodell-Anfragen (die beiden Batches).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundfünfzigster Teil: Auftrag zu ρ = 3 bei A₉ und Berichtigung der Begleitdatei
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-rho3-ersatz.md`: Was ersetzt bei ρ = 3 die gemeinsame Defektwurzel aus (MR1)? Abbruchregel nach Teilfrage 1.
+- `erkundung/steigung-fuenf/begleitdatei-konik-rahmen.md` berichtigt nach Schritt 1 der Gemini-App: (KR) braucht zusätzlich dim G_y = dim U_y, sonst folgt (U) nicht; K_y über alle Punkte von P¹(K) ∖ {y}; projektive Punkte und Vektorkonventionen; Definition von Δ_A; Rolle von E₁₁ in Charakteristik 2. Die laufenden Batches an Fable und Astra lasen die alte Fassung; Fables Quelle (1.5) enthält die Dimensionsbedingung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
 
 ## 08.12.2026 · Außerhalb der Stufen: Merge von `stufe15` nach `main`, Freigabe der öffentlichen Nennung, Vorbereitung der Einreichung bei Palomar (Einreichungschat, in Git und Actions nachgesehen)
 
