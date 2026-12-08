@@ -40,6 +40,8 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 - Auftrag für Paket A liegt vor: `steigung-150-31/auftrag-lean-paket-20-zusammenbau.md`. Er ist noch nicht vergeben.
 - Bauplan für die Pakete B bis E mit drei Vereinfachungen für Lean: `char2-allgemein/bauplan-rueckkehrkette.md`.
 - Reihenfolge nach Absprache mit Justus: erst Paket A, dann B als Machbarkeitsprobe.
+- Paket 20 ist an Claude Code vergeben (nach Merge von PR #708).
+- **Entscheidung von Justus (08.12.2026):** In die Einreichung kommt nur, was über jedem Körper gilt, also auch in Charakteristik 2. Der Zusatz 2070/427 bei 2 ≠ 0 aus Paket 20 entfällt.
 
 ## Arbeitsweise mit Justus
 
@@ -52,5 +54,5 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 
 ## Parallel offen
 
-- A₉, u_Ω = 7: Opus-Gegenlesung von `claude/chatgpt-a9-typ3.md` beauftragt (`claude/auftrag-opus-gegenlesung-a9-typ3.md`).
+- A₉, u_Ω = 7: Opus-Gegenlesung von `claude/chatgpt-a9-typ3.md` liegt vor (PR #707, Lesenotiz `claude/pruefung-opus-gegenlesung-a9-typ3.md`).
 - Weitere offene Punkte stehen in `begleitchat-uebergabe.md` unter „Ausstehend“.
