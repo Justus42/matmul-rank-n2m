@@ -1,0 +1,4 @@
+SlopeSixteenCharTwoProbe.lean.txt und SlopeSixteenCharTwoWzeroR1Probe.lean.txt sind die
+unveränderten früheren Dateien gleichen Namens ohne die Endung .txt (Paket 16), umbenannt am
+08.12.2026, weil Palomar für jede .lean-Datei im Repo den Modulkopf verlangt
+(palomar/ANFORDERUNGEN.md, P-13). Zum Ausführen wieder als .lean speichern.
