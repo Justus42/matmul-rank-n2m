@@ -4209,3 +4209,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/char2-allgemein/claude/auftrag-claudecode-c4-blocksysteme.md`: Bedingungen an die Blockzerlegung allein sammeln, dann ein zulässiges Blocksystem mit dim C₄ ≤ 6 suchen. Ein Gegenbeispiel beendet die geometrische Fassung des fehlenden Satzes aus der Gegenlesung der Typ-III-Blöcke.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunter Teil: Lesenotiz zu Lean-Paket 20
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-150-31/lean/pruefung-paket-20.md` zu PR #711. Das Zertifikat steht mit δ als Parameter, ebenso der Endsatz bei 2 ≠ 0. Für 2 = 0 fehlt nur noch die Schranke für dim 𝒟′.
+- Berichtigung: Die Forderung „Build in Actions“ im Auftrag zu Paket 20 passt nicht zum Workflow, der nur `lean/` baut. Die Übergabe zu Stufe 15 ist angepasst.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

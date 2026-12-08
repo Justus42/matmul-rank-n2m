@@ -31,7 +31,7 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 1. Lean-Erkundung in `erkundung/` mit Claude Code, wie bei den Paketen vor Stufe 13 und 14:
    - Paket A: Zusammensetzen für 2 ≠ 0 und die beiden Umbauten.
    - Pakete B bis E: die Rückkehrkette in Charakteristik 2, Schritt für Schritt nach RET §2 und §3.
-   - Jedes Paket baut ohne `sorry` in Actions.
+   - Jedes Paket baut lokal ohne `sorry`. `lean-project.yml` baut nur `lean/`; in Actions übersetzt werden die Dateien erst bei der Portierung (Lesenotiz zu Paket 20).
 2. Danach den Protokollentwurf für Stufe 15 schreiben, als Portierung der fertigen Dateien in den Hauptbaum mit Endsatz 63/13. Das Protokoll beschließt Justus.
 3. Fremdmodell nur nach Abschnitt 5.5. Kostenpflichtige Anfragen nur nach Freigabe der konkreten Anfrage.
 
@@ -40,7 +40,7 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 - Auftrag für Paket A liegt vor: `steigung-150-31/auftrag-lean-paket-20-zusammenbau.md`. Er ist noch nicht vergeben.
 - Bauplan für die Pakete B bis E mit drei Vereinfachungen für Lean: `char2-allgemein/bauplan-rueckkehrkette.md`.
 - Reihenfolge nach Absprache mit Justus: erst Paket A, dann B als Machbarkeitsprobe.
-- Paket 20 ist an Claude Code vergeben (nach Merge von PR #708).
+- Paket 20 liegt vor (PR #711, Lesenotiz `steigung-150-31/lean/pruefung-paket-20.md`): Zertifikat `weighted_Z63` mit δ als Parameter, Endsatz bei 2 ≠ 0, gute Richtung mit t ≠ 0, `triangle_witness'` mit 𝒟′. Für 2 = 0 fehlt nur noch dim 𝒟′ ≤ (n − B) + 4v + q_Y + 4R − 2·dim EE + 2ν, das Ziel der Pakete B bis E.
 - **Entscheidung von Justus (08.12.2026):** In die Einreichung kommt nur, was über jedem Körper gilt, also auch in Charakteristik 2. Der Zusatz 2070/427 bei 2 ≠ 0 aus Paket 20 entfällt.
 
 ## Arbeitsweise mit Justus
