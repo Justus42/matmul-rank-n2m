@@ -4245,3 +4245,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/steigung-150-31/auftrag-lean-paket-22-quotient.md`: (9) punktweise, H2 mit KJ als Annahme, dann KJ.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreizehnter Teil: Lesenotiz zu Lean-Paket 22, Auftrag für Paket 23
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-150-31/lean/pruefung-paket-22.md` zu PR #718. Paket C ist ganz erledigt, KJ eingeschlossen.
+- Neuer Auftrag an Claude Code `erkundung/steigung-150-31/auftrag-lean-paket-23-rueckkehr.md`: Abstimmung von v und q_Y mit dem Zertifikat, dann (15) bis (19) und RET0.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
