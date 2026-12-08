@@ -4383,3 +4383,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Gemini Deep Research `erkundung/literatur/auftrag-gemini-deep-research-korang-zwei.md`: Vorbilder in der Theorie der Büschel und quadratischen Matrixpolynome, optimaler Zerlegungen kleiner Tensoren und gruppierender Beweise für ⟨n,2,m⟩.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundzwanzigster Teil: Lesenotiz zur Gegenlesung der Profil-Werkzeuge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-profile.md` zu PR #742: alle fünf Kontrollpunkte tragen, eine Begründungslücke in (A2)/(A3). Neu: Eine gesättigte Klasse mit Korang vier erzwingt ρ ≤ 2.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
