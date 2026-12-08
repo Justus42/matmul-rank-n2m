@@ -4272,3 +4272,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Die Lean-Erkundung zur Vorbereitung von Stufe 15 ist abgeschlossen. Nächster Schritt ist der Protokollentwurf.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechzehnter Teil: Protokollentwurf für Stufe 15
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Entwurf `erkundung/stufe15-protokollentwurf.md`: vorgeschlagener Wortlaut für den Abschnitt zu Stufe 15 nach dem Muster von Stufe 14, Portierung der sechs Dateien der Pakete 20 bis 24 mit dem Endsatz 63/13, dazu Prüfsummen, Folgeänderungen und fünf offene Entscheidungen. Kein Protokolltext; beschließen kann nur Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
