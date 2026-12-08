@@ -4721,3 +4721,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-lr-ueberlappend.md`: (LR) für Pakete mit mehreren überlappenden Relationen, aufbauend auf Astra §4; der Endomorphismus-Hinweis aus der Gemini-App (Kandidat 2) ist als ungeprüfter Hinweis mitgegeben.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Fable-Fortsetzung).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundfünfzigster Teil: Fable zur Biorthogonalität und Auftrag zum Paartest
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Fable-Fortsetzung `claude:msgbatch_01BLCvXQ9uVKN5QbN8KhUnVq` abgeholt, vollständig (~1,04 US-$, mit dem ersten Lauf zusammen ~3,87 US-$): `erkundung/steigung-fuenf/claude/fable-biorthogonalitaet.md` (von der Bridge auf PR #790 abgelegt), Lesenotiz `pruefung-fable-biorthogonalitaet.md` daneben. Dreipunktrahmen sind rein linear; ab vier Punkten steckt die Zusatzinformation in den Paarsummen (Lemma C, Paarungleichung); offener linearer Satz (S3); Rechnung R1 am Sechserkern entscheidet den Kern m = 24 über F₄ für Δ_B = 0.
+- Die neutrale Fortsetzung über `continue_from` wurde nicht abgelehnt; für die Übergabe festzuhalten.
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-paartest-f4.md`: Positivkontrolle HK5, R1, Kern 24 direkt, gegebenenfalls (P3) und R2.
+- Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage (Abholung).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
