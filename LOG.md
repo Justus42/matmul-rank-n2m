@@ -4191,3 +4191,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Reihenfolge nach Absprache mit Justus: erst Paket 20, dann B als Probe.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebter Teil: Lesenotiz zur Gegenlesung der Typ-III-Blöcke, Entscheidung zur Einreichung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-typ3.md` zu PR #707. Das Skript der Gegenlesung lief neu und gab dieselbe Ausgabe.
+- Auftrag für Lean-Paket 20 ist vergeben.
+- Entscheidung von Justus: In die Einreichung kommt nur, was über jedem Körper gilt. Der Zusatz 2070/427 bei 2 ≠ 0 entfällt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
