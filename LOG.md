@@ -4218,3 +4218,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Berichtigung: Die Forderung „Build in Actions“ im Auftrag zu Paket 20 passt nicht zum Workflow, der nur `lean/` baut. Die Übergabe zu Stufe 15 ist angepasst.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertzehnter Teil: Gegenbeispiel bei den Blocksystemen, Aufträge für Paket B und zur Gegenlesung des Bauplans
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-claudecode-c4-blocksysteme.md` zu PR #712. Das Skript lief neu und gab dieselbe Ausgabe bis auf Laufzeiten. Die geometrische Fassung über C₄ trägt nicht.
+- Neuer Auftrag an Claude Code `erkundung/steigung-150-31/auftrag-lean-paket-21-konstante-eingaben.md`: konstante fehlerfreie Eingaben und Hasse-Lift als Machbarkeitsprobe für die Rückkehrkette.
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/auftrag-chatgpt-gegenlesung-bauplan.md`: Gegenlesung von Bauplan §1 und §2 durch ein Nicht-Claude-Modell.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
