@@ -4731,3 +4731,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-paartest-f4.md`: Positivkontrolle HK5, R1, Kern 24 direkt, gegebenenfalls (P3) und R2.
 - Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage (Abholung).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundfünfzigster Teil: Paartest am Kern und Lokalisierung bei überlappenden Relationen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-paartest-f4.md` zu PR #792: Positivkontrolle HK5 stimmt; R1 gibt Σ s_{ik}(6) = 26, das Zählkriterium greift nicht; (P1) scheitert am Kern m = 24 über F₄ und F₆₄ mit Dimension 8, an HK5 nicht. Bedingt auf Lemma C und (P1): kein Rahmen mit Δ_B = 0 über F₄. Teilaufrufe `hk5`, `r1`, `k24` vom Chat neu ausgeführt, gleiche Zahlen.
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-lr-ueberlappend.md` (ChatGPT, unverändert), Lesenotiz daneben: Paketbudget, Paketlemma P, kleine Pakete repariert; erster offener Typ fünf Terme, zwei Relationen; fehlend LR(5,2).
+- Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-gegenlesung-fable-paarzerlegung.md`: Gegenlesung von Lemma A bis C und (P1) bis (P3).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
