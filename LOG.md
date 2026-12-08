@@ -4503,3 +4503,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vermerk in `erkundung/begleitchat-uebergabe.md` zu einem Vorschlag von ChatGPT für Steigung 5: Der vorgeschlagene erste Test (Identität im Spann der gemeinsam zulässigen Rang-eins-Projektoren) ist der Projektortest aus `versuche/V-C1-kompression-zusammenlegen.md` (B) und dort als leer festgestellt; der Biorthogonalitätsfilter ist schon gelaufen.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Fable-Batch, Kosten stehen mit dem Ergebnis fest).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsunddreißigster Teil: Fable zum einheitlichen Hebel bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Fable-Antwort abgeholt und von der Bridge abgelegt: `erkundung/char2-allgemein/claude/fable-a9-einheitlicher-hebel.md` (Batch `claude:msgbatch_01PYxYZyA1ze5awsuEFeq5vb`, vollständig, geschätzt ~1,66 US-$). Lesenotiz daneben. Kein einheitlicher Ausschluss; die Abrechnung über alle Klassen ist die Gradidentität 23 = 23 und kann δ ≥ 2 nicht ausschließen. Neue Werkzeuge (FL), (GA), (DET); fehlende Kopplung: die Ω-Paarrelationen als Polynomidentität in x (F12-pol).
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-fable-a9-hebel.md`: Gegenlesung von Fables Werkzeugen durch ein Nicht-Claude-Modell.
+- Verbrauch: keine Subagenten; die Fremdmodell-Anfrage ist im zweihundertfünfunddreißigsten Teil gezählt.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
