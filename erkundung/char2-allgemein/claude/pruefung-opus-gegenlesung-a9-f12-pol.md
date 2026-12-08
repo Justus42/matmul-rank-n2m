@@ -24,7 +24,7 @@ Gegenlesung von Opus in Claude Code zum Auftrag `auftrag-opus-gegenlesung-a9-f12
 
 **hergeleitet (Prosa)** —
 - **Damit ist (FP1) bis (FP18) außerhalb von ChatGPT gegengelesen,** und (FP9) kann Eingang des nächsten Schritts sein: Bei ρ ≤ 2 gilt r ≤ 7, und jede der drei Paarrelationen verlässt Λ.
-- **Die Last liegt jetzt auf den Eingängen.** Der Ausschluss reicht nur so weit wie (FL), (EI), G §2 und DQ §3. (FL) ist von ChatGPT gegengelesen. DQ ist von Claude Code gegengelesen (PR #544, Lesenotiz `../pruefung-gegenlesung-b10-a9.md`, Teil 2: (C13), (C16) bis (C19) und die Kapazitätsschranken tragen, (C14) mit Korrektur). Ob dort die Tabelle aus DQ §3 mit den drei markierten Linien ausdrücklich erfasst war, hat der Chat nicht nachgesehen; vor einem Ranglemma, das auf (FP13) aufbaut, ist das kurz zu klären.
+- **Die Last liegt jetzt auf den Eingängen.** Der Ausschluss reicht nur so weit wie (FL), (EI), G §2 und DQ §3. (FL) ist von ChatGPT gegengelesen. DQ ist von Claude Code gegengelesen (PR #544, Lesenotiz `../pruefung-gegenlesung-b10-a9.md`, Teil 2: (C13), (C16) bis (C19) und die Kapazitätsschranken tragen, (C14) mit Korrektur). Die Tabelle aus DQ §3 war dort ausdrücklich Kontrollpunkt (T2.1, trägt). Nicht gegengelesen sind DQ §1 und §6.
 - **Punkt 4 ist nützlich für später:** Die Graphenschritte und (FP8) wären bei ρ = 3 wiederverwendbar; fehlen würde dort nur der Ersatz für dim 𝒞 ≤ 2.
 - **Punkt 3, letzter Spiegelstrich, bestätigt FP §3:** Der Gewinn kommt aus den lokalen Eigenrichtungen und Markierungen, nicht aus einem zusätzlichen Rang von (F12-pol).
 
