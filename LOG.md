@@ -4538,3 +4538,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Geändert in `STATUS.md`: Zeilen B-040 und B-041 („auf `main` seit dem Merge von `stufe14` …“, die Läufe der Prüfung auf `524a011` bleiben genannt); Punkt 43 als erledigt markiert. Punkt 44 (öffentliche Nennung von B-040 und B-041) bleibt offen.
 - Kein Statuswechsel. Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `pruefvermerke/`, `behauptungen/`, alles unter `lean/`, `erkundung/`, `ergebnisse/` und `lit/`, `README.md`.
 - Verbrauch: kein neuer Thread, keine Fremdmodell-Anfrage.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenunddreißigster Teil: Fable-Auftrag zur Steigung 5
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Fable über die Bridge `erkundung/steigung-fuenf/auftrag-fable-rang-zwei-kosten.md`: ein mit m und Δ_A skalierender Kandidatensatz für die Kosten der Rang-zwei-Blöcke, mit Prüfstand an Hopcroft–Kerr-Verfahren und bekannten Gegenzeugen. Bezahlt; wird erst nach Freigabe der konkreten Anfrage durch Justus abgeschickt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtunddreißigster Teil: Gegenlesung zu Fables A₉-Hebel, Fable zur Steigung 5
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-gegenlesung-fable-a9-hebel.md` (ChatGPT, von Justus übergeben, unverändert), Lesenotiz daneben: (FL), (F12-pol), (FK) tragen; (DET) nur mit Basisannahme; Fano-Fall durch Unisolvenz nicht ausgeschlossen; Klasse (1,3) erzwingt r ≤ 7 außerhalb des Fano-Falls.
+- Fable-Antwort zur Steigung 5 abgeholt und von der Bridge abgelegt: `erkundung/steigung-fuenf/claude/fable-rang-zwei-kosten.md` (Batch `claude:msgbatch_018es78iuHcdGZQoCLq3SckD`, vollständig, geschätzt ~2,61 US-$), Lesenotiz daneben. Kandidat Konik-Rahmen-Satz; exakter Blockkern mit m = 24, ℓ = 25 über F₂ als Hindernis für eine Kappe aus den Blockgleichungen allein; fehlende Bedingung (KR).
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Fable-Batch zur Steigung 5).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
