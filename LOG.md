@@ -4236,3 +4236,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Abgelegt unverändert: `erkundung/char2-allgemein/chatgpt-gegenlesung-bauplan.md`, mit Lesenotiz `pruefung-chatgpt-gegenlesung-bauplan.md`. Beide Vereinfachungen des Bauplans tragen: Konstanz ohne Skalenerweiterung über die Schnittstelle (B1), und κ statt ∇ gibt die ganze Abschätzung RET (11) samt H2.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertzwölfter Teil: Lesenotiz zu Lean-Paket 21, Auftrag für Paket 22
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-150-31/lean/pruefung-paket-21.md` zu PR #716. Die Machbarkeitsprobe zum konstanten Eingaberaum ist bestanden, ohne G₀ und ohne Tensorprodukt.
+- Neuer Auftrag an Claude Code `erkundung/steigung-150-31/auftrag-lean-paket-22-quotient.md`: (9) punktweise, H2 mit KJ als Annahme, dann KJ.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
