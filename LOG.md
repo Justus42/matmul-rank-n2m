@@ -4609,3 +4609,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-f12-pol.md` zu PR #771 (Opus-Gegenlesung von `chatgpt-a9-f12-pol.md`): alle fünf Kontrollpunkte tragen unter den übernommenen Eingängen; bei ρ ≤ 2 r ≤ 7 und Λ-Paare unabhängig (FP9). Korrekturen an (FP4), (FP6), (FP7), (FP9) und (FP18); ρ ≤ 2 geht nur über dim 𝒞 ≤ 2 ein. Rechenblock vom Chat neu ausgeführt, gleiche Ausgabe.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundvierzigster Teil: Auftrag zum Mischrelations-Ranglemma bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-mischrelation.md`: Mischrelations-Ranglemma zu (FP18) bei ρ ≤ 2, erst r = 7 (Einheitsrelation einer äußeren Geraden), dann r ≤ 6; Abbruchregel nach Teilfrage 1.
+- Lesenotiz `pruefung-opus-gegenlesung-a9-f12-pol.md` ergänzt: Die Tabelle aus DQ §3 war in PR #544 Kontrollpunkt und trägt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
