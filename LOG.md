@@ -4399,3 +4399,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-korang-vier.md`: Ausschluss einer gesättigten Klasse (4,12) bei A₉, getrennt nach ρ = 2 und ρ = 1. Sie kommt in 31 der 83 übrigen Spektralprofile vor (eigene Zählung).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundzwanzigster Teil: Lesenotiz zur Gröbner-Probe, Vermerk zu Toeplitz-Rängen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-claudecode-a9-groebner.md` zu PR #745: kein Zertifikat für A₉; der direkte Weg ist zu groß, rechenbar wird es erst nach Elimination der Operatoren durch Prosa-Folgerungen. Teilergebnis nur für das Blocksystem B*.
+- Vermerk in `erkundung/begleitchat-uebergabe.md`: Die Idee, Ränge der Rückkehrmatrix modulo z² und z³ als Filter zu nutzen (Block-Toeplitz-Ränge), gibt für A₉ nichts Neues, weil M(x) und Dmat an jedem Eigenwert halbeinfach sind. Ungeprüft bleibt die rechteckige Matrix π₀M(x). Kein Auftrag, Absprache mit Justus vom 08.12.2026.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundzwanzigster Teil: Korang-vier-Klasse bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-korang-vier.md` (ChatGPT, von Justus übergeben, unverändert), Lesenotiz daneben. ChatGPT schließt eine gesättigte Klasse (4,12) bei ρ = 2 und ρ = 1 aus; damit entfielen 31 von 83 Spektralprofilen. Zählung und Kapazitäten nachgesehen, Lokalisierungsschritt nicht.
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-korang-vier.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
