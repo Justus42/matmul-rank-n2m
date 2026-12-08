@@ -4681,3 +4681,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/steigung-fuenf/begleitdatei-konik-rahmen.md` berichtigt nach Schritt 1 der Gemini-App: (KR) braucht zusätzlich dim G_y = dim U_y, sonst folgt (U) nicht; K_y über alle Punkte von P¹(K) ∖ {y}; projektive Punkte und Vektorkonventionen; Definition von Δ_A; Rolle von E₁₁ in Charakteristik 2. Die laufenden Batches an Fable und Astra lasen die alte Fassung; Fables Quelle (1.5) enthält die Dimensionsbedingung.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundfünfzigster Teil: ρ = 3 bei A₉ und Literatur zur Rangadditivität
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-rho3-ersatz.md` (ChatGPT, unverändert), Lesenotiz `pruefung-chatgpt-a9-rho3-ersatz.md` daneben: kein Ersatz für die gemeinsame Defektwurzel im Sinn von (MR1); exakte wurzelfreie Quotientengleichung (RE5) und Konsistenzoperator (RE6, RE7); Deckungsbedingung (RE9), Injektivität vom Chat nachgerechnet; kleinster offener Fall (9, 1, 0) mit leerer Defektgerade, fehlend (RE11).
+- Neue Datei `erkundung/literatur/chatgpt-direktsummen.md` (ChatGPT mit Websuche, unverändert), Notiz `chatgpt-direktsummen-notiz.md` daneben: positive Fälle der Direktsummen-Additivität und Shitovs Gegenbeispiele; zu (LR) nichts Einschlägiges; Hinweis aus der Büscheltheorie auf eine Endomorphismus-Fassung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
