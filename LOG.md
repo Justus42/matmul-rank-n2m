@@ -4436,3 +4436,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch Runde 2:** 3 Threads, 0 Subagenten der Threads, 2 Fremdmodell-Anfragen (Sol unter 0,01 US-$, Astra 0,35 US-$). Dauer aus Git: vom Ende der Runde 1 (Merge `bdeedbd`, 14:30:28 UTC) bis zur letzten Lieferung (`13a6eb8`, 15:59:28 UTC) etwa 89 Minuten, bis zum Merge von PR 735 (16:09:35 UTC) etwa 99 Minuten. **Stufe 15 bisher:** 2 Runden, 8 Threads (vor Runde 1: 1, Runde 1: 4, Runde 2: 3), 0 Subagenten der Threads, 2 von 3 Fremdmodell-Anfragen (etwa 0,36 US-$); von der Startnachricht (13:50:59 UTC) bis zum Merge von PR 735 etwa 2 Stunden 19 Minuten.
 - Kein Statuswechsel. Der Satz zu 63/13 bleibt ohne Status bis zum Schlusslauf nach 5.1.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` auf `main`, `erkundung/`, `ergebnisse/` und `lit/`, `README.md`.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundzwanzigster Teil: Notiz zur Übertragung auf ⟨4,2,5⟩
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Notiz `erkundung/chatgpt-transfer-32m-auf-425.md`: Antwort von ChatGPT, ob sich Werkzeuge aus ⟨3,2,m⟩ auf die alten Restfälle zu ⟨4,2,5⟩ übertragen lassen. Merkposten für später, kein Auftrag.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundzwanzigster Teil: Lesenotiz zur Gegenlesung der Korang-vier-Klasse
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-korang-vier.md` zu PR #748: alle fünf Kontrollpunkte tragen, Korrekturen nur an Zitaten und einer Teilbegründung. Unter den übernommenen Eingängen bleiben 52 der 83 Spektralprofile von A₉.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
