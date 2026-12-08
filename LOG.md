@@ -4121,3 +4121,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiter Teil: zweiter Fable-Lauf zu S, gesättigte Klassen bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- **Neuer Auftrag** `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-saettigung.md` (Pull Request 697).
+- **Lesenotiz** `erkundung/char2-allgemein/claude/pruefung-fable-zweiv-2.md` zum Nachtrag von Fable (Pull Request 698). Beide Skripte sind nachgerechnet, die Ausgaben zeilengleich.
+  - Die Rahmenfrage ist beantwortet: Eine generische erste linke Zeile ist erlaubt, laut `Fam.frame_gen` und `K327.lemmaA_with_factor`.
+  - S ist offen. Die Familie `Tri` verletzt die Zeile nur in einem angepassten Rahmen, bei generischer Zeile ist t = 0.
+  - Fehlender Schritt: die Zeilenfassung T₀(x,u) ∩ T₀(y,u) = 0.
+- **Abgelegt** `erkundung/char2-allgemein/claude/chatgpt-a9-saettigung.md` mit Lesenotiz `pruefung-chatgpt-a9-saettigung.md`.
+  - Lokale Normalform gesättigter δ = 1-Klassen.
+  - Für das Profil 10 × (1,3) + 1 × (1,4) ist der skalare Υ-Fall ausgeschlossen.
+  - Übrig bleiben mindestens zwei nichtkommutierende Zweierblöcke.
+- Übergabe nachgeführt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
