@@ -4759,3 +4759,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-paartest-sechserkerne.md`: Schnitttest (P1) am einzelnen Sechserkern und an allen dreißig Sechserkernen über F₄ und F₁₆.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechzigster Teil: Rang-zwei-Spalten und Schnitttest an allen Sechserkernen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-rang-zwei-spalten.md` (ChatGPT, unverändert), Lesenotiz daneben: (B2) dim ∩(W_{y_i} + W_{y_k}) ≤ binom(p−2, 2)·⌊b₂/2⌋ ohne Rang-eins-Annahme; am Kern m = 24 über F₄ daher b₂ ≥ 6; die Länge 119 ist damit nicht ausgeschlossen, der Defekt wandert auf die B-Seite.
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-paartest-sechserkerne.md` zu PR #796: alle dreißig F₂-Sechserkerne haben Schnitt 2 über F₄, F₁₆, F₆₄; der Schnitt 8 am Kern 24 sind die vier gedrehten Kopien; HK4 und HK5 Schnitt 0. Skript vom Chat neu ausgeführt, gleiche Zahlen. Der Test sieht eine Eigenschaft der Sechserkerne, nicht ℓ − m.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
