@@ -1,0 +1,5 @@
+ring r2 = 2,(x),dp; ideal j = x+1, x2+1; print(std(j));
+ring r0 = 0,(x),dp; ideal j = x+1, x2+1; print(std(j));
+ring r3 = 3,(x),dp; ideal j = x+1, x2+1; print(std(j));
+ring r4 = (2,w),(x),dp; minpoly = w2+w+1; poly g = (x+w)*(x+w+1); print(g);
+quit;
