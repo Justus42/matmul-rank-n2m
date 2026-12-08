@@ -4201,3 +4201,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Entscheidung von Justus: In die Einreichung kommt nur, was über jedem Körper gilt. Der Zusatz 2070/427 bei 2 ≠ 0 entfällt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertachter Teil: Auftrag zur Gegenbeispielsuche bei den Blocksystemen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/char2-allgemein/claude/auftrag-claudecode-c4-blocksysteme.md`: Bedingungen an die Blockzerlegung allein sammeln, dann ein zulässiges Blocksystem mit dim C₄ ≤ 6 suchen. Ein Gegenbeispiel beendet die geometrische Fassung des fehlenden Satzes aus der Gegenlesung der Typ-III-Blöcke.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

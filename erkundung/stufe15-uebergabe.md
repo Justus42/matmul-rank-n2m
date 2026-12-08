@@ -54,5 +54,5 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 
 ## Parallel offen
 
-- A₉, u_Ω = 7: Opus-Gegenlesung von `claude/chatgpt-a9-typ3.md` liegt vor (PR #707, Lesenotiz `claude/pruefung-opus-gegenlesung-a9-typ3.md`).
+- A₉, u_Ω = 7: Opus-Gegenlesung von `claude/chatgpt-a9-typ3.md` liegt vor (PR #707, Lesenotiz `claude/pruefung-opus-gegenlesung-a9-typ3.md`). Folgeauftrag an Claude Code: `claude/auftrag-claudecode-c4-blocksysteme.md`.
 - Weitere offene Punkte stehen in `begleitchat-uebergabe.md` unter „Ausstehend“.
