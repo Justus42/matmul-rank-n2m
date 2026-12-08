@@ -1,0 +1,247 @@
+# DRAFT. formalization.yaml for a Palomar entry with two compared theorems,
+# MatMulRank.rank_three_two_yang_plus_one and MatMulRank.rank_three_two_slope_63_13.
+#
+# Written on 8 December 2026 by a Claude session outside the project's stages, as instructed
+# by the repository owner. Not submitted at the time of writing; only the repository owner
+# submits. Modelled on lean/palomarFamily3/formalization.yaml (entry
+# PALOMAR-2026-12-03-000060), which stays unchanged.
+#
+# How this file is meant to be used (as for the earlier entries): a further submission of the
+# same repository with selected project `lean`, Comparator path
+# `lean/comparatorBundle6313.json` and metadata path
+# `lean/palomarBundle6313/formalization.yaml`.
+#
+# No reviewer has read this file yet.
+#
+# Before submission, to be confirmed by the repository owner:
+# - that the Lean sources of the submitted commit are those of f7252d9 (branch stufe15, merged
+#   into main with 0c27ef2), on which the three checks named in review.notes ran, and that the
+#   checks on the submitted commit are green;
+# - author, maintainer and license (carried over from the earlier entries);
+# - the provenance in `sources` (first entry) and the wording on novelty: no priority is
+#   claimed;
+# - the model names in `automation`.
+version: v0.4
+
+project:
+  name: "Two lower bounds for the tensor rank of 3x2xm matrix multiplication over every field: Yang's bound plus one for m >= 12, and 63m <= 13R"
+  description: >-
+    For a field K, the tensor rank R_K(<n,l,m>) is the least number r of products in a bilinear
+    algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for the product of an n x l and an
+    l x m matrix over K (alpha_t, beta_t linear forms, C_t fixed matrices). This entry proves
+    two statements in Lean 4 with Mathlib, both for every field K, with no assumption on the
+    characteristic, finiteness or algebraic closedness of K:
+    (A) 24m + 7 <= 5 R_K(<3,2,m>) for every natural number m >= 12;
+    (B) 63m <= 13 R_K(<3,2,m>) for every natural number m.
+    Background. Yang's lower bound for <3,2,m>, m >= 3, is ceil((24m+2)/5) (J. Yang,
+    arXiv:2609.14393, Theorem 1), and Tsyganov, Parkina, Samsonov and Rakhuba prove
+    R > 24m/5 (arXiv:2609.22054). Both have slope 24/5 in m. The formula of Hopcroft and Kerr
+    gives the upper bound 5m.
+    What the entry adds. Statement (A) is Yang's bound plus one, ceil((24m+7)/5), for every
+    m >= 12. For m = 5k+2 and m = 5k+3 this is the content of the entries
+    PALOMAR-2026-11-30-000043 and PALOMAR-2026-12-03-000060 of the same repository; new in (A)
+    are the residues 0, 1 and 4 of m modulo 5. Statement (B) has slope 63/13 = 4.846... in
+    place of 24/5 = 4.8; the difference is 3/65. It is a small step, and it holds in every
+    characteristic. As integer bounds, (A) is at least as strong as (B) for 12 <= m <= 31;
+    (B) exceeds (A) first at m = 32 and for every m >= 47; for 3 <= m <= 11, (B) gives
+    Yang's value, and nothing new is claimed for m <= 11.
+    Limits. The entry determines no rank: the upper bound 5m is not formalised here for these
+    formats and is not part of the compared statements, and the gap between the bounds grows
+    linearly in m. A literature watch of 8 December 2026 (lit/LESUNG-2026-12-08-S15.md in the
+    repository) found, in the sources it could reach, no lower bound for <3,2,m> with slope
+    above 24/5 over any field and no bound above ceil((24m+2)/5) for any m >= 12. The watch
+    is not exhaustive; whether the two bounds are new is therefore not established, and no
+    priority is claimed.
+    Proof of (A) (`MatMulRank.yang_plus_one_from_twelve`): a case distinction by m modulo 5.
+    The residues 2 and 3 are the two family bounds named above, rewritten. For the residues
+    0, 1 and 4 an algorithm of length r with 5r <= 24m + 6 is read over the field of
+    rational functions K(w), normalised with the frame theorem of entry
+    PALOMAR-2026-11-30-000043 (`YangBounds.Fam.frame_gen`) and moved into a frame over
+    K(w)(z); dimension identities and inequalities for the spaces attached to the algorithm
+    then leave no admissible profile of dimensions, or finitely many, which are excluded one
+    by one (m = 15, 16 and 21 need this). The theorems used are
+    `YangBounds.lower_bound_yang_plus_one_four_mod_five` (m >= 14, residue 4),
+    `lower_bound_yang_plus_one_seventeen_all` (m >= 17, residues 0 and 1),
+    `lower_bound_yang_plus_one_fifteen` and `lower_bound_yang_plus_one_sixteen_any`.
+    Proof of (B) (`YangBounds.lower_bound_slope_63_13`): in the same moving frame, linear
+    inequalities between dimensions attached to an algorithm of length r are combined with
+    fixed weights into 63m <= 13r (the certificate `YangBounds.Slope.Brent.weighted_Z63`, then
+    `slope_63_13_moving` and `slope_63_13_algorithm_length`). Two inputs of the certificate
+    depend on whether 2 = 0 in K. For 2 != 0 one of them is a dimension bound already in the
+    library (`quadratic_dimension_budget`) and the other is immediate
+    (`slope_63_13_moving_ne_two`). For 2 = 0 the first is replaced by a variant, and the
+    second needs a separate argument with a constant input system, a Hasse lift and a
+    quadratic return step (`slope_63_13_moving_two`).
+    The case distinction is internal; the compared
+    statement has no hypothesis on the characteristic, and intermediate statements with such
+    a hypothesis are not results of this entry. Prose accounts of both proofs, in German and
+    without review status, are in lean/prosa/ (s13_steigung_weg.md, s14_steigung_weg.md,
+    s15_steigung_weg.md, s14_yang_plus_one_uebersicht.md).
+    Earlier formalisations. Yang's bound 24m + 2 <= 5R for <3,2,m> over every field was
+    formalised in Lean earlier and independently by S. Alejos Zapata
+    (github.com/Sergio280/lean-kronecker-tensor-rank); this development formalises Yang's
+    Theorem 1 as well and claims no priority for that. The work was carried out by AI models
+    directed by the repository owner; no human mathematician has reviewed the proofs.
+  authors:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+  responsible_maintainers:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+  license: Apache-2.0
+
+classification:
+  arxiv: [cs.CC, math.AG, math.RA]
+  msc2020: [68Q17, 15A69, 14N07]
+
+sources:
+  - title: "Two lower bounds for the tensor rank of <3,2,m> over every field: 24m+7 <= 5R for m >= 12, and 63m <= 13R"
+    type: original-proof
+    relationship: other
+    note: >-
+      First presented in this repository (ergebnisse/schranken-32m.md). The proofs are not
+      taken from a published source. Literature watch of 8 December 2026
+      (lit/LESUNG-2026-12-08-S15.md): no lower bound for <3,2,m> with slope above 24/5 and no
+      bound above ceil((24m+2)/5) for m >= 12 was found in the sources it could reach. The
+      watch is not exhaustive. Novelty is not established, and no priority is claimed.
+  - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
+    authors: ["Jason Yang"]
+    type: paper
+    id: "arXiv:2609.14393"
+    location: "version 3 of 12 October 2026; Theorem 1 and its proof for n = 3"
+    relationship: background
+    note: >-
+      Yang's Theorem 1 gives R(<3,2,m>) >= ceil((24m+2)/5) for m >= 3, a bound of slope 24/5.
+      It is formalised in this repository (YangBounds.yang_theorem_one). The proofs of this
+      entry use the normalisation and lemmas of that formalisation of Yang's proof for n = 3
+      and add the analysis beyond it; that analysis is not in Yang's paper.
+  - title: "On minimizing the number of multiplications necessary for matrix multiplication"
+    authors: ["J. E. Hopcroft", "L. R. Kerr"]
+    type: paper
+    id: "doi:10.1137/0120004"
+    location: "SIAM J. Appl. Math. 20(1) (1971), 30-36; read in the form of Cornell University, Department of Computer Science, Technical Report 69-44 (September 1969), hdl:1813/5902, Theorem 1 (p. 8)"
+    relationship: background
+    note: >-
+      Technical Report 69-44, Theorem 1, gives ceil((3pn + max(n,p))/2) multiplications for the
+      product of a p x 2 and a 2 x n matrix; for p = 3, n = m >= 3 this is 5m. This upper bound
+      is not part of the compared statements and is not formalised here for the formats of
+      this entry. The journal article itself was not read.
+  - title: "A lower bound for <3,2,m> matrix multiplication"
+    authors: ["Tsyganov", "Parkina", "Samsonov", "Rakhuba"]
+    type: paper
+    id: "arXiv:2609.22054"
+    relationship: other
+    note: >-
+      Proves R(<3,2,m>) > 24m/5 for m >= 1 and that the rank of <3,2,5> is 25, with a Lean
+      formalisation (github.com/fallnlove/mm325_proof). Related work on the same family; not
+      used in the proofs.
+
+related_formalizations:
+  - id: "PALOMAR-2026-11-30-000043"
+    relationship: other
+    note: >-
+      Entry of the same repository: 24k+11 <= R(<3,2,5k+2>) for k >= 1. Statement (A) of this
+      entry uses it for m = 5k+2 (MatMulRank.lower_bound_family) and reuses its frame theorem
+      YangBounds.Fam.frame_gen. Same definitions MatMulRank.BilinearAlgorithm and
+      MatMulRank.tensorRank; the block of shared definitions of
+      MatMulRank/ChallengeBundle6313.lean is character for character that of the other
+      statement files (checked in every build).
+  - id: "PALOMAR-2026-12-03-000060"
+    relationship: other
+    note: >-
+      Entry of the same repository: 24k+16 <= R(<3,2,5k+3>) for k >= 2. Statement (A) of this
+      entry uses it for m = 5k+3 (MatMulRank.lower_bound_family3). Same definitions and
+      shared library.
+  - id: "PALOMAR-2026-11-26-000064"
+    relationship: other
+    note: >-
+      Entry of the same repository: the tensor rank of <4,2,4> is 26 over every field. Same
+      definitions and shared library. MatMulRank/SolutionBundle6313.lean uses from
+      MatMulRank/Solution.lean, the Solution of that entry, the bridge
+      MatMulRank.tensorRank_eq_yangBounds between the Challenge definitions and the project
+      definitions.
+  - id: "PALOMAR-2026-11-29-000120"
+    relationship: other
+    note: "Entry of the same repository: the tensor rank of <3,2,7> is 35. Same definitions and shared library."
+  - id: "PALOMAR-2026-12-03-000032"
+    relationship: other
+    note: "Entry of the same repository: the tensor rank of <3,2,8> is 40. Same definitions and shared library."
+  - id: "https://github.com/Sergio280/lean-kronecker-tensor-rank"
+    relationship: other
+    note: >-
+      Lean repository of Sergio Alejos Zapata (Apache-2.0), read at commit 39799df of
+      10 October 2026: an earlier Lean formalisation, independent of this repository, of
+      Yang's bounds for <3,2,m> over every field, among them 24 * m + 2 <= 5 * R for m >= 1
+      (Rango.yang_teorema2_v2, KroneckerLean/RangoYang3.lean). Only its README and the head
+      of that theorem were read here; it was not built here. It is not used in this
+      development and no code was taken from it. This repository formalises Yang's Theorem 1
+      as well (YangBounds.yang_theorem_one) and claims no priority for that formalisation.
+  - id: "https://github.com/fallnlove/mm325_proof"
+    relationship: other
+    note: >-
+      Lean formalisation of the rank of <3,2,5> by Tsyganov, Parkina, Samsonov and Rakhuba
+      (arXiv:2609.22054). Up to stage 5 this repository depended on it as a Lake package; the
+      dependency was removed when the library was ported to Lean 4.36.0. It is not a
+      dependency of this entry.
+
+automation:
+  methods:
+    - method: agent
+      models: ["claude-opus-5-5", "Claude Fable 5.2"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Before the project's stages 13 to 15, Claude Code sessions (Anthropic) wrote the Lean
+        files of both proofs in an exploration directed by the repository owner through a
+        coordinating Claude chat (erkundung/steigung-150-31/lean/). In the stages an
+        orchestrating Claude session assigned single tasks to further Claude sessions: the
+        port of those files, unchanged, into the main Lean tree, this Challenge and Solution,
+        the prose accounts, the reviews and the literature watch. Model names are given only
+        where the project files record them; the other sessions were Claude models
+        (Anthropic).
+    - method: other
+      models: ["ChatGPT (OpenAI)", "openai/gpt-6.2-sol", "openai/gpt-6.2-astra", "Gemini 4 Neon (Google)"]
+      tool_setup: >-
+        In the exploration, prose arguments and second readings were written by ChatGPT
+        (OpenAI), by Gemini 4 Neon (Google, in Antigravity) and by Claude Opus 5.5
+        (erkundung/steigung-150-31/, erkundung/char2-allgemein/; no review status). In the
+        stages, GPT 6.2 Sol (OpenAI) compared the statements of this entry with the claims
+        (pruefvermerke/openrouter/s15-abgleich-sol.md), and GPT 6.2 Astra (OpenAI) read the
+        prose account of the proof of (B) with the single question at which step an inference
+        fails; the places it named were compared with the Lean text and the prose was
+        corrected (lean/prosa/s15_r3_b_wegstellen.md).
+  notes: >-
+    The repository owner, who is not a mathematician, directed the work and set the rules
+    (PROTOKOLL.md). Result page: ergebnisse/schranken-32m.md. Failed attempts: versuche/.
+    Review records: pruefvermerke/B-040.md and pruefvermerke/B-042.md. Project log: LOG.md and
+    archiv/.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "Claude sessions in reviewer roles, separate from the authoring sessions"
+    - "GPT 6.2 Sol (OpenAI), statement check"
+  notes: >-
+    No human mathematician has reviewed the proofs. The two statements of the Challenge file
+    MatMulRank/ChallengeBundle6313.lean, MatMulRank.rank_three_two_yang_plus_one
+    (24 * m + 7 <= 5 * tensorRank K 3 2 m for 12 <= m) and
+    MatMulRank.rank_three_two_slope_63_13 (63 * m <= 13 * tensorRank K 3 2 m), were compared
+    with the claims, each separately and independently of each other, by a reviewing model
+    instance (pruefvermerke/S15-R2-B.md) and by GPT 6.2 Sol
+    (pruefvermerke/openrouter/s15-abgleich-sol.md); both found that they match and that
+    neither has an assumption on the characteristic; the file has not changed since (sha256
+    6646fdec54960019288b93f25ec8865299d35cc2874d45ae69fbf10a45af40e2). The Lean proofs were
+    written before the stages and ported unchanged; a workflow step compares the ported files
+    with their sources. The intermediate statements were not reviewed separately. On commit
+    f7252d9 (branch stufe15, later merged into main) the library builds in GitHub Actions on
+    Lean 4.36.0 with Mathlib v4.36.0 (commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842) without
+    sorry outside the statement files, and both theorems of the Solution apply to ZMod 2 and
+    ZMod 3 (run 48103290835); a fresh build re-checked with leanchecker accepted 152 of 152
+    project modules (run 48103290957); lake comparator, with Lean's kernel and NanoDa,
+    accepted the Solution against the Challenge for both theorem names, con-ron accepted the
+    Solution export, and a control run failed as expected (run 48103290864). Both theorems
+    depend only on propext, Classical.choice and Quot.sound. Record:
+    lean/prosa/s15_schlusslauf.md and pruefvermerke/B-042.md. Statement (A) was checked
+    before, with the same statement, as part of another pair of files on commit 524a011
+    (pruefvermerke/B-040.md). The explorations that preceded the Lean proofs are prose
+    without review status; the correctness of the result rests on the Lean kernel, not on
+    that prose.
