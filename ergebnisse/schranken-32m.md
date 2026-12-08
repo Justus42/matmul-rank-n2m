@@ -33,10 +33,10 @@ What was known, and what this adds:
 
 - **Size of the step.** Yang's bound, and the bound R_K > 24m/5 of Tsyganov, Parkina, Samsonov and Rakhuba [TPSR26], have slope 24/5 = 4.8 in m. Claim B has slope 63/13 ≈ 4.846, which is 3/65 above 24/5. The upper bound has slope 5. Claim B is a small step, and it holds in every characteristic.
 - **Which claim is stronger where.** As integer bounds, Claim A is at least as strong as Claim B for 12 ≤ m ≤ 31. Claim B exceeds Claim A first at m = 32 and for every m ≥ 47.
-- **The ranks are not determined.** The gap to the Hopcroft–Kerr value 5m grows with m. The upper bound is not formalised in this repository for these formats and is not part of the Lean statements.
+- **No new rank is determined.** For 3 ≤ m ≤ 6, Claim B, like Yang's bound, equals the Hopcroft–Kerr value 5m; these ranks were known. For larger m a gap to 5m remains and grows with m. The upper bound 5m (m ≥ 3) is not part of the Lean statements and is not formalised in this repository for general m.
 - **Nothing new is claimed for m ≤ 11.** For 3 ≤ m ≤ 11, Claim B gives Yang's value as an integer bound, and Claim A does not apply. The cases m = 9, 10, 11 stay at Yang's bound.
 - **Earlier bounds of this repository.** For m ≡ 2 and 3 (mod 5), Claim A is the content of the two family bounds ([schranke-familie.md](schranke-familie.md), [schranke-familie-3.md](schranke-familie-3.md)); new in Claim A are the residues 0, 1 and 4. A Lean theorem of an earlier stage, `MatMulRank.rank_three_two_slope_1647_340` (1647m ≤ 340·R_K(⟨3,2,m⟩), B-041, in `lean/MatMulRank/ChallengeBundle.lean`), follows from Claim B, since 1647/340 < 63/13.
-- **Literature.** A literature watch of 8 December 2026 (`lit/LESUNG-2026-12-08-S15.md`, German) found, in the sources it could reach, no lower bound for ⟨3,2,m⟩ with slope above 24/5 over any field, and no bound above ⌈(24m+2)/5⌉ for any m ≥ 12. The watch is not exhaustive. No claim of priority is made.
+- **Literature.** A literature watch of 8 December 2026 (`lit/LESUNG-2026-12-08-S15.md`, German) found, in the sources it could reach, no lower bound for ⟨3,2,m⟩ with slope above 24/5 over any field, and no bound above ⌈(24m+2)/5⌉ for any m ≥ 12. The watch is not exhaustive; whether the two bounds are new is therefore not established.
 - **Earlier formalisations of the bound of slope 24/5.** Yang's bound 24m + 2 ≤ 5R was formalised in Lean, independently of and before this repository, by Sergio Alejos Zapata (github.com/Sergio280/lean-kronecker-tensor-rank). The rank of ⟨3,2,5⟩ was formalised by Tsyganov et al. (github.com/fallnlove/mm325_proof). This repository uses no code from the former; see `lit/QUELLEN.md`.
 
 ## 2. Verification record
@@ -72,9 +72,9 @@ The proof splits by 2 ≠ 0 and 2 = 0 only inside; intermediate statements with 
 
 ## 4. What is not claimed
 
-- No exact rank, and no bound for m = 9, 10, 11 beyond Yang's.
+- No new exact rank, and no bound for m = 9, 10, 11 beyond Yang's.
 - No slope above 63/13, and no statement that 63/13 is best possible for this method.
-- No priority (section 1, "Literature").
+- No novelty: whether the bounds are new is not established (section 1, "Literature").
 - Results under `erkundung/` are unchecked and are not part of this note.
 
 ## References
