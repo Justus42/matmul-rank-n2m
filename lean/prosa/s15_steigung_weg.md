@@ -2,7 +2,7 @@
 
 Diese Datei setzt `lean/prosa/s14_steigung_weg.md` fort. Sie enthält den Weg von dort bis zum Endsatz der Stufe 15: die gute Richtung mit t ≠ 0, das Zertifikat mit δ als Parameter, den Abschluss bei 2 ≠ 0, den Dreieckszeugen mit Bild in 𝒟′, in Charakteristik 2 das konstante Eingabesystem mit Hasse-Lift, die ∇-Stabilität, den Quotientenschritt KJ, die quadratische Rückkehr RET0, die Zeilen (20) für 𝒟′ und (21), die Rückkehrzeile RET-v, die Zusammenführung beider Fälle und die Rangbrücke. Zu jedem Schritt stehen Wortlaut, Beweis in Prosa und Name und Datei der Lean-Aussage. Sie setzt keinen Status. Maßgeblich ist der Lean-Text. Wo die Prosa der Quellen von einer Lean-Aussage abweicht, steht das in Abschnitt 5.
 
-Die Lean-Namen beziehen sich auf die Zieldateien unter `lean/` nach der Portierungstabelle in `PROTOKOLL.md`, Abschnitt 3, Stufe 15. Die sechs neuen Dateien sind in ihren Quellen unter `erkundung/steigung-150-31/lean/paket-20` bis `paket-24` gelesen, auf `stufe15` bei `eb0b05e`. Ihre SHA-256-Summen stimmen mit denen im Start-Eintrag der Stufe 15 im Logbuch überein (`SlopeSixtyThree.lean` `2b527312…2f1f`, `SlopeSixtyThreeCharTwo.lean` `03bd1ddc…b9e1`, `SlopeConstantInputs.lean` `22f872d2…a4a7`, `SlopeQuotientKappa.lean` `57e5830a…2243`, `SlopeQuadraticReturn.lean` `c975d798…e40e`, `SlopeSixtyThreeFinal.lean` `ef43bdbc…ad7b`). Die Dateien des Hauptbaums sind auf demselben Commit gelesen. Die Zuordnung der Schritte zu Deklarationen ist aus dem Lean-Text gelesen und nicht von Lean erzeugt. Die von Lean erzeugte Liste der Abhängigkeiten gehört zum Schlusslauf (`lean/prosa/s15_abhaengigkeiten.md`).
+Die Lean-Namen beziehen sich auf die Zieldateien unter `lean/` nach der Portierungstabelle in `PROTOKOLL.md`, Abschnitt 3, Stufe 15. Die sechs neuen Dateien sind in ihren Quellen unter `erkundung/steigung-150-31/lean/paket-20` bis `paket-24` gelesen, auf `stufe15` bei `eb0b05e`. Ihre SHA-256-Summen stimmen mit denen im Start-Eintrag der Stufe 15 im Logbuch überein (`SlopeSixtyThree.lean` `2b527312…2f1f`, `SlopeSixtyThreeCharTwo.lean` `03bd1ddc…b9e1`, `SlopeConstantInputs.lean` `22f872d2…a4a7`, `SlopeQuotientKappa.lean` `57e5830a…2243`, `SlopeQuadraticReturn.lean` `c975d798…e40e`, `SlopeSixtyThreeFinal.lean` `ef43bdbc…ad7b`). Die Dateien des Hauptbaums sind auf demselben Commit gelesen, außer `MR/SolutionBundle6313.lean` und `MR/ChallengeBundle6313.lean`, die bei `3b39139` gelesen sind (Schritt 33c). Die Zuordnung der Schritte zu Deklarationen ist aus dem Lean-Text gelesen und nicht von Lean erzeugt. Die von Lean erzeugte Liste der Abhängigkeiten gehört zum Schlusslauf (`lean/prosa/s15_abhaengigkeiten.md`).
 
 Abkürzungen für Dateien: `YB/` steht für `lean/YangBounds/`, `MR/` für `lean/MatMulRank/`. Die sechs neuen Dateien heißen hier
 
@@ -77,7 +77,7 @@ Neu in dieser Datei. Ab Schritt 25 ist k ein Körper, F = k(z), alg ein Verfahre
 | j(f) | (f₀, a₁f₁, a₂f₂) für f ∈ H³ | `jDiag` [63-2] |
 | 𝒟′ | {f ∈ D_E : u₁(f₁) = 0, u₂(f₂) = 0, j(f) ∈ J³₀, u_B(j(f)) = 0} | `DEprime` [63-2] |
 | A_i, B_i | die konstanten α-Spalten von alg; A_i(z) = A_i + z·B_i; es ist a_i = A_i(z)/A₀(z) und b_i = B_i/A₀(z) | `Acoeff`, `Bcoeff`, `shearedA` (`YB/SlopeFrame.lean`) |
-| p, q_raw, q_z | Eingabeabbildungen F^m → V mit konstanten Matrizen: p(ξ) = Σ ξ_k p_k, q_raw(ξ) = Σ ξ_k q_k, q_z(ξ) = q_raw(ξ) − z·p(ξ); J = q_z(F^m) und π(q_z ξ) = p(ξ) | `pLinear`, `qRaw` [KE], `Q` (`YB/SlopeFrame.lean`) |
+| p, q_raw, q_z | Eingabeabbildungen F^m → V: p(ξ) = Σ ξ_k p_k und q_raw(ξ) = Σ ξ_k q_k haben Matrizen mit Einträgen in k (`pMat`, `qMat`); q_z(ξ) = q_raw(ξ) − z·p(ξ) hat die Matrix mit den Einträgen q_k(t) − z·p_k(t), die nicht in k liegen, und vertauscht daher nicht mit der Hasse-Ableitung; J = q_z(F^m) und π(q_z ξ) = p(ξ) | `pLinear`, `qRaw` [KE], `Q` (`YB/SlopeFrame.lean`) |
 | F_Ω, φ | die Abbildung F^m → V mit konstanter Matrix: an der Stelle t ist der Eintrag p_k(t)/B₀(t), wenn B₀(t) ≠ 0, sonst −q_k(t)/A₀(t); φ = F_Ω(ξ) | `phiMat`, `phiOm` [KE] |
 | λ_i(t) | die Konstante B_i(t)/B₀(t), wenn B₀(t) ≠ 0, sonst A_i(t)/A₀(t) | `lamY` [KE] |
 | LiftSys | Prädikat für η = (η₀, η₁, η₂) ∈ (F^m)³, siehe 26c | `LiftSys` [KE] |
@@ -92,8 +92,9 @@ Neu in dieser Datei. Ab Schritt 25 ist k ein Körper, F = k(z), alg ein Verfahre
 | ℳ, r_w, r_H | ℳ = w(𝒟₀), r_w = dim ℳ, r_H = dim(ℳ ∩ H) | `Mw` [QK] |
 | T_κ | ℳ ∩ H → V/J, h ↦ [κ_J(h)] | `T` [QK] |
 | α | N₀ − dim(E₀ ∩ W) | `alphaE` [QK] |
-| τ(f) | das Rückkehrtripel (a₁²f, f, 0) | `retTriple`, `jRet` [QR] |
-| F₁, M₁, M₁⁰ | F₁ = {f ∈ E₀ ∩ W : a₁f ∈ W}; M₁ = {f ∈ F₁ : a₁²f ∈ E₀}; M₁⁰ = {f ∈ M₁ : u_B(j(τ(f)))\|_Y = 0} | `Fret`, `Mret`, `Mret0` [QR] |
+| τ(f) | das Rückkehrtripel (a₁²f, f, 0), ein Element von H³ nur, wenn a₁²f ∈ H; Lean übergibt es als (g, h, 0) mit g, h ∈ H und g = a₁²h | `retTriple` [QR] |
+| j_ret(x) | (a₁²x, a₁x, 0) für x ∈ V; ist a₁²x ∈ H und x ∈ H, so ist j_ret(x) = j(τ(x)) | `jRet`, `jDiag_retTriple` [QR] |
+| F₁, M₁, M₁⁰ | F₁ = {f ∈ E₀ ∩ W : a₁f ∈ W}; M₁ = {f ∈ F₁ : a₁²f ∈ E₀}; M₁⁰ = {f ∈ M₁ : u_B(j_ret(f))\|_Y = 0}; für f ∈ M₁ ist j_ret(f) = j(τ(f)) | `Fret`, `Mret`, `Mret0` [QR] |
 | A₁₂, a_* | A₁₂ = {(u₁f, u₂f) : f ∈ E} ⊆ V × V, a_* = dim A₁₂ | `pairH`, `pairSpace`, `aStar` [63F] |
 | r₁, r₂ | r₁ = R(e₁) = dim u₁(E), r₂ = R(e₂) = dim u₂(E) | `rE M (direction 0)`, `rE M (direction 1)` |
 
@@ -295,9 +296,11 @@ In diesem Schritt ist keine Annahme an die Charakteristik nötig, außer in 26h 
 
 Alle Koeffizienten liegen in k. Dann gilt: q_z ξ ∈ E₀ genau dann, wenn es η mit η₀ = ξ und LiftSys(η) gibt. Aus LiftSys(η) folgt a_i·q_z(η₀) = q_z(η_i) für i = 1, 2.
 
-**Beweis.** „⇒“: Sei h = q_z ξ ∈ E₀. Da h ∈ H, liegen a_ih in J, also a_ih = q_z ξ_i für Eingaben ξ_i (V25). Setze η = (ξ, ξ₁, ξ₂). ψ(h) = 0 gibt mit 26d an jeder Stelle von Ω die Gleichungen für i = 0. u_{e_i}(h) = 0 und q_z ξ_i = a_i·q_z ξ geben an jeder Stelle: auf Ω mit 26c.2 die Gleichungen für i = 1, 2; auf Y, wo c_i = 0 und a_i = λ_i ist, mit 26c.3. Für i = 0 auf Y ist λ₀ = 1. „⇐“: Aus den Gleichungen folgt an jeder Stelle q_z(η_i) = a_i·q_z(η₀) (auf Ω: q_z(η_i) = −(A_i + zB_i)φ = a_i·(−A₀(z)φ); auf Y: λ_i = a_i). Also a_ih ∈ J für i = 1, 2, h ∈ H, und die Rechnung von „⇒“ rückwärts gibt ψ(h) = 0 und u_{e_i}(h) = 0. □
+*Komponentengleichung.* Ist q_z ξ ∈ E₀, so gilt an jeder Stelle t ∈ Ω: q_z ξ(t) = −A₀(z)(t)·F_Ω(ξ)(t). Das ist eine Aussage über ein einzelnes Element von E₀; sie verlangt kein Tripel in 𝒟₀.
 
-**Lean.** `LiftSys`, `mem_E0V_iff`, `liftSys_Q` [KE].
+**Beweis.** „⇒“: Sei h = q_z ξ ∈ E₀. Da h ∈ H, liegen a_ih in J, also a_ih = q_z ξ_i für Eingaben ξ_i (V25). Setze η = (ξ, ξ₁, ξ₂). ψ(h) = 0 gibt mit 26d an jeder Stelle von Ω die Gleichungen für i = 0. u_{e_i}(h) = 0 und q_z ξ_i = a_i·q_z ξ geben an jeder Stelle: auf Ω mit 26c.2 die Gleichungen für i = 1, 2; auf Y, wo c_i = 0 und a_i = λ_i ist, mit 26c.3. Für i = 0 auf Y ist λ₀ = 1. „⇐“: Aus den Gleichungen folgt an jeder Stelle q_z(η_i) = a_i·q_z(η₀) (auf Ω: q_z(η_i) = −(A_i + zB_i)φ = a_i·(−A₀(z)φ); auf Y: λ_i = a_i). Also a_ih ∈ J für i = 1, 2, h ∈ H, und die Rechnung von „⇒“ rückwärts gibt ψ(h) = 0 und u_{e_i}(h) = 0. Komponentengleichung: Nach „⇒“ gibt es η mit η₀ = ξ und LiftSys(η); die Gleichungen für i = 0 auf Ω sind p(ξ)(t) = B₀(t)φ(t) und q_raw(ξ)(t) = −A₀(t)φ(t) mit φ = F_Ω(ξ). Mit q_z = q_raw − z·p (26b) folgt q_z ξ(t) = −(A₀(t) + z·B₀(t))·φ(t) = −A₀(z)(t)·φ(t). □
+
+**Lean.** `LiftSys`, `mem_E0V_iff`, `liftSys_Q`, Komponentengleichung `input_of_mem_E0V` [KE].
 
 **26f. Wortlaut (Hasse-Stabilität).** Aus LiftSys(η) folgt LiftSys((η_i^[n])_i) für jedes n. Insbesondere: Ist q_z ξ ∈ E₀, so ist q_z(ξ^[n]) ∈ E₀.
 
@@ -310,20 +313,20 @@ Alle Koeffizienten liegen in k. Dann gilt: q_z ξ ∈ E₀ genau dann, wenn es �
 2. An jeder Stelle von Y und für jedes n: Σ_i a_i²·p(ξ_i^[n]) = 0 und Σ_i a_i²·q_raw(ξ_i^[n]) = 0 (RET (5)).
 3. Auf Y gilt für g mit Komponenten in E₀, Eingaben ζ_i und j(g) ∈ J³₀: u_B(j(g)) = Σ_i a_i²·p(ζ_i).
 
-**Beweis.** 1: f_i ∈ E₀ und 26d geben f_i = q_raw ξ_i − z·p ξ_i = −(A₀ + zB₀)φ_i. Einsetzen in die Diagonalgleichung Σ a_i²f_i = 0 und Multiplikation mit A₀(z), mit a_iA₀(z) = A_i(z): Σ A_i(z)²φ_i = 0. 3: Auf Y ist Θ = 0 (c_i = 0 und Θ(j) = c₁j₁ + c₂j₂, G6), und mit den Liftgleichungen auf Y ist π(a_i g_i) = a_i·π(g_i) = a_i·p(ζ_i), also u_B(j(g)) = Σ a_i·π(a_ig_i) = Σ a_i²·p(ζ_i). 2: Für n = 0 ist die erste Gleichung u_B(j(f))|_Y = 0 nach 3, die zweite folgt aus der Diagonalgleichung Σ a_i²·q_z ξ_i = 0 mit q_raw = q_z + z·p. Auf Y ist a_i = λ_i konstant (26d), also bleiben beide Gleichungen unter der Hasse-Ableitung jeder Ordnung erhalten (26b). □
+**Beweis.** 1: f_i ∈ E₀ und die Komponentengleichung aus 26e geben f_i = q_raw ξ_i − z·p ξ_i = −(A₀ + zB₀)φ_i. Einsetzen in die Diagonalgleichung Σ a_i²f_i = 0 und Multiplikation mit A₀(z), mit a_iA₀(z) = A_i(z): Σ A_i(z)²φ_i = 0. 3: Auf Y ist Θ = 0 (c_i = 0 und Θ(j) = c₁j₁ + c₂j₂, G6), und mit den Liftgleichungen auf Y ist π(a_i g_i) = a_i·π(g_i) = a_i·p(ζ_i), also u_B(j(g)) = Σ a_i·π(a_ig_i) = Σ a_i²·p(ζ_i). 2: Für n = 0 ist die erste Gleichung u_B(j(f))|_Y = 0 nach 3, die zweite folgt aus der Diagonalgleichung Σ a_i²·q_z ξ_i = 0 mit q_raw = q_z + z·p. Auf Y ist a_i = λ_i konstant (26d), also bleiben beide Gleichungen unter der Hasse-Ableitung jeder Ordnung erhalten (26b). □
 
 **Lean.** `D0`, `mem_D0`, `mem_E0V_of_mem_E0`, `input_of_mem_E0V`, `D0_omega_eq`, `theta_zero_on_Y`, `brentU_jDiag_Y`, `hasse_const_comb`, `D0_Y_eqs` [KE].
 
 **26h. Wortlaut (der erste Lift, RET (6), (7)).** Sei 2 = 0. Ist f ∈ 𝒟₀ mit Eingaben ξ_i, so gibt es g ∈ 𝒟₀ mit g_i = q_z(ξ_i^[1]) für i = 0, 1, 2. Dieses g heißt f^♯.
 
 **Beweis.** Nach 26f liegt q_z(ξ_i^[1]) in E₀; das sind die g_i. Bedingungen von 𝒟′ für g:
-1. *Diagonalgleichung auf Ω.* Hasse-Ableitung erster Ordnung von 26g.1: Bei 2 = 0 ist (x²·y)^[1] = x²·y^[1], also Σ A_i(z)²·φ_i^[1] = 0. Mit φ_i^[1] = F_Ω(ξ_i^[1]) (26b) und g_i = −A₀(z)·F_Ω(ξ_i^[1]) (26g.1 für g) folgt Σ a_i²g_i = 0 an jeder Stelle von Ω.
+1. *Diagonalgleichung auf Ω.* Hasse-Ableitung erster Ordnung von 26g.1: Bei 2 = 0 ist (x²·y)^[1] = x²·y^[1], also Σ A_i(z)²·φ_i^[1] = 0. Mit φ_i^[1] = F_Ω(ξ_i^[1]) (26b) und g_i = −A₀(z)·F_Ω(ξ_i^[1]) (Komponentengleichung aus 26e, angewandt auf jedes einzelne g_i = q_z(ξ_i^[1]) ∈ E₀; g ∈ 𝒟₀ wird dafür nicht gebraucht) folgt Σ a_i²g_i = 0 an jeder Stelle von Ω.
 2. *Diagonalgleichung auf Y.* 26g.2 mit n = 1 und q_z = q_raw − z·p.
 3. *j(g) ∈ J³₀.* g₀ ∈ H ⊆ J, a_ig_i ∈ J (W11), und die Syzygie ist die Diagonalgleichung.
 4. *Erste Fehler.* u₁(g₁) = 0 und u₂(g₂) = 0, weil g_i ∈ E₀.
 5. *u_B(j(g)) = 0.* Auf Y ist u_B(j(g)) = Σ a_i²·p(ξ_i^[1]) = 0 nach 26g.3 und 26g.2. 25b. □
 
-**Lean.** `sharp_mem_D0` [KE]; dabei `hasse_one_sq_mul`, `hasse_one_eq`, `hasse_zero_eq`.
+**Lean.** `sharp_mem_D0` [KE]; dabei `hasse_one_sq_mul`, `hasse_one_eq`, `hasse_zero_eq`, und für Punkt 1 `input_of_mem_E0V` mit `hasse_mem_E0V`.
 
 **26i. Wortlaut (der zweite Lift, RET (8)).** Sei 2 = 0 und f ∈ 𝒟₀ mit Eingaben ξ_i. Dann ist w(f) = Σ_i a_i²·q_z(ξ_i^[2]), und w(f) liegt in 𝒬₀ = E₀ + a₁²E₀ + a₂²E₀.
 
@@ -337,9 +340,9 @@ Sei 2 = 0 und f ∈ 𝒟₀ mit Eingaben ξ_i, φ_i = F_Ω(ξ_i).
 
 **27a. Wortlaut (RET vor H1).** An jeder Stelle von Ω gilt A₀(z)·w(f) = Σ_i B_i²·φ_i.
 
-**Beweis.** Zweite Hasse-Ableitung von 26g.1: Bei 2 = 0 ist (x²·y)^[2] = x²·y^[2] + (x^[1])²·y, und A_i(z)^[1] = B_i. Also Σ A_i(z)²·φ_i^[2] + Σ B_i²·φ_i = 0 (RET (6), zweite Gleichung). Nach 26i und 26g.1 für die Eingaben ξ_i^[2] ist A₀(z)·w(f) = A₀(z)·Σ a_i²·q_z(ξ_i^[2]) = −Σ A_i(z)²·F_Ω(ξ_i^[2]) = −Σ A_i(z)²·φ_i^[2] = Σ B_i²·φ_i. □
+**Beweis.** Zweite Hasse-Ableitung von 26g.1: Bei 2 = 0 ist (x²·y)^[2] = x²·y^[2] + (x^[1])²·y, und A_i(z)^[1] = B_i. Also Σ A_i(z)²·φ_i^[2] + Σ B_i²·φ_i = 0 (RET (6), zweite Gleichung). Nach 26i und der Komponentengleichung aus 26e für die einzelnen Elemente q_z(ξ_i^[2]) ∈ E₀ (26f) ist A₀(z)·w(f) = A₀(z)·Σ a_i²·q_z(ξ_i^[2]) = −Σ A_i(z)²·F_Ω(ξ_i^[2]) = −Σ A_i(z)²·φ_i^[2] = Σ B_i²·φ_i. □
 
-**Lean.** `D_mul_w_omega` [KE]; dabei `hasse_two_sq_mul`, `hasse_one_shear`, `Bcoeff_sq`.
+**Lean.** `D_mul_w_omega` [KE]; dabei `hasse_two_sq_mul`, `hasse_one_shear`, `Bcoeff_sq`, `input_of_mem_E0V` mit `hasse_mem_E0V`.
 
 **27b. Wortlaut (∇w(f) = w(f^♯)).** Ist g = f^♯ wie in 26h, so gilt an jeder Stelle t
 
@@ -401,9 +404,11 @@ Sei 2 = 0. Es wird nur der Index i = 1 benutzt.
 
 **29a. Wortlaut (Kosten v und q_Y).** Für jeden Unterraum P ⊆ W:
 1. dim P ≤ dim{x ∈ P : a₁x ∈ W} + v.
-2. Für x ∈ W liegt j(τ(x)) = (a₁²x, a₁x, 0) in J³₀, und x ↦ u_B(j(τ(x)))|_Y ist linear auf W. Es gilt dim P ≤ dim{x ∈ P : u_B(j(τ(x)))|_Y = 0} + q_Y.
+2. Für x ∈ W liegt j_ret(x) = (a₁²x, a₁x, 0) in J³₀, und x ↦ u_B(j_ret(x))|_Y ist linear auf W. Es gilt dim P ≤ dim{x ∈ P : u_B(j_ret(x))|_Y = 0} + q_Y.
 
-**Beweis.** 1: x ↦ [a₁x] ∈ H/W ist auf P definiert (a₁x ∈ H für x ∈ W) und hat den Kern {x ∈ P : a₁x ∈ W}; dim(H/W) = n − s = v. 2: a₁²x ∈ J (wie in 28f), a₁x ∈ J (W11), und die Syzygie ist a₁²x + a₁·a₁x = 2a₁²x = 0. Die Abbildung faktorisiert über W → J³₀ und u_B|_Y; ihr Bild hat Dimension ≤ q_Y. Rang-Nullität. □
+Hier steht j_ret und nicht j(τ(x)): j ist nur auf H³ erklärt, und für x ∈ W ist a₁²x ∈ J gezeigt, nicht a₁²x ∈ H. Gleich j(τ(x)) ist j_ret(x) erst, wenn a₁²x ∈ H (29f, dort a₁²x ∈ E₀).
+
+**Beweis.** 1: x ↦ [a₁x] ∈ H/W ist auf P definiert (a₁x ∈ H für x ∈ W) und hat den Kern {x ∈ P : a₁x ∈ W}; dim(H/W) = n − s = v. 2: a₁²x ∈ J (wie in 28f), a₁x ∈ J (W11), 0 ∈ J, und die Syzygie ist a₁²x + a₁·a₁x = 2a₁²x = 0. Die Abbildung faktorisiert über W → J³₀ und u_B|_Y; ihr Bild hat Dimension ≤ q_Y. Rang-Nullität. □
 
 **Lean.** `retW`, `cost_v_nat`, `cost_v`, `jRet`, `jRet_mem_J30`, `retJ`, `retY`, `retKer`, `mem_retKer`, `cost_qY` [QR].
 
@@ -431,9 +436,9 @@ Sei 2 = 0. Es wird nur der Index i = 1 benutzt.
 
 **Lean.** `w_omega`, `w_Y` [QR].
 
-**29f. Wortlaut (Rückkehr, RET (18)).** Seien g, h ∈ E₀ mit g = a₁²h, h ∈ W und u_B(j(τ(h)))|_Y = 0. Dann liegt τ(h) = (g, h, 0) in 𝒟₀, und w(τ(h)) = c₁²h. Für h ∈ H folgt aus c₁²h = 0, dass h = 0. Daher dim M₁⁰ ≤ r_w, und dim M₁ ≤ dim M₁⁰ + q_Y.
+**29f. Wortlaut (Rückkehr, RET (18)).** Seien g, h ∈ E₀ mit g = a₁²h, h ∈ W und u_B(j_ret(h))|_Y = 0. Dann liegt τ(h) = (g, h, 0) in 𝒟₀, und w(τ(h)) = c₁²h. Für h ∈ H folgt aus c₁²h = 0, dass h = 0. Daher dim M₁⁰ ≤ r_w, und dim M₁ ≤ dim M₁⁰ + q_Y.
 
-**Beweis.** Die Komponenten liegen in E₀. Die Diagonalgleichung ist g + a₁²h = 2a₁²h = 0. u₁(h) = 0, u₂(0) = 0. j(τ(h)) = (a₁²h, a₁h, 0) ∈ J³₀ (29a.2), sein u_B verschwindet auf Y nach Voraussetzung, also überall nach 25b; τ(h) ∈ 𝒟′ ∩ E₀³ = 𝒟₀. Nach 29e ist auf Ω w(τ(h)) = b₀²a₁²h + b₁²h = (b₁ − a₁b₀)²h = c₁²h, denn das gemischte Glied 2a₁b₀b₁h ist null; auf Y sind beide Seiten null (c₁ = 0 dort). Injektivität: an jeder Stelle gibt c₁(t)²h(t) = 0 auch c₁(t)h(t) = 0; dann W10. Für f ∈ M₁⁰ ist g = a₁²f ∈ E₀, also c₁²f = w(τ(f)) ∈ ℳ; f ↦ c₁²f ist injektiv auf M₁⁰. Die zweite Ungleichung ist 29a.2 mit P = M₁. □
+**Beweis.** Die Komponenten liegen in E₀ ⊆ H, also τ(h) = (g, h, 0) ∈ H³. Die Diagonalgleichung ist g + a₁²h = 2a₁²h = 0. u₁(h) = 0, u₂(0) = 0. Wegen g = a₁²h ist j(τ(h)) = (g, a₁h, 0) = j_ret(h) (`jDiag_retTriple`), und j_ret(h) ∈ J³₀ nach 29a.2, da h ∈ W; sein u_B verschwindet auf Y nach Voraussetzung, also überall nach 25b; τ(h) ∈ 𝒟′ ∩ E₀³ = 𝒟₀. Nach 29e ist auf Ω w(τ(h)) = b₀²a₁²h + b₁²h = (b₁ − a₁b₀)²h = c₁²h, denn das gemischte Glied 2a₁b₀b₁h ist null; auf Y sind beide Seiten null (c₁ = 0 dort). Injektivität: an jeder Stelle gibt c₁(t)²h(t) = 0 auch c₁(t)h(t) = 0; dann W10. Für f ∈ M₁⁰ ist g = a₁²f ∈ E₀ und u_B(j_ret(f))|_Y = 0, also c₁²f = w(τ(f)) ∈ ℳ; f ↦ c₁²f ist injektiv auf M₁⁰. Die zweite Ungleichung ist 29a.2 mit P = M₁. □
 
 **Lean.** `retTriple`, `jDiag_retTriple`, `ret_mem_D0`, `w_ret`, `c_sq_mul_eq_zero`, `Mret0`, `Mret0_cost`, `ret18` [QR]; dabei `c_mul_eq_zero`.
 
@@ -525,7 +530,14 @@ Die Kette ist für diese Datei in ganzzahliger Arithmetik nachgerechnet (Anhang 
 
 **33c. Endsatz.** Nach G18 stimmen die Rangbegriffe der Aussagen-Datei und des Hauptbaums überein; 33b. □
 
-**Lean.** `MatMulRank.rank_three_two_slope_63_13`, `MR/SolutionBundle6313.lean` (über `MatMulRank.tensorRank_eq_yangBounds`, `MR/Solution.lean`); Aussage in `MR/ChallengeBundle6313.lean`. Diese beiden Dateien lagen beim Schreiben dieser Wegdatei auf `stufe15` noch nicht vor. Name, Aussage und Beweisgang sind hier aus `PROTOKOLL.md`, Abschnitt 3, Stufe 15 („Ziel“ und „Neue Dateien“) übernommen, nicht aus dem Lean-Text. Der Abgleich mit dem Lean-Text steht aus.
+**Lean.** `MatMulRank.rank_three_two_slope_63_13` in `MR/SolutionBundle6313.lean`; Aussage in `MR/ChallengeBundle6313.lean`. Beide Dateien sind auf `stufe15` bei `3b39139` (nach dem Merge von PR 735) gelesen. Der Beweis in der Lösungsdatei ist
+```lean
+theorem rank_three_two_slope_63_13 (K : Type u) [Field K] (m : ℕ) :
+    63 * m ≤ 13 * tensorRank K 3 2 m := by
+  rw [tensorRank_eq_yangBounds]
+  exact YangBounds.lower_bound_slope_63_13 K m
+```
+also genau der Schritt „G18, dann 33b“: `MatMulRank.tensorRank_eq_yangBounds` (`MR/Solution.lean`, G18) ersetzt den Rang der Aussagen-Datei durch `YangBounds.tensorRank`, und `YangBounds.lower_bound_slope_63_13` ([63F], 33b) schließt. Die Aussage in der Lösungsdatei hat denselben Wortlaut wie in `MR/ChallengeBundle6313.lean` und wie in Abschnitt 0. Die Lösungsdatei importiert `MatMulRank.Definitions`, `MatMulRank.Solution`, `MatMulRank.YangPlusOneBundle` und `YangBounds.SlopeSixtyThreeFinal`. Der zweite Satz der Datei, `MatMulRank.rank_three_two_yang_plus_one` (über `MatMulRank.yang_plus_one_from_twelve`, `MR/YangPlusOneBundle.lean`), liegt nicht auf diesem Weg. Ob die Aussage und die Definitionen, auf denen sie steht, mit `MR/ChallengeBundle6313.lean` übereinstimmen, prüft der Comparator (`lean/comparatorBundle6313.json`), nicht diese Datei.
 
 Die beiden `example` am Ende von [63F] wenden `lower_bound_slope_63_13` auf `ZMod 2` und `ZMod 3` an. Sie liegen nicht auf dem Weg.
 
@@ -618,7 +630,7 @@ Maßgeblich ist Lean. Die Abweichungen ändern die Lean-Aussagen nicht. Die Punk
 - die Abschnitte „Wo die Lean-Fassung von der Prosa abweicht“ in `erkundung/steigung-150-31/lean/paket-21/bericht-21.md`, `paket-22/bericht-22.md`, `paket-23/bericht-23.md` und `paket-24/bericht-24.md`
 - die sechs Lean-Dateien unter `erkundung/steigung-150-31/lean/paket-20` bis `paket-24` (Ziele unter `lean/YangBounds/` laut Kopf dieser Datei)
 - `lean/prosa/s13_steigung_weg.md` und `lean/prosa/s14_steigung_weg.md` als Grundlage, und die dort und in Abschnitt 2.2 genannten Dateien des Hauptbaums, aus denen hier Namen und Wortlaut von Lean-Aussagen gelesen sind
-- für Schritt 33c `PROTOKOLL.md`, Abschnitt 3, Stufe 15
+- für Schritt 33c `lean/MatMulRank/SolutionBundle6313.lean` und `lean/MatMulRank/ChallengeBundle6313.lean` auf `stufe15` bei `3b39139`
 
 Die Modulkommentare in [KE] und [QK] nennen weitere Prosa (`chatgpt-diagonalkern.md`, `chatgpt-gegenlesung-bauplan.md`). Sie gehören nicht zu den Quellen dieser Datei und sind nicht gelesen. Die Quellen unter `erkundung/` gelten in Stufe 15 nicht als gegeben.
 
