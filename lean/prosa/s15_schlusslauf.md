@@ -21,7 +21,7 @@ Alle Angaben unten habe ich selbst aus den Job-Logs gelesen (über die REST-API,
 |---|---|---:|---:|---|
 | Bau, Axiom-Bericht, Vergleich der sechs Dateien, Probe | `lean-project.yml` | 48103290835 | 147608350116 | success |
 | Comparator | `comparator.yml` | 48103290864 | 147632371030 | success |
-| Zweitlauf | `zweitlauf.yml` | 48103290957 | ZW_JOB | ZW_CONCL |
+| Zweitlauf | `zweitlauf.yml` | 48103290957 | 147650325773 | success |
 
 ### 2.1 Bau und Axiom-Bericht (Lauf 48103290835, Job 147608350116)
 
@@ -85,9 +85,19 @@ Checkout `f7252d9a614fcc2a799b43f64f837d5cd7ab5d34`. Paar `bundle6313`, Konfigur
 
 Die sieben übrigen Paare (444, 327, fam, fam3, 328, slope, bundle) melden im selben Job ebenfalls `OK`.
 
-### 2.5 Zweitlauf (Lauf 48103290957, Job ZW_JOB)
+### 2.5 Zweitlauf (Lauf 48103290957, Job 147650325773)
 
-ZW_TEXT
+- Frischer Checkout `f7252d9a614fcc2a799b43f64f837d5cd7ab5d34` (`CHECKED COMMIT: f7252d9…`, `subject: Merge pull request #753 …`), `olean/ilean/trace files in fresh checkout: 0`, elan und Mathlib-Cache vorher nicht vorhanden; Toolchain ohne Cache installiert, offizieller Mathlib-Cache.
+- `lake build`: `Build completed successfully (5581 jobs).`, darin `'MatMulRank.rank_three_two_slope_63_13' depends on axioms: [propext, Classical.choice, Quot.sound]` aus `MatMulRank/SolutionBundle6313.lean:49`.
+- leanchecker über jedes Projektmodul: `L4C-SUMMARY|checked=152|ok=152|failed=0`, darunter `L4C-RESULT|proj_mods|MatMulRank.SolutionBundle6313|exit=0`.
+- Axiome in getrennter Datei (Schritt „#print axioms for the stage 15 solution module, separate file (S15-R2-A)“): `BUNDLE-IMPORTS-S15|1`; Lean druckt die Typen
+  - `MatMulRank.rank_three_two_yang_plus_one : ∀ (K : Type u_1) [inst : Field K] (m : ℕ), 12 ≤ m → 24 * m + 7 ≤ 5 * MatMulRank.tensorRank K 3 2 m`
+  - `MatMulRank.rank_three_two_slope_63_13 : ∀ (K : Type u_1) [inst : Field K] (m : ℕ), 63 * m ≤ 13 * MatMulRank.tensorRank K 3 2 m`
+  
+  und `S15-SECOND-RUN-AXIOMS|…|STANDARD` für `MatMulRank.rank_three_two_yang_plus_one`, `MatMulRank.rank_three_two_slope_63_13`, `MatMulRank.yang_plus_one_from_twelve` und `YangBounds.lower_bound_slope_63_13`.
+- Die Hauptprüfdatei (ohne `MatMulRank.SolutionBundle6313`) meldet `BUNDLE-IMPORTS|1` und `'YangBounds.lower_bound_slope_63_13' depends on axioms: [propext, Classical.choice, Quot.sound]`.
+- `leanchecker --fresh`: `L4C-FRESH|MatMulRank.SolutionBundle6313|exit=0`; ebenso `exit=0` für `YangBounds.Transponiert444`, `MatMulRank.Solution327`, `MatMulRank.SolutionFamily`, `MatMulRank.SolutionFamily3`, `MatMulRank.Solution328`, `MatMulRank.SolutionSlope40283` und `MatMulRank.SolutionBundle`.
+- Auf `f7252d9` liegt der neue Schritt für die Abhängigkeitsliste noch nicht; die Liste stammt aus dem Zweitlauf von PR 751 (Abschnitt 4).
 
 ### 2.6 Läufe auf `3b39139` (nur zur Vollständigkeit)
 
@@ -98,10 +108,10 @@ Auf `3b39139` liefen Comparator (Lauf 48102425441) und Zweitlauf (Lauf 481024254
 Vorgabe von Justus: `MatMulRank.SolutionBundle6313` und `MatMulRank.SolutionBundle` werden nie zusammen importiert.
 
 - **Repository (Stand `f7252d9` und PR 751):** Eine Suche nach `import MatMulRank.SolutionBundle6313` und `import MatMulRank.SolutionBundle` (auch mit `public`) in allen `.lean`-Dateien außerhalb von `erkundung/` findet die erste Zeile nur in `.github/scripts/s15_probe.lean` und `.github/scripts/s15_dependencies.lean`, die zweite nur in `.github/scripts/s14_probe.lean` und `.github/scripts/s14_dependencies.lean`. Keine Datei unter `lean/` importiert eines der beiden Module; `lean/YangBounds.lean` und `lean/Axioms.lean` importieren keines.
-- **Bau (Job 147608350116):** Der Schritt „The bundle modules of stages 14 and 15 are never imported together (S15-R1-A)“ meldet `IMPORT-GUARD|…|OK` für die erzeugte Hauptprüfdatei `MainAxioms.lean`, für `.github/scripts/s13_dependencies.lean`, `s14_dependencies.lean`, `s14_probe.lean`, `s15_probe.lean` und für alle Dateien unter `lean/MatMulRank/` sowie `Axioms.lean` und `YangBounds.lean`.
-- **Zweitlauf:** Die Hauptprüfdatei importiert genau eines der vier Bündelmodule (`BUNDLE-IMPORTS|1`, `MatMulRank.SolutionBundle`), die getrennte Prüfdatei genau `MatMulRank.SolutionBundle6313` (`BUNDLE-IMPORTS-S15|1`); so im Zweitlauf von PR 751 (Lauf 48102824498) und ZW_IMPORT.
+- **Bau (Job 147608350116):** Der Schritt „The bundle modules of stages 14 and 15 are never imported together (S15-R1-A)“ meldet `IMPORT-GUARD|…|OK` für die erzeugte Hauptprüfdatei `MainAxioms.lean`, für `.github/scripts/s13_dependencies.lean`, `s14_dependencies.lean`, `s14_probe.lean`, `s15_probe.lean` und für jede Lean-Datei unter `lean/` (ohne `.lake`).
+- **Zweitlauf:** Die Hauptprüfdatei importiert genau eines der vier Bündelmodule (`BUNDLE-IMPORTS|1`, `MatMulRank.SolutionBundle`), die getrennte Prüfdatei genau `MatMulRank.SolutionBundle6313` (`BUNDLE-IMPORTS-S15|1`); so im Zweitlauf von PR 751 (Lauf 48102824498) und im Zweitlauf auf `f7252d9` (Lauf 48103290957).
 - **Comparator:** Jedes Paar läuft mit seiner eigenen Konfiguration; das Paar `bundle6313` lädt nur `MatMulRank.ChallengeBundle6313` und `MatMulRank.SolutionBundle6313`.
-- **Neu in diesem Auftrag:** `.github/scripts/s15_dependencies.lean` importiert nur `MatMulRank.SolutionBundle6313`. Der neue Workflow-Schritt zählt die vier Bündelmodule im Programm und bricht ab, wenn es nicht genau `MatMulRank.SolutionBundle6313` ist. Der Import-Wächter von `lean-project.yml` prüft alle Programme `.github/scripts/*.lean` und damit auch das neue: GUARD_TEXT
+- **Neu in diesem Auftrag:** `.github/scripts/s15_dependencies.lean` importiert nur `MatMulRank.SolutionBundle6313`. Der neue Workflow-Schritt zählt die vier Bündelmodule im Programm und bricht ab, wenn es nicht genau `MatMulRank.SolutionBundle6313` ist. Der Import-Wächter von `lean-project.yml` prüft alle Programme `.github/scripts/*.lean` und damit auch das neue: Im Bau von PR 751 (Lauf 48119883897, Job 147667271365, Commit `c7553e6`) steht `IMPORT-GUARD|../.github/scripts/s15_dependencies.lean|OK`.
 
 ## 4. Abhängigkeitsliste
 
