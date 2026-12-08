@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Übergabe des Begleitchats außerhalb der Stufen (Stand 08.12.2026, 20:30 Uhr)
+# Übergabe des Begleitchats außerhalb der Stufen (Stand 08.12.2026, 20:45 Uhr)
 
 Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. Sie fasst Rolle, Regeln, Stand und offene Punkte zusammen. Maßgeblich bleiben `PROTOKOLL.md`, `CLAUDE.md` und `LOG.md`.
 
@@ -19,7 +19,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil.
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **zweihundertdreiundvierzigste**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **zweihundertvierundvierzigste**.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
@@ -48,6 +48,55 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 ## Ziele und Stand
 
 Siehe `erkundung/lage-n2m.md` (Lagebild, wird überschrieben). Das Inhaltsverzeichnis `erkundung/README.md` ist auf dem Stand vom 06.12.2026.
+
+## Mathematischer Stand (Kurzfassung, 08.12.2026, 20:45 Uhr)
+
+Zum Einlesen für einen neuen Begleitchat. Alles ist ungeprüft, außer wo `pruefvermerke/` etwas anderes sagt; maßgeblich sind die genannten Dateien. Vor jedem neuen Auftrag gegen diesen Abschnitt und `versuche/` auf Doppelarbeit prüfen.
+
+### Rahmen
+
+- Gegenstand ist R(⟨3,2,m⟩), oben 5m (Hopcroft–Kerr). In Lean belegt sind Yang + 1 ab m = 12 (B-040) und die Steigung 63/13 über jedem Körper (B-042). Den Status beider Einträge nennt `pruefvermerke/`.
+- Steigung 5 ist wegen Subadditivität dieselbe Aussage wie R = 5m für alle m (`chatgpt-wegekarte-steigung-fuenf.md`).
+- Offene Einzelwerte sind m = 9 bis 11. Der aktive Strang ist A₉ (m = 9).
+
+### A₉ (m = 9, Charakteristik 2, u_Ω = 7, dim D = 1)
+
+- **Steht:**
+  - Es gibt 195 Spektralprofile (δ_β, m_β) mit Σδ = 11, Σm = 34 und m ≥ 3δ. Nach (E1) bleiben 83, vom Chat nachgezählt. Die Klasse (4,12) ist bei ρ ≤ 2 ausgeschlossen (Opus trägt), es bleiben 52.
+  - Fable: Es gibt keinen einheitlichen Ausschluss über die Klassen. Die Klassenabrechnung ist die Gradidentität 23 = 23, Zählen bringt also nichts mehr. Die Arbeit Profil für Profil wird nicht fortgesetzt.
+  - Werkzeuge: (FL), (F12-pol) und (FK) tragen. (DET) gilt nur mit Basisannahme. Klasse (1,3) erzwingt r ≤ 7, außer im Fano-Fall.
+  - ChatGPT (FP1) bis (FP18): Bei ρ ≤ 2 gilt r ≤ 7, und die Λ-Paare sind unabhängig (FP9). Die Opus-Gegenlesung läuft.
+- **Gescheitert:**
+  - C₄-Koeffizientenspann: Gegenbeispiel über GF(4) (`versuche/V-C4-a9-koeffizientenspann.md`).
+  - Gröbner direkt: zu groß. Er lohnt nur noch auf kleinen, schon reduzierten Teilsystemen.
+  - Korang drei und Schlupfträger: Die Fallarbeit verzweigt, ein Ausschluss gelang nicht.
+  - Toeplitz-Ränge: nichts Neues, weil die Matrizen halbeinfach sind.
+  - ρ = 3: früher ChatGPT, Astra und Fable, alle ohne Abschluss.
+- **Offene Lücke:** ein Ranglemma für Mischrelationen zu (FP18) bei ρ ≤ 2. ρ = 3 ist ein eigener Fall und unberührt.
+- **Zuerst lesen** (alle in `char2-allgemein/claude/`): `pruefung-chatgpt-a9-profile.md`, `pruefung-fable-a9-einheitlicher-hebel.md` und `pruefung-chatgpt-a9-f12-pol.md`.
+
+### Steigung 5
+
+- **Steht:**
+  - Grenzrangfeste Werkzeuge allein reichen nicht (Schranke 14/3).
+  - Die LP-Methode der Stufen ist bei 591/122 bzw. 606/125 ausgereizt (`steigung-150-31/quadratisch/chatgpt-grenzanalyse-steigung.md`).
+  - Split-Abflachung: r = 6m + Δ_A − ℓ.
+  - Kandidat K₀ (Konik-Rahmen (i)–(iii), Bedingung (KR)): Aus Δ_A = 0 folgt ℓ ≤ m. Das Zwischenziel K_c mit c < 7/6 hebt über 63/13. Die ChatGPT-Gegenlesung trägt.
+  - Fables Kern m = 24, ℓ = 25 über F₂ besteht aus vier gedrehten Sechserkernen und einem Rang-2-Paar. Aus den Blockgleichungen allein folgt also keine Kappe. Über F₂ gibt es keinen Rahmen (Kleinkörpereffekt).
+- **Gescheitert:**
+  - Kompression (`versuche/V-C1-kompression-zusammenlegen.md`, (A) und (B)): Lineare Tests wie Projektor- und Ergänzungstest sehen nur die Summenräume.
+  - Kappe zu 2v (`versuche/V-Z2-kappe-zwei-v.md`).
+  - Blocklinie und globale Kopplung: ruhen.
+  - Rangschranke (9): nicht hergeleitet.
+- **Offen:** Trägt der Kern über F₄ einen Rahmen? Die Rechnung von Claude Code läuft.
+  - Bei Ja wäre das ein Verfahren der Länge 119 < 120 für ⟨3,2,24⟩ über F₄. Dann wird es nur abgelegt und mit Justus besprochen.
+  - Bei Nein bleibt K₀ Kandidat. Nächstes Ziel ist dann ein mit m skalierender Satz, keine weitere Kleinprüfung.
+- **Zuerst lesen:** `pruefung-chatgpt-wegekarte-steigung-fuenf.md`, `steigung-fuenf/claude/pruefung-fable-rang-zwei-kosten.md` und `steigung-fuenf/pruefung-claudecode-kern-24.md`.
+
+### Sonst
+
+- ⟨4,2,m⟩: Es gibt nur eine Notiz (`chatgpt-transfer-32m-auf-425.md`), sparsam mitdenken. ⟨4,2,4⟩ = 26 dient als Prüfstand.
+- A₁₀ sowie B₁₀ und B₁₁ ruhen. Ihr Stand steht unter „Ausstehend“.
 
 ## Ausstehend
 
