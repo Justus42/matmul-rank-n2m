@@ -4476,3 +4476,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-schlupftraeger.md`: Teilfall (3,10) mit e_β = 0 bei A₉ ausschließen oder auf ein explizites Polynomsystem über einem Körper der Charakteristik 2 zurückführen, das später mit Singular oder msolve geprüft werden kann.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiunddreißigster Teil: Bericht zum Schlupfträger ohne Defektwurzel
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-schlupftraeger.md` (ChatGPT, von Justus übergeben, unverändert), Lesenotiz daneben. Kein Ausschluss; neue Alternative für den Fehlerträger (genau drei Punkte in Normalenrichtung oder mindestens fünf transversal), Zielpunkte defekter Geraden sind Einerblöcke außerhalb K; explizites Polynomsystem mit etwa 278 Primärvariablen für eine spätere Gröbner-Prüfung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
