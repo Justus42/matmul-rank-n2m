@@ -11,15 +11,16 @@
 # `lean/comparatorBundle6313.json` and metadata path
 # `lean/palomarBundle6313/formalization.yaml`.
 #
-# No reviewer has read this file yet.
+# Read before submission by Gemini 4 Neon (language) and GPT 6.2 Sol (description against the
+# statements); records under palomar/nacharbeit/. No human reviewer has read this file.
 #
 # Before submission, to be confirmed by the repository owner:
-# - that the Lean sources of the submitted commit are those of f7252d9 (branch stufe15, merged
-#   into main with 0c27ef2), on which the three checks named in review.notes ran, and that the
-#   checks on the submitted commit are green;
+# - that the Lean sources of the submitted commit are those of f7252d9 (branch stufe15) and
+#   0c27ef2 (main), on which the checks named in review.notes ran, and that the checks on
+#   the submitted commit are green;
 # - author, maintainer and license (carried over from the earlier entries);
-# - the provenance in `sources` (first entry) and the wording on novelty: no priority is
-#   claimed;
+# - the provenance in `sources` (first entry) and the wording on novelty (stated as not
+#   established);
 # - the model names in `automation`.
 version: v0.4
 
@@ -48,12 +49,12 @@ project:
     gives Yang's value, and nothing new is claimed for m <= 11.
     Limitations. The entry does not determine any new rank. For 3 <= m <= 6 the bound (B),
     like Yang's, equals the upper bound 5m; these ranks were known. For larger m a gap to the
-    upper bound remains and grows linearly in m. The upper bound is not formalised here for
-    these formats and is not part of the compared statements. A literature search conducted on 8 December 2026
+    upper bound remains and grows linearly in m. The upper bound 5m is not
+    part of the compared statements and is not formalised here for general m. A literature search conducted on 8 December 2026
     (lit/LESUNG-2026-12-08-S15.md in the repository) found, among the accessible sources,
     neither a lower bound for <3,2,m> with slope above 24/5 over any field nor a bound above
     ceil((24m + 2)/5) for any m >= 12. The search is not exhaustive; whether the two bounds
-    are new is therefore not established, and no priority is claimed.
+    are new is therefore not established.
     Proof of (A) (`MatMulRank.yang_plus_one_from_twelve`): a case analysis by m modulo 5.
     The cases of residues 2 and 3 follow by rewriting the two family bounds named above. For
     residues 0, 1 and 4, an algorithm of length r with 5r <= 24m + 6 is viewed over the field
@@ -102,12 +103,11 @@ sources:
     type: original-proof
     relationship: other
     note: >-
-      First written down in this repository (ergebnisse/schranken-32m.md); this describes the
-      history of the repository and is no claim of priority. The proofs are not taken from a
-      published source. Literature search of 8 December 2026
+      Written down in this repository (ergebnisse/schranken-32m.md). The proofs are not taken
+      from a published source. Literature search of 8 December 2026
       (lit/LESUNG-2026-12-08-S15.md): neither a lower bound for <3,2,m> with slope above 24/5
       nor a bound above ceil((24m + 2)/5) for m >= 12 was found among the accessible sources.
-      The search is not exhaustive. Novelty is not established, and no priority is claimed.
+      The search is not exhaustive. Novelty is not established.
   - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
     authors: ["Jason Yang"]
     type: paper
@@ -193,16 +193,16 @@ automation:
       models: ["claude-opus-5-5", "Claude Fable 5.2"]
       framework: "Claude Code"
       tool_setup: >-
-        Before the project's stages 13 to 15, Claude Code sessions (Anthropic) wrote the Lean
-        files of both proofs in an exploration directed by the repository owner through a
-        coordinating Claude chat (erkundung/steigung-150-31/lean/). In the stages an
+        Before the project's stages 13 to 15, Claude Code sessions running Claude Opus 5.5
+        (Anthropic) wrote the Lean files of both proofs in an exploration directed by the
+        repository owner through a coordinating Claude chat (erkundung/steigung-150-31/lean/). In the stages an
         orchestrating Claude session assigned single tasks to further Claude sessions: the
         port of those files, unchanged, into the main Lean tree, this Challenge and Solution,
         the prose accounts, the reviews and the literature watch. Model names are given only
         where the project files record them; the other sessions were Claude models
         (Anthropic).
     - method: other
-      models: ["ChatGPT (OpenAI)", "openai/gpt-6.2-sol", "openai/gpt-6.2-astra", "Gemini 4 Neon (Google)"]
+      models: ["ChatGPT (OpenAI), GPT 6.2 with reasoning level high, variant not recorded", "openai/gpt-6.2-sol", "openai/gpt-6.2-astra", "Gemini 4 Neon (Google)"]
       tool_setup: >-
         In the exploration, prose arguments and second readings were written by ChatGPT
         (OpenAI), by Gemini 4 Neon (Google, in Antigravity) and by Claude Opus 5.5
@@ -211,7 +211,12 @@ automation:
         (pruefvermerke/openrouter/s15-abgleich-sol.md), and GPT 6.2 Astra (OpenAI) read the
         prose account of the proof of (B), asked only to identify any step at which an
         inference fails; the places it named were compared with the Lean text and the prose was
-        corrected (lean/prosa/s15_r3_b_wegstellen.md).
+        corrected (lean/prosa/s15_r3_b_wegstellen.md). Before submission, Gemini 4 Neon checked
+        the English of this metadata file, and GPT 6.2 Sol read the Challenge file and this
+        file for places where the description says more than the two statements
+        (palomar/nacharbeit/gemini/b6313-sprache.md,
+        palomar/nacharbeit/openrouter/b6313-probelauf-sol.md); the description was revised
+        accordingly.
   notes: >-
     The repository owner, who is not a mathematician, directed the work and set the rules
     (PROTOKOLL.md). Result page: ergebnisse/schranken-32m.md. Failed attempts: versuche/.
@@ -243,7 +248,10 @@ review:
     accepted the Solution against the Challenge for both theorem names, con-ron accepted the
     Solution export, and a control run failed as expected (run 48103290864). Both theorems
     depend only on propext, Classical.choice and Quot.sound. Record:
-    lean/prosa/s15_schlusslauf.md and pruefvermerke/B-042.md. Statement (A) was checked
+    lean/prosa/s15_schlusslauf.md and pruefvermerke/B-042.md. On commit 0c27ef2 (main, the
+    merge of that branch) the three checks were repeated with the same results (runs
+    48158147205, 48158146970 and 48158146997); the Lean files of this entry did not change
+    in between. Statement (A) was checked
     before, with the same statement, as part of another pair of files on commit 524a011
     (pruefvermerke/B-040.md). The explorations that preceded the Lean proofs are prose
     without review status; the correctness of the result rests on the Lean kernel, not on
