@@ -4170,3 +4170,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe nachgeführt.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Astra, 0,45 US-$).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfter Teil: Linie zur Kappe abgelegt, Übergabe für Stufe 15
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Auf Beschluss von Justus ist die Linie zur Kappe 2v + h* und zu Schritt S als Versuch abgelegt, ohne weitere Gegenlesung: `versuche/V-Z2-kappe-zwei-v.md`.
+- Neue Übergabe `erkundung/stufe15-uebergabe.md` für ein frisches Chatfenster, das Stufe 15 vorbereitet. Ziel ist 63/13 über jedem Körper in Lean.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-typ3.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
