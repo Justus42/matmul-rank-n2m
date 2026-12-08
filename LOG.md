@@ -4180,3 +4180,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-typ3.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechster Teil: Vorbereitung von Stufe 15, Auftrag für Lean-Paket 20 und Bauplan
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/steigung-150-31/auftrag-lean-paket-20-zusammenbau.md`: Zertifikatssatz mit δ als Parameter und RET-v als Annahme, Endsatz bei 2 ≠ 0, gute Richtung mit t ≠ 0, `triangle_witness` mit 𝒟′. Noch nicht vergeben.
+- Neuer Bauplan `erkundung/char2-allgemein/bauplan-rueckkehrkette.md` für die Pakete B bis E (Claude Fable 5.2 im Begleitchat): Konstanz ohne Skalenerweiterung, κ statt ∇ auf dem Quotienten, 𝒟′ statt 𝒟. Alle drei sind vom ausführenden Lean-Auftrag an der Prosa zu bestätigen.
+- Ein LP-Lauf mit den Zertifikatszeilen: RET-v ohne 2ν gibt weiter 3/13. Mit δ_T = 0 geben dieselben Zeilen x/m = 102/427, also 2070/427 bei 2 ≠ 0.
+- Reihenfolge nach Absprache mit Justus: erst Paket 20, dann B als Probe.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

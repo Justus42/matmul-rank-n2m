@@ -35,6 +35,12 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 2. Danach den Protokollentwurf für Stufe 15 schreiben, als Portierung der fertigen Dateien in den Hauptbaum mit Endsatz 63/13. Das Protokoll beschließt Justus.
 3. Fremdmodell nur nach Abschnitt 5.5. Kostenpflichtige Anfragen nur nach Freigabe der konkreten Anfrage.
 
+## Stand der Vorbereitung (08.12.2026)
+
+- Auftrag für Paket A liegt vor: `steigung-150-31/auftrag-lean-paket-20-zusammenbau.md`. Er ist noch nicht vergeben.
+- Bauplan für die Pakete B bis E mit drei Vereinfachungen für Lean: `char2-allgemein/bauplan-rueckkehrkette.md`.
+- Reihenfolge nach Absprache mit Justus: erst Paket A, dann B als Machbarkeitsprobe.
+
 ## Arbeitsweise mit Justus
 
 - Er muss diese Woche mit der Claude-Kapazität sparsam sein.
