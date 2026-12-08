@@ -37,7 +37,7 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 
 ## Stand der Vorbereitung (08.12.2026)
 
-- Auftrag für Paket A liegt vor: `steigung-150-31/auftrag-lean-paket-20-zusammenbau.md`. Er ist noch nicht vergeben.
+- Auftrag für Paket A: `steigung-150-31/auftrag-lean-paket-20-zusammenbau.md`.
 - Bauplan für die Pakete B bis E mit drei Vereinfachungen für Lean: `char2-allgemein/bauplan-rueckkehrkette.md`.
 - Reihenfolge nach Absprache mit Justus: erst Paket A, dann B als Machbarkeitsprobe.
 - Paket 20 liegt vor (PR #711, Lesenotiz `steigung-150-31/lean/pruefung-paket-20.md`): Zertifikat `weighted_Z63` mit δ als Parameter, Endsatz bei 2 ≠ 0, gute Richtung mit t ≠ 0, `triangle_witness'` mit 𝒟′. Für 2 = 0 fehlt nur noch dim 𝒟′ ≤ (n − B) + 4v + q_Y + 4R − 2·dim EE + 2ν, das Ziel der Pakete B bis E.
@@ -48,6 +48,7 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 - Paket D als Lean-Paket 23 beauftragt: `steigung-150-31/auftrag-lean-paket-23-rueckkehr.md`. Ziel 0 stimmt v und q_Y der Prosa mit `v M` und `qY M` des Zertifikats ab; schließt das nicht, bricht das Paket ab.
 - Paket 23 liegt vor (PR #720, Lesenotiz `steigung-150-31/lean/pruefung-paket-23.md`): Abstimmung ohne Lücke, (15) bis (19), RET0, `ret0_v`.
 - Paket E als Lean-Paket 24 beauftragt: `steigung-150-31/auftrag-lean-paket-24-endsatz.md`: (20) für 𝒟′, Zählung, (21), RET-v, Endsätze über jedem Körper, Kopierliste für die Portierung.
+- **Paket 24 liegt vor** (PR #722, Lesenotiz `steigung-150-31/lean/pruefung-paket-24.md`): `slope_63_13_moving`, `slope_63_13_algorithm_length`, `lower_bound_slope_63_13` über jedem Körper, ohne offene Annahme. Sechs Dateien zur Portierung in Bau-Reihenfolge: `SlopeSixtyThree`, `SlopeSixtyThreeCharTwo` (Paket 20), `SlopeConstantInputs` (21), `SlopeQuotientKappa` (22), `SlopeQuadraticReturn` (23), `SlopeSixtyThreeFinal` (24). Die Lean-Erkundung ist damit abgeschlossen; als Nächstes kommt Schritt 2 des Ablaufs, der Protokollentwurf.
 - **Entscheidung von Justus (08.12.2026):** In die Einreichung kommt nur, was über jedem Körper gilt, also auch in Charakteristik 2. Der Zusatz 2070/427 bei 2 ≠ 0 aus Paket 20 entfällt.
 
 ## Arbeitsweise mit Justus

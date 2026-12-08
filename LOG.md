@@ -4263,3 +4263,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/steigung-150-31/auftrag-lean-paket-24-endsatz.md`: Fehlerkappe, RET-v und Endsätze 63/13 über jedem Körper.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfzehnter Teil: Lesenotiz zu Lean-Paket 24
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-150-31/lean/pruefung-paket-24.md` zu PR #722. Die Kette der Pakete 20 bis 24 gibt 63/13 über jedem Körper, ohne offene Annahme, nur lokal gebaut.
+- Die Lean-Erkundung zur Vorbereitung von Stufe 15 ist abgeschlossen. Nächster Schritt ist der Protokollentwurf.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
