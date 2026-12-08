@@ -4326,3 +4326,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch vor Runde 1: 1 Thread (dieser Vorbereitungsthread), 0 Subagenten, 0 Fremdmodell-Anfragen. Dauer von der Startnachricht (13:50:59 UTC) bis zu diesem Eintrag aus den Git-Zeitstempeln.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `erkundung/`, `ergebnisse/` und `lit/`, `README.md`.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunzehnter Teil: zwei Aufträge zu A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-c4-ablage.md`: Empfehlung, ob die Route über dim C₄ ≥ 7 als Versuch abgelegt wird. Absprache mit Justus: Rät ChatGPT dazu, wird sie abgelegt.
+- Neuer Auftrag an Claude Code `erkundung/char2-allgemein/claude/auftrag-claudecode-a9-groebner.md`: Machbarkeitsprobe für ein Gröbner-Zertifikat über GF(2) zu A₉, in einer vollen Fassung und für das Restprofil, mit Abbruchregel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
