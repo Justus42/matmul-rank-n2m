@@ -1,0 +1,7 @@
+Die Dateien s13_dependencies.lean.txt, s14_dependencies.lean.txt, s15_dependencies.lean.txt,
+s14_probe.lean.txt und s15_probe.lean.txt sind die unveränderten früheren Dateien gleichen Namens
+ohne die Endung .txt (Stufen 13 bis 15), umbenannt am 08.12.2026, weil Palomar für jede
+.lean-Datei im Repo den Modulkopf verlangt (palomar/ANFORDERUNGEN.md, P-13). Der Inhalt ist
+gleich; die Befehle in den Kopfkommentaren nennen noch die alten Namen. Die Workflows
+lean-project.yml und zweitlauf.yml kopieren die Programme vor dem Lauf in eine Datei mit der
+Endung .lean. Von Hand: wieder als .lean speichern und aus lean/ mit `lake env lean` starten.
