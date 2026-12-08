@@ -4593,3 +4593,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/begleitchat-uebergabe.md` auf den Stand vom 08.12.2026, 20:30 Uhr gebracht; der Begleitchat wird in einem frischen Fenster fortgesetzt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundvierzigster Teil: mathematischer Stand in der Übergabe
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/begleitchat-uebergabe.md`: neuer Abschnitt „Mathematischer Stand“ (A₉ und Steigung 5: was steht, was gescheitert ist, offene Lücke, Lesereihenfolge), Stand 20:45 Uhr.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
