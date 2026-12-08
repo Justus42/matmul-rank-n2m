@@ -76,12 +76,14 @@ on:
       - ".github/workflows/zweitlauf.yml"
       - ".github/scripts/s13_dependencies.lean"
       - ".github/scripts/s14_dependencies.lean"
+      - ".github/scripts/s15_dependencies.lean"
   push:
     branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15]
     paths:
       - ".github/workflows/zweitlauf.yml"
       - ".github/scripts/s13_dependencies.lean"
       - ".github/scripts/s14_dependencies.lean"
+      - ".github/scripts/s15_dependencies.lean"
       - "lean/**"
 
 permissions:
@@ -354,6 +356,47 @@ jobs:
         with:
           name: s14-dependencies
           path: ${{ runner.temp }}/deps14/
+          if-no-files-found: warn
+
+      - name: Dependency list of the stage 15 final theorem (S15-R3-A)
+        if: always()
+        working-directory: target/lean
+        run: |
+          set -euo pipefail
+          prog=../.github/scripts/s15_dependencies.lean
+          if [ ! -f MatMulRank/SolutionBundle6313.lean ]; then
+            echo "S15-DEPS|MatMulRank/SolutionBundle6313.lean not present on this commit, step skipped"
+            exit 0
+          fi
+          echo "program: .github/scripts/s15_dependencies.lean sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
+          # Requirement of the repository owner: MatMulRank.SolutionBundle6313 and
+          # MatMulRank.SolutionBundle are never imported together. The program imports exactly
+          # MatMulRank.SolutionBundle6313 of the four bundle modules.
+          nb=0
+          for mod in MatMulRank.SolutionBundle MatMulRank.SolutionBundle6313 MatMulRank.ChallengeBundle MatMulRank.ChallengeBundle6313; do
+            if grep -qx "import $mod" "$prog"; then nb=$((nb+1)); fi
+          done
+          grep -qx 'import MatMulRank.SolutionBundle6313' "$prog"
+          if [ "$nb" != 1 ]; then
+            echo "::error::$prog imports $nb of the four bundle modules, expected exactly MatMulRank.SolutionBundle6313"; exit 1
+          fi
+          mkdir -p "$RUNNER_TEMP/deps15"
+          cp "$prog" "$RUNNER_TEMP/deps15/s15_dependencies.lean"
+          {
+            echo "CHECKED COMMIT: $TARGET_SHA"
+            echo "program sha256: $(sha256sum "$prog" | cut -d' ' -f1)"
+            lake env lean "$prog"
+          } 2>&1 | tee "$RUNNER_TEMP/deps15/s15_dependencies.txt"
+          grep -q '^DEPS-ALL-END$' "$RUNNER_TEMP/deps15/s15_dependencies.txt"
+          git status --porcelain
+          git diff --exit-code
+
+      - name: Keep the stage 15 dependency list as artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: s15-dependencies
+          path: ${{ runner.temp }}/deps15/
           if-no-files-found: warn
 
       - name: leanchecker --fresh on the final theorem's module (at most 30 minutes)
