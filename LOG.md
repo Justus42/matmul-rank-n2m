@@ -4417,3 +4417,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-korang-vier.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundzwanzigster Teil: Notiz zur Übertragung auf ⟨4,2,5⟩
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Notiz `erkundung/chatgpt-transfer-32m-auf-425.md`: Antwort von ChatGPT, ob sich Werkzeuge aus ⟨3,2,m⟩ auf die alten Restfälle zu ⟨4,2,5⟩ übertragen lassen. Merkposten für später, kein Auftrag.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
