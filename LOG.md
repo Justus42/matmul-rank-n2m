@@ -4663,3 +4663,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Die Batches an Fable und Astra sind bezahlt und gehen erst nach Freigabe der einzelnen Anfrage durch Justus ab.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundfünfzigster Teil: Gegenlesung der Mischrelation bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-mischrelation.md` zu PR #783 (Opus-Gegenlesung von `chatgpt-a9-mischrelation.md`): alle sechs Kontrollpunkte tragen; bei ρ ≤ 2 dim R = 3 unverträglich für jedes r ≤ 7; §3 deckt r = 7 schon selbst. Der offene Punkt (Definition der Markierung) ist durch DQ §2 erledigt. Rechenblock vom Chat neu ausgeführt, gleiche Ausgabe.
+- Nach Freigabe durch Justus abgeschickt (bezahlt, über die Bridge, Stand `adc13cb`): Fable `claude:msgbatch_01CtXG9FvN5tNoQN2eTUt9SR` (`auftrag-fable-biorthogonalitaet.md`) und Astra `openrouter:batch-1796766634-QmV6G5REe1XnQszSz3Bg` (`auftrag-astra-biorthogonalitaet.md`).
+- Verbrauch: keine Subagenten, zwei Fremdmodell-Anfragen (die beiden Batches).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
