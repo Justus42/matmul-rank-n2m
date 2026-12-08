@@ -4634,3 +4634,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-kern-24-f4.md` zu PR #776: Rahmen über F₄ nicht entschieden; ausgeschlossen sind Rahmen mit Zeilen nur in F₂-rationalen y-Punkten; Positivkontrolle nur mit auf F₂ beschränkten y-Punkten erfüllt; Kern-Instanz nicht gestartet. Kein weiterer Rechenlauf ohne strukturelle Aussage (Lokalisierung von Rahmen entlang der Blockzerlegung).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundvierzigster Teil: Gegenlesung der Mischrelation und Lokalisierung von Rahmen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-mischrelation.md`: Gegenlesung von (MR1) bis (MR7) und der Frage, ob §3 den Fall r = 7 schon deckt; ein Rechenblock zu (MR2) und Büscheltest erlaubt.
+- Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-rahmen-lokalisierung.md`: Lassen sich Konik-Rahmen auf Blocksummen entlang der Summanden lokalisieren? Abbruchregel nach Teilfrage 1; Hinweis auf Shitovs Gegenbeispiel zur Direktsummen-Vermutung.
+- Kein Folgelauf von Claude Code zum Kern über F₄ ohne strukturelle Aussage.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
