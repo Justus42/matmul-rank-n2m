@@ -2,7 +2,7 @@
 
 Jede Quelle mit: Fundstelle, was wir daraus verwenden, ob selbst gelesen oder nur zitiert gesehen.
 
-Letzte Bearbeitung: 29.11.2026, Nacharbeit nach der Palomar-Registrierung (Zeile HK71: Seitenangabe der Vermutung S. 27–28). Davor: 26.11.2026, Auftrag N-01 (Nacharbeit vor der Einreichung: Zeile HK71, Bemerkung zu Lacelle26). Davor: 25.11.2026, Aufträge A-04, A-05, A-06 (Rolle Literaturwächter, Stufe 0, Runde 1).
+Letzte Bearbeitung: 08.12.2026, Begleitchat außerhalb der Stufen auf Anweisung von Justus (neue Zeile Alejos26, Nachtrag zur offenen Frage nach einer Lean-Fassung von Yang v3). Davor: 29.11.2026, Nacharbeit nach der Palomar-Registrierung (Zeile HK71: Seitenangabe der Vermutung S. 27–28). Davor: 26.11.2026, Auftrag N-01 (Nacharbeit vor der Einreichung: Zeile HK71, Bemerkung zu Lacelle26). Davor: 25.11.2026, Aufträge A-04, A-05, A-06 (Rolle Literaturwächter, Stufe 0, Runde 1).
 
 ## Quellenliste
 
@@ -17,6 +17,7 @@ Letzte Bearbeitung: 29.11.2026, Nacharbeit nach der Palomar-Registrierung (Zeile
 | Lacelle26 | Benoit Lacelle, *A catalog of fast matrix multiplication algorithms with exhaustive derivations*, arXiv:2606.13408, v3 vom 14.08.2026 | Hinweis auf Konstruierbarkeit der Hopcroft-Kerr-Formel | Abschnitte 1–3, 7 und 10 gelesen |
 | Wang26 | Chengu Wang, *Automated Lower Bounds for Tensor Rank over Finite Fields*, arXiv:2603.07280; Code: github.com/wcgbg/tensor-rank-lower-bound | Zertifikate über endlichen Körpern | Auszüge gelesen, in dieser Runde nicht geprüft |
 | Bl99 | M. Bläser, *Lower bounds for the multiplicative complexity of matrix multiplication*, computational complexity 8(3) (1999), 203–226 | ältere untere Schranke, von Yang26 übertroffen | nur zitiert gesehen |
+| Alejos26 | Sergio Alejos Zapata, Lean-Repo github.com/Sergio280/lean-kronecker-tensor-rank (Apache-2.0), Stand Commit `39799df` vom 10.10.2026; `KroneckerLean/RangoYang3.lean` und README | frühere, unabhängige Lean-Formalisierung von Yangs Schranken für ⟨3,2,m⟩ über jedem Körper, darunter `Rango.yang_teorema2_v2 : 24 * m + 2 ≤ 5 * R` für m ≥ 1. Von uns nicht benutzt, kein Code übernommen. In den Metadaten künftiger Register-Einträge zu nennen; kein Erstanspruch auf die Formalisierung von ⌈(24m+2)/5⌉ | **README und Kopf des Satzes gelesen** am 08.12.2026 (flacher Klon, nichts ausgeführt, nicht gebaut). In den Lean-Dateien keine Zeile mit `sorry`, `axiom` oder `native_decide` gefunden. Das README nennt die Schranke „version 2“ von Yang26, schreibt dazu „first machine-checked proof of the v2 bound“ und nennt Hilfe durch Claude. Fund aus `erkundung/literatur/github-abgleich-2026-12-07.md` |
 
 ## A-04: Abgleich der Tabelle in Abschnitt 2 des Protokolls
 
@@ -77,7 +78,7 @@ Status: **behauptet**.
 - Datum von Yang26 v1 und v2 (arXiv-Versionsliste)
 - Shitov26 im Original lesen (ResearchGate, ggf. über Justus)
 - Lizenz von google-deepmind/alphaevolve_results für `lit/LIZENZEN.md`
-- Gibt es bereits eine Lean-Fassung von Yang v3? Bei der Sichtung am 25.11.2026 keine gefunden, in dieser Runde nicht erneut gesucht
+- Gibt es bereits eine Lean-Fassung von Yang v3? Bei der Sichtung am 25.11.2026 keine gefunden, in dieser Runde nicht erneut gesucht. Nachtrag 08.12.2026: Für die Schranke 24m + 2 ≤ 5R liegt eine vor, siehe Zeile Alejos26; ob sie Yang v3 in allen Teilen abdeckt, ist nicht geprüft
 
 ## Nachbarfeld, bewusst nicht unser Ziel
 
