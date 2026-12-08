@@ -98,7 +98,21 @@ Fügt er `MatMulRank.SolutionBundle6313` in `SOLUTION_MODULES` ein, bricht `gen-
 - „S15-CHECK|MatMulRank/SolutionBundle6313.lean not present on this commit, step skipped“
 - Probe aus Stufe 14: „PROBE-EXIT|0“, „PROBE-RESULT|OK“
 
-**Zweitlauf:** siehe Nachtrag unten.
+**Bau nach der Ergänzung (5.3):** Lauf 48079325319, Job 147522720066, success (14:15:46–14:21:19 UTC), Ereignis `pull_request` auf `c165244`, geprüfter Merge-Commit `9a81652`. Aus dem Log wörtlich:
+
+- „shared definitions and imports identical in all eight statement files“
+- „compared 19 files“, „compared 13 files“, „compared 6 files“; sechs Zeilen „PORT-COMPARE-S15|…|IDENTICAL“, keine „DIFFERS“
+- „Build completed successfully (5579 jobs).“
+- „SORRY: 0 declaration(s) with 'declaration uses sorry' in the build log“
+- „SORRY: 0 'sorry' token(s) in the sources outside comments“
+- „INTENDED: 10 declaration(s) and 10 token(s) in the statement files (…, MatMulRank/ChallengeBundle6313.lean), deliberate holes, not counted above“, darunter „lean/MatMulRank/ChallengeBundle6313.lean:100“ und „lean/MatMulRank/ChallengeBundle6313.lean:107“
+- „AXIOM-RESULT|YangBounds.lower_bound_slope_63_13|propext, Classical.choice, Quot.sound“, ebenso für die drei übrigen Zeilen aus Abschnitt 3
+- „TOTAL: STANDARD=187“
+- 158 Zeilen „IMPORT-GUARD|…|OK“, keine „BOTH“, „IMPORT-GUARD-RESULT|OK“
+- „S15-CHECK|MatMulRank/SolutionBundle6313.lean not present on this commit, step skipped“
+- „PROBE-RESULT|OK“
+
+**Zweitlauf:** Workflow „Second run (fresh build + lean4checker)“, Lauf 48075797099 (auf `be93c5c`) und Lauf 48079325419 (auf `c165244`). Beim Schreiben dieses Berichts liefen sie noch; ihr Ergebnis gehört nicht zur Bedingung dieses Auftrags und wird hier nicht vorweggenommen.
 
 ## 7. Verbrauch
 
