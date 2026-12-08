@@ -4784,6 +4784,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - `erkundung/steigung-fuenf/begleitdatei-konik-rahmen.md` um §7 (Paarzerlegung, Begleitoperator, B-Bilanz, (B2), Messungen an HK, Sechserkernen und Kern 24, Kopien, Vermutungen V1 und V2) und §8 (eingeengte Frage) ergänzt.
-- Neue Aufträge zur Ideensuche: Fable `erkundung/steigung-fuenf/auftrag-fable-gemeinsame-groesse.md` (Beweisrichtung, Δ_A = 0), Astra `erkundung/steigung-fuenf/auftrag-astra-defekt-b-seite.md` (Gegenseite, Struktur von T₆), Sol `erkundung/steigung-fuenf/auftrag-sol-kandidaten.md` (Kandidaten und Quelle zu Hopcroft–Kerr über F₂). Jede Anfrage gibt Justus einzeln frei.
-- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Neue Aufträge zur Ideensuche: Fable `erkundung/steigung-fuenf/auftrag-fable-gemeinsame-groesse.md` (Beweisrichtung, Δ_A = 0), Astra `erkundung/steigung-fuenf/auftrag-astra-defekt-b-seite.md` (Gegenseite, Struktur von T₆), Sol `erkundung/steigung-fuenf/auftrag-sol-kandidaten.md` (Kandidaten und Quelle zu Hopcroft–Kerr über F₂). Alle drei von Justus ausdrücklich freigegeben (09.12.2026) und als Batch abgeschickt, Stand `c1abcfe`: Fable `claude:msgbatch_01GzPktan14gqUc1LEhn7hXi`, Astra `openrouter:batch-1796774377-GnmJR1482sh3rQIOItB8`, Sol `openrouter:batch-1796774379-o594Oni6Cv8Ra9zJoSFm`; abholbar bis 07.01.2027.
+- Verbrauch: keine Subagenten, drei Fremdmodell-Anfragen.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
