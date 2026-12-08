@@ -41,7 +41,7 @@ Für den Chat, der Stufe 15 vorbereitet. Maßgeblich bleiben `PROTOKOLL.md`, `CL
 - Bauplan für die Pakete B bis E mit drei Vereinfachungen für Lean: `char2-allgemein/bauplan-rueckkehrkette.md`.
 - Reihenfolge nach Absprache mit Justus: erst Paket A, dann B als Machbarkeitsprobe.
 - Paket 20 liegt vor (PR #711, Lesenotiz `steigung-150-31/lean/pruefung-paket-20.md`): Zertifikat `weighted_Z63` mit δ als Parameter, Endsatz bei 2 ≠ 0, gute Richtung mit t ≠ 0, `triangle_witness'` mit 𝒟′. Für 2 = 0 fehlt nur noch dim 𝒟′ ≤ (n − B) + 4v + q_Y + 4R − 2·dim EE + 2ν, das Ziel der Pakete B bis E.
-- Paket B als Lean-Paket 21 beauftragt: `steigung-150-31/auftrag-lean-paket-21-konstante-eingaben.md`. Parallel Gegenlesung des Bauplans §1 und §2 durch ChatGPT: `char2-allgemein/auftrag-chatgpt-gegenlesung-bauplan.md`.
+- Paket B als Lean-Paket 21 beauftragt: `steigung-150-31/auftrag-lean-paket-21-konstante-eingaben.md`. Gegenlesung des Bauplans §1 und §2 durch ChatGPT liegt vor (`char2-allgemein/chatgpt-gegenlesung-bauplan.md`, Lesenotiz `pruefung-chatgpt-gegenlesung-bauplan.md`): beide tragen; (B1) ist die Schnittstelle für Paket 21, (B3) bis (B5) die Vorlage für Paket C.
 - **Entscheidung von Justus (08.12.2026):** In die Einreichung kommt nur, was über jedem Körper gilt, also auch in Charakteristik 2. Der Zusatz 2070/427 bei 2 ≠ 0 aus Paket 20 entfällt.
 
 ## Arbeitsweise mit Justus

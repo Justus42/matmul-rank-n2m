@@ -4228,3 +4228,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/auftrag-chatgpt-gegenlesung-bauplan.md`: Gegenlesung von Bauplan §1 und §2 durch ein Nicht-Claude-Modell.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 08.12.2026 · Erkundung außerhalb der Stufen, zweihundertelfter Teil: Gegenlesung des Bauplans durch ChatGPT
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Abgelegt unverändert: `erkundung/char2-allgemein/chatgpt-gegenlesung-bauplan.md`, mit Lesenotiz `pruefung-chatgpt-gegenlesung-bauplan.md`. Beide Vereinfachungen des Bauplans tragen: Konstanz ohne Skalenerweiterung über die Schnittstelle (B1), und κ statt ∇ gibt die ganze Abschätzung RET (11) samt H2.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
