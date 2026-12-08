@@ -71,7 +71,7 @@ on:
       - ".github/scripts/s13_dependencies.lean"
       - ".github/scripts/s14_dependencies.lean"
   push:
-    branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14]
+    branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15]
     paths:
       - ".github/workflows/zweitlauf.yml"
       - ".github/scripts/s13_dependencies.lean"
