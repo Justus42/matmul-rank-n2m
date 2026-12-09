@@ -5001,3 +5001,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-zwei-defekte-eine-ausnahme.md` zu PR #836: Ausschluss trägt; bei ρ = 3 sind damit alle Tripel mit sieben Λ-Geraden ausgeschlossen. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundachtzigster Teil: höchstens sechs Λ-Geraden
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-r-hoechstens-sechs.md`: Grundlagen und Einheitsrelationen bei ρ = 3 und r ≤ 6 (Fallliste nach t und e), dann das Restvektor-Schema der Mischrelation an der Paarauswertung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
