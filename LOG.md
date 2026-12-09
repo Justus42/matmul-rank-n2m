@@ -4834,3 +4834,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-lambda-rho3.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundsechzigster Teil: Muster im Netzkorang
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Aufträge zum vermuteten Muster ν = c + (ℓ − m): Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-netzkorang-daten.md` (direkte Summen, Teilkerne, mehr angebaute Terme, polynomialer Kernvektor) und ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-netzkorang.md` (Mechanismus für ν ≥ 1 bei ℓ = m, Bezug zum Rahmen).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
