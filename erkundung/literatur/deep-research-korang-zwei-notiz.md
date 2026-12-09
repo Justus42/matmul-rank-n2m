@@ -2,7 +2,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 # Notiz zu `deep-research-korang-zwei.md`
 
-Literaturbericht (Deep Research) zum Prompt aus `auftrag-gemini-deep-research-korang-zwei.md`, von Justus als Markdown übergeben; das Werkzeug ist in der Datei nicht genannt (die Zitiermarken deuten auf ChatGPT Deep Research statt Gemini). Abgelegt unverändert, SHA-256 beginnt mit `b18bf46928941b17`. Gelesen ganz. Zitate und Satznummern nicht an den Originalen geprüft.
+Literaturbericht (Deep Research) zum Prompt aus `auftrag-gemini-deep-research-korang-zwei.md`, von Justus als Markdown übergeben. Werkzeug: ChatGPT Deep Research (Gemini Deep Research war fehlerhaft; Angabe von Justus, 09.12.2026). Abgelegt unverändert, SHA-256 beginnt mit `b18bf46928941b17`. Gelesen ganz. Zitate und Satznummern nicht an den Originalen geprüft.
 
 ## Ergebnis
 
