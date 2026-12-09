@@ -5084,3 +5084,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/radar/vorgemerkt-diagonale-n2n.md` (Merkposten nach einer Antwort von ChatGPT an Justus), Verweis in `erkundung/begleitchat-uebergabe.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundneunzigster Teil: Gegenlesung des Korangfilters und Restmuster
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-tau-kollisionen.md` (Opus in Claude Code, Gegenlesung des Korangfilters an der Ausnahmegeraden und der Folgerungen) und `auftrag-chatgpt-a9-k2-restmuster.md` (ChatGPT, Restmuster der zweiknotigen Außenform; jeder Schritt mit dem Korangfilter markiert). Beide laufen parallel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
