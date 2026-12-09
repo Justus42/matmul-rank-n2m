@@ -4967,3 +4967,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Notiz `erkundung/char2-allgemein/claude/notiz-a9-uomega-kleiner-sieben.md`: u_Ω ≤ 6 fällt über das Spektralbudget (Σε_β = 3u_Ω − 20 ≥ 0); Quelle ist Fables einzeiliger Übertrag in `claude/fable-gegenlesung-a10.md`. Für die Wegdatei fehlt die ausgeschriebene Fassung für m = 9 mit Gegenlesung.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundachtzigster Teil: zwei defekte und eine Ausnahmegerade, Gruppenkosten
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-zwei-defekte-eine-ausnahme.md` (ChatGPT, unverändert), Lesenotiz daneben: der letzte Fall mit sieben Λ-Geraden bei ρ = 3 schließt (Außenbudget der Ausnahmegeraden erzwingt K₄ mit Blattkante; Doppelpaare führen auf zu kurze Paarrelationen oder gleiche Normalen). Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-zwei-defekte-eine-ausnahme.md`.
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-gruppenkosten.md` zu PR #831: vorhandene Darstellung schon kleinste, Inzidenzsumme genau 6ℓ; die Route zu K₀ ist damit an den Daten zirkulär. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
