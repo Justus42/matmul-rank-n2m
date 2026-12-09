@@ -4926,3 +4926,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/steigung-fuenf/chatgpt-inzidenzlemma.md` (ChatGPT, unverändert), Lesenotiz daneben: (L_u) und Σ |I_M| ≥ 6ℓ tragen ohne Zusatzannahme; die termweisen Annahmen (I) und (II) sind auch doppelt exakt falsch (Basiswechsel zweier Terme mit gleichem A-Faktor in zwei HK3-Kopien); fehlender Satz (N) über eine bestmögliche Darstellung.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundsiebzigster Teil: der Typ SD6
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-claudecode-a9-sd6-system.md` zu PR #825: Typ SD6 durch eine kurze Reduktion (zwei Sonderblöcke, RE8) für jede Realisierung leer; Gröbner-Basen über GF(2) für Teilsysteme. Skript vom Chat mit SymPy 1.14.0 neu ausgeführt, Rohausgabe gleich.
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-a9-sd6.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
