@@ -5099,5 +5099,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-k2-restmuster.md` (ChatGPT, unverändert) mit Lesenotiz: die Restmuster der zweiknotigen Außenform und das skalare Restmuster einer Dreiecksform entfallen über eine Kontraktion des Kernvektors, bedingt auf die Markierungslage aus dem Korangfilter.
 - Lesenotiz zur Opus-Gegenlesung des Korangfilters (PR #852): alle Kontrollpunkte tragen; Skript neu ausgeführt, Ausgabe gleich.
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundneunzigster Teil: Kreuzweise Gegenlesungen zu den Restmustern
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-k2-restmuster.md` (Opus in Claude Code liest den Ausschluss der Restmuster gegen) und `auftrag-chatgpt-gegenlesung-a9-tk5-strich.md` (ChatGPT liest die Schärfung aus der Opus-Gegenlesung gegen, mit kurzer Reichweitenliste für Teilkollisionen). Beide laufen parallel.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
