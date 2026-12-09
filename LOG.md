@@ -5120,3 +5120,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-teilkollisionen.md`: ein Ziel, für welche Teilkollisionen der Korangfilter zwei eigene Parameter der Ausnahmegeraden erzwingt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiter Teil: Gegenlesung der Häufigkeitsschwellen, Kontraktionsweg in einer Außenform
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-teilkollisionen.md` (Opus in Claude Code liest Zählformel, Zeilenraumfilter und Einmarkierungsfilter gegen) und `auftrag-chatgpt-a9-k4e-blatt-c.md` (ChatGPT wendet den Kontraktionsweg auf die vier Typen der Außenform mit Blatt am Grad-2-Knoten an). Beide laufen parallel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
