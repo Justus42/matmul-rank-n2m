@@ -4892,3 +4892,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/steigung-fuenf/chatgpt-forschungsstraenge.md` (ChatGPT, mit Kopfzeile), Notiz daneben.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundsiebzigster Teil: Inzidenzdaten für die lokale Identität
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-hk-inzidenzen.md`: Inzidenzen der Rang-eins-Terme mit den Kernräumen beider Seiten, Doppeletikett, Diagonalform und (L_u) an allen vorhandenen Verfahren mit Δ_A = 0, Gegenproben mit Δ_A > 0.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
