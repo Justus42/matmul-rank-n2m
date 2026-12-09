@@ -43,7 +43,8 @@ project:
     and 4 modulo 5. Statement (B) has slope
     63/13 = 4.846..., which is 3/65 above the slope 24/5 = 4.8 of the bounds cited. As integer bounds, (A) is at least as strong as (B) for 12 <= m <= 31, and (B) is at least as strong from m = 32 on, strictly so for every m >= 47; for m = 12 the
     values are 58 (Yang), 59 (A) and 60 (upper bound). The statements stay below 5m wherever
-    they exceed Yang's bound, so they determine no rank; for m <= 11, (A) makes no claim and
+    they exceed Yang's bound, so they determine no
+    new rank; for m <= 11, (A) makes no claim and
     (B) does not exceed Yang's bound.
     Both proofs build on this repository's formalisation of Yang's argument. The proof of (A) is a case analysis on m modulo 5.
     For residues 0, 1 and 4, an algorithm with 5r <= 24m + 6 is normalised over
