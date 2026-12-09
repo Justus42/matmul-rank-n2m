@@ -5067,3 +5067,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-tau-kollisionen.md`: ein Ziel, ob die Kollisionstypen der Zielparameter in vier Außenformen des Falls mit sechs Λ-, drei defekten und einer Ausnahmegeraden mit den vollen Eingängen verträglich sind.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundneunzigster Teil: Auftrag zur Profilaufzählung bei zehn und elf
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/auftrag-chatgpt-a10-a11-profile.md`: ein Ziel, die Spektralprofil-Aufzählung mit Eigenwertbudget und Produktrang von A₉ auf A₁₀ und A₁₁ in Charakteristik 2 zu übertragen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
