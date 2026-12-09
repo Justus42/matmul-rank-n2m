@@ -4959,3 +4959,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-zwei-defekte-eine-ausnahme.md`: bei ρ = 3 den letzten Fall mit sieben Λ-Geraden (zwei defekte, eine Ausnahmegerade) auf SD6/SD7 reduzieren; Reichweite für r ≤ 6.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundachtzigster Teil: der Fall u_Ω ≤ 6 bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Notiz `erkundung/char2-allgemein/claude/notiz-a9-uomega-kleiner-sieben.md`: u_Ω ≤ 6 fällt über das Spektralbudget (Σε_β = 3u_Ω − 20 ≥ 0); Quelle ist Fables einzeiliger Übertrag in `claude/fable-gegenlesung-a10.md`. Für die Wegdatei fehlt die ausgeschriebene Fassung für m = 9 mit Gegenlesung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
