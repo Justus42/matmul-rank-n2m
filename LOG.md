@@ -4787,3 +4787,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge zur Ideensuche: Fable `erkundung/steigung-fuenf/auftrag-fable-gemeinsame-groesse.md` (Beweisrichtung, Δ_A = 0), Astra `erkundung/steigung-fuenf/auftrag-astra-defekt-b-seite.md` (Gegenseite, Struktur von T₆), Sol `erkundung/steigung-fuenf/auftrag-sol-kandidaten.md` (Kandidaten und Quelle zu Hopcroft–Kerr über F₂). Jede Anfrage gibt Justus einzeln frei.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+
+## 09.12.2026 · Außerhalb der Stufen: Merge der Pull Requests 779 und 781, Läufe auf dem Commit zur Einreichung (Einreichungschat, in Git und Actions nachgesehen)
+
+Außerhalb der Stufen. Setzt keinen Status. Einreichen tut nur Justus; kein Agent ruft das Formular auf.
+
+- **Merges durch Justus:** Pull Request 779 (öffentliche Nennung von B-040, B-041 und B-042) am 08.12.2026 um 22:26:30 UTC, Merge-Commit `b69ce3c`; Pull Request 781 (`lean/palomarBundle6313/formalization.yaml`, Umbenennung der sieben `.lean`-Dateien ohne Modulkopf in `.lean.txt`, Anpassung von `lean-project.yml` und `zweitlauf.yml`, Antworten von Gemini 4 Neon und GPT 6.2 Sol unter `palomar/nacharbeit/`) am 08.12.2026 um 23:37:03 UTC, Merge-Commit `350e0f21147b923ac104a7827b9063047bbd3bd5`.
+- **Läufe auf `350e0f2`** (aus den Job-Logs): Bau 48188404516 (Job 147909463140) success, „commit: 350e0f21147b923ac104a7827b9063047bbd3bd5“, „Build completed successfully (5581 jobs).“, „SORRY: 0“ zweimal, `MatMulRank.rank_three_two_yang_plus_one` und `MatMulRank.rank_three_two_slope_63_13` nur `propext`, `Classical.choice`, `Quot.sound`, „IMPORT-GUARD-RESULT|OK“, „PROBE15-RESULT|OK“. Zweitlauf 48188404664 (Job 147909463927) success, „CHECKED COMMIT: 350e0f21147b923ac104a7827b9063047bbd3bd5“, „L4C-SUMMARY|checked=152|ok=152|failed=0“, „L4C-FRESH|MatMulRank.SolutionBundle6313|exit=0“. Comparator 48188404478 (Job 147909463225) success, „COMPARATOR-RESULT|bundle6313|runA|exit=0“, „…|runB|exit=0“, „…|con-ron|exit=0“, „…|control|exit=1 (expected non-zero)“, „COMPARATOR-SUMMARY|bundle6313|MatMulRank.ChallengeBundle6313|MatMulRank.SolutionBundle6313|OK“.
+- **Commit zur Einreichung:** `350e0f21147b923ac104a7827b9063047bbd3bd5`, Projekt `lean`, Comparator-Konfiguration `lean/comparatorBundle6313.json`, Metadaten `lean/palomarBundle6313/formalization.yaml`. Spätere Commits auf `main` bis `2292863` ändern keine Datei unter `lean/` oder `.github/` und keine `.lean`-Datei.
+- **Verbrauch:** keine Subagenten, keine Fremdmodell-Anfragen.
