@@ -4824,3 +4824,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-lambda-rho3.md`: A₉ bei ρ = 3, minimale Λ-Relationen mit Nebenzielgraph K₄ oder K₅ ausschließen (statt (RE11)), vorher G §2 bei ρ = 3 prüfen.
 - Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage (die drei Antworten gehören zum vorigen Teil).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundsechzigster Teil: Netzkorang und Lambda-Satz
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-netzkorang.md` zu PR #807: ν = 1 bei HK und allen Sechserkernen, ν = 5 am Kern 24; ν fällt als gesuchte Größe weg. Jeder Sechserkern hat genau die Produktrelation Σ A_u B_u = 0, und T^rel = T₆; Astras Erklärung des Schnitts bestätigt. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-lambda-rho3.md` (ChatGPT, unverändert), Lesenotiz daneben: Λ-Satz bei ρ = 3 über Übertragung der Fernvektoren auf eine defekte Gerade (LR4 bis LR9); daraus r ≤ 7 und R ∩ F^Λ = 0, (9,1,0), (8,1,1), (8,2,0) entfallen.
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-lambda-rho3.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
