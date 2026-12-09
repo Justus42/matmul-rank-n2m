@@ -5036,3 +5036,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-r-hoechstens-sechs.md` zu PR #842: RS1 bis RS7 tragen. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunzigster Teil: System SE9, Übergabe ergänzt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/char2-allgemein/claude/auftrag-claudecode-a9-se9-system.md`: endliches System im kleinsten Teilfall mit sechs Λ-, drei leeren defekten und einer Ausnahmegeraden aufstellen und entscheiden, zuerst nach einem kurzen Argument suchen.
+- `erkundung/begleitchat-uebergabe.md`: Stand bei A₉ (ρ = 3) und Steigung 5 auf 15 Uhr ergänzt; Leitlinie zu übertragbaren Strukturlemmata nach Absprache mit Justus aufgenommen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
