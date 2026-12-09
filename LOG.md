@@ -4909,3 +4909,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-sieben-zwei-defekte.md` zu PR #820: Reduktion auf SD6 trägt. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundsiebzigster Teil: Aufträge zum Inzidenzlemma und zum System SD6
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-inzidenzlemma.md`: (L_u), (I) und |I_M| ≤ 2 herleiten, Prüfstein 24m/5; dann der Mittelwert 3/2.
+- Neuer Auftrag an Claude Code `erkundung/char2-allgemein/claude/auftrag-claudecode-a9-sd6-system.md`: endliches System zum kleinsten Kostentyp von SD6 aufstellen und entscheiden.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
