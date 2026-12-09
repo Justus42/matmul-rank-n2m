@@ -4795,3 +4795,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Die drei Aufträge des vorigen Teils sind von Justus ausdrücklich freigegeben (09.12.2026) und als Batch abgeschickt, Stand `c1abcfe`: Fable `claude:msgbatch_01GzPktan14gqUc1LEhn7hXi`, Astra `openrouter:batch-1796774377-GnmJR1482sh3rQIOItB8`, Sol `openrouter:batch-1796774379-o594Oni6Cv8Ra9zJoSFm`. Abholbar bis 07.01.2027 (Fable) bzw. 08.01.2027.
 - Verbrauch: keine Subagenten, drei Fremdmodell-Anfragen.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundsechzigster Teil: Lesenotizen zu den Gegenlesungen von (B2) und RE
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-opus-gegenlesung-rang-zwei-spalten.md` zu PR #800: (B2-P1) trägt in allen sechs Punkten; b₂ hängt von der Basis ab, h nicht (Δ_B ≥ 2h); Kern 24 über F₄: p = 4 verlangt b₂ ≥ 16, p = 5 verlangt b₂ ≥ 6. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-rho3.md` zu PR #801: RE §§1–4 tragen; (RE11) ist gleichwertig mit dem Ausschluss des ganzen Falls (9,1,0); kleinerer fehlender Satz in Λ-Form (K₄, K₅ ohne zwei disjunkte Kanten) gäbe r ≤ 7 bei ρ = 3. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
