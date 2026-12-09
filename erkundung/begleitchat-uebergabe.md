@@ -52,7 +52,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 Siehe `erkundung/lage-n2m.md` (Lagebild, wird überschrieben). Das Inhaltsverzeichnis `erkundung/README.md` ist auf dem Stand vom 06.12.2026.
 
-## Mathematischer Stand (Kurzfassung, 09.12.2026, 01:00 Uhr)
+## Mathematischer Stand (Kurzfassung, 09.12.2026, 01:00 Uhr; A₉ und Steigung 5 um 15 Uhr ergänzt)
 
 Zum Einlesen für einen neuen Begleitchat. Alles ist ungeprüft, außer wo `pruefvermerke/` etwas anderes sagt; maßgeblich sind die genannten Dateien. Vor jedem neuen Auftrag gegen diesen Abschnitt und `versuche/` auf Doppelarbeit prüfen.
 
@@ -67,7 +67,7 @@ Zum Einlesen für einen neuen Begleitchat. Alles ist ungeprüft, außer wo `prue
 - **Steht (alles unter den übernommenen Eingängen SC/FE, (FL), (EI), DQ, FP9):**
   - Klassenzählung ausgereizt (Fable: Gradidentität 23 = 23); keine Profilarbeit mehr.
   - **ρ ≤ 2 ist profilunabhängig ausgeschlossen:** FP9 (r ≤ 7, Λ-Paare unabhängig; Opus-Gegenlesung trägt) und das Mischrelations-Ranglemma (`claude/chatgpt-a9-mischrelation.md`, Opus-Gegenlesung trägt, alle sechs Punkte; §3 deckt r = 7 schon selbst). Lesenotizen `claude/pruefung-opus-gegenlesung-a9-f12-pol.md`, `claude/pruefung-chatgpt-a9-mischrelation.md`, `claude/pruefung-opus-gegenlesung-a9-mischrelation.md`.
-- **ρ = 3 (offen):** keine gemeinsame Defektwurzel, der MR-Mechanismus greift nicht (`claude/chatgpt-a9-rho3-ersatz.md`, Lesenotiz daneben). Ersatz: wurzelfreie Quotientengleichung (RE5), Konsistenzoperator (RE6, RE7), Deckungsbedingung (RE9). Kleinster offener Fall (r, t, e) = (9, 1, 0) mit leerer Defektgerade; fehlend (RE11). Gegenlesung von RE1 bis RE9 durch Opus beauftragt (`claude/auftrag-opus-gegenlesung-a9-rho3.md`).
+- **ρ = 3 (Stand 09.12.2026, 15 Uhr):** r ≤ 7 und R ∩ F^Λ = 0 (Λ-Satz `claude/chatgpt-a9-lambda-rho3.md`, Opus trägt). Alle Tripel mit r = 7 ausgeschlossen: (7,1,2) Außenkapazität (`claude/chatgpt-a9-sieben-eins-zwei.md`), (7,3,0) über SD6 (`claude/chatgpt-a9-sieben-zwei-defekte.md`, `claude/claudecode-a9-sd6-system.md`, `claude/chatgpt-gegenlesung-a9-sd6.md`), (7,2,1) über K₄ mit Blattkante (`claude/chatgpt-a9-zwei-defekte-eine-ausnahme.md`); jeweils gegengelesen. u_Ω ≤ 6 fällt über das Spektralbudget (`claude/notiz-a9-uomega-kleiner-sieben.md`, Ausschrift fehlt). **Offen: zwanzig Tripel mit r ≤ 6.** Grundlage `claude/chatgpt-a9-r-hoechstens-sechs.md` (RS1 bis RS7, Opus trägt): Einheitsrelation genau bei g_H = 0, bei r ≤ 3 unmöglich, bei r = 4 bis 6 nicht erzwungen; jede Relation hat mindestens fünf aktive Geraden. (6,3,1) eingeengt (`claude/chatgpt-a9-sechs-drei-eins.md`), kleinster Teilfall: leere defekte Geraden, K₄-Form, keine Einheit; System SE9 an Claude Code (`claude/auftrag-claudecode-a9-se9-system.md`). Fehlendes Werkzeug für r ≤ 3: Konsistenzsatz für Relationen mit mehreren Defektgeraden (RS7).
 - **Gescheitert:** C₄-Koeffizientenspann (`versuche/V-C4-a9-koeffizientenspann.md`), Gröbner direkt, Korang-Fallarbeit, Toeplitz-Ränge; frühere ρ = 3-Läufe von ChatGPT, Astra und Fable.
 - **Vor Lean oder Protokolltext:** eine Wegdatei, die die Eingangskette für ρ ≤ 2 vollständig aufzählt.
 
@@ -86,6 +86,8 @@ Zum Einlesen für einen neuen Begleitchat. Alles ist ungeprüft, außer wo `prue
   - (LR) (Lokalisierung auf Blocksummen): für p = 3, für Pakete mit höchstens vier Termen und einige Zweirelationsfälle erledigt (Astra §4, `chatgpt-lr-ueberlappend.md`); erster offener Pakettyp fünf Terme, zwei Relationen. Literatur ohne Treffer (`literatur/chatgpt-direktsummen.md`).
 - **Gescheitert oder ruhend:** Kompression (V-C1), Kappe zu 2v (V-Z2), Blocklinie, Rangschranke (9), SAT-Suche am Kern 24 ohne Struktur, direkte Projektion von Rahmen.
 - **Offene Lücke, eingeengt:** eine Größe, die bei HK-Verfahren null ist und mit ℓ − m wächst, vermutlich unter gleichzeitiger Benutzung von A- und B-Seite (Δ_A und Δ_B). Nächster Schritt nach Absprache mit Justus (09.12.2026): Ideensuche in einem neuen Chat über Fable, Astra und Sol, mit der Begleitdatei und den neuen Befunden.
+- **Stand 09.12.2026, 15 Uhr:** Suche nach einer Größe Φ ruht (`versuche/V-N1-netzkorang.md`). Inzidenzweg: Σ_s |I_M(s)| ≥ 6ℓ trägt (`chatgpt-inzidenzlemma.md`), an allen Daten scharf und zirkulär (`claudecode-gruppenkosten.md`). (LR): Pakettyp LR(5,2) hat Gegenbeispiele auf Paketebene, tritt bei Δ_B = 0 nicht auf (`claudecode-lr-fuenf-zwei.md`). Keine eigenen Aufträge, solange m = 9 läuft.
+- **Leitlinie (Vorschlag ChatGPT, mit Justus vereinbart 09.12.2026):** Bei jedem tragenden Beweisschritt kurz festhalten, welche gemeinsame Bedingung einer vollständigen Zerlegung verhindert, dass sich lokale Einsparungen addieren, mit genauen Voraussetzungen. Ein Transfer auf ein zweites Format (vorzugsweise ⟨4,2,5⟩) erst, wenn ein Lemma nicht an die A₉-Zahlen (Charakteristik 2, u_Ω = 7, dim V = 17, zehn kubisch unisolvente Normalen) gebunden ist. Kein eigener Strang zu ⟨4,2,m⟩.
 - **Zuerst lesen:** die Lesenotizen neben `claude/fable-biorthogonalitaet.md`, `chatgpt-rang-zwei-spalten.md` und `claudecode-paartest-sechserkerne.md` (alle in `steigung-fuenf/`).
 
 ### Sonst
