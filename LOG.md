@@ -5009,3 +5009,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-r-hoechstens-sechs.md`: Grundlagen und Einheitsrelationen bei ρ = 3 und r ≤ 6 (Fallliste nach t und e), dann das Restvektor-Schema der Mischrelation an der Paarauswertung.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundachtzigster Teil: Relationsraum bei kleinem r, Pakettyp der Lokalisierung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-r-hoechstens-sechs.md` (ChatGPT, unverändert), Lesenotiz daneben: Unabhängigkeit der Λ-Paarzeilen für jedes r; äußerer Quotient und Trägerkriterien; jede Relation hat mindestens fünf aktive Geraden; Defekt-Einheitsrelation bei r ≤ 3 ausgeschlossen, bei r = 4 bis 6 nicht erzwungen; fehlender Satz für den kleinsten Fall mit sechs Λ-Geraden.
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-lr-fuenf-zwei.md` zu PR #839: Gegenbeispiele auf Paketebene über GF(3) bis GF(5), Einbettung offen; der Typ tritt bei Δ_B = 0 nicht auf. Skript vom Chat neu ausgeführt (ohne GF(5)), Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
