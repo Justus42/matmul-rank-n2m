@@ -4976,3 +4976,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-gruppenkosten.md` zu PR #831: vorhandene Darstellung schon kleinste, Inzidenzsumme genau 6ℓ; die Route zu K₀ ist damit an den Daten zirkulär. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundachtzigster Teil: Bestandsaufnahme der Werkzeuge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Zwei gleichlautende Aufträge zur Bestandsaufnahme der Werkzeuge für die offenen Teilprobleme bei m = 9 bis 11 und K₀: an Claude Code `erkundung/auftrag-bestandsaufnahme-werkzeuge-claudecode.md` (ganzes Repo, höchstens zwanzig Kandidaten) und an ChatGPT `erkundung/auftrag-bestandsaufnahme-werkzeuge-chatgpt.md` (über die Wegweiser, höchstens fünfzehn Kandidaten). Vergleich der Funde danach.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
