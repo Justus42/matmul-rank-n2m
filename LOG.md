@@ -4852,3 +4852,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-lambda-rho3.md` zu PR #810: alle sechs Punkte tragen; bei ρ = 3 bleibt mit t = 1 nur (7,1,2). Skripte vom Chat neu ausgeführt, Rohausgabe gleich.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundsechzigster Teil: Zweitmeinung zur Steigung, nächster Fall bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-fuenf/begleitdatei-konik-rahmen.md` um §9 ergänzt (h statt b₂, Grenzen der Rahmengrößen, Erklärung von T₆, Scheitern des Netzkorangs, Kerne mit größerem Überschuss, Sols Liste); (B2) als gegengelesen vermerkt.
+- Neue Aufträge an ChatGPT: `erkundung/steigung-fuenf/auftrag-chatgpt-zweitmeinung-steigung.md` (Ablage des Netzkorangs, verbleibende Ansätze) und `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-sieben-eins-zwei.md` (A₉, ρ = 3, Fall mit sieben Λ-Geraden, einer defekten und zwei Ausnahmegeraden).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

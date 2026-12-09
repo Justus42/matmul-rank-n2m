@@ -2,7 +2,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 # Begleitdatei: Konik-Rahmen und die Steigung 5 bei ⟨3,2,m⟩
 
-Diese Datei ist in sich geschlossen. Sie ist für Modelle ohne Zugang zum Repo gedacht und fasst den Stand vom 09.12.2026 zusammen (§7 und §8 neu). Alle Aussagen sind ungeprüfte Prosa verschiedener Modelle; einige sind von einem zweiten Modell gegengelesen.
+Diese Datei ist in sich geschlossen. Sie ist für Modelle ohne Zugang zum Repo gedacht und fasst den Stand vom 09.12.2026, 09:00 Uhr, zusammen (§7 bis §9). Alle Aussagen sind ungeprüfte Prosa verschiedener Modelle; einige sind von einem zweiten Modell gegengelesen.
 
 ## 1. Problem
 
@@ -77,7 +77,7 @@ Diese Datei ist in sich geschlossen. Sie ist für Modelle ohne Zugang zum Repo g
 - **Paarzerlegung (Δ_B = 0):** Haben alle Rahmenspalten B_s Rang eins, so ist ein Rahmen dasselbe wie X = ⊕_{Paare} Y_{ik} mit Y_{ik} = ∩_{j∉{i,k}} X_j, jedes Stück Rang-eins-aufgespannt, W_{y_j} ⊂ ⊕_{Paare ∌ j} Y_{ik}. Daraus (P1) J_Y = 0 und (P2) d ≤ Σ_{Paare} c_{ik} mit c_{ik} = d − dim(W_{y_i} + W_{y_k}). Ab vier Punkten steckt die Information jenseits der Summenräume in diesen Paarsummen.
 - **Begleitoperator (unabhängig bestätigt):** Mit einem unbenutzten Punkt ist (KR) die Diagonalisierbarkeit von T = [[0, A], [I, B]] auf K² ⊗ X mit W_y ⊂ im(λ_y² I − λ_y B − A). Lauter Rang-eins-B_s ⇔ A und B kommutieren; Rahmen mit Rang-zwei-B_s sind genau die mit [A, B] ≠ 0.
 - **B-Seite:** Mit der Abflachung K^{3×2} ⊗ K^m gegen K² ⊗ K^{m×3} gilt r + ℓ_B = 6m + Δ_B, ℓ_B = Zahl der Terme mit Rang β = 2, Δ_B ≥ 0. Bei Δ_A = 0 haben alle Kerntripel Rang B_t = 2, also ℓ_B = ℓ + b₂ und Δ_B = b₂ (b₂ = Zahl der Rahmenspalten mit Rang B_s = 2). Die B-Bilanz ist dann dieselbe Gleichung wie die A-Bilanz; „r ≥ 5m“ ist auf der B-Seite ℓ_B ≤ m + Δ_B, dieselbe Frage gespiegelt.
-- **(B2), ungeprüft, Gegenlesung läuft:** Für jeden Rahmen gilt dim J_Y ≤ binom(p−2, 2)·⌊b₂/2⌋, charakteristikfrei und ohne Annahme an |K|. Jede Verletzung von (P1) kostet also Rang-zwei-B-Spalten.
+- **(B2), von Opus gegengelesen:** Für jeden Rahmen gilt dim J_Y ≤ binom(p−2, 2)·⌊b₂/2⌋, charakteristikfrei und ohne Annahme an |K|. Jede Verletzung von (P1) kostet also Rang-zwei-B-Spalten.
 - **Messungen (Claude Code, nachgerechnet):**
   - HK4 und HK5 (Hopcroft–Kerr-Verfahren): dim J_Y = 0 über F₄ und F₁₆.
   - Alle dreißig exakten F₂-Sechserkerne (ℓ = m = 6, dim W₀ = 11): dim J_Y = 2 über F₄, F₁₆, F₆₄, jeweils derselbe schon über F₂ definierte Raum T₆.
@@ -94,4 +94,14 @@ Diese Datei ist in sich geschlossen. Sie ist für Modelle ohne Zugang zum Repo g
 - Φ ist nicht grenzrangfest (sonst Decke 14/3) und nicht nur eine Funktion der Summenräume (sonst leer, §5),
 - Φ benutzt vermutlich A- und B-Seite zugleich: die A-Seite allein verschiebt den Defekt nach (B2) auf die B-Seite, und die B-Seite allein ist dieselbe Frage gespiegelt.
 Schon der Fall Δ_A = 0 wäre ein Fortschritt: Dort ist K₀ (ℓ ≤ m) gleichwertig zu r ≥ 5m, und der Kern 24 über F₄ mit b₂ ≥ 6 ist der schärfste bekannte Prüfstein. J_Y ist bei HK null, wächst aber nicht mit ℓ − m (Sechserkerne haben ℓ = m und J_Y ≠ 0).
+
+## 9. Befunde vom 09.12.2026 zur eingeengten Frage
+
+**übernommen (Quelle)** —
+- **h statt b₂:** b₂ und Δ_B hängen von der Basis des Rahmens ab, h nicht (ein Basiswechsel im HK5-Rahmen gibt b₂ = 1, h = 0). Für ein Verfahren mit festem Unterraumrahmen gilt Δ_B ≥ 2h. Die Konstante binom(p−2, 2) vor h ist für reine lineare Algebra scharf.
+- **Rahmengrößen reichen nicht (Fable):** Doppeletiketten, Defekte, Rang [A, B], h und J_Y verschwinden bei Δ_A = Δ_B = 0, wo K₀ schon offen ist, und sehen m nicht, nur d = 3m − ℓ. Eine Größe Φ muss die Einbettung X ⊂ K^{3×m} benutzen.
+- **T₆ erklärt (Astra, gemessen):** Jeder F₂-Sechserkern hat genau die Produktrelation Σ_u A_u B_u = 0; in Charakteristik 2 erzeugt sie eine feste Ebene in jeder Paarsumme, und diese ist T₆. HK hat keine solche Relation. J_Y misst also eine Relationseigenschaft der Bausteine.
+- **Netzkorang ν gescheitert:** ν = generischer Korang von D(x) = [C_t x]; ℓ > m ⇒ ν ≥ 1. Aber ν = 1 bei HK, ν = 0 an einem exakten Kern m = ℓ = 3 aus Koordinatenebenen, ν hängt von der Wahl der C_t ab, und Kerne aus Kopien anderer Sechserkerne haben ν = Zahl der Bausteine trotz ℓ > m.
+- **Exakte Kerne mit größerem Überschuss:** Aus Sechserkern-Kopien lassen sich exakte Kerne mit ℓ − m = 2 (m = 48, 54) und ℓ − m = 3 (m = 72) bauen. Die Blockgleichungen allein lassen also wachsenden Überschuss zu; ob solche Kerne Rahmen tragen, ist offen.
+- **Kandidatenliste (Sol)** auf Rahmenebene (Paar-Matching, quadratische Interpolation, Dreifachprodukte, B-Kopplung, markierte B-Minoren): alle hängen von der Basiswahl ab oder sind durch h beschränkt.
 
