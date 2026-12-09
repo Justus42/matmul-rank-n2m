@@ -5027,3 +5027,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-sechs-drei-eins.md`: bei ρ = 3 der Fall mit sechs Λ-, drei defekten und einer Ausnahmegeraden über Außenbudget und Restkoordinate; danach der Fall mit vier defekten Geraden.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundachtzigster Teil: sechs Λ-, drei defekte und eine Ausnahmegerade; Gegenlesung der Grundlagen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-sechs-drei-eins.md` (ChatGPT, unverändert), Lesenotiz daneben: Außenbudget gibt sechs Graphformen, Restkoordinate lokal auf der Ausnahmegeraden mit drei Typen, gemeinsamer Schnittparameter im Nichteinheitsfall; kein Ausschluss, kleinster offener Teilfall mit leeren defekten Geraden in der K₄-Form.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-r-hoechstens-sechs.md` zu PR #842: RS1 bis RS7 tragen. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
