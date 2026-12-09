@@ -4943,3 +4943,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-gruppenkosten.md`: Rang-eins-Terme nach A-Faktor gruppieren, kleinste Inzidenzsumme je Gruppe über alle Basen, Vergleich mit dem Mittelwert 3/2 und der Schranke 6ℓ, Gegenproben.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundsiebzigster Teil: Gegenlesung zum Typ SD6
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-gegenlesung-a9-sd6.md` (ChatGPT, unverändert), Lesenotiz daneben: Die Reduktion von Claude Code trägt in allen fünf Punkten; der Fall mit sieben Λ- und drei defekten Geraden entfällt bei ρ = 3 unter den übernommenen Eingängen; für sieben Λ-, zwei defekte und eine Ausnahmegerade fehlt die Reduktion auf zwei Fernvektoren.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
