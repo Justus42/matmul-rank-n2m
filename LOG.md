@@ -4984,3 +4984,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Zwei gleichlautende Aufträge zur Bestandsaufnahme der Werkzeuge für die offenen Teilprobleme bei m = 9 bis 11 und K₀: an Claude Code `erkundung/auftrag-bestandsaufnahme-werkzeuge-claudecode.md` (ganzes Repo, höchstens zwanzig Kandidaten) und an ChatGPT `erkundung/auftrag-bestandsaufnahme-werkzeuge-chatgpt.md` (über die Wegweiser, höchstens fünfzehn Kandidaten). Vergleich der Funde danach.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundachtzigster Teil: erster offener Pakettyp der Lokalisierung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-lr-fuenf-zwei.md`: Pakettyp mit fünf Termen und zwei Relationen fassen, über kleinen Körpern durchsuchen, Lagrange-Beispiel gegen die Rahmenbedingungen prüfen, Verbindung zur Paarzerlegung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
