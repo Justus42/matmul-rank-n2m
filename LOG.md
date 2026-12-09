@@ -4951,3 +4951,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-gegenlesung-a9-sd6.md` (ChatGPT, unverändert), Lesenotiz daneben: Die Reduktion von Claude Code trägt in allen fünf Punkten; der Fall mit sieben Λ- und drei defekten Geraden entfällt bei ρ = 3 unter den übernommenen Eingängen; für sieben Λ-, zwei defekte und eine Ausnahmegerade fehlt die Reduktion auf zwei Fernvektoren.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtzigster Teil: zwei defekte und eine Ausnahmegerade
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-zwei-defekte-eine-ausnahme.md`: bei ρ = 3 den letzten Fall mit sieben Λ-Geraden (zwei defekte, eine Ausnahmegerade) auf SD6/SD7 reduzieren; Reichweite für r ≤ 6.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
