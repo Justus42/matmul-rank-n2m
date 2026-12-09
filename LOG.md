@@ -5106,3 +5106,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-k2-restmuster.md` (Opus in Claude Code liest den Ausschluss der Restmuster gegen) und `auftrag-chatgpt-gegenlesung-a9-tk5-strich.md` (ChatGPT liest die Schärfung aus der Opus-Gegenlesung gegen, mit kurzer Reichweitenliste für Teilkollisionen). Beide laufen parallel.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundneunzigster Teil: Gegenlesung der Schärfung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-gegenlesung-a9-tk5-strich.md` (ChatGPT, unverändert) mit Lesenotiz: die Schärfung aus der Opus-Gegenlesung trägt, ein Teil mit Reichweitenpräzisierung; kein Widerspruch zur Kapazitätsschranke im Restmusterbericht; vier bedingte Anschlussklassen für Teilkollisionen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
