@@ -5141,3 +5141,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-k4e-blatt-c.md` (ChatGPT, unverändert) mit Lesenotiz: ein Markierungshindernis an skalaren Außenzentren schließt die Außenform mit Blatt am Grad-2-Knoten vor jeder Kontraktion aus, bedingt auf den Zeilenraumfilter; das Hindernis selbst ist formunabhängig.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierter Teil: Gegenlesung der Häufigkeitsschwellen, Aufträge zum Markierungshindernis
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz zur Opus-Gegenlesung der Häufigkeitsschwellen (PR #861): alle Kontrollpunkte tragen, zwei mit Präzisierung bzw. Ergänzung; Skripte neu ausgeführt, Ausgaben gleich.
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-k4e-blatt-c.md` (Opus liest das Markierungshindernis gegen) und `auftrag-chatgpt-a9-bc1-drei-formen.md` (ChatGPT wendet es auf die übrigen drei Außenformen an). Beide laufen parallel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
