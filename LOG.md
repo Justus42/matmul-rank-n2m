@@ -4900,3 +4900,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-hk-inzidenzen.md`: Inzidenzen der Rang-eins-Terme mit den Kernräumen beider Seiten, Doppeletikett, Diagonalform und (L_u) an allen vorhandenen Verfahren mit Δ_A = 0, Gegenproben mit Δ_A > 0.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundsiebzigster Teil: Inzidenzdaten und Gegenlesung der Reduktion auf SD6
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-hk-inzidenzen.md` zu PR #821: I_M = I_A ∩ I_B an allen Daten, sechs Terme je Kernindex, Zählung Σ |I_M| ≥ 6ℓ; K₀ bei Δ_A = 0 gleichwertig mit Mittelwert von |I_M| höchstens 3/2. Berichtigung: n_u ≥ 6 gilt ohne Annahme (I). Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-sieben-zwei-defekte.md` zu PR #820: Reduktion auf SD6 trägt. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
