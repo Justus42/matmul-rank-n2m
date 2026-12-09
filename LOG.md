@@ -5075,3 +5075,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/auftrag-chatgpt-a10-a11-profile.md`: ein Ziel, die Spektralprofil-Aufzählung mit Eigenwertbudget und Produktrang von A₉ auf A₁₀ und A₁₁ in Charakteristik 2 zu übertragen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundneunzigster Teil: Parameterkollisionen, Profile bei zehn und elf, Merkposten Diagonale
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `chatgpt-a9-tau-kollisionen.md` und `chatgpt-a10-a11-profile.md` (ChatGPT, unverändert), je mit Lesenotiz. Erste: neuer Korangfilter an der Ausnahmegeraden, Vollkollisionen der beiden K₄−e-Formen entfallen, keine Form vollständig entschieden. Zweite: Filter übertragen, Programm neu ausgeführt, gleiche Zahlen; Filter P streicht ohne Blockkopplung nichts.
+- Neue Datei `erkundung/radar/vorgemerkt-diagonale-n2n.md` (Merkposten nach einer Antwort von ChatGPT an Justus), Verweis in `erkundung/begleitchat-uebergabe.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
