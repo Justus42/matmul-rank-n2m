@@ -4842,3 +4842,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge zum vermuteten Muster ν = c + (ℓ − m): Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-netzkorang-daten.md` (direkte Summen, Teilkerne, mehr angebaute Terme, polynomialer Kernvektor) und ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-netzkorang.md` (Mechanismus für ν ≥ 1 bei ℓ = m, Bezug zum Rahmen).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundsechzigster Teil: Ende des Netzkorangs, Lambda-Satz gegengelesen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-netzkorang.md` (ChatGPT, unverändert), Lesenotiz und Prüfskript daneben: Gegenkern m = ℓ = 3 mit ν = 0, vom Chat über F₃ und F₄ nachgerechnet.
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-netzkorang-daten.md` zu PR #812: Muster ν = c + (ℓ − m) gebrochen, ν hängt von den C_t ab; exakte Kerne mit ℓ − m = 3 gebaut. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-lambda-rho3.md` zu PR #810: alle sechs Punkte tragen; bei ρ = 3 bleibt mit t = 1 nur (7,1,2). Skripte vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
