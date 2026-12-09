@@ -4992,3 +4992,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-lr-fuenf-zwei.md`: Pakettyp mit fünf Termen und zwei Relationen fassen, über kleinen Körpern durchsuchen, Lagrange-Beispiel gegen die Rahmenbedingungen prüfen, Verbindung zur Paarzerlegung.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundachtzigster Teil: Bestandsaufnahmen und der Fall r = 7
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/bestandsaufnahme-werkzeuge-chatgpt.md` (ChatGPT, unverändert) und Lesenotiz `erkundung/pruefung-bestandsaufnahmen-werkzeuge.md` zu beiden Bestandsaufnahmen (mit PR #835): Claude Code findet mehr und als einziges einen Kandidaten für A₉ bei r ≤ 6 (Restvektor-Schema der Mischrelation an der Paarauswertung).
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-zwei-defekte-eine-ausnahme.md` zu PR #836: Ausschluss trägt; bei ρ = 3 sind damit alle Tripel mit sieben Λ-Geraden ausgeschlossen. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
