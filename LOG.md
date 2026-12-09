@@ -4861,3 +4861,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge an ChatGPT: `erkundung/steigung-fuenf/auftrag-chatgpt-zweitmeinung-steigung.md` (Ablage des Netzkorangs, verbleibende Ansätze) und `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-sieben-eins-zwei.md` (A₉, ρ = 3, Fall mit sieben Λ-Geraden, einer defekten und zwei Ausnahmegeraden).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebzigster Teil: Ablage des Netzkorangs, Literatur zu Spektralklassen, zwei Ausnahmegeraden bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-zweitmeinung-steigung.md` (ChatGPT, unverändert), Lesenotiz daneben: Netzkorang ablegen, aktive Suche nach Φ beenden, Werkzeuge behalten; Wiedereinstieg nur über ein Inzidenzlemma für (L_u).
+- Neuer Versuch `versuche/V-N1-netzkorang.md` (Ablagetext von ChatGPT übernommen; Vorgehen wie bei V-C4).
+- Neue Datei `erkundung/literatur/deep-research-korang-zwei.md` (Deep Research, unverändert), Notiz daneben: kein Satz zu Rangkosten je projiziertem Korang; Sättigung allein schließt Korang ≥ 2 nicht aus.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-sieben-eins-zwei.md` (ChatGPT, unverändert), Lesenotiz daneben: Fall mit sieben Λ-, einer defekten und zwei Ausnahmegeraden durch Außenkapazität ausgeschlossen; allgemein r ≤ 5 bei zwei Ausnahmegeraden.
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-sieben-eins-zwei.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
