@@ -5106,3 +5106,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-k2-restmuster.md` (Opus in Claude Code liest den Ausschluss der Restmuster gegen) und `auftrag-chatgpt-gegenlesung-a9-tk5-strich.md` (ChatGPT liest die Schärfung aus der Opus-Gegenlesung gegen, mit kurzer Reichweitenliste für Teilkollisionen). Beide laufen parallel.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertster Teil: Gegenlesung der Restmuster, Auftrag zu Teilkollisionen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz zur Opus-Gegenlesung des Restmusterberichts (PR #856): alle Kontrollpunkte tragen mit kleinen Präzisierungen; beide Skripte neu ausgeführt, Ausgabe gleich.
+- Neue Datei `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-teilkollisionen.md`: ein Ziel, für welche Teilkollisionen der Korangfilter zwei eigene Parameter der Ausnahmegeraden erzwingt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
