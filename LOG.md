@@ -5045,3 +5045,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/begleitchat-uebergabe.md`: Stand bei A₉ (ρ = 3) und Steigung 5 auf 15 Uhr ergänzt; Leitlinie zu übertragbaren Strukturlemmata nach Absprache mit Justus aufgenommen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundneunzigster Teil: die K₄-Außenform
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-claudecode-a9-se9-system.md` zu PR #845: im Fall mit sechs Λ-, drei defekten und einer Ausnahmegeraden ist die K₄-Außenform leer, ohne Einheitsrelation (lokale Starrheit an den Knoten, Graphenlemma, Zählung gegen dim R = 3). Skript vom Chat neu ausgeführt; Zahlen gleich, nur Reihenfolge einiger Beispiel-Tupel anders.
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-a9-se9.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
