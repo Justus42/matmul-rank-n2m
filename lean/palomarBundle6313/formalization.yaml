@@ -28,30 +28,28 @@ project:
   name: "Two lower bounds for the tensor rank of 3x2xm matrix multiplication over every field: Yang's bound plus one for m >= 12, and 63m <= 13R"
   description: >-
     For a field K, the tensor rank R_K(<n,l,m>) is the least number r of products in a bilinear
-    algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for the product of an n x l and an
-    l x m matrix over K. This entry proves in Lean 4 with Mathlib, for every field K and with
+    algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for the product of an n x l and an l x m matrix over K, with linear forms alpha_t, beta_t
+    and fixed matrices C_t. This entry proves in Lean 4 with Mathlib, for every field K and with
     no assumption on its characteristic:
     (A) 24m + 7 <= 5 R_K(<3,2,m>) for every m >= 12;
     (B) 63m <= 13 R_K(<3,2,m>) for every m.
     Yang's lower bound for <3,2,m> with m >= 3 is ceil((24m + 2)/5) (arXiv:2609.14393,
-    Theorem 1), and Tsyganov, Parkina, Samsonov and Rakhuba prove
-    R_K(<3,2,m>) > 24m/5
-    (arXiv:2609.22054); both have slope 24/5. Hopcroft and Kerr's formula gives the upper
-    bound 5m for m >= 3. Statement (A) is Yang's bound plus one for every m >= 12; for
-    m = 5k + 2 and m = 5k + 3 it was previously registered from the same
-    repository
+    Theorem 1), and Tsyganov, Parkina, Samsonov and Rakhuba prove R_K(<3,2,m>) > 24m/5 for m >= 1 (arXiv:2609.22054); both have slope 24/5. Hopcroft and Kerr's formula
+    gives the upper bound 5m for m >= 3 (not part of this entry). Statement (A) is Yang's bound plus one for every m >= 12; for m congruent to 2 or 3 modulo 5
+    it was previously registered from the same repository
     (PALOMAR-2026-11-30-000043, PALOMAR-2026-12-03-000060), and this entry adds the residues 0, 1
-    and 4 modulo 5. Statement (B) raises the slope from 24/5 = 4.8 to 63/13 = 4.846..., a small increase of 3/65. As integer bounds, (A) is at least as strong as (B) for 12 <= m <= 31, and
-    (B) is stronger at m = 32 and for every m >= 47. No new rank follows, and nothing new is
-    claimed for m <= 11.
-    Both proofs extend the formalisation of Yang's argument. The proof of (A) is a case analysis on m modulo 5.
+    and 4 modulo 5. Statement (B) has slope
+    63/13 = 4.846..., which is 3/65 above the slope 24/5 = 4.8 of the bounds cited. As integer bounds, (A) is at least as strong as (B) for 12 <= m <= 31, and (B) is at least as strong from m = 32 on, strictly so for every m >= 47; for m = 12 the
+    values are 58 (Yang), 59 (A) and 60 (upper bound). The statements stay below 5m wherever
+    they exceed Yang's bound, so they determine no rank; for m <= 11, (A) makes no claim and
+    (B) does not exceed Yang's bound.
+    Both proofs build on this repository's formalisation of Yang's argument. The proof of (A) is a case analysis on m modulo 5.
     For residues 0, 1 and 4, an algorithm with 5r <= 24m + 6 is normalised over
     a field of rational functions, and dimension conditions on spaces associated with it leave no admissible case after a
     finite check for m = 15, 16 and 21. The proof of (B) combines linear inequalities between
     these dimensions using fixed weights; one ingredient needs a separate argument when
     2 = 0 in K, but the statement itself has no assumption on the characteristic.
-    A literature search on 8 December 2026 found, among the accessible sources, neither a
-    lower bound for <3,2,m> with slope above 24/5 nor a bound above ceil((24m + 2)/5) for any
+    A literature search on 8 December 2026 found, outside this repository, neither a lower bound for <3,2,m> with slope above 24/5 nor a bound above ceil((24m + 2)/5) for any
     m >= 12; the search was not exhaustive, so whether the bounds are new is not established. Yang's
     bound itself was formalised in Lean earlier and independently by S. Alejos Zapata. The
     work was carried out by AI models directed by the repository owner; no human
@@ -77,8 +75,8 @@ sources:
     note: >-
       Written down in this repository (ergebnisse/schranken-32m.md). The proofs are not taken
       from a published source. Literature search of 8 December 2026
-      (lit/LESUNG-2026-12-08-S15.md): neither a lower bound for <3,2,m> with slope above 24/5
-      nor a bound above ceil((24m + 2)/5) for m >= 12 was found among the accessible sources.
+      (lit/LESUNG-2026-12-08-S15.md): outside this repository, neither a lower bound for <3,2,m>
+      with slope above 24/5 nor a bound above ceil((24m + 2)/5) for m >= 12 was found.
       The search is not exhaustive. Novelty is not established.
   - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
     authors: ["Jason Yang"]
