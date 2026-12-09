@@ -4918,3 +4918,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag an Claude Code `erkundung/char2-allgemein/claude/auftrag-claudecode-a9-sd6-system.md`: endliches System zum kleinsten Kostentyp von SD6 aufstellen und entscheiden.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundsiebzigster Teil: Inzidenzlemma
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-inzidenzlemma.md` (ChatGPT, unverändert), Lesenotiz daneben: (L_u) und Σ |I_M| ≥ 6ℓ tragen ohne Zusatzannahme; die termweisen Annahmen (I) und (II) sind auch doppelt exakt falsch (Basiswechsel zweier Terme mit gleichem A-Faktor in zwei HK3-Kopien); fehlender Satz (N) über eine bestmögliche Darstellung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
