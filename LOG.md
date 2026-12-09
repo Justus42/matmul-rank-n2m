@@ -5150,3 +5150,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-k4e-blatt-c.md` (Opus liest das Markierungshindernis gegen) und `auftrag-chatgpt-a9-bc1-drei-formen.md` (ChatGPT wendet es auf die übrigen drei Außenformen an). Beide laufen parallel.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfter Teil: Markierungshindernis gegengelesen und in drei Außenformen angewandt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz zur Opus-Gegenlesung des Markierungshindernisses (PR #863): trägt ohne Korrektur; Skript neu ausgeführt, Ausgabe gleich.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-bc1-drei-formen.md` (ChatGPT, unverändert) mit Lesenotiz: in den übrigen drei Außenformen bleiben nur zwei benannte Paare eigener Parameter, je Form acht Zweier-Signaturen und die Einer-Signaturen; Häufigkeits- und Inzidenzschlüsse dort ausgeschöpft.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
