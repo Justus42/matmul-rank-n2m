@@ -4882,3 +4882,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/literatur/deep-research-korang-zwei-notiz.md`: Werkzeug nach Angabe von Justus ChatGPT Deep Research (Gemini war fehlerhaft).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundsiebzigster Teil: drei defekte Geraden, Gegenlesung der Ausnahmegeraden, Forschungsstränge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-sieben-zwei-defekte.md` (ChatGPT, unverändert), Lesenotiz daneben: Fall mit drei defekten Geraden auf den Typ SD6 reduziert, leere defekte Geraden ausgeschlossen; fehlender Satz zur gleichzeitigen Kompensation. Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-sieben-zwei-defekte.md`.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-sieben-eins-zwei.md` zu PR #817: Kostenrechnung SZ5 bis SZ8 trägt.
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-forschungsstraenge.md` (ChatGPT, mit Kopfzeile), Notiz daneben.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
