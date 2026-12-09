@@ -33,8 +33,10 @@ project:
     no assumption on its characteristic:
     (A) 24m + 7 <= 5 R_K(<3,2,m>) for every m >= 12;
     (B) 63m <= 13 R_K(<3,2,m>) for every m.
-    Yang's lower bound for <3,2,m> with m >= 3 is ceil((24m + 2)/5) (arXiv:2609.14393,
-    Theorem 1), and Tsyganov, Parkina, Samsonov and Rakhuba prove R_K(<3,2,m>) > 24m/5 for m >= 1 (arXiv:2609.22054); both have slope 24/5. Hopcroft and Kerr's formula
+    Yang's lower bound for <3,2,m> with m >= 3, over every field, is
+    ceil((24m + 2)/5) (arXiv:2609.14393,
+    Theorem 1), and Tsyganov, Parkina, Samsonov and Rakhuba prove a bound
+    R > 24m/5 for m >= 1 (arXiv:2609.22054); both have slope 24/5. Hopcroft and Kerr's formula
     gives the upper bound 5m for m >= 3 (not part of this entry). Statement (A) is Yang's bound plus one for every m >= 12; for m congruent to 2 or 3 modulo 5
     it was previously registered from the same repository
     (PALOMAR-2026-11-30-000043, PALOMAR-2026-12-03-000060), and this entry adds the residues 0, 1
