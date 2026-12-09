@@ -4797,3 +4797,30 @@ Außerhalb der Stufen. Setzt keinen Status. Einreichen tut nur Justus; kein Agen
 - **Läufe auf `350e0f2`** (aus den Job-Logs): Bau 48188404516 (Job 147909463140) success, „commit: 350e0f21147b923ac104a7827b9063047bbd3bd5“, „Build completed successfully (5581 jobs).“, „SORRY: 0“ zweimal, `MatMulRank.rank_three_two_yang_plus_one` und `MatMulRank.rank_three_two_slope_63_13` nur `propext`, `Classical.choice`, `Quot.sound`, „IMPORT-GUARD-RESULT|OK“, „PROBE15-RESULT|OK“. Zweitlauf 48188404664 (Job 147909463927) success, „CHECKED COMMIT: 350e0f21147b923ac104a7827b9063047bbd3bd5“, „L4C-SUMMARY|checked=152|ok=152|failed=0“, „L4C-FRESH|MatMulRank.SolutionBundle6313|exit=0“. Comparator 48188404478 (Job 147909463225) success, „COMPARATOR-RESULT|bundle6313|runA|exit=0“, „…|runB|exit=0“, „…|con-ron|exit=0“, „…|control|exit=1 (expected non-zero)“, „COMPARATOR-SUMMARY|bundle6313|MatMulRank.ChallengeBundle6313|MatMulRank.SolutionBundle6313|OK“.
 - **Commit zur Einreichung:** `350e0f21147b923ac104a7827b9063047bbd3bd5`, Projekt `lean`, Comparator-Konfiguration `lean/comparatorBundle6313.json`, Metadaten `lean/palomarBundle6313/formalization.yaml`. Spätere Commits auf `main` bis `2292863` ändern keine Datei unter `lean/` oder `.github/` und keine `.lean`-Datei.
 - **Verbrauch:** keine Subagenten, keine Fremdmodell-Anfragen.
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundsechzigster Teil: Ideensuche abgeschickt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Die drei Aufträge des vorigen Teils sind von Justus ausdrücklich freigegeben (09.12.2026) und als Batch abgeschickt, Stand `c1abcfe`: Fable `claude:msgbatch_01GzPktan14gqUc1LEhn7hXi`, Astra `openrouter:batch-1796774377-GnmJR1482sh3rQIOItB8`, Sol `openrouter:batch-1796774379-o594Oni6Cv8Ra9zJoSFm`. Abholbar bis 07.01.2027 (Fable) bzw. 08.01.2027.
+- Verbrauch: keine Subagenten, drei Fremdmodell-Anfragen.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundsechzigster Teil: Lesenotizen zu den Gegenlesungen von (B2) und RE
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-opus-gegenlesung-rang-zwei-spalten.md` zu PR #800: (B2-P1) trägt in allen sechs Punkten; b₂ hängt von der Basis ab, h nicht (Δ_B ≥ 2h); Kern 24 über F₄: p = 4 verlangt b₂ ≥ 16, p = 5 verlangt b₂ ≥ 6. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-rho3.md` zu PR #801: RE §§1–4 tragen; (RE11) ist gleichwertig mit dem Ausschluss des ganzen Falls (9,1,0); kleinerer fehlender Satz in Λ-Form (K₄, K₅ ohne zwei disjunkte Kanten) gäbe r ≤ 7 bei ρ = 3. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundsechzigster Teil: Antworten der Ideensuche
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Abgeholt und von der Bridge abgelegt: `erkundung/steigung-fuenf/claude/fable-gemeinsame-groesse.md` (~1,01 US-$), `erkundung/steigung-fuenf/openrouter/astra-defekt-b-seite.md` (0,28 US-$), `erkundung/steigung-fuenf/openrouter/sol-kandidaten.md` (0,08 US-$), je mit Lesenotiz daneben.
+- Fable: kein Φ; alle Rahmengrößen aus A- und B-Seite verschwinden bei Δ_A = Δ_B = 0, wo K₀ schon offen ist; Kandidat Netzkorang ν mit ℓ > m ⇒ ν ≥ 1. Astra: T₆ vermutlich aus Relationen der Produkte A_u B_u in Charakteristik 2, prüfbar über F₂. Sol: sechs Rahmenkandidaten, alle von der Basiswahl abhängig oder durch h beschränkt; Hopcroft–Kerr über F₂ nicht bestätigt.
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-netzkorang.md`: Netzkorang und Produktrelationen an HK, Sechserkernen und Kern 24.
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-lambda-rho3.md`: A₉ bei ρ = 3, minimale Λ-Relationen mit Nebenzielgraph K₄ oder K₅ ausschließen (statt (RE11)), vorher G §2 bei ρ = 3 prüfen.
+- Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage (die drei Antworten gehören zum vorigen Teil).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
