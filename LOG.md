@@ -5055,6 +5055,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundneunzigster Teil: Gegenlesung zur K₄-Außenform
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-gegenlesung-a9-se9.md` (ChatGPT, unverändert), Lesenotiz daneben: Reduktion von Claude Code trägt, die K₄-Außenform im Fall mit sechs Λ-, drei defekten und einer Ausnahmegeraden entfällt; vier weitere Außenformen unter der Zusatzbedingung verschiedener Zielparameter, K₃ mit drei Blättern bleibt offen.
 ## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundneunzigster Teil: Auftrag zu Parameterkollisionen
 
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
