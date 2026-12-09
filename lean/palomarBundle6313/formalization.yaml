@@ -38,8 +38,8 @@ project:
     (arXiv:2609.22054); both have slope 24/5. Hopcroft and Kerr's formula gives the upper
     bound 5m for m >= 3. Statement (A) is Yang's bound plus one for every m >= 12; for
     m = 5k + 2 and m = 5k + 3 it was registered before from the same repository
-    (PALOMAR-2026-11-30-000043, PALOMAR-2026-12-03-000060), and the residues 0, 1 and 4 modulo
-    5 are new here. Statement (B) raises the slope from 24/5 = 4.8 to 63/13 = 4.846..., a small
+    (PALOMAR-2026-11-30-000043, PALOMAR-2026-12-03-000060), and this entry adds the residues 0, 1
+    and 4 modulo 5. Statement (B) raises the slope from 24/5 = 4.8 to 63/13 = 4.846..., a small
     step of 3/65. As integer bounds, (A) is at least as strong as (B) for 12 <= m <= 31, and
     (B) is stronger at m = 32 and for every m >= 47. No new rank follows, and nothing new is
     claimed for m <= 11.
