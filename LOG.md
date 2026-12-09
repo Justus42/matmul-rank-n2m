@@ -4812,5 +4812,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Abgeholt und von der Bridge abgelegt: `erkundung/steigung-fuenf/claude/fable-gemeinsame-groesse.md` (~1,01 US-$), `erkundung/steigung-fuenf/openrouter/astra-defekt-b-seite.md` (0,28 US-$), `erkundung/steigung-fuenf/openrouter/sol-kandidaten.md` (0,08 US-$), je mit Lesenotiz daneben.
 - Fable: kein Φ; alle Rahmengrößen aus A- und B-Seite verschwinden bei Δ_A = Δ_B = 0, wo K₀ schon offen ist; Kandidat Netzkorang ν mit ℓ > m ⇒ ν ≥ 1. Astra: T₆ vermutlich aus Relationen der Produkte A_u B_u in Charakteristik 2, prüfbar über F₂. Sol: sechs Rahmenkandidaten, alle von der Basiswahl abhängig oder durch h beschränkt; Hopcroft–Kerr über F₂ nicht bestätigt.
 - Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-netzkorang.md`: Netzkorang und Produktrelationen an HK, Sechserkernen und Kern 24.
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-lambda-rho3.md`: A₉ bei ρ = 3, minimale Λ-Relationen mit Nebenzielgraph K₄ oder K₅ ausschließen (statt (RE11)), vorher G §2 bei ρ = 3 prüfen.
 - Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage (die drei Antworten gehören zum vorigen Teil).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
