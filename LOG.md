@@ -5293,3 +5293,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge `auftrag-opus-gegenlesung-a9-zwei-ausnahmen.md` und `auftrag-chatgpt-a9-eine-ausnahme.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertachtzehnter Teil: eine Ausnahmegerade, zwei Gegenlesungen bzw. Rechnungen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-eine-ausnahme.md` (ChatGPT, unverändert) mit Lesenotiz: gemeinsamer Defektwert für alle Tripel mit einer Ausnahmegeraden; kein Tripelausschluss.
+- Lesenotizen zu PR #883 (Opus-Gegenlesung zu zwei Ausnahmegeraden: trägt) und PR #884 (Rechnung zu leeren Defektgeraden: kein Zählwiderspruch für zwei Geraden). Skripte aus Sparsamkeit nicht neu ausgeführt.
+- Neuer Auftrag `auftrag-chatgpt-a9-ein-e-kopplung.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

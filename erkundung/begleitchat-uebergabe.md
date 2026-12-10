@@ -19,7 +19,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil. Auch tiefgestellte Ziffern zählen (also nicht „A₉“ im Titel).
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **dreihundertachtzehnte**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **dreihundertneunzehnte**.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
