@@ -4843,6 +4843,342 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundsechzigster Teil: Ende des Netzkorangs, Lambda-Satz gegengelesen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-netzkorang.md` (ChatGPT, unverändert), Lesenotiz und Prüfskript daneben: Gegenkern m = ℓ = 3 mit ν = 0, vom Chat über F₃ und F₄ nachgerechnet.
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-netzkorang-daten.md` zu PR #812: Muster ν = c + (ℓ − m) gebrochen, ν hängt von den C_t ab; exakte Kerne mit ℓ − m = 3 gebaut. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-lambda-rho3.md` zu PR #810: alle sechs Punkte tragen; bei ρ = 3 bleibt mit t = 1 nur (7,1,2). Skripte vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundsechzigster Teil: Zweitmeinung zur Steigung, nächster Fall bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-fuenf/begleitdatei-konik-rahmen.md` um §9 ergänzt (h statt b₂, Grenzen der Rahmengrößen, Erklärung von T₆, Scheitern des Netzkorangs, Kerne mit größerem Überschuss, Sols Liste); (B2) als gegengelesen vermerkt.
+- Neue Aufträge an ChatGPT: `erkundung/steigung-fuenf/auftrag-chatgpt-zweitmeinung-steigung.md` (Ablage des Netzkorangs, verbleibende Ansätze) und `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-sieben-eins-zwei.md` (A₉, ρ = 3, Fall mit sieben Λ-Geraden, einer defekten und zwei Ausnahmegeraden).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebzigster Teil: Ablage des Netzkorangs, Literatur zu Spektralklassen, zwei Ausnahmegeraden bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-zweitmeinung-steigung.md` (ChatGPT, unverändert), Lesenotiz daneben: Netzkorang ablegen, aktive Suche nach Φ beenden, Werkzeuge behalten; Wiedereinstieg nur über ein Inzidenzlemma für (L_u).
+- Neuer Versuch `versuche/V-N1-netzkorang.md` (Ablagetext von ChatGPT übernommen; Vorgehen wie bei V-C4).
+- Neue Datei `erkundung/literatur/deep-research-korang-zwei.md` (Deep Research, unverändert), Notiz daneben: kein Satz zu Rangkosten je projiziertem Korang; Sättigung allein schließt Korang ≥ 2 nicht aus.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-sieben-eins-zwei.md` (ChatGPT, unverändert), Lesenotiz daneben: Fall mit sieben Λ-, einer defekten und zwei Ausnahmegeraden durch Außenkapazität ausgeschlossen; allgemein r ≤ 5 bei zwei Ausnahmegeraden.
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-sieben-eins-zwei.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundsiebzigster Teil: zwei und drei defekte Geraden bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-sieben-zwei-defekte.md`: bei ρ = 3 die Fälle mit sieben Λ-Geraden und mindestens zwei defekten Geraden.
+- `erkundung/literatur/deep-research-korang-zwei-notiz.md`: Werkzeug nach Angabe von Justus ChatGPT Deep Research (Gemini war fehlerhaft).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundsiebzigster Teil: drei defekte Geraden, Gegenlesung der Ausnahmegeraden, Forschungsstränge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-sieben-zwei-defekte.md` (ChatGPT, unverändert), Lesenotiz daneben: Fall mit drei defekten Geraden auf den Typ SD6 reduziert, leere defekte Geraden ausgeschlossen; fehlender Satz zur gleichzeitigen Kompensation. Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-sieben-zwei-defekte.md`.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-sieben-eins-zwei.md` zu PR #817: Kostenrechnung SZ5 bis SZ8 trägt.
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-forschungsstraenge.md` (ChatGPT, mit Kopfzeile), Notiz daneben.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundsiebzigster Teil: Inzidenzdaten für die lokale Identität
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-hk-inzidenzen.md`: Inzidenzen der Rang-eins-Terme mit den Kernräumen beider Seiten, Doppeletikett, Diagonalform und (L_u) an allen vorhandenen Verfahren mit Δ_A = 0, Gegenproben mit Δ_A > 0.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundsiebzigster Teil: Inzidenzdaten und Gegenlesung der Reduktion auf SD6
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-hk-inzidenzen.md` zu PR #821: I_M = I_A ∩ I_B an allen Daten, sechs Terme je Kernindex, Zählung Σ |I_M| ≥ 6ℓ; K₀ bei Δ_A = 0 gleichwertig mit Mittelwert von |I_M| höchstens 3/2. Berichtigung: n_u ≥ 6 gilt ohne Annahme (I). Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-sieben-zwei-defekte.md` zu PR #820: Reduktion auf SD6 trägt. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundsiebzigster Teil: Aufträge zum Inzidenzlemma und zum System SD6
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/steigung-fuenf/auftrag-chatgpt-inzidenzlemma.md`: (L_u), (I) und |I_M| ≤ 2 herleiten, Prüfstein 24m/5; dann der Mittelwert 3/2.
+- Neuer Auftrag an Claude Code `erkundung/char2-allgemein/claude/auftrag-claudecode-a9-sd6-system.md`: endliches System zum kleinsten Kostentyp von SD6 aufstellen und entscheiden.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundsiebzigster Teil: Inzidenzlemma
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-inzidenzlemma.md` (ChatGPT, unverändert), Lesenotiz daneben: (L_u) und Σ |I_M| ≥ 6ℓ tragen ohne Zusatzannahme; die termweisen Annahmen (I) und (II) sind auch doppelt exakt falsch (Basiswechsel zweier Terme mit gleichem A-Faktor in zwei HK3-Kopien); fehlender Satz (N) über eine bestmögliche Darstellung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundsiebzigster Teil: der Typ SD6
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-claudecode-a9-sd6-system.md` zu PR #825: Typ SD6 durch eine kurze Reduktion (zwei Sonderblöcke, RE8) für jede Realisierung leer; Gröbner-Basen über GF(2) für Teilsysteme. Skript vom Chat mit SymPy 1.14.0 neu ausgeführt, Rohausgabe gleich.
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-a9-sd6.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundsiebzigster Teil: Gruppenkosten
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-gruppenkosten.md`: Rang-eins-Terme nach A-Faktor gruppieren, kleinste Inzidenzsumme je Gruppe über alle Basen, Vergleich mit dem Mittelwert 3/2 und der Schranke 6ℓ, Gegenproben.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundsiebzigster Teil: Gegenlesung zum Typ SD6
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-gegenlesung-a9-sd6.md` (ChatGPT, unverändert), Lesenotiz daneben: Die Reduktion von Claude Code trägt in allen fünf Punkten; der Fall mit sieben Λ- und drei defekten Geraden entfällt bei ρ = 3 unter den übernommenen Eingängen; für sieben Λ-, zwei defekte und eine Ausnahmegerade fehlt die Reduktion auf zwei Fernvektoren.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtzigster Teil: zwei defekte und eine Ausnahmegerade
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-zwei-defekte-eine-ausnahme.md`: bei ρ = 3 den letzten Fall mit sieben Λ-Geraden (zwei defekte, eine Ausnahmegerade) auf SD6/SD7 reduzieren; Reichweite für r ≤ 6.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundachtzigster Teil: der Fall u_Ω ≤ 6 bei A₉
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Notiz `erkundung/char2-allgemein/claude/notiz-a9-uomega-kleiner-sieben.md`: u_Ω ≤ 6 fällt über das Spektralbudget (Σε_β = 3u_Ω − 20 ≥ 0); Quelle ist Fables einzeiliger Übertrag in `claude/fable-gegenlesung-a10.md`. Für die Wegdatei fehlt die ausgeschriebene Fassung für m = 9 mit Gegenlesung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundachtzigster Teil: zwei defekte und eine Ausnahmegerade, Gruppenkosten
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-zwei-defekte-eine-ausnahme.md` (ChatGPT, unverändert), Lesenotiz daneben: der letzte Fall mit sieben Λ-Geraden bei ρ = 3 schließt (Außenbudget der Ausnahmegeraden erzwingt K₄ mit Blattkante; Doppelpaare führen auf zu kurze Paarrelationen oder gleiche Normalen). Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-zwei-defekte-eine-ausnahme.md`.
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-gruppenkosten.md` zu PR #831: vorhandene Darstellung schon kleinste, Inzidenzsumme genau 6ℓ; die Route zu K₀ ist damit an den Daten zirkulär. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundachtzigster Teil: Bestandsaufnahme der Werkzeuge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Zwei gleichlautende Aufträge zur Bestandsaufnahme der Werkzeuge für die offenen Teilprobleme bei m = 9 bis 11 und K₀: an Claude Code `erkundung/auftrag-bestandsaufnahme-werkzeuge-claudecode.md` (ganzes Repo, höchstens zwanzig Kandidaten) und an ChatGPT `erkundung/auftrag-bestandsaufnahme-werkzeuge-chatgpt.md` (über die Wegweiser, höchstens fünfzehn Kandidaten). Vergleich der Funde danach.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundachtzigster Teil: erster offener Pakettyp der Lokalisierung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/steigung-fuenf/auftrag-claudecode-lr-fuenf-zwei.md`: Pakettyp mit fünf Termen und zwei Relationen fassen, über kleinen Körpern durchsuchen, Lagrange-Beispiel gegen die Rahmenbedingungen prüfen, Verbindung zur Paarzerlegung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundachtzigster Teil: Bestandsaufnahmen und der Fall r = 7
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/bestandsaufnahme-werkzeuge-chatgpt.md` (ChatGPT, unverändert) und Lesenotiz `erkundung/pruefung-bestandsaufnahmen-werkzeuge.md` zu beiden Bestandsaufnahmen (mit PR #835): Claude Code findet mehr und als einziges einen Kandidaten für A₉ bei r ≤ 6 (Restvektor-Schema der Mischrelation an der Paarauswertung).
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-zwei-defekte-eine-ausnahme.md` zu PR #836: Ausschluss trägt; bei ρ = 3 sind damit alle Tripel mit sieben Λ-Geraden ausgeschlossen. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundachtzigster Teil: höchstens sechs Λ-Geraden
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-r-hoechstens-sechs.md`: Grundlagen und Einheitsrelationen bei ρ = 3 und r ≤ 6 (Fallliste nach t und e), dann das Restvektor-Schema der Mischrelation an der Paarauswertung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundachtzigster Teil: Relationsraum bei kleinem r, Pakettyp der Lokalisierung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-r-hoechstens-sechs.md` (ChatGPT, unverändert), Lesenotiz daneben: Unabhängigkeit der Λ-Paarzeilen für jedes r; äußerer Quotient und Trägerkriterien; jede Relation hat mindestens fünf aktive Geraden; Defekt-Einheitsrelation bei r ≤ 3 ausgeschlossen, bei r = 4 bis 6 nicht erzwungen; fehlender Satz für den kleinsten Fall mit sechs Λ-Geraden.
+- Neue Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-lr-fuenf-zwei.md` zu PR #839: Gegenbeispiele auf Paketebene über GF(3) bis GF(5), Einbettung offen; der Typ tritt bei Δ_B = 0 nicht auf. Skript vom Chat neu ausgeführt (ohne GF(5)), Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundachtzigster Teil: Gegenlesung der Grundlagen bei kleinem r, kleinster Fall mit Ausnahmegerade
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Opus `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-r-hoechstens-sechs.md` (RS1 bis RS7, Fallliste).
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-sechs-drei-eins.md`: bei ρ = 3 der Fall mit sechs Λ-, drei defekten und einer Ausnahmegeraden über Außenbudget und Restkoordinate; danach der Fall mit vier defekten Geraden.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundachtzigster Teil: sechs Λ-, drei defekte und eine Ausnahmegerade; Gegenlesung der Grundlagen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-sechs-drei-eins.md` (ChatGPT, unverändert), Lesenotiz daneben: Außenbudget gibt sechs Graphformen, Restkoordinate lokal auf der Ausnahmegeraden mit drei Typen, gemeinsamer Schnittparameter im Nichteinheitsfall; kein Ausschluss, kleinster offener Teilfall mit leeren defekten Geraden in der K₄-Form.
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-opus-gegenlesung-a9-r-hoechstens-sechs.md` zu PR #842: RS1 bis RS7 tragen. Skript vom Chat neu ausgeführt, Rohausgabe gleich.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunzigster Teil: System SE9, Übergabe ergänzt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag an Claude Code `erkundung/char2-allgemein/claude/auftrag-claudecode-a9-se9-system.md`: endliches System im kleinsten Teilfall mit sechs Λ-, drei leeren defekten und einer Ausnahmegeraden aufstellen und entscheiden, zuerst nach einem kurzen Argument suchen.
+- `erkundung/begleitchat-uebergabe.md`: Stand bei A₉ (ρ = 3) und Steigung 5 auf 15 Uhr ergänzt; Leitlinie zu übertragbaren Strukturlemmata nach Absprache mit Justus aufgenommen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihunderteinundneunzigster Teil: die K₄-Außenform
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Lesenotiz `erkundung/char2-allgemein/claude/pruefung-claudecode-a9-se9-system.md` zu PR #845: im Fall mit sechs Λ-, drei defekten und einer Ausnahmegeraden ist die K₄-Außenform leer, ohne Einheitsrelation (lokale Starrheit an den Knoten, Graphenlemma, Zählung gegen dim R = 3). Skript vom Chat neu ausgeführt; Zahlen gleich, nur Reihenfolge einiger Beispiel-Tupel anders.
+- Neuer Auftrag an ChatGPT `erkundung/char2-allgemein/claude/auftrag-chatgpt-gegenlesung-a9-se9.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertzweiundneunzigster Teil: Gegenlesung zur K₄-Außenform
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-gegenlesung-a9-se9.md` (ChatGPT, unverändert), Lesenotiz daneben: Reduktion von Claude Code trägt, die K₄-Außenform im Fall mit sechs Λ-, drei defekten und einer Ausnahmegeraden entfällt; vier weitere Außenformen unter der Zusatzbedingung verschiedener Zielparameter, K₃ mit drei Blättern bleibt offen.
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertdreiundneunzigster Teil: Auftrag zu Parameterkollisionen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-tau-kollisionen.md`: ein Ziel, ob die Kollisionstypen der Zielparameter in vier Außenformen des Falls mit sechs Λ-, drei defekten und einer Ausnahmegeraden mit den vollen Eingängen verträglich sind.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertvierundneunzigster Teil: Auftrag zur Profilaufzählung bei zehn und elf
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/auftrag-chatgpt-a10-a11-profile.md`: ein Ziel, die Spektralprofil-Aufzählung mit Eigenwertbudget und Produktrang von A₉ auf A₁₀ und A₁₁ in Charakteristik 2 zu übertragen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertfünfundneunzigster Teil: Parameterkollisionen, Profile bei zehn und elf, Merkposten Diagonale
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `chatgpt-a9-tau-kollisionen.md` und `chatgpt-a10-a11-profile.md` (ChatGPT, unverändert), je mit Lesenotiz. Erste: neuer Korangfilter an der Ausnahmegeraden, Vollkollisionen der beiden K₄−e-Formen entfallen, keine Form vollständig entschieden. Zweite: Filter übertragen, Programm neu ausgeführt, gleiche Zahlen; Filter P streicht ohne Blockkopplung nichts.
+- Neue Datei `erkundung/radar/vorgemerkt-diagonale-n2n.md` (Merkposten nach einer Antwort von ChatGPT an Justus), Verweis in `erkundung/begleitchat-uebergabe.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsechsundneunzigster Teil: Gegenlesung des Korangfilters und Restmuster
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-tau-kollisionen.md` (Opus in Claude Code, Gegenlesung des Korangfilters an der Ausnahmegeraden und der Folgerungen) und `auftrag-chatgpt-a9-k2-restmuster.md` (ChatGPT, Restmuster der zweiknotigen Außenform; jeder Schritt mit dem Korangfilter markiert). Beide laufen parallel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertsiebenundneunzigster Teil: Restmuster und Gegenlesung des Korangfilters
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-k2-restmuster.md` (ChatGPT, unverändert) mit Lesenotiz: die Restmuster der zweiknotigen Außenform und das skalare Restmuster einer Dreiecksform entfallen über eine Kontraktion des Kernvektors, bedingt auf die Markierungslage aus dem Korangfilter.
+- Lesenotiz zur Opus-Gegenlesung des Korangfilters (PR #852): alle Kontrollpunkte tragen; Skript neu ausgeführt, Ausgabe gleich.
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertachtundneunzigster Teil: Kreuzweise Gegenlesungen zu den Restmustern
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-k2-restmuster.md` (Opus in Claude Code liest den Ausschluss der Restmuster gegen) und `auftrag-chatgpt-gegenlesung-a9-tk5-strich.md` (ChatGPT liest die Schärfung aus der Opus-Gegenlesung gegen, mit kurzer Reichweitenliste für Teilkollisionen). Beide laufen parallel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, zweihundertneunundneunzigster Teil: Gegenlesung der Schärfung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-gegenlesung-a9-tk5-strich.md` (ChatGPT, unverändert) mit Lesenotiz: die Schärfung aus der Opus-Gegenlesung trägt, ein Teil mit Reichweitenpräzisierung; kein Widerspruch zur Kapazitätsschranke im Restmusterbericht; vier bedingte Anschlussklassen für Teilkollisionen.
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertster Teil: Gegenlesung der Restmuster, Auftrag zu Teilkollisionen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz zur Opus-Gegenlesung des Restmusterberichts (PR #856): alle Kontrollpunkte tragen mit kleinen Präzisierungen; beide Skripte neu ausgeführt, Ausgabe gleich.
+- Neue Datei `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-teilkollisionen.md`: ein Ziel, für welche Teilkollisionen der Korangfilter zwei eigene Parameter der Ausnahmegeraden erzwingt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihunderterster Teil: Häufigkeitsschwellen bei Teilkollisionen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-teilkollisionen.md` (ChatGPT, unverändert) mit Lesenotiz: Zählformel für drei Außenformen, Zeilenraumfilter an vier Zentren, Filter für den Fall mit einer eigenen Markierung der Ausnahmegeraden; in einer Form erzwingen alle Verteilungen zwei eigene Parameter.
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiter Teil: Gegenlesung der Häufigkeitsschwellen, Kontraktionsweg in einer Außenform
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-teilkollisionen.md` (Opus in Claude Code liest Zählformel, Zeilenraumfilter und Einmarkierungsfilter gegen) und `auftrag-chatgpt-a9-k4e-blatt-c.md` (ChatGPT wendet den Kontraktionsweg auf die vier Typen der Außenform mit Blatt am Grad-2-Knoten an). Beide laufen parallel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertdritter Teil: Markierungshindernis in einer Außenform
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-k4e-blatt-c.md` (ChatGPT, unverändert) mit Lesenotiz: ein Markierungshindernis an skalaren Außenzentren schließt die Außenform mit Blatt am Grad-2-Knoten vor jeder Kontraktion aus, bedingt auf den Zeilenraumfilter; das Hindernis selbst ist formunabhängig.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierter Teil: Gegenlesung der Häufigkeitsschwellen, Aufträge zum Markierungshindernis
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz zur Opus-Gegenlesung der Häufigkeitsschwellen (PR #861): alle Kontrollpunkte tragen, zwei mit Präzisierung bzw. Ergänzung; Skripte neu ausgeführt, Ausgaben gleich.
+- Neue Dateien unter `erkundung/char2-allgemein/claude/`: `auftrag-opus-gegenlesung-a9-k4e-blatt-c.md` (Opus liest das Markierungshindernis gegen) und `auftrag-chatgpt-a9-bc1-drei-formen.md` (ChatGPT wendet es auf die übrigen drei Außenformen an). Beide laufen parallel.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfter Teil: Markierungshindernis gegengelesen und in drei Außenformen angewandt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz zur Opus-Gegenlesung des Markierungshindernisses (PR #863): trägt ohne Korrektur; Skript neu ausgeführt, Ausgabe gleich.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-bc1-drei-formen.md` (ChatGPT, unverändert) mit Lesenotiz: in den übrigen drei Außenformen bleiben nur zwei benannte Paare eigener Parameter, je Form acht Zweier-Signaturen und die Einer-Signaturen; Häufigkeits- und Inzidenzschlüsse dort ausgeschöpft.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 09.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechster Teil: Übergabe auf den Abendstand
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/begleitchat-uebergabe.md`: Abschnitt zu A₉ um den Stand des Abends ergänzt (Werkzeuge, Ausschlüsse, offene Teile und offene Entscheidung im Fall mit sechs Λ-, drei defekten und einer Ausnahmegeraden; Profilaufzählung bei zehn und elf).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebter Teil: Kopplung über k für die eigenen Paare
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Aufträge `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-kopplung-k.md` und `auftrag-opus-gegenlesung-a9-bc1-drei-formen.md` nachträglich abgelegt.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-kopplung-k.md` (ChatGPT, unverändert) mit Lesenotiz: in drei Außenformen beide eigenen Paare über die Kopplung an dasselbe k entfallen, konditional auf neue Schritte; Büschelfilter ohne Ausnahmegerade.
+- Lesenotiz zur Opus-Gegenlesung von BM1–BM3 (PR #866): trägt, zwei Formkorrekturen; drei Skripte neu ausgeführt, Ausgaben gleich.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-kopplung-k.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
 
 ## 09.12.2026 · Außerhalb der Stufen: kürzerer Abstract mit ORCID, Merge von Pull Request 806, Läufe auf dem neuen Commit zur Einreichung (Einreichungschat, in Git und Actions nachgesehen)
 
@@ -4854,3 +5190,14 @@ Außerhalb der Stufen. Setzt keinen Status. Einreichen tut nur Justus; kein Agen
 - **Läufe auf `4578e6e`** (aus den Job-Logs): Bau 48240363778 (Job 148085641721) success, „commit: 4578e6e745795b91a966dd28535904c06cb8d12c“, „Build completed successfully (5581 jobs).“, „SORRY: 0“ zweimal, beide Sätze nur `propext`, `Classical.choice`, `Quot.sound`, „IMPORT-GUARD-RESULT|OK“, „PROBE15-RESULT|OK“. Zweitlauf 48240363759 (Job 148085642255) success, „CHECKED COMMIT: 4578e6e745795b91a966dd28535904c06cb8d12c“, „L4C-SUMMARY|checked=152|ok=152|failed=0“, „L4C-FRESH|MatMulRank.SolutionBundle6313|exit=0“. Comparator 48240363760 (Job 148085642446) success, „COMPARATOR-RESULT|bundle6313|runA|exit=0“, „…|runB|exit=0“, „…|con-ron|exit=0“, „…|control|exit=1 (expected non-zero)“, „COMPARATOR-SUMMARY|bundle6313|MatMulRank.ChallengeBundle6313|MatMulRank.SolutionBundle6313|OK“.
 - **Commit zur Einreichung:** `4578e6e745795b91a966dd28535904c06cb8d12c`, Projekt `lean`, Comparator-Konfiguration `lean/comparatorBundle6313.json`, Metadaten `lean/palomarBundle6313/formalization.yaml`. Spätere Commits auf `main` bis `e92480f` ändern keine Datei unter `lean/` oder `.github/` und keine `.lean`-Datei.
 - **Verbrauch:** keine Subagenten; drei Fremdmodell-Anfragen, zusammen etwa 0,54 US-$.
+
+
+## 10.12.2026 · Außerhalb der Stufen: Registrierung bei Palomar (Einreichungschat)
+
+Außerhalb der Stufen. Setzt keinen Status. Eingereicht und registriert hat Justus selbst; kein Agent hat das Formular aufgerufen.
+
+- **Einreichung** durch Justus am 09.12.2026 um 08:01:17 UTC: Repository `Justus42/matmul-rank-n2m`, Commit `4578e6e745795b91a966dd28535904c06cb8d12c`, Projekt `lean`, Comparator-Konfiguration `lean/comparatorBundle6313.json`, Metadaten `lean/palomarBundle6313/formalization.yaml`. Palomars Verifikationslauf 48257007320, „Verification success“ um 08:10:46 UTC; Prüfung der Darstellbarkeit der Challenge bestanden um 14:11:40 UTC.
+- **Automatisches Review** von Palomar (`codex:gpt-6.2-sol`, 09.12.2026, 14:17:07 UTC): „No problems were identified.“ Die redaktionelle Zusammenfassung nennt keinen blockierenden Punkt.
+- **Registrierung** durch Justus: Eintrag **PALOMAR-2026-12-10-000009**, Version 1, https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000009&version=1 („Statement dependencies: Mathlib only“). Quelle: Bildschirmfotos von Justus im Einreichungschat, 09. und 10.12.2026.
+- Nachgetragen mit diesem Pull Request: README (Ergebnistabelle, Abschnitt zu den Lean-Sätzen), `ergebnisse/schranken-32m.md` und `STATUS.md` (Zeilen B-040 bis B-042, Punkt 46) nennen den Eintrag.
+- **Verbrauch:** keine Subagenten, keine Fremdmodell-Anfragen.
