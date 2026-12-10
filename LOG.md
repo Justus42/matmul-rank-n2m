@@ -5526,3 +5526,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/neon-gegenlesung-a9-basis-j.md` (Gemini 4 Neon in der App, unverändert); Nachtrag in `pruefung-chatgpt-a9-basis-j.md`: trägt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Neon in der App).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierundvierzigster Teil: Kernsatz A an der Instanz VQ3
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien `erkundung/char2-allgemein/claude/codex-astra-a9-kernsatz-vq3.md` und Skriptordner `codex-astra-a9-kernsatz-vq3/` (GPT 6.2 Astra in Codex, von Codex per Pull Request abgelegt) mit Lesenotiz: Kernsatz A an VQ3 nicht entschieden; ausgeschlossen ist eine offene Teilmenge einer Karte (symbolisch) sowie alles über GF(2), GF(4), GF(8) (Instanztests). In der GF(16)-Stichprobe scheitern alle Kandidaten schon an der Gleichheit der vier Pfadräume. Die Endkörpersuche ist im Begleitchat mit gleichen Zählungen nachgelaufen.
+- Verbrauch: keine Subagenten; eine Codex-Sitzung (Astra, Abo), keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
