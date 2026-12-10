@@ -5460,3 +5460,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-chatgpt-a9-uomega-budget.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechsunddreißigster Teil: Fable-Gegenlesung der Brücke
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/fable-gegenlesung-a9-lean-bruecke.md` (Claude Fable, unverändert, über die Bridge abgelegt) mit Lesenotiz `pruefung-fable-gegenlesung-a9-lean-bruecke.md`: Die drei gegengelesenen Stellen tragen, gegeben ihre Eingänge; die Hypothesen von `split_operators` sind gegen den Satzkopf abgeglichen, bedingt auf die Zahlen aus §2.1. Offen bleiben §2.2 (ii) (`witness_kernel_diag`, f = λ n^[2]) und der Ausschluss u_Ω ≤ 6.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Fable-Batch, von Justus freigegeben, rund 1,08 US-$ nach Schätzung der Bridge).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
