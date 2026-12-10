@@ -5577,3 +5577,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/ideensammlung.md`: Ansätze aus dem Starrheitssatz (mit ChatGPTs Einschätzung zur Übertragung), der Fable-Strategieanalyse und der Gemini-Literatursuche, für A₁₀, A₁₁, die Steigung fünf und die A₉-Reste. Wird ergänzt, nicht umgeschrieben.
 - Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfzigster Teil: Gegenlesungen zum Starrheitssatz
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien `erkundung/char2-allgemein/claude/neon-gegenlesung-a9-starrheitssatz.md` (Gemini 4 Neon in der App, unverändert) und `fable-gegenlesung-a9-starrheitssatz.md` (Claude Fable, über die Bridge abgelegt); Nachtrag in `pruefung-chatgpt-a9-globaler-starrheitssatz.md`: G2 und G4 tragen (Neon); §4 trägt mit sechs kleinen Ergänzungen der Ausschrift, DA3 entbehrlich (Fable). Offen: Gegenlesung von G3, G5, G6, G7 durch ein Nicht-Claude-Modell.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch, von Justus freigegeben, rund 0,92 US-$), dazu Neon in der App.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

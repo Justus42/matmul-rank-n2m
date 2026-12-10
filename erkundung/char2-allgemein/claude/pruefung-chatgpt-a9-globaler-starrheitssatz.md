@@ -27,3 +27,22 @@ Lesenotiz des Begleitchats, keine Prüfung nach Abschnitt 5. Gelesen: der Berich
 - §4 (Doppel-Ausnahme, Geometrie der drei äußeren Blöcke, (G8), Fallunterscheidung, Bézout mit Vielfachheiten an den Achsenpunkten) habe ich nicht nachgerechnet. Er ist der längste und fehleranfälligste Teil.
 - Alles steht unter dem Rahmen der Brücke, dem Spektralbudget und dem Markierungsausschluss (DQ §2) sowie unter DQ (C8)–(C10) für die Dichotomie regulär/Ausnahme.
 - Nötig sind zwei unabhängige Gegenlesungen durch Nicht-OpenAI-Modelle: §§1–3 mit Schwerpunkt G2, G4, G7; dann §4 getrennt.
+
+## Nachtrag: Gegenlesungen durch Neon und Fable
+
+**übernommen (Quelle)** —
+- `neon-gegenlesung-a9-starrheitssatz.md` (Gemini 4 Neon): G2 und G4 tragen, beide ausführlich ausgeschrieben.
+- `fable-gegenlesung-a9-starrheitssatz.md` (Claude Fable, Batch `claude:msgbatch_01Hx6RrpfeetnekS1tUZsZoJ`, rund 0,92 US-$): In §4 ist keine Lücke. Jeder Schritt trägt, an sechs Stellen mit kleinen Ergänzungen der Ausschrift: Spann der Markierungen in 4.1c, E_i nicht die Ferngerade in 4.1e, Fall „H durch Q“ und Körpererweiterung in 4.1g, „Koordinatenpunkte“ statt „Achsen“ in 4.2b, direkte Ausschrift der Vielfachheit ≥ 2 in 4.2d. DA3 ist entbehrlich, auch ohne G3 (über die direkte Summe der g_i). §4 braucht aus §§1–3 nur e = 2 (G6) und ρ = 3 (G7, nur in 4.1e).
+
+**hergeleitet (Prosa)** — Stand je Schritt:
+
+| Schritt | nachgerechnet im Begleitchat (Claude) | unabhängig gegengelesen |
+|---|---|---|
+| G1, G2 | ja | Neon (G2) |
+| G3 | Einer- und Zweierblöcke ja; Teil zu regulären Geraden nur gelesen | — |
+| G4 | ja | Neon |
+| G5, G6 | ja | — |
+| G7 | ja | — |
+| §4 | nein | Fable |
+
+**offen** — Für eine Gegenlesung außerhalb der Claude-Familie fehlen noch G3 (besonders der Teil zu regulären Geraden mit DQ (C8)–(C10)), G5, G6 und G7. Fable und der Begleitchat sind beide Claude-Modelle; nach den Regeln liest danach ein Nicht-Claude-Modell. Alles bleibt konditional auf Brücke, Spektralbudget und DQ §2 (D ≠ 0).
