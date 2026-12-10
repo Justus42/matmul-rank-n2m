@@ -1,0 +1,6 @@
+k=8  Streckung y->d*y: tangent to zero set (to first order)? True   (rank J_rest 13, augmented 13)
+k=8  Scherung y->y+e*(x+1): tangent to zero set (to first order)? True   (rank J_rest 13, augmented 13)
+k=8  Streckung y->d*y: tangent to zero set (to first order)? True   (rank J_rest 13, augmented 13)
+k=8  Scherung y->y+e*(x+1): tangent to zero set (to first order)? True   (rank J_rest 13, augmented 13)
+k=8  Streckung y->d*y: tangent to zero set (to first order)? True   (rank J_rest 13, augmented 13)
+k=8  Scherung y->y+e*(x+1): tangent to zero set (to first order)? True   (rank J_rest 13, augmented 13)

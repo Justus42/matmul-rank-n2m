@@ -1,0 +1,39 @@
+k=8  pts=[(214, 114), (62, 250), (183, 114), (60, 9), (236, 248), (166, 215), (231, 157)] n=(1,0,0)  t=[1, 1, 1, 1, 1, 1, 1, 1]
+    E-Schnitte affin True
+    Aussenpunkte x!=0, verschieden True
+    Inzidenzen exakt True
+    n_j(P)!=0 True
+    Normalen verschieden True
+    Normalen projektiv verschieden True
+    kubischer Rang (7, 7)
+    Y direkte Summe (Rang 9) True
+    Sum n_E g = 0, Sum t n_E g = 0 True
+    Sum K, Sum tK unabhaengig False
+    H1: Z=A(x)nu, Z'=B(x)nu, ... {'rein': True, 'nA': True, 'nB': True, 'e0A': False, 'nEA': False, 'nEB': True, 'unabh': False}
+    Jacobian: 27 Gleichungen, 29 Unbekannte, Rang 13, lokale Dimension (Tangentialraum) 16
+k=8  pts=[(214, 114), (62, 250), (183, 114), (60, 9), (236, 248), (166, 215), (231, 157)] n=(1,0,1)  t=[1, 1, 1, 1, 1, 1, 1, 1]
+    E-Schnitte affin True
+    Aussenpunkte x!=0, verschieden True
+    Inzidenzen exakt True
+    n_j(P)!=0 True
+    Normalen verschieden True
+    Normalen projektiv verschieden True
+    kubischer Rang (7, 7)
+    Y direkte Summe (Rang 9) True
+    Sum n_E g = 0, Sum t n_E g = 0 True
+    Sum K, Sum tK unabhaengig False
+    H1: Z=A(x)nu, Z'=B(x)nu, ... {'rein': True, 'nA': True, 'nB': True, 'e0A': True, 'nEA': False, 'nEB': True, 'unabh': False}
+    Jacobian: 27 Gleichungen, 29 Unbekannte, Rang 13, lokale Dimension (Tangentialraum) 16
+k=8  pts=[(214, 114), (62, 250), (183, 114), (60, 9), (236, 248), (166, 215), (231, 157)] n=(1,0,2)  t=[1, 1, 1, 1, 1, 1, 1, 1]
+    E-Schnitte affin True
+    Aussenpunkte x!=0, verschieden True
+    Inzidenzen exakt True
+    n_j(P)!=0 True
+    Normalen verschieden True
+    Normalen projektiv verschieden True
+    kubischer Rang (7, 7)
+    Y direkte Summe (Rang 9) True
+    Sum n_E g = 0, Sum t n_E g = 0 True
+    Sum K, Sum tK unabhaengig False
+    H1: Z=A(x)nu, Z'=B(x)nu, ... {'rein': True, 'nA': True, 'nB': True, 'e0A': True, 'nEA': False, 'nEB': True, 'unabh': False}
+    Jacobian: 27 Gleichungen, 29 Unbekannte, Rang 13, lokale Dimension (Tangentialraum) 16

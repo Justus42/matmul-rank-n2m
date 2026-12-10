@@ -1,0 +1,42 @@
+DEG n=(0,219)
+G0: 0 0 0 254 123 151 1 0 0
+G1: 179 84 220 98 137 176 0 28 1
+u : 179 84 220 180 108 198 173 28 1
+DEG n=(2,56)
+G0: 0 0 0 124 14 151 1 0 0
+G1: 213 107 119 163 124 252 0 135 1
+u : 213 107 119 235 220 23 206 135 1
+DEG n=(3,199)
+G0: 0 0 0 215 142 151 1 0 0
+G1: 237 51 48 100 219 95 0 205 1
+u : 237 51 48 234 96 14 107 205 1
+dimG1=0:0 dimU1=0:0
+dimG1=1:0 dimU1=1:32266025
+dimG1=2:32266025 dimU1=2:0
+dimG1=3:0 dimU1=3:0
+dimG1=4:0 dimU1=4:0
+dimG1=5:0 dimU1=5:0
+dimG1=6:0 dimU1=6:0
+dimG1=7:0 dimU1=7:0
+dimG1=8:0 dimU1=8:0
+dimG1=9:0 dimU1=9:0
+u zeros=0:31146669
+u zeros=1:1098837
+u zeros=2:14666
+u zeros=3:103
+u zeros=4:5500
+u zeros=5:250
+minor pattern 0: 0
+minor pattern 1: 0
+minor pattern 2: 0
+minor pattern 3: 0
+minor pattern 4: 0
+minor pattern 5: 0
+minor pattern 6: 0
+minor pattern 7: 32266025
+fail 0: 4143
+fail 1: 1
+fail 2: 0
+fail 3: 122868
+fail 4: 0
+sets 600 solutions 0 degenerate 127012
