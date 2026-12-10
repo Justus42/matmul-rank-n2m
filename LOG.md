@@ -5552,6 +5552,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebenundvierzigster Teil: Kerndossier, Aufträge für Fable und Gemini Deep Research
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-kerndossier.md` (ChatGPT, unverändert) mit Lesenotiz: Kernproblem in Standardmathematik, Tabelle der bisherigen Zugänge, Invarianten.
+- Neue Aufträge `auftrag-fable-a9-strategie.md` (Diagnose und drei bis vier Ansätze mit ersten Tests) und `auftrag-gemini-deepresearch-a9-kern.md` (verwandte Probleme in anderen Feldern; enthält Teil 1 des Dossiers).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
 ## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertachtundvierzigster Teil: globaler Starrheitssatz, Fable-Strategie, Gemini-Literatursuche
 
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
