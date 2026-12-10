@@ -16,3 +16,7 @@ ChatGPT zum Auftrag `auftrag-chatgpt-a9-mehrere-h.md`. Abgelegt unverändert (SH
 - Das ist ein einheitlicher Kandidat statt Klassenarbeit. Nächster Auftrag: Reichweite des Fano-Filters über alle Klassen von (5,4,1) und die übrigen Tripel mit e = 1 (`auftrag-chatgpt-a9-fano-reichweite.md`).
 
 **offen** — Gegenlesung von MH2 und MH3; MH4; Reichweite des Fano-Filters.
+
+## Nachtrag: Gegenlesung von MH2 und MH3 durch Gemini Neon
+
+**übernommen (Quelle)** — Von Justus übergeben. Beide tragen, auch ohne Perfektheit. Die Invertierbarkeit von D folgt über dem algebraischen Abschluss, und die F₂-Unabhängigkeit in der normierten Basis gibt die F-Unabhängigkeit. Der Fano-Schnitt in MH3 braucht n₃ nicht vorab als Fano-Punkt.
