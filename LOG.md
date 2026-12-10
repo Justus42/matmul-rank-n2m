@@ -5178,3 +5178,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-kopplung-k.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertachter Teil: Auftrag zu einem einzigen eigenen Parameter, Leseregel
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-einer-signaturen.md`: Kopplung über k für die Einer-Signaturen in drei Außenformen.
+- `auftrag-opus-gegenlesung-a9-kopplung-k.md`: Leseregel ergänzt (Regel 1 wie die Ausnahme für Prüfer, Regeln 3 und 4 gelten nicht).
+- `erkundung/begleitchat-uebergabe.md`: dieselbe Leseregel als Regel für Claude-Aufträge außerhalb der Stufen; Zähler des nächsten LOG-Teils berichtigt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
