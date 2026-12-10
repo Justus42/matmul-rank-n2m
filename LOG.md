@@ -5502,3 +5502,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `chatgpt-a9-restliste-kern.md` (ChatGPT, unverändert) mit Lesenotiz: Restliste in drei Gruppen; Kandidat für einen Kernsatz der größten Gruppe (Liftabbildung nicht null) mit Testinstanz VQ3.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Codex und ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinundvierzigster Teil: Aufträge zu Kernsatz A und zur Basis von J
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Aufträge `erkundung/char2-allgemein/claude/auftrag-astra-a9-kernsatz-vq3.md` (Astra in Codex, mit Rechnererlaubnis, Ablage per Pull Request) und `auftrag-chatgpt-a9-basis-j.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
