@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Übergabe des Begleitchats außerhalb der Stufen (Stand 09.12.2026, 01:00 Uhr)
+# Übergabe des Begleitchats außerhalb der Stufen (Stand 10.12.2026, 18:15 Uhr; älterer Teil vom 09.12.2026)
 
 Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. Sie fasst Rolle, Regeln, Stand und offene Punkte zusammen. Maßgeblich bleiben `PROTOKOLL.md`, `CLAUDE.md` und `LOG.md`.
 
@@ -48,6 +48,15 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
   - **Ausnahme Bridge (08.12.2026):** Eine Fortsetzung mit `continue_from` und der neutralen Bitte „Schreibe jetzt die Antwort auf den Auftrag … Beginne sofort mit dem Text.“ wurde nicht abgelehnt und lieferte die Antwort (~1,04 US-$, Eingabe samt Denkblock rund 194.000 Tokens). `ref` muss dabei die volle Commit-ID sein.
 - **Weitere Modelle über die Bridge:** `openai/gpt-6.2-sol` (ein Viertel des Astra-Preises), Kimi, DeepSeek. Astra-Läufe kosteten zuletzt rund 0,50 US-$.
 - **Gemini-App:** Prompts kurz halten, sonst bricht die Antwort ab; Formeln als Text verlangen. Die Begleitdatei anhängen.
+
+## Neuester Stand (10.12.2026, 18:15 Uhr) – zuerst lesen
+
+- **Kostenlage:** Claude-Wochenkapazität fast aufgebraucht, sparsam arbeiten. Hauptarbeit macht ChatGPT (ein Ziel je Auftrag, wenige Teilfragen, Abbruchregel). Enge Gegenlesungen über Gemini Neon in der App (ein, zwei Punkte). Fable-Batches über die Bridge (Denkstufe high, je Anfrage Freigabe von Justus); Console-Guthaben rund 130 US-$, verfällt in den nächsten Wochen. Astra über OpenRouter nur, wenn es hakt. Claude Code eher Sonnet oder Opus mit mittlerem Aufwand.
+- **A₉, Kette:** Wegdatei `claude/chatgpt-a9-wegdatei-rho3-v2.md`, Lean-Inventur `claude/chatgpt-lean-inventur.md`, Brücke `claude/chatgpt-a9-lean-bruecke.md` (je mit Lesenotiz). Lean führt bis zum Profil A₉; Ziel in Lean-Form ist NoCaseA (`rank_3_2_9_of_noCaseA`, nur im Erkundungsbereich). Die Brücke leitet den geometrischen Rahmen und die kubische Unisolvenz aus Lean-Satzköpfen her; die Defektgleichung ist eine lineare Identität für jedes u_Ω.
+- **A₉, bedingt ausgeschlossen:** (6,3,1); Gruppe e = 2 (DA); (6,4,0) außer VN6; aus (5,4,1) die Minimalklasse (EH), 2+1 (MH3), die Klassen mit b = 3, 4 (FR3).
+- **A₉, offen:** Ausschrift u_Ω ≤ 6 (Auftrag `claude/auftrag-chatgpt-a9-uomega-budget.md`, an ChatGPT im Chat der Brücke); dreizehn Tripel (VN6, sechs mit e = 1, sechs mit e = 0, RS7 bei r ≤ 3); Rest von MH4 (Blatt ist primaler Fano-Punkt); übrige (5,4,1)-Klassen; ungenutzte Lean-Sätze für Charakteristik 2 (`triangle_witness`, `omega_projection_bound`); Hypothesen von `split_operators` gegen den Satzkopf.
+- **Läuft:** Fable-Gegenlesung der Brücke, `claude:msgbatch_01DF8GnNKQs6k4ajG3a8189c` (Stand `3401f47`, abholbar bis 08.01.2027). Abholen mit `batch_job`, ablegen als `claude/fable-gegenlesung-a9-lean-bruecke.md` mit Lesenotiz. Fable-Kosten bisher rund 3,85 US-$ ohne diesen Batch.
+- **Backlog bei Justus:** Palomar-Einträge im ORCID-Profil von Hand nachtragen (Works → Add manually); Antwort auf Issue #896 (Kernsatz: „No human mathematician has been involved at any stage of the project.“).
 
 ## Ziele und Stand
 
