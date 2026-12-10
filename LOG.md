@@ -5378,3 +5378,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-chatgpt-a9-fano-reichweite.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebenundzwanzigster Teil: Reichweite des Fano-Filters, Auftrag zur Zwischenbilanz
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-fano-reichweite.md` (ChatGPT, unverändert) mit Lesenotiz: Defektvektor an jedem äußeren Zweierblock nicht null; fünf Budgetklassen entfallen.
+- Nachtrag zur Lesenotiz `pruefung-chatgpt-a9-mehrere-h.md`: Gemini Neon liest den Fano-Filter gegen (trägt).
+- Neuer Auftrag `auftrag-chatgpt-a9-wegdatei-rho3.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini-App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
