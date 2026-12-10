@@ -5350,3 +5350,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-chatgpt-a9-541-rest.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierundzwanzigster Teil: Außenklassen, Auftrag zum Löschsatz
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-541-rest.md` (ChatGPT, unverändert) mit Lesenotiz: zehn Außenklassen, eine Zielteilung unter Nichtentartung ausgeschlossen; Warnung vor Klassenarbeit.
+- Nachtrag zur Lesenotiz `pruefung-chatgpt-a9-eine-h-minimal.md`: Gemini Neon liest die kleinste Lage gegen (trägt).
+- Neuer Auftrag `auftrag-chatgpt-a9-loeschsatz.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini-App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

@@ -17,3 +17,7 @@ ChatGPT zum Auftrag `auftrag-chatgpt-a9-eine-h-minimal.md`. Abgelegt unveränder
 - Rechnung und Beweis haben sich hier gut ergänzt: Die Nullstelle in der Rechnung hat den Hebel gezeigt.
 
 **offen** — Gegenlesung von EH2 bis EH4 (Gemini Neon); die übrigen Außenlagen von (5,4,1) (Auftrag `auftrag-chatgpt-a9-541-rest.md`); weitere Tripel mit e = 1; Gruppe e = 0; VN6.
+
+## Nachtrag: Gegenlesung von EH2–EH4 durch Gemini Neon
+
+**übernommen (Quelle)** — Von Justus übergeben. Alle drei tragen, auch ohne Perfektheit. Präzisierung zu EH3: w = 0 folgt erst unter p, q ≠ 0; die Fälle p = 0 und q = 0 deckt EH4 ab. Die kleinste Lage von (5,4,1) ist damit von zwei Familien gelesen.
