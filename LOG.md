@@ -5394,5 +5394,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - Zwei Gegenlesungen durch Fable über die Bridge, einzeln von Justus freigegeben, abgelegt als `erkundung/char2-allgemein/claude/fable-gegenlesung-a9-dq.md` und `fable-gegenlesung-a9-se.md`, mit gemeinsamer Lesenotiz: beide Grundbausteine tragen; eine Zusatzannahme ist durch eine schwächere, herleitbare Aussage ersetzbar; Reichweitenlücke beim gemeinsamen Wert; schwächstes Glied ist die übernommene kubische Unisolvenz.
+- Neuer Auftrag `auftrag-chatgpt-a9-kettenpruefung.md`; dritte Fable-Anfrage zur A-Familie abgegeben (Batch, Ergebnis folgt).
 - Verbrauch: zwei Fremdmodell-Anfragen (Batch, Console-Guthaben, zusammen etwa 2,14 $ geschätzt); keine Subagenten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
