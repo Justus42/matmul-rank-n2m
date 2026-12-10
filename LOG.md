@@ -5221,3 +5221,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge `auftrag-opus-gegenlesung-a9-einer-signaturen.md` und `auftrag-chatgpt-a9-k3-drei-blaetter.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertzehnter Teil: Dreieck mit Blättern, Gegenlesung zu einem eigenen Parameter
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-k3-drei-blaetter.md` (ChatGPT, unverändert) mit Lesenotiz: letzte Außenform im Fall mit sechs Λ-, drei defekten und einer Ausnahmegeraden entfällt, konditional.
+- Lesenotiz zur Opus-Gegenlesung der Signaturen mit einem eigenen Parameter (PR #871): trägt; Skript neu ausgeführt, Ausgabe gleich.
+- Neue Aufträge `auftrag-opus-gegenlesung-a9-k3-drei-blaetter.md` und `auftrag-chatgpt-a9-sechs-vier-null.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
