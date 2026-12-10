@@ -30,3 +30,9 @@ Lesenotiz des Begleitchats, keine Prüfung nach Abschnitt 5. Gelesen: der Berich
 - Gegen den Satzkopf abzugleichen: die Konvention für den rechten Faktor in (14A) und die Gültigkeit der Brent-Identität „im bewegten Rahmen“ (Koordinatenwechsel mit P₀ = 1).
 - Damit ist der offene Punkt „Ausschluss u_Ω ≤ 6“ in Prosa bedingt erledigt. Mit D ≠ 0 bleibt der Zweig u_Ω = 7, dim D = 1, also der bisherige Spezialzweig (VN6, die Tripel mit e = 1 und e = 0, RS7, Rest von MH4, übrige (5,4,1)-Klassen).
 - Vorschlag: enge Gegenlesung durch Gemini Neon in der App, nur §1.1 und §1.5.
+
+## Nachtrag: Gegenlesung durch Gemini 4 Neon
+
+**übernommen (Quelle)** — `neon-gegenlesung-a9-uomega-budget.md`: §1.1 trägt, komponentenweise ausgeschrieben, ohne Annahme über die Charakteristik oder einen unendlichen Körper. §1.5 trägt unter der Voraussetzung, dass die Brent-Identität im verwendeten Rahmen gilt. Bei vertauschter Zeilenkonvention nimmt man (βχ; χ), und der Schluss bleibt gleich.
+
+**offen** — Neon hat den Bericht ohne Lean-Dateien gelesen. Damit hat Neon die Frage nach der Konvention des rechten Faktors nur bis auf Vertauschung der Zeilen erledigt; die Vertauschung schadet nicht. Offen bleibt, ob die Brent-Identität für den bewegten Algorithmus gilt (`Moves`, `lean/YangBounds/SlopeFrame.lean:49`). Offen bleiben auch die Eingänge der Brücke §2.1 und §2.2 (ii). Beides geht als Nachschlageauftrag an Codex: `auftrag-codex-a9-rahmen-lean.md`.

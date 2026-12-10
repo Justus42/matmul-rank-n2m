@@ -1,0 +1,14 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Gegenlesung von `chatgpt-a9-uomega-budget.md` §1.1 und §1.5 durch Gemini 4 Neon (Gemini-App)
+
+**übernommen (Quelle)** — Antwort von Gemini 4 Neon in der Gemini-App, 10.12.2026, von Justus in den Begleitchat kopiert; unverändert. Auftrag: der Prompt aus dem Begleitchat (nur §1.1 und §1.5, je „trägt“ oder konkrete Lücke). Angehängt war nur `chatgpt-a9-uomega-budget.md`.
+
+---
+
+1. §1.1: trägt. Schreibe F₂ = (F₂,₀, F₂,₁, F₂,₂) und G₂ = (G₂,₀, G₂,₁, G₂,₂) als homogene quadratische Formen in F[X₀, X₁, X₂]³ sowie ℓ = d₀X₀ + d₁X₁ + d₂X₂. Die Reduktion von X₁F₂ − X₀G₂ = ℓ(X₀², X₁², X₂²) modulo X₀ (mit bar(...) für die Reduktion in F[X₁, X₂]) ergibt komponentenweise:
+   1. Komponente: X₁ · bar(F₂,₀) = bar(ℓ) · 0 = 0. Da F[X₁, X₂] nullteilerfrei ist, folgt bar(F₂,₀) = 0.
+      2. Komponente: X₁ · bar(F₂,₁) = bar(ℓ) · X₁². Kürzen durch X₁ ergibt bar(F₂,₁) = bar(ℓ) · X₁.
+      3. Komponente: X₁ · bar(F₂,₂) = bar(ℓ) · X₂². Da X₁ und X₂² im faktoriellen Ring F[X₁, X₂] teilerfremd sind, teilt X₁ den Faktor bar(ℓ) = d₁X₁ + d₂X₂. Das erzwingt d₂ = 0, also bar(ℓ) = cX₁ mit c = d₁ ∈ F (einschließlich c = 0).
+Einsetzen von bar(ℓ) = cX₁ liefert bar(F₂,₀) = 0 = c · 0, bar(F₂,₁) = cX₁² und (nach Kürzen durch X₁ in der 3. Komponente) bar(F₂,₂) = cX₂², insgesamt also bar(F₂) = c · bar(R). Damit verschwinden alle drei Komponenten der homogenen quadratischen Form F₂ − cR modulo X₀, sodass X₀ jede Komponente teilt: F₂ − cR = X₀L₁ für eine homogene lineare Vektorform L₁. Da R im Auswertungskern liegt (insbesondere liegt X₀R im kubischen Kern und a₀ = 1) und a₀ = 1 gilt, liefert die Auswertung f = Auswertung(F₂) = Auswertung(F₂ − cR) = 1 · Auswertung(L₁) ∈ HP₁. Der Schritt benötigt weder char(F) ≠ 2 noch ein unendliches F.
+2. §1.5: trägt. Unter der Voraussetzung, dass die Brent-Identität für die Matrixmultiplikation (3×2 mal 2×9) im verwendeten Rahmen gilt, liefert Einsetzen von Y_χ = (χ; βχ) (2×9-Matrix mit χ ∈ H_β ⊂ W₀*) für jedes X ∈ F^(3×2) das Produkt X · Y_χ = (X · (1, β)^T) ⊗ χ ∈ F^(3×9) ≅ F³ ⊗ W₀*. Da nach Voraussetzung alle Summanden außerhalb von Y_β verschwinden (rechter Faktor χ(p_t + βq_t) = 0 für t ∉ Y_β), liegt X · Y_χ für jedes X und jedes χ im Span der m_β festen Ausgabematrizen {C_t : t ∈ Y_β} ⊂ F^(3×9). Weil der Spaltenvektor (1, β)^T in jeder Charakteristik ungleich (0, 0)^T ist, ist die Abbildung X ↦ X · (1, β)^T surjektiv von F^(3×2) auf F³. Beim Variieren von X ∈ F^(3×2) und χ ∈ H_β spannen die Produkte X · Y_χ daher den Unterraum F³ ⊗ H_β ⊆ span{C_t : t ∈ Y_β} der Dimension 3 · dim(H_β) = 3δ_β auf. Daraus folgt unmittelbar m_β ≥ dim(span{C_t : t ∈ Y_β}) ≥ 3δ_β. (Falls in der Zeilenkonvention q_t der ersten und p_t der zweiten Zeile entspräche, setzt man stattdessen Y_χ = (βχ; χ); dann bleibt (β, 1)^T ≠ (0, 0)^T und der Schluss unverändert.)

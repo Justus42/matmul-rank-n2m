@@ -5476,3 +5476,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-uomega-budget.md` (ChatGPT, unverändert) mit Lesenotiz `pruefung-chatgpt-a9-uomega-budget.md`: S^(1) = J aus der Diagonalrelation, u_Ω = 8 − dim D, Σ δ_β = 18 − u_Ω und m_β ≥ 3δ_β, also u_Ω ≥ 7 ohne den Markierungsausschluss; alles unter dem Rahmen der Brücke. Offen: Konvention des rechten Faktors in (14A) gegen den Satzkopf, Brücke §2.2 (ii).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertachtunddreißigster Teil: Neon-Gegenlesung zum Spektralbudget, Auftrag an Codex
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/neon-gegenlesung-a9-uomega-budget.md` (Gemini 4 Neon in der App, unverändert); Nachtrag in `pruefung-chatgpt-a9-uomega-budget.md`: §1.1 und §1.5 tragen, §1.5 unter der Voraussetzung der Brent-Identität im bewegten Rahmen.
+- Neuer Auftrag `auftrag-codex-a9-rahmen-lean.md` (Sol in Codex): Lean-Belege für die Eingänge der Brücke §2.1 und §2.2 (ii) sowie Konvention und Brent in (14A).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Neon in der App).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
