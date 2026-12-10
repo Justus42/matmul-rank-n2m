@@ -17,7 +17,7 @@ ChatGPT zum Auftrag `auftrag-chatgpt-a9-vn6.md`, von Justus übergeben. Abgelegt
 **hergeleitet (Prosa)** —
 - Ein Fortschritt in der Form, kein Ausschluss. VQ1 und VQ2 machen aus vier freien Kernen eine einzige Identität mit festen Skalaren. Damit wird D = ∅ zu einem endlichen System.
 - VQ1 und VQ2 lassen sich auf Zufallsdaten nachrechnen; das sollte vor jeder Suche geschehen.
-- Vorsicht bei Rechnungen über kleinen Körpern: Ein leerer Vorfilter über GF(2^k) schließt nichts aus, und eine Lösung des Vorfilters ist noch kein Gegenmodell. Eine Rechnung kann hier nur Hinweise oder Gegenbeispiele zu Teilschritten liefern. Gröbner auf dem vollen System ist nach  voraussichtlich zu groß.
+- Vorsicht bei Rechnungen über kleinen Körpern: Ein leerer Vorfilter über GF(2^k) schließt nichts aus, und eine Lösung des Vorfilters ist noch kein Gegenmodell. Eine Rechnung kann hier nur Hinweise oder Gegenbeispiele zu Teilschritten liefern. Gröbner auf dem vollen System ist nach `claudecode-a9-groebner.md` voraussichtlich zu groß.
 - Die Frage ist, ob D = ∅ überhaupt erreichbar ist oder ob schon die Geometrie (VQ2 mit kubischer Unisolvenz) es verbietet. ChatGPT findet dafür kein Argument. Der nächste Schritt ist darum Gegenlesung von VQ1 und VQ2 mit Nachrechnung und eine Schätzung, ob der Vorfilter rechenbar ist.
 
 **offen** — VN6 (D = ∅ und D ≠ ∅); Gegenlesung von VQ1–VQ3 durch Opus (Auftrag `auftrag-opus-gegenlesung-a9-vn6.md`).
