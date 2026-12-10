@@ -5425,3 +5425,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-chatgpt-a9-fe-rechtfertigung.md`.
 - Verbrauch: eine Fremdmodell-Anfrage (Batch, Console-Guthaben, etwa 0,75 $ geschätzt); keine Subagenten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiunddreißigster Teil: Rahmenannahme im Lean-Hauptbaum gefunden
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-fe-rechtfertigung.md` (ChatGPT, unverändert) mit Lesenotiz: geometrische Rechtfertigung der Faserbedingung über eine gemeinsame transzendente Scherung.
+- In der Lesenotiz: Nachweis der Fundstellen im Lean-Hauptbaum (Definition der Faserbedingung, Rahmensatz, bewegter Rahmen, Übertragung, Satz zur Defektzahl null). Die Annahme ist dort ohne Verlust herstellbar.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
