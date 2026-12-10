@@ -1,0 +1,29 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz zu `chatgpt-a9-globaler-starrheitssatz.md`
+
+Lesenotiz des Begleitchats, keine Prüfung nach Abschnitt 5. Gelesen: der Bericht ganz (ChatGPT, eigener Forschungsangriff ohne Auftrag, Stand `3488bd5`). §§1–3 habe ich Schritt für Schritt nachvollzogen, §4 nur gelesen. Kein Rechnerlauf.
+
+## Was der Bericht behauptet
+
+**übernommen (Quelle)** — Im Rahmen u_Ω = 7, D = Fk führt eine globale Rangrechnung zu einem singulären Block von T (G1, G2). Er liegt in K und auf genau zwei nichtdefekten Ausnahmegeraden (G3–G6). Dann gilt e = 2, ρ = 3 und rk T = 16 (G7). Diesen Doppel-Ausnahme-Fall schließt eine verkürzte Fassung von DA1–DA6, ohne DA3, mit einem Bézout-Schluss (§4). Ergebnis: ein **konditionaler Ausschluss des ganzen u_Ω = 7-Rahmens**. Die dreizehn offenen Tripel, die Gruppen A, B, C und die ρ ≤ 2-Kette würden damit entfallen.
+
+## Was ich nachgerechnet habe
+
+**hergeleitet (Prosa)** —
+- **G1:** In Charakteristik 2 ist l_L = λ_L(a⊗b + b⊗a)⊗ν_L. Das hat keine Diagonale; die Einträge außerhalb der Diagonale sind λ_L n_{L,k} n_{L,m}², neun verschiedene Kubikmonome (alle außer n₀n₁n₂). Mit der Unisolvenz spannen die zehn l_L den neundimensionalen Raum 𝒜. Trägt.
+- **G2:** E/V hat Dimension 27 − 17 = 10. Koordinaten sind die neun antisymmetrischen Differenzen und die Spur. [b_L⊗q_L] hat die Koordinaten λ_L mal alle zehn Kubikmonome; der Spuranteil ist Σ a_i b_i n_i² = n₀n₁n₂, die Identität habe ich früher per Programm bestätigt. Also bilden diese Klassen eine Basis. dim((A⊗Q) ∩ V) = 3 dim Q − 10 ≥ 9 erzwingt dim Q = 7. Die z_L sind über I_A ⊗ J unabhängig, also hat T auf dem zehndimensionalen Raum Z mit Bild 𝒜 einen Kern. Trägt.
+- **G3, Einerblöcke:** Bei T_P = 0 ist das charakteristische Polynom x² + N_P, mit doppelter Wurzel; die Begleitmatrix ist nicht skalar, also nicht diagonalisierbar. Trägt. **Zweierblöcke:** Eine gemeinsame invariante Gerade macht T_P dreieckig mit nichtnulligen Diagonaleinträgen (Einschränkung und Quotient bleiben diagonalisierbar). Trägt. Der Teil zu regulären Geraden stützt sich auf DQ; nur gelesen.
+- **G4:** d mit dT = 0 annulliert 𝒜, also d(u) = Σ c_ij u_ii,j. In Charakteristik 2 ist d(z_L) = λ_L(a_Lᵀ C n_L)². Liegt P nicht in K, muss C n_L ∈ F n_L für mindestens sechs Normalen gelten. Eine nichtskalare 3×3-Matrix trägt höchstens fünf, eine skalare C macht d zur Spur, die auf V verschwindet. Trägt.
+- **G5:** Der Kern der kubischen Auswertung ist genau {g R₀}, Dimension 30 − 27. Aus ℓF₂ = gR₀ folgt ℓ | g, weil ℓ nicht alle X_i² teilt. Trägt.
+- **G6:** Läge P auf höchstens einer Ausnahmegeraden, läge der Träger von f(z_s) auf der Geraden durch P und [a_E]; G5 gibt den Widerspruch. Drei Ausnahmen brauchen mindestens 3·8 − 3·2 = 18 > 17 Blockdimensionen. Trägt.
+- **G7:** C_i hat Dimension 1 + dim(𝒜 ∩ X_{E_i}) = 4. Die Deformation (a + tb)⊗(q + tp) = (I + tT + t²N)z gilt in Charakteristik 2. Kontraktion mit n_i gibt D_i C_i ⊆ R; aus den Dimensionen folgt Gleichheit. Also hat jede Paarrelation die Koordinaten E₁ und E₂ gleich null, der Kernvektor c ebenso, und z(c) ist proportional zu k_P. Trägt nach meinem Lesen.
+
+## Einordnung
+
+**hergeleitet (Prosa)** — §§1–3 halte ich nach eigener Rechnung für tragfähig. Der Kerngedanke ist elementar: In Charakteristik 2 hat der gemischte symmetrische Tensor keine Diagonale. Damit hängt l_L nur von n_L ab, und die Spur von b⊗q ist das fehlende Monom n₀n₁n₂. Denselben Gedanken hat Fable unabhängig in `fable-a9-strategie.md` (Ansatz 1, τ(n)) als ungenutzte Struktur benannt.
+
+**offen** —
+- §4 (Doppel-Ausnahme, Geometrie der drei äußeren Blöcke, (G8), Fallunterscheidung, Bézout mit Vielfachheiten an den Achsenpunkten) habe ich nicht nachgerechnet. Er ist der längste und fehleranfälligste Teil.
+- Alles steht unter dem Rahmen der Brücke, dem Spektralbudget und dem Markierungsausschluss (DQ §2) sowie unter DQ (C8)–(C10) für die Dichotomie regulär/Ausnahme.
+- Nötig sind zwei unabhängige Gegenlesungen durch Nicht-OpenAI-Modelle: §§1–3 mit Schwerpunkt G2, G4, G7; dann §4 getrennt.

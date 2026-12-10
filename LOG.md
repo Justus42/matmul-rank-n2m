@@ -5551,3 +5551,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-chatgpt-a9-kerndossier.md`: Kernproblem in Standardmathematik, Tabelle der gescheiterten Ansätze, Invarianten; Eingabe für einen Fable-Strategieauftrag und eine Literatursuche mit Gemini Deep Research.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertachtundvierzigster Teil: globaler Starrheitssatz, Fable-Strategie, Gemini-Literatursuche
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-globaler-starrheitssatz.md` (ChatGPT, eigener Forschungsangriff, unverändert) mit Lesenotiz: konditionaler Ausschluss des ganzen u_Ω = 7-Rahmens über einen singulären Block von T, e = 2, ρ = 3 und einen verkürzten Doppel-Ausnahme-Schluss. §§1–3 im Begleitchat nachvollzogen, §4 nicht; unabhängige Gegenlesungen nötig.
+- Neue Datei `fable-a9-strategie.md` (Claude Fable, über die Bridge abgelegt) und `erkundung/literatur/gemini-deepresearch-a9-kern.pdf` (Gemini Deep Research) mit gemeinsamer Lesenotiz `pruefung-fable-a9-strategie.md`; zwei Quellen der Literatursuche stichprobenhaft bestätigt.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch, von Justus freigegeben, rund 1,93 US-$), dazu ChatGPT und Gemini im Abo.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
