@@ -5468,3 +5468,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/fable-gegenlesung-a9-lean-bruecke.md` (Claude Fable, unverändert, über die Bridge abgelegt) mit Lesenotiz `pruefung-fable-gegenlesung-a9-lean-bruecke.md`: Die drei gegengelesenen Stellen tragen, gegeben ihre Eingänge; die Hypothesen von `split_operators` sind gegen den Satzkopf abgeglichen, bedingt auf die Zahlen aus §2.1. Offen bleiben §2.2 (ii) (`witness_kernel_diag`, f = λ n^[2]) und der Ausschluss u_Ω ≤ 6.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage (Fable-Batch, von Justus freigegeben, rund 1,08 US-$ nach Schätzung der Bridge).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebenunddreißigster Teil: Spektralbudget für allgemeines u_Ω
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-uomega-budget.md` (ChatGPT, unverändert) mit Lesenotiz `pruefung-chatgpt-a9-uomega-budget.md`: S^(1) = J aus der Diagonalrelation, u_Ω = 8 − dim D, Σ δ_β = 18 − u_Ω und m_β ≥ 3δ_β, also u_Ω ≥ 7 ohne den Markierungsausschluss; alles unter dem Rahmen der Brücke. Offen: Konvention des rechten Faktors in (14A) gegen den Satzkopf, Brücke §2.2 (ii).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
