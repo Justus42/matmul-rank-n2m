@@ -5257,3 +5257,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz zur Opus-Gegenlesung des Einstiegs ohne Ausnahmegerade (PR #876): trägt, eine Formulierungskorrektur; Grenze bei den Blockanteilen der übrigen Defektgeraden festgehalten. Skript neu ausgeführt, Ausgabe gleich bis auf die Laufzeit.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierzehnter Teil: doppelpunktfreier Rest, Landkarte
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-vn6.md` (ChatGPT, unverändert) mit Lesenotiz: geschlossene Transferformel und gemeinsame Normalenidentität für den Rest mit vier leeren Defektgeraden; kein Ausschluss, explizites notwendiges System.
+- Neue Aufträge `auftrag-opus-gegenlesung-a9-vn6.md` (Gegenlesung mit Nachrechnung und Machbarkeit) und `auftrag-chatgpt-a9-landkarte-r5.md` (Werkzeuge für die übrigen Tripel).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
