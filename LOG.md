@@ -5493,3 +5493,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-restliste-kern.md`: gemeinsame fehlende Aussage der A₉-Restliste finden und als Satz formulieren, als Vorbereitung eines engen Auftrags an Astra in Codex.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierzigster Teil: Lean-Belege für den Rahmen, Kern der Restliste
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/codex-a9-rahmen-lean.md` (GPT 6.2 Sol in Codex, unverändert) mit Lesenotiz: Eingänge der Brücke §2.1 und §2.2 (ii) mit Lean-Satzköpfen belegt, ebenso Konvention und Brent in (14A); ohne Lean-Beleg bleiben die Basis a_i h_l von J und die punktweise Normalenform, letztere als kurzer Prosaschritt aus den belegten Nullrelationen.
+- Neue Datei `chatgpt-a9-restliste-kern.md` (ChatGPT, unverändert) mit Lesenotiz: Restliste in drei Gruppen; Kandidat für einen Kernsatz der größten Gruppe (Liftabbildung nicht null) mit Testinstanz VQ3.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Codex und ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinundvierzigster Teil: Aufträge zu Kernsatz A und zur Basis von J
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Aufträge `erkundung/char2-allgemein/claude/auftrag-astra-a9-kernsatz-vq3.md` (Astra in Codex, mit Rechnererlaubnis, Ablage per Pull Request) und `auftrag-chatgpt-a9-basis-j.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
