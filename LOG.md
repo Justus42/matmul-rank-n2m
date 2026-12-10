@@ -5284,3 +5284,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-claudecode-a9-vq-zwei-defekte.md`: Kodimension und gezielte Suche für zwei leere Defektgeraden mit gemeinsamem Raum.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebzehnter Teil: zwei Ausnahmegeraden
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-zwei-ausnahmen.md` (ChatGPT, unverändert) mit Lesenotiz: alle Tripel mit zwei Ausnahmegeraden entfallen konditional, über eine gemischte Projektion, kubische Unisolvenz und den Schnittsatz für ebene Kurven.
+- Neue Aufträge `auftrag-opus-gegenlesung-a9-zwei-ausnahmen.md` und `auftrag-chatgpt-a9-eine-ausnahme.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
