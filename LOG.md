@@ -5609,3 +5609,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-wegdatei-starrheit.md` (ChatGPT, unverändert) mit Lesenotiz: Kette in 31 Schritten mit Belegstand; was entfällt; fünf Stellen, die noch außerhalb der Claude-Familie gegenzulesen sind. Eingabe für den Lean-Bauplan.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierundfünfzigster Teil: Neon zu DQ, Globale Operatorstarrheit II
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien `erkundung/char2-allgemein/claude/neon-gegenlesung-a9-dq.md` (Gemini 4 Neon in der App, unverändert: DQ §2 und (C8)–(C10) tragen) und `chatgpt-globale-operatorstarrheit.md` (ChatGPT, eigener Forschungsangriff, unverändert), gemeinsame Lesenotiz `pruefung-chatgpt-globale-operatorstarrheit.md`. Hervorgehoben: u_Ω ≥ 7 folgt direkt aus der Quotientenbasis (Q2), im Begleitchat nachgerechnet. Ideensammlung um Abschnitt 4 ergänzt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Neon und ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
