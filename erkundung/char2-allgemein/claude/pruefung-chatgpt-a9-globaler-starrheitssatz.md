@@ -46,3 +46,13 @@ Lesenotiz des Begleitchats, keine Prüfung nach Abschnitt 5. Gelesen: der Berich
 | §4 | nein | Fable |
 
 **offen** — Für eine Gegenlesung außerhalb der Claude-Familie fehlen noch G3 (besonders der Teil zu regulären Geraden mit DQ (C8)–(C10)), G5, G6 und G7. Fable und der Begleitchat sind beide Claude-Modelle; nach den Regeln liest danach ein Nicht-Claude-Modell. Alles bleibt konditional auf Brücke, Spektralbudget und DQ §2 (D ≠ 0).
+
+## Nachtrag zwei: Neon zu G3, G5, G6, G7
+
+**übernommen (Quelle)** — `neon-gegenlesung-a9-starrheitssatz-teil2.md` (Gemini 4 Neon, zwei getrennte Chats): G3 (Einer- und Zweierblöcke), G5, G6 und G7 tragen, jeweils ausgeschrieben. Zu G7 bestätigt Neon dim C_i = 4 über X_{E_i} = V_{E_i} und 𝒜 ∩ X_{E_i} = F(a⊗b + b⊗a) ⊗ B₀, die Gleichheit D_i C_i = R über F(t) und das Verschwinden an E₁ und E₂.
+
+**hergeleitet (Prosa)** — Damit ist jeder Schritt G1–G7 und §4 mindestens einmal außerhalb der Claude-Familie gegengelesen (G1 über G2 mit, §4 nur durch Fable), dazu G1–G7 im Begleitchat nachgerechnet. Nicht eigens gegengelesen ist der Teil von G3 zu regulären Geraden („ein singulärer Block liegt auf keinem Λ“). Er stützt sich auf DQ (C9)/(C10); denselben Spann der Markierungen hat Fable in 4.1c geprüft.
+
+**offen** —
+- Alles bleibt konditional auf die Eingänge: Rahmen der Brücke (Lean-belegt bis auf zwei gegengelesene Prosaschritte), Spektralbudget (Neon zu §1.1, §1.5), DQ §2 für D ≠ 0 und DQ (C8)–(C10) für die Dichotomie Λ/E. DQ wurde laut Lagebild von Claude Code gegengelesen (PR #544); eine Lesung außerhalb der Claude-Familie für DQ §2 und (C8)–(C10) ist nicht verzeichnet.
+- Keine Prüfung nach Abschnitt 5, kein Lean.

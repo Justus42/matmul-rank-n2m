@@ -5585,3 +5585,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Dateien `erkundung/char2-allgemein/claude/neon-gegenlesung-a9-starrheitssatz.md` (Gemini 4 Neon in der App, unverändert) und `fable-gegenlesung-a9-starrheitssatz.md` (Claude Fable, über die Bridge abgelegt); Nachtrag in `pruefung-chatgpt-a9-globaler-starrheitssatz.md`: G2 und G4 tragen (Neon); §4 trägt mit sechs kleinen Ergänzungen der Ausschrift, DA3 entbehrlich (Fable). Offen: Gegenlesung von G3, G5, G6, G7 durch ein Nicht-Claude-Modell.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch, von Justus freigegeben, rund 0,92 US-$), dazu Neon in der App.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinundfünfzigster Teil: Neon-Gegenlesung zu G3, G5, G6, G7
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/neon-gegenlesung-a9-starrheitssatz-teil2.md` (Gemini 4 Neon in der App, zwei Chats, unverändert); zweiter Nachtrag in `pruefung-chatgpt-a9-globaler-starrheitssatz.md`: G3, G5, G6, G7 tragen. Damit ist der Starrheitssatz Schritt für Schritt gegengelesen; offen bleiben die Eingänge, besonders DQ §2 und (C8)–(C10) außerhalb der Claude-Familie.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Neon in der App).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
