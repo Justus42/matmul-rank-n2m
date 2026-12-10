@@ -15,3 +15,9 @@ ChatGPT zum Auftrag `auftrag-chatgpt-a9-endpunkte.md`. Abgelegt unverändert (SH
 - Prüfstellen für die Gegenlesung: EP2 (Invertierbarkeit von T_out, Rang der neun Paarzeilen) und EP4 (Vektorgleichung am X, konstanter Anteil bei Fernschnitt).
 
 **offen** — EP5 (Auftrag `auftrag-chatgpt-a9-ep5.md`); Gegenlesung von EP2 und EP4.
+
+## Nachtrag: Gegenlesung von EP2 und EP4 durch Gemini Neon
+
+**übernommen (Quelle)** — Von Justus übergeben. Beide tragen.
+- **EP2:** T_out ist skalar je Block und invertierbar; daraus R_Δ = R, Dimension drei.
+- **EP4:** (Q) gilt am X als volle Vektorgleichung. Der konstante Anteil ist auch bei b'_{H,0} = 0 punktunabhängig, aber nicht zwingend null.

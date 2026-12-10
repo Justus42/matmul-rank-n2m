@@ -5322,3 +5322,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-chatgpt-a9-ep5.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini-App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinundzwanzigster Teil: Steigungsdifferenzen, Rechenauftrag
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-ep5.md` (ChatGPT, unverändert) mit Lesenotiz: Inzidenzfilter und explizites Kleinfeldsystem; kein Ausschluss.
+- Nachtrag zur Lesenotiz `pruefung-chatgpt-a9-endpunkte.md`: Gemini Neon liest zwei Schritte gegen (trägt).
+- Neuer Auftrag `auftrag-claudecode-a9-ed4.md` (Sonnet, Dimensionsbilanz).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini-App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
