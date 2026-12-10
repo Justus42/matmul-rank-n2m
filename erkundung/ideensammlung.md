@@ -1,0 +1,35 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Ideensammlung: Ansätze für A₁₀, A₁₁, die Steigung fünf und die A₉-Reste
+
+Diese Datei sammelt Ansätze, die in einem Lauf entstanden, aber dort nicht weiterverfolgt wurden. Sie wird ergänzt, nicht umgeschrieben. Nichts hier ist geprüft; jede Zeile nennt ihre Quelle. Pfade relativ zu `erkundung/char2-allgemein/claude/`, sofern nicht anders angegeben.
+
+## 1. Aus dem globalen Starrheitssatz (ChatGPT, 10.12.2026)
+
+**übernommen (Quelle)** — `chatgpt-a9-globaler-starrheitssatz.md` und eine Einschätzung von ChatGPT im Chat, die Justus kopiert hat (Formeln teilweise verloren, daher nur sinngemäß):
+- **Globaler Rangverlust:** dim⟨z_L⟩ > dim⟨Tz_L⟩ erzwingt ker T ≠ 0. Die Unabhängigkeit der z_L kommt aus dem Paarraum und dem Quotienten E/V. Für größere m: eine quantitative Schranke dim ker T ≥ f(m, Defekt) suchen. Wächst der erzwungene Korang mit m, wäre das ein skalierender Hebel für die Steigung fünf.
+- **Verbot von Geradenträgern (G5):** Kein Auswertungsvektor aus S liegt auf einer Geraden. Verallgemeinerung für A₁₀ und A₁₁: Die Relationsmatrix muss modulo der Geradengleichung vollen Spaltenrang behalten. Bei gemischten Relationen hängt das Verbot an gemeinsamen Linearfaktoren der vektorwertigen Kubik.
+- **Singularität als Strukturzwang (G3):** Ein singulärer lokaler Operator hat bei diagonalisierbarer Begleitmatrix keine gemeinsame invariante Fahne mit N. Das gilt auch in höheren Blockdimensionen.
+- **Brücke A₁₀/A₁₁ → A₉:** Die Restriktionsschranke aus `../chatgpt-a-familie-9-11.md` §7 führt bei δ_H = 0 auf einen A₉-Algorithmus der Länge 44 (vgl. Lagebild: „Brücke (38) zu A₉ nur bei δ_H = 0“). Hält der A₉-Ausschluss, folgt für jedes kurze Verfahren der A-Familie δ_H ≥ 1. Das ist eine Mischungsbedingung, keine Lösung. ChatGPT empfiehlt, diesen Punkt zuerst zu verfolgen.
+- **ChatGPTs Prioritäten:** A₉ absichern; Starrheitssatz auf A₁₀, A₁₁ übertragen; quantitatives Korang-Lemma; Anschluss an den Rahmen der Steigung fünf; ⟨n,2,m⟩ allgemein zuletzt. Eine eigene Forschungslinie „Globale Operatorstarrheit“ statt kleinteiliger Fallarbeit.
+
+**offen** — Vorsicht beim Übertragen: A₉ hat eine reine Frobenius-Relation. Bei A₁₀ und A₁₁ kommen gemischte Relationen und zusätzliche Eingabekanäle hinzu, die den Rangverlust ausgleichen können. G1/G2 nutzen, dass der gemischte symmetrische Tensor in Charakteristik 2 keine Diagonale hat; in Charakteristik ≠ 2 gilt das nicht.
+
+## 2. Aus der Fable-Strategieanalyse (10.12.2026)
+
+**übernommen (Quelle)** — `fable-a9-strategie.md`:
+- **Kanonische Quartik κ(n) = A_n τ(n)** mit τ(n) = ι(n) ⊗ n^[2]. κ(n) liegt für jedes n in V_∞. Wo A_{n_L} l_L ∈ F·k₁ gilt, ist φ∘κ eine Quartik durch alle Ω-Normalen, also dim span κ ≤ 6 statt 8. Das ist eine Bedingung allein an die Blockdaten. Kandidat für A₁₀ und A₁₁ mit 11 bzw. 12 Normalen: dort ändert sich die Quartikzählung.
+- **Gale-/Cayley–Bacharach-Form:** V_∞ als Raum linearer Abhängigkeiten der Tensoren P ⊗ g. Die H wirken nur als Division der Gewichte durch n_H(P). Paarfolge: Kubikabhängigkeit der Blockpunkte mit dem Knoten H ∩ H′. Vermutete Betti-Zahlen des Blockmoduls: eine Quadrik, zehn Kubiken, acht Quartik-Syzygien.
+- **Kodimensionsleiter:** die Häufigkeit von Rangschichten über zwei Körpern messen statt nach Rang null zu suchen. Das gibt echte Kodimensionen.
+- **Methodische Warnung:** Endkörperstichproben mit „nie Rang null“ sagen bei überbestimmten Systemen nichts. Einparametrige symbolische Familien sehen nur Orte der Kodimension ≤ 1. Unerklärte Rangabfälle in Stichproben sind Signale für verborgene Identitäten.
+- **Diagnose:** Bisherige Werkzeuge lokalisieren an einer Parameterstelle. Globale Abbildungen der Normalen (Grad, Fasern, Basisort) wurden nie benutzt.
+
+## 3. Aus der Gemini-Literatursuche (10.12.2026)
+
+**übernommen (Quelle)** — `../../literatur/gemini-deepresearch-a9-kern.pdf`, Quellen nur stichprobenhaft bestätigt:
+- **Fasern rationaler Abbildungen:** Cayley–Bacharach auf Graßmannschen (Bastianelli–Picoco, arXiv:2208.00990, bestätigt). Fasergrad über Syzygien und Eliminationsmatrizen, charakteristikfrei (Chardin–Hassanzadeh–Simis, Busé–Chardin).
+- **Gruppen B und C als Momentenprobleme:** positivitätsfreie flache Fortsetzung (Laurent–Mourrain 2009); matrixwertige Fassung (Kimsey–Trachana 2022) für zweidimensionale Blöcke.
+- **Loewner-Interpolation entlang von Büscheln** n(s) = n_{H_i} + s n_{H_j}, charakteristikfrei (Antoulas–Ball–Kang–Willems 1990).
+- **Charakteristik-2-Geometrie:** Nukleus-Ebene der Veronese-Fläche (Alnajjarine–Lavrauw); die Spur faktorisiert über Γ²/π_𝒩. Gale-Dualität (Eisenbud–Popescu) und quadratische Hülle von Codes (Randriambololona).
+- **Barrieren:** Grenzrang- und Flattening-Methoden kommen prinzipiell nicht an 5m heran (R̲(⟨2,3,3⟩) = 14). Endliche Geometrie in Charakteristik 2 braucht 𝔽_{2^h} und trägt nicht über beliebige Körper. Alexander–Hirschowitz versagt in Charakteristik 2.
+- **Literaturstand:** m = 9 ist mit 44 ≤ R ≤ 45 der kleinste offene Fall. Tsyganov et al. (arXiv:2609.22054, bestätigt) haben ein Lemma zu gemeinsamen invarianten Unterräumen zweier Diagonaloperatoren im Gleichheitsfall, ein mögliches lineares Vorbild für die Steigung fünf.

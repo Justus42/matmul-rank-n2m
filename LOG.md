@@ -5569,3 +5569,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `fable-a9-strategie.md` (Claude Fable, über die Bridge abgelegt) und `erkundung/literatur/gemini-deepresearch-a9-kern.pdf` (Gemini Deep Research) mit gemeinsamer Lesenotiz `pruefung-fable-a9-strategie.md`; zwei Quellen der Literatursuche stichprobenhaft bestätigt.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch, von Justus freigegeben, rund 1,93 US-$), dazu ChatGPT und Gemini im Abo.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunundvierzigster Teil: Ideensammlung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/ideensammlung.md`: Ansätze aus dem Starrheitssatz (mit ChatGPTs Einschätzung zur Übertragung), der Fable-Strategieanalyse und der Gemini-Literatursuche, für A₁₀, A₁₁, die Steigung fünf und die A₉-Reste. Wird ergänzt, nicht umgeschrieben.
+- Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
