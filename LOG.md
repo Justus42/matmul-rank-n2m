@@ -5167,3 +5167,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/begleitchat-uebergabe.md`: Abschnitt zu A₉ um den Stand des Abends ergänzt (Werkzeuge, Ausschlüsse, offene Teile und offene Entscheidung im Fall mit sechs Λ-, drei defekten und einer Ausnahmegeraden; Profilaufzählung bei zehn und elf).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebter Teil: Kopplung über k für die eigenen Paare
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Aufträge `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-kopplung-k.md` und `auftrag-opus-gegenlesung-a9-bc1-drei-formen.md` nachträglich abgelegt.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-kopplung-k.md` (ChatGPT, unverändert) mit Lesenotiz: in drei Außenformen beide eigenen Paare über die Kopplung an dasselbe k entfallen, konditional auf neue Schritte; Büschelfilter ohne Ausnahmegerade.
+- Lesenotiz zur Opus-Gegenlesung von BM1–BM3 (PR #866): trägt, zwei Formkorrekturen; drei Skripte neu ausgeführt, Ausgaben gleich.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-kopplung-k.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
