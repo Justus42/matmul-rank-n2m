@@ -5451,3 +5451,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-chatgpt-a9-lean-bruecke.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfunddreißigster Teil: Brücke vom Lean-Profil zum Rahmen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-lean-bruecke.md` (ChatGPT, unverändert) mit Lesenotiz: Wörterbuch Lean ↔ Prosa, Rahmen und kubische Unisolvenz aus Lean-Satzköpfen hergeleitet, Defektgleichung als lineare Identität für jedes u_Ω; offen bleibt der Ausschluss von u_Ω ≤ 6.
+- Neuer Auftrag `auftrag-chatgpt-a9-uomega-budget.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
