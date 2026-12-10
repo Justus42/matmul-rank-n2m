@@ -5415,3 +5415,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-chatgpt-a9-mh4-fano.md`; vierte Fable-Anfrage zu den Restprofilen abgegeben (Batch, Ergebnis folgt).
 - Verbrauch: eine Fremdmodell-Anfrage (Batch, Console-Guthaben, etwa 0,94 $ geschätzt); keine Subagenten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinunddreißigster Teil: Restprofile, drei Ziele, Rechtfertigung von FE
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Gegenlesung der Restprofile durch Fable über die Bridge, von Justus freigegeben, abgelegt als `erkundung/char2-allgemein/claude/fable-gegenlesung-restprofile-9-11.md` mit Lesenotiz: Rahmendaten hergeleitet; die Eindeutigkeit des Profils bei neun hängt an einer Rahmenannahme.
+- Neue Datei `chatgpt-a9-mh4-fano.md` (ChatGPT, unverändert) mit Lesenotiz: drei verschiedene Ziele entfallen unter einer Lageannahme, die der Auftrag ohne Grundlage gesetzt hatte; Rest benannt.
+- Neuer Auftrag `auftrag-chatgpt-a9-fe-rechtfertigung.md`.
+- Verbrauch: eine Fremdmodell-Anfrage (Batch, Console-Guthaben, etwa 0,75 $ geschätzt); keine Subagenten.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
