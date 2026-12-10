@@ -5434,3 +5434,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - In der Lesenotiz: Nachweis der Fundstellen im Lean-Hauptbaum (Definition der Faserbedingung, Rahmensatz, bewegter Rahmen, Übertragung, Satz zur Defektzahl null). Die Annahme ist dort ohne Verlust herstellbar.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertdreiunddreißigster Teil: Aufträge zur Wegdatei und zur Lean-Inventur
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Aufträge `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-wegdatei-update.md` und `auftrag-chatgpt-lean-inventur.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
