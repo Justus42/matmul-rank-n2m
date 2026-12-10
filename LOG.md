@@ -5534,3 +5534,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Dateien `erkundung/char2-allgemein/claude/codex-astra-a9-kernsatz-vq3.md` und Skriptordner `codex-astra-a9-kernsatz-vq3/` (GPT 6.2 Astra in Codex, von Codex per Pull Request abgelegt) mit Lesenotiz: Kernsatz A an VQ3 nicht entschieden; ausgeschlossen ist eine offene Teilmenge einer Karte (symbolisch) sowie alles über GF(2), GF(4), GF(8) (Instanztests). In der GF(16)-Stichprobe scheitern alle Kandidaten schon an der Gleichheit der vier Pfadräume. Die Endkörpersuche ist im Begleitchat mit gleichen Zählungen nachgelaufen.
 - Verbrauch: keine Subagenten; eine Codex-Sitzung (Astra, Abo), keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfundvierzigster Teil: Auftrag zu den Pfadräumen bei VN6
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-vn6-pfadraeume.md`: Gleichheit der vier Räume A_{n_H}U_H bei VN6 mit leerer Markierungsmenge ausschließen oder eingrenzen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
