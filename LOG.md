@@ -5312,3 +5312,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-chatgpt-a9-endpunkte.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini-App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertzwanzigster Teil: Endpunktkompensation, Gemini-Gegenlesung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-endpunkte.md` (ChatGPT, unverändert) mit Lesenotiz: gemeinsame Endpunktkompensation als explizites Rangproblem; kein Ausschluss.
+- Nachtrag zur Lesenotiz `pruefung-chatgpt-a9-ein-e-kopplung.md`: Gegenlesung des dichtesten Schritts durch Gemini Neon (Gemini-App, trägt).
+- Neuer Auftrag `auftrag-chatgpt-a9-ep5.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini-App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
