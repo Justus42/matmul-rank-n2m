@@ -43,3 +43,8 @@ Diese Datei sammelt Ansätze, die in einem Lauf entstanden, aber dort nicht weit
 - **Geradenträgerformel (Q12):** S_η ≅ lineare Syzygien von R_form mod η. Für A₁₀ mit L = 18 höchstens drei schlechte Geraden (Teiler von κ).
 - **Skalierungsziel (Q14):** Im saturierten Rahmen r ≥ n(n+5)/(n+2)·m + n/(n+2)·dim D. Für 5m bei n = 3 bräuchte man dim D ≥ m/3. Präzise Zielgröße für die Steigung fünf, noch keine Schranke.
 - **Vorgeschlagener nächster Angriff:** A₁₁, L = 17, u = 8 (Schlupf null): Q4 als 12×12-Test, lokale direkte Zerlegung Q9, A11-Q zusammen.
+
+## 5. Aus „Globale Operatorstarrheit III“ (ChatGPT, 10.12.2026)
+
+- **offen** — Der Tangentensatz A11-3 (Differential der globalen Quintik Δ = κ × X^[2] verschwindet an mindestens vierfachen Punkten) als Hebel für A₁₀ mit L = 17, falls dort ebenfalls eine reine Kubik κ aus einer linearen Ergänzungssyzygie entsteht.
+- **offen** — Für den Rang-zwei-Typ von A₁₁ (u = 8): eine globale Kopplung beider Quotienten auf der Determinantenkurve det ℓ; Testfall det ℓ irreduzibel (A11-7).
