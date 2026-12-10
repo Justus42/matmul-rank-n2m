@@ -5510,3 +5510,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge `erkundung/char2-allgemein/claude/auftrag-astra-a9-kernsatz-vq3.md` (Astra in Codex, mit Rechnererlaubnis, Ablage per Pull Request) und `auftrag-chatgpt-a9-basis-j.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiundvierzigster Teil: Basis von J
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-basis-j.md` (ChatGPT, unverändert) mit Lesenotiz: Die neun Produkte a_i h_l bilden eine Basis von J, hergeleitet aus Lean-belegten Dimensionsaussagen (Kern der quadratischen Auswertung eindimensional, also lineare Auswertung injektiv). Abgleich: `J` in `SlopeQuadratic.lean` ist dasselbe `Jspace` wie in `basics_finrank_Jspace`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
