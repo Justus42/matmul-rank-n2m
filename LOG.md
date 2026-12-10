@@ -5201,3 +5201,13 @@ Außerhalb der Stufen. Setzt keinen Status. Eingereicht und registriert hat Just
 - **Registrierung** durch Justus: Eintrag **PALOMAR-2026-12-10-000009**, Version 1, https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000009&version=1 („Statement dependencies: Mathlib only“). Quelle: Bildschirmfotos von Justus im Einreichungschat, 09. und 10.12.2026.
 - Nachgetragen mit diesem Pull Request: README (Ergebnistabelle, Abschnitt zu den Lean-Sätzen), `ergebnisse/schranken-32m.md` und `STATUS.md` (Zeilen B-040 bis B-042, Punkt 46) nennen den Eintrag.
 - **Verbrauch:** keine Subagenten, keine Fremdmodell-Anfragen.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertachter Teil: Auftrag zu einem einzigen eigenen Parameter, Leseregel
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-einer-signaturen.md`: Kopplung über k für die Einer-Signaturen in drei Außenformen.
+- `auftrag-opus-gegenlesung-a9-kopplung-k.md`: Leseregel ergänzt (Regel 1 wie die Ausnahme für Prüfer, Regeln 3 und 4 gelten nicht).
+- `erkundung/begleitchat-uebergabe.md`: dieselbe Leseregel als Regel für Claude-Aufträge außerhalb der Stufen; Zähler des nächsten LOG-Teils berichtigt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

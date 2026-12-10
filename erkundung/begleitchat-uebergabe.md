@@ -19,11 +19,12 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil. Auch tiefgestellte Ziffern zählen (also nicht „A₉“ im Titel).
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **zweihundertzweiundsechzigste**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **dreihundertneunte**.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
 - Urheberrechtlich geschützte PDFs kommen nicht ins öffentliche Repo.
+- **Leseregel in Claude-Aufträgen außerhalb der Stufen** (Justus, 10.12.2026): `CLAUDE.md` ist für die Stufen gebaut. Jeder Auftrag an Claude Code oder Opus außerhalb der Stufen enthält die Zeile, dass Regel 1 wie die Ausnahme für Prüfer gilt (nur `CLAUDE.md` und die Leseliste, nicht `PROTOKOLL.md`, `STATUS.md`, `LOG.md`) und dass die Regeln 3 und 4 dort nicht gelten. Anlass: Offenlegung in PR #866.
 - **Zuschnitt von ChatGPT-Aufträgen** (Absprache mit Justus vom 07.12.2026, nach zwei überlangen Läufen): ein Ziel pro Auftrag, Rechnung oder Beweis, nicht beides. Höchstens zwei Teilfragen, mit Abbruchregel („liefere den Zwischenstand, wenn Schritt X nicht schließt“). LP- und andere Rechnungen gehen an Claude Code. Nachhaken in einem hängenden Lauf zählt nicht als Folgelauf.
 
 ## Arbeitsweise mit Git
