@@ -5211,3 +5211,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/begleitchat-uebergabe.md`: dieselbe Leseregel als Regel für Claude-Aufträge außerhalb der Stufen; Zähler des nächsten LOG-Teils berichtigt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunter Teil: ein eigener Parameter, Gegenlesung der Kopplung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-einer-signaturen.md` (ChatGPT, unverändert) mit Lesenotiz: in drei Außenformen die Signaturen mit einem eigenen Parameter über gemeinsame Defektauswertung und Sperre für den Defektvektor selbst entfallen, konditional.
+- Lesenotiz zur Opus-Gegenlesung der Kopplung über k (PR #869): trägt, mit Ergänzung und Präzisierung; zwei Skripte neu ausgeführt, Ausgaben gleich.
+- Neue Aufträge `auftrag-opus-gegenlesung-a9-einer-signaturen.md` und `auftrag-chatgpt-a9-k3-drei-blaetter.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
