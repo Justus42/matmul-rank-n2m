@@ -1,6 +1,6 @@
 # Two lower bounds for the tensor rank of ⟨3,2,m⟩ over every field: one above Yang's bound for m ≥ 12, and the slope 63/13, machine-checked
 
-*8 December 2026. Approved for public mention by the repository owner on 8 December 2026. No human mathematician has reviewed the proofs. Not submitted to a registry at the time of writing.*
+*8 December 2026. Approved for public mention by the repository owner on 8 December 2026. No human mathematician has reviewed the proofs. Registered at Palomar on 10 December 2026 as one entry with both claims: [PALOMAR-2026-12-10-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000009&version=1) (commit `4578e6e`).*
 
 ## 1. Statements
 

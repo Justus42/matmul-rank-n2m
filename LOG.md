@@ -5178,3 +5178,26 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-opus-gegenlesung-a9-kopplung-k.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+
+## 09.12.2026 · Außerhalb der Stufen: kürzerer Abstract mit ORCID, Merge von Pull Request 806, Läufe auf dem neuen Commit zur Einreichung (Einreichungschat, in Git und Actions nachgesehen)
+
+Außerhalb der Stufen. Setzt keinen Status. Einreichen tut nur Justus; kein Agent ruft das Formular auf. Ersetzt den Commit zur Einreichung `350e0f2` aus dem Eintrag davor.
+
+- **Anlass:** Die Beschreibung in `lean/palomarBundle6313/formalization.yaml` ist der öffentliche Abstract. Sie hatte etwa 4.700 Zeichen mit vielen Lean-Namen; die neuesten Einträge in Palomars Index `recent.json` nennen im Abstract keine Lean-Namen. Gekürzt auf etwa 2.500 Zeichen ohne Lean-Namen und Dateipfade; ORCID `0000-0002-4796-075X` bei Autor und Betreuer auf Wunsch von Justus.
+- **Durchsichten** (jede Anfrage von Justus freigegeben): Gemini 4 Neon, Sprache, `palomar/nacharbeit/gemini/b6313-sprache-2.md`, etwa 0,13 US-$, 10 von 12 Stellen übernommen. Claude Fable 5.2 (Batch `claude:msgbatch_01LXCv29EhBiX8EiX9hLRZGN`), `palomar/nacharbeit/claude/b6313-abstract-fable.md`, etwa 0,39 US-$ (Schätzung der Bridge); berichtigt: Ergebnis der Literaturwache auf Quellen außerhalb des Repos eingegrenzt (die früheren Einträge liegen über Yangs Schranke), Vergleich von (A) und (B) ab m = 32 vollständig (nachgerechnet bis m = 5000), auch in `ergebnisse/schranken-32m.md`. GPT 6.2 Sol (Batch `openrouter:batch-1796793391-yHCrgUVrCSc1OjsQOFu6`), nur Sachfehler, `palomar/nacharbeit/openrouter/b6313-abstract-sol.md`, 0,02 US-$; berichtigt „no rank“ zu „no new rank“ (für m = 3 bis 6 trifft (B) den bekannten Rang 5m). Danach nach der mit Justus vereinbarten Abbruchregel keine weitere Runde. Körperangabe: Yang über jedem Körper (`lit/QUELLEN.md`), bei Tsyganov u. a. keine Angabe.
+- **Merge** von Pull Request 806 durch Justus am 09.12.2026 um 06:00:44 UTC, Merge-Commit `4578e6e745795b91a966dd28535904c06cb8d12c`. Pull Request 804 (Logbuch zu `350e0f2`) ist ebenfalls gemergt.
+- **Läufe auf `4578e6e`** (aus den Job-Logs): Bau 48240363778 (Job 148085641721) success, „commit: 4578e6e745795b91a966dd28535904c06cb8d12c“, „Build completed successfully (5581 jobs).“, „SORRY: 0“ zweimal, beide Sätze nur `propext`, `Classical.choice`, `Quot.sound`, „IMPORT-GUARD-RESULT|OK“, „PROBE15-RESULT|OK“. Zweitlauf 48240363759 (Job 148085642255) success, „CHECKED COMMIT: 4578e6e745795b91a966dd28535904c06cb8d12c“, „L4C-SUMMARY|checked=152|ok=152|failed=0“, „L4C-FRESH|MatMulRank.SolutionBundle6313|exit=0“. Comparator 48240363760 (Job 148085642446) success, „COMPARATOR-RESULT|bundle6313|runA|exit=0“, „…|runB|exit=0“, „…|con-ron|exit=0“, „…|control|exit=1 (expected non-zero)“, „COMPARATOR-SUMMARY|bundle6313|MatMulRank.ChallengeBundle6313|MatMulRank.SolutionBundle6313|OK“.
+- **Commit zur Einreichung:** `4578e6e745795b91a966dd28535904c06cb8d12c`, Projekt `lean`, Comparator-Konfiguration `lean/comparatorBundle6313.json`, Metadaten `lean/palomarBundle6313/formalization.yaml`. Spätere Commits auf `main` bis `e92480f` ändern keine Datei unter `lean/` oder `.github/` und keine `.lean`-Datei.
+- **Verbrauch:** keine Subagenten; drei Fremdmodell-Anfragen, zusammen etwa 0,54 US-$.
+
+
+## 10.12.2026 · Außerhalb der Stufen: Registrierung bei Palomar (Einreichungschat)
+
+Außerhalb der Stufen. Setzt keinen Status. Eingereicht und registriert hat Justus selbst; kein Agent hat das Formular aufgerufen.
+
+- **Einreichung** durch Justus am 09.12.2026 um 08:01:17 UTC: Repository `Justus42/matmul-rank-n2m`, Commit `4578e6e745795b91a966dd28535904c06cb8d12c`, Projekt `lean`, Comparator-Konfiguration `lean/comparatorBundle6313.json`, Metadaten `lean/palomarBundle6313/formalization.yaml`. Palomars Verifikationslauf 48257007320, „Verification success“ um 08:10:46 UTC; Prüfung der Darstellbarkeit der Challenge bestanden um 14:11:40 UTC.
+- **Automatisches Review** von Palomar (`codex:gpt-6.2-sol`, 09.12.2026, 14:17:07 UTC): „No problems were identified.“ Die redaktionelle Zusammenfassung nennt keinen blockierenden Punkt.
+- **Registrierung** durch Justus: Eintrag **PALOMAR-2026-12-10-000009**, Version 1, https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000009&version=1 („Statement dependencies: Mathlib only“). Quelle: Bildschirmfotos von Justus im Einreichungschat, 09. und 10.12.2026.
+- Nachgetragen mit diesem Pull Request: README (Ergebnistabelle, Abschnitt zu den Lean-Sätzen), `ergebnisse/schranken-32m.md` und `STATUS.md` (Zeilen B-040 bis B-042, Punkt 46) nennen den Eintrag.
+- **Verbrauch:** keine Subagenten, keine Fremdmodell-Anfragen.
