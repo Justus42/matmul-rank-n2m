@@ -21,3 +21,11 @@ ChatGPT zum Auftrag `auftrag-chatgpt-a9-ein-e-kopplung.md`. Abgelegt unveränder
 - Der fehlende Satz liegt in der Lage mit drei gleichen Zielen am Zentrum, also genau dort, wo DB6 nicht greift.
 
 **offen** — Gegenlesung von EK3; Endpunktkompensation (Auftrag `auftrag-chatgpt-a9-endpunkte.md`); übrige Tripel mit e = 1; Gruppe e = 0; VN6.
+
+## Nachtrag: Gegenlesung von EK3 durch Gemini Neon
+
+**übernommen (Quelle)** — Von Justus übergeben.
+- (EK3a) trägt: M(γ)v_L ist für die aktiven Geraden am X global nur auf X getragen; π₀ liefert p'_L, und abgezogen von der globalen Paarrelation folgt (EK3a).
+- Der Rangtest trägt, auch bei Fernschnitt: Typen (1,1,1,1), (2,1,1), (2,2) haben Rang 4; (4) entfällt über die kubische Unisolvenz; (3,1) hat Rang 3; mit aktivem L₀ Rang mindestens 4.
+
+**hergeleitet (Prosa)** — EK1–EK3 sind damit in ihrem dichtesten Schritt von zwei Familien gelesen.
