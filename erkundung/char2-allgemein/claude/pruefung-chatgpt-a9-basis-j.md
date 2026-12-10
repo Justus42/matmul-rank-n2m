@@ -24,3 +24,7 @@ Lesenotiz des Begleitchats, keine Prüfung nach Abschnitt 5. Gelesen: der Berich
 - Damit hat jeder Eingang der Brücke §2.1 und §2.2 einen Lean-Beleg oder einen kurzen Prosaschritt aus Lean-Belegen: die Basis von J hier, die punktweise Normalenform in der Lesenotiz zu `codex-a9-rahmen-lean.md`.
 - Formalisiert sind diese beiden Prosaschritte nicht. Das Profil stammt weiterhin aus einer Lean-Datei im Erkundungsbereich (Paket 11).
 - Eine Gegenlesung durch ein Nicht-OpenAI-Modell steht aus. Wegen der Kürze genügt eine Frage an Neon.
+
+## Nachtrag: Gegenlesung durch Gemini 4 Neon
+
+**übernommen (Quelle)** — `neon-gegenlesung-a9-basis-j.md`: trägt, charakteristikfrei und ohne Annahmen an a₀, a₁, a₂. Schon dim ker E₂ < 3 genügt. Neon schreibt beide Teilschritte aus: E₂(X_i L) = a_i E₁(L) auf Basistensoren, und die formale Unabhängigkeit über eine nichtnullige Polynomkoordinate.
