@@ -18,3 +18,7 @@ ChatGPT zum Auftrag `auftrag-chatgpt-a9-fano-reichweite.md`. Abgelegt unverände
 **hergeleitet (Prosa)** — Der Fano-Filter trägt weit, einheitlich und ohne Ziele. Er ist noch nicht gegengelesen; die Prüfstellen sind FR2 und FR3.
 
 **offen** — Gegenlesung von FR2 und FR3; die genannten Restgruppen; Zwischenbilanz (Auftrag `auftrag-chatgpt-a9-wegdatei-rho3.md`).
+
+## Nachtrag: Gegenlesung von FR2 und FR3 durch Gemini Neon
+
+**übernommen (Quelle)** — Von Justus übergeben. Beide tragen, ohne Perfektheit. FR2: keine vier der fünf Fixpunkte kollinear, D_X invertierbar, und der projektive Rahmen schließt k_X = 0 aus. FR3: Q entspricht einem Punkt der dualen PG(2,2), daraus b ≤ 2, und Q hat Rang zwei. Der Fano-Zweig ist damit von zwei Familien gelesen.
