@@ -5485,3 +5485,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-codex-a9-rahmen-lean.md` (Sol in Codex): Lean-Belege für die Eingänge der Brücke §2.1 und §2.2 (ii) sowie Konvention und Brent in (14A).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Neon in der App).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertneununddreißigster Teil: Auftrag zum Kern der Restliste
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-restliste-kern.md`: gemeinsame fehlende Aussage der A₉-Restliste finden und als Satz formulieren, als Vorbereitung eines engen Auftrags an Astra in Codex.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
