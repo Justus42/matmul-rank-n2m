@@ -1,0 +1,7 @@
+cs0: 38337
+cs1: 19697
+cs2: 1764
+cs3: 1740
+cs4: 603
+cs5: 0
+sets 3000 solutions 0 degenerate 19718
