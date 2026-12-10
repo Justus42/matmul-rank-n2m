@@ -5332,3 +5332,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-claudecode-a9-ed4.md` (Sonnet, Dimensionsbilanz).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini-App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiundzwanzigster Teil: Dimensionsbilanz, Auftrag zu einer Defektgeraden
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz zu PR #889 (Claude Code, Sonnet): Zählung negativ, aber nicht gemessen; keine Lage schon mit einer Defektgeraden gefunden, mögliche Identität.
+- Neuer Auftrag `auftrag-chatgpt-a9-eine-h-minimal.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
