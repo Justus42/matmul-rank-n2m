@@ -16,6 +16,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - `erkundung/char2-allgemein/claude/chatgpt-a9-wegdatei-starrheit.md` (Kette und Belegstand)
 - `erkundung/char2-allgemein/claude/chatgpt-a9-globaler-starrheitssatz.md` und `fable-gegenlesung-a9-starrheitssatz.md`
 - `erkundung/char2-allgemein/claude/codex-a9-rahmen-lean.md` (vorhandene Lean-Köpfe)
+- `erkundung/char2-allgemein/claude/chatgpt-globale-operatorstarrheit.md` §1.1 (Q2: u_Ω ≥ 7 direkt aus der Quotientenbasis; könnte das Spektralbudget Nr. 11–14 der Wegdatei auf dem kritischen Pfad ersetzen, prüfen)
 - `erkundung/steigung-bauplan/bauplan.md` als Vorbild für Form und Paketzuschnitt
 - Lean nach Bedarf: `lean/YangBounds/`, `lean/MatMulRank/`, `erkundung/steigung-150-31/lean/` (besonders Paket 11, `NineShortAnyChar.lean`)
 

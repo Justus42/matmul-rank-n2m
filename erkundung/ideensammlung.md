@@ -33,3 +33,13 @@ Diese Datei sammelt Ansätze, die in einem Lauf entstanden, aber dort nicht weit
 - **Charakteristik-2-Geometrie:** Nukleus-Ebene der Veronese-Fläche (Alnajjarine–Lavrauw); die Spur faktorisiert über Γ²/π_𝒩. Gale-Dualität (Eisenbud–Popescu) und quadratische Hülle von Codes (Randriambololona).
 - **Barrieren:** Grenzrang- und Flattening-Methoden kommen prinzipiell nicht an 5m heran (R̲(⟨2,3,3⟩) = 14). Endliche Geometrie in Charakteristik 2 braucht 𝔽_{2^h} und trägt nicht über beliebige Körper. Alexander–Hirschowitz versagt in Charakteristik 2.
 - **Literaturstand:** m = 9 ist mit 44 ≤ R ≤ 45 der kleinste offene Fall. Tsyganov et al. (arXiv:2609.22054, bestätigt) haben ein Lemma zu gemeinsamen invarianten Unterräumen zweier Diagonaloperatoren im Gleichheitsfall, ein mögliches lineares Vorbild für die Steigung fünf.
+
+## 4. Aus „Globale Operatorstarrheit II“ (ChatGPT, 10.12.2026)
+
+**übernommen (Quelle)** — `char2-allgemein/claude/chatgpt-globale-operatorstarrheit.md`, ungeprüft:
+- **u ≥ ⌈2(m+1)/3⌉ direkt aus der Quotientenbasis (Q2):** für A₉ zwei Zeilen statt Spektralbudget. Im Begleitchat nachgerechnet; Kandidat für den kritischen Pfad im Lean-Bauplan.
+- **Quotientenoperator L_U mit Intertwiner F_sl K′ = (I_A ⊗ L_U) F_sl (Q7):** Spektralbudget als Dimensionszerlegung, charakteristikfrei.
+- **Mischrang-Quantisierung (Q11):** h·s_G ≤ δ_G ≤ h·s_G + ε − h·d_G. Anwendung A₁₁, u = 8: δ_G = 3 (A11-Q). Anwendung A₁₀, L = 17, u = 8 nach A₉-Endsatz: U′ ∩ G² = 0 (A10-Q), |supp k| ≥ 3.
+- **Geradenträgerformel (Q12):** S_η ≅ lineare Syzygien von R_form mod η. Für A₁₀ mit L = 18 höchstens drei schlechte Geraden (Teiler von κ).
+- **Skalierungsziel (Q14):** Im saturierten Rahmen r ≥ n(n+5)/(n+2)·m + n/(n+2)·dim D. Für 5m bei n = 3 bräuchte man dim D ≥ m/3. Präzise Zielgröße für die Steigung fünf, noch keine Schranke.
+- **Vorgeschlagener nächster Angriff:** A₁₁, L = 17, u = 8 (Schlupf null): Q4 als 12×12-Test, lokale direkte Zerlegung Q9, A11-Q zusammen.
