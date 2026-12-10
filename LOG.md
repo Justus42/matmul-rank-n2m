@@ -5542,3 +5542,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-vn6-pfadraeume.md`: Gleichheit der vier Räume A_{n_H}U_H bei VN6 mit leerer Markierungsmenge ausschließen oder eingrenzen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechsundvierzigster Teil: Pfadräume bei VN6, Auftrag Kerndossier
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-vn6-pfadraeume.md` (ChatGPT, unverändert) mit Lesenotiz: VQ2 fixiert genau eine gemeinsame Gerade der vier Pfadräume; Gleichheit der Räume ist äquivalent zu F_n = F_m (explizite 5×2-Matrizen), Rang der Summe 3 + rk der Differenzen. Kein Ausschluss.
+- Neuer Auftrag `auftrag-chatgpt-a9-kerndossier.md`: Kernproblem in Standardmathematik, Tabelle der gescheiterten Ansätze, Invarianten; Eingabe für einen Fable-Strategieauftrag und eine Literatursuche mit Gemini Deep Research.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
