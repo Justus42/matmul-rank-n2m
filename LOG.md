@@ -5593,3 +5593,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/neon-gegenlesung-a9-starrheitssatz-teil2.md` (Gemini 4 Neon in der App, zwei Chats, unverändert); zweiter Nachtrag in `pruefung-chatgpt-a9-globaler-starrheitssatz.md`: G3, G5, G6, G7 tragen. Damit ist der Starrheitssatz Schritt für Schritt gegengelesen; offen bleiben die Eingänge, besonders DQ §2 und (C8)–(C10) außerhalb der Claude-Familie.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Neon in der App).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiundfünfzigster Teil: Aufträge zur Wegdatei und zum Lean-Bauplan
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Aufträge `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-wegdatei-starrheit.md` (Kette vom Lean-Profil bis zum Widerspruch mit Belegstand) und `auftrag-astra-a9-lean-bauplan.md` (Astra in Codex, nach der Wegdatei: Abgleich mit vorhandenem Lean, Paketzuschnitt, Verbesserungen).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
