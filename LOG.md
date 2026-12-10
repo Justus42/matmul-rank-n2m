@@ -5396,4 +5396,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-wegdatei-rho3.md` (ChatGPT, unverändert): Bestandsaufnahme für den Fall mit drei Dimensionen in der Defektspur, mit Eingangskette und Gegenlesestand; dreizehn Tripel offen.
 - Nachtrag zur Lesenotiz `pruefung-chatgpt-a9-fano-reichweite.md`: Gemini Neon liest zwei Schritte gegen (trägt).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini-App von Justus.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunundzwanzigster Teil: Gegenlesung zweier Grundbausteine durch Fable
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Zwei Gegenlesungen durch Fable über die Bridge, einzeln von Justus freigegeben, abgelegt als `erkundung/char2-allgemein/claude/fable-gegenlesung-a9-dq.md` und `fable-gegenlesung-a9-se.md`, mit gemeinsamer Lesenotiz: beide Grundbausteine tragen; eine Zusatzannahme ist durch eine schwächere, herleitbare Aussage ersetzbar; Reichweitenlücke beim gemeinsamen Wert; schwächstes Glied ist die übernommene kubische Unisolvenz.
+- Neuer Auftrag `auftrag-chatgpt-a9-kettenpruefung.md`; dritte Fable-Anfrage zur A-Familie abgegeben (Batch, Ergebnis folgt).
+- Verbrauch: zwei Fremdmodell-Anfragen (Batch, Console-Guthaben, zusammen etwa 2,14 $ geschätzt); keine Subagenten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
