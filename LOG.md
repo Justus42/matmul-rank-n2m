@@ -5601,3 +5601,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-wegdatei-starrheit.md` (Kette vom Lean-Profil bis zum Widerspruch mit Belegstand) und `auftrag-astra-a9-lean-bauplan.md` (Astra in Codex, nach der Wegdatei: Abgleich mit vorhandenem Lean, Paketzuschnitt, Verbesserungen).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertdreiundfünfzigster Teil: Wegdatei mit dem Starrheitssatz
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-wegdatei-starrheit.md` (ChatGPT, unverändert) mit Lesenotiz: Kette in 31 Schritten mit Belegstand; was entfällt; fünf Stellen, die noch außerhalb der Claude-Familie gegenzulesen sind. Eingabe für den Lean-Bauplan.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
