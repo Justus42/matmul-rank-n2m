@@ -5266,3 +5266,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge `auftrag-opus-gegenlesung-a9-vn6.md` (Gegenlesung mit Nachrechnung und Machbarkeit) und `auftrag-chatgpt-a9-landkarte-r5.md` (Werkzeuge für die übrigen Tripel).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfzehnter Teil: Landkarte, Auftrag zu zwei Ausnahmegeraden
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-landkarte-r5.md` (ChatGPT, unverändert) mit Lesenotiz: Werkzeugtabelle für die übrigen Tripel in sechs Gruppen, Empfehlung eines Piloten mit zwei Ausnahmegeraden.
+- Neuer Auftrag `auftrag-chatgpt-a9-zwei-ausnahmen.md`: zuerst Budget und Außenlage für alle Tripel mit zwei Ausnahmegeraden, dann die gemeinsame Auswertung im Piloten.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
