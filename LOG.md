@@ -5442,3 +5442,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge `erkundung/char2-allgemein/claude/auftrag-chatgpt-a9-wegdatei-update.md` und `auftrag-chatgpt-lean-inventur.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierunddreißigster Teil: Wegdatei Fassung zwei, Lean-Inventur
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien `erkundung/char2-allgemein/claude/chatgpt-a9-wegdatei-rho3-v2.md` und `chatgpt-lean-inventur.md` (ChatGPT, unverändert) mit gemeinsamer Lesenotiz: Lean trägt den Rahmen bis zum Profil und reduziert die Schranke auf eine benannte Restaussage; die Brücke zum geometrischen Rahmen der Prosa fehlt.
+- Neuer Auftrag `auftrag-chatgpt-a9-lean-bruecke.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
