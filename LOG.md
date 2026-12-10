@@ -5411,5 +5411,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - Gegenlesung der Grundbausteine der A-Familie durch Fable über die Bridge, von Justus freigegeben, abgelegt als `erkundung/char2-allgemein/claude/fable-gegenlesung-a-familie.md` mit Lesenotiz: kein Rechenfehler; kubische Unisolvenz dort hergeleitet und erweiterungsfest; Kette hängt eine Stufe tiefer an übernommenen Rahmendaten.
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a9-kettenpruefung.md` (ChatGPT, unverändert) mit Lesenotiz: keiner der Ausschlüsse braucht die drei von Fable bemängelten Punkte in voller Form.
+- Neuer Auftrag `auftrag-chatgpt-a9-mh4-fano.md`; vierte Fable-Anfrage zu den Restprofilen abgegeben (Batch, Ergebnis folgt).
 - Verbrauch: eine Fremdmodell-Anfrage (Batch, Console-Guthaben, etwa 0,94 $ geschätzt); keine Subagenten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
