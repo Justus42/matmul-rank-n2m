@@ -5967,3 +5967,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-m3-stoerung.md`: Störung der Operatoridentitäten aus Moonshot I für Δ_A > 0, mit dem Hasse-Graph als möglichem Baustein. Ziel sind Konstanten a und b mit a + b < 2,1. Abschicken nur nach Freigabe durch Justus.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinundneunzigster Teil: Ergebnisse zu M2 (ChatGPT) und M3 (Fable), Gemini-Einschätzungen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien unter `erkundung/steigung-fuenf/`, jeweils unverändert: `chatgpt-m2-kreuzraum.md` (ChatGPT), `claude/fable-m3-stoerung.md` (Fable, Bridge-Batch), `gemini-app-m1-m2-einschaetzung.md` (Gemini-App, zwei Teile). Dazu die Lesenotiz `pruefung-m2-m3-gemini.md` und die Skripte `begleitchat-lp-kappe-c.py` und `begleitchat-m2-sl2-pruefung.py`.
+  - **M2:** gemeinsame Normalform und Kreuzzeilen M2.1–M2.4, keine neue Steigung.
+  - **M3:** Defektbilanz Δ = 2ρ_C + δ_Y + γ, a ≤ 3 (a = 1 bei ε₁ = 0). Die Konstante b hängt am offenen Lift-Kernlemma, keine neue Steigung.
+  - **Gemini:** Die Kopplung ρ₁₁ ≤ r − 3m − u_A und das sl₂-Bündel tragen. Die Vermutung zur Kappe trifft nicht zu: Das volle LP braucht für 4,9 weiter c < 21/20 (gerechnet). Um 354/73 zu schlagen, genügt c < 59/48.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch M3, nach Freigabe); ChatGPT und Gemini-App im Abo.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
