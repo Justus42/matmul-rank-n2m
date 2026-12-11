@@ -5928,3 +5928,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/steigung-150-31/auftrag-lean-paket-354-73.md` an Claude Code: `N0plus_moving`, ε ≤ ν + u_S, D_S ≤ u + u_S + ℓ₀, `weighted_Z354` und `lower_bound_slope_354_73` über jedem Körper. Er baut auf `N0_moving`, `weighted_Z63` und `SlopeSixtyThreeFinal.lean` auf. Ablage unter `erkundung/steigung-150-31/lean/paket-354-73/`, mit einer Pfadzeile im Paket-Workflow.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebenundachtzigster Teil: N0+ bei Neon und in Lean, LP mit N0+, Lean-Paket J
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-150-31/quadratisch/neon-gegenlesung-n0plus.md` (Gemini 4 Neon, unverändert): N0+ trägt in allen drei Schritten, ohne Doppelabzug und charakteristikfrei.
+- Neue Datei `erkundung/steigung-150-31/quadratisch/chatgpt-lp-n0plus.md` (ChatGPT, unverändert). Bei 2 ≠ 0 hebt N0+ das LP von 606/125 auf 1722/355. In Charakteristik 2 bleibt es mit RET-v bei 354/73, A1\* bringt nichts.
+- Lesenotiz `pruefung-n0plus-lean-lp.md` zu Neon, zum LP und zum Lean-Paket 354/73 (PR #955, `paket-354-73/SlopePairSpacePlus.lean`). `lower_bound_slope_354_73`: 354·m ≤ 73·tensorRank K 3 2 m über jedem Körper, ohne `sorry`, Actions grün. RET-v liegt in Lean vor (`ret_v`). Offen: 1722/355 in Lean und die Aufnahme in den Hauptbaum.
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-j.md` zu Lean-Paket J (PR #956, Nr. 21–22, G5 und G6), Actions grün.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Neon und ChatGPT im Abo; Claude Code für die Pakete 354/73 und J.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
