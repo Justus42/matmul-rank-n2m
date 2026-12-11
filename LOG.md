@@ -5978,3 +5978,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - **Gemini:** Die Kopplung ρ₁₁ ≤ r − 3m − u_A und das sl₂-Bündel tragen. Die Vermutung zur Kappe trifft nicht zu: Das volle LP braucht für 4,9 weiter c < 21/20 (gerechnet). Um 354/73 zu schlagen, genügt c < 59/48.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch M3, nach Freigabe); ChatGPT und Gemini-App im Abo.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiundneunzigster Teil: Aufträge zu echten Verfahren, zum sl₂-Netz und zur Literatur
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Dritter Gemini-Teil (Verknüpfung M1–M3, ⟨4,2,m⟩) unverändert an `gemini-app-m1-m2-einschaetzung.md` angehängt, Lesenotiz um §8 ergänzt.
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-claudecode-reale-verfahren.md`: Δ_A, Δ_B, n_ij, Kreuz- und Netzränge an echten Verfahren. Dazu Flip-Graph-Suche bei r = 5m für ⟨3,2,3⟩ und ⟨3,2,4⟩ sowie AlphaEvolve ⟨4,2,5⟩ mit Rang 32.
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-chatgpt-sl2-netz.md`: das Netz {D_M : M ∈ sl₂} als gemeinsames Objekt von M1 und M2. Gesucht ist die Bezahlung des Rangabfalls auf der nilpotenten Konik.
+- Neuer Auftrag `erkundung/literatur/auftrag-gemini-deep-research-sl2-netz.md`: Räume von Matrizen auf P², Kronecker-Köcher und konstanter Jordan-Typ, Strassen- und Koszul-Gleichungen, Grenzrang von ⟨3,2,m⟩, KI-gestützte Arbeiten 2025–2026.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Websuche durch den Begleitchat.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

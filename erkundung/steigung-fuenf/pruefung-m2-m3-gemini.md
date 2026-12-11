@@ -148,3 +148,22 @@ Fable selbst nennt (E4), ρ_q ≤ ρ_C und dim V⁺ als die nachzurechnenden Pun
   - (a) Eine **Messung von Verfahren mit r = 5m und Δ > 0**, etwa durch Suche ab HK3/HK4. Wenn es sie gibt: ρ_C, δ_Y, γ, ε₁, h, D_S nach Fable §6.
   - (b) Eine Prosafrage zum **sl₂-Netz** (Rangabfall auf der Konik und Bezahlung durch Δ_A + Δ_B).
 - Weitere einzelne LP-Zeilen aus M1 oder M2 lohnen nicht.
+
+## 8. Gemini Teil 3 (Verknüpfung M1–M3, ⟨4,2,m⟩)
+
+- **Verknüpfung M1–M3:** Fable hat diesen Punkt inzwischen eingeordnet (§3).
+  - (M1) und (M7) gelten exakt. Der Engpass ist die Konstante b, also das Kernlemma, nicht die Störung.
+  - Geminis Vorschlag, mit G die U_S-Störung zu kontrollieren, ist genau Fables offene Frage in §4: Beschränkt HG den Rang ε₁ oder die dritte Momentabbildung?
+- **Zahlen:**
+  - HK-Schranke für ⟨n,2,m⟩, m ≥ n: ⌈(3nm + max(n,m))/2⌉, also 33 für ⟨4,2,5⟩ und 57 für ⟨6,2,6⟩. Stimmt.
+  - ⟨2,4,5⟩ mit Rang 32 über Z[1/2] (AlphaEvolve) ist im Repo belegt: `erkundung/s3-06-blind-425.md`.
+  - ⟨6,2,6⟩ mit Rang 56 über Z ist nicht nachgeprüft.
+- **Autopsie eines echten HK-Brechers:** die beste neue Idee in Teil 3.
+  - Bilanz und Kreuzoperator gelten für jedes n, ebenso das sl₂-Netz und Fables (Z). Das AlphaEvolve-Verfahren ist damit ein vollständiges Brent-Verfahren, an dem jede nicht n = 3-spezifische Aussage bestehen muss.
+  - Es hat ℓ_A − Δ_A = 8 > 7,5 = 1,5m. Es verletzt also das ⟨4,2,m⟩-Gegenstück der Kappe mit c = 1.
+  - Die Messung zeigt, ob das über Δ_A > 0 oder bei Δ_A = 0 geschieht.
+- **Restriktion auf ⟨3,2,5⟩:** Das ergibt Verfahren mit r > 25, also keine kurzen Verfahren.
+  - Sie taugen als Testobjekte mit Δ > 0 für Identitäten wie (Z), die für jedes r gelten.
+  - Für die Frage, ob (KL_Δ) bei r = 5m scharf ist, taugen sie nicht.
+  - Dafür braucht es Verfahren mit r = 5m und Δ > 0, etwa per Flip-Graph.
+- **Folge:** Auftrag `auftrag-claudecode-reale-verfahren.md` mit beiden Quellen (Flip-Graph bei r = 5m und AlphaEvolve ⟨4,2,5⟩).
