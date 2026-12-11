@@ -5720,3 +5720,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Der Fable-Batch zu Moonshot I (`claude:msgbatch_011eA1F8VSQ3jTtWP6LdgsZY`) endete mit `max_tokens`: 96.000 Tokens nur Denken, kein Text, rund 2,11 US-$. Eine Fortsetzung mit `continue_from` wartet auf Freigabe.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, ohne Text); Claude Code für Paket C.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechsundsechzigster Teil: Fable-Fortsetzung, Auftrag Lean-Paket D
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Fable-Fortsetzung zu Moonshot I mit `continue_from` abgeschickt (`claude:msgbatch_01Y4VuJ1STHV6VaDFCq9RkvH`, Ausgabe bis 32.000 Tokens), nach Freigabe durch Justus.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-d.md`: Lean-Paket D, Wegdatei Nr. 8–9 (Zeilenmodell, Operatoren, Y-Blöcke, Begleiteigenbasis), mit Schnittstelle zu E und F′.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Fortsetzung).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
