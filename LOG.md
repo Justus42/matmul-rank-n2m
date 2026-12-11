@@ -5910,3 +5910,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-i.md` zu Lean-Paket I (PR #954, Nr. 18–20, G1–G4), Actions grün.
 - Verbrauch: keine Subagenten; zwei Fremdmodell-Anfragen über die Bridge (Fable, abgeholt, aus Teil 381 und 383); Claude Code für Paket I.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfundachtzigster Teil: Aufträge LP mit N0+ (ChatGPT), Lean-Paket J; Neon-Gegenlesung von N0+
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-150-31/quadratisch/auftrag-chatgpt-lp-n0plus.md`: N0+ in den LP-Systemen für 2 ≠ 0 (mit odd-Zeilen, mit und ohne A1) und für Charakteristik 2 (mit A1\*).
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-j.md`: Lean-Paket J, Wegdatei Nr. 21–22 (G5, G6), mit Hinweis auf die Einschränkung von G3 auf den Grundkörper.
+- Neon-Gegenlesung von N0+ in der Gemini-App angestoßen, mit Gesamtdatei aus Paarraumzeile und EV und einem Prompt in Schritten.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
