@@ -6014,3 +6014,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Notiz `erkundung/literatur/dot-aviv-stack-notiz.md` (Hinweis von Dot, nicht nachgeprüft).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo, Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfundneunzigster Teil: Auftrag an Fable zur Zutat, die es nur bei n = 3 gibt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-n3-zutat.md`. Gesucht ist eine Aussage über die Ω-Terme im exakten Split, die für n = 3 gilt und am AlphaEvolve-Verfahren für ⟨4,2,5⟩ verletzt ist. Dazu ein Messauftrag zum Test. Abschicken nur nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
