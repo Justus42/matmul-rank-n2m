@@ -14,3 +14,7 @@ steigung-150-31/lean/paket-a9-b/RigidWitnessB.lean
 
 # Paket C
 steigung-150-31/lean/paket-a9-c/RigidNormalC.lean
+
+# Paket D
+steigung-150-31/lean/paket-a9-d/RigidRowD.lean
+steigung-150-31/lean/paket-a9-d/RigidBlockD.lean
