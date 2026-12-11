@@ -5939,3 +5939,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-j.md` zu Lean-Paket J (PR #956, Nr. 21–22, G5 und G6), Actions grün.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Neon und ChatGPT im Abo; Claude Code für die Pakete 354/73 und J.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertachtundachtzigster Teil: Merge-Konflikt PR #956, Auftrag Lean-Paket K
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- PR #956 (Lean-Paket J) hatte einen Konflikt in `erkundung/steigung-150-31/lean/paket-a9-module.txt` mit PR #955. Der Begleitchat hat `main` in den Zweig gemergt und beide Blöcke behalten (Paket 354/73, dann Paket J). Kein Force-Push.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-k.md`: Lean-Paket K, Wegdatei Nr. 23–24 (G7 über F(t) und über F, ρk = 3), mit Hinweis auf die beiden offenen Übergänge an Nr. 24. Neue Paketzeilen kommen künftig ans Ende der Modulliste.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
