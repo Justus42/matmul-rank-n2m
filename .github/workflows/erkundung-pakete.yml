@@ -1,0 +1,122 @@
+# Build the Lean packages under erkundung/steigung-150-31/lean/paket-a9-*/.
+#
+# The files named in erkundung/steigung-150-31/lean/paket-a9-module.txt are copied into
+# lean/YangBounds/ of the runner's checkout (never over a differing file) and built with
+# `lake build` for exactly the listed modules. The run fails on a build error, on any
+# "declaration uses 'sorry'" warning in the listed modules and if a theorem of these modules
+# depends on an axiom other than propext, Classical.choice and Quot.sound. Nothing is written
+# back to the repository; lean-project.yml, lakefile.toml, lake-manifest.json and lean/ stay
+# untouched.
+
+name: Lean build (erkundung packages paket-a9)
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/erkundung-pakete.yml"
+      - ".github/scripts/erkundung_pakete.py"
+      - "erkundung/steigung-150-31/lean/paket-a9-module.txt"
+      - "erkundung/steigung-150-31/lean/paket-a9-*/**"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/erkundung-pakete.yml"
+      - ".github/scripts/erkundung_pakete.py"
+      - "erkundung/steigung-150-31/lean/paket-a9-module.txt"
+      - "erkundung/steigung-150-31/lean/paket-a9-*/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: erkundung-pakete-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build listed packages and report axioms
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+        working-directory: lean
+    env:
+      MODULE_LIST: erkundung/steigung-150-31/lean/paket-a9-module.txt
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read toolchain and mathlib revision
+        run: |
+          set -euo pipefail
+          tc="$(tr -d '[:space:]' < lean-toolchain)"
+          echo "lean-toolchain: $tc"
+          echo "LEAN_TOOLCHAIN=$tc" >> "$GITHUB_ENV"
+          rev="$(python3 -c 'import json; print({p["name"]: p["rev"] for p in json.load(open("lake-manifest.json"))["packages"]}["mathlib"])')"
+          echo "mathlib rev: $rev"
+          echo "MATHLIB_REV=$rev" >> "$GITHUB_ENV"
+
+      - name: Restore elan toolchain cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.elan
+          key: elan-${{ runner.os }}-${{ env.LEAN_TOOLCHAIN }}
+
+      - name: Restore mathlib cache downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/mathlib
+          key: mathlib-cache-${{ runner.os }}-${{ env.MATHLIB_REV }}
+
+      - name: Install elan and toolchain
+        run: |
+          set -euo pipefail
+          if [ ! -x "$HOME/.elan/bin/elan" ]; then
+            curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+              | sh -s -- -y --default-toolchain none
+          fi
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          elan toolchain install "$LEAN_TOOLCHAIN"
+          lean --version
+          lake --version
+
+      - name: Fetch mathlib build cache
+        run: |
+          set -euo pipefail
+          lake exe cache get
+          # The manifest must stay untouched (no lake update).
+          git diff --exit-code -- lake-manifest.json lakefile.toml lean-toolchain
+
+      - name: Copy the listed files into lean/YangBounds/ (runner copy only)
+        run: |
+          set -euo pipefail
+          echo "commit: $(git rev-parse HEAD)"
+          echo "module list: $MODULE_LIST sha256 $(sha256sum "../$MODULE_LIST" | cut -d' ' -f1)"
+          python3 ../.github/scripts/erkundung_pakete.py stage "../$MODULE_LIST" .. "$RUNNER_TEMP/modules.txt"
+          echo "- module list: \`$MODULE_LIST\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- modules: $(tr '\n' ' ' < "$RUNNER_TEMP/modules.txt")" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Build exactly the listed modules
+        id: build
+        run: |
+          set -euo pipefail
+          # shellcheck disable=SC2046
+          lake build $(cat "$RUNNER_TEMP/modules.txt") 2>&1 | tee "$RUNNER_TEMP/build.txt"
+
+      - name: No sorry in the listed modules
+        run: python3 ../.github/scripts/erkundung_pakete.py sorry-check "$RUNNER_TEMP/modules.txt" "$RUNNER_TEMP/build.txt"
+
+      - name: "#print axioms for every theorem of the listed modules"
+        id: axioms
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          check="$RUNNER_TEMP/PaketAxioms.lean"
+          python3 ../.github/scripts/erkundung_pakete.py gen-axioms "$RUNNER_TEMP/modules.txt" "$check"
+          lake env lean "$check" 2>&1 | tee "$RUNNER_TEMP/axioms.txt"
+
+      - name: Axiom result per theorem
+        if: ${{ !cancelled() && steps.axioms.outcome == 'success' }}
+        run: python3 ../.github/scripts/erkundung_pakete.py axiom-report "$RUNNER_TEMP/modules.txt" "$RUNNER_TEMP/axioms.txt"
