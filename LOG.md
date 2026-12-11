@@ -5786,3 +5786,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-f2.md`: Lean-Paket F′ mit der Quotientenbasis (G2a) und Q2, also u ≥ 7 und dim D ≤ 1, ohne Nr. 13–16. Es ersetzt Paket F des Bauplans.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo; Claude Code für Paket E.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertdreiundsiebzigster Teil: Fable-Auftrag zum Schnittterm χ
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-schnittterm-chi.md`: eine Schranke für den Schnittterm χ, die die Kanalbilanz (V5) summierbar macht und (VD₀) oder ein c < 1 liefert, alternativ ein konkreter Gegenbefund. Abgeschickt als Bridge-Batch mit Denkstufe high, nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierundsiebzigster Teil: Fable zum Schnittterm χ, Lesenotiz zu Lean-Paket F′, Auftrag Lean-Paket G
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/claude/fable-schnittterm-chi.md` (Fable über die Bridge, unverändert, rund 1,59 US-$; Kopie vom Bridge-Zweig `fable-chi-antwort`) mit Lesenotiz `pruefung-fable-schnittterm-chi.md`.
+  - Der χ-Weg ist erschöpft: χ ist nur der umgeschriebene Schlupf von (V5), und dieser ist global ≤ 3η.
+  - Neue Ansatzpunkte sind die Nichtlift-Vektoren mit T und N, (NL₀), die Netzstruktur (X3) und ein Hesse-Prüfstein.
+  - Korrektur des Begleitchats: Beim Budget c·(ℓ − m) liegt die Schwelle über 63/13 bei c < 1/2, nicht bei c < 1.
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-f2.md` zu Lean-Paket F′ (PR #943): Quotientenbasis G2a und Q2 (u ≥ 7) ohne Nr. 13–16, 29 Sätze, Actions grün.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-g.md`: Lean-Paket G, Wegdatei Nr. 17 und 15 (Quartikschnitt, Dichotomie, D ≠ ⊥), daraus u = 7 und dim D = 1.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, abgeholt, aus Teil 373); Claude Code für Paket F′.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
