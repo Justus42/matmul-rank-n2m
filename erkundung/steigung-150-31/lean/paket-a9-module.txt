@@ -1,0 +1,10 @@
+# Bauliste für .github/workflows/erkundung-pakete.yml.
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Jedes neue Paket ergänzt hier nur seine eigenen Zeilen.
+
+# Abhängigkeit aus Paket 11
+steigung-150-31/lean/paket-11/NineShortAnyChar.lean
+
+# Paket A
+steigung-150-31/lean/paket-a9-a/RigidFrameA.lean
