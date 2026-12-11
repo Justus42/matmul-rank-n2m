@@ -5835,3 +5835,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Empfehlung: Hesse, dann Extremalprofil-LP (Claude Code), A₁₀ bei 2 ≠ 0 über die Brücke (38) (ChatGPT). A₁₁ ruht.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable); ChatGPT im Abo.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertachtundsiebzigster Teil: Hesse-Prüfstein, Lean-Paket G, drei neue Aufträge
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-hesse-pruefstein.md` zum Hesse-Prüfstein (PR #946). Im lokalen Modell gibt es Blockdaten mit zwölf unabhängigen Klassen ab dim W ≥ 14, mit σ_a = σ_c = 0 und σ_b = 18 bei der universellen Lösung. Ein lokales Argument ohne T und N schließt Hesse also nicht aus. Einschränkung: σ_c = 0 folgt aus der Modellierung.
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-g.md` zu Lean-Paket G (PR #947, Wegdatei Nr. 17 und 15): Quartikschnitt, Dichotomie, D ≠ ⊥, also dim D = 1 und u = 7. Rund 2.040 Zeilen, Actions grün.
+- Neue Aufträge:
+  - `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-h.md`: Lean-Paket H, Nr. 16, G0 und Defektgerade.
+  - `erkundung/auftrag-claudecode-extremalprofil.md`: exaktes LP der 63/13-Zeilen mit Extremalprofil, dualem Zertifikat und hypothetischen Strata-Zeilen.
+  - `erkundung/auftrag-chatgpt-a10-bruecke.md`: Ist die Brücke (38) charakteristikfrei? Damit wäre δ_H ≥ 1 für A₁₀ bei 2 ≠ 0 verfügbar.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Claude Code für Hesse und Paket G.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
