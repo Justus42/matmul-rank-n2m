@@ -31,7 +31,7 @@ Recherche-Auftrag (Mathematik, Literatur, keine eigenen Beweise). Antworte auf D
    - Koszul- und Young-Abflachungen (Landsberg–Ottaviani);
    - die Substitutionsmethode und die Originalbeweise für ⟨n,2,m⟩ (Hopcroft–Kerr 1971, Ja'Ja' und Ja'Ja'–Takche, Alekseev, Bläser, Shitov).
    - Frage dazu: Benutzt einer dieser Beweise ausdrücklich die Kontraktion des inneren 2×2-Index oder eine sl₂-Struktur?
-   - Was ist über den **Grenzrang** (border rank) von ⟨3,2,m⟩ bekannt? Liegt er unter 5m? Dann kann keine Methode, die nur abgeschlossene Bedingungen benutzt, 5m für den Rang erreichen.
+   - Bekannt und nicht erneut zu suchen: Der Grenzrang von ⟨2,3,3⟩ über C ist 14 < 15 (Conner–Harper–Landsberg 2023). Methoden, die nur abgeschlossene Bedingungen benutzen, reichen also nicht an 5m heran. Gefragt sind deshalb nur Methoden, die die exakte Zerlegung benutzen.
 4. **Neue Arbeiten 2025–2026, auch KI-gestützte:**
    - untere Schranken für ⟨n,2,m⟩ und kleine Formate (etwa Yang, Tsyganov u. a., Wang, Arbeiten zu ⟨3,3,3⟩ über F₂ und Z);
    - Suchverfahren (AlphaEvolve, Flip-Graphen nach Kauers–Moosbauer und Nachfolger);
