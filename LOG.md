@@ -6039,3 +6039,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Dateien `erkundung/literatur/gemini-deep-research-sl2-netz.pdf` (Gemini Deep Research, unverändert) mit Notiz. Keine Vorarbeit zum Netz D_M gefunden; der Grenzrang von ⟨3,2,3⟩ ist 14.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch, nach Freigabe, rund 2,40 $); Gemini Deep Research im Abo.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebenundneunzigster Teil: Lesenotiz zum Schnittgraphen an Blockkernen
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz `erkundung/steigung-fuenf/pruefung-codex-schnittgraph.md` zum Codex-Bericht in PR #965. Die Sechserkerne und der Kern m = 24 verletzen (U) nur durch Fächer aus drei Termen.
+- Bilanz ℓ ≤ m + (s + θ − ℓ)/3, an HK, den Sechserkernen und dem Kern 24 nachgerechnet. Die Lücke in Satz T ist damit eine Schranke für die Fächerrelationen θ, vermutlich bezahlt durch Δ_B.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
