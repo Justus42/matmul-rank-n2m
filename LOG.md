@@ -5729,3 +5729,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-d.md`: Lean-Paket D, Wegdatei Nr. 8–9 (Zeilenmodell, Operatoren, Y-Blöcke, Begleiteigenbasis), mit Schnittstelle zu E und F′.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Fortsetzung).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebenundsechzigster Teil: Fable zu Moonshot I
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/claude/fable-moonshot-lift-kernlemma.md` (Fable über die Bridge, unverändert; Fortsetzung mit `continue_from` nach einem Lauf ohne Text) mit Lesenotiz `erkundung/steigung-fuenf/pruefung-fable-moonshot-lift-kernlemma.md`.
+  - Gegenlesung von Moonshot I §§1–4: keine Lücke, kleine Ergänzungen.
+  - Weiterführung: bedingter Beweis für die Schicht d = 0 mit der offenen Aussage (VD₀): 𝔥₂ ≤ 4η.
+  - Notwendige Bedingungen (P1) bis (P6) an Paketkanäle.
+  - Messauftrag und zwei Testfälle für Claude Code.
+- Verbrauch: keine Subagenten; zwei Fremdmodell-Anfragen über die Bridge (Fable, zusammen rund 2,88 US-$).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
