@@ -5823,3 +5823,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/auftrag-forschungsrichtung.md` an ChatGPT und Fable, unabhängig voneinander. Gefragt sind die drei lohnendsten Forschungsrichtungen neben der A₉-Formalisierung, jeweils mit Chance, Hauptrisiko, einem Lokal-global-Test und einem ersten Auftrag. Der Lokal-global-Test geht auf einen Hinweis von Justus zurück: Auf MathOverflow #265468 wurde eine Rangvermutung durch Tensorpotenzen mit Ziffernsummen-Schnitt widerlegt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Fable erst nach Freigabe).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebenundsiebzigster Teil: Forschungsrichtung, Antworten von ChatGPT und Fable
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien `erkundung/claude/fable-forschungsrichtung.md` (Fable über die Bridge, unverändert, rund 0,63 US-$) und `erkundung/chatgpt-forschungsrichtung.md` (ChatGPT, unverändert), dazu der Vergleich `erkundung/vergleich-forschungsrichtung.md`.
+  - Beide halten den Moonshot für wenig aussichtsreich, empfehlen zuerst den Hesse-Prüfstein und nennen A₁₀.
+  - Uneinig bei A₁₁: ChatGPT setzt es auf Rang 1. Fable rät ab, weil bei m = 11 weitere Familien offen sind; der Begleitchat folgt Fable.
+  - Neu bei Fable: das Extremalprofil. 63/13 wird bei Δ_A = 12m/13 angenommen, also weit weg vom exakten Split-Fall. Die Arithmetik ist nachgerechnet.
+  - Empfehlung: Hesse, dann Extremalprofil-LP (Claude Code), A₁₀ bei 2 ≠ 0 über die Brücke (38) (ChatGPT). A₁₁ ruht.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable); ChatGPT im Abo.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
