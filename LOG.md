@@ -5665,3 +5665,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-a.md`: Lean-Paket A des Bauplans (Wegdatei Nr. 1–4). Ablage unter `erkundung/steigung-150-31/lean/paket-a9-a/`, Bau nach Bericht 11, `lean/` bleibt unverändert.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch); Neon in der App.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinundsechzigster Teil: ChatGPT zu Q2 und zum reduziblen Typ, Aufträge Workflow und Lean-Paket B
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien `erkundung/char2-allgemein/claude/chatgpt-a9-q2-abhaengigkeit.md` und `chatgpt-a11-rang2-reduzibel.md` (ChatGPT, unverändert) mit gemeinsamer Lesenotiz `pruefung-chatgpt-q2-und-reduzibel.md`.
+  - A₉: Die Quotientenbasis (G2a) hängt nur an Nr. 1–8. Q2, Nr. 12 und Nr. 15 geben u = 7 und dim D = 1, also entfallen Nr. 13–14. Für den Lean-Bau tritt ein kleineres Paket F′ mit G2a und Q2 vor H an die Stelle von F.
+  - A₁₁: Im reduziblen Rang-zwei-Typ fehlt der Hebel aus R2.1. Das lokale Beispiel hat einen transversalen Schnitt, im Begleitchat nachgerechnet. Der Typ bleibt offen.
+- Neue Aufträge `auftrag-claude-code-workflow-pakete.md` (eigener Actions-Workflow, der die Pakete `paket-a9-*` baut und auf `sorry` und Axiome prüft) und `auftrag-claude-code-a9-paket-b.md` (Wegdatei Nr. 5–6).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
