@@ -5869,3 +5869,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Die ungeprüften Strata-Zeilen aus PR #555 heben bis 44/9.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Claude Code für Paket H und das LP.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinundachtzigster Teil: Aufträge zu den Strata (Fable), zu Lean-Paket I und zur Paarraumzeile (ChatGPT)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-150-31/quadratisch/auftrag-fable-gegenlesung-strata.md`: Gegenlesung von `antigravity-rangschranke.md` (PR #555, 06.12.2026, bisher nicht gegengelesen). Dazu die Frage, ob d_Ω = o(m) durch δ·m ersetzbar ist. Abgeschickt als Fable-Batch mit Denkstufe high, nach Freigabe durch Justus.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-i.md`: Lean-Paket I, Wegdatei Nr. 18–20 (G1, G2b, G3, G4). G2a wird aus F′ übernommen.
+- Neuer Auftrag `erkundung/auftrag-chatgpt-paarraumzeile.md`: eine charakteristikfreie Verschärfung einer der Zeilen D_S ≤ u + d + q, q ≤ g + d und d_Ω ≤ d am Extremalprofil, ohne die ungeprüften Strata-Zeilen.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
