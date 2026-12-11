@@ -5750,3 +5750,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - ChatGPT arbeitet an (VD₀) im Vierecksfall; den Auftrag hat Justus im Chat übergeben.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunundsechzigster Teil: Neon zum Tangentensatz, ChatGPT zu (VD₀)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/neon-gegenlesung-a11-tangentensatz.md` (Gemini 4 Neon in der App, unverändert): §2 (Tangentensatz A11-3) und §3 (Zählung, Widerspruch) von `chatgpt-a11-operatorstarrheit.md` tragen. Damit ist Satz A11-R1, der Ausschluss des Rang-eins-Zweigs von A₁₁, vollständig außerhalb der Claude-Familie gegengelesen: §0, §1 und §4 in Teil 359, §§2–3 jetzt.
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-vd0-viereck.md` (ChatGPT, unverändert) mit Lesenotiz `pruefung-chatgpt-vd0-viereck.md`. Bei d = 0 und generischer Karte ist der Vierecksfall ausgeschlossen, auch bei mehrdimensionalen Blöcken und in Charakteristik 2. Neu ist die Kanalbilanz 2b_I ≥ 4s − 3r_I; Paketträger mit höchstens sieben Geraden fallen. (VD₀) selbst bleibt offen. Nachgerechnet: (V5) und die Gegenprobe am Viereck.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Neon und ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
