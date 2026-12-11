@@ -5786,3 +5786,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-f2.md`: Lean-Paket F′ mit der Quotientenbasis (G2a) und Q2, also u ≥ 7 und dim D ≤ 1, ohne Nr. 13–16. Es ersetzt Paket F des Bauplans.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo; Claude Code für Paket E.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertdreiundsiebzigster Teil: Fable-Auftrag zum Schnittterm χ
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-schnittterm-chi.md`: eine Schranke für den Schnittterm χ, die die Kanalbilanz (V5) summierbar macht und (VD₀) oder ein c < 1 liefert, alternativ ein konkreter Gegenbefund. Abgeschickt als Bridge-Batch mit Denkstufe high, nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
