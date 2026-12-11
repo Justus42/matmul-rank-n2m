@@ -5891,3 +5891,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Offen sind die Gegenlesung des neuen Schritts §2.2 und die Quellen der zwei zusätzlichen Zeilen `eps-nu-us` und `DS-u-us-ell0`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo; ein kurzer Prüflauf im Begleitchat.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertdreiundachtzigster Teil: Fable-Auftrag zu N0+
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-150-31/quadratisch/auftrag-fable-gegenlesung-n0plus.md`: Gegenlesung des neuen Schritts von N0+ an drei Stellen (Disjunktheit aus T7, Injektivität von c₁ auf der Summe, Zählung in 𝒬) und der Quellen der Zeilen `eps-nu-us` und `DS-u-us-ell0`. Abgeschickt als Fable-Batch mit Denkstufe high, nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
