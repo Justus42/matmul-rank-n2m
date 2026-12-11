@@ -5634,3 +5634,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz `erkundung/char2-allgemein/claude/pruefung-codex-astra-a9-lean-bauplan.md` zum Bauplan von GPT 6.2 Astra in Codex (PR #920, Datei `codex-astra-a9-lean-bauplan.md`). Der Bauplan gleicht 31 Schritte mit dem Lean-Bestand ab und schneidet fünfzehn Pakete bis `tensorRank K 3 2 9 = 45` über jedem Körper. Angemerkt: Q2 fehlt im Bauplan und könnte das Paket zum Spektral- und Brent-Budget ersetzen, wenn die Quotientenbasis vor der Defektgeraden verfügbar ist. Die Wegdatei liegt auf `main` als `3578b6e8-chatgpt-a9-wegdatei-starrheit.md`.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Astra in Codex im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebenundfünfzigster Teil: Globale Operatorstarrheit IV (A₁₁, Rang zwei)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a11-rang2-operatorstarrheit.md` (ChatGPT, eigener Forschungsangriff, unverändert) mit Lesenotiz `pruefung-chatgpt-a11-rang2-operatorstarrheit.md`. Behauptet:
+  - Ausschluss von M = ℓ·M₀ für alle u_Ω.
+  - Bei irreduzibler Determinantenkonik eine exakte Normalform mit zwei binären Septiken modulo Eichung und ein reziproker Sekanten- und Tangententest.
+  - Für u_Ω = 8 gilt d_q ∈ {7, 8} mit einem Graphentest bei d_q = 7.
+
+  Ein exaktes Beispiel über GF(4096) mit 19 Sekanten und Θ-Rang 12 zeigt, dass Grad- und Θ-Filter allein nicht schließen. Nachgerechnet: die Gradientenformel und die Ranktabelle in R2.1, (10) unter Q5, und ein zweiter Lauf des Programms mit gleicher Ausgabe. Offen sind R2.3 bis R2.5 und die Rahmeninvarianz in R2.7. Der Rang-zwei-Typ bleibt offen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo); ein Programmlauf im Begleitchat.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
