@@ -5647,3 +5647,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   Ein exaktes Beispiel über GF(4096) mit 19 Sekanten und Θ-Rang 12 zeigt, dass Grad- und Θ-Filter allein nicht schließen. Nachgerechnet: die Gradientenformel und die Ranktabelle in R2.1, (10) unter Q5, und ein zweiter Lauf des Programms mit gleicher Ausgabe. Offen sind R2.3 bis R2.5 und die Rahmeninvarianz in R2.7. Der Rang-zwei-Typ bleibt offen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo); ein Programmlauf im Begleitchat.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertachtundfünfzigster Teil: Fable-Auftrag zur Gegenlesung von Operatorstarrheit IV
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-fable-a11-rang2-gegenlesung.md`: Gegenlesung der im Begleitchat nicht nachgerechneten Stellen von `chatgpt-a11-rang2-operatorstarrheit.md`, nämlich die Unabhängigkeit in R2.1, R2.2 bis R2.5 und R2.7. Bridge-Batch mit Denkstufe high, nur nach Freigabe der einzelnen Anfrage durch Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
