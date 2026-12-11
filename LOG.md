@@ -5776,3 +5776,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-e.md`: Lean-Paket E, Wegdatei Nr. 10–12 (Kontraktion, Kubikkern, Lifts und u + dim D = 8), zugeschnitten auf F′ und H.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Claude Code für Paket D.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiundsiebzigster Teil: ChatGPT zur Summierbarkeit, Lesenotiz zu Lean-Paket E, Auftrag Lean-Paket F′
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-vd0-summierbarkeit.md` (ChatGPT, unverändert) mit Lesenotiz `pruefung-chatgpt-vd0-summierbarkeit.md`. Die Kanalbilanz (V5) auf dem Gesamtträger gibt nichts Neues; bei d = 0 folgt nur 𝔥₂ ≤ η + 2(ℓ − m), also wieder (M12). Die Summation bricht am Schnittterm χ der aktiven Blockanteile. (VD₀) bleibt offen.
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-e.md` zu Lean-Paket E (PR #940, Wegdatei Nr. 10–12): 60 Sätze ohne `sorry`, Actions grün. Bewiesen ist u + dim D = 8, dazu die Folgerungen `finrank_Dsp_le_one` und `finrank_Dsp_eq_one`.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-f2.md`: Lean-Paket F′ mit der Quotientenbasis (G2a) und Q2, also u ≥ 7 und dim D ≤ 1, ohne Nr. 13–16. Es ersetzt Paket F des Bauplans.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo; Claude Code für Paket E.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
