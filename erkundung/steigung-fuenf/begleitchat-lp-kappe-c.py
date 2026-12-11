@@ -50,3 +50,11 @@ print("largest c giving > 354/73:", threshold(354/73, True), " (59/48 =", 59/48,
 s, x = run(1.1)
 print("primal at c=1.1:", {k: round(v, 5) for k, v in zip(V, x) if v > 1e-9})
 print("with D_S <= Delta_A, no cap: r/m =", run(None, [(row(DS=1, g=-1, u=-1, dO=-1, q=-1), 0)])[0])
+
+# Gemini part 4: ceiling at Delta_A = 0, and the bypass row x >= gamma * Delta_A
+z = linprog(row(x=1), A_ub=[r for _, r, _ in A], b_ub=[b for *_, b in A],
+            A_eq=[r for _, r, _ in E] + [row(g=1, u=1, dO=1, q=1)], b_eq=[b for *_, b in E] + [0],
+            bounds=(0, None), method='highs')
+print("Delta_A = 0 forced: r/m =", (24 + z.x[0]) / 5, " (44/9 =", 44/9, ")")
+for gam in [0.375, 0.5, 0.75, 1, 1.5, 2, 4]:
+    print(f"x >= {gam} * Delta_A: r/m = {run(None, [(row(x=-1, g=gam, u=gam, dO=gam, q=gam), 0)])[0]:.6f}")

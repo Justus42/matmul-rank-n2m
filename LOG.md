@@ -5989,3 +5989,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/literatur/auftrag-gemini-deep-research-sl2-netz.md`: Räume von Matrizen auf P², Kronecker-Köcher und konstanter Jordan-Typ, Strassen- und Koszul-Gleichungen, Grenzrang von ⟨3,2,m⟩, KI-gestützte Arbeiten 2025–2026.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Websuche durch den Begleitchat.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertdreiundneunzigster Teil: Lean-Paket K, vierter Gemini-Teil, Aufträge überarbeitet
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-k.md` zu Lean-Paket K (PR #961, Nr. 23–24). Actions sind grün, kein `sorry`. Die offenen Übergänge an Nr. 24 sind als eigene Sätze geschlossen. Statt F(t) wird ein generisches t ∈ F gewählt.
+- Vierter Gemini-Teil unverändert an `gemini-app-m1-m2-einschaetzung.md` angehängt, Lesenotiz um §9 ergänzt. Die LP-Rechnung `begleitchat-lp-kappe-c.py` ist erweitert:
+  - Bei Δ_A = 0 liegt die Decke bei 44/9.
+  - Eine Zeile x ≥ γΔ_A hebt höchstens bis knapp 4,87.
+- Auftrag `auftrag-claudecode-reale-verfahren.md` geht jetzt an Codex oder Claude Code. Neu ist ein optionaler Punkt zum gestörten Büschel (h₀, h₁, h₂, a).
+- Auftrag `auftrag-chatgpt-sl2-netz.md` ist neu gefasst. Gefragt ist jetzt die nichtgenerische Sekantenanordnung bei Δ = 0, weil der Rangabfall auf der Konik trivial bezahlt ist.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.

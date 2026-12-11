@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Auftrag an ChatGPT: das sl₂-Netz der Kreuzoperatoren (M1 und M2 als ein Objekt)
+# Auftrag an ChatGPT: das sl₂-Netz der Kreuzoperatoren und seine Sekantenanordnung
 
 Außerhalb der Stufen. Repo `Justus42/matmul-rank-n2m`, Zweig `main`. Keine Repo-Änderung, kein Lean. Kleine Rechnungen sind erlaubt, mit Code und unveränderter Ausgabe.
 
@@ -8,7 +8,7 @@ Außerhalb der Stufen. Repo `Justus42/matmul-rank-n2m`, Zweig `main`. Keine Repo
 
 - `erkundung/steigung-fuenf/chatgpt-m2-kreuzraum.md`: dein M2-Bericht.
 - `erkundung/steigung-fuenf/chatgpt-moonshot-hasse-paarraum.md`: §1 (P(z), S_raw, Hasse-Ableitungen, G).
-- `erkundung/steigung-fuenf/pruefung-m2-m3-gemini.md`: §5 (Kopplung an u_A, sl₂-Bündel, k×(generisch) ≤ g_A) und §2 (Kappe c im vollen LP).
+- `erkundung/steigung-fuenf/pruefung-m2-m3-gemini.md`: §5 (Kopplung an u_A, sl₂-Bündel, k×(generisch) ≤ g_A), §2 (Kappe c) und §9 (zwei Mauern, Leiter der Minimalindizes).
 - `erkundung/steigung-fuenf/claude/fable-m3-stoerung.md`: §§3–4 (Defektbilanz (Z), Paarraum als Linkskern von R).
 - `erkundung/steigung-fuenf/begleitchat-m2-sl2-pruefung.py`: HK-Zahlen zum Netz.
 
@@ -23,27 +23,36 @@ Außerhalb der Stufen. Repo `Justus42/matmul-rank-n2m`, Zweig `main`. Keine Repo
   - D_J aus M2 ist ein Punkt mit det = 1.
 - Ein innerer Basiswechsel H wirkt als Konjugation M ↦ HMH⁻¹.
 - Der generische Rang des Netzes ist mindestens r − 3m − g_A. Daraus folgt k×(generisch) ≤ g_A.
-- Bisher entstehen nur obere Schranken für Kreuzgrößen. Untere Schranken, die Δ_A oder Δ_B belasten, fehlen.
+- Bisher entstehen nur obere Schranken für Kreuzgrößen.
+- **Wichtig:** Der generische Rangabfall auf der Konik ist höchstens g_A ≤ Δ_A. Ihn gegen Δ zu bezahlen ist trivial, und bei Δ_A = Δ_B = 0 ist er null (Lesenotiz §9).
+- Das LP steht bei erzwungenem Δ_A = 0 bei 44/9. Über 4,9 kommt man also nur, wenn auch der exakte Split-Fall gehoben wird („Mauer 1“).
 
 ## Ein Ziel
 
-**Untersuche das ganze Netz {D_M : M ∈ sl₂} als ein Objekt. Finde eine Ungleichung, in der der Rangabfall auf der Konik nach unten gegen Δ_A + Δ_B oder gegen 5m − r bezahlt wird. Oder zeige an einem Zahlenhaushalt, dass es eine solche Ungleichung mit den vorhandenen Mitteln nicht gibt.**
+**Finde eine untere Schranke für Ausgabegrößen (n₂₂ = ℓ, oder die kurzen Minimalindizes des Lift-Büschels), die aus der nichtgenerischen Entartung des Netzes kommt und auch bei Δ_A = Δ_B = 0 nicht verschwindet. Oder zeige an einem Zahlenhaushalt, dass es eine solche Schranke mit diesen Mitteln nicht gibt.**
 
-### Teilfrage 1: Aufbau (höchstens eine Seite)
+Die Entartungsstruktur nach Spaltentyp, in P(sl₂) ≅ P²:
 
-- Ist die B-seitige Hasse-Familie dieselbe Konik (u wᵀ mit w ⊥ u) und damit dasselbe P(z)? Oder ist sie eine andere Kurve? Folgt daraus eine Beziehung zwischen g_A und g_B?
-- Was ändert sich in Charakteristik 2? Dort ist I spurfrei, D_I·E = 2I = 0, und M′(z) = I.
-- Welche Größen des Netzes sind unabhängig von der Basiswahl, welche hängen nur vom Verfahren ab, und welche entsprechen den M1-Größen g, d, u, u_S?
+- Ein (1,1)-Term A_t = u_t α_tᵀ, B_t = β_t v_tᵀ gibt die Spalte (α_tᵀ M β_t)·u_t⊗v_t. Sie verschwindet auf einer Geraden, der Sekante durch die Konikpunkte z_A(t) und z_B(t).
+- (1,2)- und (2,1)-Terme verschwinden in je einem Konikpunkt.
+- (2,2)-Terme verschwinden nirgends.
 
-### Teilfrage 2: Bezahlung
+Bei Δ = 0 gilt n₁₂ = n₂₁ = 0. Dann besteht das Netz aus n₁₁ Sekantenspalten und ℓ = n₂₂ nirgends verschwindenden Spalten. Das Bild liegt im Relationsraum der Dimension r − 3m, und die Bedingung D_M·E = 0 gilt für alle M.
 
-- Gesucht ist eine Zeile, die den Rangabfall auf der Konik, die Kerne von D_M an Punkten mit det ≠ 0 und die Split-Kerne K_A, K_B aus M2 verbindet. Ein Kandidat: ein Koszul- oder Wronski-Argument entlang der Konik, das die Kernfamilie von P(z) mit den lokalen Kernen P_A, P_B vergleicht.
-- Prüfe die Zeile an HK3–HK8.
-- Prüfe sie außerdem am m = 73-Punkt aus `pruefung-m2-m3-gemini.md`: g = 6, u = 24, Δ_A = 48, r = 354.
+### Teilfrage 1: Struktur (höchstens eine Seite)
+
+- Welche Bedingungen legt die Brent-Identität der Sekantenanordnung auf? Etwa: Wie viele (1,1)-Spalten dürfen durch einen Punkt von P² gehen, ohne dass der Rang dort unter r − 3m − (Defekt) fällt?
+- Ist die B-seitige Familie dieselbe Konik?
+- Was ändert sich in Charakteristik 2? Dort ist I spurfrei und M′(z) = I.
+
+### Teilfrage 2: Schranke
+
+- Gesucht ist eine Ungleichung, die bei Δ = 0 ℓ = n₂₂ nach oben beschränkt (HK hieße ℓ ≤ m) oder Minimalindizes 2 bis 4 des Lift-Büschels ausschließt (Lesenotiz §9, Leiter: Index ≥ 5 im Mittel ergäbe 54/11).
+- Prüfe sie an HK3–HK8. Das Prüfskript zeigt, dass D_J in der Standardbasis dort entartet ist (z. B. Rang 6 statt 10 bei HK5), weil J auf vielen Sekanten liegt.
 
 ## Form
 
 - Deutsch, Marken „hergeleitet (Prosa)“, „übernommen (Quelle)“, „gerechnet (Programm)“ oder „offen“. Keine Statuswörter.
 - Am Ende eine Zeile: Welche Steigung ergäbe die neue Zeile mit der bestehenden Buchhaltung? Gerechnet, oder ausdrücklich als offen markiert.
 
-**Abbruchregel:** Höchstens zwei Teilfragen. Entstehen nur obere Schranken für Kreuzgrößen, etwa noch eine Variante von k× ≤ g_A, oder nur eine einseitige Schranke für Δ_B, dann sag das klar und hör auf.
+**Abbruchregel:** Höchstens zwei Teilfragen. Entstehen nur obere Schranken für Kreuzgrößen, nur Schranken, die bei Δ = 0 trivial werden, oder nur eine einseitige Schranke für Δ_B, dann sag das klar und hör auf.

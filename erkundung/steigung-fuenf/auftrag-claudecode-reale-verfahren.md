@@ -1,14 +1,15 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Auftrag an Claude Code: Defektmessung an echten Verfahren jenseits von HK
+# Auftrag an Codex (oder Claude Code): Defektmessung an echten Verfahren jenseits von HK
 
-Außerhalb der Stufen. Für dich gilt Regel 1 von `CLAUDE.md` wie die Ausnahme für Prüfer: Du liest nur `CLAUDE.md` und die Leseliste, nicht `PROTOKOLL.md`, `STATUS.md` oder `LOG.md`. Die Regeln 3 und 4 gelten hier nicht; die Abgabe steht unten. Keine Subagenten, keine Fremdmodelle. Fremden Code übernimmst du nicht. Fremde Daten (Zerlegungen) lädst du nur, wenn ihre Lizenz das erlaubt. Die Lizenz nennst du im Bericht.
+Außerhalb der Stufen. Lies zuerst `CLAUDE.md`; seine Regeln gelten für dich wie für jede Claude-Sitzung. Für dich gilt Regel 1 von `CLAUDE.md` wie die Ausnahme für Prüfer: Du liest nur `CLAUDE.md` und die Leseliste, nicht `PROTOKOLL.md`, `STATUS.md` oder `LOG.md`. Die Regeln 3 und 4 gelten hier nicht; die Abgabe steht unten. Keine Subagenten, keine Fremdmodelle. Fremden Code übernimmst du nicht. Fremde Daten (Zerlegungen) lädst du nur, wenn ihre Lizenz das erlaubt. Die Lizenz nennst du im Bericht.
 
 ## Leseliste
 
 - `erkundung/steigung-fuenf/chatgpt-m2-kreuzraum.md`: §1 (Normalform, n_ij, Δ_A, Δ_B), §2.1 (Kreuzoperator D). Anhang A ist ein Vorbild für Lader und Brent-Prüfung.
 - `erkundung/steigung-fuenf/begleitchat-m2-sl2-pruefung.py`: Das Netz D_M für M ∈ sl₂, die Konikfamilie M(z) und die Kopplungsgröße u_A. Du darfst es erweitern.
 - `erkundung/steigung-fuenf/claude/fable-m3-stoerung.md`: §0 (Aufbau), §1 (Defektgrößen ρ_C, δ_Y, γ, ϵ, ε₁, ρ_q), §3 (Zerlegung (Z) Δ = 2ρ_C + δ_Y + γ) und §6 (Messvorschläge).
+- `erkundung/steigung-fuenf/pruefung-m2-m3-gemini.md`: §9 (Kronecker-Breite, Schwelle für kurze Blöcke).
 - `verfahren/3x2x5-r25-hk71.json` bis `verfahren/3x2x8-r40-hk71.json`: Vergleichsdaten.
 
 ## Hintergrund in zwei Sätzen
@@ -53,7 +54,17 @@ Lässt sich eine Größe nicht eindeutig definieren, schreib das und lass sie we
    - Pflichtgrößen ausgeben, mit 2nm = 40 und der Hopcroft–Kerr-Vergleichsgröße ℓ_A − Δ_A = 2nm − r = 8 gegenüber 7 bei r = 33.
    - Zum Vergleich ein HK-artiges Verfahren mit r = 33, falls du eines aus dem Repo oder einer Konstruktion gewinnst. Sonst weglassen.
 3. **Optional, nur wenn öffentlich und lizenzrechtlich ladbar:** das in der Literatur genannte ⟨6,2,6⟩-Verfahren mit r = 56 (Kauers u. a.). Pflichtgrößen ausgeben. Nicht gefunden ist ein Befund, kein Fehler.
-4. **Optional:** Restriktionen des AlphaEvolve-Verfahrens auf ⟨3,2,5⟩. Setze eine zufällige Linearkombination der vier A-Zeilen auf null, streiche Nullterme und prüfe Brent. Das gibt Verfahren mit r > 25 und meist Δ > 0. Für zwei Restriktionen Pflicht- und Zusatzgrößen, vor allem die Prüfung von (Z).
+4. **Optional, nur für Verfahren aus Punkt 1 mit r = 5m und Δ_A > 0: das gestörte Büschel M^E(t).**
+   - Baue es nach Fable §5.
+   - Vorbild für Programm und Rahmen bei Δ = 0: `erkundung/steigung-fuenf/chatgpt-moonshot-operatorstarrheit-I.md`, Anhang A, und `claudecode-paketmessung.py`.
+   - Ausgeben:
+     - h = ℓ − rk M^E(t);
+     - die volle Verteilung der rechten Minimalindizes, insbesondere h₀, h₁, h₂;
+     - η_Δ, falls definierbar;
+     - den tatsächlichen Verlust a, aufgelöst aus h ≥ 2(ℓ − m) + η_Δ − aΔ.
+   - Die Kenngröße ist (2h₀ + h₁)/Δ_A, zum Vergleich mit der Schwelle 1,625 aus `pruefung-m2-m3-gemini.md` §9.
+   - Lässt sich M^E nicht eindeutig bauen, schreib das und lass den Punkt weg.
+5. **Optional:** Restriktionen des AlphaEvolve-Verfahrens auf ⟨3,2,5⟩. Setze eine zufällige Linearkombination der vier A-Zeilen auf null, streiche Nullterme und prüfe Brent. Das gibt Verfahren mit r > 25 und meist Δ > 0. Für zwei Restriktionen Pflicht- und Zusatzgrößen, vor allem die Prüfung von (Z).
 
 ## Ablage
 

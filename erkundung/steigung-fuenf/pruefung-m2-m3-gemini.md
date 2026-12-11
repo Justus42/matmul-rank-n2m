@@ -167,3 +167,42 @@ Fable selbst nennt (E4), ρ_q ≤ ρ_C und dim V⁺ als die nachzurechnenden Pun
   - Für die Frage, ob (KL_Δ) bei r = 5m scharf ist, taugen sie nicht.
   - Dafür braucht es Verfahren mit r = 5m und Δ > 0, etwa per Flip-Graph.
 - **Folge:** Auftrag `auftrag-claudecode-reale-verfahren.md` mit beiden Quellen (Flip-Graph bei r = 5m und AlphaEvolve ⟨4,2,5⟩).
+
+## 9. Gemini Teil 4 (zwei Mauern, Kronecker-Breite, Warnung zum sl₂-Netz)
+
+**gerechnet (Programm)** — Ergänzung in `begleitchat-lp-kappe-c.py`.
+
+- **Mauer 1 stimmt:** Mit erzwungenem Δ_A = 0 liefert das LP genau 44/9 ≈ 4,8889. Über 4,9 kommt man also nur, wenn auch der exakte Split-Fall gehoben wird. Jede Strafe für Δ_A > 0 allein endet unter 44/9.
+- **Leiter der Minimalindizes:** Die Formel r/m = 6 − 2(d+1)/(2d+1) bei Δ = 0 ist nachgerechnet:
+
+  | d | r/m |
+  |---:|---:|
+  | 2 | 24/5 |
+  | 3 | 34/7 |
+  | 4 | 44/9 |
+  | 5 | 54/11 ≈ 4,909 |
+
+  - Dass d = 4 genau mit der LP-Decke bei Δ = 0 zusammenfällt, ist eine Beobachtung, kein Zusammenhang.
+  - Beide Ketten haben keine gemeinsamen Variablen. Ohne Kopplung addieren sie sich nicht.
+- **Kronecker-Breite bei Δ > 0** (hergeleitet, nachgerechnet):
+  - Rechte Minimalindizes ≥ 2 belegen je mindestens 3 der ℓ Spalten von M^E(t). Mit Fables (M6)_Δ (X = aΔ) und 5ℓ = 6m + 5Δ − x folgt
+    **x ≥ 3η + (5 − 3a)Δ − (2h₀ + h₁)**.
+  - Das braucht die Konstante b nicht, ist also wirklich ein Weg am Kernlemma vorbei.
+  - Es braucht aber drei offene Kontrollen: a = 1 (also ε₁ = 0), die Zahl der kurzen Blöcke 2h₀ + h₁, und Fables (M6)_Δ, das nicht nachgerechnet ist.
+  - Am m = 73-Punkt (x = 18, Δ = 48, η = 0) erzwingt die Zeile 2h₀ + h₁ ≥ 78 = 1,625·Δ. Geminis Schwelle ist richtig.
+- **Ertrag des Umwegs ist klein** (gerechnet):
+
+  | Zeile x ≥ γΔ_A, γ = | r/m |
+  |---:|---:|
+  | 1 | 34/7 ≈ 4,8571 |
+  | 2 | ≈ 4,8649 |
+  | 4 | ≈ 4,8696 |
+
+  - Nach oben begrenzt durch 44/9.
+  - Er schlägt 354/73, kommt aber nicht an 4,9 heran.
+- **Warnung zum sl₂-Netz: berechtigt.**
+  - Der Rangabfall auf der Konik ist höchstens g_A ≤ Δ_A. Ihn gegen Δ zu bezahlen ist also trivial, und bei Δ = 0 ist er null.
+  - Mein Auftrag `auftrag-chatgpt-sl2-netz.md` fragte genau danach. Ich habe ihn neu gefasst.
+  - Neu ist die Frage nach der nichtgenerischen Entartung. Ein (1,1)-Term verschwindet auf der Sekante durch zwei Konikpunkte (z_A(t), z_B(t)), ein (1,2)- oder (2,1)-Term in einem Konikpunkt. Ein (2,2)-Term verschwindet nirgends.
+  - Nachgesehen: Ein A_t vom Rang 2 ist injektiv und ein B_t vom Rang 2 surjektiv, daher A_tMB_t ≠ 0 für M ≠ 0.
+  - Diese Anordnung ist auch bei Δ = 0 nicht trivial, und damit ein Kandidat für Mauer 1.

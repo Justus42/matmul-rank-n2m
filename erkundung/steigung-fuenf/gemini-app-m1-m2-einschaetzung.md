@@ -2,7 +2,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 # Gemini-Einschätzungen zu Hasse-Paarraum, Strategie und M2-Kreuzraum
 
-**übernommen (Quelle)** — Gemini-App, von Justus am 11.12.2026 eingebracht, unverändert. Modell nicht angegeben. Lesebasis laut Justus: ChatGPTs letzte beiden Dokumente, also wohl `forschungsstrategie-steigung-5.md` und `chatgpt-moonshot-hasse-paarraum.md` (Teil 1), sowie `chatgpt-m2-kreuzraum.md` (Teil 2). Teil 3 ist eine weitere Antwort zur Verknüpfung von M1–M3 und zu ⟨4,2,5⟩, ebenfalls von Justus eingebracht. Lesenotiz: `pruefung-m2-m3-gemini.md`.
+**übernommen (Quelle)** — Gemini-App, von Justus am 11.12.2026 eingebracht, unverändert. Modell nicht angegeben. Lesebasis laut Justus: ChatGPTs letzte beiden Dokumente, also wohl `forschungsstrategie-steigung-5.md` und `chatgpt-moonshot-hasse-paarraum.md` (Teil 1), sowie `chatgpt-m2-kreuzraum.md` (Teil 2). Teil 3 und Teil 4 sind weitere Antworten zur Verknüpfung von M1–M3 und zu ⟨4,2,5⟩, ebenfalls von Justus eingebracht. Lesenotiz: `pruefung-m2-m3-gemini.md`.
 
 ## Teil 1 — zu Hasse-Paarraum und Strategie
 
@@ -92,3 +92,50 @@ Für dein \langle 3,2,m \rangle-Projekt stecken darin vier sehr konkrete Lektion
 Konkrete Empfehlung, während Fable an M3 arbeitet
 Parallel zu Fables M3-Durchgang (und der Lean-Absicherung von 354/73) lohnt sich ein kleines, klares Skript-Experiment: AlphaEvolve-32 (\langle 4,2,5 \rangle) und Kauers-56 (\langle 6,2,6 \rangle) einmal durch die M1/M2/M3-Diagnostik schicken (inkl. \Delta_A, \Delta_B, n_{ij}, Hasse-Quotientenrang \operatorname{rk}(G\vert{}_{U_S}) und M3-Minimalindizes). Wenn Fables M3-Ergebnis vorliegt, hast du damit sofort den härtesten denkbaren Realitätstest auf dem Tisch.
 Soll ich dir für dieses Diagnose-Skript genau die Kennzahlen und Formeln zusammenstellen, die für \langle n, 2, m \rangle (speziell n = 4, m = 5) angepasst werden müssen, damit der Vergleich zu \langle 3,2,m \rangle eins zu eins aufgeht?
+
+## Teil 4 — Antwort auf PR #960 (zwei Mauern, Kronecker-Breite, Warnung zum sl₂-Netz)
+
+Erst mal sauberer Treffer von Claude zu Teil 1: Meine Schätzung c \approx 1{,}08\text{--}1{,}12 war zu optimistisch – das LP drückt offenbar die Nebenfehler so weg, dass \Delta_A \le 4x scharf bleibt, womit die Schwelle tatsächlich bei c < 21/20 hängen bleibt. Umso wertvoller ist die neue Zahl c < 59/48 (a + b < 2{,}46) als echte Marke, ab der 354/73 überhaupt erst fällt.
+Der eigentliche Durchbruch in PR #960 liegt aber in einer strukturellen Diagnose, die sich direkt aus Fables M3-Befund ergibt – und aus der sofort ein konkreter Umgehungsweg folgt, der das Lift-Kernlemma für den nächsten Steigungssprung komplett ausklammert.
+1. Die Diagnose: Zwei Mauern und die Alles-oder-Nichts-Falle in M3
+Nach PR #960 steckt das Problem nicht hinter einer Hürde, sondern hinter zwei klar getrennten Mauern:
+ * Mauer 1 (\Delta_A = 0): Selbst im exakten Split-Fall (\Delta_A = 0) steht das aktuelle LP bei 44/9 \approx 4{,}8889, also noch knapp unter 4{,}9. Solange \Delta_A = 0 nicht über 4{,}9 gehoben wird, kann keine Defektstrafe der Welt – egal wie stark M1, M2 oder das \mathfrak{sl}_2-Netz \Delta_A > 0 bestrafen – die allgemeine Steigung über 44/9 heben.
+ * Mauer 2 (\Delta_A > 0-Tal): Umgekehrt drückt das \Delta_A > 0-Tal die allgemeine Steigung derzeit von 44/9 hinunter auf 354/73 \approx 4{,}8493.
+Warum ist Fables M3 gerade an b hängengeblieben? Weil die gewählte Zielungleichung h \le \eta + b\Delta_A bei \Delta_A = 0 sofort h \le \eta erzwingt – also das volle Lift-Kernlemma (was bei \Delta_A = 0 bereits die vollständige Hopcroft–Kerr-Vermutung r \ge 5m impliziert). In dieser Form ist M3 eine Alles-oder-Nichts-Falle: Man kann damit nicht einmal 354/73 schlagen, ohne vorher das Hauptproblem bei \Delta_A = 0 vollständig gelöst zu haben.
+2. Mein konkreter Ansatz für Mauer 2: Der Kronecker-Breiten-Bypass (ohne Lift-Kernlemma!)
+Man braucht h \le \eta + b\Delta_A überhaupt nicht, um Fables a-Ergebnis gegen das 354/73-LP auszuspielen. Es reicht die elementare Kronecker-Spaltenbilanz des gestörten Lift-Büschels.
+Schau kurz auf die bereits bewiesene Zwischenbilanz bei \Delta_A = 0 aus dem Strategiedokument:
+Woher kommen diese exakten Koeffizienten? In einem linearen Büschel mit \ell Spalten belegt jeder rechte Minimalindex \varepsilon_i einen Kronecker-Block L_{\varepsilon_i} der Breite \varepsilon_i + 1. Da bei \Delta_A = 0 alle Minimalindizes \ge 2 sind, gilt mit h = h_2 + h_{\ge 3}:
+Setzt man darin h \ge 2(\ell - m) + \eta und \ell = 6m - r ein, entsteht auf den letzten Koeffizienten genau 7r \ge 34m + 4\eta - h_2.
+Und jetzt der Bypass – ganz ohne h_2 und ganz ohne Lift-Kernlemma:
+Schon die noch gröbere, unbedingte Kronecker-Breitenbilanz (jeder Index \ge 2 braucht mindestens 3 Spalten, Indizes 0 und 1 brauchen 1 bzw. 2 Spalten) lautet für ein gestörtes Lift-Büschel mit \ell + \delta_{\rm col}\Delta_A Spalten:
+Setzt man darin Fables untere Schranke h \ge 2(\ell - m) + \eta - a\Delta_A und die Split-Identität 5\ell = 6m + 5\Delta_A - x (mit x = 5r - 24m) ein, fallen die 6m komplett heraus und es bleibt:
+Vergleiche diese einzige lineare LP-Zeile mit dem aktuellen H1 + H2-Extremalpunkt bei m = 73:
+ * Dort gilt x = 18, \Delta_A = 48 (g = 6, u = 24, d_\Omega = 6, q = 12) und \eta = 0, also x / \Delta_A = 3/8 = 0{,}375.
+ * Sobald Fables Konik-Bedingung a = 1 greift, steht vor \Delta_A der Koeffizient 5 - 3 = \mathbf{2}.
+ * Das gibt ein massives Budget: Jede Schranke der Form
+(zum Beispiel ein unaugmentiertes Büschel mit \delta_{\rm col} = 0 und 2h_0 + h_1 \le \Delta_A) liefert sofort x \ge \gamma\Delta_A mit \gamma > 3/8, schneidet den m = 73-Extremalpunkt direkt ab und hebt die allgemeine Steigung über 354/73 – komplett ohne b und ohne Lift-Kernlemma. Bei x \ge \Delta_A rutscht das LP-Minimum aus dem \Delta_A \approx 0{,}66m-Tal zurück unter \Delta_A \approx 0{,}3m (Bereich \approx 4{,}86).
+Und mit dem feineren h_2-Term (4h - h_2 \le \ell + \delta_{\rm col}\Delta_A + 3h_0 + 2h_1) wächst das Störbudget bei a = 1 sogar auf 3\Delta_A:
+3. Mein Ansatz für Mauer 1 (\Delta_A = 0 über 4{,}9): Die Minimalindex-Leiter statt h \le \eta
+Auch bei \Delta_A = 0 lässt sich das Alles-oder-Nichts-Problem entschärfen. Dieselbe Kronecker-Rechnung für eine untere Schranke d an die rechten Minimalindizes ((d+1)h \le \ell, bzw. für den durchschnittlichen Minimalindex \bar\varepsilon \ge d) liefert bei \Delta_A = 0:
+| Mittlerer Minimalindex \bar\varepsilon \ge d | Steigung bei \Delta_A = 0 | Status |
+|---|---|---|
+| d = 2 | 24/5 = 4{,}8000 | bewiesen (Yang) |
+| d = 3 | 34/7 \approx 4{,}8571 | bewiesen bei h_2 = 0 |
+| d = 4 | 44/9 \approx 4{,}8889 | entspricht exakt der aktuellen \Delta_A = 0-LP-Decke |
+| d = 5 | 54/11 \approx 4{,}9091 | über 4{,}9 – ohne h \le \eta! |
+Das heißt: Für > 4{,}9 muss man bei \Delta_A = 0 nicht zwangsläufig alle rechten Minimalindizes auf \eta herunterdrücken. Es reicht, den mittleren Minimalindex (über h_2, h_3, h_4) nach oben zu treiben – und im \Delta_A = 0-LP lohnt sich der sofortige Test, ob schon eine bloße Schranke auf h_2 (zusammen mit den bereits vorhandenen DIM/Q24/LPQ-Zeilen) die 44/9-Grenze knacken kann.
+4. Konkrete Schärfung für eure beiden Wochenend-Aufträge
+Zu Auftrag 1 (Claude Code – Flip-Graph für r = 5m, \Delta > 0):
+Sehr guter Auftrag, aber erweitert die Messliste direkt um den Kronecker-Bypass. Messt an den gefundenen \Delta > 0-Verfahren (und als sofort verfügbare Zusatzprobe auch an einer auf \langle 3,2,5 \rangle restringierten Version von AlphaEvolve-32) nicht nur a und die Konik-Matrix, sondern direkt das vollständige Quadrupel:
+ * a (tatsächlicher Verlust in Fables unterer Schranke für h),
+ * \delta_{\rm col} (Spaltenzahl des gestörten Lift-Büschels minus \ell),
+ * h_0, h_1 (wie viele Minimalindizes der Grade 0 und 1 tatsächlich durch \Delta_A > 0 entstehen),
+ * h_2 und die gesamte Minimalindex-Verteilung.
+Damit wisst ihr am Montagabend sofort, ob 3a + \delta_{\rm col} + (2h_0 + h_1)/\Delta_A < 4{,}625 an realen \Delta > 0-Verfahren überhaupt hält.
+Zu Auftrag 2 (Fable/ChatGPT – \mathfrak{sl}_2-Netz):
+Hier eine wichtige Vorab-Warnung, bevor der Auftrag rausgeht:
+ * Der generische Rangabfall von D_M beim Übergang auf die Konik \det M = 0 ist einfach (r - 3m - k_\times) - (r - 3m - g_A) = g_A - k_\times. Da g_A \le \Delta_A bereits gilt, ist jede Schranke, die diesen generischen Rangabfall nach oben durch \Delta_A + \Delta_B bezahlt, automatisch trivial – und bei \Delta_A = \Delta_B = 0 steht dort schlicht 0 \le 0.
+ * Wenn das \mathfrak{sl}_2-Netz einen echten neuen Hebel liefern soll, muss der Auftrag nicht nach dem generischen Rangabfall auf \det M = 0 fragen, sondern nach der nicht-generischen Degenerationskurve in \mathbb{P}(\mathfrak{sl}_2) \cong \mathbb{P}^2: Jeder (1,1)-Term A_t M B_t = (\alpha_t^T M \beta_t)(u_t \otimes v_t) verschwindet auf der Sekantenlinie \overline{z_A(t) z_B(t)} zur Konik, während (2,2)-Terme nirgends auf \mathbb{P}^2 verschwinden. Die eigentliche Frage ist, ob das Netz \bar D_M : C_{\rm raw}^* \to V an den Schnittpunkten dieser Sekantenlinien (oder über die Syzygien des Netzes) eine untere Schranke erzwingt, die auch bei \Delta_A = \Delta_B = 0 nicht verschwindet.
+Wenn ich zwischen beiden Prosa-Schienen fürs Wochenende wählen müsste, hätte der Kronecker-Bypass in M3 (Kontrolle von \delta_{\rm col} und 2h_0 + h_1 in Fables gestörtem Büschel) klar Vorrang vor dem \mathfrak{sl}_2-Netz – weil die algebraische Mechanik bis zur exakten Schwelle 1{,}625\,\Delta_A bereits auf dem Tisch liegt und direkt auf den 354/73-Punkt zielt.
+Willst du, dass ich den kurzen Python-Sensitivitätstest für die Zeile x \ge 3\eta + \gamma\Delta_A (für verschiedene \gamma \in [0{,}5; 2]) direkt für euer bestehendes Anhang-A-LP formuliere, damit Claude Code ihn am Wochenende zusammen mit den Flip-Graph-Messungen laufen lassen kann?
