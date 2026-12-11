@@ -5948,3 +5948,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-k.md`: Lean-Paket K, Wegdatei Nr. 23–24 (G7 über F(t) und über F, ρk = 3), mit Hinweis auf die beiden offenen Übergänge an Nr. 24. Neue Paketzeilen kommen künftig ans Ende der Modulliste.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunundachtzigster Teil: Strategiesynthese Steigung 5, Moonshot Hasse-Paarraum
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien `erkundung/steigung-fuenf/forschungsstrategie-steigung-5.md` (Strategiesynthese, unverändert) und `chatgpt-moonshot-hasse-paarraum.md` (ChatGPT, unverändert) mit Lesenotiz `pruefung-strategie-und-hasse-paarraum.md`.
+  - **Strategie:** Für 4,9 braucht es x/m ≥ 1/2. Hinreichend ist eine Kappe ℓ ≤ m + c·Δ_A mit c < 21/20; diese Herleitung ist nachgerechnet. Fünf Moonshots, Priorität M1–M3.
+  - **Hasse-Paarraum:** Der Hasse-Graph w + S = G(f) gilt für alle Brent-Paare. Neue Zeilen H1 und H2, aber das LP bleibt bei 354/73, und eine hypothetische Zeile H3? gäbe nur 878/181. Damit ist der lokale Zeilenweg erschöpft.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunzigster Teil: Aufträge zu den Moonshots M2 (ChatGPT) und M3 (Fable)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-chatgpt-m2-kreuzraum.md`: gemeinsame Normalform der A- und B-Split-Abflachung und ein Kreuzraum, der Δ_A und Δ_B koppelt. Abbruch, wenn nur eine Schranke für Δ_B ohne Rückwirkung entsteht.
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-m3-stoerung.md`: Störung der Operatoridentitäten aus Moonshot I für Δ_A > 0, mit dem Hasse-Graph als möglichem Baustein. Ziel sind Konstanten a und b mit a + b < 2,1. Abschicken nur nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
