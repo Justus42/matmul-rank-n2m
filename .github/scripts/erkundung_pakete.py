@@ -61,23 +61,27 @@ def read_modules(modules_file):
 def cmd_stage(list_file, repo_root, modules_out):
     root = Path(repo_root).resolve()
     dest_dir = root / "lean" / "YangBounds"
+    try:
+        list_name = Path(list_file).resolve().relative_to(root).as_posix()
+    except ValueError:
+        list_name = list_file
     fail = False
     modules = []
     seen = {}
     for lineno, rel in read_list(list_file):
         src = (root / "erkundung" / rel).resolve()
-        where = f"{list_file}:{lineno}"
+        where = f"{list_name}:{lineno}"
         if not str(src).startswith(str(root / "erkundung") + os.sep):
-            print(f"::error file={list_file},line={lineno}::path leaves erkundung/: {rel}")
+            print(f"::error file={list_name},line={lineno}::path leaves erkundung/: {rel}")
             fail = True
             continue
         if src.suffix != ".lean" or not src.is_file():
-            print(f"::error file={list_file},line={lineno}::source missing or not a .lean file: erkundung/{rel}")
+            print(f"::error file={list_name},line={lineno}::source missing or not a .lean file: erkundung/{rel}")
             fail = True
             continue
         name = src.name
         if name in seen:
-            print(f"::error file={list_file},line={lineno}::target YangBounds/{name} already listed at line {seen[name]}")
+            print(f"::error file={list_name},line={lineno}::target YangBounds/{name} already listed at line {seen[name]}")
             fail = True
             continue
         seen[name] = lineno
@@ -86,7 +90,7 @@ def cmd_stage(list_file, repo_root, modules_out):
             if filecmp.cmp(src, dest, shallow=False):
                 print(f"STAGE|{where}|erkundung/{rel}|lean/YangBounds/{name}|IDENTICAL, kept")
             else:
-                print(f"::error file={list_file},line={lineno}::lean/YangBounds/{name} exists and differs from erkundung/{rel}")
+                print(f"::error file={list_name},line={lineno}::lean/YangBounds/{name} exists and differs from erkundung/{rel}")
                 print(f"STAGE|{where}|erkundung/{rel}|lean/YangBounds/{name}|DIFFERS")
                 fail = True
                 continue
@@ -95,7 +99,7 @@ def cmd_stage(list_file, repo_root, modules_out):
             print(f"STAGE|{where}|erkundung/{rel}|lean/YangBounds/{name}|COPIED")
         modules.append("YangBounds." + src.stem)
     if not modules and not fail:
-        print(f"::error file={list_file}::module list is empty")
+        print(f"::error file={list_name}::module list is empty")
         fail = True
     Path(modules_out).write_text("\n".join(modules) + "\n", encoding="utf-8")
     print(f"modules: {' '.join(modules)}")
