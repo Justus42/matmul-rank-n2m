@@ -5617,3 +5617,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Dateien `erkundung/char2-allgemein/claude/neon-gegenlesung-a9-dq.md` (Gemini 4 Neon in der App, unverändert: DQ §2 und (C8)–(C10) tragen) und `chatgpt-globale-operatorstarrheit.md` (ChatGPT, eigener Forschungsangriff, unverändert), gemeinsame Lesenotiz `pruefung-chatgpt-globale-operatorstarrheit.md`. Hervorgehoben: u_Ω ≥ 7 folgt direkt aus der Quotientenbasis (Q2), im Begleitchat nachgerechnet. Ideensammlung um Abschnitt 4 ergänzt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Neon und ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 10.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfundfünfzigster Teil: Globale Operatorstarrheit III (A₁₁)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/chatgpt-a11-operatorstarrheit.md` (ChatGPT, eigener Forschungsangriff, unverändert) mit Lesenotiz `pruefung-chatgpt-a11-operatorstarrheit.md`. Behauptet: Im A₁₁-Frobeniusrahmen (L = 17) ist rationaler Ergänzungsrang eins für alle u_Ω ausgeschlossen, über den Tangentensatz A11-3 an mindestens vierfachen Schnittpunkten. Für Rang zwei mit u = 8 gibt es nur Filter. §§2–3 im Begleitchat nachgerechnet; A11-1, die AF-Eingänge und A11-5 bis A11-7 sind offen. Die Gegenlesung außerhalb der Claude-Familie steht aus.
+- Ideensammlung um Abschnitt 5 ergänzt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
