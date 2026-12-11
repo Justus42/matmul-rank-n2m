@@ -5626,3 +5626,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Ideensammlung um Abschnitt 5 ergänzt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechsundfünfzigster Teil: Lesenotiz zum Lean-Bauplan
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-codex-astra-a9-lean-bauplan.md` zum Bauplan von GPT 6.2 Astra in Codex (PR #920, Datei `codex-astra-a9-lean-bauplan.md`). Der Bauplan gleicht 31 Schritte mit dem Lean-Bestand ab und schneidet fünfzehn Pakete bis `tensorRank K 3 2 9 = 45` über jedem Körper. Angemerkt: Q2 fehlt im Bauplan und könnte das Paket zum Spektral- und Brent-Budget ersetzen, wenn die Quotientenbasis vor der Defektgeraden verfügbar ist. Die Wegdatei liegt auf `main` als `3578b6e8-chatgpt-a9-wegdatei-starrheit.md`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Astra in Codex im Abo).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
