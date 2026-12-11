@@ -5815,3 +5815,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/steigung-fuenf/auftrag-claudecode-hesse-pruefstein.md` an Claude Code (Sonnet) nach Fable §5. Gefragt ist, ob es zur Hesse-Konfiguration aus zwölf Geraden mit zweidimensionalem Relationsraum lokale Blockdaten mit unabhängigen Quotientenklassen gibt. Gerechnet wird über F₇ oder F₁₃, mit Gegenprobe an Zufallsgeraden.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechsundsiebzigster Teil: Auftrag zur Forschungsrichtung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/auftrag-forschungsrichtung.md` an ChatGPT und Fable, unabhängig voneinander. Gefragt sind die drei lohnendsten Forschungsrichtungen neben der A₉-Formalisierung, jeweils mit Chance, Hauptrisiko, einem Lokal-global-Test und einem ersten Auftrag. Der Lokal-global-Test geht auf einen Hinweis von Justus zurück: Auf MathOverflow #265468 wurde eine Rangvermutung durch Tensorpotenzen mit Ziffernsummen-Schnitt widerlegt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Fable erst nach Freigabe).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
