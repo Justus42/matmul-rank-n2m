@@ -31,3 +31,6 @@ steigung-150-31/lean/paket-a9-f2/RigidQuotF2.lean
 steigung-150-31/lean/paket-a9-g/RigidIncidenceG.lean
 steigung-150-31/lean/paket-a9-g/RigidQuarticG.lean
 steigung-150-31/lean/paket-a9-g/RigidDefectG.lean
+
+# Paket H
+steigung-150-31/lean/paket-a9-h/RigidG0H.lean
