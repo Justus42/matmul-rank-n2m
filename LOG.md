@@ -5879,3 +5879,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/auftrag-chatgpt-paarraumzeile.md`: eine charakteristikfreie Verschärfung einer der Zeilen D_S ≤ u + d + q, q ≤ g + d und d_Ω ≤ d am Extremalprofil, ohne die ungeprüften Strata-Zeilen.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiundachtzigster Teil: ChatGPT zur Paarraumzeile (N0+, 354/73)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-150-31/quadratisch/chatgpt-paarraumzeile.md` (ChatGPT, unverändert) mit Lesenotiz `pruefung-chatgpt-paarraumzeile.md` und Prüfskript `begleitchat-zertifikat-n0plus.py`.
+  - Neu ist die Verschärfung N0+ der Paarraumzeile: u_S entfällt rechts, wegen der Disjunktheit (c₁²W + c₁c₂W) ∩ c₁U_S = 0 aus T7.
+  - Damit gibt das LP der charakteristikfreien Zeilen, ohne GA §1.5, die Steigung 354/73 ≈ 4,8493 > 63/13.
+  - Das ganzzahlige duale Zertifikat ist im Begleitchat exakt nachgerechnet und stimmt unter den verwendeten Zeilen.
+  - Offen sind die Gegenlesung des neuen Schritts §2.2 und die Quellen der zwei zusätzlichen Zeilen `eps-nu-us` und `DS-u-us-ell0`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo; ein kurzer Prüflauf im Begleitchat.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
