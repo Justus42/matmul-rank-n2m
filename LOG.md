@@ -5666,6 +5666,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch); Neon in der App.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
 
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechzigster Teil: Fable zu Operatorstarrheit IV, Lesenotiz zu Lean-Paket A
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/fable-gegenlesung-a11-rang2.md` (Fable über die Bridge, unverändert, rund 0,86 US-$) mit Lesenotiz `pruefung-fable-gegenlesung-a11-rang2.md`. Alle fünf Punkte tragen, mit kleinen Ergänzungen in R2.3 und R2.5. Kein Gegenfall gefunden.
+- Lesenotiz `pruefung-paket-a9-a.md` zu Lean-Paket A (PR #926, Wegdatei Nr. 1–4, Datei `RigidFrameA.lean`). Laut Bericht kein `sorry` und nur die drei Standardaxiome. Der Bau ist bisher nur vom Autor berichtet, weil Actions Dateien unter `erkundung/` nicht kompiliert.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, abgeholt, aus Teil 359); Claude Code (Opus) für Paket A.
+
 ## 11.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinundsechzigster Teil: ChatGPT zu Q2 und zum reduziblen Typ, Aufträge Workflow und Lean-Paket B
 
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
