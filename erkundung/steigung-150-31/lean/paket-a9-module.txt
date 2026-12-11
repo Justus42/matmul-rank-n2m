@@ -18,3 +18,8 @@ steigung-150-31/lean/paket-a9-c/RigidNormalC.lean
 # Paket D
 steigung-150-31/lean/paket-a9-d/RigidRowD.lean
 steigung-150-31/lean/paket-a9-d/RigidBlockD.lean
+
+# Paket E
+steigung-150-31/lean/paket-a9-e/RigidCubicE.lean
+steigung-150-31/lean/paket-a9-e/RigidContractE.lean
+steigung-150-31/lean/paket-a9-e/RigidLiftE.lean
