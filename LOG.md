@@ -5759,3 +5759,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Datei `erkundung/steigung-fuenf/chatgpt-vd0-viereck.md` (ChatGPT, unverändert) mit Lesenotiz `pruefung-chatgpt-vd0-viereck.md`. Bei d = 0 und generischer Karte ist der Vierecksfall ausgeschlossen, auch bei mehrdimensionalen Blöcken und in Charakteristik 2. Neu ist die Kanalbilanz 2b_I ≥ 4s − 3r_I; Paketträger mit höchstens sieben Geraden fallen. (VD₀) selbst bleibt offen. Nachgerechnet: (V5) und die Gegenprobe am Viereck.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (Neon und ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsiebzigster Teil: Lesenotiz zur Paketmessung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-paketmessung.md` zur Paketmessung von Claude Code (PR #937). Alle zehn Verfahren sind Brent-gültig, überall gilt h₂ = 𝔥₂ = 0, und beide Testfälle aus Fables §2.5 treffen die Erwartung. Die Messung bestätigt Programm und Formeln, entscheidet (VD₀) aber nicht. Die HK8-Relationen haben 8 Träger und 5 Richtungen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Claude Code (Sonnet) für die Messung.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
