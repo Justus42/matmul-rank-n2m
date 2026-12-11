@@ -5702,3 +5702,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-b.md` zu Lean-Paket B (PR #931, Wegdatei Nr. 5–6, `RigidWitnessB.lean`). Laut Bericht 23 Sätze ohne `sorry`. Offen für Paket C: λ ≠ 0 auf Ω.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo; Claude Code für Paket B.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierundsechzigster Teil: Fable-Auftrag zu Moonshot I, Auftrag Lean-Paket C
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-moonshot-lift-kernlemma.md`. Teil 1 ist die Gegenlesung von §§1–4 von Moonshot I. Teil 2 ist ein Ziel: das Paketlemma h₂ ≤ 4η + c·d mit c < 1, oder ein bedingter Beweis, oder ein Gegenbefund. Abgeschickt als Bridge-Batch mit Denkstufe high, nach Freigabe durch Justus.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-c.md`: Lean-Paket C (Wegdatei Nr. 7) mit H-Basis, R₀, λ ≠ 0, Unisolvenz und höchstens vier Normalen durch einen Punkt.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
