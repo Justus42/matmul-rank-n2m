@@ -9,7 +9,7 @@ Außerhalb der Stufen. Repo `Justus42/matmul-rank-n2m`, Zweig `main`. Keine Repo
 - `erkundung/claude/fable-forschungsrichtung.md`, Richtung 2.
 - `erkundung/lage-n2m.md`: Stand nach m und die A-Familie.
 - `erkundung/char2-allgemein/chatgpt-a-familie-9-11.md`: die Brücke (38) und ihre Umgebung.
-- `chatgpt-a10-ungerade.md` (Pfad laut Lagebild): die Reduktion auf u_Ω ∈ {8, 9}.
+- `erkundung/char2-allgemein/chatgpt-a10-ungerade.md`: die Reduktion auf u_Ω ∈ {8, 9}.
 - `erkundung/char2-allgemein/claude/chatgpt-globale-operatorstarrheit.md`: nur Q11 (Mischrang-Quantisierung).
 
 ## Lage
