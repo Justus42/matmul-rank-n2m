@@ -5920,3 +5920,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neon-Gegenlesung von N0+ in der Gemini-App angestoßen, mit Gesamtdatei aus Paarraumzeile und EV und einem Prompt in Schritten.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechsundachtzigster Teil: Auftrag Lean-Paket zur Steigung 354/73
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-150-31/auftrag-lean-paket-354-73.md` an Claude Code: `N0plus_moving`, ε ≤ ν + u_S, D_S ≤ u + u_S + ℓ₀, `weighted_Z354` und `lower_bound_slope_354_73` über jedem Körper. Er baut auf `N0_moving`, `weighted_Z63` und `SlopeSixtyThreeFinal.lean` auf. Ablage unter `erkundung/steigung-150-31/lean/paket-354-73/`, mit einer Pfadzeile im Paket-Workflow.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
