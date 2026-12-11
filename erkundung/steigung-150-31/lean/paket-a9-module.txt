@@ -39,3 +39,6 @@ steigung-150-31/lean/paket-a9-h/RigidG0H.lean
 steigung-150-31/lean/paket-a9-i/RigidRanksI.lean
 steigung-150-31/lean/paket-a9-i/RigidSingularI.lean
 steigung-150-31/lean/paket-a9-i/RigidSupportI.lean
+
+# Paket 354/73 (N0+ und zwei Zeilen)
+steigung-150-31/lean/paket-354-73/SlopePairSpacePlus.lean
