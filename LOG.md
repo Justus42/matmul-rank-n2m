@@ -6002,3 +6002,23 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag `auftrag-chatgpt-sl2-netz.md` ist neu gefasst. Gefragt ist jetzt die nichtgenerische Sekantenanordnung bei Δ = 0, weil der Rangabfall auf der Konik trivial bezahlt ist.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierundneunzigster Teil: sl₂-Netz (ChatGPT), Defektmessung an echten Verfahren (Codex), Hinweis zu Schemata-Sammlung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-sl2-netz.md` (ChatGPT, unverändert). Sie enthält die exakte Sekantenformel (SN) im beidseitig exakten Split und einen abstrakten linearen Zeugen bei 44/9. Keine neue Steigung.
+- Lesenotiz `erkundung/steigung-fuenf/pruefung-sl2-netz-und-reale-verfahren.md` zu dieser Datei und zum Codex-Bericht aus PR #962. Prüfskript `begleitchat-zeuge-w1.py`: Zeuge W1 für ⟨3,2,3⟩ mit r = 15 und Δ_A = Δ_B = 1 über F₂ nachgerechnet.
+  - Echte kurze Verfahren mit Δ > 0 existieren. An ihnen ist a ≥ 2, also trägt der Kronecker-Umweg nicht.
+  - AlphaEvolve ⟨4,2,5⟩ mit r = 32 hat Δ_A = Δ_B = 0. Ein Argument gegen Mauer 1 braucht deshalb eine Zutat, die nur für n = 3 gilt.
+- Neue Notiz `erkundung/literatur/dot-aviv-stack-notiz.md` (Hinweis von Dot, nicht nachgeprüft).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo, Codex.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfundneunzigster Teil: Auftrag an Fable zur Zutat, die es nur bei n = 3 gibt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-n3-zutat.md`. Gesucht ist eine Aussage über die Ω-Terme im exakten Split, die für n = 3 gilt und am AlphaEvolve-Verfahren für ⟨4,2,5⟩ verletzt ist. Dazu ein Messauftrag zum Test. Abschicken nur nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
