@@ -39,3 +39,8 @@ steigung-150-31/lean/paket-a9-h/RigidG0H.lean
 steigung-150-31/lean/paket-a9-i/RigidRanksI.lean
 steigung-150-31/lean/paket-a9-i/RigidSingularI.lean
 steigung-150-31/lean/paket-a9-i/RigidSupportI.lean
+
+# Paket J
+steigung-150-31/lean/paket-a9-j/RigidLineJ.lean
+steigung-150-31/lean/paket-a9-j/RigidCountJ.lean
+steigung-150-31/lean/paket-a9-j/RigidMeetJ.lean
