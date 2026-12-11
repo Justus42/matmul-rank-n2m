@@ -8,3 +8,6 @@ steigung-150-31/lean/paket-11/NineShortAnyChar.lean
 
 # Paket A
 steigung-150-31/lean/paket-a9-a/RigidFrameA.lean
+
+# Paket B
+steigung-150-31/lean/paket-a9-b/RigidWitnessB.lean
