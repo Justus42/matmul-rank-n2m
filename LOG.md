@@ -5684,3 +5684,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neue Aufträge `auftrag-claude-code-workflow-pakete.md` (eigener Actions-Workflow, der die Pakete `paket-a9-*` baut und auf `sorry` und Axiome prüft) und `auftrag-claude-code-a9-paket-b.md` (Wegdatei Nr. 5–6).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge (ChatGPT im Abo).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiundsechzigster Teil: Workflow für die Lean-Pakete, Literaturhinweis
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-workflow-pakete.md` zum neuen Workflow `erkundung-pakete.yml` (PR #929, Claude Code). Die Pakete unter `paket-a9-*` bauen jetzt in Actions, mit Prüfung auf `sorry` und Axiome. Paket A ist grün mit 62 Sätzen, der Negativtest mit `sorry` ist rot.
+- Literaturhinweis fürs Radar: Baragaña, Dopico, Marcaida und Roca zu inversen Problemen polynomialer und rationaler Matrizen (J. London Math. Soc., DOI 10.1112/jlms.70614; Preprint arXiv:2505.00699). Vorgeschlagen ist, ihre Grad- und Teilsummenbedingungen auf die projizierte Operatormatrix von A₁₁ anzuwenden. Einschätzung des Begleitchats: geringe Priorität. Es geht um univariate Eigenstruktur, die offenen A₁₁-Fälle liegen in ternären Linearformen. Nicht weiter verfolgt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Claude Code (Sonnet) für den Workflow.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
