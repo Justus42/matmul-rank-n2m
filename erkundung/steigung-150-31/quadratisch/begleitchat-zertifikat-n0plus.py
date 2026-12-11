@@ -1,10 +1,12 @@
+# Checks the integer dual certificate of chatgpt-paarraumzeile.md section 2.5 with exact fractions.
+# Usage: python3 begleitchat-zertifikat-n0plus.py <file with the python block from appendix A>
 from fractions import Fraction as Q
 V='x v g d e h n s t B R EE eps sig nu dT kap u dO q us ell0 ell DS aS qY L eO eta tl p aU'.split()
 E={};A={}
 def row(**kw): return {k:Q(kw.get(k,0)) for k in V}
 def eq(name,b=0,**kw):E[name]=(row(**kw),Q(b))
 def le(name,b=0,**kw):A[name]=(row(**kw),Q(b))
-src=open('/tmp/n0/src.py').read()
+src=open(__import__('sys').argv[1]).read()  # extracted python block of chatgpt-paarraumzeile.md
 lines=[l for l in src.splitlines() if l.startswith(('eq(','le('))]
 for l in lines: exec(l)
 eqw={'DIM1':25,'DIM2':6,'n=s+v':20,'ell0':-15}
