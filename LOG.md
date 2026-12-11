@@ -5848,3 +5848,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `erkundung/auftrag-chatgpt-a10-bruecke.md`: Ist die Brücke (38) charakteristikfrei? Damit wäre δ_H ≥ 1 für A₁₀ bei 2 ≠ 0 verfügbar.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Claude Code für Hesse und Paket G.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunundsiebzigster Teil: ChatGPT zur Brücke (38)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/chatgpt-a10-bruecke.md` (ChatGPT, unverändert) mit Lesenotiz `erkundung/pruefung-chatgpt-a10-bruecke.md`. Die Projektionsmethode ist charakteristikfrei. Die Schranke 44 + δ_H braucht aber L = 17, also die Frobeniusrelation und damit Charakteristik 2. Bei 2 ≠ 0 gibt die Brücke nur 45 + δ_H, also kein δ_H ≥ 1. Der Hebel aus Fables Richtung 2 trägt nicht; am Text von AF §7.1 bestätigt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
