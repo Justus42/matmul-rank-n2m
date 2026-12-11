@@ -6048,3 +6048,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Bilanz ℓ ≤ m + (s + θ − ℓ)/3, an HK, den Sechserkernen und dem Kern 24 nachgerechnet. Die Lücke in Satz T ist damit eine Schranke für die Fächerrelationen θ, vermutlich bezahlt durch Δ_B.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, dreihundertachtundneunzigster Teil: Auftrag an Fable zu Fächern und B-Defekt
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-faecher.md`. Satz T soll ohne Hypothese (U) gefasst werden: Fächerrelationen θ sollen B-Defekt kosten (s + θ − ℓ ≤ c·Δ_B) oder bei Δ_B = 0 ausgeschlossen sein. Dazu ein Messauftrag für Codex. Abschicken nur nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
