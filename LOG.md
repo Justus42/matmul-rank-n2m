@@ -5767,3 +5767,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz `erkundung/steigung-fuenf/pruefung-claudecode-paketmessung.md` zur Paketmessung von Claude Code (PR #937). Alle zehn Verfahren sind Brent-gültig, überall gilt h₂ = 𝔥₂ = 0, und beide Testfälle aus Fables §2.5 treffen die Erwartung. Die Messung bestätigt Programm und Formeln, entscheidet (VD₀) aber nicht. Die HK8-Relationen haben 8 Träger und 5 Richtungen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Claude Code (Sonnet) für die Messung.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihunderteinundsiebzigster Teil: Lesenotiz zu Lean-Paket D, Auftrag Lean-Paket E
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-d.md` zu Lean-Paket D (PR #939, Wegdatei Nr. 8–9: Zeilenmodell, Blockmodell, Begleiteigenbasis). 98 Sätze ohne `sorry`, beide Actions-Läufe grün, rund 1.500 Zeilen.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-e.md`: Lean-Paket E, Wegdatei Nr. 10–12 (Kontraktion, Kubikkern, Lifts und u + dim D = 8), zugeschnitten auf F′ und H.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Claude Code für Paket D.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
