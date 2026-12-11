@@ -34,3 +34,8 @@ steigung-150-31/lean/paket-a9-g/RigidDefectG.lean
 
 # Paket H
 steigung-150-31/lean/paket-a9-h/RigidG0H.lean
+
+# Paket I
+steigung-150-31/lean/paket-a9-i/RigidRanksI.lean
+steigung-150-31/lean/paket-a9-i/RigidSingularI.lean
+steigung-150-31/lean/paket-a9-i/RigidSupportI.lean
