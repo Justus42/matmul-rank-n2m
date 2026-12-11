@@ -5958,3 +5958,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - **Hasse-Paarraum:** Der Hasse-Graph w + S = G(f) gilt für alle Brent-Paare. Neue Zeilen H1 und H2, aber das LP bleibt bei 354/73, und eine hypothetische Zeile H3? gäbe nur 878/181. Damit ist der lokale Zeilenweg erschöpft.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunzigster Teil: Aufträge zu den Moonshots M2 (ChatGPT) und M3 (Fable)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-chatgpt-m2-kreuzraum.md`: gemeinsame Normalform der A- und B-Split-Abflachung und ein Kreuzraum, der Δ_A und Δ_B koppelt. Abbruch, wenn nur eine Schranke für Δ_B ohne Rückwirkung entsteht.
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-m3-stoerung.md`: Störung der Operatoridentitäten aus Moonshot I für Δ_A > 0, mit dem Hasse-Graph als möglichem Baustein. Ziel sind Konstanten a und b mit a + b < 2,1. Abschicken nur nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
