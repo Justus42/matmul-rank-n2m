@@ -47,3 +47,7 @@ steigung-150-31/lean/paket-354-73/SlopePairSpacePlus.lean
 steigung-150-31/lean/paket-a9-j/RigidLineJ.lean
 steigung-150-31/lean/paket-a9-j/RigidCountJ.lean
 steigung-150-31/lean/paket-a9-j/RigidMeetJ.lean
+
+# Paket K
+steigung-150-31/lean/paket-a9-k/RigidSliceK.lean
+steigung-150-31/lean/paket-a9-k/RigidOrbitK.lean
