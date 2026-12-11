@@ -5693,3 +5693,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Literaturhinweis fürs Radar: Baragaña, Dopico, Marcaida und Roca zu inversen Problemen polynomialer und rationaler Matrizen (J. London Math. Soc., DOI 10.1112/jlms.70614; Preprint arXiv:2505.00699). Vorgeschlagen ist, ihre Grad- und Teilsummenbedingungen auf die projizierte Operatormatrix von A₁₁ anzuwenden. Einschätzung des Begleitchats: geringe Priorität. Es geht um univariate Eigenstruktur, die offenen A₁₁-Fälle liegen in ternären Linearformen. Nicht weiter verfolgt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Claude Code (Sonnet) für den Workflow.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertdreiundsechzigster Teil: Moonshot I zur Operatorstarrheit, Lesenotiz zu Lean-Paket B
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/chatgpt-moonshot-operatorstarrheit-I.md` (ChatGPT, eigener Forschungsangriff, unverändert) mit Lesenotiz `pruefung-chatgpt-moonshot-operatorstarrheit-I.md`. Im exakten A-Split-Fall ist das Lift-Kernlemma eine Normalrangschranke für ein symmetrisches Büschel. Alle rechten Minimalindizes sind mindestens 2, und es gilt 7r ≥ 34m + 4η − h₂. Mit einem Paketlemma h₂ ≤ 4η + c·d und c < 1 läge die Steigung über 63/13. Das Lemma ist nicht belegt. Nachgerechnet: (M9) und (M11)–(M13).
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-b.md` zu Lean-Paket B (PR #931, Wegdatei Nr. 5–6, `RigidWitnessB.lean`). Laut Bericht 23 Sätze ohne `sorry`. Offen für Paket C: λ ≠ 0 auf Ω.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo; Claude Code für Paket B.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierundsechzigster Teil: Fable-Auftrag zu Moonshot I, Auftrag Lean-Paket C
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-moonshot-lift-kernlemma.md`. Teil 1 ist die Gegenlesung von §§1–4 von Moonshot I. Teil 2 ist ein Ziel: das Paketlemma h₂ ≤ 4η + c·d mit c < 1, oder ein bedingter Beweis, oder ein Gegenbefund. Abgeschickt als Bridge-Batch mit Denkstufe high, nach Freigabe durch Justus.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-c.md`: Lean-Paket C (Wegdatei Nr. 7) mit H-Basis, R₀, λ ≠ 0, Unisolvenz und höchstens vier Normalen durch einen Punkt.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
