@@ -5655,3 +5655,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-fable-a11-rang2-gegenlesung.md`: Gegenlesung der im Begleitchat nicht nachgerechneten Stellen von `chatgpt-a11-rang2-operatorstarrheit.md`, nämlich die Unabhängigkeit in R2.1, R2.2 bis R2.5 und R2.7. Bridge-Batch mit Denkstufe high, nur nach Freigabe der einzelnen Anfrage durch Justus.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunundfünfzigster Teil: Neon zu Operatorstarrheit III, Fable abgeschickt, Auftrag Lean-Paket A
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/char2-allgemein/claude/neon-gegenlesung-a11-operatorstarrheit.md`: Gemini 4 Neon in der App, unverändert. Die AF-Eingänge, A11-1 sowie A11-5 bis A11-7 von `chatgpt-a11-operatorstarrheit.md` tragen nach Neon in allen fünf Schritten. Damit sind die Stellen gegengelesen, die die Lesenotiz offen ließ. §§2–3 (Tangentensatz, Zählung) hat bisher nur der Begleitchat nachgerechnet, außerhalb der Claude-Familie noch niemand.
+- Fable-Batch zu `auftrag-fable-a11-rang2-gegenlesung.md` abgeschickt (`claude:msgbatch_01PGQPxGJFqezCBjjfPySJzc`, Ref `67145e3`, Denkstufe high), nach Freigabe durch Justus.
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-a.md`: Lean-Paket A des Bauplans (Wegdatei Nr. 1–4). Ablage unter `erkundung/steigung-150-31/lean/paket-a9-a/`, Bau nach Bericht 11, `lean/` bleibt unverändert.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch); Neon in der App.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
