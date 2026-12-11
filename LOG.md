@@ -5741,3 +5741,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Messauftrag und zwei Testfälle für Claude Code.
 - Verbrauch: keine Subagenten; zwei Fremdmodell-Anfragen über die Bridge (Fable, zusammen rund 2,88 US-$).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertachtundsechzigster Teil: Auftrag Paketmessung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-claudecode-paketmessung.md` an Claude Code (Sonnet). Er misst exakt h₂, 𝔥₂, Relationsträger, den Rang der k_ω und die Injektivität von τ_w an HK3 bis HK8, an Summen und an den beiden Testfällen aus Fables §2.5 (η > 0, B_f ≠ 0).
+- ChatGPT arbeitet an (VD₀) im Vierecksfall; den Auftrag hat Justus im Chat übergeben.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
