@@ -6022,3 +6022,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-n3-zutat.md`. Gesucht ist eine Aussage über die Ω-Terme im exakten Split, die für n = 3 gilt und am AlphaEvolve-Verfahren für ⟨4,2,5⟩ verletzt ist. Dazu ein Messauftrag zum Test. Abschicken nur nach Freigabe durch Justus.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechsundneunzigster Teil: Fable zur Zutat für n = 3, Literaturbericht zum sl₂-Netz, Auftrag Schnittgraph
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/claude/fable-n3-zutat.md` (Fable, Bridge-Batch, unverändert). Inhalt:
+  - Faserschranke (F) |Ω_y| + dim X^y ≤ n und für n = 3 die Zwei-Geraden-Regel (Z3);
+  - Satz T: Unter Hypothese (U) gilt im exakten Split ℓ ≤ m.
+- Lesenotiz `pruefung-fable-n3-zutat.md` mit den Skripten `begleitchat-hk-schnittgraph.py` und `begleitchat-ae-schnittgraph.py`.
+  - (F) nachgerechnet.
+  - HK5–HK8 haben Kreise als Schnittgraphen.
+  - Am ⟨4,2,5⟩-Verfahren gilt (U) vollständig, und der Schnittgraph ist dreiregulär. Gebrochen ist nur die Blockfüllung, die n = 3 braucht.
+  - Lücke: (U).
+- Neuer Auftrag `auftrag-codex-schnittgraph.md`: (U), (F) und der Schnittgraph an HK3–HK8, an den F₂-Sechserkernen und am Blockkern m = 24.
+- Neue Dateien `erkundung/literatur/gemini-deep-research-sl2-netz.pdf` (Gemini Deep Research, unverändert) mit Notiz. Keine Vorarbeit zum Netz D_M gefunden; der Grenzrang von ⟨3,2,3⟩ ist 14.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch, nach Freigabe, rund 2,40 $); Gemini Deep Research im Abo.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
