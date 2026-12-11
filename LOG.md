@@ -5879,3 +5879,52 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/auftrag-chatgpt-paarraumzeile.md`: eine charakteristikfreie Verschärfung einer der Zeilen D_S ≤ u + d + q, q ≤ g + d und d_Ω ≤ d am Extremalprofil, ohne die ungeprüften Strata-Zeilen.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertzweiundachtzigster Teil: ChatGPT zur Paarraumzeile (N0+, 354/73)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-150-31/quadratisch/chatgpt-paarraumzeile.md` (ChatGPT, unverändert) mit Lesenotiz `pruefung-chatgpt-paarraumzeile.md` und Prüfskript `begleitchat-zertifikat-n0plus.py`.
+  - Neu ist die Verschärfung N0+ der Paarraumzeile: u_S entfällt rechts, wegen der Disjunktheit (c₁²W + c₁c₂W) ∩ c₁U_S = 0 aus T7.
+  - Damit gibt das LP der charakteristikfreien Zeilen, ohne GA §1.5, die Steigung 354/73 ≈ 4,8493 > 63/13.
+  - Das ganzzahlige duale Zertifikat ist im Begleitchat exakt nachgerechnet und stimmt unter den verwendeten Zeilen.
+  - Offen sind die Gegenlesung des neuen Schritts §2.2 und die Quellen der zwei zusätzlichen Zeilen `eps-nu-us` und `DS-u-us-ell0`.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT im Abo; ein kurzer Prüflauf im Begleitchat.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertdreiundachtzigster Teil: Fable-Auftrag zu N0+
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-150-31/quadratisch/auftrag-fable-gegenlesung-n0plus.md`: Gegenlesung des neuen Schritts von N0+ an drei Stellen (Disjunktheit aus T7, Injektivität von c₁ auf der Summe, Zählung in 𝒬) und der Quellen der Zeilen `eps-nu-us` und `DS-u-us-ell0`. Abgeschickt als Fable-Batch mit Denkstufe high, nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertvierundachtzigster Teil: Fable zu N0+ und zu den Strata, Lesenotiz zu Lean-Paket I
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Dateien `erkundung/steigung-150-31/quadratisch/claude/fable-gegenlesung-n0plus.md` und `fable-gegenlesung-strata.md` (Fable über die Bridge, unverändert, rund 0,93 und 1,50 US-$; Kopien vom Bridge-Zweig `fable-strata-n0plus`) mit gemeinsamer Lesenotiz `pruefung-fable-n0plus-strata.md`.
+  - **N0+:** Der neue Schritt und die beiden Zusatzzeilen tragen. 354/73 ist charakteristikfrei gedeckt unter den Eingängen der 63/13-Kette; RET-v gehört zur Rückkehrkette.
+  - **Strata:** 73/15 ist bedingt auf das nicht ausgeführte (G1). A1 und 243/50 brauchen 2 ≠ 0 und heben allein nur auf 606/125. 44/9 und 93/19 gelten nur bei d_Ω = 0. Ohne Stratum bleibt es bei 606/125 bzw. 63/13. Neu ist A1\*: Die Lücke in Charakteristik 2 ist genau δ_T.
+- Lesenotiz `erkundung/char2-allgemein/claude/pruefung-paket-a9-i.md` zu Lean-Paket I (PR #954, Nr. 18–20, G1–G4), Actions grün.
+- Verbrauch: keine Subagenten; zwei Fremdmodell-Anfragen über die Bridge (Fable, abgeholt, aus Teil 381 und 383); Claude Code für Paket I.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertfünfundachtzigster Teil: Aufträge LP mit N0+ (ChatGPT), Lean-Paket J; Neon-Gegenlesung von N0+
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-150-31/quadratisch/auftrag-chatgpt-lp-n0plus.md`: N0+ in den LP-Systemen für 2 ≠ 0 (mit odd-Zeilen, mit und ohne A1) und für Charakteristik 2 (mit A1\*).
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-j.md`: Lean-Paket J, Wegdatei Nr. 21–22 (G5, G6), mit Hinweis auf die Einschränkung von G3 auf den Grundkörper.
+- Neon-Gegenlesung von N0+ in der Gemini-App angestoßen, mit Gesamtdatei aus Paarraumzeile und EV und einem Prompt in Schritten.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 11.12.2026 · Erkundung außerhalb der Stufen, dreihundertsechsundachtzigster Teil: Auftrag Lean-Paket zur Steigung 354/73
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/steigung-150-31/auftrag-lean-paket-354-73.md` an Claude Code: `N0plus_moving`, ε ≤ ν + u_S, D_S ≤ u + u_S + ℓ₀, `weighted_Z354` und `lower_bound_slope_354_73` über jedem Körper. Er baut auf `N0_moving`, `weighted_Z63` und `SlopeSixtyThreeFinal.lean` auf. Ablage unter `erkundung/steigung-150-31/lean/paket-354-73/`, mit einer Pfadzeile im Paket-Workflow.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
