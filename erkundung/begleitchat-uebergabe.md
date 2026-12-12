@@ -122,7 +122,18 @@ Die Kette:
 - Ein Fable-Lauf kostet etwa 2 bis 2,70 US-$ und läuft 10 bis 20 Minuten. Freigabe je Anfrage durch Justus.
 - Der Begleitchat rechnet jeden Befund selbst nach, mit eigenen kleinen Skripten (`begleitchat-*.py`).
 - Codex' Lader und Prüfer sind in `codex-*.py` wiederverwendbar. Die Verfahren aus `codex-schlupfsuche.py --dump` entstehen bei jedem Lauf neu.
-- Der nächste LOG-Teil ist der **vierhundertzwanzigste**. Stand 12.12., 12:50: R(⟨3,2,16⟩) = 79 über jedem Körper (F₂ aus PR dieses Teils, Fano-Paar). Fable `claude/fable-dichte.md`: Verklebungssatz, Kantenlemma, 69/14 ist die Grenze der Pappus-Klasse 𝔓. m = 13 bisher in allen geprüften Klassen negativ. Für Lean offen: m = 14 (Codex, wartet), m = 16 über F₂. Dot: R ≤ 5m − ⌊m/14⌋ für m ≥ 3, K ≠ F₂. Stand 12.12., 11:45: m = 14 mit 69 über jedem Körper außer F₂ (PR #990); Lean für 74/79 über jedem Körper außer F₂ und 83 bis 84 bei m = 17 (PR #988); m = 13 in der Zwei-Keime-Klasse negativ. Für morgen: Lean m = 14, Prüfung nach Abschnitt 5, Palomar, Mail an Yang. m = 14 mit 69 über GF(3)/GF(4) aus überlappenden Keimen (ChatGPT M7, Lesenotiz §9); Ersparnis ℓ − m ≤ e/2 nach Fables Satz 2, längere Ketten nur mit kleinerem D. F₂: ⟨3,2,17⟩ mit 84 (PR #985, Lesenotiz §8), 5m damit über jedem Körper unterschritten. Literatur zweifach (ChatGPT, Gemini, Lesenotiz §6, §7): kein Verfahren unter 5m bekannt. Fable (PR #984): Mechanismus und F₂-Kandidat ⟨3,2,17⟩ mit 84, Codex misst M1. Stand 12.12., 10:45: Ränge 74/79 über jedem Körper ≠ F₂ (symbolisch über F₂[t, 1/(t(t+1))], PR #982). Korrektur: Hopcroft–Kerr beweisen für 3×2×m über F₂ keine Untergrenze 5m (Literaturbericht ChatGPT, Lesenotiz §6), F₂ ist offen. Stand 12.12., 10:30: Ränge 74/79 über jedem Körper der Charakteristik ≠ 2 und über jedem Körper mit F₄, F₈ oder F₃₂ (Lean für ≠ 2, 3 und F₄ in PR #979). Offen: F_{2^p} für p ≥ 7, F₂(t), kleinste Breite, Literatur. Fable-Batch `claude:msgbatch_01EDRYjketgjDd7p4oxCfwUN` läuft. Codex-Aufträge nennen immer das Repo `github.com/Justus42/matmul-rank-n2m` (Justus, 12.12.2026).
+- Der nächste LOG-Teil ist der **vierhunderteinundzwanzigste**.
+
+### Stand 12.12.2026, 15 Uhr (für den nächsten Chat zuerst lesen)
+
+Alles vorbehaltlich einer Prüfung nach Abschnitt 5. Zertifikate liegen in `erkundung/steigung-fuenf/pappus/`; jedes wurde vom Begleitchat mit eigenen Prüfern (`begleitchat-pruefung-*.py`) nachgerechnet.
+
+- **Ränge (Lean in `erkundung/steigung-150-31/lean/paket-pappus/`):** R(⟨3,2,14⟩) = 69, R(⟨3,2,15⟩) = 74, R(⟨3,2,16⟩) = 79 über jedem Körper mit mindestens drei Elementen. R(⟨3,2,16⟩) = 79 über jedem Körper (`rank16`). Bei m = 17 gilt 83 ≤ R ≤ 84 in Charakteristik 2.
+- **Steigung:** Obergrenze 69/14 (K ≠ F₂), 79/16 (F₂). Untergrenze 1722/355 bei 2 ≠ 0 (Lean, `paket-1722-355`, PR #1000), sonst 63/13 (geprüft) bzw. 354/73 (Erkundung). Nach Dot: R ≤ 5m − ⌊m/14⌋ für m ≥ 3, K ≠ F₂.
+- **Literatur:** Zwei Berichte (ChatGPT, Gemini): Ein Verfahren unter 5m war für ⟨3,2,m⟩ nicht bekannt. Hopcroft–Kerr beweisen 5m nur für p ≤ 2 und p = n = 3 (modulo 2).
+- **Mechanismus:** Fable (`claude/fable-pappus-mechanismus.md`, `claude/fable-dichte.md`). Satz 3 und 4 sind von ChatGPT gegengelesen, Satz 8 von Neon (Richtung (ii) ⇒ (i) trägt). Die Grenze 69/14 in der Klasse 𝔓 (Satz 10) gilt nur mit Vorbehalt. m = 13 ist in allen geprüften Klassen negativ.
+- **Untergrenze:** Fable (`steigung-150-31/claude/fable-354-73-hebel.md`): Die Beweisfamilie ist bei 1722/355 gedeckelt; der Hebel der zweiten Rückkehr trägt nicht.
+- **Morgen:** Prüfung nach Abschnitt 5 (Verfahren und Lean-Sätze), Palomar-Eintrag (Umfang entscheidet Justus), Entwurf der Mail an Yang (eventuell auch an Tsyganov et al. und Sedoglavic). Danach die Fortsetzung von A₉ (Pakete M bis O).
 
 ## Stand vom 10.12.2026, 23:30 Uhr (älter)
 

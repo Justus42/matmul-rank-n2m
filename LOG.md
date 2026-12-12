@@ -6300,3 +6300,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Codex hat den Lean-Auftrag (paket-1722-355) erhalten.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT, Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertzwanzigster Teil: Lean für 1722/355, Gegenlesung des Verklebungssatzes
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Codex, Lean (PR #1000, `paket-1722-355/`): `lower_bound_slope_1722_355 (K) [Field K] (hTwo : (2 : K) ≠ 0) (m : ℕ) : 1722 * m ≤ 355 * tensorRank K 3 2 m`, dazu Fables L1 und L2 (Formel für `wD0`, dim Mw ≤ 6v) und das Skript C1. Der Begleitchat hat gesichtet: „Build lean/“ grün, kein `sorry`, `native_decide`, `admit` oder `axiom`. Der Lauf „Build listed packages“ lief bei der Sichtung noch.
+- `pappus/antigravity-gegenlese-satz8.md` (Antigravity, Gemini 4 Neon): Gegenlesung von Fables Verklebungssatz.
+  - (ii) ⇒ (i) trägt. Das ist die Richtung, auf der die Konstruktionen beruhen (m = 14, F₂ bei m = 16).
+  - (i) ⇒ (ii) gilt so nicht, sobald die Verklebung neue Fächerrelationen erzeugt (ΔD > 0). Die richtige Form ist dim U₀^⊥ = 2 + ΔD. Neon gibt eine Reparatur an.
+  - Dazu kleinere Lücken: der Begriff „zulässig“, die Mehrdeutigkeit von σ(Ω₀), Bedingungen in der Fall-Tabelle und der Fall zweier Kanten an derselben Ecke.
+- Folge für Satz 10 (Grenze 69/14 in der Klasse 𝔓): Ob sein Beweis die Richtung (i) ⇒ (ii) benutzt, ist zu prüfen. Bis dahin gilt die Grenze nur mit Vorbehalt.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex, Antigravity.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
