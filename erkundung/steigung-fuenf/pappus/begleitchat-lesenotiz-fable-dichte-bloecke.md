@@ -198,3 +198,9 @@ Das stimmt mit GKS und T6 überein. Beim F₂-Orbit ist die Abweichung aus §10 
 - GKS ist noch nicht gegengelesen. Ein Nicht-OpenAI-Modell sollte das tun.
 
 **offen** — Beweis ℓ ≥ 14 für e = 2 in 𝔐; Gegenlesung der GKS; die Suche bei e = 4 mit GKS als Filter, die ChatGPT vorschlägt.
+
+## 12. Nachtrag: Gegenlesung der Geradenkomponenten-Schranke (Gemini)
+
+**übernommen (Quelle)** — `gemini-gegenlesung-gks.md` (Gemini-App mit Begleitdatei). Urteil zu §2.3 (Herleitung der GKS) und §2.4 (reiner Fall, Zyklenzahl, auch in Charakteristik 2): **trägt**, ohne fehlerhaften Schritt. Gemini präzisiert zwei Formulierungen: „liegen in s(S)“ meint den Raum, und die primale Kompression in §2.4 benutzt stillschweigend die η-Normierung aus §2.3. Damit ist die Schranke von einem Modell außerhalb von OpenAI gegengelesen.
+
+**offen** — Fable-Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1` zur Schranke ℓ ≥ 14 läuft. ChatGPT sucht bei e = 4 mit der GKS als Filter.
