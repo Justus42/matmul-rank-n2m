@@ -6457,3 +6457,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Gegenlesung: A und B tragen, C und D mit Reparatur. T6: Bei allen zwölf x = 1-Kernen verletzt genau eine Richtung ihr Kollapsbudget um eins, und der minimale Teilkern ist der Q-Träger. T7 bestätigt die Vorhersagen am 64er. Zwei Kerne vom Begleitchat nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §10.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebenunddreißigster Teil: Kollapsfilter, Starrheitstransfer und Geradenkomponenten-Schranke
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-t8-kollapsfilter.md` mit `chatgpt-t8-obstruktionen/`, `chatgpt-starrheit-transfer.md`, `chatgpt-whiteley-geradenkomponenten.md` und der neue Prüfer `begleitchat-pruefung-teilkern.py`.
+- T8: Bei ℓ = 13 (e = 2) besteht kein Kandidat Fables Filter; in jedem der 118 konstruktiven Rangmuster bleibt eine Komponente unüberdeckbar. Starrheit: Die Übersetzung trägt als Inzidenz-Hebungssystem (Whiteley). Die neue Geradenkomponenten-Schranke erklärt auch die beiden e = 4-Beinahetreffer durch einen lokalen Kollaps; die Teilkerne hat der Begleitchat exakt nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §11.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

@@ -150,3 +150,51 @@ Beides stimmt mit ChatGPT überein. Beim F₂-Orbit 0 ergibt der Ein-Gewichts-Ke
 
 - In allen bisher gefundenen Fehlversuchen ist der Mechanismus derselbe: Eine Gewichtsrichtung ist so verteilt, dass in ihrem Komplement Doppeltripel kollabieren. Die Ursache ist lokal und erkennbar. Das stützt Fables Vermutung, dass die Stichproben durch die Bauart verzerrt waren.
 - Daraus folgt nicht, dass ℓ = 13 oder 12 möglich ist. Der nächste sinnvolle Schritt ist Fables Test T8: eine Suche, die genau diese Kollapsbedingung als Vorfilter nutzt.
+
+## 11. Nachtrag: T8, Starrheitstransfer und Geradenkomponenten-Schranke (ChatGPT)
+
+**übernommen (Quelle)** — Drei Berichte:
+
+- `chatgpt-t8-kollapsfilter.md`, mit drei Obstruktionsdateien in `chatgpt-t8-obstruktionen/`;
+- `chatgpt-starrheit-transfer.md`, eine Literaturprüfung;
+- `chatgpt-whiteley-geradenkomponenten.md`, gelesen am Commit 7fa15c48.
+
+**T8 (Suche mit Fables Filtern bei ℓ = 13, e = 2):**
+
+- 81 000 Ziehungen über GF(7), GF(11) und GF(13). 11 142 vollständige Belegungen wurden geprüft, **keine besteht alle Filter**. Am häufigsten scheiterte als erste Bedingung die Straffheit, dann der Kollaps, dann das Klassenbudget.
+- Im konstruktiven Lauf gab es 118 Rangmuster und 1394 zulässige Klassenmasken. In **jedem** der 118 Muster lässt sich eine Gleichheitskomponente durch keine zulässige Klasse überdecken. Die drei Obstruktionsdateien belegen das je für einen Fall.
+- Auch eine koordinatenfreie, rein kombinatorische Stichprobe (30 000 Ziehungen) fand keinen Zeugen.
+- x wurde nie gerechnet. Das ist kein Ausschluss, aber ein deutlich stärkeres Signal als die früheren Stichproben.
+
+**Starrheitstransfer:**
+
+- Die Übersetzung trägt als projektives, gewichtetes Inzidenz-Hebungssystem im Sinne der scene analysis, nicht als ebenes Stabwerk. x entspricht den nichttrivialen Hebungen, s den Selbstspannungen. H ist eine Maxwell-Bilanz, aber keine Laman-Charakterisierung.
+- Die nächsten Quellen sind Whiteley 1989 (k-plane matroid) und Brakensiek u. a. 2024/2026 (Starrheits- und Tensorprodukt-Matroide).
+- Die Doppeltripel-Kollapse sind strukturell, keine nicht-generischen Zufälle.
+- Die Literaturangaben hat der Begleitchat nicht geprüft.
+
+**Geradenkomponenten-Schranke (GKS):**
+
+- Das ist eine neue, eigene Herleitung von ChatGPT: x(Ω) ≥ Σ_C L_C − B(T), summiert über die Zusammenhangskomponenten C je geometrischer Gerade im Komplement eines Schnitts T.
+- Sie verallgemeinert Fables Satz C auf beliebige Multiplizitäten und abhängige Spalten. Im reinen Ein-Gewichts-Fall wird sie zur Zyklenzahl eines bipartiten Graphen, also genau zu Whiteleys graphischem Fall.
+- An 14 Kernen verwirft die Schranke alle zwölf x = 1-Zeugen und lässt beide x = 0-Kontrollen durch.
+- **Neu:** Die beiden unzerlegbaren e = 4-Beinahetreffer (GF(11), ℓ = 27 und 26) scheitern je an genau einem Hyperebenenschnitt vom Rang 3. Bei ℓ = 27 ist das ein Dreifachtripel (K₃,₃), bei ℓ = 26 sind es zwei Dreifachtripel in einem nicht reinen Teilkern.
+
+**gerechnet (Programm)** — Neuer Prüfer `begleitchat-pruefung-teilkern.py`. Er baut den verkürzten Teilkern genau nach Satz B: N′_c = {β∘a : β ⊥ V_c^T}. Ergebnisse:
+
+```text
+e4-coupled-11-27, S = {7,17,19,22,23,26}:        D′ 6, e′ 1, σ_f 3, dim U 17, x 1
+e4-coupled-11-26, S = {0,1,10,15,16,18,19,20}:   D′ 7, e′ 1, σ_f 5, dim U 24, x 1  (ein Punkt mit Rang 2)
+erweitert-best-7-12, S = {1,2,3,4,6}:            D′ 6, σ_f 1, dim U 13, x 1
+F₂-Orbit 0, S = {5,6,7,8,10,11,12,13}:           D′ 8, σ_f 3, dim U 23, x 1
+```
+
+Das stimmt mit GKS und T6 überein. Beim F₂-Orbit ist die Abweichung aus §10 damit geklärt: Der exakte Teilkern gibt ChatGPTs Werte. Nach jeder Einzellöschung aus S ist x = 0; geprüft an drei Fällen. Nicht nachgerechnet: die GKS-Herleitung selbst, der vollständige Flat-Scan und T8.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Bei e = 2 und e = 4 hat jeder bisher gefundene Fehlversuch dieselbe lokale Ursache. Ein Schnitt drückt das effektive Gewicht auf eins, und dann kollabieren mehrfach besetzte Geraden über das Budget hinaus. Eine Kopplung, die die Unterraumanordnung unzerlegbar macht, verhindert das nicht.
+- T8 legt nahe, dass ℓ = 13 bei e = 2 in 𝔐 schon kombinatorisch blockiert ist. Ein Beweis fehlt. Er wäre eine Schranke ℓ ≥ 14 in 𝔐, die nicht auf Claim A beruht. Das ist eine Frage für Fable.
+- GKS ist noch nicht gegengelesen. Ein Nicht-OpenAI-Modell sollte das tun.
+
+**offen** — Beweis ℓ ≥ 14 für e = 2 in 𝔐; Gegenlesung der GKS; die Suche bei e = 4 mit GKS als Filter, die ChatGPT vorschlägt.
