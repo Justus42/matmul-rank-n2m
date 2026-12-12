@@ -164,6 +164,6 @@ sha256 584fe6cb284cc517 GF(2^2) mod 0b111 irreducible True m 14 r 69 unit-pair c
 
 - Mit Claim A, (24·14 + 7)/5 = 68,6, folgt vorbehaltlich einer Prüfung nach Abschnitt 5: **R_K(⟨3,2,14⟩) = 69 für jeden Körper der Charakteristik 3 und jeden Körper, der F₄ enthält.** Andere Körper sind noch nicht gerechnet.
 - Neue Obergrenze der Steigung: 69/14 ≈ 4,9286 in diesen Körpern.
-- Ausblick (vermutet, nicht gerechnet): Eine Kette oder ein Kreis von k Pappus-Keimen, je zwei Nachbarn mit einem gemeinsamen Term, hätte ℓ = 7k, e = k Gewichte. Gelingt σ = 0, folgt m = 6,5k und r = 32k, also die Steigung **64/13 ≈ 4,923**. Die Lücke zur geprüften Untergrenze 63/13 wäre dann 1/13.
+- Ausblick, nachgerechnet mit Fables Satz 2 (σ = 2ℓ − 2D + 3e, ℓ − m = D − ℓ − e): Daraus folgt die Ersparnis ℓ − m ≤ e/2. M7 passt dazu: ℓ = 15, D = 18, e = 2, also σ = 0 und eine Ersparnis von 1. Bei einer naiven Kette von k Keimen, in der D = 9k unverändert bleibt, wäre σ = 2 − k. Für k ≥ 3 ist das negativ, also unmöglich. Eine Steigung wie 64/13 aus Ketten oder Kreisen gibt es nur, wenn die Überlappungen auch D senken, etwa durch geteilte Punkte. Das ist **offen**, nicht vermutet.
 
 **offen** — Andere Körper bei m = 14 (ℚ, F₂(t)); kleinste Breite unter 14; Ketten und Kreise überlappender Keime; über F₂ das Analogon mit Fano-Keimen.
