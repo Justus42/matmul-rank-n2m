@@ -6436,3 +6436,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kein Block mit x = 0 bei ℓ = 13 oder 12 (Stichprobe); alle Blöcke haben x = 1 mit einer kurzen Q-Relation. Die sechs Kerne hat der Begleitchat mit eigenem Prüfer nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §7.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierunddreißigster Teil: Gegenlesung zu A₁₀ mit zwei Sondergeraden, Fable-Batch
+
+- Abgelegt: `erkundung/char2-allgemein/gemini-gegenlesung-a10-t1-zwei-sondergeraden.md` (Gemini-App, mit Begleitdatei). Urteil zu §2 und §3 des ChatGPT-Berichts: trägt. Lesenotiz: `begleitchat-lesenotiz-a10-zwei-sondergeraden.md`, Nachtrag.
+- Fable-Batch `claude:msgbatch_011jdDUaKJzDHkyo5hLk2oYJ` zur Q-Relation abgeschickt (Auftrag `pappus/claude/auftrag-fable-eine-relation.md`, ref a81aa9e8), von Justus freigegeben; Ablage als `pappus/claude/fable-eine-relation.md`. An ChatGPT vergeben: Block mit e = 4 bei ℓ = 27.
+- Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
