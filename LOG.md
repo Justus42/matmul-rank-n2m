@@ -6056,3 +6056,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/steigung-fuenf/auftrag-fable-faecher.md`. Satz T soll ohne Hypothese (U) gefasst werden: Fächerrelationen θ sollen B-Defekt kosten (s + θ − ℓ ≤ c·Δ_B) oder bei Δ_B = 0 ausgeschlossen sein. Dazu ein Messauftrag für Codex. Abschicken nur nach Freigabe durch Justus.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, dreihundertneunundneunzigster Teil: Fable zu Fächern und B-Defekt, Auftrag ε-Kalkül
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Datei `erkundung/steigung-fuenf/claude/fable-faecher.md` (Fable, Bridge-Batch, unverändert). Inhalt:
+  - Ein Fächer kommt auch bei Δ_A = Δ_B = 0 vor (Beispiel ℓ = 3, m = 5).
+  - ε-Kalkül und Satz T′: Ein Überschuss braucht total redundante Teilkerne.
+  - Drei-Punkte-Lemma D: im Drei-Punkte-Fall keine Zahlstelle Δ_B; am Kern 24 χ = 12.
+  - B-Seite: dim T ≤ (1 + σ₁)Δ_B.
+  - Offen bleibt Frage (Q).
+- Lesenotiz `pruefung-fable-faecher.md` mit Skript `begleitchat-faecherbeispiel.py`: Kernzahlen des Fächerbeispiels und die ε/σ-Tabelle nachgerechnet. Der Drei-Punkte-Fall entspricht im Wesentlichen F₂, wo Hopcroft–Kerr bekannt ist. Für den allgemeinen Fall fehlt ein Mehrpunkt-Lemma D.
+- Neuer Auftrag `auftrag-codex-epsilon.md`: C5, C1 und C7 aus Fable §7.
+- Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch, nach Freigabe, rund 2,70 $).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
