@@ -6327,3 +6327,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Beobachtung: Zeile 15 scheint nicht an Charakteristik 2 zu hängen. Dann läge auch bei 2 ≠ 0 eine Untergrenze über 1722/355 (offen).
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiundzwanzigster Teil: Vorschlag 558/115, Lageanalyse
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Codex/Astra (PR #1004, Entwurf): Untergrenzen 115r ≥ 558m in Charakteristik 2 und 335r ≥ 1626m in Charakteristik ≠ 2 (`steigung-150-31/astra-steigung-558-115.md`, `zertifikat_558_115.py`). Der Begleitchat hat das Skript im Repo ausgeführt: Identitäten, LP-Punkte mit Rest null und die Verletzung der Punkte aus #1000 und #1002 stimmen.
+- `steigung-150-31/antigravity-gegenlese-558-115-s32.md` (Antigravity, Gemini 4 Neon): §3.2 (Faktorisierung des zweiten Brent-Fehlers modulo U_S) und die Eingänge aus §2 und §3.1 mit den Lean-Sätzen abgeglichen. Urteil: trägt, in beiden Charakteristiken. §4 ist noch nicht gegengelesen.
+- `chatgpt-lageanalyse-2026-12-12.md` (ChatGPT): Schwerpunkt auf Veröffentlichung und Konstruktionen; Untergrenzen nur noch prüfen und konsolidieren; A₁₀ und B₁₀/B₁₁ ruhen lassen.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT, Antigravity.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
