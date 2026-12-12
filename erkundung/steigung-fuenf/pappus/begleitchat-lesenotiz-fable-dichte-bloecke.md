@@ -296,3 +296,35 @@ Die Budgets 3 und 5 im letzten ℓ = 13-Fall habe ich nicht nachgerechnet.
 - Satz K ist nach der Reparatur zweifach gestützt: durch die Gegenlesung und durch die acht Datenpunkte aus §14. Er darf im e = 4-Auftrag als Werkzeug dienen.
 - Satz L wartet noch auf T13 als rechnerische Gegenprobe.
 - Für die Einreichung bleibt es dabei: Beide Sätze sind Klassenaussagen und gehören nicht in den Eintrag.
+
+## 16. Nachtrag: T13 und T15, vollständige koordinatenfreie Aufzählung bei e = 2 (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-t13-aufzaehlung.md`, Programme und Rohdaten unter `chatgpt-t13-aufzaehlung/` (`enumerate.py`, `search.cpp`, `results/`). Gelesen wurde Commit 7259813. Lauf in der App von Justus.
+
+**gerechnet (Programm, Begleitchat)** — Die Programme habe ich in einem eigenen Verzeichnis neu kompiliert und laufen lassen, ℓ = 9 bis 14:
+
+```text
+ℓ    F4-Überlebende   COUNT (Stufen 0..5)        Ergebnis
+9         4           0 2 2 0 0 0                 0 bestehen
+10       19           0 11 8 0 0 0                0
+11       23           0 14 9 0 0 0                0
+12      133           0 69 63 1 0 0               0
+13      210           0 104 103 1 2 0             0
+13  --budget-only     0 0 0 0 2 0                 beide Budgetfälle scheitern weiter
+14      870           JOINT 829 41                41 bestehen, 64er = ID 837
+```
+
+Alle Zähler und Profillisten sind identisch mit den mitgelieferten. Das Rangprofil des 64er habe ich zusätzlich mit eigenem Code direkt aus `chatgpt-g2-unter-14-best-7-14-714.json` abgeleitet:
+
+- Farben R2[4,5,5], R2[6]; R1[2,3,3] und R2[4,5,5],
+- Gewichtsklassen 2, 2, 4, 6.
+
+Das passt zum Bericht.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Satz L ist damit rechnerisch bestätigt, bedingt auf Satz K und die Regeln F1, F2, F4 und das Schnittbudget. Das Programm schließt den Würfelfall dreimal (2, 1) bei ℓ = 12 durch erschöpfende Aufzählung und erzwungene Geradenvereinigung aus, also unabhängig von Fables Handargument.
+- Bei ℓ = 14 bestehen 41 Profile. Die Filter sind also nicht scharf. Fables T15-Frage „Ist der 64er das einzige?“ ist auf dieser Filterstufe mit Nein beantwortet. Ob einer der übrigen 40 realisierbar ist, bleibt offen. Für die Steigung wäre das ohnehin gleichwertig: ℓ = 14 bei e = 2 ergibt wieder 64/13.
+- Ich habe nur reproduziert, nicht den Code gegen die Regeln gelesen. Ob `search.cpp` die Regeln korrekt umsetzt, ist nicht geprüft.
+
+**Zum e = 4-Auftrag:** `claude/auftrag-fable-e4.md`. Er baut auf dem reparierten Satz K, auf T13 und auf dem Befund der gemeinsamen Gewichtslinie aus §13 auf.
