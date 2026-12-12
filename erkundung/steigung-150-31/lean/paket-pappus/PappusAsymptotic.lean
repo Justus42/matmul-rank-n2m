@@ -58,6 +58,7 @@ open scoped Topology
 theorem rank_subadditive (K : Type u) [Field K] :
     Subadditive (fun m : ℕ => (tensorRank K 3 2 m : ℝ)) := by
   intro m n
+  change (tensorRank K 3 2 (m + n) : ℝ) ≤ (tensorRank K 3 2 m : ℝ) + (tensorRank K 3 2 n : ℝ)
   exact_mod_cast rank_add_columns K m n
 
 /-- Fekete's infimum of rank per column over positive widths. -/
