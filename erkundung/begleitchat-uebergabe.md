@@ -122,7 +122,7 @@ Die Kette:
 - Ein Fable-Lauf kostet etwa 2 bis 2,70 US-$ und läuft 10 bis 20 Minuten. Freigabe je Anfrage durch Justus.
 - Der Begleitchat rechnet jeden Befund selbst nach, mit eigenen kleinen Skripten (`begleitchat-*.py`).
 - Codex' Lader und Prüfer sind in `codex-*.py` wiederverwendbar. Die Verfahren aus `codex-schlupfsuche.py --dump` entstehen bei jedem Lauf neu.
-- Der nächste LOG-Teil ist der **vierhunderteinundzwanzigste**.
+- Der nächste LOG-Teil ist der **vierhundertzweiundzwanzigste**. Nachtrag 15:35: 228/47 in Charakteristik 2 (PR #1002, Entwurf), von Fable gegengelesen, trägt mit Reparatur L1.
 
 ### Stand 12.12.2026, 15 Uhr (für den nächsten Chat zuerst lesen)
 
