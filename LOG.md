@@ -6275,3 +6275,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Keine neue Steigung.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtzehnter Teil: Fable zum Hebel der zweiten Rückkehr, A₁₀ mit Sondergeraden
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `steigung-150-31/claude/fable-354-73-hebel.md` (Fable-Batch über die Bridge), Prosa:
+  - Geschlossene Formel w(f) = c₁²f₁ + c₂²f₂ auf D₀ (Satz A); Kern von w (Satz B).
+  - Deckel r_w ≤ r_H + 2α + 2v ≤ 6v (Satz C), also G ≤ 6v. Die Ungleichung (O) ist damit kein erreichbares Ziel; an der Ecke S = v = 0 des Zertifikats ist der Hebel leer.
+  - Identität (★): 355r − 1722m + 4δ ist eine nichtnegative Kombination der Reste. Jede Verbesserung von RET hebt die Steigung mit diesen 14 Zeilen höchstens auf 1722/355 ≈ 4,8507.
+  - Nebenergebnis: In Charakteristik ≠ 2 ist δ = 0, und es folgt 355r ≥ 1722m, also die Steigung 1722/355 über 354/73. Lean-Auftrag L3 und Codex-Auftrag C1 formuliert, nicht ausgeführt.
+  - Offene Aussage (K) über den Kern von w in Charakteristik 2.
+- `char2-allgemein/chatgpt-a10-eine-rohgerade-pstern.md` (ChatGPT, Auftrag von Dot): A₁₀ bei 2 ≠ 0 mit genau einer Rohgeraden durch P_*. Der Fall wird in Prosa ausgeschlossen, auf Grundlage übernommener endlicher Kernsätze.
+- `char2-allgemein/chatgpt-a10-zwei-rohgeraden-pstern.md` (ChatGPT, Auftrag von Dot): Mit zwei Rohgeraden durch P_* ist die Doppelpaarung lokal möglich. Ein explizites lokales Modell über ℚ liegt vor. Kein Ausschluss, die globale Fortsetzung ist offen.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable); ChatGPT (zwei Chats).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
