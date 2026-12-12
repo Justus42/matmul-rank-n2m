@@ -6510,3 +6510,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neu: Fable-Auftrag `erkundung/steigung-fuenf/pappus/claude/auftrag-fable-e4.md` (e = 4, ℓ ≤ 27). Ein Batch geht erst nach Freigabe durch Justus raus.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierundvierzigster Teil: T14 bei vier Gewichten
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-t14-e4-27.md` mit den Ausschlusszeugen `chatgpt-t14-mutations-ausschluss.json` und `chatgpt-t14-crossnet-ausschluss.json`. 62 000 Ziehungen bei e = 4, ℓ = 27 mit J = 0 ergaben keinen Überlebenden; die neue Hürde ist das Mehrfachtripelbudget. Die feste Unterraumanordnung des alten gekoppelten 27ers ist laut Bericht vollständig ausgeschlossen. Daraus folgt kein Ausschluss von (4, 27).
+- Nachgerechnet mit eigenen Prüfern: Zeuge A hat x = 1, mit einem Schnitt wie im Bericht. Zeuge C hat x = 3, und der Scan findet 16 Rang-3-Schnitte mit x = 1, alle durch die Achse e₄. ChatGPT meldet dort nur einen GKS-Verstoß. Möglicherweise gibt es also auch bei J = 0 einen geradenübergreifenden Defekt (Vermutung). Neues Prüfskript `begleitchat-pruefung-schnitt-scan.py`. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §17.
+- Fable-Batch `claude:msgbatch_0144neT3KcxEH1D93MqTsCiR` (Auftrag `auftrag-fable-e4.md`) endete ohne Text, weil das Denken die Ausgabegrenze erreichte. Die Fortsetzung wartet auf die Freigabe.
+- Verbrauch: keine Subagenten, keine neue Bridge-Anfrage (Abholung kostenlos). ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
