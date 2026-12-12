@@ -6494,3 +6494,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable: Satz K (Gewichtscode jedes Blocks in 𝔐 hat Minimalabstand ≥ 8) und Satz L (bei e = 2 in 𝔐 kein Block mit ℓ ≤ 13), beide von Hand, nicht gegengelesen. Satz K hat der Begleitchat an acht Kernen geprüft; alle Daten passen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §14.
 - Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable-Fortsetzung, Batch).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiundvierzigster Teil: Gegenlesung der Sätze K und L, Lean für ⟨3,2,13⟩
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-gegenlesung-satz-k-l.md`. Das ist die Gegenlesung von Fables Satz K und Satz L durch ChatGPT, auf Commit 7259813.
+- Urteil von ChatGPT: beide tragen mit lokalen Reparaturen. Bei Satz K war die pauschale Unabhängigkeit der Verlustformen falsch. Bei Satz L fehlte im letzten Fall bei ℓ = 13 ein Zweig. Der Begleitchat hat drei neue Argumente von Hand nachvollzogen, die Budgets im letzten Fall nicht. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §15.
+- Gemergt wurde PR #1023 (Codex, Zweig `pappus-klein`). Er bringt `rank13_of_third`, also tensorRank K 3 2 13 = 64 für jeden Körper mit einem Element außer 0 und 1. Außerdem bringt er `upper_bound_floor13`, also tensorRank K 3 2 m ≤ 5m − ⌊m/13⌋ für m ≥ 3. Der Begleitchat hat vor dem Merge geprüft: CI grün, nur Standardaxiome, kein `sorryAx`, kein `native_decide`. Eine Prüfung nach Abschnitt 5 steht aus.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreiundvierzigster Teil: T13 und T15, Fable-Auftrag zu e = 4
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-t13-aufzaehlung.md` mit Programmen und Rohdaten unter `chatgpt-t13-aufzaehlung/`. Das ist die vollständige koordinatenfreie Profilaufzählung bei e = 2 durch ChatGPT, auf Commit 7259813.
+- Ergebnis: Für ℓ = 9 bis 13 besteht kein Profil (bedingt auf Satz K). Bei ℓ = 14 bestehen 41 Profile, der 64er ist eines davon. Der Begleitchat hat alle Zähler reproduziert, ebenso den Budget-Nachlauf und das Profil des 64er aus der JSON-Datei. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §16.
+- Neu: Fable-Auftrag `erkundung/steigung-fuenf/pappus/claude/auftrag-fable-e4.md` (e = 4, ℓ ≤ 27). Ein Batch geht erst nach Freigabe durch Justus raus.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

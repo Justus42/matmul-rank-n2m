@@ -260,3 +260,71 @@ Alles passt zu Satz K. Kein Block mit x = 0 verletzt ihn, und alle Verletzer hab
 - Satz L gilt nur unter σ_f = 0 und in 𝔐. Mit Claim A hat er nichts zu tun. Er ist eine Aussage über die Klasse der Konstruktionen, nicht über den Tensorrang.
 - Zwei Prüfungen fehlen. Die Gegenlesung von Satz K und Satz L durch ein Nicht-Claude-Modell; am fehleranfälligsten sind nach Fable der Fall dreimal (2, 1) bei ℓ = 12 und die UP-Zeilen bei |S| = 7. Und die vollständige Aufzählung T13.
 - Für die Einreichung ist Satz L nicht vorgesehen: ungeprüft und nur eine Klassenaussage.
+
+## 15. Nachtrag: Gegenlesung von Satz K und Satz L (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-gegenlesung-satz-k-l.md`. Gelesen wurde Commit `725981353507761eeea0fd9e035dd78ac55ae69a`. Die Gegenlesung erfolgte in der App von Justus, ohne Bridge-Anfrage.
+
+**Urteil von ChatGPT:** Beide Sätze tragen mit Reparatur. Die Reparaturen sind lokal und kommen ohne neue Strukturannahme aus. Die Abbruchregel zu Satz K greift nicht.
+
+- **Satz K**, erster eindeutig falscher Schritt: die pauschale Unabhängigkeit von Verlustformen mit verschiedenen Zweierträgern. Gegenbeispiel: Drei Terme durch dasselbe Paar reiner Punkte haben die Paarformen λ₁₂ + λ₂₃ = λ₁₃. Reparatur: Nur termdisjunkte Verlustgruppen werden addiert.
+  Dazu kommen drei weitere Reparaturen:
+  - V3 wird als Untergrenze 2j − q − 1 formuliert.
+  - „Zwei restunabhängige Spalten je Gerade“ gilt nur bei genau zwei Geraden am Punkt.
+  - Die Zeile UP, UP, P2 wird über die vier Tripeltypen vervollständigt.
+  Der Beweis braucht e = 2 an keiner Stelle.
+- **Satz L:** ChatGPT ergänzt drei Stellen.
+  - Sternargument bei ℓ = 12: ein gemeinsamer Term von B₃, C₃ außerhalb von A_*.
+  - Würfelfall dreimal (2, 1): eine Trennung in Fall A und Fall B.
+  - Letzter Fall bei ℓ = 13: Der Zweig „kein P_i trägt α“ fehlte. Die Bilanz lautet 8/3/4 statt 9/5/6.
+
+**hergeleitet (Prosa, Begleitchat)** — Drei neue Argumente von ChatGPT habe ich von Hand nachvollzogen:
+
+- **Gegenbeispiel zur Unabhängigkeit:** Es ist richtig.
+- **Würfelfall B:**
+  - Aus der Sättigung trägt jede Zelle (A_i, B_j) zwei Terme, davon höchstens einer über C₃. Jede Paarprojektion des Kernwürfels ist also voll.
+  - Damit sind mindestens vier Ecken belegt. Ohne Nachbarecken ist das genau eine Paritätsklasse.
+  - Sechs Kernterme auf vier Ecken mit höchstens zwei je Ecke (F2) ergeben mindestens zwei Doppelecken.
+  - Zwei gleichparitätige Ecken stimmen in genau einer Koordinate überein. Der gemeinsame Punkt trägt dann vier Kernterme statt drei.
+  - Das Argument trägt.
+- **Zeile UP, P3, P2:** Das 2×2-Raster hat nur zwei Diagonalen, die drei P3-Punkte brauchen aber drei verschiedene. Das Argument trägt.
+
+Die Budgets 3 und 5 im letzten ℓ = 13-Fall habe ich nicht nachgerechnet.
+
+**Folgerung, vorbehaltlich:**
+
+- Satz K ist nach der Reparatur zweifach gestützt: durch die Gegenlesung und durch die acht Datenpunkte aus §14. Er darf im e = 4-Auftrag als Werkzeug dienen.
+- Satz L wartet noch auf T13 als rechnerische Gegenprobe.
+- Für die Einreichung bleibt es dabei: Beide Sätze sind Klassenaussagen und gehören nicht in den Eintrag.
+
+## 16. Nachtrag: T13 und T15, vollständige koordinatenfreie Aufzählung bei e = 2 (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-t13-aufzaehlung.md`, Programme und Rohdaten unter `chatgpt-t13-aufzaehlung/` (`enumerate.py`, `search.cpp`, `results/`). Gelesen wurde Commit 7259813. Lauf in der App von Justus.
+
+**gerechnet (Programm, Begleitchat)** — Die Programme habe ich in einem eigenen Verzeichnis neu kompiliert und laufen lassen, ℓ = 9 bis 14:
+
+```text
+ℓ    F4-Überlebende   COUNT (Stufen 0..5)        Ergebnis
+9         4           0 2 2 0 0 0                 0 bestehen
+10       19           0 11 8 0 0 0                0
+11       23           0 14 9 0 0 0                0
+12      133           0 69 63 1 0 0               0
+13      210           0 104 103 1 2 0             0
+13  --budget-only     0 0 0 0 2 0                 beide Budgetfälle scheitern weiter
+14      870           JOINT 829 41                41 bestehen, 64er = ID 837
+```
+
+Alle Zähler und Profillisten sind identisch mit den mitgelieferten. Das Rangprofil des 64er habe ich zusätzlich mit eigenem Code direkt aus `chatgpt-g2-unter-14-best-7-14-714.json` abgeleitet:
+
+- Farben R2[4,5,5], R2[6]; R1[2,3,3] und R2[4,5,5],
+- Gewichtsklassen 2, 2, 4, 6.
+
+Das passt zum Bericht.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Satz L ist damit rechnerisch bestätigt, bedingt auf Satz K und die Regeln F1, F2, F4 und das Schnittbudget. Das Programm schließt den Würfelfall dreimal (2, 1) bei ℓ = 12 durch erschöpfende Aufzählung und erzwungene Geradenvereinigung aus, also unabhängig von Fables Handargument.
+- Bei ℓ = 14 bestehen 41 Profile. Die Filter sind also nicht scharf. Fables T15-Frage „Ist der 64er das einzige?“ ist auf dieser Filterstufe mit Nein beantwortet. Ob einer der übrigen 40 realisierbar ist, bleibt offen. Für die Steigung wäre das ohnehin gleichwertig: ℓ = 14 bei e = 2 ergibt wieder 64/13.
+- Ich habe nur reproduziert, nicht den Code gegen die Regeln gelesen. Ob `search.cpp` die Regeln korrekt umsetzt, ist nicht geprüft.
+
+**Zum e = 4-Auftrag:** `claude/auftrag-fable-e4.md`. Er baut auf dem reparierten Satz K, auf T13 und auf dem Befund der gemeinsamen Gewichtslinie aus §13 auf.
