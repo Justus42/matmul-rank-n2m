@@ -204,3 +204,28 @@ Das stimmt mit GKS und T6 überein. Beim F₂-Orbit ist die Abweichung aus §10 
 **übernommen (Quelle)** — `gemini-gegenlesung-gks.md` (Gemini-App mit Begleitdatei). Urteil zu §2.3 (Herleitung der GKS) und §2.4 (reiner Fall, Zyklenzahl, auch in Charakteristik 2): **trägt**, ohne fehlerhaften Schritt. Gemini präzisiert zwei Formulierungen: „liegen in s(S)“ meint den Raum, und die primale Kompression in §2.4 benutzt stillschweigend die η-Normierung aus §2.3. Damit ist die Schranke von einem Modell außerhalb von OpenAI gegengelesen.
 
 **offen** — Fable-Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1` zur Schranke ℓ ≥ 14 läuft. ChatGPT sucht bei e = 4 mit der GKS als Filter.
+
+## 13. Nachtrag: e = 4 bei ℓ = 27 mit GKS-Filter (ChatGPT) — ein geradenübergreifender Defekt
+
+**übernommen (Quelle)** — `chatgpt-gks27-hyperplane.md` sowie die beiden Zeugen `chatgpt-gks27-best-smallcore.json` (Kandidat 234) und `chatgpt-gks27-best-strict.json` (Kandidat 41). Die übrigen 374 Überlebenden und die Skripte liegen nur im ZIP.
+
+**gerechnet (Programm)** — Nachgerechnet mit den eigenen Prüfern:
+
+```text
+smallcore (234): rank N 29, m 25, dim W 48, dim U 72 (statt 75), also x = 3
+  Teilkern S (13 Terme): D′ 10, e′ 1, σ_f 9, dim U 41, x 1
+strict (41):     rank N 29, m 25, dim W 48, dim U 72, also x = 3
+  Teilkern S (17 Terme): D′ 11, e′ 1, σ_f 15, dim U 56, x 1
+```
+
+Das stimmt mit dem Bericht überein. Nicht nachgerechnet sind die gemeinsame Gewichtslinie J, der Rang 6 der 9×9-Matrix, die GKS-Scans über alle Flats und die Minimalität.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- **Messung:** 500 vollständig B1- und H-geprüfte Kandidaten über GF(11). 124 verletzen GKS. **Alle 376 übrigen haben x = 3.** Es gibt keinen Block.
+- **Neuer Mechanismus, den GKS nicht sieht:** Alle Kandidaten liegen auf einem gesättigten Netz aus neun Geraden. Neun lokale Räume in K⁴ mit Σ k_c = 33 haben zusammen nur Kodimension 3. Deshalb gibt es eine gemeinsame Gewichtslinie J, und bei gesättigten Dreifachschnitten liegt sie in jedem W_τ. Die skalare Inzidenzmatrix der Normalenrelationen hat Rang 6 statt 9. Daraus entstehen (9 − 6)·dim J = 3 geradenübergreifende Schlupfformen, und das ist genau x = 3.
+- Im kleinsten Teilkern gilt Σ s_C = 9, aber s = 10. Die fehlende Dimension verbindet verschiedene Geraden. **GKS ist also notwendig, aber nicht hinreichend**, auch wenn man h_C exakt rechnet.
+- **Einschränkung:** Alle 500 stammen aus unmutierten Netzen mit neun Geraden. Die Familie mit neuen Punkten lieferte keinen einzigen tragfähigen Kandidaten. Das Ergebnis ist eine Diagnose dieses Netzes, kein Ausschluss von (4, 27).
+- Für die nächste Suche bei e = 4: Gesättigte Profile mit neun Geraden sind zwangsläufig defekt. Ein Block braucht neue farbige Punkte oder ungesättigte Geradenräume, die die gemeinsame Linie zerstören. Zuerst muss dafür die Erzeugung B1-tauglicher Profile besser werden.
+
+**offen** — Gegenlesung des Mechanismus in §4 des Berichts; Fables Lauf zu ℓ ≥ 14 endete ohne Text (siehe LOG).

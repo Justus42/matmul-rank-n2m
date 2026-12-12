@@ -6471,3 +6471,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1` abgeschickt (Auftrag `pappus/claude/auftrag-fable-schranke-14.md`, ref 34229fcd), von Justus freigegeben; Ablage als `pappus/claude/fable-schranke-14.md`. ChatGPT sucht bei e = 4 mit GKS-Filter.
 - Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable, Batch).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertneununddreißigster Teil: Lean für die Untergrenzen 558/115 und 1626/335, e = 4 mit GKS-Filter, Fable ohne Text
+
+- **Lean (Codex, PR #1021, von Justus gemergt):** `erkundung/steigung-150-31/lean/paket-558-115/` mit den Endsätzen `lower_bound_slope_558_115` (558m ≤ 115·R_K für CharP K 2) und `lower_bound_slope_1626_335` (1626m ≤ 335·R_K für 2 ≠ 0). Der Begleitchat hat geprüft: beide CI-Läufe grün, Axiome laut Log nur propext, Classical.choice und Quot.sound, Wortlaut wie beabsichtigt, Verträglichkeit mit allen bekannten Obergrenzen. Nicht nach Abschnitt 5 geprüft.
+- **e = 4, ℓ = 27 (ChatGPT):** `erkundung/steigung-fuenf/pappus/chatgpt-gks27-hyperplane.md` mit zwei Zeugen. 500 Kandidaten, 376 bestehen GKS, alle mit x = 3. Neuer, geradenübergreifender Mechanismus über eine gemeinsame Gewichtslinie. Zwei Kerne und ihre minimalen Teilkerne hat der Begleitchat nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §13.
+- **Fable-Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1`:** endete mit max_tokens, nur Denken und kein Text (etwa 2,91 US-$). Fortsetzung mit `continue_from` nur nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten; keine neue Bridge-Anfrage (der Fable-Batch ist in Teil vierhundertachtunddreißig gezählt).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
