@@ -6337,3 +6337,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `chatgpt-lageanalyse-2026-12-12.md` (ChatGPT): Schwerpunkt auf Veröffentlichung und Konstruktionen; Untergrenzen nur noch prüfen und konsolidieren; A₁₀ und B₁₀/B₁₁ ruhen lassen.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT, Antigravity.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreiundzwanzigster Teil: ⟨3,2,27⟩ mit 133 Produkten über GF(7), Gegenlesung 558/115, F₂ bei kleinerer Breite, Palomar-Entwurf
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- ChatGPT, G2 (`pappus/chatgpt-pappus-g2.md`, Zertifikat `3x2x27-r133-gf7-g2.json`, Kern `chatgpt-g2-kern-gf7.json`): ein dichter Block mit vier Gewichten ohne private Terme (ℓ = 29, D = 35, x = σ = 0) ergibt ⟨3,2,27⟩ mit 133 Produkten über GF(7). Der Begleitchat hat das Zertifikat mit `begleitchat-pruefung-json.py` nachgerechnet: alle 324 Matrixeinheitenpaare stimmen, Δ_A = Δ_B = 0, 5m − r = 2. Damit ist die Steigung in Charakteristik 7 höchstens 133/27 ≈ 4,9259, also unter 69/14. Das liegt außerhalb von Fables Klasse 𝔓 und widerspricht Satz 10 nicht. Claim A gibt bei m = 27 nur R ≥ 131.
+- ChatGPT (`steigung-150-31/chatgpt-gegenlese-558-115-s4-s6.md`): §4 bis §6 von #1004 gegengelesen. Die Zeilen (7) und (11) und beide Steigungsfolgerungen tragen, in beiden Charakteristiken; kein doppelter Dimensionsabzug. Mit Neons Gegenlesung von §3.2 ist #1004 damit vollständig von zwei Nicht-Astra-Modellen gelesen.
+- ChatGPT (`pappus/chatgpt-fano-g1-f2.md`): Über F₂ gibt es in der Klasse der Keime mit 9 und 10 Termen kein Verfahren für m = 15 mit 74 oder m = 14 mit 69 Produkten; der beste Kandidat hat Rang 44 statt 45. Der Keimkatalog (`keims.json`, 2,7 MB) liegt nicht im Repo.
+- `erkundung/palomar-entwurf-pappus.md`: ChatGPT-Entwurf für einen Registry-Eintrag, nicht eingereicht.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT (vier Chats).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
