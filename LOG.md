@@ -6450,3 +6450,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - e = 4 bei ℓ = 27 und 26: kein Block, bester Abstand x = 1, auch an unzerlegbaren Kernen (nachgerechnet). Fable: Monotonie von x unter Teilkernen, Schnittbudget, Kollaps- und Keimlemma; die Q-Relation des ℓ = 12-Kerns kommt aus einem Teilkern mit fünf Termen (nachgerechnet). Kein Hindernis für die ganze Klasse. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §8 und §9.
 - Verbrauch: keine Subagenten; die Bridge-Anfrage ist in Teil vierhundertvierunddreißig gezählt.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsunddreißigster Teil: Gegenlesung von Fables Sätzen A–D, Tests T6 und T7
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-gegenlesung-eine-relation.md`, `chatgpt-t6-t7-eine-relation.md` und der Prüfer `begleitchat-pruefung-t6-richtung.py`.
+- Gegenlesung: A und B tragen, C und D mit Reparatur. T6: Bei allen zwölf x = 1-Kernen verletzt genau eine Richtung ihr Kollapsbudget um eins, und der minimale Teilkern ist der Q-Träger. T7 bestätigt die Vorhersagen am 64er. Zwei Kerne vom Begleitchat nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §10.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

@@ -119,3 +119,34 @@ coupled-11-26: rank N 28, m 24, dim W 46, dim U 71 (statt 72), Q mod W 25; Relat
 - **Grenzen:** Eine Schranke ℓ ≥ 14 für e = 2 liefert das nicht. Fable sagt das selbst. Die Vermutung „mindestens vier Richtungen bei ℓ = 14“ würde die F₂-Grenze erklären, ist aber nur schwach gestützt.
 
 **offen** — Gegenlesung der Sätze A bis D durch ein Nicht-Claude-Modell; die Tests T6 bis T10 aus Fables §7.
+
+## 10. Nachtrag: Gegenlesung der Sätze A–D und Tests T6, T7 (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-gegenlesung-eine-relation.md` und `chatgpt-t6-t7-eine-relation.md`.
+
+**Gegenlesung (ChatGPT, kein Claude-Modell):**
+
+- **Satz A** (Monotonie) trägt.
+- **Satz B** trägt, wenn σ_f(Ω) = 0 vorausgesetzt wird. Allgemein gilt σ_f(Ω∖T) = σ_f(Ω) + b(T).
+- **Satz C** trägt mit Reparatur. Die Paarformel braucht unabhängige Spalten. Sonst ist sie nur eine Untergrenze, und der volle Verlust ist |Γ| − dim W_Γ + dim(W_Γ ∩ V_c^T ∩ V_d^T). Die Additivität trägt, und daraus folgt x(Ω) ≥ Σ dim L_i − b(T).
+- **Satz D** trägt mit Reparatur. Die Fallliste war unvollständig: ℓ′ = 1, 2, 3 fehlten. Der Fall (4, 3, 2) war zu knapp begründet; ChatGPT ergänzt ihn.
+
+**Tests T6, T7 (ChatGPT):**
+
+- Bei allen zwölf x = 1-Kernen mit e = 2 im Repo gibt es **genau eine Richtung, deren Kollapsverlust das Budget um eins übersteigt**. Darunter sind die neun über ungeraden Primkörpern und die drei F₂-Orbits.
+- Bei keinem Kern sind alle Budgets eingehalten. Einen zweiten, budgetunsichtbaren Mechanismus gibt es in diesen Daten nicht.
+- Der inklusionsminimale x = 1-Teilkern ist jedes Mal **genau der Q-Träger und das Komplement der kritischen Richtung**. Das sind 5 Terme in acht Fällen, 6 in einem, 8 bei F₂.
+- T7 bestätigt Fables Vorhersagen am 64er vollständig, Budgets und Schlupfformen.
+- Einschränkung: Nur 8 der 12 kritischen Richtungen sind straff (b = 1). Fables Wort „dominante straffe Richtung“ ist also zu eng; die Kollapsvorhersage stimmt trotzdem.
+
+**gerechnet (Programm)** — Stichprobe mit eigenem Code (`begleitchat-pruefung-t6-richtung.py`). Er setzt aus dem Komplement der kritischen Richtung und der Gewichtszeile, die sie tötet, einen Kern zusammen:
+
+- `erweitert-best-13-12` (1,0): S = {0, 2, 6, 7, 11}, D = 6, dim U = 13, x = 1.
+- `unter-14-best-11-13-1102` (1,8): S = {0, 2, 5, 9, 10, 11}, D = 6, dim U = 17, x = 1.
+
+Beides stimmt mit ChatGPT überein. Beim F₂-Orbit 0 ergibt der Ein-Gewichts-Kern ebenfalls x = 1, aber mit D = 6 und dim U = 25 statt D = 8 und dim U = 23. Der Grund: Fables Teilkern behält an Punkten ohne Terme der kritischen Richtung den Rang 2, der Ein-Gewichts-Kern nicht. Für F₂ ist ChatGPTs Zahl also nicht unabhängig nachgerechnet.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- In allen bisher gefundenen Fehlversuchen ist der Mechanismus derselbe: Eine Gewichtsrichtung ist so verteilt, dass in ihrem Komplement Doppeltripel kollabieren. Die Ursache ist lokal und erkennbar. Das stützt Fables Vermutung, dass die Stichproben durch die Bauart verzerrt waren.
+- Daraus folgt nicht, dass ℓ = 13 oder 12 möglich ist. Der nächste sinnvolle Schritt ist Fables Test T8: eine Suche, die genau diese Kollapsbedingung als Vorfilter nutzt.
