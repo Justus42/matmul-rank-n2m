@@ -67,6 +67,10 @@ steigung-150-31/lean/paket-pappus/PappusDyadic.lean
 steigung-150-31/lean/paket-pappus/PappusFour.lean
 steigung-150-31/lean/paket-pappus/PappusRank.lean
 steigung-150-31/lean/paket-pappus/PappusPolynomial.lean
+steigung-150-31/lean/paket-pappus/PappusData25Q.lean
+steigung-150-31/lean/paket-pappus/PappusData25Poly.lean
+steigung-150-31/lean/paket-pappus/PappusData25Three.lean
+steigung-150-31/lean/paket-pappus/PappusLift25.lean
 steigung-150-31/lean/paket-pappus/PappusData15.lean
 steigung-150-31/lean/paket-pappus/PappusData16.lean
 steigung-150-31/lean/paket-pappus/PappusData17.lean
