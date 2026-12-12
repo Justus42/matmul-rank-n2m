@@ -6390,3 +6390,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Abgelegt dazu die Kernzeugen `chatgpt-g2-unter-14-best-*.json` und der neue Prüfer `begleitchat-pruefung-g2-unter-14.py`. Der Begleitchat hat die Rangzahlen und die drei Q-Relationen mit eigenem Code nachgerechnet; sie stimmen. H ist nicht nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §12.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtundzwanzigster Teil: Fable zu dichten Blöcken
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: die Fable-Antwort `claude/fable-dichte-bloecke-codes.md` und die Lesenotiz `begleitchat-lesenotiz-fable-dichte-bloecke.md`.
+- Inhalt: die Kennzahl θ = δ/e mit 5r = 24m + δ, ein duales Kriterium, drei Strukturlemmata und eine Vollrang-Schranke (69/14 in der Klasse 𝔐, wenn alle lokalen Ränge voll sind). Dazu fünf Rechentests.
+- Der Begleitchat hat die Kennzahlen nachgerechnet; sie stimmen. Er weist auf eine Lücke hin: Fables Ausschluss von ℓ = 12 und ℓ = 11 bei e = 2 stützt sich auf Claim A, der erst ab m = 12 gilt. ⟨3,2,11⟩ mit 54 und ⟨3,2,10⟩ mit 49 Produkten sind durch die bekannten Untergrenzen nicht ausgeschlossen.
+- Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable, Batch, von Justus freigegeben).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
