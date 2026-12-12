@@ -6550,3 +6550,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - B69 (zwei Streichungen aus dem binären F1-Kern, dazu beliebige zweidimensionale rechte Quotienten): Laut Bericht ist diese feste Familie vollständig ausgeschlossen, mit dem kleinsten Q-Defekt eins. Die Zeugen A bis E zeigen zwei Defekttypen: identische Rahmen und eine echte Q-Abhängigkeit bei vollem Rang. Ein allgemeiner Ausschluss von 69 über F₂ folgt nicht.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunundvierzigster Teil: binäre Rangoptimierung, Fable-Auftrag zu Umleitungsblöcken
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-moonshot-b64.md`. Bei der direkten binären Rangoptimierung für ⟨3,2,13⟩ war 65 das Beste, ein 64er fand sich nicht. Neu ist eine rangmetrische Barriere: An mehreren 65ern sind die Paarränge additiv, und deshalb senkt keine gemeinsame Matrixänderung beliebigen Rangs die Rangsumme. Das gilt nur lokal und ergibt keine Untergrenze. Nicht nachgerechnet; die Zeugen liegen nur im ZIP.
+- Neu: Fable-Auftrag `erkundung/steigung-fuenf/pappus/claude/auftrag-fable-umleitung.md` (Theorie der Umleitungsblöcke, Konstruktion oder Grenze für ℓ/e unter 27/4). Der Batch geht erst nach Freigabe durch Justus raus.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
