@@ -1,0 +1,11 @@
+FIELD 5 ratio patterns {(True, True, True): [1, 1, 1], (True, False, False): [1, 2, 3], (False, True, False): [2, 1, 3], (False, False, True): [2, 2, 3], (False, False, False): [2, 3, 6]}
+SEED 2 2 images 144 D [(17, 48), (18, 2256)] upper_U 37
+SEED 2 3 images 144 D [(17, 48), (18, 2256)] upper_U 37
+SEED 2 4 images 144 D [(17, 48), (18, 2256)] upper_U 37
+SEED 3 2 images 144 D [(17, 48), (18, 2256)] upper_U 37
+SEED 3 3 images 144 D [(17, 48), (18, 2256)] upper_U 37
+SEED 3 4 images 144 D [(17, 48), (18, 2256)] upper_U 37
+SEED 4 2 images 144 D [(17, 48), (18, 2256)] upper_U 37
+SEED 4 3 images 144 D [(17, 48), (18, 2256)] upper_U 37
+SEED 4 4 images 144 D [(17, 48), (18, 2256)] upper_U 37
+TOTAL 5 [(17, 432), (18, 20304)] seconds 2.157
