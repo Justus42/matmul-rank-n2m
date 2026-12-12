@@ -204,3 +204,59 @@ Das stimmt mit GKS und T6 überein. Beim F₂-Orbit ist die Abweichung aus §10 
 **übernommen (Quelle)** — `gemini-gegenlesung-gks.md` (Gemini-App mit Begleitdatei). Urteil zu §2.3 (Herleitung der GKS) und §2.4 (reiner Fall, Zyklenzahl, auch in Charakteristik 2): **trägt**, ohne fehlerhaften Schritt. Gemini präzisiert zwei Formulierungen: „liegen in s(S)“ meint den Raum, und die primale Kompression in §2.4 benutzt stillschweigend die η-Normierung aus §2.3. Damit ist die Schranke von einem Modell außerhalb von OpenAI gegengelesen.
 
 **offen** — Fable-Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1` zur Schranke ℓ ≥ 14 läuft. ChatGPT sucht bei e = 4 mit der GKS als Filter.
+
+## 13. Nachtrag: e = 4 bei ℓ = 27 mit GKS-Filter (ChatGPT) — ein geradenübergreifender Defekt
+
+**übernommen (Quelle)** — `chatgpt-gks27-hyperplane.md` sowie die beiden Zeugen `chatgpt-gks27-best-smallcore.json` (Kandidat 234) und `chatgpt-gks27-best-strict.json` (Kandidat 41). Die übrigen 374 Überlebenden und die Skripte liegen nur im ZIP.
+
+**gerechnet (Programm)** — Nachgerechnet mit den eigenen Prüfern:
+
+```text
+smallcore (234): rank N 29, m 25, dim W 48, dim U 72 (statt 75), also x = 3
+  Teilkern S (13 Terme): D′ 10, e′ 1, σ_f 9, dim U 41, x 1
+strict (41):     rank N 29, m 25, dim W 48, dim U 72, also x = 3
+  Teilkern S (17 Terme): D′ 11, e′ 1, σ_f 15, dim U 56, x 1
+```
+
+Das stimmt mit dem Bericht überein. Nicht nachgerechnet sind die gemeinsame Gewichtslinie J, der Rang 6 der 9×9-Matrix, die GKS-Scans über alle Flats und die Minimalität.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- **Messung:** 500 vollständig B1- und H-geprüfte Kandidaten über GF(11). 124 verletzen GKS. **Alle 376 übrigen haben x = 3.** Es gibt keinen Block.
+- **Neuer Mechanismus, den GKS nicht sieht:** Alle Kandidaten liegen auf einem gesättigten Netz aus neun Geraden. Neun lokale Räume in K⁴ mit Σ k_c = 33 haben zusammen nur Kodimension 3. Deshalb gibt es eine gemeinsame Gewichtslinie J, und bei gesättigten Dreifachschnitten liegt sie in jedem W_τ. Die skalare Inzidenzmatrix der Normalenrelationen hat Rang 6 statt 9. Daraus entstehen (9 − 6)·dim J = 3 geradenübergreifende Schlupfformen, und das ist genau x = 3.
+- Im kleinsten Teilkern gilt Σ s_C = 9, aber s = 10. Die fehlende Dimension verbindet verschiedene Geraden. **GKS ist also notwendig, aber nicht hinreichend**, auch wenn man h_C exakt rechnet.
+- **Einschränkung:** Alle 500 stammen aus unmutierten Netzen mit neun Geraden. Die Familie mit neuen Punkten lieferte keinen einzigen tragfähigen Kandidaten. Das Ergebnis ist eine Diagnose dieses Netzes, kein Ausschluss von (4, 27).
+- Für die nächste Suche bei e = 4: Gesättigte Profile mit neun Geraden sind zwangsläufig defekt. Ein Block braucht neue farbige Punkte oder ungesättigte Geradenräume, die die gemeinsame Linie zerstören. Zuerst muss dafür die Erzeugung B1-tauglicher Profile besser werden.
+
+**offen** — Gegenlesung des Mechanismus in §4 des Berichts; Fables Lauf zu ℓ ≥ 14 endete ohne Text (siehe LOG).
+
+## 14. Nachtrag: Fable zu ℓ ≥ 14 (Satz K und Satz L)
+
+**übernommen (Quelle)** — `claude/fable-schranke-14.md`. Erster Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1` lieferte nur Denken. Die Fortsetzung `claude:msgbatch_015HLg1sb6QhtXVZ7ezjtAcq` mit „Liefere die Antwort.“ lieferte den Text. Kosten zusammen etwa 2,91 + 1,11 US-$.
+
+**Inhalt (hergeleitet von Hand durch Fable, nicht gegengelesen):**
+
+- **Satz K:** In jedem Block aus 𝔐 (σ_f = 0, x = 0, beliebiges e) liegen außerhalb jeder Hyperebene von K^e mindestens 8 Gewichtsspalten. Der Gewichtscode hat also Minimalabstand ≥ 8. Das verallgemeinert das Keimlemma ohne „rein“ und „Budget 1“. Der Beweis ist eine Fallunterscheidung für |S| ≤ 7 mit Diagonal- und Würfelargument.
+- **Satz L:** Bei e = 2 gibt es in 𝔐 keinen Block mit ℓ ≤ 13. Der Beweis ist rein kombinatorisch über Farbprofile, mit Sternregel, Paarlemma, Gradschranke und k_α ≤ ℓ − 8. Er erklärt die T8-Obstruktionen. Der Fall obstruction-7 ist der letzte Fall in §3.
+- Für e = 4 gibt Fable fünf notwendige Bedingungen an, keine Entscheidung über (4, 27). Vermutet: ℓ ≥ 7e in 𝔐, also 64/13 als Grenze der Klasse.
+
+**gerechnet (Programm)** — Satz K an den Daten, mit dem neuen eigenen Prüfer `begleitchat-pruefung-abstand.py`. Er zählt die Spalten in jeder Hyperebene über dem Primkörper.
+
+```text
+64er (7-14-714, x = 0)           Minimalabstand 8   (Gleichheit)
+G2 kern-gf7 (e = 4, x = 0)       Minimalabstand 16
+erweitert-best-7-13 (x = 1)      Minimalabstand 5   (verletzt)
+core-gf2-best1 (e = 4, x = 1)    Minimalabstand 2   (verletzt)
+e4-coupled-11-27 (x = 1)         Minimalabstand 6   (verletzt)
+e4-coupled-11-26 (x = 1)         Minimalabstand 8   (Gleichheit; scheitert an GKS)
+gks27 smallcore/strict (x = 3)   Minimalabstand 13/17 (erfüllt; scheitert an der gemeinsamen Linie)
+```
+
+Alles passt zu Satz K. Kein Block mit x = 0 verletzt ihn, und alle Verletzer haben x ≥ 1. Satz K ist notwendig, nicht hinreichend.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Wenn Satz L hält, ist bei e = 2 in 𝔐 der 64er nicht zu unterbieten. Weitere Suchen dort lohnen nicht. Der Weg unter 64/13 führe dann nur über e ≥ 4 oder außerhalb von 𝔐.
+- Satz L gilt nur unter σ_f = 0 und in 𝔐. Mit Claim A hat er nichts zu tun. Er ist eine Aussage über die Klasse der Konstruktionen, nicht über den Tensorrang.
+- Zwei Prüfungen fehlen. Die Gegenlesung von Satz K und Satz L durch ein Nicht-Claude-Modell; am fehleranfälligsten sind nach Fable der Fall dreimal (2, 1) bei ℓ = 12 und die UP-Zeilen bei |S| = 7. Und die vollständige Aufzählung T13.
+- Für die Einreichung ist Satz L nicht vorgesehen: ungeprüft und nur eine Klassenaussage.

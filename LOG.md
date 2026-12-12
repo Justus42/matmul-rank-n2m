@@ -6471,3 +6471,26 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1` abgeschickt (Auftrag `pappus/claude/auftrag-fable-schranke-14.md`, ref 34229fcd), von Justus freigegeben; Ablage als `pappus/claude/fable-schranke-14.md`. ChatGPT sucht bei e = 4 mit GKS-Filter.
 - Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable, Batch).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertneununddreißigster Teil: Lean für die Untergrenzen 558/115 und 1626/335, e = 4 mit GKS-Filter, Fable ohne Text
+
+- **Lean (Codex, PR #1021, von Justus gemergt):** `erkundung/steigung-150-31/lean/paket-558-115/` mit den Endsätzen `lower_bound_slope_558_115` (558m ≤ 115·R_K für CharP K 2) und `lower_bound_slope_1626_335` (1626m ≤ 335·R_K für 2 ≠ 0). Der Begleitchat hat geprüft: beide CI-Läufe grün, Axiome laut Log nur propext, Classical.choice und Quot.sound, Wortlaut wie beabsichtigt, Verträglichkeit mit allen bekannten Obergrenzen. Nicht nach Abschnitt 5 geprüft.
+- **e = 4, ℓ = 27 (ChatGPT):** `erkundung/steigung-fuenf/pappus/chatgpt-gks27-hyperplane.md` mit zwei Zeugen. 500 Kandidaten, 376 bestehen GKS, alle mit x = 3. Neuer, geradenübergreifender Mechanismus über eine gemeinsame Gewichtslinie. Zwei Kerne und ihre minimalen Teilkerne hat der Begleitchat nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §13.
+- **Fable-Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1`:** endete mit max_tokens, nur Denken und kein Text (etwa 2,91 US-$). Fortsetzung mit `continue_from` nur nach Freigabe durch Justus.
+- Verbrauch: keine Subagenten; keine neue Bridge-Anfrage (der Fable-Batch ist in Teil vierhundertachtunddreißig gezählt).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierzigster Teil: OpenAI-Paper „Arithmetic tensor geometry“
+
+- Abgelegt: `erkundung/literatur/chatgpt-arithmetic-tensor-geometry-n2m.md` (ChatGPT liest das Paper vom 9.12.2026 mit Blick auf n2m; das Paper selbst ist urheberrechtlich geschützt und nicht abgelegt).
+- Befund, deckungsgleich mit Dot und dem Begleitchat: Die direkte Anwendung gibt für ⟨3,2,m⟩ nur das Flattening 3m, auch in einer Variante mit sechs Faktoren. Das Paper ist keine Konkurrenz zu unseren Ergebnissen. Die Anhänge A (Konnektivität von Codes) und B (gewichtete Matroidbasen) sind methodisch verwandt mit Gewichtscodes und Schnittbudgets. ChatGPT räumt selbst ein, dass Anhang A aus derselben Rangfunktion keine neue Information gewinnt.
+- Einschätzung des Begleitchats: Den geradenübergreifenden Defekt aus Teil vierhundertneununddreißig erfasst schon die komprimierte Inzidenzmatrix in `chatgpt-gks27-hyperplane.md` §4.1. Ein Auftrag zu Anhang A hat deshalb keinen Vorrang.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinundvierzigster Teil: Fable zu ℓ ≥ 14
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/claude/fable-schranke-14.md` (Fortsetzung `claude:msgbatch_015HLg1sb6QhtXVZ7ezjtAcq`, von Justus freigegeben, etwa 1,11 US-$) und der neue Prüfer `begleitchat-pruefung-abstand.py`.
+- Fable: Satz K (Gewichtscode jedes Blocks in 𝔐 hat Minimalabstand ≥ 8) und Satz L (bei e = 2 in 𝔐 kein Block mit ℓ ≤ 13), beide von Hand, nicht gegengelesen. Satz K hat der Begleitchat an acht Kernen geprüft; alle Daten passen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §14.
+- Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable-Fortsetzung, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
