@@ -426,3 +426,32 @@ Das stimmt mit dem Bericht überein (ChatGPTs Prüfer: 22 500 Brent-Gleichungen,
 - Für die Einreichung am 13.12. ist das nicht vorgesehen: Es ist neu, nicht in Lean und nur in Charakteristik 11 belegt.
 
 **offen** — Lean (Auftrag `steigung-150-31/auftrag-lean-pappus-f27.md`); Lifts in andere Charakteristiken; Gegenlesung von Fables Sätzen R, J, N und 7e durch ein Nicht-Claude-Modell; ob ℓ = 26 bei e = 4 oder ein größeres e weiter trägt (Fable §8).
+
+## 20. Nachtrag: F27 in weiteren Charakteristiken, Test und Gegenlesung von Satz R
+
+**übernommen (Quelle)** — Vier ChatGPT-Läufe auf Stand 3c85855, alle in der App von Justus, ohne Bridge-Anfrage:
+
+- `chatgpt-f27-q.md` mit `3x2x25-r123-q-f27.json` (SHA-256 `be13184f…`): eine rationale Realisierung des F27-Netzes mit Parametern b = t = 2; Einträge von u und v ganzzahlig, w in (1/6)ℤ.
+- `chatgpt-f27-char2.md` mit `3x2x25-r123-gf4-f27.json` (SHA-256 `b8c8ab3e…`) und `3x2x25-r123-f2t-f27.json` (SHA-256 `90605014…`): Realisierung über GF(4) und symbolischer Lift über F₂(t), gemeinsamer Nenner t²(t+1)².
+- `chatgpt-satz-r-test.md`: Satz R numerisch an F27 (beide Basen), GKS27 und 64er.
+- `chatgpt-gegenlesung-fable-e4.md`: Gegenlesung der Sätze R, J, N und 7e durch ein Nicht-Claude-Modell.
+
+**gerechnet (Programm, Begleitchat)** — eigene Prüfer, ohne ChatGPT-Code:
+
+```text
+3x2x25-r123-q-f27.json    exakt über ℚ (Fractions): 300 Paare, 22 500 Gleichungen, 0 Fehler; kgV aller Nenner 6
+3x2x25-r123-gf4-f27.json  exakt über GF(4): 300 Paare, 22 500 Gleichungen, 0 Fehler
+3x2x25-r123-f2t-f27.json  begleitchat-pruefung-f2t-allgemein.py: gemeinsamer Nenner t⁴ + t² = t²(t+1)², 22 500 Identitäten, 0 Fehler
+Kontrollen                64er über ℚ und GF(4): 0 Fehler; je ein veränderter Eintrag: 28 bzw. 64 Fehler
+```
+
+Neuer Prüfer: `begleitchat-pruefung-q-gf4.py`. Alle SHA-256-Werte stimmen mit den Berichten überein.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- **R_K(⟨3,2,25⟩) ≤ 123 für jeden Körper mit 6 ≠ 0** (aus ℤ[1/6]) **und für jeden Körper der Charakteristik 2 mit mehr als zwei Elementen** (aus F₂(t), Spezialisierung bei t ∉ {0, 1}). Mit Claim A gilt dort 122 ≤ R ≤ 123.
+- **Offen sind Charakteristik 3 und F₂.** Die obere Steigung 123/25 < 64/13 gilt damit über allen Körpern außer diesen.
+- **Satz R** (Test, gerechnet): An allen vier Kernen stimmen komprimierte und volle Schlupfdimension überein (0, 0, 3, 0). Buchhaltung und Verlustregel gelten an F27 und am 64er punktweise mit Gleichheit. Am GKS27-Kern (x = 3, ohne Zusatzpunkte) wäre die unqualifizierte punktweise Verlustregel falsch; sie gilt also nicht schon allein aus B1 und Netzgeometrie.
+- **Gegenlesung:** R trägt. J, N und 7e tragen mit lokalen Reparaturen: lineare Sektionen bei J; dim U statt des Faktors 3 bei N, die Fallliste ist vollständig; die ausgeschriebene Rangbilanz der B-Punkte bei 7e. Die Verlustregel bleibt offen. Nebenbefund: rank C = 6 und s₁ = 3 im L9-Netz, für jede Charakteristik.
+
+**offen** — Charakteristik 3 (Realisierung über GF(3)/GF(9) oder Lift über F₃(t)); Lean für ℤ[1/6] und F₂(t) nach dem Muster des 64ers; die Verlustregel; Fables laufender Batch zu Umleitungsblöcken.

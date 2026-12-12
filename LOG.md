@@ -6557,3 +6557,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neu: Fable-Auftrag `erkundung/steigung-fuenf/pappus/claude/auftrag-fable-umleitung.md` (Theorie der Umleitungsblöcke, Konstruktion oder Grenze für ℓ/e unter 27/4). Der Batch geht erst nach Freigabe durch Justus raus.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfzigster Teil: Fable-Lauf zu Umleitungsblöcken, Lean-Abgleich, nächster Lean-Auftrag
+
+- Fable-Batch `claude:msgbatch_013krYeWAYQwmMt2P6eGzqab` abgeschickt, nach Freigabe durch Justus. Auftrag `erkundung/steigung-fuenf/pappus/claude/auftrag-fable-umleitung.md`, Stand main 3c85855, acht Begleitdateien, Denkstufe high, Ausgabegrenze 128 000 Tokens.
+- PR #1028 (Codex, Lean für ⟨3,2,25⟩ in Charakteristik 11) habe ich durchgesehen, ohne Prüfung nach Abschnitt 5. Die Satzköpfe `rank25_upper_char11` und `rank25_bounds_char11` stimmen wörtlich mit dem Auftrag überein. Beide Actions-Läufe sind grün, `#print axioms` zeigt nur `propext`, `Classical.choice` und `Quot.sound`, es gibt kein `sorry` und kein `native_decide`. Geändert sind nur die Modulliste und neue Dateien. Die Lean-Daten habe ich mit eigenem Code zurückkodiert: alle 123 Terme sind in gleicher Reihenfolge identisch mit `3x2x25-r123-gf11-f27.json`.
+- Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-pappus-b89.md` (Codex: binärer 89er, `rank18_upper` und `upper_bound_floor16`).
+- Verbrauch: keine Subagenten, eine Bridge-Anfrage (der Fable-Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinundfünfzigster Teil: F27 über weiteren Körpern, Test und Gegenlesung von Satz R
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-f27-q.md`, `chatgpt-f27-char2.md`, `chatgpt-satz-r-test.md` und `chatgpt-gegenlesung-fable-e4.md`, dazu die Zertifikate `3x2x25-r123-q-f27.json`, `3x2x25-r123-gf4-f27.json` und `3x2x25-r123-f2t-f27.json`.
+- Mit eigenen Prüfern nachgerechnet (neu: `begleitchat-pruefung-q-gf4.py`): Alle drei Zertifikate haben 0 Fehler, ℚ mit Nennern, die 6 teilen, F₂(t) mit Nenner t²(t+1)². Daraus folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R ≤ 123 bei m = 25 über jedem Körper außer in Charakteristik 3 und über F₂.
+- Satz R stimmt an vier Kernen numerisch. Die Gegenlesung ergibt: R trägt, J, N und 7e tragen mit Reparatur, die Verlustregel bleibt offen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §20.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
