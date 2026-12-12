@@ -6643,3 +6643,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-626-129.md` (Codex).
 - Verbrauch: keine Subagenten, eine Bridge-Anfrage (die Fable-Fortsetzung `claude:msgbatch_01SUCYH5rYY2Yz3XTLcZKbfj`, freigegeben von Justus). ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinundsechzigster Teil: Fable jenseits des Koordinatenmodells
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/claude/fable-jenseits-k.md` (Fortsetzung `claude:msgbatch_01SUCYH5rYY2Yz3XTLcZKbfj`, freigegeben von Justus). Fable leitet von Hand Satz W her: Sind alle Geradenräume in einer gemeinsamen Basis Koordinatenräume, gilt ℓ ≥ 6e in jeder Geometrie. Die einzige Minimalform ist das Dreieck mit drei Transversalen. Für ganz 𝔐 bleibt die Frage offen. Das abstrakte System Q11 (5,5e) zeigt, dass Rang, Stützung und lokale Erzeugung allein 6e nicht erzwingen; als Block scheitert es an den Farben.
+- Eigene Rechnung: Die Inzidenzen der zehn Orte und sieben Geraden von Q11 über GF(11) stimmen mit Fables Tabelle überein. Satz W und die Farbaussage sind nicht gegengelesen.
+- Verbrauch: keine Subagenten, keine weitere Bridge-Anfrage (die Fortsetzung steht in Teil 460).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
