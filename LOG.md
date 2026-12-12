@@ -6262,3 +6262,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - ChatGPT, G1 (`pappus/chatgpt-pappus-g1.md`): Keime mit 9 und 10 Termen über GF(3), GF(4), GF(5) und Verklebung entlang von Pfaden nach Satz 8 ergeben kein Verfahren für ⟨3,2,13⟩ mit 64 Produkten. Die Endwerte der Pfade sind null; der beste Rang ist 37 statt 39. Das Ergebnis gilt nur in dieser Klasse.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT (zwei Chats).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebzehnter Teil: Randreduktion bei 354/73
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `erkundung/steigung-150-31/chatgpt-354-73-d0-rand.md` (ChatGPT, Auftrag von Dot), alles Prosa:
+  - Exakte Identität des Steigungsrests S = 73r − 354m als gewichtete Summe nichtnegativer Reste des Zertifikats.
+  - Daraus 2ν ≤ S und dim D₀ ≥ (9/73)m + (23v + 15ν)/4 − (939/292)S.
+  - Ein zusätzlicher Hebel: der Zusatzrang G der zweiten Koordinatenrückkehr modulo der ersten, mit G + 2ν ≤ S.
+  - Eine Steigung über 354/73 folgte aus einer skalierenden Untergrenze für G. Diese ist offen; ein algebraisches Kontrollbeispiel zeigt, dass sie nicht aus der vorhandenen Θ-Separation folgt.
+  - Keine neue Steigung.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
