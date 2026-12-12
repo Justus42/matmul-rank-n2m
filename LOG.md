@@ -6208,3 +6208,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - ChatGPT (`pappus/chatgpt-pappus-m7-r64.md`, Programme und Rohausgaben in `chatgpt-pappus-m7-r64-reproduktion/`): In der Klasse zweier Pappus-Keime mit Schnitt 2 oder 3 gibt es über GF(4), GF(5), GF(7), GF(8) keinen Kern für ⟨3,2,13⟩ mit 64 Produkten. Alle 5.832 Blockprüfungen mit D = 17 ergeben Rang 38 statt 39. Das ist ein negatives Ergebnis nur in dieser Klasse.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex, ChatGPT.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreizehnter Teil: Auftrag zur Dichte der Ersparnis
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- `pappus/auftrag-fable-dichte.md`: Forschungsauftrag an Fable zur wahren Steigung (Konstruktion dichterer Kerne oder Schranke für ε − σ). Parallel dazu ein ChatGPT-Auftrag mit rechnerischem Blick (im Chat, nicht abgelegt).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
