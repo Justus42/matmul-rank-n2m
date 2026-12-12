@@ -6526,3 +6526,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neu: Auftrag `auftrag-chatgpt-f27-zertifikat.md` (explizites Verfahren und Brent-Identitäten über GF(11)).
 - Verbrauch: keine Subagenten, eine Bridge-Anfrage (Fortsetzung des Fable-Batches, freigegeben von Justus).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsundvierzigster Teil: Zertifikat aus F27, Lean-Auftrag
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-f27-zertifikat.md` und `3x2x25-r123-gf11-f27.json`. Aus Fables Kern F27 baut ChatGPT ein explizites Verfahren für ⟨3,2,25⟩ mit 123 Produkten über GF(11). Mit eigenem Prüfer nachgerechnet: 300 Einheitenpaare, 0 Fehler, Δ_A = Δ_B = 0, Mutationstest greift. Daraus folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R_K(⟨3,2,25⟩) ≤ 123 in Charakteristik 11 und eine Steigung von höchstens 123/25 dort. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §19.
+- Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-pappus-f27.md` (Codex).
+- Nicht für die Einreichung am 13.12. vorgesehen.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
