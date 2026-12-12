@@ -6188,3 +6188,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Damit ist 5m vorbehaltlich einer Prüfung nach Abschnitt 5 über jedem Körper unterschritten (m = 15 für K ≠ F₂, m = 17 in Charakteristik 2). Über F₂ gilt 83 ≤ R(⟨3,2,17⟩) ≤ 84.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertelfter Teil: Verfahren für m = 14 aus überlappenden Keimen, Suche nach kleinen Keimen, Gegenlesung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- ChatGPT M7 (`pappus/chatgpt-pappus-m7.md`, Zertifikate `3x2x14-r69-gf3-m7.json`, `3x2x14-r69-gf4-m7.json`): zwei Pappus-Keime mit einem gemeinsamen Term ergeben ⟨3,2,14⟩ mit 69 Produkten über GF(3) und GF(4). Der Begleitchat hat beides mit eigenen Prüfern nachgerechnet: alle Matrixeinheitenpaare stimmen, Δ_A = Δ_B = 0. Mit Claim A folgt R = 69 in Charakteristik 3 und über F₄ (Lesenotiz §9).
+- ChatGPT M6 (`pappus/chatgpt-pappus-m6.md`): Keine Keime mit höchstens sieben Termen über F₃, F₄, F₅.
+- ChatGPT, Gegenlesung von Fables Satz 3 und 4 (`pappus/chatgpt-gegenlese-pappus-satz3-4.md`): Beide tragen; Lücken sind benannt und repariert.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT (drei Chats).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
