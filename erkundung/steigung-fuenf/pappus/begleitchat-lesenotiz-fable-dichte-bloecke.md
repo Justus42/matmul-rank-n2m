@@ -455,3 +455,26 @@ Neuer Prüfer: `begleitchat-pruefung-q-gf4.py`. Alle SHA-256-Werte stimmen mit d
 - **Gegenlesung:** R trägt. J, N und 7e tragen mit lokalen Reparaturen: lineare Sektionen bei J; dim U statt des Faktors 3 bei N, die Fallliste ist vollständig; die ausgeschriebene Rangbilanz der B-Punkte bei 7e. Die Verlustregel bleibt offen. Nebenbefund: rank C = 6 und s₁ = 3 im L9-Netz, für jede Charakteristik.
 
 **offen** — Charakteristik 3 (Realisierung über GF(3)/GF(9) oder Lift über F₃(t)); Lean für ℤ[1/6] und F₂(t) nach dem Muster des 64ers; die Verlustregel; Fables laufender Batch zu Umleitungsblöcken.
+
+## 21. Nachtrag: F27 in Charakteristik 3, Literatur zu 123 und 89, zweiter Fable-Lauf ohne Text
+
+**übernommen (Quelle)** — `chatgpt-f27-char3.md` (Stand 9e5a750) mit `3x2x25-r123-gf3-f27.json` (SHA-256 `fbf63db2…`), `3x2x25-r123-gf9-f27.json` (`4d50bae1…`) und `3x2x25-r123-f3t-f27.json` (`1dc87791…`, Nenner t³ − t). Die GF(3)-Realisierung hat drei zusätzliche geometrische Inzidenzen, die kein Termtripel benutzt. Dazu `chatgpt-literatur-123-89.md`: Die Datei ist nach Angabe von ChatGPT eine Rekonstruktion aus dem Aktivitätsbericht eines Deep-Research-Laufs, nicht der Originaltext.
+
+**gerechnet (Programm, Begleitchat)** — eigene Prüfer:
+
+```text
+3x2x25-r123-gf3-f27.json  begleitchat-pruefung-json.py, p = 3: 300 Paare, 0 Fehler; 96 × (1,1), 27 × (2,2); Δ_A = Δ_B = 0
+3x2x25-r123-gf9-f27.json  begleitchat-pruefung-gf9.py: 300 Paare, 0 Fehler
+Mutationstest             ein u-Eintrag geändert: 7 Paare und 79 von 200 Proben fehlerhaft
+```
+
+Das F₃(t)-Zertifikat habe ich nicht selbst nachgerechnet. Es ist für die Abdeckung nicht nötig, weil das GF(3)-Verfahren über jede Einbettung des Primkörpers in jeden Körper der Charakteristik 3 gilt.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- Zusammen mit §20: **R_K(⟨3,2,25⟩) ≤ 123 über jedem Körper K ≠ F₂.** Charakteristik 0 und p ≥ 5 folgen aus ℤ[1/6], Charakteristik 2 mit |K| > 2 aus F₂(t), Charakteristik 3 aus GF(3). Mit Claim A gilt dort 122 ≤ R ≤ 123. Die obere Steigung ist höchstens 123/25 für jeden Körper ≠ F₂.
+- Familienschranke, gerechnet per Programm für m bis 600, nicht bewiesen: Aus HK und den Blöcken 64, 69, 74, 79 bei m = 13 bis 16 sowie 123 bei m = 25 folgt R ≤ 5m − ⌊2m/25⌋ für jedes m ≥ 3 über jedem Körper ≠ F₂.
+- Literatur: Gefunden wurde nichts, was 123 bei m = 25 oder 89 bei m = 18 erreicht. Sedoglavic nennt 125 bzw. 90. Der Lauf ist aber unvollständig dokumentiert. Neu bemerkt habe ich formatnahe Quellen: Eriksson (AIRR, 10.12.2026, „Primal-Dual Moving-Frame Barriers … Constructive Upper Bounds for ⟨3,2,m⟩“) sowie arXiv:2609.14393 und arXiv:2609.22054 (Untergrenzen). Sie sind noch nicht mit unseren Aussagen abgeglichen.
+- Fable-Batch `claude:msgbatch_013krYeWAYQwmMt2P6eGzqab` (Umleitungsblöcke): endete ohne Text, 128 000 Tokens nur Denken, etwa 2,85 US-$. Die Fortsetzung wartet auf die Freigabe.
+
+**offen** — Abgleich mit den drei formatnahen Quellen vor der Einreichung; Lean für ℤ[1/6], F₂(t) und GF(3); die Familienschranke mit ⌊2m/25⌋ in Lean; die Fable-Fortsetzung.
