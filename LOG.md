@@ -6387,6 +6387,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - Abgelegt unter `erkundung/steigung-fuenf/pappus/`: der ChatGPT-Bericht `chatgpt-g2-unter-14.md`.
 - Stichprobensuche bei ℓ = 13 über GF(7), GF(11), GF(13). Es gibt keinen Block mit x = 0 und also kein Verfahren für ⟨3,2,12⟩ mit 59 Produkten. Die besten Kerne erfüllen H, scheitern aber an genau einer Q-Relation modulo W. Das ist kein Ausschluss.
-- Der Begleitchat hat nur die Bilanz nachgerechnet, nicht die Kerne (das ZIP liegt nicht vor). Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §12.
+- Abgelegt dazu die Kernzeugen `chatgpt-g2-unter-14-best-*.json` und der neue Prüfer `begleitchat-pruefung-g2-unter-14.py`. Der Begleitchat hat die Rangzahlen und die drei Q-Relationen mit eigenem Code nachgerechnet; sie stimmen. H ist nicht nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §12.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
