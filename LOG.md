@@ -6105,3 +6105,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Mit Claim A folgen, vorbehaltlich einer Prüfung nach Abschnitt 5, die Ränge 74 und 79 in Charakteristik 3 und über F₄. Die Steigung 5 gilt dort nicht.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT und Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertdritter Teil: Aufträge nach dem Pappus-Fund, Übergabe an einen neuen Begleitchat
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neue Aufträge unter `erkundung/steigung-fuenf/pappus/`:
+  - `auftrag-codex-pappus-koerper.md`: Verfahren als JSON festhalten, andere Körper, vor allem Charakteristik 0, kleinste Breite;
+  - `auftrag-lean-pappus-rang.md`: Lean-Zertifikat für die Ränge 74 und 79 mit Claim A;
+  - `auftrag-fable-pappus-mechanismus.md`: Mechanismus, erst nach dem Codex-Bericht.
+- `erkundung/begleitchat-uebergabe.md`: neuer Abschnitt „Neuester Stand (12.12.2026)“ mit der Mathematik der letzten Läufe, dem Pappus-Fund und den offenen Aufträgen. Der alte Abschnitt bleibt als „Stand vom 10.12.2026“ erhalten.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
