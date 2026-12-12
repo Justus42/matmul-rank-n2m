@@ -6429,3 +6429,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Der Begleitchat hat die drei Orbit-Zeugen mit eigenem Prüfer nachgerechnet (m = 13, dim U = 38 statt 39, eine Q-Relation), und die Kodierung der Einzelgewichts-Schranke ist geklärt. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §5.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreiunddreißigster Teil: erweiterte Suche bei ℓ = 13 und 12, Auftrag an Fable
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-g2-erweitert.md`, die sechs besten Kerne `chatgpt-g2-erweitert-best-*.json` und der Fable-Auftrag `claude/auftrag-fable-eine-relation.md`.
+- Kein Block mit x = 0 bei ℓ = 13 oder 12 (Stichprobe); alle Blöcke haben x = 1 mit einer kurzen Q-Relation. Die sechs Kerne hat der Begleitchat mit eigenem Prüfer nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §7.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

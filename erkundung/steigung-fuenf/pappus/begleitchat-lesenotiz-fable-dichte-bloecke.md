@@ -64,3 +64,22 @@ Beide sind durch die bekannten Untergrenzen nicht ausgeschlossen. ChatGPT hat be
 - **Außerhalb von 𝔐:** Die GF(3)-Blöcke für m = 15 und m = 16 haben an Kopplungspunkten N_c ⊋ M|_c. Dort versagt die Spaltenform des Paarlemmas beim 79er, mit Verbindungsterm und Nullspalte. Die allgemeine Paarbedingung gilt trotzdem. Das passt dazu, dass Fable diese Aussagen nur für 𝔐 formuliert.
 - **Korrektur an Fable:** Fable schreibt in §3, über F₂ bestehe jeder Block in 𝔐 lokal nur aus Kanten und Triaden. Das stimmt nicht. Der binäre 79er liegt in 𝔐, hat aber an drei Punkten vier gefärbte Tripel auf nur zwei geometrischen Geraden, mit abhängigen Spalten je Gerade und δ = 2, 1, 2. Der bedingte Punktsatz ist damit nicht widerlegt, denn seine Voraussetzung fehlt dort. Die Voraussetzung „Spalten je Gerade unabhängig“ ist aber gerade bei den guten Blöcken oft verletzt. Für die Antigravity-SAT-Suche (§5) ist das unschädlich, weil sie gefärbte Tripel kodiert, nicht geometrische Geraden.
 - **G2 ist echt e = 4.** Weil die Anordnung nicht zerfällt, zeigt G2, dass Blöcke mit e > 2 eigenständig vorkommen. Das ist eine Voraussetzung für Fables Ziele (4, 27) und (6, 41).
+
+## 7. Nachtrag: erweiterte Suche bei ℓ = 13 und 12 (ChatGPT, Auftrag A)
+
+**übernommen (Quelle)** — `chatgpt-g2-erweitert.md` und die sechs besten Kerne `chatgpt-g2-erweitert-best-{7,11,13}-{13,12}.json`. Das ZIP mit Skripten und allen gespeicherten Zeugen liegt nicht im Repo.
+
+**gerechnet (Programm)** — Der Begleitchat hat die sechs Kerne mit seinem eigenen Prüfer `begleitchat-pruefung-g2-unter-14.py` nachgerechnet:
+
+```text
+ℓ=13, GF(7), GF(11), GF(13):  rank N 14, m 12, dim W 23, dim U 35 (statt 36), Q mod W 12
+ℓ=12, GF(7), GF(11), GF(13):  rank N 13, m 11, dim W 21, dim U 32 (statt 33), Q mod W 11
+```
+
+Alle sechs angegebenen Q-Relationen haben fünf Terme, sind nicht null und liegen in W + K³⊗N. H ist nicht nachgerechnet.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Es gibt keinen Block mit x = 0 bei ℓ = 13 oder ℓ = 12. Das ist eine Stichprobe von 108 000 Ziehungen mit 2894 ranggeprüften Blöcken, alle mit x = 1. Der Suchraum war deutlich breiter als im ersten Lauf: andere Netze, freie Punktpartitionen, private Terme, Punktsatz und Paarlemma als exakte Vorfilter.
+- Das Muster ist stabil, auch über F₂ bei ℓ = 14 (§5): H trägt, und es fehlt genau eine Dimension wegen einer kurzen Q-Relation. Zwei Zeugen außerhalb der L9-Familie zeigen dasselbe, sodass das Template als Ursache unwahrscheinlicher wird. Ein Ausschluss ist es nicht. Die Suche bei ℓ = 12 ist dünner, und lokale Codes N_c ⊋ M|_c fehlen ganz.
+- Die naheliegende Frage geht an Fable: Ist die Relation erzwungen? Auftrag `claude/auftrag-fable-eine-relation.md`.
