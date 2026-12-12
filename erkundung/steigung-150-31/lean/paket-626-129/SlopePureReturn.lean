@@ -112,7 +112,7 @@ theorem retJ_pure (hm : Moves alg M) (hTwo : (2 : F) = 0)
   have htO : t ∈ Om M := by
     by_contra hn
     exact ht (mem_Y_of_not_mem_Om hm hn)
-  simpa only [onSet_apply, if_pos htO, Pi.zero_apply] using congrFun ho t
+  simpa [onSet_apply, htO] using congrFun ho t
 
 theorem Mret0_cost_pure (hm : Moves alg M) (hTwo : (2 : F) = 0) :
     finrank F ↥(Mret (M := M)) ≤ finrank F ↥(Mret0 (scaled_of_moves hm) hTwo) + pY M := by
