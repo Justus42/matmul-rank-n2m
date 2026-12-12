@@ -6565,3 +6565,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-pappus-b89.md` (Codex: binärer 89er, `rank18_upper` und `upper_bound_floor16`).
 - Verbrauch: keine Subagenten, eine Bridge-Anfrage (der Fable-Batch).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinundfünfzigster Teil: F27 über weiteren Körpern, Test und Gegenlesung von Satz R
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-f27-q.md`, `chatgpt-f27-char2.md`, `chatgpt-satz-r-test.md` und `chatgpt-gegenlesung-fable-e4.md`, dazu die Zertifikate `3x2x25-r123-q-f27.json`, `3x2x25-r123-gf4-f27.json` und `3x2x25-r123-f2t-f27.json`.
+- Mit eigenen Prüfern nachgerechnet (neu: `begleitchat-pruefung-q-gf4.py`): Alle drei Zertifikate haben 0 Fehler, ℚ mit Nennern, die 6 teilen, F₂(t) mit Nenner t²(t+1)². Daraus folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R ≤ 123 bei m = 25 über jedem Körper außer in Charakteristik 3 und über F₂.
+- Satz R stimmt an vier Kernen numerisch. Die Gegenlesung ergibt: R trägt, J, N und 7e tragen mit Reparatur, die Verlustregel bleibt offen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §20.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
