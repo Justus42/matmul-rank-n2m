@@ -6635,3 +6635,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Eigene Rechnung: Im GF(4)-Netz der F108-Zertifikate sind alle drei Farbklassen kollinear; die Behauptung des Berichts, man brauche freie Netze ab GF(7) bzw. GF(16), trägt damit nicht.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechzigster Teil: Asymptotik in Lean, Kandidat für die Untergrenze in Charakteristik 2
+
+- PR #1037 (Codex, `PappusAsymptotic.lean`) habe ich durchgesehen, ohne Prüfung nach Abschnitt 5. Satzköpfe von `upper_bound_floor25`, `lower_bound_slope_558_115_all`, `rank_subadditive`, `tendsto_rankSlope`, `rankSlope_lower` und `rankSlope_bounds` wie beauftragt, kein `sorry`, beide Actions-Läufe grün, nur neue Dateien und die Modulliste geändert.
+- Abgelegt: `erkundung/steigung-150-31/chatgpt-qy-rueckkehr-rand.md`. ChatGPT leitet in Prosa 129·R ≥ 626·m in Charakteristik 2 her. Nachgerechnet habe ich nur die Arithmetik: die Kombination 3·(11′) + 2·(7) + (13′), die Umformung mit (12) und den Schluss auf 626/129 (Abstand zu 558/115 genau 8/14835). Die beiden neuen Stellen (19)/(20) und (26)/(10′) sind nicht gegengelesen. Die Kontrollen im Bericht haben W = 0 und testen die neuen Stellen daher nicht.
+- Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-626-129.md` (Codex).
+- Verbrauch: keine Subagenten, eine Bridge-Anfrage (die Fable-Fortsetzung `claude:msgbatch_01SUCYH5rYY2Yz3XTLcZKbfj`, freigegeben von Justus). ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
