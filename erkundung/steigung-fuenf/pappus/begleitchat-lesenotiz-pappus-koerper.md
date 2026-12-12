@@ -114,3 +114,26 @@ Gegenprobe: ein Eintrag w verändert -> identities 8100 failed 8
 - Geminis Vermutung, es könne eine Trennung zwischen F₂ und Charakteristik ≠ 2 geben, ist durch PR #980 und #982 überholt: Der Bau gelingt in Charakteristik 2 über jedem Körper außer F₂.
 
 **offen** — F₂ (Fable-Kandidat, Messauftrag M1). Was Geminis Zitate über die Einträge von Justus im Palomar Registry sagen, habe ich nicht nachgelesen.
+
+## 8. Nachtrag: ⟨3,2,17⟩ mit 84 Produkten über F₂ (Codex M1, PR #985)
+
+**gerechnet (Programm)** — Zwei eigene Prüfer, ohne Codex-Code:
+
+```text
+$ python3 begleitchat-pruefung-json.py 3x2x17-r84-gf2.json 2
+unit-pair checks 204 failed 0  random checks 200 failed 0
+types [((1, 1), 66), ((2, 2), 18)]  Delta_A 0  Delta_B 0  5m - r = 1
+$ python3 begleitchat-pruefung-gf2k.py 3x2x17-r84-gf2.json 1 0b11
+sha256 88dc55d7d64112db GF(2^1) mod 0b11 irreducible True m 17 r 84 unit-pair checks 204 failed 0 types [((1, 1), 66), ((2, 2), 18)] Delta_A 0 Delta_B 0
+```
+
+**hergeleitet (Prosa)**
+
+- Die Koeffizienten liegen in F₂. Damit gilt R_K(⟨3,2,17⟩) ≤ 84 über jedem Körper der Charakteristik 2, auch über F₂.
+- Claim A gibt für m = 17 die Schranke (24·17 + 7)/5 = 83. Über F₂ ist also 83 ≤ R ≤ 84; der exakte Wert ist offen.
+- Zusammen mit §2 und §6 ist **die Schranke 5m für ⟨3,2,m⟩ über jedem Körper unterschritten**: m = 15 für K ≠ F₂, m = 17 für jeden Körper der Charakteristik 2. Das gilt vorbehaltlich einer Prüfung nach Abschnitt 5.
+- Steigung über F₂: höchstens 84/17 ≈ 4,941, durch direkte Summen. Über den anderen Körpern höchstens 74/15.
+- Der Bau benutzt die Fano-Ebene. Er ist daher an Charakteristik 2 gebunden. Für K ≠ F₂ bleibt 74/15 die bessere Steigung.
+- Zu HK71: Beide Literaturberichte (§6, §7) sagen übereinstimmend, dass Hopcroft–Kerr die Schärfe für 3×2×m über F₂ nur bei m = 3 beweisen. Ein Widerspruch besteht also nicht.
+
+**offen** — der exakte Rang über F₂ bei m = 17 (83 oder 84); die kleinste Breite über F₂ (in Fables Klasse 𝔎 hat ein Baustein über F₂ mindestens neun Terme); eine Lean-Fassung.
