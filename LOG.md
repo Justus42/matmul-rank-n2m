@@ -6612,3 +6612,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-pappus-familie25-asymptotik.md` (Codex) und Fable-Auftrag `erkundung/steigung-fuenf/pappus/claude/auftrag-fable-jenseits-k.md`. Der Fable-Batch geht erst nach Freigabe durch Justus raus.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebenundfünfzigster Teil: F108 in Charakteristik 2, Fable-Batch jenseits des Modells
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-f108-char2.md` mit den Zertifikaten `3x2x99-r486-gf4-f108.json` und `3x2x99-r486-f2t-f108.json`. Die SHA-256-Werte stimmen mit dem Bericht überein.
+- Mit eigenem Prüfer nachgerechnet: über GF(4) und über F₂(t) je 1188 Paare und 352836 Brent-Gleichungen, 0 Fehler. Der gemeinsame Nenner über F₂(t) ist t³(t+1)³. Der Mutationstest über GF(4) greift. Daraus folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R ≤ 486 bei m = 99 für jeden Körper der Charakteristik 2 außer F₂.
+- Fable-Batch `claude:msgbatch_01Cd3NVNaszuRD7Wr2NYuPLR` zum Auftrag `claude/auftrag-fable-jenseits-k.md`, freigegeben von Justus, Stand nach dem Merge von #1036.
+- Verbrauch: keine Subagenten, eine Bridge-Anfrage (der Fable-Batch). ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
