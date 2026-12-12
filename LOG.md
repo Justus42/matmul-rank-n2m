@@ -6153,3 +6153,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Eine inhaltliche Lesenotiz steht aus.
 - Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage über die Bridge; Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertachter Teil: Fable zum Pappus-Mechanismus
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `pappus/claude/fable-pappus-mechanismus.md` (Fable-Batch über die Bridge, Fortsetzung nach einem Lauf ohne Text): ε zählt Termgewichte (Satz 1), σ zählt Schlupfformen mit ε ≡ σ (mod 2) bei n = 3 (Satz 2). Der Pappus-Keim L₈ hat für jede nicht entartete Einbettung ε = σ = 1 (Satz 3, t, v ∉ {0, 1}), die Kopplung gelingt an jedem der sechs Punkte mit drei Geraden (Satz 4). In der Klasse mit disjunkten Gewichtsträgern ist 74/15 die beste Steigung und m = 15 die kleinste Breite (Satz 5, 6). Alles Handbeweise.
+- Fable schlägt für F₂ einen Kandidaten mit neun Termen auf den Fano-Punkten vor, der ⟨3,2,17⟩ mit 84 Produkten über F₂ ergäbe. Messauftrag M1 für Codex, noch nicht gemessen.
+- Gegenlesung durch ein Nicht-Claude-Modell steht aus; M1 ist die erste Messung.
+- Verbrauch: keine Subagenten; zwei Fremdmodell-Anfragen über die Bridge für diesen Lauf (Fable-Batch ohne Text, Fortsetzung).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
