@@ -6398,3 +6398,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Der Begleitchat hat die Kennzahlen nachgerechnet; sie stimmen. Er weist auf eine Lücke hin: Fables Ausschluss von ℓ = 12 und ℓ = 11 bei e = 2 stützt sich auf Claim A, der erst ab m = 12 gilt. ⟨3,2,11⟩ mit 54 und ⟨3,2,10⟩ mit 49 Produkten sind durch die bekannten Untergrenzen nicht ausgeschlossen.
 - Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable, Batch, von Justus freigegeben).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunundzwanzigster Teil: ⟨3,2,13⟩ mit 64 Produkten über F₂(t)
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: der ChatGPT-Bericht `chatgpt-g2-klein-f2t.md` und das Zertifikat `3x2x13-r64-f2t-g2-readable.json`.
+- Der Begleitchat hat das Zertifikat mit eigenem Prüfer nachgerechnet: keine Fehler, Nenner t²(t+1)². Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §13.
+- Folgerung, vorbehaltlich einer Prüfung nach Abschnitt 5: R_K(⟨3,2,13⟩) = 64 und R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/13⌋ (m ≥ 3) für jeden Körper K ≠ F₂.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
