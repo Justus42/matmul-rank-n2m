@@ -55,3 +55,12 @@ steigung-150-31/lean/paket-a9-k/RigidOrbitK.lean
 # Paket L
 steigung-150-31/lean/paket-a9-l/RigidPlanesL.lean
 steigung-150-31/lean/paket-a9-l/RigidOuterL.lean
+
+# Paket Pappus
+steigung-150-31/lean/paket-pappus/PappusCheck.lean
+steigung-150-31/lean/paket-pappus/PappusThreeSmall.lean
+steigung-150-31/lean/paket-pappus/PappusThreeLarge.lean
+steigung-150-31/lean/paket-pappus/PappusThree.lean
+steigung-150-31/lean/paket-pappus/PappusDyadic.lean
+steigung-150-31/lean/paket-pappus/PappusFour.lean
+steigung-150-31/lean/paket-pappus/PappusRank.lean
