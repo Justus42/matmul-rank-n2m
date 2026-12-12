@@ -6582,3 +6582,4 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Batch `claude:msgbatch_013krYeWAYQwmMt2P6eGzqab` endete ohne Text.
 - Verbrauch: keine Subagenten, keine neue Bridge-Anfrage (Abholung kostenlos). ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+- Nachtrag: Die Fable-Fortsetzung `claude:msgbatch_013jPXZ4KHWSqKBvXDUbu8Ee` ging nach Freigabe durch Justus raus (eine Bridge-Anfrage). PR #1031 (Codex, `rank18_upper` und `upper_bound_floor16`) habe ich durchgesehen, ohne Prüfung nach Abschnitt 5. Satzköpfe wie beauftragt, beide Actions-Läufe grün, nur die drei Standardaxiome. Geändert sind nur die Modulliste und neue Dateien. Die Lean-Daten habe ich mit eigenem Code zurückkodiert: alle 89 Terme sind in gleicher Reihenfolge identisch mit `3x2x18-r89-gf2.json`.
