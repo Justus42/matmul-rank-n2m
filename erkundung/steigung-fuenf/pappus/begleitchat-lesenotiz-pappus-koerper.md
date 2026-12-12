@@ -249,3 +249,17 @@ Alle drei angegebenen Relationen sind nicht null und liegen in W + K³⊗N. Ihre
 **Zur Einschätzung durch Gemini (Chat mit Justus, nicht abgelegt):** Die Trägergrößen 5, 6 und 5 stimmen. Gemini schließt daraus, die Relation spreche „stark“ für eine Grenze des L9-Templates oder für eine allgemeine Sperre. Das sind beide Möglichkeiten, also folgt daraus keine. Geminis Folgerung R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/13⌋ für m ≥ 3 trägt (Reste 1 und 2 über m = 14 und 15, der Rest über ⟨3,2,k⟩ ≤ 5k für k ≥ 3). Sie gilt derzeit aber nur dort, wo m = 13, 14 und 15 alle vorliegen, also nicht für jeden Körper ≠ F₂, solange der F₂(t)-Lift für m = 13 fehlt. Die Literaturangaben aus Geminis Text (Perminov-Korpus, Fu–Mortazavi) hat der Begleitchat nicht geprüft.
 
 **offen** — ob die Q-Relation bei ℓ = 13 erzwungen ist (das wäre ein Satz für Fable); ℓ ≤ 12; H nachrechnen.
+
+## 13. Nachtrag: ⟨3,2,13⟩ mit 64 Produkten über F₂(t)
+
+**übernommen (Quelle)** — `chatgpt-g2-klein-f2t.md`, Zertifikat `3x2x13-r64-f2t-g2-readable.json` (SHA-256 `e7f09169…`). Es ist ein symbolischer Lift des GF(4)-Kerns mit (t, v) = (t, 1/t).
+
+**gerechnet (Programm)** — Nachgerechnet mit dem eigenen Prüfer `begleitchat-pruefung-f2t-allgemein.py`, ohne ChatGPT-Code: 6084 Identitäten, 0 Fehler, gemeinsamer Nenner L = t⁴ + t² = t²(t+1)². Im Mutationstest meldet der Prüfer nach einem geänderten Eintrag 60 Fehler. Die Typen (50 × (1,1), 14 × (2,2), also Δ_A = Δ_B = 0) sind übernommen, nicht eigens nachgerechnet.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- Ein Körper der Charakteristik 2 mit mindestens drei Elementen enthält ein a ∉ {0, 1}, und dort ist L(a) ≠ 0. Die Spezialisierung t ↦ a ergibt also R_K(⟨3,2,13⟩) ≤ 64. Mit §11 (ℤ[1/2]) und Claim A folgt **R_K(⟨3,2,13⟩) = 64 für jeden Körper K ≠ F₂**.
+- **R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/13⌋ für m ≥ 3 und K ≠ F₂.** Schreibe m = 13a + b mit 0 ≤ b ≤ 12. Für a = 0 ist das Hopcroft–Kerr (5m für m ≥ 3). Für a ≥ 1 und b = 0 nimmt man a Blöcke m = 13. Für b ∈ {1, 2} ersetzt man einen davon durch m = 14 bzw. 15 (69 bzw. 74, laut Übergabe über jedem Körper mit mindestens drei Elementen). Für b ≥ 3 kommt ⟨3,2,b⟩ ≤ 5b hinzu (Hopcroft–Kerr, übernommen).
+- Die Steigung ist damit höchstens 64/13 über jedem Körper ≠ F₂. G2 (m = 27, 133) folgt aus 64 + 69 und wird für die Obergrenze nicht mehr gebraucht.
+
+**offen** — F₂; m ≤ 12 (vgl. `begleitchat-lesenotiz-fable-dichte-bloecke.md` §2); Lean für m = 13.

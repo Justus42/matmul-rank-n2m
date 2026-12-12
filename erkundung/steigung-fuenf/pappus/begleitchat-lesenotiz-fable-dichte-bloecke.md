@@ -1,0 +1,29 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz: Fable zu dichten Blöcken, Defektbilanz und Reichweite
+
+Gegenstand: `claude/fable-dichte-bloecke-codes.md` (Fable, Bridge-Batch `claude:msgbatch_01KdooaDBCfdWD49wMBsk1hr`, Kosten etwa 2,42 US-$). Fable kannte weder §11 der Lesenotiz `begleitchat-lesenotiz-pappus-koerper.md` noch den Bericht `chatgpt-g2-unter-14.md`.
+
+## 1. Nachgerechnet
+
+**gerechnet (Programm)** — Die Kennzahlen in §1 stimmen für alle fünf Blöcke der Tabelle und für die Ziele (4, 27) und (6, 41). Nachgerechnet wurden δ = ℓ − 3e, m = 5e/2 + δ, r = 12e + 5δ, 5r = 24m + δ und r/m = 5 − 1/(5 + 2θ). Die Ziele ergeben 123/25 und 187/38, beide unter 64/13. Die Umrechnung der Untergrenzen stimmt: 63/13 entspricht θ ≥ 3/4, 354/73 entspricht θ ≥ 9/11. Im Vollrang-Regime ergibt p = 9 die Steigung 69/14. Für e = 2 folgt m = ℓ − 1 und r = 5m − 1, wie im ChatGPT-Bericht.
+
+**nicht nachgerechnet** — die Lemmata in §2 und §3, der Punktsatz (er stützt sich auf eine erinnerte Klassifikation), die Vollrang-Schranke in §5, die Handproben am G2-Kern und der Überschlag zu zyklischen Netzen.
+
+## 2. Eine Lücke
+
+**hergeleitet (Prosa)** — Fable schreibt in §1, mit e = 2 sei nur noch δ = 7 besser als der 64er-Block, denn ℓ = 12 und ℓ = 11 hätten δ < 7. Das stützt sich auf δ ≥ 7. Diese Schranke folgt aber aus Claim A, und Claim A gilt nur für m ≥ 12. Bei ℓ = 12 ist m = 11, bei ℓ = 11 ist m = 10. Dort gelten nur Yangs Schranke (δ ≥ 2) und die Steigungsschranken (θ ≥ 3/4 bzw. 9/11).
+
+- **ℓ = 12** wäre ⟨3,2,11⟩ mit 54 Produkten, Steigung 54/11 ≈ 4,909.
+- **ℓ = 11** wäre ⟨3,2,10⟩ mit 49 Produkten, Steigung 4,9. Das ist genau die Lage des offenen A₁₀-Strangs in Charakteristik 2.
+
+Beide sind durch die bekannten Untergrenzen nicht ausgeschlossen. ChatGPT hat bei ℓ = 13 abgebrochen und ℓ ≤ 12 nicht untersucht. Bei e = 2 ist ein kleineres ℓ besser, nicht schlechter. Ob es schwerer zu erreichen ist, weiß niemand.
+
+## 3. Was trägt, was offen ist
+
+- **Trägt (nach Lesen):** Die Kennzahl θ macht alle Blöcke vergleichbar und zeigt, wo die Lücke liegt: zwischen θ = 4 (gefunden) und θ ≈ 0,75 bis 0,82 (Untergrenzen). Das Ergebnis der Vollrang-Schranke ist klar formuliert: Unter 69/14 kommt man in 𝔐 nur mit Punkten vom Rang kleiner als e. Gleiche Spalten am Mutationspunkt seien erzwungen, keine Wahl der Suche.
+- **Überholt:** Im Steigungssatz am Ende nennt Fable nur GF(7), GF(11) und GF(13). Nach §11 gilt 64/13 in jeder Charakteristik ≠ 2 und über GF(4) und GF(8).
+- **Prüfbar:** Die Tests T1 bis T5 in §7 sind endliche Rechnungen. T1 (Paarlemma, Kanten-Triaden-Zerlegung, m gleich Prüfredundanz an den gespeicherten Kernen) ist billig und prüft die Lemmata direkt.
+- **Gegenlesung:** Fable ist ein Claude-Modell, also liest ein Nicht-Claude-Modell gegen. Vorrang haben der Punktsatz und die Vollrang-Schranke.
+
+**offen** — ℓ = 12 und ℓ = 11 bei e = 2; die Tests T1 bis T5; die Gegenlesung.
