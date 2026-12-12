@@ -74,6 +74,9 @@ steigung-150-31/lean/paket-pappus/PappusParameter.lean
 steigung-150-31/lean/paket-pappus/PappusData14.lean
 steigung-150-31/lean/paket-pappus/PappusRank14.lean
 steigung-150-31/lean/paket-pappus/PappusBinary16.lean
+steigung-150-31/lean/paket-pappus/PappusData18.lean
+steigung-150-31/lean/paket-pappus/PappusBinary18.lean
+steigung-150-31/lean/paket-pappus/PappusFloor16.lean
 
 # Paket 1722/355
 steigung-150-31/lean/paket-1722-355/Slope1722.lean
