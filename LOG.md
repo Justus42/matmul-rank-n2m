@@ -6130,3 +6130,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/begleitchat-uebergabe.md`: Nachtrag im Abschnitt „Neuester Stand“.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfter Teil: Nachrechnung des rationalen Verfahrens für m = 16, Sichtung von Paket L
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Codex (PR #977): Verfahren für ⟨3,2,16⟩ mit 79 Produkten über ℚ (Variante linked), Nenner 1, 2, 4, 8. Der Begleitchat hat es mit `begleitchat-pruefung-q.py` exakt nachgerechnet: alle 192 Matrixeinheitenpaare stimmen, Δ_A = Δ_B = 0. Nachtrag §4 in `pappus/begleitchat-lesenotiz-pappus-koerper.md`. Mit Claim A folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R(⟨3,2,16⟩) = 79 über jedem Körper der Charakteristik ≠ 2.
+- Lean-Kette A₉, Paket L (PR #975, Nr. 25 bis 28, `paket-a9-l/`): Beide Actions-Läufe sind grün, auch „Build listed packages“. Die Suche nach `sorry`, `native_decide`, `admit` und `axiom` in den beiden neuen Dateien bleibt ohne Treffer. Laut Bericht nennen alle 67 Axiomzeilen nur `propext`, `Classical.choice` und `Quot.sound`. Eine inhaltliche Lesenotiz steht aus.
+- Fable-Batch zum Pappus-Mechanismus abgegeben (`claude:msgbatch_01EDRYjketgjDd7p4oxCfwUN`), Stand `main` @ `29b7f20`. Die Antwort steht noch aus.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable, Batch); Codex.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
