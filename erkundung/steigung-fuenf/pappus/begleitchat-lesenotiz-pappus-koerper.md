@@ -197,3 +197,29 @@ Zusätzlich nachgerechnet: L = t⁶(t+1)⁸(t⁴+t³+t²+t+1)(t¹⁰+t⁷+t⁶+t
 - Nicht übernehmen: Aussagen wie „exakte Ränge dieser Größe in der Literatur praktisch unbekannt“ oder „Suchverfahren erreichen m = 14 nicht“ sind unbelegt. Sie gehören nicht in einen Eintrag.
 
 **offen** — ⟨3,2,13⟩ über ℚ und den übrigen Körpern; ⟨3,2,27⟩ ≤ 133 über GF(2); Lean für die neuen Zertifikate.
+
+## 11. Nachtrag: ⟨3,2,13⟩ mit 64 Produkten über ℚ und kleinen Körpern
+
+**gerechnet (Programm)** — eigene Prüfer, ohne ChatGPT-Code. Neu ist `begleitchat-pruefung-gf9.py` (GF(9) = F₃[X]/(X²+1), Kodierung a+3b). Im Mutationstest findet es nach einem geänderten Eintrag 26 Fehler.
+
+```text
+3x2x13-r64-q-from3.json   ℚ exakt, 156 Paare, 0 Fehler, Nenner 1, 2, 4, 8
+3x2x13-r64-q-from11.json  ℚ exakt, 156 Paare, 0 Fehler
+3x2x13-r64-q-from13.json  ℚ exakt, 156 Paare, 0 Fehler
+3x2x13-r64-gf3-new.json   p = 3,   156 Paare, 0 Fehler
+3x2x13-r64-gf5-new.json   p = 5,   156 Paare, 0 Fehler
+3x2x13-r64-gf4-new.json   GF(4), 0b111,  156 Paare, 0 Fehler
+3x2x13-r64-gf8-new.json   GF(8), 0b1011, 156 Paare, 0 Fehler
+3x2x13-r64-gf9-new.json   GF(9), alle 4056 Identitäten, 0 Fehler
+```
+
+Alle Zertifikate haben 50 Terme vom Typ (1,1), 14 vom Typ (2,2) und Δ_A = Δ_B = 0.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- **R_K(⟨3,2,13⟩) ≤ 64** gilt in jeder Charakteristik ≠ 2, denn `q-from3` ist eine Identität über ℤ[1/2]. In Charakteristik 2 gilt es für jeden Körper, der GF(4) oder GF(8) enthält.
+- Mit Claim A folgt dort **R_K(⟨3,2,13⟩) = 64** und eine Steigung von höchstens 64/13.
+- In Charakteristik 2 bleiben Körper ohne GF(4) und ohne GF(8) offen, etwa F₂, GF(32) und F₂(t). Ein symbolischer Lift über F₂(t) wie bei G2 würde alle Körper ≠ F₂ abdecken.
+- Über F₂ hat ChatGPT nur Kerne mit U-Rang 38 statt 39 gefunden, kein Verfahren.
+
+**offen** — F₂(t)-Lift für m = 13; F₂.

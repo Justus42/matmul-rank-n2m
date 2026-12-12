@@ -6371,3 +6371,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Nachgetragen: Neon hat die Zertifikate über GF(9) und ℚ zu m = 27 aus Teil vierhundertvierundzwanzig unabhängig nachgerechnet (324 Paare, keine Fehler, SHA-256 stimmt).
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Gemini liefen in den Apps von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsundzwanzigster Teil: ⟨3,2,13⟩ mit 64 Produkten über ℚ und kleinen Körpern
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`:
+  - der ChatGPT-Bericht `chatgpt-g2-klein-koerper.md`;
+  - die Zertifikate `3x2x13-r64-{q-from3,q-from11,q-from13,gf3-new,gf4-new,gf5-new,gf8-new,gf9-new}.json`;
+  - der neue Prüfer `begleitchat-pruefung-gf9.py`.
+- Der Begleitchat hat alle acht Zertifikate mit eigenen Prüfern nachgerechnet: keine Fehler, Δ_A = Δ_B = 0. Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §11.
+- Folgerung, vorbehaltlich einer Prüfung nach Abschnitt 5: R_K(⟨3,2,13⟩) = 64 in jeder Charakteristik ≠ 2 (ℤ[1/2]) und für jeden Körper der Charakteristik 2, der GF(4) oder GF(8) enthält. Offen sind die übrigen Körper der Charakteristik 2.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
