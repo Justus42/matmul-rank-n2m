@@ -328,3 +328,42 @@ Das passt zum Bericht.
 - Ich habe nur reproduziert, nicht den Code gegen die Regeln gelesen. Ob `search.cpp` die Regeln korrekt umsetzt, ist nicht geprüft.
 
 **Zum e = 4-Auftrag:** `claude/auftrag-fable-e4.md`. Er baut auf dem reparierten Satz K, auf T13 und auf dem Befund der gemeinsamen Gewichtslinie aus §13 auf.
+
+## 17. Nachtrag: T14, e = 4 bei ℓ = 27 abseits gesättigter Netze (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-t14-e4-27.md` mit den beiden Ausschlusszeugen `chatgpt-t14-mutations-ausschluss.json` (Zeuge A) und `chatgpt-t14-crossnet-ausschluss.json` (Zeuge C). Die Skripte und Rohdaten blieben im ZIP und sind nicht abgelegt. Gelesen wurde Commit 481edff. Der Lauf erfolgte in der App von Justus, ohne Bridge-Anfrage.
+
+**Inhalt nach ChatGPT:**
+
+- 62 000 Ziehungen über GF(11) und GF(13), dabei kein Überlebender aller Vorfilter. 15 923 Kandidaten bestehen die Strukturtests mit J = 0, B1, F5, Paarunabhängigkeit und e = 4. Davon scheitern 4135 an Fables Bedingung 1 (Abstand) und alle übrigen 11 788 an Bedingung 4 (Mehrfachtripelbudget).
+- Neue Erzeuger (gekreuzte Sechs-Term-Büschel, 4×4-Netz über GF(13)) zerstören die gemeinsame Linie J verlässlich. Die neue Hürde ist das Kollapsbudget.
+- Vollständig ausgeschlossen ist die feste Unterraumanordnung des alten gekoppelten 27ers: Von 120 Multiplizitätsprofilen bleibt keines übrig. Ein Ausschluss von (4, 27) folgt daraus nicht, und ChatGPT behauptet keinen.
+- ChatGPT hat kein x gerechnet und meldet daher „keinen gemessenen GKS-unsichtbaren Mechanismus“.
+
+**gerechnet (Programm)** — mit eigenen Prüfern ohne ChatGPT-Code (`begleitchat-pruefung-g2-unter-14.py`, `…-abstand.py`, `…-teilkern.py`, neu `…-schnitt-scan.py`):
+
+```text
+Zeuge A (mutations, GF(11)):  rank N 29, m 25, dim W 48, dim U 74, also x = 1; Abstand 8
+  Schnitt β = (0,1,0,0), S = {0,1,2,3,15,16,23,24}: D′ 6, σ_f 7, dim U 25, x 1
+  Scan aller Rang-3-Schnitte mit |S| ≤ 20: 18 Schnitte, genau einer mit x > 0 (dieser)
+Zeuge C (crossnet, GF(11)):   rank N 29, m 25, dim W 48, dim U 72, also x = 3; Abstand 13
+  Schnitt β = (1,0,0,0), S = 13 Terme wie im Bericht: D′ 10, σ_f 9, dim U 41, x 1
+  Scan aller Rang-3-Schnitte mit |S| ≤ 20: 45 Schnitte, 16 mit x = 1
+```
+
+D = 33 und σ_f = 0 folgen aus m = 25 (m = 2ℓ − D + e). Bei Zeuge A stimmt alles mit dem Bericht überein: x = 1, und der eine Schnitt mit Überschuss eins erklärt den Defekt vollständig.
+
+**Neu gegenüber dem Bericht (Zeuge C):**
+
+- Der Kandidat hat **x = 3**, nicht nur x ≥ 1. ChatGPT meldet für ihn genau einen F4-Schnitt und genau einen GKS-Schnitt, beide mit Überschuss eins.
+- Mein Scan findet dagegen **16 Rang-3-Schnitte, deren verkürzter Teilkern x = 1 hat**. Alle 16 Hyperebenen enthalten die Richtung e₄ (β₄ = 0). Auf genau dieser Achse liegen die Gewichte der Terme 24, 25 und 26; ihre Spalten sind Vielfache von e₄.
+- Falls ChatGPTs Zählung stimmt (ein GKS-Verstoß auf Rang-3-Flats), sehen 15 dieser Schnitte weder GKS noch F4. Dann gäbe es auch **bei J = 0 einen geradenübergreifenden Defekt**, diesmal um eine Teillinie ⟨e₄⟩ statt einer gemeinsamen Linie aller W_τ. Die Differenz x = 3 gegen einen sichtbaren Verstoß ist gerechnet. Die Deutung über ⟨e₄⟩ ist eine Vermutung.
+- Nicht nachgerechnet: GKS selbst auf diesen Schnitten, H, die Zähler der 62 000 Ziehungen und der Ausschluss in §5 des Berichts. Zeuge D liegt nur im ZIP.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- T14 verschiebt die Hürde, schließt (4, 27) aber nicht aus. Die gemeinsame Linie lässt sich vermeiden, das Kollapsbudget bisher nicht.
+- Zeuge C zeigt: Auch ohne J kann x über das hinausgehen, was F4 und GKS auf Rang-3-Flats anzeigen. Ein Filter „J = 0 plus GKS“ reicht also nicht als Ersatz für die x-Rechnung. Nächste Suchen sollten x direkt rechnen, sobald ein Kandidat F4 nur knapp verfehlt, und Schnitte mit x > 0 scannen.
+- Für die Steigung ändert sich nichts: 64/13 bleibt der beste Wert der Klasse 𝔐.
+
+**offen** — GKS auf den 16 Schnitten von Zeuge C nachrechnen; prüfen, ob die drei Achsenterme 24–26 die Zusatzdimensionen tragen (Teilkern ohne sie); Gegenlesung der Deutung durch ein Nicht-Claude-Modell. Der Fable-Batch zu e = 4 (`claude:msgbatch_0144neT3KcxEH1D93MqTsCiR`) endete ohne Text (max_tokens, nur Denken); eine Fortsetzung braucht die Freigabe von Justus.
