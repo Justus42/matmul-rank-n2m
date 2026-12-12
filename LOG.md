@@ -6348,3 +6348,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/palomar-entwurf-pappus.md`: ChatGPT-Entwurf für einen Registry-Eintrag, nicht eingereicht.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT (vier Chats).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierundzwanzigster Teil: ⟨3,2,27⟩ mit 133 Produkten über weiteren Körpern und über ℚ, Reparatur von Satz 10
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- ChatGPT (`pappus/chatgpt-pappus-g2-koerper.md`, Zertifikate `3x2x27-r133-{gf8,gf9,gf11,gf13,gf17,q}-g2.json`): G2-Blöcke für ⟨3,2,27⟩ mit 133 Produkten über GF(8), GF(9), GF(11), GF(13), GF(17) und ein exakter rationaler Lift des GF(7)-Kerns.
+  - Der Begleitchat hat nachgerechnet: ℚ exakt mit `begleitchat-pruefung-q.py`, GF(11), GF(13), GF(17) mit `begleitchat-pruefung-json.py`, GF(8) mit `begleitchat-pruefung-gf2k.py`. Alle 324 Matrixeinheitenpaare stimmen, Δ_A = Δ_B = 0. GF(9) hat er nicht eigens nachgerechnet.
+  - Folgerung, vorbehaltlich einer Prüfung nach Abschnitt 5: R(⟨3,2,27⟩) ≤ 133 über jedem Körper der Charakteristik 0, also eine Steigung von höchstens 133/27 ≈ 4,9259 dort.
+  - Die Nennerprimzahlen des ℚ-Zertifikats sind 2, 3, 5, 7, 13, 31, 47, 61, 67, 109, 31189. Charakteristik 7 und 13 sowie Körper mit GF(8) oder GF(9) sind durch die endlichen Zertifikate abgedeckt; die übrigen dieser Charakteristiken sind offen.
+- Fable (`pappus/claude/fable-satz10-reparatur.md`, Bridge-Batch): Satz 10, die Grenze 69/14 in der Klasse 𝔓, trägt mit Reparatur. Er braucht nur die gültige Hälfte von Satz 8. Fable ersetzt den Zweikeim-Schritt durch ein Zählargument (Lemma K), ergänzt einen fehlenden Fall bei ℓ₀ = 7 und korrigiert „f = 0“ zu D ≥ 9k. G2 liegt außerhalb von 𝔓, ein Widerspruch besteht also nicht.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable); ChatGPT.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
