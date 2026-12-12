@@ -6597,3 +6597,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Literatur: Eriksson (AIRR, 10.12.2026) baut auf diesem Repo auf und zitiert es; seine Untergrenzen sind schwächer als 1626/335, eine Konstruktion unter 5m enthält er nicht.
 - Verbrauch: keine Subagenten, eine Bridge-Anfrage (die Fable-Fortsetzung). ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfundfünfzigster Teil: Zertifikate aus den neuen Kernen, Gegenlesung der Atomtheorie
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-f40-zertifikat.md`, `chatgpt-f108-zertifikat.md`, `chatgpt-gegenlesung-fable-umleitung.md`, `chatgpt-t3-e4-26.md` und die Zertifikate `3x2x37-r182-gf11-f40.json` und `3x2x99-r486-gf11-f108.json`.
+- Mit eigenem Prüfer nachgerechnet: Beide Zertifikate haben 0 Fehler, der Mutationstest greift. Daraus folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, in Charakteristik 11 R ≤ 182 bei m = 37 und R ≤ 486 bei m = 99, Steigung dort höchstens 54/11.
+- Gegenlesung: Die Grenze ℓ ≥ 6e im einfachen Koordinatenmodell trägt mit Reparatur, die Spannregel in ganz 𝔐 trägt nicht. T-3 findet im Modell kein (4, 26). Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §23.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

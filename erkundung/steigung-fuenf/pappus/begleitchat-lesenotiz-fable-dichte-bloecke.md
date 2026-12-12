@@ -525,3 +525,33 @@ Korrektur an `begleitchat-pruefung-b1.py`: Der Prüfer las bisher fest vier Gewi
   - **MMC** listet für m = 9 bis 32 nur 5m. Seine kleineren Werte gehören zum kommutativen Modell und sind keine Tensorzerlegungen. Im Eintrag muss es deshalb ausdrücklich „bilinear“ heißen.
 
 **offen** — Zertifikate für F40 und F108; Lifts; Gegenlesung von Fables §1 bis §6 durch ein Nicht-Claude-Modell; Test T-3, also (4, 26) im Atommodell; Volltext Eriksson.
+
+## 23. Nachtrag: Zertifikate F40 und F108, Gegenlesung der Atomtheorie, T-3
+
+**übernommen (Quelle)** — vier ChatGPT-Läufe auf Stand d0303f6, in der App von Justus:
+
+- **`chatgpt-f40-zertifikat.md`** mit `3x2x37-r182-gf11-f40.json` (SHA-256 `c95963f0…`).
+- **`chatgpt-f108-zertifikat.md`** mit `3x2x99-r486-gf11-f108.json` (SHA-256 `8959a98d…`). Die Ergänzung ist dieselbe wie bei F27.
+- **`chatgpt-gegenlesung-fable-umleitung.md`** (Gegenlesung von `claude/fable-umleitung.md` §1 bis §6):
+  - R′ trägt, und s = 0 je Atom trägt.
+  - T, Atom-B1, Bilanz je Atom, Abschneidelemma, Flip-Paarung, F108 und Verlustrechnung tragen mit Reparatur. Die Bilanz je Atom wird über den vollen Rang von G neu begründet. Beim Abschneidelemma kommt der Fünferfall dazu. Kosten 3 sind lokal möglich, scheitern aber an der Paarung; Kosten 4 und 5 sind durch kurze Inzidenzargumente ausgeschlossen.
+  - **ℓ ≥ 6e im einfachen Koordinatenmodell trägt mit Reparatur**, ohne die allgemeine Spannregel.
+  - Die Spannregel in ganz 𝔐 trägt nicht: Der punktweise Schritt fehlt. Ob sie wahr ist, bleibt offen.
+  - Fables „Baum“-Grenzwert 59/12 ist auf dem endlichen Netz nicht realisierbar.
+- **`chatgpt-t3-e4-26.md`:** Die Aufzählung der Atomprofile auf dem beschrifteten Netz ist vollständig, mit 8004 Typen. Es gibt kein paarbares System aus vier Atomen mit Kosten ≤ 26 und keine Kosten-5-Atome, die die Partnergeradenbedingung überleben. Positivkontrolle F27 mit x = 0. Damit ist (4, 26) **im Modell 𝔎** ausgeschlossen, nicht in ganz 𝔐.
+
+**gerechnet (Programm, Begleitchat)** — eigener Prüfer `begleitchat-pruefung-json.py`, p = 11:
+
+```text
+3x2x37-r182-gf11-f40.json   444 Paare, 0 Fehler; 200 Zufallsproben, 0 Fehler; 142 × (1,1), 40 × (2,2); Δ_A = Δ_B = 0; 5m − r = 3
+3x2x99-r486-gf11-f108.json  1188 Paare, 0 Fehler; 200 Zufallsproben, 0 Fehler; 378 × (1,1), 108 × (2,2); Δ_A = Δ_B = 0; 5m − r = 9
+Mutationstest F108          ein w-Eintrag geändert: 2 Paare und 168 von 200 Proben fehlerhaft
+```
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- In Charakteristik 11 gelten R(⟨3,2,37⟩) ≤ 182 und **R(⟨3,2,99⟩) ≤ 486**. Die obere Steigung dort ist höchstens **54/11 ≈ 4,9091**.
+- Für andere Körper fehlen die Lifts, wie bei F27 (ℚ bzw. ℤ[1/k], F₂(t), Charakteristik 3).
+- In der Bauklasse 𝔎 ist 54/11 nach der gegengelesenen Grenze ℓ ≥ 6e das Beste. Darunter käme man nur außerhalb von 𝔎: andere lokale Codes, mehrere fehlende Inzidenzen je Gerade, Zusatzpunkte höheren Rangs, andere Netze.
+
+**offen** — Lifts für F40 und F108; Lean; Fragen außerhalb von 𝔎; Geminis Deep Research zu Querverbindungen.
