@@ -137,3 +137,33 @@ sha256 88dc55d7d64112db GF(2^1) mod 0b11 irreducible True m 17 r 84 unit-pair ch
 - Zu HK71: Beide Literaturberichte (§6, §7) sagen übereinstimmend, dass Hopcroft–Kerr die Schärfe für 3×2×m über F₂ nur bei m = 3 beweisen. Ein Widerspruch besteht also nicht.
 
 **offen** — der exakte Rang über F₂ bei m = 17 (83 oder 84); die kleinste Breite über F₂ (in Fables Klasse 𝔎 hat ein Baustein über F₂ mindestens neun Terme); eine Lean-Fassung.
+
+## 9. Nachtrag: ⟨3,2,14⟩ mit 69 Produkten (ChatGPT M7), M6, Gegenlesung von Satz 3 und 4
+
+**gerechnet (Programm)** — Eigene Prüfer, ohne ChatGPT-Code:
+
+```text
+$ python3 begleitchat-pruefung-json.py 3x2x14-r69-gf3-m7.json 3
+sha256 0c180987555a640aae8227fb4e1f58b1a9b9568a27750a64f0fa3fec106afff9
+unit-pair checks 168 failed 0  random checks 200 failed 0
+types [((1, 1), 54), ((2, 2), 15)]  Delta_A 0  Delta_B 0  5m - r = 1
+$ python3 begleitchat-pruefung-gf2k.py 3x2x14-r69-gf4-m7.json 2 0b111
+sha256 584fe6cb284cc517 GF(2^2) mod 0b111 irreducible True m 14 r 69 unit-pair checks 168 failed 0 types [((1, 1), 54), ((2, 2), 15)] Delta_A 0 Delta_B 0
+```
+
+**übernommen (Quelle)** — `chatgpt-pappus-m7.md`:
+
+- Zwei Pappus-Keime mit einem gemeinsamen Term ergeben ℓ = 15, m = 14, ε = 2, σ = 0. Die Gewichtsträger überlappen (je 8 Terme, Schnitt 1).
+- Fables Erwartung „keine außer compact“ ist damit widerlegt. Seine Satz-6-Klasse (disjunkte Träger) war die einschränkende Annahme.
+
+`chatgpt-pappus-m6.md`: Keine Keime mit höchstens sieben Termen über F₃, F₄, F₅ (805 Strukturen, keine eindimensionale Λ-Lösung).
+
+`chatgpt-gegenlese-pappus-satz3-4.md`: Satz 3 und Satz 4 tragen. Elf Lücken sind benannt und lokal repariert, ohne Einschränkung der Charakteristik.
+
+**hergeleitet (Prosa)**
+
+- Mit Claim A, (24·14 + 7)/5 = 68,6, folgt vorbehaltlich einer Prüfung nach Abschnitt 5: **R_K(⟨3,2,14⟩) = 69 für jeden Körper der Charakteristik 3 und jeden Körper, der F₄ enthält.** Andere Körper sind noch nicht gerechnet.
+- Neue Obergrenze der Steigung: 69/14 ≈ 4,9286 in diesen Körpern.
+- Ausblick (vermutet, nicht gerechnet): Eine Kette oder ein Kreis von k Pappus-Keimen, je zwei Nachbarn mit einem gemeinsamen Term, hätte ℓ = 7k, e = k Gewichte. Gelingt σ = 0, folgt m = 6,5k und r = 32k, also die Steigung **64/13 ≈ 4,923**. Die Lücke zur geprüften Untergrenze 63/13 wäre dann 1/13.
+
+**offen** — Andere Körper bei m = 14 (ℚ, F₂(t)); kleinste Breite unter 14; Ketten und Kreise überlappender Keime; über F₂ das Analogon mit Fano-Keimen.
