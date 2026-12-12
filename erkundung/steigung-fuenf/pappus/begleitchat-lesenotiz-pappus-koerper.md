@@ -167,3 +167,99 @@ sha256 584fe6cb284cc517 GF(2^2) mod 0b111 irreducible True m 14 r 69 unit-pair c
 - Ausblick, nachgerechnet mit Fables Satz 2 (σ = 2ℓ − 2D + 3e, ℓ − m = D − ℓ − e): Daraus folgt die Ersparnis ℓ − m ≤ e/2. M7 passt dazu: ℓ = 15, D = 18, e = 2, also σ = 0 und eine Ersparnis von 1. Bei einer naiven Kette von k Keimen, in der D = 9k unverändert bleibt, wäre σ = 2 − k. Für k ≥ 3 ist das negativ, also unmöglich. Eine Steigung wie 64/13 aus Ketten oder Kreisen gibt es nur, wenn die Überlappungen auch D senken, etwa durch geteilte Punkte. Das ist **offen**, nicht vermutet.
 
 **offen** — Andere Körper bei m = 14 (ℚ, F₂(t)); kleinste Breite unter 14; Ketten und Kreise überlappender Keime; über F₂ das Analogon mit Fano-Keimen.
+
+## 10. Nachtrag: ⟨3,2,27⟩ mit 133 Produkten über allen Körpern außer F₂, ⟨3,2,13⟩ mit 64 Produkten, Lagebeurteilung durch Neon
+
+**gerechnet (Programm)** — Eigene Prüfer, ohne ChatGPT-Code. `begleitchat-pruefung-f2t-allgemein.py` ist neu: Es erlaubt beliebige Nenner über F₂[t], bringt alle Einträge auf das kgV L der Nenner und prüft die Identität exakt in F₂[t]. Mutationstest: ein geänderter Eintrag ergibt 216 Fehler.
+
+```text
+3x2x27-r133-gf3-g2.json  (p = 3)      324 Paare, 0 Fehler; 104 × (1,1), 29 × (2,2); Δ_A = Δ_B = 0
+3x2x27-r133-gf4-g2.json  (GF(4), 0b111) 324 Paare, 0 Fehler; gleiche Typen
+3x2x27-r133-q-23.json    (ℚ exakt)    324 Paare, 0 Fehler; Nenner 1, 2, 3, 4, 6, 8, 12, 16, 32, 64
+3x2x27-r133-f2t-g2-readable.json      26244 Identitäten, 0 Fehler; L vom Grad 28
+3x2x13-r64-gf7/gf11/gf13-g2-small.json je 156 Paare, 0 Fehler; 50 × (1,1), 14 × (2,2); Δ_A = Δ_B = 0
+```
+
+Zusätzlich nachgerechnet: L = t⁶(t+1)⁸(t⁴+t³+t²+t+1)(t¹⁰+t⁷+t⁶+t³+1), wie im Bericht angegeben. Nicht eigens nachgerechnet: GF(5), die Zertifikate zu den großen Primzahlen (nicht hochgeladen; durch das ℚ-Zertifikat ohnehin abgedeckt), die H-Prüfungen und der GF(2)-Kern.
+
+**übernommen (Quelle)** — `chatgpt-pappus-g2-ausnahmechar.md`, `chatgpt-g2-klein.md`, `gemini-neon-lagebeurteilung.md`.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- **R_K(⟨3,2,27⟩) ≤ 133 für jeden Körper K ≠ F₂.** Der Weg: Das ℚ-Zertifikat hat nur die Nennerprimzahlen 2 und 3 (kgV 192), gilt also über ℤ[1/6] und damit in jeder Charakteristik außer 2 und 3. Charakteristik 3 deckt GF(3) ab. Ein Körper der Charakteristik 2 mit mindestens drei Elementen enthält ein a ∉ {0, 1}. Ist a keine Nullstelle der Faktoren vom Grad 4 und 10, spezialisiert t ↦ a das F₂(t)-Zertifikat. Andernfalls enthält K den Körper GF(16) oder GF(1024), also GF(4), und das GF(4)-Zertifikat greift. Über GF(2) liegt nur ein Kern mit Abstand (x, σ) = (1, 1) vor, kein Verfahren.
+- Die Obergrenze der Steigung ist damit 133/27 ≈ 4,9259 über jedem Körper ≠ F₂.
+- **R(⟨3,2,13⟩) = 64 über GF(7), GF(11), GF(13) und deren Erweiterungen**, aus 64 Produkten und Claim A: (24·13 + 7)/5 = 63,8. Steigung höchstens 64/13 ≈ 4,9231 dort. Die Fälle m = 26, 39 und 40 (128, 192, 197) folgen schon aus Addition und sind nichts Neues. Damit ist auch die Aussage in §9 und in der Übergabe überholt, m = 13 sei in allen geprüften Klassen negativ: Der Block e = 2, ℓ = 14 mit x = σ = 0 trägt.
+
+**Zur Lagebeurteilung durch Neon** (geschrieben ohne Kenntnis der beiden neuen Berichte):
+
+- Brauchbar: Prüfliste für die Literatur vor der Einreichung (alle Permutationen, also auch ⟨2,3,m⟩, in Arbeiten von 1970 bis 1995; Anhangstabellen und Repos von Flip-Graph- und SAT-Arbeiten 2024–2026; Wortlaut bei Hopcroft–Kerr). Für die Klasse x = σ = 0 gibt Neon die Formel r/m = 5 − e/(2ℓ − e). Unter der Annahme D̃ ≤ 3ℓ folgt e ≤ ℓ/3 und damit r/m ≥ 24/5. Die Formel ist nachgerechnet; die Annahme ist **offen**.
+- Überholt: Der „Zwei-Lift-Trick“ ist durch das ℤ[1/6]-Zertifikat erledigt. Die Fano-Suche über F₂ hat ChatGPT gemacht, ohne Treffer. Den Block m = 13 mit 64 Produkten nennt Neon als Möglichkeit; er liegt jetzt vor.
+- Nicht übernehmen: Aussagen wie „exakte Ränge dieser Größe in der Literatur praktisch unbekannt“ oder „Suchverfahren erreichen m = 14 nicht“ sind unbelegt. Sie gehören nicht in einen Eintrag.
+
+**offen** — ⟨3,2,13⟩ über ℚ und den übrigen Körpern; ⟨3,2,27⟩ ≤ 133 über GF(2); Lean für die neuen Zertifikate.
+
+## 11. Nachtrag: ⟨3,2,13⟩ mit 64 Produkten über ℚ und kleinen Körpern
+
+**gerechnet (Programm)** — eigene Prüfer, ohne ChatGPT-Code. Neu ist `begleitchat-pruefung-gf9.py` (GF(9) = F₃[X]/(X²+1), Kodierung a+3b). Im Mutationstest findet es nach einem geänderten Eintrag 26 Fehler.
+
+```text
+3x2x13-r64-q-from3.json   ℚ exakt, 156 Paare, 0 Fehler, Nenner 1, 2, 4, 8
+3x2x13-r64-q-from11.json  ℚ exakt, 156 Paare, 0 Fehler
+3x2x13-r64-q-from13.json  ℚ exakt, 156 Paare, 0 Fehler
+3x2x13-r64-gf3-new.json   p = 3,   156 Paare, 0 Fehler
+3x2x13-r64-gf5-new.json   p = 5,   156 Paare, 0 Fehler
+3x2x13-r64-gf4-new.json   GF(4), 0b111,  156 Paare, 0 Fehler
+3x2x13-r64-gf8-new.json   GF(8), 0b1011, 156 Paare, 0 Fehler
+3x2x13-r64-gf9-new.json   GF(9), alle 4056 Identitäten, 0 Fehler
+```
+
+Alle Zertifikate haben 50 Terme vom Typ (1,1), 14 vom Typ (2,2) und Δ_A = Δ_B = 0.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- **R_K(⟨3,2,13⟩) ≤ 64** gilt in jeder Charakteristik ≠ 2, denn `q-from3` ist eine Identität über ℤ[1/2]. In Charakteristik 2 gilt es für jeden Körper, der GF(4) oder GF(8) enthält.
+- Mit Claim A folgt dort **R_K(⟨3,2,13⟩) = 64** und eine Steigung von höchstens 64/13.
+- In Charakteristik 2 bleiben Körper ohne GF(4) und ohne GF(8) offen, etwa F₂, GF(32) und F₂(t). Ein symbolischer Lift über F₂(t) wie bei G2 würde alle Körper ≠ F₂ abdecken.
+- Über F₂ hat ChatGPT nur Kerne mit U-Rang 38 statt 39 gefunden, kein Verfahren.
+
+**offen** — F₂(t)-Lift für m = 13; F₂.
+
+## 12. Nachtrag: G2 unter ℓ = 14, Messung bei ℓ = 13 (ChatGPT, kein Treffer)
+
+**übernommen (Quelle)** — `chatgpt-g2-unter-14.md`. Die drei Kernzeugen und die Positivkontrolle liegen als `chatgpt-g2-unter-14-best-*.json` im Repo. Die Suchskripte `search.py` und `check.py` blieben im ZIP und sind nicht abgelegt.
+
+**gerechnet (Programm)** — Der Begleitchat hat ein eigenes Skript ohne ChatGPT-Code geschrieben: `begleitchat-pruefung-g2-unter-14.py`. Es nutzt eine eigene Elimination und baut N, W, Q und U nach den Definitionen im Bericht auf.
+
+```text
+GF(7)  ℓ=13  rank N 14, m 12, dim W 23, dim U 35 (auch direkt aus U), Q mod W 12, abhängig: Q₁₀
+GF(11) ℓ=13  rank N 14, m 12, dim W 23, dim U 35, Q mod W 12, abhängig: Q₁₁
+GF(13) ℓ=13  rank N 14, m 12, dim W 23, dim U 35, Q mod W 12, abhängig: Q₁₁
+GF(7)  ℓ=14  rank N 15, m 13, dim W 25, dim U 39, Q mod W 14 (Positivkontrolle)
+```
+
+Alle drei angegebenen Relationen sind nicht null und liegen in W + K³⊗N. Ihre Träger haben 5, 6 und 5 Terme. Mutationstest: Wird ein Koeffizient geändert, liegt die Relation nicht mehr darin. Bilanz: Bei ℓ = 13 wären m = 12 und r = 6m − ℓ = 59, eins unter 5m. Claim A ergibt dann (24·12 + 7)/5 = 59, also einen exakten Rang mit Steigung 59/12 ≈ 4,9167 < 64/13. **Nicht** nachgerechnet sind die Bedingung H über die 8192 Teilmengen und die Suche selbst.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- Der Befund ist negativ und nur eine Stichprobe: 70 000 Geometrien über GF(7), GF(11) und GF(13), davon 24 937 voll ranggeprüft, kein Kandidat mit x = 0. Der beste Abstand ist (x, σ) = (1, 0).
+- Die Lage ist interessant. Bei den drei besten Zeugen ist H erfüllt, die Farben sind direkt, und die lokalen Rangbudgets passen. Es fehlt genau eine Dimension, weil die 13 Q-Erzeuger modulo W eine Relation haben (dim U = 35 statt 36). Das Hindernis ist also die Q-Abhängigkeit, nicht H.
+- Die Positivkontrolle bei ℓ = 14 (GF(7), U = 39, H über 16384 Teilmengen) zeigt, dass die Nachimplementierung den bekannten Block wiederfindet.
+- Daraus folgt kein Ausschluss für ℓ = 13. Nicht abgedeckt sind andere Geometrien, mehr als drei Mutationspaare, Spaltenrichtungen außer (1, a) mit a ≠ 0, also auch private Terme, und eine vollständige Aufzählung. ℓ = 12 und ℓ = 11 wurden nicht untersucht.
+
+**Zur Einschätzung durch Gemini (Chat mit Justus, nicht abgelegt):** Die Trägergrößen 5, 6 und 5 stimmen. Gemini schließt daraus, die Relation spreche „stark“ für eine Grenze des L9-Templates oder für eine allgemeine Sperre. Das sind beide Möglichkeiten, also folgt daraus keine. Geminis Folgerung R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/13⌋ für m ≥ 3 trägt (Reste 1 und 2 über m = 14 und 15, der Rest über ⟨3,2,k⟩ ≤ 5k für k ≥ 3). Sie gilt derzeit aber nur dort, wo m = 13, 14 und 15 alle vorliegen, also nicht für jeden Körper ≠ F₂, solange der F₂(t)-Lift für m = 13 fehlt. Die Literaturangaben aus Geminis Text (Perminov-Korpus, Fu–Mortazavi) hat der Begleitchat nicht geprüft.
+
+**offen** — ob die Q-Relation bei ℓ = 13 erzwungen ist (das wäre ein Satz für Fable); ℓ ≤ 12; H nachrechnen.
+
+## 13. Nachtrag: ⟨3,2,13⟩ mit 64 Produkten über F₂(t)
+
+**übernommen (Quelle)** — `chatgpt-g2-klein-f2t.md`, Zertifikat `3x2x13-r64-f2t-g2-readable.json` (SHA-256 `e7f09169…`). Es ist ein symbolischer Lift des GF(4)-Kerns mit (t, v) = (t, 1/t).
+
+**gerechnet (Programm)** — Nachgerechnet mit dem eigenen Prüfer `begleitchat-pruefung-f2t-allgemein.py`, ohne ChatGPT-Code: 6084 Identitäten, 0 Fehler, gemeinsamer Nenner L = t⁴ + t² = t²(t+1)². Im Mutationstest meldet der Prüfer nach einem geänderten Eintrag 60 Fehler. Die Typen (50 × (1,1), 14 × (2,2), also Δ_A = Δ_B = 0) sind übernommen, nicht eigens nachgerechnet.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- Ein Körper der Charakteristik 2 mit mindestens drei Elementen enthält ein a ∉ {0, 1}, und dort ist L(a) ≠ 0. Die Spezialisierung t ↦ a ergibt also R_K(⟨3,2,13⟩) ≤ 64. Mit §11 (ℤ[1/2]) und Claim A folgt **R_K(⟨3,2,13⟩) = 64 für jeden Körper K ≠ F₂**.
+- **R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/13⌋ für m ≥ 3 und K ≠ F₂.** Schreibe m = 13a + b mit 0 ≤ b ≤ 12. Für a = 0 ist das Hopcroft–Kerr (5m für m ≥ 3). Für a ≥ 1 und b = 0 nimmt man a Blöcke m = 13. Für b ∈ {1, 2} ersetzt man einen davon durch m = 14 bzw. 15 (69 bzw. 74, laut Übergabe über jedem Körper mit mindestens drei Elementen). Für b ≥ 3 kommt ⟨3,2,b⟩ ≤ 5b hinzu (Hopcroft–Kerr, übernommen).
+- Die Steigung ist damit höchstens 64/13 über jedem Körper ≠ F₂. G2 (m = 27, 133) folgt aus 64 + 69 und wird für die Obergrenze nicht mehr gebraucht.
+
+**offen** — F₂; m ≤ 12 (vgl. `begleitchat-lesenotiz-fable-dichte-bloecke.md` §2); Lean für m = 13.

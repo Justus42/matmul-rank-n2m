@@ -1,0 +1,200 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz: Fable zu dichten Blöcken, Defektbilanz und Reichweite
+
+Gegenstand: `claude/fable-dichte-bloecke-codes.md` (Fable, Bridge-Batch `claude:msgbatch_01KdooaDBCfdWD49wMBsk1hr`, Kosten etwa 2,42 US-$). Fable kannte weder §11 der Lesenotiz `begleitchat-lesenotiz-pappus-koerper.md` noch den Bericht `chatgpt-g2-unter-14.md`.
+
+## 1. Nachgerechnet
+
+**gerechnet (Programm)** — Die Kennzahlen in §1 stimmen für alle fünf Blöcke der Tabelle und für die Ziele (4, 27) und (6, 41). Nachgerechnet wurden δ = ℓ − 3e, m = 5e/2 + δ, r = 12e + 5δ, 5r = 24m + δ und r/m = 5 − 1/(5 + 2θ). Die Ziele ergeben 123/25 und 187/38, beide unter 64/13. Die Umrechnung der Untergrenzen stimmt: 63/13 entspricht θ ≥ 3/4, 354/73 entspricht θ ≥ 9/11. Im Vollrang-Regime ergibt p = 9 die Steigung 69/14. Für e = 2 folgt m = ℓ − 1 und r = 5m − 1, wie im ChatGPT-Bericht.
+
+**nicht nachgerechnet** — die Lemmata in §2 und §3, der Punktsatz (er stützt sich auf eine erinnerte Klassifikation), die Vollrang-Schranke in §5, die Handproben am G2-Kern und der Überschlag zu zyklischen Netzen.
+
+## 2. Eine Lücke
+
+**hergeleitet (Prosa)** — Fable schreibt in §1, mit e = 2 sei nur noch δ = 7 besser als der 64er-Block, denn ℓ = 12 und ℓ = 11 hätten δ < 7. Das stützt sich auf δ ≥ 7. Diese Schranke folgt aber aus Claim A, und Claim A gilt nur für m ≥ 12. Bei ℓ = 12 ist m = 11, bei ℓ = 11 ist m = 10. Dort gelten nur Yangs Schranke (δ ≥ 2) und die Steigungsschranken (θ ≥ 3/4 bzw. 9/11).
+
+- **ℓ = 12** wäre ⟨3,2,11⟩ mit 54 Produkten, Steigung 54/11 ≈ 4,909.
+- **ℓ = 11** wäre ⟨3,2,10⟩ mit 49 Produkten, Steigung 4,9. Das ist genau die Lage des offenen A₁₀-Strangs in Charakteristik 2.
+
+Beide sind durch die bekannten Untergrenzen nicht ausgeschlossen. ChatGPT hat bei ℓ = 13 abgebrochen und ℓ ≤ 12 nicht untersucht. Bei e = 2 ist ein kleineres ℓ besser, nicht schlechter. Ob es schwerer zu erreichen ist, weiß niemand.
+
+## 3. Was trägt, was offen ist
+
+- **Trägt (nach Lesen):** Die Kennzahl θ macht alle Blöcke vergleichbar und zeigt, wo die Lücke liegt: zwischen θ = 4 (gefunden) und θ ≈ 0,75 bis 0,82 (Untergrenzen). Das Ergebnis der Vollrang-Schranke ist klar formuliert: Unter 69/14 kommt man in 𝔐 nur mit Punkten vom Rang kleiner als e. Gleiche Spalten am Mutationspunkt seien erzwungen, keine Wahl der Suche.
+- **Überholt:** Im Steigungssatz am Ende nennt Fable nur GF(7), GF(11) und GF(13). Nach §11 gilt 64/13 in jeder Charakteristik ≠ 2 und über GF(4) und GF(8).
+- **Prüfbar:** Die Tests T1 bis T5 in §7 sind endliche Rechnungen. T1 (Paarlemma, Kanten-Triaden-Zerlegung, m gleich Prüfredundanz an den gespeicherten Kernen) ist billig und prüft die Lemmata direkt.
+- **Gegenlesung:** Fable ist ein Claude-Modell, also liest ein Nicht-Claude-Modell gegen. Vorrang haben der Punktsatz und die Vollrang-Schranke.
+
+**offen** — ℓ = 12 und ℓ = 11 bei e = 2; die Tests T1 bis T5; die Gegenlesung.
+
+## 4. Nachtrag: Gegenlesung des Punktsatzes durch Neon
+
+**übernommen (Quelle)** — `gemini-neon-gegenlesung-punktsatz.md` (Antigravity, Gemini 4 Neon, Stufe hoch). Urteil: **trägt**, ohne Reparatur, über jedem Körper.
+
+**hergeleitet (Prosa), nachvollzogen** — Der Begleitchat hat die Herleitung gelesen und für schlüssig befunden. Die Klassifikation hat fünf Typen bis auf Permutation; (1;0,0,0) fällt weg, weil V_c = W₁ + W₂ + W₃. Die Abbildung Φ: W₁ ⊕ W₂ ⊕ W₃ → V_c ⊗ x_c^⊥ ist additiv. Ihr Kokern ist 1 bei (1;1,0,0) und bei (2;1,1,1), 0 bei Kanten und Triaden. Mit η₁ + η₂ + η₃ = 0 folgt ker Φ ≅ W₁ ∩ W₂ ∩ W₃. Neu gegenüber Fable ist: Die Gleichung δ_c = dim(W₁ ∩ W₂ ∩ W₃) gilt ohne Rest. Voraussetzung bleibt Fables Annahme, dass die Spalten je Gerade unabhängig sind. Nicht gegengelesen sind die Fälle mit vier und mehr Geraden, das Paarlemma und die Vollrang-Schranke.
+
+## 5. Nachtrag: SAT-Suche über F₂ bei ℓ = 14 (Antigravity)
+
+**übernommen (Quelle)** — `antigravity-fano-sat-f2-l14.md`. Das ist im Kern Fables Test T5 für ℓ = 14. Gesucht war ⟨3,2,13⟩ mit 64 Produkten über F₂, also ein Block mit e = 2 auf den 42 gefärbten Fano-Tripeln.
+
+- **Modell 1** (N_c = M|_c, das ist die Klasse 𝔐): kein Block. Die Suche ist vollständig und mit zwei Solvern bestätigt. Der beste Abstand ist (x, σ) = (1, 1) mit dim U = 38 statt 39. Er wird von drei Orbits erreicht, und alle drei erfüllen H.
+- **Modell 2** (zusätzliche lokale Relationen): Δ = 1 ist unerfüllbar. Δ = 2 ist nur teilweise abgedeckt, nämlich ohne Nullgewichtsterme und Duplikate.
+- **Positivkontrolle:** Der Löser findet den bekannten Fano-Block (ℓ = 17, m = 16, 79) selbst.
+
+**gerechnet (Programm), Nachtrag** — Antigravity hat Skripte und Zeugen per PR #1015 in `antigravity-fano-sat/` abgelegt. Der Begleitchat hat die drei Orbit-Zeugen mit seinem eigenen Prüfer `begleitchat-pruefung-g2-unter-14.py` nachgerechnet, nach Umformung in dessen Format. Bei allen dreien gilt rank N = 15, m = 13, dim W = 25, dim U = 38 (auch direkt aus U) und genau eine Q-Relation modulo W. Die Schranke ist geklärt: Modell 1 kodiert p_w ≥ k_w + 2, Δ = 1 kodiert p_w ≥ k_w + 1, Δ = 2 kodiert p_w ≥ k_w. Die Herleitung für Modell 1 (aus H mit e(Ω′) ≤ 1 und D(Ω′) = D − p_w, also 2p_w ≥ 2k_w + 3) ist gelesen und trägt. **Nicht nachgerechnet** sind die SAT-Läufe selbst und die übrigen Reduktionssätze. Bis zu diesem Nachtrag galt: Skripte und Zeugen lagen nur im Scratch-Ordner von Antigravity. Die Sätze 1 bis 5 dort (Reduktionen auf 126 Variablen, Schranke p_w ≥ k_w + 2, Reduktion von Modell 2) sind ungeprüfte Prosa von Neon. Die Lauf-Hinweise zeigen außerdem eine Unstimmigkeit: Einmal steht dort p_w ≥ k_w + 1, im Bericht p_w ≥ k_w + 2. Welche Schranke kodiert war, ist offen.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Über F₂ gibt es in 𝔐 keinen Block bei ℓ = 14. Ein Ausschluss für R_{F₂}(⟨3,2,13⟩) = 64 folgt daraus nicht.
+- Es passt zu Fables Bild: Über F₂ hat jeder Punkt höchstens drei Geraden. Unter 69/14 braucht man aber Punkte von kleinem Rang und unzerlegte Anordnungen, und dafür bleibt über F₂ wenig Platz.
+- Der Befund (x, σ) = (1, 1) entspricht dem früheren ChatGPT-Befund über F₂.
+
+**offen** — Δ ≥ 2 vollständig; Nachrechnung, falls Justus die Antigravity-Dateien hochlädt.
+
+## 6. Nachtrag: Fables Tests T1 und T2 (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-t1-t2-dichte-bloecke.md`, Skripte und Rohausgabe in `chatgpt-t1-t2-dichte-bloecke/`.
+
+**gerechnet (Programm)** — ChatGPTs `check.py` hat der Begleitchat mit `--json-dir` auf die sechs Originalzertifikate angewandt. Die Konsolenausgabe stimmt zeichengleich mit `raw.txt` überein. Das ist eine Reproduktion, keine unabhängige Prüfung. Unabhängig nachgerechnet ist T2, mit `begleitchat-pruefung-g2-stabilisator.py` aus den im Bericht ausgegebenen Basen der elf W_τ: Die Stabilisatoralgebra hat Dimension 1 und besteht nur aus den Skalaren. G2 ist also keine verkleidete direkte Summe aus den Blöcken m = 13 und m = 14. Vorbehalt: Die Basen selbst stammen aus ChatGPTs Extraktion.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- **Was trägt:** Die Prüfredundanz Σ codim N_c − codim M ist in allen sechs Fällen genau m, wie Fables Wörterbuch vorhersagt. Das Paarlemma gilt überall in 𝔐. Wo die Spalten je Gerade unabhängig sind, gilt δ_c = dim des Dreifachschnitts ausnahmslos.
+- **Außerhalb von 𝔐:** Die GF(3)-Blöcke für m = 15 und m = 16 haben an Kopplungspunkten N_c ⊋ M|_c. Dort versagt die Spaltenform des Paarlemmas beim 79er, mit Verbindungsterm und Nullspalte. Die allgemeine Paarbedingung gilt trotzdem. Das passt dazu, dass Fable diese Aussagen nur für 𝔐 formuliert.
+- **Korrektur an Fable:** Fable schreibt in §3, über F₂ bestehe jeder Block in 𝔐 lokal nur aus Kanten und Triaden. Das stimmt nicht. Der binäre 79er liegt in 𝔐, hat aber an drei Punkten vier gefärbte Tripel auf nur zwei geometrischen Geraden, mit abhängigen Spalten je Gerade und δ = 2, 1, 2. Der bedingte Punktsatz ist damit nicht widerlegt, denn seine Voraussetzung fehlt dort. Die Voraussetzung „Spalten je Gerade unabhängig“ ist aber gerade bei den guten Blöcken oft verletzt. Für die Antigravity-SAT-Suche (§5) ist das unschädlich, weil sie gefärbte Tripel kodiert, nicht geometrische Geraden.
+- **G2 ist echt e = 4.** Weil die Anordnung nicht zerfällt, zeigt G2, dass Blöcke mit e > 2 eigenständig vorkommen. Das ist eine Voraussetzung für Fables Ziele (4, 27) und (6, 41).
+
+## 7. Nachtrag: erweiterte Suche bei ℓ = 13 und 12 (ChatGPT, Auftrag A)
+
+**übernommen (Quelle)** — `chatgpt-g2-erweitert.md` und die sechs besten Kerne `chatgpt-g2-erweitert-best-{7,11,13}-{13,12}.json`. Das ZIP mit Skripten und allen gespeicherten Zeugen liegt nicht im Repo.
+
+**gerechnet (Programm)** — Der Begleitchat hat die sechs Kerne mit seinem eigenen Prüfer `begleitchat-pruefung-g2-unter-14.py` nachgerechnet:
+
+```text
+ℓ=13, GF(7), GF(11), GF(13):  rank N 14, m 12, dim W 23, dim U 35 (statt 36), Q mod W 12
+ℓ=12, GF(7), GF(11), GF(13):  rank N 13, m 11, dim W 21, dim U 32 (statt 33), Q mod W 11
+```
+
+Alle sechs angegebenen Q-Relationen haben fünf Terme, sind nicht null und liegen in W + K³⊗N. H ist nicht nachgerechnet.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Es gibt keinen Block mit x = 0 bei ℓ = 13 oder ℓ = 12. Das ist eine Stichprobe von 108 000 Ziehungen mit 2894 ranggeprüften Blöcken, alle mit x = 1. Der Suchraum war deutlich breiter als im ersten Lauf: andere Netze, freie Punktpartitionen, private Terme, Punktsatz und Paarlemma als exakte Vorfilter.
+- Das Muster ist stabil, auch über F₂ bei ℓ = 14 (§5): H trägt, und es fehlt genau eine Dimension wegen einer kurzen Q-Relation. Zwei Zeugen außerhalb der L9-Familie zeigen dasselbe, sodass das Template als Ursache unwahrscheinlicher wird. Ein Ausschluss ist es nicht. Die Suche bei ℓ = 12 ist dünner, und lokale Codes N_c ⊋ M|_c fehlen ganz.
+- Die naheliegende Frage geht an Fable: Ist die Relation erzwungen? Auftrag `claude/auftrag-fable-eine-relation.md`.
+
+## 8. Nachtrag: Suche mit e = 4 bei ℓ = 27 und 26 (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-g2-e4-unter-28.md` und die beiden gekoppelten GF(11)-Kerne `chatgpt-g2-e4-coupled-11-{27,26}.json`. Die übrigen acht Kerne und die Skripte liegen nur im ZIP.
+
+**gerechnet (Programm)** — Nachgerechnet mit den eigenen Prüfern `begleitchat-pruefung-g2-unter-14.py` und dem neuen `begleitchat-pruefung-stabilisator-kern.py`:
+
+```text
+coupled-11-27: rank N 29, m 25, dim W 48, dim U 74 (statt 75), Q mod W 26; Relation mit 6 Termen in W; Stabilisator Dimension 1 (15 Tripel)
+coupled-11-26: rank N 28, m 24, dim W 46, dim U 71 (statt 72), Q mod W 25; Relation mit 8 Termen in W; Stabilisator Dimension 1 (13 Tripel)
+```
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Es gibt keinen Block mit e = 4 bei ℓ = 27 oder 26. Der beste Abstand ist wieder (x, σ) = (1, 0), mit genau einer Q-Relation. Die sechs „best“-Kerne sind nur Summenkontrollen aus einem 14er- und einem 13er- bzw. 12er-Kern; dort ist x = 1 trivial ererbt. Aussagekräftig sind die gekoppelten, unzerlegbaren GF(11)-Kerne. Auch dort fehlt genau eine Dimension.
+- Die freien T4-Rangmuster lieferten fast nur x = 3. Die Suche ist bei ℓ = 26 dünn. Ein Ausschluss folgt nicht.
+
+## 9. Nachtrag: Fable zur einen Relation
+
+**übernommen (Quelle)** — `claude/fable-eine-relation.md` (Bridge-Batch `claude:msgbatch_011jdDUaKJzDHkyo5hLk2oYJ`, etwa 2,86 US-$). Fable kannte §8 nicht.
+
+**gerechnet (Programm)** — Fables Handrechnung am ℓ = 12-Kern (GF(7)) ist nachgerechnet. Der Teilkern S auf den Termen {1, 2, 3, 4, 6} hat nur ein Gewicht, nämlich die zweite Zeile der Gewichtsmatrix. Er hat D = 6, Budget σ_f = 1 und dim U = 13, also x = 1. Die Relation (4, 3, 4, 4, 1) liegt schon dort in W. Die Q-Relation des ganzen Kerns ist also genau die Relation dieses Teilkerns, wie Fable es sagt. Damit trifft für diesen Fall auch ChatGPTs Vorbehalt nicht zu, die Trägerterme bildeten für sich vielleicht keinen abhängigen Teilkern.
+
+**hergeleitet (Prosa)**, gelesen, nicht gegengelesen:
+
+- **Satz A (Monotonie):** x(Ω′) ≤ x(Ω) für Teilkerne. Der Beweis ist kurz und schlüssig: Rel′/Fan′ liegt injektiv in Rel/Fan. Ein Block braucht also x = 0 auf jedem Teilkern. H prüft davon nur den Zählschatten.
+- **Satz B (Schnittbudget)** und **Satz C (Kollaps)** machen das lokal: Doppeltripel und Termpaare mit zwei gemeinsamen Punkten erzeugen Schlupfformen. Übersteigen sie das Budget eines Schnitts, ist x ≥ 1.
+- **Satz D (Keimlemma):** Ein reiner Ein-Gewichts-Teilkern mit Budget 1 und x = 0 hat mindestens 8 Terme. Der Beweis ist eine Fallunterscheidung von Hand und sollte gegengelesen werden.
+- **Folgerungen:**
+  - Netze der Ordnung 3 tragen in 𝔐 keinen Block bei ℓ = 13 oder 12.
+  - Über F₂ ist x ≥ 1 für das gemeldete Profil.
+  - Die Stichprobe bei 13 und 12 war vermutlich durch eine dominante Richtung verzerrt.
+- **Neue Kennzahl ℓ/e:** 7 beim 64er, 6,75 bei (4, 27), 6,5 bei (4, 26) und (2, 13). Fable hält (4, 27) für das aussichtsreichste Ziel.
+- **Grenzen:** Eine Schranke ℓ ≥ 14 für e = 2 liefert das nicht. Fable sagt das selbst. Die Vermutung „mindestens vier Richtungen bei ℓ = 14“ würde die F₂-Grenze erklären, ist aber nur schwach gestützt.
+
+**offen** — Gegenlesung der Sätze A bis D durch ein Nicht-Claude-Modell; die Tests T6 bis T10 aus Fables §7.
+
+## 10. Nachtrag: Gegenlesung der Sätze A–D und Tests T6, T7 (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-gegenlesung-eine-relation.md` und `chatgpt-t6-t7-eine-relation.md`.
+
+**Gegenlesung (ChatGPT, kein Claude-Modell):**
+
+- **Satz A** (Monotonie) trägt.
+- **Satz B** trägt, wenn σ_f(Ω) = 0 vorausgesetzt wird. Allgemein gilt σ_f(Ω∖T) = σ_f(Ω) + b(T).
+- **Satz C** trägt mit Reparatur. Die Paarformel braucht unabhängige Spalten. Sonst ist sie nur eine Untergrenze, und der volle Verlust ist |Γ| − dim W_Γ + dim(W_Γ ∩ V_c^T ∩ V_d^T). Die Additivität trägt, und daraus folgt x(Ω) ≥ Σ dim L_i − b(T).
+- **Satz D** trägt mit Reparatur. Die Fallliste war unvollständig: ℓ′ = 1, 2, 3 fehlten. Der Fall (4, 3, 2) war zu knapp begründet; ChatGPT ergänzt ihn.
+
+**Tests T6, T7 (ChatGPT):**
+
+- Bei allen zwölf x = 1-Kernen mit e = 2 im Repo gibt es **genau eine Richtung, deren Kollapsverlust das Budget um eins übersteigt**. Darunter sind die neun über ungeraden Primkörpern und die drei F₂-Orbits.
+- Bei keinem Kern sind alle Budgets eingehalten. Einen zweiten, budgetunsichtbaren Mechanismus gibt es in diesen Daten nicht.
+- Der inklusionsminimale x = 1-Teilkern ist jedes Mal **genau der Q-Träger und das Komplement der kritischen Richtung**. Das sind 5 Terme in acht Fällen, 6 in einem, 8 bei F₂.
+- T7 bestätigt Fables Vorhersagen am 64er vollständig, Budgets und Schlupfformen.
+- Einschränkung: Nur 8 der 12 kritischen Richtungen sind straff (b = 1). Fables Wort „dominante straffe Richtung“ ist also zu eng; die Kollapsvorhersage stimmt trotzdem.
+
+**gerechnet (Programm)** — Stichprobe mit eigenem Code (`begleitchat-pruefung-t6-richtung.py`). Er setzt aus dem Komplement der kritischen Richtung und der Gewichtszeile, die sie tötet, einen Kern zusammen:
+
+- `erweitert-best-13-12` (1,0): S = {0, 2, 6, 7, 11}, D = 6, dim U = 13, x = 1.
+- `unter-14-best-11-13-1102` (1,8): S = {0, 2, 5, 9, 10, 11}, D = 6, dim U = 17, x = 1.
+
+Beides stimmt mit ChatGPT überein. Beim F₂-Orbit 0 ergibt der Ein-Gewichts-Kern ebenfalls x = 1, aber mit D = 6 und dim U = 25 statt D = 8 und dim U = 23. Der Grund: Fables Teilkern behält an Punkten ohne Terme der kritischen Richtung den Rang 2, der Ein-Gewichts-Kern nicht. Für F₂ ist ChatGPTs Zahl also nicht unabhängig nachgerechnet.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- In allen bisher gefundenen Fehlversuchen ist der Mechanismus derselbe: Eine Gewichtsrichtung ist so verteilt, dass in ihrem Komplement Doppeltripel kollabieren. Die Ursache ist lokal und erkennbar. Das stützt Fables Vermutung, dass die Stichproben durch die Bauart verzerrt waren.
+- Daraus folgt nicht, dass ℓ = 13 oder 12 möglich ist. Der nächste sinnvolle Schritt ist Fables Test T8: eine Suche, die genau diese Kollapsbedingung als Vorfilter nutzt.
+
+## 11. Nachtrag: T8, Starrheitstransfer und Geradenkomponenten-Schranke (ChatGPT)
+
+**übernommen (Quelle)** — Drei Berichte:
+
+- `chatgpt-t8-kollapsfilter.md`, mit drei Obstruktionsdateien in `chatgpt-t8-obstruktionen/`;
+- `chatgpt-starrheit-transfer.md`, eine Literaturprüfung;
+- `chatgpt-whiteley-geradenkomponenten.md`, gelesen am Commit 7fa15c48.
+
+**T8 (Suche mit Fables Filtern bei ℓ = 13, e = 2):**
+
+- 81 000 Ziehungen über GF(7), GF(11) und GF(13). 11 142 vollständige Belegungen wurden geprüft, **keine besteht alle Filter**. Am häufigsten scheiterte als erste Bedingung die Straffheit, dann der Kollaps, dann das Klassenbudget.
+- Im konstruktiven Lauf gab es 118 Rangmuster und 1394 zulässige Klassenmasken. In **jedem** der 118 Muster lässt sich eine Gleichheitskomponente durch keine zulässige Klasse überdecken. Die drei Obstruktionsdateien belegen das je für einen Fall.
+- Auch eine koordinatenfreie, rein kombinatorische Stichprobe (30 000 Ziehungen) fand keinen Zeugen.
+- x wurde nie gerechnet. Das ist kein Ausschluss, aber ein deutlich stärkeres Signal als die früheren Stichproben.
+
+**Starrheitstransfer:**
+
+- Die Übersetzung trägt als projektives, gewichtetes Inzidenz-Hebungssystem im Sinne der scene analysis, nicht als ebenes Stabwerk. x entspricht den nichttrivialen Hebungen, s den Selbstspannungen. H ist eine Maxwell-Bilanz, aber keine Laman-Charakterisierung.
+- Die nächsten Quellen sind Whiteley 1989 (k-plane matroid) und Brakensiek u. a. 2024/2026 (Starrheits- und Tensorprodukt-Matroide).
+- Die Doppeltripel-Kollapse sind strukturell, keine nicht-generischen Zufälle.
+- Die Literaturangaben hat der Begleitchat nicht geprüft.
+
+**Geradenkomponenten-Schranke (GKS):**
+
+- Das ist eine neue, eigene Herleitung von ChatGPT: x(Ω) ≥ Σ_C L_C − B(T), summiert über die Zusammenhangskomponenten C je geometrischer Gerade im Komplement eines Schnitts T.
+- Sie verallgemeinert Fables Satz C auf beliebige Multiplizitäten und abhängige Spalten. Im reinen Ein-Gewichts-Fall wird sie zur Zyklenzahl eines bipartiten Graphen, also genau zu Whiteleys graphischem Fall.
+- An 14 Kernen verwirft die Schranke alle zwölf x = 1-Zeugen und lässt beide x = 0-Kontrollen durch.
+- **Neu:** Die beiden unzerlegbaren e = 4-Beinahetreffer (GF(11), ℓ = 27 und 26) scheitern je an genau einem Hyperebenenschnitt vom Rang 3. Bei ℓ = 27 ist das ein Dreifachtripel (K₃,₃), bei ℓ = 26 sind es zwei Dreifachtripel in einem nicht reinen Teilkern.
+
+**gerechnet (Programm)** — Neuer Prüfer `begleitchat-pruefung-teilkern.py`. Er baut den verkürzten Teilkern genau nach Satz B: N′_c = {β∘a : β ⊥ V_c^T}. Ergebnisse:
+
+```text
+e4-coupled-11-27, S = {7,17,19,22,23,26}:        D′ 6, e′ 1, σ_f 3, dim U 17, x 1
+e4-coupled-11-26, S = {0,1,10,15,16,18,19,20}:   D′ 7, e′ 1, σ_f 5, dim U 24, x 1  (ein Punkt mit Rang 2)
+erweitert-best-7-12, S = {1,2,3,4,6}:            D′ 6, σ_f 1, dim U 13, x 1
+F₂-Orbit 0, S = {5,6,7,8,10,11,12,13}:           D′ 8, σ_f 3, dim U 23, x 1
+```
+
+Das stimmt mit GKS und T6 überein. Beim F₂-Orbit ist die Abweichung aus §10 damit geklärt: Der exakte Teilkern gibt ChatGPTs Werte. Nach jeder Einzellöschung aus S ist x = 0; geprüft an drei Fällen. Nicht nachgerechnet: die GKS-Herleitung selbst, der vollständige Flat-Scan und T8.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Bei e = 2 und e = 4 hat jeder bisher gefundene Fehlversuch dieselbe lokale Ursache. Ein Schnitt drückt das effektive Gewicht auf eins, und dann kollabieren mehrfach besetzte Geraden über das Budget hinaus. Eine Kopplung, die die Unterraumanordnung unzerlegbar macht, verhindert das nicht.
+- T8 legt nahe, dass ℓ = 13 bei e = 2 in 𝔐 schon kombinatorisch blockiert ist. Ein Beweis fehlt. Er wäre eine Schranke ℓ ≥ 14 in 𝔐, die nicht auf Claim A beruht. Das ist eine Frage für Fable.
+- GKS ist noch nicht gegengelesen. Ein Nicht-OpenAI-Modell sollte das tun.
+
+**offen** — Beweis ℓ ≥ 14 für e = 2 in 𝔐; Gegenlesung der GKS; die Suche bei e = 4 mit GKS als Filter, die ChatGPT vorschlägt.

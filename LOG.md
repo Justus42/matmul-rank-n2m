@@ -6348,3 +6348,119 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/palomar-entwurf-pappus.md`: ChatGPT-Entwurf für einen Registry-Eintrag, nicht eingereicht.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT (vier Chats).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierundzwanzigster Teil: ⟨3,2,27⟩ mit 133 Produkten über weiteren Körpern und über ℚ, Reparatur von Satz 10
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- ChatGPT (`pappus/chatgpt-pappus-g2-koerper.md`, Zertifikate `3x2x27-r133-{gf8,gf9,gf11,gf13,gf17,q}-g2.json`): G2-Blöcke für ⟨3,2,27⟩ mit 133 Produkten über GF(8), GF(9), GF(11), GF(13), GF(17) und ein exakter rationaler Lift des GF(7)-Kerns.
+  - Der Begleitchat hat nachgerechnet: ℚ exakt mit `begleitchat-pruefung-q.py`, GF(11), GF(13), GF(17) mit `begleitchat-pruefung-json.py`, GF(8) mit `begleitchat-pruefung-gf2k.py`. Alle 324 Matrixeinheitenpaare stimmen, Δ_A = Δ_B = 0. GF(9) hat er nicht eigens nachgerechnet.
+  - Folgerung, vorbehaltlich einer Prüfung nach Abschnitt 5: R(⟨3,2,27⟩) ≤ 133 über jedem Körper der Charakteristik 0, also eine Steigung von höchstens 133/27 ≈ 4,9259 dort.
+  - Die Nennerprimzahlen des ℚ-Zertifikats sind 2, 3, 5, 7, 13, 31, 47, 61, 67, 109, 31189. Charakteristik 7 und 13 sowie Körper mit GF(8) oder GF(9) sind durch die endlichen Zertifikate abgedeckt; die übrigen dieser Charakteristiken sind offen.
+- Fable (`pappus/claude/fable-satz10-reparatur.md`, Bridge-Batch): Satz 10, die Grenze 69/14 in der Klasse 𝔓, trägt mit Reparatur. Er braucht nur die gültige Hälfte von Satz 8. Fable ersetzt den Zweikeim-Schritt durch ein Zählargument (Lemma K), ergänzt einen fehlenden Fall bei ℓ₀ = 7 und korrigiert „f = 0“ zu D ≥ 9k. G2 liegt außerhalb von 𝔓, ein Widerspruch besteht also nicht.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable); ChatGPT.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfundzwanzigster Teil: ⟨3,2,27⟩ mit 133 Produkten über allen Körpern außer F₂, ⟨3,2,13⟩ mit 64 Produkten, Lagebeurteilung durch Neon
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: Die ChatGPT-Berichte `chatgpt-pappus-g2-ausnahmechar.md` und `chatgpt-g2-klein.md`. Die Zertifikate `3x2x27-r133-{gf3,gf4}-g2.json`, `3x2x27-r133-q-23.json` (Nenner-kgV 192) und `3x2x27-r133-f2t-g2-readable.json`. Der GF(2)-Kern `chatgpt-g2-core-gf2-best1.json` (kein Verfahren). Die Zertifikate `3x2x13-r64-{gf7,gf11,gf13}-g2-small.json`. Die Lagebeurteilung `gemini-neon-lagebeurteilung.md` (Gemini 4 Neon in der App, nach einer Zusammenfassung von ChatGPT). Dazu der neue Prüfer `begleitchat-pruefung-f2t-allgemein.py` (F₂(t) mit beliebigen Nennern).
+- Der Begleitchat hat alle sieben Tensorzertifikate mit eigenen Prüfern nachgerechnet: keine Fehler, Δ_A = Δ_B = 0. Der neue F₂(t)-Prüfer wurde mit einem Mutationstest kontrolliert. Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §10.
+- Folgerungen, vorbehaltlich einer Prüfung nach Abschnitt 5:
+  - R_K(⟨3,2,27⟩) ≤ 133 für jeden Körper K ≠ F₂, also eine Steigung von höchstens 133/27 dort.
+  - R(⟨3,2,13⟩) = 64 über GF(7), GF(11), GF(13) und deren Erweiterungen; mit Claim A ist das ein exakter Rang. Damit ist die Aussage überholt, m = 13 sei in allen geprüften Klassen negativ.
+- Nachgetragen: Neon hat die Zertifikate über GF(9) und ℚ zu m = 27 aus Teil vierhundertvierundzwanzig unabhängig nachgerechnet (324 Paare, keine Fehler, SHA-256 stimmt).
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Gemini liefen in den Apps von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsundzwanzigster Teil: ⟨3,2,13⟩ mit 64 Produkten über ℚ und kleinen Körpern
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`:
+  - der ChatGPT-Bericht `chatgpt-g2-klein-koerper.md`;
+  - die Zertifikate `3x2x13-r64-{q-from3,q-from11,q-from13,gf3-new,gf4-new,gf5-new,gf8-new,gf9-new}.json`;
+  - der neue Prüfer `begleitchat-pruefung-gf9.py`.
+- Der Begleitchat hat alle acht Zertifikate mit eigenen Prüfern nachgerechnet: keine Fehler, Δ_A = Δ_B = 0. Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §11.
+- Folgerung, vorbehaltlich einer Prüfung nach Abschnitt 5: R_K(⟨3,2,13⟩) = 64 in jeder Charakteristik ≠ 2 (ℤ[1/2]) und für jeden Körper der Charakteristik 2, der GF(4) oder GF(8) enthält. Offen sind die übrigen Körper der Charakteristik 2.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebenundzwanzigster Teil: Suche nach G2 unter ℓ = 14
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: der ChatGPT-Bericht `chatgpt-g2-unter-14.md`.
+- Stichprobensuche bei ℓ = 13 über GF(7), GF(11), GF(13). Es gibt keinen Block mit x = 0 und also kein Verfahren für ⟨3,2,12⟩ mit 59 Produkten. Die besten Kerne erfüllen H, scheitern aber an genau einer Q-Relation modulo W. Das ist kein Ausschluss.
+- Abgelegt dazu die Kernzeugen `chatgpt-g2-unter-14-best-*.json` und der neue Prüfer `begleitchat-pruefung-g2-unter-14.py`. Der Begleitchat hat die Rangzahlen und die drei Q-Relationen mit eigenem Code nachgerechnet; sie stimmen. H ist nicht nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §12.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtundzwanzigster Teil: Fable zu dichten Blöcken
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: die Fable-Antwort `claude/fable-dichte-bloecke-codes.md` und die Lesenotiz `begleitchat-lesenotiz-fable-dichte-bloecke.md`.
+- Inhalt: die Kennzahl θ = δ/e mit 5r = 24m + δ, ein duales Kriterium, drei Strukturlemmata und eine Vollrang-Schranke (69/14 in der Klasse 𝔐, wenn alle lokalen Ränge voll sind). Dazu fünf Rechentests.
+- Der Begleitchat hat die Kennzahlen nachgerechnet; sie stimmen. Er weist auf eine Lücke hin: Fables Ausschluss von ℓ = 12 und ℓ = 11 bei e = 2 stützt sich auf Claim A, der erst ab m = 12 gilt. ⟨3,2,11⟩ mit 54 und ⟨3,2,10⟩ mit 49 Produkten sind durch die bekannten Untergrenzen nicht ausgeschlossen.
+- Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable, Batch, von Justus freigegeben).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunundzwanzigster Teil: ⟨3,2,13⟩ mit 64 Produkten über F₂(t)
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: der ChatGPT-Bericht `chatgpt-g2-klein-f2t.md` und das Zertifikat `3x2x13-r64-f2t-g2-readable.json`.
+- Der Begleitchat hat das Zertifikat mit eigenem Prüfer nachgerechnet: keine Fehler, Nenner t²(t+1)². Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §13.
+- Folgerung, vorbehaltlich einer Prüfung nach Abschnitt 5: R_K(⟨3,2,13⟩) = 64 und R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/13⌋ (m ≥ 3) für jeden Körper K ≠ F₂.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreißigster Teil: Gegenlesung des Punktsatzes und SAT-Suche über F₂
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `gemini-neon-gegenlesung-punktsatz.md` und `antigravity-fano-sat-f2-l14.md`, beide aus Antigravity (Gemini 4 Neon).
+- Neon liest Fables Punktsatz im Dreigeradenfall gegen; Urteil: trägt. Der Begleitchat hat die Herleitung nachvollzogen.
+- Die SAT-Suche findet über F₂ bei ℓ = 14 keinen Block in der Klasse 𝔐 (vollständig, zwei Solver); der beste Abstand ist (1, 1). Allgemeinere Kerne sind nur teilweise abgedeckt. Nicht nachgerechnet, weil die Skripte nicht vorliegen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §4 und §5.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; Antigravity von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinunddreißigster Teil: Fables Tests T1 und T2, A₁₀ mit zwei Sondergeraden
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-t1-t2-dichte-bloecke.md` mit Skripten im gleichnamigen Ordner und dem neuen Prüfer `begleitchat-pruefung-g2-stabilisator.py`; `erkundung/char2-allgemein/chatgpt-a10-z7-t1-t2-zwei-sondergeraden.md` mit Lesenotiz `begleitchat-lesenotiz-a10-zwei-sondergeraden.md`.
+- T1: Prüfredundanz gleich m in allen sechs Blöcken, Paarlemma in 𝔐 bestätigt; Fables Aussage über F₂ (nur Kanten und Triaden) ist am binären 79er widerlegt. T2: G2 zerfällt nicht (Stabilisatoralgebra nur Skalare, vom Begleitchat unabhängig nachgerechnet). Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §6.
+- A₁₀: T1 und T2 gelten auch mit zwei Sondergeraden; Dots Zählung trägt (gelesen, nicht gegengelesen).
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiunddreißigster Teil: Daten der Fano-Suche nachgerechnet
+
+- Antigravity hat seine SAT-Skripte und Orbit-Zeugen per PR #1015 unter `erkundung/steigung-fuenf/pappus/antigravity-fano-sat/` abgelegt.
+- Der Begleitchat hat die drei Orbit-Zeugen mit eigenem Prüfer nachgerechnet (m = 13, dim U = 38 statt 39, eine Q-Relation), und die Kodierung der Einzelgewichts-Schranke ist geklärt. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §5.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreiunddreißigster Teil: erweiterte Suche bei ℓ = 13 und 12, Auftrag an Fable
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-g2-erweitert.md`, die sechs besten Kerne `chatgpt-g2-erweitert-best-*.json` und der Fable-Auftrag `claude/auftrag-fable-eine-relation.md`.
+- Kein Block mit x = 0 bei ℓ = 13 oder 12 (Stichprobe); alle Blöcke haben x = 1 mit einer kurzen Q-Relation. Die sechs Kerne hat der Begleitchat mit eigenem Prüfer nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §7.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierunddreißigster Teil: Gegenlesung zu A₁₀ mit zwei Sondergeraden, Fable-Batch
+
+- Abgelegt: `erkundung/char2-allgemein/gemini-gegenlesung-a10-t1-zwei-sondergeraden.md` (Gemini-App, mit Begleitdatei). Urteil zu §2 und §3 des ChatGPT-Berichts: trägt. Lesenotiz: `begleitchat-lesenotiz-a10-zwei-sondergeraden.md`, Nachtrag.
+- Fable-Batch `claude:msgbatch_011jdDUaKJzDHkyo5hLk2oYJ` zur Q-Relation abgeschickt (Auftrag `pappus/claude/auftrag-fable-eine-relation.md`, ref a81aa9e8), von Justus freigegeben; Ablage als `pappus/claude/fable-eine-relation.md`. An ChatGPT vergeben: Block mit e = 4 bei ℓ = 27.
+- Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfunddreißigster Teil: Suche mit e = 4, Fable zur einen Relation
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-g2-e4-unter-28.md` mit zwei gekoppelten Kernen, `claude/fable-eine-relation.md`, neuer Prüfer `begleitchat-pruefung-stabilisator-kern.py`.
+- e = 4 bei ℓ = 27 und 26: kein Block, bester Abstand x = 1, auch an unzerlegbaren Kernen (nachgerechnet). Fable: Monotonie von x unter Teilkernen, Schnittbudget, Kollaps- und Keimlemma; die Q-Relation des ℓ = 12-Kerns kommt aus einem Teilkern mit fünf Termen (nachgerechnet). Kein Hindernis für die ganze Klasse. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §8 und §9.
+- Verbrauch: keine Subagenten; die Bridge-Anfrage ist in Teil vierhundertvierunddreißig gezählt.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsunddreißigster Teil: Gegenlesung von Fables Sätzen A–D, Tests T6 und T7
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-gegenlesung-eine-relation.md`, `chatgpt-t6-t7-eine-relation.md` und der Prüfer `begleitchat-pruefung-t6-richtung.py`.
+- Gegenlesung: A und B tragen, C und D mit Reparatur. T6: Bei allen zwölf x = 1-Kernen verletzt genau eine Richtung ihr Kollapsbudget um eins, und der minimale Teilkern ist der Q-Träger. T7 bestätigt die Vorhersagen am 64er. Zwei Kerne vom Begleitchat nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §10.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebenunddreißigster Teil: Kollapsfilter, Starrheitstransfer und Geradenkomponenten-Schranke
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-t8-kollapsfilter.md` mit `chatgpt-t8-obstruktionen/`, `chatgpt-starrheit-transfer.md`, `chatgpt-whiteley-geradenkomponenten.md` und der neue Prüfer `begleitchat-pruefung-teilkern.py`.
+- T8: Bei ℓ = 13 (e = 2) besteht kein Kandidat Fables Filter; in jedem der 118 konstruktiven Rangmuster bleibt eine Komponente unüberdeckbar. Starrheit: Die Übersetzung trägt als Inzidenz-Hebungssystem (Whiteley). Die neue Geradenkomponenten-Schranke erklärt auch die beiden e = 4-Beinahetreffer durch einen lokalen Kollaps; die Teilkerne hat der Begleitchat exakt nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §11.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
