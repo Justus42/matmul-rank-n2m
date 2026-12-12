@@ -6313,3 +6313,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Folge für Satz 10 (Grenze 69/14 in der Klasse 𝔓): Ob sein Beweis die Richtung (i) ⇒ (ii) benutzt, ist zu prüfen. Bis dahin gilt die Grenze nur mit Vorbehalt.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex, Antigravity.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinundzwanzigster Teil: Gegenlesung des Vorschlags 228/47
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Codex (PR #1002, Entwurf): Untergrenze 47r ≥ 228m in Charakteristik 2 (`steigung-150-31/steigung-228-47.md`, `zertifikat_228_47.py`). Der Begleitchat hat das Skript im Repo ausgeführt: Linearkombination, LP-Optimum 228/47 und Verletzung der alten Randstrecke stimmen.
+- `steigung-150-31/claude/fable-gegenlese-228-47.md` (Fable-Batch über die Bridge):
+  - Eingang (1), die Paarraumzeile, trägt mit Reparatur. Das Lemma in §4.3 und die Rechnung in §4.4 halten.
+  - Lücke L1: Die Schranke rk(u₂|_Y auf H) ≤ ν ist eine Bedingung an die Richtung t. Fable gibt zwei Reparaturen an: generisches t, oder eine zweite generische Richtung statt e₂.
+  - Eingang (11) trägt. L2 ist ein offener Abgleich von D_S und A mit `dS` und `aS`.
+  - Fables Decke 1722/355 gilt weiter für die 14 alten Zeilen; der Gewinn kommt allein aus der neuen Zeile 15.
+  - Beobachtung: Zeile 15 scheint nicht an Charakteristik 2 zu hängen. Dann läge auch bei 2 ≠ 0 eine Untergrenze über 1722/355 (offen).
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
