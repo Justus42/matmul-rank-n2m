@@ -101,3 +101,6 @@ steigung-150-31/lean/paket-558-115/Slope558.lean
 steigung-150-31/lean/paket-pappus/PappusData13.lean
 steigung-150-31/lean/paket-pappus/PappusRank13.lean
 steigung-150-31/lean/paket-pappus/PappusFloor13.lean
+
+# Pappus: Familienschranke und Asymptotik
+steigung-150-31/lean/paket-pappus/PappusAsymptotic.lean
