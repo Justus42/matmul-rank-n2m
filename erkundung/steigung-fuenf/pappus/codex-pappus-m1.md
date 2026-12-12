@@ -15,7 +15,7 @@ Alle in M1 vorhergesagten Werte stimmen. Die Blockkontrolle vor jeder Messung l�
 
 ## Bau
 
-Quelle sind §4 und §6 von [Fables Pappus-Mechanismus](https://github.com/Justus42/matmul-rank-n2m/blob/4aef9d40390aa0388b4f752a1b4864d1f8b5c3fd/erkundung/steigung-fuenf/pappus/claude/fable-pappus-mechanismus.md). Die Datei lag auf dem Zweig `fable-pappus-mechanismus` und fehlte auf der Abgabebasis `main` bei `ae3f452`.
+Grundlage sind §4 und §6 von [Fables Pappus-Mechanismus](claude/fable-pappus-mechanismus.md) auf `main` bei `cfe96f5` (PR #984). Der erneute Lauf auf diesem Stand ergab dieselbe JSON und dieselben Messwerte wie der erste Lauf mit der inhaltsgleichen Fassung vom Zweig `fable-pappus-mechanismus`.
 
 Die neun Terme stehen in lexikographischer Reihenfolge (i,j) von (0,0) bis (2,2). Die Spalten von A sind g = aᵢ und h = bⱼ mit a = (100, 010, 110) und b = (101, 011, 111). Rechts stehen die formalen Zeilen ρ, σ je Term. Der Generator setzt an jedem farbigen Punkt die Summe der dortigen Eckzeilen null. Die Zuordnung lautet (1,g) ↦ σ, (2,h) ↦ ρ und (3,g+h) ↦ ρ+σ. Die zehn Summen haben zusammen Rang neun.
 
