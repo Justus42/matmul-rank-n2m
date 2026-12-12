@@ -402,3 +402,27 @@ Zusätzlich gelten B1 an allen zwölf Punkten (`begleitchat-pruefung-b1.py`; sec
 - T14 (§17) hatte F27 nicht gefunden: Seine Erzeuger setzten Zusatzpunkte nicht gezielt als Umleitungen ein.
 
 **offen** — Zertifikat (Auftrag `auftrag-chatgpt-f27-zertifikat.md`); danach Gegenlesung der Sätze R, J, N, 7e durch ein Nicht-Claude-Modell; Lifts; Fables Tests T-B und T-C.
+
+## 19. Nachtrag: Zertifikat für ⟨3,2,25⟩ mit 123 Produkten über GF(11) (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-f27-zertifikat.md` und `3x2x25-r123-gf11-f27.json` (SHA-256 `1f4037fb…`). Gelesen wurde Commit d76db74. Der Lauf erfolgte in der App von Justus, ohne Bridge-Anfrage. Die Eingabe war `begleitchat-f27-kern-gf11.json`; Blob-SHA `b2647bee…` und SHA-256 `fe3e23b8…` stimmen mit dem Repo überein.
+
+**gerechnet (Programm, Begleitchat)** — mit dem eigenen Prüfer `begleitchat-pruefung-json.py` (Aufruf mit p = 11), ohne ChatGPT-Code:
+
+```text
+3x2x25-r123-gf11-f27.json   r 123, keine Nullterme, 300 Einheitenpaare, 0 Fehler; 200 Zufallsproben, 0 Fehler
+                            Typen 96 × (1,1), 27 × (2,2); Δ_A = Δ_B = 0; 5m − r = 2
+Kontrolle 64er (GF(11))     156 Paare, 0 Fehler; 50 × (1,1), 14 × (2,2)
+Mutationstest               ein Eintrag geändert: 2 Paare und 166 von 200 Proben fehlerhaft
+```
+
+Das stimmt mit dem Bericht überein (ChatGPTs Prüfer: 22 500 Brent-Gleichungen, 0 Fehler). Beim ersten Aufruf hatte ich p nicht angegeben, und der Prüfer rechnete mit seinem Standardwert p = 3. Das ergab Fehler. Es war ein Bedienfehler, kein Befund.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- **R_K(⟨3,2,25⟩) ≤ 123 für jeden Körper K der Charakteristik 11.** Das Zertifikat hat Einträge in GF(11) und bleibt unter jeder Körpererweiterung gültig. Mit Claim A (24 · 25 + 7 = 607 ≤ 5R, also R ≥ 122) folgt dort 122 ≤ R_K(⟨3,2,25⟩) ≤ 123.
+- Die obere Steigung in Charakteristik 11 ist damit höchstens **123/25 = 4,92**, unter 64/13. In anderen Charakteristiken gilt das noch nicht; dafür braucht es Lifts (ℤ[1/k], F₂(t)) wie beim 64er.
+- Fables Vermutung ℓ ≥ 7e für 𝔐 ist damit durch ein Beispiel widerlegt, vorbehaltlich einer Prüfung nach Abschnitt 5. Bei e = 4 genügt ℓ = 27 < 28.
+- Für die Einreichung am 13.12. ist das nicht vorgesehen: Es ist neu, nicht in Lean und nur in Charakteristik 11 belegt.
+
+**offen** — Lean (Auftrag `steigung-150-31/auftrag-lean-pappus-f27.md`); Lifts in andere Charakteristiken; Gegenlesung von Fables Sätzen R, J, N und 7e durch ein Nicht-Claude-Modell; ob ℓ = 26 bei e = 4 oder ein größeres e weiter trägt (Fable §8).
