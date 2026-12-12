@@ -6216,3 +6216,13 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - `pappus/auftrag-fable-dichte.md`: Forschungsauftrag an Fable zur wahren Steigung (Konstruktion dichterer Kerne oder Schranke für ε − σ). Parallel dazu ein ChatGPT-Auftrag mit rechnerischem Blick (im Chat, nicht abgelegt).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierzehnter Teil: Grund der Rang-38-Barriere, vier Keime
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `pappus/chatgpt-pappus-warum-rang-38.md` (ChatGPT, Auftrag von Dot): Kreuztensor-Lemma. Haben zwei Pappus-Keime genau zwei gemeinsame Terme, bilden diese in beiden Keimen denselben vollständigen Zweierfächer, und sind die Gewichte dort proportional, dann sind die Q-Erzeuger modulo W abhängig. Das gilt über jedem Körper. Es erklärt den Rang 38 statt 39 bei m = 13 in der Zwei-Keime-Klasse. Die Identität ist symbolisch ausgeschrieben, ein Zeuge über GF(5) ist exakt nachgerechnet. Gegenlesung steht aus.
+- `pappus/chatgpt-pappus-m7-vier.md` (ChatGPT, Auftrag des Begleitchats): Vier Pappus-Keime mit dem Ziel ℓ = 29, m = 27 (133 Produkte). Der beste Block über GF(4), GF(5) und GF(7) erreicht D = 35, e = ε = 4 und formal σ = 0, hat aber Q-Defekt 1 (dim(W + Q) = 80 statt 81). Kein Verfahren.
+- Fable-Batch zur Dichte (`claude:msgbatch_01JXwKmpQrWmcnL6RYHqFGbh`): kein Text, das Denken hat alle Tokens verbraucht.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable, ohne Text); ChatGPT (zwei Chats).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
