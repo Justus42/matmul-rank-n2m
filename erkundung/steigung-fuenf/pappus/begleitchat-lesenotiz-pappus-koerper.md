@@ -97,3 +97,20 @@ Gegenprobe: ein Eintrag w verändert -> identities 8100 failed 8
 - F₂: Die Steigung liegt zwischen der charakteristikfreien Untergrenze und 5. Pappus scheitert dort an der Einbettung (7 statt 9 Punkte), eine Untergrenze 5m ist aber nicht bekannt.
 - Die Literaturprüfung muss ein zweites Modell gegenlesen (Gemini-Bericht läuft), vor allem die Tabelle von Sedoglavic und den Abstract von Hopcroft–Kerr.
 - Kleinste Breite: Claim A lässt für m = 12, 13, 14 noch 5m − 1 zu ((24m + 7)/5 ergibt 59, 64, 69).
+
+## 7. Nachtrag: Gegenlesung der Literatur durch Gemini
+
+**übernommen (Quelle)** — Gemini Deep Research, `gemini-literaturpruefung-unter-5m.pdf`, 22 Quellenpositionen, mit eigenen Angaben zum Lesestand. Übereinstimmend mit ChatGPT (§6):
+
+- Für ⟨3,2,m⟩ bzw. ⟨2,3,m⟩ mit m ≥ 3 ist kein exaktes bilineares Verfahren mit weniger als 5m Produkten bekannt, über keinem Körper.
+- Sedoglavic' Katalog führt alle Einträge m = 3 bis 32 bei 5m (laut Gemini vollständig ausgelesen), ⟨2,3,15⟩ bei 75. Zusätzlich nennt Gemini Perminov (arXiv:2511.20317) mit (2,3,15): 75 über ℤ.
+- Hopcroft–Kerr beweisen die Schärfe nur modulo 2 und nur für p ∈ {1, 2} und p = n = 3. Die Vermutung für alle p × 2 × n stammt laut Gemini aus TR 69-44, S. 27–28. Das hat Gemini nur über Sekundärzitate gelesen.
+- Für kein m ≥ 9 ist R ≥ 5m bewiesen, über keinem Körper.
+- Ein möglicher Grund, warum die Suchen den Fund nicht gemacht haben: Flip-Graph-Suchen rechnen meist über F₂ und heben erst danach an. AlphaEvolve hört bei ⟨2,3,10⟩ auf.
+
+**hergeleitet (Prosa)**
+
+- Geminis Abgrenzung „bilinear statt kommutativ“ trifft auf unsere Prüfer zu. Sie rechnen Z = Σ_t w_t·α_t(X)·β_t(Y) mit Linearformen α_t allein in X und β_t allein in Y, also eine echte Tensorzerlegung, kein Grenzrang.
+- Geminis Vermutung, es könne eine Trennung zwischen F₂ und Charakteristik ≠ 2 geben, ist durch PR #980 und #982 überholt: Der Bau gelingt in Charakteristik 2 über jedem Körper außer F₂.
+
+**offen** — F₂ (Fable-Kandidat, Messauftrag M1). Was Geminis Zitate über die Einträge von Justus im Palomar Registry sagen, habe ich nicht nachgelesen.

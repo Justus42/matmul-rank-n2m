@@ -6171,3 +6171,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Gegenlesung durch ein Nicht-Claude-Modell steht aus; M1 ist die erste Messung.
 - Verbrauch: keine Subagenten; zwei Fremdmodell-Anfragen über die Bridge für diesen Lauf (Fable-Batch ohne Text, Fortsetzung).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunter Teil: Literatur-Gegenlesung durch Gemini
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `pappus/gemini-literaturpruefung-unter-5m.pdf`: Gemini-Deep-Research-Bericht, unverändert. Er bestätigt den ChatGPT-Bericht: Kein Verfahren mit weniger als 5m Produkten für ⟨3,2,m⟩ ist bekannt, über keinem Körper. Sedoglavic führt m = 3 bis 32 bei 5m, und Hopcroft–Kerr beweisen die Schärfe nur für p ≤ 2 und p = n = 3. Lesenotiz §7.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini (App).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
