@@ -27,3 +27,40 @@ Beide sind durch die bekannten Untergrenzen nicht ausgeschlossen. ChatGPT hat be
 - **Gegenlesung:** Fable ist ein Claude-Modell, also liest ein Nicht-Claude-Modell gegen. Vorrang haben der Punktsatz und die Vollrang-Schranke.
 
 **offen** — ℓ = 12 und ℓ = 11 bei e = 2; die Tests T1 bis T5; die Gegenlesung.
+
+## 4. Nachtrag: Gegenlesung des Punktsatzes durch Neon
+
+**übernommen (Quelle)** — `gemini-neon-gegenlesung-punktsatz.md` (Antigravity, Gemini 4 Neon, Stufe hoch). Urteil: **trägt**, ohne Reparatur, über jedem Körper.
+
+**hergeleitet (Prosa), nachvollzogen** — Der Begleitchat hat die Herleitung gelesen und für schlüssig befunden. Die Klassifikation hat fünf Typen bis auf Permutation; (1;0,0,0) fällt weg, weil V_c = W₁ + W₂ + W₃. Die Abbildung Φ: W₁ ⊕ W₂ ⊕ W₃ → V_c ⊗ x_c^⊥ ist additiv. Ihr Kokern ist 1 bei (1;1,0,0) und bei (2;1,1,1), 0 bei Kanten und Triaden. Mit η₁ + η₂ + η₃ = 0 folgt ker Φ ≅ W₁ ∩ W₂ ∩ W₃. Neu gegenüber Fable ist: Die Gleichung δ_c = dim(W₁ ∩ W₂ ∩ W₃) gilt ohne Rest. Voraussetzung bleibt Fables Annahme, dass die Spalten je Gerade unabhängig sind. Nicht gegengelesen sind die Fälle mit vier und mehr Geraden, das Paarlemma und die Vollrang-Schranke.
+
+## 5. Nachtrag: SAT-Suche über F₂ bei ℓ = 14 (Antigravity)
+
+**übernommen (Quelle)** — `antigravity-fano-sat-f2-l14.md`. Das ist im Kern Fables Test T5 für ℓ = 14. Gesucht war ⟨3,2,13⟩ mit 64 Produkten über F₂, also ein Block mit e = 2 auf den 42 gefärbten Fano-Tripeln.
+
+- **Modell 1** (N_c = M|_c, das ist die Klasse 𝔐): kein Block. Die Suche ist vollständig und mit zwei Solvern bestätigt. Der beste Abstand ist (x, σ) = (1, 1) mit dim U = 38 statt 39. Er wird von drei Orbits erreicht, und alle drei erfüllen H.
+- **Modell 2** (zusätzliche lokale Relationen): Δ = 1 ist unerfüllbar. Δ = 2 ist nur teilweise abgedeckt, nämlich ohne Nullgewichtsterme und Duplikate.
+- **Positivkontrolle:** Der Löser findet den bekannten Fano-Block (ℓ = 17, m = 16, 79) selbst.
+
+**gerechnet (Programm), Nachtrag** — Antigravity hat Skripte und Zeugen per PR #1015 in `antigravity-fano-sat/` abgelegt. Der Begleitchat hat die drei Orbit-Zeugen mit seinem eigenen Prüfer `begleitchat-pruefung-g2-unter-14.py` nachgerechnet, nach Umformung in dessen Format. Bei allen dreien gilt rank N = 15, m = 13, dim W = 25, dim U = 38 (auch direkt aus U) und genau eine Q-Relation modulo W. Die Schranke ist geklärt: Modell 1 kodiert p_w ≥ k_w + 2, Δ = 1 kodiert p_w ≥ k_w + 1, Δ = 2 kodiert p_w ≥ k_w. Die Herleitung für Modell 1 (aus H mit e(Ω′) ≤ 1 und D(Ω′) = D − p_w, also 2p_w ≥ 2k_w + 3) ist gelesen und trägt. **Nicht nachgerechnet** sind die SAT-Läufe selbst und die übrigen Reduktionssätze. Bis zu diesem Nachtrag galt: Skripte und Zeugen lagen nur im Scratch-Ordner von Antigravity. Die Sätze 1 bis 5 dort (Reduktionen auf 126 Variablen, Schranke p_w ≥ k_w + 2, Reduktion von Modell 2) sind ungeprüfte Prosa von Neon. Die Lauf-Hinweise zeigen außerdem eine Unstimmigkeit: Einmal steht dort p_w ≥ k_w + 1, im Bericht p_w ≥ k_w + 2. Welche Schranke kodiert war, ist offen.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Über F₂ gibt es in 𝔐 keinen Block bei ℓ = 14. Ein Ausschluss für R_{F₂}(⟨3,2,13⟩) = 64 folgt daraus nicht.
+- Es passt zu Fables Bild: Über F₂ hat jeder Punkt höchstens drei Geraden. Unter 69/14 braucht man aber Punkte von kleinem Rang und unzerlegte Anordnungen, und dafür bleibt über F₂ wenig Platz.
+- Der Befund (x, σ) = (1, 1) entspricht dem früheren ChatGPT-Befund über F₂.
+
+**offen** — Δ ≥ 2 vollständig; Nachrechnung, falls Justus die Antigravity-Dateien hochlädt.
+
+## 6. Nachtrag: Fables Tests T1 und T2 (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-t1-t2-dichte-bloecke.md`, Skripte und Rohausgabe in `chatgpt-t1-t2-dichte-bloecke/`.
+
+**gerechnet (Programm)** — ChatGPTs `check.py` hat der Begleitchat mit `--json-dir` auf die sechs Originalzertifikate angewandt. Die Konsolenausgabe stimmt zeichengleich mit `raw.txt` überein. Das ist eine Reproduktion, keine unabhängige Prüfung. Unabhängig nachgerechnet ist T2, mit `begleitchat-pruefung-g2-stabilisator.py` aus den im Bericht ausgegebenen Basen der elf W_τ: Die Stabilisatoralgebra hat Dimension 1 und besteht nur aus den Skalaren. G2 ist also keine verkleidete direkte Summe aus den Blöcken m = 13 und m = 14. Vorbehalt: Die Basen selbst stammen aus ChatGPTs Extraktion.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- **Was trägt:** Die Prüfredundanz Σ codim N_c − codim M ist in allen sechs Fällen genau m, wie Fables Wörterbuch vorhersagt. Das Paarlemma gilt überall in 𝔐. Wo die Spalten je Gerade unabhängig sind, gilt δ_c = dim des Dreifachschnitts ausnahmslos.
+- **Außerhalb von 𝔐:** Die GF(3)-Blöcke für m = 15 und m = 16 haben an Kopplungspunkten N_c ⊋ M|_c. Dort versagt die Spaltenform des Paarlemmas beim 79er, mit Verbindungsterm und Nullspalte. Die allgemeine Paarbedingung gilt trotzdem. Das passt dazu, dass Fable diese Aussagen nur für 𝔐 formuliert.
+- **Korrektur an Fable:** Fable schreibt in §3, über F₂ bestehe jeder Block in 𝔐 lokal nur aus Kanten und Triaden. Das stimmt nicht. Der binäre 79er liegt in 𝔐, hat aber an drei Punkten vier gefärbte Tripel auf nur zwei geometrischen Geraden, mit abhängigen Spalten je Gerade und δ = 2, 1, 2. Der bedingte Punktsatz ist damit nicht widerlegt, denn seine Voraussetzung fehlt dort. Die Voraussetzung „Spalten je Gerade unabhängig“ ist aber gerade bei den guten Blöcken oft verletzt. Für die Antigravity-SAT-Suche (§5) ist das unschädlich, weil sie gefärbte Tripel kodiert, nicht geometrische Geraden.
+- **G2 ist echt e = 4.** Weil die Anordnung nicht zerfällt, zeigt G2, dass Blöcke mit e > 2 eigenständig vorkommen. Das ist eine Voraussetzung für Fables Ziele (4, 27) und (6, 41).
