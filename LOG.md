@@ -6534,3 +6534,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Nicht für die Einreichung am 13.12. vorgesehen.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebenundvierzigster Teil: binäres Verfahren bei achtzehn Spalten
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-b89-universelle-schranke.md` und `3x2x18-r89-gf2.json`. ChatGPT baut ⟨3,2,18⟩ mit 89 Produkten über F₂ aus einer asymmetrischen Fano-Kopplung (Keime aus neun und zehn Termen).
+- Mit eigenem Prüfer nachgerechnet: 216 Einheitenpaare, 0 Fehler, Δ_A = Δ_B = 0, Mutationstest greift. Daraus folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/16⌋ für jeden Körper und jedes m ≥ 3 ohne Ausnahme; per Programm für m bis 400 gegengerechnet. Die Steigung bleibt unverändert. Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §14.
+- Codex arbeitet am Lean-Auftrag `auftrag-lean-pappus-f27.md`.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
