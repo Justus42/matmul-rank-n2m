@@ -59,7 +59,8 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Mit Claim A (`ergebnisse/schranken-32m.md`, Status geprüft, Lean `MatMulRank.yang_plus_one_from_twelve`: 24m + 7 ≤ 5·R_K für jeden Körper, m ≥ 12) folgen die **exakten Ränge** R(⟨3,2,15⟩) = 74 und R(⟨3,2,16⟩) = 79. Sie gelten in Charakteristik 3 und über jedem Körper, der F₄ enthält.
 - Die Steigung ist dort höchstens 74/15 ≈ 4,933, durch direkte Summen entlang m.
 - **Das alte Ziel „Steigung 5 in allen Körpern“ ist falsch.**
-- Offen sind Charakteristik 0, GF(2) und andere Primzahlen. Über GF(2) gilt Hopcroft–Kerr 1971, und Pappus lässt sich dort nicht einbetten.
+- **Nachtrag 12.12., 10 Uhr (PR #974, Lesenotiz `pappus/begleitchat-lesenotiz-pappus-koerper.md`):** Der Bau gelingt auch über ℚ mit m = 15, r = 74 und Nennern 1, 2, 4, 8 (vom Begleitchat exakt nachgerechnet). Damit gilt R(⟨3,2,15⟩) = 74 über jedem Körper der Charakteristik ≠ 2, vorbehaltlich einer Prüfung nach Abschnitt 5. Offen sind nur noch Charakteristik 2 ohne F₄, die kleinste Breite und m = 16 über ℚ. Die Literaturprüfung ist jetzt dringend. Das Claude-Volumen ist knapp: Arbeit geht an Codex, ChatGPT und Fable-Batches.
+- Offen waren (vor PR #974) Charakteristik 0, GF(2) und andere Primzahlen. Über GF(2) gilt Hopcroft–Kerr 1971, und Pappus lässt sich dort nicht einbetten.
 - Nicht berührt sind die charakteristikfreien Untergrenzen 63/13 (Lean, geprüft) und 354/73 (Lean in der Erkundung, `paket-354-73`), sowie der konditionale Starrheitssatz A₉ (m = 9, Charakteristik 2). Seine Verallgemeinerung auf alle m in Charakteristik 2 ist aber über F₄ ausgeschlossen.
 - Alle Dateien liegen in `erkundung/steigung-fuenf/pappus/`. Keine Außenwirkung, Neuheitsprüfung offen, Einreichungen entscheidet Justus.
 
@@ -121,7 +122,7 @@ Die Kette:
 - Ein Fable-Lauf kostet etwa 2 bis 2,70 US-$ und läuft 10 bis 20 Minuten. Freigabe je Anfrage durch Justus.
 - Der Begleitchat rechnet jeden Befund selbst nach, mit eigenen kleinen Skripten (`begleitchat-*.py`).
 - Codex' Lader und Prüfer sind in `codex-*.py` wiederverwendbar. Die Verfahren aus `codex-schlupfsuche.py --dump` entstehen bei jedem Lauf neu.
-- Der nächste LOG-Teil ist der **vierhundertvierte**.
+- Der nächste LOG-Teil ist der **vierhundertfünfte**.
 
 ## Stand vom 10.12.2026, 23:30 Uhr (älter)
 
