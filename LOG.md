@@ -6382,3 +6382,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Folgerung, vorbehaltlich einer Prüfung nach Abschnitt 5: R_K(⟨3,2,13⟩) = 64 in jeder Charakteristik ≠ 2 (ℤ[1/2]) und für jeden Körper der Charakteristik 2, der GF(4) oder GF(8) enthält. Offen sind die übrigen Körper der Charakteristik 2.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebenundzwanzigster Teil: Suche nach G2 unter ℓ = 14
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: der ChatGPT-Bericht `chatgpt-g2-unter-14.md`.
+- Stichprobensuche bei ℓ = 13 über GF(7), GF(11), GF(13). Es gibt keinen Block mit x = 0 und also kein Verfahren für ⟨3,2,12⟩ mit 59 Produkten. Die besten Kerne erfüllen H, scheitern aber an genau einer Q-Relation modulo W. Das ist kein Ausschluss.
+- Der Begleitchat hat nur die Bilanz nachgerechnet, nicht die Kerne (das ZIP liegt nicht vor). Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §12.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

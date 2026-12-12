@@ -223,3 +223,18 @@ Alle Zertifikate haben 50 Terme vom Typ (1,1), 14 vom Typ (2,2) und Δ_A = Δ_B 
 - Über F₂ hat ChatGPT nur Kerne mit U-Rang 38 statt 39 gefunden, kein Verfahren.
 
 **offen** — F₂(t)-Lift für m = 13; F₂.
+
+## 12. Nachtrag: G2 unter ℓ = 14, Messung bei ℓ = 13 (ChatGPT, kein Treffer)
+
+**übernommen (Quelle)** — `chatgpt-g2-unter-14.md`. Die Suchskripte, die drei Kernzeugen (`best-7-13-701.json`, `best-11-13-1102.json`, `best-13-13-1303.json`) und die Positivkontrolle liegen nur im ZIP von ChatGPT und sind nicht im Repo.
+
+**gerechnet (Programm)** — Nur die Bilanz. Für e = 2 und x = σ = 0 gilt m = ℓ − 1. Bei ℓ = 13 ist dann m = 12 und r = 6m − ℓ = 59. Das ist eins unter 5m, Claim A ergibt (24·12 + 7)/5 = 59, und Neons Formel 5 − e/(2ℓ − e) ergibt 59/12 ≈ 4,9167 < 64/13. Ein Treffer wäre also ein exakter Rang mit kleinerer Steigung gewesen. Die Relationen modulo W und die Prüfung von H über die 8192 Teilmengen hat der Begleitchat **nicht** nachgerechnet, weil die Kerne fehlen.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- Der Befund ist negativ und nur eine Stichprobe: 70 000 Geometrien über GF(7), GF(11) und GF(13), davon 24 937 voll ranggeprüft, kein Kandidat mit x = 0. Der beste Abstand ist (x, σ) = (1, 0).
+- Die Lage ist interessant. Bei den drei besten Zeugen ist H erfüllt, die Farben sind direkt, und die lokalen Rangbudgets passen. Es fehlt genau eine Dimension, weil die 13 Q-Erzeuger modulo W eine Relation haben (dim U = 35 statt 36). Das Hindernis ist also die Q-Abhängigkeit, nicht H.
+- Die Positivkontrolle bei ℓ = 14 (GF(7), U = 39, H über 16384 Teilmengen) zeigt, dass die Nachimplementierung den bekannten Block wiederfindet.
+- Daraus folgt kein Ausschluss für ℓ = 13. Nicht abgedeckt sind andere Geometrien, mehr als drei Mutationspaare, Spaltenrichtungen außer (1, a) mit a ≠ 0, also auch private Terme, und eine vollständige Aufzählung. ℓ = 12 und ℓ = 11 wurden nicht untersucht.
+
+**offen** — ob die Q-Relation bei ℓ = 13 erzwungen ist (das wäre ein Satz für Fable); ℓ ≤ 12; Nachrechnung der drei Kerne, falls Justus das ZIP hochlädt.
