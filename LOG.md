@@ -6140,3 +6140,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Batch zum Pappus-Mechanismus abgegeben (`claude:msgbatch_01EDRYjketgjDd7p4oxCfwUN`), Stand `main` @ `29b7f20`. Die Antwort steht noch aus.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable, Batch); Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechster Teil: Pappus-Bau über GF(8) und GF(32), Sichtung des Lean-Zertifikats
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Codex (PR #980): Beide Varianten gelingen über GF(8) und GF(32), ohne ω mit ω² + ω + 1 = 0. Über GF(2) scheitert die Einbettung (7 statt 9 Punkte). Der Begleitchat hat alle vier Zertifikate mit `begleitchat-pruefung-gf2k.py` nachgerechnet: alle Matrixeinheitenpaare stimmen, Δ_A = Δ_B = 0. Nachtrag §5 in `pappus/begleitchat-lesenotiz-pappus-koerper.md`.
+- Lean-Zertifikat (PR #979, `paket-pappus/`): Sätze `MatMulRank.Pappus.rank15_zmod`, `rank16_zmod`, `rank15_ne_two`, `rank16_ne_two` (`ringChar K ≠ 2`), `rank15_three`, `rank16_three` (`CharP K 3`), `rank15_four`, `rank16_four` (`CharP K 2` mit ω). Alle für `[Field K]` über `exact15`/`exact16` aus `yang_plus_one_from_twelve`.
+  - Beide Actions-Läufe sind grün.
+  - Kein `sorry`, `native_decide`, `admit` oder `axiom`.
+  - Sechs Stellen mit `set_option maxHeartbeats 8000000 in`; der Auftrag hat das nicht ausgeschlossen.
+  - Eine inhaltliche Lesenotiz steht aus.
+- Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage über die Bridge; Codex.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

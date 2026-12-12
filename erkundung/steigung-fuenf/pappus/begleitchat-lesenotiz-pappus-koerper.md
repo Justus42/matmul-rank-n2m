@@ -48,3 +48,25 @@ unit-pair checks 192 failed 0 types [((1, 1), 62), ((2, 2), 17)] Delta_A 0 Delta
 ```
 
 **hergeleitet (Prosa)** — Wie in §2 folgt mit Claim A, vorbehaltlich einer Prüfung nach Abschnitt 5, auch R_K(⟨3,2,16⟩) = 79 für jeden Körper K der Charakteristik ≠ 2. Der Punkt „m = 16 über ℚ“ in §3 ist damit erledigt.
+
+## 5. Nachtrag: GF(8) und GF(32) (Codex, PR #980)
+
+**gerechnet (Programm)** — Eigener Prüfer `begleitchat-pruefung-gf2k.py` (GF(2^k) als F₂[X]/(f), Irreduzibilität von f geprüft, ohne Codex-Code). Er prüft alle Paare von Matrixeinheiten:
+
+```text
+3x2x15-r74-gf8.json   sha256 9b322623a0c6933a GF(2^3) mod 0b1011 irreducible True m 15 r 74 unit-pair checks 180 failed 0 types [((1, 1), 58), ((2, 2), 16)] Delta_A 0 Delta_B 0
+3x2x16-r79-gf8.json   sha256 21ac634fd63b5ab3 GF(2^3) mod 0b1011 irreducible True m 16 r 79 unit-pair checks 192 failed 0 types [((1, 1), 62), ((2, 2), 17)] Delta_A 0 Delta_B 0
+3x2x15-r74-gf32.json  sha256 6d1352089ea5a7c0 GF(2^5) mod 0b100101 irreducible True m 15 r 74 unit-pair checks 180 failed 0 types [((1, 1), 58), ((2, 2), 16)] Delta_A 0 Delta_B 0
+3x2x16-r79-gf32.json  sha256 6e1b4df9a78eedee GF(2^5) mod 0b100101 irreducible True m 16 r 79 unit-pair checks 192 failed 0 types [((1, 1), 62), ((2, 2), 17)] Delta_A 0 Delta_B 0
+```
+
+**hergeleitet (Prosa)**
+
+- Die Voraussetzung „F₄ ⊆ K“ war zu eng. Mit Claim A gelten die Ränge 74 und 79 auch über jedem Körper, der F₈ oder F₃₂ enthält, vorbehaltlich einer Prüfung nach Abschnitt 5.
+- In Charakteristik 2 enthält jeder algebraische Körper außer F₂ einen Teilkörper F_{2^p} mit p prim. Abgedeckt sind damit p = 2, 3, 5.
+
+**offen**
+
+- F_{2^p} für Primzahlen p ≥ 7 sowie transzendente Körper wie F₂(t).
+- Naheliegende Vermutung (vermutet, nicht belegt): Der Bau gelingt über jedem Körper außer F₂. Der Weg dahin wäre ein symbolisches Verfahren über F₂[t, 1/f(t)] mit einem expliziten Ausnahmepolynom f.
+- Über F₂ scheitert schon die Einbettung: Die projektive Ebene über F₂ hat 7 Punkte, der Bau braucht 9 (Codex).
