@@ -6092,3 +6092,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `erkundung/steigung-fuenf/auftrag-codex-schlupfsuche.md`: Suche nach ergänzbaren Drei-Punkte-Kernen mit ε > σ über F₃ und F₄ (Anbau an die Pappus-Treffer, Stapeln, freie Suche).
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiter Teil: Gegenprüfung der Verfahren mit weniger als 5m Produkten (Pappus-Schlupfkopplung)
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Ordner `erkundung/steigung-fuenf/pappus/`:
+  - ChatGPT-Übergabe `chatgpt-uebergabe-pappus-79.md` und Zertifikat `3x2x16-r79-pappus.json` (beide unverändert);
+  - Gegenprüfung `begleitchat-gegenpruefung-pappus.md`;
+  - die eigenen Prüfer `begleitchat-pruefung-json.py` und `begleitchat-pruefung-dump.py`.
+- Mit den eigenen Prüfern nachgerechnet: volle Identität für ⟨3,2,16⟩ mit 79 Produkten (ChatGPT, GF(3); Codex, GF(3) und GF(4)) und für ⟨3,2,15⟩ mit 74 Produkten (Codex PR #971, GF(3) und GF(4)), jeweils Δ_A = Δ_B = 0.
+- Mit Claim A folgen, vorbehaltlich einer Prüfung nach Abschnitt 5, die Ränge 74 und 79 in Charakteristik 3 und über F₄. Die Steigung 5 gilt dort nicht.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT und Codex.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
