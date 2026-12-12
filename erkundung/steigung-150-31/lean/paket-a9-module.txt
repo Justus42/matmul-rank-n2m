@@ -87,3 +87,8 @@ steigung-150-31/lean/paket-pappus/PappusSummary.lean
 steigung-150-31/lean/paket-558-115/SlopeBrentImage.lean
 steigung-150-31/lean/paket-558-115/SlopeBrentLift.lean
 steigung-150-31/lean/paket-558-115/Slope558.lean
+
+# Pappus: Breite 13
+steigung-150-31/lean/paket-pappus/PappusData13.lean
+steigung-150-31/lean/paket-pappus/PappusRank13.lean
+steigung-150-31/lean/paket-pappus/PappusFloor13.lean
