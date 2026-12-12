@@ -6422,3 +6422,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - A₁₀: T1 und T2 gelten auch mit zwei Sondergeraden; Dots Zählung trägt (gelesen, nicht gegengelesen).
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiunddreißigster Teil: Daten der Fano-Suche nachgerechnet
+
+- Antigravity hat seine SAT-Skripte und Orbit-Zeugen per PR #1015 unter `erkundung/steigung-fuenf/pappus/antigravity-fano-sat/` abgelegt.
+- Der Begleitchat hat die drei Orbit-Zeugen mit eigenem Prüfer nachgerechnet (m = 13, dim U = 38 statt 39, eine Q-Relation), und die Kodierung der Einzelgewichts-Schranke ist geklärt. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §5.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
