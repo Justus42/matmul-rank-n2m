@@ -6179,3 +6179,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `pappus/gemini-literaturpruefung-unter-5m.pdf`: Gemini-Deep-Research-Bericht, unverändert. Er bestätigt den ChatGPT-Bericht: Kein Verfahren mit weniger als 5m Produkten für ⟨3,2,m⟩ ist bekannt, über keinem Körper. Sedoglavic führt m = 3 bis 32 bei 5m, und Hopcroft–Kerr beweisen die Schärfe nur für p ≤ 2 und p = n = 3. Lesenotiz §7.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Gemini (App).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertzehnter Teil: Verfahren mit weniger als 5m Produkten über F₂
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Codex M1 (PR #985): Fables F₂-Kandidat trägt. Er ergibt ⟨3,2,17⟩ mit 84 Produkten über F₂; alle Messwerte entsprechen Fables Erwartung (m = 9 → 17, ε = 2, σ = 0). Der Begleitchat hat das Zertifikat mit zwei eigenen Prüfern nachgerechnet: alle Matrixeinheitenpaare stimmen, Δ_A = Δ_B = 0. Lesenotiz §8.
+- Damit ist 5m vorbehaltlich einer Prüfung nach Abschnitt 5 über jedem Körper unterschritten (m = 15 für K ≠ F₂, m = 17 in Charakteristik 2). Über F₂ gilt 83 ≤ R(⟨3,2,17⟩) ≤ 84.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
