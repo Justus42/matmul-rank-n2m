@@ -6226,3 +6226,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Batch zur Dichte (`claude:msgbatch_01JXwKmpQrWmcnL6RYHqFGbh`): kein Text, das Denken hat alle Tokens verbraucht.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable, ohne Text); ChatGPT (zwei Chats).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfzehnter Teil: Fable zur Dichte, Reparaturversuch am Viererblock
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `pappus/claude/fable-dichte.md` (Fable-Batch, Fortsetzung nach einem Lauf ohne Text). Alles sind Handrechnungen:
+  - exakte Bilanz dim U = 4ℓ − D − x (Satz 7);
+  - Verklebungssatz (Satz 8), der m = 14 mit 69 über jedem Körper mit mindestens drei Elementen aus Satz 3 herleitet und den M7-Anteil 1/4 der Fehlschläge vorhersagt;
+  - Kantenlemma (Satz 9), unabhängig gleichwertig zu ChatGPTs Kreuztensor-Lemma;
+  - Erhaltungssatz in der Klasse 𝔓 (Pappus-Träger mit privaten Termen, linear): Dort ist 69/14 die Grenze (Satz 10).
+  - Außerhalb von 𝔓 nur ε − σ ≤ ℓ/3.
+  - Neuer F₂-Kandidat: zwei Fano-Keime mit gemeinsamem Term ergeben ⟨3,2,16⟩ mit 79 Produkten über F₂. Messauftrag F1 für Codex.
+- `pappus/chatgpt-pappus-rang80-reparatur.md` (ChatGPT, Auftrag von Dot): Am festen GF(5)-Viererblock gibt es keine Störung erster Ordnung der rechten Zeilen, die dim U von 80 auf 81 hebt. Das Zertifikat B = C·A ist angegeben.
+- Hinweis von Dot (Chat): Mit Blöcken der Breite 14, 15 und 16 und Hopcroft–Kerr für die übrigen Reste folgt R ≤ 5m − ⌊m/14⌋ für m ≥ 3 über jedem Körper außer F₂.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fortsetzung des Fable-Batchs); ChatGPT.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
