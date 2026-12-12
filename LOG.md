@@ -6406,3 +6406,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Folgerung, vorbehaltlich einer Prüfung nach Abschnitt 5: R_K(⟨3,2,13⟩) = 64 und R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/13⌋ (m ≥ 3) für jeden Körper K ≠ F₂.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreißigster Teil: Gegenlesung des Punktsatzes und SAT-Suche über F₂
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `gemini-neon-gegenlesung-punktsatz.md` und `antigravity-fano-sat-f2-l14.md`, beide aus Antigravity (Gemini 4 Neon).
+- Neon liest Fables Punktsatz im Dreigeradenfall gegen; Urteil: trägt. Der Begleitchat hat die Herleitung nachvollzogen.
+- Die SAT-Suche findet über F₂ bei ℓ = 14 keinen Block in der Klasse 𝔐 (vollständig, zwei Solver); der beste Abstand ist (1, 1). Allgemeinere Kerne sind nur teilweise abgedeckt. Nicht nachgerechnet, weil die Skripte nicht vorliegen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §4 und §5.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; Antigravity von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

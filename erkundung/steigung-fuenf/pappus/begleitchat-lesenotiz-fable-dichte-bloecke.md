@@ -27,3 +27,27 @@ Beide sind durch die bekannten Untergrenzen nicht ausgeschlossen. ChatGPT hat be
 - **Gegenlesung:** Fable ist ein Claude-Modell, also liest ein Nicht-Claude-Modell gegen. Vorrang haben der Punktsatz und die Vollrang-Schranke.
 
 **offen** — ℓ = 12 und ℓ = 11 bei e = 2; die Tests T1 bis T5; die Gegenlesung.
+
+## 4. Nachtrag: Gegenlesung des Punktsatzes durch Neon
+
+**übernommen (Quelle)** — `gemini-neon-gegenlesung-punktsatz.md` (Antigravity, Gemini 4 Neon, Stufe hoch). Urteil: **trägt**, ohne Reparatur, über jedem Körper.
+
+**hergeleitet (Prosa), nachvollzogen** — Der Begleitchat hat die Herleitung gelesen und für schlüssig befunden. Die Klassifikation hat fünf Typen bis auf Permutation; (1;0,0,0) fällt weg, weil V_c = W₁ + W₂ + W₃. Die Abbildung Φ: W₁ ⊕ W₂ ⊕ W₃ → V_c ⊗ x_c^⊥ ist additiv. Ihr Kokern ist 1 bei (1;1,0,0) und bei (2;1,1,1), 0 bei Kanten und Triaden. Mit η₁ + η₂ + η₃ = 0 folgt ker Φ ≅ W₁ ∩ W₂ ∩ W₃. Neu gegenüber Fable ist: Die Gleichung δ_c = dim(W₁ ∩ W₂ ∩ W₃) gilt ohne Rest. Voraussetzung bleibt Fables Annahme, dass die Spalten je Gerade unabhängig sind. Nicht gegengelesen sind die Fälle mit vier und mehr Geraden, das Paarlemma und die Vollrang-Schranke.
+
+## 5. Nachtrag: SAT-Suche über F₂ bei ℓ = 14 (Antigravity)
+
+**übernommen (Quelle)** — `antigravity-fano-sat-f2-l14.md`. Das ist im Kern Fables Test T5 für ℓ = 14. Gesucht war ⟨3,2,13⟩ mit 64 Produkten über F₂, also ein Block mit e = 2 auf den 42 gefärbten Fano-Tripeln.
+
+- **Modell 1** (N_c = M|_c, das ist die Klasse 𝔐): kein Block. Die Suche ist vollständig und mit zwei Solvern bestätigt. Der beste Abstand ist (x, σ) = (1, 1) mit dim U = 38 statt 39. Er wird von drei Orbits erreicht, und alle drei erfüllen H.
+- **Modell 2** (zusätzliche lokale Relationen): Δ = 1 ist unerfüllbar. Δ = 2 ist nur teilweise abgedeckt, nämlich ohne Nullgewichtsterme und Duplikate.
+- **Positivkontrolle:** Der Löser findet den bekannten Fano-Block (ℓ = 17, m = 16, 79) selbst.
+
+**nicht nachgerechnet** — Alles. Skripte und Zeugen liegen nur im Scratch-Ordner von Antigravity. Die Sätze 1 bis 5 dort (Reduktionen auf 126 Variablen, Schranke p_w ≥ k_w + 2, Reduktion von Modell 2) sind ungeprüfte Prosa von Neon. Die Lauf-Hinweise zeigen außerdem eine Unstimmigkeit: Einmal steht dort p_w ≥ k_w + 1, im Bericht p_w ≥ k_w + 2. Welche Schranke kodiert war, ist offen.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Über F₂ gibt es in 𝔐 keinen Block bei ℓ = 14. Ein Ausschluss für R_{F₂}(⟨3,2,13⟩) = 64 folgt daraus nicht.
+- Es passt zu Fables Bild: Über F₂ hat jeder Punkt höchstens drei Geraden. Unter 69/14 braucht man aber Punkte von kleinem Rang und unzerlegte Anordnungen, und dafür bleibt über F₂ wenig Platz.
+- Der Befund (x, σ) = (1, 1) entspricht dem früheren ChatGPT-Befund über F₂.
+
+**offen** — Δ ≥ 2 vollständig; Nachrechnung, falls Justus die Antigravity-Dateien hochlädt.
