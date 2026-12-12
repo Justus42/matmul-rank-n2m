@@ -6464,3 +6464,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - T8: Bei ℓ = 13 (e = 2) besteht kein Kandidat Fables Filter; in jedem der 118 konstruktiven Rangmuster bleibt eine Komponente unüberdeckbar. Starrheit: Die Übersetzung trägt als Inzidenz-Hebungssystem (Whiteley). Die neue Geradenkomponenten-Schranke erklärt auch die beiden e = 4-Beinahetreffer durch einen lokalen Kollaps; die Teilkerne hat der Begleitchat exakt nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §11.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtunddreißigster Teil: Gegenlesung der Geradenkomponenten-Schranke, Fable-Batch
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/gemini-gegenlesung-gks.md` (Gemini-App, mit Begleitdatei). Urteil zu §2.3 und §2.4 von `chatgpt-whiteley-geradenkomponenten.md`: trägt. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §12.
+- Fable-Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1` abgeschickt (Auftrag `pappus/claude/auftrag-fable-schranke-14.md`, ref 34229fcd), von Justus freigegeben; Ablage als `pappus/claude/fable-schranke-14.md`. ChatGPT sucht bei e = 4 mit GKS-Filter.
+- Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

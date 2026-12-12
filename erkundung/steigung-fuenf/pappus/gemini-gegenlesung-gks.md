@@ -1,0 +1,18 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Gegenlesung: Geradenkomponenten-Schranke (GKS), §2.3 und §2.4
+
+Quelle: Gemini-App, 12.12.2026, zwei Schritte. Gelesen wurde die Begleitdatei des Begleitchats mit `chatgpt-whiteley-geradenkomponenten.md` (§0–§2) und `claude/fable-eine-relation.md` (§1–§2). Text unverändert, nur in Markdown gesetzt.
+
+## Schritt 1 (§2.3): trägt. Es gibt keinen fehlerhaften Schritt.
+
+- **Einheitliche Normierung der η_t:** Da alle Terme t in einer Komponente C dieselbe projektive Gerade [η_t] haben und jeder Rang-2-Term ein nichtnulliges η_t besitzt, gilt η_t = α_t · η_0 mit einem festen η_0 ≠ 0 und nichtnulligen Skalaren α_t, die nur von t abhängen. Die invertierbare Umparametrisierung λ′_{t,c} = α_t · λ_{t,c} überführt die Termsummengleichung Σ_{c∈t} λ_{t,c} = 0 äquivalent in Σ_{c∈t} λ′_{t,c} = 0 (da α_t für alle drei Ecken von t identisch ist) und reduziert die Punktbedingung auf (Σ_{t∈C∩Ω_c} β(a_t) λ′_{t,c}) · η_0 = 0. Da η_0 ≠ 0 (und wegen η_0(x_c) = 0 auf K³/x_c nichtnullig ist), ist dies exakt äquivalent zur skalaren Gleichung Σ_{t∈C∩Ω_c} β(a_t) λ′_{t,c} = 0.
+- **Dimensionen von P und J:** Die drei Ecken jedes Terms t haben verschiedene Farben und sind als farbige Punkte paarweise verschieden. Daher hat der Inzidenzraum Dimension 3|C|, die |C| Termsummenvektoren sind auf disjunkten Termblöcken getragen (dim P = |C|), und die lokalen Zeilenräume J_c leben auf disjunkten Punktblöcken (J = ⊕_c J_c). Die Auswertungsabbildung (V_c^T)^⊥ → K^{C∩Ω_c}, β ↦ (β(a_t)), hat Kern (V_c^T + span{a_t : t ∈ C∩Ω_c})^⊥, also dim J_c = q_{c,C}.
+- **Ungleichung h_C ≥ h_0(C) und s_C ≥ L_C:** Für jeden Punkt c gilt V_c^T ⊆ span A_T, also (span A_T)^⊥ ⊆ (V_c^T)^⊥. Jedes β ∈ (span A_T)^⊥ definiert über v(β)_{t,c} = β(a_t) einen Vektor in P ∩ J. Der Kern von β ↦ v(β) auf (span A_T)^⊥ ist genau (span A_{T∪C})^⊥, also hat das Bild Dimension r(T∪C) − r(T) = h_0(C), womit h_C = dim(P ∩ J) ≥ h_0(C) folgt. Aus s_C = 3|C| − dim(P + J) = 2|C| − Σ_c q_{c,C} + h_C und s_C ≥ 0 ergibt sich s_C ≥ L_C.
+- **Additivität über Komponenten:** Eine auf C getragene Schlupfform, durch Null fortgesetzt, erfüllt beide Bedingungen auf ganz S = Ω∖T. Da die Komponenten S disjunkt zerlegen, haben die eingebetteten Teilräume disjunkte Koordinatenträger und liefern Σ_C L_C ≤ Σ_C s_C ≤ s(S); mit Satz A und B folgt GKS. („Liegen in s(S)“ meint sprachlich den Raum statt seiner Dimension.)
+
+## Schritt 2 (§2.4): trägt. Es gibt keinen fehlerhaften Schritt.
+
+- **Lokaler Code und Reskalierung:** Da A vollrangig ist und T ein Flat vom Rang e−1, ist S nichtleer, (span A_T)^⊥ eindimensional mit Erzeuger β und β(a_t) ≠ 0 für alle t ∈ S. Nach Reinheitsannahme ist q_{c,C} = 1 an allen p_C Punkten. Die Reskalierung μ_{t,c} = β(a_t)·λ_{t,c} überführt beide Gleichungen in „Summe gleich null“ an jedem Term- und Punktknoten des einfachen bipartiten Inzidenzgraphen G_C (mehrfache Tripel erzeugen Kreise, keine Mehrfachkanten).
+- **Rang über jedem Körper, auch Charakteristik 2:** Ein Vorzeichenwechsel auf einer Knotenseite gibt die orientierte Inzidenzmatrix. Die Summe aller n_C + p_C Zeilen verschwindet, also Rang ≤ n_C + p_C − 1. Ein Spannbaum liefert nach Streichen einer Zeile eine durch Blattabschälen dreieckige Untermatrix mit ±1 auf der Diagonale, invertierbar über jedem Körper. Also Rang n_C + p_C − 1 und s_C = 2n_C − p_C + 1.
+- **Gleichheit mit L_C und GKS-pur:** h_0(C) = 1, und wegen Zusammenhang ist 2n_C − p_C + 1 ≥ 0, also L_C = s_C (und h_C = 1). Die primale Kompression stimmt (die Reskalierung der Termhöhen umfasst stillschweigend die η-Normierung aus §2.3): I Zeilen in 2p_S + k Spalten, drei triviale globale Hebungen, also I ≥ 2p_S + k − 3 für x(S) = 0, deckungsgleich mit GKS über B(T) = 2|S| − 2p_S + 3.
