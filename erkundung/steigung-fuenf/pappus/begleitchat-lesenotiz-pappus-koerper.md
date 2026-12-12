@@ -223,3 +223,29 @@ Alle Zertifikate haben 50 Terme vom Typ (1,1), 14 vom Typ (2,2) und Δ_A = Δ_B 
 - Über F₂ hat ChatGPT nur Kerne mit U-Rang 38 statt 39 gefunden, kein Verfahren.
 
 **offen** — F₂(t)-Lift für m = 13; F₂.
+
+## 12. Nachtrag: G2 unter ℓ = 14, Messung bei ℓ = 13 (ChatGPT, kein Treffer)
+
+**übernommen (Quelle)** — `chatgpt-g2-unter-14.md`. Die drei Kernzeugen und die Positivkontrolle liegen als `chatgpt-g2-unter-14-best-*.json` im Repo. Die Suchskripte `search.py` und `check.py` blieben im ZIP und sind nicht abgelegt.
+
+**gerechnet (Programm)** — Der Begleitchat hat ein eigenes Skript ohne ChatGPT-Code geschrieben: `begleitchat-pruefung-g2-unter-14.py`. Es nutzt eine eigene Elimination und baut N, W, Q und U nach den Definitionen im Bericht auf.
+
+```text
+GF(7)  ℓ=13  rank N 14, m 12, dim W 23, dim U 35 (auch direkt aus U), Q mod W 12, abhängig: Q₁₀
+GF(11) ℓ=13  rank N 14, m 12, dim W 23, dim U 35, Q mod W 12, abhängig: Q₁₁
+GF(13) ℓ=13  rank N 14, m 12, dim W 23, dim U 35, Q mod W 12, abhängig: Q₁₁
+GF(7)  ℓ=14  rank N 15, m 13, dim W 25, dim U 39, Q mod W 14 (Positivkontrolle)
+```
+
+Alle drei angegebenen Relationen sind nicht null und liegen in W + K³⊗N. Ihre Träger haben 5, 6 und 5 Terme. Mutationstest: Wird ein Koeffizient geändert, liegt die Relation nicht mehr darin. Bilanz: Bei ℓ = 13 wären m = 12 und r = 6m − ℓ = 59, eins unter 5m. Claim A ergibt dann (24·12 + 7)/5 = 59, also einen exakten Rang mit Steigung 59/12 ≈ 4,9167 < 64/13. **Nicht** nachgerechnet sind die Bedingung H über die 8192 Teilmengen und die Suche selbst.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- Der Befund ist negativ und nur eine Stichprobe: 70 000 Geometrien über GF(7), GF(11) und GF(13), davon 24 937 voll ranggeprüft, kein Kandidat mit x = 0. Der beste Abstand ist (x, σ) = (1, 0).
+- Die Lage ist interessant. Bei den drei besten Zeugen ist H erfüllt, die Farben sind direkt, und die lokalen Rangbudgets passen. Es fehlt genau eine Dimension, weil die 13 Q-Erzeuger modulo W eine Relation haben (dim U = 35 statt 36). Das Hindernis ist also die Q-Abhängigkeit, nicht H.
+- Die Positivkontrolle bei ℓ = 14 (GF(7), U = 39, H über 16384 Teilmengen) zeigt, dass die Nachimplementierung den bekannten Block wiederfindet.
+- Daraus folgt kein Ausschluss für ℓ = 13. Nicht abgedeckt sind andere Geometrien, mehr als drei Mutationspaare, Spaltenrichtungen außer (1, a) mit a ≠ 0, also auch private Terme, und eine vollständige Aufzählung. ℓ = 12 und ℓ = 11 wurden nicht untersucht.
+
+**Zur Einschätzung durch Gemini (Chat mit Justus, nicht abgelegt):** Die Trägergrößen 5, 6 und 5 stimmen. Gemini schließt daraus, die Relation spreche „stark“ für eine Grenze des L9-Templates oder für eine allgemeine Sperre. Das sind beide Möglichkeiten, also folgt daraus keine. Geminis Folgerung R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/13⌋ für m ≥ 3 trägt (Reste 1 und 2 über m = 14 und 15, der Rest über ⟨3,2,k⟩ ≤ 5k für k ≥ 3). Sie gilt derzeit aber nur dort, wo m = 13, 14 und 15 alle vorliegen, also nicht für jeden Körper ≠ F₂, solange der F₂(t)-Lift für m = 13 fehlt. Die Literaturangaben aus Geminis Text (Perminov-Korpus, Fu–Mortazavi) hat der Begleitchat nicht geprüft.
+
+**offen** — ob die Q-Relation bei ℓ = 13 erzwungen ist (das wäre ein Satz für Fable); ℓ ≤ 12; H nachrechnen.
