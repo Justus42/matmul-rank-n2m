@@ -51,3 +51,7 @@ steigung-150-31/lean/paket-a9-j/RigidMeetJ.lean
 # Paket K
 steigung-150-31/lean/paket-a9-k/RigidSliceK.lean
 steigung-150-31/lean/paket-a9-k/RigidOrbitK.lean
+
+# Paket L
+steigung-150-31/lean/paket-a9-l/RigidPlanesL.lean
+steigung-150-31/lean/paket-a9-l/RigidOuterL.lean
