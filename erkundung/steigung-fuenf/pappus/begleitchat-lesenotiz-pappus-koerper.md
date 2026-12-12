@@ -167,3 +167,33 @@ sha256 584fe6cb284cc517 GF(2^2) mod 0b111 irreducible True m 14 r 69 unit-pair c
 - Ausblick, nachgerechnet mit Fables Satz 2 (σ = 2ℓ − 2D + 3e, ℓ − m = D − ℓ − e): Daraus folgt die Ersparnis ℓ − m ≤ e/2. M7 passt dazu: ℓ = 15, D = 18, e = 2, also σ = 0 und eine Ersparnis von 1. Bei einer naiven Kette von k Keimen, in der D = 9k unverändert bleibt, wäre σ = 2 − k. Für k ≥ 3 ist das negativ, also unmöglich. Eine Steigung wie 64/13 aus Ketten oder Kreisen gibt es nur, wenn die Überlappungen auch D senken, etwa durch geteilte Punkte. Das ist **offen**, nicht vermutet.
 
 **offen** — Andere Körper bei m = 14 (ℚ, F₂(t)); kleinste Breite unter 14; Ketten und Kreise überlappender Keime; über F₂ das Analogon mit Fano-Keimen.
+
+## 10. Nachtrag: ⟨3,2,27⟩ mit 133 Produkten über allen Körpern außer F₂, ⟨3,2,13⟩ mit 64 Produkten, Lagebeurteilung durch Neon
+
+**gerechnet (Programm)** — Eigene Prüfer, ohne ChatGPT-Code. `begleitchat-pruefung-f2t-allgemein.py` ist neu: Es erlaubt beliebige Nenner über F₂[t], bringt alle Einträge auf das kgV L der Nenner und prüft die Identität exakt in F₂[t]. Mutationstest: ein geänderter Eintrag ergibt 216 Fehler.
+
+```text
+3x2x27-r133-gf3-g2.json  (p = 3)      324 Paare, 0 Fehler; 104 × (1,1), 29 × (2,2); Δ_A = Δ_B = 0
+3x2x27-r133-gf4-g2.json  (GF(4), 0b111) 324 Paare, 0 Fehler; gleiche Typen
+3x2x27-r133-q-23.json    (ℚ exakt)    324 Paare, 0 Fehler; Nenner 1, 2, 3, 4, 6, 8, 12, 16, 32, 64
+3x2x27-r133-f2t-g2-readable.json      26244 Identitäten, 0 Fehler; L vom Grad 28
+3x2x13-r64-gf7/gf11/gf13-g2-small.json je 156 Paare, 0 Fehler; 50 × (1,1), 14 × (2,2); Δ_A = Δ_B = 0
+```
+
+Zusätzlich nachgerechnet: L = t⁶(t+1)⁸(t⁴+t³+t²+t+1)(t¹⁰+t⁷+t⁶+t³+1), wie im Bericht angegeben. Nicht eigens nachgerechnet: GF(5), die Zertifikate zu den großen Primzahlen (nicht hochgeladen; durch das ℚ-Zertifikat ohnehin abgedeckt), die H-Prüfungen und der GF(2)-Kern.
+
+**übernommen (Quelle)** — `chatgpt-pappus-g2-ausnahmechar.md`, `chatgpt-g2-klein.md`, `gemini-neon-lagebeurteilung.md`.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- **R_K(⟨3,2,27⟩) ≤ 133 für jeden Körper K ≠ F₂.** Der Weg: Das ℚ-Zertifikat hat nur die Nennerprimzahlen 2 und 3 (kgV 192), gilt also über ℤ[1/6] und damit in jeder Charakteristik außer 2 und 3. Charakteristik 3 deckt GF(3) ab. Ein Körper der Charakteristik 2 mit mindestens drei Elementen enthält ein a ∉ {0, 1}. Ist a keine Nullstelle der Faktoren vom Grad 4 und 10, spezialisiert t ↦ a das F₂(t)-Zertifikat. Andernfalls enthält K den Körper GF(16) oder GF(1024), also GF(4), und das GF(4)-Zertifikat greift. Über GF(2) liegt nur ein Kern mit Abstand (x, σ) = (1, 1) vor, kein Verfahren.
+- Die Obergrenze der Steigung ist damit 133/27 ≈ 4,9259 über jedem Körper ≠ F₂.
+- **R(⟨3,2,13⟩) = 64 über GF(7), GF(11), GF(13) und deren Erweiterungen**, aus 64 Produkten und Claim A: (24·13 + 7)/5 = 63,8. Steigung höchstens 64/13 ≈ 4,9231 dort. Die Fälle m = 26, 39 und 40 (128, 192, 197) folgen schon aus Addition und sind nichts Neues. Damit ist auch die Aussage in §9 und in der Übergabe überholt, m = 13 sei in allen geprüften Klassen negativ: Der Block e = 2, ℓ = 14 mit x = σ = 0 trägt.
+
+**Zur Lagebeurteilung durch Neon** (geschrieben ohne Kenntnis der beiden neuen Berichte):
+
+- Brauchbar: Prüfliste für die Literatur vor der Einreichung (alle Permutationen, also auch ⟨2,3,m⟩, in Arbeiten von 1970 bis 1995; Anhangstabellen und Repos von Flip-Graph- und SAT-Arbeiten 2024–2026; Wortlaut bei Hopcroft–Kerr). Für die Klasse x = σ = 0 gibt Neon die Formel r/m = 5 − e/(2ℓ − e). Unter der Annahme D̃ ≤ 3ℓ folgt e ≤ ℓ/3 und damit r/m ≥ 24/5. Die Formel ist nachgerechnet; die Annahme ist **offen**.
+- Überholt: Der „Zwei-Lift-Trick“ ist durch das ℤ[1/6]-Zertifikat erledigt. Die Fano-Suche über F₂ hat ChatGPT gemacht, ohne Treffer. Den Block m = 13 mit 64 Produkten nennt Neon als Möglichkeit; er liegt jetzt vor.
+- Nicht übernehmen: Aussagen wie „exakte Ränge dieser Größe in der Literatur praktisch unbekannt“ oder „Suchverfahren erreichen m = 14 nicht“ sind unbelegt. Sie gehören nicht in einen Eintrag.
+
+**offen** — ⟨3,2,13⟩ über ℚ und den übrigen Körpern; ⟨3,2,27⟩ ≤ 133 über GF(2); Lean für die neuen Zertifikate.

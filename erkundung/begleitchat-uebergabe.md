@@ -133,6 +133,7 @@ Alles vorbehaltlich einer Prüfung nach Abschnitt 5. Zertifikate liegen in `erku
 - **Literatur:** Zwei Berichte (ChatGPT, Gemini): Ein Verfahren unter 5m war für ⟨3,2,m⟩ nicht bekannt. Hopcroft–Kerr beweisen 5m nur für p ≤ 2 und p = n = 3 (modulo 2).
 - **Mechanismus:** Fable (`claude/fable-pappus-mechanismus.md`, `claude/fable-dichte.md`). Satz 3 und 4 sind von ChatGPT gegengelesen, Satz 8 von Neon (Richtung (ii) ⇒ (i) trägt). Die Grenze 69/14 in der Klasse 𝔓 (Satz 10) gilt nur mit Vorbehalt. m = 13 ist in allen geprüften Klassen negativ.
 - **Untergrenze:** Fable (`steigung-150-31/claude/fable-354-73-hebel.md`): Die Beweisfamilie ist bei 1722/355 gedeckelt; der Hebel der zweiten Rückkehr trägt nicht.
+- **Nachtrag 16:45 Uhr (Teil vierhundertfünfundzwanzig):** R_K(⟨3,2,27⟩) ≤ 133 über jedem Körper ≠ F₂ (ℤ[1/6], GF(3), GF(4), F₂(t)). R(⟨3,2,13⟩) = 64 über GF(7), GF(11), GF(13), also Steigung ≤ 64/13 dort; ℚ-Lift beauftragt (ChatGPT). Die Aussage „m = 13 negativ“ oben ist überholt. Lesenotiz §10; Neon-Lagebeurteilung mit Prüfliste für die Literatur. Fable-Batch „Warum trägt G2?“ (`claude:msgbatch_01Hq6NZ6yA7BUmHsTvSpwt6f`) läuft noch, Ablage als `pappus/claude/fable-g2-mechanismus.md`.
 - **Morgen:** Prüfung nach Abschnitt 5 (Verfahren und Lean-Sätze), Palomar-Eintrag (Umfang entscheidet Justus), Entwurf der Mail an Yang (eventuell auch an Tsyganov et al. und Sedoglavic). Danach die Fortsetzung von A₉ (Pakete M bis O).
 
 ## Stand vom 10.12.2026, 23:30 Uhr (älter)

@@ -6360,3 +6360,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable (`pappus/claude/fable-satz10-reparatur.md`, Bridge-Batch): Satz 10, die Grenze 69/14 in der Klasse 𝔓, trägt mit Reparatur. Er braucht nur die gültige Hälfte von Satz 8. Fable ersetzt den Zweikeim-Schritt durch ein Zählargument (Lemma K), ergänzt einen fehlenden Fall bei ℓ₀ = 7 und korrigiert „f = 0“ zu D ≥ 9k. G2 liegt außerhalb von 𝔓, ein Widerspruch besteht also nicht.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable); ChatGPT.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfundzwanzigster Teil: ⟨3,2,27⟩ mit 133 Produkten über allen Körpern außer F₂, ⟨3,2,13⟩ mit 64 Produkten, Lagebeurteilung durch Neon
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: Die ChatGPT-Berichte `chatgpt-pappus-g2-ausnahmechar.md` und `chatgpt-g2-klein.md`. Die Zertifikate `3x2x27-r133-{gf3,gf4}-g2.json`, `3x2x27-r133-q-23.json` (Nenner-kgV 192) und `3x2x27-r133-f2t-g2-readable.json`. Der GF(2)-Kern `chatgpt-g2-core-gf2-best1.json` (kein Verfahren). Die Zertifikate `3x2x13-r64-{gf7,gf11,gf13}-g2-small.json`. Die Lagebeurteilung `gemini-neon-lagebeurteilung.md` (Gemini 4 Neon in der App, nach einer Zusammenfassung von ChatGPT). Dazu der neue Prüfer `begleitchat-pruefung-f2t-allgemein.py` (F₂(t) mit beliebigen Nennern).
+- Der Begleitchat hat alle sieben Tensorzertifikate mit eigenen Prüfern nachgerechnet: keine Fehler, Δ_A = Δ_B = 0. Der neue F₂(t)-Prüfer wurde mit einem Mutationstest kontrolliert. Lesenotiz: `begleitchat-lesenotiz-pappus-koerper.md` §10.
+- Folgerungen, vorbehaltlich einer Prüfung nach Abschnitt 5:
+  - R_K(⟨3,2,27⟩) ≤ 133 für jeden Körper K ≠ F₂, also eine Steigung von höchstens 133/27 dort.
+  - R(⟨3,2,13⟩) = 64 über GF(7), GF(11), GF(13) und deren Erweiterungen; mit Claim A ist das ein exakter Rang. Damit ist die Aussage überholt, m = 13 sei in allen geprüften Klassen negativ.
+- Nachgetragen: Neon hat die Zertifikate über GF(9) und ℚ zu m = 27 aus Teil vierhundertvierundzwanzig unabhängig nachgerechnet (324 Paare, keine Fehler, SHA-256 stimmt).
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Gemini liefen in den Apps von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
