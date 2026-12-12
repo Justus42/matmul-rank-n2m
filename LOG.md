@@ -6290,3 +6290,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `char2-allgemein/chatgpt-a10-zwei-rohgeraden-pstern.md` (ChatGPT, Auftrag von Dot): Mit zwei Rohgeraden durch P_* ist die Doppelpaarung lokal möglich. Ein explizites lokales Modell über ℚ liegt vor. Kein Ausschluss, die globale Fortsetzung ist offen.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fable); ChatGPT (zwei Chats).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunzehnter Teil: Nachrechnung der Zeile 1722/355
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- `steigung-150-31/chatgpt-354-73-c1.md` (ChatGPT, Fables Auftrag C1): Die Identität (★) gilt exakt. Aus ihr folgt mit δ = 0 die Schranke 355r ≥ 1722m. Das LP-Optimum des Zeilensatzes ohne RET-v ist 1722/355, mit zulässigem Punkt. Laut Bericht 354/73, Punkt 7, ist δ = 0 in Charakteristik ≠ 2 die Wahl im bestehenden Beweis. Fables Randstrecke gilt nur unter ν = 0, das aus den 14 Zeilen allein nicht folgt.
+- Der Begleitchat hat (★) unabhängig nachgerechnet, mit eigener Koeffizientendarstellung ohne SymPy. Die Linearkombination stimmt exakt, und dieselben Zeilen reproduzieren mit den alten Gewichten das 354/73-Zertifikat.
+- Codex hat den Lean-Auftrag (paket-1722-355) erhalten.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT, Codex.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
