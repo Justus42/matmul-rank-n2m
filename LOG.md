@@ -6479,3 +6479,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Fable-Batch `claude:msgbatch_015eecJ4FpBrJEjzRoF9nrs1`:** endete mit max_tokens, nur Denken und kein Text (etwa 2,91 US-$). Fortsetzung mit `continue_from` nur nach Freigabe durch Justus.
 - Verbrauch: keine Subagenten; keine neue Bridge-Anfrage (der Fable-Batch ist in Teil vierhundertachtunddreißig gezählt).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierzigster Teil: OpenAI-Paper „Arithmetic tensor geometry“
+
+- Abgelegt: `erkundung/literatur/chatgpt-arithmetic-tensor-geometry-n2m.md` (ChatGPT liest das Paper vom 9.12.2026 mit Blick auf n2m; das Paper selbst ist urheberrechtlich geschützt und nicht abgelegt).
+- Befund, deckungsgleich mit Dot und dem Begleitchat: Die direkte Anwendung gibt für ⟨3,2,m⟩ nur das Flattening 3m, auch in einer Variante mit sechs Faktoren. Das Paper ist keine Konkurrenz zu unseren Ergebnissen. Die Anhänge A (Konnektivität von Codes) und B (gewichtete Matroidbasen) sind methodisch verwandt mit Gewichtscodes und Schnittbudgets. ChatGPT räumt selbst ein, dass Anhang A aus derselben Rangfunktion keine neue Information gewinnt.
+- Einschätzung des Begleitchats: Den geradenübergreifenden Defekt aus Teil vierhundertneununddreißig erfasst schon die komprimierte Inzidenzmatrix in `chatgpt-gks27-hyperplane.md` §4.1. Ein Auftrag zu Anhang A hat deshalb keinen Vorrang.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
