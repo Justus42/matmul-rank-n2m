@@ -83,3 +83,39 @@ Alle sechs angegebenen Q-Relationen haben fünf Terme, sind nicht null und liege
 - Es gibt keinen Block mit x = 0 bei ℓ = 13 oder ℓ = 12. Das ist eine Stichprobe von 108 000 Ziehungen mit 2894 ranggeprüften Blöcken, alle mit x = 1. Der Suchraum war deutlich breiter als im ersten Lauf: andere Netze, freie Punktpartitionen, private Terme, Punktsatz und Paarlemma als exakte Vorfilter.
 - Das Muster ist stabil, auch über F₂ bei ℓ = 14 (§5): H trägt, und es fehlt genau eine Dimension wegen einer kurzen Q-Relation. Zwei Zeugen außerhalb der L9-Familie zeigen dasselbe, sodass das Template als Ursache unwahrscheinlicher wird. Ein Ausschluss ist es nicht. Die Suche bei ℓ = 12 ist dünner, und lokale Codes N_c ⊋ M|_c fehlen ganz.
 - Die naheliegende Frage geht an Fable: Ist die Relation erzwungen? Auftrag `claude/auftrag-fable-eine-relation.md`.
+
+## 8. Nachtrag: Suche mit e = 4 bei ℓ = 27 und 26 (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-g2-e4-unter-28.md` und die beiden gekoppelten GF(11)-Kerne `chatgpt-g2-e4-coupled-11-{27,26}.json`. Die übrigen acht Kerne und die Skripte liegen nur im ZIP.
+
+**gerechnet (Programm)** — Nachgerechnet mit den eigenen Prüfern `begleitchat-pruefung-g2-unter-14.py` und dem neuen `begleitchat-pruefung-stabilisator-kern.py`:
+
+```text
+coupled-11-27: rank N 29, m 25, dim W 48, dim U 74 (statt 75), Q mod W 26; Relation mit 6 Termen in W; Stabilisator Dimension 1 (15 Tripel)
+coupled-11-26: rank N 28, m 24, dim W 46, dim U 71 (statt 72), Q mod W 25; Relation mit 8 Termen in W; Stabilisator Dimension 1 (13 Tripel)
+```
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Es gibt keinen Block mit e = 4 bei ℓ = 27 oder 26. Der beste Abstand ist wieder (x, σ) = (1, 0), mit genau einer Q-Relation. Die sechs „best“-Kerne sind nur Summenkontrollen aus einem 14er- und einem 13er- bzw. 12er-Kern; dort ist x = 1 trivial ererbt. Aussagekräftig sind die gekoppelten, unzerlegbaren GF(11)-Kerne. Auch dort fehlt genau eine Dimension.
+- Die freien T4-Rangmuster lieferten fast nur x = 3. Die Suche ist bei ℓ = 26 dünn. Ein Ausschluss folgt nicht.
+
+## 9. Nachtrag: Fable zur einen Relation
+
+**übernommen (Quelle)** — `claude/fable-eine-relation.md` (Bridge-Batch `claude:msgbatch_011jdDUaKJzDHkyo5hLk2oYJ`, etwa 2,86 US-$). Fable kannte §8 nicht.
+
+**gerechnet (Programm)** — Fables Handrechnung am ℓ = 12-Kern (GF(7)) ist nachgerechnet. Der Teilkern S auf den Termen {1, 2, 3, 4, 6} hat nur ein Gewicht, nämlich die zweite Zeile der Gewichtsmatrix. Er hat D = 6, Budget σ_f = 1 und dim U = 13, also x = 1. Die Relation (4, 3, 4, 4, 1) liegt schon dort in W. Die Q-Relation des ganzen Kerns ist also genau die Relation dieses Teilkerns, wie Fable es sagt. Damit trifft für diesen Fall auch ChatGPTs Vorbehalt nicht zu, die Trägerterme bildeten für sich vielleicht keinen abhängigen Teilkern.
+
+**hergeleitet (Prosa)**, gelesen, nicht gegengelesen:
+
+- **Satz A (Monotonie):** x(Ω′) ≤ x(Ω) für Teilkerne. Der Beweis ist kurz und schlüssig: Rel′/Fan′ liegt injektiv in Rel/Fan. Ein Block braucht also x = 0 auf jedem Teilkern. H prüft davon nur den Zählschatten.
+- **Satz B (Schnittbudget)** und **Satz C (Kollaps)** machen das lokal: Doppeltripel und Termpaare mit zwei gemeinsamen Punkten erzeugen Schlupfformen. Übersteigen sie das Budget eines Schnitts, ist x ≥ 1.
+- **Satz D (Keimlemma):** Ein reiner Ein-Gewichts-Teilkern mit Budget 1 und x = 0 hat mindestens 8 Terme. Der Beweis ist eine Fallunterscheidung von Hand und sollte gegengelesen werden.
+- **Folgerungen:**
+  - Netze der Ordnung 3 tragen in 𝔐 keinen Block bei ℓ = 13 oder 12.
+  - Über F₂ ist x ≥ 1 für das gemeldete Profil.
+  - Die Stichprobe bei 13 und 12 war vermutlich durch eine dominante Richtung verzerrt.
+- **Neue Kennzahl ℓ/e:** 7 beim 64er, 6,75 bei (4, 27), 6,5 bei (4, 26) und (2, 13). Fable hält (4, 27) für das aussichtsreichste Ziel.
+- **Grenzen:** Eine Schranke ℓ ≥ 14 für e = 2 liefert das nicht. Fable sagt das selbst. Die Vermutung „mindestens vier Richtungen bei ℓ = 14“ würde die F₂-Grenze erklären, ist aber nur schwach gestützt.
+
+**offen** — Gegenlesung der Sätze A bis D durch ein Nicht-Claude-Modell; die Tests T6 bis T10 aus Fables §7.
