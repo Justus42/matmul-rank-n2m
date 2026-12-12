@@ -17,3 +17,9 @@ Gegenstand: `chatgpt-a10-z7-t1-t2-zwei-sondergeraden.md`. Den Anstoß gab Dot mi
 Zwei Annahmen übernimmt der Bericht aus dem Chart, ohne sie neu zu belegen: Durch P_* gehen nur die beiden Sondergeraden. Die Rahmenidentitäten und Blockbedingungen gelten wie in den Quellen.
 
 **offen** — Gegenlesung durch ein Modell außerhalb von OpenAI. T3 und der globale Kernausschluss im neuen Chart. Die Zählung schließt nichts ab: Acht freie Stellen hätten bis zu 24 Inzidenzen.
+
+## Nachtrag: Gegenlesung durch Gemini
+
+**übernommen (Quelle)** — `gemini-gegenlesung-a10-t1-zwei-sondergeraden.md`, Gemini-App mit einer Begleitdatei aus dem Bericht und Auszügen aus Z, E und S. Urteil zu §2 und zu §3: **trägt**, kein fehlerhafter Schritt. Gemini benennt dieselbe Annahme wie diese Notiz: Durch P_* gehen im Chart nur die beiden Sondergeraden. Sie ist aus dem Chart übernommen und schließt drei Geraden durch P_* aus.
+
+**offen** — T2 und die Zählung in §5 wurden nicht eigens gegengelesen; sie folgen aber direkt aus T1. Ebenso offen bleiben T3 und der globale Kernausschluss im neuen Chart.

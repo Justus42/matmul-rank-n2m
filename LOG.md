@@ -6436,3 +6436,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kein Block mit x = 0 bei ℓ = 13 oder 12 (Stichprobe); alle Blöcke haben x = 1 mit einer kurzen Q-Relation. Die sechs Kerne hat der Begleitchat mit eigenem Prüfer nachgerechnet. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §7.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierunddreißigster Teil: Gegenlesung zu A₁₀ mit zwei Sondergeraden, Fable-Batch
+
+- Abgelegt: `erkundung/char2-allgemein/gemini-gegenlesung-a10-t1-zwei-sondergeraden.md` (Gemini-App, mit Begleitdatei). Urteil zu §2 und §3 des ChatGPT-Berichts: trägt. Lesenotiz: `begleitchat-lesenotiz-a10-zwei-sondergeraden.md`, Nachtrag.
+- Fable-Batch `claude:msgbatch_011jdDUaKJzDHkyo5hLk2oYJ` zur Q-Relation abgeschickt (Auftrag `pappus/claude/auftrag-fable-eine-relation.md`, ref a81aa9e8), von Justus freigegeben; Ablage als `pappus/claude/fable-eine-relation.md`. An ChatGPT vergeben: Block mit e = 4 bei ℓ = 27.
+- Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfunddreißigster Teil: Suche mit e = 4, Fable zur einen Relation
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-g2-e4-unter-28.md` mit zwei gekoppelten Kernen, `claude/fable-eine-relation.md`, neuer Prüfer `begleitchat-pruefung-stabilisator-kern.py`.
+- e = 4 bei ℓ = 27 und 26: kein Block, bester Abstand x = 1, auch an unzerlegbaren Kernen (nachgerechnet). Fable: Monotonie von x unter Teilkernen, Schnittbudget, Kollaps- und Keimlemma; die Q-Relation des ℓ = 12-Kerns kommt aus einem Teilkern mit fünf Termen (nachgerechnet). Kein Hindernis für die ganze Klasse. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §8 und §9.
+- Verbrauch: keine Subagenten; die Bridge-Anfrage ist in Teil vierhundertvierunddreißig gezählt.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
