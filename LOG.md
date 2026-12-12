@@ -6628,3 +6628,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Daraus folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R ≤ 486 bei m = 99 über jedem Körper außer F₂ und GF(3); obere Steigung dort 54/11.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunundfünfzigster Teil: Einordnung in Nachbargebiete
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `gemini-deep-research-querbezuege.pdf` (Gemini Deep Research, von Justus gestartet). Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §24, dort auch der Stand zu F108 nach den Teilen 457 und 458.
+- Eigene Rechnung: Im GF(4)-Netz der F108-Zertifikate sind alle drei Farbklassen kollinear; die Behauptung des Berichts, man brauche freie Netze ab GF(7) bzw. GF(16), trägt damit nicht.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

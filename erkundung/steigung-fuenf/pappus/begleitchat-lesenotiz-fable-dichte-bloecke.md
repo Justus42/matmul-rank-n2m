@@ -555,3 +555,19 @@ Mutationstest F108          ein w-Eintrag geändert: 2 Paare und 168 von 200 Pro
 - In der Bauklasse 𝔎 ist 54/11 nach der gegengelesenen Grenze ℓ ≥ 6e das Beste. Darunter käme man nur außerhalb von 𝔎: andere lokale Codes, mehrere fehlende Inzidenzen je Gerade, Zusatzpunkte höheren Rangs, andere Netze.
 
 **offen** — Lifts für F40 und F108; Lean; Fragen außerhalb von 𝔎; Geminis Deep Research zu Querverbindungen.
+
+## 24. Nachtrag: F108 in allen Charakteristiken, Geminis Einordnung in Nachbargebiete
+
+**gerechnet (Programm)** — F108 (⟨3,2,99⟩ mit 486 Produkten) ist mit eigenem Prüfer nachgerechnet über ℚ (Nenner 6), GF(9), F₃(t) (Nenner t²(t−1)(t+1)²), GF(4) und F₂(t) (Nenner t³(t+1)³), je 1188 Paare, 0 Fehler (LOG-Teile 457, 458). Neuer Prüfer `begleitchat-pruefung-fpt.py` für F_p(t); damit ist auch der F27-Lift über F₃(t) nachgerechnet (Nenner t(t−1)(t+1)).
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5: R(⟨3,2,99⟩) ≤ 486 über jedem Körper außer F₂ und GF(3); dort obere Steigung 54/11. Über GF(3) fehlen F108 die Punkte (18 nötig, 13 vorhanden); dort bleibt 123/25.
+
+**übernommen** — Geminis Deep-Research-Bericht `gemini-deep-research-querbezuege.pdf` ordnet den Mechanismus in Nachbargebiete ein. Lesenotiz dazu:
+
+- Tragfähig und prüfbar: (a) Die Fächerbilanz s = σ_f + x als Euler-Poincaré-Formel einer zellulären Kogarbe auf dem Inzidenzgraphen (Cooperband–Ghrist); x ist dann die Dimension nichttrivialer Parallelzeichnungen. (b) Abgeschlossene Trägermengen sind Stopping Sets der LDPC-Theorie, das Abschneidelemma ist ein Peeling-Schritt. (c) Das Netz ist kombinatorisch die Pappus-Konfiguration, dual ein 3-Netz zu ℤ₃. (d) Kriterium T als Erzeugungsfrage in einem Tensorprodukt-Matroid (Brakensiek u. a.) und als Shrunk-Subspace-Frage mit Wong-Folgen-Algorithmus. (e) Pans Aggregieren und Kürzen als nächster klassischer Vorläufer.
+- Überholt oder falsch: Der Bericht meint, F27, F40 und F108 bräuchten „freie“ Netze ab GF(7) bzw. GF(16), und erklärt damit, warum Flip-Graph-Suchen über kleinen Körpern sie nicht fänden. Die Zertifikate liegen aber über GF(3) (F27) und GF(4) vor. Über GF(4) sind im benutzten Netz alle drei Farbklassen kollinear (Hesse-Fall; eigene Rechnung: alle drei Determinanten 0), und x = 0 hält trotzdem. Die Freiheit der Farbklassen wird also nicht gebraucht.
+- Die Folgerung ℓ/e ≥ 3,75 aus 63/13 ist richtig gerechnet, aber schwach; mit 1626/335 (2 ≠ 0) folgt ℓ/e ≥ 192/49 ≈ 3,92 für jeden Block, der über die Formel r/m = 5 − e/(2ℓ − e) ein Verfahren liefert.
+- Neuer Bauvorschlag: Atom mit Doppelumleitung der Kosten 5 auf dem Pappus-Netz (|P_v| = 5, |A_v| = 3, drei einfach und zwei doppelt umgeleitete Geraden). Das betrifft dieselbe Frage wie der laufende Fable-Auftrag `claude/auftrag-fable-jenseits-k.md`; erst Fables Antwort abwarten.
+- Literaturangaben nicht nachgeprüft. Mehrere Zitate sind Sekundärzitate oder Preprints mit Nummern, die ich nicht kenne (u. a. Tyomkyn 2026, hexagonmath 2612.00509). Vor jeder Verwendung einzeln prüfen.
+
+**offen** — Doppelumleitung; Fables Antwort; Lean für F108.
