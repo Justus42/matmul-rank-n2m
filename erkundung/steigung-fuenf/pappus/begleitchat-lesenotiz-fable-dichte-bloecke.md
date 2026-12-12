@@ -51,3 +51,16 @@ Beide sind durch die bekannten Untergrenzen nicht ausgeschlossen. ChatGPT hat be
 - Der Befund (x, σ) = (1, 1) entspricht dem früheren ChatGPT-Befund über F₂.
 
 **offen** — Δ ≥ 2 vollständig; Nachrechnung, falls Justus die Antigravity-Dateien hochlädt.
+
+## 6. Nachtrag: Fables Tests T1 und T2 (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-t1-t2-dichte-bloecke.md`, Skripte und Rohausgabe in `chatgpt-t1-t2-dichte-bloecke/`.
+
+**gerechnet (Programm)** — ChatGPTs `check.py` hat der Begleitchat mit `--json-dir` auf die sechs Originalzertifikate angewandt. Die Konsolenausgabe stimmt zeichengleich mit `raw.txt` überein. Das ist eine Reproduktion, keine unabhängige Prüfung. Unabhängig nachgerechnet ist T2, mit `begleitchat-pruefung-g2-stabilisator.py` aus den im Bericht ausgegebenen Basen der elf W_τ: Die Stabilisatoralgebra hat Dimension 1 und besteht nur aus den Skalaren. G2 ist also keine verkleidete direkte Summe aus den Blöcken m = 13 und m = 14. Vorbehalt: Die Basen selbst stammen aus ChatGPTs Extraktion.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- **Was trägt:** Die Prüfredundanz Σ codim N_c − codim M ist in allen sechs Fällen genau m, wie Fables Wörterbuch vorhersagt. Das Paarlemma gilt überall in 𝔐. Wo die Spalten je Gerade unabhängig sind, gilt δ_c = dim des Dreifachschnitts ausnahmslos.
+- **Außerhalb von 𝔐:** Die GF(3)-Blöcke für m = 15 und m = 16 haben an Kopplungspunkten N_c ⊋ M|_c. Dort versagt die Spaltenform des Paarlemmas beim 79er, mit Verbindungsterm und Nullspalte. Die allgemeine Paarbedingung gilt trotzdem. Das passt dazu, dass Fable diese Aussagen nur für 𝔐 formuliert.
+- **Korrektur an Fable:** Fable schreibt in §3, über F₂ bestehe jeder Block in 𝔐 lokal nur aus Kanten und Triaden. Das stimmt nicht. Der binäre 79er liegt in 𝔐, hat aber an drei Punkten vier gefärbte Tripel auf nur zwei geometrischen Geraden, mit abhängigen Spalten je Gerade und δ = 2, 1, 2. Der bedingte Punktsatz ist damit nicht widerlegt, denn seine Voraussetzung fehlt dort. Die Voraussetzung „Spalten je Gerade unabhängig“ ist aber gerade bei den guten Blöcken oft verletzt. Für die Antigravity-SAT-Suche (§5) ist das unschädlich, weil sie gefärbte Tripel kodiert, nicht geometrische Geraden.
+- **G2 ist echt e = 4.** Weil die Anordnung nicht zerfällt, zeigt G2, dass Blöcke mit e > 2 eigenständig vorkommen. Das ist eine Voraussetzung für Fables Ziele (4, 27) und (6, 41).

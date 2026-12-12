@@ -6414,3 +6414,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Die SAT-Suche findet über F₂ bei ℓ = 14 keinen Block in der Klasse 𝔐 (vollständig, zwei Solver); der beste Abstand ist (1, 1). Allgemeinere Kerne sind nur teilweise abgedeckt. Nicht nachgerechnet, weil die Skripte nicht vorliegen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §4 und §5.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; Antigravity von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinunddreißigster Teil: Fables Tests T1 und T2, A₁₀ mit zwei Sondergeraden
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-t1-t2-dichte-bloecke.md` mit Skripten im gleichnamigen Ordner und dem neuen Prüfer `begleitchat-pruefung-g2-stabilisator.py`; `erkundung/char2-allgemein/chatgpt-a10-z7-t1-t2-zwei-sondergeraden.md` mit Lesenotiz `begleitchat-lesenotiz-a10-zwei-sondergeraden.md`.
+- T1: Prüfredundanz gleich m in allen sechs Blöcken, Paarlemma in 𝔐 bestätigt; Fables Aussage über F₂ (nur Kanten und Triaden) ist am binären 79er widerlegt. T2: G2 zerfällt nicht (Stabilisatoralgebra nur Skalare, vom Begleitchat unabhängig nachgerechnet). Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §6.
+- A₁₀: T1 und T2 gelten auch mit zwei Sondergeraden; Dots Zählung trägt (gelesen, nicht gegengelesen).
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
