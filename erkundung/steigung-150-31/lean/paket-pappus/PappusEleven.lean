@@ -15,6 +15,8 @@ def gf11Ops : Arithmetic Nat where
   mul := Nat.mul
   test x b := x % 11 == b.toNat
 
+local instance : Fact (Nat.Prime 11) := ⟨by decide⟩
+
 theorem eleven_sound : Sound gf11Ops (fun n => (n : ZMod 11)) 1 where
   zero := Nat.cast_zero
   add := Nat.cast_add
