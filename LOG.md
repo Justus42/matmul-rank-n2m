@@ -6198,3 +6198,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - ChatGPT, Gegenlesung von Fables Satz 3 und 4 (`pappus/chatgpt-gegenlese-pappus-satz3-4.md`): Beide tragen; Lücken sind benannt und repariert.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT (drei Chats).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertzwölfter Teil: Lean für alle Körper außer F₂, m = 14 auf allen Körpern, Suche bei m = 13
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Codex, Lean (PR #988, `paket-pappus/`): `ranks_of_third` (74 und 79 über jedem Körper mit einem a ∉ {0, 1}), `ranks_finite`, `ranks_infinite`, `rank17_upper` (≤ 84 in Charakteristik 2), `rank17_lower` (≥ 83). Die Identität in Charakteristik 2 läuft über einen Polynomtest mit `poly_sound`, ohne `native_decide`. Der Begleitchat hat gesichtet: beide Actions-Läufe grün, kein `sorry`, `native_decide`, `admit` oder `axiom`.
+- Codex (PR #990): Der M7-Bau für ⟨3,2,14⟩ mit 69 Produkten liegt über ℚ (Nenner 1, 2, 4) und symbolisch über F₂[t, 1/(t(t+1))] vor. Der Begleitchat hat beides mit eigenen Prüfern nachgerechnet, ohne Fehler. Mit Claim A folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R(⟨3,2,14⟩) = 69 über jedem Körper außer F₂. Lean für m = 14 steht aus.
+- ChatGPT (`pappus/chatgpt-pappus-m7-r64.md`, Programme und Rohausgaben in `chatgpt-pappus-m7-r64-reproduktion/`): In der Klasse zweier Pappus-Keime mit Schnitt 2 oder 3 gibt es über GF(4), GF(5), GF(7), GF(8) keinen Kern für ⟨3,2,13⟩ mit 64 Produkten. Alle 5.832 Blockprüfungen mit D = 17 ergeben Rang 38 statt 39. Das ist ein negatives Ergebnis nur in dieser Klasse.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex, ChatGPT.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

@@ -1,0 +1,6 @@
+FIELD 4 ratio patterns {(True, True, True): [1, 1, 1], (True, False, False): [1, 2, 2], (False, True, False): [2, 1, 2], (False, False, True): [2, 2, 2], (False, False, False): [2, 3, 2]}
+SEED 2 2 images 72 D [(17, 18), (18, 630)] upper_U 37
+SEED 2 3 images 72 D [(17, 18), (18, 630)] upper_U 37
+SEED 3 2 images 72 D [(17, 18), (18, 630)] upper_U 37
+SEED 3 3 images 72 D [(17, 18), (18, 630)] upper_U 37
+TOTAL 4 [(17, 72), (18, 2520)] seconds 0.303

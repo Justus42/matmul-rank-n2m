@@ -1,0 +1,27 @@
+FIELD 7 ratio patterns {(True, True, True): [1, 1, 1], (True, False, False): [1, 2, 5], (False, True, False): [2, 1, 5], (False, False, True): [2, 2, 5], (False, False, False): [2, 3, 20]}
+SEED 2 2 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 2 3 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 2 4 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 2 5 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 2 6 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 3 2 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 3 3 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 3 4 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 3 5 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 3 6 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 4 2 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 4 3 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 4 4 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 4 5 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 4 6 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 5 2 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 5 3 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 5 4 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 5 5 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 5 6 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 6 2 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 6 3 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 6 4 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 6 5 images 288 D [(17, 144), (18, 10224)] upper_U 37
+SEED 6 6 images 288 D [(17, 144), (18, 10224)] upper_U 37
+TOTAL 7 [(17, 3600), (18, 255600)] seconds 3.003
