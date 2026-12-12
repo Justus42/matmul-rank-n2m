@@ -6620,3 +6620,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Batch `claude:msgbatch_01Cd3NVNaszuRD7Wr2NYuPLR` zum Auftrag `claude/auftrag-fable-jenseits-k.md`, freigegeben von Justus, Stand nach dem Merge von #1036.
 - Verbrauch: keine Subagenten, eine Bridge-Anfrage (der Fable-Batch). ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtundfünfzigster Teil: F108 über ℚ und in Charakteristik 3
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-f108-q-char3.md` mit den Zertifikaten `3x2x99-r486-q-f108.json`, `3x2x99-r486-gf9-f108.json` und `3x2x99-r486-f3t-f108.json`. Die SHA-256-Werte stimmen mit dem Bericht überein.
+- Mit eigenem Prüfer nachgerechnet: über ℚ (exakt mit Brüchen), über GF(9) und über F₃(t) je 1188 Paare und 352836 Brent-Gleichungen, 0 Fehler. Für F₃(t) gibt es den neuen Prüfer `begleitchat-pruefung-fpt.py` (F_p(t) für beliebiges p, exakte Polynomidentitäten nach Multiplikation mit dem kgV der Nenner). Er liefert den Nenner t²(t−1)(t+1)² wie im Bericht. Kontrollen: Die F₂(t)-Datei aus Teil 457 besteht auch hier mit Nenner t³(t+1)³, die F27-Datei `3x2x25-r123-f3t-f27.json` besteht mit Nenner t(t−1)(t+1), eine verfälschte F₃(t)-Datei fällt durch.
+- Daraus folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R ≤ 486 bei m = 99 über jedem Körper außer F₂ und GF(3); obere Steigung dort 54/11.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
