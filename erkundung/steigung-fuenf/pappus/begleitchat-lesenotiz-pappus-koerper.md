@@ -263,3 +263,27 @@ Alle drei angegebenen Relationen sind nicht null und liegen in W + K³⊗N. Ihre
 - Die Steigung ist damit höchstens 64/13 über jedem Körper ≠ F₂. G2 (m = 27, 133) folgt aus 64 + 69 und wird für die Obergrenze nicht mehr gebraucht.
 
 **offen** — F₂; m ≤ 12 (vgl. `begleitchat-lesenotiz-fable-dichte-bloecke.md` §2); Lean für m = 13.
+
+## 14. Nachtrag: ⟨3,2,18⟩ mit 89 Produkten über F₂ und die Familienschranke 5m − ⌊m/16⌋
+
+**übernommen (Quelle)** — `chatgpt-b89-universelle-schranke.md` und `3x2x18-r89-gf2.json` (SHA-256 `897a422d…`). Gelesen wurde main am Commit cfcbe1f. Der Lauf erfolgte in der App von Justus, ohne Bridge-Anfrage. Die Skripte (`keim10.py`, `glue.py`, `check_json.py`) und die negativen Flip-Läufe blieben im ZIP. Bau: eine asymmetrische Fano-Kopplung aus einem Neun-Term-Keim (aus M1) und einem neuen Zehn-Term-Keim über eine einzelne Eckzeile, ergänzt nach M7.
+
+**gerechnet (Programm, Begleitchat)** — eigener Prüfer `begleitchat-pruefung-json.py` mit p = 2, ohne ChatGPT-Code:
+
+```text
+3x2x18-r89-gf2.json   r 89, keine Nullterme, 216 Einheitenpaare, 0 Fehler; 200 Zufallsproben, 0 Fehler
+                      Typen 70 × (1,1), 19 × (2,2); Δ_A = Δ_B = 0; 5m − r = 1
+Kontrolle 79er, 84er  192 bzw. 204 Paare, 0 Fehler
+Mutationstest         ein w-Eintrag gekippt: 14 Paare und 52 von 200 Proben fehlerhaft
+```
+
+Zusätzlich habe ich die Familienschranke als Programm gegengerechnet: Aus den Bausteinen HK (5m für m ≥ 3) und 79, 84, 89 bei m = 16, 17, 18 ergibt die beste Summenzerlegung für jedes m von 3 bis 400 höchstens 5m − ⌊m/16⌋.
+
+**hergeleitet (Prosa)**, vorbehaltlich einer Prüfung nach Abschnitt 5:
+
+- R_K(⟨3,2,18⟩) ≤ 89 für jeden Körper der Charakteristik 2 (binäre Koeffizienten). Für die übrigen Körper folgt 89 schon aus der 13er-Schranke. Mit Claim A gilt also 88 ≤ R_K(⟨3,2,18⟩) ≤ 89 über jedem Körper.
+- **R_K(⟨3,2,m⟩) ≤ 5m − ⌊m/16⌋ für jeden Körper K und jedes m ≥ 3, ohne Ausnahme.** Für m = 3 bis 15 gilt HK, für m = 16, 17, 18 gelten 79, 84, 89. Ab m = 19 folgt die Schranke induktiv aus R(m) ≤ R(16) + R(m − 16), weil ⌊(m − 16)/16⌋ = ⌊m/16⌋ − 1 ist. Die Herleitung habe ich von Hand nachvollzogen.
+- An der Steigung ändert sich nichts: über F₂ bleibt 79/16, sonst 64/13 (bzw. 123/25 in Charakteristik 11, Lesenotiz Fable §19).
+- Für die Einreichung am 13.12. gilt das nur als Prosa-Folgerung, außer der 89er und die Schranke liegen bis dahin in Lean und sind abgeglichen.
+
+**offen** — Lean (Vorschlag von ChatGPT §6: binärer 89er nach dem Muster von `PappusBinary16`, dazu `upper_bound_floor16`).
