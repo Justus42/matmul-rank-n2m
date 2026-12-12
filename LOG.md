@@ -6542,3 +6542,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Codex arbeitet am Lean-Auftrag `auftrag-lean-pappus-f27.md`.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtundvierzigster Teil: binäre Suchen ohne Treffer
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-moonshot-b74.md` und `chatgpt-moonshot-b69.md`. Beide Suchen über F₂ blieben ohne Treffer. Mit eigenem Code nachgerechnet habe ich keine davon.
+  - B74 (Restriktion und Flips am binären 79er): Die beste Länge bei m = 15 ist 75, also keine Ersparnis gegenüber 5m. Der Bericht nennt zwei verschiedene 75er-Zertifikate; sie liegen nur im ZIP und sind nicht abgelegt.
+  - B69 (zwei Streichungen aus dem binären F1-Kern, dazu beliebige zweidimensionale rechte Quotienten): Laut Bericht ist diese feste Familie vollständig ausgeschlossen, mit dem kleinsten Q-Defekt eins. Die Zeugen A bis E zeigen zwei Defekttypen: identische Rahmen und eine echte Q-Abhängigkeit bei vollem Rang. Ein allgemeiner Ausschluss von 69 über F₂ folgt nicht.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
