@@ -6117,3 +6117,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/begleitchat-uebergabe.md`: neuer Abschnitt „Neuester Stand (12.12.2026)“ mit der Mathematik der letzten Läufe, dem Pappus-Fund und den offenen Aufträgen. Der alte Abschnitt bleibt als „Stand vom 10.12.2026“ erhalten.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierter Teil: Lesenotiz zum Pappus-Bau über weiteren Körpern
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Codex (PR #974): Der Pappus-Bau gelingt über GF(5), GF(7), GF(9), GF(101) und ℚ mit m = 15 und r = 74. Die rationalen Koeffizienten haben nur die Nenner 1, 2, 4, 8. In seiner Klasse fand Codex keinen Treffer für m = 9 bis 14.
+- Neu unter `erkundung/steigung-fuenf/pappus/`:
+  - `begleitchat-pruefung-q.py`: eigener exakter Prüfer über ℚ;
+  - `begleitchat-lesenotiz-pappus-koerper.md`: Nachrechnung des ℚ-Zertifikats (alle Matrixeinheitenpaare, keine Fehler, Δ_A = Δ_B = 0) und Folgerungen. Mit Claim A folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R(⟨3,2,15⟩) = 74 über jedem Körper der Charakteristik ≠ 2.
+- `auftrag-lean-pappus-rang.md`: neues Ziel 4 (Charakteristik ≠ 2 aus dem ℚ-Zertifikat).
+- `erkundung/begleitchat-uebergabe.md`: Nachtrag im Abschnitt „Neuester Stand“.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

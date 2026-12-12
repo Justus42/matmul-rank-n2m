@@ -25,7 +25,13 @@ Der Codex-Auftrag `pappus/auftrag-codex-pappus-koerper.md`, Aufgabe 1, ist gemer
 
      `tensorRank (ZMod 3) 3 2 15 = 74` und `tensorRank (ZMod 3) 3 2 16 = 79`.
 2. **Erwünscht:** Übertragung auf jeden Körper K mit `CharP K 3`, über `ZMod.castHom` (Algorithmus entlang eines Ringhomomorphismus transportieren). Dann gilt `tensorRank K 3 2 15 = 74` und `tensorRank K 3 2 16 = 79` für alle solchen K.
-3. **Optional:** Dasselbe für Körper der Charakteristik 2 mit einem ω, ω² + ω + 1 = 0, aus den GF(4)-Dateien. Ein Weg: ein konkretes Modell von F₄ mit entscheidbarer Gleichheit und ein Ringhomomorphismus nach K.
+3. **Optional (nach Ziel 4):** Dasselbe für Körper der Charakteristik 2 mit einem ω, ω² + ω + 1 = 0, aus den GF(4)-Dateien. Ein Weg: ein konkretes Modell von F₄ mit entscheidbarer Gleichheit und ein Ringhomomorphismus nach K.
+
+4. **Neu (12.12.2026, nach PR #974):** Charakteristik ≠ 2 aus `3x2x15-r74-q.json`. Die Nenner sind nur 1, 2, 4, 8.
+   - Vorschlag: Jeden Term mit Zweierpotenzen so umskalieren, dass u_t, v_t, w_t ganzzahlig sind. Mit dem Hauptnenner 2^E wird die Identität zu einer ganzzahligen Identität Σ_t 2^{E−e_t}·u_t⊗v_t⊗w_t = 2^E·T. Diese lässt sich über ℤ (oder `ZMod N` mit großem ungeradem N plus Schranke) ohne `native_decide` prüfen.
+   - Dann über `Int.castRingHom` in jeden Körper K mit `(2 : K) ≠ 0` übertragen und durch 2^E teilen.
+   - Ziel: `tensorRank K 3 2 15 = 74` für jeden Körper K mit `ringChar K ≠ 2`, mit `yang_plus_one_from_twelve`.
+   - Reihenfolge: nach Ziel 1, vor Ziel 3.
 
 **Hinweis zur Rechnung:** Die Identität besteht aus 3·2·2·m·3·m Koeffizienten (8.100 bzw. 9.216), jeder eine Summe über r Terme. Ist `decide` zu langsam, prüfe die Identität auf Matrixeinheitenpaaren als Liste von `Fin 3`-Werten mit einem eigenen entscheidbaren Prädikat und beweise einmal allgemein, dass dieses Prädikat die Korrektheit liefert.
 

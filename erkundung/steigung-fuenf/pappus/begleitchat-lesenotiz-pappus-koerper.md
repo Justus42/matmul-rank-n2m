@@ -1,0 +1,38 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz: Pappus-Bau über weiteren Körpern und über ℚ (Codex, PR #974)
+
+Begleitchat (Claude Opus 5.5), 12.12.2026. Keine Prüfung nach Abschnitt 5 des Protokolls.
+
+## 1. Nachrechnung des ℚ-Zertifikats
+
+**gerechnet (Programm)** — Eigener Prüfer `begleitchat-pruefung-q.py` (Bruchrechnung mit `fractions`, ohne Codex-Code). Er liest das Verfahren wörtlich als Z[k][l] = Σ_t w_t[k][l]·⟨u_t, X⟩·⟨v_t, Y⟩ und prüft Z = XY auf allen Paaren von Matrixeinheiten. Das ist die volle bilineare Identität, also alle 8.100 Brent-Gleichungen.
+
+```text
+$ python3 begleitchat-pruefung-q.py 3x2x15-r74-q.json
+sha256 9881d13ec2804c64 m 15 r 74 ring Q
+unit-pair checks 180 failed 0 types [((1, 1), 58), ((2, 2), 16)] Delta_A 0 Delta_B 0 denominators [1, 2, 4, 8]
+```
+
+Die Dateien für GF(5), GF(7), GF(9) und GF(101) habe ich nicht eigens nachgerechnet. Sie folgen aus dem ℚ-Verfahren (siehe §2), soweit sie dessen Reduktion sind.
+
+## 2. Folgerungen
+
+**hergeleitet (Prosa)**
+
+- Alle Koeffizienten liegen in ℤ[1/2]. Die Identität gilt daher in jedem kommutativen Ring, in dem 2 invertierbar ist, also über **jedem Körper der Charakteristik ≠ 2**. Man setzt dazu den Ringhomomorphismus ℤ[1/2] → K ein.
+- Mit Claim A (`ergebnisse/schranken-32m.md`, Status geprüft, 24m + 7 ≤ 5·R_K für jeden Körper, m ≥ 12) folgt, vorbehaltlich einer Prüfung nach Abschnitt 5:
+  - **R_K(⟨3,2,15⟩) = 74 für jeden Körper K der Charakteristik ≠ 2**;
+  - ebenso für jeden Körper der Charakteristik 2, der F₄ enthält.
+- Offen bleiben bei m = 15 nur Körper der Charakteristik 2 ohne F₄, darunter F₂ selbst. Dort gilt Hopcroft–Kerr 1971.
+- Durch direkte Summen ist lim sup R/m ≤ 74/15 ≈ 4,9333 in all diesen Körpern, auch in ℚ, ℝ und ℂ. **Die Steigung 5 gilt damit in Charakteristik 0 nicht.** Die obere Schranke 5m aus Hopcroft–Kerr ist für ⟨3,2,m⟩ dort nicht der Rang.
+- m = 16 mit r = 79 ist nur über GF(3) und GF(4) belegt. Über ℚ folgt R(⟨3,2,16⟩) ≤ 79 nicht aus m = 15 (74 + R(⟨3,2,1⟩) = 80).
+
+## 3. Offen
+
+**offen**
+
+- Kleinste Breite: In Codex' Klasse gibt es keinen Treffer für m = 9 bis 14 (bei m = 9 über GF(4)). Das schließt kürzere Verfahren außerhalb der Klasse nicht aus.
+- m = 16 über ℚ.
+- Neuheit: Ein Verfahren für ⟨3,2,m⟩ mit weniger als 5m Produkten über ℚ wäre, falls unbekannt, ein Ergebnis von Gewicht. Vor jeder Außenwirkung ist eine Literaturprüfung nötig.
+- Lean: Ziel 4 im Lean-Auftrag (Charakteristik ≠ 2).
