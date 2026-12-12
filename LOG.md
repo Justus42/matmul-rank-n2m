@@ -6071,3 +6071,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neuer Auftrag `auftrag-codex-epsilon.md`: C5, C1 und C7 aus Fable §7.
 - Verbrauch: keine Subagenten; eine Fremdmodell-Anfrage über die Bridge (Fable-Batch, nach Freigabe, rund 2,70 $).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertster Teil: Lesenotiz zum ε-Kalkül und Zwischenbilanz Mauer 1
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Lesenotiz `erkundung/steigung-fuenf/pruefung-codex-epsilon.md` zum Codex-Bericht in PR #968, mit Skript `begleitchat-q-treffer.py`.
+  - Das Fächerverfahren (27 Terme) besteht die Brent-Prüfung.
+  - Gegenbeispiele zu (Q) über F₃ und F₄ (Pappus), alle mit σ ≥ ε, also ohne Überschuss.
+  - Über F₂ kein Fund.
+  - Zwischenbilanz: Der Weg über Schnittgraph und Redundanz ist ausgereizt, ε > σ ist äquivalent zur Ausgangsfrage.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
