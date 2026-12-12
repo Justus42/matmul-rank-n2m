@@ -6154,6 +6154,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine neue Fremdmodell-Anfrage über die Bridge; Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
 
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebter Teil: symbolisches Verfahren über F₂(t), Literaturprüfung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Codex (PR #982): Beide Varianten liegen symbolisch über F₂[t, 1/(t(t+1))] vor. Der Begleitchat hat sie mit dem eigenen Prüfer `begleitchat-pruefung-f2t.py` als Identitäten in F₂[t] nachgerechnet (8.100 bzw. 9.216, keine Fehler; eine Gegenprobe mit verändertem Eintrag wird erkannt). Mit §2 der Lesenotiz und Claim A folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, dass die Ränge 74 und 79 über jedem Körper außer F₂ gelten.
+- `pappus/chatgpt-literaturpruefung-unter-5m.md`: ChatGPT-Literaturbericht, unverändert. Unter 15 Quellen fand er kein Verfahren mit weniger als 5m Produkten; Sedoglavic' Tabelle führt ⟨2,3,15⟩ bei 75. Korrektur: Hopcroft–Kerr 1971 belegen 5m für 3×2×m über F₂ nicht allgemein. Lesenotiz §6.
+- Gemini liest die Literatur parallel gegen; der Bericht steht aus. Der Fable-Batch (Fortsetzung `claude:msgbatch_013ZWdcRNJgyDQVRcxCuCLjQ`) steht aus.
+- Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fortsetzung des Fable-Batchs); Codex, ChatGPT, Gemini.
 ## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertachter Teil: Fable zum Pappus-Mechanismus
 
 Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.

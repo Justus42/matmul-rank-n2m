@@ -24,7 +24,7 @@ Die Dateien für GF(5), GF(7), GF(9) und GF(101) habe ich nicht eigens nachgerec
 - Mit Claim A (`ergebnisse/schranken-32m.md`, Status geprüft, 24m + 7 ≤ 5·R_K für jeden Körper, m ≥ 12) folgt, vorbehaltlich einer Prüfung nach Abschnitt 5:
   - **R_K(⟨3,2,15⟩) = 74 für jeden Körper K der Charakteristik ≠ 2**;
   - ebenso für jeden Körper der Charakteristik 2, der F₄ enthält.
-- Offen bleiben bei m = 15 nur Körper der Charakteristik 2 ohne F₄, darunter F₂ selbst. Dort gilt Hopcroft–Kerr 1971.
+- Offen bleiben bei m = 15 nur Körper der Charakteristik 2 ohne F₄, darunter F₂ selbst. Dort gilt Hopcroft–Kerr 1971 (korrigiert in §6: so nicht belegt).
 - Durch direkte Summen ist lim sup R/m ≤ 74/15 ≈ 4,9333 in all diesen Körpern, auch in ℚ, ℝ und ℂ. **Die Steigung 5 gilt damit in Charakteristik 0 nicht.** Die obere Schranke 5m aus Hopcroft–Kerr ist für ⟨3,2,m⟩ dort nicht der Rang.
 - m = 16 mit r = 79 ist nur über GF(3) und GF(4) belegt. Über ℚ folgt R(⟨3,2,16⟩) ≤ 79 nicht aus m = 15 (74 + R(⟨3,2,1⟩) = 80).
 
@@ -70,3 +70,30 @@ unit-pair checks 192 failed 0 types [((1, 1), 62), ((2, 2), 17)] Delta_A 0 Delta
 - F_{2^p} für Primzahlen p ≥ 7 sowie transzendente Körper wie F₂(t).
 - Naheliegende Vermutung (vermutet, nicht belegt): Der Bau gelingt über jedem Körper außer F₂. Der Weg dahin wäre ein symbolisches Verfahren über F₂[t, 1/f(t)] mit einem expliziten Ausnahmepolynom f.
 - Über F₂ scheitert schon die Einbettung: Die projektive Ebene über F₂ hat 7 Punkte, der Bau braucht 9 (Codex).
+
+## 6. Nachtrag: symbolisches Verfahren über F₂(t) (Codex, PR #982) und Literaturprüfung
+
+**gerechnet (Programm)** — Eigener Prüfer `begleitchat-pruefung-f2t.py`, ohne Codex-Code. Polynome über F₂ sind als Bitfolgen dargestellt. Jeder Nenner wird in t^a (t+1)^b zerlegt; hätte er einen anderen Faktor, bräche die Prüfung ab. Danach geht alles auf den Hauptnenner, und Z = XY wird auf allen Matrixeinheitenpaaren als Identität in F₂[t] geprüft, ohne Einsetzen.
+
+```text
+3x2x15-r74-f2t.json  sha256 6c68b7a8bb938271 m 15 r 74 common denominator t^3 (t+1)^2 identities 8100 failed 0
+3x2x16-r79-f2t.json  sha256 830649916b08c837 m 16 r 79 common denominator t^3 (t+1)^2 identities 9216 failed 0
+Gegenprobe: ein Eintrag w verändert -> identities 8100 failed 8
+```
+
+**hergeleitet (Prosa)**
+
+- Alle Koeffizienten liegen in F₂[t, 1/(t(t+1))]. Für jeden Körper K der Charakteristik 2 und jedes a ∈ K \ {0, 1} gibt t ↦ a einen Ringhomomorphismus, und die Identität gilt über K. Ein solches a gibt es genau dann, wenn K ≠ F₂.
+- Zusammen mit §2 und Claim A folgt, vorbehaltlich einer Prüfung nach Abschnitt 5: **R_K(⟨3,2,15⟩) = 74 und R_K(⟨3,2,16⟩) = 79 für jeden Körper K ≠ F₂.** Durch direkte Summen ist lim sup R/m ≤ 74/15 für jeden Körper außer F₂.
+
+**übernommen (Quelle)** — ChatGPT-Literaturbericht `chatgpt-literaturpruefung-unter-5m.md`, mit eigenen Angaben zum Lesestand:
+
+- Unter 15 Quellen fand der Bericht kein Verfahren mit weniger als 5m Produkten für ⟨3,2,m⟩.
+- In der Tabelle von Sedoglavic (fmm.univ-lille.fr) steht ⟨2,3,15⟩ bei 75, und bis m = 32 durchgehend bei 5m. Die Tabelle 3 von AlphaEvolve gibt 5m für m = 3 bis 10.
+- **Korrektur:** Hopcroft–Kerr 1971 beweisen die Optimalität ihrer Zahl laut Abstract nur für p = 1, 2 bei beliebigem n und für p = n = 3. Für 3×2×m über F₂ ist sie nicht allgemein bewiesen. Für F₂ nennt der Bericht nur JáJá–Takche 1985 mit etwa 105m/23 (indirekt gelesen). Die Aussage „über F₂ gilt Hopcroft–Kerr“ in §2, in `begleitchat-gegenpruefung-pappus.md` und in der Übergabe ist damit so nicht belegt.
+
+**offen**
+
+- F₂: Die Steigung liegt zwischen der charakteristikfreien Untergrenze und 5. Pappus scheitert dort an der Einbettung (7 statt 9 Punkte), eine Untergrenze 5m ist aber nicht bekannt.
+- Die Literaturprüfung muss ein zweites Modell gegenlesen (Gemini-Bericht läuft), vor allem die Tabelle von Sedoglavic und den Abstract von Hopcroft–Kerr.
+- Kleinste Breite: Claim A lässt für m = 12, 13, 14 noch 5m − 1 zu ((24m + 7)/5 ergibt 59, 64, 69).
