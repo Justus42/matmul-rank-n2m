@@ -6487,3 +6487,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Einschätzung des Begleitchats: Den geradenübergreifenden Defekt aus Teil vierhundertneununddreißig erfasst schon die komprimierte Inzidenzmatrix in `chatgpt-gks27-hyperplane.md` §4.1. Ein Auftrag zu Anhang A hat deshalb keinen Vorrang.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; ChatGPT in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinundvierzigster Teil: Fable zu ℓ ≥ 14
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/claude/fable-schranke-14.md` (Fortsetzung `claude:msgbatch_015HLg1sb6QhtXVZ7ezjtAcq`, von Justus freigegeben, etwa 1,11 US-$) und der neue Prüfer `begleitchat-pruefung-abstand.py`.
+- Fable: Satz K (Gewichtscode jedes Blocks in 𝔐 hat Minimalabstand ≥ 8) und Satz L (bei e = 2 in 𝔐 kein Block mit ℓ ≤ 13), beide von Hand, nicht gegengelesen. Satz K hat der Begleitchat an acht Kernen geprüft; alle Daten passen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §14.
+- Verbrauch: keine Subagenten; eine Bridge-Anfrage (Fable-Fortsetzung, Batch).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
