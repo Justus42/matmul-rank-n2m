@@ -6083,3 +6083,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Zwischenbilanz: Der Weg über Schnittgraph und Redundanz ist ausgereizt, ε > σ ist äquivalent zur Ausgangsfrage.
 - Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; Codex.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhunderterster Teil: Aufträge Lean-Paket L und Schlupfsuche
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- Neuer Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-l.md`: Lean-Paket L, Wegdatei Nr. 25–28, Doppel-Ausnahme-Geometrie, auf A bis K aufbauend.
+- Neuer Auftrag `erkundung/steigung-fuenf/auftrag-codex-schlupfsuche.md`: Suche nach ergänzbaren Drei-Punkte-Kernen mit ε > σ über F₃ und F₄ (Anbau an die Pappus-Treffer, Stapeln, freie Suche).
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `ergebnisse/` und `lit/`, README.
