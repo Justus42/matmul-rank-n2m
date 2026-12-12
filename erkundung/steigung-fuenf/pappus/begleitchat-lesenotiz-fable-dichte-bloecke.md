@@ -478,3 +478,50 @@ Das F₃(t)-Zertifikat habe ich nicht selbst nachgerechnet. Es ist für die Abde
 - Fable-Batch `claude:msgbatch_013krYeWAYQwmMt2P6eGzqab` (Umleitungsblöcke): endete ohne Text, 128 000 Tokens nur Denken, etwa 2,85 US-$. Die Fortsetzung wartet auf die Freigabe.
 
 **offen** — Abgleich mit den drei formatnahen Quellen vor der Einreichung; Lean für ℤ[1/6], F₂(t) und GF(3); die Familienschranke mit ⌊2m/25⌋ in Lean; die Fable-Fortsetzung.
+
+## 22. Nachtrag: Fable zu Umleitungsblöcken – F40 und F108 tragen rechnerisch
+
+**übernommen (Quelle)** — `claude/fable-umleitung.md`, Fortsetzung `claude:msgbatch_013jPXZ4KHWSqKBvXDUbu8Ee` (Kosten zusammen etwa 3,89 US-$: 2,85 für den Lauf ohne Text, 1,04 für die Fortsetzung). Inhalt, von Hand hergeleitet:
+
+- **Satz R′:** Satz R für Punkte mit beliebig vielen Geraden.
+- **Kriterium T** für s = 0 auf dem Netz.
+- **Koordinatenmodell 𝔎 mit „Atomen“:** Jede Koordinatenrichtung des Gewichtsraums ist ein Baustein. Bilanz und s = 0 entkoppeln je Atom. Ein Abschneidelemma sagt: |Cov_v| ≤ 5 ⇒ s_v = 0.
+- **Atomtypen:** Punktatom S (Kosten 7), Dreiecksatom T (6) und weitere.
+- **Zerlegungen:** Der 64er ist S + S, F27 ist T + 3S.
+- **Neue Baupläne:** F40 = 2T + 4S (e = 6, ℓ = 40) und F108 = alle 18 Dreiecksatome mit Flip-Paarung (e = 18, ℓ = 108).
+- **Spannregel:** schließt nach Fable die Additivitätslücke der Verlustregel.
+- **Grenze ℓ ≥ 6e** im Modell 𝔎 mit einfachen Umleitungen; F108 erreicht sie.
+- **Offen:** (4, 26), doppelte Umleitungen, alles außerhalb von 𝔎.
+
+**gerechnet (Programm, Begleitchat)** — F40 nach Fables Tabelle (§4) und F108 nach der Flip-Regel (§5) mit eigenem Code gebaut (`begleitchat-f40-f108-bau.py`) über GF(11), auf dem Netz von F27:
+
+- Die Zusatzpunkte b″ = (0,1,5) und c″ = (1,10,4) stimmen mit Fables Handrechnung überein.
+- Alle Tripel sind kollinear. In keiner Parallelklasse gehen die drei Geraden durch einen Punkt.
+
+```text
+Kern      ℓ    e   D    σ_f  B1    rank N  m   dim W  dim U  x   Abstand  Stabilisator
+F40       40   6   49   0    alle  43      37  71     111    0   8        1
+F108      108  18  135  0    alle  117     99  189    297    0   –        1
+```
+
+Den Abstand von F108 habe ich nicht gerechnet: Bei e = 18 lassen sich die Hyperebenen über GF(11) nicht aufzählen. Die Kerne liegen als `begleitchat-f40-kern-gf11.json` und `begleitchat-f108-kern-gf11.json` vor.
+
+Korrektur an `begleitchat-pruefung-b1.py`: Der Prüfer las bisher fest vier Gewichtszeilen. Jetzt liest er alle; die F27-Werte bleiben unverändert.
+
+**hergeleitet (Prosa)**, vorbehaltlich Zertifikat und Prüfung nach Abschnitt 5:
+
+- **F40** ergäbe ⟨3,2,37⟩ mit 182 = 5 · 37 − 3 Produkten in Charakteristik 11. Steigung 182/37 ≈ 4,9189, unter 123/25.
+- **F108** ergäbe ⟨3,2,99⟩ mit 486 = 5 · 99 − 9 Produkten. Steigung **54/11 ≈ 4,9091**.
+- Die Lücke zur Untergrenze 1626/335 ≈ 4,8537 (Charakteristik ≠ 2) würde damit von etwa 0,069 auf etwa 0,055 schrumpfen.
+- Beides sind bisher nur Kerne. Ein Verfahren liegt erst mit einem Zertifikat vor.
+- Fables Theorie (R′, T, Atome, Spannregel, ℓ ≥ 6e in 𝔎) ist nicht gegengelesen.
+
+**übernommen (Quelle)** — außerdem abgelegt:
+
+- **`chatgpt-familienschranke-25.md`:** Beweis von R ≤ 5m − ⌊2m/25⌋ für |K| ≥ 3 aus HK, den Blöcken 13 bis 16 und dem 25er. Starke Induktion mit Schritt 25, Basisfälle 3 bis 27, dazu eine Lean-Skizze. Der Beweis ist nicht nachgerechnet; meine frühere Rechnung per Programm bis m = 600 stimmt mit ihm überein.
+- **`chatgpt-abgleich-formatnahe-quellen.md`:**
+  - **Eriksson (AIRR, 10.12.2026)** baut ausdrücklich auf unserem Repo auf: Er nennt Commit f7252d9a, MovingFrameState und `SlopeQuadraticBound.lean`. Er übernimmt 63/13 und Claim A und meldet eigene Paritätssprünge, etwa r ≥ 126t + 64 bei m = 13(2t + 1), sowie die Untergrenzen 223/46 bzw. bedingt 606/125, beide schwächer als 1626/335. Unter 5m konstruiert er nichts.
+  - **Yang und Tsyganov u. a.** zeigen Steigung 24/5, also früher und schwächer.
+  - **MMC** listet für m = 9 bis 32 nur 5m. Seine kleineren Werte gehören zum kommutativen Modell und sind keine Tensorzerlegungen. Im Eintrag muss es deshalb ausdrücklich „bilinear“ heißen.
+
+**offen** — Zertifikate für F40 und F108; Lifts; Gegenlesung von Fables §1 bis §6 durch ein Nicht-Claude-Modell; Test T-3, also (4, 26) im Atommodell; Volltext Eriksson.

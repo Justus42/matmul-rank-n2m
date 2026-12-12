@@ -5,7 +5,7 @@ Usage: python3 -I begleitchat-pruefung-b1.py KERN.json
 """
 import json, sys
 d = json.load(open(sys.argv[1])); p = d['p']; L = d['ell']; A = d['weights']
-cols = [[A[i][t] for i in range(4)] for t in range(L)]
+cols = [[A[i][t] for i in range(len(A))] for t in range(L)]
 def rank(rows):
     m = [list(r) for r in rows]; r = 0; n = len(m[0]) if m else 0
     for c in range(n):
