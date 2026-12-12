@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Übergabe des Begleitchats außerhalb der Stufen (Stand 10.12.2026, 18:15 Uhr; älterer Teil vom 09.12.2026)
+# Übergabe des Begleitchats außerhalb der Stufen (Stand 12.12.2026, 10 Uhr; ältere Teile vom 10. und 09.12.2026)
 
 Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. Sie fasst Rolle, Regeln, Stand und offene Punkte zusammen. Maßgeblich bleiben `PROTOKOLL.md`, `CLAUDE.md` und `LOG.md`.
 
@@ -19,7 +19,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Die erste Zeile jeder Datei lautet „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil. Auch tiefgestellte Ziffern zählen (also nicht „A₉“ im Titel).
-- `LOG.md` wird nur ergänzt. Der nächste Teil ist der **dreihundertfünfundfünfzigste**.
+- `LOG.md` wird nur ergänzt. Der nächste Teil steht im Abschnitt „Neuester Stand“.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
@@ -49,7 +49,81 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - **Weitere Modelle über die Bridge:** `openai/gpt-6.2-sol` (ein Viertel des Astra-Preises), Kimi, DeepSeek. Astra-Läufe kosteten zuletzt rund 0,50 US-$.
 - **Gemini-App:** Prompts kurz halten, sonst bricht die Antwort ab; Formeln als Text verlangen. Die Begleitdatei anhängen.
 
-## Neuester Stand (10.12.2026, 23:30 Uhr) – zuerst lesen
+## Neuester Stand (12.12.2026, 10 Uhr) – zuerst lesen
+
+### Kurz
+
+**Durchbruch, ungeprüft nach Abschnitt 5.** Über GF(3) und GF(4) gibt es Verfahren für ⟨3,2,15⟩ mit **74** und für ⟨3,2,16⟩ mit **79** Produkten, also eins unter Hopcroft–Kerr (5m).
+
+- Gefunden haben das unabhängig voneinander Codex (PR #971) und ChatGPT (Übergabe). Der Begleitchat hat beide Funde mit eigenen Prüfern nachgerechnet (PR #972): volle Identität auf allen Matrixeinheitenpaaren, Δ_A = Δ_B = 0.
+- Mit Claim A (`ergebnisse/schranken-32m.md`, Status geprüft, Lean `MatMulRank.yang_plus_one_from_twelve`: 24m + 7 ≤ 5·R_K für jeden Körper, m ≥ 12) folgen die **exakten Ränge** R(⟨3,2,15⟩) = 74 und R(⟨3,2,16⟩) = 79. Sie gelten in Charakteristik 3 und über jedem Körper, der F₄ enthält.
+- Die Steigung ist dort höchstens 74/15 ≈ 4,933, durch direkte Summen entlang m.
+- **Das alte Ziel „Steigung 5 in allen Körpern“ ist falsch.**
+- Offen sind Charakteristik 0, GF(2) und andere Primzahlen. Über GF(2) gilt Hopcroft–Kerr 1971, und Pappus lässt sich dort nicht einbetten.
+- Nicht berührt sind die charakteristikfreien Untergrenzen 63/13 (Lean, geprüft) und 354/73 (Lean in der Erkundung, `paket-354-73`), sowie der konditionale Starrheitssatz A₉ (m = 9, Charakteristik 2). Seine Verallgemeinerung auf alle m in Charakteristik 2 ist aber über F₄ ausgeschlossen.
+- Alle Dateien liegen in `erkundung/steigung-fuenf/pappus/`. Keine Außenwirkung, Neuheitsprüfung offen, Einreichungen entscheidet Justus.
+
+### Mathematik der letzten Läufe (11.–12.12.)
+
+Bezeichnungen:
+
+- Ein Verfahren für ⟨3,2,m⟩ hat Terme (A_t, B_t, C_t) mit A_t ∈ K^{3×2} und B_t ∈ K^{2×m}.
+- n_ij zählt die Terme mit rk A_t = i und rk B_t = j.
+- Split-Bilanz: r + ℓ_A = 6m + Δ_A mit ℓ_A = n₂₁ + n₂₂, ebenso für B.
+- **Exakter Split** heißt Δ_A = Δ_B = 0. Dann ist n₁₂ = n₂₁ = 0, und HK ⇔ ℓ := n₂₂ ≤ m.
+- Ω sind die (2,2)-Terme, Y die (1,1)-Terme.
+
+Die Kette:
+
+1. **Moonshots M1–M3** (`forschungsstrategie-steigung-5.md`, `chatgpt-moonshot-hasse-paarraum.md`, `chatgpt-m2-kreuzraum.md`, `claude/fable-m3-stoerung.md`): keine neue Steigung.
+   - Das N0+/Hasse-LP steht bei 354/73, bei erzwungenem Δ_A = 0 bei 44/9 („Mauer 1“).
+   - Eine Kappe |Ω| ≤ m + c·Δ_A bräuchte für 4,9 genau c < 21/20 (gerechnet, `begleitchat-lp-kappe-c.py`).
+2. **Echte Verfahren mit Δ > 0** (`claudecode-reale-verfahren.md`): ⟨3,2,3⟩, r = 15, Δ_A = Δ_B = 1 (W1–W3). Daran ist a ≥ 2, also ist der Kronecker-Umweg tot.
+   - AlphaEvolve ⟨4,2,5⟩, r = 32, hat Δ = 0. Ein Argument gegen Mauer 1 braucht deshalb eine Zutat, die nur für n = 3 gilt.
+3. **sl₂-Netz** D_M (M ∈ sl₂), mit D_M·E = tr(M)·I (`chatgpt-sl2-netz.md`):
+   - exakte Sekantenformel (SN) im exakten Split;
+   - lineare Netzbedingungen allein bleiben bei 44/9;
+   - Literatur ohne Vorarbeit (`literatur/gemini-deep-research-sl2-netz.pdf`).
+4. **Fable, Faserschranke** (`claude/fable-n3-zutat.md`):
+   - (F) |Ω_y| + dim X^y ≤ n, mit X = ∩_{ω∈Ω} ker c_ω und den Blockgleichungen B_tC_uA_t = δ_tu·I.
+   - Für n = 3 folgt (Z3): durch einen Punkt höchstens zwei Zeilenräume, mit geteiltem linken Faktor.
+   - Satz T: unter Hypothese (U) ist ℓ ≤ m.
+   - Am AlphaEvolve-Verfahren gilt (U), gebrochen ist nur die Blockfüllung, die n = 3 braucht.
+5. **Codex, Schnittgraph** (`codex-schnittgraph.md`): (U) wird nur durch **Fächer** verletzt, also drei Terme mit gemeinsamem linken Punkt.
+6. **Fable, ε-Kalkül** (`claude/fable-faecher.md`):
+   - ε = ℓ + dim R_Ω − dim W₀ und σ = 3·dim R_Ω − dim W₀ − ℓ ≥ 0.
+   - Daraus ℓ = m′ + (ε − σ)/2 mit m′ = dim R_Ω.
+   - Überschuss nur aus total redundanten Teilkernen (Satz T′).
+   - **Drei-Punkte-Lemma D:** Liegen alle inneren A-Punkte in {e₁, e₂, e₁ + e₂}, so ist ein Kern genau dann zu einem Verfahren mit Δ_A = Δ_B = 0 ergänzbar, wenn P₁ ⊕ P₂ ⊕ P₃ ⊕ Q direkt ist.
+     - Normalform A = [g h], B = [ρ; σ].
+     - P₁ = span g⊗σ, P₂ = span h⊗ρ, P₃ = span (g+h)⊗(ρ−σ), Q = span g⊗ρ.
+     - Identität A M B = tr(M)·q + (M₀₁ − M₁₁)·w₁ + (M₁₀ + M₁₁)·w₂ − M₁₁·w₃.
+   - Fächer kosten keinen B-Defekt: Ein Fächerverfahren mit 27 Termen für ⟨3,2,5⟩ hat Δ = 0.
+7. **Codex C7** (`codex-epsilon.md`): total redundante Pappus-Kerne über GF(3) und GF(4) mit ε = 1, σ ∈ {1, 3}, ohne Überschuss.
+8. **Durchbruch:** Zwei Pappus-Kerne (ℓ = m′ = 8, ε = σ = 1) werden gekoppelt. Das ergibt ε = 2, σ = 0, also ℓ = m′ + 1.
+   - Variante `compact`: Zeilenidentifikation, ℓ = 16, m = 15, r = 74.
+   - Variante `linked`: Verbindungsterm, ℓ = 17, m = 16, r = 79.
+
+### Laufende und bereite Aufträge
+
+- **Codex**, `pappus/auftrag-codex-pappus-koerper.md`:
+  - die vier Verfahren als JSON festhalten;
+  - andere Körper, vor allem Charakteristik 0;
+  - kleinste Breite m = 9–14. Ein Treffer bei m = 9 über GF(4) mit r < 45 widerspräche A₉.
+- **Lean**, `pappus/auftrag-lean-pappus-rang.md`: `tensorRank (ZMod 3) 3 2 15 = 74` und `… 16 = 79`, danach Charakteristik 3 allgemein und optional F₄. Erst nach dem Festhalten durch Codex.
+- **Fable**, `pappus/auftrag-fable-pappus-mechanismus.md`: welche Eigenschaft spart das Produkt, und gibt es sie über GF(2) und in Charakteristik 0. Erst nach dem Codex-Bericht, Bridge-Batch nur mit Freigabe. Die Frage stammt von Dot; Astra wäre die Alternative.
+- **Lean-Kette A₉:** Pakete A–K gemergt (Nr. 1–24 ohne 13–14). Auftrag L liegt bereit (`char2-allgemein/claude/auftrag-claude-code-a9-paket-l.md`, Nr. 25–28). Danach M (29–30), N (31, Bézout offen) und O (Abschluss NoCaseA). Die nächste geplante Einreichung war m = 9, Entscheidung bei Justus.
+- **Ebenfalls offen:** Neuheits- und Literaturprüfung zu Verfahren mit weniger als 5m Produkten (nichts nach außen vorher); Lesenotiz zu Paket L, sobald es da ist.
+
+### Arbeitsweise (seit 11.12.)
+
+- Rechnungen und Suchen gehen an **Codex**, Startprompt: „Lies zuerst CLAUDE.md, seine Regeln gelten auch für dich …“. Ideen und Beweise an **Fable** über die Bridge: `ask_claude`, `claude-fable-5-2`, `batch: true`, `effort: high`, `max_output_tokens` 128000, `ref` = volle Commit-ID von `main` nach dem Merge der Eingabedateien. Abholen mit `batch_job`, `save_to` in einem Ordner `claude`.
+- Ein Fable-Lauf kostet etwa 2 bis 2,70 US-$ und läuft 10 bis 20 Minuten. Freigabe je Anfrage durch Justus.
+- Der Begleitchat rechnet jeden Befund selbst nach, mit eigenen kleinen Skripten (`begleitchat-*.py`).
+- Codex' Lader und Prüfer sind in `codex-*.py` wiederverwendbar. Die Verfahren aus `codex-schlupfsuche.py --dump` entstehen bei jedem Lauf neu.
+- Der nächste LOG-Teil ist der **vierhundertvierte**.
+
+## Stand vom 10.12.2026, 23:30 Uhr (älter)
 
 - **Kostenlage:** Claude-Wochenkapazität fast aufgebraucht, sparsam arbeiten. Hauptarbeit macht ChatGPT (ein Ziel je Auftrag, wenige Teilfragen, Abbruchregel). Enge Gegenlesungen über Gemini Neon in der App (ein, zwei Punkte). Fable-Batches über die Bridge (Denkstufe high, je Anfrage Freigabe von Justus); Console-Guthaben rund 130 US-$, verfällt in den nächsten Wochen. Astra über OpenRouter nur, wenn es hakt. Claude Code eher Sonnet oder Opus mit mittlerem Aufwand.
 - **A₉, Kette:** Wegdatei `claude/chatgpt-a9-wegdatei-rho3-v2.md`, Lean-Inventur `claude/chatgpt-lean-inventur.md`, Brücke `claude/chatgpt-a9-lean-bruecke.md` (je mit Lesenotiz). Lean führt bis zum Profil A₉; Ziel in Lean-Form ist NoCaseA (`rank_3_2_9_of_noCaseA`, nur im Erkundungsbereich). Die Brücke leitet den geometrischen Rahmen und die kubische Unisolvenz aus Lean-Satzköpfen her; die Defektgleichung ist eine lineare Identität für jedes u_Ω.
