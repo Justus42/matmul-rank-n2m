@@ -6589,3 +6589,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-pappus-f27-lift.md` (Codex). Ziel: `rank25_upper_of_third` und `rank25_bounds_of_third` aus den Zertifikaten über ℤ[1/6], F₂(t) und GF(3).
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierundfünfzigster Teil: Fable zu Umleitungsblöcken, neue Kerne, Literaturabgleich
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `claude/fable-umleitung.md` (Fortsetzung `claude:msgbatch_013jPXZ4KHWSqKBvXDUbu8Ee`, freigegeben von Justus), dazu `chatgpt-familienschranke-25.md` und `chatgpt-abgleich-formatnahe-quellen.md`.
+- Mit eigenem Code nachgerechnet: Die Kerne F40 (e = 6, ℓ = 40) und F108 (e = 18, ℓ = 108) über GF(11) haben x = 0, σ_f = 0, B1 an allen Punkten und einen eindimensionalen Stabilisator. Nach dem Bilanzrahmen ergäbe das ⟨3,2,37⟩ mit 182 und ⟨3,2,99⟩ mit 486 Produkten, Steigung bis 54/11. Bisher sind das nur Kerne. Neue Dateien: `begleitchat-f40-f108-bau.py`, `begleitchat-f40-kern-gf11.json`, `begleitchat-f108-kern-gf11.json`. Korrigiert: `begleitchat-pruefung-b1.py` las fest vier Gewichtszeilen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §22.
+- Literatur: Eriksson (AIRR, 10.12.2026) baut auf diesem Repo auf und zitiert es; seine Untergrenzen sind schwächer als 1626/335, eine Konstruktion unter 5m enthält er nicht.
+- Verbrauch: keine Subagenten, eine Bridge-Anfrage (die Fable-Fortsetzung). ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
