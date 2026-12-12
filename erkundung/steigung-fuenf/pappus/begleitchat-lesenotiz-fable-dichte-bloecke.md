@@ -260,3 +260,39 @@ Alles passt zu Satz K. Kein Block mit x = 0 verletzt ihn, und alle Verletzer hab
 - Satz L gilt nur unter σ_f = 0 und in 𝔐. Mit Claim A hat er nichts zu tun. Er ist eine Aussage über die Klasse der Konstruktionen, nicht über den Tensorrang.
 - Zwei Prüfungen fehlen. Die Gegenlesung von Satz K und Satz L durch ein Nicht-Claude-Modell; am fehleranfälligsten sind nach Fable der Fall dreimal (2, 1) bei ℓ = 12 und die UP-Zeilen bei |S| = 7. Und die vollständige Aufzählung T13.
 - Für die Einreichung ist Satz L nicht vorgesehen: ungeprüft und nur eine Klassenaussage.
+
+## 15. Nachtrag: Gegenlesung von Satz K und Satz L (ChatGPT)
+
+**übernommen (Quelle)** — `chatgpt-gegenlesung-satz-k-l.md`. Gelesen wurde Commit `725981353507761eeea0fd9e035dd78ac55ae69a`. Die Gegenlesung erfolgte in der App von Justus, ohne Bridge-Anfrage.
+
+**Urteil von ChatGPT:** Beide Sätze tragen mit Reparatur. Die Reparaturen sind lokal und kommen ohne neue Strukturannahme aus. Die Abbruchregel zu Satz K greift nicht.
+
+- **Satz K**, erster eindeutig falscher Schritt: die pauschale Unabhängigkeit von Verlustformen mit verschiedenen Zweierträgern. Gegenbeispiel: Drei Terme durch dasselbe Paar reiner Punkte haben die Paarformen λ₁₂ + λ₂₃ = λ₁₃. Reparatur: Nur termdisjunkte Verlustgruppen werden addiert.
+  Dazu kommen drei weitere Reparaturen:
+  - V3 wird als Untergrenze 2j − q − 1 formuliert.
+  - „Zwei restunabhängige Spalten je Gerade“ gilt nur bei genau zwei Geraden am Punkt.
+  - Die Zeile UP, UP, P2 wird über die vier Tripeltypen vervollständigt.
+  Der Beweis braucht e = 2 an keiner Stelle.
+- **Satz L:** ChatGPT ergänzt drei Stellen.
+  - Sternargument bei ℓ = 12: ein gemeinsamer Term von B₃, C₃ außerhalb von A_*.
+  - Würfelfall dreimal (2, 1): eine Trennung in Fall A und Fall B.
+  - Letzter Fall bei ℓ = 13: Der Zweig „kein P_i trägt α“ fehlte. Die Bilanz lautet 8/3/4 statt 9/5/6.
+
+**hergeleitet (Prosa, Begleitchat)** — Drei neue Argumente von ChatGPT habe ich von Hand nachvollzogen:
+
+- **Gegenbeispiel zur Unabhängigkeit:** Es ist richtig.
+- **Würfelfall B:**
+  - Aus der Sättigung trägt jede Zelle (A_i, B_j) zwei Terme, davon höchstens einer über C₃. Jede Paarprojektion des Kernwürfels ist also voll.
+  - Damit sind mindestens vier Ecken belegt. Ohne Nachbarecken ist das genau eine Paritätsklasse.
+  - Sechs Kernterme auf vier Ecken mit höchstens zwei je Ecke (F2) ergeben mindestens zwei Doppelecken.
+  - Zwei gleichparitätige Ecken stimmen in genau einer Koordinate überein. Der gemeinsame Punkt trägt dann vier Kernterme statt drei.
+  - Das Argument trägt.
+- **Zeile UP, P3, P2:** Das 2×2-Raster hat nur zwei Diagonalen, die drei P3-Punkte brauchen aber drei verschiedene. Das Argument trägt.
+
+Die Budgets 3 und 5 im letzten ℓ = 13-Fall habe ich nicht nachgerechnet.
+
+**Folgerung, vorbehaltlich:**
+
+- Satz K ist nach der Reparatur zweifach gestützt: durch die Gegenlesung und durch die acht Datenpunkte aus §14. Er darf im e = 4-Auftrag als Werkzeug dienen.
+- Satz L wartet noch auf T13 als rechnerische Gegenprobe.
+- Für die Einreichung bleibt es dabei: Beide Sätze sind Klassenaussagen und gehören nicht in den Eintrag.
