@@ -367,3 +367,38 @@ D = 33 und σ_f = 0 folgen aus m = 25 (m = 2ℓ − D + e). Bei Zeuge A stimmt a
 - Für die Steigung ändert sich nichts: 64/13 bleibt der beste Wert der Klasse 𝔐.
 
 **offen** — GKS auf den 16 Schnitten von Zeuge C nachrechnen; prüfen, ob die drei Achsenterme 24–26 die Zusatzdimensionen tragen (Teilkern ohne sie); Gegenlesung der Deutung durch ein Nicht-Claude-Modell. Der Fable-Batch zu e = 4 (`claude:msgbatch_0144neT3KcxEH1D93MqTsCiR`) endete ohne Text (max_tokens, nur Denken); eine Fortsetzung braucht die Freigabe von Justus.
+
+## 18. Nachtrag: Fable zu e = 4, Kandidat F27 mit x = 0
+
+**übernommen (Quelle)** — `claude/fable-e4.md`. Der erste Batch `claude:msgbatch_0144neT3KcxEH1D93MqTsCiR` endete ohne Text (etwa 2,98 US-$). Die Fortsetzung `claude:msgbatch_01GAvSZm73DtjzwxAtnvjkRv` mit „Liefere die Antwort.“ lieferte den Text (etwa 1,57 US-$). Fable kannte T14 (§17) nicht.
+
+**Inhalt (hergeleitet von Hand durch Fable, nicht gegengelesen):**
+
+- Satz R: Auf dem Neun-Geraden-Netz mit Umleitungen über Zusatzpunkte ist der Schlupfformraum {z ∈ ⊕ I_c : Σ_{c∈τ} κ_{c,τ} z_c = 0}.
+- Satz J: s ≥ dim J · s₁ für jeden gemeinsamen Unterraum J; das erklärt die x = 3-Messungen.
+- Satz N: Reine Neun-Geraden-Netze haben bei (4, 27) immer x ≥ 3, auch ungesättigt.
+- Satz 7e: ℓ ≥ 7e, wenn Zusatzpunkte nur in einer Farbe liegen. Den Bautyp des 64er deckt das ab.
+- Ein allgemeiner Beweis von ℓ ≥ 7e scheitert an „Umleitungspunkten“. Daraus baut Fable den expliziten Kandidaten **F27** (§5): Netz des alten gekoppelten 27ers über GF(11), drei Zusatzpunkte a′, b′, c′ (einer je Farbe), Gewichte in den Hyperebenen H, H_A, H_B, H_C.
+- Fables Vermutung ℓ ≥ 7e aus dem letzten Lauf zieht er selbst zurück, falls F27 trägt.
+
+**gerechnet (Programm, Begleitchat)** — F27 mit eigenem Code gebaut (`begleitchat-f27-bau.py`). Die Zusatzpunkte stimmen mit Fables Handrechnung überein: a′ = (1,1,10), b′ = (1,3,0), c′ = (1,9,7). Alle 27 Tripel sind kollinear.
+
+```text
+Kern (GF(11))          rank N  m   dim W  dim U  x   Abstand  Rang-3-Schnitte mit x > 0
+Koordinatenbasen       29      25  48     75     0   8        –
+Zufallsbasen, Seed 1   29      25  48     75     0   14       0 von 484
+Zufallsbasen, Seed 2   29      25  48     75     0
+Zufallsbasen, Seed 3   29      25  48     75     0
+Positivkontrolle 64er  15      13  25     39     0
+```
+
+Zusätzlich gelten B1 an allen zwölf Punkten (`begleitchat-pruefung-b1.py`; sechs Punkte vom Rang 3 mit Grad 7, drei vom Rang 4 mit Grad 11, drei Zusatzpunkte vom Rang 1 mit Grad 2), D = 33, e = 4 und σ_f = 0. Der Stabilisator ist eindimensional (wie beim 64er), die Anordnung zerfällt also nicht. Die Kerne liegen als `begleitchat-f27-kern-gf11.json` und `…-zufall.json` vor.
+
+**hergeleitet (Prosa)**, vorbehaltlich:
+
+- Nach dem Bilanzrahmen (m = 2ℓ − D + e = 25, r = 6m − ℓ = 123) ergäbe F27 ein Verfahren für ⟨3,2,25⟩ mit **123 Produkten über GF(11)**. Die bisherige Schranke dort ist 124 = 5 · 25 − 1, die Untergrenze nach Claim A ist 122. Die Steigung wäre **123/25 = 4,92 < 64/13 ≈ 4,9231** (123 · 13 = 1599 < 1600 = 64 · 25).
+- Das ist **nur ein Kern**. Ein Verfahren liegt erst mit einem expliziten Zertifikat und geprüften Brent-Identitäten vor, wie beim 64er. Nicht nachgerechnet sind H über alle Teilmengen und die Nebenbedingungen N ∩ F_t = 0 und direkte Farben. Die prüft das Zertifikat mit.
+- Über GF(11) allein sagt das noch nichts über andere Körper; Lifts wären der nächste Schritt.
+- T14 (§17) hatte F27 nicht gefunden: Seine Erzeuger setzten Zusatzpunkte nicht gezielt als Umleitungen ein.
+
+**offen** — Zertifikat (Auftrag `auftrag-chatgpt-f27-zertifikat.md`); danach Gegenlesung der Sätze R, J, N, 7e durch ein Nicht-Claude-Modell; Lifts; Fables Tests T-B und T-C.

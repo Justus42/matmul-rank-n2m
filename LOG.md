@@ -6518,3 +6518,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Batch `claude:msgbatch_0144neT3KcxEH1D93MqTsCiR` (Auftrag `auftrag-fable-e4.md`) endete ohne Text, weil das Denken die Ausgabegrenze erreichte. Die Fortsetzung wartet auf die Freigabe.
 - Verbrauch: keine Subagenten, keine neue Bridge-Anfrage (Abholung kostenlos). ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfundvierzigster Teil: Fable zu vier Gewichten, Kandidat F27
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/claude/fable-e4.md`, erst nach der Fortsetzung `claude:msgbatch_01GAvSZm73DtjzwxAtnvjkRv`. Fable baut einen expliziten Kern F27 mit e = 4 und ℓ = 27 und leitet dazu die Sätze R, J, N und 7e her. Alles ist ungegengelesen.
+- Nachgerechnet mit eigenem Code: F27 hat über GF(11) x = 0 (dim U = 75), mit Koordinaten- und mit Zufallsbasen. Dazu gelten B1 an allen zwölf Punkten, D = 33 und σ_f = 0; der Abstand und der Schnittscan sind unauffällig, und der Stabilisator ist eindimensional. Nach dem Bilanzrahmen ergäbe das ⟨3,2,25⟩ mit 123 Produkten über GF(11) und die Steigung 123/25 < 64/13. Bisher ist das nur ein Kern, ein Zertifikat fehlt. Neue Dateien: `begleitchat-f27-bau.py`, `begleitchat-pruefung-b1.py`, `begleitchat-f27-kern-gf11.json`, `begleitchat-f27-kern-gf11-zufall.json`. Lesenotiz §18.
+- Neu: Auftrag `auftrag-chatgpt-f27-zertifikat.md` (explizites Verfahren und Brent-Identitäten über GF(11)).
+- Verbrauch: keine Subagenten, eine Bridge-Anfrage (Fortsetzung des Fable-Batches, freigegeben von Justus).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
