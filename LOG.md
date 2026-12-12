@@ -6242,3 +6242,23 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Hinweis von Dot (Chat): Mit Blöcken der Breite 14, 15 und 16 und Hopcroft–Kerr für die übrigen Reste folgt R ≤ 5m − ⌊m/14⌋ für m ≥ 3 über jedem Körper außer F₂.
 - Verbrauch: keine Subagenten, eine Fremdmodell-Anfrage über die Bridge (Fortsetzung des Fable-Batchs); ChatGPT.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechzehnter Teil: ⟨3,2,16⟩ mit 79 Produkten über F₂, Suche mit Pfadverklebung
+
+Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
+
+- ChatGPT, F1 (`pappus/chatgpt-fano-f1.md`, Zertifikat `3x2x16-r79-gf2.json`): Zwei Fano-Keime mit einem gemeinsamen Term ergeben ⟨3,2,16⟩ mit 79 Produkten über F₂. Alle Messwerte entsprechen Fables Erwartung (`claude/fable-dichte.md` §5). Der Begleitchat hat das Zertifikat mit zwei eigenen Prüfern nachgerechnet:
+
+  ```text
+  $ python3 begleitchat-pruefung-json.py 3x2x16-r79-gf2.json 2
+  sha256 ce5e9d5f50a8953af043b2a003c835d4504919354faee664b4fced3e287d11ef
+  unit-pair checks 192 failed 0  random checks 200 failed 0
+  types [((1, 1), 62), ((2, 2), 17)]  Delta_A 0  Delta_B 0  5m - r = 1
+  $ python3 begleitchat-pruefung-gf2k.py 3x2x16-r79-gf2.json 1 0b11
+  ... m 16 r 79 unit-pair checks 192 failed 0 ... Delta_A 0 Delta_B 0
+  ```
+
+  Mit Claim A ((24·16 + 7)/5 = 78,2) und PR #988 folgt, vorbehaltlich einer Prüfung nach Abschnitt 5: **R_K(⟨3,2,16⟩) = 79 über jedem Körper**, auch über F₂. Die Steigung über F₂ ist höchstens 79/16.
+- ChatGPT, G1 (`pappus/chatgpt-pappus-g1.md`): Keime mit 9 und 10 Termen über GF(3), GF(4), GF(5) und Verklebung entlang von Pfaden nach Satz 8 ergeben kein Verfahren für ⟨3,2,13⟩ mit 64 Produkten. Die Endwerte der Pfade sind null; der beste Rang ist 37 statt 39. Das Ergebnis gilt nur in dieser Klasse.
+- Verbrauch: keine Subagenten, keine Fremdmodell-Anfrage über die Bridge; ChatGPT (zwei Chats).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
