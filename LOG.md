@@ -6573,3 +6573,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Satz R stimmt an vier Kernen numerisch. Die Gegenlesung ergibt: R trägt, J, N und 7e tragen mit Reparatur, die Verlustregel bleibt offen. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §20.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiundfünfzigster Teil: Charakteristik drei, Literatur zu den neuen Werten
+
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-f27-char3.md` mit den Zertifikaten über GF(3), GF(9) und F₃(t), dazu `chatgpt-literatur-123-89.md` (nach Angabe eine Rekonstruktion).
+- Mit eigenen Prüfern nachgerechnet: Die Zertifikate über GF(3) und GF(9) sind fehlerfrei, der Mutationstest greift. Daraus folgt, vorbehaltlich einer Prüfung nach Abschnitt 5, R ≤ 123 bei m = 25 über jedem Körper ≠ F₂. Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §21.
+- Die Literatur nennt keinen Treffer für 123 bzw. 89. Drei formatnahe Quellen von 2026 sind noch nicht abgeglichen.
+- Fable-Batch `claude:msgbatch_013krYeWAYQwmMt2P6eGzqab` endete ohne Text.
+- Verbrauch: keine Subagenten, keine neue Bridge-Anfrage (Abholung kostenlos). ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
