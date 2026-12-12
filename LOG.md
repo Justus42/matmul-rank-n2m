@@ -6605,3 +6605,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Gegenlesung: Die Grenze ℓ ≥ 6e im einfachen Koordinatenmodell trägt mit Reparatur, die Spannregel in ganz 𝔐 trägt nicht. T-3 findet im Modell kein (4, 26). Lesenotiz: `begleitchat-lesenotiz-fable-dichte-bloecke.md` §23.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 12.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsundfünfzigster Teil: Durchsicht des Lean-Lifts, nächste Aufträge
+
+- PR #1034 (Codex, `rank25_upper_of_third` und `rank25_bounds_of_third`) habe ich durchgesehen, ohne Prüfung nach Abschnitt 5. Satzköpfe wie beauftragt, beide Actions-Läufe grün, nur die drei Standardaxiome. Geändert sind nur die Modulliste und neue Dateien. Die GF(3)-Daten habe ich mit eigenem Code zurückkodiert: alle 123 Terme sind identisch mit `3x2x25-r123-gf3-f27.json`. Für die ℚ- und F₂(t)-Daten gilt der Rückrechnungsabgleich aus dem Codex-Bericht, nicht selbst nachgerechnet.
+- Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-pappus-familie25-asymptotik.md` (Codex) und Fable-Auftrag `erkundung/steigung-fuenf/pappus/claude/auftrag-fable-jenseits-k.md`. Der Fable-Batch geht erst nach Freigabe durch Justus raus.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
