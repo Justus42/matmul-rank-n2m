@@ -122,7 +122,7 @@ Die Kette:
 - Ein Fable-Lauf kostet etwa 2 bis 2,70 US-$ und läuft 10 bis 20 Minuten. Freigabe je Anfrage durch Justus.
 - Der Begleitchat rechnet jeden Befund selbst nach, mit eigenen kleinen Skripten (`begleitchat-*.py`).
 - Codex' Lader und Prüfer sind in `codex-*.py` wiederverwendbar. Die Verfahren aus `codex-schlupfsuche.py --dump` entstehen bei jedem Lauf neu.
-- Der nächste LOG-Teil ist der **vierhundertfünfte**.
+- Der nächste LOG-Teil ist der **vierhundertsechste**. Codex-Aufträge nennen immer das Repo `github.com/Justus42/matmul-rank-n2m` (Justus, 12.12.2026).
 
 ## Stand vom 10.12.2026, 23:30 Uhr (älter)
 

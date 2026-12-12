@@ -36,3 +36,15 @@ Die Dateien für GF(5), GF(7), GF(9) und GF(101) habe ich nicht eigens nachgerec
 - m = 16 über ℚ.
 - Neuheit: Ein Verfahren für ⟨3,2,m⟩ mit weniger als 5m Produkten über ℚ wäre, falls unbekannt, ein Ergebnis von Gewicht. Vor jeder Außenwirkung ist eine Literaturprüfung nötig.
 - Lean: Ziel 4 im Lean-Auftrag (Charakteristik ≠ 2).
+
+## 4. Nachtrag: m = 16 über ℚ (Codex, PR #977)
+
+**gerechnet (Programm)** — Derselbe Prüfer, unverändert:
+
+```text
+$ python3 begleitchat-pruefung-q.py 3x2x16-r79-q.json
+sha256 2f2d7eb6a782bae7 m 16 r 79 ring Q
+unit-pair checks 192 failed 0 types [((1, 1), 62), ((2, 2), 17)] Delta_A 0 Delta_B 0 denominators [1, 2, 4, 8]
+```
+
+**hergeleitet (Prosa)** — Wie in §2 folgt mit Claim A, vorbehaltlich einer Prüfung nach Abschnitt 5, auch R_K(⟨3,2,16⟩) = 79 für jeden Körper K der Charakteristik ≠ 2. Der Punkt „m = 16 über ℚ“ in §3 ist damit erledigt.
