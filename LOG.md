@@ -6776,3 +6776,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: 3 Claude-Code-Sitzungen von 10 vergeben (S16-01 bis S16-03), 0 Fremdmodell-Anfragen, keine Subagenten.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Schritt Aussagen-Abgleich: beide Leser liegen vor (Begleitchat)
+
+- **S16-03, Prüfer** (Claude Code, Pull Request 1077 an `main`, `pruefvermerke/s16-aussagenabgleich-pruefer.md`): Der Prüfer hat alle neun Sätze einzeln bestätigt.
+  - Seine Vorprüfungen: Die Prüfsumme der Datei stimmt. Der Definitionsblock ist byteweise gleich dem in `Definitions.lean`. Die einzige Instanz ist `[Field K]`.
+  - Offengelegt: Er hat die Überschriften von `PROTOKOLL.md` gesehen, nicht den Text der übrigen Abschnitte. Der Kopfkommentar der Datei nennt einen Fall von `sInf ∅ = 0` nicht; das ist ohne Folge für die Sätze.
+- **S16-04, GPT 6.2 Sol** (Batch `openrouter:batch-1797166901-3Yg3pkAaeW6EzQAJlfCd`, hohe Denkstufe, freigegeben von Justus um 14:01, Kosten 0,01 US-$, `pruefvermerke/openrouter/s16-aussagenabgleich-sol.md`): Sol hat alle neun Sätze einzeln bestätigt („CONFIRMED“). Gelesen hat Sol nur `ChallengePappus.lean` bei `be22c61` und `Definitions.lean`.
+- Damit hat keiner der beiden Leser einen Satz nicht bestätigt, und es gibt keinen Anlass zum Anhalten nach Abschnitt 3. Ob Punkt 3 von 5.1 erfüllt ist, entscheidet Justus. Die übrigen Punkte von 5.1 hängen am Abschluss von S16-01 (Zweitlauf 49110483286 läuft noch) und am Schlusslauf.
+- Herkunftstabelle nachgezogen: Nach dem Bericht zu S16-01 hat der Abschluss 42 Dateien. Die Lösungsdatei importiert `PappusHeadline` und `PappusAsymptoticUpper` nicht.
+- Verbrauch: 3 Claude-Code-Sitzungen von 10, 1 Fremdmodell-Anfrage (Sol) von 3, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
