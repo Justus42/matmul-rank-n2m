@@ -673,3 +673,51 @@ Nicht geprüft hat ChatGPT die Realisierungstabelle (vom Begleitchat gerechnet, 
 **hergeleitet (Prosa)** — Damit stimmen die Kenngrößen aus Satz F an allen vier Kernen. Die Konstruktion nach Satz A liefert in den Charakteristiken 2, 3, 5 und 7 korrekte Verfahren, und zwar aus einer einzigen Realisierung ohne Lifts. Für Körper mit mindestens drei Elementen gibt es immer eine zulässige Wahl: Für a ∉ {0, 1} nimm b = a, und t = a, falls a ≠ −1, sonst t = 1.
 
 **offen** — Lean-Fassung (Auftrag an Claude Code). Kerne außerhalb der Netzfamilie (GF(3)-Blöcke bei m = 15 und 16, binäre Blöcke) deckt Satz F nicht ab.
+
+## 29. Nachtrag (13.12.2026, Mittag): Astras Durchsicht, Lean-Kernsatz, 74er über GF(3), Deep Research
+
+**gerechnet (Programm)** — Astras Durchsicht (`erkundung/codex-durchsicht-einreichungsplan.md`, PR #1059): Die Kombination
+
+5·`brent_row_seven` + 20·`brent_row_eleven_pure` + 5·`quadratic_row_pure` − 40·(erste) − 12·(zweite Gleichung aus `slope_dimension_identities`), mit x = 5r − 24m,
+
+habe ich symbolisch nachgerechnet. Sie ergibt exakt 30g + 15v + 260e + 100h + 15a + 30T + 35p ≤ 680r − 3300m, also 165m ≤ 34r in Charakteristik 2. Die Satzköpfe der fünf Lean-Lemmata habe ich aus den Paketen abgeschrieben. Der Punkt mit Gleichheit in allen fünf Zeilen, (m, r, d, s, B, q) = (68, 330, 9, 39, 30, 6), stimmt. Lean-Lauf: offen (Auftrag `paket-165-34`).
+
+**übernommen (Quelle)** — Lean-Kernsatz (Claude Code, `paket-kernsatz`, PRs #1057, #1061, #1063):
+
+- Etappe 1: Satz A als allgemeiner Satz.
+- Etappe 2: Satz B für beliebige Kerne (`satzB_general`, `satzB_injective` ohne die Bedingung von B′).
+- Etappe 3: Netz, Satz F und die Endpunkte `tensorRank_3_2_25_le`, `tensorRank_3_2_37_le`, `tensorRank_3_2_99_le` unter ∃ a ∉ {0, 1}. Ohne Zertifikatsdaten, `decide` nur für endliche Netzaussagen. Rund 2.400 Zeilen.
+- Lokal gebaut, Actions für Etappe 3 bei Abfassung offen.
+- Satz C ist nicht allgemein formalisiert, nur sein Einsatz im Netz. Ob die Lean-Kerne dieselben Termlisten liefern wie die gespeicherten Verfahren, ist nicht geprüft.
+
+**gerechnet (Programm)** — `chatgpt-pappus-gf3-m15-sternrelationen.md` (ChatGPT). Beide Skripte aus dem Anhang laufen und reproduzieren die Angaben:
+
+- Ränge 16, 16, 17, 15; D = 18, D_sat = 19;
+- rk Ψ steigt von 30 auf 32;
+- Eckränge 9, 10, 10, Summe 29, U = 45;
+- die A1-Basis hat Rang 45;
+- die Zusatzrelation v = s₅ + s₁₄ hat vor der Identifikation das Bild e₂ + e₁₂, danach 0;
+- Brent-Prüfung des 74ers modulo 3 ohne Fehler.
+
+Inhalt: Der 74er liegt außerhalb der Netzfamilie und braucht eine zusätzlich gesetzte Sternrelation. Dafür gibt es das hinreichende Kriterium (*) rk Ψ(R) + D_sat = 3·rk R. Fables „genaue Bedingung“ in §6 des Kernsatzberichts ist nicht als notwendig und hinreichend zu lesen.
+
+**übernommen (Quelle)** — Gemini Deep Research zur Literaturlage (`erkundung/literatur/gemini-deep-research-3-2-m-2026-12-13.pdf`, SHA-256 beginnt mit `441c170a36282ee7`). Ergebnisse:
+
+- Kein exaktes bilineares Verfahren für ⟨3,2,m⟩ oder eine Permutation unter 5m gefunden.
+  - Sedoglavic bis m = 32: 5m.
+  - Perminovs `docs/ranks.md` bis m = 16 über ℤ_T, ℤ, ℚ: 5m.
+  - Ebenso AlphaEvolve, Kauers–Moosbauer, Kauers–Wood, Arai et al. und Moosbauer–Poole.
+- Abzugrenzen:
+  - Grenzrang ⟨2,3,5;24⟩ und ⟨2,3,6;29⟩ bei Dumitriu et al. (arXiv:2610.13905);
+  - kommutatives Modell 4m + 2 bei Rosowski (arXiv:1904.07683).
+- Keine Konstruktion mit Pappus-Konfiguration, Fano-Ebene oder 3-Netzen. Nächstverwandt: die Hesse-Konfiguration bei Conner (arXiv:1711.05796), nur für den symmetrisierten Tensor 3×3.
+- Eriksson (ARR-2026-2RB6E9VZMG86RT9Z) war für Deep Research nicht öffentlich auffindbar.
+- Unsere Palomar-Einträge und ein MathWorld-Eintrag werden als vorhanden genannt.
+
+Die Angaben sind nicht einzeln nachgeprüft. Der Bericht trennt „in der Quelle gelesen“ von „erschlossen“.
+
+**offen** — Für den Eintrag:
+
+- Dumitriu et al. (Grenzrang) und Rosowski (kommutativ) in die Abgrenzung aufnehmen.
+- Eriksson nur mit einer überprüfbaren Fundstelle zitieren.
+- Die Literaturwache am Einreichungstag wiederholen.

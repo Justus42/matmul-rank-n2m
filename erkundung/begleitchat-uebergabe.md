@@ -51,7 +51,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (13.12.2026, 8:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Der nächste LOG-Teil ist der **vierhundertachtundsechzigste** (Fables Kernsatz liegt vor, Lesenotiz §27) (Stand 10 Uhr: Stufe-16-Entwurf in zweiter Fassung, Fable-Lauf `claude:msgbatch_01LMjUXV1GKCYgWdSmXvWcv8` offen, Lesenotiz §26). Der Abschnitt von 7:30 Uhr darunter gilt weiter, soweit hier nichts anderes steht.
+Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Der nächste LOG-Teil ist der **vierhundertneunundsechzigste** (Fables Kernsatz liegt vor, Lesenotiz §27) (Stand 10 Uhr: Stufe-16-Entwurf in zweiter Fassung, Fable-Lauf `claude:msgbatch_01LMjUXV1GKCYgWdSmXvWcv8` offen, Lesenotiz §26). Der Abschnitt von 7:30 Uhr darunter gilt weiter, soweit hier nichts anderes steht.
 
 - **Palomar-Formalien:** `erkundung/palomar-formalien.md` (Größen, Axiome, Metadaten, Folgen für Pappus). Wichtigste Folge: Die Pappus-Dateien müssen für einen Eintrag nach `lean/`. Das geht nur über eine Stufe oder eine Entscheidung von Justus.
 - **PR #1043** gemergt (Steigung 123/25 ohne Bedingung an die Charakteristik; Konflikt in der Modulliste vom Begleitchat gelöst).
