@@ -109,6 +109,12 @@ Wird #1066 nicht rechtzeitig grün, gilt Variante B (626/129).
 - **Gegenlesen und in die Planung einbeziehen:** zwei Vorarbeiten von ChatGPT mit DOT, beide nicht gegengelesen.
   - `erkundung/steigung-fuenf/pappus/chatgpt-c7-barriere-m21.md`: Barriere für drei gleich orientierte C7-1-Kopien bei m = 21 über GF(3). Mit diesen Kernen und Satz A/A′ sind 102 Produkte nicht erreichbar, die Bilanz bleibt bei höchstens 80 statt 81. Das ist keine Ranguntergrenze. Die Skripte in den Anhängen A und B sind ungeprüft.
   - `erkundung/steigung-150-31/quadratisch/chatgpt-39-8-gerichteter-fehler.md`: Die alte 39/8-Route in Charakteristik ≠ 2 bleibt offen. Die Lücke ist als relative Inzidenzaussage im richtigen Quotienten genau benannt, am Rand fehlen 357 Einheiten. Neu ist die ungeprüfte Prosazeile (VI′) mit dem Abzug 20p_Y.
+- Weitere Vorarbeiten von ChatGPT (13.12.2026, abends), ebenfalls ungeprüft:
+  - `erkundung/steigung-fuenf/pappus/chatgpt-pappus-m22-barriere.md`: Ein fester 21-Term-Kern bei m = 22 über GF(3) lässt sich mit der Methode von Satz A nicht zu 107 Produkten ergänzen; der Rang im Zielquotienten ist 0 statt 4. Das ist eine Barriere der Konstruktion, keine Ranguntergrenze.
+  - `erkundung/steigung-fuenf/chatgpt-moonshot-polgrad-ab-kopplung.md`: Polgradbilanz der Brent-Syzygien (Lemma B). Bedingt folgt r ≥ 39m/8 − (3/16)·min(Δ_A, Δ_B), also 39/8 im Stratum mit einem verschwindenden Split-Defekt. Nahe 1626/335 ergeben sich strukturelle Bedingungen. Keine neue allgemeine Steigung.
+  - `erkundung/steigung-fuenf/chatgpt-moonshot-ii-ausgabelokalisierung.md`: Ausgabelokalisierung (L1–L8) nahe 1626/335 mit quantitativer Schwelle: Gebraucht werden 65 statt 64 Einsparungen am Rand m = 335. Dazu kommt ein Vandermonde-Gegenmodell gegen ein reines Auswahllemma. Keine neue Steigung.
+
+  Beide Moonshot-Texte beanspruchen neue Lemmata. Vor jeder Übernahme braucht es eine Gegenlesung außerhalb von OpenAI (Fable oder Neon), vor allem zu (P1)–(P3), (P5)/(P6), der Rahmenwahl in Moonshot II §3.2 und der Split-Abflachung in §4.
 - **Paket O (A₉):** Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-o.md`. Merge erst nach der Einreichung. Danach ist R(⟨3,2,9⟩) = 45 über jedem Körper in Lean, und Breite 9 fällt aus den offenen Fragen des Eintrags heraus.
 - **Paket 54/11** (#1082) und der zweite Eintrag zum Konstruktionssatz, siehe oben.
 

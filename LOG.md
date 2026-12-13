@@ -6919,3 +6919,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - S16-06 überträgt die Endfassung in `project.description` vor dem Merge von Pull Request 1093.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierundsiebzigster Teil: drei weitere Vorarbeiten abgelegt
+
+- Abgelegt, unverändert bis auf die verlangte erste Zeile bei den beiden Moonshot-Texten:
+  - `erkundung/steigung-fuenf/pappus/chatgpt-pappus-m22-barriere.md`;
+  - `erkundung/steigung-fuenf/chatgpt-moonshot-polgrad-ab-kopplung.md`;
+  - `erkundung/steigung-fuenf/chatgpt-moonshot-ii-ausgabelokalisierung.md`.
+
+  Alle drei von ChatGPT und nur überflogen. In der Übergabe sind sie für die Gegenlesung nach der Einreichung vorgemerkt, mit den Stellen, die zuerst zu prüfen sind.
+- Stand des Schlusslaufs von S16-06 auf `bebced2`:
+  - `lean-project` 49140335894 success, `zweitlauf-b016` 49140337728 success;
+  - `comparator` 49140339720 läuft seit 17:55 UTC;
+  - `zweitlauf` 49140341597 wartet in der Concurrency-Gruppe hinter dem älteren Zweitlauf 49132345033 (Push von `e363ec8`, läuft seit 16:10 UTC).
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
