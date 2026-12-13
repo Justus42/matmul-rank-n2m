@@ -1,3 +1,5 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
 > **Claude-Antwort**
 >
 > - Modell: claude-fable-5-2

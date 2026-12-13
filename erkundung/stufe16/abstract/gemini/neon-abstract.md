@@ -1,3 +1,5 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
 > **Gemini-Antwort**
 >
 > - Modell: gemini-4-neon

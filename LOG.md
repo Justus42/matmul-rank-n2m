@@ -6899,3 +6899,23 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - die Astra-Version der Herleitung bleibt getrennt vom Red-Team-Leser.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Eintragstext: sprachliche Gegenlesung des Abstracts (Begleitchat)
+
+- Auf ausdrückliche Anweisung von Justus (18:13 MEZ: „Schick das Abstract nochmal Gemini und Fable via Bridge zum gegenlesen, vor allem sprachlich“) gingen zwei Bridge-Batches raus. Sie liegen außerhalb des Fremdmodell-Budgets der Stufe, das schon ausgeschöpft war, und betreffen nur die sprachliche Gegenlesung eines Texts unter `erkundung/`:
+  - Fable, `claude:msgbatch_01M4GJtHKpT2SZofvLa3c9A2`, ~0,19 US-$;
+  - Gemini 4 Neon, `gemini:batches/ws1e6e6nra3q5t7cnkbbwhj6has08kfhadfc`, ~0,07 US-$.
+
+  Antworten unter `erkundung/stufe16/abstract/`.
+- Endfassung des Abstracts im Eintragstext, aus beiden Vorschlägen zusammengeführt:
+  - R(m) ist jetzt definiert;
+  - die Quelle der unteren Schranke für die exakten Ränge ist genannt (5R(m) ≥ 24m + 7 für m ≥ 12; beide Leser fanden die Herkunft der Werte 69, 74, 79 unklar);
+  - die Bereiche von m sind bei allen Schranken genannt;
+  - „all larger widths“ ist zu „all other widths m ≥ 3“ geworden;
+  - „nine statements“ ist erklärt;
+  - die Sätze sind aufgeteilt.
+
+  Kein neuer Anspruch, keine Zahl geändert.
+- S16-06 überträgt die Endfassung in `project.description` vor dem Merge von Pull Request 1093.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
