@@ -6934,3 +6934,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `zweitlauf` 49140341597 wartet in der Concurrency-Gruppe hinter dem älteren Zweitlauf 49132345033 (Push von `e363ec8`, läuft seit 16:10 UTC).
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfundsiebzigster Teil: Moonshot IV–VI und F108-Rahmenbarriere abgelegt
+
+- Abgelegt, alle unverändert (ChatGPT, ungeprüft, nur überflogen):
+  - `erkundung/steigung-fuenf/chatgpt-moonshot-iv-gerichteter-ableitungsquotient.md`;
+  - `erkundung/steigung-fuenf/chatgpt-moonshot-v-generischer-scherpunktschnitt.md`;
+  - `erkundung/steigung-fuenf/chatgpt-moonshot-vi-konstanter-y-kern.md`;
+  - `erkundung/steigung-fuenf/pappus/chatgpt-f108-rahmenbarriere.md`.
+- Moonshot IV und V beanspruchen in Charakteristik ≠ 2 die unteren Steigungen 2626/541 bzw. 233/48, beide über 1626/335, VI eine affine Verbesserung. Nichts davon ist gegengelesen. Für die laufende Einreichung ändert es nichts, sie registriert 1626/335. In der Übergabe ist es als Vorrang nach der Einreichung vorgemerkt.
+- Stand des Schlusslaufs auf `bebced2`:
+  - Comparator 49140339720 success (18:25 UTC);
+  - Zweitlauf 49140341597 läuft seit 18:02 UTC.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

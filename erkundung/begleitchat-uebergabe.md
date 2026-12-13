@@ -115,6 +115,13 @@ Wird #1066 nicht rechtzeitig grün, gilt Variante B (626/129).
   - `erkundung/steigung-fuenf/chatgpt-moonshot-ii-ausgabelokalisierung.md`: Ausgabelokalisierung (L1–L8) nahe 1626/335 mit quantitativer Schwelle: Gebraucht werden 65 statt 64 Einsparungen am Rand m = 335. Dazu kommt ein Vandermonde-Gegenmodell gegen ein reines Auswahllemma. Keine neue Steigung.
 
   Beide Moonshot-Texte beanspruchen neue Lemmata. Vor jeder Übernahme braucht es eine Gegenlesung außerhalb von OpenAI (Fable oder Neon), vor allem zu (P1)–(P3), (P5)/(P6), der Rahmenwahl in Moonshot II §3.2 und der Split-Abflachung in §4.
+- **Vorrang nach der Einreichung: Moonshot IV–VI** (ChatGPT, 13.12.2026, abends; ungeprüft). Hier wird ein Fortschritt bei der unteren Steigung in Charakteristik ≠ 2 beansprucht:
+  - IV (`erkundung/steigung-fuenf/chatgpt-moonshot-iv-gerichteter-ableitungsquotient.md`): neue Zeile N-IV, Steigung 2626/541 ≈ 4,85397;
+  - V (`…-moonshot-v-generischer-scherpunktschnitt.md`): Halbierung des Ableitungsbudgets, Zeile N-V, **48r ≥ 233m**, Steigung ≈ 4,85417 (gegenüber 1626/335 ≈ 4,85373);
+  - VI (`…-moonshot-vi-konstanter-y-kern.md`): affine Verbesserung 48R ≥ 233m + 1 und eine Reduktion des Grenzfalls auf reine Rang-zwei-Verfahren.
+
+  Die Zertifikate sind ganzzahlige Linearkombinationen aus N11, N15 und der neuen Zeile. Die Arithmetik ist laut Text mit SymPy geprüft. Die geometrischen Schritte sind neue Prosa: G1–G5, Q-V und H-V in V, (Q), (HΩ) und (D) in IV. **Zuerst Gegenlesung außerhalb von OpenAI** (Fable, danach Neon) entlang der Gegenleseaufträge in IV §9 und V §10. Danach gegebenenfalls ein Lean-Paket für N-V ohne F₁, wie V §10 vorschlägt. Die Vorgänger Moonshot III und der lokale Kopplungstest zu F108 liegen nicht im Repo.
+- `erkundung/steigung-fuenf/pappus/chatgpt-f108-rahmenbarriere.md`: Am festen A-Flip-Ausschnitt von F108 über GF(3) erreicht keiner der 624 linken Rahmen eine der drei fehlenden Richtungen. Das ist eine Barriere der Konstruktion, keine Ranguntergrenze.
 - **Paket O (A₉):** Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-o.md`. Merge erst nach der Einreichung. Danach ist R(⟨3,2,9⟩) = 45 über jedem Körper in Lean, und Breite 9 fällt aus den offenen Fragen des Eintrags heraus.
 - **Paket 54/11** (#1082) und der zweite Eintrag zum Konstruktionssatz, siehe oben.
 
