@@ -6695,3 +6695,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - PR #1054 (Antigravity, Vorprüfung der Aussagen) gelesen: alle sieben Punkte „passt“, vier offene Fragen, darunter die fehlende ∃-L-Fassung für 54/11.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Antigravity liefen über Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebenundsechzigster Teil: A₉ Nr. 31 ohne Bézout, Übergabe zu ⟨4,2,5⟩
+
+- Abgelegt: `erkundung/char2-allgemein/claude/chatgpt-a9-nr31-ohne-bezout.md` (ChatGPT, unverändert). Nr. 31 läuft über eine univariate Elimination statt über projektives Bézout. Die algebraischen Identitäten habe ich mit `begleitchat-pruefung-a9-nr31.py` modulo 2 nachgerechnet, ohne Abweichung. Lesenotiz `pruefung-chatgpt-a9-nr31-ohne-bezout.md`.
+- Abgelegt: `erkundung/chatgpt-425-uebergabe.md` (ChatGPT mit DOT, unverändert). Übergabe der Erkundung zu ⟨4,2,5⟩, Fall 5-6 und 5-7, für einen späteren Angriff. Nicht gegengelesen, nicht nachgerechnet.
+- PR #1056 (Protokoll 0.18, Claude Code) gelesen. Die offenen Punkte daraus stehen in der Antwort an Justus.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
