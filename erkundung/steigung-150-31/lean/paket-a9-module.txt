@@ -132,3 +132,6 @@ steigung-150-31/lean/paket-pappus/PappusLift99.lean
 steigung-150-31/lean/paket-pappus/PappusData99Gf3.lean
 steigung-150-31/lean/paket-pappus/PappusCheck99Gf3.lean
 steigung-150-31/lean/paket-pappus/PappusLift99Three.lean
+
+# Paket 165/34
+steigung-150-31/lean/paket-165-34/Slope165.lean
