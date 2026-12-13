@@ -126,7 +126,12 @@ Lokal (`lake build YangBounds.KernsatzEnd`, Lean 4.36.0, Mathlib wie im Repo):
 
 ## Lauf in Actions
 
-ACTIONS-LINK
+Stand `096fa84a` (Commit „Kernsatz: Netzfamilie und Endpunkte in Lean“), beide Läufe grün:
+
+- Pakete (`erkundung-pakete.yml`, baut die eingetragenen Module mit Sorry-Prüfung und Axiomliste): https://github.com/Justus42/matmul-rank-n2m/actions/runs/49100996230
+- Eigenes Projekt `lean/`: https://github.com/Justus42/matmul-rank-n2m/actions/runs/49100996243
+
+Der folgende Commit ändert nur diesen Bericht.
 
 ## Offen
 
