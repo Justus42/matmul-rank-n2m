@@ -6859,8 +6859,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Abgelegt unter `erkundung/stufe16/redteam/`:
   - Fable: `claude/fable-redteam.md`; Batch `claude:msgbatch_018Lk95mFoL7Ehnk41Ad71zy`, von Justus freigegeben um 17:12, ~0,90 US-$ nach Schätzung der Bridge;
   - Astra 6.3: `openrouter/astra-redteam.md`; Batch `openrouter:batch-1797178378-PoxOo9Vtm69j2VyDdSVf`, freigegeben um 17:12, 0,33 US-$;
-  - Neon über Antigravity, Teil 1: `antigravity/neon-redteam-teil1.md`. Teil 2 steht aus.
-- Ergebnis: Keiner der drei Leser findet einen Fehler in den neun Lean-Aussagen. Die Funde zu Eintragstext und YAML sind in `antworten.md` beantwortet, jeder mit Fundnummer: Neon 8, Fable 32, Astra 47. Die meisten sind übernommen, einige begründet abgelehnt. „Blocking“ waren:
+  - Neon über Antigravity: `antigravity/neon-redteam-teil1.md` und `antigravity/neon-redteam-teil2.md` (bricht in N3.9 ab).
+- Ergebnis: Keiner der drei Leser findet einen Fehler in den neun Lean-Aussagen. Die Funde zu Eintragstext und YAML sind in `antworten.md` beantwortet, jeder mit Fundnummer: Neon 17, Fable 32, Astra 47. Die meisten sind übernommen, einige begründet abgelehnt. „Blocking“ waren:
   - die Probe-Formulierung (Neon, Astra): übernommen;
   - der Verweis auf den Endcommit und den nicht vorhandenen Bericht `s16_05_schlusslauf.md` (Neon, Fable): übernommen;
   - F15 und F16 bei Astra, Prüfbarkeit aus vier Dateien: begründet, Formulierung angepasst.

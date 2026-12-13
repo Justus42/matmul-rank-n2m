@@ -8,7 +8,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - Fable (`claude-fable-5-2`, Batch, ~0,90 US-$): `claude/fable-redteam.md`, Funde Fa1.1–Fa1.13, Fa2.1–Fa2.4, Fa3.1–Fa3.15;
 - Astra (`openai/gpt-6.3-astra`, Batch, 0,33 US-$): `openrouter/astra-redteam.md`, Funde F1–F47.
 
-Neon Teil 2 (Frage 3) steht noch aus und wird unten nachgetragen.
+Neon Teil 2 (Frage 3): `antigravity/neon-redteam-teil2.md`, Funde N3.1–N3.9. Die Weitergabe bricht in N3.9 ab.
 
 **hergeleitet (Prosa)** — Gesamtbild: Kein Leser hat einen Fehler in den neun Lean-Aussagen gefunden. Neon und Fable sagen ausdrücklich, dass keine Aussage leer, trivial oder missverständlich ist. Astras Funde zu den Aussagen betreffen Lesehinweise (F21–F27), keine Abweichung. Alle Korrekturen betreffen Eintragstext und YAML. Sie stehen in Fassung 3 von `erkundung/stufe16/eintragstext-pappus.md`, Abschnitt I. Die YAML zieht S16-06 nach. Challenge und Solution bleiben unverändert. So bleibt der Aussagen-Abgleich über die Prüfsumme `d4e7ece3…` gültig.
 
@@ -58,4 +58,14 @@ Jede Fundnummer erscheint genau einmal. „Übernommen“ heißt: in Fassung 3 g
 
 ## Neon, Teil 2
 
-**offen** — Folgt.
+| Fund | Antwort |
+|---|---|
+| N3.1 Neuheitsanspruch, endliche Tabellen | Teils übernommen: In I.4 steht jetzt, dass die Tabellen endlich sind und uns jenseits davon nur Hopcroft–Kerr bekannt ist. Bibliografie zu AlphaTensor steht in I.8, Abrufdaten setzt S16-06. Begründet: Den Prioritätssatz „We are not aware …“ lassen wir stehen. Er ist als Kenntnisstand formuliert und behauptet keine Vollständigkeit. |
+| N3.2 Unabhängigkeit von Prüfer und Python-Programm | Übernommen. I.5 nennt beim Python-Programm die Herkunft aus einer Claude-Code-Sitzung (Opus 5.5). Beim Prüfer stand es schon in Fassung 3. |
+| N3.3 Beweis von 1626/335, Reste der Subadditivität | Übernommen. I.3 erklärt, wie die Reste 1 und 2 modulo 16 über die Blöcke der Breiten 17 und 18 laufen und wie Satz 4 aus den Basisbreiten folgt. Zu 1626/335 nennt I.3 den importierten Satz, der 2 ≠ 0 braucht. Mehr Einzelheiten zum Beweis gehören nicht in den Eintragstext. |
+| N3.4 Zuordnung der Beiträge, Modellversionen | Teils übernommen: Satz 6 ist Astra und Codex zugeordnet, Einheitlichkeit der Bezeichner in der YAML macht S16-06. Begründet: Wer die Konstruktionen für 13–18 und 25 gefunden hat, belegt die Herkunftstabelle nur auf Dateiebene. Der Text verweist dafür auf das Forschungslog statt etwas zu behaupten. |
+| N3.5 Jargon, Abdeckung kleiner Körper | Übernommen: „core“ ist in I.3 erklärt, und die Abdeckung jedes Körpers mit drittem Element über Zertifikate über ℚ, 𝔽₂(t) und kleinen Primkörpern ist genannt. |
+| N3.6 „according to the project's account“, Autorenfeld | Übernommen. Die distanzierende Formel ist weg. Der Text sagt jetzt „no human wrote or reviewed the mathematical arguments or the Lean proofs“ und nennt in I.6 den Sinn der Nennung als Autor. |
+| N3.7 Offene Fragen unter H_K für m < 13 | Schon in Fassung 3 erledigt: offen sind 9–12 unter H_K, 3–8 sind entschieden. |
+| N3.8 Untere Endpunkte über jedem Körper, Abstract | Übernommen: Abstract nennt, dass die unteren Endpunkte über jedem Körper gelten, und den Grenzwert L_K je Körper (schon Fassung 3). |
+| N3.9 „+1“ | Schon in Fassung 3 erledigt (Fa3.8, F35). |
