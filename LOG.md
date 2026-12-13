@@ -6762,3 +6762,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: unverändert 2 Claude-Code-Sitzungen von 10, 0 Fremdmodell-Anfragen, keine Subagenten.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Schritt Aussagen-Abgleich und Prüfprogramme: Durchsicht S16-02, Vorbereitung S16-03 und S16-04 (Begleitchat)
+
+- **S16-02** (Pull Request 1075 an `main`, Claude Code): Ich habe `python3 -I pruefer/zweitpruefung-s16/pruefe.py --gegenprobe` auf dem PR-Kopf selbst ausgeführt.
+  - Ergebnis: alle 18 Prüfsummen gleich; in allen Dateien alle Brent-Gleichungen erfüllt, bei m = 25 je 22 500; Gesamtzeit etwa 6 s.
+  - Laut Bericht hat die Sitzung zu Beginn Dateinamen und oberste Schlüssel weiterer JSON-Dateien gesehen. Inhalte von Prüfern, Generatoren oder Lean-Dateien hat sie nicht gesehen. Das ist im Bericht offengelegt.
+  - Keine Prüfung nach Abschnitt 5, kein Status.
+- **S16-01** (Pull Request 1072): Auf dem Kopf `be22c61` waren beim Eintrag „Lean build“ und „Second run B-016“ success, „Second run“ und „Comparator“ liefen noch. Portiert sind 42 Dateien, mein Hinweis nannte 44. Die Abweichung kläre ich mit dem Bericht und ziehe die Herkunftstabelle nach.
+- **Vorbereitet für den Aussagen-Abgleich**, beide über `ChallengePappus.lean` bei `be22c61` (SHA-256 `d4e7ece3…51bd8`):
+  - Prüferauftrag S16-03: `erkundung/stufe16/s16-03-auftrag-pruefer-aussagen.md`;
+  - Anfrage S16-04 an GPT 6.2 Sol: `erkundung/stufe16/s16-04-anfrage-sol-aussagen.md`. Sie geht erst nach Justus' Freigabe raus.
+- Verbrauch: 3 Claude-Code-Sitzungen von 10 vergeben (S16-01 bis S16-03), 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
