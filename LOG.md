@@ -6888,3 +6888,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt: Abschnitt „Nach der Einreichung vormerken“.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief über Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Eintragstext: Abstract gestrafft (Begleitchat)
+
+- Auf Nachfrage von Justus gestrafft, weil das Abstract am meisten gelesen wird. Die Inhalte sind dieselben wie in Fassung 3, nur Doppelungen sind entfernt und die Reihenfolge ist neu: Hauptaussage, Priorität, exakte Ränge, dann die übrigen Schranken, dann Methode und Herkunft. Kein neuer Anspruch. Die Red-Team-Leser hatten das Abstract der Fassung davor gelesen; die Funde dazu (Fa1.1, Fa1.7, N1.7, N3.6, N3.8, F1, F2, F6) sind weiter erfüllt.
+- S16-06 (Pull Requests 1092 an `main`, 1093 an `stufe16`) übernimmt das neue Abstract in `project.description`, bevor 1093 gemergt wird.
+- Abweichungen aus S16-06, mitgetragen:
+  - Der Satz zur Byte-Gleichheit ist auf `.lean`-Dateien unter `lean/` eingeengt, weil über `main` neue `.lean`-Dateien unter `erkundung/` nach `stufe16` kamen (Pakete N und 54/11);
+  - der Umfang von `project.description` ist genau benannt;
+  - die Astra-Version der Herleitung bleibt getrennt vom Red-Team-Leser.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
