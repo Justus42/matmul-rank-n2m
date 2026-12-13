@@ -115,3 +115,15 @@ steigung-150-31/lean/paket-626-129/Slope626.lean
 
 # Pappus: Schlusssätze über eine Rangdefinition
 steigung-150-31/lean/paket-pappus/PappusHeadline.lean
+
+# Pappus: Block der Breite 99 mit 486 Produkten und Steigungsschranke
+steigung-150-31/lean/paket-pappus/PappusSplit.lean
+steigung-150-31/lean/paket-pappus/PappusSigned.lean
+steigung-150-31/lean/paket-pappus/PappusPolyMod.lean
+steigung-150-31/lean/paket-pappus/PappusData99Q.lean
+steigung-150-31/lean/paket-pappus/PappusData99Two.lean
+steigung-150-31/lean/paket-pappus/PappusData99Three.lean
+steigung-150-31/lean/paket-pappus/PappusCheck99Q.lean
+steigung-150-31/lean/paket-pappus/PappusCheck99Two.lean
+steigung-150-31/lean/paket-pappus/PappusCheck99Three.lean
+steigung-150-31/lean/paket-pappus/PappusLift99.lean
