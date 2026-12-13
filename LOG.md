@@ -6798,3 +6798,4 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
 - Nachtrag im selben Schritt: Auftrag S16-05 (Eintragstext in die YAML, Abhängigkeitsliste, Schlusslauf) abgelegt als `erkundung/stufe16/s16-05-auftrag-schlusslauf.md`. Er startet nach dem Merge von Pull Request 1072.
+- Nachtrag im selben Schritt, auf Wunsch von Justus: Die Hauptaussage steht jetzt am Anfang des Abstracts und in I.4: soweit bekannt, die ersten exakten bilinearen Verfahren für ⟨3,2,m⟩ mit weniger als 5m Produkten. Sie bleibt an die Literaturwache gebunden.
