@@ -118,7 +118,12 @@ Lokaler Bau (Lean 4.36.0, Mathlib laut `lean/lake-manifest.json`), Ausgabe der `
 
 ## Lauf in Actions
 
-ACTIONS-LINK
+Stand `3b15bf4e` (Commit „Kernsatz: Kernsatz in Lean“), beide Läufe grün:
+
+- Pakete (`erkundung-pakete.yml`, baut die eingetragenen Module mit Sorry-Prüfung und Axiomliste): https://github.com/Justus42/matmul-rank-n2m/actions/runs/49099098997
+- Eigenes Projekt `lean/`: https://github.com/Justus42/matmul-rank-n2m/actions/runs/49099098984
+
+Der folgende Commit ändert nur diesen Bericht.
 
 ## Offen
 
