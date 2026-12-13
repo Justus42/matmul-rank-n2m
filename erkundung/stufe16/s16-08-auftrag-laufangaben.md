@@ -6,7 +6,7 @@ Für eine frische Claude-Code-Sitzung. Repo: github.com/Justus42/matmul-rank-n2m
 
 ## Anlass
 
-Palomar hat die Einreichung auf Commit `0599b77ac64d9c50a2ed6e82860221038c405ffc` mechanisch verifiziert. Die automatische redaktionelle Prüfung fand kein blockierendes Problem, aber einen Hinweis (übernommen, Bildschirmfotos von Justus, 13.12.2026): `review.notes` sagt, die vier Workflows seien auf dem Einreich-Commit erneut gelaufen. Der verlinkte Bericht `lean/prosa/s16_06_schlusslauf.md` hält diese Läufe aber auf `bebced2bd2744fd7eef3a6438c330f8ff56bf6c1` fest. Justus zieht die Einreichung zurück und reicht nach dieser Berichtigung neu ein.
+Palomar hat die Einreichung auf Commit `0599b77ac64d9c50a2ed6e82860221038c405ffc` mechanisch verifiziert. Die automatische redaktionelle Prüfung fand kein blockierendes Problem, aber einen Hinweis (übernommen, Bildschirmfotos von Justus, 13.12.2026): `review.notes` sagt, die vier Workflows seien auf dem Einreich-Commit erneut gelaufen. Der verlinkte Bericht `lean/prosa/s16_06_schlusslauf.md` hält diese Läufe aber auf `bebced2bd2744fd7eef3a6438c330f8ff56bf6c1` fest. Justus hat die Registrierung am 13.12.2026 um 21:08:18 UTC beantragt. Die Berichtigung geht später als neue Version derselben Palomar-ID ein, gebündelt mit der nächsten Änderung des Eintrags (etwa Paket O oder 54/11). Dieser Auftrag wird erst ausgeführt, wenn Justus ihn freigibt; bis dahin kann die Vorlage mit der nächsten Änderung zusammengeführt werden.
 
 Die Vorlage ersetzt den Satz durch eine Angabe, die von keinem neuen Lauf abhängt: Die vier Workflows liefen auf `bebced2`. Der Einreich-Commit unterscheidet sich davon nur in der Metadaten-Datei und in Prosa unter `lean/prosa/`. Palomars eigene Verifikation prüft den eingereichten Commit. Dazu ist der Kopfkommentar (Zeilen 21–22) angepasst. Sonst ist nichts geändert.
 
@@ -31,4 +31,4 @@ Keine anderen Dateien unter `lean/`, `.github/`, keine Lean-Dateien. Keine eigen
 
 ## Danach (nicht Teil des Auftrags)
 
-Justus merged den Pull Request. Die Workflows laufen auf dem neuen Kopf von `stufe16`; die Metadaten hängen davon nicht ab. Er reicht mit dessen vollständiger Commit-ID neu ein.
+Justus merged den Pull Request. Die Workflows laufen auf dem neuen Kopf von `stufe16`; die Metadaten hängen davon nicht ab. Er reicht mit dessen vollständiger Commit-ID als neue Version derselben Palomar-ID ein.
