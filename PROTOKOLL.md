@@ -732,9 +732,9 @@ Für die Obergrenze 486 bei m = 99 werden die drei Zertifikate über ℚ, über 
 
 Alle Grenzwertaussagen stehen in der Aussagen-Datei als ∃ L mit `Tendsto`, auch die Schranke 54/11, nicht über eine Hilfsdefinition wie `rankSlope`.
 
-Die Untergrenze aus `lower_all` und die Untergrenze 1626/335 sind neu (früher Teil B). Sie kommen ohne eigene Wegdatei und ohne Wegprüfung in die Stufe, weil Lean ihre Beweise prüft. Abgesichert werden sie wie alle Sätze durch den Aussagen-Abgleich, den Schlusslauf und die Red-Team-Runden. Die Zahl der Sätze in der Aussagen-Datei ist frei, solange `Challenge` unter 300 Zeilen bleibt.
+Die Untergrenze aus `lower_all` und die Untergrenze 1626/335 sind neu (früher Teil B). Sie kommen ohne eigene Wegdatei und ohne Wegprüfung in die Stufe, weil Lean ihre Beweise prüft. Abgesichert werden sie wie alle Sätze durch den Aussagen-Abgleich, den Schlusslauf und die Red-Team-Runden. Die Aussagen-Datei enthält genau diese neun Sätze und bleibt unter 300 Zeilen.
 
-**Charakteristik.** Jeder Satz nennt seine Körperbedingung als Hypothese (∃ a, a ≠ 0 ∧ a ≠ 1), nicht als Instanz. Die Sätze 2 und 5 und der erste Teil von 3 haben keine Bedingung. Die Untergrenze 1626/335 nennt 2 ≠ 0 als Hypothese. Zum Schlusslauf gehört eine Probe über `ZMod 2`, `ZMod 3` und `ZMod 5` als Schritt im Workflow, nach dem Vorbild von `.github/scripts/s15_probe.lean`.
+**Charakteristik.** Jeder Satz nennt seine Körperbedingung als Hypothese (∃ a, a ≠ 0 ∧ a ≠ 1), nicht als Instanz. Ohne Körperbedingung sind `rank_16`, `upper_floor16`, `lower_all` und der Grundteil von `limit_bounds` (Konvergenz, untere Schranke aus `lower_all`, L ≤ 79/16). `lower_ne_two` und der entsprechende Teil von `limit_bounds` nennen (2 : K) ≠ 0 als Hypothese; `ranks_13_to_15`, `upper_floor25`, `rank_25_bounds`, `rank_99_bounds` und der Teil L ≤ 54/11 nennen H als Hypothese. Zum Schlusslauf gehört eine Probe über `ZMod 2`, `ZMod 3` und `ZMod 5` als Schritt im Workflow, nach dem Vorbild von `.github/scripts/s15_probe.lean`.
 
 **Portierung.**
 
