@@ -4,7 +4,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 Grundlage für den Absatz zur Herkunft im Endtext (Schritt 5 der Übergabe). Stand `main` bei `9375494`.
 
-**übernommen (Quelle)** — Umfang: die 44 Lean-Dateien des Importabschlusses, den der Begleitchat für S16-01 bestimmt hat, und die 18 JSON-Zertifikate, die diese Dateien nennen. Maßgeblich bleibt der Abschluss aus dem Bericht zu S16-01 (Pull Request 1072). Weicht er ab, wird die Tabelle nachgezogen. Die neuen Dateien aus S16-01 (Aussagen-Datei, Lösungsdatei, Konfiguration) stammen von Claude Code.
+**übernommen (Quelle)** — Umfang: die 42 Lean-Dateien des Importabschlusses aus dem Bericht zu S16-01 (Pull Request 1072) und die 18 JSON-Zertifikate, die diese Dateien nennen. Nachgezogen am 13.12.2026: `PappusHeadline.lean` (#1047) und `PappusAsymptoticUpper.lean` (#1043) sind herausgefallen. Die Lösungsdatei importiert sie nicht, sie standen nur in meinem Hinweis. Die neuen Dateien aus S16-01 (Aussagen-Datei, Lösungsdatei, Konfiguration) stammen von Claude Code.
 
 **übernommen (Quelle)** — Verfahren: Für jede Datei habe ich über die GitHub-API den ersten Commit auf `main` gesucht, dazu den gemergten Pull Request. Das Modell steht im LOG oder im Zweignamen (`codex/…`, `claude/…`). Bei den JSON-Dateien steht es im Feld `origin.created_by`. Bis auf zwei Dateien hat jede Datei genau einen Commit. `PappusAsymptotic.lean` und `SlopePureReturn.lean` haben zwei, beide aus demselben Pull Request.
 
@@ -20,7 +20,6 @@ Grundlage für den Absatz zur Herkunft im Endtext (Schritt 5 der Übergabe). Sta
 | `KernsatzF.lean` | `paket-kernsatz` | #1063 | Claude Code | Satz F und Netzfamilie von Fable |
 | `KernsatzNet.lean` | `paket-kernsatz` | #1063 | Claude Code | Satz F und Netzfamilie von Fable |
 | `PappusAsymptotic.lean` | `paket-pappus` | #1037 | Codex |  |
-| `PappusAsymptoticUpper.lean` | `paket-pappus` | #1043 | Claude Code |  |
 | `PappusBinary16.lean` | `paket-pappus` | #997 | Codex |  |
 | `PappusBinary18.lean` | `paket-pappus` | #1031 | Codex |  |
 | `PappusCheck.lean` | `paket-pappus` | #979 | Codex |  |
@@ -38,7 +37,6 @@ Grundlage für den Absatz zur Herkunft im Endtext (Schritt 5 der Übergabe). Sta
 | `PappusFloor13.lean` | `paket-pappus` | #1023 | Codex |  |
 | `PappusFloor16.lean` | `paket-pappus` | #1031 | Codex |  |
 | `PappusFour.lean` | `paket-pappus` | #979 | Codex |  |
-| `PappusHeadline.lean` | `paket-pappus` | #1047 | Claude Code |  |
 | `PappusHopcroftKerr.lean` | `paket-pappus` | #1007 | Codex (?) |  |
 | `PappusLift25.lean` | `paket-pappus` | #1034 | Codex |  |
 | `PappusParameter.lean` | `paket-pappus` | #988 | Codex |  |
@@ -87,7 +85,7 @@ Grundlage für den Absatz zur Herkunft im Endtext (Schritt 5 der Übergabe). Sta
 **hergeleitet (Prosa)** — Lean-Dateien:
 
 - Codex hat die Zertifikats- und Schrankendateien der Pappus-Kette geschrieben (#979 bis #1042) und die Hopcroft–Kerr-Konstruktion für ⟨3,2,9⟩ (#407).
-- Claude Code hat den Kernsatz (#1057, #1061, #1063), die Paarraumzeile (#955), die obere Asymptotik (#1043), die Schlusssätze (#1047) und die Untergrenze 165/34 (#1066) geschrieben.
+- Claude Code hat den Kernsatz (#1057, #1061, #1063), die Paarraumzeile (#955), und die Untergrenze 165/34 (#1066) geschrieben.
 
 **hergeleitet (Prosa)** — Zertifikate: Codex hat die Verfahren für m = 14, 15 und 16 sowie für m = 17 erzeugt. ChatGPT hat die Verfahren für m = 13, die binären Verfahren für m = 16 und m = 18 und die F27-Verfahren für m = 25 erzeugt.
 
