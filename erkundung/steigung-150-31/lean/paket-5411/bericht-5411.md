@@ -36,7 +36,7 @@ Starke Induktion über `m`:
 - `m = 99`: direkt aus `tensorRank_3_2_99_le`, da `11 · 486 = 5346 ≤ 54 · 99 + 21`.
 - sonst `3 ≤ m ≤ 101`, `m ≠ 99`: `upper_bound_floor25` gibt `R(m) ≤ 5m − ⌊2m/25⌋`; es bleibt `m ≤ 21 + 11·⌊2m/25⌋`. `omega` allein findet das nicht, daher Fallunterscheidung nach `⌊2m/25⌋ ∈ {0, …, 8}`, jeder Fall mit `omega`.
 
-Die Restmenge entspricht der Beweisskizze im Auftrag (Rest 1 oder 2 wird zu 100 oder 101). Die Korrektur 21 wird nur bei Breite 87 und 98 erreicht (Rest nach 99er-Blöcken).
+Die Restmenge entspricht der Beweisskizze im Auftrag (Rest 1 oder 2 wird zu 100 oder 101). Auf der Restmenge ist `s − 11·⌊2s/25⌋` höchstens 21, erreicht bei s = 87 und s = 98 (mit einem Skript nachgezählt; in Lean trägt die Fallunterscheidung).
 
 `upper_54_11_ceil` folgt mit `omega`, da `(54m + 10)/11 + 1 = (54m + 21)/11`.
 
@@ -44,7 +44,7 @@ Vorab wurde der arithmetische Teil mit einer abstrakten Rangfunktion lokal mit L
 
 ## Lauf in Actions
 
-- Workflow „Lean build (erkundung packages paket-a9)“, Lauf 49117738699 ist der Lauf für `lean/`, Lauf 49117738702 der Paketlauf: https://github.com/Justus42/matmul-rank-n2m/actions/runs/49117738702
+- Paketlauf: Workflow „Lean build (erkundung packages paket-a9)“, Lauf 49117738702, https://github.com/Justus42/matmul-rank-n2m/actions/runs/49117738702
 - Commit `b71d65527e86e53acf9f9bb7ca5adf35b8aedbaa`, Ereignis `pull_request`, Beginn 2026-12-13T13:50:54Z, Ende 14:27:12Z, Ergebnis `success`.
 - Alle Schritte grün: Bau der gelisteten Module (`Built YangBounds.Upper5411 (2.9s)`), „No sorry in the listed modules“, `#print axioms` und Axiom-Bericht.
 - Der Lauf „Lean build (own project lean/)“ (49117738699) auf demselben Commit: `success`.
