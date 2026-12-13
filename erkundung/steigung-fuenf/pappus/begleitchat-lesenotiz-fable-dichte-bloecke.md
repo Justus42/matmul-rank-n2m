@@ -606,3 +606,24 @@ Mutationstest F108          ein w-Eintrag geändert: 2 Paare und 168 von 200 Pro
 - Kein Verfahren unter 5m. Im Abstract steht „D′ = 0 (char K = 2)“, im Text richtig char ≠ 2.
 
 **gerechnet (Programm)** — Seine Tabelle 4 (m = 13 bis 92) habe ich mit max(⌈626m/129⌉, ⌈(24m+7)/5⌉) für alle Körper und zusätzlich ⌈1626m/335⌉ bei 2 ≠ 0 verglichen. Unsere Schranken liegen bei jedem m gleich hoch oder höher, auch gegenüber seinem bedingten Wert 447 bei m = 92. Sein „No-go über 63/13“ gilt für sein festes System aus 30 Ungleichungen. 626/129 nutzt weitere Ungleichungen (reine Rückkehrfehler, Liftquotienten) und widerspricht ihm nicht.
+
+## 26. Nachtrag (13.12.2026, Vormittag): F₂-Ergebnisse, Radar, Fable-Lauf
+
+**gerechnet (Programm)** — PR #1049 (Codex, `codex-f2-moonshot.md`): `3x2x16-r79-gf2-codex.json` (SHA-256 `41a7772b…e428`) besteht den eigenen Prüfer bei p = 2: 192 Einheitspaare, 200 Zufallsproben, kein Fehler, 5m − r = 1. Das ist ein zweiter binärer 79er, laut Codex aus dem Q11-Gerüst und damit außerhalb von 𝔎*. Besser als 79/16 ist er nicht.
+
+**übernommen (Quelle)** — PR #1049: Bei e = 2 gilt laut vollständiger Raumrechnung unter B1 und B2 D ≥ 20, also kein Block unter 79/16. Bei e = 4 bleibt die Frage offen. PR #1051 (Claude Code, Flip-Graph): kein Verfahren unter der Startlänge. Die Suche findet nicht einmal den bekannten 79er, ihr Fehlschlag sagt also nichts darüber, ob bessere Verfahren existieren. Beide nicht gegengelesen.
+
+**übernommen (Quelle)** — Forschungsradar (ChatGPT), zwei Arbeiten, beide ohne Bezug zur Neuheitsaussage für ⟨3,2,m⟩:
+
+- H. Fu, M. S. Mortazavi, „Applying Reinforcement Learning to Fast Matrix Multiplication via Flip Graphs“, arXiv:2612.14593 (ACML 2026). Ein Decision Transformer steuert die Flip-Graph-Suche, nur die Formate 2×2×2, 2×3×3, 2×3×4 und 3×3×3 mit Koeffizienten in {−1, 0, 1}. Sie verweist auf Perminovs Open-Source-Werkzeug (arXiv:2603.02398, 2606.02480). Die Literaturwache sollte prüfen, ob Perminovs Tabellen ⟨2,3,m⟩ oder eine Permutation mit großem m führen.
+- S. Fan, Z. Wang, „Exact Rank of the One-Layer Boundary of Matrix Multiplication“, arXiv:2612.09548 (6.12.2026; Surd AI, mit GPT-6.2 Astra). Exakter Rang des Randtensors beim Erweitern aller drei Indexmengen um eins, über jedem Körper. Kein Verfahren für ⟨3,2,m⟩. Gelesen über alphaXiv, weil arXiv für den Abrufdienst gerade gesperrt war.
+
+**übernommen (Quelle)** — Fable-Lauf zum Konstruktionssatz abgeschickt (Batch `claude:msgbatch_01LMjUXV1GKCYgWdSmXvWcv8`, effort high, 128.000 Tokens, Grundlage `main` bei `451bf5a`, 11 Dateien). Freigegeben von Justus am 13.12.2026 um 9:37 Uhr.
+
+**übernommen (Quelle)** — ChatGPTs Palomar-Entwurf liegt als `erkundung/chatgpt-palomar-pappus-v2.md`. Er ist ungeprüft und muss vor der Verwendung korrigiert werden:
+
+- Die Lean-Arbeit in #1043, #1046, #1047 und #1050 stammt von Claude Code (Opus 5.5), nicht von Codex.
+- Der Begleitchat ist Claude Opus 5.5.
+- Der Titel „over every field“ führt in die Irre.
+- Der Zuschnitt folgt noch Teil A ohne B, das ist durch den Stufe-16-Entwurf (zweite Fassung) überholt.
+- Die URL zu Eriksson ist ungeprüft.
