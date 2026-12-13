@@ -114,28 +114,28 @@ project:
     bilinear algorithm for <3,2,m>, or any permutation of its dimensions, with fewer than 5m
     products, and no published lower bound by others with leading coefficient above 24/5 over
     every field. We would be glad to learn of earlier work. Approximate (Dumitriu et al.,
-    arXiv:2610.13905) and commutative non-bilinear counts (Rosowski, arXiv:1904.07683) do not
-    give exact bilinear algorithms. Lower bounds: Yang (arXiv:2609.14393) proves R_K(m) >=
-    ceil((24m + 2)/5) for m >= 3, Tsyganov, Parkina, Samsonov and Rakhuba (arXiv:2609.22054)
-    also reach leading coefficient 24/5, and this repository's entry PALOMAR-2026-12-10-000009
-    proves 5 R_K(m) >= 24m + 7 for m >= 12 and 13 R_K(m) >= 63m. Eriksson's working paper (AIRR,
-    10 December 2026, not peer reviewed) treats an earlier moving-frame system of this
-    repository (223/46; 606/125 under an extra hypothesis); none of its results is used here. AI
-    PROVENANCE AND HUMAN INVOLVEMENT. Reported from the project's log and provenance table
-    (erkundung/stufe16/herkunftstabelle-pappus.md), not verified by the proof; details under
-    sources and automation. Claude Fable 5.2 (Anthropic) supplied the mathematical templates for
-    the construction theorem. ChatGPT, Codex and GPT Astra (OpenAI) produced the coefficient
-    certificates, most of the certificate and bound files in Lean and the inequalities behind
-    statements (5) and (6). Claude Code (Claude Opus 5.5, Anthropic) wrote the Lean files of the
-    construction theorem, of the lower bound 165/34 and this entry's Challenge and Solution; a
-    Claude Opus 5.5 session drafted this text. Justus Jeserigk (ORCID 0000-0002-4796-075X)
-    coordinated the project. No human wrote or reviewed the mathematical arguments or the Lean
-    proofs. Independent examination is welcome. OPEN QUESTIONS. Over GF(2), statement (5) gives
-    R_K(m) = 5m for 3 <= m <= 6, and earlier entries of this repository prove R_K(7) = 35 and
-    R_K(8) = 40 over every field. It is open whether a saving occurs for some 9 <= m <= 15 over
-    GF(2) or for some 9 <= m <= 12 under H_K, and whether the limit over GF(2) is below 79/16.
-    For fields satisfying H_K, the bounds proved here do not determine the exact ranks at widths
-    25 and 99 or the exact limit.
+    arXiv:2610.13905) and commutative non-bilinear counts (Rosowski, arXiv:1904.07683) do not by
+    themselves give exact bilinear algorithms of the same length. Lower bounds: Yang
+    (arXiv:2609.14393) proves R_K(m) >= ceil((24m + 2)/5) for m >= 3, Tsyganov, Parkina,
+    Samsonov and Rakhuba (arXiv:2609.22054) also reach leading coefficient 24/5, and this
+    repository's entry PALOMAR-2026-12-10-000009 proves 5 R_K(m) >= 24m + 7 for m >= 12 and 13
+    R_K(m) >= 63m. Eriksson's working paper (AIRR, 10 December 2026, not peer reviewed) treats
+    an earlier moving-frame system of this repository (223/46; 606/125 under an extra
+    hypothesis); none of its results is used here. AI PROVENANCE AND HUMAN INVOLVEMENT. Reported
+    from the project's log and provenance table (erkundung/stufe16/herkunftstabelle-pappus.md),
+    not verified by the proof; details under sources and automation. Claude Fable 5.2
+    (Anthropic) supplied the mathematical templates for the construction theorem. ChatGPT, Codex
+    and GPT Astra (OpenAI) produced the coefficient certificates, most of the certificate and
+    bound files in Lean and the inequalities behind statements (5) and (6). Claude Code (Claude
+    Opus 5.5, Anthropic) wrote the Lean files of the construction theorem, of the lower bound
+    165/34 and this entry's Challenge and Solution; a Claude Opus 5.5 session drafted this text.
+    Justus Jeserigk (ORCID 0000-0002-4796-075X) coordinated the project. No human wrote or
+    reviewed the mathematical arguments or the Lean proofs. Independent examination is welcome.
+    OPEN QUESTIONS. Over GF(2), statement (5) gives R_K(m) = 5m for 3 <= m <= 6, and earlier
+    entries of this repository prove R_K(7) = 35 and R_K(8) = 40 over every field. It is open
+    whether a saving occurs for some 9 <= m <= 15 over GF(2) or for some 9 <= m <= 12 under H_K,
+    and whether the limit over GF(2) is below 79/16. For fields satisfying H_K, the bounds
+    proved here do not determine the exact ranks at widths 25 and 99 or the exact limit.
   authors:
     - name: "Justus Jeserigk"
       github: "Justus42"
