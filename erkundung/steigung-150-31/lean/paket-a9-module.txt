@@ -135,3 +135,6 @@ steigung-150-31/lean/paket-pappus/PappusLift99Three.lean
 
 # Kernsatz für Pappus-Blöcke: Ergänzung
 steigung-150-31/lean/paket-kernsatz/KernsatzAlgebra.lean
+
+# Kernsatz für Pappus-Blöcke: Kernsatz
+steigung-150-31/lean/paket-kernsatz/KernsatzB.lean
