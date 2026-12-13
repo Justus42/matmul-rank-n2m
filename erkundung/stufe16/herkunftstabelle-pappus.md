@@ -85,7 +85,7 @@ Grundlage für den Absatz zur Herkunft im Endtext (Schritt 5 der Übergabe). Sta
 **hergeleitet (Prosa)** — Lean-Dateien:
 
 - Codex hat die Zertifikats- und Schrankendateien der Pappus-Kette geschrieben (#979 bis #1042) und die Hopcroft–Kerr-Konstruktion für ⟨3,2,9⟩ (#407).
-- Claude Code hat den Kernsatz (#1057, #1061, #1063), die Paarraumzeile (#955), und die Untergrenze 165/34 (#1066) geschrieben.
+- Claude Code hat den Kernsatz (#1057, #1061, #1063), die Paarraumzeile (#955) und die Untergrenze 165/34 (#1066) geschrieben.
 
 **hergeleitet (Prosa)** — Zertifikate: Codex hat die Verfahren für m = 14, 15 und 16 sowie für m = 17 erzeugt. ChatGPT hat die Verfahren für m = 13, die binären Verfahren für m = 16 und m = 18 und die F27-Verfahren für m = 25 erzeugt.
 
