@@ -64,7 +64,31 @@ Die Annahme `∃ a : K, a ≠ 0 ∧ a ≠ 1` schließt genau 𝔽₂ aus.
 
 ## Actions und Axiome
 
-PLATZHALTER
+Endstand der Lean-Dateien: Commit `13dd609` (danach ändert sich nur dieser Bericht). Lauf des Workflows „Lean build (erkundung packages paket-a9)“, ausgelöst per `workflow_dispatch` auf diesem Zweig:
+
+https://github.com/Justus42/matmul-rank-n2m/actions/runs/49083799099
+
+Alle Schritte erfolgreich (Bau, Prüfung auf `sorry`, Axiombericht), Dauer rund 35 Minuten. Bauzeiten aus dem Log:
+
+```text
+✔ Built YangBounds.PappusData99Gf3 (3.2s)
+✔ Built YangBounds.PappusCheck99Gf3 (419s)
+ℹ Built YangBounds.PappusLift99Three (1.4s)
+```
+
+Ausgabe von `#print axioms` in `PappusLift99Three.lean`:
+
+```text
+'MatMulRank.Pappus.rank99_upper_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatMulRank.Pappus.rank99_upper_of_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatMulRank.Pappus.rank99_bounds_of_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatMulRank.Pappus.rankSlope_upper_54_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatMulRank.Pappus.rankSlope_bounds_54_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Axiomscan des Workflows: `gf3_99_check` hängt an `propext, Quot.sound`, die 108 Teilprüfungen `gf3_99_i_j_k_c` an `propext`. Alle Sätze der drei neuen Module sind im Bericht des Workflows als Standard markiert.
+
+Verlauf: Ein erster Lauf (https://github.com/Justus42/matmul-rank-n2m/actions/runs/49081117315, Commit `2fd10c6`) scheiterte nicht an den neuen Dateien (`PappusCheck99Gf3` baute dort in 365 s), sondern an `PappusLift99.lean` aus #1046 (falsche Identität im Fall 𝔽₃(t), Rekursionstiefe). Nach Übernahme des Korrektur-Commits `e2abd78` aus #1046 setzt `PappusLift99Three.lean` wie dieser `set_option maxRecDepth 100000` vor den beiden Sätzen, die `algorithm` aufrufen.
 
 ## Nicht geleistet
 
