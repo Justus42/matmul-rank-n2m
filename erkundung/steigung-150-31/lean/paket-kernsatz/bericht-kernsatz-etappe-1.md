@@ -96,7 +96,12 @@ Lokaler Bau (Lean 4.36.0, Mathlib laut `lean/lake-manifest.json`), Ausgabe der `
 
 ## Lauf in Actions
 
-ACTIONS-LINK
+Stand `dd58a777` (Commit „Kernsatz: Ergänzung in Lean“), beide Läufe grün:
+
+- Pakete (`erkundung-pakete.yml`, baut `YangBounds.KernsatzAlgebra` mit Sorry-Prüfung und Axiomliste): https://github.com/Justus42/matmul-rank-n2m/actions/runs/49097944606
+- Eigenes Projekt `lean/`: https://github.com/Justus42/matmul-rank-n2m/actions/runs/49097944613
+
+Der folgende Commit ändert nur diesen Bericht.
 
 ## Offen
 
