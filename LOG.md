@@ -6650,3 +6650,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Eigene Rechnung: Die Inzidenzen der zehn Orte und sieben Geraden von Q11 über GF(11) stimmen mit Fables Tabelle überein. Satz W und die Farbaussage sind nicht gegengelesen.
 - Verbrauch: keine Subagenten, keine weitere Bridge-Anfrage (die Fortsetzung steht in Teil 460).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiundsechzigster Teil: Untergrenze in Lean, Gegenlesung von Satz W, Übergabe
+
+- PR #1042 (Codex, `paket-626-129`) habe ich durchgesehen, ohne Prüfung nach Abschnitt 5. Satzköpfe `lower_bound_slope_626_129` (Charakteristik 2) und `lower_bound_slope_626_129_all` (jeder Körper): 626·m ≤ 129·R. Beide Actions-Läufe grün, laut Log nur propext, Classical.choice und Quot.sound, kein `sorry`, nur neue Dateien und die Modulliste geändert.
+- Abgelegt unter `erkundung/steigung-fuenf/pappus/`: `chatgpt-gegenlesung-fable-satz-w.md` (Satz W trägt mit einer Reparatur beim Vierfachpunkt; Farbaussagen nicht allgemein; Rechnungen an F27, F40, F108) und `chatgpt-schraege-geradenraeume.md` (Q11 mit x = 2 bestätigt; bei e = 4 schräge Geradenräume mit Σw = 25, 26, aber keine passende Färbung gefunden; Suche unvollständig). Nicht selbst nachgerechnet.
+- Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-pappus-asymptotik-oben.md`. Übergabe `erkundung/begleitchat-uebergabe.md` auf den Stand von heute früh gebracht.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

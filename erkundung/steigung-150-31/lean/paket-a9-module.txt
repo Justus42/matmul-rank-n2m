@@ -107,3 +107,8 @@ steigung-150-31/lean/paket-pappus/PappusAsymptotic.lean
 
 # Pappus: obere Schranke der Asymptotik ohne Bedingung an zwei
 steigung-150-31/lean/paket-pappus/PappusAsymptoticUpper.lean
+
+# Paket 626/129
+steigung-150-31/lean/paket-626-129/SlopePureReturn.lean
+steigung-150-31/lean/paket-626-129/SlopePureLift.lean
+steigung-150-31/lean/paket-626-129/Slope626.lean
