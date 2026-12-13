@@ -14,7 +14,7 @@ Beim Einreichen auf Commit `bebced2bd2744fd7eef3a6438c330f8ff56bf6c1` meldete Pa
 ## Was du tust
 
 1. Arbeite auf einem eigenen Zweig von `stufe16`. Der Pull Request geht an `stufe16`.
-2. Ersetze `lean/palomarPappus/formalization.yaml` durch `erkundung/stufe16/yaml-kuerzung/formalization.yaml` von `main`, Byte für Byte. Die SHA-256 der Vorlage ist `826442f30e1d63cb96ab56319525a1ac7dd18b1936144eab437c512433b31b93`.
+2. Ersetze `lean/palomarPappus/formalization.yaml` durch `erkundung/stufe16/yaml-kuerzung/formalization.yaml` von `main`, Byte für Byte. Die SHA-256 der Vorlage ist `8759d918ab5422693a0977d7e75e4dd4ce996bf3fa44fb4c238fa496f371cba0`.
 3. Prüfe mit einem YAML-Parser und halte im Bericht fest:
    - `project.description` hat höchstens 9900 Zeichen;
    - jede Rolle unter `sources[*].contributors` hat höchstens 200 Zeichen;
