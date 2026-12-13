@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Übergabe des Begleitchats außerhalb der Stufen (Stand 12.12.2026, 10 Uhr; ältere Teile vom 10. und 09.12.2026)
+# Übergabe des Begleitchats außerhalb der Stufen (Stand 13.12.2026, 7:30 Uhr; ältere Teile vom 12., 10. und 09.12.2026)
 
 Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. Sie fasst Rolle, Regeln, Stand und offene Punkte zusammen. Maßgeblich bleiben `PROTOKOLL.md`, `CLAUDE.md` und `LOG.md`.
 
@@ -49,7 +49,49 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - **Weitere Modelle über die Bridge:** `openai/gpt-6.2-sol` (ein Viertel des Astra-Preises), Kimi, DeepSeek. Astra-Läufe kosteten zuletzt rund 0,50 US-$.
 - **Gemini-App:** Prompts kurz halten, sonst bricht die Antwort ab; Formeln als Text verlangen. Die Begleitdatei anhängen.
 
-## Neuester Stand (12.12.2026, 10 Uhr) – zuerst lesen
+## Neuester Stand (13.12.2026, 7:30 Uhr) – zuerst lesen
+
+Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Zertifikate und Berichte in `erkundung/steigung-fuenf/pappus/`, Lean in `erkundung/steigung-150-31/lean/` (CI grün, nur Standardaxiome). Der nächste LOG-Teil ist der **vierhundertdreiundsechzigste**.
+
+### Heute zuerst: Palomar-Eintrag (Justus reicht selbst ein; kein Agent ruft das Formular auf)
+
+1. Auf `main` nachsehen, was in Lean steht (Satzköpfe, Axiome, CI).
+2. Änderungsliste für `erkundung/palomar-entwurf-pappus.md` (dort noch 69/14 und 1722/355): R(⟨3,2,13⟩) = 64 für K ≠ F₂; 5m − ⌊m/13⌋, 5m − ⌊m/16⌋ und 5m − ⌊2m/25⌋; 122 ≤ R(⟨3,2,25⟩) ≤ 123 für K ≠ F₂, Steigung 123/25; Untergrenzen 626/129 für jeden Körper (falls PR #1042 gemergt), 1626/335 bei 2 ≠ 0; Existenz von λ_K = lim R/m. Wort „bilinear“; Eriksson (AIRR, 10.12.2026), Yang, Tsyganov u. a., MMC zitieren; Modellherkunft; kein menschlicher Mathematiker beteiligt; ORCID 0000-0002-4796-075X.
+3. Aussagenabgleich Lean gegen Text (Claude Code und Gemini, Schwerpunkt Definition von `tensorRank` und des bilinearen Verfahrens).
+4. F40/F108 (Steigung 54/11) als eigener späterer Eintrag.
+
+### Lean (erkundung, nicht nach 5.1 geprüft)
+
+- `paket-pappus`: Ränge 13–18, `rank25_upper_of_third`/`rank25_bounds_of_third` (|K| ≥ 3), `upper_bound_floor13/16/25`, `PappusAsymptotic.lean` mit `lower_bound_slope_558_115_all`, `rankSlope` (Fekete), `tendsto_rankSlope`, `rankSlope_lower`, `rankSlope_bounds` (2 ≠ 0: 1626/335 ≤ λ_K ≤ 123/25).
+- `paket-626-129` (PR #1042, Durchsicht in LOG-Teil 462): `lower_bound_slope_626_129` (CharP 2) und `lower_bound_slope_626_129_all` (jeder Körper). Grundlage `chatgpt-qy-rueckkehr-rand.md` in `erkundung/steigung-150-31/`.
+- Bereit: `erkundung/steigung-150-31/auftrag-lean-pappus-asymptotik-oben.md` (λ_K ≤ 123/25 auch in Charakteristik 2). Später: Lean für F108 (Zertifikat etwa fünfmal so groß wie F27).
+
+### Zertifikate (alle mit eigenen Prüfern nachgerechnet)
+
+- F27, ⟨3,2,25⟩ mit 123: ℚ (ℤ[1/6]), GF(3), GF(4), GF(9), GF(11), F₂(t), F₃(t) → jeder Körper ≠ F₂.
+- F40, ⟨3,2,37⟩ mit 182: nur GF(11).
+- F108, ⟨3,2,99⟩ mit 486: GF(11), ℚ (Nenner 6), GF(9), F₃(t), GF(4), F₂(t) → jeder Körper außer F₂ und GF(3); Steigung 54/11. Über GF(3) fehlen F108 Punkte (18 nötig, 13 da).
+- Prüfer: `begleitchat-pruefung-q-gf4.py` (ℚ, GF(4)), `-gf9.py`, `-f2t-allgemein.py`, neu `-fpt.py` (F_p(t), beliebiges p, exakt mit numpy), `-json.py` (GF(p), p als zweites Argument!), `-b1.py`, `-g2-unter-14.py`, Bau `begleitchat-f27-bau.py`, `begleitchat-f40-f108-bau.py`.
+
+### Theorie (Lesenotiz `begleitchat-lesenotiz-fable-dichte-bloecke.md` bis §24)
+
+- Fable `claude/fable-umleitung.md`: Atome, Flip-Paarung, ℓ ≥ 6e im Koordinatenmodell 𝔎 (gegengelesen, trägt mit Reparatur).
+- Fable `claude/fable-jenseits-k.md`: Satz W (ℓ ≥ 6e in jeder Geometrie bei Koordinaten-Geradenräumen), Kosten-6-Atome = Dreieck mit drei Transversalen. ChatGPT-Gegenlesung `chatgpt-gegenlesung-fable-satz-w.md`: trägt; Reparatur beim Vierfachpunkt; die Farb- und Sichtbarkeitsaussagen folgen nicht allgemein. In ganz 𝔐 offen.
+- Q11 (5,5e, schräge Geradenräume) erfüllt Rang, Stützung, Erzeugung, scheitert an den Farben (ChatGPT T-2: x = 2). T-3 (`chatgpt-schraege-geradenraeume.md`): 3601 schräge Überlebende bei e = 4 mit Σw = 25, 26, keine B1-kompatible Färbung in den geprüften Fällen; nichts unter Σw = 24 gefunden, nicht vollständig.
+- Gemini Deep Research `gemini-deep-research-querbezuege.pdf`: Kogarbe (s = σ_f + x), Stopping Sets, Pappus-Konfiguration, Tensorprodukt-Matroide; die Aussage „freie Netze erst ab GF(7)/GF(16)“ ist durch die GF(3)/GF(4)-Zertifikate überholt. Literatur dort ungeprüft.
+
+### Offen
+
+- 54/11 in ganz 𝔐 (Farbargument nötig); Doppelumleitung (Kosten 5) fällt unter Satz W, falls Koordinatenräume.
+- T-3 fortsetzen (Fortsetzungspunkt im ChatGPT-ZIP), F40 in weiteren Körpern.
+- Mail an Yang u. a. erst nach Justus' Entscheidung.
+
+### Bridge-Hinweise (12./13.12.)
+
+- `batch_job`-Abholung: `ref` muss ein **Zweigname** sein (bei 40-stelliger Commit-ID scheitert das Speichern) und ein offener oder frischer Zweig; sonst landet die Antwort auf einem gemergten Zweig.
+- Fable-Batches (effort high, 128000) enden oft nur mit Denken; Fortsetzung mit `continue_from` und „Liefere die Antwort.“ (Freigabe je Anfrage) kostet etwa 1,10 US-$, der erste Lauf etwa 2,90 US-$.
+
+## Stand 12.12.2026, 10 Uhr (älter)
 
 ### Kurz
 
