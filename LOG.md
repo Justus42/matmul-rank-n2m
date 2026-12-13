@@ -6669,3 +6669,4 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe `erkundung/begleitchat-uebergabe.md` um den Stand von 8:30 Uhr ergänzt.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Codex liefen über Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+- Nachtrag: Neu ist `erkundung/stufe16-protokollentwurf.md`, ein Entwurf für eine schlanke Stufe 16 ohne Orchestrator. Er gilt erst nach Freigabe durch Justus. `PROTOKOLL.md` und `CLAUDE.md` sind nicht geändert.
