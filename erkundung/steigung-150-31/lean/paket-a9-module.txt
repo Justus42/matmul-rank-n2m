@@ -153,3 +153,6 @@ steigung-150-31/lean/paket-kernsatz/KernsatzF.lean
 steigung-150-31/lean/paket-kernsatz/KernsatzEnd.lean
 # Paket 165/34
 steigung-150-31/lean/paket-165-34/Slope165.lean
+
+# Paket 54/11: Steigung des Pappus-Netzes mit Endlichkeitskorrektur
+steigung-150-31/lean/paket-5411/Upper5411.lean
