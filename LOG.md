@@ -6670,3 +6670,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Codex liefen über Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
 - Nachtrag: Neu ist `erkundung/stufe16-protokollentwurf.md`, ein Entwurf für eine schlanke Stufe 16 ohne Orchestrator. Er gilt erst nach Freigabe durch Justus. `PROTOKOLL.md` und `CLAUDE.md` sind nicht geändert.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierundsechzigster Teil: Stufe-16-Entwurf in zweiter Fassung, F₂-Ergebnisse, Radar
+
+- `erkundung/stufe16-protokollentwurf.md` überarbeitet: Teil B ist nach Entscheidung von Justus Pflicht, ohne eigene Wegprüfung. 54/11 ist aufgenommen. Vor der Einreichung kommen Red-Team-Runden mit Neon, Fable und Astra. `PROTOKOLL.md` und `CLAUDE.md` sind nicht geändert.
+- Abgelegt: `erkundung/chatgpt-palomar-pappus-v2.md` (ChatGPT, unverändert, SHA-256 beginnt mit `467803f0ab3b13b7`). Korrekturbedarf steht in der Lesenotiz §26.
+- Die Zertifikate aus PR #1049 (zweiter binärer 79er) habe ich mit dem eigenen Prüfer nachgerechnet, ohne Fehler. Die Flip-Graph-Suche aus PR #1051 fand nichts.
+- Zwei Arbeiten aus dem Radar gelesen (arXiv:2612.14593, 2612.09548). Beide berühren die Neuheitsaussage nicht.
+- Verbrauch: eine Bridge-Anfrage, Claude Fable als Batch (Konstruktionssatz), von Justus freigegeben. Keine Subagenten.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
