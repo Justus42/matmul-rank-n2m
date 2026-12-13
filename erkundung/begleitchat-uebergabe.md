@@ -104,6 +104,14 @@ Wird #1066 nicht rechtzeitig grün, gilt Variante B (626/129).
 5. Endtext für Palomar aus `erkundung/chatgpt-palomar-pappus-v3.md` mit den Korrekturen aus Lesenotiz §30, vorher eine Herkunftstabelle aus dem LOG (welcher PR von welchem Modell).
 6. Literaturwache am Einreichungstag.
 
+### Nach der Einreichung vormerken (13.12.2026, 18 Uhr)
+
+- **Gegenlesen und in die Planung einbeziehen:** zwei Vorarbeiten von ChatGPT mit DOT, beide nicht gegengelesen.
+  - `erkundung/steigung-fuenf/pappus/chatgpt-c7-barriere-m21.md`: Barriere für drei gleich orientierte C7-1-Kopien bei m = 21 über GF(3). Mit diesen Kernen und Satz A/A′ sind 102 Produkte nicht erreichbar, die Bilanz bleibt bei höchstens 80 statt 81. Das ist keine Ranguntergrenze. Die Skripte in den Anhängen A und B sind ungeprüft.
+  - `erkundung/steigung-150-31/quadratisch/chatgpt-39-8-gerichteter-fehler.md`: Die alte 39/8-Route in Charakteristik ≠ 2 bleibt offen. Die Lücke ist als relative Inzidenzaussage im richtigen Quotienten genau benannt, am Rand fehlen 357 Einheiten. Neu ist die ungeprüfte Prosazeile (VI′) mit dem Abzug 20p_Y.
+- **Paket O (A₉):** Auftrag `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-o.md`. Merge erst nach der Einreichung. Danach ist R(⟨3,2,9⟩) = 45 über jedem Körper in Lean, und Breite 9 fällt aus den offenen Fragen des Eintrags heraus.
+- **Paket 54/11** (#1082) und der zweite Eintrag zum Konstruktionssatz, siehe oben.
+
 ### Nebenstränge
 
 - **A₉ (m = 9):** Auftrag Paket N liegt als `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-n.md` vor und geht an eine frische Claude-Code-Sitzung (Basis `main`). Danach Paket O (NoCaseA und Gleichheit über jedem Körper).

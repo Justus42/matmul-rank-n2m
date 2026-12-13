@@ -6837,3 +6837,85 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: unverändert 4 Claude-Code-Sitzungen von 10 vergeben, 1 Fremdmodell-Anfrage von 3, keine Subagenten.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `verfahren/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Vorbereitung der Red-Team-Runden: Auftrag (Begleitchat)
+
+- Abgelegt: `erkundung/stufe16/redteam/auftrag-redteam.md`. Darin stehen ein gemeinsamer englischer Anfragetext für Neon, Fable und Astra 6.3 und die Leseliste: Challenge, Solution, YAML und der öffentliche Abschnitt I des Eintragstexts. Alle Leser bekommen denselben Commit von `stufe16` nach S16-05, auf einem Lesezweig mit nur dieser einen zusätzlichen Datei.
+- Astra läuft wie im Protokoll vorgesehen über die Bridge, nicht über Codex. Codex sähe im Repo die Vorgeschichte, und das Protokoll verlangt Leser ohne Herkunft.
+- S16-05 (läuft): Die Sitzung hat gemeldet, dass die YAML auf Dateien verweist, die nur auf `main` lagen. Mit Pull Request 1085 ist `main` nach `stufe16` gemergt, dabei ohne Änderung unter `lean/` und `.github/` und ohne Änderung an einer der 42 Quelldateien. Absprache: `review.notes` zitiert die Läufe auf `1a47909` und nennt genau, welche Pfade auf dem Einreichungs-Commit byte-gleich sind. Der Schlusslauf nach Protokoll läuft per `workflow_dispatch` auf dem Kopf von `stufe16` nach dem Merge der YAML. Dasselbe Muster gilt nach S16-06 für den Endcommit.
+- Verbrauch: unverändert 4 Claude-Code-Sitzungen von 10, 1 Fremdmodell-Anfrage von 3.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiundsiebzigster Teil: Paket 54/11
+
+- PR #1082 (Claude Code, an `main`) durchgesehen, ohne Prüfung nach Abschnitt 5. In `paket-5411/Upper5411.lean` stehen `upper_54_11` (11·R(m) ≤ 54m + 21) und `upper_54_11_ceil` (R(m) ≤ (54m + 10)/11 + 1), beide unter ∃ a ∉ {0, 1} und für m ≥ 3. Der Lauf 49117738702 auf `b71d655` ist grün, nur Standardaxiome. Geändert sind nur das Paket, sein Bericht und die Modulliste. Den Wert 21 erreichen laut Bericht die Reste 87 und 98, das deckt sich mit meiner Rechnung vom selben Tag.
+- Nicht Teil der Einreichung in Stufe 16.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Red-Team-Runden: Entscheidung zur Reihenfolge, Lesestand (Begleitchat)
+
+- **Durchsicht S16-05** (Pull Request 1088 an `stufe16`, gemergt, Kopf `e363ec8`): Geändert sind nur `lean/palomarPappus/formalization.yaml` und die neue Abhängigkeitsliste `lean/prosa/s16_abhaengigkeiten.md`. Der Inhalt der YAML entspricht dem Eintragstext auf `main`. `review.notes` zitiert die Läufe auf `1a47909`, alle grün: Bau 49118101300, Zweitlauf 49118101331, Comparator 49118101347 mit NanoDa, B-016 49118101341. Offen bleiben drei Platzhalter: zweimal die Literaturwache, einmal das Red-Team. Den Zweitlauf 49110483286 aus S16-01 habe ich als success nachgesehen.
+- **Entscheidung von Justus** (13.12.2026, 17:11 MEZ, im Wortlaut): „Jetzt Red Team, ein Schlusslauf am Ende“. Abweichung von der Reihenfolge in Abschnitt 3, Stufe 16: Die Red-Team-Runden lesen den Stand nach S16-05 vor dem Schlusslauf. S16-05 stößt keinen eigenen Schlusslauf an. Der einzige Schlusslauf läuft nach S16-06 auf dem Einreichungs-Commit, mit allen vier Workflows. Lean ist auf `e363ec8` byte-gleich zu `1a47909`, wo alle Läufe grün sind.
+- **Lesestand der Red-Team-Runden:** Zweig `redteam-lesestand` bei `b94cca5`, das ist `e363ec8` plus eine einzige Datei `eintragstext-oeffentlich.md` im Wurzelverzeichnis. Sie enthält Abschnitt I des Eintragstexts von `main`, in I.5 ergänzt um die Läufe auf `1a47909` aus `review.notes`. Challenge, Solution und YAML sind dort byte-gleich mit `e363ec8`.
+- Verbrauch: 4 Claude-Code-Sitzungen von 10 vergeben (S16-01, S16-02, S16-03, S16-05; S16-04 war die Sol-Anfrage), 1 Fremdmodell-Anfrage von 3, keine Subagenten.
+## 13.12.2026 · Stufe 16, Red-Team-Runden: Antworten, Eintragstext Fassung 3, Auftrag S16-06 (Begleitchat)
+
+- Abgelegt unter `erkundung/stufe16/redteam/`:
+  - Fable: `claude/fable-redteam.md`; Batch `claude:msgbatch_018Lk95mFoL7Ehnk41Ad71zy`, von Justus freigegeben um 17:12, ~0,90 US-$ nach Schätzung der Bridge;
+  - Astra 6.3: `openrouter/astra-redteam.md`; Batch `openrouter:batch-1797178378-PoxOo9Vtm69j2VyDdSVf`, freigegeben um 17:12, 0,33 US-$;
+  - Neon über Antigravity: `antigravity/neon-redteam-teil1.md` und `antigravity/neon-redteam-teil2.md` (bricht in N3.9 ab).
+- Ergebnis: Keiner der drei Leser findet einen Fehler in den neun Lean-Aussagen. Die Funde zu Eintragstext und YAML sind in `antworten.md` beantwortet, jeder mit Fundnummer: Neon 17, Fable 32, Astra 47. Die meisten sind übernommen, einige begründet abgelehnt. „Blocking“ waren:
+  - die Probe-Formulierung (Neon, Astra): übernommen;
+  - der Verweis auf den Endcommit und den nicht vorhandenen Bericht `s16_05_schlusslauf.md` (Neon, Fable): übernommen;
+  - F15 und F16 bei Astra, Prüfbarkeit aus vier Dateien: begründet, Formulierung angepasst.
+- Den Befund zu R(7) und R(8) über jedem Körper habe ich in den Challenge-Dateien nachgesehen (nur `[Field K]`).
+- Eintragstext Fassung 3 (`erkundung/stufe16/eintragstext-pappus.md`). Challenge und Solution bleiben unverändert, der Aussagen-Abgleich über `d4e7ece3…` gilt weiter.
+- Auftrag S16-06 abgelegt: `erkundung/stufe16/s16-06-auftrag-abschluss.md`. Er umfasst Literaturwache, Nachtrag in der YAML und den einzigen Schlusslauf auf dem Einreichungs-Commit.
+- Verbrauch: 4 Claude-Code-Sitzungen von 10 (S16-06 wird die fünfte), 3 Fremdmodell-Anfragen von 3 (Sol, Fable, Astra), keine Subagenten. Neon lief über Antigravity.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreiundsiebzigster Teil: zwei Vorarbeiten abgelegt, Auftrag für Paket O
+
+- Abgelegt, unverändert bis auf die verlangte erste Zeile beim zweiten Text:
+  - `erkundung/steigung-fuenf/pappus/chatgpt-c7-barriere-m21.md` (ChatGPT mit DOT): Barriere für drei C7-1-Kopien bei m = 21 über GF(3), keine Ranguntergrenze;
+  - `erkundung/steigung-150-31/quadratisch/chatgpt-39-8-gerichteter-fehler.md` (ChatGPT mit DOT): Die 39/8-Route bleibt offen, die Lücke ist genau benannt.
+
+  Beide sind nur überflogen, weder gegengelesen noch nachgerechnet. In der Übergabe sind sie für nach der Einreichung vorgemerkt.
+- Neuer Auftrag an Claude Code: `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-o.md`, Paket O der A₉-Kette nach dem Bauplan (NoCaseA in Charakteristik 2, R(⟨3,2,9⟩) = 45 über jedem Körper). Er läuft parallel zu Stufe 16, aber nur auf `main` unter `erkundung/`, und wird erst nach der Einreichung gemergt.
+- Übergabe ergänzt: Abschnitt „Nach der Einreichung vormerken“.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief über Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Eintragstext: Abstract gestrafft (Begleitchat)
+
+- Auf Nachfrage von Justus gestrafft, weil das Abstract am meisten gelesen wird. Die Inhalte sind dieselben wie in Fassung 3, nur Doppelungen sind entfernt und die Reihenfolge ist neu: Hauptaussage, Priorität, exakte Ränge, dann die übrigen Schranken, dann Methode und Herkunft. Kein neuer Anspruch. Die Red-Team-Leser hatten das Abstract der Fassung davor gelesen; die Funde dazu (Fa1.1, Fa1.7, N1.7, N3.6, N3.8, F1, F2, F6) sind weiter erfüllt.
+- S16-06 (Pull Requests 1092 an `main`, 1093 an `stufe16`) übernimmt das neue Abstract in `project.description`, bevor 1093 gemergt wird.
+- Abweichungen aus S16-06, mitgetragen:
+  - Der Satz zur Byte-Gleichheit ist auf `.lean`-Dateien unter `lean/` eingeengt, weil über `main` neue `.lean`-Dateien unter `erkundung/` nach `stufe16` kamen (Pakete N und 54/11);
+  - der Umfang von `project.description` ist genau benannt;
+  - die Astra-Version der Herleitung bleibt getrennt vom Red-Team-Leser.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Eintragstext: sprachliche Gegenlesung des Abstracts (Begleitchat)
+
+- Auf ausdrückliche Anweisung von Justus (18:13 MEZ: „Schick das Abstract nochmal Gemini und Fable via Bridge zum gegenlesen, vor allem sprachlich“) gingen zwei Bridge-Batches raus. Sie liegen außerhalb des Fremdmodell-Budgets der Stufe, das schon ausgeschöpft war, und betreffen nur die sprachliche Gegenlesung eines Texts unter `erkundung/`:
+  - Fable, `claude:msgbatch_01M4GJtHKpT2SZofvLa3c9A2`, ~0,19 US-$;
+  - Gemini 4 Neon, `gemini:batches/ws1e6e6nra3q5t7cnkbbwhj6has08kfhadfc`, ~0,07 US-$.
+
+  Antworten unter `erkundung/stufe16/abstract/`.
+- Endfassung des Abstracts im Eintragstext, aus beiden Vorschlägen zusammengeführt:
+  - R(m) ist jetzt definiert;
+  - die Quelle der unteren Schranke für die exakten Ränge ist genannt (5R(m) ≥ 24m + 7 für m ≥ 12; beide Leser fanden die Herkunft der Werte 69, 74, 79 unklar);
+  - die Bereiche von m sind bei allen Schranken genannt;
+  - „all larger widths“ ist zu „all other widths m ≥ 3“ geworden;
+  - „nine statements“ ist erklärt;
+  - die Sätze sind aufgeteilt.
+
+  Kein neuer Anspruch, keine Zahl geändert.
+- S16-06 überträgt die Endfassung in `project.description` vor dem Merge von Pull Request 1093.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
