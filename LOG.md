@@ -6806,3 +6806,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Die Restabschätzung s − 11⌊2s/25⌋ ≤ 21 habe ich mit einem Programm nachgerechnet, ebenso die Blockschranke für 3 ≤ m < 3000. Das Maximum 21 liegt bei s = 98.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Vorbereitung der Red-Team-Runden: Gegenlesung des Eintragstexts, Fassung 2 (Begleitchat)
+
+- Abgelegt: `erkundung/stufe16/chatgpt-gegenlesung-eintragstext.md` (ChatGPT, unverändert, Auftrag vom Begleitchat). ChatGPT findet keine Abweichung zwischen den neun Lean-Aussagen und dem Text, verlangt aber Korrekturen in Abstract, Methoden, Literatur, Prüfung und Herkunft. Dazu kommt eine Prioritätssuche: Kataloge, Flip-Graph-Arbeiten, AlphaTensor, AlphaEvolve. Sie findet kein früheres exaktes bilineares Verfahren unter 5m für ⟨3,2,m⟩ oder eine Permutation. Laut ChatGPT ist die Suche nicht vollständig, die Restlücken sind in §2.3 aufgeführt.
+- Nachgesehen in den Lean-Quellen:
+  - M3: `F108` ist ein `PairedSystem 18 27` mit 108 Kerntermen, `exists_realization` gilt je Körper. Meine Angabe „108 Punkte“ war falsch.
+  - M5: `hopcroft_kerr` gilt für alle m ≥ 3.
+  - M6: `lower_bound_slope_165_34_all` unterscheidet Charakteristik 2 von Charakteristik ≠ 2, wo es über 1626/335 läuft.
+
+  Alle drei Funde stimmen. Yangs Titel und Schranke habe ich auf arXiv nachgesehen.
+- Eintragstext, Fassung 2: Alle Funde sind eingearbeitet. Der Prioritätssatz steht weiter im Abstract, als „We are not aware of …“, zusammen mit den Breiten, ab denen die Ersparnis gilt.
+- Verbrauch: unverändert. ChatGPT lief über Justus.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
