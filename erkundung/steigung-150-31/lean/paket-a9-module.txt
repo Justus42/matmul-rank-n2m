@@ -133,11 +133,18 @@ steigung-150-31/lean/paket-pappus/PappusData99Gf3.lean
 steigung-150-31/lean/paket-pappus/PappusCheck99Gf3.lean
 steigung-150-31/lean/paket-pappus/PappusLift99Three.lean
 
+# Paket M
+steigung-150-31/lean/paket-a9-m/RigidCubicsM.lean
+steigung-150-31/lean/paket-a9-m/RigidQuadricM.lean
 # Kernsatz für Pappus-Blöcke: Ergänzung
 steigung-150-31/lean/paket-kernsatz/KernsatzAlgebra.lean
 
 # Kernsatz für Pappus-Blöcke: Kernsatz
 steigung-150-31/lean/paket-kernsatz/KernsatzB.lean
 
+# Kernsatz für Pappus-Blöcke: Netzfamilie und Endpunkte
+steigung-150-31/lean/paket-kernsatz/KernsatzNet.lean
+steigung-150-31/lean/paket-kernsatz/KernsatzF.lean
+steigung-150-31/lean/paket-kernsatz/KernsatzEnd.lean
 # Paket 165/34
 steigung-150-31/lean/paket-165-34/Slope165.lean
