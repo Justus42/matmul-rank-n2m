@@ -6733,3 +6733,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe aktualisiert, für einen neuen Chatverlauf des Begleitchats.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Antigravity liefen über Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Start der Stufe 16: Startnachricht, Sammelzweig, Auftrag zur Portierung (Begleitchat als Koordination und Schreibhand, in Git und Actions nachgesehen)
+
+- **Startnachricht von Justus** am 13.12.2026 um 13:10 MEZ (12:10 UTC), im Wortlaut: „Start Stufe 16 (Protokoll 0.20). Variante der universellen Untergrenze: 165/34 (paket-165-34 grün auf main). Beweisweg für 486: Konstruktionssatz (paket-kernsatz grün auf main).“ Kopfzeile von `PROTOKOLL.md` auf `main`: „Version 0.20“.
+- **Stand von `main`:** `9375494`, Merge von Pull Request 1066 (12:10:00 UTC). Die Läufe auf dem Kopf `055bf4d` des Pull Requests: 49104895512 („Lean build (own project lean/)“) success, 49104895522 („Lean build (erkundung packages paket-a9)“, mit `paket-kernsatz` und `paket-165-34`) success. Auf `9375494` selbst liefen bei diesem Eintrag noch 49107792522 und 49107792671 (push). Ihr Ergebnis trage ich nach. Ist einer davon nicht grün, melde ich das Justus wegen der Variante nach Abschnitt 3.
+- **Sammelzweig `stufe16`** aus `main` bei `9375494` angelegt (12:12 UTC), ohne weitere Änderung. Die Aufnahme in die Workflows ist Schritt 1 des Auftrags S16-01.
+- **Auftrag S16-01** (Portierung, Aussagen-Datei, Lösungsdatei, Comparator- und Palomar-Konfiguration) an eine frische Claude-Code-Sitzung: `erkundung/stufe16/s16-01-auftrag-portierung.md`. Die SHA-256-Tabelle des Importabschlusses kommt aus dem Bericht dieses Auftrags. Ich trage sie als Nachtrag zu diesem Eintrag ein.
+- Mein eigener Lauf über die Importe, als Hinweis im Auftrag und ohne Status: Mit den Wurzeln `KernsatzEnd`, `Slope165`, `PappusHeadline`, `PappusAsymptotic`, `PappusRank13`, `PappusRank14`, `PappusFloor16` und `PappusFloor` kommen 44 Dateien aus `erkundung/` in den Abschluss, keine F108-Datei darunter. Jede `.lean`-Datei im Repo hat einen `module`-Kopf. Die längste hat 3764 Zeilen.
+- Offen neben der Stufe: Pull Request 1070 (A₉ Paket N, an `main`, nur `erkundung/`) wartet auf den Merge durch Justus, per Squash.
+- Verbrauch: 0 Claude-Code-Sitzungen von 10, 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
