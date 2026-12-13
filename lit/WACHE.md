@@ -1644,3 +1644,159 @@ Nicht gefunden: keine neue Fassung von 2609.14393 oder 2609.22054; kein neuer Co
 ### Einschränkungen
 
 Keine Vollständigkeit garantiert. ECCC, mathnet.ru und hexagonmath.org nicht gesichtet. Von Zenodo nur Datensätze, die die Anfragen liefern; von MathOverflow nur die neuesten Treffer. Palomar nur, was die Schnittstelle zum Stand `revision` 2176 liefert. Die Volltexte von Yang und Tsyganov u. a. wurden nur an den Sätzen, der Einleitung und der genannten Beweisstelle gelesen, nicht im Ganzen geprüft. Die cs.CC-Liste für Dienstag, 08.12.2026, war zur Zeit der Wache nicht erschienen.
+
+## 13.12.2026 (Stufe 16, Auftrag S16-06)
+
+Auftrag S16-06 (Literaturwache, Nachtrag in der YAML, Schlusslauf), Schritt 1. Grundlage: `PROTOKOLL.md` Version 0.20, Abschnitt 7 und Abschnitt 3, Stufe 16 (Literaturwache mit Zusatzfrage, Abbruchregel 3). Eine Claude-Code-Sitzung, Zweig `claude/pensive-brown-vifjx2` aus `main` bei `38d0274`. Keine Subagenten, keine Fremdmodell-Anfrage. Nur lesende GET-Abfragen mit curl und git über den Proxy der Umgebung, ohne gesetzten User-Agent (keine geänderte Browser-Kennung). Kein Formular, keine Anmeldung, keine Einreichung, kein Kontakt nach außen. Uhrzeiten sind Ausgaben von `date -u` in der Sitzung. Diese Wache setzt keinen Status; den Status setzt Justus.
+
+Stichtag und Vergleichsstand ist die letzte Wache, `lit/LESUNG-2026-12-08-S15.md` (S15-R1-D, 08.12.2026, Abfragen 13:55 bis 14:01 UTC): arXiv:2609.14393 v3, arXiv:2609.22054 v1, fallnlove/mm325_proof `759cf4a8`, openai/math `231fff3d` (736 Manuskripte, 376 Familien), dronperminov/FastMatrixMultiplication `d57975dc`, wcgbg/tensor-rank-lower-bound `9db3d215`, mkauers/matrix-multiplication `12c26b29`, solven-eu/matmulcatalog `703a136b`, Sergio280/lean-kronecker-tensor-rank `39799dfb`, cs.CC-Liste vom 08.12.2026, FMM-Lille Haupttabelle `Last-Modified` 01.12.2026 10:29:32 GMT mit 3487367 Byte, Register Palomar 2342 Einträge, `revision` 2270, neuester Eintrag PALOMAR-2026-12-08-000052 (13:22:18Z).
+
+Vorarbeit ohne Status, nur als Liste nachzusehender Stellen gelesen: `erkundung/stufe16/chatgpt-gegenlesung-eintragstext.md` (Abschnitt 2, Prioritätssuche, Stand 13.12.2026), `erkundung/literatur/gemini-deep-research-3-2-m-2026-12-13.pdf` (per Stichwortsuche), `erkundung/literatur/` und `erkundung/radar/` nur dem Namen nach. Was dort steht, gilt hier nicht als gegeben.
+
+**Zusatzfrage** (Abschnitt 3, Stufe 16): Ist ein bilineares Verfahren für ⟨3,2,m⟩ oder eine Permutation des Formats mit weniger als 5m Produkten für ein m ≥ 3 bekannt, und über welchen Körpern?
+
+**Maßstab Abbruchregel 3** (Stufe 16): Sie greift, wenn eine fremde Arbeit ein Verfahren für ⟨3,2,m⟩ mit weniger als 5m Produkten enthält, oder eine fremde Untergrenze mit Steigung von mindestens 165/34 (≈ 4,8529) über jedem Körper. Eriksson (Lesenotiz §25) ist nach Abschnitt 3 kein solcher Fall.
+
+### Suchprotokoll
+
+Alle Abfragen am 13.12.2026 (Sonntag), 16:51 bis 16:58 UTC.
+
+**1. arXiv:2609.14393 und arXiv:2609.22054, Versionslisten** (16:51:03 UTC)
+
+- `curl -s https://arxiv.org/abs/2609.14393` → 200, 37942 Byte. Submission history wörtlich: „[v1] Sun, 13 Sep 2026 09:06:39 UTC (5 KB) [v2] Mon, 28 Sep 2026 08:46:13 UTC (7 KB) [v3] Mon, 12 Oct 2026 02:22:15 UTC (9 KB)“. Keine neue Fassung.
+- `curl -s https://arxiv.org/abs/2609.22054` → 200, 39128 Byte. Submission history wörtlich: „[v1] Fri, 18 Sep 2026 17:46:25 UTC (8 KB)“. Keine neue Fassung.
+
+**2. Repos über git** (16:51:05 UTC), `git ls-remote https://github.com/<repo> HEAD`, neue Stände mit `git clone --filter=blob:none --no-checkout` in leere Verzeichnisse des Arbeitsbereichs, nur gelesen:
+
+| Repo | HEAD | gegenüber S15-R1-D |
+|---|---|---|
+| fallnlove/mm325_proof | `759cf4a8524d4212e7832046204c90b9361ba2bb` | unverändert |
+| openai/math | `0a7d702ba75db81ba09de7600adeefcd637588c1` | **neu** (s. u.) |
+| dronperminov/FastMatrixMultiplication | `7f37bf8c87bc4cba5f0ab3a0a426ee5b833d6ee7` | **neu** (s. u.) |
+| wcgbg/tensor-rank-lower-bound | `9db3d215267932ba3e8801a10655a2d538ed13d8` | unverändert |
+| mkauers/matrix-multiplication | `12c26b29a5458e173813911fb4f2c2865fba841e` | unverändert |
+| solven-eu/matmulcatalog | `3b41d77f62787aae42dfdc69f1a612226647bea5` | **neu** (s. u.) |
+| Sergio280/lean-kronecker-tensor-rank | `39799dfb39af60d3c99516583c45628256d00f96` | unverändert |
+
+- **openai/math:** zwei neue Commits, `2c4c41b` („Add December 12 mathematics manuscripts and Lean formalizations“, 12.12.2026) und der Merge `0a7d702`. `CONTENTS.md`: „748 manuscripts covering 379 result families“ (vorher 736 und 376). Neue Familien 382 („Arithmetic tensor geometry, periods and transcendence“), 383 („Diophantine problems“), 384 („The extended Riemann hypothesis for Dedekind zeta functions“). Zwölf neue Verzeichnisse in `preprints/`, alle mit Datum 11.12.2026: Adelic comparison for tensors and Hodge filtrations; Algebraic independence of odd zeta values; Arithmetic tensor geometry; Effective Zilber–Pink for mixed Shimura varieties; Monodromy and algebraic relations among periods; Schanuel's conjecture; The Mumford–Tate conjecture for abelian varieties; The abc conjecture; The conjectures of Leopoldt and Gross–Kuzmin; The extended Riemann hypothesis for Dedekind zeta functions; The p-adic Schanuel conjecture; Vojta's conjecture and strong Bombieri–Lang. Die `main.tex` aller neuen Manuskripte nach `matrix multiplication|tensor rank|hopcroft|langle 3,2` durchsucht: Treffer nur in Literaturangaben und Beispielen zum Exponenten ω und zum asymptotischen Spektrum, nichts zu ⟨3,2,m⟩. Die neuen Lean-Dateien (fast nur `lean/OAI/NumberTheory`, `Geometry`, `AlgebraicGeometry`, `CategoryTheory`) enthalten nach Dateinamen nichts zu Matrixmultiplikation oder Tensorrang. Die neuen Familien in `CONTENTS.md` nennen keine Matrixmultiplikation.
+- **dronperminov/FastMatrixMultiplication:** zwölf neue Commits vom 08.12. und 12.12.2026 (neue Verfahren anderer Formate, darunter 2x5x8, 2x5x9, 2x6x7, 11x13x14, 14x14x16, „avivorly“- und „aviv-stack“-Verfahren). `docs/ranks.md` bei `7f37bf8c87bc4cba5f0ab3a0a426ee5b833d6ee7` gelesen: Zeilen `2x3x3` bis `2x3x16` in den Spalten ZT, Z und Q wörtlich 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, also überall genau 5m. Über alle 131 Verfahrensdateien des Baums mit einem Format aus {2, 3, m} im Namen: keine mit weniger als 5m Produkten.
+- **solven-eu/matmulcatalog:** 289 Commits im aktuellen Verlauf, laufende automatische Abgleiche bis 13.12.2026, 15:21 UTC. Der frühere Stand `703a136b` ist nach eigenem Abruf vorhanden, aber kein Vorfahr des neuen HEAD (Verlauf neu geschrieben). Gelesen bei `3b41d77`: `docs/catalog.json` (11853 Verfahren) hat 107 Verfahren der Form (2,3,m) mit 3 ≤ m ≤ 32, das Minimum je m ist genau 5m. `docs/cited-bounds.json` und `docs/derived-from-cited-bounds.json` nennen für (2,3,m), 3 ≤ m ≤ 32, Werte 4m + 2 („Islam 2009“, „Generalised Waksman; commutative-only“, und „Rosowski 2019 Thm 2/3 … commutative-only“, `commutative: true`). Das sind Verfahren im kommutativen Modell, keine bilinearen Verfahren im Sinn der Zusatzfrage. `docs/lower-bounds.json` nennt für (2,3,m) nur 15 bei m = 3 (Hopcroft–Kerr), 20 und über F₂ 19 bei m = 4, 14 über F₃ bei m = 3 (Bläser); keine Schranke mit Steigung in m.
+
+**3. Sedoglavics Tabelle (FMM-Lille)** (16:52:24 UTC)
+
+- `curl -s https://fmm.univ-lille.fr/` → 200, 3487367 Byte, `Last-Modified: Tue, 01 Dec 2026 10:29:32 GMT`, MD5 `9821513288ffbdaba5c34b1ea4eea97e`. Unverändert gegenüber S15-R1-D.
+- `curl -s https://fmm.univ-lille.fr/algo_32.html` → 200, 3479116 Byte, `Last-Modified: Wed, 04 Nov 2026 09:37:50 GMT`.
+- In beiden Seiten alle Tabellenzeilen ⟨a×b×c:r⟩ ausgelesen: je 30 Formate der Form (2,3,m), m = 3 bis 32, Minimum je m genau 5m (15, 20, …, 160). Keines darunter.
+- Einzelseiten → je 200: `2x3x7.html` (8754 Byte, 29.05.2026 18:30:16 GMT), `2x3x8.html` (4583 Byte, 18:30:30), `2x3x12.html` (4215 Byte, 18:30:59), `2x3x13.html` (10444 Byte, 18:31:05), `2x3x16.html` (4215 Byte, 18:31:24). Unverändert seit Mai 2026.
+
+**4. cs.CC** (16:52:39 UTC)
+
+- Sonntag, keine neue Tagesliste. Statt `…/list/cs.CC/new` die Wochenliste `curl -s "https://arxiv.org/list/cs.CC/pastweek?skip=0&show=2000"` → 200, 129223 Byte: Mo 07.12. (11), Di 08.12. (39), Mi 09.12. (20), Do 10.12. (11), Fr 11.12. (8) Einträge, alle Titel gelesen. Neu seit der Liste vom 08.12.2026 sind die 39 Einträge vom 09. bis 11.12. Zu Matrixmultiplikation nur 2612.16272 (Xu, Quantenalgorithmen zur Verifikation von Matrixprodukten; fachfremd). Zum Rang nur 2612.14818 (Orakelgrad; fachfremd). Nichts zu ⟨3,2,m⟩.
+
+**5. arXiv-Suche über die API** (16:52:53 bis 16:53:46 UTC), `https://export.arxiv.org/api/query?search_query=<q>&sortBy=<s>&sortOrder=descending&max_results=8`, alle 200:
+
+| q | sortBy | Gesamt | neu gegenüber S15-R1-D | Bewertung |
+|---|---|---|---|---|
+| `cat:cs.CC AND abs:"tensor rank"` | submittedDate | 57 | – | wie S15-R1-D |
+| `abs:"tensor rank" AND abs:"matrix multiplication"` | submittedDate | 33 | – | wie S15-R1-D |
+| `abs:"matrix multiplication" AND abs:rank` | lastUpdatedDate | 334 | 2612.16476, 2612.16414, 2611.31963v2, 2612.14593 | s. u.; die übrigen fachfremd |
+| `ti:"matrix multiplication"` | lastUpdatedDate | 670 | 2612.16272, 2612.14593, 2612.13422, 2612.13042 | s. u.; 2612.13422 und 2612.13042 (dünne Matrizen, fehlende Daten) fachfremd |
+| `abs:"Hopcroft" AND abs:"Kerr"` | lastUpdatedDate | 3 | – | 2609.14393v3, 2609.22054, 1209.2184 |
+| `abs:"tensor rank" AND abs:"lower bound"` | lastUpdatedDate | 54 | 2612.14642 | s. u. |
+| `abs:"bilinear complexity"` | lastUpdatedDate | 22 | – | neueste 2609.22054 |
+| `abs:"flip graph"` | lastUpdatedDate | 123 | 2612.14593, 2612.12239 | 2612.12239 fachfremd |
+| `abs:"matrix multiplication" AND abs:"scheme" AND abs:"rectangular"` | lastUpdatedDate | 7 | – | neueste 2609.05419v2, 2606.02480v2 |
+| `au:Perminov` | lastUpdatedDate | 65 | – | neueste 2611.31155 (23.11.2026) |
+| `au:Kauers AND abs:"matrix multiplication"` | lastUpdatedDate | 6 | – | neueste 2602.11041v3 (21.05.2026) |
+| `abs:"matrix multiplication" AND abs:"lower bound" AND abs:"rank"` | lastUpdatedDate | 51 | – | wie S15-R1-D |
+| `abs:"bilinear rank"` | lastUpdatedDate | 6 | – | neueste 2612.07975 |
+| `abs:"3x2" AND abs:"matrix multiplication"` | lastUpdatedDate | 1 | – | 1603.01372 |
+| `abs:"moving frame" AND abs:"tensor"` | lastUpdatedDate | 26 | – | fachfremd |
+| `abs:"AlphaEvolve" AND abs:"matrix multiplication"` | lastUpdatedDate | 4 | – | neueste 2608.16884, 2606.13408v3 |
+
+Zusammenfassungen über `…/api/query?id_list=2612.14593,2612.14642,2612.05729,2612.03901,2612.16272` → 200 (16:53:55 UTC) gelesen:
+
+- 2612.14593 v1 (Fu, Mortazavi, 09.12.2026, „Applying Reinforcement Learning to Fast Matrix Multiplication via Flip Graphs“): Rangreduktion durch Flip-Graph-Wege, übertragen auf T2,3,3, T2,3,4 und T3,3,3. Volltext `https://arxiv.org/pdf/2612.14593v1` → 200 (612540 Byte), mit `pdftotext` gelesen: Tabelle der erreichten Endränge „18 17 16 15“ für T2,3,3 und „24 23 22 21 20“ für T2,3,4. Also 15 und 20, genau 5m, nichts darunter.
+- 2612.14642 v1 (Ragel, 09.12.2026): Tensorrang der Determinante und Permanente n×n über F₂. Anderes Objekt.
+- 2612.05729 v1 (Luu, Medley, Manolios, 03.12.2026): ACL2-Formalisierung des Zusammenhangs des Flip-Graphen über F₂. Kein Rang für (2,3,m).
+- 2612.03901 v2 (Koyfman): Flip-Graphen für Produkte mehrerer Eingaben. Kein Rang für (2,3,m).
+- 2612.16272 v1: s. Punkt 4.
+
+**6. Register Palomar** (16:54:08 bis 16:54:54 UTC)
+
+- `curl -sS https://palomar-registry.org/` → 200, 6683 Byte. `https://www.palomar-registry.org/` → `000`, vom Proxy der Umgebung abgelehnt (403). Kein Umweg.
+- Gesamtes Register über `https://data.palomar-registry.org/api/v1/results` mit `?cursor=<next>` bis kein `next` mehr kam (16:54:12 bis 16:54:30 UTC): 108 Seiten, alle 200, 2691 Einträge, alle IDs verschieden, `totals` `{"results": 2691, "projects": 1994}`, `revision` 2642, `dropped` leer (S15-R1-D: 2342, `revision` 2270). 367 Einträge mit `published_at` nach 2026-12-08T13:22:18Z (darunter neue Fassungen älterer Einträge).
+- Dasselbe Fachmuster wie in S15-R1-D über den ganzen JSON-Datensatz jedes Eintrags: 22 Treffer, die 20 aus S15-R1-D und zwei neue:
+  - PALOMAR-2026-12-10-000009 (`registered`, Version 1, Autor Justus Jeserigk): der frühere Eintrag dieses Repos (24m + 7 ≤ 5R für m ≥ 12, 63m ≤ 13R). Keine fremde Arbeit.
+  - PALOMAR-2026-12-09-000002 (Yassir Essai): Spurinvarianten einer Zerlegung von ⟨3,3,3⟩. Nicht ⟨3,2,m⟩.
+- Muster zur Zusatzfrage und zur Steigung über alle 2691 Einträge (`165 ?/ ?34|1626 ?/ ?335|79 ?/ ?16|54 ?/ ?11|63 ?/ ?13|1647 ?/ ?340|402 ?/ ?83|24 ?m ?\+ ?7|24/5|4\.85|4\.84|606 ?/ ?125|223 ?/ ?46|150 ?/ ?31|fewer than 5 ?m|below 5 ?m|5m products|Pappus` u. a.): zwei Treffer. PALOMAR-2026-12-10-000009 (eigener Eintrag; „below 5m“ dort im Satz „The statements stay below 5m …“ über Untergrenzen) und PALOMAR-2026-11-21-000018 („fewer than 5 M(2^…) operations“ bei Matrixinversion; fachfremd).
+- Such-Schnittstelle `?q=<q>` (alle 200; gelieferte Einträge, davon neu seit S15-R1-D): `matrix multiplication` 25 (12-10-000009, 12-09-000002), `tensor rank` 25 (dazu 12-12-000026, 12-11-000067, 12-10-000055, alle fachfremd: Erreichbarkeit linearer Abbildungen, T-Count über F₂, Abstiegspolynome), `bilinear rank` 15 (dazu 12-13-000038, Ramsey-Multiplizität; fachfremd), `Hopcroft Kerr` 6, `3x2xm` 1, `Justus42` 7 (je nur 12-10-000009 neu), `flip graph` 7 (nichts neu).
+- `curl -sS https://data.palomar-registry.org/recent.json` → 200, 663366 Byte.
+- Kein Aufruf von submit.palomar-registry.org, kein Formular.
+
+**7. Zenodo** (16:55:06 bis 16:56:40 UTC)
+
+- `https://zenodo.org/api/records?q=<q> AND created:[2026-12-08T13:00:00 TO *]&sort=newest&size=25`, seitenweise vollständig, alle 200: `"matrix multiplication"` 37, `"tensor rank"` 35, `"bilinear" AND "rank"` 39, `"lower bound" AND "matrix"` 273, `"Hopcroft" AND "Kerr"` 0; zusammen 351 verschiedene Datensätze, alle Titel gelesen. Ganze Metadaten nach dem Muster aus S15-R1-D, erweitert um `165 ?/ ?34|1626|79 ?/ ?16|54 ?/ ?11|5 ?m products|fewer than 5`, durchsucht. Treffer nur fachfremd („slope“, „Yang“ in Physik und Analysis, „(3,2,5“ in einem Code-Datensatz 25041034, „24M“ in 25107465 zu Permanenten).
+- Beschreibungen gelesen (`https://zenodo.org/api/records/<id>`, 200; 25152468 erst beim zweiten Abruf, vorher 500):
+  - 24979807 (Peng, Wu, 08.12.2026 15:43 UTC, „All-field lower bounds for three small matrix multiplication tensors“): R(⟨3,3,4⟩) ≥ 26, R(⟨3,4,4⟩) ≥ 32, R(⟨4,4,4⟩) ≥ 37 über jedem Körper, mit Yangs R(⟨2,3,4⟩) = 20 als Eingabe. Keine Schranke mit Steigung für ⟨3,2,m⟩, kein Verfahren.
+  - 25108742 (Rudich, Rousseau): Software zu ⟨3,3,3⟩ über F₂. Nicht ⟨3,2,m⟩.
+  - 25081107 (Demin): strukturierte Matrixmultiplikation im Strassen-Bereich. Nicht ⟨3,2,m⟩.
+  - 25152468: Text vorwiegend auf Persisch, zum Exponenten ω. Nicht ⟨3,2,m⟩.
+  - Die übrigen Titel zu Matrixmultiplikation (Verfahren 5x7x25, 7x7x22, 4x17x22, 4x12x17, 6x16x19, 6x8x24, 6x12x17; Jet-Algebren; Oktonionen über F₂; Kreuzprodukt) betreffen andere Formate oder Algebren.
+
+**8. Weitere Quellen** (16:57:11 UTC)
+
+- MathOverflow: `…/search?q=%22tensor+rank%22+%22matrix+multiplication%22&tab=newest` → 200, Fragen 518171, 518080, 492800, 458779, 421890, 151058 (518174 aus S15-R1-D steht nicht mehr in der Liste). `…/search?q=%22Hopcroft%22+%22Kerr%22&tab=newest` → 200, 126164, 57725. Nichts Neues.
+- ECCC: `curl -sS https://eccc.weizmann.ac.il/reports/` ohne gesetzten User-Agent → `000`, „curl: (52) Empty reply from server“. Kein Versuch mit anderer Kennung. Nicht gesichtet.
+- Semantic Scholar, Zitate: arXiv:2609.14393 → 200, eine zitierende Arbeit (arXiv:2609.22054, bekannt); arXiv:2609.22054 → 200, keine.
+- Allgemeine Websuche (Suchwerkzeug der Sitzung, Modus standard, keine Seite abgerufen), wörtlich:
+  1. „"3x2" OR "2x3x" matrix multiplication bilinear algorithm fewer than 5m multiplications December 2026“ → Treffer arXiv:2609.22054, 2106.08090, 1904.07683, 1508.01110, 2609.18722, 2610.01639, 2601.05272, 2603.07280, 2609.32388, 2609.06725. Die Zusammenfassung des Werkzeugs nennt kein neues Verfahren für dieses Format.
+  2. „tensor rank <3,2,m> matrix multiplication lower bound slope 165/34 OR 1626/335 OR "4.85"“ → Treffer 2609.22054, 1112.6007, 2609.14393, 2603.07280, 2306.01718, 2410.20538, LIPIcs CCC 2026, 1102.0072 u. a. Keine Quelle mit 165/34, 1626/335 oder einer Steigung über 24/5 für ⟨3,2,m⟩.
+- Nicht versucht: airr.science (Eriksson; nicht in der Freigabeliste der Umgebung), mathnet.ru, hexagonmath.org.
+
+### Zusatzfrage: bilineares Verfahren für ⟨3,2,m⟩ oder eine Permutation mit weniger als 5m Produkten
+
+**In den erreichbaren Quellen nicht gefunden.** Für kein m ≥ 3 und über keinem Körper nennt eine fremde Quelle ein exaktes bilineares Verfahren für ⟨3,2,m⟩ oder eine Permutation mit weniger als 5m Produkten. Durchgesehen:
+
+- Sedoglavics Tabelle (Haupttabelle und `algo_32.html`, m = 3 bis 32);
+- Perminovs `docs/ranks.md` bei `7f37bf8c87bc4cba5f0ab3a0a426ee5b833d6ee7` (m = 3 bis 16, ZT, Z, Q) und sein ganzer Verfahrensbaum;
+- solven-eu/matmulcatalog bei `3b41d77` (m = 3 bis 32);
+- arXiv seit dem 08.12.2026 (Wochenliste cs.CC, API-Suche), darunter 2612.14593 mit 15 und 20 bei m = 3 und 4;
+- das Register Palomar, Zenodo seit dem 08.12.2026, openai/math, MathOverflow, die Websuche.
+
+Unter 5m liegen nur Zählungen in anderen Modellen: 4m + 2 im kommutativen Modell (Rosowski, arXiv:1904.07683; „Islam 2009“ im Katalog solven-eu als „commutative-only“). Sie sind keine bilinearen Verfahren im Sinn der Frage. Die Prioritätssuche der Vorarbeit (ChatGPT, 13.12.2026) kam zum selben Ergebnis; ihre Restlücken (AlphaTensor-Archive, Meta-Flip-Archiv von Kauers–Wood, Dumitriu u. a., nicht digitalisierte Literatur) hat diese Wache nicht geschlossen.
+
+### Fremde Untergrenze mit Steigung von mindestens 165/34 über jedem Körper
+
+**Nicht gefunden.** Die höchste fremde Steigung über jedem Körper bleibt 24/5 (Yang, arXiv:2609.14393 v3; Tsyganov u. a., arXiv:2609.22054 v1; beide ohne neue Fassung). Körperabhängige fremde Schranken (Ja'Ja'–Takche über F₂, Nazarov über F_q, nach S15-R1-D) liegen darunter. Die Steigung 63/13 im Register stammt aus diesem Repo (PALOMAR-2026-12-10-000009), ist keine fremde Arbeit und liegt unter 165/34.
+
+### Ergebnis für Abbruchregel 3
+
+**Abbruchregel 3 greift nicht**, soweit die erreichbaren Quellen reichen: kein fremdes Verfahren für ⟨3,2,m⟩ mit weniger als 5m Produkten, keine fremde Untergrenze mit Steigung von mindestens 165/34 über jedem Körper. Den Status setzt Justus.
+
+### Pflichtpunkte nach Abschnitt 7
+
+- arXiv:2609.14393: v3 vom 12.10.2026 bleibt die neueste. arXiv:2609.22054: nur v1 vom 18.09.2026.
+- fallnlove/mm325_proof `759cf4a8`: unverändert, keine neuen Commits.
+- openai/math `0a7d702`: zwei neue Commits (12.12.2026), drei neue Familien (382 bis 384) in `CONTENTS.md`, zwölf neue Verzeichnisse in `preprints/`; nichts zu ⟨3,2,m⟩.
+- cs.CC: Wochenliste bis Freitag, 11.12.2026; nichts zu ⟨3,2,m⟩.
+- Register Palomar: 2691 Einträge, `revision` 2642; neu zum Fach nur der Eintrag dieses Repos und einer zu ⟨3,3,3⟩.
+
+### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| arXiv (abs, list, pdf, export-API) | ja |
+| github.com über git | ja |
+| fmm.univ-lille.fr | ja |
+| palomar-registry.org, data.palomar-registry.org | ja |
+| www.palomar-registry.org | nein (Proxy, 403) |
+| zenodo.org (API) | ja (ein 500, beim zweiten Abruf 200) |
+| mathoverflow.net | ja |
+| api.semanticscholar.org | ja (Zitate) |
+| eccc.weizmann.ac.il | nein: `000`, „Empty reply from server“ |
+| airr.science, mathnet.ru, hexagonmath.org | nicht versucht |
+
+### Einschränkungen
+
+Keine Vollständigkeit garantiert. ECCC, airr.science, mathnet.ru und hexagonmath.org nicht gesichtet. Von Zenodo nur, was die Anfragen liefern. Palomar nur, was die Schnittstelle zum Stand `revision` 2642 liefert. Bei 2612.14593 nur die Tabellen zu den Endrängen gelesen. Die Websuche gibt Zusammenfassungen des Suchwerkzeugs wieder, keine gelesenen Seiten. Nicht digitalisierte Literatur und nicht veröffentlichte Verfahren sind nicht erfasst.
