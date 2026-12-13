@@ -19,6 +19,7 @@ on:
       - "erkundung/steigung-150-31/lean/paket-a9-module.txt"
       - "erkundung/steigung-150-31/lean/paket-a9-*/**"
       - "erkundung/steigung-150-31/lean/paket-354-73/**"
+      - "erkundung/steigung-150-31/lean/paket-kernsatz/**"
   push:
     branches: [main]
     paths:
@@ -27,6 +28,7 @@ on:
       - "erkundung/steigung-150-31/lean/paket-a9-module.txt"
       - "erkundung/steigung-150-31/lean/paket-a9-*/**"
       - "erkundung/steigung-150-31/lean/paket-354-73/**"
+      - "erkundung/steigung-150-31/lean/paket-kernsatz/**"
 
 permissions:
   contents: read
