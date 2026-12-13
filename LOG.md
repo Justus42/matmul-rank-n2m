@@ -6754,3 +6754,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: 2 Claude-Code-Sitzungen von 10 vergeben (S16-01, S16-02), 0 Fremdmodell-Anfragen, keine Subagenten.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Vorbereitung des Endtexts: Herkunftstabelle (Begleitchat)
+
+- Abgelegt: `erkundung/stufe16/herkunftstabelle-pappus.md`. Sie ordnet jeder der 44 Lean-Dateien des Importabschlusses und den 18 JSON-Zertifikaten den ersten Pull Request auf `main` und das ausführende Modell zu. Grundlage sind GitHub-API, LOG, Zweignamen und das Feld `origin`. Offen sind die Modellangabe bei #1007 und die Herkunft der Prosa-Vorlagen, die ich für den Endtext nachziehe.
+- Literaturwache: Justus verweist auf die Gemini-Deep-Research von heute (LOG-Teil vierhundertachtundsechzig). Für die Zusatzfrage nach Abschnitt 3 ist sie eine Grundlage. Die Punkte aus Abschnitt 7 und der Eintrag in `lit/WACHE.md` fehlen noch.
+- Verbrauch: unverändert 2 Claude-Code-Sitzungen von 10, 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
