@@ -721,3 +721,32 @@ Die Angaben sind nicht einzeln nachgeprüft. Der Bericht trennt „in der Quelle
 - Dumitriu et al. (Grenzrang) und Rosowski (kommutativ) in die Abgrenzung aufnehmen.
 - Eriksson nur mit einer überprüfbaren Fundstelle zitieren.
 - Die Literaturwache am Einreichungstag wiederholen.
+
+## 30. Nachtrag (13.12.2026, 12:45 Uhr): Paket M, Kernsatz auf main, Gegenlesung zu SQ, Palomar-Entwurf v3
+
+**übernommen (Quelle)** — Kernsatz Etappe 3 (PR #1063, Claude Code) ist gemergt, beide Läufe grün. Endpunkte `tensorRank_3_2_25_le`, `tensorRank_3_2_37_le` und `tensorRank_3_2_99_le` (123, 182, 486) unter ∃ a ∉ {0, 1}. Laut Bericht nur Standardaxiome, kein `native_decide`. Einschränkungen laut Bericht:
+
+- Formalisiert ist nur die Richtung „b ∉ {0, 1}, t ∉ {0, −1} ⇒ treu“, nicht Fables „genau dann“.
+- Satz C ist nicht allgemein formalisiert, nur sein Einsatz im Netz (für rk Ψ = 2ℓ).
+- Die 27 Paare von F108 hat ein Skript erzeugt; Lean prüft alle Bedingungen selbst mit `decide`.
+- Ob die Lean-Kerne dieselben Termlisten liefern wie die gespeicherten Verfahren, ist offen.
+
+Damit liegt der Kernsatz-Weg für 486 grün auf `main`, wie es Protokoll 0.20 für den Stufenstart verlangt.
+
+**übernommen (Quelle)** — Paket M der A₉-Kette (PR #1060, Claude Code) ist gemergt, beide Läufe grün. Schnittstelle für N: `outer_cubics_independent`, `outer_cubics_independent_exists`, `CubicData` mit `def_val`, `crd_ne_zero`, `rootCrd_normal_nonprop`, `card_dfc`. Der Auftrag für Paket N liegt als `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-n.md` vor (Weg ohne Bézout nach `chatgpt-a9-nr31-ohne-bezout.md`).
+
+**übernommen (Quelle)** — Antigravity (Gemini) hat Abschnitt 2.2 von `chatgpt-kernsatz-sternquotient.md` gegengelesen (`antigravity-gegenlesung-sternquotient.md`, PR #1068, gemergt). Alle vier Schritte tragen, über jedem Körper einschließlich Charakteristik 2. Vermerk: Die Schlitzidentität aus Satz A ist im SQ-Bericht nur zitiert, nicht ausgeschrieben; Antigravity hat sie direkt über drei Rang-eins-Projektoren bestätigt. Damit ist SQ außerhalb von OpenAI gegengelesen. SQ gehört nicht in die laufende Einreichung (Etappe 4 in Lean später).
+
+**übernommen (Quelle)** — PR #1066 (165/34): Nach den Merges von #1063 und #1060 gab es wieder einen Konflikt in der Modulliste. Ich habe ihn durch einen Merge von `main` gelöst (Commit `055bf4d`), beide Blöcke behalten, kein Force-Push. Die Läufe stehen neu an.
+
+**übernommen (Quelle)** — Palomar-Entwurf v3 von ChatGPT, unverändert abgelegt als `erkundung/chatgpt-palomar-pappus-v3.md` (SHA-256 beginnt mit `451ece87418ddf84`). Er folgt Stufe 16 (neun Aussagen, Variante A 165/34 oder B 626/129, Kernsatz-Weg oder drei Zertifikate).
+
+**hergeleitet (Prosa)** — Korrekturen für die Endfassung:
+
+1. Die Fundstelle des früheren Eintrags (I.8, II.2) ist `https://palomar-registry.org/entry?id=PALOMAR-2026-12-10-000009`, nicht die Seite unter open-research-index.vercel.app.
+2. Bei Variante A fehlt die Lean-Arbeit zu 165/34 (PR #1066, Claude Code) in den Credits und PR-Listen (II.2, II.3).
+3. Frühere Lean-Arbeit von Codex (zum Beispiel #1042 zu 626/129) fehlt. v3 lässt die Formalisierer der Untergrenzen selbst offen. Vor dem Endtext eine Herkunftstabelle aus dem LOG bauen: welcher PR von welchem Modell.
+4. Release-Wahl: Der Kernsatz-Weg ist grün auf `main`. 165/34 hängt am Lauf von #1066 auf dem gemergten Stand.
+5. Die Angabe zu Gemini („SAT investigations“) vor Übernahme im LOG belegen oder streichen.
+
+**offen** — Wortlaut der Endfassung, Abgleich der neun Signaturen mit der Solution, Literaturwache am Einreichungstag.

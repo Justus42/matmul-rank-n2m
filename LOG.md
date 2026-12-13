@@ -6723,3 +6723,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Eriksson: Die Fundstelle https://airr.science/papers/ARR-2026-2RB6E9VZMG86RT9Z/versions/v1/ ist erreichbar, mit ARK ark:/77985/a1arr20262rb6e9vzmg86rt9z.v1. Laut Seite ein Arbeitspapier ohne Peer Review.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebzigster Teil: Paket M, Kernsatz auf main, Gegenlesung zum Sternquotienten, Palomar-Entwurf
+
+- Gelesen: PRs #1060 (Paket M), #1063 (Kernsatz, Etappe 3) und #1068 (Antigravity, Gegenlesung zu Satz SQ). Alle drei sind gemergt, die Lean-Läufe grün. Lesenotiz §30.
+- Abgelegt: `erkundung/chatgpt-palomar-pappus-v3.md` (ChatGPT, unverändert). Korrekturen für die Endfassung in Lesenotiz §30.
+- Abgelegt: `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-n.md` (Auftrag für Paket N, Weg ohne Bézout).
+- PR #1066: Den Konflikt in der Modulliste habe ich durch einen Merge von `main` gelöst, ohne Force-Push.
+- Übergabe aktualisiert, für einen neuen Chatverlauf des Begleitchats.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Antigravity liefen über Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
