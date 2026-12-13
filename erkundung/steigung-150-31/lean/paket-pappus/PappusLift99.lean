@@ -20,17 +20,18 @@ theorem two99Target_value (h2 : (2 : K) = 0) (a : K) :
   simp only [two99Target, value, Nat.cast_zero, Nat.cast_one]
   linear_combination (-(a ^ 4 + a ^ 5)) * h2
 
-/-- The negated scale factor over 𝔽₃(t) is -t²(t + 1)²(t + 2) = t²(t + 1)²(t - 1). -/
+/-- The negated scale factor over 𝔽₃(t) is -t²(t + 1)²(t + 2) = t²(t + 1)²(1 - t). -/
 theorem three99Target_value (h3 : (3 : K) = 0) (a : K) :
-    value a three99Target = a ^ 2 * (a + 1) ^ 2 * (a - 1) := by
+    value a three99Target = a ^ 2 * (a + 1) ^ 2 * (1 - a) := by
   simp only [three99Target, value, Nat.cast_zero, Nat.cast_one, Nat.cast_ofNat]
-  linear_combination (a ^ 2 + a ^ 3 + a ^ 4 + a ^ 5) * h3
+  linear_combination (a ^ 4 + a ^ 5) * h3
 
 private theorem upper99 (alg : BilinearAlgorithm K 3 2 99 486) :
     tensorRank K 3 2 99 ≤ 486 := by
   rw [tensorRank_eq_yangBounds]
   exact YangBounds.tensorRank_le alg.toYangBounds
 
+set_option maxRecDepth 100000 in
 /-- The hypothesis holds exactly for the fields other than 𝔽₂ and 𝔽₃. In
 characteristic 2 the certificate over 𝔽₂(t) is evaluated at `a`, in
 characteristic 3 the certificate over 𝔽₃(t), and otherwise the rational
@@ -39,7 +40,7 @@ theorem rank99_upper_of_fourth (K : Type*) [Field K] (h : ∃ a : K, a ≠ 0 ∧
     tensorRank K 3 2 99 ≤ 486 := by
   obtain ⟨a, h0, h1, hm⟩ := h
   have hp : a + 1 ≠ 0 := fun e => hm (eq_neg_of_add_eq_zero_left e)
-  have hn : a - 1 ≠ 0 := sub_ne_zero.mpr h1
+  have hn : 1 - a ≠ 0 := sub_ne_zero.mpr (Ne.symm h1)
   by_cases h2 : (2 : K) = 0
   · have : CharP K 2 := (CharP.charP_iff_prime_eq_zero Nat.prime_two).2 (by simpa using h2)
     have he : value a two99Target ≠ 0 := by
