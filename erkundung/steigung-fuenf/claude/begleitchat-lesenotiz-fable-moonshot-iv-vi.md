@@ -43,10 +43,28 @@ hergeleitet (Prosa). G3/G4 (V §2.2) hatte der Begleitchat vor der Abgabe überf
 
 offen. `degree_one_growth` (`lean/YangBounds/SlopeGrowth.lean`) verlangt W ≤ J M und W ≠ ⊥. Ob VI es nur auf solche Unterräume anwendet, hat niemand geprüft.
 
+## Nachtrag: Neons Gegenlesung zu V §3 und §5
+
+übernommen (Gemini 4 Neon, Antigravity, ungeprüft; `erkundung/steigung-fuenf/antigravity-gegenlesung-moonshot-v-rahmen.md`).
+
+- Frage 1 (Rahmen): V §3 skaliert nach dem Basiswechsel mit 1/Ã₀(t) = 1/B₀(t), ohne B₀(t) ≠ 0 zu zeigen. `Scaled`, `StronglyNormalized` und `FiberProp` schließen B₀(t) = 0 nicht aus; der konstante innere Wechsel B′ = B − B₀(t₀)A erzeugt aus jeder solchen Zerlegung eine mit B′₀(t₀) = 0. Fable hatte diesen Schritt unter „Rücktransport“ als tragend gewertet.
+- Neons Reparaturen: `Moves` braucht nur shearedA ≠ 0, und B₀(t) + z(1 + τB₀(t)) ist nie null; oder vorab B′ = B + cA mit c außerhalb der endlich vielen Werte −B₀(t), bzw. ein zweiter Parameter σ.
+- Frage 2 (w = 0 ⇒ ξ₀, ξ₁ ∈ L∩L∞, nur Schnitt mit U×0): trägt.
+
+hergeleitet (Prosa). Der Befund trifft den Text: §3 teilt durch B₀(t) und begründet nicht, dass es nicht verschwindet. Das ist eine Lücke im Rahmenschritt, kein Gegenbeispiel zu 48r ≥ 233m. Mit A₀ = 1 ist B′₀(t) = B₀(t) + c, also genügt über unendlichem k ein c außerhalb endlich vieler Werte. Der Wechsel B′ = B + cA parametrisiert das Büschel A + XB′ nur Möbius-artig um.
+
+offen. Ob dieser Wechsel mit G1 (generisches λ) und der Bedingung c₁ ≠ 0 auf Ω zusammen gewählt werden kann. Für ein Lean-Paket gehört der Schritt in Fables dritte Schnittstelle (Rahmenexistenz getrennt): `exists_moving_frame` verlangt `Scaled` am Eingang.
+
+## Nachtrag: Neons Gegenlesung zur RP-Kappe
+
+übernommen (Gemini 4 Neon, Antigravity, ungeprüft; `erkundung/steigung-fuenf/antigravity-gegenlesung-rp-kappe.md`). Trägt: Die erste Komponente (f, w) ↦ f mod S bildet 𝒟 nach K′/S ab, ihr Kern ist nach Definition DS. Also Δ_A = dim 𝒟 ≤ dim DS + g, mit `dS_le` und `qOm_le` dann c ≤ y + g.
+
+hergeleitet (Prosa). Die Einbettung ist elementar, weil DS als 𝒟 ∩ (S × K′) definiert ist. Die Gleichung dim 𝒟 = Δ_A übernimmt Neon in derselben Rechnung wie Fable; sie ist nicht unabhängig neu hergeleitet.
+
 ## Nächste Schritte
 
 offen.
 
-1. Gegenlesung durch ein Nicht-Claude-Modell (Regel: nach Fable liest ein Nicht-Claude-Modell): Gemini 4 Neon über Antigravity, eng zugeschnitten auf V §3 und §5, die Einbettung 𝒟/DS ↪ K′/S und Fables Fehlerbefund zu VI.
+1. Erledigt für V §3 und §5 (Neon, Nachtrag oben). Die Einbettung 𝒟/DS ↪ K′/S ist ebenfalls gegengelesen (Nachtrag RP-Kappe). Noch offen bei einem Nicht-Claude-Modell: Fables Fehlerbefund zu VI und die Verträglichkeit der Reparatur mit G1 und c₁ ≠ 0.
 2. Danach entscheidet Justus, ob ein Lean-Erkundungspaket für N-IV (dann N-V) an Claude Code geht.
 3. Keine neuen Moonshot-Läufe bei ChatGPT, bevor das gegengelesen ist.
