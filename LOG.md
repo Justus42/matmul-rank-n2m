@@ -6820,3 +6820,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: unverändert. ChatGPT lief über Justus.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Schritt Prüfprogramme: Durchsicht S16-01, Hopcroft–Kerr-Zertifikate nachgerechnet (Begleitchat)
+
+- **S16-01** (Pull Request 1072, nach `stufe16` gemergt): Bericht `lean/prosa/s16_01_portierung.md` mit Zwischenstand von `37cfdc9` gelesen.
+  - Auf `be22c61` grün: Bau 49110483288 (42 von 42 Dateien gleich ihren Quellen, kein `sorry`, nur Standardaxiome, Probe ohne Fehler), Comparator 49110483281 (alle neun Namen, Gegenprobe abgelehnt), „Second run B-016“ 49110483335.
+  - Der Zweitlauf 49110483286 lief beim Merge noch; S16-05 übernimmt ihn.
+  - Die vier Auslegungen aus Abschnitt 8 (Wurzeln, Ausnahmen der Import-Sperre, Instanz in der Probe, `maxHeartbeats` im Abhängigkeitsprogramm) trage ich mit. Keine davon berührt eine Aussage.
+  - Die Probe nutzt `RatFunc (ZMod 2)` statt GF(4); der Eintragstext ist angepasst.
+- **Lücke nach 5.2 geschlossen, ohne Status:** `PappusHopcroftKerr.hopcroft_kerr` stützt sich auf ganzzahlige Hopcroft–Kerr-Listen für die Breiten 3, 4 und 5. S16-02 hatte sie nicht im Umfang. Breite 4 lag als `four.json` nicht im Repo, Breite 3 nur als Einschränkung von `3x2x6-r30-hk71.json`. Neu unter `erkundung/stufe16/hk-zertifikate/`:
+  - `four.json`, mit dem Rezept aus `bericht-pappus-summe.md` erzeugt; SHA-256 `b35d0551…5208`, gleich dem Sollwert dort und in S16-01;
+  - `3x2x3-r15-hk71-s16.json`: die ersten 15 Produkte von `3x2x6-r30-hk71.json`, v und w auf die Spalten 0 bis 2 eingeschränkt;
+  - der Lauf des unveränderten Prüfprogramms aus S16-02 über diese beiden Dateien und `verfahren/3x2x5-r25-hk71.json`, `verfahren/3x2x6-r30-hk71.json`, mit Gegenprobe (`begleitchat-lauf-hk.py`, Ausgabe `begleitchat-lauf-hk.txt`). Ergebnis: alle 324, 576, 900 und 1296 Brent-Gleichungen erfüllt, Gegenprobe greift.
+  - Das Programm stammt aus einer unabhängigen Sitzung, gestartet habe ich es. Ob das für 5.2 genügt, entscheidet Justus.
+  - Nicht abgeglichen ist, ob die Lean-Listen in `PappusHopcroftKerr.lean` diesen JSON-Dateien entsprechen (Kodierung zur Basis 5). Das gilt auch für die übrigen Zertifikate.
+- Verbrauch: unverändert 4 Claude-Code-Sitzungen von 10 vergeben, 1 Fremdmodell-Anfrage von 3, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `verfahren/`, `ergebnisse/` und `lit/`, README.
