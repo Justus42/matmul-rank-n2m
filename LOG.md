@@ -7022,6 +7022,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neon (ungeprüft): §3 teilt nach dem Basiswechsel durch B₀(t), ohne B₀(t) ≠ 0 zu zeigen; `Scaled`, `StronglyNormalized` und `FiberProp` schließen B₀(t) = 0 nicht aus. Das ist eine Lücke im Rahmenschritt, mit Reparaturvorschlägen; Fable hatte den Schritt als tragend gewertet. §5 trägt.
 - Nachtrag in `erkundung/steigung-fuenf/claude/begleitchat-lesenotiz-fable-moonshot-iv-vi.md`. Der Begleitchat hält die Reparatur (B′ = B + cA, c außerhalb endlich vieler Werte) für naheliegend; offen ist die Verträglichkeit mit G1 und c₁ ≠ 0.
 - Dieser Teil sollte noch in #1107 stehen, der aber schon gemergt war; daher ein eigener PR.
-- Als Nächstes: Einbettung 𝒟/DS ↪ K′/S (RP-Kappe) bei einem Nicht-Claude-Modell. Keine neuen Moonshot-Läufe vorher.
+- Zweite enge Neon-Runde zur RP-Kappe, abgelegt als `erkundung/steigung-fuenf/antigravity-gegenlesung-rp-kappe.md`: Die Einbettung 𝒟/DS ↪ K′/S trägt (Kern der ersten Komponente ist DS); mit `dS_le` und `qOm_le` folgt c ≤ y + g. Nachtrag in der Lesenotiz.
+- Als Nächstes: Verträglichkeit der Rahmenreparatur mit G1 und c₁ ≠ 0; Fables Befund zu VI zurückgestellt. Keine neuen Moonshot-Läufe vorher.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

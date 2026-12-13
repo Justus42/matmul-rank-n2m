@@ -55,10 +55,16 @@ hergeleitet (Prosa). Der Befund trifft den Text: §3 teilt durch B₀(t) und beg
 
 offen. Ob dieser Wechsel mit G1 (generisches λ) und der Bedingung c₁ ≠ 0 auf Ω zusammen gewählt werden kann. Für ein Lean-Paket gehört der Schritt in Fables dritte Schnittstelle (Rahmenexistenz getrennt): `exists_moving_frame` verlangt `Scaled` am Eingang.
 
+## Nachtrag: Neons Gegenlesung zur RP-Kappe
+
+übernommen (Gemini 4 Neon, Antigravity, ungeprüft; `erkundung/steigung-fuenf/antigravity-gegenlesung-rp-kappe.md`). Trägt: Die erste Komponente (f, w) ↦ f mod S bildet 𝒟 nach K′/S ab, ihr Kern ist nach Definition DS. Also Δ_A = dim 𝒟 ≤ dim DS + g, mit `dS_le` und `qOm_le` dann c ≤ y + g.
+
+hergeleitet (Prosa). Die Einbettung ist elementar, weil DS als 𝒟 ∩ (S × K′) definiert ist. Die Gleichung dim 𝒟 = Δ_A übernimmt Neon in derselben Rechnung wie Fable; sie ist nicht unabhängig neu hergeleitet.
+
 ## Nächste Schritte
 
 offen.
 
-1. Erledigt für V §3 und §5 (Neon, Nachtrag oben). Noch offen bei einem Nicht-Claude-Modell: die Einbettung 𝒟/DS ↪ K′/S, Fables Fehlerbefund zu VI und die Verträglichkeit der Reparatur mit G1 und c₁ ≠ 0.
+1. Erledigt für V §3 und §5 (Neon, Nachtrag oben). Die Einbettung 𝒟/DS ↪ K′/S ist ebenfalls gegengelesen (Nachtrag RP-Kappe). Noch offen bei einem Nicht-Claude-Modell: Fables Fehlerbefund zu VI und die Verträglichkeit der Reparatur mit G1 und c₁ ≠ 0.
 2. Danach entscheidet Justus, ob ein Lean-Erkundungspaket für N-IV (dann N-V) an Claude Code geht.
 3. Keine neuen Moonshot-Läufe bei ChatGPT, bevor das gegengelesen ist.
