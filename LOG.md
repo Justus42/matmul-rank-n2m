@@ -7026,3 +7026,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Als Nächstes: Verträglichkeit der Rahmenreparatur mit G1 und c₁ ≠ 0; Fables Befund zu VI zurückgestellt. Keine neuen Moonshot-Läufe vorher.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtundsiebzigster Teil: Ein-Punkt-Randkopplung für Pappus-Kerne geparkt
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; von Justus in den Begleitchat gegeben):
+  - `erkundung/steigung-fuenf/pappus/chatgpt-pappus-gemeinsamer-schnitt.md`;
+  - Lesenotiz `erkundung/steigung-fuenf/pappus/begleitchat-lesenotiz-gemeinsamer-schnitt.md`.
+- Inhalt: notwendige Bedingung EPR (Kopplung mehrerer Geradenkomponenten an einem Punkt). Verwirft Kandidat 234 über GF(11) auf einem Teilkern, den die alte GKS durchlässt. Laut Text selbst nicht neu gegenüber dem J-Filter; kein Kandidat, der GKS und J besteht und defekt ist.
+- Entscheidung von Justus: geparkt. Wiederaufnahme nur, wenn eine spätere Suche Kandidaten mit J = 0 und x > 0 liefert.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
