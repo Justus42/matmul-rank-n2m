@@ -37,8 +37,8 @@ theorem noCaseA_charTwo (k : Type u) [Field k] [CharP k 2] : NoCaseA k :=
 /-- The tensor rank for ⟨3,2,9⟩ is at least 45 over every field. -/
 theorem rank_3_2_9_all (K : Type u) [Field K] : 45 ≤ YangBounds.tensorRank K 3 2 9 := by
   by_cases hTwo : (2 : K) = 0
-  · haveI : CharP K 2 := CharTwo.of_one_ne_zero_of_two_eq_zero one_ne_zero hTwo
-    haveI : CharP (RatFunc K) 2 := inferInstance
+  · have : CharP K 2 := CharTwo.of_one_ne_zero_of_two_eq_zero one_ne_zero hTwo
+    have : CharP (RatFunc K) 2 := inferInstance
     exact rank_3_2_9_of_noCaseA K (noCaseA_charTwo (RatFunc K))
   · exact rank_3_2_9 K hTwo
 
