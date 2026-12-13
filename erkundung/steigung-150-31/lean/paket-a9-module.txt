@@ -127,3 +127,8 @@ steigung-150-31/lean/paket-pappus/PappusCheck99Q.lean
 steigung-150-31/lean/paket-pappus/PappusCheck99Two.lean
 steigung-150-31/lean/paket-pappus/PappusCheck99Three.lean
 steigung-150-31/lean/paket-pappus/PappusLift99.lean
+
+# Pappus: Block der Breite 99 über dem Primkörper mit drei Elementen
+steigung-150-31/lean/paket-pappus/PappusData99Gf3.lean
+steigung-150-31/lean/paket-pappus/PappusCheck99Gf3.lean
+steigung-150-31/lean/paket-pappus/PappusLift99Three.lean
