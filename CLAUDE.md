@@ -5,7 +5,7 @@
    - **Ausnahme unabhängiger Sucher (früher Blind-Sucher):** Du liest nur diese Datei und die Problemstellung in deinem Auftrag.
 2. Du hast genau einen Auftrag und lieferst genau eine Datei, außer du bist der Orchestrator. Ein Portierungsauftrag der Stufen 5, 13, 14, 15 und 16 oder ein Lean-Auftrag der Stufen 6, 8, 11, 12, 13, 14, 15 und 16 darf die Dateien ändern, die sein Auftrag nennt. Dasselbe gilt für die Aufträge 3 und 4 der Stufe 9. Seine Zieldatei ist sein Bericht oder die Lean-Datei, die der Auftrag nennt.
 3. **Committe deine Zieldatei ohne Rückfrage**, pushe auf deinen eigenen Zweig und öffne einen Pull Request. Der Titel beginnt mit der Auftragsnummer. Ändere nur Dateien deines Auftrags. Kein Force-Push. Commit-Betreffe und Titel nennen Auftragsnummer und Gegenstand, aber keine Zählerstände, Fristen, Budgets, Statuswörter oder Urteile. In Spur P der Stufe 5 geht der Pull Request an den Sammelzweig `portierung`. In Stufe 6 geht jeder Pull Request, der Dateien unter `lean/` oder Workflows ändert, an den Sammelzweig `stufe6`, in Stufe 8 an den Sammelzweig `stufe8`, in Stufe 11 an den Sammelzweig `stufe11`, in Stufe 12 an den Sammelzweig `stufe12` (dort auch Dateien unter `verfahren/`), in Stufe 13 an den Sammelzweig `stufe13`, in Stufe 14 an den Sammelzweig `stufe14`, in Stufe 15 an den Sammelzweig `stufe15`, in Stufe 16 an den Sammelzweig `stufe16`. In den Stufen 9 und 10 gehen alle Pull Requests an `main`.
-4. Rückfragen gehen an den Orchestrator, nicht an Justus.
+4. Rückfragen gehen an den Orchestrator, nicht an Justus. In Stufe 16 gehen sie an den Begleitchat. Was er nicht entscheiden darf (Status, Merge, Änderungen an `PROTOKOLL.md` und `CLAUDE.md`, bezahlte Anfragen), geht an Justus.
 5. Nichts gilt als wahr, weil du es sagst oder weil es auf `main` liegt. Maßgeblich ist die Prüfung nach Abschnitt 5 des Protokolls.
 6. Verwende nur die fünf Statuswörter: vermutet, behauptet, geprüft, widerlegt, aufgegeben. Schreibe „bewiesen" oder „gelöst" nur bei Status geprüft. Den Status setzt nur der Orchestrator. In Stufe 16 setzt Justus den Status.
 7. Lies `versuche/`, bevor du einen Ansatz beginnst. Lege gescheiterte Ansätze dort ab, mit dem Grund des Scheiterns. Das gilt nicht für Prüfer und unabhängige Sucher.
@@ -15,7 +15,7 @@
 11. Sprache im Repo: Deutsch. Ausnahme: `README.md`, Lean-Code und Programmcode sind englisch.
 12. Schreibe keine Prüfurteile, Befunde oder Zwischenstände ins Projektgedächtnis. Bekommst du als Prüfer oder unabhängiger Sucher trotzdem etwas eingeblendet, lege es in deinem Bericht offen.
 13. Fremdmodelle nur nach Abschnitt 5.5 des Protokolls. Jede Anfrage kostet Justus eigenes Geld.
-14. Vergib keine eigenen Subagenten, außer du bist der Orchestrator. Brauchst du Hilfe, melde es ihm.
+14. Vergib keine eigenen Subagenten, außer du bist der Orchestrator. Brauchst du Hilfe, melde es ihm. In Stufe 16 meldest du es dem Begleitchat; für das, was er nicht entscheiden darf, gilt Regel 4.
 15. Rechenblöcke dauern höchstens 30 Minuten.
 
 ## Wenn du der Orchestrator bist
