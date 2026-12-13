@@ -1,0 +1,152 @@
+# DRAFT. formalization.yaml for a Palomar entry with nine compared theorems about the tensor
+# rank of <3,2,m> matrix multiplication (Challenge lean/MatMulRank/ChallengePappus.lean,
+# Solution lean/MatMulRank/SolutionPappus.lean, Comparator configuration
+# lean/comparatorPappus.json).
+#
+# Written on 13 December 2026 in stage 16 of the project (task S16-01), modelled on
+# lean/palomarBundle6313/formalization.yaml, which stays unchanged. Not submitted; no agent
+# submits. Whether and when this entry is submitted is decided by the repository owner.
+#
+# Use (as for the earlier entries): a submission of this repository with selected project
+# `lean`, Comparator path `lean/comparatorPappus.json` and metadata path
+# `lean/palomarPappus/formalization.yaml`, at a full 40-character commit id.
+#
+# Open before submission (to be filled in and confirmed by the repository owner):
+# - the commit id of the final run (build, axiom report, second run, Comparator with NanoDa,
+#   comparison of the ported files with their sources, probe over small fields) and its run
+#   numbers, in review.notes;
+# - the statement check of stage 16 (a reviewer and GPT 6.2 Sol) and its records, in
+#   review.notes and automation;
+# - the second checking programme for the certificates (protocol section 5.2) and its
+#   records;
+# - the red-team readings of stage 16 and the answers to them;
+# - the literature watch of stage 16, in sources[0].note and in the description;
+# - author, maintainer and licence (carried over from the earlier entries).
+version: v0.4
+
+project:
+  name: "Bilinear algorithms below 5m products and tensor-rank bounds for 3x2 by 2xm matrix multiplication"
+  description: >-
+    For a field K, the tensor rank R_K(<n,l,m>) is the least number r of products in a bilinear
+    algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for the product of an n x l and an l x m
+    matrix over K, with linear forms alpha_t, beta_t and fixed matrices C_t. Write R(m) for
+    R_K(<3,2,m>) and H for the hypothesis that K has an element other than 0 and 1 (that is,
+    K is not the field with two elements). Every condition on K is a hypothesis of the
+    theorem, never an instance. This entry proves in Lean 4 with Mathlib:
+    (1) over every field, R(16) = 79;
+    (2) under H, R(13) = 64, R(14) = 69 and R(15) = 74;
+    (3) over every field and for m >= 3, R(m) <= 5m - floor(m/16);
+    (4) under H and for m >= 3, R(m) <= 5m - floor(2m/25);
+    (5) over every field and for every m, 165m <= 34 R(m);
+    (6) if 2 != 0 in K, for every m, 1626m <= 335 R(m);
+    (7) under H, 122 <= R(25) <= 123;
+    (8) under H, 481 <= R(99) <= 486;
+    (9) over every field, R(m)/m converges to a limit L with 165/34 <= L <= 79/16, with
+    1626/335 <= L if 2 != 0 in K, and L <= 54/11 under H.
+    The upper bounds come from explicit bilinear algorithms: for widths 13 to 16, 18 and 25
+    they are written out as lists of products whose correctness is checked in Lean by
+    `decide +kernel` (certificates over the integers, over rational functions in one variable
+    and over prime fields, transported to K); for width 99 the algorithm of length 486 is
+    obtained from a general construction theorem for blocks built on the Pappus configuration,
+    proved in Lean, with one realisation of the configuration for every field satisfying H.
+    Larger widths are covered by putting blocks of columns side by side (subadditivity of R in
+    m). The upper bound 5m for m >= 3 is Hopcroft and Kerr's; it is used for small blocks and
+    is formalised here for the widths needed. The lower bounds of (1) and (2) come from this
+    repository's lower bound 24m + 7 <= 5 R(m) for m >= 12, those of (7) and (8) from (5);
+    the lower bounds (5) and (6) extend this repository's formalisation of Yang's argument. The limit in (9) exists by Fekete's lemma; its upper
+    bounds are R(16)/16 and 486/99.
+    TO BE COMPLETED: literature watch of stage 16 (whether a bilinear algorithm for <3,2,m> with
+    fewer than 5m products, or a lower bound with slope at least 165/34 over every field, was
+    known before), and the role of AI and human review. The work was carried out by AI models
+    directed by the repository owner; no human mathematician has reviewed the proofs.
+  authors:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+      orcid: "0000-0002-4796-075X"
+  responsible_maintainers:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+      orcid: "0000-0002-4796-075X"
+  license: Apache-2.0
+
+classification:
+  arxiv: [cs.CC, math.RA]
+  msc2020: [68Q17, 15A69, 14N07]
+
+sources:
+  - title: "Bilinear algorithms below 5m products and tensor-rank bounds for <3,2,m>"
+    type: original-proof
+    relationship: other
+    note: >-
+      The algorithms, the construction theorem and the lower bounds were developed in this
+      repository (erkundung/steigung-150-31/ and erkundung/steigung-fuenf/; prose there has no
+      review status). They are not taken from a published source. TO BE COMPLETED after the
+      literature watch of stage 16: whether the results are new is not established.
+  - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
+    authors: ["Jason Yang"]
+    type: paper
+    id: "arXiv:2609.14393"
+    location: "version 3 of 12 October 2026; Theorem 1 and its proof for n = 3"
+    relationship: background
+    note: >-
+      Yang's Theorem 1 gives R(<3,2,m>) >= ceil((24m+2)/5) for m >= 3. It is formalised in this
+      repository (YangBounds.yang_theorem_one). The lower bounds of this entry use the
+      normalisation and lemmas of that formalisation and add the analysis beyond it.
+  - title: "On minimizing the number of multiplications necessary for matrix multiplication"
+    authors: ["J. E. Hopcroft", "L. R. Kerr"]
+    type: paper
+    id: "doi:10.1137/0120004"
+    location: "SIAM J. Appl. Math. 20(1) (1971), 30-36; read in the form of Cornell University, Department of Computer Science, Technical Report 69-44 (September 1969), hdl:1813/5902, Theorem 1 (p. 8)"
+    relationship: background
+    note: >-
+      Technical Report 69-44, Theorem 1, gives ceil((3pn + max(n,p))/2) multiplications for the
+      product of a p x 2 and a 2 x n matrix; for p = 3, n = m >= 3 this is 5m. The upper bounds
+      of this entry are below 5m from m = 16 on over every field and from m = 13 on under H.
+
+related_formalizations:
+  - id: "PALOMAR-2026-11-26-000064"
+    relationship: other
+    note: >-
+      Entry of the same repository: the tensor rank of <4,2,4> is 26 over every field. Same
+      definitions MatMulRank.BilinearAlgorithm and MatMulRank.tensorRank. The Solution of this
+      entry uses the bridge MatMulRank.tensorRank_eq_yangBounds from MatMulRank/Solution.lean,
+      the Solution of that entry. The block of shared definitions of
+      MatMulRank/ChallengePappus.lean is character-for-character identical to that of the
+      other statement files (checked in every build).
+  - id: "PALOMAR-2026-11-30-000043"
+    relationship: other
+    note: "Entry of the same repository: 24k+11 <= R(<3,2,5k+2>) for k >= 1. Same definitions and shared library."
+  - id: "PALOMAR-2026-12-03-000060"
+    relationship: other
+    note: "Entry of the same repository: 24k+16 <= R(<3,2,5k+3>) for k >= 2. Same definitions and shared library."
+  - id: "PALOMAR-2026-11-29-000120"
+    relationship: other
+    note: "Entry of the same repository: the tensor rank of <3,2,7> is 35. Same definitions and shared library."
+  - id: "PALOMAR-2026-12-03-000032"
+    relationship: other
+    note: "Entry of the same repository: the tensor rank of <3,2,8> is 40. Same definitions and shared library."
+
+automation:
+  methods:
+    - method: agent
+      models: ["claude-opus-5-5"]
+      framework: "Claude Code"
+      tool_setup: >-
+        TO BE COMPLETED. Before stage 16, Claude Code sessions wrote the Lean files of the
+        algorithms, the construction theorem and the lower bounds in an exploration directed
+        by the repository owner (erkundung/steigung-150-31/lean/). In stage 16 a Claude Code
+        session ported those files unchanged into the main Lean tree and wrote this Challenge,
+        this Solution and this file (task S16-01). Model names only where the project files
+        record them.
+  notes: >-
+    The repository owner, who is not a mathematician, directed the work and set the rules
+    (PROTOKOLL.md). Failed attempts: versuche/. Project log: LOG.md and archiv/.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "TO BE COMPLETED after the statement check of stage 16"
+  notes: >-
+    TO BE COMPLETED after the final run and the statement check of stage 16. No human
+    mathematician has reviewed the proofs. The Lean files of the proofs were written before
+    stage 16 and ported unchanged; a workflow step compares every ported file with its source.

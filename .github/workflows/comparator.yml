@@ -25,8 +25,14 @@
 # from S15-R2-A on, `comparatorBundle6313.json` (stage 15, Yang + 1 for m >= 12 and the slope
 # 63/13 for <3,2,m>, both names in theorem_names, MatMulRank.ChallengeBundle6313 against
 # MatMulRank.SolutionBundle6313, same steps and the same control). Each pair is handled with its
-# own configuration only, so the two bundle pairs are never imported together. The
-# configuration files under lean/ are only read; the NanoDa variants are written to
+# own configuration only, so the two bundle pairs are never imported together.
+#
+# S16-01: from stage 16 on also `comparatorPappus.json` (MatMulRank.ChallengePappus against
+# MatMulRank.SolutionPappus, all nine names in theorem_names, same steps and the same control).
+# The pairs run in two jobs of a matrix: the eight earlier pairs as before, and the stage-16 pair
+# alone, so that it has its own time limit. For the stage-16 pair (and every other pair) the run
+# also checks that each name in theorem_names is among the export targets read from the log of
+# run A. The configuration files under lean/ are only read; the NanoDa variants are written to
 # $RUNNER_TEMP and copied into lean/ for run A only. Nothing is submitted anywhere.
 
 name: Comparator (Challenge vs Solution)
@@ -44,8 +50,9 @@ on:
       - "lean/comparatorSlope40283.json"
       - "lean/comparatorBundle.json"
       - "lean/comparatorBundle6313.json"
+      - "lean/comparatorPappus.json"
   push:
-    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15]
+    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15, stufe16]
     paths:
       - ".github/workflows/comparator.yml"
       - "lean/**"
@@ -59,9 +66,19 @@ concurrency:
 
 jobs:
   comparator:
-    name: lake comparator, NanoDa, con-ron
+    name: lake comparator, NanoDa, con-ron (${{ matrix.group }})
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: earlier pairs
+            pairs: "444:comparator.json 327:comparator327.json fam:comparatorFamily.json fam3:comparatorFamily3.json 328:comparator328.json slope:comparatorSlope40283.json bundle:comparatorBundle.json bundle6313:comparatorBundle6313.json"
+          - group: stage 16 pair
+            pairs: "pappus:comparatorPappus.json"
+    env:
+      PAIRS: ${{ matrix.pairs }}
     defaults:
       run:
         shell: bash
@@ -76,8 +93,10 @@ jobs:
           tc="$(tr -d '[:space:]' < lean-toolchain)"
           echo "lean-toolchain: $tc"
           echo "LEAN_TOOLCHAIN=$tc" >> "$GITHUB_ENV"
-          sha256sum comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json comparator328.json comparatorSlope40283.json comparatorBundle.json comparatorBundle6313.json MatMulRank/*.lean
-          cat comparator.json comparator327.json comparatorFamily.json comparatorFamily3.json comparator328.json comparatorSlope40283.json comparatorBundle.json comparatorBundle6313.json
+          echo "PAIRS: $PAIRS"
+          cfgs="$(for pair in $PAIRS; do echo "${pair#*:}"; done)"
+          sha256sum $cfgs MatMulRank/*.lean
+          cat $cfgs
 
       - name: Install elan, toolchain and bubblewrap
         run: |
@@ -113,7 +132,7 @@ jobs:
           set -uo pipefail
           BWRAP="$(command -v bwrap)"
           fail=0
-          for pair in 444:comparator.json 327:comparator327.json fam:comparatorFamily.json fam3:comparatorFamily3.json 328:comparator328.json slope:comparatorSlope40283.json bundle:comparatorBundle.json bundle6313:comparatorBundle6313.json; do
+          for pair in $PAIRS; do
             tag="${pair%%:*}"; cfg="${pair#*:}"
             O="$RUNNER_TEMP/cmp$tag"; mkdir -p "$O/judge/home" "$O/judge/tmp"
             python3 - "$cfg" "$O/nanoda.json" "$O/judge/control-axioms.json" "$B/nanoda_bin" <<'EOF'
@@ -143,6 +162,15 @@ jobs:
 
             T="$(grep -m1 -oP "^Exporting #\[\K[^]]*(?=\] from $CH\$)" "$O/runA.log" | tr -d ',')"
             echo "export targets (pair $tag): $T"
+            # S16-01: every name in theorem_names must be among the export targets.
+            rcT=0
+            for nm in $(python3 -c 'import json,sys; print(" ".join(json.load(open(sys.argv[1]))["theorem_names"]))' "$cfg"); do
+              if printf '%s\n' $T | grep -qxF "$nm"; then
+                echo "COMPARATOR-TARGET|$tag|$nm|EXPORTED"
+              else
+                echo "COMPARATOR-TARGET|$tag|$nm|MISSING"; rcT=1
+              fi
+            done
             echo "---------------- run B (pair $tag): exports and judge, start $(date -u +%FT%TZ)"
             lake env "$B/leanexport" "$CH" -- $T > "$O/challenge.export"; echo "challenge export exit=$?"
             lake env "$B/leanexport" "$SO" -- $T > "$O/solution.export"; echo "solution export exit=$?"
@@ -165,7 +193,7 @@ jobs:
             rcX=${PIPESTATUS[0]}
             echo "COMPARATOR-RESULT|$tag|control|exit=$rcX (expected non-zero)"
 
-            if [ $rcA -eq 0 ] && [ $rcB -eq 0 ] && [ $rcC -eq 0 ] && [ $rcX -ne 0 ] && [ -n "$T" ]; then
+            if [ $rcA -eq 0 ] && [ $rcB -eq 0 ] && [ $rcC -eq 0 ] && [ $rcX -ne 0 ] && [ -n "$T" ] && [ $rcT -eq 0 ]; then
               echo "COMPARATOR-SUMMARY|$tag|$CH|$SO|OK"
               echo "- pair $tag (\`$CH\` vs \`$SO\`): run A exit $rcA, run B exit $rcB, con-ron exit $rcC, control exit $rcX: OK" >> "$GITHUB_STEP_SUMMARY"
             else
