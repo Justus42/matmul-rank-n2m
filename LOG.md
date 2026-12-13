@@ -6687,3 +6687,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - PR #1046 auf den Stand von `main` gebracht (Merge ohne Konflikt, kein Force-Push). Er enthält jetzt nur noch die überarbeitete Fassung von `bericht-pappus-f108.md`.
 - Verbrauch: eine Bridge-Anfrage, Claude Fable als Batch, rund 2,34 US-$. Freigegeben von Justus. Keine Subagenten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsundsechzigster Teil: Gegenlesung und Gegenprobe zum Kernsatz
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-gegenlesung-fable-kernsatz.md` (ChatGPT, unverändert; Urteil „trägt“ mit drei Präzisierungen).
+- Neu: `begleitchat-kernsatz-gegenprobe.py`. Es baut die Netzkerne S + S, F27, F40 und F108 nach Fables Satz F, rechnet die Kenngrößen und erzeugt die Verfahren nach Satz A über GF(3), GF(4), GF(5) und GF(7). Alle stimmen, kein Fehler auf den Einheitspaaren. Lesenotiz §28.
+- PR #1054 (Antigravity, Vorprüfung der Aussagen) gelesen: alle sieben Punkte „passt“, vier offene Fragen, darunter die fehlende ∃-L-Fassung für 54/11.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Antigravity liefen über Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
