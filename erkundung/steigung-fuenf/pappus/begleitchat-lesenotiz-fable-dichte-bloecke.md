@@ -648,3 +648,28 @@ Mutationstest F108          ein w-Eintrag geändert: 2 Paare und 168 von 200 Pro
 - Nicht nachgerechnet: die Sätze A bis C selbst, die Vorzeichen in §1 und die Ränge rk R und rk Ψ am konkreten Kern.
 
 **offen** — Gegenlesung durch ein Nicht-Claude-Modell (Regel: nach Fable liest ein Nicht-Claude-Modell). Eine Gegenprobe der Ränge an F27, F40 und F108 über GF(3) und ℚ, gebaut aus dem Kern nach §5.1. Danach entscheidet Justus, ob der Konstruktionssatz in Lean angegangen wird (Plan am Ende des Berichts).
+
+## 28. Nachtrag (13.12.2026, 11 Uhr): Gegenlesung und Rang-Gegenprobe zu Fables Kernsatz
+
+**übernommen (Quelle)** — `chatgpt-gegenlesung-fable-kernsatz.md` (ChatGPT, Lesestand `03dc7bf`). Gesamturteil „trägt“ für Satz A, A′, B (i) bis (iii), B′, Satz C und Satz F §5.2. Dazu drei Präzisierungen für Lean:
+
+- In A′ wird die gemeinsame Familie aus Q_t und den Eckbasen ergänzt.
+- Im Gleichheitsfall von B wird die Injektivität von K^T ⊕ P₁ ⊕ P₂ ⊕ P₃ → U ausdrücklich benutzt.
+- Für Cov_v genügt die Inklusion.
+
+Nicht geprüft hat ChatGPT die Realisierungstabelle (vom Begleitchat gerechnet, §27) und die Paarlisten.
+
+**gerechnet (Programm)** — `begleitchat-kernsatz-gegenprobe.py` baut den Netzkern nach `claude/fable-kernsatz.md` §5.1 aus Atomen und Paarung. Es prüft dabei die Paarbedingungen, rechnet e, ℓ, D, rk R, rk Ψ und x und erzeugt das Verfahren nach Satz A. Das Verfahren wird auf allen Paaren von Matrixeinheiten geprüft. Bei F108 sind die Flip-Paare selbst berechnet, nicht übernommen.
+
+| Kern | Körper (b, t) | ℓ | e | D | rk R | rk Ψ | x | m | r | Fehler |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| S + S | GF(3) (2,1) | 14 | 2 | 17 | 15 | 28 | 0 | 13 | 64 | 0 |
+| F27 | GF(3) (2,1), GF(5) (2,2), GF(4) (ω,ω) | 27 | 4 | 33 | 29 | 54 | 0 | 25 | 123 | 0 |
+| F40 | GF(3) (2,1), GF(4) (ω,ω) | 40 | 6 | 49 | 43 | 80 | 0 | 37 | 182 | 0 |
+| F108 | GF(3) (2,1), GF(4) (ω,ω), GF(7) (2,2) | 108 | 18 | 135 | 117 | 216 | 0 | 99 | 486 | 0 |
+
+**gerechnet (Programm)** — Das so erzeugte F108-Verfahren über GF(3) besteht auch `begleitchat-pruefung-json.py` (1188 Einheitspaare, 200 Zufallsproben, kein Fehler). Die JSON-Datei ist reproduzierbar und liegt deshalb nicht im Repo.
+
+**hergeleitet (Prosa)** — Damit stimmen die Kenngrößen aus Satz F an allen vier Kernen. Die Konstruktion nach Satz A liefert in den Charakteristiken 2, 3, 5 und 7 korrekte Verfahren, und zwar aus einer einzigen Realisierung ohne Lifts. Für Körper mit mindestens drei Elementen gibt es immer eine zulässige Wahl: Für a ∉ {0, 1} nimm b = a, und t = a, falls a ≠ −1, sonst t = 1.
+
+**offen** — Lean-Fassung (Auftrag an Claude Code). Kerne außerhalb der Netzfamilie (GF(3)-Blöcke bei m = 15 und 16, binäre Blöcke) deckt Satz F nicht ab.
