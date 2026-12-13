@@ -1,6 +1,8 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 08.12.2026 · Version 0.17 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 13.12.2026 · Version 0.19 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+
+Geändert mit Version 0.19: in Stufe 16 (Abschnitt 3) neu sind die Zielliste mit neun Sätzen, die Zertifikate für die Obergrenze bei m = 99, der Satz zu den neuen Untergrenzen und die Schwelle in Abbruchregel 3.
 
 ---
 
@@ -57,7 +59,7 @@ Alle Zahlen dieser Tabelle gelten als **ungeprüft übernommen**, bis Stufe 0 si
 
 Jede Stufe hat ein Fertig-Kriterium, das eine Maschine entscheidet. Eine Stufe gilt erst als erreicht, wenn die Prüfung nach Abschnitt 5 bestanden ist.
 
-**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an. Stufe 9 hat Justus mit Version 0.11 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe8` nach `main`. Nach Stufe 9 hält der Orchestrator an. Stufe 10 hat Justus mit Version 0.12 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 10 hält der Orchestrator an. Stufe 11 hat Justus mit Version 0.13 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 11 hält der Orchestrator an. Stufe 12 hat Justus mit Version 0.14 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe11` nach `main`. Nach Stufe 12 hält der Orchestrator an. Stufe 13 hat Justus mit Version 0.15 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 13 hält der Orchestrator an. Stufe 14 hat Justus mit Version 0.16 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 14 hält der Orchestrator an. Stufe 15 hat Justus mit Version 0.17 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 15 hält der Orchestrator an.
+**Stufenwechsel:** Der Orchestrator wechselt von Stufe 0 zu 1 und von Stufe 1 zu 2 selbst, sobald das Fertig-Kriterium erfüllt und im Logbuch belegt ist. Stufe 3 hat seit Version 0.5 ein Budget. Sie beginnt, sobald die Auflagen aus Justus' Freigabe zu Stufe 2 erledigt sind. Nach Stufe 3 hält der Orchestrator an. Stufe 4 hat Justus mit Version 0.6 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 4 hält der Orchestrator an. Stufe 5 hat Justus mit Version 0.7 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 5 hält der Orchestrator an. Stufe 6 hat Justus mit Version 0.8 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 6 hält der Orchestrator an. Stufe 7 hat Justus mit Version 0.9 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 7 hält der Orchestrator an. Stufe 8 hat Justus mit Version 0.10 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 8 hält der Orchestrator an. Stufe 9 hat Justus mit Version 0.11 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe8` nach `main`. Nach Stufe 9 hält der Orchestrator an. Stufe 10 hat Justus mit Version 0.12 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 10 hält der Orchestrator an. Stufe 11 hat Justus mit Version 0.13 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 11 hält der Orchestrator an. Stufe 12 hat Justus mit Version 0.14 beschlossen. Sie beginnt mit seiner Startnachricht, frühestens nach dem Merge von `stufe11` nach `main`. Nach Stufe 12 hält der Orchestrator an. Stufe 13 hat Justus mit Version 0.15 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 13 hält der Orchestrator an. Stufe 14 hat Justus mit Version 0.16 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 14 hält der Orchestrator an. Stufe 15 hat Justus mit Version 0.17 beschlossen. Sie beginnt mit seiner Startnachricht. Nach Stufe 15 hält der Orchestrator an. Stufe 16 hat Justus mit Version 0.18 beschlossen. Sie beginnt mit seiner Startnachricht und läuft ohne Orchestrator, nach den Rollen in Abschnitt 4. Nach Stufe 16 wird angehalten.
 
 ### Stufe 0: Nachbau und Bestandsaufnahme
 
@@ -708,6 +710,66 @@ Für die Gültigkeit nach 5.4 gilt wie in Stufe 14 die Entscheidung von Justus v
 
 In Stufe 15 läuft kein unabhängiger Sucher. Threads zählen für das Budget wie Subagenten. Fremdmodell: höchstens drei Anfragen, eine an GPT 6.2 Astra für die Wegprüfung und zwei an GPT 6.2 Sol für den Aussagen-Abgleich der beiden Sätze. Abrufe aus dem Netz ohne geänderte Browser-Kennung. Die Regel zu Auslegungsfragen aus Stufe 4 gilt auch hier.
 
+### Stufe 16: Verfahren unter 5m für ⟨3,2,m⟩ im Hauptbaum
+
+Beschlossen von Justus mit Version 0.18. Stufe 16 beginnt mit seiner Startnachricht, frühestens wenn Version 0.18 auf `main` liegt. Sie überführt vorhandene Lean-Dateien aus `erkundung/` in den Hauptbaum `lean/`, prüft die neuen Endsätze nach 5.1 und stellt sie in eine gemeinsame Aussagen-Datei, die ein Eintrag bei einem Register sein kann. Sie ist kein neuer Beweisangriff und sucht kein Verfahren.
+
+Ausgangslage: Unter `erkundung/steigung-150-31/lean/paket-pappus/` liegen Lean-Dateien mit expliziten Verfahren (Zertifikate, mit `decide +kernel` geprüft) und den daraus folgenden Schranken. Gebaut werden sie bisher nur in Actions über `erkundung-pakete.yml`, als Kopie in den Baum `lean/`. Die Schlusssatz-Datei `PappusHeadline.lean` (Pull Request 1047) fasst die Aussagen über die Rangdefinition aus `lean/MatMulRank/Definitions.lean` zusammen. Die exakten Ränge stützen sich nur auf den geprüften Satz B-040 (Yang + 1 ab m = 12). `PappusHeadline.lean` importiert `Slope626`, und `PappusAsymptotic.lean` importiert `Slope558`. Die Lean-Beweise der Untergrenzen 626/129 und 1626/335 liegen also ohnehin im Abschluss, der portiert werden muss.
+
+**Ziel.** Neun Lean-Sätze im Namensraum `MatMulRank`, über `tensorRank` aus `lean/MatMulRank/Definitions.lean`. R(m) steht für R(⟨3,2,m⟩), H für die Hypothese `∃ a : K, a ≠ 0 ∧ a ≠ 1`:
+
+1. `rank_16`: Für jeden Körper: R(16) = 79
+2. `ranks_13_to_15`: Unter H: R(13) = 64 ∧ R(14) = 69 ∧ R(15) = 74
+3. `upper_floor16`: Für jeden Körper und m ≥ 3: R(m) ≤ 5m − ⌊m/16⌋
+4. `upper_floor25`: Unter H und m ≥ 3: R(m) ≤ 5m − ⌊2m/25⌋, in Lean `(2 * m) / 25`
+5. `lower_all`: Für jeden Körper und jedes m: 165m ≤ 34R(m). Liegt bei Start der Stufe auf `main` kein grüner Lean-Beweis dafür im Paket `paket-165-34`, dann 626m ≤ 129R(m)
+6. `lower_ne_two`: Unter (2 : K) ≠ 0, für jedes m: 1626m ≤ 335R(m)
+7. `rank_25_bounds`: Unter H: 122 ≤ R(25) ≤ 123
+8. `rank_99_bounds`: Unter H: 481 ≤ R(99) ≤ 486
+9. `limit_bounds`: Für jeden Körper gibt es L mit `Tendsto` von R(m)/m gegen L, mit der unteren Schranke wie in `lower_all` und L ≤ 79/16, dazu (2 : K) ≠ 0 → 1626/335 ≤ L und H → L ≤ 54/11
+
+Für die Obergrenze 486 bei m = 99 werden die drei Zertifikate über ℚ, über 𝔽₂(t) und über GF(3) verwendet (`PappusCheck99Q`, `PappusCheck99Two`, `PappusCheck99Gf3`). `PappusCheck99Three`, `PappusData99Three`, `PappusLift99` und `PappusLift99Three` werden nicht portiert. Der Anschluss steht in der Lösungsdatei.
+
+Alle Grenzwertaussagen stehen in der Aussagen-Datei als ∃ L mit `Tendsto`, auch die Schranke 54/11, nicht über eine Hilfsdefinition wie `rankSlope`.
+
+Die Untergrenze aus `lower_all` und die Untergrenze 1626/335 sind neu (früher Teil B). Sie kommen ohne eigene Wegdatei und ohne Wegprüfung in die Stufe, weil Lean ihre Beweise prüft. Abgesichert werden sie wie alle Sätze durch den Aussagen-Abgleich, den Schlusslauf und die Red-Team-Runden. Die Aussagen-Datei enthält genau diese neun Sätze und bleibt unter 300 Zeilen.
+
+**Charakteristik.** Jeder Satz nennt seine Körperbedingung als Hypothese (∃ a, a ≠ 0 ∧ a ≠ 1), nicht als Instanz. Ohne Körperbedingung sind `rank_16`, `upper_floor16`, `lower_all` und der Grundteil von `limit_bounds` (Konvergenz, untere Schranke aus `lower_all`, L ≤ 79/16). `lower_ne_two` und der entsprechende Teil von `limit_bounds` nennen (2 : K) ≠ 0 als Hypothese; `ranks_13_to_15`, `upper_floor25`, `rank_25_bounds`, `rank_99_bounds` und der Teil L ≤ 54/11 nennen H als Hypothese. Zum Schlusslauf gehört eine Probe über `ZMod 2`, `ZMod 3` und `ZMod 5` als Schritt im Workflow, nach dem Vorbild von `.github/scripts/s15_probe.lean`.
+
+**Portierung.**
+
+- Ein Programm bestimmt aus den Importen die Liste aller nötigen Dateien unter `erkundung/` (transitiver Abschluss) und schreibt sie mit SHA-256 in den Start-Eintrag
+- Die Dateien kommen zeichengleich nach `lean/YangBounds/`. Nichts wird gekürzt, umbenannt oder überarbeitet
+- Alle übrigen Dateien unter `lean/` bleiben unverändert. Ein Schritt im Workflow vergleicht jede portierte Datei mit ihrer Quelle
+- Verlangt der Bau eine Änderung, ist das eine Abweichung (wie in Stufe 15)
+- Kein `native_decide`, keine eigenen Axiome
+- Jede `.lean`-Datei im Repo braucht den `module`-Kopf und höchstens 10.000 physische Zeilen (Anforderung von Palomar, siehe `erkundung/palomar-formalien.md`)
+
+**Neue Dateien.**
+
+- `lean/MatMulRank/ChallengePappus.lean`: Block der gemeinsamen Definitionen zeichengleich, die Sätze des Ziels mit `sorry`. Nur Lean-Kern und Mathlib. Grenzwertaussagen mit ∃ L, ohne eigene Definition einer Steigung
+- `lean/MatMulRank/SolutionPappus.lean`
+- `lean/comparatorPappus.json`
+- `lean/palomarPappus/formalization.yaml`
+
+**Verfahren nach 5.2.** Für jedes Zertifikat, auf das sich ein Satz stützt, gilt Lean (`decide +kernel` auf dem ausgeschriebenen Verfahren) als eines der beiden Prüfprogramme. Das zweite schreibt eine frische Sitzung in einer anderen Sprache, mit exakter Arithmetik und ohne Einsicht in vorhandene Prüfer. Es prüft dieselben JSON-Dateien wie die Generatoren, über die Prüfsumme festgestellt. Je Zertifikat wird der Zahlbereich angegeben.
+
+**Aussagen-Abgleich.** Zwei Leser, unabhängig voneinander, an `ChallengePappus.lean`: ein Prüfer (frische Sitzung, Positivliste) und eine Anfrage an GPT 6.2 Sol mit hoher Denkstufe als Batch. Jeder Leser urteilt über jeden Satz für sich. Herkunft, Vorgeschichte und andere Urteile werden nicht mitgegeben. Bestätigt ein Leser einen Satz nicht, wird angehalten und Justus gefragt.
+
+**Literaturwache.** Nach Abschnitt 7, mit einer Zusatzfrage: Ist ein bilineares Verfahren für ⟨3,2,m⟩ (oder eine Permutation des Formats) mit weniger als 5m Produkten für ein m ≥ 3 bekannt, und über welchen Körpern? Vorarbeit ohne Status: `erkundung/literatur/`, `erkundung/radar/`, Lesenotiz §25 (Eriksson).
+
+**Abbruchregel 3.** Sie greift nur, wenn eine fremde Arbeit ein Verfahren für ⟨3,2,m⟩ mit weniger als 5m Produkten enthält. Sie greift auch bei einer fremden Untergrenze mit Steigung von mindestens der Steigung aus `lower_all` über jedem Körper. Eriksson (Lesenotiz §25) ist kein solcher Fall. Greift sie, wird angehalten und Justus gefragt.
+
+**Schlusslauf.** Auf einem Commit von `stufe16` laufen wie in Stufe 15 Bau, Axiom-Bericht, Zweitlauf und Comparator, dieser mit NanoDa wie im Workflow `comparator.yml`, dazu der Vergleich jeder portierten Datei mit ihrer Quelle und die Probe über `ZMod 2`, `ZMod 3` und `ZMod 5`. Das Paar aus Aussagen- und Lösungsdatei steht in der Schleife des Comparators, mit allen Namen und mit Gegenprobe. Zum Schlusslauf gehört die **Abhängigkeitsliste** `lean/prosa/s16_abhaengigkeiten.md`: eine von Lean erzeugte Liste der Deklarationen aus `YangBounds` und `MatMulRank`, von denen die Sätze des Ziels abhängen, nach Dateien geordnet, mit dem Programm, das sie erzeugt hat, und je Datei der Zahl der benutzten und der nicht benutzten Deklarationen. Sie setzt keinen Status und ändert keine Lean-Datei.
+
+**Zweig.** Sammelzweig `stufe16` aus `main`, in die Workflows aufgenommen. Pull Requests, die `lean/` oder Workflows ändern, gehen dorthin. Einen Merge nach `main` gibt nur Justus frei.
+
+**Red-Team-Runden (vor der Einreichung, nach dem Schlusslauf).** Drei Leser lesen unabhängig voneinander die Aussagen-Datei, die Lösungsdatei, `formalization.yaml` und den Eintragstext: Gemini 4 Neon (Antigravity), Claude Fable und GPT Astra in der jeweils aktuellen Fassung, die beiden letzten als Batch über die Bridge. Die Frage lautet: Wo sagt der Text mehr als die Lean-Aussage, wo ist eine Aussage leer, trivial oder anders, als sie gelesen wird, und was würde ein kritischer Gutachter beanstanden? Herkunft und erwünschtes Ergebnis werden nicht mitgegeben. Jeder Fund wird in einer Datei beantwortet, entweder mit einer Korrektur oder mit einer Begründung, warum die Stelle trägt. Die Red-Team-Runden setzen keinen Status. Eingereicht wird erst, wenn Justus nach den Antworten freigibt.
+
+**Fertig, wenn:** jeder Satz des Ziels nach 5.1 geprüft ist; oder ein Leser den Aussagen-Abgleich nicht bestätigt; oder das Budget erschöpft ist; oder Abbruchregel 3 greift. Dann folgt ein Bericht.
+
+**Budget.** Höchstens zehn Claude-Code-Sitzungen (Portierung, Lean-Dateien, Prüfer, zweites Prüfprogramm, Nacharbeit). Fremdmodell: eine Anfrage an GPT 6.2 Sol für den Aussagen-Abgleich und je eine an Claude Fable und GPT Astra in der jeweils aktuellen Fassung über die Bridge für die Red-Team-Runden. Neon läuft über Antigravity. Jede Anfrage gibt Justus einzeln frei.
+
 ---
 
 ## 4. Rollen
@@ -736,6 +798,16 @@ Die Positivliste nennt genaue Dateipfade und, wo nötig, die Nummer eines Action
 **Fremdmodell:** Ein Modell einer anderen Familie liest gegen, über die Bridge oder von Justus selbst weitergereicht. Wann, regelt Abschnitt 5.5.
 
 **Justus:** legt Budgets fest, ändert Protokoll und CLAUDE.md, entscheidet über Veröffentlichung und Kontakt nach außen, kann jederzeit stoppen.
+
+### Rollen in Stufe 16
+
+In Stufe 16 gibt es keinen Orchestrator-Chat. An seine Stelle treten:
+
+- **Koordination durch den Begleitchat.** Er schreibt die Aufträge, legt Positivlisten fest, rechnet nach und führt Logbuch. Er prüft nicht nach 5.1, setzt keinen Status, mergt nicht und ändert nichts unter `lean/`, `PROTOKOLL.md` oder `CLAUDE.md`
+- **Aufträge** an frische Claude-Code-Sitzungen. Portierungs- und Lean-Aufträge dürfen die Dateien unter `lean/` und `.github/` ändern, die ihr Auftrag nennt
+- **Prüfer** sind frische Sitzungen mit Positivliste nach Abschnitt 4. Sie lesen nur Abschnitt 5 von `PROTOKOLL.md` und ihre Liste. Ihren Prüfvermerk legen sie unter `pruefvermerke/` ab
+- **Status setzt Justus.** Er nennt dem Begleitchat Wortlaut und Datum. Der Begleitchat überträgt den Eintrag als Schreibhand in `STATUS.md` und `pruefvermerke/README.md`, mit Verweis auf den Prüfvermerk
+- **Merge** nur durch Justus
 
 ---
 
@@ -770,7 +842,7 @@ Nur diese fünf, überall im Repo:
 
 Die Wörter „bewiesen" und „gelöst" stehen nur bei Status **geprüft**.
 
-Den Status setzt nur der Orchestrator, nie der Prüfer selbst.
+Den Status setzt nur der Orchestrator, nie der Prüfer selbst. In Stufe 16 setzt Justus den Status.
 
 ### 5.4 Trennung der Prüfvermerke
 
@@ -798,7 +870,7 @@ Ein vorhandenes, unbeeinflusstes Urteil wird weiterverwendet und nicht neu angef
 
 Eine **Runde** ist ein Orchestrator-Durchgang mit höchstens 4 Subagenten, ab Runde 9 der Stufe 2 mit höchstens 6. Aufträge einer Runde hängen nie voneinander ab; Abhängigkeiten gibt es nur zwischen Runden. Rechenblöcke dauern höchstens 30 Minuten auf 4 Kernen. Nichts läuft im Hintergrund weiter, was nicht im Logbuch steht.
 
-Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet der Thread das dem Orchestrator, und der vergibt einen eigenen Platz.
+Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet der Thread das dem Orchestrator, und der vergibt einen eigenen Platz. In Stufe 16 meldet er es dem Begleitchat.
 
 | Stufe | Rundenbudget |
 |---|---|
@@ -819,6 +891,8 @@ Subagenten vergeben keine eigenen Subagenten. Braucht ein Auftrag Hilfe, meldet 
 | 14 | 5, je bis zu 4 Subagenten (Threads zählen wie Subagenten), höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung mit GPT 6.2 Astra, zwei für den Aussagen-Abgleich der Endsätze mit GPT 6.2 Sol). Tor nach Runde 2 (Abschnitt 3) |
 | 15 | 5, je bis zu 4 Subagenten (Threads zählen wie Subagenten), höchstens 3 Fremdmodell-Anfragen (eine Wegprüfung mit GPT 6.2 Astra, zwei für den Aussagen-Abgleich der beiden Sätze mit GPT 6.2 Sol). Tor nach Runde 2 (Abschnitt 3) |
 
+In Stufe 16 gibt es keine Runden im Sinn dieses Abschnitts; das Budget steht im Abschnitt der Stufe.
+
 Die Zahlen sind Startwerte. Nur Justus ändert sie.
 
 **Abbruchregeln:**
@@ -828,7 +902,7 @@ Die Zahlen sind Startwerte. Nur Justus ändert sie.
    - a) ein neues Artefakt mit Status geprüft, das eine Schranke des Zielformats ändert oder einen benannten Fall der Fallunterscheidung ausschließt
    - b) eine neue Behauptung dieser Art mit Status behauptet, die ein Prüfer und ein Fremdmodell unabhängig voneinander bestätigt haben. Sie muss bis zum Ende der übernächsten Runde Status geprüft haben. Sonst zählt sie nachträglich nicht, und der Zähler wird neu berechnet
 
-   In den Stufen 5, 6, 8, 11, 12, 13, 14 und 15 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In den Stufen 7, 9 und 10 wird diese Regel nicht angewandt.
+   In den Stufen 5, 6, 8, 11, 12, 13, 14 und 15 gilt stattdessen die jeweilige Fortschrittsregel aus Abschnitt 3. In den Stufen 7, 9, 10 und 16 wird diese Regel nicht angewandt.
 
    Die Bestätigung eines schon bekannten Werts zählt nicht. Jeder Runden-Eintrag im Logbuch nennt den Zählerstand je Spur und, bei Fortschritt nach b), die Frist.
 
@@ -908,7 +982,7 @@ Testweise seit 25.11.2026: Der Orchestrator führt das Projekt ohne Rückfragen 
 - Committe deine Zieldatei ohne Rückfrage, pushe auf deinen eigenen Zweig und öffne einen Pull Request. Der Titel beginnt mit der Auftragsnummer
 - Ändere nur Dateien deines Auftrags
 - Kein Force-Push, keine Änderung an der Historie
-- Rückfragen gehen an den Orchestrator, nicht an Justus
+- Rückfragen gehen an den Orchestrator, nicht an Justus. In Stufe 16 gehen sie an den Begleitchat; was er nicht entscheiden darf (Status, Merge, Änderungen an PROTOKOLL.md und CLAUDE.md, bezahlte Anfragen), geht an Justus
 - Commit-Betreffe und Titel von Pull Requests nennen Auftragsnummer und Gegenstand. Sie nennen keine Zählerstände, Fristen, Budgets, Statuswörter oder Urteile, weil Prüfer die Git-Historie sehen. Das gilt auch für den Orchestrator und seine Schreibhand
 - In Spur P der Stufe 5 ist der Sammelzweig `portierung` das Ziel der Pull Requests
 - In Stufe 6 ist der Sammelzweig `stufe6` das Ziel aller Pull Requests, die Dateien unter `lean/` oder Workflows ändern
@@ -918,6 +992,7 @@ Testweise seit 25.11.2026: Der Orchestrator führt das Projekt ohne Rückfragen 
 - In Stufe 13 ist es der Sammelzweig `stufe13`
 - In Stufe 14 ist es der Sammelzweig `stufe14`
 - In Stufe 15 ist es der Sammelzweig `stufe15`
+- In Stufe 16 ist es der Sammelzweig `stufe16`
 - In den Stufen 9 und 10 gehen alle Pull Requests an `main`
 
 ### 11.2 Rechte des Orchestrators
@@ -950,7 +1025,7 @@ Auch der Orchestrator darf nicht:
 - PROTOKOLL.md oder CLAUDE.md ändern
 - selbst beweisen oder prüfen (Abschnitte 4 und 5)
 - etwas veröffentlichen oder nach außen Kontakt aufnehmen (Abschnitt 9)
-- über Stufe 15 hinaus weiterarbeiten, in Stufe 15 ein anderes Ziel als das dort genannte angreifen oder bei einem Register etwas einreichen
+- über Stufe 15 hinaus weiterarbeiten, in Stufe 15 ein anderes Ziel als das dort genannte angreifen oder bei einem Register etwas einreichen. Stufe 16 läuft ohne Orchestrator, nach den Rollen in Abschnitt 4 („Rollen in Stufe 16“)
 
 Er hält an und berichtet an Justus, wenn:
 
@@ -958,3 +1033,5 @@ Er hält an und berichtet an Justus, wenn:
 - das Fertig-Kriterium von Stufe 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 oder 15 erfüllt ist. Ist in Stufe 5 nur Spur P fertig, berichtet er und arbeitet in Spur K weiter
 - die Plattform eine nötige Aktion verweigert und es keinen Ausweg nach diesem Protokoll gibt
 - eine Regel dieses Protokolls geändert werden müsste, um weiterzukommen
+
+In Stufe 16 gibt es keinen Orchestrator. Ist ihr Fertig-Kriterium erfüllt oder liegt einer der anderen Fälle vor, wird angehalten und an Justus berichtet.
