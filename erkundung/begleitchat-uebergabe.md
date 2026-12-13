@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Übergabe des Begleitchats außerhalb der Stufen (Stand 13.12.2026, 7:30 Uhr; ältere Teile vom 12., 10. und 09.12.2026)
+# Übergabe des Begleitchats außerhalb der Stufen (Stand 13.12.2026, 12:45 Uhr; ältere Teile vom 13. früh, 12., 10. und 09.12.2026)
 
 Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. Sie fasst Rolle, Regeln, Stand und offene Punkte zusammen. Maßgeblich bleiben `PROTOKOLL.md`, `CLAUDE.md` und `LOG.md`.
 
@@ -49,7 +49,68 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - **Weitere Modelle über die Bridge:** `openai/gpt-6.2-sol` (ein Viertel des Astra-Preises), Kimi, DeepSeek. Astra-Läufe kosteten zuletzt rund 0,50 US-$.
 - **Gemini-App:** Prompts kurz halten, sonst bricht die Antwort ab; Formeln als Text verlangen. Die Begleitdatei anhängen.
 
-## Neuester Stand (13.12.2026, 8:30 Uhr) – zuerst lesen
+## Neuester Stand (13.12.2026, 12:45 Uhr) – zuerst lesen
+
+Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Der nächste LOG-Teil ist der **vierhunderteinundsiebzigste**. Die Abschnitte darunter gelten weiter, soweit hier nichts anderes steht. Fachlicher Stand der Pappus-Ergebnisse: Lesenotiz `steigung-fuenf/pappus/begleitchat-lesenotiz-fable-dichte-bloecke.md`, §§25–30.
+
+**Heute hat der Palomar-Eintrag Vorrang.** Justus reicht selbst ein, kein Agent ruft das Formular auf (Regel 9). Stufe 16 läuft nach Protokoll 0.20 ohne Orchestrator. Der Begleitchat koordiniert, setzt aber keinen Status, mergt nicht und ändert nichts unter `lean/`, an `PROTOKOLL.md` oder `CLAUDE.md`.
+
+### Lage der Pull Requests
+
+- Auf `main`: Kernsatz Etappen 1–3 (#1057, #1061, #1063), Paket M (#1060), Sternquotient-Bericht (#1067) und seine Gegenlesung durch Antigravity (#1068), Protokoll 0.20 (#1064).
+- Offen: #1066 (Lean zu 165/34, Claude Code). Den Konflikt in der Modulliste hat der Begleitchat gelöst (`055bf4d`). Erst mergen, wenn beide Läufe auf diesem Stand grün sind.
+- Entstehen wieder Konflikte in `erkundung/steigung-150-31/lean/paket-a9-module.txt`: `main` in den PR-Zweig mergen, beide Blöcke behalten, kein Force-Push. Nur, wenn keine Sitzung mehr auf dem Zweig arbeitet.
+
+### Start von Stufe 16
+
+Sind #1063 und #1066 gemergt, schickt Justus die Startnachricht, etwa:
+
+```
+Start Stufe 16 (Protokoll 0.20). Variante der universellen Untergrenze: 165/34 (paket-165-34 grün auf main). Beweisweg für 486: Konstruktionssatz (paket-kernsatz grün auf main).
+```
+
+Wird #1066 nicht rechtzeitig grün, gilt Variante B (626/129).
+
+**Danach als Erstes der Portierungsauftrag** an Claude Code (frische Sitzung, Zweig `stufe16`). Er muss enthalten:
+
+- Importabschluss per Programm berechnen, mit SHA-256-Tabelle aller portierten Dateien.
+- Zeichengleiche Portierung nach `lean/YangBounds/`. Kernsatz-Weg für 486, also keine F108-Zertifikate.
+- Neu nur: `lean/MatMulRank/ChallengePappus.lean`, `lean/MatMulRank/SolutionPappus.lean`, `lean/comparatorPappus.json`, `lean/palomarPappus/formalization.yaml`.
+- Die neun Aussagen in `MatMulRank`:
+  - `rank_16`;
+  - `ranks_13_to_15` (eine Konjunktion, unter ∃ a ≠ 0, 1);
+  - `upper_floor16`;
+  - `upper_floor25` (Quotient `(2 * m) / 25`);
+  - `lower_all` (165/34 bzw. 626/129);
+  - `lower_ne_two` (1626/335 unter `(2 : K) ≠ 0`);
+  - `rank_25_bounds`;
+  - `rank_99_bounds` (481–486);
+  - `limit_bounds`: ∃ L, Tendsto, mit dem Koeffizienten von `lower_all`, ≤ 79/16, (2 ≠ 0 → ≥ 1626/335) und (H → ≤ 54/11).
+- Astras organisatorische Punkte (`erkundung/codex-durchsicht-einreichungsplan.md`):
+  - Import-Kopf der Challenge gegen den Kopfvergleich in `lean-project.yml`;
+  - Import für `Tendsto`;
+  - Probe über GF(4) oder `RatFunc (ZMod 2)` neben `ZMod 2`, `ZMod 3`, `ZMod 5`;
+  - fehlende `four.json` für hk4;
+  - Anpassung von `lean_report.py`;
+  - Abhängigkeitsliste für Stufe 16.
+- Palomar-Regeln (`erkundung/palomar-formalien.md`): jede `.lean`-Datei im ganzen Repo mit `module`-Kopf und höchstens 10.000 Zeilen. Challenge höchstens 1.000 Zeilen bzw. 100 KiB, besser 300 Zeilen bzw. 32 KiB, nur Mathlib-Importe. Nur `propext`, `Classical.choice`, `Quot.sound`, kein `native_decide`.
+
+**Weitere Schritte der Stufe**, je in frischer Sitzung bzw. nach Freigabe je Anfrage:
+
+1. Zweites Prüfprogramm in einer anderen Sprache (5.2). Dabei auch der offene Abgleich der Termlisten des Kernsatzes mit den gespeicherten Verfahren.
+2. Prüfer mit Positivliste, dazu ein Batch mit GPT 6.2 Sol für den Aussagen-Abgleich.
+3. Schlusslauf mit Comparator und NanoDa.
+4. Red-Team-Runden: Gemini 4 Neon über Antigravity, Fable und GPT Astra über Bridge-Batches, nur mit den genannten Dateien. Astra 6.3 ist seit dem 13.12. in der Bridge; die genaue Modell-ID vor der Freigabeanfrage nachschlagen. Sol bleibt 6.2.
+5. Endtext für Palomar aus `erkundung/chatgpt-palomar-pappus-v3.md` mit den Korrekturen aus Lesenotiz §30, vorher eine Herkunftstabelle aus dem LOG (welcher PR von welchem Modell).
+6. Literaturwache am Einreichungstag.
+
+### Nebenstränge
+
+- **A₉ (m = 9):** Auftrag Paket N liegt als `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-n.md` vor und geht an eine frische Claude-Code-Sitzung (Basis `main`). Danach Paket O (NoCaseA und Gleichheit über jedem Körper).
+- **Kernsatz Etappe 4 (SQ in Lean):** nach der Einreichung. Auftrag neu schreiben; Grundlage `chatgpt-kernsatz-sternquotient.md` und die Gegenlesung `antigravity-gegenlesung-sternquotient.md`. Möglicher späterer zweiter Palomar-Eintrag: der Konstruktionssatz (Sätze A, B, F, SQ).
+- **⟨4,2,5⟩:** Vorarbeit in `erkundung/chatgpt-425-uebergabe.md`, ruht.
+
+## Neuester Stand (13.12.2026, 8:30 Uhr)
 
 Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Der nächste LOG-Teil ist der **vierhundertsiebzigste** (Fables Kernsatz liegt vor, Lesenotiz §27) (Stand 10 Uhr: Stufe-16-Entwurf in zweiter Fassung, Fable-Lauf `claude:msgbatch_01LMjUXV1GKCYgWdSmXvWcv8` offen, Lesenotiz §26). Der Abschnitt von 7:30 Uhr darunter gilt weiter, soweit hier nichts anderes steht.
 
@@ -61,7 +122,7 @@ Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. D
 - **F₂:** `chatgpt-f2-schranke.md`: θ ≥ 11/2 in der Klasse 𝔎*, also ist 79/16 dort scharf; in ganz 𝔐 offen. Die Flip-Graph-Suche (Claude Code) läuft.
 - **Eriksson** gelesen (Lesenotiz §25): Er bedroht unsere Neuheitsaussage nicht. Unsere Schranken liegen überall gleich hoch oder höher.
 
-## Neuester Stand (13.12.2026, 7:30 Uhr) – zuerst lesen
+## Neuester Stand (13.12.2026, 7:30 Uhr)
 
 Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Zertifikate und Berichte in `erkundung/steigung-fuenf/pappus/`, Lean in `erkundung/steigung-150-31/lean/` (CI grün, nur Standardaxiome). Der nächste LOG-Teil ist der **vierhundertdreiundsechzigste**.
 
