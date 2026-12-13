@@ -49,7 +49,22 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - **Weitere Modelle über die Bridge:** `openai/gpt-6.2-sol` (ein Viertel des Astra-Preises), Kimi, DeepSeek. Astra-Läufe kosteten zuletzt rund 0,50 US-$.
 - **Gemini-App:** Prompts kurz halten, sonst bricht die Antwort ab; Formeln als Text verlangen. Die Begleitdatei anhängen.
 
-## Neuester Stand (13.12.2026, 12:45 Uhr) – zuerst lesen
+## Neuester Stand (13.12.2026, 21 Uhr) – zuerst lesen
+
+Außerhalb der Stufen, vorbehaltlich einer Prüfung nach Abschnitt 5. Stufe 16 läuft noch (Protokoll 0.20, ohne Orchestrator). Die Abschnitte darunter gelten weiter, soweit hier nichts anderes steht. Der Abschnitt „Nach der Einreichung vormerken“ (18 Uhr) ist jetzt fällig.
+
+- **Status:** B-043 von Justus gesetzt: die neun Sätze in `lean/MatMulRank/ChallengePappus.lean` (SHA-256 `d4e7ece3…51bd8`) sind geprüft, 13.12.2026. Übertragen in `STATUS.md`, `pruefvermerke/README.md` und `behauptungen/B-043.md` (#1101).
+- **Eingereicht** hat Justus bei Palomar am 13.12.2026 um 19:58:25 UTC: Commit `0599b77ac64d9c50a2ed6e82860221038c405ffc` (Kopf von `stufe16`), Projekt `lean`, Comparator `lean/comparatorPappus.json`, Metadaten `lean/palomarPappus/formalization.yaml`. Palomars Verifikationslauf ist 49156565738. Den Statuslink hat Justus privat; er kommt nicht ins Repo (über ihn lässt sich die Einreichung stoppen).
+- **Vorgeschichte:** Die erste Einreichung auf `bebced2` scheiterte an Palomars Vorprüfung, weil `project.description` länger als 10000 Zeichen und eine Rolle länger als 200 Zeichen war. Die Kürzung lief über S16-07 (#1102, #1103, #1104). Lehre: Palomar prüft Feldlängen, unsere Workflows prüfen die YAML nicht. Bei künftigen Einträgen die Längen vorher messen.
+- **Verbrauch der Stufe:** 6 von 10 Claude-Code-Sitzungen, Fremdmodell-Anfragen 3 von 3.
+- **Als Nächstes:**
+  1. Palomars Prüfung abwarten. Erscheint „Register“, klickt Justus; die Palomar-ID ins LOG eintragen.
+  2. Meldet Palomar einen Befund: Korrektur auf `stufe16` über eine Claude-Code-Sitzung, neue Commit-ID, Statusseite.
+  3. Nach der Registrierung: Freigabe von Justus für den Merge `stufe16` → `main`, dann Paket O (#1094), dann STATUS und LOG zum Ende der Stufe.
+  4. Danach die Vormerkungen von 18 Uhr: zuerst Gegenlesung Moonshot IV–VI, dann die übrigen ChatGPT-Vorarbeiten, ein möglicher zweiter Eintrag (Konstruktionssatz, 54/11).
+- **Eigene Läufe** auf `0599b77` gestartet (Lean build 49156332635, Comparator 49156332655, Zweitlauf 49156332633); Ergebnis im neuen Fenster nachsehen.
+
+## Neuester Stand (13.12.2026, 12:45 Uhr)
 
 Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Der nächste LOG-Teil ist der **vierhunderteinundsiebzigste**. Die Abschnitte darunter gelten weiter, soweit hier nichts anderes steht. Fachlicher Stand der Pappus-Ergebnisse: Lesenotiz `steigung-fuenf/pappus/begleitchat-lesenotiz-fable-dichte-bloecke.md`, §§25–30.
 
