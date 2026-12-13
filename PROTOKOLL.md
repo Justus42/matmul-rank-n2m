@@ -1,8 +1,8 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 13.12.2026 · Version 0.19 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 13.12.2026 · Version 0.20 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
 
-Geändert mit Version 0.19: in Stufe 16 (Abschnitt 3) neu sind die Zielliste mit neun Sätzen, die Zertifikate für die Obergrenze bei m = 99, der Satz zu den neuen Untergrenzen und die Schwelle in Abbruchregel 3.
+Geändert mit Version 0.20: in Stufe 16 (Abschnitt 3) neu ist der Beweisweg für die Obergrenze bei m = 99, über den Konstruktionssatz aus `paket-kernsatz` statt über die F108-Zertifikate.
 
 ---
 
@@ -728,7 +728,7 @@ Ausgangslage: Unter `erkundung/steigung-150-31/lean/paket-pappus/` liegen Lean-D
 8. `rank_99_bounds`: Unter H: 481 ≤ R(99) ≤ 486
 9. `limit_bounds`: Für jeden Körper gibt es L mit `Tendsto` von R(m)/m gegen L, mit der unteren Schranke wie in `lower_all` und L ≤ 79/16, dazu (2 : K) ≠ 0 → 1626/335 ≤ L und H → L ≤ 54/11
 
-Für die Obergrenze 486 bei m = 99 werden die drei Zertifikate über ℚ, über 𝔽₂(t) und über GF(3) verwendet (`PappusCheck99Q`, `PappusCheck99Two`, `PappusCheck99Gf3`). `PappusCheck99Three`, `PappusData99Three`, `PappusLift99` und `PappusLift99Three` werden nicht portiert. Der Anschluss steht in der Lösungsdatei.
+Die Obergrenze 486 bei m = 99 (in `rank_99_bounds` und im Teil L ≤ 54/11 von `limit_bounds`) beweist die Lösungsdatei über den Konstruktionssatz aus `erkundung/steigung-150-31/lean/paket-kernsatz/` (Satz `tensorRank_3_2_99_le`). Die Dateien dieses Pakets werden zeichengleich portiert. Die F108-Zertifikate (`PappusData99*`, `PappusCheck99*`, `PappusLift99`, `PappusLift99Three`, `PappusSplit`, `PappusSigned`, `PappusPolyMod`, soweit nur von ihnen gebraucht) werden nicht portiert. Ist der Lauf des Pakets in Actions bei Stufenstart nicht grün, gilt stattdessen der Weg über die drei Zertifikate über ℚ, über 𝔽₂(t) und über GF(3) wie in Version 0.19.
 
 Alle Grenzwertaussagen stehen in der Aussagen-Datei als ∃ L mit `Tendsto`, auch die Schranke 54/11, nicht über eine Hilfsdefinition wie `rankSlope`.
 
