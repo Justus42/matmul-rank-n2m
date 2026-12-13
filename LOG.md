@@ -6962,3 +6962,31 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Offen: Einreichung bei Palomar durch Justus (Commit `bebced2bd2744fd7eef3a6438c330f8ff56bf6c1`), danach Merge von `stufe16` nach `main` (Freigabe Justus) und Ende der Stufe.
 - Verbrauch der Stufe: 5 Claude-Code-Sitzungen von 10 (S16-01, S16-02, S16-03, S16-05, S16-06). Dazu 3 Fremdmodell-Anfragen von 3 (Sol, Fable, Astra 6.3) und 2 sprachliche Gegenlesungen auf Anweisung von Justus außerhalb des Budgets. Keine Subagenten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Kürzung der Metadaten (S16-07) und Einreichung bei Palomar (Begleitchat als Schreibhand)
+
+- **Vorprüfung bei Palomar** auf `bebced2` (Bildschirmfotos von Justus, 20:42 MEZ), zwei Befunde in `lean/palomarPappus/formalization.yaml`:
+  - `project.description` hatte 14584 Zeichen, erlaubt sind höchstens 10000;
+  - die Rolle von Beitragendem 2 in Quelle 1 (ChatGPT) hatte 231 Zeichen, erlaubt sind höchstens 200.
+
+  Justus hat nicht eingereicht.
+- **Vorlage und Auftrag** vom Begleitchat (PR #1102 und Nachtrag #1103 an `main`): `erkundung/stufe16/yaml-kuerzung/formalization.yaml` und `erkundung/stufe16/s16-07-auftrag-yaml-kuerzung.md`.
+  - Gekürzt sind die Abschnitte Setting, Aussagen, Methoden, Literatur und Herkunft. Abstract und Offene Fragen sind wortgleich, ebenso der Rest der Datei.
+  - Die Beschreibung hat jetzt 9912 Zeichen, die Rolle 196.
+  - #1103 stellt einen Satz wieder mit der Einschränkung des Eintragstexts her („not by themselves … of the same length“).
+- **S16-07** (Claude-Code-Sitzung, PR #1104 an `stufe16`, gemergt von Justus; Bericht `lean/prosa/s16_07_yaml_kuerzung.md`):
+  - Vorlage byte-gleich eingesetzt, SHA-256 `8759d918…f371cba0`.
+  - Datenstruktur bis auf die zwei Felder gleich.
+  - 71 von 73 Sätzen sinngemäß in Abschnitt I des Eintragstexts. Die zwei Stellen zur Literaturwache stützen sich auf `lit/WACHE.md` (S16-06) und die Beschreibung auf `bebced2`.
+  - Zwei Rückfragen an den Begleitchat: Literaturwache als gedeckt gewertet; die Grenze 9900 im Auftrag war ein Puffer des Begleitchats und wurde durch Palomars Grenze 10000 ersetzt.
+- **Einreichung** durch Justus am 13.12.2026, 19:58:25 UTC (Statusseite, Bildschirmfoto von Justus):
+  - Commit `0599b77ac64d9c50a2ed6e82860221038c405ffc`, Projekt `lean`, Comparator `lean/comparatorPappus.json`, Metadaten `lean/palomarPappus/formalization.yaml`;
+  - Palomars Verifikationslauf 49156565738, Stand: Vorbereitung und mechanische Prüfung in der Warteschlange.
+
+  Gegenüber `bebced2` ändern sich nur die YAML und die Berichte `lean/prosa/s16_06_schlusslauf.md` und `lean/prosa/s16_07_yaml_kuerzung.md`. Alle `.lean`-Dateien und `.github/` sind unverändert.
+- Eigene Läufe auf `0599b77` gestartet (Lean build 49156332635, Comparator 49156332655, Zweitlauf 49156332633).
+- Offen:
+  - Palomar-ID nach der Registrierung;
+  - Merge von `stufe16` nach `main` (Freigabe Justus) und Ende der Stufe.
+- Verbrauch der Stufe: 6 Claude-Code-Sitzungen von 10 (dazu S16-07), Fremdmodell-Anfragen unverändert 3 von 3. Keine Subagenten.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` (die YAML änderte S16-07), `.github/`, `ergebnisse/` und `lit/`, README.
