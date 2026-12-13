@@ -6853,3 +6853,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Nicht Teil der Einreichung in Stufe 16.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Red-Team-Runden: Antworten, Eintragstext Fassung 3, Auftrag S16-06 (Begleitchat)
+
+- Abgelegt unter `erkundung/stufe16/redteam/`:
+  - Fable: `claude/fable-redteam.md`; Batch `claude:msgbatch_018Lk95mFoL7Ehnk41Ad71zy`, von Justus freigegeben um 17:12, ~0,90 US-$ nach Schätzung der Bridge;
+  - Astra 6.3: `openrouter/astra-redteam.md`; Batch `openrouter:batch-1797178378-PoxOo9Vtm69j2VyDdSVf`, freigegeben um 17:12, 0,33 US-$;
+  - Neon über Antigravity, Teil 1: `antigravity/neon-redteam-teil1.md`. Teil 2 steht aus.
+- Ergebnis: Keiner der drei Leser findet einen Fehler in den neun Lean-Aussagen. Die Funde zu Eintragstext und YAML sind in `antworten.md` beantwortet, jeder mit Fundnummer: Neon 8, Fable 32, Astra 47. Die meisten sind übernommen, einige begründet abgelehnt. „Blocking“ waren:
+  - die Probe-Formulierung (Neon, Astra): übernommen;
+  - der Verweis auf den Endcommit und den nicht vorhandenen Bericht `s16_05_schlusslauf.md` (Neon, Fable): übernommen;
+  - F15 und F16 bei Astra, Prüfbarkeit aus vier Dateien: begründet, Formulierung angepasst.
+- Den Befund zu R(7) und R(8) über jedem Körper habe ich in den Challenge-Dateien nachgesehen (nur `[Field K]`).
+- Eintragstext Fassung 3 (`erkundung/stufe16/eintragstext-pappus.md`). Challenge und Solution bleiben unverändert, der Aussagen-Abgleich über `d4e7ece3…` gilt weiter.
+- Auftrag S16-06 abgelegt: `erkundung/stufe16/s16-06-auftrag-abschluss.md`. Er umfasst Literaturwache, Nachtrag in der YAML und den einzigen Schlusslauf auf dem Einreichungs-Commit.
+- Verbrauch: 4 Claude-Code-Sitzungen von 10 (S16-06 wird die fünfte), 3 Fremdmodell-Anfragen von 3 (Sol, Fable, Astra), keine Subagenten. Neon lief über Antigravity.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
