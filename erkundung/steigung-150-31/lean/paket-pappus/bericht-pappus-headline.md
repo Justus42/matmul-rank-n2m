@@ -135,4 +135,31 @@ YangBounds/PappusHeadline.lean:144:0: 'MatMulRank.Pappus.Headline.slope_bounds_o
 
 ## Actions
 
-ACTIONS_PLACEHOLDER
+Lauf: https://github.com/Justus42/matmul-rank-n2m/actions/runs/49078210321 (workflow `erkundung-pakete.yml`, ausgelöst von Hand auf dem Zweig `claude/vigilant-lamport-0qap7h`). Ergebnis: success. Alle Schritte sind grün: Bau, sorry-Prüfung, `#print axioms`, Axiombericht.
+
+Der Lauf baut den Commit `77b84db9479417537d420448f5331d6d723b4efe`. Mit diesem Commit ist `PappusHeadline.lean` zuletzt geändert worden. Spätere Commits ändern nur diesen Bericht. Der Lauf baut also den Endstand der Lean-Datei und der Modulliste.
+
+Axiomzeilen des Laufs für das Modul `YangBounds.PappusHeadline`:
+
+```
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.exists_slope|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.rankSlope_ge_1626_335|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.rankSlope_ge_626_129|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.rankSlope_le_123_25|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.rankSlope_le_79_16|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.rank_16|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.rank_25_bounds|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.rank_lt_five_mul|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.rank_lt_five_mul_of_third|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.ranks_13_to_16|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.slope_bounds|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.slope_bounds_of_third|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|MatMulRank.Pappus.Headline.tendsto_rankSlope'|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|_private.YangBounds.PappusHeadline.0.MatMulRank.Pappus.Headline.slope_ge|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|_private.YangBounds.PappusHeadline.0.MatMulRank.Pappus.Headline.slope_le|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|_private.YangBounds.PappusHeadline.0.MatMulRank.Pappus.Headline.rank_lt_five_mul._proof_1_1|propext,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|_private.YangBounds.PappusHeadline.0.MatMulRank.Pappus.Headline.rank_lt_five_mul._proof_1_2|propext,Classical.choice,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|_private.YangBounds.PappusHeadline.0.MatMulRank.Pappus.Headline.rank_lt_five_mul_of_third._proof_1_1|propext,Quot.sound
+AXIOM-LINE|YangBounds.PappusHeadline|_private.YangBounds.PappusHeadline.0.MatMulRank.Pappus.Headline.rank_lt_five_mul_of_third._proof_1_2|propext,Classical.choice,Quot.sound
+AXIOM-SUMMARY|theorems=1574|nonstandard=0
+```
