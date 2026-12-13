@@ -7012,6 +7012,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `erkundung/steigung-fuenf/claude/begleitchat-lesenotiz-fable-moonshot-iv-vi.md`.
 - Fable (ungeprüft): IV und V tragen, V-cert nachgerechnet. Lücke bei der RP-Kappe für den vollen Paarraum, mit Reparaturvorschlag. Fehler in VI §1/Y2, berührt die späteren Schritte nicht. Erkundungspaket nach drei Schnittstellen möglich, erste Etappe N-IV.
 - Begleitchat: die vermissten Lemmata `dS_le` und `qOm_le` liegen in `lean/YangBounds/SlopePairSpace.lean`; zusammen mit Fables Einbettung ergäben sie die Kappe. Die Einbettung ist offen.
-- Als Nächstes: Gegenlesung durch Gemini 4 Neon (Antigravity), eng zugeschnitten. Keine neuen Moonshot-Läufe vorher.
+- Gegenlesung durch Gemini 4 Neon (Antigravity, Reasoning High) zu V §3 und §5, abgelegt als `erkundung/steigung-fuenf/antigravity-gegenlesung-moonshot-v-rahmen.md`: §3 teilt durch B₀(t), ohne B₀(t) ≠ 0 zu zeigen (Lücke im Rahmenschritt, mit Reparaturvorschlägen; Fable hatte den Schritt als tragend gewertet). §5 trägt. Nachtrag in der Lesenotiz.
+- Als Nächstes: Einbettung 𝒟/DS ↪ K′/S, Fables Befund zu VI und die Verträglichkeit der Reparatur mit G1 bei einem Nicht-Claude-Modell. Keine neuen Moonshot-Läufe vorher.
 - Verbrauch: keine Subagenten, eine Bridge-Anfrage (Fable, außerhalb der Stufe).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
