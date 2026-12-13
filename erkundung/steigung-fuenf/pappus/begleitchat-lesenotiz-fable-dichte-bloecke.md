@@ -627,3 +627,24 @@ Mutationstest F108          ein w-Eintrag geändert: 2 Paare und 168 von 200 Pro
 - Der Titel „over every field“ führt in die Irre.
 - Der Zuschnitt folgt noch Teil A ohne B, das ist durch den Stufe-16-Entwurf (zweite Fassung) überholt.
 - Die URL zu Eriksson ist ungeprüft.
+
+## 27. Nachtrag (13.12.2026, 10:30 Uhr): Fables Kernsatz
+
+**übernommen (Quelle)** — `claude/fable-kernsatz.md` (Claude Fable, Batch `claude:msgbatch_01LMjUXV1GKCYgWdSmXvWcv8`, rund 2,34 US-$, vollständig).
+
+- **Satz A** (Ergänzung mit ausdrücklicher Identität je Basisvektor, ohne Brent-Rechnung).
+- **Satz B** (rk Ψ + D ≤ 3·rk R; bei x = 0 ein Verfahren mit m = 2ℓ − rk R, r = 6m − ℓ).
+- **Satz C** (Abschälkriterium für rk Ψ = 2ℓ, skalierungsfest).
+- **Satz F** (Netzfamilie): Jedes gepaarte System aus n_T Dreiecks- und n_S Punktatomen mit treuer Realisierung liefert m = (11n_T + 13n_S)/2 und r = 27n_T + 32n_S, über jedem Körper mit mindestens drei Elementen. Das deckt S + S (64 bei 13), F27, F40 und F108 mit einer einzigen Zweiparameter-Realisierung ab, ohne Lifts. Sterne werden nach Marken gebildet, und das erklärt Codex' Befund über GF(3).
+- Am Ende steht ein Plan für Lean in vier Stufen.
+
+**gerechnet (Programm)** — `begleitchat-pruefung-fable-realisierung.py` (sympy) prüft die Tabelle in §5.3:
+
+- Die 27 Netzinzidenzen verschwinden identisch in b und t.
+- Die 54 übrigen Werte haben nur die Faktoren b, b − 1, t und t + 1. Die Realisierung ist also genau für b ∉ {0, 1}, t ∉ {0, −1} treu.
+- Die Netzstruktur j ≡ k − i + 1 (mod 3) stimmt.
+- Probe mit (b, t) = (2, 1) über GF(3) sowie (2, 2) über GF(5) und GF(7): treu.
+- Die Zahlen (m, r) in §5.4 folgen aus den Formeln von Satz F.
+- Nicht nachgerechnet: die Sätze A bis C selbst, die Vorzeichen in §1 und die Ränge rk R und rk Ψ am konkreten Kern.
+
+**offen** — Gegenlesung durch ein Nicht-Claude-Modell (Regel: nach Fable liest ein Nicht-Claude-Modell). Eine Gegenprobe der Ränge an F27, F40 und F108 über GF(3) und ℚ, gebaut aus dem Kern nach §5.1. Danach entscheidet Justus, ob der Konstruktionssatz in Lean angegangen wird (Plan am Ende des Berichts).
