@@ -6679,3 +6679,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Zwei Arbeiten aus dem Radar gelesen (arXiv:2612.14593, 2612.09548). Beide berühren die Neuheitsaussage nicht.
 - Verbrauch: eine Bridge-Anfrage, Claude Fable als Batch (Konstruktionssatz), von Justus freigegeben. Keine Subagenten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfundsechzigster Teil: Fables Kernsatz
+
+- Fables Bericht zum Konstruktionssatz abgeholt und als `erkundung/steigung-fuenf/pappus/claude/fable-kernsatz.md` abgelegt (über die Bridge direkt auf diesen Zweig).
+- Die treue Realisierung in §5.3 habe ich mit `begleitchat-pruefung-fable-realisierung.py` nachgerechnet, ohne Abweichung. Die Sätze A bis C sind nicht gegengelesen. Lesenotiz §27.
+- PR #1046 auf den Stand von `main` gebracht (Merge ohne Konflikt, kein Force-Push). Er enthält jetzt nur noch die überarbeitete Fassung von `bericht-pappus-f108.md`.
+- Verbrauch: eine Bridge-Anfrage, Claude Fable als Batch, rund 2,34 US-$. Freigegeben von Justus. Keine Subagenten.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
