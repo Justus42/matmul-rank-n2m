@@ -1,8 +1,8 @@
 # Protokoll: Exakter Rang kleiner Matrixmultiplikations-Formate
 
-Stand: 13.12.2026 · Version 0.18 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
+Stand: 13.12.2026 · Version 0.19 · Diese Datei ist das Gedächtnis des Projekts. Jeder Chat und jeder Subagent liest sie zuerst.
 
-Geändert mit Version 0.18: neu sind Stufe 16 in Abschnitt 3 und „Rollen in Stufe 16“ in Abschnitt 4, dazu Zusätze in 5.3, 6, 11.1 und 11.4. Stufe 16 läuft ohne Orchestrator.
+Geändert mit Version 0.19: in Stufe 16 (Abschnitt 3) neu sind die Zielliste mit neun Sätzen, die Zertifikate für die Obergrenze bei m = 99, der Satz zu den neuen Untergrenzen und die Schwelle in Abbruchregel 3.
 
 ---
 
@@ -716,21 +716,25 @@ Beschlossen von Justus mit Version 0.18. Stufe 16 beginnt mit seiner Startnachri
 
 Ausgangslage: Unter `erkundung/steigung-150-31/lean/paket-pappus/` liegen Lean-Dateien mit expliziten Verfahren (Zertifikate, mit `decide +kernel` geprüft) und den daraus folgenden Schranken. Gebaut werden sie bisher nur in Actions über `erkundung-pakete.yml`, als Kopie in den Baum `lean/`. Die Schlusssatz-Datei `PappusHeadline.lean` (Pull Request 1047) fasst die Aussagen über die Rangdefinition aus `lean/MatMulRank/Definitions.lean` zusammen. Die exakten Ränge stützen sich nur auf den geprüften Satz B-040 (Yang + 1 ab m = 12). `PappusHeadline.lean` importiert `Slope626`, und `PappusAsymptotic.lean` importiert `Slope558`. Die Lean-Beweise der Untergrenzen 626/129 und 1626/335 liegen also ohnehin im Abschluss, der portiert werden muss.
 
-**Ziel.** Lean-Sätze im Namensraum `MatMulRank`, über `tensorRank` aus `lean/MatMulRank/Definitions.lean`:
+**Ziel.** Neun Lean-Sätze im Namensraum `MatMulRank`, über `tensorRank` aus `lean/MatMulRank/Definitions.lean`. R(m) steht für R(⟨3,2,m⟩), H für die Hypothese `∃ a : K, a ≠ 0 ∧ a ≠ 1`:
 
-1. Für jeden Körper K mit einem Element a ≠ 0, 1: R(⟨3,2,m⟩) = 64, 69, 74, 79 für m = 13, 14, 15, 16
-2. Für jeden Körper: R(⟨3,2,16⟩) = 79
-3. R(⟨3,2,m⟩) < 5m für jeden Körper und m ≥ 16 sowie für Körper mit drittem Element und m ≥ 13
-4. 122 ≤ R(⟨3,2,25⟩) ≤ 123 für Körper mit drittem Element
-5. Es gibt einen Grenzwert L von R(⟨3,2,m⟩)/m mit 626/129 ≤ L ≤ 79/16 für jeden Körper
-6. Für Körper mit drittem Element gilt L ≤ 54/11 und, falls 2 ≠ 0, 1626/335 ≤ L (F108 mit dem GF(3)-Zertifikat aus Pull Request 1045, Lean in Pull Request 1050)
-7. 477 ≤ R(⟨3,2,99⟩) ≤ 486 für Körper mit drittem Element (wahlweise, wenn die Aussagen-Datei dadurch übersichtlich bleibt)
+1. `rank_16`: Für jeden Körper: R(16) = 79
+2. `ranks_13_to_15`: Unter H: R(13) = 64 ∧ R(14) = 69 ∧ R(15) = 74
+3. `upper_floor16`: Für jeden Körper und m ≥ 3: R(m) ≤ 5m − ⌊m/16⌋
+4. `upper_floor25`: Unter H und m ≥ 3: R(m) ≤ 5m − ⌊2m/25⌋, in Lean `(2 * m) / 25`
+5. `lower_all`: Für jeden Körper und jedes m: 165m ≤ 34R(m). Liegt bei Start der Stufe auf `main` kein grüner Lean-Beweis dafür im Paket `paket-165-34`, dann 626m ≤ 129R(m)
+6. `lower_ne_two`: Unter (2 : K) ≠ 0, für jedes m: 1626m ≤ 335R(m)
+7. `rank_25_bounds`: Unter H: 122 ≤ R(25) ≤ 123
+8. `rank_99_bounds`: Unter H: 481 ≤ R(99) ≤ 486
+9. `limit_bounds`: Für jeden Körper gibt es L mit `Tendsto` von R(m)/m gegen L, mit der unteren Schranke wie in `lower_all` und L ≤ 79/16, dazu (2 : K) ≠ 0 → 1626/335 ≤ L und H → L ≤ 54/11
+
+Für die Obergrenze 486 bei m = 99 werden die drei Zertifikate über ℚ, über 𝔽₂(t) und über GF(3) verwendet (`PappusCheck99Q`, `PappusCheck99Two`, `PappusCheck99Gf3`). `PappusCheck99Three`, `PappusData99Three`, `PappusLift99` und `PappusLift99Three` werden nicht portiert. Der Anschluss steht in der Lösungsdatei.
 
 Alle Grenzwertaussagen stehen in der Aussagen-Datei als ∃ L mit `Tendsto`, auch die Schranke 54/11, nicht über eine Hilfsdefinition wie `rankSlope`.
 
-Die Untergrenzen 626/129 und 1626/335 sind neu (früher Teil B). Sie kommen ohne eigene Wegdatei und ohne Wegprüfung in die Stufe, weil Lean ihre Beweise prüft. Abgesichert werden sie wie alle Sätze durch den Aussagen-Abgleich, den Schlusslauf und die Red-Team-Runden. Die Zahl der Sätze in der Aussagen-Datei ist frei, solange `Challenge` unter 300 Zeilen bleibt.
+Die Untergrenze aus `lower_all` und die Untergrenze 1626/335 sind neu (früher Teil B). Sie kommen ohne eigene Wegdatei und ohne Wegprüfung in die Stufe, weil Lean ihre Beweise prüft. Abgesichert werden sie wie alle Sätze durch den Aussagen-Abgleich, den Schlusslauf und die Red-Team-Runden. Die Aussagen-Datei enthält genau diese neun Sätze und bleibt unter 300 Zeilen.
 
-**Charakteristik.** Jeder Satz nennt seine Körperbedingung als Hypothese (∃ a, a ≠ 0 ∧ a ≠ 1), nicht als Instanz. Die Sätze 2 und 5 und der erste Teil von 3 haben keine Bedingung. Die Untergrenze 1626/335 nennt 2 ≠ 0 als Hypothese. Zum Schlusslauf gehört eine Probe über `ZMod 2`, `ZMod 3` und `ZMod 5` als Schritt im Workflow, nach dem Vorbild von `.github/scripts/s15_probe.lean`.
+**Charakteristik.** Jeder Satz nennt seine Körperbedingung als Hypothese (∃ a, a ≠ 0 ∧ a ≠ 1), nicht als Instanz. Ohne Körperbedingung sind `rank_16`, `upper_floor16`, `lower_all` und der Grundteil von `limit_bounds` (Konvergenz, untere Schranke aus `lower_all`, L ≤ 79/16). `lower_ne_two` und der entsprechende Teil von `limit_bounds` nennen (2 : K) ≠ 0 als Hypothese; `ranks_13_to_15`, `upper_floor25`, `rank_25_bounds`, `rank_99_bounds` und der Teil L ≤ 54/11 nennen H als Hypothese. Zum Schlusslauf gehört eine Probe über `ZMod 2`, `ZMod 3` und `ZMod 5` als Schritt im Workflow, nach dem Vorbild von `.github/scripts/s15_probe.lean`.
 
 **Portierung.**
 
@@ -754,7 +758,7 @@ Die Untergrenzen 626/129 und 1626/335 sind neu (früher Teil B). Sie kommen ohne
 
 **Literaturwache.** Nach Abschnitt 7, mit einer Zusatzfrage: Ist ein bilineares Verfahren für ⟨3,2,m⟩ (oder eine Permutation des Formats) mit weniger als 5m Produkten für ein m ≥ 3 bekannt, und über welchen Körpern? Vorarbeit ohne Status: `erkundung/literatur/`, `erkundung/radar/`, Lesenotiz §25 (Eriksson).
 
-**Abbruchregel 3.** Sie greift nur, wenn eine fremde Arbeit ein Verfahren für ⟨3,2,m⟩ mit weniger als 5m Produkten enthält. Sie greift auch bei einer fremden Untergrenze mit Steigung von mindestens 626/129 über jedem Körper. Eriksson (Lesenotiz §25) ist kein solcher Fall. Greift sie, wird angehalten und Justus gefragt.
+**Abbruchregel 3.** Sie greift nur, wenn eine fremde Arbeit ein Verfahren für ⟨3,2,m⟩ mit weniger als 5m Produkten enthält. Sie greift auch bei einer fremden Untergrenze mit Steigung von mindestens der Steigung aus `lower_all` über jedem Körper. Eriksson (Lesenotiz §25) ist kein solcher Fall. Greift sie, wird angehalten und Justus gefragt.
 
 **Schlusslauf.** Auf einem Commit von `stufe16` laufen wie in Stufe 15 Bau, Axiom-Bericht, Zweitlauf und Comparator, dieser mit NanoDa wie im Workflow `comparator.yml`, dazu der Vergleich jeder portierten Datei mit ihrer Quelle und die Probe über `ZMod 2`, `ZMod 3` und `ZMod 5`. Das Paar aus Aussagen- und Lösungsdatei steht in der Schleife des Comparators, mit allen Namen und mit Gegenprobe. Zum Schlusslauf gehört die **Abhängigkeitsliste** `lean/prosa/s16_abhaengigkeiten.md`: eine von Lean erzeugte Liste der Deklarationen aus `YangBounds` und `MatMulRank`, von denen die Sätze des Ziels abhängen, nach Dateien geordnet, mit dem Programm, das sie erzeugt hat, und je Datei der Zahl der benutzten und der nicht benutzten Deklarationen. Sie setzt keinen Status und ändert keine Lean-Datei.
 
