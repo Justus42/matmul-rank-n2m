@@ -1,64 +1,130 @@
-# DRAFT. formalization.yaml for a Palomar entry with nine compared theorems about the tensor
-# rank of <3,2,m> matrix multiplication (Challenge lean/MatMulRank/ChallengePappus.lean,
-# Solution lean/MatMulRank/SolutionPappus.lean, Comparator configuration
-# lean/comparatorPappus.json).
+# formalization.yaml for a Palomar entry with nine compared theorems about the tensor rank of
+# <3,2,m> matrix multiplication (Challenge lean/MatMulRank/ChallengePappus.lean, Solution
+# lean/MatMulRank/SolutionPappus.lean, Comparator configuration lean/comparatorPappus.json).
 #
-# Written on 13 December 2026 in stage 16 of the project (task S16-01), modelled on
-# lean/palomarBundle6313/formalization.yaml, which stays unchanged. Not submitted; no agent
-# submits. Whether and when this entry is submitted is decided by the repository owner.
+# Written in stage 16 of the project: first version by task S16-01, the text of the entry
+# transferred from erkundung/stufe16/eintragstext-pappus.md (version 2) by task S16-05.
+# Modelled on lean/palomarBundle6313/formalization.yaml, which stays unchanged. Not submitted;
+# no agent submits. Whether and when this entry is submitted is decided by the repository
+# owner.
 #
 # Use (as for the earlier entries): a submission of this repository with selected project
 # `lean`, Comparator path `lean/comparatorPappus.json` and metadata path
 # `lean/palomarPappus/formalization.yaml`, at a full 40-character commit id.
 #
-# Open before submission (to be filled in and confirmed by the repository owner):
-# - the commit id of the final run (build, axiom report, second run, Comparator with NanoDa,
-#   comparison of the ported files with their sources, probe over small fields) and its run
-#   numbers, in review.notes;
-# - the statement check of stage 16 (a reviewer and GPT 6.2 Sol) and its records, in
-#   review.notes and automation;
-# - the second checking programme for the certificates (protocol section 5.2) and its
-#   records;
-# - the red-team readings of stage 16 and the answers to them;
-# - the literature watch of stage 16, in sources[0].note and in the description;
-# - author, maintainer and licence (carried over from the earlier entries).
+# Open before submission, marked TO FILL below:
+# - the red-team readings of stage 16 and the answers to them (review.notes);
+# - the date of the final literature watch of stage 16 (project.description, sources[0].note).
 version: v0.4
 
 project:
   name: "Bilinear algorithms below 5m products and tensor-rank bounds for 3x2 by 2xm matrix multiplication"
   description: >-
-    For a field K, the tensor rank R_K(<n,l,m>) is the least number r of products in a bilinear
-    algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for the product of an n x l and an l x m
-    matrix over K, with linear forms alpha_t, beta_t and fixed matrices C_t. Write R(m) for
-    R_K(<3,2,m>) and H for the hypothesis that K has an element other than 0 and 1 (that is,
-    K is not the field with two elements). Every condition on K is a hypothesis of the
-    theorem, never an instance. This entry proves in Lean 4 with Mathlib:
-    (1) over every field, R(16) = 79;
-    (2) under H, R(13) = 64, R(14) = 69 and R(15) = 74;
-    (3) over every field and for m >= 3, R(m) <= 5m - floor(m/16);
-    (4) under H and for m >= 3, R(m) <= 5m - floor(2m/25);
-    (5) over every field and for every m, 165m <= 34 R(m);
-    (6) if 2 != 0 in K, for every m, 1626m <= 335 R(m);
-    (7) under H, 122 <= R(25) <= 123;
-    (8) under H, 481 <= R(99) <= 486;
-    (9) over every field, R(m)/m converges to a limit L with 165/34 <= L <= 79/16, with
-    1626/335 <= L if 2 != 0 in K, and L <= 54/11 under H.
-    The upper bounds come from explicit bilinear algorithms: for widths 13 to 16, 18 and 25
-    they are written out as lists of products whose correctness is checked in Lean by
-    `decide +kernel` (certificates over the integers, over rational functions in one variable
-    and over prime fields, transported to K); for width 99 the algorithm of length 486 is
-    obtained from a general construction theorem for blocks built on the Pappus configuration,
-    proved in Lean, with one realisation of the configuration for every field satisfying H.
-    Larger widths are covered by putting blocks of columns side by side (subadditivity of R in
-    m). The upper bound 5m for m >= 3 is Hopcroft and Kerr's; it is used for small blocks and
-    is formalised here for the widths needed. The lower bounds of (1) and (2) come from this
-    repository's lower bound 24m + 7 <= 5 R(m) for m >= 12, those of (7) and (8) from (5);
-    the lower bounds (5) and (6) extend this repository's formalisation of Yang's argument. The limit in (9) exists by Fekete's lemma; its upper
-    bounds are R(16)/16 and 486/99.
-    TO BE COMPLETED: literature watch of stage 16 (whether a bilinear algorithm for <3,2,m> with
-    fewer than 5m products, or a lower bound with slope at least 165/34 over every field, was
-    known before), and the role of AI and human review. The work was carried out by AI models
-    directed by the repository owner; no human mathematician has reviewed the proofs.
+    For every m >= 3, Hopcroft and Kerr's construction (1971) multiplies a 3 x 2 matrix by a
+    2 x m matrix with 5m products in a bilinear algorithm, and the catalogues and searches we
+    surveyed list no better count. We give exact bilinear algorithms with fewer than 5m
+    products for this format, for every m >= 16 over every field and for every m >= 13 over
+    fields with at least three elements, and we determine exact ranks below 5m at widths 13 to
+    16. We are not aware of any earlier exact bilinear algorithm for this format with fewer
+    than 5m products.
+    SETTING. For a field K, R_K(m) is the tensor rank of <3,2,m>: the least number r of
+    products in a bilinear algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for a 3 x 2
+    matrix A and a 2 x m matrix B, with K-linear forms alpha_t, beta_t and fixed 3 x m
+    matrices C_t. Each product multiplies one K-linear form in A by one K-linear form in B;
+    linear operations are not counted. Border rank, symmetric rank and non-bilinear
+    multiplication counts are not used. H_K denotes the hypothesis that K has an element other
+    than 0 and 1, i.e. |K| >= 3. It holds for GF(3) and for fields of characteristic two other
+    than GF(2), such as GF(4). The condition 2 != 0 in K is used separately; it implies H_K
+    but not conversely. In Lean the rank is MatMulRank.tensorRank K 3 2 m over [Field K].
+    Beyond the type-class assumption [Field K], every restriction on K in the nine statements
+    is an explicit hypothesis (exists a : K, a != 0 and a != 1; or (2 : K) != 0).
+    THE NINE STATEMENTS.
+    (1) MatMulRank.rank_16: for every field, R_K(16) = 79.
+    (2) MatMulRank.ranks_13_to_15: under H_K, R_K(13) = 64, R_K(14) = 69 and R_K(15) = 74
+    (one conjunction).
+    (3) MatMulRank.upper_floor16: for every field and every m >= 3, R_K(m) <= 5m - floor(m/16).
+    In particular R_K(m) < 5m for m >= 16, also over GF(2).
+    (4) MatMulRank.upper_floor25: under H_K and for every m >= 3, R_K(m) <= 5m - floor(2m/25)
+    (in Lean (2 * m) / 25). In particular R_K(m) < 5m for m >= 13.
+    (5) MatMulRank.lower_all: for every field and every m, 165m <= 34 R_K(m).
+    (6) MatMulRank.lower_ne_two: if 2 != 0 in K, for every m, 1626m <= 335 R_K(m).
+    (7) MatMulRank.rank_25_bounds: under H_K, 122 <= R_K(25) <= 123. The statement leaves the
+    choice between 122 and 123 open.
+    (8) MatMulRank.rank_99_bounds: under H_K, 481 <= R_K(99) <= 486; the upper bound saves nine
+    products relative to 5 * 99 = 495. The exact rank is not determined here.
+    (9) MatMulRank.limit_bounds: for every field there is a real L with R_K(m)/m -> L as
+    m -> infinity (stated with Filter.Tendsto ... atTop (nhds L)), 165/34 <= L <= 79/16;
+    moreover 1626/335 <= L if 2 != 0 in K, and L <= 54/11 under H_K. The limit is over the
+    width m for a fixed field.
+    METHODS. Small widths: the algorithms at widths 13 to 18 and 25 were found from projective
+    incidence configurations: couplings of cores on the Pappus configuration for widths 14 to
+    16, a denser configuration for width 13, coupled cores on the Fano plane for binary
+    algorithms at widths 16 to 18, and a network of Pappus cores for width 25. Their geometric
+    discovery is described in the project's research notes. In the formal proof they enter as
+    coefficient certificates, including binary certificates at widths 16 to 18. Lean verifies
+    each certificate by exact kernel-checked finite computations on pairs of matrix units
+    (decide +kernel), using integer-scaled, polynomial or finite-field representations as
+    appropriate. Soundness and specialization lemmas transfer the certificates to the target
+    fields under the required characteristic and nonvanishing conditions. Width 99: the
+    formalization proves sufficient linear-algebraic conditions under which a core completes
+    to a bilinear algorithm, and verifies these conditions for a specified class of paired
+    systems on a net with nine points and nine lines. The paired system used here has 18
+    triangle atoms with 27 redirection pairs and yields a core with 108 terms. For every field
+    satisfying H_K, a realization of the net exists (from a parameter family, chosen depending
+    on K), and the construction theorem then gives a bilinear algorithm for <3,2,99> with at
+    most 486 products (tensorRank_3_2_99_le). No coefficient table for width 99 enters the
+    proof. The construction theorem does not characterize all bilinear algorithms. All widths:
+    column subadditivity, R_K(a + b) <= R_K(a) + R_K(b), combines the saving blocks with the
+    Hopcroft-Kerr bound R_K(m) <= 5m, which is formalized for every field and all m >= 3 from
+    integer certificates at widths 3, 4 and 5. Lower bounds: the exact ranks at widths 13 to
+    16 combine these algorithms with the bound 5 R_K(m) >= 24m + 7 for m >= 12 from this
+    repository's earlier entry PALOMAR-2026-12-10-000009. Statements (5) and (6) hold for
+    arbitrary bilinear algorithms, not only for the constructions above; they extend the
+    moving-frame inequalities of earlier work on this format by further inequalities derived
+    from the Brent equations. In characteristic two, the bound 165/34 follows from a weighted
+    combination of three moving-frame inequalities and two dimension identities; in other
+    characteristics it follows from the stronger bound 1626/335. The lower endpoints 122 and
+    481 in statements (7) and (8) follow from statement (5) by rounding up. Limit: R_K(m)/m
+    converges by subadditivity (Fekete's lemma). The upper limits 79/16 and 54/11 = 486/99
+    follow from the bounds at widths 16 and 99, and the lower limits from statements (5) and
+    (6).
+    RELATION TO PREVIOUS WORK. For <p,2,n>, Hopcroft and Kerr (1971) gave bilinear algorithms
+    with ceil((3pn + max(p,n))/2) products, which is 5m for <3,2,m> with m >= 3. The sources
+    we surveyed list exactly 5m wherever they cover this family: Sedoglavic's catalogue for
+    (2,3,m), 3 <= m <= 32; Perminov's rank table for 3 <= m <= 16 and his meta flip graph
+    search over formats with dimensions up to 16 (arXiv:2606.02480); the flip graph results
+    of Kauers and Moosbauer (arXiv:2212.01175) and of Arai, Ichikawa and Hukushima
+    (arXiv:2312.16960); AlphaTensor; and AlphaEvolve (arXiv:2506.13131) for 3 <= m <= 10. Our
+    algorithms improve the listed bounds at the overlapping widths, for example 64 instead of
+    65 at width 13 and 79 instead of 80 at width 16, and improve the Hopcroft-Kerr bound at
+    larger widths, including 123 instead of 125 at width 25 and 486 instead of 495 at width
+    99, under the stated conditions on K. In our literature search on [TO FILL: date of the
+    final literature watch] we found no earlier published exact bilinear algorithm for
+    <3,2,m>, or any permutation of its dimensions, with fewer than 5m products for any m >= 3.
+    We would be glad to learn of earlier work. Results in other models do not bound the exact
+    bilinear rank considered here. Dumitriu et al. (arXiv:2610.13905) study approximate matrix
+    multiplication; the lengths of their approximate decompositions do not establish exact
+    bilinear ranks. Rosowski (arXiv:1904.07683) gives 4m + 2 multiplications for this format
+    in a commutative, non-bilinear model. On the lower-bound side, Yang (arXiv:2609.14393)
+    proves R_K(m) >= ceil((24m + 2)/5) for m >= 3, and Tsyganov, Parkina, Samsonov and Rakhuba
+    (arXiv:2609.22054) also prove lower bounds with leading coefficient 24/5. This
+    repository's earlier Palomar entry (PALOMAR-2026-12-10-000009) contains the bound with
+    "+1" for m >= 12 and the coefficient 63/13. The two new leading coefficients improve on
+    63/13, with 1626/335 restricted to characteristic other than two. Eriksson's working paper
+    (AIRR, v1, 10 December 2026, not peer reviewed) studies an earlier version of this
+    repository's moving-frame system, with characteristic-dependent certificates and
+    conditional optimality barriers for that system; its constructive upper bound is the
+    classical 5m. The present leading lower-bound coefficients are larger, and the upper
+    bounds use the separate construction and certificate methods described above.
+    OPEN QUESTIONS. Over GF(2), this entry establishes a saving at width 16 but does not
+    settle whether a saving occurs for some 3 <= m < 16 or whether the limiting coefficient is
+    strictly below 79/16. For fields satisfying H_K, the bounds proved here do not determine
+    the exact ranks at widths 25 and 99 or the exact limiting coefficient.
+    AI PROVENANCE AND HUMAN INVOLVEMENT. The mathematical research and the formal development
+    were carried out by AI systems; the contributions of each model are listed under
+    sources[0].contributors. The project was coordinated by Justus Jeserigk, and according to
+    the project's account no human mathematician took part in the mathematical or formal work
+    or reviewed the proofs. Independent examination is welcome.
   authors:
     - name: "Justus Jeserigk"
       github: "Justus42"
@@ -78,10 +144,42 @@ sources:
     type: original-proof
     relationship: other
     note: >-
-      The algorithms, the construction theorem and the lower bounds were developed in this
-      repository (erkundung/steigung-150-31/ and erkundung/steigung-fuenf/; prose there has no
-      review status). They are not taken from a published source. TO BE COMPLETED after the
-      literature watch of stage 16: whether the results are new is not established.
+      The algorithms, the construction theorem and the lower bounds of statements (5) and (6)
+      were developed in this repository (erkundung/steigung-150-31/ and
+      erkundung/steigung-fuenf/; prose there has no review status). They are not taken from a
+      published source. In our literature search on [TO FILL: date of the final literature
+      watch] we found no earlier published exact bilinear algorithm for <3,2,m>, or any
+      permutation of its dimensions, with fewer than 5m products for any m >= 3; we would be
+      glad to learn of earlier work. File-level attributions of the Lean files and
+      certificates, with the few uncertain ones marked, are in the provenance table
+      erkundung/stufe16/herkunftstabelle-pappus.md; mathematical discovery and review
+      contributions are documented in the research log (LOG.md).
+    contributors:
+      - name: "Claude Fable (Anthropic)"
+        role: >-
+          Mathematical templates for the core-to-algorithm construction and the paired-system
+          net theorem (theorems A, B and F of the construction theorem).
+      - name: "ChatGPT (OpenAI)"
+        role: >-
+          Coefficient certificates for width 13, the binary certificates for widths 16 and 18
+          and the three certificates for width 25; coordinates from a ChatGPT report used in
+          the formalized net realization; cross-reading of the entry text.
+      - name: "GPT Astra (OpenAI)"
+        role: >-
+          Derivation of Brent rows (7) and (11) used for the lower bounds, and the linear
+          combination behind the characteristic-two case of 165/34.
+      - name: "Codex (OpenAI)"
+        role: >-
+          The other coefficient certificates at widths 14 to 17, and most of the certificate
+          and bound files in Lean.
+      - name: "Claude Code (Claude Opus 5.5, Anthropic)"
+        role: >-
+          The Lean files of the construction theorem, SlopePairSpacePlus, Slope165, and this
+          entry's Challenge and Solution files.
+      - name: "Claude Opus 5.5 companion session (Anthropic)"
+        role: "Drafting of the entry text."
+      - name: "Justus Jeserigk"
+        role: "Coordination of the project and merging of changes."
   - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
     authors: ["Jason Yang"]
     type: paper
@@ -101,9 +199,17 @@ sources:
     note: >-
       Technical Report 69-44, Theorem 1, gives ceil((3pn + max(n,p))/2) multiplications for the
       product of a p x 2 and a 2 x n matrix; for p = 3, n = m >= 3 this is 5m. The upper bounds
-      of this entry are below 5m from m = 16 on over every field and from m = 13 on under H.
+      of this entry are below 5m from m = 16 on over every field and from m = 13 on under H_K.
+      This entry formalizes the bound 5m for every field and all m >= 3 from integer
+      certificates at widths 3, 4 and 5.
 
 related_formalizations:
+  - id: "PALOMAR-2026-12-10-000009"
+    relationship: other
+    note: >-
+      Entry of the same repository: 24m + 7 <= 5 R(<3,2,m>) for m >= 12 and 63m <= 13 R(<3,2,m>)
+      over every field. Same definitions and shared library. The exact ranks at widths 13 to 16
+      of this entry use the first of these bounds.
   - id: "PALOMAR-2026-11-26-000064"
     relationship: other
     note: >-
@@ -132,12 +238,39 @@ automation:
       models: ["claude-opus-5-5"]
       framework: "Claude Code"
       tool_setup: >-
-        TO BE COMPLETED. Before stage 16, Claude Code sessions wrote the Lean files of the
-        algorithms, the construction theorem and the lower bounds in an exploration directed
-        by the repository owner (erkundung/steigung-150-31/lean/). In stage 16 a Claude Code
-        session ported those files unchanged into the main Lean tree and wrote this Challenge,
-        this Solution and this file (task S16-01). Model names only where the project files
-        record them.
+        Claude Code sessions running Claude Opus 5.5 (Anthropic) wrote the Lean files of the
+        construction theorem, SlopePairSpacePlus and Slope165 in an exploration directed by
+        the repository owner (erkundung/steigung-150-31/lean/). In stage 16 of the project,
+        single tasks went to fresh Claude Code sessions: the port of the 42 files of the
+        import closure, unchanged, into the main Lean tree together with this Challenge, this
+        Solution and the Comparator configuration (task S16-01); a second checking program
+        for the 18 JSON certificates in Python with exact arithmetic, written without access
+        to the generators or earlier checkers (S16-02, pruefer/zweitpruefung-s16/); the
+        statement check in a reviewer role (S16-03); the transfer of the entry text into this
+        file and the final run (S16-05). A Claude Opus 5.5 companion session coordinated the
+        tasks and drafted the entry text.
+    - method: agent
+      models: ["Codex (OpenAI)"]
+      framework: "Codex"
+      tool_setup: >-
+        Codex produced the coefficient certificates at widths 14 to 17 other than those listed
+        for ChatGPT, and wrote most of the certificate and bound files in Lean, in the
+        exploration directed by the repository owner. File-level attributions, with the few
+        uncertain ones marked, are in erkundung/stufe16/herkunftstabelle-pappus.md.
+    - method: other
+      models: ["Claude Fable (Anthropic)", "ChatGPT (OpenAI)", "GPT Astra (OpenAI)", "openai/gpt-6.2-sol"]
+      tool_setup: >-
+        Claude Fable supplied the mathematical templates for the core-to-algorithm
+        construction and the paired-system net theorem (theorems A, B and F of the
+        construction theorem). ChatGPT produced the coefficient certificates for width 13, the
+        binary certificates for widths 16 and 18 and the three certificates for width 25, a
+        report whose coordinates the formalized net realization uses, and a cross-reading of
+        the entry text. GPT Astra supplied the derivation of Brent rows (7) and (11) used for
+        the lower bounds and the linear combination behind the characteristic-two case of
+        165/34. GPT 6.2 Sol (OpenAI), with only the Challenge file and the definitions,
+        compared each statement with its intended mathematical meaning
+        (pruefvermerke/openrouter/s16-aussagenabgleich-sol.md). Further mathematical,
+        literature and review contributions are documented in the research log.
   notes: >-
     The repository owner, who is not a mathematician, directed the work and set the rules
     (PROTOKOLL.md). Failed attempts: versuche/. Project log: LOG.md and archiv/.
@@ -145,8 +278,50 @@ automation:
 review:
   status: agent-reviewed
   reviewers:
-    - "TO BE COMPLETED after the statement check of stage 16"
+    - "A fresh Claude Code session in a reviewer role, separate from the authoring sessions (statement check)"
+    - "GPT 6.2 Sol (OpenAI), statement check"
   notes: >-
-    TO BE COMPLETED after the final run and the statement check of stage 16. No human
-    mathematician has reviewed the proofs. The Lean files of the proofs were written before
-    stage 16 and ported unchanged; a workflow step compares every ported file with its source.
+    No human mathematician has reviewed the proofs. Independent examination is welcome.
+    LEAN. The Challenge file lean/MatMulRank/ChallengePappus.lean imports only Mathlib and
+    contains the rank definition and the nine statements. The Solution file
+    lean/MatMulRank/SolutionPappus.lean proves them, using 42 files ported unchanged from the
+    project's exploratory packages (listed in the provenance table
+    erkundung/stufe16/herkunftstabelle-pappus.md) and earlier dependencies of the repository.
+    RUNS. The runs cited here are GitHub Actions runs of this repository on commit
+    1a47909bf84b3fef72128aaf38cec9155a4d4cb3. On the submission commit, all .lean files, the
+    Lake configuration and manifest, lean/comparatorPappus.json and everything under .github/
+    are byte-identical to that commit (git diff empty); only this file and prose under
+    lean/prosa/ differ. Lean build (workflow lean-project, run 49118101300): the project
+    builds; no sorry outside the statement files; the axiom report lists only propext,
+    Classical.choice and Quot.sound for all nine theorems; the 42 ported files are identical
+    to their sources; every .lean file in the repository (372) has a module header and at
+    most 10,000 lines; an import guard checks that the Solution module is never imported
+    together with another statement or solution file; and a probe instantiates all nine
+    theorems over ZMod 2, ZMod 3, ZMod 5 and RatFunc (ZMod 2), the last being a field of
+    characteristic two satisfying H_K. Second run (workflow
+    zweitlauf, run 49118101331): fresh build, lean4checker over all 196 project modules with
+    no failure, lean4checker --fresh on the Solution module, the same axiom report, and the
+    dependency list lean/prosa/s16_abhaengigkeiten.md. Comparator (workflow comparator, run
+    49118101347): the Solution checked against the Challenge with lean/comparatorPappus.json
+    for all nine names, with the Lean kernel and with the NanoDa kernel, and con-ron on the
+    Solution export; a control run with Classical.choice removed from the permitted axioms
+    is rejected, as intended. A further second run (workflow zweitlauf-b016,
+    run 49118101341) passed. The record of the final run on the head of the submission
+    branch is lean/prosa/s16_05_schlusslauf.md.
+    STATEMENT CHECK. Two separate AI review sessions compared each Challenge statement with
+    its intended mathematical meaning and confirmed all nine: a fresh Claude Code session
+    with only the Challenge file, the definitions and the verification rules
+    (pruefvermerke/s16-aussagenabgleich-pruefer.md), and GPT 6.2 Sol (OpenAI) with only the
+    Challenge file and the definitions (pruefvermerke/openrouter/s16-aussagenabgleich-sol.md).
+    Both read the Challenge file with sha256
+    d4e7ece30c3afd5ee46348b7af9115152e5a39e401fd008f8e03546e68251bd8.
+    CERTIFICATES. Lean verifies the coefficient lists used by the small-width constructions.
+    The 18 JSON source certificates listed in the provenance table and the four integer
+    Hopcroft-Kerr certificates for widths 3 to 6 were also checked by a separate
+    exact-arithmetic Python program, written without access to the generators or earlier
+    checkers; it identifies each file by SHA-256, checks all Brent equations over the stated
+    ring and found no failure (pruefer/zweitpruefung-s16/bericht.md,
+    erkundung/stufe16/hk-zertifikate/). The width-99 bound uses the formalized construction
+    theorem instead of a certificate.
+    RED TEAM. [TO FILL: red-team readings by Gemini 4 Neon, Claude Fable and GPT Astra and
+    the answers to them.]
