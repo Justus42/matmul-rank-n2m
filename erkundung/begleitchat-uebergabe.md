@@ -49,6 +49,18 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - **Weitere Modelle über die Bridge:** `openai/gpt-6.2-sol` (ein Viertel des Astra-Preises), Kimi, DeepSeek. Astra-Läufe kosteten zuletzt rund 0,50 US-$.
 - **Gemini-App:** Prompts kurz halten, sonst bricht die Antwort ab; Formeln als Text verlangen. Die Begleitdatei anhängen.
 
+## Neuester Stand (13.12.2026, 8:30 Uhr) – zuerst lesen
+
+Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Der nächste LOG-Teil ist der **vierhundertfünfundsechzigste** (Stand 10 Uhr: Stufe-16-Entwurf in zweiter Fassung, Fable-Lauf `claude:msgbatch_01LMjUXV1GKCYgWdSmXvWcv8` offen, Lesenotiz §26). Der Abschnitt von 7:30 Uhr darunter gilt weiter, soweit hier nichts anderes steht.
+
+- **Palomar-Formalien:** `erkundung/palomar-formalien.md` (Größen, Axiome, Metadaten, Folgen für Pappus). Wichtigste Folge: Die Pappus-Dateien müssen für einen Eintrag nach `lean/`. Das geht nur über eine Stufe oder eine Entscheidung von Justus.
+- **PR #1043** gemergt (Steigung 123/25 ohne Bedingung an die Charakteristik; Konflikt in der Modulliste vom Begleitchat gelöst).
+- **PR #1047** (Claude Code): `PappusHeadline.lean`, die Schlusssätze über die Rangdefinition aus `lean/MatMulRank/Definitions.lean`. Vorlage für `Solution`.
+- **PR #1046** (Claude Code): F108 in Lean, `rank99_upper_of_fourth` und `rankSlope_upper_of_fourth` unter ∃ a ∉ {0, 1, −1}.
+- **PR #1045** (Codex): F40 und F108 über GF(3) mit Fernpunkten. Mit eigenem Prüfer nachgerechnet. Damit trägt 54/11 über jedem Körper ≠ F₂ (Lesenotiz §25).
+- **F₂:** `chatgpt-f2-schranke.md`: θ ≥ 11/2 in der Klasse 𝔎*, also ist 79/16 dort scharf; in ganz 𝔐 offen. Die Flip-Graph-Suche (Claude Code) läuft.
+- **Eriksson** gelesen (Lesenotiz §25): Er bedroht unsere Neuheitsaussage nicht. Unsere Schranken liegen überall gleich hoch oder höher.
+
 ## Neuester Stand (13.12.2026, 7:30 Uhr) – zuerst lesen
 
 Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Zertifikate und Berichte in `erkundung/steigung-fuenf/pappus/`, Lean in `erkundung/steigung-150-31/lean/` (CI grün, nur Standardaxiome). Der nächste LOG-Teil ist der **vierhundertdreiundsechzigste**.

@@ -6658,3 +6658,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Neu: Lean-Auftrag `erkundung/steigung-150-31/auftrag-lean-pappus-asymptotik-oben.md`. Übergabe `erkundung/begleitchat-uebergabe.md` auf den Stand von heute früh gebracht.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief in der App von Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreiundsechzigster Teil: Palomar-Formalien, binäre Schranke, Fernpunkte, Eriksson
+
+- Neu: `erkundung/palomar-formalien.md`. Die Anforderungen von Palomar habe ich nach den Seiten `how-to-submit` und `PalomarTemplate` zusammengestellt (zwischengespeicherte Fassungen vom 12.12.2026), dazu die Folgen für den Pappus-Eintrag. Alle 305 `.lean`-Dateien auf `main` haben den `module`-Kopf und höchstens 10.000 Zeilen.
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-f2-schranke.md` (ChatGPT, unverändert, SHA-256 `a08c3e4a…173c`). Die Skripte der Anhänge A und B habe ich ausgeführt, sie reproduzieren die Ausgaben. Die Argumente sind nicht gegengelesen.
+- PR #1045 (Codex, F40 und F108 über GF(3)): Beide Zertifikate habe ich mit dem eigenen Prüfer bei p = 3 nachgerechnet, ohne Fehler. Lesenotiz §25 enthält auch eine Korrektur meiner Aussage vom Morgen zu GF(3).
+- Eriksson (ARR-2026-2RB6E9VZMG86RT9Z-v1) gelesen und mit unseren Untergrenzen verglichen. Das PDF liegt nicht im Repo.
+- Den Konflikt in PR #1043 (Modulliste) habe ich durch einen Merge von `main` in den PR-Zweig gelöst, ohne Force-Push. Justus hat danach gemergt.
+- Übergabe `erkundung/begleitchat-uebergabe.md` um den Stand von 8:30 Uhr ergänzt.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Codex liefen über Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+- Nachtrag: Neu ist `erkundung/stufe16-protokollentwurf.md`, ein Entwurf für eine schlanke Stufe 16 ohne Orchestrator. Er gilt erst nach Freigabe durch Justus. `PROTOKOLL.md` und `CLAUDE.md` sind nicht geändert.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierundsechzigster Teil: Stufe-16-Entwurf in zweiter Fassung, F₂-Ergebnisse, Radar
+
+- `erkundung/stufe16-protokollentwurf.md` überarbeitet: Teil B ist nach Entscheidung von Justus Pflicht, ohne eigene Wegprüfung. 54/11 ist aufgenommen. Vor der Einreichung kommen Red-Team-Runden mit Neon, Fable und Astra. `PROTOKOLL.md` und `CLAUDE.md` sind nicht geändert.
+- Abgelegt: `erkundung/chatgpt-palomar-pappus-v2.md` (ChatGPT, unverändert, SHA-256 beginnt mit `467803f0ab3b13b7`). Korrekturbedarf steht in der Lesenotiz §26.
+- Die Zertifikate aus PR #1049 (zweiter binärer 79er) habe ich mit dem eigenen Prüfer nachgerechnet, ohne Fehler. Die Flip-Graph-Suche aus PR #1051 fand nichts.
+- Zwei Arbeiten aus dem Radar gelesen (arXiv:2612.14593, 2612.09548). Beide berühren die Neuheitsaussage nicht.
+- Verbrauch: eine Bridge-Anfrage, Claude Fable als Batch (Konstruktionssatz), von Justus freigegeben. Keine Subagenten.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
