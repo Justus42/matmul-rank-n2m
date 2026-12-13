@@ -1,0 +1,83 @@
+Zweitprüfung S16-02, Python 3.13.18
+Selbsttest vor dem Lauf:
+ok     2x2x2-r7-strassen.json             alle 64 Gleichungen erfüllt
+ok     2x2x2-r7-strassenq.json            alle 64 Gleichungen erfüllt
+ok     2x2x2-r7-falsch.json               Gleichungen verletzt (2 von 64)
+ok     2x2x2-r7-falschgf2.json            alle 64 Gleichungen erfüllt
+ok     2x2x2-r7-falschgf3.json            Gleichungen verletzt (2 von 64)
+ok     2x2x2-r7-skaliert.json             alle 64 Gleichungen erfüllt
+ok     2x2x2-r7-skaliertfalsch.json       Gleichungen verletzt (4 von 64)
+ok     1x1x1-r1-gf4.json                  alle 1 Gleichungen erfüllt
+ok     1x1x1-r1-gf4falsch.json            Gleichungen verletzt (1 von 1)
+ok     1x1x1-r1-f2t.json                  alle 1 Gleichungen erfüllt
+ok     1x1x1-r1-f2tfalsch.json            Gleichungen verletzt (1 von 1)
+ok     1x1x1-r1-f2tb.json                 alle 1 Gleichungen erfüllt
+ok     1x1x1-r2-f2tc.json                 alle 1 Gleichungen erfüllt
+ok     1x1x1-r1-loc.json                  alle 1 Gleichungen erfüllt
+ok     2x2x2-r7-f2t.json                  alle 64 Gleichungen erfüllt
+ok     2x2x3-r7-name.json                 alle 64 Gleichungen erfüllt
+Selbsttest: 16 Fälle, 0 Fehler
+
+==============================================================================
+Datei: 3x2x3-r15-hk71-s16.json
+  SHA-256: 26a580b20ceb38224f596c8f7b8c5d4472f0984a96b9f6fd07a8ddadd783857c
+  SHA-256 gleich dem Tabellenwert
+  Zahlbereich: ℤ
+  Feld ring: 'Z'
+  Nenner (gekürzt): keine
+  Primteiler der Nenner: keine
+  Hinweis: zweiter Rechenweg (direkt im Körper, ohne gemeinsame Nenner): 0 Verletzungen
+  Gleichungen nachgerechnet: 324
+  Ergebnis: alle 324 Gleichungen erfüllt
+  Zeit: 1 ms
+  Gegenprobe: 9 Koeffizienten einzeln verändert, 9 davon als Verletzung erkannt
+==============================================================================
+Datei: four.json
+  SHA-256: b35d055163061a3c3aab483b462dd810a9eb9cfaaa9988de2c00b4ac2c335208
+  SHA-256 gleich dem Tabellenwert
+  Zahlbereich: ℤ
+  Feld ring: 'Z'
+  Nenner (gekürzt): keine
+  Primteiler der Nenner: keine
+  Befund (Format): Dateiname 'four.json' passt nicht zur Form aus 9.4.2
+  Befund (Format): id '3x2x8-r40-hk71' weicht vom Dateinamen 'four' ab (9.4.1)
+  Befund (Format): id nennt n,k,m,rank = (3, 2, 8, 40), Datei hat (3, 2, 4, 20)
+  Hinweis: zweiter Rechenweg (direkt im Körper, ohne gemeinsame Nenner): 0 Verletzungen
+  Gleichungen nachgerechnet: 576
+  Ergebnis: alle 576 Gleichungen erfüllt
+  Zeit: 1 ms
+  Gegenprobe: 9 Koeffizienten einzeln verändert, 9 davon als Verletzung erkannt
+==============================================================================
+Datei: 3x2x5-r25-hk71.json
+  SHA-256: 37b2aaf8f44ac0834450fc8fcf7c77c6040e756c3b0ef190b7948c79f642c92f
+  SHA-256 gleich dem Tabellenwert
+  Zahlbereich: ℤ
+  Feld ring: 'Z'
+  Nenner (gekürzt): keine
+  Primteiler der Nenner: keine
+  Hinweis: zweiter Rechenweg (direkt im Körper, ohne gemeinsame Nenner): 0 Verletzungen
+  Gleichungen nachgerechnet: 900
+  Ergebnis: alle 900 Gleichungen erfüllt
+  Zeit: 2 ms
+  Gegenprobe: 9 Koeffizienten einzeln verändert, 9 davon als Verletzung erkannt
+==============================================================================
+Datei: 3x2x6-r30-hk71.json
+  SHA-256: 6c8fb92da3a05092040def6619c09798ee3352b65b6b869c1efe37622dd7ba16
+  SHA-256 gleich dem Tabellenwert
+  Zahlbereich: ℤ
+  Feld ring: 'Z'
+  Nenner (gekürzt): keine
+  Primteiler der Nenner: keine
+  Hinweis: zweiter Rechenweg (direkt im Körper, ohne gemeinsame Nenner): 0 Verletzungen
+  Gleichungen nachgerechnet: 1296
+  Ergebnis: alle 1296 Gleichungen erfüllt
+  Zeit: 2 ms
+  Gegenprobe: 9 Koeffizienten einzeln verändert, 9 davon als Verletzung erkannt
+==============================================================================
+Übersicht
+3x2x3-r15-hk71-s16.json | 26a580b20ceb38224f596c8f7b8c5d4472f0984a96b9f6fd07a8ddadd783857c | gleich | ℤ | 324 | alle 324 Gleichungen erfüllt | Primteiler der Nenner: keine | 0
+four.json | b35d055163061a3c3aab483b462dd810a9eb9cfaaa9988de2c00b4ac2c335208 | gleich | ℤ | 576 | alle 576 Gleichungen erfüllt | Primteiler der Nenner: keine | 3
+3x2x5-r25-hk71.json | 37b2aaf8f44ac0834450fc8fcf7c77c6040e756c3b0ef190b7948c79f642c92f | gleich | ℤ | 900 | alle 900 Gleichungen erfüllt | Primteiler der Nenner: keine | 0
+3x2x6-r30-hk71.json | 6c8fb92da3a05092040def6619c09798ee3352b65b6b869c1efe37622dd7ba16 | gleich | ℤ | 1296 | alle 1296 Gleichungen erfüllt | Primteiler der Nenner: keine | 0
+Gesamtzeit: 81 ms
+Gesamtergebnis: alle nachgerechneten Dateien erfüllen alle Gleichungen
