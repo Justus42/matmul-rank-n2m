@@ -6990,3 +6990,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Merge von `stufe16` nach `main` (Freigabe Justus) und Ende der Stufe.
 - Verbrauch der Stufe: 6 Claude-Code-Sitzungen von 10 (dazu S16-07), Fremdmodell-Anfragen unverändert 3 von 3. Keine Subagenten.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` (die YAML änderte S16-07), `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Palomars Prüfung und Vorlage für S16-08 (Begleitchat als Schreibhand)
+
+- **Palomar** zur Einreichung auf `0599b77` (Bildschirmfotos von Justus, 21:58 MEZ): Verifikation erfolgreich (20:13:17 UTC), Darstellbarkeit der Challenge bestanden (20:41:42 UTC), automatische redaktionelle Prüfung durch `codex:gpt-6.2-sol` ohne blockierendes Problem (20:46:07 UTC). Ein Hinweis: `review.notes` sagt, die vier Workflows seien auf dem Einreich-Commit erneut gelaufen; der Bericht `lean/prosa/s16_06_schlusslauf.md` hält sie auf `bebced2` fest.
+- **Eigene Läufe auf `0599b77`:** Lean build 49156332635 und Comparator 49156332655 erfolgreich, Zweitlauf 49156332633 seit 19:56 UTC wartend, B-016 nicht gestartet. Die Angabe in `review.notes` trifft also nicht zu.
+- **Entscheidung von Justus:** registrieren, die Angabe später als neue Version derselben Palomar-ID berichtigen (Korrekturen werden laut `erkundung/palomar-formalien.md` neue Versionen derselben ID), gebündelt mit der nächsten Änderung. Registrierung beantragt am 13.12.2026, 21:08:18 UTC (Bildschirmfoto von Justus); die Palomar-ID steht noch aus. Keine weiteren Läufe auf `0599b77`; die neue Angabe hängt von keinem neuen Lauf ab.
+- **Vorlage** `erkundung/stufe16/yaml-korrektur/formalization.yaml` (SHA-256 `8e1b5755…654fc82b`) und Auftrag `erkundung/stufe16/s16-08-auftrag-laufangaben.md`:
+  - der Satz in `review.notes` nennt jetzt die vier Läufe auf `bebced2` mit IDs, die Abweichung des Einreich-Commits (nur Metadaten und Prosa unter `lean/prosa/`) und Palomars eigene Verifikation;
+  - der Kopfkommentar (Zeilen 21–22) ist entsprechend angepasst;
+  - gemessen: `project.description` 9912 Zeichen, längste Rolle 196; als Datenstruktur ändert sich nur `review.notes`;
+  - `git diff --stat bebced2 0599b77`: nur die YAML und die Berichte S16-06 und S16-07.
+- Verbrauch der Stufe: unverändert 6 Claude-Code-Sitzungen von 10 (dazu S16-07), Fremdmodell-Anfragen 3 von 3. Keine Subagenten. Die Fable-Gegenlesung von Moonshot IV–VI (Bridge-Batch, Freigabe von Justus) liegt außerhalb der Stufe und wird gesondert abgelegt.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
