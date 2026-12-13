@@ -6745,3 +6745,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: 0 Claude-Code-Sitzungen von 10, 0 Fremdmodell-Anfragen, keine Subagenten.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Schritt der Prüfprogramme: Auftrag für das zweite Prüfprogramm, Nachtrag zum Start (Begleitchat)
+
+- Nachtrag zum Start-Eintrag: Die Push-Läufe auf `main` bei `9375494` sind abgeschlossen, 49107792522 („Lean build (own project lean/)“) success, 49107792671 („Lean build (erkundung packages paket-a9)“) success. Die Variante 165/34 und der Weg über den Konstruktionssatz bleiben.
+- S16-01 läuft als Pull Request 1072 an `stufe16`.
+- Auftrag S16-02 (zweites Prüfprogramm nach 5.2, parallel zu S16-01): `erkundung/stufe16/s16-02-auftrag-zweitpruefer.md`. Er umfasst die achtzehn JSON-Dateien unter `erkundung/steigung-fuenf/pappus/`, die in den Dateien des Importabschlusses genannt sind, mit SHA-256 bei `9375494`. Die beiden HK71-Verfahren unter `verfahren/` sind nicht dabei, sie haben eigene Behauptungen. Positivliste ohne `pruefer/`, Generatoren und Lean-Dateien.
+- Verbrauch: 2 Claude-Code-Sitzungen von 10 vergeben (S16-01, S16-02), 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
