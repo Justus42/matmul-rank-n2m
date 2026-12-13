@@ -6948,3 +6948,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Zweitlauf 49140341597 läuft seit 18:02 UTC.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Schlusslauf und Status: B-043 (Begleitchat als Schreibhand)
+
+- **Schlusslauf S16-06** auf `stufe16` bei `bebced2` (Bericht `lean/prosa/s16_06_schlusslauf.md`, PR #1100):
+  - Lean build 49140335894 success;
+  - Second run B-016 49140337728 success;
+  - Comparator 49140339720 success (Paar der Stufe 16 mit Lean-Kern und NanoDa, alle neun Namen, Kontrolllauf abgelehnt);
+  - Zweitlauf 49140341597 success (`leanchecker` über 196 Module, `--fresh` auf den Lösungsmodulen).
+
+  Der `git diff` von `1a47909` über `lean/` und `.github/` ist leer. Die Prüfsumme der Aussagen-Datei ist unverändert `d4e7ece3…51bd8`. Den Abschluss des Zweitlaufs habe ich in der Actions-API nachgesehen.
+- **Status, gesetzt von Justus** am 13.12.2026 um 20:33 MEZ, im Wortlaut: „B-043: Die neun Sätze in lean/MatMulRank/ChallengePappus.lean (SHA-256 d4e7ece3…51bd8) sind geprüft, 13.12.2026.“ Als Schreibhand übertragen in `pruefvermerke/README.md` und `STATUS.md`, dazu die neue Datei `behauptungen/B-043.md`.
+- Offen: Einreichung bei Palomar durch Justus (Commit `bebced2bd2744fd7eef3a6438c330f8ff56bf6c1`), danach Merge von `stufe16` nach `main` (Freigabe Justus) und Ende der Stufe.
+- Verbrauch der Stufe: 5 Claude-Code-Sitzungen von 10 (S16-01, S16-02, S16-03, S16-05, S16-06). Dazu 3 Fremdmodell-Anfragen von 3 (Sol, Fable, Astra 6.3) und 2 sprachliche Gegenlesungen auf Anweisung von Justus außerhalb des Budgets. Keine Subagenten.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
