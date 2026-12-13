@@ -1,0 +1,6 @@
+{
+  "challenge_module": "MatMulRank.ChallengePappus",
+  "solution_module": "MatMulRank.SolutionPappus",
+  "theorem_names": ["MatMulRank.rank_16", "MatMulRank.ranks_13_to_15", "MatMulRank.upper_floor16", "MatMulRank.upper_floor25", "MatMulRank.lower_all", "MatMulRank.lower_ne_two", "MatMulRank.rank_25_bounds", "MatMulRank.rank_99_bounds", "MatMulRank.limit_bounds"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

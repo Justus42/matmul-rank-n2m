@@ -1,0 +1,177 @@
+/-
+S16-01: probe of the nine theorems of the stage-16 solution file over small fields
+(protocol 0.20, section 3, stage 16, "Charakteristik" and "Schlusslauf"). Run from lean/ after
+`lake build`, from a copy with the extension `.lean`:
+
+    cp ../.github/scripts/s16_probe.lean.txt /tmp/s16_probe.lean
+    lake env lean /tmp/s16_probe.lean
+
+The probe imports the solution file `MatMulRank.SolutionPappus` and no other statement or
+solution file. It applies every theorem that applies over the field to `ZMod 2`
+(characteristic 2, no element other than 0 and 1), `ZMod 3` (an element other than 0 and 1,
+but none outside {0, 1, -1}), `ZMod 5`, and `RatFunc (ZMod 2)` (characteristic 2 together with
+an element other than 0 and 1, namely the image of the variable `X`; the only one of the four fields where the
+hypothesis `∃ a, a ≠ 0 ∧ a ≠ 1` meets `2 = 0`). For each field it first checks which
+hypotheses hold. It changes no Lean file. It declares one instance, `Fact (Nat.Prime 5)`, so
+that `ZMod 5` is a field, and two theorems about `RatFunc (ZMod 2)` (`probe_two_ratfunc`,
+`probe_third_ratfunc`); everything else is `example`, `#check` or `#print axioms`. It sets no
+status. The workflow step fails if Lean reports an error, a warning or `sorry`.
+-/
+import MatMulRank.SolutionPappus
+import Mathlib.Algebra.Field.ZMod
+import Mathlib.FieldTheory.RatFunc.Basic
+import Mathlib.Tactic.NormNum.Prime
+
+open MatMulRank Filter
+open scoped Topology
+
+instance probeFactPrimeFive : Fact (Nat.Prime 5) := ⟨by norm_num⟩
+
+/-! ## The hypotheses over the four fields -/
+
+-- `ZMod 2`: `2 = 0`, and no element other than 0 and 1.
+example : (2 : ZMod 2) = 0 := rfl
+example : ¬ ∃ a : ZMod 2, a ≠ 0 ∧ a ≠ 1 := by decide
+-- `ZMod 3`: `2 ≠ 0`, an element other than 0 and 1, and none outside {0, 1, -1}.
+example : (2 : ZMod 3) ≠ 0 := by decide
+example : ∃ a : ZMod 3, a ≠ 0 ∧ a ≠ 1 := ⟨2, by decide, by decide⟩
+example : ∀ a : ZMod 3, a = 0 ∨ a = 1 ∨ a = -1 := by decide
+-- `ZMod 5`: `2 ≠ 0` and an element other than 0 and 1.
+example : (2 : ZMod 5) ≠ 0 := by decide
+example : ∃ a : ZMod 5, a ≠ 0 ∧ a ≠ 1 := ⟨2, by decide, by decide⟩
+-- `RatFunc (ZMod 2)`: `2 = 0` and the element `X` other than 0 and 1.
+theorem probe_two_ratfunc : (2 : RatFunc (ZMod 2)) = 0 := by
+  have : (2 : RatFunc (ZMod 2)) = algebraMap (ZMod 2) (RatFunc (ZMod 2)) 2 := by
+    rw [map_ofNat]
+  rw [this, show (2 : ZMod 2) = 0 from rfl, map_zero]
+theorem probe_third_ratfunc : ∃ a : RatFunc (ZMod 2), a ≠ 0 ∧ a ≠ 1 := by
+  refine ⟨algebraMap (Polynomial (ZMod 2)) (RatFunc (ZMod 2)) Polynomial.X, fun h => ?_,
+    fun h => ?_⟩
+  · rw [← map_zero (algebraMap (Polynomial (ZMod 2)) (RatFunc (ZMod 2)))] at h
+    exact Polynomial.X_ne_zero (RatFunc.algebraMap_injective (ZMod 2) h)
+  · rw [← map_one (algebraMap (Polynomial (ZMod 2)) (RatFunc (ZMod 2)))] at h
+    have := congrArg Polynomial.natDegree (RatFunc.algebraMap_injective (ZMod 2) h)
+    simp at this
+
+/-! ## Every field: `rank_16`, `upper_floor16`, `lower_all`, `limit_bounds` -/
+
+example : tensorRank (ZMod 2) 3 2 16 = 79 := rank_16 (ZMod 2)
+example : tensorRank (ZMod 3) 3 2 16 = 79 := rank_16 (ZMod 3)
+example : tensorRank (ZMod 5) 3 2 16 = 79 := rank_16 (ZMod 5)
+example : tensorRank (RatFunc (ZMod 2)) 3 2 16 = 79 := rank_16 (RatFunc (ZMod 2))
+
+example (m : ℕ) (hm : 3 ≤ m) : tensorRank (ZMod 2) 3 2 m ≤ 5 * m - m / 16 :=
+  upper_floor16 (ZMod 2) m hm
+example (m : ℕ) (hm : 3 ≤ m) : tensorRank (ZMod 3) 3 2 m ≤ 5 * m - m / 16 :=
+  upper_floor16 (ZMod 3) m hm
+example (m : ℕ) (hm : 3 ≤ m) : tensorRank (ZMod 5) 3 2 m ≤ 5 * m - m / 16 :=
+  upper_floor16 (ZMod 5) m hm
+example (m : ℕ) (hm : 3 ≤ m) : tensorRank (RatFunc (ZMod 2)) 3 2 m ≤ 5 * m - m / 16 :=
+  upper_floor16 (RatFunc (ZMod 2)) m hm
+
+example (m : ℕ) : 165 * m ≤ 34 * tensorRank (ZMod 2) 3 2 m := lower_all (ZMod 2) m
+example (m : ℕ) : 165 * m ≤ 34 * tensorRank (ZMod 3) 3 2 m := lower_all (ZMod 3) m
+example (m : ℕ) : 165 * m ≤ 34 * tensorRank (ZMod 5) 3 2 m := lower_all (ZMod 5) m
+example (m : ℕ) : 165 * m ≤ 34 * tensorRank (RatFunc (ZMod 2)) 3 2 m :=
+  lower_all (RatFunc (ZMod 2)) m
+
+example : ∃ L : ℝ, Tendsto (fun m : ℕ => (tensorRank (ZMod 2) 3 2 m : ℝ) / m) atTop (𝓝 L) ∧
+    (165 : ℝ) / 34 ≤ L ∧ L ≤ (79 : ℝ) / 16 := by
+  obtain ⟨L, hL, h1, h2, -, -⟩ := limit_bounds (ZMod 2)
+  exact ⟨L, hL, h1, h2⟩
+
+/-! ## Under `(2 : K) ≠ 0`: `lower_ne_two` and the corresponding part of `limit_bounds` -/
+
+example (m : ℕ) : 1626 * m ≤ 335 * tensorRank (ZMod 3) 3 2 m :=
+  lower_ne_two (ZMod 3) (by decide) m
+example (m : ℕ) : 1626 * m ≤ 335 * tensorRank (ZMod 5) 3 2 m :=
+  lower_ne_two (ZMod 5) (by decide) m
+
+/-! ## Under `∃ a, a ≠ 0 ∧ a ≠ 1`: `ranks_13_to_15`, `upper_floor25`, `rank_25_bounds`,
+`rank_99_bounds` and the corresponding part of `limit_bounds` -/
+
+example : tensorRank (ZMod 3) 3 2 13 = 64 ∧ tensorRank (ZMod 3) 3 2 14 = 69 ∧
+    tensorRank (ZMod 3) 3 2 15 = 74 :=
+  ranks_13_to_15 (ZMod 3) ⟨2, by decide, by decide⟩
+example : tensorRank (ZMod 5) 3 2 13 = 64 ∧ tensorRank (ZMod 5) 3 2 14 = 69 ∧
+    tensorRank (ZMod 5) 3 2 15 = 74 :=
+  ranks_13_to_15 (ZMod 5) ⟨2, by decide, by decide⟩
+example : tensorRank (RatFunc (ZMod 2)) 3 2 13 = 64 ∧ tensorRank (RatFunc (ZMod 2)) 3 2 14 = 69 ∧
+    tensorRank (RatFunc (ZMod 2)) 3 2 15 = 74 :=
+  ranks_13_to_15 (RatFunc (ZMod 2)) probe_third_ratfunc
+
+example (m : ℕ) (hm : 3 ≤ m) : tensorRank (ZMod 3) 3 2 m ≤ 5 * m - (2 * m) / 25 :=
+  upper_floor25 (ZMod 3) ⟨2, by decide, by decide⟩ m hm
+example (m : ℕ) (hm : 3 ≤ m) : tensorRank (ZMod 5) 3 2 m ≤ 5 * m - (2 * m) / 25 :=
+  upper_floor25 (ZMod 5) ⟨2, by decide, by decide⟩ m hm
+example (m : ℕ) (hm : 3 ≤ m) : tensorRank (RatFunc (ZMod 2)) 3 2 m ≤ 5 * m - (2 * m) / 25 :=
+  upper_floor25 (RatFunc (ZMod 2)) probe_third_ratfunc m hm
+
+example : 122 ≤ tensorRank (ZMod 3) 3 2 25 ∧ tensorRank (ZMod 3) 3 2 25 ≤ 123 :=
+  rank_25_bounds (ZMod 3) ⟨2, by decide, by decide⟩
+example : 122 ≤ tensorRank (ZMod 5) 3 2 25 ∧ tensorRank (ZMod 5) 3 2 25 ≤ 123 :=
+  rank_25_bounds (ZMod 5) ⟨2, by decide, by decide⟩
+example : 122 ≤ tensorRank (RatFunc (ZMod 2)) 3 2 25 ∧ tensorRank (RatFunc (ZMod 2)) 3 2 25 ≤ 123 :=
+  rank_25_bounds (RatFunc (ZMod 2)) probe_third_ratfunc
+
+example : 481 ≤ tensorRank (ZMod 3) 3 2 99 ∧ tensorRank (ZMod 3) 3 2 99 ≤ 486 :=
+  rank_99_bounds (ZMod 3) ⟨2, by decide, by decide⟩
+example : 481 ≤ tensorRank (ZMod 5) 3 2 99 ∧ tensorRank (ZMod 5) 3 2 99 ≤ 486 :=
+  rank_99_bounds (ZMod 5) ⟨2, by decide, by decide⟩
+example : 481 ≤ tensorRank (RatFunc (ZMod 2)) 3 2 99 ∧ tensorRank (RatFunc (ZMod 2)) 3 2 99 ≤ 486 :=
+  rank_99_bounds (RatFunc (ZMod 2)) probe_third_ratfunc
+
+/-! ## `limit_bounds` with every applicable part, per field -/
+
+-- `ZMod 3` and `ZMod 5`: both hypotheses hold, the limit lies in `[1626/335, 54/11]`.
+example : ∃ L : ℝ, Tendsto (fun m : ℕ => (tensorRank (ZMod 3) 3 2 m : ℝ) / m) atTop (𝓝 L) ∧
+    (1626 : ℝ) / 335 ≤ L ∧ L ≤ (54 : ℝ) / 11 := by
+  obtain ⟨L, hL, -, -, h2, h3⟩ := limit_bounds (ZMod 3)
+  exact ⟨L, hL, h2 (by decide), h3 ⟨2, by decide, by decide⟩⟩
+example : ∃ L : ℝ, Tendsto (fun m : ℕ => (tensorRank (ZMod 5) 3 2 m : ℝ) / m) atTop (𝓝 L) ∧
+    (1626 : ℝ) / 335 ≤ L ∧ L ≤ (54 : ℝ) / 11 := by
+  obtain ⟨L, hL, -, -, h2, h3⟩ := limit_bounds (ZMod 5)
+  exact ⟨L, hL, h2 (by decide), h3 ⟨2, by decide, by decide⟩⟩
+-- `RatFunc (ZMod 2)`: only the third element; the limit lies in `[165/34, 54/11]`.
+example : ∃ L : ℝ, Tendsto (fun m : ℕ => (tensorRank (RatFunc (ZMod 2)) 3 2 m : ℝ) / m) atTop
+    (𝓝 L) ∧ (165 : ℝ) / 34 ≤ L ∧ L ≤ (54 : ℝ) / 11 := by
+  obtain ⟨L, hL, h1, -, -, h3⟩ := limit_bounds (RatFunc (ZMod 2))
+  exact ⟨L, hL, h1, h3 probe_third_ratfunc⟩
+
+/-! ## Numerical consequences -/
+
+-- `R(32) ≤ 158` and `R(50) ≤ 246` over `ZMod 2`; `R(50) ≤ 246` over `ZMod 3` from the 25-blocks.
+example : tensorRank (ZMod 2) 3 2 32 ≤ 158 := by
+  have := upper_floor16 (ZMod 2) 32 (by norm_num)
+  omega
+example : tensorRank (ZMod 3) 3 2 50 ≤ 246 := by
+  have := upper_floor25 (ZMod 3) ⟨2, by decide, by decide⟩ 50 (by norm_num)
+  omega
+-- `R(34) ≥ 165` over every one of the four fields from `lower_all`.
+example : 165 ≤ tensorRank (ZMod 2) 3 2 34 := by
+  have := lower_all (ZMod 2) 34
+  omega
+example : 165 ≤ tensorRank (RatFunc (ZMod 2)) 3 2 34 := by
+  have := lower_all (RatFunc (ZMod 2)) 34
+  omega
+
+#check @rank_16
+#check @ranks_13_to_15
+#check @upper_floor16
+#check @upper_floor25
+#check @lower_all
+#check @lower_ne_two
+#check @rank_25_bounds
+#check @rank_99_bounds
+#check @limit_bounds
+#print axioms MatMulRank.rank_16
+#print axioms MatMulRank.ranks_13_to_15
+#print axioms MatMulRank.upper_floor16
+#print axioms MatMulRank.upper_floor25
+#print axioms MatMulRank.lower_all
+#print axioms MatMulRank.lower_ne_two
+#print axioms MatMulRank.rank_25_bounds
+#print axioms MatMulRank.rank_99_bounds
+#print axioms MatMulRank.limit_bounds
+#print axioms probe_two_ratfunc
+#print axioms probe_third_ratfunc
