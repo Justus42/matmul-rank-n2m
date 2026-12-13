@@ -23,26 +23,26 @@ version: v0.4
 project:
   name: "Bilinear algorithms below 5m products and tensor-rank bounds for 3x2 by 2xm matrix multiplication"
   description: >-
-    For every m >= 3, Hopcroft and Kerr's construction (1971) multiplies a 3 x 2 matrix by a
-    2 x m matrix with 5m products in a bilinear algorithm, and in the catalogues and searches
-    we surveyed we found no smaller count for this format. We prove that exact bilinear
-    algorithms with fewer than 5m products exist for this format for every m >= 16 over every
-    field and for every m >= 13 over fields with at least three elements; explicit
-    coefficient certificates are given at widths 13 to 18 and 25, and width 99 comes from a
-    formalized construction theorem. We determine the exact rank at width 16 over every field
-    (79) and at widths 13, 14 and 15 over fields with at least three elements (64, 69, 74).
-    We are not aware of any earlier exact bilinear algorithm for this format with fewer than
-    5m products.
-    Over every field and for every m >= 3, the rank is at most 5m - floor(m/16); over fields
-    with at least three elements it is at most 5m - floor(2m/25), and it lies in [122, 123]
-    at width 25 and in [481, 486] at width 99 (the lower endpoints hold over every field).
-    Over every field the rank is at least 165m/34, and at least 1626m/335 in characteristic
-    other than two. For each field K, the normalized rank R(m)/m converges to a limit L_K
-    with 165/34 <= L_K <= 79/16; moreover L_K >= 1626/335 in characteristic other than two
-    and L_K <= 54/11 over fields with at least three elements.
-    All nine statements are proved in Lean 4 with Mathlib; the verification record is given
-    in review.notes. The mathematical research and the formal development were carried out
-    by AI systems. The project was coordinated by Justus Jeserigk; no human wrote or reviewed
+    Hopcroft and Kerr (1971) gave bilinear algorithms that multiply a 3 x 2 matrix by a
+    2 x m matrix with 5m products for every m >= 3, and the catalogues and searches we
+    surveyed list no smaller count for this format. We prove that fewer than 5m products
+    suffice for every m >= 16 over every field, and for every m >= 13 over every field with
+    at least three elements. We are not aware of any earlier exact bilinear algorithm for
+    this format with fewer than 5m products. Together with lower bounds, this determines the
+    exact ranks R(16) = 79 over every field and R(13) = 64, R(14) = 69, R(15) = 74 over
+    fields with at least three elements.
+    Over every field and for m >= 3, R(m) <= 5m - floor(m/16). Over fields with at least
+    three elements, R(m) <= 5m - floor(2m/25), 122 <= R(25) <= 123 and 481 <= R(99) <= 486;
+    the lower endpoints hold over every field. The rank is at least 165m/34 over every field
+    and at least 1626m/335 in characteristic other than two. For each field K, R(m)/m
+    converges to a limit L_K with 165/34 <= L_K <= 79/16; moreover L_K >= 1626/335 in
+    characteristic other than two, and L_K <= 54/11 over fields with at least three
+    elements.
+    The upper bounds come from coefficient certificates at widths 13 to 18 and 25 and, at
+    width 99, from a formalized construction theorem; placing column blocks side by side
+    covers all larger widths. All nine statements are proved in Lean 4 with Mathlib; the
+    verification record is given in review.notes. The research and the formalization were
+    carried out by AI systems, coordinated by Justus Jeserigk; no human wrote or reviewed
     the mathematical arguments or the Lean proofs.
     SETTING. For a field K, R_K(m) is the tensor rank of <3,2,m>: the least number r of
     products in a bilinear algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t for a 3 x 2
