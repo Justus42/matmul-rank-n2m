@@ -6797,3 +6797,4 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: unverändert 3 Claude-Code-Sitzungen von 10, 1 Fremdmodell-Anfrage von 3, keine Subagenten.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+- Nachtrag im selben Schritt: Auftrag S16-05 (Eintragstext in die YAML, Abhängigkeitsliste, Schlusslauf) abgelegt als `erkundung/stufe16/s16-05-auftrag-schlusslauf.md`. Er startet nach dem Merge von Pull Request 1072.
