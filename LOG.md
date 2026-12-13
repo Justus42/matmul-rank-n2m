@@ -6715,3 +6715,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Protokoll 0.18 bis 0.20 (PRs #1056, #1062, #1064, Claude Code, von Justus beauftragt). Für Stufe 16 gilt: Den Schritt der Stufe nenne ich im LOG statt einer Rundennummer, weil Stufe 16 keine Runden im Sinn von Abschnitt 6 hat. Die Anfragen an Fremdmodelle für die Red-Team-Runden stehen im Budget der Stufe; die Freigabe je Anfrage durch Justus bleibt.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT, Gemini und Codex liefen über Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunundsechzigster Teil: Sternquotient
+
+- Abgelegt: `erkundung/steigung-fuenf/pappus/chatgpt-kernsatz-sternquotient.md` (ChatGPT, unverändert). Satz SQ erweitert Satz B um sternweise vorgegebene Zusatzrelationen und ist hinreichend für Verfahren mit 6m − ℓ Produkten.
+- Das Skript aus Anhang A habe ich ausgeführt, einschließlich des optionalen Abgleichs mit den drei Zertifikaten: Rangbilanz 51 = 51 (GF(3), m = 15), 54 = 54 (GF(3), m = 16), 54 = 54 (GF(2), m = 16). Die Kerneingaben stimmen mit allen 576, 646 und 646 Einträgen überein. Der Beweis von SQ ist nicht gegengelesen (Auftrag an Neon).
+- Eriksson: Die Fundstelle https://airr.science/papers/ARR-2026-2RB6E9VZMG86RT9Z/versions/v1/ ist erreichbar, mit ARK ark:/77985/a1arr20262rb6e9vzmg86rt9z.v1. Laut Seite ein Arbeitspapier ohne Peer Review.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
