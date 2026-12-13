@@ -17,7 +17,7 @@ Alle unter `erkundung/steigung-150-31/lean/paket-pappus/`. Vorhandene Dateien si
 | `generate_f108_three.py` | 167 | Generator und Rückleser, prüft den SHA-256 der Quelle |
 | `PappusData99Gf3.lean` | 498 | `gf3_99 : List Term`, 486 Terme |
 | `PappusCheck99Gf3.lean` | 579 | 108 Kernprüfungen `decide +kernel`, zusammengesetzt zu `gf3_99_check` |
-| `PappusLift99Three.lean` | 77 | Hauptsätze |
+| `PappusLift99Three.lean` | 79 | Hauptsätze |
 
 Jede `.lean`-Datei beginnt mit `module`. Kein `sorry`, kein `native_decide`.
 

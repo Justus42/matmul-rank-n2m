@@ -17,12 +17,14 @@ private theorem upper99Three {K : Type*} [Field K] (alg : BilinearAlgorithm K 3 
   rw [tensorRank_eq_yangBounds]
   exact YangBounds.tensorRank_le alg.toYangBounds
 
+set_option maxRecDepth 100000 in
 /-- Every field of characteristic 3: the certificate checked over ZMod 3 is
 mapped along the prime-field homomorphism. -/
 theorem rank99_upper_three (K : Type*) [Field K] [CharP K 3] :
     tensorRank K 3 2 99 ≤ 486 :=
   upper99Three (algorithm gf3_99 (three_cast_sound K) gf3_99_check)
 
+set_option maxRecDepth 100000 in
 /-- The hypothesis excludes only 𝔽₂. In characteristic 3 the certificate over
 𝔽₃ is used, in characteristic 2 the certificate over 𝔽₂(t) evaluated at `a`
 (there `a ≠ 1` gives `a ≠ -1`), and otherwise the rational certificate. -/
