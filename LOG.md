@@ -7003,3 +7003,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `git diff --stat bebced2 0599b77`: nur die YAML und die Berichte S16-06 und S16-07.
 - Verbrauch der Stufe: unverändert 6 Claude-Code-Sitzungen von 10 (dazu S16-07), Fremdmodell-Anfragen 3 von 3. Keine Subagenten. Die Fable-Gegenlesung von Moonshot IV–VI (Bridge-Batch, Freigabe von Justus) liegt außerhalb der Stufe und wird gesondert abgelegt.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsundsiebzigster Teil: Fables Gegenlesung von Moonshot IV–VI
+
+- Bridge-Batch an `claude-fable-5-2` (Denkstufe high), Freigabe dieser einen Anfrage durch Justus. Stand `4588b68`, acht Dateien: Moonshot IV, V, VI und fünf Lean-Dateien (Liste in der Lesenotiz). Geschätzt rund 1,68 US-$.
+- Abgelegt:
+  - `erkundung/steigung-fuenf/claude/gegenlesung-fable-moonshot-iv-vi.md` (unverändert);
+  - `erkundung/steigung-fuenf/claude/begleitchat-lesenotiz-fable-moonshot-iv-vi.md`.
+- Fable (ungeprüft): IV und V tragen, V-cert nachgerechnet. Lücke bei der RP-Kappe für den vollen Paarraum, mit Reparaturvorschlag. Fehler in VI §1/Y2, berührt die späteren Schritte nicht. Erkundungspaket nach drei Schnittstellen möglich, erste Etappe N-IV.
+- Begleitchat: die vermissten Lemmata `dS_le` und `qOm_le` liegen in `lean/YangBounds/SlopePairSpace.lean`; zusammen mit Fables Einbettung ergäben sie die Kappe. Die Einbettung ist offen.
+- Als Nächstes: Gegenlesung durch Gemini 4 Neon (Antigravity), eng zugeschnitten. Keine neuen Moonshot-Läufe vorher.
+- Verbrauch: keine Subagenten, eine Bridge-Anfrage (Fable, außerhalb der Stufe).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
