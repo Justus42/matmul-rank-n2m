@@ -146,3 +146,5 @@ steigung-150-31/lean/paket-kernsatz/KernsatzB.lean
 steigung-150-31/lean/paket-kernsatz/KernsatzNet.lean
 steigung-150-31/lean/paket-kernsatz/KernsatzF.lean
 steigung-150-31/lean/paket-kernsatz/KernsatzEnd.lean
+# Paket 165/34
+steigung-150-31/lean/paket-165-34/Slope165.lean
