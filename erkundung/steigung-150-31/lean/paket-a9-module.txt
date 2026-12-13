@@ -104,3 +104,6 @@ steigung-150-31/lean/paket-pappus/PappusFloor13.lean
 
 # Pappus: Familienschranke und Asymptotik
 steigung-150-31/lean/paket-pappus/PappusAsymptotic.lean
+
+# Pappus: obere Schranke der Asymptotik ohne Bedingung an zwei
+steigung-150-31/lean/paket-pappus/PappusAsymptoticUpper.lean
