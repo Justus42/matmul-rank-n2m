@@ -6837,3 +6837,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: unverändert 4 Claude-Code-Sitzungen von 10 vergeben, 1 Fremdmodell-Anfrage von 3, keine Subagenten.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `verfahren/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Vorbereitung der Red-Team-Runden: Auftrag (Begleitchat)
+
+- Abgelegt: `erkundung/stufe16/redteam/auftrag-redteam.md`. Darin stehen ein gemeinsamer englischer Anfragetext für Neon, Fable und Astra 6.3 und die Leseliste: Challenge, Solution, YAML und der öffentliche Abschnitt I des Eintragstexts. Alle Leser bekommen denselben Commit von `stufe16` nach S16-05, auf einem Lesezweig mit nur dieser einen zusätzlichen Datei.
+- Astra läuft wie im Protokoll vorgesehen über die Bridge, nicht über Codex. Codex sähe im Repo die Vorgeschichte, und das Protokoll verlangt Leser ohne Herkunft.
+- S16-05 (läuft): Die Sitzung hat gemeldet, dass die YAML auf Dateien verweist, die nur auf `main` lagen. Mit Pull Request 1085 ist `main` nach `stufe16` gemergt, dabei ohne Änderung unter `lean/` und `.github/` und ohne Änderung an einer der 42 Quelldateien. Absprache: `review.notes` zitiert die Läufe auf `1a47909` und nennt genau, welche Pfade auf dem Einreichungs-Commit byte-gleich sind. Der Schlusslauf nach Protokoll läuft per `workflow_dispatch` auf dem Kopf von `stufe16` nach dem Merge der YAML. Dasselbe Muster gilt nach S16-06 für den Endcommit.
+- Verbrauch: unverändert 4 Claude-Code-Sitzungen von 10, 1 Fremdmodell-Anfrage von 3.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
