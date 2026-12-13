@@ -6788,3 +6788,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: 3 Claude-Code-Sitzungen von 10, 1 Fremdmodell-Anfrage (Sol) von 3, keine Subagenten.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Vorbereitung der Red-Team-Runden: Eintragstext (Begleitchat)
+
+- Abgelegt: `erkundung/stufe16/eintragstext-pappus.md`, ein englischer Eintragstext für Palomar. Grundlage sind ChatGPTs Entwurf v3, die Korrekturen aus Lesenotiz §30, die Herkunftstabelle und `ChallengePappus.lean` bei `be22c61`. Er hat nur noch Variante A und den Kernsatz-Weg. Die Folgerung ⌈54m/11⌉ + 1 ist gestrichen, weil sie kein Lean-Satz ist. Die Fundstelle des früheren Eintrags ist berichtigt, die Lean-Arbeit nach der Herkunftstabelle zugeordnet.
+- Offene Platzhalter: Schlusslauf, Red-Team-Runden, Literaturwache. Die Übertragung in `lean/palomarPappus/formalization.yaml` macht eine Lean-Sitzung der Stufe.
+- Autor ist ein Claude-Modell. Gegengelesen wird er in den Red-Team-Runden, darunter von zwei Modellen außerhalb von Anthropic (Neon, Astra).
+- Verbrauch: unverändert 3 Claude-Code-Sitzungen von 10, 1 Fremdmodell-Anfrage von 3, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
