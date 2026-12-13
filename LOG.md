@@ -6733,3 +6733,107 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe aktualisiert, für einen neuen Chatverlauf des Begleitchats.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT und Antigravity liefen über Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Start der Stufe 16: Startnachricht, Sammelzweig, Auftrag zur Portierung (Begleitchat als Koordination und Schreibhand, in Git und Actions nachgesehen)
+
+- **Startnachricht von Justus** am 13.12.2026 um 13:10 MEZ (12:10 UTC), im Wortlaut: „Start Stufe 16 (Protokoll 0.20). Variante der universellen Untergrenze: 165/34 (paket-165-34 grün auf main). Beweisweg für 486: Konstruktionssatz (paket-kernsatz grün auf main).“ Kopfzeile von `PROTOKOLL.md` auf `main`: „Version 0.20“.
+- **Stand von `main`:** `9375494`, Merge von Pull Request 1066 (12:10:00 UTC). Die Läufe auf dem Kopf `055bf4d` des Pull Requests: 49104895512 („Lean build (own project lean/)“) success, 49104895522 („Lean build (erkundung packages paket-a9)“, mit `paket-kernsatz` und `paket-165-34`) success. Auf `9375494` selbst liefen bei diesem Eintrag noch 49107792522 und 49107792671 (push). Ihr Ergebnis trage ich nach. Ist einer davon nicht grün, melde ich das Justus wegen der Variante nach Abschnitt 3.
+- **Sammelzweig `stufe16`** aus `main` bei `9375494` angelegt (12:12 UTC), ohne weitere Änderung. Die Aufnahme in die Workflows ist Schritt 1 des Auftrags S16-01.
+- **Auftrag S16-01** (Portierung, Aussagen-Datei, Lösungsdatei, Comparator- und Palomar-Konfiguration) an eine frische Claude-Code-Sitzung: `erkundung/stufe16/s16-01-auftrag-portierung.md`. Die SHA-256-Tabelle des Importabschlusses kommt aus dem Bericht dieses Auftrags. Ich trage sie als Nachtrag zu diesem Eintrag ein.
+- Mein eigener Lauf über die Importe, als Hinweis im Auftrag und ohne Status: Mit den Wurzeln `KernsatzEnd`, `Slope165`, `PappusHeadline`, `PappusAsymptotic`, `PappusRank13`, `PappusRank14`, `PappusFloor16` und `PappusFloor` kommen 44 Dateien aus `erkundung/` in den Abschluss, keine F108-Datei darunter. Jede `.lean`-Datei im Repo hat einen `module`-Kopf. Die längste hat 3764 Zeilen.
+- Offen neben der Stufe: Pull Request 1070 (A₉ Paket N, an `main`, nur `erkundung/`) wartet auf den Merge durch Justus, per Squash.
+- Verbrauch: 0 Claude-Code-Sitzungen von 10, 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Schritt der Prüfprogramme: Auftrag für das zweite Prüfprogramm, Nachtrag zum Start (Begleitchat)
+
+- Nachtrag zum Start-Eintrag: Die Push-Läufe auf `main` bei `9375494` sind abgeschlossen, 49107792522 („Lean build (own project lean/)“) success, 49107792671 („Lean build (erkundung packages paket-a9)“) success. Die Variante 165/34 und der Weg über den Konstruktionssatz bleiben.
+- S16-01 läuft als Pull Request 1072 an `stufe16`.
+- Auftrag S16-02 (zweites Prüfprogramm nach 5.2, parallel zu S16-01): `erkundung/stufe16/s16-02-auftrag-zweitpruefer.md`. Er umfasst die achtzehn JSON-Dateien unter `erkundung/steigung-fuenf/pappus/`, die in den Dateien des Importabschlusses genannt sind, mit SHA-256 bei `9375494`. Die beiden HK71-Verfahren unter `verfahren/` sind nicht dabei, sie haben eigene Behauptungen. Positivliste ohne `pruefer/`, Generatoren und Lean-Dateien.
+- Verbrauch: 2 Claude-Code-Sitzungen von 10 vergeben (S16-01, S16-02), 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Vorbereitung des Endtexts: Herkunftstabelle (Begleitchat)
+
+- Abgelegt: `erkundung/stufe16/herkunftstabelle-pappus.md`. Sie ordnet jeder der 44 Lean-Dateien des Importabschlusses und den 18 JSON-Zertifikaten den ersten Pull Request auf `main` und das ausführende Modell zu. Grundlage sind GitHub-API, LOG, Zweignamen und das Feld `origin`. Offen sind die Modellangabe bei #1007 und die Herkunft der Prosa-Vorlagen, die ich für den Endtext nachziehe.
+- Literaturwache: Justus verweist auf die Gemini-Deep-Research von heute (LOG-Teil vierhundertachtundsechzig). Für die Zusatzfrage nach Abschnitt 3 ist sie eine Grundlage. Die Punkte aus Abschnitt 7 und der Eintrag in `lit/WACHE.md` fehlen noch.
+- Verbrauch: unverändert 2 Claude-Code-Sitzungen von 10, 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Schritt Aussagen-Abgleich und Prüfprogramme: Durchsicht S16-02, Vorbereitung S16-03 und S16-04 (Begleitchat)
+
+- **S16-02** (Pull Request 1075 an `main`, Claude Code): Ich habe `python3 -I pruefer/zweitpruefung-s16/pruefe.py --gegenprobe` auf dem PR-Kopf selbst ausgeführt.
+  - Ergebnis: alle 18 Prüfsummen gleich; in allen Dateien alle Brent-Gleichungen erfüllt, bei m = 25 je 22 500; Gesamtzeit etwa 6 s.
+  - Laut Bericht hat die Sitzung zu Beginn Dateinamen und oberste Schlüssel weiterer JSON-Dateien gesehen. Inhalte von Prüfern, Generatoren oder Lean-Dateien hat sie nicht gesehen. Das ist im Bericht offengelegt.
+  - Keine Prüfung nach Abschnitt 5, kein Status.
+- **S16-01** (Pull Request 1072): Auf dem Kopf `be22c61` waren beim Eintrag „Lean build“ und „Second run B-016“ success, „Second run“ und „Comparator“ liefen noch. Portiert sind 42 Dateien, mein Hinweis nannte 44. Die Abweichung kläre ich mit dem Bericht und ziehe die Herkunftstabelle nach.
+- **Vorbereitet für den Aussagen-Abgleich**, beide über `ChallengePappus.lean` bei `be22c61` (SHA-256 `d4e7ece3…51bd8`):
+  - Prüferauftrag S16-03: `erkundung/stufe16/s16-03-auftrag-pruefer-aussagen.md`;
+  - Anfrage S16-04 an GPT 6.2 Sol: `erkundung/stufe16/s16-04-anfrage-sol-aussagen.md`. Sie geht erst nach Justus' Freigabe raus.
+- Verbrauch: 3 Claude-Code-Sitzungen von 10 vergeben (S16-01 bis S16-03), 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Schritt Aussagen-Abgleich: beide Leser liegen vor (Begleitchat)
+
+- **S16-03, Prüfer** (Claude Code, Pull Request 1077 an `main`, `pruefvermerke/s16-aussagenabgleich-pruefer.md`): Der Prüfer hat alle neun Sätze einzeln bestätigt.
+  - Seine Vorprüfungen: Die Prüfsumme der Datei stimmt. Der Definitionsblock ist byteweise gleich dem in `Definitions.lean`. Die einzige Instanz ist `[Field K]`.
+  - Offengelegt: Er hat die Überschriften von `PROTOKOLL.md` gesehen, nicht den Text der übrigen Abschnitte. Der Kopfkommentar der Datei nennt einen Fall von `sInf ∅ = 0` nicht; das ist ohne Folge für die Sätze.
+- **S16-04, GPT 6.2 Sol** (Batch `openrouter:batch-1797166901-3Yg3pkAaeW6EzQAJlfCd`, hohe Denkstufe, freigegeben von Justus um 14:01, Kosten 0,01 US-$, `pruefvermerke/openrouter/s16-aussagenabgleich-sol.md`): Sol hat alle neun Sätze einzeln bestätigt („CONFIRMED“). Gelesen hat Sol nur `ChallengePappus.lean` bei `be22c61` und `Definitions.lean`.
+- Damit hat keiner der beiden Leser einen Satz nicht bestätigt, und es gibt keinen Anlass zum Anhalten nach Abschnitt 3. Ob Punkt 3 von 5.1 erfüllt ist, entscheidet Justus. Die übrigen Punkte von 5.1 hängen am Abschluss von S16-01 (Zweitlauf 49110483286 läuft noch) und am Schlusslauf.
+- Herkunftstabelle nachgezogen: Nach dem Bericht zu S16-01 hat der Abschluss 42 Dateien. Die Lösungsdatei importiert `PappusHeadline` und `PappusAsymptoticUpper` nicht.
+- Verbrauch: 3 Claude-Code-Sitzungen von 10, 1 Fremdmodell-Anfrage (Sol) von 3, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Vorbereitung der Red-Team-Runden: Eintragstext (Begleitchat)
+
+- Abgelegt: `erkundung/stufe16/eintragstext-pappus.md`, ein englischer Eintragstext für Palomar. Grundlage sind ChatGPTs Entwurf v3, die Korrekturen aus Lesenotiz §30, die Herkunftstabelle und `ChallengePappus.lean` bei `be22c61`. Er hat nur noch Variante A und den Kernsatz-Weg. Die Folgerung ⌈54m/11⌉ + 1 ist gestrichen, weil sie kein Lean-Satz ist. Die Fundstelle des früheren Eintrags ist berichtigt, die Lean-Arbeit nach der Herkunftstabelle zugeordnet.
+- Offene Platzhalter: Schlusslauf, Red-Team-Runden, Literaturwache. Die Übertragung in `lean/palomarPappus/formalization.yaml` macht eine Lean-Sitzung der Stufe.
+- Autor ist ein Claude-Modell. Gegengelesen wird er in den Red-Team-Runden, darunter von zwei Modellen außerhalb von Anthropic (Neon, Astra).
+- Verbrauch: unverändert 3 Claude-Code-Sitzungen von 10, 1 Fremdmodell-Anfrage von 3, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+- Nachtrag im selben Schritt: Auftrag S16-05 (Eintragstext in die YAML, Abhängigkeitsliste, Schlusslauf) abgelegt als `erkundung/stufe16/s16-05-auftrag-schlusslauf.md`. Er startet nach dem Merge von Pull Request 1072.
+- Nachtrag im selben Schritt, auf Wunsch von Justus: Die Hauptaussage steht jetzt am Anfang des Abstracts und in I.4: soweit bekannt, die ersten exakten bilinearen Verfahren für ⟨3,2,m⟩ mit weniger als 5m Produkten. Sie bleibt an die Literaturwache gebunden.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinundsiebzigster Teil: Auftrag zur Folgerung 54/11
+
+- Neuer Auftrag an Claude Code: `erkundung/steigung-150-31/auftrag-lean-paket-5411.md`. Gegenstand ist ein Lean-Paket für 11·R(m) ≤ 54m + 21 unter ∃ a ∉ {0, 1}, m ≥ 3. Die Folgerung stammt aus Astras Durchsicht. Sie ist nicht Teil der Einreichung in Stufe 16, und kein Budget der Stufe wird dafür verbraucht. Auf Wunsch von Justus.
+- Die Restabschätzung s − 11⌊2s/25⌋ ≤ 21 habe ich mit einem Programm nachgerechnet, ebenso die Blockschranke für 3 ≤ m < 3000. Das Maximum 21 liegt bei s = 98.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Vorbereitung der Red-Team-Runden: Gegenlesung des Eintragstexts, Fassung 2 (Begleitchat)
+
+- Abgelegt: `erkundung/stufe16/chatgpt-gegenlesung-eintragstext.md` (ChatGPT, unverändert, Auftrag vom Begleitchat). ChatGPT findet keine Abweichung zwischen den neun Lean-Aussagen und dem Text, verlangt aber Korrekturen in Abstract, Methoden, Literatur, Prüfung und Herkunft. Dazu kommt eine Prioritätssuche: Kataloge, Flip-Graph-Arbeiten, AlphaTensor, AlphaEvolve. Sie findet kein früheres exaktes bilineares Verfahren unter 5m für ⟨3,2,m⟩ oder eine Permutation. Laut ChatGPT ist die Suche nicht vollständig, die Restlücken sind in §2.3 aufgeführt.
+- Nachgesehen in den Lean-Quellen:
+  - M3: `F108` ist ein `PairedSystem 18 27` mit 108 Kerntermen, `exists_realization` gilt je Körper. Meine Angabe „108 Punkte“ war falsch.
+  - M5: `hopcroft_kerr` gilt für alle m ≥ 3.
+  - M6: `lower_bound_slope_165_34_all` unterscheidet Charakteristik 2 von Charakteristik ≠ 2, wo es über 1626/335 läuft.
+
+  Alle drei Funde stimmen. Yangs Titel und Schranke habe ich auf arXiv nachgesehen.
+- Eintragstext, Fassung 2: Alle Funde sind eingearbeitet. Der Prioritätssatz steht weiter im Abstract, als „We are not aware of …“, zusammen mit den Breiten, ab denen die Ersparnis gilt.
+- Verbrauch: unverändert. ChatGPT lief über Justus.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Stufe 16, Schritt Prüfprogramme: Durchsicht S16-01, Hopcroft–Kerr-Zertifikate nachgerechnet (Begleitchat)
+
+- **S16-01** (Pull Request 1072, nach `stufe16` gemergt): Bericht `lean/prosa/s16_01_portierung.md` mit Zwischenstand von `37cfdc9` gelesen.
+  - Auf `be22c61` grün: Bau 49110483288 (42 von 42 Dateien gleich ihren Quellen, kein `sorry`, nur Standardaxiome, Probe ohne Fehler), Comparator 49110483281 (alle neun Namen, Gegenprobe abgelehnt), „Second run B-016“ 49110483335.
+  - Der Zweitlauf 49110483286 lief beim Merge noch; S16-05 übernimmt ihn.
+  - Die vier Auslegungen aus Abschnitt 8 (Wurzeln, Ausnahmen der Import-Sperre, Instanz in der Probe, `maxHeartbeats` im Abhängigkeitsprogramm) trage ich mit. Keine davon berührt eine Aussage.
+  - Die Probe nutzt `RatFunc (ZMod 2)` statt GF(4); der Eintragstext ist angepasst.
+- **Lücke nach 5.2 geschlossen, ohne Status:** `PappusHopcroftKerr.hopcroft_kerr` stützt sich auf ganzzahlige Hopcroft–Kerr-Listen für die Breiten 3, 4 und 5. S16-02 hatte sie nicht im Umfang. Breite 4 lag als `four.json` nicht im Repo, Breite 3 nur als Einschränkung von `3x2x6-r30-hk71.json`. Neu unter `erkundung/stufe16/hk-zertifikate/`:
+  - `four.json`, mit dem Rezept aus `bericht-pappus-summe.md` erzeugt; SHA-256 `b35d0551…5208`, gleich dem Sollwert dort und in S16-01;
+  - `3x2x3-r15-hk71-s16.json`: die ersten 15 Produkte von `3x2x6-r30-hk71.json`, v und w auf die Spalten 0 bis 2 eingeschränkt;
+  - der Lauf des unveränderten Prüfprogramms aus S16-02 über diese beiden Dateien und `verfahren/3x2x5-r25-hk71.json`, `verfahren/3x2x6-r30-hk71.json`, mit Gegenprobe (`begleitchat-lauf-hk.py`, Ausgabe `begleitchat-lauf-hk.txt`). Ergebnis: alle 324, 576, 900 und 1296 Brent-Gleichungen erfüllt, Gegenprobe greift.
+  - Das Programm stammt aus einer unabhängigen Sitzung, gestartet habe ich es. Ob das für 5.2 genügt, entscheidet Justus.
+  - Nicht abgeglichen ist, ob die Lean-Listen in `PappusHopcroftKerr.lean` diesen JSON-Dateien entsprechen (Kodierung zur Basis 5). Das gilt auch für die übrigen Zertifikate.
+- Verbrauch: unverändert 4 Claude-Code-Sitzungen von 10 vergeben, 1 Fremdmodell-Anfrage von 3, keine Subagenten.
+- Kein Statuswechsel.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `verfahren/`, `ergebnisse/` und `lit/`, README.
