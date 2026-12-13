@@ -571,3 +571,38 @@ Mutationstest F108          ein w-Eintrag geändert: 2 Paare und 168 von 200 Pro
 - Literaturangaben nicht nachgeprüft. Mehrere Zitate sind Sekundärzitate oder Preprints mit Nummern, die ich nicht kenne (u. a. Tyomkyn 2026, hexagonmath 2612.00509). Vor jeder Verwendung einzeln prüfen.
 
 **offen** — Doppelumleitung; Fables Antwort; Lean für F108.
+
+## 25. Nachtrag (13.12.2026): Binäre Schranke (ChatGPT), Fernpunkte über GF(3) (Codex), Eriksson
+
+**übernommen (Quelle)** — `chatgpt-f2-schranke.md` (ChatGPT, Lesestand `bd36f6c`). Behauptung: Für Blöcke in 𝔐 über F₂, deren Geradenräume W_τ und Punkträume V_c in **einer gemeinsamen** Basis Koordinatenräume sind (Klasse 𝔎*), gilt D ≥ 10e, also ℓ ≥ 17e/2, θ ≥ 11/2 und r/m ≥ 79/16. Abhängige Spalten je Gerade sind dabei erlaubt. Kern des Arguments: Je Richtung braucht man mindestens 10 gefärbte Punkte. Begründet wird das mit zwei Regeln, S+ (jede sichtbare Farbe auf zwei Trägergeraden) und E+ (projizierte Sternrelationen nur an farbig gemeinsam sichtbaren Dreifachorten). Der binäre 79er liegt in 𝔎* und erreicht die Schranke mit Gleichheit. Für ganz 𝔐 bleibt θ ≥ 11/2 offen. Dazu nennt der Bericht zwei Kandidatengerüste: sechs Geraden mit drei Punktrichtungen (§5.2) und ein Q11-artiges System auf allen sieben Geraden (§5.3).
+
+**gerechnet (Programm)** — Beide Skripte aus den Anhängen laufen und reproduzieren die angegebenen Ausgaben.
+
+- Anhang A, Farbmasken-Minima: 6/9, 6/10, 7/12, 7/12.
+- Anhang B, Rangkontrolle am 79er: G 6, D 20, dep sum 11, dep rank 11, sigma 0; p = 6 und n = 10 in beiden Richtungen.
+- Die Termliste T in Anhang B stimmt mit den 17 (2,2)-Termen von `3x2x16-r79-gf2.json` auf `main` überein.
+- Das ist eine Reproduktion, keine unabhängige Prüfung der Argumente in §3.
+
+**offen** — Gegenlesung von §3 (Fall sechs Geraden, Fall sieben Geraden) durch ein Nicht-OpenAI-Modell. Ob das Ergebnis für den Eintrag zählt, entscheidet Justus. Es sagt nur etwas über die Klasse 𝔎* aus.
+
+**übernommen (Quelle)** — PR #1045 (Codex, `codex-gf3-moonshot.md`): F40 und F108 über GF(3) auf der affinen Ebene. Der Bericht setzt A_i = (1,0,i), B_j = (1,1,j), C_k = (1,2,−k). Die drei Geraden einer Parallelklasse schneiden sich im Fernpunkt H_d = (0,1,d). Jede Umleitung ersetzt die betroffene Ecke durch H_d. Zusammenfallende Orte verschiedener Farben und mehrere Paare am selben Fernpunkt sind erlaubt, weil jede Farbe eigene Gleichungen hat. Codex vergleicht die Zeilenstufenformen von N vor und nach dem Zusammenlegen.
+
+**gerechnet (Programm)** — Mit dem eigenen Prüfer `begleitchat-pruefung-json.py`, p = 3:
+
+- `3x2x37-r182-gf3-codex.json` (SHA-256 `47c57c5b…e729`): 444 Einheitspaare und 200 Zufallsproben, kein Fehler; 5m − r = 3.
+- `3x2x99-r486-gf3-codex.json` (SHA-256 `6b14c27c…a392`): 1188 Einheitspaare und 200 Zufallsproben, kein Fehler; 5m − r = 9.
+- Die Prüfung aller Einheitspaare deckt die bilineare Identität vollständig ab.
+- Alle Koeffizienten liegen im Primkörper. Damit gilt 486 für ⟨3,2,99⟩ in jeder Charakteristik 3.
+
+**hergeleitet (Prosa)** — Zusammen mit ℚ (Nenner 6) und dem Lift über F₂(t) trägt F108 über jedem Körper ≠ F₂. Die Steigung 54/11 hat damit dieselbe Körperbedingung wie die übrigen Pappus-Sätze. Die Lean-Fassung in PR #1046 setzt noch ∃ a ∉ {0, 1, −1} voraus und schließt so GF(3) aus. Mit einem Prüfer über `ZMod 3` wie bei F27 (`PappusThree.lean`) ließe sich die Bedingung auf ∃ a ∉ {0, 1} senken.
+
+**Korrektur des Begleitchats:** Am Morgen habe ich behauptet, GF(3) sei für F40 und F108 aus Platzgründen ausgeschlossen (14 bzw. 18 Punkte, PG(2,3) hat 13). Das war falsch. Die Zählung setzte paarweise verschiedene Punkte voraus. Codex zeigt, dass zusammenfallende Fernpunkte genügen.
+
+**übernommen (Quelle)** — L. Eriksson, „Primal–Dual Moving-Frame Barriers, Parity Jumps, and Constructive Upper Bounds for the Tensor Rank of ⟨3,2,m⟩“, Dezember 2026, ARR-2026-2RB6E9VZMG86RT9Z-v1. Das PDF hat Justus im Chat hochgeladen; es liegt wegen des Urheberrechts nicht im Repo. Inhalt:
+
+- LP-Grenzen des Moving-Frame-Systems auf unserem Stand `f7252d9a`: 63/13 für alle Körper, 223/46 bei D′ = 0 (Charakteristik ≠ 2), bedingt 606/125.
+- Paritätssprünge an ungeraden Vielfachen von 13 und bei m = 26, 46, 79.
+- Hopcroft–Kerr 5m in Lean ohne Mathlib.
+- Kein Verfahren unter 5m. Im Abstract steht „D′ = 0 (char K = 2)“, im Text richtig char ≠ 2.
+
+**gerechnet (Programm)** — Seine Tabelle 4 (m = 13 bis 92) habe ich mit max(⌈626m/129⌉, ⌈(24m+7)/5⌉) für alle Körper und zusätzlich ⌈1626m/335⌉ bei 2 ≠ 0 verglichen. Unsere Schranken liegen bei jedem m gleich hoch oder höher, auch gegenüber seinem bedingten Wert 447 bei m = 92. Sein „No-go über 63/13“ gilt für sein festes System aus 30 Ungleichungen. 626/129 nutzt weitere Ungleichungen (reine Rückkehrfehler, Liftquotienten) und widerspricht ihm nicht.
