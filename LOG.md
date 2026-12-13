@@ -6876,3 +6876,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Verbrauch: 4 Claude-Code-Sitzungen von 10 (S16-06 wird die fünfte), 3 Fremdmodell-Anfragen von 3 (Sol, Fable, Astra), keine Subagenten. Neon lief über Antigravity.
 - Kein Statuswechsel.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 13.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreiundsiebzigster Teil: zwei Vorarbeiten abgelegt, Auftrag für Paket O
+
+- Abgelegt, unverändert bis auf die verlangte erste Zeile beim zweiten Text:
+  - `erkundung/steigung-fuenf/pappus/chatgpt-c7-barriere-m21.md` (ChatGPT mit DOT): Barriere für drei C7-1-Kopien bei m = 21 über GF(3), keine Ranguntergrenze;
+  - `erkundung/steigung-150-31/quadratisch/chatgpt-39-8-gerichteter-fehler.md` (ChatGPT mit DOT): Die 39/8-Route bleibt offen, die Lücke ist genau benannt.
+
+  Beide sind nur überflogen, weder gegengelesen noch nachgerechnet. In der Übergabe sind sie für nach der Einreichung vorgemerkt.
+- Neuer Auftrag an Claude Code: `erkundung/char2-allgemein/claude/auftrag-claude-code-a9-paket-o.md`, Paket O der A₉-Kette nach dem Bauplan (NoCaseA in Charakteristik 2, R(⟨3,2,9⟩) = 45 über jedem Körper). Er läuft parallel zu Stufe 16, aber nur auf `main` unter `erkundung/`, und wird erst nach der Einreichung gemergt.
+- Übergabe ergänzt: Abschnitt „Nach der Einreichung vormerken“.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage. ChatGPT lief über Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
