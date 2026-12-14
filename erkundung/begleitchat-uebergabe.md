@@ -57,7 +57,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (14.12.2026, 16 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **515.** Der nächste ist der **516.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **516.** Der nächste ist der **517.**
 
 ### Entscheidungen von Justus (14.12.)
 
@@ -88,3 +88,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **14.12., 20 Uhr:** #1164 und #1165 gemergt. Neon bestätigt (I1, P7, K5), Datei steht aus. Aufträge Mehrkern (ChatGPT) und Musteranalyse (Fable, in sich geschlossen) abgelegt (LOG 513. Teil). Nächster LOG-Teil: der 514.
 - **14.12., 20:30 Uhr:** Mehrkern (ChatGPT) und Musteranalyse (Fable, #1168) abgelegt bzw. gelesen; Gleichheitsfamilie δ = 0, ρ = 5 als nächster Angriff beauftragbar (LOG 514. Teil). Offen: #1167, #1168 mergen; Gegenlesung von Fables §1 durch ein Nicht-Claude-Modell. Nächster LOG-Teil: der 515.
 - **14.12., 21 Uhr:** Gleichheitsfamilie ρ = 5, δ = 0 (ChatGPT) abgelegt und nachgerechnet; Aufträge Neon (Gegenlesung) und ChatGPT (Gleichheitsfall δ ≥ 1) abgelegt (LOG 515. Teil). Offen: #1167, #1168, #1169 und dieser PR mergen. Nächster LOG-Teil: der 516.
+- **14.12., 21:30 Uhr:** #1167 bis #1170 gemergt. Gleichheitsfall δ ≥ 1 (ChatGPT) abgelegt und nachgerechnet; Neon bestätigt die Gleichheitsfamilie (#1171). Aufträge Neon (Gegenlesung Gleichheitsfall δ ≥ 1) und ChatGPT (Fast-Gleichheit dim D = m − 6) abgelegt (LOG 516. Teil). Nächster LOG-Teil: der 517.

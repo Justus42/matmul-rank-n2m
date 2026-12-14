@@ -7360,3 +7360,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte: Strang 5 nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechzehnter Teil: Gleichheitsfall bei δ ≥ 1, Gegenlesung der Gleichheitsfamilie
+
+- Gegenlesung der Gleichheitsfamilie durch Antigravity (Neon, PR #1171): alle drei Punkte „trägt“, einschließlich (1) und (S) für jedes m.
+- Abgelegt: `erkundung/n2n/chatgpt-n4-gleichheitsfall-delta.md` (ChatGPT, Abo, Lesestand `35fe5c9`) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-n4-gleichheitsfall-delta.md`. Anspruch: dim D = m − 5 mit δ ≥ 1 ist bei Länge 6m + 1 für m ≥ 7 ausgeschlossen. Neue Werkzeuge: verschärfte Sternabschätzung (S_t), 2q ≤ 3t, Matrixbüschel (Z_i = 0, C_iB_i = 0, C_iA_iB_i = 0 aus der Maximalität von ρ). Vom Begleitchat Schritt für Schritt nachgerechnet. Mit der Gleichheitsfamilie ist damit der ganze Gleichheitsfall dim D = m − 5 für m ≥ 7 ausgeschlossen.
+- Rest nach Rechnung des Begleitchats: kleine Kerne (dim D ≤ 1) bei m = 6 und 7; ab m = 8 vor allem dim D = m − 6.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-antigravity-gegenlesung-gleichheitsfall-delta.md` (Neon), `erkundung/n2n/auftrag-chatgpt-fastgleichheit.md` (ChatGPT), noch nicht vergeben.
+- Landkarte: Strang 5 nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo, eine Antigravity-Anfrage (Abo); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
