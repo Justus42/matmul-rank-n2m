@@ -9,3 +9,6 @@ n2n/lean/paket-quadrat/SquareSymm.lean
 
 # Etappe 2: Kern von Satz C für beliebiges n
 n2n/lean/paket-quadrat/SquareKern.lean
+
+# Etappe 3: generischer Punkt für beliebiges n
+n2n/lean/paket-quadrat/SquareGeneric.lean
