@@ -150,6 +150,12 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - **Produktvariante (Dot):** ε_{n,q} = (n−3)/((n−1)(q²+q)) für n ≥ 5, stärker als die Spektralkette. Vom Begleitchat vorläufig nachgesehen. Auftrag zur Ausarbeitung samt n = 4 an ChatGPT, danach Gegenlesung Opus.
 - Flip-Graph-Suche: noch nicht gestartet (kein Ordner `erkundung/flipgraph/`).
 
+### Nachtrag 14.12.2026, 15 Uhr
+
+- Letzter LOG-Teil: der 506. Der nächste ist der **507.**
+- **Produktvariante (Dot, ausgearbeitet von ChatGPT):** ε = (n−3)/((n−1)(q²+q)) für n ≥ 5, ε = 2/(18(q²+q)−5) für n = 4 (neu: κ ≤ t). Über 𝔽₂: 6 + 2/103 bzw. 8,1 bei n = 6. Vom Begleitchat Schritt für Schritt nachgerechnet; Gegenlesung durch Opus als nächster Claude-Code-Auftrag.
+- Reihenfolge Claude Code: Flip-Graph (noch nicht gestartet), Opus-Gegenlesung Produktvariante.
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.
