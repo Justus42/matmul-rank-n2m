@@ -57,7 +57,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (14.12.2026, 16 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **513.** Der nächste ist der **514.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **514.** Der nächste ist der **515.**
 
 ### Entscheidungen von Justus (14.12.)
 
@@ -86,3 +86,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **14.12., 17:30 Uhr:** Dossier und ChatGPT-Auftrag zu Yang + 1 bei n = 4 abgelegt (LOG 511. Teil). Nächster LOG-Teil: der 512.
 - **14.12., 18 Uhr:** #1162 und #1163 gemergt. ChatGPT zu n = 4 abgelegt: Zweikernbarriere (I1, P7) nachgerechnet, Gegenlesung durch Neon beauftragbar. Flip-Graph (#1164) ohne Treffer, Lesenotiz abgelegt. Nächstes: Dossier und Fable-Auftrag zur Musteranalyse; Folgefrage n = 4: Verallgemeinerung von (I1) auf s-dimensionale Kerne oder Zweig δ ≥ 1. Nächster LOG-Teil: der 513.
 - **14.12., 20 Uhr:** #1164 und #1165 gemergt. Neon bestätigt (I1, P7, K5), Datei steht aus. Aufträge Mehrkern (ChatGPT) und Musteranalyse (Fable, in sich geschlossen) abgelegt (LOG 513. Teil). Nächster LOG-Teil: der 514.
+- **14.12., 20:30 Uhr:** Mehrkern (ChatGPT) und Musteranalyse (Fable, #1168) abgelegt bzw. gelesen; Gleichheitsfamilie δ = 0, ρ = 5 als nächster Angriff beauftragbar (LOG 514. Teil). Offen: #1167, #1168 mergen; Gegenlesung von Fables §1 durch ein Nicht-Claude-Modell. Nächster LOG-Teil: der 515.
