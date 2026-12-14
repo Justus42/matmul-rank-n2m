@@ -107,6 +107,12 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - **Ende der Stufe 16** als Schreibhand eingetragen (STATUS, LOG), mit diesem PR; der Merge durch Justus gilt als seine Feststellung. Die Palomar-ID wird nachgetragen, sobald sie da ist. Archiv-Verschiebung nur auf seine Anweisung.
 - **Plan von Justus:** Vorarbeit für Leaps und Lille (Koeffizienten-Export, Definitionsabgleich), danach zügig zurück zur Forschung.
 
+### Nachtrag 14.12.2026, 14 Uhr
+
+- #1142 und #1143 sind gemergt (Stufe 16 beendet). Letzter LOG-Teil: der 499. Der nächste ist der **500.**
+- Abgelegt: Definitionsabgleich mit Leaps (ChatGPT, trägt laut Text) und n = 6 über festen endlichen Körpern (ChatGPT, 323/40 über 𝔽₂), je mit Lesenotiz. Koeffizienten-Export (Claude Code) ist vergeben, Ergebnis steht aus.
+- Nächster ChatGPT-Auftrag: Konsistenztest der Spektralschranke bei n = 3 und Reichweite für allgemeines n (`erkundung/n2n/auftrag-chatgpt-spektralschranke-reichweite.md`).
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.

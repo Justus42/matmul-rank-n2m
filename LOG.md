@@ -7216,3 +7216,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch der Stufe:** 6 Claude-Code-Sitzungen von 10 (dazu S16-07), Fremdmodell-Anfragen 3 von 3. Keine Subagenten.
 - `STATUS.md` und `LOG.md` bleiben an ihrem Platz; das Verschieben nach `archiv/` nur auf Anweisung von Justus (Regel 8). Der Zweig `stufe16` wird nicht gelöscht.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunundneunzigster Teil: Definitionsabgleich mit Leaps, n = 6 über endlichen Körpern
+
+- Abgelegt: `erkundung/chatgpt-definitionsabgleich-leaps.md` mit Lesenotiz `erkundung/begleitchat-lesenotiz-definitionsabgleich-leaps.md`; `erkundung/n2n/chatgpt-n6-steigung-kernstabilitaet.md` mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-n6-steigung.md`. Beide ChatGPT im Abo.
+- Auftrag an ChatGPT abgelegt: `erkundung/n2n/auftrag-chatgpt-spektralschranke-reichweite.md` (Konsistenztest bei n = 3, Reichweite für allgemeines n).
+- Koeffizienten-Export der Verfahren für ⟨3,2,m⟩ an Claude Code vergeben; Ergebnis steht aus.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 14 Uhr).
+- Verbrauch: keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
