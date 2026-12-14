@@ -7256,3 +7256,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 14:30 Uhr).
 - Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierter Teil: Gegenlesung der Spektralschranke
+
+- Claude-Code-Sitzung (Opus) hat die Spektralschranke für ⟨n,2,m⟩ über festem 𝔽_q gegengelesen (PR #1150, `erkundung/n2n/claude/opus-gegenlesung-spektralschranke.md`): Spektralkettenlemma und Zählung, Minorenübergang und simultane Wahl, n = 4, n ≥ 5 tragen ohne Reparatur; Prüfskripte eingebettet. Einschränkung: κ > 0 nur über κ ≤ 2δ.
+- Offenlegung der Sitzung: Datei vom Zweig `begleitchat-spektralschranke-ablage` gelesen; Erwähnung von B-043 und Namen von Lesenotizen gesehen, nicht geöffnet.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 14:35 Uhr).
+- Verbrauch: eine Claude-Code-Sitzung, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
