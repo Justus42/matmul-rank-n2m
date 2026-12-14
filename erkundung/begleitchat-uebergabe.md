@@ -156,6 +156,12 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - **Produktvariante (Dot, ausgearbeitet von ChatGPT):** ε = (n−3)/((n−1)(q²+q)) für n ≥ 5, ε = 2/(18(q²+q)−5) für n = 4 (neu: κ ≤ t). Über 𝔽₂: 6 + 2/103 bzw. 8,1 bei n = 6. Vom Begleitchat Schritt für Schritt nachgerechnet; Gegenlesung durch Opus als nächster Claude-Code-Auftrag.
 - Reihenfolge Claude Code: Flip-Graph (noch nicht gestartet), Opus-Gegenlesung Produktvariante.
 
+### Nachtrag 14.12.2026, 15:20 Uhr
+
+- #1155 gemergt. Letzter LOG-Teil: der 507. Der nächste ist der **508.**
+- **Opus-Gegenlesung der Produktvariante** (PR #1156): alle fünf Punkte tragen ohne Reparatur; Elimination exakt optimal für die benutzten Ungleichungen; dreidimensionales U₀ ist die kleinste tragende Wahl; die Bedingung x₀ ∉ FU₀ wird nicht gebraucht. Tests an echten Verfahren für n ≥ 4 nur trivial (d = 0). Stand: Idee Dot, Ausarbeitung ChatGPT, Gegenlesung Opus; ungeprüft im Sinn von Abschnitt 5.
+- Offen: Flip-Graph-Suche (noch nicht gestartet), danach Dossier und Fable-Musteranalyse.
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.
