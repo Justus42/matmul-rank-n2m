@@ -7163,3 +7163,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Begleitchat: Gruppe Q fällt unmittelbar mit dem Quadrikenschluss des Quadrats, denn er verlangt 15 = dim Sym²X ≤ dim ker W = 13; das gilt für jedes r ≤ 39 bei ⟨5,2,5⟩ (ungeprüft, Prosa). Für T1 bis T3 und V gibt es kein vorhandenes Werkzeug; nötig wären neue Ideen (Transporter mit 3×1-Paarung, mehrere Zusatzrichtungen, Gruppe V ohne Multiplikator). Geparkt hinter ⟨4,2,5⟩.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierundneunzigster Teil: Opus-Prüfung der Kette für ⟨4,2,5⟩ gelesen
+
+- Gelesen: Bericht in PR #1137 (`erkundung/claude-425-pruefung/`, Claude Code, Opus, high, Leseregel wie für Prüfer, ohne Kenntnis der anderen Gegenlesungen). Profilliste per Skript selbst hergeleitet: genau die neun Profile der Sternprofildatei. Dreierkette und Fables Sätze Z, A, B, C tragen; zwei Darstellungslücken: L1 (Basispunkt x₀ von Anfang an generisch wählen) und L2 (Satz B, Schritt B2 in Charakteristik p: Bertini oder Sekantenargument nachtragen). Koszul-Rang in Satz C unabhängig bestätigt (nur 8, 10, 11).
+- Obergrenze: Das 32er-Verfahren (AlphaEvolve, aus dem Lille-Katalog) erfüllt die Brent-Gleichungen exakt, einziger Nenner 2; gültig in jeder Charakteristik ≠ 2, nicht in Charakteristik 2. Dort belegt der Katalog 34; Hopcroft–Kerr mit 33 nicht geprüft.
+- Begleitchat: Drei unabhängige Gegenlesungen (ChatGPT, Neon für Satz Z, Opus mit Skripten) ohne tragenden Fehler. Beanspruchbar nach Schließen von L1 und L2: R_K(⟨4,2,5⟩) ≥ 32 über jedem Körper, also = 32 bei Charakteristik ≠ 2. Kein Status; Literaturwache steht aus.
+- Verbrauch: eine Claude-Code-Sitzung außerhalb der Stufe, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
