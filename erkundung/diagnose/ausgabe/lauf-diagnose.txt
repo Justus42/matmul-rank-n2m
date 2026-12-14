@@ -1,0 +1,12 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+GF(2^20) gebaut, Modulus x^20 + [1, 0, 1, 1, 0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1] (niedrigste Koeffizienten zuerst)
+GF(3^13) gebaut, Modulus x^13 + [1, 2, 2, 0, 2, 2, 0, 1, 2, 2, 0, 2, 2] (niedrigste Koeffizienten zuerst)
+binaryTerms16  GF(2) m=16 r= 79  min lambda Zweier 15 (15/16)  Dreier  7 (7/16)  Vierer  4 (1/4)  Abweichungen 0  0.1s
+terms17        GF(2) m=17 r= 84  min lambda Zweier 15 (15/17)  Dreier  8 (8/17)  Vierer  4 (4/17)  Abweichungen 0  0.1s
+binaryTerms18  GF(2) m=18 r= 89  min lambda Zweier 16 (8/9)  Dreier  9 (1/2)  Vierer  5 (5/18)  Abweichungen 0  0.1s
+gf3_25         GF(3) m=25 r=123  min lambda Zweier 25 (1)  Dreier 18 (18/25)  Vierer 15 (3/5)  Abweichungen 0  8.4s
+q13 mod 3      GF(3) m=13 r= 64  min lambda Zweier 13 (1)  Dreier  8 (8/13)  Vierer  6 (6/13)  Abweichungen 0  2.0s
+q14 mod 3      GF(3) m=14 r= 69  min lambda Zweier 14 (1)  Dreier 12 (6/7)  Vierer  9 (9/14)  Abweichungen 0  1.7s
+q15 mod 3      GF(3) m=15 r= 74  min lambda Zweier 15 (1)  Dreier 10 (2/3)  Vierer  8 (8/15)  Abweichungen 0  1.9s
+q16 mod 3      GF(3) m=16 r= 79  min lambda Zweier 16 (1)  Dreier 10 (5/8)  Vierer  8 (1/2)  Abweichungen 0  2.1s
+Gesamt 32.0s

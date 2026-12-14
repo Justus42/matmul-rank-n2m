@@ -1,0 +1,6 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+GF(2)[z]: Addition, Subtraktion, Multiplikation, exakte Division: 3000 Proben OK
+GF(3)[z]: Addition, Subtraktion, Multiplikation, exakte Division: 3000 Proben OK
+GF(2): rank_bareiss gegen Rang an Zufallsstelle in GF(2^16): 200 Proben gleich
+GF(3): rank_bareiss gegen Rang an Zufallsstelle in GF(3^11): 200 Proben gleich
+Selbsttest OK

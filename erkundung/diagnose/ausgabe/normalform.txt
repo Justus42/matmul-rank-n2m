@@ -1,0 +1,186 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Verfahren binaryTerms16 über GF(2), m = 16, r = 79, M = r - 4m = 15
+  Rang von W (3m x r über GF(2)): 48 (3m = 48)
+  exakt über K(z), x0 = (1, z^2, z^4)  Träger 79/79, rank f0 = 16, l = 15, h = 11, d = 5, Delta = 7  (rank[f_e1 f_e2 f_e3] = 31, rank G = 43)  0.2s
+  exakt über K(z), x0 = (z^4, 1, z^2)  Träger 79/79, rank f0 = 16, l = 15, h = 11, d = 5, Delta = 7  (rank[f_e1 f_e2 f_e3] = 31, rank G = 43)  0.2s
+  exakt über K(z), x0 = (z^2, z^4, 1)  Träger 79/79, rank f0 = 16, l = 15, h = 11, d = 5, Delta = 7  (rank[f_e1 f_e2 f_e3] = 31, rank G = 43)  0.2s
+  exakt über K(z), x0 = (1, z^3, z^7)  Träger 79/79, rank f0 = 16, l = 15, h = 11, d = 5, Delta = 7  (rank[f_e1 f_e2 f_e3] = 31, rank G = 43)  0.3s
+  Zufallsstelle 1 in GF(2^20) (z und x0 zufällig): Träger 79/79, rank f0 = 16, l = 15, h = 11, d = 5, Delta = 7, rho (Schätzung, zufälliges x) = 11
+  Zufallsstelle 2 in GF(2^20) (z und x0 zufällig): Träger 79/79, rank f0 = 16, l = 15, h = 11, d = 5, Delta = 7, rho (Schätzung, zufälliges x) = 11
+  Zufallsstelle 3 in GF(2^20) (z und x0 zufällig): Träger 79/79, rank f0 = 16, l = 15, h = 11, d = 5, Delta = 7, rho (Schätzung, zufälliges x) = 11
+  Ungleichungen bei x0 = (1, z^2, z^4): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {010,100}; {010,111}; {100,111}; {101,111}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 9 bei {010,101,111}; Mengen mit negativem Schlupf: 0 von 35
+  Ungleichungen bei x0 = (z^4, 1, z^2): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {010,100}; {010,111}; {100,111}; {101,111}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 9 bei {010,101,111}; Mengen mit negativem Schlupf: 0 von 35
+  Ungleichungen bei x0 = (z^2, z^4, 1): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {010,100}; {010,111}; {100,111}; {101,111}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 9 bei {010,101,111}; Mengen mit negativem Schlupf: 0 von 35
+  Ungleichungen bei x0 = (1, z^3, z^7): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {010,100}; {010,111}; {100,111}; {101,111}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 9 bei {010,101,111}; Mengen mit negativem Schlupf: 0 von 35
+  Laufzeit 0.9s
+
+Verfahren terms17 über GF(2), m = 17, r = 84, M = r - 4m = 16
+  Rang von W (3m x r über GF(2)): 51 (3m = 51)
+  exakt über K(z), x0 = (1, z^2, z^4)  Träger 84/84, rank f0 = 17, l = 16, h = 12, d = 5, Delta = 8  (rank[f_e1 f_e2 f_e3] = 33, rank G = 46)  0.2s
+  exakt über K(z), x0 = (z^4, 1, z^2)  Träger 84/84, rank f0 = 17, l = 16, h = 12, d = 5, Delta = 8  (rank[f_e1 f_e2 f_e3] = 33, rank G = 46)  0.2s
+  exakt über K(z), x0 = (z^2, z^4, 1)  Träger 84/84, rank f0 = 17, l = 16, h = 12, d = 5, Delta = 8  (rank[f_e1 f_e2 f_e3] = 33, rank G = 46)  0.2s
+  exakt über K(z), x0 = (1, z^3, z^7)  Träger 84/84, rank f0 = 17, l = 16, h = 12, d = 5, Delta = 8  (rank[f_e1 f_e2 f_e3] = 33, rank G = 46)  0.3s
+  Zufallsstelle 1 in GF(2^20) (z und x0 zufällig): Träger 84/84, rank f0 = 17, l = 16, h = 12, d = 5, Delta = 8, rho (Schätzung, zufälliges x) = 12
+  Zufallsstelle 2 in GF(2^20) (z und x0 zufällig): Träger 84/84, rank f0 = 17, l = 16, h = 12, d = 5, Delta = 8, rho (Schätzung, zufälliges x) = 12
+  Zufallsstelle 3 in GF(2^20) (z und x0 zufällig): Träger 84/84, rank f0 = 17, l = 16, h = 12, d = 5, Delta = 8, rho (Schätzung, zufälliges x) = 12
+  Ungleichungen bei x0 = (1, z^2, z^4): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {011,101}; {011,111}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {010,101,111}; {011,100,111}; {011,101,110}; Mengen mit negativem Schlupf: 0 von 35
+  Ungleichungen bei x0 = (z^4, 1, z^2): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {011,101}; {011,111}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {010,101,111}; {011,100,111}; {011,101,110}; Mengen mit negativem Schlupf: 0 von 35
+  Ungleichungen bei x0 = (z^2, z^4, 1): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {011,101}; {011,111}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {010,101,111}; {011,100,111}; {011,101,110}; Mengen mit negativem Schlupf: 0 von 35
+  Ungleichungen bei x0 = (1, z^3, z^7): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {011,101}; {011,111}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {010,101,111}; {011,100,111}; {011,101,110}; Mengen mit negativem Schlupf: 0 von 35
+  Laufzeit 1.0s
+
+Verfahren binaryTerms18 über GF(2), m = 18, r = 89, M = r - 4m = 17
+  Rang von W (3m x r über GF(2)): 54 (3m = 54)
+  exakt über K(z), x0 = (1, z^2, z^4)  Träger 89/89, rank f0 = 18, l = 17, h = 13, d = 5, Delta = 9  (rank[f_e1 f_e2 f_e3] = 35, rank G = 49)  0.2s
+  exakt über K(z), x0 = (z^4, 1, z^2)  Träger 89/89, rank f0 = 18, l = 17, h = 13, d = 5, Delta = 9  (rank[f_e1 f_e2 f_e3] = 35, rank G = 49)  0.2s
+  exakt über K(z), x0 = (z^2, z^4, 1)  Träger 89/89, rank f0 = 18, l = 17, h = 13, d = 5, Delta = 9  (rank[f_e1 f_e2 f_e3] = 35, rank G = 49)  0.2s
+  exakt über K(z), x0 = (1, z^3, z^7)  Träger 89/89, rank f0 = 18, l = 17, h = 13, d = 5, Delta = 9  (rank[f_e1 f_e2 f_e3] = 35, rank G = 49)  0.2s
+  Zufallsstelle 1 in GF(2^20) (z und x0 zufällig): Träger 89/89, rank f0 = 18, l = 17, h = 13, d = 5, Delta = 9, rho (Schätzung, zufälliges x) = 13
+  Zufallsstelle 2 in GF(2^20) (z und x0 zufällig): Träger 89/89, rank f0 = 18, l = 17, h = 13, d = 5, Delta = 9, rho (Schätzung, zufälliges x) = 13
+  Zufallsstelle 3 in GF(2^20) (z und x0 zufällig): Träger 89/89, rank f0 = 18, l = 17, h = 13, d = 5, Delta = 9, rho (Schätzung, zufälliges x) = 13
+  Ungleichungen bei x0 = (1, z^2, z^4): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {011,101}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {010,101,111}; {011,100,111}; {011,101,110}; Mengen mit negativem Schlupf: 0 von 35
+  Ungleichungen bei x0 = (z^4, 1, z^2): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {011,101}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {010,101,111}; {011,100,111}; {011,101,110}; Mengen mit negativem Schlupf: 0 von 35
+  Ungleichungen bei x0 = (z^2, z^4, 1): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {011,101}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {010,101,111}; {011,100,111}; {011,101,110}; Mengen mit negativem Schlupf: 0 von 35
+  Ungleichungen bei x0 = (1, z^3, z^7): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {011,101}; Mengen mit negativem Schlupf: 0 von 21
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {010,101,111}; {011,100,111}; {011,101,110}; Mengen mit negativem Schlupf: 0 von 35
+  Laufzeit 0.9s
+
+Verfahren gf3_25 über GF(3), m = 25, r = 123, M = r - 4m = 23
+  Rang von W (3m x r über GF(3)): 75 (3m = 75)
+  exakt über K(z), x0 = (1, z^2, z^4)  Träger 123/123, rank f0 = 25, l = 23, h = 19, d = 6, Delta = 15  (rank[f_e1 f_e2 f_e3] = 48, rank G = 69)  5.1s
+  exakt über K(z), x0 = (z^4, 1, z^2)  Träger 123/123, rank f0 = 25, l = 23, h = 19, d = 6, Delta = 15  (rank[f_e1 f_e2 f_e3] = 48, rank G = 69)  6.5s
+  exakt über K(z), x0 = (z^2, z^4, 1)  Träger 123/123, rank f0 = 25, l = 23, h = 19, d = 6, Delta = 15  (rank[f_e1 f_e2 f_e3] = 48, rank G = 69)  8.1s
+  exakt über K(z), x0 = (1, z^3, z^7)  Träger 123/123, rank f0 = 25, l = 23, h = 19, d = 6, Delta = 15  (rank[f_e1 f_e2 f_e3] = 48, rank G = 69)  5.0s
+  Zufallsstelle 1 in GF(3^13) (z und x0 zufällig): Träger 123/123, rank f0 = 25, l = 23, h = 19, d = 6, Delta = 15, rho (Schätzung, zufälliges x) = 19
+  Zufallsstelle 2 in GF(3^13) (z und x0 zufällig): Träger 123/123, rank f0 = 25, l = 23, h = 19, d = 6, Delta = 15, rho (Schätzung, zufälliges x) = 19
+  Zufallsstelle 3 in GF(3^13) (z und x0 zufällig): Träger 123/123, rank f0 = 25, l = 23, h = 19, d = 6, Delta = 15, rho (Schätzung, zufälliges x) = 19
+  Ungleichungen bei x0 = (1, z^2, z^4): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 19 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 27 bei {011,111,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^4, 1, z^2): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 19 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 27 bei {011,111,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^2, z^4, 1): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 19 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 27 bei {011,111,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (1, z^3, z^7): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 19 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 27 bei {011,111,121}; Mengen mit negativem Schlupf: 0 von 286
+  Laufzeit 28.4s
+
+Verfahren q13 mod 3 über GF(3), m = 13, r = 64, M = r - 4m = 12
+  Rang von W (3m x r über GF(3)): 39 (3m = 39)
+  exakt über K(z), x0 = (1, z^2, z^4)  Träger 64/64, rank f0 = 13, l = 12, h = 10, d = 3, Delta = 8  (rank[f_e1 f_e2 f_e3] = 25, rank G = 36)  0.9s
+  exakt über K(z), x0 = (z^4, 1, z^2)  Träger 64/64, rank f0 = 13, l = 12, h = 10, d = 3, Delta = 8  (rank[f_e1 f_e2 f_e3] = 25, rank G = 36)  0.6s
+  exakt über K(z), x0 = (z^2, z^4, 1)  Träger 64/64, rank f0 = 13, l = 12, h = 10, d = 3, Delta = 8  (rank[f_e1 f_e2 f_e3] = 25, rank G = 36)  0.8s
+  exakt über K(z), x0 = (1, z^3, z^7)  Träger 64/64, rank f0 = 13, l = 12, h = 10, d = 3, Delta = 8  (rank[f_e1 f_e2 f_e3] = 25, rank G = 36)  0.9s
+  Zufallsstelle 1 in GF(3^13) (z und x0 zufällig): Träger 64/64, rank f0 = 13, l = 12, h = 10, d = 3, Delta = 8, rho (Schätzung, zufälliges x) = 10
+  Zufallsstelle 2 in GF(3^13) (z und x0 zufällig): Träger 64/64, rank f0 = 13, l = 12, h = 10, d = 3, Delta = 8, rho (Schätzung, zufälliges x) = 10
+  Zufallsstelle 3 in GF(3^13) (z und x0 zufällig): Träger 64/64, rank f0 = 13, l = 12, h = 10, d = 3, Delta = 8, rho (Schätzung, zufälliges x) = 10
+  Ungleichungen bei x0 = (1, z^2, z^4): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^4, 1, z^2): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^2, z^4, 1): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (1, z^3, z^7): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 10 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Laufzeit 3.8s
+
+Verfahren q14 mod 3 über GF(3), m = 14, r = 69, M = r - 4m = 13
+  Rang von W (3m x r über GF(3)): 42 (3m = 42)
+  exakt über K(z), x0 = (1, z^2, z^4)  Träger 69/69, rank f0 = 14, l = 13, h = 11, d = 3, Delta = 9  (rank[f_e1 f_e2 f_e3] = 27, rank G = 39)  0.7s
+  exakt über K(z), x0 = (z^4, 1, z^2)  Träger 69/69, rank f0 = 14, l = 13, h = 11, d = 3, Delta = 9  (rank[f_e1 f_e2 f_e3] = 27, rank G = 39)  0.7s
+  exakt über K(z), x0 = (z^2, z^4, 1)  Träger 69/69, rank f0 = 14, l = 13, h = 11, d = 3, Delta = 9  (rank[f_e1 f_e2 f_e3] = 27, rank G = 39)  0.5s
+  exakt über K(z), x0 = (1, z^3, z^7)  Träger 69/69, rank f0 = 14, l = 13, h = 11, d = 3, Delta = 9  (rank[f_e1 f_e2 f_e3] = 27, rank G = 39)  0.8s
+  Zufallsstelle 1 in GF(3^13) (z und x0 zufällig): Träger 69/69, rank f0 = 14, l = 13, h = 11, d = 3, Delta = 9, rho (Schätzung, zufälliges x) = 11
+  Zufallsstelle 2 in GF(3^13) (z und x0 zufällig): Träger 69/69, rank f0 = 14, l = 13, h = 11, d = 3, Delta = 9, rho (Schätzung, zufälliges x) = 11
+  Zufallsstelle 3 in GF(3^13) (z und x0 zufällig): Träger 69/69, rank f0 = 14, l = 13, h = 11, d = 3, Delta = 9, rho (Schätzung, zufälliges x) = 11
+  Ungleichungen bei x0 = (1, z^2, z^4): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 18 bei {011,101,120}; {012,100,121}; {012,102,120}; {101,110,120}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^4, 1, z^2): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 18 bei {011,101,120}; {012,100,121}; {012,102,120}; {101,110,120}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^2, z^4, 1): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 18 bei {011,101,120}; {012,100,121}; {012,102,120}; {101,110,120}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (1, z^3, z^7): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 11 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 18 bei {011,101,120}; {012,100,121}; {012,102,120}; {101,110,120}; Mengen mit negativem Schlupf: 0 von 286
+  Laufzeit 3.3s
+
+Verfahren q15 mod 3 über GF(3), m = 15, r = 74, M = r - 4m = 14
+  Rang von W (3m x r über GF(3)): 45 (3m = 45)
+  exakt über K(z), x0 = (1, z^2, z^4)  Träger 74/74, rank f0 = 15, l = 14, h = 12, d = 3, Delta = 10  (rank[f_e1 f_e2 f_e3] = 29, rank G = 42)  0.7s
+  exakt über K(z), x0 = (z^4, 1, z^2)  Träger 74/74, rank f0 = 15, l = 14, h = 12, d = 3, Delta = 10  (rank[f_e1 f_e2 f_e3] = 29, rank G = 42)  0.5s
+  exakt über K(z), x0 = (z^2, z^4, 1)  Träger 74/74, rank f0 = 15, l = 14, h = 12, d = 3, Delta = 10  (rank[f_e1 f_e2 f_e3] = 29, rank G = 42)  0.6s
+  exakt über K(z), x0 = (1, z^3, z^7)  Träger 74/74, rank f0 = 15, l = 14, h = 12, d = 3, Delta = 10  (rank[f_e1 f_e2 f_e3] = 29, rank G = 42)  0.8s
+  Zufallsstelle 1 in GF(3^13) (z und x0 zufällig): Träger 74/74, rank f0 = 15, l = 14, h = 12, d = 3, Delta = 10, rho (Schätzung, zufälliges x) = 12
+  Zufallsstelle 2 in GF(3^13) (z und x0 zufällig): Träger 74/74, rank f0 = 15, l = 14, h = 12, d = 3, Delta = 10, rho (Schätzung, zufälliges x) = 12
+  Zufallsstelle 3 in GF(3^13) (z und x0 zufällig): Träger 74/74, rank f0 = 15, l = 14, h = 12, d = 3, Delta = 10, rho (Schätzung, zufälliges x) = 12
+  Ungleichungen bei x0 = (1, z^2, z^4): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 12 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 17 bei {011,101,120}; {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^4, 1, z^2): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 12 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 17 bei {011,101,120}; {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^2, z^4, 1): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 12 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 17 bei {011,101,120}; {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (1, z^3, z^7): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 12 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 17 bei {011,101,120}; {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Laufzeit 3.3s
+
+Verfahren q16 mod 3 über GF(3), m = 16, r = 79, M = r - 4m = 15
+  Rang von W (3m x r über GF(3)): 48 (3m = 48)
+  exakt über K(z), x0 = (1, z^2, z^4)  Träger 79/79, rank f0 = 16, l = 15, h = 13, d = 3, Delta = 11  (rank[f_e1 f_e2 f_e3] = 31, rank G = 45)  0.7s
+  exakt über K(z), x0 = (z^4, 1, z^2)  Träger 79/79, rank f0 = 16, l = 15, h = 13, d = 3, Delta = 11  (rank[f_e1 f_e2 f_e3] = 31, rank G = 45)  0.6s
+  exakt über K(z), x0 = (z^2, z^4, 1)  Träger 79/79, rank f0 = 16, l = 15, h = 13, d = 3, Delta = 11  (rank[f_e1 f_e2 f_e3] = 31, rank G = 45)  0.6s
+  exakt über K(z), x0 = (1, z^3, z^7)  Träger 79/79, rank f0 = 16, l = 15, h = 13, d = 3, Delta = 11  (rank[f_e1 f_e2 f_e3] = 31, rank G = 45)  0.8s
+  Zufallsstelle 1 in GF(3^13) (z und x0 zufällig): Träger 79/79, rank f0 = 16, l = 15, h = 13, d = 3, Delta = 11, rho (Schätzung, zufälliges x) = 13
+  Zufallsstelle 2 in GF(3^13) (z und x0 zufällig): Träger 79/79, rank f0 = 16, l = 15, h = 13, d = 3, Delta = 11, rho (Schätzung, zufälliges x) = 13
+  Zufallsstelle 3 in GF(3^13) (z und x0 zufällig): Träger 79/79, rank f0 = 16, l = 15, h = 13, d = 3, Delta = 11, rho (Schätzung, zufälliges x) = 13
+  Ungleichungen bei x0 = (1, z^2, z^4): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 18 bei {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^4, 1, z^2): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 18 bei {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (z^2, z^4, 1): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 18 bei {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Ungleichungen bei x0 = (1, z^3, z^7): l <= M: ja, h <= m: ja, (1) 2m + h <= l + 2M: ja, (1) 2e >= h - l: ja, Delta >= 0: ja, (4) d <= (q^3+1) Delta: ja, (6) d <= (q^2+q-1) Delta: ja
+    (9) mit k = 2: Schlupf (k-2)Delta + lambda_U - d, min 13 bei {001,010}; {001,011}; {001,012}; {001,100}; {001,101}; {001,102} ...; Mengen mit negativem Schlupf: 0 von 78
+    (9) mit k = 3: Schlupf (k-2)Delta + lambda_U - d, min 18 bei {012,100,121}; Mengen mit negativem Schlupf: 0 von 286
+  Laufzeit 3.4s
+

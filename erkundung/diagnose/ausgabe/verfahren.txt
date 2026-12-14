@@ -1,0 +1,10 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Reduktion der Z[1/2]-Bausteine modulo 3 und Prüfung mit pruefe.check_json_data
+3x2x13-r64-gf3mod3-q13.json        <3,2,13> Ring GF(3)   Summanden  64 (Rang-Feld  64)  Brent-Gleichungen   6084, verletzt 0, Einträge außerhalb des Rings 0  -> OK  Summanden mit einem Faktor 0 mod 3: 0
+3x2x14-r69-gf3mod3-q14.json        <3,2,14> Ring GF(3)   Summanden  69 (Rang-Feld  69)  Brent-Gleichungen   7056, verletzt 0, Einträge außerhalb des Rings 0  -> OK  Summanden mit einem Faktor 0 mod 3: 0
+3x2x15-r74-gf3mod3-q15.json        <3,2,15> Ring GF(3)   Summanden  74 (Rang-Feld  74)  Brent-Gleichungen   8100, verletzt 0, Einträge außerhalb des Rings 0  -> OK  Summanden mit einem Faktor 0 mod 3: 0
+3x2x16-r79-gf3mod3-q16.json        <3,2,16> Ring GF(3)   Summanden  79 (Rang-Feld  79)  Brent-Gleichungen   9216, verletzt 0, Einträge außerhalb des Rings 0  -> OK  Summanden mit einem Faktor 0 mod 3: 0
+3x2x16-r79-gf2-binaryTerms16.json  <3,2,16> Ring GF(2)   Summanden  79 (Rang-Feld  79)  Brent-Gleichungen   9216, verletzt 0, Einträge außerhalb des Rings 0  -> OK
+3x2x17-r84-gf2-terms17.json        <3,2,17> Ring GF(2)   Summanden  84 (Rang-Feld  84)  Brent-Gleichungen  10404, verletzt 0, Einträge außerhalb des Rings 0  -> OK
+3x2x18-r89-gf2-binaryTerms18.json  <3,2,18> Ring GF(2)   Summanden  89 (Rang-Feld  89)  Brent-Gleichungen  11664, verletzt 0, Einträge außerhalb des Rings 0  -> OK
+3x2x25-r123-gf3-gf3_25.json        <3,2,25> Ring GF(3)   Summanden 123 (Rang-Feld 123)  Brent-Gleichungen  22500, verletzt 0, Einträge außerhalb des Rings 0  -> OK
