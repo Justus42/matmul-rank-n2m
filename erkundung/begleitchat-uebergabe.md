@@ -119,6 +119,13 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - Export unabhängig nachgerechnet (eigener Prüfer in Leaps-Konvention, GF(2)/GF(3) modulo p); Lille-Einzelseiten zeigen 65 für m = 13 und 80 für m = 16. Damit ist die Vorarbeit für Leaps und Lille technisch fertig; Meldung erst nach der Palomar-ID und nur durch Justus.
 - Offen: ChatGPT-Auftrag Spektralschranke (Ergebnis steht aus); danach Forschung: Flip-Graph-Suche für ⟨3,2,m⟩ (Vorschlag 3).
 
+### Nachtrag 14.12.2026, 14:25 Uhr
+
+- #1147 gemergt. Letzter LOG-Teil: der 502. Der nächste ist der **503.**
+- **Literaturwache Spektralschranke (ChatGPT):** In neun Quellen keine Steigung > n+2 für ⟨n,2,m⟩ über 𝔽_q. Nächster Verwandter: Shpilka (2003), quadratischer Fall über 𝔽_p mit Zusatz 3/(2(p³−1)), also derselbe q³-Maßstab. Ja'Ja'–Takche (1985): 105m/23 über 𝔽₂ für ⟨3,2,m⟩ (schwächer als 165/34); Original nicht eingesehen.
+- **Zangenangriff (Justus):** exakte Werte suchen, um auf allgemeine Sätze zu kommen, und große Schranken nutzen, um exakten Werten näher zu kommen. Arbeitshypothese: Körpergröße ist eine Ressource (Zahl verfügbarer Verhältnisse); passt zu 79/16 gegen 54/11 und zu Pappus über 𝔽₂. Laufend: Flip-Graph (GF(2) und GF(3) gleich gewichtet), ChatGPT „Spektralprinzip bei n = 3“, Opus-Gegenlesung der Spektralschranke.
+- **Perspektivisch:** offener Fable-Auftrag zur Musteranalyse, erst wenn diese drei Ergebnisse vorliegen; vorher ein Dossier als Eingabe.
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.

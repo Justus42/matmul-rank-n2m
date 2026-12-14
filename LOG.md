@@ -7234,3 +7234,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 14:15 Uhr).
 - Verbrauch: eine Claude-Code-Sitzung, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiter Teil: Literaturwache zur Spektralschranke
+
+- Abgelegt: `erkundung/literatur/chatgpt-wache-spektralschranke.md` (ChatGPT, Abo). Befund: in neun Quellen keine Steigung über n+2 für ⟨n,2,m⟩ über endlichen Körpern; Shpilka (2003) hat für den quadratischen Fall denselben q³-Maßstab. Negativer Recherchebefund, kein Neuheitsnachweis; Ja'Ja'–Takche (1985) nur sekundär.
+- Arbeitsweise (Justus): Zangenangriff aus exakten Werten und großen Schranken; Musteranalyse durch Fable später, mit Dossier.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 14:25 Uhr).
+- Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
