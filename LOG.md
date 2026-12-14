@@ -7106,3 +7106,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Gemeinsame Schritte mit der Dreierkette stimmen überein; der Bereich ist darin enthalten. Rückfallebene, falls die Dreierkette nicht trägt.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebenundachtzigster Teil: Katalogabgleich der Rechteckschranke
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; Auftrag aus dem Begleitchat): `erkundung/n2n/chatgpt-katalogabgleich-2026-12-14.md`. Alle 78 Formate ⟨2,n,m⟩ mit 5 ≤ n ≤ m ≤ 16 gegen die besten gefundenen Obergrenzen (Lille-Katalog, Hopcroft–Kerr, AlphaEvolve, Kauers–Moosbauer, Kauers–Wood, Perminov).
+- Ergebnis: kein Gegenzeuge; jede Obergrenze liegt über (n+2)m + n − 2, kleinster Abstand +2 bei ⟨2,5,5⟩ (40) und ⟨2,5,6⟩ (47). Das widerlegt nichts und beweist nichts.
+- Begleitchat: Stichproben der Tabelle nachgerechnet (B-Werte, Hopcroft–Kerr bei ⟨2,5,9⟩, Zusammensetzungen bei ⟨2,6,10⟩ und ⟨2,6,15⟩).
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
