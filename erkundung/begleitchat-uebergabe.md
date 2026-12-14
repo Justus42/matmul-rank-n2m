@@ -57,7 +57,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (14.12.2026, 16 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **511.** Der nächste ist der **512.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **512.** Der nächste ist der **513.**
 
 ### Entscheidungen von Justus (14.12.)
 
@@ -84,3 +84,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **14.12., 16 Uhr:** #1159 (Rechteck in Lean) und #1160 gemergt. Aussagen-Abgleich ChatGPT (`erkundung/n2n/chatgpt-aussagenabgleich-rechteck.md`): Definitionsblock zeichengleich, vier Satzköpfe zeichengleich, Aussage nicht leer, genau Yang + 1 für m ≥ n ≥ 5. Formulierung nach außen: „Yangs Satz 2 plus eins für alle m ≥ n ≥ 5“, nicht „in seinem ganzen Bereich“ (n = 4 fehlt). Nächstes: Protokollentwurf Stufe 17.
 - **14.12., 17 Uhr:** #1161 gemergt. Protokollentwurf Stufe 17 abgelegt (`erkundung/stufe17-protokollentwurf.md`, LOG 510. Teil). Offen bei Justus: Satzname A, Übernahme von `RectStatements.lean`, schlankes Red-Team, Reihenfolge der Einreichungen. Nächster LOG-Teil: der 511.
 - **14.12., 17:30 Uhr:** Dossier und ChatGPT-Auftrag zu Yang + 1 bei n = 4 abgelegt (LOG 511. Teil). Nächster LOG-Teil: der 512.
+- **14.12., 18 Uhr:** #1162 und #1163 gemergt. ChatGPT zu n = 4 abgelegt: Zweikernbarriere (I1, P7) nachgerechnet, Gegenlesung durch Neon beauftragbar. Flip-Graph (#1164) ohne Treffer, Lesenotiz abgelegt. Nächstes: Dossier und Fable-Auftrag zur Musteranalyse; Folgefrage n = 4: Verallgemeinerung von (I1) auf s-dimensionale Kerne oder Zweig δ ≥ 1. Nächster LOG-Teil: der 513.

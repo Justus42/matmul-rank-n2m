@@ -197,7 +197,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
   - Quadrat, R ≥ n² + 3n − 2 für n ≥ 5: **Lean in der Erkundung** (`n2n/lean/paket-quadrat/`, Hauptsatz `square_rank_ge`, nur Standardaxiome, Aussagen-Abgleich nur lokal). Prosa von ChatGPT, **gegengelesen durch Opus** (PR #1116, #1117).
   - Rechteck, m > n ≥ 5: **gegengelesen durch Opus** (PR #1126), dazu zwei unabhängige ChatGPT-Läufe; Fassung über die Zählung als Rückfall für einen kleineren Bereich.
   - Katalogabgleich (78 Formate bis 16): kein Gegenzeuge (**gerechnet** in Stichproben).
-  - Fall n = 4: R(⟨4,2,4⟩) = 26 **geprüft (B-034)**; die Kette greift dort nicht (Lesenotiz `n2n/begleitchat-lesenotiz-allgemein.md`).
+  - Fall n = 4: R(⟨4,2,4⟩) = 26 **geprüft (B-034)**; die Kette greift dort nicht (Lesenotiz `n2n/begleitchat-lesenotiz-allgemein.md`). Für ⟨4,2,m⟩ allgemein: Dossier `n2n/dossier-n4-yang-plus-eins.md`; Zweikernbarriere (I1, P7, K5) schließt bei Länge 6m + 1 die Profile δ = 0, ρ ≤ 4 für m ≥ 6 aus (`n2n/chatgpt-n4-abstieg.md`, **nur Prosa**, vom Begleitchat nachgerechnet); Abstieg um sechs Produkte offen; Rest fast ganz bei δ ≥ 1.
 - **Maßgebliche Dateien:**
   - `erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md`
   - `erkundung/n2n/lean/paket-quadrat/`
@@ -275,7 +275,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
 - **Bester Stand:**
   - Flip-Graph über GF(2) (Claude Code): kein Treffer, auch nicht in der Kalibrierung von 80 auf 79 bei m = 16 (**gerechnet**).
   - SAT über F₂ bei ℓ = 14 (Antigravity): kein Block in 𝔐 (**gerechnet**, nicht nachgerechnet laut Übergabe).
-  - Flip-Graph-Suche über GF(3) ab den eigenen Verfahren bei m = 25 bis 30: im Chat an Claude Code übergeben, laut Übergabe (15:20 Uhr) noch nicht gestartet; ein Ordner `erkundung/flipgraph/` existiert nicht.
+  - Flip-Graph-Suche über GF(3) und GF(2) ab den eigenen Verfahren bei m = 25, 26, 27, 28 und 30 (Claude Code, PR #1164, `erkundung/flipgraph/`): kein Treffer in acht Kernstunden (**gerechnet**); m = 29 nicht gelaufen. Die Ziele bei m = 25 bis 27 liegen genau auf der Untergrenze aus B-043 (`begleitchat-lesenotiz-flipgraph-gf3.md`).
   - Träger-Rang-Diagnose (Claude Code, PR #1153): λ_U/m bei Dreiermengen 0,44 bis 0,50 über GF(2), 0,62 bis 0,86 über GF(3) (**gerechnet**).
 - **Maßgebliche Dateien:**
   - `erkundung/steigung-fuenf/pappus/claudecode-f2-flipgraph.md`
@@ -283,7 +283,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
   - `erkundung/diagnose/bericht.md`
   - `erkundung/steigung-fuenf/pappus/antigravity-fano-sat-f2-l14.md`
   - `erkundung/n2n/begleitchat-lesenotiz-diagnose-und-produkt.md`
-- **Offen:** Flip-Graph über GF(3); symmetrische Flip-Graphen mit bahnweisen Reduktionen (Bericht F₂, Abschnitt „offen“); danach Dossier und Fable-Auftrag zur Musteranalyse (Übergabe, 14:25 Uhr).
+- **Offen:** m = 29 und die weiteren GF(3)-Startpunkte für m = 28 und 30; symmetrische Flip-Graphen mit bahnweisen Reduktionen (Bericht F₂, Abschnitt „offen“); danach Dossier und Fable-Auftrag zur Musteranalyse (Übergabe, 14:25 Uhr).
 - **Sackgassen:** Flip-Graph- und SAT-Suchen der Stufen 2 und 4 zu ⟨4,2,4⟩ und ⟨3,2,7⟩ fanden nur die bekannten Längen (`versuche/s2-blind-r*`, `versuche/s2-spurB-r*`, `versuche/s4-*`). `STATUS.md`, Abschnitt „Sperren“: „Spur B ist aufgegeben … Keine allgemeine SAT- oder Flip-Graph-Suche mehr“.
 
 ## 11. Literaturwachen
