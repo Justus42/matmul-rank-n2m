@@ -7114,3 +7114,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Begleitchat: Stichproben der Tabelle nachgerechnet (B-Werte, Hopcroft–Kerr bei ⟨2,5,9⟩, Zusammensetzungen bei ⟨2,6,10⟩ und ⟨2,6,15⟩).
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtundachtzigster Teil: Opus-Gegenlesung der Dreierkette gelesen
+
+- Gelesen: Bericht in PR #1126 (`erkundung/n2n/claude/nachtrag-rechteck-dreierkette.md`, Claude Code, Opus, high). Gegenlesung von `chatgpt-rechteck-dreierkette.md` ohne Fehler oder Lücke; alle neuen Schritte (Verkürzung, (11), (12), Kettenlemma, (R) mit injektivem E und Nullgewichten, Schluss (14) in Charakteristik 2) tragen. Rechenprobe an Verfahren für ⟨5,2,6⟩ und ⟨5,2,8⟩ über mehreren Körpern; synthetische Tests des Kettenlemmas ohne Fehlschlag.
+- Begleitchat: Damit sind Quadrat und Rechteck je von Opus gegengelesen, die Rechteckschritte zusätzlich durch zwei unabhängige ChatGPT-Läufe gestützt, der Katalogabgleich ohne Gegenzeugen. Yangs Lemma 6 und 10 liegen in Lean vor (`yang_theorem_two`).
+- Als Nächstes: Lean-Paket Quadrat (Etappen 3 und 4), danach Erweiterung auf Rechtecke.
+- Verbrauch: eine Claude-Code-Sitzung außerhalb der Stufe (Nachtrag), keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
