@@ -6,3 +6,6 @@
 # Etappe 1: Gleichheitsschluss und Lemma V
 n2n/lean/paket-quadrat/SquareEquality.lean
 n2n/lean/paket-quadrat/SquareSymm.lean
+
+# Etappe 2: Kern von Satz C für beliebiges n
+n2n/lean/paket-quadrat/SquareKern.lean
