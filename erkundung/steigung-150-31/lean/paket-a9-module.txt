@@ -141,6 +141,11 @@ steigung-150-31/lean/paket-a9-m/RigidQuadricM.lean
 steigung-150-31/lean/paket-a9-n/TorusCoreN.lean
 steigung-150-31/lean/paket-a9-n/TorusBoundN.lean
 
+# Paket O
+steigung-150-31/lean/paket-5/SmallRanks.lean
+steigung-150-31/lean/paket-7/SmallRanksNine.lean
+steigung-150-31/lean/paket-a9-o/RankNineAllO.lean
+
 # Kernsatz für Pappus-Blöcke: Ergänzung
 steigung-150-31/lean/paket-kernsatz/KernsatzAlgebra.lean
 
