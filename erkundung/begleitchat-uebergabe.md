@@ -137,6 +137,12 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - **Spektralprinzip n = 3 (ChatGPT):** über 𝔽₂ nur 135/28 (< 165/34), keine Körpertrennung. Quantitativ: eine Rückkehrbedingung d ≤ AΔ trennt erst bei A < 1/2. Messbarer Test (9) mit Restträgerrang λ_U. Nachgerechnet, ungegengelesen.
 - Nächster Schritt: Diagnose nach §4 an vorhandenen Verfahren (Claude Code), dann zusammen mit dem Flip-Graph-Ergebnis Dossier und Fable-Auftrag.
 
+### Nachtrag 14.12.2026, 14:35 Uhr
+
+- Letzter LOG-Teil: der 504. Der nächste ist der **505.**
+- **Opus-Gegenlesung der Spektralschranke** (Claude Code, PR #1150, `erkundung/n2n/claude/opus-gegenlesung-spektralschranke.md`): alle vier Punkte tragen ohne Reparatur, mit Skripten (Zählung q³+1 für q = 2, 3, 4, 5, 7, Spektrallemma scharf, n = 4-Kette am Spielzeugmodell, Elimination für die benutzten Ungleichungen optimal). Einschränkung: Fall κ > 0 nur über κ ≤ 2δ abgedeckt. Damit für n ≥ 4: ChatGPT als Autor, Opus als Gegenleser; weiter ungeprüft im Sinn von Abschnitt 5.
+- Offenlegung des Gegenlesers (Regel 12): Reichweite-Datei vom Zweig gelesen, Erwähnung von B-043 und Dateinamen von Lesenotizen gesehen, nicht geöffnet.
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.
