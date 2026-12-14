@@ -7382,3 +7382,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte: Strang 5 nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine Antigravity-Anfrage (Abo); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachtzehnter Teil: δ = 2 ausgeschlossen, Kettenschluss für ⟨4,2,8⟩ und ⟨4,2,9⟩
+
+- Abgelegt: `erkundung/n2n/chatgpt-n4-delta-zwei.md` (ChatGPT, Abo, Lesestand `c7b415b`) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-n4-delta-zwei.md`. ChatGPT bestätigt die Büschelschranke des Begleitchats (δ ≤ 2) und schließt δ = 2 für jedes m aus: Defektbilanz plus gemischter Büschelkoeffizient C₂B₃ + C₃B₂ = 0. Vom Begleitchat nachgerechnet. Damit δ ≤ 1 bei Länge 6m + 1.
+- Kettenschluss des Begleitchats (nicht gegengelesen): Aus (K5), Gleichheitsfall, Fast-Gleichheit und δ ≤ 1 bleibt bei m = 8 und m = 9 kein Profil. Folgerung in Prosa: R_K(⟨4,2,8⟩) ≥ 50 und R_K(⟨4,2,9⟩) ≥ 56 über jedem Körper. Vorbehalte: sechs Prosaschritte, drei davon von Neon gegengelesen, einer beauftragt, zwei offen; keine Literaturwache zu diesen Formaten; keine Zusammenschau.
+- Rest: fünf Zahlenprofile mit dim D = 1 bei m = 6 und 7; ab m = 10 einzelne Profile mit δ = 1.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-antigravity-gegenlesung-delta-zwei.md` (Neon) und `erkundung/n2n/auftrag-chatgpt-kleine-kerne.md` (ChatGPT), noch nicht vergeben.
+- Landkarte: Strang 5 nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
