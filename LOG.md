@@ -7130,3 +7130,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lean-Paket Quadrat: Etappe 4 als PR #1129 (Claude Code), Workflow grün; `square_rank_ge` und Fall n = 5 in `SquareSolution.lean`, Aussagen-Datei `SquareStatements.lean` im Challenge-Format, Abgleich nur lokal. Damit ist der Bauplan abgearbeitet; das Paket ist Erkundung ohne Prüfung nach Abschnitt 5.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; Claude-Code-Sitzungen außerhalb der Stufe für Etappen 1 bis 4.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunzigster Teil: Dreierkette schließt fünf Profile von ⟨4,2,5⟩
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; Auftrag aus dem Begleitchat): `erkundung/chatgpt-425-dreierkette.md`. In der generischen Normalform eines Verfahrens für ⟨4,2,5⟩ kann der gemeinsame Kern nicht Dimension ≥ 2 haben; damit fallen bei Länge 31 die Profile 5-1, 5-2, 5-3, 5-4a und 5-5, auch in Charakteristik 2. Die erzwungene Gleichheit aus der Rechteckdatei wird nicht gebraucht, nur ρ = 3 und δ = 0 aus dem jeweiligen Profil.
+- Begleitchat: Der Beweis ist die Dreierkette mit s = 2 und n = 4 ohne Verkürzung; die Eingangstabelle §2.3 deckt sich mit der Opus-Gegenlesung der Rechteckdatei, die n ≥ 5 nur in der Gleichheitsfolgerung fand. Eigene Gegenlesung steht aus.
+- Für R(⟨4,2,5⟩) ≥ 32 offen: 5-4b (dim D ∈ {0,1}), 5-6b (dim D = 0; D = 1 laut altem Transfer ausgeschlossen) und 5-7 (dim D = 1).
+- Sammelzweig der Stufe nach main gemergt (#1130, Freigabe Justus); Erkundungs-Workflows auf main von Hand gestartet.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
