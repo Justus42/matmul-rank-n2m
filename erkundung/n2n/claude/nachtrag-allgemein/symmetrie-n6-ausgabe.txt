@@ -1,0 +1,4 @@
+{'field': 'Q', 'n': 6, 'seed': 1, 'dim N (real point)': 1, '(S) incl. d/dz': True, 'mu_t != 0': True, 'E invertible': True, '(7) Psi(X,y*) = J': True, '(9)': True, 'rank of quadric map': 21, 'dim of quadric kernel': 0}
+{'field': 'Q', 'n': 6, 'seed': 2, 'dim N (real point)': 1, '(S) incl. d/dz': True, 'mu_t != 0': True, 'E invertible': True, '(7) Psi(X,y*) = J': True, '(9)': True, 'rank of quadric map': 21, 'dim of quadric kernel': 0}
+{'field': 'GF(2^31)', 'n': 6, 'seed': 1, 'dim N (real point)': 1, '(S) incl. d/dz': True, 'mu_t != 0': True, 'E invertible': True, '(7) Psi(X,y*) = J': True, '(9)': True, 'rank of quadric map': 21, 'dim of quadric kernel': 0}
+{'field': 'GF(2^31)', 'n': 6, 'seed': 2, 'dim N (real point)': 1, '(S) incl. d/dz': True, 'mu_t != 0': True, 'E invertible': True, '(7) Psi(X,y*) = J': True, '(9)': True, 'rank of quadric map': 21, 'dim of quadric kernel': 0}

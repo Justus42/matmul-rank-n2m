@@ -1,0 +1,11 @@
+GF(2): mu bijective for k = 2..7: [(2, True), (3, True), (4, True), (5, True), (6, True), (7, True)]
+GF(3): mu bijective for k = 2..7: [(2, True), (3, True), (4, True), (5, True), (6, True), (7, True)]
+GF(1000003): mu bijective for k = 2..7: [(2, True), (3, True), (4, True), (5, True), (6, True), (7, True)]
+GF(2), n = 6, q = 9: 60 trials, all checks hold: True; profiles 49, with delta > 0: 49
+GF(2), n = 7, q = 11: 60 trials, all checks hold: True; profiles 30, with delta > 0: 30
+GF(3), n = 6, q = 9: 60 trials, all checks hold: True; profiles 33, with delta > 0: 33
+GF(3), n = 7, q = 11: 60 trials, all checks hold: True; profiles 22, with delta > 0: 22
+GF(1000003), n = 6, q = 9: 60 trials, all checks hold: True; profiles 24, with delta > 0: 24
+GF(1000003), n = 7, q = 11: 60 trials, all checks hold: True; profiles 18, with delta > 0: 18
+GF(2^31), n = 6, q = 9: 60 trials, all checks hold: True; profiles 23, with delta > 0: 23
+GF(2^31), n = 7, q = 11: 60 trials, all checks hold: True; profiles 17, with delta > 0: 17
