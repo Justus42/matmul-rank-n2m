@@ -143,6 +143,13 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - **Opus-Gegenlesung der Spektralschranke** (Claude Code, PR #1150, `erkundung/n2n/claude/opus-gegenlesung-spektralschranke.md`): alle vier Punkte tragen ohne Reparatur, mit Skripten (Zählung q³+1 für q = 2, 3, 4, 5, 7, Spektrallemma scharf, n = 4-Kette am Spielzeugmodell, Elimination für die benutzten Ungleichungen optimal). Einschränkung: Fall κ > 0 nur über κ ≤ 2δ abgedeckt. Damit für n ≥ 4: ChatGPT als Autor, Opus als Gegenleser; weiter ungeprüft im Sinn von Abschnitt 5.
 - Offenlegung des Gegenlesers (Regel 12): Reichweite-Datei vom Zweig gelesen, Erwähnung von B-043 und Dateinamen von Lesenotizen gesehen, nicht geöffnet.
 
+### Nachtrag 14.12.2026, 14:50 Uhr
+
+- #1150 bis #1152 gemergt. Letzter LOG-Teil: der 505. Der nächste ist der **506.**
+- **Träger-Rang-Diagnose** (Claude Code, PR #1153): λ_U/m bei Dreiermengen 0,44–0,50 (GF(2)) bzw. 0,62–0,86 (GF(3)), weit über der Schwelle 3/17 des bedingten Wegs. Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-diagnose-und-produkt.md`.
+- **Produktvariante (Dot):** ε_{n,q} = (n−3)/((n−1)(q²+q)) für n ≥ 5, stärker als die Spektralkette. Vom Begleitchat vorläufig nachgesehen. Auftrag zur Ausarbeitung samt n = 4 an ChatGPT, danach Gegenlesung Opus.
+- Flip-Graph-Suche: noch nicht gestartet (kein Ordner `erkundung/flipgraph/`).
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.

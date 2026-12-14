@@ -7264,3 +7264,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 14:35 Uhr).
 - Verbrauch: eine Claude-Code-Sitzung, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfter Teil: Träger-Rang-Diagnose und Produktvariante
+
+- Claude-Code-Sitzung (Opus) hat die Träger-Rang-Diagnose an acht vorhandenen Verfahren abgelegt (PR #1153, `erkundung/diagnose/`). Befund: Restträgerränge weit über der Schwelle des bedingten Wegs; Unterschiede zwischen GF(2) und GF(3) sichtbar, aber nur eingeschränkt vergleichbar. Offenlegung der Sitzung: Ausgangsdatei vom Zweig `begleitchat-spektralprinzip-n3` gelesen.
+- Vorschlag von Dot: Produktvariante der Spektralschranke für n ≥ 5 mit Nenner q²+q statt q³. Vom Begleitchat vorläufig nachgesehen, ungegengelesen.
+- Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-diagnose-und-produkt.md`. Übergabe ergänzt (Nachtrag 14.12.2026, 14:50 Uhr).
+- Verbrauch: eine Claude-Code-Sitzung, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
