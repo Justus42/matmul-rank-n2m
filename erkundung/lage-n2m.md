@@ -1,5 +1,7 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
+**Veraltet (Stand 06.12.2026).** Den aktuellen Stand je Strang enthält `erkundung/LANDKARTE.md`.
+
 # Lagebild ⟨3,2,m⟩ außerhalb der Stufen (Stand 06.12.2026, 12 Uhr)
 
 Diese Datei wird bei Bedarf überschrieben, nicht fortgeschrieben. Sie gibt den Stand der Erkundung wieder und setzt keinen Status. Geprüft nach Abschnitt 5 ist nur, was in `STATUS.md` so steht, zuletzt B-038: R(⟨3,2,8⟩) = 40 über jedem Körper. Ziel ist R(⟨3,2,m⟩) = 5m, also Yang + 1 (24m + 7 ≤ 5R), für m = 9, 10, 11 genau 5m.
