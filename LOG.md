@@ -7156,3 +7156,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Begleitchat: Zwei Nicht-Claude-Lesungen ohne tragenden Fehler. Vor einer Rangaussage noch: Opus-Prüfung der ganzen Kette mit Profilaufzählung per Skript, Literaturwache, Körperbereich der Obergrenze 32 (AlphaEvolve) klären. Kein Status.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage; eine Fable-Sitzung (Claude Code).
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreiundneunzigster Teil: Sternprofile für ⟨5,2,5⟩ bei Länge 38
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; Vorbereitungsauftrag aus dem Begleitchat): `erkundung/n2n/chatgpt-525-r38-sternprofile.md`. Bei Länge 38 lassen Yangs Gl. (1) (h − l ≤ 12) und die Sternabschätzung mit δ 82 Profile zu: 25 mit gemeinsamem Kern der Dimension 1 (Gruppe Q), 45 mit ρ = 4, δ = 1 bis 3 und Kern 0 (T1 bis T3), 12 mit ρ = 5 (V). Werkzeugzuordnung ohne Ausschlüsse.
+- Begleitchat: Gruppe Q fällt unmittelbar mit dem Quadrikenschluss des Quadrats, denn er verlangt 15 = dim Sym²X ≤ dim ker W = 13; das gilt für jedes r ≤ 39 bei ⟨5,2,5⟩ (ungeprüft, Prosa). Für T1 bis T3 und V gibt es kein vorhandenes Werkzeug; nötig wären neue Ideen (Transporter mit 3×1-Paarung, mehrere Zusatzrichtungen, Gruppe V ohne Multiplikator). Geparkt hinter ⟨4,2,5⟩.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
