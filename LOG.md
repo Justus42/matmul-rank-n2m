@@ -7422,3 +7422,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vorschlag von Dot (nicht im Repo, nicht gegengelesen): Verschärfung der Produktvariante (Strang 8) für ⟨4,2,m⟩ über F_q von ε = 2/(18(q² + q) − 5) auf 4/(27(q² + q) − 1), über F₂ also von 2/103 auf 4/161; die aufgerundete Schranke schlüge Yang dann ab m = 41 statt m = 52. Arithmetik vom Begleitchat nachgerechnet, der Schritt in §2.2 nicht. Mitnehmen beim nächsten Check der endlichen Schranke.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiundzwanzigster Teil: zwei Moonshot-Aufträge
+
+- Auf Wunsch von Justus zwei Moonshot-Aufträge an ChatGPT abgelegt, beide noch nicht vergeben: `erkundung/n2n/auftrag-chatgpt-moonshot-n4-alle-m.md` (Yang + 1 für ⟨4,2,m⟩ für alle m ≥ 10, gleichmäßiges Argument) und `erkundung/n2n/auftrag-chatgpt-moonshot-525.md` (Yang + 2 bei ⟨5,2,5⟩, R ≥ 39, mit dem Matrixbüschel gegen T1 bis T3).
+- Verbrauch: keine Claude-Code-Sitzung, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
