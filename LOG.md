@@ -7146,3 +7146,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Begleitchat: Die Prämisse des Auftrags („nur dim D ≥ 2, nicht m = 5“) war falsch; der Abbruch ist berechtigt. Kein Einfluss auf die Rechteckdatei (dort ist dim D = m − n + 1 für n ≥ 5 erzwungen) und auf die fünf Profile von ⟨4,2,5⟩. Für ⟨4,2,m⟩ greift die Kette genau in Profilen mit ρ = 3 und δ = 0; geparkt.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiundneunzigster Teil: Gegenlesungen zu Fables Teilsymmetrien für ⟨4,2,5⟩
+
+- Fable (Claude Code, PR #1134, gemergt): `erkundung/claude-425-teilsymmetrien.md` mit Satz Z (Nullteilerschranke), Satz A (ρ = 3, δ = 1, Kern 0), Satz B (Kern 1) und Satz C (Kern ≥ 1, l = 6, h ∈ {8, 10, 11}); damit wären die drei offenen Profile 5-4b, 5-6b und 5-7 ausgeschlossen. Fable beansprucht R ≥ 32 ausdrücklich nicht.
+- Abgelegt (unverändert, ungeprüft):
+  - `erkundung/chatgpt-gegenlesung-425-teilsymmetrien.md` (ChatGPT, ganze Datei): alle Teile tragen, mit Präzisierungen (x₀ von Anfang an generisch; Geometrie in A/B über dem algebraischen Abschluss; Satz Z braucht m ≥ n bzw. nichtleeren Multiplikatorraum). Profilliste von Hand neu aufgezählt, neun Profile, deckt sich mit der Sternprofildatei; 5-6a fällt schon an der Dreierkette. Urteil: Die Folgerung R_K(⟨4,2,5⟩) ≥ 32 trägt unter Übernahme von Yangs Satz 2.
+  - `erkundung/antigravity-gegenlesung-425-satz-z.md` (Gemini 4 Neon): Satz Z trägt für m ≥ n − 1, insbesondere (4,5); für m ≤ n − 2 ist der Wortlaut falsch (fehlende Voraussetzung p ≥ 1 in Lemma 2.4), mit Gegenbeispiel. Für ⟨4,2,5⟩ ohne Belang.
+- Begleitchat: Zwei Nicht-Claude-Lesungen ohne tragenden Fehler. Vor einer Rangaussage noch: Opus-Prüfung der ganzen Kette mit Profilaufzählung per Skript, Literaturwache, Körperbereich der Obergrenze 32 (AlphaEvolve) klären. Kein Status.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; eine Fable-Sitzung (Claude Code).
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
