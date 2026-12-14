@@ -7099,3 +7099,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Als Nächstes: Opus-Gegenlesung mit Rechenprobe, Katalogabgleich.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsundachtzigster Teil: Rechtecke über die Zählung abgelegt
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft): `erkundung/n2n/chatgpt-rechteck-zaehlung.md`, Beweisvorschlag für R_K(⟨n,2,m⟩) ≥ (n+2)m + n − 2 bei n = 5, m = 6 und bei n ≥ 6, m < (n² − n + 2)/2, über die Zählung der Quadriken. Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-rechteck-zaehlung.md`.
+- Gemeinsame Schritte mit der Dreierkette stimmen überein; der Bereich ist darin enthalten. Rückfallebene, falls die Dreierkette nicht trägt.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
