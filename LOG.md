@@ -7036,3 +7036,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Entscheidung von Justus: geparkt. Wiederaufnahme nur, wenn eine spätere Suche Kandidaten mit J = 0 und x > 0 liefert.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunundsiebzigster Teil: A₁₀ mit zwei Sondergeraden und Defektreduktion bei m = 12 abgelegt
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; von Justus in den Begleitchat gegeben):
+  - `erkundung/char2-allgemein/chatgpt-a10-zwei-sondergeraden-global.md`;
+  - `erkundung/chatgpt-m12-defektreduktion.md`;
+  - Lesenotiz `erkundung/begleitchat-lesenotiz-a10-m12.md`.
+- A₁₀ (2 ≠ 0): Ausschluss des Charts mit zwei einfachen Sondergeraden ((9,0), K₀ = 0), Prosa plus vollständige gelockerte Enumeration; weitere Charts offen.
+- m = 12: Reduktion auf 9 bzw. 8 Restprofile, kein 59er-Verfahren gefunden.
+- Vorschlag: A₁₀ vor m = 12; m = 12 geparkt.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
