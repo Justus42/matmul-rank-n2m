@@ -7048,3 +7048,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vorschlag: A₁₀ vor m = 12; m = 12 geparkt.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtzigster Teil: Nachbau des Sondergeraden-Modells gelesen, A₁₀-Landkarte abgelegt
+
+- Gelesen: Bericht von Claude Code in PR #1112 (`erkundung/char2-allgemein/claude/a10-zwei-sondergeraden-modell-bericht.md`). Unabhängiger Python-Nachbau des Modells aus §5.2 von `chatgpt-a10-zwei-sondergeraden-global.md`: dieselben vier nichtleeren Profile, kein Überlebender, nach Umzählung dieselben Musterzahlen wie §6; Brute-Force-Kontrolle 30 von 30. Die Herleitung des Modells aus der Geometrie ist damit nicht geprüft.
+- Abgelegt (ChatGPT, unverändert, ungeprüft): `erkundung/char2-allgemein/chatgpt-a10-chart-landkarte.md`, Entscheidungsbaum und Ausschlussregister für A₁₀.
+- Lesenotiz: `erkundung/char2-allgemein/begleitchat-lesenotiz-a10-nachbau-landkarte.md`.
+- Als Nächstes: Gegenlesung der Prosa von NEU (§3, dann §4 und §5) durch ein Nicht-Claude-Modell, danach die Brücke auf (8,1).
+- Verbrauch: eine Claude-Code-Sitzung außerhalb der Stufe (Nachbau), keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
