@@ -7198,3 +7198,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 13:35 Uhr).
 - Verbrauch: keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertachtundneunzigster Teil: Katalogabgleich abgelegt
+
+- Abgelegt: `erkundung/chatgpt-katalogabgleich-ergebnisse.md` (ChatGPT, Abo) und `erkundung/begleitchat-lesenotiz-katalogabgleich.md`. Die Zahlen der Tabelle für m = 3 bis 30 sind vom Begleitchat nachgerechnet.
+- Berichtigung zur Übergabe: L ≤ 54/11 gehört zu B-043 (`limit_bounds`); der Nachtrag 13:30 Uhr nannte es fälschlich ungeprüft.
+- Palomar: Registrierung weiter ausstehend. Keine Kontaktaufnahme, keine Einreichung.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 13:45 Uhr).
+- Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

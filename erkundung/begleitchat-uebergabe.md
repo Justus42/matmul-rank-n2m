@@ -84,7 +84,7 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - #1139 ist gemergt. Letzter LOG-Teil: der 496. Der nächste ist der **497.**
 - **Entscheidung von Justus:** Zenodo und ein Manuskript werden zurückgestellt, solange es schnell vorangeht. Palomar dient als Zwischenstand.
 - **Leaps in Bounds** führt ⟨2,4,4⟩ = 26 schon mit unserer Palomar-ID PALOMAR-2026-11-26-000064 als beste Untergrenze. Ein Dritter hat das Zertifikat am 11.12. eingereicht. Seiten zu ⟨2,3,m⟩ waren am 14.12. nicht abrufbar.
-- **Korrektur zu den Obergrenzen:** Wir haben eigene Obergrenzen, nach 5.1 geprüft (B-043): 5m − ⌊m/16⌋ über jedem Körper und 5m − ⌊2m/25⌋ ohne GF(2). Hopcroft–Kerr gibt für ⟨3,2,m⟩ die Steigung 5; geprüft ist also schon eine Steigung ≤ 123/25 < 5. 54/11 (Konstruktionssatz) ist ungeprüft. Eine Flip-Graph-Suche nach Punkt 3 oben würde bessere Bausteine für diese Verfahren liefern, sie ersetzt sie nicht.
+- **Korrektur zu den Obergrenzen:** Wir haben eigene Obergrenzen, nach 5.1 geprüft (B-043): 5m − ⌊m/16⌋ über jedem Körper und 5m − ⌊2m/25⌋ ohne GF(2). Hopcroft–Kerr gibt für ⟨3,2,m⟩ die Steigung 5; geprüft ist also schon eine Steigung ≤ 123/25 < 5. *(Berichtigt 13:45 Uhr: Auch L ≤ 54/11 ist geprüft, siehe Nachtrag 13:45 Uhr.)* Eine Flip-Graph-Suche nach Punkt 3 oben würde bessere Bausteine für diese Verfahren liefern, sie ersetzt sie nicht.
 - **Auftrag an ChatGPT liegt bereit:** `erkundung/auftrag-chatgpt-katalogabgleich-ergebnisse.md` (Abgleich der geprüften Ergebnisse mit Leaps und Lille, ohne Kontaktaufnahme). Danach entscheidet Justus, ob er selbst etwas meldet (Regel 9). Die erwartete Antwort heißt `erkundung/chatgpt-katalogabgleich-ergebnisse.md`.
 - **Offene Frage von Justus:** Gibt es ein Prinzip, das die Steigung c_n = lim R(⟨n,2,m⟩)/m für alle n vorhersagt? Bekannt ist: Der Grenzwert existiert (Subadditivität), c_2 = 7/2. Für n ≥ 4 liegt c_n zwischen n+2 (Yang) und (3n+1)/2 (Hopcroft–Kerr); die Lücke wächst mit n. Eine Formel ist nicht in Sicht.
 
@@ -93,6 +93,14 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - #1140 war beim Start dieses Chats noch offen; dieser PR baut auf dessen Zweig auf. Letzter LOG-Teil: der 497. Der nächste ist der **498.**
 - **Entscheidung von Justus (14.12.2026, 13:28 Uhr):** ⟨4,2,5⟩ wird nirgends gemeldet, solange der Beweis nicht in Lean vorliegt. Danach zuerst Palomar, dann andere Seiten (Leaps in Bounds, Lille). Kein Preprint dafür. Vorschlag 2 oben ist damit überholt.
 - Folge: Die Gegenlesung nach Vorschlag 1 bleibt sinnvoll, ist aber keine Vorstufe einer Meldung mehr. Der Weg zu einer Meldung führt über Lean, und dort fehlt noch ein Ersatz für die algebraische Geometrie in Satz B.
+
+### Nachtrag 14.12.2026, 13:45 Uhr
+
+- #1140 und #1141 sind gemergt. Letzter LOG-Teil: der 498. Der nächste ist der **499.**
+- **Berichtigung:** `limit_bounds` in `ChallengePappus.lean` (B-043, geprüft) enthält L ≤ 54/11 für Körper mit einem Element außer 0 und 1, `rank_99_bounds` die Obergrenze 486. Die Aussage im Nachtrag 13:30 Uhr, 54/11 sei ungeprüft, war falsch.
+- **Katalogabgleich (ChatGPT) abgelegt:** `erkundung/chatgpt-katalogabgleich-ergebnisse.md`, Lesenotiz `erkundung/begleitchat-lesenotiz-katalogabgleich.md`. Zahlen nachgerechnet. Kern: Lille zeigt für ⟨2,3,m⟩ bis m = 30 nur 5m; unsere geprüften Obergrenzen liegen für m = 13 bis 30 um eins oder zwei darunter. Leaps hat für ⟨2,3,m⟩ ab m = 7 keine Einträge.
+- **Palomar:** Registrierung weiter ausstehend (Stand 13:36 Uhr).
+- **Justus:** ⟨4,2,5⟩ hat keinen Vorrang; eine elegantere Lean-Lösung später ist willkommen.
 
 ### Arbeitsweise, neu seit dem 14.12.
 
