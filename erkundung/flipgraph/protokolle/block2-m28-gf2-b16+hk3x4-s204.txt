@@ -1,0 +1,33 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+start /home/user/matmul-rank-n2m/erkundung/flipgraph/arbeit/start/m28-gf2-b16+hk3x4.txt m=28 P=2 r=139 violated=0 seed=204
+after initial sweep r=139
+[60s] r=142 best=139 flips=90561882 plus=38 red=32 restarts=1 violated=0
+[120s] r=142 best=139 flips=180728938 plus=51 red=42 restarts=2 violated=0
+[180s] r=142 best=139 flips=265086310 plus=72 red=57 restarts=4 violated=0
+[240s] r=142 best=139 flips=340848745 plus=86 red=68 restarts=5 violated=0
+[300s] r=142 best=139 flips=423555153 plus=106 red=85 restarts=6 violated=0
+[360s] r=142 best=139 flips=504706896 plus=116 red=92 restarts=7 violated=0
+[421s] r=142 best=139 flips=582560002 plus=156 red=126 restarts=9 violated=0
+[481s] r=142 best=139 flips=659066946 plus=172 red=139 restarts=10 violated=0
+[541s] r=142 best=139 flips=737686323 plus=182 red=146 restarts=11 violated=0
+[601s] r=142 best=139 flips=818662587 plus=192 red=153 restarts=12 violated=0
+[661s] r=142 best=139 flips=897632415 plus=203 red=158 restarts=14 violated=0
+[721s] r=142 best=139 flips=973713577 plus=215 red=167 restarts=15 violated=0
+[781s] r=142 best=139 flips=1057033195 plus=231 red=180 restarts=16 violated=0
+[842s] r=142 best=139 flips=1134820758 plus=238 red=184 restarts=17 violated=0
+[902s] r=142 best=139 flips=1210361215 plus=265 red=205 restarts=19 violated=0
+[962s] r=142 best=139 flips=1290731974 plus=271 red=208 restarts=20 violated=0
+[1022s] r=142 best=139 flips=1366364652 plus=291 red=225 restarts=21 violated=0
+[1082s] r=142 best=139 flips=1439762062 plus=311 red=242 restarts=22 violated=0
+[1142s] r=142 best=139 flips=1512312991 plus=320 red=248 restarts=23 violated=0
+[1202s] r=142 best=139 flips=1590312412 plus=347 red=269 restarts=25 violated=0
+[1263s] r=142 best=139 flips=1669198252 plus=358 red=277 restarts=26 violated=0
+[1323s] r=142 best=139 flips=1744520591 plus=373 red=289 restarts=27 violated=0
+[1383s] r=142 best=139 flips=1819690826 plus=377 red=290 restarts=28 violated=0
+[1443s] r=142 best=139 flips=1897568301 plus=409 red=316 restarts=30 violated=0
+[1503s] r=142 best=139 flips=1974905497 plus=417 red=321 restarts=31 violated=0
+[1563s] r=142 best=139 flips=2049920509 plus=431 red=332 restarts=32 violated=0
+[1623s] r=142 best=139 flips=2125191731 plus=445 red=343 restarts=33 violated=0
+[1683s] r=142 best=139 flips=2200079583 plus=456 red=351 restarts=34 violated=0
+[1743s] r=142 best=139 flips=2275248632 plus=486 red=375 restarts=36 violated=0
+end: start=139 best=139 flips=2350678266 plus=493 reductions=379 restarts=37 time=1800.3s rate=1305708/s

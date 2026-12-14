@@ -1,0 +1,18 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+[0.1s] new best r=17 (flips 189702, plus 9) violated=0
+[0.2s] new best r=16 (flips 375931, plus 18) violated=0
+[0.2s] new best r=15 (flips 380072, plus 18) violated=0
+end: start=18 best=15 flips=380072 plus=18 reductions=21 restarts=0 time=0.2s rate=2261400/s
+---
+control start r=16 violated=0
+after initial sweep r=15
+[60s] r=15 best=15 flips=95 plus=0 red=1 restarts=0 violated=0
+end: start=15 best=15 flips=95 plus=0 reductions=1 restarts=0 time=60.0s rate=2/s
+---
+start start/m25-gf3-gf3_25.txt m=25 P=3 r=123 violated=0 seed=3
+control start r=124 violated=0
+after initial sweep r=123
+[60s] r=126 best=123 flips=84073479 plus=64 red=50 restarts=4 violated=0
+---
+
+[exited with code 144]
