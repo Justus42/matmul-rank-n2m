@@ -7122,3 +7122,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Als Nächstes: Lean-Paket Quadrat (Etappen 3 und 4), danach Erweiterung auf Rechtecke.
 - Verbrauch: eine Claude-Code-Sitzung außerhalb der Stufe (Nachtrag), keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertneunundachtzigster Teil: Sternprofile für ⟨4,2,5⟩, Lean-Paket Quadrat vollständig
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; Moonshot aus dem Begleitchat): `erkundung/chatgpt-425-sternprofile.md`. Bei Länge 31 lassen Yangs Gl. (1) und die Sternabschätzung mit δ neun Profile zu, nach der Koszul-Bedingung aus S10-06 acht. In fünf davon (alte Fälle 5-1 bis 5-5, δ = 0) ist ein zweidimensionaler gemeinsamer Kern erzwungen, in 5-7 ein eindimensionaler, in 5-4b und 5-6b (δ = 1) keiner; lineare Modelle zeigen, dass die Rangdaten dort Kerndimension 0 zulassen. Abbruch nach Schritt 1, kein Ausschluss beansprucht.
+- Begleitchat: Die fünf Profile mit zweidimensionalem Kern haben genau die Eingänge der Dreierkette (dim ℬ′ = 5 = n + 1); das ist der nächste kleine Schritt. Offen bleiben dann 5-4b, 5-6b (Zweig D = 0) und 5-7.
+- Lean-Paket Quadrat: Etappe 4 als PR #1129 (Claude Code), Workflow grün; `square_rank_ge` und Fall n = 5 in `SquareSolution.lean`, Aussagen-Datei `SquareStatements.lean` im Challenge-Format, Abgleich nur lokal. Damit ist der Bauplan abgearbeitet; das Paket ist Erkundung ohne Prüfung nach Abschnitt 5.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage; Claude-Code-Sitzungen außerhalb der Stufe für Etappen 1 bis 4.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
