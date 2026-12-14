@@ -7428,3 +7428,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auf Wunsch von Justus zwei Moonshot-Aufträge an ChatGPT abgelegt, beide noch nicht vergeben: `erkundung/n2n/auftrag-chatgpt-moonshot-n4-alle-m.md` (Yang + 1 für ⟨4,2,m⟩ für alle m ≥ 10, gleichmäßiges Argument) und `erkundung/n2n/auftrag-chatgpt-moonshot-525.md` (Yang + 2 bei ⟨5,2,5⟩, R ≥ 39, mit dem Matrixbüschel gegen T1 bis T3).
 - Verbrauch: keine Claude-Code-Sitzung, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdreiundzwanzigster Teil: Ergebnisse der beiden Moonshots
+
+- Abgelegt: `erkundung/n2n/chatgpt-moonshot-n4-alle-m.md` und `erkundung/n2n/chatgpt-moonshot-525.md` (ChatGPT, Lesestand `f1bb8151…`), dazu `erkundung/n2n/begleitchat-lesenotiz-moonshots.md`.
+- ⟨4,2,m⟩: ChatGPT legt ein gleichmäßiges Argument für R ≥ 6m + 2 bei allen m ≥ 10 vor (Kopplungsabschätzung bei beliebigem k, Richtungsvariation für δ = 0, gemeinsame Bildgerade für δ = 1). Vom Begleitchat Schritt für Schritt nachgerechnet, keine Lücke gefunden. Nach der Lesenotiz reicht das Argument weiter als beansprucht: δ = 0 ab m = 6, δ = 1 ab m = 8. Nicht gegengelesen. Auftrag abgelegt: `erkundung/n2n/auftrag-gegenlesung-n4-alle-m.md`.
+- ⟨5,2,5⟩: Teilresultat und Abbruch nach der Abbruchregel. 10 der 45 T-Profile ausgeschlossen, mit Q zusammen 35 von 82. Das abstrakte Modell (Ex) erfüllt alle Büschelbedingungen bei den Profilen 48, 52, 55 (vom Begleitchat numerisch nachgebaut); es fehlt ein Werkzeug aus der Produktform. Strang bleibt geparkt.
+- Fable-Gesamtlesung der Beweisfassung m = 6 bis 9 liegt als PR #1183 vor (nicht vom Begleitchat). Fable fragt, ob die Programme der Gegenproben in einem eigenen Pull Request nachkommen sollen; Empfehlung des Begleitchats: ja.
+- Verbrauch: zwei ChatGPT-Läufe im Abo, eine Fable-Sitzung (Claude Code), eine kurze numerische Prüfung des Begleitchats; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

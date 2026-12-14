@@ -57,7 +57,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (14.12.2026, 16 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **522.** Der nächste ist der **523.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **523.** Der nächste ist der **524.**
 
 ### Entscheidungen von Justus (14.12.)
 
@@ -94,3 +94,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **14.12., 23 Uhr:** #1175, #1176 gemergt; #1177 (Neon: δ = 2, Kettenschluss, P_s tragen) offen. Kleine Kerne (ChatGPT) abgelegt und nachgerechnet; Stand in Prosa R(⟨4,2,m⟩) ≥ 6m + 2 für m = 6 bis 9, Lille-Obergrenzen 39, 45, 51, 58. Aufträge Neon (kleine Kerne) und ChatGPT (Literaturwache) abgelegt (LOG 519. Teil). Danach: zusammenhängende Beweisfassung, Entscheidung Lean. Nächster LOG-Teil: der 520.
 - **14.12., 23:30 Uhr:** #1177, #1178 gemergt; #1179 (Neon: kleine Kerne tragen) offen. Literaturwache ⟨2,4,m⟩ ohne Vorrang und Gegenbeleg. Alle Glieder der Kette m = 6 bis 9 von Neon gegengelesen. Auftrag Beweisfassung (ChatGPT) abgelegt (LOG 520. Teil). Offen bei Justus: Lean, Eintrag, eine zweite Gesamtlesung durch ein neues Modell. Palomar-ID zu B-043 weiter ausstehend. Nächster LOG-Teil: der 521.
 - **14.12., 22 Uhr (Nachtrag):** #1179, #1180 gemergt. Beweisfassung ⟨4,2,m⟩ (ChatGPT) abgelegt; Auftrag Fable-Gesamtlesung abgelegt. Neon-Lesungen alle aus einer Sitzung. Palomar: eine Einreichung je Repo gleichzeitig. Dots Vorschlag zu Strang 8 im LOG 521. Nächster LOG-Teil: der 522.
+- **14.12., 22:30 Uhr:** #1182 gemergt. Moonshots abgelegt: ⟨4,2,m⟩ für alle m ≥ 10 (ChatGPT, nachgerechnet, nicht gegengelesen; Gegenlesungsauftrag abgelegt), ⟨5,2,5⟩ Teilresultat, geparkt. Fable-Gesamtlesung als #1183. Nächster LOG-Teil: der 524.
