@@ -57,7 +57,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (14.12.2026, 16 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **519.** Der nächste ist der **520.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **520.** Der nächste ist der **521.**
 
 ### Entscheidungen von Justus (14.12.)
 
@@ -92,3 +92,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **14.12., 22 Uhr:** #1172 gemergt. Fast-Gleichheit (ChatGPT) abgelegt und nachgerechnet; Neon bestätigt den Gleichheitsfall δ ≥ 1 (#1173). Eigene Büschelschranke δ ≤ 2, Berichtigung der Zählungen. Aufträge Neon (Fast-Gleichheit plus Büschelschranke) und ChatGPT (δ = 2-Familie) abgelegt (LOG 517. Teil). Nächster LOG-Teil: der 518.
 - **14.12., 22:30 Uhr:** #1173 und #1174 gemergt. δ = 2 ausgeschlossen (ChatGPT, nachgerechnet); Kettenschluss ⟨4,2,8⟩ ≥ 50, ⟨4,2,9⟩ ≥ 56 in Prosa. Aufträge Neon (δ = 2 und Kettenschluss) und ChatGPT (kleine Kerne m = 6, 7) abgelegt; der Neon-Auftrag zu Fast-Gleichheit und Büschelschranke vom 22-Uhr-Stand ist noch offen (LOG 518. Teil). Vor jeder Außendarstellung: alle Gegenlesungen, Literaturwache, Zusammenschau. Nächster LOG-Teil: der 519.
 - **14.12., 23 Uhr:** #1175, #1176 gemergt; #1177 (Neon: δ = 2, Kettenschluss, P_s tragen) offen. Kleine Kerne (ChatGPT) abgelegt und nachgerechnet; Stand in Prosa R(⟨4,2,m⟩) ≥ 6m + 2 für m = 6 bis 9, Lille-Obergrenzen 39, 45, 51, 58. Aufträge Neon (kleine Kerne) und ChatGPT (Literaturwache) abgelegt (LOG 519. Teil). Danach: zusammenhängende Beweisfassung, Entscheidung Lean. Nächster LOG-Teil: der 520.
+- **14.12., 23:30 Uhr:** #1177, #1178 gemergt; #1179 (Neon: kleine Kerne tragen) offen. Literaturwache ⟨2,4,m⟩ ohne Vorrang und Gegenbeleg. Alle Glieder der Kette m = 6 bis 9 von Neon gegengelesen. Auftrag Beweisfassung (ChatGPT) abgelegt (LOG 520. Teil). Offen bei Justus: Lean, Eintrag, eine zweite Gesamtlesung durch ein neues Modell. Palomar-ID zu B-043 weiter ausstehend. Nächster LOG-Teil: der 521.

@@ -7402,3 +7402,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte: Strang 5 nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine Antigravity-Anfrage (Abo), drei Abrufe der Lille-Seiten durch den Begleitchat; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzwanzigster Teil: Literaturwache ⟨2,4,m⟩, Gegenlesung der kleinen Kerne
+
+- Gegenlesung der kleinen Kerne und des Kettenschlusses m = 6, 7 durch Antigravity (Neon, PR #1179): alle vier Punkte „trägt“. Damit ist jedes Glied der Kette für R_K(⟨4,2,m⟩) ≥ 6m + 2, m = 6 bis 9, von Neon gegengelesen.
+- Abgelegt: `erkundung/n2n/chatgpt-literaturwache-n4.md` (ChatGPT, Abo, Lesestand `812e67d`) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-n4-literaturwache.md`. Literaturintervalle [37, 39], [43, 45], [49, 51], [55, 58] (Char. 2 bei m = 9: [55, 59]); keine Arbeit mit 38, 44, 50 oder 56, kein Verfahren darunter.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-chatgpt-beweisfassung-n4.md` (zusammenhängende Beweisfassung für m = 6 bis 9), noch nicht vergeben.
+- Palomar-ID zu B-043: laut Justus weiter keine Reaktion (Antrag 13.12.).
+- Landkarte: Strang 5 nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo, eine Antigravity-Anfrage (Abo); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
