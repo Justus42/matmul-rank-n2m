@@ -7090,3 +7090,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Bauplan für das Lean-Erkundungspaket liegt als PR #1119 vor (Claude Code); Antworten des Begleitchats auf die Rückfragen im Chat.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfundachtzigster Teil: Beweisvorschlag für Rechtecke abgelegt
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; explorativer Auftrag aus dem Begleitchat): `erkundung/n2n/chatgpt-rechteck-dreierkette.md`, Beweisvorschlag für R_K(⟨n,2,m⟩) ≥ (n+2)m + n − 2 für alle m > n ≥ 5 über jedem Körper (Verkürzung des gemeinsamen Kerns, Dreierkette, Rückkehridentität).
+- Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-rechteck.md`: Schritte durchgesehen ohne Fehlerfund; ⟨2,5,6⟩ laut Leaps in Bounds zwischen 44 und 47, verträglich.
+- Anlass: Hinweis von Dot (⟨5,2,6⟩, injektives E genügt), von Justus weitergegeben.
+- Als Nächstes: Opus-Gegenlesung mit Rechenprobe, Katalogabgleich.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
