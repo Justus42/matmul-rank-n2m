@@ -7190,3 +7190,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 13:30 Uhr).
 - Verbrauch: keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertsiebenundneunzigster Teil: Reihenfolge für eine Meldung zu ⟨4,2,5⟩
+
+- Entscheidung von Justus (14.12.2026, 13:28 Uhr): ⟨4,2,5⟩ wird nirgends gemeldet, solange der Beweis nicht in Lean vorliegt. Danach zuerst Palomar, dann andere Seiten (Leaps in Bounds, Lille). Kein Preprint dafür.
+- Damit ist Vorschlag 2 im Abschnitt „Neuester Stand (14.12.2026, 13:30 Uhr)“ der Übergabe überholt; dort vermerkt.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 13:35 Uhr).
+- Verbrauch: keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

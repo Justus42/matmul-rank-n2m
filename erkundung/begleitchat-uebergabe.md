@@ -75,7 +75,7 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 ### Vorschläge, mit Justus besprochen, noch nicht beauftragt
 
 1. Gegenlesung der Gesamtfassung ⟨4,2,5⟩ durch ein Nicht-ChatGPT-Modell, Schwerpunkt B2 (Transversalität) und die Neuwahl des Basispunkts in C2. Vorschlag: Opus über Claude Code; Neon nur mit enger Teilfrage zu B2.
-2. Meldung nach außen (Leaps in Bounds, über ℂ definiert, kennt das Projekt schon): erst nach dieser Gegenlesung und einem Preprint; die Mail schreibt Justus selbst (Regel 9). Immer „Tensorrang“, nie „Grenzrang“. KI-Urheberschaft offen nennen.
+2. *(Überholt durch die Entscheidung vom 14.12., 13:28 Uhr, siehe Nachtrag 13:35 Uhr.)* Meldung nach außen (Leaps in Bounds, über ℂ definiert, kennt das Projekt schon): erst nach dieser Gegenlesung und einem Preprint; die Mail schreibt Justus selbst (Regel 9). Immer „Tensorrang“, nie „Grenzrang“. KI-Urheberschaft offen nennen.
 3. Flip-Graph-Suche (Claude Code) modulo 2 für ⟨2,4,5⟩ mit 32 und über GF(4); dasselbe Werkzeug für ⟨3,2,m⟩, m um 12 bis 16, gegen die Obergrenze 54/11. Vorher prüfen, was Kauers und Kollegen für diese Formate schon durchsucht haben.
 4. Billige Vorarbeit für ChatGPT: Tabelle der besten Verhältnisse R(⟨4,2,m⟩)/m aus dem Katalog. Asymptotisch liegt die Steigung bei n = 4 zwischen 6 (Yang) und höchstens 6,4.
 
@@ -87,6 +87,12 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - **Korrektur zu den Obergrenzen:** Wir haben eigene Obergrenzen, nach 5.1 geprüft (B-043): 5m − ⌊m/16⌋ über jedem Körper und 5m − ⌊2m/25⌋ ohne GF(2). Hopcroft–Kerr gibt für ⟨3,2,m⟩ die Steigung 5; geprüft ist also schon eine Steigung ≤ 123/25 < 5. 54/11 (Konstruktionssatz) ist ungeprüft. Eine Flip-Graph-Suche nach Punkt 3 oben würde bessere Bausteine für diese Verfahren liefern, sie ersetzt sie nicht.
 - **Auftrag an ChatGPT liegt bereit:** `erkundung/auftrag-chatgpt-katalogabgleich-ergebnisse.md` (Abgleich der geprüften Ergebnisse mit Leaps und Lille, ohne Kontaktaufnahme). Danach entscheidet Justus, ob er selbst etwas meldet (Regel 9). Die erwartete Antwort heißt `erkundung/chatgpt-katalogabgleich-ergebnisse.md`.
 - **Offene Frage von Justus:** Gibt es ein Prinzip, das die Steigung c_n = lim R(⟨n,2,m⟩)/m für alle n vorhersagt? Bekannt ist: Der Grenzwert existiert (Subadditivität), c_2 = 7/2. Für n ≥ 4 liegt c_n zwischen n+2 (Yang) und (3n+1)/2 (Hopcroft–Kerr); die Lücke wächst mit n. Eine Formel ist nicht in Sicht.
+
+### Nachtrag 14.12.2026, 13:35 Uhr
+
+- #1140 war beim Start dieses Chats noch offen; dieser PR baut auf dessen Zweig auf. Letzter LOG-Teil: der 497. Der nächste ist der **498.**
+- **Entscheidung von Justus (14.12.2026, 13:28 Uhr):** ⟨4,2,5⟩ wird nirgends gemeldet, solange der Beweis nicht in Lean vorliegt. Danach zuerst Palomar, dann andere Seiten (Leaps in Bounds, Lille). Kein Preprint dafür. Vorschlag 2 oben ist damit überholt.
+- Folge: Die Gegenlesung nach Vorschlag 1 bleibt sinnvoll, ist aber keine Vorstufe einer Meldung mehr. Der Weg zu einer Meldung führt über Lean, und dort fehlt noch ein Ersatz für die algebraische Geometrie in Satz B.
 
 ### Arbeitsweise, neu seit dem 14.12.
 
