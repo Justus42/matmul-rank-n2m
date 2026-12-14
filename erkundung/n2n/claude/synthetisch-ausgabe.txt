@@ -1,0 +1,4 @@
+GF(1000003): 300 trials, all checks hold: True; profiles (rho, dim N, delta, dim H(Gamma), l, h, rk Lbar, rk Hbar) seen: 26, with delta > 0: 26
+GF(2^31): 300 trials, all checks hold: True; profiles (rho, dim N, delta, dim H(Gamma), l, h, rk Lbar, rk Hbar) seen: 25, with delta > 0: 25
+GF(2): 300 trials, all checks hold: True; profiles (rho, dim N, delta, dim H(Gamma), l, h, rk Lbar, rk Hbar) seen: 144, with delta > 0: 144
+GF(3): 300 trials, all checks hold: True; profiles (rho, dim N, delta, dim H(Gamma), l, h, rk Lbar, rk Hbar) seen: 102, with delta > 0: 102
