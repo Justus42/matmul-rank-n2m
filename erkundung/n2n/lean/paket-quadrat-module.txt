@@ -12,3 +12,9 @@ n2n/lean/paket-quadrat/SquareKern.lean
 
 # Etappe 3: generischer Punkt für beliebiges n
 n2n/lean/paket-quadrat/SquareGeneric.lean
+
+# Etappe 4: Endschluss und Lösungsdatei
+# SquareStatements.lean steht absichtlich nicht hier: Als Aussagen-Datei enthält sie
+# sorry und deklariert dieselben Namen wie SquareSolution.lean.
+n2n/lean/paket-quadrat/SquareEnd.lean
+n2n/lean/paket-quadrat/SquareSolution.lean
