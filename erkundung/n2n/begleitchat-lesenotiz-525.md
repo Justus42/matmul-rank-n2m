@@ -1,0 +1,31 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz des Begleitchats: R(⟨5,2,5⟩) ≥ 38 (ChatGPT, 14.12.2026)
+
+Zu `chatgpt-525-gemeinsamer-kern.md` (Lesestand `2dcf30e`). Von Justus in den Begleitchat gegeben, unverändert abgelegt.
+
+## Anspruch
+
+übernommen (ChatGPT, ungeprüft). Beweisvorschlag für R_K(⟨5,2,5⟩) ≥ 38 über jedem Körper; mit Hopcroft–Kerr also 38 bis 40. Weg: Bei r = 37 erzwingen Yangs Ungleichungen Gleichheit. Eine präzisierte Sternabschätzung h ≥ l + 2ρ + δ liefert dann δ = 0 und einen gemeinsamen eindimensionalen Kern aller F_i. Daraus folgt eine generische Symmetrie b(Ex) = μ ⊙ a(x). Die Ableitungs- und Quadrikenmethode aus Satz C des ⟨4,2,4⟩-Beweises schließt sie aus: 15 Quadriken, aber dim P ≤ 12.
+
+## Was der Begleitchat nachgesehen hat
+
+hergeleitet (Prosa, eigene Durchsicht, keine vollständige Gegenlesung).
+
+- Yangs Gl. (1) (arXiv:2609.14393v3, abgerufen 14.12.2026) lautet (n−1)·dim U + dim U^∧(n−1) − dim ker H ≤ rk L + (n−1)·dim(ker W/J). Für n = 5, r = 37: dim U = 5, dim U^∧4 = 6·5 = 30, dim(ker W/J) = 12 − 5 = 7. Das gibt 20 + h ≤ l + 28, wie im Text.
+- Yangs Lemma 13 (h ≥ 2ρ + l für n = 5) und Lemma 14 (ρ ≥ 4) zusammen mit Gl. (1) erzwingen schon die Gleichheit ρ = 4, h = l + 8. r = 37 ist also genau Yangs Gleichheitsfall; neu ist der Zusatz δ.
+- Nachvollzogen ohne Fehlerfund: die Sternrechnung (2) und (3) einschließlich dim H(Γ) = 3ρ + δ; ρ ≥ 4 aus SN-L; (5) und (S); die Identitäten (6) und (7) mit ihren Vorzeichen; §4.2 (Monome landen in P); §4.3 in beiden Charakteristiken.
+- Nicht selbst geprüft: Yangs Lemma 6 (starke Normalisierung) und Lemma 10 im Wortlaut. Laut Abruf ist die Definition von Φ in der HTML-Fassung verstümmelt; der Text stützt sich auf Gl. (1) als Ungleichung.
+- Literatur: eine kurze Websuche (14.12.2026) fand keine frühere Schranke 38 für ⟨5,2,5⟩; Yang selbst nennt ⟨5,2,5⟩ nicht. Das ist keine Literaturwache.
+
+## Einschätzung
+
+hergeleitet (Prosa). Kurz, geschlossen und in den Einzelschritten nachrechenbar. Er stützt sich auf schon formalisierte Methoden (Satz C, Transposition bei ⟨4,2,4⟩). Wenn er trägt, ist das eine neue Schranke für ein klassisches Format und ein Kandidat für ein Lean-Paket und einen späteren Eintrag.
+
+## Nächste Schritte
+
+offen.
+
+1. Unabhängige Gegenlesung durch Fable (über die Claude-App), danach durch ein Nicht-Claude-Modell, zuerst §2.1 und §4.
+2. Literaturwache zu ⟨5,2,5⟩ und zu Arbeiten, die Yang zitieren.
+3. Danach Entscheidung über ein Lean-Paket.

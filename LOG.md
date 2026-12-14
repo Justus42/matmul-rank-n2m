@@ -7057,3 +7057,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Als Nächstes: Gegenlesung der Prosa von NEU (§3, dann §4 und §5) durch ein Nicht-Claude-Modell, danach die Brücke auf (8,1).
 - Verbrauch: eine Claude-Code-Sitzung außerhalb der Stufe (Nachbau), keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinundachtzigster Teil: Neon zu D1–D3, Beweisvorschlag für ⟨5,2,5⟩
+
+- Gegenlesung Gemini 4 Neon (Antigravity, Reasoning High) zu §3 von `chatgpt-a10-zwei-sondergeraden-global.md`, abgelegt als `erkundung/char2-allgemein/antigravity-gegenlesung-a10-d1-d3.md`: D1, D2 und D3 tragen, einschließlich U_L = ker κ(P) an einfach markierten Punkten, der Blocksumme 6 und des Einerblock-Arguments.
+- Abgelegt (ChatGPT, unverändert, ungeprüft): `erkundung/n2n/chatgpt-525-gemeinsamer-kern.md`, Beweisvorschlag für R_K(⟨5,2,5⟩) ≥ 38 über jedem Körper. Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-525.md`: Yangs Gl. (1) mit den Zahlen für ⟨5,2,5⟩ abgeglichen, Einzelschritte durchgesehen ohne Fehlerfund; keine vollständige Gegenlesung.
+- Als Nächstes: Fable-Gegenlesung von ⟨5,2,5⟩ über die Claude-App; bei A₁₀ Neon zu §4 von NEU.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
