@@ -197,7 +197,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
   - Quadrat, R ≥ n² + 3n − 2 für n ≥ 5: **Lean in der Erkundung** (`n2n/lean/paket-quadrat/`, Hauptsatz `square_rank_ge`, nur Standardaxiome, Aussagen-Abgleich nur lokal). Prosa von ChatGPT, **gegengelesen durch Opus** (PR #1116, #1117).
   - Rechteck, m > n ≥ 5: **gegengelesen durch Opus** (PR #1126), dazu zwei unabhängige ChatGPT-Läufe; Fassung über die Zählung als Rückfall für einen kleineren Bereich.
   - Katalogabgleich (78 Formate bis 16): kein Gegenzeuge (**gerechnet** in Stichproben).
-  - Fall n = 4: R(⟨4,2,4⟩) = 26 **geprüft (B-034)**; die Kette greift dort nicht (Lesenotiz `n2n/begleitchat-lesenotiz-allgemein.md`). Für ⟨4,2,m⟩ allgemein: Dossier `n2n/dossier-n4-yang-plus-eins.md`; Zweikernbarriere (I1, P7, K5) schließt bei Länge 6m + 1 die Profile δ = 0, ρ ≤ 4 für m ≥ 6 aus (`n2n/chatgpt-n4-abstieg.md`, **nur Prosa**, vom Begleitchat nachgerechnet); Abstieg um sechs Produkte offen; Rest fast ganz bei δ ≥ 1.
+  - Fall n = 4: R(⟨4,2,4⟩) = 26 **geprüft (B-034)**; die Kette greift dort nicht (Lesenotiz `n2n/begleitchat-lesenotiz-allgemein.md`). Für ⟨4,2,m⟩ allgemein: Dossier `n2n/dossier-n4-yang-plus-eins.md`; Zweikernbarriere (I1, P7, K5) schließt bei Länge 6m + 1 die Profile δ = 0, ρ ≤ 4 für m ≥ 6 aus (`n2n/chatgpt-n4-abstieg.md`, vom Begleitchat nachgerechnet, **gegengelesen durch Neon**: trägt; die Datei der Gegenlesung liegt noch nicht im Repo); Abstieg um sechs Produkte offen; Rest fast ganz bei δ ≥ 1.
 - **Maßgebliche Dateien:**
   - `erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md`
   - `erkundung/n2n/lean/paket-quadrat/`

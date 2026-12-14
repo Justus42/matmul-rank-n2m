@@ -2,7 +2,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 # Auftrag an ChatGPT: Zweikernbarriere für s-dimensionale Kerne bei ⟨4,2,m⟩
 
-Repo (nur lesen): github.com/Justus42/matmul-rank-n2m, Lesestand COMMIT. Lies `erkundung/n2n/chatgpt-n4-abstieg.md` (deine Vorarbeit, §1 und §3) und `erkundung/n2n/begleitchat-lesenotiz-n4-abstieg.md`. Die Gegenlesung durch Antigravity (Neon) hat §3 bestätigt: (QS) gilt für jedes m, (I1) trägt auch in Charakteristik 2, (K5) und dim ℬ′ = 6 bei δ = 0, ρ = 4 tragen.
+Repo (nur lesen): github.com/Justus42/matmul-rank-n2m, Lesestand 15189db19744b97ee5f3eb3ea46ead7b5cf815df. Lies `erkundung/n2n/chatgpt-n4-abstieg.md` (deine Vorarbeit, §1 und §3) und `erkundung/n2n/begleitchat-lesenotiz-n4-abstieg.md`. Die Gegenlesung durch Antigravity (Neon) hat §3 bestätigt: (QS) gilt für jedes m, (I1) trägt auch in Charakteristik 2, (K5) und dim ℬ′ = 6 bei δ = 0, ρ = 4 tragen.
 
 **Ziel (nur eins, Beweis):** Eine untere Schranke für dim(𝒜 ⊙ b(D)) als Funktion von s = dim D ≥ 2, also für den Spann der Bilder b(E_y(X)) über alle y ∈ D.
 
