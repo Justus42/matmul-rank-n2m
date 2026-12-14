@@ -7370,3 +7370,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte: Strang 5 nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine Antigravity-Anfrage (Abo); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebzehnter Teil: Fast-Gleichheitsfall, Büschelschranke, Berichtigung der Zählungen
+
+- Gegenlesung des Gleichheitsfalls bei δ ≥ 1 durch Antigravity (Neon, PR #1173): alle drei Punkte „trägt“.
+- Abgelegt: `erkundung/n2n/chatgpt-n4-fastgleichheit.md` (ChatGPT, Abo, Lesestand `393177c`) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-n4-fastgleichheit.md`. Anspruch: dim D = m − 6 ist bei Länge 6m + 1 für m ≥ 8 unmöglich; damit erzwingt dim D ≥ 2 für m ≥ 8 dim D ≤ m − 7. Vom Begleitchat Schritt für Schritt nachgerechnet, einschließlich der Invarianz beim Basiswechsel.
+- Neu vom Begleitchat (nicht gegengelesen): Büschelschranke q ≤ 2ρ − δ aus Z_i = 0 und C_iB_i = 0, daraus mit (1) und (S) δ ≤ 2 bei Länge 6m + 1; bei δ = 2 gilt jede Ungleichung mit Gleichheit.
+- Berichtigung: Die Profilzählungen vom 14.12. (Dossier §4, Lesenotizen, Fable-Auftrag) haben δ ≤ 2 ohne Begründung angenommen; ab m = 8 lassen (1) und (S) allein auch δ ≥ 3 zu (m = 8: 39 statt 38, m = 12: 147 statt 131). Die Büschelschranke begründet δ ≤ 2 nachträglich. Die Beweise von ChatGPT zählen nicht und sind nicht berührt.
+- Rest nach Rechnung des Begleitchats: bei m = 8 ein Zahlenprofil (3, 7, 10, 2) mit dim D = 1; allgemein die δ = 2-Familie (ρ, 3ρ − 2, 3ρ + 1, 2) und dim D = m − 7 ab m = 9 (m = 12: sieben Profile, m = 14: zwölf).
+- Aufträge abgelegt: `erkundung/n2n/auftrag-antigravity-gegenlesung-fastgleichheit.md` (Neon, mit der Büschelschranke) und `erkundung/n2n/auftrag-chatgpt-delta-zwei.md` (ChatGPT), noch nicht vergeben.
+- Landkarte: Strang 5 nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo, eine Antigravity-Anfrage (Abo); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
