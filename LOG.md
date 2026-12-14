@@ -7392,3 +7392,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte: Strang 5 nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneunzehnter Teil: kleine Kerne, Stand ⟨4,2,m⟩ für m = 6 bis 9
+
+- Gegenlesung von δ = 2, Kettenschluss m = 8, 9 und Mehrkernschranke durch Antigravity (Neon, PR #1177): alle vier Punkte „trägt“. Der vierte Punkt (P_s) stand nicht in der abgelegten Auftragsdatei `auftrag-antigravity-gegenlesung-delta-zwei.md`, sondern nur in der Fassung, die der Begleitchat Justus im Chat gab.
+- Abgelegt: `erkundung/n2n/chatgpt-n4-kleine-kerne.md` (ChatGPT, Abo, Lesestand `b32be3c`) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-n4-kleine-kerne.md`. Anspruch: Die fünf Profile mit dim D = 1 bei m = 6, 7 sind unmöglich; Werkzeuge (Qmin) aus dem Quadrikenraum und ein Stern-Invarianz-Lemma (SI). Vom Begleitchat nachgerechnet; dazu Kettenschluss des Begleitchats, dass diese fünf Profile genau der Rest bei m = 6, 7 sind.
+- Stand in Prosa: R_K(⟨4,2,m⟩) ≥ 6m + 2 für m = 6, 7, 8, 9 (38, 44, 50, 56) über jedem Körper. Abgleich mit Lille (Abruf 14.12.2026): beste Verfahren 39, 45, 51, 58; kein Widerspruch.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-antigravity-gegenlesung-kleine-kerne.md` (Neon) und `erkundung/n2n/auftrag-chatgpt-literaturwache-n4.md` (ChatGPT), noch nicht vergeben.
+- Landkarte: Strang 5 nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo, eine Antigravity-Anfrage (Abo), drei Abrufe der Lille-Seiten durch den Begleitchat; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
