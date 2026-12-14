@@ -7272,3 +7272,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-diagnose-und-produkt.md`. Übergabe ergänzt (Nachtrag 14.12.2026, 14:50 Uhr).
 - Verbrauch: eine Claude-Code-Sitzung, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechster Teil: Produktvariante
+
+- Abgelegt: `erkundung/n2n/chatgpt-produktvariante.md` (Vorschlag von Dot, ausgearbeitet von ChatGPT im Abo) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-produktvariante.md`.
+- Inhalt: Steigungszusatz über festem 𝔽_q mit Nenner q²+q statt q³, für n ≥ 5 und mit neuer Ungleichung κ ≤ t auch für n = 4. Vom Begleitchat nachgerechnet; Gegenlesung steht aus.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 15 Uhr).
+- Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
