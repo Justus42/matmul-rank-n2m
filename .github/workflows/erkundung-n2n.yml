@@ -1,6 +1,7 @@
-# Build the Lean packages under erkundung/steigung-150-31/lean/paket-a9-*/.
+# Build the Lean packages under erkundung/n2n/lean/ (paket-quadrat, paket-rechteck).
 #
-# The files named in erkundung/steigung-150-31/lean/paket-a9-module.txt are copied into
+# For each package (matrix entry), the files named in erkundung/n2n/lean/<package>-module.txt
+# are copied into
 # lean/YangBounds/ of the runner's checkout (never over a differing file) and built with
 # `lake build` for exactly the listed modules. The run fails on a build error, on any
 # "declaration uses 'sorry'" warning in the listed modules and if a theorem of these modules
@@ -18,6 +19,8 @@ on:
       - ".github/scripts/erkundung_pakete.py"
       - "erkundung/n2n/lean/paket-quadrat-module.txt"
       - "erkundung/n2n/lean/paket-quadrat/**"
+      - "erkundung/n2n/lean/paket-rechteck-module.txt"
+      - "erkundung/n2n/lean/paket-rechteck/**"
   push:
     branches: [main]
     paths:
@@ -25,6 +28,8 @@ on:
       - ".github/scripts/erkundung_pakete.py"
       - "erkundung/n2n/lean/paket-quadrat-module.txt"
       - "erkundung/n2n/lean/paket-quadrat/**"
+      - "erkundung/n2n/lean/paket-rechteck-module.txt"
+      - "erkundung/n2n/lean/paket-rechteck/**"
 
 permissions:
   contents: read
@@ -35,7 +40,11 @@ concurrency:
 
 jobs:
   build:
-    name: Build listed packages and report axioms
+    name: Build ${{ matrix.package }} and report axioms
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [paket-quadrat, paket-rechteck]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     defaults:
@@ -43,7 +52,7 @@ jobs:
         shell: bash
         working-directory: lean
     env:
-      MODULE_LIST: erkundung/n2n/lean/paket-quadrat-module.txt
+      MODULE_LIST: erkundung/n2n/lean/${{ matrix.package }}-module.txt
     steps:
       - uses: actions/checkout@v4
 
