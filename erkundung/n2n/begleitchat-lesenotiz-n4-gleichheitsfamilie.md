@@ -28,12 +28,12 @@ Keine Lücke gefunden. Der Beweis stützt sich auf (1) und (S) für allgemeines 
 
 | m | Rest | davon δ = 0 | davon nur mit s = m − 5 möglich |
 |---|---|---|---|
-| 6 | 5 | 0 | 4 |
+| 6 | 5 | 0 | 4 (dort s = 1, also kein Gleichheitsfall) |
 | 8 | 15 | 0 | 9 |
 | 10 | 28 | 0 | 10 |
 | 12 | 49 | 1 | 10 |
 
-Der Zweig δ = 0 ist damit bis m = 10 leer, danach bleiben einzelne Profile mit ρ ≥ 6 (bei m = 12 nur (6, 12, 15, 0)). Im Zweig δ ≥ 1 ist bei kleinem m fast jedes Restprofil ein Gleichheitsfall dim D = m − 5, also 𝒜 ⊙ b(D) = ℬ und dim U = 5, wie in der Gleichheitsfamilie. Der Unterschied: Bei δ ≥ 1 ist D nicht der Kern von F₁, f₁ auf U also nicht injektiv. Gerade das benutzt der Fall m = 8.
+Der Zweig δ = 0 ist damit bis m = 10 leer, danach bleiben einzelne Profile mit ρ ≥ 6 (bei m = 12 nur (6, 12, 15, 0)). Im Zweig δ ≥ 1 ist ab m = 7 ein großer Teil der Restprofile ein Gleichheitsfall dim D = m − 5 ≥ 2 (bei m = 8 neun von fünfzehn), also 𝒜 ⊙ b(D) = ℬ und dim U = 5, wie in der Gleichheitsfamilie. Der Unterschied: Bei δ ≥ 1 ist D nicht der Kern von F₁, f₁ auf U also nicht injektiv. Gerade das benutzt der Fall m = 8.
 
 ## Einschätzung
 
