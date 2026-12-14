@@ -1,0 +1,25 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für .github/workflows/erkundung-n2n.yml (Matrixeintrag paket-rechteck).
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Jede Etappe des Pakets paket-rechteck ergänzt hier nur ihre eigenen Zeilen.
+
+# Abhängigkeiten aus paket-quadrat (unverändert; RectGeneric importiert SquareGeneric,
+# RectEnd importiert SquareEnd für den Fall m = n)
+n2n/lean/paket-quadrat/SquareEquality.lean
+n2n/lean/paket-quadrat/SquareSymm.lean
+n2n/lean/paket-quadrat/SquareKern.lean
+n2n/lean/paket-quadrat/SquareGeneric.lean
+n2n/lean/paket-quadrat/SquareEnd.lean
+
+# Etappe 1: Gleichheitsschluss, Kettenlemma, (R) und (14), Familie und Verkürzung,
+# generischer Punkt mit m Spalten, Endschluss und Lösungsdatei
+# RectStatements.lean steht absichtlich nicht hier: Als Aussagen-Datei enthält sie
+# sorry und deklariert dieselben Namen wie RectSolution.lean.
+n2n/lean/paket-rechteck/RectEquality.lean
+n2n/lean/paket-rechteck/RectChain.lean
+n2n/lean/paket-rechteck/RectKern.lean
+n2n/lean/paket-rechteck/RectFamily.lean
+n2n/lean/paket-rechteck/RectGeneric.lean
+n2n/lean/paket-rechteck/RectEnd.lean
+n2n/lean/paket-rechteck/RectSolution.lean
