@@ -7082,3 +7082,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Als Nächstes: Lean-Erkundungspaket (Freigabe Justus), Literaturwache.
 - Verbrauch: eine Claude-Code-Sitzung außerhalb der Stufe (Gegenlesung mit Nachtrag), keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertvierundachtzigster Teil: Literaturwache zu den quadratischen Formaten abgelegt
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; Auftrag aus dem Begleitchat): `erkundung/n2n/chatgpt-literaturwache-2026-12-14.md`, Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-literaturwache.md`.
+- Keine frühere Schranke n² + 3n − 2 gefunden (begrenzte Suche, Zitationsindizes nicht abrufbar). Obergrenzen 56 (n = 6) und 76 (n = 7, char ≠ 3) unter Hopcroft–Kerr.
+- Bauplan für das Lean-Erkundungspaket liegt als PR #1119 vor (Claude Code); Antworten des Begleitchats auf die Rückfragen im Chat.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
