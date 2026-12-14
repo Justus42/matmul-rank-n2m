@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Übergabe des Begleitchats außerhalb der Stufen (Stand 13.12.2026, 12:45 Uhr; ältere Teile vom 13. früh, 12., 10. und 09.12.2026)
+# Übergabe des Begleitchats außerhalb der Stufen (Stand 14.12.2026, 13:30 Uhr; ältere Teile vom 13., 12., 10. und 09.12.2026)
 
 Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. Sie fasst Rolle, Regeln, Stand und offene Punkte zusammen. Maßgeblich bleiben `PROTOKOLL.md`, `CLAUDE.md` und `LOG.md`.
 
@@ -49,7 +49,42 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - **Weitere Modelle über die Bridge:** `openai/gpt-6.2-sol` (ein Viertel des Astra-Preises), Kimi, DeepSeek. Astra-Läufe kosteten zuletzt rund 0,50 US-$.
 - **Gemini-App:** Prompts kurz halten, sonst bricht die Antwort ab; Formeln als Text verlangen. Die Begleitdatei anhängen.
 
-## Neuester Stand (13.12.2026, 21 Uhr) – zuerst lesen
+## Neuester Stand (14.12.2026, 13:30 Uhr) – zuerst lesen
+
+Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas anderes steht. Alles hier ist außerhalb der Stufen und ungeprüft; Status setzt nur Justus.
+
+### Erledigt seit dem 13.12. abends
+
+- Merge `stufe16` → `main` (#1130) und Paket O (#1094) von Justus gemergt. Alle Läufe auf `742d44e` grün (Lean build, Zweitlauf, Comparator, B-016, Erkundung n2n, A₉).
+- Alle PRs bis #1138 gemergt. Letzter LOG-Teil: der 495. (dieser PR). Der nächste ist der **496.**
+- Vorlage zur Korrektur von `review.notes` (Commit `bebced2` statt `0599b77`): `erkundung/stufe16/yaml-korrektur/` und `s16-08-auftrag-laufangaben.md` (#1106). Sie wird erst als Version 2 derselben Palomar-ID eingereicht, gebündelt mit der nächsten Änderung und nur nach Freigabe.
+
+### Wartet
+
+- **Palomar:** Registrierung beantragt am 13.12.2026 um 21:08:18 UTC, ID stand am 14.12. mittags noch aus. Sobald sie da ist: ID ins LOG, dann README neu ordnen (Auftrag an Claude Code/Opus, englisch, „proved“ nur laut `STATUS.md`, Forschungsfelder getrennt darstellen).
+- **Abschluss von Stufe 16:** Die Läufe sind grün. Fällig ist ein Entwurf für STATUS und LOG zum Stufenende. Das Verschieben nach `archiv/` nur auf Anweisung von Justus (Regel 8). Den Zweig `stufe16` nicht löschen.
+
+### Mathematik (alles ungeprüft)
+
+- **⟨n,2,n⟩, n ≥ 5:** R ≥ n²+3n−2, in Lean unter `erkundung/n2n/lean/paket-quadrat/` (Hauptsatz `square_rank_ge`, Workflow „Lean build (erkundung n2n)“, nur Standardaxiome). Aussagen-Datei im Challenge-Format, Abgleich bisher nur lokal.
+- **⟨n,2,m⟩, m > n ≥ 5:** R ≥ (n+2)m+n−2 in Prosa (`erkundung/n2n/chatgpt-rechteck-*.md`), von Opus gegengelesen, Katalogabgleich ohne Gegenzeugen. Lean dafür: zwei bis drei Claude-Code-Sitzungen, noch nicht beauftragt.
+- **⟨4,2,5⟩:** R ≥ 32 über jedem Körper, jetzt als Gesamtfassung `erkundung/chatgpt-425-geschlossene-beweisfassung.md` mit L1 und L2. Vorher drei Gegenlesungen der Einzelteile (ChatGPT, Neon für Satz Z, Opus mit Skripten, #1137). Obergrenze 32 bei Charakteristik ≠ 2 (AlphaEvolve, Nenner 2). In Charakteristik 2 ist der Rang 32 oder 33 (33 laut Kauers–Moosbauer). Literaturwache: kein früherer Beweis von 32 gefunden; Grenzrang ≤ 31 über ℂ (Dumitriu et al.). Nicht formalisiert; Lean bräuchte Ersatz für die algebraische Geometrie in Satz B.
+- **⟨5,2,5⟩ bei Länge 38 (Yang + 2):** 82 Profile, Gruppe Q fällt, T1–T3 und V brauchen neue Ideen. Geparkt (`erkundung/n2n/chatgpt-525-r38-sternprofile.md`).
+- **⟨3,2,m⟩ (Hauptlinie):** Steigung zwischen 1626/335 und 54/11. Moonshot V §3 hat eine Lücke (Division durch B₀(t)); die Reparatur brächte nur 233/48. A₁₀ und m = 12 liegen als ChatGPT-Vorarbeit unter `erkundung/char2-allgemein/` und `erkundung/chatgpt-m12-defektreduktion.md`.
+
+### Vorschläge, mit Justus besprochen, noch nicht beauftragt
+
+1. Gegenlesung der Gesamtfassung ⟨4,2,5⟩ durch ein Nicht-ChatGPT-Modell, Schwerpunkt B2 (Transversalität) und die Neuwahl des Basispunkts in C2. Vorschlag: Opus über Claude Code; Neon nur mit enger Teilfrage zu B2.
+2. Meldung nach außen (Leaps in Bounds, über ℂ definiert, kennt das Projekt schon): erst nach dieser Gegenlesung und einem Preprint; die Mail schreibt Justus selbst (Regel 9). Immer „Tensorrang“, nie „Grenzrang“. KI-Urheberschaft offen nennen.
+3. Flip-Graph-Suche (Claude Code) modulo 2 für ⟨2,4,5⟩ mit 32 und über GF(4); dasselbe Werkzeug für ⟨3,2,m⟩, m um 12 bis 16, gegen die Obergrenze 54/11. Vorher prüfen, was Kauers und Kollegen für diese Formate schon durchsucht haben.
+4. Billige Vorarbeit für ChatGPT: Tabelle der besten Verhältnisse R(⟨4,2,m⟩)/m aus dem Katalog. Asymptotisch liegt die Steigung bei n = 4 zwischen 6 (Yang) und höchstens 6,4.
+
+### Arbeitsweise, neu seit dem 14.12.
+
+- Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.
+- Gegenlesungen bevorzugt durch Opus (Claude Code); Fable nur für neue Ideen oder wenn es darauf ankommt.
+
+## Stand 13.12.2026, 21 Uhr (älter)
 
 Außerhalb der Stufen, vorbehaltlich einer Prüfung nach Abschnitt 5. Stufe 16 läuft noch (Protokoll 0.20, ohne Orchestrator). Die Abschnitte darunter gelten weiter, soweit hier nichts anderes steht. Der Abschnitt „Nach der Einreichung vormerken“ (18 Uhr) ist jetzt fällig.
 
@@ -64,7 +99,7 @@ Außerhalb der Stufen, vorbehaltlich einer Prüfung nach Abschnitt 5. Stufe 16 l
   4. Danach die Vormerkungen von 18 Uhr: zuerst Gegenlesung Moonshot IV–VI, dann die übrigen ChatGPT-Vorarbeiten, ein möglicher zweiter Eintrag (Konstruktionssatz, 54/11).
 - **Eigene Läufe** auf `0599b77` gestartet (Lean build 49156332635, Comparator 49156332655, Zweitlauf 49156332633); Ergebnis im neuen Fenster nachsehen.
 
-## Neuester Stand (13.12.2026, 12:45 Uhr)
+## Stand 13.12.2026, 12:45 Uhr (älter)
 
 Alles außerhalb der Stufen und vorbehaltlich einer Prüfung nach Abschnitt 5. Der nächste LOG-Teil ist der **vierhunderteinundsiebzigste**. Die Abschnitte darunter gelten weiter, soweit hier nichts anderes steht. Fachlicher Stand der Pappus-Ergebnisse: Lesenotiz `steigung-fuenf/pappus/begleitchat-lesenotiz-fable-dichte-bloecke.md`, §§25–30.
 
