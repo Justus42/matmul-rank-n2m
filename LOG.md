@@ -7412,3 +7412,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte: Strang 5 nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine Antigravity-Anfrage (Abo); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhunderteinundzwanzigster Teil: Beweisfassung ⟨4,2,m⟩, Hinweise zur Unabhängigkeit und zu Palomar
+
+- Abgelegt: `erkundung/n2n/chatgpt-n4-beweisfassung.md` (ChatGPT, Abo, Lesestand `d81a553`), zusammenhängende Fassung von R_K(⟨4,2,m⟩) ≥ 6m + 2 für m = 6 bis 9. ChatGPT meldet keine Lücke beim Zusammenfügen; die Abweichungsliste nennt nur redaktionelle Änderungen. Der Begleitchat hat Fallbaum und Bilanz (§§5, 6) stichprobenartig mit seinen Lesenotizen abgeglichen und keinen Unterschied gefunden.
+- Hinweis von Justus: Alle Neon-Gegenlesungen (#1167, #1171, #1173, #1175, #1177, #1179) stammen aus einer einzigen Antigravity-Sitzung; sie sind also nicht voneinander unabhängig.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-fable-gesamtlesung-n4.md` (Fable über Claude Code, Gesamtlesung am Stück; Wahl von Justus), noch nicht vergeben.
+- Hinweis von Justus: Pro Repo nimmt Palomar nur eine Einreichung gleichzeitig an. Reihenfolge damit: B-043 (Antrag 13.12., noch ohne Reaktion), dann die Ziele der Stufe 17 nacheinander.
+- Vorschlag von Dot (nicht im Repo, nicht gegengelesen): Verschärfung der Produktvariante (Strang 8) für ⟨4,2,m⟩ über F_q von ε = 2/(18(q² + q) − 5) auf 4/(27(q² + q) − 1), über F₂ also von 2/103 auf 4/161; die aufgerundete Schranke schlüge Yang dann ab m = 41 statt m = 52. Arithmetik vom Begleitchat nachgerechnet, der Schritt in §2.2 nicht. Mitnehmen beim nächsten Check der endlichen Schranke.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
