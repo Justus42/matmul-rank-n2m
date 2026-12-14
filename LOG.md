@@ -7333,3 +7333,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte: Stränge 5 und 10 nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo; die Flip-Graph-Sitzung ist eine Claude-Code-Sitzung (acht Kernstunden); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdreizehnter Teil: Gegenlesung der Zweikernbarriere, Aufträge Mehrkern und Musteranalyse
+
+- Gegenlesung durch Antigravity (Gemini 4 Neon, Reasoning hoch, Lesestand `fcc3050`) nach `erkundung/n2n/auftrag-antigravity-gegenlesung-zweikern.md`, laut Zusammenfassung, die Justus in den Begleitchat gegeben hat: alle drei Punkte „trägt“ ((QS) für jedes m; (I1) auch in Charakteristik 2; (K5) und dim ℬ′ = 6 bei δ = 0, ρ = 4). Hinweis von Neon: Der Gesamtausschluss von δ = 0 bei m = 6 und 7 hängt zusätzlich an den Profilungleichungen (1) und (S) der ⟨4,2,5⟩-Fassung, die nicht mitgelesen wurden. Die Datei `erkundung/n2n/antigravity-gegenlesung-zweikern.md` liegt noch nicht im Repo.
+- Abgelegt: `erkundung/n2n/auftrag-chatgpt-mehrkern.md` (Schranke für dim(𝒜 ⊙ b(D)) bei s-dimensionalem Kern; f(s) > (3s + 7)/2 schlösse den Zweig δ = 0 für alle m ≥ 6) und `erkundung/auftrag-fable-musteranalyse.md` (offener Auftrag an Fable mit in sich geschlossenem Dossier über alle Stränge). Beide noch nicht vergeben.
+- Landkarte: Strang 5 nachgeführt.
+- Verbrauch: eine Antigravity-Anfrage (Abo); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
