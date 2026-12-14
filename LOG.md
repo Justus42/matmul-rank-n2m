@@ -7341,3 +7341,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte: Strang 5 nachgeführt.
 - Verbrauch: eine Antigravity-Anfrage (Abo); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierzehnter Teil: Mehrkernschranke, Musteranalyse, Gleichheitsfamilie
+
+- Abgelegt: `erkundung/n2n/chatgpt-n4-mehrkern.md` (ChatGPT, Abo, Lesestand `15189db`) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-n4-mehrkern.md`. Ergebnis: dim(𝒜 ⊙ b(D)) ≥ s + 5 für jeden Kern der Dimension s ≥ 2; ein Polynommodell zeigt, dass mehr aus (SN), (S_y), Linearität und (QS) allein nicht folgt. Vom Begleitchat nachgerechnet, das Modell auch über F₁₀₀₀₇ für s = 2 bis 6.
+- Musteranalyse von Fable: PR #1168 (`erkundung/fable-musteranalyse.md`), in derselben Lesenotiz abgeglichen. Fables Modellwert 8 bei s = 3 stimmt mit s + 5 überein; Fables Vermutung „≥ 10 bei s = 4“ ist durch das Polynommodell (Wert 9) im abstrakten Rahmen widerlegt. Graph-Buchführung, Vermutungen zu m = 10 bis 12 und zu den Körpereffekten nicht nachgesehen; nach Fable liest ein Nicht-Claude-Modell.
+- Neue Schnittstelle: Bei δ = 0 und ρ = 5 gilt 𝒜 ⊙ b(D) = ℬ für jedes m ≥ 8 (Gleichheitsfamilie); bis m = 10 sind das alle offenen Profile mit δ = 0.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-chatgpt-gleichheitsfamilie.md` (Ausschluss über (R), W oder Yangs Gleichung (1)), noch nicht vergeben.
+- Landkarte: Strang 5 nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo, eine Fable-Sitzung (Claude Code); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
