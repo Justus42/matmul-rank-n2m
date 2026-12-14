@@ -113,6 +113,12 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - Abgelegt: Definitionsabgleich mit Leaps (ChatGPT, trägt laut Text) und n = 6 über festen endlichen Körpern (ChatGPT, 323/40 über 𝔽₂), je mit Lesenotiz. Koeffizienten-Export (Claude Code) ist vergeben, Ergebnis steht aus.
 - Nächster ChatGPT-Auftrag: Konsistenztest der Spektralschranke bei n = 3 und Reichweite für allgemeines n (`erkundung/n2n/auftrag-chatgpt-spektralschranke-reichweite.md`).
 
+### Nachtrag 14.12.2026, 14:15 Uhr
+
+- #1144 (Koeffizienten-Export, Claude Code) und #1145 sind gemergt. Letzter LOG-Teil: der 500. Der nächste ist der **501.**
+- Export unabhängig nachgerechnet (eigener Prüfer in Leaps-Konvention, GF(2)/GF(3) modulo p); Lille-Einzelseiten zeigen 65 für m = 13 und 80 für m = 16. Damit ist die Vorarbeit für Leaps und Lille technisch fertig; Meldung erst nach der Palomar-ID und nur durch Justus.
+- Offen: ChatGPT-Auftrag Spektralschranke (Ergebnis steht aus); danach Forschung: Flip-Graph-Suche für ⟨3,2,m⟩ (Vorschlag 3).
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.

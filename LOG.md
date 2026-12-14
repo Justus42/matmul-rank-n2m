@@ -7225,3 +7225,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 14 Uhr).
 - Verbrauch: keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertster Teil: Koeffizienten-Export nachgerechnet
+
+- Claude-Code-Sitzung (Opus) hat den Koeffizienten-Export abgelegt (PR #1144, gemergt von Justus): 17 Bausteine, Prüf- und Bauskripte, acht Zeugen im Format von Leaps in Bounds unter `erkundung/katalog-export/`.
+- Vom Begleitchat nachgerechnet: alle acht Zeugen mit eigenem Prüfer in der Konvention von Leaps; GF(2)- und GF(3)-Bausteine modulo p; `pruefe.py` und `baue.py` laufen durch. Lesenotiz `erkundung/katalog-export/begleitchat-lesenotiz.md`, Prüfskript `erkundung/katalog-export/begleitchat-gegenpruefung-leaps.py`.
+- Lille-Einzelseiten (Abruf 14.12.2026): ⟨2×3×13⟩ mit 65, ⟨2×3×16⟩ mit 80.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 14:15 Uhr).
+- Verbrauch: eine Claude-Code-Sitzung, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
