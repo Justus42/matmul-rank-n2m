@@ -102,6 +102,11 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - **Palomar:** Registrierung weiter ausstehend (Stand 13:36 Uhr).
 - **Justus:** ⟨4,2,5⟩ hat keinen Vorrang; eine elegantere Lean-Lösung später ist willkommen.
 
+### Nachtrag 14.12.2026, 13:50 Uhr
+
+- **Ende der Stufe 16** als Schreibhand eingetragen (STATUS, LOG), mit diesem PR; der Merge durch Justus gilt als seine Feststellung. Die Palomar-ID wird nachgetragen, sobald sie da ist. Archiv-Verschiebung nur auf seine Anweisung.
+- **Plan von Justus:** Vorarbeit für Leaps und Lille (Koeffizienten-Export, Definitionsabgleich), danach zügig zurück zur Forschung.
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.

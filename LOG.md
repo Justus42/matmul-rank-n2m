@@ -7207,3 +7207,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 13:45 Uhr).
 - Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Stufe 16, Ende der Stufe (Begleitchat als Schreibhand)
+
+- **Fertig-Kriterium** (Protokoll Abschnitt 3, Stufe 16: jeder Satz des Ziels nach 5.1 geprüft) ist erfüllt: alle neun Sätze in `ChallengePappus.lean` als B-043, Status gesetzt von Justus am 13.12.2026. Die Registrierung bei Palomar gehört nicht zum Kriterium. Feststellung des Stufenendes von Justus am 14.12.2026; damit wird angehalten (Abschnitt 4).
+- **Stand bei Ende:** Schlusslauf auf `bebced2` grün. Einreichung bei Palomar aus `0599b77` (13.12.2026, 19:58:25 UTC), Registrierung beantragt um 21:08:18 UTC; die Palomar-ID stand am 14.12.2026, 13:40 MEZ, noch aus. Merge von `stufe16` nach `main` mit Pull Request 1130 (`742d44e`, 14.12.2026, 09:32:53 UTC), Läufe dort grün.
+- **Nach dem Ende offen, außerhalb der Stufe:** Palomar-ID in `STATUS.md`, `pruefvermerke/README.md` und README nachtragen; Berichtigung von `review.notes` als neue Version derselben ID (Vorlage `erkundung/stufe16/yaml-korrektur/`, Auftrag S16-08), nur nach Freigabe durch Justus und gebündelt mit der nächsten Änderung.
+- **Verbrauch der Stufe:** 6 Claude-Code-Sitzungen von 10 (dazu S16-07), Fremdmodell-Anfragen 3 von 3. Keine Subagenten.
+- `STATUS.md` und `LOG.md` bleiben an ihrem Platz; das Verschieben nach `archiv/` nur auf Anweisung von Justus (Regel 8). Der Zweig `stufe16` wird nicht gelöscht.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
