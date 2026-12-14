@@ -119,6 +119,12 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - Export unabhängig nachgerechnet (eigener Prüfer in Leaps-Konvention, GF(2)/GF(3) modulo p); Lille-Einzelseiten zeigen 65 für m = 13 und 80 für m = 16. Damit ist die Vorarbeit für Leaps und Lille technisch fertig; Meldung erst nach der Palomar-ID und nur durch Justus.
 - Offen: ChatGPT-Auftrag Spektralschranke (Ergebnis steht aus); danach Forschung: Flip-Graph-Suche für ⟨3,2,m⟩ (Vorschlag 3).
 
+### Nachtrag 14.12.2026, 14:20 Uhr
+
+- #1146 gemergt. Letzter LOG-Teil: der 501. Der nächste ist der **502.**
+- **Spektralschranke (ChatGPT):** Konsistenztest bei n = 3 bestanden (Yangs Satz 2 erst ab n = 4; Vorzeichen in der Sternabschätzung). Über festem 𝔽_q: ε_{n,q} = (n−3)/((n−1)q³) für n ≥ 5, neu ε_{4,q} = 2/(18q³+19). Vom Begleitchat nachgerechnet, ungegengelesen. Offen: Gegenlesung (Opus) und Literaturwache.
+- **Flip-Graph (Idee von Justus):** Suche ab unseren eigenen Verfahren bei m = 25 bis 30 über GF(3); ein Summand weniger unterböte 54/11 (bei m = 25 bis 27 zugleich exakter Rang). Auftrag an Claude Code im Chat übergeben.
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.

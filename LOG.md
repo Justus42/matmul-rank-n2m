@@ -7234,3 +7234,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 14:15 Uhr).
 - Verbrauch: eine Claude-Code-Sitzung, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhunderterster Teil: Reichweite der Spektralschranke
+
+- Abgelegt: `erkundung/n2n/chatgpt-spektralschranke-reichweite.md` (ChatGPT, Abo) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-spektralschranke-reichweite.md`.
+- Inhalt: Konsistenztest bei n = 3 bestanden; Untergrenzen (n+2+ε_{n,q})m über festem 𝔽_q für n ≥ 4, für n = 4 mit neuem Beweis. Tabelle und Elimination für n = 4 vom Begleitchat nachgerechnet. Gegenlesung und Literaturwache stehen aus.
+- Flip-Graph-Suche ab den eigenen Verfahren (m = 25 bis 30, GF(3)) an Claude Code vergeben (Idee von Justus).
+- Übergabe ergänzt (Nachtrag 14.12.2026, 14:20 Uhr).
+- Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
