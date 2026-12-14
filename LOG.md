@@ -7073,3 +7073,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Als Nächstes: Gegenlesung der allgemeinen Fassung durch Claude Code (Opus, high) mit Positivkontrolle.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertdreiundachtzigster Teil: Opus-Gegenlesungen zu den quadratischen Formaten gelesen
+
+- Gelesen: Berichte in PR #1116 (⟨5,2,5⟩) und PR #1117 (allgemeines n ≥ 5), Claude Code (Opus, high). Beide ohne Fehlerfund; Rechenproben mit eigenen Verfahren für n = 5 und 6 halten.
+- Abgleich: Yangs Satz 2 liegt unbedingt in Lean (`yang_theorem_two`). Die Sternverfeinerung mit δ steht schon als `lemma13Prime` in `lean/YangBounds/Lemma13Prime.lean` (S2-14), der Quadrikenschluss für n = 4 als `satzC_kern`.
+- Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-opus-gegenlesung.md`.
+- Als Nächstes: Lean-Erkundungspaket (Freigabe Justus), Literaturwache.
+- Verbrauch: eine Claude-Code-Sitzung außerhalb der Stufe (Gegenlesung mit Nachtrag), keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
