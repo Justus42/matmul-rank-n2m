@@ -7306,3 +7306,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 16 Uhr).
 - Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzehnter Teil: Protokollentwurf Stufe 17
+
+- Abgelegt: `erkundung/stufe17-protokollentwurf.md` (Begleitchat), Entwurf einer schlanken Stufe 17 nach dem Muster von Stufe 16: Ziel A R(⟨3,2,9⟩) = 45 über jedem Körper, Ziel B Yang + 1 für alle 5 ≤ n ≤ m; je Ziel eigene Aussagen-Datei, Lösungsdatei, Comparator-Konfiguration und `formalization.yaml`; nur Portierung und Prüfung nach 5.1.
+- Vorabrechnung aus den Importen auf `main` (Merge von #1161): Abschluss A 30 Dateien unter `erkundung/` (rund 13.400 Zeilen), Abschluss B 11 Dateien (rund 2.600 Zeilen, das Rechteck importiert das Quadrat); alle mit `module`-Kopf, die längste 1.140 Zeilen.
+- Befund für den Entwurf: Der Satzname `rank_three_two_nine_eq_all` ist in `RankNineAllO.lean` schon vergeben; die Aussagen-Datei für A braucht einen anderen Namen.
+- Vorschlag mit Zustimmungsvorbehalt: Red-Team mit einem Leser je Ziel (Neon über Antigravity), Rückfall Astra.
+- Verbrauch: keine Claude-Code-Sitzung, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
