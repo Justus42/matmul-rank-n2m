@@ -7065,3 +7065,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Als Nächstes: Fable-Gegenlesung von ⟨5,2,5⟩ über die Claude-App; bei A₁₀ Neon zu §4 von NEU.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertzweiundachtzigster Teil: Verallgemeinerung auf quadratische Formate abgelegt
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; Auftrag aus dem Begleitchat): `erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md`, Beweisvorschlag für R_K(⟨n,2,n⟩) ≥ n² + 3n − 2 für alle n ≥ 5 über jedem Körper.
+- Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-allgemein.md`: Umformung (4) nachgerechnet, Schwelle n ≥ 5 und Verträglichkeit mit Hopcroft–Kerr geprüft; keine vollständige Gegenlesung.
+- Als Nächstes: Gegenlesung der allgemeinen Fassung durch Claude Code (Opus, high) mit Positivkontrolle.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
