@@ -7171,3 +7171,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Begleitchat: Drei unabhängige Gegenlesungen (ChatGPT, Neon für Satz Z, Opus mit Skripten) ohne tragenden Fehler. Beanspruchbar nach Schließen von L1 und L2: R_K(⟨4,2,5⟩) ≥ 32 über jedem Körper, also = 32 bei Charakteristik ≠ 2. Kein Status; Literaturwache steht aus.
 - Verbrauch: eine Claude-Code-Sitzung außerhalb der Stufe, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertfünfundneunzigster Teil: Gesamtfassung und Literaturwache zu ⟨4,2,5⟩, Übergabe
+
+- Abgelegt: `erkundung/chatgpt-425-geschlossene-beweisfassung.md` (ChatGPT, Lesestand `3d590175`): zusammenhängende Fassung von R_K(⟨4,2,5⟩) ≥ 32 über jedem Körper, mit L1 (generischer Basispunkt, Neuwahl in C2) und L2 (Transversalität in B2 durch Zählung der Tangentialgeraden, ohne Bertini) eingearbeitet. Profilaufzählung vom Begleitchat nachgerechnet; Fallbilanz vollständig. Gegenlesung durch ein Nicht-ChatGPT-Modell steht aus.
+- Abgelegt: `erkundung/chatgpt-425-literaturwache-2026-12-14.md`: kein früherer Beweis von R ≥ 32 gefunden; veröffentlicht sind 31 (Yang v3) und 32 (AlphaEvolve, Nenner 2). Kauers–Moosbauer belegen 33 über jedem Körper, also auch in Charakteristik 2; die Angabe „Katalog 34“ im 494. Teil ist damit überholt. Dumitriu et al. geben Grenzrang ≤ 31 über ℂ.
+- Lesenotiz: `erkundung/begleitchat-lesenotiz-425-gesamtfassung.md`.
+- Läufe auf `main` nach dem Merge von `stufe16` (742d44e): Lean build, Zweitlauf, Comparator, B-016, Erkundung n2n und A₉ grün.
+- Übergabe: neuer Abschnitt „Neuester Stand (14.12.2026, 13:30 Uhr)“ in `erkundung/begleitchat-uebergabe.md` für den nächsten Begleitchat.
+- Verbrauch: zwei ChatGPT-Läufe im Abo, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
