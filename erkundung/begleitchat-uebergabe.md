@@ -131,6 +131,12 @@ Der Abschnitt vom 13.12., 21 Uhr, darunter ist überholt, soweit hier etwas ande
 - **Zangenangriff (Justus):** exakte Werte suchen, um auf allgemeine Sätze zu kommen, und große Schranken nutzen, um exakten Werten näher zu kommen. Arbeitshypothese: Körpergröße ist eine Ressource (Zahl verfügbarer Verhältnisse); passt zu 79/16 gegen 54/11 und zu Pappus über 𝔽₂. Laufend: Flip-Graph (GF(2) und GF(3) gleich gewichtet), ChatGPT „Spektralprinzip bei n = 3“, Opus-Gegenlesung der Spektralschranke.
 - **Perspektivisch:** offener Fable-Auftrag zur Musteranalyse, erst wenn diese drei Ergebnisse vorliegen; vorher ein Dossier als Eingabe.
 
+### Nachtrag 14.12.2026, 14:30 Uhr
+
+- #1147 und #1149 gemergt. Letzter LOG-Teil: der 503. Der nächste ist der **504.**
+- **Spektralprinzip n = 3 (ChatGPT):** über 𝔽₂ nur 135/28 (< 165/34), keine Körpertrennung. Quantitativ: eine Rückkehrbedingung d ≤ AΔ trennt erst bei A < 1/2. Messbarer Test (9) mit Restträgerrang λ_U. Nachgerechnet, ungegengelesen.
+- Nächster Schritt: Diagnose nach §4 an vorhandenen Verfahren (Claude Code), dann zusammen mit dem Flip-Graph-Ergebnis Dossier und Fable-Auftrag.
+
 ### Arbeitsweise, neu seit dem 14.12.
 
 - Fable-Aufträge laufen über die Claude-App, nicht mehr über die Bridge; das Bridge-Guthaben ist fast aufgebraucht.
