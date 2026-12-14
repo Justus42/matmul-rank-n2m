@@ -7139,3 +7139,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Sammelzweig der Stufe nach main gemergt (#1130, Freigabe Justus); Erkundungs-Workflows auf main von Hand gestartet.
 - Verbrauch: keine Subagenten, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhunderteinundneunzigster Teil: Reichweite der Dreierkette bei ⟨4,2,m⟩
+
+- Abgelegt (ChatGPT, unverändert, ungeprüft; Auftrag aus dem Begleitchat): `erkundung/chatgpt-n4-dreierkette-reichweite.md`. Abbruch nach Schritt 1: Die Dreierkette braucht nicht nur dim D ≥ 2, sondern einen verkürzten rechten Raum der Dimension n + 1, also dim D ≥ m − n + 1. Bei n = 4 und m = 5 ist das dim D ≥ 2; für größeres m nicht. Zahlenzeuge m = 6, (ρ, l, h, δ) = (4, 6, 9, 0) mit dim D = 2.
+- Begleitchat: Die Prämisse des Auftrags („nur dim D ≥ 2, nicht m = 5“) war falsch; der Abbruch ist berechtigt. Kein Einfluss auf die Rechteckdatei (dort ist dim D = m − n + 1 für n ≥ 5 erzwungen) und auf die fünf Profile von ⟨4,2,5⟩. Für ⟨4,2,m⟩ greift die Kette genau in Profilen mit ρ = 3 und δ = 0; geparkt.
+- Verbrauch: keine Subagenten, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
