@@ -7181,3 +7181,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe: neuer Abschnitt „Neuester Stand (14.12.2026, 13:30 Uhr)“ in `erkundung/begleitchat-uebergabe.md` für den nächsten Begleitchat.
 - Verbrauch: zwei ChatGPT-Läufe im Abo, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, vierhundertsechsundneunzigster Teil: Auftrag zum Abgleich mit Leaps in Bounds und Lille
+
+- Abgelegt: `erkundung/auftrag-chatgpt-katalogabgleich-ergebnisse.md`. Ziel: feststellen, welche der nach 5.1 geprüften Ergebnisse (B-034 bis B-043) bei Leaps in Bounds und in Lille schon vermerkt sind oder dort einen Eintrag verbessern würden. Keine Kontaktaufnahme, keine Einreichung.
+- Gesehen am 14.12.: Leaps in Bounds führt ⟨2,4,4⟩ = 26 mit PALOMAR-2026-11-26-000064 als beste Untergrenze (Zertifikat von einem Dritten am 11.12.).
+- Entscheidung von Justus: Zenodo und Manuskript werden zurückgestellt; Palomar dient als Zwischenstand.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 13:30 Uhr).
+- Verbrauch: keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
