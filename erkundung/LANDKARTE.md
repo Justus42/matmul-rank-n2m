@@ -1,0 +1,316 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Landkarte der Forschungsstränge (Stand 14.12.2026, nachmittags)
+
+Diese Datei ordnet die Arbeit des Projekts nach Forschungssträngen. Sie setzt keinen Status und enthält keine neuen mathematischen Aussagen. Jeder Eintrag verweist auf seine Fundstelle. Maßgeblich bleiben `STATUS.md`, `pruefvermerke/` und die genannten Dateien. Wo diese Landkarte von einer Fundstelle abweicht, gilt die Fundstelle.
+
+Quellen dieser Landkarte: `STATUS.md` (Tabelle „Hauptergebnisse“ und Abschnitt „Stand“), `erkundung/begleitchat-uebergabe.md` (Stand 14.12.2026, 15:20 Uhr), `erkundung/lage-n2m.md`, Dateilisten, Kopfzeilen und Lesenotizen unter `erkundung/`, `versuche/` und gezielte Suchen in `LOG.md`.
+
+**Achtung:** `erkundung/lage-n2m.md` hat den Stand vom 06.12.2026. Seither haben sich unter anderem m = 9 (Paket O) und die Obergrenzen (Pappus, B-043) geändert.
+
+## Marken
+
+| Marke | Bedeutung |
+|---|---|
+| **geprüft (B-xxx)** | Status nach Abschnitt 5, so wie `STATUS.md` ihn setzt |
+| **Lean in der Erkundung** | Lean-Datei unter `erkundung/` ohne `sorry`, Bau laut Bericht grün, nicht nach Abschnitt 5 geprüft |
+| **gegengelesen durch X** | Prosa, von einem anderen Modell als dem Autor gelesen; keine Prüfung nach Abschnitt 5 |
+| **nur Prosa** | Text eines Modells, höchstens vom Begleitchat durchgesehen |
+| **gerechnet** | Programmlauf oder Zertifikat, nachgerechnet laut Lesenotiz; keine Prüfung nach Abschnitt 5 |
+
+Bezeichnungen: R_K(⟨n,2,m⟩) ist der Tensorrang über dem Körper K. Die „Steigung“ meint den Grenzwert von R/m für ⟨3,2,m⟩. „Yang + 1“ heißt eine Einheit über der Schranke von Yang (arXiv:2609.14393). Kein Mensch vom Fach hat einen der Beweise gelesen (`STATUS.md`).
+
+## Überblick
+
+| Strang | Frage in Kürze | bester Stand (Marke) |
+|---|---|---|
+| 1.1 Untere Steigung ⟨3,2,m⟩ | größte Konstante c mit R ≥ c·m | 165/34 jeder Körper, 1626/335 bei 2 ≠ 0 (geprüft, B-043) |
+| 1.2 Exakte Ränge ⟨3,2,m⟩ | R für einzelne m | m = 7, 8, 13 bis 16 (geprüft, B-035, B-038, B-043); m = 9 (Lean in der Erkundung) |
+| 1.3 Pappus/G2, obere Seite | Verfahren unter 5m | 5m − ⌊m/16⌋ und 5m − ⌊2m/25⌋ (geprüft, B-043) |
+| 1.4 Dichte Blöcke, 𝔐-Schranken | Grenzen der Bauklasse | Prosa, teils gegengelesen |
+| 2 m = 9 (A₉) | R(⟨3,2,9⟩) = 45 | über jedem Körper (Lean in der Erkundung) |
+| 3 A₁₀, A₁₁, m = 12 | Restprofile | offen; Teilausschlüsse in Prosa |
+| 4 Charakteristik 2 | Unterschiede zu 2 ≠ 0 | geprüfte Schranken mit Körperbedingungen (B-043) |
+| 5 Yang + 1, Quadrat und Rechteck | R(⟨n,2,m⟩) ≥ (n+2)m + n − 2 | Quadrat Lean in der Erkundung, Rechteck gegengelesen durch Opus |
+| 6 ⟨4,2,5⟩ | R ≥ 32 | Prosa, Teile gegengelesen |
+| 7 ⟨5,2,5⟩, Länge 38 | R ≥ 39 | offen, geparkt |
+| 8 Spektral- und Produktschranke | Steigung > n+2 über 𝔽_q | gegengelesen durch Opus |
+| 9 Katalogabgleich und Export | Abgleich mit Leaps in Bounds und Lille | gerechnet, nichts gemeldet |
+| 10 Flip-Graph und Diagnose | Suche nach kürzeren Verfahren | kein Treffer |
+| 11 Literaturwachen | Vorwegnahme durch andere | kein Fund in den gelesenen Quellen |
+
+---
+
+## 1. ⟨3,2,m⟩, Hauptlinie
+
+Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yang. Steigung 5 ist wegen Subadditivität dieselbe Aussage wie R = 5m für alle m (`erkundung/chatgpt-wegekarte-steigung-fuenf.md`). Das alte Ziel „Steigung 5 in allen Körpern“ ist durch die Obergrenzen in B-043 hinfällig (Übergabe, Stand 12.12.2026).
+
+### 1.1 Untere Steigung
+
+- **Frage:** Für welches größte c gilt R_K(⟨3,2,m⟩) ≥ c·m für alle m?
+- **Bester Stand:**
+  - 165/34 über jedem Körper und 1626/335 bei 2 ≠ 0: **geprüft (B-043)**, `lean/MatMulRank/ChallengePappus.lean`. Die Körperbedingung bei 1626/335 nennt die Übergabe (13.12.2026, 7:30 Uhr: `rankSlope_bounds`, 2 ≠ 0).
+  - Vorgänger: 402/83 (B-039), 1647/340 (B-041), 63/13 (B-042), jeweils **geprüft**, über jedem Körper. Dazu 24m + 7 ≤ 5R für m ≥ 12 (Yang + 1, **geprüft, B-040**) und die Familien 24k + 11 ≤ R(⟨3,2,5k+2⟩) (B-036) und 24k + 16 ≤ R(⟨3,2,5k+3⟩) (B-037), **geprüft**.
+  - 626/129 über jedem Körper: **Lean in der Erkundung** (`steigung-150-31/lean/paket-626-129/`).
+  - Moonshot IV (2626/541) und V (48r ≥ 233m): **gegengelesen durch Fable** (IV und V tragen) und **durch Neon** (Lücke in V §3: Division durch B₀(t) ohne Nachweis B₀(t) ≠ 0). Die Übergabe vom 14.12. schreibt dazu: „die Reparatur brächte nur 233/48“.
+  - Bedingt: 39/8 im Stratum mit einem verschwindenden Split-Defekt (`steigung-fuenf/chatgpt-moonshot-polgrad-ab-kopplung.md`, **nur Prosa**). Die 39/8-Route bei 2 ≠ 0 ist offen, die Lücke ist benannt (`steigung-150-31/quadratisch/chatgpt-39-8-gerichteter-fehler.md`, **nur Prosa**).
+- **Maßgebliche Dateien:**
+  - `lean/MatMulRank/ChallengePappus.lean`
+  - `erkundung/steigung-fuenf/chatgpt-moonshot-v-generischer-scherpunktschnitt.md`
+  - `erkundung/steigung-fuenf/claude/begleitchat-lesenotiz-fable-moonshot-iv-vi.md`
+  - `erkundung/steigung-fuenf/antigravity-gegenlesung-moonshot-v-rahmen.md`
+  - `erkundung/steigung-150-31/quadratisch/chatgpt-grenzanalyse-steigung.md`
+- **Offen:**
+  - Verträglichkeit der Rahmenreparatur in Moonshot V mit G1 und c₁ ≠ 0 (LOG, 477. Teil).
+  - Ein Lean-Paket für N-V, wie V §10 vorschlägt.
+  - Rangschranke (9) für 39/8 bei 2 ≠ 0.
+  - Wie die Steigung von Moonshot IV und V nach der Reparatur genau aussieht, ist unklar (Übergabe, 14.12.2026, Abschnitt „Mathematik“).
+- **Sackgassen:**
+  - Koszul-Kette über 606/125 bzw. 591/122 hinaus: `versuche/V-K1-koszul-kette-untere-schranke.md`.
+  - Relativer Rangverlust für (9): `versuche/V-R9-relativer-rangverlust.md`.
+  - Kappe δ_T ≤ 2v + h* in Charakteristik 2: `versuche/V-Z2-kappe-zwei-v.md`.
+  - Kompression und gemeinsame Ergänzung (Steigung 5): `versuche/V-C1-kompression-zusammenlegen.md`. Netzkorang als Maß des Überschusses: `versuche/V-N1-netzkorang.md`.
+  - Die LP-Methode ist bei 591/122 bzw. 606/125 ausgereizt; grenzrangfeste Werkzeuge allein reichen nicht (14/3) (Übergabe, Stand 09.12.2026). Fables Hebel der zweiten Rückkehr trägt nicht, die Beweisfamilie ist bei 1722/355 gedeckelt (`steigung-150-31/claude/fable-354-73-hebel.md`).
+
+### 1.2 Exakte Ränge
+
+- **Frage:** Welchen Wert hat R_K(⟨3,2,m⟩) für einzelne m, und für welche Körper?
+- **Bester Stand:**
+  - R(⟨3,2,7⟩) = 35 über jedem Körper: **geprüft (B-035)**. Die ältere Prosakette dazu ist B-033 (Status behauptet).
+  - R(⟨3,2,8⟩) = 40 über jedem Körper: **geprüft (B-038)**.
+  - Exakte Ränge für m = 13 bis 16 sowie die Schranken bei Breite 25 (122 bis 123) und 99 (481 bis 486): **geprüft (B-043)**. Die Körperbedingungen stehen je Satz in `ChallengePappus.lean`; diese Landkarte gibt sie nicht wieder.
+  - R(⟨3,2,9⟩) = 45 über jedem Körper: **Lean in der Erkundung** (Strang 2).
+  - m = 10, 11, 12: offen (Strang 3). m = 17 in Charakteristik 2: 83 ≤ R ≤ 84 laut Übergabe (Stand 12.12.2026); der heutige Stand ist unklar.
+- **Maßgebliche Dateien:**
+  - `pruefvermerke/README.md`
+  - `lean/MatMulRank/ChallengePappus.lean`
+  - `erkundung/steigung-150-31/lean/paket-pappus/`
+  - `erkundung/steigung-150-31/lean/paket-a9-o/bericht-a9-o.md`
+  - `erkundung/begleitchat-lesenotiz-katalogabgleich.md` (Tabelle m = 3 bis 30 aus den geprüften Schranken)
+- **Offen:** m = 9 ohne Prüfung nach Abschnitt 5; m = 10, 11, 12; Palomar-ID für B-043 steht aus (`STATUS.md`, Abschnitt „Stand“).
+- **Sackgassen:** siehe Strang 2 und 3.
+
+### 1.3 Pappus/G2 und Konstruktionssatz (obere Seite)
+
+- **Frage:** Welche Verfahren für ⟨3,2,m⟩ kommen mit weniger als 5m Produkten aus, und wie klein wird R/m nach oben?
+- **Bester Stand:**
+  - 5m − ⌊m/16⌋ über jedem Körper und 5m − ⌊2m/25⌋ über Körpern mit einem Element außer 0 und 1; im Grenzwertsatz `limit_bounds` L ≤ 54/11 für solche Körper: **geprüft (B-043)** (Übergabe, Nachtrag 14.12.2026, 13:45 Uhr).
+  - Zertifikate F27 (⟨3,2,25⟩ mit 123), F40 (⟨3,2,37⟩ mit 182) und F108 (⟨3,2,99⟩ mit 486) über mehreren Körpern: **gerechnet**, vom Begleitchat mit eigenen Prüfern nachgerechnet (Übergabe, Stand 13.12.2026, 7:30 Uhr).
+  - Konstruktionssatz (Kernsatz, Sätze A, B, F): **Lean in der Erkundung** (`steigung-150-31/lean/paket-kernsatz/`, Etappen 1 bis 3). Satz SQ (Sternquotient): **gegengelesen durch Antigravity**, nicht in Lean.
+  - Folgerung 54/11: **Lean in der Erkundung** (`steigung-150-31/lean/paket-5411/`); die Schranke L ≤ 54/11 steht auch in `limit_bounds` (B-043).
+- **Maßgebliche Dateien:**
+  - `erkundung/steigung-fuenf/pappus/begleitchat-lesenotiz-fable-dichte-bloecke.md` (§§1 bis 30, Verlauf und Zertifikate)
+  - `erkundung/steigung-fuenf/pappus/chatgpt-kernsatz-sternquotient.md`
+  - `erkundung/steigung-150-31/lean/paket-kernsatz/`
+  - `erkundung/stufe16/eintragstext-pappus.md`
+  - `erkundung/steigung-fuenf/pappus/chatgpt-pappus-g2.md`
+- **Offen:**
+  - SQ in Lean (Kernsatz Etappe 4); ein möglicher zweiter Eintrag zum Konstruktionssatz (Übergabe, „Nebenstränge“).
+  - G2 unter ℓ = 14: bei ℓ = 13 nichts gefunden, das ist kein Ausschluss (Übergabe, Stand 12.12.2026).
+  - Berichtigung von `review.notes` als neue Version der Palomar-ID (`erkundung/stufe16/yaml-korrektur/`).
+- **Sackgassen:**
+  - Barrieren der Konstruktion, keine Untergrenzen: C7-Kopien bei m = 21 (`pappus/chatgpt-c7-barriere-m21.md`), 21-Term-Kern bei m = 22 (`pappus/chatgpt-pappus-m22-barriere.md`), F108-Rahmen (`pappus/chatgpt-f108-rahmenbarriere.md`).
+  - Ein-Punkt-Randkopplung, geparkt auf Entscheidung von Justus (`pappus/begleitchat-lesenotiz-gemeinsamer-schnitt.md`).
+  - Kein Eintrag in `versuche/`.
+
+### 1.4 Dichte Blöcke und 𝔐-Schranken
+
+- **Frage:** Wie weit kommen Blockkonstruktionen in der Klasse 𝔐 (N_c = M|_{Ω_c}, Definition in `pappus/claude/fable-dichte-bloecke-codes.md`), gemessen an θ = δ/e mit 5r = 24m + δ?
+- **Bester Stand (alles Prosa):**
+  - Vollrang-Schranke 69/14 in 𝔐; darunter braucht man Punkte kleinen Rangs (Fable, Lesenotiz §2 und §3).
+  - Satz K (Minimalabstand ≥ 8) und Satz L (ℓ ≥ 14 bei e = 2 in 𝔐): **gegengelesen durch ChatGPT**, tragen mit lokalen Reparaturen (Lesenotiz §14, §15).
+  - Satz W (ℓ ≥ 6e bei Koordinaten-Geradenräumen): **gegengelesen durch ChatGPT**, trägt mit Reparatur beim Vierfachpunkt; Farb- und Sichtbarkeitsaussagen folgen nicht allgemein (`pappus/chatgpt-gegenlesung-fable-satz-w.md`).
+  - Über F₂ in der Teilklasse 𝔎*: θ ≥ 11/2, also 79/16 dort scharf (`pappus/chatgpt-f2-schranke.md`, **nur Prosa**; Skripte reproduziert, §3 nicht gegengelesen).
+  - Geradenkomponenten-Schranke (GKS): **gegengelesen durch Gemini** (Lesenotiz §12).
+- **Maßgebliche Dateien:**
+  - `erkundung/steigung-fuenf/pappus/claude/fable-dichte-bloecke-codes.md`
+  - `erkundung/steigung-fuenf/pappus/begleitchat-lesenotiz-fable-dichte-bloecke.md`
+  - `erkundung/steigung-fuenf/pappus/claude/fable-schranke-14.md`
+  - `erkundung/steigung-fuenf/pappus/claude/fable-jenseits-k.md`
+  - `erkundung/steigung-fuenf/pappus/chatgpt-f2-schranke.md`
+- **Offen:** „54/11 in ganz 𝔐 (Farbargument nötig)“ (Übergabe, Stand 13.12.2026, 7:30 Uhr); 𝔎*-Schranke in ganz 𝔐; Fortsetzung T-3 (schräge Geradenräume).
+- **Sackgassen:** Q11 (schräge Geradenräume) scheitert an den Farben (Übergabe, 13.12.2026); kein Eintrag in `versuche/`.
+
+---
+
+## 2. m = 9 (A₉)
+
+- **Frage:** Gilt R_K(⟨3,2,9⟩) = 45 über jedem Körper, also auch im Fall A in Charakteristik 2?
+- **Bester Stand:**
+  - Bei 2 ≠ 0: `rank_three_two_nine_eq_45`, **Lean in der Erkundung** (`steigung-150-31/lean/paket-8/`, LOG Zeile 1492).
+  - Über jedem Körper: `MatMulRank.rank_three_two_nine_eq_all` mit `noCaseA_charTwo`, **Lean in der Erkundung** (Paket O, PR #1094, nur Standardaxiome; Kette der Pakete A bis O).
+  - Prosa-Grundlage: globaler Starrheitssatz, **gegengelesen durch Neon** und **durch Fable** (§4).
+- **Maßgebliche Dateien:**
+  - `erkundung/steigung-150-31/lean/paket-a9-o/bericht-a9-o.md`
+  - `erkundung/char2-allgemein/claude/codex-astra-a9-lean-bauplan.md`
+  - `erkundung/char2-allgemein/claude/chatgpt-a9-globaler-starrheitssatz.md`
+  - `erkundung/steigung-150-31/lean/paket-a9-module.txt`
+  - `erkundung/fable-char2/` (Fall A, Normalform N1 bis N6)
+- **Offen:** keine Prüfung nach Abschnitt 5, kein Eintrag. Die Übergabe (13.12.2026) nennt einen späteren Eintrag als Möglichkeit; Entscheidung bei Justus. `lage-n2m.md` führt Fall A noch als offen (Stand 06.12.2026).
+- **Sackgassen:**
+  - Koeffizientenspann bei ρ = 3: `versuche/V-C4-a9-koeffizientenspann.md`.
+  - Schnittzahlweg und lokale Rechnersuche ohne Fund: `erkundung/char2-fallA/` (kein Eintrag in `versuche/`).
+  - Gröbner direkt, Korang-Fallarbeit, Toeplitz-Ränge, frühere ρ = 3-Läufe (Übergabe, Stand 09.12.2026). Sättigung allein, Substitution m = 9 → 8 (`lage-n2m.md`).
+
+## 3. A₁₀, A₁₁ und m = 12
+
+- **Frage:** Gibt es Verfahren der Länge 5m − 1 für m = 10 und 11 (Restprofile A, B, C, E nach `char2-allgemein/chatgpt-restprofile-9-11.md`) und eines der Länge 59 für m = 12?
+- **Bester Stand (alles Prosa, keine Rangaussage):**
+  - m = 10 bei 2 ≠ 0: A₁₀ ist das einzige verbliebene Profil (Lesenotiz `begleitchat-lesenotiz-a10-m12.md`). Regulärer Dreipunktbereich ohne Sondergerade (R3-0): laut `chatgpt-a10-chart-landkarte.md` im Erkundungssinn gegengelesen. Zwei einfache Sondergeraden: §3 (D1 bis D3) **gegengelesen durch Neon**; Modell aus §5.2 von Claude Code unabhängig nachgebaut (**gerechnet**); die Herleitung des Modells aus der Geometrie ist nicht geprüft.
+  - m = 10 in Charakteristik 2: A₁₀ und B₁₀ offen; B₁₀ bei Δ_A = 2 ausgeschlossen (**gegengelesen durch Claude Code**, `lage-n2m.md`).
+  - m = 11: Rang-eins-Zweig von A₁₁ ausgeschlossen (A11-R1, **gegengelesen durch Neon**); reduzibler Rang-zwei-Typ offen; A₁₁ ruht (LOG, Zeile 5835). E₁₁ bei Δ_A ≤ 1 ausgeschlossen (**gegengelesen durch Antigravity**), Δ_A ≥ 2 offen. In Charakteristik 2 zusätzlich B₁₁, C₁₁ offen (`lage-n2m.md`).
+  - m = 12: Defektreduktion auf 9 Restprofile (Charakteristik 2) bzw. 8; kein 59er-Verfahren gefunden (**nur Prosa**, geparkt).
+- **Maßgebliche Dateien:**
+  - `erkundung/char2-allgemein/chatgpt-a10-chart-landkarte.md`
+  - `erkundung/char2-allgemein/chatgpt-a10-zwei-sondergeraden-global.md`
+  - `erkundung/char2-allgemein/begleitchat-lesenotiz-a10-nachbau-landkarte.md`
+  - `erkundung/char2-allgemein/claude/chatgpt-a11-operatorstarrheit.md`
+  - `erkundung/chatgpt-m12-defektreduktion.md`
+- **Offen:** Gegenlesung von NEU §4 und §5.1 bis 5.2 durch ein Nicht-Claude-Modell, danach die Brücke von (9,0) auf (8,1) (Landkarte §5). Mehrfach belegte Sondergeraden, K₀ ≠ 0, singuläre Punkte, ganz Charakteristik 2. Vorschlag des Begleitchats: A₁₀ vor m = 12.
+- **Sackgassen:**
+  - Diagonalkern durch konstanten Rang drei: `versuche/V-Q1-diagonalkern-rang-drei.md`.
+  - δ-Lemma an Strassen-Blöcken: `versuche/V-Q2-kleinstfall-strassen-bloecke.md`.
+  - Moduldefekt η durch d beschränken: `versuche/V-M3-moduldefekt.md`.
+  - Profilaufzählung A₁₀, A₁₁ in Charakteristik 2: Filter P streicht ohne Blockkopplung nichts (Übergabe, Stand 09.12.2026).
+
+## 4. Charakteristik 2
+
+- **Frage:** Wo unterscheiden sich die Schranken für ⟨3,2,m⟩ in Charakteristik 2 und über F₂ von denen bei 2 ≠ 0?
+- **Bester Stand:**
+  - Untergrenze 165/34 gilt über jedem Körper, 1626/335 nur bei 2 ≠ 0; Obergrenze 5m − ⌊m/16⌋ gilt über jedem Körper, 5m − ⌊2m/25⌋ und 54/11 nur mit einem Element außer 0 und 1: **geprüft (B-043)**. Yang + 1 ab m = 12 über jedem Körper: **geprüft (B-040)**.
+  - m = 9 in Charakteristik 2: **Lean in der Erkundung** (Strang 2).
+  - Über F₂: 79/16 scharf in 𝔎* (Strang 1.4, **nur Prosa**); Spektralprinzip bei n = 3 gibt über F₂ nur 135/28, keine Körpertrennung (Strang 8).
+  - Kern m = 24, ℓ = 25: über F₂ kein Rahmen, über F₄ offen (Übergabe, „Steigung 5“).
+- **Maßgebliche Dateien:**
+  - `erkundung/char2-allgemein/bestandsaufnahme.md`
+  - `erkundung/fable-char2/`
+  - `erkundung/char2-fallA/`
+  - `erkundung/steigung-fuenf/pappus/chatgpt-f2-schranke.md`
+  - `erkundung/steigung-fuenf/claudecode-kern-24-f4.md`
+- **Offen:** B₁₀, B₁₁, C₁₁, E₁₁ (Strang 3); Gegenlesung von §3 in `chatgpt-f2-schranke.md`; Kern 24 über F₄; ⟨4,2,5⟩ in Charakteristik 2 zwischen 32 und 33 (Strang 6).
+- **Sackgassen:** `versuche/V-Q1-diagonalkern-rang-drei.md`, `versuche/V-Q2-kleinstfall-strassen-bloecke.md`, `versuche/V-Z2-kappe-zwei-v.md`; Schnittzahlweg in `char2-fallA/` (ohne Eintrag in `versuche/`).
+
+## 5. Yang + 1 für ⟨n,2,m⟩, Quadrat und Rechteck
+
+- **Frage:** Gilt R_K(⟨n,2,m⟩) ≥ (n+2)m + n − 2 für m ≥ n ≥ 5 über jedem Körper, also ein Produkt über Yang?
+- **Bester Stand:**
+  - Quadrat, R ≥ n² + 3n − 2 für n ≥ 5: **Lean in der Erkundung** (`n2n/lean/paket-quadrat/`, Hauptsatz `square_rank_ge`, nur Standardaxiome, Aussagen-Abgleich nur lokal). Prosa von ChatGPT, **gegengelesen durch Opus** (PR #1116, #1117).
+  - Rechteck, m > n ≥ 5: **gegengelesen durch Opus** (PR #1126), dazu zwei unabhängige ChatGPT-Läufe; Fassung über die Zählung als Rückfall für einen kleineren Bereich.
+  - Katalogabgleich (78 Formate bis 16): kein Gegenzeuge (**gerechnet** in Stichproben).
+  - Fall n = 4: R(⟨4,2,4⟩) = 26 **geprüft (B-034)**; die Kette greift dort nicht (Lesenotiz `n2n/begleitchat-lesenotiz-allgemein.md`).
+- **Maßgebliche Dateien:**
+  - `erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md`
+  - `erkundung/n2n/lean/paket-quadrat/`
+  - `erkundung/n2n/chatgpt-rechteck-dreierkette.md`
+  - `erkundung/n2n/claude/nachtrag-rechteck-dreierkette.md`
+  - `erkundung/n2n/begleitchat-lesenotiz-opus-gegenlesung.md`
+- **Offen:** Lean für das Rechteck (zwei bis drei Sitzungen, nicht beauftragt); Gegenlesung durch ein Nicht-Claude-Modell; Zitationslisten zu Yang (Strang 11).
+- **Sackgassen:** kein Eintrag in `versuche/`.
+
+## 6. ⟨4,2,5⟩
+
+- **Frage:** Gilt R_K(⟨4,2,5⟩) ≥ 32 über jedem Körper?
+- **Bester Stand:**
+  - Gesamtfassung von ChatGPT mit L1 und L2: **nur Prosa**, als Ganzes nicht von einem anderen Modell gelesen.
+  - Ihre Teile sind **gegengelesen durch ChatGPT** (Fables Teilsymmetrien), **durch Neon** (Satz Z) und **durch Opus** mit Skripten (PR #1137, neun Profile, zwei Darstellungslücken L1, L2).
+  - Obergrenze 32 bei Charakteristik ≠ 2 (AlphaEvolve, Nenner 2); in Charakteristik 2 33 (Kauers–Moosbauer, laut Literaturwache).
+  - Entscheidung von Justus (14.12.2026): keine Meldung, solange kein Lean-Beweis vorliegt.
+- **Maßgebliche Dateien:**
+  - `erkundung/chatgpt-425-geschlossene-beweisfassung.md`
+  - `erkundung/begleitchat-lesenotiz-425-gesamtfassung.md`
+  - `erkundung/claude-425-teilsymmetrien.md`
+  - `erkundung/claude-425-pruefung/bericht.md`
+  - `erkundung/chatgpt-425-literaturwache-2026-12-14.md`
+- **Offen:** Gegenlesung der Gesamtfassung durch ein Nicht-ChatGPT-Modell, Schwerpunkt B2 und C2; für Lean ein Ersatz für die algebraische Geometrie in Satz B. ⟨4,2,m⟩ allgemein: die Dreierkette greift nur bei ρ = 3, δ = 0, geparkt (`chatgpt-n4-dreierkette-reichweite.md`).
+- **Sackgassen:** ältere Restfälle aus Stufe 3 (`s3-01-restfaelle-425.md`, `s3-02-restfaelle-425.md`) und Stufe 10 (`s10-06-n4-laenge-6m1.md`; Empfehlung „lohnt nicht“ für ⟨4,2,m⟩ über 6m + 1 hinaus, `STATUS.md`). Kein Eintrag zu ⟨4,2,5⟩ in `versuche/`.
+
+## 7. ⟨5,2,5⟩ bei Länge 38
+
+- **Frage:** Gibt es ein Verfahren der Länge 38 für ⟨5,2,5⟩? Wenn nicht, gilt R ≥ 39 (Yang + 2).
+- **Bester Stand:** R ≥ 38 ist der Fall n = 5 von Strang 5 (Lean in der Erkundung); Obergrenze 40 (Hopcroft–Kerr). Bei Länge 38: 82 Profile; Gruppe Q (25 Profile) fällt nach dem Begleitchat mit dem Quadrikenschluss (**nur Prosa**); T1 bis T3 und V ohne vorhandenes Werkzeug. Geparkt hinter ⟨4,2,5⟩.
+- **Maßgebliche Dateien:**
+  - `erkundung/n2n/chatgpt-525-r38-sternprofile.md`
+  - `erkundung/n2n/chatgpt-525-gemeinsamer-kern.md`
+  - `erkundung/n2n/claude/gegenlesung-525-gemeinsamer-kern.md`
+  - `erkundung/n2n/begleitchat-lesenotiz-525.md`
+- **Offen:** neue Ideen für T1 bis T3 und V (LOG, 493. Teil).
+- **Sackgassen:** kein Eintrag in `versuche/`.
+
+## 8. Spektral- und Produktschranke über endlichen Körpern
+
+- **Frage:** Gibt es über festem 𝔽_q eine Steigung echt über n + 2 für ⟨n,2,m⟩, und trennt die Körpergröße die Steigungen?
+- **Bester Stand:**
+  - Spektralschranke ε = (n−3)/((n−1)q³) für n ≥ 5, ε = 2/(18q³+19) für n = 4: ChatGPT, **gegengelesen durch Opus** (PR #1150; Fall κ > 0 nur über κ ≤ 2δ abgedeckt).
+  - Produktvariante ε = (n−3)/((n−1)(q²+q)) für n ≥ 5, ε = 2/(18(q²+q)−5) für n = 4: Idee Dot, Ausarbeitung ChatGPT, **gegengelesen durch Opus** (PR #1156).
+  - n = 6 über F₂: 323/40 (**nur Prosa**). n = 3: Spektralprinzip über F₂ nur 135/28, keine Körpertrennung (**nur Prosa**).
+- **Maßgebliche Dateien:**
+  - `erkundung/n2n/chatgpt-spektralschranke-reichweite.md`
+  - `erkundung/n2n/chatgpt-produktvariante.md`
+  - `erkundung/n2n/claude/opus-gegenlesung-produktvariante.md`
+  - `erkundung/n2n/chatgpt-spektralprinzip-n3.md`
+  - `erkundung/n2n/begleitchat-lesenotiz-diagnose-und-produkt.md`
+- **Offen:** Tests an echten Verfahren für n ≥ 4 nur trivial (d = 0); Brückenlemmata A* und B* für eine körperunabhängige Steigung bei n = 6; kein Lean.
+- **Sackgassen:** Der bedingte Weg aus §4 des Spektralprinzips bräuchte λ_U/m < 3/17 bei Dreiermengen; die Diagnose misst 0,44 und mehr (Strang 10). Kein Eintrag in `versuche/`.
+
+## 9. Katalogabgleich und Export
+
+- **Frage:** Wie verhalten sich die geprüften Schranken zu Leaps in Bounds und zur Sammlung in Lille, und liegen die Verfahren in deren Formaten vor?
+- **Bester Stand:**
+  - Abgleich der geprüften Ergebnisse (ChatGPT): Zahlen vom Begleitchat nachgerechnet. Lille führt für ⟨2,3,m⟩ bis m = 30 nur 5m (Einzelseiten: 65 bei m = 13, 80 bei m = 16). Leaps führt ⟨2,4,4⟩ = 26 mit der Palomar-ID des Projekts.
+  - Koeffizienten-Export (Claude Code, PR #1144): acht Leaps-YAML und Bausteine, **gerechnet**, vom Begleitchat unabhängig nachgerechnet.
+  - Definitionsabgleich mit Leaps: **nur Prosa**, Brückensatz nicht in Lean.
+  - Gemeldet ist nichts; das entscheidet Justus nach der Palomar-ID.
+- **Maßgebliche Dateien:**
+  - `erkundung/chatgpt-katalogabgleich-ergebnisse.md`
+  - `erkundung/begleitchat-lesenotiz-katalogabgleich.md`
+  - `erkundung/katalog-export/bericht.md`
+  - `erkundung/katalog-export/begleitchat-lesenotiz.md`
+  - `erkundung/chatgpt-definitionsabgleich-leaps.md`
+- **Offen:** Leaps' eigener Prüfer ist nicht gelaufen; Bausteine über F₂(t) ohne Leaps-Format; Brückensatz in Lean; Palomar-ID zu B-043.
+- **Sackgassen:** keine.
+
+## 10. Flip-Graph und Diagnose
+
+- **Frage:** Finden lokale Suchen kürzere Verfahren für ⟨3,2,m⟩, und welche Strukturgrößen haben die vorhandenen Verfahren?
+- **Bester Stand:**
+  - Flip-Graph über GF(2) (Claude Code): kein Treffer, auch nicht in der Kalibrierung von 80 auf 79 bei m = 16 (**gerechnet**).
+  - SAT über F₂ bei ℓ = 14 (Antigravity): kein Block in 𝔐 (**gerechnet**, nicht nachgerechnet laut Übergabe).
+  - Flip-Graph-Suche über GF(3) ab den eigenen Verfahren bei m = 25 bis 30: im Chat an Claude Code übergeben, laut Übergabe (15:20 Uhr) noch nicht gestartet; ein Ordner `erkundung/flipgraph/` existiert nicht.
+  - Träger-Rang-Diagnose (Claude Code, PR #1153): λ_U/m bei Dreiermengen 0,44 bis 0,50 über GF(2), 0,62 bis 0,86 über GF(3) (**gerechnet**).
+- **Maßgebliche Dateien:**
+  - `erkundung/steigung-fuenf/pappus/claudecode-f2-flipgraph.md`
+  - `erkundung/steigung-fuenf/pappus/f2-flipgraph/`
+  - `erkundung/diagnose/bericht.md`
+  - `erkundung/steigung-fuenf/pappus/antigravity-fano-sat-f2-l14.md`
+  - `erkundung/n2n/begleitchat-lesenotiz-diagnose-und-produkt.md`
+- **Offen:** Flip-Graph über GF(3); symmetrische Flip-Graphen mit bahnweisen Reduktionen (Bericht F₂, Abschnitt „offen“); danach Dossier und Fable-Auftrag zur Musteranalyse (Übergabe, 14:25 Uhr).
+- **Sackgassen:** Flip-Graph- und SAT-Suchen der Stufen 2 und 4 zu ⟨4,2,4⟩ und ⟨3,2,7⟩ fanden nur die bekannten Längen (`versuche/s2-blind-r*`, `versuche/s2-spurB-r*`, `versuche/s4-*`). `STATUS.md`, Abschnitt „Sperren“: „Spur B ist aufgegeben … Keine allgemeine SAT- oder Flip-Graph-Suche mehr“.
+
+## 11. Literaturwachen
+
+- **Frage:** Hat jemand ein Ergebnis des Projekts schon veröffentlicht?
+- **Bester Stand (Recherchen, begrenzte Negativauskunft):**
+  - Verfahren unter 5m für ⟨3,2,m⟩ waren nicht bekannt (ChatGPT, Gemini).
+  - Eriksson (AIRR, 10.12.2026) gelesen; seine Schranken liegen nicht über denen des Projekts (Lesenotiz Pappus §25).
+  - ⟨4,2,5⟩: kein früherer Beweis von 32.
+  - Quadratische Formate: keine Arbeit mit n² + 3n − 2.
+  - Spektralschranke: in neun Quellen keine Steigung über n + 2 über 𝔽_q; nächster Verwandter Shpilka (2003).
+  - Die Wachen der Stufen stehen unter `lit/`.
+- **Maßgebliche Dateien:**
+  - `lit/WACHE.md`
+  - `erkundung/literatur/` (darin `chatgpt-wache-spektralschranke.md`, `literatur-nachpruefung.md`)
+  - `erkundung/steigung-fuenf/pappus/chatgpt-literaturpruefung-unter-5m.md`
+  - `erkundung/chatgpt-425-literaturwache-2026-12-14.md`
+  - `erkundung/n2n/chatgpt-literaturwache-2026-12-14.md`
+- **Offen:** Zitationslisten zu arXiv:2609.14393 direkt exportieren; Grenzrangwerte bei Conner–Harper–Landsberg für n = 5 bis 7 nachsehen; Ja'Ja'–Takche (1985) im Original nicht eingesehen.
+- **Sackgassen:** keine.
+
+---
+
+## Wo sonst nachsehen
+
+- Inhaltsverzeichnis der Ordner: `erkundung/README.md`.
+- Rolle, Regeln, neuester Stand und Vorschläge des Begleitchats: `erkundung/begleitchat-uebergabe.md`.
+- Ideen ohne Auftrag: `erkundung/ideensammlung.md`.
+- Gescheiterte Ansätze: `versuche/` (Dateien `V-*.md` und die Läufe der Stufen 2 und 4).
+- Stufe 16 (Eintrag B-043, Aufträge, Red-Team, YAML): `erkundung/stufe16/`.

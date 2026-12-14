@@ -4,6 +4,8 @@ Alles in diesem Ordner ist ungeprüft und hat keinen Status. Maßgeblich ist nur
 
 Neue Ordner bitte hier mit einer Zeile ergänzen.
 
+**Überblick nach Forschungssträngen:** [`LANDKARTE.md`](LANDKARTE.md) (Frage, bester Stand mit Marke, maßgebliche Dateien, offene Punkte und Sackgassen je Strang).
+
 ## Außerhalb der Stufen (Chat außerhalb des Projekts, Fremdmodelle, Codex)
 
 | Ordner | Gegenstand | Herkunft | Stand |
@@ -37,6 +39,14 @@ Neue Ordner bitte hier mit einer Zeile ergänzen.
 | `radar/` | Wochenradar der Forschung, Methodentransfer aus neueren Arbeiten | ChatGPT, Antigravity | Bericht |
 | `literatur/` | Literaturprüfung (Nachprüfung, Nazarov-Lesung, Gemini-Notizen) | Chat, ChatGPT, Gemini | keine Vorwegnahme gefunden |
 | `palomar-metadaten/` | Antwort von GPT 6.2 Sol zu Metadaten für ein Register | Bridge | keine Einreichung (CLAUDE.md Regel 9) |
+| `LANDKARTE.md` | Übersicht nach Forschungssträngen | Claude Code | Übersicht, verweist auf die Dateien |
+| `steigung-fuenf/` | Steigung 5 für ⟨3,2,m⟩: Konik-Rahmen, Split-Abflachung, Moonshots; Unterordner `pappus/` mit Pappus-Verfahren, Zertifikaten F27, F40, F108, dichten Blöcken und der Flip-Graph-Suche über GF(2) (`f2-flipgraph/`) | ChatGPT, Fable, Codex, Claude Code, Gemini | Prosa und Rechnung; Lesenotizen `pruefung-*.md` und `begleitchat-lesenotiz-*.md` |
+| `n2n/` | ⟨n,2,m⟩ für n ≥ 4: Yang + 1 für Quadrat (Lean in `lean/paket-quadrat/`) und Rechteck, ⟨5,2,5⟩, Spektral- und Produktschranke über endlichen Körpern, Literaturwache; Gegenlesungen von Opus in `claude/` | ChatGPT, Claude Code | Prosa; Paket Quadrat Lean ohne `sorry`, nicht nach Abschnitt 5 geprüft |
+| `katalog-export/` | Koeffizienten-Export der Verfahren für ⟨3,2,m⟩: Bausteine als JSON, Zeugen im Format von Leaps in Bounds, Prüf- und Bauprogramme | Claude Code, PR #1144 | Rechnung, vom Begleitchat nachgerechnet; nichts gemeldet |
+| `diagnose/` | Träger-Rang-Diagnose an vorhandenen Verfahren über GF(2) und GF(3) | Claude Code, PR #1153 | Rechnung |
+| `stufe16/` | Begleitmaterial zur Stufe 16: Aufträge S16-01 bis S16-08, Eintragstext, Herkunftstabelle, Red-Team, Hopcroft–Kerr-Zertifikate, Kürzung und Korrektur der Palomar-Metadaten | Begleitchat, Antigravity, Fable, Bridge | Material; der Status steht nur in B-043 |
+| `claude/` | Fable zur lohnendsten Forschungsrichtung (Auftrag `auftrag-forschungsrichtung.md`) | Fable | Prosa |
+| `claude-425-pruefung/` | Opus-Prüfung der Kette zu ⟨4,2,5⟩ mit Skripten (Profilaufzählung, Satz Z, Koszul-Rang) | Claude Code, PR #1137 | Bericht |
 
 ## Aufträge der Stufen
 
