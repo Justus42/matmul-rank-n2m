@@ -7280,3 +7280,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 15 Uhr).
 - Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebter Teil: Gegenlesung der Produktvariante
+
+- Claude-Code-Sitzung (Opus) hat die Produktvariante gegengelesen (PR #1156, `erkundung/n2n/claude/opus-gegenlesung-produktvariante.md`): alle fünf Punkte tragen ohne Reparatur; 92 Spielzeuginstanzen und 85 Läufe mit echten Verfahren ohne Verletzung (für n ≥ 4 an echten Verfahren nur trivial, d = 0).
+- Offenlegung der Sitzung: Dateinamen von Lesenotizen und aus `versuche/` in Verzeichnislisten gesehen, nicht geöffnet; die ersten 80 Zeilen von `erkundung/katalog-export/pruefe.py` außerhalb der Leseliste gelesen (Datenformat).
+- Übergabe ergänzt (Nachtrag 14.12.2026, 15:20 Uhr).
+- Verbrauch: eine Claude-Code-Sitzung, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
