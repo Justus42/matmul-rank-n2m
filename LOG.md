@@ -7241,5 +7241,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Inhalt: Konsistenztest bei n = 3 bestanden; Untergrenzen (n+2+ε_{n,q})m über festem 𝔽_q für n ≥ 4, für n = 4 mit neuem Beweis. Tabelle und Elimination für n = 4 vom Begleitchat nachgerechnet. Gegenlesung und Literaturwache stehen aus.
 - Flip-Graph-Suche ab den eigenen Verfahren (m = 25 bis 30, GF(3)) an Claude Code vergeben (Idee von Justus).
 - Übergabe ergänzt (Nachtrag 14.12.2026, 14:20 Uhr).
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiter Teil: Literaturwache zur Spektralschranke
+
+- Abgelegt: `erkundung/literatur/chatgpt-wache-spektralschranke.md` (ChatGPT, Abo). Befund: in neun Quellen keine Steigung über n+2 für ⟨n,2,m⟩ über endlichen Körpern; Shpilka (2003) hat für den quadratischen Fall denselben q³-Maßstab. Negativer Recherchebefund, kein Neuheitsnachweis; Ja'Ja'–Takche (1985) nur sekundär.
+- Arbeitsweise (Justus): Zangenangriff aus exakten Werten und großen Schranken; Musteranalyse durch Fable später, mit Dossier.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 14:25 Uhr).
 - Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
