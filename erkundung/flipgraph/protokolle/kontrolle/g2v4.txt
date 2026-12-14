@@ -1,0 +1,6 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+start start/m25-gf2-b16+hk3x3.txt m=25 P=2 r=124 violated=0 seed=13
+control start r=125 violated=0
+after initial sweep r=125
+[60s] r=126 best=125 flips=81224881 plus=21 red=14 restarts=5 violated=0
+end: start=124 best=125 flips=124691383 plus=43 reductions=34 restarts=7 time=90.0s rate=1384808/s

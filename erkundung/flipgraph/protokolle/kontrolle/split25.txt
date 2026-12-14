@@ -1,0 +1,5 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+start start/m25-gf3-gf3_25.txt m=25 P=3 r=123 violated=0 seed=3
+control start r=124 violated=0
+after initial sweep r=123
+end: start=123 best=123 already after sweep

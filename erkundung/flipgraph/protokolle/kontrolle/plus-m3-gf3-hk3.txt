@@ -1,0 +1,6 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+start start/m3-gf3-hk3.txt m=3 P=3 r=15 violated=0 seed=11
+control start r=16 violated=0
+after initial sweep r=16
+[0.5s] new best r=15 (flips 990833, plus 45) violated=0
+end: start=15 best=15 flips=990833 plus=45 reductions=45 restarts=0 time=0.5s rate=2126927/s

@@ -1,0 +1,5 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+start start/m26-gf3-q13+q13.txt m=26 P=3 r=128 violated=0 seed=14
+control start r=129 violated=0
+after initial sweep r=128
+end: start=128 best=128 already after sweep
