@@ -7351,3 +7351,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte: Strang 5 nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine Fable-Sitzung (Claude Code); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfzehnter Teil: Gleichheitsfamilie ρ = 5, δ = 0 bei ⟨4,2,m⟩
+
+- Abgelegt: `erkundung/n2n/chatgpt-n4-gleichheitsfamilie.md` (ChatGPT, Abo, Lesestand `fef2a9f`) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-n4-gleichheitsfamilie.md`. Anspruch: Bei Länge 6m + 1 gibt es für kein m ≥ 8 ein Profil mit ρ = 5, δ = 0. Werkzeuge: Kopplung (C) im Quotienten Y/D, innerer Kern D₀ mit dim ≥ s − 3, quadratische Verkürzung (Qshort), für m = 8 Gleichheit in der Sternabschätzung. Vom Begleitchat Schritt für Schritt nachgerechnet, keine Lücke gefunden.
+- Übertragung durch den Begleitchat (nicht gegengelesen): H-Kern-Lemma und (Qshort) gelten für jeden gemeinsamen Kern; danach ist der Zweig δ = 0 bis m = 10 leer, und im Zweig δ ≥ 1 ist ab m = 7 ein großer Teil des Rests ein Gleichheitsfall dim D = m − 5.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-antigravity-gegenlesung-gleichheitsfamilie.md` (Neon) und `erkundung/n2n/auftrag-chatgpt-gleichheitsfall-delta.md` (ChatGPT), noch nicht vergeben.
+- Landkarte: Strang 5 nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
