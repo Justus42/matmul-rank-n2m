@@ -7288,3 +7288,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 15:20 Uhr).
 - Verbrauch: eine Claude-Code-Sitzung, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachter Teil: Rechteck in Lean, Landkarte, Übergabe gekürzt
+
+- Claude-Code-Sitzung (Opus): Lean-Paket `erkundung/n2n/lean/paket-rechteck/` (PR #1159) mit `rectangle_rank_ge`: (n+2)m + n − 2 ≤ R_K(⟨n,2,m⟩) für alle 5 ≤ n ≤ m über jedem Körper, in einer Etappe. Actions auf dem PR grün (paket-rechteck, paket-quadrat); laut Bericht kein `sorry` außerhalb der Aussagen-Datei, nur Standardaxiome; der Quadratfall stimmt mit `square_rank_ge` überein. Workflow `erkundung-n2n.yml` auf beide Pakete erweitert. Comparator nicht gelaufen; Aussagen-Abgleich steht aus.
+- Claude-Code-Sitzung (Opus): `erkundung/LANDKARTE.md` und Ergänzung von `erkundung/README.md` (PR #1158, gemergt). Offenlegung der Sitzung: Abschnitt „Sperren“ in STATUS.md gesehen und zitiert.
+- Klarstellung von Justus (14.12.2026, 15:48): Die Sperre „Keine allgemeine SAT- oder Flip-Graph-Suche mehr“ (25.11.) betraf ungezielte Suchen in Spur B; gezielte Suchen als Ansatzpunkt für Forschung sind erlaubt.
+- Entscheidung von Justus: m = 9 und Yang + 1 werden getrennt eingereicht; eine gemeinsame schlanke Stufe 17 ist denkbar.
+- Übergabe gekürzt: alte Abschnitte unverändert nach `erkundung/archiv-uebergabe/begleitchat-uebergabe-bis-2026-12-14.md`; neuer Abschnitt „Neuester Stand (14.12.2026, 16 Uhr)“; `erkundung/lage-n2m.md` als veraltet markiert.
+- Verbrauch: zwei Claude-Code-Sitzungen, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
