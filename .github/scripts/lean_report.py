@@ -2,20 +2,33 @@
 """Helper for .github/workflows/lean-project.yml (task S1-14).
 
 Subcommands:
-  gen-check LEAN_DIR OUT_FILE [main|s15]
+  gen-check LEAN_DIR OUT_FILE [main|s15|s16]
       Write a Lean file that imports every module of the library under
       LEAN_DIR/YangBounds and, for each main theorem, runs `#print axioms`
       and logs one machine-readable line `AXIOM-RESULT|<name>|<axioms>`.
       Missing theorems are reported as `AXIOM-RESULT|<name>|MISSING`.
       With `s15` (S15-R1-A) the file imports only SOLUTION_MODULES_S15 and
       reports MAIN_THEOREMS_S15; it never imports MatMulRank.SolutionBundle.
+      With `s16` (S16-01) the file imports only SOLUTION_MODULES_S16 and
+      reports MAIN_THEOREMS_S16; it imports no other statement or solution file.
   import-guard FILE...
       Fail if a file imports both modules of a pair in EXCLUSIVE_IMPORTS.
   axiom-report-s15 CHECK_LOG
       Classify the theorems of MAIN_THEOREMS_S15 from the separate check.
+  axiom-report-s16 CHECK_LOG
+      Classify the theorems of MAIN_THEOREMS_S16 from the separate check; fail
+      unless every one is STANDARD.
   sorry-report LEAN_DIR BUILD_LOG
       Print every `declaration uses 'sorry'` warning of the build log and every
       `sorry` token in the Lean sources outside comments.
+  sorry-strict LEAN_DIR BUILD_LOG
+      (S16-01) Fail if the build log has a `declaration uses 'sorry'` warning or
+      the sources have a `sorry` token outside comments, outside CHALLENGE_FILES.
+  palomar-rules REPO_ROOT
+      (S16-01) Fail unless every regular `.lean` file of the repository starts
+      with the line `module` and has at most 10000 physical lines, and no `.lean`
+      file under REPO_ROOT/lean (outside .lake) uses `native_decide` or declares
+      an `axiom` outside comments.
   axiom-report CHECK_LOG
       Classify every main theorem: STANDARD (only propext, Classical.choice,
       Quot.sound), SORRY (depends on sorryAx), OTHER (further axioms) or
@@ -319,6 +332,38 @@ MAIN_THEOREMS += [(label, name) for label, name in [
     ("S15: intermediate statement, algorithm length, only under the hypothesis 2 != 0 (SlopeSixtyThree.lean)",
      "YangBounds.slope_63_13_algorithm_length_ne_two"),
 ] if name not in _main_names]
+# S16-01: stage 16 (protocol 0.20): the project theorems of the ported files that the nine
+# theorems of MatMulRank/SolutionPappus.lean use. They come along as intermediate statements
+# and get no status of their own; the solution module itself is checked in a separate file
+# (`gen-check ... s16`). Two of them assume 2 != 0 or the characteristic 2 and hold only under
+# that hypothesis; three assume a field element other than 0 and 1.
+_main_names = {name for _, name in MAIN_THEOREMS}
+MAIN_THEOREMS += [(label, name) for label, name in [
+    ("S16: intermediate statement, 165 m <= 34 R<3,2,m>, every field (Slope165.lean)",
+     "YangBounds.lower_bound_slope_165_34_all"),
+    ("S16: intermediate statement, 165 m <= 34 R<3,2,m>, only under CharP K 2 (Slope165.lean)",
+     "YangBounds.lower_bound_slope_165_34"),
+    ("S16: intermediate statement, 1626 m <= 335 R<3,2,m>, only under 2 != 0 (Slope558.lean)",
+     "YangBounds.lower_bound_slope_1626_335"),
+    ("S16: intermediate statement, R<3,2,16> = 79, every field (PappusBinary16.lean)",
+     "MatMulRank.Pappus.rank16"),
+    ("S16: intermediate statement, R<3,2,13> = 64, only under a third element (PappusRank13.lean)",
+     "MatMulRank.Pappus.rank13_of_third"),
+    ("S16: intermediate statement, R<3,2,14> = 69, only under a third element (PappusRank14.lean)",
+     "MatMulRank.Pappus.rank14_of_third"),
+    ("S16: intermediate statement, R<3,2,15> = 74 and R<3,2,16> = 79, only under a third element (PappusParameter.lean)",
+     "MatMulRank.Pappus.ranks_of_third"),
+    ("S16: intermediate statement, R<3,2,m> <= 5m - m/16 for m >= 3, every field (PappusFloor16.lean)",
+     "MatMulRank.Pappus.upper_bound_floor16"),
+    ("S16: intermediate statement, R<3,2,m> <= 5m - 2m/25 for m >= 3, only under a third element (PappusAsymptotic.lean)",
+     "MatMulRank.Pappus.upper_bound_floor25"),
+    ("S16: intermediate statement, R<3,2,25> <= 123, only under a third element (PappusLift25.lean)",
+     "MatMulRank.Pappus.rank25_upper_of_third"),
+    ("S16: intermediate statement, R<3,2,99> <= 486, only under a third element (KernsatzEnd.lean)",
+     "MatMulRank.Kernsatz.tensorRank_3_2_99_le"),
+    ("S16: intermediate statement, R<3,2,m>/m tends to rankSlope K, every field (PappusAsymptotic.lean)",
+     "MatMulRank.Pappus.tendsto_rankSlope"),
+] if name not in _main_names]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
@@ -351,7 +396,9 @@ CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
                    # S14-R1-A: the statement file of stage 14, two deliberate holes.
                    "MatMulRank/ChallengeBundle.lean",
                    # S15-R1-A: the statement file of stage 15 (S15-R1-B), two deliberate holes.
-                   "MatMulRank/ChallengeBundle6313.lean"]
+                   "MatMulRank/ChallengeBundle6313.lean",
+                   # S16-01: the statement file of stage 16, nine deliberate holes.
+                   "MatMulRank/ChallengePappus.lean"]
 # S8-07: the Solution module of the family statement and the check k = 1.
 SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327",
                     "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck",
@@ -380,6 +427,21 @@ _YANG_PLUS_ONE_MODULES = ["MatMulRank.SolutionBundle", "MatMulRank.SolutionBundl
                           "MatMulRank.ChallengeBundle", "MatMulRank.ChallengeBundle6313"]
 EXCLUSIVE_IMPORTS = [(a, b) for i, a in enumerate(_YANG_PLUS_ONE_MODULES)
                      for b in _YANG_PLUS_ONE_MODULES[i + 1:]]
+# S16-01 (protocol 0.20, stage 16; task S16-01, step 6): the stage-16 solution module
+# MatMulRank.SolutionPappus is never imported together with another statement or solution file.
+# It declares the nine names of MatMulRank.ChallengePappus. Excepted are only the modules it
+# needs itself: MatMulRank.Definitions (the shared definitions) and MatMulRank.Solution (the
+# bridge MatMulRank.tensorRank_eq_yangBounds, as in the solution files of stages 14 and 15),
+# and MatMulRank.YangPlusOneBundle, which ported files import.
+S16_SOLUTION_MODULE = "MatMulRank.SolutionPappus"
+_OTHER_STATEMENT_AND_SOLUTION_MODULES = [
+    "MatMulRank.ChallengePappus", "MatMulRank.Challenge", "MatMulRank.Challenge327",
+    "MatMulRank.Challenge328", "MatMulRank.ChallengeFamily", "MatMulRank.ChallengeFamily3",
+    "MatMulRank.ChallengeSlope40283", "MatMulRank.ChallengeBundle", "MatMulRank.ChallengeBundle6313",
+    "MatMulRank.Solution327", "MatMulRank.Solution328", "MatMulRank.SolutionFamily",
+    "MatMulRank.SolutionFamily3", "MatMulRank.FamilyCheck", "MatMulRank.Family3Check",
+    "MatMulRank.SolutionSlope40283", "MatMulRank.SolutionBundle", "MatMulRank.SolutionBundle6313"]
+EXCLUSIVE_IMPORTS += [(S16_SOLUTION_MODULE, b) for b in _OTHER_STATEMENT_AND_SOLUTION_MODULES]
 S15_SOLUTION_FILE = "MatMulRank/SolutionBundle6313.lean"
 SOLUTION_MODULES_S15 = ["MatMulRank.Definitions", "YangBounds.SlopeSixtyThreeFinal",
                         "MatMulRank.SolutionBundle6313"]
@@ -392,6 +454,21 @@ MAIN_THEOREMS_S15 = [
      "MatMulRank.rank_three_two_yang_plus_one"),
     ("S15: slope 63 m <= 13 R<3,2,m> with the definitions of the statement file (MatMulRank/SolutionBundle6313.lean)",
      "MatMulRank.rank_three_two_slope_63_13"),
+]
+
+S16_SOLUTION_FILE = "MatMulRank/SolutionPappus.lean"
+SOLUTION_MODULES_S16 = ["MatMulRank.Definitions", "MatMulRank.SolutionPappus"]
+MAIN_THEOREMS_S16 = [
+    ("S16: R<3,2,16> = 79, every field", "MatMulRank.rank_16"),
+    ("S16: R<3,2,13> = 64, R<3,2,14> = 69, R<3,2,15> = 74, under a third element",
+     "MatMulRank.ranks_13_to_15"),
+    ("S16: R<3,2,m> <= 5m - m/16 for m >= 3, every field", "MatMulRank.upper_floor16"),
+    ("S16: R<3,2,m> <= 5m - 2m/25 for m >= 3, under a third element", "MatMulRank.upper_floor25"),
+    ("S16: 165 m <= 34 R<3,2,m>, every field", "MatMulRank.lower_all"),
+    ("S16: 1626 m <= 335 R<3,2,m>, under 2 != 0", "MatMulRank.lower_ne_two"),
+    ("S16: 122 <= R<3,2,25> <= 123, under a third element", "MatMulRank.rank_25_bounds"),
+    ("S16: 481 <= R<3,2,99> <= 486, under a third element", "MatMulRank.rank_99_bounds"),
+    ("S16: limit of R<3,2,m>/m with its bounds, every field", "MatMulRank.limit_bounds"),
 ]
 
 
@@ -445,6 +522,8 @@ def gen_check(lean_dir: Path, out: Path, which: str = "main") -> None:
         mods, theorems = modules(lean_dir), MAIN_THEOREMS
     elif which == "s15":
         mods, theorems = list(SOLUTION_MODULES_S15), MAIN_THEOREMS_S15
+    elif which == "s16":
+        mods, theorems = list(SOLUTION_MODULES_S16), MAIN_THEOREMS_S16
     else:
         sys.exit(f"unknown check set {which}")
     bad = exclusive_violations(set(mods))
@@ -541,6 +620,101 @@ def sorry_report(lean_dir: Path, build_log: Path) -> None:
     if intended or intended_tokens:
         md += [f"- `{t}`" for t in intended + intended_tokens] + [""]
     summary("\n".join(md))
+
+
+def sorry_strict(lean_dir: Path, build_log: Path) -> None:
+    """S16-01: no `sorry` outside the statement files, in the build log or in the sources."""
+    log = build_log.read_text(encoding="utf-8", errors="replace")
+    bad = []
+    for line in log.splitlines():
+        if "declaration uses 'sorry'" in line or "declaration uses `sorry`" in line:
+            m = re.search(r"([\w./-]+\.lean):(\d+):(\d+)", line)
+            rel = os.path.normpath(m.group(1)) if m else None
+            if rel is None or rel not in CHALLENGE_FILES:
+                bad.append(f"build log: {line.strip()}")
+    files = (list(lean_dir.glob("*.lean")) + list((lean_dir / "YangBounds").rglob("*.lean"))
+             + list((lean_dir / "MatMulRank").rglob("*.lean")))
+    for p in sorted(files):
+        rel = p.relative_to(lean_dir).as_posix()
+        if rel in CHALLENGE_FILES:
+            continue
+        code = strip_comments(p.read_text(encoding="utf-8"))
+        for k, line in enumerate(code.splitlines(), 1):
+            if re.search(r"(?<![\w.'])sorry(?![\w'])", line):
+                bad.append(f"source: lean/{rel}:{k}")
+    for b in bad:
+        print(f"::error::sorry outside the statement files: {b}")
+    print(f"SORRY-STRICT|{'OK' if not bad else 'FAILED'}|{len(bad)} occurrence(s) outside the statement files")
+    if bad:
+        sys.exit(1)
+
+
+def palomar_rules(root: Path) -> None:
+    """S16-01: module header and at most 10000 physical lines for every regular .lean file of
+    the repository; no `native_decide` and no `axiom` declaration in the Lean sources of lean/."""
+    bad = []
+    n = 0
+    longest = (0, "")
+    skip = {".git", ".lake", "lake-packages"}
+    for p in sorted(root.rglob("*.lean")):
+        rel = p.relative_to(root)
+        if any(part in skip for part in rel.parts) or not p.is_file() or p.is_symlink():
+            continue
+        n += 1
+        raw = p.read_bytes()
+        lines = raw.splitlines()
+        if len(lines) > longest[0]:
+            longest = (len(lines), rel.as_posix())
+        first = lines[0].decode("utf-8", errors="replace").strip() if lines else ""
+        if first != "module":
+            bad.append(f"{rel.as_posix()}: first line is not `module`")
+        if len(lines) > 10000:
+            bad.append(f"{rel.as_posix()}: {len(lines)} physical lines (more than 10000)")
+        if rel.parts[0] == "lean":
+            code = strip_comments(raw.decode("utf-8"))
+            for k, line in enumerate(code.splitlines(), 1):
+                if re.search(r"(?<![\w.'])native_decide(?![\w'])", line):
+                    bad.append(f"{rel.as_posix()}:{k}: native_decide")
+                if re.match(r"\s*(?:@\[[^\]]*\]\s*)?(?:(?:private|protected|noncomputable|unsafe)\s+)*axiom\s", line):
+                    bad.append(f"{rel.as_posix()}:{k}: axiom declaration")
+    for b in bad:
+        print(f"::error::Palomar rule: {b}")
+    print(f"PALOMAR-RULES|{'OK' if not bad else 'FAILED'}|{n} .lean files|longest {longest[0]} lines ({longest[1]})")
+    summary(f"- Palomar rules: {n} `.lean` files, longest {longest[0]} lines (`{longest[1]}`), "
+            f"{'all with `module` header, at most 10000 lines, no `native_decide`, no `axiom` under lean/' if not bad else str(len(bad)) + ' violation(s)'}")
+    if bad:
+        sys.exit(1)
+
+
+def axiom_report_s16(check_log: Path) -> None:
+    """Axiom result for the separate stage-16 check (MatMulRank.SolutionPappus)."""
+    log = check_log.read_text(encoding="utf-8", errors="replace")
+    found = {}
+    for m in re.finditer(r"AXIOM-RESULT\|([^|\n]+)\|([^\n]*)", log):
+        found[m.group(1).strip()] = m.group(2).strip()
+    md = ["### Axioms, separate check of `MatMulRank.SolutionPappus` (stage 16)", "",
+          "| Result | Theorem | Lean name | Axioms |", "|---|---|---|---|"]
+    counts = {}
+    print("=" * 72)
+    print("AXIOM RESULT, STAGE 16 SOLUTION MODULE (separate file)")
+    for label, name in MAIN_THEOREMS_S16:
+        raw = found.get(name)
+        if raw is None or raw == "MISSING":
+            status, axs = "MISSING", []
+        else:
+            axs = sorted({a.strip() for a in raw.split(",") if a.strip()})
+            extra = [a for a in axs if a not in STANDARD and a != "sorryAx"]
+            status = "OTHER" if extra else ("SORRY" if "sorryAx" in axs else "STANDARD")
+        counts[status] = counts.get(status, 0) + 1
+        print(f"  S16-AXIOMS|{name}|{status}|{', '.join(axs)}")
+        if status != "STANDARD":
+            print(f"::error title={status} {name}::{label}")
+        md.append(f"| **{status}** | {label} | `{name}` | {', '.join(f'`{a}`' for a in axs) or '–'} |")
+    print("S16-TOTAL: " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
+    print("=" * 72)
+    summary("\n".join(md + [""]))
+    if set(counts) != {"STANDARD"}:
+        sys.exit(f"axiom-report-s16: not every theorem is STANDARD: {counts}")
 
 
 def axiom_report_s15(check_log: Path) -> None:
@@ -707,6 +881,12 @@ def main() -> None:
         import_guard([Path(a) for a in args])
     elif cmd == "axiom-report-s15":
         axiom_report_s15(Path(args[0]))
+    elif cmd == "axiom-report-s16":
+        axiom_report_s16(Path(args[0]))
+    elif cmd == "sorry-strict":
+        sorry_strict(Path(args[0]), Path(args[1]))
+    elif cmd == "palomar-rules":
+        palomar_rules(Path(args[0]))
     elif cmd == "sorry-report":
         sorry_report(Path(args[0]), Path(args[1]))
     elif cmd == "axiom-report":
