@@ -1,0 +1,36 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Nicht eingereicht. Zeugenformat von Leaps in Bounds (certificates/README.md,
+# Abschnitt matmul-rank-{n}-{m}-{p}); submitted_by und date sind Platzhalter.
+# Herkunft: lean/YangBounds/PappusHopcroftKerr.lean, MatMulRank.Pappus.hk4, Ring Z.
+# Umrechnung von <3,2,4> (u 3x2, v 2x4, w 3x4 wie in der JSON-Datei) auf
+# <2,3,4>: (u, v, w) -> (u^T, w, v^T); u^T ist 2x3, w ist 3x4, v^T ist 4x2.
+constant: matmul-rank-2-3-4
+bound: upper
+value: 20
+kind: witness
+witness:
+  format: matmul
+  data: |
+    0 0 0 1 0 0 ; 1 0 0 0 1 0 0 0 -1 0 0 0 ; 1 1 0 0 0 0 0 0
+    1 0 0 -1 0 0 ; 1 -1 0 1 0 0 0 -1 -1 0 0 0 ; 1 0 0 0 0 0 0 0
+    0 1 0 0 0 0 ; 0 1 0 0 0 1 0 0 0 1 0 0 ; 0 0 1 1 0 0 0 0
+    0 1 0 0 -1 0 ; 0 0 1 0 1 -1 -1 0 -1 0 0 0 ; 0 0 0 1 0 0 0 0
+    0 0 0 0 0 1 ; 0 0 -1 0 0 0 1 0 0 0 1 0 ; 0 0 0 0 1 1 0 0
+    0 0 1 0 0 -1 ; 0 0 -1 0 0 0 0 1 0 1 1 -1 ; 0 0 0 0 1 0 0 0
+    1 1 1 0 0 0 ; 0 0 0 1 0 0 0 -1 0 0 0 1 ; 0 0 0 0 0 0 1 1
+    1 1 1 -1 -1 -1 ; 0 0 1 0 0 0 0 -1 -1 0 0 0 ; 0 0 0 0 0 0 0 1
+    0 -1 0 1 0 0 ; 0 -1 0 0 -1 0 0 0 1 0 0 0 ; 1 0 0 -1 0 0 0 0
+    0 0 0 1 -1 0 ; 0 0 0 0 -1 0 0 0 1 0 0 0 ; 0 1 0 1 0 0 0 0
+    1 -1 0 0 0 0 ; 0 1 0 0 0 0 0 0 0 0 0 0 ; 1 0 1 0 0 0 0 0
+    0 0 0 0 1 -1 ; 0 0 1 0 0 0 -1 0 0 0 0 0 ; 0 0 0 1 0 -1 0 0
+    0 1 -1 0 0 0 ; 0 0 0 0 0 0 0 0 0 -1 0 0 ; 0 0 1 0 -1 0 0 0
+    0 1 0 0 0 -1 ; 0 0 -1 0 0 0 1 0 0 -1 0 0 ; 0 0 0 1 1 0 0 0
+    -1 -1 -1 0 0 1 ; 0 0 -1 0 0 0 0 1 0 0 0 -1 ; 0 0 0 0 1 0 0 -1
+    0 0 0 -1 -1 0 ; 0 0 -1 0 0 0 0 0 0 0 0 0 ; 0 0 0 0 0 1 0 1
+    -1 -1 0 0 0 0 ; 0 0 0 0 0 0 0 -1 0 0 0 1 ; 0 0 0 0 1 0 1 0
+    0 0 0 0 1 1 ; 0 0 0 0 0 0 0 0 -1 0 0 0 ; 0 -1 0 0 0 0 0 1
+    0 1 1 0 0 0 ; 0 0 0 -1 0 0 0 1 0 0 0 0 ; -1 0 0 0 0 0 1 0
+    1 1 1 -1 0 0 ; 0 0 0 -1 0 0 0 1 1 0 0 0 ; 1 0 0 0 0 0 0 1
+submitted_by: '<github-username>'
+date: '<yyyy-mm-dd>'
+notes: 'Decoded from lean/YangBounds/PappusHopcroftKerr.lean (MatMulRank.Pappus.hk4). Rank-one terms of <3,2,4> mapped to <2,3,4> by (u, v, w) -> (u^T, w, v^T). Provenance of the construction to be stated before any submission.'
