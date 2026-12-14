@@ -7437,3 +7437,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Fable-Gesamtlesung der Beweisfassung m = 6 bis 9 liegt als PR #1183 vor (nicht vom Begleitchat). Fable fragt, ob die Programme der Gegenproben in einem eigenen Pull Request nachkommen sollen; Empfehlung des Begleitchats: ja.
 - Verbrauch: zwei ChatGPT-Läufe im Abo, eine Fable-Sitzung (Claude Code), eine kurze numerische Prüfung des Begleitchats; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierundzwanzigster Teil: Rückmeldung der Gemini-App, Ziele von Dot, Fable-Auftrag Grundfragen
+
+- #1183 (Fable-Gesamtlesung), #1184 und #1185 (Programme der Gegenproben) gemergt.
+- Abgelegt: `erkundung/gemini-app-rueckmeldung-projektstand.md` mit der Rückmeldung der Gemini-App auf das Projektdokument und einem Zielvorschlag von Dot, beides mit Einordnung durch den Begleitchat. Im Projektdokument (Claude Docs, nicht im Repo) den fehlenden Block 9 auf 99 nachgetragen und einen Nachtrag zu ⟨4,2,m⟩ eingefügt.
+- Auftrag abgelegt, noch nicht vergeben: `erkundung/auftrag-fable-grundfragen.md` (Leitfrage nach Dot: warum sich manche lokale Einsparungen wiederholen lassen; Zugänge proportionaler Aufpreis über jedem Körper, Kopplungsregel mit Hesse-Konfiguration als Kandidat, Verbindung beider Seiten).
+- Hinweis: Für Yang + 1 bei allen m ≥ n ≥ 4 ist m = 5 das schwächste Glied (Prosa, Gegenlesung der Gesamtfassung durch ein Nicht-ChatGPT-Modell weiter offen).
+- Verbrauch: keine Claude-Code-Sitzung des Begleitchats, keine Bridge-Anfrage; eine Anfrage in der Gemini-App durch Justus.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
