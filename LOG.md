@@ -7324,3 +7324,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Entscheidung von Justus (14.12.2026): Der Strang wird trotz der Empfehlung aus Stufe 10 aufgenommen.
 - Verbrauch: keine Claude-Code-Sitzung, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzwölfter Teil: Abstieg bei n = 4, Zweikernbarriere, Flip-Graph über GF(3)
+
+- Abgelegt: `erkundung/n2n/chatgpt-n4-abstieg.md` (ChatGPT, Abo, Lesestand `43518b6`) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-n4-abstieg.md`. Der Abstieg um sechs Produkte schließt nicht (vier gehen stets). Neu: Lemma (I1), wonach sich zwei Multiplikatorbilder höchstens in einer Geraden schneiden; daraus (P7) gemeinsamer Produktrang ≥ 7 und (K5) dim D ≤ m − 5. Bei Länge 6m + 1 fallen δ = 0, ρ ≤ 4 für m ≥ 6; bei m = 6 und 7 der ganze Zweig δ = 0. Vom Begleitchat nachgerechnet, einschließlich der m-Unabhängigkeit von (QS). Nebenbefund: (P7) ersetzt die Dreierkette der ⟨4,2,5⟩-Fassung (dim ℬ = 5 < 7).
+- Auftrag für die Gegenlesung: `erkundung/n2n/auftrag-antigravity-gegenlesung-zweikern.md` (Neon, noch nicht vergeben).
+- Lesenotiz zum Flip-Graph-Lauf (PR #1164): `erkundung/begleitchat-lesenotiz-flipgraph-gf3.md`. Kein Treffer bei m = 25, 26, 27, 28 und 30; m = 29 nicht gelaufen. Die Ziele bei m = 25 bis 27 liegen genau auf der Untergrenze aus B-043. Der Vorschlag der Sitzung, bei m = 13 unter 64 zu suchen, ist durch B-043 ausgeschlossen (R(13) ≥ 64 über jedem Körper).
+- Landkarte: Stränge 5 und 10 nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo; die Flip-Graph-Sitzung ist eine Claude-Code-Sitzung (acht Kernstunden); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
