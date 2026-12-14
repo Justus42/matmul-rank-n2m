@@ -8,7 +8,7 @@
 # back to the repository; lean-project.yml, lakefile.toml, lake-manifest.json and lean/ stay
 # untouched.
 
-name: Lean build (erkundung packages paket-a9)
+name: Lean build (erkundung n2n)
 
 on:
   workflow_dispatch:
@@ -30,7 +30,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: erkundung-pakete-${{ github.ref }}
+  group: erkundung-n2n-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
