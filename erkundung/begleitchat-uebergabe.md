@@ -57,7 +57,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (14.12.2026, 16 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **508.** Der nächste ist der **509.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **509.** Der nächste ist der **510.**
 
 ### Entscheidungen von Justus (14.12.)
 
@@ -80,3 +80,5 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 4. Spektral- und Produktschranke ruhen als gegengelesener Prosa-Befund (Lean würde Yangs Satz 2 erfordern).
 
 ## Nachträge
+
+- **14.12., 16 Uhr:** #1159 (Rechteck in Lean) und #1160 gemergt. Aussagen-Abgleich ChatGPT (`erkundung/n2n/chatgpt-aussagenabgleich-rechteck.md`): Definitionsblock zeichengleich, vier Satzköpfe zeichengleich, Aussage nicht leer, genau Yang + 1 für m ≥ n ≥ 5. Formulierung nach außen: „Yangs Satz 2 plus eins für alle m ≥ n ≥ 5“, nicht „in seinem ganzen Bereich“ (n = 4 fehlt). Nächstes: Protokollentwurf Stufe 17.

@@ -7298,3 +7298,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe gekürzt: alte Abschnitte unverändert nach `erkundung/archiv-uebergabe/begleitchat-uebergabe-bis-2026-12-14.md`; neuer Abschnitt „Neuester Stand (14.12.2026, 16 Uhr)“; `erkundung/lage-n2m.md` als veraltet markiert.
 - Verbrauch: zwei Claude-Code-Sitzungen, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneunter Teil: Aussagen-Abgleich Rechteck
+
+- Abgelegt: `erkundung/n2n/chatgpt-aussagenabgleich-rechteck.md` (ChatGPT, Abo), Lesestand PR-Kopf `673b4ab` von #1159.
+- Inhalt: Definitionsblock zeichengleich mit `Definitions.lean`; vier Satzköpfe in Aussagen- und Lösungsdatei zeichengleich; keine Abschneidung durch natürliche Subtraktion; jeder Körper; genau Yangs Satz 2 plus eins für m ≥ n ≥ 5. Nicht geprüft: elaborierte Abhängigkeiten, Comparator, Beweise. Reichweite nach außen: „für alle m ≥ n ≥ 5“, nicht für n = 4.
+- Übergabe ergänzt (Nachtrag 16 Uhr).
+- Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
