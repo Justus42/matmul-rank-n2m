@@ -7248,3 +7248,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe ergänzt (Nachtrag 14.12.2026, 14:25 Uhr).
 - Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdritter Teil: Spektralprinzip bei n = 3
+
+- Abgelegt: `erkundung/n2n/chatgpt-spektralprinzip-n3.md` (ChatGPT, Abo) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-spektralprinzip-n3.md`.
+- Inhalt: über 𝔽₂ r ≥ 135m/28, unter der geprüften Schranke 165/34; keine Körpertrennung. Schwellen für eine Trennung (A < 1/2) und Träger-Rang-Test für echte Verfahren. Elimination und Fünf-Schnitt-Argument vom Begleitchat nachgesehen.
+- Übergabe ergänzt (Nachtrag 14.12.2026, 14:30 Uhr).
+- Verbrauch: ein ChatGPT-Lauf im Abo, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
