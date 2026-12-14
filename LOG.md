@@ -7315,3 +7315,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Vorschlag mit Zustimmungsvorbehalt: Red-Team mit einem Leser je Ziel (Neon über Antigravity), Rückfall Astra.
 - Verbrauch: keine Claude-Code-Sitzung, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 14.12.2026 · Erkundung außerhalb der Stufen, fünfhundertelfter Teil: Dossier Yang + 1 für n = 4
+
+- Abgelegt: `erkundung/n2n/dossier-n4-yang-plus-eins.md` (Begleitchat) und `erkundung/n2n/auftrag-chatgpt-n4-abstieg.md` (Auftrag an ChatGPT, noch nicht vergeben).
+- Inhalt des Dossiers: bekannte Punkte 26 (B-034) und 32 (Prosa) liegen genau auf 6m + 2; die Empfehlung „lohnt nicht“ aus Stufe 10 betraf den Weg über Z₂ und ist durch die ⟨4,2,5⟩-Werkzeuge überholt. Profilzählung bei Länge 6m + 1: Die Schnittstelle der Dreierkette hält genau bei ρ = 3, δ = 0; der Rest wächst von 3 (m = 5, genau die Profile der Sätze A, B, C) auf 95 (m = 12).
+- Auftrag: Abstiegslemma (ein Verfahren der Länge 6m + 1 für ⟨4,2,m⟩, m ≥ 6, ergibt eines der Länge 6(m − 1) + 1); Rückfall: zweidimensionaler Teilkern bei ρ ≥ 4.
+- Entscheidung von Justus (14.12.2026): Der Strang wird trotz der Empfehlung aus Stufe 10 aufgenommen.
+- Verbrauch: keine Claude-Code-Sitzung, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
