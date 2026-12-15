@@ -82,3 +82,9 @@ Vom Begleitchat nachgerechnet: h = l + 4 bei allen sechs (aus υ = 2); in (R3) f
 Der Bericht hält die Filterbedingungen 1 und 3 und die Reduktion 14 → 6 für ungeprüft. Beides ist inzwischen gegengelesen (#1260, #1261); er kannte nur einen älteren Stand.
 
 **Bedeutung:** Trägt der Bericht und hält die ganze Kette, dann gilt R(⟨4,2,10⟩) ≥ 63 über jedem Körper, also Yang + 2. Die bekannte Obergrenze ist 64 bei 2 ≠ 0. Zwei Aufträge an Opus laufen getrennt: eine Gegenlesung des Berichts und eine Prüfung der Kette mit ihren Schnittstellen und ungelesenen Gliedern. Laut Landkarte gelten (Vel) und Lemma 1 als ungelesen.
+
+## Nachtrag 15.12.2026, 16:15: Gegenlesung der letzten sechs
+
+`n2n/opus-gegenlesung-4210-rest6.md` (#1267, Opus): **trägt** an allen sieben Prüfpunkten, über jedem Körper und für jedes γ. Es gibt zehn Präzisierungen und keine Reparatur. Opus hat (PW\*) direkt hergeleitet, ohne Peng–Wu. (SN) wird nur für Paare aus A × B benutzt. §3.2 kommt ohne algebraischen Abschluss aus, weil q_{w₀} diagonal wirkt. Die Tabelle, (R3) und (DM) hat Opus nachgerechnet.
+
+Damit sind alle 238 Profile bei Länge 62 gegengelesen ausgeschlossen. Offen sind die Kettenprüfung (Opus, mit (Vel) und Lemma 1) und eine unabhängige Lesung der drei Kernschritte durch ein Nicht-Claude-Modell (Astra).
