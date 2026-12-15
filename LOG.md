@@ -7857,3 +7857,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.schema.json` um `raenge` erweitert. `erkundung/stand_check.py` prüft jetzt auch die Marken in `raenge`, unten ≤ oben, n ≤ m und eindeutige ids. Eine Gegenprobe mit unten > oben wird erkannt.
 - Auftrag abgelegt: `erkundung/auftrag-opus-pruefung-raenge.md`, Prüfung jeder Zahl im Katalog. Den Auftrag für die Rangansicht im Repo n2m-dashboard hat der Begleitchat Justus als Block gegeben.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhunderteinundsiebzigster Teil: Familie ⟨4,2,m⟩, Gegenlesung ⟨5,2,5⟩
+
+- #1291 gemergt. Abgelegt: `erkundung/n2n/chatgpt-familie-4m-einheitlich.md` (ChatGPT): R(⟨4,2,m⟩) ≥ 6m + 3 für alle m ≥ 16 über jedem Körper, ohne Annahme über D₀ und ohne (HK). Offen bleiben m = 11 bis 15. Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-familie-4m.md`: Die Zahlenschlüsse (Lemma 1, (FAM), m = 16 und 17) hat der Begleitchat von Hand nachgerechnet, die Hüllenargumente nicht.
+- Opus-Gegenlesung der ⟨5,2,5⟩-Restberichte T und V (#1292, eigener PR) in der Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-525.md` nachgetragen.
+- Landkarte (Strang 5 und 7), `erkundung/stand.yml` und `erkundung/werkzeugregister.md` nachgeführt.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-familie-4m.md` (Gegenlesung und Restzählung für m = 11 bis 15).
+- Verbrauch: ein ChatGPT-Lauf im Abo, eine Opus-Sitzung; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
