@@ -7555,3 +7555,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` und Landkarte (Strang 6) nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: eine Opus-Sitzung (Gegenlesung); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechsunddreißigster Teil: Etappe 3 n = 4, Bestandsaufnahme ⟨4,2,5⟩, vier Aufträge
+
+- #1212 gemergt. #1213 (Lean n = 4, Etappe 3: (MP), (MPmix), (Def), (BS), δ ≤ 2, δ ≤ 1; Actions grün) und #1214 (Bestandsaufnahme ⟨4,2,5⟩ in Lean) liegen vor. Nachtrag in `erkundung/begleitchat-lesenotiz-425-b2.md`; Argument Q1 vom Begleitchat von Hand nachgerechnet.
+- Aufträge abgelegt, noch nicht vergeben: `erkundung/n2n/auftrag-chatgpt-gegenlesung-q1-425.md`, `erkundung/n2n/auftrag-opus-lean-n4-etappe4.md`, `erkundung/n2n/auftrag-opus-lean-n4-etappe5.md` ((Qmin) zuerst, für beide Pakete), `erkundung/n2n/auftrag-opus-lean-425-bilinear.md` (größtes Risiko zuerst).
+- `stand.yml` und Landkarte (Strang 6) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: zwei Opus-Sitzungen (Etappe 3, Bestandsaufnahme); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
