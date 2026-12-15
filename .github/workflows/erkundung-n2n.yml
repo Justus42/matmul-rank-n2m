@@ -1,4 +1,5 @@
-# Build the Lean packages under erkundung/n2n/lean/ (paket-quadrat, paket-rechteck, paket-n4).
+# Build the Lean packages under erkundung/n2n/lean/ (paket-quadrat, paket-rechteck, paket-n4,
+# paket-425).
 #
 # For each package (matrix entry), the files named in erkundung/n2n/lean/<package>-module.txt
 # are copied into
@@ -23,6 +24,8 @@ on:
       - "erkundung/n2n/lean/paket-rechteck/**"
       - "erkundung/n2n/lean/paket-n4-module.txt"
       - "erkundung/n2n/lean/paket-n4/**"
+      - "erkundung/n2n/lean/paket-425-module.txt"
+      - "erkundung/n2n/lean/paket-425/**"
   push:
     branches: [main]
     paths:
@@ -34,6 +37,8 @@ on:
       - "erkundung/n2n/lean/paket-rechteck/**"
       - "erkundung/n2n/lean/paket-n4-module.txt"
       - "erkundung/n2n/lean/paket-n4/**"
+      - "erkundung/n2n/lean/paket-425-module.txt"
+      - "erkundung/n2n/lean/paket-425/**"
 
 permissions:
   contents: read
@@ -48,7 +53,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [paket-quadrat, paket-rechteck, paket-n4]
+        package: [paket-quadrat, paket-rechteck, paket-n4, paket-425]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     defaults:
