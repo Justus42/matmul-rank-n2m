@@ -17,7 +17,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-15T11:00+01:00"
+stand: "2026-12-15T11:25+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -61,8 +61,8 @@ ergebnisse:
   - { id: quadrat, format: "⟨n,2,n⟩, n ≥ 5", seite: unten, wert: "R ≥ n² + 3n − 2", koerper: "jeder Körper", marke: lean, datei: "erkundung/n2n/lean/paket-quadrat/", strang: "5" }
   - { id: rechteck, format: "⟨n,2,m⟩, m > n ≥ 5", seite: unten, wert: "R ≥ (n+2)m + n − 2", koerper: "jeder Körper", marke: gegengelesen, gelesen_von: [Opus], datei: "erkundung/n2n/chatgpt-rechteck-dreierkette.md", strang: "5" }
   - { id: n4-6-9, format: "⟨4,2,m⟩, m = 6 bis 9", seite: unten, wert: "R ≥ 38, 44, 50, 56", koerper: "jeder Körper", marke: gegengelesen, gelesen_von: [Neon, Fable], datei: "erkundung/n2n/chatgpt-n4-beweisfassung.md", strang: "5" }
-  - { id: n4-ab10, format: "⟨4,2,m⟩, m ≥ 10", seite: unten, wert: "R ≥ 6m + 2", koerper: "jeder Körper", marke: gegengelesen, gelesen_von: [Fable], datei: "erkundung/n2n/chatgpt-moonshot-n4-alle-m.md", strang: "5", hinweis: "Fable-Lesung nicht unabhängig von der Gesamtlesung" }
-  - { id: n425, format: "⟨4,2,5⟩", seite: unten, wert: "R ≥ 32", koerper: "jeder Körper", marke: prosa, datei: "erkundung/chatgpt-425-geschlossene-beweisfassung.md", strang: "6", hinweis: "Teile gegengelesen; als Ganzes nur Prosa; Satz B entfällt über Q1 (Opus, von ChatGPT gegengelesen: trägt); Lean-Plan 7 bis 10 Sitzungen, Risiko bilineare Schranke" }
+  - { id: n4-ab10, format: "⟨4,2,m⟩, m ≥ 10", seite: unten, wert: "R ≥ 6m + 2", koerper: "jeder Körper", marke: lean, datei: "erkundung/n2n/lean/paket-n4/N4Large.lean", strang: "5", hinweis: "Lean in der Erkundung (#1219, Satz n4_rank_ge, nur Standardaxiome, ohne Yangs Satz 2); Prosa: erkundung/n2n/chatgpt-moonshot-n4-alle-m.md" }
+  - { id: n425, format: "⟨4,2,5⟩", seite: unten, wert: "R ≥ 32", koerper: "jeder Körper", marke: prosa, datei: "erkundung/chatgpt-425-geschlossene-beweisfassung.md", strang: "6", hinweis: "Teile gegengelesen; als Ganzes nur Prosa; Satz B entfällt über Q1 (Opus, von ChatGPT gegengelesen: trägt); Lean: bilineare Schranke (#1217) und B2 (#1220) fertig; offen E1, Satz C, Satz A, Satz Z algebraisch" }
   - { id: n525, format: "⟨5,2,5⟩", seite: unten, wert: "R ≥ 39?", koerper: "jeder Körper", marke: offen, datei: "erkundung/n2n/begleitchat-lesenotiz-525.md", strang: "7", hinweis: "R ≥ 38 folgt aus dem Quadrat (n = 5); geparkt" }
   - { id: spektral, format: "⟨n,2,m⟩ über 𝔽_q, n ≥ 5", seite: unten, wert: "Steigung ≥ n + 2 + (n−3)/((n−1)(q²+q))", koerper: "𝔽_q", marke: gegengelesen, gelesen_von: [Opus], datei: "erkundung/n2n/chatgpt-produktvariante.md", strang: "8" }
   - { id: grad2, format: "⟨4,2,10⟩", seite: oben, wert: "R ≤ 62 nicht aus dem Polynommodell", koerper: "jeder", marke: gegengelesen, gelesen_von: ["Opus (#1208)"], datei: "erkundung/n2n/grad-zwei-astra/bericht.md", strang: "5", hinweis: "Astra (#1203): Polynommodell bei Grad 2 ist keine echte Zerlegung, auch bei ⟨3,2,6⟩. ChatGPT: echte Zerlegungen der Länge 62 mit innerem Rückkehrkern ≠ 0 sind Veronese-artig und fallen damit; Zweig D₀ = 0 offen (238 Profile)" }
@@ -96,11 +96,11 @@ ketten:
       - { id: gfam,    name: "Gleichheitsfamilie δ = 0, ρ = 5 ausgeschlossen (m ≥ 8)",    marke: gegengelesen, gelesen_von: [Neon], datei: "erkundung/n2n/chatgpt-n4-gleichheitsfamilie.md" }
       - { id: gfall,   name: "Gleichheitsfall dim D = m − 5 bei δ ≥ 1 ausgeschlossen (m ≥ 7)", marke: gegengelesen, gelesen_von: [Neon], datei: "erkundung/n2n/chatgpt-n4-gleichheitsfall-delta.md" }
       - { id: fast,    name: "Fast-Gleichheit dim D = m − 6 ausgeschlossen (m ≥ 8)",      marke: gegengelesen, gelesen_von: [Neon], datei: "erkundung/n2n/chatgpt-n4-fastgleichheit.md" }
-      - { id: bs,      name: "Büschelschranke δ ≤ 2",                                     marke: prosa,        datei: "erkundung/n2n/begleitchat-lesenotiz-n4-fastgleichheit.md" }
-      - { id: d2,      name: "δ = 2 ausgeschlossen, also δ ≤ 1",                          marke: gegengelesen, gelesen_von: [Neon], datei: "erkundung/n2n/chatgpt-n4-delta-zwei.md" }
+      - { id: bs,      name: "Büschelschranke δ ≤ 2",                                     marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Defect.lean" }
+      - { id: d2,      name: "δ = 2 ausgeschlossen, also δ ≤ 1",                          marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Defect.lean" }
       - { id: klein,   name: "Kleine Kerne bei m = 6, 7: R ≥ 38, 44",                     marke: gegengelesen, gelesen_von: [Neon], datei: "erkundung/n2n/chatgpt-n4-kleine-kerne.md" }
       - { id: kette89, name: "Kettenschluss m = 8, 9: R ≥ 50, 56",                        marke: gegengelesen, gelesen_von: [Neon, Fable], datei: "erkundung/n2n/chatgpt-n4-beweisfassung.md" }
-      - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: gegengelesen, gelesen_von: [Fable], datei: "erkundung/n2n/chatgpt-moonshot-n4-alle-m.md" }
+      - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
   - { id: codex-astra-grad-zwei, an: Codex, modell: "Astra 6.3, medium", gegenstand: "Grad 2 entscheiden: Rechnung und Beweis", datei: "erkundung/n2n/auftrag-codex-astra-grad-zwei.md", status: zurueck, seit: "2026-12-15", hinweis: "Bericht #1203" }
@@ -109,14 +109,14 @@ auftraege:
   - { id: gegenlesung-grad-zwei-astra, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung des Astra-Berichts zu Grad 2", datei: "erkundung/n2n/auftrag-opus-gegenlesung-grad-zwei-astra.md", status: zurueck, seit: "2026-12-15", hinweis: "trägt, #1208" }
   - { id: laenge-6m2-m10, an: ChatGPT, modell: "Abo", gegenstand: "⟨4,2,10⟩ bei Länge 62: Profile und Astras Argument außerhalb des Modells", datei: "erkundung/n2n/auftrag-chatgpt-laenge-6m2-m10.md", status: zurueck, seit: "2026-12-15", hinweis: "erkundung/n2n/chatgpt-laenge-6m2-m10.md: kein R ≥ 63; Brücke zu Astra" }
   - { id: gegenlesung-425-b2, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Dots Minorenargument für Satz B2 bei ⟨4,2,5⟩", datei: "erkundung/auftrag-opus-gegenlesung-425-b2-minoren.md", status: zurueck, seit: "2026-12-15", hinweis: "trägt mit Reparatur, #1211" }
-  - { id: lean-425-b2, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean für Satz B2 bei ⟨4,2,5⟩ nach der Lemma-Liste", datei: "erkundung/n2n/auftrag-opus-lean-425-b2.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: lean-425-b2, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean für Satz B2 bei ⟨4,2,5⟩ nach der Lemma-Liste", datei: "erkundung/n2n/auftrag-opus-lean-425-b2.md", status: zurueck, seit: "2026-12-15", hinweis: "#1218, ersetzt durch #1220 (Bauliste zusammengeführt); B2 nicht mehr in der Kette, Unterbau für Satz A" }
   - { id: bestandsaufnahme-lean-425, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Bestandsaufnahme ⟨4,2,5⟩ in Lean", datei: "erkundung/n2n/auftrag-opus-bestandsaufnahme-lean-425.md", status: zurueck, seit: "2026-12-15", hinweis: "#1214: 7 bis 10 Sitzungen, Risiko bilineare Schranke, Satz B entfällt über Q1" }
   - { id: lean-n4-etappe3, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 3: Matrixbüschel, δ ≤ 1", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe3.md", status: zurueck, seit: "2026-12-15", hinweis: "#1213: alle drei Punkte, ohne sorry" }
   - { id: gegenlesung-q1-425, an: "ChatGPT", modell: "Abo", gegenstand: "Gegenlesung Q1: Satz B entfällt bei ⟨4,2,5⟩", datei: "erkundung/n2n/auftrag-chatgpt-gegenlesung-q1-425.md", status: zurueck, seit: "2026-12-15", hinweis: "trägt; Satz B entfällt" }
   - { id: lean-425-e1, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean ⟨4,2,5⟩, Etappe E1: Gerüst mit Q1 (Start nach (Qmin))", datei: "erkundung/n2n/auftrag-opus-lean-425-e1.md", status: abgelegt, seit: "2026-12-15" }
-  - { id: lean-n4-etappe4, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 4: m ≥ 10", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe4.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: lean-n4-etappe4, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 4: m ≥ 10", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe4.md", status: zurueck, seit: "2026-12-15", hinweis: "#1219: m ≥ 10 vollständig in Lean" }
   - { id: lean-n4-etappe5, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 5: m = 6 bis 9, (Qmin) zuerst", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe5.md", status: abgelegt, seit: "2026-12-15" }
-  - { id: lean-425-bilinear, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean bilineare Schranke für Satz Z (⟨4,2,5⟩, E6)", datei: "erkundung/n2n/auftrag-opus-lean-425-bilinear.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: lean-425-bilinear, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean bilineare Schranke für Satz Z (⟨4,2,5⟩, E6)", datei: "erkundung/n2n/auftrag-opus-lean-425-bilinear.md", status: zurueck, seit: "2026-12-15", hinweis: "#1217: bilineare Schranke in Lean, 359 Zeilen" }
 
 palomar:
   hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."
