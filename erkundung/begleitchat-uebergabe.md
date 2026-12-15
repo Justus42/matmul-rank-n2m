@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **547.** Der nächste ist der **548.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **548.** Der nächste ist der **549.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -69,14 +69,14 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 ### Offene Aufträge
 
 - Claude Code (Opus): Gegenlesung Schlupf zwei (`erkundung/n2n/auftrag-opus-gegenlesung-4210-schlupf-zwei.md`).
-- ChatGPT: Aussagen-Abgleich Bündelsatz; die 14 Restprofile (Start erst nach der Opus-Gegenlesung).
+- ChatGPT: die 14 Restprofile (Start erst nach der Opus-Gegenlesung). Aussagen-Abgleich Bündelsatz zurück: bestanden.
 - Codex (Astra 6.3 medium): Bündelsatz eleganter, allgemeiner, schärfer; Tabelle exakter Fälle.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
 
 1. Rückläufer ablegen, nachrechnen, `stand.yml`, Landkarte, Register nachführen.
-2. Nach dem Bündelsatz: Aussagen-Abgleich durch ChatGPT, dann Stufe-17-Entwurf für Ziel B auf n ≥ 4 anpassen (Zustimmung Justus).
+2. Stufe-17-Entwurf für Ziel B auf n ≥ 4 anpassen (Bündelsatz, Abgleich bestanden; Zustimmung Justus); Codex-Ergebnis zur symmetrischen oder schärferen Fassung abwarten.
 3. Schlupf zwei auswerten; bei einem vollständigen Ausschluss wäre R(⟨4,2,10⟩) ≥ 63 nur noch an den Eingängen (Profilfilter, D₀-Zweig) zu prüfen.
 
 ## Nachträge
@@ -105,3 +105,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 14 Uhr:** #1237 bis #1243 gemergt; ⟨4,2,5⟩ in Lean ohne Hypothese (#1242); #1244 trägt; Strang kleinste Dimension 3 beendet; Bündelsatz beauftragt. Nächster LOG-Teil: der 547.
 - **15.12., 14:10 Uhr:** #1244, #1245 gemergt; Bündelsatz #1246; Schlupf zwei abgelegt (10 von 24 fallen); Gegenlesung beauftragt. Nächster LOG-Teil: der 548.
 - **15.12., 14:15 Uhr:** #1246, #1247 gemergt; drei Aufträge abgelegt (Abgleich Bündelsatz, Restprofile, Codex/Astra). Kein LOG-Eintrag; nächster LOG-Teil bleibt der 548.
+- **15.12., 14:20 Uhr:** #1248 gemergt; Aussagen-Abgleich Bündelsatz bestanden. Nächster LOG-Teil: der 549.

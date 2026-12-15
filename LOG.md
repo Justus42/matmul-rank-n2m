@@ -7670,3 +7670,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` (neuer Eintrag Bündelsatz), Landkarte und Werkzeugregister nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachtundvierzigster Teil: Aussagen-Abgleich Bündelsatz, drei Aufträge
+
+- #1248 gemergt: Aufträge `erkundung/n2n/auftrag-chatgpt-aussagenabgleich-buendel.md`, `erkundung/n2n/auftrag-chatgpt-4210-rest14.md` (Start nach der Opus-Gegenlesung Schlupf zwei), `erkundung/n2n/auftrag-codex-astra-buendel.md`.
+- Abgelegt: `erkundung/n2n/chatgpt-aussagenabgleich-buendel.md` (ChatGPT, Lesestand PR-Kopf `17f72f20…` von #1248, weil der Auftrag beim Abruf noch nicht auf `main` lag; geprüfte Dateien laut Bericht zeichengleich mit `main` `57f7b45d…`). Ergebnis: Definitionsblock und Satzköpfe zeichengleich, keine leere Lesart, der Satz ist genau Yangs Satz 2 plus eins in dessen ganzem Bereich 4 ≤ n ≤ m. Vorschlag einer symmetrischen Fassung für m < n mit min und max. Die Rechnung (n − m Unterschied, Beispiel (5,4): 32) vom Begleitchat nachgerechnet.
+- `stand.yml`, Landkarte (Strang 5) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
