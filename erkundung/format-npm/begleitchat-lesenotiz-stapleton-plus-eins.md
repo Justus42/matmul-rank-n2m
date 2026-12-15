@@ -52,3 +52,7 @@ Nicht geprüft habe ich (SN) im mehrdimensionalen Fall, (5), die geometrische Au
 - (Q-out): Die Quadriken eines Rückkehrvektors liegen in P, also k + l ≥ n(n + 1)/2 − 1, sobald s > 0.
 **nachgerechnet (von Hand):** (12+), 6C − d(a + 1) = (2a − 1)d − 6a − 6 > 0, u + q ≤ 5, l < ad, D = d − a + 1 < d/2, u = 0, s = d(2a − d − 1) + 1 > 0, die Schranke k + l < d(d + 3)/2. Bei n = p = 5: k = 7, δ = 1, q = 3, w = 0, dann DG mit v = 2: l ≥ 8 > 7. Alles stimmt.
 **Nicht geprüft:** Lemma (DG) selbst und (Q-sub). Davon hängt alles ab. Gegenlesung an Opus. Bei p = 3 bleibt laut Bericht schon ein Zahlenfall übrig.
+
+## Nachtrag 15.12.2026, 21:40: Gegenlesung Stapleton + 2
+
+**Opus** (`opus-gegenlesung-stapleton-plus-zwei.md`, #1307): trägt. Opus hat Lemma (DG), (W), (G+), (P+), (Q-sub), (Q-out) und die Fallrechnung in §4.1 und §4.2 nachgerechnet und keine Lücke gefunden, nur Präzisierungen. Stand: (n + p)m + n in der Teilfamilie gegengelesen durch Opus; ein Leser außerhalb von Claude fehlt.

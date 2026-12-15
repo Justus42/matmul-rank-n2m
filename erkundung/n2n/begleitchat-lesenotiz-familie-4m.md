@@ -55,3 +55,13 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
 **nachgerechnet (von Hand):** alle Zustände (t, q, ε), d_pair, d_M = 2m + ρ − 3 (32, 30, 29), (PW) mit c = 1, z_M = m + 2 − ρ, die Ketten 15, 9, 7, 5, 3 und 14, 8, 6, 4, 2 bzw. 14, 9, 7, 5, 3 sowie die Freiheitsschranken. Alles stimmt.
 **Nicht geprüft:** die Übertragung der Kettenschritte in den Einzelheiten und das neue Argument (CS-Z) in 4213 §3.2. Gegenlesung beider Berichte an Opus.
 **Grobe Sichtung m = 11 und 12** (ohne Beweiskraft): Bei m = 12 sind von 13 Profilen drei mit Schlupf 0 schon an 4s ≤ m vorbei, sieben haben Schlupf 2 (fünf davon δ = 1, j ≤ 2), zwei haben δ = 2. Auftrag m = 12 an ChatGPT (`auftrag-chatgpt-4212-rest.md`). m = 11 hat 24 Profile, darunter s ≤ 1.
+
+## Nachtrag 15.12.2026, 21:40: Gegenlesung m = 13, 14; m = 12; Sichtung m = 6–11
+
+**Opus** (`opus-gegenlesung-4213-4214.md`, #1306): Beide Berichte tragen, ohne Reparatur, auch das neue Argument zu Schlupf 1 bei m = 13. Damit gilt R ≥ 6m + 3 für m = 10 und alle m ≥ 13, gegengelesen.
+**ChatGPT m = 12** (`chatgpt-4212-rest.md`, nicht gegengelesen): Alle 13 Profile fallen, also R(⟨4,2,12⟩) ≥ 75. Neu sind:
+- Schlupf 0: 3m − l ≤ 3(ρ − δ) schließt auch die Profile mit s = 2, 3.
+- Schlupf 1 mit q < ρ: konstante Dreierscheibe bzw. rechter Träger mit b_* = 4.
+- δ = 2, j = 3, 4: eine feste Bildebene, ker H′ = 0, ein Konduktor mit Kodimension 2, der unter A invariant ist; ein Blocklemma mit (SN) schließt ihn aus.
+**nachgerechnet (von Hand):** alle Zustände, d_pair, d_M (26, 27, 27, 28), n, κ, die Ketten 13, 9, 7, 5, 3 und 13, 8, 6, 4, 2, bei δ = 2 dim U′ = 4, dim L′ = 12, c = 2, z_M = 10, dim E₁ = 10, dim(E₁ ∩ B) = 8, bei Schlupf 1 g − 1 ≤ 4 gegen 7 bzw. 6. Alles stimmt. Das Blocklemma ist kurz und schlüssig; geprüft ist es nicht.
+**Sichtung m = 6–11** (`begleitchat-hk-teilraum/rest_klein.py`, ohne Beweiskraft): Familienzählung, Kernschranke auf D₀ und die beiden Schlupf-0-Regeln lassen bei m = 6, 7, 8, 9, 10, 11 noch 78, 65, 54, 39, 29 und 16 Profile. m = 10 ist anderweitig geschlossen. Bei m = 11 fallen alle Profile mit Schlupf 0, es bleiben 6 mit Schlupf 1 und 10 mit Schlupf 2. Bei m = 6, 7 treten Schlupf 3 und 4 auf; dort fehlt Lemma 2.
