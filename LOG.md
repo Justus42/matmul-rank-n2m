@@ -7527,3 +7527,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` nachgeführt (Grad 2, Aufträge); `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: keine Claude-Code-Sitzung des Begleitchats; ein Build im Arbeitsbereich; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdreiunddreißigster Teil: Gegenlesung Grad 2, Dots Vorschlag zu B2, zwei Aufträge
+
+- #1206 (`module` als erste Zeile, aus dem zweiten Begleitchat) und #1207 gemergt; der Auftrag `erkundung/auftrag-claudecode-module-kopf.md` ist damit erledigt und wurde nicht vergeben. Palomar-Regel auf dem Stand von #1206 vom Begleitchat ausgeführt: 396 `.lean`-Dateien ohne Befund. #1205 auf den Stand von `main` gebracht und wieder als Entwurf markiert; der Lean-Lauf lief beim Schreiben noch.
+- Gegenlesung des Astra-Berichts durch Opus liegt als #1208 vor (noch nicht gemergt): trägt, nur innerhalb des Modells. Nachtrag in `erkundung/n2n/begleitchat-lesenotiz-grad-zwei-astra.md`.
+- Abgelegt: `erkundung/dot-vorschlag-425-b2.md` (Dot: Satz B2 für ⟨4,2,5⟩ über Minoren und ggT statt Transversalität; nicht nachgerechnet) mit Auftrag `erkundung/auftrag-opus-gegenlesung-425-b2-minoren.md`; `erkundung/n2n/auftrag-chatgpt-laenge-6m2-m10.md` (im Chat als Block weitergegeben).
+- `stand.yml` nachgeführt; `erkundung/stand_check.py` ohne Befund. Landkarte Stränge 5 und 6 nachgeführt.
+- Verbrauch: eine Opus-Sitzung (Gegenlesung); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
