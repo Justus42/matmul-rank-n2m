@@ -7505,3 +7505,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml`, Landkarte (Strang 5) und Übergabe nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo, zwei Claude-Code-Sitzungen; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhunderteinunddreißigster Teil: Gegenlesung vierte Gleichung, Codex-Auftrag, Palomar-Vorrat, Dashboard
+
+- #1199, #1200 und #1201 gemergt. #1202 offen (Antigravity, erstmals mit eigenem PR).
+- #1202 (Gemini 4 Neon, `erkundung/n2n/antigravity-gegenlesung-vierte-gleichung.md`, Lesestand `c294ac58…`): §4 ((H4), (Sy4)) trägt, §5 ((Shift), (Span2), Wechsel zu J(w), Schnittdimension 18) trägt. Nachtrag in `erkundung/n2n/begleitchat-lesenotiz-grad-zwei.md`.
+- Aufträge abgelegt, noch nicht vergeben: `erkundung/n2n/auftrag-codex-astra-grad-zwei.md` (Codex mit Astra 6.3, medium; Vorschlag von Justus, weil das Projekt bei Grad 2 festhängt und Codex rechnen kann; keine Doppelbearbeitung durch Fable) und `erkundung/stufe16/auftrag-claudecode-yaml-variante-b.md` (berichtigte Palomar-YAML als Entwurfs-PR, für eine neue Einreichung oder eine neue Version; ändert mit Erlaubnis von Justus genau `lean/palomarPappus/formalization.yaml`).
+- Palomar: Antrag für B-043 seit 13.12. ohne Reaktion; frühere Einträge hatten ihre ID am selben oder nächsten Tag. Justus fragt am Abend bei Palomar nach, wenn bis dahin nichts kommt; keine neue Einreichung, solange der alte Antrag nicht geklärt ist.
+- Dashboard (privates Repo `n2m-dashboard`, PR #1 dort): vom Begleitchat gelesen; eine Korrektur am Absatz „Yang + 1“ der Erklärseite angefordert (Formel gilt nicht für n = 3).
+- `erkundung/stand.yml`, Landkarte (Strang 5) und Übergabe nachgeführt.
+- Verbrauch: eine Antigravity-Sitzung, eine Claude-Code-Sitzung im Dashboard-Repo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

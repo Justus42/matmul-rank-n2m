@@ -59,7 +59,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (15.12.2026, morgens) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **530.** Der nächste ist der **531.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **531.** Der nächste ist der **532.**
 
 ### Entscheidungen und Hinweise von Justus
 
@@ -76,7 +76,9 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 ### Laufend oder vergeben (Stand 15.12., morgens)
 
 - Grad 2: Kette (V) → Normierung → Satz 2 → (Q4) von Neon gegengelesen (trägt, §1 mit Reparatur der Darstellung).
-- Vierte Gleichung (ChatGPT) zurück: weitere notwendige Bedingungen, kein Ausschluss. Antigravity: `erkundung/n2n/auftrag-antigravity-gegenlesung-vierte-gleichung.md` (abgelegt; Antigravity öffnet seinen PR selbst).
+- Vierte Gleichung (ChatGPT) zurück, §4–5 von Neon gegengelesen (trägt, #1202). Nächster Auftrag: `erkundung/n2n/auftrag-codex-astra-grad-zwei.md` (Codex, Astra 6.3 medium; Vorschlag von Justus). Keine Doppelbearbeitung durch Fable.
+- Palomar-Vorrat: `erkundung/stufe16/auftrag-claudecode-yaml-variante-b.md` (Entwurfs-PR, nur bei Bedarf mergen). Justus fragt am Abend des 15.12. bei Palomar nach, wenn nichts kommt; Begleitchat hilft beim Text (Repo, Commit `0599b77`, Einreichung 13.12., 21:08 UTC, Frage nach Hängen oder Fehlendem).
+- Dashboard: privates Repo `n2m-dashboard` (PR #1 dort); liest `erkundung/stand.yml` von `main`. Korrektur „Yang + 1“ auf der Erklärseite angefordert.
 - Lean n = 4: Etappe 2 zurück (#1199), alle vier Punkte. Nächste Etappe 3 (Blockform, Schurkomplement, δ ≤ 2, δ ≤ 1), noch nicht beauftragt.
 - Prüf-Action für `stand.yml` (#1200): Schema lehnt unbekannte Schlüssel ab; neue Felder brauchen eine Schema-Änderung.
 
@@ -96,3 +98,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., vormittags (2):** #1194 bis #1196 gemergt. Neon-Gegenlesung Grad 2 abgelegt; Auftrag vierte Gleichung an ChatGPT abgelegt; Regel zu Antigravity-PRs aufgenommen. Nächster LOG-Teil: der 529.
 - **15.12., vormittags (3):** #1197 gemergt. `erkundung/stand.yml` angelegt (Dashboard-Vorhaben von Justus). Nächster LOG-Teil: der 530.
 - **15.12., vormittags (4):** #1198 gemergt; #1199 (Lean Etappe 2) und #1200 (Prüf-Action) grün. Vierte Gleichung (ChatGPT) abgelegt mit Nachtrag zur Lesenotiz; Gegenlesung §4–5 an Antigravity abgelegt; `stand.yml` nachgeführt. Nächster LOG-Teil: der 531.
+- **15.12., vormittags (5):** #1199 bis #1201 gemergt; Neon-Gegenlesung der vierten Gleichung (#1202, eigener PR) trägt. Codex-Auftrag und Palomar-Vorrat abgelegt; Dashboard-PR gelesen. Nächster LOG-Teil: der 532.
