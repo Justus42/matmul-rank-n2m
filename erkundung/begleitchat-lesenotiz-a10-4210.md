@@ -1,0 +1,33 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz des Begleitchats: A₁₀ mit neuen Werkzeugen, Defektträger, Moonshot ⟨4,2,10⟩ (ChatGPT, 15.12.2026)
+
+Gelesen: `erkundung/char2-allgemein/chatgpt-a10-neue-werkzeuge.md`, `erkundung/char2-allgemein/chatgpt-a10-defekttraeger.md`, `erkundung/n2n/chatgpt-moonshot-4210.md` (alle Lesestand `82d2ea04…`). Die beiden Aufträge waren im Chat als Blöcke weitergegeben und liegen jetzt unter `erkundung/char2-allgemein/auftrag-chatgpt-a10-neue-werkzeuge.md` und `erkundung/n2n/auftrag-chatgpt-moonshot-4210.md`; der Bericht zum Defektträger ist eine Fortsetzung in derselben ChatGPT-Sitzung.
+
+## 1. A₁₀ mit den neuen Werkzeugen
+
+**übernommen (ChatGPT):** Kein Ausschluss. Übersetzung in die neue Sprache: σ = 1, s = 3, l = 9, h = 7, λ = υ = 0, p_* = 6, Rückkehr frei, innerer Rückkehrkern D₀ = 0 (schon aus der alten Normalform). Astras Dualisierung ist bei A₁₀ sogar mit Dualspalt null gesättigt, gibt aber nur die schon bekannte Punktblockzerlegung; (V) ist nicht verfügbar. Keiner der offenen Charts fällt.
+
+**Einordnung:** Nützlich als Übersetzung zwischen Fables Kernbuchführung und der alten A₁₀-Normalform; die Brücke von ⟨4,2,10⟩ trägt bei ⟨3,2,10⟩ nicht, weil der rechte Raum (Dimension 10) nicht der Quadrikenraum in drei Variablen (Dimension 6) ist.
+
+## 2. A₁₀, Defektträger (Fortsetzung)
+
+**übernommen (ChatGPT):** Neuer Teilausschluss im Chart F (Haushalt U8, Nichtinzidenz): Jede nichtinzidente Ω-Stelle hat mindestens fünf Trägerpunkte, ohne Annahmen an Regularität, Reinheit, Sondergeraden oder Primitivität von κ. Fünfpunktträger erzwingen einen kollinearen Dreierdefekt, eine gemeinsame Eigenlinie von T und N und höchstens zwei solche Stellen (bei k_D ≠ 0). Ein Austauschlemma verschiebt den Dreierdefekt auf beliebige drei Punkte der Defektgeraden.
+
+**Nicht nachgerechnet.** Der Kern ist die Kontraktion der symmetrischen Quadrate mit der Rohgeradennormalen in §3.1; die Rechnung dort ist kurz und sieht schlüssig aus. §§3.3–4 nicht gelesen. Gegenlesung nötig.
+
+**Einordnung:** Erster neuer Ausschluss bei A₁₀ seit Tagen, aber ein Teil eines Charts; R(⟨3,2,10⟩) = 50 bleibt offen.
+
+## 3. Moonshot ⟨4,2,10⟩
+
+**übernommen (ChatGPT):** Kein Ausschluss, keine Zerlegung. Neue allgemeine Ungleichung für jede Zerlegung von ⟨4,2,m⟩ der Länge 6m + e, ohne Veronese-Annahme: Der Dualspalt Δ = dim H^∨ − dim D^∨ ist höchstens der Yang-Schlupf υ = 3e + l − h (DS), genauer υ = Δ + η₁ + η₂ (SB). Bei Schlupf null sind Produktsyzygien, gemeinsamer Kern und Rückkehr über dem Konstantenkörper definiert (ZS). Von 238 Profilen bei Länge 62 haben 139 Schlupf 0, 75 Schlupf 1, 24 Schlupf 2. Obergrenze laut Literatur: R(⟨4,2,10⟩) ≤ 64 bei 2 ≠ 0 (Lille, zwei 32er-Blöcke), 65 in Charakteristik 2.
+
+**Nachgerechnet:** (KW) und (AK) Schritt für Schritt: Θ ist wohldefiniert, Θ ∘ H = 0 folgt aus der Kommutativität (die sechs Terme heben sich paarweise auf), dim P = m + l, dim 𝒦/P = m + e − l, also dim A𝒦 ≤ 5m + 4e − h und Δ ≤ 3e + l − h. Keine Lücke gesehen. Zählcode aus §5 ausgeführt: 238 Profile, Schlupf 0/1/2 mit 139/75/24. §4 (Zweitschnitt) nicht nachgerechnet.
+
+**Einordnung:** (DS) ist kurz, allgemein und verbindet Astras Dualisierung mit Yangs Budget: Je weniger Schlupf im Budget, desto starrer die Struktur. Für Länge 62 ist das ein Werkzeug, noch kein Ausschluss. Nächster Schritt laut ChatGPT: die 139 gesättigten Profile gegen die vierte Brent-Gleichung.
+
+## Aufträge
+
+- `erkundung/n2n/auftrag-opus-gegenlesung-ds.md` (Gegenlesung von (KW), (DS), (ZS) durch Opus).
+- `erkundung/char2-allgemein/auftrag-opus-gegenlesung-a10-defekttraeger.md` (Gegenlesung durch Opus).
+- `erkundung/n2n/auftrag-chatgpt-4210-gesaettigt.md` (die 139 gesättigten Profile und die vierte Gleichung).
