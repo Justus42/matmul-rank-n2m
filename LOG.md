@@ -7966,3 +7966,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierundachtzigster Teil: Pakete A9-2, A8-1, A8-2, Gegenlesung je m, A₁₀-Hilfstensoren
+
+- Abgelegt (ChatGPT, nur Prosa): `erkundung/n2n/chatgpt-4m-paket-a9-2.md`, `-a8-1.md` und `-a8-2.md`. Die Arithmetik hat der Begleitchat nachgerechnet. Alle acht Pakete für m = 8 und 9 sind zurück; offen bleiben 5 Zustände bei m = 9 und 9 bei m = 8.
+- Neue Aufträge: `erkundung/n2n/auftrag-opus-gegenlesung-4m-m9.md` und `-m8.md`, eine gebündelte Gegenlesung je m.
+- Abgelegt: `erkundung/char2-allgemein/chatgpt-a10-hilfstensor.md` (ChatGPT, von Justus außerhalb eines Auftrags eingereicht). Das Ergebnis ist negativ: kein Ausschluss von A₁₀. Dazu eine Lesenotiz mit Neuheitsabgleich; es gibt keinen Folgeauftrag.
+- Lesenotizen, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: vier ChatGPT-Läufe im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
