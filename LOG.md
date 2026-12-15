@@ -7610,3 +7610,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` und Landkarte (Strang 5) nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiundvierzigster Teil: Moonshot Steigung ⟨4,2,m⟩, Werkzeugregister, Erkundung kleinste Dimension 3
+
+- #1228 gemergt.
+- Abgelegt: `erkundung/n2n/chatgpt-moonshot-steigung-n4.md` (ChatGPT, Lesestand `b5822b51…`): keine unbedingte Steigung über 6; bedingt (ZW), (STAB), (AS) in jeder Charakteristik mit (K1), Bedingung aus der vierten Gleichung, lokales Modell als Prüfstein. Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-steigung-n4.md`; Rechnungen vom Begleitchat nachgerechnet.
+- Neu: `erkundung/werkzeugregister.md` (Übertragbarkeit von Werkzeugen zwischen Formaten, geführt vom Begleitchat), auf Wunsch von Justus.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-steigung-n4.md`, `erkundung/auftrag-fable-innere-dimension-drei.md`.
+- `stand.yml` und Landkarte (Strang 5, „Wo sonst nachsehen“) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

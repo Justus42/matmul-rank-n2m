@@ -204,7 +204,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
   - `erkundung/n2n/chatgpt-rechteck-dreierkette.md`
   - `erkundung/n2n/claude/nachtrag-rechteck-dreierkette.md`
   - `erkundung/n2n/begleitchat-lesenotiz-opus-gegenlesung.md`
-- **Offen:** Lean für das Rechteck (zwei bis drei Sitzungen, nicht beauftragt); Gegenlesung durch ein Nicht-Claude-Modell; Zitationslisten zu Yang (Strang 11). n = 4: unabhängige Lesung von (I1); Lean-Etappen ab 2; Grad 2: nach Astra (`n2n/grad-zwei-astra/bericht.md`, #1203; **gegengelesen durch Opus**: trägt, `n2n/opus-gegenlesung-grad-zwei-astra.md`, #1208) ist das Modell keine echte Zerlegung, auch bei ⟨3,2,6⟩, nur innerhalb des Modells; Länge 62 bei echten Zerlegungen: Zweig mit innerem Rückkehrkern D₀ ≠ 0 erzwingt (V) und fällt mit Astra, also h ≤ 30 − 4s; Zweig D₀ = 0: 238 Profile (`n2n/chatgpt-laenge-6m2-m10.md`); Dualspalt ≤ Yang-Schlupf (DS) (`n2n/chatgpt-moonshot-4210.md`, **gegengelesen durch Opus**, #1226); alle 139 Profile mit Schlupf 0 ausgeschlossen (`n2n/chatgpt-4210-gesaettigt.md`, **nur Prosa**, Gegenlesung beauftragt); 99 offen; Obergrenze 64 bei 2 ≠ 0; (Vel) und Lemma 1 nicht gegengelesen.
+- **Offen:** Lean für das Rechteck (zwei bis drei Sitzungen, nicht beauftragt); Gegenlesung durch ein Nicht-Claude-Modell; Zitationslisten zu Yang (Strang 11). n = 4: unabhängige Lesung von (I1); Lean-Etappen ab 2; Grad 2: nach Astra (`n2n/grad-zwei-astra/bericht.md`, #1203; **gegengelesen durch Opus**: trägt, `n2n/opus-gegenlesung-grad-zwei-astra.md`, #1208) ist das Modell keine echte Zerlegung, auch bei ⟨3,2,6⟩, nur innerhalb des Modells; Länge 62 bei echten Zerlegungen: Zweig mit innerem Rückkehrkern D₀ ≠ 0 erzwingt (V) und fällt mit Astra, also h ≤ 30 − 4s; Zweig D₀ = 0: 238 Profile (`n2n/chatgpt-laenge-6m2-m10.md`); Dualspalt ≤ Yang-Schlupf (DS) (`n2n/chatgpt-moonshot-4210.md`, **gegengelesen durch Opus**, #1226); alle 139 Profile mit Schlupf 0 ausgeschlossen (`n2n/chatgpt-4210-gesaettigt.md`, **nur Prosa**, Gegenlesung beauftragt); 99 offen; Obergrenze 64 bei 2 ≠ 0; (Vel) und Lemma 1 nicht gegengelesen. Steigung über 6 für ⟨4,2,m⟩: keine unbedingte Aussage; bedingt (ZW) 2m ≤ 67e + 72·b_mov, (AS) in jeder Charakteristik, lokales Modell mit (DS) verletzt nur die vierte Gleichung (`n2n/chatgpt-moonshot-steigung-n4.md`, **nur Prosa**, Rechnungen vom Begleitchat nachgerechnet, Gegenlesung von §2 und §4.1 beauftragt).
 - **Sackgassen:** kein Eintrag in `versuche/`.
 
 ## 6. ⟨4,2,5⟩
@@ -312,5 +312,6 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
 - Inhaltsverzeichnis der Ordner: `erkundung/README.md`.
 - Rolle, Regeln, neuester Stand und Vorschläge des Begleitchats: `erkundung/begleitchat-uebergabe.md`.
 - Ideen ohne Auftrag: `erkundung/ideensammlung.md`.
+- Welches Werkzeug wo sonst trägt (anderes n, Charakteristik 2, kleinste Dimension 3): `erkundung/werkzeugregister.md`.
 - Gescheiterte Ansätze: `versuche/` (Dateien `V-*.md` und die Läufe der Stufen 2 und 4).
 - Stufe 16 (Eintrag B-043, Aufträge, Red-Team, YAML): `erkundung/stufe16/`.
