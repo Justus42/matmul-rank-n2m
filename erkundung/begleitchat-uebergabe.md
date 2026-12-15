@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Übergabe des Begleitchats außerhalb der Stufen (Stand 14.12.2026, 16 Uhr)
+# Übergabe des Begleitchats außerhalb der Stufen (Stand 15.12.2026, morgens)
 
 Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. Sie fasst Rolle, Regeln, Stand und offene Punkte zusammen. Maßgeblich bleiben `PROTOKOLL.md`, `CLAUDE.md` und `LOG.md`.
 
@@ -52,48 +52,39 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 ## Orientierung
 
 - **Zuerst `erkundung/LANDKARTE.md` lesen** (Stränge, bester Stand mit Marke, maßgebliche Dateien, Offenes, Sackgassen). Diese Übergabe enthält nur Rolle, Regeln, Werkzeuge und den laufenden Stand.
-- Ältere Stände: `erkundung/archiv-uebergabe/begleitchat-uebergabe-bis-2026-12-14.md` (unverändert). `erkundung/lage-n2m.md` ist veraltet (06.12.).
+- Ältere Stände: `erkundung/archiv-uebergabe/begleitchat-uebergabe-bis-2026-12-14.md` und `…-bis-2026-12-15.md` (unverändert). `erkundung/lage-n2m.md` ist veraltet (06.12.).
 - Nach jedem Arbeitsblock: kurzen Nachtrag unten anfügen; die Landkarte bei Standwechseln eines Strangs nachführen (Zeile ändern, nicht anhängen).
 
-## Neuester Stand (14.12.2026, 16 Uhr) – zuerst lesen
+## Neuester Stand (15.12.2026, morgens) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **525.** Der nächste ist der **526.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **526.** Der nächste ist der **527.**
 
-### Entscheidungen von Justus (14.12.)
+### Entscheidungen und Hinweise von Justus
 
-- **Stufe 16 beendet** (Merge von #1143 als Feststellung). Palomar-ID für B-043 steht aus (Registrierung beantragt 13.12., 21:08:18 UTC). Sobald sie da ist: ID nachtragen (STATUS, pruefvermerke, README), README von Grund auf neu (Claude Code, englisch, „proved“ nur laut STATUS, Stränge getrennt). Ab etwa 48 Stunden Wartezeit fragt Justus selbst beim Support nach.
-- **Meldungen nach außen:** ⟨4,2,5⟩ erst nach Lean, dann Palomar vor Leaps und Lille, kein Preprint. Zenodo und Manuskript zurückgestellt. Allgemein: erst Palomar, dann Leaps/Lille, Meldungen schreibt Justus (Regel 9).
-- **Einreichungen:** m = 9 und Yang + 1 sind zwei Geschichten, also zwei Palomar-Einträge. Eine schlanke Stufe 17 (nur Portierung und Prüfung) für beide ist denkbar; Protokollentwurf schreibt der Begleitchat auf Zuruf.
-- **Sperre „Keine allgemeine SAT- oder Flip-Graph-Suche“ (STATUS, 25.11.):** bezog sich auf ungezielte Suche in Spur B; gezielte Suchen als Ansatzpunkt für Forschung sind erlaubt (Klarstellung 14.12., 15:48).
-- **Arbeitsweise „Zange“:** exakte Werte suchen, um auf allgemeine Sätze zu kommen; große Schranken nutzen, um exakten Werten näher zu kommen. Arbeitshypothese: Körpergröße als Ressource.
+- **Stufe 16 beendet.** Palomar-ID für B-043 steht aus (beantragt 13.12., 21:08:18 UTC, bis 15.12. morgens ohne Reaktion). Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Sobald die ID da ist: ID nachtragen (STATUS, pruefvermerke, README), README neu (Claude Code, englisch).
+- **Meldungen nach außen:** erst Palomar, dann Leaps/Lille; Meldungen schreibt Justus (Regel 9). Kein Preprint.
+- **Stufe 17:** Entwurf `erkundung/stufe17-protokollentwurf.md` mit Ergänzung vom 15.12. (Reihenfolge B-043 → A₉ → Yang + 1; Bündel mit n = 4 als Option, Entscheidung bei Registrierung von A₉). Zustimmung von Justus steht aus. Auf n = 4 wird nicht wochenlang gewartet, etwas Zeit ist eingeplant.
+- **Modelle:** Fable in Claude Code (mehr Claude- als Codex-Kapazität); Gegenlesungen sonst eher Opus; ChatGPT im Abo für Beweise; Neon-Gegenlesungen bisher alle aus einer Sitzung.
+- **Arbeitsweise „Zange“** und gezielte Suchen erlaubt (Klarstellung 14.12.).
 
-### Laufend
+### Stand in einem Absatz
 
-- **Flip-Graph** ab eigenen Verfahren (m = 25 bis 30, GF(3) und GF(2) gleich gewichtet), Claude Code; bislang kein Fund. Erwartung gering: die frühere GF(2)-Suche fand nicht einmal 80 → 79 bei m = 16.
-- **Yang + 1 in Lean:** `rectangle_rank_ge` für alle 5 ≤ n ≤ m über jedem Körper, PR #1159 (Paket `erkundung/n2n/lean/paket-rechteck/`), Actions grün (beide Pakete), nur Standardaxiome, Comparator nicht gelaufen. Nächstes: unabhängiger Aussagen-Abgleich (Nicht-Claude-Modell), dann Stufe 17.
+⟨4,2,m⟩: Yang + 1, also R ≥ 6m + 2, in Prosa für m = 6 bis 9 (Beweisfassung) und m ≥ 10 (gleichmäßiges Argument), beides von Fable mit „trägt“ gelesen, aber in einer Sitzung; alles hängt an (I1), (P5) ohne Spielraum. m = 4 geprüft (B-034), m = 5 Prosa. Yang + 1 für n ≥ 5 in Lean (Pakete Quadrat und Rechteck). Grundfragen (Fable, `erkundung/fable-grundfragen.md`): gemeinsame Größe ist die Rückkehr des Kerns μ_D; mit den Werkzeugen der ersten Familie geht beweisbar nicht mehr als ein Aufpreis der Ordnung m^(2/3); ein Aufpreis εm über jedem Körper braucht die zweite Familie. Bei Grad 1 ist das Polynommodell eine echte Zerlegung (ChatGPT, `n2n/chatgpt-zweite-familie.md`); Grad 2 ist offen und entscheidet: Entweder ⟨4,2,10⟩ mit 62 Produkten oder die fehlende Bedingung. ⟨5,2,5⟩ geparkt. Lesenotizen: `erkundung/begleitchat-lesenotiz-grundfragen.md`, `erkundung/n2n/begleitchat-lesenotiz-zweite-familie.md`.
+
+### Laufend oder vergeben (Stand 15.12., morgens)
+
+- ChatGPT: `erkundung/n2n/auftrag-chatgpt-grad-zwei.md` (noch nicht vergeben).
+- Opus (Claude Code): `erkundung/n2n/auftrag-opus-polynommodell-abgleich.md`, `erkundung/n2n/auftrag-opus-lean-n4.md`.
+- Opus oder Fable (Claude Code): `erkundung/auftrag-claudecode-hesse-superatom.md`.
 
 ### Nächste Schritte (Vorschlag Begleitchat)
 
-1. Aussagen-Abgleich `RectStatements.lean` gegen Prosa (ChatGPT oder Neon).
-2. Protokollentwurf Stufe 17 (m = 9 und Yang + 1, zwei Aussagen-Dateien).
-3. Nach dem Flip-Graph-Ergebnis: Dossier aus der Landkarte, dann offener Fable-Auftrag zur Musteranalyse; optional eigener Fable-Auftrag zu ⟨5,2,5⟩ bei Länge 38 (Yang + 2, offene Profile T1–T3, V).
-4. Spektral- und Produktschranke ruhen als gegengelesener Prosa-Befund (Lean würde Yangs Satz 2 erfordern).
+1. Ergebnisse der vier Aufträge ablegen, nachrechnen, Landkarte nachführen.
+2. Bei Erfolg von Grad 2: sofort exakte Prüfung und Abgleich mit Lille und Katalog, vor jeder weiteren Verwendung.
+3. Eine wirklich unabhängige Lesung von (I1) (Modell außerhalb von Claude und ChatGPT oder frische Neon-Sitzung), vor der Lean-Fassung von n = 4 oder parallel.
+4. m = 5: Gegenlesung der Gesamtfassung ⟨4,2,5⟩ durch ein Nicht-ChatGPT-Modell; Lean-Ersatz für Satz B klären.
+5. Warten: Fables Aufträge aus `fable-grundfragen.md` §9 Punkte 1, 3, 5, 6.
 
 ## Nachträge
 
-- **14.12., 16 Uhr:** #1159 (Rechteck in Lean) und #1160 gemergt. Aussagen-Abgleich ChatGPT (`erkundung/n2n/chatgpt-aussagenabgleich-rechteck.md`): Definitionsblock zeichengleich, vier Satzköpfe zeichengleich, Aussage nicht leer, genau Yang + 1 für m ≥ n ≥ 5. Formulierung nach außen: „Yangs Satz 2 plus eins für alle m ≥ n ≥ 5“, nicht „in seinem ganzen Bereich“ (n = 4 fehlt). Nächstes: Protokollentwurf Stufe 17.
-- **14.12., 17 Uhr:** #1161 gemergt. Protokollentwurf Stufe 17 abgelegt (`erkundung/stufe17-protokollentwurf.md`, LOG 510. Teil). Offen bei Justus: Satzname A, Übernahme von `RectStatements.lean`, schlankes Red-Team, Reihenfolge der Einreichungen. Nächster LOG-Teil: der 511.
-- **14.12., 17:30 Uhr:** Dossier und ChatGPT-Auftrag zu Yang + 1 bei n = 4 abgelegt (LOG 511. Teil). Nächster LOG-Teil: der 512.
-- **14.12., 18 Uhr:** #1162 und #1163 gemergt. ChatGPT zu n = 4 abgelegt: Zweikernbarriere (I1, P7) nachgerechnet, Gegenlesung durch Neon beauftragbar. Flip-Graph (#1164) ohne Treffer, Lesenotiz abgelegt. Nächstes: Dossier und Fable-Auftrag zur Musteranalyse; Folgefrage n = 4: Verallgemeinerung von (I1) auf s-dimensionale Kerne oder Zweig δ ≥ 1. Nächster LOG-Teil: der 513.
-- **14.12., 20 Uhr:** #1164 und #1165 gemergt. Neon bestätigt (I1, P7, K5), Datei steht aus. Aufträge Mehrkern (ChatGPT) und Musteranalyse (Fable, in sich geschlossen) abgelegt (LOG 513. Teil). Nächster LOG-Teil: der 514.
-- **14.12., 20:30 Uhr:** Mehrkern (ChatGPT) und Musteranalyse (Fable, #1168) abgelegt bzw. gelesen; Gleichheitsfamilie δ = 0, ρ = 5 als nächster Angriff beauftragbar (LOG 514. Teil). Offen: #1167, #1168 mergen; Gegenlesung von Fables §1 durch ein Nicht-Claude-Modell. Nächster LOG-Teil: der 515.
-- **14.12., 21 Uhr:** Gleichheitsfamilie ρ = 5, δ = 0 (ChatGPT) abgelegt und nachgerechnet; Aufträge Neon (Gegenlesung) und ChatGPT (Gleichheitsfall δ ≥ 1) abgelegt (LOG 515. Teil). Offen: #1167, #1168, #1169 und dieser PR mergen. Nächster LOG-Teil: der 516.
-- **14.12., 21:30 Uhr:** #1167 bis #1170 gemergt. Gleichheitsfall δ ≥ 1 (ChatGPT) abgelegt und nachgerechnet; Neon bestätigt die Gleichheitsfamilie (#1171). Aufträge Neon (Gegenlesung Gleichheitsfall δ ≥ 1) und ChatGPT (Fast-Gleichheit dim D = m − 6) abgelegt (LOG 516. Teil). Nächster LOG-Teil: der 517.
-- **14.12., 22 Uhr:** #1172 gemergt. Fast-Gleichheit (ChatGPT) abgelegt und nachgerechnet; Neon bestätigt den Gleichheitsfall δ ≥ 1 (#1173). Eigene Büschelschranke δ ≤ 2, Berichtigung der Zählungen. Aufträge Neon (Fast-Gleichheit plus Büschelschranke) und ChatGPT (δ = 2-Familie) abgelegt (LOG 517. Teil). Nächster LOG-Teil: der 518.
-- **14.12., 22:30 Uhr:** #1173 und #1174 gemergt. δ = 2 ausgeschlossen (ChatGPT, nachgerechnet); Kettenschluss ⟨4,2,8⟩ ≥ 50, ⟨4,2,9⟩ ≥ 56 in Prosa. Aufträge Neon (δ = 2 und Kettenschluss) und ChatGPT (kleine Kerne m = 6, 7) abgelegt; der Neon-Auftrag zu Fast-Gleichheit und Büschelschranke vom 22-Uhr-Stand ist noch offen (LOG 518. Teil). Vor jeder Außendarstellung: alle Gegenlesungen, Literaturwache, Zusammenschau. Nächster LOG-Teil: der 519.
-- **14.12., 23 Uhr:** #1175, #1176 gemergt; #1177 (Neon: δ = 2, Kettenschluss, P_s tragen) offen. Kleine Kerne (ChatGPT) abgelegt und nachgerechnet; Stand in Prosa R(⟨4,2,m⟩) ≥ 6m + 2 für m = 6 bis 9, Lille-Obergrenzen 39, 45, 51, 58. Aufträge Neon (kleine Kerne) und ChatGPT (Literaturwache) abgelegt (LOG 519. Teil). Danach: zusammenhängende Beweisfassung, Entscheidung Lean. Nächster LOG-Teil: der 520.
-- **14.12., 23:30 Uhr:** #1177, #1178 gemergt; #1179 (Neon: kleine Kerne tragen) offen. Literaturwache ⟨2,4,m⟩ ohne Vorrang und Gegenbeleg. Alle Glieder der Kette m = 6 bis 9 von Neon gegengelesen. Auftrag Beweisfassung (ChatGPT) abgelegt (LOG 520. Teil). Offen bei Justus: Lean, Eintrag, eine zweite Gesamtlesung durch ein neues Modell. Palomar-ID zu B-043 weiter ausstehend. Nächster LOG-Teil: der 521.
-- **14.12., 22 Uhr (Nachtrag):** #1179, #1180 gemergt. Beweisfassung ⟨4,2,m⟩ (ChatGPT) abgelegt; Auftrag Fable-Gesamtlesung abgelegt. Neon-Lesungen alle aus einer Sitzung. Palomar: eine Einreichung je Repo gleichzeitig. Dots Vorschlag zu Strang 8 im LOG 521. Nächster LOG-Teil: der 522.
-- **14.12., 22:30 Uhr:** #1182 gemergt. Moonshots abgelegt: ⟨4,2,m⟩ für alle m ≥ 10 (ChatGPT, nachgerechnet, nicht gegengelesen; Gegenlesungsauftrag abgelegt), ⟨5,2,5⟩ Teilresultat, geparkt. Fable-Gesamtlesung als #1183. Nächster LOG-Teil: der 524.
-- **14.12., 23 Uhr:** #1183 bis #1185 gemergt. Gemini-Rückmeldung und Dots Ziele abgelegt; Fable-Auftrag Grundfragen abgelegt (nach der Gegenlesung n4 alle m). Nächster LOG-Teil: der 525.
-- **15.12., morgens:** #1187 gemergt, #1188 (Fable-Grundfragen) offen. ChatGPT n = 6 abgelegt. Vier Aufträge abgelegt (zweite Familie, Modellabgleich, Hesse-Superatom, Lean n = 4). Stufe-17-Entwurf um die Reihenfolge der Einträge ergänzt. Nächster LOG-Teil: der 526.
+- **15.12., morgens:** #1188, #1189 gemergt. Zweite Familie bei Grad 1 (ChatGPT) abgelegt und nachgerechnet; Auftrag Grad 2 abgelegt; Übergabe für einen neuen Begleitchat neu gefasst (alte Fassung unter `archiv-uebergabe/`). Nächster LOG-Teil: der 527.

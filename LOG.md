@@ -7456,3 +7456,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Entwurf Stufe 17 ergänzt (Reihenfolge der Einträge, Bündel mit n = 4 als Option; Vorschlag an Justus). Hinweis von Justus: Auf n = 4 wird nicht wochenlang gewartet, etwas Zeit ist aber eingeplant. Palomar weiter ohne Reaktion.
 - Verbrauch: ein ChatGPT-Lauf im Abo, Fable in Claude Code für die Gegenlesung und die Grundfragen; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechsundzwanzigster Teil: zweite Familie bei Grad 1, Auftrag Grad 2, Übergabe neu
+
+- #1188 und #1189 gemergt.
+- Abgelegt: `erkundung/n2n/chatgpt-zweite-familie.md` (ChatGPT, Lesestand `c82731a1…`): Fables Polynommodell bei Grad 1 ist eine echte Zerlegung mit allen vier Brent-Gleichungen (⟨3,2,3⟩ mit 15, ⟨4,2,4⟩ mit 26 Produkten, Profil (3, 6, 8, 1), δ = 0). Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-zweite-familie.md`; Prüfprogramm exakt nachgerechnet, die Formel gibt für n = 3 bis 6 die Hopcroft–Kerr-Längen.
+- Auftrag abgelegt, noch nicht vergeben: `erkundung/n2n/auftrag-chatgpt-grad-zwei.md` (n = 4, Grad 2, m = 10, Länge 62).
+- Übergabe des Begleitchats neu gefasst für einen Fensterwechsel; die bisherige Fassung unverändert unter `erkundung/archiv-uebergabe/begleitchat-uebergabe-bis-2026-12-15.md`.
+- Verbrauch: ein ChatGPT-Lauf im Abo, eine kurze numerische Prüfung des Begleitchats; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
