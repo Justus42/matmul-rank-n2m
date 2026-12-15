@@ -54,3 +54,7 @@ n2n/lean/paket-425/T425Transporter.lean
 n2n/lean/paket-425/T425Transfer.lean
 n2n/lean/paket-425/T425Generic.lean
 n2n/lean/paket-425/T425Dual.lean
+
+# Etappe E4: Satz A (drei Ebenen mit A1-Struktur, gemeinsame Produktgerade, Satz Z) und
+# Endsatz mit Satz C für 5-6b als einziger Hypothese
+n2n/lean/paket-425/A425.lean
