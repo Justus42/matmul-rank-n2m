@@ -44,3 +44,11 @@ Nicht geprüft habe ich (SN) im mehrdimensionalen Fall, (5), die geometrische Au
 
 **Antigravity** (Gemini 4 Hydrogen, `antigravity-lesung-stapleton-plus-eins.md`, #1303): Alle vier Teile tragen, ohne Lücke. Gelesen wurden die Dualinklusion (5) mit (6), das Segre-Restbudget (7), die Zweikernbarriere (9) und (10) sowie die Fallunterscheidung §6 und §7. Antigravity hat keine `opus-`- oder `begleitchat-`Datei gelesen. Es hat die Brent-Gleichungen ausgeschrieben, die Charakteristik 2 in der Quadrikeninjektivität eigens geprüft und die ganzzahlige Reduktion für d, a < 15 und m < 15 abgezählt. Ergänzung zu §7.4: Schon rk C₂ + rk C₃ ≥ q = 3 bei rk C_i ≤ 2 erzwingt ein C_i vom Rang 2.
 **Stand:** (S+1) ist von Opus und unabhängig von Antigravity gelesen, beide ohne Lücke. Es gibt kein Lean und keine Prüfung nach Abschnitt 5.
+
+## Nachtrag 15.12.2026, 21:10: Stapleton + 2 (Teilfamilie)
+
+**ChatGPT** (`chatgpt-stapleton-plus-zwei.md`, nicht gegengelesen): R(⟨n,p,m⟩) ≥ (n + p)m + n für m ≥ n ≥ 6 mit ⌊(n − 1)/2⌋ + 3 ≤ p ≤ n und für n = p = 5, m ≥ 5. Insbesondere R(⟨n,n,m⟩) ≥ 2nm + n für m ≥ n ≥ 5, etwa ⟨5,5,10⟩ ≥ 105. Neue Werkzeuge:
+- Lemma (DG): Wo die Auswertungsmatrix von R einen v-dimensionalen Kern hat, liefert eine Determinantenvarietät eine größere Segre-Familie als in (7). Daraus folgt l ≥ d + (a − v)(w + v).
+- (Q-out): Die Quadriken eines Rückkehrvektors liegen in P, also k + l ≥ n(n + 1)/2 − 1, sobald s > 0.
+**nachgerechnet (von Hand):** (12+), 6C − d(a + 1) = (2a − 1)d − 6a − 6 > 0, u + q ≤ 5, l < ad, D = d − a + 1 < d/2, u = 0, s = d(2a − d − 1) + 1 > 0, die Schranke k + l < d(d + 3)/2. Bei n = p = 5: k = 7, δ = 1, q = 3, w = 0, dann DG mit v = 2: l ≥ 8 > 7. Alles stimmt.
+**Nicht geprüft:** Lemma (DG) selbst und (Q-sub). Davon hängt alles ab. Gegenlesung an Opus. Bei p = 3 bleibt laut Bericht schon ein Zahlenfall übrig.

@@ -45,3 +45,13 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
 ## Nachtrag 15.12.2026, 20:50: Gegenlesung m = 15
 
 **Opus** (`opus-gegenlesung-4215.md`, #1301): trägt. Opus hat in (HK) und in der Mehrkernschranke auf D₀ keine Lücke gefunden. Beide gelten ohne D₀ = 0, für jedes m und in jeder Charakteristik. Die Regel und mein Programm hat Opus bestätigt und unabhängig nachprogrammiert, mit denselben Listen. Stand: R(⟨4,2,m⟩) ≥ 6m + 3 für alle m ≥ 15, gegengelesen. Offen sind m = 6–9 und 11–14, mit 24, 13, 4 und 2 Restprofilen bei m = 11 bis 14. m = 14 und m = 13 sind an ChatGPT beauftragt.
+
+## Nachtrag 15.12.2026, 21:10: m = 14 und m = 13
+
+**ChatGPT** (`chatgpt-4214-rest.md`, `chatgpt-4213-rest.md`, nicht gegengelesen): Alle Restprofile fallen, also R(⟨4,2,14⟩) ≥ 87 und R(⟨4,2,13⟩) ≥ 81.
+- Schlupf 0, also (9,16,22,0,5) bei m = 14 und (9,15,21,0,4) bei m = 13: R_z ist konstant, die Rückkehr frei, 4s ≤ m scheitert.
+- Schlupf 2 mit δ = 1, j = 2, also (7,15,19,1,5) bei m = 14 sowie (7,15,19,1,4) und (6,12,16,1,5) bei m = 13: dieselbe gekoppelte Konduktorkette wie in Rest 6 bei m = 10, eine Stufe tiefer bis E₄. Am Ende scheitert K7: A²b liegt in E₂ der Dimension 6 oder 7.
+- Schlupf 1, (8,14,19,0,5) bei m = 13: eine konstante Scheibe mit q = ρ (CS-Z), dann eine konstante, freie volle Rückkehr, 20 ≤ 13 scheitert.
+**nachgerechnet (von Hand):** alle Zustände (t, q, ε), d_pair, d_M = 2m + ρ − 3 (32, 30, 29), (PW) mit c = 1, z_M = m + 2 − ρ, die Ketten 15, 9, 7, 5, 3 und 14, 8, 6, 4, 2 bzw. 14, 9, 7, 5, 3 sowie die Freiheitsschranken. Alles stimmt.
+**Nicht geprüft:** die Übertragung der Kettenschritte in den Einzelheiten und das neue Argument (CS-Z) in 4213 §3.2. Gegenlesung beider Berichte an Opus.
+**Grobe Sichtung m = 11 und 12** (ohne Beweiskraft): Bei m = 12 sind von 13 Profilen drei mit Schlupf 0 schon an 4s ≤ m vorbei, sieben haben Schlupf 2 (fünf davon δ = 1, j ≤ 2), zwei haben δ = 2. Auftrag m = 12 an ChatGPT (`auftrag-chatgpt-4212-rest.md`). m = 11 hat 24 Profile, darunter s ≤ 1.
