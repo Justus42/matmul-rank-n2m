@@ -9,3 +9,13 @@ Gelesen: `erkundung/opus-gegenlesung-425-b2-minoren.md` §7 (Lemma-Liste) und di
 **Einordnung:** Damit ist B2 ohne Tangentialräume und Transversalität fassbar, und es gibt eine Lemma-Liste (13 Punkte) für einen Lean-Auftrag. Für ⟨4,2,5⟩ in Lean bleiben Satz Z, Satz A und R3 zu klären; laut Beweisfassung §8 benutzen auch Z und A algebraische Geometrie über dem algebraischen Abschluss.
 
 Aufträge: `erkundung/n2n/auftrag-opus-lean-425-b2.md`, `erkundung/n2n/auftrag-opus-bestandsaufnahme-lean-425.md`; dazu für n = 4 ab m = 6 `erkundung/n2n/auftrag-opus-lean-n4-etappe3.md`.
+
+## Nachtrag 15.12.2026, 10:50 Uhr: Bestandsaufnahme (#1214) und Etappe 3 für n = 4 (#1213)
+
+**übernommen (Opus, #1214):** ⟨4,2,5⟩ ≥ 32 in Lean: etwa 7 bis 10 Sitzungen (6 000 bis 9 000 Zeilen), ein Drittel liegt schon in den Paketen rechteck und n4. Größtes Risiko: die bilineare Schranke in Satz Z (Formate 3 × 4 → 5, 4 × 4 → 6), keine Abkürzung über binäre Formen; Skizze über Segre-Kegel, Höhensatz und Jacobson. Satz B (und damit B2) entfällt über ein neues Argument Q1 für 5-4b und 5-7 mit dim D = 1; Satz C bleibt für 5-6b. R3 gilt: 1 + 31 Polynome. Etappenplan E1 bis E7.
+
+**Nachgerechnet (Q1, von Hand):** Bei (3,5,8,1) und (4,6,9,0) mit s = 1 gibt (S_t) mit q = 2 und q ≤ 2t genau t = 1; dann haben beide f̄ᵢ Rang 1 mit unabhängigen Bildern und Kern M; die Kopplung legt alle Gᵢ(D) in M, also Σ fᵢ(U_*) ⊆ I mit Dimension ρ ≤ 4, gegen (Qmin) ≥ 10 − 5 = 5. Keine Lücke gesehen. Gegenlesung durch ChatGPT vor dem Bau beauftragt.
+
+**übernommen (Opus, #1213):** n = 4, Etappe 3 in Lean: (MP), (MPmix), (Def), (BS), δ ≤ 2 und δ ≤ 1, ohne `sorry`, nur Standardaxiome; Actions grün.
+
+**Einordnung:** Für das Bündel „Yang + 1 für alle m ≥ n ≥ 4“ fehlen damit n = 4 Etappen 4 bis 6 (etwa 2 000 bis 3 000 Zeilen) und ⟨4,2,5⟩ (7 bis 10 Sitzungen). Bei paralleler Arbeit ist das eher eine Woche als ein Monat, mit dem Risiko in der bilinearen Schranke. Das B2-Paket bleibt nützlich (Unterbau für Satz A).
