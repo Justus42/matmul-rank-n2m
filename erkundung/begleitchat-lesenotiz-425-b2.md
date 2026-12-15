@@ -19,3 +19,9 @@ Aufträge: `erkundung/n2n/auftrag-opus-lean-425-b2.md`, `erkundung/n2n/auftrag-o
 **übernommen (Opus, #1213):** n = 4, Etappe 3 in Lean: (MP), (MPmix), (Def), (BS), δ ≤ 2 und δ ≤ 1, ohne `sorry`, nur Standardaxiome; Actions grün.
 
 **Einordnung:** Für das Bündel „Yang + 1 für alle m ≥ n ≥ 4“ fehlen damit n = 4 Etappen 4 bis 6 (etwa 2 000 bis 3 000 Zeilen) und ⟨4,2,5⟩ (7 bis 10 Sitzungen). Bei paralleler Arbeit ist das eher eine Woche als ein Monat, mit dem Risiko in der bilinearen Schranke. Das B2-Paket bleibt nützlich (Unterbau für Satz A).
+
+## Nachtrag 15.12.2026, 11 Uhr: Gegenlesung von Q1 durch ChatGPT
+
+**übernommen (ChatGPT, `erkundung/n2n/chatgpt-gegenlesung-q1-425.md`):** trägt, ohne Reparatur. Q1 schließt 5-4b und 5-7 mit dim D = 1 über jedem Körper aus; (Qmin) bei m = 5 eigenständig nachgeprüft (die Beweiseingänge von (QS) verlangen nicht m ≥ 6). Satz B ist entbehrlich; 5-6b mit dim D = 1 bleibt bei Satz C, der Satz B nicht voraussetzt. Neue Abdeckung: A für D = 0, Q1 für 5-4b und 5-7 mit s = 1, C für 5-6b mit s = 1, §5 für s = 2. Redaktionell: In Opus §2.4 kommt t auch bei m = 6 schon aus (S_t), nicht aus (Tline).
+
+**Folge:** Für ⟨4,2,5⟩ in Lean entfallen Satz B und B2. Das B2-Paket bleibt Unterbau für Satz A (Linearitätslemma). Auftrag für das Gerüst E1: `erkundung/n2n/auftrag-opus-lean-425-e1.md` (Start nach (Qmin) aus n = 4, Etappe 5).
