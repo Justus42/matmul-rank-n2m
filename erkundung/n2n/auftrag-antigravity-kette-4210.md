@@ -4,14 +4,14 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 Repo: github.com/Justus42/matmul-rank-n2m. Lesestand: aktueller `main`; nenne den Commit.
 
-Diese Datei enthält neun Teile. **Jeder Lauf bearbeitet genau einen Teil**, den Justus im Startsatz nennt.
+Diese Datei enthält neun Teile. **Ein Lauf bearbeitet die Teile, die Justus im Startsatz nennt, nacheinander** (Lauf A: Teile 1–4, Lauf B: Teile 5–9). Jeder Teil bekommt seine eigene Ergebnisdatei und ein eigenes Urteil; alle Dateien eines Laufs kommen in **einen** Pull Request. Beginne jeden Teil mit frischem Blick: Ein Urteil aus einem früheren Teil ist kein Eingang für den nächsten, außer der Teil nennt ihn ausdrücklich als gegeben.
 
 ## Für jeden Teil gleich
 
 - **Frage:** Trägt die genannte Aussage über jedem Körper, Charakteristik 2 eingeschlossen? Wenn nicht: Wo ist die erste Lücke, und lässt sie sich reparieren?
 - **Lies nur** die im Teil genannten Abschnitte. Die dort zitierten Eingänge darfst du als gegeben nehmen.
 - **Lies nicht:** Dateien, deren Name mit `opus-gegenlesung`, `opus-kette`, `codex-astra` oder `begleitchat-` beginnt, und `erkundung/LANDKARTE.md`. Deine Lesung soll unabhängig sein.
-- **Abbruchregel:** Ein Durchgang. Kein Lean-Build. Kleine Rechnungen erlaubt.
+- **Abbruchregel:** Ein Durchgang je Teil. Kein Lean-Build. Kleine Rechnungen erlaubt. Reicht die Zeit nicht für alle Teile, liefere die fertigen und nenne die übrigen im Pull Request.
 - **Form:** Schreibe `erkundung/n2n/antigravity-kette-4210-teilN.md` (N = Nummer des Teils) selbst ins Repo, auf einem eigenen Branch von `main`, und öffne einen Pull Request an `main` (Titel ohne Urteil). Erste Zeile „Außerhalb der Stufen, ungeprüft, kein Status.“ Ein Urteil (trägt / trägt mit Reparatur / trägt nicht), dann die erste Lücke oder „keine“, dann höchstens fünf Präzisierungen. Keine anderen Dateien ändern.
 
 ## Teil 1 — G7: Büschelblockform und (Line)

@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **561.** Der nächste ist der **562.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **562.** Der nächste ist der **563.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -69,7 +69,7 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 ### Offene Aufträge
 
 - Claude Code (Opus): Gegenlesung Astra-Brücke.
-- Antigravity (Neon, hoch): neun Teile, Lesung der Kettenglieder G7, G8, G15–G21.
+- Antigravity (Neon, hoch): Lesung der Kettenglieder G7, G8, G15–G21, zwei Läufe (A: Teile 1–4, B: Teile 5–9).
 - ChatGPT: Moonshot ⟨4,2,10⟩ bei Länge 63.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
@@ -119,3 +119,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 16:45:** Astra hat die Kernschritte des Schlussglieds unabhängig gelesen: tragen (#1271). Offen sind Leser außerhalb von ChatGPT und Claude für G15–G21 und die Entscheidung über Einreichung oder Lean für R(⟨4,2,10⟩) ≥ 63. Nächster LOG-Teil: der 560.
 - **15.12., 17 Uhr:** Neun Antigravity-Teile (Kette) und ein ChatGPT-Moonshot (Länge 63) abgelegt. Nächster LOG-Teil: der 561.
 - **15.12., 17:10:** Astra-Brücke zurück (#1274): (ZW) verschärft zu 2m ≤ 31e + 12b₂, abgeschwächte Brücke mit δ′ < 1/6. Gegenlesung an Opus. Nächster LOG-Teil: der 562.
+- **15.12., 17:05:** Antigravity-Kettenlesung auf zwei Läufe umgestellt. Nächster LOG-Teil: der 563.
