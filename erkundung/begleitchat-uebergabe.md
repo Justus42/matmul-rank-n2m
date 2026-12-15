@@ -20,6 +20,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Absätze tragen eine Marke: „hergeleitet (Prosa)“, „übernommen (Quelle)“ oder „offen“. Nie „bewiesen“ oder „gelöst“.
 - PR-Titel und Commit-Betreff sind gleich. Sie enthalten keine Ziffern, keine Zahlwörter und kein Urteil. Auch tiefgestellte Ziffern zählen (also nicht „A₉“ im Titel).
 - `LOG.md` wird nur ergänzt. Der nächste Teil steht im Abschnitt „Neuester Stand“.
+- **`erkundung/stand.yml`** (Justus, 15.12.2026): bei jeder Ablage mitpflegen (Ergebnisse, Stränge, Kette n = 4, Aufträge, Palomar, Feld `stand`). Format im Kopf der Datei. Sie ist die einzige Datenquelle des Dashboards; die Landkarte bleibt für Begründungen und Dateien.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
 - **Antigravity-Aufträge** (Justus, 15.12.2026): Antigravity schreibt seine Datei selbst ins Repo und öffnet einen eigenen PR an `main` (eigener Zweig von `main`, Titel ohne Ziffern und ohne Urteil, nur die eine Datei). Sonst nur lesen.
@@ -58,7 +59,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (15.12.2026, morgens) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **528.** Der nächste ist der **529.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **529.** Der nächste ist der **530.**
 
 ### Entscheidungen und Hinweise von Justus
 
@@ -92,3 +93,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., morgens:** #1188, #1189 gemergt. Zweite Familie bei Grad 1 (ChatGPT) abgelegt und nachgerechnet; Auftrag Grad 2 abgelegt; Übergabe für einen neuen Begleitchat neu gefasst (alte Fassung unter `archiv-uebergabe/`). Nächster LOG-Teil: der 527.
 - **15.12., vormittags:** #1191 bis #1193 gemergt. Grad 2 (ChatGPT) abgelegt mit Lesenotiz; Landkarte (1.4, 5) nachgeführt. Vorschlag: Gegenlesung Grad 2 (Schwerpunkt (V)) durch ein Nicht-ChatGPT-Modell; unabhängige Lesung von (I1) bleibt offen. Nächster LOG-Teil: der 528.
 - **15.12., vormittags (2):** #1194 bis #1196 gemergt. Neon-Gegenlesung Grad 2 abgelegt; Auftrag vierte Gleichung an ChatGPT abgelegt; Regel zu Antigravity-PRs aufgenommen. Nächster LOG-Teil: der 529.
+- **15.12., vormittags (3):** #1197 gemergt. `erkundung/stand.yml` angelegt (Dashboard-Vorhaben von Justus). Nächster LOG-Teil: der 530.
