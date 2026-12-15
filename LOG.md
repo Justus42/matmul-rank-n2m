@@ -7476,3 +7476,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte (Stränge 1.4 und 5) und Übergabe nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo, zwei Opus-Sitzungen und eine Claude-Code-Sitzung; eine kurze exakte Rechnung des Begleitchats; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachtundzwanzigster Teil: Gegenlesung Grad 2, Auftrag vierte Gleichung
+
+- #1194, #1195 und #1196 gemergt (Ablage Grad 2; Aufträge an Antigravity und an Claude Code für Lean n = 4 Etappe 2).
+- Abgelegt: `erkundung/n2n/antigravity-gegenlesung-grad-zwei.md` (Gemini 4 Neon, Reasoning hoch, frische Sitzung, Lesestand `94f2cd53…`): §1 trägt mit Reparatur (Rückrichtung braucht Unendlichkeit von K(z), kubische Nichtverschwindung und Kernbedingung), §3.1 und §3.2 tragen. Nachtrag in `erkundung/n2n/begleitchat-lesenotiz-grad-zwei.md`.
+- Auftrag abgelegt, noch nicht vergeben: `erkundung/n2n/auftrag-chatgpt-grad-zwei-vierte-gleichung.md`.
+- Hinweis von Justus: Antigravity-Aufträge verlangen künftig einen eigenen PR (Übergabe, Regeln).
+- Landkarte (Strang 5) und Übergabe nachgeführt.
+- Verbrauch: eine Antigravity-Sitzung; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
