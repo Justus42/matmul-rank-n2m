@@ -27,3 +27,8 @@ n2n/lean/paket-n4/N4Barrier.lean
 n2n/lean/paket-n4/N4Basis.lean
 n2n/lean/paket-n4/N4Quotient.lean
 n2n/lean/paket-n4/N4Coupling.lean
+
+# Etappe 3: Matrixbüschel f₁ + λg, (MP) in allen Ordnungen, (MPmix), Defektbilanz (Def),
+# Büschelschranke (BS), δ ≤ 2 und Ausschluss von δ = 2 (D1)
+n2n/lean/paket-n4/N4Pencil.lean
+n2n/lean/paket-n4/N4Defect.lean
