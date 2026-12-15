@@ -7790,3 +7790,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag abgelegt: `erkundung/auftrag-opus-gegenlesung-astra-bruecke.md`.
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: kein Fremdmodell durch den Begleitchat.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiundsechzigster Teil: Antigravity-Kettenlesung in zwei Läufen
+
+- Auf Wunsch von Justus: `erkundung/n2n/auftrag-antigravity-kette-4210.md` läuft in zwei Läufen statt neun (Lauf A: Teile 1–4, Lauf B: Teile 5–9). Weiter eine Ergebnisdatei je Teil, aber ein Pull Request je Lauf.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
