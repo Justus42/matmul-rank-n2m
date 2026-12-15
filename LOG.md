@@ -7545,3 +7545,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - #1205: Lean-Lauf nach dem Update noch nicht fertig.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfunddreißigster Teil: B2 gegengelesen, drei Lean-Aufträge
+
+- #1210 und #1211 gemergt. #1205 (berichtigte Palomar-YAML) nach dem Update auf `main`: Lean-Lauf grün (49498176250); bleibt Entwurf und Vorrat.
+- Gegenlesung von Dots Minorenargument für B2 durch Opus (#1211): trägt mit Reparatur. Lesenotiz `erkundung/begleitchat-lesenotiz-425-b2.md`.
+- Aufträge abgelegt, noch nicht vergeben: `erkundung/n2n/auftrag-opus-lean-425-b2.md` (Lean B2 als geschlossene algebraische Aussage), `erkundung/n2n/auftrag-opus-bestandsaufnahme-lean-425.md` (Plan für ⟨4,2,5⟩ ≥ 32 in Lean, Satz Z, Satz A, R3), `erkundung/n2n/auftrag-opus-lean-n4-etappe3.md` (Matrixbüschel, δ ≤ 1). Alle mit der Regel „`module` in Zeile 1“.
+- Zweck: Grundlage für die Entscheidung, ob das Bündel „Yang + 1 für alle m ≥ n ≥ 4“ in absehbarer Zeit in Lean möglich ist.
+- `stand.yml` und Landkarte (Strang 6) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: eine Opus-Sitzung (Gegenlesung); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
