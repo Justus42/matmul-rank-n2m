@@ -17,7 +17,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-15T18:10+01:00"
+stand: "2026-12-15T18:30+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -80,7 +80,7 @@ straenge:
   - { id: "4", titel: "Charakteristik 2", frage: "Unterschiede zu 2 ≠ 0", stand: "geprüfte Schranken mit Körperbedingungen", marke: geprueft, bezug: ["1.1", "2", "3"] }
   - { id: "5", titel: "Yang + 1 für ⟨n,2,m⟩", frage: "R ≥ (n+2)m + n − 2", stand: "n ≥ 5 Lean/gegengelesen; n = 4 Prosa, Lean Etappen 1–2; Grad 2 offen", marke: gegengelesen, bezug: ["6", "7", "8"] }
   - { id: "6", titel: "⟨4,2,5⟩", frage: "R ≥ 32", stand: "Prosa, Teile gegengelesen", marke: prosa, bezug: ["5"] }
-  - { id: "7", titel: "⟨5,2,5⟩, Länge 38", frage: "R ≥ 39", stand: "47 → 19 Profile mit den Werkzeugen von ⟨4,2,10⟩ (nur Prosa, Gegenlesung beauftragt)", marke: offen, bezug: ["5"] }
+  - { id: "7", titel: "⟨5,2,5⟩, Länge 38", frage: "R ≥ 39", stand: "47 → 19 Profile mit den Werkzeugen von ⟨4,2,10⟩ (gegengelesen durch Opus #1286)", marke: offen, bezug: ["5"] }
   - { id: "8", titel: "Spektral- und Produktschranke", frage: "Steigung > n+2 über 𝔽_q", stand: "gegengelesen durch Opus", marke: gegengelesen, bezug: ["5", "10"] }
   - { id: "9", titel: "Katalogabgleich und Export", frage: "Abgleich mit Leaps und Lille", stand: "gerechnet, nichts gemeldet", marke: gerechnet, bezug: ["1.3"] }
   - { id: "10", titel: "Flip-Graph und Diagnose", frage: "kürzere Verfahren durch Suche", stand: "kein Treffer", marke: gerechnet, bezug: ["1.3", "8"] }
@@ -161,7 +161,9 @@ auftraege:
   - { id: 4210-laenge63, an: "ChatGPT", modell: "Abo", gegenstand: "Moonshot ⟨4,2,10⟩ bei Länge 63: Profilfilter und Reichweite der Werkzeuge", datei: "erkundung/n2n/auftrag-chatgpt-4210-laenge63.md", status: zurueck, seit: "2026-12-15", hinweis: "Grundfilter 1.133, Rest 576; K63 streicht 75 Zustände, kein ganzes Profil (Opus #1283); vom Begleitchat neu gelaufen, identisch" }
   - { id: 4210-laenge63-schlupf0, an: "ChatGPT", modell: "Abo", gegenstand: "⟨4,2,10⟩ Länge 63: die 25 Profile mit Schlupf 0", datei: "erkundung/n2n/auftrag-chatgpt-4210-laenge63-schlupf0.md", status: zurueck, seit: "2026-12-15", hinweis: "25 → 15 über (K9): konstanter Produktdualraum und j > 0 ⟹ ρ ≥ 9 (nicht gegengelesen)" }
   - { id: 525-werkzeuge, an: "ChatGPT", modell: "Abo", gegenstand: "⟨5,2,5⟩ Länge 38 mit den Produktform-Werkzeugen von ⟨4,2,10⟩", datei: "erkundung/n2n/auftrag-chatgpt-525-werkzeuge.md", status: zurueck, seit: "2026-12-15", hinweis: "47 → 19, alle T3 fallen, (Ex) scheitert an (W5) (nicht gegengelesen)" }
-  - { id: gegenlesung-525-werkzeuge, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung ⟨5,2,5⟩ Länge 38: 47 → 19", datei: "erkundung/n2n/auftrag-opus-gegenlesung-525-werkzeuge.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: gegenlesung-525-werkzeuge, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung ⟨5,2,5⟩ Länge 38: 47 → 19", datei: "erkundung/n2n/auftrag-opus-gegenlesung-525-werkzeuge.md", status: zurueck, seit: "2026-12-15", hinweis: "#1286: trägt; Restliste 19 bestätigt; ID 75 γ = 1 nur bei nichtkonstantem R_z (keine Folge für die Zählung)" }
+  - { id: 525-rest-v, an: "ChatGPT", modell: "Abo", gegenstand: "⟨5,2,5⟩ Länge 38: die acht V-Profile", datei: "erkundung/n2n/auftrag-chatgpt-525-rest-v.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: 525-rest-t, an: "ChatGPT", modell: "Abo", gegenstand: "⟨5,2,5⟩ Länge 38: die elf T-Profile", datei: "erkundung/n2n/auftrag-chatgpt-525-rest-t.md", status: abgelegt, seit: "2026-12-15" }
   - { id: opus-familie-4m, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Familie R(⟨4,2,m⟩) ≥ 6m + 3: m-Abhängigkeit der Kette, Filter für m = 6–14, Obergrenzen", datei: "erkundung/n2n/auftrag-opus-familie-4m-yang2.md", status: abgelegt, seit: "2026-12-15" }
   - { id: antigravity-yang-lemmata, an: "Antigravity", modell: "Gemini 4 Neon (hoch)", gegenstand: "Yangs Lemmata 10 und 11 und ihre Verwendung in (ZW)", datei: "erkundung/n2n/auftrag-antigravity-yang-lemmata-10-11.md", status: abgelegt, seit: "2026-12-15" }
   - { id: opus-laenge63-filter, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Prüfung des Profilfilters bei Länge 63", datei: "erkundung/n2n/auftrag-opus-laenge63-filter.md", status: zurueck, seit: "2026-12-15", hinweis: "#1283: Zählung unabhängig bestätigt; Übertragung (1), (2), (5), (6) trägt; Filter nicht zu scharf; offen: KT bei δ = 3, 4 (17 Profile)" }

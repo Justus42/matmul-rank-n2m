@@ -33,7 +33,7 @@ Bezeichnungen: R_K(⟨n,2,m⟩) ist der Tensorrang über dem Körper K. Die „S
 | 4 Charakteristik 2 | Unterschiede zu 2 ≠ 0 | geprüfte Schranken mit Körperbedingungen (B-043) |
 | 5 Yang + 1, Quadrat und Rechteck | R(⟨n,2,m⟩) ≥ (n+2)m + n − 2 | Quadrat Lean in der Erkundung, Rechteck gegengelesen durch Opus; n = 4: Prosa, Lean Etappe 1 |
 | 6 ⟨4,2,5⟩ | R ≥ 32 | Prosa, Teile gegengelesen |
-| 7 ⟨5,2,5⟩, Länge 38 | R ≥ 39 | 47 → 19 Profile, nur Prosa |
+| 7 ⟨5,2,5⟩, Länge 38 | R ≥ 39 | 47 → 19 Profile, gegengelesen |
 | 8 Spektral- und Produktschranke | Steigung > n+2 über 𝔽_q | gegengelesen durch Opus |
 | 9 Katalogabgleich und Export | Abgleich mit Leaps in Bounds und Lille | gerechnet, nichts gemeldet |
 | 10 Flip-Graph und Diagnose | Suche nach kürzeren Verfahren | kein Treffer |
@@ -235,7 +235,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
   - `erkundung/n2n/chatgpt-525-gemeinsamer-kern.md`
   - `erkundung/n2n/claude/gegenlesung-525-gemeinsamer-kern.md`
   - `erkundung/n2n/begleitchat-lesenotiz-525.md`
-- **Offen:** neue Ideen für T1 bis T3 und V (LOG, 493. Teil). **Wieder aufgenommen am 15.12.:** Die Produktform-Werkzeuge, die bei ⟨4,2,10⟩ alle 238 Profile bei Länge 62 ausgeschlossen haben, wurden auf die 47 Profile übertragen (`n2n/chatgpt-525-werkzeuge.md`, **nur Prosa**). Ergebnis: 28 Profile fallen, 19 bleiben, darunter alle T3. Neu sind Wurzelargumente auf konstanten Hüllen (ROOT+), (Z3-525) und der Hüllenschluss (PAIR+)/(DELTA+). Das abstrakte Modell (Ex) scheitert an der Wachstumsschranke (W5). Offen: 9 T1, 2 T2 und 8 V, darunter 3 V-Profile bei voller Sättigung. Gegenlesung an Opus beauftragt.
+- **Offen:** neue Ideen für T1 bis T3 und V (LOG, 493. Teil). **Wieder aufgenommen am 15.12.:** Die Produktform-Werkzeuge, die bei ⟨4,2,10⟩ alle 238 Profile bei Länge 62 ausgeschlossen haben, wurden auf die 47 Profile übertragen (`n2n/chatgpt-525-werkzeuge.md`, **nur Prosa**). Ergebnis: 28 Profile fallen, 19 bleiben, darunter alle T3. Neu sind Wurzelargumente auf konstanten Hüllen (ROOT+), (Z3-525) und der Hüllenschluss (PAIR+)/(DELTA+). Das abstrakte Modell (Ex) scheitert an der Wachstumsschranke (W5). Offen: 9 T1, 2 T2 und 8 V, darunter 3 V-Profile bei voller Sättigung. **Gegengelesen durch Opus** (`n2n/opus-gegenlesung-525-werkzeuge.md`, #1286): trägt. Alle 28 Ausschlüsse halten, die Restliste ist unabhängig neu berechnet. Eine Verzweigungsbedingung (ID 75, γ = 1) gilt nur bei nichtkonstantem R_z, das ändert die Zählung nicht. Nächste Runde: V und T getrennt an ChatGPT.
 - **Sackgassen:** kein Eintrag in `versuche/`.
 
 ## 8. Spektral- und Produktschranke über endlichen Körpern
