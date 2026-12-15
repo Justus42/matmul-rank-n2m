@@ -7768,3 +7768,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag abgelegt: `erkundung/auftrag-codex-astra-bruecke.md` (offene Erkundung auf #1266, auf Wunsch von Justus).
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: kein Fremdmodell durch den Begleitchat.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneunundfünfzigster Teil: Astra liest die Kernschritte des Schlussglieds
+
+- #1269 und #1270 gemergt. Zurück: #1271 (Codex, Astra 6.3 medium, unabhängige Lesung): (DM), (PW*)/(E0)/(E1), (K7) tragen.
+- `stand.yml` (`n4210-63`: Astra unter gelesen_von), Landkarte, Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`.
+- `erkundung/stand_check.py` ohne Befund. Verbrauch: kein Fremdmodell durch den Begleitchat.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
