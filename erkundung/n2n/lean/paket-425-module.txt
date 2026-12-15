@@ -58,3 +58,8 @@ n2n/lean/paket-425/T425Dual.lean
 # Etappe E4: Satz A (drei Ebenen mit A1-Struktur, gemeinsame Produktgerade, Satz Z) und
 # Endsatz mit Satz C für 5-6b als einziger Hypothese
 n2n/lean/paket-425/A425.lean
+
+# Etappe E2: Satz C für 5-6b (C1–C6), Koszul-Algebra und Anschluss an E3 und den Endsatz
+n2n/lean/paket-425/C425Koszul.lean
+n2n/lean/paket-425/C425Satz.lean
+n2n/lean/paket-425/C425End.lean
