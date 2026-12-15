@@ -10,16 +10,16 @@
 # abridged sections I.1 to I.4 and I.6, in plain ASCII; section I.5 is in
 # review.notes, section I.6 in full in sources[0].contributors and automation, and the
 # references of section I.8 are cited in the text and under sources.
-# Modelled on lean/palomarBundle6313/formalization.yaml, which stays unchanged. Not submitted;
-# no agent submits. Whether and when this entry is submitted is decided by the repository
-# owner.
+# Modelled on lean/palomarBundle6313/formalization.yaml, which stays unchanged. No agent
+# submits. Whether and when this entry, or a new version of it, is submitted is decided by
+# the repository owner.
 #
 # Use (as for the earlier entries): a submission of this repository with selected project
 # `lean`, Comparator path `lean/comparatorPappus.json` and metadata path
 # `lean/palomarPappus/formalization.yaml`, at a full 40-character commit id.
 #
-# Nothing in this file is left to fill. The record of the final run on the submission commit
-# is lean/prosa/s16_06_schlusslauf.md; it is added after that commit and does not change it.
+# Nothing in this file is left to fill. The record of the final run, on commit
+# bebced2bd2744fd7eef3a6438c330f8ff56bf6c1, is lean/prosa/s16_06_schlusslauf.md.
 version: v0.4
 
 project:
@@ -318,8 +318,10 @@ review:
     RUNS. The runs cited here are GitHub Actions runs of this repository on commit
     1a47909bf84b3fef72128aaf38cec9155a4d4cb3. On the submission commit, all .lean files
     under lean/, the Lake configuration, manifest and toolchain file,
-    lean/comparatorPappus.json and everything under .github/ are byte-identical to that
-    commit (git diff empty); under lean/ only this file and prose under lean/prosa/ differ.
+    lean/comparatorPappus.json, the four workflows of this entry
+    (.github/workflows/lean-project.yml, zweitlauf.yml, comparator.yml and zweitlauf-b016.yml)
+    and the files under .github/scripts/ that they use are byte-identical to that commit (git
+    diff empty); under lean/ only this file and prose under lean/prosa/ differ.
     Lean build (workflow lean-project, run 49118101300): the project builds; no sorry
     outside the statement files; the axiom report lists only propext, Classical.choice and
     Quot.sound for all nine theorems; the 42 ported files are identical to their sources;
@@ -342,9 +344,16 @@ review:
     for all nine names, with the Lean kernel and with the NanoDa kernel, and con-ron on the
     Solution export; a control run with Classical.choice removed from the permitted axioms
     is rejected, as intended. A further second run (workflow zweitlauf-b016,
-    run 49118101341) passed. The same four workflows are re-run on the submission commit;
-    that run is recorded in lean/prosa/s16_06_schlusslauf.md, added after the submission
-    commit.
+    run 49118101341) passed. The same four workflows ran on commit
+    bebced2bd2744fd7eef3a6438c330f8ff56bf6c1 (Lean build 49140335894, second run 49140341597,
+    Comparator 49140339720, second run B-016 49140337728; all passed; report
+    lean/prosa/s16_06_schlusslauf.md). On the submission commit, all .lean files, the Lake
+    configuration, manifest and toolchain file, the same four workflows and the files under
+    .github/scripts/ that they use are byte-identical to bebced2 (git diff); under lean/ only
+    this metadata file and prose under lean/prosa/ differ. Under .github/, the only files
+    added since bebced2 are workflows for files under erkundung/ that do not build this entry
+    (erkundung-n2n.yml, stand-pruefen.yml). Palomar's own mechanical verification checks the
+    submitted commit.
     STATEMENT CHECK. Two separate AI review sessions compared each Challenge statement with
     its intended mathematical meaning and confirmed all nine: a fresh Claude Code session
     with only the Challenge file, the definitions and the verification rules
