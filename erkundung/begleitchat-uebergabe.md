@@ -22,6 +22,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - `LOG.md` wird nur ergänzt. Der nächste Teil steht im Abschnitt „Neuester Stand“.
 - Nicht geändert werden `PROTOKOLL.md`, `CLAUDE.md`, `lean/`, `ergebnisse/` und `lit/`. Kein Force-Push.
 - Gegenlesungen macht ein anderes Modell als der Autor. Fable ist ein Claude-Modell; nach Fable liest ein Nicht-Claude-Modell.
+- **Antigravity-Aufträge** (Justus, 15.12.2026): Antigravity schreibt seine Datei selbst ins Repo und öffnet einen eigenen PR an `main` (eigener Zweig von `main`, Titel ohne Ziffern und ohne Urteil, nur die eine Datei). Sonst nur lesen.
 - Bezahlte Modelle über die Bridge laufen nur nach ausdrücklicher Freigabe **der einzelnen Anfrage** durch Justus. Eine allgemeine Absprache („Astra als Rückfall“) genügt nicht.
 - Urheberrechtlich geschützte PDFs kommen nicht ins öffentliche Repo.
 - **Leseregel in Claude-Aufträgen außerhalb der Stufen** (Justus, 10.12.2026): `CLAUDE.md` ist für die Stufen gebaut. Jeder Auftrag an Claude Code oder Opus außerhalb der Stufen enthält die Zeile, dass Regel 1 wie die Ausnahme für Prüfer gilt (nur `CLAUDE.md` und die Leseliste, nicht `PROTOKOLL.md`, `STATUS.md`, `LOG.md`) und dass die Regeln 3 und 4 dort nicht gelten. Anlass: Offenlegung in PR #866.
@@ -57,7 +58,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (15.12.2026, morgens) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **527.** Der nächste ist der **528.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **528.** Der nächste ist der **529.**
 
 ### Entscheidungen und Hinweise von Justus
 
@@ -73,8 +74,9 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Laufend oder vergeben (Stand 15.12., morgens)
 
-- Alle vier Aufträge vom 15.12. sind zurück und abgelegt (527. Teil). Grad 2: weder Fund noch Ausschluss, notwendige Bedingungen (Q4) ff.; Lean n = 4 Etappe 1 grün; Hesse ohne Fund.
-- Nichts vergeben. Lean n = 4 Etappe 2 ff. nach Plan in `n2n/lean/paket-n4/bericht-etappe-1.md` §1.4 wäre der nächste Opus-Auftrag.
+- Grad 2: Kette (V) → Normierung → Satz 2 → (Q4) von Neon gegengelesen (trägt, §1 mit Reparatur der Darstellung).
+- ChatGPT: `erkundung/n2n/auftrag-chatgpt-grad-zwei-vierte-gleichung.md` (abgelegt, Vergabe bei Justus).
+- Opus (Claude Code): `erkundung/n2n/auftrag-opus-lean-n4-etappe-zwei.md` (Basiswahl zuerst, dazu Abgleich generischer Punkt gegen K(z)).
 
 ### Nächste Schritte (Vorschlag Begleitchat)
 
@@ -89,3 +91,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 - **15.12., morgens:** #1188, #1189 gemergt. Zweite Familie bei Grad 1 (ChatGPT) abgelegt und nachgerechnet; Auftrag Grad 2 abgelegt; Übergabe für einen neuen Begleitchat neu gefasst (alte Fassung unter `archiv-uebergabe/`). Nächster LOG-Teil: der 527.
 - **15.12., vormittags:** #1191 bis #1193 gemergt. Grad 2 (ChatGPT) abgelegt mit Lesenotiz; Landkarte (1.4, 5) nachgeführt. Vorschlag: Gegenlesung Grad 2 (Schwerpunkt (V)) durch ein Nicht-ChatGPT-Modell; unabhängige Lesung von (I1) bleibt offen. Nächster LOG-Teil: der 528.
+- **15.12., vormittags (2):** #1194 bis #1196 gemergt. Neon-Gegenlesung Grad 2 abgelegt; Auftrag vierte Gleichung an ChatGPT abgelegt; Regel zu Antigravity-PRs aufgenommen. Nächster LOG-Teil: der 529.

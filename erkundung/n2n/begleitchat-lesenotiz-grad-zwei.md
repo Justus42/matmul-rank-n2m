@@ -45,3 +45,17 @@ Gelesen: `erkundung/n2n/chatgpt-grad-zwei.md` vollständig (Lesestand `1c22d317�
 
 1. Gegenlesung durch ein Nicht-ChatGPT-Modell, Schwerpunkt (V) in §1 und die Normierung in §3.1, dann Satz 2 und (Q4).
 2. Danach, falls (V) trägt: kleiner Auftrag, der den offenen Fall dim P₄ = 35 angreift (Punktliste mit genau einer Quartikrelation) und (Exact62) an einem strukturierten Kandidaten ausführt. Rechnung an Claude Code, Beweis getrennt.
+
+## Nachtrag 15.12.2026: Gegenlesung durch Gemini 4 Neon (Antigravity)
+
+Gelesen: `erkundung/n2n/antigravity-gegenlesung-grad-zwei.md` vollständig. Antigravity las nur Fable §3.6 und ChatGPT §1, §3.1, §3.2 am Lesestand `94f2cd53…` (lokal bytegleich geprüft).
+
+**übernommen (Neon):**
+
+- §1, Äquivalenz zu (V): **trägt mit Reparatur.** Die Hinrichtung (Fables Auswertungsstruktur ⇒ (V)) gilt in jeder Charakteristik, mit J = β⁻¹ ∘ m_𝒫 ∘ Sym² α und μ_t = v_t/u_t². Die Rückrichtung liefert nur den Auswertungsteil; für das volle Modell müssen die Unendlichkeit von F = K(z) (gemeinsames x₀), die kubische Nichtverschwindung (Rang 20 der kubischen Veronese-Auswertung) und die Kernbedingung aus (B4) dazukommen. Gegenbeispiel mit lauter Punkten (0, 0, 0) zeigt, dass (V) allein dim ev(𝒫₃) = 20 nicht erzwingt. Wichtig für Charakteristik 2: (V) ist bilinear in (x, x') gestellt; eine reine Quadratbedingung würde dort die gemischten Werte nicht festlegen.
+- §3.1, (N4) aus (B4) und E(f) ∈ 𝒦: **trägt**, mit ausgeschriebenem 𝒲 = (id ⊗ ι_Y⁻¹) ∘ W ∘ D_{u⊙v}.
+- §3.2, Satz 2 und k = 2: **trägt**; auch (Q4+) und (Qsym) rechnerisch konsistent.
+
+**hergeleitet (Begleitchat):** Die Reparatur ist eine der Darstellung. Satz 2 und (Q4) leiten notwendige Bedingungen ab und brauchen nur die Hinrichtung samt dim P = 20, die ChatGPT in §1 schon mitführt. Die Kette (V) → Normierung → Satz 2 → (Q4) ist damit von einem Modell außerhalb von ChatGPT und Claude gelesen. Nicht gelesen: §2 (Lemma 1), §3.3 bis §5, insbesondere (Vel) und die Formel c_i = ∂_z q_i + c₀ q_i.
+
+**Folgeauftrag:** `erkundung/n2n/auftrag-chatgpt-grad-zwei-vierte-gleichung.md` (die in Satz 2 ungenutzte vierte Gleichung gegen den Restfall).
