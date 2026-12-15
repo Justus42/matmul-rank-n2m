@@ -7957,3 +7957,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-pakete-9.md`, `erkundung/n2n/auftrag-opus-gegenlesung-pakete-8.md`.
 - Verbrauch: vier ChatGPT-Läufe im Abo; ein Prüflauf unter einer Sekunde; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdreiundachtzigster Teil: Paket A9-1, Gegenlesung gebündelt
+
+- Abgelegt: `erkundung/n2n/chatgpt-4m-paket-a9-1.md` (ChatGPT, nur Prosa): alle sechs konstanten Zustände bei m = 9 fallen; Arithmetik vom Begleitchat nachgerechnet.
+- Paketauftrag ergänzt: neue Bausteine aus A9-1; die Zweige Δ = 1 von Profilen mit Schlupf 1, deren Δ = 0-Zweig in A8-1 bzw. A9-1 liegt, gehören zu A8-2 bzw. A9-2. ChatGPT hatte die Lücke gemeldet.
+- Auf Wunsch von Justus: Gegenlesung der Pakete gebündelt am Ende, je m. Die Aufträge `auftrag-opus-gegenlesung-pakete-8.md` und `-9.md` sind gestrichen, bevor sie gestartet wurden.
+- Lesenotiz, Landkarte, `erkundung/stand.yml` nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
