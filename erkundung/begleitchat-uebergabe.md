@@ -69,7 +69,8 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 ### Offene Aufträge
 
 - Claude Code (Opus): Gegenlesung Schlupf zwei (`erkundung/n2n/auftrag-opus-gegenlesung-4210-schlupf-zwei.md`).
-- ChatGPT: keiner vergeben. Vorschläge: Aussagen-Abgleich Bündelsatz; nach der Gegenlesung die 14 Restprofile.
+- ChatGPT: Aussagen-Abgleich Bündelsatz; die 14 Restprofile (Start erst nach der Opus-Gegenlesung).
+- Codex (Astra 6.3 medium): Bündelsatz eleganter, allgemeiner, schärfer; Tabelle exakter Fälle.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
@@ -103,3 +104,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 13:45 Uhr:** Rückläufer #1237, #1238, #1240 (alle tragen bzw. grün); ChatGPT ρ = 7 abgelegt, Schlupf eins damit ganz (Rest ungegengelesen); drei Aufträge. Nächster LOG-Teil: der 546.
 - **15.12., 14 Uhr:** #1237 bis #1243 gemergt; ⟨4,2,5⟩ in Lean ohne Hypothese (#1242); #1244 trägt; Strang kleinste Dimension 3 beendet; Bündelsatz beauftragt. Nächster LOG-Teil: der 547.
 - **15.12., 14:10 Uhr:** #1244, #1245 gemergt; Bündelsatz #1246; Schlupf zwei abgelegt (10 von 24 fallen); Gegenlesung beauftragt. Nächster LOG-Teil: der 548.
+- **15.12., 14:15 Uhr:** #1246, #1247 gemergt; drei Aufträge abgelegt (Abgleich Bündelsatz, Restprofile, Codex/Astra). Kein LOG-Eintrag; nächster LOG-Teil bleibt der 548.

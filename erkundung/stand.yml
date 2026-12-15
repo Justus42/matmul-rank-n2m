@@ -140,6 +140,9 @@ auftraege:
   - { id: dimension-drei-h, an: "ChatGPT", modell: "Abo", gegenstand: "Ungleichung (H) bei ⟨3,3,m⟩", datei: "erkundung/auftrag-chatgpt-dimension-drei-h.md", status: zurueck, seit: "2026-12-15", hinweis: "offen: weder Beweis noch Gegenmodell; Zeilenraumbarriere (Z), m ≤ 2 ausgeschlossen; Strang nach Abbruchregel beendet" }
   - { id: lean-buendel, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Bündelsatz Yang + 1 für alle m ≥ n ≥ 4 in Lean", datei: "erkundung/n2n/auftrag-opus-lean-buendel-yang-plus-eins.md", status: zurueck, seit: "2026-12-15", hinweis: "#1246: yang_plus_one_all ohne sorry, Brücke tensorRank_eq_yangBounds" }
   - { id: gegenlesung-4210-schlupf-zwei, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung Schlupf zwei bei ⟨4,2,10⟩", datei: "erkundung/n2n/auftrag-opus-gegenlesung-4210-schlupf-zwei.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: aussagenabgleich-buendel, an: "ChatGPT", modell: "Abo", gegenstand: "Aussagen-Abgleich Bündelsatz Yang + 1", datei: "erkundung/n2n/auftrag-chatgpt-aussagenabgleich-buendel.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: 4210-rest14, an: "ChatGPT", modell: "Abo", gegenstand: "⟨4,2,10⟩ Länge 62: 14 Restprofile (nach der Gegenlesung)", datei: "erkundung/n2n/auftrag-chatgpt-4210-rest14.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: codex-astra-buendel, an: "Codex", modell: "Astra 6.3 medium", gegenstand: "Bündelsatz eleganter, allgemeiner, schärfer; exakte Fälle", datei: "erkundung/n2n/auftrag-codex-astra-buendel.md", status: abgelegt, seit: "2026-12-15" }
 
 palomar:
   hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."
