@@ -7816,3 +7816,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Justus fragte, welcher Strang am meisten zu Unrecht vernachlässigt ist. Der Begleitchat schlägt Strang 7 vor: ⟨5,2,5⟩ bei Länge 38, R ≥ 39 wäre Yang + 2. Der Strang war geparkt, weil ein Werkzeug aus der Produktform fehlte. Bei ⟨4,2,10⟩ ist genau dieses Werkzeug inzwischen gebaut und gegengelesen.
 - Auftrag abgelegt: `erkundung/n2n/auftrag-chatgpt-525-werkzeuge.md`. `stand.yml` und Landkarte nachgeführt.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechsundsechzigster Teil: ⟨5,2,5⟩ 47 → 19, Länge 63 geprüft und pausiert
+
+- #1282 gemergt. Zurück: #1283 (Opus, Filterprüfung Länge 63: Zählung bestätigt, Übertragung trägt, nicht zu scharf; KT bei δ = 3, 4 offen).
+- Abgelegt: `erkundung/n2n/chatgpt-525-werkzeuge.md` (47 → 19) und `erkundung/n2n/chatgpt-4210-laenge63-schlupf0.md` (25 → 15). Beide Zählprogramme und `filter63.py` hat der Begleitchat neu laufen lassen, die Ausgaben sind gleich. Nachträge in `erkundung/n2n/begleitchat-lesenotiz-525.md` und `erkundung/begleitchat-lesenotiz-a10-4210.md`.
+- Korrigiert: K63 streicht Zustände, keine ganzen Profile (Landkarte, `stand.yml`).
+- Länge 63 pausiert. Strang 7 (⟨5,2,5⟩) hat Vorrang.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-525-werkzeuge.md`.
+- `erkundung/stand_check.py` ohne Befund. Verbrauch: zwei ChatGPT-Läufe im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

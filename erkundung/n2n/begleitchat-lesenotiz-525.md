@@ -29,3 +29,9 @@ offen.
 1. Unabhängige Gegenlesung durch Fable (über die Claude-App), danach durch ein Nicht-Claude-Modell, zuerst §2.1 und §4.
 2. Literaturwache zu ⟨5,2,5⟩ und zu Arbeiten, die Yang zitieren.
 3. Danach Entscheidung über ein Lean-Paket.
+
+## Nachtrag 15.12.2026, 18:10: Werkzeuge von ⟨4,2,10⟩ übertragen
+
+`chatgpt-525-werkzeuge.md` (ChatGPT, Lesestand `b54f576`): **47 → 19.** Die Bilanz wird zu υ = 12 + l − h = Δ + η₁ + η₂; sie reproduziert Yangs h − l ≤ 12. Neu hinzu kommen Wurzelargumente auf konstanten Scheiben und Hüllen: (FR5), (SV5), (STR5), (ROOT+). Dazu kommen (Z3-525), wonach eine konstante Dreierscheibe l_Z ≥ 5 und ρ_Z ≥ 4 hat, die Punktklassen bei Δ = 0, die Dualklassifikation bei Δ = 1 und der Hüllenschluss (PAIR+)/(DELTA+)/(H6). Damit fällt Δ = 0 in allen T-Profilen. Δ = 1 fällt bei δ ≥ 2 oder l ≤ 6, und alle T3 fallen. Das abstrakte Büschelmodell (Ex) verletzt die Wachstumsschranke (W5): Es bräuchte A′B′ ⊆ B mit dim A′ = 4 und dim B′ = 3, also dim A′B′ ≥ 6 > 5. Die Konduktorkette überträgt sich nur zum Teil. Bei vier Sternen hat die Kompatibilitätsabbildung den Typ U⁴ → L⁶, die Profilaugmentation aber U⁶ → L⁴, deshalb fehlt die Steuerung über h.
+
+Vom Begleitchat neu laufen lassen: Das Zählprogramm in §6 gibt dieselbe Ausgabe, 28 ausgeschlossen und 19 übrig, mit derselben Schlupfverteilung. Die Herleitungen hat der Begleitchat nicht geprüft. Die Gegenlesung ist an Opus beauftragt.
