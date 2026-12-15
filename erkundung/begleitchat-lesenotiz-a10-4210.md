@@ -41,3 +41,9 @@ Gelesen: `erkundung/char2-allgemein/chatgpt-a10-neue-werkzeuge.md`, `erkundung/c
 **Einordnung:** Der erste Ausschluss einer ganzen Profilgruppe bei Länge 6m + 2, also ein echter Schritt zu Yang + 2. Die Kette ist lang und neu; vor jeder Verwendung braucht sie eine Gegenlesung. Bemerkenswert: Der Beweis benutzt die zweite Familie wesentlich (konstante Syzygie aus den bewegten Zeilen), genau die Stelle, an der Fables Barriere für die erste Familie lag.
 
 Aufträge: `erkundung/n2n/auftrag-opus-gegenlesung-4210-gesaettigt.md`, `erkundung/n2n/auftrag-chatgpt-4210-schlupf-eins.md`.
+
+## Nachtrag 15.12.2026 mittags: Gegenlesung gesättigt, Schlupf eins
+
+- **Gesättigte Profile:** Opus liest den Ausschluss mit „trägt“ (`n2n/opus-gegenlesung-4210-gesaettigt.md`, #1229). Sieben Präzisierungen, keine Reparatur. Der Schluss in §2.4 braucht die Liste der 139 Profile nicht. Er gilt für jede Zerlegung mit υ = 0. Opus' Kontrollrechnung (über F₂ erschöpfend, Zerlegung ⟨4,2,4⟩ mit 26) liefert dieselbe Zählung 139 → 3 → 1. Die beiden Prüfskripte nennt der Bericht, sie liegen nicht im Repo.
+- **Schlupf eins** (`n2n/chatgpt-4210-schlupf-eins.md`, ChatGPT, Lesestand `75bf4720…`): η₁ = 1 und η₂ = 1 vollständig ausgeschlossen. Bei Δ = 1 fallen 71 von 73 Profilen über (PZ) und (FR-lokal). Offen bleiben (7, 11, 16, 0, 3) und (7, 12, 17, 0, 3). Vom Begleitchat nachgefahren: der Profilfilter (75 → 13 → 6 → 2, Ausgabe gleich) und die Arithmetik des Falls η₁ = 1. Die neuen Lemmata (FR-V), (CS), (VAR), (FR-lokal) und (BG) sind nicht nachgerechnet. Gegenlesung durch Opus und ChatGPT-Auftrag für die zwei Reste abgelegt.
+- **Stand Länge 62:** von 238 Profilen mit D₀ = 0 sind noch 26 offen (2 mit Schlupf 1, 24 mit Schlupf 2), gezählt unter Annahme beider Ausschlüsse.

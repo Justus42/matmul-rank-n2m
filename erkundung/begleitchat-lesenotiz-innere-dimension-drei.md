@@ -1,0 +1,31 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz des Begleitchats: kleinste Dimension 3 (Fable, Gemini-App)
+
+Bezug: `erkundung/fable-innere-dimension-drei.md` (Fable, #1234, Lesestand `2195f7f`), `erkundung/gemini-app-uebertragbarkeit.md` (Gemini-App, Stand des Repos vom 14.12. mittags). Gelesen am 15.12.2026.
+
+## Fable
+
+- **Ergebnis:** Der Schnitt geht über. An die Stelle des Büschelparameters tritt ein Punkt der Ebene, an die Stelle von Y der Raum U = T ⊗ Y mit dim U = 2m. Sternabbildungen, gemeinsamer Kern, Rückkehr und (AS) gelten wörtlich. Die ganze Bruchstelle ist eine neue Zahl, der Zeilendefekt σ_R. Bei kleinster Dimension 2 ist er festgelegt, bei Dimension 3 nur eingeschränkt.
+- **Schranken:** Ohne Zusatz folgen R(⟨3,3,m⟩) ≥ 6m + 1 (nur Charakteristik 0 oder groß) und R(⟨n,3,m⟩) ≥ (n+3)m + n − 2 für n ≥ 4. Das ist nicht neu.
+- **Neu ist die offene Ungleichung (H):** (n−1)e ≥ h. An 31 Schnitten bekannter Verfahren mit n ≥ 3 ist sie erfüllt, mit Gleichheit genau bei den Verfahren mit den besten Katalogsteigungen. Bei n = 2 ist sie falsch (Pappus). Aus (H) und freier Rückkehr folgte R(⟨3,3,m⟩) ≥ 20m/3, also mehr als Steigung 6.
+- **Empfehlung:** Ein kleiner Strang mit harter Abbruchregel. Erst die Literaturwache, dann eine Opus-Gegenlesung von §8 Punkte 3 bis 6, dann ChatGPT zu (H).
+
+## Literaturwache, vom Begleitchat erledigt
+
+Zenodo 24732045 (Stapleton, 01.12.2026) per Abruf der Eintragsseite (Zusammenfassung über das Abrufwerkzeug, die PDF selbst nicht gelesen): Satz A R_K(⟨3,3,m⟩) ≥ 6m + 1 über jedem Körper; Satz B R_K(⟨n,l,m⟩) ≥ (n+l)m + n − 2 für n ≥ 4, l ≥ 3, n − 1 ≤ (l−1)m; laut Eintrag in Lean. In Zusammenfassung und Metadaten steht weder σ_R noch eine Ungleichung wie (H), auch keine Steigung über 6. Der Strang entfällt also nicht. Fables n = 3-Herleitung deckt nur Charakteristik 0 oder groß. Der Eintrag beansprucht jeden Körper.
+
+## Gemini-App
+
+- Die Einschätzung stimmt in der Richtung mit Fable überein: Normalform und Kernmaschinerie gehen über, die Werkzeuge von ⟨3,2,m⟩ (Rang-Dichotomie, LP, Hasse) brechen.
+- ⟨3,3,m⟩ vor ⟨n,4,m⟩.
+- Gemini kennt Fables σ_R nicht. Gemini nennt die Übertragung von Säule 1 „hoch“. Fable zeigt genauer, dass die Buchführung übergeht, aber nicht der Weg über die Schranke hinaus.
+- Gemini schlägt einen Piloten bei ⟨3,3,4⟩ vor. Dort liegt laut Fable §7 Peng–Wu (Zenodo 24979807) mit ≥ 26 schon über dem, was der Schnitt gibt. Fables erste Frage (H) ist der bessere Prüfstein.
+
+## Nachgerechnet
+
+Nichts an Fables Herleitungen. Fables Rechnungen liegen als Programme bei (`erkundung/innere-dimension-drei-programme/`), nicht nachgefahren.
+
+## Weiter
+
+Opus-Gegenlesung beauftragt (`erkundung/auftrag-opus-gegenlesung-innere-dimension-drei.md`). Der ChatGPT-Auftrag zu (H) folgt erst nach der Gegenlesung. So hat es Fable vorgeschlagen; Abbruchregel siehe Fable §11.

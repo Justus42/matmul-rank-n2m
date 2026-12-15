@@ -7620,3 +7620,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` und Landkarte (Strang 5, „Wo sonst nachsehen“) nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdreiundvierzigster Teil: Schlupf eins bei ⟨4,2,10⟩, kleinste Dimension 3, Lean E3 und E5
+
+- #1229, #1230, #1231, #1232 gemergt. #1233 (Lean E3) wegen eines Konflikts in der Bauliste durch #1235 ersetzt (Dateien zeichengleich, Blöcke E5 und E3 untereinander) und geschlossen.
+- Abgelegt: `erkundung/n2n/chatgpt-4210-schlupf-eins.md` (ChatGPT, Lesestand `75bf4720…`): 73 der 75 Profile mit Schlupf 1 ausgeschlossen, zwei offen; Profilfilter vom Begleitchat nachgefahren. Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md` (auch zur Gegenlesung #1229).
+- Abgelegt: `erkundung/gemini-app-uebertragbarkeit.md` (Gemini-App, unverändert); Lesenotiz `erkundung/begleitchat-lesenotiz-innere-dimension-drei.md` zu Fable (#1234) und Gemini, mit Abruf der Eintragsseite Zenodo 24732045.
+- Werkzeugregister: Abschnitt B aus Fables Tabelle gefüllt, Abschnitt A nachgeführt.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4210-schlupf-eins.md`, `erkundung/n2n/auftrag-chatgpt-4210-rho7.md`, `erkundung/auftrag-opus-gegenlesung-innere-dimension-drei.md`.
+- Übergabe: Werkzeuge nach `erkundung/begleitchat-werkzeuge.md` ausgelagert, Abschnitt „Neuester Stand“ für einen Fensterwechsel neu gefasst.
+- `stand.yml` und Landkarte (Stränge 5, 6, „Wo sonst nachsehen“) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Lauf im Abo, eine Antwort der Gemini-App; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
