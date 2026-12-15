@@ -39,3 +39,9 @@ Vom Begleitchat neu laufen lassen: Das Zählprogramm in §6 gibt dieselbe Ausgab
 ## Nachtrag 15.12.2026, 18:30: Gegenlesung
 
 `opus-gegenlesung-525-werkzeuge.md` (#1286, Opus, Lesestand `66140be`): **trägt** an allen vier Prüfpunkten. Insbesondere stimmen die Sternkerne von Produktnormalform und Hülle auf der generischen Zweierscheibe als Teilraum überein, daraus folgt (DELTA+), und (H6) trägt. Eine Lücke gibt es: ID 75, γ = 1 ist nur bei nichtkonstantem R_z ausgeschlossen. Das ist eine Verzweigungsbedingung, ID 75 bleibt ohnehin im Rest. Opus hat die Restliste aus den 82 Profilen unabhängig neu berechnet und kommt auf dieselben 19. Die 28 Ausschlüsse verteilen sich so: 15 allein über Dualspalt null, 11 zusätzlich über Dualspalt eins, 2 über den V-Filter. Nächste Runde: V (8) und T (11) getrennt an ChatGPT.
+
+## Nachtrag 15.12.2026, 19:30: zweite Runde, 19 → 10
+
+**T** (`chatgpt-525-rest-t.md`, ChatGPT): 7 von 11 fallen, nämlich 06, 07, 35, 48, 49, 50 und 64. Die Werkzeuge sind partielle Quadriken (PQS), die Struktur der Kernlinien (SL5), konstante rechteckige Rückkehr (CR), die gemeinsame Zeile projizierter Sterne (RK1), die stabile Konduktorlinie (SLQ) und daraus der Filter (CF). Offen sind 10, 52 und 63. ID 21 bleibt nur in Charakteristik 2, im inseparablen Sonderfall (INS).
+**V** (`chatgpt-525-rest-v.md`, ChatGPT): 76 und 79 fallen. Der Hebel ist die Kegelschnittbarriere (CONE): Ein konstanter Raum mit allen Originalproduktzeilen hat Dimension ≥ 13. Bei ID 75 fällt der von Opus offengehaltene stabile Zweig. Für die Δ = 0-Zweige bei l = 8 gilt eine scharfe Struktur (STATIC38), aber noch kein Widerspruch. Offen sind 71, 75, 78, 80, 81 und 82.
+**Zusammen:** 10 Profile offen, bei 2 ≠ 0 nur 9. Der Begleitchat hat beide Zählprogramme neu laufen lassen, die Ausgaben sind gleich. Die Herleitungen hat er nicht geprüft. Gegenlesung beider Berichte an Opus.

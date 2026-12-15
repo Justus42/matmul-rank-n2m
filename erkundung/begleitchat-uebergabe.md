@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **568.** Der nächste ist der **569.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **569.** Der nächste ist der **570.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -68,9 +68,8 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Offene Aufträge
 
-- ChatGPT: ⟨5,2,5⟩ V-Profile (8) und T-Profile (11), zwei getrennte Läufe.
-- Claude Code (Opus): Familie ⟨4,2,m⟩ ≥ 6m + 3, Bestandsaufnahme.
-- Antigravity (Neon, hoch): Yangs Lemmata 10 und 11.
+- Claude Code (Opus): Gegenlesung ⟨5,2,5⟩ Restberichte T und V.
+- ChatGPT: Familie ⟨4,2,m⟩ ≥ 6m + 3, einheitliche Fassung.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
@@ -126,3 +125,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 18:10:** ⟨5,2,5⟩ 47 → 19 (ChatGPT), Gegenlesung an Opus. Länge 63: Filter durch Opus bestätigt, Schlupf 0 25 → 15, Strang pausiert. Nächster LOG-Teil: der 567.
 - **15.12., 18:20:** Aufträge Familie ⟨4,2,m⟩ (Opus) und Yangs Lemmata 10/11 (Antigravity). Nächster LOG-Teil: der 568.
 - **15.12., 18:30:** ⟨5,2,5⟩ 47 → 19 gegengelesen (#1286), zwei ChatGPT-Aufträge für V und T. Nächster LOG-Teil: der 569.
+- **15.12., 19:30:** ⟨5,2,5⟩ 19 → 10 (Prosa), Familie ⟨4,2,m⟩ (Opus, Bestandsaufnahme), Yangs Lemmata tragen (Antigravity), ⟨4,4,3⟩ ≥ 32 abgelegt (bekannt nach Peng–Wu). Wunsch von Justus: Rangübersicht und Katalog in der PWA. Nächster LOG-Teil: der 570.

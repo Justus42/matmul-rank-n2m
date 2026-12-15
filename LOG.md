@@ -7841,3 +7841,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge abgelegt: `erkundung/n2n/auftrag-chatgpt-525-rest-v.md` (8 V-Profile), `erkundung/n2n/auftrag-chatgpt-525-rest-t.md` (11 T-Profile).
 - `erkundung/stand_check.py` ohne Befund.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneunundsechzigster Teil: ⟨5,2,5⟩ 19 → 10, Familie ⟨4,2,m⟩, Yangs Lemmata, ⟨4,4,3⟩
+
+- #1287 gemergt. Zurück: #1288 (Antigravity, Yangs Lemmata 10 und 11: tragen) und #1289 (Opus, Familie ⟨4,2,m⟩: übertragbare Tests schließen ab m = 16, gerechnet bis 200).
+- Abgelegt: `erkundung/n2n/chatgpt-525-rest-t.md` und `erkundung/n2n/chatgpt-525-rest-v.md` (zusammen 19 → 10); `erkundung/format-443/chatgpt-moonshot-443.md` und `-443-ii.md` (ChatGPT, von Justus gestartet: R(⟨4,4,3⟩) ≥ 32 über jedem Körper) samt Lesenotiz `erkundung/format-443/begleitchat-lesenotiz-443.md`. Der Wert 32 über jedem Körper ist schon bekannt (Peng–Wu, Theorem th:main, 9.12.2026); ein Neubeweis wäre unabhängig, aber nicht neu.
+- Beide 525-Zählprogramme hat der Begleitchat neu laufen lassen, die Ausgaben sind gleich.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-525-rest-tv.md`, `erkundung/n2n/auftrag-chatgpt-familie-4m-einheitlich.md`.
+- `erkundung/stand_check.py` ohne Befund. Verbrauch: vier ChatGPT-Läufe im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
