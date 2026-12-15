@@ -1,0 +1,31 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz des Begleitchats: Stapleton + 1 für ⟨n,p,m⟩
+
+Gelesen: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (ChatGPT-Moonshot, von Justus gestartet, Lesestand `752652eb…`), vollständig.
+
+**übernommen (ChatGPT, Beweisentwurf):** Für jeden Körper und n ≥ 4, p ≥ 3, m ≥ 4 mit (p − 1)m ≥ n − 1 gilt R(⟨n,p,m⟩) ≥ (n + p)m + n − 1. Das ist eins mehr als Stapletons Satz (Zenodo 24732045). Der Bericht leitet Stapletons Hauptungleichung ade ≥ ah − l neu her, über eine Dualinklusion für alle a = p − 1 inneren Richtungen. Neu sind zwei Bausteine:
+
+- ein geometrisches Restbudget auf einem Segre-Schnitt (7);
+- die Zweikernbarriere (10), übertragen auf beliebige innere Dimension, mit gewichteter Quadrikeninjektivität auch in Charakteristik 2.
+
+Der allgemeine Fall endet nach §6 in Arithmetik. Nur bei (d, a) = (4, 2), (3, 3) braucht er die Zweikernbarriere. Der Fall n = 4, p = 3 läuft über eine Büschel-Normalform wie beim Glied G8 von ⟨4,2,10⟩. Beispiele: ⟨4,3,5⟩ ≥ 38, ⟨5,3,5⟩ ≥ 44, ⟨4,4,5⟩ ≥ 43. Bei ⟨4,4,3⟩ ergibt sich nur 31, Peng–Wu haben 32.
+
+**nachgerechnet (Begleitchat, von Hand):**
+
+- (12) folgt aus (2) und (6) mit l = ρ + q, und C ≥ 0 gilt für d ≥ 3, a ≥ 2.
+- Aus (12) und ρ ≥ d folgt e ≥ d − 1 − 1/a, also Stapletons Satz. Für +1 bleibt genau e = d − 1 auszuschließen.
+- Außer bei (3, 2) ist a(d − 1) − 1 > d gleichwertig mit (a − 1)(d − 1) ≥ 3. Daraus folgen ρ = d und (13).
+- Der q-Koeffizient 1 − (a − 1)(d − 2)/2 ist außer bei (3, 2) höchstens 0. Damit widerspricht der Zweig j ≤ m + d − 1 der Ungleichung (7).
+- Im Zweig j ≥ m + d gilt l ≥ ad, und (13) verlangt C(a − 1) ≤ 1. Das lassen nur (4, 2) und (3, 3) zu. Dort folgen δ = 0 und k = d < 2d − 1, Widerspruch zu (10).
+- n = 4, p = 3: 3ρ + 2δ ≤ 12, k ≤ 5, s ≥ 3. Mit (10) bleibt nur ρ = 3, δ = 1, k = 5.
+- §7.1 und §7.2: t ≤ 2, ⌈q/2⌉ ≤ t ≤ ⌈q/2⌉, und beide Zweige ergeben q ≥ 3. Übrig sind q = 3 und q = 4 mit t = 2.
+- Die Tabelle in §8 stimmt mit (n + p)m + n − 1 überein.
+
+Nicht geprüft habe ich (SN) im mehrdimensionalen Fall, (5), die geometrische Aussage (7) und die Herleitung von (9) und (10). Ebenso wenig die Büschelschlüsse §7.3 und §7.4. Davon hängt der Satz ab.
+
+**Literatur (Begleitchat, nur Suche):** Bläser 2003 gibt R(⟨n,m,n⟩) ≥ 2mn + 2n − m − 2 für m ≥ n ≥ 3 über jedem Körper. (S+1) gibt dort 2nm + n − 1, das ist m − n + 1 mehr. Bläsers Schranke lm + mn + l − m + n − 3 (1999, über algebraisch abgeschlossenen Körpern, also über jedem Körper) gibt bei ⟨n,3,m⟩ mit m ≥ n höchstens (n + 2)m + n, also weniger. Gesehen habe ich nur, wie Wang (arXiv:2603.07280) diese Sätze wiedergibt, nicht die Originale. Landsbergs Schranken habe ich nicht verglichen. Eine Literaturwache ist beauftragt.
+
+**Einordnung:** Ist der Beweis richtig, gibt es eine neue allgemeine Schranke für alle Formate mit kleinster Dimension mindestens 3 und n ≥ 4. Sie hebt keinen bekannten Einzelwert bei 334, 344 oder 444. Ob sie über den besten bekannten Werten für ⟨4,3,5⟩, ⟨5,3,5⟩ usw. liegt, klärt die Literaturwache. Für ⟨n,p,m⟩ wird das ein eigener Strang (Landkarte, Strang 12).
+
+**Nächste Schritte:** Gegenlesung durch Opus (`erkundung/format-npm/auftrag-opus-gegenlesung-stapleton-plus-eins.md`); Literaturwache durch ChatGPT (`erkundung/format-npm/auftrag-chatgpt-literaturwache-stapleton-plus-eins.md`).

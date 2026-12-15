@@ -7866,3 +7866,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-familie-4m.md` (Gegenlesung und Restzählung für m = 11 bis 15).
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine Opus-Sitzung; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiundsiebzigster Teil: Rangkatalog korrigiert, Stapleton + 1
+
+- #1292, #1293 gemergt. Opus hat den Rangkatalog gegen die Quellen gelesen (#1294, eigener PR). Alle 42 Untergrenzen stimmen. Danach in `raenge` eingetragen:
+  - Obergrenzen ⟨5,2,6⟩ ≤ 47, ⟨5,2,7⟩ ≤ 55 (Charakteristik ≠ 3) und ⟨5,2,8⟩ ≤ 63 (Charakteristik ∉ {3, 7});
+  - ⟨4,4,4⟩ ≤ 48 bei 2 ≠ 0 und ≤ 47 in Charakteristik 2;
+  - Obergrenzen mit B-Nummern (B-034, B-035, B-038, B-043) und Lean (A₉);
+  - Quellen und Hinweise (Shitov über Yang, Yang Thm. 1, Peng–Wu stützen sich auf B-034).
+- Die Einträge „Charakteristik 2“ bei ⟨4,2,5⟩, ⟨4,2,9⟩, ⟨4,2,10⟩ und ⟨4,2,13⟩ gelten über jedem Körper und heißen jetzt `-alle`. Neues Feld `deckt` (allgemein, ungerade, char2): für welche Schalterstellung des Dashboards ein Eintrag gilt. Schema erweitert, `stand_check.py` ohne Befund.
+- Abgelegt: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (ChatGPT-Moonshot, von Justus gestartet): R(⟨n,p,m⟩) ≥ (n+p)m + n − 1 für n ≥ 4, p ≥ 3, m ≥ 4, eins über Stapleton. Lesenotiz mit nachgerechneter Arithmetik. Neuer Strang 12 in Landkarte und `stand.yml`, Zeile im Werkzeugregister.
+- Aufträge abgelegt: Opus-Gegenlesung und ChatGPT-Literaturwache zu Stapleton + 1.
+- Dashboard-PR #2 (Ansicht Ränge): `npm run check` ohne Fehler. Anpassung an `deckt` folgt als eigener Auftrag.
+- Verbrauch: ein ChatGPT-Lauf im Abo, eine Opus-Sitzung, eine Dashboard-Sitzung; eine Websuche; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
