@@ -7805,3 +7805,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge abgelegt: `erkundung/n2n/auftrag-chatgpt-4210-laenge63-schlupf0.md`, `erkundung/n2n/auftrag-codex-astra-laenge63-filter.md`.
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: kein Fremdmodell durch den Begleitchat.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierundsechzigster Teil: Filterprüfung Länge 63 an Opus statt Astra
+
+- #1280 gemergt. Auf Wunsch von Justus geht die Prüfung des Filters bei Länge 63 an Opus statt an Astra; Astra bleibt für neue Ansätze. Die Auftragsdatei heißt jetzt `erkundung/n2n/auftrag-opus-laenge63-filter.md`, der Inhalt ist bis auf Adressat und Dateinamen gleich.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

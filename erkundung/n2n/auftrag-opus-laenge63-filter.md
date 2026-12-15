@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Auftrag an Codex (Astra 6.3, medium): Prüfung des Profilfilters bei Länge 63
+# Auftrag an Claude Code (Opus 5.5): Prüfung des Profilfilters bei Länge 63
 
 Repo: github.com/Justus42/matmul-rank-n2m. Lesestand: der erste Commit auf `main`, der diese Datei enthält; nenne ihn. Lies `CLAUDE.md` (Regeln 3, 5, 6, 9, 11, 12).
 
@@ -18,4 +18,4 @@ Rechnen ist erwünscht, ein Block von höchstens 30 Minuten.
 
 ## Form
 
-Schreibe `erkundung/n2n/codex-astra-laenge63-filter.md` selbst ins Repo, auf einem eigenen Branch von `main`, und öffne einen Pull Request an `main` (Titel ohne Urteil). Erste Zeile „Außerhalb der Stufen, ungeprüft, kein Status.“ Je Aufgabe ein Urteil und die erste Abweichung oder Lücke. Programme unter `erkundung/n2n/codex-astra-laenge63-programme/` in denselben Pull Request. Keine anderen Dateien ändern.
+Schreibe `erkundung/n2n/opus-laenge63-filter.md` selbst ins Repo, auf einem eigenen Branch von `main`, und öffne einen Pull Request an `main` (Titel ohne Urteil). Erste Zeile „Außerhalb der Stufen, ungeprüft, kein Status.“ Je Aufgabe ein Urteil und die erste Abweichung oder Lücke. Programme unter `erkundung/n2n/opus-laenge63-programme/` in denselben Pull Request. Keine anderen Dateien ändern.
