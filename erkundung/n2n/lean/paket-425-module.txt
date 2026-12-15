@@ -63,3 +63,13 @@ n2n/lean/paket-425/A425.lean
 n2n/lean/paket-425/C425Koszul.lean
 n2n/lean/paket-425/C425Satz.lean
 n2n/lean/paket-425/C425End.lean
+
+# Paket paket-buendel (Auftrag Bündelsatz Yang + 1, erkundung/n2n/auftrag-opus-lean-buendel-
+# yang-plus-eins.md): weitere Abhängigkeiten aus paket-quadrat und paket-rechteck (unverändert,
+# in der Bauordnung von paket-rechteck-module.txt) und die Lösungsdatei.
+# BundleStatements.lean steht absichtlich nicht hier: Als Aussagen-Datei enthält sie sorry und
+# deklariert denselben Namen wie BundleSolution.lean.
+n2n/lean/paket-quadrat/SquareEnd.lean
+n2n/lean/paket-rechteck/RectEnd.lean
+n2n/lean/paket-rechteck/RectSolution.lean
+n2n/lean/paket-buendel/BundleSolution.lean
