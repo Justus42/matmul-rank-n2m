@@ -97,3 +97,18 @@ Wie in Stufe 16. In Stufe 17 gibt es keinen Orchestrator-Chat. An seine Stelle t
 4. Entscheidung, sobald Ziel A registriert ist: Liegt n = 4 bis dahin für alle m ≥ 4 in Lean vor und ist geprüft, geht Ziel B als Bündel „Yang + 1 für alle m ≥ n ≥ 4“ hinaus. Sonst geht Ziel B allein für n ≥ 5, und n = 4 folgt als eigener Eintrag.
 
 Der kritische Teil für das Bündel ist m = 5: R(⟨4,2,5⟩) ≥ 32 ist Prosa, und Lean braucht dort einen Ersatz für die algebraische Geometrie in Satz B (Landkarte, Strang 6).
+
+## Ergänzung vom 15.12.2026, nachmittags: Ziel B für n ≥ 4, beide Ziele parallel
+
+**Vorschlag, braucht die Zustimmung von Justus.** Seit dem 15.12. liegt Yang + 1 für n = 4 vollständig in Lean in der Erkundung vor (`erkundung/n2n/lean/paket-425/C425End.lean`, `paket-n4/N4Small.lean`, B-034). Zusammengesetzt mit dem Rechteck gibt es zwei Bündelsätze:
+
+- `MatMulRank.yang_plus_one_all` (`erkundung/n2n/lean/paket-buendel/`): 4 ≤ n ≤ m ⟹ (n+2)m + n − 2 ≤ R_K(⟨n,2,m⟩); Aussagen-Abgleich ChatGPT bestanden (`erkundung/n2n/chatgpt-aussagenabgleich-buendel.md`).
+- `yang_plus_one_symmetric` (`erkundung/n2n/lean/paket-buendel-astra/BundleSymmetric.lean`, Codex/Astra): n, m ≥ 4 ⟹ n·m + n + m + max(n,m) ≤ R_K(⟨n,2,m⟩) + 2, ohne Sortierung und ohne abgeschnittene Subtraktion.
+
+Änderungen am Entwurf:
+
+1. **Ziel B** wird „Yangs Satz 2 plus eins in seinem ganzen Bereich“: Aussagen-Datei `ChallengeYangPlusOne.lean` mit dem symmetrischen Satz und, zeichengleich aus `BundleStatements.lean`, `yang_plus_one_all`. Die vier Rechteck-Satzköpfe entfallen als eigene Ziele. Der transitive Abschluss wird wie bisher vom Programm bestimmt; er umfasst nun zusätzlich die Pakete n4 und 425 (Vorabschätzung: deutlich mehr als 11 Dateien, Zeilen- und `module`-Prüfung neu rechnen).
+2. **Optional B′:** R_K(⟨4,2,5⟩) = 32 für jeden Körper mit 2 ≠ 0, sobald die Obergrenze in Lean liegt (`erkundung/n2n/auftrag-opus-lean-425-obergrenze.md`). In Charakteristik 2 bleibt 32 oder 33 offen.
+3. **Beide Ziele parallel vorbereiten** bis zur Einreichungsreife (Portierung, Aussagen-Datei, Comparator, Proben über `ZMod 2`, `ZMod 3`, `ZMod 5`, Literaturwache). Die Reihenfolge der Einreichungen entscheidet Justus, sobald B-043 registriert ist. Vorschlag des Begleitchats: B vor A (größere Tragweite, Wettlauf mit Yang, Shitov und Stapleton); A ist länger vorbereitet.
+4. **Zweiter Aussagen-Abgleich** für B durch ein Modell außerhalb von Claude und ChatGPT (Antigravity, `erkundung/n2n/auftrag-antigravity-abgleich-buendel.md`), vor der Einreichung.
+5. Formulierung nach außen für B: „Yangs Satz 2 plus eins für alle m ≥ n ≥ 4, über jedem Körper“.
