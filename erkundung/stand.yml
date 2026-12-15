@@ -17,7 +17,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-15T08:40+01:00"
+stand: "2026-12-15T08:50+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -103,7 +103,8 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: gegengelesen, gelesen_von: [Fable], datei: "erkundung/n2n/chatgpt-moonshot-n4-alle-m.md" }
 
 auftraege:
-  - { id: neon-vierte-gleichung, an: Antigravity, modell: "Gemini 4 Neon, hoch", gegenstand: "Gegenlesung Grad 2, vierte Gleichung §4 und §5", datei: "erkundung/n2n/auftrag-antigravity-gegenlesung-vierte-gleichung.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: codex-astra-grad-zwei, an: Codex, modell: "Astra 6.3, medium", gegenstand: "Grad 2 entscheiden: Rechnung und Beweis", datei: "erkundung/n2n/auftrag-codex-astra-grad-zwei.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: yaml-variante-b, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Berichtigte Palomar-YAML für B-043 als Entwurf (nur bei Bedarf mergen)", datei: "erkundung/stufe16/auftrag-claudecode-yaml-variante-b.md", status: abgelegt, seit: "2026-12-15" }
 
 palomar:
   hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."
@@ -113,7 +114,7 @@ palomar:
     - { b: [B-036],        id: "PALOMAR-2026-11-30-000043", status: registriert }
     - { b: [B-038],        id: "PALOMAR-2026-12-03-000032", status: registriert }
     - { b: [B-040, B-042], id: "PALOMAR-2026-12-10-000009", status: registriert }
-    - { b: [B-043],        id: null, status: beantragt, seit: "2026-12-13", hinweis: "ID steht aus" }
+    - { b: [B-043],        id: null, status: beantragt, seit: "2026-12-13", hinweis: "ID steht aus; Nachfrage bei Palomar geplant, falls bis zum Abend des 15.12. nichts kommt" }
     - { b: [B-037, B-039, B-041], id: null, status: nicht_eingereicht }
 
 stufen:

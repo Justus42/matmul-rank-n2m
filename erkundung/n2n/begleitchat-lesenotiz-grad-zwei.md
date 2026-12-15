@@ -81,3 +81,13 @@ Gelesen: `erkundung/n2n/chatgpt-grad-zwei-vierte-gleichung.md` vollständig (Les
 **offen (nicht nachgerechnet):** §4 (Hasse-Entwicklung, (H4), (Sy4)) und der Übergang J(z) → J(w) in §5.
 
 **Einordnung:** Zwei Runden haben jetzt nur notwendige Bedingungen gebracht, jede scharf, aber keine schließt den Restfall. ChatGPT benennt selbst, was fehlt: ein Argument, das die Bedingungen über Produkte mit A (statt mit C) zu einem Widerspruch zwischen den beiden Zusatzrichtungen verdichtet. Vor einer dritten Runde: Gegenlesung von §4 und §5 (Auftrag `erkundung/n2n/auftrag-antigravity-gegenlesung-vierte-gleichung.md`).
+
+## Nachtrag 15.12.2026: Gegenlesung der vierten Gleichung (Gemini 4 Neon)
+
+Gelesen: `erkundung/n2n/antigravity-gegenlesung-vierte-gleichung.md` (PR #1202, Lesestand `c294ac58…`; erstmals von Antigravity selbst abgelegt).
+
+**übernommen (Neon):** §4 trägt: (H4) folgt aus der Hasse-Entwicklung von T(z + t) über F[[t]], ohne Division durch ganze Zahlen, bei beliebig bewegtem J(z); (Sy4) folgt durch Aufsummieren über eine Produktsyzygie. §5 trägt: (Shift) für jedes λ; (Span2) für transzendentes λ über det(A₀ + λI) mit Leitkoeffizient 1; der Wechsel zu J(w) über den Körperisomorphismus z ↦ w, der die konstanten Koeffizienten festhält, gibt dim(C^(λ) ⊙ Δ^(λ)) = 20 und damit die Schnittdimension 18.
+
+**hergeleitet (Begleitchat):** Die Lesung rechnet die Schritte nach, statt sie nur zu bestätigen. Damit sind (V), Normierung, Satz 2, (Q4), (S4), (Sy4) und (Z2) von einem Modell außerhalb von ChatGPT und Claude gelesen. §2 und §3 der vierten Gleichung (Ableitungsformel, (E4), (RE4)) hat der Begleitchat nachvollzogen; Lemma 1 und (Vel) bleiben ungelesen.
+
+**Einordnung:** Die notwendigen Bedingungen stehen jetzt auf gelesenem Grund. Der Restfall bleibt offen. Nächster Schritt nach Absprache mit Justus: Codex mit Astra 6.3 (`erkundung/n2n/auftrag-codex-astra-grad-zwei.md`), Rechnung und Beweis, statt einer dritten Prosa-Runde.
