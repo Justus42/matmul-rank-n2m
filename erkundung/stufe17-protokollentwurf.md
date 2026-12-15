@@ -86,3 +86,14 @@ Wie in Stufe 16. In Stufe 17 gibt es keinen Orchestrator-Chat. An seine Stelle t
 ## Offen
 
 **offen** — Satzname für A und ob die Verfahrensfassung dazugehört; ob `ChallengeRect.lean` zeichengleich aus `RectStatements.lean` übernommen wird; das schlanke Red-Team; die Nummern B-044 ff. und ob A oder B zuerst eingereicht wird; die Versionsnummer des Protokolls.
+
+## Ergänzung vom 15.12.2026: Reihenfolge der Einträge und n = 4
+
+**Vorschlag, braucht die Zustimmung von Justus.** Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Reihenfolge damit:
+
+1. B-043 (wartet auf die ID).
+2. Ziel A, R(⟨3,2,9⟩) = 45. Wartet auf nichts.
+3. Ziel B wird in Stufe 17 geprüft, aber noch nicht eingereicht. Parallel läuft ein Lean-Strang für ⟨4,2,m⟩ in der Erkundung (`erkundung/n2n/auftrag-opus-lean-n4.md`).
+4. Entscheidung, sobald Ziel A registriert ist: Liegt n = 4 bis dahin für alle m ≥ 4 in Lean vor und ist geprüft, geht Ziel B als Bündel „Yang + 1 für alle m ≥ n ≥ 4“ hinaus. Sonst geht Ziel B allein für n ≥ 5, und n = 4 folgt als eigener Eintrag.
+
+Der kritische Teil für das Bündel ist m = 5: R(⟨4,2,5⟩) ≥ 32 ist Prosa, und Lean braucht dort einen Ersatz für die algebraische Geometrie in Satz B (Landkarte, Strang 6).

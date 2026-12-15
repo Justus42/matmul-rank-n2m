@@ -7446,3 +7446,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Hinweis: Für Yang + 1 bei allen m ≥ n ≥ 4 ist m = 5 das schwächste Glied (Prosa, Gegenlesung der Gesamtfassung durch ein Nicht-ChatGPT-Modell weiter offen).
 - Verbrauch: keine Claude-Code-Sitzung des Begleitchats, keine Bridge-Anfrage; eine Anfrage in der Gemini-App durch Justus.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfundzwanzigster Teil: Gegenlesung n = 4 ab m = 10, Fable-Grundfragen, ChatGPT zu n = 6, vier Aufträge
+
+- #1187 gemergt: Gegenlesung von `n2n/chatgpt-moonshot-n4-alle-m.md` durch Fable, ohne Reparatur; alles für n = 4 hängt an (I1), (P5) ohne Spielraum; nicht unabhängig (dieselbe Sitzung wie die Gesamtlesung).
+- Fable-Grundfragen liegen als PR #1188 vor (noch nicht gemergt). Frage B (Hesse) dort nicht bearbeitet.
+- Abgelegt: `erkundung/n2n/chatgpt-n6-steigung-ueber-jedem-koerper.md` (ChatGPT, Lesestand `0a97d5cd…`; kein universelles ε, neue Identitäten aus der zweiten Familie, Modell verletzt die gemischten Gleichungen für x₁ bis x₅) und `erkundung/begleitchat-lesenotiz-grundfragen.md` (Lesenotiz zu allen drei; Stichproben aus dem n = 6-Bericht nachgerechnet).
+- Aufträge abgelegt, noch nicht vergeben: `erkundung/n2n/auftrag-chatgpt-zweite-familie.md`, `erkundung/n2n/auftrag-opus-polynommodell-abgleich.md`, `erkundung/auftrag-claudecode-hesse-superatom.md`, `erkundung/n2n/auftrag-opus-lean-n4.md`.
+- Entwurf Stufe 17 ergänzt (Reihenfolge der Einträge, Bündel mit n = 4 als Option; Vorschlag an Justus). Hinweis von Justus: Auf n = 4 wird nicht wochenlang gewartet, etwas Zeit ist aber eingeplant. Palomar weiter ohne Reaktion.
+- Verbrauch: ein ChatGPT-Lauf im Abo, Fable in Claude Code für die Gegenlesung und die Grundfragen; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
