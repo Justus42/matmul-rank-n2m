@@ -17,6 +17,9 @@ Die Punkte 1 und 2 (§2.1, §2.2) nur, soweit 3 bis 6 an ihnen hängen. Nicht Ge
 
 ## Eingänge
 
+Lies auch `erkundung/literatur/begleitchat-pruefung-stapleton-24732045.md` (Zenodo 24732045, Stapleton). Dort läuft Lemma 12 für n = 3 über Lemma 8 und ist charakteristikfrei. Prüfe, ob Fables Einschränkung auf Charakteristik 0 oder groß in §2.5 damit entfällt.
+
+
 Bei k = 2 soll alles mit den gegengelesenen Aussagen übereinstimmen: (N) und die Koszul-Budgets aus `erkundung/n2n/chatgpt-moonshot-4210.md` §§2 bis 3 nach `erkundung/n2n/opus-gegenlesung-ds.md`. Prüfe diesen Grenzfall ausdrücklich. Die Programme unter `erkundung/innere-dimension-drei-programme/` darfst du benutzen, sie sind aber kein Beleg.
 
 ## Form
