@@ -31,3 +31,13 @@ Gelesen: `erkundung/char2-allgemein/chatgpt-a10-neue-werkzeuge.md`, `erkundung/c
 - `erkundung/n2n/auftrag-opus-gegenlesung-ds.md` (Gegenlesung von (KW), (DS), (ZS) durch Opus).
 - `erkundung/char2-allgemein/auftrag-opus-gegenlesung-a10-defekttraeger.md` (Gegenlesung durch Opus).
 - `erkundung/n2n/auftrag-chatgpt-4210-gesaettigt.md` (die 139 gesättigten Profile und die vierte Gleichung).
+
+## Nachtrag 15.12.2026, 12:15 Uhr: die 139 gesättigten Profile (ChatGPT)
+
+**übernommen (ChatGPT, `erkundung/n2n/chatgpt-4210-gesaettigt.md`, Lesestand `49c7ea5e…`):** Bei ⟨4,2,10⟩ gibt es über keinem Körper eine Zerlegung der Länge 62 mit Yang-Schlupf υ = 0; alle 139 gesättigten Profile fallen. Ansatz 1: Sättigung gibt D^∨ = H^∨ = A H^∨, daraus ist die Produktsyzygie konstant und wird von den Ausgabefaktoren der bewegten Zeilen aufgespannt (KON); Wurzelauswertung (ROOT), freie Rückkehr (FR, s ≤ 2), Sternkernvariation (SV) und die strikte Dimensionsschranke 30 − l < 3(ρ − δ) (STR) lassen nur (8, 12, 18, 0, 2). Ansatz 2: Für dieses Profil ist die gemeinsame quadratische Auswertung auf Sym² X ⊗ D injektiv (Q20, auch in Charakteristik 2), und ein vektorwertiges Polynomlemma (PL) widerspricht h = 18 in beiden Fällen a = 0, 1. Kein R ≥ 63: 99 Profile mit υ = 1 (75) und υ = 2 (24) bleiben offen.
+
+**Nachgerechnet:** die Sättigung (dim A𝒦 ≤ 52 − l gegen dim D^∨ ≥ 10 + l); (KON) in beide Richtungen (an statischen Zeilen ist c_x = (u̇/u) q_x, also C_z ζ dort null; an bewegten Zeilen verschwinden alle Zeilen von MŴ, also M(O_t) = 0); dim 𝓛 = 30 − l; die Arithmetik in §2.4 (δ ≤ 1, δ = 1 unmöglich, dann (8, 12, 18, 0, 2)); den Zählcode (139 → 3 → 1). Nicht nachgerechnet: (ROOT), (SV), die Gleichheitsklassifikation in (STR), (Q20) in Charakteristik 2, §§3.2–3.5.
+
+**Einordnung:** Der erste Ausschluss einer ganzen Profilgruppe bei Länge 6m + 2, also ein echter Schritt zu Yang + 2. Die Kette ist lang und neu; vor jeder Verwendung braucht sie eine Gegenlesung. Bemerkenswert: Der Beweis benutzt die zweite Familie wesentlich (konstante Syzygie aus den bewegten Zeilen), genau die Stelle, an der Fables Barriere für die erste Familie lag.
+
+Aufträge: `erkundung/n2n/auftrag-opus-gegenlesung-4210-gesaettigt.md`, `erkundung/n2n/auftrag-chatgpt-4210-schlupf-eins.md`.
