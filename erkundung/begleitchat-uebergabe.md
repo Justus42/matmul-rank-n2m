@@ -129,3 +129,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 18:30:** ⟨5,2,5⟩ 47 → 19 gegengelesen (#1286), zwei ChatGPT-Aufträge für V und T. Nächster LOG-Teil: der 569.
 - **15.12., 19:30:** ⟨5,2,5⟩ 19 → 10 (Prosa), Familie ⟨4,2,m⟩ (Opus, Bestandsaufnahme), Yangs Lemmata tragen (Antigravity), ⟨4,4,3⟩ ≥ 32 abgelegt (bekannt nach Peng–Wu). Wunsch von Justus: Rangübersicht und Katalog in der PWA. Nächster LOG-Teil: der 570.
 - **15.12., 19:50:** Abschnitt `raenge` in `stand.yml` (Entwurf, 42 Einträge, Schema und Prüfer erweitert). Bei jeder Ablage mitpflegen, sobald sich eine Schranke ändert. Nächster LOG-Teil: der 571.
+- **15.12., 20 Uhr:** #1291 gemergt; #1292 (Opus: ⟨5,2,5⟩ 47 → 10 trägt) offen. Familie ⟨4,2,m⟩: R ≥ 6m + 3 ab m = 16 (ChatGPT, Prosa), Gegenlesung an Opus. Nächster LOG-Teil: der 572.

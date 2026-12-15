@@ -45,3 +45,8 @@ Vom Begleitchat neu laufen lassen: Das Zählprogramm in §6 gibt dieselbe Ausgab
 **T** (`chatgpt-525-rest-t.md`, ChatGPT): 7 von 11 fallen, nämlich 06, 07, 35, 48, 49, 50 und 64. Die Werkzeuge sind partielle Quadriken (PQS), die Struktur der Kernlinien (SL5), konstante rechteckige Rückkehr (CR), die gemeinsame Zeile projizierter Sterne (RK1), die stabile Konduktorlinie (SLQ) und daraus der Filter (CF). Offen sind 10, 52 und 63. ID 21 bleibt nur in Charakteristik 2, im inseparablen Sonderfall (INS).
 **V** (`chatgpt-525-rest-v.md`, ChatGPT): 76 und 79 fallen. Der Hebel ist die Kegelschnittbarriere (CONE): Ein konstanter Raum mit allen Originalproduktzeilen hat Dimension ≥ 13. Bei ID 75 fällt der von Opus offengehaltene stabile Zweig. Für die Δ = 0-Zweige bei l = 8 gilt eine scharfe Struktur (STATIC38), aber noch kein Widerspruch. Offen sind 71, 75, 78, 80, 81 und 82.
 **Zusammen:** 10 Profile offen, bei 2 ≠ 0 nur 9. Der Begleitchat hat beide Zählprogramme neu laufen lassen, die Ausgaben sind gleich. Die Herleitungen hat er nicht geprüft. Gegenlesung beider Berichte an Opus.
+
+## Nachtrag 15.12.2026, 20 Uhr: Gegenlesung der zweiten Runde
+
+**Opus** (`opus-gegenlesung-525-rest-tv.md`, #1292): Beide Berichte tragen. Bei keinem Prüfpunkt aus §5 fand Opus eine Lücke, nötig waren nur Präzisierungen. Bericht V schließt genau die Lücke L1 aus der ersten Gegenlesung. Beide Zählprogramme liefen unverändert, ein drittes, unabhängig geschriebenes Programm ergibt dieselbe Restliste. Bei 2 ≠ 0 bleiben 9 Profile (10, 52, 63, 71, 75, 78, 80, 81, 82), in Charakteristik 2 kommt ID 21 hinzu. Nach Zuständen (ID, Δ, γ, η₁, η₂) sind es 24 bzw. 27.
+**Stand:** 47 → 10 ist damit gegengelesen. R ≥ 39 bleibt offen.
