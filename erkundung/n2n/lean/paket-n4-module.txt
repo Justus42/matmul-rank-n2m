@@ -21,3 +21,8 @@ n2n/lean/paket-rechteck/RectGeneric.lean
 # Mehrkernschranke (P_s) und (K5)
 n2n/lean/paket-n4/N4Quadric.lean
 n2n/lean/paket-n4/N4Barrier.lean
+
+# Etappe 2: Sternabbildungen F_x, Basiswahl mit festem x₀ und Invarianz von l, h, D, ρ
+n2n/lean/paket-n4/N4Basis.lean
+# Etappe 2: Quotient U = Y/D, (S_t), (S), (Zahl)
+n2n/lean/paket-n4/N4Quotient.lean
