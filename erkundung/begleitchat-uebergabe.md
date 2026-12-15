@@ -57,7 +57,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (15.12.2026, morgens) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **526.** Der nächste ist der **527.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **527.** Der nächste ist der **528.**
 
 ### Entscheidungen und Hinweise von Justus
 
@@ -73,9 +73,8 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Laufend oder vergeben (Stand 15.12., morgens)
 
-- ChatGPT: `erkundung/n2n/auftrag-chatgpt-grad-zwei.md` (noch nicht vergeben).
-- Opus (Claude Code): `erkundung/n2n/auftrag-opus-polynommodell-abgleich.md`, `erkundung/n2n/auftrag-opus-lean-n4.md`.
-- Opus oder Fable (Claude Code): `erkundung/auftrag-claudecode-hesse-superatom.md`.
+- Alle vier Aufträge vom 15.12. sind zurück und abgelegt (527. Teil). Grad 2: weder Fund noch Ausschluss, notwendige Bedingungen (Q4) ff.; Lean n = 4 Etappe 1 grün; Hesse ohne Fund.
+- Nichts vergeben. Lean n = 4 Etappe 2 ff. nach Plan in `n2n/lean/paket-n4/bericht-etappe-1.md` §1.4 wäre der nächste Opus-Auftrag.
 
 ### Nächste Schritte (Vorschlag Begleitchat)
 
@@ -87,4 +86,6 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ## Nachträge
 
+
 - **15.12., morgens:** #1188, #1189 gemergt. Zweite Familie bei Grad 1 (ChatGPT) abgelegt und nachgerechnet; Auftrag Grad 2 abgelegt; Übergabe für einen neuen Begleitchat neu gefasst (alte Fassung unter `archiv-uebergabe/`). Nächster LOG-Teil: der 527.
+- **15.12., vormittags:** #1191 bis #1193 gemergt. Grad 2 (ChatGPT) abgelegt mit Lesenotiz; Landkarte (1.4, 5) nachgeführt. Vorschlag: Gegenlesung Grad 2 (Schwerpunkt (V)) durch ein Nicht-ChatGPT-Modell; unabhängige Lesung von (I1) bleibt offen. Nächster LOG-Teil: der 528.

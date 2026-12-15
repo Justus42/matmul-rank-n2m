@@ -1,0 +1,47 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz des Begleitchats: Polynommodell bei Grad 2 (ChatGPT) und Abgleich (Opus), 15.12.2026
+
+Gelesen: `erkundung/n2n/chatgpt-grad-zwei.md` vollständig (Lesestand `1c22d317…`, Merge von #1190, existiert auf `main`). Zum Abgleich: die Zusammenfassung von `erkundung/n2n/opus-polynommodell-abgleich.md` (PR #1191).
+
+## Was ChatGPT liefert
+
+**übernommen (ChatGPT):** Keine Zerlegung von ⟨4,2,10⟩ mit 62 Produkten gefunden. Zwei Ansätze, dann Abbruch nach der Regel.
+
+- Ansatz 1 (Lemma 1): Mit konstanter Identifikation J₀ von Sym² X mit Y ist das Modell nicht ergänzbar, in jeder Charakteristik. Eine bewegte linke Zeile gibt rechts drei unabhängige Funktionen μ, μz, μz², eine lineare Pencil hat nur zwei; ohne bewegte linke Zeilen faktorisiert die gemischte Familie und hat nach W höchstens Rang 20 statt 40.
+- Ansatz 2 (beliebiges bewegtes J(z)): notwendige Bedingungen, kein Widerspruch.
+  - Satz 2: Die gemischte Summe E(f) = d_f + c₀ b_f liegt im Ausgabekern 𝒦, und Θ(Σ xᵢ ⊗ fᵢ) = Σ qᵢ E(fᵢ) erfüllt 𝒲Θ = −id auf dem Syzygienraum L = ker(X ⊗ 𝒫₂ → 𝒫₃), dim L = 20.
+  - (Q4): 20 ≤ dim 𝒲(P₄) + 3k ≤ 15 + 3k erzwingt k = 2, also 𝒦 = P + E(Y). Daraus (Q4+): 34 ≤ dim P₄ ≤ 35, 14 ≤ dim 𝒲(P₄) ≤ 15, höchstens eine Quartikrelation auf der Punktliste, 𝒦 ⊄ P₄.
+  - Beispiel: abgeschnittenes 4×4×4-Gitter mit 62 Punkten, unisolvent bis Grad 3, aber drei Quartiken verschwinden; fällt an (Q4+).
+  - (Vel): mindestens 20 projektiv bewegte Punktklassen, auch relativ zu jeder gemeinsamen projektiven Bewegung.
+  - (Exact62): Für einen konkreten Pencil-Kandidaten ist die Ergänzbarkeit genau rk N = 22 und rk [N | G] = 62; W ist dann eindeutig. Ein exakter linearer Filter, kein ausgeführter Fund.
+- Offen nach ChatGPT: Der Fall dim P₄ = 35 mit zwei passenden Zusatzrichtungen ist nicht ausgeschlossen; das bewegte J(z) bleibt das Hindernis.
+
+## Nachgerechnet
+
+**hergeleitet (Begleitchat, im Kopf):**
+
+- Lemma 1 trägt. Der Schritt „drei Funktionen μ, μz, μz² im Spann von {1, z}“ ist sauber; ohne bewegte linke Zeile liegt der gemischte Raum in c ⊙ ev(𝒫₃), Dimension höchstens 20.
+- Satz 2 trägt: Aus (N4) mit q₀ = 1 folgt E(f) ∈ 𝒦; für ein Element von L verschwindet Σ qᵢ b_{fᵢ} punktweise, also bleibt nur −Σ xᵢ ⊗ fᵢ. Die Elemente qᵢ E(fᵢ) liegen in A ⊙ 𝒦.
+- (Q4) und (Q4+) folgen daraus durch Zählen: A ⊙ P = ev(𝒫₄), dim 𝒫₄/𝒫₃ = 15, dim ker W = 62 − 40 = 22.
+- (Exact62): rk N ≤ 22 folgt schon aus WN = 0. Neu ist nur, dass Gleichheit gelten muss (weil im N ganz 𝒦 enthält).
+
+**gerechnet (Begleitchat, exakt über ℚ, sympy):** Gitter {0,…,3}³ ohne (3,3,3) und (3,3,2): 62 Punkte, Rang der Auswertung von 𝒫₃ gleich 20, von 𝒫₄ gleich 32 (< 34). Multiplikation 𝒫₁ ⊗ 𝒫₂ → 𝒫₃ hat Rang 20, also dim L = 20. Beides wie im Text.
+
+**offen (nicht nachgerechnet):**
+
+- Die Äquivalenz (V) in §1 (Modellbedingung ⇔ quadratische Veronese-Auswertung über ein gemeinsames J(z)) ist als „hergeleitet“ markiert, aber nicht bewiesen. Ansatz 2 hängt an der Normierung, die (V) liefert. Erster Punkt für eine Gegenlesung.
+- §3.4 (Vel) und die Formel cᵢ = ∂_z qᵢ + c₀ qᵢ bei bewegtem J(z): nicht Zeile für Zeile gelesen.
+- §5: Dass im N nach Normierung ganz 𝒦 enthält, stützt sich auf §3.2 und eine Körpererweiterung; plausibel, nicht geprüft.
+
+## Einordnung
+
+- Opus (#1191) zeigt, dass das Modell keinen Eingang der vier n2n-Texte verletzt. Die fehlende Bedingung muss deshalb aus den Eingängen kommen, die das Modell nicht hat: W mit der Brent-Identität, die Ableitungsgleichungen (8) und (R), die starke Normalisierung und die z-Gestalt. ChatGPTs (Q4) ist genau eine solche Bedingung: Sie lebt von W und den Ableitungsdaten über die gemischte Summe E(f). Die beiden Berichte zeigen unabhängig auf dieselbe Stelle.
+- Damit ist Grad 2 weder gefunden noch ausgeschlossen. Was neu ist: Die fehlende Bedingung hat jetzt eine erste konkrete Gestalt (Quartikbudget und Mischrang), und ein Teil der Punktlisten fällt.
+- (Exact62) ist ein guter Filter für jeden späteren Kandidaten: exakte lineare Algebra, kein Suchen nach W.
+- Keine Folgerung für Rangschranken. Kein Fund, also keine Prüfung und kein Abgleich mit Lille und Katalog nötig.
+
+## Vorschlag
+
+1. Gegenlesung durch ein Nicht-ChatGPT-Modell, Schwerpunkt (V) in §1 und die Normierung in §3.1, dann Satz 2 und (Q4).
+2. Danach, falls (V) trägt: kleiner Auftrag, der den offenen Fall dim P₄ = 35 angreift (Punktliste mit genau einer Quartikrelation) und (Exact62) an einem strukturierten Kandidaten ausführt. Rechnung an Claude Code, Beweis getrennt.

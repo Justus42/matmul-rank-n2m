@@ -7465,3 +7465,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Übergabe des Begleitchats neu gefasst für einen Fensterwechsel; die bisherige Fassung unverändert unter `erkundung/archiv-uebergabe/begleitchat-uebergabe-bis-2026-12-15.md`.
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine kurze numerische Prüfung des Begleitchats; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebenundzwanzigster Teil: Grad 2, Polynommodell-Abgleich, Lean n = 4 Etappe 1, Hesse-Superatom
+
+- #1191, #1192 und #1193 gemergt.
+- #1191 (Opus, `erkundung/n2n/opus-polynommodell-abgleich.md`, Programm `grundfragen-programme/rm_abgleich.py`): Das Polynommodell verletzt keinen Eingang der vier n2n-Texte (n = 4 mit D = 1 bis 4, n = 5 mit D = 1 und 2). Fables Ausnahme in (B8) ist zu eng: Fünf Eingänge (Lage der α_t über F_q, W mit Brent-Identität, (8) und (R), starke Normalisierung, z-Gestalt) sind am Modell nicht prüfbar; die fehlende Bedingung muss aus ihnen kommen. Für ⟨5,2,5⟩ sagt das Modell nichts (erst ab Länge 40).
+- #1192 (Opus, `erkundung/n2n/lean/paket-n4/`): Etappe 1 der Lean-Fassung für n = 4, Quadrikenschluss (QS), (I1), (P7), (P_s) und (K5), ohne `sorry`, nur Standardaxiome; Actions grün für paket-n4, paket-quadrat und paket-rechteck. Gerechnet am generischen Punkt statt über K(z), wie bei Quadrat und Rechteck. Plan für weitere Etappen im Bericht.
+- #1193 (Claude Code, `erkundung/steigung-fuenf/claudecode-hesse-superatom.md`, `versuche/V-H1-hesse-superatom-suche.md`): kein Baustein unter 54/11 auf Hesse. Im Koordinatenbild schließt Satz W aus; die Zufallssuche findet die bekannten Kerne nicht wieder, ihr Nichtfund zählt nicht. Lokal neu: der Vierfachstern (offen).
+- Abgelegt: `erkundung/n2n/chatgpt-grad-zwei.md` (ChatGPT, Lesestand `1c22d317…`): Grad 2 weder gefunden noch ausgeschlossen. Mit konstanter Identifikation unmöglich; bei bewegter notwendige Bedingungen (Q4), (Q4+), (Vel), (Exact62) an Quartikbudget und Mischrang. Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-grad-zwei.md`; Gitterbeispiel und dim L exakt nachgerechnet, Äquivalenz (V) in §1 ohne Beweis.
+- Landkarte (Stränge 1.4 und 5) und Übergabe nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo, zwei Opus-Sitzungen und eine Claude-Code-Sitzung; eine kurze exakte Rechnung des Begleitchats; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
