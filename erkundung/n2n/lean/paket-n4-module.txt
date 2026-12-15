@@ -32,3 +32,8 @@ n2n/lean/paket-n4/N4Coupling.lean
 # Büschelschranke (BS), δ ≤ 2 und Ausschluss von δ = 2 (D1)
 n2n/lean/paket-n4/N4Pencil.lean
 n2n/lean/paket-n4/N4Defect.lean
+
+# Etappe 4: Zweig m ≥ 10: Lemma 1 ((SSk), (SSj)), (Line), (Sat), (Inv), Ausschluss von
+# δ = 0 (Richtungsvariation) und δ = 1, Endsatz R(⟨4,2,m⟩) ≥ 6m + 2 für m ≥ 10
+n2n/lean/paket-n4/N4Relation.lean
+n2n/lean/paket-n4/N4Large.lean
