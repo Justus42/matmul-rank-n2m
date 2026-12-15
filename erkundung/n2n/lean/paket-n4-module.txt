@@ -37,3 +37,9 @@ n2n/lean/paket-n4/N4Defect.lean
 # δ = 0 (Richtungsvariation) und δ = 1, Endsatz R(⟨4,2,m⟩) ≥ 6m + 2 für m ≥ 10
 n2n/lean/paket-n4/N4Relation.lean
 n2n/lean/paket-n4/N4Large.lean
+
+# Etappe 5: (HK), (Qmin), (Qshort), Kopplungsschranke (SS/SS6), disjunkte Bilder, (Tline),
+# (Inv) mit Basiswechsel, (SI), Bilanz und Endsatz für m = 6 bis 9
+n2n/lean/paket-n4/N4Short.lean
+n2n/lean/paket-n4/N4Branch.lean
+n2n/lean/paket-n4/N4Small.lean
