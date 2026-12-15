@@ -7898,3 +7898,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Dashboard-PR #3 (Auswahl nach `deckt`): `npm run check` ohne Fehler.
 - Verbrauch: zwei ChatGPT-Läufe im Abo, eine Opus-Sitzung, eine Dashboard-Sitzung; ein Rechenlauf unter einer Minute; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfundsiebzigster Teil: Auftrag Antigravity zu Stapleton + 1
+
+- #1298, #1299 gemergt. Auf Wunsch von Justus Auftrag abgelegt: `erkundung/format-npm/auftrag-antigravity-stapleton-plus-eins.md`, unabhängige Lesung in einem Lauf (Teile A–D), ohne Kenntnis der Opus-Lesung. Landkarte Strang 12 und `erkundung/stand.yml` nachgeführt.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
