@@ -26,7 +26,7 @@ Neue Dateien in `erkundung/n2n/lean/paket-425-obergrenze/`:
 | `Upper425Solution.lean` | Modul `YangBounds.Upper425Solution`: die beiden Zielsätze über `MatMulRank.tensorRank` |
 | `scheme-2x4x5-r32.json` | das Verfahren als Daten, ⟨2,4,5⟩, exakte rationale Koeffizienten, mit Quelle und Lizenz (§3) |
 | `generate.py` | Generator: Auslesen der Quelle, exakte Prüfung, Vergleich mit der Lille-Datei, Erzeugung der Lean-Tabellen |
-| `check.out` | Ausgabe von `generate.py check` |
+| `check.txt` | Ausgabe von `generate.py check` |
 | `bericht.md` | dieser Bericht |
 
 Angehängt habe ich nur an `erkundung/n2n/lean/paket-425-module.txt`, und zwar zwei Zeilen mit Kommentar: `Upper4x2x5.lean` und `Upper425Solution.lean`, in dieser Reihenfolge. Sonst habe ich keine Datei geändert, auch keinen Workflow.
@@ -57,7 +57,7 @@ Ich baue keine neue Brücke.
 - Datei `mathematical_results.ipynb` (SHA-256 `2cce2543e48c89aa3e91614272a698a0147dd2548ea11cf92f1292b7435d38ff`), Abschnitt „Rank-32 decomposition of <2,4,5> over 0.5*Z“, Variable `decomposition_245`;
 - Lizenz laut Kopf des Notebooks und `README.md`: „Copyright 2025 Google DeepMind Technologies Limited. All software is licensed under the Apache License, Version 2.0 … All other materials are licensed under the Creative Commons Attribution 4.0 International License (CC-BY).“ Die `LICENSE`-Datei des Repos ist Apache 2.0. Ich habe sie gelesen.
 
-`generate.py check` zeigt (`check.out`), dass die 32 Triaden der DeepMind-Daten und der Lille-Datei **identisch** sind: dieselbe Reihenfolge, dieselben Koeffizienten. Ich habe sie als rationale Matrizen in der gemeinsamen Spurkonvention verglichen. Die Lille-Datei ist also eine Abschrift der DeepMind-Daten.
+`generate.py check` zeigt (`check.txt`), dass die 32 Triaden der DeepMind-Daten und der Lille-Datei **identisch** sind: dieselbe Reihenfolge, dieselben Koeffizienten. Ich habe sie als rationale Matrizen in der gemeinsamen Spurkonvention verglichen. Die Lille-Datei ist also eine Abschrift der DeepMind-Daten.
 
 **Was im Repo liegt.** `scheme-2x4x5-r32.json` ist eine Abschrift von `decomposition_245`. Ich habe die float32-Felder in exakte Brüche umgeschrieben und je Produkt zusammengefasst, sonst nichts geändert. Quelle, Commit, Notebook-Prüfsumme, Urheberhinweis, Lizenz und Änderungsvermerk stehen in der Datei selbst. Dieselben Angaben stehen im Kopf von `Upper4x2x5.lean` und hier. Das erfüllt die Namensnennung nach CC-BY 4.0 und den Hinweis nach Apache 2.0. Ausgelesen habe ich das Notebook mit `ast.literal_eval`, ohne es auszuführen.
 
