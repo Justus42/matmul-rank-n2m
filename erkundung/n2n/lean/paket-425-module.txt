@@ -42,3 +42,11 @@ n2n/lean/paket-n4/N4Small.lean
 # Satz C für 5-6b als benannten Hypothesen
 n2n/lean/paket-425/E425Profile.lean
 n2n/lean/paket-425/E425End.lean
+
+# Etappe E3: Umnormierung mit beweglichem Basispunkt, Transporter (T), Übertragung von
+# Satz A und Satz C, A1-Struktur und Generizität als Nichtverschwinden von Polynomen
+n2n/lean/paket-425/T425Rebase.lean
+n2n/lean/paket-425/T425Transporter.lean
+n2n/lean/paket-425/T425Transfer.lean
+n2n/lean/paket-425/T425Generic.lean
+n2n/lean/paket-425/T425Dual.lean
