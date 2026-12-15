@@ -29,3 +29,13 @@ Nicht geprüft habe ich (SN) im mehrdimensionalen Fall, (5), die geometrische Au
 **Einordnung:** Ist der Beweis richtig, gibt es eine neue allgemeine Schranke für alle Formate mit kleinster Dimension mindestens 3 und n ≥ 4. Sie hebt keinen bekannten Einzelwert bei 334, 344 oder 444. Ob sie über den besten bekannten Werten für ⟨4,3,5⟩, ⟨5,3,5⟩ usw. liegt, klärt die Literaturwache. Für ⟨n,p,m⟩ wird das ein eigener Strang (Landkarte, Strang 12).
 
 **Nächste Schritte:** Gegenlesung durch Opus (`erkundung/format-npm/auftrag-opus-gegenlesung-stapleton-plus-eins.md`); Literaturwache durch ChatGPT (`erkundung/format-npm/auftrag-chatgpt-literaturwache-stapleton-plus-eins.md`).
+
+## Nachtrag 15.12.2026, 20:45: Gegenlesung und Literaturwache
+
+**Opus** (`opus-gegenlesung-stapleton-plus-eins.md`, #1298): trägt. In allen fünf Prüfpunkten keine Lücke, nur Präzisierungen. Opus hat die Mehrschnitt-Inklusion (5) an vier Lille-Verfahren nachgerechnet, auch mit j > 0, und die Fallunterscheidungen in §6 und §7 ganzzahlig abgezählt.
+**ChatGPT-Literaturwache** (`chatgpt-literaturwache-stapleton-plus-eins.md`):
+- Keine frühere Schranke enthält (S+1) im ganzen Geltungsbereich. Stapleton liegt nach optimaler Orientierung genau eins darunter, Bläser 1999 rechteckig mindestens zwei, Bläser 2003 um t − s + 1.
+- In Einzelfällen sind andere Schranken stärker: Bläsers quadratische Schranke 5/2 n² − 3n ab ⟨8,8,8⟩ (136 gegen 135), Landsberg 2014 über ℂ bei manchen ⟨s,s,t⟩, Peng–Wu bei ⟨3,4,4⟩.
+- Die fünf Testformate: ⟨3,4,5⟩ 38, ⟨3,5,5⟩ 44, ⟨3,5,6⟩ 52 und ⟨3,4,6⟩ 45 lägen eins über Stapleton und zwei über dem Besten ohne Stapleton (Yang plus Substitution). Leaps in Bounds führt 34, 40, 47 und 40. Bei ⟨4,4,5⟩ folgt 43 über 𝔽₂ schon aus Wu–Peng (444 ≥ 39) durch Substitution, über jedem Körper bisher nur 41.
+- Offen: Nazarov 2023 (der Begleitchat hat Nazarov im Volltext gelesen, siehe `erkundung/literatur/begleitchat-lesung-nazarov-2023.md`; dort nur ⟨n,2,m⟩ und ⟨3,3,m⟩ über endlichen Körpern ausgewertet).
+**Stand:** gegengelesen durch Opus. Was fehlt, ist ein Leser außerhalb von Claude.

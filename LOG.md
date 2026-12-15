@@ -7888,3 +7888,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag abgelegt: `erkundung/n2n/auftrag-chatgpt-4215-letztes-profil.md` (m = 15, ein Profil).
 - Verbrauch: eine Opus-Sitzung; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierundsiebzigster Teil: ⟨4,2,15⟩ ≥ 93, Stapleton + 1 gegengelesen
+
+- #1295, #1297 gemergt. Abgelegt: `erkundung/n2n/chatgpt-4215-letztes-profil.md` (ChatGPT). Das letzte Profil bei m = 15 fällt, also R(⟨4,2,15⟩) ≥ 93 (nur Prosa). Die Regel dahinter ist allgemein: (HK) zusammen mit der Mehrkernschranke auf D₀. Der Begleitchat hat sie mit einem kleinen Programm auf Opus' Restlisten angewandt (`erkundung/n2n/begleitchat-hk-teilraum/`). Ergebnis bei m = 11 bis 14: 24, 13, 4 und 2 Profile statt 32, 19, 8 und 4.
+- Opus-Gegenlesung von Stapleton + 1 (#1298, eigener PR): trägt. Abgelegt: `erkundung/format-npm/chatgpt-literaturwache-stapleton-plus-eins.md` (ChatGPT). Keine frühere Schranke enthält (S+1) im ganzen Bereich.
+- Nachgetragen: zwei Lesenotizen, Landkarte (Strang 5 und 12), `erkundung/stand.yml`, Werkzeugregister.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4215.md`.
+- Dashboard-PR #3 (Auswahl nach `deckt`): `npm run check` ohne Fehler.
+- Verbrauch: zwei ChatGPT-Läufe im Abo, eine Opus-Sitzung, eine Dashboard-Sitzung; ein Rechenlauf unter einer Minute; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

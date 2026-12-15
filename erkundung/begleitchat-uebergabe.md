@@ -132,3 +132,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 20 Uhr:** #1291 gemergt; #1292 (Opus: ⟨5,2,5⟩ 47 → 10 trägt) offen. Familie ⟨4,2,m⟩: R ≥ 6m + 3 ab m = 16 (ChatGPT, Prosa), Gegenlesung an Opus. Nächster LOG-Teil: der 572.
 - **15.12., 20:30:** #1292, #1293 gemergt; #1294 (Opus, Rangkatalog) offen, Korrekturen eingetragen, Feld `deckt`. Stapleton + 1 (Strang 12) abgelegt, Gegenlesung und Literaturwache beauftragt. Dashboard #2 offen. Nächster LOG-Teil: der 573.
 - **15.12., 20:30:** #1294, #1296 gemergt; #1295 (Opus: Familie ⟨4,2,m⟩ trägt) abgelegt, Auftrag m = 15. Nächster LOG-Teil: der 574.
+- **15.12., 20:45:** #1295, #1297 gemergt; #1298 (Opus: Stapleton + 1 trägt) offen. ⟨4,2,15⟩ ≥ 93 (ChatGPT, Prosa), Regel (HK) + Mehrkernschranke auf D₀ streicht auch bei m = 11–14; Gegenlesung an Opus. Literaturwache Stapleton + 1 abgelegt. Nächster LOG-Teil: der 575.

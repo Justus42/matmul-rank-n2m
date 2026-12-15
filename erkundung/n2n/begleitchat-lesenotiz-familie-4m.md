@@ -32,3 +32,12 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
 **Opus** (`opus-gegenlesung-familie-4m.md`, #1295): trägt. Bei keinem der sechs Prüfpunkte fand Opus eine Lücke. Eine Reparatur war nicht nötig, es gibt sieben Präzisierungen. Die Bausteine, die ich nicht geprüft hatte, sind damit gelesen: (RH) mit Striktheit, (PZ+-a), BLOCK, RP links und Lemma 2 mit beiden Zusätzen. Kein benutzter Eingang hängt an m = 10 oder an D₀. Als Werkzeuge gehen allgemeine Teile von G18 und G19 ein, ihre Profillisten nicht.
 **Restzählung** (Programm `opus-gegenlesung-familie-4m-programme/zaehlung.py`): Mit genau den Bedingungen des Berichts bleiben bei m = 11, …, 15 noch 32, 19, 8, 4 und 1 Profile. Bei m = 16 bis 40 bleibt nichts. Die Spalte „roh“ aus der Bestandsaufnahme ist jeweils eine Teilmenge davon. Bei m = 15 bleibt in jeder Variante nur (8, 17, 21, 0, 7) mit υ = 2.
 **Stand:** R(⟨4,2,m⟩) ≥ 6m + 3 für m ≥ 16, über jedem Körper, gegengelesen. Nächster Schritt: das letzte Profil bei m = 15 (`auftrag-chatgpt-4215-letztes-profil.md`).
+
+## Nachtrag 15.12.2026, 20:45: m = 15
+
+**ChatGPT** (`chatgpt-4215-letztes-profil.md`): Das letzte Profil (8, 17, 21, 0, 7) fällt, also R(⟨4,2,15⟩) ≥ 93. Der Hebel ist kurz:
+- (HK) sagt s − d₀ ≤ 3k − h = 24 − 21 = 3, also d₀ ≥ 4.
+- Die Mehrkernschranke gilt für jeden Teilraum von D mit Dimension ≥ 2. Auf D₀ gibt sie dim A b(D₀) ≥ d₀ + 5 ≥ 9.
+- Nach Definition von D₀ ist aber A b(D₀) ⊆ b(D), und dim b(D) = s = 7.
+**nachgerechnet:** Die Zahlen stimmen. Die Regel ist allgemein: Ein Profil überlebt nur, wenn es ein d₀ gibt mit s − d₀ ≤ 3k − h, d₀ ≥ 1 ⟹ d₀ + 9 ≤ m und d₀ ≥ 2 ⟹ d₀ + 5 ≤ s. Ich habe sie auf Opus' Restlisten angewandt (`begleitchat-hk-teilraum/hk_teilraum.py`, Ausgabe daneben). Ergebnis bei m = 11 bis 15: 32 → 24, 19 → 13, 8 → 4, 4 → 2, 1 → 0. Bei m = 14 bleiben (7, 15, 19, 1, 5) und (9, 16, 22, 0, 5), bei m = 13 vier Profile.
+**Nicht geprüft:** ob (P7) und die Verkürzung auf D₀ ohne weitere Annahme gelten. Davon hängt alles ab. Gegenlesung an Opus (`auftrag-opus-gegenlesung-4215.md`).
