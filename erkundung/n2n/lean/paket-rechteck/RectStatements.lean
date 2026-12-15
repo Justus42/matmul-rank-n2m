@@ -1,5 +1,5 @@
--- Außerhalb der Stufen, ungeprüft, kein Status.
 module
+-- Außerhalb der Stufen, ungeprüft, kein Status.
 
 public import Mathlib.Algebra.Field.Defs
 public import Mathlib.Algebra.Module.LinearMap.Defs

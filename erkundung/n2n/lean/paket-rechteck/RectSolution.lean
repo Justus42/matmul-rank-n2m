@@ -1,5 +1,5 @@
--- Außerhalb der Stufen, ungeprüft, kein Status.
 module
+-- Außerhalb der Stufen, ungeprüft, kein Status.
 
 public import MatMulRank.Definitions
 public import MatMulRank.Solution
