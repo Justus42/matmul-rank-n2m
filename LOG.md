@@ -7941,3 +7941,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4211.md`, `erkundung/n2n/auftrag-opus-restlisten-4m-klein.md` (Bestandsaufnahme m = 6–9).
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine Opus-Sitzung; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhunderteinundachtzigster Teil: ⟨4,2,m⟩ ≥ 6m + 3 für alle m ≥ 10, Restlisten m = 6–9
+
+- #1309, #1310 gemergt. Opus-Gegenlesung ⟨4,2,11⟩ (#1311, eigener PR): trägt. Damit ist R(⟨4,2,m⟩) ≥ 6m + 3 für alle m ≥ 10 gegengelesen (kein Lean, kein Status).
+- Opus-Bestandsaufnahme m = 6–9 (#1312, eigener PR, mit Programm): 66, 56, 49, 38 Restprofile, Pakete für m = 8 und 9.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-chatgpt-4m-pakete.md` (ein Paket je ChatGPT-Lauf). Rangkatalog, Lesenotiz, Landkarte, `erkundung/stand.yml` nachgeführt.
+- Verbrauch: zwei Opus-Sitzungen; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
