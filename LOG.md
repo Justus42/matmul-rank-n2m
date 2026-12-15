@@ -7660,3 +7660,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Werkzeugregister nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebenundvierzigster Teil: Schlupf zwei, Bündelsatz Yang + 1 in Lean
+
+- #1244, #1245 gemergt. Rückläufer: #1246 (Opus, Bündelsatz `yang_plus_one_all` für alle 4 ≤ n ≤ m, ohne `sorry`, über die vorhandene Brücke `tensorRank_eq_yangBounds`; Build lief beim Ablegen noch).
+- Abgelegt: `erkundung/n2n/chatgpt-4210-schlupf-zwei.md` (ChatGPT, Lesestand `fe875779…`): 10 von 24 Profilen mit Schlupf 2 ausgeschlossen, 14 offen. Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`; Zahlenfilter nachgefahren.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4210-schlupf-zwei.md`.
+- Kleinste Dimension 3: Justus schaut die Frage in einem einzelnen ChatGPT-Chat weiter an; Meldung bei einem substantiellen Fund.
+- `stand.yml` (neuer Eintrag Bündelsatz), Landkarte und Werkzeugregister nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

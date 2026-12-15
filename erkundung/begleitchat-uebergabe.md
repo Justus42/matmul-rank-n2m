@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **546.** Der nächste ist der **547.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **547.** Der nächste ist der **548.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -60,16 +60,16 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Stand in Stichpunkten
 
-- **Yang + 1 für alle m ≥ n ≥ 4 in Lean in der Erkundung**, verteilt auf vier Sätze: B-034 (⟨4,2,4⟩), `n425_rank_ge_final` (#1242), `n4_rank_ge_six` (#1219, #1222), Quadrat und `rectangle_rank_ge` (#1159). Bündelsatz in einem Lean-Satz beauftragt.
+- **Yang + 1 für alle m ≥ n ≥ 4 in Lean in der Erkundung**, verteilt auf vier Sätze: B-034 (⟨4,2,4⟩), `n425_rank_ge_final` (#1242), `n4_rank_ge_six` (#1219, #1222), Quadrat und `rectangle_rank_ge` (#1159). Bündelsatz `yang_plus_one_all` in Lean (#1246).
 - Stufe-17-Entwurf nennt als Ziel B nur n ≥ 5. Mit dem Bündelsatz kann Justus Ziel B auf n ≥ 4 erweitern (Entscheidung bei der Registrierung von A₉).
-- ⟨4,2,10⟩, Länge 62: alle Profile mit Schlupf 0 und 1 ausgeschlossen (gegengelesen); 24 mit Schlupf 2 offen (ChatGPT beauftragt).
+- ⟨4,2,10⟩, Länge 62: alle Profile mit Schlupf 0 und 1 ausgeschlossen (gegengelesen); von 24 mit Schlupf 2 fallen 10 (nicht gegengelesen), 14 offen, alle mit Δ = 2.
 - Steigung über 6 bei n = 4: bedingte Route (ZW), gegengelesen; Engpass b_mov.
-- Kleinste Dimension 3: Strang beendet (15.12.), (H) offen im Register.
+- Kleinste Dimension 3: Strang beendet (15.12.), (H) offen im Register. Justus schaut privat in einem ChatGPT-Chat weiter und meldet sich bei einem Fund.
 
 ### Offene Aufträge
 
-- Claude Code (Opus): Bündelsatz Yang + 1 (`erkundung/n2n/auftrag-opus-lean-buendel-yang-plus-eins.md`).
-- ChatGPT: Schlupf zwei bei ⟨4,2,10⟩.
+- Claude Code (Opus): Gegenlesung Schlupf zwei (`erkundung/n2n/auftrag-opus-gegenlesung-4210-schlupf-zwei.md`).
+- ChatGPT: keiner vergeben. Vorschläge: Aussagen-Abgleich Bündelsatz; nach der Gegenlesung die 14 Restprofile.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
@@ -102,3 +102,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 13:40 Uhr:** #1234 bis #1236 gemergt. Lesenotiz Stapleton (Zenodo 24732045) abgelegt, ⟨n,2,m⟩ nicht berührt. Nächster LOG-Teil: der 545.
 - **15.12., 13:45 Uhr:** Rückläufer #1237, #1238, #1240 (alle tragen bzw. grün); ChatGPT ρ = 7 abgelegt, Schlupf eins damit ganz (Rest ungegengelesen); drei Aufträge. Nächster LOG-Teil: der 546.
 - **15.12., 14 Uhr:** #1237 bis #1243 gemergt; ⟨4,2,5⟩ in Lean ohne Hypothese (#1242); #1244 trägt; Strang kleinste Dimension 3 beendet; Bündelsatz beauftragt. Nächster LOG-Teil: der 547.
+- **15.12., 14:10 Uhr:** #1244, #1245 gemergt; Bündelsatz #1246; Schlupf zwei abgelegt (10 von 24 fallen); Gegenlesung beauftragt. Nächster LOG-Teil: der 548.
