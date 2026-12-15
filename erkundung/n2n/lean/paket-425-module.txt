@@ -46,3 +46,11 @@ n2n/lean/paket-425/E425End.lean
 # Etappe E5: Satz Z (Spurlemma, Z1–Z6, Abstieg der Nullteiler) und Anschluss an die Normalform
 n2n/lean/paket-425/Z425.lean
 n2n/lean/paket-425/Z425Alg.lean
+
+# Etappe E3: Umnormierung mit beweglichem Basispunkt, Transporter (T), Übertragung von
+# Satz A und Satz C, A1-Struktur und Generizität als Nichtverschwinden von Polynomen
+n2n/lean/paket-425/T425Rebase.lean
+n2n/lean/paket-425/T425Transporter.lean
+n2n/lean/paket-425/T425Transfer.lean
+n2n/lean/paket-425/T425Generic.lean
+n2n/lean/paket-425/T425Dual.lean
