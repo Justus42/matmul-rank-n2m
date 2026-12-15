@@ -7563,3 +7563,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` und Landkarte (Strang 6) nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: zwei Opus-Sitzungen (Etappe 3, Bestandsaufnahme); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebenunddreißigster Teil: Q1 gegengelesen, Auftrag E1 für ⟨4,2,5⟩
+
+- #1213, #1214 und #1215 gemergt.
+- Abgelegt: `erkundung/n2n/chatgpt-gegenlesung-q1-425.md` (ChatGPT, Lesestand `3d71c1be…`): Q1 trägt, Satz B ist für ⟨4,2,5⟩ entbehrlich. Nachtrag in `erkundung/begleitchat-lesenotiz-425-b2.md`.
+- Auftrag abgelegt, noch nicht vergeben: `erkundung/n2n/auftrag-opus-lean-425-e1.md` (Gerüst; Start erst, wenn (Qmin) aus der n = 4-Etappe 5 auf `main` liegt).
+- `stand.yml` und Landkarte (Strang 6) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachtunddreißigster Teil: ⟨4,2,m⟩ ab m = 10 in Lean, bilineare Schranke, B2
+
+- #1216, #1217 und #1219 gemergt.
+- #1219 (Opus, Lean n = 4, Etappe 4): `n4_rank_ge`, 6m + 2 ≤ R_K(⟨4,2,m⟩) für jeden Körper und m ≥ 10, in `erkundung/n2n/lean/paket-n4/` (N4Relation, N4Large), ohne `sorry`, nur Standardaxiome; benutzt Yangs Satz 2 nicht. Lean in der Erkundung, nicht geprüft.
+- #1217 (Opus, ⟨4,2,5⟩ Etappe E6): bilineare Schranke über algebraisch abgeschlossenem Körper (dim U + 2 ≤ dim V + dim W) in `erkundung/n2n/lean/paket-425/Bilinear425.lean`, 359 Zeilen, Segre-Ring, Höhensatz, Nullstellensatz; Zählfehler in der Kette der Bestandsaufnahme gefunden (ohne Folgen).
+- #1218 (Opus, B2 in Lean) hätte nach #1217 an Bauliste und Workflow kollidiert. Vom Begleitchat als #1220 neu aufgesetzt: Lean-Dateien und Bericht byte-gleich übernommen, Bauliste zusammengeführt. #1218 kann ungemergt geschlossen werden.
+- `stand.yml` (Ergebnis n = 4 ab 10, Kettenglieder, Aufträge) und Landkarte (Stränge 5, 6) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: drei Opus-Sitzungen; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
