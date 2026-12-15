@@ -73,3 +73,5 @@ n2n/lean/paket-quadrat/SquareEnd.lean
 n2n/lean/paket-rechteck/RectEnd.lean
 n2n/lean/paket-rechteck/RectSolution.lean
 n2n/lean/paket-buendel/BundleSolution.lean
+
+n2n/lean/paket-buendel-astra/BundleSymmetric.lean
