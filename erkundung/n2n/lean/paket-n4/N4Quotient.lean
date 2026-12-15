@@ -17,11 +17,13 @@ paragraphs (`U = Y/D`, `f_i`, `N_U`, `I`, `q`, `M`, `t`, the star image, (S_t), 
 ## Abstract part (any field, any finite-dimensional `V`, `Q`)
 
 For a family `F : Fin d → V → Q`:
-* `kerD F = ⋂ ker F_i` (the prose `D`), `qF F i : V/D → Q` with `F_i = f_i ∘ π` (the prose `f_i`);
-* `kerD_qF`: the `f_i` have common kernel `0`; `range_comb_qF`, `rkComb_qF`, `range_qF`:
+* `kerD F = ⋂ ker F_i` (the prose `D`), and for a subspace `D ≤ kerD F` the maps
+  `qF F D hD i : V/D → Q` with `F_i = f_i ∘ π` (the prose `f_i`);
+* `kerD_qF`: for `D = kerD F` the `f_i` have common kernel `0`; `range_comb_qF`, `rkComb_qF`,
+  `range_qF`:
   single and combination ranks are kept; `range_sumMap_qF`, `range_skewExt_qF`: `im L` and
   `im H` are kept (prose "Die auf U³ induzierte Abbildung H̃ … hat Rang h");
-* `ker_qF`, `finrank_ker_qF`: `N_U = N/D`, `dim N_U = dim N − s`; `sCore_qF`: `δ` is kept.
+* `ker_qF`, `finrank_ker_qF`: `N_U = N/D`, `dim N_U = dim N − dim D`; `sCore_qF`: `δ` is kept.
 
 For a family `F : Fin (e + 2) → V → Q` with `F 0` in the role of the prose `F_1`:
 * `I = range (F 0)`, `f̄_j = quotF F j` (the maps `F_{j+1}` modulo `I`),
@@ -34,11 +36,16 @@ For a family `F : Fin (e + 2) → V → Q` with `F 0` in the role of the prose `
   `3ρ + 2δ + l ≤ 2h`;
 * `finrank_ker_le` : `dim N ≤ s + (e + 1)·δ`.
 
+## The quotient of the decomposition
+
+`U = Y / commonKer alg` does not depend on a basis, and `fX alg x : U → Q` is induced by `F_x` for
+every `x ∈ X` (`fX_eq_qF`: for a completion these are the `qF` above).
+
 ## The case `n = 4`
 
 `n4_quotient_ranks`, `n4_star`, `n4_count`: for a normalized decomposition of `⟨4,2,m⟩` with
 `r ≤ 6m + 1` and every completion `(x₀, w_1, w_2, w_3)` of `x₀` to a basis, with
-`F_j = F_{w_j}`, `U = Y/D`, `f_j`: the ranks on `U` are those on `Y`, and
+`F_j = F_{w_j}` and `f_j = f_{w_j}`: the ranks on `U` are those on `Y`, and
 `2ρ + δ + t ≤ h`, `3ρ + 2δ + l ≤ 2h`, `3ρ + 2δ ≤ l + 6`, `l ≤ m + 1`,
 `m − ρ − 2δ ≤ s ≤ m − ρ`, `dim N_U = dim U − ρ ≤ 2δ`; `n4_count_gen` at the generic point.
 Here `ρ = rk F_{w_1}` for the chosen completion; the maximality of `ρ` is not used.
@@ -69,71 +76,76 @@ theorem kerD_le (F : Fin d → V →ₗ[K] Q) (i : Fin d) : kerD F ≤ LinearMap
 theorem mem_kerD {F : Fin d → V →ₗ[K] Q} {y : V} : y ∈ kerD F ↔ ∀ i, F i y = 0 := by
   simp [kerD, Submodule.mem_iInf]
 
-/-- **The maps `f_i : U = V/D → Q`** with `F_i = f_i ∘ π` (prose §2.2). -/
-noncomputable def qF (F : Fin d → V →ₗ[K] Q) (i : Fin d) : V ⧸ kerD F →ₗ[K] Q :=
-  (kerD F).liftQ (F i) (kerD_le F i)
+/-- **The maps `f_i : U = V/D → Q`** with `F_i = f_i ∘ π` (prose §2.2), for a subspace `D` of
+the common kernel (in the application `D` is the common kernel). -/
+noncomputable def qF (F : Fin d → V →ₗ[K] Q) (D : Submodule K V) (hD : D ≤ kerD F) (i : Fin d) :
+    V ⧸ D →ₗ[K] Q :=
+  D.liftQ (F i) (hD.trans (kerD_le F i))
 
-@[simp] theorem qF_mk (F : Fin d → V →ₗ[K] Q) (i : Fin d) (y : V) :
-    qF F i (Submodule.Quotient.mk y) = F i y := rfl
+variable {F : Fin d → V →ₗ[K] Q} {D : Submodule K V} (hD : D ≤ kerD F)
+include hD
 
-theorem qF_comp_mkQ (F : Fin d → V →ₗ[K] Q) (i : Fin d) : qF F i ∘ₗ (kerD F).mkQ = F i :=
-  (kerD F).liftQ_mkQ _ _
+@[simp] theorem qF_mk (i : Fin d) (y : V) :
+    qF F D hD i (Submodule.Quotient.mk y) = F i y := rfl
 
-/-- The `f_i` have common kernel `0`. -/
-theorem kerD_qF (F : Fin d → V →ₗ[K] Q) : kerD (qF F) = ⊥ := by
+theorem qF_comp_mkQ (i : Fin d) : qF F D hD i ∘ₗ D.mkQ = F i :=
+  D.liftQ_mkQ _ _
+
+/-- For `D` the common kernel, the `f_i` have common kernel `0`. -/
+theorem kerD_qF (hD' : kerD F ≤ D) : kerD (qF F D hD) = ⊥ := by
   rw [eq_bot_iff]
   intro z hz
   obtain ⟨y, rfl⟩ := Submodule.mkQ_surjective _ z
   rw [mem_kerD] at hz
-  rw [Submodule.mem_bot, Submodule.mkQ_apply, Submodule.Quotient.mk_eq_zero, mem_kerD]
-  exact fun i => hz i
+  rw [Submodule.mem_bot, Submodule.mkQ_apply, Submodule.Quotient.mk_eq_zero]
+  exact hD' (mem_kerD.mpr fun i => hz i)
 
+omit hD in
 theorem range_comp_mkQ {N : Submodule K V} (G : V ⧸ N →ₗ[K] Q) :
     LinearMap.range (G ∘ₗ N.mkQ) = LinearMap.range G :=
   LinearMap.range_comp_of_range_eq_top _ (Submodule.range_mkQ N)
 
-theorem range_qF (F : Fin d → V →ₗ[K] Q) (i : Fin d) :
-    LinearMap.range (qF F i) = LinearMap.range (F i) := by
+theorem range_qF (i : Fin d) : LinearMap.range (qF F D hD i) = LinearMap.range (F i) := by
   rw [← range_comp_mkQ, qF_comp_mkQ]
 
 /-- Combination ranks are kept. -/
-theorem range_comb_qF (F : Fin d → V →ₗ[K] Q) (γ : Fin d → K) :
-    LinearMap.range (∑ i, γ i • qF F i) = LinearMap.range (∑ i, γ i • F i) := by
+theorem range_comb_qF (γ : Fin d → K) :
+    LinearMap.range (∑ i, γ i • qF F D hD i) = LinearMap.range (∑ i, γ i • F i) := by
   rw [← range_comp_mkQ]
   congr 1
   refine LinearMap.ext fun y => ?_
   simp [LinearMap.sum_apply]
 
-theorem rkComb_qF (F : Fin d → V →ₗ[K] Q) : rkComb (qF F) = rkComb F := by
+theorem rkComb_qF : rkComb (qF F D hD) = rkComb F := by
   funext γ
   unfold rkComb
   rw [range_comb_qF]
 
 /-- `im L` is kept. -/
-theorem range_sumMap_qF (F : Fin d → V →ₗ[K] Q) :
-    LinearMap.range (sumMap (qF F)) = LinearMap.range (sumMap F) := by
-  let P : (Fin d → V) →ₗ[K] (Fin d → V ⧸ kerD F) :=
-    LinearMap.pi fun i => (kerD F).mkQ ∘ₗ LinearMap.proj i
+theorem range_sumMap_qF :
+    LinearMap.range (sumMap (qF F D hD)) = LinearMap.range (sumMap F) := by
+  let P : (Fin d → V) →ₗ[K] (Fin d → V ⧸ D) :=
+    LinearMap.pi fun i => D.mkQ ∘ₗ LinearMap.proj i
   have hP : LinearMap.range P = ⊤ := by
     rw [LinearMap.range_eq_top]
     intro u
-    choose v hv using fun i => Submodule.mkQ_surjective (kerD F) (u i)
+    choose v hv using fun i => Submodule.mkQ_surjective D (u i)
     exact ⟨v, funext hv⟩
-  rw [← LinearMap.range_comp_of_range_eq_top (sumMap (qF F)) hP]
+  rw [← LinearMap.range_comp_of_range_eq_top (sumMap (qF F D hD)) hP]
   congr 1
   refine LinearMap.ext fun u => ?_
   simp [P]
 
 /-- `im H` is kept (prose: "Die auf U³ induzierte Abbildung H̃ … hat Rang h"). -/
-theorem range_skewExt_qF (F : Fin d → V →ₗ[K] Q) :
-    LinearMap.range (skewExt (sumMap (qF F))) = LinearMap.range (skewExt (sumMap F)) := by
+theorem range_skewExt_qF :
+    LinearMap.range (skewExt (sumMap (qF F D hD))) = LinearMap.range (skewExt (sumMap F)) := by
   classical
   refine le_antisymm ?_ ?_
   · rintro _ ⟨cb, rfl⟩
     obtain ⟨hdiag, hskew⟩ := cb.2
-    let o : V ⧸ kerD F → V := Function.surjInv (Submodule.mkQ_surjective (kerD F))
+    let o : V ⧸ D → V := Function.surjInv (Submodule.mkQ_surjective D)
     have ho : ∀ z, Submodule.Quotient.mk (o z) = z :=
-      Function.surjInv_eq (Submodule.mkQ_surjective (kerD F))
+      Function.surjInv_eq (Submodule.mkQ_surjective D)
     let c : Fin d → Fin d → V := fun i j =>
       if i < j then o (cb.1 i j) else if j < i then -o (cb.1 j i) else 0
     have hc : c ∈ skewSpace K V d := by
@@ -142,7 +154,7 @@ theorem range_skewExt_qF (F : Fin d → V →ₗ[K] Q) :
       · simp [c, h, h.not_gt]
       · simp [c]
       · simp [c, h, h.not_gt]
-    have hmk : ∀ i j, (Submodule.Quotient.mk (c i j) : V ⧸ kerD F) = cb.1 i j := by
+    have hmk : ∀ i j, (Submodule.Quotient.mk (c i j) : V ⧸ D) = cb.1 i j := by
       intro i j
       rcases lt_trichotomy i j with h | rfl | h
       · simp [c, h, ho]
@@ -162,33 +174,35 @@ theorem range_skewExt_qF (F : Fin d → V →ₗ[K] Q) :
     simp only [skewExt_apply, sumMap_apply, qF_mk]
 
 /-- `N_U = ker f_i = N/D`. -/
-theorem ker_qF (F : Fin d → V →ₗ[K] Q) (i : Fin d) :
-    LinearMap.ker (qF F i) = (LinearMap.ker (F i)).map (kerD F).mkQ := by
+theorem ker_qF (i : Fin d) :
+    LinearMap.ker (qF F D hD i) = (LinearMap.ker (F i)).map D.mkQ := by
   rw [qF, Submodule.ker_liftQ]
 
-variable [FiniteDimensional K V]
-
-/-- `dim N_U + s = dim N`. -/
-theorem finrank_ker_qF (F : Fin d → V →ₗ[K] Q) (i : Fin d) :
-    finrank K (LinearMap.ker (qF F i)) + finrank K (kerD F) = finrank K (LinearMap.ker (F i)) := by
-  have h := YangN4Lemma13.finrank_map_add_finrank_inf_ker (kerD F).mkQ (LinearMap.ker (F i))
-  rw [Submodule.ker_mkQ, inf_eq_right.mpr (kerD_le F i)] at h
-  rw [ker_qF]
-  exact h
-
-/-- `dim U + s = dim V`. -/
-theorem finrank_quot_add (F : Fin d → V →ₗ[K] Q) :
-    finrank K (V ⧸ kerD F) + finrank K (kerD F) = finrank K V :=
-  Submodule.finrank_quotient_add_finrank _
-
-omit [FiniteDimensional K V] in
+omit hD in
 /-- `δ` is kept: `f_j(N_U) = F_j(N)`. -/
-theorem sCore_qF {e : ℕ} (F : Fin (e + 2) → V →ₗ[K] Q) : sCore (qF F) = sCore F := by
-  have h : ∀ j : Fin (e + 1), (LinearMap.ker (qF F 0)).map (qF F j.succ) =
+theorem sCore_qF {e : ℕ} {F : Fin (e + 2) → V →ₗ[K] Q} (hD : D ≤ kerD F) :
+    sCore (qF F D hD) = sCore F := by
+  have h : ∀ j : Fin (e + 1), (LinearMap.ker (qF F D hD 0)).map (qF F D hD j.succ) =
       (LinearMap.ker (F 0)).map (F j.succ) := fun j => by
     rw [ker_qF, ← Submodule.map_comp, qF_comp_mkQ]
   unfold sCore
   rw [iSup_congr h]
+
+variable [FiniteDimensional K V]
+
+/-- `dim N_U + dim D = dim N`. -/
+theorem finrank_ker_qF (i : Fin d) :
+    finrank K (LinearMap.ker (qF F D hD i)) + finrank K D = finrank K (LinearMap.ker (F i)) := by
+  have h := YangN4Lemma13.finrank_map_add_finrank_inf_ker D.mkQ (LinearMap.ker (F i))
+  rw [Submodule.ker_mkQ, inf_eq_right.mpr (hD.trans (kerD_le F i))] at h
+  rw [ker_qF]
+  exact h
+
+omit hD in
+/-- `dim U + dim D = dim V`. -/
+theorem finrank_quot_add (D : Submodule K V) :
+    finrank K (V ⧸ D) + finrank K D = finrank K V :=
+  Submodule.finrank_quotient_add_finrank _
 
 end QuotientFamily
 
@@ -390,6 +404,43 @@ theorem finrank_ker_le [FiniteDimensional K V] {e : ℕ} (F : Fin (e + 2) → V 
 
 end Star
 
+/-! ## The quotient `U = Y/D` of the normalized decomposition, without a basis -/
+
+section Objects
+
+variable {K : Type u} [Field K] {d m r : ℕ} (alg : BilinearAlgorithm K (d + 1) 2 m r)
+
+theorem commonKer_le_ker_starMap (x : Fin (d + 1) → K) :
+    commonKer alg ≤ LinearMap.ker (starMap alg x) := by
+  rw [commonKer_eq_iInf_starMap]
+  exact iInf_le _ x
+
+/-- **`f_x : U = Y/D → Q`**, induced by `F_x`, for every `x ∈ X` (prose §2.2: `F_i = f_i π`). -/
+noncomputable def fX (x : Fin (d + 1) → K) :
+    (Fin m → K) ⧸ commonKer alg →ₗ[K] (Fin r → K) ⧸ J alg :=
+  (commonKer alg).liftQ (starMap alg x) (commonKer_le_ker_starMap alg x)
+
+@[simp] theorem fX_mk (x : Fin (d + 1) → K) (y : Fin m → K) :
+    fX alg x (Submodule.Quotient.mk y) = starMap alg x y := rfl
+
+theorem commonKer_le_kerD_starFamily (w : Fin d → Fin (d + 1) → K) :
+    commonKer alg ≤ kerD (fun j => starMap alg (w j)) := fun _ hy =>
+  mem_kerD.mpr fun j => commonKer_le_ker_starMap alg (w j) hy
+
+/-- The common kernel of a completion's star maps is `D`. -/
+theorem kerD_starFamily {w : Fin d → Fin (d + 1) → K}
+    (hw : LinearIndependent K (Fin.cons (Pi.single 0 1) w : Fin (d + 1) → Fin (d + 1) → K)) :
+    kerD (fun j => starMap alg (w j)) = commonKer alg :=
+  iInf_ker_starFamily alg hw
+
+/-- The `f_{w_j}` are the maps `qF` of the family `F_{w_j}`. -/
+theorem fX_eq_qF (w : Fin d → Fin (d + 1) → K) :
+    (fun j => fX alg (w j)) =
+      qF (fun j => starMap alg (w j)) (commonKer alg) (commonKer_le_kerD_starFamily alg w) :=
+  rfl
+
+end Objects
+
 /-! ## The case `n = 4` -/
 
 section N4
@@ -397,59 +448,54 @@ section N4
 variable {K : Type u} [Field K] {m r : ℕ} (alg : BilinearAlgorithm K 4 2 m r)
   {w : Fin 3 → Fin 4 → K}
 
-/-- The common kernel of a completion's star maps is `D`. -/
-theorem kerD_starFamily
-    (hw : LinearIndependent K (Fin.cons (Pi.single 0 1) w : Fin 4 → Fin 4 → K)) :
-    kerD (fun j => starMap alg (w j)) = commonKer alg :=
-  iInf_ker_starFamily alg hw
-
-/-- **Invariance on passing to `U = Y/D`** (prose §2.2): for every completion, with
-`f_j : U → Q` induced by `F_{w_j}`, the image of `L` and the rank of `H` on `U` are those of
-`Lq`, `Hq`; `ρ`, `δ` on `U` are those on `Y`; the `f_j` have common kernel `0`;
-`dim U = m − s` and `dim N_U = dim N − s`. -/
+/-- **Invariance on passing to `U = Y/D`** (prose §2.2): for every completion
+`(x₀, w_1, w_2, w_3)`, with `f_j = f_{w_j} : U → Q`: the image of `L` and the rank of `H` on
+`U` are those of `Lq`, `Hq`; `ρ`, `δ` on `U` are those on `Y`; the `f_j` have common kernel
+`0`; `dim U + s = m` and `dim N_U + s = dim N`. -/
 theorem n4_quotient_ranks
     (hw : LinearIndependent K (Fin.cons (Pi.single 0 1) w : Fin 4 → Fin 4 → K)) :
     let F := fun j => starMap alg (w j)
-    LinearMap.range (sumMap (qF F)) = LinearMap.range (Lq alg) ∧
-      finrank K (LinearMap.range (skewExt (sumMap (qF F)))) =
+    let f := fun j => fX alg (w j)
+    LinearMap.range (sumMap f) = LinearMap.range (Lq alg) ∧
+      finrank K (LinearMap.range (skewExt (sumMap f))) =
         finrank K (LinearMap.range (Hq alg)) ∧
-      LinearMap.range (qF F 0) = LinearMap.range (F 0) ∧
-      sCore (qF F) = sCore F ∧
-      kerD (qF F) = ⊥ ∧
-      finrank K ((Fin m → K) ⧸ kerD F) + finrank K (commonKer alg) = m ∧
-      finrank K (LinearMap.ker (qF F 0)) + finrank K (commonKer alg) =
+      LinearMap.range (f 0) = LinearMap.range (F 0) ∧
+      sCore f = sCore F ∧
+      kerD f = ⊥ ∧
+      finrank K ((Fin m → K) ⧸ commonKer alg) + finrank K (commonKer alg) = m ∧
+      finrank K (LinearMap.ker (f 0)) + finrank K (commonKer alg) =
         finrank K (LinearMap.ker (F 0)) := by
-  intro F
-  have hs : finrank K (kerD F) = finrank K (commonKer alg) := by
-    rw [kerD_starFamily alg hw]
-  refine ⟨?_, ?_, range_qF F 0, sCore_qF F, kerD_qF F, ?_, ?_⟩
+  intro F f
+  have hD := commonKer_le_kerD_starFamily alg w
+  have hf : f = qF F (commonKer alg) hD := rfl
+  have hD' : kerD F ≤ commonKer alg := (kerD_starFamily alg hw).le
+  rw [hf]
+  refine ⟨?_, ?_, range_qF hD 0, sCore_qF hD, kerD_qF hD hD', ?_, finrank_ker_qF hD 0⟩
   · rw [range_sumMap_qF]
     exact range_sumMap_starFamily alg hw
   · rw [range_skewExt_qF]
     exact finrank_skewExt_starFamily alg hw
-  · have h := finrank_quot_add F
+  · have h := finrank_quot_add (commonKer alg)
     rw [Module.finrank_fin_fun] at h
-    omega
-  · have h := finrank_ker_qF F 0
-    omega
+    exact h
 
-/-- **(S_t) and (S) on `U`** (prose §2.2), with `ρ = rk f_1`, `δ = dim (f_2(N_U) + f_3(N_U))`,
-`t = rk (f̄_2, f̄_3) = dim U − dim M`, `l`, `h` on `U`. -/
-theorem n4_star (F : Fin 3 → (Fin m → K) →ₗ[K] (Fin r → K) ⧸ J alg) :
-    2 * finrank K (LinearMap.range (qF F 0)) + sCore (qF F) + tRank (qF F) ≤
-        finrank K (LinearMap.range (skewExt (sumMap (qF F)))) ∧
-      tRank (qF F) + finrank K (mSpace (qF F)) = finrank K ((Fin m → K) ⧸ kerD F) ∧
-      qRank (qF F) ≤ 2 * tRank (qF F) ∧
-      finrank K (LinearMap.range (sumMap (qF F))) =
-        finrank K (LinearMap.range (qF F 0)) + qRank (qF F) ∧
-      3 * finrank K (LinearMap.range (qF F 0)) + 2 * sCore (qF F) +
-          finrank K (LinearMap.range (sumMap (qF F))) ≤
-        2 * finrank K (LinearMap.range (skewExt (sumMap (qF F)))) :=
+/-- **(S_t) and (S) on `U`** (prose §2.2), for every family `f_1, f_2, f_3 : U → Q`, in
+particular `f_j = f_{w_j}`: with `ρ = rk f_1`, `δ = dim (f_2(N_U) + f_3(N_U))`,
+`t = rk (f̄_2, f̄_3) = dim U − dim M`, `q`, `l`, `h` on `U`. -/
+theorem n4_star (f : Fin 3 → (Fin m → K) ⧸ commonKer alg →ₗ[K] (Fin r → K) ⧸ J alg) :
+    2 * finrank K (LinearMap.range (f 0)) + sCore f + tRank f ≤
+        finrank K (LinearMap.range (skewExt (sumMap f))) ∧
+      tRank f + finrank K (mSpace f) = finrank K ((Fin m → K) ⧸ commonKer alg) ∧
+      qRank f ≤ 2 * tRank f ∧
+      finrank K (LinearMap.range (sumMap f)) = finrank K (LinearMap.range (f 0)) + qRank f ∧
+      3 * finrank K (LinearMap.range (f 0)) + 2 * sCore f +
+          finrank K (LinearMap.range (sumMap f)) ≤
+        2 * finrank K (LinearMap.range (skewExt (sumMap f))) :=
   ⟨star_bound _, tRank_add_finrank_mSpace _, qRank_le_two_mul_tRank _,
     finrank_range_sumMap_eq _, star_bound_doubled _⟩
 
 /-- **(Zahl)** (prose §2.2) for every completion `(x₀, w_1, w_2, w_3)`, with `ρ = rk F_{w_1}`,
-`δ = dim (F_{w_2}(N) + F_{w_3}(N))`, `N = ker F_{w_1}`, `s = dim D`, `l`, `h`:
+`δ = dim (F_{w_2}(N) + F_{w_3}(N))`, `N = ker F_{w_1}`, `s = dim D`, `l`:
 `3ρ + 2δ ≤ l + 6`, `l ≤ m + 1`, `s + ρ ≤ m ≤ s + ρ + 2δ`, `dim N_U ≤ 2δ`. -/
 theorem n4_count (h1 : SN1 alg) (hr : r ≤ 6 * m + 1)
     (hw : LinearIndependent K (Fin.cons (Pi.single 0 1) w : Fin 4 → Fin 4 → K)) :
@@ -459,10 +505,9 @@ theorem n4_count (h1 : SN1 alg) (hr : r ≤ 6 * m + 1)
       finrank K (LinearMap.range (sumMap F)) ≤ m + 1 ∧
       finrank K (commonKer alg) + finrank K (LinearMap.range (F 0)) ≤ m ∧
       m ≤ finrank K (commonKer alg) + finrank K (LinearMap.range (F 0)) + 2 * sCore F ∧
-      finrank K (LinearMap.ker (qF F 0)) ≤ 2 * sCore F := by
+      finrank K (LinearMap.ker (fX alg (w 0))) ≤ 2 * sCore F := by
   intro F
   have hD := kerD_starFamily alg hw
-  have hs : finrank K (kerD F) = finrank K (commonKer alg) := by rw [hD]
   have hS := star_bound_doubled F
   have hhl : finrank K (LinearMap.range (skewExt (sumMap F))) ≤
       finrank K (LinearMap.range (sumMap F)) + 3 := n4_h_le_l_add_three alg h1 hr hw
@@ -477,7 +522,9 @@ theorem n4_count (h1 : SN1 alg) (hr : r ≤ 6 * m + 1)
   have hDN : finrank K (commonKer alg) ≤ finrank K (LinearMap.ker (F 0)) := by
     rw [← hD]
     exact Submodule.finrank_mono (kerD_le F 0)
-  have hNU := finrank_ker_qF F 0
+  have hNU : finrank K (LinearMap.ker (fX alg (w 0))) + finrank K (commonKer alg) =
+      finrank K (LinearMap.ker (F 0)) :=
+    finrank_ker_qF (commonKer_le_kerD_starFamily alg w) 0
   refine ⟨by omega, by omega, by omega, by omega, by omega⟩
 
 /-- **(Zahl) at the generic point** of a decomposition of `⟨4,2,m⟩` without zero terms. -/
@@ -493,7 +540,7 @@ theorem n4_count_gen (alg : BilinearAlgorithm K 4 2 m r) (hα : ∀ t, alg.alpha
           finrank (GField K 3) (LinearMap.range (F 0)) ≤ m ∧
       m ≤ finrank (GField K 3) (commonKer (genAlgR alg)) +
           finrank (GField K 3) (LinearMap.range (F 0)) + 2 * sCore F ∧
-      finrank (GField K 3) (LinearMap.ker (qF F 0)) ≤ 2 * sCore F :=
+      finrank (GField K 3) (LinearMap.ker (fX (genAlgR alg) (w 0))) ≤ 2 * sCore F :=
   n4_count (genAlgR alg) (genSN1R alg hα) hr hw
 
 end N4

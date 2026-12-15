@@ -32,12 +32,13 @@ independent (`Fin.cons (Pi.single 0 1) w`). Its star maps are `F_{w_j} = ∑_i �
 * `starMap_eq_sum`, `starMap_apply`: `F_x = ∑ x_{i+1} F_i` and `F_x(y) = [a(x) ⊙ b(y)]`.
 * `starFamily_eq_mixF`: the star maps of a completion are `mixF (tailMat w) (Fq alg)`.
 * `range_sumMap_starFamily`, `finrank_skewExt_starFamily`: `im L` and `rk H` do not depend on
-  the completion (prose "Auch l, h bleiben invariant").
+  the completion (Moonshot §3: "Auch l, h bleiben invariant"); in general
+  `range_sumMap_mixF_eq`, `finrank_range_skewExt_mixF_eq` for every invertible matrix.
 * `iInf_ker_starFamily`, `commonKer_eq_iInf_starMap`: `D` does not depend on the completion,
   and `D = ⋂_x ker F_x`.
 * `isGreatest_starRank_iff`: `ρ = max_x rk F_x` is the `ρ` of `YangN4Haupt` (`rkComb`).
-* `exists_completion`: every `x` with `F_x ≠ 0`-type condition `x ∉ K x₀` is the first vector of
-  some completion (prose "Wähle eine solche Richtung x als neue erste Sternrichtung").
+* `exists_completion`: every `x ∉ K x₀` is the first vector of some completion (Moonshot §3:
+  "Wähle eine solche Richtung x als neue erste Sternrichtung").
 * `ineq1_starFamily`, `n4_h_le_l_add_three`: Yang's (1) in every completion, for `n = 4` in the
   form `h ≤ l + 3` (with `r ≤ 6m + 1`).
 -/
