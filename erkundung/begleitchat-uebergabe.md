@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **553.** Der nächste ist der **554.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **554.** Der nächste ist der **555.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -68,10 +68,8 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Offene Aufträge
 
-- Claude Code (Opus): Gegenlesung 14 → 6 bei ⟨4,2,10⟩.
 - Claude Code (Fable): Brückenfrage „Bewegung zwischen Schnitten“ (`erkundung/auftrag-fable-bruecke-schnitte.md`).
 - ChatGPT: sechs Restprofile mit Peng–Wu.
-- ChatGPT (normaler Chat): Literaturwache zu Satz F.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
@@ -112,3 +110,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 15 Uhr:** #1253, #1254 gemergt; #1255 (⟨4,2,5⟩ = 32 bei 2 ≠ 0 in Lean) und #1256 zurück; 14 → 6 abgelegt; fünf Aufträge. Nächster LOG-Teil: der 552.
 - **15.12., 15 Uhr:** Lizenzzeilen AlphaEvolve und Lille in `lit/LIZENZEN.md` auf Freigabe von Justus (Ausnahme von der `lit/`-Sperre, nur diese Tabelle). Justus ändert selbst keine Dateien; solche Zeilen schreibt der Begleitchat oder ein Agent per PR. Nächster LOG-Teil: der 553.
 - **15.12., 15:20:** Satz F gegengelesen (#1257), Filter vollständig gegengelesen (#1260), ⟨4,2,5⟩ in Charakteristik 2 abgelegt und geparkt. Nächster LOG-Teil: der 554.
+- **15.12., 15:30:** 14 → 6 gegengelesen (#1261); Literaturwache Satz F abgelegt (Vorbehalt Nazarov 2023); Strang ⟨3,3,m⟩ geparkt. Geparkt sind damit auch ⟨4,2,5⟩ in Charakteristik 2. Nächster LOG-Teil: der 555.

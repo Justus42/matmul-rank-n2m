@@ -68,3 +68,7 @@ Aufträge: `erkundung/n2n/auftrag-opus-gegenlesung-4210-gesaettigt.md`, `erkundu
 - **14 → 6** (`n2n/chatgpt-4210-rest14.md`, ChatGPT, Lesestand `ebc281ef…`): acht Profile fallen über gekreuzte Scheiben, die Kreuzkernschranke (KT) l ≤ 3ρ − 4 und deren Gleichheitsfall, dazu der Zweig γ = 1 bei (5,9,13,1,3). Offen: (4,6,10,1,4), (4,7,11,1,4), (5,9,13,1,3), (5,10,14,1,3), (5,10,14,1,4), (6,12,16,1,2). Vom Begleitchat nachgerechnet: (KT) bei ρ = 4, 5 (l ≤ 8 bzw. 11) und die Fallzuordnung der Tabelle in §4. Nicht nachgerechnet: (PURE), (CROSS), (RATIO). Gegenlesung beauftragt.
 - **Stand Länge 62:** von 238 Profilen 232 ausgeschlossen (224 gegengelesen), 6 offen, vorbehaltlich der Filterbedingungen 1 und 3.
 - **Nachtrag 15.12., 15:20:** Filterbedingungen 1 und 3 tragen (#1260, Antigravity): Die Mehrkernschranke folgt aus (Gdim) und (P_s) der n4-Beweisfassung §§3.3–3.4 und als `n4_kernel_bound`, `n4_P5` in Lean, ohne Annahme an Länge, m oder Körper. Damit ist der 238er-Filter ganz gegengelesen, und der Vorbehalt entfällt.
+
+## Nachtrag 15.12.2026, 15:30: Gegenlesung 14 → 6
+
+`n2n/opus-gegenlesung-4210-rest14.md` (#1261, Opus): **trägt** an allen sechs Prüfpunkten, über jedem Körper. Es gibt neun Präzisierungen und keine Reparatur. Damit sind bei Länge 62 alle 232 Ausschlüsse von 238 Profilen gegengelesen, der Filter eingeschlossen; 6 Profile sind offen. Zusatz außerhalb des Auftrags: Die neuen Gründe hängen nur von (ρ, l, γ) ab und nicht vom Filter. Ohne Filter blieben 21 statt 42 Profile.

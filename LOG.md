@@ -7725,3 +7725,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - 238er-Filter nach #1256 und #1260 vollständig gegengelesen; Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`.
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: ein ChatGPT-Lauf im Abo, ein Antigravity-Lauf; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierundfünfzigster Teil: 14 → 6 gegengelesen, Literaturwache Satz F, Strang geparkt
+
+- #1260 und #1262 gemergt. #1261 (Opus, Gegenlesung 14 → 6: trägt) zurück.
+- Abgelegt: `erkundung/literatur/chatgpt-literaturwache-satz-f.md` (ChatGPT). Kein früherer Fund mit Steigung über 6 bei ⟨3,3,m⟩; Nazarov 2023 nicht im Volltext geprüft. Der Begleitchat hat eine Suche ergänzt: Nazarovs Schranke verbessert nach einer frei zugänglichen Zusammenfassung die bekannte Schranke für großes m bei festen Formaten, ihre Formel blieb unzugänglich. Nachtrag in `erkundung/begleitchat-lesenotiz-innere-dimension-drei.md`.
+- Strang ⟨3,3,m⟩ / Satz F auf Entscheidung von Justus geparkt bis zu einer neuen Idee.
+- Länge 62 bei ⟨4,2,10⟩: alle 232 Ausschlüsse gegengelesen, 6 offen. Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`.
+- `stand.yml`, Landkarte nachgeführt; `erkundung/stand_check.py` ohne Befund. Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
