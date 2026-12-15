@@ -7601,3 +7601,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` und Landkarte (Stränge 5, 6) nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: drei Opus-Sitzungen (E1, zwei Gegenlesungen); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhunderteinundvierzigster Teil: ⟨4,2,10⟩, gesättigte Profile bei Länge 62
+
+- #1227 gemergt.
+- Abgelegt: `erkundung/n2n/chatgpt-4210-gesaettigt.md` (ChatGPT, Lesestand `49c7ea5e…`): alle 139 Profile mit Yang-Schlupf 0 bei ⟨4,2,10⟩, Länge 62, über jedem Körper ausgeschlossen; 99 Profile (Schlupf 1 und 2) offen, kein R ≥ 63. Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`; Sättigung, (KON), §2.4 und der Zählcode vom Begleitchat nachgerechnet.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4210-gesaettigt.md`, `erkundung/n2n/auftrag-chatgpt-4210-schlupf-eins.md`.
+- `stand.yml` und Landkarte (Strang 5) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
