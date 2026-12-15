@@ -7833,3 +7833,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge abgelegt: `erkundung/n2n/auftrag-opus-familie-4m-yang2.md`. Das ist eine Bestandsaufnahme, ob die Methode von m = 10 eine Familie R(⟨4,2,m⟩) ≥ 6m + 3 trägt: m-Abhängigkeit der Glieder, Filter für m = 6–14, Obergrenzen. Dazu `erkundung/n2n/auftrag-antigravity-yang-lemmata-10-11.md` für die bisher ungelesene Herkunft von (3)/(11) der Produktvariante.
 - `erkundung/stand_check.py` ohne Befund.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachtundsechzigster Teil: ⟨5,2,5⟩ 47 → 19 gegengelesen, zwei Aufträge
+
+- #1285 gemergt. Zurück: #1286 (Opus, Gegenlesung ⟨5,2,5⟩: trägt, Restliste 19 bestätigt).
+- Nachtrag in `erkundung/n2n/begleitchat-lesenotiz-525.md`, Landkarte, `stand.yml`.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-chatgpt-525-rest-v.md` (8 V-Profile), `erkundung/n2n/auftrag-chatgpt-525-rest-t.md` (11 T-Profile).
+- `erkundung/stand_check.py` ohne Befund.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
