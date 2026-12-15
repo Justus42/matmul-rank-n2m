@@ -7486,3 +7486,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte (Strang 5) und Übergabe nachgeführt.
 - Verbrauch: eine Antigravity-Sitzung; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneunundzwanzigster Teil: maschinenlesbarer Projektstand
+
+- #1197 gemergt.
+- Neu: `erkundung/stand.yml` (Format Version 1, Erstbefüllung aus `STATUS.md`, Tabelle Hauptergebnisse, und `erkundung/LANDKARTE.md`): Ergebnisse mit Format, Wert, Körper, Marke und maßgeblicher Datei; Stränge; Beweiskette n = 4; laufende Aufträge; Palomar. Quelle für ein privates Dashboard von Justus. Die Datei setzt keinen Status; bei Abweichung gilt die Fundstelle.
+- Entscheidung von Justus: Der Begleitchat pflegt `stand.yml` ab jetzt bei jeder Ablage mit; die Landkarte bleibt für Begründungen und Dateien (Übergabe, Regeln).
+- Verbrauch: keine Fremdmodell-Anfrage, keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
