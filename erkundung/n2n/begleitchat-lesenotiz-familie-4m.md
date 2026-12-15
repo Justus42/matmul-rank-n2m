@@ -103,3 +103,49 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
 **Lücke in der Paketaufteilung (von ChatGPT gemeldet):** Der Zweig Δ = 1 von (7,11,16,0,2) steht in keiner Paketliste. Bei m = 8 betrifft das ebenso fünf Profile mit Schlupf 1, deren Zweig Δ = 0 in A8-1 liegt. Der Paketauftrag ordnet diese Zweige jetzt ausdrücklich A9-2 bzw. A8-2 zu.
 **Sichtung A8-1 mit den neuen Zahlentests** (ohne Beweiskraft): Die Wurzel-Starrheit trifft die fünf konstanten Zweige mit δ = 1 (24 ≥ 25 verletzt). (Q20) mit 8 + l ≥ 20 trifft die sieben Profile mit s = 2 (l ≤ 10). Übrig blieben (7,9,15,0,1) und (7,10,16,0,1).
 **Gegenlesung:** Auf Wunsch von Justus gebündelt am Ende, je m ein Auftrag, wenn alle Pakete zurück sind. Die beiden Einzelaufträge für m = 8 und 9 sind gestrichen.
+
+## Nachtrag 15.12.2026, 23:10: Pakete A9-2, A8-1, A8-2; alle Pakete zurück
+
+**ChatGPT, A9-2** (`chatgpt-4m-paket-a9-2.md`, nicht gegengelesen): Von 12 Zuständen mit Δ = 1 fallen 7: die fünf Musterprofile, außerdem (6,8,13,0,3) und (6,9,14,0,3).
+- (6,8,13,0,3): Im stabilen Zweig ist die konstante Hülle höchstens 19-dimensional (HULL). Ein Transport vom speziellen Scheibenanker zu einem generischen Anker (nur bei j = 0) liefert einen konstanten Zweikern. Damit gilt Q20-hull, also dim R⁺ ≥ 20.
+- (6,11,16,1,s): q = 5 fällt durch ein Rang-eins-Scheibenlemma.
+- (7,11,16,0,2) bei q = 7, γ = 0: Es gilt 18 ≤ d ≤ 20, und alle drei Werte fallen über die Kommutationsdimension 43.
+- Offen bleiben (6,10,15,1,s) für s = 1, 2, (6,11,16,1,s) bei q = 6 und (7,11,16,0,2) bei q = 5, 6 sowie bei q = 7, γ = 1.
+
+**nachgerechnet (von Hand):**
+- PZ9 l − q ≤ 4ρ − 18 und dim J₀ = 2q − 9.
+- Konstanter Fall: SV 27 − l gegen 15 bzw. 12.
+- dim J(T) = 1 + 2 = 3 und g = 6 = dim S_Z ⊗ J(T).
+- Teilkern bei l = 10: t = 2, also 7 ≥ 7 (nur Gleichheit); bei l = 11: t = 3, e = 1.
+- Kommutation: 27 + 16 = 43, 80 − 40 = 40, Rang 6 − (4 − e₀)(3 − e₀)/2 = 5, 3, 0. Damit 44 > 43, 43 = 43 (Kernschluss) und 45 > 43.
+- HULL: 9 + 8 + 2 = 19 < 20.
+
+Alles stimmt.
+
+**ChatGPT, A8-1** (`chatgpt-4m-paket-a8-1.md`, nicht gegengelesen): 13 von 15 konstanten Zuständen fallen, wie in der Sichtung vom 15.12. vorhergesehen. Sieben fallen über Q20: 8 + l ≤ 18 < 20. Sechs fallen über die Wurzel-Starrheit: d ≥ 6 gegen d ≤ 5. Offen bleiben (7,9,15,0,1) und (7,10,16,0,1).
+- Neu ist eine Zeilenzählung ohne Ausschluss: Die statischen Zeilen tragen mindestens 2(8 + l), die bewegten mindestens 24 − l. Der Überschuss ist genau λ = 10 − l, also 34/16 oder 35/15 bzw. genau 36/14.
+
+**nachgerechnet:**
+- dim ℒ = 24 − l, dim 𝒦 = 18.
+- WS8: 3(8 − 6) = 6 > 5.
+- CDIM-Rest: 24 + h − 20 = 19 bzw. 20.
+- ROW: 50 − 2(8 + l) − (24 − l) = 10 − l.
+
+**ChatGPT, A8-2** (`chatgpt-4m-paket-a8-2.md`, nicht gegengelesen): Von 18 Zuständen mit Δ = 1 fallen 11, offen bleiben 7. Offen sind (5,7,12,1,1) bei q = 5, e = 2 und (5,5,10,0,3) bei q = 4, γ = 0, e = 2. Außerdem bleiben alle fünf nachträglich zugeteilten Zweige offen: (6,8,13,0,2), (6,9,14,0,2), (6,10,15,0,2), (6,10,15,1,0) und (6,10,15,1,1).
+
+Neu sind zwei Werkzeuge:
+- **(HH):** Wurzel-Starrheit und Q20 auf der konstanten Hülle: Aus 8 + l + e < 20 folgt ρ + e ≥ 7.
+- **(QZ):** Quadratische Injektivität auf einer konstanten Scheibe unter der Bedingung (AZ). Bei einer Zweierscheibe folgt q ≥ 6.
+
+**nachgerechnet:**
+- PZ8 g ≤ 4ρ − 16.
+- dim K_{Z*} = 10 − (4 − a)(5 − a)/2, also 7, 9, 10 und damit 14, 18, 20.
+- Trägerbilanz (TR8) in beiden Tabellen von §7.1.
+- Sterntabelle §7.2: t, r_rel = 2t − (l − ρ) und 8 − t.
+- Bilanz 11 + 7 = 18.
+
+Alles stimmt.
+
+**Querbezug:** A8-2 (HH) und A9-2 (Q20-hull) haben dieselbe Idee unabhängig voneinander gefunden. Sie beruht darauf, dass der kleinste konstante Raum über R_z eine Produktauswertung mit SN trägt und dass Q20 nur konstante Relationen braucht.
+
+**Stand:** Alle acht Pakete sind zurück. Es bleiben 5 Zustände bei m = 9 und 9 bei m = 8: 2 mit Δ = 0 und 7 mit Δ = 1. Gegenlesung gebündelt je m, wie vereinbart: `auftrag-opus-gegenlesung-4m-m9.md` und `auftrag-opus-gegenlesung-4m-m8.md`. Weitere Angriffe auf die Reste erst danach, denn sie würden auf HH, QZ, Q20-hull und dem Transport aufbauen.
