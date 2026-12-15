@@ -7591,3 +7591,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: drei ChatGPT-Läufe im Abo, eine Opus-Sitzung (Etappe 5); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierzigster Teil: n = 4 ab m = 6 in Lean, Gerüst ⟨4,2,5⟩, zwei Gegenlesungen, vier Lean-Aufträge
+
+- #1222, #1223, #1224, #1225, #1226 gemergt.
+- #1222: `n4_rank_ge_six`, 6m + 2 ≤ R_K(⟨4,2,m⟩) für jeden Körper und alle m ≥ 6, in Lean (Erkundung, nicht geprüft). #1224 (E1): Gerüst für ⟨4,2,5⟩ ≥ 32, Endsatz `n425_rank_ge` mit den Hypothesen `SatzA425`, `SatzC425`; Q1 in Lean.
+- #1226 (Opus): (KW), (AK), (DS), (SB) und (ZS) aus dem Moonshot ⟨4,2,10⟩ tragen, für jede Länge 6m + e. #1225 (Opus): alle Ausschlüsse aus „A₁₀, Defektträger“ tragen.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-lean-425-e3.md` und `-e5.md` (sofort), `-e2.md` und `-e4.md` (nach E3), `erkundung/n2n/auftrag-chatgpt-moonshot-steigung-n4.md` (im Chat weitergegeben).
+- `stand.yml` und Landkarte (Stränge 5, 6) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: drei Opus-Sitzungen (E1, zwei Gegenlesungen); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
