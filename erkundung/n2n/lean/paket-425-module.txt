@@ -54,3 +54,7 @@ n2n/lean/paket-425/T425Transporter.lean
 n2n/lean/paket-425/T425Transfer.lean
 n2n/lean/paket-425/T425Generic.lean
 n2n/lean/paket-425/T425Dual.lean
+
+# Etappe E2: Satz C für 5-6b (C1–C6), Koszul-Algebra und Anschluss an E3 und den Endsatz
+n2n/lean/paket-425/C425Koszul.lean
+n2n/lean/paket-425/C425Satz.lean
