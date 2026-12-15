@@ -57,7 +57,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (14.12.2026, 16 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **524.** Der nächste ist der **525.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **525.** Der nächste ist der **526.**
 
 ### Entscheidungen von Justus (14.12.)
 
@@ -96,3 +96,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **14.12., 22 Uhr (Nachtrag):** #1179, #1180 gemergt. Beweisfassung ⟨4,2,m⟩ (ChatGPT) abgelegt; Auftrag Fable-Gesamtlesung abgelegt. Neon-Lesungen alle aus einer Sitzung. Palomar: eine Einreichung je Repo gleichzeitig. Dots Vorschlag zu Strang 8 im LOG 521. Nächster LOG-Teil: der 522.
 - **14.12., 22:30 Uhr:** #1182 gemergt. Moonshots abgelegt: ⟨4,2,m⟩ für alle m ≥ 10 (ChatGPT, nachgerechnet, nicht gegengelesen; Gegenlesungsauftrag abgelegt), ⟨5,2,5⟩ Teilresultat, geparkt. Fable-Gesamtlesung als #1183. Nächster LOG-Teil: der 524.
 - **14.12., 23 Uhr:** #1183 bis #1185 gemergt. Gemini-Rückmeldung und Dots Ziele abgelegt; Fable-Auftrag Grundfragen abgelegt (nach der Gegenlesung n4 alle m). Nächster LOG-Teil: der 525.
+- **15.12., morgens:** #1187 gemergt, #1188 (Fable-Grundfragen) offen. ChatGPT n = 6 abgelegt. Vier Aufträge abgelegt (zweite Familie, Modellabgleich, Hesse-Superatom, Lean n = 4). Stufe-17-Entwurf um die Reihenfolge der Einträge ergänzt. Nächster LOG-Teil: der 526.
