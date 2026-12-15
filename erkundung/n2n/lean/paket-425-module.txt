@@ -42,3 +42,7 @@ n2n/lean/paket-n4/N4Small.lean
 # Satz C für 5-6b als benannten Hypothesen
 n2n/lean/paket-425/E425Profile.lean
 n2n/lean/paket-425/E425End.lean
+
+# Etappe E5: Satz Z (Spurlemma, Z1–Z6, Abstieg der Nullteiler) und Anschluss an die Normalform
+n2n/lean/paket-425/Z425.lean
+n2n/lean/paket-425/Z425Alg.lean
