@@ -7741,3 +7741,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Ergebnis: Die Schranke lautet (n + s − 1)(1 + 1/(f(K,n,s) − 1))m. Exakt eingesetzt ergibt sie bei ⟨3,3,m⟩ über 𝔽₂ 245/44 und bei ⟨n,2,m⟩ (n + 1)(1 + 1/K^n). Beides liegt unter 6 bzw. unter n + 2. Der Vorbehalt der Literaturwache zu Satz F entfällt.
 - `stand.yml`, Landkarte, Lesenotiz nachgeführt; `erkundung/stand_check.py` ohne Befund. Verbrauch: keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechsundfünfzigster Teil: die letzten sechs Profile bei ⟨4,2,10⟩, zwei Aufträge
+
+- #1261, #1263, #1264 gemergt.
+- Abgelegt: `erkundung/n2n/chatgpt-4210-rest6-kopplung.md` (ChatGPT, Kopplung nach Peng–Wu). Alle sechs Restprofile bei Länge 62 sind danach ausgeschlossen. Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md` mit dem, was der Begleitchat nachgerechnet hat.
+- `stand.yml`: neuer Eintrag `n4210-63` (R ≥ 63, Marke nur Prosa, Bedingungen im Hinweis). Landkarte nachgeführt.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4210-rest6.md`, `erkundung/n2n/auftrag-opus-kette-4210-63.md`.
+- `erkundung/stand_check.py` ohne Befund. Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
