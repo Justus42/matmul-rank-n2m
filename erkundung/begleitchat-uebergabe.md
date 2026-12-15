@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **566.** Der nächste ist der **567.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **567.** Der nächste ist der **568.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -69,6 +69,8 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 ### Offene Aufträge
 
 - Claude Code (Opus): Gegenlesung ⟨5,2,5⟩ Länge 38, 47 → 19.
+- Claude Code (Opus): Familie ⟨4,2,m⟩ ≥ 6m + 3, Bestandsaufnahme.
+- Antigravity (Neon, hoch): Yangs Lemmata 10 und 11.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
@@ -122,3 +124,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 17:45:** Filterprüfung Länge 63 an Opus statt Astra (Astra für neue Ansätze). Nächster LOG-Teil: der 565.
 - **15.12., 17:50:** Strang 7 (⟨5,2,5⟩, Länge 38) wieder aufgenommen. Nächster LOG-Teil: der 566.
 - **15.12., 18:10:** ⟨5,2,5⟩ 47 → 19 (ChatGPT), Gegenlesung an Opus. Länge 63: Filter durch Opus bestätigt, Schlupf 0 25 → 15, Strang pausiert. Nächster LOG-Teil: der 567.
+- **15.12., 18:20:** Aufträge Familie ⟨4,2,m⟩ (Opus) und Yangs Lemmata 10/11 (Antigravity). Nächster LOG-Teil: der 568.

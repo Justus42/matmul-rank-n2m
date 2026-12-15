@@ -7826,3 +7826,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-525-werkzeuge.md`.
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: zwei ChatGPT-Läufe im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebenundsechzigster Teil: Familie ⟨4,2,m⟩ und Yangs Lemmata
+
+- #1283 und #1284 gemergt.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-familie-4m-yang2.md`. Das ist eine Bestandsaufnahme, ob die Methode von m = 10 eine Familie R(⟨4,2,m⟩) ≥ 6m + 3 trägt: m-Abhängigkeit der Glieder, Filter für m = 6–14, Obergrenzen. Dazu `erkundung/n2n/auftrag-antigravity-yang-lemmata-10-11.md` für die bisher ungelesene Herkunft von (3)/(11) der Produktvariante.
+- `erkundung/stand_check.py` ohne Befund.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
