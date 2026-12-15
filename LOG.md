@@ -7923,3 +7923,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4213-4214.md`, `erkundung/format-npm/auftrag-opus-gegenlesung-stapleton-plus-zwei.md`, `erkundung/n2n/auftrag-chatgpt-4212-rest.md`.
 - Verbrauch: drei ChatGPT-Läufe im Abo; ein Sichtungslauf unter einer Sekunde; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneunundsiebzigster Teil: m = 12, Gegenlesungen m = 13, 14 und Stapleton + 2
+
+- #1305 gemergt. Opus-Gegenlesungen (eigene PRs): ⟨4,2,13⟩ und ⟨4,2,14⟩ tragen (#1306), Stapleton + 2 trägt (#1307).
+- Abgelegt: `erkundung/n2n/chatgpt-4212-rest.md` (ChatGPT): R(⟨4,2,12⟩) ≥ 75, nur Prosa; Arithmetik vom Begleitchat nachgerechnet.
+- Sichtungsprogramm `erkundung/n2n/begleitchat-hk-teilraum/rest_klein.py` mit Ausgabe: grobe Restlisten für m = 6–11.
+- Rangkatalog: ⟨4,2,13⟩ und ⟨4,2,14⟩ jetzt „gegengelesen“, ⟨4,2,12⟩ unten 75 „nur Prosa“. Lesenotizen, Landkarte und `erkundung/stand.yml` nachgeführt.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4212.md`, `erkundung/n2n/auftrag-chatgpt-4211-rest.md`.
+- Verbrauch: ein ChatGPT-Lauf im Abo, zwei Opus-Sitzungen; ein Sichtungslauf unter einer Minute; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
