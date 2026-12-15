@@ -464,6 +464,18 @@
         "koerper": {
           "$ref": "#/$defs/text"
         },
+        "deckt": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "allgemein",
+              "ungerade",
+              "char2"
+            ]
+          },
+          "description": "Schalterstellungen, für die der Eintrag über jedem Körper der Klasse gilt: allgemein = jeder Körper, ungerade = 2 ≠ 0, char2 = Charakteristik 2"
+        },
         "unten_marke": {
           "$ref": "#/$defs/marke"
         },

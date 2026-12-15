@@ -38,6 +38,7 @@ Bezeichnungen: R_K(⟨n,2,m⟩) ist der Tensorrang über dem Körper K. Die „S
 | 9 Katalogabgleich und Export | Abgleich mit Leaps in Bounds und Lille | gerechnet, nichts gemeldet |
 | 10 Flip-Graph und Diagnose | Suche nach kürzeren Verfahren | kein Treffer |
 | 11 Literaturwachen | Vorwegnahme durch andere | kein Fund in den gelesenen Quellen |
+| 12 ⟨n,p,m⟩ mit p ≥ 3 | R ≥ (n+p)m + n − 1 | nur Prosa, Arithmetik nachgerechnet |
 
 ---
 
@@ -308,6 +309,16 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
 - **Sackgassen:** keine.
 
 ---
+
+## 12. ⟨n,p,m⟩ mit p ≥ 3
+
+- **Frage:** Lässt sich Stapletons allgemeine Schranke R(⟨n,p,m⟩) ≥ (n+p)m + n − 2 (n ≥ 4, p ≥ 3, Zenodo 24732045) über jedem Körper um eins verbessern?
+- **Bester Stand:** Beweisentwurf für (n+p)m + n − 1, alle n ≥ 4, p ≥ 3, m ≥ 4 mit (p − 1)m ≥ n − 1 (ChatGPT-Moonshot, von Justus gestartet, **nur Prosa**). Werkzeuge: Dualinklusion für alle inneren Richtungen, Restbudget auf einem Segre-Schnitt, Zweikernbarriere für beliebige innere Dimension; bei n = 4, p = 3 Büschel-Normalform wie G8. Die Arithmetik in §6 und §7 hat der Begleitchat nachgerechnet, die Bausteine nicht. Kein bekannter Einzelwert bei 334, 344, 444 wird gehoben (⟨4,4,3⟩: 31, Peng–Wu 32). Bläser 2003 und 1999 liegen darunter.
+- **Maßgebliche Dateien:**
+  - `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
+  - `erkundung/format-npm/begleitchat-lesenotiz-stapleton-plus-eins.md`
+- **Offen:** Gegenlesung (Opus) und Literaturwache (ChatGPT) beauftragt.
+- **Sackgassen:** keine.
 
 ## Wo sonst nachsehen
 
