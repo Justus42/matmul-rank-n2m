@@ -1,0 +1,299 @@
+=== m=6: (ZB) base 168 slack {0: 73, 1: 56, 2: 32, 3: 6, 4: 1}; family states 94; HK 91; begleitchat rough 78
+    Lemma-1 check (s>=2 => upsilon<=2 in (ZB) base): True; max upsilon at s<=1: 4
+    classes: {'M:E': 1, 'M:K': 1, 'M:S1': 8, 'M:SL': 2, 'N': 54, 'Z': 28}
+    after number tests: 66 profiles, slack {0: 10, 1: 29, 2: 21, 3: 5, 4: 1}
+    N     (3, 3, 7, 1, 1) ups 2 k 5 j 2 t [0] kappa 2 n 5 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    M:S1  (3, 3, 8, 1, 1) ups 1 k 5 j 2 t [0, 1] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=3: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (3, 3, 8, 1, 2) ups 1 k 4 j 1 t [1] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=3: VZ, B_z in J0, FR-constant
+    M:S1  (3, 3, 8, 2, 0) ups 1 k 6 j 3 t [0] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=3: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (3, 3, 8, 2, 1) ups 1 k 5 j 2 t [0] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=3: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:K   (3, 4, 8, 1, 1) ups 2 k 5 j 2 t [1] kappa 1 n 5 states D2:g[0, 1] | KL, R3 tight d_pair=1, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3
+    M:SL  (3, 4, 8, 1, 2) ups 2 k 4 j 1 t [1] kappa 1 n 5 states D2:g[0, 1] | c'=1: SL-line, R3 tight d_pair=1, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    N     (3, 5, 8, 1, 1) ups 3 k 5 j 2 t [1] kappa 1 n 5 states D2:g[0, 1] D3 | Delta>=3 possible (upsilon=3); no test
+    N     (3, 5, 9, 1, 1) ups 2 k 5 j 2 t [1, 2] kappa 0 n 5 states D2:g[0, 1] | kappa=0 but s<=1: P5 unavailable
+    M:SL  (3, 5, 9, 1, 2) ups 2 k 4 j 1 t [2] kappa 0 n 5 states D2:g[0, 1] | c'=1: KL/SL-line, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:E   (3, 5, 9, 2, 0) ups 2 k 6 j 3 t [1] kappa 0 n 5 states D2:g[0, 1] | image plane, ker H'=0, c=2, E1 invariant of dim 7 with codim-2 cut: SN
+    N     (3, 5, 9, 2, 1) ups 2 k 5 j 2 t [1] kappa 0 n 5 states D2:g[0, 1] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (3, 6, 9, 1, 1) ups 3 k 5 j 2 t [2] kappa 0 n 5 states D2:g[0, 1] D3 | Delta>=3 possible (upsilon=3); no test
+    N     (3, 6, 10, 2, 1) ups 2 k 5 j 2 t [2] kappa -1 n 5 states D2:g[0, 1] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (3, 7, 9, 1, 1) ups 4 k 5 j 2 t [2] kappa 0 n 5 states D2:g[0, 1] D3 D4 | Delta>=3 possible (upsilon=4); no test
+    N     (3, 7, 10, 2, 1) ups 3 k 5 j 2 t [2] kappa -1 n 5 states D2:g[0, 1] D3 | Delta>=3 possible (upsilon=3); no test
+    N     (3, 7, 11, 2, 1) ups 2 k 5 j 2 t [2, 3] kappa -2 n 5 states D2:g[0, 1] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (4, 4, 9, 0, 2) ups 1 k 4 j 0 t [1] kappa 3 n 4 states D1:g[0, 1] | dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=3: support bound not tight (ceil(g/2)=1, cap 2, d=1, J0=0); q=4: zero loss, FR-constant
+    N     (4, 4, 9, 1, 0) ups 1 k 6 j 2 t [0] kappa 3 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=0, 2dimJ0=4, 4s<=m)
+    N     (4, 4, 9, 1, 1) ups 1 k 5 j 1 t [0] kappa 3 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=0, 2dimJ0=4, 4s<=m)
+    N     (4, 5, 9, 0, 2) ups 2 k 4 j 0 t [1] kappa 3 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 5, 10, 0, 2) ups 1 k 4 j 0 t [1, 2] kappa 2 n 4 states D1:g[0, 1] | dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=3: support bound not tight (ceil(g/2)=1, cap 2, d=1, J0=0); q=4: zero loss, FR-constant
+    N     (4, 5, 10, 1, 0) ups 1 k 6 j 2 t [1] kappa 2 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=1, 2dimJ0=4, 4s<=m)
+    N     (4, 5, 10, 1, 1) ups 1 k 5 j 1 t [1] kappa 2 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=1, 2dimJ0=4, 4s<=m)
+    N     (4, 6, 10, 0, 2) ups 2 k 4 j 0 t [2] kappa 2 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 6, 10, 1, 0) ups 2 k 6 j 2 t [1] kappa 2 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 6, 10, 1, 1) ups 2 k 5 j 1 t [1] kappa 2 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 6, 11, 1, 0) ups 1 k 6 j 2 t [1, 2] kappa 1 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=2, 2dimJ0=4, 4s<=m)
+    N     (4, 6, 11, 1, 1) ups 1 k 5 j 1 t [1, 2] kappa 1 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=2, 2dimJ0=4, 4s<=m)
+    N     (4, 6, 11, 2, 0) ups 1 k 6 j 2 t [1] kappa 1 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=2, 2dimJ0=4, 4s<=m)
+    N     (4, 6, 11, 2, 1) ups 1 k 5 j 1 t [1] kappa 1 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=2, 2dimJ0=4, 4s<=m)
+    N     (4, 7, 11, 1, 0) ups 2 k 6 j 2 t [2] kappa 1 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 7, 11, 1, 1) ups 2 k 5 j 1 t [2] kappa 1 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 7, 12, 1, 0) ups 1 k 6 j 2 t [2, 3] kappa 0 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=3, 2dimJ0=4, 4s<=m)
+    N     (4, 7, 12, 1, 1) ups 1 k 5 j 1 t [2, 3] kappa 0 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=3, 2dimJ0=4, 4s<=m)
+    N     (4, 7, 12, 2, 0) ups 1 k 6 j 2 t [2] kappa 0 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=3, 2dimJ0=4, 4s<=m)
+    N     (4, 7, 12, 2, 1) ups 1 k 5 j 1 t [2] kappa 0 n 4 states D1:g[0, 1] | dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=3, 2dimJ0=4, 4s<=m)
+    N     (4, 8, 11, 1, 0) ups 3 k 6 j 2 t [2] kappa 1 n 4 states D1:g[0, 1] D2:g[0, 1, 2] D3 | Delta>=3 possible (upsilon=3); no test
+    N     (4, 8, 11, 1, 1) ups 3 k 5 j 1 t [2] kappa 1 n 4 states D1:g[0, 1] D2:g[0, 1, 2] D3 | Delta>=3 possible (upsilon=3); no test
+    N     (4, 8, 12, 1, 0) ups 2 k 6 j 2 t [2, 3] kappa 0 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 8, 12, 1, 1) ups 2 k 5 j 1 t [2, 3] kappa 0 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 8, 12, 2, 0) ups 2 k 6 j 2 t [2] kappa 0 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 8, 12, 2, 1) ups 2 k 5 j 1 t [2] kappa 0 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    M:S1  (4, 8, 13, 1, 1) ups 1 k 5 j 1 t [2, 3, 4] kappa -1 n 4 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (4, 8, 13, 2, 0) ups 1 k 6 j 2 t [2, 3] kappa -1 n 4 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (4, 8, 13, 2, 1) ups 1 k 5 j 1 t [2, 3] kappa -1 n 4 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (4, 8, 13, 3, 0) ups 1 k 6 j 2 t [2] kappa -1 n 4 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    N     (5, 5, 10, 0, 1) ups 1 k 5 j 0 t [0] kappa 5 n 3 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (5, 5, 11, 0, 1) ups 0 k 5 j 0 t [0, 1] kappa 4 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (5, 6, 11, 0, 1) ups 1 k 5 j 0 t [1] kappa 4 n 3 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (5, 6, 12, 0, 1) ups 0 k 5 j 0 t [1, 2] kappa 3 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (5, 6, 12, 1, 0) ups 0 k 6 j 1 t [1] kappa 3 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (5, 7, 11, 0, 1) ups 2 k 5 j 0 t [1] kappa 4 n 3 states D0:g[0] D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [0, 1, 2]
+    N     (5, 7, 12, 0, 1) ups 1 k 5 j 0 t [1, 2] kappa 3 n 3 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (5, 7, 12, 1, 0) ups 1 k 6 j 1 t [1] kappa 3 n 3 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (5, 7, 13, 0, 1) ups 0 k 5 j 0 t [1, 2, 3] kappa 2 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (5, 7, 13, 1, 0) ups 0 k 6 j 1 t [1, 2] kappa 2 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (5, 8, 12, 0, 1) ups 2 k 5 j 0 t [2] kappa 3 n 3 states D0:g[0] D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [0, 1, 2]
+    N     (5, 8, 13, 0, 1) ups 1 k 5 j 0 t [2, 3] kappa 2 n 3 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (5, 8, 13, 1, 0) ups 1 k 6 j 1 t [2] kappa 2 n 3 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (5, 8, 14, 0, 1) ups 0 k 5 j 0 t [2, 3, 4] kappa 1 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (5, 8, 14, 1, 0) ups 0 k 6 j 1 t [2, 3] kappa 1 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 6, 12, 0, 0) ups 0 k 6 j 0 t [0] kappa 6 n 2 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 7, 13, 0, 0) ups 0 k 6 j 0 t [1] kappa 5 n 2 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 8, 13, 0, 0) ups 1 k 6 j 0 t [1] kappa 5 n 2 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (6, 8, 14, 0, 0) ups 0 k 6 j 0 t [1, 2] kappa 4 n 2 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    dropped by number tests: (2, 2, 6, 1, 2)[G5], (2, 2, 6, 1, 3)[G5], (2, 2, 6, 2, 0)[G5], (2, 2, 6, 2, 1)[G5], (2, 3, 7, 2, 1)[G5], (2, 3, 7, 2, 2)[G5], (2, 4, 8, 2, 2)[G5], (3, 3, 7, 0, 3)[HK], (3, 3, 8, 0, 3)[HK], (3, 6, 10, 1, 1)[kappa<0], (3, 6, 10, 2, 0)[plane block rank (l-rho=3 > 2(rho-2))], (3, 7, 10, 1, 1)[kappa<0], (3, 7, 11, 1, 1)[kappa<0], (4, 6, 11, 0, 2)[HK], (4, 7, 13, 1, 0)[FR/SV on the constant state], (4, 7, 13, 1, 1)[FR/SV on the constant state], (4, 7, 13, 2, 0)[FR/SV on the constant state], (4, 7, 13, 2, 1)[FR/SV on the constant state], (4, 7, 13, 3, 0)[FR/SV on the constant state], (4, 8, 13, 1, 0)[kappa<0], (4, 8, 14, 1, 0)[FR/SV on the constant state], (4, 8, 14, 1, 1)[FR/SV on the constant state], (4, 8, 14, 2, 0)[FR/SV on the constant state], (4, 8, 14, 2, 1)[FR/SV on the constant state], (4, 8, 14, 3, 0)[FR/SV on the constant state], (5, 5, 11, 1, 0)[FR/SV on the constant state], (5, 7, 13, 2, 0)[FR/SV on the constant state], (5, 8, 14, 2, 0)[FR/SV on the constant state]
+=== m=7: (ZB) base 215 slack {0: 106, 1: 73, 2: 34, 3: 2}; family states 85; HK 77; begleitchat rough 65
+    Lemma-1 check (s>=2 => upsilon<=2 in (ZB) base): True; max upsilon at s<=1: 3
+    classes: {'M:E': 3, 'M:K': 3, 'M:K0': 1, 'M:S1': 7, 'M:SL': 4, 'N': 38, 'Z': 29}
+    after number tests: 56 profiles, slack {0: 9, 1: 23, 2: 22, 3: 2}
+    M:K   (3, 3, 7, 1, 2) ups 2 k 5 j 2 t [0] kappa 2 n 6 states D2:g[0, 1] | KL, R3 tight d_pair=0, c=1, kappa=2, chain [8, 6, 4, 2]: K7 on E1 (dim 6) with E3∩B (dim 1)
+    M:K   (3, 4, 8, 1, 2) ups 2 k 5 j 2 t [1] kappa 1 n 6 states D2:g[0, 1] | KL, R3 tight d_pair=1, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4
+    M:SL  (3, 4, 8, 1, 3) ups 2 k 4 j 1 t [1] kappa 1 n 6 states D2:g[0, 1] | c'=1: SL-line, R3 tight d_pair=1, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:K0  (3, 5, 9, 1, 2) ups 2 k 5 j 2 t [2] kappa 0 n 6 states D2:g[0, 1] | KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+    M:SL  (3, 5, 9, 1, 3) ups 2 k 4 j 1 t [2] kappa 0 n 6 states D2:g[0, 1] | c'=1: KL/SL-line, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:E   (3, 5, 9, 2, 0) ups 2 k 7 j 4 t [1] kappa 0 n 6 states D2:g[0, 1] | image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    M:E   (3, 5, 9, 2, 1) ups 2 k 6 j 3 t [1] kappa 0 n 6 states D2:g[0, 1] | image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    N     (3, 6, 10, 2, 2) ups 2 k 5 j 2 t [2] kappa -1 n 6 states D2:g[0] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (3, 7, 11, 2, 2) ups 2 k 5 j 2 t [3] kappa -2 n 6 states D2:g[0] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    M:S1  (4, 4, 9, 0, 3) ups 1 k 4 j 0 t [1] kappa 3 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: zero loss, FR-constant
+    N     (4, 4, 9, 1, 1) ups 1 k 6 j 2 t [0] kappa 3 n 5 states D1:g[0, 1] | dimS<=1: open; q=4: VZ gives no contradiction (g=0, 2dimJ0=2, 4s<=m)
+    M:S1  (4, 4, 9, 1, 2) ups 1 k 5 j 1 t [0] kappa 3 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, B_z in J0, FR-constant
+    N     (4, 5, 9, 0, 3) ups 2 k 4 j 0 t [1] kappa 3 n 5 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (4, 5, 10, 1, 1) ups 1 k 6 j 2 t [1] kappa 2 n 5 states D1:g[0, 1] | dimS<=1: open; q=4: VZ gives no contradiction (g=1, 2dimJ0=2, 4s<=m)
+    M:S1  (4, 5, 10, 1, 2) ups 1 k 5 j 1 t [1] kappa 2 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, B_z in J0, FR-constant
+    N     (4, 6, 10, 1, 1) ups 2 k 6 j 2 t [1] kappa 2 n 5 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    M:S1  (4, 6, 11, 1, 1) ups 1 k 6 j 2 t [1, 2] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (4, 6, 11, 1, 2) ups 1 k 5 j 1 t [2] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, B_z in J0, FR-constant
+    M:S1  (4, 6, 11, 2, 0) ups 1 k 7 j 3 t [1] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (4, 6, 11, 2, 1) ups 1 k 6 j 2 t [1] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:K   (4, 7, 11, 1, 1) ups 2 k 6 j 2 t [2] kappa 1 n 5 states D2:g[0, 1] | KL, R3 tight d_pair=2, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3
+    M:SL  (4, 7, 11, 1, 2) ups 2 k 5 j 1 t [2] kappa 1 n 5 states D2:g[0, 1] | c'=1: SL-line, R3 tight d_pair=2, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    N     (4, 8, 11, 1, 1) ups 3 k 6 j 2 t [2] kappa 1 n 5 states D2:g[0, 1] D3 | Delta>=3 possible (upsilon=3); no test
+    N     (4, 8, 12, 1, 1) ups 2 k 6 j 2 t [2, 3] kappa 0 n 5 states D2:g[0, 1] | kappa=0 but s<=1: P5 unavailable
+    M:SL  (4, 8, 12, 1, 2) ups 2 k 5 j 1 t [3] kappa 0 n 5 states D2:g[0, 1] | c'=1: KL/SL-line, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:E   (4, 8, 12, 2, 0) ups 2 k 7 j 3 t [2] kappa 0 n 5 states D2:g[0, 1] | image plane, ker H'=0, c=2, E1 invariant of dim 7 with codim-2 cut: SN
+    N     (4, 8, 12, 2, 1) ups 2 k 6 j 2 t [2] kappa 0 n 5 states D2:g[0, 1] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (4, 9, 12, 1, 1) ups 3 k 6 j 2 t [3] kappa 0 n 5 states D2:g[0, 1] D3 | Delta>=3 possible (upsilon=3); no test
+    N     (4, 9, 13, 2, 1) ups 2 k 6 j 2 t [3] kappa -1 n 5 states D2:g[0, 1] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (5, 5, 10, 0, 2) ups 1 k 5 j 0 t [0] kappa 5 n 4 states D1:g[0, 1] | dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=4: support bound not tight (ceil(g/2)=1, cap 3, d=1, J0=1); q=5: zero loss, FR-constant
+    N     (5, 6, 11, 0, 2) ups 1 k 5 j 0 t [1] kappa 4 n 4 states D1:g[0, 1] | dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=4: support bound not tight (ceil(g/2)=1, cap 3, d=1, J0=1); q=5: zero loss, FR-constant
+    N     (5, 7, 12, 0, 2) ups 1 k 5 j 0 t [2] kappa 3 n 4 states D1:g[0, 1] | dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=4: support bound not tight (ceil(g/2)=2, cap 3, d=1, J0=1); q=5: zero loss, FR-constant
+    N     (5, 7, 12, 1, 0) ups 1 k 7 j 2 t [1] kappa 3 n 4 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=2, 2dimJ0=6, 4s<=m)
+    N     (5, 7, 12, 1, 1) ups 1 k 6 j 1 t [1] kappa 3 n 4 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=2, 2dimJ0=6, 4s<=m)
+    N     (5, 8, 12, 0, 2) ups 2 k 5 j 0 t [2] kappa 3 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (5, 8, 13, 0, 2) ups 1 k 5 j 0 t [2, 3] kappa 2 n 4 states D1:g[0, 1] | dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=4: support bound not tight (ceil(g/2)=2, cap 3, d=1, J0=1); q=5: zero loss, FR-constant
+    N     (5, 8, 13, 1, 0) ups 1 k 7 j 2 t [2] kappa 2 n 4 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=3, 2dimJ0=6, 4s<=m)
+    N     (5, 8, 13, 1, 1) ups 1 k 6 j 1 t [2] kappa 2 n 4 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=3, 2dimJ0=6, 4s<=m)
+    N     (5, 9, 13, 0, 2) ups 2 k 5 j 0 t [3] kappa 2 n 4 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (5, 9, 13, 1, 0) ups 2 k 7 j 2 t [2] kappa 2 n 4 states D0:g[0] D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [0, 1, 2]
+    N     (5, 9, 13, 1, 1) ups 2 k 6 j 1 t [2] kappa 2 n 4 states D0:g[0] D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [0, 1, 2]
+    N     (5, 9, 14, 1, 0) ups 1 k 7 j 2 t [2, 3] kappa 1 n 4 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (5, 9, 14, 1, 1) ups 1 k 6 j 1 t [2, 3] kappa 1 n 4 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (5, 9, 14, 2, 0) ups 1 k 7 j 2 t [2] kappa 1 n 4 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=4, 2dimJ0=6, 4s<=m)
+    N     (5, 9, 14, 2, 1) ups 1 k 6 j 1 t [2] kappa 1 n 4 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=4, 2dimJ0=6, 4s<=m)
+    N     (5, 9, 15, 1, 0) ups 0 k 7 j 2 t [2, 3, 4] kappa 0 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (5, 9, 15, 1, 1) ups 0 k 6 j 1 t [2, 3, 4] kappa 0 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 6, 12, 0, 1) ups 0 k 6 j 0 t [0] kappa 6 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 7, 13, 0, 1) ups 0 k 6 j 0 t [1] kappa 5 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 8, 13, 0, 1) ups 1 k 6 j 0 t [1] kappa 5 n 3 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (6, 8, 14, 0, 1) ups 0 k 6 j 0 t [1, 2] kappa 4 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 8, 14, 1, 0) ups 0 k 7 j 1 t [1] kappa 4 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 9, 14, 0, 1) ups 1 k 6 j 0 t [2] kappa 4 n 3 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (6, 9, 15, 0, 1) ups 0 k 6 j 0 t [2, 3] kappa 3 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 9, 15, 1, 0) ups 0 k 7 j 1 t [2] kappa 3 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (7, 9, 15, 0, 0) ups 0 k 7 j 0 t [1] kappa 6 n 2 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    dropped by number tests: (2, 2, 6, 1, 3)[G5], (2, 2, 6, 1, 4)[HK], (2, 2, 6, 2, 1)[G5], (2, 2, 6, 2, 2)[G5], (2, 3, 7, 2, 2)[G5], (2, 3, 7, 2, 3)[G5], (2, 4, 8, 2, 3)[G5], (3, 3, 7, 0, 4)[HK], (3, 6, 10, 2, 1)[plane block rank (l-rho=3 > 2(rho-2))], (4, 5, 10, 0, 3)[HK], (4, 6, 10, 0, 3)[HK], (4, 6, 11, 0, 3)[HK], (4, 9, 13, 1, 1)[kappa<0], (4, 9, 13, 2, 0)[plane block rank (l-rho=5 > 2(rho-2))], (5, 7, 13, 0, 2)[FR/SV on the constant state], (5, 7, 13, 1, 0)[FR/SV on the constant state], (5, 7, 13, 1, 1)[FR/SV on the constant state], (5, 7, 13, 2, 0)[FR/SV on the constant state], (5, 7, 13, 2, 1)[FR/SV on the constant state], (5, 8, 14, 0, 2)[HK], (5, 8, 14, 1, 0)[FR/SV on the constant state], (5, 8, 14, 1, 1)[FR/SV on the constant state], (5, 8, 14, 2, 0)[FR/SV on the constant state], (5, 8, 14, 2, 1)[FR/SV on the constant state], (5, 9, 14, 0, 2)[HK], (5, 9, 15, 0, 2)[HK], (5, 9, 15, 2, 0)[FR/SV on the constant state], (5, 9, 15, 2, 1)[FR/SV on the constant state], (5, 9, 15, 3, 0)[FR/SV on the constant state]
+=== m=8: (ZB) base 254 slack {0: 135, 1: 84, 2: 35}; family states 67; HK 58; begleitchat rough 54
+    Lemma-1 check (s>=2 => upsilon<=2 in (ZB) base): True; max upsilon at s<=1: 2
+    classes: {'M:E': 4, 'M:K': 5, 'M:K0': 2, 'M:S1': 7, 'M:SL': 4, 'N': 27, 'Z': 18}
+    after number tests: 49 profiles, slack {0: 10, 1: 18, 2: 21}
+    M:K   (3, 3, 7, 1, 3) ups 2 k 5 j 2 t [0] kappa 2 n 7 states D2:g[0, 1] | KL, R3 tight d_pair=0, c=1, kappa=2, chain [9, 7, 5, 3]: K7 + coordinate on E1 (dim 7) with E3∩B (dim 2)
+    M:K   (3, 4, 8, 1, 3) ups 2 k 5 j 2 t [1] kappa 1 n 7 states D2:g[0] | KL, R3 tight d_pair=1, c=1, kappa=1, n=7: KQ gives dim E2 >= 6, W2 gives <= 5
+    M:SL  (3, 4, 8, 1, 4) ups 2 k 4 j 1 t [1] kappa 1 n 7 states D2:g[0] | c'=1: SL-line, R3 tight d_pair=1, c=1, kappa=1, n=7: KQ gives dim E2 >= 6, W2 gives <= 5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:K0  (3, 5, 9, 1, 3) ups 2 k 5 j 2 t [2] kappa 0 n 7 states D2:g[0] | KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+    M:E   (3, 5, 9, 2, 1) ups 2 k 7 j 4 t [1] kappa 0 n 7 states D2:g[0] | image plane, ker H'=0, c=2, E1 invariant of dim 9 with codim-2 cut: SN
+    M:E   (3, 5, 9, 2, 2) ups 2 k 6 j 3 t [1] kappa 0 n 7 states D2:g[0] | image plane, ker H'=0, c=2, E1 invariant of dim 9 with codim-2 cut: SN
+    N     (3, 6, 10, 2, 3) ups 2 k 5 j 2 t [2] kappa -1 n 7 states D2:g[0] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (3, 7, 11, 2, 3) ups 2 k 5 j 2 t [3] kappa -2 n 7 states D2:g[0] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    M:S1  (4, 4, 9, 1, 2) ups 1 k 6 j 2 t [0] kappa 3 n 6 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (4, 4, 9, 1, 3) ups 1 k 5 j 1 t [0] kappa 3 n 6 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=4: VZ, B_z in J0, FR-constant
+    M:K   (4, 6, 10, 1, 2) ups 2 k 6 j 2 t [1] kappa 2 n 6 states D2:g[0, 1] | KL, R3 tight d_pair=1, c=1, kappa=2, chain [9, 6, 4, 2]: K7 on E1 (dim 6) with E3∩B (dim 1)
+    M:K   (4, 7, 11, 1, 2) ups 2 k 6 j 2 t [2] kappa 1 n 6 states D2:g[0, 1] | KL, R3 tight d_pair=2, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4
+    M:SL  (4, 7, 11, 1, 3) ups 2 k 5 j 1 t [2] kappa 1 n 6 states D2:g[0, 1] | c'=1: SL-line, R3 tight d_pair=2, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:K0  (4, 8, 12, 1, 2) ups 2 k 6 j 2 t [3] kappa 0 n 6 states D2:g[0, 1] | KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+    M:SL  (4, 8, 12, 1, 3) ups 2 k 5 j 1 t [3] kappa 0 n 6 states D2:g[0, 1] | c'=1: KL/SL-line, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:E   (4, 8, 12, 2, 0) ups 2 k 8 j 4 t [2] kappa 0 n 6 states D2:g[0, 1] | image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    M:E   (4, 8, 12, 2, 1) ups 2 k 7 j 3 t [2] kappa 0 n 6 states D2:g[0, 1] | image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    N     (4, 9, 13, 2, 2) ups 2 k 6 j 2 t [3] kappa -1 n 6 states D2:g[0] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (4, 10, 14, 2, 2) ups 2 k 6 j 2 t [4] kappa -2 n 6 states D2:g[0] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (5, 5, 10, 0, 3) ups 1 k 5 j 0 t [0] kappa 5 n 5 states D1:g[0, 1] | dimS<=1: RH on 3-slice 3s>m; q=4: support bound not tight (ceil(g/2)=1, cap 2, d=1, J0=0); q=5: zero loss, FR-constant
+    N     (5, 6, 11, 0, 3) ups 1 k 5 j 0 t [1] kappa 4 n 5 states D1:g[0, 1] | dimS<=1: RH on 3-slice 3s>m; q=4: support bound not tight (ceil(g/2)=1, cap 2, d=1, J0=0); q=5: zero loss, FR-constant
+    M:S1  (5, 7, 12, 0, 3) ups 1 k 5 j 0 t [2] kappa 3 n 5 states D1:g[0, 1] | dimS<=1: RH on 3-slice 3s>m; q=4: RP (nonstable) / EXT + B_z∩B_w (stable) (dimS=2); q=5: zero loss, FR-constant
+    N     (5, 7, 12, 1, 1) ups 1 k 7 j 2 t [1] kappa 3 n 5 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=2, 2dimJ0=4, 4s<=m)
+    N     (5, 7, 12, 1, 2) ups 1 k 6 j 1 t [1] kappa 3 n 5 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=2, 2dimJ0=4, 4s<=m)
+    N     (5, 8, 12, 0, 3) ups 2 k 5 j 0 t [2] kappa 3 n 5 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (5, 8, 13, 1, 1) ups 1 k 7 j 2 t [2] kappa 2 n 5 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=3, 2dimJ0=4, 4s<=m)
+    N     (5, 8, 13, 1, 2) ups 1 k 6 j 1 t [2] kappa 2 n 5 states D1:g[0, 1] | dimS<=1: open; q=4: 4s<=m, FR-constant gives nothing; q=5: VZ gives no contradiction (g=3, 2dimJ0=4, 4s<=m)
+    N     (5, 9, 13, 1, 1) ups 2 k 7 j 2 t [2] kappa 2 n 5 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    M:S1  (5, 9, 14, 1, 1) ups 1 k 7 j 2 t [2, 3] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=5: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (5, 9, 14, 1, 2) ups 1 k 6 j 1 t [3] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=5: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (5, 9, 14, 2, 0) ups 1 k 8 j 3 t [2] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=5: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (5, 9, 14, 2, 1) ups 1 k 7 j 2 t [2] kappa 1 n 5 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=5: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:K   (5, 10, 14, 1, 1) ups 2 k 7 j 2 t [3] kappa 1 n 5 states D2:g[0, 1] | KL, R3 tight d_pair=3, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3
+    M:SL  (5, 10, 14, 1, 2) ups 2 k 6 j 1 t [3] kappa 1 n 5 states D2:g[0, 1] | c'=1: SL-line, R3 tight d_pair=3, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    N     (6, 7, 13, 0, 2) ups 0 k 6 j 0 t [1] kappa 5 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 8, 13, 0, 2) ups 1 k 6 j 0 t [1] kappa 5 n 4 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (6, 8, 14, 0, 2) ups 0 k 6 j 0 t [1, 2] kappa 4 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 9, 14, 0, 2) ups 1 k 6 j 0 t [2] kappa 4 n 4 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (6, 9, 15, 0, 2) ups 0 k 6 j 0 t [2, 3] kappa 3 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 9, 15, 1, 0) ups 0 k 8 j 2 t [2] kappa 3 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 9, 15, 1, 1) ups 0 k 7 j 1 t [2] kappa 3 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 10, 15, 0, 2) ups 1 k 6 j 0 t [3] kappa 3 n 4 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (6, 10, 15, 1, 0) ups 1 k 8 j 2 t [2] kappa 3 n 4 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (6, 10, 15, 1, 1) ups 1 k 7 j 1 t [2] kappa 3 n 4 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (6, 10, 16, 0, 2) ups 0 k 6 j 0 t [3, 4] kappa 2 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 10, 16, 1, 0) ups 0 k 8 j 2 t [2, 3] kappa 2 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (6, 10, 16, 1, 1) ups 0 k 7 j 1 t [2, 3] kappa 2 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (7, 9, 15, 0, 1) ups 0 k 7 j 0 t [1] kappa 6 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (7, 10, 16, 0, 1) ups 0 k 7 j 0 t [2] kappa 5 n 3 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    dropped by number tests: (2, 2, 6, 1, 4)[G5], (2, 2, 6, 1, 5)[HK], (2, 2, 6, 2, 2)[G5], (2, 2, 6, 2, 3)[G5], (3, 3, 7, 0, 5)[HK], (3, 5, 9, 1, 4)[HK], (3, 6, 10, 2, 2)[plane block rank (l-rho=3 > 2(rho-2))], (4, 4, 9, 0, 4)[HK], (4, 5, 9, 0, 4)[HK], (4, 6, 10, 0, 4)[HK], (4, 9, 13, 2, 1)[plane block rank (l-rho=5 > 2(rho-2))], (5, 8, 13, 0, 3)[HK], (5, 9, 13, 0, 3)[HK], (5, 9, 14, 0, 3)[HK], (6, 8, 14, 1, 0)[FR/SV on the constant state], (6, 8, 14, 1, 1)[FR/SV on the constant state], (6, 10, 16, 2, 0)[FR/SV on the constant state], (6, 10, 16, 2, 1)[FR/SV on the constant state]
+=== m=9: (ZB) base 301 slack {0: 163, 1: 98, 2: 40}; family states 61; HK 49; begleitchat rough 39
+    Lemma-1 check (s>=2 => upsilon<=2 in (ZB) base): True; max upsilon at s<=1: 2
+    classes: {'M:E': 6, 'M:K': 6, 'M:K0': 3, 'M:S1': 5, 'M:SL': 3, 'N': 15, 'Z': 23}
+    after number tests: 38 profiles, slack {0: 5, 1: 12, 2: 21}
+    M:K   (3, 3, 7, 1, 4) ups 2 k 5 j 2 t [0] kappa 2 n 8 states D2:g[0] | KL, R3 tight d_pair=0, c=1, kappa=2, chain [10, 8, 6, 4, 2]: K7 on E2 (dim 6) with E4∩B (dim 1)
+    M:K   (3, 4, 8, 1, 4) ups 2 k 5 j 2 t [1] kappa 1 n 8 states D2:g[0] | KL, R3 tight d_pair=1, c=1, kappa=1, n=8: KQ gives dim E2 >= 7, W2 gives <= 6
+    M:K0  (3, 5, 9, 1, 4) ups 2 k 5 j 2 t [2] kappa 0 n 8 states D2:g[0] | KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+    M:E   (3, 5, 9, 2, 2) ups 2 k 7 j 4 t [1] kappa 0 n 8 states D2:g[0] | image plane, ker H'=0, c=2, E1 invariant of dim 10 with codim-2 cut: SN
+    M:E   (3, 5, 9, 2, 3) ups 2 k 6 j 3 t [1] kappa 0 n 8 states D2:g[0] | image plane, ker H'=0, c=2, E1 invariant of dim 10 with codim-2 cut: SN
+    M:K   (4, 6, 10, 1, 3) ups 2 k 6 j 2 t [1] kappa 2 n 7 states D2:g[0, 1] | KL, R3 tight d_pair=1, c=1, kappa=2, chain [10, 7, 5, 3]: K7 + coordinate on E1 (dim 7) with E3∩B (dim 2)
+    M:K   (4, 7, 11, 1, 3) ups 2 k 6 j 2 t [2] kappa 1 n 7 states D2:g[0] | KL, R3 tight d_pair=2, c=1, kappa=1, n=7: KQ gives dim E2 >= 6, W2 gives <= 5
+    M:SL  (4, 7, 11, 1, 4) ups 2 k 5 j 1 t [2] kappa 1 n 7 states D2:g[0] | c'=1: SL-line, R3 tight d_pair=2, c=1, kappa=1, n=7: KQ gives dim E2 >= 6, W2 gives <= 5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:K0  (4, 8, 12, 1, 3) ups 2 k 6 j 2 t [3] kappa 0 n 7 states D2:g[0] | KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+    M:E   (4, 8, 12, 2, 1) ups 2 k 8 j 4 t [2] kappa 0 n 7 states D2:g[0] | image plane, ker H'=0, c=2, E1 invariant of dim 9 with codim-2 cut: SN
+    M:E   (4, 8, 12, 2, 2) ups 2 k 7 j 3 t [2] kappa 0 n 7 states D2:g[0] | image plane, ker H'=0, c=2, E1 invariant of dim 9 with codim-2 cut: SN
+    N     (4, 9, 13, 2, 3) ups 2 k 6 j 2 t [3] kappa -1 n 7 states D2:g[0] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    N     (4, 10, 14, 2, 3) ups 2 k 6 j 2 t [4] kappa -2 n 7 states D2:g[0] | delta=2, j=2 < 3: image plane construction needs j >= 3
+    M:S1  (5, 5, 10, 0, 4) ups 1 k 5 j 0 t [0] kappa 5 n 6 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=5: zero loss, FR-constant
+    M:S1  (5, 6, 11, 0, 4) ups 1 k 5 j 0 t [1] kappa 4 n 6 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=5: zero loss, FR-constant
+    M:S1  (5, 7, 12, 1, 2) ups 1 k 7 j 2 t [1] kappa 3 n 6 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=5: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV
+    M:S1  (5, 7, 12, 1, 3) ups 1 k 6 j 1 t [1] kappa 3 n 6 states D1:g[0, 1] | dimS<=1: same two-slice argument; q=5: VZ, B_z in J0, FR-constant
+    M:K   (5, 9, 13, 1, 2) ups 2 k 7 j 2 t [2] kappa 2 n 6 states D2:g[0, 1] | KL, R3 tight d_pair=2, c=1, kappa=2, chain [10, 6, 4, 2]: K7 on E1 (dim 6) with E3∩B (dim 1)
+    M:K   (5, 10, 14, 1, 2) ups 2 k 7 j 2 t [3] kappa 1 n 6 states D2:g[0, 1] | KL, R3 tight d_pair=3, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4
+    M:SL  (5, 10, 14, 1, 3) ups 2 k 6 j 1 t [3] kappa 1 n 6 states D2:g[0, 1] | c'=1: SL-line, R3 tight d_pair=3, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:K0  (5, 11, 15, 1, 2) ups 2 k 7 j 2 t [4] kappa 0 n 6 states D2:g[0, 1] | KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+    M:SL  (5, 11, 15, 1, 3) ups 2 k 6 j 1 t [4] kappa 0 n 6 states D2:g[0, 1] | c'=1: KL/SL-line, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    M:E   (5, 11, 15, 2, 0) ups 2 k 9 j 4 t [3] kappa 0 n 6 states D2:g[0, 1] | image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    M:E   (5, 11, 15, 2, 1) ups 2 k 8 j 3 t [3] kappa 0 n 6 states D2:g[0, 1] | image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    N     (6, 8, 13, 0, 3) ups 1 k 6 j 0 t [1] kappa 5 n 5 states D1:g[0, 1] | dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=5: support bound not tight (ceil(g/2)=2, cap 3, d=1, J0=1); q=6: zero loss, FR-constant
+    N     (6, 9, 14, 0, 3) ups 1 k 6 j 0 t [2] kappa 4 n 5 states D1:g[0, 1] | dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=5: support bound not tight (ceil(g/2)=2, cap 3, d=1, J0=1); q=6: zero loss, FR-constant
+    M:S1  (6, 10, 15, 0, 3) ups 1 k 6 j 0 t [3] kappa 3 n 5 states D1:g[0, 1] | dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=5: RP (nonstable) / EXT + B_z∩B_w (stable) (dimS=2); q=6: zero loss, FR-constant
+    N     (6, 10, 15, 1, 1) ups 1 k 8 j 2 t [2] kappa 3 n 5 states D1:g[0, 1] | dimS<=1: open; q=5: 4s<=m, FR-constant gives nothing; q=6: VZ gives no contradiction (g=4, 2dimJ0=6, 4s<=m)
+    N     (6, 10, 15, 1, 2) ups 1 k 7 j 1 t [2] kappa 3 n 5 states D1:g[0, 1] | dimS<=1: open; q=5: 4s<=m, FR-constant gives nothing; q=6: VZ gives no contradiction (g=4, 2dimJ0=6, 4s<=m)
+    N     (6, 11, 15, 0, 3) ups 2 k 6 j 0 t [3] kappa 3 n 5 states D1:g[0, 1] D2:g[0, 1, 2] | upsilon=2 with a state Delta<=1 (no saturation): [1, 2]
+    N     (6, 11, 16, 1, 1) ups 1 k 8 j 2 t [3] kappa 2 n 5 states D1:g[0, 1] | dimS<=1: open; q=5: 4s<=m, FR-constant gives nothing; q=6: VZ gives no contradiction (g=5, 2dimJ0=6, 4s<=m)
+    N     (6, 11, 16, 1, 2) ups 1 k 7 j 1 t [3] kappa 2 n 5 states D1:g[0, 1] | dimS<=1: open; q=5: 4s<=m, FR-constant gives nothing; q=6: VZ gives no contradiction (g=5, 2dimJ0=6, 4s<=m)
+    N     (7, 9, 15, 0, 2) ups 0 k 7 j 0 t [1] kappa 6 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (7, 10, 16, 0, 2) ups 0 k 7 j 0 t [2] kappa 5 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (7, 11, 16, 0, 2) ups 1 k 7 j 0 t [2] kappa 5 n 4 states D0:g[0] D1:g[0, 1] | constant state survives FR/SV
+    N     (7, 11, 17, 0, 2) ups 0 k 7 j 0 t [2, 3] kappa 4 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (7, 11, 17, 1, 0) ups 0 k 9 j 2 t [2] kappa 4 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    N     (7, 11, 17, 1, 1) ups 0 k 8 j 1 t [2] kappa 4 n 4 states D0:g[0] | upsilon=0: constant state survives FR/SV
+    dropped by number tests: (3, 3, 7, 0, 6)[HK], (3, 4, 8, 1, 5)[HK], (3, 5, 9, 1, 5)[HK], (4, 5, 9, 0, 5)[HK], (4, 6, 10, 0, 5)[HK], (4, 8, 12, 1, 4)[HK], (4, 9, 13, 2, 2)[plane block rank (l-rho=5 > 2(rho-2))], (5, 7, 12, 0, 4)[HK], (5, 8, 12, 0, 4)[HK], (5, 9, 13, 0, 4)[HK], (6, 10, 16, 0, 3)[HK], (6, 10, 16, 1, 1)[FR/SV on the constant state], (6, 10, 16, 1, 2)[FR/SV on the constant state], (6, 10, 16, 2, 0)[FR/SV on the constant state], (6, 10, 16, 2, 1)[FR/SV on the constant state], (6, 10, 16, 2, 2)[FR/SV on the constant state], (6, 11, 16, 0, 3)[HK], (6, 11, 17, 0, 3)[HK], (6, 11, 17, 1, 1)[FR/SV on the constant state], (6, 11, 17, 1, 2)[FR/SV on the constant state], (6, 11, 17, 2, 0)[FR/SV on the constant state], (6, 11, 17, 2, 1)[FR/SV on the constant state], (6, 11, 17, 2, 2)[FR/SV on the constant state]
+without G5, m=6: 72 profiles; with rho<3: [(2, 2, 6, 1, 2), (2, 2, 6, 1, 3), (2, 2, 6, 2, 0), (2, 2, 6, 2, 1), (2, 3, 7, 2, 2), (2, 4, 8, 2, 2)]
+without G5, m=7: 61 profiles; with rho<3: [(2, 2, 6, 1, 3), (2, 2, 6, 2, 1), (2, 2, 6, 2, 2), (2, 3, 7, 2, 3), (2, 4, 8, 2, 3)]
+without G5, m=8: 52 profiles; with rho<3: [(2, 2, 6, 1, 4), (2, 2, 6, 2, 2), (2, 2, 6, 2, 3)]
+without G5, m=9: 38 profiles; with rho<3: []
+--- m=6
+    slack 0 N-U0      10: [(5, 5, 11, 0, 1), (5, 6, 12, 0, 1), (5, 6, 12, 1, 0), (5, 7, 13, 0, 1), (5, 7, 13, 1, 0), (5, 8, 14, 0, 1), (5, 8, 14, 1, 0), (6, 6, 12, 0, 0), (6, 7, 13, 0, 0), (6, 8, 14, 0, 0)]
+    slack 1 M:S1       8: [(3, 3, 8, 1, 1), (3, 3, 8, 1, 2), (3, 3, 8, 2, 0), (3, 3, 8, 2, 1), (4, 8, 13, 1, 1), (4, 8, 13, 2, 0), (4, 8, 13, 2, 1), (4, 8, 13, 3, 0)]
+    slack 1 N-S1      21: [(4, 4, 9, 0, 2), (4, 4, 9, 1, 0), (4, 4, 9, 1, 1), (4, 5, 10, 0, 2), (4, 5, 10, 1, 0), (4, 5, 10, 1, 1), (4, 6, 11, 1, 0), (4, 6, 11, 1, 1), (4, 6, 11, 2, 0), (4, 6, 11, 2, 1), (4, 7, 12, 1, 0), (4, 7, 12, 1, 1), (4, 7, 12, 2, 0), (4, 7, 12, 2, 1), (5, 5, 10, 0, 1), (5, 6, 11, 0, 1), (5, 7, 12, 0, 1), (5, 7, 12, 1, 0), (5, 8, 13, 0, 1), (5, 8, 13, 1, 0), (6, 8, 13, 0, 0)]
+    slack 2 M:E        1: [(3, 5, 9, 2, 0)]
+    slack 2 M:K        1: [(3, 4, 8, 1, 1)]
+    slack 2 M:SL       2: [(3, 4, 8, 1, 2), (3, 5, 9, 1, 2)]
+    slack 2 N-E        3: [(3, 5, 9, 2, 1), (3, 6, 10, 2, 1), (3, 7, 11, 2, 1)]
+    slack 2 N-KL       1: [(3, 5, 9, 1, 1)]
+    slack 2 N-U2sat   13: [(3, 3, 7, 1, 1), (4, 5, 9, 0, 2), (4, 6, 10, 0, 2), (4, 6, 10, 1, 0), (4, 6, 10, 1, 1), (4, 7, 11, 1, 0), (4, 7, 11, 1, 1), (4, 8, 12, 1, 0), (4, 8, 12, 1, 1), (4, 8, 12, 2, 0), (4, 8, 12, 2, 1), (5, 7, 11, 0, 1), (5, 8, 12, 0, 1)]
+    slack 3 N-D3       5: [(3, 5, 8, 1, 1), (3, 6, 9, 1, 1), (3, 7, 10, 2, 1), (4, 8, 11, 1, 0), (4, 8, 11, 1, 1)]
+    slack 4 N-D3       1: [(3, 7, 9, 1, 1)]
+      hint (3, 3, 7, 1, 1): Delta=2 states -> True (KL, R3 tight d_pair=0, c=1, kappa=2, chain [7, 5, 3]: K7 + coordinate on E0 (dim 7) with E); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: same two-slice argument; q=3: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV)
+      hint (4, 5, 9, 0, 2): Delta=2 states -> False (delta=0: no pattern); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=3: support bound not tight (ceil(g/2)=1, cap 2, d=1, J0=0); q=4: zer)
+      hint (4, 6, 10, 0, 2): Delta=2 states -> False (delta=0: no pattern); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=3: RP (nonstable) / EXT + B_z∩B_w (stable) (dimS=2); q=4: zero loss,)
+      hint (4, 6, 10, 1, 0): Delta=2 states -> False (KL, R3 tight d_pair=1, c=1, kappa=2, chain [7, 4, 2]: no K7 end); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=2, 2dimJ0=4, 4s<=m))
+      hint (4, 6, 10, 1, 1): Delta=2 states -> False (c'=1: SL-line, R3 tight d_pair=1, c=1, kappa=2, chain [7, 4, 2]: no K7 end; c'=2: SL c'=2:); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=2, 2dimJ0=4, 4s<=m))
+      hint (4, 7, 11, 1, 0): Delta=2 states -> True (KL, R3 tight d_pair=2, c=1, kappa=1, n=4: KQ gives dim E2 >= 3, W2 gives <= 2); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=3, 2dimJ0=4, 4s<=m))
+      hint (4, 7, 11, 1, 1): Delta=2 states -> False (c'=1: SL-line, R3 tight d_pair=2, c=1, kappa=1, n=4: KQ gives dim E2 >= 3, W2 gives <= 2; ); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (dimS<=1: open; q=3: 4s<=m, FR-constant gives nothing; q=4: VZ gives no contradiction (g=3, 2dimJ0=4, 4s<=m))
+      hint (4, 8, 12, 1, 0): Delta=2 states -> False (kappa=0 but s<=1: P5 unavailable); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV)
+      hint (4, 8, 12, 1, 1): Delta=2 states -> False (c'=1: kappa=0 but s<=1: P5 unavailable; c'=2: SL c'=2: stacked rank not maximal or P5 unav); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV)
+      hint (4, 8, 12, 2, 0): Delta=2 states -> False (delta=2, j=2 < 3: image plane construction needs j >= 3); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV)
+      hint (4, 8, 12, 2, 1): Delta=2 states -> False (delta=2, j=1 < 3: image plane construction needs j >= 3); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV)
+      hint (5, 7, 11, 0, 1): Delta=2 states -> False (delta=0: no pattern); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (Delta=0 state)
+      hint (5, 8, 12, 0, 1): Delta=2 states -> False (delta=0: no pattern); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (Delta=0 state)
+--- m=7
+    slack 0 N-U0       9: [(5, 9, 15, 1, 0), (5, 9, 15, 1, 1), (6, 6, 12, 0, 1), (6, 7, 13, 0, 1), (6, 8, 14, 0, 1), (6, 8, 14, 1, 0), (6, 9, 15, 0, 1), (6, 9, 15, 1, 0), (7, 9, 15, 0, 0)]
+    slack 1 M:S1       7: [(4, 4, 9, 0, 3), (4, 4, 9, 1, 2), (4, 5, 10, 1, 2), (4, 6, 11, 1, 1), (4, 6, 11, 1, 2), (4, 6, 11, 2, 0), (4, 6, 11, 2, 1)]
+    slack 1 N-S1      16: [(4, 4, 9, 1, 1), (4, 5, 10, 1, 1), (5, 5, 10, 0, 2), (5, 6, 11, 0, 2), (5, 7, 12, 0, 2), (5, 7, 12, 1, 0), (5, 7, 12, 1, 1), (5, 8, 13, 0, 2), (5, 8, 13, 1, 0), (5, 8, 13, 1, 1), (5, 9, 14, 1, 0), (5, 9, 14, 1, 1), (5, 9, 14, 2, 0), (5, 9, 14, 2, 1), (6, 8, 13, 0, 1), (6, 9, 14, 0, 1)]
+    slack 2 M:E        3: [(3, 5, 9, 2, 0), (3, 5, 9, 2, 1), (4, 8, 12, 2, 0)]
+    slack 2 M:K        3: [(3, 3, 7, 1, 2), (3, 4, 8, 1, 2), (4, 7, 11, 1, 1)]
+    slack 2 M:K0       1: [(3, 5, 9, 1, 2)]
+    slack 2 M:SL       4: [(3, 4, 8, 1, 3), (3, 5, 9, 1, 3), (4, 7, 11, 1, 2), (4, 8, 12, 1, 2)]
+    slack 2 N-E        4: [(3, 6, 10, 2, 2), (3, 7, 11, 2, 2), (4, 8, 12, 2, 1), (4, 9, 13, 2, 1)]
+    slack 2 N-KL       1: [(4, 8, 12, 1, 1)]
+    slack 2 N-U2sat    6: [(4, 5, 9, 0, 3), (4, 6, 10, 1, 1), (5, 8, 12, 0, 2), (5, 9, 13, 0, 2), (5, 9, 13, 1, 0), (5, 9, 13, 1, 1)]
+    slack 3 N-D3       2: [(4, 8, 11, 1, 1), (4, 9, 12, 1, 1)]
+      hint (4, 5, 9, 0, 3): Delta=2 states -> False (delta=0: no pattern); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: same two-slice argument; q=4: zero loss, FR-constant)
+      hint (4, 6, 10, 1, 1): Delta=2 states -> False (KL, R3 tight d_pair=1, c=1, kappa=2, chain [8, 5, 3]: no K7 end); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: same two-slice argument; q=4: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV)
+      hint (5, 8, 12, 0, 2): Delta=2 states -> False (delta=0: no pattern); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=4: support bound not tight (ceil(g/2)=2, cap 3, d=1, J0=1); q=5: zer)
+      hint (5, 9, 13, 0, 2): Delta=2 states -> False (delta=0: no pattern); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=4: RP (nonstable) / EXT + B_z∩B_w (stable) (dimS=2); q=5: zero loss,)
+      hint (5, 9, 13, 1, 0): Delta=2 states -> False (KL, R3 tight d_pair=2, c=1, kappa=2, chain [8, 4, 2]: no K7 end); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (Delta=0 state)
+      hint (5, 9, 13, 1, 1): Delta=2 states -> False (c'=1: SL-line, R3 tight d_pair=2, c=1, kappa=2, chain [8, 4, 2]: no K7 end; c'=2: SL c'=2:); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> False (Delta=0 state)
+--- m=8
+    slack 0 N-U0      10: [(6, 7, 13, 0, 2), (6, 8, 14, 0, 2), (6, 9, 15, 0, 2), (6, 9, 15, 1, 0), (6, 9, 15, 1, 1), (6, 10, 16, 0, 2), (6, 10, 16, 1, 0), (6, 10, 16, 1, 1), (7, 9, 15, 0, 1), (7, 10, 16, 0, 1)]
+    slack 1 M:S1       7: [(4, 4, 9, 1, 2), (4, 4, 9, 1, 3), (5, 7, 12, 0, 3), (5, 9, 14, 1, 1), (5, 9, 14, 1, 2), (5, 9, 14, 2, 0), (5, 9, 14, 2, 1)]
+    slack 1 N-S1      11: [(5, 5, 10, 0, 3), (5, 6, 11, 0, 3), (5, 7, 12, 1, 1), (5, 7, 12, 1, 2), (5, 8, 13, 1, 1), (5, 8, 13, 1, 2), (6, 8, 13, 0, 2), (6, 9, 14, 0, 2), (6, 10, 15, 0, 2), (6, 10, 15, 1, 0), (6, 10, 15, 1, 1)]
+    slack 2 M:E        4: [(3, 5, 9, 2, 1), (3, 5, 9, 2, 2), (4, 8, 12, 2, 0), (4, 8, 12, 2, 1)]
+    slack 2 M:K        5: [(3, 3, 7, 1, 3), (3, 4, 8, 1, 3), (4, 6, 10, 1, 2), (4, 7, 11, 1, 2), (5, 10, 14, 1, 1)]
+    slack 2 M:K0       2: [(3, 5, 9, 1, 3), (4, 8, 12, 1, 2)]
+    slack 2 M:SL       4: [(3, 4, 8, 1, 4), (4, 7, 11, 1, 3), (4, 8, 12, 1, 3), (5, 10, 14, 1, 2)]
+    slack 2 N-E        4: [(3, 6, 10, 2, 3), (3, 7, 11, 2, 3), (4, 9, 13, 2, 2), (4, 10, 14, 2, 2)]
+    slack 2 N-U2sat    2: [(5, 8, 12, 0, 3), (5, 9, 13, 1, 1)]
+      hint (5, 8, 12, 0, 3): Delta=2 states -> False (delta=0: no pattern); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: RH on 3-slice 3s>m; q=4: RP (nonstable) / EXT + B_z∩B_w (stable) (dimS=2); q=5: zero loss, FR-constant)
+      hint (5, 9, 13, 1, 1): Delta=2 states -> False (KL, R3 tight d_pair=2, c=1, kappa=2, chain [9, 5, 3]: no K7 end); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: same two-slice argument; q=5: VZ, G_z = S_Z (x) J0, R_z constant, FR/SV)
+--- m=9
+    slack 0 N-U0       5: [(7, 9, 15, 0, 2), (7, 10, 16, 0, 2), (7, 11, 17, 0, 2), (7, 11, 17, 1, 0), (7, 11, 17, 1, 1)]
+    slack 1 M:S1       5: [(5, 5, 10, 0, 4), (5, 6, 11, 0, 4), (5, 7, 12, 1, 2), (5, 7, 12, 1, 3), (6, 10, 15, 0, 3)]
+    slack 1 N-S1       7: [(6, 8, 13, 0, 3), (6, 9, 14, 0, 3), (6, 10, 15, 1, 1), (6, 10, 15, 1, 2), (6, 11, 16, 1, 1), (6, 11, 16, 1, 2), (7, 11, 16, 0, 2)]
+    slack 2 M:E        6: [(3, 5, 9, 2, 2), (3, 5, 9, 2, 3), (4, 8, 12, 2, 1), (4, 8, 12, 2, 2), (5, 11, 15, 2, 0), (5, 11, 15, 2, 1)]
+    slack 2 M:K        6: [(3, 3, 7, 1, 4), (3, 4, 8, 1, 4), (4, 6, 10, 1, 3), (4, 7, 11, 1, 3), (5, 9, 13, 1, 2), (5, 10, 14, 1, 2)]
+    slack 2 M:K0       3: [(3, 5, 9, 1, 4), (4, 8, 12, 1, 3), (5, 11, 15, 1, 2)]
+    slack 2 M:SL       3: [(4, 7, 11, 1, 4), (5, 10, 14, 1, 3), (5, 11, 15, 1, 3)]
+    slack 2 N-E        2: [(4, 9, 13, 2, 3), (4, 10, 14, 2, 3)]
+    slack 2 N-U2sat    1: [(6, 11, 15, 0, 3)]
+      hint (6, 11, 15, 0, 3): Delta=2 states -> False (delta=0: no pattern); Delta=1 states via slack-1 tools (eta=1, transfer unchecked) -> True (dimS<=1: 3-slice kernel = D(v), FR-constant 4s>m; q=5: RP (nonstable) / EXT + B_z∩B_w (stable) (dimS=2); q=6: zero loss,)
