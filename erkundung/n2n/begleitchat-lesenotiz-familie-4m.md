@@ -80,3 +80,15 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
 
 **Opus** (`opus-gegenlesung-4211.md`, #1311): trägt, ohne Reparatur. Damit gilt R(⟨4,2,m⟩) ≥ 6m + 3 für alle m ≥ 10 über jedem Körper, gegengelesen. Jeder Schritt hat eine Opus-Lesung; Leser außerhalb von Claude gibt es für m = 10 (Antigravity, Astra), für m ≥ 11 noch nicht. Kein Lean.
 **Opus-Bestandsaufnahme m = 6–9** (`opus-restlisten-4m-klein.md`, #1312): 66, 56, 49, 38 Profile. Drei Tests fehlten in meiner Sichtung: G5 (ρ ≥ 3), κ ≥ 0 bei δ = 1, j = 2, und die Rangschranke der Bildebene. Wichtig: Lemma 1 braucht nur s ≥ 2, nicht m ≥ 15. Schlupf 3, 4 kommt nur bei s ≤ 1 vor. Die Kalibrierung an m = 11–14 ordnet jedes Profil dem Werkzeug zu, das der jeweilige Bericht benutzt hat. Pakete für m = 8 und 9: A8-1 bis A8-4 (15, 13, 12, 9), A9-1 bis A9-4 (6, 11, 12, 9). Die Bausteine aus 4211 (VZ, Bildebene mit anderem Rangblock), von denen das Programm abhängt, sind mit #1311 gegengelesen.
+
+## Nachtrag 15.12.2026, 22:40: Pakete A8-3, A8-4, A9-3, A9-4
+
+**ChatGPT** (vier Berichte `chatgpt-4m-paket-*.md`, nicht gegengelesen): Alle Profile der vier Pakete fallen, zusammen 42.
+- Übertragen: Konduktorketten mit K7 (auch beim Randfall ρ = l = 3, d_pair = 0), κ = 0 mit (P5), SL in beiden Zweigen, Bildebene mit Rangblock 1, 2, 3.
+- Neu:
+  - (BR2)/(G8-22): Bei δ = 2, j = 2 enthält das B-Büschel einen Rang-2-Operator, also l − ρ ≤ 2(ρ − 2). Schließt vier Profile bei m = 8 und zwei bei m = 9.
+  - Teilkernargument: Ein zweidimensionaler Teilraum D′ des Rückkehrkerns liegt ganz in π⁻¹(M_*), was (P7) widerspricht. Schließt (6,11,15,0,3) bei m = 9 und (5,8,12,0,3) bei m = 8, ohne Sättigung und für Δ = 1 und 2.
+  - Kurzkettenbarriere: Bei (5,9,13,1,1), m = 8, Δ = 2 wäre E₃ eine A-invariante Gerade. Über einen nichtskalaren Stabilisator führt das zu einem Widerspruch mit (SN).
+  - VZ bei Δ = 1 mit Budgetdefekt, für dasselbe Profil.
+**nachgerechnet (von Hand):** d_M (15 + ρ bei m = 9, 13 + ρ bei m = 8, Bildebene 16 + ρ bzw. 17, 18), die PW-Ungleichungen mit c = 1 bzw. 2, die Ketten 10, 8, 6, 4, 2; 10, 7, 5, 3; 10, 6, 4, 2; 9, 7, 5, 3; 9, 6, 4, 2; 9, 5, 3, die Teilkernzahlen (t = 3 bzw. 2, Relationsraum 1, π⁻¹(M_*) Dimension 6) und die BR2-Werte. Alles stimmt.
+**Prüfung der Restpakete mit den neuen Zahlentests** (Teilkern mit P-sub, BR2; eigenes Skript, ohne Beweiskraft): Sie streichen in A8-1, A8-2, A9-1, A9-2 kein Profil. Dort braucht es also die eigentlichen neuen Werkzeuge (konstanter Zustand bei 4s ≤ m, Schlupf 1).
