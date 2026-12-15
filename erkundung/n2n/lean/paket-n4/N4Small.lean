@@ -2,6 +2,7 @@ module
 -- Außerhalb der Stufen, ungeprüft, kein Status.
 
 public import YangBounds.N4Branch
+public import YangBounds.N4Large
 public import YangBounds.YangN3Teil2
 
 @[expose] public section
@@ -29,6 +30,8 @@ Every hypothesis of the lemma is one of the proved inequalities of the package:
 and (P5); `n4_small_gen` at the generic normal form of a decomposition without zero terms; and
 `n4_rank_small` is the final statement: every decomposition of `⟨4,2,m⟩` over a field, for
 `6 ≤ m ≤ 9`, has length at least `6m + 2`. Zero terms are removed with `removeZeroAlpha`.
+`n4_rank_ge_small` is the same as a bound for `tensorRank`, and `n4_rank_ge_six` joins it with
+`n4_rank_ge` of stage 4 (`m ≥ 10`) to `6m + 2 ≤ R_K(⟨4,2,m⟩)` for all `m ≥ 6`.
 
 No `sorry`, no own axiom, no `native_decide`.
 -/
@@ -228,6 +231,25 @@ theorem n4_rank_small (alg : BilinearAlgorithm K 4 2 m r) (hm6 : 6 ≤ m) (hm9 :
     (YangN3Teil2.removeZeroAlpha_alpha_ne_zero alg) hm6 hm9
   exact h.trans (YangN3Teil2.removeZeroAlpha_length_le alg)
 
+/-- **Final statement for `m = 6, 7, 8, 9`, as a rank bound**: `6m + 2 ≤ R_K(⟨4,2,m⟩)`. -/
+theorem n4_rank_ge_small (K : Type u) [Field K] (m : ℕ) (hm6 : 6 ≤ m) (hm9 : m ≤ 9) :
+    6 * m + 2 ≤ tensorRank K 4 2 m :=
+  le_tensorRank_iff.mpr fun _ alg => n4_rank_small alg hm6 hm9
+
+/-- **Together with stage 4** (`n4_rank_ge`, `m ≥ 10`): for every field `K` and every `m ≥ 6`,
+`6m + 2 ≤ R_K(⟨4,2,m⟩)`. -/
+theorem n4_rank_ge_six (K : Type u) [Field K] (m : ℕ) (hm : 6 ≤ m) :
+    6 * m + 2 ≤ tensorRank K 4 2 m := by
+  rcases Nat.lt_or_ge m 10 with h | h
+  · exact n4_rank_ge_small K m hm (by omega)
+  · exact n4_rank_ge K m h
+
+/-- **Yang plus one at `n = 4` for `m ≥ 6`**: `(4 + 2) m + (4 − 3) + 1 ≤ R_K(⟨4,2,m⟩)`. -/
+theorem n4_yang_plus_one_six (K : Type u) [Field K] (m : ℕ) (hm : 6 ≤ m) :
+    (4 + 2) * m + (4 - 3) + 1 ≤ tensorRank K 4 2 m := by
+  have h := n4_rank_ge_six K m hm
+  omega
+
 end Generic
 
 end N4
@@ -237,3 +259,6 @@ end YangBounds
 #print axioms YangBounds.N4.n4_small_core
 #print axioms YangBounds.N4.n4_small_gen
 #print axioms YangBounds.N4.n4_rank_small
+#print axioms YangBounds.N4.n4_rank_ge_small
+#print axioms YangBounds.N4.n4_rank_ge_six
+#print axioms YangBounds.N4.n4_yang_plus_one_six

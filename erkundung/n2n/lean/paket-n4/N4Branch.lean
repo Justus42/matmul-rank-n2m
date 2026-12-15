@@ -2,6 +2,7 @@ module
 -- Außerhalb der Stufen, ungeprüft, kein Status.
 
 public import YangBounds.N4Short
+public import YangBounds.N4Relation
 
 @[expose] public section
 
@@ -22,9 +23,9 @@ For maps `f : Fin 3 → U → Q` (`f 0` in the role of the prose `f₁`), `I = i
 `f̄_j = quotF f j` (the prose `f̄₂, f̄₃`), `M = mSpace f`, `t = tRank f`, `q = qRank f`, and maps
 `G : Fin 3 → D → U` with the coupling `f_i G_j = f_j G_i`:
 
-* `coupling_bound` (prose §4.2): `dim ∑ G_j(D) + 2q ≤ 3t + dim U`. With `dim U_* ≥ dim U − e`
-  this is `2q ≤ 3t + e`, the prose (SS/SS6). Here it is proved without the quotient `V = U/M`,
-  by the same relation space `{(u₂, u₃) : f̄₃u₂ = f̄₂u₃}`, now inside `U²`.
+* (SS/SS6) (prose §4.2) is `coupling_bound` of stage 4 (`N4Relation`, Lemma 1 there):
+  `dim ∑ G_j(D) + 2q ≤ 3t + dim U`. With `dim U_* ≥ dim U − e` this is `2q ≤ 3t + e`.
+  It is used here, not proved again; likewise `range_G_zero_le_mSpace` (`G₁(D) ⊆ M`).
 * `coupling_bound_disjoint`: if `im f̄₂ ∩ im f̄₃ = 0`, then `G₂(D) ⊆ ker f̄₃`, `G₃(D) ⊆ ker f̄₂`
   and `dim ∑ G_j(D) + q ≤ dim U + t` (the step "eines der g_i zum Nulloperator" of §5.2).
 * `disjoint_of_qRank_eq_two_mul`, `ker_quotF_eq_mSpace_of_qRank_eq_two_mul`: `q = 2t` forces
@@ -184,99 +185,11 @@ variable {K : Type u} [Field K] {U : Type v} [AddCommGroup U] [Module K U] [Fini
 include hC
 
 omit [FiniteDimensional K U] in
-/-- `G₁(D) ⊆ M` (prose §3.3), abstract. -/
-theorem range_G0_le_mSpace : LinearMap.range (G 0) ≤ mSpace f := by
-  rintro _ ⟨y, rfl⟩
-  simp only [mSpace, Submodule.mem_iInf, LinearMap.mem_ker]
-  intro j
-  rw [quotF_eq_zero_iff, hC]
-  exact ⟨_, rfl⟩
-
-omit [FiniteDimensional K U] in
 /-- `f̄₃ G₂ = f̄₂ G₃`. -/
 theorem quotF_coupling (y : Dv) : quotF f 1 (G 1 y) = quotF f 0 (G 2 y) := by
   rw [quotF_apply, quotF_apply]
   congr 1
   exact hC 2 1 y
-
-/-- **(SS/SS6)** (prose §4.2), abstract: `dim ∑_j G_j(D) + 2q ≤ 3t + dim U`. -/
-theorem coupling_bound :
-    finrank K (⨆ j, LinearMap.range (G j) : Submodule K U) + 2 * qRank f ≤
-      3 * tRank f + finrank K U := by
-  classical
-  set M := mSpace f with hM
-  -- the relation space `R = {(u₂, u₃) : f̄₃ u₂ = f̄₂ u₃}` in `U²`
-  let Φ : U × U →ₗ[K] Q ⧸ LinearMap.range (f 0) :=
-    quotF f 1 ∘ₗ LinearMap.fst K U U - quotF f 0 ∘ₗ LinearMap.snd K U U
-  set R := LinearMap.ker Φ with hR
-  have hΦ : LinearMap.range Φ = LinearMap.range (quotF f 0) ⊔ LinearMap.range (quotF f 1) := by
-    refine le_antisymm ?_ ?_
-    · rintro _ ⟨⟨a, b⟩, rfl⟩
-      simp only [Φ, LinearMap.sub_apply, LinearMap.comp_apply, LinearMap.fst_apply,
-        LinearMap.snd_apply]
-      exact Submodule.sub_mem _ (Submodule.mem_sup_right ⟨a, rfl⟩)
-        (Submodule.mem_sup_left ⟨b, rfl⟩)
-    · refine sup_le ?_ ?_
-      · rintro _ ⟨b, rfl⟩
-        exact ⟨(0, -b), by simp [Φ]⟩
-      · rintro _ ⟨a, rfl⟩
-        exact ⟨(a, 0), by simp [Φ]⟩
-  have hRdim : finrank K R + qRank f = 2 * finrank K U := by
-    have h := LinearMap.finrank_range_add_finrank_ker Φ
-    rw [hΦ, ← range_sumMap_two, Module.finrank_prod, ← hR] at h
-    rw [qRank]
-    omega
-  -- `M × 0` and `0 × M` lie in `R`
-  have hMR1 : ∀ p ∈ M, ((p, 0) : U × U) ∈ R := by
-    intro p hp
-    have hp' := (Submodule.mem_inf.mp ((mSpace_eq_inf f).le hp)).2
-    simp [hR, Φ, LinearMap.mem_ker.mp hp']
-  have hMR2 : ∀ p ∈ M, ((0, p) : U × U) ∈ R := by
-    intro p hp
-    have hp' := (Submodule.mem_inf.mp ((mSpace_eq_inf f).le hp)).1
-    simp [hR, Φ, LinearMap.mem_ker.mp hp']
-  set A₂ := R.map (LinearMap.fst K U U)
-  set A₃ := R.map (LinearMap.snd K U U)
-  have hMA₂ : M ≤ A₂ := fun p hp => ⟨(p, 0), hMR1 p hp, rfl⟩
-  have hMA₃ : M ≤ A₃ := fun p hp => ⟨(0, p), hMR2 p hp, rfl⟩
-  -- `dim A_i ≤ dim R − dim M`
-  have hA₂ : finrank K A₂ + finrank K M ≤ finrank K R := by
-    have h' : finrank K A₂ + finrank K (R ⊓ LinearMap.ker (LinearMap.fst K U U) :
-        Submodule K (U × U)) = finrank K R := YangN4Lemma13.finrank_map_add_finrank_inf_ker _ R
-    have hle : M.map (LinearMap.inr K U U) ≤ R ⊓ LinearMap.ker (LinearMap.fst K U U) := by
-      rintro _ ⟨p, hp, rfl⟩
-      exact ⟨hMR2 p hp, by simp⟩
-    have hinj := (Submodule.equivMapOfInjective _ (LinearMap.inr_injective (R := K) (M := U)
-      (M₂ := U)) M).finrank_eq
-    have := Submodule.finrank_mono hle
-    omega
-  have hA₃ : finrank K A₃ + finrank K M ≤ finrank K R := by
-    have h' : finrank K A₃ + finrank K (R ⊓ LinearMap.ker (LinearMap.snd K U U) :
-        Submodule K (U × U)) = finrank K R := YangN4Lemma13.finrank_map_add_finrank_inf_ker _ R
-    have hle : M.map (LinearMap.inl K U U) ≤ R ⊓ LinearMap.ker (LinearMap.snd K U U) := by
-      rintro _ ⟨p, hp, rfl⟩
-      exact ⟨hMR1 p hp, by simp⟩
-    have hinj := (Submodule.equivMapOfInjective _ (LinearMap.inl_injective (R := K) (M := U)
-      (M₂ := U)) M).finrank_eq
-    have := Submodule.finrank_mono hle
-    omega
-  -- `∑ G_j(D) ⊆ A₂ + A₃`
-  have hG : (⨆ j, LinearMap.range (G j) : Submodule K U) ≤ A₂ ⊔ A₃ := by
-    refine iSup_le fun j => ?_
-    have hpair : ∀ y, ((G 1 y, G 2 y) : U × U) ∈ R := by
-      intro y
-      simp [hR, Φ, quotF_coupling f G hC y]
-    fin_cases j
-    · exact (range_G0_le_mSpace f G hC).trans (hMA₂.trans le_sup_left)
-    · rintro _ ⟨y, rfl⟩
-      exact Submodule.mem_sup_left ⟨_, hpair y, rfl⟩
-    · rintro _ ⟨y, rfl⟩
-      exact Submodule.mem_sup_right ⟨_, hpair y, rfl⟩
-  have hsup := Submodule.finrank_sup_add_finrank_inf_eq A₂ A₃
-  have hinf := Submodule.finrank_mono (le_inf hMA₂ hMA₃)
-  have hGs := Submodule.finrank_mono hG
-  have ht : tRank f + finrank K M = finrank K U := tRank_add_finrank_mSpace f
-  omega
 
 /-- **Disjoint images** (prose §5.2, "eines der g_i zum Nulloperator"): if
 `im f̄₂ ∩ im f̄₃ = 0`, then `G₂(D) ⊆ ker f̄₃`, `G₃(D) ⊆ ker f̄₂`, and
@@ -296,7 +209,7 @@ theorem coupling_bound_disjoint
       LinearMap.ker (quotF f 0) ⊔ LinearMap.ker (quotF f 1) := by
     refine iSup_le fun j => ?_
     fin_cases j
-    · exact (range_G0_le_mSpace f G hC).trans ((mSpace_eq_inf f).le.trans
+    · exact (range_G_zero_le_mSpace f G hC).trans ((mSpace_eq_inf f).le.trans
         (inf_le_left.trans le_sup_left))
     · rintro _ ⟨y, rfl⟩
       exact Submodule.mem_sup_right (hzero y).1
@@ -323,7 +236,7 @@ theorem iSup_range_le_mSpace (hq : qRank f = 2 * tRank f) :
   obtain ⟨h1, h2⟩ := range_le_mSpace_of_disjoint f G hC hdisj hker
   refine iSup_le fun j => ?_
   fin_cases j
-  · exact range_G0_le_mSpace f G hC
+  · exact range_G_zero_le_mSpace f G hC
   · exact h1
   · exact h2
 
@@ -483,7 +396,7 @@ theorem star_line_inv
     refine iSup_le fun j => ?_
     rintro _ ⟨y, rfl⟩
     have h0 : G 0 y ∈ ((LinearMap.ker (f 0)).map (f 1)).comap (f 0) :=
-      hM ▸ range_G0_le_mSpace f G hC ⟨y, rfl⟩
+      hM ▸ range_G_zero_le_mSpace f G hC ⟨y, rfl⟩
     show f 0 (G j y) ∈ (LinearMap.ker (f 0)).map (f 1)
     rw [hC 0 j y]
     exact hmapT j ⟨_, h0, rfl⟩
@@ -922,9 +835,7 @@ end YangBounds
 #print axioms YangBounds.N4.ker_le_mSpace
 #print axioms YangBounds.N4.tRank_le
 #print axioms YangBounds.N4.sCore_le_two_mul_finrank_ker
-#print axioms YangBounds.N4.range_G0_le_mSpace
 #print axioms YangBounds.N4.quotF_coupling
-#print axioms YangBounds.N4.coupling_bound
 #print axioms YangBounds.N4.coupling_bound_disjoint
 #print axioms YangBounds.N4.iSup_range_le_mSpace
 #print axioms YangBounds.N4.map_mSpace_le_range
