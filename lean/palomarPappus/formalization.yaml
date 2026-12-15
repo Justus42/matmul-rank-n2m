@@ -347,10 +347,10 @@ review:
     run 49118101341) passed. The same four workflows ran on commit
     bebced2bd2744fd7eef3a6438c330f8ff56bf6c1 (Lean build 49140335894, second run 49140341597,
     Comparator 49140339720, second run B-016 49140337728; all passed; report
-    lean/prosa/s16_06_schlusslauf.md). On the submission commit, all .lean files, the Lake
-    configuration, manifest and toolchain file, the same four workflows and the files under
-    .github/scripts/ that they use are byte-identical to bebced2 (git diff); under lean/ only
-    this metadata file and prose under lean/prosa/ differ. Under .github/, the only files
+    lean/prosa/s16_06_schlusslauf.md). On the submission commit, all .lean files under lean/,
+    the Lake configuration, manifest and toolchain file, the same four workflows and the files
+    under .github/scripts/ that they use are byte-identical to bebced2 (git diff); under lean/
+    only this metadata file and prose under lean/prosa/ differ. Under .github/, the only files
     added since bebced2 are workflows for files under erkundung/ that do not build this entry
     (erkundung-n2n.yml, stand-pruefen.yml). Palomar's own mechanical verification checks the
     submitted commit.
