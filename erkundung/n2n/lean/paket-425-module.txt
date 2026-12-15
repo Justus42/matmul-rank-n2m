@@ -13,3 +13,32 @@ n2n/lean/paket-425/B425Lines.lean
 n2n/lean/paket-425/B425Koszul.lean
 n2n/lean/paket-425/B425LineMinor.lean
 n2n/lean/paket-425/B425Plane.lean
+
+# Etappe E1 (Gerüst): Abhängigkeiten aus paket-quadrat, paket-rechteck und paket-n4
+# (unverändert, in der Bauordnung von paket-n4-module.txt)
+n2n/lean/paket-quadrat/SquareEquality.lean
+n2n/lean/paket-quadrat/SquareSymm.lean
+n2n/lean/paket-quadrat/SquareKern.lean
+n2n/lean/paket-quadrat/SquareGeneric.lean
+n2n/lean/paket-rechteck/RectEquality.lean
+n2n/lean/paket-rechteck/RectChain.lean
+n2n/lean/paket-rechteck/RectKern.lean
+n2n/lean/paket-rechteck/RectFamily.lean
+n2n/lean/paket-rechteck/RectGeneric.lean
+n2n/lean/paket-n4/N4Quadric.lean
+n2n/lean/paket-n4/N4Barrier.lean
+n2n/lean/paket-n4/N4Basis.lean
+n2n/lean/paket-n4/N4Quotient.lean
+n2n/lean/paket-n4/N4Coupling.lean
+n2n/lean/paket-n4/N4Pencil.lean
+n2n/lean/paket-n4/N4Defect.lean
+n2n/lean/paket-n4/N4Relation.lean
+n2n/lean/paket-n4/N4Large.lean
+n2n/lean/paket-n4/N4Short.lean
+n2n/lean/paket-n4/N4Branch.lean
+n2n/lean/paket-n4/N4Small.lean
+
+# Etappe E1 (Gerüst): Profilliste bei m = 5, Q1, Fallbilanz, Endsatz mit Satz A und
+# Satz C für 5-6b als benannten Hypothesen
+n2n/lean/paket-425/E425Profile.lean
+n2n/lean/paket-425/E425End.lean
