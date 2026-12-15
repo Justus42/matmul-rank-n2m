@@ -88,3 +88,11 @@ Der Bericht hält die Filterbedingungen 1 und 3 und die Reduktion 14 → 6 für 
 `n2n/opus-gegenlesung-4210-rest6.md` (#1267, Opus): **trägt** an allen sieben Prüfpunkten, über jedem Körper und für jedes γ. Es gibt zehn Präzisierungen und keine Reparatur. Opus hat (PW\*) direkt hergeleitet, ohne Peng–Wu. (SN) wird nur für Paare aus A × B benutzt. §3.2 kommt ohne algebraischen Abschluss aus, weil q_{w₀} diagonal wirkt. Die Tabelle, (R3) und (DM) hat Opus nachgerechnet.
 
 Damit sind alle 238 Profile bei Länge 62 gegengelesen ausgeschlossen. Offen sind die Kettenprüfung (Opus, mit (Vel) und Lemma 1) und eine unabhängige Lesung der drei Kernschritte durch ein Nicht-Claude-Modell (Astra).
+
+## Nachtrag 15.12.2026, 16:30: Kettenprüfung
+
+`n2n/opus-kette-4210-63.md` (#1269, Opus, Lesestand `b833d16`): **Die Kette schließt.** Wenn das Schlussglied trägt, folgt R_K(⟨4,2,10⟩) ≥ 63 über jedem Körper, und laut #1267 trägt es. Opus hat 22 Glieder aufgestellt, G1 (Lean, R ≥ 6m + 2) bis G22 (sechs Restprofile). Bei keinem passt eine Ausgabe nicht zum nächsten Eingang, und kein Fall bleibt unbehandelt: kürzere Längen, Nullterme, D₀ ≠ 0, Profile außerhalb des Filters, Schlupf über 2.
+
+Die Landkarte hatte als ungelesene Glieder (Vel) und Lemma 1 genannt. Das war falsch: Beide stehen in `chatgpt-grad-zwei.md` und sind keine Glieder der Kette. Wirklich nur vom Autor gelesen waren die Filterglieder in `chatgpt-laenge-6m2-m10.md` §2, nämlich δ ≤ 3, (B+), die Bildgeradeninvarianz und die zweite Ungleichung von (C+). Davon braucht die Kette (B+) und die Bildgeradeninvarianz, ohne sie blieben 15 Fünftupel offen. Opus hat alle fünf gegengelesen; sie tragen, als lineare Algebra ohne Bedingung an die Charakteristik.
+
+**Stand:** R(⟨4,2,10⟩) ≥ 63 gilt über jedem Körper und ist gegengelesen. Es gibt keine Prüfung nach Abschnitt 5 und kein Lean. Außerhalb von ChatGPT und Claude haben die Glieder ab Moonshot 4210 (G15–G22) keinen Leser; Astra liest die Kernschritte von G22.

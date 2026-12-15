@@ -7759,3 +7759,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag abgelegt: `erkundung/n2n/auftrag-codex-astra-gegenlesung-4210-rest6.md` (unabhängige Lesung durch ein Nicht-Claude-Modell).
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: kein Fremdmodell durch den Begleitchat.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachtundfünfzigster Teil: Kette zu R(⟨4,2,10⟩) ≥ 63 geschlossen, Auftrag Astra Brücke
+
+- #1266, #1267, #1268 gemergt. Zurück: #1269 (Opus, Kettenprüfung): Die Kette schließt, die ungelesenen Filterglieder in Länge 62 §2 sind gegengelesen.
+- `stand.yml`: `n4210-63` jetzt mit Marke gegengelesen (Opus #1267, #1269); Hinweis auf fehlende Leser außerhalb von ChatGPT und Claude. Landkarte: Satz zu (Vel) und Lemma 1 korrigiert. Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`.
+- Der Astra-Auftrag zu den sechs Restprofilen läuft mit Denkstufe medium statt hoch.
+- Auftrag abgelegt: `erkundung/auftrag-codex-astra-bruecke.md` (offene Erkundung auf #1266, auf Wunsch von Justus).
+- `erkundung/stand_check.py` ohne Befund. Verbrauch: kein Fremdmodell durch den Begleitchat.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
