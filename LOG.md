@@ -7649,3 +7649,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml`, Landkarte (Stränge 5, 6, „Wo sonst nachsehen“) und Werkzeugregister nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechsundvierzigster Teil: ⟨4,2,5⟩ in Lean, Schlupf eins gegengelesen, Ende des Strangs kleinste Dimension 3
+
+- #1237 bis #1243 gemergt (ohne #1239 und #1241, die schon zuvor), darunter #1242: Lean E2 (Satz C) und der Endsatz `n425_rank_ge_final` (32 ≤ R_K(⟨4,2,5⟩) über jedem Körper, ohne Hypothese).
+- Rückläufer: #1244 (Opus, Gegenlesung der zwei letzten Profile mit Schlupf eins: trägt). Damit sind bei ⟨4,2,10⟩, Länge 62, alle Profile mit Schlupf 0 und 1 von Opus gegengelesen ausgeschlossen; 24 mit Schlupf 2 offen.
+- Abgelegt: `erkundung/chatgpt-dimension-drei-h.md` (ChatGPT, Lesestand `fe875779…`): (H) offen; Zeilenraumbarriere (Z); Prüfprogramm vom Begleitchat nachgefahren. Nachtrag in `erkundung/begleitchat-lesenotiz-innere-dimension-drei.md`: Strang nach Abbruchregel beendet.
+- Landkarte und `stand.yml`: Rechteck als Lean in der Erkundung (#1159) nachgetragen (stand dort noch als „nicht beauftragt“); ⟨4,2,5⟩ als Lean ohne Hypothese.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-opus-lean-buendel-yang-plus-eins.md`.
+- Werkzeugregister nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
