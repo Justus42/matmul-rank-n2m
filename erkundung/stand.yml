@@ -17,7 +17,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-15T10:50+01:00"
+stand: "2026-12-15T11:00+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -62,7 +62,7 @@ ergebnisse:
   - { id: rechteck, format: "⟨n,2,m⟩, m > n ≥ 5", seite: unten, wert: "R ≥ (n+2)m + n − 2", koerper: "jeder Körper", marke: gegengelesen, gelesen_von: [Opus], datei: "erkundung/n2n/chatgpt-rechteck-dreierkette.md", strang: "5" }
   - { id: n4-6-9, format: "⟨4,2,m⟩, m = 6 bis 9", seite: unten, wert: "R ≥ 38, 44, 50, 56", koerper: "jeder Körper", marke: gegengelesen, gelesen_von: [Neon, Fable], datei: "erkundung/n2n/chatgpt-n4-beweisfassung.md", strang: "5" }
   - { id: n4-ab10, format: "⟨4,2,m⟩, m ≥ 10", seite: unten, wert: "R ≥ 6m + 2", koerper: "jeder Körper", marke: gegengelesen, gelesen_von: [Fable], datei: "erkundung/n2n/chatgpt-moonshot-n4-alle-m.md", strang: "5", hinweis: "Fable-Lesung nicht unabhängig von der Gesamtlesung" }
-  - { id: n425, format: "⟨4,2,5⟩", seite: unten, wert: "R ≥ 32", koerper: "jeder Körper", marke: prosa, datei: "erkundung/chatgpt-425-geschlossene-beweisfassung.md", strang: "6", hinweis: "Teile gegengelesen; als Ganzes nur Prosa; Dots Minorenargument für B2 von Opus gegengelesen (trägt mit Reparatur, #1211); Lean B2 und Bestandsaufnahme beauftragt" }
+  - { id: n425, format: "⟨4,2,5⟩", seite: unten, wert: "R ≥ 32", koerper: "jeder Körper", marke: prosa, datei: "erkundung/chatgpt-425-geschlossene-beweisfassung.md", strang: "6", hinweis: "Teile gegengelesen; als Ganzes nur Prosa; Satz B entfällt über Q1 (Opus, von ChatGPT gegengelesen: trägt); Lean-Plan 7 bis 10 Sitzungen, Risiko bilineare Schranke" }
   - { id: n525, format: "⟨5,2,5⟩", seite: unten, wert: "R ≥ 39?", koerper: "jeder Körper", marke: offen, datei: "erkundung/n2n/begleitchat-lesenotiz-525.md", strang: "7", hinweis: "R ≥ 38 folgt aus dem Quadrat (n = 5); geparkt" }
   - { id: spektral, format: "⟨n,2,m⟩ über 𝔽_q, n ≥ 5", seite: unten, wert: "Steigung ≥ n + 2 + (n−3)/((n−1)(q²+q))", koerper: "𝔽_q", marke: gegengelesen, gelesen_von: [Opus], datei: "erkundung/n2n/chatgpt-produktvariante.md", strang: "8" }
   - { id: grad2, format: "⟨4,2,10⟩", seite: oben, wert: "R ≤ 62 nicht aus dem Polynommodell", koerper: "jeder", marke: gegengelesen, gelesen_von: ["Opus (#1208)"], datei: "erkundung/n2n/grad-zwei-astra/bericht.md", strang: "5", hinweis: "Astra (#1203): Polynommodell bei Grad 2 ist keine echte Zerlegung, auch bei ⟨3,2,6⟩. ChatGPT: echte Zerlegungen der Länge 62 mit innerem Rückkehrkern ≠ 0 sind Veronese-artig und fallen damit; Zweig D₀ = 0 offen (238 Profile)" }
@@ -112,7 +112,8 @@ auftraege:
   - { id: lean-425-b2, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean für Satz B2 bei ⟨4,2,5⟩ nach der Lemma-Liste", datei: "erkundung/n2n/auftrag-opus-lean-425-b2.md", status: abgelegt, seit: "2026-12-15" }
   - { id: bestandsaufnahme-lean-425, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Bestandsaufnahme ⟨4,2,5⟩ in Lean", datei: "erkundung/n2n/auftrag-opus-bestandsaufnahme-lean-425.md", status: zurueck, seit: "2026-12-15", hinweis: "#1214: 7 bis 10 Sitzungen, Risiko bilineare Schranke, Satz B entfällt über Q1" }
   - { id: lean-n4-etappe3, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 3: Matrixbüschel, δ ≤ 1", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe3.md", status: zurueck, seit: "2026-12-15", hinweis: "#1213: alle drei Punkte, ohne sorry" }
-  - { id: gegenlesung-q1-425, an: "ChatGPT", modell: "Abo", gegenstand: "Gegenlesung Q1: Satz B entfällt bei ⟨4,2,5⟩", datei: "erkundung/n2n/auftrag-chatgpt-gegenlesung-q1-425.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: gegenlesung-q1-425, an: "ChatGPT", modell: "Abo", gegenstand: "Gegenlesung Q1: Satz B entfällt bei ⟨4,2,5⟩", datei: "erkundung/n2n/auftrag-chatgpt-gegenlesung-q1-425.md", status: zurueck, seit: "2026-12-15", hinweis: "trägt; Satz B entfällt" }
+  - { id: lean-425-e1, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean ⟨4,2,5⟩, Etappe E1: Gerüst mit Q1 (Start nach (Qmin))", datei: "erkundung/n2n/auftrag-opus-lean-425-e1.md", status: abgelegt, seit: "2026-12-15" }
   - { id: lean-n4-etappe4, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 4: m ≥ 10", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe4.md", status: abgelegt, seit: "2026-12-15" }
   - { id: lean-n4-etappe5, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 5: m = 6 bis 9, (Qmin) zuerst", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe5.md", status: abgelegt, seit: "2026-12-15" }
   - { id: lean-425-bilinear, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean bilineare Schranke für Satz Z (⟨4,2,5⟩, E6)", datei: "erkundung/n2n/auftrag-opus-lean-425-bilinear.md", status: abgelegt, seit: "2026-12-15" }
