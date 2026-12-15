@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **569.** Der nächste ist der **570.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **570.** Der nächste ist der **571.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -70,6 +70,8 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 - Claude Code (Opus): Gegenlesung ⟨5,2,5⟩ Restberichte T und V.
 - ChatGPT: Familie ⟨4,2,m⟩ ≥ 6m + 3, einheitliche Fassung.
+- Claude Code (Opus): Prüfung des Rangkatalogs `raenge`.
+- Claude Code im Repo n2m-dashboard: Ansicht „Ränge“ (Rangkarte und Katalog).
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
@@ -126,3 +128,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 18:20:** Aufträge Familie ⟨4,2,m⟩ (Opus) und Yangs Lemmata 10/11 (Antigravity). Nächster LOG-Teil: der 568.
 - **15.12., 18:30:** ⟨5,2,5⟩ 47 → 19 gegengelesen (#1286), zwei ChatGPT-Aufträge für V und T. Nächster LOG-Teil: der 569.
 - **15.12., 19:30:** ⟨5,2,5⟩ 19 → 10 (Prosa), Familie ⟨4,2,m⟩ (Opus, Bestandsaufnahme), Yangs Lemmata tragen (Antigravity), ⟨4,4,3⟩ ≥ 32 abgelegt (bekannt nach Peng–Wu). Wunsch von Justus: Rangübersicht und Katalog in der PWA. Nächster LOG-Teil: der 570.
+- **15.12., 19:50:** Abschnitt `raenge` in `stand.yml` (Entwurf, 42 Einträge, Schema und Prüfer erweitert). Bei jeder Ablage mitpflegen, sobald sich eine Schranke ändert. Nächster LOG-Teil: der 571.
