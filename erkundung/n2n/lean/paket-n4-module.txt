@@ -32,3 +32,9 @@ n2n/lean/paket-n4/N4Coupling.lean
 # Büschelschranke (BS), δ ≤ 2 und Ausschluss von δ = 2 (D1)
 n2n/lean/paket-n4/N4Pencil.lean
 n2n/lean/paket-n4/N4Defect.lean
+
+# Etappe 5: (HK), (Qmin), (Qshort), Kopplungsschranke (SS/SS6), disjunkte Bilder, (Tline),
+# (Inv) mit Basiswechsel, (SI), Bilanz und Endsatz für m = 6 bis 9
+n2n/lean/paket-n4/N4Short.lean
+n2n/lean/paket-n4/N4Branch.lean
+n2n/lean/paket-n4/N4Small.lean
