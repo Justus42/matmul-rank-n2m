@@ -96,3 +96,7 @@ Damit sind alle 238 Profile bei Länge 62 gegengelesen ausgeschlossen. Offen sin
 Die Landkarte hatte als ungelesene Glieder (Vel) und Lemma 1 genannt. Das war falsch: Beide stehen in `chatgpt-grad-zwei.md` und sind keine Glieder der Kette. Wirklich nur vom Autor gelesen waren die Filterglieder in `chatgpt-laenge-6m2-m10.md` §2, nämlich δ ≤ 3, (B+), die Bildgeradeninvarianz und die zweite Ungleichung von (C+). Davon braucht die Kette (B+) und die Bildgeradeninvarianz, ohne sie blieben 15 Fünftupel offen. Opus hat alle fünf gegengelesen; sie tragen, als lineare Algebra ohne Bedingung an die Charakteristik.
 
 **Stand:** R(⟨4,2,10⟩) ≥ 63 gilt über jedem Körper und ist gegengelesen. Es gibt keine Prüfung nach Abschnitt 5 und kein Lean. Außerhalb von ChatGPT und Claude haben die Glieder ab Moonshot 4210 (G15–G22) keinen Leser; Astra liest die Kernschritte von G22.
+
+## Nachtrag 15.12.2026, 16:45: Astra liest die Kernschritte
+
+`n2n/codex-astra-gegenlesung-4210-rest6.md` (#1271, Astra 6.3 medium, Lesestand `17d8913`). Die Lesung war ohne Zugriff auf die Opus-Gegenlesung. Urteil: **(DM), (PW\*)/(E0)/(E1) und (K7) tragen**, auch in Charakteristik 2. Astra hat jeden Schritt selbst hergeleitet und nicht nur bestätigt: (DM) über eine exakte Folge, (PW\*) als Rangvergleich mit einer Zange 9 − ρ + 3c_* ≤ z_M ≤ 10 − ρ + 2c_*, die Kernidentifikation E₀/E₁ ≅ U′ ausdrücklich, und die Blockzerlegung in (K7) ohne ein generisches Trennelement. Damit hat das Schlussglied einen Leser außerhalb von ChatGPT und Claude. Bei G15–G21 fehlt ein solcher Leser noch.

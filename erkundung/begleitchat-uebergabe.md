@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **558.** Der nächste ist der **559.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **559.** Der nächste ist der **560.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -68,7 +68,6 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Offene Aufträge
 
-- Codex (Astra 6.3, medium): unabhängige Lesung (DM), (PW*)/(E0)/(E1), (K7).
 - Codex (Astra 6.3, medium): offene Erkundung auf Fables Brückenbericht.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
@@ -115,3 +114,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 16 Uhr:** Die letzten sechs Profile bei ⟨4,2,10⟩ fallen nach ChatGPT. Damit wäre R ≥ 63 erreicht, falls Gegenlesung und Kettenprüfung tragen (beide an Opus). Nächster LOG-Teil: der 557.
 - **15.12., 16:15:** Die letzten sechs Profile sind gegengelesen (#1267). Die Brückenfrage (#1266) ist gleichwertig zur Steigung und geparkt. Auftrag an Astra. Nächster LOG-Teil: der 558.
 - **15.12., 16:30:** Kette zu R(⟨4,2,10⟩) ≥ 63 geschlossen und gegengelesen (#1267, #1269). Zweiter Astra-Auftrag (Brücke). Nächster LOG-Teil: der 559.
+- **15.12., 16:45:** Astra hat die Kernschritte des Schlussglieds unabhängig gelesen: tragen (#1271). Offen sind Leser außerhalb von ChatGPT und Claude für G15–G21 und die Entscheidung über Einreichung oder Lean für R(⟨4,2,10⟩) ≥ 63. Nächster LOG-Teil: der 560.
