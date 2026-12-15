@@ -38,18 +38,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Werkzeuge
 
-- **Gemini-Bridge:**
-  - `ask_openrouter` mit Modell `openai/gpt-6.2-astra`, `batch: true` und Dateien aus dem Repo.
-  - `ask_gemini` mit `gemini-4-neon` im Batch, `max_output` ≤ 32768. Synchrone Aufrufe brachen mit HTTP 524 ab.
-  - `ask_claude` (seit 06.12.2026) mit `claude-fable-5-2` oder `claude-opus-5-5`, `batch: true`, Dateien aus dem Repo; bezahlt über das Console-Guthaben.
-  - Abholen mit `batch_job`: `id`, `repo`, `ref`, `save_to` (Ordner `openrouter`, `gemini` oder `claude`).
-- **Claude Console (Fable):** Justus fügt den Auftrag von Hand ins Playground ein.
-  - Einstellungen: Modell `claude-fable-5-2`, max tokens 128000, Aufwand „Hoch“. Das Aufgabenbudget (Beta) ist zu empfehlen.
-  - Ohne Aufgabenbudget hat ein Lauf alles mit Nachdenken verbraucht und keine Antwort geliefert. Ein Folgeauftrag im selben Verlauf hat dann funktioniert.
-  - **Keine Folgeaufträge, die nach dem Denken oder Zwischenstand fragen.** Am 06.12.2026 wurde ein solcher Folgeauftrag („auf Grundlage deiner bisherigen Überlegungen“) fünfmal mit `stop_reason: refusal`, Kategorie `reasoning_extraction`, abgelehnt (Nutzungsbedingungen); jeder Versuch kostet die volle Eingabe samt Denkblock. Nach einem Lauf ohne Text frisch neu anfangen, mit Aufgabenbudget.
-  - **Ausnahme Bridge (08.12.2026):** Eine Fortsetzung mit `continue_from` und der neutralen Bitte „Schreibe jetzt die Antwort auf den Auftrag … Beginne sofort mit dem Text.“ wurde nicht abgelehnt und lieferte die Antwort (~1,04 US-$, Eingabe samt Denkblock rund 194.000 Tokens). `ref` muss dabei die volle Commit-ID sein.
-- **Weitere Modelle über die Bridge:** `openai/gpt-6.2-sol` (ein Viertel des Astra-Preises), Kimi, DeepSeek. Astra-Läufe kosteten zuletzt rund 0,50 US-$.
-- **Gemini-App:** Prompts kurz halten, sonst bricht die Antwort ab; Formeln als Text verlangen. Die Begleitdatei anhängen.
+Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. Erst lesen, wenn ein Auftrag an eines dieser Werkzeuge ansteht.
 
 ## Orientierung
 
@@ -57,38 +46,37 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 - Ältere Stände: `erkundung/archiv-uebergabe/begleitchat-uebergabe-bis-2026-12-14.md` und `…-bis-2026-12-15.md` (unverändert). `erkundung/lage-n2m.md` ist veraltet (06.12.).
 - Nach jedem Arbeitsblock: kurzen Nachtrag unten anfügen; die Landkarte bei Standwechseln eines Strangs nachführen (Zeile ändern, nicht anhängen).
 
-## Neuester Stand (15.12.2026, morgens) – zuerst lesen
+## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **541.** Der nächste ist der **542.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **543.** Der nächste ist der **544.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
-### Entscheidungen und Hinweise von Justus
+### Entscheidungen von Justus
 
-- **Stufe 16 beendet.** Palomar-ID für B-043 steht aus (beantragt 13.12., 21:08:18 UTC, bis 15.12. morgens ohne Reaktion). Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Sobald die ID da ist: ID nachtragen (STATUS, pruefvermerke, README), README neu (Claude Code, englisch).
-- **Meldungen nach außen:** erst Palomar, dann Leaps/Lille; Meldungen schreibt Justus (Regel 9). Kein Preprint.
-- **Stufe 17:** Entwurf `erkundung/stufe17-protokollentwurf.md` mit Ergänzung vom 15.12. (Reihenfolge B-043 → A₉ → Yang + 1; Bündel mit n = 4 als Option, Entscheidung bei Registrierung von A₉). Zustimmung von Justus steht aus. Auf n = 4 wird nicht wochenlang gewartet, etwas Zeit ist eingeplant.
-- **Modelle:** Fable in Claude Code (mehr Claude- als Codex-Kapazität); Gegenlesungen sonst eher Opus; ChatGPT im Abo für Beweise; Neon-Gegenlesungen bisher alle aus einer Sitzung.
-- **Arbeitsweise „Zange“** und gezielte Suchen erlaubt (Klarstellung 14.12.).
+- **Stufe 16 beendet.** Palomar-ID für B-043 steht aus (beantragt 13.12., 21:08:18 UTC). Palomar nimmt je Repo nur eine Einreichung gleichzeitig an; nicht neu einreichen. Fragt Justus am Abend des 15.12. nach, hilft der Begleitchat beim Text (Repo, Commit `0599b77`, Einreichung 13.12., 21:08 UTC). #1205 (berichtigte Palomar-YAML) bleibt Entwurf, nur bei Bedarf mergen.
+- **Meldungen nach außen** schreibt Justus (Regel 9). Reihenfolge: B-043 → A₉ → Yang + 1. Bei der Registrierung von A₉ entscheidet Justus, ob Yang + 1 als Bündel „für alle m ≥ n ≥ 4“ kommt oder n ≥ 5 allein. Auf n = 4 wird nicht wochenlang gewartet. Stufe-17-Entwurf: Zustimmung offen.
+- **Modelle:** Fable in Claude Code nur für neue Ideen; Gegenlesungen durch Opus; ChatGPT im Abo für Beweise (ein Ziel je Auftrag, Abbruchregel). Aufträge als je eigener kopierbarer Block. Agenten in Claude Code schreiben ihre Datei selbst ins Repo und öffnen einen eigenen PR.
+- **Dashboard:** Repo `n2m-dashboard` liest `erkundung/stand.yml` von `main`; der Begleitchat führt `stand.yml` bei jeder Ablage nach (`python3 erkundung/stand_check.py`).
+- **Werkzeugregister** `erkundung/werkzeugregister.md`: Begleitchat führt nach, wenn ein Bericht eine Übertragung prüft.
 
-### Stand in einem Absatz
+### Stand in Stichpunkten
 
-⟨4,2,m⟩: Yang + 1, also R ≥ 6m + 2, in Prosa für m = 6 bis 9 (Beweisfassung) und m ≥ 10 (gleichmäßiges Argument), beides von Fable mit „trägt“ gelesen, aber in einer Sitzung; alles hängt an (I1), (P5) ohne Spielraum. m = 4 geprüft (B-034), m = 5 Prosa. Yang + 1 für n ≥ 5 in Lean (Pakete Quadrat und Rechteck). Grundfragen (Fable, `erkundung/fable-grundfragen.md`): gemeinsame Größe ist die Rückkehr des Kerns μ_D; mit den Werkzeugen der ersten Familie geht beweisbar nicht mehr als ein Aufpreis der Ordnung m^(2/3); ein Aufpreis εm über jedem Körper braucht die zweite Familie. Bei Grad 1 ist das Polynommodell eine echte Zerlegung (ChatGPT, `n2n/chatgpt-zweite-familie.md`); Grad 2 ist offen und entscheidet: Entweder ⟨4,2,10⟩ mit 62 Produkten oder die fehlende Bedingung. ⟨5,2,5⟩ geparkt. Lesenotizen: `erkundung/begleitchat-lesenotiz-grundfragen.md`, `erkundung/n2n/begleitchat-lesenotiz-zweite-familie.md`.
+- ⟨4,2,m⟩, Yang + 1 (R ≥ 6m + 2) für alle m ≥ 6: **Lean in der Erkundung** (`n4_rank_ge_six`, #1219, #1222).
+- ⟨4,2,5⟩ (R ≥ 32): Lean E1, E3, E5 fertig, bilineare Schranke und B2 fertig; offen E2 (Satz C) und E4 (Satz A), Aufträge liegen auf `main`. Danach Endetappe (Aussagen-/Lösungsdatei, Bündel mit n ≥ 5) — Auftrag noch zu schreiben.
+- ⟨4,2,10⟩, Länge 62: Zweig D₀ ≠ 0 fällt (Astra, gegengelesen); Schlupf 0 fällt (gegengelesen); Schlupf 1 bis auf zwei Profile (ρ = 7) gefallen (nur Prosa); 24 Profile mit Schlupf 2 offen.
+- Steigung über 6 bei n = 4: bedingte Route (ZW), gegengelesen; Engpass b_mov.
+- Kleinste Dimension 3: Fables Erkundung, kleiner Strang mit Abbruchregel (Fable §11).
 
-### Laufend oder vergeben (Stand 15.12., morgens)
+### Offene Aufträge
 
-- Grad 2: Kette (V) → Normierung → Satz 2 → (Q4) von Neon gegengelesen (trägt, §1 mit Reparatur der Darstellung).
-- Vierte Gleichung (ChatGPT) zurück, §4–5 von Neon gegengelesen (trägt, #1202). Nächster Auftrag: `erkundung/n2n/auftrag-codex-astra-grad-zwei.md` (Codex, Astra 6.3 medium; Vorschlag von Justus). Keine Doppelbearbeitung durch Fable.
-- Palomar-Vorrat: `erkundung/stufe16/auftrag-claudecode-yaml-variante-b.md` (Entwurfs-PR, nur bei Bedarf mergen). Justus fragt am Abend des 15.12. bei Palomar nach, wenn nichts kommt; Begleitchat hilft beim Text (Repo, Commit `0599b77`, Einreichung 13.12., 21:08 UTC, Frage nach Hängen oder Fehlendem).
-- Dashboard: privates Repo `n2m-dashboard` (PR #1 dort); liest `erkundung/stand.yml` von `main`. Korrektur „Yang + 1“ auf der Erklärseite angefordert.
-- Lean n = 4: Etappe 2 zurück (#1199), alle vier Punkte. Nächste Etappe 3 (Blockform, Schurkomplement, δ ≤ 2, δ ≤ 1), noch nicht beauftragt.
-- Prüf-Action für `stand.yml` (#1200): Schema lehnt unbekannte Schlüssel ab; neue Felder brauchen eine Schema-Änderung.
+- Claude Code (Opus): Lean E2, Lean E4, Gegenlesung Schlupf eins, Gegenlesung kleinste Dimension 3.
+- ChatGPT: die zwei Profile mit ρ = 7 (`erkundung/n2n/auftrag-chatgpt-4210-rho7.md`).
 
-### Nächste Schritte (Vorschlag Begleitchat)
+### Nächste Schritte (Vorschlag)
 
-1. Ergebnisse der vier Aufträge ablegen, nachrechnen, Landkarte nachführen.
-2. Bei Erfolg von Grad 2: sofort exakte Prüfung und Abgleich mit Lille und Katalog, vor jeder weiteren Verwendung.
-3. Eine wirklich unabhängige Lesung von (I1) (Modell außerhalb von Claude und ChatGPT oder frische Neon-Sitzung), vor der Lean-Fassung von n = 4 oder parallel.
-4. m = 5: Gegenlesung der Gesamtfassung ⟨4,2,5⟩ durch ein Nicht-ChatGPT-Modell; Lean-Ersatz für Satz B klären.
-5. Warten: Fables Aufträge aus `fable-grundfragen.md` §9 Punkte 1, 3, 5, 6.
+1. Rückläufer ablegen, nachrechnen, `stand.yml`, Landkarte, Register nachführen.
+2. Nach E2 und E4: Endetappe für ⟨4,2,5⟩ beauftragen.
+3. Nach der Gegenlesung zu kleinster Dimension 3: ChatGPT zu (H), sonst Strang beenden.
+4. Danach Schlupf zwei bei ⟨4,2,10⟩, ein Auftrag.
 
 ## Nachträge
 
@@ -110,3 +98,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 12:10 Uhr:** #1222 bis #1226 gemergt: n = 4 ab m = 6 in Lean, Gerüst ⟨4,2,5⟩, (DS) und A₁₀-Defektträger gegengelesen. Lean-Aufträge E3, E5 (sofort), E2, E4 (nach E3) abgelegt; ChatGPT: gesättigte Profile, Moonshot Steigung. Nächster LOG-Teil: der 541.
 - **15.12., 12:15 Uhr:** #1227 gemergt. ⟨4,2,10⟩: alle 139 gesättigten Profile bei Länge 62 ausgeschlossen (ChatGPT, nicht gegengelesen); Gegenlesung (Opus) und Schlupf eins (ChatGPT) beauftragt. Nächster LOG-Teil: der 542.
 - **15.12., 12:30 Uhr:** #1228 gemergt. Moonshot Steigung n = 4 abgelegt (bedingt (ZW), (AS) in jeder Charakteristik); Werkzeugregister `erkundung/werkzeugregister.md` angelegt; Aufträge: Opus Gegenlesung Steigung n = 4, Fable kleinste Dimension 3. Nächster LOG-Teil: der 543.
+- **15.12., 13:30 Uhr:** #1229, #1231, #1232 gemergt; #1233 durch #1235 ersetzt (Bauliste); Fable kleinste Dimension 3 (#1234) und ChatGPT Schlupf eins abgelegt; Werkzeuge in `erkundung/begleitchat-werkzeuge.md` ausgelagert, Neuester Stand neu gefasst. Nächster LOG-Teil: der 544.

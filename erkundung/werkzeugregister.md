@@ -22,7 +22,9 @@ Angelegt vom Begleitchat am 15.12.2026 auf Wunsch von Justus. Das Register samme
 | Defektträger | aus derselben Linie | A₁₀ | Teilausschluss in Chart F | gegengelesen durch Opus (#1225) | `erkundung/char2-allgemein/chatgpt-a10-defekttraeger.md`, `…/opus-gegenlesung-a10-defekttraeger.md` |
 | Dualspalt (DS) Δ ≤ υ | ⟨4,2,10⟩, Länge 62 | ⟨4,2,m⟩, jede Länge 6m + e | trägt | gegengelesen durch Opus (#1226) | `erkundung/n2n/chatgpt-moonshot-4210.md`, `erkundung/n2n/opus-gegenlesung-ds.md` |
 | Dualspalt (DS) | ⟨4,2,m⟩ | ⟨n,2,m⟩, n ≥ 5 | nicht untersucht | offen | — |
-| Höherer Abschluss (AS), (R_k) | ⟨4,2,m⟩, Charakteristik 0 oder groß | jeder Körper | Frobenius-Abstieg schließt die Charakteristiklücke; daraus bedingter Aufpreis (K1) | nur Prosa, Rechnung vom Begleitchat nachgerechnet | `erkundung/fable-grundfragen.md` §3.3; `erkundung/n2n/chatgpt-moonshot-steigung-n4.md` §4.1 |
+| (KON), (ROOT), (FR), (SV), (STR) | ⟨4,2,10⟩, Länge 62, Schlupf 0 | Schlupf 1 | tragen, sobald der Produktdualraum konstant ist; sonst nur auf konstanten linken Scheiben, ergänzt um (FR-V), (VAR), (PZ), (FR-lokal); 73 von 75 Profilen fallen | Schlupf 0 gegengelesen durch Opus (#1229); Schlupf 1 nur Prosa | `erkundung/n2n/chatgpt-4210-gesaettigt.md`, `erkundung/n2n/opus-gegenlesung-4210-gesaettigt.md`, `erkundung/n2n/chatgpt-4210-schlupf-eins.md` §4 |
+| Höherer Abschluss (AS), (R_k) | ⟨4,2,m⟩, Charakteristik 0 oder groß | jeder Körper | Frobenius-Abstieg schließt die Charakteristiklücke; daraus bedingter Aufpreis (K1) | gegengelesen durch Opus (#1232) | `erkundung/fable-grundfragen.md` §3.3; `erkundung/n2n/chatgpt-moonshot-steigung-n4.md` §4.1 |
+| Zweitschnitt (ZS) als Bewegungsmaß (ZW) | ⟨4,2,10⟩, stabile Dualfälle | ⟨4,2,m⟩ ohne Stabilitätsannahme | 2m ≤ 67e + 72·b_mov | gegengelesen durch Opus (#1232) | `erkundung/n2n/chatgpt-moonshot-steigung-n4.md` §2, `erkundung/n2n/opus-gegenlesung-steigung-n4.md` |
 | Zweitschnitt-Bewegung (ZW) | ⟨4,2,m⟩ | ⟨n,2,m⟩, n ≥ 5 | dieselbe Route, bedingt, Formel (23) | nur Prosa | `erkundung/n2n/chatgpt-moonshot-steigung-n4.md` §2.3 |
 | Produkt- und Spektralschranke über 𝔽_q | ⟨n,2,m⟩, n ≥ 5 | ⟨4,2,m⟩ | Steigung über 6 über festem 𝔽_q, keine körperunabhängige Konstante | gegengelesen durch Opus (n ≥ 5); n = 4 vom Begleitchat nicht eigens geprüft | `erkundung/n2n/chatgpt-produktvariante.md`; Moonshot Steigung §5 |
 
@@ -30,10 +32,30 @@ Angelegt vom Begleitchat am 15.12.2026 auf Wunsch von Justus. Das Register samme
 
 Das Format ⟨n,p,m⟩ hat denselben Rang für jede Vertauschung von n, p und m. „Innere Dimension 3“ heißt also: Die kleinste der drei Dimensionen ist 3, das kleinste neue Format ist ⟨3,3,m⟩.
 
-Noch leer. Die Erkundung `erkundung/auftrag-fable-innere-dimension-drei.md` soll die erste Fassung liefern.
+Erste Fassung aus Fables Erkundung (#1234), Zeilen unverändert übernommen, Quelle als Dateipfad ergänzt. „nur Prosa“ heißt dort: von Fable hergeleitet, nicht gegengelesen. Gegenlesung der Punkte 3 bis 6 aus Fable §8 ist beauftragt. Literatur: Zenodo 24732045 (Stapleton) beansprucht 6m + 1 und (n+l)m + n − 2 über jedem Körper; von σ_R oder (H) ist in der Zusammenfassung des Eintrags nichts zu sehen (`erkundung/begleitchat-lesenotiz-innere-dimension-drei.md`). Zum Vergleich: Einschätzung der Gemini-App, `erkundung/gemini-app-uebertragbarkeit.md` (ungeprüft).
 
 | Werkzeug | Herkunft | Gegenstück bei kleinster Dimension 3 | Bruchstelle | Marke | Quelle |
 |---|---|---|---|---|---|
+| Generischer Schnitt, (SN) | ⟨n,2,m⟩ | Punktschnitt an p ∈ P², U = T ⊗ Y mit dim U = 2m, dim Q = m + e bei r = (n+3)m + e; (SN) wörtlich | keine; zwei Ableitungen ∂₁, ∂₂ statt einer | nur Prosa; Gleichungen an 38 Schnitten gerechnet | `erkundung/fable-innere-dimension-drei.md` §2.1, §2.2 |
+| Sternabbildungen F_x, ρ, l, h, δ; Yangs Lemma 11, 13, 14 | ⟨n,2,m⟩ | wörtlich mit U statt Y; ρ ≥ n − 1, wenn 2m ≥ n − 1 | keine (lineare Algebra) | nur Prosa; Formel (4) übernommen | `erkundung/fable-innere-dimension-drei.md` §2.2, §2.6 |
+| Yangs Gleichung (1) | ⟨n,2,m⟩ | (n−1)e = h + m − σ_R + υ, υ ≥ 0 | σ_R ist bei k = 2 gleich m + l, bei k = 3 nur durch 0 ≤ σ_R ≤ m + l/2 gebunden | nur Prosa; an 38 Schnitten gerechnet | `erkundung/fable-innere-dimension-drei.md` §2.3 |
+| Dualspalt: (N), Koszul-Budgets, Δ ≤ υ | ⟨4,2,m⟩ | wörtlich mit σ_R an der Stelle von m + l; (N) folgt ohne Ableitung aus drei Gleichungen | wie die Zeile darüber | nur Prosa; an 38 Schnitten gerechnet | `erkundung/fable-innere-dimension-drei.md` §2.3 |
+| Gemeinsamer Kern D, Rückkehr E, Kette D_j, Yangs Lemma 12 | ⟨3,2,m⟩, ⟨n,2,m⟩ | wörtlich in U; bei n = 3: h = 2m − s und dim D₁ ≥ s − (2h − l) | keine | nur Prosa | `erkundung/fable-innere-dimension-drei.md` §2.2 |
+| Kernbuchführung s = 3σ + λ + υ | ⟨3,2,m⟩ | s + ϑ = 2σ + υ mit σ = 7m − r, ϑ = σ_R − m | ϑ liegt zwischen −m und l/2 und ist sonst frei; ein Kern ist ohne Zusatz erst unter e = 3m/5 erzwungen | nur Prosa; an 12 Schnitten gerechnet | `erkundung/fable-innere-dimension-drei.md` §2.4 |
+| Höherer Abschluss (AS), (R_k), (QS) | ⟨4,2,m⟩ | wörtlich: 0 ≠ η ∈ D_j ⟹ C(n+j, n−1) ≤ 2m | braucht beide Ableitungsrichtungen; Charakteristik 0 oder groß; Frobenius-Abstieg nicht übertragen | nur Prosa | `erkundung/fable-innere-dimension-drei.md` §2.2 |
+| Kette über den gemeinsamen Kern (Yang + 1) | ⟨n,2,m⟩ | n = 3: e = 0 fällt, also 6m + 1; n ≥ 4: (n+3)m + n − 2 schon aus Stern und Gleichung (1) | mehr als eine Konstante habe ich aus der Kette nicht gezogen | nur Prosa; dieselben Zahlen im Titel von Zenodo 24732045 (nicht geprüft) | `erkundung/fable-innere-dimension-drei.md` §2.5, §2.6 |
+| Schwellen kernfrei, freie Rückkehr, kettenfrei | ⟨3,2,m⟩ | freie Rückkehr verlangt 3s ≤ 2m; daraus r ≥ 19m/3, mit (H) r ≥ 20m/3 | bedingt; (H) offen, Freiheit der Rückkehr nicht erzwungen | nur Prosa | `erkundung/fable-innere-dimension-drei.md` §2.5 |
+| Ungleichung (H): (n−1)e ≥ h | neu, hier | in 31 Schnitten mit n ≥ 3 erfüllt, dreimal mit Gleichheit | bei n = 2 falsch (Pappus-Verfahren); für n ≥ 3 weder hergeleitet noch verletzt | offen | `erkundung/fable-innere-dimension-drei.md` §5, §6 |
+| Zweikernaussagen (I1), (P7) | ⟨4,2,m⟩ | nicht übertragen; Paarsummen in den Beispielen stets 2n | — | offen | `erkundung/fable-innere-dimension-drei.md` §6 |
+| Quadratische Relationen, Relationsrang, quadratische Rückkehr | ⟨3,2,m⟩ | nicht untersucht | — | offen | — |
+| Zweitschnitt (ZS), Zweitschnitt-Bewegung (ZW) | ⟨4,2,m⟩ | erste Familie lebt auf der Fahnenvarietät {(p, v) : pv = 0}; es gibt zwei Arten zweiter Schnitte | zwei Punktschnitte teilen genau b(v₀ ⊗ Y); nicht ausgearbeitet | offen | `erkundung/fable-innere-dimension-drei.md` §4 |
+| Einschränkung auf Geraden, Substitution | allgemein | R(⟨n,3,m⟩) ≥ R(⟨n,2,m⟩) + m bei gleichem Überschuss e | reine Einschränkung hat Überschuss e + m, die Ungleichungen aus ⟨n,2,m⟩ werden leer; Substitution gibt bei n = 3 nur 5,853m | nur Prosa | `erkundung/fable-innere-dimension-drei.md` §3 |
+| Büschel-Lesart (ein Parameter, Kronecker-Form) | ⟨n,2,m⟩ | Netz in zwei Parametern; jede Gerade in T gibt ein Büschel zurück | für Netze kenne ich keine Normalform dieser Art | nur Prosa | `erkundung/fable-innere-dimension-drei.md` §4 |
+| Polynommodell, lokales Auswertungsmodell | ⟨4,2,m⟩ | nicht untersucht | — | offen | — |
+| Produkt- und Spektralschranke über 𝔽_q | ⟨n,2,m⟩ | nicht untersucht; Literatur: R_𝔽₂(⟨3,3,m⟩) ≥ ⌈91m/16⌉ (übernommen) | — | offen | `erkundung/fable-innere-dimension-drei.md` §7 |
+| Frobenius-Abstieg, Defektträger | ⟨4,2,m⟩, A₁₀ | nicht untersucht | — | offen | — |
+| Pappus-Verfahren | ⟨3,2,m⟩ | in der Lage ⟨2,3,m⟩ sind sie Punktschnitte mit e = −σ, λ = υ = 0 und dim D₁ = 2σ; für n ≥ 3 ist kein Gegenstück bekannt | „Pappus-artig“ lässt sich als (n−1)e < h fassen; kein gerechnetes Verfahren mit n ≥ 3 hat das | nur Prosa; an drei Verfahren gerechnet | `erkundung/fable-innere-dimension-drei.md` §5 |
+| Graph-Buchführung m = 7V − E, gemeinsame Umleitungen | ⟨3,2,m⟩ | nicht untersucht | die Katalogsteigung 20/3 stammt aus einem einzigen Verfahren, ⟨3,3,6⟩ Länge 40 | offen | `erkundung/fable-innere-dimension-drei.md` §5 |
 
 ## C. Prüfsteine (Modelle, an denen Werkzeuge scheitern sollen)
 
