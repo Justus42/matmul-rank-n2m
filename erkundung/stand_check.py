@@ -6,7 +6,8 @@ Checks, in this order:
   * the file is YAML without duplicate mapping keys;
   * the document matches erkundung/stand.schema.json (JSON Schema 2020-12);
   * checks the schema cannot express:
-      - every `marke` is a key of `marken`;
+      - every `marke` (and `unten_marke`, `oben_marke` in `raenge`) is a key of `marken`;
+      - in `raenge`: `unten` ≤ `oben` where both are given, `n` ≤ `m`;
       - marke `geprueft` and `behauptet` only with `b` (results and chain links;
         strands carry no `b` in format version 1);
       - `id` is unique within each list (results, strands, chains, the links of
@@ -179,6 +180,11 @@ def check_marks(data, errors: list[Error]) -> None:
             continue
         if mark not in known:
             errors.append(Error(path + ("marke",), f"marke {mark!r} is not a key of marken"))
+    for path, item in iter_list(data, "raenge"):
+        for key in ("unten_marke", "oben_marke"):
+            mark = item.get(key)
+            if mark is not None and mark not in known:
+                errors.append(Error(path + (key,), f"{key} {mark!r} is not a key of marken"))
     needs_b = list(iter_list(data, "ergebnisse")) + list(iter_links(data))
     for path, item in needs_b:
         if item.get("marke") in MARKS_NEEDING_B and "b" not in item:
@@ -187,12 +193,23 @@ def check_marks(data, errors: list[Error]) -> None:
             )
 
 
+def check_ranges(data, errors: list[Error]) -> None:
+    for path, item in iter_list(data, "raenge"):
+        lo, hi = item.get("unten"), item.get("oben")
+        if isinstance(lo, int) and isinstance(hi, int) and lo > hi:
+            errors.append(Error(path + ("unten",), f"unten {lo} > oben {hi}"))
+        n, m = item.get("n"), item.get("m")
+        if isinstance(n, int) and isinstance(m, int) and n > m:
+            errors.append(Error(path + ("n",), f"n {n} > m {m}; use the form with n <= m"))
+
+
 def check_unique_ids(data, errors: list[Error]) -> None:
     lists = [
         (("ergebnisse",), [item for _, item in iter_list(data, "ergebnisse")]),
         (("straenge",), [item for _, item in iter_list(data, "straenge")]),
         (("ketten",), [item for _, item in iter_list(data, "ketten")]),
         (("auftraege",), [item for _, item in iter_list(data, "auftraege")]),
+        (("raenge",), [item for _, item in iter_list(data, "raenge")]),
     ]
     for path, chain in iter_list(data, "ketten"):
         links = chain.get("glieder")
@@ -332,6 +349,7 @@ def run(file: Path, schema_file: Path, root: Path) -> list[Error]:
     Draft202012Validator.check_schema(schema)
     check_schema(data, schema, errors)
     check_marks(data, errors)
+    check_ranges(data, errors)
     check_unique_ids(data, errors)
     check_strand_refs(data, errors)
     check_paths(data, root, errors)

@@ -7850,3 +7850,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-525-rest-tv.md`, `erkundung/n2n/auftrag-chatgpt-familie-4m-einheitlich.md`.
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: vier ChatGPT-Läufe im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebzigster Teil: Rangkatalog in stand.yml
+
+- #1290 gemergt. Auf Wunsch von Justus (Rangübersicht und Katalog in der PWA): neuer Abschnitt `raenge` in `erkundung/stand.yml`. 42 Einträge, je Format ⟨n,k,m⟩ (n ≤ m) und Körperbedingung, mit unterer und oberer Schranke, Marke, Quelle und dem Kennzeichen `eigen`. Neue Marke `literatur`. Der Abschnitt ist ein Entwurf des Begleitchats.
+- `erkundung/stand.schema.json` um `raenge` erweitert. `erkundung/stand_check.py` prüft jetzt auch die Marken in `raenge`, unten ≤ oben, n ≤ m und eindeutige ids. Eine Gegenprobe mit unten > oben wird erkannt.
+- Auftrag abgelegt: `erkundung/auftrag-opus-pruefung-raenge.md`, Prüfung jeder Zahl im Katalog. Den Auftrag für die Rangansicht im Repo n2m-dashboard hat der Begleitchat Justus als Block gegeben.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

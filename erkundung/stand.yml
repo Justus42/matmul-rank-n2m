@@ -13,11 +13,14 @@
 #   ketten       Beweisketten für die Erklärseite; `glieder` in Lesereihenfolge
 #   auftraege    `status` ist abgelegt | vergeben | zurueck; erledigte fallen nach der Ablage heraus
 #   palomar      Registereinträge; `status` ist registriert | beantragt | nicht_eingereicht
+#   raenge       Rangkatalog: ein Eintrag je Format ⟨n,k,m⟩ (n ≤ m) und Körperbedingung, mit
+#                unterer und oberer Schranke (`unten`, `oben` ganze Zahlen), je mit Marke und Quelle;
+#                `eigen` = untere Schranke aus dem Projekt. Entwurf des Begleitchats, Prüfung beauftragt.
 #   Schlüssel ohne Umlaute; Werte dürfen Unicode enthalten.
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-15T19:30+01:00"
+stand: "2026-12-15T19:50+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -31,6 +34,7 @@ marken:
   gerechnet:    { name: "gerechnet",                bedeutung: "Programmlauf oder Zertifikat, nachgerechnet laut Lesenotiz" }
   prosa:        { name: "nur Prosa",                bedeutung: "Text eines Modells, höchstens vom Begleitchat durchgesehen" }
   offen:        { name: "offen",                    bedeutung: "Frage ohne Ergebnis" }
+  literatur:    { name: "Literatur",                bedeutung: "aus der Literatur übernommen, im Projekt nicht nachgeprüft" }
 
 ergebnisse:
   # --- geprüft (STATUS.md, Tabelle Hauptergebnisse) ---
@@ -166,6 +170,7 @@ auftraege:
   - { id: 525-rest-t, an: "ChatGPT", modell: "Abo", gegenstand: "⟨5,2,5⟩ Länge 38: die elf T-Profile", datei: "erkundung/n2n/auftrag-chatgpt-525-rest-t.md", status: zurueck, seit: "2026-12-15", hinweis: "7 von 11 fallen; offen 10, 52, 63, ID 21 nur in Charakteristik 2 (nicht gegengelesen)" }
   - { id: gegenlesung-525-rest-tv, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung ⟨5,2,5⟩ Restberichte T und V", datei: "erkundung/n2n/auftrag-opus-gegenlesung-525-rest-tv.md", status: abgelegt, seit: "2026-12-15" }
   - { id: familie-4m-einheitlich, an: "ChatGPT", modell: "Abo", gegenstand: "R(⟨4,2,m⟩) ≥ 6m + 3 für alle großen m", datei: "erkundung/n2n/auftrag-chatgpt-familie-4m-einheitlich.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: opus-pruefung-raenge, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Prüfung des Rangkatalogs raenge in stand.yml", datei: "erkundung/auftrag-opus-pruefung-raenge.md", status: abgelegt, seit: "2026-12-15" }
   - { id: opus-familie-4m, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Familie R(⟨4,2,m⟩) ≥ 6m + 3: m-Abhängigkeit der Kette, Filter für m = 6–14, Obergrenzen", datei: "erkundung/n2n/auftrag-opus-familie-4m-yang2.md", status: zurueck, seit: "2026-12-15", hinweis: "#1289: Rest je m klein; ab m = 16 schließen die übertragbaren Tests (Rechnung bis m = 200); m = 6, 7, 8 wären exakt" }
   - { id: antigravity-yang-lemmata, an: "Antigravity", modell: "Gemini 4 Neon (hoch)", gegenstand: "Yangs Lemmata 10 und 11 und ihre Verwendung in (ZW)", datei: "erkundung/n2n/auftrag-antigravity-yang-lemmata-10-11.md", status: zurueck, seit: "2026-12-15", hinweis: "#1288: Lemmata 10 und 11 tragen über jedem Körper; (3) und (11) der Produktvariante tragen" }
   - { id: opus-laenge63-filter, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Prüfung des Profilfilters bei Länge 63", datei: "erkundung/n2n/auftrag-opus-laenge63-filter.md", status: zurueck, seit: "2026-12-15", hinweis: "#1283: Zählung unabhängig bestätigt; Übertragung (1), (2), (5), (6) trägt; Filter nicht zu scharf; offen: KT bei δ = 3, 4 (17 Profile)" }
@@ -187,3 +192,47 @@ palomar:
 stufen:
   letzte: "16 (beendet)"
   naechste: "17: Entwurf erkundung/stufe17-protokollentwurf.md, Zustimmung von Justus offen"
+
+raenge:
+  - { id: r-222, format: "⟨2,2,2⟩", n: 2, k: 2, m: 2, unten: 7, oben: 7, koerper: "jeder Körper", unten_marke: literatur, unten_quelle: "Winograd 1971", oben_marke: literatur, oben_quelle: "Strassen 1969", eigen: false, hinweis: "Untergrenze über jedem Körper nicht im Projekt nachgeprüft" }
+  - { id: r-223, format: "⟨2,2,3⟩", n: 2, k: 2, m: 3, unten: 11, oben: 11, koerper: "jeder Körper", unten_marke: literatur, unten_quelle: "Alekseev", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: false, hinweis: "Untergrenze über jedem Körper nicht im Projekt nachgeprüft" }
+  - { id: r-323, format: "⟨3,2,3⟩", n: 3, k: 2, m: 3, unten: 15, oben: 15, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-043, unten_quelle: "34·R ≥ 165·m (B-043)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-324, format: "⟨3,2,4⟩", n: 3, k: 2, m: 4, unten: 20, oben: 20, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-043, unten_quelle: "34·R ≥ 165·m (B-043)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-325, format: "⟨3,2,5⟩", n: 3, k: 2, m: 5, unten: 25, oben: 25, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-043, unten_quelle: "34·R ≥ 165·m (B-043)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-326, format: "⟨3,2,6⟩", n: 3, k: 2, m: 6, unten: 30, oben: 30, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-043, unten_quelle: "34·R ≥ 165·m (B-043)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-327, format: "⟨3,2,7⟩", n: 3, k: 2, m: 7, unten: 35, oben: 35, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-035, unten_quelle: "B-035", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-328, format: "⟨3,2,8⟩", n: 3, k: 2, m: 8, unten: 40, oben: 40, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-038, unten_quelle: "B-038", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-329, format: "⟨3,2,9⟩", n: 3, k: 2, m: 9, unten: 45, oben: 45, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "A₉, Lean in der Erkundung", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-3210, format: "⟨3,2,10⟩", n: 3, k: 2, m: 10, unten: 49, oben: 50, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-043, unten_quelle: "34·R ≥ 165·m (B-043)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true, hinweis: "offen: Länge 49 (A₁₀, Strang 3)" }
+  - { id: r-3211, format: "⟨3,2,11⟩", n: 3, k: 2, m: 11, unten: 54, oben: 55, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-043, unten_quelle: "34·R ≥ 165·m (B-043)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true, hinweis: "offen: Länge 54 (A₁₁, Strang 3)" }
+  - { id: r-3212, format: "⟨3,2,12⟩", n: 3, k: 2, m: 12, unten: 59, oben: 60, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-036, unten_quelle: "B-036 (m = 5k + 2, k = 2)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true, hinweis: "offen: Länge 59 (Strang 3)" }
+  - { id: r-3213, format: "⟨3,2,13⟩", n: 3, k: 2, m: 13, unten: 64, oben: 65, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-040, unten_quelle: "5·R ≥ 24·m + 7 (B-040)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-3213-k3, format: "⟨3,2,13⟩", n: 3, k: 2, m: 13, unten: 64, oben: 64, koerper: "Körper mit einem Element außer 0 und 1", unten_marke: geprueft, unten_b: B-040, unten_quelle: "5·R ≥ 24·m + 7 (B-040)", oben_marke: geprueft, oben_quelle: "R ≤ 5m − ⌊2m/25⌋ (B-043)", eigen: true }
+  - { id: r-3214, format: "⟨3,2,14⟩", n: 3, k: 2, m: 14, unten: 69, oben: 70, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-040, unten_quelle: "5·R ≥ 24·m + 7 (B-040)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-3214-k3, format: "⟨3,2,14⟩", n: 3, k: 2, m: 14, unten: 69, oben: 69, koerper: "Körper mit einem Element außer 0 und 1", unten_marke: geprueft, unten_b: B-040, unten_quelle: "5·R ≥ 24·m + 7 (B-040)", oben_marke: geprueft, oben_quelle: "R ≤ 5m − ⌊2m/25⌋ (B-043)", eigen: true }
+  - { id: r-3215, format: "⟨3,2,15⟩", n: 3, k: 2, m: 15, unten: 74, oben: 75, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-040, unten_quelle: "5·R ≥ 24·m + 7 (B-040)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-3215-k3, format: "⟨3,2,15⟩", n: 3, k: 2, m: 15, unten: 74, oben: 74, koerper: "Körper mit einem Element außer 0 und 1", unten_marke: geprueft, unten_b: B-040, unten_quelle: "5·R ≥ 24·m + 7 (B-040)", oben_marke: geprueft, oben_quelle: "R ≤ 5m − ⌊2m/25⌋ (B-043)", eigen: true }
+  - { id: r-3216, format: "⟨3,2,16⟩", n: 3, k: 2, m: 16, unten: 79, oben: 79, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-043, unten_quelle: "B-043", oben_marke: geprueft, oben_quelle: "R ≤ 5m − ⌊m/16⌋ (B-043)", eigen: true }
+  - { id: r-424, format: "⟨4,2,4⟩", n: 4, k: 2, m: 4, unten: 26, oben: 26, koerper: "jeder Körper", unten_marke: geprueft, unten_b: B-034, unten_quelle: "B-034", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true }
+  - { id: r-425, format: "⟨4,2,5⟩", n: 4, k: 2, m: 5, unten: 32, oben: 32, koerper: "Körper mit 2 ≠ 0", unten_marke: lean, unten_quelle: "C425End.lean, n425_rank_ge_final", oben_marke: lean, oben_quelle: "AlphaEvolve, Lean (#1255)", eigen: true }
+  - { id: r-425-c2, format: "⟨4,2,5⟩", n: 4, k: 2, m: 5, unten: 32, oben: 33, koerper: "Charakteristik 2", unten_marke: lean, unten_quelle: "C425End.lean, n425_rank_ge_final", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true, hinweis: "≥ 33 in Charakteristik 2 offen (geparkt)" }
+  - { id: r-426, format: "⟨4,2,6⟩", n: 4, k: 2, m: 6, unten: 38, oben: 39, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "N4Small.lean (6m + 2)", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true, hinweis: "Yang + 2 wäre exakt" }
+  - { id: r-427, format: "⟨4,2,7⟩", n: 4, k: 2, m: 7, unten: 44, oben: 45, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "N4Small.lean (6m + 2)", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true, hinweis: "Yang + 2 wäre exakt" }
+  - { id: r-428, format: "⟨4,2,8⟩", n: 4, k: 2, m: 8, unten: 50, oben: 51, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "N4Small.lean (6m + 2)", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true, hinweis: "Yang + 2 wäre exakt" }
+  - { id: r-429, format: "⟨4,2,9⟩", n: 4, k: 2, m: 9, unten: 56, oben: 58, koerper: "Körper mit 2 ≠ 0", unten_marke: lean, unten_quelle: "N4Small.lean (6m + 2)", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true }
+  - { id: r-429-c2, format: "⟨4,2,9⟩", n: 4, k: 2, m: 9, unten: 56, oben: 59, koerper: "Charakteristik 2", unten_marke: lean, unten_quelle: "N4Small.lean (6m + 2)", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true }
+  - { id: r-4210, format: "⟨4,2,10⟩", n: 4, k: 2, m: 10, unten: 63, oben: 64, koerper: "Körper mit 2 ≠ 0", unten_marke: gegengelesen, unten_quelle: "Kette G1–G22 (opus-kette-4210-63.md)", oben_marke: literatur, oben_quelle: "⟨4,2,5⟩ ⊕ ⟨4,2,5⟩", eigen: true, hinweis: "Yang + 2" }
+  - { id: r-4210-c2, format: "⟨4,2,10⟩", n: 4, k: 2, m: 10, unten: 63, oben: 65, koerper: "Charakteristik 2", unten_marke: gegengelesen, unten_quelle: "Kette G1–G22 (opus-kette-4210-63.md)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true, hinweis: "Yang + 2" }
+  - { id: r-4211, format: "⟨4,2,11⟩", n: 4, k: 2, m: 11, unten: 68, oben: 70, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "N4Large.lean, n4_rank_ge", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true }
+  - { id: r-4212, format: "⟨4,2,12⟩", n: 4, k: 2, m: 12, unten: 74, oben: 77, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "N4Large.lean, n4_rank_ge", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true }
+  - { id: r-4214, format: "⟨4,2,14⟩", n: 4, k: 2, m: 14, unten: 86, oben: 90, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "N4Large.lean, n4_rank_ge", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true }
+  - { id: r-4213, format: "⟨4,2,13⟩", n: 4, k: 2, m: 13, unten: 80, oben: 83, koerper: "Körper mit 2 ≠ 0", unten_marke: lean, unten_quelle: "N4Large.lean, n4_rank_ge", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true }
+  - { id: r-4213-c2, format: "⟨4,2,13⟩", n: 4, k: 2, m: 13, unten: 80, oben: 84, koerper: "Charakteristik 2", unten_marke: lean, unten_quelle: "N4Large.lean, n4_rank_ge", oben_marke: literatur, oben_quelle: "Katalog (Opus #1289 §3)", eigen: true }
+  - { id: r-525, format: "⟨5,2,5⟩", n: 5, k: 2, m: 5, unten: 38, oben: 40, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "BundleSolution (Yang + 1)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true, hinweis: "R ≥ 39 offen: 10 Restprofile (Strang 7)" }
+  - { id: r-526, format: "⟨5,2,6⟩", n: 5, k: 2, m: 6, unten: 45, oben: 48, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "BundleSolution (Yang + 1)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true, hinweis: "Obergrenze: Katalogwerte nicht nachgesehen" }
+  - { id: r-527, format: "⟨5,2,7⟩", n: 5, k: 2, m: 7, unten: 52, oben: 56, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "BundleSolution (Yang + 1)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true, hinweis: "Obergrenze: Katalogwerte nicht nachgesehen" }
+  - { id: r-528, format: "⟨5,2,8⟩", n: 5, k: 2, m: 8, unten: 59, oben: 64, koerper: "jeder Körper", unten_marke: lean, unten_quelle: "BundleSolution (Yang + 1)", oben_marke: literatur, oben_quelle: "Hopcroft–Kerr 1971", eigen: true, hinweis: "Obergrenze: Katalogwerte nicht nachgesehen" }
+  - { id: r-333, format: "⟨3,3,3⟩", n: 3, k: 3, m: 3, unten: 21, oben: 23, koerper: "jeder Körper", unten_marke: literatur, unten_quelle: "Ivanov 2026", oben_marke: literatur, oben_quelle: "Laderman 1976", eigen: false, hinweis: "über 𝔽₂ exakt 23 (Tomar 2026)" }
+  - { id: r-334, format: "⟨3,3,4⟩", n: 3, k: 3, m: 4, unten: 26, oben: 29, koerper: "jeder Körper", unten_marke: literatur, unten_quelle: "Peng–Wu 2026", oben_marke: literatur, oben_quelle: "Smirnov 2013", eigen: false }
+  - { id: r-344, format: "⟨3,4,4⟩", n: 3, k: 4, m: 4, unten: 32, oben: 38, koerper: "jeder Körper", unten_marke: literatur, unten_quelle: "Peng–Wu 2026", oben_marke: literatur, oben_quelle: "Smirnov 2013", eigen: false, hinweis: "unabhängiger Neubeweis von 32 durch ChatGPT (erkundung/format-443/, nur Prosa)" }
+  - { id: r-444, format: "⟨4,4,4⟩", n: 4, k: 4, m: 4, unten: 37, oben: 49, koerper: "jeder Körper", unten_marke: literatur, unten_quelle: "Peng–Wu 2026", oben_marke: literatur, oben_quelle: "Strassen 1969 (7²)", eigen: false, hinweis: "über ℂ 48 (AlphaEvolve)" }
