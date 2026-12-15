@@ -6,3 +6,10 @@
 
 # Etappe E6: bilineare Dimensionsschranke (§6.1 der Fassung, drittes Hilfslemma)
 n2n/lean/paket-425/Bilinear425.lean
+
+# Satz B2 (Lemmas 12 und 13) mit B1, (R3) und der Koszul-Matrix als Hypothesen (aus PR #1218)
+n2n/lean/paket-425/B425Minors.lean
+n2n/lean/paket-425/B425Lines.lean
+n2n/lean/paket-425/B425Koszul.lean
+n2n/lean/paket-425/B425LineMinor.lean
+n2n/lean/paket-425/B425Plane.lean
