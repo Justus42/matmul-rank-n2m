@@ -7688,3 +7688,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml`, Landkarte nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein Codex-Lauf; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfzigster Teil: ⟨3,3,m⟩ über endlichen Körpern, Literaturwache Dot
+
+- #1251, #1252 gemergt.
+- Abgelegt: `erkundung/chatgpt-dimension-drei-gesamtbericht.md` (ChatGPT, Justus' eigenes Fenster nach dem Ende des Strangs): Satz F, R_{𝔽_q}(⟨3,3,m⟩) ≥ ⌈(6 + 3/(8L_q − 11))m⌉, über 𝔽₂ Steigung 2097/349; bedingte Steigungen bei Δ = 0 und b beweglichen Klassen. Nachtrag in `erkundung/begleitchat-lesenotiz-innere-dimension-drei.md`; Arithmetik von Satz F nachgerechnet.
+- Abgelegt: `erkundung/literatur/dot-literaturwache-2026-12-15.md` (Dot): Peng–Wu benutzen B-034 in einem Beweis zu ⟨3,4,4⟩; Leaps führt ⟨2,4,5⟩ über ℂ noch mit 31 bis 32; Lille ⟨2,3,16⟩ noch 80; kein direkter Konkurrent für Yang + 1.
+- Auftrag abgelegt: `erkundung/auftrag-opus-gegenlesung-dimension-drei-satz-f.md`.
+- `stand.yml`, Landkarte, Werkzeugregister nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Fenster von Justus (mehrere Läufe), eine Literaturwache von Dot; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

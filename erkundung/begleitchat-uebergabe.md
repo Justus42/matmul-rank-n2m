@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **549.** Der nächste ist der **550.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **550.** Der nächste ist der **551.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -71,6 +71,7 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - Claude Code (Opus): Obergrenze ⟨4,2,5⟩ ≤ 32 in Lean (`erkundung/n2n/auftrag-opus-lean-425-obergrenze.md`).
 - ChatGPT: die 14 Restprofile (`erkundung/n2n/auftrag-chatgpt-4210-rest14.md`, Gegenlesung trägt, Start frei).
 - Antigravity (Gemini 4 Neon, hoch): Gegenlesung des 238er-Filters; zweiter Aussagen-Abgleich Yang + 1.
+- Claude Code (Opus): Gegenlesung Satz F (⟨3,3,m⟩ über 𝔽_q).
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
@@ -107,3 +108,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 14:15 Uhr:** #1246, #1247 gemergt; drei Aufträge abgelegt (Abgleich Bündelsatz, Restprofile, Codex/Astra). Kein LOG-Eintrag; nächster LOG-Teil bleibt der 548.
 - **15.12., 14:20 Uhr:** #1248 gemergt; Aussagen-Abgleich Bündelsatz bestanden. Nächster LOG-Teil: der 549.
 - **15.12., 14:35 Uhr:** #1249, #1250 gemergt; #1251 trägt; Lean-Auftrag Obergrenze, zwei Antigravity-Aufträge, Stufe-17-Ergänzung. Nächster LOG-Teil: der 550.
+- **15.12., 14:45 Uhr:** #1251, #1252 gemergt; Gesamtbericht ⟨3,3,m⟩ (Satz F über 𝔽_q) und Dots Literaturwache abgelegt; Gegenlesung Satz F beauftragt. Nächster LOG-Teil: der 551.
