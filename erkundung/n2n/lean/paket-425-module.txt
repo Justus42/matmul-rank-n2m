@@ -75,3 +75,8 @@ n2n/lean/paket-rechteck/RectSolution.lean
 n2n/lean/paket-buendel/BundleSolution.lean
 
 n2n/lean/paket-buendel-astra/BundleSymmetric.lean
+
+# Paket paket-425-obergrenze (Auftrag erkundung/n2n/auftrag-opus-lean-425-obergrenze.md): Obergrenze
+# R(⟨4,2,5⟩) ≤ 32 für (2 : K) ≠ 0 (AlphaEvolve-Verfahren) und Gleichheit mit n425_rank_ge_final.
+n2n/lean/paket-425-obergrenze/Upper4x2x5.lean
+n2n/lean/paket-425-obergrenze/Upper425Solution.lean

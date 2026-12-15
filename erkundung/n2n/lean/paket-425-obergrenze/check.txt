@@ -1,0 +1,8 @@
+scheme scheme-2x4x5-r32.json sha256 0cf6a9cb56216e221938bde7a1be8e52a8453339a0ccbfd902c22c9734f7d0fa
+defect <2,4,5> over Q: 0
+defect <4,2,5> over Q: 0
+coefficient set: ['-2', '-1', '-1/2', '0', '1/2', '1', '2']
+Lille file sha256(bz2): f9cb044f9666ea5e9a27662e4d826bb931ab9eacfccaa4fc8665cc9fbd1707c3
+Lille defect <2,4,5> over Q: 0
+identical triads in the same order: True
+same multiset of rank-one terms: True
