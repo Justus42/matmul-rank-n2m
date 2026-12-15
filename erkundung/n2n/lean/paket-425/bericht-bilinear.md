@@ -91,7 +91,7 @@ Lokal gebaut mit Lean v4.36.0 und Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd
 | `Bilinear425.le_height_top` | `propext`, `Classical.choice`, `Quot.sound` |
 | `Bilinear425.exists_outer` | `propext`, `Classical.choice`, `Quot.sound` |
 
-Den Lauf in Actions nennt der Pull Request.
+In Actions lief der Workflow „Lean build (erkundung n2n)“ als Lauf 49513390570 auf Commit `1912a4df6fac`; alle vier Matrixeinträge endeten mit Erfolg, darunter `paket-425` (Bau, Prüfung auf `sorry`, Axiomliste).
 
 ## Bauliste und Workflow
 
