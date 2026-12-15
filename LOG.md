@@ -7716,3 +7716,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag abgelegt: `erkundung/auftrag-chatgpt-literaturwache-satz-f.md` (normaler ChatGPT-Chat).
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/` und `verfahren/`, README; unter `lit/` nur die Tabelle in `LIZENZEN.md`.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdreiundfünfzigster Teil: Satz F gegengelesen, Filter vollständig, ⟨4,2,5⟩ in Charakteristik 2
+
+- #1257, #1258, #1259 gemergt. #1260 (Antigravity, Filterbedingungen 1 und 3: tragen) zurück.
+- Abgelegt: `erkundung/n2n/chatgpt-425-char2.md` (ChatGPT, Moonshot Charakteristik 2): R ≥ 33 in Charakteristik 2 offen. Für das AlphaEvolve-Verfahren ist tr(M₂M₅) = 1/2 eine Invariante seiner Bahn, also hat keine Zerlegung dieser Bahn eine Reduktion nach Charakteristik 2. Vom Begleitchat nachgerechnet: M₂, M₅, Spur 1/2, Verfahrensidentität an drei Zufallspunkten; 16 der 496 Paare haben eine 2-adisch nichtganze gemischte Spur. Nicht nachgerechnet: die Profilliste bei Länge 32 (§2), (D32). Strang geparkt.
+- Satz F (⟨3,3,m⟩ über 𝔽_q) nach #1257 als gegengelesen eingetragen: `stand.yml` (neuer Eintrag `satz-f-333`), Landkarte, Werkzeugregister, Nachtrag in `erkundung/begleitchat-lesenotiz-innere-dimension-drei.md`.
+- 238er-Filter nach #1256 und #1260 vollständig gegengelesen; Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`.
+- `erkundung/stand_check.py` ohne Befund. Verbrauch: ein ChatGPT-Lauf im Abo, ein Antigravity-Lauf; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

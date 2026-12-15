@@ -47,3 +47,7 @@ Justus hat die Frage nach dem Ende des Strangs in einem einzelnen ChatGPT-Chat w
 Vom Begleitchat nachgerechnet: L₂ = 45, 8L₂ − 11 = 349; L₃ = 316, 3/2517 = 1/839; die Kette (F2), (F3) ⟹ 3m ≤ e + (2L − 3)g ≤ (8L − 11)e; Satz F übertrifft 6m + 1 über 𝔽₂ ab m = 117. Nicht nachgerechnet: Lemma B, (M), Satz C, (P2), die Annullierung durch die L_q Richtungen.
 
 **Stand des Strangs:** Nach der Abbruchregel beendet; Justus' eigene Fortsetzung hat einen Kandidaten für ein echtes Ergebnis geliefert. Gegenlesung von Satz F an Opus beauftragt; ob der Strang wieder aufgenommen wird, entscheidet Justus. Literatur: Peng–Wu und Stapleton als Pflichtlektüre (`erkundung/literatur/dot-literaturwache-2026-12-15.md`).
+
+## Nachtrag 15.12.2026, 15:20: Gegenlesung Satz F
+
+`erkundung/opus-gegenlesung-dimension-drei-satz-f.md` (#1257, Opus): **trägt**, alle fünf Prüfpunkte, ohne Annahme an die Charakteristik. Offen sind nur drei redaktionelle Stellen (g ≥ 0 aus Fable §2.5; „aus (II.1)“ ist ohne Teil II herleitbar; Disjunktheit der beiden Richtungssorten). L₂ = 45 und L₃ = 316 unabhängig nachgezählt. Literaturwache an ChatGPT beauftragt. Der Strang bleibt nach der Abbruchregel beendet; eine Fortsetzung (Brückenfrage) liegt bei Fable.
