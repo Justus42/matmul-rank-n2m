@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **554.** Der nächste ist der **555.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **555.** Der nächste ist der **556.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -111,3 +111,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 15 Uhr:** Lizenzzeilen AlphaEvolve und Lille in `lit/LIZENZEN.md` auf Freigabe von Justus (Ausnahme von der `lit/`-Sperre, nur diese Tabelle). Justus ändert selbst keine Dateien; solche Zeilen schreibt der Begleitchat oder ein Agent per PR. Nächster LOG-Teil: der 553.
 - **15.12., 15:20:** Satz F gegengelesen (#1257), Filter vollständig gegengelesen (#1260), ⟨4,2,5⟩ in Charakteristik 2 abgelegt und geparkt. Nächster LOG-Teil: der 554.
 - **15.12., 15:30:** 14 → 6 gegengelesen (#1261); Literaturwache Satz F abgelegt (Vorbehalt Nazarov 2023); Strang ⟨3,3,m⟩ geparkt. Geparkt sind damit auch ⟨4,2,5⟩ in Charakteristik 2. Nächster LOG-Teil: der 555.
+- **15.12., 15:45:** Nazarov 2023 gelesen (PDF von Justus, nicht im Repo): schwächer als 6 bzw. n + 2, Vorbehalt zu Satz F entfällt. Nächster LOG-Teil: der 556.
