@@ -7640,3 +7640,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Werkzeugregister (Abschnitt B) um eine Zeile ergänzt; Hinweis im Auftrag `erkundung/auftrag-opus-gegenlesung-innere-dimension-drei.md` ergänzt; Landkarte („Wo sonst nachsehen“) nachgeführt.
 - Verbrauch: keine Fremdmodell-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfundvierzigster Teil: Schlupf eins geschlossen, drei Aufträge
+
+- Rückläufer (offen zum Merge): #1237 (Opus, Gegenlesung kleinste Dimension 3: Punkte 3 bis 6 tragen), #1238 (Opus, Gegenlesung Schlupf eins: trägt), #1240 (Lean E4, Satz A, Build grün).
+- Abgelegt: `erkundung/n2n/chatgpt-4210-rho7.md` (ChatGPT, Lesestand `6119200d…`): die zwei letzten Profile mit Schlupf 1 ausgeschlossen. Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`; Dimensionsschranken vom Begleitchat nachgerechnet.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4210-rho7.md`, `erkundung/n2n/auftrag-chatgpt-4210-schlupf-zwei.md`, `erkundung/auftrag-chatgpt-dimension-drei-h.md`.
+- `stand.yml`, Landkarte (Stränge 5, 6, „Wo sonst nachsehen“) und Werkzeugregister nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

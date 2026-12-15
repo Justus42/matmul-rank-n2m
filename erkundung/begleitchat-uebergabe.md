@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **544.** Der nächste ist der **545.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **545.** Der nächste ist der **546.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -68,8 +68,9 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Offene Aufträge
 
-- Claude Code (Opus): Lean E2, Lean E4, Gegenlesung Schlupf eins, Gegenlesung kleinste Dimension 3.
-- ChatGPT: die zwei Profile mit ρ = 7 (`erkundung/n2n/auftrag-chatgpt-4210-rho7.md`).
+- Claude Code (Opus): Lean E2 (Satz C, letzte Lücke für ⟨4,2,5⟩), Gegenlesung der zwei letzten Profile mit Schlupf eins.
+- ChatGPT: Schlupf zwei bei ⟨4,2,10⟩, Ungleichung (H) bei ⟨3,3,m⟩.
+- Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
 
@@ -100,3 +101,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 12:30 Uhr:** #1228 gemergt. Moonshot Steigung n = 4 abgelegt (bedingt (ZW), (AS) in jeder Charakteristik); Werkzeugregister `erkundung/werkzeugregister.md` angelegt; Aufträge: Opus Gegenlesung Steigung n = 4, Fable kleinste Dimension 3. Nächster LOG-Teil: der 543.
 - **15.12., 13:30 Uhr:** #1229, #1231, #1232 gemergt; #1233 durch #1235 ersetzt (Bauliste); Fable kleinste Dimension 3 (#1234) und ChatGPT Schlupf eins abgelegt; Werkzeuge in `erkundung/begleitchat-werkzeuge.md` ausgelagert, Neuester Stand neu gefasst. Nächster LOG-Teil: der 544.
 - **15.12., 13:40 Uhr:** #1234 bis #1236 gemergt. Lesenotiz Stapleton (Zenodo 24732045) abgelegt, ⟨n,2,m⟩ nicht berührt. Nächster LOG-Teil: der 545.
+- **15.12., 13:45 Uhr:** Rückläufer #1237, #1238, #1240 (alle tragen bzw. grün); ChatGPT ρ = 7 abgelegt, Schlupf eins damit ganz (Rest ungegengelesen); drei Aufträge. Nächster LOG-Teil: der 546.
