@@ -51,3 +51,11 @@ Vom Begleitchat nachgerechnet: L₂ = 45, 8L₂ − 11 = 349; L₃ = 316, 3/2517
 ## Nachtrag 15.12.2026, 15:20: Gegenlesung Satz F
 
 `erkundung/opus-gegenlesung-dimension-drei-satz-f.md` (#1257, Opus): **trägt**, alle fünf Prüfpunkte, ohne Annahme an die Charakteristik. Offen sind nur drei redaktionelle Stellen (g ≥ 0 aus Fable §2.5; „aus (II.1)“ ist ohne Teil II herleitbar; Disjunktheit der beiden Richtungssorten). L₂ = 45 und L₃ = 316 unabhängig nachgezählt. Literaturwache an ChatGPT beauftragt. Der Strang bleibt nach der Abbruchregel beendet; eine Fortsetzung (Brückenfrage) liegt bei Fable.
+
+## Nachtrag 15.12.2026, 15:30: Literaturwache Satz F, Strang geparkt
+
+`erkundung/literatur/chatgpt-literaturwache-satz-f.md` (ChatGPT): In den gelesenen Arbeiten fand sich für ⟨3,3,m⟩ keine Untergrenze mit Steigung über 6. Die nächsten Vergleichswerte sind JáJá–Takche über 𝔽₂ mit 91/16 und Stapleton mit 6m + 1. Für einzelne kleine m sind neuere Schranken stärker, etwa ⟨3,3,3⟩ = 23 über 𝔽₂ (Tomar); das berührt die Steigung nicht.
+
+**Vorbehalt Nazarov 2023** (DOI 10.3103/S0278641923040155): Die Arbeit gibt eine untere Schranke über endlichen Körpern für beliebige Formate. Nach einer frei zugänglichen Zusammenfassung (Bohrium, vom Begleitchat gelesen) gilt sie für 2 ≤ n ≤ s, wird per Dualität verallgemeinert und verbessert die bekannte Schranke für hinreichend großes m bei festen n, s und K. Das ist genau unser Regime. Die Formel selbst hat weder ChatGPT noch der Begleitchat gesehen; die russische Seite und Springer waren nicht frei erreichbar. Zum Vergleich: Die Vorarbeit Alekseev–Nazarov 2019 erreicht bei ⟨2,2,m⟩ Steigung 3 + 3/(K² + 2). Das ist dieselbe Bauart wie Satz F (Grundsteigung plus ein Bruch, der von der Körpergröße abhängt). Ob Nazarovs Grundsteigung bei ⟨3,3,m⟩ unter oder über 6 liegt, ist offen. Vor jeder Außenverwendung von Satz F muss diese Arbeit im Volltext gelesen werden.
+
+**Entscheidung Justus:** Strang geparkt bis zu einer neuen Idee. Die Brückenfrage an Fable läuft weiter; sie betrifft beide Formate.
