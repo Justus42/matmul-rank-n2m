@@ -7536,3 +7536,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` nachgeführt; `erkundung/stand_check.py` ohne Befund. Landkarte Stränge 5 und 6 nachgeführt.
 - Verbrauch: eine Opus-Sitzung (Gegenlesung); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierunddreißigster Teil: ⟨4,2,10⟩ bei Länge 62
+
+- #1208 und #1209 gemergt.
+- Abgelegt: `erkundung/n2n/chatgpt-laenge-6m2-m10.md` (ChatGPT, Lesestand `62eda920…`) mit Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-laenge62.md`. Kein R ≥ 63. Brücke: Echte Zerlegungen der Länge 62 mit innerem Rückkehrkern D₀ ≠ 0 erfüllen die generische Identität (V) und fallen mit Astras Argument; daraus h ≤ 30 − 4s. Profilfilter 261 → 238 (Zählcode vom Begleitchat ausgeführt); Zweig D₀ = 0 offen.
+- `stand.yml` und Landkarte (Strang 5) nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- #1205: Lean-Lauf nach dem Update noch nicht fertig.
+- Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
