@@ -204,7 +204,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
   - `erkundung/n2n/chatgpt-rechteck-dreierkette.md`
   - `erkundung/n2n/claude/nachtrag-rechteck-dreierkette.md`
   - `erkundung/n2n/begleitchat-lesenotiz-opus-gegenlesung.md`
-- **Offen:** Lean für das Rechteck (zwei bis drei Sitzungen, nicht beauftragt); Gegenlesung durch ein Nicht-Claude-Modell; Zitationslisten zu Yang (Strang 11). n = 4: unabhängige Lesung von (I1); Lean-Etappen ab 2; Grad 2: nach Astra (`n2n/grad-zwei-astra/bericht.md`, #1203, **nicht gegengelesen**) ist das Modell keine echte Zerlegung, auch bei ⟨3,2,6⟩; Gegenlesung beauftragt (`n2n/auftrag-opus-gegenlesung-grad-zwei-astra.md`); (Vel) und Lemma 1 nicht gegengelesen.
+- **Offen:** Lean für das Rechteck (zwei bis drei Sitzungen, nicht beauftragt); Gegenlesung durch ein Nicht-Claude-Modell; Zitationslisten zu Yang (Strang 11). n = 4: unabhängige Lesung von (I1); Lean-Etappen ab 2; Grad 2: nach Astra (`n2n/grad-zwei-astra/bericht.md`, #1203; **gegengelesen durch Opus**: trägt, `n2n/opus-gegenlesung-grad-zwei-astra.md`, #1208) ist das Modell keine echte Zerlegung, auch bei ⟨3,2,6⟩, nur innerhalb des Modells; Länge 62 außerhalb des Modells an ChatGPT (`n2n/auftrag-chatgpt-laenge-6m2-m10.md`); (Vel) und Lemma 1 nicht gegengelesen.
 - **Sackgassen:** kein Eintrag in `versuche/`.
 
 ## 6. ⟨4,2,5⟩
@@ -221,7 +221,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
   - `erkundung/claude-425-teilsymmetrien.md`
   - `erkundung/claude-425-pruefung/bericht.md`
   - `erkundung/chatgpt-425-literaturwache-2026-12-14.md`
-- **Offen:** Gegenlesung der Gesamtfassung durch ein Nicht-ChatGPT-Modell, Schwerpunkt B2 und C2; für Lean ein Ersatz für die algebraische Geometrie in Satz B. ⟨4,2,m⟩ allgemein: die Dreierkette greift nur bei ρ = 3, δ = 0, geparkt (`chatgpt-n4-dreierkette-reichweite.md`).
+- **Offen:** Gegenlesung der Gesamtfassung durch ein Nicht-ChatGPT-Modell, Schwerpunkt B2 und C2; für Lean ein Ersatz für die algebraische Geometrie in Satz B; Kandidat: Dots Minorenargument für B2 (`dot-vorschlag-425-b2.md`, nicht nachgerechnet, Gegenlesung beauftragt: `auftrag-opus-gegenlesung-425-b2-minoren.md`). ⟨4,2,m⟩ allgemein: die Dreierkette greift nur bei ρ = 3, δ = 0, geparkt (`chatgpt-n4-dreierkette-reichweite.md`).
 - **Sackgassen:** ältere Restfälle aus Stufe 3 (`s3-01-restfaelle-425.md`, `s3-02-restfaelle-425.md`) und Stufe 10 (`s10-06-n4-laenge-6m1.md`; Empfehlung „lohnt nicht“ für ⟨4,2,m⟩ über 6m + 1 hinaus, `STATUS.md`). Kein Eintrag zu ⟨4,2,5⟩ in `versuche/`.
 
 ## 7. ⟨5,2,5⟩ bei Länge 38

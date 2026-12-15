@@ -11,3 +11,9 @@ Gelesen: `erkundung/n2n/grad-zwei-astra/bericht.md` vollständig (GPT 6.3 Astra 
 **Einordnung:** Gilt der Bericht, ist das Polynommodell bei Grad 2 keine echte Zerlegung. Fables Barriere (Aufpreis höchstens von der Ordnung m^(2/3) mit den Werkzeugen der ersten Familie) bleibt als Aussage über diese Werkzeuge richtig, wird aber von keiner Zerlegung bei Grad 2 erreicht. Ein Aufpreis εm über jedem Körper ist von dieser Seite nicht mehr versperrt; zugleich kommt aus dem Modell keine Zerlegung von ⟨4,2,10⟩ mit 62 Produkten. Astra nennt selbst zwei Prüfstellen: den Wechsel der Klassenrestriktion von D_z zu D_w in §4 und das Kürzen modulo einer möglicherweise zerfallenden Quadrik in §5.
 
 **Offen:** Gegenlesung durch ein Nicht-GPT-Modell. Auftrag: `erkundung/n2n/auftrag-opus-gegenlesung-grad-zwei-astra.md`.
+
+## Nachtrag 15.12.2026, 9:45 Uhr: Gegenlesung durch Opus (#1208)
+
+**übernommen (Opus):** Urteil „trägt“, ohne Reparatur, für §§1–6 von Hand; die gradunabhängigen Schritte (1), (2) und die Zerlegung nach Punktklassen exakt über ℚ an der Grad-1-Zerlegung (n = 3, r = 15) bestätigt. Die beiden Prüfstellen lösen sich auf: Der Wechsel z ↦ w erhält Punktklassen und Faser, weil ker W konstant ist; das Kürzen modulo Q braucht nur, dass x₀ prim ist und Q nicht teilt. Wichtigste Präzisierung: Der Wechsel in §4 setzt voraus, dass J_z über k(z) definiert ist; ein einzelner Schnitt genügt dort nicht. Reichweite unverändert: nur im Modell (lineare Pencils, konstantes W, (V) als Identität in z, injektive kubische Auswertung).
+
+**Einordnung:** Damit ist der Ausschluss von einem Modell einer anderen Familie (Claude) gegengelesen als dem Autor (GPT). Die Frage nach Zerlegungen der Länge 62 außerhalb des Modells geht an ChatGPT (`erkundung/n2n/auftrag-chatgpt-laenge-6m2-m10.md`).

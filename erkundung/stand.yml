@@ -17,7 +17,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-15T09:30+01:00"
+stand: "2026-12-15T09:45+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -62,10 +62,10 @@ ergebnisse:
   - { id: rechteck, format: "⟨n,2,m⟩, m > n ≥ 5", seite: unten, wert: "R ≥ (n+2)m + n − 2", koerper: "jeder Körper", marke: gegengelesen, gelesen_von: [Opus], datei: "erkundung/n2n/chatgpt-rechteck-dreierkette.md", strang: "5" }
   - { id: n4-6-9, format: "⟨4,2,m⟩, m = 6 bis 9", seite: unten, wert: "R ≥ 38, 44, 50, 56", koerper: "jeder Körper", marke: gegengelesen, gelesen_von: [Neon, Fable], datei: "erkundung/n2n/chatgpt-n4-beweisfassung.md", strang: "5" }
   - { id: n4-ab10, format: "⟨4,2,m⟩, m ≥ 10", seite: unten, wert: "R ≥ 6m + 2", koerper: "jeder Körper", marke: gegengelesen, gelesen_von: [Fable], datei: "erkundung/n2n/chatgpt-moonshot-n4-alle-m.md", strang: "5", hinweis: "Fable-Lesung nicht unabhängig von der Gesamtlesung" }
-  - { id: n425, format: "⟨4,2,5⟩", seite: unten, wert: "R ≥ 32", koerper: "jeder Körper", marke: prosa, datei: "erkundung/chatgpt-425-geschlossene-beweisfassung.md", strang: "6", hinweis: "Teile gegengelesen; als Ganzes nur Prosa" }
+  - { id: n425, format: "⟨4,2,5⟩", seite: unten, wert: "R ≥ 32", koerper: "jeder Körper", marke: prosa, datei: "erkundung/chatgpt-425-geschlossene-beweisfassung.md", strang: "6", hinweis: "Teile gegengelesen; als Ganzes nur Prosa; Vorschlag von Dot für B2 ohne Tangentialräume, Gegenlesung beauftragt" }
   - { id: n525, format: "⟨5,2,5⟩", seite: unten, wert: "R ≥ 39?", koerper: "jeder Körper", marke: offen, datei: "erkundung/n2n/begleitchat-lesenotiz-525.md", strang: "7", hinweis: "R ≥ 38 folgt aus dem Quadrat (n = 5); geparkt" }
   - { id: spektral, format: "⟨n,2,m⟩ über 𝔽_q, n ≥ 5", seite: unten, wert: "Steigung ≥ n + 2 + (n−3)/((n−1)(q²+q))", koerper: "𝔽_q", marke: gegengelesen, gelesen_von: [Opus], datei: "erkundung/n2n/chatgpt-produktvariante.md", strang: "8" }
-  - { id: grad2, format: "⟨4,2,10⟩", seite: oben, wert: "R ≤ 62 nicht aus dem Polynommodell", koerper: "jeder", marke: offen, datei: "erkundung/n2n/grad-zwei-astra/bericht.md", strang: "5", hinweis: "Astra (#1203): Modell bei Grad 2 ist keine echte Zerlegung, auch bei ⟨3,2,6⟩; nicht gegengelesen" }
+  - { id: grad2, format: "⟨4,2,10⟩", seite: oben, wert: "R ≤ 62 nicht aus dem Polynommodell", koerper: "jeder", marke: gegengelesen, gelesen_von: ["Opus (#1208)"], datei: "erkundung/n2n/grad-zwei-astra/bericht.md", strang: "5", hinweis: "Astra (#1203): Polynommodell bei Grad 2 ist keine echte Zerlegung, auch bei ⟨3,2,6⟩; nur im Modell; Länge 62 außerhalb des Modells offen" }
 
 straenge:
   - { id: "1.1", titel: "Untere Steigung ⟨3,2,m⟩", frage: "größte Konstante c mit R ≥ c·m", stand: "165/34 jeder Körper, 1626/335 bei 2 ≠ 0", marke: geprueft, bezug: ["1.3", "4"] }
@@ -105,8 +105,10 @@ ketten:
 auftraege:
   - { id: codex-astra-grad-zwei, an: Codex, modell: "Astra 6.3, medium", gegenstand: "Grad 2 entscheiden: Rechnung und Beweis", datei: "erkundung/n2n/auftrag-codex-astra-grad-zwei.md", status: zurueck, seit: "2026-12-15", hinweis: "Bericht #1203" }
   - { id: yaml-variante-b, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Berichtigte Palomar-YAML für B-043 als Entwurf (nur bei Bedarf mergen)", datei: "erkundung/stufe16/auftrag-claudecode-yaml-variante-b.md", status: zurueck, seit: "2026-12-15", hinweis: "Entwurf #1205, abgebrochen: 13 Lean-Dateien ohne module in Zeile 1" }
-  - { id: module-kopf, an: "Claude Code", modell: "Opus 5.5", gegenstand: "module als erste Zeile in 13 Lean-Dateien der Erkundung", datei: "erkundung/auftrag-claudecode-module-kopf.md", status: abgelegt, seit: "2026-12-15" }
-  - { id: gegenlesung-grad-zwei-astra, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung des Astra-Berichts zu Grad 2", datei: "erkundung/n2n/auftrag-opus-gegenlesung-grad-zwei-astra.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: module-kopf, an: "Claude Code", modell: "Opus 5.5", gegenstand: "module als erste Zeile in 13 Lean-Dateien der Erkundung", datei: "erkundung/auftrag-claudecode-module-kopf.md", status: zurueck, seit: "2026-12-15", hinweis: "erledigt durch #1206 aus dem zweiten Begleitchat; nicht vergeben" }
+  - { id: gegenlesung-grad-zwei-astra, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung des Astra-Berichts zu Grad 2", datei: "erkundung/n2n/auftrag-opus-gegenlesung-grad-zwei-astra.md", status: zurueck, seit: "2026-12-15", hinweis: "trägt, #1208" }
+  - { id: laenge-6m2-m10, an: ChatGPT, modell: "Abo", gegenstand: "⟨4,2,10⟩ bei Länge 62: Profile und Astras Argument außerhalb des Modells", datei: "erkundung/n2n/auftrag-chatgpt-laenge-6m2-m10.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: gegenlesung-425-b2, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Dots Minorenargument für Satz B2 bei ⟨4,2,5⟩", datei: "erkundung/auftrag-opus-gegenlesung-425-b2-minoren.md", status: abgelegt, seit: "2026-12-15" }
 
 palomar:
   hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."
