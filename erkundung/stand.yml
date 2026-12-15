@@ -17,7 +17,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-15T16:45+01:00"
+stand: "2026-12-15T17:00+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -156,6 +156,8 @@ auftraege:
   - { id: fable-bruecke-schnitte, an: "Claude Code", modell: "Fable", gegenstand: "Bewegung zwischen Schnitten: gemeinsame Brückenfrage für ⟨4,2,m⟩ und ⟨3,3,m⟩", datei: "erkundung/auftrag-fable-bruecke-schnitte.md", status: zurueck, seit: "2026-12-15", hinweis: "#1266: Brücke (BR) b₂ ≤ C·e ist in beiden Formaten gleichwertig zur Steigung selbst; geparkt" }
   - { id: astra-gegenlesung-4210-rest6, an: "Codex", modell: "Astra 6.3 (medium)", gegenstand: "Unabhängige Lesung (DM), (PW*)/(E0)/(E1), (K7) bei ⟨4,2,10⟩", datei: "erkundung/n2n/auftrag-codex-astra-gegenlesung-4210-rest6.md", status: zurueck, seit: "2026-12-15", hinweis: "#1271: alle drei tragen, eigenständig hergeleitet" }
   - { id: astra-bruecke, an: "Codex", modell: "Astra 6.3 (medium)", gegenstand: "Offene Erkundung auf Fables Brückenbericht", datei: "erkundung/auftrag-codex-astra-bruecke.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: antigravity-kette-4210, an: "Antigravity", modell: "Gemini 4 Neon (hoch)", gegenstand: "Unabhängige Lesung der Glieder G7, G8, G15–G21 der Kette ⟨4,2,10⟩ ≥ 63 (neun Teile)", datei: "erkundung/n2n/auftrag-antigravity-kette-4210.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: 4210-laenge63, an: "ChatGPT", modell: "Abo", gegenstand: "Moonshot ⟨4,2,10⟩ bei Länge 63: Profilfilter und Reichweite der Werkzeuge", datei: "erkundung/n2n/auftrag-chatgpt-4210-laenge63.md", status: abgelegt, seit: "2026-12-15" }
   - { id: gegenlesung-4210-rest6, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung sechs Restprofile durch gekoppelte Konduktoren", datei: "erkundung/n2n/auftrag-opus-gegenlesung-4210-rest6.md", status: zurueck, seit: "2026-12-15", hinweis: "#1267: trägt, zehn Präzisierungen" }
   - { id: kette-4210-63, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Kettenprüfung R(⟨4,2,10⟩) ≥ 63", datei: "erkundung/n2n/auftrag-opus-kette-4210-63.md", status: zurueck, seit: "2026-12-15", hinweis: "#1269: Kette schließt; G8 (Länge 62 §2) nachgelesen, trägt; (Vel) und Lemma 1 keine Glieder" }
   - { id: literaturwache-satz-f, an: "ChatGPT", modell: "Abo", gegenstand: "Literaturwache zu Satz F, ⟨3,3,m⟩ über endlichen Körpern", datei: "erkundung/auftrag-chatgpt-literaturwache-satz-f.md", status: zurueck, seit: "2026-12-15", hinweis: "kein Fund mit Steigung > 6; Nazarov 2023 (endliche Körper, beliebige Formate) nicht im Volltext" }

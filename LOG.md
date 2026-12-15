@@ -7775,3 +7775,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` (`n4210-63`: Astra unter gelesen_von), Landkarte, Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`.
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: kein Fremdmodell durch den Begleitchat.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechzigster Teil: Aufträge Antigravity (Kette) und ChatGPT (Länge 63)
+
+- #1271 und #1272 gemergt.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-antigravity-kette-4210.md`, neun Teile für die Glieder G7, G8 und G15–G21, die bisher nur ChatGPT und Claude gelesen haben. Antigravity darf keine Opus-, Astra- oder Begleitchat-Lesung lesen. Dazu `erkundung/n2n/auftrag-chatgpt-4210-laenge63.md`: ein explorativer Moonshot, ob die Werkzeuge auch Länge 63 tragen. Die Obergrenze 64 ist ⟨4,2,5⟩ ⊕ ⟨4,2,5⟩; R = 64 hieße Additivität.
+- `erkundung/stand_check.py` ohne Befund. Verbrauch: kein Fremdmodell durch den Begleitchat.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
