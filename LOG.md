@@ -7698,3 +7698,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml`, Landkarte, Werkzeugregister nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein ChatGPT-Fenster von Justus (mehrere Läufe), eine Literaturwache von Dot; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhunderteinundfünfzigster Teil: ⟨4,2,5⟩ = 32 bei 2 ≠ 0 in Lean, sechs Restprofile, fünf Aufträge
+
+- #1253 (Antigravity, zweiter Aussagen-Abgleich Yang + 1: bestanden) und #1254 gemergt.
+- Rückläufer: #1255 (Opus, Obergrenze ⟨4,2,5⟩ ≤ 32 bei 2 ≠ 0 in Lean, AlphaEvolve-Verfahren aus `google-deepmind/alphaevolve_results`, Apache 2.0/CC BY 4.0; Build grün; `rank_four_two_five_eq_32`). Die nach 11.3 nötige Zeile in `lit/LIZENZEN.md` fehlt; der Begleitchat ändert `lit/` nicht. #1256 (Antigravity, Profilfilter: Bedingung 2 trägt, 1 und 3 Herkunft offen).
+- Abgelegt: `erkundung/n2n/chatgpt-4210-rest14.md` (ChatGPT): 8 von 14 Profilen ausgeschlossen, 6 offen. Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4210-rest14.md`, `erkundung/n2n/auftrag-chatgpt-4210-rest6-kopplung.md`, `erkundung/n2n/auftrag-chatgpt-425-char2.md`, `erkundung/n2n/auftrag-antigravity-profilfilter-bed13.md`, `erkundung/auftrag-fable-bruecke-schnitte.md`.
+- `stand.yml`, Landkarte nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein ChatGPT-Lauf im Abo, zwei Antigravity-Läufe, eine Literaturwache von Dot; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
