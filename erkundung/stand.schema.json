@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Justus42/matmul-rank-n2m/erkundung/stand.schema.json",
+  "title": "erkundung/stand.yml, format version 1",
+  "description": "Structure of erkundung/stand.yml as described in the header of that file. Cross-references, file paths, the first line and the time stamp are checked by erkundung/stand_check.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "stand", "marken", "ergebnisse", "straenge", "ketten", "auftraege", "palomar"],
+  "properties": {
+    "version": { "const": 1 },
+    "hinweis": { "$ref": "#/$defs/text" },
+    "stand": { "type": "string", "minLength": 1 },
+    "quellen": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/text" }
+    },
+    "marken": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "$ref": "#/$defs/key" },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "bedeutung"],
+        "properties": {
+          "name": { "$ref": "#/$defs/text" },
+          "bedeutung": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "ergebnisse": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/ergebnis" }
+    },
+    "straenge": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/strang" }
+    },
+    "ketten": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/kette" }
+    },
+    "auftraege": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/auftrag" }
+    },
+    "palomar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eintraege"],
+      "properties": {
+        "hinweis": { "$ref": "#/$defs/text" },
+        "eintraege": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/palomar_eintrag" }
+        }
+      }
+    },
+    "stufen": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "letzte": { "$ref": "#/$defs/text" },
+        "naechste": { "$ref": "#/$defs/text" }
+      }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "key": { "type": "string", "pattern": "^[A-Za-z0-9_]+$" },
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$" },
+    "b_nummer": { "type": "string", "pattern": "^B-0[0-9]{2}$" },
+    "datum": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "format": "date" },
+    "marke": { "$ref": "#/$defs/key" },
+    "gelesen_von": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/text" }
+    },
+    "nur_gegengelesen_mit_gelesen_von": {
+      "$comment": "gelesen_von only with marke gegengelesen",
+      "if": {
+        "required": ["marke"],
+        "properties": { "marke": { "const": "gegengelesen" } }
+      },
+      "else": {
+        "description": "gelesen_von is only allowed with marke gegengelesen",
+        "not": { "required": ["gelesen_von"] }
+      }
+    },
+    "ergebnis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "format", "seite", "wert", "koerper", "marke", "datei", "strang"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "format": { "$ref": "#/$defs/text" },
+        "seite": { "enum": ["exakt", "unten", "oben", "grenzwert"] },
+        "wert": { "$ref": "#/$defs/text" },
+        "koerper": { "$ref": "#/$defs/text" },
+        "marke": { "$ref": "#/$defs/marke" },
+        "b": { "$ref": "#/$defs/b_nummer" },
+        "gelesen_von": { "$ref": "#/$defs/gelesen_von" },
+        "datei": { "$ref": "#/$defs/text" },
+        "strang": { "$ref": "#/$defs/id" },
+        "hinweis": { "$ref": "#/$defs/text" }
+      },
+      "allOf": [{ "$ref": "#/$defs/nur_gegengelesen_mit_gelesen_von" }]
+    },
+    "strang": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "titel", "frage", "stand", "marke", "bezug"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "titel": { "$ref": "#/$defs/text" },
+        "frage": { "$ref": "#/$defs/text" },
+        "stand": { "$ref": "#/$defs/text" },
+        "marke": { "$ref": "#/$defs/marke" },
+        "bezug": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/id" }
+        },
+        "hinweis": { "$ref": "#/$defs/text" }
+      }
+    },
+    "kette": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "titel", "ziel", "glieder"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "titel": { "$ref": "#/$defs/text" },
+        "ziel": { "$ref": "#/$defs/text" },
+        "hinweis": { "$ref": "#/$defs/text" },
+        "glieder": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/glied" }
+        }
+      }
+    },
+    "glied": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "marke", "datei"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/text" },
+        "marke": { "$ref": "#/$defs/marke" },
+        "b": { "$ref": "#/$defs/b_nummer" },
+        "gelesen_von": { "$ref": "#/$defs/gelesen_von" },
+        "datei": { "$ref": "#/$defs/text" },
+        "hinweis": { "$ref": "#/$defs/text" }
+      },
+      "allOf": [{ "$ref": "#/$defs/nur_gegengelesen_mit_gelesen_von" }]
+    },
+    "auftrag": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "an", "modell", "gegenstand", "datei", "status", "seit"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "an": { "$ref": "#/$defs/text" },
+        "modell": { "$ref": "#/$defs/text" },
+        "gegenstand": { "$ref": "#/$defs/text" },
+        "datei": { "$ref": "#/$defs/text" },
+        "status": { "enum": ["abgelegt", "vergeben", "zurueck"] },
+        "seit": { "$ref": "#/$defs/datum" },
+        "hinweis": { "$ref": "#/$defs/text" }
+      }
+    },
+    "palomar_eintrag": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["b", "id", "status"],
+      "properties": {
+        "b": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/b_nummer" }
+        },
+        "id": {
+          "oneOf": [{ "$ref": "#/$defs/text" }, { "type": "null" }]
+        },
+        "status": { "enum": ["registriert", "beantragt", "nicht_eingereicht"] },
+        "seit": { "$ref": "#/$defs/datum" },
+        "hinweis": { "$ref": "#/$defs/text" }
+      }
+    }
+  }
+}
