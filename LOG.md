@@ -7880,3 +7880,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Dashboard-PR #2 (Ansicht Ränge): `npm run check` ohne Fehler. Anpassung an `deckt` folgt als eigener Auftrag.
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine Opus-Sitzung, eine Dashboard-Sitzung; eine Websuche; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdreiundsiebzigster Teil: Familie ⟨4,2,m⟩ gegengelesen
+
+- #1294, #1296 gemergt. Opus-Gegenlesung der Familie ⟨4,2,m⟩ (#1295, eigener PR, mit Zählprogramm): trägt. Damit gilt R(⟨4,2,m⟩) ≥ 6m + 3 für alle m ≥ 16 über jedem Körper, gegengelesen, kein Lean. Rest bei m = 11 bis 15: 32, 19, 8, 4 und 1 Profile.
+- Nachgetragen: Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-familie-4m.md`, Landkarte Strang 5, `erkundung/stand.yml`, Werkzeugregister.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-chatgpt-4215-letztes-profil.md` (m = 15, ein Profil).
+- Verbrauch: eine Opus-Sitzung; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
