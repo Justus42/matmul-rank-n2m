@@ -26,3 +26,9 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
 **Einordnung:** Die Bestandsaufnahme von Opus (#1289) hatte dasselbe Ergebnis nur gerechnet, bis m = 200, und ohne (HK) erst ab m = 16. Jetzt liegt dafür ein Prosa-Beweis vor, der für alle m gilt. Ist er richtig, ist ⟨4,2,m⟩ bis auf endlich viele m ein Yang-+-2-Satz: bei m = 10 und ab m = 16 gilt R ≥ 6m + 3, offen sind m = 6 bis 9 und 11 bis 15. Ein Lean-Beweis ist nicht in Sicht. Die Hüllenargumente brauchen den linearen Kneser-Satz. Den Satz würde man als Hypothese mitführen.
 
 **Nächster Schritt:** Gegenlesung durch Opus (`erkundung/n2n/auftrag-opus-gegenlesung-familie-4m.md`), dazu eine Neuzählung der Restprofile für m = 11 bis 15 mit genau den Bedingungen des Berichts. Danach entscheidet sich, ob ein kleiner Auftrag die Lücke 11 bis 15 verkleinert.
+
+## Nachtrag 15.12.2026, 20:30: Gegenlesung
+
+**Opus** (`opus-gegenlesung-familie-4m.md`, #1295): trägt. Bei keinem der sechs Prüfpunkte fand Opus eine Lücke. Eine Reparatur war nicht nötig, es gibt sieben Präzisierungen. Die Bausteine, die ich nicht geprüft hatte, sind damit gelesen: (RH) mit Striktheit, (PZ+-a), BLOCK, RP links und Lemma 2 mit beiden Zusätzen. Kein benutzter Eingang hängt an m = 10 oder an D₀. Als Werkzeuge gehen allgemeine Teile von G18 und G19 ein, ihre Profillisten nicht.
+**Restzählung** (Programm `opus-gegenlesung-familie-4m-programme/zaehlung.py`): Mit genau den Bedingungen des Berichts bleiben bei m = 11, …, 15 noch 32, 19, 8, 4 und 1 Profile. Bei m = 16 bis 40 bleibt nichts. Die Spalte „roh“ aus der Bestandsaufnahme ist jeweils eine Teilmenge davon. Bei m = 15 bleibt in jeder Variante nur (8, 17, 21, 0, 7) mit υ = 2.
+**Stand:** R(⟨4,2,m⟩) ≥ 6m + 3 für m ≥ 16, über jedem Körper, gegengelesen. Nächster Schritt: das letzte Profil bei m = 15 (`auftrag-chatgpt-4215-letztes-profil.md`).
