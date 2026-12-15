@@ -7810,3 +7810,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - #1280 gemergt. Auf Wunsch von Justus geht die Prüfung des Filters bei Länge 63 an Opus statt an Astra; Astra bleibt für neue Ansätze. Die Auftragsdatei heißt jetzt `erkundung/n2n/auftrag-opus-laenge63-filter.md`, der Inhalt ist bis auf Adressat und Dateinamen gleich.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfundsechzigster Teil: Strang 7 (⟨5,2,5⟩) wieder aufgenommen
+
+- Justus fragte, welcher Strang am meisten zu Unrecht vernachlässigt ist. Der Begleitchat schlägt Strang 7 vor: ⟨5,2,5⟩ bei Länge 38, R ≥ 39 wäre Yang + 2. Der Strang war geparkt, weil ein Werkzeug aus der Produktform fehlte. Bei ⟨4,2,10⟩ ist genau dieses Werkzeug inzwischen gebaut und gegengelesen.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-chatgpt-525-werkzeuge.md`. `stand.yml` und Landkarte nachgeführt.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
