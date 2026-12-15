@@ -7632,3 +7632,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` und Landkarte (Stränge 5, 6, „Wo sonst nachsehen“) nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein ChatGPT-Lauf im Abo, eine Antwort der Gemini-App; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierundvierzigster Teil: Lesenotiz Stapleton (Zenodo 24732045)
+
+- #1234, #1235, #1236 gemergt.
+- Neu: `erkundung/literatur/begleitchat-pruefung-stapleton-24732045.md`. Papier und drei Lean-Dateien (von Justus übergeben, nicht im Repo) gelesen; Schlussidentitäten nachgerechnet; kein Fehler gefunden, nicht gebaut (`Defs.lean`, `Main.lean` fehlen). ⟨n,2,m⟩ nicht berührt; Lemma 12 für n = 3 charakteristikfrei.
+- Werkzeugregister (Abschnitt B) um eine Zeile ergänzt; Hinweis im Auftrag `erkundung/auftrag-opus-gegenlesung-innere-dimension-drei.md` ergänzt; Landkarte („Wo sonst nachsehen“) nachgeführt.
+- Verbrauch: keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

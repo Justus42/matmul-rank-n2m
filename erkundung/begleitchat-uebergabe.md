@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **543.** Der nächste ist der **544.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **544.** Der nächste ist der **545.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -99,3 +99,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 12:15 Uhr:** #1227 gemergt. ⟨4,2,10⟩: alle 139 gesättigten Profile bei Länge 62 ausgeschlossen (ChatGPT, nicht gegengelesen); Gegenlesung (Opus) und Schlupf eins (ChatGPT) beauftragt. Nächster LOG-Teil: der 542.
 - **15.12., 12:30 Uhr:** #1228 gemergt. Moonshot Steigung n = 4 abgelegt (bedingt (ZW), (AS) in jeder Charakteristik); Werkzeugregister `erkundung/werkzeugregister.md` angelegt; Aufträge: Opus Gegenlesung Steigung n = 4, Fable kleinste Dimension 3. Nächster LOG-Teil: der 543.
 - **15.12., 13:30 Uhr:** #1229, #1231, #1232 gemergt; #1233 durch #1235 ersetzt (Bauliste); Fable kleinste Dimension 3 (#1234) und ChatGPT Schlupf eins abgelegt; Werkzeuge in `erkundung/begleitchat-werkzeuge.md` ausgelagert, Neuester Stand neu gefasst. Nächster LOG-Teil: der 544.
+- **15.12., 13:40 Uhr:** #1234 bis #1236 gemergt. Lesenotiz Stapleton (Zenodo 24732045) abgelegt, ⟨n,2,m⟩ nicht berührt. Nächster LOG-Teil: der 545.

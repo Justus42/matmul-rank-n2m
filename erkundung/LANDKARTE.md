@@ -312,6 +312,6 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
 - Inhaltsverzeichnis der Ordner: `erkundung/README.md`.
 - Rolle, Regeln, neuester Stand und Vorschläge des Begleitchats: `erkundung/begleitchat-uebergabe.md`.
 - Ideen ohne Auftrag: `erkundung/ideensammlung.md`.
-- Welches Werkzeug wo sonst trägt (anderes n, Charakteristik 2, kleinste Dimension 3): `erkundung/werkzeugregister.md`. Kleinste Dimension 3 (⟨3,3,m⟩, ⟨n,3,m⟩): Erkundung `erkundung/fable-innere-dimension-drei.md` (#1234, **nur Prosa**), Lesenotiz `erkundung/begleitchat-lesenotiz-innere-dimension-drei.md`; kleiner Strang mit Abbruchregel, Gegenlesung beauftragt.
+- Welches Werkzeug wo sonst trägt (anderes n, Charakteristik 2, kleinste Dimension 3): `erkundung/werkzeugregister.md`. Kleinste Dimension 3 (⟨3,3,m⟩, ⟨n,3,m⟩): Erkundung `erkundung/fable-innere-dimension-drei.md` (#1234, **nur Prosa**), Lesenotiz `erkundung/begleitchat-lesenotiz-innere-dimension-drei.md`; kleiner Strang mit Abbruchregel, Gegenlesung beauftragt. Lesenotiz zu Stapleton (Zenodo 24732045, ⟨3,3,m⟩ ≥ 6m + 1, ⟨n,l,m⟩ für l ≥ 3; ⟨n,2,m⟩ nicht berührt): `erkundung/literatur/begleitchat-pruefung-stapleton-24732045.md`.
 - Gescheiterte Ansätze: `versuche/` (Dateien `V-*.md` und die Läufe der Stufen 2 und 4).
 - Stufe 16 (Eintrag B-043, Aufträge, Red-Team, YAML): `erkundung/stufe16/`.
