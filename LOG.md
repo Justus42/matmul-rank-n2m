@@ -7915,3 +7915,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - #1301, #1302 gemergt. Antigravity-Lesung zu Stapleton + 1 (#1303, eigener PR, Gemini 4 Hydrogen): Alle vier Teile tragen, ohne Kenntnis der Opus-Lesung. Lesenotiz, Landkarte Strang 12 und `erkundung/stand.yml` nachgeführt.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachtundsiebzigster Teil: ⟨4,2,13⟩, ⟨4,2,14⟩, Stapleton + 2
+
+- #1303, #1304 gemergt. Abgelegt (ChatGPT, nur Prosa): `erkundung/n2n/chatgpt-4214-rest.md` (R(⟨4,2,14⟩) ≥ 87), `erkundung/n2n/chatgpt-4213-rest.md` (R(⟨4,2,13⟩) ≥ 81), `erkundung/format-npm/chatgpt-stapleton-plus-zwei.md` ((n + p)m + n in einer Teilfamilie, insbesondere ⟨n,n,m⟩ ≥ 2nm + n für m ≥ n ≥ 5). Der Begleitchat hat die Arithmetik aller drei von Hand nachgerechnet.
+- Rangkatalog: ⟨4,2,13⟩ und ⟨4,2,14⟩ unten 81 und 87 mit Marke „nur Prosa“. Lesenotizen, Landkarte (Strang 5, 12), `erkundung/stand.yml` und Werkzeugregister nachgeführt.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4213-4214.md`, `erkundung/format-npm/auftrag-opus-gegenlesung-stapleton-plus-zwei.md`, `erkundung/n2n/auftrag-chatgpt-4212-rest.md`.
+- Verbrauch: drei ChatGPT-Läufe im Abo; ein Sichtungslauf unter einer Sekunde; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
