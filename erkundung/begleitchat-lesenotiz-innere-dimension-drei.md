@@ -29,3 +29,9 @@ Nichts an Fables Herleitungen. Fables Rechnungen liegen als Programme bei (`erku
 ## Weiter
 
 Opus-Gegenlesung beauftragt (`erkundung/auftrag-opus-gegenlesung-innere-dimension-drei.md`). Der ChatGPT-Auftrag zu (H) folgt erst nach der Gegenlesung. So hat es Fable vorgeschlagen; Abbruchregel siehe Fable §11.
+
+## Nachtrag 15.12.2026, 14 Uhr: Gegenlesung und (H), Ende des Strangs
+
+- **Opus** (#1237): Fables Punkte 3 bis 6 tragen. Sie sind reine lineare Algebra und brauchen keine Annahme an die Charakteristik.
+- **ChatGPT zu (H)** (`erkundung/chatgpt-dimension-drei-h.md`, Lesestand `fe875779…`): Weder ein Beweis noch ein Gegenmodell. Neu ist die Zeilenraumbarriere (Z). Mit ihr und einer Paritätsaussage gilt (H) in jedem Modell mit l ≤ 3, also für m ≤ 2. Außerdem e ≥ 1 charakteristikfrei, wie bei Stapleton. Der erste offene Ort ist m = 3, r = 19. Zwei Auswertungsmodelle dort (Hankel, Gale, über 𝔽₁₀₁) lassen sich nicht zu (E2), (E3) ergänzen. Die direkte Pappus-Hebung um eine dritte Zeile verletzt (H) nicht. Der Begleitchat hat das Prüfprogramm aus §3.3 unverändert ausgeführt, die Ausgabe ist zeichengleich. (Z) und die Tabelle in §2.4 sind nicht nachgerechnet.
+- **Abbruchregel aus Fable §11:** Der Lauf zur ersten Frage lieferte weder eine Herleitung noch ein Modell. Der Strang endet damit. (H) steht als offene Zeile im Werkzeugregister. Wiederaufnahme nur auf Entscheidung von Justus.

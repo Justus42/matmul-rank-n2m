@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **545.** Der nächste ist der **546.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **546.** Der nächste ist der **547.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -60,24 +60,23 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Stand in Stichpunkten
 
-- ⟨4,2,m⟩, Yang + 1 (R ≥ 6m + 2) für alle m ≥ 6: **Lean in der Erkundung** (`n4_rank_ge_six`, #1219, #1222).
-- ⟨4,2,5⟩ (R ≥ 32): Lean E1, E3, E5 fertig, bilineare Schranke und B2 fertig; offen E2 (Satz C) und E4 (Satz A), Aufträge liegen auf `main`. Danach Endetappe (Aussagen-/Lösungsdatei, Bündel mit n ≥ 5) — Auftrag noch zu schreiben.
-- ⟨4,2,10⟩, Länge 62: Zweig D₀ ≠ 0 fällt (Astra, gegengelesen); Schlupf 0 fällt (gegengelesen); Schlupf 1 bis auf zwei Profile (ρ = 7) gefallen (nur Prosa); 24 Profile mit Schlupf 2 offen.
+- **Yang + 1 für alle m ≥ n ≥ 4 in Lean in der Erkundung**, verteilt auf vier Sätze: B-034 (⟨4,2,4⟩), `n425_rank_ge_final` (#1242), `n4_rank_ge_six` (#1219, #1222), Quadrat und `rectangle_rank_ge` (#1159). Bündelsatz in einem Lean-Satz beauftragt.
+- Stufe-17-Entwurf nennt als Ziel B nur n ≥ 5. Mit dem Bündelsatz kann Justus Ziel B auf n ≥ 4 erweitern (Entscheidung bei der Registrierung von A₉).
+- ⟨4,2,10⟩, Länge 62: alle Profile mit Schlupf 0 und 1 ausgeschlossen (gegengelesen); 24 mit Schlupf 2 offen (ChatGPT beauftragt).
 - Steigung über 6 bei n = 4: bedingte Route (ZW), gegengelesen; Engpass b_mov.
-- Kleinste Dimension 3: Fables Erkundung, kleiner Strang mit Abbruchregel (Fable §11).
+- Kleinste Dimension 3: Strang beendet (15.12.), (H) offen im Register.
 
 ### Offene Aufträge
 
-- Claude Code (Opus): Lean E2 (Satz C, letzte Lücke für ⟨4,2,5⟩), Gegenlesung der zwei letzten Profile mit Schlupf eins.
-- ChatGPT: Schlupf zwei bei ⟨4,2,10⟩, Ungleichung (H) bei ⟨3,3,m⟩.
+- Claude Code (Opus): Bündelsatz Yang + 1 (`erkundung/n2n/auftrag-opus-lean-buendel-yang-plus-eins.md`).
+- ChatGPT: Schlupf zwei bei ⟨4,2,10⟩.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
 
 1. Rückläufer ablegen, nachrechnen, `stand.yml`, Landkarte, Register nachführen.
-2. Nach E2 und E4: Endetappe für ⟨4,2,5⟩ beauftragen.
-3. Nach der Gegenlesung zu kleinster Dimension 3: ChatGPT zu (H), sonst Strang beenden.
-4. Danach Schlupf zwei bei ⟨4,2,10⟩, ein Auftrag.
+2. Nach dem Bündelsatz: Aussagen-Abgleich durch ChatGPT, dann Stufe-17-Entwurf für Ziel B auf n ≥ 4 anpassen (Zustimmung Justus).
+3. Schlupf zwei auswerten; bei einem vollständigen Ausschluss wäre R(⟨4,2,10⟩) ≥ 63 nur noch an den Eingängen (Profilfilter, D₀-Zweig) zu prüfen.
 
 ## Nachträge
 
@@ -102,3 +101,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 13:30 Uhr:** #1229, #1231, #1232 gemergt; #1233 durch #1235 ersetzt (Bauliste); Fable kleinste Dimension 3 (#1234) und ChatGPT Schlupf eins abgelegt; Werkzeuge in `erkundung/begleitchat-werkzeuge.md` ausgelagert, Neuester Stand neu gefasst. Nächster LOG-Teil: der 544.
 - **15.12., 13:40 Uhr:** #1234 bis #1236 gemergt. Lesenotiz Stapleton (Zenodo 24732045) abgelegt, ⟨n,2,m⟩ nicht berührt. Nächster LOG-Teil: der 545.
 - **15.12., 13:45 Uhr:** Rückläufer #1237, #1238, #1240 (alle tragen bzw. grün); ChatGPT ρ = 7 abgelegt, Schlupf eins damit ganz (Rest ungegengelesen); drei Aufträge. Nächster LOG-Teil: der 546.
+- **15.12., 14 Uhr:** #1237 bis #1243 gemergt; ⟨4,2,5⟩ in Lean ohne Hypothese (#1242); #1244 trägt; Strang kleinste Dimension 3 beendet; Bündelsatz beauftragt. Nächster LOG-Teil: der 547.
