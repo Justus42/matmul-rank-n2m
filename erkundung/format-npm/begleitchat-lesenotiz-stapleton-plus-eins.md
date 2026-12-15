@@ -39,3 +39,8 @@ Nicht geprüft habe ich (SN) im mehrdimensionalen Fall, (5), die geometrische Au
 - Die fünf Testformate: ⟨3,4,5⟩ 38, ⟨3,5,5⟩ 44, ⟨3,5,6⟩ 52 und ⟨3,4,6⟩ 45 lägen eins über Stapleton und zwei über dem Besten ohne Stapleton (Yang plus Substitution). Leaps in Bounds führt 34, 40, 47 und 40. Bei ⟨4,4,5⟩ folgt 43 über 𝔽₂ schon aus Wu–Peng (444 ≥ 39) durch Substitution, über jedem Körper bisher nur 41.
 - Offen: Nazarov 2023 (der Begleitchat hat Nazarov im Volltext gelesen, siehe `erkundung/literatur/begleitchat-lesung-nazarov-2023.md`; dort nur ⟨n,2,m⟩ und ⟨3,3,m⟩ über endlichen Körpern ausgewertet).
 **Stand:** gegengelesen durch Opus. Was fehlt, ist ein Leser außerhalb von Claude.
+
+## Nachtrag 15.12.2026, 21 Uhr: unabhängige Lesung
+
+**Antigravity** (Gemini 4 Hydrogen, `antigravity-lesung-stapleton-plus-eins.md`, #1303): Alle vier Teile tragen, ohne Lücke. Gelesen wurden die Dualinklusion (5) mit (6), das Segre-Restbudget (7), die Zweikernbarriere (9) und (10) sowie die Fallunterscheidung §6 und §7. Antigravity hat keine `opus-`- oder `begleitchat-`Datei gelesen. Es hat die Brent-Gleichungen ausgeschrieben, die Charakteristik 2 in der Quadrikeninjektivität eigens geprüft und die ganzzahlige Reduktion für d, a < 15 und m < 15 abgezählt. Ergänzung zu §7.4: Schon rk C₂ + rk C₃ ≥ q = 3 bei rk C_i ≤ 2 erzwingt ein C_i vom Rang 2.
+**Stand:** (S+1) ist von Opus und unabhängig von Antigravity gelesen, beide ohne Lücke. Es gibt kein Lean und keine Prüfung nach Abschnitt 5.
