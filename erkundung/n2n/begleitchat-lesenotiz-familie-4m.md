@@ -75,3 +75,8 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
 - Bei q = 6 ist dim J₀ = 1, die Trägerbilanz ergibt b_* = 3.
 - Bei δ = 2 hat die Bildebene einen Rangblock der Dimension 5 und λ = 2.
 **nachgerechnet (von Hand):** alle Zustände, d_pair, d_M (23, 24, 24, 25, 25), n, κ, die Ketten 12, 9, 7, 5, 3 und 12, 8, 6, 4, 2 sowie 12, 7, 5, 3, bei δ = 2 dim U′ = 3, dim L′ = 9, c = 2, z_M = 10, bei Schlupf 1 g = 6 = 2 · 3, g − 1 ≤ 2 gegen 4 und 5, die Schlupf-0-Zahlen. Alles stimmt.
+
+## Nachtrag 15.12.2026, 22:20: m = 11 gegengelesen, Bestandsaufnahme m = 6–9
+
+**Opus** (`opus-gegenlesung-4211.md`, #1311): trägt, ohne Reparatur. Damit gilt R(⟨4,2,m⟩) ≥ 6m + 3 für alle m ≥ 10 über jedem Körper, gegengelesen. Jeder Schritt hat eine Opus-Lesung; Leser außerhalb von Claude gibt es für m = 10 (Antigravity, Astra), für m ≥ 11 noch nicht. Kein Lean.
+**Opus-Bestandsaufnahme m = 6–9** (`opus-restlisten-4m-klein.md`, #1312): 66, 56, 49, 38 Profile. Drei Tests fehlten in meiner Sichtung: G5 (ρ ≥ 3), κ ≥ 0 bei δ = 1, j = 2, und die Rangschranke der Bildebene. Wichtig: Lemma 1 braucht nur s ≥ 2, nicht m ≥ 15. Schlupf 3, 4 kommt nur bei s ≤ 1 vor. Die Kalibrierung an m = 11–14 ordnet jedes Profil dem Werkzeug zu, das der jeweilige Bericht benutzt hat. Pakete für m = 8 und 9: A8-1 bis A8-4 (15, 13, 12, 9), A9-1 bis A9-4 (6, 11, 12, 9). Die Bausteine aus 4211 (VZ, Bildebene mit anderem Rangblock), von denen das Programm abhängt, sind mit #1311 gegengelesen.
