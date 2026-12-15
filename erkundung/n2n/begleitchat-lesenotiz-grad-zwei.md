@@ -59,3 +59,25 @@ Gelesen: `erkundung/n2n/antigravity-gegenlesung-grad-zwei.md` vollständig. Anti
 **hergeleitet (Begleitchat):** Die Reparatur ist eine der Darstellung. Satz 2 und (Q4) leiten notwendige Bedingungen ab und brauchen nur die Hinrichtung samt dim P = 20, die ChatGPT in §1 schon mitführt. Die Kette (V) → Normierung → Satz 2 → (Q4) ist damit von einem Modell außerhalb von ChatGPT und Claude gelesen. Nicht gelesen: §2 (Lemma 1), §3.3 bis §5, insbesondere (Vel) und die Formel c_i = ∂_z q_i + c₀ q_i.
 
 **Folgeauftrag:** `erkundung/n2n/auftrag-chatgpt-grad-zwei-vierte-gleichung.md` (die in Satz 2 ungenutzte vierte Gleichung gegen den Restfall).
+
+## Nachtrag 15.12.2026: vierte Gleichung (ChatGPT)
+
+Gelesen: `erkundung/n2n/chatgpt-grad-zwei-vierte-gleichung.md` vollständig (Lesestand `6374834e…`, Merge von #1197).
+
+**übernommen (ChatGPT):** Kein Ausschluss und kein Restsystem; Abbruch nach Teilfrage 1. Neue notwendige Bedingungen:
+
+- (E4): 𝒲(c_i ⊙ E(f)) = 𝒲(c_i ⊙ c₀ ⊙ b_f) für alle i, f, direkt aus der vierten Gleichung.
+- (RE4): bei invertierbarem c₀ gilt rk E ≥ 5 und dim E(H_E) ≥ 3, H_E = ker(E mod P) mit dim 8.
+- (S4), (Sy4): Die zweite Nullfamilie modulo P wird über zwei Abbildungen σ, τ: Sym³ X → 𝒦/P (Hasse-Koeffizienten) und den bewegten Rahmen H = J⁻¹J′ gesteuert; sie ist nicht frei wählbar.
+- (Z2): Für eine generisch umgewählte zweite innere Richtung gilt 𝒦 = P + C ⊙ Δ = P + c₀ ⊙ Δ, mit dim(P ∩ C ⊙ Δ) = 18 und dim(P ∩ c₀ ⊙ Δ) = 8.
+- Die Formel c_i = ∂_z q_i + c₀ q_i aus dem ersten Bericht ist jetzt bewiesen, auch bei bewegtem J(z); für die rechte Familie kommt der Zusatzterm −b_{Hf} hinzu (D).
+
+**hergeleitet (Begleitchat, im Kopf):**
+
+- §2 (Ableitungsformel) und §3 (E4, RE4) tragen. Die Zahl 10 in (RE4) folgt aus der gemischten Injektivität: C ⊙ b(H_E) hat Dimension 4 · 8 = 32, der Kern 22, also mindestens 10 Ausgaberichtungen; mit dim C = 4 folgt dim E(H_E) ≥ 3.
+- §1: Für eine z-unabhängige normierende Richtung erweitert ChatGPT den Konstantenkörper (K_c). Das ist zulässig, weil eine Zerlegung über K auch über jeder Erweiterung eine ist; notwendige Bedingungen über K_c(z) gelten also auch für das ursprüngliche Problem.
+- (Z2) ab §5 hängt an der Ersetzung J(z) → J(w) mit neuer Variable w und an Dimension 20 des umgewählten Nullproduktraums. Das ist der heikelste Schritt.
+
+**offen (nicht nachgerechnet):** §4 (Hasse-Entwicklung, (H4), (Sy4)) und der Übergang J(z) → J(w) in §5.
+
+**Einordnung:** Zwei Runden haben jetzt nur notwendige Bedingungen gebracht, jede scharf, aber keine schließt den Restfall. ChatGPT benennt selbst, was fehlt: ein Argument, das die Bedingungen über Produkte mit A (statt mit C) zu einem Widerspruch zwischen den beiden Zusatzrichtungen verdichtet. Vor einer dritten Runde: Gegenlesung von §4 und §5 (Auftrag `erkundung/n2n/auftrag-antigravity-gegenlesung-vierte-gleichung.md`).
