@@ -204,7 +204,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
   - `erkundung/n2n/chatgpt-rechteck-dreierkette.md`
   - `erkundung/n2n/claude/nachtrag-rechteck-dreierkette.md`
   - `erkundung/n2n/begleitchat-lesenotiz-opus-gegenlesung.md`
-- **Offen:** Lean für das Rechteck (zwei bis drei Sitzungen, nicht beauftragt); Gegenlesung durch ein Nicht-Claude-Modell; Zitationslisten zu Yang (Strang 11). n = 4: unabhängige Lesung von (I1); Lean-Etappen ab 2; Grad 2: Restfall dim P₄ ∈ {34, 35} nicht geschlossen; es fehlt ein Argument über Produkte mit A; (Vel) und Lemma 1 nicht gegengelesen.
+- **Offen:** Lean für das Rechteck (zwei bis drei Sitzungen, nicht beauftragt); Gegenlesung durch ein Nicht-Claude-Modell; Zitationslisten zu Yang (Strang 11). n = 4: unabhängige Lesung von (I1); Lean-Etappen ab 2; Grad 2: nach Astra (`n2n/grad-zwei-astra/bericht.md`, #1203, **nicht gegengelesen**) ist das Modell keine echte Zerlegung, auch bei ⟨3,2,6⟩; Gegenlesung beauftragt (`n2n/auftrag-opus-gegenlesung-grad-zwei-astra.md`); (Vel) und Lemma 1 nicht gegengelesen.
 - **Sackgassen:** kein Eintrag in `versuche/`.
 
 ## 6. ⟨4,2,5⟩
