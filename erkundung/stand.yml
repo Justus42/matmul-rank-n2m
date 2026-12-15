@@ -146,7 +146,7 @@ palomar:
     - { b: [B-036],        id: "PALOMAR-2026-11-30-000043", status: registriert }
     - { b: [B-038],        id: "PALOMAR-2026-12-03-000032", status: registriert }
     - { b: [B-040, B-042], id: "PALOMAR-2026-12-10-000009", status: registriert }
-    - { b: [B-043],        id: null, status: beantragt, seit: "2026-12-13", hinweis: "ID steht aus; Nachfrage bei Palomar geplant, falls bis zum Abend des 15.12. nichts kommt" }
+    - { b: [B-043],        id: null, status: beantragt, seit: "2026-12-13", hinweis: "ID steht aus; laut Dot stauen sich die Einreichungen, im Mittel etwa 2,5 Tage bis zur Registrierung; Justus wartet ab, keine Nachfrage am 15.12." }
     - { b: [B-037, B-039, B-041], id: null, status: nicht_eingereicht }
 
 stufen:

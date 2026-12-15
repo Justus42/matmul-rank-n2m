@@ -52,7 +52,7 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Entscheidungen von Justus
 
-- **Stufe 16 beendet.** Palomar-ID für B-043 steht aus (beantragt 13.12., 21:08:18 UTC). Palomar nimmt je Repo nur eine Einreichung gleichzeitig an; nicht neu einreichen. Fragt Justus am Abend des 15.12. nach, hilft der Begleitchat beim Text (Repo, Commit `0599b77`, Einreichung 13.12., 21:08 UTC). #1205 (berichtigte Palomar-YAML) bleibt Entwurf, nur bei Bedarf mergen.
+- **Stufe 16 beendet.** Palomar-ID für B-043 steht aus (beantragt 13.12., 21:08:18 UTC). Palomar nimmt je Repo nur eine Einreichung gleichzeitig an; nicht neu einreichen. Laut Dot stauen sich die Einreichungen, im Mittel etwa 2,5 Tage bis zur Registrierung; Justus wartet ab (15.12.). Fragt er später nach, hilft der Begleitchat beim Text (Repo, Commit `0599b77`, Einreichung 13.12., 21:08 UTC). #1205 (berichtigte Palomar-YAML) bleibt Entwurf, nur bei Bedarf mergen.
 - **Meldungen nach außen** schreibt Justus (Regel 9). Reihenfolge: B-043 → A₉ → Yang + 1. Bei der Registrierung von A₉ entscheidet Justus, ob Yang + 1 als Bündel „für alle m ≥ n ≥ 4“ kommt oder n ≥ 5 allein. Auf n = 4 wird nicht wochenlang gewartet. Stufe-17-Entwurf: Zustimmung offen.
 - **Modelle:** Fable in Claude Code nur für neue Ideen; Gegenlesungen durch Opus; ChatGPT im Abo für Beweise (ein Ziel je Auftrag, Abbruchregel). Aufträge als je eigener kopierbarer Block. Agenten in Claude Code schreiben ihre Datei selbst ins Repo und öffnen einen eigenen PR.
 - **Dashboard:** Repo `n2m-dashboard` liest `erkundung/stand.yml` von `main`; der Begleitchat führt `stand.yml` bei jeder Ablage nach (`python3 erkundung/stand_check.py`).
