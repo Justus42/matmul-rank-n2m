@@ -17,7 +17,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-15T08:00+01:00"
+stand: "2026-12-15T08:40+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -65,7 +65,7 @@ ergebnisse:
   - { id: n425, format: "⟨4,2,5⟩", seite: unten, wert: "R ≥ 32", koerper: "jeder Körper", marke: prosa, datei: "erkundung/chatgpt-425-geschlossene-beweisfassung.md", strang: "6", hinweis: "Teile gegengelesen; als Ganzes nur Prosa" }
   - { id: n525, format: "⟨5,2,5⟩", seite: unten, wert: "R ≥ 39?", koerper: "jeder Körper", marke: offen, datei: "erkundung/n2n/begleitchat-lesenotiz-525.md", strang: "7", hinweis: "R ≥ 38 folgt aus dem Quadrat (n = 5); geparkt" }
   - { id: spektral, format: "⟨n,2,m⟩ über 𝔽_q, n ≥ 5", seite: unten, wert: "Steigung ≥ n + 2 + (n−3)/((n−1)(q²+q))", koerper: "𝔽_q", marke: gegengelesen, gelesen_von: [Opus], datei: "erkundung/n2n/chatgpt-produktvariante.md", strang: "8" }
-  - { id: grad2, format: "⟨4,2,10⟩", seite: oben, wert: "R ≤ 62?", koerper: "offen", marke: offen, datei: "erkundung/n2n/chatgpt-grad-zwei.md", strang: "5", hinweis: "Polynommodell Grad 2: weder gefunden noch ausgeschlossen" }
+  - { id: grad2, format: "⟨4,2,10⟩", seite: oben, wert: "R ≤ 62?", koerper: "offen", marke: offen, datei: "erkundung/n2n/chatgpt-grad-zwei.md", strang: "5", hinweis: "Polynommodell Grad 2: weder gefunden noch ausgeschlossen; notwendige Bedingungen (Q4), (E4), (Z2)" }
 
 straenge:
   - { id: "1.1", titel: "Untere Steigung ⟨3,2,m⟩", frage: "größte Konstante c mit R ≥ c·m", stand: "165/34 jeder Körper, 1626/335 bei 2 ≠ 0", marke: geprueft, bezug: ["1.3", "4"] }
@@ -75,7 +75,7 @@ straenge:
   - { id: "2", titel: "m = 9 (A₉)", frage: "R(⟨3,2,9⟩) = 45", stand: "über jedem Körper in Lean", marke: lean, bezug: ["1.2", "4"] }
   - { id: "3", titel: "A₁₀, A₁₁, m = 12", frage: "Restprofile", stand: "offen; Teilausschlüsse in Prosa", marke: offen, bezug: ["1.2", "4"] }
   - { id: "4", titel: "Charakteristik 2", frage: "Unterschiede zu 2 ≠ 0", stand: "geprüfte Schranken mit Körperbedingungen", marke: geprueft, bezug: ["1.1", "2", "3"] }
-  - { id: "5", titel: "Yang + 1 für ⟨n,2,m⟩", frage: "R ≥ (n+2)m + n − 2", stand: "n ≥ 5 Lean/gegengelesen; n = 4 Prosa, Lean Etappe 1; Grad 2 offen", marke: gegengelesen, bezug: ["6", "7", "8"] }
+  - { id: "5", titel: "Yang + 1 für ⟨n,2,m⟩", frage: "R ≥ (n+2)m + n − 2", stand: "n ≥ 5 Lean/gegengelesen; n = 4 Prosa, Lean Etappen 1–2; Grad 2 offen", marke: gegengelesen, bezug: ["6", "7", "8"] }
   - { id: "6", titel: "⟨4,2,5⟩", frage: "R ≥ 32", stand: "Prosa, Teile gegengelesen", marke: prosa, bezug: ["5"] }
   - { id: "7", titel: "⟨5,2,5⟩, Länge 38", frage: "R ≥ 39", stand: "offen, geparkt", marke: offen, bezug: ["5"] }
   - { id: "8", titel: "Spektral- und Produktschranke", frage: "Steigung > n+2 über 𝔽_q", stand: "gegengelesen durch Opus", marke: gegengelesen, bezug: ["5", "10"] }
@@ -92,7 +92,7 @@ ketten:
       - { id: QS,      name: "Quadrikenschluss (QS)",                                     marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Quadric.lean" }
       - { id: I1,      name: "Zweikernbarriere (I1), (P7), (K5)",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Barrier.lean" }
       - { id: Ps,      name: "Mehrkernschranke (P_s): dim(𝒜 ⊙ b(D)) ≥ s + 5",            marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Barrier.lean" }
-      - { id: P5,      name: "Kopplung (P5): dim U_* ≥ 5 bei s ≥ 2",                      marke: gegengelesen, gelesen_von: [Fable], datei: "erkundung/n2n/chatgpt-n4-beweisfassung.md" }
+      - { id: P5,      name: "Kopplung (P5): dim U_* ≥ 5 bei s ≥ 2",                      marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Coupling.lean" }
       - { id: gfam,    name: "Gleichheitsfamilie δ = 0, ρ = 5 ausgeschlossen (m ≥ 8)",    marke: gegengelesen, gelesen_von: [Neon], datei: "erkundung/n2n/chatgpt-n4-gleichheitsfamilie.md" }
       - { id: gfall,   name: "Gleichheitsfall dim D = m − 5 bei δ ≥ 1 ausgeschlossen (m ≥ 7)", marke: gegengelesen, gelesen_von: [Neon], datei: "erkundung/n2n/chatgpt-n4-gleichheitsfall-delta.md" }
       - { id: fast,    name: "Fast-Gleichheit dim D = m − 6 ausgeschlossen (m ≥ 8)",      marke: gegengelesen, gelesen_von: [Neon], datei: "erkundung/n2n/chatgpt-n4-fastgleichheit.md" }
@@ -103,8 +103,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: gegengelesen, gelesen_von: [Fable], datei: "erkundung/n2n/chatgpt-moonshot-n4-alle-m.md" }
 
 auftraege:
-  - { id: chatgpt-vierte-gleichung, an: ChatGPT, modell: "ChatGPT (Abo)", gegenstand: "Grad 2: vierte Gleichung gegen den Restfall", datei: "erkundung/n2n/auftrag-chatgpt-grad-zwei-vierte-gleichung.md", status: abgelegt, seit: "2026-12-15" }
-  - { id: opus-lean-n4-e2, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 2 (Basiswahl, Quotient, Kopplung)", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe-zwei.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: neon-vierte-gleichung, an: Antigravity, modell: "Gemini 4 Neon, hoch", gegenstand: "Gegenlesung Grad 2, vierte Gleichung §4 und §5", datei: "erkundung/n2n/auftrag-antigravity-gegenlesung-vierte-gleichung.md", status: abgelegt, seit: "2026-12-15" }
 
 palomar:
   hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."

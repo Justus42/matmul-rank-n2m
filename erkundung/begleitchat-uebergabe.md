@@ -59,7 +59,7 @@ Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. 
 
 ## Neuester Stand (15.12.2026, morgens) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **529.** Der nächste ist der **530.**
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **530.** Der nächste ist der **531.**
 
 ### Entscheidungen und Hinweise von Justus
 
@@ -76,8 +76,9 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 ### Laufend oder vergeben (Stand 15.12., morgens)
 
 - Grad 2: Kette (V) → Normierung → Satz 2 → (Q4) von Neon gegengelesen (trägt, §1 mit Reparatur der Darstellung).
-- ChatGPT: `erkundung/n2n/auftrag-chatgpt-grad-zwei-vierte-gleichung.md` (abgelegt, Vergabe bei Justus).
-- Opus (Claude Code): `erkundung/n2n/auftrag-opus-lean-n4-etappe-zwei.md` (Basiswahl zuerst, dazu Abgleich generischer Punkt gegen K(z)).
+- Vierte Gleichung (ChatGPT) zurück: weitere notwendige Bedingungen, kein Ausschluss. Antigravity: `erkundung/n2n/auftrag-antigravity-gegenlesung-vierte-gleichung.md` (abgelegt; Antigravity öffnet seinen PR selbst).
+- Lean n = 4: Etappe 2 zurück (#1199), alle vier Punkte. Nächste Etappe 3 (Blockform, Schurkomplement, δ ≤ 2, δ ≤ 1), noch nicht beauftragt.
+- Prüf-Action für `stand.yml` (#1200): Schema lehnt unbekannte Schlüssel ab; neue Felder brauchen eine Schema-Änderung.
 
 ### Nächste Schritte (Vorschlag Begleitchat)
 
@@ -94,3 +95,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., vormittags:** #1191 bis #1193 gemergt. Grad 2 (ChatGPT) abgelegt mit Lesenotiz; Landkarte (1.4, 5) nachgeführt. Vorschlag: Gegenlesung Grad 2 (Schwerpunkt (V)) durch ein Nicht-ChatGPT-Modell; unabhängige Lesung von (I1) bleibt offen. Nächster LOG-Teil: der 528.
 - **15.12., vormittags (2):** #1194 bis #1196 gemergt. Neon-Gegenlesung Grad 2 abgelegt; Auftrag vierte Gleichung an ChatGPT abgelegt; Regel zu Antigravity-PRs aufgenommen. Nächster LOG-Teil: der 529.
 - **15.12., vormittags (3):** #1197 gemergt. `erkundung/stand.yml` angelegt (Dashboard-Vorhaben von Justus). Nächster LOG-Teil: der 530.
+- **15.12., vormittags (4):** #1198 gemergt; #1199 (Lean Etappe 2) und #1200 (Prüf-Action) grün. Vierte Gleichung (ChatGPT) abgelegt mit Nachtrag zur Lesenotiz; Gegenlesung §4–5 an Antigravity abgelegt; `stand.yml` nachgeführt. Nächster LOG-Teil: der 531.

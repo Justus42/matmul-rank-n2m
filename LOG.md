@@ -7494,3 +7494,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Entscheidung von Justus: Der Begleitchat pflegt `stand.yml` ab jetzt bei jeder Ablage mit; die Landkarte bleibt für Begründungen und Dateien (Übergabe, Regeln).
 - Verbrauch: keine Fremdmodell-Anfrage, keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdreißigster Teil: vierte Gleichung, Lean n = 4 Etappe 2, Prüf-Action
+
+- #1198 gemergt. #1199 und #1200 offen, Actions grün.
+- #1199 (Opus, `erkundung/n2n/lean/paket-n4/`, drei neue Dateien, Bericht `bericht-etappe-2.md`): Basiswahl mit festem x₀, U = Y/D, (S_t), (Zahl), Kopplung bis (P5) ohne `sorry`, nur Standardaxiome. Abgleich: Die Lean-Sätze gelten an der Normalform des generischen Punkts, nicht an der K(z)-Normalform der Prosa; das trägt, solange alle Etappen dort bleiben.
+- #1200 (Claude Code): Schema `erkundung/stand.schema.json`, Prüfskript `erkundung/stand_check.py`, Workflow `stand-pruefen.yml`; liest nur. Auslegungen im PR-Text (Regel „geprüft nur mit `b`“ nur für Ergebnisse und Glieder; `gelesen_von` optional).
+- Abgelegt: `erkundung/n2n/chatgpt-grad-zwei-vierte-gleichung.md` (ChatGPT, Lesestand `6374834e…`): weitere notwendige Bedingungen (E4), (RE4), (S4), (Z2), kein Ausschluss, Abbruch nach Teilfrage 1. Nachtrag in `erkundung/n2n/begleitchat-lesenotiz-grad-zwei.md`.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-antigravity-gegenlesung-vierte-gleichung.md` (Antigravity schreibt und öffnet seinen PR selbst).
+- `erkundung/stand.yml`, Landkarte (Strang 5) und Übergabe nachgeführt.
+- Verbrauch: ein ChatGPT-Lauf im Abo, zwei Claude-Code-Sitzungen; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
