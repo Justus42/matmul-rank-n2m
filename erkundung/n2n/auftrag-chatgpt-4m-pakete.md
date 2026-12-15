@@ -21,6 +21,8 @@ Schließe die Profile deines Pakets bei Länge 6m + 2 über jedem Körper aus, o
   - Rangschranke l − ρ ≤ 2(ρ − 2) bei δ = 2 auch für j = 2 (A9-4 §5, A8-4 §4).
   - Kurzkettenbarriere bei n = 5, κ = 2 (A8-3 §6.2).
   - VZ und (CS) bei Δ = 1 mit Budgetdefekt (A8-3 §6.1).
+  - Für konstantes R_z (A9-1): Wurzel-Starrheit 4ρ ≥ 3m + δ + [j > 0] (§3), und bei s = 2 die Injektivität (Q20) mit 4s ≤ m, also m + l ≥ 20, im Randfall m + l = 20 die Kommutationsschranke h ≥ 18 bei m = 9 (§4).
+- **Ergänzung der Pakete:** Bei Profilen mit Schlupf 1, deren Zustand Δ = 0 in A8-1 bzw. A9-1 liegt, gehört der Zweig Δ = 1 ausdrücklich zu A8-2 bzw. A9-2, auch wenn das Profil dort nicht aufgelistet ist. Das sind bei m = 9 (7,11,16,0,2) und bei m = 8 (6,8,13,0,2), (6,9,14,0,2), (6,10,15,0,2), (6,10,15,1,0), (6,10,15,1,1).
 
 ## Form und Abbruch
 

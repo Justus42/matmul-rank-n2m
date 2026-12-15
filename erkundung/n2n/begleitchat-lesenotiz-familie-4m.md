@@ -92,3 +92,14 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
   - VZ bei Δ = 1 mit Budgetdefekt, für dasselbe Profil.
 **nachgerechnet (von Hand):** d_M (15 + ρ bei m = 9, 13 + ρ bei m = 8, Bildebene 16 + ρ bzw. 17, 18), die PW-Ungleichungen mit c = 1 bzw. 2, die Ketten 10, 8, 6, 4, 2; 10, 7, 5, 3; 10, 6, 4, 2; 9, 7, 5, 3; 9, 6, 4, 2; 9, 5, 3, die Teilkernzahlen (t = 3 bzw. 2, Relationsraum 1, π⁻¹(M_*) Dimension 6) und die BR2-Werte. Alles stimmt.
 **Prüfung der Restpakete mit den neuen Zahlentests** (Teilkern mit P-sub, BR2; eigenes Skript, ohne Beweiskraft): Sie streichen in A8-1, A8-2, A9-1, A9-2 kein Profil. Dort braucht es also die eigentlichen neuen Werkzeuge (konstanter Zustand bei 4s ≤ m, Schlupf 1).
+
+## Nachtrag 15.12.2026, 22:50: Paket A9-1, Gegenlesung gebündelt
+
+**ChatGPT** (`chatgpt-4m-paket-a9-1.md`, nicht gegengelesen): Alle sechs konstanten Zustände fallen.
+- (7,11,17,1,0) und (7,11,17,1,1): Neue Wurzel-Starrheit (WS1): dim T + 3c ≤ m mit T = J_*^⊥. Gleichheit erzwingt gleiche generische Sternkerne, also s = c. Allgemein folgt für konstantes R_z: 4ρ ≥ 3m + δ + [j > 0].
+- s = 2, also (7,9,15,0,2), (7,10,16,0,2): (Q20) gibt 9 + l ≥ 20.
+- Randfall 9 + l = 20, also (7,11,17,0,2) und der konstante Zweig von (7,11,16,0,2): Die Kommutationsdimension 27 + h und C40 geben rk 𝓑 = h − 13. Mit der Klein-Quadrik folgt rk 𝓑 ≥ 5, also h ≥ 18.
+**nachgerechnet (von Hand):** d = 6 aus 16 < 3d ≤ 18, 3 + 3 · 2 = 9, 20 = 10 · 2, 80 − 40 = 40, 27 + h − 40 = h − 13. Alles stimmt.
+**Lücke in der Paketaufteilung (von ChatGPT gemeldet):** Der Zweig Δ = 1 von (7,11,16,0,2) steht in keiner Paketliste. Bei m = 8 betrifft das ebenso fünf Profile mit Schlupf 1, deren Zweig Δ = 0 in A8-1 liegt. Der Paketauftrag ordnet diese Zweige jetzt ausdrücklich A9-2 bzw. A8-2 zu.
+**Sichtung A8-1 mit den neuen Zahlentests** (ohne Beweiskraft): Die Wurzel-Starrheit trifft die fünf konstanten Zweige mit δ = 1 (24 ≥ 25 verletzt). (Q20) mit 8 + l ≥ 20 trifft die sieben Profile mit s = 2 (l ≤ 10). Übrig blieben (7,9,15,0,1) und (7,10,16,0,1).
+**Gegenlesung:** Auf Wunsch von Justus gebündelt am Ende, je m ein Auftrag, wenn alle Pakete zurück sind. Die beiden Einzelaufträge für m = 8 und 9 sind gestrichen.
