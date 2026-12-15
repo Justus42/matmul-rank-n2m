@@ -152,6 +152,7 @@ auftraege:
   - { id: 425-char2, an: "ChatGPT", modell: "Abo", gegenstand: "Moonshot R(⟨4,2,5⟩) ≥ 33 in Charakteristik 2?", datei: "erkundung/n2n/auftrag-chatgpt-425-char2.md", status: abgelegt, seit: "2026-12-15" }
   - { id: antigravity-profilfilter-bed13, an: "Antigravity", modell: "Gemini 4 Neon (hoch)", gegenstand: "Profilfilter Bedingungen 1 und 3: Herkunft der Mehrkernschranke", datei: "erkundung/n2n/auftrag-antigravity-profilfilter-bed13.md", status: abgelegt, seit: "2026-12-15" }
   - { id: fable-bruecke-schnitte, an: "Claude Code", modell: "Fable", gegenstand: "Bewegung zwischen Schnitten: gemeinsame Brückenfrage für ⟨4,2,m⟩ und ⟨3,3,m⟩", datei: "erkundung/auftrag-fable-bruecke-schnitte.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: literaturwache-satz-f, an: "ChatGPT", modell: "Abo", gegenstand: "Literaturwache zu Satz F, ⟨3,3,m⟩ über endlichen Körpern", datei: "erkundung/auftrag-chatgpt-literaturwache-satz-f.md", status: abgelegt, seit: "2026-12-15" }
 
 palomar:
   hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."

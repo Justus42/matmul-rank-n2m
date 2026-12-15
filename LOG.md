@@ -7708,3 +7708,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml`, Landkarte nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein ChatGPT-Lauf im Abo, zwei Antigravity-Läufe, eine Literaturwache von Dot; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiundfünfzigster Teil: Lizenzzeile AlphaEvolve, Literaturwache Satz F
+
+- #1255 und #1256 gemergt.
+- `lit/LIZENZEN.md`: zwei Zeilen nach Protokoll 11.3 ergänzt, für `google-deepmind/alphaevolve_results` (Apache 2.0 / CC BY 4.0, übernommen nur `decomposition_245` als `scheme-2x4x5-r32.json`) und für den Lille-Katalog (keine Lizenz, nicht kopiert). Angaben aus dem Bericht zu #1255 §3. Der Begleitchat ändert `lit/` sonst nicht; diese Ausnahme hat Justus am 15.12. ausdrücklich freigegeben. Die Literaturwachen und Lesungen unter `lit/` bleiben unberührt.
+- Auftrag abgelegt: `erkundung/auftrag-chatgpt-literaturwache-satz-f.md` (normaler ChatGPT-Chat).
+- `erkundung/stand_check.py` ohne Befund. Verbrauch: keine Fremdmodell-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/` und `verfahren/`, README; unter `lit/` nur die Tabelle in `LIZENZEN.md`.
