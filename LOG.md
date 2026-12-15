@@ -7505,3 +7505,25 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml`, Landkarte (Strang 5) und Übergabe nachgeführt.
 - Verbrauch: ein ChatGPT-Lauf im Abo, zwei Claude-Code-Sitzungen; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhunderteinunddreißigster Teil: Gegenlesung vierte Gleichung, Codex-Auftrag, Palomar-Vorrat, Dashboard
+
+- #1199, #1200 und #1201 gemergt. #1202 offen (Antigravity, erstmals mit eigenem PR).
+- #1202 (Gemini 4 Neon, `erkundung/n2n/antigravity-gegenlesung-vierte-gleichung.md`, Lesestand `c294ac58…`): §4 ((H4), (Sy4)) trägt, §5 ((Shift), (Span2), Wechsel zu J(w), Schnittdimension 18) trägt. Nachtrag in `erkundung/n2n/begleitchat-lesenotiz-grad-zwei.md`.
+- Aufträge abgelegt, noch nicht vergeben: `erkundung/n2n/auftrag-codex-astra-grad-zwei.md` (Codex mit Astra 6.3, medium; Vorschlag von Justus, weil das Projekt bei Grad 2 festhängt und Codex rechnen kann; keine Doppelbearbeitung durch Fable) und `erkundung/stufe16/auftrag-claudecode-yaml-variante-b.md` (berichtigte Palomar-YAML als Entwurfs-PR, für eine neue Einreichung oder eine neue Version; ändert mit Erlaubnis von Justus genau `lean/palomarPappus/formalization.yaml`).
+- Palomar: Antrag für B-043 seit 13.12. ohne Reaktion; frühere Einträge hatten ihre ID am selben oder nächsten Tag. Justus fragt am Abend bei Palomar nach, wenn bis dahin nichts kommt; keine neue Einreichung, solange der alte Antrag nicht geklärt ist.
+- Dashboard (privates Repo `n2m-dashboard`, PR #1 dort): vom Begleitchat gelesen; eine Korrektur am Absatz „Yang + 1“ der Erklärseite angefordert (Formel gilt nicht für n = 3).
+- `erkundung/stand.yml`, Landkarte (Strang 5) und Übergabe nachgeführt.
+- Verbrauch: eine Antigravity-Sitzung, eine Claude-Code-Sitzung im Dashboard-Repo; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiunddreißigster Teil: Astra zu Grad 2, Palomar-Entwurf abgebrochen, Dashboard-PR geprüft
+
+- Der zweite Begleitchat wurde geschlossen; die Ablagen führt wieder der erste.
+- #1203 gemergt: `erkundung/n2n/grad-zwei-astra/bericht.md` (Astra 6.3 über Codex). Fables Polynommodell bei Grad 2 mit der generischen Identität (V) ist keine echte Zerlegung (Rangzuwachs höchstens 17 statt 18 bei ⟨3,2,6⟩, 39 statt 40 bei ⟨4,2,10⟩). Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-grad-zwei-astra.md`; Dimensionen und Schlusswiderspruch nachgerechnet, §§2 bis 5 nicht.
+- Entwurfs-PR #1205 (Palomar-YAML für B-043) gelesen: Die YAML-Änderungen sind schlüssig; der Auftrag brach ab, weil 13 Lean-Dateien unter `erkundung/n2n/lean/` (`paket-n4`, `paket-rechteck`) mit einer Kommentarzeile statt mit `module` beginnen. Vom Begleitchat auf `main` bestätigt. Der Workflow `lean-project.yml` scheitert daran im Schritt der Palomar-Regeln; eine künftige Einreichung von `main` könnte an denselben Dateien scheitern. B-043 ist nicht betroffen (älterer Einreich-Commit). #1205 nicht mergen, bis die Dateien berichtigt sind.
+- Dashboard-PR #1 im Repo `n2m-dashboard` vom Begleitchat gebaut (Typprüfung und Build ohne Fehler), `stand.yml` von `main` eingelesen (30 Ergebnisse). Hinweis an Justus: die workers.dev-Adresse ist bis zum Einrichten von Access öffentlich.
+- Aufträge abgelegt: `erkundung/auftrag-claudecode-module-kopf.md`, `erkundung/n2n/auftrag-opus-gegenlesung-grad-zwei-astra.md`. Regel für künftige Lean-Aufträge: `module` in Zeile 1, der Kommentar dahinter.
+- `stand.yml` nachgeführt (Grad 2, Aufträge); `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: keine Claude-Code-Sitzung des Begleitchats; ein Build im Arbeitsbereich; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
