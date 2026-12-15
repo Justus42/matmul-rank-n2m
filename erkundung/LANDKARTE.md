@@ -319,7 +319,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
   - `erkundung/format-npm/begleitchat-lesenotiz-stapleton-plus-eins.md`
 - **Gegengelesen durch Opus** (`format-npm/opus-gegenlesung-stapleton-plus-eins.md`, #1298): trägt, keine Lücke, nur Präzisierungen. Die Dualinklusion (5) hält an vier Lille-Verfahren. Leser außerhalb von Claude fehlt.
 - **Literaturwache** (ChatGPT, `format-npm/chatgpt-literaturwache-stapleton-plus-eins.md`): Keine frühere Schranke enthält (S+1) im ganzen Bereich. In Einzelfällen sind andere stärker: Bläsers 5/2 n² − 3n ab ⟨8,8,8⟩, Landsberg (über ℂ) bei manchen ⟨s,s,t⟩, Peng–Wu bei ⟨3,4,4⟩. Bei ⟨3,4,5⟩, ⟨3,5,5⟩, ⟨3,5,6⟩ und ⟨3,4,6⟩ wäre (S+1) mit 38, 44, 52 und 45 eins über Stapleton und mehr über allem anderen Gefundenen. Bei ⟨4,4,5⟩ folgt 43 über 𝔽₂ schon aus Wu–Peng. Nazarov 2023 bleibt für endliche Körper offen.
-- **Offen:** ein Leser außerhalb von Claude.
+- **Offen:** ein Leser außerhalb von Claude; unabhängige Lesung an Antigravity beauftragt (`format-npm/auftrag-antigravity-stapleton-plus-eins.md`).
 - **Sackgassen:** keine.
 
 ## Wo sonst nachsehen
