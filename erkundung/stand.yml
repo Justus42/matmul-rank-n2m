@@ -126,9 +126,11 @@ auftraege:
   - { id: lean-425-e5, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean ⟨4,2,5⟩ E5: Satz Z algebraisch", datei: "erkundung/n2n/auftrag-opus-lean-425-e5.md", status: abgelegt, seit: "2026-12-15" }
   - { id: lean-425-e2, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean ⟨4,2,5⟩ E2: Satz C (nach E3)", datei: "erkundung/n2n/auftrag-opus-lean-425-e2.md", status: abgelegt, seit: "2026-12-15" }
   - { id: lean-425-e4, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean ⟨4,2,5⟩ E4: Satz A (nach E3)", datei: "erkundung/n2n/auftrag-opus-lean-425-e4.md", status: abgelegt, seit: "2026-12-15" }
-  - { id: moonshot-steigung-n4, an: "ChatGPT", modell: "Abo", gegenstand: "Moonshot Steigung über 6 für ⟨4,2,m⟩", datei: "erkundung/n2n/auftrag-chatgpt-moonshot-steigung-n4.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: moonshot-steigung-n4, an: "ChatGPT", modell: "Abo", gegenstand: "Moonshot Steigung über 6 für ⟨4,2,m⟩", datei: "erkundung/n2n/auftrag-chatgpt-moonshot-steigung-n4.md", status: zurueck, seit: "2026-12-15", hinweis: "keine unbedingte Steigung; bedingt (ZW) 2m ≤ 67e + 72·b_mov, (AS) in jeder Charakteristik, lokales Modell verletzt nur die vierte Gleichung" }
   - { id: gegenlesung-4210-gesaettigt, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung Ausschluss der gesättigten Profile bei ⟨4,2,10⟩", datei: "erkundung/n2n/auftrag-opus-gegenlesung-4210-gesaettigt.md", status: abgelegt, seit: "2026-12-15" }
   - { id: 4210-schlupf-eins, an: "ChatGPT", modell: "Abo", gegenstand: "⟨4,2,10⟩ Länge 62: 75 Profile mit Schlupf eins", datei: "erkundung/n2n/auftrag-chatgpt-4210-schlupf-eins.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: gegenlesung-steigung-n4, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung Zweitschnitt (ZW) und höherer Abschluss in jeder Charakteristik", datei: "erkundung/n2n/auftrag-opus-gegenlesung-steigung-n4.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: innere-dimension-drei, an: "Claude Code", modell: "Fable", gegenstand: "Werkzeuge aus ⟨n,2,m⟩ bei kleinster Dimension 3", datei: "erkundung/auftrag-fable-innere-dimension-drei.md", status: abgelegt, seit: "2026-12-15" }
 
 palomar:
   hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."
