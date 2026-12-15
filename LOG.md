@@ -7582,3 +7582,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml` (Ergebnis n = 4 ab 10, Kettenglieder, Aufträge) und Landkarte (Stränge 5, 6) nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: drei Opus-Sitzungen; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneununddreißigster Teil: A₁₀ und ⟨4,2,10⟩ mit den neuen Werkzeugen, n = 4 ab m = 6 in Lean
+
+- #1220 und #1221 gemergt, #1218 ungemergt geschlossen (ersetzt durch #1220). #1222 (Lean n = 4, Etappe 5: m = 6 bis 9, (Qmin) auch für m = 5; mit Etappe 4 der Satz `n4_rank_ge_six`, 6m + 2 ≤ R_K(⟨4,2,m⟩) für alle m ≥ 6) liegt vor, Actions grün.
+- Abgelegt (ChatGPT, Lesestand `82d2ea04…`): `erkundung/char2-allgemein/chatgpt-a10-neue-werkzeuge.md` (kein Ausschluss, Übersetzung in die Kernbuchführung), `erkundung/char2-allgemein/chatgpt-a10-defekttraeger.md` (Teilausschluss im Chart F: nichtinzidente Träger mindestens fünf Punkte), `erkundung/n2n/chatgpt-moonshot-4210.md` (kein Ausschluss; Dualspalt ≤ Yang-Schlupf, (DS); Obergrenze 64 bei 2 ≠ 0). Lesenotiz `erkundung/begleitchat-lesenotiz-a10-4210.md`; (KW), (AK), (DS) und der Zählcode vom Begleitchat nachgerechnet.
+- Aufträge abgelegt: die beiden im Chat weitergegebenen ChatGPT-Aufträge zur Ablage; neu `erkundung/n2n/auftrag-opus-gegenlesung-ds.md`, `erkundung/char2-allgemein/auftrag-opus-gegenlesung-a10-defekttraeger.md`, `erkundung/n2n/auftrag-chatgpt-4210-gesaettigt.md`.
+- `stand.yml` nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: drei ChatGPT-Läufe im Abo, eine Opus-Sitzung (Etappe 5); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

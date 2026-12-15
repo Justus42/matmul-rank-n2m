@@ -17,7 +17,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-15T11:25+01:00"
+stand: "2026-12-15T11:50+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -65,7 +65,7 @@ ergebnisse:
   - { id: n425, format: "⟨4,2,5⟩", seite: unten, wert: "R ≥ 32", koerper: "jeder Körper", marke: prosa, datei: "erkundung/chatgpt-425-geschlossene-beweisfassung.md", strang: "6", hinweis: "Teile gegengelesen; als Ganzes nur Prosa; Satz B entfällt über Q1 (Opus, von ChatGPT gegengelesen: trägt); Lean: bilineare Schranke (#1217) und B2 (#1220) fertig; offen E1, Satz C, Satz A, Satz Z algebraisch" }
   - { id: n525, format: "⟨5,2,5⟩", seite: unten, wert: "R ≥ 39?", koerper: "jeder Körper", marke: offen, datei: "erkundung/n2n/begleitchat-lesenotiz-525.md", strang: "7", hinweis: "R ≥ 38 folgt aus dem Quadrat (n = 5); geparkt" }
   - { id: spektral, format: "⟨n,2,m⟩ über 𝔽_q, n ≥ 5", seite: unten, wert: "Steigung ≥ n + 2 + (n−3)/((n−1)(q²+q))", koerper: "𝔽_q", marke: gegengelesen, gelesen_von: [Opus], datei: "erkundung/n2n/chatgpt-produktvariante.md", strang: "8" }
-  - { id: grad2, format: "⟨4,2,10⟩", seite: oben, wert: "R ≤ 62 nicht aus dem Polynommodell", koerper: "jeder", marke: gegengelesen, gelesen_von: ["Opus (#1208)"], datei: "erkundung/n2n/grad-zwei-astra/bericht.md", strang: "5", hinweis: "Astra (#1203): Polynommodell bei Grad 2 ist keine echte Zerlegung, auch bei ⟨3,2,6⟩. ChatGPT: echte Zerlegungen der Länge 62 mit innerem Rückkehrkern ≠ 0 sind Veronese-artig und fallen damit; Zweig D₀ = 0 offen (238 Profile)" }
+  - { id: grad2, format: "⟨4,2,10⟩", seite: oben, wert: "R ≤ 62 nicht aus dem Polynommodell", koerper: "jeder", marke: gegengelesen, gelesen_von: ["Opus (#1208)"], datei: "erkundung/n2n/grad-zwei-astra/bericht.md", strang: "5", hinweis: "Astra: Polynommodell bei Grad 2 keine echte Zerlegung. Länge 62: Zweig D₀ ≠ 0 fällt; D₀ = 0 offen (238 Profile, 139 mit Yang-Schlupf 0); Dualspalt ≤ Yang-Schlupf (DS). Obergrenze 64 bei 2 ≠ 0 (Lille)" }
 
 straenge:
   - { id: "1.1", titel: "Untere Steigung ⟨3,2,m⟩", frage: "größte Konstante c mit R ≥ c·m", stand: "165/34 jeder Körper, 1626/335 bei 2 ≠ 0", marke: geprueft, bezug: ["1.3", "4"] }
@@ -117,6 +117,11 @@ auftraege:
   - { id: lean-n4-etappe4, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 4: m ≥ 10", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe4.md", status: zurueck, seit: "2026-12-15", hinweis: "#1219: m ≥ 10 vollständig in Lean" }
   - { id: lean-n4-etappe5, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean n = 4, Etappe 5: m = 6 bis 9, (Qmin) zuerst", datei: "erkundung/n2n/auftrag-opus-lean-n4-etappe5.md", status: abgelegt, seit: "2026-12-15" }
   - { id: lean-425-bilinear, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Lean bilineare Schranke für Satz Z (⟨4,2,5⟩, E6)", datei: "erkundung/n2n/auftrag-opus-lean-425-bilinear.md", status: zurueck, seit: "2026-12-15", hinweis: "#1217: bilineare Schranke in Lean, 359 Zeilen" }
+  - { id: a10-neue-werkzeuge, an: "ChatGPT", modell: "Abo", gegenstand: "A₁₀ mit Kernbuchführung und Dualisierung", datei: "erkundung/char2-allgemein/auftrag-chatgpt-a10-neue-werkzeuge.md", status: zurueck, seit: "2026-12-15", hinweis: "kein Ausschluss; Fortsetzung Defektträger: Teilausschluss in Chart F" }
+  - { id: moonshot-4210, an: "ChatGPT", modell: "Abo", gegenstand: "Moonshot R(⟨4,2,10⟩)", datei: "erkundung/n2n/auftrag-chatgpt-moonshot-4210.md", status: zurueck, seit: "2026-12-15", hinweis: "kein Ausschluss; neue Ungleichung (DS): Dualspalt ≤ Yang-Schlupf" }
+  - { id: gegenlesung-ds, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung (KW), (DS), (ZS)", datei: "erkundung/n2n/auftrag-opus-gegenlesung-ds.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: gegenlesung-a10-defekttraeger, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung A₁₀ Defektträger", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-a10-defekttraeger.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: 4210-gesaettigt, an: "ChatGPT", modell: "Abo", gegenstand: "⟨4,2,10⟩ Länge 62: 139 gesättigte Profile und vierte Gleichung", datei: "erkundung/n2n/auftrag-chatgpt-4210-gesaettigt.md", status: abgelegt, seit: "2026-12-15" }
 
 palomar:
   hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."
