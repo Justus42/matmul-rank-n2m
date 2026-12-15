@@ -7678,3 +7678,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml`, Landkarte (Strang 5) nachgeführt; `erkundung/stand_check.py` ohne Befund.
 - Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneunundvierzigster Teil: Codex zum Bündelsatz, Gegenlesung Schlupf zwei, drei Aufträge, Stufe-17-Ergänzung
+
+- #1249 (Codex/Astra) und #1250 gemergt. Codex: `yang_plus_one_symmetric` für alle n, m ≥ 4 in Lean über das vorhandene Transpositionslemma; Tabelle exakter Fälle bis 16: ⟨4,2,4⟩ = 26 (alle Körper), ⟨4,2,5⟩ = 32 bei Charakteristik ≠ 2; Schwelle 4 nötig (`erkundung/n2n/codex-astra-buendel.md`).
+- Rückläufer: #1251 (Opus, Gegenlesung Schlupf zwei): trägt; Hinweis, dass die Restliste von 14 am nicht gegengelesenen 238er-Filter hängt (ohne Filter 42).
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-lean-425-obergrenze.md`, `erkundung/n2n/auftrag-antigravity-gegenlesung-profilfilter.md`, `erkundung/n2n/auftrag-antigravity-abgleich-buendel.md`.
+- `erkundung/stufe17-protokollentwurf.md`: Ergänzung (Ziel B auf n ≥ 4 mit den Bündelsätzen, optional B′ = ⟨4,2,5⟩ = 32 bei 2 ≠ 0, beide Ziele parallel vorbereiten, Reihenfolge entscheidet Justus). Zustimmung offen.
+- `stand.yml`, Landkarte nachgeführt; `erkundung/stand_check.py` ohne Befund.
+- Verbrauch: ein Codex-Lauf; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
