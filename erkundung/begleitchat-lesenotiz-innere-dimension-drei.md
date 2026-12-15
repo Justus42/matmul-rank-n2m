@@ -63,3 +63,9 @@ Vom Begleitchat nachgerechnet: L₂ = 45, 8L₂ − 11 = 349; L₃ = 316, 3/2517
 ## Nachtrag 15.12.2026, 15:45: Nazarov gelesen
 
 Justus hat das PDF beschafft, `erkundung/literatur/begleitchat-lesung-nazarov-2023.md`. Nazarovs Schranke hat die Grundsteigung n + s − 1, also 5 bei ⟨3,3,m⟩, und einen Zuschlag, der von K abhängt. Über 𝔽₂ ergibt das 245/44 ≈ 5,57, weniger als 6. **Der Vorbehalt zur Neuheit von Satz F entfällt** (im Rahmen eines einzelnen Literaturdurchgangs). Auch ⟨n,2,m⟩ ist nicht berührt: Dort ist die Steigung (n + 1)(1 + 1/K^n) < n + 2. Der Strang bleibt geparkt.
+
+## Nachtrag 15.12.2026, 16:15: Brückenfrage (Fable)
+
+`erkundung/fable-bruecke-schnitte.md` (#1266, nur Prosa, mit Programmen unter `erkundung/bruecke-programme/`). Fable beschreibt (DS)/(ZW), Lemma B und die Konduktoren von Peng–Wu als Koordinaten eines Objekts: des Zeilenraums Row(ω) der Produktsyzygien eines Schnitts. Die Brückenaussage (BR) b₂ ≤ C·e ergäbe r ≥ (6 + 2/(67 + 72C))m bei ⟨4,2,m⟩ und r ≥ (6 + 7/(15 + 42C))m bei ⟨3,3,m⟩. Sie ist aber in jedem Format gleichwertig zur Steigung selbst. Eine schwächere gemeinsame Zwischenaussage dieser Bauart gibt es also nicht. Neu sind die Zweipunktfassung von Lemma B (7m ≤ 15e − 6υ + 42b₂) und Lemma S über statische Koordinaten. Die Rechnung zeigt b₂ = 0 in allen 44 echten Lagen. Sie trifft aber den Bereich e < m/36 nicht, in dem (BR) etwas sagen würde.
+
+**Einschätzung des Begleitchats:** Das ist ein nützliches Negativergebnis. Die Brücke ist kein Zwischenschritt, sondern das Problem selbst in einer gemeinsamen Sprache. Fables Vorschlag (Opus-Gegenlesung der Zweipunktfassung, dann ein ChatGPT-Beweisversuch mit Kalibrierung an ⟨2,2,m⟩) liegt in §11 des Berichts bereit. Bis zu einer neuen Idee geparkt.

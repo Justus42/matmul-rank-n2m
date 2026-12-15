@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **556.** Der nächste ist der **557.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **557.** Der nächste ist der **558.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -68,8 +68,8 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
 ### Offene Aufträge
 
-- Claude Code (Fable): Brückenfrage „Bewegung zwischen Schnitten“ (`erkundung/auftrag-fable-bruecke-schnitte.md`).
-- Claude Code (Opus): Gegenlesung der sechs Restprofile; Kettenprüfung R(⟨4,2,10⟩) ≥ 63.
+- Claude Code (Opus): Kettenprüfung R(⟨4,2,10⟩) ≥ 63.
+- Codex (Astra 6.3, hoch): unabhängige Lesung (DM), (PW*)/(E0)/(E1), (K7).
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
@@ -113,3 +113,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 15:30:** 14 → 6 gegengelesen (#1261); Literaturwache Satz F abgelegt (Vorbehalt Nazarov 2023); Strang ⟨3,3,m⟩ geparkt. Geparkt sind damit auch ⟨4,2,5⟩ in Charakteristik 2. Nächster LOG-Teil: der 555.
 - **15.12., 15:45:** Nazarov 2023 gelesen (PDF von Justus, nicht im Repo): schwächer als 6 bzw. n + 2, Vorbehalt zu Satz F entfällt. Nächster LOG-Teil: der 556.
 - **15.12., 16 Uhr:** Die letzten sechs Profile bei ⟨4,2,10⟩ fallen nach ChatGPT. Damit wäre R ≥ 63 erreicht, falls Gegenlesung und Kettenprüfung tragen (beide an Opus). Nächster LOG-Teil: der 557.
+- **15.12., 16:15:** Die letzten sechs Profile sind gegengelesen (#1267). Die Brückenfrage (#1266) ist gleichwertig zur Steigung und geparkt. Auftrag an Astra. Nächster LOG-Teil: der 558.

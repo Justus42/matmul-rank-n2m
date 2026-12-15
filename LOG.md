@@ -7750,3 +7750,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-4210-rest6.md`, `erkundung/n2n/auftrag-opus-kette-4210-63.md`.
 - `erkundung/stand_check.py` ohne Befund. Verbrauch: ein ChatGPT-Lauf im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebenundfünfzigster Teil: letzte sechs gegengelesen, Brückenfrage, Auftrag Astra
+
+- #1265 gemergt. Zurück: #1266 (Fable, Brückenfrage, mit Programmen) und #1267 (Opus, Gegenlesung der sechs Restprofile: trägt).
+- Länge 62 bei ⟨4,2,10⟩: Alle 238 Profile sind gegengelesen ausgeschlossen. R ≥ 63 bleibt in `stand.yml` „nur Prosa“, bis die Kettenprüfung zurück ist. Nachtrag in `erkundung/begleitchat-lesenotiz-a10-4210.md`.
+- Brückenfrage: (BR) ist gleichwertig zur Steigung, geparkt. Nachtrag in `erkundung/begleitchat-lesenotiz-innere-dimension-drei.md`, Landkarte.
+- Auftrag abgelegt: `erkundung/n2n/auftrag-codex-astra-gegenlesung-4210-rest6.md` (unabhängige Lesung durch ein Nicht-Claude-Modell).
+- `erkundung/stand_check.py` ohne Befund. Verbrauch: kein Fremdmodell durch den Begleitchat.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
