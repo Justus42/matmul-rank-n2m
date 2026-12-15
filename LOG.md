@@ -7903,3 +7903,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - #1298, #1299 gemergt. Auf Wunsch von Justus Auftrag abgelegt: `erkundung/format-npm/auftrag-antigravity-stapleton-plus-eins.md`, unabhängige Lesung in einem Lauf (Teile A–D), ohne Kenntnis der Opus-Lesung. Landkarte Strang 12 und `erkundung/stand.yml` nachgeführt.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechsundsiebzigster Teil: ⟨4,2,15⟩ gegengelesen, drei ChatGPT-Aufträge
+
+- #1300 gemergt. Opus-Gegenlesung zu ⟨4,2,15⟩ (#1301, eigener PR): trägt. Damit gilt R(⟨4,2,m⟩) ≥ 6m + 3 für alle m ≥ 15, gegengelesen. Neuer Katalogeintrag r-4215 (93–96). Restprofile in die Einträge zu ⟨4,2,11⟩ bis ⟨4,2,14⟩ geschrieben.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-chatgpt-4214-rest.md`, `erkundung/n2n/auftrag-chatgpt-4213-rest.md`, `erkundung/format-npm/auftrag-chatgpt-stapleton-plus-zwei.md`.
+- Nachgetragen: Lesenotiz Familie, Landkarte (Strang 5 und 12), `erkundung/stand.yml`, Werkzeugregister.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
