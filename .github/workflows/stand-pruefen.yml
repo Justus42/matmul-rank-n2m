@@ -1,0 +1,61 @@
+# Validate erkundung/stand.yml.
+#
+# Runs erkundung/stand_check.py, which checks the file against
+# erkundung/stand.schema.json (JSON Schema 2020-12) and performs the checks the
+# schema cannot express (first line, marks, unique ids, strand references, paths
+# in `datei`, time stamp). The run fails if the file is not valid. Nothing is
+# written back to the repository; no secrets are used.
+
+name: Check erkundung/stand.yml
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/stand-pruefen.yml"
+      - "erkundung/stand.yml"
+      - "erkundung/stand.schema.json"
+      - "erkundung/stand_check.py"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/stand-pruefen.yml"
+      - "erkundung/stand.yml"
+      - "erkundung/stand.schema.json"
+      - "erkundung/stand_check.py"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stand-pruefen-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Validate stand.yml
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pyyaml and jsonschema
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check --no-input pyyaml jsonschema
+          python -m pip show pyyaml jsonschema | grep -E '^(Name|Version):'
+
+      - name: Check erkundung/stand.yml
+        run: |
+          set -euo pipefail
+          echo "commit: $(git rev-parse HEAD)"
+          python erkundung/stand_check.py erkundung/stand.yml
