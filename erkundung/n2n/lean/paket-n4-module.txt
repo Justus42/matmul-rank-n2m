@@ -1,0 +1,23 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für .github/workflows/erkundung-n2n.yml (Matrixeintrag paket-n4).
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Jede Etappe des Pakets paket-n4 ergänzt hier nur ihre eigenen Zeilen.
+
+# Abhängigkeiten aus paket-quadrat (unverändert; RectGeneric importiert SquareGeneric)
+n2n/lean/paket-quadrat/SquareEquality.lean
+n2n/lean/paket-quadrat/SquareSymm.lean
+n2n/lean/paket-quadrat/SquareKern.lean
+n2n/lean/paket-quadrat/SquareGeneric.lean
+
+# Abhängigkeiten aus paket-rechteck (unverändert; N4Quadric importiert RectGeneric)
+n2n/lean/paket-rechteck/RectEquality.lean
+n2n/lean/paket-rechteck/RectChain.lean
+n2n/lean/paket-rechteck/RectKern.lean
+n2n/lean/paket-rechteck/RectFamily.lean
+n2n/lean/paket-rechteck/RectGeneric.lean
+
+# Etappe 1: Quadrikenschluss (QS) in polarer Form, Zweikernbarriere (I1), (P7),
+# Mehrkernschranke (P_s) und (K5)
+n2n/lean/paket-n4/N4Quadric.lean
+n2n/lean/paket-n4/N4Barrier.lean
