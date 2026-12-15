@@ -7910,3 +7910,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Aufträge abgelegt: `erkundung/n2n/auftrag-chatgpt-4214-rest.md`, `erkundung/n2n/auftrag-chatgpt-4213-rest.md`, `erkundung/format-npm/auftrag-chatgpt-stapleton-plus-zwei.md`.
 - Nachgetragen: Lesenotiz Familie, Landkarte (Strang 5 und 12), `erkundung/stand.yml`, Werkzeugregister.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebenundsiebzigster Teil: Stapleton + 1 unabhängig gelesen
+
+- #1301, #1302 gemergt. Antigravity-Lesung zu Stapleton + 1 (#1303, eigener PR, Gemini 4 Hydrogen): Alle vier Teile tragen, ohne Kenntnis der Opus-Lesung. Lesenotiz, Landkarte Strang 12 und `erkundung/stand.yml` nachgeführt.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
