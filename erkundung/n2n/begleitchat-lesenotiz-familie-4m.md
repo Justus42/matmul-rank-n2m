@@ -65,3 +65,13 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
 - δ = 2, j = 3, 4: eine feste Bildebene, ker H′ = 0, ein Konduktor mit Kodimension 2, der unter A invariant ist; ein Blocklemma mit (SN) schließt ihn aus.
 **nachgerechnet (von Hand):** alle Zustände, d_pair, d_M (26, 27, 27, 28), n, κ, die Ketten 13, 9, 7, 5, 3 und 13, 8, 6, 4, 2, bei δ = 2 dim U′ = 4, dim L′ = 12, c = 2, z_M = 10, dim E₁ = 10, dim(E₁ ∩ B) = 8, bei Schlupf 1 g − 1 ≤ 4 gegen 7 bzw. 6. Alles stimmt. Das Blocklemma ist kurz und schlüssig; geprüft ist es nicht.
 **Sichtung m = 6–11** (`begleitchat-hk-teilraum/rest_klein.py`, ohne Beweiskraft): Familienzählung, Kernschranke auf D₀ und die beiden Schlupf-0-Regeln lassen bei m = 6, 7, 8, 9, 10, 11 noch 78, 65, 54, 39, 29 und 16 Profile. m = 10 ist anderweitig geschlossen. Bei m = 11 fallen alle Profile mit Schlupf 0, es bleiben 6 mit Schlupf 1 und 10 mit Schlupf 2. Bei m = 6, 7 treten Schlupf 3 und 4 auf; dort fehlt Lemma 2.
+
+## Nachtrag 15.12.2026, 22 Uhr: m = 12 gegengelesen, m = 11
+
+**Opus** (`opus-gegenlesung-4212.md`, #1309): trägt, ohne Reparatur. Damit gilt Yang + 2 für m = 10 und alle m ≥ 12, gegengelesen.
+**ChatGPT m = 11** (`chatgpt-4211-rest.md`, nicht gegengelesen): Alle 24 Profile fallen, also R(⟨4,2,11⟩) ≥ 69. Die Werkzeuge kommen aus 4212–4214. Bei m = 11 ist einiges anders:
+- Bei (6,12,16,1,3) ist l = 5ρ − 18, also γ = 1 nicht ausgeschlossen. Die Kette läuft trotzdem ohne γ = 0 und endet eine Stufe früher, mit A²b = E₁.
+- Bei Schlupf 1 mit q = ρ = 7 und s = 2, 3 wird G_z = S_Z ⊗ J₀ konstant, dann ist R_z konstant, und (SV) schließt aus.
+- Bei q = 6 ist dim J₀ = 1, die Trägerbilanz ergibt b_* = 3.
+- Bei δ = 2 hat die Bildebene einen Rangblock der Dimension 5 und λ = 2.
+**nachgerechnet (von Hand):** alle Zustände, d_pair, d_M (23, 24, 24, 25, 25), n, κ, die Ketten 12, 9, 7, 5, 3 und 12, 8, 6, 4, 2 sowie 12, 7, 5, 3, bei δ = 2 dim U′ = 3, dim L′ = 9, c = 2, z_M = 10, bei Schlupf 1 g = 6 = 2 · 3, g − 1 ≤ 2 gegen 4 und 5, die Schlupf-0-Zahlen. Alles stimmt.
