@@ -41,3 +41,7 @@ Nicht geprüft habe ich die Herleitung von (PZ+-a), (RH) mit Striktheit, (BLOCK)
 - Nach Definition von D₀ ist aber A b(D₀) ⊆ b(D), und dim b(D) = s = 7.
 **nachgerechnet:** Die Zahlen stimmen. Die Regel ist allgemein: Ein Profil überlebt nur, wenn es ein d₀ gibt mit s − d₀ ≤ 3k − h, d₀ ≥ 1 ⟹ d₀ + 9 ≤ m und d₀ ≥ 2 ⟹ d₀ + 5 ≤ s. Ich habe sie auf Opus' Restlisten angewandt (`begleitchat-hk-teilraum/hk_teilraum.py`, Ausgabe daneben). Ergebnis bei m = 11 bis 15: 32 → 24, 19 → 13, 8 → 4, 4 → 2, 1 → 0. Bei m = 14 bleiben (7, 15, 19, 1, 5) und (9, 16, 22, 0, 5), bei m = 13 vier Profile.
 **Nicht geprüft:** ob (P7) und die Verkürzung auf D₀ ohne weitere Annahme gelten. Davon hängt alles ab. Gegenlesung an Opus (`auftrag-opus-gegenlesung-4215.md`).
+
+## Nachtrag 15.12.2026, 20:50: Gegenlesung m = 15
+
+**Opus** (`opus-gegenlesung-4215.md`, #1301): trägt. Opus hat in (HK) und in der Mehrkernschranke auf D₀ keine Lücke gefunden. Beide gelten ohne D₀ = 0, für jedes m und in jeder Charakteristik. Die Regel und mein Programm hat Opus bestätigt und unabhängig nachprogrammiert, mit denselben Listen. Stand: R(⟨4,2,m⟩) ≥ 6m + 3 für alle m ≥ 15, gegengelesen. Offen sind m = 6–9 und 11–14, mit 24, 13, 4 und 2 Restprofilen bei m = 11 bis 14. m = 14 und m = 13 sind an ChatGPT beauftragt.
