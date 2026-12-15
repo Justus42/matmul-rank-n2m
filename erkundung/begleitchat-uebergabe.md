@@ -140,3 +140,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 21:40:** #1305 gemergt; #1306, #1307 (Opus: tragen) abgelegt. ⟨4,2,12⟩ ≥ 75 (ChatGPT, Prosa), Gegenlesung an Opus; ChatGPT m = 11. Sichtung m = 6–9. Nächster LOG-Teil: der 580.
 - **15.12., 22 Uhr:** #1306–#1308 gemergt; #1309 (Opus: m = 12 trägt) abgelegt. ⟨4,2,11⟩ ≥ 69 (ChatGPT, Prosa), Gegenlesung an Opus; Bestandsaufnahme m = 6–9 an Opus. Nächster LOG-Teil: der 581.
 - **15.12., 22:20:** #1309, #1310 gemergt; #1311 (Opus: m = 11 trägt) und #1312 (Opus: Restlisten m = 6–9) abgelegt. ⟨4,2,m⟩ ≥ 6m + 3 für alle m ≥ 10 gegengelesen. ChatGPT-Pakete A8/A9. Nächster LOG-Teil: der 582.
+- **15.12., 22:40:** #1311–#1313 gemergt. Pakete A8-3, A8-4, A9-3, A9-4 zurück (alle Profile fallen, Prosa); Gegenlesungen an Opus; offen A8-1, A8-2, A9-1, A9-2. Nächster LOG-Teil: der 583.

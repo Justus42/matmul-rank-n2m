@@ -7949,3 +7949,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag abgelegt: `erkundung/n2n/auftrag-chatgpt-4m-pakete.md` (ein Paket je ChatGPT-Lauf). Rangkatalog, Lesenotiz, Landkarte, `erkundung/stand.yml` nachgeführt.
 - Verbrauch: zwei Opus-Sitzungen; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 15.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiundachtzigster Teil: vier Pakete für m = 8, 9
+
+- #1311, #1312, #1313 gemergt. Abgelegt (ChatGPT, nur Prosa): `erkundung/n2n/chatgpt-4m-paket-a9-3.md`, `-a9-4.md`, `-a8-3.md`, `-a8-4.md`. Alle Profile dieser Pakete fallen. Arithmetik vom Begleitchat nachgerechnet.
+- Paketauftrag `erkundung/n2n/auftrag-chatgpt-4m-pakete.md` um die neuen Bausteine ergänzt. Rangkatalog, Lesenotiz, Landkarte und `erkundung/stand.yml` nachgeführt.
+- Aufträge abgelegt: `erkundung/n2n/auftrag-opus-gegenlesung-pakete-9.md`, `erkundung/n2n/auftrag-opus-gegenlesung-pakete-8.md`.
+- Verbrauch: vier ChatGPT-Läufe im Abo; ein Prüflauf unter einer Sekunde; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

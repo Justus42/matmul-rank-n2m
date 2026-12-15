@@ -16,6 +16,11 @@ Schließe die Profile deines Pakets bei Länge 6m + 2 über jedem Körper aus, o
 - Werkzeuge mit Gegenlesung: `chatgpt-4211-rest.md`, `chatgpt-4212-rest.md`, `chatgpt-4213-rest.md`, `chatgpt-4214-rest.md` (alle gegengelesen durch Opus), dazu Familie und 4215 mit ihren Gegenlesungen. Bei m ≤ 9 ist D₀ = 0 nach (QS). Die Untergrenze 6m + 2 liegt in Lean vor (`n4_rank_ge_six`).
 - Für Profile mit passendem Muster: Schreibe die m-Fassung vollständig aus, mit allen Zahlen. Achte auf Randfälle, die bei m ≥ 11 nicht vorkamen: ρ = 3, d_pair = 0, kleine n, Rangblock ρ − 2 ∈ {1, 2, 3} bei der Bildebene.
 - Für Profile ohne Muster: Versuche ein neues Argument und nenne genau, welche Lage übrig bleibt.
+- Neue Bausteine aus den ersten vier Paketen (noch nicht gegengelesen, Gegenlesung läuft), Dateien `chatgpt-4m-paket-a8-3.md`, `-a8-4.md`, `-a9-3.md`, `-a9-4.md`:
+  - Teilkernargument mit (P7) (A9-4 §6, A8-4 §5): Ist der Relationsraum der beiden Sterne modulo I klein, liegt ein zweidimensionaler Teilraum D′ ⊆ D ganz in π⁻¹(M_*); dann gilt m − t ≥ dim D′ + 5. Wirkt ohne Sättigung und für jedes Δ.
+  - Rangschranke l − ρ ≤ 2(ρ − 2) bei δ = 2 auch für j = 2 (A9-4 §5, A8-4 §4).
+  - Kurzkettenbarriere bei n = 5, κ = 2 (A8-3 §6.2).
+  - VZ und (CS) bei Δ = 1 mit Budgetdefekt (A8-3 §6.1).
 
 ## Form und Abbruch
 
