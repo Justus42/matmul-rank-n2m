@@ -146,6 +146,7 @@ auftraege:
   - { id: lean-425-obergrenze, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Obergrenze R(⟨4,2,5⟩) ≤ 32 in Lean bei 2 ≠ 0", datei: "erkundung/n2n/auftrag-opus-lean-425-obergrenze.md", status: abgelegt, seit: "2026-12-15" }
   - { id: antigravity-profilfilter, an: "Antigravity", modell: "Gemini 4 Neon (hoch)", gegenstand: "Gegenlesung des 238er-Profilfilters (Moonshot 4210 §5)", datei: "erkundung/n2n/auftrag-antigravity-gegenlesung-profilfilter.md", status: abgelegt, seit: "2026-12-15" }
   - { id: antigravity-abgleich-buendel, an: "Antigravity", modell: "Gemini 4 Neon (hoch)", gegenstand: "Zweiter Aussagen-Abgleich Yang + 1 (beide Fassungen)", datei: "erkundung/n2n/auftrag-antigravity-abgleich-buendel.md", status: abgelegt, seit: "2026-12-15" }
+  - { id: gegenlesung-dimension-drei-satz-f, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung Satz F: ⟨3,3,m⟩ über 𝔽_q, Steigung über 6", datei: "erkundung/auftrag-opus-gegenlesung-dimension-drei-satz-f.md", status: abgelegt, seit: "2026-12-15" }
 
 palomar:
   hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."

@@ -35,3 +35,15 @@ Opus-Gegenlesung beauftragt (`erkundung/auftrag-opus-gegenlesung-innere-dimensio
 - **Opus** (#1237): Fables Punkte 3 bis 6 tragen. Sie sind reine lineare Algebra und brauchen keine Annahme an die Charakteristik.
 - **ChatGPT zu (H)** (`erkundung/chatgpt-dimension-drei-h.md`, Lesestand `fe875779…`): Weder ein Beweis noch ein Gegenmodell. Neu ist die Zeilenraumbarriere (Z). Mit ihr und einer Paritätsaussage gilt (H) in jedem Modell mit l ≤ 3, also für m ≤ 2. Außerdem e ≥ 1 charakteristikfrei, wie bei Stapleton. Der erste offene Ort ist m = 3, r = 19. Zwei Auswertungsmodelle dort (Hankel, Gale, über 𝔽₁₀₁) lassen sich nicht zu (E2), (E3) ergänzen. Die direkte Pappus-Hebung um eine dritte Zeile verletzt (H) nicht. Der Begleitchat hat das Prüfprogramm aus §3.3 unverändert ausgeführt, die Ausgabe ist zeichengleich. (Z) und die Tabelle in §2.4 sind nicht nachgerechnet.
 - **Abbruchregel aus Fable §11:** Der Lauf zur ersten Frage lieferte weder eine Herleitung noch ein Modell. Der Strang endet damit. (H) steht als offene Zeile im Werkzeugregister. Wiederaufnahme nur auf Entscheidung von Justus.
+
+## Nachtrag 15.12.2026, 14:45 Uhr: Gesamtbericht aus Justus' ChatGPT-Fenster
+
+Justus hat die Frage nach dem Ende des Strangs in einem einzelnen ChatGPT-Chat weiterverfolgt (`erkundung/chatgpt-dimension-drei-gesamtbericht.md`). Teil I ist der bekannte Bericht zu (H). Neu sind:
+
+- **Satz F (unbedingt, über jedem festen endlichen Körper):** R_{𝔽_q}(⟨3,3,m⟩) ≥ ⌈(6 + 3/(8L_q − 11))m⌉ mit L_q = q + 1 + (q³ − 1)(q³ − q)/(q − 1); über 𝔽₂ Steigung 2097/349 ≈ 6,0086, über 𝔽₃ 6 + 1/839. Bauart wie unsere Produktschranke für ⟨n,2,m⟩ über 𝔽_q: endlich viele Richtungen, deren Diagonaloperatoren zusammen null sind, gegen die Rückkehrkette D ⊃ D₁. Nach dem Stand des Begleitchats liegt Wangs Schranke über 𝔽₂ (⌈91m/16⌉) unter 6; Stapletons 6m + 1 hat Steigung 6. Satz F hätte über 𝔽₂ als erste eine Steigung über 6, vorbehaltlich Literaturprüfung.
+- **Bedingt, körperuniform:** Steigung 6 + 7/183 bei Δ = 0 (Teil II, Vierpunktschnitt, Lemmata A, B), allgemeiner 6 + 7/(183 + 180b) bei b beweglichen Klassen (Teil III.1).
+- **Engpass benannt:** polynomielle Kodimension δ_a (Teil III.2); ein (AS) in jeder Charakteristik (Teil III.4).
+
+Vom Begleitchat nachgerechnet: L₂ = 45, 8L₂ − 11 = 349; L₃ = 316, 3/2517 = 1/839; die Kette (F2), (F3) ⟹ 3m ≤ e + (2L − 3)g ≤ (8L − 11)e; Satz F übertrifft 6m + 1 über 𝔽₂ ab m = 117. Nicht nachgerechnet: Lemma B, (M), Satz C, (P2), die Annullierung durch die L_q Richtungen.
+
+**Stand des Strangs:** Nach der Abbruchregel beendet; Justus' eigene Fortsetzung hat einen Kandidaten für ein echtes Ergebnis geliefert. Gegenlesung von Satz F an Opus beauftragt; ob der Strang wieder aufgenommen wird, entscheidet Justus. Literatur: Peng–Wu und Stapleton als Pflichtlektüre (`erkundung/literatur/dot-literaturwache-2026-12-15.md`).
