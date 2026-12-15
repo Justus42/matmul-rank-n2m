@@ -48,7 +48,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 
 ## Neuester Stand (15.12.2026, 13:30 Uhr) – zuerst lesen
 
-Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **555.** Der nächste ist der **556.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
+Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt nur Justus. Letzter LOG-Teil: der **556.** Der nächste ist der **557.** Der Stand der Stränge steht in `erkundung/LANDKARTE.md`, der Stand für das Dashboard in `erkundung/stand.yml` (Aufträge mit `status: abgelegt` sind offen).
 
 ### Entscheidungen von Justus
 
@@ -69,7 +69,7 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 ### Offene Aufträge
 
 - Claude Code (Fable): Brückenfrage „Bewegung zwischen Schnitten“ (`erkundung/auftrag-fable-bruecke-schnitte.md`).
-- ChatGPT: sechs Restprofile mit Peng–Wu.
+- Claude Code (Opus): Gegenlesung der sechs Restprofile; Kettenprüfung R(⟨4,2,10⟩) ≥ 63.
 - Fensterwechsel: zweimal gescheitert (15.12.); bis auf Weiteres in diesem Chat weiterarbeiten.
 
 ### Nächste Schritte (Vorschlag)
@@ -112,3 +112,4 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **15.12., 15:20:** Satz F gegengelesen (#1257), Filter vollständig gegengelesen (#1260), ⟨4,2,5⟩ in Charakteristik 2 abgelegt und geparkt. Nächster LOG-Teil: der 554.
 - **15.12., 15:30:** 14 → 6 gegengelesen (#1261); Literaturwache Satz F abgelegt (Vorbehalt Nazarov 2023); Strang ⟨3,3,m⟩ geparkt. Geparkt sind damit auch ⟨4,2,5⟩ in Charakteristik 2. Nächster LOG-Teil: der 555.
 - **15.12., 15:45:** Nazarov 2023 gelesen (PDF von Justus, nicht im Repo): schwächer als 6 bzw. n + 2, Vorbehalt zu Satz F entfällt. Nächster LOG-Teil: der 556.
+- **15.12., 16 Uhr:** Die letzten sechs Profile bei ⟨4,2,10⟩ fallen nach ChatGPT. Damit wäre R ≥ 63 erreicht, falls Gegenlesung und Kettenprüfung tragen (beide an Opus). Nächster LOG-Teil: der 557.

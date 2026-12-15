@@ -72,3 +72,13 @@ Aufträge: `erkundung/n2n/auftrag-opus-gegenlesung-4210-gesaettigt.md`, `erkundu
 ## Nachtrag 15.12.2026, 15:30: Gegenlesung 14 → 6
 
 `n2n/opus-gegenlesung-4210-rest14.md` (#1261, Opus): **trägt** an allen sechs Prüfpunkten, über jedem Körper. Es gibt neun Präzisierungen und keine Reparatur. Damit sind bei Länge 62 alle 232 Ausschlüsse von 238 Profilen gegengelesen, der Filter eingeschlossen; 6 Profile sind offen. Zusatz außerhalb des Auftrags: Die neuen Gründe hängen nur von (ρ, l, γ) ab und nicht vom Filter. Ohne Filter blieben 21 statt 42 Profile.
+
+## Nachtrag 15.12.2026, 16 Uhr: die letzten sechs
+
+`n2n/chatgpt-4210-rest6-kopplung.md` (ChatGPT, Lesestand `9933ab9`): **Alle sechs Restprofile fallen**, über jedem Körper und ohne Annahme über γ. Das neue Werkzeug ist eine Konduktorkette E₀ ⊇ E₁ ⊇ E₂ ⊇ … mit E_{i+1} = (E_i : A). Ihr Anfang ist exakt festgelegt: (DM) bestimmt den Dreiebenen-Konduktor aus beiden Sättigungen, dazu kommen die Zwei-Konduktor-Ungleichung nach Peng–Wu (PW\*) und E₀ = B + Fg mit dim 11. Danach erzwingen die Rückkehrabbildungen und das Wachstum dim AB′ ≥ 3 + dim B′ aus (SN) in jedem Schritt Gleichheit, (W2). Bei κ = 3ρ − h = 1 ist das sofort ein Widerspruch. Bei κ = 2 endet die Kette in einem Raum A²b ⊆ E_i, der nach dem linearen Kneser-Satz Dimension ≥ 7 haben muss, (K7). Das Einkernprofil (5,10,14,1,4) führt der Bericht auf denselben Fall zurück oder schließt es über einen Eigenvektor aus.
+
+Vom Begleitchat nachgerechnet: h = l + 4 bei allen sechs (aus υ = 2); in (R3) fallen Unter- und Obergrenze für d₀ bei allen sechs zusammen; d_M = 20 + l − ρ − d₀ = 17 + ρ; die Herleitung von d_M aus den Quotienten AK/AP und AP/MP; (PW\*) als Rangsumme ≤ 2 dim J mit dim J = 22 − dim B_*, also d_M + z_M ≥ 26 + 3c_*, mit z_M ≤ 10 − ρ + 2c_* folgt c_* ≤ 1; die Tabelle in §2.6 (n = 12 − ρ, κ); der Ausschluss bei κ = 1 aus (R2) und (W2); die Kettenlängen 11, 8, 6, 4, 2 bei (4,6,10,1,4). Nicht nachgerechnet: (KL), (K7), §3.
+
+Der Bericht hält die Filterbedingungen 1 und 3 und die Reduktion 14 → 6 für ungeprüft. Beides ist inzwischen gegengelesen (#1260, #1261); er kannte nur einen älteren Stand.
+
+**Bedeutung:** Trägt der Bericht und hält die ganze Kette, dann gilt R(⟨4,2,10⟩) ≥ 63 über jedem Körper, also Yang + 2. Die bekannte Obergrenze ist 64 bei 2 ≠ 0. Zwei Aufträge an Opus laufen getrennt: eine Gegenlesung des Berichts und eine Prüfung der Kette mit ihren Schnittstellen und ungelesenen Gliedern. Laut Landkarte gelten (Vel) und Lemma 1 als ungelesen.
