@@ -8424,3 +8424,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stufe17-protokollentwurf.md` (Nachtrag), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtundzwanzigster Teil: Lean-Etappe 4, Fensterwechsel
+
+- **Eingang:** #1419 (Claude Code, Opus 5.5): Lean-Etappe 4 zu ⟨3,3,m⟩. Astra §2 und die Profilrechnung ab m = 5 stehen ohne `sorry`. Der Endsatz gilt nur unter der Voraussetzung `RowsDichotomy` (Astra §3.1–3.2).
+- **Neuer Auftrag:** `erkundung/format-npm/auftrag-opus-lean-333-etappe4b.md`.
+- **Übergabe:** Die alte Fassung liegt unverändert unter `erkundung/archiv-uebergabe/begleitchat-uebergabe-bis-2026-12-16.md`. Der Abschnitt „Neuester Stand“ ist für einen Fensterwechsel neu gefasst.
+- **Nachgeführt:** Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, `erkundung/stand.yml`.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
