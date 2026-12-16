@@ -95,3 +95,6 @@ format-npm/lean/paket-stapleton/ThreeThreeChain.lean
 format-npm/lean/paket-stapleton/ThreeThreeBalance.lean
 format-npm/lean/paket-stapleton/ThreeThreeHalf.lean
 format-npm/lean/paket-stapleton/ThreeThreeClosure.lean
+# Etappe 2A (⟨3,3,m⟩ ≥ 6m + 2, Teil A): Lemma A (Fable §5.1) abstrakt, nur Mathlib:
+# Klassenzerlegung L = ⊕_γ (H ∩ F^{I_γ}) und S₀ über K mit Wᵀ(S₀ ⊗ F) = L, dim S₀ = dim L
+format-npm/lean/paket-stapleton/ThreeThreeLemmaA.lean
