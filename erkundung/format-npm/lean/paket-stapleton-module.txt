@@ -87,3 +87,11 @@ n2n/lean/paket-rechteck/RectEnd.lean
 n2n/lean/paket-rechteck/RectSolution.lean
 n2n/lean/paket-buendel/BundleSolution.lean
 format-npm/lean/paket-stapleton/PlusOneBundle.lean
+
+# ⟨3,3,m⟩ plus eins, Etappe 1 (Auftrag auftrag-opus-lean-333-etappe1.md): Kette, (GI), (L12),
+# (MAC2), (K); Probe d = a = 2, h = a·m − s, Bilanz (Bil), Kette im Rahmen; Hälfte g ≤ 2;
+# (AS) in jedem Grad und jeder Charakteristik am generischen Punkt
+format-npm/lean/paket-stapleton/ThreeThreeChain.lean
+format-npm/lean/paket-stapleton/ThreeThreeBalance.lean
+format-npm/lean/paket-stapleton/ThreeThreeHalf.lean
+format-npm/lean/paket-stapleton/ThreeThreeClosure.lean
