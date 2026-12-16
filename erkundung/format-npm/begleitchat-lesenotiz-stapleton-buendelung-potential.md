@@ -41,3 +41,22 @@ Vier Lücken, keine bricht einen dieser Sätze:
 **Literatur nach Opus:** Die beste Untergrenze für ⟨4,4,5⟩ über jedem Körper ist 41, über F₂ 43. Die 44 läge darüber. Ein Nachweis der Neuheit ist das noch nicht.
 
 **Neon liest Teil 2 der Bündelung** (`n2n/antigravity-gegenlesung-astra-s0.md`, #1369). Urteil: **trägt.** Opus' Abkürzung (7w) mit `coupling_bound` schließt für 4 ≤ n ≤ m alle Fälle ohne die Segre-Geometrie. Ausgenommen ist n = 4, p = 3, q = 3, t = 2; dieser Fall wird in S1 §7.4 strukturell behandelt. `coupling_bound` liefert in Lean genau die benutzte Ungleichung. `lemma8` ist in Lean an `Fin 2` gebunden, der Beweis lässt sich übertragen. **Damit ist der Lean-Weg für Stapleton + 1 ohne algebraische Geometrie offen.**
+
+## Nachtrag 16.12.2026, 16:45: Literaturwache ⟨4,4,5⟩ und Lean E3
+
+**Literaturwache** (ChatGPT, `chatgpt-literaturwache-445.md`, Lesestand `969e374`). Urteil: **neu nach dem eingesehenen Stand, mit Vorbehalt.**
+- **Jeder Körper:** 41 (Bläser 2003, Original eingesehen).
+- **Beansprucht, nicht eingesehen:** 42 (Stapleton, Theorem B laut README, Zenodo nicht abrufbar).
+- **F₂:** 43 (Wu–Peng R_F₂(⟨4,4,4⟩) ≥ 39, plus 4 durch Substitution).
+- **Kein Fund ≥ 44.** Nazarov 2023 ist jetzt bibliographisch identifiziert (russische Fassung, Vestnik MGU Serie 15, 2023, Nr. 4, S. 41–53). Der Volltext war nicht lesbar.
+
+Für die Neuheitsformulierung von (KD)/(K-DG) wichtig: AG §4.2 ist zu weit gefasst. Bläser 1999 (FOCS) gibt mit Substitution nm + ⌈3p²/2 − 3p⌉. Das erreicht das Ziel (n+p)m + n auch bei p < n, zum Beispiel bei (12,11,12) mit 293 ≥ 288. Landsberg (über ℂ) gibt dort sogar 298. Die Neuheit ist deshalb nur außerhalb dieser Überlappungsbereiche zu behaupten.
+
+**Nachgerechnet vom Begleitchat:**
+- Bläser 1999 bei (4,5,4): 40. Bläser 2003: 41. Landsberg mit k = 1: 34.
+- Der Weg 333 → 445 mit Tomar (Rang 23 bei 333): 23 + 3 + 3 + 5 + 5 = 39.
+- Die Formel L_B (Bläser 1999 plus Substitution), dazu das Beispiel (12,11,12): 270 + 11 + 12 = 293 gegen Z = 288. Landsberg auf ⟨11,11,12⟩: 286 + 12 = 298.
+- Zielregion (n,p) = (5,4): Yang mit Substitution gibt 9m + 2, Stapleton beansprucht 9m + 3, das Ziel ist 9m + 5. Bläser 1999 gibt 5m + 12, Bläser 2003 mit Substitution 8m + 6.
+- Die Schwelle n ≥ 8 bei p = n = m.
+
+**Lean E3** (#1376): Generischer Punkt mit a Ableitungen, Rückkehrabbildungen, (9), gewichtete Quadriken, Zweikernbarriere, (10) und (11). Das baut in Actions ohne `sorry`: 574 Sätze, nur Standardaxiome. Die in E1/E2 erwartete a×a-Determinante entfiel, deshalb war E3 billiger als geschätzt. Zum Abschluss von E3 fehlt noch der Gleichheitsfall von (10). Rest laut Schätzung: etwa 1 600–2 900 Zeilen in 4–5 Läufen. E4 ist vergeben (`auftrag-opus-lean-stapleton-plus-eins-e4.md`).

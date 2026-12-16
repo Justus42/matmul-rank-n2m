@@ -74,3 +74,17 @@ Bei ⟨5,2,5⟩ fallen 21 von 24 Zuständen, in Charakteristik 2 sind es 24 von 
 - der Zweig κ = 2 von 82 (Δ = 0, R konstant, STATIC38).
 
 Bei ⟨4,2,6⟩ hält auch der zusätzliche Ausschluss.
+
+## Nachtrag 16.12.2026, 16:45: Neon schließt die drei letzten Zustände
+
+**Antigravity, Neon hoch** (`antigravity-rest-525.md`, #1377, **nur Prosa**). Behauptet wird: Alle drei Zustände 71, 75 und 82/κ2 fallen über jedem Körper, auch in Charakteristik 2. Damit gälte R(⟨5,2,5⟩) ≥ 39 relativ zur bisherigen Ausschlusskette.
+- **75** (Δ = 1): h = 17 gibt rk H_C ≤ 2. Für generisches W ist der Schnitt dann ein Rang-1-Tensor. Nach Lemma B1 ist die linke Projektion eine Ebene P(V₃). Lemma A (Polynomwachstum) widerspricht dem Rechtecklemma auf 5×4 und 5×3.
+- **82/κ2:** Der Koszul-Rang 5 = t_H gibt die Alternative (A) oder (B′). (A) fällt gegen C23 und CONE. (B′) gibt über Lemma B2 eine Hyperebene mit eindimensionaler rechter Faser, und Lemma A widerspricht.
+- **71** (Δ = 2): Die drei kommutierenden Büschel machen den Rang-1-Ort zu einer Kurve vom Grad ≤ 5. Die Produktpunkte erzwingen eine Hauptkomponente vom Grad 4 oder 5 mit p_a ≤ 1. Die rationalen Fälle und der Fall Grad 4 fallen gegen das 3×3-Rechtecklemma. Bei d = 5, p_a = 1 liegen die Kurven zweier Spezialisierungen auf einer festen Fläche minimalen Grades: einem kubischen Scroll oder einem Kegel. Alle Zeilen werden auf einer konstanten Scheibe links-statisch, und W(CB) = I gibt dim R⁺ ≥ 15 gegen 14.
+
+**Durchsicht des Begleitchats** (keine Gegenlesung):
+- Schritt 5 bei 71 ist der empfindlichste Teil. Eine elliptische Normalquintik liegt auf einer Einparameterfamilie kubischer Scrolls, je g¹₂ einer. Die Eindeutigkeit von S₀ hängt also daran, dass die acht konstanten Punkte das g¹₂ festlegen: O(F)|_E ≅ O_E(2)(−p₁ − … − p₈), mit Transversalität bei E² = 8. Antigravity argumentiert genau so. Zu prüfen bleibt, ob die acht Punkte verschieden sind und ob der Übergang auf eine feste Fläche trägt.
+- Bei 82 nennt Fable (`radar/fable-schur-stabilitaet.md` §5.2) für Räume vom Rang ≤ 2 einen dritten, schiefen Fall. Ob (A)/(B′) ihn abdeckt, ist Prüfpunkt der Gegenlesung.
+- Lemma B1 braucht vermutlich Separabilität. Sie ist in Charakteristik 2 eigens zu prüfen.
+
+**Nächster Schritt:** Gegenlesung durch Opus (`n2n/auftrag-opus-gegenlesung-525-rest.md`). Erst danach ist „R ≥ 39“ mehr als eine Behauptung in Prosa.

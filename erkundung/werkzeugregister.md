@@ -62,6 +62,18 @@ Angelegt vom Begleitchat am 15.12.2026 auf Wunsch von Justus. Das Register samme
 | SPEC-t mit Gleichheit und Faserschluss (ZF) | Opus, neu | ⟨5,2,5⟩, Länge 38 | Zahlentests streichen nichts (s = 0 überall); ZF schließt 80/Δ0, 81/Δ0; 10 Zustände Klasse (b), 12 bzw. 15 Klasse (c) | nur Prosa, nicht gegengelesen | `erkundung/n2n/opus-werkzeuge-n2m-allgemein.md` §3 |
 | alle Werkzeuge des Nachtrags vom 16.12. | ⟨4,2,m⟩ | A₁₀ (⟨3,2,10⟩, Länge 49) | Übersetzung in die Normalform trägt (l = 9, s = 3, h = 7, ρ = 7 übrig); kein Ausschluss, nur bekannte Zahlen | nur Prosa, Programm | `erkundung/n2n/opus-werkzeuge-n2m-allgemein.md` §4 |
 
+**Nachtrag 16.12.2026, 16:45 (Begleitchat): Fables Methodenradar und die letzten Zustände bei ⟨5,2,5⟩.** Alle Zeilen sind nur Prosa und noch nicht gegengelesen.
+
+| Werkzeug | Herkunft | Übertragen auf | Befund | Marke | Quelle |
+|---|---|---|---|---|---|
+| Kettenlemma K∞: dim AʲB′ ≥ 3j + dim B′ (dim E₀/B = 1) | Fable, Kneser blockweise unter SN | ⟨4,2,m⟩, Kurzketten | fasst W, K7 und das K7-Ende zusammen; die offenen Ketten [7,4,2], [8,5,3], [8,4,2] erfüllen es mit Gleichheit oder Abstand eins | nur Prosa | `erkundung/radar/fable-schur-stabilitaet.md` §7.1 |
+| Macaulay am Kettenende (MAC-K): m + l ≤ h₂^⟨2⟩ + 4(m + 1 − h₂) | Fable, Hilbertfunktion der Punktmenge von A | ⟨4,2,6⟩, ⟨4,2,7⟩ | widerspricht [7,4,2] und [8,4,2]; l ≤ 3m − 13, also nur m ≤ 7 | nur Prosa, Zahlen vom Begleitchat nachgerechnet | ebd. §6.1 |
+| Vosper für W (VOS-W): W scharf auf einem Zweiraum ⟹ A|_S = Pol≤3(τ)/p | Fable, Vosper (Mirandola–Zémor), direkter Beweis | ⟨4,2,7⟩ | widerspricht [8,5,3]; allgemein l ≤ 3m − 9k + 1 | nur Prosa | ebd. §6.2 |
+| W⁺, V-B4, (SYM) | Fable, Rechtecklemma als Vosper plus B4-Ableitung | lange Ketten bei κ = 2 | Einordnung; berührt die offenen Kurzketten nicht | nur Prosa | ebd. §§7.3–7.4 |
+| Dualseite (BLOCK, K-DG) gegen Stabilitätssätze | Fable | m = 6, 7 bei Δ ≥ 3; Stapleton p = 3; Steigung > 6 | greift nicht: ohne SN kein MDS; Freiman reicht bei dim A = 4 nur bis p_* ≤ 4 | nur Prosa | ebd. §5 |
+| Polynomwachstum (Lemma A), Tangentialraum-Lemmata B1/B2, Koszul-Alternative (A)/(B′) | Antigravity (Neon), ⟨5,2,5⟩ | ⟨5,2,5⟩, Länge 38, Zustände 75 und 82/κ2 | schließt beide aus, jeder Körper | nur Prosa | `erkundung/n2n/antigravity-rest-525.md` §§1–3 |
+| Kommutierende Büschel, Rang-1-Kurve vom Grad ≤ 5, Fläche minimalen Grades durch R^c | Antigravity (Neon), ⟨5,2,5⟩ | ⟨5,2,5⟩, Länge 38, Zustand 71 | schließt 71 aus, jeder Körper | nur Prosa | ebd. §4 |
+
 ## B. Andere kleinste Dimension (⟨n,3,m⟩ und darüber)
 
 Das Format ⟨n,p,m⟩ hat denselben Rang für jede Vertauschung von n, p und m. „Innere Dimension 3“ heißt also: Die kleinste der drei Dimensionen ist 3, das kleinste neue Format ist ⟨3,3,m⟩.
