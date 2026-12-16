@@ -369,3 +369,15 @@ Dazu ein Lesebedarf L1–L16 vor einer Abnahme. Die wichtigsten Punkte:
 - L2–L9: Familie, Muster, E2–E7 und die Hüllenwerkzeuge hat außerhalb von Claude noch niemand gelesen.
 - L13: Ob die Lille-Obergrenze 51 bei m = 8 über **jedem** Körper gilt, ist ungeprüft. Bis das geklärt ist, gilt „R(⟨4,2,8⟩) = 51“ nur für die Körper, über denen die Zerlegung existiert.
 - L14: Die Restlisten müssen außerhalb von Claude unabhängig nachgerechnet werden.
+
+## Nachtrag 16.12.2026, 13 Uhr: Opus-Gegenlesung m = 6 und m = 7
+
+**Opus** (`opus-gegenlesung-4m-m6-m7.md`, #1358) liest den Antigravity-Rest sowie die Astra-Pakete A und B. Ergebnis: Kein Fehler wirft einen Ausschluss um. In Paket A §3.1 gibt es eine echte Lücke, die Antigravity schon selbst gefunden und richtig geschlossen hat.
+
+Die Ausschlüsse tragen relativ zu zwei neuen Lemmata aus Paket A: der k = 2-Schranke (3) und e ≤ G₀ − 2. Bei zwei Unterschritten ist Opus' Lesung dünner als beim Rest. Die Programme reproduzieren ihre Ausgaben byteweise.
+
+Die Schranke e ≤ 1 benutzen die drei Berichte nicht. Die Vorsortierung benutzt sie, dort streicht sie aber nur Zweige; kein ganz gefallener Zustand hängt an ihr.
+
+**Offen sind nach dieser Lesung** 66 Zustände bei m = 6 und 31 bei m = 7. Davon stammen 11 bzw. 6 aus den Paketen. Der Rest sind die zurückgestellten Gruppen.
+
+Die Neon-Lesung (Vorsortierung Pass 2, SAT2, Astra) steht noch aus.

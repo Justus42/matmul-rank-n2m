@@ -8130,3 +8130,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
 - Verbrauch: keine Läufe; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshunderterster Teil: drei Opus-Gegenlesungen, Neon-Lesung für 18807/3874
+
+- Eingetragen:
+  - #1356: Opus liest `codex-brent-drei-projektionen.md` und findet keine Lücke.
+  - #1357: Opus liest `codex-drei-schnitte-minoren.md`. Urteil: trägt, mit Verschärfung.
+  - #1358: Opus liest den Bericht von Antigravity und die Astra-Pakete zu m = 6 und 7. Urteil: trägt.
+- Neuer Auftrag: `erkundung/steigung-150-31/quadratisch/auftrag-antigravity-gegenlesung-codex-brent-drei-projektionen.md` (Neon hoch).
+- Lesenotizen, Landkarte (Zeile 1.1), `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: drei Claude-Code-Läufe (Opus); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

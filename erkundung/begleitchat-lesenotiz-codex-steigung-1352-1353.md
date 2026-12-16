@@ -16,3 +16,17 @@ Justus hat beide Berichte außerhalb eines Begleitchat-Auftrags eingereicht. Bei
 Die Herleitungen selbst habe ich nicht geprüft.
 
 **Gegenlesung:** Je ein Opus-Auftrag. Für #1353 ist nach Opus noch eine Lesung außerhalb von Claude nötig, denn der Bericht würde eine geprüfte Steigung (B-043) verbessern.
+
+## Nachtrag 16.12.2026, 13 Uhr: Gegenlesungen durch Opus
+
+**#1353 (⟨3,2,m⟩)** wurde gegengelesen in `steigung-150-31/quadratisch/opus-gegenlesung-codex-brent-drei-projektionen.md` (#1356). Opus findet keine Lücke, an der 3874r ≥ 18807m bei 2 ≠ 0 scheitert; es gibt nur die Präzisierungen P1–P5. Opus hat die Schlussrechnung symbolisch neu gerechnet. Das lineare Programm aus L, N, Q_* ≥ 0 hat genau den Optimalwert 18807/3874, das Zertifikat ist für diese Zeilen also optimal.
+
+Die Verbesserung hat zwei Quellen:
+- Die Quadratik wird ohne den Summanden 6v benutzt. Den verschenkt die Lean-Kette von B-043 in `slope_1626_moving`.
+- Die neue Zeile (2) schließt den alten Rand aus.
+
+Charakteristik 2 muss nur an einer Stelle ausgeschlossen werden, nämlich in Q_* ≥ 0. Offen sind zwei Dinge: eine zweite Lesung außerhalb von Claude und eine Lean-Fassung von Lemma (1). Die Lean-Kette von B-043 wäre der natürliche Ansatzpunkt. Eine Neon-Lesung ist vergeben.
+
+**#1352 (⟨4,2,m⟩)** wurde gegengelesen in `opus-gegenlesung-codex-drei-schnitte.md` (#1357). Die §§1–4 tragen, ohne Lücke. Opus hat zwei Schritte verschärft (V1, V2) und kommt damit auf b₂ ≤ 3λ + 57e und 2m ≤ 36λ + 715e. Die Bedingung lautet damit α < 1/18 statt 1/24.
+
+Wichtig für die Einordnung: Die Bedingung λ ≤ αm ist bis auf O(e) gleichwertig zu s ≤ (2 + α)m/3. Ein Gegenbeispiel zu einer Steigung über 6 bräuchte also s ≥ 37m/54 − O(e). In allen bekannten Lagen ist λ klein, in den Familienprofilen gilt 0 ≤ λ ≤ 8. Eine Steigung über 6 folgt daraus aber noch nicht ohne Bedingung.
