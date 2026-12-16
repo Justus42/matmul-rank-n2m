@@ -414,3 +414,129 @@ E4 umfasste in diesem Lauf 669 Zeilen in zwei Dateien. Die Schätzung aus §E3.6
 ### E4.7 Actions
 
 Workflow `Lean build (erkundung n2n)` auf Pull Request #1380, Lauf 49839509470, Job `Build paket-stapleton and report axioms` (153568993091): `success`. Gebaut wurde der Merge-Commit `9ddeffcabc9181a2e428c52cfff46a178eb39e51`, also Commit `b4046f3` auf `main` `055002d`. Das Protokoll zeigt `Build completed successfully (4285 jobs)`, `SORRY-COUNT|0` und `AXIOM-SUMMARY|theorems=647|nonstandard=0`, wie lokal. Die vier anderen Pakete des Workflows bauten im selben Lauf ebenfalls (`success`). Spätere Commits auf dem Zweig ändern nur diesen Bericht.
+
+## Etappe E5
+
+Auftrag: `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e5.md`. Claude Code, Opus 5.5. Außerhalb der Stufen, ungeprüft, kein Status.
+
+### E5.0 Lesestand, Gelesenes, Abgrenzung
+
+- **Lesestand:** `8825dff384279d4f440a76f966a7b32c09841bb8`, der erste Commit auf `main`, der die Auftragsdatei enthält. Auf `main` kam er mit dem Merge `20c30ef` (Pull Request #1382). Mein Zweig geht von `20c30ef` ab. `8825dff` enthält die E4-Dateien noch nicht. Sie kamen mit #1380 auf `main` und liegen in `20c30ef` vor. Sonst ändern die Commits zwischen beiden Ständen an diesem Paket nur `bericht.md` (Abschnitt E4) und die Bauliste (E4-Zeilen).
+- **Gelesen:**
+  - `CLAUDE.md` (in der Sitzung eingeblendet) und die Auftragsdatei.
+  - Dieser Bericht, besonders §E4.3 und §E4.6.
+  - Aus S1 (`erkundung/format-npm/chatgpt-stapleton-plus-eins.md`) die Abschnitte §3 bis §7.
+  - Die eigene Datei `PlusOneExclusion.lean`. Aus `PlusOneBasis.lean`, `PlusOneSlice.lean` und `PlusOneBarrier.lean` die Signaturen.
+  - Aus `erkundung/n2n/lean/paket-n4/` die Dateiköpfe und Signaturen von `N4Quotient.lean`, `N4Pencil.lean`, `N4Defect.lean`, `N4Relation.lean` und `N4Branch.lean` (Abschnitte `Facts`, `Coupling`, `Line`). Ganz gelesen habe ich den Abschnitt `DeltaOne` von `N4Relation.lean` mit `delta_one_false`. Aus `N4Coupling.lean` habe ich den Abschnitt `Return` gelesen, aus `N4Large.lean` `n4_delta_one_false` und aus `N4Defect.lean` die Abschnitte `Star`, `Exists` und `Generic`.
+- **Nicht gelesen:** `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/` und `archiv/`. Aus dem Projektgedächtnis wurde mir nichts eingeblendet. `versuche/` habe ich nicht erneut durchsucht.
+- **Keine Fremdmodelle, keine Subagenten.** Jeder lokale `lake build` lief unter 30 Minuten (der längste rund 80 Sekunden).
+- **Zeit:** Nach der Uhr des Containers lief die Arbeit von 16:33 bis etwa 16:50 UTC. Die Zeitstempel des Actions-Laufs passen dazu (Checkout 16:42 UTC). Die Arbeit blieb damit deutlich unter den zwei Sitzungsstunden des Auftrags.
+- E6 habe ich nicht begonnen.
+
+### E5.1 Neue Dateien
+
+| Datei | Zeilen | Inhalt |
+|---|---:|---|
+| `PlusOneLast.lean` | 555 | U′ = U/D_R mit `fX`, Rangübertrag (`quotient_ranks`), Ergänzung mit maximalem erstem Sternrang, Rückkehrabbildungen als lineare Abbildungen (`retMap`, `Gmap`), (11) auf U′ (`coupling`), die G_{w_j} spannen U′ (`iSup_range_Gmap_eq_top`), (14) (`fourteen`), Ausschluss ⟨4,3,m⟩ (`last_exclusion`, `gen_last_exclusion`), Ausschluss für alle (d,a) (`gen_exclusion`) |
+| `../paket-stapleton-module.txt` | +11 | Bauliste: vier Abhängigkeiten aus `paket-n4` und Etappe E5 |
+
+Die Datei beginnt mit `module`. Unter `lean/` habe ich nichts geändert. Von den Dateien aus E1 bis E4 ist nur die Bauliste ergänzt, keine `.lean`-Datei. Neu in der Bauliste stehen `N4Quotient.lean`, `N4Pencil.lean`, `N4Defect.lean` und `N4Relation.lean` aus `paket-n4`. Sie sind unverändert und stehen in der Bauordnung von `paket-n4-module.txt`. Gebraucht werden sie, weil `PlusOneLast` `N4Relation` importiert.
+
+### E5.2 Was formalisiert ist
+
+Bezeichnungen wie in E4. Hier ist d = 3 und a = 2, also n = 4, p = 3, r = 7m + e und b = 2m. `w` ist eine Ergänzung (x₀ = e₀, w₁, w₂, w₃) mit maximalem Rang von F_{w₁}. Es gilt f_j = f_{w_j} : U′ = U/D_R → Q, ρ = rk f₁, δ = `sCore f` = dim(f₂(N) + f₃(N)) mit N = ker f₁, und k = dim U′.
+
+**Der Weg.** S1 §7 hat vier Teile: die Büschelnormalform, das verstärkte Sternbudget, die Fallunterscheidung q ∈ {2,3,4} und die Fälle q = 4 und q = 3 über (11). Diese vier Teile stehen abstrakt und vollständig schon in `paket-n4`, und zwar in `N4.delta_one_false` (`N4Relation.lean`, dort für ⟨4,2,m⟩ und Moonshot §4). Der Satz ist für drei Abbildungen f : Fin 3 → (U →ₗ Q) und Abbildungen G : Fin 3 → (D →ₗ U) mit der Kopplung f_i G_j = f_j G_i formuliert, über einem unendlichen Körper. Er braucht nur:
+
+- maximalen Rang von f₁ unter allen Kombinationen,
+- gemeinsamen Kern 0,
+- δ = 1,
+- h ≤ l + 3,
+- dim ∑_j G_j(D) ≥ 5.
+
+Er schließt daraus ∑_j G_j(D) ⊆ M mit dim M = 3, also einen Widerspruch. E5 übernimmt den Satz unverändert per Import und liefert die fünf Voraussetzungen für ⟨4,3,m⟩.
+
+| Auftrag / S1 | Lean | Herkunft |
+|---|---|---|
+| verstärktes Sternbudget h ≥ 2ρ + δ + t, q ≤ 2t | in `N4.delta_one_false` über `N4.coupling_bound_star`, `N4.star_bound`, `N4.qRank_le_two_mul_tRank` | `paket-n4`, unverändert per Import |
+| Büschelnormalform: D_f = 0, C_f B_f = 0, C_f A_f B_f = 0 (dritter Schur-Koeffizient) | `N4.mp_Z`, `N4.mp_CB`, `N4.mp_CAB`, `N4.mp_mix` aus `N4.pencil_chain`; in `delta_one_false` über `mp_hZ`, `mp_hCB`, `map_mSpace_le` | `paket-n4`, unverändert per Import |
+| Gerade T, M = T ⊕ N = f₁⁻¹(T) | `N4.comap_le_mSpace_of_sCore_eq_one`, in `delta_one_false` | `paket-n4`, unverändert per Import |
+| Glied vom Rang 2 (Kombination maximalen Rangs modulo I), A_f(T) ⊆ T | `N4.exists_smul_rank_ge`, `N4.map_mSpace_le`, in `delta_one_false` | `paket-n4`, unverändert per Import |
+| q = 4 und q = 3 über (11): alle G_i(D_R) ⊆ M | Schluss von `N4.delta_one_false` (`U_* ⊆ M`) | `paket-n4`, unverändert per Import |
+| U′ = U/D_R, Ränge bleiben | `fX`, `fX_eq_qF`, `quotient_ranks` (für jedes d ≥ 2) | Kopie von `N4Quotient` (`Objects`, `n4_quotient_ranks`), Y → U; die abstrakten `N4.qF`, `N4.range_sumMap_qF`, `N4.range_skewExt_qF`, `N4.sCore_qF`, `N4.kerD_qF` per Import |
+| x₁ maximalrangig, Ergänzung zur Basis | `exists_maxRank_completion`, `rkComb_fXFamily_le` | Kopie von `N4Defect` (`Star`, `Exists`), Schranke m → a·m |
+| Rückkehrabbildungen G_x : D_R → U′, linear in η und x | `psiLin`, `retMap`, `retMap_eq_of_isFamily`, `Gmap`, `Gmap_add`, `Gmap_smul`, `Gmap_single_zero` | Kopie von `N4Coupling` (`Return`), Y → U |
+| (11) auf U′ | `coupling`: f_x G_{x′} = f_{x′} G_x | neu, aus `family_comm_star` (E4) |
+| G_{w₁}, G_{w₂}, G_{w₃} spannen U′ | `iSup_range_Gmap_eq_top` | neu, aus `returns_span` (E4) und dem Argument von `N4.iSup_range_Gmap_completion` |
+| (14): ρ = 3, δ = 1, k = 5, 𝒜B(D_R) = B; dazu e = 2 und h ≤ l + 3 | `fourteen` | neu, siehe unten |
+| Ausschluss (d,a) = (3,2) | `last_exclusion` (unendlicher Körper, SN1, SN2, `QuadPolar`) | neu, `fourteen` + `N4.delta_one_false` |
+| dasselbe am generischen Punkt | `gen_last_exclusion` (alle α_t ≠ 0, jeder Körper K) | Zusammensetzung mit `genSN1`, `genSN2`, `quadPolar_genAlg`; Instanz `Infinite (GField K d a)` wie `N4.infinite_GField` |
+| Ausschluss für alle d ≥ 3, a ≥ 2 | `gen_exclusion` | `gen_last_exclusion` und `gen_general_exclusion` (E4) |
+
+**(14) im Einzelnen** (`fourteen`). Die Zahlen sind ρ = rk f₁, δ, l, h, k = dim U′, s = dim D_R und dim N_{U′} = dim ker f₁.
+
+1. ρ ≥ 3: `lemma14` (E1), über `isGreatest_starRank_iff`.
+2. 3ρ + 2δ + l ≤ 2h: (2) auf U′ (`N4.star_bound_doubled`). Mit `quotient_ranks` sind l und h die Werte von `Lq` und `Hq`.
+3. 2h ≤ l + 6e: (6) (`master_inequality`) mit dim P = 2m + l (`finrank_P`).
+4. 3 + h ≤ l + 3e: (7w) + (8) (`seven_eight`, E4).
+5. dim N_{U′} ≤ 2δ: S1 (1) auf U′ (`N4.finrank_ker_le`, gemeinsamer Kern 0).
+6. k + s = 2m, k = ρ + dim N_{U′}.
+
+Aus 2. und 3. folgt 3ρ + 2δ ≤ 6e ≤ 12. Mit 1. bleibt ρ = 3, δ ≤ 1 oder ρ = 4, δ = 0, also k ≤ ρ + 2δ ≤ 5. Wegen m ≥ 4 gilt s ≥ 3, und (10) (`kernel_bound`) gibt k ≥ 5. Also ist k = 5, δ = 1, ρ = 3 und s + 6 = 2m + 1. Daraus folgt 𝒜B(D_R) = B (`kernel_equality`), und die G_i spannen U′ (`returns_span`). Ebenso folgt e = 2, denn e ≤ 1 gäbe 3ρ ≤ 6. Aus 4. folgt h ≤ l + 3e − 3 ≤ l + 3.
+
+**Abweichungen von S1 §7.**
+
+1. **Keine Fallunterscheidung nach q.** h ≤ l + 3 folgt hier aus (7w) + (8), ohne (7). Damit sind die Voraussetzungen von `N4.delta_one_false` erfüllt, und der Satz schließt alle q zugleich aus. S1 §7.2 braucht (7), um q ≤ 2 auszuschließen. Hier wird q nirgends bestimmt.
+2. **Keine Wahl von Komplementen.** Die Blockschreibweise [A_f B_f; C_f D_f] von S1 steht in `paket-n4` koordinatenfrei (siehe den Kopf von `N4Pencil.lean` und `N4Relation.lean`). Die Schur-Koeffizienten kommen aus der Polynomeigenschaft in λ über endlich viele Eigenwerte (`N4.finite_not_injective_add_smul`). Dafür braucht es einen unendlichen Körper. `last_exclusion` setzt deshalb `[Infinite K]` voraus. Am generischen Punkt ist das erfüllt (`infinite_GField`), sodass `gen_last_exclusion` über jedem Körper K gilt.
+3. **Lineare Rückkehrabbildungen.** E3 liefert E_η nur als Existenzaussage (`IsFamily`). `delta_one_false` braucht G_j als lineare Abbildungen auf D_R. `retMap` definiert sie über die Injektivität von b, wie `N4Coupling`. Der Satz `retMap_eq_of_isFamily` verbindet beide Fassungen.
+4. **(1) auf U′ statt in U.** E4 hat (1) nur für δ = 0 (`kerR_ge_of_sDim_eq_zero`). Hier wird die volle Form k ≤ ρ + (d − 1)δ auf U′ gebraucht. Sie kommt unverändert aus `N4.finrank_ker_le`, angewandt auf die Ergänzungsbasis mit f₁ maximalen Rangs.
+5. **Name `coupling`.** Es gibt auch `N4.coupling`. Da `PlusOneLast` den Namensraum `N4` nicht öffnet und alle Namen unter `YangBounds.PlusOne` liegen, gibt es im Axiom-Check keinen Konflikt.
+
+### E5.3 `#print axioms`
+
+Ausgabe von `gen-axioms`/`axiom-report` (lokal, wie im Workflow): 877 Sätze in 27 Modulen, darunter die vier neu in die Bauliste aufgenommenen Module aus `paket-n4`. 58 Einträge stammen aus `PlusOneLast`, mitgezählt die vom Elaborator erzeugten Hilfssätze. Das Ergebnis ist `AXIOM-SUMMARY|theorems=877|nonstandard=0`: Kein Satz hängt von einem Axiom außer `propext`, `Classical.choice` und `Quot.sound` ab. Die tragenden Sätze nach den `#print axioms`-Zeilen der Datei:
+
+| Modul | Satz | Axiome |
+|---|---|---|
+| PlusOneLast | `quotient_ranks`, `rkComb_fXFamily_le`, `exists_maxRank_completion`, `coupling`, `iSup_range_Gmap_eq_top`, `fourteen`, `last_exclusion`, `gen_last_exclusion`, `gen_exclusion` | propext, Classical.choice, Quot.sound |
+| N4Relation (unverändert) | `delta_one_false` | propext, Classical.choice, Quot.sound |
+
+### E5.4 Bauweg und Actions-Lauf
+
+**Lokal.** Toolchain wie in §E3.4: `leanprover/lean4:v4.36.0` aus dem GitHub-Release, eingebunden mit `elan toolchain link`, Mathlib über `lake exe cache get`. Dann die Schritte des Workflows auf einem sauberen `lean/YangBounds/`:
+
+```
+python3 ../.github/scripts/erkundung_pakete.py stage ../erkundung/format-npm/lean/paket-stapleton-module.txt .. modules.txt
+lake build $(cat modules.txt)                       # Build completed successfully (4297 jobs)
+python3 ../.github/scripts/erkundung_pakete.py sorry-check modules.txt build.txt   # SORRY-COUNT|0
+python3 ../.github/scripts/erkundung_pakete.py gen-axioms modules.txt PaketAxioms.lean
+lake env lean PaketAxioms.lean > axioms.txt
+python3 ../.github/scripts/erkundung_pakete.py axiom-report modules.txt axioms.txt  # AXIOM-SUMMARY|theorems=877|nonstandard=0
+```
+
+Die kopierten Dateien unter `lean/YangBounds/` habe ich danach wieder entfernt. Es gibt kein `sorry`, kein `native_decide` und keine eigenen Axiome. Der Workflow und `erkundung_pakete.py` bleiben unverändert.
+
+**Actions:** siehe §E5.6.
+
+### E5.5 Stand und Schätzung für E6
+
+**Gebaut, ohne `sorry`:** alle Punkte des Auftrags, dazu der Ausschluss (d,a) = (3,2) als eigener Satz (`last_exclusion`, `gen_last_exclusion`). Mit `gen_exclusion` gilt der Ausschluss jetzt für alle Formate. Für jede Zerlegung von ⟨d+1, a+1, m⟩ mit d ≥ 3, a ≥ 2, m ≥ d + 1 und lauter von null verschiedenen linken Formen, über jedem Körper K, ist die Länge nicht (n + p)·m + e mit e ≤ d − 1.
+
+E5 umfasste in diesem Lauf 555 Zeilen in einer Datei. Davon sind etwa 250 Zeilen Kopien aus `paket-n4` mit Y → U. Die Schätzung aus §E4.6 lag bei 700–1 300 Zeilen in 1–2 Läufen. Der Rest ist kleiner geworden, weil die Fallarbeit von S1 §7 abstrakt schon in `N4.delta_one_false` vorlag und h ≤ l + 3 direkt aus `seven_eight` folgt.
+
+**Was bis zum Endsatz fehlt (E6):**
+
+1. **Weglassen der Nullprodukte.** `gen_exclusion` setzt voraus, dass alle α_t ≠ 0 sind. Für den Endsatz müssen Summanden mit α_t = 0 entfernt werden (`removeZeroAlpha` aus `YangN3Teil2`). Danach ist die Länge kleiner, also gilt r′ ≤ r.
+2. **Länge unter (n+p)m.** Die Ausschlusssätze setzen r = (n+p)m + e mit e ∈ ℕ voraus (§E4.2, Abweichung 6). Eine Zerlegung kürzer als (n+p)m muss gesondert abgefangen werden. Eine Möglichkeit ist, mit Summanden α_t ≠ 0, β_t = 0 aufzufüllen. Ob das mit `removeZeroAlpha` und den Voraussetzungen von `genSN1` verträglich ist, habe ich nicht geprüft. `genSN1` braucht nur α_t ≠ 0. Ein Summand mit β_t = 0 stört die Brent-Gleichungen nicht, also ist das wohl der kürzeste Weg. Alternativ reicht eine Folgerung r ≥ (n+p)m aus einer bekannten Schranke.
+3. **Brücke zu `MatMulRank`.** `YangBounds.Basic` hat `le_tensorRank_iff` schon für jede innere Dimension, `n4_rank_ge` (`paket-n4`, `N4Large.lean`) zeigt den Aufruf. Es fehlen der Endsatz `stapleton_plus_one_all` mit (n, p, m) = (d+1, a+1, m), die Übersetzung zwischen `YangBounds.tensorRank` und `MatMulRank.tensorRank` (wie in den Endsätzen des Hauptbaums) und die Lösungsdatei gegen `PlusOneStatements.lean`.
+4. **Comparator-Konfiguration** für die Lösungsdatei.
+
+| Etappe | Inhalt | Schätzung |
+|---|---|---|
+| E6 | `removeZeroAlpha` und Auffüllen bis (n+p)m, Brücke zu `MatMulRank` (Muster: Endsätze des Hauptbaums und `paket-n4`, `n4_rank_ge`), Endsatz, Lösungsdatei, Comparator-Konfiguration | 200–400 Zeilen, ein Lauf |
+
+Die Unsicherheit liegt jetzt vor allem in Punkt 2. Die Brücke zu `MatMulRank` habe ich nur in den Signaturen von `YangBounds.Basic` angesehen, nicht im Einzelnen.
+
+### E5.6 Actions
+
+Workflow `Lean build (erkundung n2n)` auf Pull Request #1384, Lauf 49849472239, Job `Build paket-stapleton and report axioms` (153604455168): `success`. Gebaut wurde der Merge-Commit `fe4be60e7e621ab1c35e060ec4cdd15326586fbb`, also Commit `065b148` auf `main` `75dfb49`. `main` war inzwischen von `20c30ef` auf `75dfb49` (#1383) vorgerückt; die Commits dazwischen berühren weder `erkundung/format-npm/lean/` noch `.github/`. Das Protokoll zeigt `Build completed successfully (4297 jobs)`, `SORRY-COUNT|0` und `AXIOM-SUMMARY|theorems=877|nonstandard=0`, wie lokal. Die vier anderen Pakete des Workflows bauten im selben Lauf ebenfalls (`success`). Spätere Commits auf dem Zweig ändern nur diesen Bericht.
