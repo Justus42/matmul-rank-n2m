@@ -101,3 +101,7 @@ format-npm/lean/paket-stapleton/ThreeThreeLemmaA.lean
 # Etappe 2B (⟨3,3,m⟩ ≥ 6m + 2): Lemma B abstrakt (Spezialisierung über Minoren, sl aus vier Punkten
 # einer Karte, Spurfaktorisierung und direkte Summe der Y_t, Ungleichung (B)); braucht nur Basic.lean
 format-npm/lean/paket-stapleton/ThreeThreeLemmaB.lean
+# Etappe 3 (⟨3,3,m⟩ ≥ 6m + 2, Zusammensetzen): Lemma A am generischen Punkt (W_Fᵀ ∘ e = ext ∘ W_Kᵀ
+# mit e = Sgᵀ·(·)_F, q, x₀, 𝒜L = L aus der Bilanz, S₀ ⊗ F ⊆ S aus (N)); π mit Kern S₀;
+# Arithmetik von Fable §6.2
+format-npm/lean/paket-stapleton/ThreeThreeLinkA.lean
