@@ -125,7 +125,7 @@ Die kopierten Dateien unter `lean/YangBounds/` habe ich danach wieder entfernt. 
 
 Das Skript `erkundung_pakete.py` bleibt unverändert.
 
-**Actions:** Den Lauf auf dem Pull Request nenne ich im Pull Request selbst. Ein lokaler Bau ersetzt den Lauf in Actions nicht.
+**Actions:** Workflow `Lean build (erkundung n2n)` auf Pull Request #1373, Lauf 49811447927, Job `Build paket-stapleton and report axioms` (153469283849): alle Schritte `success`. Gebaut wurde der Merge-Commit `ab6cb9785489bfb33dbc49f99f05976f5c63e851` (Commit `b73300e` auf `main` `a247424`). Das Protokoll zeigt `SORRY-COUNT|0` und `AXIOM-SUMMARY|theorems=442|nonstandard=0`, wie lokal. Spätere Commits auf dem Zweig ändern nur diesen Bericht.
 
 ## 5. `#print axioms`
 
@@ -143,7 +143,7 @@ Ausgabe von `gen-axioms`/`axiom-report` (lokal, wie im Workflow): 442 Sätze in 
 
 **E1 ist vollständig** im Umfang des Auftrags: mehrzeilige Normalform (Existenz über `exists_normalized`), SN1/SN2, die Objekte, Lemma 8 und Lemma 14 mit p Zeilen, die Basisinvarianz. Eine Lücke gegenüber der Etappenliste im Plan §4.2 bleibt: Der generische Punkt mit a Ableitungen (S1 (9)) steht dort unter E1, nicht aber im Auftrag. Er fehlt. Gebraucht wird er erst für die Rückkehrabbildungen in E3. Ich ordne ihn daher E3 zu.
 
-**E2 baut lokal ohne `sorry`.** Das sind (3), (4) und (5), dazu B_* ≥ 0 und die Hauptungleichung (6). Ob das Tor im Sinne des Auftrags erreicht ist, hängt noch am Lauf in Actions: Lokal ist es erreicht, in Actions steht der Lauf aus, und ich nenne ihn im Pull Request. Den Status setzt nach CLAUDE.md nicht dieser Bericht.
+**E2 baut, lokal und in Actions, ohne `sorry`.** Das sind (3), (4) und (5), dazu B_* ≥ 0 und die Hauptungleichung (6). Damit ist das Tor im Sinne des Auftrags erreicht: E2 baut (Lauf 49811447927, §4). Das ist eine Aussage über den Bau. Den Status setzt nach CLAUDE.md nicht dieser Bericht.
 
 **Aufwand E3 bis E6 nach meiner Erfahrung in dieser Sitzung.** E1 und E2 zusammen waren rund 1 700 Zeilen in gut einer Sitzungsstunde. Davon waren etwa 900 Zeilen Kopien mit `Fin 2` → `Fin (a+1)`; sie liefen fast ohne Nacharbeit. Die etwa 700 neuen Zeilen für (3)–(5) kosteten einige Bauschleifen, keine grundsätzliche Hürde. Die Dualinklusion (5), im Plan die heikelste Stelle, ging ohne Division und ohne Trägerargument und war damit kürzer als erwartet.
 
