@@ -387,12 +387,13 @@ Auftrag: `erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`. Außerhalb der
 
 ### E4.1 Neue Dateien
 
-Beide neu unter `erkundung/format-npm/lean/paket-stapleton/`. Beide beginnen mit `module`. Kein `sorry`, kein `native_decide`, keine eigenen Axiome, keine fremden Bibliotheken. Fertige Dateien sind nicht geändert, und unter `lean/` und am Workflow ist nichts geändert. Die Bauliste `paket-stapleton-module.txt` ist am Ende um zwei Blöcke ergänzt: `ThreeThreeEquality` und `ThreeThreeSmall`.
+Alle drei neu unter `erkundung/format-npm/lean/paket-stapleton/`. Alle beginnen mit `module`. Kein `sorry`, kein `native_decide`, keine eigenen Axiome, keine fremden Bibliotheken. Fertige Dateien sind nicht geändert, und unter `lean/` und am Workflow ist nichts geändert. Die Bauliste `paket-stapleton-module.txt` ist am Ende um drei Blöcke ergänzt: `ThreeThreeEquality`, `ThreeThreeSmall` und `ThreeThreeRowsOne`.
 
 | Datei | Zeilen | Inhalt | sha256 |
 |---|---:|---|---|
 | `ThreeThreeEquality.lean` | 402 | Astra §2: Schritt bis Grad k + 2, dim C_k ≤ 1, Hälfte g ≤ 2 für m ≥ 5 | `672aa675bb3d8cf5d3a7cc39fe1d22f2d5ced1fed8d0662b0da7fa0126d15201` |
 | `ThreeThreeSmall.lean` | 254 | Lemma A für m ≥ 5, Übergang p/p₀ → (1, z₁, z₂), Astra §3 als Aussage, Profilrechnung, Schranke unter §3 | `22fdf374b88eb7313ad1b4f59c96a74e4a5c723de30d82c14c902fba6900d040` |
+| `ThreeThreeRowsOne.lean` | 440 | Astra §3.3 (konstante Faktoren) und Lemma B, Schritte 3–4, für beliebiges Q₀; Astra §3 aus der Dichotomie `RowsDichotomy` | `382afc90e9632190e6c80839ff2980cef76a41cd7ddebc13035cc6739bc61bab` |
 
 Nicht geliefert sind eine Aussagen-Datei, eine Lösungsdatei und eine Comparator-Konfiguration für den Endsatz (Ziel 4, siehe E4.5).
 
@@ -422,13 +423,26 @@ Schreibweise wie in §3 und E3.2. Es ist F = `GField K 2 2`, C_k = `chain33 (gen
 - `gen_no_short_decomp` braucht m ≥ 7 nur in `arith_g34`. Für m ∈ {5, 6} lässt (B) mit t₀ = 4 − g die Fälle mit g = 3 übrig, so wie in Astras Tabelle.
 - `arith_five`: Mit der Folgerung von §3, „t₀ ≤ 1 ⇒ 3m ≤ s₀ + m + 2“, haben die Relationen für m ≥ 5 keine Lösung (`omega`). Für m ≥ 5 schließt §3 allein schon jedes g ∈ {3, 4} bis auf m = 5, h = 5, g = 4 aus: aus s₀ = m + h − 2 folgt h ≥ m, und 2h ≤ m + 5 lässt nur m = 5 zu. Diesen letzten Fall schließt (B) aus, 15 > 8 + 0 + 1. Die Barriere (Z) wird nicht benutzt, wie in Astra §1 vermerkt.
 
-**Ziel 3: Astra §3 ist nicht bewiesen.** Es steht nur als ausdrückliche Aussage `RowBoundOne K` in `ThreeThreeSmall`, in der Form von `lemmaB_mvPolynomial`. Die Aussage lautet: Für jede Zerlegung von ⟨3,3,m⟩ über K und jedes lineare π auf (X_K ⊗ Y_K)* gilt 3m ≤ dim ker π + m + 2, wenn die Zeilen an (1, z₁, z₂) über K(z₁, z₂) höchstens Rang 1 haben. Angebunden ist sie so:
+**Ziel 3: Astra §3 ist nur zum Teil bewiesen.** Es steht als ausdrückliche Aussage `RowBoundOne K` in `ThreeThreeSmall`, in der Form von `lemmaB_mvPolynomial`. Die Aussage lautet: Für jede Zerlegung von ⟨3,3,m⟩ über K und jedes lineare π auf (X_K ⊗ Y_K)* gilt 3m ≤ dim ker π + m + 2, wenn die Zeilen an (1, z₁, z₂) über K(z₁, z₂) höchstens Rang 1 haben. Angebunden ist sie so:
 - `psiL`, `retL`, `psiL_injective`: z_j ↦ x₀ⱼ/x₀₀ von K[z₁, z₂] nach K[x][x₀₀⁻¹] ist injektiv. Die Retraktion schickt x₀₀ ↦ 1, x₀ⱼ ↦ z_j und die übrigen Variablen auf 0.
 - `genMat_map_alg`: Die Zeilen sind mit K-Algebrenhomomorphismen verträglich.
 - `rank_Pgen_le`: Die Rangschranke `hgen` an der Karte p/p₀ aus `ThreeThreeLinkC` gibt dieselbe Schranke an (1, z₁, z₂) über K(z₁, z₂). Der Beweis geht über `rank_map_le_of_injective`.
 - `gen_no_short_decomp_five_of`, `bound_algorithm_33_five_of`, `three_three_rank_ge_five_of`: 6m + 2 ≤ `YangBounds.tensorRank K 3 3 m` für m ≥ 5, **unter der Voraussetzung `RowBoundOne K`**.
 
-Zur Form der Aussage: Astra §3 setzt t₀ = 1 voraus. `RowBoundOne` verlangt nur Rang ≤ 1 und schließt damit auch Rang 0 ein. Bei Rang 0 verschwinden alle Gᵢ, also ist Q₀ = 0, und Lemma B, Schritte 3–4, gibt dim Q ≤ ⌊m/3⌋ ≤ m + 2. Diese Ergänzung ist nicht formalisiert und gehört zum Beweis von `RowBoundOne`. Die projizierte Brent-Gleichung (1) gilt für jedes π, deshalb steht π in der Aussage frei.
+Zur Form der Aussage: Astra §3 setzt t₀ = 1 voraus. `RowBoundOne` verlangt nur Rang ≤ 1 und schließt damit auch Rang 0 ein. Bei Rang 0 verschwinden alle Gᵢ, also ist Q₀ = 0, und Lemma B, Schritte 3–4, gibt dim Q ≤ ⌊m/3⌋ ≤ m + 2. In `ThreeThreeRowsOne` fällt dieser Fall unter die konstanten Faktoren (alle c_t = 0). Die projizierte Brent-Gleichung (1) gilt für jedes π, deshalb steht π in der Aussage frei.
+
+**Ziel 3, zweiter Teil (`ThreeThreeRowsOne`).** Hier ist `RowBoundOne` auf eine engere Aussage `RowsDichotomy K` zurückgeführt, und der Fall konstanter Faktoren ist ganz bewiesen. Schreibweise wie in `ThreeThreeLemmaB`: D_t = π ∘ Φ_t auf V* ⊗ V = K^{3×3}, Q das Ziel von π.
+- `finrank_range_le_of_factor`: Faktorisiert jedes D_t modulo eines beliebigen Teilraums Q₀ über die Spur, so gilt dim im π ≤ dim Q₀ + ⌊m/3⌋. Das ist Lemma B, Schritte 3–4, für beliebiges Q₀ (Astra §3.2, letzter Absatz). Der Beweis folgt der zweiten Hälfte von `ThreeThreeLemmaB.finrank_range_le`.
+- `Q0sl`, `mkQ_phi_Q0sl`: Q₀ = Σ_t D_t(sl), und modulo Q₀ faktorisiert jedes D_t über die Spur.
+- `exists_normal_form`: Aus D_t = c_t D_{r'} + tr(·) z_t folgt, dass die z_t das Bild von π aufspannen. Der Beweis benutzt die projizierte Brent-Gleichung (1) zweimal: an einem spurfreien ω mit D_{r'}(ω) ≠ 0 gibt sie Σ_t C_t c_t = 0, an ω₀ dann π(φ) = Σ_t φ(C_t) z_t.
+  - **Abweichung von Astra:** Verschwindet D_{r'} auf sl, so gibt es kein solches ω. Dann ersetzt der Beweis c durch 0 und z_t durch c_t D_{r'}(ω₀) + z_t. Astra behandelt diesen Fall nicht eigens.
+- `Mlam`, `phi_single`, `det_Mlam_eq_zero`: Für λ : Q → R mit λ(π(e₀ ⊗ e_y)) = 0 für alle y faktorisiert die 3×3-Matrix M_t(λ)_{ab} = λ(π(Φ_t(e_a ⊗ e_b))) durch eine 3×2-Matrix. Also ist det M_t(λ) = 0.
+- `finrank_range_le_of_const`: Unter D_t = c_t D_{r'} + tr(·) z_t für alle t gilt dim im π ≤ m + 2. Das ist Astra §3.3.
+  - **Abweichung von Astra:** Das generische H ist der Punkt Σ_j X_j h_j über dem Bruchkörper von K[X₁, …, X_d]. Dabei ist (h_j) eine Basis von E = {H ∈ Q* : H(π(e₀ ⊗ e_y)) = 0 für alle y}. Die Werte −z_t(H)/c_t mit c_t ≠ 0 sind Nullstellen des charakteristischen Polynoms von M_{r'}(H). Dieses Polynom hat Grad 3 und die Nullstelle 0. Also nehmen die z_t(H) mit c_t ≠ 0 höchstens zwei Werte ungleich 0 an. Daraus folgt dim (span der z_t) ≤ dim W + 2 ≤ m + 2, mit W = span π(e₀ ⊗ e_y).
+- `finrank_range_le_of_dichotomy`: Aus „konstante Faktoren oder dim Q₀ ≤ 3“ folgt dim im π ≤ m + 2. Im zweiten Fall ist 3 + ⌊m/3⌋ ≤ m + 2.
+- `RowsDichotomy K` (Definition, ein `Prop`): Haben die Zeilen an (1, z₁, z₂) über K(z₁, z₂) höchstens Rang 1, so sind die Faktoren konstant oder es gilt dim Q₀ ≤ 3. Das ist der Inhalt von Astra §3.1–3.2, ohne die Schlussrechnung. **Nicht bewiesen.**
+- `rowBoundOne_of_dichotomy`: `RowsDichotomy K` ⇒ `RowBoundOne K`.
+- `three_three_rank_ge_five_of_dichotomy`: 6m + 2 ≤ `YangBounds.tensorRank K 3 3 m` für m ≥ 5, **unter der Voraussetzung `RowsDichotomy K`**.
 
 ### E4.3 `#print axioms`
 
@@ -437,7 +451,7 @@ Ein Endsatz `three_three_plus_one_ge_five` ohne Voraussetzung existiert nicht (E
 - `SORRY-COUNT|0`;
 - `AXIOM-SUMMARY|theorems=2078|nonstandard=0`.
 
-Neue Einträge: `ThreeThreeEquality` 33 und `ThreeThreeSmall` 28, Sätze und von Lean erzeugte Hilfssätze. Alle hängen höchstens von `propext`, `Classical.choice` und `Quot.sound` ab. Die tragenden Sätze:
+Neue Einträge: `ThreeThreeEquality` 33 und `ThreeThreeSmall` 28, Sätze und von Lean erzeugte Hilfssätze. Das waren die Zahlen vor `ThreeThreeRowsOne`. Der zweite lokale Lauf mit `ThreeThreeRowsOne` gab „Build completed successfully (4749 jobs)“, `SORRY-COUNT|0` und `AXIOM-SUMMARY|theorems=2107|nonstandard=0`. Dabei hatte `ThreeThreeRowsOne` 29 Einträge. Alle hängen höchstens von `propext`, `Classical.choice` und `Quot.sound` ab. Die tragenden Sätze:
 
 | Satz | Axiome |
 |---|---|
@@ -454,8 +468,17 @@ Neue Einträge: `ThreeThreeEquality` 33 und `ThreeThreeSmall` 28, Sätze und von
 | `YangBounds.ThreeThree.gen_no_short_decomp_five_of` | `propext`, `Classical.choice`, `Quot.sound` |
 | `YangBounds.ThreeThree.bound_algorithm_33_five_of` | `propext`, `Classical.choice`, `Quot.sound` |
 | `YangBounds.ThreeThree.three_three_rank_ge_five_of` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.finrank_range_le_of_factor` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.exists_normal_form` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.phi_single` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.det_Mlam_eq_zero` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.finrank_range_le_of_const` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.mkQ_phi_Q0sl` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.finrank_range_le_of_dichotomy` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.rowBoundOne_of_dichotomy` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.three_three_rank_ge_five_of_dichotomy` | `propext`, `Classical.choice`, `Quot.sound` |
 
-`RowBoundOne` ist eine Definition (ein `Prop`), kein Axiom. Die drei Sätze mit `_of` nehmen sie als Voraussetzung. Den Toolchain-Stand und den Bauweg des lokalen Laufs beschreibt E3.3. Die Toolchain kam diesmal als Archiv von den GitHub-Releases, weil `release.lean-lang.org` im Netz der Sitzung gesperrt ist.
+`RowBoundOne` und `RowsDichotomy` sind Definitionen (jeweils ein `Prop`), keine Axiome. Die Sätze mit `_of` nehmen sie als Voraussetzung. Den Toolchain-Stand und den Bauweg des lokalen Laufs beschreibt E3.3. Die Toolchain kam diesmal als Archiv von den GitHub-Releases, weil `release.lean-lang.org` im Netz der Sitzung gesperrt ist.
 
 ### E4.4 Actions-Lauf
 
@@ -464,28 +487,42 @@ Workflow „Lean build (erkundung n2n)“ auf Pull Request #1419:
   - „Build completed successfully (4747 jobs).“
   - `SORRY-COUNT|0`
   - `AXIOM-SUMMARY|theorems=2078|nonstandard=0`
+- Lauf `49904665136` auf `37c2309`: success. Das ist der Commit mit `ThreeThreeRowsOne` und dem dritten Block der Bauliste. Alle fünf Jobs waren erfolgreich. Im Job „Build paket-stapleton and report axioms“:
+  - „Build completed successfully (4749 jobs).“
+  - `SORRY-COUNT|0`
+  - `AXIOM-MODULE|YangBounds.ThreeThreeRowsOne|29`
+  - `AXIOM-SUMMARY|theorems=2107|nonstandard=0`
 
 ### E4.5 Stand
 
 Geliefert in der Reihenfolge des Auftrags, alles lokal ohne `sorry` gebaut und ungeprüft:
 - **Ziel 2 (Astra §2):** vollständig, `finrank_chain_le_one` und `gen_half_g_le_two_five`.
-- **Ziel 3 (Astra §3):** nicht bewiesen. Er steht als Aussage `RowBoundOne` mit Anbindung an `piQ`, an die Karte aus `ThreeThreeLinkC` und an Lemma B. Was fehlt, ist der Beweis von `RowBoundOne`. Er umfasst:
-  - §3.1: den gemeinsamen Polynomvektor G über K[p₁, p₂, p₃], ggT-Kürzung im faktoriellen Ring und die Identifikation von Q₀ mit den Koeffizienten;
-  - §3.2: Grad 0 ist unmöglich, bei Grad 1 gilt dim Q₀ ≤ 3, dazu dim Q/Q₀ ≤ ⌊m/3⌋ aus Lemma B, Schritte 3–4;
-  - §3.3: Grad 2, die Darstellung (2), dass die zᵢ ganz Q erzeugen, das generische H über einem Funktionenkörper und der Vergleich der Nullstellen von det(T·I₃ − M_r(H)).
+- **Ziel 3 (Astra §3):** zum Teil. Bewiesen sind §3.3 (`finrank_range_le_of_const`), die Schlussrechnung von §3.2 (`finrank_range_le_of_factor` mit Q₀ = Σ_t D_t(sl)) und die Anbindung an `piQ`, an die Karte aus `ThreeThreeLinkC` und an Lemma B. Offen ist die Dichotomie `RowsDichotomy` aus §3.1–3.2:
+  - der gemeinsame Polynomvektor G über K[z₁, z₂] mit Gᵢ = fᵢ G, die ggT-Kürzung im faktoriellen Ring und die Identifikation von Q₀ mit den Koeffizienten von G;
+  - Grad 0 ist unmöglich;
+  - bei Grad 1 gilt dim Q₀ ≤ 3 (schiefe Matrix);
+  - bei Grad 2 sind die fᵢ konstant, und daraus folgt die Form D_t = c_t D_{r'} + tr(·) z_t, die `finrank_range_le_of_const` verlangt.
 
-  Die Projektion `piQ`, die Brent-Gleichung `ThreeThreeLemmaB.brent` und `Q0`/`finrank_range_le` sind dafür schon vorhanden. Der Umfang ist nach meiner Schätzung deutlich größer als eine Sitzung.
-- **Ziel 1 (Profilrechnung):** vollständig unter `RowBoundOne`, mit der Prüfung der Voraussetzungen an m (E4.2).
-- **Ziel 4 (Endsatz):** nur bedingt, als `three_three_rank_ge_five_of` mit Voraussetzung `RowBoundOne K`. Den Satz `three_three_plus_one_ge_five` ohne Voraussetzung, die Aussagen-Datei, die Lösungsdatei und die Comparator-Konfiguration habe ich nicht angelegt. Eine Lösungsdatei ließe sich ohne Beweis von §3 nicht ohne `sorry` bauen. Ist `RowBoundOne K` für jeden Körper bewiesen, folgt der Endsatz für m ≥ 7 aus `three_three_rank_ge` und für m ≥ 5 aus `three_three_rank_ge_five_of`.
+  Nach meiner Schätzung braucht das mehr als eine weitere Sitzung. Am meisten Arbeit machen der ggT in K[z₁, z₂] und die Gradbuchführung.
+- **Ziel 1 (Profilrechnung):** vollständig unter `RowBoundOne` und damit unter `RowsDichotomy`, mit der Prüfung der Voraussetzungen an m (E4.2).
+- **Ziel 4 (Endsatz):** nur bedingt, als `three_three_rank_ge_five_of_dichotomy` mit Voraussetzung `RowsDichotomy K`. Den Satz `three_three_plus_one_ge_five` ohne Voraussetzung, die Aussagen-Datei, die Lösungsdatei und die Comparator-Konfiguration habe ich nicht angelegt. Eine Lösungsdatei ließe sich ohne Beweis der Dichotomie nicht ohne `sorry` bauen.
+- **Ende der Sitzung:** gegen 21:15 UTC nach der Uhr des Containers. Das liegt im Rahmen von zwei Sitzungsstunden.
 
 Was der Prüfer ansehen sollte:
 - Ob `gen_step_top` Fables (AS) für j = k + 2 trifft. Neu ist die Euler-Summe statt der Einzelvektoren ε′_c.
 - Ob `RowBoundOne` Astra §3 trifft: Rang ≤ 1 an (1, z₁, z₂) über K(z₁, z₂), π beliebig, Schluss 3m ≤ dim ker π + m + 2.
+- Ob `RowsDichotomy` genau das ist, was §3.1–3.2 liefert. Zu prüfen ist vor allem, ob der Fall Gᵢ = 0 für alle i und der Fall D_{r'}|sl = 0 unter „konstante Faktoren“ fallen.
 - Ob `rank_Pgen_le` die Karte aus Etappe 3 korrekt auf die Karte (1, z₁, z₂) überträgt.
+- Ob das generische H in `finrank_range_le_of_const` Astras „generisches H ∈ E“ ersetzt.
 
 ### E4.6 Hinweise für die Portierung
 
-- **Abhängigkeitshülle.** `ThreeThreeEquality` importiert `ThreeThreeClosure` und zwei Mathlib-Module (`Mathlib.RingTheory.MvPolynomial.EulerIdentity`, `Mathlib.Algebra.MvPolynomial.NoZeroDivisors`). `ThreeThreeSmall` importiert `ThreeThreeEquality` und `ThreeThreeEnd`. Die Hülle ist damit die aus E3.6 plus diese zwei Dateien.
-- **Namen.** Alle neuen Sätze liegen im Namensraum `YangBounds.ThreeThree`. Die Namen `psiL`, `retL` und `zEval` sind neu. `retL` heißt nicht `rhoL`, weil `rhoL` in `ThreeThreeLinkC` schon vergeben ist.
-- **Fortsetzung.** Ein weiterer Lauf kann in `ThreeThreeSmall.lean` oder in einer neuen Datei `RowBoundOne` beweisen. Dann reichen für den Endsatz wenige Zeilen: Fallunterscheidung m ≥ 7 / m ∈ {5, 6} oder gleich `three_three_rank_ge_five_of`. Dazu kommen eine Aussagen-Datei, eine Lösungsdatei und eine Comparator-Konfiguration nach dem Muster von Etappe 3.
-- **Warnungen.** Beide neuen Dateien bauen ohne Warnung.
+- **Abhängigkeitshülle.** Neue Importe aus Mathlib:
+  - `ThreeThreeEquality`: `Mathlib.RingTheory.MvPolynomial.EulerIdentity` und `Mathlib.Algebra.MvPolynomial.NoZeroDivisors`, dazu `ThreeThreeClosure`;
+  - `ThreeThreeSmall`: keine, nur `ThreeThreeEquality` und `ThreeThreeEnd`;
+  - `ThreeThreeRowsOne`: `Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff` und `Mathlib.LinearAlgebra.Dual.Lemmas`, dazu `ThreeThreeSmall`.
+
+  Die Hülle ist damit die aus E3.6 plus diese drei Dateien.
+- **Namen.** Alle neuen Sätze liegen im Namensraum `YangBounds.ThreeThree`. Die Namen `psiL`, `retL`, `zEval`, `Mlam` und `Q0sl` sind neu. `retL` heißt nicht `rhoL`, weil `rhoL` in `ThreeThreeLinkC` schon vergeben ist.
+- **Fortsetzung.** Ein weiterer Lauf kann `RowsDichotomy` in einer neuen Datei beweisen. Dann folgt der Endsatz mit `three_three_rank_ge_five_of_dichotomy` in einer Zeile. Dazu kommen eine Aussagen-Datei, eine Lösungsdatei und eine Comparator-Konfiguration nach dem Muster von Etappe 3.
+- **Warnungen.** Alle drei neuen Dateien bauen ohne Warnung.
