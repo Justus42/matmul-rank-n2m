@@ -8222,3 +8222,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: keine Läufe; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertzehnter Teil: ⟨5,2,5⟩-Reste, Methodenradar, Literaturwache ⟨4,4,5⟩, Lean E3
+
+- **Eingang:**
+  - #1376 (Opus): Lean Stapleton + 1, Etappe E3, baut in Actions ohne `sorry`.
+  - #1377 (Antigravity, Neon): Die Zustände 71, 75 und 82/κ2 bei ⟨5,2,5⟩, Länge 38, sind ausgeschlossen, nur Prosa.
+  - ChatGPT-Literaturwache ⟨4,4,5⟩, abgelegt als `erkundung/format-npm/chatgpt-literaturwache-445.md`.
+  - Fables Methodenradar, abgelegt als `erkundung/radar/fable-schur-stabilitaet.md`.
+- **Lesenotizen:** neu `erkundung/radar/begleitchat-lesenotiz-schur-stabilitaet.md`; Nachträge in `erkundung/n2n/begleitchat-lesenotiz-525.md` und `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`.
+- **Neue Aufträge:** `erkundung/n2n/auftrag-opus-gegenlesung-525-rest.md`, `erkundung/n2n/auftrag-opus-gegenlesung-fable-schur.md`, `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e4.md`.
+- **Nachgeführt:** Werkzeugregister (Nachtrag), `erkundung/stand.yml`, Landkarte, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

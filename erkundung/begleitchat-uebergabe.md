@@ -167,4 +167,11 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 - **16.12., 14:15:** #1369 (Neon: Rechtecklemma trägt, ⟨5,2,5⟩ offen 71, 75, 82/κ2; Abkürzung Stapleton + 1 trägt), #1370 (Opus: KD/K-DG tragen, ⟨4,4,5⟩ ≥ 44). Vorschläge: Literaturwache ⟨4,4,5⟩, Angriff auf die drei ⟨5,2,5⟩-Reste, Entscheidung Lean-Bündel Yang/Stapleton + 1 (Justus). Nächster LOG-Teil: der 607 (vergeben).
 - **16.12., 14:25:** Justus: Literaturwache ⟨4,4,5⟩ an ChatGPT, drei ⟨5,2,5⟩-Reste an Neon, Lean-Bündel ja → Opus Lean Stapleton + 1 E1–E2 bis zum Tor (Paket `erkundung/format-npm/lean/paket-stapleton/`). Stapleton + 2 bleibt eigene spätere Geschichte. Nächster LOG-Teil: der 608 (vergeben).
 - **16.12., 15:00:** #1373: Lean Stapleton + 1 E1/E2 bauen in Actions ohne sorry (442 Sätze, nur Standardaxiome), Tor erreicht; E3 vergeben. ChatGPT im Nutzungslimit (Literaturwache ⟨4,4,5⟩ später), Antigravity arbeitet an ⟨5,2,5⟩. Methodenfrage mit Justus besprochen (Kodierungstheorie/additive Kombinatorik als Transferquelle). Nächster LOG-Teil: der 609 (vergeben).
-- **16.12., 15:10:** Methodenradar an Fable (Claude-App): Schur-Produkte und lineare Stabilitätssätze (Vosper, 3k − 4, Quadrate von Codes) gegen die vier Engpässe; Abgrenzung zum früheren negativen Fable-Urteil im Pappus-Strang. Nächster LOG-Teil: der 610.
+- **16.12., 15:10:** Methodenradar an Fable (Claude-App): Schur-Produkte und lineare Stabilitätssätze (Vosper, 3k − 4, Quadrate von Codes) gegen die vier Engpässe; Abgrenzung zum früheren negativen Fable-Urteil im Pappus-Strang. Nächster LOG-Teil: der 610 (vergeben).
+- **16.12., 16:45:** Eingang:
+  - #1376: Lean E3 baut, 574 Sätze.
+  - #1377: Neon schließt bei ⟨5,2,5⟩ die Zustände 71, 75 und 82/κ2, nur Prosa.
+  - ChatGPT-Literaturwache ⟨4,4,5⟩: neu mit Vorbehalt, Stapleton beansprucht 42, Überlappung mit Bläser 1999 auch bei p < n.
+  - Fables Methodenradar: MAC-K und VOS-W gegen drei Kurzketten bei m = 6, 7, sonst Fehlanzeigen.
+
+  Vergeben an Opus: Gegenlesung ⟨5,2,5⟩, Gegenlesung Fable-Lemmata, Lean E4. Nächster LOG-Teil: der 611.
