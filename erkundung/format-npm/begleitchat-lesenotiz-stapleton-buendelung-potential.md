@@ -74,7 +74,7 @@ E5 ist vergeben (`auftrag-opus-lean-stapleton-plus-eins-e5.md`).
 ## Nachtrag 16.12.2026, 17:50: Nazarov ist schon gelesen; Drittlesung, Stufe-17-Entwurf
 
 - **Nazarov 2023.** Die Literaturwache zu ⟨4,4,5⟩ und Geminis Priorisierung führen Nazarov als offen. Er ist aber seit dem 15.12. aus dem PDF gelesen (`erkundung/literatur/begleitchat-lesung-nazarov-2023.md`). Seine Schranke hat die Form (n+s−1)(1 + 1/(f−1))·m, gilt nur über endlichen Körpern und hat kein Zusatzglied. Für ⟨4,4,5⟩ über 𝔽₂, nachgerechnet vom Begleitchat:
-  - (n,s,m) = (4,4,5): f = 225/13, Steigung 7·225/212, also R ≥ ⌈37,15⟩ = 38;
+  - (n,s,m) = (4,4,5): f = 225/13, Steigung 7·225/212, also R ≥ ⌈37,15⌉ = 38;
   - (n,s,m) = (4,5,4): f = 465/14, also R ≥ ⌈32,99⌉ = 33.
 
   Das liegt unter Bläsers 41. Auf die Neuheit von 44 hat Nazarov also keinen Einfluss, ebenso wenig auf Stapleton + 1 und + 2.
