@@ -8035,3 +8035,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
 - Verbrauch: keine Läufe; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertzweiundneunzigster Teil: Gegenlesungen über Kreuz, Astra schließt die Reste nach eigener Herleitung
+
+- Eingetragen:
+  - `erkundung/n2n/antigravity-gegenlesung-opus-rest-4m.md` (#1332): trägt mit Reparatur.
+  - `erkundung/n2n/opus-gegenlesung-antigravity-rest-4m.md` (#1333): trägt.
+  - `erkundung/n2n/codex-astra-rest-4m.md` (#1334, nur Prosa, nicht gegengelesen): Astra schließt nach eigener Herleitung alle sieben offenen Zustände.
+- Neue Aufträge: `erkundung/n2n/auftrag-opus-gegenlesung-astra-rest-4m.md` und `erkundung/n2n/auftrag-antigravity-gegenlesung-astra-rest-4m.md`. Beide lesen unabhängig voneinander.
+- Lesenotiz, Landkarte, `erkundung/stand.yml` (mit `raenge`) und Übergabe nachgeführt.
+- Verbrauch: ein Codex-Lauf (Astra), ein Claude-Code-Lauf (Opus), ein Antigravity-Lauf; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

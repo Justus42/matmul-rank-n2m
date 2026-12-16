@@ -243,3 +243,32 @@ Bei m = 9, (7,11,16,0,2), q = 6:
 - m = 8: (7,10,16,0,1) und fünf Zustände mit ρ = 6 offen.
 
 Weitere Runden mit denselben Mitteln lohnen kaum noch. Jetzt folgt, wie vereinbart, die Gegenlesung über Kreuz: Antigravity liest die drei Opus-Berichte. Das ist die erste Lesung außerhalb von Claude in diesem Strang. Opus liest die drei Antigravity-Berichte.
+
+## Nachtrag 16.12.2026, 09:30: Gegenlesung über Kreuz und Astra
+
+**Antigravity liest Opus** (`antigravity-gegenlesung-opus-rest-4m.md`, #1332): Das Urteil lautet **trägt mit Reparatur**. Alle beanspruchten Ausschlüsse halten. Repariert werden zwei Stellen:
+- `opus-rest-4m-m9.md` §4.7: Vor dem Schluss über einen algebraisch abgeschlossenen Körper fehlte die Skalarerweiterung F → F̄.
+- `opus-rest-4m-runde3.md` §3.1 (BT): „genau eins“ muss „mindestens eins“ heißen.
+
+Das ist in diesem Strang die erste Lesung außerhalb von Claude.
+
+**Opus liest Antigravity** (`opus-gegenlesung-antigravity-rest-4m.md`, #1333): Das Urteil lautet **trägt**. Fünf knappe Stellen hat Opus ausgeschrieben; sie halten. Die Begründung von e = 2 bei (6,10,15,0,2) hat Opus repariert. Nach dieser Lesung bleiben bei m = 8 sechs Zustände offen.
+
+**Astra** (`codex-astra-rest-4m.md`, #1334, Codex, Astra 6.3 medium, nicht gegengelesen) behauptet: **Alle sieben offenen Zustände fallen.** Damit gälte R ≥ 6m + 3 auch für m = 8 und m = 9. Die Hebel:
+
+- **§2.1 (Zusatzzeile über B4):** Jede Originalzeile ist modulo R^c ein konstantes Vielfaches λ_t der bewegten Zusatzzeile, und W λ = 0. Die Formen Q_t sind alle gleich, wegen der Symmetrie der Rückkehr. Daraus folgt dim ker E ≤ 2 auf dem konstanten Dreiraum T. Das ergibt die Widersprüche 12 − 8 > 2 bei m = 8, s = 2 und 12 − 9 > 2 bei m = 9.
+- **§3 (m = 9):** Bei dim S = 1 ist der Kern konstant, und FR gibt 3d ≤ dim H. Bei dim S = 2 steigt der Paarrang auf 7, danach greift §2.1.
+- **§4 (Zähllemma):** Bei Auswertungskern 0 bzw. höchstens 1 gilt g ≤ d bzw. g ≤ 2d. Für (6,10,15,1,s) gibt das 12 ≤ g ≤ 10.
+- **§5 ((7,10,16,0,1)):** Die generische rechte Faser definiert eine rationale Abbildung vom Grad ≤ 1. Daraus folgt entweder X* ⊗ β ⊆ R (dann g ≤ 12 < 14) oder P_T ⊆ R (dann 13 > 6 bzw. 14 > 10).
+
+**nachgerechnet** (nur die Zahlen):
+- dim X ⊗ T = 12;
+- dim P = 18 + e − 8 = 10 + e, dim P_v = 4 + e, g = 24 − (10 + e);
+- in §5: dim R_v = 10, dim R_{v,x} = 18 − 15 = 3, dim R₀ = 8;
+- feste Gerade: 14, 7, 28 − 14 = 14;
+- dim P_T = 4r − binom(r, 2), also 7 bzw. 9 > 8 bzw. 10;
+- 24 − 11 = 13 und 32 − 18 = 14.
+
+Alles stimmt. Die Schlüsse sind sehr knapp formuliert. Besonders §2.1 (Symmetrie auch an Zeilen mit a_t(v) = 0, gleiche Q_t) und §5 (Gradargument) brauchen eine gründliche Lesung.
+
+**Gegenlesung:** Bei dieser Tragweite lesen zwei Prüfer unabhängig voneinander, Opus und Antigravity (Hydrogen hoch). Keiner liest die Lesung des anderen.
