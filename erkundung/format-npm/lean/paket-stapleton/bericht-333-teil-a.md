@@ -109,7 +109,7 @@ Kein `sorry`, kein `native_decide`, keine eigenen Axiome.
 
 ## Actions-Lauf
 
-Workflow „Lean build (erkundung n2n)“ (`.github/workflows/erkundung-n2n.yml`, Matrixeintrag `paket-stapleton`), ausgelöst durch den Pull Request. Ergebnis: siehe Pull Request; der Lauf wird dort nachgetragen.
+Workflow „Lean build (erkundung n2n)“ (`.github/workflows/erkundung-n2n.yml`), ausgelöst durch Pull Request #1405, Lauf 49886688692 (https://github.com/Justus42/matmul-rank-n2m/actions/runs/49886688692) auf Commit `1fa69e3`. Job „Build paket-stapleton and report axioms“: success. Darin `Built YangBounds.ThreeThreeLemmaA`, die Prüfung auf `sorry` ohne Treffer und `AXIOM-SUMMARY|theorems=1696|nonstandard=0` für die ganze Bauliste. Alle 28 Sätze der neuen Datei hängen nur von einer Teilmenge von propext, Classical.choice und Quot.sound ab. Der Bericht selbst wurde danach ergänzt. Das löst einen weiteren Lauf auf dem Pull Request aus; an der Lean-Datei ändert sich nichts.
 
 ## Stand
 
