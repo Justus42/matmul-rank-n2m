@@ -8465,3 +8465,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `erkundung/char2-allgemein/begleitchat-lesenotiz-a10-nachbau-landkarte.md`, Protokollvorschlag (Nachtrag D), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertdreiunddreißigster Teil: zwei Aufträge an Claude Code
+
+- **Neue Aufträge:** `erkundung/stufe17-vorbereitung/auftrag-opus-kopfkommentare.md` und `erkundung/char2-allgemein/auftrag-opus-roentgen-pappus.md` (Justus, 17.12.).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
