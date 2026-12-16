@@ -8472,3 +8472,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierunddreißigster Teil: Nachträge zu m = 10 bis 12
+
+- **Abgelegt:** `erkundung/char2-allgemein/chatgpt-b11-mischrang-folgeangriff.md` (GPT 6.2 Sol über ChatGPT) und Teil 3 von `erkundung/char2-allgemein/gemini-m10-12-nebenanalyse.md` (Gemini-App), beide von Justus hochgeladen. Kein Abschluss, nicht gegengelesen.
+- **Nachgerechnet:** Geminis Restklassen- und Überholrechnung; dazu der Befund 83 ≤ R(⟨3,2,17⟩) ≤ 84 über jedem Körper.
+- **Geändert:** Der Röntgen-Auftrag hat ein optionales Ziel 5 bekommen.
+- **Nachgeführt:** Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

@@ -69,3 +69,30 @@ Ein Zwischenschluss über Parameterbüschel ist widerlegt (`versuche/V-A10-A11-p
 - **Gemini, Teil 2:** Die Kollisionen dort sind Prosa auf vielen ungeprüften Eingängen, darunter Astra #1418. Erst nach einer Gegenlesung von Astras Runde 1 als Hinweis verwenden.
 
 **Folge:** Für den zweiten Eintrag wird ein Rechenauftrag „Röntgenbild Pappus-64“ (Claude Code) vorgeschlagen, nach dem Start von Stufe 17. Astra Runde 2 bleibt abgelegt; der Auftrag wird beim Start um den Hinweis auf Sol §4.1 ergänzt.
+
+## Nachtrag 17.12.2026, 0:30: Folgeangriff B₁₁ (Sol) und Gemini Teil 3
+
+**Sol, `chatgpt-b11-mischrang-folgeangriff.md`** (nur Prosa, nicht gegengelesen, auf Astra #1418 aufbauend). Den Schluss δ ≤ 3 hat Sol nicht bewiesen, und die Abbruchregel ist eingehalten. Ein lineares Gegenmodell zeigt, dass das bloße Rangargument nicht reicht.
+
+Neu sind notwendige Bedingungen im B₁₁-Rest:
+- f, v liegen in HP₂;
+- Q₂ ist eine konstante Konik, C₂ bewegt sich;
+- es gilt |supp v| ≥ 12.
+
+Dazu kommt ein Kanal-Lemma (β_H ≤ 3 dim D′ + dim D″) für B₁₁, C₁₁, F₁₂ und J₁₂. Für B₁₁ heißt der offene Test dim D_Ω ≤ 1. Ein einzelner Ω-Ergänzungskanal würde den Zweig schließen.
+
+**Gemini, Teil 3, nachgerechnet:**
+- 5R ≥ 24m + 8 gibt nur bei m ≡ 2 (mod 5) eine echt höhere Ganzzahl als B-040: 24m + 7 ≡ 0 (mod 5) ⇔ m ≡ 2.
+- 34R ≥ 165m (B-043) überholt (24m + 7)/5 ab m = 27, denn 9m > 238.
+- Zusätzlich schärfere Breiten sind also m = 10, 11, 12, 17 und 22.
+
+**Eigener Befund:** Bei **m = 17** ergäbe +8 genau 84. Über jedem Körper gilt heute 83 ≤ R(17) ≤ 84 (unten Yang + 1, oben B-043). m = 17 ist also ebenfalls eine Lücke von eins und gehört in die Geschichte vom Knick. Bei m = 22 bliebe 108 ≤ R ≤ 109.
+
+Geminis Profilaussagen (4m ≤ 9x und so weiter) sind nicht nachgerechnet.
+
+**Folge:** Die drei Zusatzmessungen aus Teil 3 hängt der Begleitchat als optionales Ziel 5 an den Röntgen-Auftrag:
+- Profil;
+- Rangverteilung (rk α, rk β, rk γ);
+- dim JP_k.
+
+Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
