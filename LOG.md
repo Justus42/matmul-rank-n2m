@@ -8060,3 +8060,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte und Übergabe nachgeführt.
 - Verbrauch: ein Claude-Code-Lauf (Opus), ein Antigravity-Lauf (Neon hoch), ein abgebrochener Hydrogen-Lauf; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertvierundneunzigster Teil: Vorsortierung m = 6 und m = 7
+
+- Neuer Auftrag `erkundung/n2n/auftrag-opus-vorsortierung-4m-m6-m7.md` an Claude Code (Opus 5.5). Opus wendet die neuen, gegengelesenen Werkzeuge auf ⟨4,2,6⟩ und ⟨4,2,7⟩ an und ordnet ein, was übrig bleibt. Die Pakete für Astra (Codex) folgen auf Wunsch von Justus danach.
+- `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
