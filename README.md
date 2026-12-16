@@ -6,7 +6,7 @@ This repository works on the exact tensor rank of the small matrix multiplicatio
 
 ## Results
 
-Status **geprüft** (verified by the project's rules), Lean 4.36.0 with Mathlib v4.36.0, over every field:
+Status **geprüft** (verified by the project's rules), Lean 4.36.0 with Mathlib v4.36.0, over every field unless a condition on the field is stated:
 
 | Format | Result | Previously proved | Lean theorem | Palomar registry | Note |
 |---|---|---|---|---|---|
@@ -17,21 +17,29 @@ Status **geprüft** (verified by the project's rules), Lean 4.36.0 with Mathlib 
 | ⟨3,2,5k+3⟩, k ≥ 2 | R ≥ **24k + 16** | 24k + 15 (Yang) | `MatMulRank.lower_bound_family3` | [PALOMAR-2026-12-03-000060](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000060&version=1) | [schranke-familie-3](ergebnisse/schranke-familie-3.md) |
 | ⟨3,2,m⟩, m ≥ 12 | R ≥ **⌈(24m+7)/5⌉** | ⌈(24m+2)/5⌉ (Yang) | `MatMulRank.rank_three_two_yang_plus_one` | [PALOMAR-2026-12-10-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000009&version=1) | [schranken-32m](ergebnisse/schranken-32m.md) |
 | ⟨3,2,m⟩, every m | **63·m ≤ 13·R** | slope 24/5 (Yang; Tsyganov et al.) | `MatMulRank.rank_three_two_slope_63_13` | [PALOMAR-2026-12-10-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000009&version=1) | [schranken-32m](ergebnisse/schranken-32m.md) |
+| ⟨3,2,16⟩ | R = **79** | 79 ≤ R ≤ 80 (B-040; Hopcroft–Kerr) | `MatMulRank.rank_16` | [PALOMAR-2026-12-16-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000056&version=1) | [entry text](erkundung/stufe16/eintragstext-pappus.md) |
+| ⟨3,2,13⟩, ⟨3,2,14⟩, ⟨3,2,15⟩ | R = **64, 69, 74** (fields with ≥ 3 elements) | 64–65, 69–70, 74–75 | `MatMulRank.ranks_13_to_15` | [PALOMAR-2026-12-16-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000056&version=1) | [entry text](erkundung/stufe16/eintragstext-pappus.md) |
+| ⟨3,2,m⟩, m ≥ 3 | R ≤ **5m − ⌊m/16⌋**; R ≤ **5m − ⌊2m/25⌋** for fields with ≥ 3 elements | 5m (Hopcroft–Kerr) | `MatMulRank.upper_floor16`, `MatMulRank.upper_floor25` | [PALOMAR-2026-12-16-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000056&version=1) | [entry text](erkundung/stufe16/eintragstext-pappus.md) |
+| ⟨3,2,m⟩, every m | **165·m ≤ 34·R**; **1626·m ≤ 335·R** if 2 ≠ 0 | 63·m ≤ 13·R (above) | `MatMulRank.lower_all`, `MatMulRank.lower_ne_two` | [PALOMAR-2026-12-16-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000056&version=1) | [entry text](erkundung/stufe16/eintragstext-pappus.md) |
+| ⟨3,2,m⟩, m → ∞ | R/m converges to L with 165/34 ≤ L ≤ 79/16; L ≥ 1626/335 if 2 ≠ 0; L ≤ 54/11 for fields with ≥ 3 elements | 24/5 ≤ L ≤ 5 | `MatMulRank.limit_bounds` | [PALOMAR-2026-12-16-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000056&version=1) | [entry text](erkundung/stufe16/eintragstext-pappus.md) |
+| ⟨3,2,25⟩, ⟨3,2,99⟩ | 122 ≤ R ≤ 123; 481 ≤ R ≤ 486 (fields with ≥ 3 elements; lower ends over every field) | — | `MatMulRank.rank_25_bounds`, `MatMulRank.rank_99_bounds` | [PALOMAR-2026-12-16-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000056&version=1) | [entry text](erkundung/stufe16/eintragstext-pappus.md) |
 
 - The upper bounds 26, 35 and 40 are the values of the formula ⌈(3pn + max(n,p))/2⌉ of Hopcroft and Kerr (technical report 1969, journal 1971); here they are Lean theorems with explicit algorithms. Hopcroft and Kerr conjectured that their algorithms are optimal for all formats p×2 by 2×n. This is false in general: Kauers and Moosbauer (arXiv:2306.00882) found a scheme with 56 products for ⟨2,6,6⟩, one below the Hopcroft–Kerr value 57, and the row ⟨4,2,5⟩ below is a further case (characteristic ≠ 2). For p = 3 every exact rank known so far equals the Hopcroft–Kerr value (11 for m = 2, 5m for m ≥ 3); whether R(⟨3,2,m⟩) = 5m holds over every field for every m ≥ 3 is open. The lower bounds in the first five rows are, to our knowledge, proved here for the first time (literature checks recorded in the notes).
-- The last two rows are bounds for all large m: one above Yang's bound ⌈(24m+2)/5⌉ for every m ≥ 12, and the slope 63/13 ≈ 4.846 in place of 24/5 = 4.8 (the upper bound 5m has slope 5). The slope bound is a small step, 3/65 above 24/5; it holds in every characteristic, and as an integer bound it exceeds the first one for the first time at m = 32, and for every m ≥ 47. A literature watch of 8 December 2026 found no earlier bound for ⟨3,2,m⟩ with slope above 24/5 in the sources it could reach; it is not exhaustive, so whether the two bounds are new is not established. No new rank follows from them.
+- **Below 5m.** Hopcroft and Kerr (1971) multiply a 3×2 by a 2×m matrix with 5m products, and the catalogues and searches surveyed here list no smaller count. The entry PALOMAR-2026-12-16-000056 gives exact algorithms with fewer than 5m products for every m ≥ 16 over every field and for every m ≥ 13 over fields with at least three elements. Together with the lower bound 5R ≥ 24m + 7 they determine four ranks exactly. The upper bounds rest on coefficient certificates for the widths 13 to 18 and 25 and on a construction theorem for m = 99, all checked in Lean. Further details are in the [entry text](erkundung/stufe16/eintragstext-pappus.md) (German) and on the registry page.
+- The rows for m ≥ 12 and for the slope 63/13 are bounds for all large m: one above Yang's bound ⌈(24m+2)/5⌉ for every m ≥ 12, and the slope 63/13 ≈ 4.846 in place of 24/5 = 4.8 (the upper bound 5m has slope 5). The slope bound is a small step, 3/65 above 24/5; it holds in every characteristic, and as an integer bound it exceeds the first one for the first time at m = 32, and for every m ≥ 47. A literature watch of 8 December 2026 found no earlier bound for ⟨3,2,m⟩ with slope above 24/5 in the sources it could reach; it is not exhaustive, so whether the two bounds are new is not established. No new rank follows from them.
 - The two family bounds are one above Yang's bound ⌈(24m+2)/5⌉; the ranks themselves stay open (for k = 2: 59 ≤ R(⟨3,2,12⟩) ≤ 60 and 64 ≤ R(⟨3,2,13⟩) ≤ 65; upper bounds from the Hopcroft–Kerr formula, quoted, not formalised here).
 - Palomar entries are registrations with machine checks (Lean kernel, NanoDa, con-ron) and an AI-mediated comparison of statement and claim. Palomar states that this is neither human peer review nor a novelty certificate, and describes itself as still being in a test phase. The repository owner submits; no agent does.
 - Day-to-day state of the project: [STATUS.md](STATUS.md); the log: [LOG.md](LOG.md).
 
 ### ⟨3,2,m⟩ at a glance
 
-| m | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| R(⟨3,2,m⟩) | 11 | 15 | 20 | 25 | 30 | **35** | **40** | 44–45 | 49–50 | 54–55 | **59**–60 | **64**–65 |
-| lower bound from | Alekseyev¹ | Burichenko¹ | Yang | Yang; Tsyganov et al. | Yang | here | here | Yang | Yang | Yang | here | here |
+| m | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| R(⟨3,2,m⟩), every field | 11 | 15 | 20 | 25 | 30 | **35** | **40** | 44–45 | 49–50 | 54–55 | **59**–60 | **64**–65 | **69**–70 | **74**–75 | **79** |
+| fields with ≥ 3 elements | 11 | 15 | 20 | 25 | 30 | **35** | **40** | 44–45 | 49–50 | 54–55 | **59**–60 | **64** | **69** | **74** | **79** |
+| lower bound from | Alekseyev¹ | Burichenko¹ | Yang | Yang; Tsyganov et al. | Yang | here | here | Yang | Yang | Yang | here | here | here | here | here |
 
-Upper bounds: the Hopcroft–Kerr value 5m for every m ≥ 3 (11 for m = 2). Bold: proved in this repository (status geprüft). Together, Yang's bound and the two family bounds give R(⟨3,2,m⟩) ≥ ⌈(24m+4)/5⌉ over every field for every m ≥ 4; for m ≢ 2, 3 (mod 5) this equals Yang's ⌈(24m+2)/5⌉. For every m ≥ 12 the bound is ⌈(24m+7)/5⌉, one above Yang's, whatever the residue of m (Results, sixth row); the entries of this table do not change. The smallest open case is m = 9. Candidates beyond this table are listed, without status, under [Exploratory results](#exploratory-results-outside-the-stages-unchecked).
+Upper bounds: the Hopcroft–Kerr value 5m (11 for m = 2), below 5m from m = 13 or m = 16 as in the Results. Bold: proved in this repository (status geprüft). For m = 9 the exploration below has R = 45 over every field in Lean, without status. Together, Yang's bound and the two family bounds give R(⟨3,2,m⟩) ≥ ⌈(24m+4)/5⌉ over every field for every m ≥ 4; for m ≢ 2, 3 (mod 5) this equals Yang's ⌈(24m+2)/5⌉. For every m ≥ 12 the bound is ⌈(24m+7)/5⌉, one above Yang's, whatever the residue of m (Results, sixth row); the entries of this table do not change. The smallest open case is m = 9. Candidates beyond this table are listed, without status, under [Exploratory results](#exploratory-results-outside-the-stages-unchecked).
 
 ¹ Taken from a literature report of 5 December 2026 (`erkundung/literatur/`); DOIs and titles checked, proofs not checked here: V. B. Alekseyev, *On the complexity of some algorithms of matrix multiplication*, J. Algorithms 6 (1985) 71–85, doi:[10.1016/0196-6774(85)90019-7](https://doi.org/10.1016/0196-6774(85)90019-7), for m = 2; V. P. Burichenko, *On bilinear complexity of multiplication of a 3×2 matrix by a 2×3 matrix*, Diskretn. Mat. 36(1) (2024) 15–45, doi:[10.4213/dm1804](https://doi.org/10.4213/dm1804), for m = 3.
 
@@ -40,7 +48,7 @@ Upper bounds: the Hopcroft–Kerr value 5m for every m ≥ 3 (11 for m = 2). Bol
 | Format | Lower bound | Upper bound | State |
 |---|---|---|---|
 | ⟨3,2,6⟩ | 30 | 30 | settled by Yang (v3); his lower bound is formalised in this repository (status geprüft). The theorem is Yang's |
-| ⟨4,2,5⟩ | 31 | 32 (characteristic ≠ 2); 33 (characteristic 2) | open. The scheme with 32 products has coefficients in ½ℤ; for characteristic 2 the best upper bound found in the literature check is 33 (Hopcroft–Kerr formula), see `lit/QUELLEN.md` |
+| ⟨4,2,5⟩ | 31 (32 in the exploration below, no status) | 32 (characteristic ≠ 2); 33 (characteristic 2) | open as far as status goes. The scheme with 32 products has coefficients in ½ℤ; for characteristic 2 the best upper bound found in the literature check is 33 (Hopcroft–Kerr formula), see `lit/QUELLEN.md` |
 
 These rows are taken from the literature and are not all re-verified here.
 
@@ -131,6 +139,10 @@ theorem rank_three_two_slope_63_13 (K : Type u) [Field K] (m : ℕ) :
 
 The proofs are in `lean/MatMulRank/SolutionBundle6313.lean`; they transfer `MatMulRank.yang_plus_one_from_twelve` and `YangBounds.lower_bound_slope_63_13`. Neither statement has an assumption on the characteristic. Machine checks of the pair on commit `f7252d9` (build, second run with `leanchecker`, and `lake comparator` with Lean's kernel and NanoDa, for both theorem names), the earlier checks of the first statement on `524a011`, a short outline and what is not claimed: [ergebnisse/schranken-32m.md](ergebnisse/schranken-32m.md). Comparator configuration: `lean/comparatorBundle6313.json`. Registered at Palomar as one entry, [PALOMAR-2026-12-10-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000009&version=1), from commit `4578e6e`; metadata `lean/palomarBundle6313/formalization.yaml`.
 
+### ⟨3,2,m⟩ below 5m in Lean (entry PALOMAR-2026-12-16-000056)
+
+The nine statements are in `lean/MatMulRank/ChallengePappus.lean`, the proofs in `lean/MatMulRank/SolutionPappus.lean`, the Comparator configuration in `lean/comparatorPappus.json` and the metadata in `lean/palomarPappus/formalization.yaml`. Every restriction on the field is an explicit hypothesis: `∃ a : K, a ≠ 0 ∧ a ≠ 1` (at least three elements) or `(2 : K) ≠ 0`. Submitted by the repository owner at commit `0599b77`, registered as version 1. Stage 16 brought these files into the main tree (see `STATUS.md` and `LOG.md`).
+
 ### Files of the first Palomar entry (⟨4,2,4⟩)
 
 The repository owner submitted the entry; it is registered as [PALOMAR-2026-11-26-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000064&version=1) for commit `53e9608` (see the status above). No agent submits.
@@ -158,21 +170,18 @@ One public catalogue line already states this bound without proof; see "Related 
 
 ## Exploratory results (outside the stages, unchecked)
 
-The following results come from an exploration outside the project's stages (a separate chat, with Lean file runs by Codex). They have **no status** in the sense of the section "Status words" below: no independent statement comparison under `PROTOKOLL.md` section 5, no GitHub Actions build, no second run with `leanchecker`, no comparator. Each Lean file run (Lean 4.36.0, Mathlib v4.36.0) is reported by the agent that ran it: exit code 0, no `sorry` outside the Challenge statements, only the axioms `propext`, `Classical.choice`, `Quot.sound`. A separate chat read the files (no `sorry`, `admit`, `native_decide`, `axiom` or `opaque`; checksums as reported) but did not rebuild them. Not submitted to a registry. Human review: none.
+The following results come from the exploration outside the stages. Their Lean files live under `erkundung/` and are built by GitHub Actions without `sorry` and with standard axioms only. They have **no status** in the sense of the section "Status words" below: no statement comparison under `PROTOKOLL.md` section 5 and no review by a checker. Only results with a complete Lean proof are listed here.
 
-| Format | Claim | Fields | Lean files (exploration) | Previously proved |
+| Format | Claim | Fields | Lean files (exploration) | Previously known |
 |---|---|---|---|---|
-| ⟨3,2,9⟩ | R = 45 | characteristic ≠ 2 (upper bound: every field) | statement `paket-8/Challenge329.lean`, proof `Solution329.lean`; lower bound `paket-7/SmallRanksNine.lean`, upper bound `paket-8/Upper3x2x9.lean` | 44 (Yang) |
-| ⟨3,2,14⟩ | R ≥ 69 | every field | `paket-8/Challenge3214.lean`, `Solution3214.lean`, `paket-7/SmallRanksAnyChar.lean` | 68 (Yang) |
-| ⟨3,2,20⟩ | R ≥ 98 | characteristic ≠ 2 | `paket-8/Challenge3220.lean`, `Solution3220.lean`, `paket-5/SmallRanks.lean` | 97 (Yang) |
-| ⟨3,2,m⟩ | 606 m ≤ 125 R, i.e. slope 606/125 ≈ 4.848 | characteristic ≠ 2 | `paket-8/ChallengeQuadraticSlope.lean`, `SolutionQuadraticSlope.lean`, `SlopeQuadraticRank.lean` | slope 24/5 (Yang; Tsyganov et al.) |
-| ⟨3,2,m⟩, m ≥ 17 | 24 m + 7 ≤ 5 R, i.e. one above Yang's bound | characteristic ≠ 2 | `paket-9/ChallengeYangPlusOne.lean`, `SolutionYangPlusOne.lean`, `YangPlusOne.lean` | ⌈(24m+2)/5⌉ (Yang); for m ≡ 2, 3 (mod 5) the family bounds above already give this |
+| ⟨3,2,9⟩ | R = 45 | every field | `erkundung/steigung-150-31/lean/paket-a9-o/` | 44 (Yang) |
+| ⟨n,2,m⟩, 4 ≤ n ≤ m | R ≥ (n+2)m + n − 2 | every field | `erkundung/n2n/lean/paket-buendel/` (with `paket-rechteck`, `paket-quadrat`, `paket-n4`, `paket-425`) | (n+2)m + n − 3 (Yang) |
+| ⟨4,2,5⟩ | R = 32 | characteristic ≠ 2; the lower bound 32 holds over every field | `erkundung/n2n/lean/paket-425/`, `erkundung/n2n/lean/paket-425-obergrenze/` | 31 (Yang) |
+| ⟨n,p,m⟩, 4 ≤ n ≤ m, p ≥ 3 | R ≥ (n+p)m + n − 1 | every field | `erkundung/format-npm/lean/paket-stapleton/` | (n+p)m + n − 2 claimed by Stapleton (Zenodo 24732045; his proof was not checked here) |
 
-The last row of this table is superseded by the checked theorem for m ≥ 12 over every field (see [Results](#results)). All paths are relative to `erkundung/steigung-150-31/lean/`. The written arguments, their second readings by other models and the reports of the Lean runs are in `erkundung/steigung-150-31/` (in German); `LOG.md` lists them in order. A literature check of 3 December 2026 (web search, arXiv, alphaXiv; not exhaustive) found no lower bounds for ⟨3,2,m⟩ beyond ⌈(24m+2)/5⌉ (Yang) and > 24m/5 (Tsyganov, Parkina, Samsonov, Rakhuba). Work in progress (state of 4 December 2026; written arguments only, no Lean files, no status):
-
-- A bound one above Yang's for m = 10 and 11 (characteristic ≠ 2). With the Hopcroft–Kerr upper bounds this would give R(⟨3,2,10⟩) = 50 and R(⟨3,2,11⟩) = 55. For m = 11 the case analysis ends in two configurations: one is excluded by a written argument that a second model and the coordinating chat have read step by step; the other is open. For m = 10 one configuration is open. Both open configurations are of the same kind (a cubic relation of the same type); several rounds on it have so far given only partial exclusions.
-- The same bound for m = 15 and 16, so far only as written arguments.
-- Characteristic 2 for ⟨3,2,9⟩, i.e. R = 45 over every field. Within one case of the analysis the argument splits by a number N₂ between 1 and 4. N₂ = 4 and N₂ = 3 are excluded by written arguments. For N₂ = 3 the gaps found by a second reading were repaired in a consolidated version with a checking script, which another model than its author read in three rounds. N₂ = 2 and 1 are open.
+- The bound for ⟨n,2,m⟩ is one above Yang's for every 4 ≤ n ≤ m. It is attained at ⟨4,2,4⟩ (26, every field) and ⟨4,2,5⟩ (32, characteristic ≠ 2), so its constant cannot be improved in general.
+- The bound for ⟨n,p,m⟩ with p ≥ 3 is not new everywhere. In some formats older bounds are as strong or stronger: Peng–Wu at ⟨3,4,4⟩ and ⟨4,4,4⟩, Bläser's bound for square formats from 8×8×8 on, and, over ℂ, Landsberg near the diagonal from size 8 on. A format-by-format comparison is in `erkundung/opus-grenzverschiebung.md` (German).
+- Both bounds are being prepared for a registry entry. Further work on ⟨n,p,m⟩ (written arguments, cross-read by other models, not machine-checked) is mapped in `erkundung/LANDKARTE.md` (German).
 
 ## Stages
 
@@ -192,6 +201,7 @@ The last row of this table is superseded by the checked theorem for m ≥ 12 ove
 13. A first bound with slope above 24/5 for ⟨3,2,m⟩ in Lean (see `PROTOKOLL.md`); contained in the result of stage 15.
 14. One above Yang's bound for ⟨3,2,m⟩, m ≥ 12, and the slope 1647/340 in Lean.
 15. The slope 63/13 for ⟨3,2,m⟩ in Lean, in one statement file with the bound of stage 14 for m ≥ 12.
+16. Algorithms below 5m and the bounds of the entry PALOMAR-2026-12-16-000056 in the main tree; this stage ran without an orchestrator.
 
 The full working rules are in [PROTOKOLL.md](PROTOKOLL.md) (German).
 
@@ -203,10 +213,10 @@ This is an experiment in AI-driven mathematical research, run by a non-mathemati
 - No claim counts because a model says so. A lower bound counts only with a Lean proof that builds without `sorry`, uses only standard axioms, and whose statement was independently compared with the claim. A scheme counts only if two independently written exact-arithmetic checkers accept it.
 - Failed approaches are kept in `versuche/`.
 
-The list above describes the stages (Stages 0 to 12, from the start of the project to 30 November 2026). Since then, from 1 December 2026, the work continues as an exploration outside the stages, organised differently:
+The list above describes the stages (0 to 16, up to 14 December 2026; stage 16 was coordinated by the separate chat described below instead of an orchestrator). In parallel, since 1 December 2026, the work continues as an exploration outside the stages, organised differently:
 
 - A separate Claude chat coordinates. It writes the tasks, reads every result against its sources, recomputes what it can by hand or with small scripts, and records each step in `LOG.md`.
-- Written arguments come from a ChatGPT chat and the Gemini app. Lean files, enumeration scripts and second readings come as pull requests from coding agents: Codex (OpenAI) and Antigravity (Google). Each agent's report names the model and the commands it ran.
+- Written arguments come from a ChatGPT chat, Claude Fable (Anthropic), the Gemini app and coding agents. Lean files, enumeration scripts and second readings come as pull requests from coding agents: Claude Code (Opus 5.5), Codex (GPT 6.2 Astra and Sol, OpenAI) and Antigravity (Gemini 4 Neon and Hydrogen, Google). Each agent's report names the model and the commands it ran.
 - Different models read each other's arguments. A chain counts as read twice only when a second model or the coordinating chat has gone through it step by step.
 - Justus decides what is merged, what is published and what is submitted. No agent contacts anyone outside the repository.
 - None of this has a status in the sense below. The results are listed separately under "Exploratory results"; the written arguments are in `erkundung/` (in German).
@@ -235,6 +245,7 @@ The results this project builds on belong to their authors:
 - A. Tsyganov, U. Parkina, S. Samsonov, M. Rakhuba, *A lower bound for ⟨3,2,m⟩ matrix multiplication*, arXiv:2609.22054
 - S. Alejos Zapata, Lean repository github.com/Sergio280/lean-kronecker-tensor-rank: an earlier, independent Lean formalisation of Yang's bounds for ⟨3,2,m⟩ (not used here)
 - C. Wang, *Automated Lower Bounds for Bilinear Complexity over Finite Fields*, arXiv:2603.07280
+- M. Drake Stapleton, Paper 68, lower bounds for ⟨n,p,m⟩ over every field, Zenodo 24732045 (claimed; used as the reference point of the exploration above)
 - M. Kauers, J. Moosbauer, *Some New Non-Commutative Matrix Multiplication Algorithms of Size (n,m,6)*, arXiv:2306.00882
 
 A Lean formalization of someone else's theorem remains their theorem.
