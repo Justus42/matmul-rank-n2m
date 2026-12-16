@@ -1,0 +1,55 @@
+z=2: rows=64 rank(G)=6 hull=8 D=5 H=6 F5=6
+z=3: rows=64 rank(G)=6 hull=8 D=5 H=6 F5=6
+z=4: rows=64 rank(G)=6 hull=8 D=5 H=6 F5=6
+z=5: rows=64 rank(G)=6 hull=8 D=5 H=6 F5=6
+z=6: rows=64 rank(G)=6 hull=8 D=5 H=6 F5=6
+z=7: rows=64 rank(G)=6 hull=8 D=5 H=6 F5=6
+(10, 2, 0) rank
+(10, 2, 1) rank
+(21, 2, 0) SL5
+(21, 2, 1) SL5
+(21, 2, 2) SL5
+(52, 2, 0) fiber
+(52, 2, 1) fiber
+(52, 2, 2) fiber
+(63, 2, 0) SL5
+(63, 2, 1) SL5
+(63, 2, 2) SL5
+(71, 2, 0) open
+(71, 2, 1) blocks
+(71, 2, 2) blocks
+(75, 1, 0) open
+(78, 1, 0) fiber
+(78, 1, 1) fiber
+(80, 0, 0) fiber
+(80, 1, 0) fiber
+(80, 1, 1) fiber
+(80, 2, 0) fiber
+(80, 2, 1) fiber
+(80, 2, 2) fiber
+(81, 0, 0) fiber
+(81, 1, 0) fiber
+(81, 1, 1) fiber
+(82, 0, 0) fiber open
+char2=False excluded=21/24 rest=[(71, 2, 0), (75, 1, 0), (82, 0, 0)]
+char2=True excluded=24/27 rest=[(71, 2, 0), (75, 1, 0), (82, 0, 0)]
+m=6 rank-4 image: 4 < 5
+m=7 rank-4 image: 6 < 7
+full right line, m=6, s=1, h=12: 30 < 31
+6 (5,8,13,1,0) 1 0 rank-4 removed
+6 (5,8,13,0,1) 0 – open
+6 (5,8,14,0,1) 0 – open
+6 (6,8,14,0,0) 0 – open
+6 (5,6,11,0,1) 1 0 open
+6 (5,7,12,0,1) 1 0 open
+6 (5,7,12,0,1) 1 1 open
+6 (5,8,12,0,1) 1 0 excluded
+6 (5,8,13,0,1) 1 0 rank-4 removed
+6 (5,8,13,0,1) 1 1 open
+6 (6,8,13,0,0) 1 0 open
+7 (5,9,14,1,0) 1 0 open
+7 (5,9,14,1,1) 1 0 open
+7 (5,9,14,1,0) 1 1 open
+7 (5,9,14,1,1) 1 1 open
+7 (6,9,15,0,1) 0 – open
+7 (6,9,14,0,1) 1 0 rank-4 removed
