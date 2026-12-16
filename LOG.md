@@ -8312,3 +8312,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Offen für Justus:** die Lizenzzeile für die Leaps-Daten (MIT) in `lit/LIZENZEN.md` nach 11.3.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebzehnter Teil: Lizenzzeile Leaps, Palomars Regeln
+
+- `lit/LIZENZEN.md`: neue Zeile für github.com/daniel-munro/leaps-in-bounds (MIT, Commit `d169b4c`), für die 88 Zahlentripel in `erkundung/grenzverschiebung/grenzverschiebung.py`. Begleitchat auf ausdrückliche Anweisung von Justus; sonst ändert er `lit/` nicht.
+- `erkundung/palomar-formalien.md`: Nachtrag zu laufenden Einreichungen und mehreren Repos.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/` und `verfahren/`, README.
