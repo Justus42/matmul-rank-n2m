@@ -185,3 +185,21 @@ Die Lücke tritt nirgends auf. Damit ist **R(⟨3,3,m⟩) ≥ 6m + 2 für jeden 
 - **#1407, Etappe 2 Teil B:** Lemma B abstrakt (Spezialisierung über Minoren, sl aus vier Punkten, Spurfaktorisierung, (B)). `hgen` bleibt als Hypothese.
 - **Bau:** Die drei PRs kollidieren in der Bauliste. Der Begleitchat hat sie in #1408 zusammengeführt (Konflikt nur in `paket-stapleton-module.txt`, alle Blöcke behalten). Der Bau dort zeigt, ob alles zusammen grün ist.
 - **Rest (Etappe 3):** Anbinden von A und B, die Hälfte g ∈ {3,4} und der Endsatz `three_three_plus_one` (`auftrag-opus-lean-333-etappe3.md`).
+
+## Nachtrag 16.12.2026, 21:30: Astra schließt m = 5 und m = 6 bei ⟨3,3,m⟩
+
+**Codex, GPT 6.3 Astra, medium** (`erkundung/codex-astra-333-m5-m6.md`, #1412, **nur Prosa**). Behauptet ist R_K(⟨3,3,5⟩) ≥ 32 und R_K(⟨3,3,6⟩) ≥ 38 über jedem Körper.
+- **§1:** Die Profilliste, nachgerechnet, mit Skript, ergibt fünf Zeilen.
+- **§2:** Bei g = 2 und m = 5 lässt die Gleichheit im höheren Abschluss nur eine Dimension in der letzten Schicht zu.
+- **§3:** Bei g = 3 beschränkt eine gemeinsame Polynomdarstellung der projizierten Zeilen dim Q auf höchstens m + 2. Gegen 8 bzw. 9 oder 10 ist das ein Widerspruch.
+
+**Folge, falls das trägt:** R(⟨3,3,m⟩) ≥ 6m + 2 gilt dann über jedem Körper für **jedes** m ≥ 1:
+- m = 1, 2 sind klassisch;
+- m = 3 folgt aus Ivanov (21);
+- m = 4 folgt aus Peng–Wu (26);
+- m = 5, 6 aus Astra;
+- m ≥ 7 aus Fable.
+
+Für den Eintrag zählt nur, was in Lean steht. Mit einer Etappe 4 wäre das m ≥ 5. Die Fälle m ≤ 4 nennt der Text mit Quelle.
+
+Gegenlesung vergeben an Neon (`erkundung/auftrag-antigravity-gegenlesung-333-m5-m6.md`).
