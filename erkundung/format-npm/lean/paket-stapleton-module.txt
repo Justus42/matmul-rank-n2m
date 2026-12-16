@@ -87,3 +87,17 @@ n2n/lean/paket-rechteck/RectEnd.lean
 n2n/lean/paket-rechteck/RectSolution.lean
 n2n/lean/paket-buendel/BundleSolution.lean
 format-npm/lean/paket-stapleton/PlusOneBundle.lean
+
+# ⟨3,3,m⟩ plus eins, Etappe 1 (Auftrag auftrag-opus-lean-333-etappe1.md): Kette, (GI), (L12),
+# (MAC2), (K); Probe d = a = 2, h = a·m − s, Bilanz (Bil), Kette im Rahmen; Hälfte g ≤ 2;
+# (AS) in jedem Grad und jeder Charakteristik am generischen Punkt
+format-npm/lean/paket-stapleton/ThreeThreeChain.lean
+format-npm/lean/paket-stapleton/ThreeThreeBalance.lean
+format-npm/lean/paket-stapleton/ThreeThreeHalf.lean
+format-npm/lean/paket-stapleton/ThreeThreeClosure.lean
+# Etappe 2A (⟨3,3,m⟩ ≥ 6m + 2, Teil A): Lemma A (Fable §5.1) abstrakt, nur Mathlib:
+# Klassenzerlegung L = ⊕_γ (H ∩ F^{I_γ}) und S₀ über K mit Wᵀ(S₀ ⊗ F) = L, dim S₀ = dim L
+format-npm/lean/paket-stapleton/ThreeThreeLemmaA.lean
+# Etappe 2B (⟨3,3,m⟩ ≥ 6m + 2): Lemma B abstrakt (Spezialisierung über Minoren, sl aus vier Punkten
+# einer Karte, Spurfaktorisierung und direkte Summe der Y_t, Ungleichung (B)); braucht nur Basic.lean
+format-npm/lean/paket-stapleton/ThreeThreeLemmaB.lean
