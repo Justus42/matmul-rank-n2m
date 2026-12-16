@@ -33,6 +33,24 @@ Angelegt vom Begleitchat am 15.12.2026 auf Wunsch von Justus. Das Register samme
 | Zweitschnitt-Bewegung (ZW) | ⟨4,2,m⟩ | ⟨n,2,m⟩, n ≥ 5 | dieselbe Route, bedingt, Formel (23) | nur Prosa | `erkundung/n2n/chatgpt-moonshot-steigung-n4.md` §2.3 |
 | Produkt- und Spektralschranke über 𝔽_q | ⟨n,2,m⟩, n ≥ 5 | ⟨4,2,m⟩ | Steigung über 6 über festem 𝔽_q, keine körperunabhängige Konstante | gegengelesen durch Opus (n ≥ 5); n = 4 vom Begleitchat nicht eigens geprüft | `erkundung/n2n/chatgpt-produktvariante.md`; Moonshot Steigung §5 |
 
+**Nachtrag 16.12.2026 (Begleitchat): Werkzeuge aus den Paketen und Restrunden für ⟨4,2,8⟩ und ⟨4,2,9⟩.**
+
+| Werkzeug | Herkunft | Übertragen auf | Befund | Marke | Quelle |
+|---|---|---|---|---|---|
+| Wurzel-Starrheit (WS1–WS3): dim T + 3(m − ρ) ≤ m, also 4ρ ≥ 3m + δ + [j > 0] | ⟨4,2,9⟩, A9-1 §3 | ⟨4,2,m⟩, jedes m | trägt bei konstantem R_z (Δ = 0); Zahlentest | gegengelesen durch Opus (#1317, #1318) | `erkundung/n2n/chatgpt-4m-paket-a9-1.md`, `erkundung/n2n/chatgpt-4m-paket-a8-1.md` §3.2 |
+| Quadratische Injektivität Q20/Q10 ohne Sättigung, WEDGE in Charakteristik 2 | ⟨4,2,10⟩ gesättigt, A9-1 §4.1 | ⟨4,2,m⟩, konstantes R_z | 10s ≤ m + l | gegengelesen durch Opus (#1317, #1318) | `erkundung/n2n/chatgpt-4m-paket-a9-1.md`, `erkundung/n2n/chatgpt-4m-paket-a8-1.md` §4 |
+| Kommutationsdimension dim 𝒞 = 3m + h (CDIM), Kern ohne zerlegbaren Bivektor (Klein-Quadrik) | A9-1 §4.2 | ⟨4,2,m⟩, auch bewegtes R_z | trägt; Randfall m + l = 20 verlangt h ≥ 18; Klein-Quadrik ist n = 4-spezifisch | gegengelesen durch Opus (#1317) | `erkundung/n2n/chatgpt-4m-paket-a9-1.md` §4.2, `erkundung/n2n/opus-gegenlesung-4m-m9.md` §2 |
+| Zeilenzählung (SC), (ROW): n_S ≥ 2(m + l), Überschuss = λ | ⟨4,2,8⟩, A8-1 §6 | ⟨4,2,m⟩, Δ = 0 | nur notwendige Zahlen, kein Ausschluss allein | gegengelesen durch Opus (#1318) | `erkundung/n2n/chatgpt-4m-paket-a8-1.md` §6 |
+| Konstante Hülle (HH, HH9), Gleichheitsfall (GL), kein konstanter Zweikern (KZ) | A8-2 §5.1, Opus-Rest m = 9 | ⟨4,2,8⟩, ⟨4,2,9⟩ | trägt; Hülle mit Rang ρ⁺ und Zuwachs e | gegengelesen durch Opus (#1318), Antigravity Neon (#1340) | `erkundung/n2n/chatgpt-4m-paket-a8-2.md` §5.1, `erkundung/n2n/opus-rest-4m-m9.md` §§2–4 |
+| Quadratische Injektivität auf konstanter Scheibe (QZ) unter (AZ) | A8-2 §5.2 | ⟨4,2,8⟩ | trägt; Zweierscheibe gibt q ≥ 6 | gegengelesen durch Opus (#1318) | `erkundung/n2n/chatgpt-4m-paket-a8-2.md` §5.2 |
+| Ankertransport (TR) bei j = 0, Q20-hull | A9-2 §§5.2–5.3 | ⟨4,2,8⟩ (Antigravity Lemma 2), ⟨4,2,9⟩ | trägt | gegengelesen durch Opus (#1317, #1333) | `erkundung/n2n/chatgpt-4m-paket-a9-2.md`, `erkundung/n2n/antigravity-rest-4m-m8.md` §1 |
+| Teilkern-Träger (SPEC-t): dim(R_z ∩ W ⊗ K) ≥ l − ρ für jede Ebene W; Gleichheitsfall W ⊗ K ⊆ R_z | Antigravity, ⟨4,2,8⟩ | ⟨4,2,m⟩, jedes m | trägt | von Opus nachgerechnet (#1324), Antigravity Neon (#1329), gegengelesen durch Opus (#1333) | `erkundung/n2n/antigravity-rest-4m-m8.md` §1 |
+| Scheibenlemma (SJ) t ≤ 2q − m; Folgerung (PR) 2 dim J ≤ l − ρ | Opus, Runde 2 | ⟨4,2,m⟩, Gleichheitsfall l − ρ = 2t | trägt | Antigravity Neon (#1329, #1340), Hydrogen (#1332) | `erkundung/n2n/opus-rest-4m-runde2.md` §3 |
+| Eigenwerttechnik: vertauschbare Sterne, Faser an gemeinsamen Eigenwerten, Wurzelzählung (WZ) | Antigravity, ⟨4,2,8⟩ konstant | ⟨4,2,m⟩, Δ = 0, s = 1, l − ρ = 2t | trägt bei konstantem R; auf der Hülle nicht übertragbar (`versuche/V-R4M-runde3-eigenwert.md`) | gegengelesen durch Opus (#1328, #1333), Antigravity Neon (#1340) | `erkundung/n2n/antigravity-rest-4m-m8-konstant.md` §2, `erkundung/n2n/opus-rest-4m-runde3.md` §2 |
+| Bewegte Zusatzzeile: jede Zeile ist mod R^c konstantes Vielfaches, dim ker E ≤ 2; Zähllemma g ≤ d bzw. 2d; generische Faser vom Grad ≤ 1 | Astra, ⟨4,2,8⟩, ⟨4,2,9⟩ | ⟨4,2,8⟩, ⟨4,2,9⟩ | trägt mit Reparatur (Zähllemma bei Kerndimension 1) | gegengelesen durch Opus (#1336), Antigravity Neon (#1337) | `erkundung/n2n/codex-astra-rest-4m.md` §§2, 4, 5 |
+| alle Werkzeuge dieses Blocks | ⟨4,2,8⟩, ⟨4,2,9⟩ | ⟨4,2,6⟩, ⟨4,2,7⟩ | Zahlentests: 58 bzw. 42 Zustände fallen; Tabelle wörtlich/angepasst/nicht je Werkzeug | nur Prosa, Programm | `erkundung/n2n/opus-vorsortierung-4m-m6-m7.md` §2 |
+| alle Werkzeuge dieses Blocks | ⟨4,2,m⟩ | ⟨n,2,m⟩ mit n ≠ 4, besonders ⟨5,2,5⟩ (Länge 38) und A₁₀ | nicht untersucht; Auftrag vergeben | offen | `erkundung/n2n/auftrag-opus-werkzeuge-n2m-allgemein.md` |
+
 ## B. Andere kleinste Dimension (⟨n,3,m⟩ und darüber)
 
 Das Format ⟨n,p,m⟩ hat denselben Rang für jede Vertauschung von n, p und m. „Innere Dimension 3“ heißt also: Die kleinste der drei Dimensionen ist 3, das kleinste neue Format ist ⟨3,3,m⟩.
