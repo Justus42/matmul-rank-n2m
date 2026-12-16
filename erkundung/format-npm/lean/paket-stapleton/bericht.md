@@ -283,3 +283,134 @@ Zusammen bleiben etwa 1 600–2 900 Zeilen in 4–5 Läufen. Die Unsicherheit li
 ### E3.7 Actions
 
 Workflow `Lean build (erkundung n2n)` auf Pull Request #1376, Lauf 49817076167, Job `Build paket-stapleton and report axioms` (153489122708): `success`. Gebaut wurde der Merge-Commit `a6a46a6e847c41e133bf105ca36c2b7792cefe30`, also Commit `fc325f8` auf `main` `969e374`. Das Protokoll zeigt `Build completed successfully (4281 jobs)`, `SORRY-COUNT|0` und `AXIOM-SUMMARY|theorems=574|nonstandard=0`, wie lokal. Die vier anderen Pakete des Workflows bauten im selben Lauf ebenfalls (`success`). Spätere Commits auf dem Zweig ändern nur diesen Bericht.
+
+## Etappe E4
+
+Auftrag: `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e4.md`. Claude Code, Opus 5.5. Außerhalb der Stufen, ungeprüft, kein Status.
+
+### E4.0 Lesestand, Gelesenes, Abgrenzung
+
+- **Lesestand:** `85ea29581e8faac6f8f76b480835a43cb64539cb`, der erste Commit auf `main`, der die Auftragsdatei enthält. Auf `main` kam er mit dem Merge `055002d` (Pull Request #1378). Mein Zweig geht von diesem `main`-Stand `055002d` ab. Die Commits zwischen `85ea295` und `055002d` bringen E3 (#1376) und `erkundung/n2n/antigravity-rest-525.md`; an diesem Paket ändern sie nur `bericht.md` (Abschnitt E3).
+- **Gelesen:**
+  - `CLAUDE.md` (in der Sitzung eingeblendet) und die Auftragsdatei.
+  - Dieser Bericht, besonders §E3.5 und §E3.6.
+  - S1 ganz (`erkundung/format-npm/chatgpt-stapleton-plus-eins.md`).
+  - Aus dem Plan `opus-buendelung-stapleton-yang.md` die Abschnitte §3.3 und §4.
+  - Die eigenen Dateien aus E1 bis E3.
+  - Aus dem Hauptbaum, nur lesend: `YangN4Haupt.lean` (`skewExt`, `sumMap`, Lemma 15), `YangN4Lemma13.lean` (`lemma13`, `lemma11`) und `Lemma13Prime.lean` (`lemma13Prime`, `sDim`).
+  - `paket-rechteck/RectEquality.lean` als Vorlage für den Aufruf von `lemma13Prime` und für den Schluss von δ = 0 auf den gemeinsamen Kern.
+- **Nicht gelesen:** `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/` und `archiv/`. `versuche/` habe ich nicht erneut durchsucht; der E1/E2-Lauf hatte dort nichts Einschlägiges gefunden. Aus dem Projektgedächtnis wurde mir nichts eingeblendet.
+- **Keine Fremdmodelle, keine Subagenten.** Jeder lokale `lake build` lief unter 30 Minuten.
+- **Zeit:** Nach der Uhr des Containers lief die Sitzung von etwa 15:45 bis etwa 16:05 UTC. Die Zeitstempel des Actions-Laufs passen dazu (Checkout 15:57 UTC). Sie blieb damit deutlich unter den zwei Sitzungsstunden des Auftrags.
+- E5 (⟨4,3,m⟩) habe ich nicht begonnen.
+
+### E4.1 Neue Dateien
+
+Beide neu unter `erkundung/format-npm/lean/paket-stapleton/`. Jede beginnt mit `module`. Unter `lean/` habe ich nichts geändert. Von den Dateien aus E1 bis E3 ist nur die Bauliste ergänzt, um zwei Zeilen und einen Kommentar.
+
+| Datei | Zeilen | Inhalt |
+|---|---:|---|
+| `PlusOneSlice.lean` | 374 | `dim P = b + l` (`finrank_P`), (7w) (`slice_count`, `slice_bound`, `weak_seven`), (8) (`eight`, `seven_eight`), Gleichheitsfall von (10) (`kernel_equality`, `returns_span`), (11) für beliebige Richtungen (`family_comm_star`), `kerR = commonKer` |
+| `PlusOneExclusion.lean` | 295 | ρ ≤ l, Sternbudget (2) (`star_budget`), (12) (`twelve`), e = d − 1 und (13) (`arith_twelve`, `arith_thirteen`, `e_eq_rho_eq`), δ = 0 ⇒ ker G ⊆ D_R, Ausschluss für (d,a) ≠ (3,2) (`arith_general`, `general_exclusion`, `gen_general_exclusion`) |
+| `../paket-stapleton-module.txt` | +6 | Bauliste: Etappe E4 |
+
+### E4.2 Was formalisiert ist
+
+Bezeichnungen wie in den Dateien: n = d + 1, p = a + 1, r = (n+p)m + e, b = a·m. Dazu h = rk H (`Hq`), l = rk L (`Lq`), j = dim G (`Gsp`), dim P = dim(Asp · J). ρ ist das Maximum von `rkComb (Fq alg)`, G = ∑ γ_i F_i hat Rang ρ, δ = `Lemma13Prime.sDim G (Fq alg)` und s = dim D_R.
+
+| S1 / Plan | Lean | Herkunft |
+|---|---|---|
+| dim P = b + l | `finrank_P`, mit `J_le_AJ`, `map_π_AJ` (π(P) = im L) | neu |
+| (7w): j + B_* ≥ m + d (Plan §3.3) | `weak_seven`: m + d + (a − 1)·j ≤ dim P, für a ≥ 1, m ≥ 1 | neu, siehe unten |
+| Lemma 8 auf der ersten Scheibe | `iSup_map_le_range_slice`: ∑_k f_k(S₁) ⊆ M(ι₁(X⊗Y)), S₁ = {(y,0,…,0)}; dann `PlusOneFrame.lemma8` | neu |
+| row M ⊇ R^{⊕a}, Kodimension | `slice_count`: dim M(ι₁(X⊗Y)) + (a − 1)·j ≤ dim im M | neu, Muster `dual_rest_nonneg` (E2) |
+| (8) | `eight`: (a−1)(m + h) ≤ (a−1)(j + de); `seven_eight`: d + (a−1)h ≤ l + (a−1)de | aus (4) (`dual_budget_num`) |
+| (2) Sternbudget, verdoppelt | `star_budget`: dρ + 2δ + (d−2)l ≤ 2h | `Lemma13Prime.lemma13Prime` mit e = d − 2, unverändert per Import |
+| q = l − ρ ≥ 0 | `rkComb_le_rkL` | neu |
+| (12) | `twelve`: a·d·ρ + 2a·δ + a(d−2)·l ≤ 2l + 2a·d·e | aus (2) und (6) (`master_inequality`) |
+| e = d − 1 | `arith_twelve` (d ≥ 3, a ≥ 2, e ≤ d − 1) | neu, reine Arithmetik |
+| ρ = d und (13), verdoppelt | `arith_thirteen`: 2aδ + (a(d−2) − 2)·q ≤ 2d für (a−1)(d−2) ≥ 2; zusammen in `e_eq_rho_eq` | neu |
+| (d,a) ≠ (3,2) ⇔ (a−1)(d−2) ≥ 2 | `two_le_of_ne` | neu |
+| (1) im Fall δ = 0: k ≤ ρ | `kerG_le_kerR`, `kerR_ge_of_sDim_eq_zero` | Muster `Rect.exists_common_kernel_rect` |
+| Ausschluss (d,a) ≠ (3,2) | `arith_general`, `general_exclusion` (SN1, SN2, `QuadPolar`) | neu, Weg des Plans §3.3 |
+| dasselbe am generischen Punkt | `gen_general_exclusion` (alle α_t ≠ 0, jeder Körper K) | Zusammensetzung mit `genSN1`, `genSN2`, `quadPolar_genAlg` (E3) |
+| Gleichheitsfall von (10): 𝒜B(D_R) = B | `kernel_equality` (s ≥ 2, s + 2d = am + 1) | neu, aus `multi_kernel_bound` |
+| … und die G_i spannen U′ | `returns_span`: span{E_η e_i : η ∈ D_R, i = 1…d} ⊔ D_R = U, mit `returnSet`, `family_mem_span` | neu |
+| (11) in jeder Basis | `family_comm_star`: F_x(E_η x′) = F_{x′}(E_η x) | neu, Verallgemeinerung von `family_comm` (E3) |
+
+**Der Ausschluss im Wortlaut.** `general_exclusion`: Sei d ≥ 3, a ≥ 2, (d, a) ≠ (3, 2) und m ≥ d + 1. Dann hat kein Algorithmus für ⟨d+1, a+1, m⟩ mit SN1, SN2 und `QuadPolar` die Länge r = (d+1 + a+1)·m + e mit e + 1 ≤ d. In der Sprache von S1 heißt das: 4 ≤ n ≤ m, p ≥ 3, (n, p) ≠ (4, 3) und r ≤ (n+p)m + n − 2. `gen_general_exclusion` überträgt das auf `genAlg alg` für jede Zerlegung mit lauter von null verschiedenen linken Formen, über jedem Körper.
+
+**Abweichungen von S1 und vom Plan.**
+
+1. **Weg über (7w), nicht über (7).** Ich bin dem Plan §3.3 gefolgt, nicht S1 §6. Die Kette ist (7w) + (8) + (2) ⇒ ρ = d und δ = 0. Danach folgt s ≥ am − d ≥ 2, und (10) gibt k ≥ 2d − 1 > d ≥ k. Weder (7) noch die Fallunterscheidung nach j noch die Liste mit C(a − 1) ≤ 1 wird gebraucht. (6) und (12) gehen in diese Kette nicht ein. (12) und (13) stehen trotzdem als eigene Sätze in der Datei, weil der Auftrag sie nennt.
+2. **(7w) ohne Zerlegung row M = R^{⊕a} ⊕ C.** Der Plan zerlegt row M und schränkt mit ι₁* ein. `slice_count` zählt stattdessen direkt. Die Funktionale Z ↦ ∑_{i ≥ 2} ⟨Φ_i, Z_i⟩ mit Φ_i ∈ R verschwinden auf ker M (nach (5), `dual_inclusion`) und auf der ersten Scheibe ι₁(X⊗Y). Sie sind (a − 1)·j unabhängige Elemente des Annihilators von ker M + ι₁(X⊗Y). Mit der Modularität der Dimension folgt dim im M ≥ dim M(ι₁(X⊗Y)) + (a − 1)·j. Das ist die Ungleichung dim ι₁*(row M) ≤ j + B_* des Plans, ohne dass ι₁*(row M) = row(M ∘ ι₁) eigens gezeigt werden muss.
+3. **Lemma 8 auf S₁.** `PlusOneFrame.lemma8` gilt für jeden Unterraum S ≠ 0 der rechten Matrizen. Ich wende es auf S₁ = {emb(y, 0, …, 0)} an, dim S₁ = m. Die Inklusion ∑_k f_k(S₁) ⊆ M(ι₁(X⊗Y)) ist `iSup_map_le_range_slice`: f_k(emb(y,0,…,0)) = M(ι₁(e_k yᵀ)).
+4. **(1) nur im Fall δ = 0.** S1 (1) sagt k ≤ ρ + (d − 1)δ. Gebraucht wird hier nur δ = 0 ⇒ k ≤ ρ. Dafür genügt, dass alle F_i auf ker G verschwinden; dann liegt ker G in D_R. Eine Basis, in der G die erste Abbildung ist, braucht es dafür nicht.
+5. **Ganzzahlige Form.** (2), (12) und (13) stehen verdoppelt und mit l statt q = l − ρ, damit keine Brüche und keine abgeschnittenen Differenzen auftreten. Nur (13) enthält q als `l - ρ` (natürliche Subtraktion, mit ρ ≤ l).
+6. **Länge in der Form r = (n+p)m + e mit e ∈ ℕ.** Die Ausschlusssätze setzen r ≥ (n+p)m voraus, weil (4) und (6) aus E2 so formuliert sind. Für den Endsatz (E6) muss noch gezeigt werden, dass r < (n+p)m nicht vorkommt, oder der Fall muss anders abgefangen werden, etwa durch Auffüllen mit Summanden β_t = 0. Das ist nicht formalisiert.
+
+### E4.3 Die Frage aus §E3.5 Punkt 2: Basiswahl und `genAlg`
+
+**Antwort für E4: Es braucht weder einen Basiswechsel in X noch die Erhaltung von `QuadPolar` darunter. Auch die Invarianzsätze aus E1 werden in E4 nicht benutzt.** Alles läuft am Algorithmus `genAlg alg` in seiner Standardbasis e₀, …, e_d:
+
+- ρ ist das Maximum über **alle** Kombinationen ∑ γ_i F_i (`rkComb`), nicht der Rang eines Basisvektors x₁. Die Wahl „x₁ maximalrangig“ von S1 geht nur über ein maximierendes γ ein.
+- δ ist `Lemma13Prime.sDim G F` mit G = ∑ γ_i F_i. `lemma13Prime` macht den Basiswechsel, der G zur ersten Abbildung macht, intern (über `mixF` und `rowMatrix`) und liefert (2) für die ursprünglichen F_i.
+- l, h, D_R, j und dim P sind in der Standardbasis definiert. j und dim P sind ohnehin basisfrei (`Asp` ist der Spann aller q_x).
+- Die Zweikernbarriere, (10) und sein Gleichheitsfall brauchen `QuadPolar` nur für `genAlg alg` selbst (`quadPolar_genAlg`, E3). Rückkehrabbildungen gibt es dort für alle x ∈ X, nicht nur für Basisvektoren. `prodSpan` benutzt alle x.
+
+**Für E5** braucht die Büschelnormalform von S1 §7.1 die Abbildungen f₁, f₂, f₃ einer Basis, in der f₁ maximalen Rang hat. Dort helfen die E1-Sätze (`starFamily_eq_mixF`, `range_sumMap_starFamily`, `finrank_skewExt_starFamily`, `iInf_ker_starFamily`, `range_rkComb_starFamily`): Sie übertragen l, h, D_R und ρ auf die Sternabbildungen F_{w_j} einer Ergänzung w. Für die Kopplung (11) in dieser Basis gibt es jetzt `family_comm_star`: F_x(E_η x′) = F_{x′}(E_η x) für beliebige x, x′. Mit G_{w_j}(η) = E_η w_j gilt (11) also in jeder Basis. `kerR_eq_commonKer` verbindet D_R aus E3 mit D_R aus E1. Auch in E5 muss `QuadPolar` also nicht unter einem Basiswechsel erhalten bleiben. Die Barriere wird nur für `genAlg alg` gebraucht, und D_R hängt nicht von der Basis ab.
+
+### E4.4 `#print axioms`
+
+Ausgabe von `gen-axioms`/`axiom-report` (lokal, wie im Workflow): 647 Sätze in 22 Modulen. Davon sind 73 in den zwei neuen Modulen: `PlusOneSlice` 24, `PlusOneExclusion` 49 (mitgezählt sind die vom Elaborator erzeugten Hilfssätze). `AXIOM-SUMMARY|theorems=647|nonstandard=0`: Kein Satz hängt von einem Axiom außer `propext`, `Classical.choice` und `Quot.sound` ab. Die tragenden Sätze nach den `#print axioms`-Zeilen der Dateien:
+
+| Modul | Satz | Axiome |
+|---|---|---|
+| PlusOneSlice | `finrank_P`, `slice_count`, `slice_bound`, `weak_seven`, `eight`, `seven_eight`, `kernel_equality`, `returns_span`, `family_comm_star` | propext, Classical.choice, Quot.sound |
+| PlusOneExclusion | `arith_twelve`, `arith_thirteen`, `arith_general`, `rkComb_le_rkL`, `star_budget`, `twelve`, `e_eq_rho_eq`, `kerG_le_kerR`, `kerR_ge_of_sDim_eq_zero`, `general_exclusion`, `gen_general_exclusion` | propext, Classical.choice, Quot.sound |
+| PlusOneExclusion | `two_le_of_ne` | propext, Quot.sound |
+
+### E4.5 Bauweg und Actions-Lauf
+
+**Lokal.** Toolchain wie in §E3.4: `leanprover/lean4:v4.36.0` aus dem GitHub-Release, eingebunden mit `elan toolchain link`, Mathlib über `lake exe cache get`. Dann die Schritte des Workflows auf einem sauberen `lean/YangBounds/`:
+
+```
+python3 ../.github/scripts/erkundung_pakete.py stage ../erkundung/format-npm/lean/paket-stapleton-module.txt .. modules.txt
+lake build $(cat modules.txt)                       # Build completed successfully (4285 jobs)
+python3 ../.github/scripts/erkundung_pakete.py sorry-check modules.txt build.txt   # no warning in the listed modules
+python3 ../.github/scripts/erkundung_pakete.py gen-axioms modules.txt PaketAxioms.lean
+lake env lean PaketAxioms.lean > axioms.txt
+python3 ../.github/scripts/erkundung_pakete.py axiom-report modules.txt axioms.txt  # AXIOM-SUMMARY|theorems=647|nonstandard=0
+```
+
+Die kopierten Dateien unter `lean/YangBounds/` habe ich danach wieder entfernt. Es gibt kein `sorry`, kein `native_decide` und keine eigenen Axiome.
+
+**Bauliste:** Die zwei neuen Dateien stehen in der Reihenfolge `PlusOneSlice`, `PlusOneExclusion` hinter E3. Der Workflow und `erkundung_pakete.py` bleiben unverändert.
+
+**Actions:** siehe §E4.7.
+
+### E4.6 Stand und Schätzung
+
+**Gebaut, ohne `sorry`:** alle Punkte des Auftrags.
+
+- Rest von E3: der Gleichheitsfall von (10), also `kernel_equality` und `returns_span`.
+- (7w) über Lemma 8 (`weak_seven`).
+- (8), (12) und (13): `eight`, `seven_eight`, `twelve`, `e_eq_rho_eq`.
+- Der Ausschluss für (d,a) ≠ (3,2): `general_exclusion`, am generischen Punkt `gen_general_exclusion`.
+- Die Basisfrage aus §E3.5 Punkt 2, siehe §E4.3. Dazu `family_comm_star`.
+
+**Was fehlt bis zum Endsatz:**
+
+1. **E5, ⟨4,3,m⟩** (d = 3, a = 2). Aus den E4-Sätzen fallen dort ab: e = d − 1 = 2 (`e_eq_rho_eq`), (7w) und (8) als `seven_eight`, das Sternbudget (2) und (10) mit Gleichheitsfall. Neu nötig sind das verstärkte Sternbudget für d = 3 (h ≥ 2ρ + δ + t mit t = rk(f̄₂, f̄₃)), (14) samt k = 5, die Büschelnormalform mit dem dritten Schur-Koeffizienten und die Anbindung an `coupling_bound` oder an S1 §7.3/§7.4.
+2. **E6.** Der Endsatz braucht: Weglassen der Nullprodukte (`removeZeroAlpha`); den Übergang von r ≤ (n+p)m + n − 2 zu r = (n+p)m + e mit e ≤ d − 1, also r ≥ (n+p)m oder ein Auffüllen (Abweichung 6 in §E4.2); die Brücke zu `MatMulRank` und die Lösungsdatei.
+
+| Etappe | Inhalt | Schätzung |
+|---|---|---|
+| E5 | ⟨4,3,m⟩: Sternbudget mit t, (14), Büschelnormalform (D_f = 0, C_f B_f = 0, C_f A_f B_f = 0), q ∈ {2,3,4} aus (7w) und (8), q = 4 und q = 3 über (11) und `returns_span` (oder `coupling_bound` aus `paket-n4`), Glied vom Rang 2 | 700–1 300 Zeilen, 1–2 Läufe |
+| E6 | Endsatz: `removeZeroAlpha`, r ≥ (n+p)m oder Auffüllen, Brücke zu `MatMulRank`, Transposition (nur falls gewünscht), Lösungsdatei, Comparator-Konfiguration | 200–450 Zeilen, unter einem Lauf |
+
+E4 umfasste in diesem Lauf 669 Zeilen in zwei Dateien. Die Schätzung aus §E3.6 lag bei 500–800 Zeilen und einem Lauf. Die Ausschlussarithmetik ging mit `nlinarith` nach Einsetzen von a = a′ + 2 und d = d′ + 3 fast ohne Nacharbeit durch. Zusammen bleiben etwa 900–1 750 Zeilen in 2–3 Läufen. Die Unsicherheit liegt jetzt fast ganz in E5.
+
+### E4.7 Actions
+
+Workflow `Lean build (erkundung n2n)` auf Pull Request #1380, Lauf 49839509470, Job `Build paket-stapleton and report axioms` (153568993091): `success`. Gebaut wurde der Merge-Commit `9ddeffcabc9181a2e428c52cfff46a178eb39e51`, also Commit `b4046f3` auf `main` `055002d`. Das Protokoll zeigt `Build completed successfully (4285 jobs)`, `SORRY-COUNT|0` und `AXIOM-SUMMARY|theorems=647|nonstandard=0`, wie lokal. Die vier anderen Pakete des Workflows bauten im selben Lauf ebenfalls (`success`). Spätere Commits auf dem Zweig ändern nur diesen Bericht.
