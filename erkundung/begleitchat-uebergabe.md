@@ -174,4 +174,10 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
   - ChatGPT-Literaturwache ⟨4,4,5⟩: neu mit Vorbehalt, Stapleton beansprucht 42, Überlappung mit Bläser 1999 auch bei p < n.
   - Fables Methodenradar: MAC-K und VOS-W gegen drei Kurzketten bei m = 6, 7, sonst Fehlanzeigen.
 
-  Vergeben an Opus: Gegenlesung ⟨5,2,5⟩, Gegenlesung Fable-Lemmata, Lean E4. Nächster LOG-Teil: der 611.
+  Vergeben an Opus: Gegenlesung ⟨5,2,5⟩, Gegenlesung Fable-Lemmata, Lean E4. Nächster LOG-Teil: der 611 (vergeben).
+- **16.12., 17:35:** Eingang:
+  - #1379: Fable-Lemmata tragen; offen bei m = 6 noch 62, bei m = 7 noch 25.
+  - #1380: Lean E4 baut.
+  - #1381: ⟨5,2,5⟩ ≥ 39, von Opus gegengelesen, relativ zu L1–L3.
+
+  Vergeben: L1–L3 an der Quelle an ChatGPT, Lean E5 an Opus. Vorschläge: Literaturwache ⟨5,2,5⟩ ≥ 39; Nebenbefund Eigenvektorform (m = 6) zur Lesung außerhalb von Claude. Nächster LOG-Teil: der 612.

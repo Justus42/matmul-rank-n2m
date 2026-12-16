@@ -74,6 +74,8 @@ Angelegt vom Begleitchat am 15.12.2026 auf Wunsch von Justus. Das Register samme
 | Polynomwachstum (Lemma A), Tangentialraum-Lemmata B1/B2, Koszul-Alternative (A)/(B′) | Antigravity (Neon), ⟨5,2,5⟩ | ⟨5,2,5⟩, Länge 38, Zustände 75 und 82/κ2 | schließt beide aus, jeder Körper | nur Prosa | `erkundung/n2n/antigravity-rest-525.md` §§1–3 |
 | Kommutierende Büschel, Rang-1-Kurve vom Grad ≤ 5, Fläche minimalen Grades durch R^c | Antigravity (Neon), ⟨5,2,5⟩ | ⟨5,2,5⟩, Länge 38, Zustand 71 | schließt 71 aus, jeder Körper | nur Prosa | ebd. §4 |
 
+**Nachtrag 16.12.2026, 17:35:** Opus hat K∞, MAC-K und VOS-W gegengelesen (#1379), alle drei tragen. Bei m = 6 und m = 7 sind danach 62 bzw. 25 Zustände offen. Ebenfalls gegengelesen (#1381) sind Lemma A, B1, B2 und C sowie der Schluss über die Fläche minimalen Grades bei ⟨5,2,5⟩: 75 und 82/κ2 tragen, 71 trägt mit Reparatur. Lemma B1 braucht keine Separabilität. Die Marken der Zeilen im Nachtrag von 16:45 gelten damit als „gegengelesen durch Opus“.
+
 ## B. Andere kleinste Dimension (⟨n,3,m⟩ und darüber)
 
 Das Format ⟨n,p,m⟩ hat denselben Rang für jede Vertauschung von n, p und m. „Innere Dimension 3“ heißt also: Die kleinste der drei Dimensionen ist 3, das kleinste neue Format ist ⟨3,3,m⟩.

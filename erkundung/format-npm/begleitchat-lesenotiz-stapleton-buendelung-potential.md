@@ -60,3 +60,13 @@ Für die Neuheitsformulierung von (KD)/(K-DG) wichtig: AG §4.2 ist zu weit gefa
 - Die Schwelle n ≥ 8 bei p = n = m.
 
 **Lean E3** (#1376): Generischer Punkt mit a Ableitungen, Rückkehrabbildungen, (9), gewichtete Quadriken, Zweikernbarriere, (10) und (11). Das baut in Actions ohne `sorry`: 574 Sätze, nur Standardaxiome. Die in E1/E2 erwartete a×a-Determinante entfiel, deshalb war E3 billiger als geschätzt. Zum Abschluss von E3 fehlt noch der Gleichheitsfall von (10). Rest laut Schätzung: etwa 1 600–2 900 Zeilen in 4–5 Läufen. E4 ist vergeben (`auftrag-opus-lean-stapleton-plus-eins-e4.md`).
+
+## Nachtrag 16.12.2026, 17:35: Lean E4
+
+**#1380:** E4 baut in Actions ohne `sorry`, 647 Sätze, nur Standardaxiome.
+- **Gebaut:** Gleichheitsfall von (10) (`kernel_equality`, `returns_span`), (7w), (8), (12), (13) und der Ausschluss für (d,a) ≠ (3,2), auch am generischen Punkt.
+- **Basisfrage:** Für E4 braucht es weder einen Basiswechsel in X noch die Invarianzsätze aus E1. Diese werden erst in E5 gebraucht, für die Büschelnormalform.
+- **Offener Punkt für E6:** Die Ausschlusssätze setzen r ≥ (n+p)m voraus. Der Endsatz muss r < (n+p)m abfangen, etwa durch Auffüllen mit Nullsummanden.
+- **Rest:** etwa 900–1 750 Zeilen in 2–3 Läufen, die Unsicherheit liegt fast ganz in E5 (⟨4,3,m⟩).
+
+E5 ist vergeben (`auftrag-opus-lean-stapleton-plus-eins-e5.md`).
