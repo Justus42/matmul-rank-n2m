@@ -20,6 +20,13 @@ n2n/lean/paket-n4/N4Quadric.lean
 n2n/lean/paket-n4/N4Barrier.lean
 n2n/lean/paket-n4/N4Basis.lean
 
+# Etappe E5: weitere Abhängigkeiten aus paket-n4 (unverändert, Bauordnung von
+# paket-n4-module.txt; PlusOneLast importiert N4Relation mit delta_one_false)
+n2n/lean/paket-n4/N4Quotient.lean
+n2n/lean/paket-n4/N4Pencil.lean
+n2n/lean/paket-n4/N4Defect.lean
+n2n/lean/paket-n4/N4Relation.lean
+
 # Etappe E1: mehrzeiliger Rahmen (Objekte, SN1/SN2, G1–G5, Lemma 8, Lemma 14),
 # starke Normalisierung (Lemma 6 mit p Zeilen), Sternabbildungen und Basisinvarianz
 format-npm/lean/paket-stapleton/PlusOneFrame.lean
@@ -41,3 +48,7 @@ format-npm/lean/paket-stapleton/PlusOneBarrier.lean
 # (11) für beliebige Richtungen; Sternbudget (2), (12), (13), Ausschluss für (d,a) ≠ (3,2)
 format-npm/lean/paket-stapleton/PlusOneSlice.lean
 format-npm/lean/paket-stapleton/PlusOneExclusion.lean
+
+# Etappe E5: der Fall ⟨4,3,m⟩ (d = 3, a = 2): (14), Kopplung (11) auf U' = U/D_R mit linearen
+# Rückkehrabbildungen, Ausschluss über N4.delta_one_false; Ausschluss für alle (d,a)
+format-npm/lean/paket-stapleton/PlusOneLast.lean
