@@ -121,3 +121,6 @@ format-npm/lean/paket-stapleton/ThreeThreeEquality.lean
 # Etappe 4: Lemma A für m ≥ 5, Übergang p/p₀ → (1, z₁, z₂), Astra §3 als Aussage (RowBoundOne,
 # nicht bewiesen), Profilrechnung und Schranke für m ≥ 5 unter RowBoundOne
 format-npm/lean/paket-stapleton/ThreeThreeSmall.lean
+# Etappe 4: Astra §3.3 (konstante Faktoren ⇒ dim Q ≤ m + 2, generisches H), Lemma B Schritte 3–4
+# für beliebiges Q₀, RowBoundOne aus der Dichotomie von §3.1–3.2 (RowsDichotomy, nicht bewiesen)
+format-npm/lean/paket-stapleton/ThreeThreeRowsOne.lean
