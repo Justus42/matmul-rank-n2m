@@ -8257,3 +8257,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertdreizehnter Teil: Vorbereitung des erweiterten Plus-eins-Pakets
+
+- **Wunsch von Justus:** Das Paket Yang + 1 / Stapleton + 1 soll alle vier Teile enthalten:
+  - Kern;
+  - Schärfe bei p = 2;
+  - mittlere Dimension 3;
+  - Fortsetzung mit Stapleton + 2, 6m + 3 und ⟨5,2,5⟩ ≥ 39.
+
+  Die Machbarkeit wird in den nächsten Tagen geprüft.
+- **Entwurf:** `erkundung/stufe17-protokollentwurf.md`, zweite Fassung. Tabelle der Teile mit Toren und eine Rohfassung des Absatzes zur Schärfe.
+- **Neue Aufträge:** `erkundung/auftrag-fable-333-plus-eins.md`, `erkundung/auftrag-opus-machbarkeit-plus-eins-paket.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
