@@ -8151,3 +8151,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` (mit `raenge` r-426, r-427) und Übergabe nachgeführt.
 - Verbrauch: ein Antigravity-Lauf (Neon hoch); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertdritter Teil: Werkzeugauftrag ohne Rückkehrkern
+
+- Neuer Auftrag `erkundung/n2n/auftrag-codex-astra-werkzeug-s0.md` (Codex, Astra 6.3, medium; Wunsch von Justus): ein allgemeines Werkzeug für ⟨n,2,m⟩ bei s = 0 bzw. s ≤ 1.
+  - Prüfsteine sind ⟨5,2,5⟩ und die Gruppen K0/S1 bei m = 6, 7.
+  - Nebenfrage: Gilt die Schranke e ≤ 1 bei γ = 1, dim S = 2 allgemein?
+- `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
