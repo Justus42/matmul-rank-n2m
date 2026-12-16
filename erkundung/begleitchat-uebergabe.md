@@ -195,4 +195,9 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
   - #1390: Stapleton + 1 komplett in Lean, mit `plus_one_bundle`.
   - #1392: Fable, ⟨3,3,m⟩ ≥ 6m + 2 für m ≥ 7.
 
-  Green 69 steht in der Ideensammlung. Vergeben: Gegenlesung ⟨3,3,m⟩ an Neon. Offen für Justus: Stufe 17 jetzt mit dem Kern oder warten. Nächster LOG-Teil: der 616.
+  Green 69 steht in der Ideensammlung. Vergeben: Gegenlesung ⟨3,3,m⟩ an Neon. Offen für Justus: Stufe 17 jetzt mit dem Kern oder warten. Nächster LOG-Teil: der 616 (vergeben).
+- **16.12., 19:10:** Eingang:
+  - #1394: Grenzverschiebung, 365 von 391 Formaten verbessert, Ausnahmen in §5.
+  - #1396: Neon, ⟨3,3,m⟩ ≥ 6m + 2 trägt.
+
+  Vergeben seit 18:50: Lean-Fremdbestand an Opus (#1395). Justus will über die Stufe 17 nach dem Fremdbestand-Bericht entscheiden; bei Palomar-Stau bevorzugt er Bündelung zu einer einheitlichen Story. Er erwägt ein zweites Repo für eine parallele Einreichung. Offen: die Lizenzzeile für die Leaps-Daten in `lit/LIZENZEN.md`. Nächster LOG-Teil: der 617.
