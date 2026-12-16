@@ -8109,3 +8109,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneunundneunzigster Teil: Gerüst der Beweisfassung, Reste m = 6 und m = 7, zwei Codex-Berichte zur Steigung
+
+- Eingetragen:
+  - `erkundung/n2n/opus-beweisfassung-4m-geruest.md` (#1350)
+  - `erkundung/n2n/antigravity-rest-4m-m6-m7.md` (#1351, nicht gegengelesen): Offen bleiben 17 Zustände.
+- Abgelegt mit einer Lesenotiz (`erkundung/begleitchat-lesenotiz-codex-steigung-1352-1353.md`): zwei Codex-Berichte, die Justus außerhalb eines Begleitchat-Auftrags eingereicht hat (#1352, #1353).
+- Neue Aufträge, je eine Opus-Gegenlesung:
+  - `erkundung/n2n/auftrag-opus-gegenlesung-codex-drei-schnitte.md`
+  - `erkundung/steigung-150-31/quadratisch/auftrag-opus-gegenlesung-codex-brent-drei-projektionen.md`
+- Lesenotiz, Landkarte, `erkundung/stand.yml` (mit `raenge`: r-428 vorbehaltlich L13) und Übergabe nachgeführt.
+- Verbrauch: ein Claude-Code-Lauf (Opus), ein Antigravity-Lauf (Neon hoch), zwei Codex-Läufe (Astra, von Justus); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

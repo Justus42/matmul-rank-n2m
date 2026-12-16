@@ -354,3 +354,18 @@ Opus empfiehlt für ⟨5,2,5⟩ zwei Schritte: zuerst ZF gegenlesen, dann einen 
 - Antigravity (Neon hoch) übernimmt die rund 20 Reste der Astra-Pakete bei m = 6 und 7.
 - Opus erstellt das Gerüst einer Beweisfassung 6m + 3 für m ≥ 8, mit einem eigenen Abschnitt zu Vereinfachungen. Lean folgt erst, wenn die Geschichte stabil ist.
 - ⟨5,2,5⟩ wird zurückgestellt, bis m = 6 und 7 entschieden sind, weil das Codex-Kontingent knapp ist.
+
+## Nachtrag 16.12.2026, 12:30: Reste m = 6 und m = 7 (Antigravity), Gerüst der Beweisfassung
+
+**Antigravity, Neon hoch** (`antigravity-rest-4m-m6-m7.md`, #1351, nicht gegengelesen): 7 von 24 Zuständen fallen ganz, 10 weitere werden eingeschränkt. Offen bleiben **17**: 5 aus Paket B (m = 6 einer, m = 7 vier) und 12 aus Paket A. Neu sind die Lemmata L1–L4 (V-Fibre, T-Slice, Q10-M4). Die unbegründete Schranke e ≤ 1 hat Antigravity nicht benutzt. Für zwei konstante Zustände gibt es ein Modell mit konstantem R, ein Ausschluss muss dort also die bewegten Zeilen benutzen.
+
+**Opus, Gerüst** (`opus-beweisfassung-4m-geruest.md`, #1350): Das Gerüst liegt vor, mit Satz, Gliederung in die Teile A–G, Lemmaverzeichnis und Abhängigkeitsgraph. Die Vorschläge zur Vereinfachung, alle nur vermutet:
+- **S1:** m = 10 wird ins Schema von m = 11–15 gezogen. Spart rund 10 000 Wörter, setzt aber B5 voraus.
+- **S2:** Musterlemmata in m-Form plus eine Tabelle ersetzen die Einzelberichte für m = 8–15. Spart rund 25 000 Wörter. Die einheitliche Kettenformel ist dabei nur vermutet.
+- **S3–S7:** kleinere Kürzungen.
+- **S9:** Die Konduktorketten bleiben nötig.
+
+Dazu ein Lesebedarf L1–L16 vor einer Abnahme. Die wichtigsten Punkte:
+- L2–L9: Familie, Muster, E2–E7 und die Hüllenwerkzeuge hat außerhalb von Claude noch niemand gelesen.
+- L13: Ob die Lille-Obergrenze 51 bei m = 8 über **jedem** Körper gilt, ist ungeprüft. Bis das geklärt ist, gilt „R(⟨4,2,8⟩) = 51“ nur für die Körper, über denen die Zerlegung existiert.
+- L14: Die Restlisten müssen außerhalb von Claude unabhängig nachgerechnet werden.
