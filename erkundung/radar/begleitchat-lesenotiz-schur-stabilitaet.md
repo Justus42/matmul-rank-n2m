@@ -48,3 +48,16 @@ Bericht: `erkundung/radar/fable-schur-stabilitaet.md` (Fable, Claude-App, Lesest
 - **Methodisch.** Am weitesten trägt das Muster „Normalform durch Struktursatz, dann B4-Ableitung gegen die Normalform“. Für die Steigung über 6 fehlt der Struktursatz in der nötigen Reichweite.
 
 **Nächster Schritt:** Gegenlesung durch Opus mit Abgleich am Programm der Vorsortierung (`erkundung/n2n/auftrag-opus-gegenlesung-fable-schur.md`).
+
+## Nachtrag 16.12.2026, 17:35: Opus liest K∞, MAC-K und VOS-W
+
+**Claude Code, Opus 5.5** (`erkundung/n2n/opus-gegenlesung-fable-schur.md`, #1379). Alle drei Lemmata **tragen**.
+- **K∞:** Kneser ist auf dem Träger von T anzuwenden, nicht in ganz F^r. Das ist nur eine Präzisierung.
+- **MAC-K:** Schritt 2 stimmt. „l ≤ 3m − 13“ gilt nur für h₂ ≤ 44, für m = 6, 7 ohne Belang. Die Gotzmann-Verschärfung ist nicht nachgelesen und wird nicht gebraucht.
+- **VOS-W:** Trägt einschließlich N_τ ≤ 8, wenn τ₁ als tatsächlich angenommener Wert gewählt wird.
+
+Am Programm geprüft: Die Voraussetzungen liegen an allen 15 Zeilen vor, und Fables Tabelle stimmt. Bei (4,7,11,1,1) hat Fable recht, die Prosa der Vorsortierung ordnete es falsch ein.
+
+**Neue Zählung:** 9 Zustände fallen ganz. Offen bleiben **62 bei m = 6** (vorher 66, minus 1 durch Astra s0, minus 3) und **25 bei m = 7** (vorher 31). Die Gruppe „Kette ohne K7-Ende“ ist leer.
+
+**Nebenbefund (Opus, prüfbedürftig, §8):** Im SL-Fall ersetzt die Eigenvektorform aus Rest6 §3.2 bzw. 4212 §4.4 die Schranke P5 schon bei s ≥ 1. Trägt das, fallen bei m = 6 sechs weitere Zustände, offen blieben 56. Einer Gegenlesung außerhalb von Claude vorzulegen, gebündelt mit dem nächsten Schritt bei m = 6, 7.

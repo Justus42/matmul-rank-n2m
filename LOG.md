@@ -8235,3 +8235,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Werkzeugregister (Nachtrag), `erkundung/stand.yml`, Landkarte, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertelfter Teil: ⟨5,2,5⟩ gegengelesen, Fable-Lemmata gegengelesen, Lean E4
+
+- **Eingang:**
+  - #1379 (Opus): Gegenlesung von K∞, MAC-K und VOS-W. Bei m = 6 sind danach 62 Zustände offen, bei m = 7 noch 25.
+  - #1380 (Opus): Lean Stapleton + 1, Etappe E4, baut ohne `sorry`.
+  - #1381 (Opus): Gegenlesung der drei letzten Zustände bei ⟨5,2,5⟩. Damit gilt R ≥ 39 relativ zur Kette und zu L1–L3.
+- **Lesenotizen:** Nachträge in `erkundung/n2n/begleitchat-lesenotiz-525.md`, `erkundung/radar/begleitchat-lesenotiz-schur-stabilitaet.md` und `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`.
+- **Neue Aufträge:** `erkundung/n2n/auftrag-chatgpt-literatur-525-flaechen.md`, `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e5.md`.
+- **Nachgeführt:** `erkundung/stand.yml` (n525, r-525 unten 39 mit Marke gegengelesen, r-426, r-427), Landkarte, Werkzeugregister, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

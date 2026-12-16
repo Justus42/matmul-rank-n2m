@@ -88,3 +88,25 @@ Bei ⟨4,2,6⟩ hält auch der zusätzliche Ausschluss.
 - Lemma B1 braucht vermutlich Separabilität. Sie ist in Charakteristik 2 eigens zu prüfen.
 
 **Nächster Schritt:** Gegenlesung durch Opus (`n2n/auftrag-opus-gegenlesung-525-rest.md`). Erst danach ist „R ≥ 39“ mehr als eine Behauptung in Prosa.
+
+## Nachtrag 16.12.2026, 17:35: Opus liest die drei letzten Zustände
+
+**Claude Code, Opus 5.5** (`opus-gegenlesung-525-rest.md`, #1381). Urteile je Zustand:
+- **75: trägt.** Lemma B1 braucht keine Separabilität.
+- **82/κ2: trägt.** Der schiefe Fall und die (1,1)-Kompression ohne gemeinsamen Kern haben rk H_C ≥ 6. Bei h = 20 kommen sie deshalb nicht vor. Programme über GF(2) und GF(3) bestätigen das.
+- **71: trägt mit Reparatur:**
+  - R1: ein folgenloses Vorzeichen;
+  - R2: F-Rationalität von Γ;
+  - R3: In Charakteristik p wird über k(z^{1/q}) spezialisiert;
+  - R7: Birationalität von w.
+
+  Die Eindeutigkeit der Fläche S₀ trägt: Die acht Punkte wählen aus der Scrollfamilie das g¹₂ L ≅ O_E(2)(−p₁ − … − p₈) aus. Die Transversalität folgt aus E² = 8. Der Übergang auf eine feste Fläche folgt aus der Abgeschlossenheit.
+
+**Gesamt:** Relativ zur Ausschlusskette und zu drei Literaturbausteinen gilt **R(⟨5,2,5⟩) ≥ 39 über jedem Körper.** Die Literaturbausteine, nicht an der Quelle gelesen:
+- L1: Flächen minimalen Grades in ℙ⁴;
+- L2: Erzeugung des Ideals einer glatten rationalen Quintik in Grad ≤ 4;
+- L3: Offenheit geometrischer Integrität.
+
+Das ist Yang + 2 bei n = 5, Obergrenze 40. Marke jetzt **gegengelesen**, Autor Antigravity (Neon), Leser Opus.
+
+**Nächster Schritt:** L1–L3 an der Quelle (ChatGPT, `auftrag-chatgpt-literatur-525-flaechen.md`). Danach steht eine Literaturwache zu ⟨5,2,5⟩ ≥ 39 an. Ob die Kette in Lean geht, entscheidet Justus.
