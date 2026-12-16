@@ -47,3 +47,11 @@ Reicht die Zeit nicht, liefere in der Reihenfolge 1, 2, 3, 4.
 ## Form
 
 Bericht `erkundung/char2-allgemein/opus-roentgen-pappus.md`, erste Zeile „Außerhalb der Stufen, ungeprüft, kein Status.“ Skripte und gefundene Verfahren unter `erkundung/char2-allgemein/opus-roentgen-pappus/`. Eigener Branch von `main`, Pull Request an `main`, Titel ohne Ziffern und ohne Urteil.
+
+## Nachtrag 17.12.2026 (optional, nach Ziel 4): Ziel 5
+
+Wenn Zeit bleibt, gib für das 64er-Verfahren bei m = 13 zusätzlich aus:
+- die gemeinsame Rangverteilung (rk α_t, rk β_t, rk γ_t) über alle Terme;
+- die Dimensionen dim(J P_k) für k = 0 bis 3, soweit J und P_k aus `chatgpt-restprofile-9-11.md` eindeutig berechenbar sind.
+
+Anregung: `erkundung/char2-allgemein/gemini-m10-12-nebenanalyse.md`, Teil 3. Was nicht eindeutig definiert ist, nenne, statt es zu raten.
