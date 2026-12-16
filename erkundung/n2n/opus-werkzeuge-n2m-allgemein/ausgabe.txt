@@ -1,0 +1,81 @@
+selfcheck n = 4, m = 6..9: 307 profiles, Delta = 0 tests (STR, WS, Q, AZ) identical with vorsortierung.py: True
+selfcheck n = 4: Klein rank 5, C40 = 40, CDIM(m=9,h=17) = 3m + h = 44: True
+
+================ <5,2,5>, length 38: n = 5, m = 5, e = 3, dim K = 13, dim Q = 8
+HH bound rho+ >= 4;  Klein rank (n = 5) >= 7;  C-full kernel per D-dimension = 40
+ID 10 T2 (rho,l,h,delta,s)=(4, 4, 14, 2, 0) j=1 ups=2 lambda=4 Delta=2 gamma=[0, 1] eta=(0, 0) [any]
+    Delta=2: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 4 >= 4 (no effect)
+    branch kappa=0 t_H=None : SPEC-t t=0 (exact), gap (n-2)t-(l-rho) = 0; ZF: R not constant -> c
+    -> states (2): c
+ID 21 T1 (rho,l,h,delta,s)=(4, 5, 15, 1, 0) j=1 ups=2 lambda=3 Delta=2 gamma=[0, 1, 2] eta=(0, 0) [char2]
+    Delta=2: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 4 >= 4 (no effect)
+    branch kappa=1 t_H=None c=2, (INS): SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 2; ZF: R not constant -> c
+    -> states (3): c
+ID 52 T2 (rho,l,h,delta,s)=(4, 7, 17, 2, 0) j=1 ups=2 lambda=1 Delta=2 gamma=[0, 1, 2] eta=(0, 0) [any]
+    Delta=2: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 4 >= 4 (no effect)
+    branch kappa=1 t_H=None : SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 0; ZF: R not constant -> b
+    -> states (3): b
+ID 63 T1 (rho,l,h,delta,s)=(4, 8, 18, 1, 0) j=1 ups=2 lambda=0 Delta=2 gamma=[0, 1, 2] eta=(0, 0) [any]
+    Delta=2: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 4 >= 4 (no effect)
+    branch kappa=2 t_H=None c=2: SPEC-t t=2 (lower bound), gap (n-2)t-(l-rho) = 2; ZF: kappa=2 -> c
+    -> states (3): c
+ID 71 V  (rho,l,h,delta,s)=(5, 5, 15, 0, 0) j=0 ups=2 lambda=3 Delta=2 gamma=[0, 1, 2] eta=(0, 0) [any]
+    Delta=2: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 5 >= 4 (no effect)
+    branch kappa=0 t_H=0 c=0: SPEC-t t=0 (exact), gap (n-2)t-(l-rho) = 0; ZF: R not constant -> c
+    -> states (3): c
+ID 75 V  (rho,l,h,delta,s)=(5, 6, 17, 0, 0) j=0 ups=1 lambda=2 Delta=1 gamma=[0] eta=(0, 0) [any]
+    Delta=1: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 5 >= 4 (no effect)
+    branch kappa=1 t_H=2 c=0, dim R+=13: SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 2; ZF: R not constant -> c
+    -> states (1): c
+ID 78 V  (rho,l,h,delta,s)=(5, 7, 18, 0, 0) j=0 ups=1 lambda=1 Delta=1 gamma=[0, 1] eta=(0, 0) [any]
+    Delta=1: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 5 >= 4 (no effect)
+    branch kappa=1 t_H=3 c=0: SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 1; ZF: R not constant -> c
+    -> states (2): c
+ID 80 V  (rho,l,h,delta,s)=(5, 8, 18, 0, 0) j=0 ups=2 lambda=0 Delta=0 gamma=[0] eta=(2, 0) [any]
+    Delta=0: STR/SV/WS give d in [4,5]; tests failing: none; AZ: no effect (l-rho=3); ROW n_S,n_M,excess = (26, 12, 0)
+    branch kappa=1 t_H=3 c<=2, STATIC38: SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 0; ZF: ZF(g=12 > d<=4) -> falls
+    -> states (1): falls
+ID 80 V  (rho,l,h,delta,s)=(5, 8, 18, 0, 0) j=0 ups=2 lambda=0 Delta=1 gamma=[0, 1] eta=(1, 0) [any]
+    Delta=1: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 5 >= 4 (no effect)
+    branch kappa=1 t_H=3 c<=1: SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 0; ZF: R not constant -> b
+    -> states (2): b
+ID 80 V  (rho,l,h,delta,s)=(5, 8, 18, 0, 0) j=0 ups=2 lambda=0 Delta=2 gamma=[0, 1, 2] eta=(0, 0) [any]
+    Delta=2: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 5 >= 4 (no effect)
+    branch kappa=1 t_H=3 c=0: SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 0; ZF: R not constant -> b
+    -> states (3): b
+ID 81 V  (rho,l,h,delta,s)=(5, 8, 19, 0, 0) j=0 ups=1 lambda=0 Delta=0 gamma=[0] eta=(1, 0) [any]
+    Delta=0: STR/SV/WS give d in [4,5]; tests failing: none; AZ: no effect (l-rho=3); ROW n_S,n_M,excess = (26, 12, 0)
+    branch kappa=1 t_H=3 c<=2, STATIC38: SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 0; ZF: ZF(g=12 > d<=4) -> falls
+    -> states (1): falls
+ID 81 V  (rho,l,h,delta,s)=(5, 8, 19, 0, 0) j=0 ups=1 lambda=0 Delta=1 gamma=[0, 1] eta=(0, 0) [any]
+    Delta=1: s = 0, so NV, ZL, VZ, S43, SUP, RP-B, FR-constant, Q, TR, Q20-hull, eigenvalue, Astra §2.1/§5 have no premise; HH: rho = 5 >= 4 (no effect)
+    branch kappa=1 t_H=3 c<=1: SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 0; ZF: R not constant -> b
+    -> states (2): b
+ID 82 V  (rho,l,h,delta,s)=(5, 8, 20, 0, 0) j=0 ups=0 lambda=0 Delta=0 gamma=[0] eta=(0, 0) [any]
+    Delta=0: STR/SV/WS give d in [4,5]; tests failing: none; AZ: no effect (l-rho=3); ROW n_S,n_M,excess = (26, 12, 0)
+    branch kappa=1 t_H=3 c<=2, STATIC38: SPEC-t t=1 (exact (common row)), gap (n-2)t-(l-rho) = 0; ZF: ZF(g=12 > d<=4) -> falls
+    branch kappa=2 t_H=5 c=0: SPEC-t t=2 (lower bound), gap (n-2)t-(l-rho) = 3; ZF: kappa=2 -> c
+    -> states (1): c  [82: only the kappa = 1 branch falls]
+
+states, char != 2: 24, falling: 2, open: 22
+states, char  = 2: 27, falling: 2, open: 25
+  [any] b: 10 states: 52/D2g0, 52/D2g1, 52/D2g2, 80/D1g0, 80/D1g1, 80/D2g0, 80/D2g1, 80/D2g2, 81/D1g0, 81/D1g1
+  [any] c: 12 states: 10/D2g0, 10/D2g1, 63/D2g0, 63/D2g1, 63/D2g2, 71/D2g0, 71/D2g1, 71/D2g2, 75/D1g0, 78/D1g0, 78/D1g1, 82/D0g0
+  [any] falls: 2 states: 80/D0g0, 81/D0g0
+  [char2] c: 3 states: 21/D2g0, 21/D2g1, 21/D2g2
+
+================ A family, <3,2,10>, length 49: n = 3, m = 10, e = -1, dim K = 19, dim Q = 9
+A10 (v,g,d,e,h*,n,s)=(3, 0, 0, 0, 2, 3, 0) -> l=9, s=3, h=7, Delta=0, upsilon=0, lambda=0;  consistency {'v': True, 'hstar': True, 'x': True, 'ups_ge_Delta': True, 'dimS': True, 'dimC': True}
+B10 (v,g,d,e,h*,n,s)=(3, 0, 1, 0, 0, 4, 1) -> l=9, s=4, h=6, Delta=1, upsilon=1, lambda=0;  consistency {'v': True, 'hstar': True, 'x': True, 'ups_ge_Delta': True, 'dimS': True, 'dimC': True}
+A10: Delta = 0, so R_z is constant (point classes, n-free).  Star rank rho: L = f1(U) + f2(U) gives 2 rho >= l; delta = m - s - rho (f2 injective on ker f1).
+    rho=5: P=(5, 9, 7, 2, 3), j=2; STR/SV/WS: d in [11,3]; failing: ['STR((n-1)m-l=11 < 2d <= 6)']; SPEC-t: W 1-dim, t=4, gap=0 (always 0 at n = 3); AZ: no effect
+    rho=6: P=(6, 9, 7, 1, 3), j=1; STR/SV/WS: d in [9,5]; failing: ['STR((n-1)m-l=11 < 2d <= 10)']; SPEC-t: W 1-dim, t=3, gap=0 (always 0 at n = 3); AZ: no effect
+    rho=7: P=(7, 9, 7, 0, 3), j=0; STR/SV/WS: d in [6,7]; failing: none; SPEC-t: W 1-dim, t=2, gap=0 (always 0 at n = 3); AZ: no effect
+A10 surviving rho = 7, j = delta = 0:
+    FR: n s = 9 <= m = 10; Y_* = E(X(x)D) has dim 9 (A frame: dim HP1 = 9)
+    Q (Sym^2 X (x) D): 18 <= m + l = 19 (A frame: L = dim HP2 = 18 at 2 != 0); not full (gap 1), so the C40/BEXT boundary case does not arise
+    Lambda^2 X (x) D in syzygy: 9 <= 11; h* = 2
+    CDIM: dim C = (n-1)m + h = 27;  ker(X(x)Sym2X(x)D -> Sym3X(x)D) = 24;  external commutations needed: 3 = dim Lambda^2 X = 3  (Klein analogue at n = 3: every bivector decomposable, rank 3)
+    ROW: n_S, n_M, excess = (38, 11, 0)  (A frame: |Y| = 38, |Omega| = 11)
+    AZ: l - rho = 2: no effect;  ZF: n = 3, generic W are lines and do not meet: n <= 4: two generic W do not meet
+
