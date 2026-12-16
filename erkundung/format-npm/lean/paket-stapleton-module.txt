@@ -30,3 +30,9 @@ format-npm/lean/paket-stapleton/PlusOneBasis.lean
 # und B_* ≥ 0
 format-npm/lean/paket-stapleton/PlusOneBudget.lean
 format-npm/lean/paket-stapleton/PlusOneDual.lean
+
+# Etappe E3: (9) je Ableitung und gewichtete Quadriken, generischer Punkt mit a Ableitungen
+# (QuadPolar, SN1/SN2 dort), Rückkehrabbildungen, Zweikernbarriere, (P_s), (10), (11)
+format-npm/lean/paket-stapleton/PlusOneQuadric.lean
+format-npm/lean/paket-stapleton/PlusOneGeneric.lean
+format-npm/lean/paket-stapleton/PlusOneBarrier.lean

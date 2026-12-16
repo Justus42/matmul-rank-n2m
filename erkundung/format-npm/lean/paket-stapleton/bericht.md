@@ -161,3 +161,125 @@ Zusammen also noch etwa 3 000–4 800 Zeilen in 5–8 Sitzungen. Die Unsicherhei
 - Die Lean-Dateien sind ungeprüft. Ihre Aussagen sind Hilfssätze im Rahmen von S1, nicht der Endsatz. Die Docstrings nennen die Vorlage jedes kopierten Satzes.
 - `PlusOneBasis` importiert `YangBounds.N4Basis` aus `paket-n4` (Erkundung, ungeprüft). Damit hängt das Paket an diesem Paket und an `paket-quadrat`/`paket-rechteck`.
 - Im Scratchpad der Sitzung liegen nur die Toolchain und die Bauprotokolle, nichts davon im Repo.
+
+## Etappe E3
+
+Auftrag: `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e3.md`. Claude Code, Opus 5.5. Außerhalb der Stufen, ungeprüft, kein Status.
+
+### E3.0 Lesestand, Gelesenes, Abgrenzung
+
+- **Lesestand:** `7f753fc3dff08e5c1c35b285628926dff9573024`, der erste Commit auf `main`, der die Auftragsdatei enthält. Auf `main` kam er mit dem Merge `e9fa6c6` (Pull Request #1374). Mein Zweig geht vom späteren `main`-Stand `969e374` ab. Die Commits dazwischen ändern nur Dateien unter `erkundung/radar/` und `erkundung/stand.yml`, nichts, was dieses Paket berührt.
+- **Gelesen:**
+  - `CLAUDE.md` (in der Sitzung eingeblendet) und die Auftragsdatei.
+  - Dieser Bericht (E1/E2).
+  - S1 ganz (`erkundung/format-npm/chatgpt-stapleton-plus-eins.md`).
+  - Aus dem Plan `opus-buendelung-stapleton-yang.md` die Abschnitte §3.3, §4 und §5. Der Auftrag verweist auf „§5“. Die Etappenliste steht dort in §4.2, §5 behandelt Stapleton + 2. Ich habe mich nach §4.2 gerichtet.
+  - Die Vorlagen `paket-quadrat/SquareGeneric.lean`, `paket-rechteck/RectGeneric.lean`, `RectKern.lean` (`identD_rect`, `polar_return`), `RectFamily.lean`, `paket-n4/N4Quadric.lean` und `N4Barrier.lean`.
+  - Die eigenen Dateien aus E1/E2.
+  - Aus dem Hauptbaum, nur lesend, die Signaturen von `IsDeriv` (`SatzC444Kern.lean`), `changeBasis` (`YangN3Teil2.lean`) und `BilinearAlgorithm.baseChange` (`YangN3Teil1.lean`).
+- **Nicht gelesen:** `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/` und `archiv/`. `versuche/` habe ich nicht erneut durchsucht; der E1/E2-Lauf hatte dort nichts Einschlägiges gefunden. Aus dem Projektgedächtnis wurde mir nichts eingeblendet.
+- **Keine Fremdmodelle, keine Subagenten.** Jeder lokale `lake build` lief unter 30 Minuten.
+- **Zeit:** Die Uhr des Containers lief in dieser Sitzung nicht verlässlich. `date` zeigte zwischen dem ersten und dem letzten Aufruf nur gut zehn Minuten. Nach meiner Schätzung blieb der Lauf unter den zwei Sitzungsstunden des Auftrags. Messen konnte ich das nicht.
+
+### E3.1 Neue Dateien
+
+Alle neu unter `erkundung/format-npm/lean/paket-stapleton/`. Jede beginnt mit `module`. Unter `lean/` habe ich nichts geändert. Von den E1/E2-Dateien ist nur die Bauliste ergänzt (drei Zeilen und ein Kommentar), keine `.lean`-Datei.
+
+| Datei | Zeilen | Inhalt |
+|---|---:|---|
+| `PlusOneQuadric.lean` | 429 | (9) je Ableitung (`polar_return_gen`), Polaridentität mit mehreren Ableitungen (`polar_zero_gen`), `QuadPolar` mit p = a + 1 Zeilen, `quad_vanish`, `quadric_injective` (gewichtete Quadriken) |
+| `PlusOneGeneric.lean` | 590 | generischer Punkt: Funktionenkörper `GField K d a` in den Einträgen von S ((d+1)×(d+1)) und T ((a+1)×(a+1)), `genAlg`, Ableitungen `Dg` = ∂/∂T₀ⱼ, `quadPolar_genAlg`, `genSN1`, `genSN2` |
+| `PlusOneBarrier.lean` | 581 | Rückkehrabbildungen nach U (`exists_family`, `family_injective`, `IsFamily`), Zweikernbarriere, (P_s), (10), Kopplung (11), dazu dieselben Sätze am generischen Punkt |
+| `../paket-stapleton-module.txt` | +6 | Bauliste: Etappe E3 |
+
+### E3.2 Was formalisiert ist
+
+| S1 | Lean | Herkunft |
+|---|---|---|
+| generischer Punkt mit a Ableitungen ∂/∂T₀ᵢ | `PlusOneGeneric`: `GPoly`, `GField`, `xg`, `Sg`, `Tg`, `prow`, `φ0`, `ψ`, `Dg`, `isDeriv_Dg`, `Dg_xg`, `genAlg`, `genAlg_aform`, `genAlg_beta` | Kopie von `SquareGeneric` (Abschnitte `Generic`, `Derivation`) mit `Var d` → `PlusOne.Var d a` (aus E1) und `Fin 2` → `Fin (a+1)`; `genAlg` wie `Rect.genAlgR` |
+| (SN) am generischen Punkt | `genSN1`, `genInj`, `genSN2` | Kopie von `Rect.genSN1R`, `genInjR`, `genSN2R`; `lmap`, `lmap_injective`, `exists_vecMul_ne_zero'` aus `PlusOneNormal` (E1) |
+| (9) je Ableitung | `polar_return_gen`: ∑_t D(μ_t) α_t(x pᵀ) α_t(x' pᵀ) C_t = −(x' ⊗ (Dp)·R(x) + x ⊗ (Dp)·R(x')) | neu, Verallgemeinerung von `Rect.polar_return` auf eine beliebige rechte Eingabe R(x) mit p·R(x) = 0; Hilfssätze `form_deriv`, `vecMul_deriv`, `identD_gen` |
+| (T + Tᵀ)(π_i E_η)ᵀ = 0 für alle i ⇒ T + Tᵀ = 0 | `polar_zero_gen` | neu; Muster `N4.polar_zero` |
+| gewichtete Quadrikeninjektivität (auch Char 2) | `QuadPolar`, `span_active_eq_top`, `quad_vanish`, `quadric_injective` | Kopie aus `N4Quadric`, Y → U |
+| QuadPolar am generischen Punkt | `quadPolar_genAlg`, mit `eq_zero_of_rows` | neu; Muster `N4.quadPolar_genAlgR` |
+| Rückkehrabbildung E_η für η ∈ D_R, injektiv, E_η x₀ = η | `IsFamily`, `kerR`, `exists_family`, `family_injective`, `isFamily_mu`, `family_zero` | Kopie aus `RectFamily`/`N4Barrier`, Y → U; `family_zero` neu |
+| Rückkehrbilder zweier Kernvektoren: Schnitt ≤ 1 | `two_kernel_barrier` | Kopie von `N4.two_kernel_barrier`; `N4.proportional_of_polar` und `N4.exists_dual_one_zero` per Import unverändert |
+| dim 𝒜B(D') ≥ s + 2n − 3 | `finrank_prodSpan_ge_of_pair`, `multi_kernel_bound` | Kopie aus `N4Barrier` |
+| (10): s ≥ 2 ⇒ k ≥ 2d − 1 | `kernel_bound`: s + 2d ≤ a·m + 1 | Kopie von `N4.kernel_bound`, m → a·m |
+| (11): f_i G_j = f_j G_i | `family_comm` (vor dem Quotienten: f_i(E_η e_j) = f_j(E_η e_i)), `Fq_family_comm` (mit F_i = π ∘ f_i) | neu |
+| am generischen Punkt jeder Zerlegung | `gen_two_kernel_barrier`, `gen_multi_kernel_bound`, `gen_kernel_bound` (Voraussetzung: alle α_t ≠ 0) | neu, nur Zusammensetzung |
+
+**Abweichungen von S1.**
+
+1. **Generischer Punkt statt K(z₁, …, z_a).** S1 setzt P₀ = (1, z), v_i = e_i − z_i e₀, also (∂_i P₀)·v_j = δ_ij. Hier ist p die Zeile 0 der generischen Matrix T, und die inneren Spalten sind die Spalten 1, …, a von T⁻¹. Die Ableitungen sind D_i = ∂/∂T_{0,i+1}. So machen es auch die Pakete `paket-quadrat`, `paket-rechteck` und `paket-n4` mit einer Ableitung.
+2. **Keine a×a-Determinante.** E1/E2 erwartete, dass die Injektivitätsbedingung eine a×a-Determinante wird (dort §6). Gebraucht wird nur dies: Verschwinden die Zeilen 1, …, a von T⁻¹M und die Zeile 0 von M, so ist M = 0, weil T₀₀ ≠ 0 (`eq_zero_of_rows`). Das ist kürzer als eine Jacobi-Identität für Minoren von T⁻¹.
+3. **(9) für eine beliebige rechte Eingabe.** S1 differenziert B_{E_η x} mit ∂_i v_j = −δ_ij v₀. `polar_return_gen` braucht nur p·R(x) = 0 für alle x und die Ableitung davon. Der Term mit der Ableitung von x fällt wie bei `Rect.polar_return` heraus. Damit gilt (9) gleich für beliebige x, x' und nicht erst für eine konstante Basis.
+4. **Spann statt surjektiver Verkettung.** Die Linearformen x ↦ ((D_i p)·R(x))_l für alle i und l spannen X*, weil ihr gemeinsamer Kern null ist. Die Polarvektorabbildung ist linear in der Form, also verschwindet sie überall.
+5. **(11) ohne eigenen Quotienten U'.** `Fq_family_comm` steht mit den F_i aus E1, die nach J abbilden. Da jedes F_i auf D_R verschwindet, ist das die Gleichung f_i G_j = f_j G_i auf U' = U/D_R. Ein eigener Typ U' ist nicht eingeführt.
+6. **Name `kerR`.** Der gemeinsame Kern D_R heißt hier `kerR`. Er ist definitorisch gleich `PlusOneBasis.commonKer` aus E1. Der alte Name hätte beim gemeinsamen Import im Axiom-Check zu einem Namenskonflikt geführt; `PlusOneBarrier` importiert `PlusOneBasis` nicht.
+
+### E3.3 `#print axioms`
+
+Ausgabe von `gen-axioms`/`axiom-report` (lokal, wie im Workflow): 574 Sätze in 20 Modulen. Davon sind 132 in den drei neuen Modulen: `PlusOneQuadric` 20, `PlusOneGeneric` 47, `PlusOneBarrier` 65. `AXIOM-SUMMARY|theorems=574|nonstandard=0`: Kein Satz hängt von einem Axiom außer `propext`, `Classical.choice` und `Quot.sound` ab. Die tragenden Sätze:
+
+| Modul | Satz | Axiome |
+|---|---|---|
+| PlusOneQuadric | `form_deriv`, `polar_return_gen`, `polar_zero_gen`, `span_active_eq_top`, `quad_vanish`, `quadric_injective` | propext, Classical.choice, Quot.sound |
+| PlusOneGeneric | `det_Tg_ne_zero`, `isDeriv_Dg`, `Dg_xg`, `genAlg_aform`, `eq_zero_of_rows`, `quadPolar_genAlg`, `genSN1`, `genSN2` | propext, Classical.choice, Quot.sound |
+| PlusOneBarrier | `psi_nonsing`, `exists_family`, `family_injective`, `two_kernel_barrier`, `finrank_prodSpan_ge_of_pair`, `multi_kernel_bound`, `kernel_bound`, `family_comm`, `Fq_family_comm`, `family_zero`, `gen_two_kernel_barrier`, `gen_multi_kernel_bound`, `gen_kernel_bound` | propext, Classical.choice, Quot.sound |
+
+### E3.4 Bauweg
+
+**Lokal.** Toolchain `leanprover/lean4:v4.36.0` aus dem GitHub-Release. Ich habe den elan-Installer aus dem elan-Release benutzt und die Toolchain mit `elan toolchain link` eingebunden. Entpackt habe ich `.tar.zst` mit dem Python-Paket `zstandard`, weil `unzstd` fehlte. Mathlib kam über `lake exe cache get`. Danach liefen die Schritte des Workflows mit dem Skript des Repos auf einem sauberen `lean/YangBounds/`:
+
+```
+python3 ../.github/scripts/erkundung_pakete.py stage ../erkundung/format-npm/lean/paket-stapleton-module.txt .. modules.txt
+lake build $(cat modules.txt)                       # Build completed successfully (4281 jobs)
+python3 ../.github/scripts/erkundung_pakete.py sorry-check modules.txt build.txt   # SORRY-COUNT|0
+python3 ../.github/scripts/erkundung_pakete.py gen-axioms modules.txt PaketAxioms.lean
+lake env lean PaketAxioms.lean > axioms.txt
+python3 ../.github/scripts/erkundung_pakete.py axiom-report modules.txt axioms.txt  # AXIOM-SUMMARY|theorems=574|nonstandard=0
+```
+
+Die kopierten Dateien unter `lean/YangBounds/` habe ich danach wieder entfernt. Es gibt kein `sorry`, kein `native_decide` und keine eigenen Axiome.
+
+**Bauliste:** Die drei neuen Dateien stehen in der Reihenfolge `PlusOneQuadric`, `PlusOneGeneric`, `PlusOneBarrier` hinter E2. Der Workflow und `erkundung_pakete.py` bleiben unverändert: Der Matrixeintrag `paket-stapleton` und die Auslöserpfade aus E1/E2 decken neue Dateien unter `paket-stapleton/` schon ab.
+
+**Actions:** Den Lauf auf dem Pull Request trage ich nach, sobald er durch ist (§E3.7).
+
+### E3.5 Stand
+
+**Gebaut, ohne `sorry`:** alle Punkte der E3-Liste des Auftrags.
+
+- Der generische Punkt mit (a+1)×(a+1)-Matrix T und a Ableitungen. Dazu kommt (SN) dort, also `genSN1` und `genSN2`; damit ist die E1-Lücke aus §6 geschlossen.
+- Die Rückkehrabbildungen nach U.
+- (9) je Ableitung.
+- Die gewichteten Quadriken.
+- Die Zweikernbarriere.
+- (10) und (11).
+
+Alles gilt am generischen Punkt jeder Zerlegung mit lauter von null verschiedenen linken Formen, über jedem Körper K (`gen_kernel_bound` u. a.).
+
+**Was zu E3 noch fehlt:**
+
+1. **Der Gleichheitsfall von (10).** Bei k = 2d − 1 und s ≥ 2 gilt 𝒜B(D_R) = B, und die G_i spannen U'. S1 braucht das nur in §7 (⟨4,3,m⟩), also in E5. Ich schätze 100–200 Zeilen. Dazu gehören Lemma (P_s) mit Gleichheit und die Aussage „die Rückkehrbilder aller x, η erzeugen B“.
+2. **Zusammenspiel mit der Basiswahl aus E1.** S1 wählt x₁ mit maximalem Rang von F_x und ergänzt zu einer Basis. In E1 ist das die Invarianz von l, h, D_R, ρ unter `starFamily` (`PlusOneBasis`), ohne den Algorithmus zu ändern. Ob die Sätze dieses Laufs für die dort gewählte Basis gebraucht werden oder ob die Invarianzsätze genügen, entscheidet sich in E4. Möglicherweise braucht es noch, dass `QuadPolar` unter einem Basiswechsel in X erhalten bleibt. Das ist nicht formalisiert.
+
+**Was mit E2 schon zusammenpasst:** Die E2-Sätze (`mul_budget_num`, `dual_budget_num`, `dual_rest_nonneg`, `master_inequality`) setzen nur SN1 voraus und gelten damit über `genSN1` auch für `genAlg alg`. Der ganze Beweis kann also an einem einzigen Algorithmus über `GField K d a` laufen. Das ist ein unendlicher Körper, der Übergang für E6 ist damit vorgezeichnet. E4 habe ich nicht begonnen.
+
+### E3.6 Aktualisierte Schätzung
+
+E3 umfasste in diesem Lauf 1 600 Zeilen in drei Dateien. Etwa 1 100 Zeilen davon sind Kopien mit Y → U, `Fin 2` → `Fin (a+1)` und `Var d` → `Var d a`; sie liefen mit wenigen Namens- und Bindungskorrekturen durch. Neu sind rund 500 Zeilen: (9) für beliebige rechte Eingaben, die Polaridentität mit mehreren Ableitungen, `quadPolar_genAlg` mit `eq_zero_of_rows` und (11). Die in E1/E2 erwartete a×a-Determinante entfiel. E3 war damit billiger als geschätzt: ein Lauf statt zwei bis drei.
+
+| Etappe | Inhalt | Schätzung |
+|---|---|---|
+| E3 (Rest) | Gleichheitsfall von (10): 𝒜B(D_R) = B, G_i spannen U' | 100–200 Zeilen, Teil des nächsten Laufs |
+| E4 | (7w) über Lemma 8 (Zerlegung row M = R^{⊕a} ⊕ C, ι₁*), (8), (12), (13), Ausschluss (d,a) ≠ (3,2); dazu die Verbindung der E1-Basiswahl mit `genAlg` | 500–800 Zeilen, ein Lauf |
+| E5 | ⟨4,3,m⟩: Büschelnormalform, q ∈ {2,3,4}, Anbindung an `paket-n4` (`coupling_bound`, Gerade T, `star_line_inv`) | 800–1 500 Zeilen, 2 Läufe |
+| E6 | Endsatz (über `genAlg`, `removeZeroAlpha`), Brücke zu `MatMulRank`, Transposition, Lösungsdatei, Comparator-Konfiguration | 200–400 Zeilen, unter einem Lauf |
+
+Zusammen bleiben etwa 1 600–2 900 Zeilen in 4–5 Läufen. Die Unsicherheit liegt jetzt vor allem in E5 und in der Frage aus §E3.5 Punkt 2.
+
+### E3.7 Actions
+
+Wird nach dem Lauf auf dem Pull Request ergänzt.
