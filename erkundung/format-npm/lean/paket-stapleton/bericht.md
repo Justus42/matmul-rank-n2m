@@ -540,3 +540,130 @@ Die Unsicherheit liegt jetzt vor allem in Punkt 2. Die Brücke zu `MatMulRank` h
 ### E5.6 Actions
 
 Workflow `Lean build (erkundung n2n)` auf Pull Request #1384, Lauf 49849472239, Job `Build paket-stapleton and report axioms` (153604455168): `success`. Gebaut wurde der Merge-Commit `fe4be60e7e621ab1c35e060ec4cdd15326586fbb`, also Commit `065b148` auf `main` `75dfb49`. `main` war inzwischen von `20c30ef` auf `75dfb49` (#1383) vorgerückt; die Commits dazwischen berühren weder `erkundung/format-npm/lean/` noch `.github/`. Das Protokoll zeigt `Build completed successfully (4297 jobs)`, `SORRY-COUNT|0` und `AXIOM-SUMMARY|theorems=877|nonstandard=0`, wie lokal. Die vier anderen Pakete des Workflows bauten im selben Lauf ebenfalls (`success`). Spätere Commits auf dem Zweig ändern nur diesen Bericht.
+
+## Etappe E6
+
+Auftrag: `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e6.md`. Claude Code, Opus 5.5. Außerhalb der Stufen, ungeprüft, kein Status.
+
+### E6.0 Lesestand, Gelesenes, Abgrenzung
+
+- **Lesestand:** `ac600737c1fc2c4756787cdd11320d3b5673e521`, der erste Commit auf `main`, der die Auftragsdatei enthält. Mein Zweig `claude/loving-faraday-eqkrz6` geht von `003a9a3` ab (Merge von #1388), dem Stand von `main` bei Beginn. Die Commits zwischen beiden Ständen ändern unter `erkundung/format-npm/lean/` nichts.
+- **Gelesen:**
+  - `CLAUDE.md` (in der Sitzung eingeblendet) und die Auftragsdatei.
+  - Dieser Bericht, zuerst §E5.5, dazu §0–§4 und §E3.4.
+  - `PlusOneStatements.lean` ganz, aus `PlusOneLast.lean` und `PlusOneExclusion.lean` die Signaturen von `gen_exclusion`, `gen_last_exclusion` und `gen_general_exclusion`.
+  - Aus dem Hauptbaum nur lesend: `lean/YangBounds/Basic.lean` (Definitionen, `entryForm`, `le_tensorRank_iff`), aus `lean/YangBounds/YangN3Teil2.lean` `removeZeroAlpha` mit seinen zwei Sätzen, aus `lean/MatMulRank/Solution.lean` `tensorRank_eq_yangBounds`, `lean/comparatorBundle.json` und den Kopf von `.github/workflows/comparator.yml`.
+  - Erkundung: `paket-buendel/BundleSolution.lean` ganz, `paket-buendel-astra/BundleSymmetric.lean`, aus `paket-n4/N4Large.lean` `n4_rank_ge`, `paket-19/comparatorBundle.json` mit dem Abschnitt dazu in `bericht-19.md`, die Baulisten `paket-425-module.txt` und `paket-n4-module.txt`, den Kopf von `.github/scripts/erkundung_pakete.py`.
+  - Aus `erkundung/format-npm/opus-buendelung-stapleton-yang.md` den §7 (Lean-Entwurf).
+- **Nicht gelesen:** `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/` und `archiv/`. Aus dem Projektgedächtnis wurde mir nichts eingeblendet. `versuche/` habe ich nicht erneut durchsucht.
+- **Keine Fremdmodelle, keine Subagenten.** Jeder lokale `lake build` lief unter 30 Minuten (der längste rund zwei Minuten).
+- **Zeit:** Nach der Uhr des Containers lief die Arbeit von 17:08 bis etwa 17:30 UTC, also deutlich unter den zwei Sitzungsstunden des Auftrags.
+
+### E6.1 Neue Dateien
+
+| Datei | Zeilen | Inhalt | sha256 |
+|---|---:|---|---|
+| `PlusOneEnd.lean` | 137 | Nullprodukte weglassen, Auffüllen (`padOne`, `pad`, `pad_alpha_ne_zero`), Schranke für jede Zerlegung (`bound_algorithm`), für `YangBounds.tensorRank` (`plus_one_rank_ge`, `stapleton_rank_ge`) | `33ede88a…1440` |
+| `PlusOneSolution.lean` | 47 | Lösungsdatei: `MatMulRank.stapleton_plus_one_all` ohne `sorry`, über die Brücke `MatMulRank.tensorRank_eq_yangBounds` | `3099fae1…fbf4` |
+| `PlusOneConsequences.lean` | 98 | Folgerungen aus Plan §7: `BilinearAlgorithm.transp`, `tensorRank_transpose`, `stapleton_plus_one_symmetric`, `stapleton_plus_one_prose` | `0f8f32a8…8176` |
+| `PlusOneBundle.lean` | 37 | `plus_one_bundle` (Plan §7), mit `yang_plus_one_all` aus `paket-buendel/BundleSolution.lean` | `decd53af…a7a0` |
+| `comparatorStapleton.json` | 6 | Comparator-Konfiguration für das Paar Aussagen-Datei/Lösungsdatei | `c7f5bb30…79d` |
+| `../paket-stapleton-module.txt` | +36 | Bauliste: E6-Dateien und die Abhängigkeiten von `BundleSolution.lean` | `f254c759…c6e7` |
+
+Jede `.lean`-Datei beginnt mit `module`. Unter `lean/` habe ich nichts geändert. Von den Dateien aus E1 bis E5 ist nur die Bauliste ergänzt, keine `.lean`-Datei, auch nicht `PlusOneStatements.lean`. Workflow und `erkundung_pakete.py` bleiben unverändert.
+
+### E6.2 Was formalisiert ist
+
+**Punkt 1: Nullprodukte.** `bound_algorithm` wendet `YangN3Teil2.removeZeroAlpha` an. Die Sätze `removeZeroAlpha_alpha_ne_zero` und `removeZeroAlpha_length_le` liefern eine Zerlegung der Länge r′ ≤ r mit lauter α_t ≠ 0. Damit die Instanzen der Filtermenge nicht aufeinandertreffen, läuft der Schluss über eine Hilfsaussage `key`, die für jede Länge r′ ≤ r gilt. Die Kardinalität wird dabei nicht ausgeschrieben.
+
+**Punkt 2: Längen unter (n+p)m.** Ich fülle auf, wie in §E5.5 vorgeschlagen. `padOne` hängt einen Summanden (α, β, C) = (`entryForm 0 0`, 0, 0) vorn an (`Fin.cons`). Sein Beitrag zur Brent-Summe ist α(A)·0·0 = 0, und `correct` folgt aus `Fin.sum_univ_succ` und `simp`. `pad alg k` wiederholt das k-mal. `pad_alpha_ne_zero` zeigt: Hat die Ausgangszerlegung lauter α_t ≠ 0, so auch die aufgefüllte, denn `entryForm 0 0 ≠ 0` (`entryForm_zero_ne_zero`, ausgewertet an der Einsmatrix).
+
+**Verträglichkeit mit `genSN1`.** `gen_exclusion` braucht über `genSN1` nur α_t ≠ 0 für jedes t. Die aufgefüllte Zerlegung erfüllt das, ganz gleich, wie β_t aussieht. Die übrigen Voraussetzungen von `gen_exclusion` (`genSN2`, `quadPolar_genAlg`) stellt der Satz selbst am generischen Punkt her, für jede Zerlegung. Die Reihenfolge ist daher: erst `removeZeroAlpha`, dann `pad`. Bei umgekehrter Reihenfolge würde `removeZeroAlpha` die aufgefüllten Summanden behalten, denn ihr α ist nicht null. Auch das ginge, wäre aber umständlicher.
+
+**Schluss** (`bound_algorithm`). Sei N = (d+1+(a+1))·m, und angenommen r < N + d. Nach Punkt 1 gibt es r′ ≤ r. Fülle mit N − r′ Summanden auf (natürliche Subtraktion). Die neue Länge ist r′ + (N − r′) = N + e mit e = r′ + (N − r′) − N. Ist r′ ≤ N, so ist e = 0. Sonst ist e = r′ − N ≤ r − N < d. In beiden Fällen gilt e + 1 ≤ d, denn d ≥ 3. `gen_exclusion` gibt den Widerspruch. Beide Ungleichungen schließt `omega`.
+
+**Schranke für den Rang.** `plus_one_rank_ge` folgt aus `le_tensorRank_iff`, wie `N4.n4_rank_ge`. `stapleton_rank_ge` setzt n = d + 1 und p = a + 1 und ist die Aussage des Endsatzes für `YangBounds.tensorRank`.
+
+**Punkt 3: Brücke und Endsatz.** Die Brücke gibt es schon: `MatMulRank.tensorRank_eq_yangBounds` (`lean/MatMulRank/Solution.lean`) gilt für jede innere Dimension. `BundleSolution.lean` und `RectSolution.lean` benutzen sie ebenso. `PlusOneSolution.lean` folgt dem Muster von `BundleSolution.lean`: Es importiert `MatMulRank.Definitions`, `MatMulRank.Solution` und `YangBounds.PlusOneEnd`, nicht aber die Aussagen-Datei, denn es erklärt denselben Namen. Der Beweis ist `rw [tensorRank_eq_yangBounds]` und dann `stapleton_rank_ge`. Eine neue Brücke war nicht nötig.
+
+**Abgleich der Aussage.** Die Kopfzeilen des Satzes stimmen in beiden Dateien zeichengleich überein (`diff`). Außerdem habe ich lokal zwei Prüfdateien im Scratchpad übersetzt, eine mit `import YangBounds.PlusOneStatements`, eine mit `import YangBounds.PlusOneSolution`. Beide enthielten `set_option pp.all true`, `#check @MatMulRank.stapleton_plus_one_all`, `#print MatMulRank.BilinearAlgorithm` und `#print MatMulRank.tensorRank`. Die beiden Ausgaben (je 388 Zeilen) sind gleich (`diff` leer). Die Aussagen-Datei habe ich dafür als `YangBounds.PlusOneStatements` gebaut. Sie warnt wie erwartet nur in Zeile 97 vor `sorry`. Den Comparator selbst habe ich nicht ausgeführt.
+
+**Punkt 4: Comparator-Konfiguration** `comparatorStapleton.json`. Felder und Reihenfolge folgen `lean/comparatorBundle.json` und `paket-19/comparatorBundle.json`:
+
+```json
+{
+  "challenge_module": "YangBounds.PlusOneStatements",
+  "solution_module": "YangBounds.PlusOneSolution",
+  "theorem_names": ["MatMulRank.stapleton_plus_one_all"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
+```
+
+Die Modulnamen sind die, unter denen der Erkundungsbau die Dateien übersetzt (`lean/YangBounds/<Name>`). Für den Hauptbaum sind sie umzustellen, siehe §E6.6. Die Konfiguration steht in keinem Workflow. `comparator.yml` liest nur Dateien unter `lean/`.
+
+**Folgerungen aus Plan §7** (eigene Dateien, nicht in der Aussagen-Datei). `PlusOneConsequences.lean` übernimmt den Entwurf aus §7 mit denselben Namen und Beweisen. Neu ist nur, dass `stapleton_plus_one_all` jetzt der bewiesene Satz aus `PlusOneSolution.lean` ist statt eines Kopfes mit `sorry`. Der Entwurf lief ohne Änderung durch. Den Import `Mathlib.Data.Matrix.Basic` für `Matrix.transpose_sum` liefert `MatMulRank.Solution` mit.
+
+- `tensorRank_transpose`: R(⟨n,p,m⟩) = R(⟨m,p,n⟩) für jedes p.
+- `stapleton_plus_one_symmetric`: nm + p·max(n,m) + min(n,m) ≤ R(⟨n,p,m⟩) + 1 für n, m ≥ 4 und p ≥ 3.
+- `stapleton_plus_one_prose`: die Prosa-Fassung (S+1). Ihre Bedingung (p−1)m ≥ n−1 wird nicht benutzt.
+
+`plus_one_bundle` braucht `yang_plus_one_all` und steht deshalb in `PlusOneBundle.lean`. Diese Datei importiert `YangBounds.BundleSolution` unverändert. Dafür nimmt die Bauliste 22 weitere Dateien aus `paket-n4`, `paket-425`, `paket-quadrat`, `paket-rechteck` und `paket-buendel` auf. Sie sind unverändert und stehen in der Bauordnung von `paket-425-module.txt`. Es ist genau die Importhülle von `BundleSolution.lean`, ohne die Dateien, die schon in der Liste stehen. Ermittelt habe ich sie mit einem kurzen Skript über die `import`-Zeilen.
+
+### E6.3 `#print axioms`
+
+Der Endsatz, aus dem Bauprotokoll (`#print axioms` am Ende von `PlusOneSolution.lean`):
+
+```
+'MatMulRank.stapleton_plus_one_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Ausgabe von `gen-axioms`/`axiom-report`, lokal wie im Workflow: `AXIOM-SUMMARY|theorems=1646|nonstandard=0`. Das sind 53 Module, darunter die 22 neu aufgenommenen Abhängigkeiten. Kein Satz hängt von einem anderen Axiom als `propext`, `Classical.choice` und `Quot.sound` ab. Die tragenden Sätze:
+
+| Modul | Satz | Axiome |
+|---|---|---|
+| PlusOneEnd | `entryForm_zero_ne_zero`, `padOne_alpha_ne_zero`, `pad_alpha_ne_zero`, `bound_algorithm`, `plus_one_rank_ge`, `stapleton_rank_ge` | propext, Classical.choice, Quot.sound |
+| PlusOneSolution | `MatMulRank.stapleton_plus_one_all` | propext, Classical.choice, Quot.sound |
+| PlusOneConsequences | `MatMulRank.tensorRank_transpose`, `MatMulRank.stapleton_plus_one_symmetric`, `MatMulRank.stapleton_plus_one_prose` | propext, Classical.choice, Quot.sound |
+| PlusOneBundle | `MatMulRank.plus_one_bundle` | propext, Classical.choice, Quot.sound |
+
+### E6.4 Bauweg und Actions-Lauf
+
+**Lokal.** Die Toolchain wie in §E3.4: `leanprover/lean4:v4.36.0` aus dem GitHub-Release, entpackt mit dem Python-Paket `zstandard`, eingebunden mit `elan toolchain link`. Mathlib kam über `lake exe cache get`. Dann liefen die Schritte des Workflows auf einem sauberen `lean/YangBounds/`:
+
+```
+python3 ../.github/scripts/erkundung_pakete.py stage ../erkundung/format-npm/lean/paket-stapleton-module.txt .. modules.txt
+lake build $(cat modules.txt)                       # Build completed successfully (4691 jobs)
+python3 ../.github/scripts/erkundung_pakete.py sorry-check modules.txt build.txt   # SORRY-COUNT|0
+python3 ../.github/scripts/erkundung_pakete.py gen-axioms modules.txt PaketAxioms.lean
+lake env lean PaketAxioms.lean > axioms.txt
+python3 ../.github/scripts/erkundung_pakete.py axiom-report modules.txt axioms.txt  # AXIOM-SUMMARY|theorems=1646|nonstandard=0
+```
+
+Zuerst lief der Bau nur mit `PlusOneEnd` und `PlusOneSolution` (4327 Jobs, `SORRY-COUNT|0`, `AXIOM-SUMMARY|theorems=893|nonstandard=0`), danach mit den Folgerungen. Die kopierten Dateien unter `lean/YangBounds/` habe ich danach wieder entfernt. Es gibt kein `sorry` außer im Endsatz der Aussagen-Datei, kein `native_decide` und keine eigenen Axiome.
+
+**Actions:** siehe §E6.7.
+
+### E6.5 Stand
+
+**Gebaut, ohne `sorry`:** alle vier Punkte des Auftrags und die Folgerungen aus Plan §7. Das sind `removeZeroAlpha` im Schluss, das Auffüllen bis (n+p)m, der Endsatz `MatMulRank.stapleton_plus_one_all` in der Lösungsdatei mit der vorhandenen Brücke und die Comparator-Konfiguration. Dazu kommen `tensorRank_transpose`, `stapleton_plus_one_symmetric`, `stapleton_plus_one_prose` und `plus_one_bundle`. Die Etappen E1 bis E6 sind damit gebaut. Das ist eine Aussage über den Bau. Den Status setzt nach CLAUDE.md nicht dieser Bericht.
+
+E6 umfasste 319 Zeilen Lean in vier Dateien, davon 137 Zeilen für den eigentlichen Schluss. Die Schätzung aus §E5.5 lag bei 200–400 Zeilen in einem Lauf. Punkt 2, den §E5.5 als unsicher nannte, ging ohne Hürde: Das Auffüllen braucht nur α_t ≠ 0, und genau das verlangt `genSN1`.
+
+**Offen:**
+- Der Comparator ist nicht ausgeführt. Geprüft sind die Gültigkeit der Konfiguration als JSON, die Gleichheit der Kopfzeilen und der `pp.all`-Ausgaben (§E6.2) und die Axiomzeilen.
+- Die Abhängigkeiten aus E1 bis E5 sind ungeprüft. Das gilt besonders für die Pakete `paket-n4`, `paket-quadrat` und `paket-rechteck`, die per Import eingehen, und für die 22 neuen Dateien aus `paket-425`/`paket-buendel`, die nur `plus_one_bundle` braucht. Der Endsatz selbst hängt nicht von `PlusOneConsequences` und `PlusOneBundle` ab.
+
+### E6.6 Für eine Überführung in den Hauptbaum
+
+1. **Modulnamen der Comparator-Konfiguration.** Im Hauptbaum heißen die Paare `MatMulRank.Challenge…`/`MatMulRank.Solution…`. Werden die Dateien etwa zu `MatMulRank/ChallengeStapleton.lean` und `MatMulRank/SolutionStapleton.lean`, sind `challenge_module` und `solution_module` umzustellen. Dazu kommen ein Eintrag in `comparator.yml` (Auslöserpfade und Matrix) und der Import in der Lösungsdatei.
+2. **Gleicher Satzname in zwei Dateien.** `PlusOneStatements.lean` und `PlusOneSolution.lean` erklären beide `MatMulRank.stapleton_plus_one_all`. Sie dürfen nie zusammen importiert werden, wie bei `BundleStatements`/`BundleSolution`. Der Erkundungsbau hält die Aussagen-Datei deshalb aus der Bauliste heraus.
+3. **Namen in `MatMulRank`.** `PlusOneConsequences.lean` erklärt `MatMulRank.trL`, `MatMulRank.BilinearAlgorithm.transp` und `MatMulRank.tensorRank_transpose`. Unter `lean/` und `erkundung/` gibt es diese Namen heute nicht (`grep`). Es gibt aber `YangBounds.Transponiert444.transp` für p = 2 (anderer Namensraum, kein Konflikt) und `MatMulRank.tensorRank_swap_two` in `paket-buendel-astra`. `trL` ist sehr kurz. Bei einer Überführung empfiehlt sich ein sprechenderer Name, oder `trL` wandert in einen eigenen Namensraum.
+4. **Namen in `YangBounds.PlusOne`.** Alle Hilfssätze von E1 bis E6 liegen unter `YangBounds.PlusOne`. Kurze Namen wie `pad`, `padOne`, `bound_algorithm`, `coupling` und `fourteen` sind nur dort eindeutig. In diesem Namensraum gibt es im Hauptbaum noch nichts.
+5. **Dateinamen.** Der Erkundungsbau kopiert alle Dateien flach nach `lean/YangBounds/<Name>.lean`. `PlusOne…` ist unter `lean/YangBounds/` frei. Gleiches gilt für die mitgebauten Abhängigkeiten aus `erkundung/n2n/lean/`, die selbst noch nicht im Hauptbaum liegen.
+6. **Dateigrößen.** `PlusOneGeneric.lean` (590 Zeilen), `PlusOneBarrier.lean` (581) und `PlusOneLast.lean` (555) sind die größten Dateien. Keine Datei des Pakets ist länger als 600 Zeilen. Das ganze Paket umfasst 15 `.lean`-Dateien mit zusammen rund 5 400 Zeilen. Die längste lokale Übersetzung einer einzelnen Datei lag unter einer Minute.
+7. **Abhängigkeitskette.** Der Endsatz braucht `paket-quadrat`, `paket-rechteck` und `paket-n4` bis `N4Relation`, nicht aber `paket-425`. Nur `plus_one_bundle` zieht `paket-425` und `paket-buendel` nach. Eine Überführung des Endsatzes allein kann `PlusOneBundle.lean` und die zugehörigen 22 Zeilen der Bauliste weglassen.
+8. **Universen.** Die Lösungsdatei hat wie `BundleSolution.lean` den Universumsparameter `u`. Die `pp.all`-Ausgabe zeigt in beiden Dateien `stapleton_plus_one_all.{u_1}`.
+
+### E6.7 Actions
+
+Wird nachgetragen.
