@@ -110,3 +110,8 @@ format-npm/lean/paket-stapleton/ThreeThreeLinkB.lean
 # Etappe 3: Karte P = p/p₀ über K[x][x₀₀⁻¹], Zeilen von M an P (genMat), hgen von Lemma B,
 # keine Zerlegung der Länge 6m + e (e ≤ 1, m ≥ 7) am generischen Punkt
 format-npm/lean/paket-stapleton/ThreeThreeLinkC.lean
+# Etappe 3: Schranke für jede Zerlegung (removeZeroAlpha, pad) und für YangBounds.tensorRank;
+# Lösungsdatei mit der Brücke MatMulRank.tensorRank_eq_yangBounds. ThreeThreeStatements.lean steht
+# absichtlich nicht hier: Als Aussagen-Datei enthält sie sorry.
+format-npm/lean/paket-stapleton/ThreeThreeEnd.lean
+format-npm/lean/paket-stapleton/ThreeThreeSolution.lean

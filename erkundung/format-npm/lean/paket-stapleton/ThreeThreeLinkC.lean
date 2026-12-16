@@ -20,6 +20,30 @@ that maps injectively into a field and specialises to the four points `pts K k`.
 
 * `ιL : R →ₐ[K] GField K 2 2`, injective (`ιL_injective`), `ιL (P i) = p i / p 0` (`ιL_Pch`).
 * `specL k : R →ₐ[K] K` with `specL k (P i) = pts K k i` (`specL_Pch`).
+
+## The rows of `M` at the chart (`hgen` of Lemma B)
+
+`genMat alg π P` (Lemma B) has row `t` equal to `(π(L_t(P) ⊗ B_t(τ₁)), π(L_t(P) ⊗ B_t(τ₂)))`.
+The package's `M = Mmap (genAlg alg)` has rows `λ_t ∈ (X ⊗ U)*`. With the test vectors
+`Z^j_{i,y}` (`Zt`, slice `j'` equal to `(Sg⁻¹)_{·,i} ⊗ c_j(j'+1) e_y`, `c_j = Tg τ_j(P)`) one has
+`M(Z^j_{i,y})_t = α_t(e_i pᵀ) β_t(τ_j(P) e_yᵀ)` (`Mmap_Zt`: the twist by `Sg` cancels, and
+`τ_j(P) ∈ p^⊥` gives `c_j(0) = 0`). The linear map
+
+  `ρ(λ)_{j,k} = p₀⁻¹ ∑_{i,y} π(e_{iy})_k λ(Z^j_{i,y})`   (`rhoL`)
+
+sends `λ_t` to row `t` of `genMat alg π (p/p₀)` (`rhoL_rowForm`). It kills
+`W = (S₀ ⊗ F) ⊗ T*` (`rhoL_lamS`, `kfun_span`: `π_F ∘ (Sgᵀ)⁻¹` vanishes on `eG S₀` because
+`S₀ ≤ ker π`), and `W` vanishes on `ker M` (`lemmaA_gen`). `finrank_span_rows_le`
+(`ThreeThreeLinkB`) gives
+
+  `rk genMat(p/p₀) + 2 dim(S₀ ⊗ F) ≤ rk M = 2m + l`   (`genMat_rank_add_le`).
+
+## Fable §6.2 at the generic point
+
+`gen_no_short_decomp`: no decomposition of `⟨3, 3, m⟩` over `K` with all `α_t ≠ 0` has length
+`6m + e`, `e ≤ 1`, when `m ≥ 7`: stage 1 (`gen_e_one_g_mem`), Lemma A (`lemmaA_33_of_alg`),
+`π = piQ S₀`, `genMat_rank_add_le`, `ThreeThreeLemmaB.lemmaB` with `R = K[x][x₀₀⁻¹]`,
+`P = p/p₀`, and `arith_g34`.
 -/
 
 namespace YangBounds
