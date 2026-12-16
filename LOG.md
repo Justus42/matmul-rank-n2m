@@ -8383,3 +8383,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neuer Auftrag:** `erkundung/auftrag-antigravity-gegenlesung-333-m5-m6.md`.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertdreiundzwanzigster Teil: Auftrag A₁₀ und A₁₁ an Astra
+
+- **Entscheidung Justus:** Der Eintrag der Stufe 17 wartet einige Runden auf A₁₀/A₁₁. ⟨3,2,9⟩ = 45 kommt hinein.
+- **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-codex-astra-a10-a11.md` (Codex, GPT 6.3 Astra, Reasoning high).
+- **Nachgeführt:** `erkundung/stufe17-protokollentwurf.md` (Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
