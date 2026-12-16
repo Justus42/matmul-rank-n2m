@@ -115,3 +115,12 @@ format-npm/lean/paket-stapleton/ThreeThreeLinkC.lean
 # absichtlich nicht hier: Als Aussagen-Datei enthält sie sorry.
 format-npm/lean/paket-stapleton/ThreeThreeEnd.lean
 format-npm/lean/paket-stapleton/ThreeThreeSolution.lean
+# Etappe 4 (⟨3,3,m⟩ ≥ 6m + 2 ab m = 5): Astra §2, analytischer Schritt bis Grad k + 2, Gleichheit
+# im höheren Abschluss (dim C_k ≤ 1), Hälfte g ≤ 2 und e = 1, g ∈ {3, 4} für m ≥ 5
+format-npm/lean/paket-stapleton/ThreeThreeEquality.lean
+# Etappe 4: Lemma A für m ≥ 5, Übergang p/p₀ → (1, z₁, z₂), Astra §3 als Aussage (RowBoundOne,
+# nicht bewiesen), Profilrechnung und Schranke für m ≥ 5 unter RowBoundOne
+format-npm/lean/paket-stapleton/ThreeThreeSmall.lean
+# Etappe 4: Astra §3.3 (konstante Faktoren ⇒ dim Q ≤ m + 2, generisches H), Lemma B Schritte 3–4
+# für beliebiges Q₀, RowBoundOne aus der Dichotomie von §3.1–3.2 (RowsDichotomy, nicht bewiesen)
+format-npm/lean/paket-stapleton/ThreeThreeRowsOne.lean
