@@ -8046,3 +8046,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` (mit `raenge`) und Übergabe nachgeführt.
 - Verbrauch: ein Codex-Lauf (Astra), ein Claude-Code-Lauf (Opus), ein Antigravity-Lauf; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertdreiundneunzigster Teil: Astra-Bericht doppelt gegengelesen
+
+- Eingetragen:
+  - `erkundung/n2n/opus-gegenlesung-astra-rest-4m.md` (#1336),
+  - `erkundung/n2n/antigravity-neon-gegenlesung-astra-rest-4m.md` (#1337).
+- Beide lesen unabhängig und urteilen „trägt mit Reparatur“. Beide finden dieselbe Lücke im Zähllemma §4.1.
+- In Prosa folgt R(⟨4,2,m⟩) ≥ 6m + 3 für alle m ≥ 8 über jedem Körper. Bei m = 8 trifft das die Obergrenze 51.
+- `erkundung/stand.yml` nachgeführt:
+  - `raenge` r-428 (51), r-429 und r-429-alle (57);
+  - die Modellangaben berichtigt: #1332 Hydrogen (Flash), #1337 Neon hoch.
+- Lesenotiz, Landkarte und Übergabe nachgeführt.
+- Verbrauch: ein Claude-Code-Lauf (Opus), ein Antigravity-Lauf (Neon hoch), ein abgebrochener Hydrogen-Lauf; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

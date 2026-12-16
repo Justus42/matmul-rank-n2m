@@ -272,3 +272,21 @@ Das ist in diesem Strang die erste Lesung außerhalb von Claude.
 Alles stimmt. Die Schlüsse sind sehr knapp formuliert. Besonders §2.1 (Symmetrie auch an Zeilen mit a_t(v) = 0, gleiche Q_t) und §5 (Gradargument) brauchen eine gründliche Lesung.
 
 **Gegenlesung:** Bei dieser Tragweite lesen zwei Prüfer unabhängig voneinander, Opus und Antigravity (Hydrogen hoch). Keiner liest die Lesung des anderen.
+
+## Nachtrag 16.12.2026, 10:05: zwei unabhängige Gegenlesungen des Astra-Berichts
+
+**Opus** (`opus-gegenlesung-astra-rest-4m.md`, #1336) und **Antigravity mit Neon, Reasoning hoch** (`antigravity-neon-gegenlesung-astra-rest-4m.md`, #1337) haben den Bericht unabhängig voneinander gelesen. Beide urteilen: **trägt mit Reparatur**. Beide finden **dieselbe Lücke**, in Astras Zähllemma §4.1 im Fall des eindimensionalen Kerns. Der Zwischensatz, alle Basispunkte mit q_j ≠ 0 lägen auf einer Geraden, ist falsch; Neon gibt ein Gegenbeispiel an. Die Schranke g ≤ 2d stimmt trotzdem, und beide reparieren den Beweis mit einer Fallunterscheidung.
+
+§2.1, §2.2, §3, §4.2 und §5 tragen ohne eigene Lücke. Die Programme laufen und reproduzieren `ausgabe.txt`. Sie prüfen aber nur Teilschritte.
+
+**Damit gilt in Prosa, relativ zu den gegengelesenen Eingängen:** Alle sieben Reste fallen, also R(⟨4,2,m⟩) ≥ 6m + 3 über jedem Körper auch für m = 8 und m = 9. Zusammen mit der Familie für m ≥ 10 gilt das für alle m ≥ 8. Bei m = 8 trifft die Schranke 51 die Obergrenze aus dem Katalog, also R(⟨4,2,8⟩) = 51 = Yang + 2. Bei m = 9 bleibt der Abstand 57 gegen 58 bei 2 ≠ 0 und 57 gegen 59 in Charakteristik 2.
+
+**Leseketten** (alles Prosa, nichts in Lean):
+- Pakete A8 und A9: Opus (#1317, #1318).
+- Restberichte von Antigravity: Opus (#1333).
+- Restberichte von Opus: Antigravity mit Hydrogen, also Flash (#1332). SJ und PR hat zusätzlich Neon nachgerechnet (#1329 §1).
+- Astra: Opus und Neon (#1336, #1337).
+
+**Noch offen:** Die Lemmata HH9, GL und KZ in `opus-rest-4m-m9.md` und die runde-3-Schlüsse hat außerhalb von Claude bisher nur Hydrogen gelesen. Darauf stützt sich Astras Schluss bei m = 9. Vorschlag: eine gebündelte Lesung mit Neon über die drei Opus-Restberichte.
+
+**Modellangaben berichtigt:** Die Antigravity-Läufe #1321, #1325 und #1329 liefen mit Neon, #1332 mit Hydrogen, #1337 mit Neon hoch. Die Lesung mit Hydrogen zur Astra-Lesung wurde abgebrochen.
