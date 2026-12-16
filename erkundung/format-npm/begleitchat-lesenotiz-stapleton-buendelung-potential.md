@@ -24,3 +24,20 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - Der gescheiterte Ansatz steht in `versuche/V-NPM-kneser-rest-gross-j.md`.
 
 **Einschätzung des Begleitchats (ohne Beweiskraft):** Die Behauptungen sind groß und nicht gegengelesen. Besonders R(⟨4,4,5⟩) ≥ 44 braucht vor allem anderen zwei Dinge: einen Abgleich mit der bekannten Untergrenze für ⟨4,4,5⟩ und eine Gegenlesung von (KD) und (K-DG). Die Bündelung mit Yang + 1 berührt das nicht. Stapleton + 2 und + 3 wären eine eigene, spätere Geschichte.
+
+## Nachtrag 16.12.2026, 14:15: Gegenlesungen
+
+**Opus liest (KD) und (K-DG)** (`opus-gegenlesung-stapleton-kdg.md`, #1370). Urteil: **Der Kern trägt.** Über jedem Körper folgen, relativ zu S1, S2 und Mirandola–Zémor Thm. 3.3:
+1. aus (KD) ohne Kneser-Satz: R(⟨n,p,m⟩) ≥ (n+p)m + n für m ≥ n ≥ 5 und ⌊(n−1)/2⌋ + 2 ≤ p ≤ n;
+2. aus (K-DG): dieselbe Schranke für p ≥ 4, n ≥ 5 und für p = 3, n ≥ 7, jeweils ab m₀(n,p). Die Formel für m₀ stimmt, die Schwellen sind scharf;
+3. **R(⟨4,4,5⟩) ≥ 44**. Dafür braucht es den Kneser-Fall Δ = 1.
+
+Vier Lücken, keine bricht einen dieser Sätze:
+- (KD), ungerader Fall: Opus repariert ihn.
+- Der Fall n = 5, p ≥ 6 fehlte. Er lässt sich leicht schließen.
+- Stapleton + 3 ist nur für ⟨6,6,m⟩ hergeleitet, und zwar für alle m ≥ 8. Opus hat das von Hand gerechnet. Die allgemeine Familie ist nur numerisch belegt.
+- Das Gegenmodell im Versuch reicht nicht so weit, wie behauptet. Bei p = 3 bleiben für n = 4 sieben und für n = 5 zehn Profile übrig, die es nicht erfasst.
+
+**Literatur nach Opus:** Die beste Untergrenze für ⟨4,4,5⟩ über jedem Körper ist 41, über F₂ 43. Die 44 läge darüber. Ein Nachweis der Neuheit ist das noch nicht.
+
+**Neon liest Teil 2 der Bündelung** (`n2n/antigravity-gegenlesung-astra-s0.md`, #1369). Urteil: **trägt.** Opus' Abkürzung (7w) mit `coupling_bound` schließt für 4 ≤ n ≤ m alle Fälle ohne die Segre-Geometrie. Ausgenommen ist n = 4, p = 3, q = 3, t = 2; dieser Fall wird in S1 §7.4 strukturell behandelt. `coupling_bound` liefert in Lean genau die benutzte Ungleichung. `lemma8` ist in Lean an `Fin 2` gebunden, der Beweis lässt sich übertragen. **Damit ist der Lean-Weg für Stapleton + 1 ohne algebraische Geometrie offen.**
