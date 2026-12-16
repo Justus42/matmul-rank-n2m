@@ -36,3 +36,8 @@ format-npm/lean/paket-stapleton/PlusOneDual.lean
 format-npm/lean/paket-stapleton/PlusOneQuadric.lean
 format-npm/lean/paket-stapleton/PlusOneGeneric.lean
 format-npm/lean/paket-stapleton/PlusOneBarrier.lean
+
+# Etappe E4: dim P = b + l, (7w) über Lemma 8 und die erste Scheibe, (8), Gleichheitsfall von (10),
+# (11) für beliebige Richtungen; Sternbudget (2), (12), (13), Ausschluss für (d,a) ≠ (3,2)
+format-npm/lean/paket-stapleton/PlusOneSlice.lean
+format-npm/lean/paket-stapleton/PlusOneExclusion.lean
