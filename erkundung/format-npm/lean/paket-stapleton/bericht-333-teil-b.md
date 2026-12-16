@@ -121,7 +121,12 @@ Lokal mit Lean 4.36.0 und dem Mathlib-Stand aus `lean/lake-manifest.json`. Die D
 
 ## Actions-Lauf
 
-Der Workflow `Lean build (erkundung n2n)` (`.github/workflows/erkundung-n2n.yml`) baut mit dem Matrixeintrag `paket-stapleton` die ganze Bauliste und prüft `sorry` und die Axiome je Satz. Ergebnis: siehe den Nachtrag unten.
+Der Workflow `Lean build (erkundung n2n)` (`.github/workflows/erkundung-n2n.yml`) baut mit dem Matrixeintrag `paket-stapleton` die ganze Bauliste und prüft `sorry` und die Axiome je Satz.
+
+- Lauf 49887667499 zu Pull Request #1407: Zweig-Commit `9f2f1b2`, Merge-Commit des Pull Requests `23e0d07`. **success**, alle fünf Matrixeinträge grün.
+- Job „Build paket-stapleton and report axioms“ (153739860160): `✔ Built YangBounds.ThreeThreeLemmaB (7.8s)`. Die Prüfung auf `sorry` hat bestanden. Im Axiom-Bericht stehen für das Modul `YangBounds.ThreeThreeLemmaB` alle 21 Sätze sowie die Hilfskonstanten mit `propext, Classical.choice, Quot.sound` oder einer Teilmenge davon.
+
+Dieser Nachtrag ändert nur den Bericht. Sein Commit löst denselben Workflow noch einmal aus.
 
 ## Stand
 
