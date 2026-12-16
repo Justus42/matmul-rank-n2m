@@ -8481,3 +8481,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfunddreißigster Teil: Auftrag zu m = 17
+
+- **Neuer Auftrag** (Justus): `erkundung/char2-allgemein/auftrag-opus-m17-defekt.md`, an Claude Code (Opus 5.5). Auszuschließen ist eine Zerlegung der Länge 83 von ⟨3,2,17⟩, also x = 7. Über jedem Körper gilt 83 ≤ R ≤ 84 (B-040, B-043).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
