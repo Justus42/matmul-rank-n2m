@@ -101,3 +101,17 @@ format-npm/lean/paket-stapleton/ThreeThreeLemmaA.lean
 # Etappe 2B (⟨3,3,m⟩ ≥ 6m + 2): Lemma B abstrakt (Spezialisierung über Minoren, sl aus vier Punkten
 # einer Karte, Spurfaktorisierung und direkte Summe der Y_t, Ungleichung (B)); braucht nur Basic.lean
 format-npm/lean/paket-stapleton/ThreeThreeLemmaB.lean
+# Etappe 3 (⟨3,3,m⟩ ≥ 6m + 2, Zusammensetzen): Lemma A am generischen Punkt (W_Fᵀ ∘ e = ext ∘ W_Kᵀ
+# mit e = Sgᵀ·(·)_F, q, x₀, 𝒜L = L aus der Bilanz, S₀ ⊗ F ⊆ S aus (N)); π mit Kern S₀;
+# Arithmetik von Fable §6.2
+format-npm/lean/paket-stapleton/ThreeThreeLinkA.lean
+# Etappe 3: Zeilenraumschranke für hgen von Lemma B (dim span ρ(Zeilen) + dim W ≤ rk M)
+format-npm/lean/paket-stapleton/ThreeThreeLinkB.lean
+# Etappe 3: Karte P = p/p₀ über K[x][x₀₀⁻¹], Zeilen von M an P (genMat), hgen von Lemma B,
+# keine Zerlegung der Länge 6m + e (e ≤ 1, m ≥ 7) am generischen Punkt
+format-npm/lean/paket-stapleton/ThreeThreeLinkC.lean
+# Etappe 3: Schranke für jede Zerlegung (removeZeroAlpha, pad) und für YangBounds.tensorRank;
+# Lösungsdatei mit der Brücke MatMulRank.tensorRank_eq_yangBounds. ThreeThreeStatements.lean steht
+# absichtlich nicht hier: Als Aussagen-Datei enthält sie sorry.
+format-npm/lean/paket-stapleton/ThreeThreeEnd.lean
+format-npm/lean/paket-stapleton/ThreeThreeSolution.lean

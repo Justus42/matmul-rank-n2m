@@ -206,3 +206,165 @@ Lauf `49887045794` des Workflows „Lean build (erkundung n2n)“ auf Pull Reque
 - `AXIOM-SUMMARY|theorems=1797|nonstandard=0`.
 
 Das stimmt mit dem lokalen Lauf in §5 überein. Der Nachtrag dieses Abschnitts ändert nur den Bericht, keine Lean-Datei.
+
+## Etappe 3: Zusammensetzen und Endsatz (Claude Code, Opus 5.5)
+
+Auftrag: `erkundung/format-npm/auftrag-opus-lean-333-etappe3.md`. Außerhalb der Stufen, ungeprüft, kein Status.
+
+### E3.0 Lesestand, Gelesenes, Abgrenzung
+
+- **Lesestand:** `892417d372877e939185231b369b714ec10b43a6` (Merge von Pull Request #1408). Das ist der erste Commit auf `main`, der die Auftragsdatei enthält. Die Datei selbst kam mit dem Zweig-Commit `6d88941`. Mein Zweig `claude/loving-faraday-i7vofy` geht von `7b0dca7` ab (Merge #1407). Zwischen `892417d` und `7b0dca7` änderte sich nur `bericht-333-teil-b.md`. Bis zum Ende der Sitzung kamen auf `main` zehn Dateien hinzu oder wurden geändert (bis `c64660e`). Keine davon liegt unter `erkundung/format-npm/lean/` oder in Fable.
+- **Gelesen:** `CLAUDE.md` (in der Sitzung eingeblendet), der Auftrag, die drei Berichte `bericht-333.md`, `bericht-333-teil-a.md` und `bericht-333-teil-b.md` ganz, Fable §§1–3, §5 und §6. Aus dem Paket habe ich nur die Stellen gelesen, die ich gebraucht habe:
+  - `PlusOneFrame` (Objekte), `PlusOneDual` (`orth`, `qv`, `Asp`, `Dv`, `Gsp`, `frob`, `Mmap`, `dual_inclusion`, `WdualL`, `range_WdualL`), `PlusOneGeneric` (`GField`, `xg`, `Sg`, `Tg`, `prow`, `genAlg`, `genAlg_beta`, `genSN1`);
+  - `PlusOneEnd`, `PlusOneStatements`, `PlusOneSolution`, `comparatorStapleton.json` und `bericht.md` §E6;
+  - aus `ThreeThreeBalance`, `ThreeThreeHalf`, `ThreeThreeClosure`, `ThreeThreeLemmaA` und `ThreeThreeLemmaB` die Signaturen und Kommentare der benutzten Sätze;
+  - der Workflow `erkundung-n2n.yml` mit dem Hilfsskript, der Kopf von `comparator.yml` und `YangN3Teil2.changeBasis`.
+- **Nicht gelesen:** `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/`, `archiv/` und `versuche/`. Der Auftrag liegt außerhalb der Stufen. Aus dem Projektgedächtnis wurde mir nichts eingeblendet.
+- **Keine Subagenten, keine Fremdmodelle.** Jeder Rechenblock (lokale `lake build`-Läufe) lag unter 30 Minuten. Die Sitzung lief nach der Uhr des Containers von etwa 19:58 bis etwa 20:40 UTC, also innerhalb der zwei Stunden.
+
+### E3.1 Neue Dateien
+
+Alle neu unter `erkundung/format-npm/lean/paket-stapleton/`. Alle beginnen mit `module`. Kein `sorry` außer im Endsatz der Aussagen-Datei, kein `native_decide`, keine eigenen Axiome, keine fremden Bibliotheken. Fertige Dateien sind nicht geändert, und unter `lean/` und am Workflow ist nichts geändert. Die Bauliste `paket-stapleton-module.txt` ist am Ende um fünf Blöcke ergänzt: `ThreeThreeLinkA`, `ThreeThreeLinkB`, `ThreeThreeLinkC`, `ThreeThreeEnd` und `ThreeThreeSolution`. `ThreeThreeStatements.lean` steht absichtlich nicht darin, wie `PlusOneStatements.lean`.
+
+| Datei | Zeilen | Inhalt | sha256 |
+|---|---:|---|---|
+| `ThreeThreeLinkA.lean` | 254 | Lemma A am generischen Punkt, π mit Kern S₀, Arithmetik von Fable §6.2 | `6b6956f8546a292d81e30171b9eb7ee22597f7e67bc8289bb4e7ff2f8791ae32` |
+| `ThreeThreeLinkB.lean` | 108 | Zeilenraumschranke (abstrakt) | `0ecc43760eb5771d6bc7f6202ee713f376475091c2acfc100320c016cdf2f700` |
+| `ThreeThreeLinkC.lean` | 500 | Karte P = p/p₀, Zeilen von M an P, `hgen`, Fable §6 am generischen Punkt | `548e7b59b975362918223087969793c5a6d6d582a448e19df568e72a4380c689` |
+| `ThreeThreeEnd.lean` | 71 | jede Zerlegung, `YangBounds.tensorRank` | `87c41e7bb589b350e1214b45a586e04bf162703c0d270f786a79ee694e57d416` |
+| `ThreeThreeStatements.lean` | 96 | Aussagen-Datei (mit `sorry`) | `87a305ba040e16351fe24e06d96e0704008205917d01fd40fa7d162e8b0b6452` |
+| `ThreeThreeSolution.lean` | 47 | Lösungsdatei, Brücke `tensorRank_eq_yangBounds` | `6b7065617203d955c99bfa66e995d6eadee33d147c2b8d6f29306112e80fd6de` |
+| `comparatorThreeThree.json` | 6 | Comparator-Konfiguration | `ce4e8eb68fed10428a4586271c931a448efac039ed4a12db8ac691968591c3f5` |
+
+### E3.2 Was formalisiert ist
+
+Schreibweise wie in §3 und in den Berichten zu Teil A und Teil B. Es ist F = `GField K 2 2` und `genAlg alg` die generische Normalform. Deren Koeffizienten sind Sg⁻¹ C_t.
+
+**Ziel 1: Lemma A anbinden (`ThreeThreeLinkA`).** Die Punkte 1–5 aus Teil A, „Was Etappe 3 zum Anschluss braucht“:
+1. Die Einbettung ist `eG Φ = Sgᵀ · Φ_F` statt `Matrix.map · (algebraMap K F)`, weil `genAlg` die Koeffizienten mit Sg⁻¹ dreht. Damit gilt `WdualL (genAlg alg) (eG Φ) = extL (WdualL alg Φ)` (`WdualL_eG`). Die `eG Φ` spannen F^{3×m} auf (`span_range_eG`), und `hinj` ist `WdualL_injective alg`.
+2. Es ist `qmap = Fintype.linearCombination F (qv (genAlg alg))` mit `range qmap = Asp` (`range_qmap`) und `qmap (Pi.single 0 1) = 1` (`qmap_single_zero`, aus `genSN1`).
+3. L = `Dv (genAlg alg)` und 𝒦 = ker W. Daraus kommen `hK` (über `range_WdualL`) und `hLdef` (Definition von `orth`).
+4. `hinv` folgt aus `Gsp = Dv`. Bei d = a = 2, r = 6m + 1 und g ≥ 3 ist das `balance_rigid`.
+5. S₀ ⊗ F ⊆ S folgt aus `dual_inclusion`, also aus (N). Jedes Ψ ∈ span_F eG(S₀) verschwindet auf jeder Scheibe von ker M.
+
+Die Sätze:
+- `lemmaA_gen`: unter `Gsp = Dv` für allgemeine d, a;
+- `lemmaA_33`: dasselbe für ⟨3,3,m⟩, r = 6m + 1, g ≥ 3, zusätzlich mit dim S₀ + 2 = m + h und t₀ = 4 − g;
+- `lemmaA_33_of_alg`: dasselbe für jede Zerlegung der Länge 6m + e mit e ≤ 1, m ≥ 6 und α_t ≠ 0, über `gen_e_one_g_mem`.
+
+Dazu `piQ S₀`, die Koordinaten von K^{3×m}/S₀, mit Kern S₀ (`ker_piQ`), und die Arithmetik `arith_g34`.
+
+**Ziel 2: Lemma B anbinden (`ThreeThreeLinkB`, `ThreeThreeLinkC`).** Gewählt ist der zweite Weg aus Teil B, Punkt 2: `lemmaB` direkt, mit einem eigenen Ring R. Der Rang wird also nicht nach K(z₁, z₂) übertragen.
+- **R und P.** Die generische Zeile des Pakets ist p = `prow` = (x₀₀, x₀₁, x₀₂), deren erste Koordinate nicht 1 ist. Deshalb ist R = K[x][x₀₀⁻¹] (`Localization.Away x₀₀`) und P = (1, x₀₁/x₀₀, x₀₂/x₀₀) (`Pch`). Weiter gilt:
+  - Die Abbildung `ιL : R →ₐ[K] F` ist injektiv (`ιL_injective`), und es ist `ιL (P i) = p i / p 0` (`ιL_Pch`).
+  - Für jeden der vier Punkte schickt `specL k : R →ₐ[K] K` (Auswertung x₀ⱼ ↦ `pts k j`, fortgesetzt auf die Lokalisierung) P auf den Punkt (`specL_Pch`). Das ist `hpts`.
+- **Abgleich `Lmap`/`Bmap` mit `avec`/`bvec`.** Der Abgleich läuft über Testvektoren statt über eine Umbenennung.
+  - `Mmap_Zt`: M(Z^j_{i,y})_t = α_t^F(e_i pᵀ) · β_t^F(τ_j(P) e_yᵀ). Die Drehung mit Sg hebt sich auf (`sum_alpha_gen`). Aus τ_j(P) ∈ p^⊥ folgt, dass c_j = Tg τ_j(P) die Koordinate 0 hat (`cT_zero`).
+  - `alpha_unit_mul_Tg`, `beta_vecMulVec` und `pi_phi_single` entwickeln beide Seiten nach Elementarmatrizen. `rhoL_rowForm` zeigt dann, dass ρ(λ_t) die Zeile t von `genMat alg π (p/p₀)` ist, mit ρ(λ)_{j,k} = p₀⁻¹ Σ_{i,y} π(e_{iy})_k λ(Z^j_{i,y}).
+- **Homomorphiesatz (Neon Prüfpunkt 1, erster Punkt).** `finrank_span_rows_le` ist abstrakt: Verschwindet W ⊆ D* auf ker M und ist W ≤ ker ρ, dann gilt dim span ρ(Zeilen) + dim W ≤ rk M. Der Beweis benutzt `range_dualMap_eq_dualAnnihilator_ker` und `finrank_range_dualMap_eq_finrank_range` aus Mathlib. Eingesetzt wird W = (S₀ ⊗ F) ⊗ T* (`lamS`, injektiv nach `lamS_injective`).
+  - W verschwindet auf ker M nach Lemma A.
+  - ρ tötet W nach `kfun_span`: π_F ∘ (Sgᵀ)⁻¹ verschwindet auf eG(S₀), weil S₀ ≤ ker π.
+  - Mit rk M = dim 𝒜J = 2m + l (`range_Mmap`, `probe_finrank_P`) folgt `genMat_rank_add_le`: rk genMat(p/p₀) + 2·dim(S₀ ⊗ F) ≤ 2m + l.
+  - Weil `WdualL` injektiv ist und `WdualL(S₀ ⊗ F) = L`, ist dim(S₀ ⊗ F) = dim L = dim S₀. Daraus folgt `hgen` mit t₀ = 2m + l − 2 dim S₀.
+
+**Ziel 3: Die Hälfte g ∈ {3, 4}, e = 1.** Sie steht in `gen_no_short_decomp` (`ThreeThreeLinkC`): Für m ≥ 7 hat keine Zerlegung von ⟨3,3,m⟩ über K mit allen α_t ≠ 0 die Länge 6m + e mit e ≤ 1. Der Beweis setzt zusammen:
+- `lemmaA_33_of_alg`, also e = 1, g ∈ {3, 4} und S₀;
+- `balance_rigid`, also dim L + 2 = m + h;
+- `genMat_rank_add_le` mit π = `piQ S₀`;
+- `ThreeThreeLemmaB.lemmaB` mit R, P, `specL` und `ιL`, also (B) 3m ≤ dim S₀ + 8t₀ + ⌊m/3⌋;
+- `l_le`, also l ≤ m + 1;
+- `arith_g34` (`omega`, ohne eigene Fallunterscheidung nach g).
+
+**Ziel 4: Endsatz.** Er folgt dem Muster von `PlusOneEnd`, `PlusOneStatements` und `PlusOneSolution`.
+- `bound_algorithm_33` (`ThreeThreeEnd`): Jede Zerlegung von ⟨3,3,m⟩ mit m ≥ 7 hat die Länge ≥ 6m + 2. Der Beweis benutzt `removeZeroAlpha`, `pad` und `pad_alpha_ne_zero` aus `PlusOneEnd` sowie `gen_no_short_decomp`.
+- `three_three_rank_ge`: dieselbe Schranke für `YangBounds.tensorRank`, über `le_tensorRank_iff`.
+- `ThreeThreeStatements.lean` enthält den Satz des Auftrags wörtlich, `MatMulRank.three_three_plus_one (K : Type u) [Field K] (m : ℕ) (hm : 7 ≤ m) : 6 * m + 2 ≤ tensorRank K 3 3 m`, mit `sorry`. Der Block der gemeinsamen Definitionen ist zeichengleich mit `lean/MatMulRank/Definitions.lean` (`diff` leer), und die Imports sind dieselben.
+- `ThreeThreeSolution.lean` beweist ihn mit `rw [tensorRank_eq_yangBounds]` und `three_three_rank_ge`.
+
+**Kommt die Normalform ohne `3 ≤ d` aus?** Ja. Der Weg braucht keine Normalform aus `PlusOneNormal` und keinen Satz aus `PlusOneExclusion` oder `PlusOneLast`, in denen `3 ≤ d` steht. Er braucht nur:
+- `removeZeroAlpha` aus dem Hauptbaum;
+- `pad` aus `PlusOneEnd`, das ohne `3 ≤ d` formuliert ist;
+- `genAlg` mit `genSN1`, das nur α_t ≠ 0 verlangt.
+
+`PlusOneEnd` wird nur importiert. Sein Endsatz mit `3 ≤ d` wird nicht benutzt.
+
+**Aussagen-Abgleich.** Ich habe lokal zwei Prüfdateien im Scratchpad übersetzt, eine mit `import YangBounds.ThreeThreeStatements`, eine mit `import YangBounds.ThreeThreeSolution`. Beide enthielten `set_option pp.all true`, `#check @MatMulRank.three_three_plus_one`, `#print MatMulRank.BilinearAlgorithm` und `#print MatMulRank.tensorRank`. Die beiden Ausgaben (je 385 Zeilen) sind gleich (`diff` leer). Die Kopfzeilen des Satzes stimmen in beiden Dateien zeichengleich überein. Die Aussagen-Datei warnt wie erwartet nur in Zeile 92 vor `sorry`. Den Comparator selbst habe ich nicht ausgeführt. `comparator.yml` liest nur Dateien unter `lean/`.
+
+**Comparator-Konfiguration** `comparatorThreeThree.json`. Sie folgt `comparatorStapleton.json`:
+
+```json
+{
+  "challenge_module": "YangBounds.ThreeThreeStatements",
+  "solution_module": "YangBounds.ThreeThreeSolution",
+  "theorem_names": ["MatMulRank.three_three_plus_one"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
+```
+
+### E3.3 `#print axioms` des Endsatzes
+
+Aus dem lokalen Bauprotokoll (`#print axioms` am Ende von `ThreeThreeSolution.lean`):
+
+```
+'MatMulRank.three_three_plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Lokal mit den Schritten des Workflows über die ganze Bauliste: „Build completed successfully (4739 jobs)“, `SORRY-COUNT|0`, `AXIOM-SUMMARY|theorems=2017|nonstandard=0`. Die Einträge der neuen Module sind Sätze und von Lean erzeugte Hilfssätze: `ThreeThreeLinkA` 28, `ThreeThreeLinkB` 7, `ThreeThreeLinkC` 80, `ThreeThreeEnd` 4 und `ThreeThreeSolution` 1. Alle hängen höchstens von `propext`, `Classical.choice` und `Quot.sound` ab. Die tragenden Sätze:
+
+| Satz | Axiome |
+|---|---|
+| `YangBounds.ThreeThree.WdualL_eG` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.lemmaA_gen` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.lemmaA_33_of_alg` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.arith_g34` | `propext`, `Quot.sound` |
+| `YangBounds.ThreeThree.finrank_span_rows_le` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.ιL_injective` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.rhoL_rowForm` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.genMat_rank_add_le` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.gen_no_short_decomp` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.bound_algorithm_33` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.three_three_rank_ge` | `propext`, `Classical.choice`, `Quot.sound` |
+| `MatMulRank.three_three_plus_one` | `propext`, `Classical.choice`, `Quot.sound` |
+
+Der lokale Lauf benutzte Lean `v4.36.0` (von den GitHub-Releases geladen) und den Mathlib-Stand aus `lean/lake-manifest.json` (`lake exe cache get`). Gebaut wurde in einer Kopie von `lean/` außerhalb des Repos. Nichts davon liegt im Repo.
+
+### E3.4 Actions-Lauf
+
+Workflow „Lean build (erkundung n2n)“ auf Pull Request #1409:
+
+- Lauf `49893057379` auf `df112b7` (nur `ThreeThreeLinkA`): success.
+- Lauf `49894181032` auf `3d42eda` (dazu `ThreeThreeLinkB`): success.
+- Lauf `49896387726` auf `eb140cb` und Lauf `49897185562` auf `4285149`: cancelled. Beide wurden durch den jeweils nächsten Push abgelöst (Concurrency-Gruppe des Workflows).
+- Lauf `49897505184` auf `e60390b`: success. Das ist der Commit mit allen neuen Lean-Dateien und der ersten Fassung dieses Abschnitts. Alle fünf Jobs waren erfolgreich. Im Job „Build paket-stapleton and report axioms“:
+  - „Build completed successfully (4739 jobs).“
+  - `SORRY-COUNT|0`
+  - `AXIOM-SUMMARY|theorems=2017|nonstandard=0`
+  - `'MatMulRank.three_three_plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]`
+
+  Danach änderte sich nur dieser Bericht.
+
+### E3.5 Stand
+
+Alle vier Ziele des Auftrags sind als Lean-Sätze ohne `sorry` lokal gebaut und ungeprüft. Der Endsatz ist `MatMulRank.three_three_plus_one`: 6m + 2 ≤ R_K(⟨3,3,m⟩) für m ≥ 7 über jedem Körper K. Er hängt an der ganzen Kette der Etappen 1, 2A, 2B und 3. Das ist eine Formalisierung außerhalb der Stufen ohne Prüfung nach Abschnitt 5 des Protokolls.
+
+Abweichungen vom Wortlaut des Auftrags und der Berichte:
+1. Die Einbettung e ist `Sgᵀ · Φ_F`, nicht `Matrix.map`. Der Grund ist die Basisänderung in `genAlg` (E3.2, Ziel 1, Punkt 1).
+2. Für Lemma B gibt es keinen Rangübertrag nach K(z₁, z₂). Stattdessen gilt R = K[x][x₀₀⁻¹] mit P = p/p₀.
+3. `HigherClosure` und der Rest von Etappe 1 gehen nur über `gen_e_one_g_mem` ein. Die Prüfpunkte aus §6 dieses Berichts bleiben bestehen.
+
+Was der Prüfer ansehen sollte:
+- Ob `ThreeThreeStatements.lean` den Satz des Auftrags trifft.
+- Ob die Konstruktion von R, P, `specL` (vier Punkte mit erster Koordinate 1) zu `lemmaB` passt, wie es Teil B verlangt. Lean nimmt die Hypothesen `hpts` und `hgen` von `lemmaB` als bewiesen an.
+- Ob W = (S₀ ⊗ F) ⊗ T* als `range lamS` Fables „R enthält S₀ ⊗ T*“ trifft. Das ist Neon Prüfpunkt 1, erster Punkt.
+
+### E3.6 Hinweise für die Portierung in den Hauptbaum
+
+- **Abhängigkeitshülle.** `ThreeThreeSolution` braucht `MatMulRank.Definitions`, `MatMulRank.Solution` und `YangBounds.ThreeThreeEnd`. `ThreeThreeEnd` importiert `ThreeThreeLinkC` und `PlusOneEnd`. Die Hülle umfasst damit:
+  - die Bauliste bis einschließlich `PlusOneEnd`, also `PlusOneFrame` bis `PlusOneLast` mit den Abhängigkeiten aus `paket-quadrat`, `paket-rechteck` und `paket-n4`;
+  - die Dateien der Etappen 1, 2A und 2B;
+  - die vier neuen Lean-Dateien dieser Etappe.
+
+  `PlusOneSolution`, `PlusOneConsequences`, `PlusOneBundle` und die Dateien aus `paket-425` und `paket-buendel` gehören nicht zur Hülle. Strenger wäre `ThreeThreeEnd` ohne `PlusOneEnd`, wenn man `pad` kopiert, denn `PlusOneEnd` zieht `PlusOneLast` und `PlusOneExclusion` nach. Für eine kleinere Hülle könnte man das Padding in eine eigene Datei legen. Im Paket habe ich das nicht getan: fertige Dateien werden nicht geändert, und ein Duplikat sollte nicht entstehen.
+- **Namen.** Die neuen Sätze liegen im Namensraum `YangBounds.ThreeThree`, wie in Etappe 1. Lemma A und Lemma B liegen in `YangBounds.ThreeThreeA` und `YangBounds.ThreeThreeLemmaB`. Die Modulnamen in `comparatorThreeThree.json` sind die Namen des Erkundungsbaus (`lean/YangBounds/<Name>`). Im Hauptbaum heißen Challenge und Solution sonst `MatMulRank.Challenge…` und `MatMulRank.Solution…`. Dort sind sie umzustellen, und das Paar ist in `comparator.yml` aufzunehmen, wie bei `PlusOneStatements`.
+- **Warnungen.** Die neuen Dateien bauen ohne Fehler. Ein Teil der Warnungen in den älteren Dateien (veraltete Namen wie `if_pos` und `Module.End.mul_apply`) kommt aus dem Mathlib-Stand und betrifft die neuen Dateien nicht.
+- **Universen.** `ThreeThreeEnd` benutzt `universe v` für den Körper. `three_three_rank_ge` ist universenpolymorph, und `ThreeThreeSolution` setzt `u` ein.

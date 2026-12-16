@@ -1,0 +1,6 @@
+{
+  "challenge_module": "YangBounds.ThreeThreeStatements",
+  "solution_module": "YangBounds.ThreeThreeSolution",
+  "theorem_names": ["MatMulRank.three_three_plus_one"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
