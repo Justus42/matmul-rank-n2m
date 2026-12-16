@@ -7975,3 +7975,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotizen, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: vier ChatGPT-Läufe im Abo; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfundachtzigster Teil: Gegenlesungen m = 8 und m = 9
+
+- Eingetragen: Opus-Gegenlesungen `erkundung/n2n/opus-gegenlesung-4m-m9.md` (#1317) und `-m8.md` (#1318); beide Urteile: trägt. Offen bleiben 5 Zustände bei m = 9 und 9 bei m = 8.
+- Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: zwei Claude-Code-Läufe (Opus); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

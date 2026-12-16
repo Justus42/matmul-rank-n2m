@@ -149,3 +149,11 @@ Alles stimmt.
 **Querbezug:** A8-2 (HH) und A9-2 (Q20-hull) haben dieselbe Idee unabhängig voneinander gefunden. Sie beruht darauf, dass der kleinste konstante Raum über R_z eine Produktauswertung mit SN trägt und dass Q20 nur konstante Relationen braucht.
 
 **Stand:** Alle acht Pakete sind zurück. Es bleiben 5 Zustände bei m = 9 und 9 bei m = 8: 2 mit Δ = 0 und 7 mit Δ = 1. Gegenlesung gebündelt je m, wie vereinbart: `auftrag-opus-gegenlesung-4m-m9.md` und `auftrag-opus-gegenlesung-4m-m8.md`. Weitere Angriffe auf die Reste erst danach, denn sie würden auf HH, QZ, Q20-hull und dem Transport aufbauen.
+
+## Nachtrag 16.12.2026, 06:00: gebündelte Gegenlesungen m = 9 und m = 8
+
+**Opus, m = 9** (`opus-gegenlesung-4m-m9.md`, #1317): **trägt**, in allen neun Prüfpunkten ohne Lücke und ohne Reparatur. Drei knappe Stellen hat Opus ausgeschrieben: den Gleichheitsfall von WS1, CDIM ohne Sättigung und VAR9 über das Schurkomplement. Die Abdeckung hat Opus mit `restlisten.py` geprüft: 38 Profile, die Vereinigung der Pakete ist genau diese Menge. Offen bleiben die 5 Zustände aus A9-2 §8. Nebenbefund: Der offene Punkt „4211 nicht gegengelesen“ der Restliste ist erledigt.
+
+**Opus, m = 8** (`opus-gegenlesung-4m-m8.md`, #1318): **trägt**, in allen zehn Prüfpunkten ohne Lücke. Die Bausteine aus m = 9 (Wurzel-Starrheit, Q20-Transfer, Teilkern) hat Opus bei m = 8 selbst nachgerechnet. Das Urteil hängt also nicht an #1317. Die Abdeckung ist mit einem eigenen Skript geprüft: 49 Profile, keine Abweichung. Offen bleiben 9 Zustände: 2 mit Δ = 0 und 7 mit Δ = 1. Vier Unschärfen in der Darstellung, keine betrifft einen Schluss.
+
+**Stand:** Bei m = 8 und m = 9 ist alles außer den Resten gegengelesen, durch ein Claude-Modell und nur in Prosa. Die Reste sind m = 9: (6,10,15,1,s) und (6,11,16,1,s) für s = 1, 2, dazu (7,11,16,0,2) im Zweig Δ = 1. m = 8: (7,9,15,0,1), (7,10,16,0,1), (5,7,12,1,1), (5,5,10,0,3), (6,8,13,0,2), (6,9,14,0,2), (6,10,15,0,2), (6,10,15,1,0), (6,10,15,1,1).
