@@ -8319,3 +8319,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/palomar-formalien.md`: Nachtrag zu laufenden Einreichungen und mehreren Repos.
 - Verbrauch: keine Läufe; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/` und `verfahren/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtzehnter Teil: fremde Lean-Bausteine
+
+- **Eingang:** #1399 (Opus): `erkundung/opus-lean-fremdbestand.md`.
+- **Nachgeführt:** Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, `erkundung/stand.yml`, Übergabe. Die Idee eines zweiten Repos ist auf Entscheidung von Justus geparkt.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
