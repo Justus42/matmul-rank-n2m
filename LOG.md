@@ -8067,3 +8067,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
 - Verbrauch: keine Läufe; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertfünfundneunzigster Teil: Neon-Lesung der Opus-Restberichte, Pakete für m = 6 und m = 7
+
+- Eingetragen: `erkundung/n2n/antigravity-neon-gegenlesung-opus-rest-4m.md` (#1340), Urteil: trägt. Außerdem `erkundung/n2n/opus-vorsortierung-4m-m6-m7.md` (#1341): Offen sind noch 125 Zustände bei m = 6 und 85 bei m = 7.
+- Neue Aufträge:
+  - `erkundung/n2n/auftrag-codex-astra-4m-m6-m7-paket-a.md` und `-paket-b.md` (Astra 6.3, medium),
+  - `erkundung/n2n/auftrag-opus-4m-m6-m7-sat2.md` (Opus).
+- Lesenotiz, Landkarte, `erkundung/stand.yml` (mit `raenge`) und Übergabe nachgeführt.
+- Verbrauch: ein Antigravity-Lauf (Neon hoch) und ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
