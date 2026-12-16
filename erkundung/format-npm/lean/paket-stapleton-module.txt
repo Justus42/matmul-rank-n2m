@@ -124,3 +124,9 @@ format-npm/lean/paket-stapleton/ThreeThreeSmall.lean
 # Etappe 4: Astra §3.3 (konstante Faktoren ⇒ dim Q ≤ m + 2, generisches H), Lemma B Schritte 3–4
 # für beliebiges Q₀, RowBoundOne aus der Dichotomie von §3.1–3.2 (RowsDichotomy, nicht bewiesen)
 format-npm/lean/paket-stapleton/ThreeThreeRowsOne.lean
+# Etappe 4b: Astra §3.1–3.2 (Minoren aus Rang ≤ 1, ggT-Kürzung in K[z₁, z₂], Koeffizienten und
+# Q₀, Grad ≤ 1 ⇒ dim Q₀ ≤ 3), RowsDichotomy für jeden Körper, Schranke für m ≥ 5 ohne Voraussetzung;
+# Lösungsdatei mit der Brücke MatMulRank.tensorRank_eq_yangBounds. ThreeThreeFiveStatements.lean
+# steht absichtlich nicht hier: Als Aussagen-Datei enthält sie sorry.
+format-npm/lean/paket-stapleton/ThreeThreeDichotomy.lean
+format-npm/lean/paket-stapleton/ThreeThreeFiveSolution.lean
