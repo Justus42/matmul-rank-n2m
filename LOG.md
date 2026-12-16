@@ -8400,3 +8400,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfundzwanzigster Teil: ⟨4,2,5⟩ über F₂
+
+- **Eingang:** Dot (ChatGPT): Kapazitätspilot ⟨2,4,5⟩ über F₂, abgelegt als `erkundung/n2n/chatgpt-425-wang-pilot.md`. Er enthält eine Acht-Faktoren-Bedingung (r + s ≥ 2km), einen Negativtest über alle Unterräume und einen gedeckelten Lauf von Wangs Programm (23). Es gibt keinen Ausschluss; der Rang bleibt 32 oder 33.
+- **Geprüft durch den Begleitchat:** §1 nachgelesen, Pilot übersetzt und nachgerechnet; es kommt dieselbe Liste heraus.
+- **Nachgeführt:** `erkundung/stand.yml` (n425), Stufe-17-Entwurf (Nachtrag), Übergabe.
+- **Verbrauch:** ein lokaler Lauf unter einer Minute; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

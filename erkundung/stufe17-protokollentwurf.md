@@ -149,3 +149,8 @@ Wie in Stufe 16:
 - **A₁₀ und A₁₁:** Justus sind ein paar Runden Arbeit die bessere Story wert. Fallen beide, gilt Yang + 1 für jedes m, und R(⟨3,2,m⟩) = 5m für m = 9, 10, 11. Auftrag an Astra: `erkundung/char2-allgemein/auftrag-codex-astra-a10-a11.md`.
 - **⟨3,3,m⟩:** Hält Astras m = 5, 6 (#1412) der Gegenlesung stand, kommt eine Lean-Etappe 4 dazu. Der Satz lautet dann „ab m = 5“. Der Text nennt m ≤ 4 mit Quelle.
 - **Einfrieren:** Der Umfang wird nicht mehr nach Etappe 3 eingefroren, sondern wenn A₁₀/A₁₁ steht oder aufgegeben ist.
+
+## Nachtrag 16.12., 22:15 (Dot)
+
+- **Erzählung, falls A₁₀ und A₁₁ fallen:** R(⟨3,2,m⟩) = 5m für m = 9, 10, 11 über jedem Körper. Das ist das Gegenstück zu Pappus (B-043, R ≤ 5m − ⌊m/16⌋): Nahe am Anfang ist 5m zwingend, weiter draußen lässt es sich unterbieten. Den ersten Knick nicht behaupten, denn m = 12 steht bei 59 oder 60.
+- **⟨4,2,5⟩ in Charakteristik 2** bleibt 32 ≤ R ≤ 33 (`erkundung/n2n/chatgpt-425-wang-pilot.md`). Die Schärfe 32 gilt also wie geplant nur bei 2 ≠ 0.
