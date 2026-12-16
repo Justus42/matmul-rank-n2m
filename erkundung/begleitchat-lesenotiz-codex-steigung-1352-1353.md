@@ -30,3 +30,9 @@ Charakteristik 2 muss nur an einer Stelle ausgeschlossen werden, nämlich in Q_*
 **#1352 (⟨4,2,m⟩)** wurde gegengelesen in `opus-gegenlesung-codex-drei-schnitte.md` (#1357). Die §§1–4 tragen, ohne Lücke. Opus hat zwei Schritte verschärft (V1, V2) und kommt damit auf b₂ ≤ 3λ + 57e und 2m ≤ 36λ + 715e. Die Bedingung lautet damit α < 1/18 statt 1/24.
 
 Wichtig für die Einordnung: Die Bedingung λ ≤ αm ist bis auf O(e) gleichwertig zu s ≤ (2 + α)m/3. Ein Gegenbeispiel zu einer Steigung über 6 bräuchte also s ≥ 37m/54 − O(e). In allen bekannten Lagen ist λ klein, in den Familienprofilen gilt 0 ≤ λ ≤ 8. Eine Steigung über 6 folgt daraus aber noch nicht ohne Bedingung.
+
+## Nachtrag 16.12.2026, 13:40: zweite Lesung zu #1353
+
+**Antigravity, Neon hoch** (`steigung-150-31/quadratisch/antigravity-gegenlesung-codex-brent-drei-projektionen.md`, #1362), unabhängig von Opus. Urteil: **trägt**, keine Lücke. Gefunden hat Neon nur ein folgenloses Zitierversehen in §4 und eine Präzisierung zur Reichweite des 151er-Beispiels.
+
+**Stand:** 3874r ≥ 18807m bei 2 ≠ 0 ist von Opus (#1356) und Neon (#1362) unabhängig gelesen, aber nur in Prosa. Als nächster Schritt bietet sich Lean an: Lemma (1) und die neue Zeile (2) würden an die Lean-Kette von B-043 angeschlossen, an der Stelle `slope_1626_moving`. Das entscheidet Justus.

@@ -1,0 +1,26 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz: Bündelung Stapleton/Yang (#1364) und Potential bei p ≥ 3 (#1365)
+
+**Opus, Bündelung** (`opus-buendelung-stapleton-yang.md`, #1364):
+
+- **Empfehlung:** bündeln, als zwei Sätze gleicher Gestalt mit den Voraussetzungen 4 ≤ n ≤ m und einer gemeinsamen Folgerung, „die klassische Schranke plus eins für jede innere Dimension p ≥ 2“. Bei p = 2 ist Stapletons Formel (n+p)m + n − 2 genau Yang + 1.
+- **Lean-Entwurf:** Die Aussage ist entworfen und kompiliert, liegt aber nicht im Repo.
+- **Aufwand:** etwa 4 000 bis 6 500 Lean-Zeilen, ungefähr so viel wie `paket-n4`. Neu wären das Multiplikationsbudget (3), der Dualraum (4) und die Mehrschnitt-Dualinklusion (5). Die Segre-Geometrie (7) ersetzt Opus durch eine eigene Abkürzung über Lemma 8 und die Kopplungsschranke, die schon in Lean stehen (§3.3). Diese Abkürzung ist nicht gegengelesen.
+- **Stapleton + 2** passt nicht in dieselbe Formalisierung und bliebe Prosa.
+- **Reihenfolge:**
+  1. Gegenlesung der Abkürzung.
+  2. Lean in den Etappen E1–E6, mit einem Tor nach E2. Baut E2 nicht, wird Yang + 1 allein eingereicht.
+  3. Gemeinsame Aussagen-Datei, Name etwa `PlusOne`.
+  4. Die Literaturwache erneuern; Nazarov (2023) ist dort noch offen.
+  5. Einreichung.
+
+**Antigravity, Neon hoch, Potential** (`antigravity-stapleton-potential.md`, #1365, nur Prosa, nicht gegengelesen). Urteil: **hoch** für Stapleton + 2 und + 3, **gering** für eine Steigung über n + p. Neu sind:
+
+- **(KD)**, elementar: Stapleton + 2 gilt für p ≥ ⌊(n−1)/2⌋ + 2 und alle m ≥ n ≥ 5.
+- **(K-DG)**, über den linearen Kneser-Satz: Stapleton + 2 gilt für alle p ≥ 4, n ≥ 5 ab m ≥ m₀(n,p), für p = 3 ab n ≥ 7. Daraus folgt insbesondere **R(⟨4,4,5⟩) ≥ 44** über jedem Körper.
+- **Stapleton + 3** in einer Teilfamilie nahe p = n, etwa R(⟨6,6,m⟩) ≥ 12m + 7 für m ≥ 8.
+- **Literatur:** Im (fast) quadratischen Bereich mit großem n liegt Bläser 1999 schon über (n+p)m + n (n ≥ 9, alle Körper). Das schmälert die Relevanz dort, nicht im echt rechteckigen Bereich.
+- Der gescheiterte Ansatz steht in `versuche/V-NPM-kneser-rest-gross-j.md`.
+
+**Einschätzung des Begleitchats (ohne Beweiskraft):** Die Behauptungen sind groß und nicht gegengelesen. Besonders R(⟨4,4,5⟩) ≥ 44 braucht vor allem anderen zwei Dinge: einen Abgleich mit der bekannten Untergrenze für ⟨4,4,5⟩ und eine Gegenlesung von (KD) und (K-DG). Die Bündelung mit Yang + 1 berührt das nicht. Stapleton + 2 und + 3 wären eine eigene, spätere Geschichte.
