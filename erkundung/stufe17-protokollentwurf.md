@@ -2,9 +2,26 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 # Entwurf: Stufe 17 (Yang + 1 und Stapleton + 1 im Hauptbaum), schlanke Stufe ohne Orchestrator
 
-Erste Fassung des Begleitchats vom 16.12.2026 für eine Protokollversion 0.19. Sie gilt erst, wenn Justus sie freigibt und die Änderungen an `PROTOKOLL.md` und `CLAUDE.md` selbst mergt. Der Begleitchat ändert keine der beiden Dateien. Vorbild ist Stufe 16 (`erkundung/stufe16-protokollentwurf.md`). Wie dort gibt es keinen Orchestrator.
+Zweite Fassung des Begleitchats vom 16.12.2026, 18 Uhr (erste Fassung 17:50) für eine Protokollversion 0.19. Sie gilt erst, wenn Justus sie freigibt und die Änderungen an `PROTOKOLL.md` und `CLAUDE.md` selbst mergt. Der Begleitchat ändert keine der beiden Dateien. Vorbild ist Stufe 16 (`erkundung/stufe16-protokollentwurf.md`). Wie dort gibt es keinen Orchestrator.
 
 **Voraussetzung für den Start:** Das Lean-Paket Stapleton + 1 baut vollständig, mit E5 und E6. Der Endsatz `stapleton_plus_one_all` ist dann ohne `sorry` bewiesen (`erkundung/format-npm/lean/paket-stapleton/bericht.md`). Bis dahin bleibt dieser Entwurf liegen. Stand 16.12.: E1 bis E4 bauen, für E5 und E6 sind 2–3 Läufe geschätzt.
+
+## Vorbereitung: Ziel in vier Teilen, Machbarkeit offen (Stand 16.12., 18 Uhr)
+
+Justus möchte alle vier Teile im Eintrag haben. Wie realistisch das ist, wird in den nächsten Tagen geprüft. Bis dahin unterscheidet dieser Entwurf zwei Ebenen. Der **Kern** ist sicher, wenn E5 und E6 stehen. Der **Ausbau** wird jeweils nur aufgenommen, wenn sein Tor erreicht ist.
+
+| Teil | Inhalt | Ebene | Tor für die Aufnahme | Stand 16.12. |
+|---|---|---|---|---|
+| 1 | Schärfe bei p = 2: R(⟨4,2,4⟩) = 26 jeder Körper (B-034, geprüft), R(⟨4,2,5⟩) = 32 bei 2 ≠ 0 | Kern | Lean liegt vor: `paket-425-obergrenze/Upper425Solution.lean` (`rank_four_two_five_eq_32`), `paket-425` | bereit |
+| 2 | Absatz im Eintragstext: Konstante n − 2 bei p = 2 scharf, n − 1 ab p = 3; dazu die Neuheitsabgrenzung | Kern | Text, Red-Team-Runde | Rohfassung unten |
+| 3 | Mittlere Dimension 3: R(⟨3,3,m⟩) ≥ 6m + 2 über jedem Körper, für m ≥ m₀ | Ausbau | Prosa gegengelesen, danach Lean | offen, Fable-Auftrag `erkundung/auftrag-fable-333-plus-eins.md` |
+| 4 | Fortsetzung: Stapleton + 2 in Bereichen (mit ⟨4,4,5⟩ ≥ 44), ⟨4,2,m⟩ ≥ 6m + 3 ab m = 8, ⟨5,2,5⟩ ≥ 39 | Ausbau, auch einzeln | je Satz: Prosa mehrfach gelesen, Lean-Weg geschätzt und gebaut | Lesungen laufen; Machbarkeit `erkundung/auftrag-opus-machbarkeit-plus-eins-paket.md` |
+
+**Wichtig zu Teil 3:** 6m + 2 bei m = 3 hieße R(⟨3,3,3⟩) ≥ 20 über jedem Körper. Die beste bekannte Schranke ist 19 (Bläser 2003), über 𝔽₂ und ℤ ist der Rang 23 (Tomar–Rousseau–Rudich 2026). Das ist ein berühmtes offenes Problem. Realistisch ist daher nur „ab m ≥ m₀“, wie bei B-040 (Yang + 1 für ⟨3,2,m⟩ erst ab m = 12).
+
+**Wichtig zu Teil 4:** ⟨5,2,5⟩ ≥ 39 schließt Zustand 71 über die Klassifikation der Flächen minimalen Grades in ℙ⁴. Dafür hat Mathlib nichts. Ohne elementaren Weg bleibt dieser Teil Prosa, kann also nicht in den Eintrag.
+
+**Rohfassung zu Teil 2 (Eintragstext, Entwurf):** Für p = 2 ist das Zusatzglied n − 2 im Allgemeinen nicht zu verbessern: Es wird bei ⟨4,2,4⟩ (26, jeder Körper) und bei ⟨4,2,5⟩ (32, Körper mit 2 ≠ 0) erreicht. Ab p = 3 gilt eins mehr, n − 1. Ein Format mit p ≥ 3, bei dem n − 1 erreicht wird, ist nicht bekannt. Die Schranken verbessern Yang (arXiv:2609.14393, Satz 2) und Stapletons Anspruch (Zenodo 24732045) um eins. In einzelnen Bereichen sind ältere Schranken stärker, nämlich Bläser 1999 mit Substitution sowie Landsberg 2014 über ℂ. Diese Bereiche nennt der Eintrag ausdrücklich. Der Lean-Beweis prüft dabei auch Stapletons Schranke (n+p)m + n − 2 maschinell, unabhängig von dessen Material.
 
 ## Neuer Abschnitt für Abschnitt 3: Stufe 17
 
@@ -21,7 +38,9 @@ Beschlossen von Justus mit Version 0.19. Stufe 17 beginnt mit seiner Startnachri
 
 1. R(⟨n,2,m⟩) ≥ (n+2)m + n − 2 für 4 ≤ n ≤ m (Yang + 1).
 2. R(⟨n,p,m⟩) ≥ (n+p)m + n − 1 für 4 ≤ n ≤ m und p ≥ 3 (Stapleton + 1, günstig orientiert).
-3. Wahlweise die Folgerungen aus dem Plan `erkundung/format-npm/opus-buendelung-stapleton-yang.md` §7:
+3. **Schärfe (Teil 1):** R(⟨4,2,4⟩) = 26 für jeden Körper; R(⟨4,2,5⟩) = 32 für Körper mit 2 ≠ 0, Hypothese `(2 : K) ≠ 0`.
+4. **Ausbau (Teile 3 und 4):** nur die Sätze, deren Tor laut Tabelle oben erreicht ist. Jeder nennt seinen Bereich und seine Körperbedingung.
+5. Wahlweise die Folgerungen aus dem Plan `erkundung/format-npm/opus-buendelung-stapleton-yang.md` §7:
    - die Transpositionsbrücke `tensorRank_transpose`;
    - die symmetrische Fassung;
    - ein gemeinsamer Bündelsatz `plus_one_bundle`.
@@ -91,7 +110,6 @@ Wie in Stufe 16:
 - `CLAUDE.md` Regel 6: In Stufe 17 setzt Justus den Status.
 
 **offen:**
-- **Folgerungen im Eintrag:** ⟨4,2,5⟩ = 32 bei 2 ≠ 0 (Obergrenze aus `paket-425-obergrenze`) gehört eher zu einer eigenen kleinen Story. Gemeint ist der Hinweis zu r-425 in `stand.yml`.
-- **Stapleton + 2** (in Bereichen, ⟨4,4,5⟩ ≥ 44) ist bewusst nicht Teil der Stufe. Er folgt als eigene Story, nach der Drittlesung und nach Lean.
+- **Teile 3 und 4:** Welche davon rechtzeitig ihr Tor erreichen, entscheidet die Machbarkeitsanalyse. Sonst gibt es zwei Wege: die Stufe mit dem Kern beginnen und den Ausbau als zweiten Eintrag nachreichen, oder die Stufe verschieben. Das entscheidet Justus.
 - Satznamen und B-Nummern.
 - **Palomar:** ob es ein Eintrag wird oder zwei. Der Entwurf geht von einem aus. Pro Repo geht nur eine Einreichung zugleich, also erst nach der Registrierung des Pappus-Eintrags.
