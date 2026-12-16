@@ -6,11 +6,19 @@ public import YangBounds.E425Profile
 @[expose] public section
 
 /-!
-# `⟨4,2,5⟩`, stage E1: the case balance and the final statement with Satz A and Satz C as
+# `⟨4,2,5⟩`: the case balance and the final statement with Satz A and Satz C as
 named hypotheses
 
-Exploration package `erkundung/n2n/lean/paket-425/`, stage E1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the case balance for `⟨4,2,5⟩` with Satz A and Satz C as named hypotheses
+(`SatzA425`, `SatzC425`). Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/E425End.lean` (stage E1 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Sources: `erkundung/chatgpt-425-geschlossene-beweisfassung.md` §§7–8 (Satz A, Satz C, case
 balance), with Satz B replaced by Q1 (`erkundung/n2n/opus-bestandsaufnahme-lean-425.md` §2.4,
@@ -28,9 +36,9 @@ They are hypotheses of the final statement, not axioms.
 
 All quantities in them are independent of the completion: `dim D` (`commonKer`),
 `ρ` as `IsGreatest` of the star ranks, `l = rk Lq`, `h = rk Hq` (Yang's `L`, `H` in the
-standard completion). `δ` is not part of the hypotheses; `satzA425_profile` and
-`satzC425_profile` show that under their premises every completion with maximal `rk F_{w₁}`
-has `δ = 1` and the values of `t`, `q` of the prose.
+standard completion). `δ` is not part of the hypotheses; `satzA425_profile` shows that under
+its premises (`dim D = 0`) every completion with maximal `rk F_{w₁}` has `δ = 1` and the values
+of `t`, `q` of the prose.
 
 Each hypothesis comes in two strengths:
 
@@ -49,7 +57,6 @@ Each hypothesis comes in two strengths:
 * `n425_rank`, `n425_rank_ge`: with `SatzA425` and `SatzC425`, every decomposition of
   `⟨4,2,5⟩` over every field has length at least 32, i.e. `32 ≤ R_K(⟨4,2,5⟩)`. Lengths `≤ 30`
   are excluded by Yang's Theorem 2 (`rank_four_two_five_ge`, main tree).
-* `n425_rank_ge_NF`: the same with the normal-form hypotheses.
 
 No `sorry`, no own axiom, no `native_decide`.
 -/

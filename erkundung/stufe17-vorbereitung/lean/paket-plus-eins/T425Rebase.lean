@@ -6,10 +6,18 @@ public import YangBounds.E425End
 @[expose] public section
 
 /-!
-# `⟨4,2,5⟩`, stage E3: change of basis in `X` with a movable base point `x₀`
+# `⟨4,2,5⟩`: change of basis in `X` with a movable base point `x₀`
 
-Exploration package `erkundung/n2n/lean/paket-425/`, stage E3 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: change of basis in `X` with a movable base point, for `⟨4,2,5⟩`. Needed for
+the end theorems `yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/T425Rebase.lean` (stage E3 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Sources: `erkundung/chatgpt-425-geschlossene-beweisfassung.md` §2 (normal form, (SN), the
 choice of `x₀`), §7.3 C2 (new choice of the base point); the Bestandsaufnahme

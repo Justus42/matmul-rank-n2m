@@ -14,12 +14,21 @@ public import Mathlib.Tactic.FinCases
 @[expose] public section
 
 /-!
-# `⟨3,3,m⟩ ≥ 6m + 2`, stage 2B: Lemma B (the four-point section), abstract form
+# `⟨3,3,m⟩ ≥ 6m + 2`: Lemma B (the four-point section), abstract form
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/fable-333-plus-eins.md` §5.2 (Lemma B), with
-the precisions of `erkundung/antigravity-gegenlesung-333.md`, check points 1 and 2.
-Task: `erkundung/format-npm/auftrag-opus-lean-333-etappe2.md`, part B.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: Lemma B in abstract form, used by `ThreeThreeLinkC.lean`. Needed for the end
+theorem `three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeLemmaB.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/fable-333-plus-eins.md` §5.2 (Lemma B), with the precisions of
+`erkundung/antigravity-gegenlesung-333.md`, check points 1 and 2. Task:
+`erkundung/format-npm/auftrag-opus-lean-333-etappe2.md`, part B.
 
 The file only depends on Mathlib and `YangBounds.Basic` (`BilinearAlgorithm`). It does not use
 the generic field of the package; the link to the row space `R` and to `t₀` at the generic point
@@ -49,7 +58,7 @@ stays an explicit hypothesis (`hgen` below), as the task allows.
    `⟨3,3,m⟩` and a linear map `π` on `(X_K ⊗ Y_K)*` (kernel `S₀`), if for each of the four
    points the classes `π(L_t(p') ⊗ B_t(v))`, `p' v = 0`, span a space of dimension `≤ 2 t₀`,
    then `dim im π ≤ 8 t₀ + ⌊m/3⌋`, i.e. `3m ≤ dim S₀ + 8 t₀ + ⌊m/3⌋` (`lemmaB_points`).
-4. **Lemma B** (`lemmaB`, `lemmaB_mvPolynomial`): with the rows
+4. **Lemma B** (`lemmaB`): with the rows
    `([L_t(p) ⊗ B_t(τ₁)], [L_t(p) ⊗ B_t(τ₂)])` at a point `p = (p₀, p₁, p₂)` over a
    `K`-algebra `R`, `τ_j = e_{j+1} − p_{j+1} e₀`, of rank `≤ t₀` over a field containing `R`,
    and `K`-points of `R` sending `p` to the four points: (B) `3m − dim S₀ ≤ 8 t₀ + ⌊m/3⌋`.

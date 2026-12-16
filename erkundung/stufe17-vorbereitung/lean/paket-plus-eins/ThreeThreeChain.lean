@@ -6,10 +6,20 @@ public import YangBounds.YangN3Teil3
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ plus one, stage 1: the return chain and the growth bound (MAC2)
+# ⟨3,3,m⟩ plus one: the return chain and the growth bound (MAC2)
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/fable-333-plus-eins.md` (Fable), §4.1–§4.2.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the return chain and the growth bound (MAC2) for `⟨3,3,m⟩`, used by
+`ThreeThreeBalance.lean`. Needed for the end theorem `three_three_plus_one_ge_five`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeChain.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/fable-333-plus-eins.md` (Fable), §4.1–§4.2.
 
 Everything here is abstract linear algebra: a finite-dimensional space `V` over a field `F`,
 two commuting endomorphisms `T₁, T₂` (later: multiplication by `q₁, q₂`), a subspace `P` and a

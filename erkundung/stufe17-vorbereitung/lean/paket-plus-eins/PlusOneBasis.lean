@@ -7,17 +7,26 @@ public import YangBounds.N4Basis
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E1: star maps and basis invariance with `p = a + 1` inner rows
+# Stapleton plus one: star maps and basis invariance with `p = a + 1` inner rows
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §3: `F_x : U → P/B`, `ρ = max_x rk F_x`, the completion of `x₀` to a basis
-`x₀, x₁, …, x_d` with `x₁` of maximal rank, `D_R = ⋂ ker F_i`, `h = rk H`.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
 
-Taken over unchanged by import from `erkundung/n2n/lean/paket-n4/N4Basis.lean` (they are
-abstract in `U` and `Q`): `range_sumMap_mixF_eq`, `finrank_range_skewExt_mixF_eq`,
-`iInf_ker_mixF_eq`, `range_rkComb_mixF`, `tailMat`, `linearIndependent_cons_iff`,
-`exists_completion`, and `YangN4Lemma13.mixF`.
+Role in this package: star maps and basis invariance with `a + 1` inner rows, used by
+`PlusOneSlice.lean`. Needed for the end theorems `stapleton_plus_one_all`, `plus_one_bundle`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneBasis.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §3: `F_x : U → P/B`, `ρ =
+max_x rk F_x`, the completion of `x₀` to a basis `x₀, x₁, …, x_d` with `x₁` of maximal rank, `D_R =
+⋂ ker F_i`, `h = rk H`.
+
+Taken over unchanged by import from `N4Basis.lean` (they are abstract in `U` and `Q`):
+`range_sumMap_mixF_eq`, `finrank_range_skewExt_mixF_eq`, `iInf_ker_mixF_eq`, `tailMat`,
+`linearIndependent_cons_iff`, `exists_completion`, and `YangN4Lemma13.mixF`.
 
 Copied from the sections `Star` and `StarFamily` of `N4Basis.lean`, with `Fin 2` replaced by
 `Fin (a + 1)` and `Y = K^m` by `U = Y^a` (no other change of the proofs): `starMap`,

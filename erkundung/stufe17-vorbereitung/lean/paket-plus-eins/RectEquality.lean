@@ -9,8 +9,15 @@ public import YangBounds.Lemma13Prime
 /-!
 # Rectangular formats `⟨n,2,m⟩`, `m ≥ n ≥ 5`: the equality step forces a common kernel
 
-Exploration package `erkundung/n2n/lean/paket-rechteck/`, stage 1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the equality step for `⟨n,2,m⟩`, the first step of `RectFamily.lean`. Needed
+for the end theorems `yang_plus_one_all`, `plus_one_bundle` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-rechteck/RectEquality.lean` (stage 1 there). Declarations that no
+end theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below
+refer to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-rechteck-dreierkette.md`, §1 (“Gleichheit im
 rechteckigen Rangbudget”), in particular (1)–(5). The file follows

@@ -16,15 +16,22 @@ public import YangBounds.Upper4x2x5
 /-!
 # Solution: proofs of the statements of `PlusOneFamilyStatements.lean`
 
-Exploration package `erkundung/stufe17-vorbereitung/lean/paket-plus-eins/` (outside the project
-stages, not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the solution file. It proves the five end theorems `yang_plus_one_all`,
+`stapleton_plus_one_all`, `plus_one_bundle`, `three_three_plus_one_ge_five` and
+`rank_four_two_five_eq_32` from the modules listed below; every other module of the package is
+imported for one of them. The statements are those of `PlusOneFamilyStatements.lean`;
+`comparatorPlusOneFamily.json` names both modules and the five theorems.
 
 The definitions `MatMulRank.BilinearAlgorithm` and `MatMulRank.tensorRank` come from
 `MatMulRank/Definitions.lean`, whose block of shared definitions is character for character
 the block of `PlusOneFamilyStatements.lean`. This file does not import
 `PlusOneFamilyStatements.lean` (it declares the same theorem names).
 
-This file joins the earlier solution files `paket-buendel/BundleSolution.lean` (with the step
+Origin (files of earlier packages, not part of this package): this file joins the solution files
+`paket-buendel/BundleSolution.lean` (with the step
 `MatMulRank.rectangle_rank_ge` of `paket-rechteck/RectSolution.lean`, inlined),
 `paket-stapleton/PlusOneSolution.lean`, `paket-stapleton/PlusOneBundle.lean`,
 `paket-stapleton/ThreeThreeFiveSolution.lean` and `paket-425-obergrenze/Upper425Solution.lean`

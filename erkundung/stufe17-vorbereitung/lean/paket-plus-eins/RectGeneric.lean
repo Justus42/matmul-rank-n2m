@@ -10,8 +10,16 @@ public import YangBounds.RectFamily
 /-!
 # Rectangular formats `⟨n,2,m⟩`: the generic point with `m` columns
 
-Exploration package `erkundung/n2n/lean/paket-rechteck/`, stage 1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the generic point with `m` columns; with `RectFamily.lean` it gives the
+rectangular end step and the generic objects of `N4Quadric.lean`. Needed for the end theorems
+`yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-rechteck/RectGeneric.lean` (stage 1 there). Declarations that no
+end theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below
+refer to that origin.
 
 Sources: the proof proposal `erkundung/n2n/chatgpt-rechteck-dreierkette.md`, §1.1 (normal form
 at a generic inner point, (SN)) and §3.4 (the derivation); the square package

@@ -11,10 +11,18 @@ public import Mathlib.Tactic.FinCases
 @[expose] public section
 
 /-!
-# `⟨4,2,5⟩`, stage E2: the Koszul part of Satz C (C4–C6) as pure algebra
+# `⟨4,2,5⟩`: the Koszul part of Satz C (C4–C6) as pure algebra
 
-Exploration package `erkundung/n2n/lean/paket-425/`, stage E2 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the Koszul part of Satz C as pure algebra, used by `C425Satz.lean`. Needed for
+the end theorems `yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/C425Koszul.lean` (stage E2 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: `erkundung/chatgpt-425-geschlossene-beweisfassung.md` §7.3, steps C4–C6. This file
 contains only the polynomial algebra in `R = K[x̄₁, x̄₂, x̄₃]` (here `MvPolynomial (Fin 3) K`,

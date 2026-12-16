@@ -10,11 +10,21 @@ public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ ≥ 6m + 2, stage 4b: the dichotomy of Astra §3.1–3.2
+# ⟨3,3,m⟩ ≥ 6m + 2: the dichotomy of Astra §3.1–3.2
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/codex-astra-333-m5-m6.md` (Astra), §3.1–3.2.
-Task: `erkundung/format-npm/auftrag-opus-lean-333-etappe4b.md`, goal 2.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the dichotomy of Astra §3.1–3.2 and the bound `6m + 2 ≤ R(⟨3,3,m⟩)` for `m ≥
+5`, used in `PlusOneFamilySolution.lean` for `three_three_plus_one_ge_five`. Needed for the end
+theorem `three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeDichotomy.lean`. Declarations that no
+end theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below
+refer to that origin.
+
+Prose source: `erkundung/codex-astra-333-m5-m6.md` (Astra), §3.1–3.2. Task:
+`erkundung/format-npm/auftrag-opus-lean-333-etappe4b.md`, goal 2.
 
 The proof stays in the chart `p = (1, z₁, z₂)` over `R = K[z₁, z₂]` and does not homogenise.
 Write `g_t = (D_t(p ⊗ τ₁), D_t(p ⊗ τ₂)) ∈ R^{2N}` for the row `t` (`D_t = π ∘ Φ_t`).

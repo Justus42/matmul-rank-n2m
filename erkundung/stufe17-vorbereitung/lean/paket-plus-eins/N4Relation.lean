@@ -9,8 +9,17 @@ public import YangBounds.N4Defect
 # `⟨4,2,m⟩`, `m ≥ 10`: the general coupling bound (Lemma 1), the image line (Line) and the
 exclusion of `δ = 1`, abstract form
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 4 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the general coupling bound (Lemma 1), the image line and the exclusion of `δ =
+1` in abstract form; also used by `PlusOneLast.lean`. Needed for the end theorems
+`yang_plus_one_all`, `stapleton_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Relation.lean` (stage 4 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: `erkundung/n2n/chatgpt-moonshot-n4-alle-m.md`, §2 (Lemma 1, (SSk), (SSj)), §3 second
 step ((Var) for one direction) and §4 ((Line), (Sat), the change of basis `x₃ ↦ x₂ + λx₃`,

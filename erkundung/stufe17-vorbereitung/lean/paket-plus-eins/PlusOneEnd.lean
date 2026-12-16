@@ -6,10 +6,19 @@ public import YangBounds.PlusOneLast
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E6: the bound for every decomposition and for the tensor rank
+# Stapleton plus one: the bound for every decomposition and for the tensor rank
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the Stapleton bound for every decomposition and for the tensor rank, used in
+`PlusOneFamilySolution.lean` and by `ThreeThreeSmall.lean`. Needed for the end theorems
+`stapleton_plus_one_all`, `plus_one_bundle`, `three_three_plus_one_ge_five`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneEnd.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 ## Route
 

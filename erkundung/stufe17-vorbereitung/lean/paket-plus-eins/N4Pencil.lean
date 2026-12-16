@@ -9,8 +9,16 @@ public import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 /-!
 # `⟨4,2,m⟩`: the matrix pencil `f₁ + λg`, (MP) and (MPmix)
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 3 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the matrix pencil lemmas (MP), (MPmix), used by `N4Defect.lean`. Needed for
+the end theorems `yang_plus_one_all`, `stapleton_plus_one_all`, `plus_one_bundle`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Pencil.lean` (stage 3 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §4.1, first paragraph
 (block form, the Schur complement argument, (MP), (MPmix)).
@@ -40,7 +48,7 @@ Since `g(N) ⊆ I`, none of these statements depends on the choice of `p`, `p'`.
   `f_1, …, f_{d+1}` (Lean: `f 0, …, f d`) none of whose combinations has rank larger than
   `rk f_1`.
 
-The application to `f_j = f_{w_j}` on `U = Y/D` is in `N4Defect.lean` (`n4_mp`, `n4_mp_mix`).
+The application to `f_j = f_{w_j}` on `U = Y/D` is in `N4Defect.lean` (`n4_pencil_bound`).
 -/
 
 namespace YangBounds

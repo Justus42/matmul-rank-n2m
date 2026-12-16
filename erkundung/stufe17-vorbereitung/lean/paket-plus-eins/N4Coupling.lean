@@ -8,8 +8,16 @@ public import YangBounds.N4Quotient
 /-!
 # `⟨4,2,m⟩`: the coupling (C), the return span `U_*`, (Gdim) and (P5)
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 2 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the coupling (C), the return span `U_*`, (Gdim) and (P5) for `⟨4,2,m⟩`. Needed
+for the end theorems `yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Coupling.lean` (stage 2 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §3.1 (the return maps
 depend linearly on `y`) and §3.3 (`G_i`, `U_*`, (C), (Gdim), `G_1(D) ⊆ M` and the case of
@@ -37,11 +45,8 @@ disjoint images); `erkundung/n2n/chatgpt-moonshot-n4-alle-m.md`, §2 (`G_x` for 
   contains `D`, and its image in `U` is `U_*`.
 * `finrank_Ustar` (prose (Gdim)): `dim U_* + s = dim (𝒜 ⊙ b(D))`.
 * `iSup_range_Gmap_completion`: `U_* = G_{w_1}(D) + … + G_{w_d}(D)` for every completion.
-* `range_Gmap_le_mSpace`: `G_1(D) ⊆ M` (prose "Aus (C) modulo I folgt stets G_1(D) ⊆ M").
-* `n4_range_Gmap_le_mSpace_of_disjoint`: if `im f̄_2 ∩ im f̄_3 = 0` and `ker f̄_2 = ker f̄_3`,
-  then `G_2(D), G_3(D) ⊆ M`.
-* `Ustar_bound`: with (QS), `s ≥ 2` gives `dim U_* ≥ 2n − 3`; `n4_P5` (prose (P5)):
-  `dim U_* ≥ 5` for `⟨4,2,m⟩` at the generic point.
+* `n4_P5` (prose (P5)): with (QS), `s ≥ 2` gives `dim U_* ≥ 5` for `⟨4,2,m⟩` at the generic
+  point.
 -/
 
 namespace YangBounds

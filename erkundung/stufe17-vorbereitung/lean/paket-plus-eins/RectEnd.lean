@@ -9,8 +9,16 @@ public import YangBounds.SquareEnd
 /-!
 # Rectangular formats `⟨n,2,m⟩`, `m ≥ n ≥ 5`: the end step
 
-Exploration package `erkundung/n2n/lean/paket-rechteck/`, stage 1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the rectangular bound `Rect.rectangle_rank_ge` for `5 ≤ n ≤ m`, the case `n ≥
+5` of `yang_plus_one_all` in `PlusOneFamilySolution.lean`. Needed for the end theorems
+`yang_plus_one_all`, `plus_one_bundle` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-rechteck/RectEnd.lean` (stage 1 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Sources: the proof proposal `erkundung/n2n/chatgpt-rechteck-dreierkette.md`, §5, and for
 `m = n` the square package `paket-quadrat/SquareEnd.lean`.
@@ -37,9 +45,8 @@ For `m = n` the square theorem `Square.square_bound_algorithm` is used unchanged
   at least `(d+3) m + (d+1) − 2`.
 * `rectangle_bound_algorithm`, `rectangle_rank_ge`: the same with `5 ≤ n ≤ m`:
   `(n + 2) m + n − 2 ≤ R_K(⟨n,2,m⟩)` (`YangBounds.tensorRank`, as in `yang_theorem_two`).
-* `rectangle_yang_plus_one`: one more than `yang_theorem_two` for `m ≥ n ≥ 5`.
-* `rectangle_square_case`: `m = n` gives back the bound of `Square.square_rank_ge_of_five_le`;
-  `rectangle_square_case_eq` checks that the two statements are the same.
+  This is one more than `yang_theorem_two` for `m ≥ n ≥ 5`; `PlusOneFamilySolution.lean` uses
+  `rectangle_rank_ge` for `yang_plus_one_all`.
 
 No `sorry`, no own axiom, no `native_decide`.
 -/

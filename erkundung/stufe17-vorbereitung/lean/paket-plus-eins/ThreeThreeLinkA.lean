@@ -7,10 +7,19 @@ public import YangBounds.ThreeThreeLemmaA
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ ≥ 6m + 2, stage 3: Lemma A attached to the generic point
+# ⟨3,3,m⟩ ≥ 6m + 2: Lemma A attached to the generic point
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/fable-333-plus-eins.md` §5.1 and §6.2. Task:
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: Lemma A at the generic point, used by `ThreeThreeLinkB.lean`. Needed for the
+end theorem `three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeLinkA.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/fable-333-plus-eins.md` §5.1 and §6.2. Task:
 `erkundung/format-npm/auftrag-opus-lean-333-etappe3.md`, goal 1.
 
 ## Setting
@@ -38,12 +47,12 @@ and the `eG Φ` span `F^{(d+1)×m}` (`span_range_eG`).
   slice `i` (from (N), `dual_inclusion`).
 * `lemmaA_33`: the case `d = a = 2`, `r = 6m + 1`, `l + 3 ≤ 2h` at the generic point; in addition
   `dim S₀ + 2 = m + h` and `2m + l + 2h = 2 dim S₀ + l + 4`, i.e. `t₀ = 2m + l − 2 dim S₀ = 4 − g`.
-* `lemmaA_33_of_alg`: the same for every decomposition of `⟨3,3,m⟩` of length `6m + e`, `e ≤ 1`,
-  `m ≥ 6`, all `α_t ≠ 0`, via `gen_e_one_g_mem` (stage 1).
 * `piQ`, `ker_piQ`: coordinates of `K^{3×m}/S₀`, a linear map with kernel `S₀` (the `π` of
   Lemma B, `bericht-333-teil-b.md`, point 1).
-* `arith_g34` (Fable §6.2): the inequality (B) with `t₀ = 4 − g`, `dim S₀ = m − 2 + h`,
-  `l ≤ m + 1`, `g ∈ {3, 4}` has no solution for `m ≥ 7`.
+
+The forms for `m ≥ 6` and `m ≥ 7` of the origin (`lemmaA_33_of_alg`, `arith_g34`) were removed
+in the clean-up round; the package uses `lemmaA_33_of_alg_five` and `arith_five`
+(`ThreeThreeSmall.lean`, `m ≥ 5`).
 -/
 
 namespace YangBounds

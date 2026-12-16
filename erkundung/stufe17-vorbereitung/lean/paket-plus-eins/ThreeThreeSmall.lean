@@ -8,13 +8,27 @@ public import YangBounds.PlusOneEnd
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ ≥ 6m + 2, stage 4: the profiles for `m ≥ 5`, with Astra §3 as a hypothesis
+# ⟨3,3,m⟩ ≥ 6m + 2: the profiles for `m ≥ 5`, with Astra §3 as a hypothesis
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/codex-astra-333-m5-m6.md` (Astra), §1 and §4.
-Task: `erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`, goals 1 and 4.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the profiles for `m ≥ 5` with Astra §3 as a hypothesis, used by
+`ThreeThreeRowsOne.lean`. Needed for the end theorem `three_three_plus_one_ge_five`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeSmall.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/codex-astra-333-m5-m6.md` (Astra), §1 and §4. Task:
+`erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`, goals 1 and 4.
 
 ## Which hypotheses `m ≥ 6` and `m ≥ 7` were really needed
+
+This section compares with forms of the origin package that were removed in the clean-up round
+(`lemmaA_33_of_alg`, `gen_e_one_g_mem`, `gen_no_short_decomp`, `arith_g34`); they are named here
+only as origin.
 
 * `gen_half_g_le_two` (`ThreeThreeHalf`) needs `m ≥ 6` only in `arith_half`; for `m = 5` it
   fails at the chain `(6, 4, 2, 0)`, which `gen_half_g_le_two_five` (`ThreeThreeEquality`,
@@ -28,14 +42,14 @@ Task: `erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`, goals 1 and 4.
 ## Astra §3 as an explicit hypothesis
 
 `RowBoundOne K` is Astra §3 in the form of Lemma B over `K[z₁, z₂]`
-(`ThreeThreeLemmaB.lemmaB_mvPolynomial`): for every decomposition of `⟨3,3,m⟩` over `K` and every
-linear `π` on `(X_K ⊗ Y_K)*`, if the rows at `(1, z₁, z₂)` have rank `≤ 1` over `K(z₁, z₂)`, then
-`dim Q = 3m − dim ker π ≤ m + 2`. **It is not proved here.**
+(`ThreeThreeLemmaB.lemmaB_mvPolynomial` in the origin): for every decomposition of `⟨3,3,m⟩`
+over `K` and every linear `π` on `(X_K ⊗ Y_K)*`, if the rows at `(1, z₁, z₂)` have rank `≤ 1`
+over `K(z₁, z₂)`, then `dim Q = 3m − dim ker π ≤ m + 2`. **It is not proved here.**
 
 * `rank_Pgen_le`: the rank bound at the chart `P = p/p₀` of `ThreeThreeLinkC` (over
   `K[x][x₀₀⁻¹]`) gives the same bound at `(1, z₁, z₂)` over `K(z₁, z₂)`: `z_j ↦ x₀ⱼ/x₀₀` is
   injective (it has the retraction `x₀₀ ↦ 1`, `x₀ⱼ ↦ z_j`, other variables `↦ 0`).
-* `arith_five`: with `t₀ ≤ 1 → 3m ≤ s₀ + m + 2` added, the relations of `arith_g34` have no
+* `arith_five`: with `t₀ ≤ 1 → 3m ≤ s₀ + m + 2` added, the relations (B) of Fable §6.2 have no
   solution for `m ≥ 5` (Astra §4; for `m ≥ 5` the half `g = 3` is excluded by §3 alone,
   `g = 4` by (B)).
 * `gen_no_short_decomp_five_of`, `bound_algorithm_33_five_of`, `three_three_rank_ge_five_of`:
@@ -57,7 +71,8 @@ section LemmaA
 
 variable {K : Type u} [Field K]
 
-/-- `lemmaA_33_of_alg` for `m ≥ 5` (through `gen_e_one_g_mem_five`). -/
+/-- `lemmaA_33` for every decomposition with `m ≥ 5` (through `gen_e_one_g_mem_five`); the form
+`lemmaA_33_of_alg` of the origin needed `m ≥ 6`. -/
 theorem lemmaA_33_of_alg_five {m r : ℕ} (alg : BilinearAlgorithm K (2 + 1) (2 + 1) m r)
     (hα : ∀ t, alg.alpha t ≠ 0) (e : ℕ) (he : e ≤ 1) (hr : r = (2 + 1 + (2 + 1)) * m + e)
     (hm : 5 ≤ m) :
@@ -184,7 +199,7 @@ def RowBoundOne (K : Type u) [Field K] : Prop :=
       (algebraMap (MvPolynomial (Fin 2) K) (FractionRing (MvPolynomial (Fin 2) K)))).rank ≤ 1 →
     3 * m ≤ finrank K (LinearMap.ker π) + (m + 2)
 
-/-- **Astra §1 and §4, arithmetic.** The relations of `arith_g34` together with Astra §3
+/-- **Astra §1 and §4, arithmetic.** The relations (B) of Fable §6.2 together with Astra §3
 (`t₀ ≤ 1 → 3m ≤ s₀ + m + 2`) have no solution for `m ≥ 5`. -/
 theorem arith_five (m h l s₀ t₀ : ℕ) (hm : 5 ≤ m) (hl : l ≤ m + 1) (hg3 : l + 3 ≤ 2 * h)
     (hg4 : 2 * h ≤ l + 4) (hd : s₀ + 2 = m + h) (_ht : 2 * m + l + 2 * h = 2 * s₀ + l + 4)

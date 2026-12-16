@@ -8,10 +8,20 @@ public import YangBounds.ThreeThreeChain
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ plus one, stage 1: the probe `d = a = 2`, the balance (Bil) and the chain in the frame
+# ⟨3,3,m⟩ plus one: the probe `d = a = 2`, the balance (Bil) and the chain in the frame
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/fable-333-plus-eins.md` (Fable), §1, §3, §4.1.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the probe `d = a = 2`, the balance (Bil) and the chain in the frame, used by
+`ThreeThreeHalf.lean`. Needed for the end theorem `three_three_plus_one_ge_five`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeBalance.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/fable-333-plus-eins.md` (Fable), §1, §3, §4.1.
 
 The frame is the one of `PlusOneFrame` with `d = a = 2`, i.e. `n = p = 3`: an algorithm
 `alg : BilinearAlgorithm K (2+1) (2+1) m r`, inner row `e₀`, `U = Y²`, everything multiplied by

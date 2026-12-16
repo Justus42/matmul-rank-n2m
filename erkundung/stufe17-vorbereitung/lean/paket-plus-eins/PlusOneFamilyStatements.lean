@@ -11,14 +11,18 @@ public import Mathlib.Order.Lattice.Nat
 /-!
 # Statements: Yang plus one, Stapleton plus one, the bundle, `⟨3, 3, m⟩` from `m = 5`, `⟨4, 2, 5⟩`
 
-Joint statement file of the exploration package
-`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/` (outside the project stages, not checked,
-no status). It imports only Mathlib, with exactly the imports of `MatMulRank/Definitions.lean`.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the joint statement file of the five end theorems, the statement module of
+`comparatorPlusOneFamily.json`. It is not in the build list. It imports only Mathlib, with
+exactly the imports of `MatMulRank/Definitions.lean`.
 Its block of shared definitions is character for character the block of
 `MatMulRank/Definitions.lean`. The proofs are in `PlusOneFamilySolution.lean`; this file has
 `sorry`.
 
-It joins the statements of the earlier statement files
+Origin (files of earlier packages, not part of this package): it joins the statements of the
+statement files
 `erkundung/n2n/lean/paket-buendel/BundleStatements.lean` (`yang_plus_one_all`),
 `erkundung/format-npm/lean/paket-stapleton/PlusOneStatements.lean` (`stapleton_plus_one_all`) and
 `erkundung/format-npm/lean/paket-stapleton/ThreeThreeFiveStatements.lean`

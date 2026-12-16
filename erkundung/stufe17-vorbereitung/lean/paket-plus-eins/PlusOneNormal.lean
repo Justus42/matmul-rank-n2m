@@ -6,26 +6,25 @@ public import YangBounds.PlusOneFrame
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E1: strong normalisation with `p = a + 1` inner rows
+# Stapleton plus one: the variables and matrices of the generic change of basis, `p = a + 1`
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §3 (SN).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
 
-This file is a copy of section `Lemma6` of `lean/YangBounds/YangN4Haupt.lean` (Yang's Lemma 6,
-`exists_normalized`), with `Fin 2` replaced by `Fin (a + 1)` throughout (the inner dimension),
-the variables `Var d` replaced by `Var d a` and `YangN3Teil2.exists_vecMul_ne_zero` copied with
-`Fin (a + 1)` (`exists_vecMul_ne_zero'`). The reductions R2 (`removeZeroAlpha`) and R3
-(`changeBasis`) and the polynomial-function infrastructure of `YangN3Teil2` are already stated
-for every inner dimension and are used unchanged. No other change of the proofs.
+Role in this package: the variables `Var d a` and the generic matrices `matS`, `matT` of the
+change of basis, the map `lmap` (`lmap_injective`) and the helpers `exists_vecMul_ne_zero'`,
+`linearForm_outer_eq_sum'`, `fv_apply_apply`, all used by `PlusOneGeneric.lean`. Needed for the
+end theorems `stapleton_plus_one_all`, `plus_one_bundle`, `three_three_plus_one_ge_five`
+(`PlusOneFamilySolution.lean`).
 
-Result: `exists_normalized`: over an infinite field, every algorithm of `⟨d+1, a+1, m⟩` of length
-`r` gives one of length `r' ≤ r` with (SN1) and (SN2) of `PlusOneFrame.lean`.
-
-Relation to S1: S1 works at the generic point `P₀ = (1, z_1, …, z_a)` over `K(z)`; here, as in
-Yang's file, a generic change of basis in the inner and the left dimension over an infinite field
-gives (SN) for the constant points `e₀, …, e_d`. The generic point with `a` derivatives (S1 (9))
-belongs to stage E3 and is not in this file.
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneNormal.lean` (stage E1 there). There
+the file was a copy of section `Lemma6` of `lean/YangBounds/YangN4Haupt.lean` (Yang's Lemma 6),
+with `Fin 2` replaced by `Fin (a + 1)` (the inner dimension) and the variables `Var d` replaced by
+`Var d a`, and it proved strong normalisation for `⟨d+1, a+1, m⟩`. That result and the steps
+leading to it were removed in the clean-up round, because no end theorem needs them: the package
+works at the generic point of `PlusOneGeneric.lean`. What is left are the definitions and lemmas
+above, with their proofs unchanged. Prose source of the origin:
+`erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §3 (SN).
 -/
 
 namespace YangBounds

@@ -7,12 +7,20 @@ public import YangBounds.Lemma13Prime
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E4 (second part): (2), (12), (13) and the exclusion for `(d,a) ≠ (3,2)`
+# Stapleton plus one: (2), (12), (13) and the exclusion for `(d,a) ≠ (3,2)`
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §4.1 and §6. Plan: `erkundung/format-npm/opus-buendelung-stapleton-yang.md` §3.3
-("Allgemeiner Fall, (d,a) ≠ (3,2)").
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the exclusion for `(d,a) ≠ (3,2)`, used by `PlusOneLast.lean`. Needed for the
+end theorems `stapleton_plus_one_all`, `plus_one_bundle` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneExclusion.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §4.1 and §6. Plan:
+`erkundung/format-npm/opus-buendelung-stapleton-yang.md` §3.3 ("Allgemeiner Fall, (d,a) ≠ (3,2)").
 
 Numbers (Lean names): `n = d + 1`, `p = a + 1`, `r = (n + p)·m + e`, `b = a·m`;
 `h = rk H` (`Hq`), `l = rk L` (`Lq`), `j = dim G` (`Gsp`), `dim P = b + l` (`finrank_P`),
@@ -25,10 +33,6 @@ rank `ρ`, `δ = dim ∑_i F_i(ker G)` (`Lemma13Prime.sDim`), `s = dim D_R`, `k 
 * `star_budget`, S1 (2) in doubled form: `d·ρ + 2δ + (d − 2)·l ≤ 2h`. This is
   `Lemma13Prime.lemma13Prime` with `e = d − 2` maps, unchanged (it is abstract in `U`, `Q`).
   With `l = ρ + q` it reads `h ≥ (d−1)ρ + δ + (d−2)q/2`.
-* `twelve`, S1 (12) in the form `a·d·ρ + 2a·δ + a·(d−2)·l ≤ 2l + 2a·d·e`, from (2) and (6).
-  With `l = ρ + q` this is `ade ≥ [a(d−1) − 1]ρ + aδ + Cq`, `C = a(d−2)/2 − 1`.
-* `arith_twelve`, `e_eq_rho_eq` (S1 §6, (13)): for `d ≥ 3`, `a ≥ 2`, `e ≤ d − 1`: `e = d − 1`;
-  if moreover `(d,a) ≠ (3,2)`, then `ρ = d` and `2a·δ + (a(d−2) − 2)·q ≤ 2d` (S1 (13), doubled).
 * `kerG_le_commonKer`: `δ = 0` puts `ker G` into `D_R`, so `s ≥ b − ρ` (S1 (1), case `δ = 0`).
 * `arith_general` and `general_exclusion` (Plan §3.3): for `d ≥ 3`, `a ≥ 2`, `(d,a) ≠ (3,2)`,
   `m ≥ d + 1` there is no algorithm with (SN1), (SN2), `QuadPolar` and `e ≤ d − 1`. The chain is

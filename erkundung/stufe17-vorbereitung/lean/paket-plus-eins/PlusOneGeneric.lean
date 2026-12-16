@@ -8,13 +8,22 @@ public import YangBounds.SquareGeneric
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E3: the generic point with `a` derivations
+# Stapleton plus one: the generic point with `a` derivations
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §3 (normal form over `K(z₁, …, z_a)`) and §5.1. Template:
-`erkundung/n2n/lean/paket-quadrat/SquareGeneric.lean` (generic `2 × 2` matrix `T`, one
-derivation `∂/∂T₀₁`) and `paket-n4/N4Quadric.lean` (`quadPolar_genAlgR`).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the generic point with `a` derivations, used by `PlusOneBarrier.lean`. Needed
+for the end theorems `stapleton_plus_one_all`, `plus_one_bundle`, `three_three_plus_one_ge_five`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneGeneric.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §3 (normal form over
+`K(z₁, …, z_a)`) and §5.1. Template: `erkundung/n2n/lean/paket-quadrat/SquareGeneric.lean` (generic
+`2 × 2` matrix `T`, one derivation `∂/∂T₀₁`) and `paket-n4/N4Quadric.lean` (`quadPolar_genAlgR`).
 
 ## Construction
 

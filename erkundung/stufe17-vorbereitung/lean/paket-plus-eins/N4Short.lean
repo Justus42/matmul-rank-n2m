@@ -10,8 +10,16 @@ public import YangBounds.N4Defect
 # `⟨4,2,m⟩`: the H-kernel (HK), the quadratic image bound (Qmin) and the quadratic shortening
 (Qshort)
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 5 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the H-kernel, (Qmin) and the quadratic shortening for `⟨4,2,m⟩`, used by
+`N4Branch.lean`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Short.lean` (stage 5 there). Declarations that no end theorem
+needs were removed in the clean-up round; sources, plans, tasks and stage names below refer to that
+origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §3.5 ((HK), (Qshort))
 and §3.6 ((Qmin)).

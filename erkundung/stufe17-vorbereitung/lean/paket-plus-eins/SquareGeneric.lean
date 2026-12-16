@@ -9,8 +9,16 @@ public import YangBounds.SatzC444Generisch
 /-!
 # Square formats `⟨n,2,n⟩`: the generic point for every `n`
 
-Exploration package `erkundung/n2n/lean/paket-quadrat/`, stage 3 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the generic point for `⟨n,2,n⟩`; its base change and normal form are reused by
+`RectGeneric.lean` and `PlusOneGeneric.lean`. Needed for the end theorems `yang_plus_one_all`,
+`plus_one_bundle`, `rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-quadrat/SquareGeneric.lean` (stage 3 there). Declarations that no
+end theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below
+refer to that origin.
 
 Sources: the proof proposal `erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md`, §1.1
 (generic normal form) and §2 (derivation of (S)); the building plan

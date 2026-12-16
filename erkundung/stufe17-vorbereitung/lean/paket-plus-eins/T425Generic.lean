@@ -6,11 +6,19 @@ public import YangBounds.T425Transfer
 @[expose] public section
 
 /-!
-# `⟨4,2,5⟩`, stage E3: the A1 structure on the open set and genericity as nonvanishing of a
+# `⟨4,2,5⟩`: the A1 structure on the open set and genericity as nonvanishing of a
 polynomial (R3)
 
-Exploration package `erkundung/n2n/lean/paket-425/`, stage E3 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the A1 structure on the open set and genericity as nonvanishing of a
+polynomial, used by `A425.lean`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/T425Generic.lean` (stage E3 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Sources: `erkundung/n2n/opus-bestandsaufnahme-lean-425.md` §3 (R3, Schritt 1 and Schritt 2);
 `erkundung/chatgpt-425-geschlossene-beweisfassung.md` §2 (L1), §7.1 A1.

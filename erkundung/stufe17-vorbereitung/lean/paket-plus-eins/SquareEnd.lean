@@ -8,8 +8,16 @@ public import YangBounds.Statements
 /-!
 # Square formats `⟨n,2,n⟩`: the end step
 
-Exploration package `erkundung/n2n/lean/paket-quadrat/`, stage 4 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the square bound `Square.square_bound_algorithm`, which `RectEnd.lean` uses
+for `m = n`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-quadrat/SquareEnd.lean` (stage 4 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Sources: the proof proposal `erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md` (end of
 the proof) and the building plan `erkundung/n2n/claude/lean-bauplan.md`, §3.5.
@@ -33,10 +41,8 @@ Hence every decomposition has length `r ≥ n² + 3n − 2`.
 
 * `square_bound_algorithm`: every decomposition of `⟨d+1,2,d+1⟩`, `d ≥ 4`, has length at
   least `(d+1)² + 3(d+1) − 2`.
-* `square_rank_ge`: `(d+1)² + 3(d+1) − 2 ≤ tensorRank K (d+1) 2 (d+1)` for `d ≥ 4`
-  (`YangBounds.tensorRank`, as in `yang_theorem_two`).
-* `square_rank_ge_of_five_le`: the same with `n ≥ 5`.
-* `square_yang_plus_one`: one more than `yang_theorem_two` at `m = n ≥ 5`.
+  `RectEnd.lean` uses it for `m = n`. The rank forms of the origin (`square_rank_ge` and its
+  variants) were removed in the clean-up round.
 
 No `sorry`, no own axiom, no `native_decide`.
 -/
