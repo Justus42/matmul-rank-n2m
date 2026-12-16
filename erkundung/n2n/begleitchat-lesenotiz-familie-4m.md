@@ -157,3 +157,31 @@ Alles stimmt.
 **Opus, m = 8** (`opus-gegenlesung-4m-m8.md`, #1318): **trägt**, in allen zehn Prüfpunkten ohne Lücke. Die Bausteine aus m = 9 (Wurzel-Starrheit, Q20-Transfer, Teilkern) hat Opus bei m = 8 selbst nachgerechnet. Das Urteil hängt also nicht an #1317. Die Abdeckung ist mit einem eigenen Skript geprüft: 49 Profile, keine Abweichung. Offen bleiben 9 Zustände: 2 mit Δ = 0 und 7 mit Δ = 1. Vier Unschärfen in der Darstellung, keine betrifft einen Schluss.
 
 **Stand:** Bei m = 8 und m = 9 ist alles außer den Resten gegengelesen, durch ein Claude-Modell und nur in Prosa. Die Reste sind m = 9: (6,10,15,1,s) und (6,11,16,1,s) für s = 1, 2, dazu (7,11,16,0,2) im Zweig Δ = 1. m = 8: (7,9,15,0,1), (7,10,16,0,1), (5,7,12,1,1), (5,5,10,0,3), (6,8,13,0,2), (6,9,14,0,2), (6,10,15,0,2), (6,10,15,1,0), (6,10,15,1,1).
+
+## Nachtrag 16.12.2026, 06:50: Restangriffe Runde 1
+
+**Opus, m = 9** (`opus-rest-4m-m9.md`, #1322, nicht gegengelesen): Vier der fünf Profile fallen ganz: (6,10,15,1,s) und (6,11,16,1,s), s = 1, 2. Bei (7,11,16,0,2) fällt q = 7, γ = 1. Offen ist nur noch (7,11,16,0,2) bei q = 5, 6.
+
+Neu sind vier Bausteine:
+- HH9: ρ⁺ ≥ 7, und bei ρ⁺ = 7 gibt es einen konstanten Zweikern am generischen Anker.
+- GL: der Gleichheitsfall ρ⁺ = ρ + e.
+- KZ: kein konstanter generischer Zweikern bei l = 10, 11; Beweis über Kommutationen und Syzygien.
+- AG9: keine echt bewegte Ausnahmegerade bei ρ = 6.
+
+Rechenkontrolle von Opus: Syzygien über GF(2) vollständig, über GF(3) mit Stichproben. Der gescheiterte Weg steht in `versuche/V-R4M9-schlupf-eins-rho7.md`.
+
+**Antigravity, m = 8** (`antigravity-rest-4m-m8.md`, #1321, nicht gegengelesen): (5,7,12,1,1) und (5,5,10,0,3) fallen. Sechs weitere Zustände sind eingeschränkt: Bei (6,8,13,0,2), (6,9,14,0,2) und (6,10,15,0,2) fällt γ = 1 ganz. Bei allen fünf Profilen mit ρ = 6 fällt q = 6. Bei (6,10,15,0,2) fällt zusätzlich q = 4. Offen bleiben 7 Zustände.
+
+Neu sind drei Bausteine:
+- (SPEC-t): Aus dem Teilkern-Träger folgt dim(R_z ∩ W ⊗ K) ≥ l − ρ für jede Ebene W. Im Gleichheitsfall l − ρ = 2t liegt W ⊗ K in R_z.
+- Ankertransport mit Q20-hull bei m = 8.
+- Q-Komm-2.
+
+**nachgerechnet:**
+- Nr. 3: t = 1, also 2 = 2t = g, damit b_* = 1, und das war schon in A8-2 ausgeschlossen.
+- Nr. 4: j = 8 − 3 − 5 = 0 und dim R⁺ = 8 + 5 + 2 = 15 < 20.
+- Für welche Profile ZB den Gleichheitsfall von (SPEC-t) erzwingt (Begleitchat): m = 9 bei (7,11,16,0,2) mit t = 2 und bei (6,10,15,1,s); m = 8 bei (7,9,15,0,1), (6,8,13,0,2) und (6,10,15,1,s). Beim m = 9-Rest gibt das S_Z ⊗ K ⊆ G_z, das nutzt der Folgeauftrag.
+
+**Stand:** Offen sind bei m = 9 ein Profil, bei m = 8 sieben Zustände. Die Gegenlesung bleibt gebündelt am Ende. Runde 2 ist so aufgeteilt:
+- Opus übernimmt den Rest von m = 9 und bei m = 8 die Profile mit ρ = 6 und Δ = 1. Das sind dieselben Profile wie bei m = 9, wo Opus sie schon geschlossen hat.
+- Antigravity übernimmt bei m = 8 die beiden Zustände mit konstantem R.
