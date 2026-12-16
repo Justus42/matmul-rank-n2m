@@ -222,3 +222,16 @@ Gegenlesung vergeben an Neon (`erkundung/auftrag-antigravity-gegenlesung-333-m5-
 Lean-Etappe 4 für m = 5, 6 ist vergeben (`erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`).
 
 **Astra A₁₀/A₁₁:** Nach Justus arbeitet Astra zuerst an B₁₀ und B₁₁. Das ist vertretbar, weil diese beiden Profile nur in Charakteristik 2 auftreten und m = 10 mit m = 11 verbinden. Der Kern bleibt A₁₀.
+
+## Nachtrag 16.12.2026, 22:30: Lean-Etappe 4 (#1419)
+
+**Claude Code, Opus 5.5.** Neue Dateien: `ThreeThreeEquality`, `ThreeThreeSmall` und `ThreeThreeRowsOne`. Alles baut ohne `sorry` mit Standardaxiomen, 2107 Sätze.
+
+- **Astra §2 ist vollständig formalisiert:** `finrank_chain_le_one`, `gen_half_g_le_two_five`.
+- **Die Profilrechnung für m ≥ 5** steht unter der Voraussetzung `RowBoundOne`.
+- **Astra §3** ist teilweise formalisiert:
+  - §3.3 und die Schlussrechnung von §3.2 sind bewiesen.
+  - Offen ist die Dichotomie `RowsDichotomy` (§3.1–3.2): ggT-Kürzung in K[z₁, z₂] und Gradbuchführung.
+- **Endsatz nur bedingt:** `three_three_rank_ge_five_of_dichotomy`.
+
+Opus schätzt mehr als eine weitere Sitzung. Fortsetzung: `erkundung/format-npm/auftrag-opus-lean-333-etappe4b.md`. Stufe 17 wird eingefroren, wenn 4b steht.
