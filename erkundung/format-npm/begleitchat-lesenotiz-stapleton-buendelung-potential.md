@@ -171,3 +171,17 @@ Die Lücke tritt nirgends auf. Damit ist **R(⟨3,3,m⟩) ≥ 6m + 2 für jeden 
   - ⟨3,3,m⟩: unverändert 3 000–5 000 Zeilen;
   - MAC-K: 300–600 Zeilen;
   - Zustand 82/κ2: Adapter 200–500 Zeilen. Zustand 71 bleibt Prosa.
+
+## Nachtrag 16.12.2026, 21:00: Lean ⟨3,3,m⟩, Etappen 1 und 2
+
+- **#1406, Etappe 1.** Die vorhandenen Paketdateien tragen d = a = 2 ohne Änderung. Neu ist nur h = a·m − s bei d = 2 (`finrank_range_Hq_two`). Gebaut sind:
+  - Kette, (MAC2), (L12) und (K);
+  - die Bilanz `balance`;
+  - (AS) in jedem Grad und jeder Charakteristik (`higherClosure_gen`); der Abstieg geht über einen maximalen Minor unter Frobenius;
+  - die Hälfte g ≤ 2 (`gen_half_g_le_two'`, für m ≥ 6) und `gen_e_one_g_mem`.
+
+  Abweichungen von Fable sind in §3.5 des Berichts beschrieben, darunter (Z2) nicht als eigener Satz und g = 0, 1 nur ab m ≥ 6.
+- **#1405, Etappe 2 Teil A:** Lemma A abstrakt (Klassenzerlegung, S₀ über K mit Wᵀ(S₀ ⊗ F) = L).
+- **#1407, Etappe 2 Teil B:** Lemma B abstrakt (Spezialisierung über Minoren, sl aus vier Punkten, Spurfaktorisierung, (B)). `hgen` bleibt als Hypothese.
+- **Bau:** Die drei PRs kollidieren in der Bauliste. Der Begleitchat hat sie in #1408 zusammengeführt (Konflikt nur in `paket-stapleton-module.txt`, alle Blöcke behalten). Der Bau dort zeigt, ob alles zusammen grün ist.
+- **Rest (Etappe 3):** Anbinden von A und B, die Hälfte g ∈ {3,4} und der Endsatz `three_three_plus_one` (`auftrag-opus-lean-333-etappe3.md`).

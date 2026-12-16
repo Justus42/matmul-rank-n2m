@@ -8359,3 +8359,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **`erkundung/stand.yml`, Abschnitt `palomar`:** B-043 als registriert eingetragen. Ebenso B-037 (PALOMAR-2026-12-03-000060), das dort fälschlich als nicht eingereicht stand; Quelle ist `ergebnisse/schranke-familie-3.md`, gefunden durch Sol.
 - **Verbrauch:** eine Bridge-Anfrage (Sol, 0,21 US-$), freigegeben von Justus.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshunderteinundzwanzigster Teil: Lean ⟨3,3,m⟩, Etappen 1 und 2
+
+- **Eingang:**
+  - #1406: Etappe 1;
+  - #1405: Etappe 2, Teil A;
+  - #1407: Etappe 2, Teil B.
+
+  Alle drei von Opus, ohne `sorry`.
+- **Zusammenführung:** Die drei Zweige kollidieren nur in `erkundung/format-npm/lean/paket-stapleton-module.txt`. Der Begleitchat hat sie in einem Sammelzweig gemergt und alle Blöcke behalten (#1408); dessen Actions-Lauf prüft den gemeinsamen Bau. Mit #1408 gelten auch die drei PRs als gemergt.
+- **Nachgeführt:** Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, `erkundung/stand.yml`, Übergabe.
+- **Neuer Auftrag:** `erkundung/format-npm/auftrag-opus-lean-333-etappe3.md`.
+- **Justus:** Das README wird nach dem nächsten Palomar-Eintrag von Grund auf neu geschrieben.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README. Die Lean-Dateien der drei PRs sind unverändert übernommen.
