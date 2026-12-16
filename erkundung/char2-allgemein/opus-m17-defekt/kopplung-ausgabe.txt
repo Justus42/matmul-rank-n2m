@@ -1,0 +1,23 @@
+(Qall): every j-dim right quotient G has d_G <= r-3j-b(m-j)
+  j=1  m-j=16  b=79  d_G <= 1
+  j=2  m-j=15  b=74  d_G <= 3
+  j=3  m-j=14  b=69  d_G <= 5
+  j=4  m-j=13  b=64  d_G <= 7
+  j=5  m-j=12  b=59  d_G <= 9
+  j=6  m-j=11  b=54  d_G <= 11
+  j=7  m-j=10  b=49  d_G <= 13
+  j=8  m-j=9  b=45  d_G <= 14
+  j=9  m-j=8  b=40  d_G <= 16
+
+(K): beta_H = delta+g-eta >= b(k)-3k-L ; dim G' = m-k
+  (5,0,1,0,0,7,2) k=12 L=17: beta_H >= 6, delta >= 6+eta, dim G'=5, dim G''=0, max 3dimG'+dimG''=15
+  (5,0,1,0,0,7,2) k=13 L=20: beta_H >= 5, delta >= 5+eta, dim G'=4, dim G''=0, max 3dimG'+dimG''=12
+  (5,0,1,0,0,7,2) k=14 L=23: beta_H >= 4, delta >= 4+eta, dim G'=3, dim G''=0, max 3dimG'+dimG''=9
+  (5,0,1,0,0,7,2) k=15 L=26: beta_H >= 3, delta >= 3+eta, dim G'=2, dim G''=0, max 3dimG'+dimG''=6
+  (4,0,1,0,1,7,3) k=12 L=17: beta_H >= 6, delta >= 6+eta, dim G'=5, dim G''=0, max 3dimG'+dimG''=15
+  (4,0,1,0,1,7,3) k=12 L=18: beta_H >= 5, delta >= 5+eta, dim G'=5, dim G''=0, max 3dimG'+dimG''=15
+  (4,0,1,0,1,7,3) k=13 L=20: beta_H >= 5, delta >= 5+eta, dim G'=4, dim G''=0, max 3dimG'+dimG''=12
+  (4,0,1,0,1,7,3) k=13 L=21: beta_H >= 4, delta >= 4+eta, dim G'=4, dim G''=0, max 3dimG'+dimG''=12
+  (4,1,1,0,0,8,4) k=11 L=13: beta_H >= 8, delta >= 7+eta, dim G'=6, dim G''=1, max 3dimG'+dimG''=19
+  (4,1,1,0,0,8,4) k=12 L=16: beta_H >= 7, delta >= 6+eta, dim G'=5, dim G''=1, max 3dimG'+dimG''=16
+  (4,1,1,0,0,8,4) k=13 L=19: beta_H >= 6, delta >= 5+eta, dim G'=4, dim G''=1, max 3dimG'+dimG''=13
