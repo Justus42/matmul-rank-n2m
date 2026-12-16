@@ -87,3 +87,7 @@ n2n/lean/paket-rechteck/RectEnd.lean
 n2n/lean/paket-rechteck/RectSolution.lean
 n2n/lean/paket-buendel/BundleSolution.lean
 format-npm/lean/paket-stapleton/PlusOneBundle.lean
+
+# Etappe 2B (⟨3,3,m⟩ ≥ 6m + 2): Lemma B abstrakt (Spezialisierung über Minoren, sl aus vier Punkten
+# einer Karte, Spurfaktorisierung und direkte Summe der Y_t, Ungleichung (B)); braucht nur Basic.lean
+format-npm/lean/paket-stapleton/ThreeThreeLemmaB.lean
