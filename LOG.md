@@ -8457,3 +8457,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Vorschlag von Dot**, nach der Lektüre von Alpöges veröffentlichten Lean-Beweisen: je Hauptsatz eine Zeile mit Aussage, Bereich, Lean-Link und entscheidendem Lemma. Er wird in den Protokollvorschlag 0.21 übernommen, als neue Datei `lean/palomarPlusOne/OVERVIEW.md` nach dem Schlusslauf. Der Eintragstext enthält dazu einen Hinweis.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiunddreißigster Teil: Aufräumrunde, Nebenanalysen zu m = 10 bis 12
+
+- **Eingang:** #1427 (Claude Code, Opus 5.5): Paket `paket-plus-eins` mit gemeinsamer Aussagen-Datei, fünf Sätze, ohne `sorry`, nur Standardaxiome, Actions grün.
+- **Abgelegt:** `erkundung/char2-allgemein/chatgpt-m10-12-quotientenangriff.md` (GPT 6.2 Sol über ChatGPT) und `erkundung/char2-allgemein/gemini-m10-12-nebenanalyse.md` (Gemini-App), beide von Justus hochgeladen. Kein Abschluss, nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz `erkundung/char2-allgemein/begleitchat-lesenotiz-a10-nachbau-landkarte.md`, Protokollvorschlag (Nachtrag D), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

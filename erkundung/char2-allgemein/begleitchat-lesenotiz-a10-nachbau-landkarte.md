@@ -46,3 +46,26 @@ Ein Zwischenschluss über Parameterbüschel ist widerlegt (`versuche/V-A10-A11-p
 **Astras Schätzung:** drei bis fünf weitere Runden für m = 10 und mindestens drei weitere für m = 11, ohne Gegenlesung und Lean.
 
 **Einschätzung Begleitchat:** Das ist mehr als „ein paar Runden“. Runde 2 auf A₁₀ ist vergeben (`auftrag-codex-astra-a10-runde2.md`). Gegengelesen wird gebündelt, wenn m = 10 steht oder aufgegeben ist.
+
+## Nachtrag 17.12.2026, 0:00: Nebenanalysen von Sol und Gemini zu m = 10, 11, 12
+
+**Quellen, beide nur Prosa und nicht gegengelesen:**
+- `chatgpt-m10-12-quotientenangriff.md` (GPT 6.2 Sol über ChatGPT, Lesestand `97b002c`);
+- `gemini-m10-12-nebenanalyse.md` (Gemini-App, zwei Antworten).
+
+**Nachgerechnet durch den Begleitchat:**
+- **Sol, Lemma 1 und (Q9):** Bei r = 5m − 1 sind die Zeilen unabhängig, denn die Untergrenze 5m − 1 ist geprüft (B-043). Deshalb gilt dim B = r − 3m = 2m − 1. Aus d_G ≥ 2j folgt R(9) ≤ 5m − 1 − 5j = 44. Die Tabelle zu (K) stimmt arithmetisch, zum Beispiel bei B₁₁: 40 ≤ 24 + 12 + δ, also δ ≥ 4.
+- **Gemini, Teil 1:** Die Tabelle ⌈(24m + 8)/5⌉ stimmt. Die Werte sind 40, 45, 50, 55 und 60 für m = 8 bis 12, sowie 64, 69, 74 und 79 für m = 13 bis 16. Bei m = 7 schlägt die Schranke fehl, denn 36 > 35. Gemini zeigt außerdem: Eine reine Steigungsschranke kann R(11) = 55 und R(12) = 60 nicht liefern, weil L_K ≤ 54/11 gilt (B-043).
+
+**Einschätzung:**
+- **Kein Abschluss.** Sol hält sich an die Abbruchregel und behauptet keinen Widerspruch.
+- **Nutzen 1, Sol:** Bei A₁₀ mit L = 18 kann kein einspaltiger Quotient unter 45 führen. Damit ist ein ganzer Weg verbaut, und Astras Runde 2 sollte ihn nicht versuchen.
+- **Nutzen 2, Sol:** Erzwungene Kopplungsbudgets für B₁₁, C₁₁ und die m = 12-Typen, teils nur aus geprüften Werten (R(8) = 40). Ein oberes Mischrang-Lemma würde mehrere Profile zugleich treffen. Das wäre genau Dots Kriterium für weiteres Budget.
+- **Nutzen 3, Gemini und Sol:** das „Röntgenbild“ der echten Pappus-Verfahren, 64 bei m = 13 und 79 bei m = 16, nämlich:
+  - In welchem Profil leben sie?
+  - Wie groß ist d_G über alle Linien G? Gilt d_G ≥ 2 für eine Linie, ergibt sich sofort ein Verfahren mit 59 Produkten bei m = 12, weil 64 − 3 − 2 = 59.
+  
+  Das ist eine Rechnung, kein Beweis, und billig. Ihr Ergebnis entscheidet mit, ob es sich lohnt, R(12) = 60 zu jagen.
+- **Gemini, Teil 2:** Die Kollisionen dort sind Prosa auf vielen ungeprüften Eingängen, darunter Astra #1418. Erst nach einer Gegenlesung von Astras Runde 1 als Hinweis verwenden.
+
+**Folge:** Für den zweiten Eintrag wird ein Rechenauftrag „Röntgenbild Pappus-64“ (Claude Code) vorgeschlagen, nach dem Start von Stufe 17. Astra Runde 2 bleibt abgelegt; der Auftrag wird beim Start um den Hinweis auf Sol §4.1 ergänzt.
