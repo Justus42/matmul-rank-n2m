@@ -8443,3 +8443,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz, `erkundung/stand.yml`, Stufe-17-Entwurf, Übergabe.
 - **Verbrauch:** ein lokaler Prüflauf; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertdreißigster Teil: Texte für Stufe 17
+
+- **Neu:** `erkundung/stufe17-vorbereitung/protokoll-0-21-vorschlag.md`, ein wörtlicher Vorschlag für Stufe 17 in `PROTOKOLL.md` (Version 0.21) und für die Anpassungen in `CLAUDE.md`. Übertragen wird er nur auf Anweisung von Justus.
+- **Neu:** `erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md`, die erste Fassung des Eintragstexts auf Englisch. Offene Stellen sind markiert.
+- **Literatur:** Kurze Websuche zu ⟨3,3,3⟩: Ivanov, 21 über jedem Körper (Lean, AIV5/mmrank21); Tomar, 23 über GF(2) (arXiv:2610.11823). Ohne Status, zur Bestätigung durch die Literaturwache.
+- **Verbrauch:** drei Websuchen; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

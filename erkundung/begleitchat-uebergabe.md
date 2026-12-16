@@ -121,3 +121,4 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 
 ## Nachträge
 - **16.12., 23:00:** Lean ⟨3,3,m⟩ ab m = 5 fertig (#1423). Der Umfang von Stufe 17 ist eingefroren. Die Aufräumrunde ist vergeben (`erkundung/stufe17-vorbereitung/auftrag-opus-aufraeumrunde.md`). Prüfung aller `.lean`-Dateien: 461, alle mit `module`-Kopf, keine über 10 000 Zeilen. LOG-Teil 629 (vergeben), nächster der 630.
+- **16.12., 23:45:** Vorschlag für Protokoll 0.21 (`erkundung/stufe17-vorbereitung/protokoll-0-21-vorschlag.md`) und Eintragstext, Fassung 1 (`erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md`). Die aktuelle Protokollversion ist 0.20, deshalb heißt die neue 0.21, nicht 0.19. Übertragung in `PROTOKOLL.md`/`CLAUDE.md` nur auf Anweisung von Justus, nach der Aufräumrunde (Satznamen). LOG-Teil 630 (vergeben), nächster der 631.
