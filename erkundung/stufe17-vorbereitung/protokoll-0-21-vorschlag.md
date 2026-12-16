@@ -138,3 +138,11 @@ Die Zeile „Stand: … · Version 0.20 · …“ wird zu „Stand: <Datum> · V
 - Endgültige Satznamen und Pfade aus der Aufräumrunde.
 - Freigabe durch Justus, Wortlaut für Wortlaut.
 - Herkunft und Lizenz der Zerlegung `scheme-2x4x5-r32.json` sind schon geklärt: AlphaEvolve (Novikov u. a., arXiv:2506.13131), `github.com/google-deepmind/alphaevolve_results` bei Commit `4226acb`, Apache-2.0 und CC-BY-4.0. Nachgewiesen sind sie in `lit/LIZENZEN.md` und in `erkundung/n2n/lean/paket-425-obergrenze/bericht.md` §3. Der Eintragstext übernimmt den Urheberhinweis.
+
+## D. Nachtrag 17.12., 0:00: Ergebnis der Aufräumrunde (#1427)
+
+- **Satznamen:** Die fünf Namen in A.3 sind bestätigt. Die Aussagen-Datei `PlusOneFamilyStatements.lean` hat 137 Zeilen und enthält genau diese Sätze.
+- **Pfade:** Lösungsdatei `PlusOneFamilySolution.lean`, Comparator-Konfiguration `comparatorPlusOneFamily.json`, Bauliste `erkundung/stufe17-vorbereitung/lean/paket-plus-eins-module.txt`.
+- **Umfang:** 64 Dateien, 21 817 Zeilen; der Importabschluss vorher hatte 23 544 Zeilen. Die größte Datei hat 860 Zeilen. Alles baut in Actions ohne `sorry`, 1968 Sätze, nur Standardaxiome.
+- **Neue Dateinamen in `lean/`:** In A.3 bleiben `ChallengePlusOne.lean`, `SolutionPlusOne.lean` und `comparatorPlusOne.json`. Die Portierung übernimmt den Inhalt der Dateien aus dem Paket.
+- **Offen, kosmetisch:** Modulköpfe und Docstrings der übernommenen Dateien nennen teils noch ihr altes Paket. Die Portierung ist zeichengleich, deshalb müsste eine Korrektur vorher in der Erkundung geschehen. Das ist nicht nötig, solange der Eintragstext auf die Übersicht `OVERVIEW.md` verweist. Justus entscheidet.
