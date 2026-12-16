@@ -1,0 +1,40 @@
+6 (5, 5, 10, 0, 1) D1g0 out q3t0=Z q4t0=Z q5t0=Z
+6 (5, 5, 10, 0, 1) D1g1 out q3t0=Z q4t0=Z q5t0=Z
+6 (5, 6, 11, 0, 1) D1g0 open q3t1=? q4t1=? q5t1=?
+6 (5, 6, 11, 0, 1) D1g1 out q3t1=Z q4t1=Z q5t1=Z
+6 (5, 7, 11, 0, 1) D0g0 out q0t1=F
+6 (5, 7, 11, 0, 1) D1g0 out q4t1=F q5t1=F
+6 (5, 7, 11, 0, 1) D1g1 out q4t1=F q5t1=F
+6 (5, 7, 12, 0, 1) D0g0 out q0t1=F q0t2=Z
+6 (5, 7, 12, 0, 1) D1g0 open q3t2=? q4t1=F q4t2=? q5t1=F q5t2=?
+6 (5, 7, 12, 0, 1) D1g1 open q3t2=? q4t1=F q4t2=? q5t1=F q5t2=V?
+6 (5, 7, 12, 1, 0) D0g0 out q0t1=T
+6 (5, 7, 13, 0, 1) D0g0 out q0t1=F q0t2=Z q0t3=Z
+6 (5, 7, 13, 1, 0) D0g0 out q0t1=T q0t2=T
+6 (5, 8, 12, 0, 1) D0g0 out q0t2=F
+6 (5, 8, 12, 0, 1) D1g0 open q3t2=? q4t2=? q5t2=?
+6 (5, 8, 12, 0, 1) D1g1 open q3t2=? q4t2=? q5t2=V?
+6 (5, 8, 13, 0, 1) D0g0 open q0t2=F q0t3=?
+6 (5, 8, 13, 0, 1) D1g0 open q3t2=? q3t3=? q4t2=? q4t3=? q5t2=? q5t3=?
+6 (5, 8, 13, 0, 1) D1g1 open q3t2=? q3t3=? q4t2=? q4t3=? q5t2=V? q5t3=?
+6 (5, 8, 13, 1, 0) D0g0 out q0t2=T
+6 (5, 8, 14, 0, 1) D0g0 open q0t2=F q0t3=? q0t4=?
+6 (5, 8, 14, 1, 0) D0g0 out q0t2=T q0t3=T
+6 (6, 7, 13, 0, 0) D0g0 out q0t1=Z
+6 (6, 8, 13, 0, 0) D0g0 out q0t1=F
+6 (6, 8, 13, 0, 0) D1g0 open q4t1=? q5t1=? q6t1=?
+6 (6, 8, 13, 0, 0) D1g1 out q4t1=F q5t1=F q6t1=F
+6 (6, 8, 14, 0, 0) D0g0 open q0t1=F q0t2=?
+7 (6, 8, 13, 0, 1) D0g0 out q0t1=F
+7 (6, 8, 13, 0, 1) D1g0 out q4t1=F q5t1=F q6t1=F
+7 (6, 8, 13, 0, 1) D1g1 out q4t1=F q5t1=F q6t1=F
+7 (6, 8, 14, 0, 1) D0g0 out q0t1=F q0t2=Z
+7 (6, 8, 14, 1, 0) D0g0 out q0t1=F
+7 (6, 9, 14, 0, 1) D0g0 out q0t2=F
+7 (6, 9, 14, 0, 1) D1g0 open q4t2=? q5t2=? q6t2=?
+7 (6, 9, 14, 0, 1) D1g1 open q4t2=? q5t2=? q6t2=V?
+7 (6, 9, 15, 0, 1) D0g0 open q0t2=F q0t3=?
+7 (6, 9, 15, 1, 0) D0g0 out q0t2=F
+7 (7, 9, 15, 0, 0) D0g0 out q0t1=F
+6 out 16 open 11
+7 out 8 open 3
