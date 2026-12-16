@@ -17,7 +17,13 @@ Justus möchte alle vier Teile im Eintrag haben. Wie realistisch das ist, wird i
 | 3 | Mittlere Dimension 3: R(⟨3,3,m⟩) ≥ 6m + 2 über jedem Körper, für m ≥ m₀ | Ausbau | Prosa gegengelesen, danach Lean | offen, Fable-Auftrag `erkundung/auftrag-fable-333-plus-eins.md` |
 | 4 | Fortsetzung: Stapleton + 2 in Bereichen (mit ⟨4,4,5⟩ ≥ 44), ⟨4,2,m⟩ ≥ 6m + 3 ab m = 8, ⟨5,2,5⟩ ≥ 39 | Ausbau, auch einzeln | je Satz: Prosa mehrfach gelesen, Lean-Weg geschätzt und gebaut | Lesungen laufen; Machbarkeit `erkundung/auftrag-opus-machbarkeit-plus-eins-paket.md` |
 
-**Wichtig zu Teil 3:** 6m + 2 bei m = 3 hieße R(⟨3,3,3⟩) ≥ 20 über jedem Körper. Die beste bekannte Schranke ist 19 (Bläser 2003), über 𝔽₂ und ℤ ist der Rang 23 (Tomar–Rousseau–Rudich 2026). Das ist ein berühmtes offenes Problem. Realistisch ist daher nur „ab m ≥ m₀“, wie bei B-040 (Yang + 1 für ⟨3,2,m⟩ erst ab m = 12).
+**Zu Teil 3 (berichtigt am 16.12., 21:15, Hinweis von Dot):** Der Satz gilt ab m = 7. Für kleine m ist 6m + 2 schon aus bekannten Schranken richtig, außer bei m = 5 und m = 6:
+- m = 1: 9;
+- m = 2: R(⟨2,3,3⟩) = 15 ≥ 14;
+- m = 3: Ivanov, R(⟨3,3,3⟩) ≥ 21 über jedem Körper, öffentlicher Lean-Satz;
+- m = 4: Peng–Wu, R(⟨3,3,4⟩) ≥ 26.
+
+Bei m = 5 und m = 6 (Ziel 32 und 38) ist der Weg offen (`fable-333-plus-eins.md` §7.1). Die frühere Angabe „beste Schranke 19 (Bläser 2003)“ war überholt; im Eintrag fehlt diese Passage.
 
 **Wichtig zu Teil 4:** ⟨5,2,5⟩ ≥ 39 schließt Zustand 71 über die Klassifikation der Flächen minimalen Grades in ℙ⁴. Dafür hat Mathlib nichts. Ohne elementaren Weg bleibt dieser Teil Prosa, kann also nicht in den Eintrag.
 
@@ -30,6 +36,11 @@ Justus möchte alle vier Teile im Eintrag haben. Wie realistisch das ist, wird i
 - **Folge:** Die Teile 3 und 4 erreichen ihr Tor nicht in 1–3 Wochen. Justus entscheidet:
   - (a) Kern jetzt, Ausbau als zweiter Eintrag;
   - (b) warten.
+
+**Stand 16.12., 21:15 (Dot, Justus):**
+- **Umfang des nächsten Eintrags:** Yang + 1, Stapleton + 1, ⟨3,3,m⟩ ≥ 6m + 2 ab m = 7 und die Schärfe mit 26 und 32. Bei 32 gilt die Gleichheit nur in Charakteristik ≠ 2; die Untergrenze 32 gilt über jedem Körper. Nach Etappe 3 von ⟨3,3,m⟩ wird der Umfang eingefroren. Nicht dabei sind Stapleton + 2, 6m + 3, ⟨5,2,5⟩ und A₉.
+- **Begriffe im Eintrag:** „Plus eins überall“ ist nur der interne Arbeitstitel. Der Eintrag nennt die genauen Bereiche.
+- **Vor den Schlussläufen**, nach der Aufräumrunde, wird der gesamte Einreichungscommit geprüft, einschließlich `erkundung/`: jede `.lean`-Datei mit `module`-Kopf und höchstens 10 000 Zeilen. Erst danach werden die Schlussläufe auf genau diesem Commit festgehalten. Das vermeidet das Größenproblem und den Commit-Hinweis aus dem Pappus-Review.
 
 **Stand 16.12., 20:15:**
 - Der Pappus-Eintrag ist registriert (PALOMAR-2026-12-16-000056 v1). Die Warteschlange des Repos ist damit frei.
