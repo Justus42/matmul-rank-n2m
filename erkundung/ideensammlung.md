@@ -48,3 +48,14 @@ Diese Datei sammelt Ansätze, die in einem Lauf entstanden, aber dort nicht weit
 
 - **offen** — Der Tangentensatz A11-3 (Differential der globalen Quintik Δ = κ × X^[2] verschwindet an mindestens vierfachen Punkten) als Hebel für A₁₀ mit L = 17, falls dort ebenfalls eine reine Kubik κ aus einer linearen Ergänzungssyzygie entsteht.
 - **offen** — Für den Rang-zwei-Typ von A₁₁ (u = 8): eine globale Kopplung beider Quotienten auf der Determinantenkurve det ℓ; Testfall det ℓ irreduzibel (A11-7).
+
+## 6. Green 69 und Pappus (Dot, 16.12.2026)
+
+**übernommen (Quelle):** Palomar PALOMAR-2026-12-16-000042, A. Gruder, „An AI-assisted Lean formalization of Ben Green's Problem 69“. Aussage: Liegen in einer endlichen Punktmenge der reellen Ebene viele Punktpaare mit einem dritten Punkt auf einer Geraden und trägt keine Gerade zu viele Punkte, so liegt ein fester Anteil der Punkte auf einer kubischen Kurve. Dot schlägt vor zu testen, ob sparsame Verfahren genug solche Dreiergeraden erzwingen; das wäre ein Übergang von lokal zu global wie bei Pappus.
+
+**Einschätzung des Begleitchats (offen, kein Auftrag):** Drei Hürden.
+1. Der Satz gilt nur über ℝ. Über endlichen Körpern ist er falsch, unsere Sätze sollen aber über jedem Körper gelten.
+2. Er ist ein Struktursatz über Extremfälle, er verbessert keine Schranke.
+3. Der Zwischenschritt „sparsam ⟹ viele Dreiergeraden“ ist selbst offen.
+
+Wiederaufnahme nur auf Entscheidung von Justus. Zur selben Durchsicht gehörte arXiv:2608.30238 (Morse, Boolesche Komplexität der Polynommultiplikation über 𝔽₂). Er betrifft keinen Tensorrang.

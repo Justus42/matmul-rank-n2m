@@ -23,6 +23,14 @@ Justus möchte alle vier Teile im Eintrag haben. Wie realistisch das ist, wird i
 
 **Rohfassung zu Teil 2 (Eintragstext, Entwurf):** Für p = 2 ist das Zusatzglied n − 2 im Allgemeinen nicht zu verbessern: Es wird bei ⟨4,2,4⟩ (26, jeder Körper) und bei ⟨4,2,5⟩ (32, Körper mit 2 ≠ 0) erreicht. Ab p = 3 gilt eins mehr, n − 1. Ein Format mit p ≥ 3, bei dem n − 1 erreicht wird, ist nicht bekannt. Die Schranken verbessern Yang (arXiv:2609.14393, Satz 2) und Stapletons Anspruch (Zenodo 24732045) um eins. In einzelnen Bereichen sind ältere Schranken stärker, nämlich Bläser 1999 mit Substitution sowie Landsberg 2014 über ℂ. Diese Bereiche nennt der Eintrag ausdrücklich. Der Lean-Beweis prüft dabei auch Stapletons Schranke (n+p)m + n − 2 maschinell, unabhängig von dessen Material.
 
+**Stand 16.12., 18:50 (Machbarkeit #1389, E6 #1390, Fable #1392):**
+- **Kern:** Er ist fertig gebaut: `stapleton_plus_one_all` ohne `sorry`, Lösungsdatei, Comparator und `plus_one_bundle`. Die Voraussetzung für den Start ist erfüllt.
+- **Teil 3:** Fable hat einen Beweisentwurf für ⟨3,3,m⟩ ≥ 6m + 2 ab m₀ = 7 geliefert. Gegenlesung läuft; Lean nach Fable 3 000–5 000 Zeilen.
+- **Teil 4:** ⟨4,4,5⟩ ≥ 44 braucht in Lean den Segre-Dimensionssatz (2 600–5 100 Zeilen). 6m + 3 und ⟨5,2,5⟩ ≥ 39 bleiben vorerst Prosa.
+- **Folge:** Die Teile 3 und 4 erreichen ihr Tor nicht in 1–3 Wochen. Justus entscheidet:
+  - (a) Kern jetzt, Ausbau als zweiter Eintrag;
+  - (b) warten.
+
 ## Neuer Abschnitt für Abschnitt 3: Stufe 17
 
 ### Stufe 17: Yang + 1 und Stapleton + 1 für ⟨n,p,m⟩ im Hauptbaum

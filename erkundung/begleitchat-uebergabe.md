@@ -189,4 +189,10 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
   - #1386: Obergrenzen ⟨4,2,m⟩ über jedem Körper (L13 erledigt; 58 und 64 statt 59 und 65).
   - ChatGPT bestätigt L1–L3 an der Quelle, ⟨5,2,5⟩ ≥ 39 also gegengelesen mit Literatur.
 
-  Vergeben: Lean E6 (Endsatz). Nächster LOG-Teil: der 615.
+  Vergeben: Lean E6 (Endsatz). Nächster LOG-Teil: der 615 (vergeben).
+- **16.12., 18:50:** Eingang:
+  - #1389 Machbarkeit: In 1–3 Wochen ist nur der Kern sicher. ⟨4,4,5⟩ ≥ 44 braucht den Segre-Satz; 6m + 3 und ⟨5,2,5⟩ bleiben Prosa.
+  - #1390: Stapleton + 1 komplett in Lean, mit `plus_one_bundle`.
+  - #1392: Fable, ⟨3,3,m⟩ ≥ 6m + 2 für m ≥ 7.
+
+  Green 69 steht in der Ideensammlung. Vergeben: Gegenlesung ⟨3,3,m⟩ an Neon. Offen für Justus: Stufe 17 jetzt mit dem Kern oder warten. Nächster LOG-Teil: der 616.

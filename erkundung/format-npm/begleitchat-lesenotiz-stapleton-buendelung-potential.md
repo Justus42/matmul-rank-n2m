@@ -99,3 +99,27 @@ E5 ist vergeben (`auftrag-opus-lean-stapleton-plus-eins-e5.md`).
 Damit ist Stapleton + 2 in den Bereichen von (KD) und (K-DG), einschließlich ⟨4,4,5⟩ ≥ 44, von zwei Modellen gelesen worden: Opus und Sol. Autor ist Neon. Die Reparaturen stammen von Sol, ein zweiter Leser hat sie nicht gesehen; Lean würde sie prüfen.
 
 **Lean E5** (#1384): ⟨4,3,m⟩ und der Ausschluss (d,a) = (3,2) bauen ohne `sorry`, 877 Sätze, nur Standardaxiome. Der Ausschluss gilt nun für alle Formate am generischen Punkt. E6 (Endsatz) ist auf 200–400 Zeilen in einem Lauf geschätzt und vergeben (`auftrag-opus-lean-stapleton-plus-eins-e6.md`).
+
+## Nachtrag 16.12.2026, 18:50: Stapleton + 1 komplett in Lean; Machbarkeit; ⟨3,3,m⟩
+
+**Lean E6** (#1390): `MatMulRank.stapleton_plus_one_all` ist ohne `sorry` bewiesen. Der Satz hängt nur von `propext`, `Classical.choice` und `Quot.sound` ab. Insgesamt sind es 1 646 Sätze in 53 Modulen.
+- **Lösungsdatei** `PlusOneSolution.lean`, mit der Brücke `tensorRank_eq_yangBounds`. Die Kopfzeilen stimmen zeichengleich mit `PlusOneStatements.lean` überein.
+- **Comparator-Konfiguration** `comparatorStapleton.json`.
+- **Folgerungen**, ebenfalls gebaut: `tensorRank_transpose`, `stapleton_plus_one_symmetric`, `stapleton_plus_one_prose` und **`plus_one_bundle`**. Letzteres verbindet Yang + 1 und Stapleton + 1 in einem Satz und importiert `BundleSolution` unverändert.
+- **Für den Hauptbaum** sind die Modulnamen umzustellen (bericht.md §E6.6).
+
+**Machbarkeit** (`erkundung/opus-machbarkeit-plus-eins-paket.md`, #1389). In 1–3 Wochen sicher erreichbar ist nur der **Kern**: Yang + 1, Stapleton + 1, die Schärfe mit 26 und 32 sowie das Bündel. Er braucht keine neuen Mathlib-Teile, und die Brücke liegt vor.
+- **⟨4,4,5⟩ ≥ 44:** Der kürzeste Weg kommt ohne Kneser aus, braucht aber den Segre-Dimensionssatz. Den hat Mathlib nicht. Geschätzt sind 2 600–5 100 Zeilen in 6–10 Läufen, möglich, aber nicht wahrscheinlich in drei Wochen.
+- **Kneser linear:** 800–1 500 Zeilen.
+- **⟨4,2,m⟩ ≥ 6m + 3:** über 9 000 Zeilen.
+- **⟨5,2,5⟩ ≥ 39:** Für die Zustände 71, 75 und 82 ist ein Lean-Weg nicht absehbar. Einen elementaren Ersatz hat Opus nicht gefunden.
+- **Vorschlag von Opus:** der Kern als ein Eintrag, ⟨4,4,5⟩ ≥ 44 samt Unterbau (Segre, Lemma 2.7, Q-out) als zweiter Eintrag.
+
+**⟨3,3,m⟩** (`erkundung/fable-333-plus-eins.md`, #1392, **nur Prosa**). Fable behauptet **R(⟨3,3,m⟩) ≥ 6m + 2 für jeden Körper und m ≥ 7**.
+- **Diagnose:** S1 bricht bei n = 3, weil der q-Koeffizient C = a(d−2)/2 − 1 negativ wird.
+- **Weg:** eine Bilanz g + Schlupf = 4e. Den Fall g ≤ 2 schließen die neue Wachstumsschranke (MAC2) und (AS) in jeder Charakteristik. Den Fall g ∈ {3,4} schließen Lemma A (starrer Dualraum) und Lemma B (Vierpunktschnitt). Die Bausteine A, B und (AS) stammen aus dem Gesamtbericht von ChatGPT, dort nicht gegengelesen; Fable hat sie neu nachgerechnet.
+- **Offen:** m = 5, 6. Bei m = 4 gilt 26 = 6m + 2 schon nach Peng–Wu. 6m + 3 folgt auf diesem Weg nicht.
+- **Lean nach Fable:** 3 000–5 000 neue Zeilen, ohne Geometrie über dem Abschluss. Eine billigere Zwischenstufe wäre die Hälfte g ≤ 2.
+- **Nebenbefund:** Die Literaturwache zu Satz F führt Ivanov (2026) mit R(⟨3,3,3⟩) ≥ 21 über jedem Körper, in Lean. Im Fable-Auftrag stand 19 (Bläser); 21 ist der neuere Stand.
+
+Gegenlesung vergeben an Neon, außerhalb von Claude (`erkundung/auftrag-antigravity-gegenlesung-333.md`).
