@@ -8247,3 +8247,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (n525, r-525 unten 39 mit Marke gegengelesen, r-426, r-427), Landkarte, Werkzeugregister, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertzwölfter Teil: Drittlesung Stapleton + 2, Lille-Körper, Entwurf Stufe 17
+
+- **Anlass:** Geminis Priorisierung (Konsolidierung), von Justus geteilt; seine Entscheidungen: Drittlesung durch GPT 6.2 Sol, Lille-Prüfung, Stufe-17-Entwurf.
+- **Neue Aufträge:** `erkundung/format-npm/auftrag-sol-drittlesung-stapleton-plus-zwei.md`, `erkundung/n2n/auftrag-opus-lille-koerper.md`.
+- **Entwurf:** `erkundung/stufe17-protokollentwurf.md`; gilt erst nach Freigabe durch Justus.
+- **Lesenotiz:** Nachtrag in `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`. Nazarov für ⟨4,4,5⟩ über 𝔽₂ nachgerechnet: höchstens 38.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
