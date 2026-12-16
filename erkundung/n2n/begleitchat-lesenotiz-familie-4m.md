@@ -381,3 +381,11 @@ Die Schranke e ≤ 1 benutzen die drei Berichte nicht. Die Vorsortierung benutzt
 **Offen sind nach dieser Lesung** 66 Zustände bei m = 6 und 31 bei m = 7. Davon stammen 11 bzw. 6 aus den Paketen. Der Rest sind die zurückgestellten Gruppen.
 
 Die Neon-Lesung (Vorsortierung Pass 2, SAT2, Astra) steht noch aus.
+
+## Nachtrag 16.12.2026, 13:15: Neon-Lesung m = 6 und m = 7
+
+**Antigravity, Neon hoch** (`antigravity-gegenlesung-4m-m6-m7.md`, #1359): Urteil **trägt mit Reparatur**. Gelesen wurden die Vorsortierung Pass 2, SAT2 und die Astra-Pakete A und B. Alle 125 behaupteten Zustandsausschlüsse halten, wenn man drei eng begrenzte lokale Reparaturen und einen fehlenden Querverweis ergänzt.
+- SAT2 trägt ohne Reparatur.
+- Die Schranke e ≤ 1 bei γ = 1 und dim S = 2 beeinflusst keinen gefallenen Zustand. In der Vorsortierung streicht sie aber bei je 10 offenen Zuständen zu Unrecht den Zweig q = ρ, dim S = 2. Diese Zweige gehören wieder in die Restlage.
+
+**Damit ist m = 6/7 auf dem jetzigen Stand über Kreuz gegengelesen:** Opus (#1358) und Neon (#1359). Offen bleiben 66 Zustände bei m = 6 und 31 bei m = 7, davon 11 bzw. 6 aus den Paketen. Die Angriffe ruhen.

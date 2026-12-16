@@ -8141,3 +8141,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotizen, Landkarte (Zeile 1.1), `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: drei Claude-Code-Läufe (Opus); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiter Teil: m = 6 und m = 7 über Kreuz gelesen; Stapleton und Yang
+
+- Eingetragen: `erkundung/n2n/antigravity-gegenlesung-4m-m6-m7.md` (#1359), Urteil: trägt mit Reparatur.
+- Neue Aufträge (Wunsch von Justus):
+  - `erkundung/format-npm/auftrag-opus-buendelung-stapleton-yang.md` (Opus): Lassen sich Stapleton + 1 und Yang + 1 bündeln, und lässt sich das in Lean umsetzen?
+  - `erkundung/format-npm/auftrag-antigravity-stapleton-potential.md` (Neon hoch): Welches Potential hat weitere Forschung an ⟨n,p,m⟩ mit p ≥ 3?
+- Lesenotiz, Landkarte, `erkundung/stand.yml` (mit `raenge` r-426, r-427) und Übergabe nachgeführt.
+- Verbrauch: ein Antigravity-Lauf (Neon hoch); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
