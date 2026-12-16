@@ -8374,3 +8374,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Justus:** Das README wird nach dem nächsten Palomar-Eintrag von Grund auf neu geschrieben.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README. Die Lean-Dateien der drei PRs sind unverändert übernommen.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiundzwanzigster Teil: ⟨3,3,m⟩ bei m = 5 und 6
+
+- **Aufträge seit dem letzten Teil:** `erkundung/auftrag-codex-astra-333-m5-m6.md` (#1411); Stufe-17-Entwurf nach Hinweisen von Dot (#1410).
+- **Eingang:** #1412 (Codex, GPT 6.3 Astra, medium): Beweisentwurf R(⟨3,3,5⟩) ≥ 32 und R(⟨3,3,6⟩) ≥ 38 über jedem Körper.
+- **Nachgeführt:** Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, `erkundung/stand.yml`, Übergabe.
+- **Neuer Auftrag:** `erkundung/auftrag-antigravity-gegenlesung-333-m5-m6.md`.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
