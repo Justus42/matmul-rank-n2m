@@ -1,0 +1,3 @@
+GF(2): 48 rows, 3 nonzero corrections
+GF(3): 1296 rows, 8 nonzero corrections
+GF(2): 35 planes, 6545 triples, 525 dependent sections
