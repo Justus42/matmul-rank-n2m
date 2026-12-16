@@ -154,3 +154,20 @@ Die Lücke tritt nirgends auf. Damit ist **R(⟨3,3,m⟩) ≥ 6m + 2 für jeden 
   - ⟨3,3,c⟩ lag bisher unter Stapletons Anspruch. Das ändert sich mit 6m + 2 ab c = 7, das in der Tabelle noch fehlt.
 - **Neuheitsabgrenzung:** Die Liste in §5 dort ist die Grundlage für den Eintragstext.
 - **Lizenz:** Die Leaps-Daten (MIT) stehen als 88 Zahlentripel im Skript. Nach 11.3 fehlt die Zeile in `lit/LIZENZEN.md`. Der Begleitchat ändert `lit/` nicht; das entscheidet Justus.
+
+## Nachtrag 16.12.2026, 19:40: fremde Lean-Bausteine
+
+**Opus** (`erkundung/opus-lean-fremdbestand.md`, #1399). „Gebaut“ heißt: in der Sitzung gebaut, `#print axioms` zeigt nur die Standardaxiome.
+- **Segre, bilinear: vorhanden.** PaperLib hat `MvPolynomial.exists_segre_eval_eq_zero_of_lt`, gebaut. Die trilineare Fassung für (7) fehlt, die determinantielle für (DG) ebenso.
+- **Linearer Kneser: nirgends.** Mirandola–Zémor ist nicht in Formal Papers. Den Gruppen-Kneser gibt es (`Finset.kneser_add`).
+- **Macaulay-Schranke: vorhanden** (`hilbertFun_add_one_le_macaulayUpper`, gebaut). Gotzmann fehlt.
+- **Rang ≤ 2: vorhanden.** Die Klassifikation der Matrizenräume vom Rang ≤ 2 nach Atkinson–Lloyd und Eisenbud–Harris ist gebaut, dazu Rang ≤ 1, Meshulam und Flanders.
+- **Für Zustand 71 fehlt das Meiste:** minimaler Grad, GLP und Riemann–Roch für singuläre Kurven. Vorhanden sind Riemann–Roch für glatte Kurven und die generische Flachheit (TauCeti).
+- **Unser Gebiet in Formal Papers:** keine der Arbeiten zu unteren Schranken (Yang, Bläser, Stapleton, Wu–Peng), also keine Vorwegnahme. Landsberg–Ottaviani 2015 ist formalisiert und liegt weit unter unseren Schranken.
+- **Lizenz:** Apache 2.0. Übernahme als Lake-Abhängigkeit (zieht TauCeti und cslib nach, Mathlib-Stand gleich) oder herausgelöst als Kopie (für Segre etwa 4 000–6 000 Zeilen). **Offen:** Nimmt Palomar eine Lösung an, die außer Mathlib weitere Pakete importiert?
+- **Neuschätzung:**
+  - ⟨4,4,5⟩ ≥ 44: 2 250–4 400 Zeilen in 5–9 Läufen (vorher 2 600–5 100);
+  - (KD) bei Δ = 0: 800–1 600 Zeilen;
+  - ⟨3,3,m⟩: unverändert 3 000–5 000 Zeilen;
+  - MAC-K: 300–600 Zeilen;
+  - Zustand 82/κ2: Adapter 200–500 Zeilen. Zustand 71 bleibt Prosa.
