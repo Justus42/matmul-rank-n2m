@@ -49,7 +49,18 @@ Angelegt vom Begleitchat am 15.12.2026 auf Wunsch von Justus. Das Register samme
 | Eigenwerttechnik: vertauschbare Sterne, Faser an gemeinsamen Eigenwerten, Wurzelzählung (WZ) | Antigravity, ⟨4,2,8⟩ konstant | ⟨4,2,m⟩, Δ = 0, s = 1, l − ρ = 2t | trägt bei konstantem R; auf der Hülle nicht übertragbar (`versuche/V-R4M-runde3-eigenwert.md`) | gegengelesen durch Opus (#1328, #1333), Antigravity Neon (#1340) | `erkundung/n2n/antigravity-rest-4m-m8-konstant.md` §2, `erkundung/n2n/opus-rest-4m-runde3.md` §2 |
 | Bewegte Zusatzzeile: jede Zeile ist mod R^c konstantes Vielfaches, dim ker E ≤ 2; Zähllemma g ≤ d bzw. 2d; generische Faser vom Grad ≤ 1 | Astra, ⟨4,2,8⟩, ⟨4,2,9⟩ | ⟨4,2,8⟩, ⟨4,2,9⟩ | trägt mit Reparatur (Zähllemma bei Kerndimension 1) | gegengelesen durch Opus (#1336), Antigravity Neon (#1337) | `erkundung/n2n/codex-astra-rest-4m.md` §§2, 4, 5 |
 | alle Werkzeuge dieses Blocks | ⟨4,2,8⟩, ⟨4,2,9⟩ | ⟨4,2,6⟩, ⟨4,2,7⟩ | Zahlentests: 58 bzw. 42 Zustände fallen; Tabelle wörtlich/angepasst/nicht je Werkzeug | nur Prosa, Programm | `erkundung/n2n/opus-vorsortierung-4m-m6-m7.md` §2 |
-| alle Werkzeuge dieses Blocks | ⟨4,2,m⟩ | ⟨n,2,m⟩ mit n ≠ 4, besonders ⟨5,2,5⟩ (Länge 38) und A₁₀ | nicht untersucht; Auftrag vergeben | offen | `erkundung/n2n/auftrag-opus-werkzeuge-n2m-allgemein.md` |
+| alle Werkzeuge dieses Blocks | ⟨4,2,m⟩ | ⟨n,2,m⟩ mit n ≠ 4, besonders ⟨5,2,5⟩ (Länge 38) und A₁₀ | untersucht, siehe Nachtrag 12 Uhr | erledigt | `erkundung/n2n/auftrag-opus-werkzeuge-n2m-allgemein.md` |
+
+**Nachtrag 16.12.2026, 12 Uhr (Begleitchat): m = 6, 7 und allgemeines n.**
+
+| Werkzeug | Herkunft | Übertragen auf | Befund | Marke | Quelle |
+|---|---|---|---|---|---|
+| Kegelschnittschluss bei zwei Kerndimensionen; Projektion entlang eines linearen Faserbilds ohne Rückkehrkern; e ≤ l − q − 2 am Ausnahmeblock (γ = 1, dim S = 2) | Astra, ⟨4,2,6⟩, ⟨4,2,7⟩ Paket A | ⟨4,2,6⟩, ⟨4,2,7⟩ | 16/27 bzw. 8/11 Zustände fallen; die allgemeine Schranke e ≤ 1 bei γ = 1, dim S = 2 aus der Vorsortierung ist unbegründet | nur Prosa | `erkundung/n2n/codex-astra-4m-m6-m7-paket-a.md` §§3–5 |
+| Verschärfte Wurzelzählung bei einer Kerndimension (Auswertung am Annullator des Dreiraums); Hyperebene mit bewegter Faser | Astra, Paket B | ⟨4,2,6⟩, ⟨4,2,7⟩ | je 24/29 Zustände fallen | nur Prosa | `erkundung/n2n/codex-astra-4m-m6-m7-paket-b.md` §§3, 5 |
+| Sättigungsmuster (Kette/K7, KL, SL, Bildebene) mit angepasstem Kettenende und n = 4, s = 0 | A8, A9 | ⟨4,2,6⟩, ⟨4,2,7⟩ (SAT2) | alle 34 Zustände fallen | nur Prosa | `erkundung/n2n/opus-4m-m6-m7-sat2.md` |
+| alle Werkzeuge des Nachtrags vom 16.12. | ⟨4,2,m⟩ | ⟨n,2,m⟩, n = 3 und n = 5 (Form für allgemeines n) | Tabelle W/A/– je Werkzeug; Klein-Quadrik nur n = 4; SPEC-t bei n = 3 leer | nur Prosa, Programm | `erkundung/n2n/opus-werkzeuge-n2m-allgemein.md` §1 |
+| SPEC-t mit Gleichheit und Faserschluss (ZF) | Opus, neu | ⟨5,2,5⟩, Länge 38 | Zahlentests streichen nichts (s = 0 überall); ZF schließt 80/Δ0, 81/Δ0; 10 Zustände Klasse (b), 12 bzw. 15 Klasse (c) | nur Prosa, nicht gegengelesen | `erkundung/n2n/opus-werkzeuge-n2m-allgemein.md` §3 |
+| alle Werkzeuge des Nachtrags vom 16.12. | ⟨4,2,m⟩ | A₁₀ (⟨3,2,10⟩, Länge 49) | Übersetzung in die Normalform trägt (l = 9, s = 3, h = 7, ρ = 7 übrig); kein Ausschluss, nur bekannte Zahlen | nur Prosa, Programm | `erkundung/n2n/opus-werkzeuge-n2m-allgemein.md` §4 |
 
 ## B. Andere kleinste Dimension (⟨n,3,m⟩ und darüber)
 

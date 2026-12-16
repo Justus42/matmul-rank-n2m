@@ -8096,3 +8096,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: zwei Codex-Läufe (Astra) und ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachtundneunzigster Teil: Werkzeuge für allgemeines n, Reste m = 6 und 7, Gerüst einer Beweisfassung
+
+- Eingetragen: `erkundung/n2n/opus-werkzeuge-n2m-allgemein.md` (#1348). Ergebnisse:
+  - ⟨5,2,5⟩: Zwei Zustände fallen durch ZF (nur Prosa).
+  - A₁₀: kein Ausschluss.
+- Werkzeugregister, Abschnitt A: zweiter Nachtrag mit den Werkzeugen aus den Astra-Paketen, SAT2, der Form für allgemeines n und ZF.
+- Neue Aufträge:
+  - `erkundung/n2n/auftrag-antigravity-rest-4m-m6-m7.md` an Antigravity (Neon hoch),
+  - `erkundung/n2n/auftrag-opus-beweisfassung-4m-geruest.md` an Opus.
+- Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
