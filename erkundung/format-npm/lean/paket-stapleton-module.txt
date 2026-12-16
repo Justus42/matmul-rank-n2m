@@ -87,3 +87,7 @@ n2n/lean/paket-rechteck/RectEnd.lean
 n2n/lean/paket-rechteck/RectSolution.lean
 n2n/lean/paket-buendel/BundleSolution.lean
 format-npm/lean/paket-stapleton/PlusOneBundle.lean
+
+# Etappe 2A (⟨3,3,m⟩ ≥ 6m + 2, Teil A): Lemma A (Fable §5.1) abstrakt, nur Mathlib:
+# Klassenzerlegung L = ⊕_γ (H ∩ F^{I_γ}) und S₀ über K mit Wᵀ(S₀ ⊗ F) = L, dim S₀ = dim L
+format-npm/lean/paket-stapleton/ThreeThreeLemmaA.lean
