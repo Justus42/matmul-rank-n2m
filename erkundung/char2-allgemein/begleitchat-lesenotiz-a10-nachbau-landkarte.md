@@ -26,3 +26,23 @@ hergeleitet (Prosa). Die Landkarte ist als Arbeitsgrundlage brauchbar, weil sie 
 ## Nächster Schritt
 
 offen. Prosa-Gegenlesung durch ein Nicht-Claude-Modell (der Nachbau war Claude): zuerst NEU §3 (D1–D3), dann §4 (aktive Doppelpaarung) und die Herleitung des Modells in §5.1–5.2, danach die Brücke in Landkarte §5. Erst wenn das trägt, R3 mit allen einfachen Sondergeraden in beiden Haushalten als eine Aussage formulieren (Landkarte §7, P0).
+
+## Nachtrag 16.12.2026, 22:15: Astra, Runde 1 (#1418)
+
+**Codex, GPT 6.3 Astra, high** (`codex-astra-a10-a11.md`, **nur Prosa, nicht gegengelesen**).
+
+Behauptet ist:
+- **B₁₀ fällt in Charakteristik 2.** Drei Koszul-Fehler erzwingen zwei unabhängige Relationen, die Polynomdarstellung erlaubt nur eine.
+- **A₁₀:** Reine Träger haben genau drei Punkte. Bei L = 17 fällt die ganze Geradenlage. Bei L = 18 fällt ein Teil.
+- **B₁₁** ist eingeengt auf u = 1, k = 8, dim HP₂ = 12.
+
+**Offen:**
+- A₁₀ bei L = 18 (Ausnahmen, echte Nichtinzidenz);
+- A₁₀ bei L = 17 mit echter Nichtinzidenz;
+- A₁₁, E₁₁, C₁₁ und der Rest von B₁₁.
+
+Ein Zwischenschluss über Parameterbüschel ist widerlegt (`versuche/V-A10-A11-parameterbueschel.md`).
+
+**Astras Schätzung:** drei bis fünf weitere Runden für m = 10 und mindestens drei weitere für m = 11, ohne Gegenlesung und Lean.
+
+**Einschätzung Begleitchat:** Das ist mehr als „ein paar Runden“. Runde 2 auf A₁₀ ist vergeben (`auftrag-codex-astra-a10-runde2.md`). Gegengelesen wird gebündelt, wenn m = 10 steht oder aufgegeben ist.

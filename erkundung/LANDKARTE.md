@@ -158,6 +158,7 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
 - **Frage:** Gibt es Verfahren der Länge 5m − 1 für m = 10 und 11 (Restprofile A, B, C, E nach `char2-allgemein/chatgpt-restprofile-9-11.md`) und eines der Länge 59 für m = 12?
 - **Bester Stand (alles Prosa, keine Rangaussage):**
   - m = 10 bei 2 ≠ 0: A₁₀ ist das einzige verbliebene Profil (Lesenotiz `begleitchat-lesenotiz-a10-m12.md`). Regulärer Dreipunktbereich ohne Sondergerade (R3-0): laut `chatgpt-a10-chart-landkarte.md` im Erkundungssinn gegengelesen. Zwei einfache Sondergeraden: §3 (D1 bis D3) **gegengelesen durch Neon**; Modell aus §5.2 von Claude Code unabhängig nachgebaut (**gerechnet**); die Herleitung des Modells aus der Geometrie ist nicht geprüft.
+  - Astra Runde 1 (#1418, **nur Prosa**, `char2-allgemein/codex-astra-a10-a11.md`): B₁₀ fällt in Charakteristik 2; A₁₀ bei L = 17 ohne Geradenlage-Fälle, reine Träger dreipunktig; B₁₁ eingeengt. Runde 2 auf A₁₀ vergeben.
   - m = 10 in Charakteristik 2: A₁₀ und B₁₀ offen; B₁₀ bei Δ_A = 2 ausgeschlossen (**gegengelesen durch Claude Code**, `lage-n2m.md`).
   - m = 11: Rang-eins-Zweig von A₁₁ ausgeschlossen (A11-R1, **gegengelesen durch Neon**); reduzibler Rang-zwei-Typ offen; A₁₁ ruht (LOG, Zeile 5835). E₁₁ bei Δ_A ≤ 1 ausgeschlossen (**gegengelesen durch Antigravity**), Δ_A ≥ 2 offen. In Charakteristik 2 zusätzlich B₁₁, C₁₁ offen (`lage-n2m.md`).
   - m = 12: Defektreduktion auf 9 Restprofile (Charakteristik 2) bzw. 8; kein 59er-Verfahren gefunden (**nur Prosa**, geparkt).
