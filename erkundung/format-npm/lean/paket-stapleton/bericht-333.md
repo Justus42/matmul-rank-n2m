@@ -526,3 +526,130 @@ Was der Prüfer ansehen sollte:
 - **Namen.** Alle neuen Sätze liegen im Namensraum `YangBounds.ThreeThree`. Die Namen `psiL`, `retL`, `zEval`, `Mlam` und `Q0sl` sind neu. `retL` heißt nicht `rhoL`, weil `rhoL` in `ThreeThreeLinkC` schon vergeben ist.
 - **Fortsetzung.** Ein weiterer Lauf kann `RowsDichotomy` in einer neuen Datei beweisen. Dann folgt der Endsatz mit `three_three_rank_ge_five_of_dichotomy` in einer Zeile. Dazu kommen eine Aussagen-Datei, eine Lösungsdatei und eine Comparator-Konfiguration nach dem Muster von Etappe 3.
 - **Warnungen.** Alle drei neuen Dateien bauen ohne Warnung.
+
+## Etappe 4b: Dichotomie und Endsatz ab m = 5 (Claude Code, Opus 5.5)
+
+Auftrag: `erkundung/format-npm/auftrag-opus-lean-333-etappe4b.md`. Außerhalb der Stufen, ungeprüft, kein Status. Prosa-Vorlage wie in Etappe 4: `erkundung/codex-astra-333-m5-m6.md` („Astra“), §3.1–3.2.
+
+### E4b.0 Lesestand, Gelesenes, Abgrenzung
+
+- **Lesestand:** `02d22491a3e438a583116fd5a039c7c160972179` (Merge von Pull Request #1422). Das ist der erste Commit auf der Hauptlinie von `main`, der die Auftragsdatei enthält. Die Datei selbst kam mit dem Commit `68e5716`. Mein Zweig `claude/bold-edison-h09n2x` geht von `02d2249` ab.
+- **Gelesen:**
+  - `CLAUDE.md` (in der Sitzung eingeblendet) und der Auftrag;
+  - Astra §3 ganz, die Gegenlesung `erkundung/antigravity-gegenlesung-333-m5-m6.md` §3;
+  - dieser Bericht ab „Etappe 3“ (E3 nur, soweit für Aussagen-Datei und Abgleich nötig);
+  - aus dem Paket `ThreeThreeRowsOne` ganz, aus `ThreeThreeLemmaB` die Definitionen `Lmat`, `Bmat`, `phi`, `brent`, `ω₀`, `tau`, `genMat`, `Pgen` und `linearMap_eq_sum_single`, aus `ThreeThreeSmall` `RowBoundOne`, dazu `ThreeThreeStatements`, `ThreeThreeSolution` und `comparatorThreeThree.json`;
+  - der Workflow `erkundung-n2n.yml` und das Hilfsskript `erkundung_pakete.py` (Bauliste, Achsenprüfung).
+- **Nicht gelesen:** `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/`, `archiv/` und `versuche/`. Aus dem Projektgedächtnis wurde mir nichts eingeblendet.
+- **Keine Subagenten, keine Fremdmodelle.** Jeder Rechenblock lag unter 30 Minuten. Die Toolchain kam wie in Etappe 4 als Archiv von den GitHub-Releases, der Mathlib-Cache über `lake exe cache get`. Lokal gebaut wurde in einer Kopie von `lean/` im Scratchpad. Das Staging-Skript schreibt nach `lean/YangBounds/` des Arbeitsbaums. Die dort einmal kopierten Dateien habe ich sofort in die Scratchpad-Kopie verschoben. Unter `lean/` ist nichts geändert oder committet.
+
+### E4b.1 Neue Dateien
+
+Alle neu unter `erkundung/format-npm/lean/paket-stapleton/`. Die Lean-Dateien beginnen mit `module`. Kein `native_decide`, keine eigenen Axiome, keine fremden Bibliotheken. `sorry` steht nur im Endsatz der Aussagen-Datei. Fertige Dateien sind nicht geändert, und unter `lean/` und an den Workflows ist nichts geändert. Die Bauliste `paket-stapleton-module.txt` ist am Ende um einen Block ergänzt: `ThreeThreeDichotomy` und `ThreeThreeFiveSolution`. Die Aussagen-Datei steht wie in Etappe 3 absichtlich nicht in der Bauliste.
+
+| Datei | Zeilen | Inhalt | sha256 |
+|---|---:|---|---|
+| `ThreeThreeDichotomy.lean` | 548 | Astra §3.1–3.2: Beweis von `RowsDichotomy K` für jeden Körper, Schranke für m ≥ 5 ohne Voraussetzung | `df8427ee7e2f8d4452e83d435c3194f0b6a485036678703e77d22c6f6f6b3bff` |
+| `ThreeThreeFiveStatements.lean` | 100 | Aussagen-Datei, `MatMulRank.three_three_plus_one_ge_five` mit `sorry` | `275cf439fa6bedb57b499e4c7a817d8a697731a9ef87829ac14fd03a39e7a605` |
+| `ThreeThreeFiveSolution.lean` | 47 | Lösungsdatei, Beweis über `tensorRank_eq_yangBounds` | `aebb01ef8133ad7f55578c214fb6d6f3c98d3c395943f6a43d128ab1400ff669` |
+| `comparatorThreeThreeFive.json` | 6 | Comparator-Konfiguration | `1f1f195019cd800b8009e36b7616092122cfa012f2fc72a080ae4e51640f62e4` |
+
+### E4b.2 Ziel 1: Prüfung der Formulierung von `RowsDichotomy`
+
+`RowsDichotomy K` sagt: Haben die Zeilen g_t = (D_t(p ⊗ τ₁), D_t(p ⊗ τ₂)) an p = (1, z₁, z₂) über K(z₁, z₂) höchstens Rang 1, so gibt es r', c, z mit D_t(ω) = c_t D_{r'}(ω) + tr(ω) z_t für alle t und ω, oder es gilt dim Q₀ ≤ 3 mit Q₀ = Σ_t D_t(ker tr).
+
+Ergebnis: Die Formulierung trifft das, was Astra §3.1–3.2 liefert. Sie ist nicht zu stark. Sie ist in `ThreeThreeDichotomy` unverändert bewiesen, eine abgeschwächte Fassung war nicht nötig. Im Einzelnen:
+- **Gᵢ = 0 für alle i** (Rang 0). Dann verschwinden alle Koeffizienten der Zeilen. Nach der Koeffizientenrechnung (E4b.3, Teil c) ist D_t(ker tr) = 0 für jedes t, also Q₀ = 0. Damit gilt der zweite Fall, dim Q₀ = 0 ≤ 3. Das deckt auch r = 0 ab. Dort gibt es kein r' : Fin r, und der erste Fall wäre leer. Die Begründung in E4.2, der Fall falle unter „konstante Faktoren (alle c_t = 0)“, stimmt nur für r ≥ 1. Der Beweis benutzt den zweiten Fall.
+- **D_{r'}|sl = 0.** Im Beweis kommt dieser Fall nicht vor. Gewählt wird r' mit g_{r'} ≠ 0. Die Koeffizienten von g_{r'} sind Werte von D_{r'} auf ker tr, also ist D_{r'}|sl ≠ 0. Die Aussage selbst erlaubt jedes r'. `exists_normal_form` aus Etappe 4 deckt den Fall D_{r'}|sl = 0 ohnehin ab.
+- **Astras Fallunterscheidung nach δ.** Bei δ = 2 liefert Astra konstante Faktoren, das ist der erste Fall. Bei δ = 1 liefert Astra dim Q₀ ≤ 3, das ist der zweite Fall. δ = 0 ist unmöglich. Mehr als diese Disjunktion wird in §3.3 nicht benutzt.
+- **Q₀.** Astra sagt, Q₀ sei genau der Spann der Koeffizienten der Gᵢ. Gebraucht und bewiesen ist nur die Inklusion D_t(ker tr) ⊆ Spann der Koeffizienten von g_t.
+
+### E4b.3 Ziel 2: Was formalisiert ist (`ThreeThreeDichotomy`)
+
+Schreibweise wie in E4.2: R = K[z₁, z₂], D_t = π ∘ Φ_t, g_t ∈ R^{2N} die Zeile t, Q = K^N. Der Beweis bleibt in der Karte p = (1, z₁, z₂) und homogenisiert nicht.
+
+a) **Minoren** (`minors_of_rank_le_one`): Rang ≤ 1 über einem Körper heißt, alle 2×2-Minoren verschwinden. Der Beweis geht über `rank_eq_finrank_span_row` und `finrank_le_one_iff`. Weil R → K(z₁, z₂) injektiv ist, gilt g_t(α) g_s(β) = g_t(β) g_s(α) schon in R.
+
+b) **Gemeinsamer Vektor und ggT** (`exists_common_factor`, Astra §3.1). Der Satz ist allgemein für einen faktoriellen Integritätsring formuliert. Sei g_{r'} ≠ 0, d der ggT seiner Einträge und G = g_{r'}/d. Dann ist der ggT der Einträge von G eine Einheit (`Finset.extract_gcd`). Aus den Minoren folgt G(β₀) ∣ g_x(β₀) · G(α) für alle α, also G(β₀) ∣ g_x(β₀) · ggT(G) ∼ g_x(β₀) (`Finset.gcd_mul_left'`). Mit f_x = g_x(β₀)/G(β₀) gilt dann g_x = f_x G für jedes x. Mathlib hat für `MvPolynomial` keine globale `NormalizedGCDMonoid`-Instanz. Der Beweis baut sie lokal aus `UniqueFactorizationMonoid.strongNormalizationMonoid` und `UniqueFactorizationMonoid.toNormalizedGCDMonoid`. Die Instanz `UniqueFactorizationMonoid (MvPolynomial (Fin 2) K)` kommt aus Mathlib.
+
+c) **Die Zeilen als Polynome** (`rowPoly`, `rowPoly_zero`, `rowPoly_one`, `cvec_r*`, `sl_mem`, `sl_mem_of_cvec`). `rowPoly D j k` ist definitionsgleich mit dem Eintrag von `genMat` (`genMat_eq_rowPoly` ist `rfl`). Ausgeschrieben gilt:
+  - D(p ⊗ τ₁) = D(e₀₁) + z₁ D(e₁₁ − e₀₀) + z₂ D(e₂₁) − z₁² D(e₁₀) − z₁z₂ D(e₂₀);
+  - D(p ⊗ τ₂) = D(e₀₂) + z₂ D(e₂₂ − e₀₀) + z₁ D(e₁₂) − z₂² D(e₂₀) − z₁z₂ D(e₁₀).
+
+  Acht Koeffizienten liefern die Werte von D auf den sechs e_{ab} mit a ≠ b und auf e₁₁ − e₀₀ und e₂₂ − e₀₀. Diese acht Tensoren erzeugen ker tr über jedem Körper (`sl_mem`, mit ω₀₀ = −ω₁₁ − ω₂₂). Damit gilt: Liegen alle Koeffizientenvektoren von g_t in einem Teilraum T, so ist D_t(ker tr) ⊆ T. Das ist die benötigte Hälfte von Astras „Q₀ ist der Spann der Koeffizienten“.
+
+d) **Grad** (`totalDegree_rowPoly`, `cross_rowPoly`, `totalDegree_cross`). Die Einträge von g_t haben Totalgrad ≤ 2. Ebenso hat z₁ g_t(τ₂) − z₂ g_t(τ₁) = D_t(p ⊗ (z₁e₂ − z₂e₁)) Totalgrad ≤ 2, obwohl die Faktoren z_j den Grad einzeln heben könnten. Das ist die entthomogenisierte dritte Komponente G₁₂ und ersetzt Astras Relation p₁G₂₃ − p₂G₁₃ + p₃G₁₂ = 0.
+
+e) **Grad ≤ 1** (`span_low_degree`, Astra §3.2). Haben G₁ und G₂ Totalgrad ≤ 1 und hat z₁G₂ − z₂G₁ Totalgrad ≤ 1, so ist G = (a + b z₁, c + b z₂) mit a, b, c ∈ Q. Der Koeffizientenvergleich an z₁², z₂² und z₁z₂ gibt das in jeder Charakteristik. Alle Koeffizienten von G liegen also im Spann von a, b, c, und mit `cvec_mul_mem` auch alle Koeffizienten von f·G für jedes f ∈ R. Das ist die schiefe Matrix aus Astra §3.2 in der Karte.
+
+f) **Die Dichotomie** (`rowsDichotomy : RowsDichotomy K` für jeden Körper K). Die Fälle:
+  - alle g_t = 0: zweiter Fall, Q₀ = 0 (E4b.2);
+  - sonst r' mit g_{r'} ≠ 0 und g_x = f_x G nach b).
+    - Alle f_x haben Totalgrad 0: Dann ist f_x = C(c_x), c_{r'} ≠ 0 und g_x = (c_x/c_{r'}) g_{r'}. Mit c) für D_x − (c_x/c_{r'}) D_{r'} (`rowPoly_sub_smul`, `sl_eq_of_cvec`) verschwindet D_x − (c_x/c_{r'}) D_{r'} auf ker tr. Mit z_x = D_x(ω₀) − (c_x/c_{r'}) D_{r'}(ω₀) folgt D_x = (c_x/c_{r'}) D_{r'} + tr(·) z_x. Das ist der erste Fall.
+    - Ein f_x hat Totalgrad ≥ 1: Dann ist f_x ≠ 0. Nach `totalDegree_mul_of_isDomain` und d) haben die Einträge von G und z₁G₂ − z₂G₁ Totalgrad ≤ 1. Nach e) und c) ist D_t(ker tr) ⊆ Spann(a, b, c) für jedes t, also dim Q₀ ≤ 3. Das ist der zweite Fall.
+
+**Abweichungen von Astra.**
+- Es gibt keinen homogenen Grad δ. Unterschieden wird danach, ob alle Faktoren f_x konstant sind. Der Grund: In der Karte ist der Totalgrad von G nicht δ. Ein Faktor p₀ des homogenen ggT verschwindet beim Entthomogenisieren. Die Unterscheidung „f konstant oder nicht“ braucht diesen Vergleich nicht.
+- „Grad 0 ist unmöglich“ wird nicht gebraucht. Ein in der Karte konstantes G fällt unter e) mit b = 0.
+- Die Relation p₁G₂₃ − p₂G₁₃ + p₃G₁₂ = 0 wird durch die Gradschranke für z₁G₂ − z₂G₁ ersetzt (d).
+- Der ggT wird über alle 2N Einträge von g_{r'} gebildet, in festen Koordinaten von Q = K^N, wie bei Astra.
+
+g) **Endsatz ohne Voraussetzung** (`three_three_rank_ge_five`): 6m + 2 ≤ `YangBounds.tensorRank K 3 3 m` für m ≥ 5, aus `three_three_rank_ge_five_of_dichotomy K (rowsDichotomy K)`.
+
+### E4b.4 Ziel 3: Endsatz, Aussagen-Datei, Lösungsdatei, Comparator
+
+- `ThreeThreeFiveStatements.lean` enthält den Satz des Auftrags wörtlich: `MatMulRank.three_three_plus_one_ge_five (K : Type u) [Field K] (m : ℕ) (hm : 5 ≤ m) : 6 * m + 2 ≤ tensorRank K 3 3 m`, mit `sorry`. Die Datei ist aus `ThreeThreeStatements.lean` abgeleitet. `diff` zeigt nur Kopf- und Grenzentext, den Satznamen und `7 ≤ m` → `5 ≤ m`. Der Block der gemeinsamen Definitionen ist zeichengleich mit `lean/MatMulRank/Definitions.lean` (`diff` leer), und die Imports sind dieselben (`diff` leer).
+- `ThreeThreeFiveSolution.lean` beweist ihn mit `rw [tensorRank_eq_yangBounds]` und `YangBounds.ThreeThree.three_three_rank_ge_five`, nach dem Muster von `ThreeThreeSolution.lean`. Die Brücke ist dieselbe, eine neue Brücke gibt es nicht.
+- **Aussagen-Abgleich** wie in E3.2. Ich habe lokal zwei Prüfdateien im Scratchpad übersetzt, eine mit `import YangBounds.ThreeThreeFiveStatements`, eine mit `import YangBounds.ThreeThreeFiveSolution`. Beide enthielten `set_option pp.all true`, `#check @MatMulRank.three_three_plus_one_ge_five`, `#print MatMulRank.BilinearAlgorithm` und `#print MatMulRank.tensorRank`. Die beiden Ausgaben (je 385 Zeilen) sind gleich (`diff` leer). Die Aussagen-Datei warnt wie erwartet nur in Zeile 96 vor `sorry`.
+- **Comparator-Konfiguration** `comparatorThreeThreeFive.json`, nach `comparatorThreeThree.json`: Challenge `YangBounds.ThreeThreeFiveStatements`, Solution `YangBounds.ThreeThreeFiveSolution`, Satz `MatMulRank.three_three_plus_one_ge_five`, erlaubte Axiome `propext`, `Quot.sound`, `Classical.choice`. Den Comparator selbst habe ich nicht ausgeführt. `comparator.yml` liest nur Dateien unter `lean/`.
+
+### E4b.5 `#print axioms` des Endsatzes
+
+Aus dem lokalen Bau (Ausgabe der Zeile `#print axioms` in der Lösungsdatei):
+
+```
+'MatMulRank.three_three_plus_one_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+Die Achsenprüfung des Workflows (`gen-axioms`, `axiom-report`) habe ich lokal für die beiden neuen Module der Bauliste laufen lassen: `AXIOM-SUMMARY|theorems=57|nonstandard=0`. Darunter sind `YangBounds.ThreeThree.rowsDichotomy`, `YangBounds.ThreeThree.three_three_rank_ge_five` und `MatMulRank.three_three_plus_one_ge_five`, alle mit höchstens `propext`, `Classical.choice` und `Quot.sound`. Alle drei neuen Lean-Dateien bauen lokal ohne Warnung, bis auf die erwartete `sorry`-Warnung der Aussagen-Datei.
+
+### E4b.6 Actions-Lauf
+
+Workflow „Lean build (erkundung n2n)“ auf Pull Request #1423:
+- Lauf `49910452984` auf `2a59e70`: success. Das ist der Commit mit den Lean-Dateien, der Comparator-Konfiguration und der ergänzten Bauliste. Der Runner baute den Merge-Commit `92fa76e` des Pull Requests. Alle fünf Jobs waren erfolgreich. Im Job „Build paket-stapleton and report axioms“:
+  - „Build completed successfully (4753 jobs).“
+  - `SORRY-COUNT|0`
+  - `AXIOM-MODULE|YangBounds.ThreeThreeDichotomy|56`
+  - `AXIOM-MODULE|YangBounds.ThreeThreeFiveSolution|1`
+  - `AXIOM-RESULT|YangBounds.ThreeThreeFiveSolution|MatMulRank.three_three_plus_one_ge_five|propext,Classical.choice,Quot.sound|STANDARD`
+  - `AXIOM-RESULT|YangBounds.ThreeThreeDichotomy|YangBounds.ThreeThree.rowsDichotomy|propext,Classical.choice,Quot.sound|STANDARD`
+  - `AXIOM-SUMMARY|theorems=2164|nonstandard=0`
+  - In den Warnungen des Logs kommen die drei neuen Dateien nicht vor.
+
+  Der Bericht selbst kam mit einem späteren Commit. Er ändert keine Lean-Datei.
+
+### E4b.7 Stand
+
+Geliefert, lokal ohne `sorry` gebaut und ungeprüft:
+- **Ziel 1:** Die Formulierung `RowsDichotomy` trifft Astra §3.1–3.2 und ist nicht zu stark (E4b.2). Eine Abschwächung war nicht nötig. Die Begründung für Rang 0 in E4.2 ist zu korrigieren: bei r = 0 greift der zweite Fall.
+- **Ziel 2:** `RowsDichotomy K` ist für jeden Körper K bewiesen (`rowsDichotomy`), auf einem eigenen Weg in der Karte (E4b.3).
+- **Ziel 3:** Endsatz `MatMulRank.three_three_plus_one_ge_five` mit Aussagen-Datei, Lösungsdatei, Comparator-Konfiguration und Aussagen-Abgleich.
+
+Was der Prüfer ansehen sollte:
+- ob `rowsDichotomy` wirklich `RowsDichotomy K` aus `ThreeThreeRowsOne` beweist, ohne zusätzliche Voraussetzung;
+- ob die Fallunterscheidung „alle f_x konstant oder nicht“ Astras δ-Unterscheidung vollständig ersetzt (E4b.3, Abweichungen);
+- ob die Aussagen-Datei den Satz des Auftrags wörtlich trifft und ihr Definitionsblock mit `lean/MatMulRank/Definitions.lean` übereinstimmt;
+- die übrigen Prüfpunkte aus E4.5, besonders `RowBoundOne`, `rank_Pgen_le` und `finrank_range_le_of_const`. Der Endsatz hängt an ihnen.
+
+### E4b.8 Hinweise für die Portierung
+
+- **Abhängigkeitshülle.** Die Hülle ist die aus E4.6 plus `ThreeThreeDichotomy` und `ThreeThreeFiveSolution`. Neue Importe aus Mathlib in `ThreeThreeDichotomy`:
+  - `Mathlib.RingTheory.Polynomial.UniqueFactorization`;
+  - `Mathlib.RingTheory.UniqueFactorizationDomain.GCDMonoid`;
+  - `Mathlib.Algebra.GCDMonoid.Finset`;
+  - `Mathlib.Algebra.MvPolynomial.NoZeroDivisors`.
+
+  `ThreeThreeFiveSolution` importiert `MatMulRank.Definitions`, `MatMulRank.Solution` und `YangBounds.ThreeThreeDichotomy`.
+- **Namen.** Alle neuen Sätze liegen im Namensraum `YangBounds.ThreeThree`, der Endsatz in `MatMulRank`. Neu sind unter anderem `rowPoly`, `cvec`, `sl_mem`, `mon_cases`, `span_low_degree`, `minors_of_rank_le_one`, `exists_common_factor`, `rowsDichotomy` und `three_three_rank_ge_five`. Im Paket gibt es `cvec` auch in `PlusOneDual`, in einem anderen Namensraum. Der Bau mit beiden zusammen geht durch. `exists_common_factor` gibt es auch in `erkundung/n2n/lean/paket-425/B425Lines.lean`. Vor einer Portierung in den Hauptbaum sind die Namensräume dort zu prüfen. `lean/` enthält heute keinen Namensraum `ThreeThree`.
+- **Aussagen-Datei.** Die Aussagen-Datei hat einen anderen Satznamen als `ThreeThreeStatements.lean`. Beide Lösungsdateien lassen sich nebeneinander bauen.
+- **Warnungen.** Die drei neuen Lean-Dateien bauen ohne Warnung, außer der `sorry`-Warnung der Aussagen-Datei.

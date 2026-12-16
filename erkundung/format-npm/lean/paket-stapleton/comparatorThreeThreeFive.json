@@ -1,0 +1,6 @@
+{
+  "challenge_module": "YangBounds.ThreeThreeFiveStatements",
+  "solution_module": "YangBounds.ThreeThreeFiveSolution",
+  "theorem_names": ["MatMulRank.three_three_plus_one_ge_five"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
