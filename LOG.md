@@ -8077,3 +8077,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` (mit `raenge`) und Übergabe nachgeführt.
 - Verbrauch: ein Antigravity-Lauf (Neon hoch) und ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechsundneunzigster Teil: Werkzeugregister nachgeführt, Übertragung auf ⟨5,2,5⟩ und A₁₀
+
+- `erkundung/werkzeugregister.md`, Abschnitt A: Nachtrag mit 13 Zeilen. Er nennt die neuen Werkzeuge für ⟨4,2,8⟩ und ⟨4,2,9⟩ mit Quelle und Lesekette, außerdem ihre Übertragung auf m = 6, 7 und als offene Zeile n ≠ 4. Die Frage nach der Sortierung kam von Justus.
+- Neuer Auftrag `erkundung/n2n/auftrag-opus-werkzeuge-n2m-allgemein.md` (Opus): die Werkzeuge für allgemeines n und eine Vorsortierung von ⟨5,2,5⟩ (Länge 38) und A₁₀.
+- `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
