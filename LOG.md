@@ -8285,3 +8285,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (r-428, r-429-alle 58, r-4210-alle 64, n525, r-525, stapleton-plus-zwei-kdg), Landkarte, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfzehnter Teil: Stapleton + 1 in Lean fertig, Machbarkeit, ⟨3,3,m⟩
+
+- **Eingang:**
+  - #1389 (Opus): Machbarkeit des erweiterten Pakets.
+  - #1390 (Opus): Lean E6, Endsatz `stapleton_plus_one_all` ohne `sorry`, mit `plus_one_bundle`.
+  - #1392 (Fable, Claude Code): Beweisentwurf R(⟨3,3,m⟩) ≥ 6m + 2 für m ≥ 7.
+- **Nachgeführt:**
+  - Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`;
+  - Ideensammlung, Abschnitt 6 (Green 69, Dot);
+  - Stufe-17-Entwurf (Stand);
+  - `erkundung/stand.yml` (stapleton-plus-eins Marke lean, neu n333-6m2);
+  - Landkarte, Übergabe.
+- **Neuer Auftrag:** `erkundung/auftrag-antigravity-gegenlesung-333.md`.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
