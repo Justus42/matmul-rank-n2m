@@ -311,8 +311,8 @@ erwähnt), kein `axiom`, kein `sorry` außerhalb der Aussagen-Datei.
 
 Workflow `Lean build (erkundung n2n)` (`.github/workflows/erkundung-n2n.yml`), Lauf 49918329263
 (<https://github.com/Justus42/matmul-rank-n2m/actions/runs/49918329263>), Ereignis `pull_request`
-zu #1427, Kopf `0d4c5dd0c03cabd354f6ad8adf509593bb3d851d` (Merge-Commit des Laufs
-`0461f258bcd17b7cff118f15782e109b794f43c9`). Alle sechs Matrixeinträge (`paket-quadrat`,
+zu #1427, Kopf des Zweigs `0d4c5dd0c03cabd354f6ad8adf509593bb3d851d`, gebaut als Merge-Commit
+`0461f258bcd17b7cff118f15782e109b794f43c9` mit `main`. Alle sechs Matrixeinträge (`paket-quadrat`,
 `paket-rechteck`, `paket-n4`, `paket-425`, `paket-stapleton`, `paket-plus-eins`) mit Ergebnis
 `success`; die alten Pakete bauen damit unverändert weiter.
 
