@@ -220,7 +220,7 @@ Auftrag: `erkundung/format-npm/auftrag-opus-lean-333-etappe3.md`. Außerhalb der
   - aus `ThreeThreeBalance`, `ThreeThreeHalf`, `ThreeThreeClosure`, `ThreeThreeLemmaA` und `ThreeThreeLemmaB` die Signaturen und Kommentare der benutzten Sätze;
   - der Workflow `erkundung-n2n.yml` mit dem Hilfsskript, der Kopf von `comparator.yml` und `YangN3Teil2.changeBasis`.
 - **Nicht gelesen:** `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/`, `archiv/` und `versuche/`. Der Auftrag liegt außerhalb der Stufen. Aus dem Projektgedächtnis wurde mir nichts eingeblendet.
-- **Keine Subagenten, keine Fremdmodelle.** Jeder Rechenblock (lokale `lake build`-Läufe) lag unter 30 Minuten. Die Sitzung lief nach der Uhr des Containers von etwa 19:58 bis etwa 20:45 UTC, also innerhalb der zwei Stunden.
+- **Keine Subagenten, keine Fremdmodelle.** Jeder Rechenblock (lokale `lake build`-Läufe) lag unter 30 Minuten. Die Sitzung lief nach der Uhr des Containers von etwa 19:58 bis etwa 20:40 UTC, also innerhalb der zwei Stunden.
 
 ### E3.1 Neue Dateien
 
@@ -334,7 +334,14 @@ Workflow „Lean build (erkundung n2n)“ auf Pull Request #1409:
 
 - Lauf `49893057379` auf `df112b7` (nur `ThreeThreeLinkA`): success.
 - Lauf `49894181032` auf `3d42eda` (dazu `ThreeThreeLinkB`): success.
-- Der Lauf auf dem Commit mit dem Endsatz (`4285149`) und der Lauf auf dem Commit dieses Berichts stehen bei Abschluss des Berichts noch aus. Ihr Ergebnis steht im Pull Request.
+- Lauf `49896387726` auf `eb140cb` und Lauf `49897185562` auf `4285149`: cancelled. Beide wurden durch den jeweils nächsten Push abgelöst (Concurrency-Gruppe des Workflows).
+- Lauf `49897505184` auf `e60390b`: success. Das ist der Commit mit allen neuen Lean-Dateien und der ersten Fassung dieses Abschnitts. Alle fünf Jobs waren erfolgreich. Im Job „Build paket-stapleton and report axioms“:
+  - „Build completed successfully (4739 jobs).“
+  - `SORRY-COUNT|0`
+  - `AXIOM-SUMMARY|theorems=2017|nonstandard=0`
+  - `'MatMulRank.three_three_plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]`
+
+  Danach änderte sich nur dieser Bericht.
 
 ### E3.5 Stand
 
