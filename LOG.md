@@ -8207,3 +8207,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: keine Läufe; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertachter Teil: Lean Stapleton + 1, Tor erreicht
+
+- Eingetragen: `erkundung/format-npm/lean/paket-stapleton/` (#1373, Opus). E1 und E2 bauen lokal und in Actions ohne `sorry`. Es sind 442 Sätze, sie hängen nur an den Standardaxiomen. Das Tor ist erreicht.
+- Neuer Auftrag: `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e3.md`.
+- `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
+- Verbrauch: ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
