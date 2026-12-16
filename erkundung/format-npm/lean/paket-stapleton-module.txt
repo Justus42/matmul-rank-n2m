@@ -107,3 +107,6 @@ format-npm/lean/paket-stapleton/ThreeThreeLemmaB.lean
 format-npm/lean/paket-stapleton/ThreeThreeLinkA.lean
 # Etappe 3: Zeilenraumschranke für hgen von Lemma B (dim span ρ(Zeilen) + dim W ≤ rk M)
 format-npm/lean/paket-stapleton/ThreeThreeLinkB.lean
+# Etappe 3: Karte P = p/p₀ über K[x][x₀₀⁻¹], Zeilen von M an P (genMat), hgen von Lemma B,
+# keine Zerlegung der Länge 6m + e (e ≤ 1, m ≥ 7) am generischen Punkt
+format-npm/lean/paket-stapleton/ThreeThreeLinkC.lean
