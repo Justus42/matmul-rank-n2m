@@ -8451,3 +8451,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Literatur:** Kurze Websuche zu ⟨3,3,3⟩: Ivanov, 21 über jedem Körper (Lean, AIV5/mmrank21); Tomar, 23 über GF(2) (arXiv:2610.11823). Ohne Status, zur Bestätigung durch die Literaturwache.
 - **Verbrauch:** drei Websuchen; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshunderteinunddreißigster Teil: Übersicht je Satz für Stufe 17
+
+- **Vorschlag von Dot**, nach der Lektüre von Alpöges veröffentlichten Lean-Beweisen: je Hauptsatz eine Zeile mit Aussage, Bereich, Lean-Link und entscheidendem Lemma. Er wird in den Protokollvorschlag 0.21 übernommen, als neue Datei `lean/palomarPlusOne/OVERVIEW.md` nach dem Schlusslauf. Der Eintragstext enthält dazu einen Hinweis.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
