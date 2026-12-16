@@ -142,3 +142,10 @@ Wie in Stufe 16:
 - **Teile 3 und 4:** Welche davon rechtzeitig ihr Tor erreichen, entscheidet die Machbarkeitsanalyse. Sonst gibt es zwei Wege: die Stufe mit dem Kern beginnen und den Ausbau als zweiten Eintrag nachreichen, oder die Stufe verschieben. Das entscheidet Justus.
 - Satznamen und B-Nummern.
 - **Palomar:** ob es ein Eintrag wird oder zwei. Der Entwurf geht von einem aus. Pro Repo geht nur eine Einreichung zugleich, also erst nach der Registrierung des Pappus-Eintrags.
+
+## Nachtrag 16.12., 21:45 (Justus)
+
+- **⟨3,2,9⟩ = 45** (A₉, Lean in der Erkundung) kommt in den Eintrag, als Baustein der ⟨3,2,m⟩-Familie unter „plus eins für ganze Familien“. Das ersetzt die Zeile „nicht dabei: A₉“ oben.
+- **A₁₀ und A₁₁:** Justus sind ein paar Runden Arbeit die bessere Story wert. Fallen beide, gilt Yang + 1 für jedes m, und R(⟨3,2,m⟩) = 5m für m = 9, 10, 11. Auftrag an Astra: `erkundung/char2-allgemein/auftrag-codex-astra-a10-a11.md`.
+- **⟨3,3,m⟩:** Hält Astras m = 5, 6 (#1412) der Gegenlesung stand, kommt eine Lean-Etappe 4 dazu. Der Satz lautet dann „ab m = 5“. Der Text nennt m ≤ 4 mit Quelle.
+- **Einfrieren:** Der Umfang wird nicht mehr nach Etappe 3 eingefroren, sondern wenn A₁₀/A₁₁ steht oder aufgegeben ist.
