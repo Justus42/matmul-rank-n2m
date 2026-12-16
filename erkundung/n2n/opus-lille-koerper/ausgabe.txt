@@ -1,0 +1,40 @@
+sha256 2x4x4_tensor.mpl.bz2: ok
+sha256 2x4x5_tensor.mpl.bz2: ok
+sha256 2x4x6_tensor.mpl.bz2: ok
+sha256 2x4x7_tensor.mpl.bz2: ok
+sha256 2x4x8_tensor.mpl.bz2: ok
+sha256 2x4x9_tensor.mpl.bz2: ok
+sha256 2x4x10_tensor.mpl.bz2: ok
+sha256 2x4x6_m39_ZT.json: ok
+sha256 2x4x7_m45_ZT.json: ok
+sha256 2x4x8_m51_ZT.json: ok
+sha256 2x4x9_m58_ZT.json: ok
+sha256 2x4x10_m64_ZT.json: ok
+
+Lille 2x4x4: <2,4,4> products 26, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Lille 2x4x5: <2,4,5> products 32, exact over Q: True, coefficients ['-2', '-1', '-1/2', '0', '1/2', '1', '2'], denominator primes [2], mod 2: denominator 2; not removable by rescaling, mod 3: valid
+Lille 2x4x6 (spec. a11=a21=a32=a42=1, else 0): <2,4,6> products 39, exact over Q: True, coefficients ['-2', '-1', '0', '1', '2'], denominator primes [], mod 2: valid, mod 3: valid
+Lille 2x4x6 -> <4,2,6>: <4,2,6> products 39, exact over Q: True, coefficients ['-2', '-1', '0', '1', '2'], denominator primes [], mod 2: valid, mod 3: valid
+Lille 2x4x6 (second spec., all a_ij != 0, det = 1): <2,4,6> products 39, exact over Q: True, coefficients ['-3', '-2', '-1', '0', '1', '2'], denominator primes [], mod 2: valid, mod 3: valid
+Lille 2x4x7: <2,4,7> products 45, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Lille 2x4x7 -> <4,2,7>: <4,2,7> products 45, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Lille 2x4x8: <2,4,8> products 51, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Lille 2x4x8 -> <4,2,8>: <4,2,8> products 51, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Lille 2x4x9: <2,4,9> products 58, exact over Q: True, coefficients ['-1', '-1/2', '0', '1/2', '1'], denominator primes [2], mod 2: denominator 2; not removable by rescaling, mod 3: valid
+Lille 2x4x9 -> <4,2,9>: <4,2,9> products 58, exact over Q: True, coefficients ['-1', '-1/2', '0', '1/2', '1'], denominator primes [2], mod 2: denominator 2; not removable by rescaling, mod 3: valid
+Lille 2x4x10: <2,4,10> products 64, exact over Q: True, coefficients ['-2', '-1', '-1/2', '0', '1/2', '1', '2'], denominator primes [2], mod 2: denominator 2; not removable by rescaling, mod 3: valid
+Lille 2x4x10 -> <4,2,10>: <4,2,10> products 64, exact over Q: True, coefficients ['-2', '-1', '-1/2', '0', '1/2', '1', '2'], denominator primes [2], mod 2: denominator 2; not removable by rescaling, mod 3: valid
+
+Perminov ZT 2x4x6_m39: <2,4,6> products 39, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Perminov ZT 2x4x6_m39 -> <4,2,6>: <4,2,6> products 39, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Perminov ZT 2x4x7_m45: <2,4,7> products 45, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Perminov ZT 2x4x7_m45 -> <4,2,7>: <4,2,7> products 45, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Perminov ZT 2x4x8_m51: <2,4,8> products 51, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Perminov ZT 2x4x8_m51 -> <4,2,8>: <4,2,8> products 51, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Perminov ZT 2x4x9_m58: <2,4,9> products 58, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Perminov ZT 2x4x9_m58 -> <4,2,9>: <4,2,9> products 58, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Perminov ZT 2x4x10_m64: <2,4,10> products 64, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+Perminov ZT 2x4x10_m64 -> <4,2,10>: <4,2,10> products 64, exact over Q: True, coefficients ['-1', '0', '1'], denominator primes [], mod 2: valid, mod 3: valid
+
+negative control (one sign flipped in 2x4x8_m51_ZT): violated equations 12 (must be > 0)
+ALL CHECKS PASSED
