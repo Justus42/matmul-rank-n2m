@@ -666,4 +666,4 @@ E6 umfasste 319 Zeilen Lean in vier Dateien, davon 137 Zeilen für den eigentlic
 
 ### E6.7 Actions
 
-Wird nachgetragen.
+Der Workflow `Lean build (erkundung n2n)` lief auf Pull Request #1390, Lauf 49858245611. Der Job `Build paket-stapleton and report axioms` (153635686320) endete mit `success`. Gebaut wurde der Merge-Commit `f4d92053f09bc59f0c13c7ae0300c855c212705a`, also Commit `a812cb6` des Zweigs auf `main`. Das Protokoll zeigt `Build completed successfully (4691 jobs)`, `SORRY-COUNT|0` und `AXIOM-SUMMARY|theorems=1646|nonstandard=0`, wie lokal. Dazu kommt die Zeile `'MatMulRank.stapleton_plus_one_all' depends on axioms: [propext, Classical.choice, Quot.sound]`. Die vier anderen Pakete des Workflows bauten im selben Lauf ebenfalls (`success`). Spätere Commits auf dem Zweig ändern nur diesen Bericht.
