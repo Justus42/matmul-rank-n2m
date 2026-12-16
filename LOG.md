@@ -8334,3 +8334,28 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Auftrag seit dem letzten Teil:** `erkundung/format-npm/auftrag-opus-lean-333-etappe1.md` (#1401).
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertzwanzigster Teil: README-Überholung
+
+- **Auftrag:** Justus hat den Begleitchat beauftragt, das README zu überarbeiten; die Gegenlesung macht GPT 6.2 Sol über die Bridge, von Justus freigegeben.
+- **Einen vorbereiteten Entwurf** einer Generalüberholung gibt es nicht. `entwurf/README-tabelle.md` ist von Stufe 2 und umgesetzt.
+- **Änderungen:**
+  - Results: B-043 (PALOMAR-2026-12-16-000056);
+  - die Tabelle für ⟨3,2,m⟩ bis m = 16;
+  - ein Abschnitt zum Lean-Eintrag;
+  - Stages bis 16;
+  - Exploratory results nur mit vollständigen Lean-Beweisen (⟨3,2,9⟩ = 45, Yang + 1, ⟨4,2,5⟩ = 32 bei 2 ≠ 0, Stapleton + 1), mit Neuheitsabgrenzung und einem Verweis auf die Landkarte für den Rest;
+  - Modelle, Credit (Stapleton).
+- **Gegenlesung Sol** (Bridge, `openai/gpt-6.2-sol`, high, 61 140 Tokens, 0,21 US-$, Antwort im Chat): 13 Funde, Urteil „ready after fixes“. Übernommen sind:
+  - die Vorwerte bei der Grenzwertzeile und bei 25/99 (122–125, 480–495);
+  - die Bedingungen bei 25/99;
+  - überholte Sätze zu Hopcroft–Kerr bei p = 3, zu „no new rank“ und zu R(13);
+  - die Bedeutung von Fettdruck;
+  - die Zeile ⟨4,2,5⟩;
+  - die vorsichtigere Neuheitsabgrenzung;
+  - Astra 6.3.
+
+  Nicht übernommen sind die Zweifel an Pfaden und Daten. Die Pfade hat der Begleitchat auf `main` geprüft, das Ende der Stufe 16 steht in `STATUS.md`.
+- **`erkundung/stand.yml`, Abschnitt `palomar`:** B-043 als registriert eingetragen. Ebenso B-037 (PALOMAR-2026-12-03-000060), das dort fälschlich als nicht eingereicht stand; Quelle ist `ergebnisse/schranke-familie-3.md`, gefunden durch Sol.
+- **Verbrauch:** eine Bridge-Anfrage (Sol, 0,21 US-$), freigegeben von Justus.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`.

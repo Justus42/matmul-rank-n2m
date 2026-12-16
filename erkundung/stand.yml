@@ -256,15 +256,16 @@ auftraege:
   - { id: literaturwache-satz-f, an: "ChatGPT", modell: "Abo", gegenstand: "Literaturwache zu Satz F, ⟨3,3,m⟩ über endlichen Körpern", datei: "erkundung/auftrag-chatgpt-literaturwache-satz-f.md", status: zurueck, seit: "2026-12-15", hinweis: "kein Fund mit Steigung > 6; Nazarov 2023 (endliche Körper, beliebige Formate) nicht im Volltext" }
 
 palomar:
-  hinweis: "Palomar nimmt je Repo nur eine Einreichung gleichzeitig an. Meldungen schreibt Justus."
+  hinweis: "Nach Justus' Erfahrung mit dem Formular nur eine laufende Einreichung je Repo (auf Palomars Seiten nicht dokumentiert, siehe erkundung/palomar-formalien.md). Meldungen schreibt Justus."
   eintraege:
     - { b: [B-034],        id: "PALOMAR-2026-11-26-000064", status: registriert }
     - { b: [B-035],        id: "PALOMAR-2026-11-29-000120", status: registriert }
     - { b: [B-036],        id: "PALOMAR-2026-11-30-000043", status: registriert }
     - { b: [B-038],        id: "PALOMAR-2026-12-03-000032", status: registriert }
     - { b: [B-040, B-042], id: "PALOMAR-2026-12-10-000009", status: registriert }
-    - { b: [B-043],        id: null, status: beantragt, seit: "2026-12-13", hinweis: "ID steht aus; laut Dot stauen sich die Einreichungen, im Mittel etwa 2,5 Tage bis zur Registrierung; Justus wartet ab, keine Nachfrage am 15.12." }
-    - { b: [B-037, B-039, B-041], id: null, status: nicht_eingereicht }
+    - { b: [B-043],        id: "PALOMAR-2026-12-16-000056", status: registriert, seit: "2026-12-13", hinweis: "eingereicht 13.12., registriert 16.12. (Angabe von Justus, Bildschirmfotos)" }
+    - { b: [B-037],        id: "PALOMAR-2026-12-03-000060", status: registriert, hinweis: "nachgetragen 16.12. nach ergebnisse/schranke-familie-3.md" }
+    - { b: [B-039, B-041], id: null, status: nicht_eingereicht }
 
 stufen:
   letzte: "16 (beendet)"
