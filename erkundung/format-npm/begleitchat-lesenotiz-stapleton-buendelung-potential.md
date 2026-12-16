@@ -203,3 +203,22 @@ Die Lücke tritt nirgends auf. Damit ist **R(⟨3,3,m⟩) ≥ 6m + 2 für jeden 
 Für den Eintrag zählt nur, was in Lean steht. Mit einer Etappe 4 wäre das m ≥ 5. Die Fälle m ≤ 4 nennt der Text mit Quelle.
 
 Gegenlesung vergeben an Neon (`erkundung/auftrag-antigravity-gegenlesung-333-m5-m6.md`).
+
+## Nachtrag 16.12.2026, 22:00: ⟨3,3,m⟩ in Lean ab m = 7; m = 5, 6 gegengelesen
+
+**Lean, Etappe 3** (#1409, Claude Code, Opus 5.5): Der Endsatz `MatMulRank.three_three_plus_one` sagt 6m + 2 ≤ R_K(⟨3,3,m⟩) für m ≥ 7 über jedem Körper.
+- Er baut ohne `sorry`.
+- In Actions: `SORRY-COUNT|0`, 2017 Sätze, nur Standardaxiome.
+- Aussagen-Datei und Lösungsdatei sind abgeglichen (pp.all, `diff` leer). Die Comparator-Konfiguration liegt bei.
+- Abweichungen: Die Einbettung ist `Sgᵀ · Φ_F`; Lemma B läuft über R = K[x][x₀₀⁻¹], ohne Rangübertrag. Die Normalform braucht `3 ≤ d` nicht.
+
+**Gegenlesung Astra m = 5, 6** (#1415, Antigravity, Gemini 4 Neon): alle vier Punkte **tragen**, auch in Charakteristik 2 und 3 und über endlichen Körpern. Die Zeilenraumbarriere (Z) ist für den Schluss entbehrlich.
+
+**Damit gilt in der Erkundung:**
+- R(⟨3,3,m⟩) ≥ 6m + 2 für m ≥ 7 in Lean;
+- für m = 5, 6 gegengelesen;
+- für m ≤ 4 aus der Literatur.
+
+Lean-Etappe 4 für m = 5, 6 ist vergeben (`erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`).
+
+**Astra A₁₀/A₁₁:** Nach Justus arbeitet Astra zuerst an B₁₀ und B₁₁. Das ist vertretbar, weil diese beiden Profile nur in Charakteristik 2 auftreten und m = 10 mit m = 11 verbinden. Der Kern bleibt A₁₀.
