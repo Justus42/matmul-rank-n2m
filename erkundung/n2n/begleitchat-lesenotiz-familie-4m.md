@@ -185,3 +185,33 @@ Neu sind drei Bausteine:
 **Stand:** Offen sind bei m = 9 ein Profil, bei m = 8 sieben Zustände. Die Gegenlesung bleibt gebündelt am Ende. Runde 2 ist so aufgeteilt:
 - Opus übernimmt den Rest von m = 9 und bei m = 8 die Profile mit ρ = 6 und Δ = 1. Das sind dieselben Profile wie bei m = 9, wo Opus sie schon geschlossen hat.
 - Antigravity übernimmt bei m = 8 die beiden Zustände mit konstantem R.
+
+## Nachtrag 16.12.2026, 07:45: Restangriffe Runde 2
+
+**Opus** (`opus-rest-4m-runde2.md`, #1324, nicht gegengelesen): Opus hat (SPEC-t) nachgerechnet und bestätigt, auch den Schritt von generischen Ebenen auf alle. Neu ist das Scheibenlemma SJ: Im Gleichheitsfall gilt K_Π ⊆ J₀, also t ≤ 2q − m. Neu ist auch die Folgerung PR: Aus X* ⊗ J ⊆ R_z folgt 2 dim J ≤ l − ρ.
+
+Es fallen:
+- m = 9: (7,11,16,0,2) bei q = 5;
+- m = 8: (6,8,13,0,2) bei q = 4, (6,10,15,1,0) bei q = 4 und (6,10,15,1,1) bei q = 4.
+
+**Antigravity** (`antigravity-rest-4m-m8-konstant.md`, #1325, nicht gegengelesen): (7,9,15,0,1) fällt, in vier Schritten:
+1. Mit t = 1 liegt ein voller Block X* ⊗ β₀ in R.
+2. Auf H₀/D vertauschen die Sterne.
+3. An jedem gemeinsamen Eigenwert ist die rechte Faser eindimensional (Quadrikinjektivität auf einer Dreierscheibe, auch in Charakteristik 2).
+4. Jede aktive Wurzelgerade gibt einen gemeinsamen Eigenwert, also gilt 15 = dim ℒ* ≤ 6.
+
+Für (7,10,16,0,1) gibt Antigravity ein algebraisches Modell mit konstantem R an, das alle Zahlentests erfüllt. Ein Ausschluss braucht dort also die bewegten Zeilen.
+
+**nachgerechnet:**
+- SJ: q = 5 bei m = 9 gibt dim J₀ = 1 < 2 = t.
+- dim R₀ = 17 − 10 = 7 und 3 + 3 + 3 = 9 > 7.
+- dim P₀ = 17 − 4 = 13, dim L₀ = 6, Rang von Kos auf (H₀/D)³ gleich 15 − 3 = 12, Kern 18 − 12 = 6.
+- Sym² einer Dreierscheibe ⊗ D′: 6 · 2 = 12, rechte Faser 13 − 12 = 1.
+
+Schritt 4 habe ich gelesen und halte ihn für schlüssig. Die Gegenlesung steht noch aus.
+
+**Stand:**
+- m = 9: offen nur (7,11,16,0,2) bei q = 6.
+- m = 8: offen (7,10,16,0,1) bei Δ = 0, außerdem fünf Zustände mit ρ = 6 und Δ = 1 (q = 4, 5).
+
+**Runde 3 über Kreuz:** Antigravitys Eigenwerttechnik passt auf die Restlagen, in denen der Gleichheitsfall von PR einen vollen Block X* ⊗ J erzwingt. Das betrifft Opus' Fall (i) bei m = 9 und (6,10,15,1,s) bei m = 8. Opus bekommt den Rest von m = 9 und (7,10,16,0,1), Antigravity die Zustände mit ρ = 6 bei m = 8.

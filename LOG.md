@@ -8001,3 +8001,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: ein Claude-Code-Lauf (Opus) und ein Antigravity-Lauf; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertachtundachtzigster Teil: Restangriffe Runde 2, Aufträge Runde 3
+
+- Eingetragen: `erkundung/n2n/opus-rest-4m-runde2.md` (#1324) und `erkundung/n2n/antigravity-rest-4m-m8-konstant.md` (#1325). Beide sind nur in Prosa und nicht gegengelesen.
+- Bei m = 9 bleibt nur noch (7,11,16,0,2) bei q = 6 offen.
+- Bei m = 8 fällt (7,9,15,0,1). Offen bleiben (7,10,16,0,1) und fünf Zustände mit ρ = 6.
+- Neue Aufträge: `erkundung/n2n/auftrag-opus-rest-4m-runde3.md` und `erkundung/n2n/auftrag-antigravity-rest-4m-m8-rho6.md`. Sie sind über Kreuz verteilt, mit dem Hinweis auf die Eigenwerttechnik.
+- Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: ein Claude-Code-Lauf (Opus) und ein Antigravity-Lauf; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
