@@ -1,8 +1,8 @@
 # Build the Lean packages under erkundung/n2n/lean/ (paket-quadrat, paket-rechteck, paket-n4,
-# paket-425).
+# paket-425) and erkundung/format-npm/lean/ (paket-stapleton).
 #
-# For each package (matrix entry), the files named in erkundung/n2n/lean/<package>-module.txt
-# are copied into
+# For each package (matrix entry), the files named in erkundung/<listdir>/<package>-module.txt
+# (listdir n2n/lean unless the matrix entry sets another one) are copied into
 # lean/YangBounds/ of the runner's checkout (never over a differing file) and built with
 # `lake build` for exactly the listed modules. The run fails on a build error, on any
 # "declaration uses 'sorry'" warning in the listed modules and if a theorem of these modules
@@ -26,6 +26,8 @@ on:
       - "erkundung/n2n/lean/paket-n4/**"
       - "erkundung/n2n/lean/paket-425-module.txt"
       - "erkundung/n2n/lean/paket-425/**"
+      - "erkundung/format-npm/lean/paket-stapleton-module.txt"
+      - "erkundung/format-npm/lean/paket-stapleton/**"
   push:
     branches: [main]
     paths:
@@ -39,6 +41,8 @@ on:
       - "erkundung/n2n/lean/paket-n4/**"
       - "erkundung/n2n/lean/paket-425-module.txt"
       - "erkundung/n2n/lean/paket-425/**"
+      - "erkundung/format-npm/lean/paket-stapleton-module.txt"
+      - "erkundung/format-npm/lean/paket-stapleton/**"
 
 permissions:
   contents: read
@@ -53,7 +57,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [paket-quadrat, paket-rechteck, paket-n4, paket-425]
+        package: [paket-quadrat, paket-rechteck, paket-n4, paket-425, paket-stapleton]
+        include:
+          - package: paket-stapleton
+            listdir: format-npm/lean
     runs-on: ubuntu-latest
     timeout-minutes: 120
     defaults:
@@ -61,7 +68,7 @@ jobs:
         shell: bash
         working-directory: lean
     env:
-      MODULE_LIST: erkundung/n2n/lean/${{ matrix.package }}-module.txt
+      MODULE_LIST: erkundung/${{ matrix.listdir || 'n2n/lean' }}/${{ matrix.package }}-module.txt
     steps:
       - uses: actions/checkout@v4
 

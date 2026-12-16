@@ -1,0 +1,32 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für .github/workflows/erkundung-n2n.yml (Matrixeintrag paket-stapleton).
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Jede Etappe des Pakets paket-stapleton ergänzt hier nur ihre eigenen Zeilen.
+# PlusOneStatements.lean steht absichtlich nicht hier: Als Aussagen-Datei enthält sie sorry.
+
+# Abhängigkeiten aus paket-quadrat, paket-rechteck und paket-n4 (unverändert, in der
+# Bauordnung von erkundung/n2n/lean/paket-n4-module.txt; PlusOneBasis importiert N4Basis)
+n2n/lean/paket-quadrat/SquareEquality.lean
+n2n/lean/paket-quadrat/SquareSymm.lean
+n2n/lean/paket-quadrat/SquareKern.lean
+n2n/lean/paket-quadrat/SquareGeneric.lean
+n2n/lean/paket-rechteck/RectEquality.lean
+n2n/lean/paket-rechteck/RectChain.lean
+n2n/lean/paket-rechteck/RectKern.lean
+n2n/lean/paket-rechteck/RectFamily.lean
+n2n/lean/paket-rechteck/RectGeneric.lean
+n2n/lean/paket-n4/N4Quadric.lean
+n2n/lean/paket-n4/N4Barrier.lean
+n2n/lean/paket-n4/N4Basis.lean
+
+# Etappe E1: mehrzeiliger Rahmen (Objekte, SN1/SN2, G1–G5, Lemma 8, Lemma 14),
+# starke Normalisierung (Lemma 6 mit p Zeilen), Sternabbildungen und Basisinvarianz
+format-npm/lean/paket-stapleton/PlusOneFrame.lean
+format-npm/lean/paket-stapleton/PlusOneNormal.lean
+format-npm/lean/paket-stapleton/PlusOneBasis.lean
+
+# Etappe E2 (Tor): Multiplikationsbudget (3), Dualraum (4), Mehrschnitt-Dualinklusion (5)
+# und B_* ≥ 0
+format-npm/lean/paket-stapleton/PlusOneBudget.lean
+format-npm/lean/paket-stapleton/PlusOneDual.lean
