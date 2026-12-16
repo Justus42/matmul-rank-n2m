@@ -8027,3 +8027,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: ein Claude-Code-Lauf (Opus) und ein Antigravity-Lauf; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhunderteinundneunzigster Teil: Astra auf die Reste bei m = 8 und m = 9
+
+- Neuer Auftrag: `erkundung/n2n/auftrag-codex-astra-rest-4m.md` (Codex, Astra 6.3, medium; auf Wunsch von Justus). Gegenstand ist die gemeinsame Hürde der sieben offenen Zustände. Erlaubt ist ein Beweis oder ein kleines Testmodell über GF(2) oder GF(3).
+- Der Auftrag läuft parallel zur Gegenlesung über Kreuz.
+- `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
