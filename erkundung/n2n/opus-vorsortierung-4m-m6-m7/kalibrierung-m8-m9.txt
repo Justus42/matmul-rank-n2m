@@ -1,0 +1,432 @@
+================ m = 8, length 50
+(3, 3, 7, 1, 3) j=2 ups=2 kappa=2 ts=[0] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=0, c=1, kappa=2, chain [9, 7, 5, 3]: K7 + coordinate on E1 (dim 7) with E3∩B (dim 2)
+    D2g1e1    open  
+              -> (a) SAT2: KL, R3 tight d_pair=0, c=1, kappa=2, chain [9, 7, 5, 3]: K7 + coordinate on E1 (dim 7) with E3∩B (dim 2)
+(3, 4, 8, 1, 3) j=2 ups=2 kappa=1 ts=[1] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=1, c=1, kappa=1, n=7: KQ gives dim E2 >= 6, W2 gives <= 5
+(3, 4, 8, 1, 4) j=1 ups=2 kappa=1 ts=[1] old=M:SL  lit=falls ada=falls
+    profile: RK
+(3, 5, 9, 1, 3) j=2 ups=2 kappa=0 ts=[2] old=M:K0  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+(3, 5, 9, 2, 1) j=4 ups=2 kappa=0 ts=[1] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 9 with codim-2 cut: SN
+(3, 5, 9, 2, 2) j=3 ups=2 kappa=0 ts=[1] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 9 with codim-2 cut: SN
+(3, 6, 10, 2, 3) j=2 ups=2 kappa=-1 ts=[2] old=N  lit=falls ada=falls
+    profile: BR2,RK
+(3, 7, 11, 2, 3) j=2 ups=2 kappa=-2 ts=[3] old=N  lit=falls ada=falls
+    profile: BR2
+(4, 4, 9, 1, 2) j=2 ups=1 kappa=3 ts=[0] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls CT:2
+    D1g1e0    falls CT:2
+(4, 4, 9, 1, 3) j=1 ups=1 kappa=3 ts=[0] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls VZ:2
+    D1g1e0    falls VZ:2
+(4, 6, 10, 1, 2) j=2 ups=2 kappa=2 ts=[1] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=1, c=1, kappa=2, chain [9, 6, 4, 2]: K7 on E1 (dim 6) with E3∩B (dim 1)
+    D2g1e1    open  
+              -> (a) SAT2: KL, R3 tight d_pair=1, c=1, kappa=2, chain [9, 6, 4, 2]: K7 on E1 (dim 6) with E3∩B (dim 1)
+(4, 7, 11, 1, 2) j=2 ups=2 kappa=1 ts=[2] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=2, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4
+    D2g1e1    open  
+              -> (a) SAT2: KL, R3 tight d_pair=2, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4
+(4, 7, 11, 1, 3) j=1 ups=2 kappa=1 ts=[2] old=M:SL  lit=falls ada=falls
+    profile: RK
+(4, 8, 12, 1, 2) j=2 ups=2 kappa=0 ts=[3] old=M:K0  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+    D2g1e1    open  
+              -> (a) SAT2: KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+(4, 8, 12, 1, 3) j=1 ups=2 kappa=0 ts=[3] old=M:SL  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: c'=1: KL/SL-line, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    D2g1e1    open  
+              -> (a) SAT2: c'=1: KL/SL-line, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+(4, 8, 12, 2, 0) j=4 ups=2 kappa=0 ts=[2] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    D2g1e1    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+(4, 8, 12, 2, 1) j=3 ups=2 kappa=0 ts=[2] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    D2g1e1    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+(4, 9, 13, 2, 2) j=2 ups=2 kappa=-1 ts=[3] old=N  lit=falls ada=falls
+    profile: BR2
+(4, 10, 14, 2, 2) j=2 ups=2 kappa=-2 ts=[4] old=N  lit=falls ada=falls
+    profile: BR2
+(5, 5, 10, 0, 3) j=0 ups=1 kappa=5 ts=[0] old=N  lit=open ada=open
+    D1g0e0    open  ZL:2  surv(q,t)=[(4, 0)] dimS=[1, 2]
+              -> (c) S1-c: delta=0, s=3, l-rho=0; branches q4t0:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  RP-B:1,ZL:2  surv(q,t)=[(4, 0)] dimS=[1]
+              -> (c) S1-c: delta=0, s=3, l-rho=0; branches q4t0:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(5, 6, 11, 0, 3) j=0 ups=1 kappa=4 ts=[1] old=N  lit=open ada=open
+    D1g0e0    falls S43:2,ZL:2
+    D1g1e0    open  RP-B:1,ZL:2  surv(q,t)=[(4, 1)] dimS=[1]
+              -> (c) S1-c: delta=0, s=3, l-rho=1; branches q4t1:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(5, 7, 12, 0, 3) j=0 ups=1 kappa=3 ts=[2] old=M:S1  lit=open ada=open
+    D1g0e0    falls S43:2,ZL:2
+    D1g1e0    open  RP-B:1,ZL:2  surv(q,t)=[(4, 2)] dimS=[1]
+              -> (c) S1-c: delta=0, s=3, l-rho=2; branches q4t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(5, 7, 12, 1, 1) j=2 ups=1 kappa=3 ts=[1] old=N  lit=open ada=open
+    D1g0e0    open  SJ:2  surv(q,t)=[(5, 1)] dimS=[1, 2]
+              -> (a) D1-a: delta=1, s=1, l-rho=2; branches q5t1:a (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  HH:1,SJ:2  surv(q,t)=[(5, 1)] dimS=[1]
+              -> (a) D1-a: delta=1, s=1, l-rho=2; branches q5t1:a (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(5, 7, 12, 1, 2) j=1 ups=1 kappa=3 ts=[1] old=N  lit=open ada=open
+    D1g0e0    open  SJ:2  surv(q,t)=[(5, 1)] dimS=[1, 2]
+              -> (a) D1-a: delta=1, s=2, l-rho=2; branches q5t1:a (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  HH:1,SJ:2  surv(q,t)=[(5, 1)] dimS=[1]
+              -> (a) D1-a: delta=1, s=2, l-rho=2; branches q5t1:a (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(5, 8, 12, 0, 3) j=0 ups=2 kappa=3 ts=[2] old=N  lit=falls ada=falls
+    profile: RK
+(5, 8, 13, 1, 1) j=2 ups=1 kappa=2 ts=[2] old=N  lit=open ada=open
+    D1g0e0    open  HH:2  surv(q,t)=[(4, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=1, l-rho=3; branches q4t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  HH:2  surv(q,t)=[(4, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=1, l-rho=3; branches q4t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(5, 8, 13, 1, 2) j=1 ups=1 kappa=2 ts=[2] old=N  lit=open ada=open
+    D1g0e0    open  HH:2  surv(q,t)=[(4, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=2, l-rho=3; branches q4t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  HH:2  surv(q,t)=[(4, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=2, l-rho=3; branches q4t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(5, 9, 13, 1, 1) j=2 ups=2 kappa=2 ts=[2] old=N  lit=open ada=open
+    D1g0e0    falls CT:2
+    D1g1e0    falls CT:2
+    D2g0e2    open  
+              -> (c) SAT2-open: KL, R3 tight d_pair=2, c=1, kappa=2, chain [9, 5, 3]: no K7 end
+    D2g1e1    open  
+              -> (c) SAT2-open: KL, R3 tight d_pair=2, c=1, kappa=2, chain [9, 5, 3]: no K7 end
+    D2g2e0    open  
+              -> (c) SAT2-open: KL, R3 tight d_pair=2, c=1, kappa=2, chain [9, 5, 3]: no K7 end
+(5, 9, 14, 1, 1) j=2 ups=1 kappa=1 ts=[2, 3] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls CT:4
+    D1g1e0    falls CT:4
+(5, 9, 14, 1, 2) j=1 ups=1 kappa=1 ts=[3] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls CT:2
+    D1g1e0    falls CT:2
+(5, 9, 14, 2, 0) j=3 ups=1 kappa=1 ts=[2] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls CT:2
+    D1g1e0    falls CT:2
+(5, 9, 14, 2, 1) j=2 ups=1 kappa=1 ts=[2] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls CT:2
+    D1g1e0    falls CT:2
+(5, 10, 14, 1, 1) j=2 ups=2 kappa=1 ts=[3] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=3, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3
+    D2g1e1    open  
+              -> (a) SAT2: KL, R3 tight d_pair=3, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3
+(5, 10, 14, 1, 2) j=1 ups=2 kappa=1 ts=[3] old=M:SL  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: c'=1: SL-line, R3 tight d_pair=3, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    D2g1e1    open  
+              -> (a) SAT2: c'=1: SL-line, R3 tight d_pair=3, c=1, kappa=1, n=5: KQ gives dim E2 >= 4, W2 gives <= 3; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+(6, 7, 13, 0, 2) j=0 ups=0 kappa=5 ts=[1] old=N  lit=falls ada=falls
+    D0g0e0    falls Q20(m+l=15)   [adapted: falls AZ1(3m-l=17 <= 2d <= 12),Q20(m+l=15)]
+(6, 8, 13, 0, 2) j=0 ups=1 kappa=5 ts=[1] old=N  lit=open ada=open
+    D0g0e0    falls Q20(m+l=16)
+    D1g0e0    open  SJ:2  surv(q,t)=[(5, 1), (6, 1)] dimS=[1, 2]
+              -> (b) S2-g0: j=0, s=2, gamma=0, moving two-kernel (Astra §2.1, dim ker E <= 2)
+    D1g1e0    open  SJ:2  surv(q,t)=[(5, 1), (6, 1)] dimS=[1, 2]
+              -> (a) S2-g1: j=0, s=2, gamma=1 (antigravity m8 Nr. 5-7, branch gamma=1)
+(6, 8, 14, 0, 2) j=0 ups=0 kappa=4 ts=[1, 2] old=N  lit=falls ada=falls
+    D0g0e0    falls Q20(m+l=16)
+(6, 9, 14, 0, 2) j=0 ups=1 kappa=4 ts=[2] old=N  lit=open ada=open
+    D0g0e0    falls Q20(m+l=17)
+    D1g0e0    open    surv(q,t)=[(4, 2), (5, 2), (6, 2)] dimS=[1, 2]
+              -> (b) S2-g0: j=0, s=2, gamma=0, moving two-kernel (Astra §2.1, dim ker E <= 2)
+    D1g1e0    open    surv(q,t)=[(4, 2), (5, 2), (6, 2)] dimS=[1, 2]
+              -> (a) S2-g1: j=0, s=2, gamma=1 (antigravity m8 Nr. 5-7, branch gamma=1)
+(6, 9, 15, 0, 2) j=0 ups=0 kappa=3 ts=[2, 3] old=N  lit=falls ada=falls
+    D0g0e0    falls Q20(m+l=17)
+(6, 9, 15, 1, 0) j=2 ups=0 kappa=3 ts=[2] old=N  lit=falls ada=falls
+    D0g0e0    falls STR(3m-l=15 < 3d <= 15)
+(6, 9, 15, 1, 1) j=1 ups=0 kappa=3 ts=[2] old=N  lit=falls ada=falls
+    D0g0e0    falls STR(3m-l=15 < 3d <= 15)
+(6, 10, 15, 0, 2) j=0 ups=1 kappa=3 ts=[3] old=N  lit=open ada=open
+    D0g0e0    falls Q20(m+l=18)
+    D1g0e0    open    surv(q,t)=[(4, 3), (5, 3), (6, 3)] dimS=[1, 2]
+              -> (b) S2-g0: j=0, s=2, gamma=0, moving two-kernel (Astra §2.1, dim ker E <= 2)
+    D1g1e0    open    surv(q,t)=[(4, 3), (5, 3), (6, 3)] dimS=[1, 2]
+              -> (a) S2-g1: j=0, s=2, gamma=1 (antigravity m8 Nr. 5-7, branch gamma=1)
+(6, 10, 15, 1, 0) j=2 ups=1 kappa=3 ts=[2] old=N  lit=open ada=open
+    D0g0e0    falls WS(d in [7,5])
+    D1g0e0    open  SJ:2  surv(q,t)=[(5, 2), (6, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=0, l-rho=4; branches q5t2:b q6t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  SJ:2  surv(q,t)=[(5, 2), (6, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=0, l-rho=4; branches q5t2:b q6t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(6, 10, 15, 1, 1) j=1 ups=1 kappa=3 ts=[2] old=N  lit=open ada=open
+    D0g0e0    falls WS(d in [7,5])
+    D1g0e0    open  SJ:2  surv(q,t)=[(5, 2), (6, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=1, l-rho=4; branches q5t2:b q6t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  SJ:2  surv(q,t)=[(5, 2), (6, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=1, l-rho=4; branches q5t2:b q6t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(6, 10, 16, 0, 2) j=0 ups=0 kappa=2 ts=[3, 4] old=N  lit=falls ada=falls
+    D0g0e0    falls Q20(m+l=18)
+(6, 10, 16, 1, 0) j=2 ups=0 kappa=2 ts=[2, 3] old=N  lit=falls ada=falls
+    D0g0e0    falls WS(d in [7,5])
+(6, 10, 16, 1, 1) j=1 ups=0 kappa=2 ts=[2, 3] old=N  lit=falls ada=falls
+    D0g0e0    falls WS(d in [7,5])
+(7, 9, 15, 0, 1) j=0 ups=0 kappa=6 ts=[1] old=N  lit=open ada=open
+    D0g0e0    open  
+              -> (a) K1-eq: constant, l-rho=2t (antigravity konstant, Nr. 1)
+(7, 10, 16, 0, 1) j=0 ups=0 kappa=5 ts=[2] old=N  lit=open ada=open
+    D0g0e0    open  
+              -> (b) K1-hyp: constant, gaps 2t-(l-rho) in [1] (Astra §5, Q10 fibre)
+-- m = 8: ada-falls=21, ada-open=28, class-a=30, class-b=4, class-c=15, lit-falls=21, lit-open=28, profiles=49, st-ada-falls=41, st-ada-open=49, st-lit-falls=41, st-lit-open=49, states=90
+
+================ m = 9, length 56
+(3, 3, 7, 1, 4) j=2 ups=2 kappa=2 ts=[0] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=0, c=1, kappa=2, chain [10, 8, 6, 4, 2]: K7 on E2 (dim 6) with E4∩B (dim 1)
+(3, 4, 8, 1, 4) j=2 ups=2 kappa=1 ts=[1] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=1, c=1, kappa=1, n=8: KQ gives dim E2 >= 7, W2 gives <= 6
+(3, 5, 9, 1, 4) j=2 ups=2 kappa=0 ts=[2] old=M:K0  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+(3, 5, 9, 2, 2) j=4 ups=2 kappa=0 ts=[1] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 10 with codim-2 cut: SN
+(3, 5, 9, 2, 3) j=3 ups=2 kappa=0 ts=[1] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 10 with codim-2 cut: SN
+(4, 6, 10, 1, 3) j=2 ups=2 kappa=2 ts=[1] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=1, c=1, kappa=2, chain [10, 7, 5, 3]: K7 + coordinate on E1 (dim 7) with E3∩B (dim 2)
+    D2g1e1    open  
+              -> (a) SAT2: KL, R3 tight d_pair=1, c=1, kappa=2, chain [10, 7, 5, 3]: K7 + coordinate on E1 (dim 7) with E3∩B (dim 2)
+(4, 7, 11, 1, 3) j=2 ups=2 kappa=1 ts=[2] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=2, c=1, kappa=1, n=7: KQ gives dim E2 >= 6, W2 gives <= 5
+(4, 7, 11, 1, 4) j=1 ups=2 kappa=1 ts=[2] old=M:SL  lit=falls ada=falls
+    profile: RK
+(4, 8, 12, 1, 3) j=2 ups=2 kappa=0 ts=[3] old=M:K0  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+(4, 8, 12, 2, 1) j=4 ups=2 kappa=0 ts=[2] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 9 with codim-2 cut: SN
+(4, 8, 12, 2, 2) j=3 ups=2 kappa=0 ts=[2] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 9 with codim-2 cut: SN
+(4, 9, 13, 2, 3) j=2 ups=2 kappa=-1 ts=[3] old=N  lit=falls ada=falls
+    profile: BR2,RK
+(4, 10, 14, 2, 3) j=2 ups=2 kappa=-2 ts=[4] old=N  lit=falls ada=falls
+    profile: BR2
+(5, 5, 10, 0, 4) j=0 ups=1 kappa=5 ts=[0] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls ZL:2
+    D1g1e0    falls ZL:2
+(5, 6, 11, 0, 4) j=0 ups=1 kappa=4 ts=[1] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls ZL:2
+    D1g1e0    falls ZL:2
+(5, 7, 12, 1, 2) j=2 ups=1 kappa=3 ts=[1] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls CT:2
+    D1g1e0    falls CT:2
+(5, 7, 12, 1, 3) j=1 ups=1 kappa=3 ts=[1] old=M:S1  lit=falls ada=falls
+    D1g0e0    falls VZ:2
+    D1g1e0    falls VZ:2
+(5, 9, 13, 1, 2) j=2 ups=2 kappa=2 ts=[2] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=2, c=1, kappa=2, chain [10, 6, 4, 2]: K7 on E1 (dim 6) with E3∩B (dim 1)
+    D2g1e1    open  
+              -> (a) SAT2: KL, R3 tight d_pair=2, c=1, kappa=2, chain [10, 6, 4, 2]: K7 on E1 (dim 6) with E3∩B (dim 1)
+(5, 10, 14, 1, 2) j=2 ups=2 kappa=1 ts=[3] old=M:K  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, R3 tight d_pair=3, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4
+    D2g1e1    open  
+              -> (a) SAT2: KL, R3 tight d_pair=3, c=1, kappa=1, n=6: KQ gives dim E2 >= 5, W2 gives <= 4
+(5, 10, 14, 1, 3) j=1 ups=2 kappa=1 ts=[3] old=M:SL  lit=falls ada=falls
+    profile: RK
+(5, 11, 15, 1, 2) j=2 ups=2 kappa=0 ts=[4] old=M:K0  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+    D2g1e1    open  
+              -> (a) SAT2: KL, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5
+(5, 11, 15, 1, 3) j=1 ups=2 kappa=0 ts=[4] old=M:SL  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: c'=1: KL/SL-line, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+    D2g1e1    open  
+              -> (a) SAT2: c'=1: KL/SL-line, kappa=0: G(D) in U_C (dim <= 3) < 5 = P5; c'=2: SL plane c'=2: quotient Koszul kernel 0, G(D) in U_C (dim 3) < 5
+(5, 11, 15, 2, 0) j=4 ups=2 kappa=0 ts=[3] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    D2g1e1    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+(5, 11, 15, 2, 1) j=3 ups=2 kappa=0 ts=[3] old=M:E  lit=open ada=open
+    D2g0e2    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+    D2g1e1    open  
+              -> (a) SAT2: image plane, ker H'=0, c=2, E1 invariant of dim 8 with codim-2 cut: SN
+(6, 8, 13, 0, 3) j=0 ups=1 kappa=5 ts=[1] old=N  lit=open ada=open
+    D1g0e0    open  ZL:2  surv(q,t)=[(5, 1)] dimS=[1, 2]
+              -> (b) S1-b: delta=0, s=3, l-rho=2; branches q5t1:b (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  RP-B:1,ZL:2  surv(q,t)=[(5, 1)] dimS=[1]
+              -> (b) S1-b: delta=0, s=3, l-rho=2; branches q5t1:b (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(6, 9, 14, 0, 3) j=0 ups=1 kappa=4 ts=[2] old=N  lit=open ada=open
+    D1g0e0    falls S43:2,ZL:2
+    D1g1e0    open  RP-B:1,ZL:2  surv(q,t)=[(5, 2)] dimS=[1]
+              -> (c) S1-c: delta=0, s=3, l-rho=3; branches q5t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(6, 10, 15, 0, 3) j=0 ups=1 kappa=3 ts=[3] old=M:S1  lit=open ada=open
+    D1g0e0    falls S43:2,ZL:2
+    D1g1e0    open  RP-B:1,ZL:2  surv(q,t)=[(5, 3)] dimS=[1]
+              -> (c) S1-c: delta=0, s=3, l-rho=4; branches q5t3:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(6, 10, 15, 1, 1) j=2 ups=1 kappa=3 ts=[2] old=N  lit=open ada=open
+    D1g0e0    open  SJ:2  surv(q,t)=[(6, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=1, l-rho=4; branches q6t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  HH:1,SJ:2  surv(q,t)=[(6, 2)] dimS=[1]
+              -> (c) D1-c: delta=1, s=1, l-rho=4; branches q6t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(6, 10, 15, 1, 2) j=1 ups=1 kappa=3 ts=[2] old=N  lit=open ada=open
+    D1g0e0    open  SJ:2  surv(q,t)=[(6, 2)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=2, l-rho=4; branches q6t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  HH:1,SJ:2  surv(q,t)=[(6, 2)] dimS=[1]
+              -> (c) D1-c: delta=1, s=2, l-rho=4; branches q6t2:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(6, 11, 15, 0, 3) j=0 ups=2 kappa=3 ts=[3] old=N  lit=falls ada=falls
+    profile: RK
+(6, 11, 16, 1, 1) j=2 ups=1 kappa=2 ts=[3] old=N  lit=open ada=open
+    D1g0e0    open  HH:2  surv(q,t)=[(5, 3)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=1, l-rho=5; branches q5t3:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  HH:2  surv(q,t)=[(5, 3)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=1, l-rho=5; branches q5t3:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(6, 11, 16, 1, 2) j=1 ups=1 kappa=2 ts=[3] old=N  lit=open ada=open
+    D1g0e0    open  HH:2  surv(q,t)=[(5, 3)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=2, l-rho=5; branches q5t3:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+    D1g1e0    open  HH:2  surv(q,t)=[(5, 3)] dimS=[1, 2]
+              -> (c) D1-c: delta=1, s=2, l-rho=5; branches q5t3:c (a: SPEC-t t=1 at q=rho; b: l-rho=2t=2(2q-m), Astra §4.2; c: none)
+(7, 9, 15, 0, 2) j=0 ups=0 kappa=6 ts=[1] old=N  lit=falls ada=falls
+    D0g0e0    falls Q20(m+l=18)
+(7, 10, 16, 0, 2) j=0 ups=0 kappa=5 ts=[2] old=N  lit=falls ada=falls
+    D0g0e0    falls Q20(m+l=19)
+(7, 11, 16, 0, 2) j=0 ups=1 kappa=5 ts=[2] old=N  lit=open ada=open
+    D0g0e0    open  
+              -> (c) K-other
+    D1g0e0    open  SJ:2  surv(q,t)=[(6, 2), (7, 2)] dimS=[1, 2]
+              -> (b) S2-g0: j=0, s=2, gamma=0, moving two-kernel (Astra §2.1, dim ker E <= 2)
+    D1g1e0    open  SJ:2  surv(q,t)=[(6, 2), (7, 2)] dimS=[1, 2]
+              -> (a) S2-g1: j=0, s=2, gamma=1 (antigravity m8 Nr. 5-7, branch gamma=1)
+(7, 11, 17, 0, 2) j=0 ups=0 kappa=4 ts=[2, 3] old=N  lit=open ada=open
+    D0g0e0    open  
+              -> (c) K-other
+(7, 11, 17, 1, 0) j=2 ups=0 kappa=4 ts=[2] old=N  lit=falls ada=falls
+    D0g0e0    falls WS(d in [7,6])
+(7, 11, 17, 1, 1) j=1 ups=0 kappa=4 ts=[2] old=N  lit=falls ada=falls
+    D0g0e0    falls WS(d in [7,6])
+-- m = 9: ada-falls=13, ada-open=25, class-a=24, class-b=3, class-c=12, lit-falls=13, lit-open=25, profiles=38, st-ada-falls=24, st-ada-open=39, st-lit-falls=24, st-lit-open=39, states=63
+
+================ open states by class and group, m = 8
+(a) D1-a: 4 states, 2 profiles
+      (5, 7, 12, 1, 1) D1g0e0
+      (5, 7, 12, 1, 1) D1g1e0
+      (5, 7, 12, 1, 2) D1g0e0
+      (5, 7, 12, 1, 2) D1g1e0
+(a) K1-eq: 1 states, 1 profiles
+      (7, 9, 15, 0, 1) D0g0e0
+(a) S2-g1: 3 states, 3 profiles
+      (6, 8, 13, 0, 2) D1g1e0
+      (6, 9, 14, 0, 2) D1g1e0
+      (6, 10, 15, 0, 2) D1g1e0
+(a) SAT2: 22 states, 13 profiles
+      (3, 3, 7, 1, 3) D2g0e2
+      (3, 3, 7, 1, 3) D2g1e1
+      (3, 4, 8, 1, 3) D2g0e2
+      (3, 5, 9, 1, 3) D2g0e2
+      (3, 5, 9, 2, 1) D2g0e2
+      (3, 5, 9, 2, 2) D2g0e2
+      (4, 6, 10, 1, 2) D2g0e2
+      (4, 6, 10, 1, 2) D2g1e1
+      (4, 7, 11, 1, 2) D2g0e2
+      (4, 7, 11, 1, 2) D2g1e1
+      (4, 8, 12, 1, 2) D2g0e2
+      (4, 8, 12, 1, 2) D2g1e1
+      (4, 8, 12, 1, 3) D2g0e2
+      (4, 8, 12, 1, 3) D2g1e1
+      (4, 8, 12, 2, 0) D2g0e2
+      (4, 8, 12, 2, 0) D2g1e1
+      (4, 8, 12, 2, 1) D2g0e2
+      (4, 8, 12, 2, 1) D2g1e1
+      (5, 10, 14, 1, 1) D2g0e2
+      (5, 10, 14, 1, 1) D2g1e1
+      (5, 10, 14, 1, 2) D2g0e2
+      (5, 10, 14, 1, 2) D2g1e1
+(b) K1-hyp: 1 states, 1 profiles
+      (7, 10, 16, 0, 1) D0g0e0
+(b) S2-g0: 3 states, 3 profiles
+      (6, 8, 13, 0, 2) D1g0e0
+      (6, 9, 14, 0, 2) D1g0e0
+      (6, 10, 15, 0, 2) D1g0e0
+(c) D1-c: 8 states, 4 profiles
+      (5, 8, 13, 1, 1) D1g0e0
+      (5, 8, 13, 1, 1) D1g1e0
+      (5, 8, 13, 1, 2) D1g0e0
+      (5, 8, 13, 1, 2) D1g1e0
+      (6, 10, 15, 1, 0) D1g0e0
+      (6, 10, 15, 1, 0) D1g1e0
+      (6, 10, 15, 1, 1) D1g0e0
+      (6, 10, 15, 1, 1) D1g1e0
+(c) S1-c: 4 states, 3 profiles
+      (5, 5, 10, 0, 3) D1g0e0
+      (5, 5, 10, 0, 3) D1g1e0
+      (5, 6, 11, 0, 3) D1g1e0
+      (5, 7, 12, 0, 3) D1g1e0
+(c) SAT2-open: 3 states, 1 profiles
+      (5, 9, 13, 1, 1) D2g0e2
+      (5, 9, 13, 1, 1) D2g1e1
+      (5, 9, 13, 1, 1) D2g2e0
+
+================ open states by class and group, m = 9
+(a) S2-g1: 1 states, 1 profiles
+      (7, 11, 16, 0, 2) D1g1e0
+(a) SAT2: 23 states, 16 profiles
+      (3, 3, 7, 1, 4) D2g0e2
+      (3, 4, 8, 1, 4) D2g0e2
+      (3, 5, 9, 1, 4) D2g0e2
+      (3, 5, 9, 2, 2) D2g0e2
+      (3, 5, 9, 2, 3) D2g0e2
+      (4, 6, 10, 1, 3) D2g0e2
+      (4, 6, 10, 1, 3) D2g1e1
+      (4, 7, 11, 1, 3) D2g0e2
+      (4, 8, 12, 1, 3) D2g0e2
+      (4, 8, 12, 2, 1) D2g0e2
+      (4, 8, 12, 2, 2) D2g0e2
+      (5, 9, 13, 1, 2) D2g0e2
+      (5, 9, 13, 1, 2) D2g1e1
+      (5, 10, 14, 1, 2) D2g0e2
+      (5, 10, 14, 1, 2) D2g1e1
+      (5, 11, 15, 1, 2) D2g0e2
+      (5, 11, 15, 1, 2) D2g1e1
+      (5, 11, 15, 1, 3) D2g0e2
+      (5, 11, 15, 1, 3) D2g1e1
+      (5, 11, 15, 2, 0) D2g0e2
+      (5, 11, 15, 2, 0) D2g1e1
+      (5, 11, 15, 2, 1) D2g0e2
+      (5, 11, 15, 2, 1) D2g1e1
+(b) S1-b: 2 states, 1 profiles
+      (6, 8, 13, 0, 3) D1g0e0
+      (6, 8, 13, 0, 3) D1g1e0
+(b) S2-g0: 1 states, 1 profiles
+      (7, 11, 16, 0, 2) D1g0e0
+(c) D1-c: 8 states, 4 profiles
+      (6, 10, 15, 1, 1) D1g0e0
+      (6, 10, 15, 1, 1) D1g1e0
+      (6, 10, 15, 1, 2) D1g0e0
+      (6, 10, 15, 1, 2) D1g1e0
+      (6, 11, 16, 1, 1) D1g0e0
+      (6, 11, 16, 1, 1) D1g1e0
+      (6, 11, 16, 1, 2) D1g0e0
+      (6, 11, 16, 1, 2) D1g1e0
+(c) K-other: 2 states, 2 profiles
+      (7, 11, 16, 0, 2) D0g0e0
+      (7, 11, 17, 0, 2) D0g0e0
+(c) S1-c: 2 states, 2 profiles
+      (6, 9, 14, 0, 3) D1g1e0
+      (6, 10, 15, 0, 3) D1g1e0
+
