@@ -8215,3 +8215,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
 - Verbrauch: ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunter Teil: Methodenradar Schur-Produkte
+
+- Neuer Auftrag: `erkundung/radar/auftrag-fable-schur-stabilitaet.md` (Fable, Claude-App). Gefragt wird, ob Schur-Produkte und lineare Stabilitätssätze die vier Engpässe lösen: ⟨4,2,6⟩ und ⟨4,2,7⟩ bei großem Schlupf, ⟨5,2,5⟩, Stapleton bei p = 3 und die Steigung über 6. Grundlage ist die Beobachtung, dass die koordinatenweisen Produkte der Normalform Schur-Produkte von Codes sind. Justus hat sich die Methodenfrage gewünscht.
+- `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
