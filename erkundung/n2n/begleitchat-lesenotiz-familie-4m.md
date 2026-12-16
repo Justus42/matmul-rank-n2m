@@ -334,3 +334,23 @@ Offen bleiben die Zustände der Tabelle in §7.
 **Wichtig für die Gegenlesung:** Astra stellt in Paket A §5 fest, dass die allgemeine Schranke **e ≤ 1 bei γ = 1, dim S = 2** aus der Vorsortierung §2.2 nicht begründet ist. Für m = 9 leitet Neon (#1340, Prüfpunkt 6, Punkt 4) sie konkret über den Container her, also nicht über diese allgemeine Schranke. Zu prüfen bleibt, ob einer der Ausschlüsse bei m = 8, 9 oder in der Vorsortierung von m = 6, 7 die allgemeine Fassung benutzt.
 
 **Stand m = 6, 7:** SAT2 ist geschlossen. Aus den Paketen A und B bleiben etwa 20 Zustände offen. Zurückgestellt bleiben SAT2-open, UNSAT2 und Δ ≥ 3 (Vorsortierung §4.4).
+
+## Nachtrag 16.12.2026, 12 Uhr: Werkzeuge für allgemeines n; nächste Schritte
+
+**Opus** (`opus-werkzeuge-n2m-allgemein.md`, #1348, mit Programm): Die Werkzeugtabelle liegt jetzt für allgemeines n vor. An diesen Stellen ist n = 4 wesentlich:
+- die Klein-Quadrik;
+- die Zahl der Ergänzungsrichtungen in WS1;
+- SPEC-t; bei n = 3 ist es leer.
+
+Die Selbstprobe bei n = 4 stimmt mit der Vorsortierung überein.
+
+**⟨5,2,5⟩:** Kein Zahlentest streicht etwas, weil s = 0 überall gilt. Ein neuer Faserschluss ZF (SPEC-t mit Gleichheit, braucht n ≥ 5) schließt 80/Δ0 und 81/Δ0. Er ist nur Prosa und nicht gegengelesen. Danach liegen 10 Zustände in Klasse (b), wo voraussichtlich ein Astra-Zähllemma auf der Hülle greift. In Klasse (c) liegen 12 Zustände, in Charakteristik 2 sind es 15.
+
+**A₁₀:** Die Übersetzung in die Normalform trägt: l = 9, s = 3, h = 7. Übrig bleibt ρ = 7. Es ergibt sich kein Ausschluss, nur Zahlen, die schon bekannt sind.
+
+Opus empfiehlt für ⟨5,2,5⟩ zwei Schritte: zuerst ZF gegenlesen, dann einen Auftrag für die Hüllenroute in Klasse (b). Für A₁₀ empfiehlt Opus keinen Angriff aus diesem Block.
+
+**Vergeben auf Wunsch von Justus:**
+- Antigravity (Neon hoch) übernimmt die rund 20 Reste der Astra-Pakete bei m = 6 und 7.
+- Opus erstellt das Gerüst einer Beweisfassung 6m + 3 für m ≥ 8, mit einem eigenen Abschnitt zu Vereinfachungen. Lean folgt erst, wenn die Geschichte stabil ist.
+- ⟨5,2,5⟩ wird zurückgestellt, bis m = 6 und 7 entschieden sind, weil das Codex-Kontingent knapp ist.
