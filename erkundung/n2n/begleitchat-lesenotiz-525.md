@@ -50,3 +50,16 @@ Vom Begleitchat neu laufen lassen: Das Zählprogramm in §6 gibt dieselbe Ausgab
 
 **Opus** (`opus-gegenlesung-525-rest-tv.md`, #1292): Beide Berichte tragen. Bei keinem Prüfpunkt aus §5 fand Opus eine Lücke, nötig waren nur Präzisierungen. Bericht V schließt genau die Lücke L1 aus der ersten Gegenlesung. Beide Zählprogramme liefen unverändert, ein drittes, unabhängig geschriebenes Programm ergibt dieselbe Restliste. Bei 2 ≠ 0 bleiben 9 Profile (10, 52, 63, 71, 75, 78, 80, 81, 82), in Charakteristik 2 kommt ID 21 hinzu. Nach Zuständen (ID, Δ, γ, η₁, η₂) sind es 24 bzw. 27.
 **Stand:** 47 → 10 ist damit gegengelesen. R ≥ 39 bleibt offen.
+
+## Nachtrag 16.12.2026, 13:40: Astra, Werkzeug ohne Rückkehrkern
+
+**Astra** (`codex-astra-werkzeug-s0.md`, #1366, nur Prosa, nicht gegengelesen). Neues Lemma: Auf jedem über k(z) definierten p × b-Rechteck mit p, b ≥ 3 hat die tatsächliche Produktauswertung Rang ≥ p + b. Das folgt aus der gemischten Brent-Identität auf einem bewegten 3 × 3-Rechteck.
+
+**⟨5,2,5⟩, Länge 38:** Von 24 Zuständen (27 in Charakteristik 2) bleiben **drei**:
+- 71 mit γ = 0,
+- 75,
+- der Zweig κ = 2 von 82.
+
+Gelänge auch dort ein Ausschluss, wäre R(⟨5,2,5⟩) ≥ 39 hergeleitet.
+
+Bei m = 6 fällt zusätzlich (5,8,12,0,1) mit Δ = 1, γ = 0. In drei weiteren Zuständen fällt der Zweig mit vollem Faserbild. Zur Nebenfrage e ≤ 1: Ein lokales Blockmodell mit e = 2 erfüllt beide Paarungsformeln, seine Gewichte stammen aber nicht von einem konstanten W. Für echte Zerlegungen bleibt die Frage offen.
