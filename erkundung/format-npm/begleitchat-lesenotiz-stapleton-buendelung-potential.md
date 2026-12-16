@@ -70,3 +70,14 @@ Für die Neuheitsformulierung von (KD)/(K-DG) wichtig: AG §4.2 ist zu weit gefa
 - **Rest:** etwa 900–1 750 Zeilen in 2–3 Läufen, die Unsicherheit liegt fast ganz in E5 (⟨4,3,m⟩).
 
 E5 ist vergeben (`auftrag-opus-lean-stapleton-plus-eins-e5.md`).
+
+## Nachtrag 16.12.2026, 17:50: Nazarov ist schon gelesen; Drittlesung, Stufe-17-Entwurf
+
+- **Nazarov 2023.** Die Literaturwache zu ⟨4,4,5⟩ und Geminis Priorisierung führen Nazarov als offen. Er ist aber seit dem 15.12. aus dem PDF gelesen (`erkundung/literatur/begleitchat-lesung-nazarov-2023.md`). Seine Schranke hat die Form (n+s−1)(1 + 1/(f−1))·m, gilt nur über endlichen Körpern und hat kein Zusatzglied. Für ⟨4,4,5⟩ über 𝔽₂, nachgerechnet vom Begleitchat:
+  - (n,s,m) = (4,4,5): f = 225/13, Steigung 7·225/212, also R ≥ ⌈37,15⌉ = 38;
+  - (n,s,m) = (4,5,4): f = 465/14, also R ≥ ⌈32,99⌉ = 33.
+
+  Das liegt unter Bläsers 41. Auf die Neuheit von 44 hat Nazarov also keinen Einfluss, ebenso wenig auf Stapleton + 1 und + 2.
+- **Drittlesung** von (KD), (K-DG) und ⟨4,4,5⟩ ≥ 44: nach Entscheidung von Justus durch GPT 6.2 Sol über Codex, ohne Kenntnis der Opus-Lesung (`auftrag-sol-drittlesung-stapleton-plus-zwei.md`).
+- **Stufe 17:** Entwurf `erkundung/stufe17-protokollentwurf.md` für Yang + 1 und Stapleton + 1 im Hauptbaum. Start erst, wenn E5 und E6 stehen. Stapleton + 2 und ⟨5,2,5⟩ ≥ 39 sind nicht Teil davon.
+- **⟨5,2,5⟩ ≥ 39 und Lean:** Zustand 71 braucht die Klassifikation der Flächen minimalen Grades in ℙ⁴. Dafür hat Mathlib nichts. Für Lean und Palomar bräuchte es einen elementareren Weg für 71, sonst bleibt die Schranke Prosa.

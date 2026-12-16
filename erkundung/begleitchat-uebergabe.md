@@ -180,4 +180,5 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
   - #1380: Lean E4 baut.
   - #1381: ⟨5,2,5⟩ ≥ 39, von Opus gegengelesen, relativ zu L1–L3.
 
-  Vergeben: L1–L3 an der Quelle an ChatGPT, Lean E5 an Opus. Vorschläge: Literaturwache ⟨5,2,5⟩ ≥ 39; Nebenbefund Eigenvektorform (m = 6) zur Lesung außerhalb von Claude. Nächster LOG-Teil: der 612.
+  Vergeben: L1–L3 an der Quelle an ChatGPT, Lean E5 an Opus. Vorschläge: Literaturwache ⟨5,2,5⟩ ≥ 39; Nebenbefund Eigenvektorform (m = 6) zur Lesung außerhalb von Claude. Nächster LOG-Teil: der 612 (vergeben).
+- **16.12., 17:50:** Justus hat Geminis Priorisierung geteilt: festigen statt verbreitern, zuerst das Bündel Yang + 1 / Stapleton + 1. Nazarov ist schon gelesen (15.12.) und unschädlich. Justus: Drittlesung Stapleton + 2 durch GPT 6.2 Sol (Codex), Lille-Körperprüfung durch Opus und Entwurf Stufe 17 (`erkundung/stufe17-protokollentwurf.md`, Start nach E5 und E6). ⟨5,2,5⟩ ≥ 39: Für Lean fehlt in Mathlib die Klassifikation der Flächen minimalen Grades. Nächster LOG-Teil: der 613.
