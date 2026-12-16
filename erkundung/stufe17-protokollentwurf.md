@@ -31,6 +31,16 @@ Justus möchte alle vier Teile im Eintrag haben. Wie realistisch das ist, wird i
   - (a) Kern jetzt, Ausbau als zweiter Eintrag;
   - (b) warten.
 
+**Stand 16.12., 20:15:**
+- Der Pappus-Eintrag ist registriert (PALOMAR-2026-12-16-000056 v1). Die Warteschlange des Repos ist damit frei.
+- **Vor der Portierung** ist eine Aufräumrunde durch Opus vorgemerkt, nach Etappe 2 von ⟨3,3,m⟩:
+  - die Kopien aus `paket-n4` zusammenführen;
+  - ungenutzte Sätze entfernen;
+  - Namen vereinheitlichen, etwa `kerR`/`commonKer`;
+  - die Aussagen-Datei glätten.
+
+  Codex und Astra sind dafür nicht vorgesehen.
+
 ## Neuer Abschnitt für Abschnitt 3: Stufe 17
 
 ### Stufe 17: Yang + 1 und Stapleton + 1 für ⟨n,p,m⟩ im Hauptbaum
