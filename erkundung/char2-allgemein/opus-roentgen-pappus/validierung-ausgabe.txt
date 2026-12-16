@@ -1,0 +1,5 @@
+(1) formula dim K_G = kappa + lifted: mismatches 0
+(2) planted gamma recovered by the linear solver: True  solution space dim 8
+(3) m=14: lines carrying a rank-one element of V1: 388
+    planes all of whose lines carry rank-one elements: 1958  max dim K_G among them 4
+    planes with dim K_G >= 4: d_G and t = dim chi(G): [(0, 0)]

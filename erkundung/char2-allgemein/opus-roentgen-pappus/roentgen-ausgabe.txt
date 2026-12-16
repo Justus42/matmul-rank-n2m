@@ -1,0 +1,18 @@
+scheme 3x2x13-r64-gf3-new.json m 13 r 64
+ frame {'s': None, 'zero_a': 17, 'dimM': 64, 'dimB': 25, 'dimV1': 8, 'g': 17, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 13, 's_W': 0, 'dimI': 0, 'rhoJ': 31, 'v': 0, 'hstar': 31, 'x': 8}
+ frame {'s': 0, 'zero_a': 17, 'dimM': 64, 'dimB': 25, 'dimV1': 8, 'g': 17, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 13, 's_W': 0, 'dimI': 0, 'rhoJ': 31, 'v': 0, 'hstar': 31, 'x': 8}
+ frame {'s': 1, 'zero_a': 16, 'dimM': 64, 'dimB': 25, 'dimV1': 9, 'g': 16, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 13, 's_W': 0, 'dimI': 0, 'rhoJ': 30, 'v': 0, 'hstar': 30, 'x': 8}
+ frame {'s': 2, 'zero_a': 0, 'dimM': 64, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+ generic frame over GF(729) {'s': 100, 'zero_a': 0, 'dimM': 64, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+ generic frame over GF(729) {'s': 96, 'zero_a': 0, 'dimM': 64, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+ generic frame over GF(729) {'s': 581, 'zero_a': 0, 'dimM': 64, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+ canonical quotient G0=ker chi: dim 4  dim K_G0 7  d_G0 3  delta_G0 = K-d = 4  projected rank r-3j-d = 49 for <3,2,9>
+ d_G over all 797161 lines: {0: 797052, 1: 109}, max 1
+   lines with d_G=1 by t=dim chi(G): {1: 106, 0: 3}
+ goal 5a: (rk u_t, rk v_t, rk w_t) distribution: {(1, 1, 2): 4, (1, 1, 3): 46, (2, 2, 3): 14}
+ goal 5b: frame s=None  dim J*P_k, k=0..3: [13, 8, 8, 8]
+ goal 5b: frame s=0  dim J*P_k, k=0..3: [13, 8, 8, 8]
+ goal 5b: frame s=1  dim J*P_k, k=0..3: [13, 9, 9, 9]
+ goal 5b: frame s=2  dim J*P_k, k=0..3: [13, 25, 39, 39]
+ goal 5b: generic s in GF(729): dim J*P_k: [13, 25, 39, 39]
+ goal 5b: generic s in GF(729): dim J*P_k: [13, 25, 39, 39]

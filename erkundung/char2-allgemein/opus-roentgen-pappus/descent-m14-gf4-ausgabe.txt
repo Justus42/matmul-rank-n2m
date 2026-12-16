@@ -1,0 +1,10 @@
+3x2x14-r69-gf4-m7.json GF(4) m=14 r=69 frame s=2: g=0 n=3 k=9 L=18 dimG0=5 ; target d_G >= 4 (j=2) for 59 at m=12
+  Y = (id⊗chi)(V1) symmetric in the two A-factors: True ; dim Y = L = 18 (dim SymInv^2(A)⊗B_H = 18)
+  t=0: 5797 subspaces D of G0 (dim 2); kappa(D) histogram {0: 3500, 1: 2173, 2: 122, 3: 2}; D with kappa(D)+0 >= 4: 0
+    t=0 exact d_G over candidates: {}
+  t=1: 341 subspaces D of G0 (dim 1); kappa(D) histogram {0: 328, 1: 13}; D with kappa(D)+1 >= 4: 0
+    t=1: families (D, pure U_H) with full lift: 0, candidate G: 0  (0.2s)
+  t=2: 1 subspaces D of G0 (dim 0); kappa(D) histogram {0: 1}; D with kappa(D)+3 >= 4: 0
+    t=2: families (D, pure U_H) with full lift: 0, candidate G: 0  (0.0s)
+  candidate statistics (t, dim K_G, d_G): {}
+  RESULT: subspaces with d_G >= 4: 0 ; D needing separate treatment: 0

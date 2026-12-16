@@ -1,0 +1,5 @@
+line g 0000000000001 d_G 1 stored rank 60 Brent mismatches after reload 0
+file 3x2x12-r60-gf3-projektion.json sha256 6f9a8ad442f8827d365a01c07bc0b3c87395f6dd04719d98186210fd08e8c635
+n,k,m,r,p 3 2 12 60 3  zero terms 0
+unit-pair checks 144 failed 0  random checks 200 failed 0
+types [((1, 1), 46), ((2, 1), 1), ((2, 2), 13)]  Delta_A 2  Delta_B 1  5m - r = 0

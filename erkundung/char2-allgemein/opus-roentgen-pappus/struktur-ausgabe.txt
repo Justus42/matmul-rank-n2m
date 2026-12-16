@@ -1,0 +1,42 @@
+3x2x13-r64-gf3-new.json GF(3) {'s': None, 'zero_a': 17, 'dimB': 25, 'dimV1': 8, 'g': 17, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 13, 's_W': 0, 'dimI': 0, 'rhoJ': 31, 'v': 0, 'hstar': 31, 'x': 8}
+3x2x13-r64-gf3-new.json GF(3) {'s': 0, 'zero_a': 17, 'dimB': 25, 'dimV1': 8, 'g': 17, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 13, 's_W': 0, 'dimI': 0, 'rhoJ': 31, 'v': 0, 'hstar': 31, 'x': 8}
+3x2x13-r64-gf3-new.json GF(3) {'s': 1, 'zero_a': 16, 'dimB': 25, 'dimV1': 9, 'g': 16, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 13, 's_W': 0, 'dimI': 0, 'rhoJ': 30, 'v': 0, 'hstar': 30, 'x': 8}
+3x2x13-r64-gf3-new.json GF(3) {'s': 2, 'zero_a': 0, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+  ext GF(729) Brent mismatches 0
+  generic {'s': 688, 'zero_a': 0, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+  generic {'s': 456, 'zero_a': 0, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+3x2x13-r64-gf4-new.json GF(4) {'s': None, 'zero_a': 17, 'dimB': 25, 'dimV1': 8, 'g': 17, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 13, 's_W': 0, 'dimI': 0, 'rhoJ': 31, 'v': 0, 'hstar': 31, 'x': 8}
+3x2x13-r64-gf4-new.json GF(4) {'s': 0, 'zero_a': 17, 'dimB': 25, 'dimV1': 8, 'g': 17, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 13, 's_W': 0, 'dimI': 0, 'rhoJ': 31, 'v': 0, 'hstar': 31, 'x': 8}
+3x2x13-r64-gf4-new.json GF(4) {'s': 1, 'zero_a': 16, 'dimB': 25, 'dimV1': 9, 'g': 16, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 13, 's_W': 0, 'dimI': 0, 'rhoJ': 30, 'v': 0, 'hstar': 30, 'x': 8}
+3x2x13-r64-gf4-new.json GF(4) {'s': 2, 'zero_a': 0, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+3x2x13-r64-gf4-new.json GF(4) {'s': 3, 'zero_a': 0, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+  ext GF(256) Brent mismatches 0
+  generic {'s': 175, 'zero_a': 0, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+  generic {'s': 229, 'zero_a': 0, 'dimB': 25, 'dimV1': 25, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 4, 's_W': 0, 'dimI': 0, 'rhoJ': 14, 'v': 3, 'hstar': 5, 'x': 8}
+3x2x14-r69-gf3-m7.json GF(3) {'s': None, 'zero_a': 18, 'dimB': 27, 'dimV1': 9, 'g': 18, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 14, 's_W': 0, 'dimI': 0, 'rhoJ': 33, 'v': 0, 'hstar': 33, 'x': 9}
+3x2x14-r69-gf3-m7.json GF(3) {'s': 0, 'zero_a': 18, 'dimB': 27, 'dimV1': 9, 'g': 18, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 14, 's_W': 0, 'dimI': 0, 'rhoJ': 33, 'v': 0, 'hstar': 33, 'x': 9}
+3x2x14-r69-gf3-m7.json GF(3) {'s': 1, 'zero_a': 18, 'dimB': 27, 'dimV1': 9, 'g': 18, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 14, 's_W': 0, 'dimI': 0, 'rhoJ': 33, 'v': 0, 'hstar': 33, 'x': 9}
+3x2x14-r69-gf3-m7.json GF(3) {'s': 2, 'zero_a': 0, 'dimB': 27, 'dimV1': 27, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 5, 's_W': 0, 'dimI': 0, 'rhoJ': 15, 'v': 3, 'hstar': 6, 'x': 9}
+  ext GF(729) Brent mismatches 0
+  generic {'s': 422, 'zero_a': 0, 'dimB': 27, 'dimV1': 27, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 5, 's_W': 0, 'dimI': 0, 'rhoJ': 15, 'v': 3, 'hstar': 6, 'x': 9}
+  generic {'s': 565, 'zero_a': 0, 'dimB': 27, 'dimV1': 27, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 5, 's_W': 0, 'dimI': 0, 'rhoJ': 15, 'v': 3, 'hstar': 6, 'x': 9}
+3x2x15-r74-gf3.json GF(3) {'s': None, 'zero_a': 19, 'dimB': 29, 'dimV1': 10, 'g': 19, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 15, 's_W': 0, 'dimI': 0, 'rhoJ': 35, 'v': 0, 'hstar': 35, 'x': 10}
+3x2x15-r74-gf3.json GF(3) {'s': 0, 'zero_a': 20, 'dimB': 29, 'dimV1': 9, 'g': 20, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 15, 's_W': 0, 'dimI': 0, 'rhoJ': 36, 'v': 0, 'hstar': 36, 'x': 10}
+3x2x15-r74-gf3.json GF(3) {'s': 1, 'zero_a': 19, 'dimB': 29, 'dimV1': 10, 'g': 19, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 15, 's_W': 0, 'dimI': 0, 'rhoJ': 35, 'v': 0, 'hstar': 35, 'x': 10}
+3x2x15-r74-gf3.json GF(3) {'s': 2, 'zero_a': 0, 'dimB': 29, 'dimV1': 29, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 6, 's_W': 0, 'dimI': 0, 'rhoJ': 16, 'v': 3, 'hstar': 7, 'x': 10}
+  ext GF(729) Brent mismatches 0
+  generic {'s': 608, 'zero_a': 0, 'dimB': 29, 'dimV1': 29, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 6, 's_W': 0, 'dimI': 0, 'rhoJ': 16, 'v': 3, 'hstar': 7, 'x': 10}
+  generic {'s': 165, 'zero_a': 0, 'dimB': 29, 'dimV1': 29, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 6, 's_W': 0, 'dimI': 0, 'rhoJ': 16, 'v': 3, 'hstar': 7, 'x': 10}
+3x2x16-r79-gf3.json GF(3) {'s': None, 'zero_a': 21, 'dimB': 31, 'dimV1': 10, 'g': 21, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 16, 's_W': 0, 'dimI': 0, 'rhoJ': 38, 'v': 0, 'hstar': 38, 'x': 11}
+3x2x16-r79-gf3.json GF(3) {'s': 0, 'zero_a': 21, 'dimB': 31, 'dimV1': 10, 'g': 21, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 16, 's_W': 0, 'dimI': 0, 'rhoJ': 38, 'v': 0, 'hstar': 38, 'x': 11}
+3x2x16-r79-gf3.json GF(3) {'s': 1, 'zero_a': 20, 'dimB': 31, 'dimV1': 11, 'g': 20, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 16, 's_W': 0, 'dimI': 0, 'rhoJ': 37, 'v': 0, 'hstar': 37, 'x': 11}
+3x2x16-r79-gf3.json GF(3) {'s': 2, 'zero_a': 0, 'dimB': 31, 'dimV1': 31, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 7, 's_W': 0, 'dimI': 0, 'rhoJ': 17, 'v': 3, 'hstar': 8, 'x': 11}
+  ext GF(729) Brent mismatches 0
+  generic {'s': 42, 'zero_a': 0, 'dimB': 31, 'dimV1': 31, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 7, 's_W': 0, 'dimI': 0, 'rhoJ': 17, 'v': 3, 'hstar': 8, 'x': 11}
+  generic {'s': 220, 'zero_a': 0, 'dimB': 31, 'dimV1': 31, 'g': 0, 'n': 3, 'k': 9, 'L': 18, 'dimG0': 7, 's_W': 0, 'dimI': 0, 'rhoJ': 17, 'v': 3, 'hstar': 8, 'x': 11}
+3x2x16-r79-gf2.json GF(2) {'s': None, 'zero_a': 20, 'dimB': 31, 'dimV1': 11, 'g': 20, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 16, 's_W': 0, 'dimI': 0, 'rhoJ': 37, 'v': 0, 'hstar': 37, 'x': 11}
+3x2x16-r79-gf2.json GF(2) {'s': 0, 'zero_a': 20, 'dimB': 31, 'dimV1': 11, 'g': 20, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 16, 's_W': 0, 'dimI': 0, 'rhoJ': 37, 'v': 0, 'hstar': 37, 'x': 11}
+3x2x16-r79-gf2.json GF(2) {'s': 1, 'zero_a': 22, 'dimB': 31, 'dimV1': 9, 'g': 22, 'n': 0, 'k': 0, 'L': 0, 'dimG0': 16, 's_W': 0, 'dimI': 0, 'rhoJ': 39, 'v': 0, 'hstar': 39, 'x': 11}
+  ext GF(256) Brent mismatches 0
+  generic {'s': 74, 'zero_a': 0, 'dimB': 31, 'dimV1': 31, 'g': 0, 'n': 5, 'k': 15, 'L': 30, 'dimG0': 1, 's_W': 0, 'dimI': 0, 'rhoJ': 17, 'v': 5, 'hstar': 2, 'x': 11}
+  generic {'s': 223, 'zero_a': 0, 'dimB': 31, 'dimV1': 31, 'g': 0, 'n': 5, 'k': 15, 'L': 30, 'dimG0': 1, 's_W': 0, 'dimI': 0, 'rhoJ': 17, 'v': 5, 'hstar': 2, 'x': 11}

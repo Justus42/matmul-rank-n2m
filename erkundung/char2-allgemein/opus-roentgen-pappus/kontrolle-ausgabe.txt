@@ -1,0 +1,10 @@
+3x2x13-r64-gf3-new.json projected schemes built and Brent-checked: 109 sizes [60]
+3x2x14-r69-gf3-m7.json projected schemes built and Brent-checked: 95 sizes [65]
+3x2x15-r74-gf3.json projected schemes built and Brent-checked: 225 sizes [70]
+3x2x16-r79-gf3.json projected schemes built and Brent-checked: 253 sizes [75]
+3x2x16-r79-gf2.json projected schemes built and Brent-checked: 81 sizes [75]
+padded scheme r 70 Brent mismatches 0
+padded: lines with d>=1 histogram {1: 207, 3: 1}
+d_G for G=e14: 3
+projected size 64 Brent mismatches 0
+corrupted scheme (one output coefficient +1): Brent mismatches 18

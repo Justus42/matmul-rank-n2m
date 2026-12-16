@@ -35,7 +35,7 @@ Ich setze a = u_t[:,0] und b = u_t[:,1] als Spalten in A = F³, dazu p = v_t[0,:
 
 Die Ausgabe Z_{xk} = X_{x0}Y_{0k} + X_{x1}Y_{1k} hat den Vektor (e,0,0,e) mit e = e_x⊗e_k, liegt also in D = ker ν. Brent ist genau die Aussage, dass jedes (e,0,0,e) die Kombination Σ_t w_t[x][k]·w(t) ist. Daraus folgt D ⊆ M. GF(4) ist kodiert durch 2 = X, 3 = X+1 und X² = X+1, als Bitpolynom (`ff.py`).
 
-**Brent-Prüfung (`scheme.brent_ok`).** Geprüft wird die volle trilineare Identität Σ_t u_t[i][j] v_t[l][k] w_t[x][y] = [i=x][k=y][j=l] auf allen Indizes, also Tensorgleichheit. Ergebnis: 0 Abweichungen für alle neun benutzten Dateien (`brent_alle.out`): GF(3) für m = 13 bis 16, GF(4) für m = 13 bis 15, dazu `-pappus` und GF(2) für m = 16. Gegenprobe: Ändert man einen einzigen Ausgabekoeffizienten, gibt es 18 Abweichungen (`kontrolle.out`).
+**Brent-Prüfung (`scheme.brent_ok`).** Geprüft wird die volle trilineare Identität Σ_t u_t[i][j] v_t[l][k] w_t[x][y] = [i=x][k=y][j=l] auf allen Indizes, also Tensorgleichheit. Ergebnis: 0 Abweichungen für alle neun benutzten Dateien (`brent_alle-ausgabe.txt`): GF(3) für m = 13 bis 16, GF(4) für m = 13 bis 15, dazu `-pappus` und GF(2) für m = 16. Gegenprobe: Ändert man einen einzigen Ausgabekoeffizienten, gibt es 18 Abweichungen (`kontrolle-ausgabe.txt`).
 
 **Beweis.** Ich habe den Beweis von Sol §1 nachgerechnet und halte ihn für richtig.
 - Π⁴ bildet M auf den Raum der projizierten Zeilen ab und D auf die Zieldiagonale D′. Π und ν kommutieren blockweise.
@@ -49,7 +49,7 @@ Die Ausgabe Z_{xk} = X_{x0}Y_{0k} + X_{x1}Y_{1k} hat den Vektor (e,0,0,e) mit e 
 **Konstruktive Prüfung (`project.py`, `kontrolle.py`).** Für G wird Y = Y′·Ann gesetzt, wobei Ann die (m − j)×m-Matrix der Funktionale ist, die auf G verschwinden. Dann gilt v_t ↦ v_t Annᵀ. Danach wird gierig eine Basis aus den projizierten Zeilen gewählt, und die neuen Ausgaben ergeben sich durch Lösen der Zielvektoren in dieser Basis. Anschließend folgt eine exakte Brent-Prüfung. Ergebnisse:
 - Alle Linien mit d_G = 1 wurden so ausgebaut, und zwar über GF(3) bei m = 13, 14, 15, 16 (109, 95, 225 und 253 Linien) und über GF(2) bei m = 16 (81 Linien). Jedes dieser Verfahren besteht die Prüfung. Jedes hat genau r − 4 Produkte, also 60, 65, 70, 75 und 75.
 - Synthetische Probe mit d_G = 3: Das 64er-Verfahren wird um eine naive vierzehnte Spalte mit 6 Produkten erweitert, r = 70. Der Linienscan findet genau eine Linie mit d_G = 3, nämlich G = e₁₄. Der Ausbau liefert 64 Produkte und besteht die Prüfung. Der Scan erkennt also d_G ≥ 2, wenn es vorkommt.
-- Unabhängige Gegenprobe mit dem Repo-Prüfer: Das Verfahren aus der Linie g = e₁₃ beim 64er-Verfahren ist als `3x2x12-r60-gf3-projektion.json` abgelegt. `begleitchat-pruefung-json.py` meldet 144 Einheitspaare und 200 Zufallsproben, jeweils ohne Fehler, und 5m − r = 0 (`beispiel.out`).
+- Unabhängige Gegenprobe mit dem Repo-Prüfer: Das Verfahren aus der Linie g = e₁₃ beim 64er-Verfahren ist als `3x2x12-r60-gf3-projektion.json` abgelegt. `begleitchat-pruefung-json.py` meldet 144 Einheitspaare und 200 Zufallsproben, jeweils ohne Fehler, und 5m − r = 0 (`beispiel-ausgabe.txt`).
 
 ## 2. Positivkontrolle: Linien bei m = 14, 15, 16
 
@@ -69,7 +69,7 @@ Die Ausgabe Z_{xk} = X_{x0}Y_{0k} + X_{x1}Y_{1k} hat den Vektor (e,0,0,e) mit e 
 | 3x2x16-r79-pappus | GF(3) | 16 | 79 | 21 523 360 | 21 523 107 | 253 | 0 |
 | 3x2x16-r79-gf2 | GF(2) | 16 | 79 | 65 535 | 65 454 | 81 | 0 |
 
-(Ausgaben: `lines-gf3-gf2.out`, `lines-gf4.out`.)
+(Ausgaben: `lines-gf3-gf2-ausgabe.txt`, `lines-gf4-ausgabe.txt`.)
 
 **Befund.** In keiner Datei gibt es eine Linie mit d_G ≥ 2. Der Ausbau nach Lemma 1 erreicht also nie die bekannten Zielwerte 64, 69 und 74, sondern bestenfalls 5(m − 1). Ein Widerspruch zu Lemma 1 ist das nicht: Lemma 1 sagt nur, wie viele Zeilen die Projektion übrig lässt. Dass die Pappus-Familie längs einer Spalte nicht „vererbt“, passt zu §4. Die Verfahren sind A-Profile mit L = 18, und für diesen Typ folgert Sol §4.1 schon aus der Prosa d_G ≤ 1 für jede Linie, allerdings dort bei m = 10. Wenn man §4.1 von m = 10 auf allgemeines m überträgt, was ich nicht geprüft habe, bestätigt die Rechnung die Aussage an den Daten. Für den GF(2)-Fall m = 16 ist der Rahmen ein anderer, siehe §4. Das Ergebnis d_G ≤ 1 gilt dort trotzdem.
 
@@ -89,7 +89,7 @@ Ich rechne im Rahmen s = 2, also mit a′ = a + 2b und q′ = q − 2p. Dort ist
 
   dim K_G = κ(D) + dim{ y ∈ Y_U : (id⊗σ)(y) ∈ V₁ + A⊗D }.
 
-Dabei ist κ(D) = dim(V₁ ∩ A⊗D), Y = (id⊗χ)(V₁), Y_U = (A⊗U_H) ∩ Y, und σ: U_H → G ist die Umkehrung von χ auf einem Komplement von D in G. Beweis: Die Abbildung K_G → Y_U, z ↦ (id⊗χ)z, hat den Kern V₁ ∩ A⊗D. Ihr Bild sind genau die y, deren Lift modulo A⊗D in V₁ liegt. Das ist (P) aus Sol §3.1 in exakter Form. Geprüft an zufälligen G mit t = 1, 2, 3 (bis zu 60 Versuche, ausgelassen werden Versuche mit zu kleinem Rang), ohne Abweichung (`validierung.out` (1)).
+Dabei ist κ(D) = dim(V₁ ∩ A⊗D), Y = (id⊗χ)(V₁), Y_U = (A⊗U_H) ∩ Y, und σ: U_H → G ist die Umkehrung von χ auf einem Komplement von D in G. Beweis: Die Abbildung K_G → Y_U, z ↦ (id⊗χ)z, hat den Kern V₁ ∩ A⊗D. Ihr Bild sind genau die y, deren Lift modulo A⊗D in V₁ liegt. Das ist (P) aus Sol §3.1 in exakter Form. Geprüft an zufälligen G mit t = 1, 2, 3 (bis zu 60 Versuche, ausgelassen werden Versuche mit zu kleinem Rang), ohne Abweichung (`validierung-ausgabe.txt` (1)).
 
 (iii) **(P2):** dim Y_U ≤ t(t+1)/2, mit Gleichheit nur für U_H = A_t⊗b. Den Prosabeweis aus Sol §3.2 habe ich nachgerechnet und halte ihn für richtig:
 - Die Cartan-Abschätzung ergibt dim U_H^(1) ≤ dim U₁ + dim U₂ + dim U₃.
@@ -100,7 +100,7 @@ Maschinell geprüft habe ich (P2) nicht. Benutzt wird es für die Schranke bei t
 
 (iv) **Filter (F).** Ein G kommt nur infrage, wenn κ(D) + t(t+1)/2 ≥ 2j ist. Ich zähle für jedes t alle D ⊆ G₀ der Dimension j − t vollständig auf und berechne κ(D) exakt. Die Bedingung „ganz Y_U liftet“ ist linear im Lift γ: U_H → G₀/D und wird exakt gelöst. Jede Lösung würde anschließend exakt ausgewertet, mit d_G = dim(B ∩ (A⊗G)³).
 
-Validierung des linearen Lösers: Ich pflanze in V₁ künstlich den Lift von Sym²(A)⊗b längs eines zufälligen Graphen ein. Der Löser findet das eingepflanzte γ (`validierung.out` (2)).
+Validierung des linearen Lösers: Ich pflanze in V₁ künstlich den Lift von Sym²(A)⊗b längs eines zufälligen Graphen ein. Der Löser findet das eingepflanzte γ (`validierung-ausgabe.txt` (2)).
 
 ### 3.3 69er-Verfahren, Ebenen (j = 2, Ziel d_G ≥ 4)
 
@@ -112,12 +112,12 @@ Im Rahmen s = 2 gilt g = 0, n = 3, k = 9, L = 18 und dim G₀ = 5.
 | GF(4) | {0: 3500, 1: 2173, 2: 122, 3: 2} | {0: 328, 1: 13} | unmöglich |
 
 - Über GF(3) gibt es genau einen Kandidaten. Das ist die Ebene D ⊆ G₀ mit κ = 4. Für sie ist exakt d_G = 0, also δ_G = 4.
-- Sonst gibt es keine Kandidaten, also keine Ebene mit d_G ≥ 4 (`descent-m14-gf3.out`, `descent-m14-gf4.out`).
+- Sonst gibt es keine Kandidaten, also keine Ebene mit d_G ≥ 4 (`descent-m14-gf3-ausgabe.txt`, `descent-m14-gf4-ausgabe.txt`).
 
 **Unabhängige Gegenprobe über GF(3), ohne χ und ohne (P2).** Aus dim K_G ≥ 4 folgt, dass jede der vier Linien von G ein Rang-eins-Element a⊗g von V₁ trägt.
 - 388 Linien tragen ein solches Element.
 - Diese Linien spannen 1958 Ebenen auf, deren sämtliche Linien in dieser Menge liegen.
-- Unter diesen Ebenen ist dim K_G höchstens 4. Den Wert 4 erreicht genau eine Ebene: sie liegt in G₀ (t = 0) und hat d_G = 0 (`validierung.out` (3)).
+- Unter diesen Ebenen ist dim K_G höchstens 4. Den Wert 4 erreicht genau eine Ebene: sie liegt in G₀ (t = 0) und hat d_G = 0 (`validierung-ausgabe.txt` (3)).
 
 Das stimmt mit dem χ-Filter überein.
 
@@ -130,7 +130,7 @@ Im Rahmen s = 2 gilt g = 0, n = 3, k = 9, L = 18 und dim G₀ = 6.
 | GF(3) | {2: 26874, 3: 6330, 4: 644, 5: 32} | {0: 6930, 1: 3360, 2: 655, 3: 65, 4: 1} | {0: 337, 1: 23, 2: 4} | 13 reine Fasern A⊗b, Liftsystem (free) ohne Lösung |
 | GF(4) | {2: 351792, 3: 24524, 4: 484, 5: 5} | {0: 77084, 1: 15481, 2: 518, 3: 10} | {0: 1338, 1: 27} | 21 reine Fasern, ohne Lösung |
 
-- Kein G erreicht d_G ≥ 6 (`descent-m15-gf3.out`, `descent-m15-gf4.out`).
+- Kein G erreicht d_G ≥ 6 (`descent-m15-gf3-ausgabe.txt`, `descent-m15-gf4-ausgabe.txt`).
 - Bei t = 3 ist der einzige überhaupt mögliche Typ der vollständig transversale „free“-Typ aus Sol §4.3. Ihn schließt das lineare System aus.
 
 ### 3.5 Weitere Dateien
@@ -142,7 +142,7 @@ Im Rahmen s = 2 gilt g = 0, n = 3, k = 9, L = 18 und dim G₀ = 6.
 
 **Rahmen.** Die Größen aus Sol §2 und restprofile §0 hängen von der Basis des mittleren Index ab. Ich setze a′ = a + s·b und q′ = q − s·p; s = ∞ heißt, die beiden mittleren Indizes werden vertauscht.
 - Im Rahmen ist a = (1, a₁, a₂) normiert. Das setzt a′_t ≠ 0 für alle t voraus. Das gilt genau für s = 2. Bei s = 0, 1, ∞ verschwinden 16 oder 17 der a′_t, diese Datenkoordinaten sind also kein zulässiger Rahmen.
-- Für zufälliges s ∈ GF(3⁶) erhalte ich dieselben Werte wie bei s = 2 (dreimal gerechnet, `roentgen.out`). Ich nenne sie deshalb generisch. Ein Beweis, dass sie für alle zulässigen Rahmen gleich sind, ist das nicht.
+- Für zufälliges s ∈ GF(3⁶) erhalte ich dieselben Werte wie bei s = 2 (dreimal gerechnet, `roentgen-ausgabe.txt`). Ich nenne sie deshalb generisch. Ein Beweis, dass sie für alle zulässigen Rahmen gleich sind, ist das nicht.
 - Was „SC/FE“ am Rahmen zusätzlich verlangt, steht in den gelesenen Dateien nicht. Diese Bedingungen habe ich nicht geprüft.
 
 **Definitionen ohne Normierung (`frame.py`).**
@@ -168,7 +168,7 @@ Im Rahmen s = 2 gilt g = 0, n = 3, k = 9, L = 18 und dim G₀ = 6.
 **Urteil der Rechnung:** Das Verfahren sieht wie ein **A-Profil** aus, mit g = 0, n_H = 3 und k = 9 = 3n_H. Es liegt im Zweig **L = 18**.
 - Aus der Bilanz x = v + g + 2d + 2e + h* in (3) folgt 8 = 3 + 0 + 2(d + e) + 5, also d + e = 0. Das setzt voraus, dass (3) mit diesen Definitionen gilt. Die Gleichung (3) selbst habe ich nicht geprüft.
 - d und e einzeln habe ich nicht berechnet, siehe die Liste offener Größen unten. Ein positiver Defekt ist nach der Bilanz aber ausgeschlossen.
-- Dieselben Werte (g = 0, n = 3, k = 9, L = 18, h* = m − 8) zeigen die GF(3)-Verfahren für m = 14, 15, 16 und das GF(4)-Verfahren für m = 13 (`struktur.out`).
+- Dieselben Werte (g = 0, n = 3, k = 9, L = 18, h* = m − 8) zeigen die GF(3)-Verfahren für m = 14, 15, 16 und das GF(4)-Verfahren für m = 13 (`struktur-ausgabe.txt`).
 
 **Ausnahme GF(2), m = 16.** Bei `3x2x16-r79-gf2.json` hat jeder generische Rahmen über GF(2⁸) die Werte g = 0, n = 5, k = 15, L = 30, dim G₀ = 1 und h* = 2. Mit x = 11 folgt d + e = 2. Das ist ein anderer Typ. Ich habe ihn nicht weiter untersucht.
 
@@ -228,7 +228,7 @@ Unter `erkundung/char2-allgemein/opus-roentgen-pappus/`:
 - `ext.py`: Einbettung in GF(3⁶) und GF(2⁸).
 - `descent.py`: Filter (F) und Liftsystem für j = 2, 3.
 - `brent_alle.py`, `validierung.py`, `kontrolle.py`, `struktur.py`, `roentgen.py`, `beispiel.py`: Kontrollen und Ausgaben.
-- `*.out`: die Ausgaben, auf die sich dieser Bericht bezieht.
+- `*-ausgabe.txt`: die Ausgaben, auf die sich dieser Bericht bezieht.
 - `3x2x12-r60-gf3-projektion.json`: Beispiel für Lemma 1, 60 Produkte, kein neuer Rang.
 
 Aufruf zum Beispiel: `python3 lines.py <datei.json>`, `python3 descent.py <datei.json> 2 <j>`. Benötigt werden nur Python 3 und numpy.
