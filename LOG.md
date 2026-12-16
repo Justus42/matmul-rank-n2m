@@ -8326,3 +8326,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, `erkundung/stand.yml`, Übergabe. Die Idee eines zweiten Repos ist auf Entscheidung von Justus geparkt.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunzehnter Teil: Pappus-Eintrag registriert
+
+- **Angabe von Justus** (Bildschirmfotos, 16.12.2026, 20:12): Der Eintrag zu B-043 ist bei Palomar registriert als **PALOMAR-2026-12-16-000056, Version 1**. Repo Justus42/matmul-rank-n2m, Commit `0599b77ac64d9c50a2ed6e82860221038c405ffc`, Projektordner `lean`, Comparator `lean/comparatorPappus.json`, Metadaten `lean/palomarPappus/formalization.yaml`, eingereicht 2026-12-13T19:58:25Z, Prüflauf 49156565738. Titel: „Bilinear algorithms below 5m products and tensor-rank bounds for 3x2 by 2xm matrix multiplication“; Statement dependencies: Mathlib only.
+- **Nachgeführt:** `erkundung/stand.yml` (Hinweis an den B-043-Einträgen), Stufe-17-Entwurf (Warteschlange frei, Aufräumrunde vorgemerkt), Übergabe. `STATUS.md` ist nicht geändert; den Eintrag dort überträgt der Begleitchat nur auf Anweisung von Justus.
+- **Auftrag seit dem letzten Teil:** `erkundung/format-npm/auftrag-opus-lean-333-etappe1.md` (#1401).
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
