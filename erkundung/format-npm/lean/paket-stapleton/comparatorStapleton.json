@@ -1,0 +1,6 @@
+{
+  "challenge_module": "YangBounds.PlusOneStatements",
+  "solution_module": "YangBounds.PlusOneSolution",
+  "theorem_names": ["MatMulRank.stapleton_plus_one_all"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

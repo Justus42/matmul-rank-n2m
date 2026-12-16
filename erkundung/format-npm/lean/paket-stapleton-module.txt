@@ -52,3 +52,38 @@ format-npm/lean/paket-stapleton/PlusOneExclusion.lean
 # Etappe E5: der Fall ⟨4,3,m⟩ (d = 3, a = 2): (14), Kopplung (11) auf U' = U/D_R mit linearen
 # Rückkehrabbildungen, Ausschluss über N4.delta_one_false; Ausschluss für alle (d,a)
 format-npm/lean/paket-stapleton/PlusOneLast.lean
+
+# Etappe E6: Nullprodukte weglassen, Auffüllen bis (n+p)m, Schranke für jede Zerlegung und für
+# YangBounds.tensorRank; Lösungsdatei mit der Brücke MatMulRank.tensorRank_eq_yangBounds
+format-npm/lean/paket-stapleton/PlusOneEnd.lean
+format-npm/lean/paket-stapleton/PlusOneSolution.lean
+
+# Etappe E6, Folgerungen (Plan §7): Transpositionsbrücke, symmetrische Fassung, Prosa-Fassung
+format-npm/lean/paket-stapleton/PlusOneConsequences.lean
+
+# Etappe E6, Bündel: plus_one_bundle braucht yang_plus_one_all aus paket-buendel. Dafür die
+# Abhängigkeiten von BundleSolution.lean (unverändert, in der Bauordnung von
+# erkundung/n2n/lean/paket-425-module.txt, ohne die oben schon genannten Dateien)
+n2n/lean/paket-425/Bilinear425.lean
+n2n/lean/paket-n4/N4Coupling.lean
+n2n/lean/paket-n4/N4Large.lean
+n2n/lean/paket-n4/N4Short.lean
+n2n/lean/paket-n4/N4Branch.lean
+n2n/lean/paket-n4/N4Small.lean
+n2n/lean/paket-425/E425Profile.lean
+n2n/lean/paket-425/E425End.lean
+n2n/lean/paket-425/Z425.lean
+n2n/lean/paket-425/Z425Alg.lean
+n2n/lean/paket-425/T425Rebase.lean
+n2n/lean/paket-425/T425Transporter.lean
+n2n/lean/paket-425/T425Transfer.lean
+n2n/lean/paket-425/T425Generic.lean
+n2n/lean/paket-425/A425.lean
+n2n/lean/paket-425/C425Koszul.lean
+n2n/lean/paket-425/C425Satz.lean
+n2n/lean/paket-425/C425End.lean
+n2n/lean/paket-quadrat/SquareEnd.lean
+n2n/lean/paket-rechteck/RectEnd.lean
+n2n/lean/paket-rechteck/RectSolution.lean
+n2n/lean/paket-buendel/BundleSolution.lean
+format-npm/lean/paket-stapleton/PlusOneBundle.lean
