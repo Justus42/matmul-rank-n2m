@@ -1,0 +1,13 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# V-R4M8: Konstantes R bei ⟨4,2,8⟩, Nr. 2 (7,10,16,0,1) über SPEC-t und ROOT/WEDGE-Rand
+
+- **Ziel:** Ausschluss des konstanten Zustands Nr. 2, $(\rho, l, h, \delta, s) = (7, 10, 16, 0, 1)$, $\Delta = 0$, bei $\langle 4,2,8\rangle$, Länge 50. Bericht: `erkundung/n2n/antigravity-rest-4m-m8-konstant.md`.
+- **Idee:**
+  1. Übertragung des erfolgreichen Ausschlusses von Nr. 1: Aus $t = 2$ und $l - \rho = 3$ folgt für jede generische Zweierscheibe $Z \subset X$, dass $G_Z = R \cap (Z^\perp \otimes Y^*)$ (Dimension 3) in $Z^\perp \otimes K(Z)$ ($\dim K(Z) = 2$) liegt. Über Q10 und Inzidenzdimension sollte ein konstanter Faserträger erzwungen werden, der die Anzahl der Wurzelgeraden in `ROOT` unter 14 drückt.
+  2. Direkte Auswertung des scharfen Budgets $n_S = 36$, $n_M = n_{\rm aktiv} = 14$ am Wurzelspan-Rand $d = 5$ ($\dim R_* = 6 = d + 1$, $\dim T = 3$) sowie über die WEDGE-Aufteilung $M = M_1 \sqcup M_0$ ($|M_1| \ge 6$, $b_t \in Y_*^\perp$ auf $M_0$).
+- **Woran es scheiterte:**
+  1. Bei Nr. 2 ist $l - \rho = 3 < 4 = 2t$. Die Einschränkung von $G_Z \subset Z^\perp \otimes K(Z)$ auf $X \otimes Y_* \cong X \otimes X$ (Q10) erzwingt nur $K(Z) \perp E(Z \otimes D)$ (ein sechsdimensionaler Raum), nicht $K(Z) \subseteq Y_*^\perp$. Da $\dim \operatorname{Gr}(2, 6) = 8 > 4 = \dim \operatorname{Gr}(2, 4)$, liefert der Faserdimensionsschluss keinen konstanten Faserträger. Zudem existiert ein explizites algebraisches Konstant-$R$-Modell ($X \subset k[t]_{\le 5}$, $Y = k[t]_{\le 5} \oplus k[t]_{\le 1} y_0$, $\bar P = k[t]_{\le 10} \oplus k[t]_{\le 6} y_0$), das SN, Q10, alle Profilzahlen $(7,10,16,0,1)$ und $R = \bigoplus_{\alpha=1}^{18}(p_\alpha \otimes v_\alpha)$ erfüllt.
+  2. Beim Wurzelspan-Rand $d = 5$ lässt $\dim R_* = 6 = d + 1$ eine zusätzliche Relation $\psi = \sum_{i=1}^5 q_i \otimes d_i$ zu, die $\dim \mathcal L = 14 < 15$ und $\dim(p(X\otimes T) \cap P_*) \ge 4$ widerspruchsfrei zulässt; für $d = 6, 7$ ist noch mehr Spielraum. In der WEDGE-Aufteilung passt $|M_0| \le 8$ exakt zur Quotientendimension $\dim((X^* \otimes Y_*^\perp)/R_0) = 16 - 8 = 8$.
+- **Was man daraus lernt:** Kein rein algebraisches Argument auf $R$ allein kann Nr. 2 ausschließen. Ein künftiger Angriff muss die 14 aktiven bewegten Zeilen direkt mit der Struktur des zehndimensionalen Dualraums $R_v = L^* \subseteq v^\perp \otimes U^*$ und den fünf Koszul-Syzygien koppeln (z. B. durch eine allgemeine obere Schranke an den Beitrag aller Rank-1-Tensoren in $R_v$ zu $\mathcal L^*$, die im obigen Polynommodell nur 6 statt 14 beträgt).
+- **Runde und Datum:** außerhalb der Stufen, 2026-12-16.
