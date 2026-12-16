@@ -1,5 +1,6 @@
 # Build the Lean packages under erkundung/n2n/lean/ (paket-quadrat, paket-rechteck, paket-n4,
-# paket-425) and erkundung/format-npm/lean/ (paket-stapleton).
+# paket-425), erkundung/format-npm/lean/ (paket-stapleton) and
+# erkundung/stufe17-vorbereitung/lean/ (paket-plus-eins).
 #
 # For each package (matrix entry), the files named in erkundung/<listdir>/<package>-module.txt
 # (listdir n2n/lean unless the matrix entry sets another one) are copied into
@@ -28,6 +29,8 @@ on:
       - "erkundung/n2n/lean/paket-425/**"
       - "erkundung/format-npm/lean/paket-stapleton-module.txt"
       - "erkundung/format-npm/lean/paket-stapleton/**"
+      - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins-module.txt"
+      - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins/**"
   push:
     branches: [main]
     paths:
@@ -43,6 +46,8 @@ on:
       - "erkundung/n2n/lean/paket-425/**"
       - "erkundung/format-npm/lean/paket-stapleton-module.txt"
       - "erkundung/format-npm/lean/paket-stapleton/**"
+      - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins-module.txt"
+      - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins/**"
 
 permissions:
   contents: read
@@ -57,10 +62,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [paket-quadrat, paket-rechteck, paket-n4, paket-425, paket-stapleton]
+        package: [paket-quadrat, paket-rechteck, paket-n4, paket-425, paket-stapleton, paket-plus-eins]
         include:
           - package: paket-stapleton
             listdir: format-npm/lean
+          - package: paket-plus-eins
+            listdir: stufe17-vorbereitung/lean
     runs-on: ubuntu-latest
     timeout-minutes: 120
     defaults:
