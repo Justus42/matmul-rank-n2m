@@ -8168,7 +8168,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #1364: Opus empfiehlt die Bündelung Stapleton/Yang.
   - #1365: Neon schätzt das Potential als hoch ein (nicht gegengelesen).
   - #1366: Astra schließt ⟨5,2,5⟩ bis auf drei Zustände (nicht gegengelesen).
-- Neue Lesenotizen: `erkundung/format-npm/begleitchat-lesenotiz-stapleton-bündelung-potential.md`, dazu Nachträge zu ⟨5,2,5⟩ und zu #1353.
+- Neue Lesenotizen: `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, dazu Nachträge zu ⟨5,2,5⟩ und zu #1353.
 - Landkarte, `erkundung/stand.yml` (mit Eintrag n525) und Übergabe nachgeführt.
 - Verbrauch: ein Claude-Code-Lauf (Opus), zwei Antigravity-Läufe (Neon hoch), ein Codex-Lauf (Astra); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
