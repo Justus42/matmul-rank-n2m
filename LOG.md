@@ -8016,3 +8016,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - Berichtigung nach Angabe von Justus: Die Antigravity-Läufe der Restangriffe für m = 8 liefen mit Gemini 4 Neon, Reasoning mittel. Die Aufträge nennen Gemini 4 Hydrogen, Reasoning hoch. Das betrifft #1321 und #1325 und den Auftrag `auftrag-antigravity-rest-4m-m8-rho6.md`. `erkundung/stand.yml` ist entsprechend berichtigt. Die Auftragsdateien und die Berichte bleiben unverändert.
 - Verbrauch: keiner.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertneunzigster Teil: Restangriffe Runde 3, Gegenlesung über Kreuz
+
+- Eingetragen: `erkundung/n2n/opus-rest-4m-runde3.md` (#1328) und `erkundung/n2n/antigravity-rest-4m-m8-rho6.md` (#1329). Beide sind nur Prosa und nicht gegengelesen.
+- Sie bringen nur Teileinschränkungen. Beide scheitern an derselben Lücke zwischen R_z und der Hülle R⁺.
+- Neue Aufträge für die Gegenlesung über Kreuz:
+  - `erkundung/n2n/auftrag-antigravity-gegenlesung-opus-rest-4m.md`: Antigravity liest die drei Opus-Berichte.
+  - `erkundung/n2n/auftrag-opus-gegenlesung-antigravity-rest-4m.md`: Opus liest die drei Antigravity-Berichte.
+- Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: ein Claude-Code-Lauf (Opus) und ein Antigravity-Lauf; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

@@ -215,3 +215,31 @@ Schritt 4 habe ich gelesen und halte ihn für schlüssig. Die Gegenlesung steht 
 - m = 8: offen (7,10,16,0,1) bei Δ = 0, außerdem fünf Zustände mit ρ = 6 und Δ = 1 (q = 4, 5).
 
 **Runde 3 über Kreuz:** Antigravitys Eigenwerttechnik passt auf die Restlagen, in denen der Gleichheitsfall von PR einen vollen Block X* ⊗ J erzwingt. Das betrifft Opus' Fall (i) bei m = 9 und (6,10,15,1,s) bei m = 8. Opus bekommt den Rest von m = 9 und (7,10,16,0,1), Antigravity die Zustände mit ρ = 6 bei m = 8.
+
+## Nachtrag 16.12.2026, 08:40: Restangriffe Runde 3, Gegenlesung über Kreuz
+
+**Opus** (`opus-rest-4m-runde3.md`, #1328, nicht gegengelesen): Opus hat die Eigenwerttechnik von Antigravity nachgerechnet; sie trägt. Zwei Stellen waren ungenau, Opus hat sie repariert. Den Zählschritt zieht Opus als allgemeines Lemma WZ heraus.
+
+Bei m = 9, (7,11,16,0,2), q = 6:
+- Der Trägerschluss BT und die Hüllenfassung von PR (e ≥ 3) schließen Fall (ii) mit k-definierten K_Π aus, dazu die Lage X* ⊗ J₀ ⊆ R⁺ bei γ = 0 und bei γ = 1, dim S = 2.
+- Offen bleiben Lage (a): γ = 1, dim S = 1, e ≥ 3.
+- Offen bleibt Lage (b): X* ⊗ K ⊆ R^c, K konstant, mit vertauschbaren Sternen.
+
+(7,10,16,0,1) bei m = 8 bleibt offen.
+
+**Antigravity** (`antigravity-rest-4m-m8-rho6.md`, #1329, Neon mittel, nicht gegengelesen): Kein Zustand fällt ganz. Antigravity hat SJ und PR nachgerechnet; beide tragen. Neu sind drei Einschränkungen:
+- bei (6,8,13,0,2): X* ⊗ β_S ⊆ R^c und e = 2;
+- bei (6,10,15,1,0): e = 1 fällt, und es gilt ρ⁺ = 8;
+- bei (6,10,15,1,1): Struktur bei e = 1.
+
+**Gemeinsame Diagnose:** Beide Agenten scheitern an derselben Stelle, und beide haben das unter `versuche/` abgelegt.
+- Die Sterne vertauschen in R_z, eingeschränkt auf H.
+- Die Wurzelprodukte aus HROOT liegen aber nur in der größeren Hülle R⁺.
+- ROOT selbst braucht konstantes R.
+- Ihr gemeinsamer Vorschlag: Man müsste die eine bewegte Zusatzzeile a_* ⊗ b_* über B4 direkt an den konstanten Raum R^c koppeln, statt den Umweg über die Hülle zu nehmen.
+
+**Stand:**
+- m = 9: (7,11,16,0,2) bei q = 6 in den Lagen (a) und (b) offen.
+- m = 8: (7,10,16,0,1) und fünf Zustände mit ρ = 6 offen.
+
+Weitere Runden mit denselben Mitteln lohnen kaum noch. Jetzt folgt, wie vereinbart, die Gegenlesung über Kreuz: Antigravity liest die drei Opus-Berichte. Das ist die erste Lesung außerhalb von Claude in diesem Strang. Opus liest die drei Antigravity-Berichte.
