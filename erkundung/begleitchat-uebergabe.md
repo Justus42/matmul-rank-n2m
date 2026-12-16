@@ -182,4 +182,11 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
 
   Vergeben: L1–L3 an der Quelle an ChatGPT, Lean E5 an Opus. Vorschläge: Literaturwache ⟨5,2,5⟩ ≥ 39; Nebenbefund Eigenvektorform (m = 6) zur Lesung außerhalb von Claude. Nächster LOG-Teil: der 612 (vergeben).
 - **16.12., 17:50:** Justus hat Geminis Priorisierung geteilt: festigen statt verbreitern, zuerst das Bündel Yang + 1 / Stapleton + 1. Nazarov ist schon gelesen (15.12.) und unschädlich. Justus: Drittlesung Stapleton + 2 durch GPT 6.2 Sol (Codex), Lille-Körperprüfung durch Opus und Entwurf Stufe 17 (`erkundung/stufe17-protokollentwurf.md`, Start nach E5 und E6). ⟨5,2,5⟩ ≥ 39: Für Lean fehlt in Mathlib die Klassifikation der Flächen minimalen Grades. Nächster LOG-Teil: der 613 (vergeben).
-- **16.12., 18:00:** Justus möchte das Plus-eins-Paket mit allen vier Teilen haben: Kern, Schärfe, ⟨3,3,m⟩ und Fortsetzung. In den nächsten Tagen wird die Machbarkeit geprüft und vorbereitet. Der Stufe-17-Entwurf ist nach Kern und Ausbau gegliedert, mit Toren je Teil. Vergeben: Fable zu ⟨3,3,m⟩ ≥ 6m + 2 ab m₀, Opus zur Machbarkeit in Lean. Bei m = 3 wäre das R(⟨3,3,3⟩) ≥ 20, ein offenes Problem; daher „ab m₀“. Nächster LOG-Teil: der 614.
+- **16.12., 18:00:** Justus möchte das Plus-eins-Paket mit allen vier Teilen haben: Kern, Schärfe, ⟨3,3,m⟩ und Fortsetzung. In den nächsten Tagen wird die Machbarkeit geprüft und vorbereitet. Der Stufe-17-Entwurf ist nach Kern und Ausbau gegliedert, mit Toren je Teil. Vergeben: Fable zu ⟨3,3,m⟩ ≥ 6m + 2 ab m₀, Opus zur Machbarkeit in Lean. Bei m = 3 wäre das R(⟨3,3,3⟩) ≥ 20, ein offenes Problem; daher „ab m₀“. Nächster LOG-Teil: der 614 (vergeben).
+- **16.12., 18:10:** Eingang:
+  - #1384: Lean E5 baut, 877 Sätze.
+  - #1385: Sol-Drittlesung zu Stapleton + 2; trägt, (KD) und (K-DG) mit Reparatur.
+  - #1386: Obergrenzen ⟨4,2,m⟩ über jedem Körper (L13 erledigt; 58 und 64 statt 59 und 65).
+  - ChatGPT bestätigt L1–L3 an der Quelle, ⟨5,2,5⟩ ≥ 39 also gegengelesen mit Literatur.
+
+  Vergeben: Lean E6 (Endsatz). Nächster LOG-Teil: der 615.

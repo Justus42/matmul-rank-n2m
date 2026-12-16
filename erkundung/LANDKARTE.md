@@ -33,7 +33,7 @@ Bezeichnungen: R_K(⟨n,2,m⟩) ist der Tensorrang über dem Körper K. Die „S
 | 4 Charakteristik 2 | Unterschiede zu 2 ≠ 0 | geprüfte Schranken mit Körperbedingungen (B-043) |
 | 5 Yang + 1, Quadrat und Rechteck | R(⟨n,2,m⟩) ≥ (n+2)m + n − 2 | Quadrat Lean in der Erkundung, Rechteck gegengelesen durch Opus; n = 4: Prosa, Lean Etappe 1 |
 | 6 ⟨4,2,5⟩ | R ≥ 32 | Prosa, Teile gegengelesen |
-| 7 ⟨5,2,5⟩, Länge 38 | R ≥ 39 | gegengelesen durch Opus (Autor Neon); drei Literaturbausteine an der Quelle offen |
+| 7 ⟨5,2,5⟩, Länge 38 | R ≥ 39 | gegengelesen durch Opus (Autor Neon); Literaturbausteine an der Quelle bestätigt (ChatGPT) |
 | 8 Spektral- und Produktschranke | Steigung > n+2 über 𝔽_q | gegengelesen durch Opus |
 | 9 Katalogabgleich und Export | Abgleich mit Leaps in Bounds und Lille | gerechnet, nichts gemeldet |
 | 10 Flip-Graph und Diagnose | Suche nach kürzeren Verfahren | kein Treffer |
@@ -323,7 +323,8 @@ Obergrenze vor dem Projekt: 5m (Hopcroft–Kerr). Untergrenze der Literatur: Yan
 - **Unabhängig gelesen durch Antigravity** (Gemini 4 Hydrogen, `format-npm/antigravity-lesung-stapleton-plus-eins.md`, #1303, ohne Kenntnis der Opus-Lesung): Alle vier Teile tragen, Dualinklusion (5), Segre-Restbudget (7), Zweikernbarriere (9)/(10) und Fallunterscheidung §§6–7; keine Lücke. Damit hat der Beweis einen Leser außerhalb von Claude und ChatGPT. Kein Lean.
 - **Stapleton + 2** (ChatGPT, `format-npm/chatgpt-stapleton-plus-zwei.md`, **nur Prosa**, Arithmetik vom Begleitchat nachgerechnet): R(⟨n,p,m⟩) ≥ (n + p)m + n für m ≥ n ≥ 6 mit ⌊(n − 1)/2⌋ + 3 ≤ p ≤ n und für n = p = 5; insbesondere R(⟨n,n,m⟩) ≥ 2nm + n für m ≥ n ≥ 5. Neu: Lemma (DG), ein determinantieller Mehrschnitt, und der äußere quadratische Preis (Q-out) k + l ≥ n(n+1)/2 − 1. **Gegengelesen durch Opus** (`format-npm/opus-gegenlesung-stapleton-plus-zwei.md`, #1307): trägt, keine Lücke, nur Präzisierungen. Offen: p = 3 und kleine p, n = p = 4; Leser außerhalb von Claude. Vergeben: Bündelung mit Yang + 1 und Lean-Machbarkeit (`format-npm/auftrag-opus-buendelung-stapleton-yang.md`), Potential weiterer Forschung (`format-npm/auftrag-antigravity-stapleton-potential.md`). Zurück: Bündelung empfohlen (#1364, Lean etwa 4 000–6 500 Zeilen); Potential hoch für + 2/+ 3 laut Neon (#1365). **Gegengelesen durch Opus** (#1370): Kern trägt; Stapleton + 2 für weite Bereiche (KD, K-DG), R(⟨4,4,5⟩) ≥ 44 über jedem Körper (bekannt nach Opus 41, über F₂ 43; Neuheit ungeprüft); + 3 nur für ⟨6,6,m⟩ hergeleitet. Opus' Abkürzung für Stapleton + 1 von Neon gegengelesen (#1369): Lean-Weg ohne algebraische Geometrie offen. **Lean in der Erkundung** (`format-npm/lean/paket-stapleton/`, #1373): E1 und E2 bauen ohne `sorry`, Tor erreicht; E3 vergeben.
 - **Literaturwache ⟨4,4,5⟩** (ChatGPT, `format-npm/chatgpt-literaturwache-445.md`): 41 belegt (Bläser 2003), 42 beansprucht (Stapleton), 43 über F₂ (Wu–Peng); kein Fund ≥ 44. Für die Neuheitsformulierung von (KD)/(K-DG) gilt: Bläser 1999 mit Substitution überlappt auch bei p < n.
-- **Lean:** E1–E4 bauen in der Erkundung ohne `sorry` (#1373, #1376, #1380); E5 (⟨4,3,m⟩) vergeben, danach E6.
+- **Lean:** E1–E5 bauen in der Erkundung ohne `sorry` (#1373, #1376, #1380, #1384); E6 (Endsatz) vergeben.
+- **Drittlesung Stapleton + 2** (GPT 6.2 Sol, `format-npm/sol-drittlesung-stapleton-plus-zwei.md`, #1385, ohne Kenntnis der Opus-Lesung): (KD) und (K-DG) tragen mit Reparatur, ⟨4,4,5⟩ ≥ 44 trägt.
 - **Offen:**
 - **Sackgassen:** keine.
 

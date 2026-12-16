@@ -8272,3 +8272,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierzehnter Teil: Lean E5, Sol-Drittlesung, Lille-Körper, L1–L3
+
+- **Eingang:**
+  - #1384 (Opus): Lean E5 baut ohne `sorry`.
+  - #1385 (Sol über Codex): Drittlesung zu Stapleton + 2.
+  - #1386 (Opus): Die Obergrenzen für ⟨4,2,m⟩, m = 6 bis 10, gelten über jedem Körper.
+  - ChatGPT: L1–L3 an der Quelle, abgelegt als `erkundung/n2n/chatgpt-literatur-525-flaechen.md`.
+- **Lesenotizen:** Nachträge in `erkundung/n2n/begleitchat-lesenotiz-525.md`, `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md` und `erkundung/n2n/begleitchat-lesenotiz-familie-4m.md`.
+- **Neuer Auftrag:** `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e6.md`.
+- **Nachgeführt:** `erkundung/stand.yml` (r-428, r-429-alle 58, r-4210-alle 64, n525, r-525, stapleton-plus-zwei-kdg), Landkarte, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

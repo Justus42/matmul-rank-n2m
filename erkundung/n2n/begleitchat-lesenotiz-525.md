@@ -110,3 +110,12 @@ Bei ⟨4,2,6⟩ hält auch der zusätzliche Ausschluss.
 Das ist Yang + 2 bei n = 5, Obergrenze 40. Marke jetzt **gegengelesen**, Autor Antigravity (Neon), Leser Opus.
 
 **Nächster Schritt:** L1–L3 an der Quelle (ChatGPT, `auftrag-chatgpt-literatur-525-flaechen.md`). Danach steht eine Literaturwache zu ⟨5,2,5⟩ ≥ 39 an. Ob die Kette in Lean geht, entscheidet Justus.
+
+## Nachtrag 16.12.2026, 18:10: L1–L3 an der Quelle
+
+**ChatGPT** (`chatgpt-literatur-525-flaechen.md`, Lesestand `20c30ef`). Alle drei Bausteine sind an der Quelle bestätigt, ohne Einschränkung der Charakteristik:
+- **L1:** Xambó 1981, Theorem 2, Beweis S. 160, ausdrücklich der Fall d = 2, n = 4: S(1,2) oder S(0,3). Gegenkontrolle: De Concini–Eisenbud–Procesi, Theorem 13.1.
+- **L2:** Gruson–Lazarsfeld–Peskine 1983, Theorem 1.1, Konvention (0.1) mit „arbitrary characteristic“. Das Ideal wird sogar in Grad ≤ 3 erzeugt.
+- **L3:** in der gebrauchten generischen Form (geometrisch integrale generische Faser) nach Stacks 052A, 0578 und 0559. Die globale Offenheit nach EGA IV 12.2.4 ist nicht an der Quelle gelesen; sie wird nicht gebraucht.
+
+**Stand:** R(⟨5,2,5⟩) ≥ 39 über jedem Körper. Autor Antigravity (Neon), gegengelesen von Opus, Literaturbausteine an der Quelle bestätigt. Offen bleibt allein der Weg nach Lean (Zustand 71); dazu die Machbarkeitsanalyse.

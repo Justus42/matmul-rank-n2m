@@ -389,3 +389,10 @@ Die Neon-Lesung (Vorsortierung Pass 2, SAT2, Astra) steht noch aus.
 - Die Schranke e ≤ 1 bei γ = 1 und dim S = 2 beeinflusst keinen gefallenen Zustand. In der Vorsortierung streicht sie aber bei je 10 offenen Zuständen zu Unrecht den Zweig q = ρ, dim S = 2. Diese Zweige gehören wieder in die Restlage.
 
 **Damit ist m = 6/7 auf dem jetzigen Stand über Kreuz gegengelesen:** Opus (#1358) und Neon (#1359). Offen bleiben 66 Zustände bei m = 6 und 31 bei m = 7, davon 11 bzw. 6 aus den Paketen. Die Angriffe ruhen.
+
+## Nachtrag 16.12.2026, 18:10: Körper der Obergrenzen (L13 erledigt)
+
+**Opus** (`opus-lille-koerper.md`, #1386; Skript und Quellen in `opus-lille-koerper/`): Für m = 6 bis 10 gibt es veröffentlichte Zerlegungen der Längen 39, 45, 51, 58 und 64 mit Koeffizienten in {−1, 0, 1}. Sie stammen aus Lille und aus Perminovs Flip-Graph-Repo (MIT). Das Skript rechnet die Brent-Gleichungen exakt über ℚ nach, außerdem modulo 2 und 3, im Format ⟨2,4,m⟩ und nach der Umformung in ⟨4,2,m⟩. Damit gelten die Obergrenzen über **jedem** Körper.
+- **L13 ist erledigt:** R(⟨4,2,8⟩) = 51 über jedem Körper, relativ zur gegengelesenen Untergrenze.
+- **Korrektur in `stand.yml`:** Bei m = 9 und m = 10 sind die Obergrenzen über jedem Körper 58 und 64, nicht 59 und 65. Bei Lille brauchen die Zerlegungen 1/2, Perminovs ternäre Fassungen nicht.
+- Fremde Zerlegungsdateien wurden nicht abgelegt, nur URL, Commit und SHA-256.
