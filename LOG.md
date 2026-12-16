@@ -8196,3 +8196,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotizen, Landkarte, `erkundung/stand.yml` (neues Ergebnis stapleton-plus-zwei-kdg, n525) und Übergabe nachgeführt.
 - Verbrauch: ein Antigravity-Lauf (Neon hoch) und ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebter Teil: Literaturwache ⟨4,4,5⟩, Rest ⟨5,2,5⟩, Lean Stapleton + 1
+
+- Neue Aufträge nach Entscheidung von Justus:
+  - `erkundung/format-npm/auftrag-chatgpt-literaturwache-445.md` (ChatGPT)
+  - `erkundung/n2n/auftrag-antigravity-rest-525.md` (Neon hoch)
+  - `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e1-e2.md` (Opus): Lean für Stapleton + 1, Etappen E1 und E2 bis zum Tor
+- Stapleton + 2 kommt nicht ins Lean-Bündel.
+- `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
