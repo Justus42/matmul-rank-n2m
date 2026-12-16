@@ -57,3 +57,16 @@ Zusammengestellt vom Begleitchat am 13.12.2026 als Nachschlagedatei für alle k�
 **hergeleitet (Prosa)** — Vorlage für `Solution` ist die Schlusssatz-Datei `PappusHeadline.lean` (PR #1047). Ihre Sätze `slope_bounds` und `slope_bounds_of_third` sind mit `∃ L` formuliert und brauchen in `Challenge` keine Definition von `rankSlope`. Die Rechenzeit von NanoDa für große `decide +kernel`-Prüfungen (F108) sollte vorher mit `comparator.yml` geprobt werden.
 
 **offen** — Ob Palomar für Prüfung oder Replay eine Zeitgrenze hat, die F108 überschreitet. Die Seiten nennen keine.
+
+## Nachtrag 16.12.2026, 19:20 (Begleitchat): laufende Einreichungen und mehrere Repos
+
+Anlass: Justus fragt, ob ein zweites Repo eine parallele Einreichung erlaubt. Gelesen wurden `palomar-registry.org/about` und `/how-to-submit`, gespeicherte Fassung vom 16.12.2026, 13:35 UTC. Eine FAQ-Seite war nicht abrufbar.
+
+**übernommen (Wortlaut der Seiten):**
+- „A repository with several registered entries also has a badge“: Ein Repo kann also mehrere Einträge haben, nacheinander.
+- „Separately declared substantive source repositories receive the same checks“ und „A thin wrapper must identify the substantive formalization repository at an immutable commit“: Eine Einreichung kann aus einem dünnen Wrapper-Repo bestehen, das auf ein Quell-Repo an einem festen Commit verweist. Das Quell-Repo wird dann ebenso geprüft.
+- Einreichende müssen „a responsible author or maintainer of the substantive formalization“ sein oder dessen Zustimmung haben.
+- KI-geschriebene Formalisierungen sind ausdrücklich zugelassen.
+- Abgelehnte Einreichungen dürfen nach einer Wartezeit erneut eingereicht werden. Die Wartezeit wächst bei Wiederholung steil.
+
+**festgestellt:** Die beiden Seiten nennen **keine** Grenze für gleichzeitig laufende Einreichungen, weder je Repo noch je Person. Sie sagen nichts über mehrere Repos einer Person und nennen keine Gebühren. Die Regel „pro Repo nur eine Einreichung gleichzeitig“ stammt aus Justus' Erfahrung mit dem Einreichformular und steht nicht auf diesen Seiten. Ob sie für ein Wrapper-Repo gilt, wenn das Quell-Repo schon eine Einreichung hat, ist offen. Das kann nur Justus bei Palomar erfragen; nach Regel 9 schreibt kein Agent dorthin.

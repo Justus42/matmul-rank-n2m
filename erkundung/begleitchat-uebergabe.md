@@ -200,4 +200,5 @@ Alles außerhalb der Stufen und ungeprüft, soweit nicht B-Nummer. Status setzt 
   - #1394: Grenzverschiebung, 365 von 391 Formaten verbessert, Ausnahmen in §5.
   - #1396: Neon, ⟨3,3,m⟩ ≥ 6m + 2 trägt.
 
-  Vergeben seit 18:50: Lean-Fremdbestand an Opus (#1395). Justus will über die Stufe 17 nach dem Fremdbestand-Bericht entscheiden; bei Palomar-Stau bevorzugt er Bündelung zu einer einheitlichen Story. Er erwägt ein zweites Repo für eine parallele Einreichung. Offen: die Lizenzzeile für die Leaps-Daten in `lit/LIZENZEN.md`. Nächster LOG-Teil: der 617.
+  Vergeben seit 18:50: Lean-Fremdbestand an Opus (#1395). Justus will über die Stufe 17 nach dem Fremdbestand-Bericht entscheiden; bei Palomar-Stau bevorzugt er Bündelung zu einer einheitlichen Story. Er erwägt ein zweites Repo für eine parallele Einreichung. Offen: die Lizenzzeile für die Leaps-Daten in `lit/LIZENZEN.md`. Nächster LOG-Teil: der 617 (vergeben).
+- **16.12., 19:20:** Auf Anweisung von Justus Lizenzzeile für Leaps in Bounds (MIT) in `lit/LIZENZEN.md` eingetragen. Palomars Regeln zu parallelen Einreichungen nachgelesen (Nachtrag in `erkundung/palomar-formalien.md`): keine dokumentierte Grenze; dünne Wrapper-Repos mit Verweis auf ein Quell-Repo sind vorgesehen. Nächster LOG-Teil: der 618.
