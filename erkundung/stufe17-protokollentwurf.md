@@ -154,3 +154,20 @@ Wie in Stufe 16:
 
 - **Erzählung, falls A₁₀ und A₁₁ fallen:** R(⟨3,2,m⟩) = 5m für m = 9, 10, 11 über jedem Körper. Das ist das Gegenstück zu Pappus (B-043, R ≤ 5m − ⌊m/16⌋): Nahe am Anfang ist 5m zwingend, weiter draußen lässt es sich unterbieten. Den ersten Knick nicht behaupten, denn m = 12 steht bei 59 oder 60.
 - **⟨4,2,5⟩ in Charakteristik 2** bleibt 32 ≤ R ≤ 33 (`erkundung/n2n/chatgpt-425-wang-pilot.md`). Die Schärfe 32 gilt also wie geplant nur bei 2 ≠ 0.
+
+## Nachtrag 16.12., 22:30 (Justus, Dot, Begleitchat): zwei getrennte Einträge
+
+Dieser Nachtrag ersetzt die Nachträge von 21:45 und 22:15, soweit sie widersprechen.
+
+- **Stufe 17 fragt: Wie lassen sich Untergrenzen für ganze Familien verbessern?** Umfang:
+  - Yang + 1;
+  - Stapleton + 1;
+  - ⟨3,3,m⟩ ≥ 6m + 2 ab m = 5, mit m ≤ 4 aus der Literatur mit Quelle;
+  - die Schärfe 26 und 32 (32 nur bei 2 ≠ 0).
+- **Nicht in Stufe 17:** A₉, A₁₀, A₁₁, m = 12, Stapleton + 2, 6m + 3, ⟨5,2,5⟩.
+- **Einfrieren:** nach Lean-Etappe 4 (m = 5, 6), sobald die Gegenlesung (#1415) und der Lean-Bau sauber sind. Stufe 17 wartet nicht auf A₁₀.
+- **Zweiter, späterer Eintrag:** kleine ⟨3,2,m⟩. Er fragt: Wie lange sind fünf Produkte pro Spalte tatsächlich unvermeidbar? Das ist das Gegenstück zu Pappus (B-043).
+  - Kern: A₉ (R = 45, Lean vorhanden), dazu A₁₀ und A₁₁, wenn sie fallen.
+  - Bonus mit dem größten erzählerischen Wert: m = 12. Sind 10, 11 und 12 exakt 5m, dann ist 13 über Körpern mit mindestens drei Elementen die erste Breite unter 5m (13–15 sind dort mit 5m − 1 geprüft, B-043).
+  - A₉ wird nicht auf unbestimmte Zeit zurückgehalten. Bleiben A₁₀ und A₁₁ länger offen, wird der 45er eigenständig veröffentlicht (Dot).
+- **Budgetregel A₁₀ (Dot):** Nach Runde 2 wird nur dann direkt weiter Budget eingesetzt, wenn ein ganzer Restzweig fällt oder ein neues Lemma mehrere offene Fälle auf einmal erfasst. Eine nochmals kürzere Fallliste reicht nicht.

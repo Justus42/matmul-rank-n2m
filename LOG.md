@@ -8416,3 +8416,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `erkundung/char2-allgemein/begleitchat-lesenotiz-a10-nachbau-landkarte.md`, `erkundung/LANDKARTE.md` §3, `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebenundzwanzigster Teil: zwei Einträge getrennt
+
+- **Entscheidung Justus** (nach Rat von Dot und Begleitchat): Stufe 17 behandelt nur „plus eins für Familien“ und wird nach Lean-Etappe 4 eingefroren. Die kleinen ⟨3,2,m⟩ (A₉ bis A₁₁, Bonus m = 12) bilden einen eigenen späteren Eintrag.
+- **Geparkt:** `erkundung/char2-allgemein/auftrag-codex-astra-a10-runde2.md`, weil das Codex-Budget knapp ist.
+- **Nachgeführt:** `erkundung/stufe17-protokollentwurf.md` (Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
