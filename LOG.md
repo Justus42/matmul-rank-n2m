@@ -8391,3 +8391,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stufe17-protokollentwurf.md` (Nachtrag), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierundzwanzigster Teil: ⟨3,3,m⟩ in Lean ab m = 7, Gegenlesung m = 5 und 6
+
+- **Eingang:** #1409 (Claude Code, Opus 5.5): Lean Etappe 3, Endsatz `MatMulRank.three_three_plus_one` (m ≥ 7) ohne `sorry`, nur Standardaxiome.
+- **Eingang:** #1415 (Antigravity, Gemini 4 Neon): Gegenlesung von Astras m = 5, 6, alle vier Punkte tragen.
+- **Neuer Auftrag:** `erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`.
+- **Nachgeführt:** Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
