@@ -8122,3 +8122,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` (mit `raenge`: r-428 vorbehaltlich L13) und Übergabe nachgeführt.
 - Verbrauch: ein Claude-Code-Lauf (Opus), ein Antigravity-Lauf (Neon hoch), zwei Codex-Läufe (Astra, von Justus); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertster Teil: gebündelte Gegenlesung m = 6 und m = 7
+
+- Neue Aufträge: `erkundung/n2n/auftrag-antigravity-gegenlesung-4m-m6-m7.md` (Neon hoch) und `erkundung/n2n/auftrag-opus-gegenlesung-4m-m6-m7.md` (Opus), jeweils über Kreuz. Die Astra-Pakete lesen beide unabhängig.
+- Auf Wunsch von Justus ruhen die Angriffe auf m = 6, 7 bis dahin.
+- `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
