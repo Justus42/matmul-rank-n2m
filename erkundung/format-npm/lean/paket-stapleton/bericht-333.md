@@ -368,3 +368,124 @@ Was der Prüfer ansehen sollte:
 - **Namen.** Die neuen Sätze liegen im Namensraum `YangBounds.ThreeThree`, wie in Etappe 1. Lemma A und Lemma B liegen in `YangBounds.ThreeThreeA` und `YangBounds.ThreeThreeLemmaB`. Die Modulnamen in `comparatorThreeThree.json` sind die Namen des Erkundungsbaus (`lean/YangBounds/<Name>`). Im Hauptbaum heißen Challenge und Solution sonst `MatMulRank.Challenge…` und `MatMulRank.Solution…`. Dort sind sie umzustellen, und das Paar ist in `comparator.yml` aufzunehmen, wie bei `PlusOneStatements`.
 - **Warnungen.** Die neuen Dateien bauen ohne Fehler. Ein Teil der Warnungen in den älteren Dateien (veraltete Namen wie `if_pos` und `Module.End.mul_apply`) kommt aus dem Mathlib-Stand und betrifft die neuen Dateien nicht.
 - **Universen.** `ThreeThreeEnd` benutzt `universe v` für den Körper. `three_three_rank_ge` ist universenpolymorph, und `ThreeThreeSolution` setzt `u` ein.
+
+## Etappe 4: m = 5 und m = 6 (Claude Code, Opus 5.5)
+
+Auftrag: `erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`. Außerhalb der Stufen, ungeprüft, kein Status. Prosa-Vorlage: `erkundung/codex-astra-333-m5-m6.md`, im Folgenden „Astra“. Paragraphen wie §2 beziehen sich darauf.
+
+### E4.0 Lesestand, Gelesenes, Abgrenzung
+
+- **Lesestand:** `13f6ee733d90da4d4b66c4fe29ecdce8b1a0d17f` (Merge von Pull Request #1416). Das ist der erste Commit auf der Hauptlinie von `main`, der die Auftragsdatei enthält. Die Datei selbst kam mit dem Zweig-Commit `528bd71`. Mein Zweig `claude/gallant-brown-ayzubl` geht von `13f6ee7` ab. Während der Arbeit kam auf `main` der Merge `b8176e0` (#1417) hinzu. Er ändert fünf Dateien, keine davon liegt unter `erkundung/format-npm/lean/` oder in Astra.
+- **Gelesen:**
+  - `CLAUDE.md` (in der Sitzung eingeblendet), der Auftrag und Astra ganz;
+  - dieser Bericht ab „Etappe 3“ und die Überschriften der Abschnitte davor;
+  - aus Fable `erkundung/fable-333-plus-eins.md` §4.2 und §4.3;
+  - aus dem Paket `ThreeThreeHalf` ganz, aus `ThreeThreeClosure` die Abschnitte zu `relation_zero`, `gen_step` und `higherClosure_gen`, aus `ThreeThreeChain` `chain_lower` und `pow_mem_chain_one`, aus `ThreeThreeLinkA` Lemma A und `arith_g34`, aus `ThreeThreeLinkC` Karte, `genMat_map_ιL` und `gen_no_short_decomp`, aus `ThreeThreeLemmaB` Kopf, Lemma B und `lemmaB_mvPolynomial`, `ThreeThreeEnd` ganz;
+  - der Workflow `erkundung-n2n.yml`.
+- **Nicht gelesen:** die Gegenlesung `erkundung/antigravity-gegenlesung-333-m5-m6.md` (nur ihr Umfang), `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/`, `archiv/` und `versuche/`. Der Auftrag liegt außerhalb der Stufen. Aus dem Projektgedächtnis wurde mir nichts eingeblendet.
+- **Keine Subagenten, keine Fremdmodelle.** Jeder Rechenblock (lokale `lake build`-Läufe) lag unter 30 Minuten. Die Sitzung begann nach der Uhr des Containers um etwa 20:41 UTC; das Ende steht in E4.5.
+
+### E4.1 Neue Dateien
+
+Beide neu unter `erkundung/format-npm/lean/paket-stapleton/`. Beide beginnen mit `module`. Kein `sorry`, kein `native_decide`, keine eigenen Axiome, keine fremden Bibliotheken. Fertige Dateien sind nicht geändert, und unter `lean/` und am Workflow ist nichts geändert. Die Bauliste `paket-stapleton-module.txt` ist am Ende um zwei Blöcke ergänzt: `ThreeThreeEquality` und `ThreeThreeSmall`.
+
+| Datei | Zeilen | Inhalt | sha256 |
+|---|---:|---|---|
+| `ThreeThreeEquality.lean` | 402 | Astra §2: Schritt bis Grad k + 2, dim C_k ≤ 1, Hälfte g ≤ 2 für m ≥ 5 | `672aa675bb3d8cf5d3a7cc39fe1d22f2d5ced1fed8d0662b0da7fa0126d15201` |
+| `ThreeThreeSmall.lean` | 254 | Lemma A für m ≥ 5, Übergang p/p₀ → (1, z₁, z₂), Astra §3 als Aussage, Profilrechnung, Schranke unter §3 | `22fdf374b88eb7313ad1b4f59c96a74e4a5c723de30d82c14c902fba6900d040` |
+
+Nicht geliefert sind eine Aussagen-Datei, eine Lösungsdatei und eine Comparator-Konfiguration für den Endsatz (Ziel 4, siehe E4.5).
+
+### E4.2 Was formalisiert ist
+
+Schreibweise wie in §3 und E3.2. Es ist F = `GField K 2 2`, C_k = `chain33 (genAlg alg) (k + 2)`, J = `chain33 _ 1`, dim J = 2m.
+
+**Ziel 2: Astra §2 (`ThreeThreeEquality`).**
+- `euler_low`: Hat P den Grad ≤ N + 1, so hat Σ_c X_c ∂_c P − (N + 1)·P den Grad ≤ N. Der Beweis zerlegt P in homogene Teile und benutzt die Euler-Identität aus Mathlib (`IsHomogeneous.sum_X_mul_pderiv`).
+- `gen_step_top`: der analytische Schritt von `gen_step` für Relationen vom Grad ≤ k + 2 statt ≤ k + 1. Fable §4.3 erlaubt Formen vom Grad j ≤ k + 2. Astra §2 beruft sich auf diese „volle Aussage (AS)“. Der vorhandene Satz `higherClosure_gen` deckt nur Grad ≤ k + 1 ab, deshalb ist der Schritt neu bewiesen.
+  - **Abweichung vom Beweis in `gen_step`:** Dort liegen die Vektoren (q_c ∂_c P)(q) ⊙ v einzeln in J. Bei Grad k + 2 gilt das nicht mehr. In J liegt aber ihre Summe, nach `euler_low` und der Relation selbst. Nur diese Summe geht in die e₀-Komponente ein, und diese Komponente wird nicht gebraucht. Das ist die entthomogenisierte Form von Fables Π₀ = ∂Π/∂x₀.
+- `relation_zero_top`: Für 0 ≠ v ∈ C_k verschwindet jede Relation vom Grad ≤ k + 2 (`relation_zero` mit N = k + 2). Das ist die Injektivität aus Astra §2, erster Absatz.
+- `finrank_chain_le_one`: Ist (k + 2)(k + 3) = 2·dim J, also dim J = C(k + 3, 2), so gilt dim C_k ≤ 1. Das ist Astra §2, zweiter Absatz.
+  - **Abweichung vom Prosa-Schritt:** Astra schreibt w = f(q)v mit Grad f = a ≥ 1 und multipliziert mit q₁^b, b = k + 2 − a. Lean senkt den Grad schrittweise. Ist Grad f ≤ k + 1 − j, so ist q₁^{j+1} w = f′(q)v mit Grad f′ ≤ k + 1. Dann ist X₀^{j+1} f − f′ eine Relation vom Grad ≤ k + 2, also null, und es folgt Grad f ≤ k − j. Nach k + 1 Schritten ist f konstant. So braucht der Beweis den Begriff „Grad genau“ nicht.
+  - Dass die Monomvektoren J aufspannen, folgt aus `higherClosure_gen` und der Abzählung `card_monIdx` = dim J.
+- `gen_half_g_le_two_five`: die Hälfte g ≤ 2 für m ≥ 5. Für m ≥ 6 ist das der vorhandene Satz `gen_half_g_le_two'`. Für m = 5 läuft es so:
+  - Die Schranken geben s = 6 und g = 2.
+  - (AS) gibt C₃ = 0, weil 30 > 20 (`closure_bound`).
+  - Nach (K) gilt dim C₂ ≥ s − 2g = 2 (`chain_lower`).
+  - `finrank_chain_le_one` mit k = 2 gibt dim C₂ ≤ 1, Widerspruch.
+- `gen_e_one_g_mem_five`: e = 1 und g ∈ {3, 4} für m ≥ 5.
+
+**Ziel 1: Profilrechnung (`ThreeThreeSmall`).** Prüfung der Voraussetzungen `m ≥ 6` und `m ≥ 7` in den vorhandenen Sätzen:
+- `arith_half` braucht m ≥ 6. Für m = 6 gilt die vorhandene Rechnung (k ≥ 3 aus 18 ≤ 4k + 7, dann 30 > 24). Für m = 5 versagt sie genau an der Kette (6, 4, 2, 0). Damit ist `gen_e_one_g_mem` für m = 6 schon gültig, für m = 5 braucht es §2.
+- `lemmaA_33` hat keine Voraussetzung an m. `lemmaA_33_of_alg` braucht m ≥ 6 nur über `gen_e_one_g_mem`. `lemmaA_33_of_alg_five` ist derselbe Satz für m ≥ 5.
+- `balance_rigid`, `l_le`, `genMat_rank_add_le` und `lemmaB` haben keine Voraussetzung an m.
+- `gen_no_short_decomp` braucht m ≥ 7 nur in `arith_g34`. Für m ∈ {5, 6} lässt (B) mit t₀ = 4 − g die Fälle mit g = 3 übrig, so wie in Astras Tabelle.
+- `arith_five`: Mit der Folgerung von §3, „t₀ ≤ 1 ⇒ 3m ≤ s₀ + m + 2“, haben die Relationen für m ≥ 5 keine Lösung (`omega`). Für m ≥ 5 schließt §3 allein schon jedes g ∈ {3, 4} bis auf m = 5, h = 5, g = 4 aus: aus s₀ = m + h − 2 folgt h ≥ m, und 2h ≤ m + 5 lässt nur m = 5 zu. Diesen letzten Fall schließt (B) aus, 15 > 8 + 0 + 1. Die Barriere (Z) wird nicht benutzt, wie in Astra §1 vermerkt.
+
+**Ziel 3: Astra §3 ist nicht bewiesen.** Es steht nur als ausdrückliche Aussage `RowBoundOne K` in `ThreeThreeSmall`, in der Form von `lemmaB_mvPolynomial`. Die Aussage lautet: Für jede Zerlegung von ⟨3,3,m⟩ über K und jedes lineare π auf (X_K ⊗ Y_K)* gilt 3m ≤ dim ker π + m + 2, wenn die Zeilen an (1, z₁, z₂) über K(z₁, z₂) höchstens Rang 1 haben. Angebunden ist sie so:
+- `psiL`, `retL`, `psiL_injective`: z_j ↦ x₀ⱼ/x₀₀ von K[z₁, z₂] nach K[x][x₀₀⁻¹] ist injektiv. Die Retraktion schickt x₀₀ ↦ 1, x₀ⱼ ↦ z_j und die übrigen Variablen auf 0.
+- `genMat_map_alg`: Die Zeilen sind mit K-Algebrenhomomorphismen verträglich.
+- `rank_Pgen_le`: Die Rangschranke `hgen` an der Karte p/p₀ aus `ThreeThreeLinkC` gibt dieselbe Schranke an (1, z₁, z₂) über K(z₁, z₂). Der Beweis geht über `rank_map_le_of_injective`.
+- `gen_no_short_decomp_five_of`, `bound_algorithm_33_five_of`, `three_three_rank_ge_five_of`: 6m + 2 ≤ `YangBounds.tensorRank K 3 3 m` für m ≥ 5, **unter der Voraussetzung `RowBoundOne K`**.
+
+Zur Form der Aussage: Astra §3 setzt t₀ = 1 voraus. `RowBoundOne` verlangt nur Rang ≤ 1 und schließt damit auch Rang 0 ein. Bei Rang 0 verschwinden alle Gᵢ, also ist Q₀ = 0, und Lemma B, Schritte 3–4, gibt dim Q ≤ ⌊m/3⌋ ≤ m + 2. Diese Ergänzung ist nicht formalisiert und gehört zum Beweis von `RowBoundOne`. Die projizierte Brent-Gleichung (1) gilt für jedes π, deshalb steht π in der Aussage frei.
+
+### E4.3 `#print axioms`
+
+Ein Endsatz `three_three_plus_one_ge_five` ohne Voraussetzung existiert nicht (E4.5). Aus dem lokalen Lauf mit den Schritten des Workflows über die ganze Bauliste:
+- „Build completed successfully (4747 jobs)“;
+- `SORRY-COUNT|0`;
+- `AXIOM-SUMMARY|theorems=2078|nonstandard=0`.
+
+Neue Einträge: `ThreeThreeEquality` 33 und `ThreeThreeSmall` 28, Sätze und von Lean erzeugte Hilfssätze. Alle hängen höchstens von `propext`, `Classical.choice` und `Quot.sound` ab. Die tragenden Sätze:
+
+| Satz | Axiome |
+|---|---|
+| `YangBounds.ThreeThree.euler_low` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.gen_step_top` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.relation_zero_top` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.finrank_chain_le_one` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.gen_half_g_le_two_five` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.gen_e_one_g_mem_five` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.lemmaA_33_of_alg_five` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.psiL_injective` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.rank_Pgen_le` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.arith_five` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.gen_no_short_decomp_five_of` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.bound_algorithm_33_five_of` | `propext`, `Classical.choice`, `Quot.sound` |
+| `YangBounds.ThreeThree.three_three_rank_ge_five_of` | `propext`, `Classical.choice`, `Quot.sound` |
+
+`RowBoundOne` ist eine Definition (ein `Prop`), kein Axiom. Die drei Sätze mit `_of` nehmen sie als Voraussetzung. Den Toolchain-Stand und den Bauweg des lokalen Laufs beschreibt E3.3. Die Toolchain kam diesmal als Archiv von den GitHub-Releases, weil `release.lean-lang.org` im Netz der Sitzung gesperrt ist.
+
+### E4.4 Actions-Lauf
+
+Workflow „Lean build (erkundung n2n)“ auf Pull Request #1419:
+- Lauf `49902361254` auf `6abc03d`: success. Das ist der Commit mit beiden Lean-Dateien und der ergänzten Bauliste. Alle fünf Jobs waren erfolgreich. Im Job „Build paket-stapleton and report axioms“:
+  - „Build completed successfully (4747 jobs).“
+  - `SORRY-COUNT|0`
+  - `AXIOM-SUMMARY|theorems=2078|nonstandard=0`
+
+### E4.5 Stand
+
+Geliefert in der Reihenfolge des Auftrags, alles lokal ohne `sorry` gebaut und ungeprüft:
+- **Ziel 2 (Astra §2):** vollständig, `finrank_chain_le_one` und `gen_half_g_le_two_five`.
+- **Ziel 3 (Astra §3):** nicht bewiesen. Er steht als Aussage `RowBoundOne` mit Anbindung an `piQ`, an die Karte aus `ThreeThreeLinkC` und an Lemma B. Was fehlt, ist der Beweis von `RowBoundOne`. Er umfasst:
+  - §3.1: den gemeinsamen Polynomvektor G über K[p₁, p₂, p₃], ggT-Kürzung im faktoriellen Ring und die Identifikation von Q₀ mit den Koeffizienten;
+  - §3.2: Grad 0 ist unmöglich, bei Grad 1 gilt dim Q₀ ≤ 3, dazu dim Q/Q₀ ≤ ⌊m/3⌋ aus Lemma B, Schritte 3–4;
+  - §3.3: Grad 2, die Darstellung (2), dass die zᵢ ganz Q erzeugen, das generische H über einem Funktionenkörper und der Vergleich der Nullstellen von det(T·I₃ − M_r(H)).
+
+  Die Projektion `piQ`, die Brent-Gleichung `ThreeThreeLemmaB.brent` und `Q0`/`finrank_range_le` sind dafür schon vorhanden. Der Umfang ist nach meiner Schätzung deutlich größer als eine Sitzung.
+- **Ziel 1 (Profilrechnung):** vollständig unter `RowBoundOne`, mit der Prüfung der Voraussetzungen an m (E4.2).
+- **Ziel 4 (Endsatz):** nur bedingt, als `three_three_rank_ge_five_of` mit Voraussetzung `RowBoundOne K`. Den Satz `three_three_plus_one_ge_five` ohne Voraussetzung, die Aussagen-Datei, die Lösungsdatei und die Comparator-Konfiguration habe ich nicht angelegt. Eine Lösungsdatei ließe sich ohne Beweis von §3 nicht ohne `sorry` bauen. Ist `RowBoundOne K` für jeden Körper bewiesen, folgt der Endsatz für m ≥ 7 aus `three_three_rank_ge` und für m ≥ 5 aus `three_three_rank_ge_five_of`.
+
+Was der Prüfer ansehen sollte:
+- Ob `gen_step_top` Fables (AS) für j = k + 2 trifft. Neu ist die Euler-Summe statt der Einzelvektoren ε′_c.
+- Ob `RowBoundOne` Astra §3 trifft: Rang ≤ 1 an (1, z₁, z₂) über K(z₁, z₂), π beliebig, Schluss 3m ≤ dim ker π + m + 2.
+- Ob `rank_Pgen_le` die Karte aus Etappe 3 korrekt auf die Karte (1, z₁, z₂) überträgt.
+
+### E4.6 Hinweise für die Portierung
+
+- **Abhängigkeitshülle.** `ThreeThreeEquality` importiert `ThreeThreeClosure` und zwei Mathlib-Module (`Mathlib.RingTheory.MvPolynomial.EulerIdentity`, `Mathlib.Algebra.MvPolynomial.NoZeroDivisors`). `ThreeThreeSmall` importiert `ThreeThreeEquality` und `ThreeThreeEnd`. Die Hülle ist damit die aus E3.6 plus diese zwei Dateien.
+- **Namen.** Alle neuen Sätze liegen im Namensraum `YangBounds.ThreeThree`. Die Namen `psiL`, `retL` und `zEval` sind neu. `retL` heißt nicht `rhoL`, weil `rhoL` in `ThreeThreeLinkC` schon vergeben ist.
+- **Fortsetzung.** Ein weiterer Lauf kann in `ThreeThreeSmall.lean` oder in einer neuen Datei `RowBoundOne` beweisen. Dann reichen für den Endsatz wenige Zeilen: Fallunterscheidung m ≥ 7 / m ∈ {5, 6} oder gleich `three_three_rank_ge_five_of`. Dazu kommen eine Aussagen-Datei, eine Lösungsdatei und eine Comparator-Konfiguration nach dem Muster von Etappe 3.
+- **Warnungen.** Beide neuen Dateien bauen ohne Warnung.
