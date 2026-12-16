@@ -313,3 +313,24 @@ Die Zahl in (c) ist eine Obergrenze, das zeigt die Kalibrierung an m = 8 und 9. 
 - **Zurückgestellt:** SAT2-open, UNSAT2, D3 und D4. Dort fehlen Grundwerkzeuge: ein Ersatz für P5, eine Bildebene bei j ≤ 2 und Lemma 2 bei Δ ≥ 3.
 
 **Vergeben:** Astra bekommt Paket A und Paket B (Wunsch von Justus). Opus bekommt die gesättigten Muster SAT2 aus der Klasse (a).
+
+## Nachtrag 16.12.2026, 11:40: m = 6 und m = 7, erste Runde
+
+Alle drei Berichte sind nur Prosa und nicht gegengelesen.
+
+**Opus, SAT2** (`opus-4m-m6-m7-sat2.md`, #1343): **Alle 34 Zustände fallen**, 14 bei m = 6 und 20 bei m = 7. In 28 Fällen trägt das Argument wörtlich. An zwei Stellen hat Opus es angepasst und den Schritt ausgeschrieben:
+- m = 6, (3,3,7,1,1): Das Kettenende trägt eine Stufe höher, oder die Kurzkettenbarriere aus A8-3 §6.2 greift.
+- m = 6, (4,7,11,1,0): n = 4 und s = 0 kommen hier neu vor.
+
+**Astra, Paket B** (`codex-astra-4m-m6-m7-paket-b.md`, #1345): Je **24 von 29** Zuständen fallen. Neu sind eine verschärfte Wurzelzählung bei einer Kerndimension (§3) und die Hyperebene bei m = 7, l = 8 mit einer Faser, die sich mit z bewegt. Offen bleiben 10 Zustände, Tabelle in §6. Dazu kommt ein Befund zur Vorsortierung: Deren e-Schranke für dim S = 2 hat Astra zurückgenommen; die betroffenen Streichungen sind im Programm mit „+“ markiert.
+
+**Astra, Paket A** (`codex-astra-4m-m6-m7-paket-a.md`, #1346): **16 von 27** Zuständen fallen bei m = 6, **8 von 11** bei m = 7. Neu sind:
+- ein Kegelschnittschluss bei zwei Kerndimensionen;
+- die Projektion entlang eines linearen Faserbilds ohne Rückkehrkern;
+- e ≤ l − q − 2 am Ausnahmeblock.
+
+Offen bleiben die Zustände der Tabelle in §7.
+
+**Wichtig für die Gegenlesung:** Astra stellt in Paket A §5 fest, dass die allgemeine Schranke **e ≤ 1 bei γ = 1, dim S = 2** aus der Vorsortierung §2.2 nicht begründet ist. Für m = 9 leitet Neon (#1340, Prüfpunkt 6, Punkt 4) sie konkret über den Container her, also nicht über diese allgemeine Schranke. Zu prüfen bleibt, ob einer der Ausschlüsse bei m = 8, 9 oder in der Vorsortierung von m = 6, 7 die allgemeine Fassung benutzt.
+
+**Stand m = 6, 7:** SAT2 ist geschlossen. Aus den Paketen A und B bleiben etwa 20 Zustände offen. Zurückgestellt bleiben SAT2-open, UNSAT2 und Δ ≥ 3 (Vorsortierung §4.4).

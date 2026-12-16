@@ -8085,3 +8085,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: keine Läufe; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsiebenundneunzigster Teil: m = 6 und m = 7, erste Runde
+
+- Eingetragen, alle nur in Prosa und nicht gegengelesen:
+  - `erkundung/n2n/opus-4m-m6-m7-sat2.md` (#1343): alle 34 Zustände fallen.
+  - `erkundung/n2n/codex-astra-4m-m6-m7-paket-b.md` (#1345): je 24 von 29 fallen.
+  - `erkundung/n2n/codex-astra-4m-m6-m7-paket-a.md` (#1346): 16 von 27 bzw. 8 von 11 fallen.
+- Befund von Astra: Die allgemeine Schranke e ≤ 1 bei γ = 1, dim S = 2 aus der Vorsortierung ist nicht begründet. Ob sie in die Ausschlüsse bei m = 8 und m = 9 eingeht, muss die Gegenlesung prüfen.
+- Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: zwei Codex-Läufe (Astra) und ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
