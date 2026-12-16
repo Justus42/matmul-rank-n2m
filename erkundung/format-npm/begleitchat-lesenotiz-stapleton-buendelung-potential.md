@@ -235,3 +235,16 @@ Lean-Etappe 4 für m = 5, 6 ist vergeben (`erkundung/format-npm/auftrag-opus-lea
 - **Endsatz nur bedingt:** `three_three_rank_ge_five_of_dichotomy`.
 
 Opus schätzt mehr als eine weitere Sitzung. Fortsetzung: `erkundung/format-npm/auftrag-opus-lean-333-etappe4b.md`. Stufe 17 wird eingefroren, wenn 4b steht.
+
+## Nachtrag 16.12.2026, 23:00: Lean ⟨3,3,m⟩ ab m = 5 fertig (#1423)
+
+**Claude Code, Opus 5.5, Etappe 4b.** `ThreeThreeDichotomy` beweist `RowsDichotomy K` für jeden Körper. Opus hält die Formulierung für richtig getroffen und nicht zu stark; eine Abschwächung war nicht nötig.
+
+Der Endsatz `MatMulRank.three_three_plus_one_ge_five`, 6m + 2 ≤ R_K(⟨3,3,m⟩) für m ≥ 5 über jedem Körper:
+- steht in eigener Aussagen-Datei, Lösungsdatei und Comparator-Konfiguration;
+- ist mit der Aussagen-Datei abgeglichen;
+- baut in Actions grün: `SORRY-COUNT|0`, 2164 Sätze, nur Standardaxiome.
+
+Damit gilt R(⟨3,3,m⟩) ≥ 6m + 2 für jedes m ≥ 1: ab m = 5 in Lean, darunter aus der Literatur.
+
+**Prüfung durch den Begleitchat:** Am Kopf von #1423 haben alle 461 `.lean`-Dateien des Repos einen `module`-Kopf, keine hat mehr als 10 000 Zeilen. Vor den Schlussläufen ist das zu wiederholen.

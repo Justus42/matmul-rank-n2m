@@ -171,3 +171,16 @@ Dieser Nachtrag ersetzt die Nachträge von 21:45 und 22:15, soweit sie widerspre
   - Bonus mit dem größten erzählerischen Wert: m = 12. Sind 10, 11 und 12 exakt 5m, dann ist 13 über Körpern mit mindestens drei Elementen die erste Breite unter 5m (13–15 sind dort mit 5m − 1 geprüft, B-043).
   - A₉ wird nicht auf unbestimmte Zeit zurückgehalten. Bleiben A₁₀ und A₁₁ länger offen, wird der 45er eigenständig veröffentlicht (Dot).
 - **Budgetregel A₁₀ (Dot):** Nach Runde 2 wird nur dann direkt weiter Budget eingesetzt, wenn ein ganzer Restzweig fällt oder ein neues Lemma mehrere offene Fälle auf einmal erfasst. Eine nochmals kürzere Fallliste reicht nicht.
+
+## Nachtrag 16.12., 23:00: Umfang eingefroren
+
+- **Lean-Etappe 4b steht** (#1423): `three_three_plus_one_ge_five`, m ≥ 5, über jedem Körper. Der Umfang von Stufe 17 ist damit **eingefroren**:
+  - Yang + 1;
+  - Stapleton + 1 mit Bündelsatz;
+  - ⟨3,3,m⟩ ≥ 6m + 2 ab m = 5;
+  - die Schärfe 26 und 32 (32 bei 2 ≠ 0).
+- **Aufräumrunde vergeben:** `erkundung/stufe17-vorbereitung/auftrag-opus-aufraeumrunde.md`. Sie liefert ein Paket `paket-plus-eins` mit gemeinsamer Aussagen-Datei. Stufe 17 portiert dann dieses Paket, nicht die alten.
+- **Prüfung auf `module`-Kopf und Zeilenzahl:** Am Kopf von #1423 erfüllen alle 461 `.lean`-Dateien beides. Vor den Schlussläufen wird das wiederholt.
+- **Noch offen vor dem Start:**
+  - dieser Entwurf als Fassung 0.19 von `PROTOKOLL.md` und `CLAUDE.md`, an den eingefrorenen Umfang angepasst; das ändert nur Justus selbst;
+  - der Eintragstext (Teil 2) mit dem Absatz zu ⟨3,3,m⟩ und der Literatur für m ≤ 4.

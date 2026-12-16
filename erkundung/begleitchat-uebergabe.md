@@ -120,3 +120,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „425“, „333“), entgegen der Regel oben. Künftig wieder ohne Ziffern.
 
 ## Nachträge
+- **16.12., 23:00:** Lean ⟨3,3,m⟩ ab m = 5 fertig (#1423). Der Umfang von Stufe 17 ist eingefroren. Die Aufräumrunde ist vergeben (`erkundung/stufe17-vorbereitung/auftrag-opus-aufraeumrunde.md`). Prüfung aller `.lean`-Dateien: 461, alle mit `module`-Kopf, keine über 10 000 Zeilen. LOG-Teil 629 (vergeben), nächster der 630.

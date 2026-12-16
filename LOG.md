@@ -8433,3 +8433,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, `erkundung/stand.yml`.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunundzwanzigster Teil: ⟨3,3,m⟩ in Lean ab m = 5, Umfang eingefroren
+
+- **Eingang:** #1423 (Claude Code, Opus 5.5): Etappe 4b. `RowsDichotomy` ist bewiesen, Endsatz `MatMulRank.three_three_plus_one_ge_five` (m ≥ 5) ohne `sorry`, nur Standardaxiome, Actions grün.
+- **Geprüft durch den Begleitchat:** 461 `.lean`-Dateien am Kopf von #1423, alle mit `module`-Kopf und höchstens 10 000 Zeilen.
+- **Entscheidung:** Der Umfang von Stufe 17 ist eingefroren (Nachtrag im Entwurf).
+- **Neuer Auftrag:** `erkundung/stufe17-vorbereitung/auftrag-opus-aufraeumrunde.md`.
+- **Nachgeführt:** Lesenotiz, `erkundung/stand.yml`, Stufe-17-Entwurf, Übergabe.
+- **Verbrauch:** ein lokaler Prüflauf; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
