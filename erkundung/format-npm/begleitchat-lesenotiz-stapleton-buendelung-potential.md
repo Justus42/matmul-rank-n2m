@@ -81,3 +81,21 @@ E5 ist vergeben (`auftrag-opus-lean-stapleton-plus-eins-e5.md`).
 - **Drittlesung** von (KD), (K-DG) und ⟨4,4,5⟩ ≥ 44: nach Entscheidung von Justus durch GPT 6.2 Sol über Codex, ohne Kenntnis der Opus-Lesung (`auftrag-sol-drittlesung-stapleton-plus-zwei.md`).
 - **Stufe 17:** Entwurf `erkundung/stufe17-protokollentwurf.md` für Yang + 1 und Stapleton + 1 im Hauptbaum. Start erst, wenn E5 und E6 stehen. Stapleton + 2 und ⟨5,2,5⟩ ≥ 39 sind nicht Teil davon.
 - **⟨5,2,5⟩ ≥ 39 und Lean:** Zustand 71 braucht die Klassifikation der Flächen minimalen Grades in ℙ⁴. Dafür hat Mathlib nichts. Für Lean und Palomar bräuchte es einen elementareren Weg für 71, sonst bleibt die Schranke Prosa.
+
+## Nachtrag 16.12.2026, 18:10: Sol liest Stapleton + 2; Lean E5
+
+**Drittlesung durch GPT 6.2 Sol über Codex** (`sol-drittlesung-stapleton-plus-zwei.md`, #1385). Sol hat die Opus-Lesung nicht gelesen.
+- **(KD): trägt mit Reparatur.** Die Fallrechnung in §2.1.3 Punkt 1 braucht zwei Ergänzungen:
+  - d = 5: der Zweig u = 1 fällt nach (10);
+  - d = 4: ein elementarer Ersatz für die Kneser-Schlupfschranke.
+
+  Sol liefert beide.
+- **(K-DG): trägt mit Reparatur.** Wortlaut und Anwendung von Mirandola–Zémor Thm 3.3 stimmen, ebenso die Blockzerlegung, die Schlupfschranke und die Formel für m₀ (Probe an (15,4), (16,4), (7,3)). Zu ergänzen sind:
+  - (G+) für a > d;
+  - die Zweigwahl bei d = 4;
+  - der fehlende Teilfall d = 4, a ≥ 4. Sol schließt ihn.
+- **⟨4,4,5⟩ ≥ 44: trägt.** Die Orientierung (4,4,5) erzwingt den Zweig l < ad. Die Schlupfrechnung bei d = 3 und der Büschelschluss greifen schon bei m = 5.
+
+Damit ist Stapleton + 2 in den Bereichen von (KD) und (K-DG), einschließlich ⟨4,4,5⟩ ≥ 44, von zwei Modellen gelesen worden: Opus und Sol. Autor ist Neon. Die Reparaturen stammen von Sol, ein zweiter Leser hat sie nicht gesehen; Lean würde sie prüfen.
+
+**Lean E5** (#1384): ⟨4,3,m⟩ und der Ausschluss (d,a) = (3,2) bauen ohne `sorry`, 877 Sätze, nur Standardaxiome. Der Ausschluss gilt nun für alle Formate am generischen Punkt. E6 (Endsatz) ist auf 200–400 Zeilen in einem Lauf geschätzt und vergeben (`auftrag-opus-lean-stapleton-plus-eins-e6.md`).
