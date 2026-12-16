@@ -290,3 +290,26 @@ Alles stimmt. Die Schlüsse sind sehr knapp formuliert. Besonders §2.1 (Symmetr
 **Noch offen:** Die Lemmata HH9, GL und KZ in `opus-rest-4m-m9.md` und die runde-3-Schlüsse hat außerhalb von Claude bisher nur Hydrogen gelesen. Darauf stützt sich Astras Schluss bei m = 9. Vorschlag: eine gebündelte Lesung mit Neon über die drei Opus-Restberichte.
 
 **Modellangaben berichtigt:** Die Antigravity-Läufe #1321, #1325 und #1329 liefen mit Neon, #1332 mit Hydrogen, #1337 mit Neon hoch. Die Lesung mit Hydrogen zur Astra-Lesung wurde abgebrochen.
+
+## Nachtrag 16.12.2026, 11:00: Neon-Lesung der Opus-Restberichte, Vorsortierung m = 6 und m = 7
+
+**Antigravity mit Neon, Reasoning hoch** (`antigravity-neon-gegenlesung-opus-rest-4m.md`, #1340) urteilt **trägt** über alle sechs Prüfpunkte. Es gibt keine Lücke und nur vier Präzisierungen. Eine davon: Die Faktor-2-Kritik von Opus an der Eigenwerttechnik trifft nicht zu. **Damit ist für m = 8 und m = 9 jedes Glied der Kette auch außerhalb von Claude von einem Pro-Modell gelesen.** Die Glieder sind die Pakete, die Restberichte von Opus und Antigravity und Astra. Ausnahme sind die Pakete A8 und A9 selbst; sie hat nur Opus gelesen.
+
+**Opus-Vorsortierung** (`opus-vorsortierung-4m-m6-m7.md`, #1341, mit Programm):
+
+| | m = 6 | m = 7 |
+|---|---:|---:|
+| Profile | 66 | 56 |
+| Zustände | 183 | 127 |
+| fallen | 58 | 42 |
+| offen | 125 | 85 |
+| (a) Übertragung | 27 | 27 |
+| (b) Astra-Lemma | 2 | 8 |
+| (c) Werkzeug fehlt | 96 | 50 |
+
+Die Zahl in (c) ist eine Obergrenze, das zeigt die Kalibrierung an m = 8 und 9. Der Paketvorschlag sieht so aus:
+- **A:** s ≤ 1, konstant oder hoher Sternrang; 27 + 11 Zustände.
+- **B:** δ ≥ 1 oder s = 2 bei ρ = m − 2; 29 + 29 Zustände.
+- **Zurückgestellt:** SAT2-open, UNSAT2, D3 und D4. Dort fehlen Grundwerkzeuge: ein Ersatz für P5, eine Bildebene bei j ≤ 2 und Lemma 2 bei Δ ≥ 3.
+
+**Vergeben:** Astra bekommt Paket A und Paket B (Wunsch von Justus). Opus bekommt die gesättigten Muster SAT2 aus der Klasse (a).
