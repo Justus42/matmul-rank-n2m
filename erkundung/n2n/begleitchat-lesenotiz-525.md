@@ -63,3 +63,14 @@ Vom Begleitchat neu laufen lassen: Das Zählprogramm in §6 gibt dieselbe Ausgab
 Gelänge auch dort ein Ausschluss, wäre R(⟨5,2,5⟩) ≥ 39 hergeleitet.
 
 Bei m = 6 fällt zusätzlich (5,8,12,0,1) mit Δ = 1, γ = 0. In drei weiteren Zuständen fällt der Zweig mit vollem Faserbild. Zur Nebenfrage e ≤ 1: Ein lokales Blockmodell mit e = 2 erfüllt beide Paarungsformeln, seine Gewichte stammen aber nicht von einem konstanten W. Für echte Zerlegungen bleibt die Frage offen.
+
+## Nachtrag 16.12.2026, 14:15: Neon liest das Rechtecklemma
+
+**Antigravity, Neon hoch** (`antigravity-gegenlesung-astra-s0.md`, #1369, Teil 1). Urteil: **trägt**, in allen fünf Prüfpunkten und auch in Charakteristik 2. Das Rechtecklemma braucht nur W(ab) = 0, W(Cb) = I und SN über k(z).
+
+Bei ⟨5,2,5⟩ fallen 21 von 24 Zuständen, in Charakteristik 2 sind es 24 von 27. **Offen bleiben drei Zustände, über jedem Körper:**
+- 71 (Δ = 2, γ = 0, κ = t = 0, c = 0);
+- 75 (Δ = 1, γ = 0, R_z nicht konstant, dim R^c = 10, dim R⁺ = 13);
+- der Zweig κ = 2 von 82 (Δ = 0, R konstant, STATIC38).
+
+Bei ⟨4,2,6⟩ hält auch der zusätzliche Ausschluss.

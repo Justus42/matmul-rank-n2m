@@ -8182,3 +8182,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: keine Läufe; keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechster Teil: Rechtecklemma und (K-DG) gegengelesen
+
+- Eingetragen:
+  - `erkundung/n2n/antigravity-gegenlesung-astra-s0.md` (#1369): Beide Teile tragen.
+  - `erkundung/format-npm/opus-gegenlesung-stapleton-kdg.md` (#1370): Der Kern trägt.
+- Ergebnisse:
+  - ⟨5,2,5⟩: Offen bleiben drei Zustände.
+  - Stapleton + 2 gilt in weiten Bereichen.
+  - R(⟨4,4,5⟩) ≥ 44 über jedem Körper. Die bekannte Grenze liegt nach Opus bei 41; ob die 44 neu ist, ist ungeprüft.
+  - Der Lean-Weg für Stapleton + 1 ist offen.
+- Lesenotizen, Landkarte, `erkundung/stand.yml` (neues Ergebnis stapleton-plus-zwei-kdg, n525) und Übergabe nachgeführt.
+- Verbrauch: ein Antigravity-Lauf (Neon hoch) und ein Claude-Code-Lauf (Opus); keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
