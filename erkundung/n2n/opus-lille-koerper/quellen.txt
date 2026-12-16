@@ -1,0 +1,22 @@
+Sources of the checked decompositions (files are not in the repository; see the licence note in the report).
+
+Lille catalogue (Sedoglavic), retrieved 2026-12-16, 16:43 UTC. No licence statement found on the pages.
+  https://fmm.univ-lille.fr/2x4x4_tensor.mpl.bz2   38960ef25bc062e9cb0e18535287b5c7f43bd8aa5be211eb6dc6dbaec1acafcd
+  https://fmm.univ-lille.fr/2x4x5_tensor.mpl.bz2   f9cb044f9666ea5e9a27662e4d826bb931ab9eacfccaa4fc8665cc9fbd1707c3
+  https://fmm.univ-lille.fr/2x4x6_tensor.mpl.bz2   410869a40c52473374a2d67c1cc9c87f2dc8536add174a66933941d0d09bda26
+  https://fmm.univ-lille.fr/2x4x7_tensor.mpl.bz2   c232b83311c059803b7124a8baf043c8a58b355714cd6363ea8bb00f40956c68
+  https://fmm.univ-lille.fr/2x4x8_tensor.mpl.bz2   8ca276bac004788f22fe35055150cdd8f76e91054008983a30f61069008adb53
+  https://fmm.univ-lille.fr/2x4x9_tensor.mpl.bz2   afdeadd72782a23d97476d42f68370f0da721bbe0ea42dfbe82a2926ce7cd7e3
+  https://fmm.univ-lille.fr/2x4x10_tensor.mpl.bz2  9640ca2bc493ab960c4a3f69153618b8e24f9d2d3dc4aa46a1dd8cf84b053bd8
+  (decompress with bunzip2 -k; pruefe.py reads the .mpl files)
+
+Perminov, FastMatrixMultiplication (MIT licence), commit b764e5cabd3f215af00368b3f06a16319b82cae9 (2026-12-15),
+retrieved 2026-12-16. Base URL:
+  https://raw.githubusercontent.com/dronperminov/FastMatrixMultiplication/b764e5cabd3f215af00368b3f06a16319b82cae9/schemes/results/ZT/
+  2x4x6_m39_ZT.json   3a93d8bc5fc5b006418dc00036d9d872aac099444834a8d9fd86753b1fa61711  (added 2026-02-26, 6190143)
+  2x4x7_m45_ZT.json   f88c7c20c7f6239397c1b79726fd2c0b252437f15987553849268326a2239d9d  (added 2026-05-13, 8e92e20)
+  2x4x8_m51_ZT.json   4d1116610dc4f9e62c9c5a7c2677f99c6991cfe7d0ff92f978dd00c8e2b4838d  (added 2026-05-04, 5c4a34a)
+  2x4x9_m58_ZT.json   7cb2e884d2f0453f8829ad5807c1f3e15257a68c01629088e3529e747ca06341  (added 2026-04-03, 136c310)
+  2x4x10_m64_ZT.json  52135ebb32e1a120b71c7e736bb8fcb3672bc5f8ea5fdccc2af04c3ebd7c8a1c  (added 2026-04-13, 224d6b2)
+
+Run: python3 -I pruefe.py LILLE_DIR PERMINOV_DIR   (output of the run on 2026-12-16: ausgabe.txt)
