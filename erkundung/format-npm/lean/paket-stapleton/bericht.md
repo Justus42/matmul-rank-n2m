@@ -179,7 +179,7 @@ Auftrag: `erkundung/format-npm/auftrag-opus-lean-stapleton-plus-eins-e3.md`. Cla
   - Aus dem Hauptbaum, nur lesend, die Signaturen von `IsDeriv` (`SatzC444Kern.lean`), `changeBasis` (`YangN3Teil2.lean`) und `BilinearAlgorithm.baseChange` (`YangN3Teil1.lean`).
 - **Nicht gelesen:** `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/` und `archiv/`. `versuche/` habe ich nicht erneut durchsucht; der E1/E2-Lauf hatte dort nichts Einschlägiges gefunden. Aus dem Projektgedächtnis wurde mir nichts eingeblendet.
 - **Keine Fremdmodelle, keine Subagenten.** Jeder lokale `lake build` lief unter 30 Minuten.
-- **Zeit:** Die Uhr des Containers lief in dieser Sitzung nicht verlässlich. `date` zeigte zwischen dem ersten und dem letzten Aufruf nur gut zehn Minuten. Nach meiner Schätzung blieb der Lauf unter den zwei Sitzungsstunden des Auftrags. Messen konnte ich das nicht.
+- **Zeit:** Nach der Uhr des Containers lief die Sitzung von 14:01 bis etwa 14:20 UTC. Die Zeitstempel des Actions-Laufs passen dazu (Checkout 14:15 UTC). Die Arbeit blieb also deutlich unter den zwei Sitzungsstunden des Auftrags.
 
 ### E3.1 Neue Dateien
 
@@ -245,7 +245,7 @@ Die kopierten Dateien unter `lean/YangBounds/` habe ich danach wieder entfernt. 
 
 **Bauliste:** Die drei neuen Dateien stehen in der Reihenfolge `PlusOneQuadric`, `PlusOneGeneric`, `PlusOneBarrier` hinter E2. Der Workflow und `erkundung_pakete.py` bleiben unverändert: Der Matrixeintrag `paket-stapleton` und die Auslöserpfade aus E1/E2 decken neue Dateien unter `paket-stapleton/` schon ab.
 
-**Actions:** Den Lauf auf dem Pull Request trage ich nach, sobald er durch ist (§E3.7).
+**Actions:** siehe §E3.7.
 
 ### E3.5 Stand
 
@@ -282,4 +282,4 @@ Zusammen bleiben etwa 1 600–2 900 Zeilen in 4–5 Läufen. Die Unsicherheit li
 
 ### E3.7 Actions
 
-Wird nach dem Lauf auf dem Pull Request ergänzt.
+Workflow `Lean build (erkundung n2n)` auf Pull Request #1376, Lauf 49817076167, Job `Build paket-stapleton and report axioms` (153489122708): `success`. Gebaut wurde der Merge-Commit `a6a46a6e847c41e133bf105ca36c2b7792cefe30`, also Commit `fc325f8` auf `main` `969e374`. Das Protokoll zeigt `Build completed successfully (4281 jobs)`, `SORRY-COUNT|0` und `AXIOM-SUMMARY|theorems=574|nonstandard=0`, wie lokal. Die vier anderen Pakete des Workflows bauten im selben Lauf ebenfalls (`success`). Spätere Commits auf dem Zweig ändern nur diesen Bericht.
