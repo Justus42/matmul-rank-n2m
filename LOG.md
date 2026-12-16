@@ -7982,3 +7982,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lesenotiz, Landkarte, `erkundung/stand.yml` und Übergabe nachgeführt.
 - Verbrauch: zwei Claude-Code-Läufe (Opus); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, fünfhundertsechsundachtzigster Teil: Angriffe auf die Reste bei m = 8 und m = 9
+
+- Neue Aufträge: `erkundung/n2n/auftrag-opus-rest-4m-m9.md` (Claude Code, Opus 5.5; fünf Zustände) und `erkundung/n2n/auftrag-antigravity-rest-4m-m8.md` (Antigravity, Gemini 4 Hydrogen, Reasoning hoch; neun Zustände). Grund für diese Verteilung: Der ChatGPT-Chat teilt sein Nutzungslimit jetzt mit Codex.
+- `erkundung/stand.yml`, Landkarte und Übergabe nachgeführt.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
