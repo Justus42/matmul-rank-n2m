@@ -167,7 +167,7 @@ Alle hängen höchstens von `propext`, `Classical.choice` und `Quot.sound` ab. D
 
 Die Kopien, die `stage` unter `lean/YangBounds/` anlegt, sind nicht eingecheckt. Unter `lean/` ist im Zweig nichts geändert.
 
-**Actions:** Der Workflow „Lean build (erkundung n2n)“, Job `paket-stapleton`, läuft auf dem Pull Request. Lauf und Ergebnis trage ich in §8 nach.
+**Actions:** siehe §8.
 
 ## 6. Stand
 
@@ -197,4 +197,12 @@ Grundlage: Fable §5, §6.2 und §9 und die Erfahrung dieser Etappe. Alles hier 
 
 ## 8. Actions
 
-Wird nach dem ersten Lauf auf dem Pull Request nachgetragen.
+Lauf `49887045794` des Workflows „Lean build (erkundung n2n)“ auf Pull Request #1406, Commit `4949189`. Job `Build paket-stapleton and report axioms` (`153737687826`):
+
+- alle Schritte `success`;
+- „Build completed successfully (4707 jobs)“;
+- `SORRY-COUNT|0`;
+- `AXIOM-MODULE|YangBounds.ThreeThreeChain|40`, `…ThreeThreeBalance|39`, `…ThreeThreeHalf|17`, `…ThreeThreeClosure|55`;
+- `AXIOM-SUMMARY|theorems=1797|nonstandard=0`.
+
+Das stimmt mit dem lokalen Lauf in §5 überein. Der Nachtrag dieses Abschnitts ändert nur den Bericht, keine Lean-Datei.
