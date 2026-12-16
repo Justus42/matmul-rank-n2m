@@ -20,7 +20,7 @@ Nach meiner Lesung bleiben bei m = 6 noch 66 Zustände offen, bei m = 7 noch 31 
 
 ### 1.1 §1, Eingänge und Wurzelprodukte
 
-**Urteil: trägt.** Die Schritte p_i ⊗ d_i ∈ P_v und C_i ⊗ B_i ≡ C_i ⊗ d_i mod P sind die geprüften Werkzeuge aus A8-2 und der reparierten Astra-Zählung. Neu ist nur, dass P auch R⁺ nach Restriktion auf konstante Unterräume sein darf. Das ist richtig, weil die drei Koeffizienten jeder restringierten Zeile in R⁺|_{X⊗H} liegen und W(CB) = I nach Restriktion den Dualraum von X⊗H aufspannt. Keine Lücke.
+**Urteil: trägt.** Die Schritte p_i ⊗ d_i ∈ P_v und C_i ⊗ B_i ≡ C_i ⊗ d_i mod P sind die gegengelesenen Werkzeuge aus A8-2 und der reparierten Astra-Zählung. Neu ist nur, dass P auch R⁺ nach Restriktion auf konstante Unterräume sein darf. Das ist richtig, weil die drei Koeffizienten jeder restringierten Zeile in R⁺|_{X⊗H} liegen und W(CB) = I nach Restriktion den Dualraum von X⊗H aufspannt. Keine Lücke.
 
 ### 1.2 §2, Zählen mit einem zusätzlichen Rang, (1), (2) und M = 2
 
@@ -210,7 +210,7 @@ Richtig angewandt sind:
 - SPEC-t;
 - SV in der Form d_V ≤ 2a − m + b;
 - FR und FR-V;
-- Q10, in L2 neu bewiesen;
+- Q10, in L2 neu hergeleitet;
 - VAR als allgemeine Schranke ρ − q;
 - die reparierte Wurzelzählung für k ≤ 1.
 
