@@ -8301,3 +8301,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neuer Auftrag:** `erkundung/auftrag-antigravity-gegenlesung-333.md`.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechzehnter Teil: Grenzverschiebung, ⟨3,3,m⟩ gegengelesen
+
+- **Aufträge seit dem letzten Teil:** `erkundung/auftrag-opus-grenzverschiebung.md` (#1391) und `erkundung/auftrag-opus-lean-fremdbestand.md` (#1395).
+- **Eingang:**
+  - #1394 (Opus): Grenzverschiebung je Format. Skript und CSV liegen unter `erkundung/grenzverschiebung/`.
+  - #1396 (Antigravity, Neon): Gegenlesung ⟨3,3,m⟩ ≥ 6m + 2 für m ≥ 7, trägt.
+- **Nachgeführt:** Lesenotiz `erkundung/format-npm/begleitchat-lesenotiz-stapleton-buendelung-potential.md`, `erkundung/stand.yml` (n333-6m2 Marke gegengelesen), Landkarte, Übergabe.
+- **Offen für Justus:** die Lizenzzeile für die Leaps-Daten (MIT) in `lit/LIZENZEN.md` nach 11.3.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

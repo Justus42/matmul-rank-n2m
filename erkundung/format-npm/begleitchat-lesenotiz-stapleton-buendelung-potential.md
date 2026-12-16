@@ -123,3 +123,34 @@ Damit ist Stapleton + 2 in den Bereichen von (KD) und (K-DG), einschließlich �
 - **Nebenbefund:** Die Literaturwache zu Satz F führt Ivanov (2026) mit R(⟨3,3,3⟩) ≥ 21 über jedem Körper, in Lean. Im Fable-Auftrag stand 19 (Bläser); 21 ist der neuere Stand.
 
 Gegenlesung vergeben an Neon, außerhalb von Claude (`erkundung/auftrag-antigravity-gegenlesung-333.md`).
+
+## Nachtrag 16.12.2026, 19:10: Neon liest ⟨3,3,m⟩; Grenzverschiebung je Format
+
+**Gegenlesung ⟨3,3,m⟩** (Antigravity, Neon hoch, `erkundung/antigravity-gegenlesung-333.md`, #1396). Alle acht Prüfpunkte aus Fables §10 **tragen**:
+- Lemma B, Schritte 1–4;
+- Lemma A;
+- die Bilanz mit voller (N);
+- (MAC2);
+- (AS) in Charakteristik p, auch über imperfekten Körpern;
+- die Arithmetik (per Programm für m bis 50);
+- die Normalform ohne Erweiterung von K.
+
+Die Lücke tritt nirgends auf. Damit ist **R(⟨3,3,m⟩) ≥ 6m + 2 für jeden Körper und m ≥ 7** gegengelesen: Autor Fable, Leser Neon, außerhalb von Claude. Das geht eins über Stapletons beanspruchten Satz A (6m + 1).
+
+**Grenzverschiebung** (Opus, `erkundung/opus-grenzverschiebung.md`, #1394; Skript und CSV in `erkundung/grenzverschiebung/`). 410 Formate bis 12, für a = 2 bis c = 20, in drei Körperklassen, beide Seiten unter Substitution abgeschlossen.
+- **Über jedem Körper** liegt unser Wert in 365 Formaten über dem Bekannten, Stapletons Anspruch mitgezählt; ohne ihn in 369. Gleichstand gibt es 8-mal, Bekanntes ist 18-mal stärker. Die Abstände sind klein: gegen den Anspruch höchstens +2, ohne ihn höchstens +3.
+- **Nur mit Lean-Sätzen**, also ohne Stapleton + 1: 165 Formate gegen den Anspruch, 365 ohne ihn. Mit Stapleton + 1 (E6 inzwischen fertig) sind es 364 gegen den Anspruch.
+- **Auffälligste Verbesserungen:**
+  - ⟨4,4,5⟩: 44 gegen 42 (Anspruch) bzw. 41;
+  - ⟨4,5,5⟩: 50 gegen 48 bzw. 47 (KD);
+  - ⟨4,5,6⟩: 59;
+  - ⟨3,7,9⟩: 97 (K-DG);
+  - ⟨4,7,7⟩: 84;
+  - ⟨2,5,5⟩: 39 gegen Yangs 37;
+  - ⟨2,4,8⟩: 51 und ⟨2,4,9⟩: 57, je +2 gegen Yang.
+- **Bekanntes stärker:**
+  - über jedem Körper bei ⟨3,4,4⟩ und ⟨4,4,4⟩ (Peng–Wu) und bei den Würfeln ab 9 (Bläser 1999, quadratisch), ⟨8,8,8⟩ ist Gleichstand;
+  - in Charakteristik 0 ein Band um die Diagonale ab a = 8 (Landsberg);
+  - ⟨3,3,c⟩ lag bisher unter Stapletons Anspruch. Das ändert sich mit 6m + 2 ab c = 7, das in der Tabelle noch fehlt.
+- **Neuheitsabgrenzung:** Die Liste in §5 dort ist die Grundlage für den Eintragstext.
+- **Lizenz:** Die Leaps-Daten (MIT) stehen als 88 Zahlentripel im Skript. Nach 11.3 fehlt die Zeile in `lit/LIZENZEN.md`. Der Begleitchat ändert `lit/` nicht; das entscheidet Justus.
