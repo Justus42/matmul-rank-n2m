@@ -1,0 +1,92 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für .github/workflows/erkundung-n2n.yml (Matrixeintrag paket-plus-eins).
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Alle Dateien liegen in stufe17-vorbereitung/lean/paket-plus-eins/ (Aufräumrunde vor Stufe 17,
+# Auftrag erkundung/stufe17-vorbereitung/auftrag-opus-aufraeumrunde.md). Herkunft je Datei:
+# erkundung/stufe17-vorbereitung/bericht-aufraeumrunde.md.
+# PlusOneFamilyStatements.lean steht absichtlich nicht hier: Als Aussagen-Datei enthält sie sorry
+# und deklariert dieselben Namen wie PlusOneFamilySolution.lean.
+
+# aus paket-quadrat
+stufe17-vorbereitung/lean/paket-plus-eins/SquareEquality.lean
+stufe17-vorbereitung/lean/paket-plus-eins/SquareSymm.lean
+stufe17-vorbereitung/lean/paket-plus-eins/SquareKern.lean
+stufe17-vorbereitung/lean/paket-plus-eins/SquareGeneric.lean
+
+# aus paket-rechteck
+stufe17-vorbereitung/lean/paket-plus-eins/RectKern.lean
+stufe17-vorbereitung/lean/paket-plus-eins/RectEquality.lean
+stufe17-vorbereitung/lean/paket-plus-eins/RectChain.lean
+stufe17-vorbereitung/lean/paket-plus-eins/RectFamily.lean
+stufe17-vorbereitung/lean/paket-plus-eins/RectGeneric.lean
+
+# aus paket-quadrat
+stufe17-vorbereitung/lean/paket-plus-eins/SquareEnd.lean
+
+# aus paket-rechteck
+stufe17-vorbereitung/lean/paket-plus-eins/RectEnd.lean
+
+# aus paket-n4
+stufe17-vorbereitung/lean/paket-plus-eins/N4Quadric.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Barrier.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Basis.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Quotient.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Coupling.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Pencil.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Defect.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Short.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Relation.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Branch.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Large.lean
+stufe17-vorbereitung/lean/paket-plus-eins/N4Small.lean
+
+# aus paket-425
+stufe17-vorbereitung/lean/paket-plus-eins/E425Profile.lean
+stufe17-vorbereitung/lean/paket-plus-eins/E425End.lean
+stufe17-vorbereitung/lean/paket-plus-eins/T425Rebase.lean
+stufe17-vorbereitung/lean/paket-plus-eins/T425Transporter.lean
+stufe17-vorbereitung/lean/paket-plus-eins/T425Transfer.lean
+stufe17-vorbereitung/lean/paket-plus-eins/T425Generic.lean
+stufe17-vorbereitung/lean/paket-plus-eins/Bilinear425.lean
+stufe17-vorbereitung/lean/paket-plus-eins/Z425.lean
+stufe17-vorbereitung/lean/paket-plus-eins/Z425Alg.lean
+stufe17-vorbereitung/lean/paket-plus-eins/A425.lean
+stufe17-vorbereitung/lean/paket-plus-eins/C425Koszul.lean
+stufe17-vorbereitung/lean/paket-plus-eins/C425Satz.lean
+stufe17-vorbereitung/lean/paket-plus-eins/C425End.lean
+
+# aus paket-stapleton (Stapleton + 1)
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneBudget.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneFrame.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneDual.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneQuadric.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneNormal.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneGeneric.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneBarrier.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneBasis.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneSlice.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneExclusion.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneLast.lean
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneEnd.lean
+
+# aus paket-stapleton (⟨3,3,m⟩)
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeChain.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeBalance.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeHalf.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeClosure.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeEquality.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeLemmaA.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeLinkA.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeLinkB.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeLemmaB.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeLinkC.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeSmall.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeRowsOne.lean
+stufe17-vorbereitung/lean/paket-plus-eins/ThreeThreeDichotomy.lean
+
+# aus paket-425-obergrenze
+stufe17-vorbereitung/lean/paket-plus-eins/Upper4x2x5.lean
+
+# gemeinsame Lösungsdatei
+stufe17-vorbereitung/lean/paket-plus-eins/PlusOneFamilySolution.lean

@@ -1,0 +1,98 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Aussagen-Abgleich (pp.all, diff) für erkundung/stufe17-vorbereitung/lean/paket-plus-eins/.
+# Je Endsatz: Ausgabe von
+#   set_option pp.all true / set_option pp.oneline false / #check @MatMulRank.<Satz>
+# in drei Umgebungen, ohne die Warnzeilen zu sorry:
+#   neu   = PlusOneFamilyStatements.lean (diese Aussagen-Datei, nur Mathlib)
+#   alt   = bisherige Aussagen-Datei (BundleStatements.lean, PlusOneStatements.lean,
+#           ThreeThreeFiveStatements.lean) bzw. bisherige Lösungs-Datei, wo es keine
+#           Aussagen-Datei gab (PlusOneBundle.lean, Upper425Solution.lean)
+#   lösung = PlusOneFamilySolution.lean (dieses Paket)
+# Ergebnis von diff (leer = zeichengleich):
+#   yang_plus_one_all: alt (erkundung/n2n/lean/paket-buendel/BundleStatements.lean) vs neu: 0 Zeilen diff; neu vs lösung: 0 Zeilen diff; sha256 f8022e462b8cd9c2285bcf2147425aef89a078d5a781c460a99f015507355d86
+#   stapleton_plus_one_all: alt (erkundung/format-npm/lean/paket-stapleton/PlusOneStatements.lean) vs neu: 0 Zeilen diff; neu vs lösung: 0 Zeilen diff; sha256 303cd23f78ab4918b9c87d5baeb306ae66aa3ff0575ef5134af26f207c958c7b
+#   plus_one_bundle: alt (erkundung/format-npm/lean/paket-stapleton/PlusOneBundle.lean) vs neu: 0 Zeilen diff; neu vs lösung: 0 Zeilen diff; sha256 d7dccde82f8df19f21fef29120d6beea1919e420ccb042749199c63b951a297a
+#   three_three_plus_one_ge_five: alt (erkundung/format-npm/lean/paket-stapleton/ThreeThreeFiveStatements.lean) vs neu: 0 Zeilen diff; neu vs lösung: 0 Zeilen diff; sha256 84d5c7e7a503663576668eb21186e88644d6a2cf52a59b4ec4df5071b2f9008a
+#   rank_four_two_five_eq_32: alt (erkundung/n2n/lean/paket-425-obergrenze/Upper425Solution.lean) vs neu: 0 Zeilen diff; neu vs lösung: 0 Zeilen diff; sha256 ef4d029313db6a5b6e8072d7f8b9210b4b4b39c5fc0cea6e8859899751569240
+
+## yang_plus_one_all (neu; alt und lösung zeichengleich)
+MatMulRank.yang_plus_one_all.{u_1} : ∀ (K : Type u_1) [inst : Field.{u_1} K] (n m : Nat)
+  (hn : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) n)
+  (hm : @LE.le.{0} Nat instLENat n m),
+  @LE.le.{0} Nat instLENat
+    (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat)
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          m)
+        n)
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (@MatMulRank.tensorRank.{u_1} K inst n (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) m)
+
+## stapleton_plus_one_all (neu; alt und lösung zeichengleich)
+MatMulRank.stapleton_plus_one_all.{u_1} : ∀ (K : Type u_1) [inst : Field.{u_1} K] (n p m : Nat)
+  (hn : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) n)
+  (hp : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) p)
+  (hm : @LE.le.{0} Nat instLENat n m),
+  @LE.le.{0} Nat instLENat
+    (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat)
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n p) m)
+        n)
+      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+    (@MatMulRank.tensorRank.{u_1} K inst n p m)
+
+## plus_one_bundle (neu; alt und lösung zeichengleich)
+MatMulRank.plus_one_bundle.{u_1} : ∀ (K : Type u_1) [inst : Field.{u_1} K] (n p m : Nat)
+  (hn : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) n)
+  (hp : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) p)
+  (hm : @LE.le.{0} Nat instLENat n m),
+  @LE.le.{0} Nat instLENat
+    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+      (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat)
+        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n p) m)
+          n)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@ite.{1} Nat (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) p)
+        (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) p)
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))
+    (@MatMulRank.tensorRank.{u_1} K inst n p m)
+
+## three_three_plus_one_ge_five (neu; alt und lösung zeichengleich)
+MatMulRank.three_three_plus_one_ge_five.{u_1} : ∀ (K : Type u_1) [inst : Field.{u_1} K] (m : Nat)
+  (hm : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5))) m),
+  @LE.le.{0} Nat instLENat
+    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+      (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)
+        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))) m)
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (@MatMulRank.tensorRank.{u_1} K inst (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) m)
+
+## rank_four_two_five_eq_32 (neu; alt und lösung zeichengleich)
+MatMulRank.rank_four_two_five_eq_32.{u_1} : ∀ (K : Type u_1) [inst : Field.{u_1} K]
+  (h2 :
+    @Ne.{u_1 + 1} K
+      (@OfNat.ofNat.{u_1} K (nat_lit 2)
+        (@instOfNatAtLeastTwo.{u_1} K (nat_lit 2)
+          (@AddMonoidWithOne.toNatCast.{u_1} K
+            (@AddGroupWithOne.toAddMonoidWithOne.{u_1} K
+              (@Ring.toAddGroupWithOne.{u_1} K (@DivisionRing.toRing.{u_1} K (@Field.toDivisionRing.{u_1} K inst)))))
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+      (@OfNat.ofNat.{u_1} K (nat_lit 0)
+        (@Zero.toOfNat0.{u_1} K
+          (@MulZeroClass.toZero.{u_1} K
+            (@instMulZeroClassOfSemiring.{u_1} K
+              (@CommSemiring.toSemiring.{u_1} K
+                (@Semifield.toCommSemiring.{u_1} K (@Field.toSemifield.{u_1} K inst)))))))),
+  @Eq.{1} Nat
+    (@MatMulRank.tensorRank.{u_1} K inst (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5))))
+    (@OfNat.ofNat.{0} Nat (nat_lit 32) (instOfNatNat (nat_lit 32)))
