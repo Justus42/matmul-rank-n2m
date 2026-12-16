@@ -8172,3 +8172,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Landkarte, `erkundung/stand.yml` (mit Eintrag n525) und Übergabe nachgeführt.
 - Verbrauch: ein Claude-Code-Lauf (Opus), zwei Antigravity-Läufe (Neon hoch), ein Codex-Lauf (Astra); keine Bridge-Anfrage.
 - Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 16.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfter Teil: Lesungen zu Rechtecklemma, Abkürzung und (K-DG)
+
+- Neue Aufträge:
+  - `erkundung/n2n/auftrag-antigravity-gegenlesung-astra-s0.md` (Neon hoch): Astras Rechtecklemma sowie Opus' Abkürzung zu Stapleton + 1.
+  - `erkundung/format-npm/auftrag-opus-gegenlesung-stapleton-kdg.md` (Opus): (KD) und (K-DG), dazu ⟨4,4,5⟩ ≥ 44 mit Literaturabgleich.
+- Die Lean-Fassung von 18807/3874 ist vorerst nicht vorgesehen.
+- `erkundung/stand.yml` und Übergabe nachgeführt.
+- Verbrauch: keine Läufe; keine Bridge-Anfrage.
+- Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
