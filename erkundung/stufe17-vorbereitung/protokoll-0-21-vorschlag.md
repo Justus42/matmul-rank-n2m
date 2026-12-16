@@ -60,6 +60,7 @@ Die Zeile „Stand: … · Version 0.20 · …“ wird zu „Stand: <Datum> · V
 > - `lean/MatMulRank/SolutionPlusOne.lean`;
 > - `lean/comparatorPlusOne.json`;
 > - `lean/palomarPlusOne/formalization.yaml`.
+> - `lean/palomarPlusOne/OVERVIEW.md` (englisch). Je Satz des Ziels eine Zeile mit der exakten Aussage, dem Gültigkeitsbereich mit Körperbedingung, dem Link auf den Satz in `lean/` am Einreichungscommit und dem entscheidenden Lemma. Bei den Sätzen 1 und 2 nennt die Übersicht, was beide Beweise gemeinsam nutzen und wo ein eigener Schritt nötig ist. Sie entsteht nach dem Schlusslauf und behauptet nichts, was nicht in Lean steht. Vorbild ist die Veröffentlichung der Lean-Beweise von Alpöge (Hinweis von Dot), in kleiner Form, ohne eigenen Explorer.
 >
 > **Verfahren nach 5.2.** Die Obergrenze in Satz 5 stützt sich auf eine Zerlegung der Länge 32 (`scheme-2x4x5-r32.json`, Herkunft und Lizenz nach 11.3 im Eintragstext). Lean gilt als eines der beiden Prüfprogramme. Das zweite schreibt eine frische Sitzung in einer anderen Sprache, mit exakter Arithmetik und ohne Einsicht in vorhandene Prüfer. Es prüft dieselbe Datei, über die Prüfsumme festgestellt. Der Zahlbereich wird angegeben.
 >

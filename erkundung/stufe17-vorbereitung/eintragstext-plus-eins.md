@@ -121,3 +121,4 @@ Koordination: Justus Jeserigk, Arzt, kein Mathematiker. Kein Mensch hat die Argu
 - **Länge:** `project.description` hat höchstens 10 000 Zeichen. Die Fassung 1 ist kürzer als der Pappus-Text, sollte also passen. Nach dem Füllen nachzählen.
 - **Die Formulierung „one above the known general bounds“ im Titel** ist Absicht. Sie behauptet keine Neuheit für jedes einzelne Format.
 - **Nicht im Text:** A₉ bis A₁₁, Stapleton + 2, ⟨5,2,5⟩, 6m + 3. Diese Dinge kommen in einen späteren Eintrag oder bleiben in der Erkundung.
+- **Übersicht je Satz** (Dot, 16.12.): `lean/palomarPlusOne/OVERVIEW.md` mit je einer Zeile pro Satz: exakte Aussage, Bereich, Lean-Link, entscheidendes Lemma. „Methods“ (I.3) verweist darauf und nennt je Satz dasselbe Lemma. Die Zuordnung alt → neu aus der Aufräumrunde ist die Vorlage.
