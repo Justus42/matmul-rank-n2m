@@ -8936,3 +8936,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, Eintrag `n44m-8m4` mit Marke „nur Prosa“), zwei Lesenotizen, Übergabe. In der A₁₀-Lesenotiz ist das Wort „bewiesen“ in einer Überschrift durch „hergeleitet“ ersetzt.
 - **Verbrauch:** eine Claude-Code-Sitzung (Opus), Dot im Abo; keine Bridge-Anfrage. Sols Gegenlesung zu Δ = 1 läuft noch.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebzigster Teil: Auftrag Gegenlesung L4 und (MS4)
+
+- **Neu:** `erkundung/format-npm/auftrag-gegenlesung-l4-ms4.md`, auf Wunsch von Justus. Zwei unabhängige Leser:
+  - Opus (Claude Code): acht Punkte, nämlich (CH*) und Kneser-Kette, L4 §3, Konstanz des Dualraums bei Δ = 0, Rangbudget je Schnitt, gemeinsame rechte Richtung, Erzeugung, Zusammensetzung zu ⟨4,4,m⟩ ≥ 8m + 4 und die Reichweite für a = 2;
+  - Neon über Antigravity (Reasoning high): nur der Kern von (MS4).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
