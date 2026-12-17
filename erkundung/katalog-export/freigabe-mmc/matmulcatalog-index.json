@@ -1,0 +1,293 @@
+{
+ "spec": "matmulcatalog-index/1",
+ "name": "matmul-rank-n2m: schemes released for matmulcatalog",
+ "authors": [
+  "Justus Jeserigk (coordinator; research and formalization by AI systems) <https://orcid.org/0000-0002-4796-075X>"
+ ],
+ "licence": "Apache-2.0",
+ "citation": "Justus Jeserigk (coordinator; research and formalization by AI systems), matmul-rank-n2m, 2026, https://github.com/Justus42/matmul-rank-n2m. Lean proofs registered on Palomar as PALOMAR-2026-12-16-000056 v1 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000056&version=1), commit 0599b77ac64d9c50a2ed6e82860221038c405ffc.",
+ "layout": "dense-rows",
+ "c_order": "column-major",
+ "schemes": [
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x13_m64_Q.json",
+   "format": [
+    2,
+    3,
+    13
+   ],
+   "rank": 64,
+   "class": "Q",
+   "sha256": "6256354a32b75e9deed49a6e6913278c0374a6f606c6e3f1482d13f1fbd2f59a",
+   "construction": "direct sum along the columns of B of q13 (column blocks of widths 13)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x14_m69_Q.json",
+   "format": [
+    2,
+    3,
+    14
+   ],
+   "rank": 69,
+   "class": "Q",
+   "sha256": "8d322bd78723507d8192284897eca58994828ecbae92b9d22105e412bbfe676e",
+   "construction": "direct sum along the columns of B of q14 (column blocks of widths 14)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x15_m74_Q.json",
+   "format": [
+    2,
+    3,
+    15
+   ],
+   "rank": 74,
+   "class": "Q",
+   "sha256": "05225a0456ec78b663a821b0eb447b28b71f9e7e554461e937fbd194002e12e1",
+   "construction": "direct sum along the columns of B of q15 (column blocks of widths 15)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x16_m79_Q.json",
+   "format": [
+    2,
+    3,
+    16
+   ],
+   "rank": 79,
+   "class": "Q",
+   "sha256": "08c7abdb1c63ec7845d1f3e71bd68c59f59313ab82342b673e0468ebe878a170",
+   "construction": "direct sum along the columns of B of q16 (column blocks of widths 16)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x17_m84_Q.json",
+   "format": [
+    2,
+    3,
+    17
+   ],
+   "rank": 84,
+   "class": "Q",
+   "sha256": "31b8ed91d043e9b35e74283ae7ea53a3e240d707800aeda9d97160851b95cfe5",
+   "construction": "direct sum along the columns of B of q13+hk4 (column blocks of widths 13,4)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x18_m89_Q.json",
+   "format": [
+    2,
+    3,
+    18
+   ],
+   "rank": 89,
+   "class": "Q",
+   "sha256": "2c4421d93a3688e53662799453f3176a829e84e46cc4fc12b31f133cafd25e7d",
+   "construction": "direct sum along the columns of B of q13+hk5 (column blocks of widths 13,5)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x19_m94_Q.json",
+   "format": [
+    2,
+    3,
+    19
+   ],
+   "rank": 94,
+   "class": "Q",
+   "sha256": "337593402d8f09577396c8f6e7bd8f4faf42528ab5356fed35f0fa307e775acd",
+   "construction": "direct sum along the columns of B of q13+hk3+hk3 (column blocks of widths 13,3,3)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x20_m99_Q.json",
+   "format": [
+    2,
+    3,
+    20
+   ],
+   "rank": 99,
+   "class": "Q",
+   "sha256": "66e96f639244cce51e84ff9fd865277e6424ff0bb3715a0906d0e1b80053825f",
+   "construction": "direct sum along the columns of B of q13+hk3+hk4 (column blocks of widths 13,3,4)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x21_m104_Q.json",
+   "format": [
+    2,
+    3,
+    21
+   ],
+   "rank": 104,
+   "class": "Q",
+   "sha256": "7615189562a81c4684590afc69c0710e8d868ae37810aba8197161bc0f38a656",
+   "construction": "direct sum along the columns of B of q13+hk3+hk5 (column blocks of widths 13,3,5)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x22_m109_Q.json",
+   "format": [
+    2,
+    3,
+    22
+   ],
+   "rank": 109,
+   "class": "Q",
+   "sha256": "c11037494182404158fe4c07220d05b651db7524584dfa0ea8bbdb8d6c222f9a",
+   "construction": "direct sum along the columns of B of q13+hk3+hk3+hk3 (column blocks of widths 13,3,3,3)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x23_m114_Q.json",
+   "format": [
+    2,
+    3,
+    23
+   ],
+   "rank": 114,
+   "class": "Q",
+   "sha256": "60b4539cb40ca09ac7a656cb767331155617af149af3104968f5270c49cb6ca6",
+   "construction": "direct sum along the columns of B of q13+hk3+hk3+hk4 (column blocks of widths 13,3,3,4)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x24_m119_Q.json",
+   "format": [
+    2,
+    3,
+    24
+   ],
+   "rank": 119,
+   "class": "Q",
+   "sha256": "492326c1327337500742e708cbda566239eb39a434838eaa5eebcea9dc968b37",
+   "construction": "direct sum along the columns of B of q13+hk3+hk3+hk5 (column blocks of widths 13,3,3,5)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x25_m123_Q.json",
+   "format": [
+    2,
+    3,
+    25
+   ],
+   "rank": 123,
+   "class": "Q",
+   "sha256": "badb64553bdf4a2c3a583414c5045290f6465291ed6086d623e558e2f9b72c31",
+   "construction": "direct sum along the columns of B of q25 (column blocks of widths 25)",
+   "claim": "new",
+   "note": "ring Z[1/6]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x26_m128_Q.json",
+   "format": [
+    2,
+    3,
+    26
+   ],
+   "rank": 128,
+   "class": "Q",
+   "sha256": "87143e1b62e7f0d36f26831ff1127e3dd88881c55cc6a0f6c73eff2ec0fea199",
+   "construction": "direct sum along the columns of B of q13+q13 (column blocks of widths 13,13)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x27_m133_Q.json",
+   "format": [
+    2,
+    3,
+    27
+   ],
+   "rank": 133,
+   "class": "Q",
+   "sha256": "39a6d12bfa65da589beeebfc8b3e177663a27e25b45229f79c960867d0a48449",
+   "construction": "direct sum along the columns of B of q13+q14 (column blocks of widths 13,14)",
+   "claim": "new",
+   "note": "ring Z[1/2]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x28_m138_Q.json",
+   "format": [
+    2,
+    3,
+    28
+   ],
+   "rank": 138,
+   "class": "Q",
+   "sha256": "30845d3de0671f962321848176b8dcce91808093d2d9427f55c4e78699b0cb8d",
+   "construction": "direct sum along the columns of B of q25+hk3 (column blocks of widths 25,3)",
+   "claim": "new",
+   "note": "ring Z[1/6]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x29_m143_Q.json",
+   "format": [
+    2,
+    3,
+    29
+   ],
+   "rank": 143,
+   "class": "Q",
+   "sha256": "e17e6c6c842a5a200be0cf2b0e49a222620d2e88719f15b4ff03343aecf26788",
+   "construction": "direct sum along the columns of B of q25+hk4 (column blocks of widths 25,4)",
+   "claim": "new",
+   "note": "ring Z[1/6]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x30_m148_Q.json",
+   "format": [
+    2,
+    3,
+    30
+   ],
+   "rank": 148,
+   "class": "Q",
+   "sha256": "912738b26d509cfaf5ad69d7e208fe07b3b6b1150207b862dea0b1db5c396fd7",
+   "construction": "direct sum along the columns of B of q25+hk5 (column blocks of widths 25,5)",
+   "claim": "new",
+   "note": "ring Z[1/6]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x31_m153_Q.json",
+   "format": [
+    2,
+    3,
+    31
+   ],
+   "rank": 153,
+   "class": "Q",
+   "sha256": "c76e21bb89c97b3b8a7ada0080db412a40f622443a0d3943d7d73d9660c34946",
+   "construction": "direct sum along the columns of B of q25+hk3+hk3 (column blocks of widths 25,3,3)",
+   "claim": "new",
+   "note": "ring Z[1/6]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  },
+  {
+   "path": "erkundung/katalog-export/freigabe-mmc/schemes/2x3x32_m158_Q.json",
+   "format": [
+    2,
+    3,
+    32
+   ],
+   "rank": 158,
+   "class": "Q",
+   "sha256": "e116a8cb95180cefb80b4bcf1753d032c6202048d22246b1811d131b12f98d78",
+   "construction": "direct sum along the columns of B of q25+hk3+hk4 (column blocks of widths 25,3,4)",
+   "claim": "new",
+   "note": "ring Z[1/6]; blocks are Lean-checked coefficient certificates of PALOMAR-2026-12-16-000056 v1 (https://github.com/Justus42/matmul-rank-n2m, commit 0599b77ac64d9c50a2ed6e82860221038c405ffc) and Hopcroft-Kerr blocks; found by AI systems"
+  }
+ ]
+}

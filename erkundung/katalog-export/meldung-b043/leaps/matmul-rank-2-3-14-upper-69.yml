@@ -75,7 +75,7 @@ witness:
     0 0 0 -8 0 -8 ; 0 0 0 0 0 0 1/4 -1/4 -1/2 0 1/4 -1/4 1/4 0 0 0 0 0 0 0 -1/4 0 0 -1/4 1/4 -1/4 0 0 0 0 0 0 0 0 0 1/8 1/4 -1/8 -1/4 0 -1/8 0 ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 -1 0 0 0 0 0 0
     -8 0 -8 0 0 0 ; 0 0 0 0 0 0 -1/8 0 0 0 1/8 1/8 0 -1/8 0 0 0 0 0 0 1/8 0 0 0 -1/8 1/8 0 -1/8 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 -1 0 0 0 0 0 0 0
 submitted_by: Justus42
-date: 2026-12-17
+DATUM_EINTRAGEN: JJJJ-MM-TT
 notes: >-
   Coefficients in Z[1/2]. The terms are the coefficient certificate MatMulRank.Pappus.q14 in
   lean/YangBounds/PappusData14.lean of https://github.com/Justus42/matmul-rank-n2m at commit

@@ -129,7 +129,7 @@ witness:
     0 1 -1 0 0 0 ; -1/2 0 0 0 0 0 0 0 0 1 0 1/2 1/2 0 0 0 0 1/2 -1/2 0 -1/2 0 0 0 0 1/2 0 0 0 0 0 0 0 -1/2 -1 0 -1/2 -1/2 0 0 0 0 -1/6 1/2 0 1/2 0 0 0 0 0 0 0 0 0 0 0 0 -1/2 0 0 1/2 1/2 0 0 0 0 -1/6 -1/2 0 -1/2 0 0 0 0 ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
     0 0 0 0 1 -1 ; -1/2 0 0 0 0 0 0 0 -1/2 0 1/2 0 0 0 0 0 0 1/2 0 1 0 0 0 0 0 1/2 0 0 0 0 0 0 0 1 0 -1/2 0 0 0 0 0 0 -5/6 0 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1/2 0 0 0 0 0 0 1/6 0 0 0 0 0 0 0 ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 submitted_by: Justus42
-date: 2026-12-17
+DATUM_EINTRAGEN: JJJJ-MM-TT
 notes: >-
   Coefficients in Z[1/6]. The terms are the coefficient certificate MatMulRank.Pappus.q25 in
   lean/YangBounds/PappusData25Q.lean of https://github.com/Justus42/matmul-rank-n2m at commit
