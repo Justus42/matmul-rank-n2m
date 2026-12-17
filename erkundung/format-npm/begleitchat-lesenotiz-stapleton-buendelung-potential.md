@@ -333,3 +333,23 @@ Die Arithmetik stimmt.
 - **Steigung über n + p:** kein Ansatz.
 
 **Einschätzung:** Das ist das wichtigste Ergebnis des Tages. Erstmals steht ein vollständiger Beweisweg für 6m + 3 bei ⟨3,3,m⟩ da, und mit (CH) ein Werkzeug, das direkt die Lücken der Lückenkarte trifft. Alles hängt an der Gegenlesung von (KZ) und (KS), vor allem §5.2, und an den Eingängen Δ = 0 und Δ = 1. Diese Gegenlesung sollte gebündelt kommen, als Nächstes.
+
+## Nachtrag 17.12.2026, 17:15: Gegenlesung der Kanalzerlegung, zwei Leser (Opus #1483, Neon #1484)
+
+**Opus** (`opus-gegenlesung-kanalzerlegung.md`, Lesestand `66efa76`): Alle sieben Punkte tragen.
+- (KZ), (DK) und (KS) einschließlich §5.2.
+- **E1:** Bei Δ = 0 fällt der Fall ab m ≥ 34. Die dünne Rückkehr fällt sogar schon ab m ≥ 6.
+- **E2:** Die Hüllenfassung von Lemma B stimmt, relativ zum Blockbudget (BLOCK) nach Mirandola–Zémor; Schwelle 147.
+- Die Zusammensetzung ist lückenlos.
+- **(CH) mit Nachzählung der V-NPM-Restprofile:**
+  - Bei n = 6, p = 3 fallen alle gezählten Profile (6 ≤ m ≤ 20).
+  - Bei n = p = 4 fallen 9 von 12 bzw. 10 von 13. Drei bleiben: zwei mit w = 2, B_* = 3 und eines mit l = 7, k = 5, w = 1, B_* = 4.
+
+**Neon über Antigravity** (`antigravity-gegenlesung-kanalzerlegung.md`, Lesestand `66efa76`, nur der Kern): (KZ), (KS) und die Zusammensetzung tragen. Dazu zwei kleine Anmerkungen zur Formulierung von (KZ) 5 und eine Darstellungslücke im asymptotischen Abschluss von (DK).
+
+**Folge:** R_K(⟨3,3,m⟩) ≥ 6m + 3 für jedes m ≥ 148 über jedem Körper. Das ist durch zwei Leser verschiedener Anbieter gegengelesen. Opus hat auch alle Eingänge gelesen, Neon nur den Kern. Grundlage sind `fable-333-plus-eins.md`, S1 und das Kneser-Blockbudget. Kein Status.
+
+**Offen:**
+- **Bereich 5 ≤ m ≤ 147:** Dort gibt es nur 6m + 2. Die Schwelle 148 kommt allein aus Δ = 1, sie zu senken ist der nächste natürliche Schritt.
+- **Lücke L4** (n = 6, p = 3): Ob (CH) sie für alle m schließt, oder nur für die gezählten m ≤ 20, ist zu klären.
+- **n = p = 4:** Drei Restprofile bleiben.

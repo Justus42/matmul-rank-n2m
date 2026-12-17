@@ -8873,3 +8873,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfundsechzigster Teil: Gegenlesung Kanalzerlegung zurück; Eintragstext angeglichen
+
+- **Eingegangen:**
+  - Pull Request 1483, Opus: alle sieben Punkte tragen.
+  - Pull Request 1484, Neon über Antigravity: Kern trägt.
+- **Damit gegengelesen** (zwei Leser verschiedener Anbieter): R_K(⟨3,3,m⟩) ≥ 6m + 3 für m ≥ 148 über jedem Körper, relativ zur Grundlage. (CH) schließt die gezählten Restprofile bei n = 6, p = 3. Bei n = p = 4 bleiben drei. Kein Status.
+- **Neu in `erkundung/stand.yml`:** Eintrag `n333-6m3` (marke gegengelesen). Die beiden Aufträge sind zurück.
+- **Stufe 17, Hinweise aus S17-06 (Pull Request 1482):** Im Eintragstext steht jetzt der Autorname „M. Drake Stapleton“ (von der Projektseite; „D.“ war ein Fehler des Begleitchats), und die ungenaue K(z₁, z₂)-Angabe zu Satz 4 ist entfernt. Die YAML wird nach dem Red-Team angeglichen.
+- **Nachgeführt:** Lesenotiz, Übergabe.
+- **Verbrauch:** zwei Sitzungen (Opus, Antigravity); keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

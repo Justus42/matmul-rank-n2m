@@ -66,7 +66,7 @@ Only the five statements above are registered and compared. The lemmas named her
   - an inclusion obtained from all p − 1 inner slices at once.
   
   Together they re-derive Stapleton's main inequality without dividing by a coordinate. One more product is gained from two further estimates: a residual budget on a Segre slice and a barrier that rules out two common kernels. Apart from a few small cases, which use the same estimates with a pencil normal form, the final case analysis is arithmetic.
-- **Statement 4.** The proof passes to a generic point over K(z₁, z₂) and studies a chain of subspaces built from the decomposition, with a closure operation that raises the degree by one. A dimension count over this chain excludes most numerical profiles. The remaining profiles are excluded by two lemmas: one produces a subspace defined over K, and the other bounds the rank of the projected rows. For m = 5 and m = 6 two further steps are needed:
+- **Statement 4.** The proof works at a generic point of the decomposition and studies a chain of subspaces built from the decomposition, with a closure operation that raises the degree by one. A dimension count over this chain excludes most numerical profiles. The remaining profiles are excluded by two lemmas: one produces a subspace defined over K, and the other bounds the rank of the projected rows. For m = 5 and m = 6 two further steps are needed:
   - an analysis of equality in the closure, which leaves a last layer of dimension at most one;
   - a common polynomial representation of the projected rows, which bounds a quotient by m + 2.
 - **Statement 5.** The upper bound uses the decomposition of ⟨2,4,5⟩ with 32 products found by AlphaEvolve (Novikov et al., arXiv:2506.13131; data from github.com/google-deepmind/alphaevolve_results, Apache-2.0 / CC-BY-4.0). Its coefficients lie in ℤ[1/2]. In Lean it is transposed to ⟨4,2,5⟩, scaled to integer tables with a common factor 1/8, and checked by kernel computation (`decide +kernel`) as an identity over ℤ. An independent exact program checks the original data and the Lean tables and confirms that both describe the same 32 products. The lower bound 32 is statement 1 at n = 4, m = 5.
@@ -117,7 +117,7 @@ The mathematical arguments and all Lean proofs were produced by AI systems: Clau
 ## I.8. References
 
 - J. Yang, New lower bounds on tensor rank of (n,2,m) matrix multiplication, arXiv:2609.14393 (v3, 12 Oct 2026).
-- D. Stapleton, Universal Arbitrary-Field Matrix Multiplication Tensor Rank Lower Bounds: R_K(⟨3,3,m⟩) ≥ 6m + 1 and R_K(⟨n,l,m⟩) ≥ (n+l)m + n − 2 (Paper 68), Zenodo 24732045, 2026.
+- M. Drake Stapleton, Universal Arbitrary-Field Matrix Multiplication Tensor Rank Lower Bounds: R_K(⟨3,3,m⟩) ≥ 6m + 1 and R_K(⟨n,l,m⟩) ≥ (n+l)m + n − 2 (Paper 68), Zenodo 24732045, 2026.
 - M. Bläser, Lower bounds for the multiplicative complexity of matrix multiplication, Comput. Complexity 8 (1999); A 5/2 n² lower bound for the rank of n×n matrix multiplication over arbitrary fields, FOCS 1999; On the complexity of the multiplication of matrices of small formats, J. Complexity 19 (2003).
 - J. M. Landsberg, New lower bounds for the rank of matrix multiplication, SIAM J. Comput. 43 (2014).
 - Q. Peng and P. Wu, All-field lower bounds for three small matrix multiplication tensors, manuscript, 9 Dec 2026, github.com/zxcipo753/all-field-matmul-lower-bounds.
@@ -173,3 +173,7 @@ The mathematical arguments and all Lean proofs were produced by AI systems: Clau
   - **I.3:** „over K or over a rational function field K(z)“ gestrichen. Die Basisfälle ⟨4,2,4⟩ und ⟨4,2,5⟩ arbeiten in Lean über dem algebraischen Abschluss (Krulls Höhensatz, Nullstellensatz).
   - **I.8:** Stapletons Titel aus `lit/WACHE.md` übernommen. Den Vornamen „D.“ habe ich aus dem Namen der Projektseite auf interplane.io erschlossen; er ist nicht nachgesehen. Die Bläser-Titel bestätigt die Wache über Semantic Scholar.
   - **I.6:** Dot steht jetzt als „OpenAI ChatGPT (dot assistant; exact model version not verified)“ da, im Wortlaut, den Dot selbst vorgeschlagen und Justus weitergegeben hat.
+- **Abgleich mit S17-06, 17.12., 17:15** (Bericht `lean/prosa/s17_06_schlusslauf.md` §7, Pull Request 1482):
+  - **Autorname:** „M. Drake Stapleton“. So steht er auf der Projektseite interplane.io/drakestapleton/paper68-matmul-universal-lb („Authored by M. Drake Stapleton“). Mein „D.“ aus Fassung 2 war falsch.
+  - **I.3, Satz 4:** die Angabe K(z₁, z₂) entfernt, die die Sitzung als ungenau gemeldet hat.
+  - **Zuordnung:** Die Entwürfe mit dem Präfix `chatgpt-` stammen alle aus Justus' ChatGPT, also von „OpenAI ChatGPT (dot assistant)“. In der YAML wird das bei der Nacharbeit nach dem Red-Team vereinheitlicht.
