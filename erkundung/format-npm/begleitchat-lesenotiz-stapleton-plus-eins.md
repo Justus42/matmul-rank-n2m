@@ -98,3 +98,18 @@ Kein Ausschluss von Rang 5.
 - Ob die Normalform den Eigenvektor ausschließt, auch eingeschränkt auf die Koordinaten der Geraden, habe ich nicht geprüft.
 
 **Vergeben:** gebündelte Gegenlesung an Opus, `auftrag-opus-gegenlesung-stapleton-dualrueckkehr.md`, mit genau Dots drei Punkten: Kanalidentität hinter (K), Dimensionssatz auf der Inzidenz, Kette.
+
+## Nachtrag 17.12.2026, 13:00: Gegenlesung Dualrangabfall und Kette (Opus, Pull Request 1458)
+
+**Quelle:** `opus-gegenlesung-stapleton-dualrueckkehr.md` (Claude Code, Opus; Lesestand `114d647`). Gegenlesung, kein Status.
+
+**Urteil:** Kein Fehler, die Abbruchregel greift nicht.
+- **Punkt 1, Dualrangprofil: trägt.** Opus führt die Schranke über das Projektivbündel der Kerne je Komponente von Z. Ergebnis: Z ist rein (t − 1)-dimensional, das ist mehr, als Dot braucht.
+- **Punkt 2, Kanalidentität, (K) und Schranken für e: trägt.**
+- **Punkt 3, Extremfall und Kette: trägt mit Lücke.** Es sind vier Lücken in der Darstellung, keine Fehler, und Opus schließt sie mit den Mitteln des Textes:
+  - (a) die lineare Unabhängigkeit von g, zg, …, z^(s−1)g;
+  - (b) was „erreichte Koordinaten“ heißt;
+  - (c) die „Normalform“, die den Eigenvektor ausschließt, ist SN selbst;
+  - (d) auf welcher Koordinatenmenge die Quotienten gezählt werden.
+
+**Folge:** Die Kette Dualrangabfall → (K) → Kette gilt als gegengelesen, relativ zu den Eingängen aus S1 und S2. Kein Ausschluss des Profils. Dot kann jetzt den nächsten Schritt machen: die Auswertungscode-Form gegen die volle quadratische Expansion stellen.
