@@ -8,7 +8,7 @@ Du bist ein kritischer, unabhängiger Leser. Du bekommst kein erwünschtes Ergeb
 
 Ein Eintrag für das Register Palomar ist vorbereitet. Er enthält fünf Lean-Aussagen über den Tensorrang rechteckiger Matrixmultiplikation. Drei Red-Team-Leser (Gemini 4 Neon, Claude Fable, GPT 6.3 Astra) haben einen früheren Stand gelesen. Die Funde wurden beantwortet und, wo nötig, korrigiert; die Antwort auf jeden Fund steht in `erkundung/stufe17/redteam/antworten.md`. Danach liefen Lean build, Comparator und Second run auf dem korrigierten Stand erneut; ihre Nummern stehen im Nachtrag am Ende von `lean/prosa/s17_06_schlusslauf.md`.
 
-Lesestand: Zweig `schlussdurchsicht17-lesestand`. Er ist der Kopf von `stufe17` (Commit 39436b8…, der Einreichungsstand) plus Teil I des öffentlichen Eintragstexts (`eintragstext-oeffentlich.md`, Fassung 3) und die drei Red-Team-Lesungen samt Antworten, alle unverändert von `main` kopiert.
+Lesestand: Zweig `schlussdurchsicht17-lesestand`. Er ist der Kopf von `stufe17` (Commit 5bb261c481397a5fd92e1bb641ac02229997cfce, der Einreichungsstand) plus Teil I des öffentlichen Eintragstexts (`eintragstext-oeffentlich.md`, Fassung 4) und die drei Red-Team-Lesungen samt Antworten, alle unverändert von `main` kopiert. Nach den Red-Team-Korrekturen wurden Titel und Abstract (in der YAML und im Eintragstext) sprachlich überarbeitet; siehe den Absatz LANGUAGE CHECK am Ende von `review.notes` der YAML.
 
 ## Fragen
 
