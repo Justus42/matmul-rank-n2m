@@ -1,0 +1,6 @@
+  scanned 87381 projective x in 22.0s; lines with d_G>=1: 190
+3x2x13-r64-gf4-new.json GF(4) m 13 r 64 dimB 25 lines 22369621 histogram d_G: {0: 22369431, 1: 190}
+  cross-check (Sol: d_G = dim B - rank Pi^3 B): mismatches 0
+  scanned 87381 projective x in 21.5s; lines with d_G>=1: 162
+3x2x14-r69-gf4-m7.json GF(4) m 14 r 69 dimB 27 lines 89478485 histogram d_G: {0: 89478323, 1: 162}
+  cross-check (Sol: d_G = dim B - rank Pi^3 B): mismatches 0

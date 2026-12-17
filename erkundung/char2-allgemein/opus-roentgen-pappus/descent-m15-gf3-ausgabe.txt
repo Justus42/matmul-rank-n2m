@@ -1,0 +1,12 @@
+3x2x15-r74-gf3.json GF(3) m=15 r=74 frame s=2: g=0 n=3 k=9 L=18 dimG0=6 ; target d_G >= 6 (j=3) for 59 at m=12
+  Y = (id⊗chi)(V1) symmetric in the two A-factors: True ; dim Y = L = 18 (dim SymInv^2(A)⊗B_H = 18)
+  t=0: 33880 subspaces D of G0 (dim 3); kappa(D) histogram {2: 26874, 3: 6330, 4: 644, 5: 32}; D with kappa(D)+0 >= 6: 0
+    t=0 exact d_G over candidates: {}
+  t=1: 11011 subspaces D of G0 (dim 2); kappa(D) histogram {0: 6930, 1: 3360, 2: 655, 3: 65, 4: 1}; D with kappa(D)+1 >= 6: 0
+    t=1: families (D, pure U_H) with full lift: 0, candidate G: 0  (7.2s)
+  t=2: 364 subspaces D of G0 (dim 1); kappa(D) histogram {0: 337, 1: 23, 2: 4}; D with kappa(D)+3 >= 6: 0
+    t=2: families (D, pure U_H) with full lift: 0, candidate G: 0  (0.2s)
+  t=3: 1 subspaces D of G0 (dim 0); kappa(D) histogram {0: 1}; D with kappa(D)+6 >= 6: 1
+    t=3: families (D, pure U_H) with full lift: 0, candidate G: 0  (0.1s)
+  candidate statistics (t, dim K_G, d_G): {}
+  RESULT: subspaces with d_G >= 6: 0 ; D needing separate treatment: 0

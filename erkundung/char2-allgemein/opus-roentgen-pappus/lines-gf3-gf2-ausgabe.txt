@@ -1,0 +1,18 @@
+  scanned 9841 projective x in 2.3s; lines with d_G>=1: 109
+3x2x13-r64-gf3-new.json GF(3) m 13 r 64 dimB 25 lines 797161 histogram d_G: {0: 797052, 1: 109}
+  cross-check (Sol: d_G = dim B - rank Pi^3 B): mismatches 0
+  scanned 9841 projective x in 2.5s; lines with d_G>=1: 95
+3x2x14-r69-gf3-m7.json GF(3) m 14 r 69 dimB 27 lines 2391484 histogram d_G: {0: 2391389, 1: 95}
+  cross-check (Sol: d_G = dim B - rank Pi^3 B): mismatches 0
+  scanned 9841 projective x in 2.8s; lines with d_G>=1: 225
+3x2x15-r74-gf3.json GF(3) m 15 r 74 dimB 29 lines 7174453 histogram d_G: {0: 7174228, 1: 225}
+  cross-check (Sol: d_G = dim B - rank Pi^3 B): mismatches 0
+  scanned 9841 projective x in 3.2s; lines with d_G>=1: 253
+3x2x16-r79-gf3.json GF(3) m 16 r 79 dimB 31 lines 21523360 histogram d_G: {0: 21523107, 1: 253}
+  cross-check (Sol: d_G = dim B - rank Pi^3 B): mismatches 0
+  scanned 9841 projective x in 3.1s; lines with d_G>=1: 253
+3x2x16-r79-pappus.json GF(3) m 16 r 79 dimB 31 lines 21523360 histogram d_G: {0: 21523107, 1: 253}
+  cross-check (Sol: d_G = dim B - rank Pi^3 B): mismatches 0
+  scanned 511 projective x in 0.2s; lines with d_G>=1: 81
+3x2x16-r79-gf2.json GF(2) m 16 r 79 dimB 31 lines 65535 histogram d_G: {0: 65454, 1: 81}
+  cross-check (Sol: d_G = dim B - rank Pi^3 B): mismatches 0
