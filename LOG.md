@@ -8818,3 +8818,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechzigster Teil: Meldepaket B-043 eingegangen
+
+- **Eingegangen:** Pull Request 1472, `erkundung/katalog-export/meldung-b043/` (Claude Code, Opus). Nichts abgeschickt.
+  - 20 Zertifikate ⟨2,3,m⟩ für m = 13 bis 32, Wert 5m − ⌊2m/25⌋, für Leaps (mit Patch der Familiendatei), MMC und Lille.
+  - Leaps' eigener Prüfer besteht alle 20.
+  - Bausteine über F₂(t), GF(2) und GF(3) lässt das Leaps-Format nicht zu.
+  - Lille nennt keine Mailadresse.
+- **Hinweis von Justus:** Einreicher ist Justus Jeserigk. In den Texten (Leaps-Pull-Request, MMC-Issue, Lille-Mail) und im MMC-Index steht der Name schon so. Nur das Leaps-Feld `submitted_by` verlangt laut Leaps' Prüfer einen GitHub-Benutzernamen (`submitted_by must be a GitHub username`). Deshalb steht dort `Justus42`, der Name erscheint in `notes`.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung; keine Fremdmodelle.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
