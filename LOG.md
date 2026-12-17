@@ -8631,3 +8631,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe; keine neue Bridge-Anfrage. Die Neon-Gegenlesung des Eintragstexts (Batch, Freigabe Justus) kam ohne Text zurück (Denkbudget erschöpft); sie wird mit dem Eintragstext eingetragen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierundvierzigster Teil: Auftrag Gegenlesung A₁₀ (Frobenius-Zweig)
+
+- **Neu:** `erkundung/char2-allgemein/auftrag-opus-gegenlesung-a10-frobenius.md` an Claude Code (Opus) auf Wunsch von Justus. Gegenstand sind Geminis Teilschritt 1 und Dots Dreipunkt-Notiz, mit sieben Punkten und einer Abbruchregel.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag vergeben), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe. Bridge: eine neue Neon-Anfrage zu I.4 des Eintragstexts (Batch, Freigabe Justus); sie wird mit dem Eintragstext eingetragen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
