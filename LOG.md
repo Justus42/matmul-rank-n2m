@@ -8528,3 +8528,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz, `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertneununddreißigster Teil: Deep Research zur Neuheit, Tomar-Test zu ⟨4,2,5⟩
+
+- **Abgelegt:**
+  - `erkundung/literatur/gemini-deep-research-plus-eins-2026-12-17.pdf` (Gemini Deep Research, von Justus hochgeladen), dazu die Lesenotiz `erkundung/stufe17-vorbereitung/begleitchat-lesenotiz-literatur.md`;
+  - `erkundung/n2n/chatgpt-425-tomar-defektrang.md` (Dot).
+- **Nachgerechnet:** Dots fünf Zählungen (Skript unverändert) und die Schlusskette in §3. Sie ist schlüssig, sofern (K_i) und (B) gelten. Ausgeschlossen ist nur der eine Kandidat; der Rang über F₂ bleibt 32 oder 33.
+- **Geändert:** `erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md`. Peng–Wu und Sun sind als unbelegt markiert, „für jedes m ≥ 1“ ist gestrichen. Neu sind die Orientierung von Satz 2 und die GF(2)-Werte von Wu und Peng.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** ein lokaler Lauf; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
