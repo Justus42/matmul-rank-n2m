@@ -142,3 +142,16 @@ Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
 - J₁₂: der Zweig dim(S ∩ 𝓛) ≤ 2.
 
 **Einschätzung:** Der wertvollste Teil ist das Negativergebnis. Es spart einen ganzen Strang Folgearbeit (Sol und ChatGPT hatten genau diesen Weg vorgeschlagen). Die Teilausschlüsse kommen in die gebündelte Gegenlesung von m = 10–12 und 17, wenn Astras Runde 1 gegengelesen wird.
+
+## Nachtrag 17.12.2026, 10:15: A₁₀ bei L = 17, Gemini-App, Teilschritt 1
+
+**Quelle:** `gemini-a10-frobenius-teil1.md` (Gemini-App, Justus; nur Prosa, nicht gegengelesen). Das Chatfenster lädt nicht mehr; Dot setzt die Arbeit fort.
+
+**Behauptet** (A₁₀, Charakteristik 2, L = 17, echte Nichtinzidenz, ohne A₉ in Lean):
+- **j = 1 erzwingt,** dass alle 11 Ω-Stellen H-aktiv sind (h_ω ≠ 0). Außerdem bildet die Projektion ρ den Raum 𝒱 genau auf V_Frob ab (dim 17).
+- **Satz 1.1:** Eine Zerlegung von V_Frob mit ≥ 10 verschiedenen Rohgeraden, alle mit vollem Inzidenzraum, gibt es nicht. Der Beweis ist eine Fallunterscheidung nach der Zahl e der Ausnahmegeraden, mit Zählung über Punkte und Geraden.
+- **Korollar 1.2:** ρ(k) ≠ 0, und der Frobenius-Träger hat mindestens 3 Punkte; bei genau 3 sind sie kollinear.
+
+**Stichprobe nachgerechnet:** der letzte Fall von Satz 1.1 (a₂ = 8, a₁ = 1). Neun Dreiecke und eine Kante können die 28 Kanten von K₈ nicht zerlegen: Die sechs Knoten außerhalb der Kante hätten nur geraden Grad, brauchen aber 7. Das stimmt.
+
+**Folge:** Das ist ein Schritt im letzten offenen Zweig von m = 10 in Charakteristik 2. Er passt zu Astras §7 (Geradenlage dort tot). Geplant waren Teilschritt 2 (Träger mit 3 bis 5 Punkten) und Teilschritt 3 (globale Verträglichkeit).
