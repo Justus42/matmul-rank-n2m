@@ -8597,3 +8597,29 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Stufe 17, Literaturwache und Abhängigkeitsliste (Begleitchat als Koordination und Schreibhand)
+
+- **Eingang S17-05:**
+  - **Literaturwache:** Pull Request 1448 an `main`, neuer Eintrag in `lit/WACHE.md`.
+    - **Abbruchregel 3 greift nicht.** Die nächsten fremden Schranken mit vollem Bereich liegen je um 1 darunter: Yang (Satz 1), Stapletons Theorem B (Satz 2) und Theorem A (Satz 4). Stapleton wurde als TeX über interplane.io gelesen, weil Zenodo in der Sitzung 403 meldete.
+    - **Satz 1 und Satz 4:** In den erreichbaren Quellen keine gleich starke oder stärkere Schranke, über keinem Körper.
+    - **Satz 2 ist nicht im ganzen Bereich neu.**
+      - Über jedem Körper: Peng–Wu bei ⟨3,4,4⟩ und ⟨4,4,4⟩. Dazu ein Band um die Diagonale ab der kleinsten Dimension 8, aus Bläser 1999 mit Substitution (eigene Rechnung, gekennzeichnet).
+      - In Charakteristik 0: Landsberg 2014 bei ⟨m,n,n⟩ mit 8 ≤ m ≤ n.
+      - Über 𝔽₂: Gleichstand bei ⟨4,4,5⟩.
+    - **⟨4,2,5⟩ in Charakteristik 2:** keine Zerlegung mit höchstens 32 Produkten bekannt.
+    - **Nicht gelesen:** Bläsers Originale. Die Zitate sind uneins, ob der rechteckige Satz über jedem Körper oder über algebraisch abgeschlossenen Körpern gilt.
+      - **Anmerkung des Begleitchats:** Für Untergrenzen ist das gleichgültig, denn eine Untergrenze über dem algebraischen Abschluss gilt über jedem Teilkörper, weil R_K ≥ R_K̄.
+  - **Abhängigkeitsliste:** Pull Request 1447 an `stufe17`, `lean/prosa/s17_abhaengigkeiten.md`. Gebaut aus dem Job-Log von Lauf 49983977071 auf `de32433`, weil der Artefaktspeicher in der Sitzung gesperrt war. Zwischen `de32433` und dem Kopf von `stufe17` hat sich unter `lean/` und `.github/` nichts geändert.
+- **Verbrauch:** 4 Claude-Code-Sitzungen von 12, 1 Fremdmodell-Anfrage (Sol), keine Subagenten.
+- Kein Statuswechsel.
+- **Geändert:** `STATUS.md` (Zeile der Stufe 17, als Schreibhand).
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiundvierzigster Teil: A₁₀ bei L = 17 (Gemini-App)
+
+- **Abgelegt:** `erkundung/char2-allgemein/gemini-a10-frobenius-teil1.md` (Gemini-App, von Justus hochgeladen). Nur Prosa, nicht gegengelesen. Es enthält ρ(k) ≠ 0 und einen Frobenius-Träger mit mindestens 3 Punkten im letzten offenen Zweig.
+- **Nachgerechnet:** der Paritätsschluss am Ende von Satz 1.1.
+- **Nachgeführt:** Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
