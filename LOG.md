@@ -8723,3 +8723,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Lesenotiz, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung; keine Fremdmodelle.
 - Kein Statuswechsel.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshunderteinundfünfzigster Teil: A₁₀, Dreipunktzweig (Opus)
+
+- **Eingegangen:** Pull Request 1461, `erkundung/char2-allgemein/opus-a10-dreipunkt-q4.md` (Claude Code, Opus, als Autor). Nur Prosa und Rechnungen, nicht gegengelesen.
+  - **Satz 1:** Dots §4-Lage ist unmöglich, auch bei τ ≠ 0. Das Argument läuft über Eigenmarken an den Außenpunkten.
+  - **Lemma D:** Ein Defekt existiert genau dann, wenn D(n_E) = 0.
+  - Der Q4-Ansatz ist strukturell gescheitert.
+  - Abbruch bei I₁ (gemischte Lagen), mit lokalem Gegenmodell. Kein Ausschluss von A₁₀.
+- **Neu:** `versuche/V-A10-Q4-wurzelwerte.md` (gescheiterter Ansatz, nach `CLAUDE.md` Regel 7). Abgelegt vom Begleitchat, weil der Auftrag dem Autor andere Dateien untersagte.
+- **Nachgerechnet:** die Kantenzählung in Satz 1.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Lesenotiz, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung, ein Rechenblock unter einer Minute; keine Fremdmodelle.
+- Kein Statuswechsel.

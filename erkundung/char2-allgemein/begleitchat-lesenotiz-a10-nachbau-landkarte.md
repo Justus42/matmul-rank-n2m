@@ -206,3 +206,26 @@ Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
 - die Eingänge (D_op = Fk, S_η = 0, Kubikrang 10), die nicht gegengelesen sind.
 
 **Folge:** Die Kette Gemini → Dot gilt als gegengelesen, in der blockweisen Lesart. Der nächste Schritt ist Dots Vorschlag: die Wurzelwerte in Q4 einsetzen. Die Formeln in Geminis Datei sollte ein späterer Auftrag nachtragen, Opus' §2 hat sie.
+
+## Nachtrag 17.12.2026, 13:15: Dreipunktzweig, Satz 1 und Abbruch bei I₁ (Opus, Pull Request 1461)
+
+**Quelle:** `opus-a10-dreipunkt-q4.md` (Claude Code, Opus, als Autor; Lesestand `a0df1fb`). Nur Prosa und Rechnungen, nicht gegengelesen.
+
+**Behauptet:**
+- **Lemma D:** Ein Defekt mit vollem Dreipunktträger auf E ≠ L₀ existiert genau dann, wenn E selbst die binäre Relation erfüllt (D(n_E) = 0). Dann ist er bis auf einen Skalar eindeutig, und der Außenbeitrag jeder nichtinzidenten Stelle ist ein Vielfaches des „virtuellen Pfads“ von E am Schnittpunkt. Das schärft Rechnung B4 der Gegenlesung.
+- **Wurzelwerte:** R_ω = σ₁a_ω + b_ω und S_ω = σ₂a_ω + b_ω in jedem Rahmen.
+- **Eigenmarken-Lemma:** Ein Blockanteil vom Rang eins ist gemeinsamer Eigenvektor von T und N; seine Marke ist das Wurzelpaar der Blockquadrik.
+- **Satz 1:** Dots §4-Lage (alle elf Stellen nichtinzident, klein, Rohgeraden paarweise verschieden) ist ganz unmöglich. Den Fall τ = 0 schließt Dot aus, den Fall τ ≠ 0 jetzt Opus. Das Argument läuft über die Marken an den Außenpunkten: Höchstens 9 Kanten sind mit einer Seitenzuordnung verträglich, nötig wären 11. Es kommt nicht aus Q4.
+- **Q4-Ansatz gescheitert, strukturell:** Q4 sieht nur Ω-Daten, und dort ist die Wurzelbedingung leer. Abgelegt als `versuche/V-A10-Q4-wurzelwerte.md`.
+- **Abbruch bei I₁** („im Teilfall ist jede der elf Stellen nichtinzident“): Das lässt sich nicht ableiten. Ein lokales Gegenmodell über GF(2⁸) mit einer inzidenten Stelle neben einer Teilfallstelle erfüllt alle benutzten Bedingungen, aber keine volle Y-Zerlegung. Es ist kein Brent-Verfahren.
+- Schritte 2 und 3 sind nicht begonnen. Die Übertragung auf A₁₁ steht in einem Absatz (§11).
+
+**Nachgerechnet:** die Kantenzählung in §7. Bipartit auf 6 − m reinen Punkten plus 2m Kanten an gemischten Punkten ergibt für m = 0 bis 4 je ⌊(6−m)²/4⌋ + 2m = 9, 8, 8, 8, 9. Bei m = 5 und m = 6 begrenzt die Gradsumme auf 7 bzw. 6. Also höchstens 9 < 11. Das stimmt.
+
+**Einschätzung:** Das ist ein echter Fortschritt. Die Lage, die Dot nur zählen konnte, ist jetzt ausgeschlossen, und das F₄-Beispiel scheitert an den Operatoren (Rechnung B). Der Dreipunktzweig ist aber nicht geschlossen. Offen sind:
+- I₁, also gemischte Lagen aus inzidenten und nichtinzidenten Stellen;
+- doppelt belegte Gerade L₀;
+- Dots weitere Zusatzannahmen (Schritt 2);
+- Träger mit 4 oder 5 Punkten.
+
+Satz 1 hängt an Q13 und S_η = 0. Diese Eingänge sind nicht gegengelesen. In die gebündelte Gegenlesung von A₁₀ gehören Lemma D, das Eigenmarken-Lemma und Satz 1.
