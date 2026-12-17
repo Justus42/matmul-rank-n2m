@@ -66,3 +66,12 @@ Quelle: Dots Durchsicht von MMC (`solven-eu/matmulcatalog`), Issue #7 (Beitrag �
 - **Virtuelle Zeile:** In #7 ermöglicht eine Zwischenzeile aus schon berechneten Ausdrücken mit zwölf wiederverwendbaren Produkten eine Ergänzung, die mit neun beweisbar unmöglich war. Für Pappus prüfen: Liefern bei einem festgefahrenen Kopplungsblock vorhandene Produkte eine zusätzliche Zwischenzeile, statt weiterer Rang-eins-Terme?
 - **Unimodulare Fenster:** Prüfen, ob Nenner in einem Pappus-Block nur aus der Wahl des Rücklösefensters stammen. Ein Fenster mit Determinante ±1 könnte sie vermeiden. Das betrifft Körperabdeckung und Leaps-Format, nicht die Schranke selbst.
 - **Keine Konkurrenz zu B-043:** „Solved“ heißt bei MMC, dass die Hopcroft–Kerr-Obergrenze mit ganzzahligen Schemata erreicht ist. Bei ⟨2,3,16⟩ sind das 80, bei uns 79.
+
+## 17.12.2026: Methodentransfer, Vorschläge der Gemini-App
+
+Quelle: Gespräch von Justus mit der Gemini-App, im Begleitchat eingefügt. Keine Literatur nachgesehen.
+
+- **offen (Kandidat)** — **Nicht-kommutativer Rang und shrunk subspaces** für p ≥ 3: Ab p = 3 fehlt eine Normalform wie die Kronecker-Klassifikation der Büschel bei p = 2. Genau dort hängen der Schwellenrand von B+ (Restprofil (0, 0, d, 0) mit s = 0) und die Fenster von Δ = 1 bei ⟨3,3,m⟩. Shrunk subspaces beschreiben strukturellen Rangverlust ohne Koordinaten und ohne Annahme an die Charakteristik. Fables Kanalzerlegung geht schon in diese Richtung. Mögliche enge Probe: Erzwingt (0, 0, d, 0) einen shrunk subspace, und widerspricht der (SN)?
+- **offen (Schnelltest)** — **SDP und Flag-Algebren gegen die LP-Decke** von Strang 1.1: Rationale SDP-Zertifikate wären gut in Lean prüfbar. Ein SDP hilft aber nur, wenn die Decke an der Relaxierung liegt. Billiger Test vorab: Ist das LP-Optimum ein Gemisch ganzzahlig realisierbarer Profile? Dann hilft kein SDP. Strang 1.1 hat gerade keinen Vorrang.
+- **nicht verfolgt** — **Matroide und Galois-Geometrie** für eine Trennung über 𝔽₂: Dass Pappus mehr als zwei Körperelemente braucht, ist trivial. Eine untere Schranke über 𝔽₂ müsste alle Zerlegungen ausschließen, Darstellbarkeit von Matroiden sagt nur etwas über unsere Konstruktionsklasse.
+- **nicht verfolgt** — **Slice-Rank, Polynommethode, MRD-Codes:** Der Slice-Rank des Matrixmultiplikationstensors ist voll und gibt keine untere Schranke für den Rang. MRD-Codes wären eher für Konstruktionen; die Steigung über endlichen Körpern ist geparkt.
