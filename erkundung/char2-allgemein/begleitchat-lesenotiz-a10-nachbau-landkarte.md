@@ -251,3 +251,19 @@ Satz 1 hängt an Q13 und S_η = 0. Diese Eingänge sind nicht gegengelesen. In d
 - dazu Dots übrige Zusatzannahmen und Träger mit 4 oder 5 Punkten.
 
 Die Eingänge Q12 und Q13 sind noch nicht gegengelesen. Satz 1, Satz 2, Lemma D, die Eigenmarken und Lemma Q gehören in die gebündelte Gegenlesung von A₁₀.
+
+## Nachtrag 17.12.2026, 16:45: (G2) unter (G1) bewiesen (Opus, Pull Request 1477)
+
+**Quelle:** `opus-a10-querstellen.md` (Claude Code, Opus). Prosa und drei erschöpfende Gerüstprüfungen, nicht gegengelesen.
+
+**Behauptet:**
+- **Satz 3:** Gilt (G1), so hat der Teilfall T1 keine Querstelle. Zusammen mit Satz 2 aus #1468 ist T1 unter (G1) unmöglich, und I₁ ist dort leer erfüllt.
+- **Neue Hilfssätze:**
+  - Lemma T: Queranteile heben sich in Klassen von mindestens sechs Punkten auf.
+  - Lemma K: Durch einen Punkt gehen höchstens fünf der elf Geraden.
+  - Lemma B: Blöcke abseits der Querstellengeraden.
+  - Lemma P: Punkte auf einer Querstellengeraden.
+- **Rechnungen:** In den Fällen A, B und C ist keine der Lagen erfüllbar (466, 735 und 168 Lagen). Ohne Marken bleiben 9 bzw. 2 Gerüste übrig, die Marken sind also tragend.
+- **Erster nicht ableitbarer Schritt:** (G1), „an keinem Sonderpunkt von L₀ liegt ein Block“.
+
+**Einschätzung:** Im Dreipunktzweig von A₁₀ hängt jetzt alles an (G1), dazu an Dots übrigen Zusatzannahmen und an den Trägern mit 4 oder 5 Punkten. Die Eingänge Astra (11), Astra §7.3, der Kubikrang sowie Q12 und Q13 sind weiter nicht gegengelesen.

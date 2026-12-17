@@ -8847,3 +8847,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung; keine Fremdmodelle.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertdreiundsechzigster Teil: (G2) unter (G1) (Opus), Kanalzerlegung (Fable), Meldepaket abschickfertig (Opus)
+
+- **Pull Request 1477** (`opus-a10-querstellen.md`): Satz 3, unter (G1) keine Querstelle. Damit ist T1 unter (G1) unmöglich. Erster offener Schritt: (G1). Nicht gegengelesen.
+- **Pull Request 1478** (`fable-delta-positiv.md`): (KZ), (KS) und (CH).
+  - ⟨3,3,m⟩ ≥ 6m + 3 für m ≥ 148, relativ zu nicht gegengelesenen Eingängen.
+  - (CH) schließt die Restprofile der Lücke L4 (n = 6, p = 3) und einen Teil von n = p = 4.
+  - Nicht gegengelesen.
+- **Pull Request 1479:** Meldung an Leaps in Bounds und MMC abschickfertig.
+  - Für Leaps: Text der Discussion und eine Anleitung, die nur den Browser braucht. Dazu ein ZIP mit den 20 Dateien; das Datum ist ein Platzhalter.
+  - Für MMC: Freigabeordner `freigabe-mmc/` mit Index, Freigaberegel, Prüfskript und Issue-Text.
+  - MMCs Java-Prüfer ist nicht gelaufen; die Begründung steht im Bericht.
+- **Nachgeführt:** `erkundung/stand.yml` (drei Aufträge zurück), Lesenotizen, Übergabe.
+- **Verbrauch:** drei Claude-Code-Sitzungen (davon eine mit Fable); keine Fremdmodelle.
+- Kein Statuswechsel.
