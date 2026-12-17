@@ -448,3 +448,11 @@ Ob die Übertragung auf a = 2 ohne Änderung trägt, ist nicht geprüft.
 Das schlösse L1 und L3 für große m.
 
 **Einschätzung:** Das wäre nach L2 und L4 der dritte und vierte Fall von B+ an einem Tag. Das Argument ist eine echte Verallgemeinerung von (MS4), nicht nur eine Anwendung. Es braucht eine eigene Gegenlesung mit zwei Lesern verschiedener Anbieter, bevor etwas darauf aufbaut. Danach bleiben bei p = 3 nur kleine m (5 ≤ m ≤ 12 bzw. 13) und die Lücken L5 und L6.
+
+## Nachtrag 17.12.2026, 18:25: L4 von Neon gegengelesen (#1501)
+
+**Neon über Antigravity** (`antigravity-gegenlesung-l4.md`, Lesestand `fb04be2`): Alle drei Punkte tragen, nämlich (CH-w) und (CH*) mit der Zeile für d = 5, a = 2, die Kneser-Kette bei m ≥ 6 und die Schritte 3 bis 6 einschließlich s > 0 und s = 0. Eine Präzisierung ohne Lücke: (CH*) folgt aus (CH) und dem Stern, ist aber nicht gleichwertig dazu. §1 formuliert das richtig.
+
+**Folge:** R_K(⟨6,3,m⟩) ≥ 9m + 6 für alle m ≥ 6 über jedem Körper ist jetzt durch zwei Leser verschiedener Anbieter gegengelesen: Opus (#1497, eigene Sitzung) und Neon (#1501). Das gilt relativ zu S1, S2 (Q-out), (K-DG) und (KZ)/(CH). Kein Status.
+
+**Weiter:** Auftrag zur Gegenlesung von Dots Mehrschnitt bei Δ ≥ 1, `auftrag-gegenlesung-mehrschnitt-delta-eins.md`. Opus liest alles samt Zusammensetzung, Neon den Kern. Das Restbudget von Antigravity geht nach Justus' Entscheidung nur in Gegenlesungen.
