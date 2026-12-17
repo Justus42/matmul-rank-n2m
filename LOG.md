@@ -8547,3 +8547,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz Literatur, Übergabe.
 - **Verbrauch:** ein Klon, eine Webabfrage; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Stufe 17, Portierung und Vergabe der Prüfungen (Begleitchat als Koordination und Schreibhand)
+
+- **Eingang S17-01** (Pull Request 1438 an `stufe17`, Bericht `lean/prosa/s17_01_portierung.md`):
+  - **Portierung:** Das Programm findet 62 Dateien im Importabschluss. Alle liegen zeichengleich unter `lean/YangBounds/`, Workflow-Vergleich `IDENTICAL`. Die SHA-256-Tabelle steht im Bericht, Abschnitt 2. Die Aussagen- und die Lösungsdatei des Pakets sind nicht importiert. An ihre Stelle treten `ChallengePlusOne.lean` (128 Zeilen, SHA-256 `948fe942…00bc` bei `de32433`) und `SolutionPlusOne.lean`.
+  - **Läufe auf `de32433`:**
+    - Lean build 49983977086: Palomar-Regeln OK über 589 Dateien, `SORRY-STRICT OK`, `S17-TOTAL: STANDARD=5`;
+    - Comparator 49983977184: Paar der Stufe 17 OK mit Gegenprobe, alle früheren Paare OK;
+    - Second run 49983977071: `leanchecker` 260 von 260, `--fresh` auf `SolutionPlusOne` Exit 0;
+    - Second run B-016 49983977187.
+    
+    Alle grün.
+  - **Eine Abweichung nach dem Protokoll liegt nicht vor.** Am Kopf `6aa677a` (nur Bericht) liefen die Läufe beim Eintrag noch.
+- **Vergeben:**
+  - `erkundung/stufe17/s17-02-auftrag-zweitpruefer.md`: zweites Prüfprogramm für die 32er-Zerlegung, JSON-Datei und Lean-Tabellen;
+  - `erkundung/stufe17/s17-03-auftrag-pruefer-aussagen.md`: Prüfer, Aussagen-Abgleich.
+  
+  Die Anfrage an GPT 6.2 Sol zum Aussagen-Abgleich ist vorbereitet und wartet auf die Freigabe von Justus.
+- **Verbrauch:** 1 Claude-Code-Sitzung von 12, 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- **Geändert:** `STATUS.md` (Zeile der Stufe 17, als Schreibhand). Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `.github/`, `ergebnisse/`, `lit/`, README.
