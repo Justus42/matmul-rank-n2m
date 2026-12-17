@@ -38,3 +38,16 @@ Die drei 131er von Astra bestehen den Filter. Ein 127er ist nicht gefunden. Dots
 - Hasse–Schmidt: Dots Einwand trägt. Eine Hyperableitung schafft keine Unabhängigkeit, wo schon eine Produktrelation besteht (z·z³ = (z²)²). Prüfen sollte man zuerst Hypothese und Rangschritt des quadratischen Preises in Charakteristik 2, nicht Lean umbauen. Der Punkt kommt in die gebündelte Gegenlesung.
 - Critical Pairs nach Mirandola–Zémor: erst, wenn die Product-MDS-Voraussetzungen für unser Profil nachgewiesen sind.
 - CILO nur als historischer Kontext.
+
+## Nachtrag 17.12.2026, 22:45: Katalogvergleich, der 45er (Dot)
+
+**übernommen (Quelle)** — `chatgpt-katalog-45er.md`. Dot hat die Lille-Dateien geladen (SHA-256 stehen im Bericht) und ausgewertet:
+- Der 45er bei m = 7 ist nach einem Vorzeichenwechsel der inneren Basis wörtlich eine Satz-A-Ergänzung: 11 Kernterme und 17 Paare mit ℓ = 11 und e = 1. Die Kerne liegen auf 10 geometrischen Geraden durch 14 Punkte. Der einzige globale Gewichtskanal trägt ein 3×3-Gitter auf einer glatten Quadrik.
+- Der 51er besteht aus zwei Quadrikgittern außerhalb von Reye.
+- Die 11 Punkte des 70ers sind projektiv Reye minus einen Punkt.
+- Lehre: Beim 45er und 51er reicht ein globaler Gewichtsvektor nicht. Lokal ist D = 16 und rk R = 15, global nur 9 und 8. Eine Suche, die nur Einschränkungen eines globalen Gewichtsvektors zulässt, hätte den 45er nicht gefunden.
+- Zielkern für die Gitterlinie: (ℓ, e, m, r) = (38, 7, 23, 146), Steigung 146/23 ≈ 6,348 < 108/17. Das ist ein Bilanzziel, kein Kandidat.
+
+**gerechnet (Hand)** — Die Bilanz des Zielkerns stimmt: m = (2ℓ − e)/3 = 23 und r = 8m − ℓ = 146. Das Kriterium r/m < 108/17 ⟺ ℓ/e < 28/5 folgt aus r/m = 8 − 3ℓ/(2ℓ − e). Die Katalogdateien und Dots Programme hat der Begleitchat nicht nachgerechnet; das Netz hier erreicht die Lille-Seite nicht.
+
+**Folge:** Konfigurationen jenseits von Reye gibt es, Quadrikgitter. Sie lohnen sich aber nur mit lokalen Mehrrelationen, nicht durch bloßes Aneinanderhängen (ℓ/e ≥ 6). Der nächste konstruktive Schritt wäre ein Kern mit überlappenden Gittern und lokalen Relationen.
