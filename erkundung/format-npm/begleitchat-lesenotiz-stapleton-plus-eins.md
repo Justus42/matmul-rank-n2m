@@ -56,3 +56,28 @@ Nicht geprüft habe ich (SN) im mehrdimensionalen Fall, (5), die geometrische Au
 ## Nachtrag 15.12.2026, 21:40: Gegenlesung Stapleton + 2
 
 **Opus** (`opus-gegenlesung-stapleton-plus-zwei.md`, #1307): trägt. Opus hat Lemma (DG), (W), (G+), (P+), (Q-sub), (Q-out) und die Fallrechnung in §4.1 und §4.2 nachgerechnet und keine Lücke gefunden, nur Präzisierungen. Stand: (n + p)m + n in der Teilfamilie gegengelesen durch Opus; ein Leser außerhalb von Claude fehlt.
+
+## Nachtrag 17.12.2026, 12:00: Stapleton + 2, äußeres Restprofil, Dualrangabfall (Dot)
+
+**Quelle:** `chatgpt-stapleton-plus-zwei-dualrueckkehr.md` (ChatGPT, Dot; von Justus hochgeladen; nur Prosa, nicht gegengelesen). Es geht um das eine äußere Restprofil aus §5.1 des Stapleton-+-2-Berichts: n = 2t + 1, p = t + 2, d = 2t ≥ 6, m ≥ n. Erstes Format: ⟨7,5,m⟩.
+
+**Behauptet, ohne Ausschluss des Profils:**
+- **Dualrangprofil:** T(x) hat Rang j oder j − 1. Der Ort Z der Rangabfälle hat genau Dimension t − 1, und jeder Punkt von Z hat genau eine linke Nullrichtung.
+- **Kopplung (K):** span{E_x η : x ∈ L_r, η ∈ D_R} ⊂ (V_r)^a, mit demselben Rückkehrkern und demselben Dualraum. Daraus folgt t + 1 ≤ e ≤ 2t − 1.
+- **Extremfall e = 2t − 1:** Die Schranken in (K) fallen zusammen. Das Rückkehrbüschel auf der Geraden L_r hat genau Zuwachs eins und spannt (V_r)^a.
+- **§4:** zwei frühere Filter, hier nur eingeordnet, mit einem lokalen Gegenmodell zum Paritätstest. Dot rät, diesen Weg nicht weiter zu verfolgen.
+
+**Nachgerechnet (von Hand, symbolisch):** Die Zahlen sind in sich stimmig.
+- B_* = 2t + (t + 1)t = t(t + 3).
+- (t + 1)·dim ker T(x) ≤ t(t + 3) ergibt dim ker T(x) ≤ t + 1. Zusammen mit dim ker ≥ m − j = t folgt Rang j oder j − 1.
+- Die Kodimension der Rangabfälle ist m − j + 1 = t + 1, also dim Z ≥ t − 1. Von oben: dim Z ≤ t(t + 3) − (t + 1)² = t − 1.
+- Mit s = am − k wird die Ungleichung aus (K) zu k ≥ te + 2t. Wegen k = t(2t + 1) folgt e ≤ 2t − 1. Aus P(L_r) ⊂ Z folgt 2t − e ≤ t − 1, also e ≥ t + 1.
+- Bei e = 2t − 1 ist a(m − e) = s + 1, die Schranken fallen zusammen. Die Lücke ist allgemein t(2t − 1 − e).
+- Bei t = 3 ist e ∈ {4, 5}, die Faser eine Ebene bzw. eine Gerade.
+
+**Nicht nachgerechnet:**
+- die Eingänge (SN), B_* und die Gleichheit in Q-out aus dem Bericht;
+- ob „keine gemeinsamen Nullstellen der B_* übrigen Formen“ auf der Inzidenzvarietät so angewandt werden darf;
+- die Herleitung von (K) aus der Kanalidentität. Hier liegt das Neue.
+
+**Einschätzung:** Das ist ein echter Strukturgewinn im einzigen Restprofil, aber noch kein Ausschluss. Dot nennt als Nächstes: im Format ⟨7,5,m⟩ den Fall e = 5 (Gerade) mit der quadratischen Gleichheit und der Koordinatenstruktur verzahnen. Davor sollten (K) und die Rangrechnung gegengelesen werden. Das passt in eine gebündelte Gegenlesung, sobald Dot den Fall e = 5 abgeschlossen oder aufgegeben hat.

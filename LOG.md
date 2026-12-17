@@ -8683,3 +8683,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtundvierzigster Teil: Stapleton + 2, Dualrangabfall (Dot)
+
+- **Abgelegt:** `erkundung/format-npm/chatgpt-stapleton-plus-zwei-dualrueckkehr.md` (ChatGPT, von Justus hochgeladen). Nur Prosa, nicht gegengelesen. Inhalt, zum einen äußeren Restprofil aus §5.1 des Stapleton-+-2-Berichts: Dualrangprofil mit dim Z = t − 1, eine neue Kopplung (K) mit t + 1 ≤ e ≤ 2t − 1, und der Extremfall e = 2t − 1 mit Zuwachs eins. Kein Ausschluss des Profils, keine neue Schranke.
+- **Nachgerechnet:** die Zahlen in §§2–3 (von Hand, symbolisch).
+- **Nachgeführt:** Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
