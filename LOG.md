@@ -9061,3 +9061,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge vergeben; `n4214-oben-89` zeigt jetzt auf Fables Verfahrensdatei), Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiundachtzigster Teil: ⟨3,3,m⟩ ab 28 gegengelesen; Prüfstand der Lemmata
+
+- **Pull Request 1518** (`erkundung/format-npm/opus-gegenlesung-333-schwelle.md`, Opus): Dots Schwelle 28 für ⟨3,3,m⟩ ≥ 6m + 3 trägt, relativ zu den Eingängen. Es gibt eine Lücke bei der Zwischenschwelle 19 für t = 2, nämlich den Paritätsterm und die Rundung. Opus' ganzzahlige Kontrollrechnung bestätigt die Schwellen. Die Gesamtschwelle berührt das nicht. Der zweite Leser kommt später, gebündelt.
+- **Pull Request 1520** (`erkundung/format-npm/opus-pruefstand-lemmata.md`, Opus): Die tragenden Lemmata des B+-Rahmens wurden an 13 echten Zerlegungen in zwei Körpern nachgerechnet, ohne Verletzung. (Z) ist an echten Verfahren nicht anwendbar, weil überall δ = 0 gilt. Δ = 1 kam einmal vor, Δ = 2 nie. Der Begleitchat hat V1 mit den Skripten aus dem Bericht reproduziert.
+- **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, `n333-6m3-ab28` mit Marke „gegengelesen“), Lesenotiz, Übergabe.
+- **Verbrauch:** zwei Claude-Code-Sitzungen (Opus), keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
