@@ -8568,3 +8568,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch:** 1 Claude-Code-Sitzung von 12, 0 Fremdmodell-Anfragen, keine Subagenten.
 - Kein Statuswechsel.
 - **Geändert:** `STATUS.md` (Zeile der Stufe 17, als Schreibhand). Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `.github/`, `ergebnisse/`, `lit/`, README.
+
+## 17.12.2026 · Stufe 17, Prüfungen nach 5.1 und 5.2 (Begleitchat als Koordination und Schreibhand)
+
+- **Nachtrag zu S17-01:** Die Läufe auf dem Berichts-Kopf `6aa677a` und die Push-Läufe auf `stufe17` nach dem Merge trägt der Begleitchat mit dem Schlusslauf nach. Zwischen `de32433` und `6aa677a` hat sich nur `lean/prosa/s17_01_portierung.md` geändert (`git diff --stat`).
+- **S17-02, zweites Prüfprogramm** (Pull Request 1444, `pruefer/zweitpruefung-s17/`):
+  - SHA-256 der JSON-Datei stimmt; die Koeffizienten liegen in ℤ[1/2] (größter Nenner 2).
+  - Brent-Gleichungen der JSON-Datei: 1600, keine verletzt.
+  - Die Lean-Tabellen `u`, `v`, `w` als Daten: 1600 Monomgleichungen, keine verletzt.
+  - Die Zuordnung Lean ↔ JSON ist die Identität, mit Zweierpotenz-Skalierungen.
+  - Selbsttest mit verfälschten Daten schlägt an. Laufzeit 0,16 s.
+- **S17-03, Prüfer** (Pull Request 1443, `pruefvermerke/s17-aussagenabgleich-pruefer.md`): Die SHA-256 der Aussagen-Datei stimmt, der Definitionsblock ist zeichengleich. Alle fünf Sätze sind „bestätigt“.
+- **S17-04, GPT 6.2 Sol** (Batch `openrouter:batch-1797494785-VRG0Da2TERogdfjWaoKM`, freigegeben von Justus 09:06, fertig 09:07, Kosten unter 0,01 US-$): Alle fünf Sätze sind „CONFIRMED“. Die Antwort ist wörtlich abgelegt in `pruefvermerke/openrouter/s17-aussagenabgleich-sol.md`.
+- **Vergeben:** `erkundung/stufe17/s17-05-auftrag-literaturwache.md` (Literaturwache nach Abschnitt 7 mit Zusatzfrage, Abhängigkeitsliste).
+- **Verbrauch:** 3 Claude-Code-Sitzungen von 12 (S17-01, S17-02, S17-03), 1 Fremdmodell-Anfrage (Sol), keine Subagenten.
+- Kein Statuswechsel.
+- **Geändert:** `STATUS.md` (Zeile der Stufe 17, als Schreibhand). Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `.github/`, `ergebnisse/`, `lit/`, README.
