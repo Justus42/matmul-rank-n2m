@@ -113,3 +113,16 @@ Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
 - **Hinweis des Begleitchats:** `chatgpt-c16-char2-abschluss.md` behauptet den Abschluss genau dieser C16-Zweige bei B = 3 (Prosa, 06.12.). Opus hat die Datei nicht gelesen, weil sie nicht im Auftrag stand. Möglicherweise fällt M17b damit ganz.
 - Opus schätzt für M17a und M17c vier bis sechs Runden, außer ein Kanal-Lemma schließt sie zusammen mit B₁₁ und C₁₁.
 - Bei m = 22 fällt bei 2 ≠ 0 alles. In Charakteristik 2 bleiben drei Profile.
+
+## Nachtrag 17.12.2026, 8:00: M17b in Charakteristik 2 (ChatGPT), Hinweise von Dot
+
+**ChatGPT, `chatgpt-affine-plus8-m17b.md`** (nur Prosa, bedingt, nicht gegengelesen). Behauptet ist: Der offene M17b-Zweig aus #1434 fällt auch in Charakteristik 2. Das gilt unter den Rahmenlemmata, die Opus übernommen hat, und unter R43 (C3)–(C6).
+- **Weg:** C16 §2 wird übertragen. Neu prüft ChatGPT die Änderung h* = 0 → h* = 1 über die feinere Schranke q_Y ≤ ℓ₀ und behandelt beide ν-Zweige gemeinsam.
+- **Nachgerechnet:** Die Hilfstupel stammen aus Opus' Skript `profile_m17.py`, mit 72 Tupeln und u + ν = 2. Der Schritt „A + B₀X² hat in Charakteristik 2 höchstens eine Nullstelle“ stimmt, denn A + B₀X² ist ein Quadrat über dem perfekten Abschluss.
+- **Folge, falls es trägt:** Bei m = 17 bleiben M17a und M17c offen. Für beide gibt ChatGPT die nötigen Kanal-Budgets an.
+
+**Hinweise von Dot (Konkurrenzlektüre, 17.12.):**
+- **⟨4,2,5⟩ über F₂:** Tomars Wechselwirkungsmatrix (arXiv:2610.11823v3 §4.2) am vorhandenen 32er-Kandidaten testen. Bei Rangsumme 40 und Rang 40 der aufgespaltenen Matrix müssen alle Wechselwirkungen verschwinden. Das ist der nächste Test, falls der Strang wieder aufgenommen wird; er bleibt geparkt.
+- **Pappus-Konstruktion:** Die Nullsummen-Einbettung von Solomonik und Bläser (arXiv:2610.26563v2 §5.3) als Idee für eine spätere Konstruktionsrunde. Die Testfrage: Spart eine zusätzliche gemeinsame Richtung bei zwei Pappus-Blöcken mehr Korrekturprodukte ein, als sie kostet? Vorgemerkt.
+
+**Justus** arbeitet parallel in der Gemini-App an m = 10 bis 12.

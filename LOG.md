@@ -8520,3 +8520,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch:** 0 Claude-Code-Sitzungen von 12, 0 Fremdmodell-Anfragen, keine Subagenten.
 - Kein Statuswechsel.
 - **Geändert:** `STATUS.md` (Start-Zeile, als Schreibhand). Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtunddreißigster Teil: M17b, Hinweise von Dot
+
+- **Abgelegt:** `erkundung/char2-allgemein/chatgpt-affine-plus8-m17b.md` (ChatGPT, von Justus hochgeladen). Es enthält einen bedingten Ausschluss von M17b in Charakteristik 2. Nicht gegengelesen.
+- **Hinweise von Dot:** Tomars Wechselwirkungsmatrix für den 32er-Kandidaten bei ⟨4,2,5⟩ über F₂; die Nullsummen-Einbettung von Solomonik und Bläser für eine Pappus-Konstruktionsrunde. Beides ist nur vorgemerkt.
+- **Nachgeführt:** Lesenotiz, `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
