@@ -8713,3 +8713,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Eintragstext angeglichen:** I.3 ohne K(z), I.8 mit Stapletons Titel aus `lit/WACHE.md`, I.6 mit Dot.
 - **Verbrauch:** unverändert, 5 von 12 Claude-Code-Sitzungen mit S17-06, 1 Fremdmodell-Anfrage (Sol).
 - **Geändert:** nur Dateien unter `erkundung/`, dazu `LOG.md`.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfzigster Teil: Gegenlesung Stapleton + 2, Dualrangabfall und Kette
+
+- **Eingegangen:** Pull Request 1458, `erkundung/format-npm/opus-gegenlesung-stapleton-dualrueckkehr.md` (Claude Code, Opus; Lesestand `114d647`).
+  - Punkte 1 und 2 tragen.
+  - Punkt 3 trägt mit vier Lücken in der Darstellung, die Opus schließt.
+  - Kein Fehler, kein Ausschluss des Profils.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Lesenotiz, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung; keine Fremdmodelle.
+- Kein Statuswechsel.
