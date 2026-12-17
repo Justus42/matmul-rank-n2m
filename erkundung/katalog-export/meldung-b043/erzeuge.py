@@ -31,15 +31,22 @@ blocks of consecutive columns of B, left block first.
 
 Usage: python3 erzeuge.py [--datum YYYY-MM-DD]
        python3 erzeuge.py --lies-mpl FILE   (read a Lille tensor file and check it exactly)
-       --datum sets the date field of the Leaps certificates (default 2026-12-17);
-       Leaps wants the UTC day of submission there.
+       --datum sets the date field of the Leaps certificates; Leaps wants the UTC day of
+       submission there. Without --datum each certificate gets the placeholder line
+       "DATUM_EINTRAGEN: JJJJ-MM-TT" instead of a date line, to be replaced in the browser by
+       "date: YYYY-MM-DD" on the day of submission (texte/lib-anleitung-browser.md). A file
+       that still has the placeholder has no date field, so the Leaps loader rejects it
+       ("missing fields ['date']") instead of taking a wrong date.
+       Also writes leaps-hochladen.zip with the 20 certificates, for the browser upload.
 Standard library only.
 """
 
 import hashlib
 import json
 import os
+import re
 import sys
+import zipfile
 from fractions import Fraction
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -50,6 +57,7 @@ import baue  # noqa: E402  (recipes and block loader of the export)
 REPO = "https://github.com/Justus42/matmul-rank-n2m"
 COMMIT = "0599b77ac64d9c50a2ed6e82860221038c405ffc"
 PALOMAR = "PALOMAR-2026-12-16-000056"
+DATE_PLACEHOLDER = "DATUM_EINTRAGEN: JJJJ-MM-TT"
 PALOMAR_URL = "https://palomar-registry.org/entry.html?id=%s&version=1" % PALOMAR
 
 # Wording taken from lean/palomarPappus/formalization.yaml (project.description).
@@ -340,10 +348,11 @@ def leaps_yaml(m, r, terms, names, widths, datum):
         "  data: |\n"
         "%s\n"
         "submitted_by: Justus42\n"
-        "date: %s\n"
+        "%s\n"
         "notes: >-\n"
         "%s\n"
-    ) % (m, r, "\n".join(lines), datum, wrap(notes, "  "))
+    ) % (m, r, "\n".join(lines), DATE_PLACEHOLDER if datum is None else "date: " + datum,
+         wrap(notes, "  "))
     return text
 
 
@@ -361,9 +370,10 @@ def wrap(text, indent, width=100):
 def main():
     if "--lies-mpl" in sys.argv:
         sys.exit(1 if lies_mpl(sys.argv[sys.argv.index("--lies-mpl") + 1]) else 0)
-    datum = "2026-12-17"
+    datum = None
     if "--datum" in sys.argv:
         datum = sys.argv[sys.argv.index("--datum") + 1]
+        assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", datum), datum
 
     os.makedirs(os.path.join(HERE, "leaps"), exist_ok=True)
     os.makedirs(os.path.join(HERE, "schemes"), exist_ok=True)
@@ -382,6 +392,7 @@ def main():
         "c_order": "column-major",
         "schemes": [],
     }
+    leaps_names = []
     for m in range(13, 33):
         names = baue.floor25(m, baue.DYADIC)
         mm, terms, widths = compose(names)
@@ -409,6 +420,7 @@ def main():
             "w": [[json_coeff(x) for x in row] for row in rows_w],
         }
         lname = "matmul-rank-2-3-%d-upper-%d.yml" % (m, r)
+        leaps_names.append(lname)
         with open(os.path.join(HERE, "leaps", lname), "w", encoding="ascii", newline="\n") as f:
             f.write(leaps_yaml(m, r, terms, names, widths, datum))
         name = "2x3x%d_m%d_Q.json" % (m, r)
@@ -436,6 +448,17 @@ def main():
     with open(os.path.join(HERE, "schemes", "matmulcatalog-index.json"), "w", encoding="ascii", newline="\n") as f:
         json.dump(index, f, indent=1)
         f.write("\n")
+    # Zip of the 20 certificates for the browser upload; fixed timestamps, so the bytes
+    # depend only on the files.
+    with zipfile.ZipFile(os.path.join(HERE, "leaps-hochladen.zip"), "w", zipfile.ZIP_DEFLATED) as z:
+        for lname in sorted(leaps_names, key=lambda s: int(s.split("-")[3])):
+            info = zipfile.ZipInfo(lname, date_time=(2026, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            with open(os.path.join(HERE, "leaps", lname), "rb") as f:
+                z.writestr(info, f.read())
+    print("leaps-hochladen.zip: %d certificates, date %s"
+          % (len(leaps_names), "placeholder" if datum is None else datum))
     print("all OK")
 
 

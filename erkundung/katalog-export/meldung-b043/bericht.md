@@ -242,3 +242,150 @@ Pull Requests.
    nennen die Blöcke.
 6. Die Meldetexte behaupten keine Priorität, nur den Abstand zum Katalogstand des 16. bzw.
    17.12.2026.
+
+## Abschickfertig (Stand 17.12.2026)
+
+Auftrag: `erkundung/katalog-export/auftrag-opus-meldung-lib-mmc.md` mit dem Nachtrag vom
+17.12.2026 (Freigabeordner für MMC). Abgeschickt wurde nichts, an fremden Repos wurde nichts
+geändert. Beide Kataloge wurden nur lesend geklont; alle Läufe fanden in Kopien im
+Arbeitsverzeichnis der Sitzung statt. Keine Fremdmodelle, keine Subagenten.
+
+Fremde Stände, am 17.12.2026 abgerufen, gleich wie oben: Leaps in Bounds `8c54c10…`
+(16.12.2026), MMC `799a660…` (17.12.2026). Gelesen: bei Leaps `README.md` (Contributing),
+`AGENTS.md`, `certificates/README.md` (Dateiformat, Verification, Familie `matmul-rank`,
+Checking locally), `constants/README.md` (Extending a family) und der Lader
+`scripts/certificates/loading.py`; bei MMC `CONTRIBUTING.md`,
+`references/EXTERNAL_SCHEME_REPOSITORIES.md`, die Issue-Vorlage
+`.github/ISSUE_TEMPLATE/wire-a-scheme-repository.yml` und im Code
+`io/SchemeRepositoryIndex.java`, `docs/migrate/UpstreamSchemeRepos.java`,
+`docs/migrate/ImportContributedSchemes.java`, `docs/verify/VerifyOneScheme.java`.
+
+### Reihenfolge für Justus
+
+| Schritt | Was | Datei mit dem Text |
+|---|---|---|
+| 1 | Discussion bei Leaps in Bounds: darf die Familie ⟨2,3,p⟩ bis p = 32 erweitert werden? | `texte/lib-discussion.md` (Kategorie und Ort stehen im Kopf der Datei) |
+| 2 | Issue bei MMC mit der Vorlage „Wire a scheme repository“ | `texte/mmc-wire-issue.md` (Ablauf im Kopf der Datei; vorher den Commit-Link der Indexdatei holen) |
+| 3 | Pull Request bei Leaps, erst nach Antwort des Maintainers | Anleitung `texte/lib-anleitung-browser.md`, Titel und Text `texte/leaps-pull-request.md`, Dateien `leaps-hochladen.zip` |
+
+Schritt 2 setzt voraus, dass dieser Pull Request auf `main` gemergt ist: Der Link auf die
+Indexdatei muss auf einen Commit zeigen, der den Ordner `freigabe-mmc/` enthält. Schritt 3
+braucht den Merge ebenfalls (Download der Zip-Datei von `main`).
+
+**Überholt:** `texte/mmc-issue.md` (Weg „One-off“, verlinkt `meldung-b043/schemes/`). Er
+bleibt unverändert liegen, wird aber nicht mehr verwendet. Ebenso ist
+`schemes/matmulcatalog-index.json` in diesem Ordner für MMC überholt: Seine Pfade liegen
+außerhalb des Freigabeordners. Abschnitt 4, Schritt 1 oben (Fork mit `git apply`, Datum über
+`erzeuge.py --datum`) ist durch die Browser-Anleitung ersetzt.
+
+### 1. Leaps in Bounds
+
+**Datum.** Die 20 Zertifikate tragen statt `date: 2026-12-17` die Zeile
+`DATUM_EINTRAGEN: JJJJ-MM-TT`, die Justus am Einreichungstag in github.dev mit einem einzigen
+„Replace All“ durch `date: JJJJ-MM-TT` ersetzt. Grund in einem Satz: Justus arbeitet ohne
+Kommandozeile und der Tag steht erst nach der Antwort des Maintainers fest, also ist ein
+Ersetzen im Browser einfacher als ein Neuerzeugen mit `erzeuge.py`, und weil der Platzhalter die
+ganze Zeile `date` ersetzt, weist Leaps eine vergessene Datei ab, statt ein falsches Datum zu
+übernehmen.
+
+Dabei gefunden: Leaps prüft den Inhalt von `date` nicht (der Lader macht nur `str(...)`). Ein
+Platzhalter nur im Wert (`date: JJJJ-MM-TT`) bestand alle drei Prüfungen unten; deshalb der
+Platzhalter als eigene Zeile.
+
+`erzeuge.py` schreibt jetzt ohne `--datum` den Platzhalter und mit `--datum JJJJ-MM-TT` eine
+echte Datumszeile; es erzeugt außerdem `leaps-hochladen.zip` mit den 20 Dateien (feste
+Zeitstempel, zweimal erzeugt: gleiche SHA-256
+`1b7df2ab452a9091d33e76a9f90a126c1ae272b71c5fa01b30e3ca611e821331`). Gegenüber dem Stand auf
+`main` ändert der neue Lauf in `leaps/` nur die 20 Datumszeilen; `schemes/` und `lille/` sind
+byte-gleich.
+
+**Pfade und Zeilen** gegen `8c54c10` geprüft: Zielordner `certificates/matmul-rank/` (59
+Dateien); in `constants/families.yml` kommt `[2, 3, [3, 6]]` genau einmal vor, Zeile 494, im
+Abschnitt `matmul-rank:`; die Zeilen „vorher“ und „nachher“ der Anleitung sind zeichengleich mit
+der Datei bzw. mit dem Ergebnis von `leaps/families-yml.patch`. `display_columns: [2, 3, 4, 5, 6]`
+(Zeile 488): Das Raster zeigt nur die Spalten 2 bis 6 (`scripts/generate_pages.py`,
+`generate_grid_html`). Die Discussion fragt danach.
+
+**Prüfer von Leaps** (Python 3.13, Pakete nach `requirements.txt`), mit den 20 Dateien aus
+`leaps-hochladen.zip`, in `certificates/matmul-rank/` einer Kopie von `8c54c10`, Familienzeile
+wie in Schritt 6 der Anleitung geändert:
+
+| Zustand | `verify_certificates.py --dry-run` (20 IDs) | `check_certificates.py --allow-pending --new` | `sh scripts/build.sh check` |
+|---|---|---|---|
+| Platzhalter noch drin | Abbruch: „missing fields ['date']“ (Exit 1) | Abbruch: „missing fields ['date']“ (Exit 1) | nicht gelaufen |
+| nach dem Ersetzen durch `date: 2026-12-17` | 20 von 20 bestanden (Exit 0) | Exit 0, 20-mal „new … upper bound: none -> r“ | Exit 0, die 20 als „pending“ (awaiting verification) |
+
+### 2. MMC
+
+**Freigabeordner** (Nachtrag von Justus): `erkundung/katalog-export/freigabe-mmc/` mit
+- `schemes/2x3x{m}_m{r}_Q.json`, m = 13 … 32: byte-gleiche Kopien aus `meldung-b043/schemes/`
+  (SHA-256 gleich denen des alten Index), ein Verfahren je Datei, Format, Rang und Klasse im
+  Pfad;
+- `matmulcatalog-index.json`: Indexdatei `matmulcatalog-index/1`;
+- `README.md`: die Regel (nur, was im Repo geprüft und bei Palomar eingereicht oder registriert
+  ist; Dateien nie umschreiben), die Pfadvorlage und wie man ein Verfahren hinzufügt;
+- `pruefe-freigabe.py`: prüft Vorlage, Verfahren und Index.
+
+**Ort der Indexdatei.** MMC verlangt keine bestimmte Stelle („at a stable path, for example
+`matmulcatalog-index.json` at the root“; der Registereintrag nennt den Pfad, relativ zur
+Repo-Wurzel). Deshalb liegt sie im Freigabeordner und nichts außerhalb von
+`erkundung/katalog-export/` wurde geändert.
+
+**Pfadvorlage.** MMC wendet das Muster des Registereintrags mit `matches()` auf den ganzen
+Pfad im Repo an (`UpstreamSchemeRepo.parse`). Die Vorlage:
+
+```
+erkundung/katalog-export/freigabe-mmc/schemes/(\d+)x(\d+)x(\d+)_m(\d+)_(ZT|Z|Q)\.json
+```
+
+`pruefe-freigabe.py` über alle 4236 Dateien des Repos (verfolgte und nicht ignorierte, Stand dieses Pull Requests): 20
+Treffer, alle im Freigabeordner, kein Treffer außerhalb. Zum Vergleich: 20 weitere Dateien
+hätten denselben Dateinamen mit anderem Präfix (die Kopien in `meldung-b043/schemes/`); eine
+Vorlage nur auf den Dateinamen hätte sie mitgenommen.
+
+**Verfahren.** Jede Datei exakt über ℚ ausgewertet, so wie MMC dense rows liest (A und B
+zeilenweise, C spaltenweise), unabhängig vom Prüfcode in `erzeuge.py`: alle 20 ohne verletzte
+Gleichung; Format und Rang im Namen gleich `n` und `m` der Datei. Gegenproben: eine
+verfälschte Zahl in `2x3x13_m64_Q.json` (8 → 7 im ersten u) gibt 54 verletzte Gleichungen und
+eine abweichende SHA-256; eine zusätzliche Datei `2x3x5_m25_Q.json` im Ordner wird gemeldet
+(nicht lesbar, nicht auf der Freigabeliste, nicht im Index). Beide Male Exit 1.
+
+**Index.** Geprüft nach den Regeln von `SchemeRepositoryIndex.parse` (Pflichtfelder `spec`,
+`licence`, `citation`, je Verfahren `path`, `format`, `rank`, `class`; erlaubte Werte für
+`layout`, `c_order`, `class`, `claim`; SHA-256 als 64 Hexziffern) und gegen die Dateien: listet
+genau die 20 Dateien, jede SHA-256 gleich der der gespeicherten Bytes. Pfad, Format, Rang und
+Klasse jedes Eintrags passen zum Dateinamen.
+- **Lizenz:** `Apache-2.0`. `LICENSE` des Repos ist der unveränderte Text der Apache License 2.0
+  (SHA-256 `c71d239d…5f0ab4`, die Prüfsumme des Originaltexts), `README.md` nennt Apache 2.0.
+  MMC nennt Apache-2.0 ausdrücklich unter den Lizenzen, die passen (CC BY 4.0, Apache-2.0,
+  MIT); damit darf MMC die Dateien kopieren statt nur zu verweisen.
+- **Zitierweise:** „Justus Jeserigk (coordinator; research and formalization by AI systems),
+  matmul-rank-n2m, 2026, Repo-URL. Lean proofs registered on Palomar as
+  PALOMAR-2026-12-16-000056 v1 (Link), commit 0599b77….“ Sie folgt `README.md` des Repos (eine
+  Zitierung nennt den Palomar-Eintrag) und gibt Justus als Koordinator, nicht als Urheber der
+  Mathematik an. `authors` sagt dasselbe, mit seiner ORCID aus `README.md`.
+- `claim: new` je Verfahren; MMC übernimmt das nicht als `discovery` (bleibt „TBD“ bis zur
+  Prüfung durch einen Menschen).
+
+**MMCs eigener Prüfer (Java/Maven): nicht gelaufen.** MMC verlangt Java 25 (`pom.xml`); in der
+Sitzung war Java 21. Ich habe `openjdk-25-jdk-headless` aus den Ubuntu-Quellen installiert. Der
+anschließende Maven-Build von MMC (`mvn -DskipTests compile` in der lesenden Kopie, als
+Vorstufe für `ImportContributedSchemes` im Trockenlauf über die 20 Dateien) wurde von der
+Rechteprüfung der Sitzung abgelehnt und lief nicht. Ich habe ihn nicht auf anderem Weg
+ausgeführt. Ersatz ist die eigene Auswertung oben; sie bildet die exakte Prüfung der Pforte
+nach, nicht aber die Stichprobe, die Reduktion mod 2 und mod 3 und den Rundlauf durch MMCs
+Dateiformat. `texte/mmc-wire-issue.md` sagt, dass die Pforte nicht gelaufen ist.
+
+### 3. Hinweise
+
+- **Discussion-Kategorie:** Die Kategorien von `daniel-munro/leaps-in-bounds` waren aus der
+  Sitzung nicht lesbar (REST bietet keine Liste, Abruf der Webseite gesperrt). Leaps schickt
+  Fragen, ob eine Familie passt, in die Discussions (`README.md`, `constants/README.md`).
+  Empfohlen: „Ideas“, sonst „General“.
+- **Was „geprüft“ deckt:** B-043 ist geprüft (`STATUS.md`) und bei Palomar eingereicht; das
+  betrifft die Lean-Sätze. Für m = 13 … 16 und 25 ist die Tabelle das Lean-Zertifikat selbst;
+  für die übrigen 15 Breiten sind die zusammengesetzten Tabellen keine Lean-Objekte (Lean
+  beweist die Schranke über `rank_add_columns`), wie in Offener Punkt 5 oben. Die Texte an
+  Leaps und MMC sagen das.
+- **Erstbeitrag bei Leaps:** Die CI startet erst nach Freigabe durch einen Maintainer und
+  bleibt bis zu seiner Prüfung bei „awaiting verification“.
