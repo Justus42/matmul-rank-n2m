@@ -8764,6 +8764,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
 
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfundfünfzigster Teil: Machbarkeitsprobe ⟨3,3,m⟩ ≥ 6m + 3 (Dot)
+
+- **Eingegangen:** `erkundung/format-npm/chatgpt-333-plus-zwei-machbarkeit.md` (Dot). Nur Prosa, nicht gegengelesen.
+  - Für m ≥ 34 bleiben nur Zeugen mit 3 ≤ g ≤ 6 und Δ ∈ {1, 2}.
+  - Für jedes ungerade m ≥ 35 bleiben mindestens zwei numerische Restprofile mit großem Dualrang, an dem (DG) und (K-DG) nicht greifen. Das ist das benannte Hindernis.
+  - Kein m₀, Abbruchregel angewandt.
+- **Nachgerechnet:** die Ungleichungen in §2 und die Belegungen in §3 (von Hand).
+- **Einschätzung:** 6m + 3 geparkt, bis es ein Werkzeug für Δ > 0 gibt.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Lesenotiz, Übergabe.
 ## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechsundfünfzigster Teil: ⟨3,3,m⟩, Δ = 1 ab m = 148 (Dobby); Nachtrag zur Landkarte
 
 - **Abgelegt:** `erkundung/format-npm/chatgpt-333-delta-eins-ausschluss.md` (OpenAI ChatGPT, „Dobby“). Nur Prosa, nicht gegengelesen. Inhalt: Δ = 1 ist bei Länge 6m + 2 ab m = 148 ausgeschlossen. Offen bleibt Δ = 2 mit g ∈ {3, 4}. Kein Beweis von 6m + 3.

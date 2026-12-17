@@ -249,6 +249,25 @@ Damit gilt R(⟨3,3,m⟩) ≥ 6m + 2 für jedes m ≥ 1: ab m = 5 in Lean, darun
 
 **Prüfung durch den Begleitchat:** Am Kopf von #1423 haben alle 461 `.lean`-Dateien des Repos einen `module`-Kopf, keine hat mehr als 10 000 Zeilen. Vor den Schlussläufen ist das zu wiederholen.
 
+## Nachtrag 17.12.2026, 14:15: Machbarkeitsprobe ⟨3,3,m⟩ ≥ 6m + 3 (Dot)
+
+**Quelle:** `chatgpt-333-plus-zwei-machbarkeit.md` (OpenAI ChatGPT, dot assistant; nur Prosa und symbolische Rechnung, nicht gegengelesen). Lesestand `c012ce4`.
+
+**Ergebnis: kein m₀, Abbruchregel angewandt.**
+- **Eingrenzung, hergeleitet:**
+  - Eine dünne Rückkehr (g ≤ 2) widerspricht (AS) schon ab m ≥ 7.
+  - Ein stabiler Dualraum (Δ = 0) ist nach Lemma B ab m ≥ 34 ausgeschlossen.
+  - Für m ≥ 34 bleiben also nur 3 ≤ g ≤ 6 und Δ ∈ {1, 2}.
+- **Hindernis, benannt:** Für jedes ungerade m ≥ 35 überstehen mindestens zwei numerische Profile alle geprüften Filter: g = 3 bzw. 4, Δ = 1, w = j − m = (m − 1)/2. Der große Dualrang w schaltet (DG) und (K-DG) ab, die Lemmata A/B brauchen Δ = 0, und eine wachsende Rückkehrkette 3, 4, 5, … verträgt sich mit (AS) und (MAC2).
+- **Was fehlt:** eine Kopplung des um eins wachsenden Dualraums mit der Kette an denselben Koeffizienten, etwa ein Mehrpunktschnitt bei Δ > 0.
+
+**Nachgerechnet (von Hand):**
+- s ≥ (3m − 4)/2 und dim C_u ≥ (m − 4)/2.
+- C(⌊m/2⌋ + 3, 2) > 2m ⟺ (m − 3)(m − 5) > 0.
+- D + 8t₁ ≤ 3m/2 + 61 − 15g/2 − 15ε₁, also (7/6)m ≤ 38,5, also m ≤ 33.
+- Die beiden Belegungen erfüllen (Bil), 2h = l + g und t₁ = 2m + l − 2j. Die Kette mit s + 3 = (3m + 1)/2 ≤ 2m stimmt.
+
+**Einschätzung:** Ein sauberes Negativergebnis. 6m + 3 ist mit dem jetzigen Werkzeugkasten nicht in Reichweite, weil gerade der Fall Δ > 0 mit großem Dualrang fehlt. Ich würde das parken. Wieder aufgreifen lohnt erst, wenn ein Werkzeug für Δ > 0 entsteht, etwa aus der Arbeit an A₁₀/A₁₁ oder an (K-DG). Eine Gegenlesung lohnt jetzt nicht, weil kein Satz behauptet wird.
 ## Nachtrag 17.12.2026, 14:30: ⟨3,3,m⟩, Δ = 1 ab m = 148 ausgeschlossen (ChatGPT, „Dobby“)
 
 **Quelle:** `chatgpt-333-delta-eins-ausschluss.md` (OpenAI ChatGPT, persönlicher Assistent „Dobby“; nur Prosa, nicht gegengelesen). Setzt die Machbarkeitsprobe fort.
