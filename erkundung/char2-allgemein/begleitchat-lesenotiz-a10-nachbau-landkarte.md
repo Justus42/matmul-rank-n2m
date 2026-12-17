@@ -96,3 +96,20 @@ Geminis Profilaussagen (4m ≤ 9x und so weiter) sind nicht nachgerechnet.
 - dim JP_k.
 
 Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
+
+## Nachtrag 17.12.2026, 6:15: Röntgenbild (#1433) und m = 17 (#1434)
+
+**Röntgenbild der Pappus-Verfahren** (Claude Code, Opus 5.5, `opus-roentgen-pappus.md`; exakte Rechnung, nur Prosa für die Deutung):
+- **Lemma 1 aus Sols Quotientenangriff** stimmt für die Kodierung der Daten. Konstruktiv geprüft: 763 projizierte Verfahren wurden ausgebaut, jedes besteht die Brent-Prüfung mit genau r − 3 − d_G Produkten. Eine synthetische Probe mit d_G = 3 wurde ebenfalls erkannt.
+- **Kein Abstieg:** Bei allen Pappus-Verfahren (m = 13 bis 16, GF(3), GF(4), GF(2)) hat keine Linie d_G ≥ 2. Ebenen und dreidimensionale G wurden über Filter (F) vollständig abgedeckt; dabei stützt sich die Rechnung auf Sols (P2). Es gibt kein Verfahren mit 59 Produkten für m = 12 aus diesem Weg, und auch die bekannten Werte 64, 69 und 74 entstehen nicht durch Projektion. Abgelegt in `versuche/V-QA1-pappus-quotientenabstieg.md`.
+- **Röntgenbild des 64er-Verfahrens:** **A-Profil mit L = 18** (g = 0, n_H = 3, k = 9, h* = 5, s = 0); dim J·P_k = 13, 25, 39, 39.
+  - **Folge:** Die A-Familie ist bei m = 13 realisierbar. Ein m-unabhängiger Ausschluss der A-Familie ist damit unmöglich. Jedes Argument für A₁₀ bis A₁₂ muss also von m abhängen, etwa über j = m − 9 ≤ 3.
+  - Das bestätigt Geminis Hinweis „Röntgenbild vor dem Beweisangriff“ und verhindert einen falschen Ansatz.
+
+**Profile bei m = 17 mit x = 7** (Claude Code, Opus 5.5, `opus-m17-defekt.md`, nur Prosa, Eingänge ungeprüft):
+- Geminis Aussage stimmt, sogar allgemeiner: **Kein Profil mit d = 0** übersteht die Bilanz 3n ≤ m, denn n ≥ 6 > 17/3.
+- Von 119 Profilen bleiben drei: M17a (5,0,1,0,0,7,2), M17b (4,0,1,0,1,7,3) und M17c (4,1,1,0,0,8,4).
+- M17b fällt bei 2 ≠ 0. In Charakteristik 2 bleibt dort genau der Zweig w = 1, B = 3, R = 0. Er entspricht dem offenen C16-Zweig §4.5.
+- **Hinweis des Begleitchats:** `chatgpt-c16-char2-abschluss.md` behauptet den Abschluss genau dieser C16-Zweige bei B = 3 (Prosa, 06.12.). Opus hat die Datei nicht gelesen, weil sie nicht im Auftrag stand. Möglicherweise fällt M17b damit ganz.
+- Opus schätzt für M17a und M17c vier bis sechs Runden, außer ein Kanal-Lemma schließt sie zusammen mit B₁₁ und C₁₁.
+- Bei m = 22 fällt bei 2 ≠ 0 alles. In Charakteristik 2 bleiben drei Profile.
