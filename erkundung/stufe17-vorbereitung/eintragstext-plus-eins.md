@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Eintragstext für Palomar: plus eins für ganze Familien (Fassung 1)
+# Eintragstext für Palomar: plus eins für ganze Familien (Fassung 2)
 
 Begleitchat, 16.12.2026, 23:45. Erste Fassung, Vorlage ist der Pappus-Eintrag (`erkundung/stufe16/eintragstext-pappus.md`). Teil I ist der englische Eintrag, Teil II enthält Hinweise für die Bearbeitung.
 
@@ -42,69 +42,94 @@ Tensor rank is invariant under permuting the three dimensions of the format. The
 
 ## I.2. The registered statements
 
-[OFFEN: Namen nach der Aufräumrunde]
+The five theorems are stated in `lean/MatMulRank/ChallengePlusOne.lean` and proved in `lean/MatMulRank/SolutionPlusOne.lean`.
 
 1. `MatMulRank.yang_plus_one_all`: for every field and all 4 ≤ n ≤ m, (n+2)m + n − 2 ≤ R_K(⟨n,2,m⟩).
 2. `MatMulRank.stapleton_plus_one_all`: for every field, all 4 ≤ n ≤ m and p ≥ 3, (n+p)m + n − 1 ≤ R_K(⟨n,p,m⟩).
-3. `MatMulRank.plus_one_bundle`: for every field, all 4 ≤ n ≤ m and p ≥ 2, (n+p)m + n − 2 + [p ≥ 3] ≤ R_K(⟨n,p,m⟩), where [p ≥ 3] is 1 or 0. This is statements 1 and 2 in one formula.
+3. `MatMulRank.plus_one_bundle`: for every field, all 4 ≤ n ≤ m and p ≥ 2, (n+p)m + n − 2 + [p ≥ 3] ≤ R_K(⟨n,p,m⟩), where [p ≥ 3] is 1 if p ≥ 3 and 0 otherwise. This is statements 1 and 2 in one formula.
 4. `MatMulRank.three_three_plus_one_ge_five`: for every field and every m ≥ 5, 6m + 2 ≤ R_K(⟨3,3,m⟩).
 5. `MatMulRank.rank_four_two_five_eq_32`: if 2 ≠ 0 in K, R_K(⟨4,2,5⟩) = 32.
 
-Natural-number subtraction does not truncate in statements 1 to 3, because n ≥ 4.
+Natural-number subtraction does not truncate in statements 1 to 3, because n ≥ 4. A one-line overview per theorem, with its range, a link to its proof and the lemma that carries it, is in `lean/palomarPlusOne/OVERVIEW.md`.
 
 ## I.3. Methods
 
-Only the five statements above are registered and compared. The lemmas named here are kernel-checked in the build but not registered. [OFFEN: aus den Paketberichten ergänzen, je ein Absatz:]
+Only the five statements above are registered and compared. The lemmas named here are kernel-checked in the build but not registered. All three lower bounds work with a fixed decomposition of the assumed length and derive a contradiction from linear algebra over K or over a rational function field K(z); no finite-field enumeration is used.
 
-- **Statement 1.** [OFFEN: Rechteck-, Quadrat- und n = 4-Pakete; B-034 und ⟨4,2,5⟩ ≥ 32 als Bausteine.]
-- **Statement 2.** [OFFEN: Normalform, Dualinklusion, Restbudget auf einem Segre-Schnitt, Zweikernbarriere; Bündelung mit Statement 1.]
-- **Statement 4.** The proof passes to a generic point over K(z₁, z₂) and studies a chain of subspaces built from the decomposition. Three components complete the argument:
-  - a dimension count for this chain;
-  - two lemmas, one giving a subspace defined over K and one bounding the rank of projected rows;
-  - for m = 5 and 6, an equality analysis of the chain and a common polynomial representation of the projected rows. [OFFEN: an die Lean-Namen anpassen.]
-- **Statement 5.** The upper bound uses a decomposition of length 32 found by AlphaEvolve (Novikov et al., 2025), published under Apache-2.0 and CC-BY-4.0. The coefficients lie in ℤ[1/2]. Its correctness is checked in Lean by kernel computation, and the lower bound comes from statement 1 at n = 4, m = 5. [OFFEN: Koeffizientenbereich und Prüfweg aus dem Paketbericht bestätigen.]
+- **Statement 1.** The proof follows Yang's normal form for ⟨n,2,m⟩ (arXiv:2609.14393): after a generic change of bases, the decomposition defines a pair of subspaces of K^r whose dimensions are governed by Yang's inequalities. To exclude length (n+2)m + n − 3, we add a finer accounting: a "star rank" over the first input row, a common kernel of the remaining rows, and a chain of three subspaces. The proof splits into three cases:
+  - n ≥ 5, including the square case n = m;
+  - n = 4 and m ≥ 6;
+  - the base cases ⟨4,2,4⟩ = 26 (our earlier entry PALOMAR-2026-11-26-000064) and ⟨4,2,5⟩ ≥ 32.
+- **Statement 2.** The same frame, extended to inner dimension p, gives three estimates:
+  - a multiplication budget for products of subspaces;
+  - a bound in the dual space;
+  - an inclusion obtained from all p − 1 inner slices at once.
+  
+  Together they re-derive Stapleton's main inequality without dividing by a coordinate. One more product is gained from two further estimates: a residual budget on a Segre slice and a barrier that rules out two common kernels. Apart from a few small cases, which use the same estimates with a pencil normal form, the final case analysis is arithmetic.
+- **Statement 4.** The proof passes to a generic point over K(z₁, z₂) and studies a chain of subspaces built from the decomposition, with a closure operation that raises the degree by one. A dimension count over this chain excludes most numerical profiles. The remaining profiles are excluded by two lemmas: one produces a subspace defined over K, and the other bounds the rank of the projected rows. For m = 5 and m = 6 two further steps are needed:
+  - an analysis of equality in the closure, which leaves a last layer of dimension at most one;
+  - a common polynomial representation of the projected rows, which bounds a quotient by m + 2.
+- **Statement 5.** The upper bound uses the decomposition of ⟨2,4,5⟩ with 32 products found by AlphaEvolve (Novikov et al., arXiv:2506.13131; data from github.com/google-deepmind/alphaevolve_results, Apache-2.0 / CC-BY-4.0). Its coefficients lie in ℤ[1/2]. In Lean it is transposed to ⟨4,2,5⟩, scaled to integer tables with a common factor 1/8, and checked by kernel computation (`decide +kernel`) as an identity over ℤ. An independent exact program checks the original data and the Lean tables and confirms that both describe the same 32 products. The lower bound 32 is statement 1 at n = 4, m = 5.
 
 ## I.4. Relation to previous work
 
-- **⟨n,2,m⟩.** Yang (arXiv:2609.14393) proves (n+2)m + n − 3 for m ≥ n ≥ 4 over arbitrary fields. Statement 1 adds one. At (n,m) = (4,4) and (4,5), statement 1 is attained, so the additive constant is optimal there.
-- **⟨n,p,m⟩, p ≥ 3.** Stapleton (Zenodo 24732045, 2026) claims (n+p)m + n − 2. Statement 2 adds one, with a machine-checked proof. The bound is asymmetric in (n,p,m) and is strongest after permuting a format to 3 ≤ p ≤ n ≤ m; our novelty claim refers to this orientation. For p > m, Bläser's lk + kr + l − k + r − 3 (1999, Comput. Complexity 8) is stronger on the literal triple. Stronger bounds are also known in parts of the range 3 ≤ p ≤ n ≤ m:
-  - over every field: Bläser's 5/2 n² − 3n for square formats from n = 8 on (Bläser 1999, FOCS), and its substitution lifts to some near-cubic formats, beginning at ⟨10,10,11⟩;
-  - over ℂ: Landsberg (2014) for ⟨n,n,n⟩ with n ≥ 8, for ⟨m,p,m⟩ with 8 ≤ p ≤ m, and for ⟨n,n,m⟩ with n ≥ 8 and m ≤ 2n − 8;
-  - over every field: Peng and Wu (manuscript of 9 December 2026, github.com/zxcipo753/all-field-matmul-lower-bounds), R(⟨3,4,4⟩) ≥ 32 and R(⟨4,4,4⟩) ≥ 37, stronger than statement 2 at ⟨4,3,4⟩ (31) and ⟨4,4,4⟩ (35);
-  - over GF(2): Wu and Peng (Zenodo 24836644, 2026), R(⟨3,4,4⟩) ≥ 32 and R(⟨4,4,4⟩) ≥ 39; Tomar (hexagon:2611.00372) gives 31 and 35.
+A literature check of 17 December 2026 (recorded in the repository in `lit/WACHE.md`) found no prior result that proves statement 1, 2 or 4 on its whole range over every field. The closest results covering the whole range are each one weaker.
+
+- **⟨n,2,m⟩.** Yang (arXiv:2609.14393v3) proves (n+2)m + n − 3 for m ≥ n ≥ 4 over arbitrary fields. Statement 1 adds one. We found no bound that equals or exceeds statement 1 on any part of its range, over any field. At (n,m) = (4,4) and (4,5), statement 1 is attained, so the additive constant is optimal there.
+- **⟨n,p,m⟩, p ≥ 3.** Stapleton (Zenodo 24732045, 2026, Theorem B) proves (n+p)m + n − 2 on the same range. Statement 2 adds one. The bound is asymmetric in (n,p,m) and strongest after permuting a format to 3 ≤ p ≤ n ≤ m. For p > m, Bläser's rectangular bound lk + kr + l − k + r − 3 (Comput. Complexity 8, 1999) is stronger on the literal triple. A lower bound over the algebraic closure holds over every subfield, so the field over which Bläser states it does not matter here. Statement 2 is not new on its whole range. Bounds that equal or exceed it are known:
+  - over every field: Peng and Wu (manuscript of 9 December 2026, github.com/zxcipo753/all-field-matmul-lower-bounds, Theorem 1.1) at ⟨4,3,4⟩ (32 > 31) and ⟨4,4,4⟩ (37 > 35);
+  - over every field: Bläser's 5/2 n² − 3n (FOCS 1999) for square formats from n = 8 on, and, by our own substitution computation, in a band around the diagonal from smallest dimension 8 on;
+  - in characteristic 0: Landsberg (SIAM J. Comput. 2014) for ⟨m,n,n⟩ with 8 ≤ m ≤ n;
+  - over GF(2): Wu and Peng (Zenodo 24836644) with R(⟨3,4,4⟩) ≥ 32 and R(⟨4,4,4⟩) ≥ 39, and equality at ⟨4,4,5⟩ (43).
+- **⟨3,3,m⟩.** Over every field, the previously known general bounds for ⟨3,3,m⟩ are Bläser's 2mn + 2n − m − 2 for ⟨n,m,n⟩ (J. Complexity 19, 2003), which gives 5m + 4 for ⟨3,m,3⟩, and Stapleton's 6m + 1 (Theorem A). We found no bound that equals or exceeds statement 4 for any m ≥ 5, over any field, including GF(2). For m ≤ 4, published bounds give 6m + 2 over every field, and these are not part of our formalization:
+  - m = 1: 9 (the rank of matrix–vector multiplication);
+  - m = 2: R(⟨3,3,2⟩) ≥ 14 (Bläser 1999, rectangular bound);
+  - m = 3: ⟨3,3,3⟩ ≥ 21 (Ivanov 2026, github.com/AIV5/mmrank21);
+  - m = 4: ⟨3,3,4⟩ ≥ 26 (Peng and Wu, Theorem 1.1).
   
-  [OFFEN: Grenzen aus der Deep-Research-Karte, ohne Status, durch die Literaturwache der Stufe bestätigen. Die Zahl 365 von 391 (#1394) nur, wenn die Wache sie trägt.]
-- **⟨3,3,m⟩.** Over every field, the previously known general bounds for ⟨3,3,m⟩ are Bläser's 2mn + 2n − m − 2 for ⟨n,m,n⟩, m ≥ n ≥ 3 (Bläser 2003), which gives 5m + 4 for ⟨3,m,3⟩, and Stapleton's claimed 6m + 1. For small m the following is known over every field:
-  - ⟨3,3,3⟩ ≥ 21 (Ivanov 2026, Lean, github.com/AIV5/mmrank21);
-  - ⟨3,3,4⟩ ≥ 26 (Peng and Wu, manuscript of 9 December 2026, Theorem 1.1);
-  - m = 1, 2: 9 (trivial) and 15 ≥ 14 (Bläser 1999, rectangular bound; Hopcroft–Kerr scheme for ⟨2,3,3⟩).
-  
-  Statement 4 continues this for m ≥ 5. Over GF(2) stronger values are known for small m, for example R(⟨3,3,3⟩) = 23 (Tomar, arXiv:2610.11823) and R(⟨3,3,4⟩) ≥ 28 (Sun, github.com/Lotus-in-Igne/rank334-f2, 3 December 2026, Lean theorem `bilinear_rank_ge_28`; previously 27 by Tomar). No bound reaching 32 for ⟨3,3,5⟩ or 38 for ⟨3,3,6⟩ is known over any field.
-- **⟨4,2,5⟩.** The rank 32 over fields with 2 ≠ 0 combines AlphaEvolve's decomposition with statement 1. In characteristic 2 the rank is 32 or 33; the upper bound 33 is Hopcroft–Kerr (1971). AlphaEvolve's decomposition has coefficients in ℤ[1/2] and, by a public check (wbeni95/complexity-pairs-dataset), has no 2-integral equivalent form. [OFFEN: diese Angabe prüfen.]
+  Together with statement 4 this gives 6m + 2 ≤ R_K(⟨3,3,m⟩) for every m ≥ 1. Over GF(2) stronger values are known for small m: R(⟨3,3,3⟩) = 23 (Tomar, arXiv:2610.11823) and R(⟨3,3,4⟩) ≥ 28 (Sun, github.com/Lotus-in-Igne/rank334-f2, 3 December 2026).
+- **⟨4,2,5⟩.** The rank 32 over fields with 2 ≠ 0 combines AlphaEvolve's decomposition with statement 1. In characteristic 2 the rank is 32 or 33; no decomposition with 32 products is known there, and the upper bound 33 goes back to Hopcroft and Kerr (1971).
 
 ## I.5. Formalization and verification
 
-[OFFEN: nach dem Schlusslauf, Muster Pappus I.5: Lean-Version, Mathlib-Stand, Axiome (`propext`, `Classical.choice`, `Quot.sound`), Comparator mit NanoDa, Probe über ZMod 2, 3, 5, Abhängigkeitsliste.]
+[OFFEN: nach dem Schlusslauf, Muster Pappus I.5. Bekannt sind schon:
+- Lean `v4.36.0`, Mathlib `fc4f59e`;
+- 62 portierte Dateien, zeichengleich mit ihren Quellen;
+- Axiome je Satz `propext`, `Classical.choice`, `Quot.sound`;
+- Comparator mit NanoDa und Gegenprobe;
+- `leanchecker --fresh`;
+- Probe über ZMod 2, 3, 5;
+- Aussagen-Abgleich durch zwei unabhängige Leser;
+- zweites Prüfprogramm für die Zerlegung;
+- Abhängigkeitsliste `lean/prosa/s17_abhaengigkeiten.md`.]
 
 ## I.6. AI provenance and human involvement
 
-[OFFEN: nach Herkunftstabelle wie in Stufe 16. Beteiligt waren:]
-- Claude (Opus 5.5, Fable 5) in Claude Code und in der Claude-App;
-- GPT 6.x über ChatGPT und Codex (Astra);
-- Gemini 4 Neon über Antigravity.
-
-Koordination: Justus Jeserigk, Arzt, kein Mathematiker. Kein Mensch hat die Argumente oder die Lean-Beweise geschrieben oder geprüft.
+The mathematical arguments and all Lean proofs were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable in the Claude app), GPT models from OpenAI (in ChatGPT and in Codex, including GPT 6.3 Astra) and Gemini 4 Neon (in Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol, independently and without the project history. Justus Jeserigk (a physician, not a mathematician) coordinated the work and made the decisions about scope and submission. No human wrote or checked the mathematical arguments or the Lean proofs. [OFFEN: Herkunft je Satz, nach dem Muster der Stufe 16.]
 
 ## I.7. Open questions
 
 - Is (n+p)m + n − 1 attained for some format with p ≥ 3?
-- Is R(⟨3,3,m⟩) = 6m + 2 for some m ≥ 5? Known upper bounds are larger. [OFFEN: Werte nennen.]
-- Does statement 4 extend to 6m + 3 for large m?
-- R(⟨4,2,5⟩) in characteristic 2.
+- What is R(⟨3,3,m⟩) for m ≥ 5? Statement 4 gives 6m + 2; the known upper bounds are larger.
+- Does the method give 6m + 3 for ⟨3,3,m⟩ when m is large?
+- What is R(⟨4,2,5⟩) in characteristic 2, 32 or 33?
 
 ## I.8. References
 
-[OFFEN: Bibliographie vervollständigen; Kandidaten: Yang 2609.14393; Stapleton Zenodo 24732045; Bläser 1999 (FOCS und Comput. Complexity 8), Bläser 2003 (J. Complexity 19); Landsberg 2014; Peng–Wu, All-field lower bounds for three small matrix multiplication tensors (github.com/zxcipo753/all-field-matmul-lower-bounds); Wu–Peng, Lower bounds of 32 and 39 for binary matrix multiplication (Zenodo 24836644); Ivanov, mmrank21; Tomar 2610.11823; Novikov u. a. 2506.13131 (AlphaEvolve); Hopcroft–Kerr 1971; B-034 (PALOMAR-2026-11-26-000064).]
+- J. Yang, New lower bounds on tensor rank of (n,2,m) matrix multiplication, arXiv:2609.14393 (v3, 12 Oct 2026).
+- M. D. Stapleton, Universal arbitrary-field lower bounds for matrix multiplication (Paper 68), Zenodo 24732045, 2026.
+- M. Bläser, Lower bounds for the multiplicative complexity of matrix multiplication, Comput. Complexity 8 (1999); A 5/2 n² lower bound for the rank of n×n matrix multiplication over arbitrary fields, FOCS 1999; On the complexity of the multiplication of matrices of small formats, J. Complexity 19 (2003).
+- J. M. Landsberg, New lower bounds for the rank of matrix multiplication, SIAM J. Comput. 43 (2014).
+- Q. Peng and P. Wu, All-field lower bounds for three small matrix multiplication tensors, manuscript, 9 Dec 2026, github.com/zxcipo753/all-field-matmul-lower-bounds.
+- P. Wu and Q. Peng, Lower bounds of 32 and 39 for binary matrix multiplication, Zenodo 24836644, 2026.
+- A. Ivanov, mmrank21 (Lean proof of R(⟨3,3,3⟩) ≥ 21), github.com/AIV5/mmrank21, 2026.
+- T. S. Tomar, arXiv:2610.11823 (2026), and hexagon:2611.00372.
+- W. Sun, A lower bound of 28 for binary 3×3 by 3×4 matrix multiplication, github.com/Lotus-in-Igne/rank334-f2, 3 Dec 2026.
+- A. Novikov et al., AlphaEvolve: A coding agent for scientific and algorithmic discovery, arXiv:2506.13131 (2025).
+- J. E. Hopcroft and L. R. Kerr, On minimizing the number of multiplications necessary for matrix multiplication, SIAM J. Appl. Math. 20 (1971).
+- J. Jeserigk (AI-assisted), The tensor rank of 4×2×4 matrix multiplication is 26 over every field, PALOMAR-2026-11-26-000064.
+
+[OFFEN: Titel von Stapleton und Bläser aus den Originalen prüfen.]
 
 ---
 
@@ -130,3 +155,10 @@ Koordination: Justus Jeserigk, Arzt, kein Mathematiker. Kein Mensch hat die Argu
     - Sun: Repo vom 3.12., Lean-Satz `bilinear_rank_ge_28`.
   - Für Satz 2 wird die Orientierung 3 ≤ p ≤ n ≤ m genannt.
   - Neu aufgenommen sind die GF(2)-Werte von Wu und Peng.
+- **Fassung 2, 17.12., 10:30:**
+  - I.3 aus den Paketberichten gefüllt (`erkundung/n2n/lean/paket-buendel/bericht.md`, `erkundung/format-npm/lean/paket-stapleton/bericht.md`, `bericht-333.md`, `pruefer/zweitpruefung-s17/bericht.md`);
+  - I.4 nach der Literaturwache S17-05 (`lit/WACHE.md`, Pull Request 1448): Stapletons Theoreme A und B belegt, die GF(2)-Gleichheit bei ⟨4,4,5⟩, Landsberg bei ⟨m,n,n⟩;
+  - die Zahl 365 von 391 gestrichen, weil die Wache sie nicht trägt; ebenso die ungeprüfte Angabe zu wbeni95;
+  - I.6 auf Englisch, I.8 als Liste.
+  
+  Gegenlesung durch Gemini 4 Neon über die Bridge (Freigabe Justus, 10:08).
