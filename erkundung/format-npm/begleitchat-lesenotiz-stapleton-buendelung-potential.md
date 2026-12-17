@@ -480,3 +480,22 @@ Das schlösse L1 und L3 für große m.
 **Einschätzung:**
 - Nach der Literaturwache wären 8m + 4 und 9m + 6 echte Verbesserungen über jedem Körper, zwei über Stapletons Anspruch.
 - Für eine Pappus-Erkundung bei p ≥ 3 sind ⟨4,2,m⟩ und ⟨3,3,m⟩ die nahen Ziele. Dort ist der Spielraum klein und die Struktur ⟨3,2,m⟩ verwandt. Bei den übrigen Formaten liegen Ober- und Untergrenze weit auseinander, eine Verbesserung von oben wäre dort leichter zu haben, aber weniger aussagekräftig.
+
+## Nachtrag 17.12.2026, 18:45: Mehrschnitt bei Δ ≥ 1 gegengelesen (Opus #1507, Neon #1506)
+
+**Opus** (`opus-gegenlesung-mehrschnitt-delta-eins.md`, Lesestand `8cfc4c8`): Alle sieben Punkte tragen, keiner mit Lücke.
+- Blöcke, konstanter Annullator, (MM) mit zwei generischen Schnitten, Blockpreis (M), die drei Blockfälle und die Tabelle mit dem Maximum 11 sind gelesen.
+- Die Zusammensetzung hat Opus auf allen Restprofilen nachgerechnet: L1 fällt ab m = 13, L3 ab m = 14. Weder (KZ-Q) noch (KZ) 5 werden gebraucht.
+
+**Neon über Antigravity** (`antigravity-gegenlesung-mehrschnitt-delta-eins.md`, Lesestand `8cfc4c8`, nur der Kern): Annullator, (MM) und (M) tragen.
+
+**Folge:** Durch zwei Leser verschiedener Anbieter gegengelesen, relativ zu S1 (mit §7.3/§7.4), (BLOCK) nach Mirandola–Zémor, (MS4) und der Restliste aus #1492:
+- R_K(⟨4,3,m⟩) ≥ 7m + 4 für m ≥ 13;
+- R_K(⟨5,3,m⟩) ≥ 8m + 5 für m ≥ 14.
+
+Damit sind alle vier kleinen Lücken L1 bis L4 für große m zu. Kein Status.
+
+**Offen in B+:**
+- kleine m in L1 (5 ≤ m ≤ 12) und L3 (5 ≤ m ≤ 13);
+- der Schwellenrand L5/L6 (Auftrag an Dot: `auftrag-chatgpt-schwellenrand.md`);
+- die Literaturwache für 7m + 4 und 8m + 5.
