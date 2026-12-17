@@ -8700,3 +8700,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag vergeben), Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Stufe 17, Berichtigung S17-07 und Abgleich mit S17-06 (Begleitchat als Koordination und Schreibhand)
+
+- **Berichtigung:** Die erste Fassung von S17-07 sah Opus und Sol als Red-Team vor. Das wich vom Protokoll ab, das drei Leser vorsieht: Neon über Antigravity, Fable und Astra. Die eine Sol-Anfrage im Budget ist mit S17-04 verbraucht. Die S17-06-Sitzung hat das bemerkt (Meldung zu Pull Request 1457). Der Begleitchat hatte die Abweichung nicht angesprochen.
+  - **Entscheidung von Justus (17.12.2026):** wie im Protokoll. Fable läuft über Claude Code statt über die App, ersatzweise über die Bridge.
+  - S17-07 ist entsprechend neu gefasst und wurde noch nicht gestartet. Neu ist eine eigene Frage zur Neuheitsabgrenzung, wie das Protokoll sie verlangt.
+- **Angaben zur Herkunft für S17-06** (Rückfrage der Sitzung, Antwort von Justus):
+  - Dot ist der persönliche Assistent in ChatGPT (OpenAI), kein Mensch. Bezeichnung nach Dots eigenem Vorschlag: „OpenAI ChatGPT (dot assistant; exact model version not verified)“, bei der KI-Nutzung, nicht unter den Autoren.
+  - Die Fable-Fassung ist nicht vermerkt.
+  - Der Begleitchat läuft auf Claude Opus 5.5 (Claude-App).
+- **Eintragstext angeglichen:** I.3 ohne K(z), I.8 mit Stapletons Titel aus `lit/WACHE.md`, I.6 mit Dot.
+- **Verbrauch:** unverändert, 5 von 12 Claude-Code-Sitzungen mit S17-06, 1 Fremdmodell-Anfrage (Sol).
+- **Geändert:** nur Dateien unter `erkundung/`, dazu `LOG.md`.

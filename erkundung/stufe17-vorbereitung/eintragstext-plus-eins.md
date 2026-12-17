@@ -54,7 +54,7 @@ Natural-number subtraction does not truncate in statements 1 to 3, because n ≥
 
 ## I.3. Methods
 
-Only the five statements above are registered and compared. The lemmas named here are kernel-checked in the build but not registered. All three lower bounds work with a fixed decomposition of the assumed length and derive a contradiction from linear algebra over K or over a rational function field K(z); no finite-field enumeration is used.
+Only the five statements above are registered and compared. The lemmas named here are kernel-checked in the build but not registered. All three lower bounds work with a fixed decomposition of the assumed length and derive a contradiction; no finite-field enumeration is used.
 
 - **Statement 1.** The proof follows Yang's normal form for ⟨n,2,m⟩ (arXiv:2609.14393): after a generic change of bases, the decomposition defines a pair of subspaces of K^r whose dimensions are governed by Yang's inequalities. To exclude length (n+2)m + n − 3, we add a finer accounting: a "star rank" over the first input row, a common kernel of the remaining rows, and a chain of three subspaces. The proof splits into three cases:
   - n ≥ 5, including the square case n = m;
@@ -105,7 +105,7 @@ A literature check of 17 December 2026 (recorded in the repository in `lit/WACHE
 
 ## I.6. AI provenance and human involvement
 
-The mathematical arguments and all Lean proofs were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable in the Claude app), GPT models from OpenAI (in ChatGPT and in Codex, including GPT 6.3 Astra) and Gemini 4 Neon (in Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol, independently and without the project history. Justus Jeserigk (a physician, not a mathematician) coordinated the work and made the decisions about scope and submission. No human wrote or checked the mathematical arguments or the Lean proofs. [OFFEN: Herkunft je Satz, nach dem Muster der Stufe 16.]
+The mathematical arguments and all Lean proofs were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable in the Claude app), GPT models from OpenAI (in Codex, including GPT 6.3 Astra), OpenAI ChatGPT (dot assistant; exact model version not verified) and Gemini 4 Neon (in Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol, independently and without the project history. Justus Jeserigk (a physician, not a mathematician) coordinated the work and made the decisions about scope and submission. No human wrote or checked the mathematical arguments or the Lean proofs. [OFFEN: Herkunft je Satz, nach dem Muster der Stufe 16.]
 
 ## I.7. Open questions
 
@@ -117,7 +117,7 @@ The mathematical arguments and all Lean proofs were produced by AI systems: Clau
 ## I.8. References
 
 - J. Yang, New lower bounds on tensor rank of (n,2,m) matrix multiplication, arXiv:2609.14393 (v3, 12 Oct 2026).
-- M. D. Stapleton, Universal arbitrary-field lower bounds for matrix multiplication (Paper 68), Zenodo 24732045, 2026.
+- D. Stapleton, Universal Arbitrary-Field Matrix Multiplication Tensor Rank Lower Bounds: R_K(⟨3,3,m⟩) ≥ 6m + 1 and R_K(⟨n,l,m⟩) ≥ (n+l)m + n − 2 (Paper 68), Zenodo 24732045, 2026.
 - M. Bläser, Lower bounds for the multiplicative complexity of matrix multiplication, Comput. Complexity 8 (1999); A 5/2 n² lower bound for the rank of n×n matrix multiplication over arbitrary fields, FOCS 1999; On the complexity of the multiplication of matrices of small formats, J. Complexity 19 (2003).
 - J. M. Landsberg, New lower bounds for the rank of matrix multiplication, SIAM J. Comput. 43 (2014).
 - Q. Peng and P. Wu, All-field lower bounds for three small matrix multiplication tensors, manuscript, 9 Dec 2026, github.com/zxcipo753/all-field-matmul-lower-bounds.
@@ -128,8 +128,6 @@ The mathematical arguments and all Lean proofs were produced by AI systems: Clau
 - A. Novikov et al., AlphaEvolve: A coding agent for scientific and algorithmic discovery, arXiv:2506.13131 (2025).
 - J. E. Hopcroft and L. R. Kerr, On minimizing the number of multiplications necessary for matrix multiplication, SIAM J. Appl. Math. 20 (1971).
 - J. Jeserigk (AI-assisted), The tensor rank of 4×2×4 matrix multiplication is 26 over every field, PALOMAR-2026-11-26-000064.
-
-[OFFEN: Titel von Stapleton und Bläser aus den Originalen prüfen.]
 
 ---
 
@@ -171,3 +169,7 @@ The mathematical arguments and all Lean proofs were produced by AI systems: Clau
   - **Abschwächungen:** drei Behauptungen über das, was es nicht gibt, sind jetzt vorsichtiger formuliert.
   
   Der frühere Vollauftrag an Neon (Batch, Denkbudget 32.000 Tokens) kam ohne Text zurück (etwa 0,25 US-$). Ein erster direkter Aufruf brach mit HTTP 524 ab; die Kosten dafür sind unbekannt.
+- **Abgleich mit S17-06, 17.12., 12:45** (Meldung der Sitzung zu Pull Request 1457):
+  - **I.3:** „over K or over a rational function field K(z)“ gestrichen. Die Basisfälle ⟨4,2,4⟩ und ⟨4,2,5⟩ arbeiten in Lean über dem algebraischen Abschluss (Krulls Höhensatz, Nullstellensatz).
+  - **I.8:** Stapletons Titel aus `lit/WACHE.md` übernommen. Den Vornamen „D.“ habe ich aus dem Namen der Projektseite auf interplane.io erschlossen; er ist nicht nachgesehen. Die Bläser-Titel bestätigt die Wache über Semantic Scholar.
+  - **I.6:** Dot steht jetzt als „OpenAI ChatGPT (dot assistant; exact model version not verified)“ da, im Wortlaut, den Dot selbst vorgeschlagen und Justus weitergegeben hat.
