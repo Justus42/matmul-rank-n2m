@@ -210,3 +210,68 @@ Gegenüber dem Auftrag fehlt kein Lauf. Alle Läufe des Schritts 3 liegen auf `d
 - Keine Subagenten, keine Fremdmodell-Anfragen.
 - Selbst angestoßen: ein Lauf von Hand, Second run B-016. Die übrigen Läufe startete der Push des Merges.
 - Rechenblöcke: lokal keiner. Die Läufe in Actions dauerten je Job höchstens 2 h 9 min (Second run), siehe Abschnitt 7, Punkt 3.
+
+## 9. Nachtrag: Läufe nach den Red-Team-Korrekturen (S17-08)
+
+**Geprüfter Commit:** `ad72b6f15571c11a7cb37331b640c3df4300b4e8`, Kopf von `stufe17` nach dem Merge von #1489. Gegenüber `db7b16e` haben sich dort nur drei Dateien geändert: `lean/palomarPlusOne/formalization.yaml`, `lean/palomarPlusOne/OVERVIEW.md` und dieser Bericht. Keine `.lean`-Datei, kein Workflow und keine Comparator-Konfiguration hat sich geändert (`git diff --stat db7b16e ad72b6f`).
+
+Alle drei Läufe hat der Push des Merges gestartet. Alle Jobs haben diesen Commit geprüft; die Logs geben ihn aus (`commit:` bzw. `CHECKED COMMIT:`). Die Ergebnisse stammen aus den Job-Logs, abgerufen über die REST-Schnittstelle von GitHub.
+
+| Workflow | Lauf | Job | Ergebnis |
+|---|---|---|---|
+| Lean build (`lean-project.yml`) | 50086232801 | 154419941742 „Build lean/ and report axioms“ | Erfolg, 15:17–15:29 UTC |
+| Comparator (`comparator.yml`) | 50086232836 | 154419943460 „stage 17 pair“; 154419943763 „earlier pairs“; 154419942947 „stage 16 pair“ | Erfolg, alle drei Jobs, 15:17–15:46 UTC |
+| Second run (`zweitlauf.yml`) | 50086232889 | 154469823168 „Fresh build, lean4checker, axioms“ | Erfolg, 16:23–18:16 UTC |
+
+Second run B-016 (`zweitlauf-b016.yml`) lief auf `ad72b6f` nicht erneut. Das genügt, weil die YAML diesen Lauf nur für `de32433` und `db7b16e` angibt und sich seither keine `.lean`-Datei, kein Workflow und keine Comparator-Konfiguration geändert hat.
+
+### Lean build (Lauf 50086232801)
+
+- **Aussagen-Datei:** `S17-STATEMENT|MatMulRank/ChallengePlusOne.lean|lines=128|bytes=6078|sorry tokens=6`, wie in Abschnitt 5.
+- **Palomar-Regeln:** `PALOMAR-RULES|OK|589 .lean files|longest 3764 lines (erkundung/steigung-150-31/lean/paket-16/SlopeSixteen.lean)`.
+- **Portierte Dateien:** 62 Zeilen `PORT-COMPARE-S17|…|IDENTICAL`, keine mit `DIFFERS`.
+- **Bau:** `Build completed successfully (6355 jobs).`
+- **`sorry`:** `SORRY-STRICT|OK|0 occurrence(s) outside the statement files`.
+- **Axiom-Bericht:** `S17-AXIOMS|…|STANDARD|Classical.choice, Quot.sound, propext` für alle fünf Sätze, `S17-TOTAL: STANDARD=5`. Über alle Hauptsätze: `TOTAL: STANDARD=205`.
+- **Import-Sperre:** `IMPORT-GUARD-RESULT|OK`.
+- **Probe:** Programm `.github/scripts/s17_probe.lean.txt`, SHA-256 `0caeef046d98c5b4c19569c58629a5a6223d07bce595bd1145c126adb093806c`. Ergebnis `PROBE17-EXIT|0`, `PROBE17-AXIOMS|…|STANDARD` für alle fünf, `PROBE17-RESULT|OK`.
+
+### Comparator (Lauf 50086232836, Paar `plusone`)
+
+- **Konfiguration:** `lean/comparatorPlusOne.json`, SHA-256 `ed55d91d2eb7d0bee939e2cfbe115c794b30b9a323518eb523c2d84d8d9e6c94`, wie in Abschnitt 5.
+- **Lauf A** (`lake comparator`): „nanoda kernel accepts the solution“, „Lean default kernel accepts the solution“, „Your solution is okay!“, Exit 0. Jeder der fünf Namen wird exportiert (`COMPARATOR-TARGET|plusone|…|EXPORTED`).
+- **Lauf B** (eigene Exporte und Richter): Exit 0, beide Kerne akzeptieren.
+  - Export der Aussagen-Datei: 7 718 008 Byte, SHA-256 `9c0ad11d…`.
+  - Export der Lösung: 356 516 240 Byte, SHA-256 `208c25d5…`.
+  - Beide Exporte sind byte-gleich mit denen auf `db7b16e` (gleiche Größe, gleicher Hash).
+- **con-ron:** „accepted 34134 declarations (--verified)“, Exit 0.
+- **Gegenprobe** ohne `Classical.choice`: „Illegal axiom detected: 'Classical.choice'“, Exit 1, wie vorgesehen.
+- **Ergebnis:** `COMPARATOR-SUMMARY|plusone|MatMulRank.ChallengePlusOne|MatMulRank.SolutionPlusOne|OK`.
+- Die früheren Paare sind ebenfalls `OK`: `444`, `327`, `fam`, `fam3`, `328`, `slope`, `bundle`, `bundle6313` und `pappus`.
+
+**Laufzeit von NanoDa:**
+
+| Messung | Zeit | Gemessen mit |
+|---|---|---|
+| Lauf A gesamt (Export, NanoDa und Lean-Kern) | 6 min 14 s | `time`: `real 6m14.447s` |
+| NanoDa allein, Lauf B | 33 s | Zeitstempel der Log-Zeilen, 15:25:21 bis 15:25:54 UTC |
+| Lean-Kern, Lauf B | 1 min 35 s | Zeitstempel der Log-Zeilen |
+| Lauf B gesamt | 2 min 21 s | `time` |
+| con-ron | 1 min 20 s | `time` |
+
+### Second run (Lauf 50086232889)
+
+Gestartet hat ihn der Push um 15:17 UTC. Der Job lief erst um 16:23 UTC an: Die Concurrency-Gruppe `zweitlauf-refs/heads/stufe17` hielt ihn zurück, bis der Lauf 50073351744 für den vorherigen Kopf `dbdcff93` um 16:23:55 UTC fertig war. Den habe ich nicht gestartet und nicht abgebrochen.
+
+- **Ausgangslage:** frischer Checkout, Zeile `CHECKED COMMIT: ad72b6f15571c11a7cb37331b640c3df4300b4e8`. Vor dem Bau war kein `.lake/build` vorhanden (`project .lake/build absent before build: OK`).
+- **Bau:** frischer Bau der Bibliothek, 16:25 bis 16:35 UTC, `Build completed successfully (6355 jobs).`
+- **`leanchecker` über alle Projektmodule:** `L4C-SUMMARY|checked=260|ok=260|failed=0`, 16:35 bis 16:59 UTC.
+- **`leanchecker --fresh`:** `L4C-FRESH|MatMulRank.SolutionPlusOne|exit=0`. Der Schritt für die Stufe 17 dauerte 6 min 48 s (18:09:16 bis 18:16:04 UTC). Die neun früheren Prüfungen mit `--fresh` endeten ebenfalls mit Exit 0; die längste dauerte 13 min 7 s (Stufe 16).
+- **Axiome:** `S17-SECOND-RUN-AXIOMS|…|STANDARD` für die fünf Sätze und die sechs Zwischenaussagen aus Abschnitt 5.
+- **Abhängigkeitsprogramm der Stufe 17:** `DEPS-MODULES` und `DEPS-TOTAL` gleich wie in der Tabelle in Abschnitt 5 (geladen 93; erreicht 64, 30, 76, 33, 41; benutzt 1263, 448, 1530, 498, 703). `DEPS-ALL-END` ist vorhanden.
+
+### Verbrauch für diesen Nachtrag
+
+- Eine Claude-Code-Sitzung (S17-08), keine Subagenten, keine Fremdmodell-Anfragen.
+- Keinen Lauf selbst angestoßen; alle drei startete der Push des Merges.
+- Der Job des Second run dauerte 1 h 52 min, der längste Einzelschritt („leanchecker over every project module“) 24 min.
