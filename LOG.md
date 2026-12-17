@@ -8839,3 +8839,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiundsechzigster Teil: Lückenkarte „plus zwei überall“ (Opus); MMC nur mit Freigabe
+
+- **Eingegangen:** Pull Request 1474, `erkundung/format-npm/opus-plus-zwei-ueberall.md` (Opus). Lückenkarte L1 bis L6, nach Skript bis zur Dimension 60 ohne Abweichung. Neuheitskarte gegen Bläser, Peng–Wu und Landsberg. Schritt 2 am Schwellenrand gescheitert, Restprofil (0, 0, d, 0) mit s = 0.
+- **Entscheidung von Justus (17.12.):** MMC soll nur holen, was wir freigeben. Nachtrag zum Auftrag `auftrag-opus-meldung-lib-mmc.md`: eigener Freigabeordner mit enger Pfadvorlage; nur Geprüftes, das bei Palomar eingereicht oder registriert ist.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung; keine Fremdmodelle.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
