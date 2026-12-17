@@ -1,8 +1,10 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Eintragstext für Palomar: plus eins für ganze Familien (Fassung 3)
+# Eintragstext für Palomar: plus eins für ganze Familien (Fassung 4)
 
 Begleitchat, 16.12.2026, 23:45. Erste Fassung, Vorlage ist der Pappus-Eintrag (`erkundung/stufe16/eintragstext-pappus.md`). Teil I ist der englische Eintrag, Teil II enthält Hinweise für die Bearbeitung.
+
+**Fassung 4 (17.12.2026, 21:05, Begleitchat):** Titel und Abstract sprachlich überarbeitet nach den Lesungen von Gemini 4 Neon und Claude Fable 5.2 (`erkundung/stufe17/abstract/`), auf Freigabe von Justus. Einzige inhaltliche Änderung: Der Abstract nennt jetzt, dass die Teilbereiche von Aussage 2 mit gleichen oder stärkeren bekannten Schranken alle p > n einschließen (wie schon in I.2 und I.4). Gleichzeitig in `lean/palomarPlusOne/formalization.yaml` auf `stufe17`.
 
 Bevor der Text fertig ist, sind noch nötig:
 - die endgültigen Satznamen aus der Aufräumrunde;
@@ -18,19 +20,19 @@ Stellen in eckigen Klammern [OFFEN: …] sind noch zu füllen oder zu prüfen. D
 
 ## Title
 
-Lower bounds one above the general bounds of Yang and Stapleton for the tensor rank of rectangular matrix multiplication over every field, and R(⟨4,2,5⟩) = 32 when 2 ≠ 0
+Lower bounds for the tensor rank of rectangular matrix multiplication over every field, exceeding the general bounds of Yang and Stapleton by one, and R(⟨4,2,5⟩) = 32 when 2 ≠ 0
 
 ## Abstract
 
-For a field K, write R_K(⟨n,p,m⟩) for the tensor rank of the multiplication of an n × p matrix by a p × m matrix over K, that is, the least number of products in a bilinear algorithm. We prove five statements in Lean 4 with Mathlib: three lower bounds over every field (statements 1, 2 and 4), one statement that combines statements 1 and 2 in a single formula (statement 3), and one exact value over every field in which 2 ≠ 0 (statement 5).
+For a field K, let R_K(⟨n,p,m⟩) denote the tensor rank of multiplying an n × p matrix by a p × m matrix over K, that is, the least number of products in a bilinear algorithm. We prove five statements in Lean 4 with Mathlib: three lower bounds over every field (statements 1, 2 and 4), one statement that combines statements 1 and 2 in a single formula (statement 3), and one exact value over every field in which 2 ≠ 0 (statement 5).
 
-Statement 1: R_K(⟨n,2,m⟩) ≥ (n+2)m + n − 2 for all 4 ≤ n ≤ m. This is one more than the general bound of Yang (2026). Statement 2: R_K(⟨n,p,m⟩) ≥ (n+p)m + n − 1 for all 4 ≤ n ≤ m and p ≥ 3. This is one more than the bound (n+p)m + n − 2 stated by Stapleton (2026, Theorem B), and on this range it re-proves Stapleton's bound with a machine-checked proof. Statement 4: R_K(⟨3,3,m⟩) ≥ 6m + 2 for every m ≥ 5, one more than the bound 6m + 1 stated by Stapleton (Theorem A). Combined with known bounds for 1 ≤ m ≤ 4 (Section I.4), some of them not yet refereed and none part of our formalization, this gives 6m + 2 ≤ R_K(⟨3,3,m⟩) for every m ≥ 1.
+Statement 1: R_K(⟨n,2,m⟩) ≥ (n+2)m + n − 2 whenever 4 ≤ n ≤ m. This exceeds the general bound of Yang (2026) by one. Statement 2: R_K(⟨n,p,m⟩) ≥ (n+p)m + n − 1 whenever 4 ≤ n ≤ m and p ≥ 3. This exceeds by one the bound (n+p)m + n − 2 stated by Stapleton (2026, Theorem B); on this range, it also re-proves Stapleton's bound with a machine-checked proof. Statement 4: R_K(⟨3,3,m⟩) ≥ 6m + 2 for every m ≥ 5, which exceeds by one the bound 6m + 1 stated by Stapleton (Theorem A). Combined with known bounds for 1 ≤ m ≤ 4 (Section I.4), some of which have not yet been refereed and none of which is part of our formalization, this gives R_K(⟨3,3,m⟩) ≥ 6m + 2 for every m ≥ 1.
 
-Statement 5: R_K(⟨4,2,5⟩) = 32 over every field in which 2 ≠ 0. Its lower bound is statement 1 at (n,m) = (4,5); its upper bound comes from a decomposition found by AlphaEvolve. With R_K(⟨4,2,4⟩) = 26 over every field (registered earlier, PALOMAR-2026-11-26-000064), statement 1 is attained at (4,4), and at (4,5) whenever 2 ≠ 0, so its additive constant cannot be raised uniformly on 4 ≤ n ≤ m.
+Statement 5: R_K(⟨4,2,5⟩) = 32 over every field in which 2 ≠ 0. The lower bound is statement 1 at (n,m) = (4,5); the upper bound comes from a decomposition found by AlphaEvolve. Since R_K(⟨4,2,4⟩) = 26 over every field (registered earlier as PALOMAR-2026-11-26-000064), the bound in statement 1 is attained at (4,4), and at (4,5) whenever 2 ≠ 0; hence its additive constant cannot be raised uniformly on the range 4 ≤ n ≤ m.
 
-To our knowledge, after a literature check of 17 December 2026 with the limits stated in Section I.4, statements 1, 2 and 4 are new as general bounds over every field on their whole ranges. Statement 2 is not new at every individual format: in parts of its range, equal or stronger bounds are known (Section I.4).
+To our knowledge, statements 1, 2 and 4 are new as general bounds over every field throughout their ranges; this rests on a literature check of 17 December 2026, with the limitations stated in Section I.4. Statement 2 is not new for every individual format: on parts of its range, including all p > n, equal or stronger bounds are known (Section I.4).
 
-The research and the formalization of this entry were carried out by AI systems, coordinated by Justus Jeserigk. According to the project's records, no human wrote or reviewed the mathematical arguments of this entry or its Lean proofs.
+The research and the formalization for this entry were carried out by AI systems; the work was coordinated by Justus Jeserigk. According to the project's records, no human wrote or reviewed the mathematical arguments of this entry or its Lean proofs.
 
 ## I.1. Setting
 
