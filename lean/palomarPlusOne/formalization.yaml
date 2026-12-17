@@ -1,58 +1,64 @@
-# formalization.yaml for a Palomar entry with five compared theorems about lower bounds and one
-# exact value for the tensor rank of rectangular matrix multiplication (Challenge
+# formalization.yaml for a Palomar entry with five compared theorems, four lower bounds and one
+# exact value, for the tensor rank of rectangular matrix multiplication (Challenge
 # lean/MatMulRank/ChallengePlusOne.lean, Solution lean/MatMulRank/SolutionPlusOne.lean,
 # Comparator configuration lean/comparatorPlusOne.json).
 #
 # Written in stage 17 of the project: first version by task S17-01, entry text transferred by
-# task S17-06. The text of record is section I of
-# erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md, version 2 (17 December 2026), as
-# aligned with this file on 17 December 2026 (I.3, I.6, I.8; pull request 1459 to main).
-# project.description contains its abstract and sections I.1 to I.4, I.6 and I.7, in plain
-# ASCII except for the name Bläser. Two sentences that repeat other sentences of the text are
-# left out (one in the abstract, one in I.4). The provenance by statement asked for in I.6 is in
-# sources[0].contributors and automation, section I.5 is in review.notes, and the references of
-# section I.8 are listed under sources. Deviations and their reasons are in the report of task
-# S17-06, lean/prosa/s17_06_schlusslauf.md.
+# task S17-06, corrected after the red-team readings by task S17-08. The text of record is
+# section I of erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md, version 3
+# (17 December 2026). project.description contains its abstract and sections I.1, I.2, I.4, I.6
+# and I.7 and a summary of I.3, in plain ASCII except for the name Bläser, shortened so that it
+# stays under 10,000 characters: the sentence on m >= 1 is joined to I.4, the lists of I.4 are
+# written as running text, and the methods of I.3 are summarized (full text in the entry text).
+# The provenance by statement asked for in I.6 is in sources[0].contributors and automation,
+# section I.5 is in review.notes, and the references of section I.8 are listed under sources.
+# Deviations of the first transfer and their reasons are in the report of task S17-06,
+# lean/prosa/s17_06_schlusslauf.md; the answers to the red-team findings are in
+# erkundung/stufe17/redteam/antworten.md (on main).
 # Modelled on lean/palomarPappus/formalization.yaml, which stays unchanged. Not submitted; no
 # agent submits. Whether and when this entry is submitted is decided by the repository owner.
 #
 # Use (as for the earlier entries): a submission of this repository with selected project
 # `lean`, Comparator path `lean/comparatorPlusOne.json` and metadata path
 # `lean/palomarPlusOne/formalization.yaml`, at a full 40-character commit id.
-#
-# TO FILL: the red-team readings (review.reviewers and the paragraph RED TEAM in review.notes).
 version: v0.4
 
 project:
-  name: "Lower bounds one above the known general bounds for the tensor rank of rectangular matrix multiplication, over every field"
+  name: "Lower bounds one above the general bounds of Yang and Stapleton for the tensor rank of rectangular matrix multiplication over every field, and R(<4,2,5>) = 32 when 2 != 0"
   description: >-
     For a field K, write R_K(<n,p,m>) for the tensor rank of the multiplication of an n x p
     matrix by a p x m matrix over K, that is, the least number of products in a bilinear
-    algorithm. We prove five statements in Lean 4 with Mathlib. Four of them hold over every
-    field, without any condition on the characteristic. First, R_K(<n,2,m>) >= (n+2)m + n - 2
-    for all 4 <= n <= m. This is one more than the general bound of Yang (2026). Second,
-    R_K(<n,p,m>) >= (n+p)m + n - 1 for all 4 <= n <= m and p >= 3. This is one more than the
-    bound claimed by Stapleton (2026), and in particular it re-establishes that claim with a
-    machine-checked proof. Third, R_K(<3,3,m>) >= 6m + 2 for every m >= 5, one more than
-    Stapleton's claimed 6m + 1. The constant in the first statement cannot be improved in
-    general. R_K(<4,2,4>) = 26 over every field (registered earlier, PALOMAR-2026-11-26-000064),
-    and our fifth statement gives R_K(<4,2,5>) = 32 over every field in which 2 != 0. Both
-    values meet the bound (n+2)m + n - 2 exactly. In parts of these ranges, stronger bounds are
-    known (see RELATION TO PREVIOUS WORK). The statements are new as general bounds over every
-    field, not as values for every individual format. The research and the formalization were
-    carried out by AI systems, coordinated by Justus Jeserigk. No human wrote or reviewed the
-    mathematical arguments or the Lean proofs. SETTING. For a field K, R_K(<n,p,m>) is the least
-    number r of products in a bilinear algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t. Here
-    A is an n x p matrix, B is a p x m matrix, alpha_t and beta_t are K-linear forms, and the
-    C_t are fixed n x m matrices. Each product multiplies one linear form in A by one linear
-    form in B. Linear operations are not counted. Border rank, symmetric rank and non-bilinear
+    algorithm. We prove five statements in Lean 4 with Mathlib: three lower bounds over every
+    field (statements (1), (2) and (4)), one statement that combines statements (1) and (2) in a
+    single formula (statement (3)), and one exact value over every field in which 2 != 0
+    (statement (5)). Statement (1): R_K(<n,2,m>) >= (n+2)m + n - 2 for all 4 <= n <= m. This is
+    one more than the general bound of Yang (2026). Statement (2): R_K(<n,p,m>) >= (n+p)m + n -
+    1 for all 4 <= n <= m and p >= 3. This is one more than the bound (n+p)m + n - 2 stated by
+    Stapleton (2026, Theorem B), and on this range it re-proves Stapleton's bound with a
+    machine-checked proof. Statement (4): R_K(<3,3,m>) >= 6m + 2 for every m >= 5, one more than
+    the bound 6m + 1 stated by Stapleton (Theorem A). Statement (5): R_K(<4,2,5>) = 32 over
+    every field in which 2 != 0. Its lower bound is statement (1) at (n,m) = (4,5); its upper
+    bound comes from a decomposition found by AlphaEvolve. With R_K(<4,2,4>) = 26 over every
+    field (registered earlier, PALOMAR-2026-11-26-000064), statement (1) is attained at (4,4),
+    and at (4,5) whenever 2 != 0, so its additive constant cannot be raised uniformly on 4 <= n
+    <= m. To our knowledge, after a literature check of 17 December 2026 with the limits stated
+    under RELATION TO PREVIOUS WORK, statements (1), (2) and (4) are new as general bounds over
+    every field on their whole ranges. Statement (2) is not new at every individual format: in
+    parts of its range, equal or stronger bounds are known. The research and the formalization
+    of this entry were carried out by AI systems, coordinated by Justus Jeserigk. According to
+    the project's records, no human wrote or reviewed the mathematical arguments of this entry
+    or its Lean proofs. SETTING. For a field K, R_K(<n,p,m>) is the least number r of products
+    in a bilinear algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t. Here A is an n x p matrix,
+    B is a p x m matrix, alpha_t and beta_t are K-linear forms, and the C_t are fixed n x m
+    matrices. Linear operations are not counted. Border rank, symmetric rank and non-bilinear
     algorithms are not used. In Lean the rank is MatMulRank.tensorRank K n p m, the infimum of
     the lengths of bilinear algorithms over [Field K]. The definition block is identical to the
-    one of the earlier entries of this repository. Beyond [Field K], the only restriction on K
-    is the explicit hypothesis (2 : K) != 0 in statement (5). Tensor rank is invariant under
-    permuting the three dimensions of the format. The registered statements use the orientation
-    given. Comparisons with other orientations use this standard invariance, which is not
-    registered here. THE FIVE REGISTERED STATEMENTS, stated in
+    one of the earlier entries of this repository (checked in every CI build). Beyond [Field K],
+    the only restriction on K is the explicit hypothesis (2 : K) != 0 in statement (5). Tensor
+    rank is invariant under permuting the three dimensions of the format, and R_K >= R_L for
+    every field extension L of K. The registered statements use the orientation given;
+    comparisons with other orientations or with larger fields use these standard facts, which
+    are not registered here. THE FIVE REGISTERED STATEMENTS, stated in
     lean/MatMulRank/ChallengePlusOne.lean and proved in lean/MatMulRank/SolutionPlusOne.lean.
     (1) MatMulRank.yang_plus_one_all: for every field and all 4 <= n <= m, (n+2)m + n - 2 <=
     R_K(<n,2,m>). (2) MatMulRank.stapleton_plus_one_all: for every field, all 4 <= n <= m and p
@@ -60,84 +66,77 @@ project:
     <= n <= m and p >= 2, (n+p)m + n - 2 + [p >= 3] <= R_K(<n,p,m>), where [p >= 3] is 1 if p >=
     3 and 0 otherwise. This is statements (1) and (2) in one formula. (4)
     MatMulRank.three_three_plus_one_ge_five: for every field and every m >= 5, 6m + 2 <=
-    R_K(<3,3,m>). (5) MatMulRank.rank_four_two_five_eq_32: if 2 != 0 in K, R_K(<4,2,5>) = 32.
-    Natural-number subtraction does not truncate in statements (1) to (3), because n >= 4. A
-    one-line overview per theorem, with its range, a link to its proof and the lemma that
-    carries it, is in lean/palomarPlusOne/OVERVIEW.md. METHODS. Only the five statements above
-    are registered and compared. The lemmas named here are kernel-checked in the build but not
-    registered. All three lower bounds work with a fixed decomposition of the assumed length and
-    derive a contradiction; no finite-field enumeration is used. Statement (1). The proof
-    follows Yang's normal form for <n,2,m> (arXiv:2609.14393): after a generic change of bases,
-    the decomposition defines a pair of subspaces of K^r whose dimensions are governed by Yang's
-    inequalities. To exclude length (n+2)m + n - 3, we add a finer accounting: a "star rank"
-    over the first input row, a common kernel of the remaining rows, and a chain of three
-    subspaces. The proof splits into three cases: n >= 5, including the square case n = m; n = 4
-    and m >= 6; the base cases <4,2,4> = 26 (our earlier entry PALOMAR-2026-11-26-000064) and
-    <4,2,5> >= 32. Statement (2). The same frame, extended to inner dimension p, gives three
-    estimates: a multiplication budget for products of subspaces; a bound in the dual space; an
-    inclusion obtained from all p - 1 inner slices at once. Together they re-derive Stapleton's
-    main inequality without dividing by a coordinate. One more product is gained from two
-    further estimates: a residual budget on a Segre slice and a barrier that rules out two
-    common kernels. Apart from a few small cases, which use the same estimates with a pencil
-    normal form, the final case analysis is arithmetic. Statement (4). The proof passes to a
-    generic point over K(z1, z2) and studies a chain of subspaces built from the decomposition,
-    with a closure operation that raises the degree by one. A dimension count over this chain
-    excludes most numerical profiles. The remaining profiles are excluded by two lemmas: one
-    produces a subspace defined over K, and the other bounds the rank of the projected rows. For
-    m = 5 and m = 6 two further steps are needed: an analysis of equality in the closure, which
-    leaves a last layer of dimension at most one; a common polynomial representation of the
-    projected rows, which bounds a quotient by m + 2. Statement (5). The upper bound uses the
-    decomposition of <2,4,5> with 32 products found by AlphaEvolve (Novikov et al.,
-    arXiv:2506.13131; data from github.com/google-deepmind/alphaevolve_results, Apache-2.0 /
-    CC-BY-4.0). Its coefficients lie in Z[1/2]. In Lean it is transposed to <4,2,5>, scaled to
-    integer tables with a common factor 1/8, and checked by kernel computation (decide +kernel)
-    as an identity over Z. An independent exact program checks the original data and the Lean
-    tables and confirms that both describe the same 32 products. The lower bound 32 is statement
-    (1) at n = 4, m = 5. RELATION TO PREVIOUS WORK. A literature check of 17 December 2026
-    (recorded in the repository in lit/WACHE.md) found no prior result that proves statement
-    (1), (2) or (4) on its whole range over every field. The closest prior results we found that
-    cover the whole range are each one weaker. <n,2,m>: Yang (arXiv:2609.14393v3) proves (n+2)m
-    + n - 3 for m >= n >= 4 over arbitrary fields. Statement (1) adds one. Apart from our own
-    earlier exact value R(<4,2,4>) = 26, we found no bound that equals or exceeds statement (1)
-    on any part of its range, over any field. <n,p,m>, p >= 3: Stapleton (Zenodo 24732045, 2026,
-    Theorem B) proves (n+p)m + n - 2 on the same range. Statement (2) adds one. The bound is
-    asymmetric in (n,p,m) and strongest after permuting a format to 3 <= p <= n <= m with n >=
-    4. For p > m, Bläser's rectangular bound lk + kr + l - k + r - 3 (Comput. Complexity 8,
-    1999) is stronger on the literal triple. Sources differ on whether Bläser states this bound
-    over every field or over algebraically closed fields. Since R_K >= R_L for the algebraic
-    closure L of K, a lower bound proved over every algebraically closed field holds over every
-    field. Statement (2) is not new on its whole range. Bounds that equal or exceed it are
-    known: over every field, Peng and Wu (manuscript of 9 December 2026,
-    github.com/zxcipo753/all-field-matmul-lower-bounds, Theorem 1.1) at <4,3,4> (32 > 31) and
-    <4,4,4> (37 > 35); over every field, Bläser's 5/2 n^2 - 3n (FOCS 1999) for square formats
-    from n = 8 on; in characteristic 0, Landsberg (SIAM J. Comput. 2014) for <m,n,n> with 8 <= m
-    <= n; over GF(2), Wu and Peng (Zenodo 24836644) with R(<3,4,4>) >= 32 and R(<4,4,4>) >= 39,
-    and a lower bound of 43 at <4,4,5>, equal to statement (2). <3,3,m>: Over every field, the
-    previously known general bounds for <3,3,m> are Bläser's 2mn + 2n - m - 2 for <n,m,n> (J.
-    Complexity 19, 2003), which gives 5m + 4 for <3,m,3>, and Stapleton's 6m + 1 (Theorem A). We
-    found no bound that equals or exceeds statement (4) for any m >= 5, over any field,
-    including GF(2). For m <= 4, known bounds (including manuscripts and repositories that have
-    not been refereed) give at least 6m + 2 over every field; they are not part of our
-    formalization: m = 1: 9 (the rank of matrix-vector multiplication); m = 2: R(<3,3,2>) >= 14
-    (Bläser 1999, rectangular bound); m = 3: <3,3,3> >= 21 (Ivanov 2026,
-    github.com/AIV5/mmrank21); m = 4: <3,3,4> >= 26 (Peng and Wu, Theorem 1.1). Together with
-    statement (4) this gives 6m + 2 <= R_K(<3,3,m>) for every m >= 1; for m <= 4 this rests on
-    the external results above. Over GF(2) stronger values are known for small m: R(<3,3,3>) =
-    23 (Tomar, arXiv:2610.11823) and R(<3,3,4>) >= 28 (Sun, github.com/Lotus-in-Igne/rank334-f2,
-    3 December 2026). <4,2,5>: The rank 32 over fields with 2 != 0 combines AlphaEvolve's
-    decomposition with statement (1). In characteristic 2 the rank is 32 or 33; we know of no
-    decomposition with 32 products there, and the upper bound 33 goes back to Hopcroft and Kerr
-    (1971). AI PROVENANCE AND HUMAN INVOLVEMENT. The mathematical arguments and all Lean proofs
-    were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable in the Claude app), GPT
-    models from OpenAI (in Codex, including GPT 6.3 Astra), OpenAI ChatGPT (dot assistant; exact
-    model version not verified) and Gemini 4 Neon (in Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol,
-    independently and without the project history. Justus Jeserigk (a physician, not a
-    mathematician) coordinated the work and made the decisions about scope and submission. No
-    human wrote or checked the mathematical arguments or the Lean proofs. Contributions by
-    statement are listed under sources and automation. OPEN QUESTIONS. Is (n+p)m + n - 1
-    attained for some format with p >= 3? What is R(<3,3,m>) for m >= 5? Statement (4) gives 6m
-    + 2; the known upper bounds are larger. Does the method give 6m + 3 for <3,3,m> when m is
-    large? What is R(<4,2,5>) in characteristic 2, 32 or 33?
+    R_K(<3,3,m>). (5) MatMulRank.rank_four_two_five_eq_32: if 2 != 0 in K, R_K(<4,2,5>) = 32;
+    the lower bound 32 holds over every field by statement (1), and nothing is asserted about
+    characteristic 2. Natural-number subtraction does not truncate in statements (1) to (3),
+    because n >= 4. In statements (2) and (3), p is not bounded above; for p > n the value in
+    the orientation as written is weaker than known bounds. A one-line overview per theorem is
+    in lean/palomarPlusOne/OVERVIEW.md. METHODS (summary; Lean checks the proofs, not this
+    summary). Only the five statements above are registered and compared; the lemmas named in
+    OVERVIEW.md are kernel-checked in the build but not registered. All three lower bounds start
+    from a decomposition of the assumed length and derive a contradiction; no finite-field
+    enumeration is used. Statement (1), for n >= 5 and for n = 4, m >= 6, follows Yang's normal
+    form for <n,2,m> (arXiv:2609.14393) at a generic point over a field of rational functions
+    over K, with a finer accounting (a star rank, a common kernel, a chain of three subspaces);
+    the case (4,5) uses a separate chain that works in part over the algebraic closure of K, and
+    the case (4,4) uses the lower half of our earlier R_K(<4,2,4>) = 26. Statement (2) extends
+    this frame to inner dimension p, re-derives Stapleton's main inequality and gains one
+    product from a residual budget on a Segre slice and a barrier that rules out two common
+    kernels; the formats <4,3,m> use a pencil normal form. Statement (4) passes to a generic
+    point over a field of rational functions over K and studies a chain of subspaces with a
+    closure operation that raises the degree by one. Statement (5): the decomposition of <2,4,5>
+    with 32 products found by AlphaEvolve (Novikov et al., arXiv:2506.13131; Apache-2.0 /
+    CC-BY-4.0), with coefficients in Z[1/2], is rewritten for <4,2,5> by permuting the
+    dimensions and given as integer tables whose 32 products yield 8 times the multiplication
+    tensor; this identity over Z is checked by kernel computation (decide +kernel), and over a
+    field with 2 != 0 one divides by 8. Details are in the entry text, section I.3. RELATION TO
+    PREVIOUS WORK. A literature check of 17 December 2026 (lit/WACHE.md) found no prior result
+    that proves statement (1), (2) or (4) on its whole range over every field. It did not read
+    Bläser's original papers (their formulas and field ranges are cited at second hand), it read
+    Stapleton's work and Wu and Peng's work in the versions on interplane.io, GitHub and
+    hexagonmath.org because Zenodo refused access, and it cannot exclude results outside the
+    sources it examined; all comparisons below are subject to these limits. <n,2,m>: Yang
+    (arXiv:2609.14393v3, Theorem 2) proves (n+2)m + n - 3 for m >= n >= 4 over arbitrary fields.
+    Apart from our earlier R(<4,2,4>) = 26, we found in the sources examined no bound that
+    equals or exceeds statement (1) at any format of its range, over any field; in particular no
+    earlier lower bound of 32 for <4,2,5>. <n,p,m>, p >= 3: Stapleton (Paper 68, Zenodo
+    24732045, Theorem B) states (n+p)m + n - 2 over every field for n >= 4, p >= 3 and n - 1 <=
+    (p - 1)m, a range that contains that of statement (2). Statement (2) is not new at every
+    format of its range. Equal or stronger bounds: over every field for p > n, Stapleton's
+    Theorem B in another orientation (for n < p <= m applied to <p,n,m>, excess p - n - 1 >= 0;
+    for p > m applied to <m,n,p>, excess n(p - m) + m - n - 1 >= 3), and for p > m also Bläser's
+    rectangular bound kl + lm + k - l + m - 3 for <k,l,m>, 2 <= k <= m (1999), with (k,l,m) =
+    (n,p,m); so statement (2) can be new only in the orientation 3 <= p <= n <= m. Over every
+    field also Peng and Wu (manuscript of 9 December 2026, Theorem 1.1) at <4,3,4> (32 > 31) and
+    <4,4,4> (37 > 35), and Bläser's 5/2 n^2 - 3n (FOCS 1999) for square formats from n = 8 on
+    and, by monotonicity or substitution, near the diagonal when the smallest dimension is at
+    least 8 (for example <10,10,11>: 230 > 229). In characteristic 0, Landsberg (2014, Theorem
+    1.1) for the formats with dimensions m, n, n and 8 <= m <= n. Over GF(2), Tomar
+    (hexagon:2611.00372) with 31 at <3,4,4> and 35 at <4,4,4>, equal to statement (2), and Wu
+    and Peng (Zenodo 24836644) with 32 and 39 there and 43 at <4,4,5>, equal to statement (2).
+    Outside these cases we found in the sources examined no bound that equals or exceeds
+    statement (2). <3,3,m>: The general bounds over every field that we found are Bläser's 2mn +
+    2n - m - 2 for <n,m,n>, m >= n >= 3 (2003), which gives 5m + 4, and Stapleton's 6m + 1
+    (Theorem A). We found in the sources examined no bound that equals or exceeds statement (4)
+    for any m >= 5, over any field, including GF(2). For 1 <= m <= 4, external results not part
+    of our formalization (some not refereed) give at least 6m + 2 over every field: R(<3,3,1>) =
+    9, R(<3,3,2>) >= 14 (Bläser 1999), R(<3,3,3>) >= 21 (Ivanov 2026), R(<3,3,4>) >= 26 (Peng
+    and Wu); with statement (4) this gives 6m + 2 <= R_K(<3,3,m>) for every m >= 1. <4,2,5>: The
+    rank 32 over fields with 2 != 0 combines AlphaEvolve's decomposition (2025) with statement
+    (1); the new part is the lower bound 32. In characteristic 2, statement (1) gives at least
+    32, and the algorithms of Hopcroft and Kerr (1971), not formalized here, give at most 33; we
+    know of no decomposition with 32 products there. AI PROVENANCE AND HUMAN INVOLVEMENT. The
+    mathematical arguments and all Lean proofs of this entry were produced by AI systems: Claude
+    (Opus 5.5 in Claude Code; Fable in the Claude app), GPT 6.3 Astra (OpenAI, in Codex), OpenAI
+    ChatGPT (dot assistant; exact model version not verified) and Gemini 4 Neon (in
+    Antigravity). Statement checks were done by a fresh Claude Code session and by GPT 6.2 Sol,
+    red-team readings by Gemini 4 Neon, Claude Fable and GPT 6.3 Astra. Justus Jeserigk (a
+    physician, not a mathematician) coordinated the work and made the decisions about scope and
+    submission. Contributions by statement are listed under sources and automation, the
+    verification under review. OPEN QUESTIONS. Is (n+p)m + n - 1 attained, over some field, for
+    some format with 4 <= n <= m and 3 <= p <= n? What is R_K(<3,3,m>) for m >= 5? Does the
+    method give 6m + 3 for <3,3,m> when m is large? For fields K of characteristic 2, is
+    R_K(<4,2,5>) equal to 32 or to 33?
   authors:
     - name: "Justus Jeserigk"
       github: "Justus42"
@@ -153,7 +152,7 @@ classification:
   msc2020: [68Q17, 15A69]
 
 sources:
-  - title: "Lower bounds one above the known general bounds for the tensor rank of rectangular matrix multiplication, over every field"
+  - title: "Lower bounds one above the general bounds of Yang and Stapleton for the tensor rank of rectangular matrix multiplication over every field, and R(<4,2,5>) = 32 when 2 != 0"
     type: original-proof
     relationship: other
     note: >-
@@ -163,11 +162,12 @@ sources:
       normal form and lemmas for <n,2,m>, on Stapleton's main inequality, on this repository's
       earlier entry for <4,2,4> and, for the upper bound in statement (5), on AlphaEvolve's
       decomposition, all identified separately below. A literature check of 17 December 2026
-      (lit/WACHE.md) found no prior result that proves statement (1), (2) or (4) on its whole
-      range over every field. Statement (2) is not new on its whole range; the known bounds
-      that equal or exceed it, by range and field, are listed in project.description. The
-      statements are new as general bounds over every field, not as values for every
-      individual format. The classification original-proof is a statement of provenance, not
+      (lit/WACHE.md), with the limits stated in project.description, found no prior result
+      that proves statement (1), (2) or (4) on its whole range over every field. To our
+      knowledge, statements (1), (2) and (4) are new as general bounds over every field on
+      their whole ranges. Statement (2) is not new at every individual format; the known
+      bounds that equal or exceed it, by range and field, are listed in project.description.
+      The classification original-proof is a statement of provenance, not
       a consequence of the Lean verification. Provenance by statement, as recorded in the
       reports of the source packages: statement (1) erkundung/n2n/lean/paket-quadrat/,
       paket-rechteck/, paket-n4/, paket-425/ and paket-buendel/; statement (2)
@@ -181,10 +181,11 @@ sources:
           The Lean proofs of all five statements; Lean plans and cross-readings for statements
           (1) and (2); the repaired argument for one step of <4,2,5> >= 32; this entry's Challenge
           and Solution.
-      - name: "ChatGPT (OpenAI)"
+      - name: "OpenAI ChatGPT (dot assistant; exact model version not verified)"
         role: >-
           Proof drafts behind statement (1) (n >= 5, n = 4 with m >= 6, and <4,2,5> >= 32) and
-          behind statement (2).
+          behind statement (2); a minors argument for one step (B2) of <4,2,5> >= 32, repaired
+          by Claude Code.
       - name: "Claude Fable (Anthropic, in the Claude app)"
         role: "Proof draft behind statement (4) for m >= 7; a reading of the draft for <4,2,m>."
       - name: "GPT 6.3 Astra (OpenAI, in Codex)"
@@ -195,6 +196,8 @@ sources:
           one lemma follows; cross-reading of the comparison with previous work in the entry text.
       - name: "Claude companion session (Claude Opus 5.5, Anthropic, in the Claude app)"
         role: "Drafting of the entry text and coordination of the stage-17 tasks."
+      - name: "Red-team readers: Gemini 4 Neon (Google, in Antigravity), Claude Fable (Anthropic, claude-fable-5-2), GPT 6.3 Astra (OpenAI, openai/gpt-6.3-astra)"
+        role: "Critical readings of the Challenge, the Solution, this file, OVERVIEW.md and the entry text (see review.notes, RED TEAM)."
       - name: "Justus Jeserigk"
         role: "Coordination of the project and merging of changes."
   - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
@@ -214,10 +217,13 @@ sources:
     location: "Paper 68, 1 December 2026; Theorems A and B; read as TeX from the author's repository on interplane.io (commit f7d9f356c8f9c26343098b96ca6c73c1c2800d04)"
     relationship: background
     note: >-
-      Theorem B gives (n + l) m + n - 2 <= R_K(<n,l,m>) for n >= 4, l >= 3 and n - 1 <= (l - 1) m
-      over every field, which covers the range of statement (2); statement (2) adds one.
-      Theorem A gives 6m + 1 <= R_K(<3,3,m>) for m >= 1 over every field; statement (4) adds
-      one for m >= 5. No file of that work is used here.
+      Theorem B states (n + l) m + n - 2 <= R_K(<n,l,m>) for n >= 4, l >= 3 and
+      n - 1 <= (l - 1) m over every field, a range that contains that of statement (2);
+      statement (2) adds one on its range 4 <= n <= m, l >= 3. Applied in another orientation,
+      Theorem B equals or exceeds statement (2) at every literal triple with p > n.
+      Theorem A states 6m + 1 <= R_K(<3,3,m>) for m >= 1 over every field; statement (4) adds
+      one for m >= 5. Read in the version on interplane.io, not on Zenodo. No file of that work
+      is used here.
   - title: "AlphaEvolve: A coding agent for scientific and algorithmic discovery"
     authors: ["A. Novikov", "et al."]
     type: paper
@@ -242,35 +248,35 @@ sources:
     relationship: background
     note: >-
       Their algorithms give R(<4,2,5>) <= 33 over every field, the best upper bound known to
-      us in characteristic 2.
+      us in characteristic 2. Not formalized here.
   - title: "Lower bounds for the multiplicative complexity of matrix multiplication"
     authors: ["M. Bläser"]
     type: paper
     id: "doi:10.1007/s000370050028"
     location: "Comput. Complexity 8 (1999)"
     relationship: background
-    note: "Rectangular bound lk + kr + l - k + r - 3, compared with statements (2) and (4) in project.description."
+    note: "Rectangular bound kl + lm + k - l + m - 3 for <k,l,m> with 2 <= k <= m (cited at second hand; sources differ on whether it is stated over every field or over algebraically closed fields), compared with statements (2) and (4) in project.description."
   - title: "A 5/2 n^2-lower bound for the rank of n x n-matrix multiplication over arbitrary fields"
     authors: ["M. Bläser"]
     type: paper
     id: "doi:10.1109/SFFCS.1999.814576"
     location: "FOCS 1999"
     relationship: background
-    note: "Stronger than statement (2) for square formats from n = 8 on, over every field."
+    note: "The bound 5/2 n^2 - 3n for <n,n,n> (cited at second hand). Stronger than statement (2) over every field for square formats from n = 8 on and, by monotonicity or substitution, near the diagonal when the smallest dimension is at least 8."
   - title: "On the complexity of the multiplication of matrices of small formats"
     authors: ["M. Bläser"]
     type: paper
     id: "doi:10.1016/S0885-064X(02)00007-9"
     location: "J. Complexity 19 (2003)"
     relationship: background
-    note: "The bound 2mn + 2n - m - 2 for <n,m,n>, compared with statement (4) in project.description."
+    note: "The bound 2mn + 2n - m - 2 for <n,m,n> with m >= n >= 3 (cited at second hand), compared with statement (4) in project.description."
   - title: "New lower bounds for the rank of matrix multiplication"
     authors: ["J. M. Landsberg"]
     type: paper
     id: "arXiv:1206.1530"
     location: "SIAM J. Comput. 43 (2014); Theorem 1.1"
     relationship: background
-    note: "In characteristic 0 stronger than statement (2) for <m,n,n> with 8 <= m <= n."
+    note: "Over C, with parameter 1: R(<n,n,m>) >= 3/2 nm + n^2 - 3n. In characteristic 0 stronger than statement (2) for the formats with dimensions m, n, n and 8 <= m <= n."
   - title: "All-field lower bounds for three small matrix multiplication tensors"
     authors: ["Q. Peng", "P. Wu"]
     type: other
@@ -282,7 +288,7 @@ sources:
   - title: "Lower bounds of 32 and 39 for binary matrix multiplication"
     authors: ["P. Wu", "Q. Peng"]
     type: other
-    location: "Zenodo 24836644, 2026"
+    location: "Zenodo 24836644, 2026; read in the versions on GitHub (zxcipo753/binary-matmul-lower-bounds, tag v1.1.0) and hexagonmath.org"
     relationship: background
     note: "Over GF(2) R(<3,4,4>) >= 32 and R(<4,4,4>) >= 39, and a lower bound of 43 at <4,4,5>, equal to statement (2)."
   - title: "A lower bound of 21 for 3 x 3 matrix multiplication over every field"
@@ -301,9 +307,9 @@ sources:
   - title: "The rank of 4 x 4 matrix multiplication over F2 is at least 35"
     authors: ["T. S. Tomar"]
     type: other
-    location: "hexagon:2611.00372 (2026)"
+    location: "hexagon:2611.00372v2 (2026)"
     relationship: background
-    note: "Over GF(2) R(<3,4,4>) >= 31 and R(<4,4,4>) >= 35."
+    note: "Over GF(2) R(<3,4,4>) >= 31 and R(<4,4,4>) >= 35, equal to statement (2) at <4,3,4> and <4,4,4>."
   - title: "A lower bound of 28 for binary 3x3 by 3x4 matrix multiplication"
     authors: ["W. Sun"]
     type: other
@@ -360,7 +366,8 @@ automation:
         generators or earlier checkers (S17-02, pruefer/zweitpruefung-s17/); the statement
         check in a reviewer role (S17-03); the literature watch and the dependency list
         (S17-05); the transfer of the entry text into this file, the final run and the
-        overview (S17-06). A Claude companion session (Claude Opus 5.5, in the Claude app)
+        overview (S17-06); the answers to the red-team findings and the corrections of this
+        file, the overview and the entry text (S17-08). A Claude companion session (Claude Opus 5.5, in the Claude app)
         coordinated the tasks and drafted the entry text.
     - method: agent
       models: ["openai/gpt-6.3-astra"]
@@ -370,15 +377,17 @@ automation:
         m = 5 and m = 6 (erkundung/codex-astra-333-m5-m6.md), in the exploration directed by
         the repository owner.
     - method: other
-      models: ["ChatGPT (OpenAI)", "OpenAI ChatGPT (dot assistant; exact model version not verified)", "Claude Fable (Anthropic)", "gemini-4-neon", "openai/gpt-6.2-sol"]
+      models: ["OpenAI ChatGPT (dot assistant; exact model version not verified)", "Claude Fable (Anthropic)", "claude-fable-5-2", "gemini-4-neon", "openai/gpt-6.2-sol", "openai/gpt-6.3-astra"]
       tool_setup: >-
-        ChatGPT (OpenAI) wrote the proof drafts behind statement (1) for n >= 5
+        OpenAI ChatGPT (dot assistant; exact model version not verified), the personal
+        assistant of the repository owner in ChatGPT, wrote the proof drafts behind statement
+        (1) for n >= 5
         (erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md,
         erkundung/n2n/chatgpt-rechteck-dreierkette.md), for n = 4 and m >= 6
         (erkundung/n2n/chatgpt-n4-beweisfassung.md, erkundung/n2n/chatgpt-moonshot-n4-alle-m.md)
         and for <4,2,5> >= 32 (erkundung/chatgpt-425-geschlossene-beweisfassung.md), and the
-        draft behind statement (2) (erkundung/format-npm/chatgpt-stapleton-plus-eins.md). OpenAI
-        ChatGPT (dot assistant; exact model version not verified) proposed a minors argument
+        draft behind statement (2) (erkundung/format-npm/chatgpt-stapleton-plus-eins.md). It
+        also proposed a minors argument
         for one step (B2) of <4,2,5> >= 32 (erkundung/dot-vorschlag-425-b2.md), which Claude
         Code (Opus 5.5) repaired (erkundung/opus-gegenlesung-425-b2-minoren.md) and on which
         the Lean proof of that step rests (erkundung/n2n/lean/paket-425/). Claude
@@ -387,7 +396,10 @@ automation:
         Antigravity) cross-read that draft and the comparison with previous work in the entry
         text. GPT 6.2 Sol (OpenAI, openai/gpt-6.2-sol), with only the Challenge file and the
         definitions, compared each statement with its intended mathematical meaning
-        (pruefvermerke/openrouter/s17-aussagenabgleich-sol.md). Further mathematical,
+        (pruefvermerke/openrouter/s17-aussagenabgleich-sol.md). Gemini 4 Neon (in
+        Antigravity), Claude Fable (claude-fable-5-2, batch request) and GPT 6.3 Astra
+        (openai/gpt-6.3-astra via OpenRouter, batch request) did the red-team readings
+        (review.notes, RED TEAM). Further mathematical,
         literature and review contributions are documented in the research log.
   notes: >-
     The repository owner, who is not a mathematician, directed the work and set the rules
@@ -398,7 +410,9 @@ review:
   reviewers:
     - "Claude Code (Claude Opus 5.5, claude-opus-5-5), a fresh session in a reviewer role, separate from the authoring sessions (statement check)"
     - "GPT 6.2 Sol (OpenAI, openai/gpt-6.2-sol), statement check"
-    - "TO FILL (red-team readings)"
+    - "Gemini 4 Neon (Google, gemini-4-neon, in Antigravity), red-team reading"
+    - "Claude Fable (Anthropic, claude-fable-5-2, batch request, effort high), red-team reading"
+    - "GPT 6.3 Astra (OpenAI, openai/gpt-6.3-astra via OpenRouter, batch request, reasoning high), red-team reading"
   notes: >-
     No human mathematician has reviewed the proofs. Independent examination is welcome. LEAN.
     Lean 4 (toolchain leanprover/lean4:v4.36.0) with Mathlib at commit
@@ -427,7 +441,8 @@ review:
     statements (1) to (4) over all three fields, statement (5) over ZMod 3 and ZMod 5. Second
     run (workflow zweitlauf, run 49983977071): fresh build, leanchecker over all 260 project
     modules with no failure, among them the 62 ported modules, the Challenge and the Solution;
-    leanchecker --fresh on the Solution module; the same axiom report; and the dependency
+    leanchecker --fresh on the Solution module (leanchecker is the kernel replay tool shipped
+    with the Lean toolchain, the successor of lean4checker); the same axiom report; and the dependency
     program, from whose output the dependency list lean/prosa/s17_abhaengigkeiten.md was built.
     Comparator (workflow comparator, run 49983977184): the Solution checked against the
     Challenge with lean/comparatorPlusOne.json for all five names, with the Lean kernel and with
@@ -436,13 +451,17 @@ review:
     second run (workflow zweitlauf-b016, run 49983977187) passed. FINAL RUN. All four
     workflows ran again on commit db7b16e61a20d8bff30e0326b8e5f6449e40ab77, the head of the
     branch stufe17 after the entry text was transferred into this file (task S17-06,
-    lean/prosa/s17_06_schlusslauf.md). The submission state is the head after the pull request
-    that adds this paragraph; that pull request changes only this file,
-    lean/palomarPlusOne/OVERVIEW.md and lean/prosa/s17_06_schlusslauf.md, and no .lean file.
+    lean/prosa/s17_06_schlusslauf.md). The submission state is a commit of the branch stufe17
+    at or after the merge of the red-team corrections (task S17-08) at which, compared with
+    db7b16e61a20d8bff30e0326b8e5f6449e40ab77, only this file, lean/palomarPlusOne/OVERVIEW.md
+    and reports under lean/prosa/ have changed, and no .lean file, workflow or Comparator
+    configuration; the repository owner chooses the commit. Lean build, Comparator and second
+    run run again on the head after the red-team corrections; their run numbers are recorded
+    in an addendum to lean/prosa/s17_06_schlusslauf.md.
     Lean build (run 50034335121): the same checks as above passed, with 589 .lean files in the
     repository, the 62 ported files identical to their sources, and propext, Classical.choice
     and Quot.sound as the only axioms of the five theorems. Second run (run 50034340540):
-    lean4checker over all 260 project modules with no failure, lean4checker --fresh on the
+    leanchecker over all 260 project modules with no failure, leanchecker --fresh on the
     Solution module with exit 0, the same axiom report, and the dependency program with the
     same counts as in lean/prosa/s17_abhaengigkeiten.md. Comparator (run 50034335022): all
     five names accepted by the Lean kernel and the NanoDa kernel (run A 5 min 8 s in all;
@@ -461,14 +480,34 @@ review:
     rank-32 decomposition in lean/YangBounds/Upper4x2x5.lean by kernel computation. Separately,
     an exact-arithmetic Python program, written by a fresh Claude Code session (Claude Opus 5.5)
     without access to the generators or earlier checkers, checked the data file
-    scheme-2x4x5-r32.json (identified by SHA-256
+    scheme-2x4x5-r32.json, the project's exact-fraction transcription of the AlphaEvolve data (identified by SHA-256
     0cf6a9cb56216e221938bde7a1be8e52a8453339a0ccbfd902c22c9734f7d0fa): its coefficients lie in
     Z[1/2] (largest denominator 2), and all 1600 Brent equations hold. It also read the Lean
     tables as data: all 1600 monomial equations hold, and the 32 Lean products are the 32
-    products of the data file, after transposing <2,4,5> to <4,2,5> and scaling each factor by a
-    power of 2 (pruefer/zweitpruefung-s17/bericht.md). Both checks hold over every field in
+    products of the data file, after permuting the dimensions of <2,4,5> to <4,2,5> and scaling
+    each factor by a power of 2 (pruefer/zweitpruefung-s17/bericht.md). Both checks hold over every field in
     which 2 is invertible and say nothing about characteristic 2. LITERATURE. The literature
     check of 17 December 2026 (lit/WACHE.md) is summarized in project.description under RELATION
     TO PREVIOUS WORK. It did not read Bläser's originals (their formulas are cited at second
     hand), and it read Stapleton's work and Wu and Peng's work in the versions on interplane.io,
-    GitHub and hexagonmath.org, because Zenodo refused access. RED TEAM. TO FILL.
+    GitHub and hexagonmath.org, because Zenodo refused access. RED TEAM. Three readers read,
+    independently, as critical referees and without the project history or a desired result,
+    the Challenge, the Solution, this file, lean/palomarPlusOne/OVERVIEW.md and section I of
+    the entry text, at commit 9c44fd567da16c8f67d0daea16ed2411c1051b93 (branch
+    redteam17-lesestand: the head dbdcff93b3b51f19d87cfefea51ca0f675fc4e05 of stufe17 after
+    task S17-06 plus the file eintragstext-oeffentlich.md with section I of the entry text),
+    with the same four questions (text against the Lean statements; empty, trivial or
+    misleading statements; the novelty claim; other objections): Gemini 4 Neon (Google, in
+    Antigravity; erkundung/stufe17/redteam/antigravity/redteam-neon.md), Claude Fable
+    (Anthropic, claude-fable-5-2, batch request, effort high;
+    erkundung/stufe17/redteam/claude/redteam-fable.md) and GPT 6.3 Astra (OpenAI,
+    openai/gpt-6.3-astra via OpenRouter, batch request, reasoning high;
+    erkundung/stufe17/redteam/openrouter/redteam-astra.md). All three found that the five Lean
+    statements say what the statement list says and that none is empty or trivially true.
+    Their findings concern the text and the metadata. Each finding is answered in
+    erkundung/stufe17/redteam/antworten.md, with a correction or a reason why the passage
+    stands; the corrections are in this version of the file, in OVERVIEW.md and in version 3
+    of the entry text. Among them: the characteristic probe covers statement (5) only over
+    ZMod 3 and ZMod 5; the Comparator control is the run without Classical.choice; for p > n,
+    Stapleton's Theorem B in another orientation equals or exceeds statement (2). No .lean
+    file was changed.
