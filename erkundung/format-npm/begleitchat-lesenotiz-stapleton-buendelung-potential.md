@@ -293,3 +293,20 @@ Die Arithmetik stimmt.
 - Ob die Projektion von 𝒦 auf I genau dem Annullator von H entspricht.
 
 **Einschätzung:** Ein echter Schritt über das Hindernis der Machbarkeitsprobe hinaus. Offen bleibt der Zweig Δ = 2. Eine Gegenlesung lohnt, sobald auch Δ = 2 einen Stand hat, gebündelt, oder vorher, falls Δ = 2 länger dauert.
+
+## Nachtrag 17.12.2026, 15:15: ⟨3,3,m⟩, Zwischenstand bei Δ = 2 (Dot/Dobby)
+
+**Quelle:** `chatgpt-333-delta-zwei-zwischenstand.md` (OpenAI ChatGPT, dot assistant; intern „Dobby“). Nur Prosa, nicht gegengelesen.
+
+**Behauptet:**
+- Bei Δ = 2, g ≥ 3 und m ≥ 52 gibt es keine gemeinsame linke Nullrichtung aller Ausnahmeblöcke. Es bleiben ein Dreirichtungsblock oder zwei Zweirichtungsblöcke.
+- Im Dreirichtungsblock (g = 4) gilt |I| ≥ b + 7m/4 − 1/2.
+- Ein lokales Modell (doppelte Auswertungen, ohne (AS) und ohne Brent) zeigt, dass der MDS-Schluss nach Mirandola–Zémor nicht allein aus SN und dem Zeilenraum folgt.
+- Selbst unter einer Kegelschnittannahme ist nur b + 7m/4 − 1/2 ≤ |I| ≤ b + 3m + 4 gezeigt.
+- Kein Beweis von 6m + 3.
+
+**Nachgerechnet:**
+- m/6 ≤ 1 + 7,5·t₁ mit t₁ ≤ 1, also m ≤ 51.
+- Mit h_I − b ≥ 7m/6 − 1 und |I| ≥ h_I + (h_I − b + 2)/2 folgt |I| ≥ b + 7m/4 − 1/2.
+
+**Einschätzung:** Dobby hält ehrlich an. Ein weiterer Schritt braucht einen Brent-Schritt, der Ausnahmeblock und Rückkehrkette verbindet. Das ist jetzt Gegenstand des Fable-Auftrags `auftrag-fable-delta-positiv.md`.
