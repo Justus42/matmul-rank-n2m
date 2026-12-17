@@ -9124,3 +9124,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechsundachtzigster Teil: Katalogvergleich (Dot); drei Erkundungsaufträge
+
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/reye-42m/chatgpt-katalog-45er.md`): Der Lille-45er für ⟨4,2,7⟩ ist ein Satz-A-Kern mit ℓ = 11 und e = 1 auf einem Quadrikgitter, mit lokalen Mehrrelationen. Der 70er liegt auf Reye minus einen Punkt. Zielkern (38, 7, 23, 146), nur als Bilanz.
+- **Neu**, auf Wunsch von Justus (vor der nächsten Story erst ausloten, was zu holen ist):
+  - `erkundung/format-npm/auftrag-chatgpt-quadratischer-preis-hasse.md` (Dot): Rangschritt von (Q) in Charakteristik 2, Hasse–Schmidt, kubischer Preis;
+  - `erkundung/reye-42m/auftrag-codex-astra-bud-export.md` (Astra über Codex): ob die Paarstruktur der Satz-A-Verfahren Buds für Perminovs Serendipitous Product liefert;
+  - `erkundung/format-npm/auftrag-fable-critical-pairs.md` (Fable in der Claude-App, nach dem Reset am Sonntag): Critical Pairs und Konduktoren für die straffen Ränder.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

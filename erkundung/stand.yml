@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-17T22:30+01:00"
+stand: "2026-12-17T22:45+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -289,7 +289,10 @@ auftraege:
   - { id: pruefstand-lemmata, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Prüfstand: S1 (5), (KD)/(BLOCK), (MS4), (MM), (Q), (Z) an echten Verfahren", datei: "erkundung/format-npm/auftrag-opus-pruefstand-lemmata.md", status: zurueck, seit: "2026-12-17", hinweis: "#1520: keine Verletzung an 13 Verfahren; (Z) mangels δ ≥ 1 nicht anwendbar, Δ = 2 kam nicht vor" }
   - { id: gemini-dr-methodenherkunft, an: "Gemini", modell: "Deep Research", gegenstand: "Herkunft der Methoden hinter „plus zwei überall“", datei: "erkundung/literatur/auftrag-gemini-dr-methodenherkunft.md", status: zurueck, seit: "2026-12-17", hinweis: "Bausteine 1, 2, 5 haben Vorläufer (Yang/Shitov, lineare Kneser-Theorie, Substitution); Mehrschnitt p ≥ 3 und quadratischer Preis ohne Fund; Peng–Wu (All-Field) und Bläser im Volltext offen; Notiz gemini-dr-methodenherkunft-notiz.md" }
   - { id: 333-unter-28, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,3,m⟩ ≥ 6m + 3: Schwelle 28 senken (Fenster (3,0,3) bei Δ = 1, Δ = 2)", datei: "erkundung/format-npm/auftrag-chatgpt-333-unter-28.md", status: zurueck, seit: "2026-12-17", hinweis: "Dot: Schwelle 18, im Nachgang 16; nicht gegengelesen" }
-  - { id: katalog-45er, an: "ChatGPT", modell: "Abo", gegenstand: "Katalogvergleich ⟨4,2,m⟩: Kernform des 45ers bei m = 7, Konfigurationen jenseits von Reye", datei: "erkundung/reye-42m/auftrag-chatgpt-katalog-45er.md", status: vergeben, seit: "2026-12-17" }
+  - { id: katalog-45er, an: "ChatGPT", modell: "Abo", gegenstand: "Katalogvergleich ⟨4,2,m⟩: Kernform des 45ers bei m = 7, Konfigurationen jenseits von Reye", datei: "erkundung/reye-42m/auftrag-chatgpt-katalog-45er.md", status: zurueck, seit: "2026-12-17", hinweis: "45er = Satz-A-Kern (ℓ = 11, e = 1, Quadrikgitter, lokale Mehrrelationen); 70er auf Reye minus einen Punkt; Zielkern (38, 7, 23, 146)" }
+  - { id: quadratischer-preis-hasse, an: "ChatGPT", modell: "Abo", gegenstand: "Quadratischer Preis in Charakteristik 2: Rangschritt, Hasse–Schmidt, kubischer Preis", datei: "erkundung/format-npm/auftrag-chatgpt-quadratischer-preis-hasse.md", status: vergeben, seit: "2026-12-17" }
+  - { id: astra-bud-export, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "Bud-Export der Satz-A-Verfahren ins Serendipitous Product", datei: "erkundung/reye-42m/auftrag-codex-astra-bud-export.md", status: vergeben, seit: "2026-12-17" }
+  - { id: fable-critical-pairs, an: "Fable", modell: "Claude-App", gegenstand: "Critical Pairs und Schur-Code-Theorie für die Restprofile", datei: "erkundung/format-npm/auftrag-fable-critical-pairs.md", status: abgelegt, seit: "2026-12-17", hinweis: "Start nach dem Claude-Reset am Sonntag" }
   - { id: astra-reye-127, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "Reye-Kerne für ⟨4,2,m⟩: 127 bei m = 20, dann 108 bei 17 und 76 bei 12", datei: "erkundung/reye-42m/auftrag-codex-astra-reye-127.md", status: zurueck, seit: "2026-12-17", hinweis: "#1523: 108 bei m = 17 (Katalog 109); bei m = 20 und 12 Defekt 1" }
   - { id: gemini-dr-reye-42m, an: "Gemini", modell: "Deep Research", gegenstand: "Literaturwache ⟨4,2,14⟩ ≤ 89, Steigung 89/14 und Methode der Reye-Kerne", datei: "erkundung/literatur/auftrag-gemini-dr-reye-42m.md", status: zurueck, seit: "2026-12-17", hinweis: "Wache für die laufende Forschung; vor einer Einreichung eigene Wache durch ChatGPT; zurück: kein Fund für ≤ 89 oder Steigung < 70/11; vier Sammellisten nicht zeilenweise gelesen (gemini-dr-reye-42m.pdf)" }
   - { id: 333-schwelle, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,3,m⟩ ≥ 6m + 3: Schwelle 148 mit (MS4)/(MM) senken", datei: "erkundung/format-npm/auftrag-chatgpt-333-schwelle.md", status: zurueck, seit: "2026-12-17", hinweis: "Dot: 6m + 3 ab m = 28 (Δ = 0 ab 18, Δ = 1 ab 28 über (MM) und neue Blockschranke, Δ = 2 ab 24); nicht gegengelesen" }
