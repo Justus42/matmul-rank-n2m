@@ -8794,3 +8794,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtundfünfzigster Teil: A₁₀, I₁ (Opus)
+
+- **Eingegangen:** Pull Request 1468, `erkundung/char2-allgemein/opus-a10-i1.md` (Claude Code, Opus, high). Nur Prosa und z3-Rechnungen, nicht gegengelesen.
+  - **Satz 2:** Unter (G1) und (G2) ist T1 unmöglich, auch mit inzidenten Stellen.
+  - **Erster nicht ableitbarer Schritt:** (G2), keine Querstelle.
+  - **Gegenmodell:** keines gefunden; die Suche war nicht erschöpfend.
+  - Kein Ausschluss von A₁₀.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Lesenotiz, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung; keine Fremdmodelle.
+- Kein Statuswechsel.

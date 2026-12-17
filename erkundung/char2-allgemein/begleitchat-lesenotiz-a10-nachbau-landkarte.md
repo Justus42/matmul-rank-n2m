@@ -229,3 +229,25 @@ Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
 - Träger mit 4 oder 5 Punkten.
 
 Satz 1 hängt an Q13 und S_η = 0. Diese Eingänge sind nicht gegengelesen. In die gebündelte Gegenlesung von A₁₀ gehören Lemma D, das Eigenmarken-Lemma und Satz 1.
+
+## Nachtrag 17.12.2026, 15:00: I₁, Satz 2 unter (G1) und (G2) (Opus, Pull Request 1468)
+
+**Quelle:** `opus-a10-i1.md` (Claude Code, Opus, high, als Autor; Lesestand `f27b15b`). Nur Prosa, dazu z3-Rechnungen. Nicht gegengelesen.
+
+**Behauptet:**
+- **Satz 2:** Unter zwei Regeln ist der Teilfall T1 unmöglich, auch mit inzidenten Stellen:
+  - (G1) An keinem Sonderpunkt von L₀ liegt ein Block.
+  - (G2) Keine inzidente Stelle hat einen Queranteil.
+  
+  Das umfasst Satz 1 aus #1461.
+- **Neue Werkzeuge:** Lemma Q, eine Spann-Fassung von Q13. Sie verlangt an Zweierblöcken drei markierende Geraden. Dazu Lemma L₀, eine Rangregel und eine K-Regel für Marken.
+- **Rechnung A:** Es gibt 12 Gerüste, die Inzidenz, Q13 und Budget erfüllen. Erst die Marken schließen sie aus.
+- **Erster nicht ableitbarer Schritt:** (G2), daneben (G1).
+- **Gegenmodell:** keines gefunden. Jedes Gegenmodell braucht eine Querstelle oder einen Block an einem Sonderpunkt von L₀. Die Suche mit einer Querstelle (Rechnung B) fand im kleinen Bereich keines, ist aber nicht erschöpfend.
+
+**Einschätzung:** Der Dreipunktzweig ist wieder enger geworden. Offen sind:
+- Querstellen, also (G2);
+- Blöcke an Sonderpunkten von L₀, also (G1);
+- dazu Dots übrige Zusatzannahmen und Träger mit 4 oder 5 Punkten.
+
+Die Eingänge Q12 und Q13 sind noch nicht gegengelesen. Satz 1, Satz 2, Lemma D, die Eigenmarken und Lemma Q gehören in die gebündelte Gegenlesung von A₁₀.
