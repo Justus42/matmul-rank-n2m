@@ -353,3 +353,25 @@ Die Arithmetik stimmt.
 - **Bereich 5 ≤ m ≤ 147:** Dort gibt es nur 6m + 2. Die Schwelle 148 kommt allein aus Δ = 1, sie zu senken ist der nächste natürliche Schritt.
 - **Lücke L4** (n = 6, p = 3): Ob (CH) sie für alle m schließt, oder nur für die gezählten m ≤ 20, ist zu klären.
 - **n = p = 4:** Drei Restprofile bleiben.
+
+## Nachtrag 17.12.2026, 17:15: (CH) über die kleinen Lücken (Opus, Pull Request 1492)
+
+**Bericht:** `opus-ch-luecken.md`, Lesestand `0114121` (Merge von #1491). Opus hat (CH) mit dem Sternbudget zu einer linearen Profilungleichung (CH*) umgeformt und die Profilmengen für alle m bestimmt. Ab einer expliziten Schwelle M* hängt keine Filterentscheidung mehr von m ab.
+
+| Lücke | Format | Ergebnis |
+|---|---|---|
+| L4 | n = 6, p = 3, m ≥ 6 | geschlossen: R_K(⟨6,3,m⟩) ≥ 9m + 6 für alle m ≥ 6, relativ zu S1, S2, (K-DG) und (KZ)/(CH) |
+| L3 | n = 5, p = 3 | offen, 13 Restprofile, alle mit u = 0, δ ∈ {1, 2} |
+| L1 | n = 4, p = 3 | offen, 65 Restprofile ab m = 10 |
+| L2 | n = p = 4 | offen, 2 Restprofile (0, 2, 6, 9, k, 11, 2) mit k ∈ {6, 7}, σ_w = 0, B_* = 3 |
+
+**Nachgerechnet vom Begleitchat:**
+- Beide Skripte aus Anhang A und C neu ausgeführt: Zählungen und Restlisten stimmen mit dem Bericht überein (L4 leer für 6 ≤ m ≤ 150, L2 zwei Profile, L3 13 Profile, L1 65 ab m = 10, Stabilität ab M*).
+- Die Prosa zu L4 (§3, sechs Schritte) von Hand nachgerechnet: 2δ + 5u + q ≤ 5, dann δ ≥ 1 über S1 (10), (Q-out) bei s > 0 (k + l ≤ 19 < 20), bei s = 0 nur m = 6 mit zwei Fällen, beide widersprüchlich. Stimmt.
+- Das dritte Restprofil bei n = p = 4 aus der Gegenlesung der Kanalzerlegung, (0, 1, 4, 7, 5, 9, 1), fällt jetzt durch S1 §7.3. Die Übertragung auf a = 3 stand schon in der Kdg-Gegenlesung §4.1 und bei Sol §3.
+
+**Einschätzung:**
+- L4 ist die erste Lücke der Lückenkarte, die für alle m zu ist. Die Herleitung ist kurz und reine Prosa. Sie hängt aber an denselben ungeprüften Werkzeugen wie (CH) selbst; gegengelesen ist sie noch nicht.
+- Der Strukturbefund erklärt, warum (CH) bei n = 4 und n = 5 schwächer wird: Die q-Glieder in (CH*) heben sich auf. Für L1 und L3 braucht es also ein anderes Werkzeug, nicht mehr Rechnung mit (CH).
+- L2 ist mit zwei Profilen das kleinste offene Ziel. Beide liegen bei Δ = 0 und im Gleichheitsfall von (KZ). Auftrag an Dot: `auftrag-chatgpt-l2-restprofile.md`.
+- Gegenlesung erst gebündelt, wenn Dots L2-Ergebnis zurück ist.

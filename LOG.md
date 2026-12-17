@@ -8914,3 +8914,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe. Bridge: Sols Gegenlesung zu Δ = 1 läuft noch.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtundsechzigster Teil: (CH) über die Lücken zurück; Auftrag L2 an Dot; Ideensammlung Methodentransfer
+
+- **Pull Request 1492** (`erkundung/format-npm/opus-ch-luecken.md`, Opus):
+  - L4 (n = 6, p = 3) für alle m ≥ 6 geschlossen, also R_K(⟨6,3,m⟩) ≥ 9m + 6, relativ zu S1, S2, (K-DG) und (KZ)/(CH);
+  - offen: L3 mit 13, L1 mit 65 und L2 mit 2 Restprofilen, jeweils für alle m;
+  - Strukturbefund (CH*): Bei n = 4 und n = 5 heben sich die q-Glieder auf.
+  
+  Skripte und L4-Prosa vom Begleitchat nachgerechnet, nicht gegengelesen.
+- **Neu:** `erkundung/format-npm/auftrag-chatgpt-l2-restprofile.md` (Dot): die zwei Restprofile von L2 (Δ = 0, Gleichheitsfall von (KZ)). Start nach Merge von #1492.
+- **Ideensammlung:** Vorschläge der Gemini-App zum Methodentransfer (nc-Rang und shrunk subspaces als Kandidat, SDP mit Schnelltest, Matroide und Slice-Rank nicht verfolgt).
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück, Auftrag vergeben, Eintrag `n63m-9m6` mit Marke „nur Prosa“), Lesenotiz, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung (Opus); keine Bridge-Anfrage. Sols Gegenlesung zu Δ = 1 läuft noch.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
