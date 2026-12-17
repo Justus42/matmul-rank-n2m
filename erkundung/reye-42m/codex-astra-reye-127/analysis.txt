@@ -1,0 +1,63 @@
+20.seq
+8029 m 12 z 1 D 32 P [8, 10, 10] span 47 local [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0]
+multiplicities [1, 0, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 3]
+Psi nullity 1 support Counter({15: 3, 8: 2, 2: 1})
+common weight basis [[951, 2930, 4498, 1]]
+28.seq
+12431 m 17 z 1 D 44 P [14, 13, 13] span 67 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [2, 2, 1, 1, 2, 2, 1, 2, 1, 2, 1, 1, 3, 2, 2, 3]
+Psi nullity 1 support Counter({9: 2, 4: 2, 7: 2})
+common weight basis [[6301, 8661, 1278, 7556, 1]]
+33.seq
+70482 m 20 z 1 D 52 P [18, 14, 15] span 79 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [3, 1, 3, 4, 2, 1, 2, 2, 1, 2, 2, 1, 1, 2, 4, 2]
+Psi nullity 1 support Counter({3: 4, 14: 4, 0: 3})
+common weight basis [[6230, 8164, 9595, 9911, 3532, 1]]
+20.dual
+210075 m 12 z 1 D 32 P [10, 10, 8] span 47 local [0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+multiplicities [1, 1, 1, 1, 2, 1, 2, 1, 1, 2, 2, 0, 0, 2, 2, 1]
+Psi nullity 1 support Counter({6: 2, 10: 2, 14: 2})
+common weight basis [[6212, 9627, 2991, 1]]
+28.dual
+107983 m 17 z 0 D 44 P [12, 14, 14] span 68 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [2, 2, 1, 2, 1, 0, 2, 2, 2, 1, 3, 3, 2, 1, 2, 2]
+Psi nullity 0 support Counter()
+33.dual
+6007 m 20 z 1 D 52 P [17, 14, 16] span 79 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [1, 3, 4, 2, 2, 2, 2, 3, 2, 2, 1, 1, 2, 1, 2, 3]
+Psi nullity 1 support Counter({14: 2, 9: 2, 3: 2})
+common weight basis [[9258, 115, 9695, 957, 63, 1]]
+33.extend
+20277 m 20 z 1 D 52 P [16, 16, 15] span 79 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [2, 3, 2, 2, 2, 1, 2, 2, 2, 1, 3, 3, 2, 2, 2, 2]
+Psi nullity 1 support Counter({10: 3, 1: 3, 13: 2})
+common weight basis [[7189, 6005, 781, 6155, 2253, 1]]
+20.local
+6011 m 12 z 2 D 32 P [9, 8, 11] span 46 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [1, 2, 1, 3, 1, 0, 1, 0, 1, 2, 2, 1, 2, 1, 1, 1]
+Psi nullity 2 support Counter({3: 3, 10: 2, 9: 2, 12: 2, 1: 2, 14: 1, 15: 1, 6: 1, 8: 1, 4: 1, 0: 1, 2: 1, 13: 1, 11: 1})
+33.local
+3101 m 20 z 1 D 52 P [17, 16, 14] span 79 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [2, 1, 1, 4, 2, 1, 4, 2, 3, 4, 1, 1, 1, 1, 2, 3]
+Psi nullity 1 support Counter({6: 4, 9: 4, 3: 4, 15: 3, 8: 3, 4: 2, 7: 2, 14: 2, 0: 2, 10: 1, 5: 1, 1: 1, 13: 1, 11: 1, 2: 1, 12: 1})
+33.prune
+3191 m 20 z 1 D 52 P [17, 15, 15] span 79 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [3, 3, 1, 1, 3, 2, 3, 2, 4, 1, 1, 3, 2, 1, 2, 1]
+Psi nullity 1 support Counter({0: 3, 1: 3, 5: 2})
+common weight basis [[7092, 8120, 9082, 8452, 7491, 1]]
+33.plant
+1521 m 20 z 1 D 52 P [14, 15, 18] span 79 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [2, 2, 2, 3, 1, 2, 2, 1, 2, 1, 4, 2, 2, 2, 4, 1]
+Psi nullity 1 support Counter({14: 4, 10: 4, 3: 3, 11: 2, 8: 2, 12: 2, 13: 2, 2: 2, 0: 2, 6: 2, 5: 2, 1: 2, 9: 1, 4: 1, 7: 1, 15: 1})
+33.fast
+136162 m 20 z 1 D 52 P [19, 13, 15] span 79 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 4, 3, 2, 2, 1, 3]
+Psi nullity 1 support Counter({10: 4, 15: 3, 11: 3, 7: 2, 13: 2, 4: 2, 12: 2, 3: 2, 0: 2, 9: 2, 8: 2, 2: 2, 1: 2, 5: 1, 14: 1, 6: 1})
+28.alternate
+26305 m 17 z 0 D 44 P [14, 12, 14] span 68 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 3, 3, 1, 2, 1, 2]
+Psi nullity 0 support Counter()
+33.omit
+47475 m 20 z 1 D 52 P [16, 15, 16] span 79 local [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+multiplicities [3, 1, 3, 2, 2, 3, 2, 3, 3, 3, 3, 2, 1, 1, 1, 0]
+Psi nullity 1 support Counter({8: 3, 7: 3, 10: 3, 5: 3, 2: 3, 9: 3, 0: 3, 6: 2, 11: 2, 3: 2, 4: 2, 12: 1, 14: 1, 1: 1})

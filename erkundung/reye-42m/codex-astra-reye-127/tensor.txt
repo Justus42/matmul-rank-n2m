@@ -1,0 +1,8 @@
+reye_4x2x17_r108_gf109.json violations 0 / 18496
+reye_4x2x17_r108_gf11.json violations 0 / 18496
+reye_4x2x17_r108_gf13.json violations 0 / 18496
+reye_4x2x17_r108_gf17.json violations 0 / 18496
+reye_4x2x17_r108_gf37.json violations 0 / 18496
+reye_4x2x17_r108_gf5.json violations 0 / 18496
+reye_4x2x17_r108_gf7.json violations 0 / 18496
+reye_4x2x17_r108_q.json violations 0 / 18496

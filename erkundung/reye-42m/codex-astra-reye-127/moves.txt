@@ -1,0 +1,3 @@
+33.seq samples 536 best including start 1
+28.seq samples 194 best including start 1
+20.seq samples 394 best including start 1
