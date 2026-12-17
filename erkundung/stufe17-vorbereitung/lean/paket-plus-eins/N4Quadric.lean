@@ -8,8 +8,16 @@ public import YangBounds.RectGeneric
 /-!
 # `⟨4,2,m⟩`: the quadric closure (QS) in polar form
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the quadric closure (QS) for `⟨4,2,m⟩`; first step of the `n = 4` chain, also
+used by `PlusOneQuadric.lean`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Quadric.lean` (stage 1 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §3.1 (the return
 identity (R)) and §3.2 (the quadric closure (QS)). Everything in this file holds for

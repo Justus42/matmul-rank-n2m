@@ -7,11 +7,21 @@ public import YangBounds.N4Quadric
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E3: (9) for every derivation and the weighted quadrics
+# Stapleton plus one: (9) for every derivation and the weighted quadrics
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §5.1. Template: `erkundung/n2n/lean/paket-n4/N4Quadric.lean` (one derivation, `p = 2`).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: (9) for every derivation and the weighted quadrics, used by
+`PlusOneGeneric.lean`. Needed for the end theorems `stapleton_plus_one_all`, `plus_one_bundle`,
+`three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneQuadric.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §5.1. Template:
+`erkundung/n2n/lean/paket-n4/N4Quadric.lean` (one derivation, `p = 2`).
 
 ## Main results
 

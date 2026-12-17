@@ -8,12 +8,23 @@ public import YangBounds.PlusOneBasis
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E4 (first part): (7w), `dim P = b + l` and the equality case of (10)
+# Stapleton plus one: (7w), `dim P = b + l` and the equality case of (10)
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §4.4 and §5.2. Plan: `erkundung/format-npm/opus-buendelung-stapleton-yang.md` §3.3
-(the weak form (7w) of (7), via Lemma 8 and the first slice `ι₁`).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: (7w), `dim P = b + l` and the equality case of (10), used by
+`PlusOneExclusion.lean` and `ThreeThreeBalance.lean`. Needed for the end theorems
+`stapleton_plus_one_all`, `plus_one_bundle`, `three_three_plus_one_ge_five`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneSlice.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §4.4 and §5.2. Plan:
+`erkundung/format-npm/opus-buendelung-stapleton-yang.md` §3.3 (the weak form (7w) of (7), via Lemma
+8 and the first slice `ι₁`).
 
 ## Results
 

@@ -7,12 +7,22 @@ public import YangBounds.N4Barrier
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E3: return maps, the two-kernel barrier and (10)
+# Stapleton plus one: return maps, the two-kernel barrier and (10)
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §5 and §5.2. Templates: `erkundung/n2n/lean/paket-rechteck/RectFamily.lean` (return maps)
-and `erkundung/n2n/lean/paket-n4/N4Barrier.lean` (barrier, (P_s), (K5)); both for `p = 2`.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: return maps, the two-kernel barrier and (10), used by `PlusOneSlice.lean`.
+Needed for the end theorems `stapleton_plus_one_all`, `plus_one_bundle`,
+`three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneBarrier.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §5 and §5.2. Templates:
+`erkundung/n2n/lean/paket-rechteck/RectFamily.lean` (return maps) and
+`erkundung/n2n/lean/paket-n4/N4Barrier.lean` (barrier, (P_s), (K5)); both for `p = 2`.
 
 Every definition and proof below is a copy of the one named in its docstring, with `Fin 2`
 replaced by `Fin (a + 1)` and `Y = K^m` replaced by `U = Y^a` (`Fin a → Fin m → K`) on the
@@ -38,11 +48,11 @@ and `N4.proportional_of_polar` are about `X` only and are used unchanged.
   `dim 𝒜B(D) ≥ s + 2n − 3`.
 * `kernel_bound` (S1 (10)): `s = dim D_R ≥ 2` implies `s + 2d ≤ a·m + 1`, i.e.
   `k = b − s ≥ 2d − 1`.
-* `gen_two_kernel_barrier`, `gen_multi_kernel_bound`, `gen_kernel_bound`: the same at the
-  generic point `genAlg alg` of `PlusOneGeneric`, for every decomposition with nonzero left
-  forms over every field `K`.
-* `family_comm`, `Fq_family_comm` (S1 (11)): `F_i(E_η e_j) = F_j(E_η e_i)`; `family_zero`:
-  `E_η e₀ = η`.
+* `family_zero`: `E_η e₀ = η`.
+
+The forms at the generic point (`gen_*`) and the symmetry `family_comm` (S1 (11)) of the origin
+were removed in the clean-up round; the generic point enters in `PlusOneExclusion.lean`
+(`gen_general_exclusion`).
 
 Not in this file: the equality case of (10) (`𝒜B(D_R) = B`, so that the `G_i` jointly span
 `U'`); it is needed only for `⟨4,3,m⟩` (stage E5).

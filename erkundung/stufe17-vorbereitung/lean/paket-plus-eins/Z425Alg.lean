@@ -7,10 +7,17 @@ public import YangBounds.RectFamily
 @[expose] public section
 
 /-!
-# Satz Z at a normalized decomposition (stage E5 of the `⟨4,2,5⟩` plan)
+# Satz Z at a normalized decomposition
 
-Exploration package `erkundung/n2n/lean/paket-425/` (outside the project stages, not checked,
-no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: Satz Z at a normalized decomposition of `⟨4,2,5⟩`, used by `A425.lean`. Needed
+for the end theorems `yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/Z425Alg.lean`. Declarations that no end theorem needs were
+removed in the clean-up round; sources, plans, tasks and stage names below refer to that origin.
 
 Source: `erkundung/chatgpt-425-geschlossene-beweisfassung.md`, §2 ((SN), all `A_t ≠ 0`) and
 §6.2 (Satz Z); `erkundung/n2n/opus-bestandsaufnahme-lean-425.md`, §2.1.
@@ -27,9 +34,10 @@ with (SN1) and (SN2), over every field.
 
 ## Main results
 
-* `satzZ_alg`, `satzZ_alg_B`: Satz Z for `⟨d+1, 2, m⟩` with `d + 1 ≥ 3`, `m ≥ d`.
-* `satzZ425_alg`, `satzZ425_alg_B`: for `⟨4,2,5⟩`: `dim M ≤ 3`, resp. `dim M ≤ 2` if `ϑ ∈ B`.
-* `satzZ425_alg_trace`: the form of A4 for `⟨4,2,5⟩`.
+* `satzZ425_alg`: Satz Z for `⟨4,2,5⟩` at a normal form: `dim M ≤ 3`; used by `A425.lean`.
+
+The general forms `satzZ_alg`, `satzZ_alg_B` and the forms `satzZ425_alg_B`,
+`satzZ425_alg_trace` of the origin were removed in the clean-up round.
 -/
 
 namespace SatzZ425

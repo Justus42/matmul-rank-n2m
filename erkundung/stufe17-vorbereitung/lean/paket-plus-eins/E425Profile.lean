@@ -7,10 +7,18 @@ public import YangBounds.Statements
 @[expose] public section
 
 /-!
-# `⟨4,2,5⟩`, stage E1: the profile list at length 31 and the exclusion Q1
+# `⟨4,2,5⟩`: the profile list at length 31 and the exclusion Q1
 
-Exploration package `erkundung/n2n/lean/paket-425/`, stage E1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the profile list at length 31 and the exclusion Q1 for `⟨4,2,5⟩`; first step
+of the `⟨4,2,5⟩` chain. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/E425Profile.lean` (stage E1 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Sources: `erkundung/chatgpt-425-geschlossene-beweisfassung.md` §§2–3 (normal form, profile
 list) and §5 (common kernel of dimension at least two), `erkundung/n2n/opus-bestandsaufnahme-lean-425.md`
@@ -31,11 +39,9 @@ those of `paket-n4`: `s = dim D`, `U = Y/D`, `f_j = f_{w_j} : U → Q` for a com
 * `n425_profile`: for every completion with maximal `rk F_{w₁}` of a normal form of length
   `r ≤ 31` with (SN1), (SN2), the tuple `(s, ρ, l, h, δ)` is one of these rows, with
   `l = rk Lq`, `h = rk Hq` (independent of the completion).
-* `tq_of_profile`: in the profiles 5-4b `(3,5,8,1)` and 5-7 `(4,6,9,0)`: `t = 1`, `q = 2`.
 * `q1_exclusion` (Q1): `s ≥ 1` and `q = 2t` are incompatible at `m = 5`. The proof is the one of
   the prose: `q = 2t` gives `∑_x f_x(U_*) ⊆ I` (`n4_disjoint`), (Qmin) gives
   `dim ∑_x f_x(U_*) ≥ 10 − 5 = 5` (`n4_quad_min`), but `ρ ≤ dim U = 5 − s ≤ 4`.
-* `q1_exclusion_two_one`: the form of the prose, with `t = 1`, `q = 2`.
 
 No `sorry`, no own axiom, no `native_decide`.
 -/

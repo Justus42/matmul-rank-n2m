@@ -8,10 +8,18 @@ public import Mathlib.Algebra.MvPolynomial.Monad
 @[expose] public section
 
 /-!
-# `⟨4,2,5⟩`, stage E4: Satz A
+# `⟨4,2,5⟩`: Satz A
 
-Exploration package `erkundung/n2n/lean/paket-425/`, stage E4 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: Satz A for `⟨4,2,5⟩` and the bound with Satz C as the only hypothesis, used by
+`C425End.lean`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/A425.lean` (stage E4 there). Declarations that no end theorem
+needs were removed in the clean-up round; sources, plans, tasks and stage names below refer to that
+origin.
 
 Sources: `erkundung/chatgpt-425-geschlossene-beweisfassung.md` §7.1 (Satz A: A1–A4) and §6.2
 (Satz Z); `erkundung/n2n/opus-bestandsaufnahme-lean-425.md` §§2, 3.
@@ -44,7 +52,7 @@ lemma, comes from the linking step. See `bericht-e4.md`.
 * `satzA425_core`: no normal form of length 31 with (SN1), (SN2), `dim D = 0` over an infinite
   field. Neither `ρ`, `l`, `h` nor (QuadPolar) are used.
 * `satzA425NF`, `satzA425`: the hypotheses `SatzA425NF` and `SatzA425` of `E425End.lean`.
-* `n425_rank_ge_of_C`, `n425_rank_ge_NF_of_C`: the final statement `32 ≤ R_K(⟨4,2,5⟩)` with
+* `n425_rank_ge_of_C`: the final statement `32 ≤ R_K(⟨4,2,5⟩)` with
   Satz C for 5-6b as the only remaining hypothesis.
 
 No `sorry`, no own axiom, no `native_decide`.

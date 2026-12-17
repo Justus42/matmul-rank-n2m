@@ -13,8 +13,18 @@ public import Mathlib.Tactic.Ring
 /-!
 # Upper bound `R(⟨4, 2, 5⟩) ≤ 32` over every field with `2 ≠ 0`
 
-Exploration package `erkundung/n2n/lean/paket-425-obergrenze/` (outside the project stages, not
-checked, no status). Task: `erkundung/n2n/auftrag-opus-lean-425-obergrenze.md`.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the upper bound `R(⟨4,2,5⟩) ≤ 32` (`Upper4x2x5.rank_four_two_five_le_32`),
+used in `PlusOneFamilySolution.lean` for `rank_four_two_five_eq_32`. Needed for the end theorem
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425-obergrenze/Upper4x2x5.lean`. Declarations that no end theorem
+needs were removed in the clean-up round; sources, plans, tasks and stage names below refer to that
+origin.
+
+Task: `erkundung/n2n/auftrag-opus-lean-425-obergrenze.md`.
 
 ## Source of the algorithm
 

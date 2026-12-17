@@ -8,13 +8,22 @@ public import Mathlib.LinearAlgebra.Dual.Lemmas
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E2: multiplication budget (3), dual space (4), multi-slice dual
+# Stapleton plus one: multiplication budget (3), dual space (4), multi-slice dual
 inclusion (5)
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §4.2 and §4.3. Plan: `erkundung/format-npm/opus-buendelung-stapleton-yang.md` (stage E2,
-the gate).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the multiplication budget (3), the dual space (4) and the multi-slice dual
+inclusion (5), used by `PlusOneSlice.lean`. Needed for the end theorems `stapleton_plus_one_all`,
+`plus_one_bundle`, `three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneDual.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §4.2 and §4.3. Plan:
+`erkundung/format-npm/opus-buendelung-stapleton-yang.md` (stage E2, the gate).
 
 Objects (all for an algorithm `alg` of `⟨d+1, a+1, m⟩` of length `r`, frame of
 `PlusOneFrame.lean`; S1 divides by `u = A_{e₀}`, here `J = u·B` and `ker W = u·𝒦`):

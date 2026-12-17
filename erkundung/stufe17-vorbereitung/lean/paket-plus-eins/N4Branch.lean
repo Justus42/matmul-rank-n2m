@@ -10,8 +10,16 @@ public import YangBounds.N4Relation
 # `⟨4,2,m⟩`: coupling bound (SS/SS6), disjoint images, the common image line (Tline), (Inv),
 the change of basis `x₃ ↦ x₂ + λx₃`, and star invariance (SI)
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 5 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the branch lemmas for `⟨4,2,m⟩` with `m ≤ 9`, used by `N4Small.lean`. Needed
+for the end theorems `yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Branch.lean` (stage 5 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §3.3 (last sentence),
 §4.2 (SS/SS6), §4.3 ((Tline), (Inv), change of basis), §4.4 ((SI)), and the step "both `C_i`

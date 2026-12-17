@@ -8,8 +8,15 @@ public import YangBounds.YangN4Haupt
 /-!
 # The chain lemma: a tight pair of embeddings forces an independent chain of length three
 
-Exploration package `erkundung/n2n/lean/paket-rechteck/`, stage 1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the chain lemma, used by `RectFamily.lean`. Needed for the end theorems
+`yang_plus_one_all`, `plus_one_bundle` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-rechteck/RectChain.lean` (stage 1 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-rechteck-dreierkette.md`, §3.3 (“Aus dem
 engen Paar folgt eine unabhängige Dreierkette”) and the quadric relation (13).

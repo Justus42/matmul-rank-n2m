@@ -6,12 +6,21 @@ public import YangBounds.ThreeThreeLinkA
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ ≥ 6m + 2, stage 3: the row-space bound behind `hgen` of Lemma B
+# ⟨3,3,m⟩ ≥ 6m + 2: the row-space bound behind `hgen` of Lemma B
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/fable-333-plus-eins.md` §5.2, step 1, first
-sentence ("R contains S₀ ⊗ T*, so the image of R in Q ⊗ T* has dimension rk M − 2 dim S₀").
-Task: `erkundung/format-npm/auftrag-opus-lean-333-etappe3.md`, goal 2.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the row-space bound behind `hgen` of Lemma B, used by `ThreeThreeLinkC.lean`.
+Needed for the end theorem `three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeLinkB.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/fable-333-plus-eins.md` §5.2, step 1, first sentence ("R contains S₀ ⊗ T*,
+so the image of R in Q ⊗ T* has dimension rk M − 2 dim S₀"). Task:
+`erkundung/format-npm/auftrag-opus-lean-333-etappe3.md`, goal 2.
 
 ## Result
 

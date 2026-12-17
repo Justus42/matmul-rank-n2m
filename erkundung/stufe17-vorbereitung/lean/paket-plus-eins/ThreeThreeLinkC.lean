@@ -7,10 +7,19 @@ public import YangBounds.ThreeThreeLemmaB
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ ≥ 6m + 2, stage 3: the chart `P = p / p₀` for Lemma B
+# ⟨3,3,m⟩ ≥ 6m + 2: the chart `P = p / p₀` for Lemma B
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Task: `erkundung/format-npm/auftrag-opus-lean-333-etappe3.md`, goal 2.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the chart `P = p / p₀` for Lemma B, used by `ThreeThreeSmall.lean`. Needed for
+the end theorem `three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeLinkC.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Task: `erkundung/format-npm/auftrag-opus-lean-333-etappe3.md`, goal 2.
 
 The generic row of the package is `p = prow = (x₀₀, x₀₁, x₀₂)` (row `0` of `Tg`). Lemma B
 (`ThreeThreeLemmaB.lemmaB`) wants a point `P` with first coordinate `1` over a `K`-algebra `R`
@@ -40,10 +49,10 @@ sends `λ_t` to row `t` of `genMat alg π (p/p₀)` (`rhoL_rowForm`). It kills
 
 ## Fable §6.2 at the generic point
 
-`gen_no_short_decomp`: no decomposition of `⟨3, 3, m⟩` over `K` with all `α_t ≠ 0` has length
-`6m + e`, `e ≤ 1`, when `m ≥ 7`: stage 1 (`gen_e_one_g_mem`), Lemma A (`lemmaA_33_of_alg`),
-`π = piQ S₀`, `genMat_rank_add_le`, `ThreeThreeLemmaB.lemmaB` with `R = K[x][x₀₀⁻¹]`,
-`P = p/p₀`, and `arith_g34`.
+The pieces above are combined in `ThreeThreeSmall.lean` (`gen_no_short_decomp_five_of`, `m ≥ 5`):
+Lemma A (`lemmaA_33_of_alg_five`), `π = piQ S₀`, `genMat_rank_add_le`,
+`ThreeThreeLemmaB.lemmaB` with `R = K[x][x₀₀⁻¹]`, `P = p/p₀`, and `arith_five`. The form for
+`m ≥ 7` of the origin (`gen_no_short_decomp`) was removed in the clean-up round.
 -/
 
 namespace YangBounds

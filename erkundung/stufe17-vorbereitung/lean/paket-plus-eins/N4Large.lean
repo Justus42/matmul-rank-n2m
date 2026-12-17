@@ -9,8 +9,15 @@ public import YangBounds.N4Coupling
 /-!
 # `⟨4,2,m⟩`, `m ≥ 10`: the branches `δ = 0` and `δ = 1`, and `R(⟨4,2,m⟩) ≥ 6m + 2`
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 4 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the bound `R(⟨4,2,m⟩) ≥ 6m + 2` for `m ≥ 10`, used by `N4Small.lean`. Needed
+for the end theorems `yang_plus_one_all`, `plus_one_bundle` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Large.lean` (stage 4 there). Declarations that no end theorem
+needs were removed in the clean-up round; sources, plans, tasks and stage names below refer to that
+origin.
 
 Source: `erkundung/n2n/chatgpt-moonshot-n4-alle-m.md`, §1 last paragraph (`s ≥ 2` for
 `m ≥ 10`), §3 (exclusion of `δ = 0` by varying the maximal-rank direction), §4 (exclusion of
@@ -35,9 +42,8 @@ field, of length `r ≤ 6m + 1`. `D = commonKer alg`, `U = Y/D`, `f_x = fX alg x
   (`s ≥ 2 → dim U_* ≥ 5`): contradiction.
 * `n4_bound_of_alpha_ne_zero`, `n4_bound_algorithm`: every decomposition of `⟨4,2,m⟩`,
   `m ≥ 10`, over any field has length at least `6m + 2`.
-* `n4_rank_ge`: `6m + 2 ≤ R_K(⟨4,2,m⟩)` for `m ≥ 10` (`YangBounds.tensorRank`);
-  `n4_yang_plus_one`: this is one more than the bound `(n + 2) m + (n − 3)` of
-  `yang_theorem_two` at `n = 4`.
+* `n4_rank_ge`: `6m + 2 ≤ R_K(⟨4,2,m⟩)` for `m ≥ 10` (`YangBounds.tensorRank`), one more than
+  the bound `(n + 2) m + (n − 3)` of `yang_theorem_two` at `n = 4`.
 
 No `sorry`, no own axiom, no `native_decide`.
 -/

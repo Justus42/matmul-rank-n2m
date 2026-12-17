@@ -9,11 +9,20 @@ public import Mathlib.Data.Matrix.Mul
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ ≥ 6m + 2, stage 2, part A: Lemma A in an abstract form
+# ⟨3,3,m⟩ ≥ 6m + 2: Lemma A in an abstract form
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/fable-333-plus-eins.md` §5.1 (Lemma A), read
-together with `erkundung/antigravity-gegenlesung-333.md`, check point 3. Task:
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: Lemma A in abstract form, used by `ThreeThreeLinkA.lean`. Needed for the end
+theorem `three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeLemmaA.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/fable-333-plus-eins.md` §5.1 (Lemma A), read together with
+`erkundung/antigravity-gegenlesung-333.md`, check point 3. Task:
 `erkundung/format-npm/auftrag-opus-lean-333-etappe2.md`, part A.
 
 The file imports only Mathlib. It is abstract: no bilinear algorithm occurs.
@@ -36,10 +45,8 @@ The file imports only Mathlib. It is abstract: no bilinear algorithm occurs.
 * `ind_invariant`: under (inv), `ind q t * f ∈ L` for `f ∈ L`. The indicator is a product of
   elements `q y` (one factor per coordinate of another kind), so no separating `x`, no Lagrange
   interpolation in one operator and no infinite field are needed.
-* `lemma_A_split`: `L = {f | ∀ t, ind q t * f ∈ H}`;
-  `lemma_A_iSup`: `L = ⨆ t, (H ⊓ F^{I_t})` with `F^{I_t} = {f | ind q t * f = f}`;
-  `lemma_A_indep`: the coordinate spaces `F^{I_γ}` over the classes `γ` are independent, so the
-  supremum is direct (`L = ⊕_γ (im W_Fᵀ ∩ F^{I_γ})`, Fable §5.1).
+* `lemma_A_split`: `L = {f | ∀ t, ind q t * f ∈ H}`. (The direct-sum form of Fable §5.1,
+  `lemma_A_iSup` and `lemma_A_indep` in the origin, was removed in the clean-up round.)
 * `extend_splitSubK`: for `H = extend Hk` the space `{f | ∀ t, ind q t * f ∈ H}` is
   `extend {g | ∀ t, ind q t * g ∈ Hk}`, so `L` is defined over `K`.
 * `lemma_A`: for a `K`-linear injective `Wt : E_K → K^ι` (later `W_Kᵀ`) with an `F`-linear

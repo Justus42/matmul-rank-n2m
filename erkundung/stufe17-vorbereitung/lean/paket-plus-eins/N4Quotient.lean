@@ -8,8 +8,16 @@ public import YangBounds.N4Basis
 /-!
 # `⟨4,2,m⟩`: the quotient `U = Y/D`, the star bound (S_t) and the counting facts (Zahl)
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 2 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the quotient `U = Y/D`, the star bound and the counting facts for `⟨4,2,m⟩`.
+Needed for the end theorems `yang_plus_one_all`, `stapleton_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Quotient.lean` (stage 2 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §2.2, last three
 paragraphs (`U = Y/D`, `f_i`, `N_U`, `I`, `q`, `M`, `t`, the star image, (S_t), (S), (Zahl)).
@@ -19,9 +27,8 @@ paragraphs (`U = Y/D`, `f_i`, `N_U`, `I`, `q`, `M`, `t`, the star image, (S_t), 
 For a family `F : Fin d → V → Q`:
 * `kerD F = ⋂ ker F_i` (the prose `D`), and for a subspace `D ≤ kerD F` the maps
   `qF F D hD i : V/D → Q` with `F_i = f_i ∘ π` (the prose `f_i`);
-* `kerD_qF`: for `D = kerD F` the `f_i` have common kernel `0`; `range_comb_qF`, `rkComb_qF`,
-  `range_qF`:
-  single and combination ranks are kept; `range_sumMap_qF`, `range_skewExt_qF`: `im L` and
+* `kerD_qF`: for `D = kerD F` the `f_i` have common kernel `0`; `range_qF`: single ranks are
+  kept; `range_sumMap_qF`, `range_skewExt_qF`: `im L` and
   `im H` are kept (prose "Die auf U³ induzierte Abbildung H̃ … hat Rang h");
 * `ker_qF`, `finrank_ker_qF`: `N_U = N/D`, `dim N_U = dim N − dim D`; `sCore_qF`: `δ` is kept.
 
@@ -39,7 +46,7 @@ For a family `F : Fin (e + 2) → V → Q` with `F 0` in the role of the prose `
 ## The quotient of the decomposition
 
 `U = Y / commonKer alg` does not depend on a basis, and `fX alg x : U → Q` is induced by `F_x` for
-every `x ∈ X` (`fX_eq_qF`: for a completion these are the `qF` above).
+every `x ∈ X`; for a completion these are the `qF` above.
 
 ## The case `n = 4`
 
@@ -47,7 +54,7 @@ every `x ∈ X` (`fX_eq_qF`: for a completion these are the `qF` above).
 `r ≤ 6m + 1` and every completion `(x₀, w_1, w_2, w_3)` of `x₀` to a basis, with
 `F_j = F_{w_j}` and `f_j = f_{w_j}`: the ranks on `U` are those on `Y`, and
 `2ρ + δ + t ≤ h`, `3ρ + 2δ + l ≤ 2h`, `3ρ + 2δ ≤ l + 6`, `l ≤ m + 1`,
-`m − ρ − 2δ ≤ s ≤ m − ρ`, `dim N_U = dim U − ρ ≤ 2δ`; `n4_count_gen` at the generic point.
+`m − ρ − 2δ ≤ s ≤ m − ρ`, `dim N_U = dim U − ρ ≤ 2δ`.
 Here `ρ = rk F_{w_1}` for the chosen completion; the maximality of `ρ` is not used.
 -/
 

@@ -8,11 +8,20 @@ public import Mathlib.LinearAlgebra.Dual.Lemmas
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ ≥ 6m + 2, stage 4: Astra §3, the case of constant factors (§3.3)
+# ⟨3,3,m⟩ ≥ 6m + 2: Astra §3, the case of constant factors (§3.3)
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/codex-astra-333-m5-m6.md` (Astra), §3.
-Task: `erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`, goal 3.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: Astra §3, the case of constant factors, used by `ThreeThreeDichotomy.lean`.
+Needed for the end theorem `three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeRowsOne.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/codex-astra-333-m5-m6.md` (Astra), §3. Task:
+`erkundung/format-npm/auftrag-opus-lean-333-etappe4.md`, goal 3.
 
 Conventions of `ThreeThreeLemmaB`: `D_t = π ∘ Φ_t` on `V* ⊗ V = K^{3×3}`, `Q` the target of `π`.
 

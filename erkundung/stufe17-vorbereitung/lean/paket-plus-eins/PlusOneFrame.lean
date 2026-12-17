@@ -6,11 +6,21 @@ public import YangBounds.YangN4Haupt
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E1: the frame with `p = a + 1` inner rows
+# Stapleton plus one: the frame with `p = a + 1` inner rows
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §3. Plan: `erkundung/format-npm/opus-buendelung-stapleton-yang.md` (stage E1).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the frame with `p = a + 1` inner rows and the common kernel `commonKer`,
+shared by the Stapleton files. Needed for the end theorems `stapleton_plus_one_all`,
+`plus_one_bundle`, `three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneFrame.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §3. Plan:
+`erkundung/format-npm/opus-buendelung-stapleton-yang.md` (stage E1).
 
 This file carries the objects of `lean/YangBounds/YangN4Haupt.lean` (sections `Objects`,
 `Basics`, `Lemma8`, `Lemma15`) from `⟨d+1, 2, m⟩` over to `⟨d+1, a+1, m⟩`. Every definition and
@@ -27,12 +37,15 @@ multiplied by `u` instead, as in Yang's file: `J = u·B = range (φ 0)`, `ker W 
 
 * `SN1`: `u` has no zero entry; `SN2`: for `v ≠ 0` the vectors `A_{e_0} B_v, …, A_{e_d} B_v`
   are linearly independent (S1 (SN) for the constant points `e_i`, for every right matrix `v`).
-* `G1`–`G5`, `finrank_J` (`dim J = a·m`), `finrank_Kbar`.
+* `G1`–`G5`, `finrank_J` (`dim J = a·m`).
+* `commonKer`: the common kernel `D_R` of `F_1, …, F_d` on `U` (moved here in the clean-up round
+  from `PlusOneBasis.lean` and `PlusOneBarrier.lean` of the origin, where it was defined twice).
 * `lemma8`: `dim ∑_i f_i(S) ≥ dim S + d` for every subspace `S ≠ 0` of `K^{(a+1)×m}`.
 * `lemma14`: `ρ ≥ d` if `d ≤ a·m` (S1 (1), first half).
 
-Not in this file (gap of stage E1, see the report): the existence of a normalised algorithm
-(Yang's Lemma 6 `exists_normalized`, with `p` rows) and the basis invariance of `l, h, D_R, ρ`.
+Not in this file: the basis invariance of `l, h, D_R, ρ` (`PlusOneBasis.lean`). The package
+works at the generic point of `PlusOneGeneric.lean` and does not use a normalisation in the
+style of Yang's Lemma 6.
 -/
 
 namespace YangBounds

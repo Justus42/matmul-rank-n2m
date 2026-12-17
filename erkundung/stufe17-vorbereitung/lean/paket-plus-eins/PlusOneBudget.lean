@@ -6,12 +6,21 @@ public import YangBounds.YangN4Haupt
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E2 (abstract part): the multiplication budget (3)
+# Stapleton plus one: the multiplication budget (3)
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(called S1 below), §4.2, inequality (3). Plan: `erkundung/format-npm/opus-buendelung-stapleton-yang.md`
-(stage E2).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the multiplication budget (3) in abstract form, used by `PlusOneDual.lean`.
+Needed for the end theorems `stapleton_plus_one_all`, `plus_one_bundle`,
+`three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneBudget.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (called S1 below), §4.2,
+inequality (3). Plan: `erkundung/format-npm/opus-buendelung-stapleton-yang.md` (stage E2).
 
 Everything here is abstract: `V` is a finite-dimensional commutative `K`-algebra (later the
 coordinate space `Fin r → K` with the pointwise product, i.e. Hadamard products), products of

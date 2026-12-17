@@ -8,8 +8,16 @@ public import YangBounds.N4Quadric
 /-!
 # `⟨4,2,m⟩`: the two-kernel barrier (I1) and the multi-kernel bound (P_s)
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the two-kernel barrier and the multi-kernel bound for `⟨4,2,m⟩`; also used by
+`PlusOneBarrier.lean`. Needed for the end theorems `yang_plus_one_all`, `stapleton_plus_one_all`,
+`plus_one_bundle`, `rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Barrier.lean` (stage 1 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §3.1 (the return maps
 `E_y`, (S_y)) and §3.4 ((I1), (P7), (P_s), (K5)).
@@ -35,7 +43,7 @@ All results hold for arbitrary `n = d + 1`; for `n = 4` the bounds are the prose
 * `multi_kernel_bound` (prose (P_s)): for `D' ≤ D` with `s = dim D' ≥ 2`,
   `dim (𝒜 ⊙ b(D')) ≥ s + 2n − 3`.
 * `kernel_bound` (prose (K5)): `s = dim D ≥ 2` implies `s ≤ m − (2n − 3)`.
-* `n4_two_kernel_barrier`, `n4_multi_kernel_bound`, `n4_kernel_bound`: the case `n = 4` at
+* `n4_multi_kernel_bound`, `n4_kernel_bound`: the case `n = 4` at
   the generic point of an arbitrary decomposition over an arbitrary field `K`, with the
   prose's numbers `s + 5` and `s ≤ m − 5`.
 

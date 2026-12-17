@@ -9,8 +9,16 @@ public import Mathlib.Data.Sym.Card
 /-!
 # Square formats `⟨n,2,n⟩`: the algebraic core of Satz C for every `n`
 
-Exploration package `erkundung/n2n/lean/paket-quadrat/`, stage 2 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the algebraic core of Satz C for every `n`, used at the generic point of
+`SquareGeneric.lean`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-quadrat/SquareKern.lean` (stage 2 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Sources: the proof proposal `erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md`, §2.2
 (polar return identity (9)), §2.3 (dimension of the quadrics, (10), (11)) and §2.4 (the quadric

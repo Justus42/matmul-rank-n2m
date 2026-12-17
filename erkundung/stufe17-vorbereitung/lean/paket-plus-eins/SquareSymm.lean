@@ -7,8 +7,16 @@ public import YangBounds.SquareEquality
 /-!
 # Square formats `⟨n,2,n⟩`: the common kernel forces a symmetry `E`, `μ`
 
-Exploration package `erkundung/n2n/lean/paket-quadrat/`, stage 1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: from the common kernel to the symmetry `E`, `μ`; input to the generic point of
+`SquareGeneric.lean`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-quadrat/SquareSymm.lean` (stage 1 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md`, §2.1
 (“Der Isomorphismus E aus dem gemeinsamen Kern”), and the building plan

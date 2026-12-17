@@ -7,10 +7,16 @@ public import Mathlib.RingTheory.Nullstellensatz
 @[expose] public section
 
 /-!
-# The bilinear dimension bound (stage E6 of the `⟨4,2,5⟩` plan)
+# The bilinear dimension bound
 
-Exploration package `erkundung/n2n/lean/paket-425/` (outside the project stages, not checked,
-no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the bilinear dimension bound, used by `Z425.lean`. Needed for the end theorems
+`yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/Bilinear425.lean`. Declarations that no end theorem needs were
+removed in the clean-up round; sources, plans, tasks and stage names below refer to that origin.
 
 Source: `erkundung/chatgpt-425-geschlossene-beweisfassung.md`, §6.1, third auxiliary lemma, and
 the route sketched in `erkundung/n2n/opus-bestandsaufnahme-lean-425.md`, §2.3.
@@ -44,8 +50,8 @@ The Segre ring is `T = A ⧸ ker segre`; it is noetherian.
 
 * `exists_coeffs_zero`: the coordinate form (step 1 to 3).
 * `exists_ne_zero_bilin_eq_zero_fin`: for `β : k^p →ₗ k^q →ₗ k^N`.
-* `exists_ne_zero_bilin_eq_zero`: for finite-dimensional `V`, `W`, `U`.
-* `format_three_four_five`, `format_four_four_six`: the two formats used in Satz Z.
+* `exists_ne_zero_bilin_eq_zero`: for finite-dimensional `V`, `W`, `U`; used in Satz Z
+  (`Z425.lean`).
 -/
 
 open MvPolynomial

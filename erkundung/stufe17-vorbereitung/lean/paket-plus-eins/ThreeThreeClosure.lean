@@ -7,10 +7,20 @@ public import Mathlib.Algebra.MvPolynomial.PDeriv
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ plus one, stage 1: the higher closure (AS) in every degree and characteristic
+# ⟨3,3,m⟩ plus one: the higher closure (AS) in every degree and characteristic
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/fable-333-plus-eins.md` (Fable), §4.3.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the higher closure (AS), used by `ThreeThreeEquality.lean` and
+`ThreeThreeLinkA.lean`. Needed for the end theorem `three_three_plus_one_ge_five`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeClosure.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/fable-333-plus-eins.md` (Fable), §4.3.
 
 Fable works with homogeneous forms `Π` in three variables evaluated at `a(x₀), a(x₁), a(x₂)`.
 Here the forms are dehomogenised at `x₀ = e₀`: a relation is a polynomial `Π` in two variables
@@ -30,8 +40,10 @@ of total degree `≤ k + 1` with `Π(q₁, q₂) ⊙ v = 0`, `v ∈ C_k`. The st
   `(q_c ∂_c Π)(q)⊙v = u⊙b(ε'_c)`; `W` kills `Asp·J`, and (E2) with the two rows `w_i` forces
   `ε_c = 0`, i.e. `(∂_c Π)(q₁, q₂) ⊙ v = 0`.
 * `higherClosure_gen`: (AS) of `ThreeThreeHalf` holds at the generic point, in every degree and
-  every characteristic; `gen_half_g_le_two'` is the half `g ≤ 2` without that hypothesis, and
-  `gen_e_one_g_mem` the intermediate stage of Fable §9: `e = 1` and `g ∈ {3, 4}` for `m ≥ 6`.
+  every characteristic; `gen_half_g_le_two'` is the half `g ≤ 2` without that hypothesis. The
+  intermediate stage of Fable §9 (`e = 1`, `g ∈ {3, 4}`) is `gen_e_one_g_mem_five`
+  (`ThreeThreeEquality.lean`, `m ≥ 5`); the form `gen_e_one_g_mem` for `m ≥ 6` of the origin
+  was removed in the clean-up round.
 
 No `sorry`, no own axiom, no `native_decide`.
 -/

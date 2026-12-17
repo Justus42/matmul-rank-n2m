@@ -6,10 +6,18 @@ public import YangBounds.T425Transporter
 @[expose] public section
 
 /-!
-# `⟨4,2,5⟩`, stage E3: transfer of `s`, `ρ`, `l`, `h` and the new choice of the base point
+# `⟨4,2,5⟩`: transfer of `s`, `ρ`, `l`, `h` and the new choice of the base point
 
-Exploration package `erkundung/n2n/lean/paket-425/`, stage E3 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: transfer of `s`, `ρ`, `l`, `h` to a new base point, used by `T425Generic.lean`
+and `C425Satz.lean`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/T425Transfer.lean` (stage E3 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Sources: `erkundung/chatgpt-425-geschlossene-beweisfassung.md` §2 (L1), §7.3 C2 („Falls
 nötig, wird der Basispunkt hier neu gewählt. Dies lässt die Voraussetzungen `l = dim P − 5 = 6`
@@ -26,27 +34,26 @@ base-point free (`T425Transporter.lean`). `ρ` and `h` are not, but at length 31
 determined by `s` and `l`:
 
 * `satzA425_premises`: under (SN1), (SN2), `s = 0` gives `ρ = 3` and `(l, h) ∈ {(5,8), (6,9)}`
-  (profile list, `satzA425_profile`). So `SatzA425At alg ↔ (s ≠ 0)` (`satzA425At_iff`).
+  (profile list, `satzA425_profile`). So `SatzA425At alg ↔ (s ≠ 0)`.
 * `satzC425_premises`: under (SN1), (SN2), (QuadPolar), `s = 1` and `l = 6` give `ρ = 3` and
   `h = 9`: the profile list leaves 5-6b and 5-7, and Q1 excludes 5-7. So
   `SatzC425At alg ↔ ¬(s = 1 ∧ l = 6)` (`satzC425At_iff`).
 
 ## Main results
 
-* `satzA425At_of_rebase`, `satzC425At_of_rebase`: the hypotheses at an admissible base point
-  `S e₀` imply them at `e₀`.
+* `satzC425_premises_rebase`: `s = 1` and `l = 6` carry over to an admissible base point
+  `S e₀`, and there `ρ = 3`, `h = 9`.
 * `exists_admissible`, `exists_admissible_not_mem`: over an infinite field there is an
   admissible point (`a(x₀)` without zero coordinate) outside the zero set of any nonzero
   polynomial function, or outside any proper subspace.
-* `exists_rebase`, `exists_rebase_not_mem`: the corresponding normal form at the new base
-  point, with (SN1), (SN2), (QuadPolar).
-* `satzA425At_of_forall_rebase`, `satzC425At_of_forall_rebase`,
-  `satzC425At_of_forall_rebase_not_mem`, `satzC425At_of_forall_rebase_poly_not_mem` (**the
-  interface for Satz A and Satz C**): to prove the hypothesis at a normal form, it suffices to
-  prove it at all admissible base points outside the zero set of a nonzero polynomial, outside
-  a proper subspace such as `X′` of C2, or both (`exists_poly_not_mem`).
-* `satzC425NF_of_rebase_not_mem`: the normal-form form of Satz C from the statement at base
-  points outside a proper subspace that may depend on the normal form.
+* `exists_rebase_not_mem`: the corresponding normal form at a new base point outside a proper
+  subspace, with (SN1), (SN2), (QuadPolar).
+* `satzC425NF_of_rebase_not_mem` (**the interface for Satz C**, used by `C425Satz.lean`): the
+  normal-form form of Satz C from the statement at base points outside a proper subspace (such
+  as `X′` of C2) that may depend on the normal form.
+
+The other transfer statements of the origin (`satzA425At_of_rebase`, the `…_of_forall_rebase`
+forms, `exists_rebase`, `exists_poly_not_mem`) were removed in the clean-up round.
 
 No `sorry`, no own axiom, no `native_decide`.
 -/

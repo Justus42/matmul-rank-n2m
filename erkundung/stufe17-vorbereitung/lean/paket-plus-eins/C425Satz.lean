@@ -7,10 +7,18 @@ public import YangBounds.C425Koszul
 @[expose] public section
 
 /-!
-# `⟨4,2,5⟩`, stage E2: Satz C for the profile 5-6b
+# `⟨4,2,5⟩`: Satz C for the profile 5-6b
 
-Exploration package `erkundung/n2n/lean/paket-425/`, stage E2 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: Satz C for the profile 5-6b, used by `C425End.lean`. Needed for the end
+theorems `yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/C425Satz.lean` (stage E2 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: `erkundung/chatgpt-425-geschlossene-beweisfassung.md` §7.3 (C1–C6), restricted to
 the case that Q1 leaves open (`erkundung/n2n/chatgpt-gegenlesung-q1-425.md` §5). The
@@ -33,8 +41,7 @@ return map `E = retE` is defined by `b(E x) = μ ⊙ a(x)` (prose §4.1). `y′`
 * `satzC425NF_holds`, `satzC425_holds`: the hypotheses `SatzC425NF` and `SatzC425` of
   stage E1 hold. The new base point outside `X′` comes from stage E3
   (`satzC425NF_of_rebase_not_mem`); there `h = 9` (`satzC425_premises_rebase`), which
-  contradicts `h ≥ 10`.
-* `n425_rank_ge_of_satzA`: `32 ≤ R_K(⟨4,2,5⟩)` with `SatzA425` as the only hypothesis.
+  contradicts `h ≥ 10`. `C425End.lean` combines `satzC425_holds` with Satz A.
 
 No `sorry`, no own axiom, no `native_decide`.
 -/

@@ -8,8 +8,16 @@ public import YangBounds.SatzC444Kern
 /-!
 # Rectangular formats `⟨n,2,m⟩`: the polar return identity (R) and the end step (14)
 
-Exploration package `erkundung/n2n/lean/paket-rechteck/`, stage 1 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the polar return identity (R) and the end step (14) with `m` columns, used by
+`RectGeneric.lean`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-rechteck/RectKern.lean` (stage 1 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-rechteck-dreierkette.md`, §3.1 (the identity
 (R) for an embedding `E`) and §3.4 (the contradiction (14), also in characteristic 2).

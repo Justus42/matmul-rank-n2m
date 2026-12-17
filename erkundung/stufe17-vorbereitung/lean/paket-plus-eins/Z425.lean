@@ -10,10 +10,16 @@ public import Mathlib.LinearAlgebra.Matrix.ToLin
 @[expose] public section
 
 /-!
-# Satz Z (stage E5 of the `⟨4,2,5⟩` plan): trace lemma, zero divisors, Satz Z over any field
+# Satz Z: trace lemma, zero divisors, Satz Z over any field
 
-Exploration package `erkundung/n2n/lean/paket-425/` (outside the project stages, not checked,
-no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: Satz Z over any field, used by `Z425Alg.lean`. Needed for the end theorems
+`yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/Z425.lean`. Declarations that no end theorem needs were
+removed in the clean-up round; sources, plans, tasks and stage names below refer to that origin.
 
 Source: `erkundung/chatgpt-425-geschlossene-beweisfassung.md`, §6.1 (trace lemma, bilinear
 bound) and §6.2 (Satz Z, steps Z0 to Z6); `erkundung/n2n/opus-bestandsaufnahme-lean-425.md`,
@@ -29,19 +35,18 @@ coordinatewise product `⊙` is the product `*` of `Fin r → k`. `B = b(Y)` is 
 
 ## Main results
 
-* `trace_lemma`, `trace_lemma_dot`: the trace lemma (Spurlemma) for `X* × X` and for
-  `k^n × k^n` with the dot product.
 * `zd_structure` (Z1–Z2), `zd_unique` (Z4): the structure of a zero divisor and the uniqueness of
   its multiplier line.
 * `satzZ_closed`, `satzZ_closed_B`: Satz Z over an algebraically closed field, for abstract
   `X`, `Y` (Z0 and Z1–Z6).
 * `exists_ne_zero_mulVec_of_map`: a linear system over `F` with a nonzero solution over an
   extension field has a nonzero solution over `F` (the descent used below).
-* `satzZ`, `satzZ_B`: Satz Z over every field `F`, for `X = F^n`, `Y = F^m`; the proof extends
+* `satzZ`: Satz Z over every field `F`, for `X = F^n`, `Y = F^m`; the proof extends
   scalars to `AlgebraicClosure F` and uses `satzZ_closed`.
-* `satzZ_trace`: the form needed in Satz A (A4): no injective `M : F^n → F^r` with
-  `M(ξ) ⊙ a(x) ∈ B` whenever `ξ ⬝ x = 0`, if `m + 3 ≤ 2n`.
-* `satzZ425`, `satzZ425_B`, `satzZ425_trace`: the case `(n, m) = (4, 5)`.
+* `satzZ425`: the case `(n, m) = (4, 5)`, used by `Z425Alg.lean`.
+
+The trace lemma and the forms `satzZ_B`, `satzZ_trace` (A4) and their `⟨4,2,5⟩` cases of the
+origin were removed in the clean-up round.
 -/
 
 namespace SatzZ425

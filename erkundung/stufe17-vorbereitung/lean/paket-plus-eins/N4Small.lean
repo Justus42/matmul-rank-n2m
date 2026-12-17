@@ -10,8 +10,17 @@ public import YangBounds.YangN3Teil2
 /-!
 # `⟨4,2,m⟩` for `m = 6, 7, 8, 9`: the case analysis and the final statement
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 5 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the bound `6m + 2 ≤ R(⟨4,2,m⟩)` for every `m ≥ 6` (`n4_rank_ge_six`), the
+case `n = 4`, `m ≥ 6` of `yang_plus_one_all` in `PlusOneFamilySolution.lean`; also imported by
+`E425Profile.lean`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32`
+(`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Small.lean` (stage 5 there). Declarations that no end theorem
+needs were removed in the clean-up round; sources, plans, tasks and stage names below refer to that
+origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §§5–6 (the case
 trees for `m = 6, …, 9`), with the case table of `erkundung/n2n/fable-gesamtlesung-n4.md`.

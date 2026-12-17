@@ -8,8 +8,16 @@ public import YangBounds.N4Pencil
 /-!
 # `⟨4,2,m⟩`: defect balance (Def), pencil bound (BS), `δ ≤ 2` and `δ ≤ 1`
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 3 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the defect balance, the pencil bound and the bounds on `δ` for `⟨4,2,m⟩`.
+Needed for the end theorems `yang_plus_one_all`, `stapleton_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Defect.lean` (stage 3 there). Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §4.1, second and
 third paragraph ((Def), (BS), `δ ≤ 2`), and §5.4 (exclusion of `δ = 2`, (D1)); the pencil
@@ -36,10 +44,9 @@ For a family `f_1, f_2, f_3 : U → Q` (Lean: `f 0, f 1, f 2`) let `N = ker f_1`
   (the argument of §5.4);
 * `pencil_bound`, `pencil_eq_zero`: the same under the hypothesis that no combination of the
   `f_i` has larger rank than `f_1`, over an infinite field;
-* `n4_mp`, `n4_mp_mix`, `n4_defect_balance`, `n4_pencil_bound`: (MP), (MPmix), (Def), (BS) for
+* `n4_pencil_bound`: (BS) for
   `f_j = f_{w_j}` on `U = Y/D` for a completion `(x₀, w_1, w_2, w_3)` with maximal `rk F_{w_1}`;
-* `n4_delta_le_two`, `n4_delta_le_one`: `δ ≤ 2` and (D1) `δ ≤ 1` for such a completion, with
-  `r ≤ 6m + 1`; `n4_delta_le_one_gen` at the generic point;
+* `n4_delta_le_one`: (D1) `δ ≤ 1` for such a completion, with `r ≤ 6m + 1`;
 * `exists_maxRank_completion`: a completion with maximal `rk F_{w_1}` exists.
 -/
 

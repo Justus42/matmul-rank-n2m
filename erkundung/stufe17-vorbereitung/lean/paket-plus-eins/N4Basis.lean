@@ -9,8 +9,16 @@ public import YangBounds.Lemma13Prime
 /-!
 # `⟨4,2,m⟩`: star maps `F_x` and bases of `X` with fixed `x₀`
 
-Exploration package `erkundung/n2n/lean/paket-n4/`, stage 2 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: star maps and bases of `X` for `⟨4,2,m⟩`; also used by `PlusOneBasis.lean`.
+Needed for the end theorems `yang_plus_one_all`, `stapleton_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-n4/N4Basis.lean` (stage 2 there). Declarations that no end theorem
+needs were removed in the clean-up round; sources, plans, tasks and stage names below refer to that
+origin.
 
 Source: the proof proposal `erkundung/n2n/chatgpt-n4-beweisfassung.md`, §2.1 (the star maps
 `F_x`, the completion of `x₀` to a basis `x₀, x₁, …, x_d`) and §2.2 (the ranks `l`, `h`);

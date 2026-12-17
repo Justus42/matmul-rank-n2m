@@ -355,3 +355,132 @@ Lauf als eigener Commit dazu; er ändert keine Datei der Bauliste.
 - Nichts unter `lean/` geändert; alle bisherigen Pakete unverändert.
 - Verbrauch: eine Sitzung von etwa einer halben Stunde Wanduhr (ab 21:52 UTC), keine Subagenten, keine
   Fremdmodell-Anfragen.
+
+## Kopfkommentare
+
+Auftrag: `erkundung/stufe17-vorbereitung/auftrag-opus-kopfkommentare.md`. Gelesen wurden nur
+`CLAUDE.md`, der Auftrag, dieser Bericht, die Dateien unter
+`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/` und für Bau und Actions der Workflow
+`.github/workflows/erkundung-n2n.yml`. `PROTOKOLL.md`, `STATUS.md` und `LOG.md` wurden nicht gelesen.
+
+### Lesestand
+
+- Erster Commit auf `main` (Erst-Eltern-Linie), der den Auftrag enthält:
+  `2b786f73e7b022dd7d963f1538e2cfb9e0579e65` (Merge von #1429). Der Auftrag selbst entstand in
+  `752e665d80c41a2fba685e9c1ccd03deacb81453` („Zwei Auftraege an Claude Code: Kopfkommentare und
+  Roentgenbild“). Dieser Commit liegt auf dem Zweig von #1429 und enthält das Paket noch nicht.
+- Gearbeitet auf `2b786f73`, Zweig `claude/kopfkommentare-plus-eins`, Pull Request #1430.
+
+### Was geändert wurde
+
+Nur Kommentare und Docstrings (`/-! … -/`, `/-- … -/`, `--`) in den 64 `.lean`-Dateien des
+Pakets. `comparatorPlusOneFamily.json`, Bauliste und Abgleich sind unverändert. Jede Datei beginnt
+weiter mit `module`. Die größte Datei hat jetzt 868 Zeilen (`N4Branch.lean`).
+
+1. **Kopf jedes Moduls.** In den 62 übernommenen Dateien wurde der Satz „Exploration package
+   `erkundung/…/paket-…/` … no status“ per Skript ersetzt. An seiner Stelle stehen drei Absätze:
+   - „Package `paket-plus-eins` …, outside the project stages, not checked, no status.“
+   - „Role in this package: …“: was das Modul liefert und welche Datei des Pakets es braucht
+     (aus den `import`-Zeilen). Dazu die Endsätze, für die es gebraucht wird (Spalte „gebraucht
+     für“ der Tabelle oben).
+   - „Origin: `erkundung/…/paket-…/<Datei>.lean` (stage … there)“. Dieser Absatz sagt auch, dass
+     Deklarationen in der Aufräumrunde entfernt wurden und dass Quellen, Pläne, Aufträge und
+     Stufennamen darunter die Herkunft meinen.
+
+   Aus den Titeln wurde die Stufenangabe des alten Pakets entfernt („, stage E3:“ → „:“).
+   `PlusOneFamilyStatements.lean` und `PlusOneFamilySolution.lean` bekamen ebenfalls einen
+   Rollenabsatz. Ihre Liste der früheren Aussagen- und Lösungsdateien ist jetzt als Herkunft
+   gekennzeichnet („files of earlier packages, not part of this package“). In der
+   Aussagen-Datei änderte sich nur der Kommentar vor `## The notion`; der Block der gemeinsamen
+   Definitionen blieb unverändert.
+2. **Verweise auf entfernte Deklarationen.** Ein Skript hat alle Kommentare gegen die Liste
+   „Entfernte Deklarationen“ dieses Berichts und gegen die entfallenen Dateien geprüft. Jeder
+   Treffer wurde von Hand behandelt: Er wurde gestrichen, auf die verbliebene Deklaration
+   umgestellt oder ausdrücklich als Herkunft markiert („of the origin … removed in the clean-up
+   round“). Betroffen sind die Abschnitte „Main results“ bzw. „Results“ in `A425`,
+   `Bilinear425`, `C425Satz`, `E425End`, `E425Profile`, `N4Barrier`, `N4Coupling`, `N4Defect`,
+   `N4Large`, `N4Pencil`, `N4Quotient`, `PlusOneBarrier`, `PlusOneBasis`, `PlusOneExclusion`,
+   `PlusOneFrame`, `PlusOneLast`, `RectEnd`, `SquareEnd`, `T425Transfer`, `ThreeThreeClosure`,
+   `ThreeThreeLemmaA`, `ThreeThreeLemmaB`, `ThreeThreeLinkA`, `ThreeThreeLinkC`,
+   `ThreeThreeSmall`, `Z425` und `Z425Alg`. In `ThreeThreeSmall` wurden außerdem zwei
+   Docstrings angepasst (`lemmaA_33_of_alg_five`, `arith_five`).
+
+   Der Kopf von `PlusOneNormal.lean` ist neu geschrieben. Die Datei enthält nur noch die
+   Variablen `Var d a`, die generischen Matrizen `matS`, `matT`, die Abbildung `lmap` und drei
+   Hilfslemmas. Die Normalisierung (`exists_normalized`) ist entfernt, der alte Kopf beschrieb
+   sie aber noch als Ergebnis.
+
+   Nach der Änderung findet das Skript keinen Verweis auf eine entfernte Deklaration oder Datei
+   mehr, der nicht als Herkunft gekennzeichnet ist. `Kbar`, `finrank_Kbar` und `exists_normalized`
+   in `SquareEquality`, `RectEquality` und `PlusOneNormal` meinen die gleichnamigen Sätze von
+   `YangN4Haupt` im Hauptbaum, die es weiter gibt.
+
+Geänderte Dateien (alle unter `erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`): `A425`,
+`Bilinear425`, `C425End`, `C425Koszul`, `C425Satz`, `E425End`, `E425Profile`, `N4Barrier`,
+`N4Basis`, `N4Branch`, `N4Coupling`, `N4Defect`, `N4Large`, `N4Pencil`, `N4Quadric`,
+`N4Quotient`, `N4Relation`, `N4Short`, `N4Small`, `PlusOneBarrier`, `PlusOneBasis`,
+`PlusOneBudget`, `PlusOneDual`, `PlusOneEnd`, `PlusOneExclusion`, `PlusOneFamilySolution`,
+`PlusOneFamilyStatements`, `PlusOneFrame`, `PlusOneGeneric`, `PlusOneLast`, `PlusOneNormal`,
+`PlusOneQuadric`, `PlusOneSlice`, `RectChain`, `RectEnd`, `RectEquality`, `RectFamily`,
+`RectGeneric`, `RectKern`, `SquareEnd`, `SquareEquality`, `SquareGeneric`, `SquareKern`,
+`SquareSymm`, `T425Generic`, `T425Rebase`, `T425Transfer`, `T425Transporter`,
+`ThreeThreeBalance`, `ThreeThreeChain`, `ThreeThreeClosure`, `ThreeThreeDichotomy`,
+`ThreeThreeEquality`, `ThreeThreeHalf`, `ThreeThreeLemmaA`, `ThreeThreeLemmaB`,
+`ThreeThreeLinkA`, `ThreeThreeLinkB`, `ThreeThreeLinkC`, `ThreeThreeRowsOne`,
+`ThreeThreeSmall`, `Upper4x2x5`, `Z425`, `Z425Alg` (je `.lean`; 64 Dateien). Neu:
+`erkundung/stufe17-vorbereitung/kopfkommentare/strip_comments.py`, `vergleich.sh`,
+`ausgabe-vergleich.txt`.
+
+Nicht geändert: die Verweise auf Prosaquellen, Pläne und Aufträge unter `erkundung/`. Sie
+liegen außerhalb des Pakets, sind aber durch den Origin-Absatz als Herkunft gekennzeichnet.
+Ebenso die Verweise auf Module des Hauptbaums (`YangN4Haupt`, `SatzC444Kern` u. a.), die das
+Paket importiert.
+
+### Nachweis, dass sich kein Code geändert hat
+
+`kopfkommentare/strip_comments.py` entfernt aus einer Lean-Datei alle `--`-Zeilenkommentare und
+alle geschachtelten `/- … -/`-Blöcke, also auch Docstrings und Modul-Docstrings.
+Zeichenketten `"…"` werden dabei unverändert übernommen. Danach werden Leerzeichen am Zeilenende
+und leere Zeilen gestrichen. `kopfkommentare/vergleich.sh <alt> <neu>` wendet das auf jede
+`.lean`-Datei des Pakets in beiden Fassungen an. Andere Dateien übernimmt es unverändert. Dann
+ruft es `diff -r` auf. Gegenprobe: Ein geändertes Codezeichen in `C425End.lean` erzeugt eine
+`diff`-Zeile.
+
+Ausgabe (`kopfkommentare/ausgabe-vergleich.txt`, alt = `2b786f73`, neu = Kopf des Zweigs mit
+allen Lean-Änderungen):
+
+```
+old: 2b786f73e7b022dd7d963f1538e2cfb9e0579e65  new: e0e3aaf8cb424a17bc8c2599ae656791ac35cb13
+files old: 65  files new: 65
+files with changed text (comments included): 64
+DIFF-OHNE-KOMMENTARE|leer
+```
+
+Das `diff` ist leer.
+
+### Actions-Lauf
+
+Workflow `Lean build (erkundung n2n)`, Lauf 49924512182
+(<https://github.com/Justus42/matmul-rank-n2m/actions/runs/49924512182>), Ereignis
+`pull_request` zu #1430. Kopf des Zweigs ist `e0e3aaf8cb424a17bc8c2599ae656791ac35cb13`, gebaut
+als Merge-Commit `64c6aa0ff9a2f8d852d6a7ee7bb35a04038ab480` mit `main`. Alle sechs
+Matrixeinträge enden mit `success`. Job `Build paket-plus-eins and report axioms`
+(153871641196), 22:47–22:52 UTC:
+
+```
+module list: erkundung/stufe17-vorbereitung/lean/paket-plus-eins-module.txt sha256 52268e28430f4d80a4344f8b3a016360bf3ec6b007739dadaa504c14122b3e37
+63 Dateien kopiert
+Build completed successfully (4741 jobs).
+SORRY-COUNT|0
+AXIOM-SUMMARY|theorems=1968|nonstandard=0
+```
+
+Die 1 970 Zeilen `AXIOM-RESULT|…`, `AXIOM-SUMMARY|…` und `SORRY-COUNT|…` dieses Jobs sind
+sortiert zeichengleich mit denen des Laufs 49918329263 (Job 153849938035, Aufräumrunde).
+Geprüft wurde das mit `diff`. Die `AXIOM-SUMMARY` ist also unverändert. Dieser Bericht kam nach
+dem Lauf als eigener Commit dazu und ändert keine Datei der Bauliste.
+
+### Verbrauch
+
+Eine Sitzung von knapp einer Stunde Wanduhr. Keine Subagenten, keine Fremdmodell-Anfragen. Lokal
+wurde nicht gebaut; gebaut hat nur Actions.

@@ -9,8 +9,15 @@ public import YangBounds.C425Satz
 /-!
 # `⟨4,2,5⟩`: the end theorem without hypotheses
 
-Exploration package `erkundung/n2n/lean/paket-425/` (outside the project stages, not checked,
-no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the bound `32 ≤ R_K(⟨4,2,5⟩)` without hypotheses, used in
+`PlusOneFamilySolution.lean` for the case `⟨4,2,5⟩`. Needed for the end theorems
+`yang_plus_one_all`, `plus_one_bundle`, `rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/C425End.lean`. Declarations that no end theorem needs were
+removed in the clean-up round; sources, plans, tasks and stage names below refer to that origin.
 
 Stage E4 (`A425.lean`) gives `SatzA425` and the end theorem with `SatzC425` as the only
 hypothesis (`A425.n425_rank_ge_of_C`); stage E2 (`C425Satz.lean`) gives `SatzC425`

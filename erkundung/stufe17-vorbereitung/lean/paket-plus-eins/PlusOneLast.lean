@@ -7,12 +7,21 @@ public import YangBounds.N4Relation
 @[expose] public section
 
 /-!
-# Stapleton plus one, stage E5: the last case `⟨4,3,m⟩` (`d = 3`, `a = 2`)
+# Stapleton plus one: the last case `⟨4,3,m⟩` (`d = 3`, `a = 2`)
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md`
-(S1), §7. Abstract lemmas: `erkundung/n2n/lean/paket-n4/` (stages 2–4 there), unchanged by
-import.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the last case `⟨4,3,m⟩`, used by `PlusOneEnd.lean` and
+`ThreeThreeBalance.lean`. Needed for the end theorems `stapleton_plus_one_all`, `plus_one_bundle`,
+`three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/PlusOneLast.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/format-npm/chatgpt-stapleton-plus-eins.md` (S1), §7. Abstract lemmas:
+`erkundung/n2n/lean/paket-n4/` (stages 2–4 there), unchanged by import.
 
 ## Route
 
@@ -44,10 +53,11 @@ Its numerical hypotheses are `δ = 1`, `h ≤ l + 3` and `dim ∑_j G_j(D) ≥ 5
 
 ## Copied parts
 
-From `paket-n4`, with `BilinearAlgorithm K (d + 1) 2 m r` replaced by
+From the `N4` files (`N4Quotient.lean`, `N4Coupling.lean`, `N4Defect.lean`; origin `paket-n4`),
+with `BilinearAlgorithm K (d + 1) 2 m r` replaced by
 `BilinearAlgorithm K (d + 1) (a + 1) m r` and `Y = K^m` by `U = Y^a` (no other change of the
 proofs):
-* `N4Quotient` (section `Objects`, `n4_quotient_ranks`): `fX`, `fX_mk`, `fX_eq_qF`,
+* `N4Quotient` (section `Objects`, `n4_quotient_ranks`): `fX`, `fX_mk`,
   `quotient_ranks` (for every `d`);
 * `N4Coupling` (section `Return`): `psiLin`, `retMap`, `bmap_retMap`, `retMap_eq_iff`,
   `retMap_eq_of_isFamily`, `retMap_single_zero`, `retMap_add`, `retMap_smul`, `Gmap`,

@@ -6,11 +6,19 @@ public import YangBounds.T425Rebase
 @[expose] public section
 
 /-!
-# `⟨4,2,5⟩`, stage E3: transporter spaces `𝔐(V)`, the transporter (T) and the base-point-free
+# `⟨4,2,5⟩`: transporter spaces `𝔐(V)`, the transporter (T) and the base-point-free
 quantities `s` and `l`
 
-Exploration package `erkundung/n2n/lean/paket-425/`, stage E3 (outside the project stages,
-not checked, no status).
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: transporter spaces and the base-point-free quantities `s` and `l` for
+`⟨4,2,5⟩`. Needed for the end theorems `yang_plus_one_all`, `plus_one_bundle`,
+`rank_four_two_five_eq_32` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/n2n/lean/paket-425/T425Transporter.lean` (stage E3 there). Declarations that no
+end theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below
+refer to that origin.
 
 Source: `erkundung/chatgpt-425-geschlossene-beweisfassung.md` §2 („Transporterräume …“ and
 (T)), §3 (`dim P = 5 + l`).

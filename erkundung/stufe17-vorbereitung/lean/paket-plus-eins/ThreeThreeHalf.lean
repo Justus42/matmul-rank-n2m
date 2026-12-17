@@ -6,10 +6,19 @@ public import YangBounds.ThreeThreeBalance
 @[expose] public section
 
 /-!
-# ⟨3,3,m⟩ plus one, stage 1: the half `g ≤ 2`
+# ⟨3,3,m⟩ plus one: the half `g ≤ 2`
 
-Exploration package `erkundung/format-npm/lean/paket-stapleton/`, outside the project stages,
-not checked, no status. Prose source: `erkundung/fable-333-plus-eins.md` (Fable), §4.3, §6.1.
+Package `paket-plus-eins` (`erkundung/stufe17-vorbereitung/lean/paket-plus-eins/`), outside the
+project stages, not checked, no status.
+
+Role in this package: the half `g ≤ 2`, used by `ThreeThreeClosure.lean`. Needed for the end theorem
+`three_three_plus_one_ge_five` (`PlusOneFamilySolution.lean`).
+
+Origin: `erkundung/format-npm/lean/paket-stapleton/ThreeThreeHalf.lean`. Declarations that no end
+theorem needs were removed in the clean-up round; sources, plans, tasks and stage names below refer
+to that origin.
+
+Prose source: `erkundung/fable-333-plus-eins.md` (Fable), §4.3, §6.1.
 
 ## Main results
 
