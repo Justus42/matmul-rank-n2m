@@ -9021,3 +9021,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, Eintrag `plus-zwei-schwellenrand` mit Marke „nur Prosa“), zwei Lesenotizen, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung (Opus), Dot im Abo; keine Bridge-Anfrage. Sols Batch zu Δ = 1 hängt weiter bei OpenRouter, der zweite Lauf auf `stufe17` läuft noch.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtundsiebzigster Teil: Gegenlesung Schwellenrand, Prüfstand, Methodenherkunft, Schwelle bei ⟨3,3,m⟩
+
+- **Neu**, auf Wunsch von Justus:
+  - `erkundung/format-npm/auftrag-gegenlesung-schwellenrand.md`: Opus liest sieben Punkte samt Reduktion und Reichweite für L6; Neon über Antigravity liest die Reduktion für L5, (Z) mit der Verkürzung und (Q) mit (A);
+  - `erkundung/format-npm/auftrag-opus-pruefstand-lemmata.md` (Opus): die tragenden Lemmata S1 (5), (KD)/(BLOCK), (MS4), (MM), (Q) und (Z) an mindestens fünf echten Verfahren mit p ≥ 3 nachgerechnet. Ein gemeinsamer Fehler im Rahmen soll so auffallen;
+  - `erkundung/literatur/auftrag-gemini-dr-methodenherkunft.md` (Gemini Deep Research, ein Prompt): Vorläufer der Bausteine in der Literatur. Justus wählte Gemini, weil es die Methodik breiter sichtet;
+  - `erkundung/format-npm/auftrag-chatgpt-333-schwelle.md` (Dot): die Schwelle 148 für ⟨3,3,m⟩ ≥ 6m + 3 mit (MS4) und (MM) senken.
+- **Kleine m in L1 und L3** (Nachzählung des Begleitchats auf der Restliste, (MS4) und Dots Δ ≥ 1-Schranken eingesetzt): Es bleiben 242 Paare aus Profil und m in L1 (5 ≤ m ≤ 12) und 81 in L3 (5 ≤ m ≤ 13), die meisten bei m ≤ 9. Vorerst kein Auftrag dazu.
+- **Nachgeführt:** `erkundung/stand.yml` (fünf Aufträge vergeben), Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
