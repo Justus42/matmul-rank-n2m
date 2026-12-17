@@ -1,0 +1,16 @@
+reye_4x2x17_r108_q.json Q rank 108 denominator primes [2, 3, 5, 7, 11, 13, 17, 37, 109] violations 0 / 18496
+{'file': 'reye_4x2x17_r108_q.json', 'format': (4, 2, 17), 'terms': 108, 'equations': 18496, 'violations': 0, 'random_test_violations': 0, 'mod': None}
+reye_4x2x17_r108_gf5.json 5 rank 108 denominator primes [] violations 0 / 18496
+{'file': 'reye_4x2x17_r108_gf5.json', 'format': (4, 2, 17), 'terms': 108, 'equations': 18496, 'violations': 0, 'random_test_violations': 0, 'mod': 5}
+reye_4x2x17_r108_gf7.json 7 rank 108 denominator primes [] violations 0 / 18496
+{'file': 'reye_4x2x17_r108_gf7.json', 'format': (4, 2, 17), 'terms': 108, 'equations': 18496, 'violations': 0, 'random_test_violations': 0, 'mod': 7}
+reye_4x2x17_r108_gf11.json 11 rank 108 denominator primes [] violations 0 / 18496
+{'file': 'reye_4x2x17_r108_gf11.json', 'format': (4, 2, 17), 'terms': 108, 'equations': 18496, 'violations': 0, 'random_test_violations': 0, 'mod': 11}
+reye_4x2x17_r108_gf13.json 13 rank 108 denominator primes [] violations 0 / 18496
+{'file': 'reye_4x2x17_r108_gf13.json', 'format': (4, 2, 17), 'terms': 108, 'equations': 18496, 'violations': 0, 'random_test_violations': 0, 'mod': 13}
+reye_4x2x17_r108_gf17.json 17 rank 108 denominator primes [] violations 0 / 18496
+{'file': 'reye_4x2x17_r108_gf17.json', 'format': (4, 2, 17), 'terms': 108, 'equations': 18496, 'violations': 0, 'random_test_violations': 0, 'mod': 17}
+reye_4x2x17_r108_gf37.json 37 rank 108 denominator primes [] violations 0 / 18496
+{'file': 'reye_4x2x17_r108_gf37.json', 'format': (4, 2, 17), 'terms': 108, 'equations': 18496, 'violations': 0, 'random_test_violations': 0, 'mod': 37}
+reye_4x2x17_r108_gf109.json 109 rank 108 denominator primes [] violations 0 / 18496
+{'file': 'reye_4x2x17_r108_gf109.json', 'format': (4, 2, 17), 'terms': 108, 'equations': 18496, 'violations': 0, 'random_test_violations': 0, 'mod': 109}

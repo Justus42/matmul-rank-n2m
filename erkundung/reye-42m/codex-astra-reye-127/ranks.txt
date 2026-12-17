@@ -1,0 +1,2 @@
+reye_4x2x17_r108_q.json sizes [7, 6, 6, 8, 6, 6, 8, 8, 8, 5, 9, 7] caps [4, 3, 3, 4, 3, 3, 4, 4, 4, 3, 5, 4] D 44 rank R 39
+m 17 Q and colours [28, 12, 14, 14] span 68 z 0
