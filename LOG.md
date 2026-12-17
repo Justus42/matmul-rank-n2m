@@ -9111,3 +9111,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Läufe des Repos auf diesem Commit:** Lean build 50147034068 grün, Comparator 50147033919 grün. Das Paar der Stufe 17 ist von Lean-Kern und NanoDa akzeptiert (Läufe A und B, Exit 0), con-ron ebenfalls; die Gegenprobe ohne `Classical.choice` ist mit Exit 1 abgelehnt. Der Zweitlauf stand bei der Einreichung noch in der Warteschlange. Auf `ad72b6f` war er grün (50086232889), und seitdem hat sich keine `.lean`-Datei geändert.
 - **Einreichungsbedingung:** `git diff --name-status db7b16e 8b2ee02` zeigt nur `lean/palomarPlusOne/formalization.yaml`, `lean/palomarPlusOne/OVERVIEW.md` und `lean/prosa/s17_06_schlusslauf.md`.
 - **Offen:** Palomar-ID und Registrierung; der Link zur Statusseite liegt bei Justus. Sols nicht blockierende Punkte 3, 4, 7, 8 und 9 sind für eine Version 2 vorgemerkt. Der Merge von `stufe17` nach `main` braucht die Freigabe von Justus.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfundachtzigster Teil: Literaturwache Reye, Dots Übergabe zu 127, Katalogvergleich an Dot
+
+- **Eingegangen** (Dateien von Justus hochgeladen):
+  - Gemini Deep Research, `erkundung/literatur/gemini-dr-reye-42m.pdf`: kein früheres Verfahren mit höchstens 89 Produkten für ⟨4,2,14⟩, keine Steigung unter 70/11, die Methode ist außerhalb des Projekts nicht belegt; vier Sammellisten nicht zeilenweise gelesen.
+  - Dots Übergabe `erkundung/reye-42m/chatgpt-reye-127-uebergabe.md`: kein 127er; Kürzungsbarriere (Prosa) und Einrichtungsfilter (gerechnet über F₁₀₀₀₇).
+  - Die Ideen der Gemini-App, `erkundung/reye-42m/gemini-ideen.md`.
+- **Nachgerechnet:** Dots Spurinvariante am 89er, Tr(X₁X₂₆) = 19/1470.
+- **Neu:** `erkundung/reye-42m/auftrag-chatgpt-katalog-45er.md` (Dot): die Kernform des 45ers bei m = 7, die Konfigurationen von 51 und 70 im Vergleich mit Reye und ein Zielkern jenseits von Reye.
+- **Vorgemerkt** für die gebündelte Gegenlesung: der quadratische Preis in Charakteristik 2, also Hypothese und Rangschritt (Dots Hinweis z·z³ = (z²)²).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
