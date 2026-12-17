@@ -8995,3 +8995,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (drei Aufträge zurück, Hinweise bei `n44m-8m4` und `n63m-9m6`), Lesenotiz, Ideensammlung, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung (Opus), zwei ChatGPT-Läufe im Abo; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechsundsiebzigster Teil: Mehrschnitt bei Δ ≥ 1 gegengelesen; drei Aufträge
+
+- **Eingegangen:**
+  - Pull Request 1507, Opus: alle sieben Punkte tragen, die Zusammensetzung ist nachgerechnet;
+  - Pull Request 1506, Neon über Antigravity: der Kern trägt.
+- **Damit gegengelesen**, mit zwei Lesern verschiedener Anbieter und relativ zur Grundlage und zur Restliste aus #1492:
+  - R_K(⟨4,3,m⟩) ≥ 7m + 4 für m ≥ 13;
+  - R_K(⟨5,3,m⟩) ≥ 8m + 5 für m ≥ 14.
+
+  Alle vier kleinen Lücken L1 bis L4 von „plus zwei überall“ sind damit für große m zu. Kein Status.
+- **Neu**, auf Wunsch von Justus:
+  - `erkundung/format-npm/auftrag-chatgpt-schwellenrand.md` (Dot): Schwellenrand L5;
+  - `erkundung/steigung-fuenf/pappus/auftrag-fable-pappus-p3.md` (Fable über die Claude-App): Pappus-artige Verfahren für ⟨4,2,m⟩ oder ⟨3,3,m⟩;
+  - `erkundung/char2-allgemein/auftrag-opus-gegenlesung-q12-q13.md` (Opus): Gegenlesung von Q12 und Q13 für A₁₀.
+- **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, drei vergeben, `n43m-7m4` und `n53m-8m5` jetzt gegengelesen), Lesenotiz, Übergabe.
+- **Verbrauch:** zwei Sitzungen (Opus, Antigravity); keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
