@@ -155,3 +155,33 @@ Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
 **Stichprobe nachgerechnet:** der letzte Fall von Satz 1.1 (a₂ = 8, a₁ = 1). Neun Dreiecke und eine Kante können die 28 Kanten von K₈ nicht zerlegen: Die sechs Knoten außerhalb der Kante hätten nur geraden Grad, brauchen aber 7. Das stimmt.
 
 **Folge:** Das ist ein Schritt im letzten offenen Zweig von m = 10 in Charakteristik 2. Er passt zu Astras §7 (Geradenlage dort tot). Geplant waren Teilschritt 2 (Träger mit 3 bis 5 Punkten) und Teilschritt 3 (globale Verträglichkeit).
+
+## Nachtrag 17.12.2026, 11:00: A₁₀ bei L = 17, Dot, Dreipunktdefekt und Wurzeltest
+
+**Quelle:** `chatgpt-a10-frobenius-dreipunkt-wurzeltest.md` (ChatGPT, Dot; von Justus hochgeladen; nur Prosa und eine kleine Rechnung über F₄, nicht gegengelesen). Setzt Geminis Teilschritt 1 fort, im Fall von genau 3 Frobenius-Punkten.
+
+**Behauptet:**
+- **§2, Schnittzwang:** Bei drei kollinearen Punkten auf einer Geraden E hinterlässt jede nichtinzidente Rohgerade L_ω einen Beitrag außerhalb von L_ω, ein Nichtnullvielfaches von Q²⊗h_E mit Q = E ∩ L_ω. Wenn Q selbst keinen transversalen Beitrag liefert, braucht der Ausgleich auf L_ω mindestens fünf weitere transversale Beiträge (Unabhängigkeit der binären Quartikmonome).
+- **§3, ein gemeinsames Defektpolynom:** Zusätzliche Annahme: Der volle Träger besteht aus genau diesen drei Punkten, und E ≠ L₀. Dann gilt Tk = τk und Nk = ηk. Der Fehlbetrag ist an jeder Stelle proportional zu f = s² + τst + ηt², mit denselben Skalaren für alle Stellen.
+  - Kleine Rohgerade (genau drei aktive Punkte) mit eindimensionalem Schnittblock: τ = 0 ist ausgeschlossen (doppelte Wurzel in Charakteristik 2).
+  - Bei τ ≠ 0 sitzen die Außenpunkte an allen solchen Stellen auf denselben zwei binären Parameterwerten.
+- **§4, Zählprobe unter starken Zusatzannahmen:** Das Budget 19 = dim V ≥ 3 + b + 2p ist scharf: vier Schnittpunkte, sechs Außenpunkte, elf Kanten.
+  - Gegenbeispiel über F₄: Dieses Budget allein widerspricht sich nicht.
+
+**Nachgerechnet** (Skript `begleitchat-f4-kubikrang-dreipunkt.py`, exakt über F₄):
+- Die sechs Punkte haben 15 Sekanten in fünf Richtungen, jede Richtung ein perfektes Matching.
+- Die elf gewählten Normalen sind verschiedene Sekanten in vier Richtungen (2, 3, 3, 3).
+- Die 11×10-Matrix der Kubikmonome hat Rang 10.
+
+  Auch die Arithmetik in §4 stimmt: C(5,2) = 10 < 11 ≤ C(6,2), und 3 + 4 + 12 = 19.
+
+**Einschätzung:**
+- **Kein Ausschluss, keine neue Schranke; Dot sagt das selbst.** Der Wert liegt in zwei Dingen. Erstens ein klares Negativergebnis: Geraden zählen allein reicht nicht, das zeigt das F₄-Beispiel. Zweitens eine starre Struktur für den nächsten Schritt: ein Polynom mit globalen Skalaren und, bei τ ≠ 0, feste Wurzelwerte.
+- **Am wackligsten:** der Schluss auf „Raum der Dimension ≤ 1“ in §3, aus dem Tk = τk folgt, und die Gleichsetzung der beiden linearen Auslesungen in §3 (Lagrange-Koeffizient und transversaler Koeffizient). Beides gehört in die gebündelte Gegenlesung von A₁₀.
+- **Nicht abgedeckt:**
+  - Zusatzpunkte auf L₀ und der Fall E = L₀;
+  - Rohgeraden mit mehr als drei aktiven Punkten;
+  - Träger mit 4 oder 5 Punkten.
+- **Das F₄-Beispiel ist zulässig als Gegenprobe zum Gerüst:** eine Konfiguration über F₄ liegt auch im algebraisch abgeschlossenen Rahmen. Mit Brent hat es nichts zu tun.
+
+**Nächster Schritt (Dots Vorschlag):** die festen Wurzelwerte in die Θ-/Quotientenbedingung Q4 einsetzen und einen gemeinsamen Rangverlust suchen.

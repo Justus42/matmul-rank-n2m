@@ -8623,3 +8623,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertdreiundvierzigster Teil: A₁₀ bei L = 17, Dreipunktdefekt (Dot)
+
+- **Abgelegt:** `erkundung/char2-allgemein/chatgpt-a10-frobenius-dreipunkt-wurzeltest.md` (ChatGPT, von Justus hochgeladen). Nur Prosa, nicht gegengelesen. Inhalt: Fortsetzung von Geminis Teilschritt 1 für drei Frobenius-Punkte; Schnittzwang, ein gemeinsames Defektpolynom mit Wurzeltest unter Zusatzannahmen, eine scharfe Zählprobe und ein Gegenbeispiel über F₄ zur rein kombinatorischen Unmöglichkeit. Kein Ausschluss von A₁₀.
+- **Nachgerechnet:** die F₄-Konfiguration aus §4 (Sekanten, Richtungen, Kubikrang 10), Skript `erkundung/char2-allgemein/begleitchat-f4-kubikrang-dreipunkt.py`; dazu die Arithmetik der Zählprobe.
+- **Nachgeführt:** Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe; keine neue Bridge-Anfrage. Die Neon-Gegenlesung des Eintragstexts (Batch, Freigabe Justus) kam ohne Text zurück (Denkbudget erschöpft); sie wird mit dem Eintragstext eingetragen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
