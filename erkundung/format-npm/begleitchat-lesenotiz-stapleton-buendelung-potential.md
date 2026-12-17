@@ -401,3 +401,23 @@ Die Arithmetik stimmt.
 Ob die Übertragung auf a = 2 ohne Änderung trägt, ist nicht geprüft.
 
 **Einschätzung:** Das ist ein starkes, kurzes Argument und, wenn es trägt, ein neues Werkzeug: Δ = 0 stirbt in allen Lücken für große m. Es braucht eine Gegenlesung, gebündelt mit L4 aus #1492. Vorher keine Folgeaufträge, die darauf bauen. Literaturwache für ⟨4,4,m⟩ ≥ 8m + 4 steht noch aus.
+
+## Nachtrag 17.12.2026, 18:05: Gegenlesung L4 und (MS4), zwei Leser (Opus #1497, Neon #1498)
+
+**Opus** (`opus-gegenlesung-l4-ms4.md`, Lesestand `1fb66c7`): Alle acht Punkte tragen.
+- (CH-w), (CH*) und die Kneser-Kette bei d = 5, a = 2 und bei d = a = 3 sind nachgerechnet.
+- L4 §3: Jeder der sechs Schritte ist nachgerechnet, die Voraussetzungen aller Werkzeuge sind geprüft.
+- (MS4): Konstanz und Kürzung von diag(u₀), Rangbudget auch an speziellen Punkten (alle Karten), gemeinsame rechte Richtung (nur die drei festen Schranken werden benutzt), Erzeugung.
+- Zusammensetzung zu R_K(⟨4,4,m⟩) ≥ 8m + 4 für m ≥ 6, relativ zur Grundlage und zur Restliste. Die Restliste ist nur teilweise nachgerechnet: Der Ausschluss für k = 5 und S1 §7.3/§7.4 sind offen gelassen.
+- **Reichweite:** (MS4) gilt bei a = 2 unverändert als a·m − j ≤ a·B_* für Profile mit Δ = 0.
+- Kontrollrechnung an Strassen ⊗ Strassen (⟨4,4,4⟩, Länge 49): Konstanz, rk 𝓡 = am + l und das Schnittbudget stimmen. Das ist eine Plausibilitätsprobe.
+
+**Neon über Antigravity** (`antigravity-gegenlesung-ms4.md`, Lesestand `1fb66c7`, nur der Kern von (MS4)): Alle drei Punkte tragen. Der Schritt in M §1 ist elementar und braucht Mirandola–Zémor nicht.
+
+**Folge:** R_K(⟨4,4,m⟩) ≥ 8m + 4 für m ≥ 6 über jedem Körper ist durch zwei Leser verschiedener Anbieter gegengelesen, relativ zu S1, S2, (KD), (K-DG), (KZ)/(CH) und der Restliste aus #1492. Mit ⟨4,4,5⟩ ≥ 44 (`stapleton-plus-zwei-kdg`) gilt die Schranke ab m = 5. Damit ist die Lücke L2 zu. Kein Status.
+
+**Lücke in meinem Auftrag:** L4 hat nur ein Leser gelesen, und zwar Opus, also dasselbe Modell wie der Autor. Für die Marke „gegengelesen“ fehlt ein Leser eines anderen Modells. L4 behält deshalb die Marke „nur Prosa“. Die Herleitung ist kurz, eine knappe Lesung von L4 §3 durch Neon lässt sich an die nächste Gegenlesung hängen.
+
+**Offen:**
+- **L1 und L3:** Nach meiner Nachzählung (Nachtrag 17:45) fallen mit (MS4) die Profile mit σ_w = 0, in L3 ab m = 14 und in L1 ab m = 13. Es bleiben 5 bzw. 16 Profile mit σ_w ≥ 1. Für sie bräuchte es einen Mehrschnitt bei Δ ≥ 1.
+- **Literaturwache** für ⟨4,4,m⟩ ≥ 8m + 4 und ⟨6,3,m⟩ ≥ 9m + 6.
