@@ -456,3 +456,27 @@ Das schlösse L1 und L3 für große m.
 **Folge:** R_K(⟨6,3,m⟩) ≥ 9m + 6 für alle m ≥ 6 über jedem Körper ist jetzt durch zwei Leser verschiedener Anbieter gegengelesen: Opus (#1497, eigene Sitzung) und Neon (#1501). Das gilt relativ zu S1, S2 (Q-out), (K-DG) und (KZ)/(CH). Kein Status.
 
 **Weiter:** Auftrag zur Gegenlesung von Dots Mehrschnitt bei Δ ≥ 1, `auftrag-gegenlesung-mehrschnitt-delta-eins.md`. Opus liest alles samt Zusammensetzung, Neon den Kern. Das Restbudget von Antigravity geht nach Justus' Entscheidung nur in Gegenlesungen.
+
+## Nachtrag 17.12.2026, 18:35: Literaturwache 8m + 4 und 9m + 6, Benchmark der Obergrenzen (beide ChatGPT)
+
+**Literaturwache** (`chatgpt-literaturwache-plus-zwei.md`):
+- Kein externer Treffer erreicht ⟨4,4,m⟩ ≥ 8m + 4 (m ≥ 5) oder ⟨6,3,m⟩ ≥ 9m + 6 (m ≥ 6), auch nicht über einem einzelnen Körper oder für einzelne m. Die Gegenrechnung lief für m bis 100 über die Formeln mit Substitution.
+- Am nächsten kommt Stapletons Anspruch mit 8m + 2 bzw. 9m + 4. Yang v3 mit Substitution gibt 8m + 1 bzw. 9m + 3. Bläser 2003 gibt bei ⟨4,4,m⟩ 7m + 6.
+- Einzelwerte, „ohne Stapleton / mit Stapleton / unser Wert“: ⟨4,4,5⟩ 41/42/44 (über 𝔽₂ ist 43 bekannt, aus Wu–Peng mit Substitution), ⟨4,4,6⟩ 49/50/52, ⟨4,4,7⟩ 57/58/60, ⟨6,3,6⟩ 57/58/60, ⟨6,3,7⟩ 66/67/69.
+- **Offen:** Nazarov 2023, eine Schranke über endlichen Körpern für beliebige Formate. Der Volltext war nicht abrufbar. Ein Nichtfund ist kein Neuheitsnachweis.
+- **Neu seit Dezember:** Peng–Wu (9.12.) über jedem Körper 334 ≥ 26, 344 ≥ 32, 444 ≥ 37; Sun (3.12.) und Wu–Peng (4.12.) binär. Eriksson (AIRR, 10.12.) verarbeitet Daten aus unserem Repo, mit innerer Dimension 2. Vor einer Registrierung ist ein neuer Abgleich nötig.
+
+**Benchmark** (`chatgpt-benchmark-obergrenzen.md`, Kataloge Lille, MMC, Perminov, AlphaEvolve, Kauers–Moosbauer, Leaps in Bounds, Stand 17.12.):
+
+| Format | beste Obergrenzsteigung (jeder Körper; bei 2 ≠ 0) | unsere untere Steigung | Spielraum |
+|---|---|---|---|
+| ⟨4,2,m⟩ | 70/11 ≈ 6,36 | 6 | 0,36 |
+| ⟨3,3,m⟩ | 6,9; bei 2 ≠ 0 20/3 ≈ 6,67 | 6 | 0,67 bis 0,9 |
+| ⟨4,3,m⟩ | 9 | 7 | 2 |
+| ⟨5,3,m⟩ | 45/4 = 11,25 | 8 | 3,25 |
+| ⟨4,4,m⟩ | 23/2 = 11,5 | 8 | 3,5 |
+| ⟨6,3,m⟩ | 27/2; bei 2 ≠ 0 40/3 | 9 | 4,3 bis 4,5 |
+
+**Einschätzung:**
+- Nach der Literaturwache wären 8m + 4 und 9m + 6 echte Verbesserungen über jedem Körper, zwei über Stapletons Anspruch.
+- Für eine Pappus-Erkundung bei p ≥ 3 sind ⟨4,2,m⟩ und ⟨3,3,m⟩ die nahen Ziele. Dort ist der Spielraum klein und die Struktur ⟨3,2,m⟩ verwandt. Bei den übrigen Formaten liegen Ober- und Untergrenze weit auseinander, eine Verbesserung von oben wäre dort leichter zu haben, aber weniger aussagekräftig.

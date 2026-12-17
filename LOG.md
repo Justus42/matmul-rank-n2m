@@ -8985,3 +8985,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück, `n63m-9m6` jetzt gegengelesen, zwei Aufträge vergeben), Lesenotiz, Übergabe.
 - **Verbrauch:** eine Antigravity-Sitzung; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfundsiebzigster Teil: Literaturwache, Benchmark, Vor-Scan
+
+- **Eingegangen** (zwei Dateien von Justus hochgeladen):
+  - `erkundung/format-npm/chatgpt-literaturwache-plus-zwei.md` (ChatGPT): kein externer Treffer für ⟨4,4,m⟩ ≥ 8m + 4 oder ⟨6,3,m⟩ ≥ 9m + 6; am nächsten Stapletons Anspruch, zwei darunter; Nazarov 2023 nicht lesbar;
+  - `erkundung/format-npm/chatgpt-benchmark-obergrenzen.md` (Dot): beste Obergrenzen aus den Katalogen bis m = 30 und die Lücken zu unseren Untergrenzen.
+- **Pull Request 1504** (`erkundung/opus-vorscan-ideensammlung.md`, Opus): 38 Punkte gesichtet, drei Empfehlungen. In der Ideensammlung verwiesen.
+- **Nachgeführt:** `erkundung/stand.yml` (drei Aufträge zurück, Hinweise bei `n44m-8m4` und `n63m-9m6`), Lesenotiz, Ideensammlung, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung (Opus), zwei ChatGPT-Läufe im Abo; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

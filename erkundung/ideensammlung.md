@@ -82,3 +82,12 @@ Quelle: früherer Begleitchat, Einschätzung im Chat, damals nicht hier eingetra
 - **offen** — Lassen sich Pappus-artige Blöcke wie bei ⟨3,2,m⟩ auch für p ≥ 3 oder n ≥ 4 bauen, unter den bekannten Obergrenzen?
 - **Gegenprobe:** ⟨4,2,m⟩ einfach aus ⟨3,2,m⟩-Verfahren plus einer Zeile ergibt etwa 7m − ⌊m/16⌋. Das ist schlechter als der Stand: 6,5m aus ⟨4,2,4⟩ = 26, und 6,4m aus ⟨4,2,5⟩ ≤ 32 (bei 2 ≠ 0). Es bräuchte also eine wirklich neue Konstruktion.
 - **Stand 17.12.:** Erst Benchmark der Katalogwerte (`erkundung/format-npm/auftrag-chatgpt-benchmark-obergrenzen.md`), danach möglicherweise eine offene Erkundung durch Fable.
+
+## Vor-Scan 17.12.2026 (Opus)
+
+Sichtung aller 38 Punkte: `erkundung/opus-vorscan-ideensammlung.md` (Pull Request 1504). Die drei Empfehlungen:
+1. Shrunk subspaces am Schwellenrand (B+);
+2. Gegenlesung von Q12 und Q13 (Bündel A);
+3. Lesecheck des Tangentensatzes A11-3 für A₁₀ (Bündel A).
+
+Viele Ideen aus §§1–4 sind durch das Ende der Steigung fünf (B-043) überholt.
