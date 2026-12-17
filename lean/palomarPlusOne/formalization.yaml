@@ -5,13 +5,14 @@
 #
 # Written in stage 17 of the project: first version by task S17-01, entry text transferred by
 # task S17-06. The text of record is section I of
-# erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md, version 2 (17 December 2026).
+# erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md, version 2 (17 December 2026), as
+# aligned with this file on 17 December 2026 (I.3, I.6, I.8; pull request 1459 to main).
 # project.description contains its abstract and sections I.1 to I.4, I.6 and I.7, in plain
 # ASCII except for the name Bläser. Two sentences that repeat other sentences of the text are
 # left out (one in the abstract, one in I.4). The provenance by statement asked for in I.6 is in
 # sources[0].contributors and automation, section I.5 is in review.notes, and the references of
-# section I.8 are listed under sources. One clause of I.3 is not taken over; the reason is in
-# the report of task S17-06, lean/prosa/s17_06_schlusslauf.md.
+# section I.8 are listed under sources. Deviations and their reasons are in the report of task
+# S17-06, lean/prosa/s17_06_schlusslauf.md.
 # Modelled on lean/palomarPappus/formalization.yaml, which stays unchanged. Not submitted; no
 # agent submits. Whether and when this entry is submitted is decided by the repository owner.
 #
