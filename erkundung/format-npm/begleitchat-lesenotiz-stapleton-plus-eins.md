@@ -113,3 +113,32 @@ Kein Ausschluss von Rang 5.
   - (d) auf welcher Koordinatenmenge die Quotienten gezählt werden.
 
 **Folge:** Die Kette Dualrangabfall → (K) → Kette gilt als gegengelesen, relativ zu den Eingängen aus S1 und S2. Kein Ausschluss des Profils. Dot kann jetzt den nächsten Schritt machen: die Auswertungscode-Form gegen die volle quadratische Expansion stellen.
+
+## Nachtrag 17.12.2026, 13:30: Randabschluss (Dot) – das Profil war schon durch (KD) geschlossen
+
+**Quelle:** `chatgpt-stapleton-plus-zwei-randabschluss.md` (Dot; nur Prosa, nicht gegengelesen).
+
+**Behauptet:**
+- **Gleichheit im Dualbudget:** Im Randprofil aus S2 §5.1 gilt j = dim D^∨ = m − t. Daraus folgt A D^∨ = D^∨.
+- **Rang-eins-Zeuge:** Ein Vektor mit kleinstem Träger liefert einen Rang-eins-Zeugen r = λ ⊗ ψ in R.
+- **Ausschluss:** Ganz P(ker λ) liegt dann in Z, Dimension 2t − 1 > t − 1. Als Direktrechnung fehlen t Formen: t(t + 4) gegen B_* = t(t + 3).
+- **Folgerung:** Das Profil ist ausgeschlossen. Bei ⟨7,5,m⟩ etwa ergibt das R ≥ 12m + 7.
+
+**Nachgerechnet:**
+- m − d·d + d² − d/2 = m − t.
+- (2t − 1) + (t + 1)² = t(t + 4).
+- Der Schritt über den kleinsten Träger ist richtig, weil die Produkte koordinatenweise genommen werden.
+
+**Aber, und das ist der Hauptbefund:** Dieses Randprofil ist schon geschlossen. Antigravity (`antigravity-stapleton-potential.md` §2.1) hat das Lemma (KD) aufgestellt, und Opus (#1370) und Sol (#1385, mit Reparatur) haben es gegengelesen.
+- **Dieselbe Idee:** (KD) benutzt sie genau so. Δ = 0, also A D^∨ = D^∨. Die Eigenraumzerlegung liefert Rang-eins-Zeugen, und das widerspricht der Schranke für l.
+- **Ausdrücklich erledigt:** Der Text stellt fest, dass in „(Rand) in S2 §5.1“ σ_w = 0 gilt, und schließt den ganzen Streifen p ≥ ⌊(n − 1)/2⌋ + 2 für m ≥ n ≥ 5. Das schließt n = 2t + 1, p = t + 2 ein.
+- **Im Dashboard sichtbar:** In `stand.yml` steht das unter `stapleton-plus-zwei-kdg`.
+
+Dots Randabschluss ist also ein zweiter, unabhängiger Weg zum selben Ausschluss. Er läuft über dim Z statt über die Schranke für l. Als Gegenprobe hat er Wert, neues Gebiet erschließt er nicht.
+
+**Auch die Arbeit von heute Vormittag betraf dieses schon geschlossene Profil:** die Dualrückkehr, die Kopplung (K), die Kette und die Gegenlesung #1458. Die Ergebnisse bleiben als Strukturaussagen richtig, schließen aber nichts Neues. Der Begleitchat hat die Überschneidung beim Ablegen nicht bemerkt. Er hätte `stand.yml` und die Lesenotiz zu (KD) vorher abgleichen müssen.
+
+**Wirklich offen bei Stapleton + 2** (laut `stand.yml`):
+- (K-DG) unterhalb von m₀(n,p);
+- p = 3 bei n ∈ {5, 6};
+- der Schritt über die Teilfamilien hinaus zum allgemeinen (n + p)m + n.

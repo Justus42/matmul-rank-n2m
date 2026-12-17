@@ -8736,3 +8736,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Lesenotiz, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung, ein Rechenblock unter einer Minute; keine Fremdmodelle.
 - Kein Statuswechsel.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiundfünfzigster Teil: Stapleton + 2, Randabschluss (Dot), Überschneidung mit (KD); Auftrag A₁₀ I₁
+
+- **Abgelegt:** `erkundung/format-npm/chatgpt-stapleton-plus-zwei-randabschluss.md` (Dot). Nur Prosa, nicht gegengelesen. Inhalt: Ausschluss des Randprofils aus S2 §5.1 über die Gleichheit im Dualbudget und einen Rang-eins-Zeugen.
+- **Befund des Begleitchats:** Dieses Randprofil schließt schon das Lemma (KD) aus `antigravity-stapleton-potential.md` §2.1, gegengelesen durch Opus (#1370) und Sol (#1385). Dot findet denselben Kern auf einem zweiten Weg (über dim Z statt über die Schranke für l). Auch die Dualrückkehr, (K), die Kette und die Gegenlesung #1458 betrafen dieses schon geschlossene Profil. Der Begleitchat hat das beim Ablegen nicht abgeglichen.
+- **Nachgerechnet:** die Zahlen in Dots §§2–3.
+- **Neu:** `erkundung/char2-allgemein/auftrag-chatgpt-a10-i1.md` an ChatGPT (Dot), I₁ im Dreipunktzweig von A₁₀ (ein Ziel, Abbruchregel).
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag vergeben), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
