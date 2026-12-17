@@ -8945,3 +8945,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshunderteinundsiebzigster Teil: Gegenlesung L4 und (MS4) zurück
+
+- **Eingegangen:**
+  - Pull Request 1497, Opus: alle acht Punkte tragen, darunter (MS4) bei a = 2;
+  - Pull Request 1498, Neon über Antigravity: Kern von (MS4) trägt.
+- **Damit gegengelesen** (zwei Leser verschiedener Anbieter): R_K(⟨4,4,m⟩) ≥ 8m + 4 für m ≥ 6 über jedem Körper, relativ zur Grundlage und zur Restliste aus #1492. Mit ⟨4,4,5⟩ ≥ 44 gilt es ab m = 5. Kein Status.
+- **L4** (⟨6,3,m⟩ ≥ 9m + 6) hat Opus in einer eigenen Sitzung nachgelesen, sie trägt. Ein Leser eines anderen Modells fehlt, das war eine Lücke in meinem Auftrag. Die Marke bleibt „nur Prosa“.
+- **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, `n44m-8m4` jetzt gegengelesen, Hinweis bei `n63m-9m6`), Lesenotiz, Übergabe.
+- **Verbrauch:** zwei Sitzungen (Opus, Antigravity); keine Bridge-Anfrage. Sols Gegenlesung zu Δ = 1 hängt bei OpenRouter.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
