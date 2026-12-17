@@ -8691,3 +8691,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunundvierzigster Teil: Stapleton + 2, Kette im Rang-5-Fall; Gegenlesung vergeben
+
+- **Abgelegt:** `erkundung/format-npm/chatgpt-stapleton-plus-zwei-kette.md`, eine Chatnachricht von Dot, von Justus übertragen. Nur Prosa, nicht gegengelesen. Inhalt: Im Rang-5-Fall ist der Rückkehrkern eine Kette g, zg, …, z^(s−1)g, und es gibt mindestens s + 2 verschiedene Quotienten (bei ⟨7,5,m⟩ mindestens 4m − 19). Kein Ausschluss.
+- **Neu:** `erkundung/format-npm/auftrag-opus-gegenlesung-stapleton-dualrueckkehr.md`, an Claude Code (Opus). Gegenlesung der drei Punkte, die Dot vorschlägt.
+- **Nachgerechnet:** s + 2 = 4m − 19 bei t = 3 und der Verlust von höchstens einer Dimension pro Kettenschritt.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag vergeben), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

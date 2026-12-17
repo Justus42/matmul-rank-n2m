@@ -81,3 +81,20 @@ Nicht geprüft habe ich (SN) im mehrdimensionalen Fall, (5), die geometrische Au
 - die Herleitung von (K) aus der Kanalidentität. Hier liegt das Neue.
 
 **Einschätzung:** Das ist ein echter Strukturgewinn im einzigen Restprofil, aber noch kein Ausschluss. Dot nennt als Nächstes: im Format ⟨7,5,m⟩ den Fall e = 5 (Gerade) mit der quadratischen Gleichheit und der Koordinatenstruktur verzahnen. Davor sollten (K) und die Rangrechnung gegengelesen werden. Das passt in eine gebündelte Gegenlesung, sobald Dot den Fall e = 5 abgeschlossen oder aufgegeben hat.
+
+## Nachtrag 17.12.2026, 12:15: Rang-5-Fall als Kette (Dot) und Gegenlesung vergeben
+
+**Quelle:** `chatgpt-stapleton-plus-zwei-kette.md` (Chatnachricht von Dot, unverändert abgelegt).
+
+**Behauptet** (⟨7,5,m⟩, e = 5):
+- **Kette:** Der ganze Rückkehrkern ist entlang der dualen Geraden eine einzige Kette g, zg, …, z^(s−1)g mit z = q_y/q_x, also ein gewichteter Polynom-Auswertungscode.
+- **Quotienten:** Aus der quadratischen Injektivität folgen mindestens s + 2 verschiedene Quotienten, bei ⟨7,5,m⟩ also mindestens 4m − 19.
+
+Kein Ausschluss von Rang 5.
+
+**Nachgerechnet:**
+- s = am − k = 4m − 21 bei t = 3, also s + 2 = 4m − 19.
+- Der Schluss „pro Schritt höchstens eine Dimension weniger“ stimmt formal. Ein Vektor aus D_i geht unter z nach D_(i−1). Also ist D_(i+1) der Kern der Abbildung D_i → D_(i−1)/D_i, und dieser Quotient hat Dimension höchstens 1.
+- Ob die Normalform den Eigenvektor ausschließt, auch eingeschränkt auf die Koordinaten der Geraden, habe ich nicht geprüft.
+
+**Vergeben:** gebündelte Gegenlesung an Opus, `auftrag-opus-gegenlesung-stapleton-dualrueckkehr.md`, mit genau Dots drei Punkten: Kanalidentität hinter (K), Dimensionssatz auf der Inzidenz, Kette.
