@@ -9077,3 +9077,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (ein Auftrag zurück, einer vergeben), Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage; Gemini im Abo.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierundachtzigster Teil: ⟨3,3,m⟩ ab 16 (Dot); ⟨4,2,17⟩ mit 108 Produkten (Astra)
+
+- **Eingegangen, Dot** (zwei Dateien von Justus hochgeladen, abgelegt als `erkundung/format-npm/chatgpt-333-unter-28.md` und `chatgpt-333-schwelle-16.md`): R_K(⟨3,3,m⟩) ≥ 6m + 3 ab m = 18 und dann ab m = 16. Die Schwellenrechnungen hat der Begleitchat von Hand nachgerechnet. Nicht gegengelesen.
+- **Pull Request 1523** (`erkundung/reye-42m/codex-astra-reye-127.md`, Astra über Codex): Ein Reye-Kern mit e = 5 gibt ⟨4,2,17⟩ mit 108 Produkten (Katalog 109). Der Begleitchat hat ein eigenes Prüfprogramm geschrieben und damit nachgerechnet: alle Brent-Gleichungen stimmen über ℚ und sieben Primkörpern. Also R ≤ 108 bei Charakteristik ≠ 2, 3, und die Steigung sinkt auf 108/17. Bei m = 20 und 12 bleibt der Defekt 1. Lesenotiz `erkundung/reye-42m/begleitchat-lesenotiz-reye.md`.
+- **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, Einträge `n333-6m3-ab16` mit Marke „nur Prosa“ und `n4217-oben-108` mit Marke „gerechnet“), Lesenotizen, Übergabe.
+- **Verbrauch:** Dot im Abo, eine Codex-Sitzung (Astra). Bridge: Sprachkontrolle des Abstracts für Stufe 17 läuft (Neon, Fable, Freigabe von Justus).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

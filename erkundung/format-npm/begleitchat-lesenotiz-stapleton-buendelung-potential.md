@@ -564,3 +564,19 @@ Nur auf Plausibilität gelesen sind die neue Inklusion V*⊗U* ⊆ span β_i (i 
 - **gerechnet (Programm), Stichprobe des Begleitchats:** Die Skripte aus Anhang A habe ich extrahiert und V1 (Strassen ⊗ Strassen, ohne Katalog) über GF(2³¹ − 1) neu laufen lassen. Ergebnis: 58 Prüfungen ohne Fehlschlag, dasselbe Profil wie im Bericht (b = 12, l = 21, j = 9, Δ = 0, B_* = 6). Das ist eine Reproduktion, keine unabhängige Prüfung. Die Katalogfälle habe ich nicht nachgerechnet.
 - **Aussagekraft (nach Opus):** Echte Verfahren liegen weit weg von den Restprofilen. Überall ist δ = 0, also ist (Z) nirgends anwendbar, und die Verkürzung aus dem Schwellenrand bleibt ungetestet. Ein außergewöhnlicher Block nach (MM) kam nur einmal vor (V12 in Orientierung ⟨8,3,6⟩, Charakteristik p, Δ = 1, mit scharfer Blockbudget- und Mirandola–Zémor-Schranke). Δ = 2 kam nie vor. Gut geprüft sind S1 (5), (KD)/(BLOCK) mit 56 Fällen j > 0, (MS4) bei Δ = 0 und die Quadrikeninjektivität (Q) bis dim H = n, auch in Charakteristik 2.
 - **Einschätzung:** Der Prüfstand findet keinen gemeinsamen Fehler im Rahmen. Er stützt die Bausteine, die an echten Verfahren überhaupt greifen. Für (Z) und für Δ ≥ 2 sagt er nichts. Er ist kein Ersatz für die Gegenlesungen.
+
+## Nachtrag 17.12.2026, 21:00: ⟨3,3,m⟩ ≥ 6m + 3 ab m = 16 (Dot, zwei Berichte)
+
+**übernommen (Quelle)** — `chatgpt-333-unter-28.md` (Schwelle 18) und `chatgpt-333-schwelle-16.md` (Schwelle 16), beide Lesestand `3e24091`. Justus hat die Dateien hochgeladen.
+
+- **Δ = 1, Schwelle 18:** Auf einer Ebene durch die Nullrichtung des Ausnahmeblocks liegen beide transportierten Kopien im selben konstanten Bild von H₀. Daraus folgt r_x ≥ b + d für jede Richtung x außerhalb von N, auch über dem algebraischen Abschluss. Zusammen mit u + 2k ≤ m + 1 ergibt das m + 1 ≥ 5d. Bei m = 19, t = 3 erzwingt Gleichheit h_I = k = 8. Dann müsste das Büschel λA₁ + μA₂ von 8 × 8-Matrizen überall invertierbar sein; det(A₁ + sA₂) hat aber über K̄ eine Nullstelle.
+- **Δ = 2, ab 11:** In (DK) liegt der Polynombildraum in einem Kanal der Dimension m statt 2m. Fable hatte diese Ein-Kanal-Fassung nur angemerkt, nicht eingesetzt.
+- **Schwelle 16:** Einen gewöhnlichen Block auf einer Ebene in seinem Annullator kürzen. Bei Δ = 0 gibt das m ≤ 3t ≤ 15. Bei Δ = 1 kommen b ≥ d + 1 und die neue Rückkehrbilanz (R) hinzu: 2k ≤ rk F_x ≤ h = 2m − dim C₀, für eine Nullrichtung x des Blocks. Mit t = 3 folgt 9m ≤ 5j + 25, also m ≤ 15.
+
+**gerechnet (Hand)** — Nachgerechnet sind alle Schwellenrechnungen:
+- Schwelle 18: t ≤ 2 gibt m ≤ 14, t = 3 gibt m ≤ 19; die Randfälle m = 18 und 19 sind durchgerechnet. Beim Δ = 2-Teil ist a = ⌊(3m − 8)/8⌋ ≥ 3 ab m = 11, und C(a + 3, 2) > (8a + 15)/3.
+- Schwelle 16: m ≤ 3t bei Δ = 0; h = j − m + 3; 4d + 2 = 8m − 4j − 22; mit j ≤ (3m − 1)/2 ergibt sich m ≤ 15. Den Fall ohne gewöhnlichen Block schließt 2k ≥ 4m − 12 > (m + 5)/2 aus.
+
+Die geometrischen Schritte sind nur gelesen, nicht gegengelesen: dasselbe konstante Bild beider Kopien, (P) über K̄, der gewählte Block kostet auf seiner Ebene null, und (R) mit C₀ ⊆ ker F_x.
+
+**Folge:** Falls es trägt, gilt R_K(⟨3,3,m⟩) ≥ 6m + 3 für m ≥ 16, über jedem Körper, relativ zu den Eingängen. Bei m = 15 bleibt (nach Dot) Δ = 0 mit t = 5, j = 21 gleich am Rand. Gegenlesen muss das ein Nicht-OpenAI-Modell. Vorschlag: gebündelt mit L6 und der Δ = 2-Ein-Kanal-Fassung. Kein Status.
