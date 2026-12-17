@@ -547,4 +547,6 @@ Nur auf Plausibilität gelesen sind die neue Inklusion V*⊗U* ⊆ span β_i (i 
 **Opus, Gegenlesung Schwellenrand** (`opus-gegenlesung-schwellenrand.md`, Lesestand `7c9618a`):
 - Die Punkte 1 bis 6 tragen. Bei (A) fehlt in SR nur die Nennung des Terms aus ∂_iP₀ = e_iᵀ; die Rechnung selbst stimmt.
 - Punkt 7 trägt mit einer Lücke in der Darstellung. Die Reduktion gilt in ganz L5 und L6, aber nur in der Reihenfolge (K-P+) → u = 0, dann (Q-out) → s = 0, dann (1) → δ ≥ a, dann (K-P+) → q = 0. Opus' früherer Bericht hat s = 0 ohne (K-P+) begründet.
-- Neon (Leser 2) steht noch aus.
+- **Neon über Antigravity** (Leser 2, #1514, `antigravity-gegenlesung-schwellenrand.md`): Alle drei Punkte tragen. Das sind die Reduktion in L5 (mit demselben Hinweis zur Reihenfolge wie Opus), (Z) mit H_η und der Verkürzung, und (Q) mit (A), auch in Charakteristik 2.
+
+**Folge:** Der Schwellenrand L5 ist von zwei Lesern verschiedener Anbieter gegengelesen, relativ zur Grundlage. Damit gilt R_K(⟨n,3,m⟩) ≥ (n+3)m + n für n ≥ 7, n ≤ m < m₀(n,3). Für L6 hat nur Opus die Reduktion gelesen, also dasselbe Modell wie ihr Autor. Kein Status.
