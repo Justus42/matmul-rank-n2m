@@ -185,3 +185,5 @@ Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
 - **Das F₄-Beispiel ist zulässig als Gegenprobe zum Gerüst:** eine Konfiguration über F₄ liegt auch im algebraisch abgeschlossenen Rahmen. Mit Brent hat es nichts zu tun.
 
 **Nächster Schritt (Dots Vorschlag):** die festen Wurzelwerte in die Θ-/Quotientenbedingung Q4 einsetzen und einen gemeinsamen Rangverlust suchen.
+
+**Nachtrag 11:00 (Gegenlesung vergeben):** Gegenlesung beider Schritte an Opus in Claude Code, Auftrag `auftrag-opus-gegenlesung-a10-frobenius.md`.
