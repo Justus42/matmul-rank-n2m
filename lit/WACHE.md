@@ -1800,3 +1800,197 @@ Unter 5m liegen nur Zählungen in anderen Modellen: 4m + 2 im kommutativen Model
 ### Einschränkungen
 
 Keine Vollständigkeit garantiert. ECCC, airr.science, mathnet.ru und hexagonmath.org nicht gesichtet. Von Zenodo nur, was die Anfragen liefern. Palomar nur, was die Schnittstelle zum Stand `revision` 2642 liefert. Bei 2612.14593 nur die Tabellen zu den Endrängen gelesen. Die Websuche gibt Zusammenfassungen des Suchwerkzeugs wieder, keine gelesenen Seiten. Nicht digitalisierte Literatur und nicht veröffentlichte Verfahren sind nicht erfasst.
+
+## 17.12.2026 (Stufe 17, Auftrag S17-05)
+
+Auftrag S17-05 (Literaturwache und Abhängigkeitsliste), Schritt 1. Grundlage: `PROTOKOLL.md` Version 0.21, Abschnitt 7 und Abschnitt 3, Stufe 17 (Literaturwache mit Zusatzfrage zur Neuheitsabgrenzung, Abbruchregel 3). Eine Claude-Code-Sitzung, Zweig `claude/gifted-gauss-wahzj3` aus `main`. Keine Subagenten, keine Fremdmodell-Anfrage. Nur lesende GET-Abfragen mit curl, git und `gh api` über den Proxy der Umgebung, ohne gesetzten User-Agent (keine geänderte Browser-Kennung). Kein Formular, keine Anmeldung, keine Einreichung, kein Kontakt nach außen. Uhrzeiten sind Ausgaben von `date -u` in der Sitzung. Die Hosts hexagonmath.org und interplane.io hat Justus während der Sitzung für die Umgebung freigegeben (08:35 UTC); vorher lehnte der Proxy sie ab. Diese Wache setzt keinen Status; den Status setzt Justus.
+
+Stichtag und Vergleichsstand ist der letzte Eintrag oben (13.12.2026, S16-06, Abfragen 16:51 bis 16:58 UTC): arXiv:2609.14393 v3, arXiv:2609.22054 v1, fallnlove/mm325_proof `759cf4a8`, openai/math `0a7d702`, dronperminov/FastMatrixMultiplication `7f37bf8c`, wcgbg/tensor-rank-lower-bound `9db3d215`, mkauers/matrix-multiplication `12c26b29`, solven-eu/matmulcatalog `3b41d77`, Sergio280/lean-kronecker-tensor-rank `39799dfb`, cs.CC-Wochenliste bis 11.12.2026, FMM-Lille Haupttabelle `Last-Modified` 01.12.2026, Register Palomar 2691 Einträge, `revision` 2642.
+
+Vorarbeit ohne Status, nur als Liste nachzusehender Stellen gelesen: `erkundung/stufe17-vorbereitung/begleitchat-lesenotiz-literatur.md` (mit Nachtrag zu Peng–Wu und Sun), `erkundung/format-npm/chatgpt-literaturwache-stapleton-plus-eins.md`, `erkundung/format-npm/chatgpt-literaturwache-445.md`, `erkundung/opus-grenzverschiebung.md` §§ 0 bis 5, `erkundung/literatur/begleitchat-lesung-nazarov-2023.md` (Formel nach Nazarov) und `erkundung/literatur/begleitchat-pruefung-stapleton-24732045.md`. Was dort steht, gilt hier nicht als gegeben. Jede Quelle unten ist selbst nachgesehen; wo nur eine zweite Hand erreichbar war, steht es dabei.
+
+**Die Sätze** (Wortlaut in `lean/MatMulRank/ChallengePlusOne.lean` auf `stufe17`, Kopf `553a14a`). R(⟨n,p,m⟩) ist der Tensorrang (bilineare Komplexität) des Produkts einer n×p- mit einer p×m-Matrix.
+
+- Satz 1 (`yang_plus_one_all`): (n+2)m + n − 2 ≤ R(⟨n,2,m⟩) für 4 ≤ n ≤ m, über jedem Körper.
+- Satz 2 (`stapleton_plus_one_all`): (n+p)m + n − 1 ≤ R(⟨n,p,m⟩) für 4 ≤ n ≤ m und p ≥ 3, über jedem Körper.
+- Satz 4 (`three_three_plus_one_ge_five`): 6m + 2 ≤ R(⟨3,3,m⟩) für m ≥ 5, über jedem Körper.
+- Satz 5 (`rank_four_two_five_eq_32`): R(⟨4,2,5⟩) = 32, wenn 2 im Körper nicht null ist. Hier nur die Frage nach Zerlegungen in Charakteristik 2.
+
+**Zusatzfrage** (Abschnitt 3, Stufe 17): Wo sind bekannte Schranken in Teilbereichen gleich stark oder stärker als die Sätze 1, 2 und 4, und über welchen Körpern?
+
+**Maßstab Abbruchregel 3** (Stufe 17): Sie greift nur, wenn eine fremde Arbeit einen der Sätze 1, 2 oder 4 in seinem ganzen Bereich über jedem Körper beweist.
+
+**Kennzeichnung der Lesung** in den Tabellen: *Original* = Volltext oder Quelltext der Quelle selbst gelesen; *zweite Hand* = nur in einer anderen Arbeit zitiert gelesen, Original nicht erreichbar; *Rechnung* = in dieser Wache aus fremden Schranken abgeleitet (Permutation, Substitution), keine fremde Aussage.
+
+### Suchprotokoll
+
+Alle Abfragen am 17.12.2026 (Donnerstag), 08:22 bis 08:39 UTC.
+
+**1. arXiv:2609.14393 und arXiv:2609.22054, Versionslisten** (08:22:43 UTC)
+
+- `https://arxiv.org/abs/2609.14393` → 200. Fassungen v1 (13.09.2026), v2 (28.09.2026), v3 (12.10.2026). Keine neue Fassung. v3 als PDF gelesen (SHA-256 `d556d15c…`): Theorem 1 „For m ≥ 3, R(⟨3,2,m⟩) ≥ ⌈(24m+2)/5⌉“, Theorem 2 „For m ≥ n ≥ 4, R(⟨n,2,m⟩) ≥ (n+2)m + (n − 3)“, Zusammenfassung „over arbitrary fields“. Zitiert Bläser 1999 als R(⟨k,l,m⟩) ≥ kl + lm + k − l + m − 3 für 2 ≤ k ≤ m.
+- `https://arxiv.org/abs/2609.22054` → 200. Nur v1 (18.09.2026). Keine neue Fassung.
+
+**2. Repos über git** (08:23:17 UTC), `git ls-remote https://github.com/<repo> HEAD`, neue Stände mit `git clone --filter=blob:none` in leere Verzeichnisse des Arbeitsbereichs, nur gelesen:
+
+| Repo | HEAD | gegenüber 13.12.2026 |
+|---|---|---|
+| fallnlove/mm325_proof | `759cf4a8524d4212e7832046204c90b9361ba2bb` | unverändert |
+| openai/math | `d8a83e95f2784780115951f4e26343f0de305676` | **neu** (s. u.) |
+| dronperminov/FastMatrixMultiplication | `b764e5cabd3f215af00368b3f06a16319b82cae9` | **neu** (s. u.) |
+| wcgbg/tensor-rank-lower-bound | `9db3d215267932ba3e8801a10655a2d538ed13d8` | unverändert |
+| mkauers/matrix-multiplication | `12c26b29a5458e173813911fb4f2c2865fba841e` | unverändert |
+| solven-eu/matmulcatalog | `799a6601d63140ade55dc92b874e9770026f0ccf` | **neu** (s. u.) |
+| Sergio280/lean-kronecker-tensor-rank | `39799dfb39af60d3c99516583c45628256d00f96` | unverändert |
+| zxcipo753/all-field-matmul-lower-bounds (Peng, Wu) | `46e9f514059d7604095c854c0616513a5dc93d13` (09.12.2026) | erstmals in dieser Datei |
+| zxcipo753/binary-matmul-lower-bounds (Wu, Peng) | `82f799d1eafba087d35d9af66ea36a0067ac3538` (Tag `v1.1.0`, 05.12.2026) | erstmals in dieser Datei |
+| Lotus-in-Igne/rank334-f2 (Sun) | `dfe6a837ff7ca1937fbbf09309558c938ba2ded5` (03.12.2026) | erstmals in dieser Datei |
+| AIV5/mmrank21 (Ivanov) | `bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777` (16.10.2026) | erstmals in dieser Datei |
+| wbeni95/complexity-pairs-dataset | `d454bf648a8de7ab2845c197cba8661c87a79a57` | erstmals in dieser Datei |
+| daniel-munro/leaps-in-bounds | `8c54c102b7c0d1c073725987d04f6acb4a871903` | `matmul-rank.csv` gegenüber `d169b4c` unverändert |
+
+- **openai/math:** neuer Commit `b114a05` („Add December 14 …“) und Merge `d8a83e95`. `CONTENTS.md`: 752 Manuskripte, 380 Familien (vorher 748 und 379); neue Familie 385 (Beal). Vier neue Verzeichnisse in `preprints/` vom 14.12.2026. Die neuen `main.tex` nach `matrix multiplication|tensor rank|bilinear` durchsucht: Treffer nur in einer Literaturangabe zum Exponenten ω und in „Matrix multiplication by M_l“ (fachfremd). Nichts zum Tensorrang von Matrixmultiplikation.
+- **dronperminov/FastMatrixMultiplication:** neue Verfahren anderer Formate. `docs/ranks.md` bei `b764e5ca`: Zeile `2x4x5` mit ZT 33, Z 33, Q 32. Keine Datei für ⟨2,4,5⟩ mit 32 Produkten über ℤ oder 𝔽₂.
+- **solven-eu/matmulcatalog:** laufende automatische Abgleiche bis 17.12.2026. `docs/catalog.json` bei `799a6601`: ⟨2,4,5⟩ mit 32 Produkten nur über 𝔽₃, ℚ, ℝ, ℂ (AlphaEvolve, „derived“); über 𝔽₂ nur Einträge mit 33 (AlphaTensor 𝔽₂, Hopcroft–Kerr, Kauers–Moosbauer). `docs/lower-bounds.json`: nur Wang (⟨3,3,4⟩ ≥ 25, ⟨3,4,4⟩ ≥ 29 über 𝔽₂) und ⟨4,4,4⟩ ≥ 34 über ℝ.
+
+**3. Die Quellen der Zusatzfrage, einzeln**
+
+- **Peng, Wu, „All-field lower bounds …“** (Repo oben, `all-field-matmul-lower-bounds.tex`, Blob `1eb4b385dd975e35203656366f738895ee974683`, Release `v1.0.0`; Original). Theorem 1.1 wörtlich: „For every field K, R(334) ≥ 26, R(344) ≥ 32, R(444) ≥ 37.“ Ihre Vergleichstabelle nennt als frühere Werte über jedem Körper 24 [Blä03], 30 [Jes], 34 [Blä03], über 𝔽₂ 28 [Sun], 32 [WP, Sun], 39 [WP]. Laut `README.md` nutzen die drei Hauptschranken Yangs R(⟨2,3,4⟩) = 20 und R(⟨2,4,4⟩) ≥ 25; eine getrennte Proposition zur Länge 32 nutzt den Rang 26 für ⟨2,4,4⟩ aus diesem Repo (Verweis auf `lean/MatMulRank/Challenge.lean` bei `53e9608`). Keine Lean-Formalisierung im Repo, ein Python-Prüfskript `verify_all_field_bounds.py`.
+- **Wu, Peng, „Lower bounds of 32 and 39 for binary matrix multiplication“** (Zenodo 24836644, Version 1.1.0). Zenodo antwortete in dieser Sitzung mit 403 (s. Punkt 7). Gelesen über das Repo `zxcipo753/binary-matmul-lower-bounds`, Tag `v1.1.0` (laut `README.md` derselbe Stand wie Zenodo 1.1.0), und die Seite `hexagon:2612.00461v1` (200, 08:36 UTC), die dieselbe DOI und den Tag nennt. Aussage: R_𝔽₂(⟨3,4,4⟩) ≥ 32 und R_𝔽₂(⟨4,4,4⟩) ≥ 39. Original (Repo).
+- **Sun, „A lower bound of 28 for binary 3 × 3 by 3 × 4 matrix multiplication“** (Repo oben; Original). R_𝔽₂(⟨3,3,4⟩) ≥ 28, in Lean `Lower28.bilinear_rank_ge_28`; Korollar 2 (eine bzw. zwei Substitutionen): ⟨3,4,4⟩ ≥ 32, ⟨4,4,4⟩ ≥ 36 über 𝔽₂.
+- **Ivanov, „A lower bound of 21 for 3 × 3 matrix multiplication over every field“** (Repo oben; Original, `README.md`): R_K(⟨3,3,3⟩) ≥ 21 für jeden Körper K, in Lean `MMRank.matrix_multiplication_length_ge_twenty_one`.
+- **Stapleton, Paper 68** („Universal Arbitrary-Field Matrix Multiplication Tensor Rank Lower Bounds: R_K(⟨3,3,m⟩) ≥ 6m + 1 and R_K(⟨n,l,m⟩) ≥ (n+l)m + n − 2“, Zenodo 24732045). Zenodo antwortete mit 403. Gelesen über interplane.io (08:35:48 bis 08:36:13 UTC): die Seite `https://interplane.io/drakestapleton/paper68-matmul-universal-lb` (200) nennt dieselbe DOI 10.5281/zenodo.24732045 und das Datum 01.12.2026; das zugehörige Git-Repo (`https://interplane.io/projects/paper68-matmul-universal-lb/repo.git`, Commit `f7d9f356c8f9c26343098b96ca6c73c1c2800d04`, 01.12.2026, Lizenz Apache 2.0) enthält `paper/matmul_universal_lb.tex` (SHA-256 `5653a585effd146a222fe32c383ab3c7fd9d27eb0733f8406a1c7c487c806455`) und `paper/matmul_universal_lb.pdf` (SHA-256 `8b5ae8f68062715e05317370128f6743488ff1edc06a81cb1759c07b6709897c`). Den TeX-Text gelesen (Original):
+  - Theorem A wörtlich: „For every field K (finite or infinite, arbitrary characteristic) and every integer m ≥ 1, R_K(⟨3,3,m⟩) ≥ 6m + 1.“
+  - Theorem B wörtlich: „For every field K, every n ≥ 4, every l ≥ 3, and every m ≥ 1 satisfying n − 1 ≤ (l − 1)m, R_K(⟨n,l,m⟩) ≥ (n + l)m + n − 2.“ Dabei ist l die mittlere Dimension (α_t ∈ (K^{n×l})*, β_t ∈ (K^{l×m})*), wie p bei uns.
+  - Der Text nennt eine Lean-Formalisierung (29 Sätze, Lean 4.36.0) unter `proofs/MatmulUniversalLB/`; die Seite listet `Defs.lean`, `Main.lean`, `MasterBound.lean`, `SkewAug.lean`, `StrongNorm.lean` als Zenodo-Dateien. Das Git-Repo auf interplane.io enthält keine Lean-Datei (nur TeX, PDF, `.om`-Quellen, Kapsel, Belege). Die Lean-Dateien sind in dieser Sitzung nicht gelesen.
+  - Der Text schließt bei Theorem A die Fälle m = 4 und 5 ausdrücklich als nicht neu aus (gegen Ivanov plus Substitution).
+  - Weitere Arbeiten Stapletons auf interplane.io zum Thema (Liste `https://interplane.io/drakestapleton`, 200, Seiten mit „mat“, „tensor“, „rank“ im Namen gesichtet): Paper 102 (Repo-Commit `39304826100cd19817addfd0979c289ee766aa53`, 01.12.2026, `…breakthrough.tex` SHA-256 `f11b4558…`) nennt keine neue Untergrenze für Matrixmultiplikation über Paper 68 hinaus (nur Vergleiche Bläser – Landsberg–Ottaviani – Paper 68 auf dem Würfel ⟨n,n,n⟩ und Verfahren über 𝔽₂); Papers 40, 71, 175, 192, 195, 201, 204, 237, 262, 279, 281, 524 betreffen Verfahren, andere Tensoren (Dreiecksmatrizen, quadratische Algebren) oder Grenzrang. Keine weitere Untergrenze für ⟨n,p,m⟩ mit n ≥ 3.
+- **Tomar, hexagon:2611.00372v2** („The rank of 4 × 4 matrix multiplication over F2 is at least 35“, Fassung vom 12.11.2026). `https://hexagonmath.org/pdf/2611.00372v2` → 200, SHA-256 `59b560a375e63befeed3e96c69810272acc66527a65b668afef1d42f631a9bad`, mit `pdftotext` gelesen (Original). Theorem 1.1: über 𝔽₂ R(⟨3,3,4⟩) ≥ 27, R(⟨3,4,4⟩) ≥ 31, R(⟨4,4,4⟩) ≥ 35, auch für ganzzahlige Koeffizienten. Zitiert Bläser 2003 als R(⟨n,m,n⟩) ≥ 2mn + 2n − m − 2 für m ≥ n ≥ 3. Die Substitution (dort Lemma 3.3) erhöht eine Dimension um 1 und den Rang um das Maximum der beiden anderen Dimensionen (aus 23 werden 26, 30, 34).
+- **Tomar, arXiv:2610.11823 v3** (19.10.2026; Original): R_𝔽₂(⟨3,3,3⟩) = 23. Dazu **arXiv:2612.19539 v1** (Rudich, Rousseau, Tomar, 12.12.2026; Original, Zusammenfassung): ⟨3,3,3⟩ = 23 über 𝔽₂ und ℤ.
+- **Wang, arXiv:2603.07280 v11** (29.08.2026, „Automated Lower Bounds for Bilinear Complexity over Finite Fields“; Original). Theorem 1: R_𝔽₂(⟨3,3,3⟩) ≥ 20, R_𝔽₂(⟨3,3,4⟩) ≥ 25, R_𝔽₂(⟨3,4,4⟩) ≥ 29. Tabelle 3 reicht nur bis ⟨3,4,4⟩; nichts zu ⟨3,3,5⟩, ⟨3,3,6⟩ oder ⟨n,2,m⟩ mit n ≥ 4. Die Einleitung nennt Ja'Ja'–Takche über 𝔽₂ (⟨3,2,n⟩ ≥ ⌈105n/23⌉, ⟨3,3,n⟩ ≥ ⌈91n/16⌉, ⟨n,n,n⟩ ≥ 2n² + ⌈3n/46⌉ − 2), Bshouty (𝔽₂, 5/2 n² − o(n²)), Shpilka (𝔽₂, 3n² − o(n²); 𝔽_p mit (5/2 + 3/(2(p³−1)))n² − o(n²)) und Bläser 1999 und 2003 über beliebigen Körpern. Auch arXiv:2609.06725 v2 (Wang, ⟨3,3,3⟩ ≥ 21 über 𝔽₂) gelesen.
+- **Bläser 1999 und 2003.** Die Originale sind aus der Umgebung nicht erreichbar (doi.org, Springer, ScienceDirect nicht freigegeben). Semantic Scholar (08:38:20 UTC, 200) bestätigt Titel und Ort: FOCS 1999, „A 5/2n²-lower bound for the rank of n×n-matrix multiplication over arbitrary fields“ (DOI 10.1109/SFFCS.1999.814576); Comput. Complexity 8 (1999), „Lower bounds for the multiplicative complexity of matrix multiplication“ (DOI 10.1007/s000370050028); J. Complexity 19 (2003), „On the complexity of the multiplication of matrices of small formats“ (DOI 10.1016/S0885-064X(02)00007-9). Die Formeln nur in zweiter Hand: R(⟨n,n,n⟩) ≥ 5/2 n² − 3n über beliebigen Körpern (Wang v11, Landsberg arXiv:1206.1530, Stapleton Paper 102); R(⟨k,l,m⟩) ≥ kl + lm + k − l + m − 3 für 2 ≤ k ≤ m (Yang v3 ohne Körperangabe, Stapleton „universal“, Wang v11 „over algebraically closed fields“); R(⟨n,m,n⟩) ≥ 2mn + 2n − m − 2 für m ≥ n ≥ 3 über beliebigen Körpern (Tomar, Wang v11, Stapleton). Im Register steht die quadratische Schranke als Lean-Aussage über jedem Körper: PALOMAR-2026-12-04-000034 (Donahue, `0thernes/coded-pir-mlwe-complexity-lab` Commit `87187302…`, Aussage `T3m_BlaserFiveHalvesMatMulBound`, „5*m*m − 6*m ≤ 2*r“); den Beweis dort nicht nachgesehen.
+- **Landsberg 2014** (arXiv:1206.1530 v2, PDF SHA-256 `b50c9362…`; Original). Theorem 1.1 über ℂ: R(M⟨n,n,m⟩) ≥ (2p+1)/(p+1)·nm + n² − (1 + 2p·C(2p,p−1))n für 1 ≤ p ≤ n − 1. Dazu **Landsberg–Ottaviani** (arXiv:1112.6007 v3; Original), Grenzrang über ℂ: R(M⟨m,n,l⟩) ≥ nl(n+m−1)/m für n ≤ m.
+- **Weitere über 𝔽₂ und 𝔽_q** (zweite Hand, nicht neu gelesen): Ja'Ja'–Takche wie oben; Nazarov 2023 über 𝔽_q nach `erkundung/literatur/begleitchat-lesung-nazarov-2023.md` (Formel ohne Status in die Rechnung übernommen, nur zum Vergleich).
+
+**4. ⟨4,2,5⟩ mit höchstens 32 Produkten in Charakteristik 2** (08:22 bis 08:30 UTC)
+
+- FMM-Lille: `https://fmm.univ-lille.fr/` → 200, 3478692 Byte, `Last-Modified: Wed, 16 Dec 2026 19:13:22 GMT` (neu gegenüber 01.12.2026). Formate {2,4,5}: ⟨2×4×5:32⟩. `2x4x5.html` → 200, `Last-Modified` 29.05.2026: Verfahren von AlphaEvolve (Novikov u. a. 2025). Die Datei `2x4x5_tensor.mpl.bz2` (SHA-256 `f9cb044f…`) enthält 364 Vorkommen von 1/2; in dieser Form nicht über 𝔽₂ gültig.
+- wbeni95/complexity-pairs-dataset bei `d454bf64`: Vermerk „No integer equivalent form for two ℤ[1/2] schemes“, darunter AlphaEvolve ⟨2,4,5;32⟩ (Status dort „pending“; Bezug arXiv:2602.13171, Moran–Schwartz–Yuan).
+- Perminov (Z 33, ZT 33, Q 32), matmulcatalog (über 𝔽₂ 33), Arai–Ichikawa–Hukushima (arXiv:2312.16960, Tabelle: (2,4,5) 33), Kauers–Moosbauer (arXiv:2212.01175, (2,4,5) über jedem Körper 33).
+- **Ergebnis:** In den erreichbaren Quellen keine Zerlegung von ⟨4,2,5⟩ oder einer Permutation mit höchstens 32 Produkten in Charakteristik 2. Das kleinste bekannte Verfahren dort hat 33 Produkte.
+
+**5. Register Palomar** (08:24:29 bis 08:24:45 UTC)
+
+- Gesamtes Register über `https://data.palomar-registry.org/api/v1/results` mit `?cursor=<next>`: 117 Seiten, alle 200, 2907 Einträge, alle IDs verschieden, `totals` `{"results": 2907, "projects": 2164}`, `revision` 2873, `dropped` leer (13.12.2026: 2691, `revision` 2642). 228 Einträge mit `published_at` nach dem neuesten Stand der letzten Wache; neuester Eintrag PALOMAR-2026-12-16-000062 (20:43:31Z).
+- Fachmuster über den ganzen JSON-Datensatz jedes Eintrags (Tensorrang, Matrixmultiplikation, bilinear, Formatangaben): 23 Treffer, neu seit der letzten Wache zwei:
+  - PALOMAR-2026-12-16-000036 (Paul Miller, `futurepaul/math` Commit `39f716c2…`): multiplikative Komplexität Boolescher Schaltkreise über 𝔽₂, MC(F2MM_{p,k,q}) ≥ pq + (k−1)·min(p,q). Anderes Modell (Schaltkreise mit UND-Gattern), kein Tensorrang; zahlenmäßig unter allen drei Sätzen.
+  - PALOMAR-2026-12-16-000056: der Eintrag dieses Repos zu ⟨3,2,m⟩. Keine fremde Arbeit.
+- Für die Zusatzfrage einschlägig, aber älter als der Stichtag: PALOMAR-2026-12-04-000034 (Bläser quadratisch als Lean-Aussage, s. Punkt 3).
+- Kein Aufruf von submit.palomar-registry.org, kein Formular.
+
+**6. cs.CC und arXiv-Suche** (08:27:27 bis 08:27:38 UTC)
+
+- `https://arxiv.org/list/cs.CC/pastweek?skip=0&show=2000` → 200, 136486 Byte: 11.12. (8), 14.12. (9), 15.12. (44), 16.12. (16), 17.12. (17) Einträge, alle Titel gelesen. Zusammenfassungen gelesen von 2612.22834 (multiplikative Komplexität Boolescher Funktionen), 2612.21447 (Präzisionskomplexität), 2612.27001 (approximativer Slice-Rang), 2612.23453 (Permanente), 2612.22408 (Graphen), 2612.19539 (⟨3,3,3⟩ = 23, s. o.). Nichts zu den Sätzen 1, 2, 4.
+- API-Suchen `https://export.arxiv.org/api/query?search_query=<q>` (alle 200, Gesamtzahl): `abs:"tensor rank" AND abs:"matrix multiplication"` 33; `abs:"matrix multiplication" AND abs:"lower bound"` 237; `abs:"bilinear complexity"` 22; `abs:"matrix multiplication" AND abs:rank` 340; `abs:"substitution method" AND abs:matrix` 15; `abs:"rectangular matrix multiplication" AND abs:rank` 10; `au:Stapleton` 156; `au:Peng` 34; `au:Tomar` 18; `au:Wang_Chengu` 10; `au:Blaser` 84. Die neuesten Treffer je Suche gelesen: keine neue Untergrenze für ⟨n,2,m⟩, ⟨n,p,m⟩ oder ⟨3,3,m⟩.
+- hexagonmath.org, Liste MSC 15A69 (`https://hexagonmath.org/search?advanced=1&msc=15A69`, 200, 08:35:48 UTC, 50 Arbeiten vom 01.11. bis 17.12.2026, alle Titel gelesen): zum Fach nur 2612.00461 (Wu–Peng, s. o.) und 2612.03138 (Tunc, 17.12.2026, „Optimal bilinear rank and fast circuits for thin matrix products“: Rang Θ_δ(mn) für dünne Produkte, asymptotisch ohne ausgeschriebene Konstanten; nur die Zusammenfassung gelesen). Keine Schranke über einem der drei Sätze.
+- Websuche (Suchwerkzeug der Sitzung, Modus standard, zwei Abfragen nach Stapletons Titel und nach „6m+2“ bzw. „(n+p)m“): nichts Zusätzliches.
+
+**7. Zenodo**
+
+- `https://zenodo.org/api/records/24732045`, `…/24836644`, `…/24979807` (08:23:42 UTC) und erneut 08:29 und 08:35:15 UTC → 403 von Zenodo selbst („Access to this resource has been restricted due to unusual traffic from your network“). Kein Umweg über eine andere Kennung. Die Inhalte von 24732045 und 24836644 über interplane.io bzw. GitHub und hexagonmath.org gelesen (Punkt 3).
+
+### Rechnung zur Neuheitsabgrenzung (keine fremde Aussage)
+
+Ein Python-Skript im Arbeitsbereich der Sitzung (exakte Ganzzahl- und Bruchrechnung, Laufzeit unter einer Sekunde) hat für alle Formate mit Dimensionen bis 30 die bekannte Schranke gebildet und mit den Sätzen verglichen. Eingaben je Körperklasse:
+
+- **jeder Körper:** Bläser 1999 rechteckig und quadratisch, Bläser 2003, Yang Theorem 1 und 2, Shitov ⟨2,2,m⟩ ≥ ⌈7m/2⌉ (nach Yang v3), Peng–Wu, Ivanov; wahlweise Stapletons Theoreme A und B;
+- **Charakteristik 0** zusätzlich Landsberg 2014 (alle p) und Landsberg–Ottaviani;
+- **𝔽₂** zusätzlich Tomar/Rudich–Rousseau (23), Wang, Wu–Peng, Sun, Ja'Ja'–Takche, Nazarov mit q = 2. Tomars Hexagon-Werte liegen unter Sun und Wu–Peng und ändern nichts.
+
+Jede Schranke gilt für alle sechs Permutationen des Formats. Dazu die Substitution R(⟨u,v,w⟩) ≥ R(⟨u−1,v,w⟩) + max(v,w) (in dieser Form bei Tomar, Lemma 3.3, und bei Stapleton als „ChainStep“), als Hülle über alle Formate bis 30 iteriert. Shpilka und Bshouty (asymptotisch, ohne ausgeschriebene Konstanten) sind nicht in der Rechnung.
+
+Satz 2 ist für ein Format in mehreren Orientierungen anwendbar. Für sortierte Dimensionen a ≤ b ≤ c gibt die Orientierung n = b, p = a, m = c den größten Wert (a + b)c + b − 1 („beste Orientierung“); bei p > n ist der wörtliche Wert schwächer und liegt oft unter Bekanntem (Bläser 2003 bei ⟨n,p,n⟩, Substitution). Gezählt: Von den 10584 wörtlichen Tripeln des Bereichs bis 30 liegt die bekannte Schranke über jedem Körper bei 6583 gleich oder darüber, davon 305 mit p ≤ n, 3002 mit n < p ≤ m und 3276 mit p > m.
+
+### Satz 1: (n+2)m + n − 2 ≤ R(⟨n,2,m⟩), 4 ≤ n ≤ m, jeder Körper
+
+| Quelle | Aussage | Körper | Bereich | Verhältnis zu Satz 1 | Lesung |
+|---|---|---|---|---|---|
+| Yang, arXiv:2609.14393 v3, Theorem 2 | R(⟨n,2,m⟩) ≥ (n+2)m + n − 3 | jeder | m ≥ n ≥ 4 | im ganzen Bereich um 1 schwächer | Original |
+| Bläser 1999, rechteckig | kl + lm + k − l + m − 3, 2 ≤ k ≤ m | jeder bzw. alg. abgeschl. (Quellen uneinig) | alle Orientierungen von ⟨n,2,m⟩ | höchstens nm + n + m − 1, schwächer | zweite Hand |
+| Bläser 2003 | 2mn + 2n − m − 2 für ⟨n,m,n⟩ | jeder | nur ⟨n,2,n⟩-Formen mit m ≥ n ≥ 3; hier nicht anwendbar (mittlere Dimension 2 < n) | – | zweite Hand |
+| Stapleton, Theorem B | (n+l)m + n − 2 mit l ≥ 3 | jeder | keine Orientierung von ⟨n,2,m⟩ mit mittlerer Dimension 2; andere Orientierungen geben höchstens 3m + 2n − 2 | schwächer | Original |
+| Landsberg 2014, Landsberg–Ottaviani | s. o. | ℂ (Char. 0) | nur ⟨2,2,m⟩ bzw. Grenzrang 2m(n+1)/n | schwächer | Original |
+| Nazarov (q = 2); Ja'Ja'–Takche | Nazarov für ⟨2,n,m⟩: Steigung in m unter n + 2 (bei n = 4 etwa 5,2); Ja'Ja'–Takche nur für ⟨3,2,m⟩, ⟨3,3,m⟩, ⟨n,n,n⟩ | 𝔽₂ | ⟨2,n,m⟩ | schwächer bzw. nicht anwendbar | zweite Hand |
+| Substitution aus allen obigen | – | jede Klasse | Formate bis 30 | **in keinem Format gleich oder stärker** | Rechnung |
+
+Steigungsargument (Rechnung): Für festes n haben alle fremden Formeln für ⟨n,2,m⟩ in m höchstens die Steigung n + 2; mit Steigung n + 2 nur Yang, mit Achsenabschnitt n − 3. Ein Substitutionsschritt in m-Richtung bringt nur n. Damit erreicht keine bekannte Schranke Satz 1, auch für Formate über 30 hinaus.
+
+**Ergebnis Satz 1:** In den erreichbaren Quellen keine Schranke, die Satz 1 in einem Teilbereich gleich kommt oder übertrifft, über keinem Körper. Die stärkste fremde Schranke ist Yangs, überall um 1 schwächer.
+
+### Satz 2: (n+p)m + n − 1 ≤ R(⟨n,p,m⟩), 4 ≤ n ≤ m, p ≥ 3, jeder Körper
+
+| Quelle | Aussage | Körper | Bereich | Verhältnis zu Satz 2 | Lesung |
+|---|---|---|---|---|---|
+| Stapleton, Paper 68, Theorem B | (n+l)m + n − 2 | jeder | n ≥ 4, l ≥ 3, n − 1 ≤ (l − 1)m; umfasst unseren Bereich | im ganzen Bereich um 1 schwächer | Original (TeX); Lean nicht gelesen |
+| Peng–Wu, Theorem 1.1 | ⟨3,3,4⟩ ≥ 26, ⟨3,4,4⟩ ≥ 32, ⟨4,4,4⟩ ≥ 37 | jeder | ⟨4,3,4⟩: Satz 2 gibt 31; ⟨4,4,4⟩: Satz 2 gibt 35 | **stärker** bei ⟨4,3,4⟩ (32 > 31) und ⟨4,4,4⟩ (37 > 35) | Original |
+| Bläser 1999, quadratisch | ⌈5/2 n² − 3n⌉ | jeder | ⟨n,n,n⟩ | **stärker** ab n = 8 (⟨8,8,8⟩: 136 > 135; ⟨9,9,9⟩: 176 > 170) | zweite Hand |
+| Bläser 1999 quadratisch + Substitution | ⌈3a²/2 − 3a⌉ + bc ≥ … | jeder | sortiert a ≤ b ≤ c, Band um die Diagonale | **gleich oder stärker** genau dann, wenn ⌈3a²/2 − 3a⌉ ≥ ac + b − 1 (bis 30 mit der Hülle abgeglichen); z. B. ⟨10,10,11⟩ 230 > 229, ⟨10,11,11⟩ 241 = 241, ⟨12,13,14⟩ 362 = 362, ⟨16,16,20⟩ 656 > 655 | Rechnung |
+| Bläser 2003 | 2mn + 2n − m − 2 für ⟨n,m,n⟩, m ≥ n ≥ 3 | jeder | ⟨n,p,n⟩ mit p > n | nur gegen den wörtlichen Wert bei p > n stärker; in der besten Orientierung nicht | zweite Hand |
+| Landsberg 2014, Theorem 1.1 (p = 1 und höher) | s. o. | ℂ, also jeder Körper der Char. 0 | ⟨m,n,n⟩ mit 8 ≤ m ≤ n, alle n; dazu Substitutionsnachbarn | **stärker** (für p = 1: 3/2·nm + n² − 3n ≥ n² + mn + n − 1 ⇔ m ≥ 8 − 2/n), z. B. ⟨8,9,9⟩ 162 > 161, ⟨8,30,30⟩ 1170 > 1169; ⟨n,n,m⟩ mit n ≤ m nur für m ≤ 2n − 8 + 2/n. Bis 30: 1080 Formate gleich oder stärker (17 gleich) | Original + Rechnung |
+| Wu–Peng | ⟨3,4,4⟩ ≥ 32, ⟨4,4,4⟩ ≥ 39 | 𝔽₂ | ⟨4,3,4⟩, ⟨4,4,4⟩, mit Substitution ⟨4,4,5⟩ ≥ 43 | **stärker** bei ⟨4,3,4⟩, ⟨4,4,4⟩; **gleich** bei ⟨4,4,5⟩ (43 = 43) | Original + Rechnung |
+| Tomar, hexagon:2611.00372v2 | ⟨3,4,4⟩ ≥ 31, ⟨4,4,4⟩ ≥ 35 | 𝔽₂ (und ℤ) | ⟨4,3,4⟩, ⟨4,4,4⟩ | **gleich** (31 = 31, 35 = 35); von Wu–Peng übertroffen | Original |
+| Sun | ⟨3,3,4⟩ ≥ 28, ⟨3,4,4⟩ ≥ 32 | 𝔽₂ | ⟨4,3,4⟩ | **stärker** (32 > 31) | Original |
+| Ivanov, Yang, Shitov + Substitution | – | jeder | – | sonst nirgends gleich oder stärker | Rechnung |
+
+Über jedem Körper sind bis 30 in der besten Orientierung 305 Formate gleich oder stärker (7 gleich): ⟨3,4,4⟩, ⟨4,4,4⟩ und das Bläser-Band ab a = 8. Stapletons Theoreme A und B ändern diese Liste nicht. Über 𝔽₂ kommt ⟨4,4,5⟩ (gleich) hinzu, in Charakteristik 0 die Landsberg-Familie.
+
+**Ergebnis Satz 2:** Satz 2 ist nicht im ganzen Bereich neu. Bekannte Schranken sind gleich oder stärker (a) über jedem Körper bei ⟨3,4,4⟩ und ⟨4,4,4⟩ (Peng–Wu) und im Band um die Diagonale ab der kleinsten Dimension 8 (Bläser 1999 mit Substitution, Rechnung); (b) in Charakteristik 0 zusätzlich für ⟨m,n,n⟩ mit 8 ≤ m ≤ n und Nachbarn (Landsberg 2014); (c) über 𝔽₂ zusätzlich bei ⟨4,4,5⟩ (gleich). Außerhalb dieser Teilbereiche fand diese Wache keine gleich starke Schranke. Bei p > n ist der wörtliche Wert von Satz 2 oft schwächer als Bekanntes; neu ist er höchstens in der Orientierung p ≤ n.
+
+### Satz 4: 6m + 2 ≤ R(⟨3,3,m⟩), m ≥ 5, jeder Körper
+
+| Quelle | Aussage | Körper | Bereich | Verhältnis zu Satz 4 | Lesung |
+|---|---|---|---|---|---|
+| Stapleton, Paper 68, Theorem A | R(⟨3,3,m⟩) ≥ 6m + 1 | jeder | m ≥ 1 | im ganzen Bereich um 1 schwächer | Original (TeX); Lean nicht gelesen |
+| Bläser 2003 | ⟨3,m,3⟩ ≥ 5m + 4 | jeder | m ≥ 3 | schwächer | zweite Hand |
+| Bläser 1999, rechteckig | ⟨3,m,3⟩ ≥ 5m + 3; ⟨3,3,m⟩ ≥ 4m + 6 | jeder bzw. alg. abgeschl. | – | schwächer | zweite Hand |
+| Ivanov + Substitution | 21 + 3(m − 3) | jeder | – | schwächer | Original + Rechnung |
+| Peng–Wu + Substitution | 26 + 3(m − 4) | jeder | – | schwächer (m = 5: 29 < 32) | Original + Rechnung |
+| Landsberg–Ottaviani; Landsberg 2014 | 5m (Grenzrang); Landsberg 2014 mit n = 3 darunter (p = 1: 4,5m) | ℂ | – | schwächer | Original + Rechnung |
+| Ja'Ja'–Takche | ⌈91m/16⌉ | 𝔽₂ | – | schwächer (Steigung ≈ 5,69) | zweite Hand |
+| Nazarov, q = 2 | Steigung 245/44 ≈ 5,57 | 𝔽₂ | – | schwächer | zweite Hand |
+| Sun, Wu–Peng, Tomar, Rudich–Rousseau + Substitution | z. B. Sun 28 + 3 = 31 bei ⟨3,3,5⟩, 34 bei ⟨3,3,6⟩ | 𝔽₂ | – | schwächer (31 < 32, 34 < 38) | Original + Rechnung |
+| Wang, arXiv:2603.07280 v11 | nichts zu ⟨3,3,5⟩, ⟨3,3,6⟩ | 𝔽₂ | – | – | Original |
+
+**Ergebnis Satz 4:** In den erreichbaren Quellen keine Schranke, die Satz 4 in einem Teilbereich gleich kommt oder übertrifft, über keinem Körper, auch nicht über 𝔽₂ bei ⟨3,3,5⟩ und ⟨3,3,6⟩. Die stärkste fremde Schranke ist Stapletons Theorem A, überall um 1 schwächer.
+
+### Ergebnis für Abbruchregel 3
+
+**Abbruchregel 3 greift nicht**, soweit die erreichbaren Quellen reichen. Keine fremde Arbeit zeigt Satz 1, 2 oder 4 in seinem ganzen Bereich über jedem Körper. Die nächsten fremden Schranken mit vollem Bereich sind je um 1 schwächer: Yang (n − 3 statt n − 2), Stapleton Theorem B (n − 2 statt n − 1) und Stapleton Theorem A (6m + 1 statt 6m + 2). Bei Satz 2 sind bekannte Schranken nur in Teilbereichen gleich oder stärker (s. o.). Den Status setzt Justus.
+
+### Pflichtpunkte nach Abschnitt 7
+
+- arXiv:2609.14393: v3 vom 12.10.2026 bleibt die neueste. arXiv:2609.22054: nur v1 vom 18.09.2026.
+- fallnlove/mm325_proof `759cf4a8`: unverändert.
+- openai/math `d8a83e95`: ein neuer Commit (14.12.2026), eine neue Familie (385), vier neue Verzeichnisse in `preprints/`; nichts zum Tensorrang von Matrixmultiplikation.
+- cs.CC: Wochenliste bis Donnerstag, 17.12.2026; nichts Neues zu den Sätzen.
+- Register Palomar: 2907 Einträge, `revision` 2873; neu zum Fach nur ein Eintrag zu Booleschen Schaltkreisen (anderes Modell) und der Eintrag dieses Repos.
+
+### Erreichbarkeit
+
+| Quelle | erreichbar |
+|---|---|
+| arXiv (abs, list, pdf, export-API) | ja |
+| github.com über git und `gh api` | ja |
+| fmm.univ-lille.fr | ja |
+| palomar-registry.org, data.palomar-registry.org | ja |
+| zenodo.org | nein: 403 von Zenodo selbst (08:23:42, 08:29, 08:35:15 UTC) |
+| interplane.io | ja, nach Freigabe in der Sitzung (vorher Proxy, 403) |
+| hexagonmath.org | ja, nach Freigabe in der Sitzung (vorher Proxy, 403) |
+| api.semanticscholar.org | ja (Metadaten) |
+| eccc.weizmann.ac.il | nein: „curl: (52) Empty reply from server“ (08:25:16 UTC) |
+| doi.org, Springer, ScienceDirect, IEEE | nicht freigegeben, nicht versucht |
+| mathoverflow.net, mathnet.ru, airr.science | nicht versucht |
+
+### Einschränkungen
+
+Keine Vollständigkeit garantiert. Bläsers Originale nicht gelesen; seine Formeln und ihr Körperbereich stammen aus zweiter Hand (die Quellen sind beim rechteckigen Satz uneinig: „over algebraically closed fields“ bei Wang, „universal“ bei Stapleton). Stapletons Lean-Dateien und die Zenodo-Fassungen von Stapleton und Wu–Peng nicht gelesen, nur die Fassungen auf interplane.io bzw. GitHub und hexagonmath.org. Bei Tunc (hexagon:2612.03138) nur die Zusammenfassung. Die Substitutionsfolgerungen sind eigene Rechnung, nicht fremde Aussagen; das Skript liegt nicht im Repo. Shpilka und Bshouty sind nicht in der Rechnung. ECCC nicht gesichtet. Nicht digitalisierte Literatur und nicht veröffentlichte Ergebnisse sind nicht erfasst.
