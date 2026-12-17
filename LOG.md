@@ -8497,3 +8497,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `erkundung/char2-allgemein/begleitchat-lesenotiz-a10-nachbau-landkarte.md`, `erkundung/stand.yml`, Protokollvorschlag, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebenunddreißigster Teil: Protokoll 0.21
+
+- **Auf ausdrückliche Anweisung von Justus** (17.12., 6:00) sind `PROTOKOLL.md` und `CLAUDE.md` geändert, wörtlich nach `erkundung/stufe17-vorbereitung/protokoll-0-21-vorschlag.md`. Abweichung: Im Ziel heißt es statt „Die Namen sind vorläufig“ jetzt, dass die Aussagen wörtlich in `PlusOneFamilyStatements.lean` stehen. Die Namen sind seit der Aufräumrunde fest.
+- **Inhalt:**
+  - Version 0.21;
+  - Stufe 17 „Plus eins für ganze Familien im Hauptbaum“ in Abschnitt 3;
+  - Rollen in Stufe 17 in Abschnitt 4;
+  - Abschnitt 11.4;
+  - in `CLAUDE.md` die Regeln 2, 3, 4, 6 und 14, der Absatz zum Orchestrator und die Liste der ungeprüften Texte.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
