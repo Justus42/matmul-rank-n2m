@@ -421,3 +421,30 @@ Ob die Übertragung auf a = 2 ohne Änderung trägt, ist nicht geprüft.
 **Offen:**
 - **L1 und L3:** Nach meiner Nachzählung (Nachtrag 17:45) fallen mit (MS4) die Profile mit σ_w = 0, in L3 ab m = 14 und in L1 ab m = 13. Es bleiben 5 bzw. 16 Profile mit σ_w ≥ 1. Für sie bräuchte es einen Mehrschnitt bei Δ ≥ 1.
 - **Literaturwache** für ⟨4,4,m⟩ ≥ 8m + 4 und ⟨6,3,m⟩ ≥ 9m + 6.
+
+## Nachtrag 17.12.2026, 18:20: Mehrschnitt mit beweglichen Dualräumen, Δ ≥ 1 (Dot)
+
+**Bericht:** `chatgpt-mehrschnitt-delta-eins.md` (OpenAI ChatGPT, dot assistant), Lesestand `fb04be2`, nach `auftrag-chatgpt-mehrschnitt-delta-eins.md`.
+
+**Behauptung:** Alle 21 Restprofile von L1 und L3 mit σ_w ≥ 1 fallen im Teilfall Δ ≥ 1 für m ≥ 12 (L3 allein ab m = 10).
+
+**Kern:**
+- **Blockzerlegung von G nach (BLOCK):** Gewöhnliche Blöcke (d_ν = 1) sind konstant. Jeder außergewöhnliche Block hat einen konstanten Annullator E_ν ⊂ X der Dimension ≥ n − d_ν.
+- **(MM):** Der Quotient wird erst nach der Wahl der Schnitte gebildet, durch die Summe der transportierten Dualräume an zwei Punkten p₁, p₂ ∈ v^⊥. Jeder der beiden Punkte ist für sich generisch.
+- **(M):** Gewöhnliche Blöcke kosten einmal, Blöcke im Annullator null, die übrigen außergewöhnlichen Blöcke b_ν je Schnitt.
+- **Δ = 1:** m ≤ w + 2B_* − 2.
+- **Δ = 2:** Zwei Zweierblöcke geben m ≤ w + 2B_*, ein Dreierblock m ≤ 2w + 3B_*. Δ = 2 betrifft nur das eine L1-Profil mit σ_w = 2.
+
+**Nachgelesen vom Begleitchat** (keine Gegenlesung im Sinn des Protokolls):
+- Die Rechnungen in §3 stimmen: Die Tabellenwerte folgen aus w, B_* und den drei Blockfällen, das Maximum ist 11.
+- Die Fallunterscheidung über Σ(d_ν − 1) ≤ Δ ≤ σ_w ist vollständig.
+- Die Wahl von p₁ = (1, z, −s − tz) gibt einen generischen Punkt in v^⊥, z und −s − tz sind algebraisch unabhängig.
+- Nicht nachgelesen habe ich den Annullator E_ν (§1) und die Kostenabschätzung (M) im Einzelnen. Das sind Dots Prüfpunkte (i) bis (iii).
+
+**Zusammensetzung (Begleitchat, nachgezählt auf der Restliste aus #1492):** Zusammen mit (MS4) für Δ = 0 fällt jeder Teilfall, in L1 ab m = 13 und in L3 ab m = 14. Die Schwelle kommt jeweils aus Δ = 0 bei σ_w = 0. Wenn Dots Δ ≥ 1 trägt, folgt relativ zur Grundlage:
+- R_K(⟨4,3,m⟩) ≥ 7m + 4 für m ≥ 13;
+- R_K(⟨5,3,m⟩) ≥ 8m + 5 für m ≥ 14.
+
+Das schlösse L1 und L3 für große m.
+
+**Einschätzung:** Das wäre nach L2 und L4 der dritte und vierte Fall von B+ an einem Tag. Das Argument ist eine echte Verallgemeinerung von (MS4), nicht nur eine Anwendung. Es braucht eine eigene Gegenlesung mit zwei Lesern verschiedener Anbieter, bevor etwas darauf aufbaut. Danach bleiben bei p = 3 nur kleine m (5 ≤ m ≤ 12 bzw. 13) und die Lücken L5 und L6.

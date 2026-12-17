@@ -75,3 +75,10 @@ Quelle: Gespräch von Justus mit der Gemini-App, im Begleitchat eingefügt. Kein
 - **offen (Schnelltest)** — **SDP und Flag-Algebren gegen die LP-Decke** von Strang 1.1: Rationale SDP-Zertifikate wären gut in Lean prüfbar. Ein SDP hilft aber nur, wenn die Decke an der Relaxierung liegt. Billiger Test vorab: Ist das LP-Optimum ein Gemisch ganzzahlig realisierbarer Profile? Dann hilft kein SDP. Strang 1.1 hat gerade keinen Vorrang.
 - **nicht verfolgt** — **Matroide und Galois-Geometrie** für eine Trennung über 𝔽₂: Dass Pappus mehr als zwei Körperelemente braucht, ist trivial. Eine untere Schranke über 𝔽₂ müsste alle Zerlegungen ausschließen, Darstellbarkeit von Matroiden sagt nur etwas über unsere Konstruktionsklasse.
 - **nicht verfolgt** — **Slice-Rank, Polynommethode, MRD-Codes:** Der Slice-Rank des Matrixmultiplikationstensors ist voll und gibt keine untere Schranke für den Rang. MRD-Codes wären eher für Konstruktionen; die Steigung über endlichen Körpern ist geparkt.
+
+## 17.12.2026: Obere Schranken für p ≥ 3 nach dem Pappus-Prinzip (Begleitchat, zurückgestellt bis nach Stufe 17)
+
+Quelle: früherer Begleitchat, Einschätzung im Chat, damals nicht hier eingetragen (Nachtrag).
+- **offen** — Lassen sich Pappus-artige Blöcke wie bei ⟨3,2,m⟩ auch für p ≥ 3 oder n ≥ 4 bauen, unter den bekannten Obergrenzen?
+- **Gegenprobe:** ⟨4,2,m⟩ einfach aus ⟨3,2,m⟩-Verfahren plus einer Zeile ergibt etwa 7m − ⌊m/16⌋. Das ist schlechter als der Stand: 6,5m aus ⟨4,2,4⟩ = 26, und 6,4m aus ⟨4,2,5⟩ ≤ 32 (bei 2 ≠ 0). Es bräuchte also eine wirklich neue Konstruktion.
+- **Stand 17.12.:** Erst Benchmark der Katalogwerte (`erkundung/format-npm/auftrag-antigravity-benchmark-obergrenzen.md`), danach möglicherweise eine offene Erkundung durch Fable.
