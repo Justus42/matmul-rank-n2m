@@ -8904,3 +8904,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Vergeben:** S17-08, Nacharbeit: `erkundung/stufe17/s17-08-auftrag-nacharbeit-redteam.md` (Antworten je Fund, Korrekturen an Text, YAML und `OVERVIEW.md`, Nachlauf).
 - **Verbrauch:** 5 von 12 Claude-Code-Sitzungen. Fremdmodell-Anfragen: Sol (S17-04), Fable und Astra (Red-Team), Neon über Antigravity. Keine Subagenten.
 - Kein Statuswechsel.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebenundsechzigster Teil: Aufträge (CH) über die Lücken und (G1) bei A₁₀
+
+- **Neu:**
+  - `erkundung/format-npm/auftrag-opus-ch-luecken.md` (Opus): (CH) über die kleinen Lücken von „plus zwei überall“, in der Reihenfolge L4 für alle m, L3, L1, L2;
+  - `erkundung/char2-allgemein/auftrag-opus-a10-g1.md` (Opus): (G1) im Dreipunktzweig von A₁₀.
+- **Ideensammlung:** Dots Hinweise aus MMC Issue #7 (virtuelle Zeile, unimodulare Fenster) für die Pappus-Konstruktion. Keine Konkurrenz zu B-043.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe. Bridge: Sols Gegenlesung zu Δ = 1 läuft noch.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
