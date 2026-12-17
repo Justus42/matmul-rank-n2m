@@ -8584,3 +8584,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch:** 3 Claude-Code-Sitzungen von 12 (S17-01, S17-02, S17-03), 1 Fremdmodell-Anfrage (Sol), keine Subagenten.
 - Kein Statuswechsel.
 - **Geändert:** `STATUS.md` (Zeile der Stufe 17, als Schreibhand). Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/` und `.github/`, `ergebnisse/`, `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshunderteinundvierzigster Teil: Kanal-Obstruktion (Gemini-App)
+
+- **Abgelegt:** `erkundung/char2-allgemein/gemini-kanal-obstruktion-b11.md` (Gemini-App, von Justus hochgeladen). Nur Prosa, nicht gegengelesen.
+- **Inhalt:**
+  - Der Einkanalzwang aus dem Kanal-Lemma ist in allen offenen Profilen mit positivem Defekt unmöglich (Koszul-Raum).
+  - Unbedingte Schranke 2β_H ≥ 3 dim G′ + 2 dim G″ − (d + h*).
+  - Struktur des B₁₁-Rests mit einem Gegenmodell (kein Brent-Verfahren).
+  - Teilausschlüsse in E₁₁, C₁₁ und J₁₂.
+- **Nachgerechnet:** Die Schranke an zwei Profilen (B₁₁: β ≥ 4; M17c, k = 11: β ≥ 10).
+- **Nachgeführt:** Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

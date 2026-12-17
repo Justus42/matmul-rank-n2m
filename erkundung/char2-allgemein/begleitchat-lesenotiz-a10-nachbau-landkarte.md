@@ -126,3 +126,19 @@ Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
 - **Pappus-Konstruktion:** Die Nullsummen-Einbettung von Solomonik und Bläser (arXiv:2610.26563v2 §5.3) als Idee für eine spätere Konstruktionsrunde. Die Testfrage: Spart eine zusätzliche gemeinsame Richtung bei zwei Pappus-Blöcken mehr Korrekturprodukte ein, als sie kostet? Vorgemerkt.
 
 **Justus** arbeitet parallel in der Gemini-App an m = 10 bis 12.
+
+## Nachtrag 17.12.2026, 9:30: Gemini-App, Kanal-Obstruktion und B₁₁-Rest
+
+**Quelle:** `gemini-kanal-obstruktion-b11.md` (Gemini-App, Justus; nur Prosa, nicht gegengelesen). Lesestand `8cf7d60`.
+
+**Hauptbefund, negativ und wichtig:** Das Kanal-Lemma aus Sols Folgeangriff stimmt als Implikation, aber man kann es nicht ausnutzen, um ein Profil auszuschließen. Der Koszul-Raum Θ(Δ(H³)) erzwingt 3(dim G′ − dim D′) + 2(dim G″ − dim D″) ≤ d + h*. Bei d + h* ≤ 2 heißt das D′ = G′ in allen offenen Profilen mit positivem Defekt (B₁₁-Rest, C₁₁, E₁₁, F₁₂, G₁₂, J₁₂, M17a, M17c). **Die Hoffnung „ein einziger Kanal schließt den Zweig“ ist damit tot.** Dafür gibt es eine unbedingte Schranke 2β_H ≥ 3 dim G′ + 2 dim G″ − (d + h*).
+- Stichprobe nachgerechnet: B₁₁ ergibt β ≥ 4 (wie Sol), M17c bei k = 11 ergibt β ≥ 10.
+
+**B₁₁-Rest:** Viel Struktur (C₂ irreduzibel, B = ∂_z E, Q_rel konstant, Drei-Wurzel-Satz), aber kein Abschluss. Gemini gibt ein explizites Gegenmodell an, das alle bisher benutzten Bedingungen erfüllt. Es ist kein Brent-Verfahren.
+
+**Behauptete neue Teilausschlüsse,** charakteristikfrei, über eine freie Modul-Syzygienschranke:
+- E₁₁: k_H ∈ {10, 11} bei dim 𝓛 ≤ 1 und einige B-Fälle;
+- C₁₁: der Zweig dim(S ∩ 𝓛) ≤ 2;
+- J₁₂: der Zweig dim(S ∩ 𝓛) ≤ 2.
+
+**Einschätzung:** Der wertvollste Teil ist das Negativergebnis. Es spart einen ganzen Strang Folgearbeit (Sol und ChatGPT hatten genau diesen Weg vorgeschlagen). Die Teilausschlüsse kommen in die gebündelte Gegenlesung von m = 10–12 und 17, wenn Astras Runde 1 gegengelesen wird.
