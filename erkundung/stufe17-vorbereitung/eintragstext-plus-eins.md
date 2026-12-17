@@ -92,20 +92,27 @@ A literature check of 17 December 2026 (recorded in the repository in `lit/WACHE
 
 ## I.5. Formalization and verification
 
-[OFFEN: nach dem Schlusslauf, Muster Pappus I.5. Bekannt sind schon:
-- Lean `v4.36.0`, Mathlib `fc4f59e`;
-- 62 portierte Dateien, zeichengleich mit ihren Quellen;
-- Axiome je Satz `propext`, `Classical.choice`, `Quot.sound`;
-- Comparator mit NanoDa und Gegenprobe;
-- `leanchecker --fresh`;
-- Probe über ZMod 2, 3, 5;
-- Aussagen-Abgleich durch zwei unabhängige Leser;
-- zweites Prüfprogramm für die Zerlegung;
-- Abhängigkeitsliste `lean/prosa/s17_abhaengigkeiten.md`.]
+The five statements are stated in `lean/MatMulRank/ChallengePlusOne.lean` (128 lines, imports only Mathlib, defines `BilinearAlgorithm` and `tensorRank` itself) and proved in `lean/MatMulRank/SolutionPlusOne.lean`. Toolchain: Lean 4 `v4.36.0`, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
+
+- **Port.** The proof uses 62 Lean files ported unchanged from the project's exploration package; every file is compared with its source by SHA-256 in CI. No `sorry`, no `native_decide` and no `axiom` declaration occur outside comments; `decide +kernel` occurs once, in the integer check of the rank-32 decomposition.
+- **Axioms.** `#print axioms` lists only `propext`, `Classical.choice` and `Quot.sound` for each of the five theorems.
+- **Comparator.** The Challenge/Solution pair passes the Comparator with the Lean kernel and with NanoDa; a deliberately altered statement is rejected.
+- **Independent replay.** `leanchecker` replays every module of the project, with `--fresh` on the solution module.
+- **Characteristic probe.** All five statements are instantiated over `ZMod 2`, `ZMod 3` and `ZMod 5`.
+- **Final run.** On commit `db7b16e61a20d8bff30e0326b8e5f6449e40ab77` of branch `stufe17`: Lean build (run 50034335121), Comparator (run 50034335022), second run (run 50034340540) and second run of an earlier entry (run 50034420770), all successful. Details: `lean/prosa/s17_06_schlusslauf.md`.
+- **Statement check.** Two readers compared each Lean statement with its intended meaning, independently and without the project history: a fresh Claude Code session in a reviewer role and GPT 6.2 Sol (OpenAI). Both confirmed all five statements.
+- **Second checking program.** For the rank-32 decomposition behind statement 5, an independent Python program with exact rational arithmetic, written without access to the Lean tables or earlier checkers, verified all 1600 Brent equations, both for the source data and for the Lean tables.
 
 ## I.6. AI provenance and human involvement
 
-The mathematical arguments and all Lean proofs were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable in the Claude app), GPT models from OpenAI (in Codex, including GPT 6.3 Astra), OpenAI ChatGPT (dot assistant; exact model version not verified) and Gemini 4 Neon (in Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol, independently and without the project history. Justus Jeserigk (a physician, not a mathematician) coordinated the work and made the decisions about scope and submission. No human wrote or checked the mathematical arguments or the Lean proofs. [OFFEN: Herkunft je Satz, nach dem Muster der Stufe 16.]
+The mathematical arguments and all Lean proofs were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable in the Claude app), GPT models from OpenAI (in Codex, including GPT 6.3 Astra), OpenAI ChatGPT (dot assistant; exact model version not verified) and Gemini 4 Neon (in Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol, independently and without the project history. Justus Jeserigk (a physician, not a mathematician) coordinated the work and made the decisions about scope and submission. No human wrote or checked the mathematical arguments or the Lean proofs. By statement:
+- Statement 1: proof drafts by OpenAI ChatGPT (dot assistant; exact model version not verified) for n ≥ 5, for n = 4 with m ≥ 6 and for ⟨4,2,5⟩ ≥ 32; one step of the last was repaired by Claude Code (Opus 5.5).
+- Statement 2: proof draft by OpenAI ChatGPT (dot assistant).
+- Statement 3: combination of statements 1 and 2 in Lean.
+- Statement 4: proof draft by Claude Fable for m ≥ 7, cross-read by Gemini 4 Neon; GPT 6.3 Astra (in Codex) for m = 5 and m = 6.
+- Statement 5: the decomposition found by AlphaEvolve (see I.3), together with statement 1.
+
+All Lean proofs were written by Claude Code (Opus 5.5).
 
 ## I.7. Open questions
 
@@ -177,3 +184,4 @@ The mathematical arguments and all Lean proofs were produced by AI systems: Clau
   - **Autorname:** „M. Drake Stapleton“. So steht er auf der Projektseite interplane.io/drakestapleton/paper68-matmul-universal-lb („Authored by M. Drake Stapleton“). Mein „D.“ aus Fassung 2 war falsch.
   - **I.3, Satz 4:** die Angabe K(z₁, z₂) entfernt, die die Sitzung als ungenau gemeldet hat.
   - **Zuordnung:** Die Entwürfe mit dem Präfix `chatgpt-` stammen alle aus Justus' ChatGPT, also von „OpenAI ChatGPT (dot assistant)“. In der YAML wird das bei der Nacharbeit nach dem Red-Team vereinheitlicht.
+- **I.5 und I.6 gefüllt, 17.12., 17:45:** I.5 aus dem Schlusslauf S17-06 (`lean/prosa/s17_06_schlusslauf.md`) und den Berichten S17-01 bis S17-05; I.6 mit der Herkunft je Satz nach der YAML. Alle Entwürfe aus ChatGPT stehen dort als „OpenAI ChatGPT (dot assistant)“.
