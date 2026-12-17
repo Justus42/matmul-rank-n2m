@@ -8661,3 +8661,25 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Lesenotiz, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung, ein Rechenblock unter einer Minute; keine Fremdmodelle.
 - Kein Statuswechsel.
+
+## 17.12.2026 · Stufe 17, Status B-044 und Vergabe von Schlusslauf und Red-Team (Begleitchat als Koordination und Schreibhand)
+
+- **Status B-044, gesetzt von Justus** (17.12.2026, Zustimmung zum vorgeschlagenen Wortlaut): „B-044: geprüft nach 5.1 und 5.2, 17.12.2026“. Gemeint sind die fünf Sätze in `lean/MatMulRank/ChallengePlusOne.lean` (SHA-256 `948fe942…71300bc`) auf `stufe17` bei `de32433`.
+  - **Grundlagen:**
+    - die Läufe aus S17-01 (Bau 49983977086, Zweitlauf 49983977071, Comparator 49983977184, B-016 49983977187);
+    - der Aussagen-Abgleich durch den Prüfer S17-03 und durch Sol S17-04;
+    - das zweite Prüfprogramm S17-02;
+    - die Literaturwache S17-05.
+  - **Übertragen** in `pruefvermerke/README.md`, in `STATUS.md` und in `erkundung/stand.yml` (vier Einträge zu B-044, Stränge 5, 6 und 12).
+- **Vergeben:**
+  - S17-06, Schlusslauf: `erkundung/stufe17/s17-06-auftrag-schlusslauf.md`, an eine frische Claude-Code-Sitzung (Opus). Inhalt: YAML aus Teil I des Eintragstexts, Schlusslauf auf einem Commit, `OVERVIEW.md` und Bericht.
+  - S17-07, Red-Team: `erkundung/stufe17/s17-07-auftrag-redteam.md`, nach Entscheidung von Justus mit zwei Lesern: einer frischen Opus-Sitzung als Prüfer und GPT 6.2 Sol über die Bridge. Die Sol-Anfrage hat Justus freigegeben. S17-07 startet nach S17-06.
+- **Verbrauch:** 4 von 12 Claude-Code-Sitzungen, 1 Fremdmodell-Anfrage (Sol), keine Subagenten.
+- **Geändert:** `STATUS.md`, `pruefvermerke/README.md` (als Schreibhand).
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebenundvierzigster Teil: Auftrag A₁₀, Dreipunktzweig
+
+- **Neu:** `erkundung/char2-allgemein/auftrag-opus-a10-dreipunkt-q4.md` an Claude Code (Opus), auf Wunsch von Justus. Dot arbeitet inzwischen an Stapleton + 2. Opus soll die festen Wurzelwerte in Q4 einsetzen und dann Dots Zusatzannahmen einzeln abbauen. Erst danach kommen die Träger mit 4 oder 5 Punkten. Für A₁₁ nur ein Absatz zur Übertragung.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
