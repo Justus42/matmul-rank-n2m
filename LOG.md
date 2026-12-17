@@ -8977,3 +8977,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück, zwei Aufträge vergeben, Einträge `n43m-7m4` und `n53m-8m5` mit Marke „nur Prosa“), Lesenotiz, Übergabe.
 - **Verbrauch:** Dot im Abo; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierundsiebzigster Teil: L4 gegengelesen; Auftrag Gegenlesung Mehrschnitt bei Δ ≥ 1
+
+- **Eingegangen:** Pull Request 1501, Neon über Antigravity: L4 trägt in allen drei Punkten. Mit Opus (#1497) ist R_K(⟨6,3,m⟩) ≥ 9m + 6 für m ≥ 6 damit durch zwei Leser verschiedener Anbieter gegengelesen, relativ zur Grundlage. Kein Status.
+- **Neu:** `erkundung/format-npm/auftrag-gegenlesung-mehrschnitt-delta-eins.md`. Opus liest sieben Punkte samt Zusammensetzung zu L1 ab m = 13 und L3 ab m = 14, Neon über Antigravity nur den Kern (E_ν, (MM), (M)). Antigravity bekommt nach Entscheidung von Justus nur noch Gegenlesungen, sein Wochenbudget ist fast verbraucht.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück, `n63m-9m6` jetzt gegengelesen, zwei Aufträge vergeben), Lesenotiz, Übergabe.
+- **Verbrauch:** eine Antigravity-Sitzung; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
