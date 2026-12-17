@@ -9051,3 +9051,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück, Auftrag vergeben, Eintrag `n4214-oben-89` mit Marke „gerechnet“), Lesenotiz, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung mit Fable; keine weitere Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshunderteinundachtzigster Teil: Reye-Kerne für ⟨4,2,m⟩ an Astra, Literaturwache an Gemini Deep Research
+
+- **Neu**, auf Wunsch von Justus:
+  - `erkundung/reye-42m/auftrag-codex-astra-reye-127.md` (Codex, GPT 6.3 Astra, Reasoning medium): ein Reye-Kern mit ℓ = 33, e = 6 und Defekt null, also ⟨4,2,20⟩ mit 127 Produkten (Katalog 128). Danach dieselbe Frage für 108 bei m = 17 und 76 bei m = 12. Ein Bauprinzip für ℓ = 5e + 3 ist willkommen, aber kein Muss;
+  - `erkundung/literatur/auftrag-gemini-dr-reye-42m.md` (Gemini Deep Research, ein Prompt): Ist ⟨4,2,14⟩ ≤ 89 oder die Steigung 89/14 bekannt, und ist die Methode bekannt? Das ist eine Wache für die laufende Forschung. Vor einer Einreichung folgt eine eigene Wache durch ChatGPT (Entscheidung von Justus).
+- **Ordner** `erkundung/reye-42m/` für den Strang ⟨4,2,m⟩ obere Seite, getrennt von Stufe 17 und B+. B+ bleibt Hauptbereich.
+- **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge vergeben; `n4214-oben-89` zeigt jetzt auf Fables Verfahrensdatei), Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
