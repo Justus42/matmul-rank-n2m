@@ -1,0 +1,13 @@
+diff --git a/constants/families.yml b/constants/families.yml
+index ee0530f..84d8a05 100644
+--- a/constants/families.yml
++++ b/constants/families.yml
+@@ -491,7 +491,7 @@ matmul-rank:
+   name_template: "Rank of matrix multiplication $\\langle {n},{m},{p} \\rangle$"
+   description_template: "The fewest multiplications in a bilinear algorithm that multiplies a ${n} \\times {m}$ matrix by a ${m} \\times {p}$ matrix, or the rank over $\\mathbb{{C}}$ of the matrix multiplication tensor $\\langle {n},{m},{p} \\rangle$."
+   parameters: [n, m, p]
+-  parameter_values: [[2, 2, [2, 6]], [2, 3, [3, 6]], [2, 4, [4, 6]], [2, 5, [5, 6]], [2, 6, [6, 6]], [3, 3, [3, 6]], [3, 4, [4, 6]], [3, 5, [5, 6]], [3, 6, [6, 6]], [4, 4, [4, 6]], [4, 5, [5, 6]], [4, 6, [6, 6]], [5, 5, [5, 6]], [5, 6, [6, 6]], [6, 6, [6, 6]]]
++  parameter_values: [[2, 2, [2, 6]], [2, 3, [3, 32]], [2, 4, [4, 6]], [2, 5, [5, 6]], [2, 6, [6, 6]], [3, 3, [3, 6]], [3, 4, [4, 6]], [3, 5, [5, 6]], [3, 6, [6, 6]], [4, 4, [4, 6]], [4, 5, [5, 6]], [4, 6, [6, 6]], [5, 5, [5, 6]], [5, 6, [6, 6]], [6, 6, [6, 6]]]
+   added_by: daniel-munro
+ 
+ rectilinear-crossing:
