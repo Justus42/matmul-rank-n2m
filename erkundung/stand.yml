@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-17T21:00+01:00"
+stand: "2026-12-17T22:15+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -329,6 +329,7 @@ palomar:
     - { b: [B-040, B-042], id: "PALOMAR-2026-12-10-000009", status: registriert }
     - { b: [B-043],        id: "PALOMAR-2026-12-16-000056", status: registriert, seit: "2026-12-13", hinweis: "eingereicht 13.12., registriert 16.12. (Angabe von Justus, Bildschirmfotos)" }
     - { b: [B-037],        id: "PALOMAR-2026-12-03-000060", status: registriert, hinweis: "nachgetragen 16.12. nach ergebnisse/schranke-familie-3.md" }
+    - { b: [B-044],        id: null, status: eingereicht, seit: "2026-12-17", hinweis: "eingereicht 17.12., 21:13:13 UTC, Commit 8b2ee0288343be4470f21c7d3177c7a513337194 (stufe17), Projekt lean, Comparator lean/comparatorPlusOne.json; Palomar-Prüflauf 50158997708 (Bildschirmfoto von Justus); ID steht aus" }
     - { b: [B-039, B-041], id: null, status: nicht_eingereicht }
 
 stufen:

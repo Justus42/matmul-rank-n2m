@@ -9104,3 +9104,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - **Nicht blockierend, nicht übernommen:** Nr. 3 (Monotonie-Folgerungen aus den Vergleichsformeln), Nr. 4 (Bläser 2003 um eins), Nr. 7 (Laufangaben), Nr. 8 (überholte Zwischenstände im Bericht S17-06) und Nr. 9 (Wortlaut zur menschlichen Beteiligung). Sie ändern keine Aussage und betreffen Texte, die nicht neu geschrieben werden sollen. Für eine spätere Version vorgemerkt.
 - **YAML:** Pull Request 1528 an `stufe17`. Keine `.lean`-Datei. `project.description` hat 9.970 Zeichen.
 - **Verbrauch:** zwei Bridge-Anfragen (Sprachkontrolle, Batch) und eine Sofortanfrage (Sol), zusammen etwa 0,64 US-$; dazu der weiter laufende Sol-Batch.
+
+## 17.12.2026 · Stufe 17: eingereicht
+
+- **Eingereicht von Justus** (Bildschirmfoto der Statusseite): 17.12.2026, 21:13:13 UTC. Repo `Justus42/matmul-rank-n2m`, Commit `8b2ee0288343be4470f21c7d3177c7a513337194` (Kopf von `stufe17` nach den Pull Requests 1526 und 1528), Projekt `lean`, Comparator `lean/comparatorPlusOne.json`, Metadaten `lean/palomarPlusOne/formalization.yaml`. Palomars Prüflauf: 50158997708, Stand „Preparation and mechanical verification queued“.
+- **Läufe des Repos auf diesem Commit:** Lean build 50147034068 grün, Comparator 50147033919 grün. Das Paar der Stufe 17 ist von Lean-Kern und NanoDa akzeptiert (Läufe A und B, Exit 0), con-ron ebenfalls; die Gegenprobe ohne `Classical.choice` ist mit Exit 1 abgelehnt. Der Zweitlauf stand bei der Einreichung noch in der Warteschlange. Auf `ad72b6f` war er grün (50086232889), und seitdem hat sich keine `.lean`-Datei geändert.
+- **Einreichungsbedingung:** `git diff --name-status db7b16e 8b2ee02` zeigt nur `lean/palomarPlusOne/formalization.yaml`, `lean/palomarPlusOne/OVERVIEW.md` und `lean/prosa/s17_06_schlusslauf.md`.
+- **Offen:** Palomar-ID und Registrierung; der Link zur Statusseite liegt bei Justus. Sols nicht blockierende Punkte 3, 4, 7, 8 und 9 sind für eine Version 2 vorgemerkt. Der Merge von `stufe17` nach `main` braucht die Freigabe von Justus.
