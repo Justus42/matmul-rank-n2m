@@ -59,3 +59,10 @@ Diese Datei sammelt Ansätze, die in einem Lauf entstanden, aber dort nicht weit
 3. Der Zwischenschritt „sparsam ⟹ viele Dreiergeraden“ ist selbst offen.
 
 Wiederaufnahme nur auf Entscheidung von Justus. Zur selben Durchsicht gehörte arXiv:2608.30238 (Morse, Boolesche Komplexität der Polynommultiplikation über 𝔽₂). Er betrifft keinen Tensorrang.
+
+## 17.12.2026: Pappus-Konstruktion, Ideen aus MMC Issue #7 (Dot)
+
+Quelle: Dots Durchsicht von MMC (`solven-eu/matmulcatalog`), Issue #7 (Beitrag „Adriano“) und `research/hopcroft-kerr-2np/`. Nicht nachgesehen vom Begleitchat.
+- **Virtuelle Zeile:** In #7 ermöglicht eine Zwischenzeile aus schon berechneten Ausdrücken mit zwölf wiederverwendbaren Produkten eine Ergänzung, die mit neun beweisbar unmöglich war. Für Pappus prüfen: Liefern bei einem festgefahrenen Kopplungsblock vorhandene Produkte eine zusätzliche Zwischenzeile, statt weiterer Rang-eins-Terme?
+- **Unimodulare Fenster:** Prüfen, ob Nenner in einem Pappus-Block nur aus der Wahl des Rücklösefensters stammen. Ein Fenster mit Determinante ±1 könnte sie vermeiden. Das betrifft Körperabdeckung und Leaps-Format, nicht die Schranke selbst.
+- **Keine Konkurrenz zu B-043:** „Solved“ heißt bei MMC, dass die Hopcroft–Kerr-Obergrenze mit ganzzahligen Schemata erreicht ist. Bei ⟨2,3,16⟩ sind das 80, bei uns 79.
