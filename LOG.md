@@ -8754,3 +8754,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neu:** Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-334-f2.md`. Nachgeführt: Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierundfünfzigster Teil: Machbarkeitsprobe ⟨3,3,m⟩ ≥ 6m + 3; Empfänger I₁ berichtigt
+
+- **Neu:** `erkundung/format-npm/auftrag-chatgpt-333-plus-zwei-machbarkeit.md` an ChatGPT (Dot), nach Absprache mit Justus und Dot. Gefragt ist ein gemeinsames Restprofil bei Länge 6m + 2 für großes m, und ob unsere Werkzeuge es ausschließen. Erfolg ist ein Satz ab einem expliziten m₀ oder ein benanntes Hindernis. Keine Sonderfälle, kein Lean, keine Steigung über 6.
+- **Prioritäten (Justus und Dot):** A₁₀/A₁₁ vor allem anderen. Binäres ⟨3,3,4⟩ ist geparkt.
+- **Berichtigt:** Den Auftrag A₁₀ I₁ (`auftrag-chatgpt-a10-i1.md`) bearbeitet Claude Code (Opus, high), nicht Dot. `stand.yml` ist angepasst, der Dateiname bleibt.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
