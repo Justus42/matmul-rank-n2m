@@ -8830,3 +8830,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung; keine Fremdmodelle.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshunderteinundsechzigster Teil: Auftrag Meldung an Leaps in Bounds und MMC
+
+- **Nachgesehen (Begleitchat, Klon der beiden Repos):** Leaps in Bounds heißt Beiträge „from people and AI agents alike“ ausdrücklich willkommen und bevorzugt Pull Requests. Für Fragen, ob eine Familie passt, empfiehlt Leaps eine Discussion. MMC sieht für mehr als eine Handvoll Verfahren das Verfahren „Wire your repository“ vor (Issue mit Repo- und Index-URL, danach automatischer Abgleich).
+- **Entscheidung von Justus (17.12.):** Für Leaps in Bounds und MMC wird alles abschickfertig vorbereitet. Abschicken wird Justus selbst, im Browser.
+- **Neu:** `erkundung/katalog-export/auftrag-opus-meldung-lib-mmc.md` an Claude Code (Opus). Inhalt: Discussion-Text und Browser-Anleitung für Leaps; Ablage und Index nach MMCs Verfahren, Issue-Text, Prüferläufe beider Kataloge.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
