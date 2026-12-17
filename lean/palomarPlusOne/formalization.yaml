@@ -72,7 +72,7 @@ project:
     the lower bound 32 holds over every field by statement (1), and nothing is asserted about
     characteristic 2. Natural-number subtraction does not truncate in statements (1) to (3),
     because n >= 4. In statements (2) and (3), p is not bounded above; for p > n the value in
-    the orientation as written is weaker than known bounds. A one-line overview per theorem is
+    the orientation as written is at most as strong as known bounds. A one-line overview per theorem is
     in lean/palomarPlusOne/OVERVIEW.md. METHODS (summary; Lean checks the proofs, not this
     summary). Only the five statements above are registered and compared; the lemmas named in
     OVERVIEW.md are kernel-checked in the build but not registered. All three lower bounds start
@@ -125,7 +125,7 @@ project:
     9, R(<3,3,2>) >= 14 (Bläser 1999), R(<3,3,3>) >= 21 (Ivanov 2026), R(<3,3,4>) >= 26 (Peng
     and Wu); with statement (4) this gives 6m + 2 <= R_K(<3,3,m>) for every m >= 1. <4,2,5>: The
     rank 32 over fields with 2 != 0 combines AlphaEvolve's decomposition (2025) with statement
-    (1); the new part is the lower bound 32. In characteristic 2, statement (1) gives at least
+    (1); the contribution here is the lower bound 32. In characteristic 2, statement (1) gives at least
     32, and the algorithms of Hopcroft and Kerr (1971), not formalized here, give at most 33; we
     know of no decomposition with 32 products there. AI PROVENANCE AND HUMAN INVOLVEMENT. The
     mathematical arguments and all Lean proofs of this entry were produced by AI systems: Claude
@@ -521,3 +521,14 @@ review:
     wording: the abstract now says that the parts of the range of statement (2) with equal or
     stronger known bounds include all p > n, as already stated under RELATION TO PREVIOUS WORK.
     No .lean file was changed.
+    FINAL READING. GPT 6.2 Sol (OpenAI, openai/gpt-6.2-sol via OpenRouter, reasoning high)
+    read this file, OVERVIEW.md, section I of the entry text, the report
+    lean/prosa/s17_06_schlusslauf.md and the red-team readings with their answers at commit
+    5bb261c481397a5fd92e1bb641ac02229997cfce (reading branch schlussdurchsicht17-lesestand;
+    stored as schlussdurchsicht/openrouter/sol-schlussdurchsicht-stufe17-sofort.md there). Two
+    points were corrected in this version: for p = n + 1 <= m the value of statement (2) as
+    written equals the known bound in another orientation, so "weaker" became "at most as
+    strong"; and the remark on <4,2,5> no longer calls the lower bound 32 new without the
+    limits of the literature check. Compared with db7b16e61a20d8bff30e0326b8e5f6449e40ab77,
+    only this file, lean/palomarPlusOne/OVERVIEW.md and lean/prosa/s17_06_schlusslauf.md differ
+    at the submission commit. No .lean file was changed.
