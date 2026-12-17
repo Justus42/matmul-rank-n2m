@@ -8956,3 +8956,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, `n44m-8m4` jetzt gegengelesen, Hinweis bei `n63m-9m6`), Lesenotiz, Übergabe.
 - **Verbrauch:** zwei Sitzungen (Opus, Antigravity); keine Bridge-Anfrage. Sols Gegenlesung zu Δ = 1 hängt bei OpenRouter.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiundsiebzigster Teil: drei Aufträge nach der Gegenlesung von (MS4)
+
+- **Neu**, auf Wunsch von Justus:
+  - `erkundung/format-npm/auftrag-chatgpt-mehrschnitt-delta-eins.md` (Dot): (MS4) bei Δ ≥ 1, für die 5 Restprofile von L3 und 16 von L1 mit σ_w ≥ 1. Die Liste ist aus der Restliste von #1492 gefiltert;
+  - `erkundung/format-npm/auftrag-chatgpt-literaturwache-plus-zwei.md` (ChatGPT, eigener Chat): Literaturwache zu ⟨4,4,m⟩ ≥ 8m + 4 und ⟨6,3,m⟩ ≥ 9m + 6;
+  - `erkundung/format-npm/auftrag-antigravity-lesung-l4.md` (Neon über Antigravity): Gegenlesung von L4 §§1 und 3, als Leser eines anderen Modells.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
