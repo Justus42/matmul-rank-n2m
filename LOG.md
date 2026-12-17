@@ -8862,3 +8862,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (drei Aufträge zurück), Lesenotizen, Übergabe.
 - **Verbrauch:** drei Claude-Code-Sitzungen (davon eine mit Fable); keine Fremdmodelle.
 - Kein Statuswechsel.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierundsechzigster Teil: Auftrag Gegenlesung Kanalzerlegung
+
+- **Neu:** `erkundung/format-npm/auftrag-gegenlesung-kanalzerlegung.md`, auf Wunsch von Justus. Zwei unabhängige Leser:
+  - Opus (Claude Code): sieben Punkte, darunter die Eingänge Δ = 0 und Δ = 1 mit der Hüllenfassung von Lemma B, die Zusammensetzung zu 6m + 3 ab m = 148 und (CH) mit Nachzählung der Restprofile für n = 6, p = 3 und n = p = 4;
+  - Neon über Antigravity (Reasoning high): nur der Kern, also (KZ), (KS) und die Zusammensetzung.
+  
+  Start erst, wenn Pull Request 1478 auf `main` liegt.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
