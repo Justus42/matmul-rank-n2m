@@ -550,3 +550,17 @@ Nur auf Plausibilität gelesen sind die neue Inklusion V*⊗U* ⊆ span β_i (i 
 - **Neon über Antigravity** (Leser 2, #1514, `antigravity-gegenlesung-schwellenrand.md`): Alle drei Punkte tragen. Das sind die Reduktion in L5 (mit demselben Hinweis zur Reihenfolge wie Opus), (Z) mit H_η und der Verkürzung, und (Q) mit (A), auch in Charakteristik 2.
 
 **Folge:** Der Schwellenrand L5 ist von zwei Lesern verschiedener Anbieter gegengelesen, relativ zur Grundlage. Damit gilt R_K(⟨n,3,m⟩) ≥ (n+3)m + n für n ≥ 7, n ≤ m < m₀(n,3). Für L6 hat nur Opus die Reduktion gelesen, also dasselbe Modell wie ihr Autor. Kein Status.
+
+## Nachtrag 17.12.2026, 20:15: ⟨3,3,m⟩ ab 28 gegengelesen (Opus #1518); Prüfstand an echten Verfahren (Opus #1520)
+
+**Opus, Gegenlesung ⟨3,3,m⟩ ab 28** (`opus-gegenlesung-333-schwelle.md`, Lesestand `c23566f`):
+- Die Punkte 1 bis 6 tragen. Dazu gehören die neue Inklusion V_K*⊗U* ⊆ span β_i (i ∈ I), die nur rohe Faktoren benutzt, und h_I ≤ 2k über den konstanten Annullator E_I. Punkt 4 trägt relativ zu Fables Lemma B in der Hüllenfassung.
+- Punkt 7 trägt mit einer Lücke. Die Zwischenschwelle 19 bei t = 2 folgt nicht aus der angezeigten stetigen Ungleichung, die erst m ≥ 21 gibt. Bei m = 19 braucht man den Paritätsterm, bei m = 20 die ganzzahlige Rundung. Opus' ganzzahlige Kontrollrechnung bestätigt die Schwellen 12, 19 und 28. Die Gesamtschwelle 28 hängt nur an t = 3, und das ist im Text ganzzahlig vorgerechnet. Bei m = 27 bleibt ein zulässiger Fall übrig (j = 40, b = 8, u = 8).
+- Die Fallzusammensetzung ist vollständig relativ zu den Eingängen: g ≤ 2 ab 7, Δ = 0 ab 18, Δ = 2 ab 24, Δ = 1 ab 28.
+
+**Folge:** R_K(⟨3,3,m⟩) ≥ 6m + 3 für m ≥ 28 ist von einem Leser gegengelesen (Opus; Autor ist Dot, also ein anderer Anbieter), relativ zu den Eingängen. Der zweite Leser kommt später, gebündelt (Entscheidung von Justus). Kein Status.
+
+**Opus, Prüfstand** (`opus-pruefstand-lemmata.md`): Die Lemmata S1 (5), (KD)/(BLOCK), (MS4), (MM)/(M), (Q)/(SN) und (Z) wurden an 13 echten Zerlegungen nachgerechnet, mit 49 Orientierungen bei p ≥ 3 und über GF(2³¹ − 1) und GF(2²⁰). Es gab 4 949 Einzelprüfungen und keine Verletzung. Die Verfahren stammen aus dem Katalog `solven-eu/matmulcatalog_schemes` (CC BY 4.0, nur gelesen) und drei künstlich verlängerte Verfahren.
+- **gerechnet (Programm), Stichprobe des Begleitchats:** Die Skripte aus Anhang A habe ich extrahiert und V1 (Strassen ⊗ Strassen, ohne Katalog) über GF(2³¹ − 1) neu laufen lassen. Ergebnis: 58 Prüfungen ohne Fehlschlag, dasselbe Profil wie im Bericht (b = 12, l = 21, j = 9, Δ = 0, B_* = 6). Das ist eine Reproduktion, keine unabhängige Prüfung. Die Katalogfälle habe ich nicht nachgerechnet.
+- **Aussagekraft (nach Opus):** Echte Verfahren liegen weit weg von den Restprofilen. Überall ist δ = 0, also ist (Z) nirgends anwendbar, und die Verkürzung aus dem Schwellenrand bleibt ungetestet. Ein außergewöhnlicher Block nach (MM) kam nur einmal vor (V12 in Orientierung ⟨8,3,6⟩, Charakteristik p, Δ = 1, mit scharfer Blockbudget- und Mirandola–Zémor-Schranke). Δ = 2 kam nie vor. Gut geprüft sind S1 (5), (KD)/(BLOCK) mit 56 Fällen j > 0, (MS4) bei Δ = 0 und die Quadrikeninjektivität (Q) bis dim H = n, auch in Charakteristik 2.
+- **Einschätzung:** Der Prüfstand findet keinen gemeinsamen Fehler im Rahmen. Er stützt die Bausteine, die an echten Verfahren überhaupt greifen. Für (Z) und für Δ ≥ 2 sagt er nichts. Er ist kein Ersatz für die Gegenlesungen.
