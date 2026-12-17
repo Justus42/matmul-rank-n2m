@@ -8509,3 +8509,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - in `CLAUDE.md` die Regeln 2, 3, 4, 6 und 14, der Absatz zum Orchestrator und die Liste der ungeprüften Texte.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Start der Stufe 17: Startnachricht, Sammelzweig, Auftrag zur Portierung (Begleitchat als Koordination und Schreibhand, in Git nachgesehen)
+
+- **Startnachricht von Justus** am 17.12.2026 um 06:02 MEZ (05:02 UTC), im Wortlaut: „Start Stufe 17“. Kopfzeile von `PROTOKOLL.md` auf `main`: „Version 0.21“.
+- **Stand von `main`:** `485181f`, Merge von Pull Request 1436 (05:02:25 UTC). Auf diesem Commit sind keine Lean-Läufe angestoßen, weil keine Datei unter `lean/` geändert wurde. Das Paket `paket-plus-eins` war zuletzt auf dem Kopf von #1430 grün (Bericht der Aufräumrunde, Abschnitt „Kopfkommentare“).
+- **Sammelzweig `stufe17`** aus `main` bei `485181f` angelegt (05:03 UTC), ohne weitere Änderung. Die Aufnahme in die Workflows ist Schritt 1 des Auftrags S17-01.
+- **Auftrag S17-01** an eine frische Claude-Code-Sitzung: Portierung, Aussagen-Datei, Lösungsdatei, Comparator- und Palomar-Konfiguration, `erkundung/stufe17/s17-01-auftrag-portierung.md`. Die SHA-256-Tabelle des Importabschlusses kommt aus dem Bericht dieses Auftrags. Ich trage sie als Nachtrag zu diesem Eintrag ein.
+- **Eigene Vorprüfung,** als Hinweis im Auftrag und ohne Status: Keiner der 64 Dateinamen des Pakets liegt schon unter `lean/YangBounds/`.
+- **Verbrauch:** 0 Claude-Code-Sitzungen von 12, 0 Fremdmodell-Anfragen, keine Subagenten.
+- Kein Statuswechsel.
+- **Geändert:** `STATUS.md` (Start-Zeile, als Schreibhand). Nicht geändert: `PROTOKOLL.md`, `CLAUDE.md`, alles unter `lean/`, `.github/`, `ergebnisse/` und `lit/`, README.
