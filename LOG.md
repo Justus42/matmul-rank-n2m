@@ -8885,3 +8885,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz, Übergabe.
 - **Verbrauch:** zwei Sitzungen (Opus, Antigravity); keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Stufe 17, Red-Team-Runden (Begleitchat als Koordination und Schreibhand)
+
+- **Lesestand:** Zweig `redteam17-lesestand`, Commit `9c44fd5` (Kopf von `stufe17` nach S17-06, `dbdcff9`, plus `eintragstext-oeffentlich.md` = Teil I des Eintragstexts mit gefülltem I.5 und I.6, Pull Request 1486).
+- **Leser, nach Protokoll und Entscheidung von Justus:**
+  - Gemini 4 Neon über Antigravity: Pull Request 1487, `erkundung/stufe17/redteam/antigravity/redteam-neon.md`.
+  - Claude Fable über die Bridge (`claude-fable-5-2`, Batch, effort high; etwa 0,97 US-$ nach Schätzung der Bridge): `erkundung/stufe17/redteam/claude/redteam-fable.md`.
+  - GPT 6.3 Astra über die Bridge (OpenRouter, Batch, high; 0,41 US-$ laut OpenRouter): `erkundung/stufe17/redteam/openrouter/redteam-astra.md`.
+- **Gemeinsamer Befund:** Die fünf Lean-Aussagen sagen, was I.2 sagt, keine ist leer (Fable ausdrücklich). Die Funde betreffen die Prosa und die Metadaten. Als „blocking“ nennen mehrere Leser:
+  - die ZMod-2-Probe für Satz 5 im Text;
+  - die Gegenprobe des Comparators (Text und YAML beschreiben verschiedene Kontrollen);
+  - `TO FILL` und den Satz zum Stand für die Einreichung;
+  - die fehlenden Grenzen der Literaturwache im öffentlichen Text;
+  - die uneinheitliche Zuordnung von ChatGPT und dot assistant;
+  - den Titel;
+  - eine Auffüllänge in `OVERVIEW.md` (Neon).
+- **Vergeben:** S17-08, Nacharbeit: `erkundung/stufe17/s17-08-auftrag-nacharbeit-redteam.md` (Antworten je Fund, Korrekturen an Text, YAML und `OVERVIEW.md`, Nachlauf).
+- **Verbrauch:** 5 von 12 Claude-Code-Sitzungen. Fremdmodell-Anfragen: Sol (S17-04), Fable und Astra (Red-Team), Neon über Antigravity. Keine Subagenten.
+- Kein Statuswechsel.
