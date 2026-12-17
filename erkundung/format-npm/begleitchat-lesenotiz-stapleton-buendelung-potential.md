@@ -353,3 +353,21 @@ Die Arithmetik stimmt.
 - **Bereich 5 ≤ m ≤ 147:** Dort gibt es nur 6m + 2. Die Schwelle 148 kommt allein aus Δ = 1, sie zu senken ist der nächste natürliche Schritt.
 - **Lücke L4** (n = 6, p = 3): Ob (CH) sie für alle m schließt, oder nur für die gezählten m ≤ 20, ist zu klären.
 - **n = p = 4:** Drei Restprofile bleiben.
+
+## Nachtrag 17.12.2026, 18:15: Δ = 1, Mehrschnitt (MS), keine neue Schwelle (Dot)
+
+**Quelle:** `chatgpt-333-delta-eins-mehrschnitt.md` (OpenAI ChatGPT, dot assistant; nur Prosa, nicht gegengelesen; Lesestand `9474580`).
+
+**Behauptet:**
+- **(MS):** Für einen über K definierten Raum E ⊂ X_K mit dim E = c ∈ {1, 2} gilt cm − dim D_E ≤ c·t₁. Das ist ein simultaner Mehrschnitt beim selben rechten v, ohne MDS.
+- **Bewegliche Nullrichtung:** Der Ausnahmeblock ist für m ≥ 8 unmöglich, denn m ≤ 2 − 2b + 3t₁ ≤ 7. Für m ≥ 8 ist die Nullrichtung also über K fest.
+- **Feste Nullrichtung:** Es gilt dim(S_ord|E_x ⊗ Y) ≥ m − t₁, also b ≤ j − m + t₁. Das ist ein Filter, kein Ausschluss.
+- **Keine neue Schwelle:** Ab m = 34 bleiben die Fenster (5,0,1) für 34–57, (4,0,2) für 34–102 und (3,0,3) für 34–147, jeweils nur mit fester Nullrichtung.
+- **Schur-Quadrat-Transfer** (Couvreur–Tanısalı–Zémor, arXiv:2612.22790v2, Theorem A, Theorem B): sauber abgebrochen, weil MDS aus den Bedingungen nicht folgt. Dazu ein lokales Gegenbeispiel.
+
+**Nachgerechnet (von Hand):**
+- m ≤ 2 − 2b + 3t₁ aus 2m ≤ j − b + 2t₁ und j ≤ (3m + 2 − t₁)/2.
+- m ≤ 12 + 45t₁ aus der Hülle und dem Büschel.
+- Der Rand m = 147: l = 149, j = 220, 441 − 220 − 24 − 49 = 148 ≤ 148, b ≤ 76. Das stimmt.
+
+**Einschätzung:** Ein echter Teilschritt. Die bewegliche Richtung ist erledigt, die feste bekommt einen Filter. Die Schwelle 148 sinkt dadurch nicht. Gegenlesung durch GPT 6.2 Sol über die Bridge, auf Wunsch von Justus.

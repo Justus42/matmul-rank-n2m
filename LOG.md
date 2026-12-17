@@ -8904,3 +8904,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Vergeben:** S17-08, Nacharbeit: `erkundung/stufe17/s17-08-auftrag-nacharbeit-redteam.md` (Antworten je Fund, Korrekturen an Text, YAML und `OVERVIEW.md`, Nachlauf).
 - **Verbrauch:** 5 von 12 Claude-Code-Sitzungen. Fremdmodell-Anfragen: Sol (S17-04), Fable und Astra (Red-Team), Neon über Antigravity. Keine Subagenten.
 - Kein Statuswechsel.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechsundsechzigster Teil: ⟨3,3,m⟩, Δ = 1, Mehrschnitt (Dot); Gegenlesung durch Sol
+
+- **Abgelegt:** `erkundung/format-npm/chatgpt-333-delta-eins-mehrschnitt.md` (Dot). Nur Prosa, nicht gegengelesen.
+  - (MS): simultaner Mehrschnitt ohne MDS.
+  - Die bewegliche Nullrichtung ist bei Δ = 1 ab m = 8 unmöglich; die feste bekommt einen Filter.
+  - Die Schwelle 148 sinkt nicht. Der Transfer nach Couvreur–Tanısalı–Zémor ist begründet abgebrochen.
+- **Nachgerechnet:** die drei Ungleichungen und der Rand m = 147.
+- **Bridge, Freigabe Justus (17.12.):** Gegenlesung durch GPT 6.2 Sol (OpenRouter, Batch, high). Die Antwort wird nach dem Abholen abgelegt.
+- **Nachgeführt:** Lesenotiz, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
