@@ -310,3 +310,26 @@ Die Arithmetik stimmt.
 - Mit h_I − b ≥ 7m/6 − 1 und |I| ≥ h_I + (h_I − b + 2)/2 folgt |I| ≥ b + 7m/4 − 1/2.
 
 **Einschätzung:** Dobby hält ehrlich an. Ein weiterer Schritt braucht einen Brent-Schritt, der Ausnahmeblock und Rückkehrkette verbindet. Das ist jetzt Gegenstand des Fable-Auftrags `auftrag-fable-delta-positiv.md`.
+
+## Nachtrag 17.12.2026, 16:45: Kanalzerlegung, Δ = 2-Rest geschlossen, ⟨3,3,m⟩ ≥ 6m + 3 ab m = 148 (Fable, Pull Request 1478)
+
+**Quelle:** `fable-delta-positiv.md` (Claude Code, Fable). Entwurf aus einer Sitzung, nicht gegengelesen.
+
+**Behauptet:**
+- **(KZ) Kanalzerlegung:** Das Werkzeug umgeht Δ. Es arbeitet mit dem Dualrest t₁ = B_*, der misst, wie weit die a Kanäle des Punktschnitts voneinander abhängen.
+  - Bei t₁ = 0 zerfällt der Schnitt in gleiche Kanäle.
+  - Bei t₁ = 1 überlappen die Kanäle höchstens in einem Vektor π.
+  - Großes Δ erzwingt über die Bilanz kleines t₁.
+- **(KS) Kanalsatz** für ⟨3,3,m⟩, r = 6m + 2, m ≥ 24: Es gibt keinen Punktschnitt mit (t′ = 0, g ≤ 4) oder (t′ = 1, g ≤ 3). Damit fällt der ganze Δ = 2-Rest, ohne die Hüllenfassung von Lemma B.
+- **Folgerung:** R_K(⟨3,3,m⟩) ≥ 6m + 3 für m ≥ 148 über jedem Körper, relativ zu drei nicht gegengelesenen Eingängen:
+  - dünne Rückkehr und Δ = 0 (Machbarkeitsprobe);
+  - Δ = 1 mit der Hüllenfassung von Lemma B (Dobby).
+  
+  Die Schwelle 148 stammt allein aus Δ = 1.
+- **(CH) Neuer Filter** für ⟨n,p,m⟩ ohne Bedingung an w und Δ: l ≥ a·w + (a·d − ρ)/(a − 1). Er greift in dem Zweig mit großem j, in dem (DG) und (K-DG) abgeschaltet sind.
+  - Die Restprofile aus V-NPM bei n = 6, p = 3 (Lücke L4) verletzen (CH).
+  - Bei n = p = 4 fallen die Profile mit w = 3, die mit w = 2 bleiben.
+  - Abgezählt ist das noch nicht.
+- **Steigung über n + p:** kein Ansatz.
+
+**Einschätzung:** Das ist das wichtigste Ergebnis des Tages. Erstmals steht ein vollständiger Beweisweg für 6m + 3 bei ⟨3,3,m⟩ da, und mit (CH) ein Werkzeug, das direkt die Lücken der Lückenkarte trifft. Alles hängt an der Gegenlesung von (KZ) und (KS), vor allem §5.2, und an den Eingängen Δ = 0 und Δ = 1. Diese Gegenlesung sollte gebündelt kommen, als Nächstes.
