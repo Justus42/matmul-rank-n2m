@@ -24,7 +24,7 @@ Lower bounds one above the known general bounds for the tensor rank of rectangul
 
 For a field K, write R_K(⟨n,p,m⟩) for the tensor rank of the multiplication of an n × p matrix by a p × m matrix over K, that is, the least number of products in a bilinear algorithm. We prove five statements in Lean 4 with Mathlib. Four of them hold over every field, without any condition on the characteristic.
 
-First, R_K(⟨n,2,m⟩) ≥ (n+2)m + n − 2 for all 4 ≤ n ≤ m. This is one more than the general bound of Yang (2026). Second, R_K(⟨n,p,m⟩) ≥ (n+p)m + n − 1 for all 4 ≤ n ≤ m and p ≥ 3. This is one more than the bound claimed by Stapleton (2026), and in particular it re-establishes that claim with a machine-checked proof. Third, R_K(⟨3,3,m⟩) ≥ 6m + 2 for every m ≥ 5, one more than Stapleton's claimed 6m + 1. Together with the published bounds for m ≤ 4 [OFFEN: m = 1, 2 mit Quelle belegen], this gives 6m + 2 for every m ≥ 1.
+First, R_K(⟨n,2,m⟩) ≥ (n+2)m + n − 2 for all 4 ≤ n ≤ m. This is one more than the general bound of Yang (2026). Second, R_K(⟨n,p,m⟩) ≥ (n+p)m + n − 1 for all 4 ≤ n ≤ m and p ≥ 3. This is one more than the bound claimed by Stapleton (2026), and in particular it re-establishes that claim with a machine-checked proof. Third, R_K(⟨3,3,m⟩) ≥ 6m + 2 for every m ≥ 5, one more than Stapleton's claimed 6m + 1. [OFFEN: Peng–Wu ⟨3,3,4⟩ ≥ 26 ist öffentlich nicht auffindbar (Deep Research 17.12.). Solange das nicht belegt ist, keine Aussage „für jedes m ≥ 1“; m = 1, 2, 3 sind belegt (9, 15 aus Bläser 1999, 21 Ivanov).]
 
 The constant in the first statement cannot be improved in general. R_K(⟨4,2,4⟩) = 26 over every field (registered earlier, PALOMAR-2026-11-26-000064), and our fifth statement gives R_K(⟨4,2,5⟩) = 32 over every field in which 2 ≠ 0. Both values meet the bound (n+2)m + n − 2 exactly.
 
@@ -67,18 +67,18 @@ Only the five statements above are registered and compared. The lemmas named her
 ## I.4. Relation to previous work
 
 - **⟨n,2,m⟩.** Yang (arXiv:2609.14393) proves (n+2)m + n − 3 for m ≥ n ≥ 4 over arbitrary fields. Statement 1 adds one. At (n,m) = (4,4) and (4,5), statement 1 is attained, so the additive constant is optimal there.
-- **⟨n,p,m⟩, p ≥ 3.** Stapleton (Zenodo 24732045, 2026) claims (n+p)m + n − 2. Statement 2 adds one, with a machine-checked proof. Stronger bounds are known in parts of the range:
-  - Bläser's 5/2 n² − 3n for square formats from n = 8 on (Bläser 1999, FOCS);
-  - Landsberg's bounds over ℂ for some formats ⟨s,s,t⟩ (2014);
-  - Peng and Wu for ⟨3,4,4⟩ and permutations over every field (2026).
+- **⟨n,p,m⟩, p ≥ 3.** Stapleton (Zenodo 24732045, 2026) claims (n+p)m + n − 2. Statement 2 adds one, with a machine-checked proof. The bound is asymmetric in (n,p,m) and is strongest after permuting a format to 3 ≤ p ≤ n ≤ m; our novelty claim refers to this orientation. For p > m, Bläser's lk + kr + l − k + r − 3 (1999, Comput. Complexity 8) is stronger on the literal triple. Stronger bounds are also known in parts of the range 3 ≤ p ≤ n ≤ m:
+  - over every field: Bläser's 5/2 n² − 3n for square formats from n = 8 on (Bläser 1999, FOCS), and its substitution lifts to some near-cubic formats, beginning at ⟨10,10,11⟩;
+  - over ℂ: Landsberg (2014) for ⟨n,n,n⟩ with n ≥ 8, for ⟨m,p,m⟩ with 8 ≤ p ≤ m, and for ⟨n,n,m⟩ with n ≥ 8 and m ≤ 2n − 8;
+  - over GF(2): Wu and Peng (Zenodo 24836644, 2026), R(⟨3,4,4⟩) ≥ 32 and R(⟨4,4,4⟩) ≥ 39, stronger than statement 2 at ⟨4,3,4⟩ (31) and ⟨4,4,4⟩ (35); Tomar (hexagon:2611.00372) matches both values.
   
-  [OFFEN: vollständige Liste der Bereiche aus der Literaturwache; Vorarbeit: von 391 Formaten bis Größe 12 heben unsere Sätze 365 über jede frühere Schranke über jedem Körper.]
+  [OFFEN: Grenzen aus der Deep-Research-Karte, ohne Status, durch die Literaturwache der Stufe bestätigen. Die Zahl 365 von 391 (#1394) nur, wenn die Wache sie trägt.]
 - **⟨3,3,m⟩.** Over every field, the previously known general bounds for ⟨3,3,m⟩ are Bläser's 2mn + 2n − m − 2 for ⟨n,m,n⟩, m ≥ n ≥ 3 (Bläser 2003), which gives 5m + 4 for ⟨3,m,3⟩, and Stapleton's claimed 6m + 1. For small m the following is known over every field:
   - ⟨3,3,3⟩ ≥ 21 (Ivanov 2026, Lean, github.com/AIV5/mmrank21);
-  - ⟨3,3,4⟩ ≥ 26 (Peng and Wu 2026).
+  - [OFFEN: ⟨3,3,4⟩ über jedem Körper; Peng–Wu öffentlich nicht auffindbar. Belegt ist Bläser 2003 mit 24.]
   
-  Statement 4 continues this for m ≥ 5. Over GF(2) stronger values are known for small m, for example R(⟨3,3,3⟩) = 23 (Tomar, arXiv:2610.11823) and ⟨3,3,4⟩ ≥ 28. [OFFEN: Quelle für 28 (Sun) und ob über endlichen Körpern für m = 5, 6 Stärkeres bekannt ist.]
-- **⟨4,2,5⟩.** The rank 32 over fields with 2 ≠ 0 combines AlphaEvolve's decomposition with statement 1. In characteristic 2 the rank is 32 or 33. [OFFEN: Quelle der 33 über GF(2) nennen.]
+  Statement 4 continues this for m ≥ 5. Over GF(2) stronger values are known for small m, for example R(⟨3,3,3⟩) = 23 (Tomar, arXiv:2610.11823) and R(⟨3,3,4⟩) ≥ 27 (Tomar, hexagon:2611.00372). No bound reaching 32 for ⟨3,3,5⟩ or 38 for ⟨3,3,6⟩ is known over any field.
+- **⟨4,2,5⟩.** The rank 32 over fields with 2 ≠ 0 combines AlphaEvolve's decomposition with statement 1. In characteristic 2 the rank is 32 or 33; the upper bound 33 is Hopcroft–Kerr (1971). AlphaEvolve's decomposition has coefficients in ℤ[1/2] and, by a public check (wbeni95/complexity-pairs-dataset), has no 2-integral equivalent form. [OFFEN: diese Angabe prüfen.]
 
 ## I.5. Formalization and verification
 
@@ -122,3 +122,8 @@ Koordination: Justus Jeserigk, Arzt, kein Mathematiker. Kein Mensch hat die Argu
 - **Die Formulierung „one above the known general bounds“ im Titel** ist Absicht. Sie behauptet keine Neuheit für jedes einzelne Format.
 - **Nicht im Text:** A₉ bis A₁₁, Stapleton + 2, ⟨5,2,5⟩, 6m + 3. Diese Dinge kommen in einen späteren Eintrag oder bleiben in der Erkundung.
 - **Übersicht je Satz** (Dot, 16.12.): `lean/palomarPlusOne/OVERVIEW.md` mit je einer Zeile pro Satz: exakte Aussage, Bereich, Lean-Link, entscheidendes Lemma. „Methods“ (I.3) verweist darauf und nennt je Satz dasselbe Lemma. Die Zuordnung alt → neu aus der Aufräumrunde ist die Vorlage.
+- **Deep Research, 17.12.** (`erkundung/literatur/gemini-deep-research-plus-eins-2026-12-17.pdf`, ohne Status). Daraus übernommene Korrekturen:
+  - Sun ⟨3,3,4⟩ ≥ 28 ist nicht auffindbar; Tomar gibt 27.
+  - Peng–Wu ⟨3,3,4⟩ ≥ 26 über jedem Körper ist nicht auffindbar.
+  - Für Satz 2 wird die Orientierung 3 ≤ p ≤ n ≤ m genannt.
+  - Neu aufgenommen sind die GF(2)-Werte von Wu und Peng.
