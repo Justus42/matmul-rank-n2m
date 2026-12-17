@@ -187,3 +187,22 @@ Das wirkt nur, wenn der Lauf noch nicht begonnen hat.
 **Nächster Schritt (Dots Vorschlag):** die festen Wurzelwerte in die Θ-/Quotientenbedingung Q4 einsetzen und einen gemeinsamen Rangverlust suchen.
 
 **Nachtrag 11:00 (Gegenlesung vergeben):** Gegenlesung beider Schritte an Opus in Claude Code, Auftrag `auftrag-opus-gegenlesung-a10-frobenius.md`.
+
+## Nachtrag 17.12.2026, 11:30: Gegenlesung des Frobenius-Zweigs (Opus, Pull Request 1452)
+
+**Quelle:** `opus-gegenlesung-a10-frobenius.md` (Claude Code, Opus; Lesestand `2d79e3c`). Gegenlesung, kein Status.
+
+**Urteil:** Kein Fehler kippt einen der sieben Punkte, die Abbruchregel greift nicht. Fünf Punkte tragen ohne Einschränkung: Punkt 1 (Gemini §1.2) und die Punkte 4 bis 7 (Dot §§2–4, unter Dots Zusatzannahmen). Zwei tragen mit Lücke:
+- **Punkt 2 (Satz 1.1):** Die Lücke liegt in der Darstellung. In Geminis Datei sind die abgesetzten Formeln leer, darunter die Voraussetzung des Satzes. Opus rekonstruiert sie, und dann ist die Fallunterscheidung nach e vollständig. Opus hat die Zählmaxima nachgerechnet und die K₈-Parität bestätigt.
+- **Punkt 3 (Korollar 1.2):** Die Lücke liegt in der Lesart. Bewiesen ist „ρ(k) ≠ 0“ blockweise (es gibt ein P mit h_P ≠ 0). Dot braucht nur diese Lesart. Ob auch ρ(k) ≠ 0 als Element von V_Frob gilt, bleibt offen.
+
+**Neu durch die Gegenlesung:**
+- Die Voraussetzung E ≠ L₀ in Dot §3 ist nötig. Für E = L₀ hat der Raum Dimension 2 bis 3 (Rechnung B4).
+- Unter den übrigen Annahmen von §4 folgt Dots Annahme „Blockdimension ≥ 2“ von selbst aus Q13 und S_η = 0.
+
+**Weiter offen:**
+- Dots Voraussetzungen in §§3–4 (voller Dreipunktträger, E ≠ L₀, kleine Rohgeraden und weitere);
+- Träger mit 4 oder 5 Punkten;
+- die Eingänge (D_op = Fk, S_η = 0, Kubikrang 10), die nicht gegengelesen sind.
+
+**Folge:** Die Kette Gemini → Dot gilt als gegengelesen, in der blockweisen Lesart. Der nächste Schritt ist Dots Vorschlag: die Wurzelwerte in Q4 einsetzen. Die Formeln in Geminis Datei sollte ein späterer Auftrag nachtragen, Opus' §2 hat sie.

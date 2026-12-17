@@ -8638,3 +8638,26 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag vergeben), Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe. Bridge: eine neue Neon-Anfrage zu I.4 des Eintragstexts (Batch, Freigabe Justus); sie wird mit dem Eintragstext eingetragen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfundvierzigster Teil: Eintragstext, zweite Fassung
+
+- **Geändert:** `erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md`, Teil I.
+  - I.2 nennt die fünf Sätze mit Namen.
+  - I.3 beschreibt die Beweiswege, aus den Paketberichten.
+  - I.4 ist nach der Literaturwache S17-05 abgeglichen.
+  - I.6 ist auf Englisch, I.8 eine Literaturliste.
+  - Die ungestützten Angaben (365 von 391, wbeni95) sind gestrichen.
+- **Gegenlesung von I.4 durch Gemini 4 Neon** (Bridge, Batch, Freigabe Justus): `erkundung/stufe17-vorbereitung/gemini/neon-gegenlesung-eintragstext-i4.md`. Alle Zahlen bestätigt. Die sprachlichen Befunde sind eingearbeitet, darunter Bläser als Bedingung und die Gleichheit bei (4,5) nur für 2 ≠ 0.
+- **Verbrauch:** keine Läufe. Bridge: drei Neon-Anfragen.
+  - ein direkter Aufruf mit HTTP 524, Kosten unbekannt;
+  - ein Batch ohne Text, etwa 0,25 US-$;
+  - ein Batch zu I.4, etwa 0,09 US-$.
+- **Offen im Text:** I.5 (nach dem Schlusslauf), die Herkunft je Satz in I.6, die Titel von Stapleton und Bläser.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechsundvierzigster Teil: Gegenlesung A₁₀, Frobenius-Zweig
+
+- **Eingegangen:** Pull Request 1452, `erkundung/char2-allgemein/opus-gegenlesung-a10-frobenius.md` (Claude Code, Opus; Lesestand `2d79e3c`). Kein Punkt der sieben kippt. Satz 1.1 trägt mit einer Lücke in der Darstellung (leere Formeln in Geminis Datei, von Opus rekonstruiert). Korollar 1.2 trägt in der blockweisen Lesart; ob ρ(k) ≠ 0 auch als Element von V_Frob gilt, bleibt offen.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Lesenotiz, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung, ein Rechenblock unter einer Minute; keine Fremdmodelle.
+- Kein Statuswechsel.

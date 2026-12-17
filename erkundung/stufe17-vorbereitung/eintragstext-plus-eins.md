@@ -24,7 +24,7 @@ Lower bounds one above the known general bounds for the tensor rank of rectangul
 
 For a field K, write R_K(⟨n,p,m⟩) for the tensor rank of the multiplication of an n × p matrix by a p × m matrix over K, that is, the least number of products in a bilinear algorithm. We prove five statements in Lean 4 with Mathlib. Four of them hold over every field, without any condition on the characteristic.
 
-First, R_K(⟨n,2,m⟩) ≥ (n+2)m + n − 2 for all 4 ≤ n ≤ m. This is one more than the general bound of Yang (2026). Second, R_K(⟨n,p,m⟩) ≥ (n+p)m + n − 1 for all 4 ≤ n ≤ m and p ≥ 3. This is one more than the bound claimed by Stapleton (2026), and in particular it re-establishes that claim with a machine-checked proof. Third, R_K(⟨3,3,m⟩) ≥ 6m + 2 for every m ≥ 5, one more than Stapleton's claimed 6m + 1. Combined with published bounds for m ≤ 4 (Section I.4), which are not part of our formalization, this gives 6m + 2 ≤ R_K(⟨3,3,m⟩) for every m ≥ 1.
+First, R_K(⟨n,2,m⟩) ≥ (n+2)m + n − 2 for all 4 ≤ n ≤ m. This is one more than the general bound of Yang (2026). Second, R_K(⟨n,p,m⟩) ≥ (n+p)m + n − 1 for all 4 ≤ n ≤ m and p ≥ 3. This is one more than the bound claimed by Stapleton (2026), and in particular it re-establishes that claim with a machine-checked proof. Third, R_K(⟨3,3,m⟩) ≥ 6m + 2 for every m ≥ 5, one more than Stapleton's claimed 6m + 1. Combined with known bounds for m ≤ 4 (Section I.4), some of them not yet refereed and none part of our formalization, this gives 6m + 2 ≤ R_K(⟨3,3,m⟩) for every m ≥ 1.
 
 The constant in the first statement cannot be improved in general. R_K(⟨4,2,4⟩) = 26 over every field (registered earlier, PALOMAR-2026-11-26-000064), and our fifth statement gives R_K(⟨4,2,5⟩) = 32 over every field in which 2 ≠ 0. Both values meet the bound (n+2)m + n − 2 exactly.
 
@@ -73,22 +73,22 @@ Only the five statements above are registered and compared. The lemmas named her
 
 ## I.4. Relation to previous work
 
-A literature check of 17 December 2026 (recorded in the repository in `lit/WACHE.md`) found no prior result that proves statement 1, 2 or 4 on its whole range over every field. The closest results covering the whole range are each one weaker.
+A literature check of 17 December 2026 (recorded in the repository in `lit/WACHE.md`) found no prior result that proves statement 1, 2 or 4 on its whole range over every field. The closest prior results we found that cover the whole range are each one weaker.
 
-- **⟨n,2,m⟩.** Yang (arXiv:2609.14393v3) proves (n+2)m + n − 3 for m ≥ n ≥ 4 over arbitrary fields. Statement 1 adds one. We found no bound that equals or exceeds statement 1 on any part of its range, over any field. At (n,m) = (4,4) and (4,5), statement 1 is attained, so the additive constant is optimal there.
-- **⟨n,p,m⟩, p ≥ 3.** Stapleton (Zenodo 24732045, 2026, Theorem B) proves (n+p)m + n − 2 on the same range. Statement 2 adds one. The bound is asymmetric in (n,p,m) and strongest after permuting a format to 3 ≤ p ≤ n ≤ m. For p > m, Bläser's rectangular bound lk + kr + l − k + r − 3 (Comput. Complexity 8, 1999) is stronger on the literal triple. A lower bound over the algebraic closure holds over every subfield, so the field over which Bläser states it does not matter here. Statement 2 is not new on its whole range. Bounds that equal or exceed it are known:
+- **⟨n,2,m⟩.** Yang (arXiv:2609.14393v3) proves (n+2)m + n − 3 for m ≥ n ≥ 4 over arbitrary fields. Statement 1 adds one. Apart from our own earlier exact value R(⟨4,2,4⟩) = 26, we found no bound that equals or exceeds statement 1 on any part of its range, over any field. Statement 1 is attained at (n,m) = (4,4) over every field (PALOMAR-2026-11-26-000064) and at (4,5) whenever 2 ≠ 0 (statement 5), so the additive constant is optimal there.
+- **⟨n,p,m⟩, p ≥ 3.** Stapleton (Zenodo 24732045, 2026, Theorem B) proves (n+p)m + n − 2 on the same range. Statement 2 adds one. The bound is asymmetric in (n,p,m) and strongest after permuting a format to 3 ≤ p ≤ n ≤ m with n ≥ 4. For p > m, Bläser's rectangular bound lk + kr + l − k + r − 3 (Comput. Complexity 8, 1999) is stronger on the literal triple. Sources differ on whether Bläser states this bound over every field or over algebraically closed fields. Since R_K ≥ R_K̄ for the algebraic closure K̄ of K, a lower bound proved over every algebraically closed field holds over every field. Statement 2 is not new on its whole range. Bounds that equal or exceed it are known:
   - over every field: Peng and Wu (manuscript of 9 December 2026, github.com/zxcipo753/all-field-matmul-lower-bounds, Theorem 1.1) at ⟨4,3,4⟩ (32 > 31) and ⟨4,4,4⟩ (37 > 35);
-  - over every field: Bläser's 5/2 n² − 3n (FOCS 1999) for square formats from n = 8 on, and, by our own substitution computation, in a band around the diagonal from smallest dimension 8 on;
+  - over every field: Bläser's 5/2 n² − 3n (FOCS 1999) for square formats from n = 8 on;
   - in characteristic 0: Landsberg (SIAM J. Comput. 2014) for ⟨m,n,n⟩ with 8 ≤ m ≤ n;
-  - over GF(2): Wu and Peng (Zenodo 24836644) with R(⟨3,4,4⟩) ≥ 32 and R(⟨4,4,4⟩) ≥ 39, and equality at ⟨4,4,5⟩ (43).
-- **⟨3,3,m⟩.** Over every field, the previously known general bounds for ⟨3,3,m⟩ are Bläser's 2mn + 2n − m − 2 for ⟨n,m,n⟩ (J. Complexity 19, 2003), which gives 5m + 4 for ⟨3,m,3⟩, and Stapleton's 6m + 1 (Theorem A). We found no bound that equals or exceeds statement 4 for any m ≥ 5, over any field, including GF(2). For m ≤ 4, published bounds give 6m + 2 over every field, and these are not part of our formalization:
+  - over GF(2): Wu and Peng (Zenodo 24836644) with R(⟨3,4,4⟩) ≥ 32 and R(⟨4,4,4⟩) ≥ 39, and a lower bound of 43 at ⟨4,4,5⟩, equal to statement 2.
+- **⟨3,3,m⟩.** Over every field, the previously known general bounds for ⟨3,3,m⟩ are Bläser's 2mn + 2n − m − 2 for ⟨n,m,n⟩ (J. Complexity 19, 2003), which gives 5m + 4 for ⟨3,m,3⟩, and Stapleton's 6m + 1 (Theorem A). We found no bound that equals or exceeds statement 4 for any m ≥ 5, over any field, including GF(2). For m ≤ 4, known bounds (including manuscripts and repositories that have not been refereed) give at least 6m + 2 over every field; they are not part of our formalization:
   - m = 1: 9 (the rank of matrix–vector multiplication);
   - m = 2: R(⟨3,3,2⟩) ≥ 14 (Bläser 1999, rectangular bound);
   - m = 3: ⟨3,3,3⟩ ≥ 21 (Ivanov 2026, github.com/AIV5/mmrank21);
   - m = 4: ⟨3,3,4⟩ ≥ 26 (Peng and Wu, Theorem 1.1).
   
-  Together with statement 4 this gives 6m + 2 ≤ R_K(⟨3,3,m⟩) for every m ≥ 1. Over GF(2) stronger values are known for small m: R(⟨3,3,3⟩) = 23 (Tomar, arXiv:2610.11823) and R(⟨3,3,4⟩) ≥ 28 (Sun, github.com/Lotus-in-Igne/rank334-f2, 3 December 2026).
-- **⟨4,2,5⟩.** The rank 32 over fields with 2 ≠ 0 combines AlphaEvolve's decomposition with statement 1. In characteristic 2 the rank is 32 or 33; no decomposition with 32 products is known there, and the upper bound 33 goes back to Hopcroft and Kerr (1971).
+  Together with statement 4 this gives 6m + 2 ≤ R_K(⟨3,3,m⟩) for every m ≥ 1; for m ≤ 4 this rests on the external results above. Over GF(2) stronger values are known for small m: R(⟨3,3,3⟩) = 23 (Tomar, arXiv:2610.11823) and R(⟨3,3,4⟩) ≥ 28 (Sun, github.com/Lotus-in-Igne/rank334-f2, 3 December 2026).
+- **⟨4,2,5⟩.** The rank 32 over fields with 2 ≠ 0 combines AlphaEvolve's decomposition with statement 1. In characteristic 2 the rank is 32 or 33; we know of no decomposition with 32 products there, and the upper bound 33 goes back to Hopcroft and Kerr (1971).
 
 ## I.5. Formalization and verification
 
@@ -162,3 +162,12 @@ The mathematical arguments and all Lean proofs were produced by AI systems: Clau
   - I.6 auf Englisch, I.8 als Liste.
   
   Gegenlesung durch Gemini 4 Neon über die Bridge (Freigabe Justus, 10:08).
+- **Neon-Gegenlesung von I.4, 17.12., 11:15** (Batch, Freigabe Justus; `gemini/neon-gegenlesung-eintragstext-i4.md`): Neon hat alle Zahlen bestätigt. Von seinen neun sprachlichen Befunden sind alle eingearbeitet:
+  - **Bläser:** Der Satz zum algebraischen Abschluss war zu weit gefasst. Er gilt nur, wenn die Schranke über jedem algebraisch abgeschlossenen Körper bewiesen ist. Jetzt steht er als Bedingung da.
+  - **(4,5):** Gleichheit gilt nur bei 2 ≠ 0.
+  - **Band um die Diagonale:** gestrichen, weil im Text nicht belegt.
+  - **„published“:** gestrichen, denn Peng–Wu und Ivanov sind nicht begutachtet.
+  - **Wu–Peng bei ⟨4,4,5⟩:** ist eine Untergrenze 43, keine Gleichheit des Rangs.
+  - **Abschwächungen:** drei Behauptungen über das, was es nicht gibt, sind jetzt vorsichtiger formuliert.
+  
+  Der frühere Vollauftrag an Neon (Batch, Denkbudget 32.000 Tokens) kam ohne Text zurück (etwa 0,25 US-$). Ein erster direkter Aufruf brach mit HTTP 524 ab; die Kosten dafür sind unbekannt.
