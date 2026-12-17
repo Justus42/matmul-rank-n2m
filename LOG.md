@@ -9042,3 +9042,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, Eintrag `n333-6m3-ab28` mit Marke „nur Prosa“, Hinweis bei `plus-zwei-schwellenrand`), Lesenotiz, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung (Opus), Dot im Abo. Bridge: Sols Schlussdurchsicht für Stufe 17 läuft (Batch, Freigabe von Justus).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtzigster Teil: ⟨4,2,14⟩ mit 89 Produkten (Fable); Gegenlesung ⟨3,3,m⟩ an Opus
+
+- **Pull Request 1516** (`erkundung/steigung-fuenf/pappus/claude/fable-pappus-p3.md`, Fable): Fables Konstruktionssatz gilt auch für ⟨n,2,m⟩. Die Reye-Konfiguration in P³ ist das räumliche Gegenstück zum Pappus-Netz. Ein Reye-Kern liefert ⟨4,2,14⟩ mit 89 Produkten, der Katalog hat 90. Vom Begleitchat mit eigenem Prüfer nachgerechnet: alle Brent-Gleichungen über ℚ, GF(5), GF(7) und GF(13) stimmen. Damit gilt R ≤ 89 bei 2, 3 ≠ 0, und die Steigung sinkt auf 89/14. Die Literaturwache ist offen.
+- **Neu:** `erkundung/format-npm/auftrag-opus-gegenlesung-333-schwelle.md` (Opus, sieben Punkte). Der zweite Leser folgt nach Entscheidung von Justus später, gebündelt mit anderen Gegenständen, wenn mehr zusammenkommt.
+- **Hinweis:** Das Claude-Wochenbudget von Justus ist zu 90 % verbraucht, der Reset ist am Sonntag um 3 Uhr. Claude-Sitzungen deshalb sparsam einsetzen.
+- **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück, Auftrag vergeben, Eintrag `n4214-oben-89` mit Marke „gerechnet“), Lesenotiz, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung mit Fable; keine weitere Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

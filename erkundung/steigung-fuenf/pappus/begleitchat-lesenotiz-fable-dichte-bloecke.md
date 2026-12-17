@@ -750,3 +750,21 @@ Damit liegt der Kernsatz-Weg für 486 grün auf `main`, wie es Protokoll 0.20 f�
 5. Die Angabe zu Gemini („SAT investigations“) vor Übernahme im LOG belegen oder streichen.
 
 **offen** — Wortlaut der Endfassung, Abgleich der neun Signaturen mit der Solution, Literaturwache am Einreichungstag.
+
+## Nachtrag 17.12.2026, 19:50: Pappus bei p ≥ 3: ⟨4,2,14⟩ mit 89 Produkten (Fable, Pull Request 1516)
+
+**Bericht:** `claude/fable-pappus-p3.md` mit dem Ordner `claude/fable-pappus-p3/`, Lesestand `c5a0c96`. Fable hat ⟨4,2,m⟩ gewählt, ⟨3,3,m⟩ nicht bearbeitet.
+- **Konstruktionssatz für ⟨n,2,m⟩:** Die Sätze A und B gelten wörtlich. Im ausgeglichenen Fall ist r = (3n+1)m/2 − e/2.
+- **Katalogverfahren:** ⟨4,2,5⟩ mit 32, ⟨4,2,8⟩ mit 51 und ⟨4,2,11⟩ mit 70 haben genau diese Kernform. Das Verfahren mit 32 liegt auf der Reye-Konfiguration (12 Punkte, 16 Geraden in P³), dem räumlichen Gegenstück zum Pappus-Netz.
+- **Neu:** Ein Reye-Kern mit ℓ = 23 und e = 4 gibt **⟨4,2,14⟩ mit 89 Produkten**. Der Katalog hat 90, in jeder Körperklasse. Daraus folgen die Steigung 89/14 ≈ 6,357 statt 70/11 ≈ 6,364 und mit Blocksummen ⟨4,2,25⟩ ≤ 159 und ⟨4,2,28⟩ ≤ 178.
+- Ob das Muster weiterläuft (e = 5, 6), ist offen.
+
+**Nachgerechnet vom Begleitchat** (eigener Prüfer, exakte Brüche, alle 12 544 Brent-Gleichungen):
+- `reye_4x2x14_r89_q.json` über ℚ: 0 Abweichungen;
+- die Dateien für GF(5), GF(7) und GF(13) jeweils modulo p: 0 Abweichungen;
+- `reye_4x2x11_r70.json`: 0 Abweichungen;
+- Kontrolle des Prüfers: Ein geänderter Koeffizient gibt 104 Abweichungen, ein weggelassenes Produkt 1 548.
+
+Die Nenner der ℚ-Datei haben nur die Primteiler 2, 3, 5, 7 und 13. Damit gilt R(⟨4,2,14⟩) ≤ 89 über jedem Körper der Charakteristik ≠ 2, 3: in Charakteristik 0 und p ∉ {2, 3, 5, 7, 13} über die ℚ-Datei, für p = 5, 7, 13 über die eigenen Dateien. Zusammen mit der Untergrenze 6m + 3 = 87 (`n4-familie-6m3`) gilt 87 ≤ R(⟨4,2,14⟩) ≤ 89 bei 2, 3 ≠ 0.
+
+**Einschätzung:** Das ist eine neue Obergrenze unter dem Katalogstand, wie bei ⟨3,2,m⟩ aus einer Inzidenzkonfiguration, diesmal der Reye-Konfiguration statt des Pappus-Netzes. Neu ist sie nur, wenn sie nicht schon anderswo steht. Fable hat außerhalb des Benchmarks nicht nachgesehen, eine kurze Literaturwache ist also nötig. Charakteristik 3 ist offen (über F₃ nichts gefunden, F₉ nicht versucht), Charakteristik 2 fällt aus.
