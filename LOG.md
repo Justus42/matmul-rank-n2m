@@ -9013,3 +9013,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, drei vergeben, `n43m-7m4` und `n53m-8m5` jetzt gegengelesen), Lesenotiz, Übergabe.
 - **Verbrauch:** zwei Sitzungen (Opus, Antigravity); keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebenundsiebzigster Teil: Schwellenrand (Dot), Q12 und Q13 gegengelesen (Opus)
+
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/format-npm/chatgpt-schwellenrand.md`): Das Restprofil (0, 0, d, 0) fällt im ganzen Schwellenrand L5, über eine Zielhyperebene, einen Teilrückkehrraum je Vektor und eine Koordinatenverkürzung. Für L6 gilt das, soweit die Reduktion trägt. Beispiele: ⟨7,3,7⟩ ≥ 77, ⟨7,3,8⟩ ≥ 87. Vom Begleitchat in Teilen nachgelesen, nicht gegengelesen.
+- **Pull Request 1509** (`erkundung/char2-allgemein/opus-gegenlesung-q12-q13.md`, Opus): Q12 und Q13 tragen. Zwei Lücken in der Darstellung, beide hängen an AF §6.1 und K35a.
+- **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, Eintrag `plus-zwei-schwellenrand` mit Marke „nur Prosa“), zwei Lesenotizen, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung (Opus), Dot im Abo; keine Bridge-Anfrage. Sols Batch zu Δ = 1 hängt weiter bei OpenRouter, der zweite Lauf auf `stufe17` läuft noch.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

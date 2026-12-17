@@ -278,3 +278,14 @@ Die Eingänge Q12 und Q13 sind noch nicht gegengelesen. Satz 1, Satz 2, Lemma D,
 - Eine lokale Fassung von (G1) gibt es nicht (§3.6).
 
 **Einschätzung:** Der offene Rest von T1 ist deutlich kleiner geworden und genau benannt. Alles hängt weiter an ungeprüften Eingängen: Q12, Q13, Astra (11) und §7.3, Kubikrang 10. Dazu kommt die Lesart in Lemma R, ob (G1) in OQS Satz 3 und I₁ Satz 2 noch woanders eingeht. Bevor weitere Rechnung in (G1\*) fließt, wäre eine gebündelte Gegenlesung von I₁, OQS und diesem Bericht samt Eingängen sinnvoll. Nichts davon ist dringend, Bündel A läuft nebenbei.
+
+## Nachtrag 17.12.2026, 19:15: Gegenlesung Q12 und Q13 (Opus, Pull Request 1509)
+
+**Bericht:** `opus-gegenlesung-q12-q13.md`, Lesestand `c5a0c96`. Opus hat keinen Fehler gefunden.
+- **Q12** trägt in jeder Charakteristik und für jedes η, auch für η = L₀. Benutzt wird nur AF (6).
+- **Q13** trägt und folgt schon aus der Definition von S_η.
+- **Zwei Lücken in der Darstellung:**
+  - Die Folgerung S_{L₀} = 0 bei A₁₀, L = 17 hängt an AF §6.1 (D ≢ 0) und an K35a, die beide nicht gegengelesen sind.
+  - G1 §1 nennt diese Abhängigkeit nicht.
+
+**Einschätzung:** Satz 4 (T1 ohne Querstelle unmöglich) steht damit auf festerem Grund. Als offener Eingang bleibt K35a, außerdem Astra §7.3 und der Kubikrang.

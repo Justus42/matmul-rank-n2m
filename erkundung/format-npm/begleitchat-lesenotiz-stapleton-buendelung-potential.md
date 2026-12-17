@@ -499,3 +499,30 @@ Damit sind alle vier kleinen Lücken L1 bis L4 für große m zu. Kein Status.
 - kleine m in L1 (5 ≤ m ≤ 12) und L3 (5 ≤ m ≤ 13);
 - der Schwellenrand L5/L6 (Auftrag an Dot: `auftrag-chatgpt-schwellenrand.md`);
 - die Literaturwache für 7m + 4 und 8m + 5.
+
+## Nachtrag 17.12.2026, 19:15: Schwellenrand (Dot)
+
+**Bericht:** `chatgpt-schwellenrand.md` (OpenAI ChatGPT, dot assistant), Lesestand `c5a0c96`.
+
+**Behauptung:** Das Restprofil (0, 0, d, 0) fällt im ganzen Schwellenrand L5 (p = 3, n ≥ 7, n ≤ m < m₀). Dasselbe Argument gilt für L6, sofern die analytische Reduktion aus `opus-plus-zwei-ueberall.md` §3 dort gilt. Insbesondere R_K(⟨7,3,7⟩) ≥ 77 und R_K(⟨7,3,8⟩) ≥ 87.
+
+**Kern:** Dot fixiert eine Hyperebene D' im Ziel D, statt eine feste Rückkehrrichtung zu verlangen. Dann geht er so vor:
+1. **(Z):** Der Pool N' = {η ∈ ker f₁ : f_i(η) ∈ D'} hat Dimension ≥ b − 2d + 1.
+2. **Teilrückkehrraum:** Jedes η hat seinen eigenen Teilrückkehrraum H_η mit dim H_η ≥ d + 2 − δ.
+3. **(Q), gewichteter quadratischer Preis auf H_η allein, in jeder Charakteristik:** dim 𝒜_H²B_η = C(dim H + 1, 2).
+4. **Koordinatenverkürzung:** Man verkürzt um b − 2d Koordinaten und wählt η im Pool. Dann liegen alle Quadriken in einem Schnitt von P der Dimension 3d.
+5. **Widerspruch:** Wegen δ ≤ ⌊d/2⌋ − 1 ist C(⌈d/2⌉ + 4, 2) > 3d.
+
+Neu gegenüber Opus' gescheitertem Teilkern (Q-H) ist die Reihenfolge: zuerst das Ziel, dann der Vektor, dann dessen eigener Rückkehrraum. Kreuzterme X·H werden nicht gebraucht.
+
+**Nachgelesen vom Begleitchat** (keine Gegenlesung im Sinn des Protokolls):
+- (Z) und die Dimension von H_η stimmen.
+- Die Verkürzung stimmt: Die Koordinaten sind auf P unabhängig, weil sie es auf B(N') sind. Das gewählte η erfüllt B_η ≠ 0, und die Produkte verschwinden koordinatenweise mit.
+- Der Schritt in Charakteristik 2 stimmt: Eine reine Quadratsumme ist additiv und verschwindet daher auf dem Spann.
+- Die Ungleichung am Ende und das Beispiel ⟨7,3,7⟩ (21 > 18) stimmen.
+- Nur auf Plausibilität gelesen ist die Ableitungsidentität (A), samt Vorzeichen und des Terms aus der Ableitung von A_x.
+- Das Argument braucht m < m₀ nicht. Es schließt das Profil überall, wo die Reduktion es liefert.
+
+**Einschätzung:** Wenn das trägt, ist B+ bei p = 3 bis auf die kleinen m von L1 (5 ≤ m ≤ 12) und L3 (5 ≤ m ≤ 13) zu, und bei L6 bis auf die Reichweite der Reduktion. Gegenlesung nötig, wieder mit zwei Anbietern.
+
+**Vorsicht, übergreifend:** Alle Ergebnisse von heute stehen auf demselben Rahmen: S1 (Hauptkette in Lean), S2, (KD), (BLOCK) und die Profilreduktionen. Ein Fehler dort träfe alle zugleich. Da die bekannten Obergrenzen weit über unseren Schranken liegen, kann kein Katalogwert einen solchen Fehler aufdecken. Eine Gegenprobe der Lemmata an echten Verfahren ist deshalb sinnvoll, ebenso eine Suche nach der Herkunft der Methoden.
