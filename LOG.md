@@ -8763,3 +8763,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechsundfünfzigster Teil: ⟨3,3,m⟩, Δ = 1 ab m = 148 (Dobby); Nachtrag zur Landkarte
+
+- **Abgelegt:** `erkundung/format-npm/chatgpt-333-delta-eins-ausschluss.md` (OpenAI ChatGPT, „Dobby“). Nur Prosa, nicht gegengelesen. Inhalt: Δ = 1 ist bei Länge 6m + 2 ab m = 148 ausgeschlossen. Offen bleibt Δ = 2 mit g ∈ {3, 4}. Kein Beweis von 6m + 3.
+- **Nachgerechnet:** die Ungleichungen (unten), (Büschel), (oben) und die Schwelle 148 (von Hand).
+- **Geändert:** `erkundung/LANDKARTE.md` mit einem Nachtrag „16. und 17.12.“ vor den Strängen: Stufe 17 und B-044, Literaturwache, A₁₀-Kette, Stapleton + 2 und (KD), ⟨3,3,m⟩, Seitenlinie ⟨3,3,4⟩. So eignet sich die Landkarte als Übergabe an andere Modelle.
+- **Nachgeführt:** Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
