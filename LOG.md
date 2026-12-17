@@ -9069,3 +9069,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, `n333-6m3-ab28` mit Marke „gegengelesen“), Lesenotiz, Übergabe.
 - **Verbrauch:** zwei Claude-Code-Sitzungen (Opus), keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertdreiundachtzigster Teil: Methodenherkunft (Gemini Deep Research); Dot auf ⟨3,3,m⟩ unter 28
+
+- **Eingegangen, Gemini Deep Research** (PDF von Justus hochgeladen, abgelegt als `erkundung/literatur/gemini-dr-methodenherkunft.pdf`, Notiz `gemini-dr-methodenherkunft-notiz.md`): Die Normalform hat Vorläufer bei Shitov, Yang und Tsyganov et al., der Blockbaustein in der linearen Kneser-Theorie (Mirandola–Zémor, Bachoc–Serra–Zémor), die Koordinatenverkürzung in der Substitutionsmethode. Für den Mehrschnitt bei p ≥ 3 und den quadratischen Preis fand Gemini keinen Vorläufer. Das ist kein Neuheitsnachweis. Offen bleiben Peng–Wu (All-Field) und Bläser im Volltext. Stapleton konnte Gemini nicht lesen; die Notiz ergänzt das aus der Lesung des Begleitchats vom 15.12.
+- **Neu:** `erkundung/format-npm/auftrag-chatgpt-333-unter-28.md` (Dot): die Schwelle 28 für ⟨3,3,m⟩ ≥ 6m + 3 senken, über das Fenster (3,0,3) bei Δ = 1 und über Δ = 2.
+- **Nachgeführt:** `erkundung/stand.yml` (ein Auftrag zurück, einer vergeben), Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage; Gemini im Abo.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

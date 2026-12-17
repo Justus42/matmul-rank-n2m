@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-17T20:15+01:00"
+stand: "2026-12-17T20:30+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -285,7 +285,8 @@ auftraege:
   - { id: gegenlesung-schwellenrand-opus, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Gegenlesung Schwellenrand (Dot) mit Reduktion und Reichweite L6, sieben Punkte", datei: "erkundung/format-npm/auftrag-gegenlesung-schwellenrand.md", status: zurueck, seit: "2026-12-17", hinweis: "#1513: Punkte 1–6 tragen; 7 trägt mit Darstellungslücke (Reihenfolge der Reduktion), gilt in ganz L5 und L6" }
   - { id: gegenlesung-schwellenrand-neon, an: "Antigravity", modell: "Gemini 4 Neon, Reasoning high", gegenstand: "Gegenlesung Schwellenrand: Reduktion L5, (Z) mit Verkürzung, (Q) mit (A)", datei: "erkundung/format-npm/auftrag-gegenlesung-schwellenrand.md", status: zurueck, seit: "2026-12-17", hinweis: "#1514: Reduktion L5, (Z) mit Verkürzung, (Q) mit (A) tragen" }
   - { id: pruefstand-lemmata, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Prüfstand: S1 (5), (KD)/(BLOCK), (MS4), (MM), (Q), (Z) an echten Verfahren", datei: "erkundung/format-npm/auftrag-opus-pruefstand-lemmata.md", status: zurueck, seit: "2026-12-17", hinweis: "#1520: keine Verletzung an 13 Verfahren; (Z) mangels δ ≥ 1 nicht anwendbar, Δ = 2 kam nicht vor" }
-  - { id: gemini-dr-methodenherkunft, an: "Gemini", modell: "Deep Research", gegenstand: "Herkunft der Methoden hinter „plus zwei überall“", datei: "erkundung/literatur/auftrag-gemini-dr-methodenherkunft.md", status: vergeben, seit: "2026-12-17" }
+  - { id: gemini-dr-methodenherkunft, an: "Gemini", modell: "Deep Research", gegenstand: "Herkunft der Methoden hinter „plus zwei überall“", datei: "erkundung/literatur/auftrag-gemini-dr-methodenherkunft.md", status: zurueck, seit: "2026-12-17", hinweis: "Bausteine 1, 2, 5 haben Vorläufer (Yang/Shitov, lineare Kneser-Theorie, Substitution); Mehrschnitt p ≥ 3 und quadratischer Preis ohne Fund; Peng–Wu (All-Field) und Bläser im Volltext offen; Notiz gemini-dr-methodenherkunft-notiz.md" }
+  - { id: 333-unter-28, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,3,m⟩ ≥ 6m + 3: Schwelle 28 senken (Fenster (3,0,3) bei Δ = 1, Δ = 2)", datei: "erkundung/format-npm/auftrag-chatgpt-333-unter-28.md", status: vergeben, seit: "2026-12-17" }
   - { id: astra-reye-127, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "Reye-Kerne für ⟨4,2,m⟩: 127 bei m = 20, dann 108 bei 17 und 76 bei 12", datei: "erkundung/reye-42m/auftrag-codex-astra-reye-127.md", status: vergeben, seit: "2026-12-17" }
   - { id: gemini-dr-reye-42m, an: "Gemini", modell: "Deep Research", gegenstand: "Literaturwache ⟨4,2,14⟩ ≤ 89, Steigung 89/14 und Methode der Reye-Kerne", datei: "erkundung/literatur/auftrag-gemini-dr-reye-42m.md", status: vergeben, seit: "2026-12-17", hinweis: "Wache für die laufende Forschung; vor einer Einreichung eigene Wache durch ChatGPT" }
   - { id: 333-schwelle, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,3,m⟩ ≥ 6m + 3: Schwelle 148 mit (MS4)/(MM) senken", datei: "erkundung/format-npm/auftrag-chatgpt-333-schwelle.md", status: zurueck, seit: "2026-12-17", hinweis: "Dot: 6m + 3 ab m = 28 (Δ = 0 ab 18, Δ = 1 ab 28 über (MM) und neue Blockschranke, Δ = 2 ab 24); nicht gegengelesen" }
