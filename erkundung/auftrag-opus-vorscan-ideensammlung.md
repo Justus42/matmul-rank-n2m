@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Auftrag an Antigravity (Gemini 4 Neon, Reasoning high): Vor-Scan der Ideensammlung
+# Auftrag an Claude Code (Opus 5.5): Vor-Scan der Ideensammlung
 
 Repo: github.com/Justus42/matmul-rank-n2m (Stand `main`). Nenne den Commit im Bericht.
 
@@ -44,6 +44,6 @@ Zum Schluss: die drei Ideen mit dem besten Verhältnis von Nutzen zu Aufwand, in
 
 ## Form
 
-- Ergebnisdatei `erkundung/antigravity-vorscan-ideensammlung.md`. Erste Zeile: „Außerhalb der Stufen, ungeprüft, kein Status.“
+- Ergebnisdatei `erkundung/opus-vorscan-ideensammlung.md`. Erste Zeile: „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Zuerst die drei Empfehlungen, dann eine Tabelle: Abschnitt, Idee (Stichwort), Klasse, Begründung, erster Schritt.
-- Schreib die Datei selbst ins Repo, auf eigenem Branch von `main`, und öffne einen eigenen Pull Request an `main`. Titel ohne Urteil. Ändere keine anderen Dateien.
+- Eigener Branch von `main`, Pull Request an `main`, Titel ohne Urteil. Ändere keine anderen Dateien. Keine Fremdmodelle, keine Subagenten.

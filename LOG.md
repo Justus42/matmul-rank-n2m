@@ -8971,8 +8971,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/format-npm/chatgpt-mehrschnitt-delta-eins.md`): Mehrschnitt mit beweglichen Dualräumen. Alle 21 Restprofile von L1 und L3 mit σ_w ≥ 1 fallen im Teilfall Δ ≥ 1 ab m = 12. Mit (MS4) für Δ = 0 fallen L1 ab m = 13 und L3 ab m = 14 (Zusammensetzung vom Begleitchat nachgezählt). Folgerung: ⟨4,3,m⟩ ≥ 7m + 4 und ⟨5,3,m⟩ ≥ 8m + 5. Nicht gegengelesen.
 - **Neu, auf Wunsch von Justus:**
-  - `erkundung/format-npm/auftrag-antigravity-benchmark-obergrenzen.md` (Neon): beste bekannte Obergrenzen für p ≥ 3 und n ≥ 4 aus den Katalogen, Vorarbeit für eine mögliche Fable-Erkundung zu Pappus bei p ≥ 3;
-  - `erkundung/auftrag-antigravity-vorscan-ideensammlung.md` (Neon): Sichtung der Ideensammlung.
+  - `erkundung/format-npm/auftrag-chatgpt-benchmark-obergrenzen.md` (ChatGPT): beste bekannte Obergrenzen für p ≥ 3 und n ≥ 4 aus den Katalogen, Vorarbeit für eine mögliche Fable-Erkundung zu Pappus bei p ≥ 3;
+  - `erkundung/auftrag-opus-vorscan-ideensammlung.md` (Opus): Sichtung der Ideensammlung. Beide nicht an Antigravity: Dessen Wochenbudget bleibt für Gegenlesungen (Entscheidung von Justus).
 - **Ideensammlung:** Die zurückgestellte Idee „Obergrenzen für p ≥ 3 nach dem Pappus-Prinzip“ ist nachgetragen. Sie war im Chat besprochen, aber nicht eingetragen worden.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück, zwei Aufträge vergeben, Einträge `n43m-7m4` und `n53m-8m5` mit Marke „nur Prosa“), Lesenotiz, Übergabe.
 - **Verbrauch:** Dot im Abo; keine Bridge-Anfrage.

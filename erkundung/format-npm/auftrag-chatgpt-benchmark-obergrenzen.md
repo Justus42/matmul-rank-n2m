@@ -1,8 +1,8 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Auftrag an Antigravity (Gemini 4 Neon, Reasoning high): Benchmark der besten bekannten Obergrenzen für p ≥ 3 und n ≥ 4
+# Auftrag an ChatGPT: Benchmark der besten bekannten Obergrenzen für p ≥ 3 und n ≥ 4
 
-Repo: github.com/Justus42/matmul-rank-n2m (Stand `main`). Nenne den Commit im Bericht.
+Repo (nur lesen): github.com/Justus42/matmul-rank-n2m (Stand `main`). Nenne den Commit im Bericht.
 
 ## Zweck
 
@@ -49,7 +49,7 @@ Je Eintrag: Wert, Koeffizientenbereich bzw. Körperbedingung (ℤ, ℚ, Charakte
 
 ## Form
 
-- Ergebnisdatei `erkundung/format-npm/antigravity-benchmark-obergrenzen.md`. Erste Zeile: „Außerhalb der Stufen, ungeprüft, kein Status.“
+- Liefere das Ergebnis als Markdown-Datei (Bericht). Erste Zeile: „Außerhalb der Stufen, ungeprüft, kein Status.“
 - Zuerst die Tabelle aus Punkt 2, dann die Einzelwerte.
 - Markiere jeden Absatz als „übernommen (Quelle)“, „hergeleitet“ oder „offen“.
-- Schreib die Datei selbst ins Repo, auf eigenem Branch von `main`, und öffne einen eigenen Pull Request an `main`. Titel ohne Urteil. Ändere keine anderen Dateien.
+- Keine Repo-Änderung.

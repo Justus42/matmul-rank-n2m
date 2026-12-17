@@ -81,4 +81,4 @@ Quelle: Gespräch von Justus mit der Gemini-App, im Begleitchat eingefügt. Kein
 Quelle: früherer Begleitchat, Einschätzung im Chat, damals nicht hier eingetragen (Nachtrag).
 - **offen** — Lassen sich Pappus-artige Blöcke wie bei ⟨3,2,m⟩ auch für p ≥ 3 oder n ≥ 4 bauen, unter den bekannten Obergrenzen?
 - **Gegenprobe:** ⟨4,2,m⟩ einfach aus ⟨3,2,m⟩-Verfahren plus einer Zeile ergibt etwa 7m − ⌊m/16⌋. Das ist schlechter als der Stand: 6,5m aus ⟨4,2,4⟩ = 26, und 6,4m aus ⟨4,2,5⟩ ≤ 32 (bei 2 ≠ 0). Es bräuchte also eine wirklich neue Konstruktion.
-- **Stand 17.12.:** Erst Benchmark der Katalogwerte (`erkundung/format-npm/auftrag-antigravity-benchmark-obergrenzen.md`), danach möglicherweise eine offene Erkundung durch Fable.
+- **Stand 17.12.:** Erst Benchmark der Katalogwerte (`erkundung/format-npm/auftrag-chatgpt-benchmark-obergrenzen.md`), danach möglicherweise eine offene Erkundung durch Fable.
