@@ -146,3 +146,5 @@ Die Zeile „Stand: … · Version 0.20 · …“ wird zu „Stand: <Datum> · V
 - **Umfang:** 64 Dateien, 21 817 Zeilen; der Importabschluss vorher hatte 23 544 Zeilen. Die größte Datei hat 860 Zeilen. Alles baut in Actions ohne `sorry`, 1968 Sätze, nur Standardaxiome.
 - **Neue Dateinamen in `lean/`:** In A.3 bleiben `ChallengePlusOne.lean`, `SolutionPlusOne.lean` und `comparatorPlusOne.json`. Die Portierung übernimmt den Inhalt der Dateien aus dem Paket.
 - **Offen, kosmetisch:** Modulköpfe und Docstrings der übernommenen Dateien nennen teils noch ihr altes Paket. Die Portierung ist zeichengleich, deshalb müsste eine Korrektur vorher in der Erkundung geschehen. Das ist nicht nötig, solange der Eintragstext auf die Übersicht `OVERVIEW.md` verweist. Justus entscheidet.
+
+- **17.12., 6:15:** Kopfkommentare erledigt (#1430). Ohne Kommentare ist der Code unverändert, Actions sind grün. Damit ist das Paket für den Start bereit.

@@ -8488,3 +8488,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechsunddreißigster Teil: Kopfkommentare, Röntgenbild, m = 17
+
+- **Eingang:** #1430 (Claude Code, Opus 5.5): Kopfkommentare im Paket für Stufe 17. Ohne Kommentare ist das `diff` leer, Actions sind grün.
+- **Eingang:** #1433 (Claude Code, Opus 5.5): Röntgenbild der Pappus-Verfahren. Exakte Rechnung: kein Abstieg nach m = 12; das 64er-Verfahren liegt im A-Profil mit L = 18.
+- **Eingang:** #1434 (Claude Code, Opus 5.5): Profile bei m = 17 mit x = 7. Drei Profile bleiben offen. Nur Prosa.
+- **Nachgeführt:** Lesenotiz `erkundung/char2-allgemein/begleitchat-lesenotiz-a10-nachbau-landkarte.md`, `erkundung/stand.yml`, Protokollvorschlag, Übergabe.
+- **Verbrauch:** keine Läufe; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
