@@ -375,3 +375,29 @@ Die Arithmetik stimmt.
 - Der Strukturbefund erklärt, warum (CH) bei n = 4 und n = 5 schwächer wird: Die q-Glieder in (CH*) heben sich auf. Für L1 und L3 braucht es also ein anderes Werkzeug, nicht mehr Rechnung mit (CH).
 - L2 ist mit zwei Profilen das kleinste offene Ziel. Beide liegen bei Δ = 0 und im Gleichheitsfall von (KZ). Auftrag an Dot: `auftrag-chatgpt-l2-restprofile.md`.
 - Gegenlesung erst gebündelt, wenn Dots L2-Ergebnis zurück ist.
+
+## Nachtrag 17.12.2026, 17:45: L2 geschlossen? Mehrschnitt mit gemeinsamer rechter Richtung (Dot)
+
+**Bericht:** `chatgpt-l2-restprofile.md` (OpenAI ChatGPT, dot assistant), Lesestand `9ef4721`, nach dem Auftrag `auftrag-chatgpt-l2-restprofile.md`.
+
+**Behauptung:** Beide L2-Restprofile fallen für jedes m ≥ 6. Also R_K(⟨4,4,m⟩) ≥ 8m + 4 für m ≥ 6 über jedem Körper, relativ zu S1, (KD) und der Restliste von Opus (#1492).
+
+**Kern, neuer Schritt (MS4):** Bei Δ = 0 ist der Ausgabedualraum konstant, S' = S₀ ⊗ F mit dim S₀ = j. Für einen konstanten Dreierraum E ⊂ X gilt 3m − dim D_E ≤ 3B_*. Daraus folgt 3m ≤ (m + 2) + 9, also m ≤ 5. Der Beweis von (MS4):
+1. **Rangbudget je Schnitt:** Nach dem konstanten Quotienten Q_E hat jeder Punktschnitt höchstens B_* Dimensionen. Das gilt auch an speziellen Punkten, weil die Minoren polynomial verschwinden.
+2. **Eine gemeinsame rechte Richtung v:** Jedes A_i: V* → E* hat einen Kern, denn 4 > 3. Damit lässt sich die Zeile i des Spur-1-Schnitts (p₀v = 1) produktweise in die drei Spur-0-Schnitte p₁, p₂, p₃ ⊥ v schieben, bei demselben B_i(v).
+3. **Der Spur-1-Schnitt erzeugt alles:** Die Brent-Identität bei P = x p₀, Q = v yᵀ gibt Σ_i f(O_i)(L_i(p₀) ⊗ B_i(v)) = f für jede Form f. Also erzeugen die Zeilen ganz (E ⊗ Y)*.
+
+**Nachgelesen vom Begleitchat** (Prosa, keine Gegenlesung im Sinn des Protokolls):
+- Schritt 2 stimmt: p'_i = p₀ − κ_i/κ_i(v) liegt in v^⊥, und A_i(p'_i) = A_i(p₀).
+- Schritt 3 stimmt, direkt aus der Brent-Identität.
+- Die Zahlen stimmen: B_* = 3, j = m + 2, 2m ≤ 11.
+- Schritt 1 und die Konstanz von S' (Kürzung von diag(u₀)) habe ich nur auf Plausibilität gelesen. Das sind Dots Prüfpunkte (i) und (ii), sie gehören in die Gegenlesung.
+- Für m = 5 gibt es schon ⟨4,4,5⟩ ≥ 44 (Eintrag `stapleton-plus-zwei-kdg`). Zusammen wäre ⟨4,4,m⟩ ≥ 8m + 4 für alle m ≥ 5.
+
+**Reichweite (Hinweis des Begleitchats, ungeprüft):** (MS4) benutzt vom Profil nur Δ = 0, j und B_*. Mit dim E = a lautet es allgemein a·m − j ≤ a·B_*. Wo σ_w = 0 ist, ist Δ = 0. Mit den Restlisten aus #1492 nachgezählt:
+- **L3:** Die 8 Profile mit σ_w = 0 fallen ab m = 14. Es bleiben 5 mit σ_w = 1.
+- **L1:** Die 47 Profile mit σ_w = 0 fallen ab m = 13. Es bleiben 16 mit σ_w ≥ 1.
+
+Ob die Übertragung auf a = 2 ohne Änderung trägt, ist nicht geprüft.
+
+**Einschätzung:** Das ist ein starkes, kurzes Argument und, wenn es trägt, ein neues Werkzeug: Δ = 0 stirbt in allen Lücken für große m. Es braucht eine Gegenlesung, gebündelt mit L4 aus #1492. Vorher keine Folgeaufträge, die darauf bauen. Literaturwache für ⟨4,4,m⟩ ≥ 8m + 4 steht noch aus.

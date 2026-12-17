@@ -8928,3 +8928,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück, Auftrag vergeben, Eintrag `n63m-9m6` mit Marke „nur Prosa“), Lesenotiz, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung (Opus); keine Bridge-Anfrage. Sols Gegenlesung zu Δ = 1 läuft noch.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunundsechzigster Teil: L2 (Dot), (G1) bei A₁₀ (Opus)
+
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/format-npm/chatgpt-l2-restprofile.md`): Beide Restprofile der Lücke L2 fallen für m ≥ 6. Das Werkzeug ist ein neuer Mehrschnitt (MS4) bei Δ = 0: drei Spur-0-Schnitte mit einer gemeinsamen rechten Richtung und ein Spur-1-Schnitt, der alles erzeugt. Folgerung: R_K(⟨4,4,m⟩) ≥ 8m + 4 für m ≥ 6, relativ zu S1, (KD) und der Restliste aus #1492. In Teilen vom Begleitchat nachgelesen, nicht gegengelesen.
+- **Pull Request 1494** (`erkundung/char2-allgemein/opus-a10-g1.md`, Opus): Satz 4, T1 ohne Querstelle unmöglich, ohne (G1). Offen (G1\*): Querstelle zusammen mit einem Kernblock oder einer Stelle auf L₀. Nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, Eintrag `n44m-8m4` mit Marke „nur Prosa“), zwei Lesenotizen, Übergabe. In der A₁₀-Lesenotiz ist das Wort „bewiesen“ in einer Überschrift durch „hergeleitet“ ersetzt.
+- **Verbrauch:** eine Claude-Code-Sitzung (Opus), Dot im Abo; keine Bridge-Anfrage. Sols Gegenlesung zu Δ = 1 läuft noch.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
