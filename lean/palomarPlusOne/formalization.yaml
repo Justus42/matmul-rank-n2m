@@ -1,0 +1,127 @@
+# formalization.yaml for a Palomar entry with five compared theorems about lower bounds and one
+# exact value for the tensor rank of rectangular matrix multiplication (Challenge
+# lean/MatMulRank/ChallengePlusOne.lean, Solution lean/MatMulRank/SolutionPlusOne.lean,
+# Comparator configuration lean/comparatorPlusOne.json).
+#
+# DRAFT, written in stage 17 of the project by task S17-01, modelled on
+# lean/palomarPappus/formalization.yaml, which stays unchanged. project.description is a
+# placeholder: its text comes after the final run from
+# erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md. Every other open item is marked
+# "TO BE COMPLETED". The overview lean/palomarPlusOne/OVERVIEW.md is written after the final run.
+# Not submitted; no agent submits. Whether and when this entry is submitted is decided by the
+# repository owner.
+#
+# Use (as for the earlier entries): a submission of this repository with selected project
+# `lean`, Comparator path `lean/comparatorPlusOne.json` and metadata path
+# `lean/palomarPlusOne/formalization.yaml`, at a full 40-character commit id.
+version: v0.4
+
+project:
+  name: "TO BE COMPLETED (title of the entry text)"
+  description: >-
+    TO BE COMPLETED. Placeholder: the description is taken after the final run from the entry
+    text erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md. It states the five compared
+    theorems as they stand in lean/MatMulRank/ChallengePlusOne.lean:
+    (1) MatMulRank.yang_plus_one_all: for every field K and all 4 <= n <= m,
+    (n + 2) m + n - 2 <= R_K(<n,2,m>);
+    (2) MatMulRank.stapleton_plus_one_all: for every field K, all 4 <= n <= m and p >= 3,
+    (n + p) m + n - 1 <= R_K(<n,p,m>);
+    (3) MatMulRank.plus_one_bundle: for every field K, all 4 <= n <= m and p >= 2,
+    (n + p) m + n - 2 + [p >= 3] <= R_K(<n,p,m>);
+    (4) MatMulRank.three_three_plus_one_ge_five: for every field K and every m >= 5,
+    6m + 2 <= R_K(<3,3,m>);
+    (5) MatMulRank.rank_four_two_five_eq_32: for every field K with (2 : K) != 0,
+    R_K(<4,2,5>) = 32.
+    R_K(<n,p,m>) is MatMulRank.tensorRank K n p m, the least length of a bilinear algorithm
+    over [Field K]. The only field condition, (2 : K) != 0 in statement (5), is an explicit
+    hypothesis.
+  authors:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+      orcid: "0000-0002-4796-075X"
+  responsible_maintainers:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+      orcid: "0000-0002-4796-075X"
+  license: Apache-2.0
+
+classification:
+  arxiv: [cs.CC, math.RA]
+  msc2020: [68Q17, 15A69]
+
+sources:
+  - title: "TO BE COMPLETED (title of the entry text)"
+    type: original-proof
+    relationship: other
+    note: >-
+      TO BE COMPLETED from the entry text (provenance, novelty by range and field, as required
+      by protocol 0.21, stage 17, "Literaturwache"; the entry text does not claim novelty
+      across the board).
+    contributors:
+      - name: "TO BE COMPLETED"
+        role: "TO BE COMPLETED"
+      - name: "Justus Jeserigk"
+        role: "Coordination of the project and merging of changes."
+  - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
+    authors: ["Jason Yang"]
+    type: paper
+    id: "arXiv:2609.14393"
+    location: "TO BE COMPLETED (version and theorem)"
+    relationship: background
+    note: >-
+      Yang proves (n + 2) m + n - 3 <= R(<n,2,m>) for m >= n >= 4 over arbitrary fields.
+      Statement (1) adds one. TO BE COMPLETED.
+  - title: "AlphaEvolve: A coding agent for scientific and algorithmic discovery"
+    authors: ["A. Novikov", "et al."]
+    type: paper
+    id: "arXiv:2506.13131"
+    location: "notebook mathematical_results.ipynb of github.com/google-deepmind/alphaevolve_results, commit 4226acbf237ff9ad10ba7673a2af127a2d8a5971, variable decomposition_245"
+    relationship: background
+    note: >-
+      Source of the rank-32 decomposition of <2,4,5> behind the upper bound in statement (5)
+      (data file scheme-2x4x5-r32.json, SHA-256
+      0cf6a9cb56216e221938bde7a1be8e52a8453339a0ccbfd902c22c9734f7d0fa, as named in
+      lean/YangBounds/Upper4x2x5.lean). Copyright 2025 Google DeepMind Technologies Limited;
+      software under Apache-2.0, other materials under CC-BY-4.0. TO BE COMPLETED (licence
+      decision under protocol section 11.3, as stated in the entry text).
+  - title: "TO BE COMPLETED (Stapleton, Zenodo 24732045, and the further references of the entry text)"
+    type: other
+    relationship: background
+    note: "TO BE COMPLETED."
+
+related_formalizations:
+  - id: "PALOMAR-2026-11-26-000064"
+    relationship: other
+    note: >-
+      Entry of the same repository: the tensor rank of <4,2,4> is 26 over every field. Same
+      definitions MatMulRank.BilinearAlgorithm and MatMulRank.tensorRank. The Solution of this
+      entry uses the bridge MatMulRank.tensorRank_eq_yangBounds from MatMulRank/Solution.lean,
+      the Solution of that entry, and the theorem
+      YangBounds.Gleich444.rank_four_two_four_eq_26 for the case n = m = 4 of statement (1).
+  - id: "TO BE COMPLETED"
+    relationship: other
+    note: "TO BE COMPLETED (further entries of the same repository, including the stage-16 entry once its id is known)."
+
+automation:
+  methods:
+    - method: agent
+      models: ["claude-opus-5-5"]
+      framework: "Claude Code"
+      tool_setup: >-
+        TO BE COMPLETED. In stage 17 of the project, single tasks go to fresh Claude Code
+        sessions; task S17-01 ported the 62 files of the import closure, unchanged, into the
+        main Lean tree together with this Challenge, this Solution and the Comparator
+        configuration.
+  notes: >-
+    The repository owner, who is not a mathematician, directed the work and set the rules
+    (PROTOKOLL.md). Failed attempts: versuche/. Project log: LOG.md and archiv/.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "TO BE COMPLETED (statement check: a reviewer session and GPT 6.2 Sol; red team: Gemini 4 Neon, Claude Fable, GPT Astra)"
+  notes: >-
+    No human mathematician has reviewed the proofs. TO BE COMPLETED after the final run:
+    runs (lean-project, zweitlauf, zweitlauf-b016, comparator) on the submission commit, the
+    statement check, the second checking program for scheme-2x4x5-r32.json under protocol 5.2,
+    the literature watch and the red-team readings.

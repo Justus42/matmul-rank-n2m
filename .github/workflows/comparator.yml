@@ -34,6 +34,10 @@
 # also checks that each name in theorem_names is among the export targets read from the log of
 # run A. The configuration files under lean/ are only read; the NanoDa variants are written to
 # $RUNNER_TEMP and copied into lean/ for run A only. Nothing is submitted anywhere.
+#
+# S17-01: from stage 17 on also `comparatorPlusOne.json` (MatMulRank.ChallengePlusOne against
+# MatMulRank.SolutionPlusOne, all five names in theorem_names, same steps, the same check of the
+# export targets and the same control), as a third matrix entry of its own.
 
 name: Comparator (Challenge vs Solution)
 
@@ -51,8 +55,9 @@ on:
       - "lean/comparatorBundle.json"
       - "lean/comparatorBundle6313.json"
       - "lean/comparatorPappus.json"
+      - "lean/comparatorPlusOne.json"
   push:
-    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15, stufe16]
+    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15, stufe16, stufe17]
     paths:
       - ".github/workflows/comparator.yml"
       - "lean/**"
@@ -77,6 +82,8 @@ jobs:
             pairs: "444:comparator.json 327:comparator327.json fam:comparatorFamily.json fam3:comparatorFamily3.json 328:comparator328.json slope:comparatorSlope40283.json bundle:comparatorBundle.json bundle6313:comparatorBundle6313.json"
           - group: stage 16 pair
             pairs: "pappus:comparatorPappus.json"
+          - group: stage 17 pair
+            pairs: "plusone:comparatorPlusOne.json"
     env:
       PAIRS: ${{ matrix.pairs }}
     defaults:
