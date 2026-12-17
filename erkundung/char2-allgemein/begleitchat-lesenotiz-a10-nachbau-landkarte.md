@@ -252,7 +252,7 @@ Satz 1 hängt an Q13 und S_η = 0. Diese Eingänge sind nicht gegengelesen. In d
 
 Die Eingänge Q12 und Q13 sind noch nicht gegengelesen. Satz 1, Satz 2, Lemma D, die Eigenmarken und Lemma Q gehören in die gebündelte Gegenlesung von A₁₀.
 
-## Nachtrag 17.12.2026, 16:45: (G2) unter (G1) bewiesen (Opus, Pull Request 1477)
+## Nachtrag 17.12.2026, 16:45: (G2) unter (G1) hergeleitet (Opus, Pull Request 1477)
 
 **Quelle:** `opus-a10-querstellen.md` (Claude Code, Opus). Prosa und drei erschöpfende Gerüstprüfungen, nicht gegengelesen.
 
@@ -267,3 +267,14 @@ Die Eingänge Q12 und Q13 sind noch nicht gegengelesen. Satz 1, Satz 2, Lemma D,
 - **Erster nicht ableitbarer Schritt:** (G1), „an keinem Sonderpunkt von L₀ liegt ein Block“.
 
 **Einschätzung:** Im Dreipunktzweig von A₁₀ hängt jetzt alles an (G1), dazu an Dots übrigen Zusatzannahmen und an den Trägern mit 4 oder 5 Punkten. Die Eingänge Astra (11), Astra §7.3, der Kubikrang sowie Q12 und Q13 sind weiter nicht gegengelesen.
+
+## Nachtrag 17.12.2026, 17:45: (G1) im Teilfall T1 (Opus, Pull Request 1494)
+
+**Bericht:** `opus-a10-g1.md`, Lesestand `0114121`. (G1) ist nicht ganz hergeleitet, T1 aber weitgehend.
+- **Satz 4:** Ohne Querstelle ist T1 unmöglich, und zwar ohne (G1), auch mit Blöcken an Sonderpunkten und Stellen auf L₀. Damit gilt Satz 2 aus I₁ ohne (G1).
+- **Neue Hilfssätze an Sonderpunkten:** Lemma S0 (dim 𝒱_S = 3, Kern eindimensional), Lemma K₀ (höchstens zwei Kernblöcke, aus dim ρ𝒱 = 17), Lemma X, Lemma S (Klassifikation der Blöcke) und Lemma L₀ (Stellen auf L₀ sind nie Querstellen).
+- **Rechnung D:** 746 + 1568 Gerüste, keines erfüllbar. Die Kontrolle reproduziert I₁ Rechnung A (12 von 128).
+- **Erster nicht ableitbarer Schritt:** (G1\*), „gibt es eine Querstelle, so ist jeder Block ρ-injektiv, und auf L₀ liegt keine Stelle“. Offen ist also nur noch der gemischte Rest: Querstelle zusammen mit einem Kernblock oder einer Stelle auf L₀.
+- Eine lokale Fassung von (G1) gibt es nicht (§3.6).
+
+**Einschätzung:** Der offene Rest von T1 ist deutlich kleiner geworden und genau benannt. Alles hängt weiter an ungeprüften Eingängen: Q12, Q13, Astra (11) und §7.3, Kubikrang 10. Dazu kommt die Lesart in Lemma R, ob (G1) in OQS Satz 3 und I₁ Satz 2 noch woanders eingeht. Bevor weitere Rechnung in (G1\*) fließt, wäre eine gebündelte Gegenlesung von I₁, OQS und diesem Bericht samt Eingängen sinnvoll. Nichts davon ist dringend, Bündel A läuft nebenbei.
