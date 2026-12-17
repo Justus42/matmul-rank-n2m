@@ -5,13 +5,14 @@
 #
 # Written in stage 17 of the project: first version by task S17-01, entry text transferred by
 # task S17-06. The text of record is section I of
-# erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md, version 2 (17 December 2026).
+# erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md, version 2 (17 December 2026), as
+# aligned with this file on 17 December 2026 (I.3, I.6, I.8; pull request 1459 to main).
 # project.description contains its abstract and sections I.1 to I.4, I.6 and I.7, in plain
 # ASCII except for the name Bläser. Two sentences that repeat other sentences of the text are
 # left out (one in the abstract, one in I.4). The provenance by statement asked for in I.6 is in
 # sources[0].contributors and automation, section I.5 is in review.notes, and the references of
-# section I.8 are listed under sources. One clause of I.3 is not taken over; the reason is in
-# the report of task S17-06, lean/prosa/s17_06_schlusslauf.md.
+# section I.8 are listed under sources. Deviations and their reasons are in the report of task
+# S17-06, lean/prosa/s17_06_schlusslauf.md.
 # Modelled on lean/palomarPappus/formalization.yaml, which stays unchanged. Not submitted; no
 # agent submits. Whether and when this entry is submitted is decided by the repository owner.
 #
@@ -128,8 +129,8 @@ project:
     decomposition with 32 products there, and the upper bound 33 goes back to Hopcroft and Kerr
     (1971). AI PROVENANCE AND HUMAN INVOLVEMENT. The mathematical arguments and all Lean proofs
     were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable in the Claude app), GPT
-    models from OpenAI (in ChatGPT and in Codex, including GPT 6.3 Astra) and Gemini 4 Neon (in
-    Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol,
+    models from OpenAI (in Codex, including GPT 6.3 Astra), OpenAI ChatGPT (dot assistant; exact
+    model version not verified) and Gemini 4 Neon (in Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol,
     independently and without the project history. Justus Jeserigk (a physician, not a
     mathematician) coordinated the work and made the decisions about scope and submission. No
     human wrote or checked the mathematical arguments or the Lean proofs. Contributions by
@@ -192,7 +193,7 @@ sources:
         role: >-
           Cross-reading of the draft behind statement (4), whose check points the Lean proof of
           one lemma follows; cross-reading of the comparison with previous work in the entry text.
-      - name: "Claude companion session (Anthropic)"
+      - name: "Claude companion session (Claude Opus 5.5, Anthropic, in the Claude app)"
         role: "Drafting of the entry text and coordination of the stage-17 tasks."
       - name: "Justus Jeserigk"
         role: "Coordination of the project and merging of changes."
@@ -359,8 +360,8 @@ automation:
         generators or earlier checkers (S17-02, pruefer/zweitpruefung-s17/); the statement
         check in a reviewer role (S17-03); the literature watch and the dependency list
         (S17-05); the transfer of the entry text into this file, the final run and the
-        overview (S17-06). A Claude companion session coordinated the tasks and drafted the
-        entry text.
+        overview (S17-06). A Claude companion session (Claude Opus 5.5, in the Claude app)
+        coordinated the tasks and drafted the entry text.
     - method: agent
       models: ["openai/gpt-6.3-astra"]
       framework: "Codex"
@@ -369,14 +370,18 @@ automation:
         m = 5 and m = 6 (erkundung/codex-astra-333-m5-m6.md), in the exploration directed by
         the repository owner.
     - method: other
-      models: ["ChatGPT (OpenAI)", "Claude Fable (Anthropic)", "gemini-4-neon", "openai/gpt-6.2-sol"]
+      models: ["ChatGPT (OpenAI)", "OpenAI ChatGPT (dot assistant; exact model version not verified)", "Claude Fable (Anthropic)", "gemini-4-neon", "openai/gpt-6.2-sol"]
       tool_setup: >-
         ChatGPT (OpenAI) wrote the proof drafts behind statement (1) for n >= 5
         (erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md,
         erkundung/n2n/chatgpt-rechteck-dreierkette.md), for n = 4 and m >= 6
         (erkundung/n2n/chatgpt-n4-beweisfassung.md, erkundung/n2n/chatgpt-moonshot-n4-alle-m.md)
         and for <4,2,5> >= 32 (erkundung/chatgpt-425-geschlossene-beweisfassung.md), and the
-        draft behind statement (2) (erkundung/format-npm/chatgpt-stapleton-plus-eins.md). Claude
+        draft behind statement (2) (erkundung/format-npm/chatgpt-stapleton-plus-eins.md). OpenAI
+        ChatGPT (dot assistant; exact model version not verified) proposed a minors argument
+        for one step (B2) of <4,2,5> >= 32 (erkundung/dot-vorschlag-425-b2.md), which Claude
+        Code (Opus 5.5) repaired (erkundung/opus-gegenlesung-425-b2-minoren.md) and on which
+        the Lean proof of that step rests (erkundung/n2n/lean/paket-425/). Claude
         Fable (Anthropic, in the Claude app) wrote the draft behind statement (4) for m >= 7
         (erkundung/fable-333-plus-eins.md). Gemini 4 Neon (Google, gemini-4-neon, in
         Antigravity) cross-read that draft and the comparison with previous work in the entry
@@ -428,7 +433,22 @@ review:
     Challenge with lean/comparatorPlusOne.json for all five names, with the Lean kernel and with
     the NanoDa kernel (4 min 40 s), and con-ron on the Solution export; a control run with
     Classical.choice removed from the permitted axioms is rejected, as intended. A further
-    second run (workflow zweitlauf-b016, run 49983977187) passed. STATEMENT CHECK. Two separate
+    second run (workflow zweitlauf-b016, run 49983977187) passed. FINAL RUN. All four
+    workflows ran again on commit db7b16e61a20d8bff30e0326b8e5f6449e40ab77, the head of the
+    branch stufe17 after the entry text was transferred into this file (task S17-06,
+    lean/prosa/s17_06_schlusslauf.md). The submission state is the head after the pull request
+    that adds this paragraph; that pull request changes only this file,
+    lean/palomarPlusOne/OVERVIEW.md and lean/prosa/s17_06_schlusslauf.md, and no .lean file.
+    Lean build (run 50034335121): the same checks as above passed, with 589 .lean files in the
+    repository, the 62 ported files identical to their sources, and propext, Classical.choice
+    and Quot.sound as the only axioms of the five theorems. Second run (run 50034340540):
+    lean4checker over all 260 project modules with no failure, lean4checker --fresh on the
+    Solution module with exit 0, the same axiom report, and the dependency program with the
+    same counts as in lean/prosa/s17_abhaengigkeiten.md. Comparator (run 50034335022): all
+    five names accepted by the Lean kernel and the NanoDa kernel (run A 5 min 8 s in all;
+    NanoDa alone 29 s in run B), con-ron accepted the Solution export, and the control run
+    without Classical.choice was rejected. Second run B-016 (workflow zweitlauf-b016, run
+    50034420770, started by hand on the same commit) passed. STATEMENT CHECK. Two separate
     AI review sessions compared each Challenge statement with its intended mathematical meaning
     and confirmed all five: a fresh Claude Code session with only the Challenge file, the
     definitions and the verification rules (pruefvermerke/s17-aussagenabgleich-pruefer.md), and
