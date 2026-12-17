@@ -8781,3 +8781,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebenundfünfzigster Teil: Auftrag Katalogmeldung B-043
+
+- **Neu:** `erkundung/katalog-export/auftrag-opus-meldung-b043.md` an Claude Code (Opus). Inhalt:
+  - Leaps' eigenen Prüfer über die acht YAML-Dateien laufen lassen;
+  - die Ziele Leaps, Lille und gegebenenfalls MMC bestimmen;
+  - Meldetexte vorbereiten.
+  
+  Es wird nichts abgeschickt; melden wird Justus selbst, nicht vor dem Wochenende. Anstoß: Rückmeldung der Gemini-App zum Projektstand (17.12.).
+- **Entscheidung von Justus (17.12.):** A₉ = 45 wird nicht allein eingereicht, sondern gebündelt. Woraus das Bündel besteht, ist offen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
