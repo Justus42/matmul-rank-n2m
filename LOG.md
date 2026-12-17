@@ -8746,3 +8746,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag vergeben), Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertdreiundfünfzigster Teil: binäres ⟨3,3,4⟩, Null-Defekt mit Rang-3-Faktor (Dot)
+
+- **Abgelegt:** `erkundung/n2n/chatgpt-334-null-defekt-rang-drei.md` (Dot). Nur Prosa, nicht gegengelesen. Inhalt: Eine Zerlegung mit 28 Produkten über F₂ hat nicht zugleich Null-Defekt in der A-Position und einen Faktor vom Rang 3. Das ist ein Teilausschluss, keine neue Schranke.
+- **Nachgerechnet:** die Schlüsse in §§2–3 von Hand; die Zählung in F₂³ erschöpfend (`erkundung/n2n/begleitchat-334-kombinatorik.py`, 0 zulässige Belegungen).
+- **Neu:** Lesenotiz `erkundung/n2n/begleitchat-lesenotiz-334-f2.md`. Nachgeführt: Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
