@@ -8539,3 +8539,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** ein lokaler Lauf; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierzigster Teil: Berichtigung zur Literatur
+
+- **Berichtigt:** Peng–Wu (⟨3,3,4⟩ ≥ 26 über jedem Körper, Manuskript vom 9.12.2026) und Sun (⟨3,3,4⟩ ≥ 28 über F₂, 3.12.2026) sind öffentlich. Hinweis von Dot; Peng–Wu hat der Begleitchat geklont (`46e9f51`), bei Sun nur die Repo-Seite gelesen. Der 39. Teil hatte beide nach Gemini Deep Research als nicht auffindbar geführt.
+- **Geändert:** `erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md`. Die Aussage für jedes m ≥ 1 ist wieder drin, mit Trennung von Literatur und Lean. Neu sind Peng–Wu über jedem Körper bei ⟨4,3,4⟩ und ⟨4,4,4⟩ und Suns 28 über F₂.
+- **Nachgeführt:** Lesenotiz Literatur, Übergabe.
+- **Verbrauch:** ein Klon, eine Webabfrage; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
