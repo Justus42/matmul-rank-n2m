@@ -34,3 +34,10 @@ Repo: github.com/Justus42/matmul-rank-n2m. Lesestand ist der erste Commit auf `m
 **Grenzen:** nichts abschicken, keine Änderung an fremden Repos, keine Fremdmodelle, keine Subagenten. `.lean`-Dateien und alles außerhalb von `erkundung/katalog-export/` bleiben unverändert. Ausnahme: eine Indexdatei, die MMC an einer bestimmten Stelle verlangt; dann begründe den Ort.
 
 **Form:** Eigener Branch von `main`, Pull Request an `main`, Titel ohne Urteil.
+
+## Nachtrag 17.12.2026 (Entscheidung von Justus): MMC holt nur, was wir freigeben
+
+MMC importiert jede Datei, die die bei der Anbindung genannte Pfadvorlage trifft oder in der Indexdatei steht, auch später und automatisch. Eine Datei, die einmal abgeholt ist, wird dort festgehalten und lässt sich nicht zurücknehmen. Deshalb gilt:
+- Lege die Verfahren für MMC in einen eigenen Freigabeordner `erkundung/katalog-export/freigabe-mmc/` mit eigener, enger Pfadvorlage. Nichts aus der übrigen Erkundung darf diese Vorlage treffen; prüfe das mit einem Skript über das ganze Repo.
+- In den Freigabeordner und in die Indexdatei kommt nur, was im Repo geprüft ist und bei Palomar eingereicht oder registriert ist. Für jetzt sind das nur die 20 Verfahren zu B-043.
+- Schreib diese Regel in eine kurze `README.md` im Freigabeordner.

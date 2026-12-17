@@ -142,3 +142,22 @@ Dots Randabschluss ist also ein zweiter, unabhängiger Weg zum selben Ausschluss
 - (K-DG) unterhalb von m₀(n,p);
 - p = 3 bei n ∈ {5, 6};
 - der Schritt über die Teilfamilien hinaus zum allgemeinen (n + p)m + n.
+
+## Nachtrag 17.12.2026, 16:15: „Plus zwei überall“, Lückenkarte (Opus, Pull Request 1474)
+
+**Quelle:** `opus-plus-zwei-ueberall.md` (Claude Code, Opus; Lesestand `d371877`).
+
+**Ergebnis:**
+- **Lückenkarte** für (n+p)m + n mit 4 ≤ n ≤ m, p ≥ 3. Nach Umorientierung liegen alle Lücken bei 3 ≤ p ≤ n ≤ m, in sechs Bereichen:
+  - L1: n = 4, p = 3, m ≥ 5;
+  - L2: n = p = 4, m ≥ 6;
+  - L3: n = 5, p = 3;
+  - L4: n = 6, p = 3;
+  - L5: p = 3, n ≥ 7, m < m₀(n,3);
+  - L6: 4 ≤ p ≤ ⌊(n−1)/2⌋ + 1, m < m₀(n,p), erst ab großem n, zum Beispiel p = 4 ab n = 16.
+  
+  Ein Skript hat die Formel bis zur Dimension 60 ohne Abweichung geprüft.
+- **Neuheitskarte:** Über jedem Körper erreicht die Literatur T nur im Bläser-Band (p ≥ 8) und bei Peng–Wu ((4,3,4), (4,4,4)), in Charakteristik 0 zusätzlich bei Landsberg. Sonst ist T im Bestand neu.
+- **Schritt 2:** am Schwellenrand gescheitert. Restprofil (u, q, l, s) = (0, 0, d, 0). Dort versagt der quadratische Preis, weil er nur bei s > 0 greift. Ein Teillemma (Q-H) erledigt Teile für p ≥ 4.
+
+**Einschätzung:** Die Karte ist das wichtigste Ergebnis. Die kleinen Lücken L1 bis L4 (n ≤ 6, p = 3 und n = p = 4) sind endlich viele Familien und die natürlichen nächsten Ziele. Der Schwellenrand braucht ein Werkzeug für s = 0, verwandt mit dem Fable-Auftrag zu Δ > 0. Ich habe den Bericht nicht nachgerechnet; das Skript ist nicht abgelegt, weil der Auftrag nur eine Datei erlaubte.
