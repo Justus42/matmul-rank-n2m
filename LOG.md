@@ -8805,3 +8805,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Auftrag zurück), Lesenotiz, Übergabe.
 - **Verbrauch:** eine Claude-Code-Sitzung; keine Fremdmodelle.
 - Kein Statuswechsel.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunundfünfzigster Teil: Δ = 2 (Dot); Aufträge für B+ und A₁₀
+
+- **Abgelegt:** `erkundung/format-npm/chatgpt-333-delta-zwei-zwischenstand.md` (Dot, intern „Dobby“). Nur Prosa. Teilausschluss bei Δ = 2 und ein lokales Modell gegen den MDS-Schluss. Kein Beweis von 6m + 3.
+- **Entscheidung von Justus (17.12.):** Der Hauptforschungsbereich ist B+ (plus zwei für ⟨n,p,m⟩). A₁₀ läuft nebenbei weiter. Festgelegt wird erst vor der nächsten Registrierung. Extern heißt der ChatGPT-Assistent weiter „Dot“.
+- **Neu:**
+  - `erkundung/format-npm/auftrag-opus-plus-zwei-ueberall.md` (Opus): Lückenkarte und Neuheitskarte für (n+p)m + n, dann die kleinste Lücke schließen;
+  - `erkundung/format-npm/auftrag-fable-delta-positiv.md` (Fable, offen): Werkzeug für Δ > 0, Prüfsteine ⟨3,3,m⟩ bei Δ = 2 und (K-DG);
+  - `erkundung/char2-allgemein/auftrag-opus-a10-querstellen.md` (Opus): (G2) im Dreipunktzweig.
+- **Nachgerechnet:** die Schwelle m ≤ 51 und |I| ≥ b + 7m/4 − 1/2.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
