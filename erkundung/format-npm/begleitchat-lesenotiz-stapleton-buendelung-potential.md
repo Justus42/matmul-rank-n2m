@@ -526,3 +526,27 @@ Neu gegenüber Opus' gescheitertem Teilkern (Q-H) ist die Reihenfolge: zuerst da
 **Einschätzung:** Wenn das trägt, ist B+ bei p = 3 bis auf die kleinen m von L1 (5 ≤ m ≤ 12) und L3 (5 ≤ m ≤ 13) zu, und bei L6 bis auf die Reichweite der Reduktion. Gegenlesung nötig, wieder mit zwei Anbietern.
 
 **Vorsicht, übergreifend:** Alle Ergebnisse von heute stehen auf demselben Rahmen: S1 (Hauptkette in Lean), S2, (KD), (BLOCK) und die Profilreduktionen. Ein Fehler dort träfe alle zugleich. Da die bekannten Obergrenzen weit über unseren Schranken liegen, kann kein Katalogwert einen solchen Fehler aufdecken. Eine Gegenprobe der Lemmata an echten Verfahren ist deshalb sinnvoll, ebenso eine Suche nach der Herkunft der Methoden.
+
+## Nachtrag 17.12.2026, 19:40: ⟨3,3,m⟩ ≥ 6m + 3 ab m = 28 (Dot); Schwellenrand von Opus gegengelesen (#1513)
+
+**Dot** (`chatgpt-333-schwelle.md`, Lesestand `7c9618a`): Die Schwelle sinkt von 148 auf 28.
+- **Δ = 0:** (MS4) mit zwei Schnitten gibt m ≤ 2 + 3t ≤ 17.
+- **Δ = 1, Hauptschritt:** (MM) gibt b ≥ 2m − j − 2t. Lemma B in der Hüllenfassung gibt u ≥ 3m − j − 8t − ⌊m/3⌋.
+- **Δ = 1, neue Blockschranke:** Die Brent-Identität, auf Ausgabeformen mit Träger im Block I angewandt, zeigt, dass die rechten Faktoren auf I ganz V*⊗U* aufspannen, nicht nur eine Richtung. Zusammen mit dem Büschel aus z und H gibt das b + 2u + Parität ≤ m + 1.
+- **Δ = 1, Fenster:** (5,0,1) fällt ab m = 12, (4,0,2) ab m = 19, (3,0,3) ab m = 28.
+- **Δ = 2:** wie bisher über (KS) ab m = 24.
+
+**Nachgerechnet vom Begleitchat:**
+- die Umformung zu (11/6)m ≤ 4 + (33/2)t;
+- die ganzzahligen Grenzfälle: t = 2 fällt bei m = 19 und 20, aber nicht bei 18; t = 3 fällt bei m = 28, 29, 30, aber nicht bei 27 (b ≥ 8, u ≥ 8, 24 ≤ 28);
+- die Schranke j ≤ (3m + 2 − t)/2 aus t = 2m + l − 2j und l ≤ m + 2;
+- t ≤ 3 bei Δ = 1 und t ≤ 5 bei Δ = 0 aus der Bilanz.
+
+Nur auf Plausibilität gelesen sind die neue Inklusion V*⊗U* ⊆ span β_i (i ∈ I) und ihre Einschränkung auf T⊗Y, außerdem (3). Das sind Dots eigene Prüfpunkte. Nicht gegengelesen.
+
+**Opus, Gegenlesung Schwellenrand** (`opus-gegenlesung-schwellenrand.md`, Lesestand `7c9618a`):
+- Die Punkte 1 bis 6 tragen. Bei (A) fehlt in SR nur die Nennung des Terms aus ∂_iP₀ = e_iᵀ; die Rechnung selbst stimmt.
+- Punkt 7 trägt mit einer Lücke in der Darstellung. Die Reduktion gilt in ganz L5 und L6, aber nur in der Reihenfolge (K-P+) → u = 0, dann (Q-out) → s = 0, dann (1) → δ ≥ a, dann (K-P+) → q = 0. Opus' früherer Bericht hat s = 0 ohne (K-P+) begründet.
+- **Neon über Antigravity** (Leser 2, #1514, `antigravity-gegenlesung-schwellenrand.md`): Alle drei Punkte tragen. Das sind die Reduktion in L5 (mit demselben Hinweis zur Reihenfolge wie Opus), (Z) mit H_η und der Verkürzung, und (Q) mit (A), auch in Charakteristik 2.
+
+**Folge:** Der Schwellenrand L5 ist von zwei Lesern verschiedener Anbieter gegengelesen, relativ zur Grundlage. Damit gilt R_K(⟨n,3,m⟩) ≥ (n+3)m + n für n ≥ 7, n ≤ m < m₀(n,3). Für L6 hat nur Opus die Reduktion gelesen, also dasselbe Modell wie ihr Autor. Kein Status.

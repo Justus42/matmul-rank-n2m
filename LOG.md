@@ -9033,3 +9033,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (fünf Aufträge vergeben), Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunundsiebzigster Teil: ⟨3,3,m⟩ ab m = 28 (Dot); Schwellenrand Leser 1 (Opus)
+
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/format-npm/chatgpt-333-schwelle.md`): R_K(⟨3,3,m⟩) ≥ 6m + 3 für m ≥ 28 statt für m ≥ 148. Dafür nutzt Dot (MS4) und (MM) mit zwei Schnitten und eine neue Blockschranke aus den rechten Faktoren des Ausnahmeblocks. Zahlen vom Begleitchat nachgerechnet, nicht gegengelesen.
+- **Pull Request 1513** (`erkundung/format-npm/opus-gegenlesung-schwellenrand.md`, Opus): Dots Schwellenrand trägt in allen Punkten. Bei der Reduktion gibt es eine Lücke in der Darstellung, nämlich die Reihenfolge (K-P+) vor (Q-out). Sie gilt in ganz L5 und L6. Neon steht noch aus.
+- **Pull Request 1514** (`erkundung/format-npm/antigravity-gegenlesung-schwellenrand.md`, Neon über Antigravity): Alle drei Punkte tragen. Damit ist der Schwellenrand L5 von zwei Lesern verschiedener Anbieter gegengelesen, relativ zur Grundlage. Für L6 hat nur Opus gelesen. Kein Status.
+- **Nachgeführt:** `erkundung/stand.yml` (zwei Aufträge zurück, Eintrag `n333-6m3-ab28` mit Marke „nur Prosa“, Hinweis bei `plus-zwei-schwellenrand`), Lesenotiz, Übergabe.
+- **Verbrauch:** eine Claude-Code-Sitzung (Opus), Dot im Abo. Bridge: Sols Schlussdurchsicht für Stufe 17 läuft (Batch, Freigabe von Justus).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
