@@ -82,7 +82,7 @@ Die Ergebnisse stammen aus den Job-Logs, abgerufen über die REST-Schnittstelle 
 |---|---|---|---|
 | Lean build (`lean-project.yml`) | 50034335121 | 154239909866 „Build lean/ and report axioms“ | Erfolg, 10:43–10:55 UTC |
 | Comparator (`comparator.yml`) | 50034335022 | 154239909937 „stage 17 pair“; 154239909550 „earlier pairs“; 154239909842 „stage 16 pair“ | Erfolg, alle drei Jobs |
-| Second run (`zweitlauf.yml`) | 50034340540 | {SR_JOB} „Fresh build, lean4checker, axioms“ | {SR_RESULT} |
+| Second run (`zweitlauf.yml`) | 50034340540 | 154268138786 „Fresh build, lean4checker, axioms“ | Erfolg, 11:29–13:39 UTC |
 | Second run B-016 (`zweitlauf-b016.yml`, von Hand) | 50034420770 | 154240217210 „Check fresh statement file“ | Erfolg |
 
 ### Lean build (Lauf 50034335121)
@@ -138,7 +138,26 @@ In Lauf A gibt das Log die Zeilen erst am Ende gesammelt aus. Getrennte Zeiten f
 
 ### Second run (Lauf 50034340540)
 
-{SR_SECTION}
+Gestartet hat ihn der Push um 10:43 UTC. Er lief erst um 11:29 UTC an: Die Concurrency-Gruppe `zweitlauf-refs/heads/stufe17` hielt ihn zurück, bis der Lauf 50016870585 für den vorherigen Kopf `c027676d` fertig war. Den habe ich nicht gestartet und nicht abgebrochen.
+
+- **Ausgangslage:** frischer Checkout von `db7b16e`, Zeile `CHECKED COMMIT: db7b16e61a20d8bff30e0326b8e5f6449e40ab77`. Vor dem Bau war kein `.lake/build` vorhanden (`project .lake/build absent before build: OK`).
+- **Bau:** frischer Bau der Bibliothek, 11:31 bis 11:41 UTC.
+- **`leanchecker` über alle Projektmodule:** `L4C-SUMMARY|checked=260|ok=260|failed=0`. Darunter sind die 62 portierten Module, `MatMulRank.ChallengePlusOne` und `MatMulRank.SolutionPlusOne` (je `L4C-RESULT|proj_mods|…|exit=0`).
+- **`leanchecker --fresh`:** `L4C-FRESH|MatMulRank.SolutionPlusOne|exit=0`, 12:21 bis 13:39 UTC. Der Schritt für die Stufe 17 dauerte 6 min 55 s. Die neun früheren Prüfungen mit `--fresh` endeten ebenfalls mit Exit 0.
+- **Axiome** (eigene Datei, nur `MatMulRank.SolutionPlusOne` importiert): `S17-SECOND-RUN-AXIOMS|…|STANDARD` für die fünf Sätze und die sechs Zwischenaussagen:
+  - `Rect.rectangle_rank_ge`, `N4.n4_rank_ge_six`, `C425.n425_rank_ge_final`;
+  - `PlusOne.stapleton_rank_ge`, `ThreeThree.three_three_rank_ge_five`, `Upper4x2x5.rank_four_two_five_le_32`.
+- **Abhängigkeitsprogramm der Stufe 17:** `DEPS-MODULES` und `DEPS-TOTAL` stimmen für alle fünf Sätze mit der Tabelle in `lean/prosa/s17_abhaengigkeiten.md` überein:
+
+  | Satz | geladen | erreicht | nicht erreicht | benutzt | nicht benutzt |
+  |---|---:|---:|---:|---:|---:|
+  | `yang_plus_one_all` | 93 | 64 | 29 | 1263 | 210 |
+  | `stapleton_plus_one_all` | 93 | 30 | 63 | 448 | 368 |
+  | `plus_one_bundle` | 93 | 76 | 17 | 1530 | 209 |
+  | `three_three_plus_one_ge_five` | 93 | 33 | 60 | 498 | 401 |
+  | `rank_four_two_five_eq_32` | 93 | 41 | 52 | 703 | 314 |
+
+  `DEPS-ALL-END` ist vorhanden.
 
 ### Second run B-016 (Lauf 50034420770)
 
@@ -168,11 +187,26 @@ In Lauf A gibt das Log die Zeilen erst am Ende gesammelt aus. Getrennte Zeiten f
 
 ## 7. Abweichungen
 
-{ABW_SECTION}
+Gegenüber dem Auftrag fehlt kein Lauf. Alle Läufe des Schritts 3 liegen auf `db7b16e` und sind grün. Es gibt folgende Abweichungen und Auffälligkeiten:
+
+1. **Zeitpunkt des Second run:** Er startete wegen der Concurrency-Gruppe 46 Minuten nach dem Push (Abschnitt 5). Er lief trotzdem auf demselben Commit.
+2. **Second run B-016 von Hand angestoßen.** Der Push-Auslöser dieses Workflows greift nur bei Änderungen an seinen eigenen Pfaden, und die gab es nicht. Der Auftrag sieht das Anstoßen von Hand so vor.
+3. **Dauer der Läufe:**
+   - Der Job des Second run dauerte 2 h 9 min.
+   - Ein einzelner Schritt, „leanchecker over every project module“, dauerte 38 min (11:41:52 bis 12:19:56 UTC).
+   - Die Schritte mit `--fresh` haben im Workflow eine Grenze von 30 Minuten; der längste dauerte 13 min 40 s (Stufe 16).
+   - Der Workflow ist derselbe wie in S17-01; ich habe ihn nicht geändert.
+   - Ob Läufe in Actions unter Regel 15 („Rechenblöcke dauern höchstens 30 Minuten“) fallen, entscheide ich nicht. Ich melde die Dauer.
+4. **NanoDa:** Lauf A dauerte 5 min 8 s, in S17-01 4 min 40 s. NanoDa allein, in Lauf B gemessen, brauchte 29 s.
+5. **Links der Übersicht:** Sie zeigen auf den Commit des Schlusslaufs, wie der Auftrag es verlangt. Das Protokoll nennt den Einreichungscommit. Die `.lean`-Dateien sind an beiden Commits dieselben (Abschnitt 6).
+6. **YAML gegenüber dem Eintragstext:** Abschnitt 4, Punkte 1 bis 5. Offen für den Begleitchat:
+   - der Autorname „M. Drake Stapleton“ gegenüber „D. Stapleton“;
+   - die Zuordnung der Entwürfe mit dem Präfix `chatgpt-` zu „ChatGPT (OpenAI)“ statt zu Dot;
+   - die ungenaue Angabe zu `K(z₁,z₂)` in I.3.
 
 ## 8. Verbrauch
 
 - Eine Claude-Code-Sitzung.
 - Keine Subagenten, keine Fremdmodell-Anfragen.
 - Selbst angestoßen: ein Lauf von Hand, Second run B-016. Die übrigen Läufe startete der Push des Merges.
-- Rechenblöcke: lokal keiner. Die Läufe in Actions dauerten je Job höchstens {SR_DAUER}. Beim Second run dauern die einzelnen Schritte mit leanchecker `--fresh` laut Workflow höchstens 30 Minuten.
+- Rechenblöcke: lokal keiner. Die Läufe in Actions dauerten je Job höchstens 2 h 9 min (Second run), siehe Abschnitt 7, Punkt 3.

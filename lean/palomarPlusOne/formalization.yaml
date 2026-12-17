@@ -433,7 +433,22 @@ review:
     Challenge with lean/comparatorPlusOne.json for all five names, with the Lean kernel and with
     the NanoDa kernel (4 min 40 s), and con-ron on the Solution export; a control run with
     Classical.choice removed from the permitted axioms is rejected, as intended. A further
-    second run (workflow zweitlauf-b016, run 49983977187) passed. STATEMENT CHECK. Two separate
+    second run (workflow zweitlauf-b016, run 49983977187) passed. FINAL RUN. All four
+    workflows ran again on commit db7b16e61a20d8bff30e0326b8e5f6449e40ab77, the head of the
+    branch stufe17 after the entry text was transferred into this file (task S17-06,
+    lean/prosa/s17_06_schlusslauf.md). The submission state is the head after the pull request
+    that adds this paragraph; that pull request changes only this file,
+    lean/palomarPlusOne/OVERVIEW.md and lean/prosa/s17_06_schlusslauf.md, and no .lean file.
+    Lean build (run 50034335121): the same checks as above passed, with 589 .lean files in the
+    repository, the 62 ported files identical to their sources, and propext, Classical.choice
+    and Quot.sound as the only axioms of the five theorems. Second run (run 50034340540):
+    lean4checker over all 260 project modules with no failure, lean4checker --fresh on the
+    Solution module with exit 0, the same axiom report, and the dependency program with the
+    same counts as in lean/prosa/s17_abhaengigkeiten.md. Comparator (run 50034335022): all
+    five names accepted by the Lean kernel and the NanoDa kernel (run A 5 min 8 s in all;
+    NanoDa alone 29 s in run B), con-ron accepted the Solution export, and the control run
+    without Classical.choice was rejected. Second run B-016 (workflow zweitlauf-b016, run
+    50034420770, started by hand on the same commit) passed. STATEMENT CHECK. Two separate
     AI review sessions compared each Challenge statement with its intended mathematical meaning
     and confirmed all five: a fresh Claude Code session with only the Challenge file, the
     definitions and the verification rules (pruefvermerke/s17-aussagenabgleich-pruefer.md), and
