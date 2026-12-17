@@ -1,4 +1,4 @@
-<!-- Außerhalb der Stufen, ungeprüft, kein Status. Meldetext für den Katalog in Lille (Mail an den Betreiber, Kontakt laut https://fmm.univ-lille.fr/#contact); nicht abgeschickt. Alles unterhalb der Linie ist der Text der Mail. -->
+<!-- Außerhalb der Stufen, ungeprüft, kein Status. Meldetext für den Katalog in Lille (Mail an den Betreiber Alexandre Sedoglavic; die Katalogseite nennt keine Mailadresse, nur https://orcid.org/0000-0003-3225-8631); nicht abgeschickt. Alles unterhalb der Linie ist der Text der Mail. -->
 
 Subject: ⟨2,3,m⟩ with 5m − ⌊2m/25⌋ products for m = 13 to 32
 
@@ -6,9 +6,9 @@ Subject: ⟨2,3,m⟩ with 5m − ⌊2m/25⌋ products for m = 13 to 32
 
 Dear Alexandre Sedoglavic,
 
-your catalogue lists 5m products for ⟨2,3,m⟩, m = 13, …, 32 (65, 70, …, 160 in
-`fmm_sota.json` of 16 December 2026). We have explicit rational schemes with fewer products for
-all twenty formats:
+your catalogue lists 5m products for ⟨2,3,m⟩, m = 13, …, 32 (65, 70, …, 160; catalogue
+version 38cceb4e, read on 17 December 2026). We have explicit rational schemes with fewer
+products for all twenty formats:
 
 | m | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

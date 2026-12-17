@@ -34,10 +34,12 @@ Fremde Stände, alle am 17.12.2026 abgerufen:
 | Lille, `sedoglavic/fmm_digest` | `292ac448da19ffbcaa4df8a9a425dc78834e2d5a` (16.12.2026), `fmm_sota.json` |
 | Lille-Tensordateien, Spiegel `dronperminov/FastMatrixMultiplication` | `b764e5cabd3f215af00368b3f06a16319b82cae9`, nur `schemes/known/tensor/2x3x{5,13,16}_tensor.mpl` |
 
-Die Seite fmm.univ-lille.fr selbst war aus der Sitzung nicht erreichbar: Der Proxy der Sitzung
-lässt den Host nicht zu. Den Stand von Lille nehme ich deshalb aus `fmm_sota.json`. Diese Datei
-nennt https://fmm.univ-lille.fr/ als Quelle. Die Mailadresse des Betreibers habe ich nicht
-gesehen.
+Die Seite fmm.univ-lille.fr war zunächst gesperrt. Nach Freigabe des Hosts durch Justus habe ich
+die Hauptseite gelesen, angezeigte Version `38cceb4e4e4e2cffaabcea641dd7e3715c9eb311`. Sie führt
+⟨2,3,m⟩ für alle m = 3 … 32 mit 5m Produkten, wie `fmm_sota.json`. Der Abschnitt Contact nennt
+„Contact for this catalogue: Alexandre Sedoglavic (any feedback is welcome)“ mit einem Link auf
+https://orcid.org/0000-0003-3225-8631. Eine Mailadresse oder einen Einreichweg nennt die Seite
+nicht.
 
 ## 1. Prüfer von Leaps in Bounds
 
@@ -105,8 +107,8 @@ und GF(2) führt keiner der drei als eigenen Eintrag mit diesem Prüfweg.
 | Gibt es das Ziel? | ja | ja | ja, aktiv (letzter Commit 17.12.2026), nimmt Beiträge an (`CONTRIBUTING.md`) |
 | Format | YAML-Zertifikat, `kind: witness`, `format: matmul`, eine Zeile je Produkt: u (2×3); v (3×m); w (m×2), rationale Koeffizienten | Maple-Datei `{n}x{m}x{p}_tensor.mpl`: `Tensor:=TriadSet([Triad([U, V, W]), …])`, A·B = Σ trace(Uᵀ A) trace(Vᵀ B) Wᵀ | JSON je Verfahren, Layout „dense rows“, `n`, `m`, `u`, `v`, `w`, C spaltenweise; optional eine Indexdatei `matmulcatalog-index/1` |
 | Körperangabe | ℂ (Familiendefinition); Zeuge muss rational sein | keine eigene Angabe gesehen; Dateien sind rational (ℚ) | `fields` wird aus den Koeffizienten bestimmt; die Annahmeprüfung verlangt die Identität über ℚ, F2/F3 nur, wenn die Reduktion modulo 2 bzw. 3 aufgeht |
-| Weg | Pull Request an `daniel-munro/leaps-in-bounds` (Dateien unter `certificates/matmul-rank/`, dazu Änderung an `constants/families.yml`); Fragen zur Familie als GitHub Discussion | Mail an den Betreiber (Kontakt laut Katalogseite, Abschnitt Contact; laut `erkundung/chatgpt-katalogabgleich-ergebnisse.md` Alexandre Sedoglavic) | Issue an `solven-eu/matmulcatalog` („One-off schemes“) mit verlinkten Dateien; alternativ Anbindung des Repos (Issue-Vorlage „Wire a scheme repository“) |
-| Aktueller Stand ⟨2,3,m⟩ | Konstanten nur für m ≤ 6 (15, 20, 25, 30); ab m = 7 kein Eintrag | 5m für m = 3 … 32 | 5m für m = 3 … 32 (bester Rang je Format in `docs/catalog.json`) |
+| Weg | Pull Request an `daniel-munro/leaps-in-bounds` (Dateien unter `certificates/matmul-rank/`, dazu Änderung an `constants/families.yml`); Fragen zur Familie als GitHub Discussion | Mail an den Betreiber Alexandre Sedoglavic (Katalogseite, Abschnitt Contact: „any feedback is welcome“; die Seite nennt keine Mailadresse, nur seine ORCID) | Issue an `solven-eu/matmulcatalog` („One-off schemes“) mit verlinkten Dateien; alternativ Anbindung des Repos (Issue-Vorlage „Wire a scheme repository“) |
+| Aktueller Stand ⟨2,3,m⟩ | Konstanten nur für m ≤ 6 (15, 20, 25, 30); ab m = 7 kein Eintrag | 5m für m = 3 … 32 (Seite und `fmm_sota.json`) | 5m für m = 3 … 32 (bester Rang je Format in `docs/catalog.json`) |
 | Würde sich verbessern | m = 13 … 32 als neue Konstanten (bisher keine Schranke), nur zusammen mit der Familienerweiterung | m = 13 … 32: um 1 (m = 13 … 24), um 2 (m = 25 … 32) | m = 13 … 32: um 1 (m = 13 … 24), um 2 (m = 25 … 32) |
 
 Einzelwerte, Stand wie oben:
@@ -216,12 +218,14 @@ Pull Requests.
    soll, stellt den ersten Absatz des Textes als GitHub Discussion ein.
 2. **MMC:** Ein Issue an `solven-eu/matmulcatalog` mit Titel und Text aus `texte/mmc-issue.md`
    öffnen. Die Dateien sind verlinkt, ein Anhang ist nicht nötig.
-3. **Lille:** Die Mail aus `texte/lille-mail.md` an die Kontaktadresse der Katalogseite
-   schicken. Die Dateien sind verlinkt. Wer sie anhängen will, packt den Ordner `lille/`.
+3. **Lille:** Die Mail aus `texte/lille-mail.md` an Alexandre Sedoglavic schicken. Seine
+   Mailadresse steht nicht auf der Katalogseite. Sie muss über die Universität Lille bzw. CRIStAL
+   oder sein ORCID-Profil gesucht werden; das habe ich nicht getan. Die Dateien sind verlinkt.
+   Wer sie anhängen will, packt den Ordner `lille/`.
 
 ## Offene Punkte
 
-1. Die Mailadresse für Lille habe ich nicht gesehen (Seite gesperrt, siehe oben).
+1. Die Mailadresse für Lille steht nicht auf der Katalogseite (siehe oben).
 2. Die Seite von Leaps habe ich mit erweiterter Familie nicht gebaut. Ob der Maintainer die
    Familie erweitert und bis wohin, entscheidet er.
 3. Die unteren Schranken (R(⟨3,2,16⟩) = 79 über jedem Körper, 64/69/74 über Körpern mit
