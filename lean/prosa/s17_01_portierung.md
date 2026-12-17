@@ -373,7 +373,7 @@ In `zweitlauf.yml` kommen drei Schritte dazu, nach dem Muster der Stufe 16:
 
 ## 7. Läufe in Actions
 
-Alle Läufe gehören zum Kopf `de32433` des Pull Requests 1438 (Basis `stufe17`). Geprüft wurde der Merge-Commit des Pull Requests, `d188769`.
+Alle Läufe der Tabelle gehören zum Kopf `de32433` des Pull Requests 1438 (Basis `stufe17`). Lean build und Comparator prüften den Merge-Commit des Pull Requests, `d188769`. Der Second run prüfte den Kopf `de32433` selbst.
 
 | Workflow | Lauf | Job | Ergebnis |
 |---|---|---|---|
@@ -382,7 +382,7 @@ Alle Läufe gehören zum Kopf `de32433` des Pull Requests 1438 (Basis `stufe17`)
 | Comparator, Gruppe „earlier pairs“ | 49983977184 | 154071545922 | Erfolg |
 | Comparator, Gruppe „stage 16 pair“ | 49983977184 | 154071546231 | Erfolg |
 | Second run B-016 | 49983977187 | 154071545302 | Erfolg |
-| Second run | 49983977071 | 154071545327 | läuft noch |
+| Second run | 49983977071 | 154071545327 | Erfolg |
 
 **Lean build (Job 154071545409).**
 
@@ -417,11 +417,19 @@ Ergebnis: `S17-TOTAL: STANDARD=5`.
 
 **Comparator, übrige Gruppen.** Die acht früheren Paare (Job 154071545922) und das Paar der Stufe 16 (Job 154071546231) laufen unverändert durch, je mit `COMPARATOR-SUMMARY … OK`.
 
-**Second run (Job 154071545327).** Beim Schreiben dieses Abschnitts lief der Job noch. Bau der Bibliothek erfolgreich, `leanchecker` über alle Projektmodule läuft. Sein Ergebnis wird nachgetragen.
+**Second run (Job 154071545327, 05:28 bis 07:40 UTC, `CHECKED COMMIT: de3243397a61acbfdafc49cc6d29635982492a3f`).**
+
+- Frischer Bau: `Build completed successfully (6355 jobs)`, 236 Quelldateien unter `lean/YangBounds/`.
+- `leanchecker` über alle Projektmodule: `L4C-SUMMARY|checked=260|ok=260|failed=0`. Darunter sind die 62 portierten Module, `MatMulRank.ChallengePlusOne` und `MatMulRank.SolutionPlusOne`.
+- `leanchecker --fresh` auf `MatMulRank.SolutionPlusOne`: Exit 0. Die neun früheren frischen Prüfungen enden ebenfalls mit Exit 0.
+- `#print axioms` in der eigenen Datei, die nur `MatMulRank.SolutionPlusOne` importiert: die fünf Sätze und die sechs Zwischenaussagen je `S17-SECOND-RUN-AXIOMS … STANDARD`.
+- Abhängigkeitsprogramm: `DEPS-ALL-END`, Artefakt `s17-dependencies`. Je Satz erreichte Projektmodule (von 93 geladenen), wie lokal: 64, 30, 76, 33, 41.
+
+**Läufe auf dem Berichts-Commit.** Nach dem Commit dieses Berichts (`e4a865c`, nur `lean/prosa/`) liefen die Workflows erneut. Lean build (Lauf 49991225589), Comparator (Lauf 49991225568) und Second run B-016 (Lauf 49991225538) waren erfolgreich. Der Second run (Lauf 49991225539) lief beim Nachtrag noch. Für den Schlusslauf sind diese Läufe nicht maßgeblich.
 
 ## 8. Abweichungen und Auslegungen
 
-Eine Abweichung nach dem Protokoll liegt nicht vor. Alle 62 Dateien sind zeichengleich, und der Bau verlangte keine Änderung.
+Eine Abweichung nach dem Protokoll liegt nicht vor. Alle 62 Dateien sind zeichengleich, und der Bau verlangte keine Änderung. Lean build, Comparator in allen drei Gruppen, Second run und Second run B-016 sind grün (Abschnitt 7).
 
 Auslegungen, die der Begleitchat prüfen sollte:
 
