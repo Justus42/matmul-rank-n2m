@@ -128,8 +128,8 @@ project:
     decomposition with 32 products there, and the upper bound 33 goes back to Hopcroft and Kerr
     (1971). AI PROVENANCE AND HUMAN INVOLVEMENT. The mathematical arguments and all Lean proofs
     were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable in the Claude app), GPT
-    models from OpenAI (in ChatGPT and in Codex, including GPT 6.3 Astra) and Gemini 4 Neon (in
-    Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol,
+    models from OpenAI (in Codex, including GPT 6.3 Astra), OpenAI ChatGPT (dot assistant; exact
+    model version not verified) and Gemini 4 Neon (in Antigravity). Statement checks were done by a fresh Claude session and by GPT 6.2 Sol,
     independently and without the project history. Justus Jeserigk (a physician, not a
     mathematician) coordinated the work and made the decisions about scope and submission. No
     human wrote or checked the mathematical arguments or the Lean proofs. Contributions by
@@ -192,7 +192,7 @@ sources:
         role: >-
           Cross-reading of the draft behind statement (4), whose check points the Lean proof of
           one lemma follows; cross-reading of the comparison with previous work in the entry text.
-      - name: "Claude companion session (Anthropic)"
+      - name: "Claude companion session (Claude Opus 5.5, Anthropic, in the Claude app)"
         role: "Drafting of the entry text and coordination of the stage-17 tasks."
       - name: "Justus Jeserigk"
         role: "Coordination of the project and merging of changes."
@@ -359,8 +359,8 @@ automation:
         generators or earlier checkers (S17-02, pruefer/zweitpruefung-s17/); the statement
         check in a reviewer role (S17-03); the literature watch and the dependency list
         (S17-05); the transfer of the entry text into this file, the final run and the
-        overview (S17-06). A Claude companion session coordinated the tasks and drafted the
-        entry text.
+        overview (S17-06). A Claude companion session (Claude Opus 5.5, in the Claude app)
+        coordinated the tasks and drafted the entry text.
     - method: agent
       models: ["openai/gpt-6.3-astra"]
       framework: "Codex"
@@ -369,14 +369,18 @@ automation:
         m = 5 and m = 6 (erkundung/codex-astra-333-m5-m6.md), in the exploration directed by
         the repository owner.
     - method: other
-      models: ["ChatGPT (OpenAI)", "Claude Fable (Anthropic)", "gemini-4-neon", "openai/gpt-6.2-sol"]
+      models: ["ChatGPT (OpenAI)", "OpenAI ChatGPT (dot assistant; exact model version not verified)", "Claude Fable (Anthropic)", "gemini-4-neon", "openai/gpt-6.2-sol"]
       tool_setup: >-
         ChatGPT (OpenAI) wrote the proof drafts behind statement (1) for n >= 5
         (erkundung/n2n/chatgpt-allgemeiner-gemeinsamer-kern.md,
         erkundung/n2n/chatgpt-rechteck-dreierkette.md), for n = 4 and m >= 6
         (erkundung/n2n/chatgpt-n4-beweisfassung.md, erkundung/n2n/chatgpt-moonshot-n4-alle-m.md)
         and for <4,2,5> >= 32 (erkundung/chatgpt-425-geschlossene-beweisfassung.md), and the
-        draft behind statement (2) (erkundung/format-npm/chatgpt-stapleton-plus-eins.md). Claude
+        draft behind statement (2) (erkundung/format-npm/chatgpt-stapleton-plus-eins.md). OpenAI
+        ChatGPT (dot assistant; exact model version not verified) proposed a minors argument
+        for one step (B2) of <4,2,5> >= 32 (erkundung/dot-vorschlag-425-b2.md), which Claude
+        Code (Opus 5.5) repaired (erkundung/opus-gegenlesung-425-b2-minoren.md) and on which
+        the Lean proof of that step rests (erkundung/n2n/lean/paket-425/). Claude
         Fable (Anthropic, in the Claude app) wrote the draft behind statement (4) for m >= 7
         (erkundung/fable-333-plus-eins.md). Gemini 4 Neon (Google, gemini-4-neon, in
         Antigravity) cross-read that draft and the comparison with previous work in the entry
