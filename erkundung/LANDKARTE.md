@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Landkarte der Forschungsstränge (Stand 15.12.2026, vormittags)
+# Landkarte der Forschungsstränge (Stand 15.12.2026, vormittags; Nachtrag 17.12.2026 unten im Abschnitt „Nachtrag 16. und 17.12.“)
 
 Diese Datei ordnet die Arbeit des Projekts nach Forschungssträngen. Sie setzt keinen Status und enthält keine neuen mathematischen Aussagen. Jeder Eintrag verweist auf seine Fundstelle. Maßgeblich bleiben `STATUS.md`, `pruefvermerke/` und die genannten Dateien. Wo diese Landkarte von einer Fundstelle abweicht, gilt die Fundstelle.
 
@@ -41,6 +41,42 @@ Bezeichnungen: R_K(⟨n,2,m⟩) ist der Tensorrang über dem Körper K. Die „S
 | 12 ⟨n,p,m⟩ mit p ≥ 3 | R ≥ (n+p)m + n − 1 | gegengelesen durch Opus und Antigravity |
 
 ---
+
+## Nachtrag 16. und 17.12.2026 (vor den Strängen lesen)
+
+Dieser Abschnitt geht den Strangeinträgen unten vor, wo sie sich widersprechen.
+
+- **Stufe 17 läuft. B-044 ist geprüft** (Justus, 17.12.). Es sind fünf Sätze in `lean/MatMulRank/ChallengePlusOne.lean`, noch auf `stufe17`:
+  - (n+2)m + n − 2 ≤ R(⟨n,2,m⟩) für 4 ≤ n ≤ m (Strang 5);
+  - (n+p)m + n − 1 für 4 ≤ n ≤ m, p ≥ 3 (Strang 12);
+  - beide gebündelt;
+  - 6m + 2 ≤ R(⟨3,3,m⟩) für m ≥ 5 (Strang 12);
+  - R(⟨4,2,5⟩) = 32 bei 2 ≠ 0 (Strang 6).
+  
+  Danach kommen der Schlusslauf (S17-06), das Red-Team nach Protokoll (S17-07: Neon, Fable, Astra) und die Einreichung durch Justus. Der Eintragstext liegt in `erkundung/stufe17-vorbereitung/eintragstext-plus-eins.md`.
+- **Literatur (S17-05, `lit/WACHE.md`):**
+  - Peng–Wu (⟨3,3,4⟩ ≥ 26, ⟨3,4,4⟩ ≥ 32, ⟨4,4,4⟩ ≥ 37 über jedem Körper) und Sun (⟨3,3,4⟩ ≥ 28 über F₂) gibt es.
+  - Satz 2 ist nicht im ganzen Bereich neu (Peng–Wu, Bläser ab Dimension 8, Landsberg in Charakteristik 0).
+  - Die Angabe „365 von 391 Formaten“ in Strang 12 unten trägt die Wache nicht.
+- **Strang 3, A₁₀ bei L = 17:**
+  - **Gelesene Kette:** Gemini Teilschritt 1 (ρ(k) ≠ 0, Träger mit mindestens 3 Punkten), dann Dot (Dreipunktdefekt, Wurzeltest), gegengelesen durch Opus (#1452, trägt).
+  - **Opus als Autor (#1461, ungeprüft):** Satz 1 zeigt, dass Dots §4-Lage unmöglich ist, auch bei τ ≠ 0, über Eigenmarken. Der Q4-Ansatz ist gescheitert (`versuche/V-A10-Q4-wurzelwerte.md`). Opus bricht bei I₁ ab, den gemischten Lagen aus inzidenten und nichtinzidenten Stellen.
+  - **Läuft:** I₁ bei Opus.
+  - **Weitere Befunde:**
+    - Gemini hat gezeigt, dass das Kanal-Lemma ins Leere läuft (Kanal-Obstruktion, negativ).
+    - B₁₀ fällt in Charakteristik 2 (Astra #1418, nicht gegengelesen).
+    - Astra Runde 2 ist geparkt bis zum Wochenwechsel.
+- **Strang 12, ⟨n,p,m⟩:**
+  - Das Randprofil von Stapleton + 2 (n = 2t + 1, p = t + 2) schließt schon (KD) (#1370, #1385). Dots Dualrückkehr, Kette (#1458) und Randabschluss vom 17.12. sind ein zweiter Weg, kein neues Gebiet.
+  - **⟨3,3,m⟩ ≥ 6m + 3:**
+    - Machbarkeitsprobe (Dot): Δ = 0 ist ab m ≥ 34 ausgeschlossen.
+    - Dobby: Δ = 1 ist ab m ≥ 148 ausgeschlossen (Prosa, ungeprüft).
+    - Offen: Δ = 2 mit g ∈ {3, 4}.
+- **Seitenlinie:** Binäres ⟨3,3,4⟩ bei Länge 28 schließt Null-Defekt mit Rang-3-Faktor aus (Dot, nachgerechnet). Geparkt.
+- **Laufend und Sammelstellen:**
+  - Übergabe mit Tagesprotokoll: `erkundung/begleitchat-uebergabe.md`;
+  - Aufträge und Stand im Dashboard-Format: `erkundung/stand.yml`;
+  - Stufen und Status: `STATUS.md`.
 
 ## 1. ⟨3,2,m⟩, Hauptlinie
 

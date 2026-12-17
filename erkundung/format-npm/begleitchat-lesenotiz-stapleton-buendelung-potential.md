@@ -268,3 +268,28 @@ Damit gilt R(⟨3,3,m⟩) ≥ 6m + 2 für jedes m ≥ 1: ab m = 5 in Lean, darun
 - Die beiden Belegungen erfüllen (Bil), 2h = l + g und t₁ = 2m + l − 2j. Die Kette mit s + 3 = (3m + 1)/2 ≤ 2m stimmt.
 
 **Einschätzung:** Ein sauberes Negativergebnis. 6m + 3 ist mit dem jetzigen Werkzeugkasten nicht in Reichweite, weil gerade der Fall Δ > 0 mit großem Dualrang fehlt. Ich würde das parken. Wieder aufgreifen lohnt erst, wenn ein Werkzeug für Δ > 0 entsteht, etwa aus der Arbeit an A₁₀/A₁₁ oder an (K-DG). Eine Gegenlesung lohnt jetzt nicht, weil kein Satz behauptet wird.
+## Nachtrag 17.12.2026, 14:30: ⟨3,3,m⟩, Δ = 1 ab m = 148 ausgeschlossen (ChatGPT, „Dobby“)
+
+**Quelle:** `chatgpt-333-delta-eins-ausschluss.md` (OpenAI ChatGPT, persönlicher Assistent „Dobby“; nur Prosa, nicht gegengelesen). Setzt die Machbarkeitsprobe fort.
+
+**Behauptet:** Für r = 6m + 2, g ≥ 3 und Δ = 1 gilt m ≤ 147. Damit bleiben für m ≥ 148 nur Δ = 2 und g ∈ {3, 4}. 6m + 3 ist nicht bewiesen. Der Beweis:
+- Das Blockbudget aus (K-DG) erzwingt genau einen Ausnahmeblock I mit d_I = 2.
+- Eine konstante Hülle S₀ ersetzt dort G_I durch H = 𝒦^⊥ ∩ F^I. Lemma B, auf die Hülle übertragen, ergibt h_I − b ≥ 7m/6 − 47/2.
+- Ein Zweierbüschel und (SN) mit einer Nullrichtung im Block begrenzen die Projektion von 𝒦 auf I. Daraus folgt h_I − b ≤ m + 1.
+
+**Nachgerechnet (von Hand):**
+- t₁ ≤ 3 aus (Bil);
+- j ≤ 3m/2 + 1 − t₁/2;
+- (unten) 3m − j − 8t₁ − m/3 ≥ 7m/6 − 1 − 7,5·t₁ ≥ 7m/6 − 47/2;
+- (Büschel) dim(H + z⁻¹H) = 2h_I − b + 1 ≤ |I|;
+- (oben) |I| − h_I ≤ (3m + 2) − 2m;
+- der Schluss m/6 ≤ 49/2, also m ≤ 147.
+
+Die Arithmetik stimmt.
+
+**Kritische Stellen** (Dot nennt sie selbst):
+- Lemma B mit der konstanten Hülle, obwohl S₀ ⊗ F größer sein darf als der echte Dualraum. Das ist der heikelste Schritt.
+- Die Sättigung des Blockbudgets.
+- Ob die Projektion von 𝒦 auf I genau dem Annullator von H entspricht.
+
+**Einschätzung:** Ein echter Schritt über das Hindernis der Machbarkeitsprobe hinaus. Offen bleibt der Zweig Δ = 2. Eine Gegenlesung lohnt, sobald auch Δ = 2 einen Stand hat, gebündelt, oder vorher, falls Δ = 2 länger dauert.
