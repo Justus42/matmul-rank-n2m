@@ -9620,3 +9620,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Astra-Batch, Kosten folgen).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtunddreißigster Teil: Körperabstand der Ordnung 1/q gegengelesen
+
+- **Pull Request 1616** gemergt.
+- **Pull Request 1618** (`opus-gegenlesung-frobenius.md`, Opus medium, noch offen): Alle sechs Punkte tragen. Die Frobenius-Identität hat Opus exakt in GF(2¹²) und GF(3⁷) nachgerechnet.
+- **Pull Request 1617** (`antigravity-gegenlesung-frobenius.md`, Gemini 4 Helium, noch offen): Der Frobenius-Schritt trägt, keine Lücke.
+- **Neuer stand.yml-Eintrag** `fq-koerperabstand-1q`: R_{F_q}(⟨n,p,m⟩) ≥ (n+p)m + ⌈m/(8q − 3)⌉ für n, p ≥ 3. Mit Astras Oberseite ist der Körperabstand damit von scharfer Größenordnung 1/q, gegengelesen.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (elfter Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine neue Bridge-Anfrage (Astra-Batch läuft).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

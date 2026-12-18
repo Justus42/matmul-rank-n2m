@@ -148,3 +148,11 @@ Nicht nachgesehen: die Nichtnullheit von a(p), b(p) und der Bézout-Teil in §3.
 - **Brent-Aufbau:** Opus hat das Programm an der Schulmethode und am Produktregel-Schema exakt geprüft.
 
 Offen bleibt eine exakte Lösung bei variablen Koeffizienten (h ≥ 1). Dafür gibt es nur numerische Fehlanzeige.
+
+## Nachtrag 18.12. (elfter): Frobenius-Schnitt gegengelesen
+
+**übernommen (Quelle).** Opus (`opus-gegenlesung-frobenius.md`, Pull Request 1618) und Antigravity mit Gemini 4 Helium (`antigravity-gegenlesung-frobenius.md`, Pull Request 1617) finden keine Lücke.
+- **Opus:** Alle Punkte 1–6 tragen. Dazu gehören die Ketteninjektion, f^q w ∈ J, die Frobenius-Identität (exakt nachgerechnet in GF(2¹²) und GF(3⁷)), der Brent-Schluss ohne η ∈ p′^⊥, die Endrechnung, die Übertragung auf n, p ≥ 3 und die Oberseite 6 + 24/q.
+- **Helium:** Der Frobenius-Schritt trägt in Dots präzisierter Lesart.
+
+**hergeleitet (Einordnung).** Für jedes feste n, p ≥ 3 und jede Primzahlpotenz q gilt damit R_{F_q}(⟨n,p,m⟩) ≥ (n+p)m + ⌈m/(8q−3)⌉. Zusammen mit Astras Oberseite n + p + O_{n,p}(1/q) hat der Körperabstand die scharfe Größenordnung 1/q. Für innere Dimension 2 (max ≥ 4) bleibt die untere Ordnung bei Θ(q⁻²) aus `chatgpt-koerperabstand-allgemein.md`; die genaue Ordnung dort ist offen.
