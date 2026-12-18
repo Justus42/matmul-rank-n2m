@@ -221,3 +221,4 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 - **18.12., 15:55:** Dot: Brent-Träger bei ⟨4,2,m⟩ über F_q ohne besseren Zuschlag. Hinweis: Grenzrang ⟨4,2,m⟩ ≤ 6m + O(1) auch über ℂ. Fable-Batch läuft. LOG-Teil 724 (vergeben), nächster der 725.
 - **18.12., 16:00:** Teil 722 (Astra zweiter Term) war wegen eines Stapelfehlers nicht auf main, in Teil 725 nachgeholt, #1593 geschlossen. ⟨3,3⟩-Abstand gegengelesen (Opus #1596, Neon #1597, offen). LOG-Teil 725 (vergeben), nächster der 726.
 - **18.12., 16:15:** Dot: Dickson-Relation verbessert ⟨3,3⟩-Abstand über F₂ auf 9/1511 (nicht gegengelesen). LOG-Teil 726 (vergeben), nächster der 727.
+- **18.12., 16:45:** Fable erster Lauf ohne Text (~2,81 US-$), Fortsetzung läuft. Dot: Grenzen des Richtungsansatzes bei ⟨3,3⟩, kein neuer Exponent. LOG-Teil 727 (vergeben), nächster der 728.
