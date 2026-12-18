@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **744.**, der nächste der **745.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **745.**, der nächste der **746.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -209,3 +209,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **18.12., 19:40:** Übergabe (Neuester Stand) und Landkarte (Nachtrag 18.12., Strang 13) auf Stand gebracht. LOG-Teil 742 (vergeben), nächster der 743.
 - **18.12., 19:50:** Dot: 486er sättigt Astras Ungleichung, im alten Produktspann über F₃ keine Kürzung (Skript nachgerechnet). LOG-Teil 743 (vergeben), nächster der 744.
 - **18.12., 19:55:** Gegenlesung von Astras zweiter Differenz (⟨3,2,m⟩) und Dots 486er an Opus. LOG-Teil 744 (vergeben), nächster der 745.
+- **18.12., 20:25:** Opus #1628: Astras zweite Differenz trägt (Gleichheit an neun Zerlegungen). Dot: 486er über F₃ von außen bis acht nicht verkürzbar, Prüfpaket nachgerechnet. LOG-Teil 745 (vergeben), nächster der 746.
