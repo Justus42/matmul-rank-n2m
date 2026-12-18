@@ -9639,3 +9639,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine neue Bridge-Anfrage (Astra-Batch läuft).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierzigster Teil: Astra zur oberen Steigung von ⟨3,2,m⟩
+
+- **Eingegangen, Astra** (Bridge-Batch `openrouter:batch-1797616050-F4JM3rmFZePRcO1LxuxL`, GPT 6.3 Astra, Denkstufe high, vollständig, 0,44 US-$; abgelegt als `erkundung/moonshots/openrouter/astra-32m-obere-steigung.md`): Keine Konstruktion unter 54/11. Stattdessen ein Hindernis für beliebige exakte Zerlegungen: Eine Einsparung von k Produkten gegenüber 5m verlangt 2k ≤ dim H₂ − 2 dim H₁ + dim H₀. Diese zweite Differenz ist höchstens τ, die Dimension des Anteils, der sich nicht auf Kegelschnitte lokalisieren lässt. Also gilt r ≥ 5m − τ/2. Die Steigung 54/11 verlangt τ ≥ 2m/11. Das Neun-Punkte-Netz trifft die Dreiecksschranke genau. Nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage abgeholt (0,44 US-$, in Teil 737 gezählt).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
