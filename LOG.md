@@ -9551,3 +9551,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhunderteinunddreißigster Teil: CA-Transfer gegengelesen
+
+- **Pull Requests 1602, 1603** gemergt.
+- **Pull Request 1604** (`erkundung/moonshots/opus-gegenlesung-m3h-ca.md`, Opus medium, noch offen): Dots CA-Transfer zum Rand 63 + 29 (N = 29, d = 14) trägt.
+  - §2 trägt mit einer Reparatur. Der Schritt „(A) ⇒ a_{jγ} = 0“ braucht, dass T mit der Sektorzerlegung verträglich ist. Das folgt aus der Wahl von T, denn die fünf erzeugenden B_i liegen je in ihrem Sektor. Das Geradenpaar ist damit erzwungen und der rechte Hyperraum fest.
+  - §3 trägt: Das Konstanzargument schließt den Teilfall aus.
+  - Beides gilt relativ zu den Eingängen aus M3f–M3h.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
