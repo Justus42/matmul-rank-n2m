@@ -9494,3 +9494,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Fable-Batch, Kosten folgen).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierundzwanzigster Teil: Dot zu Brent-Trägern bei ⟨4,2,m⟩ über F_q
+
+- **Fable-Batch abgegeben** (Justus' Freigabe; `claude:msgbatch_019rMFrKMpcvNiZvaoaP7RTE`, Fable 5.2, Denkstufe high, Ausgabegrenze 128.000). Das Ergebnis steht noch aus.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-42m-brent-traeger.md`): kein besserer Körperzuschlag. Hergeleitet ist der Trägertest |S| ≥ 5 dim B + ℓ(B) aus ungekürztem Brent. Ein Kürzungsmodell erfüllt aber alle Zähl- und Trägerbedingungen genau am bisherigen Zuschlag 4/(27(q² + q) − 1). Für mehr bräuchte man eine Schranke für ℓ(H) oder größere Summen von Rückkehrräumen. Nicht gegengelesen.
+- **Notiz (Gemini-App, von Justus weitergegeben):** Über ℂ hat ⟨4,2,4⟩ ≅ ⟨2,4,4⟩ Grenzrang ≤ 24 (Smirnov). Damit ist der Grenzrang von ⟨4,2,m⟩ höchstens 6m + O(1) auch in Charakteristik 0. Eine wachsende Untergrenze für den zweiten Term muss also auch dort den Rang selbst treffen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Fable-Batch, in Teil 723 gezählt).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
