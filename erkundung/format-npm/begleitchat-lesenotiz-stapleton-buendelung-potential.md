@@ -672,3 +672,11 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **gerechnet (Begleitchat, von Hand)** — die Zahlenbilanzen beider Zeugen und die Dimension nm des Modells.
 
 **offen** — ein Brent-Schritt, der volle Blöcke bei Δ = d verbietet oder ihren rechten Träger zusammen mit der Kanalüberlappung beschränkt. Dasselbe fehlende Glied wie bei ⟨3,3,m⟩ unter 16.
+
+## Nachtrag 18.12.2026, 07:45: M3 am Rand ⟨3,3,15⟩ (Opus)
+
+**übernommen (Quelle)** — `../moonshots/opus-m3-rand-333.md` (#1546). Kein Hindernis aus Zählungen und Rängen der konstanten Hülle: Ein Teilmodell mit 92 Termen erfüllt bei Δ = 1 alles Modellierte. Es scheitert nur an Brent in den 20 Ausgaberichtungen außerhalb der Hülle. Strukturgewinn: Die Nullrichtung ist konstant, der Block bei u = 3 eine dreifache Polynommultiplikation.
+
+**gerechnet (Begleitchat)** — Opus' Programme nachgefahren, Ausgaben stimmen.
+
+**offen** — dasselbe Glied wie bei M1: Brent-Information außerhalb der Hülle, gekoppelt mit linken Eingaben außerhalb von N ⊗ V. Δ = 0 und u = 6 ungerechnet.

@@ -74,3 +74,11 @@ Die drei 131er von Astra bestehen den Filter. Ein 127er ist nicht gefunden. Dots
 **gerechnet (Programm)** — Der Begleitchat hat ein eigenes Prüfprogramm geschrieben, das nur die Dateien liest, und damit alle zwölf Dateien exakt geprüft: ganzzahlig, für f2t in F₂[t] mit Carry-less-Multiplikation, für gf2 mit XOR. Jede Datei hat 0 Verletzungen, bis zu 4 194 304 Gleichungen je Datei. Negativkontrollen: Ein geänderter Eintrag ergibt je 224 bis 8 840 Verletzungen. Die Katalogwerte (Lille, Perminov) hat der Begleitchat nicht nachgesehen, weil die Seiten hier nicht erreichbar sind.
 
 **Einordnung:** Das Verfahren ist Perminovs Methode; neu sind die Eingänge, also die Pappus- und Reye-Bausteine. Die Werte sind gerechnet, aber noch ohne Literaturwache. Einige Ziele (⟨9,4,30⟩, ⟨16,4,32⟩) liegen in Bereichen, die Sammlungen wie cloudroom-math oder fmm-oblique-records abdecken könnten.
+
+## Nachtrag 18.12.2026, 07:45: M2 Gitterkern (Astra)
+
+**übernommen (Quelle)** — `../moonshots/codex-astra-m2-gitterkern.md` (#1547). Kein Kern unter 108/17. Neu ist ein Hindernis: Vollständige Gitterkanäle (sechs Terme, Doppelmarken, K₃,₃) teilen keinen Term, also ℓ ≥ 6e für Kerne aus solchen Kanälen. Lokale Zusatzrelationen bringen den Defekt bis auf eins, nicht auf null.
+
+**gerechnet (Begleitchat)** — die zwei Kontrollverfahren ⟨4,2,8⟩ mit 51 Termen mit eigenem Prüfer (0 Verletzungen mod 10007). Das Trägerargument ist nicht gegengelesen.
+
+**offen** — Gewichte mit größeren Trägern oder mehrfach belegten Marken; andere globale Ausgangsräume.
