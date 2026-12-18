@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **742.**, der nächste der **743.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **743.**, der nächste der **744.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -207,3 +207,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **18.12., 19:20:** Astra ⟨3,2,m⟩ (0,44 US-$): keine Konstruktion unter 54/11, Hindernis über nicht lokalisierbare Dimension τ (r ≥ 5m − τ/2). LOG-Teil 740 (vergeben), nächster der 741.
 - **18.12., 19:30:** Frobenius bei ⟨4,2,m⟩ gegengelesen (Opus #1623, Helium #1621, offen): Körperabstand Θ(1/q) für alle Paare auf der Linie n + p; neuer Eintrag fq-koerperabstand-1q-p2. LOG-Teil 741 (vergeben), nächster der 742.
 - **18.12., 19:40:** Übergabe (Neuester Stand) und Landkarte (Nachtrag 18.12., Strang 13) auf Stand gebracht. LOG-Teil 742 (vergeben), nächster der 743.
+- **18.12., 19:50:** Dot: 486er sättigt Astras Ungleichung, im alten Produktspann über F₃ keine Kürzung (Skript nachgerechnet). LOG-Teil 743 (vergeben), nächster der 744.

@@ -9664,3 +9664,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - In der Landkarte stehen jetzt ein Nachtrag vom 18.12. und der neue Strang 13 (Grenzwert und Körperabstand) in der Überblickstabelle.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreiundvierzigster Teil: der 486er im Produktraum
+
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/chatgpt-486er-produktraum.md`): Der Pappus-486er (F108, ⟨3,2,99⟩) ergibt im Astra-Schnitt (99, 189, 297) mit zweiter Differenz 18. Das ist genau 2k für k = 9 eingesparte Produkte; Astras Ungleichung ist dort scharf. Über F₃ trägt der alte Produktraum genau die 63 vorhandenen linken Richtungen. Jede Zerlegung, deren Produktformen alle im alten Spann liegen, braucht mindestens 486 Produkte. Weitere Einsparung verlangt Produkte außerhalb des Spanns. Der Begleitchat hat Dots Skript ausgeführt (Node, 7 Sekunden), alle Prüfungen bestanden. Nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
