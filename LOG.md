@@ -9444,3 +9444,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebzehnter Teil: Körperabstand für allgemeines n, Lean-Schätzung
+
+- **Eingegangen, Dot** (abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-koerperabstand-allgemein.md`): über F_q eine untere Steigung n + 2 + c_n(q) für n ≥ 5, mit c_n(q) = (n−3)/(n−1) · (q^{n−2} − 1)/(q^n − 1). Für n = 4 eine eigene Rückkehrrechnung mit c₄(q) = 4/(27(q² + q) − 1). Über die Substitution gilt das für alle p ≥ 2. Für jedes n ≥ 4 und q ≥ 2 ist das schärfer als die Spektralschranke. Zusammen mit Astra ergibt das einen linearen Abstand zu F̄_q für alle Paare mit max ≥ 4, min ≥ 2. Konstanten und die Kette bei n = 4 vom Begleitchat von Hand nachgesehen; nicht gegengelesen.
+- **Pull Request 1586** (`opus-lean-schaetzung-konstruktion.md`, Opus medium, noch offen): (K) 380–690 Zeilen, (G) zusätzlich 245–445. Im Hauptbaum fehlt die Vertauschung R(n,p,m) = R(p,n,m). Der unsicherste Posten ist die Monombasis mit finrank als Binomialkoeffizient.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (dritter Nachtrag), `erkundung/stand.yml` (neuer Eintrag `fq-koerperabstand-allgemein`), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

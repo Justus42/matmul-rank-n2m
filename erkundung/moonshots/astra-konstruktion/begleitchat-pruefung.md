@@ -38,3 +38,15 @@ Bei kleinem d ist die Konstruktion schlechter als die naive; sie gewinnt nur asy
 **hergeleitet (Begleitchat, von Hand nachgesehen, keine Gegenlesung).** Die Zählung stimmt: dim E = r − 6m, Rang von Φ gleich 4m + rk H, also r ≥ 7m + ρ/2. Jedes A_j ∈ F₂^{5×2} hat einen Linkskern der Dimension mindestens 3, also mindestens sieben Richtungen v ≠ 0. Daraus folgen ρ ≥ ⌈7m/31⌉ und 7 + 7/62 = 441/62. Vergleich bei n = 5 und q = 2: Astra §6 gibt 7/248, die gegengelesene Spektralschranke (`spektral`) 1/12, Dot 7/62. Für jedes q ≥ 2 liegt Dots Zuschlag über dem spektralen 1/(2(q² + q)), denn (q³ − 1)(q² + q) − (q⁵ − 1) = q⁴ − q² − q + 1 > 0. Nicht nachgesehen habe ich die Rangschranke rk H ≥ s + 2ρ über Γ (Dots Prüfpunkt ii).
 
 **hergeleitet (Einordnung).** Mit Astras Konstruktion ist die Steigung über F̄₂ genau 7, über F₂ mindestens 441/62. Das ergibt einen linearen Rangabstand zwischen F₂ und seinem Abschluss. Schon die gegengelesene Spektralschranke gab zusammen mit Astra einen solchen Abstand; Dot vergrößert die Konstante.
+
+## Nachtrag 18.12. (dritter): Körperabstand allgemein und Lean-Schätzung
+
+**übernommen (Quelle).** Dot (`chatgpt-koerperabstand-allgemein.md`): Für n ≥ 5 gilt R_{F_q}(⟨n,2,m⟩) ≥ ⌈(n + 2 + c_n(q))m⌉ mit c_n(q) = (n−3)/(n−1) · (q^{n−2} − 1)/(q^n − 1). Bei n = 4 reicht die Buchung auf ρ nicht. Dort liefert eine eigene Rückkehrrechnung mit zwei Maximalrangpartnern c₄(q) = 4/(27(q² + q) − 1). Über die Substitution trägt der Zuschlag auf alle p ≥ 2, mit c_{max(n,p)}. Opus (#1586, Lean-Schätzung): (K) 380–690 Zeilen, (G) zusätzlich 245–445. Es fehlt eine Vertauschung R(n,p,m) = R(p,n,m) im Hauptbaum (80–140 Zeilen). Der unsicherste Posten ist die Monombasis mit finrank als Binomialkoeffizient.
+
+**hergeleitet (Begleitchat, von Hand nachgesehen, keine Gegenlesung).**
+- **Konstanten:** c₅(2) = 7/62, c₆(2) = 1/7, c₅(3) = 13/242, c₄(2) = 4/161 und 2/103 aus der Produktvariante stimmen.
+- **Vergleich mit der Spektralschranke:** Der Vorteil ist (q^{n−2} − 1)(q² + q) − (q^n − 1) = q^{n−1} − q² − q + 1 > 0, auch bei n = 4.
+- **Kette in §3 bei n = 4:** Aus l ≤ m + e, l = 3ρ − t und ρ = m − d − κ folgt 2m ≤ e + t + 3d + 3κ. Mit d ≤ (Q_q − 1)(t/2 + κ), κ ≤ t und t + κ ≤ 6e folgt 2m ≤ (27Q_q − 1)e/2.
+- **Nicht nachgesehen:** die Sternrechnung h ≥ (n−1)ρ/2 + (n−3)l/2 + δ und die Rückkehrrechnung über das Nullprodukt der T_u.
+
+**hergeleitet (Einordnung).** Zusammen mit Astra hat jedes Paar mit max(n,p) ≥ 4 und min(n,p) ≥ 2 über F_q eine untere Steigung echt über dem Grenzwert n + p über dem algebraischen Abschluss. (3,3) ist davon nicht erfasst.
