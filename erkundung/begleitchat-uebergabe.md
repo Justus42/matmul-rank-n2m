@@ -235,3 +235,4 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 - **18.12., 19:10:** Frobenius-Schnitt gegengelesen (Opus #1618, Helium #1617, offen): Körperabstand Θ(1/q) für n, p ≥ 3, neuer Eintrag fq-koerperabstand-1q. LOG-Teil 738 (vergeben), nächster der 739.
 - **18.12., 19:15:** Dot: Frobenius-Schnitt auch bei ⟨4,2,m⟩, Θ(1/q) für alle Paare auf der Linie n + p (nicht gegengelesen); Gegenlesung an Opus und Helium. LOG-Teil 739 (vergeben), nächster der 740.
 - **18.12., 19:20:** Astra ⟨3,2,m⟩ (0,44 US-$): keine Konstruktion unter 54/11, Hindernis über nicht lokalisierbare Dimension τ (r ≥ 5m − τ/2). LOG-Teil 740 (vergeben), nächster der 741.
+- **18.12., 19:30:** Frobenius bei ⟨4,2,m⟩ gegengelesen (Opus #1623, Helium #1621, offen): Körperabstand Θ(1/q) für alle Paare auf der Linie n + p; neuer Eintrag fq-koerperabstand-1q-p2. LOG-Teil 741 (vergeben), nächster der 742.
