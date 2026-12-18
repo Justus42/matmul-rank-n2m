@@ -178,3 +178,16 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 **übernommen (Quelle).** Dot (`chatgpt-486er-aussenraum.md`): Für die konkrete Vervollständigung über F₃ gibt es keine Verkürzung, die höchstens acht alte Produkte entfernt, auch wenn neue Produkte außerhalb des alten Spanns erlaubt sind. Bei neun bleibt genau ein Löschmuster. Es braucht acht äußere Ersatzprodukte in einer äußeren Ebene mit den Profilen 3+2+2+1 oder 2+2+2+2. Das Prüfpaket lief beim Begleitchat mit den erwarteten Ausgaben. Die Vollständigkeit der Löschmuster ist nicht nachgebaut.
 
 **hergeleitet (Einordnung).** Astras Ungleichung ist damit gegengelesen und an allen bekannten Zerlegungen scharf. Als Filter für Konstruktionen taugt sie: Eine zehnte Einsparung bei m = 99 braucht zwei neue, nicht lokalisierbare Richtungen. Für die Untergrenzenseite liefert sie ohne neue Geometrie nichts.
+
+## Nachtrag 18.12. (vierzehnter): τ gemessen, Kapazitätsschranke für die Dreiecksbauart
+
+**gerechnet (übernommen und nachgerechnet).** Dot (`chatgpt-tau-unterseite.md`) hat τ durch Vollerhebung aller Kegelschnitte über kleinen Körpern bestimmt: 0 bei Hopcroft–Kerr, m bei q13–q16, 12 beim binären 79er und 99 beim 486er (dort ist 2k = 18). Der Begleitchat hat alle 46 Werte reproduziert. Die Kegelschnitt-Schranke r ≥ 5m − τ/2 ist an den bekannten Konstruktionen also sehr locker. Scharf ist allein die zweite Differenz.
+
+**übernommen (Quelle).** Astra (`openrouter/astra-32m-dichte-netze.md`, 0,50 US-$) findet keine Konstruktion, benennt aber ein Hindernis:
+- **Schranke:** Für Kerne aus Dreiecksatomen mit beliebig gekoppelten Umleitungen und Sternbasen gilt 22r ≥ 108m + 30σ + 15h + b, also 11r ≥ 54m.
+- **Mechanismus:** Jede zusätzliche Gewichtsdimension trägt höchstens zwei weitere unabhängige Kernterme (Normalenkapazität). Die Zahl der Punkte oder Geraden des Netzes geht nicht ein, dichtere Netze wie Hesse oder PG(2,q) helfen deshalb nicht.
+- **Gleichheitsfall:** m = 11T/2, n = 6T, r = 27T, k = T/2. Für T = 18 ist das genau der 486er.
+- **481/98:** Dafür fehlt genau ein Kernterm Kapazität. Man bräuchte mindestens einen Kernterm neuen Typs, etwa einen mit einem alten und zwei zusätzlichen Sternen.
+- **τ = m strukturell:** Beim F108-Typ folgt τ = m aus der Bauart (Kegelschnitte müssten zwei Kerngeraden enthalten). Das deckt sich mit Dots Messung.
+
+**hergeleitet (Einordnung).** 54/11 ist damit für die bekannte Bauart als Kapazitätsgrenze erklärt und keine Zufallszahl des Neun-Punkte-Netzes. Wer darunter will, muss die Bauart ändern. Astra nennt vier Stellen dafür. Die engste ist ein einzelner Kernterm neuen Inzidenztyps für 481/98. Die Klassenabgrenzung (§4.1) und die Rangschranke (22) sind nicht gegengelesen.
