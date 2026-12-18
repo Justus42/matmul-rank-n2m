@@ -18,6 +18,8 @@ Repo: github.com/Justus42/matmul-rank-n2m (öffentlich, Stand `main`). Du bist P
 - `erkundung/format-npm/chatgpt-schwellenrand.md`
 - `erkundung/format-npm/opus-plus-zwei-ueberall.md`
 - `erkundung/format-npm/chatgpt-quadratischer-preis-hasse.md`
+- `erkundung/format-npm/chatgpt-rt-verschaerfung-l5-l6.md`
+- `erkundung/format-npm/chatgpt-stapleton-plus-zwei.md`
 
 ## Punkte, in dieser Reihenfolge
 
@@ -26,6 +28,8 @@ Repo: github.com/Justus42/matmul-rank-n2m (öffentlich, Stand `main`). Du bist P
 3. **⟨3,3,m⟩ ab 16** (`chatgpt-333-schwelle-16.md` §§1–2): Kürzung eines gewöhnlichen Blocks (K) und die Rückkehrbilanz (R), samt C₀ ⊆ ker F_x.
 4. **L6** (`chatgpt-schwellenrand.md`, Zeile zu L6 und §5; `opus-plus-zwei-ueberall.md` §§1 und 3): Gilt die Reduktion auf (u, q, s) = 0 in ganz L6 für p ≥ 4, in der Reihenfolge (K-P+) → u = 0 → (Q-out) → s = 0 → (1) → δ ≥ a → q = 0?
 5. **Quadratischer Preis in Charakteristik 2** (`chatgpt-quadratischer-preis-hasse.md` §2): Ist der Rangschritt mit der Auswertung auf der dualen Basis für die Diagonalterme vollständig?
+
+6. **Verschärfung von (RT)/(RI) für L5 und L6** (`chatgpt-rt-verschaerfung-l5-l6.md`): Gilt a·k_ν ≤ d_ν bei ρ = d < am über die Erweiterung I ⊆ I′ (§1)? Gilt j_ν ≥ d_ν und damit ψ ≤ ⌊j/a⌋ (§2)? Trägt die Eingangszeile w ≤ −1 und Δ ≤ d − 1 im reduzierten Profil? Ist die Schlussrechnung (§3) ganzzahlig richtig?
 
 Bleibt dir nach Punkt 1 kein Raum mehr, liefere Punkt 1 vollständig und nenne die übrigen als nicht geprüft.
 

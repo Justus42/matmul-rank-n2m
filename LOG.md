@@ -9168,3 +9168,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (`n43m-n53m-alle-m` jetzt mit Marke „gegengelesen“, ein Leser), Lesenotiz, Übergabe.
 - **Offen:** der zweite Anbieter (Neon, Bündelauftrag Punkt 1).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunundachtzigster Teil: linearer Ausschluss von L5 und L6 (Dot)
+
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/format-npm/chatgpt-rt-verschaerfung-l5-l6.md`): Mit der Verschärfung a·k_ν ≤ d_ν von Fables (RT) fällt das reduzierte Profil von L5 und L6 linear, ohne quadratischen Preis. Es ist ein zweiter Beweis, keine neue Schranke; für L6 gilt er relativ zur Reduktion aus Opus §3. Die Schritte 1 und 3 hat der Begleitchat nachvollzogen.
+- **Geändert:** Der Bündelauftrag `erkundung/format-npm/auftrag-antigravity-gegenlesung-buendel-1218.md` hat einen Punkt 6, und die Positivliste nennt zwei weitere Dateien. Der Auftrag ist noch nicht gestartet.
+- **Nachgeführt:** Lesenotiz, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
