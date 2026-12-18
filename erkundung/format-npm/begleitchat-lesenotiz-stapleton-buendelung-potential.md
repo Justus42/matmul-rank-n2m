@@ -619,3 +619,14 @@ Die geometrischen Schritte sind nur gelesen, nicht gegengelesen: dasselbe konsta
 - Gesamturteil Sol: Relativ zu den Eingängen fallen alle Restprofile von L1 und L3 für jedes m ≥ 5 und die von L2 für jedes m ≥ 6.
 
 **Folge:** R_K(⟨4,3,m⟩) ≥ 7m + 4 und R_K(⟨5,3,m⟩) ≥ 8m + 5 für jedes m ≥ 5 über jedem Körper sind jetzt von einem Anbieter (OpenAI) gegengelesen, relativ zu den Eingängen. Autor ist Fable (Anthropic). Der zweite Anbieter (Google, Neon) steht als Punkt 1 im Bündelauftrag vom 18.12. Kein Status.
+
+## Nachtrag 18.12.2026, 07:25: Dots Verschärfung des Filters für L5 und L6
+
+**übernommen (Quelle)** — `chatgpt-rt-verschaerfung-l5-l6.md` (Dot). Fables (RT) wird mit freien Nullbedingungen verschärft: Bei ρ = d < am gilt für jeden Block a·k_ν ≤ d_ν, und mit j_ν ≥ d_ν folgt ψ ≤ ⌊j/a⌋. Damit liefert (RI) im reduzierten Profil von L5 und L6, also (u, q, l, s) = (0, 0, d, 0), die Ungleichung (a − 1)(m + w) ≤ 0, also j ≤ 0. Das ist ein Widerspruch. Es ist ein zweiter, linearer Beweis für den Schwellenrand, ohne (Q) und ohne Ableitungen. Eine neue Rangschranke entsteht nicht. Für L6 gilt er relativ zur Reduktion aus Opus §3. Bei ⟨3,3,15⟩ greift er nicht (l ≠ d).
+
+**gelesen (Begleitchat), nicht gegengelesen:**
+- §1 nachvollzogen. Gilt t = b − r_I, wäre r_{I′} = b > ρ, ein Widerspruch. Sonst folgt r_I ≤ ρ − d + c.
+- §3 ganzzahlig nachgerechnet: am − j = (a − 1)m − w ≥ d + 2 für a ≥ 2, m ≥ d + 1, w ≤ −1.
+- Tragend und noch ungelesen: die Eingangszeile w ≤ 1 − a aus S2 (G+) und Δ ≤ σ_w < d sowie j_ν ≥ d_ν in §2.
+
+Als Punkt 6 im Bündelauftrag an Neon aufgenommen.
