@@ -9300,3 +9300,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzweiter Teil: M3f zurück (Dot)
+
+- **Eingegangen, Dot** (abgelegt als `erkundung/moonshots/chatgpt-m3f-gesaettigt.md`): Der Typ 63 + 29 bei ⟨3,3,15⟩, Δ = 0, ist eingeengt, nicht geschlossen. Höchstens zwei reine gemischte Abbildungen (24 ≤ h + 3(15 − 3h)); alle Rang-zwei-Terme teilen linke Ebene und rechte Gerade, und zwei solche Terme wären abhängig, also höchstens einer; mindestens 28 Terme mit Linksrang drei. Abbruch nach Abbruchregel; nicht gegengelesen.
+- **Nachgerechnet (Begleitchat, von Hand):** h ≤ ⌊21/8⌋ = 2; 29 − 1 = 28.
+- **Neu:** `erkundung/moonshots/auftrag-chatgpt-m3g-rang-drei.md` (Dot).
+- **Geplant:** gebündelte Opus-Gegenlesung von M3e, M3f (und M3g), sobald M3g zurück ist.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
