@@ -728,3 +728,7 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **übernommen (Quelle)** — `../moonshots/opus-gegenlesung-m3d.md` (#1555): M3d trägt. Der Rand Δ = 1 bei ⟨3,3,15⟩ ist damit zu, relativ zu den Randdaten. Für R(⟨3,3,15⟩) ≥ 93 fehlt nur Δ = 0 (der Typ 63 + 29; M3f an Dot).
 
 **übernommen (Quelle)** — `../moonshots/chatgpt-kappa0.md`: Die Steigungsfrage für ⟨n,2,m⟩ bleibt beim Hindernis aus Fables Bericht; unsere Projektionswerkzeuge erreichen die aktiven Terme nicht. Geparkt.
+
+## Nachtrag 18.12.2026, 10:25: M3f (Dot)
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-m3f-gesaettigt.md`: Im Typ 63 + 29 haben mindestens 28 der 29 gemischten Terme Linksrang drei, höchstens zwei Abbildungen sind rein. Weiter als M3g (Kopplung der Rang-drei-Terme über mehrere v).
