@@ -9330,3 +9330,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfter Teil: Opus liest M3e–M3g; Astra-Batch scheitert am Guthaben
+
+- **Pull Request 1563** (`erkundung/moonshots/opus-gegenlesung-m3e-m3g.md`, Opus medium): Alle Punkte von M3e, M3f und M3g tragen, mit Anmerkungen; Grad und Vielfachheit in M3g §3 an Zufallsdaten bestätigt. Die Kette bei ⟨3,3,15⟩, Δ = 0, wird fortgesetzt.
+- **Neu:** `erkundung/moonshots/auftrag-chatgpt-m3h-gradbilanzen.md` (Dot).
+- **Astra-Moonshot zur Steigung über n + 2** (Justus' Freigabe, Bridge, `openai/gpt-6.3-astra`, Batch, Denkstufe high): nicht abgegeben. OpenRouter meldete 402, geschätzt 1,36 US-$ bei 0,78 US-$ Guthaben. Die Batch-Liste zeigt keinen angelegten Auftrag; nichts berechnet.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine berechnete Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

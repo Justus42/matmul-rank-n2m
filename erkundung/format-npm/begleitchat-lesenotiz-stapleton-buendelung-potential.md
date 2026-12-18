@@ -736,3 +736,7 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 ## Nachtrag 18.12.2026, 10:35: M3g (Dot); Kette pausiert
 
 **übernommen (Quelle)** — `../moonshots/chatgpt-m3g-rang-drei.md`: weitere notwendige Bedingungen (Rang-drei-Restbasis, Gradbilanz ≤ 15 je Klasse), kein Ausschluss. Die Kette M3e–M3g geht gebündelt an Opus (`auftrag-opus-gegenlesung-m3e-m3g.md`), bevor sie fortgesetzt wird.
+
+## Nachtrag 18.12.2026, 10:50: Opus liest M3e–M3g
+
+**übernommen (Quelle)** — `../moonshots/opus-gegenlesung-m3e-m3g.md` (#1563): M3e, M3f, M3g tragen in allen Punkten. Bei ⟨3,3,15⟩ ist damit Δ = 1 zu und Δ = 0 auf den Typ 63 + 29 mit den Bedingungen aus M3f/M3g eingeengt, beides gegengelesen. Weiter mit M3h (Dot).
