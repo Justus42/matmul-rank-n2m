@@ -9689,7 +9689,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 ## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechsundvierzigster Teil: zwei Aufträge zu τ bei ⟨3,2,m⟩
 
-- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/astra-konstruktion/auftrag-astra-32m-dichte-netze.md` an GPT 6.3 Astra als Batch über die Bridge, Denkstufe high, Ausgabegrenze 65.536. Konstruktionsseite: unter 54/11 mit τ als Zielgröße, also dichtere Netze, Dreiecke mit c_t ≥ 2 oder 481 auf 98; alternativ ein Hindernis.
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/astra-konstruktion/auftrag-astra-32m-dichte-netze.md` an GPT 6.3 Astra als Batch über die Bridge, Denkstufe high, Ausgabegrenze 65.536 (Kennung openrouter:batch-1797621605-PRrlIGryj3HJ5W3AnS0B). Konstruktionsseite: unter 54/11 mit τ als Zielgröße, also dichtere Netze, Dreiecke mit c_t ≥ 2 oder 481 auf 98; alternativ ein Hindernis.
 - **Neu, auf Wunsch von Justus:** `erkundung/moonshots/auftrag-chatgpt-tau-unterseite.md` an Dot. Erst τ an den neun Zerlegungen aus Opus' Gegenlesung berechnen, dann die Frage nach einer Obergrenze für τ (Unterseite), mit Abbruchregel. Keine Doppelbearbeitung: Astra baut, Dot misst und schätzt nach oben ab.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Astra-Batch), von Justus freigegeben.
