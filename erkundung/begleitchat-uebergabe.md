@@ -215,3 +215,4 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 - **18.12., 14:15:** Dot: Körperabstand über F_q für alle Paare mit max ≥ 4, min ≥ 2 (Prosa, nicht gegengelesen); zweiter Term: kein Wachstum gezeigt, konstanter Zuschlag bräuchte linear viele Richtungen. Opus (#1586, offen): Lean für Konstruktion und Grenzwert etwa 625–1 135 Zeilen. LOG-Teil 717 (vergeben), nächster der 718.
 - **18.12., 14:20:** Gegenlesung Körperabstand (beide Dot-Berichte) an Opus medium. LOG-Teil 718 (vergeben), nächster der 719.
 - **18.12., 14:50:** Körperabstand gegengelesen (Opus #1589, offen). GDR Polynomumfeld: kein Vorläufer, körperabhängige Steigung in der Literatur nicht belegt. Dot: obere Steigung ⟨4,2,m⟩ über F_q ≤ 6 + 11/q. LOG-Teil 719 (vergeben), nächster der 720.
+- **18.12., 15:00:** Dot-Auftrag Körperabstand ⟨3,3,m⟩; Astra-Prompt zweiter Term von oben (Batch wartet auf Freigabe). LOG-Teil 720 (vergeben), nächster der 721.

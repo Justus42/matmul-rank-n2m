@@ -9470,3 +9470,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (vierter Nachtrag), `erkundung/stand.yml` (neuer Eintrag `fq-42m-oben-gitter`), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzwanzigster Teil: Dot zu ⟨3,3,m⟩ über F_q, Prompt für Astra zum zweiten Term
+
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/astra-konstruktion/auftrag-chatgpt-koerperabstand-333.md` (Dot: Körperabstand bei ⟨3,3,m⟩, damit die Trennung für alle Paare mit Grenzwert n + p vollständig wird) und `auftrag-astra-zweiter-term-oben.md`. Der zweite ist ein Prompt für einen Astra-Batch: exakte Konstruktion mit (n+p)m + O(1) oder kleinerem Exponenten, als Nebenfrage 6 + O(1/q²) über F_q mit Multiplizitätscodes. Der Batch wird erst nach Freigabe abgeschickt.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
