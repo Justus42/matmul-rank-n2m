@@ -9485,3 +9485,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (fünfter Nachtrag), `erkundung/stand.yml` (neuer Eintrag `fq-333-koerperabstand`), Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Astra-Batch, Kosten folgen mit dem Ergebnis).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreiundzwanzigster Teil: Gegenlesung ⟨3,3⟩-Abstand, Fable zum zweiten Term
+
+- **Neu, auf Wunsch von Justus:**
+  - Gegenlesung von Dots Körperabstand bei ⟨3,3,m⟩: an Opus medium (ganz, dazu kurz Astras Hindernisse §3.2 und §4) und an Antigravity, Gemini 4 Neon, Reasoning high (nur der Kern: Klassen, Relation, (AS)).
+  - Fable-Auftrag `auftrag-fable-zweiter-term.md` zum zweiten Term, mit Dots und Astras Hindernissen als Anhang. Als Bridge-Batch abgegeben, Denkstufe high.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Fable-Batch, Kosten folgen).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
