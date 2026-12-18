@@ -9702,3 +9702,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Einordnung des Begleitchats:** Nach P-39 (`palomar/ANFORDERUNGEN.md`) schließen sich die Einstufungen original und quellenbasiert gegenseitig aus. `adapts` geht also nur zusammen mit der Einstufung quellenbasiert für den ganzen Eintrag. Mit der Einstufung original verträglich wäre `relationship: other` mit ausdrücklicher Notiz. Die Entscheidung über Registrierung oder Rückzug trifft Justus.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtundvierzigster Teil: τ gemessen, Kapazitätsschranke 54/11 für die Dreiecksbauart
+
+- **Eingegangen, Dot** (`erkundung/moonshots/chatgpt-tau-unterseite.md`): τ = 0 bei Hopcroft–Kerr, τ = m bei q13–q16, τ = 12 beim binären 79er, τ = 99 beim 486er (2k = 18). Abbruch nach Teil 1 nach der Regel des Auftrags. Der Begleitchat hat alle 46 Werte reproduziert (Node, 12 Sekunden).
+- **Eingegangen, Astra** (Batch openrouter:batch-1797621605-PRrlIGryj3HJ5W3AnS0B, abgelegt als `erkundung/moonshots/openrouter/astra-32m-dichte-netze.md`): keine Konstruktion. Hindernis: Für Dreiecksatome mit beliebig gekoppelten Umleitungen und Sternbasen gilt 22r ≥ 108m + 30σ + 15h + b, also 11r ≥ 54m. Dichtere Netze helfen nicht. 481/98 fehlt genau ein Kernterm neuen Inzidenztyps. Beim F108-Typ gilt strukturell τ = m, deckungsgleich mit Dot. Die Termzählung hat der Begleitchat an T = 18 nachgerechnet. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz (Nachtrag 14), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** Abholung des Astra-Batches (kostenlos); der Batch selbst kostete 0,50 US-$ (Freigabe in Teil 746).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

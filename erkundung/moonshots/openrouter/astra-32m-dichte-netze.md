@@ -1175,3 +1175,9 @@ Zusammen mit der Termzählung und der Ausgabespannbedingung ergibt dies
 **offen.** Eine allgemeine untere Schranke \(R_K(m)\ge54m/11\) folgt daraus nicht. Der Rangtest (25) aus dem früheren Bericht bleibt für Konstruktionen außerhalb dieser Klasse notwendig. Eine neue positive Konstruktion, auf die dieser Rangtest zusätzlich anzuwenden wäre, liegt hier nicht vor.
 
 **hergeleitet.** Damit ist der alternative Abbruchpunkt erreicht.
+
+---
+
+## Nachrechnung (Begleitchat)
+
+**gerechnet.** Die Gleichheitsfamilie aus §5.3 bei T = 18 stimmt mit den Zahlen des 486ers überein: m = 99, n = 108, j = 189, d = 27, r = n + 2j = 486, k = 9. Die Gleichungen (10), (18) und (25) gehen auf: j = 99 + 108 − 18, 3n − j = 135 = 6T + d, n = 108 = 3T + 2d. Ebenso stimmen 108 · 98 − 22 · 481 = 2 in §8.3 und T = 2k in (13). Astras strukturelle Vorhersage τ = 99 (§7.2) deckt sich mit Dots unabhängiger Vollerhebung (`chatgpt-tau-unterseite.md`, nachgerechnet). Die Klassenabgrenzung §4.1 und die Kapazitätsschranke (22) sind nicht gegengelesen.
