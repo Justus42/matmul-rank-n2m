@@ -9485,3 +9485,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (fünfter Nachtrag), `erkundung/stand.yml` (neuer Eintrag `fq-333-koerperabstand`), Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Astra-Batch, Kosten folgen mit dem Ergebnis).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzweiundzwanzigster Teil: Astra zum zweiten Term
+
+- **Eingegangen, Astra** (Bridge-Batch `openrouter:batch-1797601988-i6PRR1qS2F9gSa7QNnat`, GPT 6.3 Astra, Denkstufe high, vollständig, 0,41 US-$; abgelegt als `erkundung/moonshots/openrouter/astra-zweiter-term-oben.md`): Keine Konstruktion mit kleinerem zweitem Term. Astra benennt drei Hindernisse. Im Funktionenkörpermodell ist der Exponent 1 − 1/(np − 1) optimal (Loomis–Whitney). Ein Kommutator-Lemma erzwingt Rangfehler Ω(√m) bei zwei Ableitungsrichtungen. Für zeilenweise Gruppen mit Nichtkonzentration folgt ebenfalls Ω(√m). O(1) bleibt offen; eine solche Konstruktion müsste Zeilen mischen. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (sechster Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage abgeholt (0,41 US-$, schon in Teil 721 gezählt).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

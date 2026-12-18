@@ -87,3 +87,14 @@ Nicht nachgesehen sind die eigentlichen Prüfpunkte:
 - ob (AS) eine Relation vom Grad N mit Koeffizienten in F = K(z₁, z₂) ausschließt.
 
 **hergeleitet (Einordnung).** Trägt das, liegt für jedes Paar mit Grenzwert n + p über unendlichen Körpern der Grenzwert über jedem F_q echt darüber. Bei (2,2) gilt das nicht, dort ist die Steigung körperunabhängig. (2,3) bleibt offen.
+
+## Nachtrag 18.12. (sechster): Astra zum zweiten Term von oben
+
+**übernommen (Quelle).** Astra (`../openrouter/astra-zweiter-term-oben.md`, Batch, 0,41 US-$) findet keine Konstruktion mit kleinerem zweitem Term. Stattdessen benennt Astra drei Hindernisse:
+1. **Funktionenkörper:** In einem Funktionenkörper mit gewöhnlichen Derivationen und vollständiger Rekonstruktion der Produkte ist der Exponent 1 − 1/(np − 1) optimal. Grund: algebraische Unabhängigkeit der Koeffizienten, dazu dim(W + x₁W + … + x_hW) ≥ m + m^{1−1/h} über die Loomis–Whitney-Ungleichung.
+2. **Kommutator-Lemma:** Simultan diagonalisierbare S, T mit [D₁,S] ≈ I, [D₁,T] ≈ 0, [D₂,S] ≈ 0 und [D₂,T] ≈ I bis auf Rang ρ erzwingen ρ ≥ m/(4⌈√(2m)⌉).
+3. **Zeilenweise Gruppen:** Zeilenweise Eingabe- und Ausgabegruppen mit einer Nichtkonzentrationsbedingung erzwingen einen Zuschlag Ω(√m).
+
+Ein Zuschlag O(√m) ist damit nicht ausgeschlossen, ebenso wenig O(1) für den uneingeschränkten Rang. Eine Konstruktion mit konstantem Zuschlag müsste Zeilen in den rechten und den Ausgabefaktoren mischen.
+
+**hergeleitet (Begleitchat, Plausibilität).** Für eine einzelne Kommutatorrelation reicht Rangfehler 1. Mit D_{ij} = 1/(s_i − s_j) gilt [D,S] = I − J, wobei J die Matrix aus lauter Einsen ist. Erst zwei unabhängige Relationen erzwingen Wachstum, das passt zur Aussage des Lemmas. Die Herleitung von (8) und die Modellrechnung in §5 habe ich nicht nachgesehen. Für die Story sind das Bemerkungen zu den Grenzen der Methode, kein Kernbestandteil.
