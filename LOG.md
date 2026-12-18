@@ -9485,3 +9485,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (fünfter Nachtrag), `erkundung/stand.yml` (neuer Eintrag `fq-333-koerperabstand`), Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Astra-Batch, Kosten folgen mit dem Ergebnis).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreiundzwanzigster Teil: Gegenlesung ⟨3,3⟩-Abstand, Fable zum zweiten Term
+
+- **Neu, auf Wunsch von Justus:**
+  - Gegenlesung von Dots Körperabstand bei ⟨3,3,m⟩: an Opus medium (ganz, dazu kurz Astras Hindernisse §3.2 und §4) und an Antigravity, Gemini 4 Neon, Reasoning high (nur der Kern: Klassen, Relation, (AS)).
+  - Fable-Auftrag `auftrag-fable-zweiter-term.md` zum zweiten Term, mit Dots und Astras Hindernissen als Anhang. Als Bridge-Batch abgegeben, Denkstufe high.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Fable-Batch, Kosten folgen).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierundzwanzigster Teil: Dot zu Brent-Trägern bei ⟨4,2,m⟩ über F_q
+
+- **Fable-Batch abgegeben** (Justus' Freigabe; `claude:msgbatch_019rMFrKMpcvNiZvaoaP7RTE`, Fable 5.2, Denkstufe high, Ausgabegrenze 128.000). Das Ergebnis steht noch aus.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-42m-brent-traeger.md`): kein besserer Körperzuschlag. Hergeleitet ist der Trägertest |S| ≥ 5 dim B + ℓ(B) aus ungekürztem Brent. Ein Kürzungsmodell erfüllt aber alle Zähl- und Trägerbedingungen genau am bisherigen Zuschlag 4/(27(q² + q) − 1). Für mehr bräuchte man eine Schranke für ℓ(H) oder größere Summen von Rückkehrräumen. Nicht gegengelesen.
+- **Notiz (Gemini-App, von Justus weitergegeben):** Über ℂ hat ⟨4,2,4⟩ ≅ ⟨2,4,4⟩ Grenzrang ≤ 24 (Smirnov). Damit ist der Grenzrang von ⟨4,2,m⟩ höchstens 6m + O(1) auch in Charakteristik 0. Eine wachsende Untergrenze für den zweiten Term muss also auch dort den Rang selbst treffen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Fable-Batch, in Teil 723 gezählt).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
