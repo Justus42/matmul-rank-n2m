@@ -9710,3 +9710,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz (Nachtrag 14), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** Abholung des Astra-Batches (kostenlos); der Batch selbst kostete 0,50 US-$ (Freigabe in Teil 746).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunundvierzigster Teil: Aufträge zur Kapazitätsschranke und zum Ausnahmeterm
+
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/auftrag-opus-gegenlesung-kapazitaet.md` an Opus medium. Gegengelesen wird Astras 22r ≥ 108m + 30σ + 15h + b für Dreiecksatome mit Umleitungen, vor allem die Klassenabgrenzung §4.1 und die Rangschranke (22), dazu der Abgleich am 486er.
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/auftrag-chatgpt-ausnahmeterm-481-98.md` an Dot. Kann ein einzelner Kernterm neuen Inzidenztyps die fehlende Kapazität für 481 Produkte auf 98 Spalten liefern? Kandidat mit Rangtests oder Ausschluss der Typen (a) und (b). Keine Doppelbearbeitung: Opus prüft die Schranke, Dot sucht den Ausweg.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
