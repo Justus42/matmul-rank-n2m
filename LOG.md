@@ -9477,3 +9477,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhunderteinundzwanzigster Teil: Körperabstand bei ⟨3,3,m⟩
+
+- **Astra-Batch abgegeben** (Justus' Freigabe; `openrouter:batch-1797601988-i6PRR1qS2F9gSa7QNnat`, GPT 6.3 Astra, Denkstufe high, Ausgabegrenze 65.536): Prompt `auftrag-astra-zweiter-term-oben.md`. Das Ergebnis steht noch aus.
+- **Eingegangen, Dot** (abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-koerperabstand-333.md`): R_{F_q}(⟨3,3,m⟩) ≥ 6m + ⌈c(q)m⌉ mit c(q) > 0, über F₂ ist c = 9/3959. Der Weg führt über Fables Rückkehrkette aus `fable-333-plus-eins.md`. Die endlich vielen linken Klassen erzwingen eine homogene Relation festen Grades, (AS) bricht damit die Kette ab. Damit gäbe es den Körperabstand für alle Paare mit Grenzwert n + p. Die Arithmetik hat der Begleitchat von Hand nachgesehen. Ob die Lemmata für beliebiges e gelten, ist ungeprüft. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (fünfter Nachtrag), `erkundung/stand.yml` (neuer Eintrag `fq-333-koerperabstand`), Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Astra-Batch, Kosten folgen mit dem Ergebnis).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
