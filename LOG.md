@@ -9371,3 +9371,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunter Teil: „plus zwei“ ohne Geometrie (Dot)
+
+- **Eingegangen, Dot** (abgelegt als `erkundung/story/chatgpt-dg-aufrufe.md`): Aufrufliste aller (DG)-, (G+)- und S1-(7)-Stellen der bisherigen Kette mit dem Stand der Δ-Kontrolle. Darauf ein neuer gemeinsamer Beweis für den ganzen Satz R(⟨n,p,m⟩) ≥ (n+p)m + n (n ≥ 4, p ≥ 3, m ≥ n) ohne Segre und determinantielle Orte, ohne Schwellen und Restlisten: Bilanz (C) aus Stern, (CH), (CH*) gibt Δ ≤ σ ≤ d − 1; die Kette mit (Q1)/(Q2) gibt u = 0; verschärftes (RT) gibt (T), daraus (R) l ≥ d + (a−1)j; Widerspruch, weil j > q. Die Viererformate getrennt, ⟨4,3,4⟩ und ⟨4,4,4⟩ ohne Peng–Wu (Einzelkanal bei m = 4 über S1 §5.1, 10 > 7). Eingänge: B-044, S1 (SN), (5), (9), (10), (CH)/(KZ), (BLOCK). Nicht gegengelesen.
+- **Nachgerechnet (Begleitchat, von Hand):** die Koeffizienten in (E) (d − 11/6 > d/3 für a ≥ 3, d ≥ 4; d − 5/2 > d/2 für a = 2, d ≥ 6; die Sonderfälle d = 4, 5), H(q) ≥ q für d ≥ 4 und der Schlusswiderspruch l = d + q < d + (a−1)j.
+- **Neu:** `erkundung/story/auftrag-gegenlesung-plus-zwei-ohne-geometrie.md`, zwei unabhängige Leser (Opus medium, Antigravity Neon high), gemeinsam für den Quotientenbericht und diesen Bericht.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

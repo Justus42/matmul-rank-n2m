@@ -750,3 +750,11 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **übernommen (Quelle)** — `../story/chatgpt-plus-zwei-quotient.md`: (KD)/(K-DG) brauchen keine Segre-Inzidenz, zwei lineare Schnitte genügen; bei Δ = 0 entfallen alle (DG)/S1-(7)-Aufrufe. Hält das nach Gegenlesung, entfällt ein großer Teil der teuersten Lean-Bausteine (R2, R3, R8). Offen: Aufrufe mit unkontrolliertem Δ (an Dot); (BLOCK) bleibt Eingang bei Δ > 0.
 
 **gerechnet (Begleitchat, von Hand)** — die Identität für d + (a−1)j − g_v und das L3-Profil.
+
+## Nachtrag 18.12.2026, 11:40: „plus zwei“ ohne Geometrie (Dot)
+
+**übernommen (Quelle)** — `../story/chatgpt-dg-aufrufe.md`: Ein neuer, kurzer Beweisweg für den ganzen Satz, ohne Segre, ohne (DG), ohne Schwellen und Restlisten; ⟨4,3,4⟩ ohne den fremden Peng–Wu-Eingang. Hält er, wird die Lean-Schätzung aus der Gesamtdarstellung (12 000–27 000 Zeilen) weitgehend hinfällig: Es blieben S1-Rahmen (größtenteils in Lean), (CH)/(KZ), (BLOCK) mit Kneser linear und (RT)/(RI).
+
+**gerechnet (Begleitchat, von Hand)** — die Arithmetik von §3.
+
+**offen** — zwei unabhängige Gegenlesungen (Opus, Neon), vergeben.
