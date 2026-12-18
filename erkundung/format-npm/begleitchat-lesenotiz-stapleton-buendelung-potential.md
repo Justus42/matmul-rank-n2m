@@ -764,3 +764,9 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **übernommen (Quelle)** — `../story/opus-gegenlesung-plus-zwei-ohne-geometrie.md` (#1572): Der neue Weg für „plus zwei“ trägt in allen Punkten (Leser 1). Neon folgt.
 
 **übernommen (Quelle)** — `../story/lean-bestand-suche.md` (#1571): Segre läge fertig bei Google DeepMind vor, wird aber im neuen Weg nicht mehr gebraucht. Der einzige schwere Rest ist (BLOCK) mit Kneser linear; dafür gibt es keinen Lean-Code. Frage an Dot, ob der neue Weg (BLOCK) in voller Stärke braucht.
+
+## Nachtrag 18.12.2026, 12:00: Neon liest den neuen Weg; (BLOCK) ohne Satz 3.3
+
+**übernommen (Quelle)** — `../story/antigravity-gegenlesung-plus-zwei-ohne-geometrie.md` (#1573): trägt in allen Punkten. Der neue Weg für „plus zwei“ ist damit zweifach gegengelesen (Opus, Neon).
+
+**übernommen (Quelle)** — `../story/chatgpt-block-ohne-kneser.md`: Statt Satz 3.3 genügt ein lokales Wachstumslemma (voller Träger, skalarer Stabilisator), beweisbar mit der e-Transformation, für die es bei DeepMind eine Lean-Vorlage gibt. Gegenlesung und neue Lean-Schätzung an Opus.

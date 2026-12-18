@@ -1,0 +1,69 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+| Aussage | Belegart | Fehlender Schritt |
+|---|---|---|
+| Weder der allgemeine Satz 3.3 noch eine Kneser-Ungleichung für beliebige Träger muss importiert werden. Der Wachstumsfall für **einen voll getragenen Block über dem unendlichen S1-Körper** genügt; §3 gibt dafür einen direkten Beweis per e-Transformation und Koeffizientenvergleich. | hergeleitet, adaptiert aus Mirandola–Zémor Lemma 3.6 | Gegenlesung der generischen Spezialisierung und des Blockbezugs. |
+| Der Hauptschluss bei \(u=0\) braucht **weder** \((a-1)\psi\le\Delta\) **noch** \(\sigma\ge1\). Es reichen \(d_\nu\le d\), das elementare \(a\psi\le j\) und (RI) mit seiner vollen Minimumsform. | hergeleitet | Den kürzeren Schluss statt der bisherigen (T)-Fallteilung einsetzen. |
+| Für die Kette genügt ein Budget für kurze Präfixe; der „alle Blöcke“-Zweig (Q2) braucht das Blockbudget überhaupt nicht. Bei \(d=3,a=2\) reichen Blockkosten nur im kleinen Zweig \(\sigma\le1\), zusätzlich zum allgemeinen Ausschluss voller Blöcke bei \(u\le2\). | hergeleitet | Keine rein arithmetische Herleitung der Präfixeigenschaft aus (C) gefunden. |
+| Die e-Transformation ersetzt den **Import** von Satz 3.3, nicht seinen mathematischen Kern. Keine Aussage über tatsächlichen Lean-Aufwand. | hergeleitet / offen | Unabhängig gegenlesen; erst dann Formalisierungsumfang schätzen. |
+
+# „Plus zwei“: welcher Teil des linearen Kneser bleibt?
+
+**übernommen (Quelle).** Repo `Justus42/matmul-rank-n2m`, [Lesestand main: 8c152b7d89a2d3588d2ffa78e970f0411e1d9e7b](https://github.com/Justus42/matmul-rank-n2m/commit/8c152b7d89a2d3588d2ffa78e970f0411e1d9e7b). Eingänge: [A = DG-Aufrufliste und neuer Gesamtbeweis](https://github.com/Justus42/matmul-rank-n2m/blob/8c152b7d89a2d3588d2ffa78e970f0411e1d9e7b/erkundung/story/chatgpt-dg-aufrufe.md) §§2–4; [Q = Quotientenbericht](https://github.com/Justus42/matmul-rank-n2m/blob/8c152b7d89a2d3588d2ffa78e970f0411e1d9e7b/erkundung/story/chatgpt-plus-zwei-quotient.md) §1; [Opus-Gegenlesung](https://github.com/Justus42/matmul-rank-n2m/blob/8c152b7d89a2d3588d2ffa78e970f0411e1d9e7b/erkundung/story/opus-gegenlesung-plus-zwei-ohne-geometrie.md), besonders Eingangsliste; [Neon](https://github.com/Justus42/matmul-rank-n2m/blob/8c152b7d89a2d3588d2ffa78e970f0411e1d9e7b/erkundung/format-npm/antigravity-stapleton-potential.md) §§2.1.1–2.1.2; [Fable](https://github.com/Justus42/matmul-rank-n2m/blob/8c152b7d89a2d3588d2ffa78e970f0411e1d9e7b/erkundung/format-npm/fable-critical-pairs.md) §§1–2, 5; [S1](https://github.com/Justus42/matmul-rank-n2m/blob/8c152b7d89a2d3588d2ffa78e970f0411e1d9e7b/erkundung/format-npm/chatgpt-stapleton-plus-eins.md) §§3–4. Der Literaturvergleich bezieht sich auf [Mirandola–Zémor, *Critical pairs for the Product Singleton Bound*, arXiv:1501.06419v2](https://arxiv.org/pdf/1501.06419v2), Lemmas 2.7, 2.10, 3.6 und Satz 3.3.
+
+**hergeleitet.** Autor: OpenAI ChatGPT (dot assistant; genaue Modellversion nicht verifiziert). Keine Repo-Änderung, kein Lean, keine Forschung an \(\langle3,3,m\rangle\).
+
+## 1. Was der Schluss tatsächlich verbraucht
+
+**übernommen (Quelle).** Notation A §2: \(d=n-1\), \(a=p-1\), \(m\ge d+1\), \(\rho=d+u\), \(l=d+u+q\), \(j=m+w\), \(\Delta=\dim G-\dim D^\vee\le\sigma\le d-1\). Der Träger von \(G=\mathcal A D^\vee\) ist in Projektorblöcke \(I_\nu\) zerlegt; \(d_\nu=\dim(\mathcal A|_{I_\nu})\), \(j_\nu=\dim G_\nu\), \(G_\nu=1_{I_\nu}G\). Die Rechnung \(l\le m+d\) folgt aus \(B\subset\mathcal A B\subset\mathcal K\) und den Dimensionen in S1 §3. Die Schranke \(\sigma\le d-1\) kommt in A **vor** (BLOCK) aus (C) und (10).
+
+**hergeleitet.** Blockprojektoren allein sind elementar: In einer unitalen Unteralgebra von \(F^I\) fasse Koordinaten zusammen, an denen jedes Algebraelement dieselben Werte hat. Für jede Klasse und jede andere Klasse gibt es ein trennendes Element; Subtraktion und Skalierung geben ein Element mit Wert eins auf der ersten und null auf der zweiten Klasse. Das Produkt über die anderen Klassen ist der Klassenprojektor. Dies beweist die Zerlegung und die Skalarstabilisatoren der einzelnen Stücke, nicht einen Wachstumsbetrag.
+
+**hergeleitet.** Auf jedem Block gilt \(j_\nu\ge d_\nu\) ohne Kneser: Wähle \(v\in D^\vee|_{I_\nu}\) mit allen Koordinaten ungleich null (der S1-Körper ist unendlich, und jede Koordinate ist im Träger). Dann liegt \(\mathcal A|_{I_\nu}\cdot v\) im Produktblock und hat Dimension \(d_\nu\). Bei \(\Delta=0\) liefert \(1\in\mathcal A\) sogar \(\mathcal A\subseteq\operatorname{Stab}(G)\), also \(d_\nu=1\) für alle \(\nu\).
+
+| Stelle | Schwächerer Eingang, der genügt |
+|---|---|
+| **hergeleitet.** A §2: kein voller linker Block | Es genügt: Ein Block mit \(d_\nu=n\) kostet mindestens \(d\) lokalen Spalt. Keine Summe nötig. In A §4.2, \(u=3\), wird auch dieser Blockausschluss nicht benötigt. |
+| **hergeleitet.** Q §1: alle Blöcke passen in (Q2) | \(C=\sum d_\nu\le j\) folgt bereits aus \(d_\nu\le j_\nu\); (Q2) liefert sogar \(l\ge d+(a-1)j\). |
+| **hergeleitet.** Q §1: nicht alle Blöcke passen, (Q1) | Für die Kette genügt eine Auswahl mit \(\sum d_\nu\le d\) und \(\sum j_\nu\ge d-\sigma\). Eine hinreichende schwächere Prüfung: Falls mindestens \(d-\sigma\) Blöcke vorhanden sind, kosten die \(d-\sigma\) kleinsten zusammen höchstens \(d\); andernfalls müssen alle zusammen höchstens \(d\) kosten. Nur diese beiden Präfixprüfungen, nicht das Budget jeder Teilmenge, werden gebraucht. |
+| **hergeleitet.** A §§3–4.2: (T) bei \(u=0\) | Nur \(a\psi\le j\) bleibt. Die beiden stärkeren Aussagen \((a-1)\psi\le\Delta\) und \(\sigma\ge1\) streichen; siehe §2. |
+| **hergeleitet.** A §4.2: \(d=3,a=2,u=1,2\) | In beiden Zweigen ergibt (C) samt (10) \(\sigma\le1\). Es genügt höchstens ein Ausnahmeblock, und dieser höchstens vom Rang zwei. Dazu reichen je Block „Ausnahme kostet mindestens eins“ und „Rang mindestens drei kostet mindestens zwei“. Bei \(u=3\) bleibt der Kanalbeweis unverändert. |
+
+**hergeleitet.** Zur Präfixprüfung: Unter der Annahme \(\sigma<d-l/a\) der Kette gilt wegen \(B_*=l-aw\ge0\) auch \(w<d-\sigma\). Passen alle Blöcke, gibt (Q2) den zweiten Zweig, sogar mit \(\sigma\) durch null ersetzt. Passen nicht alle, liefert das Präfix von \(d-\sigma\) Blöcken mindestens \(d-\sigma\) Ausgabedimensionen. (Q1) widerspricht dann \(l<a(d-\sigma)\). Die restliche Kettenrechnung aus A und Neon bleibt unverändert. Äquivalent kann man im Nicht-alle-Fall direkt die Existenz einer passenden Auswahl fordern; das Präfix ist nur eine einfache hinreichende Bescheinigung.
+
+**offen.** (C) allein verbindet \(\sigma\) mit Profilzahlen, nicht mit den Auswertungsdimensionen konkreter Koordinatenblöcke. Eine bloße Zählung der Ausnahmeblöcke reicht für den Präfixschritt nicht: Ein einzelner teurer Block kann das Budget ausschöpfen. Das Phänomen existiert schon abstrakt: Über einem unendlichen Körper auf \(n+2\) verschiedenen Stellen nimm Auswertungen von Polynomen vom Grad \(<n\) und \(<2\). Ihr Produkt ist der Grad-\(\le n\)-Auswertungscode, eine Hyperebene mit einer Annullatorzeile ohne Nullkoordinaten (jedes \(n+1\)-Spalten-Vandermonde-Minor ist invertierbar). Sein Stabilisator ist skalar; der einzige Block hat linke Dimension \(n\). Das ist kein Brent-Gegenmodell, zeigt aber, warum „nur ein Ausnahmeblock“ kein Ersatz für dessen Preis ist. Eine grobe Schranke mit \(c>1\) liefert dem bisherigen Kettenargument im Allgemeinen nur die schwächere Schwelle \(d-c\sigma\) statt \(d-\sigma\); ein neuer Schluss aus (SN), (5), (C) ohne jeden Wachstumsbeweis ist nicht gezeigt.
+
+## 2. (RI) ohne die beiden Spaltfolgen von (T)
+
+**hergeleitet.** Für \(u=0\) folgt aus (RT) und \(d_\nu\le d\) wie in A \(a k_\nu\le d_\nu\le j_\nu\); daher \(a\psi\le j\). Setze \(b'=a(m-\psi)\), \(b_0=am-j\). Aus \(B_*\ge0\) folgt \(j\le m+l/a < m+2m/a\le am\), weil \(l\le m+d<2m\) und \(a\ge2\). Also \(0<b_0\le b'\).
+
+**hergeleitet.** Falls \(b_0<d\), liefert die monotone Minimumsform von (RI) \(am+l-aj=B_*\ge2b_0\), also \(l\ge am+(a-2)j\ge2m\), im Widerspruch zu \(l<2m\). Somit \(b_0\ge d\), und dieselbe (RI) ergibt unmittelbar
+\[
+l\ge d+(a-1)j.
+\]
+Insbesondere entfällt die bisherige getrennte untere Abschätzung für \(b'\) in allen \(u=0\)-Fällen.
+
+**gerechnet.** Für \(d\ge4\) gilt \(\delta\ge1\) nach (10), und (C) gibt \(j\ge m-d+\delta+H(q)>q\) mit \(H(q)\ge q\); das widerspricht \(l=d+q\). Für \(d=a=3\) gibt (C) \(2j>q\) direkt. Für \(d=3,a=2\) ergibt (C) bereits **ohne** \(\sigma\ge1\) die Schranke \(j\ge m-2+\lceil q/2\rceil\) und \(q\le m\). Für \(m\ge5\) gilt \(m-2>\lfloor m/2\rfloor\), also \(j>q\). Für \(m=4\) gilt dasselbe bei \(q\le3\). Bei \(m=q=4\) gilt \(l=7\). Ist \(w\le1\), so erzwingt \(j\le5\) zwar nicht direkt \(j>q\), aber \(w\ge-3+\delta+\lceil q/2\rceil+\sigma\ge0\); der einzige nicht ausgeschlossene Vergleichsrand wäre \(w=0,j=4\). Dieser verlangt \(\delta=1,\sigma=0\) aus (C). Bei \(\sigma=0\) sind alle Blöcke gewöhnlich, und (RT) mit \(u=0\) verbietet jeden aktiven gewöhnlichen Block (\(2k_\nu\le1\), aber \(k_\nu\ge1\)). Das widerspricht \(j>0\). Für \(w\ge1\) ist ohnehin \(j>q\). **Nur an diesem letzten Zahlenrand** wird der elementare Nullspalt-Schluss gebraucht, nicht die positive Blockungleichung.
+
+## 3. Ein direkter Beweis der wirklich benötigten Fassung
+
+**übernommen (Quelle).** Die e-Transformation in diesem Beweis ist die von [Mirandola–Zémor, Lemma 3.6](https://arxiv.org/pdf/1501.06419v2#page=8). Der folgende Abschluss nimmt einen einzigen generischen Vektor und vergleicht Koeffizienten. Er braucht weder den allgemeinen Satz 3.3 als Eingang noch dessen Träger- und Endlichkeitsreduktionen. Er ist keine als neu beanspruchte Kneser-Theorie.
+
+**hergeleitet (lokales Wachstumslemma).** Sei \(F\) unendlich, \(I\) endlich und nichtleer, \(U,V\subset F^I\) von vollem Träger, \(U V\) der lineare Spann der koordinatenweisen Produkte. Ist der Stabilisator von \(UV\) skalar, dann
+\[
+\dim(UV)-\dim V\ge\dim U-1.
+\]
+Hier ist keine Voraussetzung über minimalen Abstand, MDS oder Separabilität nötig.
+
+**hergeleitet (Transformationsschritt).** Über einem unendlichen Körper mit zwei voll getragenen Räumen \(S,T\) und einer invertierbaren Koordinatenzeile \(x\in S\) genügt es, einen unitalen Algebra-Unterraum \(H\subseteq F^I\) und einen Raum \(W\) zu finden, mit \(xT\subseteq W\subseteq ST\), \(HW=W\) und \(\dim W+\dim H\ge\dim S+\dim T\). Multipliziere \(S\) mit \(x^{-1}\) und \(T\) mit dem Inversen eines seiner voll getragenen Vektoren; nach Rückskalierung von \(W\) genügt der Fall \(x=1\), \(1\in S,T\). Induktion über \(\dim S\): Für jedes invertierbare \(e\in T\) setze \(S_e=S\cap T e^{-1}\) und \(T_e=T+Se\). Dann \(1\in S_e,T_e\), \(S_eT_e\subseteq ST\) und \(\dim S_e+\dim T_e=\dim S+\dim T\). Ist ein \(S_e\) echt kleiner, liefert die Induktion \(T\subseteq T_e\subseteq W\) mit den geforderten Eigenschaften (die erste Inklusion darf Gleichheit sein). Andernfalls gilt \(Se\subseteq T\) für alle invertierbaren \(e\in T\). Diese spannen \(T\), da ihr Komplement eine endliche Vereinigung echter Hyperebenen ist. Also \(ST=T\), und für \(W=T\) genügt die von \(S\) erzeugte unitale Algebra \(H\); sie enthält \(S\). Dies deckt auch den Induktionsanfang ab.
+
+**hergeleitet (generischer Abschluss).** Sei \(u_1,\ldots,u_s\) eine Basis von \(U\), \(E=F(t_1,\ldots,t_s)\) und \(x=\sum t_i u_i\). Jede Koordinate von \(x\) ist ein nichtnull lineares Polynom, also ist \(x\) koordinatenweise invertierbar in \(E^I\). Wende den Transformationsschritt über \(E\) auf \(U_E,V_E,x\) an. Die Algebra \(H_E\) aus diesem Schritt ist nach dem elementaren Projektorargument aus §1 von Klassenindikatoren \(p\in\{0,1\}^I\) aufgespannt. Insbesondere liegen diese Indikatoren bereits über \(F\), auch wenn die Partition erst über \(E\) gefunden wurde. Für jeden solchen \(p\) und \(v\in V\) gilt
+\[
+p x v\in W\subseteq (UV)_E.
+\]
+Modulo \(UV\) ist das eine lineare Polynomidentität in den unabhängigen \(t_i\). Daher liegt jedes \(p u_i v\) in \(UV\). Somit stabilisiert jeder Klassenindikator den **gesamten ursprünglichen** Produktraum \(UV\). Wegen des skalaren Stabilisators gibt es nur eine Klasse. Also \(\dim_E H_E=1\), und \(\dim_F UV=\dim_E(UV)_E\ge\dim_E W\ge\dim U+\dim V-1\). Alle Dimensionen beim Skalarwechsel sind gewöhnliche Ränge von Matrizen über \(F\).
+
+**hergeleitet (Anwendung im Repo).** Der S1-Körper \(F=K(z_1,\ldots,z_a)\) ist auch bei endlichem Grundkörper \(K\) unendlich. Auf dem aktiven Träger \(I_\nu\) haben \(U=\mathcal A|_{I_\nu}\) und \(V=D^\vee|_{I_\nu}\) vollen Träger; \(1\in U\). \(UV=G_\nu\) hat skalaren Stabilisator: Ein weiterer Projektor auf \(I_\nu\), mit null außerhalb fortgesetzt, würde den Block von \(G\) weiter zerlegen. Nach (SÄT) zerfällt auch \(D^\vee\), weil \(D^\vee=\operatorname{Cond}(\mathcal A,G)\); somit sind die lokalen Spalte \(\Delta_\nu=\dim G_\nu-\dim(D^\vee|_{I_\nu})\) nichtnegativ und summieren sich exakt zu \(\Delta\). §3 liefert \(\Delta_\nu\ge d_\nu-1\). Damit folgen sowohl die drei schwächeren Abfragen aus §1 als auch (BLOCK) selbst. Schon die Projektoren und die nichtnegativen lokalen Spalte allein geben \(\Delta_\nu\ge1\) für jeden Ausnahmeblock: bei \(\Delta_\nu=0\) läge \(U\) im skalaren Stabilisator. Für \(d_\nu\le2\) braucht man daher keine e-Transformation.
+
+**offen.** Die logisch benötigte Bibliothek ist damit kleiner als die allgemeine Literaturfassung: Klassenprojektoren; Existenz von Vektoren mit vollem Träger; der Transformationsschritt; Koeffizientenvergleich für einen generischen Vektor; Anwendung blockweise. Der Fall „voller Träger, skalarer Stabilisator“ enthält weiterhin den wesentlichen linearen Wachstumssatz. Allein Lemma 2.7/2.10 trägt ihn nicht. Gegenlesung sollte vor allem prüfen: die Rückskalierung des Transformationsschritts, die Koeffizientenidentität im Quotienten, und den \(m=q=4\)-Rand in §2. Keine Behauptung, dass dieser Beweis ausschließlich auf bereits formalisierten Bausteinen beruht.
+

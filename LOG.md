@@ -9391,3 +9391,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertelfter Teil: Neon liest den neuen Weg; (BLOCK) ohne Satz 3.3 (Dot)
+
+- **Pull Request 1573** (`erkundung/story/antigravity-gegenlesung-plus-zwei-ohne-geometrie.md`, Gemini 4 Neon, Leser 2): alle sechs Punkte tragen. Damit ist der neue Weg für „plus zwei“ (Q und A von Dot) von zwei unabhängigen Lesern verschiedener Modellfamilien gegengelesen. Neuer Eintrag `plus-zwei-ohne-geometrie` in `stand.yml` mit Marke „gegengelesen“; einen Status setzt nur Justus.
+- **Eingegangen, Dot** (abgelegt als `erkundung/story/chatgpt-block-ohne-kneser.md`): Der neue Weg braucht Mirandola–Zémor Satz 3.3 nicht als Import. Es genügt ein lokales Wachstumslemma für einen voll getragenen Block mit skalarem Stabilisator über einem unendlichen Körper, direkt bewiesen per e-Transformation (Lemma 3.6) und Koeffizientenvergleich an einem generischen Vektor. Der Hauptschluss bei u = 0 braucht weder (a−1)ψ ≤ Δ noch σ ≥ 1; für die Kette genügen zwei Präfixprüfungen. Nicht gegengelesen.
+- **Nachgerechnet (Begleitchat, von Hand):** §2: j ≤ m + l/a < am wegen l < 2m; aus b₀ < d folgt l ≥ am + (a−2)j ≥ 2m.
+- **Neu:** `erkundung/story/auftrag-opus-gegenlesung-kneser-und-lean-schaetzung.md` (Opus medium): Gegenlesung dieses Berichts und neue Lean-Schätzung für den neuen Weg, mit DeepMinds `SubspaceProduct.lean` als Vorlage.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
