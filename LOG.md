@@ -9529,3 +9529,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Fable-Fortsetzung, Kosten folgen).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtundzwanzigster Teil: Fable zum zweiten Term
+
+- **Eingegangen, Fable** (Bridge-Batch `claude:msgbatch_019rMFrKMpcvNiZvaoaP7RTE` ohne Text, Fortsetzung `claude:msgbatch_01V5m6SCKRvSYpJnSC5EeQhG` vollständig; geschätzt 2,81 + 0,96 US-$; abgelegt als `erkundung/moonshots/claude/fable-zweiter-term.md`): Die Hauptfrage bleibt offen. Fable bestätigt Astras Kommutator-Lemma und den Loomis–Whitney-Schritt. Als einzige Lücke der Hindernisse benennt Fable ein Kurvenschema: linke Faktoren auf N = n + p Kurvenblättern, Zeilenmischung über Differentialoperatoren, Zuschlag O(1). Drei Varianten sind ausgeschlossen oder eingegrenzt (K1: N ≥ np; K2: bei N < np abhängige Blätter; J: δ ≥ np). Als nächster Schritt ist ein Rechentest bei ⟨3,2,m⟩ mit N = 5 vorgeschlagen. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (neunter Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** zwei Bridge-Anfragen (Fable-Batch und Fortsetzung, geschätzt zusammen 3,77 US-$; in Teil 723 und 727 gezählt).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

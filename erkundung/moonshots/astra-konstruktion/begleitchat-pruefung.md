@@ -124,3 +124,17 @@ O(√m) und O(1) bleiben für den uneingeschränkten Rang offen. Eine solche Kon
 - **Konstante:** 4 · 17 · 22 + 15 = 1511, und 3/(8A + 5) = 9/(4(N−2)(N+3) + 15).
 
 Nicht nachgesehen: die Nichtnullheit von a(p), b(p) und der Bézout-Teil in §3. Der Teil in §3 ist für die Schranke nicht nötig.
+
+## Nachtrag 18.12. (neunter): Fable zum zweiten Term
+
+**übernommen (Quelle).** Fable (`../claude/fable-zweiter-term.md`; Bridge-Batch mit Fortsetzung, geschätzt 2,81 + 0,96 US-$) entscheidet die Hauptfrage nicht. Der Bericht grenzt sie aber genau ein:
+- **Prüfung der Hindernisse:** Astras Kommutator-Lemma und der Loomis–Whitney-Schritt halten. Mit nur einer Koordinate ist das Lemma falsch, Rangfehler 1 reicht.
+- **Kurvenschema:** Liegen die linken Faktoren auf N = n + p Kurvenblättern und mischen Differentialoperator-Matrizen W, V die Zeilen, wäre der Zuschlag O(1). Keines der bisherigen Hindernisse schließt das aus.
+- **Ausgeschlossen sind drei Varianten:**
+  - **K1:** gemeinsame Parametrisierung, jet-lokal. Dann gilt N ≥ np.
+  - **K2:** erste Ordnung mit getrennten Blättern und N < np. Dann müssen die Blattpunkte linear abhängig sein.
+  - **J:** translationsinvariantes Jet-Schema. Dann gilt δ ≥ np.
+- **Nichtkonzentration:** Für n ≥ 5, p = 2 folgt sie teilweise automatisch: Terme mit gemeinsamem Linksannullator spannen rechts höchstens 4(n−1)e/(n−4) auf.
+- **Vorgeschlagener Test:** Kurvenschema für ⟨3,2,m⟩ mit N = 5 Blättern, polynomialer Ansatz kleinen Grades, symbolisch oder über F_p. Dort verbietet keine Untergrenze die Existenz.
+
+**hergeleitet (Begleitchat, Plausibilität).** Das Gegenbeispiel mit einer Koordinate, [D,S] f = f − c_f g′, stimmt mit meinem Beispiel aus dem sechsten Nachtrag überein. Die Termzählung des Kurvenschemas, N(m + c_V + g), ist offensichtlich richtig. Die Existenzfrage ist der ganze Inhalt. K1, K2 und J habe ich nicht nachgesehen.
