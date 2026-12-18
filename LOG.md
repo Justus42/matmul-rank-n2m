@@ -9194,3 +9194,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - M4 Grenzsteigung in der Literatur (Gemini Deep Research).
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiundneunzigster Teil: M1 zurück (Dot)
+
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/moonshots/chatgpt-m1-plus-drei.md`): Abbruch nach der Abbruchregel. Bei Länge 7m + 4 für ⟨4,3,m⟩ und 8m + 5 für ⟨5,3,m⟩ (also eins über „plus zwei“) übersteht je ein Zahlenprofil die S1-, Block- und Kanalbilanzen samt (RT)/(RI) und Dots Verschärfung, für alle m ≥ 11. Die Engstelle ist ein einziger voller Block (linke Dimension n, Δ = d) mit rechtem Träger ψ = m; dann verlangt (RI) nur B_* ≥ 0. Ein Auswertungsmodell (Vandermonde) zeigt, dass die lokalen RT-Tests diesen Block nicht sehen; es ist ausdrücklich kein Brent-Verfahren. Der lineare Preis in m verschwindet schon bei + 1, aus dieser Filterkette folgt also keine Steigung.
+- **Nachgerechnet (Begleitchat, von Hand):** beide Zeugenprofile gegen S1 (1), (2), (4), (12), Segre-Test, k ≥ 2d − 1, k + l ≥ C(n+1,2) − 1 und Δ ≤ σ_w; die Dimensionsbilanz des Modells (H_I ⊕ H_out hat Dimension nm in beiden Formaten). Die Reserveschranke in §4 setzt ρ ≥ d voraus, das gilt in beiden Zeugen.
+- **Lesart:** M1 und der Bericht zu ⟨3,3,m⟩ unter 16 benennen dasselbe fehlende Werkzeug, einen Brent-Schritt, der Terme über mehrere Quotienten bzw. über einen vollen Block hinweg koppelt.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

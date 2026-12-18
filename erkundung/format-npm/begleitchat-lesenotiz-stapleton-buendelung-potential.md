@@ -660,3 +660,15 @@ Als Punkt 6 im Bündelauftrag an Neon aufgenommen.
 - Ein 5×6-Büschel zeigt, dass die Kontraktionsforderung allein keinen Widerspruch gibt.
 
 Was fehlt, ist ein Brent-Schritt, der dieselben Terme in mehreren Quotienten koppelt. Weiter geht es als Moonshot M3 (Opus, rechnerisch).
+
+## Nachtrag 18.12.2026, 07:30: M1 „plus drei“ (Dot)
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-m1-plus-drei.md`. Abbruch nach Abbruchregel: Eine Stufe über „plus zwei“ übersteht in L1 und L3 je ein Profil den ganzen bisherigen Filter, für alle m ≥ 11:
+- ⟨4,3,m⟩, 7m + 4: (ρ,δ,q,l,k,h,w) = (3,2,4,7,7,10,1), B_* = 5;
+- ⟨5,3,m⟩, 8m + 5: (4,2,2,6,8,16,0), B_* = 6.
+
+Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen rechter Träger ganz V ist; dann ist (RI) leer. Der lineare Preis, der bei „plus zwei“ trägt, fällt also schon bei + 1 weg. Eine Steigung über n + p ist mit diesen Werkzeugen nicht in Sicht.
+
+**gerechnet (Begleitchat, von Hand)** — die Zahlenbilanzen beider Zeugen und die Dimension nm des Modells.
+
+**offen** — ein Brent-Schritt, der volle Blöcke bei Δ = d verbietet oder ihren rechten Träger zusammen mit der Kanalüberlappung beschränkt. Dasselbe fehlende Glied wie bei ⟨3,3,m⟩ unter 16.
