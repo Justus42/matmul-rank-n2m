@@ -9348,3 +9348,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine berechnete Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebter Teil: M3h zurück; billige Stränge bis Sonntag
+
+- **Eingegangen, Dot M3h** (abgelegt als `erkundung/moonshots/chatgpt-m3h-gradbilanzen.md`): kein reiner gemischter Term; rechte Rang-drei-Faktoren zerfallen in direkte Sektoren nach [L_i] (mindestens neun bzw. zehn Typen); je Klasse 13 bzw. 14 Kopplungsrelationen, bei 29 Rang-drei-Termen Gradsumme genau 15. Typ 63 + 29 nicht ausgeschlossen. Nicht gegengelesen. Vierte Runde ohne Schluss; die Dot-Kette pausiert, Opus rechnet ein Teilmodell.
+- **Justus:** Google hat im Dezember viel in Lean formalisiert; für die Suche nach Lean-Code ist Gemini DR wegen schwächerer GitHub-Suche nicht ideal (besser ChatGPT oder Claude). Bis Sonntag „billige“ Stränge, Story noch offen.
+- **Neu:**
+  - `erkundung/story/auftrag-chatgpt-plus-zwei-quotient.md` (Dot): Segre-/Determinantenbausteine durch die Quotientenmethode aus M3d ersetzen?
+  - `erkundung/flipgraph-m10/auftrag-sonnet-flipgraph-f2-m13-15.md` (Sonnet medium): GF(2)-Suche ⟨3,2,13–15⟩ nach 64, 69, 74; ein Treffer machte den Rang über jedem Körper exakt.
+  - `erkundung/moonshots/auftrag-opus-m3i-teilmodell.md` (Opus medium): Teilmodell für den Typ 63 + 29.
+  - `erkundung/story/auftrag-lean-bestand-suche.md` (Claude Code oder ChatGPT): vorhandener Lean-Code für die teuren Bausteine.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
