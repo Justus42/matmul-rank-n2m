@@ -9291,3 +9291,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhunderterster Teil: zwei Aufträge für Bündel A
+
+- **Auf Wunsch von Justus** (etwas für Bündel A, das wenig Kapazität und viel Rechenzeit kostet):
+  - `erkundung/flipgraph-m10/auftrag-sonnet-flipgraph-m10-m12.md` (Claude Code, Sonnet medium): Flip-Graph-Suche bei ⟨3,2,10⟩ nach 49 Termen und bei ⟨3,2,12⟩ nach 59, je über GF(2) und GF(3). Geprüft ist R ≥ 49 bzw. ≥ 59 (B-043); ein Treffer widerlegte das Ziel von A₁₀ und gäbe Steigung 4,9. Programm aus `erkundung/flipgraph/`; `startpunkte.py` fehlt im Repo und wird neu geschrieben.
+  - `erkundung/char2-allgemein/auftrag-opus-lesecheck-a11-3-fuer-a10.md` (Opus medium): Lesecheck aus dem Vor-Scan, ob A11-3 bei A₁₀, L = 17, an (G1*) ansetzt.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
