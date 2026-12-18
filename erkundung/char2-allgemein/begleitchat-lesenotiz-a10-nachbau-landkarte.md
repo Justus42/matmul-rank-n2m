@@ -289,3 +289,7 @@ Die Eingänge Q12 und Q13 sind noch nicht gegengelesen. Satz 1, Satz 2, Lemma D,
   - G1 §1 nennt diese Abhängigkeit nicht.
 
 **Einschätzung:** Satz 4 (T1 ohne Querstelle unmöglich) steht damit auf festerem Grund. Als offener Eingang bleibt K35a, außerdem Astra §7.3 und der Kubikrang.
+
+## Nachtrag 18.12.2026, 10:35: Lesecheck A11-3 (Opus)
+
+**übernommen (Quelle)** — `claude/opus-lesecheck-a11-3-fuer-a10.md` (#1559): Der Tangentensatz A11-3 ist bei A₁₀, L = 17, nicht anwendbar; es fehlt die reine Kubik außerhalb F[X]₁R₀. Auch inhaltlich setzt er an den Ω-Geraden an, (G1*) an den Y-Blöcken. Empfehlung 3 des Vor-Scans ist damit erledigt, (G1*) unverändert offen.

@@ -732,3 +732,7 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 ## Nachtrag 18.12.2026, 10:25: M3f (Dot)
 
 **übernommen (Quelle)** — `../moonshots/chatgpt-m3f-gesaettigt.md`: Im Typ 63 + 29 haben mindestens 28 der 29 gemischten Terme Linksrang drei, höchstens zwei Abbildungen sind rein. Weiter als M3g (Kopplung der Rang-drei-Terme über mehrere v).
+
+## Nachtrag 18.12.2026, 10:35: M3g (Dot); Kette pausiert
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-m3g-rang-drei.md`: weitere notwendige Bedingungen (Rang-drei-Restbasis, Gradbilanz ≤ 15 je Klasse), kein Ausschluss. Die Kette M3e–M3g geht gebündelt an Opus (`auftrag-opus-gegenlesung-m3e-m3g.md`), bevor sie fortgesetzt wird.
