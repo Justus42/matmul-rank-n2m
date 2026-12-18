@@ -9611,3 +9611,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebenunddreißigster Teil: Astra-Batch zu ⟨3,2,m⟩, Gegenlesung Frobenius-Schnitt
+
+- **Pull Request 1615** gemergt.
+- **Astra-Batch abgegeben** (Justus' Freigabe; `openrouter:batch-1797616050-F4JM3rmFZePRcO1LxuxL`, GPT 6.3 Astra, Denkstufe high): obere Steigung von ⟨3,2,m⟩, mit dem Pappus-Eintragstext und Astras Konstruktionsbericht als Anhang. Das Ergebnis steht noch aus.
+- **Neu, auf Wunsch von Justus:** Gegenlesung von Dots Frobenius-Schnitt an Opus medium (sechs Prüfpunkte, Nachrechnung über GF(2) und GF(3)) und an Antigravity mit Gemini 4 Helium (nur Schritt 2).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Astra-Batch, Kosten folgen).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
