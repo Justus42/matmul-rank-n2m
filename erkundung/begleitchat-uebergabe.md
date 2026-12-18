@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **758.**, der nächste der **759.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **759.**, der nächste der **760.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -223,3 +223,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **18.12., 22:00:** Dot: binäres ⟨3,2,13⟩, kein 64er in sechs Produktspannen, 28 Sechser-Fälle offen (nachgerechnet). LOG-Teil 756 (vergeben), nächster der 757.
 - **18.12., 22:25:** Dot: Schnitttabelle 80–200 (sechs Gewinne, nachgerechnet); Vier-Atom-Moonshot im Dreiecksmodell negativ. LOG-Teil 757 (vergeben), nächster der 758.
 - **18.12., 22:35:** Dot: Desargues-Tetraeder (Paarfarben) kommt nicht unter 54/11 (Potential-Schranke, 44 < 46). LOG-Teil 758 (vergeben), nächster der 759.
+- **18.12., 23:59:** Einseiter Körperabstand redigiert (palomar-einseiter-koerperabstand.md); Dot: 28 Sechser-Fälle bei binärem ⟨3,2,13⟩ ausgeschlossen (reproduziert). LOG-Teil 759 (vergeben), nächster der 760.

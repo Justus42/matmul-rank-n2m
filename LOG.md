@@ -9787,3 +9787,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunundfünfzigster Teil: Einseiter Körperabstand, binäres ⟨3,2,13⟩
+
+- **Eingegangen, Dot** (direkt im Chat): Entwurf eines Palomar-Einseiters zur Körperabstand-Story, abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-palomar-einseiter-koerperabstand.md`. Dazu die Gegenlesung durch Gemini, abgelegt als `gemini-gegenlesung-einseiter.md`, und Dots Antwort darauf.
+- **Neu, Begleitchat:** redigierte Fassung `palomar-einseiter-koerperabstand.md` mit sechs Änderungen: Existenz des Grenzwerts, Θ_{n,p}(1/q), Leibniz-Regel statt „product rule“, symmetrisierte Obergrenze n + p + min(n,p)(np−1)/q, symmetrische Ausnahmen, Fekete-Satz zu den Untergrenzen. Keine Einreichung.
+- **Eingegangen, Dot** (direkt im Chat): `erkundung/moonshots/chatgpt-3213-sechs-gegen-fuenf.md`. Alle 28 Sechs-gegen-fünf-Fälle der Schnittstarts sind ausgeschlossen. Die Ausgabe hat der Begleitchat zeichengleich reproduziert. Nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
