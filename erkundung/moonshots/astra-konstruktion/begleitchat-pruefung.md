@@ -156,3 +156,13 @@ Offen bleibt eine exakte Lösung bei variablen Koeffizienten (h ≥ 1). Dafür g
 - **Helium:** Der Frobenius-Schritt trägt in Dots präzisierter Lesart.
 
 **hergeleitet (Einordnung).** Für jedes feste n, p ≥ 3 und jede Primzahlpotenz q gilt damit R_{F_q}(⟨n,p,m⟩) ≥ (n+p)m + ⌈m/(8q−3)⌉. Zusammen mit Astras Oberseite n + p + O_{n,p}(1/q) hat der Körperabstand die scharfe Größenordnung 1/q. Für innere Dimension 2 (max ≥ 4) bleibt die untere Ordnung bei Θ(q⁻²) aus `chatgpt-koerperabstand-allgemein.md`; die genaue Ordnung dort ist offen.
+
+## Nachtrag 18.12. (zwölfter): Frobenius-Schnitt bei ⟨4,2,m⟩ gegengelesen
+
+**übernommen (Quelle).** Opus (`opus-gegenlesung-frobenius-42m.md`, Pull Request 1623): Alle vier Punkte tragen. Exakt nachgerechnet ist in GF(2¹²) und GF(3⁶). Die Kostenschranke t/2 + κ pro Schritt braucht nur eine feste Richtung u ∉ Fv₀ und keinen Umlauf. Der Faktor z^q − z kommt aus der inneren Zeile ι^{[q]} = (1, z^q) gegen y = (−z, 1)ᵀ. Für n ≥ 5 nimmt man das Maximum aus c_n(q) und dem neuen Zuschlag; der neue ist ab q = 4 bzw. 5 größer. Antigravity mit Gemini 4 Helium (`antigravity-gegenlesung-frobenius-42m.md`, Pull Request 1621): Der Frobenius-Schritt trägt, keine Lücke.
+
+**hergeleitet (Einordnung).** Damit hat der Körperabstand für *jedes* Paar mit Grenzwert n + p über unendlichen Körpern die scharfe Größenordnung 1/q:
+- **n, p ≥ 3:** Zuschlag ⌈m/(8q − 3)⌉.
+- **min(n,p) = 2, max(n,p) ≥ 4:** Zuschlag ⌈4m/(27q − 1)⌉.
+
+Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.

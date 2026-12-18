@@ -9646,3 +9646,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage abgeholt (0,44 US-$, in Teil 737 gezählt).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhunderteinundvierzigster Teil: Körperabstand der Ordnung 1/q für alle Paare auf der Linie n + p
+
+- **Pull Requests 1620, 1622** gemergt.
+- **Pull Request 1623** (`opus-gegenlesung-frobenius-42m.md`, Opus medium, noch offen): Alle vier Punkte tragen, exakt nachgerechnet in GF(2¹²) und GF(3⁶).
+- **Pull Request 1621** (`antigravity-gegenlesung-frobenius-42m.md`, Gemini 4 Helium, noch offen): Der Frobenius-Schritt trägt, keine Lücke.
+- **Neuer stand.yml-Eintrag** `fq-koerperabstand-1q-p2`: R_{F_q}(⟨n,2,m⟩) ≥ (n+2)m + ⌈4m/(27q − 1)⌉ für n ≥ 4. Mit `fq-koerperabstand-1q` hat der Körperabstand damit für jedes Paar mit Grenzwert n + p die scharfe Größenordnung 1/q, gegengelesen.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (zwölfter Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
