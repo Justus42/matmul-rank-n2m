@@ -9435,3 +9435,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `astra-konstruktion/begleitchat-pruefung.md` (zweiter Nachtrag), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechzehnter Teil: Aufträge zur Story „Grenzwert n + p“, Dot zum 63er
+
+- **Neu, auf Wunsch von Justus** (Auftragsdateien schon über #1583 und #1584 gemergt, hier nachgetragen): Gemini Deep Research zum Polynomumfeld (Vorläufer, endliche Körper, zweiter Term, Spektrum, ⟨2,3,m⟩; gestartet) und Opus medium zur Lean-Schätzung für Astras Konstruktion und den Grenzwert.
+- **Neu:** zwei Dot-Aufträge unter `erkundung/moonshots/astra-konstruktion/`: `auftrag-chatgpt-koerperabstand-allgemein.md` (Zuschlag über F_q für allgemeines n) und `auftrag-chatgpt-zweiter-term-unten.md` (Moonshot: wächst R − (n+p)m?).
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/n2n/chatgpt-4210-63er-naht.md`): kein 63er für ⟨4,2,10⟩ über F₂. Perminovs 64er zerfällt über F₂ in 41 invariante Faktorgruppen, gewöhnliche Flips kommen daraus nicht heraus. Zwei andere 65er und 3.097 Nahtfenster an 51+14 ergaben keine Kürzung. Stand über F₂: 63 ≤ R ≤ 64. Der Begleitchat hat die Rechnungen nicht nachgefahren; Gruppenzahlen (23 + 2·13 + 3·5 = 64, 820 Paare) und der Macaulay-Wert 49 stimmen von Hand.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
