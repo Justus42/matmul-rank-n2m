@@ -9602,3 +9602,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechsunddreißigster Teil: Frobenius-Schnitt für ⟨3,3,m⟩, Astra-Prompt zu ⟨3,2,m⟩
+
+- **Pull Request 1614** gemergt.
+- **Eingegangen, Dot** (Chat-Antwort, von Justus weitergegeben; abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-333-koerperabstand-frobenius.md`): R_{F_q}(⟨3,3,m⟩) ≥ 6m + ⌈m/(8q − 3)⌉. Über F₂ sind das m/13 statt 9m/1511. Zusammen mit Astras Oberseite ist der Zuschlag Θ(1/q); er überträgt sich auf alle n, p ≥ 3. Der Weg: Man verfolgt nur eine Multiplikatorrichtung und nutzt den Frobenius-Wechsel in der vollen Brent-Identität. Endrechnung und Ketteninjektion hat der Begleitchat nachgesehen, den Frobenius-Schritt nicht. Nicht gegengelesen.
+- **Neu, auf Wunsch von Justus:** Astra-Prompt `auftrag-astra-32m-obere-steigung.md`: obere Steigung von ⟨3,2,m⟩ unter 54/11, als Nebenfrage GF(2) unter 79/16. Abgeschickt wird erst nach Freigabe.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
