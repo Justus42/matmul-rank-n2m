@@ -714,3 +714,11 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **gerechnet (Begleitchat, von Hand)** — die Zählungen.
 
 **offen** — Gegenlesung (Opus vergeben); Δ = 0 bei m = 15 (M3e an Dot). Fallen beide, ist R(⟨3,3,15⟩) ≥ 93 und die Schwelle für 6m + 3 sinkt auf 15.
+
+## Nachtrag 18.12.2026, 10:00: M3e (Dot) und Fable zu Yang
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-m3e-delta-null.md`: Δ = 0 bei m = 15 bleibt offen, aber eng: genau 29 gemischte Terme, ein fester 24-dimensionaler Koeffizientenkern, mindestens 14 Terme mit Linksrang drei. Was fehlt: die fünf nichtreinen Richtungen mit den einzelnen Faktorisierungen koppeln.
+
+**übernommen (Quelle)** — `../moonshots/fable-yang-rkl.md`: Die Steigung über n + 2 für ⟨n,2,m⟩, n ≥ 5, hängt an einer einzigen Ungleichung κ₀ ≤ (n−2−ε)m für den Matrixraum K_const. Weiter an Dot (`auftrag-chatgpt-kappa0.md`).
+
+**gerechnet (Begleitchat, von Hand)** — Fables (R) aus (★) und Yangs (2) mit Lemma 11.

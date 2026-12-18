@@ -9268,3 +9268,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Fable-Batch, ~1,37 US-$ geschätzt).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunundneunzigster Teil: M3e (Dot) und Fable zu Yang zurück
+
+- **Eingegangen, Dot M3e** (abgelegt als `erkundung/moonshots/chatgpt-m3e-delta-null.md`): Δ = 0 bei m = 15 ist nicht geschlossen. Randdaten g = 3, B_* = t = 5, j = 21, l = 17, 21 Klassen vom Gewicht eins, kein Ausnahmeblock. Die Zwei-Schnitt-Gleichheit gilt schon im ungekürzten Quotienten (Dimension 24); Brent verlangt genau 29 gemischte Terme mit festem Koeffizientenkern der Dimension 24, davon mindestens 14 mit Linksrang drei. Übrig der gesättigte Typ 92 = 21 · 3 + 29. Abbruch nach Abbruchregel; nicht gegengelesen.
+- **Eingegangen, Fable** (Bridge-Batch `claude:msgbatch_01SN9j6xQTbQoXjoiQzmQyJW`, Fortsetzung `claude:msgbatch_01EwdkLxkZe9vjeuaqnc1V7o` mit „Liefere die Antwort.“, vollständig; abgelegt als `erkundung/moonshots/fable-yang-rkl.md`): keine Steigung. Neu: rk L als Spanndimension einer Familie S_x auf P¹; über die Zerfällung des Bündels die Ungleichung (★) und daraus r ≥ (n+2)m + (n−4)/(7n−4) · ((n−2)m − κ₀) mit κ₀ = dim K_const. Fehlt: κ₀ ≤ (n−2−ε)m. Bekannt nur κ₀ ≤ (n−1)(m−1). Härtetest: Für n = 2 ist die erhoffte Schranke falsch (Strassen-Blöcke). Nicht gegengelesen.
+- **Nachgerechnet (Begleitchat, von Hand):** Fables (R) aus δ ≥ c·s und 4s ≥ (n−2)m + δ − κ₀ mit c = (n−4)/(2(n−1)): δ(4 − c) ≥ c((n−2)m − κ₀), c/(4 − c) = (n−4)/(7n−4); Vorfaktor 1/31 bei n = 5. Ein Strassen-Term (A₂₁+A₂₂)B₁₁ mit B_rA_r = 0 nachgeprüft. M3e: 45 − 21 = 24, 92 − 63 = 29 = 24 + 5.
+- **Kosten:** Fable-Batch ~1,37 US-$ (nur Denken) und Fortsetzung ~0,59 US-$ (Schätzungen der Bridge).
+- **Justus:** Die Ausgabegrenze für Fable-Batches nicht so eng setzen.
+- **Neu:** `erkundung/moonshots/auftrag-chatgpt-kappa0.md` (Dot).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** zwei Bridge-Anfragen (Fable-Batch und Fortsetzung).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
