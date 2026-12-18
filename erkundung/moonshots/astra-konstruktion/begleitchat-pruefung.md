@@ -191,3 +191,19 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 - **τ = m strukturell:** Beim F108-Typ folgt τ = m aus der Bauart (Kegelschnitte müssten zwei Kerngeraden enthalten). Das deckt sich mit Dots Messung.
 
 **hergeleitet (Einordnung).** 54/11 ist damit für die bekannte Bauart als Kapazitätsgrenze erklärt und keine Zufallszahl des Neun-Punkte-Netzes. Wer darunter will, muss die Bauart ändern. Astra nennt vier Stellen dafür. Die engste ist ein einzelner Kernterm neuen Inzidenztyps für 481/98. Die Klassenabgrenzung (§4.1) und die Rangschranke (22) sind nicht gegengelesen.
+
+## Nachtrag 18.12. (fünfzehnter): Kapazitätsschranke gegengelesen, Ceva-Lücke, Ausnahmeterm
+
+**übernommen (Quelle).** Opus (`opus-gegenlesung-kapazitaet.md`, Pull Request 1634) liest Astras Kapazitätsschranke gegen:
+- **Was trägt:** §§1–2, §3 (rk Λ ≥ 2n − 3h) und die Elimination §5. Die Rangschranke (22) trägt mit einem ergänzten Schritt, der einheitlichen Orientierung der Sternpaare.
+- **Lücke im Geometrie-Lemma (19):** Die Fallunterscheidung übersieht die drei Ecktransversalen eines Atoms. Treffen sie sich in einem Punkt (Satz von Ceva, etwa der Schwerpunkt bei Seitenmitten), hat ein Umleitungsstern dort drei statt zwei nutzbare Geraden.
+- **Reparatur:** Mit der Zusatzbedingung „kein Ceva-Punkt“ gilt 11r ≥ 54m. Ohne sie gibt dieselbe Rechnung nur r ≥ 93m/19 ≈ 4,895.
+- **Am 486er gerechnet:** F108 erfüllt alle Voraussetzungen und ist Gleichheitsfall mit rk Λ = 216 = 6T + 4d, über drei Körpern.
+
+**übernommen (Quelle).** Dot (`chatgpt-ausnahmeterm-481-98.md`): Im F108-Netz reicht ein einzelner Ausnahmeterm für 481/98 nicht.
+- **Typen (a) und (b):** Sie erzwingen Nullgewicht, weil die vollen Gewichtsräume zusätzlicher Sterne verschiedener Farben sich nur in null schneiden.
+- **Typ (c), drei alte Sterne:** Er liegt im Spann der reinen Terme.
+- **Nachgerechnet:** Das Inzidenzskript lief beim Begleitchat fehlerfrei.
+- **Offen:** mehrere Ausnahmen und andere Netze.
+
+**hergeleitet (Einordnung).** Der Ausweg über einen Ausnahmeterm im alten Netz ist zu. Dafür öffnet Opus' Befund einen neuen Ausweg innerhalb derselben Bauart: Umleitungssterne in Ceva-Punkten der Atome. Für solche Kerne liefert die Kapazitätsrechnung nur 93/19 < 54/11. Eine Konstruktion unter 54/11 ist also dort rechnerisch nicht ausgeschlossen. Im F108-Netz liegen die Ecktransversalen durch fehlende Punkte, deshalb kommen Ceva-Punkte dort nicht vor. Es bräuchte ein anderes Netz.

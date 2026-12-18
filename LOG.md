@@ -9718,3 +9718,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfzigster Teil: Kapazitätsschranke gegengelesen, Ceva-Lücke, Ausnahmeterm ausgeschlossen
+
+- **Eingegangen, Opus** (Pull Request 1634, `erkundung/moonshots/opus-gegenlesung-kapazitaet.md`): Astras Kapazitätsschranke trägt mit Reparatur. Das Geometrie-Lemma (19) übersieht Ceva-Punkte (drei konkurrente Ecktransversalen). Mit der Zusatzbedingung „kein Ceva-Punkt“ gilt 11r ≥ 54m, ohne sie nur r ≥ 93m/19. Der 486er erfüllt alle Voraussetzungen und ist Gleichheitsfall (rk Λ = 216, gerechnet über drei Körpern).
+- **Eingegangen, Dot** (Auftrag `erkundung/moonshots/auftrag-chatgpt-ausnahmeterm-481-98.md`; abgelegt als `erkundung/moonshots/chatgpt-ausnahmeterm-481-98.md`): Im F108-Netz liefert kein einzelner Ausnahmeterm die fehlende Kapazität für 481 auf 98, weder Typ (a), (b) noch (c). Mehrere Ausnahmen und andere Netze bleiben offen. Der Begleitchat hat das Prüfskript ausgeführt, alle Prüfungen bestanden. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz (Nachtrag 15), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
