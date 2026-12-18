@@ -9401,3 +9401,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzwölfter Teil: Astra findet eine obere Konstruktion mit Steigung n + p
+
+- **Eingegangen, Astra** (Bridge-Batch `openrouter:batch-1797592367-ChHO77F8NZqYOZKT427Z`, GPT 6.3 Astra, Denkstufe high, vollständig, 0,41 US-$; abgelegt als `erkundung/moonshots/openrouter/astra-steigung-n2m.md`): Statt einer Steigung über n + 2 ein Gegenentwurf. Über die Produktregel (AB)_i = D_i(a f) − a D_i(f) und Interpolation gilt R(⟨n,p,N_d⟩) ≤ n N_d + p N_{d+1} über jedem unendlichen Körper, also Steigung n + p + O(1/d) → n + p. Die Familie realisiert Fables Hindernis (κ₀ ≈ (n−2)m, rk L = o(m)). Weitere Behauptungen, ungeprüft: über festem F_q eine Steigung echt über n + 2 (§6); eine unzulässige Identifikation in Dots κ₀-Bericht (§7).
+- **Nachgerechnet (Begleitchat):** die Konstruktion für sechs kleine Fälle (n, p, d) exakt modulo 1 000 003, null Abweichungen (`erkundung/moonshots/astra-konstruktion/`).
+- **Einordnung:** Zusammen mit Yang (p = 2, n ≥ 4) und B-044 (n ≥ 4, p ≥ 3; ⟨3,3,m⟩) wäre lim R(⟨n,p,m⟩)/m = n + p über jedem unendlichen Körper. Nach Gemini DR ist der Grenzwert bisher nur für (2,2) bekannt. Literaturlage der Konstruktion offen.
+- **Pull Request 1576** (`erkundung/story/opus-kneser-und-lean-schaetzung.md`, Opus medium): Dots lokales Wachstumslemma trägt (Reparaturen im Wortlaut). Lean für ganz „plus zwei“ neu geschätzt 4 000–9 500 Zeilen (bisher 12 000–27 000); teuerst die lineare Rangschicht mit (Q1)/(Q2) und Kette sowie die Kanalzerlegung.
+- **Pull Request 1577** (`erkundung/moonshots/opus-m3i-teilmodell.md`, Opus medium): kein Teilmodell für den Typ 63 + 29; alle Versuche scheitern schon an Brent im Quotienten, nicht an den Feinbedingungen aus M3e–M3h.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/n2n/chatgpt-moonshot-42m-vierte-brent.md`): bedingte Steigung 6 + (2 − 18α)/145 für ⟨4,2,m⟩ bei λ ≤ αm. Nicht gegengelesen; nach Astras Familie kann die Bedingung über unendlichen Körpern nicht allgemein gelten.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Astra, 0,41 US-$).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
