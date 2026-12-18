@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **753.**, der nächste der **754.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **754.**, der nächste der **755.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -218,3 +218,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **18.12., 21:10:** Fable-Batch zu Ceva-Kernen unter 54/11 abgeschickt (claude:msgbatch_01HVcqz72EVmAGqG9Mg1UGTx). LOG-Teil 751 (vergeben), nächster der 752.
 - **18.12., 21:15:** Dot: R_{F₃}(⟨3,2,98⟩) ≤ 482 aus dem 486er (Zertifikat nachgerechnet, registriert war 483). LOG-Teil 752 (vergeben), nächster der 753.
 - **18.12., 21:20:** Folgeauftrag an Dot: Spaltenschnitt über allgemeinen Körpern, dann m = 97, 96. LOG-Teil 753 (vergeben), nächster der 754.
+- **18.12., 21:35:** Dot: 482 / 477 / 472 für ⟨3,2,98/97/96⟩ über jedem Körper mit ≥ 3 Elementen, je eins unter B-043; 18 Zertifikate nachgerechnet. Kandidat für Lean ab Sonntag. LOG-Teil 754 (vergeben), nächster der 755.
