@@ -50,3 +50,7 @@ Bei kleinem d ist die Konstruktion schlechter als die naive; sie gewinnt nur asy
 - **Nicht nachgesehen:** die Sternrechnung h ≥ (n−1)ρ/2 + (n−3)l/2 + δ und die Rückkehrrechnung über das Nullprodukt der T_u.
 
 **hergeleitet (Einordnung).** Zusammen mit Astra hat jedes Paar mit max(n,p) ≥ 4 und min(n,p) ≥ 2 über F_q eine untere Steigung echt über dem Grenzwert n + p über dem algebraischen Abschluss. (3,3) ist davon nicht erfasst.
+
+**übernommen (Quelle).** Dot (`chatgpt-zweiter-term-unten.md`, Moonshot): Für ⟨4,2,m⟩ ist kein Wachstum von R − 6m bewiesen, aber auch keine Familie mit konstantem Zuschlag gefunden. Hergeleitet ist eine bedingte Schranke: Treffen s Richtungen alle linken Faktoren, dann gilt e ≥ 4m/(27s − 28). Ein konstanter Zuschlag erzwingt daher linear viele Richtungen. Über ℚ wächst dann die Koeffizientenhöhe der linken Faktoren wie Ω(m^{1/4}), über F̄_ℓ der Körpergrad wie ½ log m. Der Ansatz über die vierte Brent-Gleichung bleibt offen, weil eine obere Schranke für λ fehlt.
+
+**hergeleitet (Begleitchat, von Hand).** Die Rechnung ist dieselbe Kette wie bei c₄, mit s statt Q_q + 1: (2 + 9(s−2)/4) · 6 + 1 = (27s − 28)/2. Bei s = q² + q + 1 ergibt sich 27(q² + q) − 1. Das Schubfachargument stimmt: (10H + 1)⁴ > (80H² + 1)².
