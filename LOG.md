@@ -9757,3 +9757,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz (Nachtrag 17), `erkundung/stand.yml` (Eintrag 482 verallgemeinert, 477 und 472 neu), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfundfünfzigster Teil: Fable zu Ceva-Kernen
+
+- **Eingegangen, Fable** (Batch claude:msgbatch_01HVcqz72EVmAGqG9Mg1UGTx, abgelegt als `erkundung/moonshots/claude/fable-ceva-kerne.md`, etwa 2,52 US-$, vollständig): keine Konstruktion. Ceva-Punkte helfen nicht, weil die Ecktransversalen gleichfarbige Sterne verbinden. Lemma (19) gilt ohne Zusatzbedingung, und 11r ≥ 54m bleibt. Zweite Rangschranke rk Λ_w ≤ 9T + 2d. Schlupffreie Kerne der Klasse haben genau Steigung 54/11. Offen: Terme mit mehreren zusätzlichen Sternen und Atome ohne Dreiecksgestalt. Farblemma und Zahlen am 486er hat der Begleitchat von Hand nachgerechnet. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz (Nachtrag 18), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** Abholung kostenlos; der Batch selbst etwa 2,52 US-$ (Freigabe in Teil 751).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

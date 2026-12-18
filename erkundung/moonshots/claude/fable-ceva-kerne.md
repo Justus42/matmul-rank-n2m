@@ -187,3 +187,14 @@ Dann ist m = n − T/2 und r = 5m − T/2. Das Ziel ist n < 6T. Kleinste Fälle:
 **hergeleitet.** Das Hindernis ist benannt. Die erhöhte Kapazität lässt sich nicht ausschöpfen, weil sie in der Bauart nicht entsteht. Für Kerne mit Ceva-Punkten bleibt 54/11 die Schranke, schlupffrei sogar als Gleichheit.
 
 **offen.** Eine Aussage über R_K(m) außerhalb der Klasse folgt daraus nicht. Die Herleitungen in §§3 bis 5 sind nicht gegengelesen.
+
+---
+
+## Nachrechnung (Begleitchat)
+
+**gerechnet (von Hand).**
+- **Farblemma §1:** Die Seite YZ trägt drei verschiedene Farben, nämlich die von Y, Z und A. Die Ecken tragen alle drei Farben. Also ist col(A) = col(X). Das stimmt.
+- **Zweite Rangschranke §5.1 am 486er:** 9T + 2d = 162 + 54 = 216 = 6T + 4d = rk Λ (Opus, `opus-gegenlesung-kapazitaet.md`). Das stimmt.
+- **Fenster §5.3:** Die Zeile (98, 9) gibt m − 11k = −1. Das stimmt mit Astra §8.3 überein.
+
+Die Klassifikation der Büschelfarben (§3), die Transportzerlegung (§5.1) und die Starrheit (§5.2) sind nicht gegengelesen. Kosten laut Bridge-Schätzung etwa 2,52 US-$.
