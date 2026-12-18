@@ -9320,3 +9320,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierter Teil: Vorarbeit für die nächste Story
+
+- **Auf Wunsch von Justus** drei Aufträge im neuen Ordner `erkundung/story/`:
+  - `auftrag-opus-gesamtdarstellung-plus-zwei.md` (Opus medium): Beweiskette „plus zwei“ mit Quellen, Gegenlesungen, vorhandenem Lean und Aufwandsschätzung;
+  - `auftrag-gemini-dr-literaturwache-obere-seite.md` (Gemini Deep Research): ⟨4,2,17⟩ ≤ 108, ⟨4,2,14⟩ ≤ 89, neun Bud-Formate;
+  - `auftrag-opus-katalog-32m.md` (Opus medium): Landkarte der offenen Fälle ⟨3,2,m⟩ ab m = 10 nach Körpern und mögliche Hebel.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
