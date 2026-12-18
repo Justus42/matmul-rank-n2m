@@ -9780,3 +9780,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtundfünfzigster Teil: Desargues-Tetraeder
+
+- **Eingegangen, Dot** (direkt im Chat; abgelegt als `erkundung/moonshots/chatgpt-desargues-vierseit-transport.md` und `chatgpt-desargues-potential-grenze.md`): Im Paarfarben-Tetraedermodell gibt es keine gewöhnliche Nichtseite. Diagonal-Ausnahmeterme erzeugen zwar echten Transport (lokaler F₅-Test vom Begleitchat ausgeführt: Rang 8 → 9), aber ein Potential je Atom begrenzt alles auf rk Λ_w ≤ 8T + 2d + ⌊d_off/2⌋. Bei T = 4, d = 5 sind das 44 < 46, allgemein 12r ≥ 59m + …, also nicht unter 54/11. Nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
