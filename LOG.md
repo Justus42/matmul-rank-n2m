@@ -9571,3 +9571,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreiunddreißigster Teil: ⟨3,3,15⟩ ≥ 93 gegengelesen
+
+- **Pull Request 1606** gemergt.
+- **Pull Request 1607** (`erkundung/moonshots/opus-gegenlesung-63plus29.md`, Opus medium, noch offen): Alle fünf Punkte tragen, ohne Lücke. Dazu gehören M3h §1, die Direktheit M3h §2 bei d = 14 und d = 15, die Injektivität von ι_v, der kurze Schluss und die Zusammensetzung zu R(⟨3,3,15⟩) ≥ 93.
+- **Pull Request 1608** (`erkundung/moonshots/antigravity-gegenlesung-63plus29.md`, Antigravity mit Gemini 4 Helium, Reasoning high, noch offen): Die Direktheit bei d = 15 trägt, ohne Lücke. Der Auftrag nannte Neon, Justus hat Helium eingesetzt.
+- **Neuer stand.yml-Eintrag** `n333-6m3-ab15`: ⟨3,3,m⟩ ≥ 6m + 3 ab m = 15, gegengelesen relativ zu den genannten Eingängen.
+- **Arbeitsweise (Justus):** Für Antigravity ist Helium künftig der Standard bei engen Gegenlesungen, Neon bleibt für harte Brocken.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
