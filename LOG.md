@@ -9237,3 +9237,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertsechsundneunzigster Teil: Opus liest das Hüllen-Bündel; M3b und Yang-Nachlese zurück
+
+- **Pull Request 1551** (`erkundung/moonshots/opus-gegenlesung-buendel-hulle.md`, Opus medium): Alle drei Gegenstände tragen. Dots Hülle §§1–4 (|I| ≤ 23, u = 5, 6 fallen), mit einem ausgeschriebenen Hilfslemma zu §3 und einer Fallaufzählung zu §2. Dots lineare Verschärfung für L5/L6, relativ zur Reduktion. Neons Ergänzung beim Profil u = 3 in L1. Damit sind die offenen Einzellesungen erledigt.
+- **Eingegangen, Dot M3b** (abgelegt als `erkundung/moonshots/chatgpt-m3b-rand-u4.md`): Bei u = 4, |I| = 23 fallen M = 11 (auch mit stationärer Zusatzrichtung) und M = 12 mit dim Q = 12. Der Block braucht mindestens drei bewegliche Stützstellen. Rest: M = 12, dim Q = 11 mit einer nichtreinen linearen Abbildung. Abbruch nach Abbruchregel; nicht gegengelesen.
+- **Eingegangen, Gemini-App** (drei Teile, abgelegt als `erkundung/moonshots/gemini-app-yang-rkl.md`): Yangs Gleichung (2) und Lemma 11 am PDF von v3 bestätigt; daraus r ≥ (n+2)m + (n−4)/(2(n−1))·rk L. Im Paper nur rk L ≥ n − 1, keine Aussage zum Wachstum. Krylov-Modell: Normalisierung allein erlaubt rk L = n − 1 für alle m; direkte Blocksummen haben rk L = Θ(m).
+- **Nachgerechnet (Begleitchat, von Hand):** Geminis Kombination der beiden Ungleichungen; Dots Restbilanz in M3b §5 (22 ≤ 23, 16 ≤ 17, 14 ≤ 16, 69 = 57 + 12).
+- **Neu:** `erkundung/moonshots/auftrag-chatgpt-m3c-kopplung.md` (Dot), `auftrag-fable-yang-rkl.md` (Fable, Start Sonntag).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

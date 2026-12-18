@@ -694,3 +694,11 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **übernommen (Quelle)** — `../moonshots/chatgpt-333-brent-ausserhalb-huelle.md`. Erster Schritt in das fehlende Glied aus M1/M3: Die volle Brent-Identität im Quotienten nach rechter Kürzung erzwingt mindestens 69 Terme außerhalb des Blocks, also |I| ≤ 23, und u = 5, 6 fallen. Feste Stützstellen können den Rand nicht tragen.
 
 **offen** — u = 3, 4 (schärfster Fall u = 4, |I| = 23), Δ = 0. Gegenlesung an Opus vergeben.
+
+## Nachtrag 18.12.2026, 09:00: Gegenlesung, M3b, Yang
+
+**übernommen (Quelle)** — `../moonshots/opus-gegenlesung-buendel-hulle.md` (#1551): Dots Hülle §§1–4, die L5/L6-Verschärfung und Neons u = 3-Ergänzung tragen. L1 ist damit auch beim u = 3-Profil zweifach gelesen, L5/L6 auf zwei Wegen.
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-m3b-rand-u4.md`: Bei u = 4, |I| = 23 bleibt ein einziger Rest (M = 12, dim Q = 11, eine nichtreine Abbildung). Weiter als M3c.
+
+**übernommen (Quelle)** — `../moonshots/gemini-app-yang-rkl.md`: Yangs rk L-Hebel steht so im Paper; Wachstum von rk L ist offen und folgt nicht aus der Normalisierung allein. Steigungsangriff an Fable (Sonntag).
