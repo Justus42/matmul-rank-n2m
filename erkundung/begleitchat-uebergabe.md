@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **746.**, der nächste der **747.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **747.**, der nächste der **748.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -211,3 +211,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **18.12., 19:55:** Gegenlesung von Astras zweiter Differenz (⟨3,2,m⟩) und Dots 486er an Opus. LOG-Teil 744 (vergeben), nächster der 745.
 - **18.12., 20:25:** Opus #1628: Astras zweite Differenz trägt (Gleichheit an neun Zerlegungen). Dot: 486er über F₃ von außen bis acht nicht verkürzbar, Prüfpaket nachgerechnet. LOG-Teil 745 (vergeben), nächster der 746.
 - **18.12., 20:35:** Astra-Batch zu dichten Netzen (Konstruktion unter 54/11, Ziel τ) abgeschickt; Dot-Auftrag zu τ an bekannten Zerlegungen und Obergrenze. LOG-Teil 746 (vergeben), nächster der 747.
+- **18.12., 20:40:** Palomar-Automatikprüfung zum Eintrag B-044: nicht blockierend, Hinweis zur Herkunft (AlphaEvolve als background statt adapts). Entscheidung bei Justus. LOG-Teil 747 (vergeben), nächster der 748.

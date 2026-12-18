@@ -9694,3 +9694,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Astra-Batch), von Justus freigegeben.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebenundvierzigster Teil: automatische Palomar-Prüfung des Eintrags zu B-044
+
+- **Eingegangen, von Justus weitergegeben:** Die automatische Prüfung bei Palomar vom 18.12.2026, 19:08 UTC (Prüfmodell codex:gpt-6.2-sol), meldet keine blockierenden Probleme. Die mechanische Prüfung der fünf Deklarationen ist bestanden.
+- **Hinweis der Prüfung zur Herkunft:** In `lean/palomarPlusOne/formalization.yaml` ist die AlphaEvolve-Quelle als `background` geführt. Satz (5) formalisiert aber deren 32er-Zerlegung für die obere Schranke. Vorschlag der Prüfung: AlphaEvolve als `formalizes` oder `adapts` führen und den Eintrag statt als original als quellenbasiert einstufen.
+- **Einordnung des Begleitchats:** Nach P-39 (`palomar/ANFORDERUNGEN.md`) schließen sich die Einstufungen original und quellenbasiert gegenseitig aus. `adapts` geht also nur zusammen mit der Einstufung quellenbasiert für den ganzen Eintrag. Mit der Einstufung original verträglich wäre `relationship: other` mit ausdrücklicher Notiz. Die Entscheidung über Registrierung oder Rückzug trifft Justus.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `STATUS.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
