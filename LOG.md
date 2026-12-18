@@ -9135,3 +9135,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 17.12.2026 · Nachzügler: zwei Sol-Batches
+
+- **Δ = 1-Mehrschnitt bei ⟨3,3,m⟩** (Batch `openrouter:batch-1797519576-DVxK6oFjOVqaihE8X9J6`, abgegeben 15:59, fertig 21:45, 0,07 US-$): Abgelegt sind Dots früherer Bericht `erkundung/format-npm/chatgpt-333-delta-eins-mehrschnitt.md` und Sols Lesung `erkundung/format-npm/openrouter/sol-gegenlesung-delta-eins-mehrschnitt.md`. Alle vier Punkte tragen. Inhaltlich ist der Bericht durch die Schwellen 28, 18 und 16 überholt. Nachtrag in der Lesenotiz.
+- **Schlussdurchsicht Stufe 17 als Batch** (Batch `openrouter:batch-1797532254-DuutkfiM5IszvPNp5EwA`, abgegeben 19:30, fertig 22:17, 0,04 US-$): Sol las den alten Stand (Kopf `39436b8`, Fassung 3), nicht den eingereichten. Abgelegt als `erkundung/stufe17/redteam/openrouter/sol-schlussdurchsicht-batch.md`, nur zum Vergleich mit der Sofortlesung.
+  - Der einzige blockierende Punkt ist derselbe wie dort: Der Dateiunterschied am Kopf war nicht festgehalten. Für den Einreichungs-Commit `8b2ee02` ist er festgehalten.
+  - Der Gleichstand bei p = n + 1 ist hier nicht blockierend und schon berichtigt.
+  - Neu für eine Version 2:
+    - `OVERVIEW.md` nennt beim Satz „the result has length … with e ≤ n − 2“ die Ausgangsannahme nicht;
+    - „near the diagonal“ hat kein Kriterium; Beispiel ⟨8,8,9⟩, wo Aussage 2 stärker ist;
+    - die Liste der Vergleichsfälle ist nicht abschließend (Monotonie);
+    - „registered and compared“ vor der Registrierung;
+    - „Run A total: 4 min 40 s“;
+    - einheitlicher Geltungsbereich der Aussage zur KI-Urheberschaft.
+- **Folge:** Keine weitere Änderung vor der Registrierung. Die Punkte gehen mit den Sol-Punkten 3, 4, 7, 8 und 9 der Sofortlesung in eine Version 2.

@@ -580,3 +580,11 @@ Nur auf Plausibilität gelesen sind die neue Inklusion V*⊗U* ⊆ span β_i (i 
 Die geometrischen Schritte sind nur gelesen, nicht gegengelesen: dasselbe konstante Bild beider Kopien, (P) über K̄, der gewählte Block kostet auf seiner Ebene null, und (R) mit C₀ ⊆ ker F_x.
 
 **Folge:** Falls es trägt, gilt R_K(⟨3,3,m⟩) ≥ 6m + 3 für m ≥ 16, über jedem Körper, relativ zu den Eingängen. Bei m = 15 bleibt (nach Dot) Δ = 0 mit t = 5, j = 21 gleich am Rand. Gegenlesen muss das ein Nicht-OpenAI-Modell. Vorschlag: gebündelt mit L6 und der Δ = 2-Ein-Kanal-Fassung. Kein Status.
+
+## Nachtrag 17.12.2026, 23:25: Sols verspätete Lesung zum früheren Δ = 1-Mehrschnitt bei ⟨3,3,m⟩
+
+**übernommen (Quelle)** — `openrouter/sol-gegenlesung-delta-eins-mehrschnitt.md` (GPT 6.2 Sol, Batch, abgegeben 15:59, fertig 21:45, 0,07 US-$). Gegenstand ist Dots früherer Bericht `chatgpt-333-delta-eins-mehrschnitt.md`, jetzt mit abgelegt. Er ließ für Δ = 1 die Fenster bis m = 147 offen.
+- (MS) trägt. Auch die Schlüsse auf die Nullrichtung in §3 tragen, ebenso die Fenstertabelle in §4 als grobe notwendige Schranke. Bei m = 147 lassen die gezeigten Filter noch Fälle zu.
+- Das MDS-Hindernis in §5 trägt. Das Beispiel widerlegt nur die exakte Quadratdimension 2h, nicht die Obergrenze 2h.
+
+**Einordnung:** Inhaltlich überholt. Dot hat die Schwelle seither auf 28 gesenkt (gegengelesen durch Opus), dann auf 18 und 16 (nicht gegengelesen). Sols Lesung bestätigt nur den Unterbau (MS), auf dem diese Schritte aufbauen.
