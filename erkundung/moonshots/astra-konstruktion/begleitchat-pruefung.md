@@ -87,3 +87,29 @@ Nicht nachgesehen sind die eigentlichen Prüfpunkte:
 - ob (AS) eine Relation vom Grad N mit Koeffizienten in F = K(z₁, z₂) ausschließt.
 
 **hergeleitet (Einordnung).** Trägt das, liegt für jedes Paar mit Grenzwert n + p über unendlichen Körpern der Grenzwert über jedem F_q echt darüber. Bei (2,2) gilt das nicht, dort ist die Steigung körperunabhängig. (2,3) bleibt offen.
+
+## Nachtrag 18.12. (sechster): Astra zum zweiten Term von oben
+
+**übernommen (Quelle).** Astra (`../openrouter/astra-zweiter-term-oben.md`, Batch, 0,41 US-$) findet keine Konstruktion mit kleinerem zweitem Term. Stattdessen benennt Astra drei Hindernisse:
+1. **Funktionenkörper:** In einem Funktionenkörper mit gewöhnlichen Derivationen und vollständiger Rekonstruktion der Produkte ist der Exponent 1 − 1/(np − 1) optimal. Der Beweis läuft über die algebraische Unabhängigkeit der Koeffizienten und dim(W + x₁W + … + x_hW) ≥ m + m^{1−1/h} (Loomis–Whitney).
+2. **Kommutator-Lemma:** Simultan diagonalisierbare S, T mit zwei approximativen Ableitungen bis auf Rang ρ erzwingen ρ ≥ m/(4⌈√(2m)⌉).
+3. **Zeilenweise Gruppen:** Zeilenweise Eingabe- und Ausgabegruppen mit einer Nichtkonzentrationsbedingung erzwingen einen Zuschlag Ω(√m).
+
+O(√m) und O(1) bleiben für den uneingeschränkten Rang offen. Eine solche Konstruktion müsste Zeilen mischen.
+
+**hergeleitet (Begleitchat, Plausibilität).** Für eine einzelne Kommutatorrelation reicht Rangfehler 1: Mit D_{ij} = 1/(s_i − s_j) gilt [D,S] = I − J, J die Matrix aus lauter Einsen. Erst zwei unabhängige Relationen erzwingen Wachstum.
+
+*Anmerkung:* Dieser Nachtrag stand ursprünglich in Pull Request 1593. Der kam wegen eines Stapelfehlers des Begleitchats nicht auf `main` und wird hier nachgeholt.
+
+## Nachtrag 18.12. (siebter): Gegenlesungen zum ⟨3,3⟩-Abstand und zu Astras Hindernissen
+
+**übernommen (Quelle).** Opus (`opus-gegenlesung-koerperabstand-333.md`, Pull Request 1596): Alle Punkte tragen.
+- **A1:** (Bil), (L12), (MAC2) und (AS) gelten für beliebiges e. Fable legt e erst am Ende von §3 und in §6 fest.
+- **A2:** Die Klassenzählung stimmt.
+- **A3:** (AS) erlaubt Koeffizienten in F, jeden Grad und jede Charakteristik.
+- **A4:** Die Endrechnung ist exakt nachgerechnet.
+- **B1, B2:** Astras Loomis–Whitney-Schritt und das Kommutator-Lemma tragen. Ungleichung (8) ist knapp begründet, folgt aber aus einem Annihilator-Argument; beide Teilaussagen halten an Zufallsbeispielen.
+
+**übernommen (Quelle).** Antigravity, Gemini 4 Neon (`antigravity-gegenlesung-koerperabstand-333.md`, Pull Request 1597): Der Kern trägt ohne Reparatur. Das gilt für die Relation Π, für (AS) bei beliebigem Grad N mit Koeffizienten in F, auch in Charakteristik 2, und für den Indexabgleich j ≤ k + 2 = N.
+
+**hergeleitet (Einordnung).** Damit ist der Körperabstand für alle Paare mit Grenzwert n + p gegengelesen: max ≥ 4 durch Opus #1589, (3,3) durch Opus #1596 und Neon #1597.

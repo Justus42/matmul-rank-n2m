@@ -9503,3 +9503,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Fable-Batch, in Teil 723 gezählt).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfundzwanzigster Teil: Astra zum zweiten Term (nachgeholt), ⟨3,3⟩-Abstand gegengelesen
+
+- **Korrektur des Begleitchats:** Teil 722 (Astras Antwort zum zweiten Term, Pull Request 1593) kam nicht auf `main`. Die Aufträge in #1594 hatte ich auf einen veralteten Stand des Zweigs von #1593 gestapelt. Astras Antwort selbst ist über #1594 auf `main`, die Nachführung fehlte. Sie wird hier nachgeholt; #1593 wird geschlossen.
+- **Astra** (`erkundung/moonshots/openrouter/astra-zweiter-term-oben.md`, 0,41 US-$): Keine Konstruktion mit kleinerem zweitem Term. Drei Hindernisse: Der Exponent ist im Funktionenkörpermodell optimal, ein Kommutator-Lemma gibt Ω(√m), zeilenweise Gruppen mit Nichtkonzentration geben ebenfalls Ω(√m). O(1) bleibt offen.
+- **Pull Request 1596** (`opus-gegenlesung-koerperabstand-333.md`, Opus medium): Dots ⟨3,3⟩-Abstand trägt in allen Punkten, die Lemmata gelten für beliebiges e. Astras Loomis–Whitney-Schritt und das Kommutator-Lemma tragen ebenfalls.
+- **Pull Request 1597** (`antigravity-gegenlesung-koerperabstand-333.md`, Gemini 4 Neon): Der Kern trägt ohne Reparatur.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (sechster und siebter Nachtrag), `erkundung/stand.yml` (`fq-333-koerperabstand` gegengelesen), Übergabe.
+- **Verbrauch:** keine neue Bridge-Anfrage (Fable-Batch läuft).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

@@ -219,3 +219,4 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 - **18.12., 15:05:** Astra-Batch zweiter Term abgegeben (Ergebnis offen). Dot: Körperabstand ⟨3,3,m⟩ über F_q, c(2) = 9/3959 (Prosa, nicht gegengelesen). LOG-Teil 721 (vergeben), nächster der 722.
 - **18.12., 15:45:** Gegenlesung ⟨3,3⟩-Abstand an Opus und Neon; Fable-Batch zum zweiten Term abgegeben. LOG-Teil 723 (vergeben), nächster der 724.
 - **18.12., 15:55:** Dot: Brent-Träger bei ⟨4,2,m⟩ über F_q ohne besseren Zuschlag. Hinweis: Grenzrang ⟨4,2,m⟩ ≤ 6m + O(1) auch über ℂ. Fable-Batch läuft. LOG-Teil 724 (vergeben), nächster der 725.
+- **18.12., 16:00:** Teil 722 (Astra zweiter Term) war wegen eines Stapelfehlers nicht auf main, in Teil 725 nachgeholt, #1593 geschlossen. ⟨3,3⟩-Abstand gegengelesen (Opus #1596, Neon #1597, offen). LOG-Teil 725 (vergeben), nächster der 726.
