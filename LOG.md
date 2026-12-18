@@ -9741,3 +9741,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz (Nachtrag 16), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreiundfünfzigster Teil: Folgeauftrag zum Spaltenschnitt
+
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/auftrag-chatgpt-schnitt-allgemein.md` an Dot. Funktioniert der 482er-Schnitt über jedem Körper mit mindestens drei Elementen? Wenn ja: mehrspaltige Schnitte bei m = 97 und 96. Abbruch nach Teil 1, wenn er nur über F₃ funktioniert.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
