@@ -706,3 +706,11 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 ## Nachtrag 18.12.2026, 09:10: M3c (Dot)
 
 **übernommen (Quelle)** — `../moonshots/chatgpt-m3c-kopplung.md`: u = 4, |I| = 23 fällt. Das Argument ist allgemeiner als der Fall: Ungekürztes Brent fordert 15 Richtungen in X* ⊗ U*, der Block liefert wegen der konstanten Nullrichtung höchstens 10, die übrigen fünf müssen von außen kommen. Offen am Rand Δ = 1: u = 4, |I| = 22 und u = 3 (20 ≤ |I| ≤ 23); dann Δ = 0. Weiter als M3d.
+
+## Nachtrag 18.12.2026, 09:35: M3d (Dot)
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-m3d-restfaelle.md`: Der ganze Rand Δ = 1 bei ⟨3,3,15⟩ fällt mit einer Zählung: Außen sind mindestens 57 + 16 Terme nötig, also |I| ≤ 19, gegen |I| ≥ 20. M3b und M3c sind als Spezialfälle enthalten.
+
+**gerechnet (Begleitchat, von Hand)** — die Zählungen.
+
+**offen** — Gegenlesung (Opus vergeben); Δ = 0 bei m = 15 (M3e an Dot). Fallen beide, ist R(⟨3,3,15⟩) ≥ 93 und die Schwelle für 6m + 3 sinkt auf 15.

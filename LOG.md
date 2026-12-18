@@ -9258,3 +9258,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine weitere Bridge-Anfrage (Fable-Batch zu Yang läuft).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtundneunzigster Teil: M3d schließt den Rand Δ = 1 bei m = 15 (Dot); Fable-Batch ohne Text
+
+- **Eingegangen, Dot** (abgelegt als `erkundung/moonshots/chatgpt-m3d-restfaelle.md`): Ein einziger Quotient Q̂ = (X* ⊗ Y*)/(D_voll + W), W = N^⊥ ⊗ U*, hat Dimension mindestens 16. Ungekürztes Brent an einem generischen Schnitt verlangt ihn im projizierten Zeilenspann; Blockzeilen verschwinden darin, jede gewöhnliche Klasse liefert höchstens s_γ − 3, jeder übrige Term höchstens eins. Also mindestens 57 + 16 = 73 Außenterme, |I| ≤ 19, gegen (Bü) |I| ≥ 14 + 2u ≥ 20. Damit fällt der ganze Rand Δ = 1 bei m = 15, unabhängig von u; M3b und M3c sind darin enthalten. Δ = 0 offen. Nicht gegengelesen.
+- **Nachgerechnet (Begleitchat, von Hand):** 45 − 19 − 10 = 16; 92 − 57 − 16 = 19 < 20; die Zählung „höchstens s_γ − 3“ aus Klassen-Brent (Linksfaktoren auf Kℓ_γ, rechter Spann ⊇ V* ⊗ Kψ_γ).
+- **Fable-Batch** `claude:msgbatch_01SN9j6xQTbQoXjoiQzmQyJW` (Yang rk L): Denken bis zur Grenze von 64.000 Tokens, kein Text; geschätzt ~1,37 US-$. Fortsetzung mit `continue_from` braucht Justus' Freigabe.
+- **Neu:** `erkundung/moonshots/auftrag-chatgpt-m3e-delta-null.md` (Dot), `auftrag-opus-gegenlesung-m3d.md` (Opus medium).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Fable-Batch, ~1,37 US-$ geschätzt).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
