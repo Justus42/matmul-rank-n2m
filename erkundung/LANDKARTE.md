@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Landkarte der Forschungsstränge (Stand 15.12.2026, vormittags; Nachtrag 17.12.2026 unten im Abschnitt „Nachtrag 16. und 17.12.“)
+# Landkarte der Forschungsstränge (Stand 15.12.2026, vormittags; Nachträge 17.12. und 18.12.2026 unten)
 
 Diese Datei ordnet die Arbeit des Projekts nach Forschungssträngen. Sie setzt keinen Status und enthält keine neuen mathematischen Aussagen. Jeder Eintrag verweist auf seine Fundstelle. Maßgeblich bleiben `STATUS.md`, `pruefvermerke/` und die genannten Dateien. Wo diese Landkarte von einer Fundstelle abweicht, gilt die Fundstelle.
 
@@ -39,8 +39,28 @@ Bezeichnungen: R_K(⟨n,2,m⟩) ist der Tensorrang über dem Körper K. Die „S
 | 10 Flip-Graph und Diagnose | Suche nach kürzeren Verfahren | kein Treffer |
 | 11 Literaturwachen | Vorwegnahme durch andere | kein Fund in den gelesenen Quellen |
 | 12 ⟨n,p,m⟩ mit p ≥ 3 | R ≥ (n+p)m + n − 1 | gegengelesen durch Opus und Antigravity |
+| 13 Grenzwert und Körperabstand | lim R/m = n + p; Abhängigkeit vom Körper | über unendlichen Körpern n + p für alle Paare außer (1,p), (2,2), (2,3); über F_q n + p + Θ(1/q) (gegengelesen, Nachtrag 18.12.) |
 
 ---
+
+## Nachtrag 18.12.2026 (vor den Strängen und vor dem Nachtrag 16./17.12. lesen)
+
+- **Neuer Strang 13, Grenzwert und Körperabstand.** Alles hier ist gegengelesen und liegt unter `erkundung/moonshots/astra-konstruktion/`; Zusammenfassung in `begleitchat-pruefung.md` (Nachträge eins bis zwölf).
+  - **Obere Seite:** Astras Produktregel-Konstruktion (`erkundung/moonshots/openrouter/astra-steigung-n2m.md` §§1–2; gegengelesen durch Opus #1580): R(⟨n,p,N_d⟩) ≤ n·N_d + p·N_{d+1} über unendlichen Körpern, über F_q ab q ≥ d + 1. Laut Literaturwachen (ChatGPT, Gemini Deep Research) ist kein Vorläufer gefunden, das ist kein Neuheitsnachweis.
+  - **Grenzwert:** lim R/m = n + p über jedem unendlichen Körper für min ≥ 2, max ≥ 4 und für (3,3). Die Untergrenze kommt aus B-044 bzw. Yang plus Substitution. Bei (1,p), (2,2) und (2,3) liegt der Grenzwert echt darunter.
+  - **Körperabstand:** Über F_q liegt der Grenzwert bei n + p + Θ(1/q).
+    - n, p ≥ 3: Zuschlag mindestens 1/(8q − 3) (`chatgpt-333-koerperabstand-frobenius.md`; Opus #1618, Helium #1617).
+    - innere Dimension 2, max ≥ 4: Zuschlag mindestens 4/(27q − 1) (`chatgpt-42m-koerperabstand-frobenius.md`; Opus #1623, Helium #1621).
+    - Ältere, schwächere Konstanten (Spektral, c_n(q), Dickson) sind überholt.
+    - (2,2) ist körperunabhängig (Shitov), (2,3) ist offen.
+  - **Zweiter Term R − (n+p)m:** Offen. Dazu gibt es Hindernisse für Konstruktionen (Astra, Fable, Dot) und einen Rechentest ohne Lösung (Opus, Kurvenschema, #1610). Der Grenzrang ist (n+p)m + O(1) in Charakteristik ℓ und für ⟨4,2,m⟩ auch über ℂ.
+- **Strang 12, ⟨3,3,m⟩ ≥ 6m + 3:** gilt jetzt ab m = 14, gegengelesen.
+  - m = 15: Dots kurzer Schluss gegen den Typ 63 + 29; Opus #1607, Helium #1608.
+  - m = 14: Schnittkern-Kriterium; Opus #1613, Helium #1612.
+  - Offen ist m = 13. Teilfälle sind ausgeschlossen, der Zweig mit Nullschnittrang 9 ist zurückgenommen (`erkundung/moonshots/chatgpt-333-unter-15-schnittkern-fahne.md`).
+- **Strang 12, „plus zwei“:** (n+p)m + n auf einem neuen Weg ohne Segre (`erkundung/story/chatgpt-dg-aufrufe.md` u. a.), gegengelesen durch Opus #1572 und Neon #1573. Lean-Schätzung 4.000–9.500 Zeilen.
+- **Strang 1.3, ⟨3,2,m⟩ obere Seite:** Astra fand keine Konstruktion unter 54/11, aber ein Hindernis: r ≥ 5m − τ/2 mit der nicht auf Kegelschnitte lokalisierbaren Dimension τ (`erkundung/moonshots/openrouter/astra-32m-obere-steigung.md`, nicht gegengelesen).
+- **Strang 9/10:** Über F₂ gilt 63 ≤ R(⟨4,2,10⟩) ≤ 64; lokale Suche ohne 63er (`erkundung/n2n/chatgpt-4210-63er-naht.md`).
 
 ## Nachtrag 16. und 17.12.2026 (vor den Strängen lesen)
 

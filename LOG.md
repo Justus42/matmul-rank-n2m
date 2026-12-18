@@ -9656,3 +9656,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (zwölfter Nachtrag), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzweiundvierzigster Teil: Übergabe und Landkarte auf Stand
+
+- **Auf Frage von Justus nachgeführt:**
+  - In der Übergabe ist der Abschnitt „Neuester Stand“ neu geschrieben (Stand 18.12., 19:40). Der alte Abschnitt vom 16.12. liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
+  - In der Landkarte stehen jetzt ein Nachtrag vom 18.12. und der neue Strang 13 (Grenzwert und Körperabstand) in der Überblickstabelle.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
