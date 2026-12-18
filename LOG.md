@@ -9513,3 +9513,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (sechster und siebter Nachtrag), `erkundung/stand.yml` (`fq-333-koerperabstand` gegengelesen), Übergabe.
 - **Verbrauch:** keine neue Bridge-Anfrage (Fable-Batch läuft).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechsundzwanzigster Teil: Dickson-Relation für den ⟨3,3⟩-Abstand
+
+- **Pull Requests 1596, 1597, 1598** gemergt.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-koerperabstand-333-dickson.md`): Die Relation aus der Dimensionszählung wird durch eine explizite Relation D · G₁ vom Grad q⁴ + q + 1 aus Dickson-Invarianten ersetzt. Über F₂ wird der Zuschlag damit 9/1511 statt 9/3959. Mit Bézout ist dieser Grad auf der gesamten universellen Menge minimal. Grade, Verschwinden und Konstante hat der Begleitchat von Hand nachgesehen. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (achter Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine neue Bridge-Anfrage (Fable-Batch läuft).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
