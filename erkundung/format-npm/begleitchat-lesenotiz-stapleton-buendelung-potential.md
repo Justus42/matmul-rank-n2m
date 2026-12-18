@@ -630,3 +630,24 @@ Die geometrischen Schritte sind nur gelesen, nicht gegengelesen: dasselbe konsta
 - Tragend und noch ungelesen: die Eingangszeile w ≤ 1 − a aus S2 (G+) und Δ ≤ σ_w < d sowie j_ν ≥ d_ν in §2.
 
 Als Punkt 6 im Bündelauftrag an Neon aufgenommen.
+
+## Nachtrag 18.12.2026, 07:45: Neon liest das Bündel gegen (Pull Request 1540)
+
+**übernommen (Quelle)** — `antigravity-gegenlesung-buendel-1218.md` (Gemini 4 Neon über Antigravity, Lesestand `1278bf1`, also vor Punkt 6):
+
+| Punkt | Urteil Neon |
+|---|---|
+| 1. (RT)/(RI), Fable §5 | trägt mit Lücke. Für L3 und L2 vollständig. In L1 erfüllt das Profil (3, 0, 0, 6, 6, 12, 3) mit u = 3 die Bedingung κ ≤ d − 1 nicht und hing am ungelesenen (KZ-Q). Neon schließt es direkt für alle m ≥ 5: Nach (KZ) 5 zerfällt der Schnitt bei B_* = 0 in zwei Kanäle mit k^i = 3 und s^i = m − 3, und S1 (10) gibt m ≥ m + 2. |
+| 2. ⟨3,3,m⟩ ab 18 | trägt |
+| 3. ⟨3,3,m⟩ ab 16 | trägt |
+| 4. L6-Reduktion | trägt, in der Reihenfolge (K-P+) → u = 0 → (Q-out) → s = 0 → (1) → δ ≥ a → q = 0 |
+| 5. (Q) in Charakteristik 2 | trägt |
+
+**Folge**, jeweils relativ zu den Eingängen, kein Status:
+- R_K(⟨4,3,m⟩) ≥ 7m + 4 und R_K(⟨5,3,m⟩) ≥ 8m + 5 für jedes m ≥ 5 über jedem Körper. Das ist jetzt von zwei Anbietern gegengelesen (Sol, Neon). Für L1 braucht es Neons Ergänzung beim Profil mit u = 3. Die Ergänzung ist kurz, aber selbst nur von Neon gelesen.
+- R_K(⟨3,3,m⟩) ≥ 6m + 3 für m ≥ 16: von einem Leser gegengelesen (Neon).
+- Der Schwellenrand ist jetzt auch für L6 von zwei Lesern gegengelesen (Opus, Neon), relativ zur Reduktion.
+- (Q) in Charakteristik 2 ist von einem Leser gegengelesen (Neon).
+- Dots lineare Verschärfung für L5/L6 (Punkt 6) war nicht im Lesestand und ist noch ungelesen.
+
+**Neu:** Dot bekommt `auftrag-chatgpt-333-unter-16.md`.

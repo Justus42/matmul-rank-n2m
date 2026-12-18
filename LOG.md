@@ -9175,3 +9175,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Geändert:** Der Bündelauftrag `erkundung/format-npm/auftrag-antigravity-gegenlesung-buendel-1218.md` hat einen Punkt 6, und die Positivliste nennt zwei weitere Dateien. Der Auftrag ist noch nicht gestartet.
 - **Nachgeführt:** Lesenotiz, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertneunzigster Teil: Neon liest das Bündel gegen; Dot auf ⟨3,3,m⟩ unter 16
+
+- **Pull Request 1540** (`erkundung/format-npm/antigravity-gegenlesung-buendel-1218.md`, Gemini 4 Neon): Punkte 1 bis 5 tragen. Bei Punkt 1 gilt das für L1 mit Neons eigener Ergänzung beim Profil mit u = 3. Damit sind ⟨4,3,m⟩ ≥ 7m + 4 und ⟨5,3,m⟩ ≥ 8m + 5 für alle m ≥ 5 von Sol und Neon gegengelesen; ⟨3,3,m⟩ ≥ 6m + 3 ab 16, die L6-Reduktion und (Q) in Charakteristik 2 je von Neon. Punkt 6 (Dots Verschärfung) war nicht im Lesestand.
+- **Neu:** `erkundung/format-npm/auftrag-chatgpt-333-unter-16.md` (Dot).
+- **Nachgeführt:** `erkundung/stand.yml` (Leser ergänzt, `n333-6m3-ab16` jetzt mit Marke „gegengelesen“, Bündel zurück, neuer Auftrag), Lesenotiz, Übergabe.
+- **Verbrauch:** eine Antigravity-Sitzung; keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
