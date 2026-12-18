@@ -9310,3 +9310,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdritter Teil: M3g zurück (Dot), Lesecheck A11-3 (Opus); Kette pausiert
+
+- **Eingegangen, Dot M3g** (abgelegt als `erkundung/moonshots/chatgpt-m3g-rang-drei.md`): Die fünf Restklassen werden von Rang-drei-Termen erzeugt, mit unabhängiger rechter Fünferbasis T(v) und D ∩ (X* ⊗ T(v)) = 0. Je gewöhnlicher Klasse eine Bündelabbildung, deren Determinante Grad 15 hat; jede Gerade v(L_i^{-1}ℓ_γ) = 0 teilt sie mit Vielfachheit. Der Typ 63 + 29 bleibt offen. Nicht gegengelesen.
+- **Nachgerechnet (Begleitchat, von Hand):** 2 · 9 + 3 = 21 (d = 14); 21 ≥ 2(15 − b) ⇒ b ≥ 5 (d = 15); Grad 10 + 5 = 15; 26 − 15 = 11 Wiederholungen.
+- **Pull Request 1559** (`erkundung/char2-allgemein/claude/opus-lesecheck-a11-3-fuer-a10.md`, Opus medium): A11-3 setzt bei A₁₀, L = 17, nicht an. Es gibt dort nur eine gemischte Relation und keine reine Kubik außerhalb F[X]₁R₀; κ_ω in G1 trägt nur denselben Buchstaben. (G1*) unverändert offen.
+- **Entscheidung des Begleitchats:** Die Kette M3e–M3g wird pausiert und gebündelt gegengelesen, bevor weiter darauf gebaut wird. Neu: `erkundung/moonshots/auftrag-opus-gegenlesung-m3e-m3g.md` (Opus medium).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
