@@ -9671,3 +9671,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierundvierzigster Teil: Gegenlesung der zweiten Differenz beauftragt
+
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/auftrag-opus-gegenlesung-zweite-differenz.md` an Opus medium. Gegengelesen werden Astras Ungleichung 2k ≤ dim H₂ − 2 dim H₁ + dim H₀ (#1622, §§1–3) mit der Kegelschnitt-Lokalisierung und Dots 486er-Folgerung. Dazu Nachrechnung an Hopcroft–Kerr und an den Zertifikaten bei m = 13–16 sowie eine kurze Einschätzung zur Untergrenzenseite.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
