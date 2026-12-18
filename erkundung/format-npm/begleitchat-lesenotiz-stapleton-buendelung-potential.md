@@ -688,3 +688,9 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **übernommen (Quelle)** — Substitution allein kommt nach Alexeev–Forbes–Tsimerman nicht über (n + p)m + np. Für „plus drei“ ist das keine Grenze, für eine Steigung über n + p schon. Passt zu M1: Der lineare Preis bricht schon bei + 1 weg.
 
 **offen** — Yangs rk(L)-Hebel für ⟨n,2,m⟩, n ≥ 5, als möglicher Steigungsangriff; erst Yang §4 selbst lesen.
+
+## Nachtrag 18.12.2026, 08:30: Brent außerhalb der Hülle bei ⟨3,3,15⟩ (Dot)
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-333-brent-ausserhalb-huelle.md`. Erster Schritt in das fehlende Glied aus M1/M3: Die volle Brent-Identität im Quotienten nach rechter Kürzung erzwingt mindestens 69 Terme außerhalb des Blocks, also |I| ≤ 23, und u = 5, 6 fallen. Feste Stützstellen können den Rand nicht tragen.
+
+**offen** — u = 3, 4 (schärfster Fall u = 4, |I| = 23), Δ = 0. Gegenlesung an Opus vergeben.
