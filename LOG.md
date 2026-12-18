@@ -9630,3 +9630,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (elfter Nachtrag), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine neue Bridge-Anfrage (Astra-Batch läuft).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneununddreißigster Teil: Frobenius-Schnitt bei ⟨4,2,m⟩
+
+- **Pull Requests 1617, 1618, 1619** gemergt.
+- **Eingegangen, Dot** (Chat-Antwort, von Justus weitergegeben; abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-42m-koerperabstand-frobenius.md`): R_{F_q}(⟨4,2,m⟩) ≥ 6m + ⌈4m/(27q − 1)⌉, über F₂ also 4m/53 statt 4m/161. Das gilt für alle n ≥ 4 bei innerer Dimension zwei. Mit Astras Oberseite wäre damit Θ(1/q) für jedes Paar auf der Linie n + p erreicht. Der Weg: eine feste Richtung, q − 1 Rückkehren, dann der Frobenius-Schnitt. Die Bilanz hat der Begleitchat nachgesehen. Nicht gegengelesen.
+- **Neu:** Gegenleseaufträge an Opus medium und an Antigravity mit Gemini 4 Helium.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine neue Bridge-Anfrage (Astra-Batch läuft).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
