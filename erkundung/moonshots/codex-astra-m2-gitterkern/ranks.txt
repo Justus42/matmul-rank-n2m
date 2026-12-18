@@ -1,0 +1,45 @@
+13.dual 3885 stars [10]
+D R Psi m P span z loss 19 17 49 9 [7, 7, 6] 33 0 0
+D R Psi m P span z loss 20 18 52 8 [6, 7, 6] 32 0 0
+20.dual 64992 stars [9]
+D R Psi m P span z loss 31 27 75 13 [10, 9, 10] 47 2 0
+D R Psi m P span z loss 32 28 78 12 [9, 9, 10] 46 2 0
+33.dual 1726 stars [11]
+D R Psi m P span z loss 51 45 128 21 [16, 17, 15] 80 1 0
+D R Psi m P span z loss 52 46 131 20 [15, 17, 15] 79 1 0
+38.dual 61315 stars [1]
+D R Psi m P span z loss 59 52 148 24 [19, 20, 16] 92 1 0
+D R Psi m P span z loss 60 53 151 23 [19, 19, 16] 91 1 0
+43.dual 99080 stars [5]
+D R Psi m P span z loss 67 59 168 27 [20, 26, 16] 104 1 0
+D R Psi m P span z loss 68 60 171 26 [20, 25, 16] 103 1 0
+48.dual 5564 stars [5]
+D R Psi m P span z loss 75 66 187 30 [28, 19, 22] 115 2 0
+D R Psi m P span z loss 76 67 190 29 [28, 18, 22] 114 2 0
+13.seq 18493 stars [6]
+D R Psi m P span z loss 19 17 49 9 [6, 7, 7] 33 0 0
+D R Psi m P span z loss 20 18 52 8 [6, 7, 6] 32 0 0
+20.seq 206016 stars [3]
+D R Psi m P span z loss 31 27 76 13 [11, 10, 8] 48 1 0
+D R Psi m P span z loss 32 28 79 12 [11, 9, 8] 47 1 0
+33.seq 69615 stars [3]
+D R Psi m P span z loss 51 45 128 21 [17, 16, 15] 80 1 0
+D R Psi m P span z loss 52 46 131 20 [17, 15, 15] 79 1 0
+33.d2 152801 stars [6, 11]
+D R Psi m P span z loss 50 44 125 22 [17, 15, 17] 81 1 0
+D R Psi m P span z loss 51 45 128 21 [17, 15, 16] 80 1 0
+D R Psi m P span z loss 52 46 131 20 [16, 15, 16] 79 1 0
+33.d3 155558 stars [7, 7, 8]
+D R Psi m P span z loss 49 43 120 23 [16, 17, 17] 80 3 0
+D R Psi m P span z loss 50 44 123 22 [16, 16, 17] 79 3 0
+D R Psi m P span z loss 51 45 126 21 [16, 15, 17] 78 3 0
+D R Psi m P span z loss 52 46 129 20 [16, 15, 16] 77 3 0
+38.d2 5395 stars [1, 3]
+D R Psi m P span z loss 58 51 144 25 [16, 19, 21] 92 2 0
+D R Psi m P span z loss 59 52 147 24 [16, 18, 21] 91 2 0
+D R Psi m P span z loss 60 53 150 23 [16, 17, 21] 90 2 0
+38.d3 164012 stars [6, 7, 10]
+D R Psi m P span z loss 57 50 140 26 [18, 21, 18] 92 3 0
+D R Psi m P span z loss 58 51 143 25 [18, 21, 17] 91 3 0
+D R Psi m P span z loss 59 52 146 24 [18, 20, 17] 90 3 0
+D R Psi m P span z loss 60 53 149 23 [17, 20, 17] 89 3 0
