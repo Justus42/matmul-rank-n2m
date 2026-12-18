@@ -702,3 +702,7 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **übernommen (Quelle)** — `../moonshots/chatgpt-m3b-rand-u4.md`: Bei u = 4, |I| = 23 bleibt ein einziger Rest (M = 12, dim Q = 11, eine nichtreine Abbildung). Weiter als M3c.
 
 **übernommen (Quelle)** — `../moonshots/gemini-app-yang-rkl.md`: Yangs rk L-Hebel steht so im Paper; Wachstum von rk L ist offen und folgt nicht aus der Normalisierung allein. Steigungsangriff an Fable (Sonntag).
+
+## Nachtrag 18.12.2026, 09:10: M3c (Dot)
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-m3c-kopplung.md`: u = 4, |I| = 23 fällt. Das Argument ist allgemeiner als der Fall: Ungekürztes Brent fordert 15 Richtungen in X* ⊗ U*, der Block liefert wegen der konstanten Nullrichtung höchstens 10, die übrigen fünf müssen von außen kommen. Offen am Rand Δ = 1: u = 4, |I| = 22 und u = 3 (20 ≤ |I| ≤ 23); dann Δ = 0. Weiter als M3d.

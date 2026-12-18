@@ -9248,3 +9248,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebenundneunzigster Teil: M3c zurück (Dot)
+
+- **Eingegangen, Dot** (abgelegt als `erkundung/moonshots/chatgpt-m3c-kopplung.md`): Der letzte Fall aus M3b fällt, damit u = 4, |I| = 23 relativ zur M3b-Reduktion. Kern: Bei genau drei Termen je gewöhnlicher Klasse verschwinden die gewöhnlichen Zeilen schon vor der Kürzung; die zwölf gemischten Abbildungen sind unabhängig, also tragen sie nichts in X* ⊗ U* bei. Ungekürztes Brent verlangt dort 15 Richtungen, der Block trägt wegen seiner konstanten Nullrichtung N höchstens 10. Nicht gegengelesen.
+- **Nachgerechnet (Begleitchat, von Hand):** 92 − 23 − 12 = 57 = 3 · 19; dim Q_voll = 45 − 19 = 26, Kern unter π 26 − 11 = 15 = 3 · 5; Blockanteil 2 · 5 = 10.
+- **Neu:** `erkundung/moonshots/auftrag-chatgpt-m3d-restfaelle.md` (Dot): dasselbe Argument als allgemeine Ungleichung für u = 4, |I| = 22 und u = 3.
+- **Geplant:** Gegenlesung von M3b, M3c (und M3d) gebündelt an Opus, sobald M3d zurück ist.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine weitere Bridge-Anfrage (Fable-Batch zu Yang läuft).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
