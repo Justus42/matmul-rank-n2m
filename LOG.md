@@ -9160,3 +9160,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (drei Aufträge zurück, Einträge `n43m-n53m-alle-m` mit Marke „nur Prosa“ und `bud-export-oben` mit Marke „gerechnet“), Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage; Rechnungen des Begleitchats lokal.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertachtundachtzigster Teil: Sol liest Fables Filter gegen
+
+- **Auf Freigabe von Justus (06:04)** ging eine Sofortanfrage an GPT 6.2 Sol (OpenRouter, Denkstufe high, 0,24 US-$). Sol las Fables Filter (RT)/(RI) mit den Prüfpunkten 1 bis 6, zusammen mit den Eingängen S1, (KD)/(BLOCK), den Restlisten und dem Brent-Trägerschritt. Abgelegt als `erkundung/format-npm/openrouter/sol-gegenlesung-rt-ri.md`.
+- **Urteil:** Alle Punkte tragen, §5.4 mit einer Lücke in der Darstellung (leere Ausnahmeblockliste bei Δ > 0, durch (G1) gedeckt). Gesamturteil: L1 und L3 fallen für jedes m ≥ 5, L2 für jedes m ≥ 6, relativ zu den Eingängen.
+- **Nachgeführt:** `erkundung/stand.yml` (`n43m-n53m-alle-m` jetzt mit Marke „gegengelesen“, ein Leser), Lesenotiz, Übergabe.
+- **Offen:** der zweite Anbieter (Neon, Bündelauftrag Punkt 1).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

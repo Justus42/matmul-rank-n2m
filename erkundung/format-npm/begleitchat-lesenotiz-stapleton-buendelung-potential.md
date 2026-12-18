@@ -609,3 +609,13 @@ Die geometrischen Schritte sind nur gelesen, nicht gegengelesen: dasselbe konsta
 - Mit zweiter Rückkehr gilt der kubische Preis. Nachgewiesen ist sie in keinem offenen Profil.
 
 **gerechnet (Programm)** — Dots Prüfprogramm hat der Begleitchat auf der unveränderten Katalogdatei laufen lassen (SHA-256 7e6c42bd… stimmt). Ausgabe: „Brent 3600 exakt über Z; Träger 16; Grade 2/3: 6/9“. Das kubische Gegenbeispiel ist damit reproduziert. Der Rangschritt in Charakteristik 2 ist nur durch den Autor nachgeprüft und kommt in die gebündelte Gegenlesung.
+
+## Nachtrag 18.12.2026, 07:15: Sol liest (RT)/(RI) gegen
+
+**übernommen (Quelle)** — `openrouter/sol-gegenlesung-rt-ri.md` (GPT 6.2 Sol über OpenRouter, Denkstufe high, Sofortanfrage, 0,24 US-$; Freigabe von Justus 06:04). Sol hat Fables Prüfpunkte 1 bis 6 aus §10 gelesen:
+- Die Punkte 1 bis 4 und 6 tragen: (RT) in beiden Schritten, (RI) mit Zusatzterm, (G1) bis (G3) und R_ν ⊆ H₀(I_ν) ⊗ F.
+- Punkt 5 (§5.4) trägt mit einer Lücke in der Darstellung. Die Fallaufzählung aus (BLOCK) allein schließt bei Δ > 0 die leere Liste der Ausnahmeblöcke nicht aus. Diesen Fall deckt aber (G1) ab.
+- In L1 prüft Fables Skript eine Obermenge der Liste (Zeile `KZQ/rest`). Die Widersprüche folgen gleichmäßig in m, nicht aus einer Testgrenze.
+- Gesamturteil Sol: Relativ zu den Eingängen fallen alle Restprofile von L1 und L3 für jedes m ≥ 5 und die von L2 für jedes m ≥ 6.
+
+**Folge:** R_K(⟨4,3,m⟩) ≥ 7m + 4 und R_K(⟨5,3,m⟩) ≥ 8m + 5 für jedes m ≥ 5 über jedem Körper sind jetzt von einem Anbieter (OpenAI) gegengelesen, relativ zu den Eingängen. Autor ist Fable (Anthropic). Der zweite Anbieter (Google, Neon) steht als Punkt 1 im Bündelauftrag vom 18.12. Kein Status.
