@@ -6,6 +6,8 @@ Außerhalb der Stufen, kein Status.
 
 **Gegenstand.** `erkundung/moonshots/astra-konstruktion/chatgpt-333-koerperabstand-frobenius.md` (Dot): R_{F_q}(⟨3,3,m⟩) ≥ 6m + ⌈m/(8q − 3)⌉. Eingang ist Fables Rahmen in `erkundung/fable-333-plus-eins.md` §§1, 3, 4. Dass (Bil), (L12) und (MAC2) für beliebiges e gelten, ist in `opus-gegenlesung-koerperabstand-333.md` (#1596) gegengelesen; das darfst du übernehmen.
 
+**Präzisierung von Dot (vor dem Lesen beachten).** Frobenius wird nur auf die linken Termwerte angewandt, nicht auf die rechte Eingabe. Aus f^q w ∈ J folgt b(η′) = f^q b(η). Weil die linken Koeffizienten in F_q liegen, ist a_p(x)^q = a_{p^{[q]}}(x^{[q]}). Damit darf man Brent zweimal mit demselben neuen Schnitt p^{[q]} anwenden, aber weiterhin mit den ursprünglichen rechten Eingaben η, η′. Beide müssen nicht im Kern des neuen Schnitts liegen. Erst das erzwingt die Gleichheit der Ausgaben bei zwei unabhängigen linken Richtungen. Prüfe genau diese Lesart.
+
 **Prüfpunkte.**
 1. **Kette D_j:** C₁ ⊆ D₁ ⊆ C₀, also codim ≤ g nach (L12). Die Abbildung D_j/D_{j+1} → D_{j−1}/D_j, w ↦ fw, ist wohldefiniert und injektiv. Daraus folgt dim D_{q−1} ≥ s − (q−1)g. Prüfe auch, ob f Nullkoordinaten haben darf, und wie f genau definiert ist (Koordinaten a(x₁)_t / a(x₀)_t).
 2. **f^q w ∈ J:** Folgt das aus f^{q−1}w ∈ C₀ und der Definition von C₀?
