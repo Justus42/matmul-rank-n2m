@@ -770,3 +770,13 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **übernommen (Quelle)** — `../story/antigravity-gegenlesung-plus-zwei-ohne-geometrie.md` (#1573): trägt in allen Punkten. Der neue Weg für „plus zwei“ ist damit zweifach gegengelesen (Opus, Neon).
 
 **übernommen (Quelle)** — `../story/chatgpt-block-ohne-kneser.md`: Statt Satz 3.3 genügt ein lokales Wachstumslemma (voller Träger, skalarer Stabilisator), beweisbar mit der e-Transformation, für die es bei DeepMind eine Lean-Vorlage gibt. Gegenlesung und neue Lean-Schätzung an Opus.
+
+## Nachtrag 18.12.2026, 12:30: obere Konstruktion mit Steigung n + p (Astra)
+
+**übernommen (Quelle)** — `../moonshots/openrouter/astra-steigung-n2m.md` §§1–2: R(⟨n,p,N_d⟩) ≤ n N_d + p N_{d+1} über unendlichen Körpern, Steigung → n + p.
+
+**gerechnet (Begleitchat)** — sechs kleine Fälle exakt, null Abweichungen.
+
+**Einordnung** — Die Untergrenze „plus zwei“ hat damit über unendlichen Körpern die richtige Steigung; die Steigungsfrage über n + p ist dort erledigt (negativ). Zusammen mit B-044 wäre der Grenzwert n + p exakt. Vor jeder weiteren Verwendung: Literaturwache durch ChatGPT, ob die Konstruktion bekannt ist.
+
+**übernommen (Quelle)** — `../story/opus-kneser-und-lean-schaetzung.md` (#1576): neue Lean-Schätzung für ganz „plus zwei“ 4 000–9 500 Zeilen.
