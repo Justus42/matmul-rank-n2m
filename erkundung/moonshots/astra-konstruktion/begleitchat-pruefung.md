@@ -207,3 +207,9 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 - **Offen:** mehrere Ausnahmen und andere Netze.
 
 **hergeleitet (Einordnung).** Der Ausweg über einen Ausnahmeterm im alten Netz ist zu. Dafür öffnet Opus' Befund einen neuen Ausweg innerhalb derselben Bauart: Umleitungssterne in Ceva-Punkten der Atome. Für solche Kerne liefert die Kapazitätsrechnung nur 93/19 < 54/11. Eine Konstruktion unter 54/11 ist also dort rechnerisch nicht ausgeschlossen. Im F108-Netz liegen die Ecktransversalen durch fehlende Punkte, deshalb kommen Ceva-Punkte dort nicht vor. Es bräuchte ein anderes Netz.
+
+## Nachtrag 18.12. (sechzehnter): direkter Schnitt des 486ers auf 98 Spalten
+
+**gerechnet (übernommen und nachgerechnet).** Dot (`chatgpt-486er-schnitt-482-98.md`): Streicht man über F₃ eine Spalte des 486ers und legt zwei Produktrelationen zusammen, erhält man R_{F₃}(⟨3,2,98⟩) ≤ 482. Der Begleitchat hat das Zertifikat mit einem eigenen Programm gegen alle 345.744 Brent-Koeffizienten geprüft. Dots Programme laufen mit den angegebenen Ausgaben. Registriert war bei m = 98 die Schranke 483 (B-043). Dot zeigt außerdem: Kein Ein-Spalten-Schnitt mit Auswahl aus den alten Produkten ergibt 481. Diese Negativaussage ist nicht gegengelesen.
+
+**hergeleitet (Einordnung).** Der 482er ist ein konkreter neuer Wert über F₃, aber kein Schritt unter 54/11. Für 481/98 bräuchte es nach Astra und Opus eine andere Bauart. Offen ist, ob der Schnitt über jedem Körper mit mindestens drei Elementen funktioniert. Das Zertifikat ist nur über F₃ gebaut.

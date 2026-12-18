@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **751.**, der nächste der **752.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **752.**, der nächste der **753.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -216,3 +216,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **18.12., 20:50:** Gegenlesung der Kapazitätsschranke an Opus, Ausnahmeterm für 481/98 an Dot. LOG-Teil 749 (vergeben), nächster der 750.
 - **18.12., 21:05:** Opus #1634: Kapazitätsschranke trägt mit Reparatur, Ceva-Punkte als Lücke (dort nur 93/19). Dot: ein Ausnahmeterm im F108-Netz reicht nicht für 481/98. LOG-Teil 750 (vergeben), nächster der 751.
 - **18.12., 21:10:** Fable-Batch zu Ceva-Kernen unter 54/11 abgeschickt (claude:msgbatch_01HVcqz72EVmAGqG9Mg1UGTx). LOG-Teil 751 (vergeben), nächster der 752.
+- **18.12., 21:15:** Dot: R_{F₃}(⟨3,2,98⟩) ≤ 482 aus dem 486er (Zertifikat nachgerechnet, registriert war 483). LOG-Teil 752 (vergeben), nächster der 753.
