@@ -9194,3 +9194,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - M4 Grenzsteigung in der Literatur (Gemini Deep Research).
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertzweiundneunzigster Teil: M1 zurück (Dot)
+
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/moonshots/chatgpt-m1-plus-drei.md`): Abbruch nach der Abbruchregel. Bei Länge 7m + 4 für ⟨4,3,m⟩ und 8m + 5 für ⟨5,3,m⟩ (also eins über „plus zwei“) übersteht je ein Zahlenprofil die S1-, Block- und Kanalbilanzen samt (RT)/(RI) und Dots Verschärfung, für alle m ≥ 11. Die Engstelle ist ein einziger voller Block (linke Dimension n, Δ = d) mit rechtem Träger ψ = m; dann verlangt (RI) nur B_* ≥ 0. Ein Auswertungsmodell (Vandermonde) zeigt, dass die lokalen RT-Tests diesen Block nicht sehen; es ist ausdrücklich kein Brent-Verfahren. Der lineare Preis in m verschwindet schon bei + 1, aus dieser Filterkette folgt also keine Steigung.
+- **Nachgerechnet (Begleitchat, von Hand):** beide Zeugenprofile gegen S1 (1), (2), (4), (12), Segre-Test, k ≥ 2d − 1, k + l ≥ C(n+1,2) − 1 und Δ ≤ σ_w; die Dimensionsbilanz des Modells (H_I ⊕ H_out hat Dimension nm in beiden Formaten). Die Reserveschranke in §4 setzt ρ ≥ d voraus, das gilt in beiden Zeugen.
+- **Lesart:** M1 und der Bericht zu ⟨3,3,m⟩ unter 16 benennen dasselbe fehlende Werkzeug, einen Brent-Schritt, der Terme über mehrere Quotienten bzw. über einen vollen Block hinweg koppelt.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertdreiundneunzigster Teil: M2 und M3 zurück
+
+- **Pull Request 1546** (`erkundung/moonshots/opus-m3-rand-333.md`, Opus): Am Rand ⟨3,3,15⟩, Δ = 1, findet Opus kein Hindernis. Die Block-Nullrichtung ist konstant gleich N; bei u = 3 ist die Hülle Dots Bidiagonalzeuge, der Block eine dreifache Polynommultiplikation. Ausnahmeblöcke gibt es für u = 3, 4, 5. Ein globales Teilmodell mit 92 Termen erfüllt alle modellierten Bedingungen (Brent auf der Hülle und auf dem N-Schnitt, (C), G1–G3). Es scheitert genau an Brent in den 20 Ausgaberichtungen außerhalb der Hülle (Ω = Hülle). u = 6 bräuchte gemischte Linksfaktoren. Δ = 0 nicht gerechnet.
+- **Pull Request 1547** (`erkundung/moonshots/codex-astra-m2-gitterkern.md`, Astra): kein Verfahren unter 108/17. Hergeleitet: Zwei sechstermige Gewichtsträger mit lauter Doppelmarken (K₃,₃-Gitter) haben disjunkte rechte Räume, teilen also keinen Term; solche Kanäle geben ℓ ≥ 6e. Suche mit lokalen Sternzeilen: Defekt eins bei (33,6), (38,7) und (43,8); jede Zusatzzeile hebt Rang Ψ um höchstens drei.
+- **Nachgerechnet (Begleitchat):** Opus' sieben Programme aus dem Anhang ausgeführt; Ausgaben stimmen mit §3 und §5 (b = 3, dim J_I = 10, G1–G3, Residuum Ausgaberang 20, dim Ω = 25). Die Variante mit zufälligen Komplementwerten verletzt den N-Schnitt; der Bericht benutzt die Variante mit Wert null. Astras zwei Kontrollverfahren ⟨4,2,8⟩ mit 51 Termen mit eigenem Prüfer: 0 von 4 096 Gleichungen verletzt modulo 10007; ohne einen Term 28 bzw. 15 Verletzungen auf der Diagonale. Astras Trägerargument nicht gegengelesen.
+- **Lesart:** Alle drei Rückläufe zu den Untergrenzen (M1, M3, ⟨3,3,m⟩ unter 16) zeigen auf dasselbe fehlende Glied: Brent-Information außerhalb der konstanten Hülle, die über Blöcke oder Quotienten koppelt.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
