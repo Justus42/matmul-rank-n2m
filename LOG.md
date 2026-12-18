@@ -9764,3 +9764,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz (Nachtrag 18), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** Abholung kostenlos; der Batch selbst etwa 2,52 US-$ (Freigabe in Teil 751).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechsundfünfzigster Teil: binäres ⟨3,2,13⟩
+
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/chatgpt-3213-binaer-struktur.md`): In sechs Produktspannen von 65ern über F₂ (drei HK-Summen, drei Schnitte des binären 79ers) gibt es keinen 64er. Ein Austausch von höchstens fünf Termen führt nicht zu 64. Offen bleiben 28 Sechser-Auswahlen. Der Begleitchat hat die Programme ausgeführt, die Ausgaben sind wie berichtet. Nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
