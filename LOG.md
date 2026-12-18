@@ -9227,3 +9227,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertfünfundneunzigster Teil: Dot zur Hülle bei ⟨3,3,15⟩; drei Aufträge bis Sonntag
+
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/chatgpt-333-brent-ausserhalb-huelle.md`): Mit der vollen Brent-Identität nach rechter Kürzung auf Y₀ = (U*)^⊥ braucht eine Zerlegung am Rand Δ = 1 mindestens 69 Terme außerhalb des Ausnahmeblocks. Daraus |I| ≤ 23 und mit |I| ≥ 14 + 2u fallen u = 5, 6. Mindestens zehn Terme mit Linksrang ≥ 2 außerhalb der Klassen; ein konstanter Ausnahmedualraum widerspricht (MM). Offen: u = 3, 4 und Δ = 0. Keine Senkung der Schwelle 16.
+- **Nachgerechnet (Begleitchat, von Hand):** die Zählungen 92 − |I| − 57 = E, E ≥ 12 ⇒ |I| ≤ 23 ⇒ u ≤ 4; die Unmöglichkeit für E ≤ 10 aus M ≤ E; 18 + 3 + 6 = 27 < 30 in §4. Die Quotientenargumente sind nicht gegengelesen.
+- **Justus:** Palomar wartet noch auf das automatische Review; nächste Einreichung voraussichtlich in etwa einer Woche. Bis Sonntag nur Gemini-App, Opus (medium) und Dot, Bridge-Batches nur wohldosiert.
+- **Neu:** `erkundung/moonshots/auftrag-chatgpt-m3b-rand-u4.md` (Dot), `auftrag-opus-gegenlesung-buendel-hulle.md` (Opus, gebündelt mit den zwei offenen Lesungen), `auftrag-gemini-app-yang-rkl.md` (Gemini-App).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
