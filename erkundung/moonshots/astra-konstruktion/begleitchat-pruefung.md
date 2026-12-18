@@ -138,3 +138,13 @@ Nicht nachgesehen: die Nichtnullheit von a(p), b(p) und der Bézout-Teil in §3.
 - **Vorgeschlagener Test:** Kurvenschema für ⟨3,2,m⟩ mit N = 5 Blättern, polynomialer Ansatz kleinen Grades, symbolisch oder über F_p. Dort verbietet keine Untergrenze die Existenz.
 
 **hergeleitet (Begleitchat, Plausibilität).** Das Gegenbeispiel mit einer Koordinate, [D,S] f = f − c_f g′, stimmt mit meinem Beispiel aus dem sechsten Nachtrag überein. Die Termzählung des Kurvenschemas, N(m + c_V + g), ist offensichtlich richtig. Die Existenzfrage ist der ganze Inhalt. K1, K2 und J habe ich nicht nachgesehen.
+
+## Nachtrag 18.12. (zehnter): Rechentest Kurvenschema
+
+**übernommen (Quelle).** Opus (`opus-kurvenschema-32m.md`, Pull Request 1610, Programme in `kurvenschema-32m/`) findet für ⟨3,2,m⟩ mit N = 5 Blättern keine Lösung, in sechs Ansatzgrößen bis (ω, g, h) = (2, 2, 2).
+- **Hergeleitet (Aussage H0):** Bei konstanten Koeffizienten der Operatoren gilt N ≥ np, für jede Ordnung und jeden Blattgrad.
+- **Fast-Lösungen:** Sie laufen ins Unendliche ab, und die Blätter fallen dabei zusammen. Das ist ein Grenzrang-Phänomen. Es passt dazu, dass der Grenzrang (n+p)m + O(1) erreichbar ist, der exakte Rang aber nicht.
+- **K2:** Fables Aussage wird nicht verletzt.
+- **Brent-Aufbau:** Opus hat das Programm an der Schulmethode und am Produktregel-Schema exakt geprüft.
+
+Offen bleibt eine exakte Lösung bei variablen Koeffizienten (h ≥ 1). Dafür gibt es nur numerische Fehlanzeige.
