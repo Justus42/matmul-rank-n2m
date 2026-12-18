@@ -9428,3 +9428,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (Nachtrag mit Korrektur: B-044 nur für (3,3); Substitution von Hand nachgeprüft), `erkundung/stand.yml` (neuer Eintrag `grenzwert-n-plus-p`), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfzehnter Teil: Dots Körperabstand bei ⟨5,2,m⟩ über F₂
+
+- **Eingegangen, Dot** (Auftrag direkt im Chat, von Justus hochgeladen; abgelegt als `erkundung/n2n/chatgpt-koerperabstand-52m-f2.md`): R_{F₂}(⟨5,2,m⟩) ≥ ⌈441m/62⌉ für jedes m. Grundlage ist Astras §6, gebucht auf den größten Einzelschnittrang ρ statt auf rk L, dazu Yang Lemma 13 mit korrigiertem Sternraum. Mit Astras Konstruktion ergibt das einen linearen Rangabstand zwischen F₂ und F̄₂ (Steigung dort 7). Der Zuschlag 7/62 liegt über der Spektralschranke (1/12) und über Astras 7/248. Die Zählung hat der Begleitchat von Hand nachgesehen, die Rangschranke für H nicht. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz `astra-konstruktion/begleitchat-pruefung.md` (zweiter Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
