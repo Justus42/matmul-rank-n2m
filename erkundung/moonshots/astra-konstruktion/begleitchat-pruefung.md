@@ -223,3 +223,15 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 **Geprüft:** Der Begleitchat hat alle 18 Zertifikate (6 Körper je Breite, darunter F₄) mit eigenem Programm vollständig gegen den Tensor geprüft. Die symbolische Rechnung über ℚ(b, t) ist nicht nachgerechnet.
 
 **hergeleitet (Einordnung).** Das sind die ersten verbesserten Einzelwerte unterhalb von m = 99 seit B-043. Die Steigung bleibt 54/11. Für eine Einreichung bräuchte es Lean, das aber wie der 486er selbst aus der vorhandenen Kernsatz-Maschinerie folgen könnte. Das ist ein Kandidat für die Lean-Arbeit ab Sonntag.
+
+## Nachtrag 18.12. (achtzehnter): Ceva-Punkte helfen nicht
+
+**übernommen (Quelle).** Fable (`claude/fable-ceva-kerne.md`, etwa 2,52 US-$) findet keine Konstruktion, schließt aber den Ceva-Ausweg:
+- **Farblemma:** In jedem Dreiecksatom hat jede Ecke dieselbe Farbe wie der gegenüberliegende Seitenpunkt. Die Ecktransversalen verbinden also gleichfarbige Sterne und können nach Bedingung 5 keinen Kernterm tragen. Damit gilt Lemma (19) auch ohne die Zusatzbedingung von Opus. In der Klasse bleibt 11r ≥ 54m, mit Ceva-Punkten wie ohne, und 93/19 entfällt.
+- **Weitere Umwege ohne Gewinn:** Menelaus-Geraden, Büschelfarben, Zweitfarben am Seitenpunkt und mehrdimensionale Gewichte bringen nichts.
+- **Zweite Rangschranke:** rk Λ_w ≤ 9T + 2d. Zusammen mit Astras Schranke erzwingt sie für schlupffreie Kerne d = 3T/2. Die Klasse ist also starr, jeder schlupffreie Kern hat genau Steigung 54/11.
+- **Offen** bleiben zwei Stellen: nichtreine Terme mit zwei oder drei zusätzlichen Sternen (Gewichte auf mindestens drei Atomen) und Atome ohne Dreiecksgestalt mit Büschelfarben, etwa die Desargues-Konfiguration.
+
+**gerechnet (von Hand).** Farblemma, rk Λ = 216 = 9T + 2d am 486er und die Fensterzeile (98, 9) stimmen.
+
+**hergeleitet (Einordnung).** 54/11 ist für die gesamte Dreiecks- und Umleitungsbauart eine harte Grenze. Unter 54/11 geht es nur mit neuer Bauart. Fable nennt dafür ein konkretes Suchkriterium (n < 6T bei Σ_v dim D|_{I_v} = n + 3T/2 und injektivem Λ; kleinste Fälle T = 4 mit 17 ≤ m ≤ 21). Für die Story taugt das als Strukturergebnis: Die bekannte obere Steigung ist das Optimum ihrer Bauart.
