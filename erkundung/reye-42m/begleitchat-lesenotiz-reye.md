@@ -51,3 +51,26 @@ Die drei 131er von Astra bestehen den Filter. Ein 127er ist nicht gefunden. Dots
 **gerechnet (Hand)** — Die Bilanz des Zielkerns stimmt: m = (2ℓ − e)/3 = 23 und r = 8m − ℓ = 146. Das Kriterium r/m < 108/17 ⟺ ℓ/e < 28/5 folgt aus r/m = 8 − 3ℓ/(2ℓ − e). Die Katalogdateien und Dots Programme hat der Begleitchat nicht nachgerechnet; das Netz hier erreicht die Lille-Seite nicht.
 
 **Folge:** Konfigurationen jenseits von Reye gibt es, Quadrikgitter. Sie lohnen sich aber nur mit lokalen Mehrrelationen, nicht durch bloßes Aneinanderhängen (ℓ/e ≥ 6). Der nächste konstruktive Schritt wäre ein Kern mit überlappenden Gittern und lokalen Relationen.
+
+## Nachtrag 18.12.2026, 06:30: Bud-Export (Astra, Pull Request 1534)
+
+**übernommen (Quelle)** — `codex-astra-bud-export.md` (Codex, GPT 6.3 Astra):
+- Ein Satz-A-Paar teilt den vollständigen Ausgabefaktor nur, wenn seine Korrektur verschwindet. Geminis „automatische Buds“ gibt es also nicht.
+- Nutzbar sind dagegen Klassen gleicher linker Faktoren über Paargrenzen hinweg und im Kern, etwa im 89er Klassengrößen 8, 13, 13, 4.
+- Mit Perminovs Serendipitous Product entstehen daraus neun ausgeschriebene Verfahren unter den Lille-Werten:
+
+| Format | Länge | Lille | aus | gilt |
+|---|---:|---:|---|---|
+| ⟨6,4,15⟩ | 260 | 261 | ⟨3,2,15:74⟩ | jeder Körper außer F₂ (q und f2t) |
+| ⟨6,4,17⟩ | 295 | 298 | ⟨3,2,17:84⟩ über F₂ | Charakteristik 2 |
+| ⟨12,4,17⟩ | 555 | 556 | ⟨4,2,17:108⟩ | Charakteristik ∉ {2, 3, 5, 7, 11, 13, 17, 37, 109} |
+| ⟨12,4,28⟩ | 898 | 900 | ⟨4,2,14:89⟩ | Charakteristik ∉ {2, 3, 5, 7, 13} |
+| ⟨9,4,30⟩ | 740 | 748 | ⟨3,2,15:74⟩ | jeder Körper außer F₂ |
+| ⟨9,4,32⟩ | 793 | 796 | ⟨3,2,16:79⟩ | jeder Körper außer F₂ |
+| ⟨12,4,30⟩ | 954 | 960 | ⟨3,2,15:74⟩ | Charakteristik ∉ {2, 3, 5, 7} |
+| ⟨12,4,32⟩ | 1018 | 1020 | ⟨3,2,16:79⟩ | Charakteristik ∉ {2, 3, 5, 7} |
+| ⟨16,4,32⟩ | 1312 | 1318 | ⟨4,2,8:51⟩ (Fable) | Charakteristik ∉ {2, 3, 5, 7} |
+
+**gerechnet (Programm)** — Der Begleitchat hat ein eigenes Prüfprogramm geschrieben, das nur die Dateien liest, und damit alle zwölf Dateien exakt geprüft: ganzzahlig, für f2t in F₂[t] mit Carry-less-Multiplikation, für gf2 mit XOR. Jede Datei hat 0 Verletzungen, bis zu 4 194 304 Gleichungen je Datei. Negativkontrollen: Ein geänderter Eintrag ergibt je 224 bis 8 840 Verletzungen. Die Katalogwerte (Lille, Perminov) hat der Begleitchat nicht nachgesehen, weil die Seiten hier nicht erreichbar sind.
+
+**Einordnung:** Das Verfahren ist Perminovs Methode; neu sind die Eingänge, also die Pappus- und Reye-Bausteine. Die Werte sind gerechnet, aber noch ohne Literaturwache. Einige Ziele (⟨9,4,30⟩, ⟨16,4,32⟩) liegen in Bereichen, die Sammlungen wie cloudroom-math oder fmm-oblique-records abdecken könnten.

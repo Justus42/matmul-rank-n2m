@@ -580,3 +580,24 @@ Nur auf Plausibilität gelesen sind die neue Inklusion V*⊗U* ⊆ span β_i (i 
 Die geometrischen Schritte sind nur gelesen, nicht gegengelesen: dasselbe konstante Bild beider Kopien, (P) über K̄, der gewählte Block kostet auf seiner Ebene null, und (R) mit C₀ ⊆ ker F_x.
 
 **Folge:** Falls es trägt, gilt R_K(⟨3,3,m⟩) ≥ 6m + 3 für m ≥ 16, über jedem Körper, relativ zu den Eingängen. Bei m = 15 bleibt (nach Dot) Δ = 0 mit t = 5, j = 21 gleich am Rand. Gegenlesen muss das ein Nicht-OpenAI-Modell. Vorschlag: gebündelt mit L6 und der Δ = 2-Ein-Kanal-Fassung. Kein Status.
+
+## Nachtrag 18.12.2026, 06:30: Critical Pairs (Fable, Pull Request 1535) und quadratischer Preis (Dot)
+
+**übernommen (Quelle)** — `fable-critical-pairs.md` (Claude Fable):
+- Die Critical-Pair-Klassifikation passt nicht. Unsere Paare sind nicht Product-MDS, und bei Δ = 0 gibt es keinen Ausnahmeblock.
+- Was trägt: Die Sättigung D^∨ ist ein Konduktor mit Stab(D^∨) = Stab(G), und der Zweierblock ist ein Kronecker-Block (KRO).
+- Nebenbei entstand ein neuer Filter:
+  - (RT): a·k(I) ≤ rk pr_I(B) ≤ ρ für Koordinatenmengen I, auf denen q_x verschwindet;
+  - (RI): B_* ≥ a(m − ψ) + min(d, a(m − ψ)).
+- Daraus folgt, relativ zu den Restlisten: Alle 74 Restprofile von L1 und alle 13 von L3 fallen für jedes m ≥ 5, die von L2 ab m ≥ 6. **Falls das trägt**, gilt R_K(⟨4,3,m⟩) ≥ 7m + 4 und R_K(⟨5,3,m⟩) ≥ 8m + 5 für jedes m ≥ 5 über jedem Körper.
+- ⟨3,3,m⟩ unter 16 bleibt offen, weil ρ dort mit m wächst.
+
+**gelesen (Begleitchat), nicht gegengelesen:** Die Herleitung von (RI) habe ich nachvollzogen. Die Einschränkung von M auf X ⊗ T ⊗ Y₀ hat höchstens den Rang B_*, weil R ⊗ T* dort verschwindet und Kodimension B_* hat. Ihr Bild enthält B′ + q_xB′. Die Tabelle in §5.4 habe ich arithmetisch nachgerechnet. Fable selbst nennt zehn Prüfpunkte (§10). Ein Schluss, der drei Lücken auf einmal leert, braucht vor jeder Verwendung Gegenlesungen durch zwei Anbieter.
+
+**übernommen (Quelle)** — `chatgpt-quadratischer-preis-hasse.md` (Dot, Autor von (Q)):
+- (A) und (Q) tragen in Charakteristik 2. Die Diagonalterme fallen über den Träger weg (Auswertung auf einer dualen Basis), nicht über Ableitungen. Damit ist auch eine Relation über ganz F ausgeschlossen, nicht nur über K(z²).
+- Einheitlicher Beweis: erste Hasse–Schmidt-Ableitung, Polarform, Träger. Ordnung zwei bringt nichts.
+- Ein voller kubischer Preis ist unter denselben Hypothesen **falsch**. Gegenbeispiel: der AlphaTensor-47er für ⟨3,5,4⟩ über F₂(z₁, …, z₄). Dort ist H = X, und die Ränge sind 6 und 9 statt 6 und 10.
+- Mit zweiter Rückkehr gilt der kubische Preis. Nachgewiesen ist sie in keinem offenen Profil.
+
+**gerechnet (Programm)** — Dots Prüfprogramm hat der Begleitchat auf der unveränderten Katalogdatei laufen lassen (SHA-256 7e6c42bd… stimmt). Ausgabe: „Brent 3600 exakt über Z; Träger 16; Grade 2/3: 6/9“. Das kubische Gegenbeispiel ist damit reproduziert. Der Rangschritt in Charakteristik 2 ist nur durch den Autor nachgeprüft und kommt in die gebündelte Gegenlesung.

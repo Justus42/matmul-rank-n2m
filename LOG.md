@@ -9135,3 +9135,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Läufe, keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertsiebenundachtzigster Teil: Bud-Export, Critical Pairs, quadratischer Preis
+
+- **Pull Request 1534** (Astra über Codex, `erkundung/reye-42m/codex-astra-bud-export.md`): Aus den Pappus- und Reye-Bausteinen entstehen mit Perminovs Serendipitous Product neun Verfahren unter den Lille-Werten, darunter ⟨6,4,15⟩ ≤ 260 (Lille 261) und ⟨12,4,28⟩ ≤ 898 (Lille 900). Der Begleitchat hat ein eigenes Prüfprogramm geschrieben und damit alle zwölf Dateien exakt nachgerechnet: 0 Verletzungen, Negativkontrollen schlagen an. Die Katalogwerte hat er nicht nachgesehen, eine Literaturwache fehlt.
+- **Pull Request 1535** (Fable, `erkundung/format-npm/fable-critical-pairs.md`): Die Critical-Pair-Klassifikation passt nicht auf unsere Paare. Ein neuer Filter (RT)/(RI) würde alle Restprofile von L1 und L3 für jedes m ≥ 5 leeren, also R_K(⟨4,3,m⟩) ≥ 7m + 4 und R_K(⟨5,3,m⟩) ≥ 8m + 5 für alle m ≥ 5. Nicht gegengelesen; zwei Anbieter nötig.
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/format-npm/chatgpt-quadratischer-preis-hasse.md`): (Q) trägt in Charakteristik 2 über den Träger. Ein voller kubischer Preis ist falsch, Gegenbeispiel AlphaTensor-47er; der Begleitchat hat das reproduziert. Mit zweiter Rückkehr wäre er wahr.
+- **Neu:** `erkundung/format-npm/auftrag-antigravity-gegenlesung-buendel-1218.md` (Neon, nach dem Antigravity-Reset): gebündelte Gegenlesung von (RT)/(RI), ⟨3,3,m⟩ ab 18 und 16, L6 und (Q) in Charakteristik 2.
+- **Nachgeführt:** `erkundung/stand.yml` (drei Aufträge zurück, Einträge `n43m-n53m-alle-m` mit Marke „nur Prosa“ und `bud-export-oben` mit Marke „gerechnet“), Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage; Rechnungen des Begleitchats lokal.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
