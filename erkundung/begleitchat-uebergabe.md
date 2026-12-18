@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **748.**, der nächste der **749.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **749.**, der nächste der **750.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -213,3 +213,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **18.12., 20:35:** Astra-Batch zu dichten Netzen (Konstruktion unter 54/11, Ziel τ) abgeschickt; Dot-Auftrag zu τ an bekannten Zerlegungen und Obergrenze. LOG-Teil 746 (vergeben), nächster der 747.
 - **18.12., 20:40:** Palomar-Automatikprüfung zum Eintrag B-044: nicht blockierend, Hinweis zur Herkunft (AlphaEvolve als background statt adapts). Entscheidung bei Justus. LOG-Teil 747 (vergeben), nächster der 748.
 - **18.12., 20:45:** Dot: τ an neun Zerlegungen (486er: τ = 99, 2k = 18), nachgerechnet. Astra: Kapazitätsschranke 11r ≥ 54m für Dreiecksatome mit Umleitungen, 481/98 fehlt ein Kernterm neuen Typs. LOG-Teil 748 (vergeben), nächster der 749.
+- **18.12., 20:50:** Gegenlesung der Kapazitätsschranke an Opus, Ausnahmeterm für 481/98 an Dot. LOG-Teil 749 (vergeben), nächster der 750.
