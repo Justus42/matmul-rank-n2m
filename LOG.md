@@ -9339,3 +9339,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine berechnete Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechster Teil: Gesamtdarstellung „plus zwei“ und Katalog ⟨3,2,m⟩ zurück
+
+- **Pull Request 1566** (`erkundung/story/opus-gesamtdarstellung-plus-zwei.md`, Opus medium): Beweiskette in 25 Bausteinen mit Quellen und Lesern. Jeder Bereich ist nach den Gegenlesungen zu, relativ zu einem gemeinsamen Rahmen. Zwei Punkte vor einer Einreichung: ⟨4,3,4⟩ ≥ 32 kommt nur aus Peng–Wu (fremd, Vorschlag: aus der Aussage nehmen); mehrere Eingänge haben nur einen Leser (u. a. S2, Sols Reparaturen an (KD)/(K-DG), Schwellen 18 und 16 bei ⟨3,3,m⟩). Lean: S1-Rahmen etwa 4 900 Zeilen und ⟨3,3,m⟩-Unterbau etwa 5 600 Zeilen vorhanden; neu geschätzt 12 000–27 000 Zeilen, am teuersten Segre-/Determinantenbibliothek, Profilmaschine und Δ-Kette. Teilaussage ⟨4,3,m⟩ ≥ 7m + 4 (m ≥ 5), ⟨4,4,m⟩ ≥ 8m + 4 und ⟨5,3,m⟩ ≥ 8m + 5 (m ≥ 6) ohne algebraische Geometrie geschätzt 4 000–8 000 Zeilen.
+- **Pull Request 1565** (`erkundung/story/opus-katalog-32m.md`, Opus medium): Tabelle m = 10–32 nach Körpern; Lückenarten A–E nach Defekt x = 5r − 24m. Unsere Werkzeuge nach unten arbeiten nach Körpererweiterung und können reine F₂-Lücken (m = 13–15, oberste Länge bei 25–31) nicht schließen. Empfehlung: keine breite Story, höchstens schmal „5R ≥ 24m + 8“ (schlösse m = 10, 11, 12, 17), zuerst m = 17 und 22 bei 2 ≠ 0.
+- **Astra-Batch:** zweiter Versuch nach Justus' Aufladung wieder 402 (Guthaben laut OpenRouter weiter 0,78 US-$); nichts angelegt, nichts berechnet.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine berechnete Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
