@@ -9748,3 +9748,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierundfünfzigster Teil: 482, 477 und 472 über jedem Körper mit drei Elementen
+
+- **Eingegangen, Dot** (Auftrag `erkundung/moonshots/auftrag-chatgpt-schnitt-allgemein.md`; abgelegt unter `erkundung/moonshots/schnitt-486/` mit Bericht, symbolischen Relationen und drei Zertifikatsdateien): R(⟨3,2,98⟩) ≤ 482, R(⟨3,2,97⟩) ≤ 477, R(⟨3,2,96⟩) ≤ 472 über jedem Körper mit mindestens drei Elementen, durch Spaltenschnitte der allgemeinen 486er-Vervollständigung.
+- **Nachgerechnet vom Begleitchat:** alle 18 Zertifikate (F₃, F₄, F₅, F₇, F₁₀₀₉, F₆₅₅₂₁) mit eigenem Programm vollständig gegen den Tensor, ohne Verletzung. Die symbolische Rechnung ist nicht nachgerechnet.
+- **Korrektur:** Der Auftrag nannte für m = 96 den bisherigen Wert 474. Richtig ist 473 (B-043, 5m − ⌊2m/25⌋). Die Einsparung ist also bei allen drei Breiten eins.
+- **Nachgeführt:** Lesenotiz (Nachtrag 17), `erkundung/stand.yml` (Eintrag 482 verallgemeinert, 477 und 472 neu), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

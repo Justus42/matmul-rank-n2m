@@ -213,3 +213,13 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 **gerechnet (übernommen und nachgerechnet).** Dot (`chatgpt-486er-schnitt-482-98.md`): Streicht man über F₃ eine Spalte des 486ers und legt zwei Produktrelationen zusammen, erhält man R_{F₃}(⟨3,2,98⟩) ≤ 482. Der Begleitchat hat das Zertifikat mit einem eigenen Programm gegen alle 345.744 Brent-Koeffizienten geprüft. Dots Programme laufen mit den angegebenen Ausgaben. Registriert war bei m = 98 die Schranke 483 (B-043). Dot zeigt außerdem: Kein Ein-Spalten-Schnitt mit Auswahl aus den alten Produkten ergibt 481. Diese Negativaussage ist nicht gegengelesen.
 
 **hergeleitet (Einordnung).** Der 482er ist ein konkreter neuer Wert über F₃, aber kein Schritt unter 54/11. Für 481/98 bräuchte es nach Astra und Opus eine andere Bauart. Offen ist, ob der Schnitt über jedem Körper mit mindestens drei Elementen funktioniert. Das Zertifikat ist nur über F₃ gebaut.
+
+## Nachtrag 18.12. (siebzehnter): Spaltenschnitte über allen Körpern mit drei Elementen
+
+**gerechnet (übernommen und nachgerechnet).** Dot (`schnitt-486/chatgpt-schnitt-allgemein.md`) liefert aus der allgemeinen Vervollständigung des 486ers durch Spaltenschnitte drei neue obere Schranken über jedem Körper mit mindestens drei Elementen: R(⟨3,2,98⟩) ≤ 482, R(⟨3,2,97⟩) ≤ 477 und R(⟨3,2,96⟩) ≤ 472. Das sind je eins weniger als die aus B-043 folgenden 483, 478 und 473.
+
+**Woher die Einsparung kommt (hergeleitet nach Dot §2):** Beim Streichen der Spalten fallen außer den 3|J| Ausgabedimensionen noch h farbige Eckrichtungen weg, deren Rechtsvektor im gestrichenen Raum liegt. Beim 98er ist das h = 1, beim 97er h = 3, beim 96er h = 5. Daraus ergibt sich 486 − 3|J| − h.
+
+**Geprüft:** Der Begleitchat hat alle 18 Zertifikate (6 Körper je Breite, darunter F₄) mit eigenem Programm vollständig gegen den Tensor geprüft. Die symbolische Rechnung über ℚ(b, t) ist nicht nachgerechnet.
+
+**hergeleitet (Einordnung).** Das sind die ersten verbesserten Einzelwerte unterhalb von m = 99 seit B-043. Die Steigung bleibt 54/11. Für eine Einreichung bräuchte es Lean, das aber wie der 486er selbst aus der vorhandenen Kernsatz-Maschinerie folgen könnte. Das ist ein Kandidat für die Lean-Arbeit ab Sonntag.
