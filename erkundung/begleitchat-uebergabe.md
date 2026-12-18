@@ -226,3 +226,4 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 - **18.12., 17:10:** Rechentest Kurvenschema ⟨3,2,m⟩, N = 5, an Opus medium. LOG-Teil 729 (vergeben), nächster der 730.
 - **18.12., 17:20:** Kurze Gegenlesung CA-Transfer M3h (N = 29, d = 14) an Opus medium, auf Bitte von Dot. LOG-Teil 730 (vergeben), nächster der 731.
 - **18.12., 17:30:** CA-Transfer M3h (N = 29, d = 14) von Opus gegengelesen (#1604, offen): §2 mit Reparatur, §3 trägt. LOG-Teil 731 (vergeben), nächster der 732.
+- **18.12., 17:55:** Dot: kurzer Schluss gegen 63 + 29, damit ⟨3,3,15⟩ ≥ 93 (Prosa, ruht auf M3h §1–§2); Gegenlesung an Opus und Neon. LOG-Teil 732 (vergeben), nächster der 733.

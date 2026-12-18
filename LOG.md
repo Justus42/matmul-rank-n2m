@@ -9562,3 +9562,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzweiunddreißigster Teil: kurzer Schluss gegen den Typ 63 + 29
+
+- **Pull Requests 1604, 1605** gemergt.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/chatgpt-333-63plus29-abschluss.md`): Der ganze Typ 63 + 29 bei ⟨3,3,15⟩ mit Δ = 0 fällt durch einen kurzen Schluss. Innerhalb eines Linkstyps sind die h_i unabhängig, und mit der Injektivität von ι_v folgt dim S_λ(v) = a_λ. Die Sektoren sind direkt, also N = Σ a_λ = d. Das widerspricht 28 ≤ N und d ≤ 15. Mit den übrigen Zweigen ergäbe das ⟨3,3,15⟩ ≥ 93 und 6m + 3 ab m = 15. Der Schluss ruht auf M3h §1 und §2, die nicht gegengelesen sind. Dot bittet ausdrücklich, zuerst drei Prüfstellen gegenzulesen. Die Identifikation ι_v(h_i ⊗ p) = Π(L_i(p) ⊗ B_i(v)) und dim H = 29 − 24 = 5 hat der Begleitchat nachgesehen. Nicht gegengelesen.
+- **Neu:** Gegenleseaufträge an Opus medium (`auftrag-opus-gegenlesung-63plus29.md`, Prüfpunkte 1–5) und an Antigravity mit Gemini 4 Neon (`auftrag-antigravity-gegenlesung-63plus29.md`, nur die Direktheit bei d = 15).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
