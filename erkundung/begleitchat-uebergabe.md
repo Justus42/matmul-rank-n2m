@@ -223,3 +223,5 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 - **18.12., 16:15:** Dot: Dickson-Relation verbessert ⟨3,3⟩-Abstand über F₂ auf 9/1511 (nicht gegengelesen). LOG-Teil 726 (vergeben), nächster der 727.
 - **18.12., 16:45:** Fable erster Lauf ohne Text (~2,81 US-$), Fortsetzung läuft. Dot: Grenzen des Richtungsansatzes bei ⟨3,3⟩, kein neuer Exponent. LOG-Teil 727 (vergeben), nächster der 728.
 - **18.12., 16:55:** Fable zweiter Term (~3,77 US-$ mit Fortsetzung): offen, Kurvenschema als einzige Lücke, Test ⟨3,2,m⟩ mit N = 5 vorgeschlagen. LOG-Teil 728 (vergeben), nächster der 729.
+- **18.12., 17:10:** Rechentest Kurvenschema ⟨3,2,m⟩, N = 5, an Opus medium. LOG-Teil 729 (vergeben), nächster der 730.
+- **18.12., 17:20:** Kurze Gegenlesung CA-Transfer M3h (N = 29, d = 14) an Opus medium, auf Bitte von Dot. LOG-Teil 730 (vergeben), nächster der 731.

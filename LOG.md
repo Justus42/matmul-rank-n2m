@@ -9536,3 +9536,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (neunter Nachtrag), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** zwei Bridge-Anfragen (Fable-Batch und Fortsetzung, geschätzt zusammen 3,77 US-$; in Teil 723 und 727 gezählt).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunundzwanzigster Teil: Rechentest Kurvenschema beauftragt
+
+- **Pull Requests 1599, 1600, 1601** gemergt.
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/astra-konstruktion/auftrag-opus-kurvenschema-32m.md` an Opus medium. Das ist der Rechentest aus Fables Vorschlag: Gibt es für ⟨3,2,m⟩ ein Kurvenschema mit fünf Blättern und Differentialoperatoren kleiner Ordnung? Dazu Kontrollen, eine Ansatzleiter und bei Erfolg eine explizite Zerlegung mit Brent-Prüfung.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreißigster Teil: Gegenlesung des CA-Transfers beauftragt
+
+- **Neu, auf Bitte von Dot über Justus:** `erkundung/moonshots/auftrag-opus-gegenlesung-m3h-ca.md`. Opus medium liest Dots CA-Transfer zum Rand 63 + 29 (N = 29, d = 14) kurz gegen. Zu prüfen sind das Geradenpaar und der feste rechte Hyperraum in §2 sowie das Konstanzargument in §3. Es geht nur um die erste Lücke, keine neue Angriffsrunde.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
