@@ -9726,3 +9726,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz (Nachtrag 15), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhunderteinundfünfzigster Teil: Fable-Entwurf zu Ceva-Kernen
+
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/astra-konstruktion/auftrag-fable-ceva-kerne.md` an Claude Fable als Batch über die Bridge (claude:msgbatch_01HVcqz72EVmAGqG9Mg1UGTx), Denkstufe high, Ausgabegrenze 128.000. Gesucht ist ein Kern der Dreiecks- und Umleitungsbauart mit Umleitungssternen in Ceva-Punkten und Steigung unter 54/11, mit Parametern und linearen Tests. Alternativ die korrekte Schranke für Ceva-Kerne. Den Bau und die Brent-Prüfung übernimmt danach Dot.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Fable-Batch), von Justus freigegeben.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
