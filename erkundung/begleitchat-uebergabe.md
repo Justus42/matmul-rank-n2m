@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Übergabe des Begleitchats außerhalb der Stufen (Stand 16.12.2026, 22:30)
+# Übergabe des Begleitchats außerhalb der Stufen (Stand 18.12.2026, 19:40)
 
 Diese Datei ist für den nächsten Chatverlauf, der den Begleitchat fortführt. Sie fasst Rolle, Regeln, Stand und offene Punkte zusammen. Maßgeblich bleiben `PROTOKOLL.md`, `CLAUDE.md` und `LOG.md`.
 
@@ -46,78 +46,48 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 - Ältere Stände: `erkundung/archiv-uebergabe/begleitchat-uebergabe-bis-2026-12-14.md` und `…-bis-2026-12-15.md` und `…-bis-2026-12-16.md` (unverändert). `erkundung/lage-n2m.md` ist veraltet (06.12.).
 - Nach jedem Arbeitsblock: kurzen Nachtrag unten anfügen; die Landkarte bei Standwechseln eines Strangs nachführen (Zeile ändern, nicht anhängen).
 
-## Neuester Stand (16.12.2026, 22:30) – zuerst lesen
+## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
-Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus.
-- **LOG:** Letzter Teil ist der **628.**, der nächste der **629.**
-- **Stand der Stränge:** `erkundung/LANDKARTE.md`.
+Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
+- **LOG:** Letzter Teil ist der **742.**, der nächste der **743.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
-- **Plan für den nächsten Palomar-Eintrag:** `erkundung/stufe17-protokollentwurf.md`. Maßgeblich ist der Nachtrag von 22:30, der die früheren Nachträge ersetzt, soweit sie widersprechen.
 
-### Entscheidungen von Justus
+### Entscheidungen von Justus (17./18.12.)
 
-- **Palomar:**
-  - B-043 (Pappus) ist registriert als PALOMAR-2026-12-16-000056 v1, B-037 als PALOMAR-2026-12-03-000060.
-  - Das Repo ist für eine neue Einreichung frei.
-  - #1205 (YAML-Berichtigung) ist geparkt und nur für eine Version 2 nötig.
-  - Einreichen tut nur Justus (Regel 9).
-- **Zwei getrennte Einträge** (16.12., mit Dot):
-  - **Stufe 17, „plus eins für ganze Familien“:**
-    - Yang + 1 (⟨n,2,m⟩, m ≥ n ≥ 4);
-    - Stapleton + 1;
-    - ⟨3,3,m⟩ ≥ 6m + 2 ab m = 5, mit m ≤ 4 aus der Literatur mit Quelle;
-    - die Schärfe 26 (⟨4,2,4⟩) und 32 (⟨4,2,5⟩, Gleichheit nur bei 2 ≠ 0).
-    
-    Nicht dabei sind A₉ bis A₁₁, m = 12, Stapleton + 2, 6m + 3 und ⟨5,2,5⟩.
-  - **Späterer zweiter Eintrag, kleine ⟨3,2,m⟩:** „Wie lange sind fünf Produkte pro Spalte unvermeidbar?“ Das ist das Gegenstück zu Pappus.
-    - Kern: A₉ (R = 45, Lean vorhanden), dazu A₁₀ und A₁₁.
-    - Bonus: m = 12. Damit wäre der Knick über Körpern mit ≥ 3 Elementen exakt bei 13, denn 13–15 sind dort 5m − 1, geprüft (B-043).
-    - A₉ wird nicht unbegrenzt zurückgehalten.
-- **Einfrieren von Stufe 17:** wenn Lean-Etappe 4b steht. Danach in dieser Reihenfolge:
-  1. Aufräumrunde (Opus);
-  2. Prüfung des ganzen Einreichungs-Commits: jede `.lean`-Datei im Repo mit `module`-Kopf und höchstens 10 000 Zeilen;
-  3. Start der Stufe 17. `PROTOKOLL.md` ändert sich nur auf ausdrückliche Anweisung von Justus.
-- **README:** Nach dem nächsten Palomar-Eintrag wird sie von Grund auf neu geschrieben. Die jetzige Fassung ist #1404.
-- **Geparkt:** die Idee eines zweiten Repos und ⟨4,2,5⟩ in Charakteristik 2 (32 ≤ R ≤ 33, Dot-Pilot #1417).
-- **Budget:**
-  - ChatGPT/Codex: noch 35 % für die Woche bis etwa 22.12. Stufe 17 hat Vorrang (Dot für Literaturwache und Aussagen-Abgleich).
-  - Bridge-Guthaben: fast leer. Fable läuft über die Claude-App, jede bezahlte Anfrage einzeln freigeben.
-- **A₁₀:** Astra Runde 2 ist abgelegt, nicht gestartet: `erkundung/char2-allgemein/auftrag-codex-astra-a10-runde2.md`. Start nach dem Wochenwechsel. Danach gilt Dots Budgetregel: Weiter nur, wenn ein ganzer Restzweig fällt oder ein Lemma mehrere Fälle zugleich erfasst.
+- **Palomar:** B-044 (Stufe 17) ist am 17.12. eingereicht (Commit 8b2ee02) und wartet auf das automatische Review. Nicht zurückziehen. Die nächste Einreichung kommt frühestens in etwa einer Woche.
+- **Nächste Story:** Sie wird noch nicht festgelegt; zuerst wird weiter an den relevanten Ecken geforscht. Kandidat ist „Grenzwert n + p und Körperabstand“ (Landkarte, Strang 13).
+- **Lean:** Alles zu Lean erst ab Sonntag, 20.12. Reihenfolge laut Vorschlag: zuerst Grenzwert und Konstruktion (Opus-Schätzung 600–1.100 Zeilen, #1586), danach Körperabstand (Schätzung offen).
+- **Modelle:**
+  - Antigravity: Gemini 4 Helium mit Reasoning high als Standard für enge Gegenlesungen; Neon nur für harte Brocken.
+  - Fable-Batches immer mit Denkstufe high und voller Ausgabegrenze. Läuft das Denken ohne Text an die Grenze, Fortsetzung mit continue_from, auch dann nur nach Freigabe.
+  - Bezahlte Bridge-Anfragen weiterhin nur nach Freigabe der einzelnen Anfrage.
+- **Kosten der Bridge am 18.12.:** Astra dreimal (0,41 + 0,41 + 0,44 US-$), Fable mit Fortsetzung geschätzt 3,77 US-$, zusammen etwa 5 US-$.
 
-### Stand in Stichpunkten
+### Stand in Stichpunkten (18.12.)
 
-- **Yang + 1:** Lean in der Erkundung (#1246, `yang_plus_one_all`).
-- **Stapleton + 1** ((n + p)m + n − 1, 4 ≤ n ≤ m, p ≥ 3): Lean (#1390, `stapleton_plus_one_all`).
-- **⟨3,3,m⟩ ≥ 6m + 2 über jedem Körper:**
-  - m ≥ 7: Lean (#1409, `MatMulRank.three_three_plus_one`, Comparator-Konfiguration liegt bei). Prosa von Fable (#1392), gegengelesen von Neon (#1396).
-  - m = 5, 6: Prosa von Astra (#1412), Neon „trägt“ (#1415). Lean-Etappe 4 (#1419) ist bedingt auf `RowsDichotomy`; Etappe 4b ist vergeben.
-  - m ≤ 4: Literatur. m = 1, 2 klassisch (9, 15), m = 3 Ivanov (21), m = 4 Peng–Wu (26).
-- **Schärfe:** ⟨4,2,4⟩ = 26 über jedem Körper. ⟨4,2,5⟩ = 32 bei 2 ≠ 0; in Charakteristik 2 gilt 32 ≤ R ≤ 33.
+- **Grenzwert:** Astras Konstruktion (gegengelesen, #1580) gibt R ≤ n·N_d + p·N_{d+1}. Damit ist lim R/m = n + p über unendlichen Körpern für alle Paare außer (1,p), (2,2) und (2,3).
+- **Körperabstand Θ(1/q), gegengelesen:**
+  - n, p ≥ 3: Zuschlag ⌈m/(8q − 3)⌉ (#1617, #1618);
+  - innere Dimension 2, max ≥ 4: Zuschlag ⌈4m/(27q − 1)⌉ (#1621, #1623).
+  - (2,2) ist körperunabhängig, (2,3) offen.
+- **⟨3,3,m⟩ ≥ 6m + 3 ab m = 14:** gegengelesen (#1607/#1608 für m = 15, #1612/#1613 für m = 14); m = 13 offen.
+- **„Plus zwei“ ohne Geometrie:** gegengelesen (#1572, #1573). Lean-Schätzung 4.000–9.500 Zeilen.
+- **Zweiter Term R − (n+p)m:** offen. Dazu Hindernisse von Astra (#1593) und Fable (`moonshots/claude/fable-zweiter-term.md`); das Kurvenschema hat keine Lösung (#1610).
 - **⟨3,2,m⟩:**
-  - m = 9: R = 45 in Lean.
-  - m = 10, 11: offen. Astra Runde 1 (#1418, nicht gegengelesen): B₁₀ fällt, A₁₀ teilweise, B₁₁ eingeengt. Astras Schätzung: 3–5 Runden für m = 10.
-  - m = 12: 59 ≤ R ≤ 60.
-- **Weitere Ergebnisse außerhalb beider Einträge:**
-  - Stapleton + 2 / ⟨4,4,5⟩ ≥ 44: Opus #1370, Sol #1385 „trägt mit Reparatur“.
-  - ⟨5,2,5⟩ ≥ 39: gegengelesen, #1381.
-  - ⟨4,2,m⟩, Obergrenzen über jedem Körper: #1386.
-  - Grenzverschiebung, 365 von 391 Formaten: #1394.
-  - Lean-Fremdbestand: #1399.
+  - Astra fand keine Konstruktion unter 54/11, aber ein Hindernis (#1622).
+  - Über F₂ gilt 63 ≤ R(⟨4,2,10⟩) ≤ 64 (Dot, lokal).
 
 ### Offene Aufträge
 
-- `erkundung/format-npm/auftrag-opus-lean-333-etappe4b.md` (Claude Code, Opus 5.5): `RowsDichotomy` und Endsatz `three_three_plus_one_ge_five`.
-- `erkundung/char2-allgemein/auftrag-codex-astra-a10-runde2.md`: abgelegt, nach dem Wochenwechsel.
+- `erkundung/flipgraph-m10/auftrag-sonnet-flipgraph-m10-m12.md` und `auftrag-sonnet-flipgraph-f2-m13-15.md` (Sonnet): Ergebnisse stehen aus.
+- Stufe 17: S17-06 und S17-08 laut `stand.yml`.
 
 ### Nächste Schritte (Vorschlag)
 
-1. Etappe 4b ablegen. Sind mehrere Läufe nötig, weitere Läufe mit derselben Datei.
-2. Einfrieren, dann Aufräumrunde, Commit-Prüfung und Start der Stufe 17 nach dem Entwurf.
-3. Nach dem Wochenwechsel: Astra A₁₀, Runde 2.
-
-### Hinweis zur Form
-
-In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „425“, „333“), entgegen der Regel oben. Künftig wieder ohne Ziffern.
+1. Ab Sonntag: Lean für Grenzwert und Konstruktion; Lean-Schätzung zum Körperabstand.
+2. Nach den Sonnet-Ergebnissen: Dot zu R über F₂ von ⟨3,2,13⟩, also die Körperfrage bei (2,3) an einem exakten Rang.
+3. Vor jeder Einreichung: maßgebliche Literaturwache durch ChatGPT, zusätzlich gezielt zu Bürgisser–Clausen–Shokrollahi (Volltext fehlte zweimal).
 
 ## Nachträge
 - **16.12., 23:00:** Lean ⟨3,3,m⟩ ab m = 5 fertig (#1423). Der Umfang von Stufe 17 ist eingefroren. Die Aufräumrunde ist vergeben (`erkundung/stufe17-vorbereitung/auftrag-opus-aufraeumrunde.md`). Prüfung aller `.lean`-Dateien: 461, alle mit `module`-Kopf, keine über 10 000 Zeilen. LOG-Teil 629 (vergeben), nächster der 630.
@@ -236,3 +206,4 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 - **18.12., 19:15:** Dot: Frobenius-Schnitt auch bei ⟨4,2,m⟩, Θ(1/q) für alle Paare auf der Linie n + p (nicht gegengelesen); Gegenlesung an Opus und Helium. LOG-Teil 739 (vergeben), nächster der 740.
 - **18.12., 19:20:** Astra ⟨3,2,m⟩ (0,44 US-$): keine Konstruktion unter 54/11, Hindernis über nicht lokalisierbare Dimension τ (r ≥ 5m − τ/2). LOG-Teil 740 (vergeben), nächster der 741.
 - **18.12., 19:30:** Frobenius bei ⟨4,2,m⟩ gegengelesen (Opus #1623, Helium #1621, offen): Körperabstand Θ(1/q) für alle Paare auf der Linie n + p; neuer Eintrag fq-koerperabstand-1q-p2. LOG-Teil 741 (vergeben), nächster der 742.
+- **18.12., 19:40:** Übergabe (Neuester Stand) und Landkarte (Nachtrag 18.12., Strang 13) auf Stand gebracht. LOG-Teil 742 (vergeben), nächster der 743.
