@@ -232,3 +232,4 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 - **18.12., 18:45:** ⟨3,3,m⟩ ≥ 6m + 3 ab m = 14 gegengelesen (Opus #1613, Helium #1612, offen); neuer Eintrag n333-6m3-ab14. LOG-Teil 735 (vergeben), nächster der 736.
 - **18.12., 18:55:** Dot: Frobenius-Schnitt, ⟨3,3,m⟩ über F_q mit Zuschlag Θ(1/q) (nicht gegengelesen). Astra-Prompt ⟨3,2,m⟩ obere Steigung geschrieben, wartet auf Freigabe. LOG-Teil 736 (vergeben), nächster der 737.
 - **18.12., 19:00:** Astra-Batch ⟨3,2,m⟩ abgegeben; Gegenlesung Frobenius-Schnitt an Opus und Helium. LOG-Teil 737 (vergeben), nächster der 738.
+- **18.12., 19:10:** Frobenius-Schnitt gegengelesen (Opus #1618, Helium #1617, offen): Körperabstand Θ(1/q) für n, p ≥ 3, neuer Eintrag fq-koerperabstand-1q. LOG-Teil 738 (vergeben), nächster der 739.
