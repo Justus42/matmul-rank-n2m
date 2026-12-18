@@ -9413,3 +9413,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Astra, 0,41 US-$).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreizehnter Teil: zwei Aufträge zu Astras Konstruktion
+
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/astra-konstruktion/auftrag-opus-gegenlesung-astra-konstruktion.md` (Opus medium: allgemeiner Beweis, F_q-Behauptung, Kritik an Dots κ₀-Bericht) und `auftrag-chatgpt-literaturwache-konstruktion.md` (ChatGPT, maßgebliche Wache: ist R(⟨n,p,m⟩) ≤ (n+p)m + o(m) bekannt?).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
