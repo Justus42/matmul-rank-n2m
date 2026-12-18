@@ -680,3 +680,11 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **gerechnet (Begleitchat)** — Opus' Programme nachgefahren, Ausgaben stimmen.
 
 **offen** — dasselbe Glied wie bei M1: Brent-Information außerhalb der Hülle, gekoppelt mit linken Eingaben außerhalb von N ⊗ V. Δ = 0 und u = 6 ungerechnet.
+
+## Nachtrag 18.12.2026, 08:15: M4 Grenzsteigung (Gemini Deep Research)
+
+**übernommen (Quelle)** — `../moonshots/gemini-dr-m4-grenzsteigung.pdf`, ungeprüft. Im recherchierten Stand gibt es für n, p ≥ 3 nur Steigung n + p − 1; Steigung n + p nur für (n,2). Damit wäre die eingereichte Steigung n + p für p ≥ 3 der eigentliche Hebel von B-044, nicht die Konstante. Nichtfund ist kein Neuheitsnachweis; die maßgebliche Wache vor jeder weiteren Einreichung bleibt ChatGPT.
+
+**übernommen (Quelle)** — Substitution allein kommt nach Alexeev–Forbes–Tsimerman nicht über (n + p)m + np. Für „plus drei“ ist das keine Grenze, für eine Steigung über n + p schon. Passt zu M1: Der lineare Preis bricht schon bei + 1 weg.
+
+**offen** — Yangs rk(L)-Hebel für ⟨n,2,m⟩, n ≥ 5, als möglicher Steigungsangriff; erst Yang §4 selbst lesen.

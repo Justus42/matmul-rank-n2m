@@ -9213,3 +9213,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshundertvierundneunzigster Teil: M4 zurück (Gemini Deep Research)
+
+- **Eingegangen, Gemini Deep Research** (PDF von Justus hochgeladen, abgelegt als `erkundung/moonshots/gemini-dr-m4-grenzsteigung.pdf`): Literaturstand zur Grenzsteigung L(n,p) = lim R(⟨n,p,m⟩)/m. Kernpunkte, alle ungeprüft:
+  - L exakt bekannt nur für min(n,p) = 1 und (2,2) = 7/2.
+  - Keine Tensorrang-Untergrenze mit Steigung echt über n + p gefunden. Steigung n + p erreicht nur Yang für (n,2), n ≥ 4; für n, p ≥ 3 nennt der Bericht n + p − 1 (Bläser 1999). Unsere eingereichte B-044 mit Steigung n + p für n ≥ 4, p ≥ 3 und für ⟨3,3,m⟩ erfasst er nicht (noch nicht registriert).
+  - Barriere: Schichtweise Substitution erzwingt nach Alexeev–Forbes–Tsimerman (CCC 2011, Lemma B.1) höchstens a + b + c, für ⟨n,p,m⟩ also (n + p)m + np. Eine Steigung über n + p schließt das für reine Substitution aus, eine bessere Konstante nicht. Für lineare Flattenings gilt eine ähnliche Barriere (Lovitz 2026).
+  - Ansatzpunkt laut Bericht: Yangs Ungleichung r ≥ (n + 2)m + (n − 4)/(2(n − 1))·rk(L) für ⟨n,2,m⟩, n ≥ 5; wüchse rk(L) linear in m, fiele die Schwelle. Herleitung des Berichts aus Yangs Lemmata 10 und 11, vom Begleitchat nicht nachgeprüft.
+  - Oben: ⟨4,2⟩ Literatur 70/11 (Perminov); unsere 108/17 liegt darunter (Katalogvergleich vor Einreichung bleibt Sache der ChatGPT-Wache).
+- **Fehler im Auftrag:** Die Methode „Koppinen“ im Auftrag war ein Irrtum des Begleitchats; Gemini fand dazu korrekt nichts.
+- **Duplikat:** Justus lud Dots M1-Bericht ein zweites Mal hoch; byteweise gleich mit der abgelegten Datei, nichts geändert.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
