@@ -54,3 +54,20 @@ Bei kleinem d ist die Konstruktion schlechter als die naive; sie gewinnt nur asy
 **übernommen (Quelle).** Dot (`chatgpt-zweiter-term-unten.md`, Moonshot): Für ⟨4,2,m⟩ ist kein Wachstum von R − 6m bewiesen, aber auch keine Familie mit konstantem Zuschlag gefunden. Hergeleitet ist eine bedingte Schranke: Treffen s Richtungen alle linken Faktoren, dann gilt e ≥ 4m/(27s − 28). Ein konstanter Zuschlag erzwingt daher linear viele Richtungen. Über ℚ wächst dann die Koeffizientenhöhe der linken Faktoren wie Ω(m^{1/4}), über F̄_ℓ der Körpergrad wie ½ log m. Der Ansatz über die vierte Brent-Gleichung bleibt offen, weil eine obere Schranke für λ fehlt.
 
 **hergeleitet (Begleitchat, von Hand).** Die Rechnung ist dieselbe Kette wie bei c₄, mit s statt Q_q + 1: (2 + 9(s−2)/4) · 6 + 1 = (27s − 28)/2. Bei s = q² + q + 1 ergibt sich 27(q² + q) − 1. Das Schubfachargument stimmt: (10H + 1)⁴ > (80H² + 1)².
+
+## Nachtrag 18.12. (vierter): Gegenlesung Körperabstand, GDR Polynomumfeld, obere Seite über F_q
+
+**übernommen (Quelle).** Opus (`opus-gegenlesung-koerperabstand.md`, Pull Request 1589): Alle fünf Prüfpunkte tragen. Das gilt für beide Körperabstand-Berichte, auch in Charakteristik 2. Der Druckfehler in Yangs Lemma 13 ist bestätigt. Opus hat 1 800 Zufallsfälle über GF(2) und GF(3) exakt nachgerechnet. Zu ergänzen ist eine fehlende triviale Zeile (A_j uᵀ ≠ 0). Im Vierer-Zweig sind zwei Schritte nur verdichtet ausgeführt.
+
+**übernommen (Quelle).** Gemini Deep Research (`gemini-dr-polynomumfeld.pdf`), Wache für die laufende Forschung:
+- **Vorläufer:** keiner gefunden, weder für die Konstruktion noch für die Kommutator-Sicht [D_i, M_a]. In der Komplexitätsliteratur erscheinen Weyl-Kommutatoren nur auf der Seite der Untergrenzen. Bürgisser–Clausen–Shokrollahi war wieder nicht im Volltext zugänglich.
+- **Körperschwelle:** q ≥ d + 1 ist genau die Injektivitätsschwelle projektiver Reed–Muller-Codes.
+- **Körperabhängigkeit der Steigung:** In der Literatur ist sie nicht belegt. Die bekannten F_q-Untergrenzen (Nazarov 2023, Ja'Ja'–Takche) bleiben unter n + p. Über ⟨2,2,m⟩ ist die Steigung nach Shitov sogar körperunabhängig. Unser Ergebnis wäre nach diesem Stand der erste Nachweis.
+- **Zweiter Term:** In der Literatur offen.
+- **Grenzrang:** Für ⟨2,4,m⟩ gibt es (n+p)m + 0 (Nazarov–Smirnov 2023, Charakteristik 0). Die Ableitung über die abgeschnittene Polynomalgebra in Charakteristik ℓ ist nicht publiziert.
+- **Asymptotisches Spektrum:** Es sieht bei festem n, p nur max(n,p)·m.
+- **⟨2,3,m⟩:** Für den Stand zitiert der Bericht unsere Palomar-Einträge.
+
+**übernommen (Quelle).** Dot (`chatgpt-koerperabstand-oben-viererkreis.md`, Auftrag direkt im Chat): Über F_q gilt R(⟨4,2,q^7⟩) ≤ 6q^7 + 11q^6, also obere Steigung höchstens 6 + 11/q. Dafür dehomogenisiert Dot auf das affine Gitter und setzt einen Euler-Term am Pivot. Dazu kommt ein Barrierensatz im Sechsgruppenmodell: Getrennt diagonal organisierte Gruppen kosten Reparatur der Größe Ω(m/q).
+
+**hergeleitet (Begleitchat, von Hand).** Die Pivotidentität stimmt formal: (d + 1 − E)(a f₀) − a(d − E)f₀ = (a − Ea) f₀ = c₀ f₀. Auch die Zählung 6q^7 + (7 + 4)q^6 stimmt. Für q ≥ 31 liegt 6 + 11/q unter 70/11. Damit gilt über F_q: 6 + 4/(27(q² + q) − 1) ≤ lim R(⟨4,2,m⟩)/m ≤ 6 + 11/q. Der Abstand ist für jedes q echt positiv und geht für q → ∞ gegen null. Der Barrierensatz ist nicht nachgesehen.

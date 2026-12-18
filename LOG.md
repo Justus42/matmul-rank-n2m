@@ -9461,3 +9461,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunzehnter Teil: Körperabstand gegengelesen, GDR zum Polynomumfeld, obere Seite über F_q
+
+- **Pull Request 1589** (`opus-gegenlesung-koerperabstand.md`, Opus medium, noch offen): Alle fünf Prüfpunkte tragen, für beide Körperabstand-Berichte und auch in Charakteristik 2. Opus hat 1 800 Zufallsfälle über GF(2) und GF(3) nachgerechnet und den Druckfehler in Yangs Lemma 13 bestätigt. Die Einträge `fq-koerperabstand-allgemein` und `f2-52m-441-62` sind jetzt gegengelesen.
+- **Eingegangen, Gemini Deep Research** (PDF von Justus hochgeladen, abgelegt als `erkundung/moonshots/astra-konstruktion/gemini-dr-polynomumfeld.pdf`): Für die Konstruktion und die Kommutator-Sicht fand die Wache keinen Vorläufer. Die Bedingung q ≥ d + 1 ist die Reed–Muller-Schwelle. Eine körperabhängige Steigung ist in der Literatur nicht belegt. Der zweite Term ist offen. Das asymptotische Spektrum ist bei festem n, p blind. Nichtfund ist kein Neuheitsnachweis.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `chatgpt-koerperabstand-oben-viererkreis.md`): R(⟨4,2,q^7⟩) ≤ 6q^7 + 11q^6 über F_q, also obere Steigung höchstens 6 + 11/q. Dazu ein Barrierensatz für das Sechsgruppenmodell. Pivotidentität und Zählung vom Begleitchat von Hand nachgesehen; nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (vierter Nachtrag), `erkundung/stand.yml` (neuer Eintrag `fq-42m-oben-gitter`), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
