@@ -71,3 +71,19 @@ Bei kleinem d ist die Konstruktion schlechter als die naive; sie gewinnt nur asy
 **übernommen (Quelle).** Dot (`chatgpt-koerperabstand-oben-viererkreis.md`, Auftrag direkt im Chat): Über F_q gilt R(⟨4,2,q^7⟩) ≤ 6q^7 + 11q^6, also obere Steigung höchstens 6 + 11/q. Dafür dehomogenisiert Dot auf das affine Gitter und setzt einen Euler-Term am Pivot. Dazu kommt ein Barrierensatz im Sechsgruppenmodell: Getrennt diagonal organisierte Gruppen kosten Reparatur der Größe Ω(m/q).
 
 **hergeleitet (Begleitchat, von Hand).** Die Pivotidentität stimmt formal: (d + 1 − E)(a f₀) − a(d − E)f₀ = (a − Ea) f₀ = c₀ f₀. Auch die Zählung 6q^7 + (7 + 4)q^6 stimmt. Für q ≥ 31 liegt 6 + 11/q unter 70/11. Damit gilt über F_q: 6 + 4/(27(q² + q) − 1) ≤ lim R(⟨4,2,m⟩)/m ≤ 6 + 11/q. Der Abstand ist für jedes q echt positiv und geht für q → ∞ gegen null. Der Barrierensatz ist nicht nachgesehen.
+
+## Nachtrag 18.12. (fünfter): Körperabstand bei ⟨3,3,m⟩
+
+**übernommen (Quelle).** Dot (`chatgpt-koerperabstand-333.md`): R_{F_q}(⟨3,3,m⟩) ≥ 6m + ⌈c(q)m⌉ für jedes m, mit c(q) = 3/(8A_q + 5) und A_q = (N−2)(N+3)/6. Dabei ist N die kleinste Zahl mit C(N+2, 2) > M_q = (q⁹ − 1)/(q − 1). Über F₂ ist c = 9/3959. Der Weg geht nicht über Yangs Sternrechnung, sondern über Fables Rahmen für 6m + 2 (`erkundung/fable-333-plus-eins.md`, Teil von B-044). Die linken Faktoren liegen in höchstens M_q projektiven Klassen. Daraus folgt eine homogene Relation Π vom Grad N, und Fables (AS) bricht die Rückkehrkette bei C_{N−2} = 0 ab. Mit (L12), (MAC2) und der Bilanz (Bil) kostet das linear viele Produkte.
+
+**hergeleitet (Begleitchat, von Hand).** Die Arithmetik stimmt:
+- M₂ = 511, C(33, 2) = 528 > 511 ≥ C(32, 2), also N = 31.
+- Die Induktion dim V_j ≤ (j+1)g/3 folgt aus (MAC2). Die Teleskopsumme Σ_{j=2}^{N−1}(j+1)/3 ergibt (N−2)(N+3)/6.
+- Aus s ≥ (3m − e − g)/2 und g ≤ 4e folgt 3m ≤ (8A + 5)e.
+- 3/(8 · 493/3 + 5) = 9/3959. Die Größenordnung ist q^{−8}.
+
+Nicht nachgesehen sind die eigentlichen Prüfpunkte:
+- ob (Bil), (L12), (MAC2) und (AS) in Fables Bericht wirklich für beliebiges e gelten und nicht nur für e = 1;
+- ob (AS) eine Relation vom Grad N mit Koeffizienten in F = K(z₁, z₂) ausschließt.
+
+**hergeleitet (Einordnung).** Trägt das, liegt für jedes Paar mit Grenzwert n + p über unendlichen Körpern der Grenzwert über jedem F_q echt darüber. Bei (2,2) gilt das nicht, dort ist die Steigung körperunabhängig. (2,3) bleibt offen.
