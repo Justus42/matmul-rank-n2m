@@ -213,3 +213,4 @@ In den Titeln von #1413 bis #1421 standen zum Teil Ziffern („A10/A11“, „42
 - **18.12., 13:50:** Dot: R_{F₂}(⟨5,2,m⟩) ≥ ⌈441m/62⌉ (Prosa, nicht gegengelesen), mit Astra linearer Abstand F₂ gegen F̄₂. LOG-Teil 715 (vergeben), nächster der 716.
 - **18.12., 14:05:** Aufträge zur Story „Grenzwert n + p“: GDR Polynomumfeld (gestartet), Opus Lean-Schätzung, Dot Körperabstand allgemein, Dot zweiter Term. Dot: kein 63er bei ⟨4,2,10⟩ über F₂ (lokal). LOG-Teil 716 (vergeben), nächster der 717.
 - **18.12., 14:15:** Dot: Körperabstand über F_q für alle Paare mit max ≥ 4, min ≥ 2 (Prosa, nicht gegengelesen); zweiter Term: kein Wachstum gezeigt, konstanter Zuschlag bräuchte linear viele Richtungen. Opus (#1586, offen): Lean für Konstruktion und Grenzwert etwa 625–1 135 Zeilen. LOG-Teil 717 (vergeben), nächster der 718.
+- **18.12., 14:20:** Gegenlesung Körperabstand (beide Dot-Berichte) an Opus medium. LOG-Teil 718 (vergeben), nächster der 719.

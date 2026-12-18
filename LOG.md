@@ -9453,3 +9453,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (dritter Nachtrag), `erkundung/stand.yml` (neuer Eintrag `fq-koerperabstand-allgemein`), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtzehnter Teil: Gegenlesung Körperabstand beauftragt
+
+- **Pull Requests 1586 und 1587** gemergt (Lean-Schätzung, Körperabstand allgemein, zweiter Term).
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/astra-konstruktion/auftrag-opus-gegenlesung-koerperabstand.md` (Opus medium, gebündelt für beide Körperabstand-Berichte, fünf Prüfpunkte).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
