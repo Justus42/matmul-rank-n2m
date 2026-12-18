@@ -9513,3 +9513,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (sechster und siebter Nachtrag), `erkundung/stand.yml` (`fq-333-koerperabstand` gegengelesen), Übergabe.
 - **Verbrauch:** keine neue Bridge-Anfrage (Fable-Batch läuft).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechsundzwanzigster Teil: Dickson-Relation für den ⟨3,3⟩-Abstand
+
+- **Pull Requests 1596, 1597, 1598** gemergt.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-koerperabstand-333-dickson.md`): Die Relation aus der Dimensionszählung wird durch eine explizite Relation D · G₁ vom Grad q⁴ + q + 1 aus Dickson-Invarianten ersetzt. Über F₂ wird der Zuschlag damit 9/1511 statt 9/3959. Mit Bézout ist dieser Grad auf der gesamten universellen Menge minimal. Grade, Verschwinden und Konstante hat der Begleitchat von Hand nachgesehen. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (achter Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine neue Bridge-Anfrage (Fable-Batch läuft).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebenundzwanzigster Teil: Grenzen des Richtungsansatzes bei ⟨3,3,m⟩
+
+- **Fable-Batch:** Der erste Lauf endete an der Grenze von 128.000 Tokens ohne Text, geschätzt 2,81 US-$. Auf Justus' Freigabe läuft die Fortsetzung `claude:msgbatch_01V5m6SCKRvSYpJnSC5EeQhG` mit „Liefere die Antwort.“.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-333-koerperabstand-richtungsbarrieren.md`): Kein besserer Exponent als q^{−8} für den ⟨3,3⟩-Abstand. Bedingt ginge q^{−2}, falls höchstens m Terme Linksrang ≥ 2 haben. Astras Verfahren mit nur invertierbaren Auswertungspunkten (Rate 6 + 24/(q−2)) zeigt aber, dass das nicht von selbst gilt. Dazu Sättigungsbeispiele und ein Trägerpreis |S| ≥ M′ + 3⌈M/2⌉ für spätere Anläufe. Die Termrate hat der Begleitchat nachgerechnet: N_{d+1}/N_d = (q + 6)/(q − 2). Nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** eine Bridge-Anfrage (Fable-Fortsetzung, Kosten folgen).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

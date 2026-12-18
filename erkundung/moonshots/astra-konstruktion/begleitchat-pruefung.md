@@ -113,3 +113,14 @@ O(√m) und O(1) bleiben für den uneingeschränkten Rang offen. Eine solche Kon
 **übernommen (Quelle).** Antigravity, Gemini 4 Neon (`antigravity-gegenlesung-koerperabstand-333.md`, Pull Request 1597): Der Kern trägt ohne Reparatur. Das gilt für die Relation Π, für (AS) bei beliebigem Grad N mit Koeffizienten in F, auch in Charakteristik 2, und für den Indexabgleich j ≤ k + 2 = N.
 
 **hergeleitet (Einordnung).** Damit ist der Körperabstand für alle Paare mit Grenzwert n + p gegengelesen: max ≥ 4 durch Opus #1589, (3,3) durch Opus #1596 und Neon #1597.
+
+## Nachtrag 18.12. (achter): Dickson-Relation für ⟨3,3,m⟩
+
+**übernommen (Quelle).** Dot (`chatgpt-koerperabstand-333-dickson.md`) ersetzt die Relation Π aus der Dimensionszählung durch eine explizite Relation Π = D · G₁ vom Grad N = q⁴ + q + 1. Dabei ist D das Produkt der Linearformen aller q² + q + 1 Punkte von P²(F_q). Es verschwindet auf allen singulären A p. G₁ = b^q − (b(p)^q/a(p)^{q+1}) a^{q+1} ist aus den Dickson-Invarianten a, b gebaut und verschwindet auf allen invertierbaren A p. Mit der gegengelesenen Kette folgt R_{F_q}(⟨3,3,m⟩) ≥ 6m + ⌈9m/(4(N−2)(N+3) + 15)⌉. Über F₂ ist N = 19 und der Zuschlag 9/1511 statt 9/3959. Dazu zeigt Dot mit Bézout, dass N der kleinste Grad einer Relation auf der gesamten universellen Menge ist.
+
+**hergeleitet (Begleitchat, von Hand).**
+- **Grade:** D hat Grad q² + q + 1. Sowohl b^q als auch a^{q+1} haben Grad q⁴ − q². Die Summe ergibt N = q⁴ + q + 1.
+- **Verschwinden:** Ein singuläres A hat einen linken Nullvektor über K, also gilt λᵀAp = 0 und damit D(Ap) = 0. Ein invertierbares A permutiert die Faktoren des Produkts, also a(Ap) = a(p), b(Ap) = b(p) und damit G₁(Ap) = 0.
+- **Konstante:** 4 · 17 · 22 + 15 = 1511, und 3/(8A + 5) = 9/(4(N−2)(N+3) + 15).
+
+Nicht nachgesehen: die Nichtnullheit von a(p), b(p) und der Bézout-Teil in §3. Der Teil in §3 ist für die Schranke nicht nötig.
