@@ -9582,3 +9582,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierunddreißigster Teil: Kurvenschema ohne Lösung, Dot zur Schwelle 14
+
+- **Pull Requests 1607, 1608, 1609** gemergt.
+- **Pull Request 1610** (`opus-kurvenschema-32m.md` mit Programmen, Opus medium, noch offen): kein Kurvenschema für ⟨3,2,m⟩ mit fünf Blättern in sechs Ansatzgrößen. Bei konstanten Koeffizienten gilt N ≥ np (hergeleitet). Die Fast-Lösungen laufen ins Unendliche, ein Grenzrang-Phänomen. Bei variablen Koeffizienten ist die Fehlanzeige nur numerisch.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/chatgpt-333-unter-15-schnittkern-fahne.md`): Behauptet ist ⟨3,3,m⟩ ≥ 6m + 3 ab m = 14, über ein Schnittkern-Kriterium und die Sektorrechnung. Bei m = 13 fallen Teilfälle; den Rang-neun-Zweig hat Dot ausdrücklich zurückgenommen. Dazu eine allgemeine Fahnen-Ungleichung. Nicht gegengelesen.
+- **Neu:** Gegenleseaufträge zu §§1–3 an Opus medium und zum Schnittkern-Kriterium an Antigravity mit Gemini 4 Helium.
+- **Nachgeführt:** Lesenotiz `astra-konstruktion/begleitchat-pruefung.md` (zehnter Nachtrag), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
