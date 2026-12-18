@@ -9771,3 +9771,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebenundfünfzigster Teil: Tabelle 80–200 und Vier-Atom-Moonshot
+
+- **Eingegangen, Dot** (Aufträge direkt im Chat):
+  - `erkundung/moonshots/schnitt-486/chatgpt-spaltenschnitte-80-200.md` mit `spaltenschnitte-80-200.json`: Zwischen 80 und 200 verbessern die Schnitte genau sechs Breiten, 96, 97, 98 und 195 → 958, 196 → 963, 197 → 968. Prüfer und eigene DP des Begleitchats stimmen überein.
+  - `erkundung/moonshots/chatgpt-t4-zusatzsterne.md` und `chatgpt-t4-m21-f3-neunpunkte.md`: kein schlupffreier Vier-Atom-Dreieckskern unter 54/11. Allgemein ausgeschlossen sind m = 17–19, im Neun-Punkte-Netz auch m = 20, über F₃ alle Profile bei m = 21. Nicht nachgerechnet, nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

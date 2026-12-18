@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **756.**, der nächste der **757.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **757.**, der nächste der **758.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -221,3 +221,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **18.12., 21:35:** Dot: 482 / 477 / 472 für ⟨3,2,98/97/96⟩ über jedem Körper mit ≥ 3 Elementen, je eins unter B-043; 18 Zertifikate nachgerechnet. Kandidat für Lean ab Sonntag. LOG-Teil 754 (vergeben), nächster der 755.
 - **18.12., 21:55:** Fable: Ceva-Punkte helfen nicht (Farblemma), 54/11 ist starre Grenze der Dreiecks-/Umleitungsbauart. LOG-Teil 755 (vergeben), nächster der 756.
 - **18.12., 22:00:** Dot: binäres ⟨3,2,13⟩, kein 64er in sechs Produktspannen, 28 Sechser-Fälle offen (nachgerechnet). LOG-Teil 756 (vergeben), nächster der 757.
+- **18.12., 22:25:** Dot: Schnitttabelle 80–200 (sechs Gewinne, nachgerechnet); Vier-Atom-Moonshot im Dreiecksmodell negativ. LOG-Teil 757 (vergeben), nächster der 758.
