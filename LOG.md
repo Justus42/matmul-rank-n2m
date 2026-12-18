@@ -9183,3 +9183,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Leser ergänzt, `n333-6m3-ab16` jetzt mit Marke „gegengelesen“, Bündel zurück, neuer Auftrag), Lesenotiz, Übergabe.
 - **Verbrauch:** eine Antigravity-Sitzung; keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, sechshunderteinundneunzigster Teil: ⟨3,3,m⟩ unter 16 offen; vier Moonshots
+
+- **Eingegangen, Dot** (Datei von Justus hochgeladen, abgelegt als `erkundung/format-npm/chatgpt-333-unter-16.md`): Beide Ränder bei m = 15 bleiben offen. Dot beschreibt ihre Gleichheitsstruktur; Abbruch nach der Abbruchregel.
+- **Neu, auf Wunsch von Justus** („ein paar Moonshots“; Opus mit Effort medium freigegeben), Ordner `erkundung/moonshots/`:
+  - M1 „plus drei“ und Steigungsprobe (Dot);
+  - M2 Gitterkern für ⟨4,2,m⟩ unter 108/17 (Astra);
+  - M3 Gegenmodell oder Hindernis am Rand ⟨3,3,15⟩ (Opus);
+  - M4 Grenzsteigung in der Literatur (Gemini Deep Research).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
