@@ -722,3 +722,9 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **übernommen (Quelle)** — `../moonshots/fable-yang-rkl.md`: Die Steigung über n + 2 für ⟨n,2,m⟩, n ≥ 5, hängt an einer einzigen Ungleichung κ₀ ≤ (n−2−ε)m für den Matrixraum K_const. Weiter an Dot (`auftrag-chatgpt-kappa0.md`).
 
 **gerechnet (Begleitchat, von Hand)** — Fables (R) aus (★) und Yangs (2) mit Lemma 11.
+
+## Nachtrag 18.12.2026, 10:15: Opus liest M3d; Dot zu κ₀
+
+**übernommen (Quelle)** — `../moonshots/opus-gegenlesung-m3d.md` (#1555): M3d trägt. Der Rand Δ = 1 bei ⟨3,3,15⟩ ist damit zu, relativ zu den Randdaten. Für R(⟨3,3,15⟩) ≥ 93 fehlt nur Δ = 0 (der Typ 63 + 29; M3f an Dot).
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-kappa0.md`: Die Steigungsfrage für ⟨n,2,m⟩ bleibt beim Hindernis aus Fables Bericht; unsere Projektionswerkzeuge erreichen die aktiven Terme nicht. Geparkt.

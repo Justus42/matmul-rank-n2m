@@ -9280,3 +9280,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** zwei Bridge-Anfragen (Fable-Batch und Fortsetzung).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertster Teil: Opus liest M3d; Dot zu κ₀
+
+- **Pull Request 1555** (`erkundung/moonshots/opus-gegenlesung-m3d.md`, Opus medium): M3d trägt in allen Punkten, relativ zu den übernommenen Randdaten. Die konstante Nullrichtung und (Bü) gelten für jedes u; dim(D_voll + W) an fünf Zufallsinstanzen über F₁₀₀₀₇ nachgerechnet. M3c §2 ist verträglich (11 + 5 = 16); M3cs „Dimension sieben“ gilt nur für u = 4, M3d braucht sie nicht. Damit ist der Rand Δ = 1 bei ⟨3,3,15⟩ zweifach (Dot, Opus) bearbeitet; offen bei m = 15 nur noch Δ = 0.
+- **Eingegangen, Dot κ₀** (abgelegt als `erkundung/moonshots/chatgpt-kappa0.md`): Abbruch nach Abbruchregel. Neu h ≥ κ₀ + max(a, b) für die aktiven Terme und κ₀ ≤ (a − 1)(b − 1); daraus keine lineare Lücke unter (n − 2)m. Die Projektionsmethode aus M3d/(MM) erreicht die aktiven Terme nicht, weil sie links Rang zwei haben und der spurlose innere Schnitt eindimensional ist. Keine Steigung. Nicht gegengelesen.
+- **Nachgerechnet (Begleitchat, von Hand):** Dots Zahlenprobe n = 5: (n−1)(n+2)/n = 28/5 = n + 1 − 2/n; 2m + (2m + 1) ≤ 4(m + 4).
+- **Neu:** `erkundung/moonshots/auftrag-chatgpt-m3f-gesaettigt.md` (Dot).
+- **Lage der Steigungsfrage:** Fable und Dot benennen dasselbe Hindernis von zwei Seiten (κ₀ bzw. aktive Terme). Vorerst geparkt.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
