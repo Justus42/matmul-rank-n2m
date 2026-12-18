@@ -9733,3 +9733,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** eine Bridge-Anfrage (Fable-Batch), von Justus freigegeben.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzweiundfünfzigster Teil: 482 Produkte für ⟨3,2,98⟩ über F₃
+
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/chatgpt-486er-schnitt-482-98.md` mit Zertifikat `erkundung/moonshots/chatgpt-matmul-3-2-98-482-gf3.json`): R_{F₃}(⟨3,2,98⟩) ≤ 482 aus dem 486er durch Streichen einer Spalte und Aggregation zweier Produktrelationen. Kein Ein-Spalten-Schnitt mit Auswahl aus den alten Produkten ergibt 481.
+- **Nachgerechnet vom Begleitchat:** Ein eigenes Programm hat alle 345.744 Brent-Koeffizienten geprüft, ohne Verletzung. Dots Programme lieferten dieselben Terme und die angegebenen Ausgaben. Bisher registriert war bei m = 98 die Schranke 483 (B-043). Die Negativaussage ist nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz (Nachtrag 16), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
