@@ -9361,3 +9361,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachter Teil: „plus zwei“ ohne Kneser–Segre (Dot)
+
+- **Eingegangen, Dot** (abgelegt als `erkundung/story/chatgpt-plus-zwei-quotient.md`): (KD) und (K-DG) folgen aus zwei linearen Schnitten (Q1) B_* ≥ a(S − w) und (Q2) B_* ≥ am + d − C, mit einem elementaren Hadamard-Schritt statt Segre-Inzidenz; die Schwellenrechnung (R9) bleibt unverändert. Bei Δ = 0 fallen alle (DG)- und S1-(7)-Anwendungen ohne determinantiellen Ort. Beim reduzierten Schwellenprofil L5/L6 entfällt auch der (G+)-Eingang. Opus' Nachzügler: L3 bei m = 5 fällt über verschärftes (RT) und (RI) (4 < 10), L1 bleibt bei Neons Kanalbeweis. Offen: Aufrufe von (DG)/(G+) mit unkontrolliertem Δ. Für (Δ > 0) bleibt (BLOCK) Eingang. Nicht gegengelesen.
+- **Nachgerechnet (Begleitchat, von Hand):** d + (a−1)j − g_v = (a−1)(m−v) + (v−1)(w+v) durch Ausmultiplizieren; L3: 2 · 3 + min(4, 6) = 10 > 4.
+- **Neu:** `erkundung/story/auftrag-chatgpt-dg-aufrufe.md` (Dot). Gegenlesung von §§1, 4 gebündelt mit dem Nachfolgebericht.
+- **Astra-Batch:** Justus hat Schlüssel und Konto geprüft; erneuter Versuch in etwa einer Stunde, sonst Codex.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

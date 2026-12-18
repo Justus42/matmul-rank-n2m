@@ -744,3 +744,9 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 ## Nachtrag 18.12.2026, 11:15: M3h (Dot); Kette pausiert
 
 **übernommen (Quelle)** — `../moonshots/chatgpt-m3h-gradbilanzen.md`: weitere Einengung des Typs 63 + 29 (keine reinen Terme, Sektorzerlegung, exakte Gradsummen), kein Ausschluss. Nach vier Runden ohne Schluss prüft ein Teilmodell (Opus, M3i), ob die Bedingungen gemeinsam erfüllbar sind. Parallel prüft Dot, ob die Quotientenmethode „plus zwei“ vereinfacht.
+
+## Nachtrag 18.12.2026, 11:30: „plus zwei“ ohne Kneser–Segre (Dot)
+
+**übernommen (Quelle)** — `../story/chatgpt-plus-zwei-quotient.md`: (KD)/(K-DG) brauchen keine Segre-Inzidenz, zwei lineare Schnitte genügen; bei Δ = 0 entfallen alle (DG)/S1-(7)-Aufrufe. Hält das nach Gegenlesung, entfällt ein großer Teil der teuersten Lean-Bausteine (R2, R3, R8). Offen: Aufrufe mit unkontrolliertem Δ (an Dot); (BLOCK) bleibt Eingang bei Δ > 0.
+
+**gerechnet (Begleitchat, von Hand)** — die Identität für d + (a−1)j − g_v und das L3-Profil.
