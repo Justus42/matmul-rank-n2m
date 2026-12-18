@@ -740,3 +740,7 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 ## Nachtrag 18.12.2026, 10:50: Opus liest M3e–M3g
 
 **übernommen (Quelle)** — `../moonshots/opus-gegenlesung-m3e-m3g.md` (#1563): M3e, M3f, M3g tragen in allen Punkten. Bei ⟨3,3,15⟩ ist damit Δ = 1 zu und Δ = 0 auf den Typ 63 + 29 mit den Bedingungen aus M3f/M3g eingeengt, beides gegengelesen. Weiter mit M3h (Dot).
+
+## Nachtrag 18.12.2026, 11:15: M3h (Dot); Kette pausiert
+
+**übernommen (Quelle)** — `../moonshots/chatgpt-m3h-gradbilanzen.md`: weitere Einengung des Typs 63 + 29 (keine reinen Terme, Sektorzerlegung, exakte Gradsummen), kein Ausschluss. Nach vier Runden ohne Schluss prüft ein Teilmodell (Opus, M3i), ob die Bedingungen gemeinsam erfüllbar sind. Parallel prüft Dot, ob die Quotientenmethode „plus zwei“ vereinfacht.
