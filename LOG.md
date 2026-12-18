@@ -9592,3 +9592,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz `astra-konstruktion/begleitchat-pruefung.md` (zehnter Nachtrag), `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfunddreißigster Teil: Schwelle 14 bei ⟨3,3,m⟩ gegengelesen
+
+- **Pull Request 1611** gemergt.
+- **Pull Request 1613** (`opus-gegenlesung-unter-15.md`, Opus medium, noch offen): §§1–3 tragen, keine Reparatur nötig. Opus hat die Zahlen bei m = 14 nachgerechnet; die Fallliste ist vollständig.
+- **Pull Request 1612** (`antigravity-gegenlesung-unter-15.md`, Gemini 4 Helium, noch offen): Das Schnittkern-Kriterium trägt. Für eine Formalisierung sollte der Abstieg ausführlicher gefasst werden.
+- **Neuer stand.yml-Eintrag** `n333-6m3-ab14`: ⟨3,3,m⟩ ≥ 6m + 3 ab m = 14, gegengelesen relativ zu den genannten Eingängen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
