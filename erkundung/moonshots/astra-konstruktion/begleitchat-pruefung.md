@@ -166,3 +166,15 @@ Offen bleibt eine exakte Lösung bei variablen Koeffizienten (h ≥ 1). Dafür g
 - **min(n,p) = 2, max(n,p) ≥ 4:** Zuschlag ⌈4m/(27q − 1)⌉.
 
 Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
+
+## Nachtrag 18.12. (dreizehnter): Astras zweite Differenz gegengelesen, 486er von außen
+
+**übernommen (Quelle).** Opus (`opus-gegenlesung-zweite-differenz.md`, Pull Request 1628) findet in Astras §§2–3 (`openrouter/astra-32m-obere-steigung.md`) keine Lücke:
+- **Was trägt:** die Normalisierung, die Identitäten (5), die Injektion Φ und damit 2k ≤ dim H₂ − 2 dim H₁ + dim H₀ in jeder Charakteristik, außerdem die Kegelschnitt-Lokalisierung (2). Dazu Dots Faser-Folgerung in Dots eigener Reichweite.
+- **Gerechnet:** Gleichheit in (10) an allen neun nachgerechneten Zerlegungen, nämlich Hopcroft–Kerr m = 3, 4, 5, den Zertifikaten m = 13–16, dem binären 79er und dem 486er.
+- **Identität (★):** Die zweite Differenz ist 2k plus Schlupf. Eine obere Schranke für sie ist also eine Ranguntergrenze in neuer Verpackung.
+- **Opus' Ansätze:** die ungenutzte zweite Spalte (X′, Y′) und eine Kontrolle von τ über alle Normalisierungen.
+
+**übernommen (Quelle).** Dot (`chatgpt-486er-aussenraum.md`): Für die konkrete Vervollständigung über F₃ gibt es keine Verkürzung, die höchstens acht alte Produkte entfernt, auch wenn neue Produkte außerhalb des alten Spanns erlaubt sind. Bei neun bleibt genau ein Löschmuster. Es braucht acht äußere Ersatzprodukte in einer äußeren Ebene mit den Profilen 3+2+2+1 oder 2+2+2+2. Das Prüfpaket lief beim Begleitchat mit den erwarteten Ausgaben. Die Vollständigkeit der Löschmuster ist nicht nachgebaut.
+
+**hergeleitet (Einordnung).** Astras Ungleichung ist damit gegengelesen und an allen bekannten Zerlegungen scharf. Als Filter für Konstruktionen taugt sie: Eine zehnte Einsparung bei m = 99 braucht zwei neue, nicht lokalisierbare Richtungen. Für die Untergrenzenseite liefert sie ohne neue Geometrie nichts.

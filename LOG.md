@@ -9678,3 +9678,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfundvierzigster Teil: zweite Differenz gegengelesen, 486er von außen
+
+- **Eingegangen, Opus** (Pull Request 1628, `erkundung/moonshots/opus-gegenlesung-zweite-differenz.md`): Astras §§2–3 tragen. Das umfasst die Injektion Φ, Ungleichung (10) in jeder Charakteristik und die Kegelschnitt-Lokalisierung, dazu Dots Faser-Folgerung in ihrer Reichweite. Opus hat Gleichheit in (10) an neun Zerlegungen nachgerechnet. Seine Einschätzung: Eine Untergrenze der Steigung ergibt sich auf diesem Weg nicht ohne neue Geometrie.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/chatgpt-486er-aussenraum.md` mit Prüfpaket): Über F₃ gibt es keine Verkürzung des 486ers mit höchstens acht entfernten Produkten, auch nicht mit äußeren Produkten. Ein Neuner-Muster bleibt offen. Der Begleitchat hat das Prüfpaket ausgeführt, die Ausgaben sind wie erwartet. Nicht gegengelesen.
+- **Nachgeführt:** Lesenotiz (Nachtrag 13), `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
