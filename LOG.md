@@ -9380,3 +9380,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzehnter Teil: Opus liest den neuen Weg; Lean-Bestand; Literaturwache obere Seite; M3h-Transfer
+
+- **Pull Request 1572** (`erkundung/story/opus-gegenlesung-plus-zwei-ohne-geometrie.md`, Opus medium, Leser 1): Alle Punkte von (Q1), (Q2), Hadamard-Schritt, (T), (C), u = 0, b′ ≥ d, Schlusswiderspruch, Viererformate und Einzelkanal ⟨4,3,4⟩ tragen; kein versteckter Aufruf von (DG), (G+), S1 (7). Reparatur nur in der Eingangsliste. Fallarithmetik per Skript nachgerechnet. Neon (Leser 2) steht aus.
+- **Pull Request 1571** (`erkundung/story/lean-bestand-suche.md`, Claude Code): bilinearer Segre-Satz und Kegelform des Dimensionssatzes in Google DeepMind `formal-papers` (PaperLib, Apache-2.0, Lean v4.36.0); determinantielle Orte nur Definitionen; Kneser linear in F^N (Mirandola–Zémor Satz 3.3) nirgends, Vorlagen (Kneser für Gruppen, lineare e-Transformation, linearer Cauchy–Davenport) sparen 100–300 Zeilen. Mit dem neuen Weg ist Segre entbehrlich; der schwere Rest ist (BLOCK).
+- **Eingegangen, Gemini Deep Research** (abgelegt als `erkundung/story/gemini-dr-literaturwache-obere-seite.pdf`): ⟨4,2,17⟩ ≤ 108 und ⟨4,2,14⟩ ≤ 89 ohne besseren Fund (Literatur 109 bzw. 90, Steigung 70/11); ⟨12,4,28⟩ ≤ 898 von ZortexHQ mit 895 (Z_T) übertroffen; ⟨12,4,30⟩ = 954 Gleichstand mit cloudroom-math (ℚ); für ⟨16,4,32⟩ rechnet Gemini aus Perminovs Gleichung (6) mit dem 24-Bud-Schema ⟨2,4,8:51⟩ die Schranke 24 · 51 + 3 · 26 = 1302 < 1312 (vom Begleitchat nur die Arithmetik nachgerechnet). Fünf offene Prüflücken (gsidebottom/mat_mul, MMC-F₂-Spalte, Lille-Einzelseiten, fmm-oblique RESULTS_TABLE, ZortexHQ-Manifest) für die ChatGPT-Wache vor einer Einreichung.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/moonshots/chatgpt-m3h-ca-transfer.md`): Transfer aus dem Covering-Arrays-Projekt (Überlagerung der Zeugen). Der Zweig N = 29, d = 14 des Typs 63 + 29 bei ⟨3,3,15⟩ fällt; d = 15 und N = 28 offen. Nicht gegengelesen.
+- **Neu:** `erkundung/story/auftrag-chatgpt-block-ohne-kneser.md` (Dot).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
