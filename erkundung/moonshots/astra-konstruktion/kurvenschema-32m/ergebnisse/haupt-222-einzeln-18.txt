@@ -1,0 +1,7 @@
+start 0: |res|=5.281e-01 max|theta|=1.528e+01 nfev=3000
+start 1: |res|=6.373e-01 max|theta|=3.861e+01 nfev=517
+start 2: |res|=1.663e-01 max|theta|=7.024e+01 nfev=3000
+start 3: |res|=4.946e-01 max|theta|=1.874e+01 nfev=497
+start 4: |res|=5.269e-01 max|theta|=1.865e+01 nfev=3000
+start 5: |res|=5.289e-01 max|theta|=2.736e+01 nfev=417
+{"n": 3, "p": 2, "N": 5, "omega": 2, "g": 2, "h": 2, "lam": 0.0, "noconst": false, "unknowns": 315, "equations": 1260, "starts": 6, "seed": 18, "best_res": 0.16634585417523184, "best_maxabs": 70.23811951012682, "median_res": 0.5275138817873257, "min_res": 0.16634585417523184, "n_below_1e8": 0, "seconds": 565.7}
