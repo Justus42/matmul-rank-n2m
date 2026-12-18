@@ -9420,3 +9420,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 18.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierzehnter Teil: Literaturwache zu Astras Konstruktion
+
+- **Eingegangen, ChatGPT** (von Justus hochgeladen, abgelegt als `erkundung/moonshots/astra-konstruktion/chatgpt-literaturwache-konstruktion.md`): kein Vorläufer für die Konstruktion oder die Schranke (n+p)m + o(m) gefunden. Das ist kein Neuheitsnachweis, denn die Kapitel bei Bürgisser–Clausen–Shokrollahi waren nicht im Volltext zugänglich. Die Untergrenze des Grenzwerts folgt schon aus Yang und der Substitution R(n,p,m) ≥ R(n,p−1,m) + m. B-044 wird nur für (3,3) gebraucht. Dazu zwei eigene Ableitungen der Wache: Grenzrang (n+p)m + O(1) in positiver Charakteristik, und ein allgemeiner Übergang vom Grenzrang zum Rang mit o(m) ist falsch.
+- **Pull Request 1580** (`opus-gegenlesung-astra-konstruktion.md`, Opus medium, noch offen): Die Konstruktion trägt, über F_q schon ab q ≥ d + 1. §§3–7 tragen relativ zu den Yang-Eingängen, Dots Identität (22) ist falsch.
+- **Nachgeführt:** Lesenotiz `begleitchat-pruefung.md` (Nachtrag mit Korrektur: B-044 nur für (3,3); Substitution von Hand nachgeprüft), `erkundung/stand.yml` (neuer Eintrag `grenzwert-n-plus-p`), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
