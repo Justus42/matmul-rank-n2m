@@ -651,3 +651,12 @@ Als Punkt 6 im Bündelauftrag an Neon aufgenommen.
 - Dots lineare Verschärfung für L5/L6 (Punkt 6) war nicht im Lesestand und ist noch ungelesen.
 
 **Neu:** Dot bekommt `auftrag-chatgpt-333-unter-16.md`.
+
+## Nachtrag 18.12.2026, 08:15: ⟨3,3,m⟩ unter 16, erster Durchgang (Dot)
+
+**übernommen (Quelle)** — `chatgpt-333-unter-16.md`. Abbruch nach Abbruchregel, keiner der beiden Ränder bei m = 15 ist geschlossen. Gewonnen ist eine Strukturbeschreibung:
+- Bei Δ = 0 erzwingt die Gleichheit im Mehrschnitt ein gemeinsames Kernprofil des Schnittenbüschels an jeder Klassenebene.
+- Bei Δ = 1 ist der Spann der rohen rechten Faktoren im Ausnahmeblock genau V_K* ⊗ U* mit dim U* = 5, und u ≥ 3.
+- Ein 5×6-Büschel zeigt, dass die Kontraktionsforderung allein keinen Widerspruch gibt.
+
+Was fehlt, ist ein Brent-Schritt, der dieselben Terme in mehreren Quotienten koppelt. Weiter geht es als Moonshot M3 (Opus, rechnerisch).

@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-18T07:45+01:00"
+stand: "2026-12-18T08:15+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -296,7 +296,11 @@ auftraege:
   - { id: astra-bud-export, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "Bud-Export der Satz-A-Verfahren ins Serendipitous Product", datei: "erkundung/reye-42m/auftrag-codex-astra-bud-export.md", status: zurueck, seit: "2026-12-17", hinweis: "#1534: neun Verfahren unter Lille über das Serendipitous Product, alle nachgerechnet" }
   - { id: fable-critical-pairs, an: "Fable", modell: "Claude-App", gegenstand: "Critical Pairs und Schur-Code-Theorie für die Restprofile", datei: "erkundung/format-npm/auftrag-fable-critical-pairs.md", status: zurueck, seit: "2026-12-17", hinweis: "#1535: Klassifikation passt nicht; neuer Filter (RT)/(RI) leert L1 und L3 für m ≥ 5, falls er trägt" }
   - { id: gegenlesung-buendel-1218, an: "Antigravity", modell: "Gemini 4 Neon, Reasoning high", gegenstand: "Gebündelte Gegenlesung: (RT)/(RI), ⟨3,3,m⟩ ab 18 und 16, L6, (Q) in Char. 2", datei: "erkundung/format-npm/auftrag-antigravity-gegenlesung-buendel-1218.md", status: zurueck, seit: "2026-12-18", hinweis: "#1540: Punkte 1–5 tragen (1 mit Ergänzung beim u = 3-Profil); Punkt 6 (Dots Verschärfung) nicht enthalten, Lesestand vor der Ergänzung" }
-  - { id: 333-unter-16, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,3,m⟩ ≥ 6m + 3 unter m = 16", datei: "erkundung/format-npm/auftrag-chatgpt-333-unter-16.md", status: vergeben, seit: "2026-12-18" }
+  - { id: 333-unter-16, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,3,m⟩ ≥ 6m + 3 unter m = 16", datei: "erkundung/format-npm/auftrag-chatgpt-333-unter-16.md", status: zurueck, seit: "2026-12-18", hinweis: "Abbruch nach erstem Durchgang: beide Ränder bei m = 15 offen, Gleichheitsstruktur beschrieben (chatgpt-333-unter-16.md)" }
+  - { id: moonshot-m1, an: "ChatGPT", modell: "Abo", gegenstand: "Moonshot M1 (erkundung/moonshots/README.md)", datei: "erkundung/moonshots/auftrag-chatgpt-m1-plus-drei.md", status: vergeben, seit: "2026-12-18" }
+  - { id: moonshot-m2, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "Moonshot M2 (erkundung/moonshots/README.md)", datei: "erkundung/moonshots/auftrag-codex-astra-m2-gitterkern.md", status: vergeben, seit: "2026-12-18" }
+  - { id: moonshot-m3, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Moonshot M3 (erkundung/moonshots/README.md)", datei: "erkundung/moonshots/auftrag-opus-m3-rand-333.md", status: vergeben, seit: "2026-12-18" }
+  - { id: moonshot-m4, an: "Gemini", modell: "Deep Research", gegenstand: "Moonshot M4 (erkundung/moonshots/README.md)", datei: "erkundung/moonshots/auftrag-gemini-dr-m4-grenzsteigung.md", status: vergeben, seit: "2026-12-18" }
   - { id: astra-reye-127, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "Reye-Kerne für ⟨4,2,m⟩: 127 bei m = 20, dann 108 bei 17 und 76 bei 12", datei: "erkundung/reye-42m/auftrag-codex-astra-reye-127.md", status: zurueck, seit: "2026-12-17", hinweis: "#1523: 108 bei m = 17 (Katalog 109); bei m = 20 und 12 Defekt 1" }
   - { id: gemini-dr-reye-42m, an: "Gemini", modell: "Deep Research", gegenstand: "Literaturwache ⟨4,2,14⟩ ≤ 89, Steigung 89/14 und Methode der Reye-Kerne", datei: "erkundung/literatur/auftrag-gemini-dr-reye-42m.md", status: zurueck, seit: "2026-12-17", hinweis: "Wache für die laufende Forschung; vor einer Einreichung eigene Wache durch ChatGPT; zurück: kein Fund für ≤ 89 oder Steigung < 70/11; vier Sammellisten nicht zeilenweise gelesen (gemini-dr-reye-42m.pdf)" }
   - { id: 333-schwelle, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,3,m⟩ ≥ 6m + 3: Schwelle 148 mit (MS4)/(MM) senken", datei: "erkundung/format-npm/auftrag-chatgpt-333-schwelle.md", status: zurueck, seit: "2026-12-17", hinweis: "Dot: 6m + 3 ab m = 28 (Δ = 0 ab 18, Δ = 1 ab 28 über (MM) und neue Blockschranke, Δ = 2 ab 24); nicht gegengelesen" }
