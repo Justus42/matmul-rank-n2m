@@ -758,3 +758,9 @@ Beide haben u = 0. Neu möglich ist ein voller linker Block mit Δ = d, dessen r
 **gerechnet (Begleitchat, von Hand)** — die Arithmetik von §3.
 
 **offen** — zwei unabhängige Gegenlesungen (Opus, Neon), vergeben.
+
+## Nachtrag 18.12.2026, 11:50: Opus liest den neuen Weg; Lean-Bestand
+
+**übernommen (Quelle)** — `../story/opus-gegenlesung-plus-zwei-ohne-geometrie.md` (#1572): Der neue Weg für „plus zwei“ trägt in allen Punkten (Leser 1). Neon folgt.
+
+**übernommen (Quelle)** — `../story/lean-bestand-suche.md` (#1571): Segre läge fertig bei Google DeepMind vor, wird aber im neuen Weg nicht mehr gebraucht. Der einzige schwere Rest ist (BLOCK) mit Kneser linear; dafür gibt es keinen Lean-Code. Frage an Dot, ob der neue Weg (BLOCK) in voller Stärke braucht.

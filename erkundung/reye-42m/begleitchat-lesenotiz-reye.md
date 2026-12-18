@@ -82,3 +82,9 @@ Die drei 131er von Astra bestehen den Filter. Ein 127er ist nicht gefunden. Dots
 **gerechnet (Begleitchat)** — die zwei Kontrollverfahren ⟨4,2,8⟩ mit 51 Termen mit eigenem Prüfer (0 Verletzungen mod 10007). Das Trägerargument ist nicht gegengelesen.
 
 **offen** — Gewichte mit größeren Trägern oder mehrfach belegten Marken; andere globale Ausgangsräume.
+
+## Nachtrag 18.12.2026, 11:50: Literaturwache obere Seite (Gemini DR)
+
+**übernommen (Quelle)** — `../story/gemini-dr-literaturwache-obere-seite.pdf`: 108 und 89 bleiben ohne besseren Fund. Von den Bud-Werten ist 898 übertroffen (895), 954 nur gleichauf, und 1312 wäre nach Geminis Anwendung von Perminovs Gleichung (6) schon durch 1302 unterboten. Sechs Bud-Formate bleiben ungeschlagen, aber fünf Quellen konnten nicht vollständig gelesen werden.
+
+**offen** — ob 1302 tatsächlich aus Perminovs Formel folgt (Bud-Zerlegung prüfen); maßgebliche Wache vor einer Einreichung durch ChatGPT mit den fünf Prüflücken.
