@@ -9876,3 +9876,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebzigster Teil: Kommutator auf gewähltem Träger und Fourier-Reparatur
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt unter `erkundung/moonshots/astra-konstruktion/kommutator/`):
+  - eine Trägerformel R(⟨n,p,|S|⟩) ≤ (n+p)|S| + Σ_e c_e(S);
+  - auf dem F₅-Torus mit Strassen-Kopplung der Randkorrektur R(⟨4,4,4¹⁵⟩) ≤ 12.825.384.736;
+  - eine spektrale Kürzung;
+  - eine Grenze für gezielte Punktrekonstruktion.
+- **Nachgerechnet:** Dots Zählprüfer reproduziert alle Tabellenwerte. Die Trägerformel hat der Begleitchat in sieben kleinen Fällen als vollen Tensor geprüft: Torus und zufällige Träger, über F₃, F₅ und F₇. Die Strassen-Kopplung ist nicht als Tensor geprüft. Lesenotiz Nachtrag zwanzig.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

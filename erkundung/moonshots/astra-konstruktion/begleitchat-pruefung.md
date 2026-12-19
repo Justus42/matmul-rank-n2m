@@ -265,3 +265,36 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 - Praktisch nutzlos sind die Blöcke trotzdem. N_16 über F₅ liegt bei etwa 3,8·10¹⁰. Für kleine Fälle bleibt sie hinter Bekanntem zurück, etwa 5,3 gegen Hopcroft–Kerr 3,5 bei (2,2) über F₃.
 - Die §§2–4 (Barrieren für versetzte und gekoppelte Reparaturen, Hermite-Grenze) sind Negativaussagen. Sie sind nicht nachgerechnet und nicht gegengelesen.
 - Für das Gegenlese-Bündel vorgemerkt: §1 (Beweis), §2 (alternierender Schnitt) und §4 (Quadratrelation). Ein eigener Prior-Art-Check folgt erst danach, getrennt von dem der Schnittgeraden.
+
+## Nachtrag 19.12. (zwanzigster): Kommutator auf gewähltem Träger, Fourier-Reparatur
+
+**übernommen (Quelle).** `kommutator/chatgpt-kommutator-fourier.md` (Dot), mit Zählprüfer `kommutator/zaehlpruefer.py`.
+
+**Behauptungen.**
+- §1: Für eine beliebige projektive Stützstellenmenge S gilt R(⟨n,p,|S|⟩) ≤ (n+p)|S| + Σ_e c_e(S).
+- §2: Auf dem F₅-Torus für (4,4) sparen kantendisjunkte Strassen-Rechtecke 59.517.152 Randprodukte. Daraus folgt R(⟨4,4,4¹⁵⟩) ≤ 12.825.384.736, also Rate 11,9446.
+- §3: Die spektrale Kürzung auf höchstens sieben Nullen liefert Rate 11,9972.
+- §4: Gezielte Punktrekonstruktion kann daran fast nichts verbessern.
+
+**Nachgerechnet (Begleitchat).**
+- Dots Zählprüfer läuft. Er reproduziert alle Zahlen der Tabellen in §§2–4: 12.825.384.736, 12.532.380.924, die Raten und die Höchsteinsparungen 885.808 und 51.416.
+- §1 habe ich mit einem eigenen Prüfer vollständig nachgerechnet (`kommutator/begleitchat-traegerpruefer.py`). Er baut das Bilinearverfahren auf S auf und zerlegt den eingeschränkten Randoperator U_e per Zeilenreduktion. Dann vergleicht er den ganzen Tensor modulo q.
+- Ergebnis in allen sieben Fällen: Der Tensor ist exakt richtig. Der Rang des Randoperators ist genau Σ c_e, und die Zahl der Produkte entspricht der Formel.
+
+| Fall | S | m | Produkte | Σ c_e |
+|---|---|---|---|---|
+| (2,2), F₅ | Torus | 64 | 320 | 64 |
+| (2,2), F₃ | Torus | 8 | 48 | 16 |
+| (2,2), F₇ | Torus | 216 | 1008 | 144 |
+| (3,2), F₃ | Torus | 32 | 256 | 96 |
+| (2,2), F₅ | zufällig, 60 % | 107 | 550 | 122 |
+| (2,2), F₃ | zufällig, 50 % | 18 | 113 | 41 |
+| (3,2), F₃ | zufällig, 50 % | 179 | 1521 | 626 |
+
+**Einordnung (Begleitchat).**
+- **Ohne Strassen-Kopplung liegt der Torus genau bei Rate 12:** 8m Grundprodukte plus 4m Randprodukte. Dass die Rate unter 12 fällt, hängt also ganz an §2.
+- **§2 ist mathematisch elementar.** Auf dem Torus wirkt der Rand pro Charakter als Schalter (Potenzsummen). Die Korrektur zerfällt damit in kleine Matrixprodukte mit den aktiven Einträgen von A. Darauf darf man jedes ⟨2,2,2⟩-Verfahren anwenden.
+- **Nicht nachgerechnet ist §2 als ganzer Tensor.** Ein Test bräuchte mindestens (3,2) über F₅ mit Masken aus vier Nullen. Dots kleines Modell mit vier Koordinaten enthält keinen solchen Fall: Im Gewicht 1 gibt es dort keine Mode, deren Maske ein volles 2×2-Rechteck aktiviert.
+- **Der Abstand zu 12 ist winzig,** und die Blöcke haben etwa 10⁹ Spalten. Einen Vergleich mit Katalogwerten gibt es nicht. Der 744er der Schnittgeraden liegt bei 11,992, braucht aber |K| ≥ 17. Für F₅ ist das neu.
+- **Dots Schluss in §4 halte ich für richtig:** Schalen und Punktmessungen nicht weiter optimieren.
+- **Fürs Gegenlese-Bündel:** §1 (Faserformel) und §2 (Fourier-Schalter und Rechteckzählung). Die Untergrenze (2) in §4 gilt nur für getrennte Punktrekonstruktion.
