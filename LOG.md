@@ -9860,3 +9860,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter bleibt unverändert.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtundsechzigster Teil: Prior-Art-Check der Schnittgeraden
+
+- **Eingegangen, Gemini Deep Research** (von Justus weitergegeben; abgelegt als `erkundung/moonshots/astra-konstruktion/gdr-prior-art-schnittgeraden.pdf` mit Lesenotiz): Keine Vorwegnahme der Formel (n+p)m + C(k, h−1) für den exakten Rang. Weder lim R/m = n + p noch ein Abstand der Ordnung 1/q über F_q sind bekannt, und es gibt keine dokumentierte Verbindung zum Joints-Problem. BCS Kap. 15/18 war erneut nicht einsehbar.
+- **Hinweis:** Interplane.io Paper 68 stammt aus M. Drake Stapletons Archiv. Das ist die Stapleton-Vorarbeit von B-044, schon zitiert.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter bleibt unverändert.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunundsechzigster Teil: Projektiver Kommutator über endlichen Körpern
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt unter `erkundung/moonshots/astra-konstruktion/kommutator/`): R(⟨n,p,N_s⟩) ≤ (n+p)N_s + s·N_{s−1} über 𝔽_q für q ≥ 3, mit Steigung < n + p + s/q. Die Herleitung nutzt den Kommutator aus nilpotenter Ableitung und punktweiser Multiplikation. Dazu kommen Negativaussagen zu versetzten und gekoppelten Reparaturen sowie zu Hermite-Blöcken.
+- **Nachgerechnet:** Dots Prüfer lief. Der eigene Tensorprüfer des Begleitchats bestätigt die Konstruktion exakt in vier Fällen: (2,2) über F₃, F₅ und F₇ sowie (3,2) über F₃. Die Zahl der Produkte entspricht jeweils der Formel. Lesenotiz Nachtrag neunzehn.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
