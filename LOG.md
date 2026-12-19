@@ -9888,3 +9888,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhunderteinundsiebzigster Teil: B-044 registriert, Ivanovs Satz zum zweiten Term, Kurvenschema
+
+- **B-044 registriert** als `PALOMAR-2026-12-19-000180`, Version 1, am 19.12. um 13:41:28 UTC (Bildschirmfoto von Justus). `erkundung/stand.yml` ist nachgeführt.
+- **Eingegangen, Meldung über Ivanovs Arbeit** (von Justus weitergegeben; Lesenotiz `erkundung/literatur/begleitchat-lesung-ivanov-mmfield.md`): github.com/AIV5/mmfield @ bc810e8, „Distinguishing fields by matrix multiplication rank“. In Lean (Comparator, 14 Sätze) bewiesen sind dort für n, p ≥ 2, n + p ≥ 6:
+  - Steigung n + p über unendlichen Körpern;
+  - Körperabstand Θ(1/Q) über 𝔽_Q;
+  - zweiseitig R − (n+p)m = Θ(m^{1−1/(np−1)}) bei jedem m, über 𝔽_Q zusätzlich m/Q.
+
+  Der Begleitchat hat die Challenge-Aussagen, `formalization.yaml`, `verification.log` und die Gliederung von ExplicitBounds.md gelesen. Den Lean-Bau hat er nicht selbst ausgeführt.
+- **Einordnung:** Ivanovs erster öffentlicher Stand trägt das Commit-Datum 16.12., 22:24 MEZ. Unsere Abschnitte zu Körperabstand, Grenzwert und Schnittgeraden sind ab dem 18.12. abgelegt. Unsere oberen Konstanten sind besser: Schnittgeraden über unendlichen Körpern, Kommutator über 𝔽_q. ⟨3,2,m⟩ deckt Ivanov nicht ab.
+- **Eingegangen, Dot und Gemini:** Kurvenschema in Ordnung eins und zwei, dazu Geminis Gegenlesung mit zwei behebbaren Lücken. Für n + p ≥ 6 ist das durch Ivanovs Untergrenze überholt. Lesenotiz Nachtrag einundzwanzig.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
