@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **769.**, der nächste der **770.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **770.**, der nächste der **771.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -234,3 +234,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **19.12., 14:00:** Dot: ⟨4,4,744⟩ ≤ 8922 (Prüfer nachgerechnet), projektive Fassung h/(q−h+2), Barriere für gekoppelte Korrekturen im selben Netz; projektive Fassung braucht eigene Gegenlesung. LOG-Teil 767 (vergeben), nächster der 768.
 - **19.12., 14:30:** GDR-Prior-Art: keine Vorwegnahme der Schnittgeraden-Formel; BCS weiter offen; Interplane Paper 68 ist Stapletons Archiv (B-044-Vorarbeit). LOG-Teil 768 (vergeben), nächster der 769.
 - **19.12., 14:45:** Dots projektiver Kommutator (q ≥ 3, Steigung < n+p+s/q) abgelegt, Tensor in vier Fällen exakt nachgerechnet; §1, §2 und §4 fürs Gegenlese-Bündel. LOG-Teil 769 (vergeben), nächster der 770.
+- **19.12., 15:15:** Dots Fourier-Zwischenstand abgelegt (Torus-Rate 11,9446 über F₅ nur durch Strassen-Kopplung unter 12; Trägerformel als Tensor nachgerechnet); §1 und §2 fürs Gegenlese-Bündel. LOG-Teil 770 (vergeben), nächster der 771.
