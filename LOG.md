@@ -9818,3 +9818,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreiundsechzigster Teil: Reye-Naht, Schnittgeraden, Flip-Graph m = 10, 12
+
+- **Eingegangen, Dot** (direkt im Chat): `erkundung/reye-42m/chatgpt-reye-107-naht.md`. Eine Naht mit ein oder zwei veränderten alten Kernpaaren reicht für 89 → 107 nicht, das folgt mit Yangs R(⟨4,2,3⟩) ≥ 20. Löschungsrechnung vom Begleitchat nachgerechnet. Nicht gegengelesen.
+- **Eingegangen, Dot** (direkt im Chat): `erkundung/moonshots/astra-konstruktion/chatgpt-zweiter-term-schnittgeraden.md`. Mit einem Produkt pro Schnittgerade gilt R ≤ (n+p)m + C(k, np−2) bei m = C(k, np−1). Das ist ein Zuschlag von 1/p gegenüber Astra, über F_q ergibt sich L ≤ n + p + h/(q−h). Für Einzelterm-Korrekturen gilt eine Barriere Ω(m^{1−1/h}). Prüfer vom Begleitchat ausgeführt. Nicht gegengelesen.
+- **Eingegangen, Sonnet** (Pull Request 1649): Flip-Graph bei ⟨3,2,10⟩ und ⟨3,2,12⟩ über GF(2) und GF(3) ohne Treffer. Nur einer von sechs Blöcken lief vollständig.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

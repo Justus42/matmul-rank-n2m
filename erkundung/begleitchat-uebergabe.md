@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **762.**, der nächste der **763.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **763.**, der nächste der **764.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -227,3 +227,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **19.12., 09:00:** Sonnet #1645: Flip-Graph F₂ m = 13–15 negativ. Dot: binäres ⟨4,2,7⟩, 11 von 25 Restzuständen fallen. LOG-Teil 760 (vergeben), nächster der 761.
 - **19.12., 10:35:** Dot: binäres ⟨4,2,7⟩, neun Zustände bleiben; Gleichheitszustand auf (5,5,6) mit 716 Mustern reduziert (Anhänge nachgerechnet). LOG-Teil 761 (vergeben), nächster der 762.
 - **19.12., 10:50:** Dot: Reye-89-Praxispilot negativ (kein Crossover bis Grad 511), geparkt. LOG-Teil 762 (vergeben), nächster der 763.
+- **19.12., 13:25:** Dot: Reye-Naht 89 → 107 (kleine Naht fällt); Schnittgeraden-Konstruktion (Zuschlag 1/p von Astras, nachgerechnet). Sonnet #1649: Flip-Graph m = 10, 12 ohne Treffer. LOG-Teil 763 (vergeben), nächster der 764.
