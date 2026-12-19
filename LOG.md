@@ -9811,3 +9811,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzweiundsechzigster Teil: Reye-89 Praxispilot
+
+- **Eingegangen, Dot** (direkt im Chat; abgelegt unter `erkundung/reye-42m/praxispilot/`): Reye-89 gegen zweimal AlphaEvolve-45 für ⟨4,2,14⟩ über F₅[x]. Beide Schemata sind korrekt, aber Reye braucht nach Greedy 1174 statt 300 Additionen und 533 Skalierungen. Bis Grad 511 gibt es keinen Crossover, Reye ist rund 12 % langsamer. Praxis-Optimierung geparkt, Reye nur theoretisch weiter. Brent-Prüfung und Zählungen hat der Begleitchat nachgerechnet, die Zeiten nicht.
+- **Nachgeführt:** Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
