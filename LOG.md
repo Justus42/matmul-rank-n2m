@@ -9845,3 +9845,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechsundsechzigster Teil: Schnittgeraden gegengelesen
+
+- **Eingegangen, Antigravity (Helium, Reasoning high)** (Pull Request 1653, `erkundung/moonshots/astra-konstruktion/antigravity-gegenlesung-schnittgeraden.md`): Alle vier Prüfpunkte tragen, auch in Charakteristik 2 und mit t = 0: Dualbasen-Identität (1), Blockidentität mit Vorzeichen, Produktzählung pm + nm + C(k, h−1) und Wiederholungsschluss mit k = q. Nicht gelesen wurden Chao–Yu, §3 und die Literaturabgrenzung.
+- **Nachgeführt:** `erkundung/stand.yml` (Schnittgeraden jetzt gegengelesen), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
