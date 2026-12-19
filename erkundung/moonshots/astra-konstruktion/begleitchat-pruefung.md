@@ -315,3 +315,20 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 - **Für n + p ≥ 6 ist die Frage durch Ivanovs Lean-Untergrenze erledigt.** Die gilt für jedes m: R − (n+p)m ≥ m^{1−1/(np−1)}/(40np)⁶ (siehe `erkundung/literatur/begleitchat-lesung-ivanov-mmfield.md`). Ein Kurvenschema mit beschränktem Überschuss ist damit allgemein ausgeschlossen, nicht nur in Fables Ansatz.
 - **Eigenständig bleibt nur der Randfall (3,2).** Dort liegt die obere Steigung aber ohnehin bei 54/11 < 5, sodass ein Schema mit n + p Blättern keine Verbesserung bringen würde.
 - **Empfehlung:** Dot die beiden Korrekturen nicht nachziehen lassen. Die Datei bleibt abgelegt als Prosa mit Geminis Befund.
+
+## Nachtrag 19.12. (zweiundzwanzigster): Lokale Tausche am 482er
+
+**übernommen (Quelle).** `../schnitt-486/chatgpt-482er-tauschbarriere.md` (Dot), Prüfpaket in `../schnitt-486/chatgpt-482er-pruefpaket/`.
+
+**Behauptung.**
+- Ausgangspunkt ist das feste 482er-Zertifikat für ⟨3,2,98⟩ über F₃.
+- Werden bis zu sechs Produkte gestrichen, gibt es keinen kürzeren Ersatz.
+- Bei sieben gestrichenen Produkten bleiben für einen Außenumbau drei Ausgabepakete. Alle drei fallen: Der Paargraph hat jeweils dieselbe Sechserclique, und die gemeinsame Nebenklasse hat Lösungsdimension 15, im Zielquotienten aber Rang 0.
+- Offen bleiben reine 7→6-Tausche im alten Produktraum, größere Umbauten, andere Starts und andere Körper.
+
+**Nachgerechnet (Begleitchat).**
+- Die `terms` in `input.json` stimmen mit `chatgpt-matmul-3-2-98-482-gf3.json` im Repo überein.
+- Ich habe `run.sh` in einer Kopie des Pakets laufen lassen. Die Prüfsummen sind in Ordnung, und alle Sollzahlen werden reproduziert: 74.189.440 vorzeichenbehaftete Tripel ohne Nullsignatur, 86 Sechserkreise, 11.011 Geraden, davon 119 zulässig (Ränge 70/37/9/3), die Faserränge aus §2 und Lösungsdimension 15 bei Differenzdimension 0 in allen drei Paketen.
+- Das ist eine Reproduktion mit Dots eigenen Programmen, keine unabhängige Nachrechnung.
+
+**Einordnung.** Ein Negativbefund für lokale Suche am 482er. Die übertragbare Methode ist der Dreischritt Ausgabe-Matroid → Paargraph → gemeinsame Nebenklasse.

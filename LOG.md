@@ -9903,3 +9903,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzweiundsiebzigster Teil: Lokale Tausche am 482er
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt unter `erkundung/moonshots/schnitt-486/`): Am festen 482er für ⟨3,2,98⟩ über F₃ gibt es bis zu sechs gestrichenen Produkten keinen kürzeren Ersatz. Bei sieben fallen alle drei verbleibenden Außenpakete. Kein 481er.
+- **Nachgerechnet:** Das Prüfpaket (`run.sh`) wurde vom Begleitchat in einer Kopie ausgeführt und reproduziert alle Sollzahlen. Das ist keine unabhängige Nachrechnung. Lesenotiz Nachtrag zweiundzwanzig.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
