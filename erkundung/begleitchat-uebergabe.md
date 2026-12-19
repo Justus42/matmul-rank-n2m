@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **765.**, der nächste der **766.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **766.**, der nächste der **767.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -230,3 +230,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **19.12., 13:25:** Dot: Reye-Naht 89 → 107 (kleine Naht fällt); Schnittgeraden-Konstruktion (Zuschlag 1/p von Astras, nachgerechnet). Sonnet #1649: Flip-Graph m = 10, 12 ohne Treffer. LOG-Teil 763 (vergeben), nächster der 764.
 - **19.12., 13:35:** Schnittgeraden k = q (Steigung ≤ n + p + h/(q−h+1)), nachgerechnet; Geminis Gegenlesung abgelegt; Einseiter bleibt bis Gegenlesung und Prior-Art-Check. LOG-Teil 764 (vergeben), nächster der 765.
 - **19.12., 13:45:** Gegenlesung Schnittgeraden an Antigravity (Helium high), Prior-Art-Check an Gemini Deep Research. LOG-Teil 765 (vergeben), nächster der 766.
+- **19.12., 13:50:** Helium #1653: Schnittgeraden §§1–2 und k = q tragen. Prior-Art-Check (GDR) läuft noch. LOG-Teil 766 (vergeben), nächster der 767.
