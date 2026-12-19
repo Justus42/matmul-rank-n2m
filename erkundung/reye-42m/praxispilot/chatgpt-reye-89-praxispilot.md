@@ -25,4 +25,4 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 ## Nachrechnung (Begleitchat)
 
-**gerechnet.** Am 19.12. lief `pilot.py` aus dem ZIP (abgelegt in diesem Ordner, ohne die 89er-Kopie: sie ist byte-gleich mit der Repo-Datei bei ae8d46f). Die Brent-Prüfung beider Schemata ist bestanden. Die Zählungen nach Greedy stimmen: Reye 50 + 273 + 851 = 1174 Additionen und 165 + 368 = 533 Skalierungen, die 90er-Kachelung 36 + 80 + 184 = 300 Additionen. Die Zeitmessungen sind nicht wiederholt.
+**gerechnet.** Am 19.12. lief `pilot.py` aus dem ZIP (abgelegt in diesem Ordner, ohne die 89er-Kopie: ihre Terme stimmen mit der Repo-Datei bei ae8d46f überein, nur die Metadaten unterscheiden sich). Die Brent-Prüfung beider Schemata ist bestanden. Die Zählungen nach Greedy stimmen: Reye 50 + 273 + 851 = 1174 Additionen und 165 + 368 = 533 Skalierungen, die 90er-Kachelung 36 + 80 + 184 = 300 Additionen. Die Zeitmessungen sind nicht wiederholt.
