@@ -9982,3 +9982,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtzigster Teil: Binäres ⟨3,2,13⟩, Restgeraden-Pilot und Wang-Atlas
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt unter `erkundung/moonshots/3213-fanokern/`): ein Restgeraden-Pilot am isolierten gleichparigen Dreier. Er findet sechs Restgeraden. Das Profil 1+1+1 fällt lokal, Zeugen mit einer Richtung und mit 2+1 bleiben. Damit ist kein 64er-Profil ausgeschlossen.
+- **Nachgerechnet:** Der Prüfer wurde vom Begleitchat ausgeführt (Ausgabe abgelegt).
+- **Wang-Atlas (Dots Vorschlag im Chat):** Schnittschranken nach Klassen linker Unterräume, nach dem Vorbild von arXiv:2612.19539. Der Begleitchat hat die Zählung nachgerechnet: 2825 Unterräume, 31 Klassen unter GL₃(F₂) × GL₂(F₂). Gefüllt wird der Atlas erst nach der Gegenlesung.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
