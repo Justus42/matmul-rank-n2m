@@ -9962,3 +9962,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtundsiebzigster Teil: Binäres ⟨3,2,13⟩, Zwölferrand und fester Ausnahmeblock
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt unter `erkundung/moonshots/3213-fanokern/`):
+  - Zwölferrand: höchstens elf Ausnahmeterme im quadratischen Fall. Dazu hat der Autor die Lean-Signaturen im Quelltext geprüft.
+  - Fester Ausnahmeblock: Bewegliche Ausnahmegeraden spalten vollständig, womit der Zwölferrand für diesen Zweig überholt ist. Im festen Block fallen Rang-eins-Dreier, Zweifaser- und gemischtparige Defekte. Gleichparige Dreier sind auf eine Nachbarrichtung beschränkt.
+  - 64 ≤ R ≤ 65 bleibt.
+- **Nachgerechnet:** Beide Prüfer wurden vom Begleitchat ausgeführt (Ausgaben abgelegt), alle Zählungen stimmen. Die Herleitungen sind nicht gegengelesen. Lesenotiz-Nachtrag in `begleitchat-lesenotiz.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

@@ -34,3 +34,34 @@ Geminis Einwand ist für künftige Läufe berechtigt (s ≥ 7, andere Profile). 
 - Das ist eine Reproduktion mit Dots Programm. Die Herleitungen in §§1–2, die Normierung der Ausnahmegeraden (§3) und die Gleichheitsidentität (§4) sind nicht gegengelesen.
 
 **Einordnung.** Für alle sieben Profile gibt es jetzt eine Normalform: Paarstruktur oder eine lokalisierte Ausnahme. Ausgeschlossen ist noch keine der drei Gradklassen. Fürs Gegenlese-Bündel vorgemerkt: §1 und §2 (Defektzerlegung, Ausnahmegerade) sowie §4 (L_t F⁻¹ R_u).
+
+## Nachtrag 19.12. (zweiter): Zwölferrand und fester Ausnahmeblock
+
+**übernommen (Quelle).**
+- `chatgpt-3213-hankel-rand-zwoelf.md` mit `fanokern-hankel-gleichheit.js` (Dot).
+- `chatgpt-3213-fester-ausnahmeblock.md` mit `fanokern-fester-rest.js` (Dot).
+
+**Behauptungen.**
+- **Zwölferrand.** Im quadratischen Fall gibt es höchstens elf Ausnahmeterme. Bei zwölf Termen lägen alle Paare und Dreier in einer Ebene. Das gibt w ≤ 8, die Überdeckung verlangt aber w ≥ 10.
+- **Dot hat die Lean-Signaturen geprüft.** Er hat FamFrame, Fam3K1–K3, Fam3J30, S8KppAnwendung und YangN3Teil3 im Quelltext gelesen. Danach sind sie parametrisch in der Länge, also nicht auf 63 fixiert. Das ist eine Prüfung durch den Autor selbst, keine unabhängige.
+- **Fester Ausnahmeblock.**
+  - Quadratisch und linear bewegliche Ausnahmegeraden spalten vollständig. Damit ist der Zwölferrand für den echten Nichtmodulzweig überholt, wie Dot selbst schreibt.
+  - Reine Rang-eins-Dreier spalten auf.
+  - Defekte über höchstens zwei Rang-zwei-Fasern und über gemischtparige Dreier fallen.
+  - Ein isolierter gleichpariger Dreier erlaubt Nachbarprodukte nur in einer der drei äußeren Richtungen.
+
+**Nachgerechnet (Begleitchat).** Beide Prüfer habe ich ausgeführt, die Ausgaben sind abgelegt.
+- **`fanokern-hankel-gleichheit.js`:** Exit 0. Die Paare (1,2,3), (4,1,3), (5,1,2) und die Dreier u ∈ {1, 4, 5} stimmen mit dem Bericht.
+- **`fanokern-fester-rest.js`:** Exit 0.
+  - Das Kontrollmodell hat die Dimensionen 5, 6, 7.
+  - Von den 20 Tripeln bleiben die zwei gleichparigen.
+  - Von 67 Quotienten sind 54 zulässig, jeweils mit Dimension 5 und drei Produkten.
+  - Die Nachbarzählungen summieren sich zu 15.282, davon 972 direkte Flips und 486 bedingte.
+  - Die verbleibende Ausgabebelegung je äußerer Richtung ist 53, 30, 0.
+
+Das sind Reproduktionen mit Dots Programmen. Die Herleitungen sind nicht gegengelesen.
+
+**Einordnung.**
+- Der bewegliche Zweig ist laut Dot erledigt; er fällt in den Modulzweig zurück.
+- Offen bleiben der feste Ausnahmeblock mit gleichparigen Dreiern und genau einer besetzten Nachbarrichtung, gekoppelte Relationen und die gepaarten Modulprofile (siehe s ≥ 7 im Gleichlastfall).
+- Weil die Kette sehr lang geworden ist, soll vor weiteren Schritten eine unabhängige Gegenlesung der Grundlage laufen.
