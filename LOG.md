@@ -9804,3 +9804,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhunderteinundsechzigster Teil: binäres ⟨4,2,7⟩, Endpunkträume
+
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/n2n/chatgpt-427-binaer-endpunkte.md`): Über F₂ fallen weitere fünf Restzustände durch den quadratischen Frobenius-Rang, es bleiben neun. Im Gleichheitszustand (6,9,15,0,1) zerfällt der Produktraum in drei Endpunkträume, Rang 4 ist ausgeschlossen, übrig bleibt nur der Typ (5,5,6) mit 716 rechten Mustern. Ein exakter Rang-44-Test pro Tripel ist formuliert, aber noch nicht angewandt. Der Begleitchat hat die Anhänge ausgeführt (816/716, 24, 38). Nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
