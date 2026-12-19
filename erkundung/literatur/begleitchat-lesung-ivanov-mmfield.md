@@ -34,3 +34,9 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - Den Dachsatz nicht unverändert einreichen.
 - Eine Einreichung zu Schnittgeraden oder Kommutator ginge nur noch als Verbesserung der **Konstanten** mit Bezug auf Ivanov.
 - Vorher muss die maßgebliche Literaturwache bei ChatGPT laufen. Ivanovs §§5–7 sollte vorher jemand gegen die Lean-Aussagen lesen.
+
+**Nachtrag (Präzisierung nach Dot, 19.12.).**
+- **Gleiche volle Binomialbreite m = C(k, np−1):** Ivanovs Leibniz- und Interpolationsbau (wie bei Astra) braucht min(n,p)·C(k, np−2) Zusatzprodukte, die Schnittgeraden nur C(k, np−2). Der saubere Gewinn der Konstruktion ist also der Faktor **min(n,p)** im Zusatzterm.
+- **Der größere Faktor min(n,p)·(h!)^{1/h}** misst nur den Abstand zu Ivanovs ausgewiesener, grob zusammengefasster Konstante, die bei jedem m gilt.
+- **Für einen Einseiter** ist der Faktor min(n,p) die belastbare Aussage.
+- Dots Einordnung liegt unter `chatgpt-einordnung-ivanov.md`.
