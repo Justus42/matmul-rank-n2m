@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **772.**, der nächste der **773.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **773.**, der nächste der **774.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -237,3 +237,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **19.12., 15:15:** Dots Fourier-Zwischenstand abgelegt (Torus-Rate 11,9446 über F₅ nur durch Strassen-Kopplung unter 12; Trägerformel als Tensor nachgerechnet); §1 und §2 fürs Gegenlese-Bündel. LOG-Teil 770 (vergeben), nächster der 771.
 - **19.12., 16:10:** B-044 registriert (PALOMAR-2026-12-19-000180). Ivanovs mmfield löst die Ordnung des zweiten Terms in Lean (Lesenotiz unter erkundung/literatur/); Dachsatz nicht unverändert einreichen, eigene Hebel: obere Konstanten (Schnittgeraden, Kommutator) und ⟨3,2,m⟩. Kurvenschema abgelegt, überholt. LOG-Teil 771 (vergeben), nächster der 772.
 - **19.12., 16:30:** Dots 482er-Tauschbarriere abgelegt (bis 6 Streichungen kein Ersatz, 7er-Außenpakete fallen; Prüfpaket reproduziert). LOG-Teil 772 (vergeben), nächster der 773.
+- **19.12., 16:45:** Dots Schnitte des Pappus-64ers abgelegt (kein 49er an den fünf minimalen Schnitten über F₃; ohne Programm, nicht nachgerechnet). LOG-Teil 773 (vergeben), nächster der 774.

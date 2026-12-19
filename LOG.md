@@ -9911,3 +9911,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreiundsiebzigster Teil: Schnitte des Pappus-64ers
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt unter `erkundung/moonshots/pappus64-schnitte/`): Über F₃ sind die minimalen vollen Schnittspannen des Pappus-64ers für m = 12, 11, 10 gleich 60, 55, 50. In den fünf 50er-Schnitträumen gibt es keinen 49er, auch nicht mit bis zu vier Außenprodukten. 49 ≤ R(⟨3,2,10⟩) ≤ 50 bleibt.
+- **Nicht nachgerechnet:** Dot hat kein Programm mitgeliefert.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
