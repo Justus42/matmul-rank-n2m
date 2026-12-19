@@ -1,0 +1,39 @@
+## K1 naiv m=3 -> 15 (GF(2))
+[0.0s] new best r=15 (flips 7881, plus 0) violated=0
+end: start=18 best=15 flips=7881 plus=0 reductions=3 restarts=0 time=0.0s rate=1539148/s
+## K2 startpunkte-f2/m13-gf2-hk3+hk3+hk3+hk4.txt plus-Zug+Verwischen, seed 1, Ziel 65
+after initial sweep r=66
+[4.2s] new best r=65 (flips 6589294, plus 64) violated=0
+end: start=65 best=65 flips=6589294 plus=64 reductions=61 restarts=1 time=4.2s rate=1555308/s
+## K2 startpunkte-f2/m13-gf2-hk3+hk3+hk3+hk4.txt plus-Zug+Verwischen, seed 2, Ziel 65
+control start r=65 violated=0
+after initial sweep r=65
+end: start=65 best=65 already after sweep
+## K2 startpunkte-f2/m13-gf2-hk3+hk3+hk3+hk4.txt plus-Zug+Verwischen, seed 3, Ziel 65
+control start r=65 violated=0
+after initial sweep r=65
+end: start=65 best=65 already after sweep
+## K2 startpunkte-f2/m14-gf2-hk3+hk3+hk3+hk5.txt plus-Zug+Verwischen, seed 1, Ziel 70
+after initial sweep r=71
+[18.4s] new best r=70 (flips 23928175, plus 150) violated=0
+end: start=70 best=70 flips=23928175 plus=150 reductions=138 restarts=4 time=18.4s rate=1299279/s
+## K2 startpunkte-f2/m14-gf2-hk3+hk3+hk3+hk5.txt plus-Zug+Verwischen, seed 2, Ziel 70
+control start r=71 violated=0
+after initial sweep r=70
+end: start=70 best=70 already after sweep
+## K2 startpunkte-f2/m14-gf2-hk3+hk3+hk3+hk5.txt plus-Zug+Verwischen, seed 3, Ziel 70
+control start r=71 violated=0
+after initial sweep r=70
+end: start=70 best=70 already after sweep
+## K2 startpunkte-f2/m15-gf2-hk3+hk3+hk3+hk3+hk3.txt plus-Zug+Verwischen, seed 1, Ziel 75
+after initial sweep r=76
+[60s] r=79 best=76 flips=89050906 plus=326 red=283 restarts=13 violated=0
+end: start=75 best=76 flips=89050906 plus=326 reductions=283 restarts=13 time=60.2s rate=1479000/s
+## K2 startpunkte-f2/m15-gf2-hk3+hk3+hk3+hk3+hk3.txt plus-Zug+Verwischen, seed 2, Ziel 75
+control start r=75 violated=0
+after initial sweep r=75
+end: start=75 best=75 already after sweep
+## K2 startpunkte-f2/m15-gf2-hk3+hk3+hk3+hk3+hk3.txt plus-Zug+Verwischen, seed 3, Ziel 75
+control start r=75 violated=0
+after initial sweep r=75
+end: start=75 best=75 already after sweep
