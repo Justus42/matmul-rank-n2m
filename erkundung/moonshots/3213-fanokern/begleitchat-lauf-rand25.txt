@@ -1,0 +1,9 @@
+Erster Rand: {"d":13,"r":25,"viable":[{"g":12,"t":5,"e":0},{"g":12,"t":6,"e":0}]}
+exit 0
+Erster Rand: {"d":13,"r":25,"viable":[{"g":12,"t":5,"e":0},{"g":12,"t":6,"e":0}]}
+Rechte Quotienten: 32 neue Zwei-Nachbar-Ausschlüsse: 12960
+
+real	0m1.475s
+user	0m1.547s
+sys	0m0.044s
+exit 0
