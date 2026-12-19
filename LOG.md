@@ -9836,3 +9836,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter `palomar-einseiter-koerperabstand.md` bleibt unverändert.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfundsechzigster Teil: Gegenlesung und Prior-Art-Check zu den Schnittgeraden
+
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/astra-konstruktion/auftrag-antigravity-gegenlesung-schnittgeraden.md` an Antigravity (Helium, Reasoning high). Gegengelesen werden Identität (1), das Vorzeichen der Blockidentität, die Produktzählung und die k = q-Fassung, dazu ein eigener Fall in Charakteristik 2.
+- **Neu, auf Wunsch von Justus:** `erkundung/moonshots/astra-konstruktion/auftrag-gdr-prior-art-schnittgeraden.md` an Gemini Deep Research. Prior-Art-Check zur konkreten Formel für exakten Rang, streng getrennt von Grenzrang. Die maßgebliche Literaturwache vor einer Einreichung bleibt bei ChatGPT.
+- **Kontext:** Dot forscht parallel weiter, Richtung Korrekturen mit Aufhebung zwischen verschiedenen linken Richtungen. Dazu meldet er eine Verdünnung nach Kruskal–Katona (⟨4,4,744⟩ ≤ 8922), bisher nur im Chat.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
