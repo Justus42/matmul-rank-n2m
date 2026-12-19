@@ -176,3 +176,7 @@ if __name__=="__main__":
 **gerechnet.** Der Prüfer lief am 19.12. unverändert. Alle fünf Blockidentitäten modulo 101 bestanden, die Tupel sind wie angegeben, ebenso die Vergleichszeilen (4,2,26), (4,4,18) und (4,4,19). Von Hand nachgerechnet: (4,2,8) ergibt 6 · 8 + C(8,6) = 76.
 
 **Einordnung (Begleitchat).** Die neue Obergrenze L_{F_q} ≤ n + p + h/(q − h) mit h = np − 1 schlägt die symmetrisierte Astra-Schranke n + p + min(n,p)·h/q genau dann, wenn q > h·min(n,p)/(min(n,p) − 1) ist, also bei großem q. Der Einseiter behauptet keine Optimalität der Konstanten und bleibt damit gültig. Die Herleitung §§1 und 3 ist nicht gegengelesen.
+
+## Prüfvermerk zur Gegenlesung (Begleitchat)
+
+Geminis Gegenlesung liegt in `gemini-gegenlesung-schnittgeraden-reye107.md`. Die Ergänzung k = q (t-Parameter, t = 0 erlaubt) ist in `schnittgeraden-ergaenzung-k-gleich-q.md` abgelegt und dort über F₃ bis F₁₁ nachgerechnet.

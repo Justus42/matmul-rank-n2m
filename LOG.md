@@ -9827,3 +9827,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierundsechzigster Teil: Schnittgeraden mit k = q
+
+- **Eingegangen, Gemini** (App, von Justus weitergegeben; abgelegt als `erkundung/moonshots/astra-konstruktion/gemini-gegenlesung-schnittgeraden-reye107.md`): Beide Berichte von Dot halten. Gemini schlägt k = q vor (Punkt im Unendlichen), verweist auf das Joints-Theorem (Yu–Zhao) und empfiehlt einen Prior-Art-Check.
+- **Eingegangen, Dot** (im Chat; abgelegt als `schnittgeraden-ergaenzung-k-gleich-q.md`): t-Parameter mit t = 0 ergeben über F_q bei q ≥ h die Steigung ≤ n + p + h/(q−h+1). Nach Chao–Yu ist die Konstruktion in der Geradenklasse exakt optimal. Dots Empfehlung: Den Einseiter erst nach Gegenlesung und Prior-Art-Check umstellen, den Einreichungsumfang jetzt nicht ändern.
+- **Nachgerechnet vom Begleitchat:** die t-Fassung mit eigenem Programm über F₃, F₅, F₇ und F₁₁, Dualität und alle Blockkoeffizienten, ohne Verletzung.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter `palomar-einseiter-koerperabstand.md` bleibt unverändert.
