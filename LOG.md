@@ -9852,3 +9852,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Schnittgeraden jetzt gegengelesen), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebenundsechzigster Teil: Schnittgeraden 744 und projektive Fassung
+
+- **Eingegangen, Dot** (direkt im Chat; abgelegt unter `erkundung/moonshots/astra-konstruktion/schnittgeraden-744/` mit Daten und Prüfern): R(⟨4,4,744⟩) ≤ 8922 über jedem Körper mit mindestens 17 Elementen, gegenüber 8928 für die reine 48er-Kachelung. Die projektive Fassung mit allen q + 1 Parametern ergibt über F_q die Steigung ≤ n + p + h/(q−h+2) für q ≥ h − 1. Barriere: Im selben Netz und bei derselben Grundoperation brauchen auch gekoppelte Korrekturen mindestens C(k−1, h−1) Produkte.
+- **Nachgerechnet vom Begleitchat:** beide Prüfer über F₁₇, F₁₉ und F₂₃, mit gleichen Ausgaben wie in `prueflauf.jsonl`. Projektive Fassung und Barriere sind nicht gegengelesen (#1653 deckt nur die t-Fassung ab).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter bleibt unverändert.
