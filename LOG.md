@@ -9931,3 +9931,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Marke gerechnet), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfundsiebzigster Teil: Binäres ⟨3,2,13⟩, Fano-Kern; Methodenradar 3-Netze
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt als `erkundung/moonshots/chatgpt-3213-binaer-14er-fanokern.md`): Ein hypothetischer binärer 64er hat nach Yang-Normierung eines von sieben Profilen. In den zwei Profilen mit dim K″ = 39 folgt die Paarform (25 Paare, 14 Rang-zwei-Kernterme) mit einem exakten 14er-Kerntest. Auf jeder Fano-Geraden liegen höchstens vier Kernterme; es bleiben 62 Bahnen. 64 ≤ R ≤ 65 bleibt.
+- **Nachgerechnet:** Der Begleitchat hat Dots Zählprüfer ausgeführt (sieben Profile, 6623, 70, 62). Die Herleitungen sind nicht gegengelesen.
+- **Eingegangen, Gemini:** Methodenradar zu 3-Netzen, Kubiken und Matroid-Realisierbarkeit, abgelegt als `erkundung/radar/gemini-radar-3-netze-2026-12-19.md`. Das Neun-Punkte-Netz (Hesse) ist schon geprüft; unerprobt sind Kirkman und Steiner.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
