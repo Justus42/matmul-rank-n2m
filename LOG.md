@@ -9940,3 +9940,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechsundsiebzigster Teil: Binäres ⟨3,2,13⟩, Fano-Schnitte und Farbräume
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt unter `erkundung/moonshots/3213-fanokern/`): Im gesättigten 14er-Kern sind die 21 paarweisen Rechtsraumschnitte direkt. Im Gleichlastfall mit sieben Rang-9-Punkten gilt s ≥ 7; das prüft `fanokern-check.js` erschöpfend für s ≤ 6. Für s = 7 gibt es nur einen begrenzten Stichprobenlauf.
+- **Eingegangen, Gemini (App):** Gegenlesung von Bericht und Code; Einwand zu r < 13.
+- **Nachgerechnet:** Der Begleitchat hat beide Läufe ausgeführt (Ausgaben abgelegt), alle Asserts bestehen. Laut Ausgabe berührt Geminis Einwand den Lauf für s ≤ 6 nicht (`actual-rank` 0, `passGeom` 0). Lesenotiz in `begleitchat-lesenotiz.md`.
+- **Zwischenstand Dot (nur Chat, nicht abgelegt):** Der Paarzwang lässt sich mit Ausnahmeblöcken auf drei der fünf ungesättigten Profile ausdehnen. Danach bleiben mindestens 22 bzw. 19 Paare und mindestens 11 bzw. 8 Diagonalrichtungen für k = 40 bzw. 41. Das ist nicht gegengelesen. Die zwei Profile ohne Modulgleichheit sind in Arbeit.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
