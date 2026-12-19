@@ -9796,3 +9796,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechzigster Teil: Flip-Graph über F₂ und binäres ⟨4,2,7⟩
+
+- **Eingegangen, Sonnet** (Pull Request 1645, `erkundung/flipgraph-m10/bericht-f2-m13-15.md`): Die Flip-Graph-Suche über GF(2) bei ⟨3,2,13⟩, ⟨3,2,14⟩, ⟨3,2,15⟩ blieb negativ. Nach je 16 bis 20 Mrd. Flips fand sie kein Verfahren unter 65, 70 bzw. 75. Die Kontrolle bei m = 15 (Seed 1) ist nicht bestanden, die Suchparameter wurden nicht variiert. Der Bericht bestimmt keinen Rang.
+- **Eingegangen, Dot** (Auftrag direkt im Chat; abgelegt als `erkundung/n2n/chatgpt-427-binaer-frobenius.md`): Über F₂ hat jeder nichttriviale Stern eines hypothetischen 44ers für ⟨4,2,7⟩ Rang mindestens 4. Damit fallen elf der 25 Restzustände aus Opus' Liste, 14 bleiben. Prosa, nicht gegengelesen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
