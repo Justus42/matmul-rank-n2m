@@ -1,0 +1,18 @@
+start /home/user/matmul-rank-n2m/erkundung/flipgraph-m10/start/m12-gf3-4x3.txt m=12 P=3 r=60 violated=0 seed=204
+after initial sweep r=60
+[60s] r=63 best=60 flips=104948349 plus=52 red=46 restarts=1 violated=0
+[120s] r=63 best=60 flips=210080231 plus=94 red=82 restarts=3 violated=0
+[180s] r=63 best=60 flips=314571441 plus=116 red=101 restarts=4 violated=0
+[240s] r=63 best=60 flips=418211749 plus=172 red=151 restarts=6 violated=0
+[300s] r=63 best=60 flips=524240695 plus=259 red=232 restarts=8 violated=0
+[360s] r=63 best=60 flips=631349971 plus=296 red=266 restarts=9 violated=0
+[421s] r=63 best=60 flips=737069931 plus=377 red=341 restarts=11 violated=0
+[481s] r=63 best=60 flips=841847958 plus=424 red=382 restarts=13 violated=0
+[541s] r=63 best=60 flips=946374454 plus=440 red=395 restarts=14 violated=0
+[601s] r=63 best=60 flips=1050228959 plus=479 red=428 restarts=16 violated=0
+[661s] r=63 best=60 flips=1151752160 plus=525 red=468 restarts=18 violated=0
+[721s] r=63 best=60 flips=1252395160 plus=559 red=499 restarts=19 violated=0
+[781s] r=63 best=60 flips=1350220536 plus=607 red=541 restarts=21 violated=0
+[841s] r=63 best=60 flips=1452433665 plus=661 red=592 restarts=22 violated=0
+[902s] r=63 best=60 flips=1554058940 plus=734 red=659 restarts=24 violated=0
+[962s] r=63 best=60 flips=1657196807 plus=752 red=671 restarts=26 violated=0

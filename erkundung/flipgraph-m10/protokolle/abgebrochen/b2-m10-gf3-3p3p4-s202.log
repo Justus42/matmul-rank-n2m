@@ -1,0 +1,2 @@
+start /home/user/matmul-rank-n2m/erkundung/flipgraph-m10/start/m10-gf3-3p3p4.txt m=10 P=3 r=50 violated=0 seed=202
+after initial sweep r=50

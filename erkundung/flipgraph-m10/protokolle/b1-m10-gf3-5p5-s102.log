@@ -1,0 +1,32 @@
+start /home/user/matmul-rank-n2m/erkundung/flipgraph-m10/start/m10-gf3-5p5.txt m=10 P=3 r=50 violated=0 seed=102
+after initial sweep r=50
+[60s] r=53 best=50 flips=140205919 plus=96 red=87 restarts=2 violated=0
+[120s] r=53 best=50 flips=289522526 plus=219 red=201 restarts=5 violated=0
+[180s] r=53 best=50 flips=440557685 plus=255 red=231 restarts=7 violated=0
+[240s] r=53 best=50 flips=590655161 plus=338 red=305 restarts=10 violated=0
+[300s] r=53 best=50 flips=737322130 plus=464 red=422 restarts=13 violated=0
+[360s] r=53 best=50 flips=888309549 plus=495 red=447 restarts=15 violated=0
+[420s] r=53 best=50 flips=1035693567 plus=575 red=518 restarts=18 violated=0
+[480s] r=53 best=50 flips=1181476683 plus=703 red=637 restarts=21 violated=0
+[541s] r=53 best=50 flips=1331751760 plus=735 red=663 restarts=23 violated=0
+[601s] r=53 best=50 flips=1482148134 plus=809 red=728 restarts=26 violated=0
+[661s] r=53 best=50 flips=1636313853 plus=942 red=852 restarts=29 violated=0
+[721s] r=50 best=50 flips=1779434056 plus=1043 red=947 restarts=32 violated=0
+[781s] r=53 best=50 flips=1921761710 plus=1128 red=1023 restarts=34 violated=0
+[841s] r=53 best=50 flips=2065562060 plus=1241 red=1127 restarts=37 violated=0
+[901s] r=53 best=50 flips=2215585567 plus=1318 red=1195 restarts=40 violated=0
+[961s] r=53 best=50 flips=2367755517 plus=1381 red=1252 restarts=42 violated=0
+[1021s] r=53 best=50 flips=2511481053 plus=1450 red=1312 restarts=45 violated=0
+[1081s] r=53 best=50 flips=2658854070 plus=1490 red=1343 restarts=48 violated=0
+[1141s] r=53 best=50 flips=2807463782 plus=1522 red=1369 restarts=50 violated=0
+[1201s] r=53 best=50 flips=2952647137 plus=1654 red=1492 restarts=53 violated=0
+[1261s] r=53 best=50 flips=3100329859 plus=1746 red=1575 restarts=56 violated=0
+[1321s] r=53 best=50 flips=3245282823 plus=1838 red=1658 restarts=59 violated=0
+[1382s] r=53 best=50 flips=3394316069 plus=1928 red=1742 restarts=61 violated=0
+[1442s] r=53 best=50 flips=3543801988 plus=2055 red=1860 restarts=64 violated=0
+[1502s] r=53 best=50 flips=3694985758 plus=2195 red=1991 restarts=67 violated=0
+[1562s] r=53 best=50 flips=3842901399 plus=2347 red=2134 restarts=70 violated=0
+[1622s] r=53 best=50 flips=3989469550 plus=2397 red=2178 restarts=72 violated=0
+[1682s] r=53 best=50 flips=4140112248 plus=2501 red=2273 restarts=75 violated=0
+[1742s] r=53 best=50 flips=4289388131 plus=2618 red=2381 restarts=78 violated=0
+end: start=50 best=50 flips=4410003426 plus=2660 reductions=2417 restarts=80 time=1790.1s rate=2463591/s

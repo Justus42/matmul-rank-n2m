@@ -1,0 +1,9 @@
+start /home/user/matmul-rank-n2m/erkundung/flipgraph-m10/start/m12-gf2-4x3.txt m=12 P=2 r=60 violated=0 seed=203
+after initial sweep r=60
+[60s] r=63 best=60 flips=130223014 plus=136 red=130 restarts=1 violated=0
+[120s] r=63 best=60 flips=260055143 plus=280 red=268 restarts=3 violated=0
+[180s] r=63 best=60 flips=386382692 plus=404 red=387 restarts=5 violated=0
+[240s] r=63 best=60 flips=517047411 plus=587 red=564 restarts=7 violated=0
+[300s] r=63 best=60 flips=633850928 plus=735 red=706 restarts=9 violated=0
+[360s] r=63 best=60 flips=762109869 plus=897 red=862 restarts=11 violated=0
+[420s] r=63 best=60 flips=894522611 plus=1147 red=1106 restarts=13 violated=0
