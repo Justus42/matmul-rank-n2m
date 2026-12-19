@@ -9950,3 +9950,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebenundsiebzigster Teil: Binäres ⟨3,2,13⟩, Ausnahmegerade und Hankel-Schnitt
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt unter `erkundung/moonshots/3213-fanokern/`):
+  - Drei weitere Profile haben eine Paarform mit Einzel- und Dreierblöcken.
+  - In den zwei Nichtmodulprofilen gibt es höchstens eine Ausnahmegerade. Darauf liegen höchstens 38, 25 bzw. 12 Terme, je nach Grad der Normalen (Hankel-Koszul).
+  - Im Gleichheitsfall bei Grad 2 fallen drei von vier Komponenten.
+  - Keine Gradklasse ist ganz ausgeschlossen.
+- **Nachgerechnet:** Der Koszul-Prüfer wurde vom Begleitchat ausgeführt (Ausgabe abgelegt). Die Dimensionsbilanz ist von Hand nachgesehen, die Herleitungen sind nicht gegengelesen. Lesenotiz-Nachtrag in `begleitchat-lesenotiz.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
