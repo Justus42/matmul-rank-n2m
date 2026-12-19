@@ -1,0 +1,9 @@
+Koszul: [{"d":0,"rank":2,"source":2,"target":2,"cols":[1,2]},{"d":1,"rank":6,"source":6,"target":6,"cols":[2,9,1,32,36,16]},{"d":2,"rank":12,"source":12,"target":12,"cols":[4,34,2,257,1,2048,272,136,2056,1024,1088,512]}]
+Kreuzkerne: { '0': 168, '1': 42, '3': 15 } Komponenten: [[1,2,3,4,5,6,8,10,12,15],[7,9,14],[11],[13]]
+Paar-Typen ohne Komponentenfilter: [[1,2,3],[4,1,3],[5,1,2],[7,1,2],[7,1,3],[7,2,3]]
+Dreier-Ausgabevarianten je u: [[1,[2,2,2]],[2,[2,2,0]],[3,[2,0,2]],[4,[2,2,2]],[5,[2,2,2]],[6,[0,2,2]],[7,[2,2,2]]]
+Nach Komponentenfilter: Paare [[1,2,3],[4,1,3],[5,1,2]] Dreier [1,4,5]
+
+real	0m0.136s
+user	0m0.070s
+sys	0m0.031s
