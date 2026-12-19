@@ -1,0 +1,4 @@
+start start/m10-gf2-5p5.txt m=10 P=2 r=50 violated=0 seed=2
+control start r=50 violated=0
+after initial sweep r=50
+end: start=50 best=50 already after sweep

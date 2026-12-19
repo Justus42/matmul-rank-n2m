@@ -1,0 +1,6 @@
+start start/m3-gf3-hk3.txt m=3 P=3 r=18 violated=0 seed=1
+after initial sweep r=18
+[0.2s] new best r=17 (flips 584762, plus 9) violated=0
+[0.3s] new best r=16 (flips 656898, plus 10) violated=0
+[0.7s] new best r=15 (flips 1637054, plus 36) violated=0
+end: start=18 best=15 flips=1637054 plus=36 reductions=39 restarts=0 time=0.7s rate=2428719/s

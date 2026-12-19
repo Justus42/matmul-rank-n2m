@@ -1,0 +1,5 @@
+start start/m12-gf2-4x3.txt m=12 P=2 r=60 violated=0 seed=12
+control start r=61 violated=0
+after initial sweep r=61
+[0.4s] new best r=60 (flips 1868460, plus 14) violated=0
+end: start=60 best=60 flips=1868460 plus=14 reductions=14 restarts=0 time=0.4s rate=5322151/s

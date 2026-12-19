@@ -1,0 +1,5 @@
+start start/m10-gf2-5p5.txt m=10 P=2 r=50 violated=0 seed=3
+control start r=51 violated=0
+after initial sweep r=51
+[0.0s] new best r=50 (flips 35155, plus 1) violated=0
+end: start=50 best=50 flips=35155 plus=1 reductions=1 restarts=0 time=0.0s rate=60263269/s
