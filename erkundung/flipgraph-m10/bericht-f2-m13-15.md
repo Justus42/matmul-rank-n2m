@@ -42,7 +42,7 @@ Streichen eines Summanden von hk5+hk5+hk5 meldet 48 falsche Einträge.
 
 - Aus dem Standardverfahren für ⟨3,2,3⟩ (18 Summanden) findet die Suche über GF(2) die 15 (7881 Flips, 0,0 s).
 - Ein eingefügter überflüssiger Summand (ein Plus-Zug, danach 10⁵ Flips ohne Reduktion): Je Startpunkt drei
-  Seeds mit Ziel 65, 70, 75. In fünf von neun Fällen verschwindet der Summand schon bei der ersten Klassenprüfung.
+  Seeds mit Ziel 65, 70, 75. In sechs von neun Fällen verschwindet der Summand schon bei der ersten Klassenprüfung.
   Mit der Suche selbst kommt die Länge zurück bei m = 13 (Seed 1, 4,2 s) und m = 14 (Seed 1, 18,4 s).
   **Fehlgeschlagen** ist m = 15, Seed 1 (60 s Grenze, bester Stand 76 statt 75). Das ist nicht aufgeklärt;
   es passt zu den langen Rückwegen bei größerem m im früheren Bericht, bleibt aber offen.
