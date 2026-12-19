@@ -5,8 +5,8 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 **übernommen (Quelle).** Gemini-App, von Justus am 19.12.2026 in zwei Teilen weitergegeben. Modell und Repo-Zugriff sind nicht angegeben. Teil 1 steht unverändert. Die Teile 2 und 4 kamen als Chattext und sind hier nur vom Begleitchat zusammengefasst. Teil 3 fehlt in der Weitergabe. Die Literaturangaben sind nicht geprüft.
 
 **Einordnung (Begleitchat).**
-- Die Hesse-Konfiguration (AG(2,3), neun Punkte) ist als Neun-Punkte-Netz schon im T=4-Moonshot geprüft (`chatgpt-t4-m21-f3-neunpunkte.md`, Eintrag `t4-moonshot-dreieck` in stand.yml): kein Kern unter 54/11.
-- Nach Fables Starrheit (`claude/fable-ceva-kerne.md`) hat jeder schlupffreie Kern der Dreiecks- und Umleitungsfamilie genau 54/11.
+- Die Hesse-Konfiguration (AG(2,3), neun Punkte) ist als Neun-Punkte-Netz schon im T=4-Moonshot geprüft (`erkundung/moonshots/chatgpt-t4-m21-f3-neunpunkte.md`, Eintrag `t4-moonshot-dreieck` in stand.yml): kein Kern unter 54/11.
+- Nach Fables Starrheit (`erkundung/moonshots/claude/fable-ceva-kerne.md`) hat jeder schlupffreie Kern der Dreiecks- und Umleitungsfamilie genau 54/11.
 - Unerprobt sind nur Kirkman (Z₄) und Steiner (Z₂×Z₂) als Kerneingang.
 
 ## Teil 1
