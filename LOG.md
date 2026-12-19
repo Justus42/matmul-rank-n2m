@@ -9919,3 +9919,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierundsiebzigster Teil: Prüfer zu den Schnitten des Pappus-64ers
+
+- **Eingegangen, Dot** (von Justus weitergegeben): ausführbarer Prüfer und Klarstellung zu LOG-Teil 773, abgelegt unter `erkundung/moonshots/pappus64-schnitte/pruefer/`.
+- **Nachgerechnet:** Die Eingabe `PappusData13.lean` ist bytegleich mit dem Palomar-Commit `0599b77` und mit main. Der Begleitchat hat `node verify.js` in einer Kopie ausgeführt (rund 80 Sekunden). Alle Kernprüfungen über F₃ bestehen, die Ausgabe ist gleich Dots `run.log`. Das ist keine unabhängige Nachrechnung.
+- **Geltungsbereich laut Klarstellung:**
+  - Vollständig geprüft sind die Mindestdimensionen 60, 55 und 50 des vollen geschnittenen Produktraums.
+  - Ein 49er ist nur an den fünf 50er-Schnitten ausgeschlossen, dort auch mit bis zu vier Außenprodukten.
+  - Nicht ausgeschlossen ist ein kleinerer Teilspann anderer Schnitte.
+- **Nachgeführt:** `erkundung/stand.yml` (Marke gerechnet), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
