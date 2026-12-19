@@ -88,3 +88,20 @@ Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigene
 4. §4, das Hilfsargument.
 
 **Stand.** Justus hat am 19.12. festgelegt, mit weiteren Schritten auf die Gegenlesung am 20.12. zu warten.
+
+## Nachtrag 19.12. (vierter): Restgeraden-Pilot; Wang-Atlas
+
+**übernommen (Quelle).** `chatgpt-3213-restgeraden-pilot.md` (Dot); der Prüfer aus dem Anhang ist als `restgeraden-pilot.js` abgelegt. Gegenstand ist das isolierte Modell des gleichparigen Dreiers aus `chatgpt-3213-fester-ausnahmeblock.md` §4.
+
+**Befund.**
+- In allen 54 Quotienten ergänzen sechs gemeinsame Restgeraden mit drei Rang-eins-Produkten den Zielraum.
+- Ist genau ein Produkt je Außenrichtung vorgeschrieben (1+1+1), funktioniert keine Restgerade.
+- Mit einer einzigen Außenrichtung geht es dagegen, ebenso mit dem Profil 2+1.
+- Lokal fällt damit nur das Profil 1+1+1. Das ist kein Ausschluss eines 64er-Profils.
+
+**Nachgerechnet (Begleitchat).** `node restgeraden-pilot.js` läuft mit Exit 0 durch, alle Assertions bestehen. Die Ausgabe liegt in `begleitchat-lauf-restgeraden.txt`.
+- In jedem der 54 Quotienten ist die Zähltabelle [6,3,3,5,3,5,5,6].
+- Kein Kandidat hat eine Außenrichtung außerhalb H, und die Belegung „eine je Richtung“ hat 0 Treffer.
+- Die Restklassen verteilen sich auf 42, 294, 1302 und 5334.
+
+**Wang-Atlas (Dots Vorschlag im Chat, 19.12., nicht als Datei).** Dot schlägt vor, die Schnittschranken wie bei Tomar, Rousseau und Rudich (arXiv:2612.19539, Rang 23 von ⟨3,3,3⟩ über F₂) nach Klassen linker Unterräume zu ordnen. Ich habe seine Zählung selbst nachgerechnet: Der Raum der binären 3×2-Matrizen hat 2825 Unterräume. Unter GL₃(F₂) × GL₂(F₂) zerfallen sie in 31 Klassen. Die Schranken für die Klassen sind noch nicht eingetragen. Das soll erst nach der Gegenlesung am 20.12. geschehen.
