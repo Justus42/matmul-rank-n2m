@@ -298,3 +298,20 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 - **Der Abstand zu 12 ist winzig,** und die Blöcke haben etwa 10⁹ Spalten. Einen Vergleich mit Katalogwerten gibt es nicht. Der 744er der Schnittgeraden liegt bei 11,992, braucht aber |K| ≥ 17. Für F₅ ist das neu.
 - **Dots Schluss in §4 halte ich für richtig:** Schalen und Punktmessungen nicht weiter optimieren.
 - **Fürs Gegenlese-Bündel:** §1 (Faserformel) und §2 (Fourier-Schalter und Rechteckzählung). Die Untergrenze (2) in §4 gilt nur für getrennte Punktrekonstruktion.
+
+## Nachtrag 19.12. (einundzwanzigster): Kurvenschema in Ordnung eins und zwei; Ivanov
+
+**übernommen (Quelle).** Abgelegt sind:
+- `chatgpt-kurvenschema-ordnung-eins-zwei.md` (Dot);
+- `gemini-gegenlesung-kurvenschema.md` (Gemini-App).
+
+**Gemini meldet zwei behebbare Lücken:**
+- **§2:** Die Fälle müssen nach den von den B_c tatsächlich realisierten Strahlen unterschieden werden, nicht nach den Strahlen im Spann. Gemini gibt ein Gegenbeispiel mit zwei Strahlen und gemeinsamem linken Faktor.
+- **§1:** Der Basiswechsel muss zweistufig erfolgen, nicht gleichzeitig.
+
+§§3–6 trägt laut Gemini.
+
+**Einordnung (Begleitchat).**
+- **Für n + p ≥ 6 ist die Frage durch Ivanovs Lean-Untergrenze erledigt.** Die gilt für jedes m: R − (n+p)m ≥ m^{1−1/(np−1)}/(40np)⁶ (siehe `erkundung/literatur/begleitchat-lesung-ivanov-mmfield.md`). Ein Kurvenschema mit beschränktem Überschuss ist damit allgemein ausgeschlossen, nicht nur in Fables Ansatz.
+- **Eigenständig bleibt nur der Randfall (3,2).** Dort liegt die obere Steigung aber ohnehin bei 54/11 < 5, sodass ein Schema mit n + p Blättern keine Verbesserung bringen würde.
+- **Empfehlung:** Dot die beiden Korrekturen nicht nachziehen lassen. Die Datei bleibt abgelegt als Prosa mit Geminis Befund.

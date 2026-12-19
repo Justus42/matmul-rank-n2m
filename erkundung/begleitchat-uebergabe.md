@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **770.**, der nächste der **771.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **771.**, der nächste der **772.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -235,3 +235,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **19.12., 14:30:** GDR-Prior-Art: keine Vorwegnahme der Schnittgeraden-Formel; BCS weiter offen; Interplane Paper 68 ist Stapletons Archiv (B-044-Vorarbeit). LOG-Teil 768 (vergeben), nächster der 769.
 - **19.12., 14:45:** Dots projektiver Kommutator (q ≥ 3, Steigung < n+p+s/q) abgelegt, Tensor in vier Fällen exakt nachgerechnet; §1, §2 und §4 fürs Gegenlese-Bündel. LOG-Teil 769 (vergeben), nächster der 770.
 - **19.12., 15:15:** Dots Fourier-Zwischenstand abgelegt (Torus-Rate 11,9446 über F₅ nur durch Strassen-Kopplung unter 12; Trägerformel als Tensor nachgerechnet); §1 und §2 fürs Gegenlese-Bündel. LOG-Teil 770 (vergeben), nächster der 771.
+- **19.12., 16:10:** B-044 registriert (PALOMAR-2026-12-19-000180). Ivanovs mmfield löst die Ordnung des zweiten Terms in Lean (Lesenotiz unter erkundung/literatur/); Dachsatz nicht unverändert einreichen, eigene Hebel: obere Konstanten (Schnittgeraden, Kommutator) und ⟨3,2,m⟩. Kurvenschema abgelegt, überholt. LOG-Teil 771 (vergeben), nächster der 772.
