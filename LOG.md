@@ -9973,3 +9973,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunundsiebzigster Teil: Binäres ⟨3,2,13⟩, fester Block auf 25 Innenterme
+
+- **Eingegangen, Dot** (von Justus weitergegeben; abgelegt unter `erkundung/moonshots/3213-fanokern/`): Eine feste Ausnahmegerade trägt höchstens 25 Innenterme. Das folgt aus dem Shitov-Schnitt im Ausgabequotienten und dem Ausschluss exakter Außenspaltung. Am Rand 25/39 fallen invariante Außenräume und Zweigruppenkopplungen; die Dreierlinie und die Ebene über drei Gruppen sind offen. Der Zwei-Nachbar-Test ergibt 12.960 lokale Ausschlüsse. 64 ≤ R ≤ 65 bleibt.
+- **Nachgerechnet:** Beide Modi des Prüfers wurden vom Begleitchat ausgeführt (Ausgabe abgelegt). Die Prosa ist nicht gegengelesen.
+- **Festlegung von Justus (19.12.):** Weitere Schritte warten auf die Gegenlesung am 20.12.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

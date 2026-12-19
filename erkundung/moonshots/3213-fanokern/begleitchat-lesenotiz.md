@@ -65,3 +65,26 @@ Das sind Reproduktionen mit Dots Programmen. Die Herleitungen sind nicht gegenge
 - Der bewegliche Zweig ist laut Dot erledigt; er fällt in den Modulzweig zurück.
 - Offen bleiben der feste Ausnahmeblock mit gleichparigen Dreiern und genau einer besetzten Nachbarrichtung, gekoppelte Relationen und die gepaarten Modulprofile (siehe s ≥ 7 im Gleichlastfall).
 - Weil die Kette sehr lang geworden ist, soll vor weiteren Schritten eine unabhängige Gegenlesung der Grundlage laufen.
+
+## Nachtrag 19.12. (dritter): Fester Block auf 25 Innenterme
+
+**übernommen (Quelle).** `chatgpt-3213-fester-rand-25.md` mit `fanokern-rand25-check.js` (Dot). Dot stützt sich auf Shitov (Theorem 2, Lemma 4) als externe Quelle; der Begleitchat hat sie nicht eingesehen.
+
+**Behauptung.** Eine feste Ausnahmegerade trägt höchstens 25 Innenterme. Der Weg dorthin:
+- Der Shitov-Schnitt im Ausgabequotienten liefert 2r ≥ 91 − 3g − t.
+- Exakte Außenspaltung ist für δ ≤ 14 unmöglich.
+- Am Rand 25/39 fallen invariante Außenräume und reine Zweigruppenkopplungen.
+
+Offen sind die Dreierlinie und die Ebene über drei Gruppen.
+
+**Nachgerechnet (Begleitchat).** Ausgabe in `begleitchat-lauf-rand25.txt`.
+- Ganzzahliger Rand: Der erste zulässige Wert ist δ = 13 mit r = 25, g = 12 und t ∈ {5, 6}, jeweils e = 0.
+- Zwei-Nachbar-Test (`--nachbarn`): 32 rechte Quotienten, 12.960 zusätzliche lokale Ausschlüsse.
+
+Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigener Reihenfolge:
+1. die Grundlage der Kette;
+2. §2, den Kommutatorschritt im Quotienten;
+3. §3, die Gruppen bei g = δ;
+4. §4, das Hilfsargument.
+
+**Stand.** Justus hat am 19.12. festgelegt, mit weiteren Schritten auf die Gegenlesung am 20.12. zu warten.
