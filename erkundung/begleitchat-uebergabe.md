@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **776.**, der nächste der **777.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **777.**, der nächste der **778.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -241,3 +241,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **19.12., 17:00:** Dots Prüfer zum Pappus-64er-Schnitt abgelegt und ausgeführt (alle Kernprüfungen über F₃ bestanden); Geltungsbereich nur die fünf 50er-Schnitte. LOG-Teil 774 (vergeben), nächster der 775.
 - **19.12., 17:20:** Dots binärer ⟨3,2,13⟩-Bericht (sieben Profile, Paarform, Fano-Lasten ≤ 4, 62 Bahnen; Zählprüfer ausgeführt) und Geminis Radar zu 3-Netzen abgelegt. LOG-Teil 775 (vergeben), nächster der 776.
 - **19.12., 17:45:** Dots Fano-Schnitte zum binären ⟨3,2,13⟩ mit Prüfer abgelegt und ausgeführt (s ≥ 7 im Gleichlast-Rang-9-Fall); Geminis Einwand r < 13 berührt den Lauf nicht. LOG-Teil 776 (vergeben), nächster der 777.
+- **19.12., 17:55:** Dots Ausnahmegerade und Hankel-Schnitt zum binären ⟨3,2,13⟩ abgelegt (Koszul-Prüfer ausgeführt; keine Gradklasse ausgeschlossen). LOG-Teil 777 (vergeben), nächster der 778.

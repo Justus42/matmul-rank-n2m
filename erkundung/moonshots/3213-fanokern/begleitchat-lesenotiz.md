@@ -17,3 +17,20 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 Geminis Einwand ist für künftige Läufe berechtigt (s ≥ 7, andere Profile). Der Prüfer sollte dort die abgeschwächten Bedingungen verwenden oder `actual-rank` = 0 und `passGeom` = 0 per assert festhalten.
 
 **Einordnung.** Das ist ein vollständiger Ausschluss für s ≤ 6 im reinen Gleichlastfall mit sieben Rang-9-Punkten, unter der Voraussetzung, dass das Programm sonst korrekt ist. Gemini hat es ohne weiteren Befund gelesen. Ein Ausschluss des 64ers ist das nicht. Offen bleiben s ≥ 7 (bei s = 7 schon 8 von 128 Stichprobenbahnen), die übrigen Rangprofile, die übrigen Lastprofile und die fünf ungesättigten Yang-Profile.
+
+## Nachtrag 19.12.: Ausnahmegerade und Hankel-Schnitt
+
+**übernommen (Quelle).** `chatgpt-3213-ausnahmegerade-hankel.md` und `fanokern-koszul.js` (Dot).
+
+**Behauptungen.**
+- Drei weitere Profile haben eine Paarform mit Einzel- und Dreierblöcken. Danach bleiben mindestens 22 bzw. 19 Paare.
+- In den zwei Profilen ohne Modulgleichheit sitzt der Defekt auf höchstens einer Ausnahmegeraden. Das folgt aus der Kommutativität der Yang-Multiplikatoren.
+- Je nach Grad 0, 1, 2 der Normalen gibt es höchstens 38, 25 bzw. 12 Ausnahmeterme. Das stützt sich auf den Koszul-Schnitt der Hankel-Räume mit Rang 2, 6, 12 und Beitrag höchstens d+1 je Produkt, also 2m, 3m, 4m.
+- Im Gleichheitsfall bei Grad 2 fallen drei der vier Komponenten im Kreuzkern-Graphen. Die Komponente der vollständig zerfallenden Kubiken bleibt.
+
+**Nachgerechnet (Begleitchat).**
+- `node fanokern-koszul.js` läuft mit Exit 0, alle Asserts bestehen. Die Ausgabe steht in `begleitchat-lauf-koszul.txt`. Die Ränge sind voll: (2,2,2), (6,6,6), (12,12,12). Die Kreuzkerne verteilen sich als 168/42/15, die Komponenten sind wie im Bericht.
+- Die Dimensionsbilanz habe ich von Hand nachgesehen. Die Quelle ist ∧^d(F₂^{d+2}) ⊗ F₂², das Ziel ∧^{d+1}(F₂^{d+2}) ⊗ F₂^{d+1}. Der Keil mit einem festen Vektor hat Rang binom(d+1,d) = d+1. Das ergibt 12/3 = 4 bei d = 2.
+- Das ist eine Reproduktion mit Dots Programm. Die Herleitungen in §§1–2, die Normierung der Ausnahmegeraden (§3) und die Gleichheitsidentität (§4) sind nicht gegengelesen.
+
+**Einordnung.** Für alle sieben Profile gibt es jetzt eine Normalform: Paarstruktur oder eine lokalisierte Ausnahme. Ausgeschlossen ist noch keine der drei Gradklassen. Fürs Gegenlese-Bündel vorgemerkt: §1 und §2 (Defektzerlegung, Ausnahmegerade) sowie §4 (L_t F⁻¹ R_u).
