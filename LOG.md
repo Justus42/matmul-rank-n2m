@@ -9864,7 +9864,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 ## 19.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtundsechzigster Teil: Prior-Art-Check der Schnittgeraden
 
 - **Eingegangen, Gemini Deep Research** (von Justus weitergegeben; abgelegt als `erkundung/moonshots/astra-konstruktion/gdr-prior-art-schnittgeraden.pdf` mit Lesenotiz): Keine Vorwegnahme der Formel (n+p)m + C(k, h−1) für den exakten Rang. Weder lim R/m = n + p noch ein Abstand der Ordnung 1/q über F_q sind bekannt, und es gibt keine dokumentierte Verbindung zum Joints-Problem. BCS Kap. 15/18 war erneut nicht einsehbar.
-- **Neuer Hinweis:** Interplane.io Paper 68 (2026, nicht begutachtet) beansprucht Untergrenzen 6m + 1 für ⟨3,3,m⟩ und (n+l)m + n − 2 allgemein. Der Bezug zu B-044 ist zu klären.
+- **Hinweis:** Interplane.io Paper 68 stammt aus M. Drake Stapletons Archiv. Das ist die Stapleton-Vorarbeit von B-044, schon zitiert.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter bleibt unverändert.
