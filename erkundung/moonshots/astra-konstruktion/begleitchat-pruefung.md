@@ -235,3 +235,33 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 **gerechnet (von Hand).** Farblemma, rk Λ = 216 = 9T + 2d am 486er und die Fensterzeile (98, 9) stimmen.
 
 **hergeleitet (Einordnung).** 54/11 ist für die gesamte Dreiecks- und Umleitungsbauart eine harte Grenze. Unter 54/11 geht es nur mit neuer Bauart. Fable nennt dafür ein konkretes Suchkriterium (n < 6T bei Σ_v dim D|_{I_v} = n + 3T/2 und injektivem Λ; kleinste Fälle T = 4 mit 17 ≤ m ≤ 21). Für die Story taugt das als Strukturergebnis: Die bekannte obere Steigung ist das Optimum ihrer Bauart.
+
+## Nachtrag 19.12. (neunzehnter): Projektiver Kommutator über 𝔽_q
+
+**übernommen (Quelle).** `kommutator/chatgpt-projektiver-kommutator.md` (Dot), mit Prüfer `kommutator/pruefer.py`.
+
+**Behauptung §1.** Sei s = np, N_s = (q^s − 1)/(q − 1) und q ≥ 3. Dann gilt R(⟨n,p,N_s⟩) ≤ (n+p)N_s + s·N_{s−1}, also L_{𝔽_q} < n + p + s/q. Die Konstruktion arbeitet so:
+- Der Kommutator aus Ableitung (im nilpotenten Quotienten) und punktweiser Multiplikation (im Auswertungsquotienten) liefert die Identität (1).
+- Die Produkte werden an je einem Vertreter jedes projektiven Punkts ausgewertet.
+- Der Rand Σ A_ik U_ik f_k kostet N_{s−1} Produkte pro Variable.
+
+**Nachgerechnet (Begleitchat).**
+- Dots Prüfer läuft und gibt die angegebenen Zahlen aus: Operator 1296, 419904, 10000 und 41472; Auswertung (40, 40) und (156, 156).
+- Ich habe einen eigenen Tensorprüfer geschrieben (`kommutator/begleitchat-tensorpruefer.py`). Er baut die Faktormatrizen U, V, W des Bilinearverfahrens ausdrücklich auf und vergleicht den Tensor vollständig mit ⟨n,p,m⟩ modulo q.
+- In allen vier Fällen stimmt die Zahl der Produkte genau mit der Formel überein, und der Tensor ist exakt richtig:
+
+| Fall | m | Produkte | davon Rand | Koeffizienten |
+|---|---|---|---|---|
+| (2,2), F₃ | 40 | 212 | 52 | 25.600 |
+| (2,2), F₅ | 156 | 748 | 124 | 389.376 |
+| (3,2), F₃ | 364 | 2546 | 726 | 4.769.856 |
+| (2,2), F₇ | 400 | 1828 | 228 | 2.560.000 |
+
+  F₃ ist der Fall, in dem der Ursprung gesondert zu behandeln ist: Dort ist d + 1 ≡ 0.
+
+**Einordnung (Begleitchat).**
+- Die Schranke ergänzt die Schnittgeraden. Für großes q ist deren Konstante h = s − 1 besser als s.
+- Der Vorteil der neuen Schranke: Sie gilt schon ab q = 3 und braucht kein q ≥ h − 1. Für ⟨4,4⟩ über F₅ liefert sie eine Steigung unter 11,2, wo die Schnittgeraden gar nicht greifen.
+- Praktisch nutzlos sind die Blöcke trotzdem. N_16 über F₅ liegt bei etwa 3,8·10¹⁰. Für kleine Fälle bleibt sie hinter Bekanntem zurück, etwa 5,3 gegen Hopcroft–Kerr 3,5 bei (2,2) über F₃.
+- Die §§2–4 (Barrieren für versetzte und gekoppelte Reparaturen, Hermite-Grenze) sind Negativaussagen. Sie sind nicht nachgerechnet und nicht gegengelesen.
+- Für das Gegenlese-Bündel vorgemerkt: §1 (Beweis), §2 (alternierender Schnitt) und §4 (Quadratrelation). Ein eigener Prior-Art-Check folgt erst danach, getrennt von dem der Schnittgeraden.
