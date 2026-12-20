@@ -10468,3 +10468,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (zweiundzwanzigster Nachtrag), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertdreiunddreißigster Teil: Frobenius-Scherungen (Dot); Folgeaufträge an Fable und Dot
+
+- **Abgelegt:** Dot `erkundung/moonshots/3213-fanokern/chatgpt-3213-frobenius-scherungen.md` (Upload) mit Prüfer unter `frobenius-pruefer/`. Binärer 69er aus dem F₄-64er; kein 64er.
+- **Nachgerechnet:** `brent.py` (69er an allen 6 084 Koeffizienten) und `search.js`, Ausgaben gleich.
+- **Vergeben, Claude Code (Fable, Effort high):** `erkundung/a10-a12/auftrag-fable-c12-quotient-222.md`.
+- **Vergeben, ChatGPT (Dot):** `erkundung/moonshots/3213-fanokern/auftrag-chatgpt-3213-69-gegen-65.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (sechster Nachtrag vom 20.12.), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
