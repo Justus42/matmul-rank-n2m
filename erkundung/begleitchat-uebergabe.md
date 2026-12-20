@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **806.**, der nächste der **807.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **807.**, der nächste der **808.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -271,3 +271,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 13:45:** Helium #1709 (Dreiwurzelsatz trägt) und Fable-Nachtrag #1710 abgelegt. Offen: #1205 (Palomar-YAML B-043, vom 15.12., Entscheidung Justus). LOG-Teil 804 (vergeben), nächster der 805.
 - **20.12., 14:15:** Opus #1712: C₁₂-Resttest nicht rechenbar (volles Problem), Strukturlemma nötig (Muster Dot E₁₁). Astra im Nutzungslimit, Dot bei CA. LOG-Teil 805 (vergeben), nächster der 806.
 - **20.12., 14:25:** C₁₂ über F₂ an Dot (E₁₁-Hebel, u = 2 zuerst). LOG-Teil 806 (vergeben), nächster der 807.
+- **20.12., 14:50:** Dot C₁₂: nicht geschlossen, mehrere Reste; m = 12 über F₂ ohne klaren Abschluss. Entscheidung Zuschnitt (9–11 oder weiter an 12) bei Justus. LOG-Teil 807 (vergeben), nächster der 808.

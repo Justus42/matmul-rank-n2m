@@ -10229,3 +10229,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebter Teil: C₁₂ mit dem E₁₁-Hebel
+
+- **Zurück, Dot:** `erkundung/a10-a12/chatgpt-c12-f2-e11-hebel.md`. Kein vollständiger Ausschluss von C₁₂. Mehrere Unterzweige fallen; der binäre Pfadzerfall trägt. Es bleiben Reste in allen drei Paaren (k_H, L) mit verschiedenen Hindernissen. Prüfer vom Begleitchat ausgeführt, Asserts bestanden.
+- **Lage über F₂:** m = 10 und 11 geschlossen (m = 11 bei E₁₁ noch nicht gegengelesen); m = 12 hat keinen klaren Abschluss.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

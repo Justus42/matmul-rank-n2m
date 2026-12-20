@@ -318,3 +318,32 @@ Helium hat alle Läufe außer `--no-tensor` reproduziert.
 **Nachgerechnet (Begleitchat).** `kriterium.py` und `groesse.py` laufen in einer Kopie mit Exit 0, beide Ausgaben sind zeichengleich mit den Logs. Die SAT-Läufe (bis 25 Minuten, Negativbefunde) habe ich nicht wiederholt.
 
 **Einordnung.** Ein sauberer Negativbefund zur Methode, kein Befund zu C₁₂ selbst. Der Weg führt über Struktur, nicht über Rechnung. Dots Hebel für E₁₁ ist die naheliegende Vorlage.
+
+## Nachtrag 20.12. (vierzehnter): C₁₂ mit dem E₁₁-Hebel (Dot)
+
+**übernommen (Quelle).** `chatgpt-c12-f2-e11-hebel.md` und `chatgpt-c12-f2-e11-hebel/c12-e11-hebel-pruefer.py` (Dot, Auftrag `auftrag-chatgpt-c12-f2.md`). Der Prüfer ist zeichengleich mit dem Anhang.
+
+**Ergebnis (übernommen).** Kein vollständiger Ausschluss von C₁₂.
+- **Der binäre Pfadzerfall trägt.** Bei u = 2 sogar punktweise, mit binären Räumen W_{P,i}. Damit ist Opus' erster Schritt erfüllt.
+- **Was fällt:**
+  - (11, 21) mit u = 0;
+  - beide k_H = 11 mit u = 1 und d_Ω + q_Ω = 1;
+  - (11, 21) mit u = 1, (1,1), falls 𝓛 ⊂ HP₂;
+  - (12, 23) mit u = 0, (0,0) und mit u = 1, d_Ω + q_Ω = 1.
+- **Bei u = 2** gibt es auf Y höchstens eine isolierte binäre Rechtsform. Zwei Formen fallen nach dem Prüfer.
+- **Was bleibt:**
+  - (11, 20), u = 1, (1,1): Die Zusatzquadrik nimmt die Fehlersyzygie auf.
+  - (11, 21), u = 1, (1,1), mit f ∉ HP₂: Es bleibt die Gleichung D′Q_F + D𝓕_H + ℓQ_D = BR.
+  - (11, 20), u = 2.
+  - (11, 21), u = 2: dim 𝒟 = 5. Der Symmetrieschritt steht 15 gegen 15 statt 15 gegen 14.
+  - (12, 23): u = 0 mit d_Ω + q_Ω ∈ {1, 2}, u = 1 mit (1,1), dazu u = 2.
+- **Dots Befund:** Die feste Y-Geometrie allein liefert nicht die drei binären Rechtsformen von E₁₁.
+
+**Nachgerechnet (Begleitchat).** Der Prüfer läuft mit Exit 0, alle Asserts bestehen:
+- Fano-Ränge 6 und 7;
+- ein Punkt: 651 Ebenen, 21 Treffer in zwei Bahnen (3 und 18);
+- zwei Formen: 17.259 bzw. 79.052 Ebenen ohne Treffer.
+
+Ausgabe in `begleitchat-lauf.txt`.
+
+**Einordnung.** C₁₂ ist deutlich weiter eingeengt, aber es bleiben mehrere echte Reste mit verschiedenen Hindernissen. Das ist kein kurzer Weg mehr wie bei E₁₁. Für m = 12 über F₂ gibt es derzeit keinen klaren Abschluss.
