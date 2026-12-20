@@ -150,3 +150,17 @@ Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigene
 **Nachgerechnet (Begleitchat).** Der Prüfer läuft in einer Kopie mit Exit 0, alle Asserts bestehen. Die Ausgabe stimmt mit der Tabelle in §1 überein. Gerechnet sind: das 15-Term-Verfahren, die Restflachung 26 in allen drei Teilmodellen, die Rang-eins-Spanne 14, 8 und 14 sowie „keine gemeinsame Nebenklasse für 12 Linksrichtungen“. Ausgabe in `begleitchat-lauf-rand25-normalzeilen.txt`.
 
 **Einordnung.** Ein ehrlicher, sauber belegter Befund: Opus' Lücke ist echt und lässt sich lokal nicht schließen. Für die ungesättigten Profile des binären Dreizehners bleibt damit ein echter Rest mit 26 bis 28 Innentermen. Die gesättigten Profile (A₁₃) sind davon unabhängig. Für sie ist der Astra-Auftrag nach E₁₁/C₁₂ vorgemerkt.
+
+## Nachtrag 20.12. (vierter): Ausgabequotient im festen Fano-Zweig (Dot)
+
+**übernommen (Quelle).** `chatgpt-3213-ausgabequotient.md` mit Prüfer-ZIP, entpackt unter `ausgabequotient-pruefer/`. `source.py` ist der Prüfer `rand25-normalzeilen-pruefer.py` (bis auf eine Leerzeile am Ende).
+
+**Ergebnis (übernommen).**
+- Alle zulässigen Änderungen der Ausgaben liegen in einem gemeinsamen Raum D der Dimension δ − 2 dim U*. Bei 28/36 ist D = 0, die Außenausgaben sind eindeutig.
+- Der innere Ergänzungstest modulo D gilt für alle Ausgabewahlen zugleich; ein negatives Ergebnis ist für feste Außenprodukte und festes U* endgültig. Er schließt alle Ausgabewahlen an den drei alten Außenmodellen (37/4, 38/3, 38/4) aus.
+- Ein exakter Gruppenfilter mit 16 Kernberechnungen, sobald die gekoppelten Normalteilwerte feststehen.
+- Der 64er ist damit nicht ausgeschlossen.
+
+**Nachgerechnet (Begleitchat).** `source.py`, `intrinsic.py` (die exakten Negativtests), `profiles.py`, `partial.py` und `glue.py` laufen in einer Kopie mit Exit 0, die Ausgaben sind zeichengleich mit dem ZIP. Auch der begrenzte Bausteinpilot `regroup.py` (44 s) gibt dieselbe Ausgabe.
+
+**Einordnung.** Der Werkzeugkasten für den festen Fano-Zweig ist jetzt exakt. Nächster Schritt nach Dot: den Zweig 28/36 aufzählen (`auftrag-chatgpt-3213-zweig-28-36.md`).
