@@ -1,0 +1,4 @@
+3x2x5-r25-hk71.json m 5 r 25 dimG 10 r-3m 10 |Omega| 5 u_Omega 5 generic-line defect 0
+3x2x6-r30-hk71.json m 6 r 30 dimG 12 r-3m 12 |Omega| 6 u_Omega 6 generic-line defect 0
+3x2x7-r35-hk71.json m 7 r 35 dimG 14 r-3m 14 |Omega| 7 u_Omega 7 generic-line defect 0
+3x2x8-r40-hk71.json m 8 r 40 dimG 16 r-3m 16 |Omega| 8 u_Omega 7 generic-line defect 1
