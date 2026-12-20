@@ -237,3 +237,21 @@ Die Prosa-Teile aus Astras §§2–4 wären der größte Brocken.
 **Nachgerechnet (Begleitchat).** `test.py` läuft in einer Kopie mit Exit 0. Die Ausgabe ist zeichengleich mit `run.log`, abgelegt als `begleitchat-lauf.txt`.
 
 **Einordnung.** Über F₂ gibt es noch keinen klaren Weg zu m = 11 und 12. Bei E₁₁ bleibt aber nur ein einziger Datensatz mit benannter Geometrie, das ist ein guter Ansatzpunkt für einen engen Folgeauftrag. Bei C₁₂ ist der Rest breiter.
+
+## Nachtrag 20.12. (zehnter): Fable, Farbmaschine jenseits F₂
+
+**übernommen (Quelle).** `fable-farben-jenseits-f2.md` mit Programmen (Claude Code, Fable, Pull Request 1704), dazu `versuche/V-A10-FQ-farben-jenseits-f2.md`.
+
+**Ergebnis (übernommen).** Fable hat A₁₀ über keinem weiteren ganzen Körper ausgeschlossen. Er liefert eine neue Ordnung und einen bedingten Ausschluss.
+1. **Farben sind Wurzeln.** Die Farbzerlegung ist die Zerlegung in gemeinsame Eigenräume von T und N. Über F_q gibt es höchstens q + 1 Wurzeln.
+2. **Spektralbudget.** Für jede Wurzel gilt m_β ≤ 13. Drei Wurzeln sind das Minimum und erzwingen die Vielfachheiten (13, 13, 12).
+3. **Dreiwurzelsatz.** Hat A₁₀ mit L = 18 über irgendeinem Körper genau drei Wurzeln, so gilt Astras §3 fast wörtlich. Einzige Ausnahme ist ein Ast in der Siebenerfarbe bei D ≠ 0.
+4. **Alle bekannten Verfahren haben drei Wurzeln.** Geprüft an 55 Dateien, m = 5 bis 99, über verschiedenen Körpern.
+5. **Bedingter Ausschluss (Satz 3).** Über jedem Körper der Charakteristik 2 gibt es keinen 49er für ⟨3,2,10⟩, dessen linke Faktoren binär sind. Die rechten Faktoren und die Ausgaben dürfen beliebig sein.
+6. **Vier Stellen hängen wesentlich an F₂:** drei Wurzeln, einheitliche Punktvertreter, die Zählung 14 = 2 · 7, Lemma F mit L = 17.
+
+**Empfehlung von Fable.** Der nächste Schritt ist der Dreiwurzelfall über beliebigem Körper. Dort fehlen zwei Ersatzschritte für die Fano-Ebene: „eine Relation lässt höchstens eine Gerade aus“ und „lokaler Kern = Λ|_P“. Ein Ausschluss würde jeden 49er vom Bau der bekannten Familie verbieten, über jedem Körper.
+
+**Nachrechnung (Begleitchat).** `run.sh` läuft gerade in einer Kopie. Das Ergebnis trage ich nach.
+
+**Einordnung.** Kein Durchbruch über allen Körpern, aber die bisher klarste Landkarte dafür. Satz 3 ist neu und erweitert das F₂-Ergebnis auf alle Körper der Charakteristik 2, solange die linken Faktoren binär sind. Nicht gegengelesen.

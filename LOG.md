@@ -10173,3 +10173,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthunderterster Teil: Farbmaschine jenseits F₂ (Fable)
+
+- **Zurück, Claude Code (Fable), Pull Request 1704:** Kein Ausschluss über einem weiteren ganzen Körper. Neu sind:
+  - „Farben sind Wurzeln“;
+  - der Dreiwurzelsatz über jedem Körper;
+  - alle 55 bekannten Verfahren haben drei Wurzeln;
+  - bedingt: kein 49er über einem Körper der Charakteristik 2 mit binären linken Faktoren.
+
+  Fable empfiehlt als nächsten Schritt den Dreiwurzelfall über beliebigem Körper. Nicht gegengelesen. Die Nachrechnung des Begleitchats läuft.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
