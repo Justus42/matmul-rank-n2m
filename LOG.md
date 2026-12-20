@@ -10531,3 +10531,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertvierzigster Teil: Gegenlesung der Kette im Zweig 28/36 (Opus); M17a-Rest (Dot)
+
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-zweig-28-36.md`. Gebündelte Gegenlesung von Neons Sätzen 1, 1B, 1C und 2.
+- **Vergeben, ChatGPT (Dot):** `erkundung/char2-allgemein/auftrag-chatgpt-m17a-rest.md`. Binäres M17a, Rest u = 2, B = 3, R = 0, a_b = 0.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
