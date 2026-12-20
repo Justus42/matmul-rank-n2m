@@ -1,0 +1,114 @@
+/-
+S17-01: probe of the five theorems of the stage-17 solution file over small fields
+(protocol 0.21, section 3, stage 17, "Charakteristik" and "Schlusslauf"). Run from lean/ after
+`lake build`, from a copy with the extension `.lean`:
+
+    cp ../.github/scripts/s17_probe.lean.txt /tmp/s17_probe.lean
+    lake env lean /tmp/s17_probe.lean
+
+The probe imports the solution file `MatMulRank.SolutionPlusOne` and no other statement or
+solution file. It applies the four theorems without a field condition (`yang_plus_one_all`,
+`stapleton_plus_one_all`, `plus_one_bundle`, `three_three_plus_one_ge_five`) to `ZMod 2`,
+`ZMod 3` and `ZMod 5`, and `rank_four_two_five_eq_32`, whose hypothesis is `(2 : K) ≠ 0`, to
+`ZMod 3` and `ZMod 5` only. For each field it first checks whether `2 = 0`. It changes no Lean
+file. It declares one instance, `Fact (Nat.Prime 5)`, so that `ZMod 5` is a field; everything
+else is `example`, `#check` or `#print axioms`. It sets no status. The workflow step fails if
+Lean reports an error, a warning or `sorry`.
+-/
+import MatMulRank.SolutionPlusOne
+import Mathlib.Algebra.Field.ZMod
+import Mathlib.Tactic.NormNum.Prime
+
+open MatMulRank
+
+instance probeFactPrimeFive : Fact (Nat.Prime 5) := ⟨by norm_num⟩
+
+/-! ## The hypothesis `(2 : K) ≠ 0` over the three fields -/
+
+example : (2 : ZMod 2) = 0 := rfl
+example : (2 : ZMod 3) ≠ 0 := by decide
+example : (2 : ZMod 5) ≠ 0 := by decide
+
+/-! ## Every field: `yang_plus_one_all` -/
+
+example (n m : ℕ) (hn : 4 ≤ n) (hm : n ≤ m) : (n + 2) * m + n - 2 ≤ tensorRank (ZMod 2) n 2 m :=
+  yang_plus_one_all (ZMod 2) n m hn hm
+example (n m : ℕ) (hn : 4 ≤ n) (hm : n ≤ m) : (n + 2) * m + n - 2 ≤ tensorRank (ZMod 3) n 2 m :=
+  yang_plus_one_all (ZMod 3) n m hn hm
+example (n m : ℕ) (hn : 4 ≤ n) (hm : n ≤ m) : (n + 2) * m + n - 2 ≤ tensorRank (ZMod 5) n 2 m :=
+  yang_plus_one_all (ZMod 5) n m hn hm
+
+/-! ## Every field: `stapleton_plus_one_all` -/
+
+example (n p m : ℕ) (hn : 4 ≤ n) (hp : 3 ≤ p) (hm : n ≤ m) :
+    (n + p) * m + n - 1 ≤ tensorRank (ZMod 2) n p m :=
+  stapleton_plus_one_all (ZMod 2) n p m hn hp hm
+example (n p m : ℕ) (hn : 4 ≤ n) (hp : 3 ≤ p) (hm : n ≤ m) :
+    (n + p) * m + n - 1 ≤ tensorRank (ZMod 3) n p m :=
+  stapleton_plus_one_all (ZMod 3) n p m hn hp hm
+example (n p m : ℕ) (hn : 4 ≤ n) (hp : 3 ≤ p) (hm : n ≤ m) :
+    (n + p) * m + n - 1 ≤ tensorRank (ZMod 5) n p m :=
+  stapleton_plus_one_all (ZMod 5) n p m hn hp hm
+
+/-! ## Every field: `plus_one_bundle` -/
+
+example (n p m : ℕ) (hn : 4 ≤ n) (hp : 2 ≤ p) (hm : n ≤ m) :
+    (n + p) * m + n - 2 + (if 3 ≤ p then 1 else 0) ≤ tensorRank (ZMod 2) n p m :=
+  plus_one_bundle (ZMod 2) n p m hn hp hm
+example (n p m : ℕ) (hn : 4 ≤ n) (hp : 2 ≤ p) (hm : n ≤ m) :
+    (n + p) * m + n - 2 + (if 3 ≤ p then 1 else 0) ≤ tensorRank (ZMod 3) n p m :=
+  plus_one_bundle (ZMod 3) n p m hn hp hm
+example (n p m : ℕ) (hn : 4 ≤ n) (hp : 2 ≤ p) (hm : n ≤ m) :
+    (n + p) * m + n - 2 + (if 3 ≤ p then 1 else 0) ≤ tensorRank (ZMod 5) n p m :=
+  plus_one_bundle (ZMod 5) n p m hn hp hm
+
+/-! ## Every field: `three_three_plus_one_ge_five` -/
+
+example (m : ℕ) (hm : 5 ≤ m) : 6 * m + 2 ≤ tensorRank (ZMod 2) 3 3 m :=
+  three_three_plus_one_ge_five (ZMod 2) m hm
+example (m : ℕ) (hm : 5 ≤ m) : 6 * m + 2 ≤ tensorRank (ZMod 3) 3 3 m :=
+  three_three_plus_one_ge_five (ZMod 3) m hm
+example (m : ℕ) (hm : 5 ≤ m) : 6 * m + 2 ≤ tensorRank (ZMod 5) 3 3 m :=
+  three_three_plus_one_ge_five (ZMod 5) m hm
+
+/-! ## Under `(2 : K) ≠ 0`: `rank_four_two_five_eq_32`, over `ZMod 3` and `ZMod 5` only -/
+
+example : tensorRank (ZMod 3) 4 2 5 = 32 := rank_four_two_five_eq_32 (ZMod 3) (by decide)
+example : tensorRank (ZMod 5) 4 2 5 = 32 := rank_four_two_five_eq_32 (ZMod 5) (by decide)
+
+/-! ## Numerical consequences -/
+
+-- `R(⟨4,2,4⟩) ≥ 26` and `R(⟨4,2,5⟩) ≥ 32` over `ZMod 2` (Yang plus one at `n = 4`).
+example : 26 ≤ tensorRank (ZMod 2) 4 2 4 := by
+  have := yang_plus_one_all (ZMod 2) 4 4 le_rfl le_rfl
+  omega
+example : 32 ≤ tensorRank (ZMod 2) 4 2 5 := by
+  have := yang_plus_one_all (ZMod 2) 4 5 le_rfl (by norm_num)
+  omega
+-- `R(⟨4,3,4⟩) ≥ 31` over `ZMod 2` (Stapleton plus one) and the same from the bundle.
+example : 31 ≤ tensorRank (ZMod 2) 4 3 4 := by
+  have := stapleton_plus_one_all (ZMod 2) 4 3 4 le_rfl le_rfl le_rfl
+  omega
+example : 31 ≤ tensorRank (ZMod 2) 4 3 4 := by
+  have := plus_one_bundle (ZMod 2) 4 3 4 le_rfl (by norm_num) le_rfl
+  simpa using this
+-- `R(⟨5,2,5⟩) ≥ 38` over `ZMod 3` from the bundle with `p = 2`.
+example : 38 ≤ tensorRank (ZMod 3) 5 2 5 := by
+  have := plus_one_bundle (ZMod 3) 5 2 5 (by norm_num) le_rfl le_rfl
+  simpa using this
+-- `R(⟨3,3,5⟩) ≥ 32` over `ZMod 2`.
+example : 32 ≤ tensorRank (ZMod 2) 3 3 5 := three_three_plus_one_ge_five (ZMod 2) 5 le_rfl
+-- At `⟨4,2,5⟩` over `ZMod 5`, Yang plus one is attained.
+example : (4 + 2) * 5 + 4 - 2 = tensorRank (ZMod 5) 4 2 5 := by
+  rw [rank_four_two_five_eq_32 (ZMod 5) (by decide)]
+
+#check @yang_plus_one_all
+#check @stapleton_plus_one_all
+#check @plus_one_bundle
+#check @three_three_plus_one_ge_five
+#check @rank_four_two_five_eq_32
+#print axioms MatMulRank.yang_plus_one_all
+#print axioms MatMulRank.stapleton_plus_one_all
+#print axioms MatMulRank.plus_one_bundle
+#print axioms MatMulRank.three_three_plus_one_ge_five
+#print axioms MatMulRank.rank_four_two_five_eq_32

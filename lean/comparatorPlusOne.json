@@ -1,0 +1,6 @@
+{
+  "challenge_module": "MatMulRank.ChallengePlusOne",
+  "solution_module": "MatMulRank.SolutionPlusOne",
+  "theorem_names": ["MatMulRank.yang_plus_one_all", "MatMulRank.stapleton_plus_one_all", "MatMulRank.plus_one_bundle", "MatMulRank.three_three_plus_one_ge_five", "MatMulRank.rank_four_two_five_eq_32"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
