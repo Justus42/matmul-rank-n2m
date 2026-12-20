@@ -142,3 +142,30 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 **Nicht nachgerechnet (Begleitchat).** Die Läufe dauern zusammen etwa eine Stunde. Ich habe nur den Bericht gelesen, die Logs und Treffer liegen bei.
 
 **Einordnung.** Ein sauberer Negativbefund. Für den 49er ist er inzwischen ohnehin überholt: Astras Ausschluss von A₁₀ über F₂ macht eine Suche dort überflüssig, falls er die Gegenlesung besteht. Tabu-Varianten oder gelernte Bewertungen wären ein eigenes Werkzeugthema, nichts für jetzt.
+
+## Nachtrag 20.12. (sechster): Opus-Gegenlesung der ganzen Kette
+
+**übernommen (Quelle).** `opus-gegenlesung-f2-kette.md` mit Programmen (Claude Code, Opus, Pull Request 1691). Lesestand `f12045a7`. Heliums Gegenlesung hat Opus bewusst nicht gelesen.
+
+**Urteil (übernommen).**
+- Opus findet keinen falschen Schritt. Die Reduktion eines binären 49ers auf A₁₀ mit L = 18 trägt, ebenso alle übernommenen AF-Eingänge und Astras Ausschluss.
+- **Eine schließbare Lücke:** Das Ende von C₁₀ (1.7) ist inhaltlich vollständig, nur ein Lean-Satz, der die vorhandenen Teile zusammensetzt, fehlt.
+- **Was Opus nicht prüfen konnte:** die Dreieckskopplung (8) aus C16, an der L = 18 hängt (1.8, 1.9, 2.3). Er hält sie für das schwächste Glied.
+- **Eigene Nachzählung.** Opus hat den Schluss mit einem anders gebauten Programm neu gezählt. Ergebnis: 0 Belegungen für alle 35 Rangvektoren, auch ohne Punktbudget. Eine Kontrolle mit abgeschwächtem Test findet Belegungen.
+
+**Teil 2 (vermutet).**
+1. Der Schluss wird kürzer, wenn man nur den lokalen Farbtest benutzt. Die endliche Fano-Aussage ließe sich in Lean mit `decide` belegen.
+2. Eine Übertragung auf A₁₁ und A₁₂ über F₂ ist denkbar. Offen sind dort (9) und h_ω = 0.
+3. Das schwächste Glied ist die Kopplung (8).
+
+**Nachgerechnet (Begleitchat).** `relationen_farben.py` und `profile_m10.py` laufen in einer Kopie mit Exit 0. Die Ausgabe ist zeichengleich mit `lauf.txt`.
+
+**Hinweis (Begleitchat).** Die Dreieckskopplung (8) aus `chatgpt-restprofile-9-11.md` zitiert C16 (20). Genau diese steht als Lean-Satz `triangle_coupling` in `lean/YangBounds/SlopeSixteen.lean`, Zeile 566 ff. Der Docstring sagt „on Ω and in every characteristic“. Die Datei liegt im Hauptbaum und wird von `SlopeSixteenCharTwo.lean` benutzt (Kette zu B-043). Das schwächste Glied wäre damit vermutlich in Lean abgedeckt. Zu prüfen bleibt der genaue Abgleich: Stimmen T, j, j_∇ und die Fehlerterme aus dem Lean-Satz bei d = 0 mit (8) überein? Folgt der anschließende Schritt G(x) = 0 ⇒ rein diagonal (1.8) daraus? Diesen Abgleich habe ich nicht gemacht.
+
+**Einordnung.** Zwei unabhängige Gegenlesungen von zwei Anbietern bestätigen die Kette ohne falschen Schritt, bedingt auf übernommene Eingänge. Geprüft im Sinn des Protokolls ist nichts. Der nächste sinnvolle Schritt ist eine Lean-Fassung. Ihre Bausteine wären:
+- Lemma F;
+- der Abschluss von C₁₀;
+- der Diagonalschritt mit `triangle_coupling`;
+- die endliche Fano-Aussage.
+
+Die Prosa-Teile aus Astras §§2–4 wären der größte Brocken.

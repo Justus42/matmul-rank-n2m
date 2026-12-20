@@ -10104,3 +10104,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreiundneunzigster Teil: Opus-Gegenlesung der Kette über F₂
+
+- **Zurück, Claude Code (Opus), Pull Request 1691:** Opus findet in der Kette zu ⟨3,2,10⟩ über F₂ (Reduktion auf A₁₀, AF-Eingänge, Astras Ausschluss) keinen falschen Schritt. Schließbar: der Abschluss von C₁₀ als Lean-Satz. Nicht gelesen: die Dreieckskopplung (8) aus C16. Der Begleitchat findet sie als `triangle_coupling` in `lean/YangBounds/SlopeSixteen.lean`; der Abgleich steht aus. Programme vom Begleitchat ausgeführt, Ausgabe gleich.
+- **Stand:** `a10-f2-ausschluss` jetzt gegengelesen (Helium, Opus), `n310-f2-binaerer-schritt` für m = 10 gegengelesen. Kein Status.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
