@@ -1,0 +1,76 @@
+/-
+S18-01: probe of the theorem of the stage-18 solution file over small fields
+(protocol 0.22, section 3, stage 18, "Charakteristik" and "Schlusslauf"). Run from lean/ after
+`lake build`, from a copy with the extension `.lean`:
+
+    cp ../.github/scripts/s18_probe.lean.txt /tmp/s18_probe.lean
+    lake env lean /tmp/s18_probe.lean
+
+The probe imports the solution file `MatMulRank.SolutionRankNine` and no other statement or
+solution file. The theorem `rank_three_two_nine_eq_45_all` has no field condition; the probe
+applies it to `ZMod 2`, `ZMod 3` and `ZMod 5`. For each field it first records whether
+`2 = 0`, since the proof distinguishes the two cases inside. For each field it then derives,
+from the definition of `tensorRank` as an infimum, that a bilinear algorithm of length 45
+exists and that none of length 44 exists. It changes no Lean file. It declares one instance,
+`Fact (Nat.Prime 5)`, so that `ZMod 5` is a field; everything else is `example`, `theorem`
+inside a section of its own, `#check` or `#print axioms`. It sets no status. The workflow step
+fails if Lean reports an error, a warning or `sorry`.
+-/
+import MatMulRank.SolutionRankNine
+import Mathlib.Algebra.Field.ZMod
+import Mathlib.Tactic.NormNum.Prime
+
+open MatMulRank
+
+instance probeFactPrimeFive : Fact (Nat.Prime 5) := ⟨by norm_num⟩
+
+/-! ## `2 = 0` or not, over the three fields -/
+
+example : (2 : ZMod 2) = 0 := rfl
+example : (2 : ZMod 3) ≠ 0 := by decide
+example : (2 : ZMod 5) ≠ 0 := by decide
+
+/-! ## The theorem over the three fields -/
+
+example : tensorRank (ZMod 2) 3 2 9 = 45 := rank_three_two_nine_eq_45_all (ZMod 2)
+example : tensorRank (ZMod 3) 3 2 9 = 45 := rank_three_two_nine_eq_45_all (ZMod 3)
+example : tensorRank (ZMod 5) 3 2 9 = 45 := rank_three_two_nine_eq_45_all (ZMod 5)
+
+/-! ## Consequences from the definition of `tensorRank`: length 45 exists, length 44 does not -/
+
+namespace S18Probe
+
+universe u
+
+theorem exists_45 (K : Type u) [Field K] : Nonempty (BilinearAlgorithm K 3 2 9 45) := by
+  have h := rank_three_two_nine_eq_45_all K
+  unfold tensorRank at h
+  have hne : {r : ℕ | Nonempty (BilinearAlgorithm K 3 2 9 r)}.Nonempty := by
+    by_contra hc
+    rw [Set.not_nonempty_iff_eq_empty] at hc
+    rw [hc, Nat.sInf_empty] at h
+    omega
+  have hm := Nat.sInf_mem hne
+  rw [h] at hm
+  exact hm
+
+theorem not_exists_44 (K : Type u) [Field K] : ¬ Nonempty (BilinearAlgorithm K 3 2 9 44) := by
+  intro h44
+  have h := rank_three_two_nine_eq_45_all K
+  unfold tensorRank at h
+  have hle : sInf {r : ℕ | Nonempty (BilinearAlgorithm K 3 2 9 r)} ≤ 44 := Nat.sInf_le h44
+  omega
+
+end S18Probe
+
+example : Nonempty (BilinearAlgorithm (ZMod 2) 3 2 9 45) := S18Probe.exists_45 (ZMod 2)
+example : Nonempty (BilinearAlgorithm (ZMod 3) 3 2 9 45) := S18Probe.exists_45 (ZMod 3)
+example : Nonempty (BilinearAlgorithm (ZMod 5) 3 2 9 45) := S18Probe.exists_45 (ZMod 5)
+example : ¬ Nonempty (BilinearAlgorithm (ZMod 2) 3 2 9 44) := S18Probe.not_exists_44 (ZMod 2)
+example : ¬ Nonempty (BilinearAlgorithm (ZMod 3) 3 2 9 44) := S18Probe.not_exists_44 (ZMod 3)
+example : ¬ Nonempty (BilinearAlgorithm (ZMod 5) 3 2 9 44) := S18Probe.not_exists_44 (ZMod 5)
+
+#check @rank_three_two_nine_eq_45_all
+#print axioms MatMulRank.rank_three_two_nine_eq_45_all
+#print axioms S18Probe.exists_45
+#print axioms S18Probe.not_exists_44

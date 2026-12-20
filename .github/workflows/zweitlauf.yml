@@ -73,6 +73,11 @@
 # in the final run; artifact s17-dependencies). They are skipped on commits without
 # lean/MatMulRank/SolutionPlusOne.lean.
 #
+# S18-01: the same three steps for the stage-18 solution module MatMulRank.SolutionRankNine (the
+# theorem of MatMulRank/ChallengeRankNine.lean), with .github/scripts/s18_dependencies.lean.txt
+# (source of lean/prosa/s18_abhaengigkeiten.md, written in the final run; artifact
+# s18-dependencies). They are skipped on commits without lean/MatMulRank/SolutionRankNine.lean.
+#
 # Nothing under lean/ is changed. The existing workflows lean-project.yml and
 # lean-build.yml and their script are not used or touched.
 
@@ -93,8 +98,9 @@ on:
       - ".github/scripts/s15_dependencies.lean.txt"
       - ".github/scripts/s16_dependencies.lean.txt"
       - ".github/scripts/s17_dependencies.lean.txt"
+      - ".github/scripts/s18_dependencies.lean.txt"
   push:
-    branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15, stufe16, stufe17]
+    branches: [main, portierung, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15, stufe16, stufe17, stufe18]
     paths:
       - ".github/workflows/zweitlauf.yml"
       - ".github/scripts/s13_dependencies.lean.txt"
@@ -102,6 +108,7 @@ on:
       - ".github/scripts/s15_dependencies.lean.txt"
       - ".github/scripts/s16_dependencies.lean.txt"
       - ".github/scripts/s17_dependencies.lean.txt"
+      - ".github/scripts/s18_dependencies.lean.txt"
       - "lean/**"
 
 permissions:
@@ -398,6 +405,43 @@ jobs:
           git diff --exit-code
           [ "$fail" = 0 ]
 
+      - name: "#print axioms for the stage 18 solution module, separate file (S18-01)"
+        if: always()
+        working-directory: target/lean
+        run: |
+          set -euo pipefail
+          if [ ! -f MatMulRank/SolutionRankNine.lean ]; then
+            echo "S18-SECOND-RUN|MatMulRank/SolutionRankNine.lean not present on this commit, step skipped"
+            exit 0
+          fi
+          # MatMulRank.SolutionRankNine is never imported together with another statement or
+          # solution file; this file imports it alone (checked with grep, without lean_report.py).
+          f="$RUNNER_TEMP/ZweitlaufAxiomsS18.lean"
+          T18="MatMulRank.rank_three_two_nine_eq_45_all"
+          P18="YangBounds.Upper3x2x9.rank_three_two_nine_le_45 YangBounds.rank_3_2_9 YangBounds.rank_3_2_9_of_noCaseA YangBounds.noCaseA_charTwo YangBounds.rank_3_2_9_all MatMulRank.rank_three_two_nine_eq_all"
+          {
+            printf 'import MatMulRank.SolutionRankNine\n'
+            for t in $T18 $P18; do
+              printf '#check @%s\n#print axioms %s\n' "$t" "$t"
+            done
+          } > "$f"
+          cat "$f"
+          [ "$(grep -c '^import ' "$f")" = 1 ]
+          echo "-----"
+          lake env lean "$f" 2>&1 | tee "$RUNNER_TEMP/axioms_s18.txt"
+          fail=0
+          if grep -qiE 'error|sorry' "$RUNNER_TEMP/axioms_s18.txt"; then fail=1; fi
+          for t in $T18 $P18; do
+            if grep -qF "'$t' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/axioms_s18.txt"; then
+              echo "S18-SECOND-RUN-AXIOMS|$t|STANDARD"
+            else
+              echo "S18-SECOND-RUN-AXIOMS|$t|NOT STANDARD"; fail=1
+            fi
+          done
+          git status --porcelain
+          git diff --exit-code
+          [ "$fail" = 0 ]
+
       - name: Dependency list of the slope 402/83 final theorem (S13-R3-A)
         if: always()
         working-directory: target/lean
@@ -557,6 +601,39 @@ jobs:
           path: ${{ runner.temp }}/deps17/
           if-no-files-found: warn
 
+      - name: Dependency list of the stage 18 theorem (S18-01)
+        if: always()
+        working-directory: target/lean
+        run: |
+          set -euo pipefail
+          prog=../.github/scripts/s18_dependencies.lean.txt
+          if [ ! -f MatMulRank/SolutionRankNine.lean ]; then
+            echo "S18-DEPS|MatMulRank/SolutionRankNine.lean not present on this commit, step skipped"
+            exit 0
+          fi
+          echo "program: .github/scripts/s18_dependencies.lean.txt sha256 $(sha256sum "$prog" | cut -d' ' -f1)"
+          # The program imports MatMulRank.SolutionRankNine and no other statement or solution file.
+          [ "$(grep -c '^import MatMulRank\.' "$prog")" = 1 ]
+          grep -qx 'import MatMulRank.SolutionRankNine' "$prog"
+          mkdir -p "$RUNNER_TEMP/deps18"
+          cp "$prog" "$RUNNER_TEMP/deps18/s18_dependencies.lean"
+          {
+            echo "CHECKED COMMIT: $TARGET_SHA"
+            echo "program sha256: $(sha256sum "$prog" | cut -d' ' -f1)"
+            lake env lean "$RUNNER_TEMP/deps18/s18_dependencies.lean"
+          } 2>&1 | tee "$RUNNER_TEMP/deps18/s18_dependencies.txt"
+          grep -q '^DEPS-ALL-END$' "$RUNNER_TEMP/deps18/s18_dependencies.txt"
+          git status --porcelain
+          git diff --exit-code
+
+      - name: Keep the stage 18 dependency list as artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: s18-dependencies
+          path: ${{ runner.temp }}/deps18/
+          if-no-files-found: warn
+
       - name: leanchecker --fresh on the final theorem's module (at most 30 minutes)
         if: always()
         continue-on-error: true
@@ -697,6 +774,23 @@ jobs:
           rc=$?
           echo "L4C-FRESH|MatMulRank.SolutionPlusOne|exit=$rc"
           echo "L4C-FRESH|MatMulRank.SolutionPlusOne|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
+          exit $rc
+
+      - name: leanchecker --fresh on the module of the stage 18 Solution (at most 30 minutes)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 30
+        working-directory: target/lean
+        run: |
+          set -uo pipefail
+          if [ ! -f MatMulRank/SolutionRankNine.lean ]; then
+            echo "L4C-FRESH|MatMulRank.SolutionRankNine|not present on this commit, skipped"
+            exit 0
+          fi
+          lake env "$L4C_BIN" --fresh MatMulRank.SolutionRankNine
+          rc=$?
+          echo "L4C-FRESH|MatMulRank.SolutionRankNine|exit=$rc"
+          echo "L4C-FRESH|MatMulRank.SolutionRankNine|exit=$rc" >> "$RUNNER_TEMP/l4c_fresh.txt"
           exit $rc
 
       - name: Job summary

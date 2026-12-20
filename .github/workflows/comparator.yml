@@ -38,6 +38,11 @@
 # S17-01: from stage 17 on also `comparatorPlusOne.json` (MatMulRank.ChallengePlusOne against
 # MatMulRank.SolutionPlusOne, all five names in theorem_names, same steps, the same check of the
 # export targets and the same control), as a third matrix entry of its own.
+#
+# S18-01: from stage 18 on also `comparatorRankNine.json` (MatMulRank.ChallengeRankNine against
+# MatMulRank.SolutionRankNine, the name MatMulRank.rank_three_two_nine_eq_45_all in
+# theorem_names, same steps, the same check of the export targets and the same control), as a
+# fourth matrix entry of its own.
 
 name: Comparator (Challenge vs Solution)
 
@@ -56,8 +61,9 @@ on:
       - "lean/comparatorBundle6313.json"
       - "lean/comparatorPappus.json"
       - "lean/comparatorPlusOne.json"
+      - "lean/comparatorRankNine.json"
   push:
-    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15, stufe16, stufe17]
+    branches: [main, stufe6, stufe8, stufe11, stufe12, stufe13, stufe14, stufe15, stufe16, stufe17, stufe18]
     paths:
       - ".github/workflows/comparator.yml"
       - "lean/**"
@@ -84,6 +90,8 @@ jobs:
             pairs: "pappus:comparatorPappus.json"
           - group: stage 17 pair
             pairs: "plusone:comparatorPlusOne.json"
+          - group: stage 18 pair
+            pairs: "ranknine:comparatorRankNine.json"
     env:
       PAIRS: ${{ matrix.pairs }}
     defaults:
