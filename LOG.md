@@ -10460,3 +10460,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiunddreißigster Teil: C₁₂ ohne H (Fable) zurück
+
+- **Abgelegt:** Fable #1759 (`erkundung/a10-a12/fable-c12-neuer-ansatz.md`). Neuer Zugang über die Stellen außerhalb des Trägers von U; Satz C: mindestens fünf (sechs) Ω-Stellen im Träger von U; kein Ausschluss von C₁₂.
+- **Nachgerechnet:** drei Programme vom Begleitchat ausgeführt, Ausgaben gleich.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (zweiundzwanzigster Nachtrag), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

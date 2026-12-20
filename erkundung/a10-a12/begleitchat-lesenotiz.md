@@ -543,3 +543,20 @@ Abgelegt mit dem Programm als `chatgpt-c12-lemma-b/c12lemmab.py`. Attribution: O
 **Nachgerechnet (Begleitchat).** `c12lemmab.py` läuft mit Exit 0 in unter einer Sekunde, die Ausgabe ist zeichengleich mit dem Bericht (`ausgabe-begleitchat.txt`).
 
 **Einordnung.** C₁₂ wird wieder etwas kleiner, aber kein Rest fällt ganz. Der F₂-Strang ist bei C₁₂ an einem Punkt, an dem lokale Tests nicht mehr reichen.
+
+## Nachtrag 20.12. (zweiundzwanzigster): C₁₂, ein Weg ohne H (Fable)
+
+### Fable, Pull Request 1759: `fable-c12-neuer-ansatz.md`
+
+**Ergebnis (übernommen).** C₁₂ ist nicht ausgeschlossen, aber es gibt einen neuen Zugang.
+- **Wörterbuch für nichtstraffe Verfahren (Satz A):** u und ℓ₀ aus dem bewegten Rahmen sind binäre Größen des Verfahrens. Die Ω-Stellen außerhalb des Trägers von U (Ω₀) haben Klassen, die modulo E_Y unabhängig sind, sobald E_Y⁺ = E_Y.
+- **Reste mit u = 2 (Nr. 3 bis 6):** binärer Datensatz ohne H, gleiche Gestalt wie der straffe Fall. „H binär“ und „H nicht binär“ zugleich erfasst.
+- **Satz C:** |Ω₀| ≤ 12, mit Dots Punktzerfall |Ω₀| ≤ 11. Mindestens fünf bzw. sechs der 17 Ω-Stellen liegen im Träger von U.
+- **Kein Ausschluss:** Für die Stellen im Träger von U versagen (G), (L) und (S) zugleich. Die Reste mit ℓ₀ > 0 erreicht der Weg nicht; dort fehlt die Unabhängigkeit der Klassen um δ_Y (vermutet δ_Y ≤ ℓ₀).
+- **F₂ gebraucht:** beim Einsetzen (Ränge von ⟨3,2,10⟩, ⟨3,2,11⟩ über F₂), bei den 42 Rahmen der Fano-Ebene, bei drei Farben.
+- Fünf weitere globale Ansätze tragen nicht (`versuche/V-C12-neuer-ansatz-global.md`).
+- Kontrollgrenze: Unter den 549 Testverfahren ist keines mit u > 0.
+
+**Nachgerechnet (Begleitchat).** `datensatz.py`, `zaehlung.py` und `relationen.py` laufen mit Exit 0, die Ausgaben sind zeichengleich mit den abgelegten Läufen.
+
+**Einordnung.** Ein echter neuer Zugang, der Fables straffe Maschine auf C₁₂ überträgt. Er schließt C₁₂ nicht, macht aber aus „H nicht binär“ eine Frage über die Stellen im Träger von U. Fables offene Ansatzpunkte (§5): die Kerne ker ζ für ζ ∈ U und der Quotient nach d (Format ⟨2,2,12⟩, Rang 42).
