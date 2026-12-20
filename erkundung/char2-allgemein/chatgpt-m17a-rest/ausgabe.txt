@@ -1,0 +1,10 @@
+Hilfstupel (alle u, aus Opus): 56
+u<2 (nicht neu behandelt): 30
+Gruppe (B,R,a_b) | vor Normalentraeger | nach Normalentraeger | nach neuem Lemma
+(2, 0, 0) 4 4 4
+(2, 0, 1) 4 4 4
+(2, 1, 1) 6 6 0
+(3, 0, 0) 6 6 0
+(3, 0, 1) 6 0 0
+u=2 insgesamt: 26 20 8
+Dritte Normalkomponente: F4-Koordinatenidentitaet, Tests: 16384

@@ -21,7 +21,7 @@ Grundlage: `opus-m17-defekt.md` (Profile M17a, M17b, M17c bei Länge 83). Alle B
 - Die Ω-Normalen haben in C/C_H Rang mindestens 5 + γ.
 - Kein Ausschluss, kein 83er.
 
-**Nachgerechnet (Begleitchat).** `fano.py` läuft, Ausgabe gleich `lauf.txt` (Fano-Ränge und die endliche Plausibilitätskontrolle). `profile_m17.py` ist byte-gleich mit der Repo-Datei unter `opus-m17-defekt/`.
+**Nachgerechnet (Begleitchat).** `fano.py` läuft, Ausgabe gleich `lauf.txt` (Fano-Ränge und die endliche Plausibilitätskontrolle). `profile_m17.py` ist bis auf eine Leerzeile am Dateiende gleich der Repo-Datei unter `opus-m17-defekt/` (in einer früheren Fassung dieser Notiz stand fälschlich „byte-gleich“).
 
 ## Dot: `chatgpt-m17a-normalentraeger.md` mit Prüfer unter `chatgpt-m17a-normalentraeger/` (20.12.2026)
 
@@ -35,3 +35,16 @@ Grundlage: `opus-m17-defekt.md` (Profile M17a, M17b, M17c bei Länge 83). Alle B
 ## Einordnung
 
 Neue Front unten bei Breite 17. Dots Herleitungen stützen sich auf mehrere übernommene Prosa-Eingänge (Opus M17, Restprofile 9–11, Mischrang). Die Programme prüfen Ränge und Tupelfilter, nicht die Herleitungen. Gegenlesung erst gebündelt, wenn M17a geschlossen oder festgefahren ist.
+
+## Dot: `chatgpt-m17a-rest.md` mit Prüfer unter `chatgpt-m17a-rest/` (20.12.2026)
+
+Auftrag `auftrag-chatgpt-m17a-rest.md`, Lesestand `c713fda`.
+
+**Ergebnis (übernommen).**
+- Neues Lemma B + R ≤ 2 im Teilzweig u = 2, w = 0. Zwei Schritte: Die ersten Richtungsfehler haben für jede gute Richtung denselben Kern K (§2, über ein Büschel von Rang-eins-Abbildungen und L1); im gemeinsamen Kern verschwindet auch ψ (§3, über den zweiten Fehler einer gemischten Koszul-Syzygie, w = N₀x in Charakteristik 2).
+- Damit fallen (B, R, a_b) = (3, 0, 0) und (2, 1, 1), je sechs Hilfstupel.
+- Von den 26 Hilfstupeln mit u = 2 bleiben acht: vier mit (2, 0, 0), vier mit (2, 0, 1). Dort ist u_μ = T u_λ mit T ∈ GL(U); der neue Beweis trifft diese Gruppen nicht. Die 30 Tupel mit u < 2 sind weiter nicht behandelt.
+
+**Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich `ausgabe.txt` (Tupelfilter 26 → 20 → 8; Koordinatenidentität (4) auf 16 384 Belegungen über F₄). `profile_m17.py` ist bis auf eine Leerzeile am Dateiende gleich der Repo-Datei. Das Programm prüft Zählung und eine Termidentität, nicht die Herleitung.
+
+**Einordnung.** Guter Fortschritt in einer Sitzung. M17a hat jetzt bei u = 2 noch acht Hilfstupel, dazu 30 mit u < 2; M17b (bedingt) und M17c bleiben offen. Gegenlesung der vier M17a-Berichte gebündelt, wenn der Zweig u = 2 zu ist oder hängt.
