@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **782.**, der nächste der **783.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **783.**, der nächste der **784.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -247,3 +247,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **19.12., 22:10:** Dots Restgeraden-Pilot abgelegt (Prüfer ausgeführt; 1+1+1 lokal verworfen, kein Profilausschluss); Wang-Atlas (2825 Unterräume, 31 Klassen, nachgezählt) für nach der Gegenlesung vorgemerkt. LOG-Teil 780 (vergeben), nächster der 781.
 - **20.12., 07:50:** Gegenlese-Bündel vergeben: Opus (⟨3,2,13⟩-Kette), Helium (projektiv + Kommutator, F₄-Test), GDR (Prior Art Kommutator); dazu Opus-Machbarkeit A₉ und Stapleton + 2. LOG-Teil 781 (vergeben), nächster der 782.
 - **20.12., 08:05:** Helium (#1671): projektive Schnittgeraden und Kommutator tragen, F₄-Test reproduziert; stand.yml nachgeführt. Dots Atlas-Gerüst abgelegt (erkundung/atlas/). LOG-Teil 782 (vergeben), nächster der 783.
+- **20.12., 08:20:** Opus (#1673): ⟨3,2,13⟩-Grundlage trägt, Lücke nur bei Rand 25 (gesichert ≤ 28 Innenterme). Opus (#1674): A₉ in 4–6 Sitzungen portierbar, Stapleton + 2 zu teuer. LOG-Teil 783 (vergeben), nächster der 784.

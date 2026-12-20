@@ -105,3 +105,17 @@ Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigene
 - Die Restklassen verteilen sich auf 42, 294, 1302 und 5334.
 
 **Wang-Atlas (Dots Vorschlag im Chat, 19.12., nicht als Datei).** Dot schlägt vor, die Schnittschranken wie bei Tomar, Rousseau und Rudich (arXiv:2612.19539, Rang 23 von ⟨3,3,3⟩ über F₂) nach Klassen linker Unterräume zu ordnen. Ich habe seine Zählung selbst nachgerechnet: Der Raum der binären 3×2-Matrizen hat 2825 Unterräume. Unter GL₃(F₂) × GL₂(F₂) zerfallen sie in 31 Klassen. Die Schranken für die Klassen sind noch nicht eingetragen. Das soll erst nach der Gegenlesung am 20.12. geschehen.
+
+## Nachtrag 20.12.: Opus-Gegenlesung der Kette (Pull Request 1673)
+
+**übernommen (Quelle).** `opus-gegenlesung-fanokette.md` (Claude Code, Opus).
+
+**Befund:**
+- **Lean-Signaturen:** Sie sind parametrisch in m und r, nirgends ist r = 63 oder eine Restfallliste eingebaut (trägt mit Reparatur). Die zusätzliche Generizität des Rahmens folgt nicht aus dem Wortlaut von `frame_gen`, wohl aber aus seinem Beweisweg über `lemmaA_with_factor`.
+- **Fano-Kern §1:** Die sieben Profile und der Frobenius-Schritt tragen.
+- **Fano-Kern §§2–3:** Paarzwang, Zerlegung U = ⊕U_ij, F₄-Gegenbeispiel und 14er-Kerntest tragen.
+- **Hankel §§1–2:** Defektzerlegung und Ausnahmegerade tragen.
+- **Fester Block §§1–3:** trägt mit Reparatur. Für die Spaltung der beweglichen Fälle gibt Opus ein direktes Argument. Die binäre Spezialisierung hat er nur grob nachvollzogen.
+- **Rand 25:** Der Shitov-Schnitt trägt (von Opus selbst rekonstruiert), ebenso das Hilfsargument. Die e-Schranke ist repariert. Es bleibt eine Lücke in §3 Abs. 2: Beim Ausschluss der exakten Außenspaltung fehlen die Normalzeilen-Anteile der Gruppenprodukte. Gesichert ist deshalb nur δ ≥ 10, also höchstens 28 Innenterme. „Höchstens 25“, die Marken 28/36 bis 26/38 und §4 hängen offen.
+
+**Einordnung (Begleitchat).** Die Grundlage der Kette ist damit gegengelesen: Profile, Paarzwang, Ausnahmegerade und fester Block. Offen ist der Rand des festen Blocks zwischen 25 und 28 Innentermen. Das ist eine klar benannte Stelle für Dot, keine Gefahr für den Rest. Der Fano-Gleichlastlauf (s ≥ 7) und der Restgeraden-Pilot bauen auf Profilen und Paarzwang auf. Für sie ist die Grundlage jetzt gesichert.

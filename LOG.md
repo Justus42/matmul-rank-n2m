@@ -10012,3 +10012,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertdreiundachtzigster Teil: Opus-Gegenlesung der ⟨3,2,13⟩-Kette und Lean-Machbarkeit
+
+- **Zurück, Claude Code (Opus), Pull Request 1673:** Gegenlesung der Kette zum binären ⟨3,2,13⟩.
+  - Signaturen sind parametrisch (trägt mit Reparatur zur Generizität).
+  - Profile, Frobenius, Paarzwang, Kerntest und Ausnahmegerade tragen.
+  - Der feste Block trägt mit Reparatur.
+  - Rand 25 hat eine Lücke in §3 Abs. 2. Gesichert sind nur höchstens 28 Innenterme.
+- **Zurück, Claude Code (Opus), Pull Request 1674:** Lean-Machbarkeit. A₉ baut gegen main und ist in 4–6 Sitzungen portierbar. Stapleton + 2 ist eine echte Formalisierung mit etwa 10–25 Sitzungen.
+- **stand.yml:** Fano-Kern, Ausnahmegerade und fester Block gegengelesen von Opus; Hinweis zur Lücke bei Rand 25; beide Aufträge zurück.
+- **Lesenotizen:** `erkundung/moonshots/3213-fanokern/begleitchat-lesenotiz.md` (Nachtrag), `erkundung/lean-machbarkeit/begleitchat-lesenotiz.md`.
+- **Vergeben:** ChatGPT (Dot) soll die Lücke bei Rand 25 schließen oder den festen Zweig ab 28 neu fassen. Auftrag: `erkundung/moonshots/3213-fanokern/auftrag-chatgpt-rand25-luecke.md`.
+- **Nachgeführt:** Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
