@@ -25,6 +25,6 @@ Das ZIP liegt entpackt unter `fenster-pruefer/`.
 - Kein binärer 74er. Von den 21 Fenstern sind 8 exakt ausgeschlossen, auch das kleinste (41 → 40). 13 bleiben offen, meist weil die Zählersuche ihre Grenze erreicht hat, nicht weil ein Vektor durchkommt.
 - Neue Werkzeuge: Koszul-Ränge der Quotienten als exakte Untergrenzen; bei Gleichheit erzwungene Faktorräume, dann drei exakte Ausschlüsse (Dimension, Spann, Quotient). Kein Ausschluss beruht allein auf MILP.
 
-**Nachgerechnet (Begleitchat).** In einer frischen Kopie: `make.py` erzeugt die acht Fensterdateien zeichengleich; `exact` (C++, neu übersetzt) endet bei allen acht mit `complete 1`, die Logs sind zeichengleich; `realize.py` erzeugt die acht `.real`-Dateien zeichengleich; `checkcuts.py` gibt dieselbe Ausgabe. `summary.py` braucht den Basislauf `exact.out` und lief in der Kopie deshalb nicht.
+**Nachgerechnet (Begleitchat).** In einer frischen Kopie: `make.py` erzeugt die acht Fensterdateien zeichengleich; `exact` (C++, neu übersetzt) endet bei allen acht mit `complete 1`, die Logs sind zeichengleich; `realize.py` erzeugt die acht `.real`-Dateien zeichengleich; `checkcuts.py` (mit den mitgelieferten `.kill`-Dateien) und `summary.py` (mit dem mitgelieferten Basislauf `exact.out`) geben dieselbe Ausgabe.
 
 **Einordnung.** Die Frage nach einem binären 74er für m = 15 bleibt offen. Die Abbruchregel ist erreicht. Weitere Fenster oder Starts nur auf ausdrücklichen neuen Auftrag.
