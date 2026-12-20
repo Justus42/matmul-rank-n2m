@@ -28,3 +28,17 @@ Das ZIP liegt entpackt unter `fenster-pruefer/`.
 **Nachgerechnet (Begleitchat).** In einer frischen Kopie: `make.py` erzeugt die acht Fensterdateien zeichengleich; `exact` (C++, neu übersetzt) endet bei allen acht mit `complete 1`, die Logs sind zeichengleich; `realize.py` erzeugt die acht `.real`-Dateien zeichengleich; `checkcuts.py` (mit den mitgelieferten `.kill`-Dateien) und `summary.py` (mit dem mitgelieferten Basislauf `exact.out`) geben dieselbe Ausgabe.
 
 **Einordnung.** Die Frage nach einem binären 74er für m = 15 bleibt offen. Die Abbruchregel ist erreicht. Weitere Fenster oder Starts nur auf ausdrücklichen neuen Auftrag.
+
+## Dot, Upload: `chatgpt-3216-79er-naehte.md` mit Prüfer-ZIP (20.12.2026)
+
+Ohne Auftragsdatei, von Justus weitergegeben. Das ZIP liegt entpackt unter `naht-pruefer/`. Die fünf Eingaben `s0`–`s5.json` sind als JSON gleich den Dateien unter `pruefer/` (nur der Zeilenumbruch am Dateiende fehlt).
+
+**Ergebnis (übernommen).**
+- Verklebt man Kopien der fünf binären 79er für ⟨3,2,16⟩ über gemeinsame Spalten und wählt eine Basis aus dem ganzen geklebten Produktspann, entsteht keine Rate unter 79/16. Das gilt für beliebige Koordinatenüberlappungen, auch mit Zyklen. Kleinere Teilräume, die nur die Ausgabescheiben tragen, sind nicht erfasst.
+- Eine Einzelnaht verliert höchstens 4 Produkte (alle 65 535 Richtungen), eine Koordinatendreiernaht höchstens 14.
+- Ein Spaltenring aus N ≥ 3 Blöcken spart höchstens 4N + 2 (mit der übernommenen Untergrenze R(⟨3,2,14⟩) ≥ 69).
+- Schwelle: Eine lineare Dreiernaht mit Verlust 15 gäbe zugleich einen binären 64er für ⟨3,2,13⟩ und eine bessere Rate. Allgemeine Dreiernähte sind nur im markierten Teilbereich aufgezählt (größter Wert 14).
+
+**Nachgerechnet (Begleitchat).** In einer frischen Kopie laufen `prep.py`, `allcoord.py`, `scan -l`, `triple` und `markedplane` (C++ neu übersetzt); alle Ausgaben sind zeichengleich mit den mitgelieferten.
+
+**Einordnung.** Verkleben ist als Hebel für ⟨3,2,m⟩ über F₂ weitgehend erledigt. Offen bleibt genau eine Frage: eine lineare Dreiernaht mit Verlust 15 im 79er-Spann. Sie berührt den laufenden Auftrag `../3213-fanokern/auftrag-chatgpt-3213-69-gegen-65.md`, weil sie einen binären 64er für m = 13 liefern würde.

@@ -10478,3 +10478,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (sechster Nachtrag vom 20.12.), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertvierunddreißigster Teil: Zweig 28/36 (Neon), C₁₂ in den Koordinaten von 𝒟 (Fable), Nähte der binären 79er (Dot)
+
+- **Abgelegt:** Neon (Pull Request 1762, enthalten) `erkundung/moonshots/3213-fanokern/antigravity-ungesaettigte-profile.md`. Satz 1 leert 27 der 48 Profile des Zweigs 28/36; 21 offen.
+- **Abgelegt:** Fable (Pull Request 1763, enthalten) `erkundung/a10-a12/fable-c12-quotient-222.md` mit Versuchsnotiz `versuche/V-C12-quotient-222.md`. Kein Ausschluss; Satz E hebt die Zahl der Ω-Stellen im Träger von U in Rest Nr. 3 auf mindestens sieben; Rest Nr. 3 ist eine endliche Suchfrage.
+- **Abgelegt:** Dot `erkundung/moonshots/3215-binaer/chatgpt-3216-79er-naehte.md` (Upload, ohne Auftragsdatei) mit Prüfer unter `naht-pruefer/`. Verkleben senkt die Rate 79/16 nicht; offen eine lineare Dreiernaht mit Verlust 15.
+- **Nachgerechnet:** `verify_28_36.py`; `kontrolle_d.py`, `konstanter_teil.py`; `prep.py`, `allcoord.py`, `scan`, `triple`, `markedplane`. Alle Ausgaben zeichengleich, bei `konstanter_teil.py` bis auf die Laufzeitangaben.
+- **Nicht erneut abgelegt:** Dots Frobenius-Bericht, als Upload noch einmal gekommen, ist byte-gleich mit dem im dreiunddreißigsten Teil abgelegten.
+- **Nachgeführt:** `erkundung/stand.yml`, drei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

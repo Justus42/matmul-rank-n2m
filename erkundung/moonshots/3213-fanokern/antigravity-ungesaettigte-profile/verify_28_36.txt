@@ -1,0 +1,132 @@
+=== 1. Branch 28/36 profiles: Theorem 1 (d_j >= 5 + 2*k_j) ===
+Verified 48/48 profiles match zweig-28-36-pruefer/profile.csv.
+  K=5: total=24, eliminated=19, surviving= 5
+  K=4: total=16, eliminated= 7, surviving= 9
+  K=3: total= 6, eliminated= 1, surviving= 5
+  K=2: total= 2, eliminated= 0, surviving= 2
+  TOTAL: total=48, eliminated=27, surviving=21
+
+Eliminated profiles (27):
+  ID  0 (K=5): ((3, 2), (5, 1), (5, 2)), d=[10, 8, 8], slacks=[1, 1, -1]
+  ID  1 (K=5): ((3, 3), (5, 0), (5, 2)), d=[10, 8, 8], slacks=[-1, 3, -1]
+  ID  2 (K=5): ((3, 3), (5, 1), (5, 1)), d=[10, 8, 8], slacks=[-1, 1, 1]
+  ID  3 (K=5): ((4, 1), (4, 2), (5, 2)), d=[9, 9, 8], slacks=[2, 0, -1]
+  ID  4 (K=5): ((4, 1), (4, 3), (5, 1)), d=[9, 9, 8], slacks=[2, -2, 1]
+  ID  6 (K=5): ((4, 2), (4, 3), (5, 0)), d=[9, 9, 8], slacks=[0, -2, 3]
+  ID  7 (K=5): ((1, 4), (6, 0), (6, 1)), d=[12, 7, 7], slacks=[-1, 2, 0]
+  ID  8 (K=5): ((2, 3), (5, 0), (6, 2)), d=[11, 8, 7], slacks=[0, 3, -2]
+  ID 10 (K=5): ((2, 3), (5, 2), (6, 0)), d=[11, 8, 7], slacks=[0, -1, 2]
+  ID 11 (K=5): ((3, 2), (4, 1), (6, 2)), d=[10, 9, 7], slacks=[1, 2, -2]
+  ID 13 (K=5): ((3, 2), (4, 3), (6, 0)), d=[10, 9, 7], slacks=[1, -2, 2]
+  ID 14 (K=5): ((3, 3), (4, 1), (6, 1)), d=[10, 9, 7], slacks=[-1, 2, 0]
+  ID 15 (K=5): ((3, 3), (4, 2), (6, 0)), d=[10, 9, 7], slacks=[-1, 0, 2]
+  ID 16 (K=5): ((1, 4), (5, 0), (7, 1)), d=[12, 8, 6], slacks=[-1, 3, -1]
+  ID 17 (K=5): ((1, 4), (5, 1), (7, 0)), d=[12, 8, 6], slacks=[-1, 1, 1]
+  ID 18 (K=5): ((2, 3), (4, 1), (7, 1)), d=[11, 9, 6], slacks=[0, 2, -1]
+  ID 20 (K=5): ((3, 2), (3, 2), (7, 1)), d=[10, 10, 6], slacks=[1, 1, -1]
+  ID 21 (K=5): ((3, 2), (3, 3), (7, 0)), d=[10, 10, 6], slacks=[1, -1, 1]
+  ID 22 (K=5): ((1, 4), (4, 1), (8, 0)), d=[12, 9, 5], slacks=[-1, 2, 0]
+  ID 24 (K=4): ((3, 2), (5, 0), (5, 2)), d=[10, 8, 8], slacks=[1, 3, -1]
+  ID 26 (K=4): ((3, 3), (5, 0), (5, 1)), d=[10, 8, 8], slacks=[-1, 3, 1]
+  ID 27 (K=4): ((4, 1), (4, 1), (5, 2)), d=[9, 9, 8], slacks=[2, 2, -1]
+  ID 29 (K=4): ((4, 1), (4, 3), (5, 0)), d=[9, 9, 8], slacks=[2, -2, 3]
+  ID 31 (K=4): ((1, 4), (6, 0), (6, 0)), d=[12, 7, 7], slacks=[-1, 2, 2]
+  ID 36 (K=4): ((3, 3), (4, 1), (6, 0)), d=[10, 9, 7], slacks=[-1, 2, 2]
+  ID 37 (K=4): ((1, 4), (5, 0), (7, 0)), d=[12, 8, 6], slacks=[-1, 3, 1]
+  ID 41 (K=3): ((3, 3), (5, 0), (5, 0)), d=[10, 8, 8], slacks=[-1, 3, 3]
+
+Surviving profiles (21):
+  ID  5 (K=5): ((4, 2), (4, 2), (5, 1)), d=[9, 9, 8], slacks=[0, 0, 1]
+  ID  9 (K=5): ((2, 3), (5, 1), (6, 1)), d=[11, 8, 7], slacks=[0, 1, 0]
+  ID 12 (K=5): ((3, 2), (4, 2), (6, 1)), d=[10, 9, 7], slacks=[1, 0, 0]
+  ID 19 (K=5): ((2, 3), (4, 2), (7, 0)), d=[11, 9, 6], slacks=[0, 0, 1]
+  ID 23 (K=5): ((2, 3), (3, 2), (8, 0)), d=[11, 10, 5], slacks=[0, 1, 0]
+  ID 25 (K=4): ((3, 2), (5, 1), (5, 1)), d=[10, 8, 8], slacks=[1, 1, 1]
+  ID 28 (K=4): ((4, 1), (4, 2), (5, 1)), d=[9, 9, 8], slacks=[2, 0, 1]
+  ID 30 (K=4): ((4, 2), (4, 2), (5, 0)), d=[9, 9, 8], slacks=[0, 0, 3]
+  ID 32 (K=4): ((2, 3), (5, 0), (6, 1)), d=[11, 8, 7], slacks=[0, 3, 0]
+  ID 33 (K=4): ((2, 3), (5, 1), (6, 0)), d=[11, 8, 7], slacks=[0, 1, 2]
+  ID 34 (K=4): ((3, 2), (4, 1), (6, 1)), d=[10, 9, 7], slacks=[1, 2, 0]
+  ID 35 (K=4): ((3, 2), (4, 2), (6, 0)), d=[10, 9, 7], slacks=[1, 0, 2]
+  ID 38 (K=4): ((2, 3), (4, 1), (7, 0)), d=[11, 9, 6], slacks=[0, 2, 1]
+  ID 39 (K=4): ((3, 2), (3, 2), (7, 0)), d=[10, 10, 6], slacks=[1, 1, 1]
+  ID 40 (K=3): ((3, 2), (5, 0), (5, 1)), d=[10, 8, 8], slacks=[1, 3, 1]
+  ID 42 (K=3): ((4, 1), (4, 1), (5, 1)), d=[9, 9, 8], slacks=[2, 2, 1]
+  ID 43 (K=3): ((4, 1), (4, 2), (5, 0)), d=[9, 9, 8], slacks=[2, 0, 3]
+  ID 44 (K=3): ((2, 3), (5, 0), (6, 0)), d=[11, 8, 7], slacks=[0, 3, 2]
+  ID 45 (K=3): ((3, 2), (4, 1), (6, 0)), d=[10, 9, 7], slacks=[1, 2, 2]
+  ID 46 (K=2): ((3, 2), (5, 0), (5, 0)), d=[10, 8, 8], slacks=[1, 3, 3]
+  ID 47 (K=2): ((4, 1), (4, 1), (5, 0)), d=[9, 9, 8], slacks=[2, 2, 3]
+
+Output profiles (r_j, k_j, g_j): total=220, eliminated=66, surviving=154
+
+=== 2. Slack-0 rigidity check on the 5 surviving K=5 profiles ===
+  ID  5: ((4, 2), (4, 2), (5, 1)), slacks=[0, 0, 1], slack-0 colors=[0, 1]
+    sender i=0 (k_i=2) -> receiver j=1 (k_j=2, s_j<=2) in R_2: dim(R_2/p(U))=1 <= cap=4 [ok]
+    sender i=1 (k_i=2) -> receiver j=0 (k_j=2, s_j<=2) in R_2: dim(R_2/p(U))=1 <= cap=4 [ok]
+  ID  9: ((2, 3), (5, 1), (6, 1)), slacks=[0, 1, 0], slack-0 colors=[0, 2]
+    sender i=0 (k_i=3) -> receiver j=2 (k_j=1, s_j<=2) in R_1: dim(R_1/p(U))=1 <= cap=4 [ok]
+    sender i=2 (k_i=1) -> receiver j=0 (k_j=3, s_j<=1) in R_1: dim(R_1/p(U))=1 <= cap=2 [ok]
+  ID 12: ((3, 2), (4, 2), (6, 1)), slacks=[1, 0, 0], slack-0 colors=[1, 2]
+    sender i=1 (k_i=2) -> receiver j=2 (k_j=1, s_j<=2) in R_0: dim(R_0/p(U))=0 <= cap=4 [ok]
+    sender i=2 (k_i=1) -> receiver j=1 (k_j=2, s_j<=2) in R_0: dim(R_0/p(U))=0 <= cap=2 [ok]
+  ID 19: ((2, 3), (4, 2), (7, 0)), slacks=[0, 0, 1], slack-0 colors=[0, 1]
+    sender i=0 (k_i=3) -> receiver j=1 (k_j=2, s_j<=2) in R_2: dim(R_2/p(U))=2 <= cap=4 [ok]
+    sender i=1 (k_i=2) -> receiver j=0 (k_j=3, s_j<=1) in R_2: dim(R_2/p(U))=2 <= cap=2 [TIGHT]
+  ID 23: ((2, 3), (3, 2), (8, 0)), slacks=[0, 1, 0], slack-0 colors=[0, 2]
+    sender i=0 (k_i=3) -> receiver j=2 (k_j=0, s_j<=3) in R_1: dim(R_1/p(U))=0 <= cap=6 [ok]
+    sender i=2 (k_i=0) -> receiver j=0 (k_j=3, s_j<=1) in R_1: dim(R_1/p(U))=0 <= cap=0 [TIGHT]
+
+  Toy shared-helper test: m=5, t=2, r=(1,1,3), k=(1,1,0), d=(4,4,2):
+    slacks=[0, 0, 0], sender i=0 -> receiver j=1 in R_2: need=1 > cap=0 [ELIMINATED by Theorem 1B]
+
+=== 3. Subspace-identity verification on explicit outer models ===
+
+--- Model: m=3 full rank-15 (8/7) (m=3, t=1, |L|=8, G=H*U:True) ---
+  color 0: d=2, g=1, k=0, |I|=2, dim(Z_half)=1, dim(piH X')=1, slack=1
+  color 1: d=2, g=1, k=0, |I|=2, dim(Z_half)=1, dim(piH X')=1, slack=1
+  color 2: d=2, g=0, k=0, |I|=1, dim(Z_half)=2, dim(piH X')=0, slack=1
+  Residual slices: dim(S_H)=6/6 (exact!), dim(S_N)=2/3, dim(S_H+S_N)=7/9, dim(S_N/(S_N cap S_H))=1
+
+--- Model: m=3 constructZ gadget (slack 0 in colors 0,2) (m=3, t=1, |L|=8, G=H*U:True) ---
+  color 0: d=3, g=2, k=1, |I|=3, dim(Z_half)=1, dim(piH X')=2, slack=0 [slack=0 verified: N_Z=0+0+0, G_j=1+0+1]
+  color 1: d=2, g=0, k=0, |I|=2, dim(Z_half)=2, dim(piH X')=0, slack=1
+  color 2: d=1, g=0, k=0, |I|=1, dim(Z_half)=1, dim(piH X')=0, slack=0 [slack=0 verified: N_Z=0+0+0, G_j=0+0+0]
+  Residual slices: dim(S_H)=6/6 (exact!), dim(S_N)=2/3, dim(S_H+S_N)=6/9, dim(S_N/(S_N cap S_H))=0
+
+--- Model: m=6 two disjoint gadgets r=(1,1,4), k=(1,1,0) (m=6, t=2, |L|=16, G=H*U:True) ---
+  color 0: d=5, g=2, k=1, |I|=5, dim(Z_half)=3, dim(piH X')=2, slack=1
+  color 1: d=5, g=2, k=1, |I|=5, dim(Z_half)=3, dim(piH X')=2, slack=1
+  color 2: d=2, g=0, k=0, |I|=2, dim(Z_half)=2, dim(piH X')=0, slack=0 [slack=0 verified: N_Z=0+0+0, G_j=0+0+0]
+  Residual slices: dim(S_H)=12/12 (exact!), dim(S_N)=4/6, dim(S_H+S_N)=12/18, dim(S_N/(S_N cap S_H))=0
+
+--- Model: m=13 partial (37,4) (m=13, t=4, |L|=37, G=H*U:False) ---
+  color 0: d=13, g=11, k=4, |I|=15, dim(Z_half)=4, dim(piH X')=11, slack=1
+  color 1: d=9, g=0, k=0, |I|=9, dim(Z_half)=9, dim(piH X')=0, slack=5
+  color 2: d=4, g=0, k=0, |I|=4, dim(Z_half)=4, dim(piH X')=0, slack=0
+  Residual slices: dim(S_H)=26/26 (exact!), dim(S_N)=8/13, dim(S_H+S_N)=26/39, dim(S_N/(S_N cap S_H))=0
+
+--- Model: m=13 partial (38,3) (m=13, t=3, |L|=38, G=H*U:False) ---
+  color 0: d=13, g=10, k=3, |I|=15, dim(Z_half)=6, dim(piH X')=9, slack=4
+  color 1: d=10, g=2, k=0, |I|=11, dim(Z_half)=9, dim(piH X')=2, slack=7
+  color 2: d=3, g=0, k=0, |I|=3, dim(Z_half)=3, dim(piH X')=0, slack=0
+  Residual slices: dim(S_H)=26/26 (exact!), dim(S_N)=6/13, dim(S_H+S_N)=26/39, dim(S_N/(S_N cap S_H))=0
+
+--- Model: m=13 partial (38,4) (m=13, t=4, |L|=38, G=H*U:False) ---
+  color 0: d=13, g=12, k=4, |I|=15, dim(Z_half)=4, dim(piH X')=11, slack=1
+  color 1: d=9, g=0, k=0, |I|=9, dim(Z_half)=9, dim(piH X')=0, slack=5
+  color 2: d=4, g=0, k=0, |I|=4, dim(Z_half)=4, dim(piH X')=0, slack=0
+  Residual slices: dim(S_H)=26/26 (exact!), dim(S_N)=8/13, dim(S_H+S_N)=26/39, dim(S_N/(S_N cap S_H))=0
+
+=== 4. Approach 2: Inner residual tensor <2,2,8>, Shitov bounds, and 4xStrassen ===
+  m'=1: 1-dim (g'<=0) 2*(28-m')=54 vs 56 -> IMPOSSIBLE; 2-dim (g'<=0) 54 vs - -> IMPOSSIBLE
+  m'=2: 1-dim (g'<=1) 2*(28-m')=52 vs 53 -> IMPOSSIBLE; 2-dim (g'<=0) 52 vs 56 -> IMPOSSIBLE
+  m'=3: 1-dim (g'<=2) 2*(28-m')=50 vs 49 -> ok; 2-dim (g'<=1) 50 vs 53 -> IMPOSSIBLE
+  m'=4: 1-dim (g'<=3) 2*(28-m')=48 vs 46 -> ok; 2-dim (g'<=2) 48 vs 49 -> IMPOSSIBLE
+  m'=5: 1-dim (g'<=4) 2*(28-m')=46 vs 42 -> ok; 2-dim (g'<=3) 46 vs 46 -> ok
+  m'=6: 1-dim (g'<=5) 2*(28-m')=44 vs 39 -> ok; 2-dim (g'<=4) 44 vs 42 -> ok
+  Single Strassen [7,3] dual code nonzero weights: [3, 3, 3, 4, 4, 4, 7]
+  4xStrassen example S_H = ker(psi1) cap ker(psi2) (dim 26, Sigma subset S_H):
+    nonzero dual weights = (3, 3, 6), union support = 6, basis terms in S_H = 22/28
+
+ALL CHECKS PASSED.

@@ -191,3 +191,15 @@ Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigene
 **Nachgerechnet (Begleitchat).** `brent.py` bestätigt den 69er an allen 6 084 binären Koeffizienten; `node search.js` reproduziert die 48 Scherungen und den besten Lauf (Ausgabe gleich `result.txt`).
 
 **Einordnung.** Der Abstieg von F₄ nach F₂ kommt bis 69 und hängt dann an der Länge. Ein binärer 64er würde den F₂-Strang bei m = 13 umkehren; deshalb lohnt ein enger Folgeversuch (`auftrag-chatgpt-3213-69-gegen-65.md`).
+
+## Neon (Antigravity), Pull Request 1762: `antigravity-ungesaettigte-profile.md` (20.12.2026)
+
+**Ergebnis (übernommen).**
+- Satz 1 (Halbschnitt-Bilanz): In jedem Außenmodell des Zweigs 28/36 gilt d_j ≥ 5 + 2k_j für jede Farbe. Das leert 27 der 48 Breiten- und Kernprofile und 66 der 220 Ausgabeprofile, darunter die fünf Profile ID 0–4 aus `chatgpt-3213-zweig-28-36.md`.
+- Satz 1B (Starrheit bei Schlupf 0) schließt ein Spielzeugmodell aus, aber keines der fünf übrigen Profile mit K = 5 (bei ID 19 scharfe Gleichheit).
+- Ansatz 2 (ganzer innerer Resttensor, dim S_H = 26, Dualcode-Schranken nach Shitov) gibt keinen Gesamtausschluss; passende Räume gibt es schon in vier Strassen-Blöcken.
+- Offen: 21 der 48 Profile (154 der 220 Ausgabeprofile). F₂ wird beim Eintritt in den dreifarbigen Fano-Zweig gebraucht.
+
+**Nachgerechnet (Begleitchat).** `verify_28_36.py` läuft mit Exit 0, die Ausgabe ist zeichengleich mit `verify_28_36.txt`.
+
+**Einordnung.** Der erste echte Fortschritt im Zweig 28/36: Mehr als die Hälfte der Profile fällt mit einer einfachen Bilanz. Die Herleitung von Satz 1 ist kurz und sollte gegengelesen werden, bevor darauf gebaut wird. Neon nennt zwei Wege für den Rest: die Schlupf-0-Gleichungen in den fünf Profilen mit K = 5 oder eine Kopplung der Projektionen an ⟨2,2,8⟩.

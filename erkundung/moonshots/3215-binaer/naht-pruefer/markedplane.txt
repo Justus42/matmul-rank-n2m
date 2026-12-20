@@ -1,0 +1,5 @@
+s0.json.dat planes=2654127 exact-fallback=0 witness=(0,0)
+s2.json.dat planes=2162622 exact-fallback=0 witness=(0,0)
+s3.json.dat planes=2654127 exact-fallback=0 witness=(0,0)
+s4.json.dat planes=2654127 exact-fallback=0 witness=(0,0)
+s5.json.dat planes=2654127 exact-fallback=0 witness=(0,0)
