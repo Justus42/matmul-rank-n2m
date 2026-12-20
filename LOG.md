@@ -10237,3 +10237,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertachter Teil: Gegenlesung m = 11, C₁₂-Reste, Lean-Schätzung
+
+- **Plan (Justus):** Astras Dreiwurzel-Ergebnis abwarten. Ist bis morgen kein Weg zu m = 12 absehbar, wird das Einreichungsbündel fertiggestellt. Dot arbeitet vorerst an Covering Arrays.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-gegenlesung-m11.md`, die Kette für m = 11 über F₂.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-c12-reste.md`, die C₁₂-Reste.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-lean-schaetzung-m9-11.md`, Lean-Schätzung für das Bündel.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
