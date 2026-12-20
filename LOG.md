@@ -10150,3 +10150,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtundneunzigster Teil: Helium-Gegenlesung A₁₁/A₁₂
+
+- **Zurück, Antigravity (Gemini 4 Helium), Pull Request 1699:** Astras Ausschluss von A₁₁ und A₁₂ über F₂ trägt, bedingt auf seine Eingänge aus §1. Keine offene Lücke. Die Verzichte auf L, AF (9), (26) und h_ω ≠ 0 sind echt. Teil 2: M = 11 bei allen Restbelegungen; derselbe Test könnte A₁₃ treffen.
+- **Stand:** `a11-a12-f2-ausschluss` gegengelesen (Helium). Kein Status.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
