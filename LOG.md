@@ -10498,3 +10498,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertsechsunddreißigster Teil: Auftrag an Dot, Dreiernaht im Spann der binären 79er
+
+- **Vergeben, ChatGPT (Dot):** `erkundung/moonshots/3215-binaer/auftrag-chatgpt-3216-dreiernaht.md`. Ziel: eine lineare Dreiernaht mit Verlust 15 (gäbe einen binären 64er für ⟨3,2,13⟩) oder ein exakter Ausschluss.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

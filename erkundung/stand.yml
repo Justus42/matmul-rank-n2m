@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T22:25+01:00"
+stand: "2026-12-20T22:30+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -187,6 +187,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: chatgpt-3216-dreiernaht, an: ChatGPT, modell: "Dot", gegenstand: "Binäre 79er: lineare Dreiernaht mit Verlust 15 finden oder ausschließen", datei: "erkundung/moonshots/3215-binaer/auftrag-chatgpt-3216-dreiernaht.md", status: vergeben, seit: "2026-12-20" }
   - { id: chatgpt-3216-79er-naehte, an: ChatGPT, modell: "Dot", gegenstand: "Binäre 79er: was gemeinsame Spalten einsparen", datei: "erkundung/moonshots/3215-binaer/chatgpt-3216-79er-naehte.md", status: zurueck, seit: "2026-12-20", hinweis: "ohne Auftragsdatei, Upload von Justus; keine bessere Rate, Dreiernaht mit Verlust 15 offen" }
   - { id: fable-c12-quotient-222, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "C₁₂ über F₂: Stellen im Träger von U über ker ζ oder den Quotienten ⟨2,2,12⟩ ausschließen", datei: "erkundung/a10-a12/auftrag-fable-c12-quotient-222.md", status: zurueck, seit: "2026-12-20", hinweis: "#1763: kein Ausschluss; Satz E, Rest Nr. 3 endlich" }
   - { id: chatgpt-3213-69-gegen-65, an: ChatGPT, modell: "Dot", gegenstand: "Binärer Dreizehner: 69er aus dem Frobenius-Abstieg gegen einen 65er, Ziel unter 65", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-3213-69-gegen-65.md", status: zurueck, seit: "2026-12-20", hinweis: "Bericht als Upload, abgelegt; kein 64er" }
