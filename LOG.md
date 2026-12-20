@@ -10514,3 +10514,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertachtunddreißigster Teil: Auftrag an Neon, Zweig 28/36 mit K = 5
+
+- **Vergeben, Antigravity (Gemini 4 Neon, Reasoning high):** `erkundung/moonshots/3213-fanokern/auftrag-antigravity-zweig-28-36-k5.md`. Ziel: eines der fünf Profile ID 5, 9, 12, 19, 23 ausschließen, zuerst die scharfen Fälle ID 23 und ID 19.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
