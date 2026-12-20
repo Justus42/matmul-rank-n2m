@@ -201,3 +201,24 @@ Die Prosa-Teile aus Astras §§2–4 wären der größte Brocken.
 - **Kosten der F₂-Kette.** Etwa 5 400 bis 11 200 Zeilen in 10 bis 18 Sitzungen. Teuer sind der A-Rahmen und Astras §§2–4.
 - **Gemeinsamer Unterbau.** A₁₁ und A₁₂ teilen den größten Teil mit A₁₀.
 - **Empfehlung:** A9 allein einreichen. Die F₂-Kette in Etappen formalisieren, mit einem Tor nach den billigen Bausteinen.
+
+## Nachtrag 20.12. (achter): Helium-Gegenlesung A₁₁/A₁₂
+
+**übernommen (Quelle).** `antigravity-gegenlesung-a11-a12.md` (Antigravity, Gemini 4 Helium, Pull Request 1699).
+
+**Urteil (übernommen).**
+- Die Kette in §§2–6, `test.py` und `run.log` tragen, bedingt auf Astras §1. Helium findet keine offene Lücke und keinen falschen Schritt, nur einige stillschweigende Einzeiler.
+- Die behaupteten Verzichte sind echt: Die Kette braucht weder L noch AF (9), AF (26), rationale Unabhängigkeit, h_ω ≠ 0 oder kleinere Rangsätze.
+- **β = ∞** ist ausdrücklich behandelt.
+- **Fano-Lage:** Die Präzisierung aus der A₁₀-Gegenlesung ist gegenstandslos, weil es hier keine Blockzerlegung gibt.
+- **Abstieg und Ausnahmefall.** Die Abstiegszahlen hat Helium für alle (m, k) einzeln nachgerechnet, den Ausnahmefall m = 11, k = 12 geprüft.
+- **Programm.** `test.py` hat Helium unabhängig geprüft, einschließlich der Äquivarianz und eines Laufs ohne Symmetriereduktion.
+
+**Teil 2 (vermutet).**
+1. Alle 232 Restbelegungen haben M = 11. Die Endaufzählung ließe sich wohl durch ein kurzes Fano-Argument ersetzen.
+2. Für m = 13 wäre S = 17, also N ≥ 14 nötig. Gilt M ≤ 11 allgemein, reicht derselbe Test auch für A₁₃.
+3. Das Restrisiko liegt in den Eingängen aus §1, vor allem in den Rahmenidentitäten bei m = 12.
+
+**Einordnung (Begleitchat).**
+- A₁₁/A₁₂ sind jetzt einmal gegengelesen, A₁₀ zweimal. Für die Einreichung fehlt bei A₁₁/A₁₂ eine zweite Lesung, idealerweise zusammen mit E₁₁ und C₁₂.
+- Heliums Punkt 2 stützt den vorgemerkten A₁₃-Auftrag. Über F₄ gibt es dieses Profil, das ist die eingebaute Negativkontrolle: Ein Test, der allgemein M ≤ 11 zeigt, müsste über F₄ scheitern.
