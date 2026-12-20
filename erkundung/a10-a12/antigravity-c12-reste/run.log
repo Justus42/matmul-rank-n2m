@@ -1,0 +1,35 @@
+=== [1] Brent identities (for (12,23) u<=1 proof) ===
+  HK m=5: m=5, r=25, dim(S)=10, all 15 vectors a_k*pi(j)+b_k*j in S
+  m=16, r=79: m=16, r=79, dim(S)=31, all 48 vectors a_k*pi(j)+b_k*j in S
+  All 3 Y-colors: alpha*p_j + beta*q_j = 0 => pi(j)_Y = b0 * j_Y (exact)
+
+=== [2] Moment rank checks on 42 ordered frames over GF(2^10) ===
+  Every 2 distinct ordered frames have rk_F(X) = 2
+  rk_F(X) <= 2 flats (size: count): [(3, 168), (4, 42), (6, 7)]
+  Size-3 (168) and size-4 (42) flats: N(x)X and N(x)(1,X) have FULL row rank
+  Size-6 flats (7 Fano lines): rk(N(x)X) = 2, rk(N(x)(1,X)) = 3
+  Fano line subset size 1: rk(N(x)X)=[1], rk(N(x)(1,X))=[1]
+  Fano line subset size 2: rk(N(x)X)=[2], rk(N(x)(1,X))=[2]
+  Fano line subset size 3: rk(N(x)X)=[2], rk(N(x)(1,X))=[3]
+  Fano line subset size 4: rk(N(x)X)=[2], rk(N(x)(1,X))=[3]
+  Fano line subset size 5: rk(N(x)X)=[2], rk(N(x)(1,X))=[3]
+  Fano line subset size 6: rk(N(x)X)=[2], rk(N(x)(1,X))=[3]
+
+=== [3] Equation D' Q_F + D F_H + ell Q_D = B R (for (11,21) u=1, f not in HP2) ===
+  Verified explicit nontrivial solution (D' not || ell, Q_D not in (D,R)):
+    R=(X0,X1,X2,0), D=X0, ell=X1, D'=X2, B=X2^2
+    Q_D=(0, X2(X1+X2), 0, 0), F_H=(X2(X0+X2), 0, 0, 0)
+  Verified on all 4 Fano points with X0=1: f(P) = 0; at [0:0:1]: f = h0 != 0 => P0=[0:0:1]
+
+=== [4] Transfer of Astra §5.1 to C12 (11,21), u=2 (d=P bin, j in HP1, U subset HP2) ===
+  pairs=117, rk6_survivors=33, deficits=[(2, 6), (3, 12), (4, 30)], completions=0
+
+=== [5] Dot's prüfer checks + Orbit 1/2 analysis for u=2 ===
+  Fano ranks: deg 2 -> 6, deg 3 -> 7
+  1 isolated form: 651 planes, 21 good planes
+  Orbit 1 (2, 16, 18): ALL nonzero-pattern triples lie on lines through P=(0,0,1) (N_2 = 0)
+  Orbit 2 (2, 24, 26): common linear factor s across all 3 patterns; only p=26 has rk(X,Y)=2
+  2 isolated forms (same=True): 198 patterns, 17259 planes, max targets=2/4
+  2 isolated forms (same=False): 429 patterns, 79052 planes, max targets=3/4
+
+ALL CHECKS PASSED.
