@@ -84,3 +84,28 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - §3.1: Die Schranke m_L ≤ 3 und die Punktbudgets.
   - §3.2: Die Koszul-Relation gegen sieben Nullwerte.
 - **Folge.** Die Filter aus §3 und §4 gehören in Astras laufende Aufzählung.
+
+## Nachtrag 20.12. (dritter): Astra, A₁₀ über F₂ ohne Rest
+
+**übernommen (Quelle).** `codex-astra-a10-f2-aufzaehlung.md` mit Programm (Codex, GPT 6.3 Astra, Pull Request 1686).
+
+**Behauptung (Astra).** Unter den genannten Prosa-Eingängen bleibt für A₁₀ über F₂ kein Zweig.
+- **L = 17** fällt neu und unabhängig von Opus: Der Rang von HP₂ auf den sieben Fano-Punkten ist höchstens 14, verlangt sind 17.
+- **Kern bei L = 18 (§3).** Die drei binären inneren Richtungen („Farben“) zerlegen jeden Block. Daraus folgt Geradenlage für jeden Pfadwert. Echte Nichtinzidenz ist damit ohne Defektmodell ausgeschlossen.
+- **Zwei binäre Relationen (§4)** erzwingen drei einfache und vier doppelte Fano-Geraden (35 Rangvektoren, nach Punktbudget 28 Dreiecke). Ein lokaler Farbtest lässt keinen Fall übrig.
+- **Positivkontrolle.** Am binären HK-25er und an einem daraus gebauten 50er bestanden.
+- **Reichweite nach Astra selbst.** Aus der Behauptung folgt R_F₂(⟨3,2,10⟩) = 50 erst zusammen mit der Reduktion jedes binären 49ers auf A₁₀. Diese Reduktion besteht aus Restprofilen, DIM1/DIM2 in Lean und Opus' binärem Schritt und wurde nicht unabhängig geprüft.
+
+**Nachgerechnet (Begleitchat).**
+- `run.sh` läuft in einer Kopie mit Exit 0. Die Ausgabe ist zeichengleich mit `run.log`, abgelegt als `begleitchat-lauf.txt`.
+- Die Punktbudget-Zahlen stimmen mit Dots Tabelle überein: 497/490, 700/661, 496/478, 174/150.
+- Den letzten Schritt (§6, zweite Zeile) habe ich mit einem eigenen kurzen Programm unabhängig nachgezählt (`begleitchat-farbpaare.py`). Von 279.936 Farbpaar-Belegungen erfüllen 27 die Bedingung an den Doppelgeraden, keine die an den einfachen Geraden.
+- Das prüft die Kombinatorik unter Astras Bedingungen, nicht deren Herleitung.
+
+**Einordnung (Begleitchat).**
+- Hält die Kette, ist das der erste exakte Rang von ⟨3,2,10⟩, wenn auch nur über F₂. Dazu fiele der d = 3-Zweig von Dots Außenquotient für den binären Dreizehner.
+- Tragende neue Schritte, die vor allem gegengelesen werden müssen:
+  - §3: Zerlegung nach Farben, Kern der Summenabbildung höchstens eins, Schluss auf Geradenlage;
+  - §4: Verkleben bei vier ausgelassenen Geraden, lokaler Kern genau zweidimensional, Farbtest;
+  - §2: das neue L = 17-Argument und die Rückführung der Pfadargumente auf binäre Werte (BJBᵀ = det(B)J).
+- Dots Kartenblätter und Fables Hilfssätze braucht diese Kette nicht. Sie können warten.

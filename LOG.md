@@ -10079,3 +10079,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunzigster Teil: A₁₀ über F₂ ohne Rest (Astra), Gegenlesungen vergeben
+
+- **Zurück, Codex (GPT 6.3 Astra), Pull Request 1686:** Unter den genannten Eingängen bleibt für A₁₀ über F₂ kein Zweig. Tragend sind die Farbzerlegung (§3), zwei binäre Relationen (§4) und eine endliche Zählung bis null (§6). L = 17 fällt mit einem eigenen Argument. Programm vom Begleitchat in einer Kopie ausgeführt, Ausgabe gleich; den letzten Schritt hat der Begleitchat unabhängig nachgezählt. Nicht gegengelesen.
+- **Vergeben, Claude Code (Opus, Effort high):** `erkundung/a10-a12/auftrag-opus-gegenlesung-f2-kette.md`, die ganze Kette über F₂.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-gegenlesung-farben.md`, Astras §§2–4 und 6.
+- **Neu in beiden Gegenleseaufträgen:** ein zweiter, getrennter Teil „Was sich ergibt“, mit höchstens drei vermuteten Punkten. Das Urteil steht zuerst.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
