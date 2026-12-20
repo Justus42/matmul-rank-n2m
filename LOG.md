@@ -10336,3 +10336,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nicht nachgeführt:** README- und `ergebnisse`-Zeilen zu B-044, `STATUS.md`.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertzwanzigster Teil: Moonshot C₁₂ zurück, Folgeauftrag an Dot
+
+- **Abgelegt:** Opus #1737 (`opus-moonshot-c12.md`). Kein Rest fällt ganz; Lemma B schließt den Fall „H binär“ in drei Resten.
+- **Nachgerechnet:** `lokal.py` vom Begleitchat ausgeführt, Ausgabe gleich.
+- **Vergeben, ChatGPT (Dot):** `erkundung/a10-a12/auftrag-chatgpt-c12-lemma-b.md`, die Fälle „H nicht binär“ nach Lemma B.
+- **Geschlossen:** Pull Request 1205 (Entwurf der Palomar-YAML zu B-043), auf Anweisung von Justus.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (zwanzigster Nachtrag), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
