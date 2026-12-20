@@ -10453,3 +10453,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (fünfter Nachtrag vom 20.12.), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthunderteinunddreißigster Teil: ungesättigte Profile des binären Dreizehners an Gemini
+
+- **Vergeben, Antigravity (Gemini 4 Neon, Reasoning high):** `erkundung/moonshots/3213-fanokern/auftrag-antigravity-ungesaettigte-profile.md`. Globaler Ausschluss für den Zweig 28/36, eng gefasst, mit Abbruchregel.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
