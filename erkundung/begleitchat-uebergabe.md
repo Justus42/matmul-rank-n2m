@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **825.**, der nächste der **826.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **826.**, der nächste der **827.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -292,3 +292,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 19:20:** README-Neufassung #1744 zurück; Gegenlesung an Helium vergeben, Merge danach. LOG-Teil 824 (vergeben), nächster der 825.
 - **20.12., 19:25:** Justus: Stufe 17 beendet. STATUS.md als Schreibhand nachgeführt (B-044 registriert, auf main). Kein neuer LOG-Teil (Stufen-Eintrag).
 - **20.12., 19:35:** Dot 3215 binärer Schnitt (höchstens 75, kein 74er) abgelegt, teils nachgelaufen; Folgeauftrag 21 Fenster an Dot. LOG-Teil 825 (vergeben), nächster der 826.
+- **20.12., 19:45:** Helium #1748 (README trägt mit Korrekturen) abgelegt; Nacharbeit an Opus nach Merge von #1744. LOG-Teil 826 (vergeben), nächster der 827.

@@ -10403,3 +10403,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (neu), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertsechsundzwanzigster Teil: Gegenlesung der README zurück, Nacharbeit vergeben
+
+- **Abgelegt:** Helium #1748 (`erkundung/readme/antigravity-gegenlesung-readme.md`). Links tragen; Richtigkeit, Überdehnung, Verständlichkeit und Vollständigkeit tragen mit Korrekturen. Alle Satznamen, Palomar-IDs und Zahlen der Tabelle nachgeprüft.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/readme/auftrag-opus-readme-nacharbeit.md`, nach dem Merge von Pull Request 1744.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
