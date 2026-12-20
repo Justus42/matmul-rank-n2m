@@ -1,0 +1,5 @@
+start /home/user/matmul-rank-n2m/erkundung/a10-a12/opus-flip-bewertung/start/m16-gf2-auf81.txt m=16 P=2 r=81 violated=0 seed=3 K=4 B=4 S=3
+after initial sweep r=81
+[0.6s] new best r=80 (flips 441843, plus 2) violated=0
+[0.8s] new best r=79 (flips 589815, plus 2) violated=0
+end: start=81 best=79 flips=589815 plus=2 reductions=4 restarts=0 time=0.8s rate=753096/s

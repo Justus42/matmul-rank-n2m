@@ -1,0 +1,14 @@
+{
+ "exp": "b-m10",
+ "start": "start/m10-gf2-auf52.txt",
+ "p": 2,
+ "target": 50,
+ "budget": 120.0,
+ "seeds": "1-8",
+ "configs": {
+  "zufall": "",
+  "s1k4b1": "-K 4 -B 1 -S 1",
+  "s1k4bm1": "-K 4 -B -1 -S 1",
+  "s3k4b4": "-K 4 -B 4 -S 3"
+ }
+}

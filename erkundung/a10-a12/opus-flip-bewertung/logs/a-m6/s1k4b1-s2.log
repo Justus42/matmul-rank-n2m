@@ -1,0 +1,9 @@
+start /home/user/matmul-rank-n2m/erkundung/a10-a12/opus-flip-bewertung/start/m6-gf2-hk3hk3.txt m=6 P=2 r=36 violated=0 seed=2 K=4 B=1 S=1
+after initial sweep r=36
+[32.0s] new best r=35 (flips 23229652, plus 133) violated=0
+[33.5s] new best r=34 (flips 24494558, plus 139) violated=0
+[33.6s] new best r=33 (flips 24554977, plus 139) violated=0
+[33.6s] new best r=32 (flips 24574401, plus 139) violated=0
+[39.0s] new best r=31 (flips 30268950, plus 171) violated=0
+[42.3s] new best r=30 (flips 34069285, plus 194) violated=0
+end: start=36 best=30 flips=34069285 plus=194 reductions=200 restarts=1 time=42.3s rate=804746/s

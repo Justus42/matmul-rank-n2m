@@ -1,0 +1,4 @@
+start /home/user/matmul-rank-n2m/erkundung/a10-a12/opus-flip-bewertung/start/m10-gf2-auf52.txt m=10 P=2 r=52 violated=0 seed=1 K=4 B=1 S=1
+after initial sweep r=52
+[61s] r=55 best=52 flips=42824957 plus=111 red=102 restarts=2 violated=0
+end: start=52 best=52 flips=86268702 plus=199 reductions=182 restarts=5 time=120.9s rate=713694/s

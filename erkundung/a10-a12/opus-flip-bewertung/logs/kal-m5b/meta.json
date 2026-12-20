@@ -1,0 +1,13 @@
+{
+ "exp": "kal-m5b",
+ "start": "start/m5-gf2-hk5.txt",
+ "p": 2,
+ "target": 25,
+ "budget": 60.0,
+ "seeds": "1-8",
+ "configs": {
+  "s3k4b4": "--naive -K 4 -B 4 -S 3",
+  "s1k4bm1": "--naive -K 4 -B -1 -S 1",
+  "s2k4bm1": "--naive -K 4 -B -1 -S 2"
+ }
+}
