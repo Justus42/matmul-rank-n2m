@@ -10428,3 +10428,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertachtundzwanzigster Teil: Ausgabequotient im binären Dreizehner (Dot), Folgeauftrag
+
+- **Abgelegt:** Dot `erkundung/moonshots/3213-fanokern/chatgpt-3213-ausgabequotient.md` (Upload) mit entpacktem Prüfer unter `ausgabequotient-pruefer/`. Ausgabereparaturen liegen in einem Raum D; bei 28/36 sind die Außenausgaben eindeutig; der innere Test modulo D schließt alle Ausgabewahlen an den drei alten Außenmodellen aus. Kein Ausschluss des 64ers.
+- **Nachgerechnet:** alle Programme des ZIP in einer Kopie, Ausgaben zeichengleich.
+- **Vergeben, ChatGPT (Dot):** `erkundung/moonshots/3213-fanokern/auftrag-chatgpt-3213-zweig-28-36.md` (das CA-Projekt braucht Dot gerade nicht).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (vierter Nachtrag vom 20.12.), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
