@@ -10123,3 +10123,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfundneunzigster Teil: A₁₁/A₁₂ über F₂, E₁₁, Lean-Machbarkeit
+
+- **Zurück, Codex (GPT 6.3 Astra), Pull Request 1696:** A₁₁ und A₁₂ fallen über F₂, mit einem Abstieg über m = 8–12. Programm vom Begleitchat ausgeführt, Ausgabe gleich. Nicht gegengelesen.
+- **Zurück, Dot:** E₁₁ bleibt über F₂ offen (284 Hilfstupel, neue Fano-Filter); C₁₂ nicht begonnen. Prüfer ausgeführt, Asserts bestanden. Abgelegt als `erkundung/a10-a12/chatgpt-e11-f2-fano-gram-filtern.md`.
+- **Zurück, Claude Code (Opus), Pull Request 1695:** Kopplung (8) und Diagonalschritt stehen in Lean, nur ein Verbindungssatz fehlt. Die F₂-Kette kostet 10–18 Sitzungen. Empfehlung: A9 allein einreichen und die F₂-Kette in Etappen formalisieren.
+- **Offen über F₂:** E₁₁ (m = 11), C₁₂ (m = 12).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

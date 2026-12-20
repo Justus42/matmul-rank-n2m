@@ -169,3 +169,35 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - die endliche Fano-Aussage.
 
 Die Prosa-Teile aus Astras §§2–4 wären der größte Brocken.
+
+## Nachtrag 20.12. (siebter): A₁₁/A₁₂ (Astra), E₁₁ (Dot), Lean-Machbarkeit (Opus)
+
+### Astra, Pull Request 1696: `codex-astra-a11-a12-f2.md`
+
+**Behauptung (übernommen).** Über F₂ fallen A₁₁ und A₁₂.
+- **Weg:** Ein Abstieg über 8 ≤ m ≤ 12 mit Hilfsfällen für Kodimension k > m + 1. Der Farbtest erlaubt höchstens elf Stellen nach Zusammenfassung gleicher Rahmen, verlangt sind zwölf oder dreizehn.
+- **Weniger Eingänge.** Nach Astra braucht der Weg weder L noch AF (9), (26), rationale Unabhängigkeit oder h_ω ≠ 0. Das wäre schlanker als bei A₁₀.
+- **Gescheiterter Zwischenansatz.** Lokale Ränge und Auslassungen allein reichen nicht, 24 Treffer bleiben. Abgelegt in `versuche/V-A11-A12-farbrang.md`.
+- **Reichweite.** E₁₁ und C₁₂ bleiben außerhalb.
+
+**Nachgerechnet (Begleitchat).** `test.py` läuft in einer Kopie mit Exit 0. Die Ausgabe ist zeichengleich mit `run.log`, abgelegt als `begleitchat-lauf.txt`. Das prüft die Zählung, nicht den Abstieg.
+
+**Einordnung.** Nicht gegengelesen. Der Abstieg ist neu und umfasst m = 8 bis 12. Er sollte in einer gebündelten Gegenlesung geprüft werden, wenn E₁₁ und C₁₂ geklärt sind.
+
+### Dot: `chatgpt-e11-f2-fano-gram-filtern.md`
+
+**Ergebnis (übernommen).** E₁₁ bleibt über F₂ offen.
+- **14 Ausschlüsse.** Eine generische Normierung entfernt 14 Hilfstupel, von 298 bleiben 284.
+- **Neue Filter.** Über die Fano-Kubik sitzt der Ω-Annullator auf höchstens zwei ursprünglichen Linksfaktoren (bei Δ = 2). Dazu kommen Y-Farbverteilungen und ein Kreuzverhältnistest.
+- **Grenze.** Astras Endspiel mit zwei binären Relationen überträgt sich nicht, denn U kostet zusätzliche Ω-Richtungen.
+- **C₁₂.** Nach der Abbruchregel nicht begonnen.
+
+**Nachgerechnet (Begleitchat).** Der Prüfer aus dem Anhang läuft mit Exit 0, beide Asserts (306, 284) bestehen. Die Ausgabe ist abgelegt.
+
+### Opus, Pull Request 1695: `erkundung/lean-machbarkeit/opus-machbarkeit-f2-kette.md`
+
+**Ergebnis (übernommen).**
+- **Kopplung (8).** `triangle_coupling` ist genau die Kopplung (8). Auch der Diagonalschritt 1.8 steht in Lean, als `witness_kernel_diag` und `triangle_witness` in `SlopeSixteenCharTwoClose.lean`. Es fehlt nur ein Verbindungssatz von 50 bis 150 Zeilen.
+- **Kosten der F₂-Kette.** Etwa 5 400 bis 11 200 Zeilen in 10 bis 18 Sitzungen. Teuer sind der A-Rahmen und Astras §§2–4.
+- **Gemeinsamer Unterbau.** A₁₁ und A₁₂ teilen den größten Teil mit A₁₀.
+- **Empfehlung:** A9 allein einreichen. Die F₂-Kette in Etappen formalisieren, mit einem Tor nach den billigen Bausteinen.
