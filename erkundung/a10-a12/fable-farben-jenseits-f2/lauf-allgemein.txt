@@ -1,0 +1,7 @@
+options: (none)
+label patterns passing all local tests: 1156496
+label patterns with a colouring: 0
+
+real	1m53.801s
+user	1m53.267s
+sys	0m0.035s
