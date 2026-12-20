@@ -10311,3 +10311,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Beweisarchitektur gegengelesen, Auftrag zurück), Lesenotiz (achtzehnter Nachtrag), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebzehnter Teil: A₁₃-Restfall und Gegenlesung E.6 zurück
+
+- **Abgelegt:** Dot `chatgpt-a13-restfall.md` (Upload, mit `chatgpt-a13-restfall/a13verify.py`), Restfall von A₁₃ leer. Opus #1733 (`opus-gegenlesung-e6.md`), Astras Nachtrag zu E.6–E.8 trägt.
+- **Nachgerechnet:** Dots Prüfer und Opus' zwei Programme vom Begleitchat ausgeführt, Ausgaben gleich.
+- **Nachgeführt:** `erkundung/stand.yml` (neues Ergebnis zum Restfall, A₁₃- und E₁₁-Einträge, zwei Aufträge zurück), Lesenotiz (neunzehnter Nachtrag), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
