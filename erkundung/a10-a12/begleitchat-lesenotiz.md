@@ -58,3 +58,29 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - `labor.py`: zehn Läufe auf der Pappus-Familie.
 
 **Einordnung.** Für einen teuren Fable-Lauf ist das ein mageres Ergebnis. Der Fallbaum ist aber jetzt klarer geordnet, und der Nebenfund zum Defektträger-Werkzeug ist nützlich. Den kollinearen Eigenlinienfall würde ich nicht wieder an Fable geben, sondern als engen Auftrag an Dot. Vorher sollten Fables Sätze 3, 4 und 6 gegengelesen werden, gebündelt mit Opus' Lemma F.
+
+## Nachtrag 20.12. (zweiter): Dot, binäre Kartenblätter
+
+**übernommen (Quelle).** `chatgpt-a10-binaere-kartenblaetter.md` (Dot, Lesestand `914e6d74`). Den Prüfer aus dem Anhang habe ich unverändert als `chatgpt-a10-binaere-kartenblaetter/fano-filter.py` abgelegt.
+
+**Kern.**
+- **Fano-Bild.** Über F₂ liegen die a-Punkte der Y-Stellen im Bild der Fano-Ebene, also auf höchstens sieben Punkten. Die Rohgeraden der Ω-Stellen sind Fano-Geraden.
+- **Reguläre Blätter leer.** 19 Dimensionen passen nicht auf höchstens sieben reguläre Zweierblöcke. Damit fallen (a), (b), R3-* und der reguläre Teil von (e) und (g), dazu der Transfer auf (8,1) für die regulären Blätter.
+- **Singulärer Punkt.** Jeder binäre A₁₀ hat einen singulären Nichtbasispunkt.
+- **Geradenlage.** Sie erzwingt reine Dreipunktträger. Damit ist (h) leer.
+- **Viergeradenfall.** Hier wird (i) notwendig: κ ist das Produkt dreier Fano-Geraden, und es gilt ρ = 0.
+- **Nichtinzidenz (f).** Für |K| ≥ 5 und für drei kollineare Punkte von K ist sie unmöglich. Sonst bleibt höchstens eine kleine Zahl nichtinzidenter Rohgeraden, der Rest ist echt.
+- **Was offen bleibt:** der singuläre Dreipunktzweig und die echte Nichtinzidenz. Rang 50 folgt nicht.
+- **Für Codex:** Filter auf die Belegungsvektoren. Die Zahlen sind gelabelte Obermengen: 497/490, 700/661, 496/478 und 174/150.
+
+**Nachgerechnet (Begleitchat).** Der Prüfer läuft mit Exit 0. Alle Zahlen der Tabelle in §4 und die Disjunktheitszählung stimmen mit dem Bericht überein. Ausgabe in `begleitchat-lauf.txt`. Das prüft nur die kombinatorischen Filter, nicht die Herleitungen in §§1–3.
+
+**Einordnung.**
+- Das ist der stärkste Schritt bei A₁₀ seit langem. Die Binarität macht aus allgemeinen Charts eine Fano-Kombinatorik.
+- Nicht gegengelesen.
+- **Kritische Stellen für die Gegenlesung:**
+  - §1: Die a-Punkte und Rohgeraden bleiben unter dem gemeinsamen Rahmen Bilder der Fano-Ebene, b₀ dagegen nicht.
+  - §2: Die Dreipunktauswertung des Pfades.
+  - §3.1: Die Schranke m_L ≤ 3 und die Punktbudgets.
+  - §3.2: Die Koszul-Relation gegen sieben Nullwerte.
+- **Folge.** Die Filter aus §3 und §4 gehören in Astras laufende Aufzählung.

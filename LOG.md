@@ -10071,3 +10071,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz `erkundung/a10-a12/begleitchat-lesenotiz.md`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunundachtzigster Teil: A₁₀ über F₂, binäre Kartenblätter
+
+- **Zurück, Dot:** `erkundung/a10-a12/chatgpt-a10-binaere-kartenblaetter.md`. Die Y-Punkte liegen im Bild der Fano-Ebene. Damit sind alle regulären Kartenblätter und (h) leer. Es bleiben der singuläre Dreipunktzweig und die echte Nichtinzidenz. Der Filterprüfer wurde vom Begleitchat ausgeführt, die Zahlen stimmen. Nicht gegengelesen.
+- **Folge:** Die Filter aus §§3–4 gehen an Astras Aufzählung.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
