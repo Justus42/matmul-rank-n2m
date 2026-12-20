@@ -1,0 +1,15 @@
+HK 5: frames 7776 path rank <=10 1 completions 1
+HK 5+5: products=50 outputs=30 equations=3600 errors=0 path_rank= 20 omega= 10 omega_path_nullity= 0
+left: 63 rank1: 21 rank2: 42
+L17: Y points 7 quadratic cap 14 required 17
+incidence rank 4 kernel weights {0: 1, 4: 7}
+labelled multiplicities 2128
+star rho 0 0 four / regular / point / incident [1988, 1946, 497, 490]
+star rho 1 0 four / regular / point / incident [2036, 1970, 700, 661]
+star rho 1 1 four / regular / point / incident [1988, 1922, 496, 478]
+star rho 1 2 four / regular / point / incident [1988, 1922, 174, 150]
+relation dimensions: {(1, 1, 1, 2, 2, 2, 2): 35}
+single normals rank 2 after prefilter 0
+single normals rank 3 after prefilter 28
+single normals rank 3 prefix counts 0..7: [28, 588, 2100, 3024, 756, 672, 336, 0]
+point pairs, coordinate triangle: [279936, 27216, 2700, 273, 27, 12, 3, 0]
