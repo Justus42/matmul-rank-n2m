@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T19:00+01:00"
+stand: "2026-12-20T19:05+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -181,6 +181,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: s18-01-portierung, an: "Claude Code", modell: "Opus", gegenstand: "Stufe 18: Portierung des A₉-Pakets, Aussagen- und Lösungsdatei, Comparator, Workflows", datei: "erkundung/stufe18/s18-01-auftrag-portierung.md", status: vergeben, seit: "2026-12-20" }
   - { id: opus-readme-neu, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "README für Außenstehende neu schreiben, Einzelheiten verlinken oder auslagern", datei: "erkundung/readme/auftrag-opus-readme-neu.md", status: vergeben, seit: "2026-12-20" }
   - { id: chatgpt-c12-lemma-b, an: ChatGPT, modell: "Dot", gegenstand: "C₁₂ über F₂: Fälle r = 2, 3 (H nicht binär) nach Opus' Lemma B in den Resten mit u = 2", datei: "erkundung/a10-a12/auftrag-chatgpt-c12-lemma-b.md", status: vergeben, seit: "2026-12-20" }
   - { id: opus-moonshot-c12, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Moonshot: ein einheitlicher Hebel gegen die offenen C₁₂-Reste über F₂", datei: "erkundung/a10-a12/auftrag-opus-moonshot-c12.md", status: zurueck, seit: "2026-12-20", hinweis: "Bericht #1737" }

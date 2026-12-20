@@ -287,3 +287,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 18:50:** Opus #1737 (C₁₂: Lemma B, Fall H binär fällt, sonst eingeengt) abgelegt, reproduziert; Dot-Auftrag C₁₂ Lemma B vergeben; #1205 geschlossen. LOG-Teil 820 (vergeben), nächster der 821.
 - **20.12., 18:55:** Auf Anweisung von Justus PR für Protokoll 0.22 und CLAUDE.md (Stufe 18, A₉) geschrieben. LOG-Teil 821 (vergeben), nächster der 822.
 - **20.12., 19:00:** README-Neufassung an Opus vergeben. LOG-Teil 822 (vergeben), nächster der 823.
+- **20.12., 19:05:** **Stufe 18 gestartet** (Justus, 18:03 UTC). Sammelzweig `stufe18` bei `38f765f`; S18-01 Portierung vergeben. Kein neuer LOG-Teil (Stufen-Eintrag).
