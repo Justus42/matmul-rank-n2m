@@ -9991,3 +9991,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhunderteinundachtzigster Teil: Gegenlese-Bündel und Machbarkeitsauftrag
+
+- **Vergeben (Aufträge im Repo, Start durch Justus):**
+  - Claude Code (Opus, Effort medium): Gegenlesung der Kette zum binären ⟨3,2,13⟩. Zuerst unabhängig die Lean-Signaturen, dann Fano-Kern §§1–3, Ausnahmegerade, fester Block und Rand 25. Abbruch bei einer Lücke in der Grundlage. Auftrag: `erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-fanokette.md`.
+  - Antigravity (Gemini 4 Helium, Reasoning high): Gegenlesung der projektiven Schnittgeraden (§2) und des projektiven Kommutators (§1), dazu ein Tensortest über F₄. Auftrag: `erkundung/moonshots/astra-konstruktion/auftrag-antigravity-gegenlesung-projektiv-kommutator.md`.
+  - Gemini Deep Research: Prior-Art-Check zum projektiven Kommutator. Auftrag: `erkundung/moonshots/astra-konstruktion/kommutator/auftrag-gdr-prior-art-kommutator.md`.
+  - Claude Code (Opus, Effort medium): Lean-Machbarkeit für A₉ und Stapleton + 2, ohne Änderung unter `lean/`. Auftrag: `erkundung/lean-machbarkeit/auftrag-opus-machbarkeit-a9-plus-zwei.md`.
+- **Nachgeführt:** `erkundung/stand.yml` (vier Aufträge), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **780.**, der nächste der **781.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **781.**, der nächste der **782.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -245,3 +245,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **19.12., 18:35:** Dots Zwölferrand und fester Ausnahmeblock zum binären ⟨3,2,13⟩ abgelegt (beide Prüfer ausgeführt; beweglicher Zweig laut Dot erledigt, fester gleichpariger Dreier offen). Gegenlesung der Grundlage vor weiteren Schritten empfohlen. LOG-Teil 778 (vergeben), nächster der 779.
 - **19.12., 18:55:** Dots fester Block auf 25 Innenterme abgelegt (Prüfer ausgeführt). Justus: ab jetzt auf die Gegenlesung am 20.12. warten. LOG-Teil 779 (vergeben), nächster der 780.
 - **19.12., 22:10:** Dots Restgeraden-Pilot abgelegt (Prüfer ausgeführt; 1+1+1 lokal verworfen, kein Profilausschluss); Wang-Atlas (2825 Unterräume, 31 Klassen, nachgezählt) für nach der Gegenlesung vorgemerkt. LOG-Teil 780 (vergeben), nächster der 781.
+- **20.12., 07:50:** Gegenlese-Bündel vergeben: Opus (⟨3,2,13⟩-Kette), Helium (projektiv + Kommutator, F₄-Test), GDR (Prior Art Kommutator); dazu Opus-Machbarkeit A₉ und Stapleton + 2. LOG-Teil 781 (vergeben), nächster der 782.
