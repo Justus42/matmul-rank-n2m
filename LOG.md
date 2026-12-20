@@ -10394,3 +10394,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Feststellung von Justus** (20.12.2026, 19:11 MEZ, im Begleitchat, auf die Frage nach dem Nachtrag in `STATUS.md`: „Ja“): Stufe 17 ist beendet.
 - **Stand:** B-044 geprüft (17.12.2026), eingereicht bei Palomar am 17.12.2026, 21:13:13 UTC (Commit `8b2ee02`), registriert als PALOMAR-2026-12-19-000180; `stufe17` nach `main` gemergt (Pull Request 1738).
 - **Nachgeführt:** `STATUS.md` (Begleitchat als Schreibhand): Stufe 17 beendet, Zeile B-044 in der Tabelle. `pruefvermerke/README.md` unverändert, dort steht nur der Status.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfundzwanzigster Teil: binärer Schnitt auf m = 15 (Dot)
+
+- **Abgelegt:** Dot `erkundung/moonshots/3215-binaer/chatgpt-3215-binaerer-79er-schnitt.md` (Upload) mit entpacktem Prüfer-ZIP unter `pruefer/`. Schnitte der binären 79er auf m = 15 geben höchstens 75; kein 74er.
+- **Nachgerechnet:** `cut.py` und `rawcheck.py` vom Begleitchat ausgeführt, Ausgaben gleich; die sechs 75er bestehen Brent.
+- **Vergeben, ChatGPT (Dot):** `erkundung/moonshots/3215-binaer/auftrag-chatgpt-3215-fenster.md`, Faktorrealisierung in den 21 Fenstern der Dimension 5.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (neu), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
