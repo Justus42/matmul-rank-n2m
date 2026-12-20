@@ -1,0 +1,3 @@
+single shears incident to column 9: 48 complete 10
+product count 69 hyperplane dimensions [ 71, 70, 69 ] Brent OK
+Binary Brent: all 6084 coefficients, 69 products

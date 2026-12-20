@@ -178,3 +178,16 @@ Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigene
 **Nachgerechnet (Begleitchat).** `normal.py` und `gadgets.py --spare` laufen in einer Kopie mit derselben Ausgabe. `source.py` ist der Repo-Prüfer bis auf Leerzeilen. Nicht nachgelaufen: `--full`, `--improve`, `--walk`, `models.py` (braucht libz3).
 
 **Einordnung.** Der feste Fano-Zweig ist mit lokalen Bausteinen nicht zu leeren. Für die ungesättigten Profile des binären Dreizehners fehlt weiter ein Ausschluss. Weitere Arbeit hier bräuchte einen neuen Gedanken, keinen größeren Suchlauf.
+
+## Nachtrag 20.12. (sechster): Scherungen vor dem Frobenius-Abstieg (Dot)
+
+**übernommen (Quelle).** `chatgpt-3213-frobenius-scherungen.md` mit Prüfer-ZIP, entpackt unter `frobenius-pruefer/`. Ausgangspunkt ist der F₄-64er `erkundung/steigung-fuenf/pappus/3x2x13-r64-gf4-new.json` (`pappus64-gf4.json` im ZIP, inhaltlich gleich, anders formatiert).
+
+**Ergebnis (übernommen).**
+- 10 von 48 elementaren nichtbinären Scherungen an Spalte 9 schließen die fehlende binäre Richtung. Die frühere Abstiegssperre ist also nicht stabil.
+- Beste binäre Zerlegung nach Scherung, zwei Diagonalskalierungen und Ausdünnung: **69 Produkte**. Kein 64er, kein neuer Rangwert (binär sind 65 bekannt).
+- Engpass ist jetzt die Länge des binären Produktspanns. Weder Ausdünnung noch Mehrfachwechsel sind vollständig.
+
+**Nachgerechnet (Begleitchat).** `brent.py` bestätigt den 69er an allen 6 084 binären Koeffizienten; `node search.js` reproduziert die 48 Scherungen und den besten Lauf (Ausgabe gleich `result.txt`).
+
+**Einordnung.** Der Abstieg von F₄ nach F₂ kommt bis 69 und hängt dann an der Länge. Ein binärer 64er würde den F₂-Strang bei m = 13 umkehren; deshalb lohnt ein enger Folgeversuch (`auftrag-chatgpt-3213-69-gegen-65.md`).
