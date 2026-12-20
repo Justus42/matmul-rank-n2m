@@ -1,0 +1,79 @@
+=== 1. Profile and output-profile arithmetic (branch 28/36, K <= 4) ===
+Total canonical output profiles: 220; surviving Satz 1 (all K): 154
+Open profiles with K <= 4: 16 (IDs [25, 28, 30, 32, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47]), canonical output profiles: 149
+
+=== 2. Approach 1 diagnostic (optimistic cap=0 Step A/B + zero-projection bound) ===
+Approach 1 (even with optimistic cap=0 for all slack-0 colors): eliminates 0 / 16 profiles.
+Zero-projection bound (2*g_j >= (5 - K) + k_j - sigma_j): eliminates 0 / 149 output profiles.
+
+=== 3. Approach 2 exclusions (Satz 3 and Satz 4A on 149 open output profiles) ===
+  ID 25 (K=4) r=[3, 5, 5] k=[2, 1, 1] sig=[1, 1, 1]: outs= 4, Satz3=-0, Satz4A=-0, left= 4
+  ID 28 (K=4) r=[4, 4, 5] k=[1, 2, 1] sig=[2, 0, 1]: outs= 6, Satz3=-0, Satz4A=-0, left= 6
+  ID 30 (K=4) r=[4, 4, 5] k=[2, 2, 0] sig=[0, 0, 3]: outs= 4, Satz3=-0, Satz4A=-0, left= 4
+  ID 32 (K=4) r=[2, 5, 6] k=[3, 0, 1] sig=[0, 3, 0]: outs= 6, Satz3=-3, Satz4A=-0, left= 3
+      eliminated (Satz3): ((2, 3, 6), (5, 0, 0), (6, 1, 4))
+      eliminated (Satz3): ((2, 3, 6), (5, 0, 1), (6, 1, 3))
+      eliminated (Satz3): ((2, 3, 7), (5, 0, 0), (6, 1, 3))
+  ID 33 (K=4) r=[2, 5, 6] k=[3, 1, 0] sig=[0, 1, 2]: outs= 6, Satz3=-0, Satz4A=-0, left= 6
+  ID 34 (K=4) r=[3, 4, 6] k=[2, 1, 1] sig=[1, 2, 0]: outs= 6, Satz3=-3, Satz4A=-0, left= 3
+      eliminated (Satz3): ((3, 2, 4), (4, 1, 2), (6, 1, 4))
+      eliminated (Satz3): ((3, 2, 4), (4, 1, 3), (6, 1, 3))
+      eliminated (Satz3): ((3, 2, 5), (4, 1, 2), (6, 1, 3))
+  ID 35 (K=4) r=[3, 4, 6] k=[2, 2, 0] sig=[1, 0, 2]: outs= 6, Satz3=-0, Satz4A=-0, left= 6
+  ID 38 (K=4) r=[2, 4, 7] k=[3, 1, 0] sig=[0, 2, 1]: outs= 6, Satz3=-0, Satz4A=-1, left= 5
+      eliminated (Satz4A): ((2, 3, 6), (4, 1, 2), (7, 0, 2))
+  ID 39 (K=4) r=[3, 3, 7] k=[2, 2, 0] sig=[1, 1, 1]: outs= 4, Satz3=-0, Satz4A=-1, left= 3
+      eliminated (Satz4A): ((3, 2, 4), (3, 2, 4), (7, 0, 2))
+  ID 40 (K=3) r=[3, 5, 5] k=[2, 0, 1] sig=[1, 3, 1]: outs=15, Satz3=-0, Satz4A=-0, left=15
+  ID 42 (K=3) r=[4, 4, 5] k=[1, 1, 1] sig=[2, 2, 1]: outs= 9, Satz3=-0, Satz4A=-0, left= 9
+  ID 43 (K=3) r=[4, 4, 5] k=[1, 2, 0] sig=[2, 0, 3]: outs=15, Satz3=-3, Satz4A=-0, left=12
+      eliminated (Satz3): ((4, 1, 2), (4, 2, 7), (5, 0, 1))
+      eliminated (Satz3): ((4, 1, 2), (4, 2, 8), (5, 0, 0))
+      eliminated (Satz3): ((4, 1, 3), (4, 2, 7), (5, 0, 0))
+  ID 44 (K=3) r=[2, 5, 6] k=[3, 0, 0] sig=[0, 3, 2]: outs=15, Satz3=-1, Satz4A=-0, left=14
+      eliminated (Satz3): ((2, 3, 10), (5, 0, 0), (6, 0, 0))
+  ID 45 (K=3) r=[3, 4, 6] k=[2, 1, 0] sig=[1, 2, 2]: outs=15, Satz3=-0, Satz4A=-0, left=15
+  ID 46 (K=2) r=[3, 5, 5] k=[2, 0, 0] sig=[1, 3, 3]: outs=16, Satz3=-0, Satz4A=-0, left=16
+  ID 47 (K=2) r=[4, 4, 5] k=[1, 1, 0] sig=[2, 2, 3]: outs=16, Satz3=-0, Satz4A=-0, left=16
+Summary Approach 2: Satz 3 eliminates 10, Satz 4A eliminates 2, union eliminates 12 / 149 output profiles (137 remaining); complete profiles eliminated: 0 / 16.
+
+=== 4. Exact elimination of miniature case m = 5, t = 2 (all K in {0, 1, 2}) ===
+  K = 0: d_j >= E_j = 4 => sum d_j >= 12 > 10 = 2m. IMPOSSIBLE.
+  K = 2: sigma = (0, 0, 0), adopted Step A/B forces k_j <= 0 for all j != K = 2. IMPOSSIBLE.
+  K = 1: unique profile r=(1,2,2), k=(1,0,0), d=(4,3,3), sigma=(0,1,1).
+    Satz 3 forces g_0 = 2 (killing g_0 in {3, 4}); Satz 4A kills (2,2,0) and (2,0,2).
+    Exhaustive exact test of remaining output profile (g_0, g_1, g_2) = (2, 1, 1):
+    Unique Color-0 solutions (up to GL_2(F_2)): 12 (Case A: 8, Case B: 4).
+    Color-1 feasible tuples: 12; Color-2 feasible tuples: 48; joint (Color 1 & Color 2): 0.
+    => NO outer model exists for m = 5, t = 2 (any K in {0, 1, 2}).
+
+=== 5. Non-degenerate outer model control checks (M1, M2, M3, M4) ===
+
+--- Model M1 [r_Theta=1, dim_NZ=2, norm_graph]: m=4, t=1, r=[1, 2, 1] ---
+  color 0: d=3, g=1, k=0, sig=2, dim_NZ=2, r_Theta=1, norm_graph=False, dim_Uj0=0, z_all=0, r_col=4, rk_left=3<=3, rk1_span=3>=3
+  color 1: d=2, g=1, k=0, sig=1, dim_NZ=0, r_Theta=0, norm_graph=True, dim_Uj0=0, z_all=0, r_col=3, rk_left=2<=2, rk1_span=2>=2
+  color 2: d=3, g=0, k=0, sig=2, dim_NZ=1, r_Theta=0, norm_graph=False, dim_Uj0=1, z_all=3, r_col=0, rk_left=0<=0, rk1_span=0>=0
+
+--- Model M2 [sigma_2=0 with dim_NZ=1]: m=3, t=1, r=[0, 1, 2] ---
+  color 0: d=3, g=2, k=1, sig=0, dim_NZ=0, r_Theta=0, norm_graph=False, dim_Uj0=0, z_all=0, r_col=5, rk_left=4<=4, rk1_span=2>=2
+  color 1: d=2, g=0, k=0, sig=1, dim_NZ=0, r_Theta=0, norm_graph=False, dim_Uj0=1, z_all=2, r_col=0, rk_left=0<=0, rk1_span=0>=0
+  color 2: d=1, g=0, k=0, sig=0, dim_NZ=1, r_Theta=0, norm_graph=False, dim_Uj0=1, z_all=1, r_col=0, rk_left=0<=0, rk1_span=0>=0
+
+--- Model M3 [sigma_0=0, k_0=1, Z_0^ker!=0, dim_NZ=1]: m=6, t=2, r=[2, 1, 3] ---
+  color 0: d=4, g=2, k=1, sig=0, dim_NZ=1, r_Theta=0, norm_graph=False, dim_Uj0=1, z_all=1, r_col=5, rk_left=4<=4, rk1_span=2>=2
+  color 1: d=5, g=2, k=1, sig=1, dim_NZ=0, r_Theta=0, norm_graph=False, dim_Uj0=1, z_all=2, r_col=5, rk_left=4<=4, rk1_span=2>=2
+  color 2: d=3, g=0, k=0, sig=1, dim_NZ=0, r_Theta=0, norm_graph=False, dim_Uj0=2, z_all=3, r_col=0, rk_left=0<=0, rk1_span=0>=0
+
+--- Model M4 [K=1 < t=2, g_0=3 > 2k_0, norm_graph, N_Z!=0]: m=6, t=2, r=[1, 2, 3] ---
+  color 0: d=5, g=3, k=1, sig=1, dim_NZ=0, r_Theta=0, norm_graph=False, dim_Uj0=0, z_all=0, r_col=8, rk_left=4<=7, rk1_span=4>=1
+  color 1: d=4, g=1, k=0, sig=2, dim_NZ=0, r_Theta=0, norm_graph=True, dim_Uj0=1, z_all=2, r_col=3, rk_left=2<=2, rk1_span=2>=2
+  color 2: d=3, g=0, k=0, sig=1, dim_NZ=1, r_Theta=0, norm_graph=False, dim_Uj0=2, z_all=3, r_col=0, rk_left=0<=0, rk1_span=0>=0
+
+=== 6. Explicit F_3 control checks (where F_2 is genuinely needed) ===
+  (a) Satz 3 Claim 3.5: over F_3, K_j = F_3 admits 3 pairwise distinct scalars (0, 1, 2),
+      so alpha_1 != alpha_2, alpha_0 != alpha_2, alpha_0 != alpha_1 is solvable over F_3.
+  (b) Satz 4B: over F_3, 4 rank-1 matrices with h=[(1, 0), (0, 1), (1, 1), (1, 2)] (left-rank 3) produce a 2-dim
+      space S in {0} x F_3^3 tensor F_3^2 with ALL 8 nonzero matrices of rank {2} (zero rank-1 matrices).
+  (c) Satz 4A (rk_left(F_j) <= r_col - 1) holds over EVERY field (since Lambda(1,...,1) = 0).
+
+ALL CHECKS PASSED.
