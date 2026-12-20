@@ -10255,3 +10255,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertzehnter Teil: Dreiwurzelfall, Gegenlesung m = 11, C₁₂-Reste
+
+- **Zurück, Codex (GPT 6.3 Astra), Pull Request 1721:** Im Dreiwurzelfall braucht A₁₀ mindestens acht Y-Punkte. Der allgemeine Fall bleibt offen.
+- **Zurück, Claude Code (Opus), Pull Request 1720:** Die Gegenlesung der Kette zu m = 11 findet keinen falschen Schritt. Offen bleibt die Lücke E.6 in Astras E₁₁-Stufe (Zweig u = 2).
+- **Zurück, Antigravity (Gemini 4 Helium), Pull Request 1719:** Mehrere C₁₂-Unterzweige fallen; C₁₂ ist nicht geschlossen.
+- **Nachgerechnet:** Alle drei Programmsätze vom Begleitchat ausgeführt, Ausgaben gleich.
+- **Vorbereitet:** `erkundung/a10-a12/auftrag-codex-astra-e11-u2-luecke.md`, eine enge Nachfrage an Astra zu E.6.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

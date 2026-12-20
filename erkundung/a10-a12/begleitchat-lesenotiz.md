@@ -362,3 +362,49 @@ Ausgabe in `begleitchat-lauf.txt`.
 - **Reihenfolge:** Opus empfiehlt drei Etappen mit Toren. Das erste Tor ist die Reduktion auf A₁₀ in Lean, das zweite `tensorRank (ZMod 2) 3 2 10 = 50`, das dritte E₁₁.
 
 **Einordnung.** Der teuerste Einzelposten ist Astras E₁₁-Stufe. Eine kürzere Fassung von E₁₁ würde die Rechnung für (c) am stärksten verbessern. Gleiches gilt für kurze Ersatzargumente der Endaufzählungen, die Helium in Teil 2 zweimal vermutet hat.
+
+## Nachtrag 20.12. (sechzehnter): Dreiwurzelfall (Astra), Gegenlesung m = 11 (Opus), C₁₂-Reste (Helium)
+
+### Astra, Pull Request 1721: `codex-astra-dreiwurzel.md`
+
+**Ergebnis (übernommen).** Bei L = 18 über beliebigem Körper fällt Fables Zwischenfall: A₁₀ mit drei Wurzeln braucht mindestens acht Y-Punkte. Dazu kommen Trägeraussagen:
+- Bei kollinearem Defektträger liegen mindestens fünf Y-Punkte außerhalb seiner Geraden.
+- Jede bilanzierte Relation trifft mindestens sieben Punkte und acht Knoten.
+
+Der allgemeine Ausschluss ab acht Punkten bleibt offen. Ein Zahlenbeispiel zeigt, dass Dimensionszählung allein nicht reicht (`versuche/V-A10-dreiwurzel-knotenbudget.md`).
+
+**Nachgerechnet (Begleitchat).** `check.py` läuft im eigenen Baum mit Exit 0, die Ausgabe ist zeichengleich mit `run.log`.
+
+### Opus, Pull Request 1720: `opus-gegenlesung-m11.md`
+
+**Urteil (übernommen).**
+- **Kein falscher Schritt.** Die Reduktion auf A₁₁ und E₁₁ trägt. Der Ausschluss von A₁₁ trägt auch. Eine knappe Begründung in Astras §2 (A.4) ist durch Lean geschlossen (`zero_d_brentU`, `zero_d_brentQ`). Astras A-Beweis braucht weder L = 18 noch die Kopplung (8).
+- **E₁₁-Schlussschritt.** Dots Schluss trägt in allen vier Übergängen.
+- **Offen: Lücke E.6.** Sie sitzt in Astras E₁₁-Bericht §4, Absatz 8 (Zweig u = 2, Rang drei, binärer Nullpunkt d). Die benutzte Parallelität heißt u(h_x) = w(h_x) = 0 an den Ω-Stellen, und das ist nicht begründet.
+- **Nicht abschließend geprüft:** E.7 (d nicht binär) und Astras §5.
+- **Folge.** Die Aussage „kein binärer 54er“ hängt damit am Zweig u = 2 von E₁₁.
+
+**Teil 2 (vermutet).**
+1. Der Abstieg deckt A₁₀ auch ohne die Kopplung (8).
+2. Am billigsten wäre eine gezielte Nachfrage an Astra zu E.6.
+3. Die Schritte nach den Rahmenaussagen sind für Lean klein.
+
+**Nachgerechnet (Begleitchat).** Die vier Programme laufen mit Exit 0, die Ausgaben stimmen mit `lauf.txt` überein. Dort sind nur Hinweise auf Nachläufe fremder Programme zusätzlich vermerkt.
+
+### Helium, Pull Request 1719: `antigravity-c12-reste.md`
+
+**Ergebnis (übernommen).** C₁₂ fällt nicht vollständig.
+- **Was fällt:**
+  - (12, 23), u = 0, mit (d_Ω, q_Ω) = (0,1) oder (1,0);
+  - (11, 21), u = 2, mit binärem d und j ∈ HP₁, sowohl bei U ⊆ HP₂ als auch bei U ⊄ HP₂;
+  - der Teil u(h) = 0 aller (12, 23)-Fälle mit u ≤ 1.
+- **Eingeengt bleiben** die übrigen Reste, unter anderem mit dim 𝒟 = 5 exakt bei (12, 23), u = 2 und bei (11, 20), u = 2.
+- **Präzisierung zu Astras §6:** Bei C₁₂ ist dim Z = 13 = dim Z₄ + 1.
+
+**Nachgerechnet (Begleitchat).** `c12_reste_check.py` läuft mit Exit 0, die Ausgabe ist zeichengleich mit `run.log`.
+
+### Einordnung
+
+- **m = 11 über F₂** steht bis auf eine benannte Lücke, E.6 im Zweig u = 2 von E₁₁. Eine enge Nachfrage an Astra ist vorbereitet (`auftrag-codex-astra-e11-u2-luecke.md`).
+- **m = 12:** C₁₂ wird schrittweise kleiner, ist aber nicht geschlossen.
+- **Alle Körper:** Der Dreiwurzelfall ist eingeengt, der allgemeine Fall bleibt offen.
