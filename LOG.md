@@ -10027,3 +10027,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierundachtzigster Teil: Auftrag Bestandsaufnahme A₁₀ bis m = 12
+
+- **Vergeben:** Claude Code (Opus, Effort medium) soll A₁₀, A₁₁ und m = 12 gründlich prüfen. Gefragt sind ein Lagebild je m, die Distanz zum exakten Wert, bisher nicht erprobte Werkzeuge (Profilbilanz aus dem ⟨3,2,13⟩-Paket, Wang-Substitution, SAT/Gröbner, Symmetrie, Grenzrang, Lean als Suchhilfe) und eine Empfehlung. Auftrag: `erkundung/a10-a12/auftrag-opus-bestandsaufnahme-a10-a12.md`.
+- **A₉:** Nach der Machbarkeitsprüfung (Pull Request 1674) ist A₉ der nächste Kandidat für Palomar, als eigene kleine Stufe. Unter den Lean-Ergebnissen der Erkundung bietet sich nichts zum Bündeln an: Die übrigen sind in B-040 und B-044 registriert oder durch B-043 überholt. Die Entscheidung liegt bei Justus.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
