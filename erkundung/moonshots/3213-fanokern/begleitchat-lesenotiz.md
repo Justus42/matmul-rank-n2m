@@ -119,3 +119,18 @@ Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigene
 - **Rand 25:** Der Shitov-Schnitt trägt (von Opus selbst rekonstruiert), ebenso das Hilfsargument. Die e-Schranke ist repariert. Es bleibt eine Lücke in §3 Abs. 2: Beim Ausschluss der exakten Außenspaltung fehlen die Normalzeilen-Anteile der Gruppenprodukte. Gesichert ist deshalb nur δ ≥ 10, also höchstens 28 Innenterme. „Höchstens 25“, die Marken 28/36 bis 26/38 und §4 hängen offen.
 
 **Einordnung (Begleitchat).** Die Grundlage der Kette ist damit gegengelesen: Profile, Paarzwang, Ausnahmegerade und fester Block. Offen ist der Rand des festen Blocks zwischen 25 und 28 Innentermen. Das ist eine klar benannte Stelle für Dot, keine Gefahr für den Rest. Der Fano-Gleichlastlauf (s ≥ 7) und der Restgeraden-Pilot bauen auf Profilen und Paarzwang auf. Für sie ist die Grundlage jetzt gesichert.
+
+## Nachtrag 20.12. (zweiter): Brent-Außenquotient
+
+**übernommen (Quelle).** `chatgpt-3213-brent-aussenquotient.md` und `aussenquotient-check.js` (Dot). Grundlage ist das Modell des isolierten gleichparigen Dreiers aus `chatgpt-3213-fester-ausnahmeblock.md` §4. Opus hat dessen §§1–3 gegengelesen (Pull Request 1673), §4 nicht.
+
+**Kernidee.** Man projiziert den rechten Datenraum auf F₂¹³/D, mit d = dim D. Das liefert einen Algorithmus für ⟨3,2,13−d⟩ der Länge dim π(E). Also gilt R_F₂(⟨3,2,13−d⟩) ≤ 64 − dim(E ∩ ker π). Die Untergrenzen 59, 54, 49, 44 begrenzen damit den Kern. Im Kern liegen gesichert die lokalen Vektoren, die echten Scheiben aller drei Außenrichtungen und gegebenenfalls das Nachbarprodukt.
+
+**Befund.**
+- d = 1 und d = 2 fallen (38 Quotienten).
+- Bei d = 3 mit Nachbar gilt Gleichheit. Dieser Zweig erzwingt einen binären 49er für ⟨3,2,10⟩.
+- Bei d = 4 bleiben höchstens zwei freie Kerndimensionen, mit der 45er-Untergrenze für A₉ nur eine.
+
+**Nachgerechnet (Begleitchat).** `node aussenquotient-check.js` läuft mit Exit 0, alle Asserts bestehen. Die Kernmaße sind {1: 6/8, 2: 11, 3: 14, 4: 17}, die Maxima [0, 5, 8, 11, 0]. Der Außenscan ergibt 4608 Einzelkandidaten, 3.535.104 Paare und 15.744 Ausschlüsse. Ausgabe in `begleitchat-lauf-aussenquotient.txt`. Das ist eine Reproduktion mit Dots Programm; die Projektionsargumentation ist nicht gegengelesen.
+
+**Einordnung.** Der Befund verknüpft den binären Dreizehner mit A₁₀: Bewiese man R_F₂(⟨3,2,10⟩) = 50, fiele der d = 3-Zweig. Genau das empfiehlt Opus in der Bestandsaufnahme (Pull Request 1677) als ersten Schritt. Die 45er-Untergrenze für A₉ ist in der Erkundung in Lean bewiesen, aber noch nicht registriert.

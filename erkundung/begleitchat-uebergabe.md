@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **784.**, der nächste der **785.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **785.**, der nächste der **786.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -249,3 +249,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 08:05:** Helium (#1671): projektive Schnittgeraden und Kommutator tragen, F₄-Test reproduziert; stand.yml nachgeführt. Dots Atlas-Gerüst abgelegt (erkundung/atlas/). LOG-Teil 782 (vergeben), nächster der 783.
 - **20.12., 08:20:** Opus (#1673): ⟨3,2,13⟩-Grundlage trägt, Lücke nur bei Rand 25 (gesichert ≤ 28 Innenterme). Opus (#1674): A₉ in 4–6 Sitzungen portierbar, Stapleton + 2 zu teuer. LOG-Teil 783 (vergeben), nächster der 784.
 - **20.12., 08:30:** Opus-Auftrag Bestandsaufnahme A₁₀–m = 12 vergeben; A₉ als nächster Palomar-Kandidat (allein, nichts Bündelbares). LOG-Teil 784 (vergeben), nächster der 785.
+- **20.12., 09:35:** Opus-Bestandsaufnahme A₁₀–12 (#1677), GDR-Prior-Art Kommutator (keine Vorwegnahme) und Dots Brent-Außenquotient (d = 3 erzwingt binären 49er für m = 10) abgelegt; Ziel R_F₂(⟨3,2,10⟩) = 50 verbindet beide Fragen. LOG-Teil 785 (vergeben), nächster der 786.
