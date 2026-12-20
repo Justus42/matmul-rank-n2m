@@ -454,3 +454,26 @@ Der allgemeine Ausschluss ab acht Punkten bleibt offen. Ein Zahlenbeispiel zeigt
 - **m = 10–12, A-Profile:** Es gibt jetzt zwei Wege, Astras Abstieg (zweimal gegengelesen) und Fables kürzeren (ungegengelesen). Für die Einreichung trägt Astras Weg; Fables Weg ist der Kandidat für Lean.
 - **m = 12:** C₁₂ bleibt offen.
 - **m = 13:** A₁₃ bis auf einen Restfall, nicht gegengelesen.
+
+## Nachtrag 20.12. (achtzehnter): Gegenlesung der Beweisarchitektur (Helium)
+
+### Helium, Pull Request 1730: `antigravity-gegenlesung-beweisarchitektur.md`
+
+**Teil 1, Urteil (übernommen).** Fables Weg trägt für m = 10, 11, 12, ohne strukturelle Lücke in Fables eigenen Herleitungen. Fünf Punkte tragen mit Präzisierung, Satz 3 trägt ohne.
+- **Präzisierungen:**
+  - Lemma S: Die Richtung ⊇ beim Kern der Projektion gehört ausgeschrieben; Helium liefert die Zerlegung T = T′ + τ_{N″}.
+  - Lemma P: Begründung fehlt, warum die Endpunkttensoren keine zweite Relation haben; Helium ergänzt sie.
+  - Aufzählung: Für den Ausschluss zählt γ − κ (Gruppen minus Komponenten), nicht γ allein. Nachgerechnet über alle 504 Fälle: ρ(T) = γ − κ; 444 fallen dadurch, die übrigen 60 am Dreiecksverbot.
+  - Der Satz „kein Verfahren mit genau m + 1 Rang-zwei-Faktoren“ gilt nur für 8 ≤ m ≤ 12.
+  - Lemma D: ein Umformungsschritt gehört sichtbar gemacht; die Injektivität folgt direkt aus Lemma F in der Originalform.
+- **Unabhängig nachgeprüft:** die sieben Geradenmuster als genau sieben Bahnen unter GL₃(F₂), die Defektmaxima 1, 2, 1, Brent für die drei Katalogverfahren.
+- **Bedingungen bleiben:** R_F₂(⟨3,2,k⟩) = 5k für k < m, die Rahmenbrücke K3 und bei m = 11 Astras e_c ≤ 1.
+
+**Teil 2 (vermutet).**
+1. Für Lean reicht bei K8 vermutlich γ − κ und das Dreiecksverbot, ohne Schleife über alle Teilmengen.
+2. Der Ausnahmefall bei m = 11 (r = (9, 6, 6)) könnte sich ohne Astra §3 erledigen lassen.
+3. Fables Nebenergebnis in §7 (k_H = 3n im straffen Fall) könnte ein kurzes Werkzeug für A₉ geben.
+
+**Nachgerechnet (Begleitchat).** Fables `run.sh` hatte ich schon mit gleicher Ausgabe ausgeführt (siebzehnter Nachtrag). Helium hat seine eigenen Prüfskripte nicht ins Repo gelegt; seine Zusatzzahlen (504 Fälle, 444 und 60, sieben Bahnen) sind deshalb nicht nachlaufbar.
+
+**Einordnung.** Fables Weg für die A-Profile ist jetzt einmal gegengelesen und trägt. Er ist der Kandidat für die Lean-Fassung von m = 10–12.
