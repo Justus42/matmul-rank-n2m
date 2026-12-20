@@ -477,3 +477,38 @@ Der allgemeine Ausschluss ab acht Punkten bleibt offen. Ein Zahlenbeispiel zeigt
 **Nachgerechnet (Begleitchat).** Fables `run.sh` hatte ich schon mit gleicher Ausgabe ausgeführt (siebzehnter Nachtrag). Helium hat seine eigenen Prüfskripte nicht ins Repo gelegt; seine Zusatzzahlen (504 Fälle, 444 und 60, sieben Bahnen) sind deshalb nicht nachlaufbar.
 
 **Einordnung.** Fables Weg für die A-Profile ist jetzt einmal gegengelesen und trägt. Er ist der Kandidat für die Lean-Fassung von m = 10–12.
+
+## Nachtrag 20.12. (neunzehnter): A₁₃-Restfall (Dot), Gegenlesung E.6 (Opus)
+
+### Dot, Upload: `chatgpt-a13-restfall.md`
+
+Abgelegt mit dem Programm aus dem Anhang als `chatgpt-a13-restfall/a13verify.py`. Attribution: OpenAI ChatGPT (dot assistant; genaue Modellversion nicht verifiziert).
+
+**Ergebnis (übernommen).** Der Restfall aus Opus' A₁₃-Bericht (b = 1, Farbränge (10, 7, 8), e = (1, 0, 0)) ist leer.
+- **Ansatz 1:** Mit Fables Lemma H trägt die einzige Relation höchstens elf markierte Stellen. Ein endlicher Test über universelle rechte Räume lässt von Opus' 208 Rahmenmengen nur N = 9, 10, 11 zu. Die rechte Bilanz 13 ≤ w_T + (8 − w₀) + (7 − w₁) lässt fünf Rahmen übrig, alle mit N = 9.
+- **Ansatz 2 (von Hand):** Im Neunerfall liegen die rechten Werte der fünf unmarkierten Stellen im vierdimensionalen Quotienten auf drei Zweierflächen und hängen nur von einem Parameter in F₂² ab. Sie geben höchstens drei verschiedene Nichtnullklassen, gebraucht würden vier.
+- **Folge:** Mit Opus' Eingängen fällt A₁₃ über F₂, und die beiden gesättigten Profile k = 39 des binären ⟨3,2,13⟩ fallen. Die fünf ungesättigten Profile bleiben.
+
+**Nachgerechnet (Begleitchat).** `a13verify.py` läuft mit Exit 0 in 8 s. Die Ausgabe ist zeichengleich mit dem Bericht (`ausgabe-begleitchat.txt`): 125 + 83 Rahmenmengen, fünf Quotientenfälle.
+
+### Opus, Pull Request 1733: `opus-gegenlesung-e6.md`
+
+**Teil 1, Urteil (übernommen).** Astras Nachtrag trägt. E.6 und E.7 tragen, E.8 trägt mit Präzisierungen. Für R_F₂(⟨3,2,11⟩) = 55 bleibt im Zweig u = 2 keine Stelle offen. Die Kette aus der m = 11-Gegenlesung trägt vollständig, bedingt auf:
+- übernommene Rahmenaussagen (Θ injektiv, W_P fest und binär, Konventionen des bewegten Rahmens);
+- zwei Lücken, für die Lean-Bausteine vorliegen (1.4 und A.4; es fehlt jeweils nur der zusammensetzende Satz);
+- die obere Schranke 55 (Hopcroft–Kerr).
+- **Präzisierungen:** Ob d binär ist, entscheidet man in den ursprünglichen Außenkoordinaten. Der Produktraumtest hat Biss: Ohne gemeinsames (f, g) ist der Defekt null.
+- Eigene Neuprogrammierung mit anderer Kodierung, gleiche Zahlen (139 Paare, Defekte 2 bis 6).
+
+**Teil 2 (vermutet).**
+1. Der E.6-Hebel ist allgemein und könnte C₁₂-Zweige ohne Momenttest schließen.
+2. Der Endtest in E.8 lässt sich mit kurzen Zeugenvektoren führen, gut für Lean.
+3. Die schwächste Stelle liegt jetzt in den übernommenen Rahmenaussagen (W_P binär, Rückzug über J₂).
+
+**Nachgerechnet (Begleitchat).** Die beiden Programme aus Opus' Anhang laufen mit Exit 0, die Ausgaben stimmen mit dem Bericht überein.
+
+### Einordnung
+
+- **m = 11 über F₂:** Die Kette ist gegengelesen und trägt vollständig, bedingt auf die übernommenen Rahmenaussagen.
+- **m = 13:** A₁₃ fällt mit Dots Restfall; beides ist nicht gegengelesen. Damit fallen auch die gesättigten Profile des binären Dreizehners.
+- **m = 12:** C₁₂ bleibt offen (Opus-Moonshot läuft).
