@@ -10173,3 +10173,26 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthunderterster Teil: Farbmaschine jenseits F₂ (Fable)
+
+- **Zurück, Claude Code (Fable), Pull Request 1704:** Kein Ausschluss über einem weiteren ganzen Körper. Neu sind:
+  - „Farben sind Wurzeln“;
+  - der Dreiwurzelsatz über jedem Körper;
+  - alle 55 bekannten Verfahren haben drei Wurzeln;
+  - bedingt: kein 49er über einem Körper der Charakteristik 2 mit binären linken Faktoren.
+
+  Fable empfiehlt als nächsten Schritt den Dreiwurzelfall über beliebigem Körper. Nicht gegengelesen. Die Nachrechnung des Begleitchats läuft.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiter Teil: Dreiwurzelfall, C₁₂-Resttest, Gegenlesung Fable
+
+- **Vergeben, Codex (GPT 6.3 Astra, Reasoning medium):** `erkundung/a10-a12/auftrag-codex-astra-dreiwurzel.md`, A₁₀ im Dreiwurzelfall über beliebigem Körper. Negativkontrolle ist der Pappus-64er.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-c12-resttest.md`, Astras exakter Resttest für C₁₂ über F₂.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-gegenlesung-dreiwurzel.md`, Fables §§2–6.
+- **Hinweis (Justus):** Astra sparsam einsetzen; Rechen- und Gegenleseaufträge gehen an Opus medium und Helium.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

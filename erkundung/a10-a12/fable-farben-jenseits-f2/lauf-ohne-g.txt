@@ -1,0 +1,3 @@
+options: --no-g --max-classes 4
+label patterns passing all local tests: 89314
+label patterns with a colouring: 0
