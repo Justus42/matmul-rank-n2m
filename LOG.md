@@ -10437,3 +10437,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (vierter Nachtrag vom 20.12.), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertneunundzwanzigster Teil: C₁₂ an Fable
+
+- **Vergeben, Claude Code (Fable, Effort high):** `erkundung/a10-a12/auftrag-fable-c12-neuer-ansatz.md`. Ein neuer, globaler Ansatz für C₁₂ über F₂, nachdem die lokalen Werkzeuge an den Resten nicht mehr greifen.
+- **Stufe 18:** S18-01 (Pull Request 1751) noch offen; Bau und Comparator-Paar der Stufe 18 grün, frischer Bau läuft, Bericht steht aus.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

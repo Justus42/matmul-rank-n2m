@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **828.**, der nächste der **829.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **829.**, der nächste der **830.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -296,3 +296,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 19:55:** S18-02 Literaturwache zurück (kein Fund, Abbruchregel 3 greift nicht); pruefvermerke/README.md B-037, B-043, B-044 und STATUS B-037 nachgeführt; S18-01 #1751 wartet auf Actions. Kein neuer LOG-Teil (Stufen-Eintrag).
 - **20.12., 20:00:** Dot 21 Fenster (kein 74er, 8 exakt ausgeschlossen, 13 offen) abgelegt und nachgelaufen; README-Nacharbeit #1752 gemergt. LOG-Teil 827 (vergeben), nächster der 828.
 - **20.12., 20:10:** Dot 3213 Ausgabequotient abgelegt, alle Programme nachgelaufen; Folgeauftrag Zweig 28/36 an Dot. LOG-Teil 828 (vergeben), nächster der 829.
+- **20.12., 21:00:** Fable-Auftrag C₁₂ neuer Ansatz vergeben. LOG-Teil 829 (vergeben), nächster der 830.
