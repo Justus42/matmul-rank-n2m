@@ -347,3 +347,18 @@ Helium hat alle Läufe außer `--no-tensor` reproduziert.
 Ausgabe in `begleitchat-lauf.txt`.
 
 **Einordnung.** C₁₂ ist deutlich weiter eingeengt, aber es bleiben mehrere echte Reste mit verschiedenen Hindernissen. Das ist kein kurzer Weg mehr wie bei E₁₁. Für m = 12 über F₂ gibt es derzeit keinen klaren Abschluss.
+
+## Nachtrag 20.12. (fünfzehnter): Lean-Schätzung m = 9–11 (Opus)
+
+**übernommen (Quelle).** `erkundung/lean-machbarkeit/opus-schaetzung-m9-11.md` (Claude Code, Opus, Pull Request 1717).
+
+**Kern (übernommen).**
+- **Astras Abstieg ersetzt die A₁₀-Kette.** Er deckt A₁₀, A₁₁ und A₁₂ ab, nach Opus' eigenem Lauf und nach der Helium-Gegenlesung. Bei m = 10 sinkt vor allem das Risiko: Der A-Rahmen mit AF (9), (26) und h_ω ≠ 0 sowie der Diagonalschritt entfallen. A₁₁ kostet danach nur noch ½–1 Sitzung.
+- **E₁₁ kostet 7–14 Sitzungen**, wenn die A-Kette steht. Teuerster Teil ist Astras Stufe (5,5–10). Dots Fano-Gram-Filter werden in Lean nicht gebraucht.
+- **Gesamtschätzung:**
+  - (a) A9 allein: 4–6 Sitzungen;
+  - (b) A9 mit m = 10: 14–25;
+  - (c) A9 mit m = 10 und 11: 23–42, Mitte um 30.
+- **Reihenfolge:** Opus empfiehlt drei Etappen mit Toren. Das erste Tor ist die Reduktion auf A₁₀ in Lean, das zweite `tensorRank (ZMod 2) 3 2 10 = 50`, das dritte E₁₁.
+
+**Einordnung.** Der teuerste Einzelposten ist Astras E₁₁-Stufe. Eine kürzere Fassung von E₁₁ würde die Rechnung für (c) am stärksten verbessern. Gleiches gilt für kurze Ersatzargumente der Endaufzählungen, die Helium in Teil 2 zweimal vermutet hat.

@@ -10247,3 +10247,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertneunter Teil: Lean-Schätzung m = 9–11, Auftrag Beweisarchitektur
+
+- **Zurück, Claude Code (Opus), Pull Request 1717:** Astras Abstieg ersetzt die A₁₀-Kette. Schätzung: (a) A9 allein 4–6 Sitzungen, (b) mit m = 10 14–25, (c) mit m = 10 und 11 23–42 (Mitte um 30). Teuerster Posten ist E₁₁.
+- **Vorbereitet, Claude Code (Fable, Effort high):** `erkundung/a10-a12/auftrag-fable-beweisarchitektur.md`, der kürzeste tragfähige Beweis für m = 10–12 über F₂ mit Blick auf Lean. Start nach Entscheidung von Justus.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

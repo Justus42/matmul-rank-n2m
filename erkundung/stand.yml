@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T15:00+01:00"
+stand: "2026-12-20T15:15+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -379,9 +379,10 @@ auftraege:
   - { id: dot-3213-rand25-luecke, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,2,13⟩ über F₂: Lücke im Rand-25-Bericht (§3 Abs. 2) schließen oder festen Zweig ab 28 neu fassen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-rand25-luecke.md", status: zurueck, seit: "2026-12-20", hinweis: "Lücke lokal nicht schließbar (Gegenmodell m = 3); gesichert ≤ 28 Innenterme; δ = 10–12 offen" }
   - { id: dot-e11-resttupel, an: "ChatGPT", modell: "Abo", gegenstand: "E₁₁ über F₂: der letzte Datensatz (11, 21, 1, 1, 1)", datei: "erkundung/a10-a12/auftrag-chatgpt-e11-resttupel.md", status: zurueck, seit: "2026-12-20", hinweis: "letzter E₁₁-Datensatz leer; damit (bedingt) R_F₂(⟨3,2,11⟩) = 55" }
   - { id: codex-astra-dreiwurzel, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "A₁₀ im Dreiwurzelfall über beliebigem Körper", datei: "erkundung/a10-a12/auftrag-codex-astra-dreiwurzel.md", status: vergeben, seit: "2026-12-20" }
+  - { id: fable-beweisarchitektur, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Kürzeste tragfähige Beweisarchitektur für R_F₂(⟨3,2,m⟩) = 5m, m = 10–12, mit Blick auf Lean", datei: "erkundung/a10-a12/auftrag-fable-beweisarchitektur.md", status: vergeben, seit: "2026-12-20", hinweis: "vorbereitet; Start nach Entscheidung von Justus" }
   - { id: opus-gegenlesung-m11, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung der Kette zu ⟨3,2,11⟩ über F₂ (Reduktion, A₁₁, E₁₁ in drei Stufen)", datei: "erkundung/a10-a12/auftrag-opus-gegenlesung-m11.md", status: vergeben, seit: "2026-12-20" }
   - { id: antigravity-c12-reste, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "C₁₂ über F₂: die Reste nach Dots E₁₁-Hebel", datei: "erkundung/a10-a12/auftrag-antigravity-c12-reste.md", status: vergeben, seit: "2026-12-20" }
-  - { id: opus-lean-schaetzung-m9-11, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Lean-Schätzung für das Bündel m = 9–11 (A9, F₂ für m = 10, 11)", datei: "erkundung/a10-a12/auftrag-opus-lean-schaetzung-m9-11.md", status: vergeben, seit: "2026-12-20" }
+  - { id: opus-lean-schaetzung-m9-11, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Lean-Schätzung für das Bündel m = 9–11 (A9, F₂ für m = 10, 11)", datei: "erkundung/a10-a12/auftrag-opus-lean-schaetzung-m9-11.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1717: Astras Abstieg ersetzt A₁₀-Kette; (a) 4–6, (b) 14–25, (c) 23–42 Sitzungen; teuerster Posten E₁₁" }
   - { id: dot-c12-f2, an: "ChatGPT", modell: "Abo", gegenstand: "C₁₂ über F₂ mit dem E₁₁-Hebel (binäre Rechtsformen, kleine Projektion)", datei: "erkundung/a10-a12/auftrag-chatgpt-c12-f2.md", status: zurueck, seit: "2026-12-20", hinweis: "kein vollständiger Ausschluss; mehrere Unterzweige fallen; Reste bei (11,20), (11,21), (12,23)" }
   - { id: opus-c12-resttest, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "C₁₂ über F₂: Astras exakter Resttest als endliche Rechnung", datei: "erkundung/a10-a12/auftrag-opus-c12-resttest.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1712: Test korrekt, aber volles Problem (≈ 2^91 Bahnen), nicht rechenbar; Strukturlemma nötig" }
   - { id: antigravity-gegenlesung-dreiwurzel, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung von Fables Dreiwurzelsatz und Satz 3 (§§2–6)", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-dreiwurzel.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1709: trägt, nur kleine Präzisierungen" }
