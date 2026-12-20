@@ -17,3 +17,44 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - **Nicht empfohlen:** SAT über den ganzen Tensor, Grenzrangargumente, neue Flip-Graph-Suchen.
 
 **Einordnung (Begleitchat).** Dots Brent-Außenquotient (`erkundung/moonshots/3213-fanokern/chatgpt-3213-brent-aussenquotient.md`) zielt auf dasselbe: Ein binärer 64er für m = 13 erzwingt in einem Zweig einen binären 49er für m = 10. R_F₂(⟨3,2,10⟩) = 50 wäre damit ein Ziel, das zwei offene Fragen zugleich voranbringt.
+
+## Nachtrag 20.12.: binärer Schritt bei m = 10–12 (Opus) und Nichtinzidenz (Fable)
+
+### Opus, Pull Request 1682: `opus-binaerer-schritt-m10-12.md`
+
+**Kern (übernommen).**
+- **Gilt wörtlich.** Der binäre Frobenius-Schritt gilt bei m = 10, 11, 12 ohne Änderung. Von m hängt nur 2n ≤ m ab.
+- **Mehr als s = 0.** Über F₂ verschwindet auch der Diagonalkern D_H, und damit der Verlust δ_T in Charakteristik 2.
+- **Rahmenbedingung.** Sie ist im bewegten Rahmen von Lean automatisch erfüllt.
+- **Was über F₂ fällt:** B₁₀, B₁₁, C₁₁, D₁₂–J₁₂ (über s ≠ 0) und B₁₂ (über L = 24 > 23).
+- **L = 17.** In allen A-Profilen fällt dieser Zweig über F₂, und damit die ganze L = 17-Kette (#1452–#1494). Das gilt nur für F₂, nicht für andere Körper der Charakteristik 2.
+- **Was über F₂ bleibt:** A₁₀ (L = 18); A₁₁ (L = 18) und E₁₁; A₁₂ (L = 18) und C₁₂.
+- **Wo der Schritt bricht:** über F_{2^k} mit k ≥ 2 und bei 2 ≠ 0. Reparaturen über höhere Frobenius-Potenzen bringen in den Restprofilen nichts.
+- **Lean.** Opus hält Lemma F für ein kleines Paket. Mit DIM2 würden dann über F₂ alle Profile mit s ≥ 1 in Lean wegfallen.
+
+**Vorbehalte (Begleitchat).**
+- **Nicht gegengelesen.** Opus nennt zwei Stellen für die Gegenlesung: die Rückübersetzung des bewegten Rahmens und κ ≠ 0 in k(z).
+- **Übernommene Diagonalreduktion.** Der Wegfall von L = 17 stützt sich auf eine Diagonalreduktion, die nicht neu geprüft wurde (`chatgpt-m12-defektreduktion.md` §4.1).
+- **Kontrollrechnung (Anhang A1).** Sie unterscheidet binäre und nicht binäre Zerlegungen nicht. Das sagt Opus selbst.
+- **Nicht nachgerechnet.** Die Profilzählungen A2/A3 habe ich nicht selbst laufen lassen. Ihre Skripte stehen nur im Bericht, nicht als Datei.
+
+**Folge.** Die Aufträge an Astra und Dot betreffen über F₂ nur noch L = 18. Dots Punkt 2 (L = 17) entfällt für F₂.
+
+### Fable, Pull Request 1683: `fable-a10-nichtinzidenz.md`
+
+**Ergebnis (übernommen).** Fable hat keinen Weg durch (f) gefunden und auch keinen Beweis, dass es keinen gibt. Er liefert fünf Teilergebnisse und zwei Negativbefunde.
+- **Werkzeug aus dem Bestand.** `chatgpt-a10-defekttraeger.md` mit der Opus-Gegenlesung fehlte in der Landkarte und in der Bestandsaufnahme. Es schließt nichtinzidente Vierpunktträger aus.
+- **Neue Ordnung.** (f) zerfällt nach der Geometrie des Defektträgers K: kollinear oder nicht, Eigenlinie oder nicht. Im kollinearen Fall wird die Unterscheidung inzident/nichtinzident überflüssig, weil es virtuelle Punkte auf der Defektgeraden gibt.
+- **Dritte Relation.** In U8 gelten die Z7-Gleichungen außerhalb von K für den ganzen dreidimensionalen Ω-Paarkern.
+- **Pappus-Familie.** In allen acht Verfahren ist D = 0. Der Haushalt mit Defekt ist in keinem bekannten A-Profil realisiert.
+- **Negativbefunde.**
+  - Der Hopcroft–Kerr-Algorithmus für ⟨3,2,8⟩ (40 Produkte, minimal) hat auf einer allgemeinen Geraden einen eindimensionalen Defekt. „D = 0“ ist also kein allgemeines Prinzip.
+  - Der Quotientenabstieg ist bei drei eindimensionalen Defektblöcken genau scharf. Abgelegt in `versuche/V-A10-F-defektfreiheit.md`.
+- **Vorgeschlagener nächster Schritt:** der kollineare Eigenlinienfall.
+
+**Nachgerechnet (Begleitchat).** Alle drei Programme laufen mit Exit 0, in einer Kopie und auf denselben Eingaben. Die Ausgaben stimmen zeichengleich mit den abgelegten überein:
+- `identitaeten.py`: 574 Instanzen;
+- `defekt_allgemein.py`: Hopcroft–Kerr bei m = 5–8;
+- `labor.py`: zehn Läufe auf der Pappus-Familie.
+
+**Einordnung.** Für einen teuren Fable-Lauf ist das ein mageres Ergebnis. Der Fallbaum ist aber jetzt klarer geordnet, und der Nebenfund zum Defektträger-Werkzeug ist nützlich. Den kollinearen Eigenlinienfall würde ich nicht wieder an Fable geben, sondern als engen Auftrag an Dot. Vorher sollten Fables Sätze 3, 4 und 6 gegengelesen werden, gebündelt mit Opus' Lemma F.

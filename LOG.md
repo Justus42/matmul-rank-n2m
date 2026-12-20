@@ -10062,3 +10062,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertachtundachtzigster Teil: binärer Schritt bei m = 10–12, Nichtinzidenz bei A₁₀
+
+- **Zurück, Claude Code (Opus), Pull Request 1682:** Der binäre Frobenius-Schritt gilt bei m = 10–12 wörtlich. Über F₂ fallen B₁₀ und L = 17. Über F₂ bleiben A₁₀ (L = 18); A₁₁ (L = 18) und E₁₁; A₁₂ (L = 18) und C₁₂. Nicht gegengelesen.
+- **Zurück, Claude Code (Fable), Pull Request 1683:** Kein Weg durch (f). Ergebnis ist eine Neuordnung nach der Geometrie des Defektträgers, dazu drei Hilfssätze und zwei Negativbefunde (`versuche/V-A10-F-defektfreiheit.md`). Die Programme wurden vom Begleitchat ausgeführt; die Ausgaben sind gleich.
+- **Folge:** Die Aufträge an Astra und Dot sind startklar und betreffen über F₂ nur noch L = 18.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz `erkundung/a10-a12/begleitchat-lesenotiz.md`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
