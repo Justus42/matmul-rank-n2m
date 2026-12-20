@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T18:20+01:00"
+stand: "2026-12-20T18:25+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -179,6 +179,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-moonshot-c12, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Moonshot: ein einheitlicher Hebel gegen die offenen C₁₂-Reste über F₂", datei: "erkundung/a10-a12/auftrag-opus-moonshot-c12.md", status: vergeben, seit: "2026-12-20" }
   - { id: chatgpt-a13-restfall, an: ChatGPT, modell: "Dot", gegenstand: "A₁₃ über F₂: Restfall b = 1, Farbränge (10, 7, 8), e = (1, 0, 0) ausschließen", datei: "erkundung/a10-a12/auftrag-chatgpt-a13-restfall.md", status: vergeben, seit: "2026-12-20" }
   - { id: opus-gegenlesung-e6, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung von Astras Nachtrag zu E.6–E.8 (E₁₁, Zweig u = 2)", datei: "erkundung/a10-a12/auftrag-opus-gegenlesung-e6.md", status: vergeben, seit: "2026-12-20" }
   - { id: antigravity-gegenlesung-beweisarchitektur, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung von Fables Beweisarchitektur für die A-Profile, m = 10–12", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-beweisarchitektur.md", status: vergeben, seit: "2026-12-20" }
