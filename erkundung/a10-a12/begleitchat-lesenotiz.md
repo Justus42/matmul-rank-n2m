@@ -512,3 +512,18 @@ Abgelegt mit dem Programm aus dem Anhang als `chatgpt-a13-restfall/a13verify.py`
 - **m = 11 über F₂:** Die Kette ist gegengelesen und trägt vollständig, bedingt auf die übernommenen Rahmenaussagen.
 - **m = 13:** A₁₃ fällt mit Dots Restfall; beides ist nicht gegengelesen. Damit fallen auch die gesättigten Profile des binären Dreizehners.
 - **m = 12:** C₁₂ bleibt offen (Opus-Moonshot läuft).
+
+## Nachtrag 20.12. (zwanzigster): Moonshot C₁₂ (Opus)
+
+### Opus, Pull Request 1737: `opus-moonshot-c12.md`
+
+**Ergebnis (übernommen).** Kein Rest von C₁₂ fällt vollständig. Nach zwei Ansätzen greift die Abbruchregel.
+- **Ansatz 1 (Fables Modell, Lemma D):** kein eigener Hebel. Fables Modell ist genau der Fall „H binär“; Lemma D gibt für C₁₂ nichts Neues.
+- **Ansatz 2 (Astras binäre Wahl), Lemma B:** In den drei Resten mit u = 2 und dim 𝒟 = 5 zerfällt der rohe Fehleroperator binär, G_T = c(T)·V₀. Der Kern K_uw ist über F₂ definiert. Der Fall „H binär“ (r = 1) fällt in allen drei Resten.
+- **Offen:** „H nicht binär“ (r = 2, 3) in diesen drei Resten; dazu die vier Reste mit ℓ₀ > 0, für die kein binärer Raum 𝒟 existiert und keiner der beiden Ansätze greift.
+- **Kontrolle:** Lemma B selbst ist nicht F₂-spezifisch, seine Eingänge sind es (binäre W_P, Lemma F).
+- Heliums Tabelle hat acht offene Zeilen, nicht sieben; Opus führt alle acht.
+
+**Nachgerechnet (Begleitchat).** `lokal.py` läuft mit Exit 0 in 70 s, die Ausgabe ist zeichengleich mit `lokal.log`.
+
+**Einordnung.** C₁₂ wird kleiner, schließt sich aber nicht bald. Das bestätigt, A₉ allein einzureichen. Vergeben: Dot zu den Fällen „H nicht binär“ (`auftrag-chatgpt-c12-lemma-b.md`).
