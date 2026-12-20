@@ -10411,3 +10411,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Stufe 18, Literaturwache S18-02 zurück; Registerangaben nachgeführt
+
+- **S18-02 (ChatGPT, eigener Chat), Bericht `erkundung/stufe18/s18-02-literaturwache.md`:** Keine fremde Arbeit zeigt R(⟨3,2,9⟩) ≥ 45, über keinem Körper. Stärkste fremde Untergrenze 44 (Yang; Tsyganov, Parkina, Samsonov, Rakhuba), Obergrenze 45 Hopcroft–Kerr. **Abbruchregel 3 greift nicht.** Punkte aus Abschnitt 7: keine neue Fassung von arXiv:2609.14393 (v3) und arXiv:2609.22054 (v1); `fallnlove/mm325_proof` unverändert (`759cf4a`); `openai/math` zwei neue Commits, neue Familie 386 (Zahlentheorie), nichts zum Thema; Palomar neu zum Thema: PALOMAR-2026-12-19-000146 (Ivanov, Unterscheidung endlicher Körper) und der eigene B-044. Grenzen: Bläser-Volltexte, Hopcroft–Kerr 1971, JáJá–Takche und Nazarov nur über Abstracts oder Sekundärquellen.
+- **Offen:** Übertrag nach `lit/WACHE.md` durch eine Claude-Code-Sitzung der Stufe (mit dem Schlusslauf).
+- **S18-01:** Pull Request 1751 an `stufe18` offen, Läufe in Actions laufen, Bericht folgt im selben Pull Request.
+- **Nachgeführt als Schreibhand (Zustimmung von Justus, 19:22 MEZ):** `pruefvermerke/README.md` Zeilen B-037, B-043, B-044 (Registrierung, Merge nach `main`); `STATUS.md` Zeile B-037.
+- **Verbrauch Stufe 18:** 1 von 6 Claude-Code-Sitzungen (S18-01), 0 Fremdmodell-Anfragen über die Bridge.
