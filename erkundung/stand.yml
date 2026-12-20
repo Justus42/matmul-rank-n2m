@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T14:15+01:00"
+stand: "2026-12-20T14:25+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -379,6 +379,7 @@ auftraege:
   - { id: dot-3213-rand25-luecke, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,2,13⟩ über F₂: Lücke im Rand-25-Bericht (§3 Abs. 2) schließen oder festen Zweig ab 28 neu fassen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-rand25-luecke.md", status: zurueck, seit: "2026-12-20", hinweis: "Lücke lokal nicht schließbar (Gegenmodell m = 3); gesichert ≤ 28 Innenterme; δ = 10–12 offen" }
   - { id: dot-e11-resttupel, an: "ChatGPT", modell: "Abo", gegenstand: "E₁₁ über F₂: der letzte Datensatz (11, 21, 1, 1, 1)", datei: "erkundung/a10-a12/auftrag-chatgpt-e11-resttupel.md", status: zurueck, seit: "2026-12-20", hinweis: "letzter E₁₁-Datensatz leer; damit (bedingt) R_F₂(⟨3,2,11⟩) = 55" }
   - { id: codex-astra-dreiwurzel, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "A₁₀ im Dreiwurzelfall über beliebigem Körper", datei: "erkundung/a10-a12/auftrag-codex-astra-dreiwurzel.md", status: vergeben, seit: "2026-12-20" }
+  - { id: dot-c12-f2, an: "ChatGPT", modell: "Abo", gegenstand: "C₁₂ über F₂ mit dem E₁₁-Hebel (binäre Rechtsformen, kleine Projektion)", datei: "erkundung/a10-a12/auftrag-chatgpt-c12-f2.md", status: vergeben, seit: "2026-12-20" }
   - { id: opus-c12-resttest, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "C₁₂ über F₂: Astras exakter Resttest als endliche Rechnung", datei: "erkundung/a10-a12/auftrag-opus-c12-resttest.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1712: Test korrekt, aber volles Problem (≈ 2^91 Bahnen), nicht rechenbar; Strukturlemma nötig" }
   - { id: antigravity-gegenlesung-dreiwurzel, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung von Fables Dreiwurzelsatz und Satz 3 (§§2–6)", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-dreiwurzel.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1709: trägt, nur kleine Präzisierungen" }
   - { id: codex-astra-e11-c12-f2, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "E₁₁ und C₁₂ über F₂, die letzten Profile bei m = 11 und 12", datei: "erkundung/a10-a12/auftrag-codex-astra-e11-c12-f2.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1703: beide offen; E₁₁ ein Datensatz (11, 21, 1, 1, 1), C₁₂ drei Paare (k_H, L)" }
