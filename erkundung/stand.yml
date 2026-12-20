@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T12:55+01:00"
+stand: "2026-12-20T13:05+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -377,6 +377,9 @@ auftraege:
   - { id: dot-3213-sechs-gegen-fuenf, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,2,13⟩ über F₂: die 28 Sechs-gegen-fünf-Fälle der Schnittstarts", datei: "erkundung/moonshots/chatgpt-3213-sechs-gegen-fuenf.md", status: zurueck, seit: "2026-12-18", hinweis: "Auftrag direkt im Chat; alle 28 ausgeschlossen (Höchstrang ≤ 3 statt 4); 312 Fälle der HK-Starts offen; über F₂ weiter 64 ≤ R ≤ 65; Ausgabe vom Begleitchat zeichengleich reproduziert; nicht gegengelesen" }
   - { id: dot-3213-rand25-luecke, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,2,13⟩ über F₂: Lücke im Rand-25-Bericht (§3 Abs. 2) schließen oder festen Zweig ab 28 neu fassen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-rand25-luecke.md", status: zurueck, seit: "2026-12-20", hinweis: "Lücke lokal nicht schließbar (Gegenmodell m = 3); gesichert ≤ 28 Innenterme; δ = 10–12 offen" }
   - { id: dot-e11-resttupel, an: "ChatGPT", modell: "Abo", gegenstand: "E₁₁ über F₂: der letzte Datensatz (11, 21, 1, 1, 1)", datei: "erkundung/a10-a12/auftrag-chatgpt-e11-resttupel.md", status: vergeben, seit: "2026-12-20" }
+  - { id: codex-astra-dreiwurzel, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "A₁₀ im Dreiwurzelfall über beliebigem Körper", datei: "erkundung/a10-a12/auftrag-codex-astra-dreiwurzel.md", status: vergeben, seit: "2026-12-20" }
+  - { id: opus-c12-resttest, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "C₁₂ über F₂: Astras exakter Resttest als endliche Rechnung", datei: "erkundung/a10-a12/auftrag-opus-c12-resttest.md", status: vergeben, seit: "2026-12-20" }
+  - { id: antigravity-gegenlesung-dreiwurzel, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung von Fables Dreiwurzelsatz und Satz 3 (§§2–6)", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-dreiwurzel.md", status: vergeben, seit: "2026-12-20" }
   - { id: codex-astra-e11-c12-f2, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "E₁₁ und C₁₂ über F₂, die letzten Profile bei m = 11 und 12", datei: "erkundung/a10-a12/auftrag-codex-astra-e11-c12-f2.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1703: beide offen; E₁₁ ein Datensatz (11, 21, 1, 1, 1), C₁₂ drei Paare (k_H, L)" }
   - { id: antigravity-gegenlesung-a11-a12, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung von Astras Ausschluss von A₁₁ und A₁₂ über F₂ (Abstieg, Programm)", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-a11-a12.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1699: trägt, keine offene Lücke; Restrisiko in Astras §1-Eingängen" }
   - { id: codex-astra-a11-a12-f2, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "A₁₁ und A₁₂ über F₂: Übertragung der Farbmaschine", datei: "erkundung/a10-a12/auftrag-codex-astra-a11-a12-f2.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1696: A₁₁ und A₁₂ über F₂ fallen (Abstieg m = 8–12), nicht gegengelesen" }

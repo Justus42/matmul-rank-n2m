@@ -10186,3 +10186,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiter Teil: Dreiwurzelfall, C₁₂-Resttest, Gegenlesung Fable
+
+- **Vergeben, Codex (GPT 6.3 Astra, Reasoning medium):** `erkundung/a10-a12/auftrag-codex-astra-dreiwurzel.md`, A₁₀ im Dreiwurzelfall über beliebigem Körper. Negativkontrolle ist der Pappus-64er.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-c12-resttest.md`, Astras exakter Resttest für C₁₂ über F₂.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-gegenlesung-dreiwurzel.md`, Fables §§2–6.
+- **Hinweis (Justus):** Astra sparsam einsetzen; Rechen- und Gegenleseaufträge gehen an Opus medium und Helium.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

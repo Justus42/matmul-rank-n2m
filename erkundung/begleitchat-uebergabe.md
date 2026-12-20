@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **801.**, der nächste der **802.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **802.**, der nächste der **803.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -266,3 +266,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 12:25:** Dot Rand-25: Lücke lokal nicht schließbar (Gegenmodell m = 3), ≤ 28 gesichert, δ = 10–12 offen; Prüfer reproduziert. LOG-Teil 799 (vergeben), nächster der 800.
 - **20.12., 12:40:** Astra #1703: E₁₁/C₁₂ über F₂ offen, E₁₁ auf (11,21,1,1,1) eingeengt; Dot-Folgeauftrag E₁₁-Resttupel vergeben (Rand-25-Test zurückgestellt). LOG-Teil 800 (vergeben), nächster der 801.
 - **20.12., 12:55:** Fable #1704: Dreiwurzelsatz über jedem Körper, bedingter Ausschluss bei binärem α (char 2), alle bekannten Verfahren dreiwurzelig; Nachrechnung läuft. LOG-Teil 801 (vergeben), nächster der 802.
+- **20.12., 13:05:** Astra → Dreiwurzelfall; Opus medium → C₁₂-Resttest; Helium → Gegenlesung Fable §§2–6. Astra sparsam (Justus). LOG-Teil 802 (vergeben), nächster der 803.
