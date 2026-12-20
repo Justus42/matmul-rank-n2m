@@ -10133,3 +10133,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechsundneunzigster Teil: E₁₁/C₁₂ an Astra, Gegenlesung A₁₁/A₁₂ an Helium
+
+- **Vergeben, Codex (GPT 6.3 Astra, Reasoning medium):** `erkundung/a10-a12/auftrag-codex-astra-e11-c12-f2.md`, E₁₁ und C₁₂ über F₂.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-gegenlesung-a11-a12.md`, Gegenlesung von Astras A₁₁/A₁₂ mit Teil 2.
+- **Entscheidung (Justus):** Erst das Ergebnis von E₁₁/C₁₂ abwarten. Zeigt sich ein klarer Weg zu m = 9–12, wird gebündelt eingereicht, auch wenn das einige Tage kostet.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
