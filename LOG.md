@@ -10354,3 +10354,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiundzwanzigster Teil: README-Neufassung vergeben
+
+- **Wunsch von Justus (18:43):** README für Außenstehende komplett neu, Einzelheiten an andere Stellen.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/readme/auftrag-opus-readme-neu.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md` (außer im gestapelten Pull Request zu Protokoll 0.22), `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
