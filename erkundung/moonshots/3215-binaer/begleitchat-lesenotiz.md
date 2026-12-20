@@ -16,3 +16,15 @@ Attribution: OpenAI ChatGPT (dot assistant; genaue Modellversion nicht verifizie
 **Nachgerechnet (Begleitchat).** `cut.py` über alle sechs Eingaben und `rawcheck.py`: Ausgaben zeichengleich mit `scan.out`/`scan-more.out` und `rawcheck.out`. Alle sechs 75er (`*.best`) bestehen die Brent-Prüfung. Nicht nachgelaufen: `all3.py`, `all4.py`, `pilot5*.py` (SciPy), `walk.cpp`.
 
 **Einordnung.** Ein binärer 74er für m = 15 bleibt offen. Folgeauftrag an Dot: Faktorrealisierung in den 21 Fenstern (`auftrag-chatgpt-3215-fenster.md`).
+
+## Dot, Upload: `chatgpt-3215-fenster.md` mit Prüfer-ZIP (20.12.2026)
+
+Das ZIP liegt entpackt unter `fenster-pruefer/`.
+
+**Ergebnis (übernommen).**
+- Kein binärer 74er. Von den 21 Fenstern sind 8 exakt ausgeschlossen, auch das kleinste (41 → 40). 13 bleiben offen, meist weil die Zählersuche ihre Grenze erreicht hat, nicht weil ein Vektor durchkommt.
+- Neue Werkzeuge: Koszul-Ränge der Quotienten als exakte Untergrenzen; bei Gleichheit erzwungene Faktorräume, dann drei exakte Ausschlüsse (Dimension, Spann, Quotient). Kein Ausschluss beruht allein auf MILP.
+
+**Nachgerechnet (Begleitchat).** In einer frischen Kopie: `make.py` erzeugt die acht Fensterdateien zeichengleich; `exact` (C++, neu übersetzt) endet bei allen acht mit `complete 1`, die Logs sind zeichengleich; `realize.py` erzeugt die acht `.real`-Dateien zeichengleich; `checkcuts.py` gibt dieselbe Ausgabe. `summary.py` braucht den Basislauf `exact.out` und lief in der Kopie deshalb nicht.
+
+**Einordnung.** Die Frage nach einem binären 74er für m = 15 bleibt offen. Die Abbruchregel ist erreicht. Weitere Fenster oder Starts nur auf ausdrücklichen neuen Auftrag.

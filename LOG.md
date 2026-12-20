@@ -10419,3 +10419,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **S18-01:** Pull Request 1751 an `stufe18` offen, Läufe in Actions laufen, Bericht folgt im selben Pull Request.
 - **Nachgeführt als Schreibhand (Zustimmung von Justus, 19:22 MEZ):** `pruefvermerke/README.md` Zeilen B-037, B-043, B-044 (Registrierung, Merge nach `main`); `STATUS.md` Zeile B-037.
 - **Verbrauch Stufe 18:** 1 von 6 Claude-Code-Sitzungen (S18-01), 0 Fremdmodell-Anfragen über die Bridge.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebenundzwanzigster Teil: 21 Fenster für einen binären 74er (Dot); README-Nacharbeit gemergt
+
+- **Abgelegt:** Dot `erkundung/moonshots/3215-binaer/chatgpt-3215-fenster.md` (Upload) mit entpacktem Prüfer unter `fenster-pruefer/`. Kein binärer 74er; 8 von 21 Fenstern exakt ausgeschlossen, 13 offen. Abbruchregel erreicht.
+- **Nachgerechnet:** die acht Ausschlüsse (`make.py`, `exact`, `realize.py`, `checkcuts.py`) in einer frischen Kopie, Ausgaben zeichengleich.
+- **Zurück und gemergt:** Opus-Nacharbeit an der README, Pull Request 1752.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
