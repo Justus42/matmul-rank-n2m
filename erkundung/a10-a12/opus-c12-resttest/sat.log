@@ -1,0 +1,14 @@
+m=1 r=6 omega=None vars=564 clauses=1813 start
+m=1 r=6 omega=None vars=564 clauses=1813 SAT 0.0s |Omega|=2 brent_errors=0 prod_rank=6 path_rank=3 path_test=True
+m=1 r=5 omega=None vars=463 clauses=1487 start
+m=1 r=5 omega=None vars=463 clauses=1487 UNSAT 0.1s
+m=2 r=11 omega=None vars=3524 clauses=11831 start
+m=2 r=11 omega=None vars=3524 clauses=11831 SAT 24.9s |Omega|=2 brent_errors=0 prod_rank=11 path_rank=5 path_test=True
+m=2 r=10 omega=None vars=3190 clauses=10713 start
+m=2 r=10 omega=None TIMEOUT after 1500 s
+m=3 r=15 omega=None vars=10335 clauses=35203 start
+m=3 r=15 omega=None TIMEOUT after 1500 s
+m=3 r=14 omega=None vars=9624 clauses=32789 start
+m=3 r=14 omega=None TIMEOUT after 1500 s
+m=2 r=11 omega=2 vars=3637 clauses=12211 start
+m=2 r=11 omega=2 vars=3637 clauses=12211 SAT 7.3s |Omega|=2 brent_errors=0 prod_rank=11 path_rank=5 path_test=True

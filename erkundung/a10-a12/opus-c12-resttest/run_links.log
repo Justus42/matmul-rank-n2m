@@ -1,0 +1,9 @@
+m=3 r=15 omega=None links=fest vars=10251 clauses=34803 SAT 1.1s |Omega|=3 brent_errors=0 prod_rank=15 path_rank=6 path_test=True
+m=3 r=14 omega=None links=fest vars=9546 clauses=32418 UNSAT 13.5s
+m=4 r=20 --links erkundung/katalog-export/bausteine/3x2x4-r20-z-hk4.json TIMEOUT after 600 s
+m=4 r=19 --links erkundung/katalog-export/bausteine/3x2x4-r20-z-hk4.json --drop 0 TIMEOUT after 600 s
+m=5 r=25 --links verfahren/3x2x5-r25-hk71.json TIMEOUT after 600 s
+
+real	10m0.031s
+user	30m5.398s
+sys	0m1.116s

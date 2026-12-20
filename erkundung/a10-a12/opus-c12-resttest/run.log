@@ -1,0 +1,50 @@
+types: rank one 21 rank two 42
+m= 1 kernel dim of path map 3, target rank 3, targets in kernel True
+m= 2 kernel dim of path map 6, target rank 6, targets in kernel True
+m= 3 kernel dim of path map 9, target rank 9, targets in kernel True
+m= 4 kernel dim of path map 12, target rank 12, targets in kernel True
+m= 5 kernel dim of path map 15, target rank 15, targets in kernel True
+m= 6 kernel dim of path map 18, target rank 18, targets in kernel True
+m= 7 kernel dim of path map 21, target rank 21, targets in kernel True
+m= 8 kernel dim of path map 24, target rank 24, targets in kernel True
+m= 9 kernel dim of path map 27, target rank 27, targets in kernel True
+m=10 kernel dim of path map 30, target rank 30, targets in kernel True
+m=11 kernel dim of path map 33, target rank 33, targets in kernel True
+m=12 kernel dim of path map 36, target rank 36, targets in kernel True
+3x2x3-r15-z-hk3.json: m=3 r=15 (5m+0) brent_errors=0 prod_rank=15 path_rank=6 test=True |Omega|=3 |Y|=12 dim kerGamma=6 dim(kerGamma∩F^Omega)=0 u_from_paths=0 drop-one passes=0/15 one-bit-flip passes=0/15
+3x2x4-r20-z-hk4.json: m=4 r=20 (5m+0) brent_errors=0 prod_rank=20 path_rank=8 test=True |Omega|=4 |Y|=16 dim kerGamma=8 dim(kerGamma∩F^Omega)=0 u_from_paths=0 drop-one passes=0/20 one-bit-flip passes=0/20
+3x2x5-r25-hk71.json: m=5 r=25 (5m+0) brent_errors=0 prod_rank=25 path_rank=10 test=True |Omega|=5 |Y|=20 dim kerGamma=10 dim(kerGamma∩F^Omega)=0 u_from_paths=0 drop-one passes=0/25 one-bit-flip passes=0/25
+3x2x6-r30-hk71.json: m=6 r=30 (5m+0) brent_errors=0 prod_rank=30 path_rank=12 test=True |Omega|=6 |Y|=24 dim kerGamma=12 dim(kerGamma∩F^Omega)=0 u_from_paths=0 drop-one passes=0/30 one-bit-flip passes=0/30
+3x2x7-r35-hk71.json: m=7 r=35 (5m+0) brent_errors=0 prod_rank=35 path_rank=14 test=True |Omega|=7 |Y|=28 dim kerGamma=14 dim(kerGamma∩F^Omega)=0 u_from_paths=0 drop-one passes=0/35 one-bit-flip passes=0/35
+3x2x8-r40-hk71.json: m=8 r=40 (5m+0) brent_errors=0 prod_rank=40 path_rank=16 test=True |Omega|=8 |Y|=32 dim kerGamma=16 dim(kerGamma∩F^Omega)=0 u_from_paths=0 drop-one passes=0/40 one-bit-flip passes=0/40
+3x2x16-r79-gf2-binaryTerms16.json: m=16 r=79 (5m-1) brent_errors=0 prod_rank=79 path_rank=31 test=True |Omega|=17 |Y|=62 dim kerGamma=31 dim(kerGamma∩F^Omega)=0 u_from_paths=0 drop-one passes=0/79 one-bit-flip passes=2/79
+3x2x17-r84-gf2-terms17.json: m=17 r=84 (5m-1) brent_errors=0 prod_rank=84 path_rank=33 test=True |Omega|=18 |Y|=66 dim kerGamma=33 dim(kerGamma∩F^Omega)=0 u_from_paths=0 drop-one passes=0/84 one-bit-flip passes=1/84
+3x2x18-r89-gf2-binaryTerms18.json: m=18 r=89 (5m-1) brent_errors=0 prod_rank=89 path_rank=35 test=True |Omega|=19 |Y|=70 dim kerGamma=35 dim(kerGamma∩F^Omega)=0 u_from_paths=0 drop-one passes=0/89 one-bit-flip passes=1/89
+outputs rebuilt from the test alone and Brent-checked: all 9 schemes and 4 passing bit-flips ['3x2x16-r79-gf2-binaryTerms16.json', '3x2x16-r79-gf2-binaryTerms16.json', '3x2x17-r84-gf2-terms17.json', '3x2x18-r89-gf2-binaryTerms18.json']
+left types 63 rank one 21 rank two 42
+|GL3(F2)| 168 |GL2(F2)| 6
+orbits of left multisets (Burnside, exact):
+  |Omega|=13 |Y|=46: multisets 45059737794829040986417915200 (2^95.2), orbits 44702120885651274359003040 (2^85.2)
+  |Omega|=14 |Y|=45: multisets 123377853485841421748525244000 (2^96.6), orbits 122398664269184695688848128 (2^86.7)
+  |Omega|=15 |Y|=44: multisets 318884298240328597750034476800 (2^98.0), orbits 316353470632804846071676824 (2^88.0)
+  |Omega|=16 |Y|=43: multisets 781017402330804807770592253725 (2^99.3), orbits 774818851764997418196512046 (2^89.3)
+  |Omega|=17 |Y|=42: multisets 1818727732411790093912098114650 (2^100.5), orbits 1804293385704043276144125855 (2^90.5)
+  sum over |Omega|=13..17: 3062566493256681510460165893 orbits (2^91.3)
+right data per ordered left list: (2^24-1)^59 = 2^1416.0; log2|GL12(F2)| = 142.2, log2(59!) = 266.2; orbits of right data per left list >= 2^1008 (before Brent)
+unordered (left,right) multisets of size 59: 2^1502; divided by |GL3 x GL2 x GL12| >= 2^1350 orbits
+Brent system: 3894 unknowns, 5184 cubic equations over F2
+m=1 r=6 omega=None vars=564 clauses=1813 start
+m=1 r=6 omega=None vars=564 clauses=1813 SAT 0.0s |Omega|=2 brent_errors=0 prod_rank=6 path_rank=3 path_test=True
+m=1 r=5 omega=None vars=463 clauses=1487 start
+m=1 r=5 omega=None vars=463 clauses=1487 UNSAT 0.1s
+m=2 r=11 omega=None vars=3524 clauses=11831 start
+m=2 r=11 omega=None vars=3524 clauses=11831 SAT 24.9s |Omega|=2 brent_errors=0 prod_rank=11 path_rank=5 path_test=True
+m=2 r=10 omega=None vars=3190 clauses=10713 start
+m=2 r=10 omega=None TIMEOUT after 1500 s
+m=3 r=15 omega=None vars=10335 clauses=35203 start
+m=3 r=15 omega=None TIMEOUT after 1500 s
+m=3 r=14 omega=None vars=9624 clauses=32789 start
+m=3 r=14 omega=None TIMEOUT after 1500 s
+m=2 r=11 omega=2 vars=3637 clauses=12211 start
+m=2 r=11 omega=2 vars=3637 clauses=12211 SAT 7.3s |Omega|=2 brent_errors=0 prod_rank=11 path_rank=5 path_test=True
+SAT-Teil von run.sh: real 25m27.914s user 75m10.510s (kriterium.log und groesse.log nach Ergänzungen neu erzeugt)
