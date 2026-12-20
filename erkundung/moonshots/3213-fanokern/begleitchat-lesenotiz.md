@@ -134,3 +134,19 @@ Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigene
 **Nachgerechnet (Begleitchat).** `node aussenquotient-check.js` läuft mit Exit 0, alle Asserts bestehen. Die Kernmaße sind {1: 6/8, 2: 11, 3: 14, 4: 17}, die Maxima [0, 5, 8, 11, 0]. Der Außenscan ergibt 4608 Einzelkandidaten, 3.535.104 Paare und 15.744 Ausschlüsse. Ausgabe in `begleitchat-lauf-aussenquotient.txt`. Das ist eine Reproduktion mit Dots Programm; die Projektionsargumentation ist nicht gegengelesen.
 
 **Einordnung.** Der Befund verknüpft den binären Dreizehner mit A₁₀: Bewiese man R_F₂(⟨3,2,10⟩) = 50, fiele der d = 3-Zweig. Genau das empfiehlt Opus in der Bestandsaufnahme (Pull Request 1677) als ersten Schritt. Die 45er-Untergrenze für A₉ ist in der Erkundung in Lean bewiesen, aber noch nicht registriert.
+
+## Nachtrag 20.12. (dritter): Rand-25-Lücke (Dot)
+
+**übernommen (Quelle).** `chatgpt-3213-rand25-normalzeilen.md` und `rand25-normalzeilen-pruefer.py` (Dot, Auftrag `auftrag-chatgpt-rand25-luecke.md`). Der Prüfer ist zeichengleich mit dem Anhang.
+
+**Ergebnis (übernommen).**
+- **Die lokale Reparatur ist falsch.** N_j(A_H, u) = 0 folgt nicht. Dot zeigt das an einem vollständigen binären 15-Term-Verfahren für ⟨3,2,3⟩: Dort tilgen sich die Normalzeilen zweier Gruppen erst in der Summe. Das Verfahren trifft dabei den Quotientenrand genau.
+- **„Höchstens 25“ ist nicht wiederhergestellt.** Gesichert sind höchstens 28 Innenterme.
+- **Resttabelle bei δ = 10, 11, 12:** sieben Zeilen, alle mit g = δ, keine ausgeschlossen.
+- **Teilmodelle bei m = 13.** Für (δ, g, t) = (11, 11, 4), (12, 12, 3) und (12, 12, 4) gibt es Außen-Teilmodelle. Jedes davon lässt sich mit dem verlangten Innenbudget nicht ergänzen. Das schließt die Modelle aus, nicht die Tabellenzeilen.
+- **Neue notwendige Bedingung:** d_i ≥ 3k_i, mit Σk_i ≥ 3s − 13.
+- **Vorschlag für den nächsten Test:** ein endliches lineares System mit anschließendem Rest-Rangtest für δ = 10 und δ = 11 mit t = 5.
+
+**Nachgerechnet (Begleitchat).** Der Prüfer läuft in einer Kopie mit Exit 0, alle Asserts bestehen. Die Ausgabe stimmt mit der Tabelle in §1 überein. Gerechnet sind: das 15-Term-Verfahren, die Restflachung 26 in allen drei Teilmodellen, die Rang-eins-Spanne 14, 8 und 14 sowie „keine gemeinsame Nebenklasse für 12 Linksrichtungen“. Ausgabe in `begleitchat-lauf-rand25-normalzeilen.txt`.
+
+**Einordnung.** Ein ehrlicher, sauber belegter Befund: Opus' Lücke ist echt und lässt sich lokal nicht schließen. Für die ungesättigten Profile des binären Dreizehners bleibt damit ein echter Rest mit 26 bis 28 Innentermen. Die gesättigten Profile (A₁₃) sind davon unabhängig. Für sie ist der Astra-Auftrag nach E₁₁/C₁₂ vorgemerkt.

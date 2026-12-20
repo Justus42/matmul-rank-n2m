@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **798.**, der nächste der **799.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **799.**, der nächste der **800.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -263,3 +263,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 11:55:** E₁₁/C₁₂ über F₂ an Astra, Gegenlesung A₁₁/A₁₂ an Helium. Justus: bei klarem Weg m = 9–12 gebündelt einreichen. LOG-Teil 796 (vergeben), nächster der 797.
 - **20.12., 12:00:** Rand-25-Auftrag an Dot weitergegeben (mit Nachtrag). Vorgemerkt: A₁₃ über F₂ an Astra nach E₁₁/C₁₂ (gesättigte 3213-Profile = A-Typ). LOG-Teil 797 (vergeben), nächster der 798.
 - **20.12., 12:10:** Helium #1699: A₁₁/A₁₂ über F₂ trägt (bedingt auf §1); Teil 2 stützt A₁₃-Auftrag (M ≤ 11, über F₄ Negativkontrolle). LOG-Teil 798 (vergeben), nächster der 799.
+- **20.12., 12:25:** Dot Rand-25: Lücke lokal nicht schließbar (Gegenmodell m = 3), ≤ 28 gesichert, δ = 10–12 offen; Prüfer reproduziert. LOG-Teil 799 (vergeben), nächster der 800.

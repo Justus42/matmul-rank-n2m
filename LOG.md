@@ -10158,3 +10158,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertneunundneunzigster Teil: Rand-25-Lücke
+
+- **Zurück, Dot:** `erkundung/moonshots/3213-fanokern/chatgpt-3213-rand25-normalzeilen.md`. Die lokale Reparatur der Rand-25-Lücke ist falsch; Gegenmodell ist ein vollständiges binäres 15-Term-Verfahren für ⟨3,2,3⟩. Gesichert sind höchstens 28 Innenterme, δ = 10–12 bleibt offen (sieben Zeilen). Drei Außen-Teilmodelle bei m = 13 lassen sich nicht ergänzen. Prüfer vom Begleitchat ausgeführt, Asserts bestanden.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
