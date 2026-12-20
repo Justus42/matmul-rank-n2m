@@ -10205,3 +10205,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertvierter Teil: Gegenlesung Dreiwurzelsatz, Fables Nachtrag
+
+- **Zurück, Antigravity (Gemini 4 Helium), Pull Request 1709:** Fables §§2–4, 6 und die Programme tragen. Nur kleine Präzisierungen. Teil 2: Im binären α-Gerüst gilt dim D = 0 schon vorab.
+- **Eingegangen, Fable, Pull Request 1710:** Nachtrag mit präzisierter Abhängigkeit von (G) und (X), Kontrolle der Symmetriebrechung und bereinigten Laufdateien.
+- **Stand:** `a10-dreiwurzel-binaer-alpha` gegengelesen (Helium). Kein Status.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
