@@ -1,0 +1,5 @@
+(a) q=2: frames tested 42, frames where {M : G==0} != {c*alpha}: 0
+(a) q=4: frames tested 3780, frames where {M : G==0} != {c*alpha}: 0
+(b) q=2: frames 42, mismatches {M: G || N} vs alpha*gl2: 0, omega formula mismatches: 0
+(c) q=2, e=1: per frame (#primitive linear V with (alpha v).V==0, #V occurring as primitive part of some G): {(4, 4): 42}
+ALL CHECKS PASSED
