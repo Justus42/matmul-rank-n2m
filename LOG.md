@@ -10319,3 +10319,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (neues Ergebnis zum Restfall, A₁₃- und E₁₁-Einträge, zwei Aufträge zurück), Lesenotiz (neunzehnter Nachtrag), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertachtzehnter Teil: Entwurf Stufe 18 (A₉ allein)
+
+- **Entscheidung von Justus (18:28):** A₉ wird allein eingereicht, parallel zur F₂-Forschung; die F₂-Ergebnisse kommen in einen eigenen, späteren Eintrag.
+- **Neu:** `erkundung/stufe18-protokollentwurf.md`, Entwurf für Protokollversion 0.22 (Portierung von 31 Dateien, Aussagen-Datei, Aussagen-Abgleich, Literaturwache, Red-Team, Budget sechs Sitzungen).
+- **Nachgeführt:** Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
