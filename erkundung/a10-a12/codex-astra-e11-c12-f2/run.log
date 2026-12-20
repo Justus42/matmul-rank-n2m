@@ -1,0 +1,11 @@
+HK 5: frames 7776 path rank <=10 1 completions 1
+HK 5+5: products=50 outputs=30 equations=3600 errors=0 path_rank= 20 omega= 10 omega_path_nullity= 0
+flats 2 651 deficient (size, normals, raw rank) []
+flats 3 1834 deficient (size, normals, raw rank) [((6, 1, 2), 7), ((12, 6, 3), 21)]
+all line triples independent
+cubic budget 11 [(10, 18, 2), (11, 21, 0), (11, 21, 1), (11, 21, 2)]
+cubic budget 12 [(10, 18, 2), (11, 20, 1), (11, 20, 2), (11, 21, 0), (11, 21, 1), (11, 21, 2), (12, 23, 0), (12, 23, 1), (12, 23, 2)]
+two coordinates: constraint rank 13
+six fixed points: constraint rank 8 for every omission
+exceptional pairs 117 rank six upper bound 33
+projected deficits [(2, 6), (3, 12), (4, 30)] completions 0
