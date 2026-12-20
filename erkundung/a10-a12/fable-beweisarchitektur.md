@@ -351,7 +351,7 @@ Die Ablaufkosten (4–6 für A₉, 1–2 je weitere Aussage, ½ für Profilliste
 5. **Die Ausnahme bei m = 11.** Die Schranke e_c ≤ 1 steht nur bei Astra.
 6. **Die Induktion.** Satz 3 bei m = 11 braucht den ganzen Satz bei m = 10, bei m = 12 den ganzen Satz bei m = 11 samt E₁₁.
 
-**Grenzen.** Kein Ergebnis zu C₁₂ und keines für Körper außer F₂. Lemma S benutzt binäre Einschränkungen und den Rang über F₂; über F₂(z) stünde die Rangvoraussetzung nicht zur Verfügung. Die Lean-Zahlen sind Schätzungen ohne Probe im Quelltext; ob ein Einschränkungslemma für `tensorRank` schon existiert, habe ich nur mit einer Textsuche geprüft (kein Treffer).
+**Grenzen.** Kein Ergebnis zu C₁₂ und keines für Körper außer F₂. Lemma S benutzt binäre Einschränkungen und den Rang über F₂; über F₂(z) stünde die Rangvoraussetzung nicht zur Verfügung. Die Lean-Zahlen sind Schätzungen ohne Probe im Quelltext; ob ein Einschränkungslemma für `tensorRank` schon existiert, habe ich nur mit einer Textsuche nachgesehen (kein Treffer).
 
 ## 13. Läufe, Gelesenes, Offenlegung, Verbrauch
 
@@ -364,7 +364,7 @@ Die Ablaufkosten (4–6 für A₉, 1–2 je weitere Aussage, ½ für Profilliste
 
 **Gelesen.** `CLAUDE.md` (eingeblendet), der Auftrag, die Liste und zwei Notizen in `versuche/` (`V-A11-A12-farbrang.md`, `V-E11-C12-pfadraeume.md`, dazu der Kopf von `V-C12-resttest-direkt.md`). Ganz: `begleitchat-lesenotiz.md`, `opus-binaerer-schritt-m10-12.md`, `codex-astra-a11-a12-f2.md` mit `test.py` und `run.log`, `codex-astra-e11-c12-f2.md`, `chatgpt-e11-f2-letzter-datensatz.md`, `erkundung/lean-machbarkeit/opus-schaetzung-m9-11.md`. In Teilen: `erkundung/char2-allgemein/chatgpt-restprofile-9-11.md` (§0–§2.1), `README.md` (Tabellen). Nicht gelesen: die Gegenlesungen, meine eigenen früheren Berichte, `chatgpt-e11-f2-fano-gram-filtern.md`, `chatgpt-c12-f2-e11-hebel.md`, `opus-c12-resttest.md` (nur über die Lesenotiz). `PROTOKOLL.md`, `STATUS.md`, `LOG.md`, `pruefvermerke/` und `archiv/` habe ich nicht gelesen; der Auftrag liegt außerhalb der Stufen und nennt nur `CLAUDE.md` und `versuche/`.
 
-**Offenlegung.** Astras Bericht ist die Vorlage für §§4–6; ich habe seine Begriffe (Rahmen, Klassen, Λ, Auslassung) übernommen und seine Schlüsse dort ersetzt, wo es in §6 steht. Ob die übernommenen Eingänge tragen, habe ich nicht geprüft. Aus dem Projektgedächtnis war nichts eingeblendet.
+**Offenlegung.** Astras Bericht ist die Vorlage für §§4–6; ich habe seine Begriffe (Rahmen, Klassen, Λ, Auslassung) übernommen und seine Schlüsse dort ersetzt, wo es in §6 steht. Ob die übernommenen Eingänge tragen, habe ich nicht untersucht. Aus dem Projektgedächtnis war nichts eingeblendet.
 
 **Verbrauch.** Eine Claude-Code-Sitzung, keine Subagenten, keine Fremdmodell-Anfragen, kein Lean-Bau. Rechenblöcke: jeder unter einer Minute.
 
