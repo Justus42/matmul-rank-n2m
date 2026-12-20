@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **793.**, der nächste der **794.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **794.**, der nächste der **795.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -258,3 +258,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 11:00:** Helium #1688: Astras Farbzerlegung trägt (zwei schließbare Lücken in §3, im Bericht geschlossen); Opus-Kettengegenlesung offen. LOG-Teil 791 (vergeben), nächster der 792.
 - **20.12., 11:10:** Opus #1690 bewertete Flip-Suche: kein Vorteil gegen Zufall, kein 49er-Lauf; Flip-Negativbefunde bleiben ohne Aussagekraft. LOG-Teil 792 (vergeben), nächster der 793.
 - **20.12., 11:20:** Opus #1691: Kette zu ⟨3,2,10⟩ über F₂ ohne falschen Schritt (bedingt auf Eingänge); schwächstes Glied Kopplung (8), vermutlich Lean triangle_coupling (Abgleich offen). Nächster Schritt: Lean-Machbarkeit. LOG-Teil 793 (vergeben), nächster der 794.
+- **20.12., 11:30:** Vier Aufträge zu m = 10–12: Astra (A₁₁/A₁₂ über F₂), Dot (E₁₁/C₁₂ über F₂), Fable (Farbmaschine jenseits F₂), Opus (Lean-Machbarkeit, Zuschnitt Einreichung). LOG-Teil 794 (vergeben), nächster der 795.
