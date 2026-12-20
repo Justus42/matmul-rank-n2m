@@ -10266,3 +10266,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertelfter Teil: Moonshot A₁₃ über F₂
+
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-moonshot-a13-f2.md`. Astras Abstieg soll auf m = 13 verlängert werden. Negativkontrolle sind die binären 79er bei m = 16, die A-Gestalt haben. Fällt A₁₃, sind die gesättigten Profile des binären Dreizehners erledigt.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

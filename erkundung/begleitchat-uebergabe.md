@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **810.**, der nächste der **811.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **811.**, der nächste der **812.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -275,3 +275,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 15:00:** Opus: Gegenlesung m = 11 und Lean-Schätzung m = 9–11; Helium: C₁₂-Reste. Plan: bis morgen Weg zu m = 12, sonst Bündel 9–11. LOG-Teil 808 (vergeben), nächster der 809.
 - **20.12., 15:15:** Opus #1717 Lean-Schätzung: (c) A9+m10+m11 ≈ 30 Sitzungen, teuerster Posten E₁₁; Fable-Auftrag Beweisarchitektur vorbereitet. LOG-Teil 809 (vergeben), nächster der 810.
 - **20.12., 15:45:** Astra #1721 (Dreiwurzel ≥ 8 Punkte), Opus #1720 (m = 11 trägt bis auf Lücke E.6), Helium #1719 (C₁₂ weiter eingeengt) abgelegt, alle Programme reproduziert; Astra-Nachfrage E.6 vorbereitet. LOG-Teil 810 (vergeben), nächster der 811.
+- **20.12., 15:55:** Opus-Moonshot A₁₃ über F₂ vergeben (Abstieg bis m = 13, Negativkontrolle binäre 79er). LOG-Teil 811 (vergeben), nächster der 812.
