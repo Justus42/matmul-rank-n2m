@@ -10549,3 +10549,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiundvierzigster Teil: Auftrag an Neon, Zweig 28/36 mit K ≤ 4
+
+- **Vergeben, Antigravity (Gemini 4 Neon, Reasoning high):** `erkundung/moonshots/3213-fanokern/auftrag-antigravity-zweig-28-36-k4.md`. Ziel: einen Teil der 16 Profile mit K ≤ 4 ausschließen, ausgehend von Opus' Teil 2.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
