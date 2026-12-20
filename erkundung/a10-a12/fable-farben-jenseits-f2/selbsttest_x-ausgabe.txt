@@ -1,0 +1,2 @@
+nodes tested: 16863 agreements: 16863 table (independent, node_ok): {(False, False): 9802, (True, True): 7061}
+points tested: 20000 agreements: 20000 table (splits, point_ok): {(False, False): 17455, (True, True): 2545}

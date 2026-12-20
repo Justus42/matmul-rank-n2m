@@ -1,0 +1,7 @@
+options: --no-tensor
+label patterns passing all local tests: 2341150
+label patterns with a colouring: 0
+
+real	3m20.286s
+user	3m19.672s
+sys	0m0.004s
