@@ -1,0 +1,5 @@
+s0.json [0, 4, 9, 14, 18, 23, 29, 33, 38, 44, 48, 53, 58, 64, 68, 73, 79] widths allowing strict improvement: []
+s2.json [0, 4, 9, 14, 18, 23, 29, 33, 38, 43, 49, 53, 58, 64, 68, 73, 79] widths allowing strict improvement: []
+s3.json [0, 4, 9, 14, 18, 23, 29, 33, 38, 44, 48, 53, 58, 64, 68, 73, 79] widths allowing strict improvement: []
+s4.json [0, 4, 9, 14, 18, 23, 29, 33, 38, 44, 48, 53, 58, 64, 68, 73, 79] widths allowing strict improvement: []
+s5.json [0, 4, 9, 14, 18, 23, 29, 33, 38, 44, 48, 53, 58, 64, 68, 73, 79] widths allowing strict improvement: []

@@ -1,0 +1,5 @@
+s0.json.dat marked-triples=81915 d=12 count=81589 d=13 count=323 d=14 count=3 witness=(8,16,2)
+s2.json.dat marked-triples=98298 d=12 count=97963 d=13 count=330 d=14 count=5 witness=(1,512,8256)
+s3.json.dat marked-triples=81915 d=12 count=81589 d=13 count=323 d=14 count=3 witness=(8,16,2)
+s4.json.dat marked-triples=81915 d=12 count=81589 d=13 count=323 d=14 count=3 witness=(8,16,2)
+s5.json.dat marked-triples=81915 d=12 count=81589 d=13 count=323 d=14 count=3 witness=(8,16,2)

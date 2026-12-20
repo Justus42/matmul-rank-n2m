@@ -557,6 +557,19 @@ Abgelegt mit dem Programm als `chatgpt-c12-lemma-b/c12lemmab.py`. Attribution: O
 - Fünf weitere globale Ansätze tragen nicht (`versuche/V-C12-neuer-ansatz-global.md`).
 - Kontrollgrenze: Unter den 549 Testverfahren ist keines mit u > 0.
 
-**Nachgerechnet (Begleitchat).** `datensatz.py`, `zaehlung.py` und `relationen.py` laufen mit Exit 0, die Ausgaben sind zeichengleich mit den abgelegten Läufen.
+**Nachgerechnet (Begleitchat).** `datensatz.py`, `zaehlung.py` und `relationen.py` laufen mit Exit 0, die Ausgaben sind zeichengleich mit den abgelegten Läufen (bei `konstanter_teil.py` bis auf die Laufzeitangaben; Laufzeit hier etwa viereinhalb Minuten).
 
 **Einordnung.** Ein echter neuer Zugang, der Fables straffe Maschine auf C₁₂ überträgt. Er schließt C₁₂ nicht, macht aber aus „H nicht binär“ eine Frage über die Stellen im Träger von U. Fables offene Ansatzpunkte (§5): die Kerne ker ζ für ζ ∈ U und der Quotient nach d (Format ⟨2,2,12⟩, Rang 42).
+
+## Fable, Pull Request 1763: `fable-c12-quotient-222.md` (20.12.2026)
+
+**Ergebnis (übernommen).**
+- Kein Ausschluss, für keinen Rest und keinen der Fälle e = 0, e = 1.
+- ker ζ trägt nicht: Jede aktive Stelle hat in mindestens zwei Farbkanälen einen Endpunkt außerhalb des Farbraums, ker ζ hat dieselben reinen Teile wie V_Y.
+- Der Quotient nach d trägt nicht: Länge 47 − δ gegen Shitovs Rang 42 (übernommen), keine Straffheit. Shitov verbietet in Nr. 3 nur eine Zahlenkombination.
+- Neuer dritter Weg in den Koordinaten von 𝒟 (Rest Nr. 3): Satz E gibt mindestens sieben (ohne isolierte Rechtsform acht) der 17 Ω-Stellen im Träger von U, bisher fünf bzw. sechs. Satz F (nachgerechnet) findet einen binären dreidimensionalen Teilraum Z mit fester Bijektion.
+- Hängestelle: Rest Nr. 3 ist gleichwertig zu einem endlichen Datensatz in F₂⁵ (21 Teilräume, 17 Stellen, rund 300 Bit). Nicht durchsucht.
+
+**Nachgerechnet (Begleitchat).** `kontrolle_d.py` (Positivkontrolle an neun Verfahren) und `konstanter_teil.py` (Aufzählung zu Satz F) laufen mit Exit 0, die Ausgaben sind zeichengleich mit den abgelegten Läufen (bei `konstanter_teil.py` bis auf die Laufzeitangaben; Laufzeit hier etwa viereinhalb Minuten).
+
+**Einordnung.** Der Zugang über ker ζ und ⟨2,2,12⟩ ist erledigt (`versuche/V-C12-quotient-222.md`). Neu ist, dass Rest Nr. 3 jetzt eine endliche Suchfrage ist. Ob sie in vertretbarer Zeit endet, ist offen. Die Reste Nr. 4 bis 6 sind dafür noch nicht vorbereitet.
