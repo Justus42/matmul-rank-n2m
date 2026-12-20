@@ -290,3 +290,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 19:05:** **Stufe 18 gestartet** (Justus, 18:03 UTC). Sammelzweig `stufe18` bei `38f765f`; S18-01 Portierung vergeben. Kein neuer LOG-Teil (Stufen-Eintrag).
 - **20.12., 19:15:** Dot Lemma B (C₁₂: zwei von fünf Bahnen fallen) abgelegt, reproduziert; S18-02 Literaturwache an ChatGPT (eigener Chat) vergeben. LOG-Teil 823 (vergeben), nächster der 824.
 - **20.12., 19:20:** README-Neufassung #1744 zurück; Gegenlesung an Helium vergeben, Merge danach. LOG-Teil 824 (vergeben), nächster der 825.
+- **20.12., 19:25:** Justus: Stufe 17 beendet. STATUS.md als Schreibhand nachgeführt (B-044 registriert, auf main). Kein neuer LOG-Teil (Stufen-Eintrag).
