@@ -303,3 +303,18 @@ Helium hat alle Läufe außer `--no-tensor` reproduziert.
 - **Laufzeitzeilen entfernt** in `lauf-allgemein.txt` und `lauf-ohne-x.txt`. Damit sind die Ausgaben jetzt auch zeichengleich mit meiner Nachrechnung.
 
 **Einordnung.** Fables Dreiwurzelsatz und Satz 3 sind einmal gegengelesen (Helium). Astra baut gerade auf Satz 2 auf.
+
+## Nachtrag 20.12. (dreizehnter): C₁₂-Resttest (Opus)
+
+**übernommen (Quelle).** `opus-c12-resttest.md` mit Programmen (Claude Code, Opus, Pull Request 1712), dazu `versuche/V-C12-resttest-direkt.md`.
+
+**Ergebnis (übernommen).**
+1. **Astras Test stimmt.** Er ist notwendig und hinreichend, für m = 1 bis 12 nachgerechnet. Die Zahlen für C₁₂ stimmen.
+2. **Der Test ist aber das volle Problem.** Er entscheidet, ob es überhaupt eine binäre Zerlegung von ⟨3,2,12⟩ der Länge 59 gibt. Vom Profil enthält er nur |Ω|. Getrennt nach (k_H, L) zu rechnen bringt nichts.
+3. **Nicht machbar.** Die linken Multimengen allein bilden etwa 2^91 Bahnen. Der SAT-Löser widerlegt schon m = 2, r = 10 nicht in 1500 s.
+4. **Nebenergebnis:** S = ker Γ ist der Spaltenraum der Pfadmatrix. Damit ist u binär prüfbar.
+5. **Vorschlag.** Zuerst ein Strukturlemma, das die rechten Y-Zeilen an jedem Fano-Punkt in feste binäre Räume legt. Muster sind Astras §4 für E₁₁ und Dots Ausschluss des letzten E₁₁-Datensatzes. Danach eine kleine Projektion. Am nächsten liegt der Zweig u = 2 (|Ω| = 17).
+
+**Nachgerechnet (Begleitchat).** `kriterium.py` und `groesse.py` laufen in einer Kopie mit Exit 0, beide Ausgaben sind zeichengleich mit den Logs. Die SAT-Läufe (bis 25 Minuten, Negativbefunde) habe ich nicht wiederholt.
+
+**Einordnung.** Ein sauberer Negativbefund zur Methode, kein Befund zu C₁₂ selbst. Der Weg führt über Struktur, nicht über Rechnung. Dots Hebel für E₁₁ ist die naheliegende Vorlage.
