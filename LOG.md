@@ -10556,3 +10556,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertdreiundvierzigster Teil: M17a-Rest (Dot)
+
+- **Abgelegt:** Dot `erkundung/char2-allgemein/chatgpt-m17a-rest.md` (Upload) mit Prüfer unter `chatgpt-m17a-rest/`. Lemma B + R ≤ 2; (3, 0, 0) und (2, 1, 1) fallen; bei u = 2 bleiben acht Hilfstupel.
+- **Nachgerechnet:** `pruefer.py`, Ausgabe zeichengleich.
+- **Berichtigt:** In `begleitchat-lesenotiz-m17.md` stand, `profile_m17.py` im Fano-Prüfer sei byte-gleich mit der Repo-Datei; es fehlt dort nur eine Leerzeile am Ende. Vermerk in der Notiz.
+- **Zurück:** Auftrag `chatgpt-m17a-rest`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
