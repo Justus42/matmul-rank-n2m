@@ -42,3 +42,18 @@ Ohne Auftragsdatei, von Justus weitergegeben. Das ZIP liegt entpackt unter `naht
 **Nachgerechnet (Begleitchat).** In einer frischen Kopie laufen `prep.py`, `allcoord.py`, `scan -l`, `triple` und `markedplane` (C++ neu übersetzt); alle Ausgaben sind zeichengleich mit den mitgelieferten.
 
 **Einordnung.** Verkleben ist als Hebel für ⟨3,2,m⟩ über F₂ weitgehend erledigt. Offen bleibt genau eine Frage: eine lineare Dreiernaht mit Verlust 15 im 79er-Spann. Sie berührt den laufenden Auftrag `../3213-fanokern/auftrag-chatgpt-3213-69-gegen-65.md`, weil sie einen binären 64er für m = 13 liefern würde.
+
+## Dot, Upload: `chatgpt-3216-dreiernaht.md` mit Prüfer-ZIP (20.12.2026)
+
+Auftrag `auftrag-chatgpt-3216-dreiernaht.md`. Das ZIP liegt entpackt unter `dreiernaht-pruefer/`; die fünf Eingaben sind byte-gleich mit `pruefer/s0.json`, `s2`–`s5.json`.
+
+**Ergebnis (übernommen).**
+- Keine Dreiernaht mit d_P(S) ≥ 15 in allen fünf binären 79ern; das Maximum ist 14 (acht bzw. sechs maximale Nähte). Der Ausschluss ist exakt, ohne Zufallsfilter und ohne Solver-Rest.
+- Werkzeug: d_P(S) = 3 dim S + dim Q(S) im Quotienten nach den Ausgabescheiben; alle Wörter vom Matrixrang höchstens drei werden über 15 Kerne vollständig aufgezählt, ihre Zeilenräume liefern alle relevanten Dreiräume.
+- Die fünf Eingaben haben nur zwei verschiedene Produktspannen (s0 = s3 = s4 = s5, dazu s2).
+- Die besten Schnitte geben je einen binären 65er für ⟨3,2,13⟩, keinen 64er.
+- Reichweite: nur der volle Produktspann dieser 79er. Echte Neuzerlegungen in kleineren Spannen sind nicht erfasst; der binäre Rang bei m = 13 bleibt 64 oder 65.
+
+**Nachgerechnet (Begleitchat).** In einer frischen Kopie läuft `dreier.py` in etwa zehn Sekunden, die Ausgabe ist zeichengleich mit `hauptlauf.txt`. `brent_unabhaengig.py` prüft die fünf 65er an allen 6 084 Koeffizienten (direkter Vergleich mit dem Matrixprodukt), Ausgabe gleich `brent.txt`. Den optionalen Lauf `--check-all` habe ich nicht gemacht. Die Fallunterscheidung in §3 habe ich gelesen und keine Lücke gefunden; gegengelesen ist sie nicht.
+
+**Einordnung.** Damit ist der Nahtweg über die binären 79er erledigt: weder bessere Rate noch binärer 64er. Zusammen mit `../3213-fanokern/chatgpt-3213-69-gegen-65.md` sind jetzt zwei naheliegende Wege zu einem binären 64er für m = 13 ohne Fund geblieben.

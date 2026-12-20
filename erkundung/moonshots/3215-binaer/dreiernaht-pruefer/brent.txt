@@ -1,0 +1,5 @@
+s0.m13.json Produkte= 65 Brent-Koeffizienten= 6084
+s2.m13.json Produkte= 65 Brent-Koeffizienten= 6084
+s3.m13.json Produkte= 65 Brent-Koeffizienten= 6084
+s4.m13.json Produkte= 65 Brent-Koeffizienten= 6084
+s5.m13.json Produkte= 65 Brent-Koeffizienten= 6084

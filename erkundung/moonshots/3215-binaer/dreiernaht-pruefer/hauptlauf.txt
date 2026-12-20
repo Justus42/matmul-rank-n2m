@@ -1,0 +1,12 @@
+s0.json Brent16=9216 probe= [4, 32, 256, 136] kernel_visits= 4980721 words_by_rank= [81, 4444, 127396] supports= [81, 4378, 123288] candidates= 160000 hist= [(10, 1131), (11, 95861), (12, 61569), (13, 1431), (14, 8)] bound_outside= 12
+ direct_high_checks= 1439 all_maximum_S_bases= [(2, 8, 16), (3, 2176, 49920), (4, 58, 80), (128, 1536, 4352), (515, 16384, 32768), (1024, 4096, 8192), (1537, 2056, 40976), (2048, 29696, 40960)]
+ max= 14 S_basis= (2048, 29696, 40960) image_dim= 65 products= 65 Brent13=6084 s0.m13.json
+s2.json Brent16=9216 probe= [4, 32, 256, 25] kernel_visits= 2883569 words_by_rank= [66, 2306, 51966] supports= [66, 2246, 48920] candidates= 55436 hist= [(10, 392), (11, 20452), (12, 33514), (13, 1072), (14, 6)] bound_outside= 12
+ direct_high_checks= 1078 all_maximum_S_bases= [(1, 512, 8256), (2, 256, 4096), (8, 2304, 16384), (12, 3072, 24576), (16, 128, 32768), (64, 4128, 9477)]
+ max= 14 S_basis= (64, 4128, 9477) image_dim= 65 products= 65 Brent13=6084 s2.m13.json
+s3.json Brent16=9216 P_identical_to= s0.json
+ max= 14 S_basis= (2048, 29696, 40960) image_dim= 65 products= 65 Brent13=6084 s3.m13.json
+s4.json Brent16=9216 P_identical_to= s0.json
+ max= 14 S_basis= (2048, 29696, 40960) image_dim= 65 products= 65 Brent13=6084 s4.m13.json
+s5.json Brent16=9216 P_identical_to= s0.json
+ max= 14 S_basis= (2048, 29696, 40960) image_dim= 65 products= 65 Brent13=6084 s5.m13.json
