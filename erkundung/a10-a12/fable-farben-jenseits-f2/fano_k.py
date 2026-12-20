@@ -21,6 +21,9 @@ Options:
    --no-tensor       drop condition (X)                      (control)
    --weak-colour     colour-rank sum <= 3 instead of (L)     (control, must find assignments)
    --no-g            drop the class condition of (G)         (control)
+   --raw-labels      no symmetry breaking for the class labels and the order of the sites of
+                     a line; the found patterns are brought to canonical form and counted as
+                     a set (control of the symmetry breaking; use with --max-classes)
    --examples k      print k examples per class number
 """
 import sys
@@ -42,6 +45,7 @@ NOZERO = flag("--no-zero")
 NOTENSOR = flag("--no-tensor")
 WEAK = flag("--weak-colour")
 NOG = flag("--no-g")
+RAW = flag("--raw-labels")
 NEX = val("--examples", 2)
 
 # --- subspaces of the 2-dimensional Lambda: annihilator of a set of labels -----------------
@@ -137,6 +141,7 @@ def colour(labels):
 # --- phase 1: occupancies and labels -----------------------------------------------------
 LORDER = [1, 2, 3, 4, 5, 6, 7]
 found = 0
+canon_set = set()
 label_patterns = 0
 stats = {}
 examples = {}
@@ -150,8 +155,8 @@ def labellings(m, nmax):
         if j == m:
             yield tuple(cur), nm
             return
-        start = max(lo, cur[-1] if cur else lo)
-        for l in range(start, min(nm + 1, MAXC) + 1):
+        start = lo if RAW else max(lo, cur[-1] if cur else lo)
+        for l in range(start, (MAXC if RAW else min(nm + 1, MAXC)) + 1):
             cur.append(l)
             yield from rec(j + 1, cur, max(nm, l))
             cur.pop()
@@ -167,6 +172,11 @@ def phase1(k, labels, nmax, total, single):
         if col is None:
             return
         found += 1
+        if RAW:
+            ren = {0: 0}
+            canon_set.add(tuple(tuple(sorted(ren.setdefault(l, len(ren)) if l else 0
+                                             for l in sorted(labels[n], key=lambda x: (x == 0, 0))))
+                                for n in LORDER))
         key = (nmax, sum(1 for n in labels for l in labels[n] if l == 0),
                tuple(sorted(len(labels[n]) for n in labels)))
         stats[key] = stats.get(key, 0) + 1
@@ -211,6 +221,8 @@ if __name__ == "__main__":
     phase1(0, {}, 0, 0, frozenset())
     print("label patterns passing all local tests:", label_patterns)
     print("label patterns with a colouring:", found)
+    if RAW:
+        print("distinct patterns up to relabelling and order within lines:", len(canon_set))
     for key in sorted(stats):
         print("  classes", key[0], "zero sites", key[1], "occupancy", key[2], "count", stats[key])
     for nc in sorted(examples):

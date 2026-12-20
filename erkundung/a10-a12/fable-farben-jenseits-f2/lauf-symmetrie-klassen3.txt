@@ -1,0 +1,9 @@
+options: --max-classes 3 --weak-colour --examples 0
+label patterns passing all local tests: 3780
+label patterns with a colouring: 140
+  classes 3 zero sites 0 occupancy (1, 1, 1, 2, 2, 2, 2) count 140
+options: --max-classes 3 --weak-colour --raw-labels --examples 0
+label patterns passing all local tests: 217728
+label patterns with a colouring: 8064
+distinct patterns up to relabelling and order within lines: 140
+  classes 3 zero sites 0 occupancy (1, 1, 1, 2, 2, 2, 2) count 8064

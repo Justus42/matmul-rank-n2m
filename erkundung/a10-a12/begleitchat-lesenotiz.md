@@ -278,3 +278,28 @@ Der Schluss braucht weder die Anzahl der Stellen auf der Annullatorgeraden noch 
 - Hält das, ist m = 11 über F₂ vollständig: A₁₁ ist gegengelesen (Helium), E₁₁ nicht.
 - Damit wäre R_F₂(⟨3,2,m⟩) = 5m für m = 10, 11. Bei m = 12 bleibt C₁₂.
 - Die kritischen Übergänge für die Gegenlesung nennt Dot selbst in §6.
+
+## Nachtrag 20.12. (zwölfter): Helium zu Fables Dreiwurzelsatz; Fables Nachtrag
+
+**übernommen (Quelle).** `antigravity-gegenlesung-dreiwurzel.md` (Antigravity, Gemini 4 Helium, Pull Request 1709) und Fables Nachtrag (Pull Request 1710).
+
+**Helium, Urteil (übernommen).** §§2–4, §6 und die Programme tragen, bedingt auf Fables Eingänge E1–E13. Helium findet keinen falschen Schritt und keine offene Lücke, nur kleine Präzisierungen:
+- β = ∞ über F_q mit ρ = q + 1;
+- das Nichtverschwinden der Normierungsform an allen Y-Punkten;
+- ein zu starker Allsatz zu ρ ≥ 4 in der Tabelle in §2;
+- in Satz 2 (f) braucht die Summe 14 globale Geradenlage;
+- eine Symbolkollision in Folgerung 3b.
+
+Helium hat alle Läufe außer `--no-tensor` reproduziert.
+
+**Helium, Teil 2 (vermutet).**
+1. Im binären α-Gerüst folgt dim D = 0 und u_Ω = 9 schon vor der Aufzählung. Der Haushalt (8,1) fällt dann sofort.
+2. Eine Kopplung der Klassen über Λ würde die Aufzählung kürzen.
+3. Eine homogene Formulierung mit (s, t) ∈ ℙ¹ würde die meisten Präzisierungslücken auf einmal beheben.
+
+**Fables Nachtrag (übernommen).**
+- **Abhängigkeit präzisiert.** Fable nimmt eine zu starke Aussage zurück: Der Ausschluss braucht eine der beiden Bedingungen (G) und (X), nicht keine von beiden.
+- **Neue Kontrolle der Symmetriebrechung.** Die rohe Zählung mit drei Klassen findet 8064 Muster, das sind 140 Normalformen, genauso viele wie mit Symmetriebrechung. Mit vier Klassen ist die rohe Zählung nach 25 Minuten nicht fertig geworden.
+- **Laufzeitzeilen entfernt** in `lauf-allgemein.txt` und `lauf-ohne-x.txt`. Damit sind die Ausgaben jetzt auch zeichengleich mit meiner Nachrechnung.
+
+**Einordnung.** Fables Dreiwurzelsatz und Satz 3 sind einmal gegengelesen (Helium). Astra baut gerade auf Satz 2 auf.
