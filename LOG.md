@@ -10229,3 +10229,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebter Teil: C₁₂ mit dem E₁₁-Hebel
+
+- **Zurück, Dot:** `erkundung/a10-a12/chatgpt-c12-f2-e11-hebel.md`. Kein vollständiger Ausschluss von C₁₂. Mehrere Unterzweige fallen; der binäre Pfadzerfall trägt. Es bleiben Reste in allen drei Paaren (k_H, L) mit verschiedenen Hindernissen. Prüfer vom Begleitchat ausgeführt, Asserts bestanden.
+- **Lage über F₂:** m = 10 und 11 geschlossen (m = 11 bei E₁₁ noch nicht gegengelesen); m = 12 hat keinen klaren Abschluss.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertachter Teil: Gegenlesung m = 11, C₁₂-Reste, Lean-Schätzung
+
+- **Plan (Justus):** Astras Dreiwurzel-Ergebnis abwarten. Ist bis morgen kein Weg zu m = 12 absehbar, wird das Einreichungsbündel fertiggestellt. Dot arbeitet vorerst an Covering Arrays.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-gegenlesung-m11.md`, die Kette für m = 11 über F₂.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-c12-reste.md`, die C₁₂-Reste.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-lean-schaetzung-m9-11.md`, Lean-Schätzung für das Bündel.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

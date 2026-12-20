@@ -1,0 +1,4 @@
+Fano: Grad 2 Rang 6, Grad 3 Rang 7; alle Zweierstützen spalten
+Ein Punkt 651 21 [((2, 16, 18), 3), ((2, 24, 26), 18)]
+Zwei Formen, gleicher Punkt True 198 17259 2
+Zwei Formen, gleicher Punkt False 429 79052 3
