@@ -10297,3 +10297,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfzehnter Teil: Moonshot C₁₂ an Opus
+
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-moonshot-c12.md`. Gesucht ist ein gemeinsamer Hebel gegen die offenen C₁₂-Reste (Fables Modell, Lemma D, Astras E.6-Nachtrag), mit Kontrollfrage nach der F₂-spezifischen Stelle und Abbruchregel.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
