@@ -1,0 +1,10 @@
+3x2x5-r25-hk71.json: m=5 r=25 |Omega|=5 dim D=1 joint kernel=2 scalar on Omega=True dim B=10 rank(Alt(x)D)=3 s*=2 rank N(x)eta=3 dim K=3 ok
+two blocks m=10: m=10 r=50 |Omega|=10 dim D=2 joint kernel=4 scalar on Omega=True dim B=20 rank(Alt(x)D)=6 s*=4 rank N(x)eta=6 dim K=6 ok
+3x2x6-r30-hk71.json: m=6 r=30 |Omega|=6 dim D=2 joint kernel=0 scalar on Omega=True dim B=12 rank(Alt(x)D)=6 s*=0 rank N(x)eta=6 dim K=6 ok
+two blocks m=12: m=12 r=60 |Omega|=12 dim D=4 joint kernel=0 scalar on Omega=True dim B=24 rank(Alt(x)D)=12 s*=0 rank N(x)eta=12 dim K=12 ok
+3x2x7-r35-hk71.json: m=7 r=35 |Omega|=7 dim D=1 joint kernel=4 scalar on Omega=True dim B=14 rank(Alt(x)D)=3 s*=4 rank N(x)eta=3 dim K=3 ok
+3x2x8-r40-hk71.json: m=8 r=40 |Omega|=8 dim D=1 joint kernel=5 scalar on Omega=True dim B=16 rank(Alt(x)D)=3 s*=5 rank N(x)eta=3 dim K=3 ok
+3x2x16-r79-gf2-binaryTerms16.json: m=16 r=79 |Omega|=17 dim D=5 joint kernel=1 scalar on Omega=True dim B=31 rank(Alt(x)D)=15 s*=2 rank N(x)eta=15 dim K=15 ok
+3x2x17-r84-gf2-terms17.json: m=17 r=84 |Omega|=18 dim D=5 joint kernel=2 scalar on Omega=True dim B=33 rank(Alt(x)D)=15 s*=3 rank N(x)eta=15 dim K=15 ok
+3x2x18-r89-gf2-binaryTerms18.json: m=18 r=89 |Omega|=19 dim D=5 joint kernel=3 scalar on Omega=True dim B=35 rank(Alt(x)D)=15 s*=4 rank N(x)eta=15 dim K=15 ok
+all checks passed
