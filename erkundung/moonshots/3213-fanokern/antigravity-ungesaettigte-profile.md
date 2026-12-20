@@ -2,7 +2,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 # Fester Fano-Zweig 28/36: Globale Dimensionsbilanzen der Außengruppen und des inneren Resttensors
 
-Auftragsnummer: `antigravity-ungesaettigte-profile`. Lesestand: `main` (`e07d1b6`). Grundlagen (übernommen): `chatgpt-3213-rand25-normalzeilen.md`, `chatgpt-3213-ausgabequotient.md`, `chatgpt-3213-zweig-28-36.md` sowie die Profildatei `zweig-28-36-pruefer/profile.csv`. Begleitprogramm und Ausgabe: `antigravity-ungesaettigte-profile/verify_28_36.py` und `antigravity-ungesaettigte-profile/verify_28_36.out`.
+Auftragsnummer: `antigravity-ungesaettigte-profile`. Lesestand: `main` (`e07d1b6`). Grundlagen (übernommen): `chatgpt-3213-rand25-normalzeilen.md`, `chatgpt-3213-ausgabequotient.md`, `chatgpt-3213-zweig-28-36.md` sowie die Profildatei `zweig-28-36-pruefer/profile.csv`. Begleitprogramm und Ausgabe: `antigravity-ungesaettigte-profile/verify_28_36.py` und `antigravity-ungesaettigte-profile/verify_28_36.txt`.
 
 | Gegenstand | Ergebnis | Belegart | Reichweite |
 |---|---|---|---|
@@ -90,7 +90,7 @@ Aus `verify_28_36.py` (abgeglichen mit allen 48 Zeilen von `zweig-28-36-pruefer/
   - ID 19: `((2,3),(4,2),(7,0))`, $d = (11,9,6)$, Schlupf $(0,0,1)$;
   - ID 23: `((2,3),(3,2),(8,0))`, $d = (11,10,5)$, Schlupf $(0,1,0)$.
 
-Alle Zwischenidentitäten von Satz 1 wurden zusätzlich an drei expliziten $G = H \otimes U$-Außenmodellen nachgerechnet (`m=3` Rang-15-Modell, `m=3` `constructZ`-Baustein, `m=6` disjunktes Zwei-Baustein-Modell; `verify_28_36.out` Abschnitt 3).
+Alle Zwischenidentitäten von Satz 1 wurden zusätzlich an drei expliziten $G = H \otimes U$-Außenmodellen nachgerechnet (`m=3` Rang-15-Modell, `m=3` `constructZ`-Baustein, `m=6` disjunktes Zwei-Baustein-Modell; `verify_28_36.txt` Abschnitt 3).
 
 ### 2.3 Satz 1B: Starrheit bei Schlupf 0 und Grenze von Ansatz 1 (hergeleitet / nachgerechnet)
 
@@ -107,7 +107,7 @@ Hat eine Farbe $j$ Schlupf 0 ($d_j = t + 2k_j$) und $g_j = 2k_j$ (bei $K = t$ st
 
 **Wo Ansatz 1 trägt und wo er hängt (hergeleitet / nachgerechnet):**
 - Im Spielzeugfall mit einem geteilten Helfer $m = 5, t = 2, K = 2, r = (1,1,3), k = (1,1,0)$ (alle drei Farben haben Schlupf 0) erzwingt Gruppe 0 als Sender in $R_2$ mindestens $\dim(R_2 / p_2(U)) = 1$ Dimension außerhalb $p_2(U)$, während Gruppe 1 als Empfänger nur $2 s_1 \le 2\lfloor 2/3 \rfloor = 0$ Dimensionen liefern kann: Widerspruch. (Das unkomprimierte Zwei-Baustein-Modell $m = 6, r = (1,1,4), k = (1,1,0)$ existiert dagegen explizit; nachgerechnet in `verify_28_36.py`.)
-- Auf den **fünf verbleibenden $K = 5$-Profilen** bei $m = 13$ liefert die entsprechende Bedingung $r_k + k_k - 5 \le 2\min(k_i, \lfloor 2(5-k_j)/3 \rfloor)$ für kein Schlupf-0-Paar $(i,j)$ einen Widerspruch (`verify_28_36.out` Abschnitt 2): bei ID 19 steht mit $2 \le 2$ (und bei ID 23 mit $0 \le 0$) exakte Gleichheit, bei ID 5, 9, 12 bleibt Spielraum.
+- Auf den **fünf verbleibenden $K = 5$-Profilen** bei $m = 13$ liefert die entsprechende Bedingung $r_k + k_k - 5 \le 2\min(k_i, \lfloor 2(5-k_j)/3 \rfloor)$ für kein Schlupf-0-Paar $(i,j)$ einen Widerspruch (`verify_28_36.txt` Abschnitt 2): bei ID 19 steht mit $2 \le 2$ (und bei ID 23 mit $0 \le 0$) exakte Gleichheit, bei ID 5, 9, 12 bleibt Spielraum.
 - Für die **16 verbleibenden Profile mit $K \le 4$** lässt Satz 1 positiven Schlupf (oder $g_j > 2k_j$) offen; dort bleiben zusätzlich die Wahl von $G_1, G_2, G_3$ modulo $H \otimes \bigoplus K_j$ und die Normalgraphen frei.
 
 ---
@@ -135,13 +135,13 @@ also insbesondere $\dim(\Pi_{\mathrm{in}} / S_H) = 2$ und $\dim(S_N / (S_N \cap 
 In der Basis $\{p_1, \dots, p_{28}\}$ von $\Pi_{\mathrm{in}}$ bildet der Annullator $S_H^\perp \subset \Pi_{\mathrm{in}}^*$ einen zweidimensionalen binären linearen Code der Länge 28 im Dualcode von $\Sigma_{\langle 2,2,8\rangle}$, d. h. jede Form $\psi \in S_H^\perp$ erfüllt $\sum_{s=1}^{28} \psi(p_s)\,\pi_{\overline{H}}(C_s) = 0$ in $H \otimes \overline{Y}$.
 
 - **Minimalgewicht $\ge 3$:** Hätte ein $\psi \in S_H^\perp \setminus \{0\}$ Gewicht $w \le 2$, so lägen die $w$ beteiligten Ausgabevektoren $\pi_{\overline{H}}(C_s)$ in einem Unterraum der Dimension $g' \le w - 1 \le 1$ (mit $t' = 0$). Quotientieren von $H \otimes \overline{Y}$ nach diesem Unterraum löscht $w$ Terme und liefert für den Quotienten von $\langle 2,2,8 \rangle$ höchstens $28 - w$ Terme; bei $w = 2$ widerspricht $2 \cdot 26 = 52 < 53 = 7\cdot 8 - 3\cdot 1 - 0$ der übernommenen Shitov-Schranke.
-- **Trägergröße $\ge 5$:** Hat die Vereinigung der Träger aller $\psi \in S_H^\perp$ die Größe $m'$, so genügen die $m'$ zugehörigen Ausgabevektoren zwei unabhängigen Relationen, spannen also höchstens Dimension $g' \le m' - 2$ (mit $t' \le \lfloor g'/2 \rfloor$) auf. Quotientieren löscht $m'$ Terme; für $m' \le 4$ liefert Shitov $2(28 - 4) = 48 < 49 = 56 - 3\cdot 2 - 1$, Widerspruch (nachgerechnet in `verify_28_36.out` Abschnitt 4). Somit liegen höchstens $28 - 5 = 23$ der 28 inneren Basisprodukte $p_s$ in $S_H$.
+- **Trägergröße $\ge 5$:** Hat die Vereinigung der Träger aller $\psi \in S_H^\perp$ die Größe $m'$, so genügen die $m'$ zugehörigen Ausgabevektoren zwei unabhängigen Relationen, spannen also höchstens Dimension $g' \le m' - 2$ (mit $t' \le \lfloor g'/2 \rfloor$) auf. Quotientieren löscht $m'$ Terme; für $m' \le 4$ liefert Shitov $2(28 - 4) = 48 < 49 = 56 - 3\cdot 2 - 1$, Widerspruch (nachgerechnet in `verify_28_36.txt` Abschnitt 4). Somit liegen höchstens $28 - 5 = 23$ der 28 inneren Basisprodukte $p_s$ in $S_H$.
 
 ### 3.3 Wo Ansatz 2 hängt (hergeleitet / nachgerechnet)
 
 1. **Nebenklassenbudget über $\mathbb{F}_2$ reicht nicht:** Im Quotienten $\Pi_{\mathrm{in}} / S_H \cong \mathbb{F}_2^2$ (drei von null verschiedene Nebenklassen) trägt jede der 15 von null verschiedenen binären Linksformen $\alpha \in L_H^* \setminus \{0\}$ höchstens zwei unabhängige Dimensionen zu $\Pi_{\mathrm{in}} / R_0(S_H)$ bei (wobei $R_0(S_H)$ der Spann aller Rang-eins-Tensoren in $S_H$ ist). Anders als im Kodimension-1-Fall (27/37 in `chatgpt-3213-rand25-normalzeilen.md` §3) ist $15 \cdot 2 = 30 > 28$, sodass die Nebenklassenzählung allein ohne äußere Obergrenze für $\dim R_0(S_H)$ oder die Zahl aktiver Linksformen keinen Widerspruch erzwingt.
-2. **Abstrakte Realisierbarkeit in $4 \times \text{Strassen}$:** Der Dualcode einer einzelnen Strassen-Zerlegung von $\langle 2,2,2 \rangle$ über $\mathbb{F}_2$ ist ein $[7,3]$-Code mit Gewichtsverteilung $(3,3,3,4,4,4,7)$. Wählt man in vier Strassen-Blöcken für $\langle 2,2,8 \rangle$ je ein Gewicht-3-Dualwort aus Block 1 und Block 2, so definiert deren gemeinsamer Kern einen 26-dimensionalen Raum $S_H \supset \Sigma_{\langle 2,2,8\rangle}$, der sämtliche Bedingungen aus Satz 2A und Satz 2B mit Dualgewichten $(3,3,6)$, Trägergröße 6 und 22 Basisprodukten in $S_H$ erfüllt (nachgerechnet in `verify_28_36.out` Abschnitt 4).
-3. **Normalzeilenbedingung allein nicht widersprüchlich:** Die Folgerung $\dim(S_N/(S_N \cap S_H)) \le 2$ schließt für sich nicht aus; in allen drei $m=13$-Teilmodellen aus `chatgpt-3213-rand25-normalzeilen.md` §3 gilt sogar $S_N \subseteq S_H$ ($\dim S_H = \dim(S_H + S_N) = 26$, nachgerechnet in `verify_28_36.out` Abschnitt 3).
+2. **Abstrakte Realisierbarkeit in $4 \times \text{Strassen}$:** Der Dualcode einer einzelnen Strassen-Zerlegung von $\langle 2,2,2 \rangle$ über $\mathbb{F}_2$ ist ein $[7,3]$-Code mit Gewichtsverteilung $(3,3,3,4,4,4,7)$. Wählt man in vier Strassen-Blöcken für $\langle 2,2,8 \rangle$ je ein Gewicht-3-Dualwort aus Block 1 und Block 2, so definiert deren gemeinsamer Kern einen 26-dimensionalen Raum $S_H \supset \Sigma_{\langle 2,2,8\rangle}$, der sämtliche Bedingungen aus Satz 2A und Satz 2B mit Dualgewichten $(3,3,6)$, Trägergröße 6 und 22 Basisprodukten in $S_H$ erfüllt (nachgerechnet in `verify_28_36.txt` Abschnitt 4).
+3. **Normalzeilenbedingung allein nicht widersprüchlich:** Die Folgerung $\dim(S_N/(S_N \cap S_H)) \le 2$ schließt für sich nicht aus; in allen drei $m=13$-Teilmodellen aus `chatgpt-3213-rand25-normalzeilen.md` §3 gilt sogar $S_N \subseteq S_H$ ($\dim S_H = \dim(S_H + S_N) = 26$, nachgerechnet in `verify_28_36.txt` Abschnitt 3).
 
 Ein globaler Ausschluss aus dem inneren Resttensor bräuchte daher eine Kopplung, die die konkrete Struktur von $S_H / \Sigma_{\langle 2,2,8\rangle}$ (zehn Scheiben, die über die drei Projektionen $q_1, q_2, q_3$ aus $T_{\mathrm{out}}$ entstehen) mit der Struktur minimaler 28-Term-Zerlegungen von $\langle 2,2,8 \rangle$ verschränkt.
 
