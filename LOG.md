@@ -10489,3 +10489,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, drei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfunddreißigster Teil: der binäre 69er gegen den 65er (Dot)
+
+- **Abgelegt:** Dot `erkundung/moonshots/3213-fanokern/chatgpt-3213-69-gegen-65.md` (Upload) mit Prüfer unter `69-gegen-65-pruefer/`. Kein binärer 64er; kein teilweiser Tausch ganzer Fasern; Erweiterungssuche begrenzt, ohne Treffer.
+- **Nachgerechnet:** alle Programme des Prüfers, Ausgaben zeichengleich; neun exakte Suchen `complete`, kein `HIT`.
+- **Zurück:** Auftrag `chatgpt-3213-69-gegen-65`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

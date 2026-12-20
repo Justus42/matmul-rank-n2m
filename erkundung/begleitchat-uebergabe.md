@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **834.**, der nächste der **835.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **835.**, der nächste der **836.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -302,3 +302,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 21:30:** Fable #1759 (C₁₂ ohne H, Satz C, kein Ausschluss) abgelegt, reproduziert. LOG-Teil 832 (vergeben), nächster der 833.
 - **20.12., 21:40:** Dot Frobenius-Scherungen (binärer 69er) abgelegt, nachgelaufen; Folgeaufträge Fable (C₁₂, Quotient ⟨2,2,12⟩) und Dot (69 gegen 65). LOG-Teil 833 (vergeben), nächster der 834.
 - **20.12., 22:15:** Neon #1762 (Zweig 28/36: 27 von 48 Profilen fallen), Fable #1763 (C₁₂: Satz E, Rest Nr. 3 endlich, kein Ausschluss) und Dot 79er-Nähte (keine bessere Rate, Dreiernaht 15 offen) abgelegt, nachgelaufen. LOG-Teil 834 (vergeben), nächster der 835.
+- **20.12., 22:25:** Dot 69 gegen 65 (kein binärer 64er, Abbruchregel erreicht) abgelegt, nachgelaufen. LOG-Teil 835 (vergeben), nächster der 836.
