@@ -1,0 +1,6 @@
+b0 distinguishes all 42 ordered frames; comparisons 861
+normal ratios distinguish all seven Fano lines; comparisons 21
+all aux tuples 56 removed 6
+u=2 before 26 after 20
+removed (u,B,R,a_b) counts [((2, 3, 0, 1), 6)]
+u=2 remaining (u,B,R,a_b) counts [((2, 2, 0, 0), 4), ((2, 2, 0, 1), 4), ((2, 2, 1, 1), 6), ((2, 3, 0, 0), 6)]

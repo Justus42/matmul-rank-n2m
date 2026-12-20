@@ -1,0 +1,37 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz des Begleitchats: Breite 17 (⟨3,2,17⟩), Dots Angriffsauswahl und M17a über F₂
+
+Grundlage: `opus-m17-defekt.md` (Profile M17a, M17b, M17c bei Länge 83). Alle Berichte unten sind Uploads von Justus aus einem eigenen Dot-Chat, ohne Auftragsdatei im Repo, Lesestand jeweils `df6ce8c` oder `main`.
+
+## Dot: `chatgpt-n2m-angriffsauswahl.md` mit Pilot unter `chatgpt-n2m-angriffsauswahl/` (20.12.2026)
+
+**Ergebnis (übernommen).**
+- Vergleich der Breiten 15, 17 und 25. Dots Wahl: Breite 17 (83–84 über jedem Körper), Angriff auf die untere Seite 83. Ein 83er gäbe mit dem 40er bei 8 auch 123 bei 25.
+- Pilot oben: Der Schnitt des binären 89ers (m = 18) auf eine Spalte gibt bestenfalls 85, faserweise vollständig über 994 Repräsentanten. Keine Verkürzung des binären 84ers durch einen Austausch in einem Linksfenster bis Dimension drei.
+- Vorgeschlagener nächster Schritt: M17a bei (k, L) = (15, 26) über F₂.
+
+**Nachgerechnet (Begleitchat).** Die Eingaben sind gleich den Repo-Dateien (`catalog18.json` ist inhaltlich `katalog-export/bausteine/3x2x18-r89-gf2-binaryTerms18.json`; `cutbase.py` ist `3215-binaer/pruefer/cut.py` mit einer Leerzeile mehr). `pilot.py`, `small17.py` und `verify.py` (Brent, 85er an 10 404, Eingänge an 10 404 und 22 500 Koeffizienten) laufen, alle Ausgaben zeichengleich.
+
+## Dot: `chatgpt-m17a-fano-kanaele.md` mit Prüfer unter `chatgpt-m17a-fano-kanaele/` (20.12.2026)
+
+**Ergebnis (übernommen).**
+- Im binären M17a bei (15, 26) gilt D_Ω = G′ mit Dimension zwei. Die geplante Abkürzung D_Ω = 0 ist damit unmöglich.
+- S_Y = C_Y, beide zerfallen in die sieben Fano-Blöcke; der Fehlerträger auf Y sitzt in höchstens 2 − u Blöcken.
+- Die Ω-Normalen haben in C/C_H Rang mindestens 5 + γ.
+- Kein Ausschluss, kein 83er.
+
+**Nachgerechnet (Begleitchat).** `fano.py` läuft, Ausgabe gleich `lauf.txt` (Fano-Ränge und die endliche Plausibilitätskontrolle). `profile_m17.py` ist byte-gleich mit der Repo-Datei unter `opus-m17-defekt/`.
+
+## Dot: `chatgpt-m17a-normalentraeger.md` mit Prüfer unter `chatgpt-m17a-normalentraeger/` (20.12.2026)
+
+**Ergebnis (übernommen).**
+- Bei u = 2 fällt (B, a_b) = (3, 1): Die sieben Normalenklassen müssen zusammen mindestens sechs effektive Trägerdimensionen liefern, D kann unter dem Normalenquotienten nicht invariant sein.
+- Von den 26 Hilfstupeln mit u = 2 bleiben 20; die 30 mit u < 2 sind nicht neu geprüft.
+- Nächster enger Rest: u = 2, B = 3, R = 0, a_b = 0.
+
+**Nachgerechnet (Begleitchat).** `normalen.py` läuft, Ausgabe gleich `lauf.txt`.
+
+## Einordnung
+
+Neue Front unten bei Breite 17. Dots Herleitungen stützen sich auf mehrere übernommene Prosa-Eingänge (Opus M17, Restprofile 9–11, Mischrang). Die Programme prüfen Ränge und Tupelfilter, nicht die Herleitungen. Gegenlesung erst gebündelt, wenn M17a geschlossen oder festgefahren ist.

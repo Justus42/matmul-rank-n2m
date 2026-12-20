@@ -217,3 +217,17 @@ Auftrag `auftrag-chatgpt-3213-69-gegen-65.md`. Das ZIP liegt entpackt unter `69-
 **Nachgerechnet (Begleitchat).** In einer frischen Kopie laufen `mix.py`, `choose.py`, `whole-input`, `pool.py`, `makecases.py` mit `test`, `make2.py` mit `test2` und `recover.py` (C++ neu übersetzt); alle Ausgaben sind zeichengleich mit den mitgelieferten. Die neun exakten Suchen melden `complete`, keiner der Tests meldet `HIT`. Laufzeit zusammen unter einer Minute.
 
 **Einordnung.** Die Gegenprobe findet keinen binären 64er. Damit bleibt die F₂-Erzählung für m = 13 (65 binär gegen 64 über größeren Körpern) unberührt, aber nicht bewiesen: Der binäre Rang bei m = 13 ist weiter 64 oder 65. Die Abbruchregel ist erreicht.
+
+## Neon (Antigravity), Pull Request 1769: `antigravity-zweig-28-36-k5.md` (20.12.2026)
+
+Auftrag `auftrag-antigravity-zweig-28-36-k5.md`.
+
+**Ergebnis (übernommen).**
+- Satz 1C: Bei Schlupf 0 und K = 5 verschwindet u_z, die Normalübertragung landet ganz in N ⊗ W_j^half. Damit muss die eine Farbe mit Schlupf 1 genau k = 2 haben. Das leert ID 5, 9 und 19.
+- Satz 2: Für jede Farbe ist dim(y^(i)(H, K_i) ∩ W_i^half) ≤ σ_i. Zusammen mit Satz 1C folgt k ≤ 1 für die Schlupf-1-Farbe, ein Widerspruch zu k = 2. Das leert ID 12 und 23.
+- Damit sind alle 24 Profile mit K = 5 im Zweig 28/36 leer, rein linear, ohne Suche. Offen bleiben die 16 Profile mit K ≤ 4 (ID 25, 28, 30, 32–35, 38–40, 42–47).
+- F₂ wird zusätzlich in Satz 1C und Satz 2 gebraucht (genau drei Summanden V₀ ⊕ V₁ ⊕ V₂); ein Gegenbeispiel über F₃ ist mitgerechnet.
+
+**Nachgerechnet (Begleitchat).** `verify_k5.py` läuft mit Exit 0, die Ausgabe ist zeichengleich mit `verify_k5.txt`. Das Programm prüft die Profilarithmetik und die Sätze an kleinen Modellen, nicht die Herleitung selbst.
+
+**Einordnung.** Starkes Ergebnis, aber eine Kette aus vier ungegengelesenen Sätzen (1, 1B, 1C, 2), alle von Neon. Vor jeder Weiterarbeit an K ≤ 4 sollte die Kette als Ganzes gegengelesen werden.

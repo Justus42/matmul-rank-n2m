@@ -10521,3 +10521,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertneununddreißigster Teil: Zweig 28/36 mit K = 5 (Neon); Breite 17 und M17a über F₂ (Dot)
+
+- **Abgelegt:** Neon (Pull Request 1769, enthalten) `erkundung/moonshots/3213-fanokern/antigravity-zweig-28-36-k5.md`. Alle 24 Profile mit K = 5 im Zweig 28/36 leer; 16 Profile mit K ≤ 4 offen.
+- **Abgelegt:** Dot (drei Uploads, ohne Auftragsdatei) `erkundung/char2-allgemein/chatgpt-n2m-angriffsauswahl.md`, `chatgpt-m17a-fano-kanaele.md`, `chatgpt-m17a-normalentraeger.md` mit Programmordnern gleichen Namens. Neue Lesenotiz `erkundung/char2-allgemein/begleitchat-lesenotiz-m17.md`.
+- **Nachgerechnet:** `verify_k5.py`; `pilot.py`, `small17.py`, `verify.py`, `fano.py`, `normalen.py`. Alle Ausgaben zeichengleich.
+- **Zurück:** Auftrag `antigravity-zweig-28-36-k5`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

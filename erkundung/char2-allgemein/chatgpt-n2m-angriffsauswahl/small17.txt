@@ -1,0 +1,6 @@
+left window dimension 1 count full, provable same rank, undecided 26 26 0
+left window dimension 2 count full, provable same rank, undecided 213 213 0
+remaining (0, 4, 8, 12, 34, 38, 42, 46) length 23 bound 22 {'ordered_left': [0, 4, 8, 12, 34, 38, 42, 46], 'loads': [10, 12, 12, 11, 19, 11, 11], 'gap': 2, 'feasible_before_pairs': 7, 'feasible_after_pairs': 0, 'samples': []}
+remaining (0, 5, 10, 15, 34, 39, 40, 45) length 23 bound 22 {'ordered_left': [0, 5, 10, 15, 34, 39, 40, 45], 'loads': [10, 12, 12, 11, 19, 11, 11], 'gap': 2, 'feasible_before_pairs': 7, 'feasible_after_pairs': 0, 'samples': []}
+remaining (0, 1, 2, 3, 40, 41, 42, 43) length 24 bound 23 {'ordered_left': [0, 1, 2, 3, 40, 41, 42, 43], 'loads': [10, 12, 12, 12, 20, 12, 12], 'gap': 2, 'feasible_before_pairs': 7, 'feasible_after_pairs': 0, 'samples': []}
+left window dimension 3 count full, provable same rank, undecided 623 620 3
