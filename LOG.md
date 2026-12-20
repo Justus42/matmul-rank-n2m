@@ -10112,3 +10112,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertvierundneunzigster Teil: Aufträge zu m = 10–12
+
+- **Ziel (Justus):** Eine Einreichung soll mehr umfassen als m = 9. Deshalb laufen vier Aufträge parallel, ohne Überschneidung.
+- **Vergeben, Codex (GPT 6.3 Astra, Reasoning medium):** `erkundung/a10-a12/auftrag-codex-astra-a11-a12-f2.md`, A₁₁ und A₁₂ über F₂.
+- **Vergeben, ChatGPT:** `erkundung/a10-a12/auftrag-chatgpt-e11-c12-f2.md`, E₁₁ (und gegebenenfalls C₁₂) über F₂.
+- **Vergeben, Claude Code (Fable, Effort high):** `erkundung/a10-a12/auftrag-fable-farben-jenseits-f2.md`, die Farbmaschine über anderen Körpern.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-lean-machbarkeit-f2.md`, Lean-Machbarkeit und Zuschnitt einer Einreichung.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
