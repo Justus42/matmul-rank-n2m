@@ -10035,3 +10035,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertfünfundachtzigster Teil: Bestandsaufnahme A₁₀–m = 12, GDR zum Kommutator, Brent-Außenquotient
+
+- **Zurück, Claude Code (Opus), Pull Request 1677:** Bestandsaufnahme A₁₀, A₁₁, m = 12. Das Material spricht überall für die Untergrenze. m = 10 kommt zuerst, und zwar über F₂ mit dem binären Frobenius-Schritt. m = 11 und 12 sind derzeit nicht abschließbar. Lesenotiz `erkundung/a10-a12/begleitchat-lesenotiz.md`.
+- **Zurück, Gemini Deep Research:** Prior-Art zum Kommutator, keine Vorwegnahme gefunden. Bei p = 2 und großem n ist Ivanovs sublineare Schranke stärker. PDF abgelegt als `erkundung/moonshots/astra-konstruktion/kommutator/gdr-prior-art-kommutator.pdf`, Lesenotiz Nachtrag vierundzwanzig.
+- **Eingegangen, Dot:** Brent-Außenquotient zum binären ⟨3,2,13⟩. d ≤ 2 fällt, und d = 3 erzwingt einen binären 49er für ⟨3,2,10⟩. Der Prüfer wurde vom Begleitchat ausgeführt.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

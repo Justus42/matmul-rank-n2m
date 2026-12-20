@@ -346,3 +346,16 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 **Nachgerechnet (Begleitchat).** Ich habe Heliums Prüfprogramm aus dem Anhang ausgeführt. Ergebnis: R = 424, Randprodukte 84, 115.600 Koeffizienten ohne Abweichung, U_e-Dimensionen je 21. Damit ist der Kommutator jetzt auch über einer echten Primzahlpotenz geprüft.
 
 **Einordnung.** Beide Konstruktionen der Konstanten-Note sind gegengelesen. Vor einer Einreichung fehlen noch die laufende GDR-Prüfung auf Vorwegnahme beim Kommutator und die maßgebliche Literaturwache durch ChatGPT. Dort muss auch BCS Kap. 15 und 18 im Volltext geprüft werden.
+
+## Nachtrag 20.12. (vierundzwanzigster): GDR-Prior-Art zum Kommutator
+
+**übernommen (Quelle).** `kommutator/gdr-prior-art-kommutator.pdf` (Gemini Deep Research, von Justus am 20.12. weitergegeben).
+
+**Befund.**
+- **Keine Vorwegnahme gefunden.** Weder die Kommutator-Konstruktion noch die Schranke ist dokumentiert. Bekannt ist nur der Funktionsraum-Isomorphismus der projektiven Reed–Muller-Codes, der die Konstruktion trägt.
+- **Vergleich mit Ivanovs allgemeiner Schranke p(np−1)/q:** Unsere Schranke ist für jedes zulässige (n,p) und q ≥ 3 strikt besser.
+- **Ausnahme p = 2:** Ivanov hat zusätzlich eine sublineare Schranke 3n^{1/q} + 5. Sie schlägt unsere lineare Schranke für großes n, etwa ab n ≥ 20 bei q = 3.
+- **GDR-Vermutung:** Eine Variante mit beschränktem Totalgrad reproduziere Ivanovs allgemeine Schranke genau.
+- **Nicht eingesehen:** Ivanovs Beweisdateien und mehrere kostenpflichtige Arbeiten.
+
+**Einordnung.** Für die Konstanten-Note fehlt nur noch die maßgebliche Literaturwache durch ChatGPT. Der Vergleich bei p = 2 und großem n gehört dann in die Note.
