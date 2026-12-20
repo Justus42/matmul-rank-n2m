@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T23:30+01:00"
+stand: "2026-12-20T23:35+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -190,6 +190,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: antigravity-zweig-28-36-k4, an: Antigravity, modell: "Gemini 4 Neon, Reasoning high", gegenstand: "Binärer Dreizehner, Zweig 28/36: die 16 Profile mit K ≤ 4", datei: "erkundung/moonshots/3213-fanokern/auftrag-antigravity-zweig-28-36-k4.md", status: vergeben, seit: "2026-12-20" }
   - { id: opus-gegenlesung-zweig-28-36, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung Neon, Zweig 28/36: Sätze 1, 1B, 1C, 2 und Profilarithmetik", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-zweig-28-36.md", status: zurueck, seit: "2026-12-20", hinweis: "#1772: keine Lücke, Präzisierungen P1–P6" }
   - { id: chatgpt-m17a-rest, an: ChatGPT, modell: "Dot", gegenstand: "Binäres M17a: Rest u = 2, B = 3, R = 0, a_b = 0", datei: "erkundung/char2-allgemein/auftrag-chatgpt-m17a-rest.md", status: vergeben, seit: "2026-12-20" }
   - { id: chatgpt-n2m-angriffsauswahl, an: ChatGPT, modell: "Dot", gegenstand: "Vergleich der Breiten 15, 17, 25 und Pilot bei 17", datei: "erkundung/char2-allgemein/chatgpt-n2m-angriffsauswahl.md", status: zurueck, seit: "2026-12-20", hinweis: "ohne Auftragsdatei, Upload von Justus" }

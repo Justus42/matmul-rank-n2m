@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **841.**, der nächste der **842.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **842.**, der nächste der **843.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -309,3 +309,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 23:10:** Neon #1769 (Zweig 28/36: alle Profile mit K = 5 leer) und drei Dot-Berichte zu Breite 17 und M17a abgelegt, nachgelaufen. LOG-Teil 839 (vergeben), nächster der 840.
 - **20.12., 23:15:** Aufträge: Opus Gegenlesung der Kette im Zweig 28/36; Dot M17a-Rest. LOG-Teil 840 (vergeben), nächster der 841.
 - **20.12., 23:30:** Opus #1772 (Gegenlesung Zweig 28/36: keine Lücke, Präzisierungen P1–P6) abgelegt; zwei stand-Einträge auf gegengelesen. LOG-Teil 841 (vergeben), nächster der 842.
+- **20.12., 23:35:** Auftrag an Neon: Zweig 28/36, die 16 Profile mit K ≤ 4. LOG-Teil 842 (vergeben), nächster der 843.
