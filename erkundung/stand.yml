@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T11:45+01:00"
+stand: "2026-12-20T11:55+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -373,6 +373,8 @@ auftraege:
   - { id: opus-gegenlesung-zweite-differenz, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung Astras Ungleichung der zweiten Differenz bei ⟨3,2,m⟩ und Dots 486er-Folgerung", datei: "erkundung/moonshots/auftrag-opus-gegenlesung-zweite-differenz.md", status: zurueck, seit: "2026-12-18", hinweis: "Ergebnis im Pull Request 1628: alle Punkte 1–5 tragen; Gleichheit in (10) an neun Zerlegungen (Hopcroft–Kerr, m = 13–16, binär 16, 486er); Einschätzung: Untergrenze der Steigung auf diesem Weg nicht ohne neue Geometrie" }
   - { id: dot-3213-sechs-gegen-fuenf, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,2,13⟩ über F₂: die 28 Sechs-gegen-fünf-Fälle der Schnittstarts", datei: "erkundung/moonshots/chatgpt-3213-sechs-gegen-fuenf.md", status: zurueck, seit: "2026-12-18", hinweis: "Auftrag direkt im Chat; alle 28 ausgeschlossen (Höchstrang ≤ 3 statt 4); 312 Fälle der HK-Starts offen; über F₂ weiter 64 ≤ R ≤ 65; Ausgabe vom Begleitchat zeichengleich reproduziert; nicht gegengelesen" }
   - { id: dot-3213-rand25-luecke, an: "ChatGPT", modell: "Abo", gegenstand: "⟨3,2,13⟩ über F₂: Lücke im Rand-25-Bericht (§3 Abs. 2) schließen oder festen Zweig ab 28 neu fassen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-rand25-luecke.md", status: vergeben, seit: "2026-12-20", hinweis: "noch nicht weitergegeben; zurückgestellt zugunsten der A₁₀-Aufträge über F₂" }
+  - { id: codex-astra-e11-c12-f2, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "E₁₁ und C₁₂ über F₂, die letzten Profile bei m = 11 und 12", datei: "erkundung/a10-a12/auftrag-codex-astra-e11-c12-f2.md", status: vergeben, seit: "2026-12-20" }
+  - { id: antigravity-gegenlesung-a11-a12, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung von Astras Ausschluss von A₁₁ und A₁₂ über F₂ (Abstieg, Programm)", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-a11-a12.md", status: vergeben, seit: "2026-12-20" }
   - { id: codex-astra-a11-a12-f2, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "A₁₁ und A₁₂ über F₂: Übertragung der Farbmaschine", datei: "erkundung/a10-a12/auftrag-codex-astra-a11-a12-f2.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1696: A₁₁ und A₁₂ über F₂ fallen (Abstieg m = 8–12), nicht gegengelesen" }
   - { id: dot-e11-c12-f2, an: "ChatGPT", modell: "Abo", gegenstand: "E₁₁ (und ggf. C₁₂) über F₂ mit Fano-Binarität", datei: "erkundung/a10-a12/auftrag-chatgpt-e11-c12-f2.md", status: zurueck, seit: "2026-12-20", hinweis: "E₁₁ über F₂ offen (306 → 284 Hilfstupel, neue Fano-Filter); C₁₂ nicht begonnen" }
   - { id: fable-farben-jenseits-f2, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Was von der F₂-Maschine trägt über anderen Körpern; A₁₀ über F_q oder allen Körpern", datei: "erkundung/a10-a12/auftrag-fable-farben-jenseits-f2.md", status: vergeben, seit: "2026-12-20" }
