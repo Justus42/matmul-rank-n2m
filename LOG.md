@@ -10089,3 +10089,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhunderteinundneunzigster Teil: Helium-Gegenlesung der Farbzerlegung
+
+- **Zurück, Antigravity (Gemini 4 Helium), Pull Request 1688:** Astras §§2–4 und 6 tragen. Zwei Lücken in §3 (β = ∞ und Fano-Lage von P) sind schließbar; der Bericht schließt beide. Programm zeichengleich reproduziert. Teil 2 sieht das Hauptrisiko in den Eingängen aus §2.
+- **Offen:** die Gegenlesung der ganzen Kette durch Opus.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
