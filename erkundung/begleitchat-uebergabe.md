@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **822.**, der nächste der **823.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **823.**, der nächste der **824.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -288,3 +288,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 18:55:** Auf Anweisung von Justus PR für Protokoll 0.22 und CLAUDE.md (Stufe 18, A₉) geschrieben. LOG-Teil 821 (vergeben), nächster der 822.
 - **20.12., 19:00:** README-Neufassung an Opus vergeben. LOG-Teil 822 (vergeben), nächster der 823.
 - **20.12., 19:05:** **Stufe 18 gestartet** (Justus, 18:03 UTC). Sammelzweig `stufe18` bei `38f765f`; S18-01 Portierung vergeben. Kein neuer LOG-Teil (Stufen-Eintrag).
+- **20.12., 19:15:** Dot Lemma B (C₁₂: zwei von fünf Bahnen fallen) abgelegt, reproduziert; S18-02 Literaturwache an ChatGPT (eigener Chat) vergeben. LOG-Teil 823 (vergeben), nächster der 824.

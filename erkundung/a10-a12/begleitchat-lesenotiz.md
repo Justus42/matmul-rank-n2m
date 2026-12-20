@@ -527,3 +527,19 @@ Abgelegt mit dem Programm aus dem Anhang als `chatgpt-a13-restfall/a13verify.py`
 **Nachgerechnet (Begleitchat).** `lokal.py` läuft mit Exit 0 in 70 s, die Ausgabe ist zeichengleich mit `lokal.log`.
 
 **Einordnung.** C₁₂ wird kleiner, schließt sich aber nicht bald. Das bestätigt, A₉ allein einzureichen. Vergeben: Dot zu den Fällen „H nicht binär“ (`auftrag-chatgpt-c12-lemma-b.md`).
+
+## Nachtrag 20.12. (einundzwanzigster): Lemma B, Fälle „H nicht binär“ (Dot)
+
+### Dot, Upload: `chatgpt-c12-lemma-b.md`
+
+Abgelegt mit dem Programm als `chatgpt-c12-lemma-b/c12lemmab.py`. Attribution: OpenAI ChatGPT (dot assistant; genaue Modellversion nicht verifiziert).
+
+**Ergebnis (übernommen).**
+- **Lemma B** trägt in dem Teil, den Dot benutzt. Er leitet die Rang-eins-Faktorisierung und die Aussage über K_uw aus E1–E4 neu her.
+- **e = 1 (r = 2):** Ein Relationstest über die Koordinatenrelationen ergibt fünf Bahnen von Signaturpaaren. Zwei davon fallen in allen drei Resten, drei bleiben. Was der Test nicht prüft: ob ein Relationsraum mit den echten Y-Punkträumen und 17 Ω-Stellen realisierbar ist.
+- **e = 0 (r = 2, 3):** Der Test schließt nichts aus. Es gibt mindestens vier inaktive Stellen, ohne isolierte Rechtsform bei d mindestens fünf.
+- **Präzisierung zu Opus §3.4:** Nur die drei binären Richtungen von U werden von einem Produkt zweier Geraden durch d annulliert, nicht jedes Element.
+
+**Nachgerechnet (Begleitchat).** `c12lemmab.py` läuft mit Exit 0 in unter einer Sekunde, die Ausgabe ist zeichengleich mit dem Bericht (`ausgabe-begleitchat.txt`).
+
+**Einordnung.** C₁₂ wird wieder etwas kleiner, aber kein Rest fällt ganz. Der F₂-Strang ist bei C₁₂ an einem Punkt, an dem lokale Tests nicht mehr reichen.
