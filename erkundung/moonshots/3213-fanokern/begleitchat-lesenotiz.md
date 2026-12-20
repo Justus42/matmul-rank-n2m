@@ -164,3 +164,17 @@ Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigene
 **Nachgerechnet (Begleitchat).** `source.py`, `intrinsic.py` (die exakten Negativtests), `profiles.py`, `partial.py` und `glue.py` laufen in einer Kopie mit Exit 0, die Ausgaben sind zeichengleich mit dem ZIP. Auch der begrenzte Bausteinpilot `regroup.py` (44 s) gibt dieselbe Ausgabe.
 
 **Einordnung.** Der Werkzeugkasten für den festen Fano-Zweig ist jetzt exakt. Nächster Schritt nach Dot: den Zweig 28/36 aufzählen (`auftrag-chatgpt-3213-zweig-28-36.md`).
+
+## Nachtrag 20.12. (fünfter): Zweig 28/36 (Dot)
+
+**übernommen (Quelle).** `chatgpt-3213-zweig-28-36.md` mit Prüfer-ZIP, entpackt unter `zweig-28-36-pruefer/`. Die 24 SMT-Dateien `p*.smt2` (20 MB) sind nicht abgelegt; `models.py` erzeugt sie neu.
+
+**Ergebnis (übernommen).**
+- Die gekoppelten Normalteilwerte bilden einen affinen Raum mit 52(10 − K) freien Bits. Die linearen Normalgleichungen sind immer lösbar; der Zweig lässt sich also nicht über ihre Lösbarkeit leeren.
+- Alle drei Gruppen lassen sich aus einem Normaldatensatz exakt testen und im Treffer anheben.
+- In der Bausteinfamilie mit inaktiven Helfern (alle 24 Profile mit K = 5, 1 203 Belegungen) und in den vollständigen Motivlisten von fünf Profilen (77 442) gibt es kein Außenmodell.
+- **Kein ganzes Breiten-/Kernprofil ausgeschieden, kein 64er gefunden.** Alle 48 Profile bleiben offen. Abbruchregel erreicht.
+
+**Nachgerechnet (Begleitchat).** `normal.py` und `gadgets.py --spare` laufen in einer Kopie mit derselben Ausgabe. `source.py` ist der Repo-Prüfer bis auf Leerzeilen. Nicht nachgelaufen: `--full`, `--improve`, `--walk`, `models.py` (braucht libz3).
+
+**Einordnung.** Der feste Fano-Zweig ist mit lokalen Bausteinen nicht zu leeren. Für die ungesättigten Profile des binären Dreizehners fehlt weiter ein Ausschluss. Weitere Arbeit hier bräuchte einen neuen Gedanken, keinen größeren Suchlauf.
