@@ -10290,3 +10290,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertvierzehnter Teil: Restfall A₁₃ an Dot
+
+- **Vergeben, ChatGPT (Dot):** `erkundung/a10-a12/auftrag-chatgpt-a13-restfall.md`. Der eine Restfall aus Opus' A₁₃-Bericht (b = 1, Farbränge (10, 7, 8)), mit Abbruchregel nach zwei Ansätzen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
