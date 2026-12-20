@@ -10097,3 +10097,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzweiundneunzigster Teil: bewertete Flip-Suche
+
+- **Zurück, Claude Code (Opus), Pull Request 1690:** Keine der billigen Bewertungen ist an bekannten Zielen besser als Zufall. Deshalb kein Lauf auf 49. Auch über F₂ findet die Suche keinen Algorithmus eine Stufe unter Hopcroft–Kerr, wenn sie bei HK startet. Abgelegt in `versuche/V-FB-flip-bewertung.md`. Läufe nicht nachgerechnet.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
