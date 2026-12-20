@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T17:55+01:00"
+stand: "2026-12-20T18:10+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -179,6 +179,8 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-gegenlesung-e6, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung von Astras Nachtrag zu E.6–E.8 (E₁₁, Zweig u = 2)", datei: "erkundung/a10-a12/auftrag-opus-gegenlesung-e6.md", status: vergeben, seit: "2026-12-20" }
+  - { id: antigravity-gegenlesung-beweisarchitektur, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung von Fables Beweisarchitektur für die A-Profile, m = 10–12", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-beweisarchitektur.md", status: vergeben, seit: "2026-12-20" }
   - { id: codex-astra-grad-zwei, an: Codex, modell: "Astra 6.3, medium", gegenstand: "Grad 2 entscheiden: Rechnung und Beweis", datei: "erkundung/n2n/auftrag-codex-astra-grad-zwei.md", status: zurueck, seit: "2026-12-15", hinweis: "Bericht #1203" }
   - { id: yaml-variante-b, an: "Claude Code", modell: "Opus 5.5", gegenstand: "Berichtigte Palomar-YAML für B-043 als Entwurf (nur bei Bedarf mergen)", datei: "erkundung/stufe16/auftrag-claudecode-yaml-variante-b.md", status: zurueck, seit: "2026-12-15", hinweis: "Entwurf #1205, abgebrochen: 13 Lean-Dateien ohne module in Zeile 1" }
   - { id: module-kopf, an: "Claude Code", modell: "Opus 5.5", gegenstand: "module als erste Zeile in 13 Lean-Dateien der Erkundung", datei: "erkundung/auftrag-claudecode-module-kopf.md", status: zurueck, seit: "2026-12-15", hinweis: "erledigt durch #1206 aus dem zweiten Begleitchat; nicht vergeben" }
