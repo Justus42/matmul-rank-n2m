@@ -1,0 +1,16 @@
+{
+ "exp": "kal-m4",
+ "start": "start/m4-gf2-hk4.txt",
+ "p": 2,
+ "target": 20,
+ "budget": 20.0,
+ "seeds": "1-4",
+ "configs": {
+  "zufall": "--naive",
+  "s1k4b05": "--naive -K 4 -B 0.5 -S 1",
+  "s1k4b2": "--naive -K 4 -B 2 -S 1",
+  "s2k4b05": "--naive -K 4 -B 0.5 -S 2",
+  "s1k8b1": "--naive -K 8 -B 1 -S 1",
+  "k4b0": "--naive -K 4 -B 0 -S 1"
+ }
+}

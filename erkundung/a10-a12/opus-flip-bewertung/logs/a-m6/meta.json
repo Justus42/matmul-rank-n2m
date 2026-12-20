@@ -1,0 +1,14 @@
+{
+ "exp": "a-m6",
+ "start": "start/m6-gf2-hk3hk3.txt",
+ "p": 2,
+ "target": 30,
+ "budget": 120.0,
+ "seeds": "1-8",
+ "configs": {
+  "zufall": "--naive",
+  "s1k4b1": "-K 4 -B 1 -S 1 --naive",
+  "s1k4bm1": "-K 4 -B -1 -S 1 --naive",
+  "s3k4b4": "-K 4 -B 4 -S 3 --naive"
+ }
+}
