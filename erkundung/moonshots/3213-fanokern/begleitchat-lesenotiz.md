@@ -231,3 +231,22 @@ Auftrag `auftrag-antigravity-zweig-28-36-k5.md`.
 **Nachgerechnet (Begleitchat).** `verify_k5.py` läuft mit Exit 0, die Ausgabe ist zeichengleich mit `verify_k5.txt`. Das Programm prüft die Profilarithmetik und die Sätze an kleinen Modellen, nicht die Herleitung selbst.
 
 **Einordnung.** Starkes Ergebnis, aber eine Kette aus vier ungegengelesenen Sätzen (1, 1B, 1C, 2), alle von Neon. Vor jeder Weiterarbeit an K ≤ 4 sollte die Kette als Ganzes gegengelesen werden.
+
+## Opus, Pull Request 1772: `opus-gegenlesung-zweig-28-36.md` (20.12.2026)
+
+Auftrag `auftrag-opus-gegenlesung-zweig-28-36.md`, Lesestand `305fb8f`.
+
+**Urteil (übernommen).** Keine Lücke. Satz 1, 1B, 2 und die Anwendung (Schritt A, Schritt B) tragen mit Präzisierungen, Satz 1C trägt. Die Profilarithmetik stimmt, mit eigenem Programm nachgerechnet.
+- P1: Die Normalzeilen-Identität e₂ ⊗ z = Σ β_t(z) c_t ist nicht begründet; sie folgt direkt (H1).
+- P2: Die Dreifachzerlegung N_Z = N₀ ⊕ N₁ ⊕ N₂ in 1B ist nur behauptet; Opus ergänzt den Schritt.
+- P3: Der zweite Spiegelstrich von 1B(6) ist lückenhaft, aber durch 1C überholt.
+- P4, P6: Ungenaue Zitate (u. a. „kein Normalgraph“ bei K = 5); die Aussagen folgen direkt.
+- P5: In Satz 2 ist „derselbe Kern“ bei Schlupf > 0 falsch, die benutzte Ungleichung bleibt richtig.
+- F₂: Satz 1 gilt über jedem Körper; F₂ steckt in 1B(3), 1C und Satz 2, Schritt 2. Neons Satz „ein 64er nutzt mindestens vier Normalrichtungen“ ist zu stark (nur die Plausibilitätskontrolle betroffen).
+- Grenze: Neons Programme prüfen die Sätze nur an ausgearteten Modellen (N_Z = 0, r_Θ = 0); das Urteil beruht auf dem Lesen.
+
+**Was sich ergibt (vermutet, Opus).** Eine Fassung von 1C mit Schlupf und ohne K = t; Normalgraphen als eigentliche Hürde bei K ≤ 4 (Filter „Quotient ≤ Graphbudget + Schlupf“); nicht ausgeartete Gegenproben mit N_Z ≠ 0.
+
+**Nachgerechnet (Begleitchat).** `profilarithmetik.py` läuft, Ausgabe gleich `profilarithmetik.txt`.
+
+**Einordnung.** Damit ist der Fall K = 5 im Zweig 28/36 einmal gegengelesen (relativ zu den Eingängen von Dot). Offen im Zweig: 16 Profile mit K ≤ 4.

@@ -10539,3 +10539,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthunderteinundvierzigster Teil: Gegenlesung der Kette im Zweig 28/36 (Opus)
+
+- **Abgelegt:** Opus (Pull Request 1772, enthalten) `erkundung/moonshots/3213-fanokern/opus-gegenlesung-zweig-28-36.md`. Keine Lücke; Sätze 1, 1B, 2 tragen mit Präzisierungen, 1C trägt; Profilarithmetik stimmt.
+- **Nachgerechnet:** `profilarithmetik.py`, Ausgabe zeichengleich.
+- **Marke:** `n3213-f2-zweig-28-36-bilanz` und `n3213-f2-zweig-28-36-k5` in `erkundung/stand.yml` auf gegengelesen.
+- **Zurück:** Auftrag `opus-gegenlesung-zweig-28-36`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
