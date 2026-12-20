@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **815.**, der nächste der **816.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **816.**, der nächste der **817.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -280,3 +280,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 18:10:** Gegenlesungen vergeben: Opus zu Astras E.6-Nachtrag, Helium zu Fables Beweisarchitektur. LOG-Teil 813 (vergeben), nächster der 814.
 - **20.12., 18:20:** Dot bekommt den A₁₃-Restfall. LOG-Teil 814 (vergeben), nächster der 815.
 - **20.12., 18:25:** Opus-Moonshot C₁₂ vergeben (gemeinsamer Hebel). LOG-Teil 815 (vergeben), nächster der 816.
+- **20.12., 18:35:** Helium #1730 (Gegenlesung Beweisarchitektur: trägt mit Präzisierungen) abgelegt. LOG-Teil 816 (vergeben), nächster der 817.

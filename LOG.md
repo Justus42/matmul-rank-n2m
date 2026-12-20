@@ -10304,3 +10304,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertsechzehnter Teil: Gegenlesung der Beweisarchitektur zurück
+
+- **Abgelegt:** Helium #1730 (`antigravity-gegenlesung-beweisarchitektur.md`). Fables Weg trägt für m = 10–12 mit Präzisierungen.
+- **Nachgeführt:** `erkundung/stand.yml` (Beweisarchitektur gegengelesen, Auftrag zurück), Lesenotiz (achtzehnter Nachtrag), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
