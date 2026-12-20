@@ -10142,3 +10142,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebenundneunzigster Teil: Rand-25-Auftrag an Dot
+
+- **Weitergegeben, Dot:** `erkundung/moonshots/3213-fanokern/auftrag-chatgpt-rand25-luecke.md`, mit Nachtrag zur Lage: A₁₀ über F₂ ausgeschlossen; die gesättigten Profile mit k = 39 entsprechen A₁₃.
+- **Vorgemerkt (Justus):** Der Auftrag „A₁₃ über F₂“ an Astra wird erst vorbereitet, wenn sein E₁₁/C₁₂-Ergebnis vorliegt.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

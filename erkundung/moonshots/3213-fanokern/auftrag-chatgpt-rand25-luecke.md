@@ -11,3 +11,10 @@ Außerhalb der Stufen, kein Status.
 **Abbruch.** Nach etwa einer Stunde ohne Reparatur: Stand mit dem genauen Hindernis abgeben.
 
 **Form.** Ergebnis als .md-Datei, Deutsch, Kurztabelle oben, Belegarten hergeleitet / übernommen (Quelle) / gerechnet / offen. Rechnungen als ausführbarer Prüfer. Keine Statuswörter, keine Repo-Änderung.
+
+**Nachtrag 20.12. (Lage seit der Formulierung).**
+- **m = 10 über F₂:** Astras Farbmaschine schließt A₁₀ über F₂ aus (`erkundung/a10-a12/codex-astra-a10-f2-aufzaehlung.md`, zweimal gegengelesen).
+- **Außenquotient:** Hält das, braucht der d = 3-Zweig deines Außenquotienten (`chatgpt-3213-brent-aussenquotient.md`) keinen eigenen Ausschluss mehr.
+- **Die zwei gesättigten Profile mit k = 39** haben die Daten des A-Typs bei m = 13. Sie sollen später mit Astras Maschine angegangen werden.
+- **Dein Ziel bleibt** der feste Zweig in den ungesättigten Profilen, also die Lücke oben.
+- **Nicht ohne Not wiederholen:** Den binären Frobenius-Schritt (s = 0) und die Restprofile über F₂ musst du nicht neu herleiten (`erkundung/a10-a12/opus-binaerer-schritt-m10-12.md`).
