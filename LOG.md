@@ -10273,3 +10273,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertzwölfter Teil: Lücke E.6, Beweisarchitektur, A₁₃ zurück
+
+- **Abgelegt:** Astra #1724 (`codex-astra-e11-u2-luecke.md`, Lücke E.6 geschlossen, E.7 und Sonderfall §5 neu begründet), Fable #1725 (`fable-beweisarchitektur.md`, straffe Verfahren, Relationen mit mindestens neun Stellen, kürzerer Weg für die A-Profile), Opus #1726 (`opus-moonshot-a13-f2.md`, A₁₃ über F₂ bis auf einen Restfall).
+- **Nachgerechnet:** Programme aller drei vom Begleitchat ausgeführt, siehe Lesenotiz, siebzehnter Nachtrag. Fehlende Logdateien des Opus-Berichts aus dem Nachlauf ergänzt.
+- **Nachgeführt:** `erkundung/stand.yml` (zwei neue Ergebnisse, E₁₁-Hinweis, drei Aufträge zurück), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

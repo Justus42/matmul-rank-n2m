@@ -408,3 +408,49 @@ Der allgemeine Ausschluss ab acht Punkten bleibt offen. Ein Zahlenbeispiel zeigt
 - **m = 11 über F₂** steht bis auf eine benannte Lücke, E.6 im Zweig u = 2 von E₁₁. Eine enge Nachfrage an Astra ist vorbereitet (`auftrag-codex-astra-e11-u2-luecke.md`).
 - **m = 12:** C₁₂ wird schrittweise kleiner, ist aber nicht geschlossen.
 - **Alle Körper:** Der Dreiwurzelfall ist eingeengt, der allgemeine Fall bleibt offen.
+
+## Nachtrag 20.12. (siebzehnter): Lücke E.6 (Astra), Beweisarchitektur (Fable), Moonshot A₁₃ (Opus)
+
+### Astra, Pull Request 1724: `codex-astra-e11-u2-luecke.md`
+
+**Ergebnis (übernommen).**
+- **E.6 geschlossen.** Astra wählt die symmetrische Matrix M schon vor der Rangunterscheidung binär. Dann sind die beiden Abbildungen Mx und My binär, die quadratische Spalte A × T(Q) verschwindet bei transzendentem ζ also als Polynom. Daraus folgt ⟨h_x, h_y⟩ ⊆ ker u ∩ ker w, genau die Inklusion, die Opus vermisst hat. Den Schluss mit dem Faktor c ersetzt ein direkter Widerspruch zur Injektivität von Θ.
+- **E.7 (d nicht binär)** fällt ohne jede Parallelität, über einen Rangtest an Fano-Kubiken.
+- **E.8 (Sonderfall aus §5)** läuft über einen größeren Produktraumtest: 139 Paare, jedem fehlen mindestens zwei Zieldimensionen. Normalen-, Pfadebenentest und Spezialisierung von ζ entfallen.
+- Bedingt auf die Eingänge aus Astra-E §§1–4 und Opus E.0–E.5.
+
+**Nachgerechnet (Begleitchat).** `check.py` läuft mit Exit 0 in unter einer Sekunde, die Ausgabe ist zeichengleich mit `run.log`.
+
+**Einordnung.** Damit hat die Kette für R_F₂(⟨3,2,11⟩) = 55 keine benannte Lücke mehr. Der Nachtrag selbst ist nicht gegengelesen.
+
+### Fable, Pull Request 1725: `fable-beweisarchitektur.md`
+
+**Ergebnis (übernommen).**
+- **Straffe Verfahren.** Eine Zählidentität r = 6m − |Ω| + (σ₁ + σ₂ + σ₃)/2 zeigt: Bei r = 5m − 1 und |Ω| = m + 1 ist das Verfahren straff, und das ist genau Astras Datensatz, rein binär hergeleitet. Jedes Profil mit g = d = 0 ist straff (A₁₀, A₁₁, A₁₂, D₁₁, B₁₂).
+- **Satz 2, 3.** Jede Relation unter den Rang-zwei-Stellen hat mindestens neun Stellen. Es gibt mindestens zwei unabhängige. Also |Ω| ≥ 14, m ≥ 13. Das ersetzt Astras b ≤ 2, die 42 Rahmen, N ≥ S − 3 und den Maskentest durch eine Aufzählung von 12 s.
+- **Neue Voraussetzung:** R_F₂(⟨3,2,k⟩) = 5k für k < m (Lemma S, Einsetzen). A₉ wird damit logische Voraussetzung von m = 10, m = 10 von m = 11.
+- **Lemma D (Frobenius-Dreh):** u ≥ 3n − k_H. Bei E₁₁ fällt u = 0 damit ohne den Momenttest. Einen kürzeren Gesamtweg für E₁₁ gibt es nicht; C₁₂ bleibt offen.
+- **Kosten (Schätzung):** m = 10 etwa 6–11 statt 9–17 Sitzungen; Bündel A₉ + m = 10 + m = 11 etwa 20–36 statt 23–42.
+- **Gegenkontrolle:** Die binären 79er, 84er und 89er sind straff, ihre kleinsten Relationen haben genau neun Stellen.
+
+**Nachgerechnet (Begleitchat).** Die drei Programme laufen mit Exit 0, die Ausgabe ist zeichengleich mit `lauf.txt`. Hinweis: Sie importieren `gf2.py` aus ihrem Ordner. In einer Umgebung mit `PYTHONSAFEPATH` braucht man dafür `PYTHONPATH` auf den Ordner.
+
+### Opus, Pull Request 1726: `opus-moonshot-a13-f2.md`
+
+**Ergebnis (übernommen).**
+- Astras Abstieg verlängert sich auf m ≤ 13, k ≤ 14. Den weggefallenen Schluss b ≤ 2 ersetzt die Zählung 7b ≤ S ≤ 3k − D. Bis m = 13 gibt es keinen Hilfsfall k > m + 1.
+- **Hauptfall b = 2:** S ≤ 17, der Rahmentest gibt höchstens M = 12, nötig wären 14. Heliums Vermutung M ≤ 11 stimmt bei S = 17 nicht (M = 12), reicht aber.
+- **Ein Restfall bleibt:** b = 1, Farbränge (10, 7, 8), lokaler Überschuss eins in der Zehnerfarbe. Der übertragene Rahmentest schließt ihn nicht aus (`versuche/V-A13-b1-rahmentest.md`).
+- **Negativkontrolle bestanden:** Der binäre 79er steht im Hauptfall mit Gleichheit überall und besteht den Rahmentest (S = 20, M = 18 ≥ 17). Das Argument versagt bei m = 16 nur am Budget.
+- **Für ⟨3,2,13⟩:** Dots 14er-Kerntest ist eine Instanz der Daten bei (13, 14), ohne Astras Rahmeneingänge. Fällt der Restfall, fallen beide gesättigten Profile k = 39; die fünf ungesättigten bleiben.
+
+**Nachgerechnet (Begleitchat).** `ungleichungen.py`, `rahmen.py 17` (reduziert, 42 s), `kontrolle.py` und `rest_b1.py` laufen mit Exit 0. Die Zahlen stimmen mit dem Bericht: Bei S = 17 ist die größte Kapazität 12, nötig 14; die Kontrolle gibt für den 79er b = 2, S = 20, M = 18 und für den 89er M = 21; der Restfall hat 208 Treffer (125 kollinear, 83 nicht kollinear). Den vollen Lauf `rahmen.py 17 --full` (etwa eine Viertelstunde) habe ich nicht zu Ende abgewartet.
+
+**Offen:** Im Pull Request fehlen die Logdateien, auf die der Bericht verweist. Ich lege meine Nachläufe unter den genannten Namen in den Ordner (`ungleichungen.log`, `rahmen.log`, `kontrolle.log`, `rest_b1.log`). `rahmen_full.log` und `astra_neu.log` fehlen weiter.
+
+### Einordnung
+
+- **m = 11 über F₂:** keine benannte Lücke mehr. Vor dem Bündel fehlt eine Gegenlesung von Astras Nachtrag.
+- **m = 10–12, A-Profile:** Es gibt jetzt zwei Wege, Astras Abstieg (zweimal gegengelesen) und Fables kürzeren (ungegengelesen). Für die Einreichung trägt Astras Weg; Fables Weg ist der Kandidat für Lean.
+- **m = 12:** C₁₂ bleibt offen.
+- **m = 13:** A₁₃ bis auf einen Restfall, nicht gegengelesen.
