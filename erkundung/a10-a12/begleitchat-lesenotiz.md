@@ -222,3 +222,18 @@ Die Prosa-Teile aus Astras §§2–4 wären der größte Brocken.
 **Einordnung (Begleitchat).**
 - A₁₁/A₁₂ sind jetzt einmal gegengelesen, A₁₀ zweimal. Für die Einreichung fehlt bei A₁₁/A₁₂ eine zweite Lesung, idealerweise zusammen mit E₁₁ und C₁₂.
 - Heliums Punkt 2 stützt den vorgemerkten A₁₃-Auftrag. Über F₄ gibt es dieses Profil, das ist die eingebaute Negativkontrolle: Ein Test, der allgemein M ≤ 11 zeigt, müsste über F₄ scheitern.
+
+## Nachtrag 20.12. (neunter): E₁₁ und C₁₂ (Astra)
+
+**übernommen (Quelle).** `codex-astra-e11-c12-f2.md` mit Programm (Codex, GPT 6.3 Astra, Pull Request 1703), dazu `versuche/V-E11-C12-pfadraeume.md`.
+
+**Ergebnis (übernommen).** E₁₁ und C₁₂ bleiben über F₂ offen, aber stark eingeengt.
+- **Gemeinsam:** Über ein Kubikbudget fällt k = 10 in beiden Profilen.
+- **E₁₁:** Es bleibt genau ein Datensatz, (k_H, L, u, d_Ω, q_Ω) = (11, 21, 1, 1, 1). Dazu kommen 15 Ω- und 39 Y-Stellen. Der Annullator braucht vier bis sechs verschiedene linke Faktoren auf derselben Fano-Geraden. Der erste Fehler sitzt auf Y an genau einem Punkt.
+- **C₁₂:** Es bleiben (k_H, L) ∈ {(11, 20), (11, 21), (12, 23)}. Hier fehlt die Kopplung der dreizehnten Syzygie mit den Normalenspalten.
+- **Fehlender Schritt.** Astra formuliert einen exakten Resttest ohne Ausgabevariablen. Gesucht sind gemeinsame binäre Eingabezeilen mit Produktrang 5m − 1 und Pfadrang 2m − 1. Gerechnet hat er ihn nicht.
+- **Gescheiterter Ansatz.** Aus Spaltenräumen folgt kein Zeilenraum.
+
+**Nachgerechnet (Begleitchat).** `test.py` läuft in einer Kopie mit Exit 0. Die Ausgabe ist zeichengleich mit `run.log`, abgelegt als `begleitchat-lauf.txt`.
+
+**Einordnung.** Über F₂ gibt es noch keinen klaren Weg zu m = 11 und 12. Bei E₁₁ bleibt aber nur ein einziger Datensatz mit benannter Geometrie, das ist ein guter Ansatzpunkt für einen engen Folgeauftrag. Bei C₁₂ ist der Rest breiter.

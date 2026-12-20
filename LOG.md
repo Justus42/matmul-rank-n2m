@@ -10165,3 +10165,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertster Teil: E₁₁/C₁₂ über F₂, Folgeauftrag an Dot
+
+- **Zurück, Codex (GPT 6.3 Astra), Pull Request 1703:** E₁₁ und C₁₂ bleiben über F₂ offen. E₁₁ ist auf einen Datensatz eingeengt, C₁₂ auf drei. Ein exakter Resttest ist formuliert, aber nicht gerechnet. Programm vom Begleitchat ausgeführt, Ausgabe gleich.
+- **Vergeben, Dot:** `erkundung/a10-a12/auftrag-chatgpt-e11-resttupel.md`, der letzte Datensatz von E₁₁. Der endliche Test aus Dots Rand-25-Bericht §5 ist zurückgestellt, weil das Paket m = 9–12 Vorrang hat.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
