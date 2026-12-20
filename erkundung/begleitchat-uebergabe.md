@@ -293,3 +293,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 19:25:** Justus: Stufe 17 beendet. STATUS.md als Schreibhand nachgeführt (B-044 registriert, auf main). Kein neuer LOG-Teil (Stufen-Eintrag).
 - **20.12., 19:35:** Dot 3215 binärer Schnitt (höchstens 75, kein 74er) abgelegt, teils nachgelaufen; Folgeauftrag 21 Fenster an Dot. LOG-Teil 825 (vergeben), nächster der 826.
 - **20.12., 19:45:** Helium #1748 (README trägt mit Korrekturen) abgelegt; Nacharbeit an Opus nach Merge von #1744. LOG-Teil 826 (vergeben), nächster der 827.
+- **20.12., 19:55:** S18-02 Literaturwache zurück (kein Fund, Abbruchregel 3 greift nicht); pruefvermerke/README.md B-037, B-043, B-044 und STATUS B-037 nachgeführt; S18-01 #1751 wartet auf Actions. Kein neuer LOG-Teil (Stufen-Eintrag).
