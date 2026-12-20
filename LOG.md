@@ -10505,3 +10505,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebenunddreißigster Teil: Dreiernähte in den binären 79ern (Dot)
+
+- **Abgelegt:** Dot `erkundung/moonshots/3215-binaer/chatgpt-3216-dreiernaht.md` (Upload) mit Prüfer unter `dreiernaht-pruefer/`. Keine Dreiernaht mit Verlust 15, Maximum 14; die besten Schnitte geben binäre 65er für ⟨3,2,13⟩.
+- **Nachgerechnet:** `dreier.py` und `brent_unabhaengig.py`, Ausgaben zeichengleich.
+- **Zurück:** Auftrag `chatgpt-3216-dreiernaht`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
