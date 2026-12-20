@@ -1,0 +1,26 @@
+tight case for comparison: m=12 u=0 |Omega|=13 dim B=23
+   |Omega_0|=13 |supp U|>= 0  l=0: b0>=2 excluded; l=1: b0>=4 excluded; l=2: b0>=6 excluded; l=3: b0>=8 excluded; l=4: b0>=10 excluded
+C12, l0=0, u=2: m=12 u=2 |Omega|=17 dim B=21
+   |Omega_0|=15 |supp U|>= 2  l=0: b0>=6 excluded; l=1: b0>=8 excluded; l=2: b0>=10 excluded; l=3: b0>=12 excluded; l=4: b0>=14 excluded
+   |Omega_0|=14 |supp U|>= 3  l=0: b0>=5 excluded; l=1: b0>=6 excluded; l=2: b0>=8 excluded; l=3: b0>=10 excluded; l=4: b0>=12 excluded
+   |Omega_0|=13 |supp U|>= 4  l=0: b0>=4 excluded; l=1: b0>=4 excluded; l=2: b0>=6 excluded; l=3: b0>=8 excluded; l=4: b0>=10 excluded
+   |Omega_0|=12 |supp U|>= 5  l=0: b0>=3 excluded; l=1: b0>=2 excluded; l=2: b0>=4 excluded; l=3: b0>=6 excluded; l=4: b0>=8 excluded
+   |Omega_0|=11 |supp U|>= 6  l=0: b0>=2 excluded; l=1: b0>=1 possible; l=2: b0>=2 excluded; l=3: b0>=4 excluded; l=4: b0>=6 excluded
+   |Omega_0|=10 |supp U|>= 7  l=0: b0>=1 possible; l=1: b0>=0 possible; l=2: b0>=1 possible; l=3: b0>=2 excluded; l=4: b0>=4 excluded
+   |Omega_0|= 9 |supp U|>= 8  l=0: b0>=0 possible; l=1: b0>=0 possible; l=2: b0>=0 possible; l=3: b0>=1 possible; l=4: b0>=2 excluded
+E11, l0=0, u=2 (comparison): m=11 u=2 |Omega|=16 dim B=19
+   |Omega_0|=14 |supp U|>= 2  l=0: b0>=6 excluded; l=1: b0>=8 excluded; l=2: b0>=10 excluded; l=3: b0>=12 excluded; l=4: b0>=14 excluded
+   |Omega_0|=13 |supp U|>= 3  l=0: b0>=5 excluded; l=1: b0>=6 excluded; l=2: b0>=8 excluded; l=3: b0>=10 excluded; l=4: b0>=12 excluded
+   |Omega_0|=12 |supp U|>= 4  l=0: b0>=4 excluded; l=1: b0>=4 excluded; l=2: b0>=6 excluded; l=3: b0>=8 excluded; l=4: b0>=10 excluded
+   |Omega_0|=11 |supp U|>= 5  l=0: b0>=3 excluded; l=1: b0>=2 excluded; l=2: b0>=4 excluded; l=3: b0>=6 excluded; l=4: b0>=8 excluded
+   |Omega_0|=10 |supp U|>= 6  l=0: b0>=2 excluded; l=1: b0>=1 possible; l=2: b0>=2 excluded; l=3: b0>=4 excluded; l=4: b0>=6 excluded
+   |Omega_0|= 9 |supp U|>= 7  l=0: b0>=1 possible; l=1: b0>=0 possible; l=2: b0>=1 possible; l=3: b0>=2 excluded; l=4: b0>=4 excluded
+recheck of (W3) of the earlier report with a quotient rank:
+   W3 3x2x5-r25-hk71.json: codim V0=5 |Omega|=5 ok
+   W3 3x2x6-r30-hk71.json: codim V0=6 |Omega|=6 ok
+   W3 3x2x7-r35-hk71.json: codim V0=7 |Omega|=7 ok
+   W3 3x2x8-r40-hk71.json: codim V0=8 |Omega|=8 ok
+   W3 3x2x16-r79-gf2-binaryTerms16.json: codim V0=17 |Omega|=17 ok
+   W3 3x2x17-r84-gf2-terms17.json: codim V0=18 |Omega|=18 ok
+   W3 3x2x18-r89-gf2-binaryTerms18.json: codim V0=19 |Omega|=19 ok
+all checks passed

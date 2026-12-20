@@ -1,0 +1,22 @@
+6 terms, 6 lines: multisets=46656 pass (G)=0 pass (G)+(S)=0
+7 terms, 7 lines: multisets=279936 pass (G)=0 pass (G)+(S)=0
+7 terms, 6 lines, one double line: multisets=163296 pass (G)=6 pass (G)+(S)=0  [groups=9 comps=1: 6]
+8 terms, 7 lines, one double line: multisets=979776 pass (G)=0 pass (G)+(S)=0
+8 terms, 6 lines, one triple line: multisets=435456 pass (G)=12 pass (G)+(S)=0  [groups=9 comps=1: 12]
+    at most |T|+1 groups: 12, of these with a triangle of two-term groups: 12
+8 terms, 6 lines, two double lines through a point of the omitted line: multisets=571536 pass (G)=474 pass (G)+(S)=0  [groups=9 comps=1: 36, groups=10 comps=1: 120, groups=11 comps=1: 138, groups=11 comps=2: 48, groups=12 comps=1: 84, groups=12 comps=2: 24, groups=12 comps=3: 24]
+    at most |T|+1 groups: 36, of these with a triangle of two-term groups: 36
+8 terms, 6 lines, two double lines forming a triangle with the omitted line: multisets=571536 pass (G)=12 pass (G)+(S)=0  [groups=9 comps=1: 12]
+    at most |T|+1 groups: 12, of these with a triangle of two-term groups: 12
+relations with at most eight terms under (L), (G), (S): 0
+3x2x16-r79-gf2-binaryTerms16.json: minimal relation with 9 terms, lines=6, groups=10, (L)(G)(S)=True
+3x2x16-r79-gf2-binaryTerms16.json: minimal relation with 9 terms, lines=6, groups=10, (L)(G)(S)=True
+3x2x16-r79-gf2-binaryTerms16.json: minimal relation with 16 terms, lines=6, groups=11, (L)(G)(S)=True
+3x2x16-r79-gf2-binaryTerms16.json: m=16 Omega=17 dim Lambda=2 relation sizes=[9, 9, 16]
+3x2x17-r84-gf2-terms17.json: minimal relation with 9 terms, lines=6, groups=10, (L)(G)(S)=True
+3x2x17-r84-gf2-terms17.json: minimal relation with 9 terms, lines=6, groups=10, (L)(G)(S)=True
+3x2x17-r84-gf2-terms17.json: m=17 Omega=18 dim Lambda=2 relation sizes=[9, 9, 18]
+3x2x18-r89-gf2-binaryTerms18.json: minimal relation with 9 terms, lines=6, groups=10, (L)(G)(S)=True
+3x2x18-r89-gf2-binaryTerms18.json: minimal relation with 10 terms, lines=6, groups=11, (L)(G)(S)=True
+3x2x18-r89-gf2-binaryTerms18.json: m=18 Omega=19 dim Lambda=2 relation sizes=[9, 10, 19]
+all checks passed
