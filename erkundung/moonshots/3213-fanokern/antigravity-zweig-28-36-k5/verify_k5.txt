@@ -1,0 +1,36 @@
+=== 1. Elimination of all 5 surviving K=5 profiles (IDs 5, 9, 12, 19, 23) ===
+K=5 profiles total: 24; eliminated by adopted Satz 1: 19; remaining: [5, 9, 12, 19, 23]
+  ID  5: ((4, 2), (4, 2), (5, 1)), d=[9, 9, 8], slacks=[0, 0, 1], slack1=c2 (r=5, k=1): ELIMINATED by Step A (dim(R_2/p_2(U)) = 1 > 0)
+  ID  9: ((2, 3), (5, 1), (6, 1)), d=[11, 8, 7], slacks=[0, 1, 0], slack1=c1 (r=5, k=1): ELIMINATED by Step A (dim(R_1/p_1(U)) = 1 > 0)
+  ID 12: ((3, 2), (4, 2), (6, 1)), d=[10, 9, 7], slacks=[1, 0, 0], slack1=c0 (r=3, k=2): ELIMINATED by Step B (LHS=8 > RHS=7, i.e., k_0=2 > 1)
+  ID 19: ((2, 3), (4, 2), (7, 0)), d=[11, 9, 6], slacks=[0, 0, 1], slack1=c2 (r=7, k=0): ELIMINATED by Step A (dim(R_2/p_2(U)) = 2 > 0)
+  ID 23: ((2, 3), (3, 2), (8, 0)), d=[11, 10, 5], slacks=[0, 1, 0], slack1=c1 (r=3, k=2): ELIMINATED by Step B (LHS=8 > RHS=7, i.e., k_1=2 > 1)
+Summary: Step A eliminates [5, 9, 19]; Step B eliminates [12, 23]. Remaining K=5 profiles: 0 / 24.
+
+=== 2. Direct verification of Satz 1C and Satz 2 on explicit G = H*U models ===
+
+--- Model: m=3 full rank-15 (8/7) (m=3, t=1, r=[1, 1, 1]) ---
+  color 0: d=2, k=0, sigma=1, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0
+  color 1: d=2, k=0, sigma=1, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0
+  color 2: d=2, k=0, sigma=1, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=1<=1
+
+--- Model: m=3 constructZ gadget (m=3, t=1, r=[0, 1, 2]) ---
+  color 0: d=3, k=1, sigma=0, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0 [Satz 1C verified on dim(Z_ker)=0]
+  color 1: d=2, k=0, sigma=1, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0
+  color 2: d=1, k=0, sigma=0, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0 [Satz 1C verified on dim(Z_ker)=1]
+
+--- Model: m=6 Option A r=(1,1,4), k=(1,1,0) (m=6, t=2, r=[1, 1, 4]) ---
+  color 0: d=5, k=1, sigma=1, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0
+  color 1: d=5, k=1, sigma=1, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0
+  color 2: d=2, k=0, sigma=0, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0 [Satz 1C verified on dim(Z_ker)=2]
+
+--- Model: m=6 Option B r=(2,1,3), k=(1,1,0) [slack-0 with Z_0^ker != 0] (m=6, t=2, r=[2, 1, 3]) ---
+  color 0: d=4, k=1, sigma=0, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0 [Satz 1C verified on dim(Z_ker)=1]
+  color 1: d=5, k=1, sigma=1, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0
+  color 2: d=3, k=0, sigma=1, r_Theta=0, dim(y cap W_half)=0, n0+n1+n2+2r=0<=0
+
+=== 3. F_3 counterexample to the 3-summand equivalence of Satz 2 ===
+  Verified over F_3: N_Z = span{(1,0,1,1), (0,0,1,2)} has N_0=N_1=N_2=N_3={0},
+  yet b=(1, 0, 1, 1) satisfies Phi_0(b)=(1, 0, 1, 1) in N_Z, Phi_1(b)=(0, 0, 1, 2) in N_Z, and b in N_Z.
+
+ALL CHECKS PASSED.
