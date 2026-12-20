@@ -10,7 +10,7 @@ Zwei Berichte von Neon (Antigravity) zum festen Fano-Zweig 28/36 eines hypotheti
 - `erkundung/moonshots/3213-fanokern/antigravity-ungesaettigte-profile.md`: Satz 1 (§2.1, d_j ≥ 5 + 2k_j) und Satz 1B (§2.3, Starrheit bei Schlupf 0). Nur diese beiden; Ansatz 2 (§3) ist nicht Gegenstand.
 - `erkundung/moonshots/3213-fanokern/antigravity-zweig-28-36-k5.md`: Satz 1C (§2.1) und Satz 2, dazu die Anwendung auf die Profile ID 5, 9, 12, 19, 23.
 
-Behauptet wird zusammen: Alle 24 Profile mit K = 5 aus `zweig-28-36-pruefer/profile.csv` sind leer, dazu 3 der 24 Profile mit K ≤ 4 (zusammen 27 nach Satz 1). Eingänge, die Neon übernimmt (`chatgpt-3213-zweig-28-36.md` §1, `chatgpt-3213-ausgabequotient.md`, `chatgpt-3213-rand25-normalzeilen.md`), sind nicht Gegenstand; prüfe aber, ob Neon sie richtig wiedergibt und nur benutzt, was dort steht.
+Behauptet wird zusammen: Alle 24 Profile mit K = 5 aus `zweig-28-36-pruefer/profile.csv` sind leer, dazu nach Satz 1 acht der 24 Profile mit K ≤ 4 (Satz 1 allein leert 27 der 48). Eingänge, die Neon übernimmt (`chatgpt-3213-zweig-28-36.md` §1, `chatgpt-3213-ausgabequotient.md`, `chatgpt-3213-rand25-normalzeilen.md`), sind nicht Gegenstand; prüfe aber, ob Neon sie richtig wiedergibt und nur benutzt, was dort steht.
 
 Programme: `antigravity-ungesaettigte-profile/verify_28_36.py` und `antigravity-zweig-28-36-k5/verify_k5.py`. Sie rechnen Profilarithmetik und kleine Modelle nach, nicht die Herleitungen.
 
