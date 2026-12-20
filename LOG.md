@@ -10362,3 +10362,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md` (außer im gestapelten Pull Request zu Protokoll 0.22), `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Stufe 18, Start
+
+- **Startnachricht von Justus:** „Start Stufe 18“ (20.12.2026, 19:03 MEZ = 18:03 UTC). Protokoll 0.22 liegt auf `main` (Pull Request 1741, enthalten in 1742, Merge `38f765f`).
+- **Sammelzweig** `stufe18` aus `main` bei `38f765f` angelegt (Begleitchat).
+- **Erster Auftrag S18-01** (Claude Code, Opus): Portierung des A₉-Pakets, Aussagen- und Lösungsdatei, Comparator- und Palomar-Konfiguration, Workflows, Befund zu 5.2 für die Obergrenze. Datei `erkundung/stufe18/s18-01-auftrag-portierung.md`.
+- **Verbrauch:** 0 von 6 Claude-Code-Sitzungen, 0 Fremdmodell-Anfragen.
+- **Nachgeführt:** `STATUS.md` (Begleitchat als Schreibhand), Übergabe.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertdreiundzwanzigster Teil: Lemma B (Dot) zurück; Literaturwache der Stufe 18 vergeben
+
+- **Abgelegt:** Dot `chatgpt-c12-lemma-b.md` (Upload, mit Programm). Bei e = 1 fallen zwei von fünf Bahnen; e = 0 ohne Ausschluss.
+- **Nachgerechnet:** Programm vom Begleitchat ausgeführt, Ausgabe gleich.
+- **Vergeben (Stufe 18), ChatGPT in eigenem Chat:** `erkundung/stufe18/s18-02-auftrag-literaturwache.md`. Den Bericht überträgt eine spätere Claude-Code-Sitzung der Stufe nach `lit/WACHE.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (einundzwanzigster Nachtrag), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
