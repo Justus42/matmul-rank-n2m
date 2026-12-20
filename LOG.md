@@ -10214,3 +10214,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfter Teil: C₁₂-Resttest
+
+- **Zurück, Claude Code (Opus), Pull Request 1712:** Astras Resttest ist korrekt, aber er ist das volle Problem (≈ 2^91 linke Bahnen; der SAT-Löser scheitert schon bei m = 2). Nicht rechenbar. Nötig ist ein Strukturlemma nach dem Muster von Dots E₁₁-Ausschluss. `kriterium.py` und `groesse.py` vom Begleitchat ausgeführt, Ausgaben gleich.
+- **Lage:** Astra ist für eine Stunde im Nutzungslimit (Dreiwurzelfall läuft weiter), Dot ist anderweitig eingesetzt.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
