@@ -10002,3 +10002,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (vier Aufträge), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertzweiundachtzigster Teil: Heliums Gegenlesung zu projektiver Fassung und Kommutator; Atlas-Gerüst
+
+- **Zurück, Antigravity (Gemini 4 Helium), Pull Request 1671:** Gegenlesung der projektiven Schnittgeraden (§2) und des projektiven Kommutators (§1). Alle vier Prüfpunkte tragen. Der Tensortest über F₄ für (2,2) und m = 85 ergibt 424 Produkte, und der volle Tensor stimmt.
+- **Nachgerechnet:** Der Begleitchat hat Heliums F₄-Prüfer ausgeführt; das Ergebnis wird reproduziert. Lesenotiz Nachtrag dreiundzwanzig.
+- **stand.yml:** neuer Eintrag `schnittgeraden-projektiv-fq` (gegengelesen von Helium); `projektiver-kommutator-fq` jetzt gegengelesen; Auftrag `antigravity-gegenlesung-projektiv-kommutator` zurück.
+- **Eingegangen, Dot:** Gerüst für einen Schrankenatlas (Ranglandkarte, Belegregister, Forschungsansicht), abgelegt als `erkundung/atlas/chatgpt-schrankenatlas-geruest.md`. Die Einordnung folgt in der Antwort an Justus.
+- **Nachgeführt:** Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
