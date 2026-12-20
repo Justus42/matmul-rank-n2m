@@ -332,3 +332,17 @@ Oben liegt jeweils Astras n + p + O(1/q). Alles ist gegengelesen.
 - Das ist eine Reproduktion mit Dots eigenen Programmen, keine unabhängige Nachrechnung.
 
 **Einordnung.** Ein Negativbefund für lokale Suche am 482er. Die übertragbare Methode ist der Dreischritt Ausgabe-Matroid → Paargraph → gemeinsame Nebenklasse.
+
+## Nachtrag 20.12. (dreiundzwanzigster): Helium zu projektiven Schnittgeraden und Kommutator
+
+**übernommen (Quelle).** `antigravity-gegenlesung-projektiv-kommutator.md` (Antigravity, Gemini 4 Helium, Pull Request 1671).
+
+**Befund.** Alle vier Prüfpunkte tragen:
+- **Projektive Schnittgeraden (P):** Punkt im Unendlichen, duale Basis und Zählung C(k, h−1) mit k = q + 1. Daraus folgt die Steigung ≤ n + p + h/(q−h+2) für q ≥ h − 1. Kleinproben über F₂ und F₄.
+- **Kommutator, Identität (1):** Die Trennung der beiden Quotienten ist sauber.
+- **Kommutator, projektive Auswertung:** Der Ursprung bei q = 3 ist richtig behandelt, und die U_e-Bilder haben Dimension N_{s−1}.
+- **Kommutator über F₄:** Für (2,2) und m = 85 gilt R = 424 = 4·85 + 4·21. Der volle Tensor stimmt.
+
+**Nachgerechnet (Begleitchat).** Ich habe Heliums Prüfprogramm aus dem Anhang ausgeführt. Ergebnis: R = 424, Randprodukte 84, 115.600 Koeffizienten ohne Abweichung, U_e-Dimensionen je 21. Damit ist der Kommutator jetzt auch über einer echten Primzahlpotenz geprüft.
+
+**Einordnung.** Beide Konstruktionen der Konstanten-Note sind gegengelesen. Vor einer Einreichung fehlen noch die laufende GDR-Prüfung auf Vorwegnahme beim Kommutator und die maßgebliche Literaturwache durch ChatGPT. Dort muss auch BCS Kap. 15 und 18 im Volltext geprüft werden.
