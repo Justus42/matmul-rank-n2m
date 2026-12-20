@@ -10055,3 +10055,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsiebenundachtzigster Teil: bewertete Flip-Suche
+
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-flip-bewertung.md`. Die Anregung kam von Dot nach arXiv:2612.14593: Flip-Suche mit Bewertung gegen Zufall. Gemessen wird zuerst an Zielen, die es sicher gibt; der binäre 49er für ⟨3,2,10⟩ kommt erst danach. Der Auftrag läuft neben den A₁₀-Aufträgen.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
