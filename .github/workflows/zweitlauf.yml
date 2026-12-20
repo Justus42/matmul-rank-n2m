@@ -136,7 +136,9 @@ jobs:
   zweitlauf:
     name: Fresh build, lean4checker, axioms
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    # S18-01: raised from 150 to 210 minutes. With the stage-18 steps the job ran into the limit
+    # of 150 minutes during `leanchecker --fresh` on MatMulRank.SolutionRankNine (run 50662487900).
+    timeout-minutes: 210
     defaults:
       run:
         shell: bash
