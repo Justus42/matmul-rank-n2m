@@ -10445,3 +10445,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertdreißigster Teil: Zweig 28/36 des binären Dreizehners (Dot)
+
+- **Abgelegt:** Dot `erkundung/moonshots/3213-fanokern/chatgpt-3213-zweig-28-36.md` (Upload) mit Prüfer unter `zweig-28-36-pruefer/` (ohne die 24 SMT-Dateien, 20 MB, die `models.py` neu erzeugt). Kein Profil ausgeschieden, kein 64er; Abbruchregel erreicht.
+- **Nachgerechnet:** `normal.py` und `gadgets.py --spare`, Ausgaben gleich.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (fünfter Nachtrag vom 20.12.), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

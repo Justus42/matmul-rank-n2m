@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T21:00+01:00"
+stand: "2026-12-20T21:10+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -183,7 +183,7 @@ ketten:
 
 auftraege:
   - { id: fable-c12-neuer-ansatz, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "C₁₂ über F₂: globaler oder struktureller Ausschluss statt Restliste", datei: "erkundung/a10-a12/auftrag-fable-c12-neuer-ansatz.md", status: vergeben, seit: "2026-12-20" }
-  - { id: chatgpt-3213-zweig-28-36, an: ChatGPT, modell: "Dot", gegenstand: "Binärer Dreizehner: festen Fano-Zweig 28/36 (δ = 10, t = 5) mit dem Ausgabequotienten entscheiden", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-3213-zweig-28-36.md", status: vergeben, seit: "2026-12-20" }
+  - { id: chatgpt-3213-zweig-28-36, an: ChatGPT, modell: "Dot", gegenstand: "Binärer Dreizehner: festen Fano-Zweig 28/36 (δ = 10, t = 5) mit dem Ausgabequotienten entscheiden", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-3213-zweig-28-36.md", status: zurueck, seit: "2026-12-20", hinweis: "Bericht als Upload: kein Profil ausgeschieden, kein 64er; Abbruchregel erreicht" }
   - { id: chatgpt-3215-fenster, an: ChatGPT, modell: "Dot", gegenstand: "Binärer 74er für ⟨3,2,15⟩: Faktorrealisierung in den 21 Fenstern der Dimension 5", datei: "erkundung/moonshots/3215-binaer/auftrag-chatgpt-3215-fenster.md", status: zurueck, seit: "2026-12-20", hinweis: "Bericht als Upload, abgelegt" }
   - { id: s18-02-literaturwache, an: ChatGPT, modell: "eigener Chat", gegenstand: "Stufe 18: Literaturwache nach Abschnitt 7 mit Zusatzfrage zu R(⟨3,2,9⟩) ≥ 45", datei: "erkundung/stufe18/s18-02-auftrag-literaturwache.md", status: zurueck, seit: "2026-12-20", hinweis: "Bericht erkundung/stufe18/s18-02-literaturwache.md: kein Fund ≥ 45, Abbruchregel 3 greift nicht" }
   - { id: s18-01-portierung, an: "Claude Code", modell: "Opus", gegenstand: "Stufe 18: Portierung des A₉-Pakets, Aussagen- und Lösungsdatei, Comparator, Workflows", datei: "erkundung/stufe18/s18-01-auftrag-portierung.md", status: vergeben, seit: "2026-12-20" }
