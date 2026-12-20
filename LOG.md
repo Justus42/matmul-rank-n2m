@@ -10379,3 +10379,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (einundzwanzigster Nachtrag), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertvierundzwanzigster Teil: README-Neufassung zurück, Gegenlesung vergeben
+
+- **Zurück:** Opus, Pull Request 1744 (`README.md` neu, 108 Zeilen; `ergebnisse/einzelheiten-lean.md` neu). Merge erst nach der Gegenlesung.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/readme/auftrag-antigravity-gegenlesung-readme.md`.
+- **Hinweis aus Pull Request 1744:** `STATUS.md` führt B-044 noch nicht als eingereicht und auf `main`.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
