@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-20T15:45+01:00"
+stand: "2026-12-20T15:55+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -380,6 +380,7 @@ auftraege:
   - { id: dot-e11-resttupel, an: "ChatGPT", modell: "Abo", gegenstand: "E₁₁ über F₂: der letzte Datensatz (11, 21, 1, 1, 1)", datei: "erkundung/a10-a12/auftrag-chatgpt-e11-resttupel.md", status: zurueck, seit: "2026-12-20", hinweis: "letzter E₁₁-Datensatz leer; damit (bedingt) R_F₂(⟨3,2,11⟩) = 55" }
   - { id: codex-astra-dreiwurzel, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "A₁₀ im Dreiwurzelfall über beliebigem Körper", datei: "erkundung/a10-a12/auftrag-codex-astra-dreiwurzel.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1721: Zwischenfall ≤ 7 Y-Punkte fällt; allgemein ab acht Punkten offen" }
   - { id: fable-beweisarchitektur, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Kürzeste tragfähige Beweisarchitektur für R_F₂(⟨3,2,m⟩) = 5m, m = 10–12, mit Blick auf Lean", datei: "erkundung/a10-a12/auftrag-fable-beweisarchitektur.md", status: vergeben, seit: "2026-12-20", hinweis: "vorbereitet; Start nach Entscheidung von Justus" }
+  - { id: opus-moonshot-a13-f2, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Moonshot: A₁₃ über F₂ mit verlängertem Abstieg; Negativkontrolle an binären 79ern (m = 16)", datei: "erkundung/a10-a12/auftrag-opus-moonshot-a13-f2.md", status: vergeben, seit: "2026-12-20" }
   - { id: codex-astra-e11-u2-luecke, an: "Codex", modell: "GPT 6.3 Astra, Reasoning medium", gegenstand: "E₁₁ über F₂: Lücke E.6 im Zweig u = 2 schließen, E.7 und §5 prüfen", datei: "erkundung/a10-a12/auftrag-codex-astra-e11-u2-luecke.md", status: vergeben, seit: "2026-12-20", hinweis: "vorbereitet; Start nach Entscheidung von Justus" }
   - { id: opus-gegenlesung-m11, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung der Kette zu ⟨3,2,11⟩ über F₂ (Reduktion, A₁₁, E₁₁ in drei Stufen)", datei: "erkundung/a10-a12/auftrag-opus-gegenlesung-m11.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1720: kein falscher Schritt; Lücke E.6 in Astras E₁₁-Bericht §4 (u = 2) offen" }
   - { id: antigravity-c12-reste, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "C₁₂ über F₂: die Reste nach Dots E₁₁-Hebel", datei: "erkundung/a10-a12/auftrag-antigravity-c12-reste.md", status: zurueck, seit: "2026-12-20", hinweis: "Pull Request 1719: mehrere Unterzweige fallen, C₁₂ nicht geschlossen" }
