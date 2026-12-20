@@ -109,3 +109,24 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - §4: Verkleben bei vier ausgelassenen Geraden, lokaler Kern genau zweidimensional, Farbtest;
   - §2: das neue L = 17-Argument und die Rückführung der Pfadargumente auf binäre Werte (BJBᵀ = det(B)J).
 - Dots Kartenblätter und Fables Hilfssätze braucht diese Kette nicht. Sie können warten.
+
+## Nachtrag 20.12. (vierter): Helium-Gegenlesung von Astras Farbzerlegung
+
+**übernommen (Quelle).** `antigravity-gegenlesung-farben.md` (Antigravity, Gemini 4 Helium, Pull Request 1688). Gegenstand sind Astras §§2–4 und 6, die Eingänge aus §2 setzt der Bericht voraus.
+
+**Urteil (übernommen).**
+- Alle Schritte tragen, zwei Lücken sind schließbar. Helium schließt beide selbst.
+  - **§3, Sonderfall β = ∞.** Er widerspricht sofort der Ungleichung 11 ≤ 3w_c − d_c.
+  - **§3, Geradenlage-Lemma.** Für nicht binäre P ist es falsch, Helium gibt ein Gegenbeispiel über F₄. Es wird aber nur an Fano-Punkten angewandt, und dort trägt es.
+- Das Programm läuft bei Helium zeichengleich, die Codierung von §4 ist bestätigt.
+- Die drei Muster, die bis zuletzt überleben, scheitern alle an der letzten einfachen Geraden.
+
+**Teil 2 (vermutet).**
+1. Der lokale Farbtest lässt sich schärfen. Für A₁₀ ist das unnötig, für A₁₁ vielleicht nützlich.
+2. Der Schlussschritt lässt sich wohl durch eine kurze Fallunterscheidung ersetzen. Das wäre günstig für Lean.
+3. Das Hauptrisiko liegt jetzt bei den Eingängen aus §2 (AF (26), Skalarrückführung, Reduktion auf A₁₀).
+
+**Einordnung (Begleitchat).**
+- Die neue Maschine hat eine erste, anbieterunabhängige Gegenlesung bestanden.
+- Die zweite Hälfte der Kette, also die Eingänge und die Profilreduktion, liegt bei Opus (`opus-gegenlesung-f2-kette`).
+- Heliums Schließung der Fano-Lücke sollte Opus mitprüfen.
