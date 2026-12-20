@@ -10044,3 +10044,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, siebenhundertsechsundachtzigster Teil: Aufträge zu A₁₀
+
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-binaerer-schritt-m10-12.md`. Gilt der binäre Frobenius-Schritt bei m = 10–12, und welche Restprofile bleiben über F₂? Diese Prüfung kommt zuerst.
+- **Vergeben, Claude Code (Fable, Effort high):** `erkundung/a10-a12/auftrag-fable-a10-nichtinzidenz.md`. Nichtinzidenz bei A₁₀; unabhängig vom Opus-Auftrag.
+- **Vergeben, Codex (GPT 6.3 Astra, Reasoning medium):** `erkundung/a10-a12/auftrag-codex-astra-a10-f2-aufzaehlung.md`. Endliche Aufzählung über F₂ mit Positivkontrolle. Start erst nach dem Opus-Bericht.
+- **Vergeben, ChatGPT:** `erkundung/a10-a12/auftrag-chatgpt-a10-f2-binaer.md`. Welche Blätter leeren binäre Faktoren? Start erst nach dem Opus-Bericht.
+- **Zurückgestellt:** `dot-3213-rand25-luecke`, noch nicht weitergegeben.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
