@@ -10346,3 +10346,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz (zwanzigster Nachtrag), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthunderteinundzwanzigster Teil: Protokoll 0.22 und CLAUDE.md für Stufe 18
+
+- **Anweisung von Justus (18:43 MEZ, im Wortlaut „Schreibe das Protokoll für 0.22 und Claude.md“).**
+- **Geändert:** `PROTOKOLL.md` (Version 0.22: Abschnitt 3 mit Stufe 18 und Stufenwechsel, Abschnitt 4 Rollen in Stufe 18, Abschnitt 11.4) und `CLAUDE.md` (Regeln 2, 3, 4, 6, 14 und Orchestrator-Absatz). Grundlage: `erkundung/stufe18-protokollentwurf.md`. Abschnitt 5 unverändert.
+- **Nachgeführt:** Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
