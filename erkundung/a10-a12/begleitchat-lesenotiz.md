@@ -130,3 +130,15 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - Die neue Maschine hat eine erste, anbieterunabhängige Gegenlesung bestanden.
 - Die zweite Hälfte der Kette, also die Eingänge und die Profilreduktion, liegt bei Opus (`opus-gegenlesung-f2-kette`).
 - Heliums Schließung der Fano-Lücke sollte Opus mitprüfen.
+
+## Nachtrag 20.12. (fünfter): bewertete Flip-Suche (Opus)
+
+**übernommen (Quelle).** `opus-flip-bewertung.md` mit Programmen, Logs und Treffern (Claude Code, Opus, Pull Request 1690), dazu `versuche/V-FB-flip-bewertung.md`.
+
+**Ergebnis (übernommen, gerechnet).** Keines der billigen Maße trifft bei gleicher Zeit öfter oder schneller als der Zufall. Gemessen wurde an fünf bekannten Zielen, von m = 4 bis zum schweren Ziel HK-65 → 64 über GF(3). Die Bewertung kostet das Zweieinhalb- bis Dreieinhalbfache an Durchsatz. Das Tor ist nicht bestanden, deshalb fand kein Lauf auf 49 statt.
+
+**Nebenbefund.** Auch über F₂ findet die Zufallssuche vom Hopcroft–Kerr-Start aus keinen Algorithmus eine Stufe tiefer (m = 16, HK-80 → 79). Aus einem aufgeblähten 81er findet sie ihn. Flip-Negativbefunde bleiben damit ohne Aussagekraft.
+
+**Nicht nachgerechnet (Begleitchat).** Die Läufe dauern zusammen etwa eine Stunde. Ich habe nur den Bericht gelesen, die Logs und Treffer liegen bei.
+
+**Einordnung.** Ein sauberer Negativbefund. Für den 49er ist er inzwischen ohnehin überholt: Astras Ausschluss von A₁₀ über F₂ macht eine Suche dort überflüssig, falls er die Gegenlesung besteht. Tabu-Varianten oder gelernte Bewertungen wären ein eigenes Werkzeugthema, nichts für jetzt.

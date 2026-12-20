@@ -1,0 +1,7 @@
+start /home/user/matmul-rank-n2m/erkundung/a10-a12/opus-flip-bewertung/start/m4-gf2-hk4.txt m=4 P=2 r=24 violated=0 seed=3 K=1 B=4 S=1
+after initial sweep r=24
+[0.0s] new best r=23 (flips 14288, plus 0) violated=0
+[0.0s] new best r=22 (flips 16402, plus 0) violated=0
+[0.0s] new best r=21 (flips 31107, plus 0) violated=0
+[0.0s] new best r=20 (flips 46919, plus 0) violated=0
+end: start=24 best=20 flips=46919 plus=0 reductions=4 restarts=0 time=0.0s rate=2606704/s

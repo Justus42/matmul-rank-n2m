@@ -1,0 +1,12 @@
+start /home/user/matmul-rank-n2m/erkundung/a10-a12/opus-flip-bewertung/start/m16-gf2-4x4.txt m=16 P=2 r=80 violated=0 seed=2 K=1 B=4 S=1
+after initial sweep r=80
+[60s] r=83 best=80 flips=120730086 plus=357 red=300 restarts=18 violated=0
+[120s] r=83 best=80 flips=248047688 plus=906 red=792 restarts=37 violated=0
+[180s] r=82 best=80 flips=364589874 plus=1323 red=1156 restarts=55 violated=0
+[240s] r=83 best=80 flips=492213178 plus=1752 red=1527 restarts=74 violated=0
+[300s] r=83 best=80 flips=625792683 plus=2316 red=2032 restarts=94 violated=0
+[360s] r=83 best=80 flips=760260486 plus=2798 red=2454 restarts=114 violated=0
+[420s] r=83 best=80 flips=894487978 plus=3294 red=2887 restarts=135 violated=0
+[480s] r=83 best=80 flips=1028660523 plus=3877 red=3410 restarts=155 violated=0
+[540s] r=83 best=80 flips=1157272161 plus=4348 red=3824 restarts=174 violated=0
+end: start=80 best=80 flips=1275789040 plus=4807 reductions=4229 restarts=192 time=600.1s rate=2126035/s

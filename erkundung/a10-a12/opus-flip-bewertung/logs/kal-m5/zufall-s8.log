@@ -1,0 +1,8 @@
+start /home/user/matmul-rank-n2m/erkundung/a10-a12/opus-flip-bewertung/start/m5-gf2-hk5.txt m=5 P=2 r=30 violated=0 seed=8 K=1 B=4 S=1
+after initial sweep r=30
+[0.1s] new best r=29 (flips 147056, plus 1) violated=0
+[0.1s] new best r=28 (flips 150567, plus 1) violated=0
+[0.1s] new best r=27 (flips 188869, plus 1) violated=0
+[0.1s] new best r=26 (flips 194193, plus 1) violated=0
+[1.6s] new best r=25 (flips 3764907, plus 70) violated=0
+end: start=30 best=25 flips=3764907 plus=70 reductions=75 restarts=0 time=1.6s rate=2426681/s
