@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **788.**, der nächste der **789.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **789.**, der nächste der **790.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -253,3 +253,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 09:50:** Vier A₁₀-Aufträge vergeben: Opus (binärer Schritt bei m = 10–12, zuerst), Fable (Nichtinzidenz, sofort), Astra medium und Dot (A₁₀ über F₂, nach Opus). Dots Rand-25-Auftrag zurückgestellt. LOG-Teil 786 (vergeben), nächster der 787.
 - **20.12., 09:40:** Opus-Auftrag bewertete Flip-Suche vergeben, zuerst Positivkontrollen an bekannten Zielen, dann ggf. binärer 49er für ⟨3,2,10⟩. LOG-Teil 787 (vergeben), nächster der 788.
 - **20.12., 10:15:** Opus #1682 (binärer Schritt gilt bei m = 10–12; über F₂ nur A₁₀ L = 18 u. a.) und Fable #1683 (kein Durchbruch bei (f), Neuordnung nach Defektträger, Programme reproduziert) abgelegt; Astra- und Dot-Auftrag startklar. LOG-Teil 788 (vergeben), nächster der 789.
+- **20.12., 10:30:** Dots binäre Kartenblätter (Fano-Reduktion: reguläre Blätter leer; Rest singulärer Dreipunktzweig + Nichtinzidenz) abgelegt, Filterprüfer reproduziert; Filter an Astra. LOG-Teil 789 (vergeben), nächster der 790.
