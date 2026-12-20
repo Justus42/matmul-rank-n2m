@@ -1,0 +1,11 @@
+delta 10 (g,t,e,s_min) [(10, 5, 0, 5)]
+delta 11 (g,t,e,s_min) [(11, 4, 0, 4), (11, 5, 0, 5)]
+delta 12 (g,t,e,s_min) [(12, 3, 0, 3), (12, 4, 0, 4), (12, 5, 1, 3), (12, 6, 1, 4)]
+m=3 full rank-15 decomposition; mixed normal contributions cancel.
+m=13 partial (37, 11, 4) residual output rank 26
+m=13 partial (38, 12, 3) residual output rank 26
+m=13 partial (38, 12, 4) residual output rank 26
+S 26 rank1 span in S 14
+no nonzero coset shared by 12 left directions
+S 26 rank1 span in S 8
+S 26 rank1 span in S 14
