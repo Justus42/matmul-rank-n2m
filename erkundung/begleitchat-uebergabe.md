@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **818.**, der nächste der **819.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **819.**, der nächste der **820.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -283,3 +283,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 18:35:** Helium #1730 (Gegenlesung Beweisarchitektur: trägt mit Präzisierungen) abgelegt. LOG-Teil 816 (vergeben), nächster der 817.
 - **20.12., 18:45:** Dot A₁₃-Restfall (leer) und Opus #1733 (E.6-Nachtrag trägt) abgelegt, Programme reproduziert. LOG-Teil 817 (vergeben), nächster der 818.
 - **20.12., 18:45:** Justus: A₉ allein einreichen, F₂ als eigener späterer Eintrag. Entwurf Stufe 18 (`erkundung/stufe18-protokollentwurf.md`, Version 0.22) geschrieben. LOG-Teil 818 (vergeben), nächster der 819.
+- **20.12., 18:35:** Justus gibt Merge `stufe17` → `main` frei; PR 1738 angelegt (Checks grün, kein Konflikt). #1205 für Stufe 18 nicht nötig. LOG-Teil 819 (vergeben), nächster der 820.

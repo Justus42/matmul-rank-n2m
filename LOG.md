@@ -10327,3 +10327,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertneunzehnter Teil: Freigabe zum Merge des Sammelzweigs der Stufe 17
+
+- **Freigabe von Justus (18:31 MEZ, im Wortlaut „Stufe 17 können wir eigentlich nach Main mergen“):** Merge von `stufe17` nach `main`.
+- **Angelegt:** Pull Request 1738 (`stufe17` nach `main`, Kopf `8b2ee02`, Einreichungs-Commit). Alle Checks auf diesem Commit success, `git merge-tree` gegen `main` ohne Konflikt. Merge durch Justus.
+- **Pull Request 1205** (berichtigte Palomar-YAML zu B-043, Entwurf vom 15.12., abgebrochen wegen fehlender `module`-Köpfe): für Stufe 18 nicht nötig; Entscheidung bei Justus.
+- **Nicht nachgeführt:** README- und `ergebnisse`-Zeilen zu B-044, `STATUS.md`.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
