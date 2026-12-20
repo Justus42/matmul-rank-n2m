@@ -1,0 +1,46 @@
+# Laeufe am Lesestand e3c0dc710b09ab6e6bb253f65ea8620325da0117, python3 -I <datei>
+
+## ungleichungen.py
+m=8 k=9 triples=1 max_defect=0
+m=8 k=10 triples=1 max_defect=0
+m=8 k=11 triples=0 max_defect=None
+m=8 k=12 triples=0 max_defect=None
+m=8 k=13 triples=0 max_defect=None
+m=9 k=10 triples=4 max_defect=1
+m=9 k=11 triples=0 max_defect=None
+m=9 k=12 triples=0 max_defect=None
+m=9 k=13 triples=0 max_defect=None
+m=10 k=11 triples=2 max_defect=1
+m=10 k=12 triples=2 max_defect=0
+m=10 k=13 triples=0 max_defect=None
+m=11 k=12 triples=7 max_defect=2
+m=11 k=13 triples=1 max_defect=0
+m=12 k=13 triples=4 max_defect=1
+b' 2 minimal rank sum 11
+b' 3 minimal rank sum 14
+m=11 s=0 profile (v,g,d,e,h*,n,s)= (3, 0, 0, 0, 3, 3, 0) 
+m=11 s=0 profile (v,g,d,e,h*,n,s)= (4, 0, 0, 1, 0, 4, 0) d=0 and 3n>m (falls)
+m=11 s=0 profile (v,g,d,e,h*,n,s)= (4, 0, 1, 0, 0, 4, 0) 
+m=11 s=0 profile (v,g,d,e,h*,n,s)= (4, 1, 0, 0, 1, 4, 0) d=0 and 3n>m (falls)
+ceil(165*11/34) = 54
+
+## a11_rahmen.py (Laufzeit ca. 85 s)
+local types: {2: 21, 3: 42, 4: 30}
+S=14 budget 2^7: assignments 0 capacities [] needed >= 11
+S=15 one point 3: assignments 1008 capacities [11] needed >= 12
+
+## e11_ebene.py
+constraint rank 13 kernel dim 5
+expected generators satisfy constraints: True ; their rank 5
+
+## e11_projektion.py
+inactive tuples 106 span rank 12 with targets 15
+nonzero split quadrics 6
+triples 216 patterns (active, rank, missing) [((0, 12, 3), 87), ((1, 13, 3), 96), ((2, 14, 2), 33)]
+surviving triples 0
+
+## Fremde Programme neu ausgefuehrt, Ausgabe gegen die abgelegte Ausgabe verglichen (diff)
+codex-astra-a11-a12-f2/test.py              -> zeichengleich mit run.log (ca. 4 s)
+codex-astra-e11-c12-f2/test.py              -> zeichengleich mit run.log (ca. 4 s)
+chatgpt-e11-f2-fano-gram-filtern/e11-fano-gram.py -> zeichengleich mit begleitchat-lauf.txt (ca. 15 s)
+chatgpt-e11-f2-letzter-datensatz/e11-letzter-datensatz-pruefer.py -> zeichengleich mit begleitchat-lauf.txt (unter 1 s)

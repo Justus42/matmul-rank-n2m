@@ -1,0 +1,7 @@
+# V-A10 – Knotenbudget ohne Geraden
+
+- **Ziel (übernommen)** ist der allgemeine Ausschluss im [Dreiwurzelauftrag](../erkundung/a10-a12/auftrag-codex-astra-dreiwurzel.md), außerhalb der Stufen.
+- **Idee (hergeleitet)** war, den Trägertest aus [§4](../erkundung/a10-a12/codex-astra-dreiwurzel.md) durch reine Dimensionszählung zu Ende zu führen. Für N aktive Knoten und M vom Rang eins gilt 2N−M ≤ 14. Zugleich darf keine Richtung mehr als N−8 Rang-eins-Knoten auslassen.
+- **Hindernis (hergeleitet)** ist das folgende Zahlenbeispiel. In jeder Sechserfarbe wähle die drei Tripel (t,d,r) gleich (2,1,1), (4,2,2), (5,3,2), in der Siebenerfarbe (3,2,1), (3,2,1), (5,3,2). Hier bezeichnet r den Einschränkungsrang. Die t summieren sich jeweils zu elf, t ≤ 2d und r = t−d. Damit N = 9, M = 4. Bei vier verschiedenen Annullatoren bleiben jeder Richtung mindestens acht Knoten. Selbst gemeinsame Stellenklassen sind auf dieser Ebene möglich. Nenne die elf Funktionale nach ihren projektiven Klassen A A B B C C C D D D E. In den beiden ersten Farben gruppiere sie als AA | BCCD | BCDDE und BB | ACDD | ACCDE, in der letzten als CCC | DDD | AABBE. Das ist nur eine Partition je Farbe. Sie enthält weder Geradengleichungen noch Quotientenklassen.
+- **Folgerung (hergeleitet)** ist, dass diese Zahlenbedingungen allein den Rest nicht ausschließen. Insbesondere wäre aus der Gleichheit der lokalen Ränge mit den Kerndimensionen allein kein Widerspruch abzulesen.
+- **Runde und Datum (übernommen aus dem Auftrag und der Laufumgebung)** sind codex-astra-dreiwurzel, 20.12.2026.
