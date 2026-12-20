@@ -203,3 +203,17 @@ Die Prosalemmata prüft das Programm nicht. Gegenlesen muss man nach Dots eigene
 **Nachgerechnet (Begleitchat).** `verify_28_36.py` läuft mit Exit 0, die Ausgabe ist zeichengleich mit `verify_28_36.txt`.
 
 **Einordnung.** Der erste echte Fortschritt im Zweig 28/36: Mehr als die Hälfte der Profile fällt mit einer einfachen Bilanz. Die Herleitung von Satz 1 ist kurz und sollte gegengelesen werden, bevor darauf gebaut wird. Neon nennt zwei Wege für den Rest: die Schlupf-0-Gleichungen in den fünf Profilen mit K = 5 oder eine Kopplung der Projektionen an ⟨2,2,8⟩.
+
+## Dot, Upload: `chatgpt-3213-69-gegen-65.md` mit Prüfer-ZIP (20.12.2026)
+
+Auftrag `auftrag-chatgpt-3213-69-gegen-65.md`. Das ZIP liegt entpackt unter `69-gegen-65-pruefer/`. Die Eingaben sind inhaltlich gleich den Repo-Dateien `frobenius-pruefer/bin69.json` und `../../flipgraph-m10/startpunkte-f2/m13-gf2-hk4+hk4+hk5.txt` (nur der Zeilenumbruch am Dateiende unterscheidet sich).
+
+**Ergebnis (übernommen).**
+- Kein binärer 64er, also auch kein Kandidat für die Profilfrage.
+- Ganze Beiträge je linker Maske lassen sich nicht teilweise tauschen: In allen 1 008 Ausrichtungen hat der Kern der Umschaltung Dimension eins (nur alles oder nichts).
+- Auch mit neu gelösten Ausgaben reicht die Wahl ganzer rechter Fasern aus dem 69er oder dem 65er nicht für 64; neun Ausrichtungen vollständig durchsucht.
+- Erweiterung des 65er-Spanns um eine oder zwei Richtungen: Die Liste der möglichen Außencosets ist exakt (1 692), die Kürzungssuche begrenzt (932 292 bzw. 4 004 352 Tests, kein Treffer). Kein Ausschluss des ganzen gemeinsamen Produktraums.
+
+**Nachgerechnet (Begleitchat).** In einer frischen Kopie laufen `mix.py`, `choose.py`, `whole-input`, `pool.py`, `makecases.py` mit `test`, `make2.py` mit `test2` und `recover.py` (C++ neu übersetzt); alle Ausgaben sind zeichengleich mit den mitgelieferten. Die neun exakten Suchen melden `complete`, keiner der Tests meldet `HIT`. Laufzeit zusammen unter einer Minute.
+
+**Einordnung.** Die Gegenprobe findet keinen binären 64er. Damit bleibt die F₂-Erzählung für m = 13 (65 binär gegen 64 über größeren Körpern) unberührt, aber nicht bewiesen: Der binäre Rang bei m = 13 ist weiter 64 oder 65. Die Abbruchregel ist erreicht.
