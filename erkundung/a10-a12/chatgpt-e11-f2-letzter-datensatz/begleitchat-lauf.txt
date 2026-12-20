@@ -1,0 +1,3 @@
+patterns [((0, 12, 3), 87), ((1, 13, 3), 96), ((2, 14, 2), 33)]
+surviving projected product spans: 0
+Fano evaluations: degrees 2 and 3 have ranks 6 7

@@ -9,9 +9,12 @@ $PY fano_k.py                                   > lauf-allgemein.txt
 { $PY fano_k.py --max-classes 3 --no-zero
   $PY fano_k.py --max-classes 3 --no-zero --weak-colour; } > lauf-f2-und-kontrolle.txt
 $PY fano_k.py --max-classes 4 --no-zero         > lauf-klassen4.txt
+$PY fano_k.py --max-classes 4                   > lauf-klassen4-mit-null.txt
 $PY fano_k.py --max-classes 5                   > lauf-klassen5.txt
 $PY fano_k.py --no-tensor                       > lauf-ohne-x.txt
 $PY fano_k.py --no-g --max-classes 4            > lauf-ohne-g.txt
+{ $PY fano_k.py --max-classes 3 --weak-colour --examples 0
+  $PY fano_k.py --max-classes 3 --weak-colour --raw-labels --examples 0; } > lauf-symmetrie-klassen3.txt
 $PY selbsttest_x.py                             > selbsttest_x-ausgabe.txt
 for f in 3x2x16-r79-gf2 3x2x16-r79-gf2-codex 3x2x17-r84-gf2 3x2x18-r89-gf2; do
   $PY muster_binaer.py $PAPPUS/$f.json

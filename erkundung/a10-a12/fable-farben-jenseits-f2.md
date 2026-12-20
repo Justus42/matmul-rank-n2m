@@ -195,16 +195,18 @@ Für m = 13 ist zum Beispiel d = (8, 8, 9) und Σ(2d_ν − t_ν) = (2, 2, 4). F
 |---|---|---|---:|---:|---|
 | F₂ (Astras Fall) | ≤ 3 | nein | 3 780 | **0** | 2 s |
 | | ≤ 4 | nein | 79 082 | **0** | 10 s |
+| | ≤ 4 | ja | 89 314 | **0** | 20 s |
 | F₄ | ≤ 5 | ja | 410 059 | **0** | 46 s |
 | **beliebiges K** | beliebig | ja | 1 156 496 | **0** | 1 min 54 s |
 | Kontrolle ohne (X) | beliebig | ja | 2 341 150 | 0 | 3 min 20 s |
 | Kontrolle ohne Klassenbedingung in (G) | ≤ 4 | ja | 89 314 | 0 | 21 s |
 | Kontrolle mit abgeschwächtem (L) (Rangsumme ≤ 3) | ≤ 3 | nein | 3 780 | 140 | 2 s |
 
-Die Ausgaben liegen in `lauf-*.txt`. Der F₂-Lauf gibt wie bei Astra und Opus null. Der abgeschwächte Lauf findet Belegungen, die Null kommt also nicht aus einem Suchfehler. Der Ausschluss hängt nicht an (X) und in den gerechneten Fällen auch nicht an der Klassenbedingung in (G); tragend sind (O), (T) und der Farbtest (L).
+Die Ausgaben liegen in `lauf-*.txt`. Der F₂-Lauf gibt wie bei Astra und Opus null. Der abgeschwächte Lauf findet Belegungen, die Null kommt also nicht aus einem Suchfehler. Ohne (X) bleibt die Null. Ohne die Klassenbedingung in (G) ändert sich bei höchstens vier Klassen nicht einmal die Zahl der Muster nach Phase 1 (89 314 mit und ohne); neben (X) schneidet sie dort nichts mehr ab. Einen Lauf ohne beide Bedingungen zugleich habe ich nach zwölf Minuten abgebrochen; dazu gibt es keine Aussage. Tragend sind also (O), (T), der Farbtest (L) und eine der beiden Bedingungen (G), (X).
 
 **nachgerechnet (Kontrollen der Codierung).**
 - `selbsttest_x.py`: Für 16 863 zufällige Knoten über GF(1000003) stimmt die Formel (X) mit dem direkt berechneten Rang der Tensoren überein (7 061 unabhängig, 9 802 abhängig). Für 20 000 zufällige Punkte stimmt die Rangregel (L) mit der direkt berechneten Zerlegung des lokalen Kerns nach Farben überein (2 545 zerfallen, 17 455 nicht).
+- Symmetriebrechung: `fano_k.py --raw-labels` zählt ohne Normalform der Klassen und ohne Sortierung der Stellen einer Geraden und bringt die Treffer nachträglich auf Normalform. Im abgeschwächten Lauf mit höchstens drei Klassen und Nullfunktional findet die rohe Zählung 8 064 Muster mit Färbung. Das sind 140 verschiedene Normalformen, so viele wie der Lauf mit Symmetriebrechung findet (`lauf-symmetrie-klassen3.txt`). Dieselbe Kontrolle mit vier Klassen lief in der rohen Zählung in die Zeitgrenze von 25 Minuten und ist nicht abgeschlossen; der Lauf mit Symmetriebrechung findet dort 684 Muster.
 - `muster_binaer.py`: An den vier binären Verfahren mit m = 16, 17, 18 habe ich Geraden, Farbbijektionen und Klassen der Ω-Stellen ausgelesen. (X) gilt an jedem Knoten. (G) gilt in allen vier Dateien. (L) trifft an drei oder vier der sieben Punkte zu; an den übrigen ist die Rangsumme der Farben größer als 2. Das ist bei m ≥ 16 zulässig, weil dort die lokalen Kerne zusammen mehr als 14 Dimensionen haben, und bei m = 10 nicht. Das prüft die Codierung von (X) und (G) an echten Daten. Eine Positivkontrolle für das ganze System bei m = 10 gibt es nicht, weil kein A₁₀ bekannt ist.
 
 ### 6.4 Reichweite
@@ -335,7 +337,7 @@ Alle unter `erkundung/a10-a12/fable-farben-jenseits-f2/`, Python 3, nur Standard
 
 | Datei | Inhalt | Ausgabe |
 |---|---|---|
-| `fano_k.py` | Aufzählung zu Satz 3: Belegungen, Relationsklassen und Farbbijektionen auf der Fano-Ebene unter (O), (G), (T), (L), (X); Schalter für die Kontrollen | `lauf-allgemein.txt`, `lauf-f2-und-kontrolle.txt`, `lauf-klassen4.txt`, `lauf-klassen5.txt`, `lauf-ohne-x.txt`, `lauf-ohne-g.txt` |
+| `fano_k.py` | Aufzählung zu Satz 3: Belegungen, Relationsklassen und Farbbijektionen auf der Fano-Ebene unter (O), (G), (T), (L), (X); Schalter für die Kontrollen | `lauf-allgemein.txt`, `lauf-f2-und-kontrolle.txt`, `lauf-klassen4.txt`, `lauf-klassen4-mit-null.txt`, `lauf-klassen5.txt`, `lauf-ohne-x.txt`, `lauf-ohne-g.txt`, `lauf-symmetrie-klassen3.txt` |
 | `selbsttest_x.py` | Musterformen von (X) und (L) gegen direkte lineare Algebra | `selbsttest_x-ausgabe.txt` |
 | `muster_binaer.py` | (G), (L), (X) an den binären Verfahren mit m = 16, 17, 18 | `muster_binaer-ausgabe.txt` |
 | `farbkontrolle.py` | Satz 2 an zwölf bekannten Verfahren, rahmenfrei | `farbkontrolle-ausgabe.txt` |

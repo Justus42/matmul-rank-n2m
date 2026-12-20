@@ -255,3 +255,26 @@ Die Prosa-Teile aus Astras §§2–4 wären der größte Brocken.
 **Nachrechnung (Begleitchat).** `run.sh` läuft gerade in einer Kopie. Das Ergebnis trage ich nach.
 
 **Einordnung.** Kein Durchbruch über allen Körpern, aber die bisher klarste Landkarte dafür. Satz 3 ist neu und erweitert das F₂-Ergebnis auf alle Körper der Charakteristik 2, solange die linken Faktoren binär sind. Nicht gegengelesen.
+
+**Nachtrag zur Nachrechnung von Fables Programmen (Begleitchat).** `run.sh` läuft in einer Kopie mit Exit 0, etwa sechs Minuten. Neun der elf Ausgabedateien sind zeichengleich. In `lauf-allgemein.txt` und `lauf-ohne-x.txt` fehlen in meiner Fassung nur die angehängten Laufzeitzeilen von `time`, inhaltlich sind auch sie gleich.
+
+## Nachtrag 20.12. (elfter): E₁₁ über F₂, der letzte Datensatz (Dot)
+
+**übernommen (Quelle).** `chatgpt-e11-f2-letzter-datensatz.md` und `chatgpt-e11-f2-letzter-datensatz/e11-letzter-datensatz-pruefer.py` (Dot, Auftrag `auftrag-chatgpt-e11-resttupel.md`). Der Prüfer ist zeichengleich mit dem Anhang.
+
+**Behauptung (übernommen).** Astras letzter E₁₁-Datensatz (11, 21, 1, 1, 1) ist leer. Mit dem Ausschluss von A₁₁ und der Obergrenze aus B-043 folgt R_F₂(⟨3,2,11⟩) = 55, bedingt auf die übernommenen Eingänge.
+
+**Weg (übernommen).**
+1. Die einzige lineare H-Relation R hat Rang zwei oder drei. Quadriert man die Außenkoordinaten, erzeugt R(X^[2]) genau die Ω-Gerade U.
+2. Die erste Fehlersyzygie schließt Rang drei aus und erzwingt bei Rang zwei einen binären Faktor X.
+3. Drei Rechtsformen j, k, i werden einzeln binär, auf disjunkten Y-Punktpaaren.
+4. Projektion auf ⟨2,2,3⟩: Höchstens zwei aktive Richtungen stehen gegen drei Ziele.
+
+Der Schluss braucht weder die Anzahl der Stellen auf der Annullatorgeraden noch Einfachbelegung.
+
+**Nachgerechnet (Begleitchat).** Der Prüfer läuft mit Exit 0. Die Rangbilanz über alle 216 Tripel ist 87/96/33, und kein Tripel überlebt. Die Fano-Ränge 6 und 7 stimmen. Ausgabe in `begleitchat-lauf.txt`. Das prüft den endlichen Schlussschritt, nicht die Übergänge 1–4.
+
+**Einordnung.**
+- Hält das, ist m = 11 über F₂ vollständig: A₁₁ ist gegengelesen (Helium), E₁₁ nicht.
+- Damit wäre R_F₂(⟨3,2,m⟩) = 5m für m = 10, 11. Bei m = 12 bleibt C₁₂.
+- Die kritischen Übergänge für die Gegenlesung nennt Dot selbst in §6.
