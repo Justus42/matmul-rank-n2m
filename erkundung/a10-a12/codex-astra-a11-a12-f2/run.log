@@ -1,0 +1,13 @@
+HK 5: frames 7776 path rank <=10 1 completions 1
+HK 5+5: products=50 outputs=30 equations=3600 errors=0 path_rank= 20 omega= 10 omega_path_nullity= 0
+m 8 r [(5, 5, 5)] max defect 0
+m 9 r [(5, 5, 5), (5, 5, 6), (5, 5, 7), (5, 6, 6)] max defect 1
+m 10 r [(6, 6, 6), (6, 6, 7)] max defect 1
+m 11 r [(6, 6, 6), (6, 6, 7), (6, 6, 8), (6, 6, 9), (6, 7, 7), (6, 7, 8), (7, 7, 7)] max defect 2
+m 12 r [(7, 7, 7), (7, 7, 8), (7, 7, 9), (7, 8, 8)] max defect 1
+relation dimension 2 minimum rank sum 11
+relation dimension 3 minimum rank sum 14
+budget [2, 2, 2, 2, 2, 2, 2] nodes [1, 2, 42, 882, 18522, 26352, 740, 0] capacity {} required 11
+budget [3, 2, 2, 2, 2, 2, 2] nodes [1, 3, 63, 1323, 27783, 66560, 2492, 24] capacity {11: 24} required 12
+budget [4, 2, 2, 2, 2, 2, 2] nodes [1, 3, 63, 1323, 27783, 153712, 9948, 24] capacity {11: 24} required 13
+budget [3, 3, 2, 2, 2, 2, 2] nodes [1, 3, 126, 2646, 55566, 207663, 18289, 184] capacity {11: 184} required 13
