@@ -10196,3 +10196,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 20.12.2026 · Erkundung außerhalb der Stufen, achthundertdritter Teil: E₁₁ über F₂, letzter Datensatz
+
+- **Zurück, Dot:** `erkundung/a10-a12/chatgpt-e11-f2-letzter-datensatz.md`. Der letzte E₁₁-Datensatz ist leer: drei binäre Rechtsformen, Projektion auf ⟨2,2,3⟩. Zusammen mit A₁₁ folgt, bedingt, R_F₂(⟨3,2,11⟩) = 55. Prüfer vom Begleitchat ausgeführt. Nicht gegengelesen.
+- **Nachgetragen:** Fables Programme laufen nach (Ausgaben gleich, nur die Laufzeitzeilen fehlen).
+- **Offen über F₂:** C₁₂ (Opus-Resttest läuft).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
