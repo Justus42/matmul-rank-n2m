@@ -14,7 +14,7 @@ Warum es zählt: Eine Dreiernaht mit d_P(S) = 15 gäbe einen binären 64er für 
 
 Gibt es in einem der fünf Spannräume P einen dreidimensionalen Teilraum S ≤ E mit d_P(S) ≥ 15? Ziel ist entweder ein solches S (dann der 64er mit vollständigem Brent-Test) oder ein exakter Ausschluss für alle dreidimensionalen S in allen fünf Eingaben.
 
-Hinweise, keine Vorgaben: Es gibt 2¹⁶-weise viele Richtungen, die dreidimensionalen Teilräume von F₂¹⁶ sind zu viele für rohes Aufzählen, aber d_P ist monoton. Ein Teilraum mit d_P(S) ≥ 15 enthält Ebenen mit hohem d_P; eine Schranke der Art d_P(S) ≤ d_P(Ebene) + (Zuwachs einer Richtung) kann die Suche auf wenige Ebenen einschränken. Nutze die Symmetrien der Eingaben, wo sie exakt sind.
+Hinweise, keine Vorgaben: Es gibt 65 535 Richtungen; die dreidimensionalen Teilräume von F₂¹⁶ sind zu viele für rohes Aufzählen, aber d_P ist monoton. Ein Teilraum mit d_P(S) ≥ 15 enthält Ebenen mit hohem d_P; eine Schranke der Art d_P(S) ≤ d_P(Ebene) + (Zuwachs einer Richtung) kann die Suche auf wenige Ebenen einschränken. Nutze die Symmetrien der Eingaben, wo sie exakt sind.
 
 Abbruchregel: höchstens zwei Ansätze. Gelingt weder ein Fund noch ein vollständiger Ausschluss, gib an, welcher Teil des Raums der Dreiernähte erledigt ist, und höre auf.
 
