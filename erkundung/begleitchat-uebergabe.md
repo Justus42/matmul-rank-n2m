@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **821.**, der nächste der **822.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **822.**, der nächste der **823.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -286,3 +286,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 18:35:** Justus gibt Merge `stufe17` → `main` frei; PR 1738 angelegt (Checks grün, kein Konflikt). #1205 für Stufe 18 nicht nötig. LOG-Teil 819 (vergeben), nächster der 820.
 - **20.12., 18:50:** Opus #1737 (C₁₂: Lemma B, Fall H binär fällt, sonst eingeengt) abgelegt, reproduziert; Dot-Auftrag C₁₂ Lemma B vergeben; #1205 geschlossen. LOG-Teil 820 (vergeben), nächster der 821.
 - **20.12., 18:55:** Auf Anweisung von Justus PR für Protokoll 0.22 und CLAUDE.md (Stufe 18, A₉) geschrieben. LOG-Teil 821 (vergeben), nächster der 822.
+- **20.12., 19:00:** README-Neufassung an Opus vergeben. LOG-Teil 822 (vergeben), nächster der 823.
