@@ -53,22 +53,21 @@ project:
     earlier entries of this repository use the same definitions. There is no restriction on K
     beyond [Field K]. By the standard symmetry of tensor rank under permutations of the format,
     which is not formalized in this entry, the same value holds for <2,3,9>, <9,2,3> and the
-    other orientations. Only <3,2,9> is registered.
-    THE REGISTERED STATEMENT, stated in lean/MatMulRank/ChallengeRankNine.lean and proved in
-    lean/MatMulRank/SolutionRankNine.lean: MatMulRank.rank_three_two_nine_eq_45_all: for every
-    field K, R_K(<3,2,9>) = 45. An overview of the statement, with links to the proof and to the
-    lemmas that carry it, is in lean/palomarRankNine/OVERVIEW.md.
-    METHODS (summary; Lean checks the proofs, not this summary). Only the statement above is
-    registered and compared; the lemmas named in OVERVIEW.md are kernel-checked in the build but
-    not registered. No self-contained, reviewed prose proof accompanies this entry; the prose
-    drafts in the repository are working notes without review status. The lower bound assumes an
-    algorithm with fewer than 45 products and derives a contradiction; the proof is uniform in K
-    and enumerates neither fields nor algorithms over finite fields. Upper bound: a 30-product
-    algorithm for <3,2,6> and its first 15 products restricted to three columns, a 15-product
-    algorithm for <3,2,3>, on disjoint column blocks, with coefficients in {-1, 0, 1}; the
-    tables follow the construction of Hopcroft and Kerr as reproduced by Lacelle
-    (arXiv:2606.13408v3), partly found again by search. Lean checks both identities over Z by
-    kernel computation (decide +kernel), maps them into K and joins the blocks; a separate
+    other orientations. Only <3,2,9> is registered. THE REGISTERED STATEMENT, stated in
+    lean/MatMulRank/ChallengeRankNine.lean and proved in lean/MatMulRank/SolutionRankNine.lean:
+    MatMulRank.rank_three_two_nine_eq_45_all: for every field K, R_K(<3,2,9>) = 45. An overview
+    of the statement, with links to the proof and to the lemmas that carry it, is in
+    lean/palomarRankNine/OVERVIEW.md. METHODS (summary; Lean checks the proofs, not this
+    summary). Only the statement above is registered and compared; the lemmas named in
+    OVERVIEW.md are kernel-checked in the build but not registered. No self-contained, reviewed
+    prose proof accompanies this entry; the prose drafts in the repository are working notes
+    without review status. The lower bound assumes an algorithm with fewer than 45 products and
+    derives a contradiction; the proof is uniform in K and enumerates neither fields nor
+    algorithms over finite fields. Upper bound: a 30-product algorithm for <3,2,6> and its first
+    15 products restricted to three columns, a 15-product algorithm for <3,2,3>, on disjoint
+    column blocks; the tables follow the construction of Hopcroft and Kerr as reproduced by
+    Lacelle (arXiv:2606.13408v3), partly found again by search. Lean checks both identities over
+    Z by kernel computation (decide +kernel), maps them into K and joins the blocks; a separate
     program checks the combined identity. Lower bound when 2 != 0: over the field of rational
     functions K(t), which is infinite, Yang's bound (formalized in this repository,
     YangN3.yang_theorem_one_proof) leaves exactly 44 products; in Yang's normal form and a
@@ -86,57 +85,59 @@ project:
     with three outer blocks and at least five defective lines; and coordinate cubics, which have
     at most three common torus zeros when their linear parts are independent and are excluded by
     a quadric through eight normals otherwise). Combination: the proof distinguishes (2 : K) = 0
-    from (2 : K) != 0 inside; with the upper bound this gives the registered equality. Details
-    are in section I.3 of erkundung/stufe18/eintragstext-a9-fassung3.md in the repository.
-    RELATION TO PREVIOUS WORK. A literature check of 20 December 2026, recorded in lit/WACHE.md
-    with its sources, search terms, databases and registry queries, found no prior result that
-    proves R_K(<3,2,9>) >= 45, over every field or over any particular field. The check has
-    limits: Bläser's papers (1999, 2001, 2003) and Hopcroft-Kerr 1971 were read only as
-    publisher abstracts (the 1969 technical report of Hopcroft and Kerr in the original scan, at
-    the relevant pages); the formulas of JaJa-Takche and of Nazarov were taken at second hand.
-    The search was not exhaustive and cannot exclude results outside the sources it examined.
-    Upper bound: Hopcroft and Kerr (SIAM J. Appl. Math. 20, 1971) give R(<a,2,b>) <= ceil((3ab +
-    max(a,b))/2), independently of the field, which is 45 at (a,b) = (3,9); their 1969 technical
-    report conjectures that this is optimal. Lower bounds: Yang (arXiv:2609.14393v3, Theorem 1)
-    proves R(<3,2,m>) >= ceil((24m + 2)/5) over every field for m >= 3, which is 44 at m = 9;
-    the bound R(<3,2,m>) > 24m/5 of Tsyganov, Parkina, Samsonov and Rakhuba (arXiv:2609.22054v1)
-    also gives 44. Bläser's rectangular bound (Comput. Complexity 8, 1999) gives lower-bound
-    values of at most 38 for this format in any orientation; his other bounds need a square
-    format or two equal dimensions of at least 3. Shitov's R(<2,2,m>) = ceil(7m/2) over every
-    field gives 32 at m = 9, and one substitution step adds 9, which gives 41. Over GF(2), JaJa
-    and Takche (1985) give 42 and Ivanov (PALOMAR-2026-12-19-000146) gives 43; over larger
-    finite fields Ivanov's bound is weaker, and Nazarov's bound for finite fields (2023) gives
-    at most 41. Stapleton's general bounds (Zenodo 24732045) do not apply to this format. In the
-    sources examined we found no result that implies a lower bound of 45 for this format. Our
-    earlier entries: lower bounds for <3,2,m> registered earlier from this repository give at
-    most 44 at m = 9. This holds for all eight earlier entries (PALOMAR-2026-11-26-000064 to
+    from (2 : K) != 0 inside; with the upper bound this gives the registered equality. Details:
+    section I.3 of erkundung/stufe18/eintragstext-a9-fassung3.md. RELATION TO PREVIOUS WORK. A
+    literature check of 20 December 2026, recorded in lit/WACHE.md with its sources, search
+    terms, databases and registry queries, found no prior result that proves R_K(<3,2,9>) >= 45,
+    over every field or over any particular field; repeated on 21 December 2026 without a new
+    finding (erkundung/stufe18/chatgpt-s18-literaturwache-nachtrag.md). The check has limits:
+    Bläser's papers (1999, 2001, 2003) and Hopcroft-Kerr 1971 were read only as publisher
+    abstracts (the 1969 report of Hopcroft and Kerr in the original scan); the formulas of
+    JaJa-Takche and of Nazarov were taken at second hand. The search was not exhaustive and
+    cannot exclude results outside the sources it examined. Upper bound: Hopcroft and Kerr (SIAM
+    J. Appl. Math. 20, 1971) give R(<a,2,b>) <= ceil((3ab + max(a,b))/2), independently of the
+    field, which is 45 at (a,b) = (3,9); their 1969 technical report conjectures that this is
+    optimal. Lower bounds: Yang (arXiv:2609.14393v3, Theorem 1) proves R(<3,2,m>) >= ceil((24m +
+    2)/5) over every field for m >= 3, which is 44 at m = 9; the bound R(<3,2,m>) > 24m/5 of
+    Tsyganov, Parkina, Samsonov and Rakhuba (arXiv:2609.22054v1) also gives 44. Bläser's
+    rectangular bound (Comput. Complexity 8, 1999) gives lower-bound values of at most 38 for
+    this format in any orientation; his other bounds need a square format or two equal
+    dimensions of at least 3. Shitov's R(<2,2,m>) = ceil(7m/2) over every field gives 32 at m =
+    9, and one substitution step adds 9, which gives 41. Over GF(2), JaJa and Takche (1985) give
+    42 and Ivanov (PALOMAR-2026-12-19-000146) gives 43; over larger finite fields Ivanov's bound
+    is weaker, and Nazarov's bound for finite fields (2023) gives at most 41. Stapleton's
+    general bounds (Zenodo 24732045) do not apply to this format. In the sources examined we
+    found no result that implies a lower bound of 45 for this format. Our earlier entries: lower
+    bounds for <3,2,m> registered earlier from this repository give at most 44 at m = 9. This
+    holds for all eight earlier entries (PALOMAR-2026-11-26-000064 to
     PALOMAR-2026-12-19-000180): two of them concern other formats (<4,2,4> in
     PALOMAR-2026-11-26-000064; no statement of PALOMAR-2026-12-19-000180 applies to an
     orientation of <3,2,9>), the families for m = 5k + 2 and m = 5k + 3 do not contain m = 9,
     the exact values at m = 7 and m = 8 give 41 and 43 after substitution, and the slope bounds
-    of PALOMAR-2026-12-10-000009 and PALOMAR-2026-12-16-000056 give 44.
-    AI PROVENANCE AND HUMAN INVOLVEMENT. The mathematical arguments and all Lean proofs of this
-    entry were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable 5.2), OpenAI
-    ChatGPT (dot assistant; exact model version not verified) and OpenAI Codex (the project log
-    names the model Sol, without version), with a Lean plan by GPT 6.2 Astra (OpenAI, in Codex).
-    Claude Fable 5.2 and Gemini 4 Neon cross-read the rigidity argument. Contributions by part
-    are listed under sources and automation. Modules of earlier entries: provenance in those
-    entries. The literature check was done by OpenAI ChatGPT (dot assistant; exact model version
-    not verified). A Claude companion session (Claude Opus 5.5, in the Claude app) drafted this
-    text and coordinated the tasks for this entry. Statement checks were done by a fresh Claude
-    Code session and by GPT 6.2 Sol, red-team readings by Gemini 4 Helium, Claude Fable and GPT
-    6.2 Sol (review.notes). Justus Jeserigk (a physician, not a mathematician) coordinated the
-    work and made the decisions about scope and submission. According to the project's records,
-    no human wrote or checked the mathematical arguments of this entry or its Lean proofs; this
-    does not concern the external results and libraries cited here.
-    OPEN QUESTIONS. For which m does R_K(<3,2,m>) equal the Hopcroft-Kerr value 5m over every
-    field? For 3 <= m <= 6 it does by Yang's bound and the Hopcroft-Kerr construction, and for m
-    = 7, 8 and 9 by registry entries of this repository (PALOMAR-2026-11-29-000120,
-    PALOMAR-2026-12-03-000032 and this entry). It fails over every field for every m >= 16:
-    PALOMAR-2026-12-16-000056 proves R_K(<3,2,m>) <= 5m - floor(m/16) over every field for m >=
-    3, and R_K(<3,2,16>) = 79 over every field. For 13 <= m <= 15 it fails over every field with
-    at least three elements, where the same entry proves the ranks 64, 69 and 74. For 10 <= m <=
-    12 the question is open.
+    of PALOMAR-2026-12-10-000009 and PALOMAR-2026-12-16-000056 give 44. AI PROVENANCE AND HUMAN
+    INVOLVEMENT. The mathematical arguments and all Lean proofs of this entry were produced by
+    AI systems: Claude (Opus 5.5 in Claude Code; Fable 5.2), OpenAI ChatGPT (dot assistant;
+    exact model version not verified) and OpenAI Codex (the project log names the model Sol,
+    without version), with a Lean plan by GPT 6.2 Astra (OpenAI, in Codex). Claude Fable 5.2 and
+    Gemini 4 Neon cross-read the rigidity argument. Contributions by part are listed under
+    sources and automation. Modules of earlier entries: provenance in those entries. The
+    literature check was done by OpenAI ChatGPT (dot assistant; exact model version not
+    verified). A Claude companion session (Claude Opus 5.5, in the Claude app) drafted this text
+    and coordinated the tasks for this entry. Statement checks (a fresh Claude Code session, GPT
+    6.2 Sol) and red-team readings (Gemini 4 Helium, Claude Fable, GPT 6.2 Sol): review.notes.
+    Justus Jeserigk (a physician, not a mathematician) coordinated the work and made the
+    decisions about scope and submission. In the structured metadata, Justus Jeserigk is listed
+    under authors as the human project coordinator and responsible maintainer, not as the author
+    of the mathematical arguments or Lean proofs. According to the project's records, no human
+    wrote or checked the mathematical arguments of this entry or its Lean proofs; this does not
+    concern the external results and libraries cited here. OPEN QUESTIONS. For which m does
+    R_K(<3,2,m>) equal the Hopcroft-Kerr value 5m over every field? For 3 <= m <= 6 it does by
+    Yang's bound and the Hopcroft-Kerr construction, and for m = 7, 8 and 9 by registry entries
+    of this repository (PALOMAR-2026-11-29-000120, PALOMAR-2026-12-03-000032 and this entry). It
+    fails over every field for every m >= 16: PALOMAR-2026-12-16-000056 proves R_K(<3,2,m>) <=
+    5m - floor(m/16) over every field for m >= 3, and R_K(<3,2,16>) = 79 over every field. For
+    13 <= m <= 15 it fails over every field with at least three elements, where the same entry
+    proves the ranks 64, 69 and 74. For 10 <= m <= 12 the question is open.
   authors:
     - name: "Justus Jeserigk"
       github: "Justus42"
@@ -190,7 +191,8 @@ sources:
           Proof draft behind the lower bound for 2 != 0 (the quadratic bound for vanishing
           defect and the case analysis at m = 9) and its Lean plan; proof drafts of the
           rigidity argument that excludes case A in characteristic 2 and of its steps, and the
-          step plan; the literature check of 20 December 2026 (lit/WACHE.md).
+          step plan; the literature check of 20 December 2026 (lit/WACHE.md) and its repeat
+          of 21 December 2026.
       - name: "Claude Fable (Anthropic, claude-fable-5-2)"
         role: >-
           Proof draft of the reduction to case A without 2 != 0 (second Hasse derivative);
@@ -474,7 +476,9 @@ review:
     30-product decomposition had
     already been accepted by two independent checking programs earlier in the project.
     LITERATURE. The literature check of 20 December 2026 (lit/WACHE.md) is summarized in
-    project.description under RELATION TO PREVIOUS WORK. RED TEAM. Three readers read,
+    project.description under RELATION TO PREVIOUS WORK. On 21 December 2026 it was repeated
+    for new versions, papers, registry entries and commits since then, without a new finding
+    (erkundung/stufe18/chatgpt-s18-literaturwache-nachtrag.md, on main). RED TEAM. Three readers read,
     independently, as critical referees and without the project history or a desired
     result, the Challenge, the Solution, this file, lean/palomarRankNine/OVERVIEW.md and
     section I of the entry text (version 2), at commit
@@ -495,6 +499,7 @@ review:
     a reason why the passage stands; the corrections are in this version of the file, in
     OVERVIEW.md and in version 3 of the entry text. Among them: the third reader is GPT 6.2
     Sol, not GPT Astra; the provenance of the tables of the upper bound; the evidence for
-    the open question; the scope of the literature check. Two points are left to the
-    repository owner: the field authors and a repeat of the literature check before
-    submission. No .lean file was changed.
+    the open question; the scope of the literature check. Two points were decided by the
+    repository owner: he stays under authors, with a sentence in project.description on his
+    role, and the literature check was repeated on 21 December 2026. No .lean file was
+    changed.
