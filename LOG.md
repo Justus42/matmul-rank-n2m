@@ -10735,3 +10735,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Marken der gegengelesenen Einträge), Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsechzigster Teil: Lemma F in Lean, zwei C₁₂-Aufträge
+
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/char2-allgemein/auftrag-opus-lean-lemma-f.md`. Lemma F als `DH M = ⊥` für binäre Verfahren im bewegten Rahmen, dann die Folgerung 6n ≤ dim S bei d = 0 und die Lage der Rahmenbrücke. Paket unter `erkundung/char2-allgemein/lean/paket-lemma-f/`; ein Matrixeintrag in `.github/workflows/erkundung-n2n.yml` erlaubt; nichts unter `lean/`.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-gegenlesung-c12-singulaer.md`. Gegenlesung von Dots singulären Projektionen.
+- **Vergeben, ChatGPT (Dot):** `erkundung/a10-a12/auftrag-chatgpt-c12-l0-reste.md`. Ein Rest mit ℓ₀ > 0, ein Ansatz.
+- Freigabe von Justus im Begleitchat (21.12.2026, 04:13).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
