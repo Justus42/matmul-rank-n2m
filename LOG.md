@@ -10745,3 +10745,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthunderteinundsechzigster Teil: Lemma F in Lean, C₁₂-Restfälle
+
+- **Abgelegt (Pull Request 1805, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-lemma-f.md` mit Lean-Paket `erkundung/char2-allgemein/lean/paket-lemma-f/` und einem Matrixeintrag in `.github/workflows/erkundung-n2n.yml`. Lemma F, 6n ≤ dim S bei d = 0, `binary_eighteen_rank_zmod_two` (89 ≤ tensorRank (ZMod 2) 3 2 18). Actions-Lauf für das Paket grün.
+- **Abgelegt (Pull Request 1804, enthalten):** Helium `erkundung/a10-a12/antigravity-gegenlesung-c12-singulaer.md`. Drei Lücken in Dots singulärer Projektion (j = 1 mit Punktsumme 18, 19; zweimal §3).
+- **Abgelegt (Pull Request 1806, enthalten):** Fables Nachtrag zu `fable-dimensionsformel-h.md` mit Programmen. Punktepaar-Lemma über F_q, Steigung über F₃ 345/71.
+- **Abgelegt (Upload):** Dot `erkundung/a10-a12/chatgpt-c12-restfaelle.md` mit Prüfer unter `chatgpt-c12-restfaelle/`. Nr. 5 und 6 fallen, Nr. 7 Rang 2 fällt, Strukturaussagen zu Nr. 1, 2, 8.
+- **Nachgerechnet:** Dots `pruefer.py`; Fables `lp_punktepaar.py`. Ausgaben gleich. Lean nur über den Actions-Lauf.
+- **Befund am Rande:** Im Workflow `erkundung-n2n.yml` schlagen die fünf älteren Pakete fehl, weil ihre Dateien inzwischen verändert im Hauptbaum liegen. Nicht durch Pull Request 1805 verursacht.
+- **Zurück:** Aufträge `opus-lean-lemma-f`, `antigravity-gegenlesung-c12-singulaer`, `chatgpt-c12-l0-reste`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

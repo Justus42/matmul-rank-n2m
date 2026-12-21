@@ -208,3 +208,30 @@ Auftrag `auftrag-fable-dimensionsformel-h.md`, Lesestand `161cdd6`.
 **Nachgerechnet (Begleitchat).** `synthetisch.py 1`, `lp.py 80` und `gegenprobe.py` (Startwerte 1, 2) laufen, alle Ausgaben zeichengleich.
 
 **Einordnung.** Ein echter, kleiner Fortschritt über F₃ und ein sauberer allgemeiner Satz (Macaulay in zwei Variablen), aber die eigentliche Dimensionsformel mit beschränkten Defekten gibt es nicht. Für F₂ und über jedem Körper ändert sich nichts. Der F₃-Faden kann ruhen.
+
+## Opus, Pull Request 1805: `opus-lean-lemma-f.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-lemma-f.md`, Lesestand `c176fe3`.
+
+**Ergebnis (übernommen).**
+- Lean-Paket `erkundung/char2-allgemein/lean/paket-lemma-f/` (drei Module, 47 Sätze), ohne `sorry`, nur Standardaxiome.
+- Lemma F: Kern ohne Charakteristik-Annahme über einen Frobenius-Zeugen (`diag_injective`, `V0_eq_bot`, `DH_eq_bot`); in Charakteristik 2 liefert jeder binäre Rahmen den Zeugen (`frobWitness_of_moves`, `kappa_ne_zero`).
+- Rahmenbrücke: im Hauptbaum fehlte nur die Gestalt des Rahmens (`Fam.frame_gen` ist reiner Existenzsatz); geschlossen im Paket durch `frame_gen_binary`, eine Zeile-für-Zeile-Kopie mit zusätzlicher Ausgabe `BinaryFrame`. Vorschlag: eine zweite Fassung von `frame_gen` im Hauptbaum.
+- `six_n_le_S`: 6n ≤ dim S bei d = 0.
+- **`binary_eighteen_length`:** über jedem Körper mit 2 = 0 hat jedes Verfahren für ⟨3,2,18⟩ mit binären α-Koeffizienten Länge ≥ 89; **`binary_eighteen_rank_zmod_two`: 89 ≤ tensorRank (ZMod 2) 3 2 18.** B-040 wird dabei nicht gebraucht (Yangs Schranke und r′ = 87 mit ausgeschlossen).
+- Nicht formalisiert: F3 (2n ≤ m), die Steigung 327/67, die Obergrenze (B-043). Kein Aussagen-Abgleich.
+
+**Nachgeprüft (Begleitchat).** Der Actions-Lauf des Workflows `erkundung-n2n.yml` am Pull Request ist für `paket-lemma-f` grün. Die fünf älteren Pakete des Workflows (quadrat, rechteck, n4, 425, stapleton) schlagen dort fehl, weil ihre Dateien inzwischen verändert im Hauptbaum `lean/YangBounds/` liegen („exists and differs“); das liegt nicht an diesem Pull Request und wäre auf jedem neuen Lauf so.
+
+**Einordnung.** Der binäre 89er bei m = 18 ist damit unten in Lean geschlossen, ohne Prosa-Eingang. Zusammen mit der geprüften Obergrenze B-043 wäre R_{F₂}(⟨3,2,18⟩) = 89 ein Kandidat für einen formalen Eintrag. Dasselbe Paket trägt Lemma F für m = 17, 39/8 und 327/67; dort fehlen noch die jeweiligen Endsätze.
+
+## Fable, Pull Request 1806: Nachtrag zu `fable-dimensionsformel-h.md` (21.12.2026)
+
+**Ergebnis (übernommen).**
+- Punktepaar-Lemma über F_q (§8): mit G_e = ℓ^qℓ′ − ℓℓ′^q für rationale Punkte e und einer Θ-Injektivitätsrechnung. Über F₃: 2(s − v) + q_Y ≤ g + 2d; über F₂: 2(2n − m) + q_Y ≤ g + 2d.
+- Daraus λ = 1 mit Defektterm, eine obere Schranke für g_H − h₂*, und über F₃ **71·R ≥ 345m ≈ 4,85915 m** ohne Opus' Lemma auf I; mit Prosa-Zeile N2 1143/235.
+- Über beliebigem Körper weiter keine Brent-Schranke.
+
+**Nachgerechnet (Begleitchat).** `lp_punktepaar.py 80` läuft, Ausgabe zeichengleich. `punktepaar.py` (40 Läufe) nicht nachgelaufen.
+
+**Einordnung.** Über F₃ ein weiterer kleiner Schritt; über F₂ ist die neue Ungleichung 2(2n − m) + q_Y ≤ g + 2d eine Defektfassung von F3 (2n ≤ m) und gilt ohne Lemma F.
