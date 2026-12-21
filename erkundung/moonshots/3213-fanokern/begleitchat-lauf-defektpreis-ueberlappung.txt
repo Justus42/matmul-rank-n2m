@@ -1,0 +1,12 @@
+{ n: 4, s: 2, h: 0, delta: 1, total: 63, passed: 9 }
+{ n: 3, s: 2, h: 1, delta: 1, total: 15, passed: 7 }
+{ n: 2, s: 2, h: 2, delta: 1, total: 3, passed: 3 }
+{ n: 6, s: 3, h: 0, delta: 1, total: 511, passed: 0 }
+{ n: 5, s: 3, h: 1, delta: 1, total: 127, passed: 1 }
+{ n: 4, s: 3, h: 2, delta: 1, total: 31, passed: 3 }
+{ n: 3, s: 3, h: 3, delta: 1, total: 7, passed: 7 }
+{ n: 4, s: 4, h: 4, delta: 1, total: 15, passed: 0 }
+{ n: 4, s: 2, h: 0, delta: 2, total: 651, passed: 186 }
+{ n: 4, s: 3, h: 2, delta: 2, total: 155, passed: 79 }
+{ n: 4, s: 4, h: 4, delta: 2, total: 35, passed: 35 }
+Expliziter W-Zeuge: [ 9, 29, 1026, 3586, 3, 531 ]

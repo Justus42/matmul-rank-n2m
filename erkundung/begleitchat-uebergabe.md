@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **872.**, der nächste der **873.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **873.**, der nächste der **874.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -346,3 +346,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 10:25:** Dot Defektpreis abgelegt (lokales Lemma, s − 1 Defektdimensionen; m = 13: 111 bleiben). S18-08 geliefert: #1833 (Antworten, Fassung 3, an main) und #1834 (YAML/OVERVIEW, an stufe18); offen Nr. 37 (authors) und Nr. 38 (Wache wiederholen), Entscheidung Justus. LOG-Teil 872 (vergeben), nächster der 873.
 - **21.12., 10:50:** #1833/#1834 gemergt. Justus: authors-Satz ja; Wache-Nachtrag über Dot (S18-09 vergeben). Nacharbeit wartet auf Dots Wache, dann ein PR (authors + Wache), Läufe, Nachträge. Dots Hinweis zum Defektpreis in der Fanokern-Lesenotiz.
 - **21.12., 11:15:** Dots Wache-Nachtrag abgelegt: kein neuer Fund seit 20.12. Nacharbeit kann den letzten PR bauen.
+- **21.12., 11:30:** Dot Defektpreis mit Überlappung abgelegt (kein Ausschluss). S18-08 Nachtrag: #1838 (YAML an stufe18), #1839 (Fassung 3/antworten an main) offen. LOG-Teil 873 (vergeben), nächster der 874.

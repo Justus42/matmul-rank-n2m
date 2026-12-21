@@ -10916,3 +10916,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Weiter:** Die Nacharbeit-Sitzung setzt `authors`-Satz und Nachtrag um, danach Läufe und Laufnummern.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertdreiundsiebzigster Teil: Defektpreis bei überlappenden Projektionen
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-f2-defektpreis-ueberlappung.md` mit Prüfer. δ + min(δ, h) ≥ s − 1; exakter Test bei δ = 1; lokaler Zeuge s = 3, h = 1. Kein neuer Ausschluss bei m = 13.
+- **Nachgerechnet:** `pruefer.cjs`, Ausgabe zeichengleich.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
