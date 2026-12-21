@@ -1,0 +1,5 @@
+normalized projected references 8, common bank 13
+fixed projected class: bank 446, five-row seeds 126
+seed 116 mask 2672 completed 0 best slots 0 best exact lift rank 0 root survivors cumulative 0
+nodes 518 pruned 798 output branches 0 graph cuts 0 survived minimum 0
+partial good dimensions 17:14 18:196 19:588

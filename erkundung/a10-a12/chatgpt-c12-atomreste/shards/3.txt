@@ -1,0 +1,23 @@
+normalized projected references 8, common bank 13
+fixed projected class: bank 446, five-row seeds 126
+seed 3 mask 570 completed 0 best slots 0 best exact lift rank 0 root survivors cumulative 0
+certificate rank 4 target 32 functional 1048608
+certificate rank 5 target 32 functional 1048608
+certificate rank 6 target 32 functional 790408464928
+certificate rank 7 target 32 functional 34360017440
+seed 9 mask 620 completed 1546 best slots 10 best exact lift rank 7 root survivors cumulative 375
+certificate rank 9 target 32 functional 1280978469408
+seed 15 mask 666 completed 2851 best slots 12 best exact lift rank 9 root survivors cumulative 668
+seed 21 mask 710 completed 4557 best slots 14 best exact lift rank 9 root survivors cumulative 986
+seed 27 mask 737 completed 9060 best slots 14 best exact lift rank 9 root survivors cumulative 1554
+seed 33 mask 824 completed 9060 best slots 14 best exact lift rank 9 root survivors cumulative 1554
+seed 39 mask 916 completed 10974 best slots 14 best exact lift rank 9 root survivors cumulative 1868
+seed 45 mask 976 completed 13652 best slots 14 best exact lift rank 9 root survivors cumulative 2160
+seed 51 mask 1084 completed 17582 best slots 14 best exact lift rank 9 root survivors cumulative 3184
+seed 57 mask 1138 completed 26814 best slots 14 best exact lift rank 9 root survivors cumulative 5123
+seed 63 mask 1180 completed 73836 best slots 19 best exact lift rank 9 root survivors cumulative 11644
+seed 69 mask 1225 completed 85866 best slots 19 best exact lift rank 9 root survivors cumulative 13704
+seed 75 mask 1250 completed 113920 best slots 19 best exact lift rank 9 root survivors cumulative 17093
+seed 81 mask 1377 completed 116166 best slots 19 best exact lift rank 9 root survivors cumulative 17586
+seed 87 mask 1432 completed 119523 best slots 19 best exact lift rank 9 root survivors cumulative 18301
+seed 93 mask 1504 completed 123804 best slots 19 best exact lift rank 9 root survivors cumulative 18844

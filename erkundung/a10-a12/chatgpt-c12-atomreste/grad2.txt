@@ -1,0 +1,11 @@
+compatible frames 3 rank 2 signatures 12
+compatible frames 6 rank 3 signatures 24
+compatible frames 8 rank 3 signatures 12
+compatible frames 9 rank 3 signatures 12
+compatible frames 10 rank 3 signatures 3
+compatible frames 11 rank 3 signatures 24
+compatible frames 12 rank 3 signatures 4
+compatible frames 13 rank 3 signatures 12
+compatible frames 14 rank 3 signatures 15
+compatible frames 16 rank 3 signatures 6
+compatible frames 18 rank 3 signatures 1

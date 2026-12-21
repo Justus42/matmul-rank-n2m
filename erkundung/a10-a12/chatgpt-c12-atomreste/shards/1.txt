@@ -1,0 +1,25 @@
+normalized projected references 8, common bank 13
+fixed projected class: bank 446, five-row seeds 126
+seed 1 mask 566 completed 0 best slots 0 best exact lift rank 0 root survivors cumulative 0
+certificate rank 6 target 32 functional 34393604640
+certificate rank 7 target 32 functional 722259460640
+seed 7 mask 617 completed 751 best slots 8 best exact lift rank 7 root survivors cumulative 93
+certificate rank 9 target 32 functional 1280978469408
+seed 13 mask 662 completed 2056 best slots 12 best exact lift rank 9 root survivors cumulative 386
+seed 19 mask 692 completed 2536 best slots 12 best exact lift rank 9 root survivors cumulative 386
+seed 25 mask 722 completed 4776 best slots 12 best exact lift rank 9 root survivors cumulative 664
+seed 31 mask 817 completed 4776 best slots 12 best exact lift rank 9 root survivors cumulative 664
+seed 37 mask 880 completed 5336 best slots 12 best exact lift rank 9 root survivors cumulative 664
+seed 43 mask 964 completed 6377 best slots 12 best exact lift rank 9 root survivors cumulative 901
+seed 49 mask 1081 completed 8952 best slots 12 best exact lift rank 9 root survivors cumulative 1364
+seed 55 mask 1130 completed 29533 best slots 14 best exact lift rank 9 root survivors cumulative 4855
+seed 61 mask 1177 completed 44311 best slots 14 best exact lift rank 9 root survivors cumulative 7449
+seed 67 mask 1219 completed 55488 best slots 14 best exact lift rank 9 root survivors cumulative 9689
+seed 73 mask 1240 completed 77959 best slots 14 best exact lift rank 9 root survivors cumulative 13144
+seed 79 mask 1332 completed 78470 best slots 14 best exact lift rank 9 root survivors cumulative 13186
+seed 85 mask 1425 completed 81270 best slots 14 best exact lift rank 9 root survivors cumulative 13783
+seed 91 mask 1480 completed 83013 best slots 14 best exact lift rank 9 root survivors cumulative 14067
+seed 97 mask 1633 completed 88773 best slots 14 best exact lift rank 9 root survivors cumulative 15204
+seed 103 mask 1688 completed 94958 best slots 14 best exact lift rank 9 root survivors cumulative 16438
+seed 109 mask 1760 completed 100462 best slots 14 best exact lift rank 9 root survivors cumulative 17212
+seed 115 mask 2664 completed 100762 best slots 14 best exact lift rank 9 root survivors cumulative 17233
