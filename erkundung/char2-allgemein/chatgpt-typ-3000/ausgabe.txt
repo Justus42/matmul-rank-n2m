@@ -1,0 +1,10 @@
+14 reps 1 admissible 0 max -1 need 11 cap16 0 weightOK 0 groupOK 0 rankOK 0
+15 reps 1 admissible 28 max 11 need 12 cap16 0 weightOK 0 groupOK 0 rankOK 0
+16 reps 2 admissible 372 max 11 need 13 cap16 0 weightOK 0 groupOK 0 rankOK 0
+17 reps 4 admissible 6208 max 12 need 14 cap16 0 weightOK 0 groupOK 0 rankOK 0
+18 reps 7 admissible 77840 max 14 need 15 cap16 0 weightOK 0 groupOK 0 rankOK 0
+19 reps 10 admissible 715576 max 16 need 16 cap16 1260 weightOK 576 groupOK 576 rankOK 576
+ universal 15 class 15 count 24444
+TERMINAL 14 (1, 2, 3) 12 14 (9, 8, 8) (9, 8, 8) ((1, 4, 5), (1, 5, 4), (1, 6, 7), (1, 7, 6), (2, 4, 6), (2, 6, 4), (2, 5, 7), (2, 7, 5), (3, 4, 7), (3, 7, 4), (3, 5, 6), (3, 6, 5)) 0
+14 (11, 8, 8) (9, 8, 8) (1, 2, 3) {'frame': 57, 'small-nullity': 57} [((9, 9, (6, 5, 6), (6, 5, 6)), 4), ((9, 9, (6, 6, 5), (6, 6, 5)), 4), ((10, 10, (7, 6, 6), (7, 6, 6)), 36), ((11, 12, (8, 7, 7), (8, 7, 7)), 12), ((12, 14, (9, 8, 8), (9, 8, 8)), 1)]
+14 (11, 8, 8) (9, 8, 8) (1, 2, 4) {'frame': 2, 'small-nullity': 2} [((9, 9, (6, 5, 6), (6, 5, 6)), 1), ((9, 9, (6, 6, 5), (6, 6, 5)), 1)]
