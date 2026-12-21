@@ -486,3 +486,27 @@ Auftrag `auftrag-gegenlesung-13-3-pi-zwei.md` (Opus 5.5, Effort high).
 **Nachgerechnet (Begleitchat).** Sein `run.sh` (Stichproben): Ausgabe gleich `stichproben.txt`.
 
 **Folge.** Gegenleseauftrag `auftrag-gegenlesung-paarzahl.md`; Nachtrag in `auftrag-chatgpt-13-3-pi-drei.md`.
+
+## Opus, Pull Request 1896: `gegenlesung-paarzahl.md` (21.12.2026)
+
+Auftrag `auftrag-gegenlesung-paarzahl.md` (Opus 5.5, Effort high).
+
+**Ergebnis (übernommen).** **Die Paarzahl β ≥ 22 + u + d_Ω − 2q_Ω ≥ 20 trägt** unter den übernommenen Eingängen; kein falscher Schritt, keine Lücke. Schritte 1 und 2 tragen, Schritt 3 mit Präzisierung (Zeilen GP ⊗ z(t)). Zweite, rahmenfreie Herleitung (§3.4): dim W − dim M = dim Δ und dim M − dim U ≥ 3 dim Δ, mit Δ dem Schnitt der sieben Z̃_P. Blockzählung als Darstellungen des Köchers D₄; genauer gilt **p = 24 − q_Ω − c** (c Dreierblöcke), der Kasten ist der Fall c = ε. Folgerungen: u ≤ 1 bei π′ = 3, q_Ω = 1 und u + d_Ω ≤ 1 bei π′ = 4, q_Ω = 1 und u = d_Ω = 0 bei π′ = 5. Stichproben an 88 binären Zerlegungen und 400 künstlichen Systemen ohne Widerspruch. **Teil 2 (vermutet):** Dreierblöcke als Hebel für π′ ≥ 3; π′ = 3 mit q_Ω = 0 als billigster Einstieg; die rahmenfreie Fassung als kleiner Lean-Baustein.
+
+**Nachgerechnet (Begleitchat).** Sein `run.sh` (3 Sekunden, braucht `verfahren/` neben `erkundung/`): Ausgabe gleich `stichproben.txt`.
+
+**Abgleich mit Dot.** Dots Bericht zu π′ = 3, 4, 5 (unten) schließt π′ = 3 mit q_Ω = 0 schon aus; Opus' zweiter Teil-2-Punkt ist damit überholt. Dots Dreierpakete und Opus' Dreierblöcke scheinen dasselbe zu sein; das prüft die Kerngegenlesung.
+
+## Dot, Upload: `chatgpt-13-3-pi-drei.md` (21.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-pi-drei.md` (mit Nachtrag). Bericht und Prüfer unter `chatgpt-13-3-pi-drei/`, Lauf in `begleitchat-lauf-13-3-pi-drei.txt`.
+
+**Ergebnis (übernommen).**
+- **π′ = 5 fällt**: Dreierpakete (§2) erzwingen eine gekoppelte Dreiecksform mit θ = 1 und drei Kollisionen; die binäre Auswertung (§3.2) und der Normalenpreis (§3.3) verlangen mindestens 28 Farbdimensionen, verfügbar sind 26.
+- **π′ = 4** nur noch bei (u, d_Ω, q_Ω) = (0, 1, 1), zwei Pakete, keine weitere aktive Y, κ₀ ≤ 8; 88 numerische Zeilen.
+- **π′ = 3** nur noch bei (0, 0, 1), (0, 1, 1), (1, 1, 1), κ₀ ≤ 9; 111 numerische Zeilen. q_Ω = 0 und (1, 0, 1) fallen.
+- Tragend für §§2–4 ist die Paarzahl (jetzt gegengelesen, #1896).
+
+**Nachgerechnet (Begleitchat).** `PYTHONSAFEPATH=1 ./run.sh`: alle acht Referenzausgaben gleich, Rückgabecode 0.
+
+**Folge.** Dot `auftrag-chatgpt-13-3-pi-vier.md` (π′ = 4 schließen; mit Opus' Zählung folgt dort c = 2, s = 0, p = β = 21). Gegenlesung des Kerns (§§2–4) `auftrag-gegenlesung-13-3-pi-drei-kern.md` (Opus 5.5, Effort high), weil π′ = 3 und 4 darauf weiterbauen.

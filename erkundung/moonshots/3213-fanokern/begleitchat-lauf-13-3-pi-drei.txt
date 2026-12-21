@@ -1,0 +1,5 @@
+Begleitchat-Nachlauf von chatgpt-13-3-pi-drei/run.sh (21.12.2026, Cloud-Container, zwei Kerne)
+Befehl: PYTHONSAFEPATH=1 ./run.sh
+Ausgabe: Alle acht Referenzausgaben stimmen.
+Rückgabecode: 0
+Laufzeit: 3 min 52 s einschließlich Kompilieren

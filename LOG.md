@@ -11185,3 +11185,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (π′ = 2 gegengelesen), zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertachtundneunzigster Teil: Paarzahl gegengelesen, π′ = 5 fällt nach Dot
+
+- **Abgelegt (Pull Request 1896, enthalten):** Opus `erkundung/moonshots/3213-fanokern/gegenlesung-paarzahl.md`: die Paarzahl trägt, präzisiert zu p = 24 − q_Ω − c, mit rahmenfreier zweiter Herleitung.
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei.md` mit Prüfer: π′ = 5 fällt; π′ = 4 eingeengt auf (0, 1, 1), κ₀ ≤ 8; π′ = 3 auf drei Nebentupel, κ₀ ≤ 9.
+- **Nachgerechnet:** Opus' Stichproben-`run.sh`, Ausgabe gleich; Dots `run.sh`, alle acht Referenzausgaben gleich.
+- **Zurück:** `gegenlesung-paarzahl`, `chatgpt-13-3-pi-drei`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-vier`; Opus 5.5 `gegenlesung-13-3-pi-drei-kern`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
