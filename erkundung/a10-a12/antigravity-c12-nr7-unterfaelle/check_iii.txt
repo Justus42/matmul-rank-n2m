@@ -1,0 +1,44 @@
+=== Subcase III SINGLE (all 9 surviving (c_lam, beta, ell_t0, kappa_f) cases) ===
+III SINGLE c=0 b=Y0 ell=st,0 vals=(1,2,4) (NA=10, NI=9, dimBD=21, uniq=1): leaves=0, surv_all=0, min_dim=99
+III SINGLE c=0 b=Y0 ell=st,u vals=(1,2,4) (NA=10, NI=9, dimBD=21, uniq=1): leaves=0, surv_all=0, min_dim=99
+III SINGLE c=0 b=Y1 ell=st,0 vals=(1,2,4) (NA=10, NI=9, dimBD=21, uniq=1): leaves=0, surv_all=0, min_dim=99
+III SINGLE c=0 b=Y1 ell=st,u vals=(1,2,4) (NA=10, NI=9, dimBD=21, uniq=1): leaves=0, surv_all=0, min_dim=99
+III SINGLE c=0 b=Y0+Y1 ell=st,0 vals=(1,2,4) (NA=10, NI=9, dimBD=21, uniq=1): leaves=0, surv_all=0, min_dim=99
+III SINGLE c=0 b=Y0+Y1 ell=st,u vals=(1,2,4) (NA=10, NI=9, dimBD=21, uniq=1): leaves=0, surv_all=0, min_dim=99
+III SINGLE c=1 b=Y0 ell=t,0 vals=(1,2,4) (NA=14, NI=9, dimBD=21, uniq=1): leaves=0, surv_all=0, min_dim=99
+III SINGLE c=1 b=Y1 ell=t,0 vals=(1,2,4) (NA=14, NI=9, dimBD=21, uniq=1): leaves=0, surv_all=0, min_dim=99
+III SINGLE c=1 b=Y0+Y1 ell=t,0 vals=(1,2,4) (NA=14, NI=9, dimBD=21, uniq=1): leaves=0, surv_all=0, min_dim=99
+
+=== Subcase III TRIPLE (all 6 rk(s')=3 models, stop at first witness) ===
+III TRIPLE c=0 b=Y0 ell=triple vals=(1,2,4) (NA=18, NI=9, dimBD=21, uniq=1): leaves=3474, surv_all=0, min_dim=99
+III TRIPLE c=0 b=Y1 ell=triple vals=(1,2,4) (NA=18, NI=9, dimBD=21, uniq=1): leaves=4, surv_all=1 (stopped at first witness), min_dim=20
+  witness |A|=5 |I|=7 dim=20
+    A typ=1 a=(1,0,0) b=(0,0,1) sig=(0,0,1)
+    A typ=2 a=(0,1,0) b=(0,0,1) sig=(1,1,0)
+    A typ=1 a=(0,1,1) b=(1,1,0) sig=(1,1,1)
+    A typ=2 a=(0,1,1) b=(0,0,1) sig=(0,1,0)
+    A typ=1 a=(0,1,1) b=(1,0,1) sig=(1,0,1)
+    I n=(0,0,1) h=2
+    I n=(0,1,1) h=4
+    I n=(0,1,1) h=14
+    I n=(1,0,0) h=3
+    I n=(1,0,1) h=1
+    I n=(1,1,0) h=5
+    I n=(1,1,1) h=7
+III TRIPLE c=0 b=Y0+Y1 ell=triple vals=(1,2,4) (NA=18, NI=9, dimBD=21, uniq=1): leaves=10, surv_all=1 (stopped at first witness), min_dim=20
+  witness |A|=5 |I|=7 dim=20
+    A typ=2 a=(0,1,0) b=(0,0,1) sig=(1,1,0)
+    A typ=1 a=(0,1,1) b=(1,1,0) sig=(1,1,1)
+    A typ=2 a=(0,1,1) b=(0,0,1) sig=(0,1,0)
+    A typ=1 a=(0,1,1) b=(1,0,1) sig=(1,0,1)
+    A typ=1 a=(1,1,1) b=(0,0,1) sig=(0,1,1)
+    I n=(0,0,1) h=2
+    I n=(0,1,0) h=6
+    I n=(0,1,1) h=4
+    I n=(0,1,1) h=9
+    I n=(1,0,0) h=3
+    I n=(1,0,1) h=1
+    I n=(1,1,1) h=7
+III TRIPLE c=1 b=Y0 ell=triple vals=(1,2,4) (NA=22, NI=9, dimBD=21, uniq=1): leaves=1956, surv_all=0, min_dim=99
+III TRIPLE c=1 b=Y1 ell=triple vals=(1,2,4) (NA=22, NI=9, dimBD=21, uniq=1): leaves=270, surv_all=0, min_dim=99
+III TRIPLE c=1 b=Y0+Y1 ell=triple vals=(1,2,4) (NA=22, NI=9, dimBD=21, uniq=1): leaves=270, surv_all=0, min_dim=99
