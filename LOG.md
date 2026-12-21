@@ -11033,3 +11033,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertvierundachtzigster Teil: Frobenius gegen Koszul
+
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-m15-frobenius-koszul.md` mit Programmen: Schranke 2g ≤ d + e; alle Profile mit g = 1 bei m = 13 bis 15 fallen, bei m = 13 bleibt nur 13.3; vier Fenster des binären 74ers ausgeschlossen.
+- **Nachgerechnet:** `run.sh`, Ausgabe gleich; übernommene Programme byte-gleich mit `fenster-pruefer/`.
+- **Vergeben:** Opus `opus-gegenlesung-frobenius-koszul`; Dot `chatgpt-typ-4010` (Typ (4,0,1,0) bei m = 13, 14, 15).
+- **Zurückgestellt:** Fables Architektur-Auftrag für m = 13 bis zu Dots Ergebnis (Nachtrag in der Auftragsdatei).
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

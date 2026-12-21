@@ -15,6 +15,8 @@ Ist R_{F₂}(⟨3,2,13⟩) = 65, also gibt es kein binäres Verfahren der Länge
 - Die Arbeit am Fano-Zweig 28/36 (Lesenotiz unter `erkundung/moonshots/3213-fanokern/begleitchat-lesenotiz.md`) hat lokale Werkzeuge, aber seit 137 → 111 keinen Ausschluss gebracht.
 - Bei m = 10 bis 12 hat deine Beweisarchitektur (`erkundung/a10-a12/fable-beweisarchitektur.md`) den Weg gezeigt, der jetzt in Lean steht; bei m = 12 hat C₁₂ eine lange Fallarbeit gebraucht.
 
+**Nachtrag (21.12.2026, 15:30):** Dots Schranke 2g ≤ d + e (`erkundung/char2-allgemein/chatgpt-m15-frobenius-koszul.md`, noch nicht gegengelesen) schließt auch 13.7 aus; bei m = 13 bliebe nur 13.3, bei m = 14 und 15 je fünf Profile mit g = 0. Dot greift den Typ (4, 0, 1, 0) (13.3, 14.3, 15.3) an. Diesen Auftrag erst starten, wenn Dots Ergebnis vorliegt; dann gilt er für alle verbleibenden Profile bei m = 13 bis 15.
+
 ## Ziel
 
 Ein Plan, der m = 13 über F₂ entscheidbar macht: einheitliche Argumente statt Fallarbeit, wo möglich, und eine Zerlegung in Schritte, die andere Agenten einzeln bearbeiten und prüfen können. Wo du einen Schritt selbst ausführst oder einen Ausschluss findest, umso besser. Wähle den Weg frei; Werkzeuge und Ergebnisse von m = 9 bis 12 und die Lean-Pakete unter `erkundung/char2-allgemein/lean/` darfst du nutzen.

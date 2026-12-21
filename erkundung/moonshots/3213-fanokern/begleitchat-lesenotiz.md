@@ -362,3 +362,5 @@ Auftrag `auftrag-chatgpt-3213-profil-13-3-13-7.md`. Prüfer unter `chatgpt-3213-
 **Nachgerechnet (Begleitchat).** `run.sh`: Ausgabe zeichengleich; die beiden mitgelieferten Zertifikate sind byte-gleich mit `69-gegen-65-pruefer/in65.txt` und `frobenius-pruefer/bin69.json` im Repo.
 
 **Einordnung.** Kein Fortschritt am Profil selbst. Zusammen mit den drei Fano-Zweig-Berichten spricht das dafür, dass m = 13 eine neue Idee braucht, nicht mehr Fallarbeit; Vorschlag: Beweisarchitektur durch Fable (`auftrag-fable-beweisarchitektur-m13.md`, nicht vergeben).
+
+**Nachtrag (21.12.2026, 15:30).** Dots Schranke 2g ≤ d + e (`erkundung/char2-allgemein/chatgpt-m15-frobenius-koszul.md`, nicht gegengelesen) schließt 13.7 aus und gibt für 13.5 einen kurzen Alternativweg. Bei m = 13 bliebe nur 13.3. Fables Architektur-Auftrag ist bis zu Dots Angriff auf den Typ (4,0,1,0) zurückgestellt.

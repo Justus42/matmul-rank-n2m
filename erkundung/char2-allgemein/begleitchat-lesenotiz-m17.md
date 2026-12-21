@@ -326,3 +326,13 @@ Upload von Justus, Fortsetzung von `chatgpt-m19-f2.md`. Programme unter `chatgpt
 **Nachgerechnet (Begleitchat).** `run.sh` (Node, Python): „Aufzählung und Gegenlauf stimmen überein.“, Rest-Ausgabe gleich.
 
 **Einordnung.** Ein echter Profilausschluss bei m = 19, gestützt auf den gegengelesenen Abstieg von 13.5. Gegenlesen zusammen mit dem nächsten m = 19-Schritt.
+
+## Dot: `chatgpt-m15-frobenius-koszul.md` (21.12.2026)
+
+Upload von Justus. Programme unter `chatgpt-m15-frobenius-koszul/`, Lauf in `begleitchat-lauf-m15-frobenius-koszul.txt`.
+
+**Ergebnis (übernommen).** Neue Schranke **2g ≤ d + e**: Lemma F gibt 3m ≤ dim SP₁; der Kern von μ : T ⊗ P₁ → J ⊗ P₂ hat Dimension n (alternierende Matrizen aus h ∈ H), also dim SP₁ ≤ 6m − 3ρ + n = 3m + d + e − 2g. Damit fallen alle Profile mit g = 1 bei m = 13 bis 15: 13.5 (kurzer Alternativweg), 13.7, 14.5, 14.9, 15.6, 15.12, 15.17. Übrig: m = 13 nur 13.3; m = 14: 14.1, 14.2, 14.3, 14.7, 14.8; m = 15: 15.1, 15.2, 15.3, 15.9, 15.10. Bei 14.1 und 15.1 Gleichheit (alle Grad-zwei-Relationen linear erzeugt). Außerdem vier Fenster des binären 74ers ausgeschlossen (0.2, 2.8, 2.11, 2.4); 74 ≤ R_{F₂}(⟨3,2,15⟩) ≤ 75 bleibt.
+
+**Nachgerechnet (Begleitchat).** `run.sh`: Ausgabe zeichengleich (Profiltabelle, vollständige Aufzählung der vier Fenster, Quotientenzeugen). Die übernommenen Programme und Startdaten sind byte-gleich mit `erkundung/moonshots/3215-binaer/fenster-pruefer/`; neu sind `profilecheck.py`, `omegainput.py`, `2.11.kill`, `2.4.kill`.
+
+**Einordnung.** Wenn die Schranke trägt, ist das ein großer, kurzer Schritt: g = 0 überall, m = 13 bis auf 13.3. Die Profiltypen wiederholen sich bei m = 14 und 15: (3,0,0,0), (4,0,0,1), (4,0,1,0), (5,0,1,1), (5,0,2,0). Gegenlesung an Opus (`auftrag-opus-gegenlesung-frobenius-koszul.md`); nächster Dot-Auftrag: Typ (4,0,1,0) einheitlich (`auftrag-chatgpt-typ-4010.md`).

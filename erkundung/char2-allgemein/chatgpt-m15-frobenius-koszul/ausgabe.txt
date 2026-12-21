@@ -1,0 +1,28 @@
+13.3 Frobenius-Untergrenze 39 Koszul-Obergrenze 40 
+13.5 Frobenius-Untergrenze 39 Koszul-Obergrenze 37 Ausschluss
+13.7 Frobenius-Untergrenze 39 Koszul-Obergrenze 38 Ausschluss
+14.1 Frobenius-Untergrenze 42 Koszul-Obergrenze 42 
+14.2 Frobenius-Untergrenze 42 Koszul-Obergrenze 43 
+14.3 Frobenius-Untergrenze 42 Koszul-Obergrenze 43 
+14.5 Frobenius-Untergrenze 42 Koszul-Obergrenze 40 Ausschluss
+14.7 Frobenius-Untergrenze 42 Koszul-Obergrenze 44 
+14.8 Frobenius-Untergrenze 42 Koszul-Obergrenze 44 
+14.9 Frobenius-Untergrenze 42 Koszul-Obergrenze 41 Ausschluss
+15.1 Frobenius-Untergrenze 45 Koszul-Obergrenze 45 
+15.2 Frobenius-Untergrenze 45 Koszul-Obergrenze 46 
+15.3 Frobenius-Untergrenze 45 Koszul-Obergrenze 46 
+15.6 Frobenius-Untergrenze 45 Koszul-Obergrenze 43 Ausschluss
+15.9 Frobenius-Untergrenze 45 Koszul-Obergrenze 47 
+15.10 Frobenius-Untergrenze 45 Koszul-Obergrenze 47 
+15.12 Frobenius-Untergrenze 45 Koszul-Obergrenze 44 Ausschluss
+15.17 Frobenius-Untergrenze 45 Koszul-Obergrenze 42 Ausschluss
+0.2.omega nodes 309458 leaves 0 complete 1
+2.11.omega nodes 42968 leaves 544 complete 1
+2.4.omega nodes 48201 leaves 544 complete 1
+2.8.omega nodes 346305 leaves 30 complete 1
+2.11 544 {'dim': 478, 'span': 54, 'linear-only': 12}
+2.4 544 {'dim': 478, 'span': 54, 'linear-only': 12}
+2.8 30 {'dim': 28, 'span': 2}
+2.11 12
+2.4 12
+Vier Fenster ausgeschlossen.
