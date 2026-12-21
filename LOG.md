@@ -10899,3 +10899,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Stufe 18, Nacharbeit zum Teil gemergt, Entscheidungen zu authors und Literaturwache
+
+- **Gemergt (Justus):** Pull Request 1833 (Antworten auf die Red-Team-Funde, Eintragstext Fassung 3) an `main`; Pull Request 1834 (YAML und Übersicht) an `stufe18`.
+- **Entscheidung Justus (09:44) zu Nr. 37:** Justus bleibt unter `authors`; dazu ein Satz, dass er dort als Koordinator und Verantwortlicher steht, nicht als Autor der mathematischen Argumente oder Lean-Beweise.
+- **Entscheidung Justus (09:44) zu Nr. 38:** kurzer Nachtrag zur Literaturwache über ChatGPT (Dot), Auftrag `erkundung/stufe18/s18-09-auftrag-literaturwache-nachtrag.md`.
+- **Ablauf:** Die Nacharbeit-Sitzung nimmt den Satz zu `authors` und das Ergebnis des Wache-Nachtrags in einen gemeinsamen weiteren Pull Request an `stufe18` und an `main`; danach die Läufe auf dem Kopf und der Nachtrag der Laufnummern.
+- **Notiert:** Hinweis von Dot zur Übertragung des Defektpreises (Lesenotiz Fanokern), ohne Bericht.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
