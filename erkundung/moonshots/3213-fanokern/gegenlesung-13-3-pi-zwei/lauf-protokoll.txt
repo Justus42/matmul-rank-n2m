@@ -1,0 +1,26 @@
+Läufe der vier run.sh am Lesestand 146585766525b534e9b14cac7275f9916e72bd65 (2026-12-21, UTC), PYTHONPATH=. gesetzt.
+
+== chatgpt-13-3-pi-zwei.log (letzte Zeilen)
+Ausgaben stimmen mit den Referenzen überein.
+EXIT 0 SECONDS 129
+
+== chatgpt-13-3-pi-zwei-rest.log (letzte Zeilen)
+Ausgaben stimmen mit den Referenzen überein.
+EXIT 0 SECONDS 4
+
+== chatgpt-13-3-pi-zwei-schluss.log (letzte Zeilen)
+Only in output: rahmenprobe.log
+EXIT 1 SECONDS 30
+
+== kappa.log (letzte Zeilen)
+  Reiner Rang 3, Nichtnullvektoren der Farben (3, 0, 1): 12
+  Reiner Rang 3, Nichtnullvektoren der Farben (3, 1, 0): 12
+Alle Ausgaben stimmen mit den beigelegten Referenzen überein.
+EXIT 0 SECONDS 5
+
+Anmerkung: kappa = FIRST=55 LAST=55 JOBS=1 bash chatgpt-13-3-kappa-zehn/run.sh (Einzelbahn samt pi2.py, §6).
+Der volle kappa-zehn-Lauf (Bahnen 1-96) steht in ../gegenlesung-13-3-pi-eins/lauf-protokoll.txt.
+
+== Schluss-Lauf mit unveraendertem run.sh, nur diff ohne rahmenprobe.log (sed-Abwandlung):
+sed 's#diff -ru "$src/referenz" output#cat output/rahmenprobe.log; diff -ru -x rahmenprobe.log "$src/referenz" output#' run.sh
+Ausgabe: 'START 1  2212102' (Inhalt von rahmenprobe.log), dann 'Alle Ausgaben stimmen mit referenz/ ueberein.', 30,7 s.

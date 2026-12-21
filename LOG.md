@@ -11174,3 +11174,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebenundneunzigster Teil: π′ = 2 gegengelesen, Punktzählung mit sieben Punkten in Lean
+
+- **Abgelegt (Pull Request 1894, enthalten):** Opus `erkundung/moonshots/3213-fanokern/gegenlesung-13-3-pi-zwei.md`: π′ = 2 fällt, Präzisierungen P1 bis P6; für π′ ≥ 3 wird die Paarzahl tragend.
+- **Abgelegt (Pull Request 1892, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-e11-sieben.md` mit `paket-e11-sieben`: Punktzählung mit bis zu sieben Punkten, lokale Verluste. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Nachgerechnet:** Opus' Stichproben-`run.sh`, Ausgabe gleich. Actions an Pull Request 1892: alle siebzehn Erkundungspakete grün.
+- **Zurück:** `gegenlesung-13-3-pi-zwei`, `opus-lean-e11-sieben`.
+- **Vergeben:** Opus 5.5 `gegenlesung-paarzahl`, `opus-lean-e11-quadrik`. **Nachtrag:** in `auftrag-chatgpt-13-3-pi-drei.md`.
+- **Nachgeführt:** `erkundung/stand.yml` (π′ = 2 gegengelesen), zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
