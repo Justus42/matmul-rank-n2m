@@ -4,15 +4,16 @@
 # Comparator configuration lean/comparatorRankNine.json).
 #
 # Written in stage 18 of the project: first version by task S18-01, entry text transferred by
-# task S18-06. The text of record is section I of erkundung/stufe18/eintragstext-a9-fassung2.md
-# (on main; version 2 of 21 December 2026). project.description contains its abstract and
+# task S18-06, corrected after the red-team readings by task S18-08. The text of record is
+# section I of erkundung/stufe18/eintragstext-a9-fassung3.md (on main; version 3 of
+# 21 December 2026). project.description contains its abstract and
 # sections I.1, I.2, I.4, I.6 and I.7 and a summary of I.3, in plain ASCII except for the name
 # Bläser, so that it stays under 10,000 characters; the methods of I.3 are summarized (full
 # text in the entry text). The provenance by part of the proof asked for in I.6 is in
 # sources[0].contributors and automation, section I.5 is in review.notes, and the references
 # of section I.8 are listed under sources and related_formalizations. The report of task
-# S18-06 is lean/prosa/s18_06_schlusslauf.md.
-# Still open: the red-team readings (review.notes, RED TEAM, marked TO FILL).
+# S18-06 is lean/prosa/s18_06_schlusslauf.md. The red-team findings and the answers to them
+# are in erkundung/stufe18/redteam/antworten.md (on main).
 # Modelled on lean/palomarPlusOne/formalization.yaml, which stays unchanged. Not submitted; no
 # agent submits. Whether and when this entry is submitted is decided by the repository owner,
 # who alone submits.
@@ -26,91 +27,116 @@ project:
   name: "The tensor rank of 3x2 by 2x9 matrix multiplication is 45 over every field"
   description: >-
     For a field K, let R_K(<n,p,m>) denote the tensor rank of multiplying an n x p matrix by a p
-    x m matrix over K, that is, the least number of products in a bilinear algorithm. We prove
-    in Lean 4 with Mathlib that R_K(<3,2,9>) = 45 for every field K, with no condition on the
-    characteristic. The upper bound 45 is the classical construction of Hopcroft and Kerr
-    (1971). The contribution is the lower bound 45. The strongest lower bound we found in the
-    literature for this format is 44, from Yang's general bound R(<3,2,m>) >= ceil((24m + 2)/5)
-    (arXiv:2609.14393); equality at m = 9 was expected under the Hopcroft-Kerr conjecture but,
-    to our knowledge, not proved. This rests on a literature check of 20 December 2026 with the
-    limitations stated under RELATION TO PREVIOUS WORK. The research and the formalization for
-    this entry were carried out by AI systems; the work was coordinated by Justus Jeserigk.
-    According to the project's records, no human wrote or reviewed the mathematical arguments
-    of this entry or its Lean proofs.
+    x m matrix over K, that is, the least number of products in a bilinear algorithm. This entry
+    registers a Lean 4 proof, with Mathlib, that R_K(<3,2,9>) = 45 for every field K, with no
+    condition on the characteristic. The upper bound 45 comes from an algorithm with 45 products
+    built in this repository after the construction of Hopcroft and Kerr (1971); its integer
+    tables were computed here, not copied from their paper. The contribution is the lower bound
+    45. The strongest lower bound we found in the literature for this format is 44, from Yang's
+    general bound R(<3,2,m>) >= ceil((24m + 2)/5) (arXiv:2609.14393). Hopcroft and Kerr
+    conjectured that their construction is optimal, which predicts 45 at m = 9; we found no
+    earlier proof of this value. For every m >= 16 the conjecture fails (OPEN QUESTIONS). This
+    rests on a literature check of 20 December 2026 with the limitations stated under RELATION
+    TO PREVIOUS WORK. The research and the formalization for this entry were carried out by AI
+    systems; the work was coordinated by Justus Jeserigk. According to the project's records, no
+    human wrote or reviewed the mathematical arguments of this entry or its Lean proofs.
     SETTING. For a field K, R_K(<n,p,m>) is the least number r of products in a bilinear
     algorithm A*B = sum_{t<r} alpha_t(A) beta_t(B) C_t. Here A is an n x p matrix, B is a p x m
-    matrix, alpha_t and beta_t are K-linear forms, and the C_t are fixed n x m matrices. Linear
-    operations are not counted. Border rank, symmetric rank and non-bilinear algorithms are not
-    used. In Lean the rank is MatMulRank.tensorRank K n p m, the infimum of the lengths of
-    bilinear algorithms over [Field K]. The definition block is identical to the one of the
-    earlier entries of this repository (checked in every CI build). There is no restriction on
-    K beyond [Field K]. Tensor rank is invariant under permuting the three dimensions of the
-    format, so the result also gives R_K(<2,3,9>) = R_K(<9,2,3>) = 45 and the other
-    orientations. These standard facts are not part of the registered statement.
+    matrix, alpha_t and beta_t are K-linear forms, and the C_t are fixed n x m matrices. Only
+    the products alpha_t(A) beta_t(B) are counted; linear operations, including multiplication
+    by fixed scalars, are free. The statement says nothing about border rank, symmetric rank or
+    non-bilinear (for example commutative) algorithms. In Lean the rank is MatMulRank.tensorRank
+    K n p m, the infimum of the lengths of bilinear algorithms over [Field K]. In the registered
+    statement, 2 is the inner dimension: a 3 x 2 matrix is multiplied by a 2 x 9 matrix. The
+    definition block of the statement file is identical to the one in
+    MatMulRank/Definitions.lean, which the Solution imports (compared in every CI build); the
+    earlier entries of this repository use the same definitions. There is no restriction on K
+    beyond [Field K]. By the standard symmetry of tensor rank under permutations of the format,
+    which is not formalized in this entry, the same value holds for <2,3,9>, <9,2,3> and the
+    other orientations. Only <3,2,9> is registered.
     THE REGISTERED STATEMENT, stated in lean/MatMulRank/ChallengeRankNine.lean and proved in
     lean/MatMulRank/SolutionRankNine.lean: MatMulRank.rank_three_two_nine_eq_45_all: for every
-    field K, R_K(<3,2,9>) = 45. A one-line overview with a link to the proof and the lemmas that
-    carry it is in lean/palomarRankNine/OVERVIEW.md.
+    field K, R_K(<3,2,9>) = 45. An overview of the statement, with links to the proof and to the
+    lemmas that carry it, is in lean/palomarRankNine/OVERVIEW.md.
     METHODS (summary; Lean checks the proofs, not this summary). Only the statement above is
-    registered and compared; the lemmas named in OVERVIEW.md are kernel-checked in the build
-    but not registered. The lower bound starts from a decomposition of length 44 and derives a
-    contradiction; no finite-field enumeration is used. Upper bound: Hopcroft and Kerr's
-    decompositions of <3,2,6> with 30 products and of <3,2,3> with 15 products on disjoint
-    column blocks, with coefficients in {-1, 0, 1}; the identity over Z is checked by kernel
-    computation (decide +kernel) and by a separate program. Lower bound when 2 != 0: over the
-    field of rational functions K(t), Yang's bound leaves exactly 44 products; in Yang's normal
-    form and a moving frame, a kernel inequality, dimension identities and two defect estimates
-    leave two parameter profiles with vanishing defect, and a quadratic bound (all second-order
-    Brent errors vanish) excludes both. The hypothesis 2 != 0 enters through second
-    derivatives. Characteristic 2: a second Hasse derivative replaces the second ordinary
-    derivative and excludes one profile; the remaining profile (case A) is excluded over fields
-    of characteristic 2 by a rigidity argument formalized in fifteen steps: frame dimensions
-    and ten distinguished normals with cubic unisolvence; a 17-dimensional row model with
-    operators T and N and an exact budget that leaves a one-dimensional defect space; global
-    rank statements (exactly one singular block of T, at the intersection of exactly two
-    exceptional lines) and a deformation argument; the geometry of the two exceptional lines
-    (three outer blocks, at least five defective lines); and coordinate cubics, excluded for
-    dependent linear parts by a quadric through eight normals and for independent ones by a
-    univariate elimination that allows at most three common torus zeros. Combination: the
-    proof distinguishes (2 : K) = 0 from (2 : K) != 0 inside; with the upper bound this gives
-    the registered equality. Details are in the entry text, section I.3.
-    RELATION TO PREVIOUS WORK. A literature check of 20 December 2026 (lit/WACHE.md) found no
-    prior result that proves R_K(<3,2,9>) >= 45, over every field or over any particular field.
-    The check has limits: Bläser's papers and Hopcroft-Kerr 1971 were read only as publisher
-    abstracts (the 1969 technical report of Hopcroft and Kerr in the original scan); formulas
-    from Nazarov were taken at second hand. It cannot exclude results outside the sources it
-    examined. Upper bound: Hopcroft and Kerr (SIAM J. Appl. Math. 20, 1971) give R(<p,2,n>) <=
-    ceil((3pn + max(p,n))/2), which is 45 at (p,n) = (3,9); they conjecture optimality. The
-    Lille catalogue lists a decomposition of <2,3,9> with 45 products without a claim of
-    minimality. Lower bounds: Yang (arXiv:2609.14393v3, Theorem 1) proves R(<3,2,m>) >=
-    ceil((24m + 2)/5) over every field for m >= 3, which is 44 at m = 9. Bläser's rectangular
-    bound (Comput. Complexity 8, 1999) gives at most 38 for this format in any orientation.
-    Shitov's R(<2,2,m>) = ceil(7m/2) with one substitution step gives 41. Over GF(2), Ivanov
-    (PALOMAR-2026-12-19-000146) gives 43. We found no bound of 45 in any source examined. Our
-    earlier entries: lower bounds for <3,2,m> registered earlier from this repository (slopes
-    and families, PALOMAR-2026-12-16-000056 and earlier) give at most 44 at m = 9. This holds
-    for all eight earlier entries (PALOMAR-2026-11-26-000064 to PALOMAR-2026-12-19-000180): two
-    of them concern other formats, the families for m = 5k + 2 and m = 5k + 3 do not contain m
-    = 9, the exact values at m = 7 and m = 8 give 41 and 43 after substitution, and the slope
-    bounds give 44.
+    registered and compared; the lemmas named in OVERVIEW.md are kernel-checked in the build but
+    not registered. No self-contained, reviewed prose proof accompanies this entry; the prose
+    drafts in the repository are working notes without review status. The lower bound assumes an
+    algorithm with fewer than 45 products and derives a contradiction; the proof is uniform in K
+    and enumerates neither fields nor algorithms over finite fields. Upper bound: a 30-product
+    algorithm for <3,2,6> and its first 15 products restricted to three columns, a 15-product
+    algorithm for <3,2,3>, on disjoint column blocks, with coefficients in {-1, 0, 1}; the
+    tables follow the construction of Hopcroft and Kerr as reproduced by Lacelle
+    (arXiv:2606.13408v3), partly found again by search. Lean checks both identities over Z by
+    kernel computation (decide +kernel), maps them into K and joins the blocks; a separate
+    program checks the combined identity. Lower bound when 2 != 0: over the field of rational
+    functions K(t), which is infinite, Yang's bound (formalized in this repository,
+    YangN3.yang_theorem_one_proof) leaves exactly 44 products; in Yang's normal form and a
+    moving frame over a further field of rational functions, a kernel inequality, dimension
+    identities and two defect estimates leave two parameter profiles with vanishing defect, and
+    a quadratic bound (all second-order Brent errors vanish) excludes both. The hypothesis 2 !=
+    0 enters through second derivatives, in the budget of the moving frame, the kernel
+    inequality and the quadratic bound; this case does not use the rigidity argument. Lower
+    bound without 2 != 0, and characteristic 2: for every field, a second Hasse derivative
+    replaces the second ordinary derivative and excludes one profile; the remaining profile
+    (case A) is excluded over fields of characteristic 2 by a rigidity argument formalized in
+    fifteen Lean packages, the last of which also contains the combination (frame dimensions and
+    ten distinguished normals; a 17-dimensional row model with a one-dimensional defect space;
+    global rank statements and a deformation argument; the geometry of two exceptional lines
+    with three outer blocks and at least five defective lines; and coordinate cubics, which have
+    at most three common torus zeros when their linear parts are independent and are excluded by
+    a quadric through eight normals otherwise). Combination: the proof distinguishes (2 : K) = 0
+    from (2 : K) != 0 inside; with the upper bound this gives the registered equality. Details
+    are in section I.3 of erkundung/stufe18/eintragstext-a9-fassung3.md in the repository.
+    RELATION TO PREVIOUS WORK. A literature check of 20 December 2026, recorded in lit/WACHE.md
+    with its sources, search terms, databases and registry queries, found no prior result that
+    proves R_K(<3,2,9>) >= 45, over every field or over any particular field. The check has
+    limits: Bläser's papers (1999, 2001, 2003) and Hopcroft-Kerr 1971 were read only as
+    publisher abstracts (the 1969 technical report of Hopcroft and Kerr in the original scan, at
+    the relevant pages); the formulas of JaJa-Takche and of Nazarov were taken at second hand.
+    The search was not exhaustive and cannot exclude results outside the sources it examined.
+    Upper bound: Hopcroft and Kerr (SIAM J. Appl. Math. 20, 1971) give R(<a,2,b>) <= ceil((3ab +
+    max(a,b))/2), independently of the field, which is 45 at (a,b) = (3,9); their 1969 technical
+    report conjectures that this is optimal. Lower bounds: Yang (arXiv:2609.14393v3, Theorem 1)
+    proves R(<3,2,m>) >= ceil((24m + 2)/5) over every field for m >= 3, which is 44 at m = 9;
+    the bound R(<3,2,m>) > 24m/5 of Tsyganov, Parkina, Samsonov and Rakhuba (arXiv:2609.22054v1)
+    also gives 44. Bläser's rectangular bound (Comput. Complexity 8, 1999) gives lower-bound
+    values of at most 38 for this format in any orientation; his other bounds need a square
+    format or two equal dimensions of at least 3. Shitov's R(<2,2,m>) = ceil(7m/2) over every
+    field gives 32 at m = 9, and one substitution step adds 9, which gives 41. Over GF(2), JaJa
+    and Takche (1985) give 42 and Ivanov (PALOMAR-2026-12-19-000146) gives 43; over larger
+    finite fields Ivanov's bound is weaker, and Nazarov's bound for finite fields (2023) gives
+    at most 41. Stapleton's general bounds (Zenodo 24732045) do not apply to this format. In the
+    sources examined we found no result that implies a lower bound of 45 for this format. Our
+    earlier entries: lower bounds for <3,2,m> registered earlier from this repository give at
+    most 44 at m = 9. This holds for all eight earlier entries (PALOMAR-2026-11-26-000064 to
+    PALOMAR-2026-12-19-000180): two of them concern other formats (<4,2,4> in
+    PALOMAR-2026-11-26-000064; no statement of PALOMAR-2026-12-19-000180 applies to an
+    orientation of <3,2,9>), the families for m = 5k + 2 and m = 5k + 3 do not contain m = 9,
+    the exact values at m = 7 and m = 8 give 41 and 43 after substitution, and the slope bounds
+    of PALOMAR-2026-12-10-000009 and PALOMAR-2026-12-16-000056 give 44.
     AI PROVENANCE AND HUMAN INVOLVEMENT. The mathematical arguments and all Lean proofs of this
     entry were produced by AI systems: Claude (Opus 5.5 in Claude Code; Fable 5.2), OpenAI
-    ChatGPT (exact model version not verified), GPT 6.2 Astra and GPT Sol (OpenAI, in Codex)
-    and Gemini 4 Neon. Contributions by part of the proof are listed under sources and
-    automation, the verification under review. A Claude companion session (Claude Opus 5.5, in
-    the Claude app) drafted this text and coordinated the stage-18 tasks. Statement checks were
-    done by a fresh Claude Code session and by GPT 6.2 Sol. Justus Jeserigk (a physician, not a
-    mathematician) coordinated the work and made the decisions about scope and submission.
-    According to the project's records, no human wrote or checked the mathematical arguments of
-    this entry or its Lean proofs; this does not concern the external results and libraries
-    cited here.
+    ChatGPT (dot assistant; exact model version not verified) and OpenAI Codex (the project log
+    names the model Sol, without version), with a Lean plan by GPT 6.2 Astra (OpenAI, in Codex).
+    Claude Fable 5.2 and Gemini 4 Neon cross-read the rigidity argument. Contributions by part
+    are listed under sources and automation. Modules of earlier entries: provenance in those
+    entries. The literature check was done by OpenAI ChatGPT (dot assistant; exact model version
+    not verified). A Claude companion session (Claude Opus 5.5, in the Claude app) drafted this
+    text and coordinated the tasks for this entry. Statement checks were done by a fresh Claude
+    Code session and by GPT 6.2 Sol, red-team readings by Gemini 4 Helium, Claude Fable and GPT
+    6.2 Sol (review.notes). Justus Jeserigk (a physician, not a mathematician) coordinated the
+    work and made the decisions about scope and submission. According to the project's records,
+    no human wrote or checked the mathematical arguments of this entry or its Lean proofs; this
+    does not concern the external results and libraries cited here.
     OPEN QUESTIONS. For which m does R_K(<3,2,m>) equal the Hopcroft-Kerr value 5m over every
-    field? It does for 3 <= m <= 9 (m = 7, 8 and 9 from this repository: PALOMAR-2026-11-29-000120,
-    PALOMAR-2026-12-03-000032 and this entry) and fails over every field for every m >= 16,
-    where the same repository gives R_K <= 5m - floor(m/16), so that R_K(<3,2,16>) = 79
-    (PALOMAR-2026-12-16-000056). For 13 <= m <= 15 it fails over every field with at least
-    three elements, where the same entry gives the ranks 64, 69 and 74. The cases 10 <= m <= 12
-    are open.
+    field? For 3 <= m <= 6 it does by Yang's bound and the Hopcroft-Kerr construction, and for m
+    = 7, 8 and 9 by registry entries of this repository (PALOMAR-2026-11-29-000120,
+    PALOMAR-2026-12-03-000032 and this entry). It fails over every field for every m >= 16:
+    PALOMAR-2026-12-16-000056 proves R_K(<3,2,m>) <= 5m - floor(m/16) over every field for m >=
+    3, and R_K(<3,2,16>) = 79 over every field. For 13 <= m <= 15 it fails over every field with
+    at least three elements, where the same entry proves the ranks 64, 69 and 74. For 10 <= m <=
+    12 the question is open.
   authors:
     - name: "Justus Jeserigk"
       github: "Justus42"
@@ -138,7 +164,9 @@ sources:
       entries and, for the upper bound, on the construction of Hopcroft and Kerr, all
       identified separately below. A literature check of 20 December 2026 (lit/WACHE.md),
       with the limits stated in project.description, found no prior result that proves
-      R_K(<3,2,9>) >= 45 over every field or over any particular field. The classification
+      R_K(<3,2,9>) >= 45 over every field or over any particular field. The registered theorem
+      is the theorem MatMulRank.rank_three_two_nine_eq_all of the ported file
+      YangBounds/RankNineAllO.lean under the name of the statement file. The classification
       original-proof is a statement of provenance, not a consequence of the Lean verification.
       Provenance by part of the proof, as recorded in the research log (LOG.md), the reports
       of the source packages and the commits that added the Lean files: lower bound for 2 !=
@@ -154,14 +182,15 @@ sources:
       - name: "Claude Code (Claude Opus 5.5, Anthropic, claude-opus-5-5)"
         role: >-
           The Lean proofs of the reduction to case A without 2 != 0 (paket-11), of the
-          exclusion of case A in characteristic 2 in fifteen steps (paket-a9-a to paket-a9-o)
-          and of the combination; this entry's Challenge and Solution.
-      - name: "OpenAI ChatGPT (exact model version not verified)"
+          exclusion of case A in characteristic 2 in fifteen packages (paket-a9-a to
+          paket-a9-o, the last of which also contains the combination); this entry's
+          Challenge and Solution.
+      - name: "OpenAI ChatGPT (dot assistant; exact model version not verified)"
         role: >-
           Proof draft behind the lower bound for 2 != 0 (the quadratic bound for vanishing
           defect and the case analysis at m = 9) and its Lean plan; proof drafts of the
           rigidity argument that excludes case A in characteristic 2 and of its steps, and the
-          step plan.
+          step plan; the literature check of 20 December 2026 (lit/WACHE.md).
       - name: "Claude Fable (Anthropic, claude-fable-5-2)"
         role: >-
           Proof draft of the reduction to case A without 2 != 0 (second Hasse derivative);
@@ -171,11 +200,11 @@ sources:
       - name: "Codex (OpenAI; the research log names the model Sol, without version)"
         role: >-
           Lean proofs of the lower bound for 2 != 0 (paket-5, paket-7) and of the upper bound
-          (lean/YangBounds/Upper3x2x9.lean, in the main Lean tree since stage 16).
+          (lean/YangBounds/Upper3x2x9.lean, in the main Lean tree before this entry).
       - name: "Gemini 4 Neon (Google, gemini-4-neon, in the Gemini app)"
         role: "Cross-readings of the rigidity argument."
       - name: "Claude companion session (Claude Opus 5.5, Anthropic, in the Claude app)"
-        role: "Drafting of the entry text and coordination of the stage-18 tasks."
+        role: "Drafting of the entry text and coordination of the tasks for this entry."
       - name: "Justus Jeserigk"
         role: "Coordination of the project and merging of changes."
   - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
@@ -186,7 +215,8 @@ sources:
     relationship: background
     note: >-
       Yang proves R(<3,2,m>) >= ceil((24m + 2)/5) over every field for m >= 3, which is 44 at
-      m = 9. The compared theorem adds one. The proof starts from this bound and Yang's normal
+      m = 9. At m = 9 the lower-bound half of the compared theorem exceeds this bound by one.
+      The proof starts from this bound and Yang's normal
       form for <3,2,m>; Yang's normalisation and lemmas are formalised in this repository
       (lean/YangBounds/). No file of that work is used.
   - title: "On minimizing the number of multiplications necessary for matrix multiplication"
@@ -196,33 +226,56 @@ sources:
     location: "SIAM J. Appl. Math. 20(1) (1971), 30-36; technical report TR 69-44, Cornell University (1969)"
     relationship: background
     note: >-
-      R(<p,2,n>) <= ceil((3pn + max(p,n))/2), which is 45 at (p,n) = (3,9); optimality is
-      conjectured. Source of the construction behind the upper bound:
-      lean/YangBounds/Upper3x2x9.lean joins the 30-product algorithm for <3,2,6> of
-      verfahren/3x2x6-r30-hk71.json with its first 15 products as a 15-product block for
-      <3,2,3>. No file or table of that work is copied: following their construction, the
-      30 products were determined in this repository (origin field of the data file), so no
-      licence applies.
+      R(<a,2,b>) <= ceil((3ab + max(a,b))/2), independently of the field, which is 45 at
+      (a,b) = (3,9); the technical report of 1969 conjectures optimality. Source of the
+      construction behind the upper bound: lean/YangBounds/Upper3x2x9.lean joins the
+      30-product algorithm for <3,2,6> of verfahren/3x2x6-r30-hk71.json with its first 15
+      products as a 15-product block for <3,2,3>. No file or table of that work is copied:
+      following their construction as reproduced by B. Lacelle (A catalog of fast matrix
+      multiplication algorithms with exhaustive derivations, arXiv:2606.13408v3, Section
+      7.1), the 30 products were determined in this repository, the products for pairs of
+      rows by an exhaustive search (origin field of the data file).
   - title: "Lower bounds for the multiplicative complexity of matrix multiplication"
     authors: ["M. Bläser"]
     type: paper
     id: "doi:10.1007/s000370050028"
-    location: "Comput. Complexity 8 (1999)"
+    location: "Comput. Complexity 8 (1999), 203-226"
     relationship: background
-    note: "Rectangular bound kl + lm + k - l + m - 3 for <k,l,m>, 2 <= k <= m (read as publisher abstract and at second hand); at most 38 for <3,2,9> in any orientation."
+    note: "Rectangular bound kl + lm + k - l + m - 3 for <k,l,m>, 2 <= k <= m (read as publisher abstract and at second hand); lower-bound values of at most 38 for <3,2,9> in any orientation. Bläser's other bounds (FOCS 1999, STACS 2001, J. Complexity 2003) need a square format or two equal dimensions of at least 3."
   - title: "Determining the tensor rank of 2x2xm matrix multiplication"
     authors: ["Y. Shitov"]
     type: other
     id: "doi:10.13140/RG.2.2.29432.61441"
     location: "preprint, 30 August 2026"
     relationship: background
-    note: "R(<2,2,m>) = ceil(7m/2); with one substitution step this gives 41 for <3,2,9>."
+    note: "R(<2,2,m>) = ceil(7m/2) over every field, 32 at m = 9; one substitution step adds 9, which gives 41 for <3,2,9>."
   - title: "Distinguishing fields by matrix multiplication rank"
     authors: ["A. Ivanov"]
     type: other
     location: "github.com/AIV5/mmfield; Palomar entry PALOMAR-2026-12-19-000146"
     relationship: background
-    note: "For finite fields; over GF(2) it gives R(<3,2,9>) >= 43."
+    note: "For finite fields; over GF(2) it gives R(<3,2,9>) >= 43, over larger finite fields less."
+  - title: "A lower bound for <3,2,m> matrix multiplication"
+    authors: ["A. Tsyganov", "U. Parkina", "S. Samsonov", "M. Rakhuba"]
+    type: paper
+    id: "arXiv:2609.22054"
+    location: "version 1 of 18 September 2026, Theorem 1"
+    relationship: background
+    note: "Over every field; 44 at m = 9."
+  - title: "On a lower bound for the bilinear complexity of matrix multiplication over a finite field"
+    authors: ["A. A. Nazarov"]
+    type: paper
+    id: "doi:10.3103/S0278641923040155"
+    location: "Vestnik Moskov. Univ. Ser. 15 (2023), no. 4, 41-53"
+    relationship: background
+    note: "For finite fields; at most 41 for <3,2,9> in any orientation (formula taken at second hand)."
+  - title: "Universal Arbitrary-Field Matrix Multiplication Tensor Rank Lower Bounds: R_K(<3,3,m>) >= 6m + 1 and R_K(<n,l,m>) >= (n+l)m + n - 2"
+    authors: ["M. Drake Stapleton"]
+    type: other
+    id: "doi:10.5281/zenodo.24732045"
+    location: "1 December 2026"
+    relationship: background
+    note: "Its general bounds do not apply to an orientation of <3,2,9>."
   - title: "Collection of fast matrix multiplication algorithms"
     authors: ["A. Sedoglavic"]
     type: other
@@ -273,13 +326,16 @@ automation:
         the fifteen packages that exclude case A in characteristic 2 and combine the cases
         (paket-a9-a to paket-a9-o), one session per package, in an exploration directed by the
         repository owner. In stage 18 of the project, single tasks went to fresh Claude Code
-        sessions: the port of the 31 files of the import closure, unchanged, into the main Lean
-        tree together with this Challenge, this Solution and the Comparator configuration (task
+        sessions: the port of 31 files from the exploration packages (the part of the import
+        closure not yet in the main Lean tree), unchanged, into the main Lean tree together
+        with this Challenge, this Solution and the Comparator configuration (task
         S18-01); a second checking program for the 45-product decomposition in Python with
         integer arithmetic, written without access to the generators or earlier checkers
         (S18-03, pruefer/zweitpruefung-s18/); the statement check in a reviewer role (S18-04);
         the transfer of the literature watch and the entry text, the final run, the dependency
-        list and the overview (S18-06). A Claude companion session (Claude Opus 5.5, in the
+        list and the overview (S18-06); the answers to the red-team findings and the
+        corrections of this file, the overview and the entry text (S18-08). A Claude companion
+        session (Claude Opus 5.5, in the
         Claude app) coordinated the tasks and drafted the entry text.
     - method: agent
       models: ["openai/gpt-6.2-astra"]
@@ -292,23 +348,27 @@ automation:
         and of the upper bound (lean/YangBounds/Upper3x2x9.lean), from prompts of an earlier
         companion chat.
     - method: other
-      models: ["OpenAI ChatGPT (exact model version not verified)", "claude-fable-5-2", "gemini-4-neon", "openai/gpt-6.2-sol"]
+      models: ["OpenAI ChatGPT (dot assistant; exact model version not verified)", "claude-fable-5-2", "gemini-4-neon", "openai/gpt-6.2-sol", "gemini-4-helium"]
       tool_setup: >-
-        OpenAI ChatGPT (exact model version not verified), used in chats of the repository
-        owner, wrote the proof draft behind the lower bound for 2 != 0
+        OpenAI ChatGPT (dot assistant; exact model version not verified), used in chats of the
+        repository owner, wrote the proof draft behind the lower bound for 2 != 0
         (erkundung/steigung-150-31/quadratisch/chatgpt-7-k52.md) and its Lean plan
         (erkundung/steigung-150-31/lean/bauplan-k52-m9.md), and the proof drafts of the
         rigidity argument for case A in characteristic 2 and of its steps
         (erkundung/char2-allgemein/claude/chatgpt-a9-globaler-starrheitssatz.md, the step plan
         3578b6e8-chatgpt-a9-wegdatei-starrheit.md and chatgpt-a9-nr31-ohne-bezout.md there,
-        among others). Claude Fable 5.2 (Anthropic, claude-fable-5-2, via the Claude Console
+        among others), and the literature check of 20 December 2026 (lit/WACHE.md). Claude
+        Fable 5.2 (Anthropic, claude-fable-5-2, via the Claude Console
         and batch requests) wrote the draft of the reduction to case A
         (erkundung/fable-char2/fable-char2-k52-antwort.md) and cross-read the rigidity argument
         and the plan for its Lean proof. Gemini 4 Neon (Google, in the Gemini app) cross-read
         the rigidity argument. GPT 6.2 Sol (OpenAI, openai/gpt-6.2-sol), with only the
         Challenge file and the definitions, compared the statement with its intended
-        mathematical meaning (pruefvermerke/openrouter/s18-aussagenabgleich-sol.md). Further
-        mathematical, literature and review contributions are documented in the research log.
+        mathematical meaning (pruefvermerke/openrouter/s18-aussagenabgleich-sol.md). Gemini 4
+        Helium (Google, requested as gemini-4-helium through an API bridge), Claude Fable (in
+        Claude Code) and GPT 6.2 Sol (openai/gpt-6.2-sol via OpenRouter, batch request) did
+        the red-team readings (review.notes, RED TEAM). Further mathematical, literature and
+        review contributions are documented in the research log.
   notes: >-
     The repository owner, who is not a mathematician, directed the work and set the rules
     (PROTOKOLL.md). Failed attempts: versuche/. Project log: LOG.md and archiv/.
@@ -318,7 +378,9 @@ review:
   reviewers:
     - "Claude Code (Claude Opus 5.5, claude-opus-5-5), a fresh session in a reviewer role, separate from the authoring sessions (statement check)"
     - "GPT 6.2 Sol (OpenAI, openai/gpt-6.2-sol), statement check"
-    - "TO FILL (red team: Gemini 4 Helium, Claude Fable, GPT Astra)"
+    - "Gemini 4 Helium (Google, requested as gemini-4-helium through an API bridge, thinking high), red-team reading"
+    - "Claude Fable (Anthropic, in Claude Code, effort high), red-team reading"
+    - "GPT 6.2 Sol (OpenAI, openai/gpt-6.2-sol via OpenRouter, batch request, reasoning high), red-team reading"
   notes: >-
     No human mathematician has reviewed the proofs. Independent examination is welcome. LEAN.
     Lean 4 (toolchain leanprover/lean4:v4.36.0) with Mathlib at commit
@@ -333,8 +395,10 @@ review:
     earlier entry. It uses 31 files (13,469 lines) ported unchanged from the project's
     exploration packages (file list with SHA-256 in lean/prosa/s18_01_portierung.md) and
     earlier modules of the repository. No sorry, no native_decide and no axiom declaration
-    occur in the ported files outside comments. The results below are recorded in the
-    repository's GitHub Actions runs; the source files alone do not establish them. RUNS. The
+    occur in the ported files outside comments; a custom axiom or a use of native_decide
+    anywhere in the dependencies of the theorem would appear in the axiom report. The
+    results below are recorded in the repository's GitHub Actions runs; the source files
+    alone do not establish them. RUNS. The
     runs cited here are GitHub Actions runs of this repository on the head
     f6c95e1bd334e41434ad4465030bfd8396ddf0ee of the port (task S18-01; Lean build and Comparator
     checked the merge commit fac2fea2ba54512d75ba03f4b7ed8868fc928d30 of its pull request).
@@ -357,8 +421,16 @@ review:
     from the permitted axioms is rejected, as intended. A further second run (workflow
     zweitlauf-b016, run 50679020935) passed. FINAL RUN. All runs below checked the single
     commit 9a61d1eb2b9d934271d58f07184fea7539b8a1ef, the head of the branch stufe18 after
-    the configuration of this entry was merged; later commits change no .lean file (report
-    lean/prosa/s18_06_schlusslauf.md, task S18-06). Lean build (workflow lean-project, run
+    the configuration of this entry was merged (report lean/prosa/s18_06_schlusslauf.md,
+    task S18-06). The commits after it up to and including the red-team corrections (task
+    S18-08) change only this file, lean/palomarRankNine/OVERVIEW.md and reports under
+    lean/prosa/, and no .lean file, workflow or Comparator configuration. The submission
+    state is a commit of the branch stufe18 at or after the merge of the red-team
+    corrections at which the same holds compared with
+    9a61d1eb2b9d934271d58f07184fea7539b8a1ef; the repository owner chooses the commit. Lean
+    build, Comparator and both second runs run again on the head after the red-team
+    corrections; their run numbers are recorded in an addendum to
+    lean/prosa/s18_06_schlusslauf.md. Lean build (workflow lean-project, run
     50712901122): success; the project builds; no sorry outside the statement files; the
     axiom report lists only propext, Classical.choice and Quot.sound for the theorem; the 31
     ported files are identical to their sources; the definition block and the header of the
@@ -373,7 +445,9 @@ review:
     Solution checked against the Challenge with lean/comparatorRankNine.json, accepted by
     the Lean kernel and by the NanoDa kernel (NanoDa alone 23 s in the second judge run),
     and con-ron accepts the Solution export (36,981 declarations); the control run without
-    Classical.choice is rejected, as intended; all earlier pairs pass. Further second run
+    Classical.choice is rejected, as intended; all earlier pairs pass. leanchecker is the
+    replay tool of the Lean toolchain, not an independent implementation; the independent
+    kernel is NanoDa. Further second run
     (workflow zweitlauf-b016, run 50712970753, started by hand): success. STATEMENT CHECK. Two separate AI review sessions
     compared the Challenge statement with its intended mathematical meaning and confirmed it: a
     fresh Claude Code session with only the Challenge file, the definitions and the
@@ -383,7 +457,9 @@ review:
     the sha256 above, at commit 8eb2e64a4a8f6723b4b3778af101e0f9463a515d. This review covers
     only the match between statement and intended meaning; the proof rests on the Lean kernel.
     The Claude Code reviewer is the same model as the authoring sessions of most Lean files,
-    though in a fresh session without their history. DECOMPOSITION. Lean verifies the integer
+    though in a fresh session without their history. The research log also names a Codex
+    model "Sol", without version, behind the Lean proofs of the lower bound for 2 != 0 and of
+    the upper bound. DECOMPOSITION. Lean verifies the integer
     tables of the 30-product decomposition and of the 15-product block in
     lean/YangBounds/Upper3x2x6.lean and lean/YangBounds/Upper3x2x9.lean by kernel computation.
     Separately, a Python program with integer arithmetic, written by a fresh Claude Code
@@ -391,10 +467,34 @@ review:
     all 1296 Brent equations of the 30-product decomposition of <3,2,6> in
     verfahren/3x2x6-r30-hk71.json, all 324 of the 15-product block for <3,2,3> and all 2916 of
     the 45-product decomposition of <3,2,9> over Z, each on two separately written
-    computations with no violation, and confirmed that the Lean tables describe the same 30
-    products as the data file (pruefer/zweitpruefung-s18/bericht.md). Since all coefficients
-    are integers, these identities hold over every field. The 30-product decomposition had
+    computations with no violation, and confirmed that the Lean tables for <3,2,6> describe
+    the same 30 products as the data file; the 15-product block takes their first 15
+    products on three columns (pruefer/zweitpruefung-s18/bericht.md). Since these identities
+    hold over Z, they hold over every field after mapping the integers into it. The
+    30-product decomposition had
     already been accepted by two independent checking programs earlier in the project.
     LITERATURE. The literature check of 20 December 2026 (lit/WACHE.md) is summarized in
-    project.description under RELATION TO PREVIOUS WORK. RED TEAM. TO FILL after the red-team
-    readings (Gemini 4 Helium, Claude Fable, GPT Astra).
+    project.description under RELATION TO PREVIOUS WORK. RED TEAM. Three readers read,
+    independently, as critical referees and without the project history or a desired
+    result, the Challenge, the Solution, this file, lean/palomarRankNine/OVERVIEW.md and
+    section I of the entry text (version 2), at commit
+    3cd27a04f9de68ae5753d6f437bbe7e503349e3f (branch redteam18-lesestand: the head
+    f47684dd44ca19b3e436f41949f11982df283092 of stufe18 after task S18-06 plus the file
+    eintragstext-oeffentlich.md with section I of the entry text), with the same four
+    questions (text against the Lean statement; empty, trivial or misleading statement; the
+    novelty claim; other objections): Gemini 4 Helium (Google, requested as gemini-4-helium
+    through an API bridge, thinking high, at most eight findings;
+    erkundung/stufe18/redteam/gemini/redteam-helium.md), Claude Fable (Anthropic, in Claude
+    Code, effort high; erkundung/stufe18/redteam/claude/redteam-fable.md) and GPT 6.2 Sol
+    (OpenAI, openai/gpt-6.2-sol via OpenRouter, batch request, reasoning high;
+    erkundung/stufe18/redteam/openrouter/redteam-sol.md). They did not read the imported
+    proofs; this was not a proof review. Claude Fable also appears above as contributor, GPT
+    6.2 Sol as statement checker. None found the Lean statement empty, trivially true or
+    different from the text. Their findings concern the text, this file and the overview.
+    Each finding is answered in erkundung/stufe18/redteam/antworten.md, with a correction or
+    a reason why the passage stands; the corrections are in this version of the file, in
+    OVERVIEW.md and in version 3 of the entry text. Among them: the third reader is GPT 6.2
+    Sol, not GPT Astra; the provenance of the tables of the upper bound; the evidence for
+    the open question; the scope of the literature check. Two points are left to the
+    repository owner: the field authors and a repeat of the literature check before
+    submission. No .lean file was changed.
