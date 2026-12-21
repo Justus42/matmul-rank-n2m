@@ -1,0 +1,54 @@
+== e_positiv_ymx.py
+8 12 (7, 7, 7) (0, 0, 1) 0 ymx 0 -> 0 []
+8 12 (7, 7, 7) (0, 0, 1) 0 ymx 3 -> 0 []
+8 13 (7, 8, 8) (1, 0, 0) 0 ymx 0 -> 0 []
+8 13 (7, 8, 8) (1, 0, 0) 0 ymx 3 -> 0 []
+9 13 (7, 8, 8) (0, 0, 1) 0 ymx 0 -> 0 []
+9 13 (7, 8, 8) (0, 0, 1) 0 ymx 3 -> 1 [((7, 8, 6), (7, 8, 8), (7, 8, 6))]
+10 13 (7, 8, 8) (0, 0, 1) 0 ymx 0 -> 0 []
+10 13 (7, 8, 8) (0, 0, 1) 0 ymx 3 -> 2 [((7, 7, 6), (7, 8, 8), (7, 7, 6)), ((7, 8, 6), (7, 8, 8), (7, 8, 6))]
+== count_ohne_streichungen.py
+n_A 8 kappa0 10 Zeilen 6
+   ((5, 5), (8, 8), (10, 9))
+   ((5, 5), (9, 8), (9, 8))
+   ((6, 6), (7, 7), (10, 9))
+   ((6, 6), (8, 8), (9, 8))
+   ((6, 6), (8, 8), (9, 9))
+   ((7, 7), (7, 7), (9, 8))
+   ((7, 7), (7, 7), (9, 9))
+   ((7, 7), (8, 7), (8, 8))
+   ((7, 7), (8, 8), (8, 8))
+n_A 9 kappa0 9 Zeilen 14
+   ((5, 5), (7, 7), (11, 9))
+   ((5, 5), (7, 7), (11, 10))
+   ((5, 5), (8, 7), (10, 9))
+   ((5, 5), (8, 8), (10, 9))
+   ((5, 5), (9, 8), (9, 8))
+   ((6, 6), (6, 6), (11, 9))
+   ((6, 6), (7, 7), (10, 9))
+   ((6, 6), (8, 8), (9, 8))
+   ((7, 7), (7, 7), (9, 8))
+   ((7, 7), (8, 7), (8, 8))
+   ((7, 7), (8, 8), (8, 8))
+n_A 10 kappa0 8 Zeilen 26
+   ((5, 5), (7, 7), (11, 9))
+   ((6, 6), (8, 8), (9, 8))
+   ((7, 7), (7, 7), (9, 8))
+   ((7, 7), (8, 7), (8, 8))
+   ((7, 7), (8, 8), (8, 8))
+n_A 11 kappa0 7 Zeilen 26
+   ((6, 6), (8, 8), (9, 8))
+   ((7, 7), (8, 8), (8, 8))
+n_A 12 kappa0 6 Zeilen 22
+   ((7, 7), (8, 8), (8, 8))
+== budget_b.py
+b>=2 Zeilen: 0
+b=1 (k,j,Summe r): [(8, 8, 15), (9, 9, 17), (9, 10, 18), (10, 10, 19), (10, 11, 20), (10, 12, 21)]
+b=1 mit e>0: [] 0
+== einrelation_unabhaengig.py
+|S| 3  max Punkte 3 Punkte der Summe zweier >=3-Klassen [2] Zahl >=3-Klassen [3] Zahl 3-Punkt-Klassen [3]
+|S| 3 kollinear max Punkte 3 Punkte der Summe zweier >=3-Klassen [] Zahl >=3-Klassen [1] Zahl 3-Punkt-Klassen [1]
+|S| 4  max Punkte 2 Punkte der Summe zweier >=3-Klassen [] Zahl >=3-Klassen [0] Zahl 3-Punkt-Klassen [0]
+|S| 5  max Punkte 2 Punkte der Summe zweier >=3-Klassen [] Zahl >=3-Klassen [0] Zahl 3-Punkt-Klassen [0]
+|S| 6  max Punkte 2 Punkte der Summe zweier >=3-Klassen [] Zahl >=3-Klassen [0] Zahl 3-Punkt-Klassen [0]
+|S| 7  max Punkte 2 Punkte der Summe zweier >=3-Klassen [] Zahl >=3-Klassen [0] Zahl 3-Punkt-Klassen [0]
