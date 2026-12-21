@@ -280,3 +280,17 @@ Upload von Justus, ohne Auftragsverweis. Prüfer als JavaScript im Anhang des Be
 **Nachgerechnet (Begleitchat).** `node pruefer.js` läuft (Exit 0), Werte wie im Anhang: Paarrang 48, defektfreier Rang 49, mit Klasse 50, 16 singuläre Räume, Dimension höchstens zwei.
 
 **Einordnung.** Ein Baustein für m = 13, kein Ausschluss. Dot arbeitet damit an den m = 13-Resten. Die Lean-Restprofile (Auftrag `opus-lean-f2-restprofile`) werden zeigen, ob 13.5 auch dort in der Liste steht.
+
+## Dot: `chatgpt-3213-modulprofil-13-5-ausschluss.md` (21.12.2026)
+
+Upload von Justus, ohne Auftragsverweis. Prüfer aus dem Anhang unter `chatgpt-3213-modulprofil-13-5-ausschluss/pruefer.js`, Lauf in `begleitchat-lauf-modulprofil-13-5-ausschluss.txt`.
+
+**Ergebnis (übernommen).**
+- **Profil 13.5 ist leer**, in allen drei Blockformen, ohne Paar- oder Defektannahme im Ausschluss.
+- Weg: Bei d = 0 mit fehlerfreien FE-Identitäten haben H und die Ergänzungsrichtung τ von J = HP₁ ⊕ Fτ eine binäre Basis (neuer „binärer Abstieg“, §2). Die sieben Fano-Punktkerne summieren direkt zu Dimension 4 oder 3 plus Komplement. Der augmentierte Rang der Θ-Auswertung (12 Koszul-Syzygien plus drei τ-Lifts) wird exakt über alle binären Quadriken in der Eichung aufgezählt: Maximum 12, gebraucht 15.
+- Das ist derselbe Testtyp wie bei m = 19 (`chatgpt-m19-f2.md`), dort ohne Ausschluss; hier mit dem binären Abstieg, der die Aufzählung vollständig macht.
+- Offen bei m = 13 bleiben 13.3 und 13.7 (beide mit d = 1).
+
+**Nachgerechnet (Begleitchat).** `node pruefer.js` läuft (Exit 0, Assert erfüllt): 7 und 4 Dimensionsmuster, 10 752 und 672 Quadriktupel mit gemischtem Rang 3, Histogramme wie im Bericht, Maximum 12.
+
+**Einordnung.** Ein echter Ausschluss eines m = 13-Profils, wenn der binäre Abstieg trägt. Gerade der Abstieg in §2 (Raum 𝓜, Identitäten (1), Isomorphie zu H und J) ist neu und muss vor allem anderen gegengelesen werden. Der Ansatz könnte bei m = 19 (straffes Tupel) dieselbe Lücke schließen.

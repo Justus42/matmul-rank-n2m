@@ -10819,3 +10819,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen (mit Korrektur zum Verweis auf `chatgpt-c12-l0-reste.md`), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertachtundsechzigster Teil: binärer Dreizehner, Profil 13.5 leer (Dot)
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-3213-modulprofil-13-5-ausschluss.md`, Prüfer aus dem Anhang unter `chatgpt-3213-modulprofil-13-5-ausschluss/pruefer.js`. Binärer Abstieg von H und τ; augmentierter Rang höchstens 12, gebraucht 15; 13.5 leer.
+- **Nachgerechnet:** `node pruefer.js`, Zahlen wie im Bericht; Lauf in `begleitchat-lauf-modulprofil-13-5-ausschluss.txt`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
