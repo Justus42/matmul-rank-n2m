@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **849.**, der nächste der **850.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **850.**, der nächste der **851.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -318,3 +318,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 03:25:** Stufe 18: B-045 geprüft (Justus 02:58), S18-06 vergeben, Rohfassung Eintragstext erkundung/stufe18/eintragstext-a9.md. Aufträge Helium (Eingänge m = 17) und Dot (Steigung 39/8). LOG-Teil 847 (vergeben), nächster der 848.
 - **21.12., 03:20:** Dot Steigung 39/8 (allgemein, zwei Zeilen aus Kubik-Lemma und DIM2) abgelegt, nachgelaufen. LOG-Teil 848 (vergeben), nächster der 849.
 - **21.12., 03:35:** Helium #1784 (Eingänge m = 17: keine Lücke) abgelegt; Auftrag an Dot zu m = 12 bis 15. Zu S18-06 (#1786, #1787): Zuordnung „OpenAI ChatGPT“ ohne „dot assistant“ in Fassung 2 und YAML, bei der Nacharbeit nach dem Red-Team berichtigen. LOG-Teil 849 (vergeben), nächster der 850.
+- **21.12., 03:40:** Auftrag an Opus: Kubik-Lemma über F_q. LOG-Teil 850 (vergeben), nächster der 851.
