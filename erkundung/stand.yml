@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T04:10+01:00"
+stand: "2026-12-21T04:20+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -197,6 +197,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: fable-dimensionsformel-h, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Untere Schranke für dim HP₁ (Dimensionsformel der H-Stufe) und Folgen über jedem Körper, F₃ und F₂", datei: "erkundung/char2-allgemein/auftrag-fable-dimensionsformel-h.md", status: vergeben, seit: "2026-12-21" }
   - { id: chatgpt-m19-f2, an: ChatGPT, modell: "Dot", gegenstand: "Binäres ⟨3,2,19⟩: die zwei Profile der Länge 93", datei: "erkundung/char2-allgemein/auftrag-chatgpt-m19-f2.md", status: vergeben, seit: "2026-12-21" }
   - { id: chatgpt-m18-f2-fortsetzung, an: ChatGPT, modell: "Dot", gegenstand: "Binär: der 89er bei m = 18 und die Reichweite des Frobenius-Schritts", datei: "erkundung/char2-allgemein/chatgpt-m18-f2-fortsetzung.md", status: zurueck, seit: "2026-12-21", hinweis: "ohne Auftragsdatei, Upload von Justus" }
   - { id: codex-astra-c12-rest3, an: Codex, modell: "GPT 6.3 Astra", gegenstand: "C₁₂ über F₂: Rest Nr. 3 nach Fables Datensatz exakt entscheiden", datei: "erkundung/a10-a12/auftrag-codex-astra-c12-rest3.md", status: vergeben, seit: "2026-12-21" }
