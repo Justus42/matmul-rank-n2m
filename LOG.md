@@ -11043,3 +11043,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfundachtzigster Teil: Fable an m = 13, Dot an den straffen Typ
+
+- **Lage:** Fables Architektur-Auftrag für m = 13 lief schon, bevor der Nachtrag zu Dots Schranke 2g ≤ d + e auf `main` lag.
+- **Entscheidung (Vorschlag Begleitchat, Justus 14:15):** Fable arbeitet weiter und bekommt Dots Ergebnis nachgereicht; nach der Schranke bleibt bei m = 13 nur 13.3. Dots Auftrag zum Typ (4,0,1,0) wird nicht gestartet (`abgelegt`), stattdessen der straffe Typ (3,0,0,0) bei m = 14 und 15 (`auftrag-chatgpt-typ-3000.md`), damit nichts doppelt bearbeitet wird.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
