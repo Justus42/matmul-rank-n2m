@@ -296,3 +296,13 @@ Auftrag `auftrag-opus-lean-rahmenbruecke.md`. Ziel erreicht.
 **Geprüft am Pull Request (Begleitchat).** Lokaler Bau laut Bericht ohne `sorry`; Actions zum Zeitpunkt der Ablage noch nicht fertig (`paket-a10` grün, übrige laufen). Workflow: ein Matrixeintrag samt Pfaden.
 
 **Einordnung.** Der gemeinsame Engpass ist geschlossen. Für m = 10 bleiben in Lean K5 bis K7 (Auftrag `auftrag-opus-lean-k5-k7.md`), für m = 11 dieselben plus E₁₁.
+
+## Opus, Pull Request 1854: `opus-lean-k5-k7.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-k5-k7.md`. Abbruch nach der Abbruchregel; Ziel nicht ganz erreicht.
+
+**Ergebnis (übernommen).** (L) bei m = 10 ohne Voraussetzung (`ten_lines`), bei m = 11 für |Ω| = 12 (`eleven_lines`); Lemma S (K5), (T1), S1 ohne Punktdirektheit (`ten_s1`, `eleven_s1`). Offen: K6 (`PointS1` über Lemma H, Lemma P, Astras Ungleichung, e_c = 0) und K7 (R1, b ≥ 2), also `∀ alg, RestA10' alg`.
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle acht Pakete grün, darunter `paket-k5-k7`. Workflow: ein Matrixeintrag.
+
+**Einordnung.** Für m = 10 in Lean fehlen noch K6 und K7 (Auftrag `auftrag-opus-lean-k6-k7.md`).

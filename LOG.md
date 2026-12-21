@@ -10994,3 +10994,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Nr. 1 gegengelesen), Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertachtzigster Teil: C₁₂ gegengelesen, Lemma S in Lean
+
+- **Abgelegt (Pull Request 1855, enthalten):** Fable `erkundung/a10-a12/gegenlesung-c12-nr2-nr7.md` mit Gegenprüfern: Fallabdeckung von Nr. 2, Nr. 7 Rang 3 und Nr. 8 vollständig, kein falscher Schritt. Damit ist C₁₂ über F₂ ganz ausgeschlossen und gegengelesen, bedingt auf die Rahmeneingänge.
+- **Abgelegt (Pull Request 1854, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-k5-k7.md` mit `paket-k5-k7`: (L) und Lemma S in Lean; offen K6 und K7. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Nachgerechnet:** Fables `run.sh`, Ausgaben gleich; `paket-k5-k7` baut in Actions.
+- **Zurück:** `gegenlesung-c12-nr2-nr7` (Fable, Claude Code, Effort high; von Justus über den vorbereiteten Auftrag gestartet), `opus-lean-k5-k7`.
+- **Vergeben:** Opus `opus-lean-k6-k7`; Opus `opus-c12-eingaenge` (Eingänge gegenlesen, Grad-eins-Lifts nachbauen).
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
