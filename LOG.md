@@ -10891,3 +10891,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Vergeben (Freigabe Justus 08:15):** Auftrag `erkundung/stufe18/s18-08-auftrag-nacharbeit.md` an Claude Code (Opus). Die Sitzung beantwortet die Funde der drei Red-Team-Lesungen in `erkundung/stufe18/redteam/antworten.md`, schreibt Eintragstext Fassung 3, korrigiert YAML und Übersicht auf `stufe18` und trägt die Läufe nach; Vorbild Stufe 17 (S17-08).
 - **Verbrauch:** keine Bridge-Anfrage; Claude-Code-Sitzungen der Stufe: die sechste und letzte wird vergeben.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiundsiebzigster Teil: Defektpreis bei zwei binären Ausgaberichtungen
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-f2-defektpreis.md` mit Prüfer. Lokales Lemma und Defektpreis (s Kanäle, mindestens s − 1 Defektdimensionen); bei m = 13 nur Einschränkung der Restspalte in zwei Profilen, 111 bleiben.
+- **Nachgerechnet:** `pruefer.cjs`, Ausgabe zeichengleich.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
