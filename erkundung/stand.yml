@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T15:30+01:00"
+stand: "2026-12-21T15:45+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -229,8 +229,10 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: chatgpt-typ-3000, an: ChatGPT, modell: "Dot", gegenstand: "Straffer Profiltyp (3,0,0,0) bei m = 14 und 15 (14.1, 15.1)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-typ-3000.md", status: vergeben, seit: "2026-12-21" }
+  - { id: fable-beweisarchitektur-m13, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Beweisarchitektur für ⟨3,2,13⟩ über F₂ (nach 2g ≤ d + e nur 13.3)", datei: "erkundung/moonshots/3213-fanokern/auftrag-fable-beweisarchitektur-m13.md", status: vergeben, seit: "2026-12-21", hinweis: "vor dem Nachtrag gestartet; Hinweis auf Dots Schranke nachgereicht" }
   - { id: opus-gegenlesung-frobenius-koszul, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung der Schranke 2g ≤ d + e und ihrer Profilfolgen", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-frobenius-koszul.md", status: vergeben, seit: "2026-12-21" }
-  - { id: chatgpt-typ-4010, an: ChatGPT, modell: "Dot", gegenstand: "Profiltyp (4,0,1,0) bei m = 13, 14, 15 (13.3, 14.3, 15.3)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-typ-4010.md", status: vergeben, seit: "2026-12-21" }
+  - { id: chatgpt-typ-4010, an: ChatGPT, modell: "Dot", gegenstand: "Profiltyp (4,0,1,0) bei m = 13, 14, 15 (13.3, 14.3, 15.3)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-typ-4010.md", status: abgelegt, seit: "2026-12-21", hinweis: "nicht gestartet, ersetzt durch chatgpt-typ-3000, weil Fable an 13.3 arbeitet" }
   - { id: opus-lean-m11-rest, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "m = 11 über F₂ in Lean: A₁₁ (K6/K7 bei m = 11) und E₁₁", datei: "erkundung/char2-allgemein/auftrag-opus-lean-m11-rest.md", status: vergeben, seit: "2026-12-21" }
   - { id: chatgpt-3213-profil-13-3-13-7, an: ChatGPT, modell: "Dot", gegenstand: "⟨3,2,13⟩ über F₂: eines der Profile 13.3 oder 13.7 ausschließen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-3213-profil-13-3-13-7.md", status: zurueck, seit: "2026-12-21", hinweis: "13.3 nicht ausgeschlossen; Werkzeuge aus C₁₂ greifen nicht direkt" }
   - { id: gegenlesung-c12-nr2-nr7, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Gegenlesung C₁₂ Nr. 2, Nr. 7, Nr. 8", datei: "erkundung/a10-a12/auftrag-gegenlesung-c12-nr2-nr7.md", status: zurueck, seit: "2026-12-21", hinweis: "Bericht #1855: Fallabdeckung vollständig, trägt" }
