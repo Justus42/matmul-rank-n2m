@@ -10714,3 +10714,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertachtundfünfzigster Teil: Gegenleseaufträge zu m = 18 und zu C₁₂ Rest Nr. 3
+
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/char2-allgemein/auftrag-opus-gegenlesung-m18.md`. Dots 89er bei m = 18, Randklassen und, getrennt, die Steigung 327/67; Anhang: Strukturaussagen aus `chatgpt-m19-f2.md`.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-gegenlesung-c12-rest3.md`. Astras Reduktion (§§1–3) und Hebung (§4, `lift.cpp`) zu Rest Nr. 3.
+- Freigabe von Justus im Begleitchat (21.12.2026, 03:53). Beide zweiteilig (Urteil, höchstens drei vermutete Punkte).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
