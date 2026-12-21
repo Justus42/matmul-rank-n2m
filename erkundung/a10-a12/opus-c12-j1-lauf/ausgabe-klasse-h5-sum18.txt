@@ -1,0 +1,21 @@
+space 1 h 5 sum 18 need 9 matrices 1 2 16 256 2112
+space 2 h 5 sum 18 need 9 matrices 1 16 66 256 2048
+space 3 h 5 sum 18 need 9 matrices 1 16 64 256 2050
+space 4 h 5 sum 18 need 9 matrices 1 16 256 576 1024
+space 5 h 5 sum 18 need 9 matrices 1 16 256 512 1026
+space 6 h 5 sum 18 need 9 matrices 1 16 256 576 2048
+space 7 h 5 sum 18 need 9 matrices 1 16 256 512 2050
+space 8 h 5 sum 18 need 9 matrices 1 16 256 512 2112
+space 9 h 5 sum 18 need 9 matrices 1 16 256 1026 2048
+space 10 h 5 sum 18 need 9 matrices 1 16 256 1024 2050
+space 11 h 5 sum 18 need 9 matrices 1 16 256 1536 2050
+space 12 h 5 sum 18 need 9 matrices 1 16 256 1024 2112
+space 13 h 5 sum 18 need 9 matrices 1 16 256 1536 2112
+space 14 h 5 sum 18 need 9 matrices 1 16 256 512 1026
+space 15 h 5 sum 18 need 9 matrices 1 16 256 512 1056
+space 16 h 5 sum 18 need 9 matrices 1 16 256 512 1058
+space 17 h 5 sum 18 need 9 matrices 1 16 256 1026 2048
+space 18 h 5 sum 18 need 9 matrices 1 16 256 1056 2048
+space 19 h 5 sum 18 need 9 matrices 1 16 256 1058 2048
+e 0 regular 486080 trials 3402560 rank 27264 compatible 0
+e 1 regular 11376 trials 7087248 rank 0 compatible 0

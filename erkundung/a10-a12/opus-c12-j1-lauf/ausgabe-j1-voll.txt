@@ -1,0 +1,2415 @@
+space 1 h 2 sum 24 need 4 matrices 1 322
+space 2 h 2 sum 24 need 4 matrices 1 1154
+space 3 h 2 sum 24 need 4 matrices 1 1410
+space 4 h 2 sum 24 need 4 matrices 1 1666
+space 5 h 2 sum 23 need 6 matrices 66 129
+space 6 h 2 sum 23 need 6 matrices 65 258
+space 7 h 2 sum 23 need 6 matrices 66 384
+space 8 h 2 sum 23 need 6 matrices 66 385
+space 9 h 2 sum 24 need 4 matrices 64 386
+space 10 h 2 sum 23 need 6 matrices 65 1152
+space 11 h 2 sum 24 need 4 matrices 64 1153
+space 12 h 2 sum 23 need 6 matrices 66 1281
+space 13 h 2 sum 23 need 6 matrices 65 1282
+space 14 h 2 sum 23 need 6 matrices 65 1408
+space 15 h 2 sum 23 need 6 matrices 66 1408
+space 16 h 2 sum 24 need 4 matrices 64 1410
+space 17 h 2 sum 23 need 6 matrices 66 2049
+space 18 h 2 sum 23 need 6 matrices 66 2177
+space 19 h 2 sum 23 need 6 matrices 66 2305
+space 20 h 2 sum 23 need 6 matrices 65 2306
+space 21 h 2 sum 23 need 6 matrices 67 2306
+space 22 h 2 sum 23 need 6 matrices 65 2432
+space 23 h 2 sum 23 need 6 matrices 66 2432
+space 24 h 2 sum 23 need 6 matrices 66 2433
+space 25 h 2 sum 24 need 4 matrices 64 2434
+space 26 h 2 sum 23 need 6 matrices 66 2434
+space 27 h 2 sum 24 need 4 matrices 322 512
+space 28 h 2 sum 23 need 6 matrices 259 513
+space 29 h 2 sum 23 need 6 matrices 320 513
+space 30 h 2 sum 23 need 6 matrices 384 576
+space 31 h 2 sum 24 need 4 matrices 322 1024
+space 32 h 2 sum 24 need 4 matrices 386 1024
+space 33 h 2 sum 23 need 6 matrices 258 1025
+space 34 h 2 sum 23 need 6 matrices 384 1025
+space 35 h 2 sum 23 need 6 matrices 259 1026
+space 36 h 2 sum 23 need 6 matrices 320 1026
+space 37 h 2 sum 23 need 6 matrices 384 1026
+space 38 h 2 sum 23 need 6 matrices 386 1026
+space 39 h 2 sum 23 need 6 matrices 258 1152
+space 40 h 2 sum 23 need 6 matrices 320 1152
+space 41 h 2 sum 23 need 6 matrices 386 1152
+space 42 h 2 sum 23 need 6 matrices 448 1152
+space 43 h 2 sum 24 need 4 matrices 256 1153
+space 44 h 2 sum 24 need 4 matrices 256 1154
+space 45 h 2 sum 23 need 6 matrices 258 1154
+space 46 h 2 sum 23 need 6 matrices 384 1154
+space 47 h 2 sum 24 need 4 matrices 386 1154
+space 48 h 2 sum 24 need 4 matrices 322 1536
+space 49 h 2 sum 24 need 4 matrices 386 1536
+space 50 h 2 sum 23 need 6 matrices 259 1537
+space 51 h 2 sum 23 need 6 matrices 320 1537
+space 52 h 2 sum 23 need 6 matrices 384 1537
+space 53 h 2 sum 23 need 6 matrices 387 1539
+space 54 h 2 sum 23 need 6 matrices 384 1600
+space 55 h 2 sum 23 need 6 matrices 258 1664
+space 56 h 2 sum 23 need 6 matrices 320 1664
+space 57 h 2 sum 24 need 4 matrices 256 1665
+space 58 h 2 sum 24 need 4 matrices 1153 2048
+space 59 h 2 sum 24 need 4 matrices 1410 2048
+space 60 h 2 sum 23 need 6 matrices 1026 2049
+space 61 h 2 sum 23 need 6 matrices 1152 2049
+space 62 h 2 sum 23 need 6 matrices 1282 2049
+space 63 h 2 sum 23 need 6 matrices 1408 2049
+space 64 h 2 sum 23 need 6 matrices 1538 2049
+space 65 h 2 sum 23 need 6 matrices 1664 2049
+space 66 h 2 sum 23 need 6 matrices 1216 2112
+space 67 h 2 sum 23 need 6 matrices 1282 2112
+space 68 h 2 sum 23 need 6 matrices 1472 2112
+space 69 h 2 sum 24 need 4 matrices 1280 2113
+space 70 h 2 sum 24 need 4 matrices 1536 2113
+space 71 h 2 sum 23 need 6 matrices 1537 2113
+space 72 h 2 sum 24 need 4 matrices 1665 2304
+space 73 h 2 sum 23 need 6 matrices 1539 2306
+space 74 h 2 sum 23 need 6 matrices 1664 2306
+space 75 h 2 sum 23 need 6 matrices 1728 2368
+space 76 h 3 sum 21 need 8 matrices 1 2 1152
+space 77 h 3 sum 21 need 8 matrices 1 2 1408
+space 78 h 3 sum 21 need 8 matrices 1 66 128
+space 79 h 3 sum 21 need 8 matrices 1 64 258
+space 80 h 3 sum 20 need 10 matrices 1 66 384
+space 81 h 3 sum 21 need 8 matrices 1 64 640
+space 82 h 3 sum 20 need 10 matrices 1 66 640
+space 83 h 3 sum 21 need 8 matrices 1 64 642
+space 84 h 3 sum 21 need 8 matrices 1 64 1152
+space 85 h 3 sum 21 need 8 matrices 1 66 1280
+space 86 h 3 sum 21 need 8 matrices 1 64 1282
+space 87 h 3 sum 21 need 8 matrices 1 64 1408
+space 88 h 3 sum 20 need 10 matrices 1 66 1538
+space 89 h 3 sum 21 need 8 matrices 1 64 1664
+space 90 h 3 sum 21 need 8 matrices 1 66 2048
+space 91 h 3 sum 21 need 8 matrices 1 64 2050
+space 92 h 3 sum 20 need 10 matrices 1 66 2050
+space 93 h 3 sum 21 need 8 matrices 1 66 2176
+space 94 h 3 sum 20 need 10 matrices 1 66 2178
+space 95 h 3 sum 21 need 8 matrices 1 66 2304
+space 96 h 3 sum 21 need 8 matrices 1 64 2306
+space 97 h 3 sum 20 need 10 matrices 1 66 2306
+space 98 h 3 sum 20 need 10 matrices 1 66 2432
+space 99 h 3 sum 21 need 8 matrices 1 66 2560
+space 100 h 3 sum 21 need 8 matrices 1 64 2562
+space 101 h 3 sum 20 need 10 matrices 1 66 2562
+space 102 h 3 sum 21 need 8 matrices 1 64 2688
+space 103 h 3 sum 21 need 8 matrices 1 64 2690
+space 104 h 3 sum 20 need 10 matrices 1 66 2690
+space 105 h 3 sum 21 need 8 matrices 1 322 512
+space 106 h 3 sum 21 need 8 matrices 1 322 514
+space 107 h 3 sum 20 need 10 matrices 1 258 576
+space 108 h 3 sum 20 need 10 matrices 1 384 576
+space 109 h 3 sum 20 need 10 matrices 1 384 578
+space 110 h 3 sum 21 need 8 matrices 1 258 1024
+space 111 h 3 sum 21 need 8 matrices 1 258 1026
+space 112 h 3 sum 20 need 10 matrices 1 320 1026
+space 113 h 3 sum 20 need 10 matrices 1 384 1026
+space 114 h 3 sum 20 need 10 matrices 1 320 1152
+space 115 h 3 sum 22 need 6 matrices 1 256 1154
+space 116 h 3 sum 20 need 10 matrices 1 384 1154
+space 117 h 3 sum 21 need 8 matrices 1 258 1536
+space 118 h 3 sum 21 need 8 matrices 1 322 1536
+space 119 h 3 sum 20 need 10 matrices 1 384 1538
+space 120 h 3 sum 20 need 10 matrices 1 384 1600
+space 121 h 3 sum 20 need 10 matrices 1 384 1602
+space 122 h 3 sum 20 need 10 matrices 1 320 1664
+space 123 h 3 sum 21 need 8 matrices 1 576 1024
+space 124 h 3 sum 21 need 8 matrices 1 640 1024
+space 125 h 3 sum 21 need 8 matrices 1 642 1024
+space 126 h 3 sum 21 need 8 matrices 1 512 1026
+space 127 h 3 sum 20 need 10 matrices 1 576 1026
+space 128 h 3 sum 20 need 10 matrices 1 642 1026
+space 129 h 3 sum 21 need 8 matrices 1 512 1152
+space 130 h 3 sum 21 need 8 matrices 1 514 1152
+space 131 h 3 sum 21 need 8 matrices 1 640 1152
+space 132 h 3 sum 20 need 10 matrices 1 642 1152
+space 133 h 3 sum 20 need 10 matrices 1 706 1152
+space 134 h 3 sum 21 need 8 matrices 1 514 1154
+space 135 h 3 sum 21 need 8 matrices 1 642 1154
+space 136 h 3 sum 21 need 8 matrices 1 576 1280
+space 137 h 3 sum 21 need 8 matrices 1 640 1280
+space 138 h 3 sum 21 need 8 matrices 1 642 1280
+space 139 h 3 sum 21 need 8 matrices 1 512 1282
+space 140 h 3 sum 20 need 10 matrices 1 576 1282
+space 141 h 3 sum 20 need 10 matrices 1 642 1282
+space 142 h 3 sum 21 need 8 matrices 1 512 1408
+space 143 h 3 sum 21 need 8 matrices 1 640 1408
+space 144 h 3 sum 20 need 10 matrices 1 642 1408
+space 145 h 3 sum 20 need 10 matrices 1 706 1408
+space 146 h 3 sum 21 need 8 matrices 1 514 1410
+space 147 h 3 sum 21 need 8 matrices 1 642 1410
+space 148 h 3 sum 21 need 8 matrices 1 1026 2048
+space 149 h 3 sum 21 need 8 matrices 1 1152 2048
+space 150 h 3 sum 21 need 8 matrices 1 1282 2048
+space 151 h 3 sum 21 need 8 matrices 1 1408 2048
+space 152 h 3 sum 21 need 8 matrices 1 1538 2048
+space 153 h 3 sum 21 need 8 matrices 1 1664 2048
+space 154 h 3 sum 21 need 8 matrices 1 1280 2050
+space 155 h 3 sum 21 need 8 matrices 1 1536 2050
+space 156 h 3 sum 21 need 8 matrices 1 1280 2112
+space 157 h 3 sum 21 need 8 matrices 1 1536 2112
+space 158 h 3 sum 21 need 8 matrices 1 1538 2304
+space 159 h 3 sum 21 need 8 matrices 1 1664 2304
+space 160 h 3 sum 21 need 8 matrices 1 1536 2306
+space 161 h 3 sum 21 need 8 matrices 1 1536 2368
+space 162 h 3 sum 21 need 8 matrices 66 128 256
+space 163 h 3 sum 20 need 10 matrices 66 129 256
+space 164 h 3 sum 21 need 8 matrices 64 128 258
+space 165 h 3 sum 20 need 10 matrices 66 128 258
+space 166 h 3 sum 20 need 10 matrices 67 128 258
+space 167 h 3 sum 19 need 12 matrices 66 129 258
+space 168 h 3 sum 20 need 10 matrices 66 129 1024
+space 169 h 3 sum 20 need 10 matrices 66 128 1025
+space 170 h 3 sum 19 need 12 matrices 66 129 1025
+space 171 h 3 sum 20 need 10 matrices 64 130 1025
+space 172 h 3 sum 20 need 10 matrices 65 130 1025
+space 173 h 3 sum 21 need 8 matrices 66 128 1280
+space 174 h 3 sum 21 need 8 matrices 64 129 1280
+space 175 h 3 sum 21 need 8 matrices 64 130 1280
+space 176 h 3 sum 20 need 10 matrices 65 130 1280
+space 177 h 3 sum 20 need 10 matrices 65 128 1281
+space 178 h 3 sum 20 need 10 matrices 64 130 1281
+space 179 h 3 sum 21 need 8 matrices 64 128 1282
+space 180 h 3 sum 20 need 10 matrices 66 128 1282
+space 181 h 3 sum 20 need 10 matrices 67 128 1282
+space 182 h 3 sum 19 need 12 matrices 67 129 1282
+space 183 h 3 sum 20 need 10 matrices 64 130 1282
+space 184 h 3 sum 21 need 8 matrices 64 258 512
+space 185 h 3 sum 20 need 10 matrices 65 258 512
+space 186 h 3 sum 21 need 8 matrices 64 384 512
+space 187 h 3 sum 20 need 10 matrices 65 384 512
+space 188 h 3 sum 20 need 10 matrices 66 384 512
+space 189 h 3 sum 19 need 12 matrices 65 259 513
+space 190 h 3 sum 19 need 12 matrices 65 384 513
+space 191 h 3 sum 20 need 10 matrices 65 258 1024
+space 192 h 3 sum 20 need 10 matrices 66 384 1024
+space 193 h 3 sum 20 need 10 matrices 66 385 1024
+space 194 h 3 sum 22 need 6 matrices 64 386 1024
+space 195 h 3 sum 20 need 10 matrices 66 256 1025
+space 196 h 3 sum 20 need 10 matrices 64 258 1025
+space 197 h 3 sum 20 need 10 matrices 64 384 1025
+space 198 h 3 sum 19 need 12 matrices 66 385 1025
+space 199 h 3 sum 19 need 12 matrices 65 259 1026
+space 200 h 3 sum 20 need 10 matrices 64 384 1026
+space 201 h 3 sum 19 need 12 matrices 65 384 1026
+space 202 h 3 sum 20 need 10 matrices 66 384 1026
+space 203 h 3 sum 20 need 10 matrices 66 385 1026
+space 204 h 3 sum 19 need 12 matrices 67 385 1026
+space 205 h 3 sum 20 need 10 matrices 64 386 1026
+space 206 h 3 sum 21 need 8 matrices 64 256 1152
+space 207 h 3 sum 20 need 10 matrices 65 256 1152
+space 208 h 3 sum 21 need 8 matrices 64 384 1152
+space 209 h 3 sum 19 need 12 matrices 65 385 1152
+space 210 h 3 sum 19 need 12 matrices 67 386 1152
+space 211 h 3 sum 21 need 8 matrices 64 258 1536
+space 212 h 3 sum 20 need 10 matrices 65 258 1536
+space 213 h 3 sum 20 need 10 matrices 67 258 1536
+space 214 h 3 sum 20 need 10 matrices 67 259 1536
+space 215 h 3 sum 21 need 8 matrices 64 384 1536
+space 216 h 3 sum 20 need 10 matrices 65 384 1536
+space 217 h 3 sum 20 need 10 matrices 66 384 1536
+space 218 h 3 sum 20 need 10 matrices 66 385 1536
+space 219 h 3 sum 21 need 8 matrices 64 256 1537
+space 220 h 3 sum 20 need 10 matrices 66 256 1537
+space 221 h 3 sum 19 need 12 matrices 65 259 1537
+space 222 h 3 sum 19 need 12 matrices 66 259 1537
+space 223 h 3 sum 19 need 12 matrices 65 384 1537
+space 224 h 3 sum 19 need 12 matrices 67 385 1537
+space 225 h 3 sum 20 need 10 matrices 66 256 1538
+space 226 h 3 sum 19 need 12 matrices 65 384 1539
+space 227 h 3 sum 21 need 8 matrices 64 256 1664
+space 228 h 3 sum 20 need 10 matrices 65 256 1664
+space 229 h 3 sum 21 need 8 matrices 66 256 2048
+space 230 h 3 sum 21 need 8 matrices 64 258 2048
+space 231 h 3 sum 20 need 10 matrices 66 258 2048
+space 232 h 3 sum 20 need 10 matrices 67 258 2048
+space 233 h 3 sum 21 need 8 matrices 64 384 2048
+space 234 h 3 sum 20 need 10 matrices 65 384 2048
+space 235 h 3 sum 21 need 8 matrices 64 256 2049
+space 236 h 3 sum 19 need 12 matrices 67 258 2049
+space 237 h 3 sum 20 need 10 matrices 64 384 2049
+space 238 h 3 sum 21 need 8 matrices 64 256 2050
+space 239 h 3 sum 20 need 10 matrices 65 256 2050
+space 240 h 3 sum 20 need 10 matrices 66 256 2050
+space 241 h 3 sum 21 need 8 matrices 64 258 2050
+space 242 h 3 sum 20 need 10 matrices 66 258 2050
+space 243 h 3 sum 20 need 10 matrices 67 258 2050
+space 244 h 3 sum 19 need 12 matrices 66 259 2050
+space 245 h 3 sum 19 need 12 matrices 66 387 2050
+space 246 h 3 sum 21 need 8 matrices 66 256 2176
+space 247 h 3 sum 21 need 8 matrices 64 258 2176
+space 248 h 3 sum 20 need 10 matrices 66 258 2176
+space 249 h 3 sum 20 need 10 matrices 67 258 2176
+space 250 h 3 sum 21 need 8 matrices 66 384 2176
+space 251 h 3 sum 21 need 8 matrices 64 386 2176
+space 252 h 3 sum 20 need 10 matrices 66 386 2176
+space 253 h 3 sum 20 need 10 matrices 67 386 2176
+space 254 h 3 sum 20 need 10 matrices 66 256 2177
+space 255 h 3 sum 19 need 12 matrices 67 258 2177
+space 256 h 3 sum 19 need 12 matrices 67 386 2177
+space 257 h 3 sum 20 need 10 matrices 66 256 2178
+space 258 h 3 sum 19 need 12 matrices 66 258 2178
+space 259 h 3 sum 19 need 12 matrices 67 258 2178
+space 260 h 3 sum 20 need 11 matrices 66 259 2178
+space 261 h 3 sum 20 need 10 matrices 64 384 2178
+space 262 h 3 sum 19 need 12 matrices 65 384 2178
+space 263 h 3 sum 19 need 12 matrices 66 384 2178
+space 264 h 3 sum 21 need 8 matrices 64 386 2178
+space 265 h 3 sum 20 need 10 matrices 66 386 2178
+space 266 h 3 sum 20 need 10 matrices 67 386 2178
+space 267 h 3 sum 21 need 8 matrices 66 256 2560
+space 268 h 3 sum 21 need 8 matrices 64 258 2560
+space 269 h 3 sum 20 need 10 matrices 66 258 2560
+space 270 h 3 sum 20 need 10 matrices 67 258 2560
+space 271 h 3 sum 20 need 10 matrices 67 259 2560
+space 272 h 3 sum 21 need 8 matrices 64 384 2560
+space 273 h 3 sum 20 need 10 matrices 65 384 2560
+space 274 h 3 sum 20 need 10 matrices 67 387 2560
+space 275 h 3 sum 21 need 8 matrices 64 256 2561
+space 276 h 3 sum 19 need 12 matrices 66 259 2561
+space 277 h 3 sum 19 need 12 matrices 65 384 2561
+space 278 h 3 sum 20 need 10 matrices 66 256 2562
+space 279 h 3 sum 19 need 12 matrices 67 384 2563
+space 280 h 3 sum 21 need 8 matrices 64 256 2688
+space 281 h 3 sum 20 need 10 matrices 65 256 2688
+space 282 h 3 sum 19 need 12 matrices 67 259 2688
+space 283 h 3 sum 20 need 10 matrices 65 256 2689
+space 284 h 3 sum 20 need 10 matrices 66 256 2690
+space 285 h 3 sum 20 need 10 matrices 66 1025 2048
+space 286 h 3 sum 20 need 10 matrices 65 1152 2048
+space 287 h 3 sum 21 need 8 matrices 64 1153 2048
+space 288 h 3 sum 21 need 8 matrices 66 1280 2048
+space 289 h 3 sum 20 need 10 matrices 65 1281 2048
+space 290 h 3 sum 21 need 8 matrices 64 1282 2048
+space 291 h 3 sum 20 need 10 matrices 66 1282 2048
+space 292 h 3 sum 20 need 10 matrices 67 1282 2048
+space 293 h 3 sum 21 need 8 matrices 64 1408 2048
+space 294 h 3 sum 20 need 10 matrices 65 1408 2048
+space 295 h 3 sum 20 need 10 matrices 66 1024 2049
+space 296 h 3 sum 20 need 10 matrices 64 1026 2049
+space 297 h 3 sum 19 need 12 matrices 65 1026 2049
+space 298 h 3 sum 20 need 10 matrices 64 1152 2049
+space 299 h 3 sum 21 need 8 matrices 64 1153 2049
+space 300 h 3 sum 19 need 12 matrices 65 1153 2049
+space 301 h 3 sum 21 need 8 matrices 64 1280 2049
+space 302 h 3 sum 20 need 10 matrices 65 1281 2049
+space 303 h 3 sum 19 need 12 matrices 67 1282 2049
+space 304 h 3 sum 20 need 10 matrices 64 1408 2049
+space 305 h 3 sum 19 need 12 matrices 65 1409 2049
+space 306 h 3 sum 21 need 8 matrices 64 1536 2049
+space 307 h 3 sum 20 need 10 matrices 65 1536 2049
+space 308 h 3 sum 20 need 10 matrices 66 1536 2049
+space 309 h 3 sum 21 need 8 matrices 64 1537 2049
+space 310 h 3 sum 20 need 10 matrices 65 1537 2049
+space 311 h 3 sum 20 need 10 matrices 67 1537 2049
+space 312 h 3 sum 20 need 10 matrices 64 1538 2049
+space 313 h 3 sum 19 need 12 matrices 65 1539 2049
+space 314 h 3 sum 21 need 8 matrices 65 1408 2176
+space 315 h 3 sum 21 need 8 matrices 66 1408 2176
+space 316 h 3 sum 21 need 8 matrices 64 1410 2176
+space 317 h 3 sum 20 need 10 matrices 66 1410 2176
+space 318 h 3 sum 19 need 12 matrices 65 1408 2177
+space 319 h 3 sum 20 need 10 matrices 65 1409 2177
+space 320 h 3 sum 19 need 12 matrices 65 1664 2177
+space 321 h 3 sum 20 need 10 matrices 65 1665 2177
+space 322 h 3 sum 20 need 10 matrices 66 1025 2304
+space 323 h 3 sum 20 need 10 matrices 65 1026 2304
+space 324 h 3 sum 21 need 8 matrices 64 1152 2304
+space 325 h 3 sum 20 need 10 matrices 65 1152 2304
+space 326 h 3 sum 21 need 8 matrices 65 1536 2304
+space 327 h 3 sum 21 need 8 matrices 64 1537 2304
+space 328 h 3 sum 20 need 10 matrices 65 1537 2304
+space 329 h 3 sum 20 need 10 matrices 67 1537 2304
+space 330 h 3 sum 20 need 10 matrices 66 1538 2304
+space 331 h 3 sum 20 need 10 matrices 67 1539 2304
+space 332 h 3 sum 21 need 8 matrices 64 1664 2304
+space 333 h 3 sum 20 need 10 matrices 67 1664 2304
+space 334 h 3 sum 20 need 10 matrices 66 1024 2305
+space 335 h 3 sum 19 need 12 matrices 65 1026 2305
+space 336 h 3 sum 20 need 10 matrices 65 1536 2305
+space 337 h 3 sum 20 need 10 matrices 65 1024 2306
+space 338 h 3 sum 20 need 10 matrices 67 1024 2306
+space 339 h 3 sum 20 need 10 matrices 64 1025 2306
+space 340 h 3 sum 19 need 12 matrices 66 1025 2306
+space 341 h 3 sum 21 need 8 matrices 64 1536 2306
+space 342 h 3 sum 19 need 12 matrices 65 1539 2306
+space 343 h 3 sum 19 need 12 matrices 66 1922 2306
+space 344 h 3 sum 21 need 8 matrices 64 1536 2432
+space 345 h 3 sum 21 need 8 matrices 258 512 1024
+space 346 h 3 sum 21 need 8 matrices 320 512 1024
+space 347 h 3 sum 21 need 8 matrices 384 512 1024
+space 348 h 3 sum 21 need 8 matrices 256 512 1025
+space 349 h 3 sum 21 need 8 matrices 256 513 1025
+space 350 h 3 sum 21 need 8 matrices 256 512 1152
+space 351 h 3 sum 21 need 8 matrices 384 512 1152
+space 352 h 3 sum 21 need 8 matrices 258 1024 2048
+space 353 h 3 sum 21 need 8 matrices 320 1024 2048
+space 354 h 3 sum 21 need 8 matrices 256 1025 2048
+space 355 h 3 sum 21 need 8 matrices 256 1026 2048
+space 356 h 3 sum 21 need 8 matrices 258 1026 2048
+space 357 h 3 sum 21 need 8 matrices 256 1152 2048
+space 358 h 3 sum 21 need 8 matrices 384 1152 2048
+space 359 h 3 sum 21 need 8 matrices 258 1536 2048
+space 360 h 3 sum 21 need 8 matrices 320 1536 2048
+space 361 h 3 sum 21 need 8 matrices 384 1536 2048
+space 362 h 3 sum 21 need 8 matrices 256 1537 2048
+space 363 h 3 sum 21 need 8 matrices 256 1664 2048
+space 364 h 3 sum 21 need 8 matrices 256 1536 2049
+space 365 h 3 sum 21 need 8 matrices 256 1536 2050
+space 366 h 3 sum 21 need 8 matrices 258 1536 2050
+space 367 h 3 sum 21 need 8 matrices 256 1536 2112
+space 368 h 3 sum 21 need 8 matrices 320 1536 2112
+space 369 h 4 sum 19 need 10 matrices 1 2 64 128
+space 370 h 4 sum 18 need 12 matrices 1 2 64 384
+space 371 h 4 sum 19 need 10 matrices 1 2 64 2048
+space 372 h 4 sum 19 need 10 matrices 1 2 64 2176
+space 373 h 4 sum 19 need 10 matrices 1 2 64 2304
+space 374 h 4 sum 18 need 12 matrices 1 2 64 2432
+space 375 h 4 sum 18 need 12 matrices 1 2 384 1024
+space 376 h 4 sum 19 need 10 matrices 1 2 256 1152
+space 377 h 4 sum 18 need 12 matrices 1 2 384 1152
+space 378 h 4 sum 18 need 12 matrices 1 2 384 1536
+space 379 h 4 sum 19 need 10 matrices 1 2 256 1664
+space 380 h 4 sum 19 need 10 matrices 1 2 1024 2048
+space 381 h 4 sum 19 need 10 matrices 1 2 1280 2048
+space 382 h 4 sum 19 need 10 matrices 1 2 1536 2304
+space 383 h 4 sum 19 need 10 matrices 1 66 128 256
+space 384 h 4 sum 19 need 10 matrices 1 64 128 512
+space 385 h 4 sum 18 need 12 matrices 1 66 128 512
+space 386 h 4 sum 19 need 10 matrices 1 64 128 514
+space 387 h 4 sum 18 need 12 matrices 1 66 128 514
+space 388 h 4 sum 18 need 12 matrices 1 66 128 1024
+space 389 h 4 sum 19 need 10 matrices 1 64 130 1024
+space 390 h 4 sum 18 need 12 matrices 1 64 128 1026
+space 391 h 4 sum 18 need 12 matrices 1 66 128 1026
+space 392 h 4 sum 18 need 12 matrices 1 64 130 1280
+space 393 h 4 sum 19 need 10 matrices 1 64 128 1536
+space 394 h 4 sum 18 need 12 matrices 1 66 128 1536
+space 395 h 4 sum 18 need 12 matrices 1 64 128 1538
+space 396 h 4 sum 19 need 10 matrices 1 64 258 512
+space 397 h 4 sum 18 need 12 matrices 1 64 384 512
+space 398 h 4 sum 19 need 10 matrices 1 64 256 640
+space 399 h 4 sum 18 need 12 matrices 1 66 256 640
+space 400 h 4 sum 19 need 10 matrices 1 64 258 1024
+space 401 h 4 sum 19 need 10 matrices 1 64 256 1152
+space 402 h 4 sum 18 need 12 matrices 1 64 258 1536
+space 403 h 4 sum 18 need 12 matrices 1 64 384 1536
+space 404 h 4 sum 18 need 12 matrices 1 66 256 1538
+space 405 h 4 sum 19 need 10 matrices 1 64 256 1664
+space 406 h 4 sum 19 need 10 matrices 1 66 256 2048
+space 407 h 4 sum 19 need 10 matrices 1 64 256 2050
+space 408 h 4 sum 18 need 12 matrices 1 66 256 2050
+space 409 h 4 sum 19 need 10 matrices 1 66 256 2176
+space 410 h 4 sum 18 need 12 matrices 1 66 384 2176
+space 411 h 4 sum 18 need 12 matrices 1 66 256 2178
+space 412 h 4 sum 19 need 10 matrices 1 66 256 2560
+space 413 h 4 sum 18 need 12 matrices 1 64 384 2560
+space 414 h 4 sum 18 need 12 matrices 1 66 256 2562
+space 415 h 4 sum 19 need 10 matrices 1 64 256 2688
+space 416 h 4 sum 18 need 12 matrices 1 66 256 2690
+space 417 h 4 sum 19 need 10 matrices 1 64 640 1024
+space 418 h 4 sum 19 need 10 matrices 1 64 642 1024
+space 419 h 4 sum 18 need 12 matrices 1 66 514 1280
+space 420 h 4 sum 18 need 12 matrices 1 64 640 1280
+space 421 h 4 sum 18 need 12 matrices 1 64 642 1280
+space 422 h 4 sum 18 need 12 matrices 1 64 512 1282
+space 423 h 4 sum 19 need 10 matrices 1 64 514 1282
+space 424 h 4 sum 19 need 10 matrices 1 64 512 2048
+space 425 h 4 sum 18 need 12 matrices 1 66 512 2048
+space 426 h 4 sum 19 need 10 matrices 1 64 514 2048
+space 427 h 4 sum 18 need 12 matrices 1 66 514 2048
+space 428 h 4 sum 18 need 12 matrices 1 64 642 2048
+space 429 h 4 sum 19 need 10 matrices 1 64 514 2050
+space 430 h 4 sum 18 need 12 matrices 1 66 514 2050
+space 431 h 4 sum 19 need 10 matrices 1 64 512 2176
+space 432 h 4 sum 18 need 12 matrices 1 66 512 2176
+space 433 h 4 sum 19 need 10 matrices 1 64 514 2176
+space 434 h 4 sum 18 need 12 matrices 1 66 514 2176
+space 435 h 4 sum 19 need 10 matrices 1 64 640 2176
+space 436 h 4 sum 18 need 12 matrices 1 66 640 2176
+space 437 h 4 sum 18 need 12 matrices 1 64 642 2176
+space 438 h 4 sum 18 need 13 matrices 1 66 512 2178
+space 439 h 4 sum 18 need 12 matrices 1 64 642 2178
+space 440 h 4 sum 19 need 10 matrices 1 64 512 2304
+space 441 h 4 sum 18 need 12 matrices 1 66 512 2304
+space 442 h 4 sum 18 need 12 matrices 1 66 514 2304
+space 443 h 4 sum 18 need 12 matrices 1 64 642 2304
+space 444 h 4 sum 19 need 10 matrices 1 64 514 2306
+space 445 h 4 sum 18 need 12 matrices 1 66 514 2306
+space 446 h 4 sum 18 need 12 matrices 1 64 512 2432
+space 447 h 4 sum 18 need 12 matrices 1 64 640 2432
+space 448 h 4 sum 18 need 12 matrices 1 66 1024 2048
+space 449 h 4 sum 18 need 12 matrices 1 64 1026 2048
+space 450 h 4 sum 19 need 10 matrices 1 64 1152 2048
+space 451 h 4 sum 18 need 12 matrices 1 64 1408 2048
+space 452 h 4 sum 19 need 10 matrices 1 64 1536 2048
+space 453 h 4 sum 18 need 12 matrices 1 66 1536 2048
+space 454 h 4 sum 18 need 12 matrices 1 64 1538 2048
+space 455 h 4 sum 19 need 10 matrices 1 64 1024 2050
+space 456 h 4 sum 18 need 12 matrices 1 64 1280 2050
+space 457 h 4 sum 18 need 12 matrices 1 64 1538 2050
+space 458 h 4 sum 19 need 10 matrices 1 64 1408 2176
+space 459 h 4 sum 19 need 10 matrices 1 64 1664 2176
+space 460 h 4 sum 18 need 12 matrices 1 66 1024 2304
+space 461 h 4 sum 18 need 12 matrices 1 64 1026 2304
+space 462 h 4 sum 18 need 12 matrices 1 64 1152 2304
+space 463 h 4 sum 19 need 10 matrices 1 64 1536 2304
+space 464 h 4 sum 18 need 12 matrices 1 66 1536 2304
+space 465 h 4 sum 18 need 12 matrices 1 64 1538 2304
+space 466 h 4 sum 19 need 10 matrices 1 64 1024 2306
+space 467 h 4 sum 18 need 12 matrices 1 64 1538 2306
+space 468 h 4 sum 18 need 12 matrices 1 64 1536 2432
+space 469 h 4 sum 18 need 12 matrices 1 64 1664 2432
+space 470 h 4 sum 18 need 12 matrices 1 66 1024 2560
+space 471 h 4 sum 18 need 12 matrices 1 64 1026 2560
+space 472 h 4 sum 19 need 10 matrices 1 64 1024 2562
+space 473 h 4 sum 18 need 12 matrices 1 64 1280 2562
+space 474 h 4 sum 18 need 12 matrices 1 64 1280 2688
+space 475 h 4 sum 18 need 12 matrices 1 64 1280 2690
+space 476 h 4 sum 19 need 10 matrices 1 258 512 1024
+space 477 h 4 sum 18 need 12 matrices 1 322 512 1024
+space 478 h 4 sum 18 need 12 matrices 1 384 512 1024
+space 479 h 4 sum 19 need 10 matrices 1 256 576 1024
+space 480 h 4 sum 19 need 10 matrices 1 256 640 1024
+space 481 h 4 sum 19 need 10 matrices 1 256 512 1026
+space 482 h 4 sum 19 need 10 matrices 1 258 512 1026
+space 483 h 4 sum 19 need 10 matrices 1 256 512 1152
+space 484 h 4 sum 18 need 12 matrices 1 384 512 1152
+space 485 h 4 sum 19 need 10 matrices 1 256 640 1152
+space 486 h 4 sum 19 need 10 matrices 1 256 1026 2048
+space 487 h 4 sum 19 need 10 matrices 1 256 1152 2048
+space 488 h 4 sum 18 need 12 matrices 1 320 1536 2048
+space 489 h 4 sum 19 need 10 matrices 1 256 1664 2048
+space 490 h 4 sum 19 need 10 matrices 1 256 1536 2050
+space 491 h 4 sum 19 need 10 matrices 1 256 1536 2112
+space 492 h 4 sum 18 need 12 matrices 1 320 1536 2112
+space 493 h 4 sum 19 need 10 matrices 1 512 1024 2048
+space 494 h 4 sum 19 need 10 matrices 1 514 1024 2048
+space 495 h 4 sum 18 need 12 matrices 1 578 1024 2048
+space 496 h 4 sum 19 need 10 matrices 1 514 1026 2048
+space 497 h 4 sum 18 need 12 matrices 1 642 1154 2048
+space 498 h 4 sum 19 need 10 matrices 1 512 1280 2048
+space 499 h 4 sum 18 need 12 matrices 1 578 1280 2048
+space 500 h 4 sum 18 need 12 matrices 1 642 1280 2048
+space 501 h 4 sum 19 need 10 matrices 1 514 1282 2048
+space 502 h 4 sum 18 need 12 matrices 1 642 1410 2048
+space 503 h 4 sum 19 need 10 matrices 1 514 1280 2050
+space 504 h 4 sum 18 need 12 matrices 1 578 1280 2114
+space 505 h 4 sum 19 need 10 matrices 64 128 256 512
+space 506 h 4 sum 18 need 12 matrices 65 128 256 512
+space 507 h 4 sum 18 need 12 matrices 66 128 256 1024
+space 508 h 4 sum 19 need 10 matrices 64 130 256 1024
+space 509 h 4 sum 18 need 13 matrices 65 130 256 1024
+space 510 h 4 sum 19 need 10 matrices 64 128 258 1024
+space 511 h 4 sum 18 need 13 matrices 67 128 258 1024
+space 512 h 4 sum 18 need 12 matrices 64 130 258 1024
+space 513 h 4 sum 18 need 12 matrices 64 131 258 1024
+space 514 h 4 sum 18 need 12 matrices 64 128 256 1026
+space 515 h 4 sum 18 need 12 matrices 66 128 256 1026
+space 516 h 4 sum 18 need 12 matrices 64 128 258 1026
+space 517 h 4 sum 18 need 12 matrices 66 128 258 1026
+space 518 h 4 sum 19 need 10 matrices 64 128 256 1536
+space 519 h 4 sum 18 need 12 matrices 65 128 256 1536
+space 520 h 4 sum 18 need 12 matrices 66 128 256 1536
+space 521 h 4 sum 18 need 12 matrices 64 129 256 1536
+space 522 h 4 sum 18 need 12 matrices 66 128 1025 2048
+space 523 h 4 sum 19 need 10 matrices 66 128 1280 2048
+space 524 h 4 sum 18 need 12 matrices 64 130 1280 2048
+space 525 h 4 sum 18 need 12 matrices 65 128 1281 2048
+space 526 h 4 sum 19 need 10 matrices 64 128 1282 2048
+space 527 h 4 sum 18 need 12 matrices 66 128 1282 2048
+space 528 h 4 sum 18 need 12 matrices 67 128 1282 2048
+space 529 h 4 sum 18 need 12 matrices 64 129 1280 2049
+space 530 h 4 sum 18 need 12 matrices 64 128 1536 2049
+space 531 h 4 sum 18 need 12 matrices 64 129 1536 2049
+space 532 h 4 sum 18 need 12 matrices 65 129 1536 2049
+space 533 h 4 sum 19 need 10 matrices 64 128 1536 2304
+space 534 h 4 sum 18 need 12 matrices 66 128 1536 2304
+space 535 h 4 sum 19 need 10 matrices 64 258 512 1024
+space 536 h 4 sum 18 need 13 matrices 65 258 512 1024
+space 537 h 4 sum 19 need 10 matrices 64 384 512 1024
+space 538 h 4 sum 18 need 13 matrices 66 384 512 1024
+space 539 h 4 sum 19 need 10 matrices 64 256 512 2048
+space 540 h 4 sum 18 need 12 matrices 65 256 512 2048
+space 541 h 4 sum 19 need 10 matrices 64 256 512 2176
+space 542 h 4 sum 18 need 12 matrices 65 256 512 2176
+space 543 h 4 sum 19 need 10 matrices 64 384 512 2176
+space 544 h 4 sum 18 need 12 matrices 65 384 512 2176
+space 545 h 4 sum 18 need 12 matrices 66 384 512 2176
+space 546 h 4 sum 18 need 13 matrices 65 256 512 2177
+space 547 h 4 sum 18 need 12 matrices 64 256 641 2177
+space 548 h 4 sum 18 need 13 matrices 65 256 641 2177
+space 549 h 4 sum 18 need 12 matrices 66 256 1024 2048
+space 550 h 4 sum 19 need 10 matrices 64 258 1024 2048
+space 551 h 4 sum 18 need 13 matrices 67 258 1024 2048
+space 552 h 4 sum 19 need 10 matrices 64 384 1024 2048
+space 553 h 4 sum 18 need 12 matrices 64 256 1026 2048
+space 554 h 4 sum 18 need 12 matrices 64 258 1026 2048
+space 555 h 4 sum 19 need 10 matrices 64 256 1152 2048
+space 556 h 4 sum 18 need 13 matrices 65 256 1152 2048
+space 557 h 4 sum 19 need 10 matrices 64 384 1152 2048
+space 558 h 4 sum 18 need 12 matrices 64 256 1153 2048
+space 559 h 4 sum 19 need 10 matrices 64 256 1536 2048
+space 560 h 4 sum 18 need 12 matrices 65 256 1536 2048
+space 561 h 4 sum 18 need 12 matrices 66 256 1536 2048
+space 562 h 4 sum 19 need 10 matrices 64 256 1024 2049
+space 563 h 4 sum 19 need 10 matrices 64 256 1024 2050
+space 564 h 4 sum 18 need 13 matrices 65 256 1024 2050
+space 565 h 4 sum 19 need 10 matrices 64 258 1024 2050
+space 566 h 4 sum 18 need 13 matrices 67 258 1024 2050
+space 567 h 4 sum 18 need 12 matrices 64 256 1538 2050
+space 568 h 4 sum 18 need 12 matrices 64 258 1538 2050
+space 569 h 4 sum 19 need 10 matrices 64 384 1536 2176
+space 570 h 4 sum 18 need 12 matrices 65 384 1536 2176
+space 571 h 4 sum 19 need 10 matrices 64 256 1664 2176
+space 572 h 4 sum 18 need 12 matrices 65 256 1664 2176
+space 573 h 4 sum 18 need 13 matrices 65 256 1665 2177
+space 574 h 4 sum 18 need 12 matrices 66 256 1024 2560
+space 575 h 4 sum 19 need 10 matrices 64 258 1024 2560
+space 576 h 4 sum 18 need 13 matrices 67 258 1024 2560
+space 577 h 4 sum 19 need 10 matrices 64 384 1024 2560
+space 578 h 4 sum 19 need 10 matrices 64 256 1024 2561
+space 579 h 4 sum 19 need 10 matrices 256 512 1024 2048
+space 580 h 2 sum 24 need 4 matrices 1 322
+space 581 h 2 sum 24 need 4 matrices 1 1042
+space 582 h 2 sum 24 need 4 matrices 1 1554
+space 583 h 2 sum 24 need 4 matrices 1 2066
+space 584 h 2 sum 24 need 4 matrices 1 2114
+space 585 h 2 sum 24 need 4 matrices 2 577
+space 586 h 2 sum 24 need 4 matrices 2 2113
+space 587 h 2 sum 23 need 6 matrices 18 65
+space 588 h 2 sum 23 need 6 matrices 18 320
+space 589 h 2 sum 23 need 6 matrices 18 321
+space 590 h 2 sum 24 need 4 matrices 16 322
+space 591 h 2 sum 24 need 4 matrices 17 322
+space 592 h 2 sum 23 need 6 matrices 19 576
+space 593 h 2 sum 24 need 4 matrices 16 577
+space 594 h 2 sum 23 need 6 matrices 19 577
+space 595 h 2 sum 23 need 6 matrices 18 1025
+space 596 h 2 sum 23 need 6 matrices 18 1089
+space 597 h 2 sum 23 need 6 matrices 18 1537
+space 598 h 2 sum 23 need 6 matrices 18 1600
+space 599 h 2 sum 24 need 4 matrices 16 1601
+space 600 h 2 sum 23 need 6 matrices 18 1601
+space 601 h 2 sum 23 need 6 matrices 18 2049
+space 602 h 2 sum 23 need 6 matrices 18 2112
+space 603 h 2 sum 24 need 4 matrices 16 2113
+space 604 h 2 sum 24 need 4 matrices 16 2114
+space 605 h 2 sum 24 need 4 matrices 17 2114
+space 606 h 2 sum 23 need 6 matrices 65 258
+space 607 h 2 sum 23 need 6 matrices 66 513
+space 608 h 2 sum 23 need 6 matrices 66 515
+space 609 h 2 sum 23 need 6 matrices 65 528
+space 610 h 2 sum 23 need 6 matrices 67 528
+space 611 h 2 sum 23 need 6 matrices 66 529
+space 612 h 2 sum 23 need 6 matrices 82 1025
+space 613 h 2 sum 23 need 6 matrices 81 1026
+space 614 h 2 sum 23 need 6 matrices 66 1040
+space 615 h 2 sum 23 need 6 matrices 66 1041
+space 616 h 2 sum 24 need 4 matrices 64 1042
+space 617 h 2 sum 23 need 6 matrices 66 1042
+space 618 h 2 sum 23 need 6 matrices 67 1042
+space 619 h 2 sum 23 need 6 matrices 81 1042
+space 620 h 2 sum 23 need 6 matrices 66 1537
+space 621 h 2 sum 23 need 6 matrices 65 1538
+space 622 h 2 sum 23 need 6 matrices 67 1538
+space 623 h 2 sum 23 need 6 matrices 83 1538
+space 624 h 2 sum 23 need 6 matrices 65 1552
+space 625 h 2 sum 23 need 6 matrices 66 1552
+space 626 h 2 sum 23 need 6 matrices 67 1553
+space 627 h 2 sum 23 need 6 matrices 66 1554
+space 628 h 2 sum 23 need 6 matrices 82 1554
+space 629 h 2 sum 23 need 6 matrices 66 2049
+space 630 h 2 sum 23 need 6 matrices 65 2050
+space 631 h 2 sum 23 need 6 matrices 67 2050
+space 632 h 2 sum 23 need 6 matrices 65 2064
+space 633 h 2 sum 23 need 6 matrices 66 2064
+space 634 h 2 sum 23 need 6 matrices 66 2065
+space 635 h 2 sum 24 need 4 matrices 64 2066
+space 636 h 2 sum 23 need 6 matrices 66 2066
+space 637 h 2 sum 24 need 4 matrices 322 512
+space 638 h 2 sum 23 need 6 matrices 259 513
+space 639 h 2 sum 23 need 6 matrices 320 513
+space 640 h 2 sum 23 need 6 matrices 323 515
+space 641 h 2 sum 23 need 6 matrices 320 528
+space 642 h 2 sum 23 need 6 matrices 320 529
+space 643 h 2 sum 24 need 4 matrices 256 577
+space 644 h 2 sum 24 need 4 matrices 322 1024
+space 645 h 2 sum 23 need 6 matrices 258 1025
+space 646 h 2 sum 23 need 6 matrices 320 1026
+space 647 h 2 sum 23 need 6 matrices 258 1040
+space 648 h 2 sum 23 need 6 matrices 336 1040
+space 649 h 2 sum 23 need 6 matrices 258 1041
+space 650 h 2 sum 24 need 4 matrices 256 1042
+space 651 h 2 sum 24 need 4 matrices 322 1536
+space 652 h 2 sum 23 need 6 matrices 258 1537
+space 653 h 2 sum 23 need 6 matrices 320 1537
+space 654 h 2 sum 23 need 6 matrices 322 1538
+space 655 h 2 sum 23 need 6 matrices 338 1538
+space 656 h 2 sum 23 need 6 matrices 258 1552
+space 657 h 2 sum 23 need 6 matrices 320 1552
+space 658 h 2 sum 23 need 6 matrices 258 1553
+space 659 h 2 sum 23 need 6 matrices 320 1553
+space 660 h 2 sum 24 need 4 matrices 322 2048
+space 661 h 2 sum 23 need 6 matrices 258 2049
+space 662 h 2 sum 23 need 6 matrices 320 2049
+space 663 h 2 sum 23 need 6 matrices 320 2050
+space 664 h 2 sum 23 need 6 matrices 322 2050
+space 665 h 2 sum 23 need 6 matrices 258 2064
+space 666 h 2 sum 23 need 6 matrices 320 2064
+space 667 h 2 sum 23 need 6 matrices 258 2065
+space 668 h 2 sum 23 need 6 matrices 320 2065
+space 669 h 2 sum 24 need 4 matrices 256 2066
+space 670 h 2 sum 23 need 6 matrices 258 2112
+space 671 h 2 sum 24 need 4 matrices 256 2113
+space 672 h 2 sum 24 need 4 matrices 256 2114
+space 673 h 2 sum 24 need 4 matrices 577 1024
+space 674 h 2 sum 24 need 4 matrices 593 1024
+space 675 h 2 sum 23 need 6 matrices 576 1025
+space 676 h 2 sum 23 need 6 matrices 513 1026
+space 677 h 2 sum 23 need 6 matrices 528 1026
+space 678 h 2 sum 23 need 6 matrices 529 1026
+space 679 h 2 sum 23 need 6 matrices 769 1026
+space 680 h 2 sum 23 need 6 matrices 576 1040
+space 681 h 2 sum 23 need 6 matrices 592 1040
+space 682 h 2 sum 23 need 6 matrices 576 1041
+space 683 h 2 sum 24 need 4 matrices 512 1042
+space 684 h 2 sum 24 need 4 matrices 768 1042
+space 685 h 2 sum 24 need 4 matrices 577 2048
+space 686 h 2 sum 23 need 6 matrices 576 2049
+space 687 h 2 sum 23 need 6 matrices 577 2049
+space 688 h 2 sum 23 need 6 matrices 513 2050
+space 689 h 2 sum 23 need 6 matrices 528 2050
+space 690 h 2 sum 23 need 6 matrices 529 2050
+space 691 h 2 sum 23 need 6 matrices 576 2050
+space 692 h 2 sum 23 need 6 matrices 832 2050
+space 693 h 2 sum 23 need 6 matrices 576 2064
+space 694 h 2 sum 23 need 6 matrices 576 2065
+space 695 h 2 sum 23 need 6 matrices 577 2065
+space 696 h 2 sum 24 need 4 matrices 512 2066
+space 697 h 2 sum 24 need 4 matrices 768 2066
+space 698 h 2 sum 23 need 6 matrices 513 2112
+space 699 h 2 sum 23 need 6 matrices 528 2112
+space 700 h 2 sum 23 need 6 matrices 529 2112
+space 701 h 2 sum 24 need 4 matrices 512 2113
+space 702 h 2 sum 24 need 4 matrices 512 2114
+space 703 h 2 sum 24 need 4 matrices 768 2114
+space 704 h 2 sum 24 need 4 matrices 1042 2048
+space 705 h 2 sum 23 need 6 matrices 1026 2049
+space 706 h 2 sum 23 need 6 matrices 1025 2050
+space 707 h 2 sum 23 need 6 matrices 1040 2050
+space 708 h 2 sum 23 need 6 matrices 1041 2050
+space 709 h 2 sum 23 need 6 matrices 1042 2050
+space 710 h 2 sum 23 need 6 matrices 1043 2050
+space 711 h 2 sum 23 need 6 matrices 1537 2050
+space 712 h 2 sum 23 need 6 matrices 1552 2050
+space 713 h 2 sum 23 need 6 matrices 1553 2050
+space 714 h 2 sum 23 need 6 matrices 1026 2064
+space 715 h 2 sum 23 need 6 matrices 1026 2065
+space 716 h 2 sum 24 need 4 matrices 1024 2066
+space 717 h 2 sum 24 need 4 matrices 1536 2066
+space 718 h 2 sum 23 need 6 matrices 1025 2112
+space 719 h 2 sum 23 need 6 matrices 1026 2112
+space 720 h 2 sum 23 need 6 matrices 1040 2112
+space 721 h 2 sum 23 need 6 matrices 1041 2112
+space 722 h 2 sum 23 need 6 matrices 1282 2112
+space 723 h 2 sum 23 need 6 matrices 1537 2112
+space 724 h 2 sum 23 need 6 matrices 1552 2112
+space 725 h 2 sum 23 need 6 matrices 1553 2112
+space 726 h 2 sum 24 need 4 matrices 1024 2113
+space 727 h 2 sum 24 need 4 matrices 1280 2113
+space 728 h 2 sum 24 need 4 matrices 1536 2113
+space 729 h 2 sum 24 need 4 matrices 1024 2114
+space 730 h 2 sum 24 need 4 matrices 1280 2114
+space 731 h 2 sum 24 need 4 matrices 1536 2114
+space 732 h 2 sum 24 need 4 matrices 1792 2114
+space 733 h 3 sum 21 need 8 matrices 1 2 2112
+space 734 h 3 sum 21 need 8 matrices 1 18 64
+space 735 h 3 sum 20 need 10 matrices 1 18 320
+space 736 h 3 sum 22 need 6 matrices 1 16 322
+space 737 h 3 sum 20 need 10 matrices 1 18 576
+space 738 h 3 sum 21 need 8 matrices 1 18 1024
+space 739 h 3 sum 21 need 8 matrices 1 18 1088
+space 740 h 3 sum 21 need 8 matrices 1 18 1536
+space 741 h 3 sum 20 need 10 matrices 1 18 1600
+space 742 h 3 sum 21 need 8 matrices 1 18 2048
+space 743 h 3 sum 22 need 6 matrices 1 16 2114
+space 744 h 3 sum 21 need 8 matrices 1 64 258
+space 745 h 3 sum 21 need 8 matrices 1 82 1024
+space 746 h 3 sum 21 need 8 matrices 1 80 1026
+space 747 h 3 sum 20 need 10 matrices 1 66 1040
+space 748 h 3 sum 20 need 10 matrices 1 66 1042
+space 749 h 3 sum 21 need 8 matrices 1 80 1042
+space 750 h 3 sum 20 need 10 matrices 1 66 1538
+space 751 h 3 sum 21 need 8 matrices 1 64 1554
+space 752 h 3 sum 21 need 8 matrices 1 66 2048
+space 753 h 3 sum 21 need 8 matrices 1 64 2050
+space 754 h 3 sum 20 need 10 matrices 1 66 2050
+space 755 h 3 sum 20 need 10 matrices 1 66 2064
+space 756 h 3 sum 21 need 8 matrices 1 322 512
+space 757 h 3 sum 21 need 8 matrices 1 322 514
+space 758 h 3 sum 20 need 10 matrices 1 322 528
+space 759 h 3 sum 20 need 10 matrices 1 322 530
+space 760 h 3 sum 20 need 10 matrices 1 258 576
+space 761 h 3 sum 21 need 8 matrices 1 258 1024
+space 762 h 3 sum 20 need 10 matrices 1 320 1026
+space 763 h 3 sum 20 need 10 matrices 1 258 1040
+space 764 h 3 sum 22 need 6 matrices 1 256 1042
+space 765 h 3 sum 21 need 8 matrices 1 258 1536
+space 766 h 3 sum 21 need 8 matrices 1 322 1536
+space 767 h 3 sum 20 need 10 matrices 1 258 1552
+space 768 h 3 sum 20 need 10 matrices 1 322 1552
+space 769 h 3 sum 20 need 10 matrices 1 320 1554
+space 770 h 3 sum 21 need 8 matrices 1 258 2048
+space 771 h 3 sum 20 need 10 matrices 1 320 2050
+space 772 h 3 sum 20 need 10 matrices 1 258 2064
+space 773 h 3 sum 22 need 6 matrices 1 256 2066
+space 774 h 3 sum 22 need 6 matrices 1 256 2114
+space 775 h 3 sum 21 need 8 matrices 1 576 1024
+space 776 h 3 sum 21 need 8 matrices 1 592 1024
+space 777 h 3 sum 21 need 8 matrices 1 512 1026
+space 778 h 3 sum 20 need 10 matrices 1 528 1026
+space 779 h 3 sum 20 need 10 matrices 1 576 1026
+space 780 h 3 sum 20 need 10 matrices 1 592 1026
+space 781 h 3 sum 20 need 10 matrices 1 576 1040
+space 782 h 3 sum 20 need 10 matrices 1 592 1040
+space 783 h 3 sum 20 need 10 matrices 1 528 1042
+space 784 h 3 sum 21 need 8 matrices 1 576 2048
+space 785 h 3 sum 21 need 8 matrices 1 578 2048
+space 786 h 3 sum 21 need 8 matrices 1 512 2050
+space 787 h 3 sum 20 need 10 matrices 1 528 2050
+space 788 h 3 sum 20 need 10 matrices 1 578 2050
+space 789 h 3 sum 20 need 10 matrices 1 576 2064
+space 790 h 3 sum 20 need 10 matrices 1 578 2064
+space 791 h 3 sum 21 need 8 matrices 1 512 2112
+space 792 h 3 sum 21 need 8 matrices 1 514 2112
+space 793 h 3 sum 20 need 10 matrices 1 528 2112
+space 794 h 3 sum 20 need 10 matrices 1 530 2112
+space 795 h 3 sum 21 need 8 matrices 1 1026 2048
+space 796 h 3 sum 21 need 8 matrices 1 1538 2048
+space 797 h 3 sum 21 need 8 matrices 1 1024 2050
+space 798 h 3 sum 20 need 10 matrices 1 1040 2050
+space 799 h 3 sum 20 need 10 matrices 1 1042 2050
+space 800 h 3 sum 21 need 8 matrices 1 1536 2050
+space 801 h 3 sum 20 need 10 matrices 1 1552 2050
+space 802 h 3 sum 20 need 10 matrices 1 1554 2050
+space 803 h 3 sum 20 need 10 matrices 1 1026 2064
+space 804 h 3 sum 20 need 10 matrices 1 1538 2064
+space 805 h 3 sum 21 need 8 matrices 1 1024 2112
+space 806 h 3 sum 20 need 10 matrices 1 1040 2112
+space 807 h 3 sum 21 need 8 matrices 1 1280 2112
+space 808 h 3 sum 21 need 8 matrices 1 1536 2112
+space 809 h 3 sum 20 need 10 matrices 1 1552 2112
+space 810 h 3 sum 21 need 8 matrices 2 16 65
+space 811 h 3 sum 21 need 8 matrices 2 16 320
+space 812 h 3 sum 21 need 8 matrices 2 16 321
+space 813 h 3 sum 21 need 8 matrices 3 16 576
+space 814 h 3 sum 21 need 8 matrices 3 16 577
+space 815 h 3 sum 21 need 8 matrices 3 17 1600
+space 816 h 3 sum 21 need 8 matrices 2 16 1601
+space 817 h 3 sum 21 need 8 matrices 2 16 2112
+space 818 h 3 sum 21 need 8 matrices 2 17 2112
+space 819 h 3 sum 21 need 8 matrices 2 64 513
+space 820 h 3 sum 20 need 10 matrices 2 65 528
+space 821 h 3 sum 20 need 10 matrices 2 81 1025
+space 822 h 3 sum 21 need 8 matrices 2 64 1040
+space 823 h 3 sum 20 need 10 matrices 2 65 1040
+space 824 h 3 sum 20 need 10 matrices 2 81 1040
+space 825 h 3 sum 20 need 10 matrices 2 65 1041
+space 826 h 3 sum 21 need 8 matrices 2 65 1536
+space 827 h 3 sum 21 need 8 matrices 2 64 1537
+space 828 h 3 sum 20 need 10 matrices 3 65 1537
+space 829 h 3 sum 21 need 8 matrices 2 64 1552
+space 830 h 3 sum 20 need 10 matrices 2 65 1552
+space 831 h 3 sum 21 need 8 matrices 3 64 1553
+space 832 h 3 sum 20 need 10 matrices 2 65 1553
+space 833 h 3 sum 21 need 8 matrices 2 65 2048
+space 834 h 3 sum 21 need 8 matrices 2 64 2049
+space 835 h 3 sum 20 need 10 matrices 2 65 2049
+space 836 h 3 sum 21 need 8 matrices 2 64 2064
+space 837 h 3 sum 21 need 8 matrices 2 64 2065
+space 838 h 3 sum 20 need 10 matrices 2 65 2065
+space 839 h 3 sum 21 need 8 matrices 3 321 512
+space 840 h 3 sum 20 need 10 matrices 2 320 513
+space 841 h 3 sum 21 need 8 matrices 3 320 513
+space 842 h 3 sum 20 need 10 matrices 2 321 513
+space 843 h 3 sum 20 need 10 matrices 2 320 528
+space 844 h 3 sum 20 need 10 matrices 2 321 528
+space 845 h 3 sum 20 need 10 matrices 3 321 528
+space 846 h 3 sum 20 need 10 matrices 3 320 529
+space 847 h 3 sum 21 need 8 matrices 2 256 577
+space 848 h 3 sum 21 need 8 matrices 2 320 1024
+space 849 h 3 sum 21 need 8 matrices 2 256 1025
+space 850 h 3 sum 20 need 10 matrices 2 320 1025
+space 851 h 3 sum 21 need 8 matrices 2 256 1040
+space 852 h 3 sum 20 need 10 matrices 2 337 1040
+space 853 h 3 sum 21 need 8 matrices 2 256 1041
+space 854 h 3 sum 20 need 10 matrices 2 336 1041
+space 855 h 3 sum 21 need 8 matrices 2 320 1536
+space 856 h 3 sum 21 need 8 matrices 3 321 1536
+space 857 h 3 sum 21 need 8 matrices 2 256 1537
+space 858 h 3 sum 20 need 10 matrices 2 320 1537
+space 859 h 3 sum 20 need 10 matrices 2 321 1537
+space 860 h 3 sum 21 need 8 matrices 2 256 1552
+space 861 h 3 sum 20 need 10 matrices 2 320 1552
+space 862 h 3 sum 20 need 10 matrices 3 321 1552
+space 863 h 3 sum 21 need 8 matrices 2 256 1553
+space 864 h 3 sum 20 need 10 matrices 3 320 1553
+space 865 h 3 sum 20 need 10 matrices 3 321 1553
+space 866 h 3 sum 21 need 8 matrices 2 320 2048
+space 867 h 3 sum 21 need 8 matrices 2 321 2048
+space 868 h 3 sum 21 need 8 matrices 2 256 2049
+space 869 h 3 sum 20 need 10 matrices 2 321 2049
+space 870 h 3 sum 21 need 8 matrices 2 256 2064
+space 871 h 3 sum 21 need 8 matrices 2 256 2065
+space 872 h 3 sum 20 need 10 matrices 2 321 2065
+space 873 h 3 sum 21 need 8 matrices 2 256 2112
+space 874 h 3 sum 21 need 8 matrices 2 513 1024
+space 875 h 3 sum 21 need 8 matrices 3 576 1024
+space 876 h 3 sum 21 need 8 matrices 2 593 1024
+space 877 h 3 sum 21 need 8 matrices 3 512 1025
+space 878 h 3 sum 21 need 8 matrices 2 513 1025
+space 879 h 3 sum 20 need 10 matrices 2 576 1025
+space 880 h 3 sum 20 need 10 matrices 3 576 1025
+space 881 h 3 sum 21 need 8 matrices 3 512 1040
+space 882 h 3 sum 20 need 10 matrices 2 513 1040
+space 883 h 3 sum 20 need 10 matrices 2 576 1040
+space 884 h 3 sum 20 need 10 matrices 3 593 1040
+space 885 h 3 sum 21 need 8 matrices 3 512 1041
+space 886 h 3 sum 20 need 10 matrices 2 513 1041
+space 887 h 3 sum 20 need 10 matrices 2 592 1041
+space 888 h 3 sum 20 need 10 matrices 3 592 1041
+space 889 h 3 sum 21 need 8 matrices 2 513 2048
+space 890 h 3 sum 21 need 8 matrices 3 576 2048
+space 891 h 3 sum 21 need 8 matrices 3 577 2048
+space 892 h 3 sum 21 need 8 matrices 3 512 2049
+space 893 h 3 sum 20 need 10 matrices 2 576 2049
+space 894 h 3 sum 20 need 10 matrices 3 577 2049
+space 895 h 3 sum 21 need 8 matrices 3 512 2064
+space 896 h 3 sum 20 need 10 matrices 2 513 2064
+space 897 h 3 sum 20 need 10 matrices 2 576 2064
+space 898 h 3 sum 21 need 8 matrices 3 512 2065
+space 899 h 3 sum 20 need 10 matrices 2 576 2065
+space 900 h 3 sum 20 need 10 matrices 3 577 2065
+space 901 h 3 sum 21 need 8 matrices 3 512 2112
+space 902 h 3 sum 21 need 8 matrices 3 513 2112
+space 903 h 3 sum 20 need 10 matrices 2 528 2112
+space 904 h 3 sum 20 need 10 matrices 2 529 2112
+space 905 h 3 sum 22 need 6 matrices 2 512 2113
+space 906 h 3 sum 21 need 8 matrices 2 1025 2048
+space 907 h 3 sum 21 need 8 matrices 2 1040 2048
+space 908 h 3 sum 21 need 8 matrices 2 1041 2048
+space 909 h 3 sum 21 need 8 matrices 2 1537 2048
+space 910 h 3 sum 21 need 8 matrices 2 1552 2048
+space 911 h 3 sum 21 need 8 matrices 2 1553 2048
+space 912 h 3 sum 21 need 8 matrices 2 1024 2049
+space 913 h 3 sum 20 need 10 matrices 2 1040 2049
+space 914 h 3 sum 20 need 10 matrices 2 1041 2049
+space 915 h 3 sum 21 need 8 matrices 2 1536 2049
+space 916 h 3 sum 20 need 10 matrices 2 1552 2049
+space 917 h 3 sum 20 need 10 matrices 2 1553 2049
+space 918 h 3 sum 21 need 8 matrices 2 1024 2064
+space 919 h 3 sum 20 need 10 matrices 2 1025 2064
+space 920 h 3 sum 21 need 8 matrices 2 1536 2064
+space 921 h 3 sum 20 need 10 matrices 2 1537 2064
+space 922 h 3 sum 21 need 8 matrices 2 1024 2065
+space 923 h 3 sum 21 need 8 matrices 2 1536 2065
+space 924 h 3 sum 21 need 8 matrices 2 1024 2112
+space 925 h 3 sum 21 need 8 matrices 2 1280 2112
+space 926 h 3 sum 21 need 8 matrices 2 1536 2112
+space 927 h 3 sum 21 need 8 matrices 3 1536 2112
+space 928 h 3 sum 20 need 10 matrices 16 65 258
+space 929 h 3 sum 21 need 8 matrices 16 65 512
+space 930 h 3 sum 20 need 10 matrices 18 65 512
+space 931 h 3 sum 21 need 8 matrices 16 67 512
+space 932 h 3 sum 20 need 10 matrices 18 64 513
+space 933 h 3 sum 20 need 10 matrices 19 64 513
+space 934 h 3 sum 19 need 12 matrices 19 65 513
+space 935 h 3 sum 20 need 10 matrices 16 66 513
+space 936 h 3 sum 20 need 10 matrices 18 64 515
+space 937 h 3 sum 20 need 10 matrices 19 64 515
+space 938 h 3 sum 19 need 12 matrices 19 65 515
+space 939 h 3 sum 20 need 10 matrices 16 66 515
+space 940 h 3 sum 20 need 10 matrices 18 65 1024
+space 941 h 3 sum 20 need 10 matrices 18 64 1025
+space 942 h 3 sum 20 need 10 matrices 18 65 1025
+space 943 h 3 sum 19 need 12 matrices 19 66 1025
+space 944 h 3 sum 20 need 10 matrices 16 65 1026
+space 945 h 3 sum 19 need 12 matrices 18 67 1026
+space 946 h 3 sum 21 need 8 matrices 18 64 1536
+space 947 h 3 sum 21 need 8 matrices 16 65 1536
+space 948 h 3 sum 20 need 10 matrices 18 65 1536
+space 949 h 3 sum 21 need 8 matrices 17 67 1536
+space 950 h 3 sum 20 need 10 matrices 18 64 1537
+space 951 h 3 sum 19 need 12 matrices 19 65 1537
+space 952 h 3 sum 20 need 10 matrices 17 66 1537
+space 953 h 3 sum 20 need 10 matrices 16 65 1538
+space 954 h 3 sum 21 need 8 matrices 17 65 1538
+space 955 h 3 sum 19 need 12 matrices 19 65 1538
+space 956 h 3 sum 20 need 10 matrices 16 66 1538
+space 957 h 3 sum 20 need 10 matrices 17 66 1538
+space 958 h 3 sum 20 need 10 matrices 18 66 1538
+space 959 h 3 sum 20 need 10 matrices 17 67 1538
+space 960 h 3 sum 19 need 12 matrices 18 67 1538
+space 961 h 3 sum 20 need 10 matrices 19 67 1538
+space 962 h 3 sum 21 need 8 matrices 18 64 2048
+space 963 h 3 sum 21 need 8 matrices 16 65 2048
+space 964 h 3 sum 21 need 8 matrices 16 66 2048
+space 965 h 3 sum 21 need 8 matrices 17 66 2048
+space 966 h 3 sum 20 need 10 matrices 16 66 2049
+space 967 h 3 sum 20 need 10 matrices 17 66 2049
+space 968 h 3 sum 21 need 8 matrices 16 64 2050
+space 969 h 3 sum 21 need 8 matrices 17 64 2050
+space 970 h 3 sum 20 need 10 matrices 18 64 2050
+space 971 h 3 sum 20 need 10 matrices 19 64 2050
+space 972 h 3 sum 19 need 12 matrices 19 65 2050
+space 973 h 3 sum 20 need 10 matrices 16 66 2050
+space 974 h 3 sum 20 need 10 matrices 17 66 2050
+space 975 h 3 sum 21 need 8 matrices 16 320 512
+space 976 h 3 sum 20 need 10 matrices 18 320 512
+space 977 h 3 sum 20 need 10 matrices 19 321 512
+space 978 h 3 sum 21 need 8 matrices 17 322 512
+space 979 h 3 sum 20 need 10 matrices 16 320 513
+space 980 h 3 sum 19 need 12 matrices 18 320 513
+space 981 h 3 sum 19 need 12 matrices 18 321 513
+space 982 h 3 sum 20 need 10 matrices 17 322 513
+space 983 h 3 sum 19 need 12 matrices 18 320 515
+space 984 h 3 sum 19 need 12 matrices 19 320 515
+space 985 h 3 sum 19 need 12 matrices 18 321 515
+space 986 h 3 sum 20 need 10 matrices 17 322 515
+space 987 h 3 sum 20 need 10 matrices 16 323 515
+space 988 h 3 sum 22 need 6 matrices 16 256 577
+space 989 h 3 sum 20 need 10 matrices 18 256 577
+space 990 h 3 sum 20 need 10 matrices 18 258 577
+space 991 h 3 sum 20 need 10 matrices 18 320 1024
+space 992 h 3 sum 21 need 8 matrices 16 322 1024
+space 993 h 3 sum 21 need 8 matrices 17 322 1024
+space 994 h 3 sum 21 need 8 matrices 18 322 1024
+space 995 h 3 sum 20 need 10 matrices 19 322 1024
+space 996 h 3 sum 20 need 10 matrices 18 256 1025
+space 997 h 3 sum 19 need 12 matrices 18 320 1025
+space 998 h 3 sum 19 need 12 matrices 18 321 1025
+space 999 h 3 sum 20 need 10 matrices 16 322 1025
+space 1000 h 3 sum 20 need 10 matrices 17 322 1025
+space 1001 h 3 sum 20 need 10 matrices 19 322 1025
+space 1002 h 3 sum 20 need 10 matrices 16 320 1026
+space 1003 h 3 sum 20 need 10 matrices 18 320 1026
+space 1004 h 3 sum 19 need 12 matrices 19 320 1026
+space 1005 h 3 sum 19 need 12 matrices 18 321 1026
+space 1006 h 3 sum 21 need 8 matrices 16 322 1026
+space 1007 h 3 sum 20 need 10 matrices 17 322 1026
+space 1008 h 3 sum 19 need 12 matrices 18 322 1026
+space 1009 h 3 sum 20 need 10 matrices 16 323 1026
+space 1010 h 3 sum 20 need 11 matrices 19 323 1026
+space 1011 h 3 sum 21 need 8 matrices 16 320 1536
+space 1012 h 3 sum 20 need 10 matrices 18 320 1536
+space 1013 h 3 sum 20 need 10 matrices 19 321 1536
+space 1014 h 3 sum 21 need 8 matrices 16 322 1536
+space 1015 h 3 sum 20 need 10 matrices 18 256 1537
+space 1016 h 3 sum 20 need 10 matrices 16 320 1537
+space 1017 h 3 sum 19 need 12 matrices 18 321 1537
+space 1018 h 3 sum 20 need 10 matrices 16 322 1537
+space 1019 h 3 sum 19 need 12 matrices 18 321 1538
+space 1020 h 3 sum 19 need 12 matrices 18 322 1538
+space 1021 h 3 sum 19 need 12 matrices 19 322 1538
+space 1022 h 3 sum 19 need 12 matrices 19 323 1538
+space 1023 h 3 sum 21 need 8 matrices 16 320 2048
+space 1024 h 3 sum 20 need 10 matrices 18 256 2049
+space 1025 h 3 sum 20 need 10 matrices 16 320 2049
+space 1026 h 3 sum 20 need 10 matrices 17 320 2050
+space 1027 h 3 sum 19 need 12 matrices 19 321 2050
+space 1028 h 3 sum 20 need 10 matrices 18 256 2112
+space 1029 h 3 sum 20 need 10 matrices 16 258 2112
+space 1030 h 3 sum 20 need 10 matrices 17 258 2112
+space 1031 h 3 sum 22 need 6 matrices 16 256 2113
+space 1032 h 3 sum 22 need 6 matrices 16 256 2114
+space 1033 h 3 sum 22 need 6 matrices 17 256 2114
+space 1034 h 3 sum 20 need 10 matrices 18 513 1024
+space 1035 h 3 sum 20 need 10 matrices 19 513 1024
+space 1036 h 3 sum 20 need 10 matrices 18 515 1024
+space 1037 h 3 sum 20 need 10 matrices 19 515 1024
+space 1038 h 3 sum 21 need 8 matrices 16 576 1024
+space 1039 h 3 sum 21 need 8 matrices 17 576 1024
+space 1040 h 3 sum 20 need 10 matrices 18 576 1024
+space 1041 h 3 sum 20 need 10 matrices 19 576 1024
+space 1042 h 3 sum 21 need 8 matrices 17 577 1024
+space 1043 h 3 sum 20 need 10 matrices 19 578 1024
+space 1044 h 3 sum 20 need 10 matrices 18 512 1025
+space 1045 h 3 sum 20 need 10 matrices 19 512 1025
+space 1046 h 3 sum 20 need 10 matrices 18 513 1025
+space 1047 h 3 sum 20 need 10 matrices 19 513 1025
+space 1048 h 3 sum 19 need 12 matrices 18 515 1025
+space 1049 h 3 sum 19 need 12 matrices 19 515 1025
+space 1050 h 3 sum 20 need 10 matrices 16 576 1025
+space 1051 h 3 sum 20 need 10 matrices 17 576 1025
+space 1052 h 3 sum 19 need 12 matrices 18 576 1025
+space 1053 h 3 sum 20 need 10 matrices 16 577 1025
+space 1054 h 3 sum 20 need 10 matrices 17 577 1025
+space 1055 h 3 sum 19 need 12 matrices 19 577 1025
+space 1056 h 3 sum 21 need 8 matrices 16 512 1026
+space 1057 h 3 sum 21 need 8 matrices 17 512 1026
+space 1058 h 3 sum 20 need 10 matrices 16 513 1026
+space 1059 h 3 sum 20 need 10 matrices 17 513 1026
+space 1060 h 3 sum 19 need 12 matrices 18 515 1026
+space 1061 h 3 sum 19 need 12 matrices 19 515 1026
+space 1062 h 3 sum 20 need 10 matrices 16 576 1026
+space 1063 h 3 sum 19 need 12 matrices 19 576 1026
+space 1064 h 3 sum 19 need 12 matrices 19 577 1026
+space 1065 h 3 sum 20 need 10 matrices 17 578 1026
+space 1066 h 3 sum 19 need 12 matrices 18 578 1026
+space 1067 h 3 sum 20 need 10 matrices 17 579 1026
+space 1068 h 3 sum 21 need 8 matrices 16 768 1026
+space 1069 h 3 sum 21 need 8 matrices 17 768 1026
+space 1070 h 3 sum 20 need 10 matrices 16 769 1026
+space 1071 h 3 sum 20 need 10 matrices 17 769 1026
+space 1072 h 3 sum 20 need 10 matrices 18 770 1026
+space 1073 h 3 sum 20 need 10 matrices 19 770 1026
+space 1074 h 3 sum 20 need 10 matrices 16 832 1026
+space 1075 h 3 sum 19 need 12 matrices 19 832 1026
+space 1076 h 3 sum 19 need 12 matrices 18 833 1026
+space 1077 h 3 sum 19 need 12 matrices 19 833 1026
+space 1078 h 3 sum 20 need 10 matrices 17 834 1026
+space 1079 h 3 sum 19 need 12 matrices 18 834 1026
+space 1080 h 3 sum 20 need 10 matrices 17 835 1026
+space 1081 h 3 sum 20 need 10 matrices 19 513 1088
+space 1082 h 3 sum 20 need 10 matrices 18 515 1088
+space 1083 h 3 sum 20 need 10 matrices 19 515 1088
+space 1084 h 3 sum 21 need 8 matrices 19 576 1088
+space 1085 h 3 sum 20 need 10 matrices 19 577 1088
+space 1086 h 3 sum 20 need 10 matrices 18 579 1088
+space 1087 h 3 sum 20 need 10 matrices 19 579 1088
+space 1088 h 3 sum 19 need 12 matrices 19 515 1089
+space 1089 h 3 sum 19 need 12 matrices 18 576 1089
+space 1090 h 3 sum 20 need 10 matrices 19 577 1089
+space 1091 h 3 sum 19 need 12 matrices 19 578 1089
+space 1092 h 3 sum 19 need 12 matrices 19 579 1089
+space 1093 h 3 sum 19 need 12 matrices 19 515 1090
+space 1094 h 3 sum 20 need 11 matrices 19 576 1090
+space 1095 h 3 sum 19 need 12 matrices 18 577 1090
+space 1096 h 3 sum 19 need 12 matrices 19 579 1090
+space 1097 h 3 sum 20 need 11 matrices 18 769 1090
+space 1098 h 3 sum 20 need 11 matrices 19 770 1090
+space 1099 h 3 sum 19 need 12 matrices 18 832 1090
+space 1100 h 3 sum 19 need 12 matrices 19 833 1090
+space 1101 h 3 sum 20 need 10 matrices 18 834 1090
+space 1102 h 3 sum 20 need 10 matrices 19 834 1090
+space 1103 h 3 sum 19 need 12 matrices 18 835 1090
+space 1104 h 3 sum 20 need 10 matrices 18 513 2048
+space 1105 h 3 sum 20 need 10 matrices 19 513 2048
+space 1106 h 3 sum 20 need 10 matrices 18 515 2048
+space 1107 h 3 sum 20 need 10 matrices 19 515 2048
+space 1108 h 3 sum 21 need 8 matrices 16 576 2048
+space 1109 h 3 sum 21 need 8 matrices 17 576 2048
+space 1110 h 3 sum 20 need 10 matrices 18 576 2048
+space 1111 h 3 sum 21 need 8 matrices 17 578 2048
+space 1112 h 3 sum 20 need 10 matrices 18 512 2049
+space 1113 h 3 sum 20 need 10 matrices 19 512 2049
+space 1114 h 3 sum 19 need 12 matrices 18 515 2049
+space 1115 h 3 sum 19 need 12 matrices 19 515 2049
+space 1116 h 3 sum 20 need 10 matrices 16 576 2049
+space 1117 h 3 sum 20 need 10 matrices 17 576 2049
+space 1118 h 3 sum 20 need 10 matrices 16 577 2049
+space 1119 h 3 sum 20 need 10 matrices 17 578 2049
+space 1120 h 3 sum 21 need 8 matrices 16 512 2050
+space 1121 h 3 sum 21 need 8 matrices 17 512 2050
+space 1122 h 3 sum 20 need 10 matrices 16 513 2050
+space 1123 h 3 sum 20 need 10 matrices 17 513 2050
+space 1124 h 3 sum 19 need 12 matrices 18 576 2050
+space 1125 h 3 sum 19 need 12 matrices 19 577 2050
+space 1126 h 3 sum 20 need 10 matrices 17 578 2050
+space 1127 h 3 sum 21 need 8 matrices 16 768 2050
+space 1128 h 3 sum 21 need 8 matrices 17 768 2050
+space 1129 h 3 sum 19 need 12 matrices 19 832 2050
+space 1130 h 3 sum 20 need 10 matrices 17 834 2050
+space 1131 h 3 sum 21 need 8 matrices 16 512 2112
+space 1132 h 3 sum 21 need 8 matrices 17 512 2112
+space 1133 h 3 sum 20 need 10 matrices 18 512 2112
+space 1134 h 3 sum 20 need 10 matrices 19 512 2112
+space 1135 h 3 sum 20 need 10 matrices 16 513 2112
+space 1136 h 3 sum 20 need 10 matrices 17 513 2112
+space 1137 h 3 sum 21 need 8 matrices 18 1024 2048
+space 1138 h 3 sum 21 need 8 matrices 16 1026 2048
+space 1139 h 3 sum 21 need 8 matrices 17 1026 2048
+space 1140 h 3 sum 20 need 10 matrices 18 1026 2048
+space 1141 h 3 sum 20 need 10 matrices 19 1026 2048
+space 1142 h 3 sum 21 need 8 matrices 18 1088 2048
+space 1143 h 3 sum 21 need 8 matrices 16 1090 2048
+space 1144 h 3 sum 20 need 10 matrices 18 1090 2048
+space 1145 h 3 sum 20 need 10 matrices 19 1090 2048
+space 1146 h 3 sum 21 need 8 matrices 18 1536 2048
+space 1147 h 3 sum 20 need 10 matrices 18 1538 2048
+space 1148 h 3 sum 20 need 10 matrices 19 1538 2048
+space 1149 h 3 sum 21 need 8 matrices 16 1600 2048
+space 1150 h 3 sum 20 need 10 matrices 19 1600 2048
+space 1151 h 3 sum 20 need 10 matrices 16 1026 2049
+space 1152 h 3 sum 20 need 10 matrices 17 1026 2049
+space 1153 h 3 sum 19 need 12 matrices 18 1026 2049
+space 1154 h 3 sum 19 need 12 matrices 19 1026 2049
+space 1155 h 3 sum 20 need 10 matrices 16 1090 2049
+space 1156 h 3 sum 19 need 12 matrices 19 1090 2049
+space 1157 h 3 sum 19 need 12 matrices 18 1538 2049
+space 1158 h 3 sum 19 need 12 matrices 19 1538 2049
+space 1159 h 3 sum 20 need 10 matrices 16 1600 2049
+space 1160 h 3 sum 20 need 10 matrices 16 1601 2049
+space 1161 h 3 sum 21 need 8 matrices 16 1024 2050
+space 1162 h 3 sum 21 need 8 matrices 17 1024 2050
+space 1163 h 3 sum 20 need 10 matrices 18 1024 2050
+space 1164 h 3 sum 20 need 10 matrices 19 1024 2050
+space 1165 h 3 sum 20 need 10 matrices 16 1025 2050
+space 1166 h 3 sum 20 need 10 matrices 17 1025 2050
+space 1167 h 3 sum 19 need 12 matrices 18 1025 2050
+space 1168 h 3 sum 21 need 8 matrices 16 1088 2050
+space 1169 h 3 sum 20 need 10 matrices 18 1088 2050
+space 1170 h 3 sum 20 need 10 matrices 19 1088 2050
+space 1171 h 3 sum 20 need 10 matrices 16 1089 2050
+space 1172 h 3 sum 19 need 12 matrices 19 1089 2050
+space 1173 h 3 sum 20 need 10 matrices 16 1090 2050
+space 1174 h 3 sum 19 need 12 matrices 18 1090 2050
+space 1175 h 3 sum 20 need 11 matrices 19 1090 2050
+space 1176 h 3 sum 19 need 12 matrices 18 1091 2050
+space 1177 h 3 sum 19 need 12 matrices 19 1091 2050
+space 1178 h 3 sum 21 need 8 matrices 16 1536 2050
+space 1179 h 3 sum 21 need 8 matrices 17 1536 2050
+space 1180 h 3 sum 20 need 10 matrices 18 1536 2050
+space 1181 h 3 sum 20 need 10 matrices 19 1536 2050
+space 1182 h 3 sum 20 need 10 matrices 16 1537 2050
+space 1183 h 3 sum 20 need 10 matrices 17 1537 2050
+space 1184 h 3 sum 19 need 12 matrices 18 1537 2050
+space 1185 h 3 sum 19 need 12 matrices 19 1600 2050
+space 1186 h 3 sum 19 need 12 matrices 18 1602 2050
+space 1187 h 3 sum 19 need 12 matrices 19 1602 2050
+space 1188 h 3 sum 21 need 8 matrices 16 1024 2112
+space 1189 h 3 sum 21 need 8 matrices 17 1024 2112
+space 1190 h 3 sum 20 need 10 matrices 16 1025 2112
+space 1191 h 3 sum 20 need 10 matrices 17 1025 2112
+space 1192 h 3 sum 21 need 8 matrices 17 1280 2112
+space 1193 h 3 sum 21 need 8 matrices 16 1536 2112
+space 1194 h 3 sum 21 need 8 matrices 17 1536 2112
+space 1195 h 3 sum 20 need 10 matrices 16 1537 2112
+space 1196 h 3 sum 20 need 10 matrices 17 1537 2112
+space 1197 h 3 sum 21 need 8 matrices 64 258 512
+space 1198 h 3 sum 20 need 10 matrices 65 258 512
+space 1199 h 3 sum 21 need 8 matrices 64 256 513
+space 1200 h 3 sum 20 need 10 matrices 66 256 513
+space 1201 h 3 sum 19 need 12 matrices 65 259 513
+space 1202 h 3 sum 19 need 12 matrices 67 259 513
+space 1203 h 3 sum 21 need 8 matrices 64 256 528
+space 1204 h 3 sum 20 need 10 matrices 65 256 528
+space 1205 h 3 sum 20 need 10 matrices 66 256 528
+space 1206 h 3 sum 21 need 8 matrices 64 256 529
+space 1207 h 3 sum 20 need 10 matrices 66 256 529
+space 1208 h 3 sum 20 need 10 matrices 65 258 1024
+space 1209 h 3 sum 20 need 10 matrices 66 256 1025
+space 1210 h 3 sum 20 need 10 matrices 64 258 1025
+space 1211 h 3 sum 19 need 12 matrices 81 258 1025
+space 1212 h 3 sum 20 need 10 matrices 66 256 1040
+space 1213 h 3 sum 20 need 10 matrices 64 258 1040
+space 1214 h 3 sum 19 need 12 matrices 65 258 1040
+space 1215 h 3 sum 21 need 8 matrices 80 258 1040
+space 1216 h 3 sum 19 need 12 matrices 82 258 1040
+space 1217 h 3 sum 20 need 11 matrices 83 258 1040
+space 1218 h 3 sum 20 need 10 matrices 66 256 1041
+space 1219 h 3 sum 19 need 12 matrices 65 258 1041
+space 1220 h 3 sum 20 need 10 matrices 80 258 1041
+space 1221 h 3 sum 21 need 8 matrices 64 256 1042
+space 1222 h 3 sum 20 need 10 matrices 65 256 1042
+space 1223 h 3 sum 21 need 8 matrices 64 258 1536
+space 1224 h 3 sum 20 need 10 matrices 65 258 1536
+space 1225 h 3 sum 20 need 10 matrices 67 258 1536
+space 1226 h 3 sum 20 need 10 matrices 82 258 1536
+space 1227 h 3 sum 21 need 8 matrices 64 256 1537
+space 1228 h 3 sum 20 need 10 matrices 66 256 1537
+space 1229 h 3 sum 20 need 10 matrices 64 258 1537
+space 1230 h 3 sum 19 need 12 matrices 81 258 1537
+space 1231 h 3 sum 19 need 12 matrices 82 258 1537
+space 1232 h 3 sum 19 need 12 matrices 83 258 1537
+space 1233 h 3 sum 20 need 10 matrices 66 256 1538
+space 1234 h 3 sum 21 need 8 matrices 64 256 1552
+space 1235 h 3 sum 20 need 10 matrices 65 256 1552
+space 1236 h 3 sum 20 need 10 matrices 66 256 1552
+space 1237 h 3 sum 20 need 10 matrices 64 258 1552
+space 1238 h 3 sum 19 need 12 matrices 67 258 1552
+space 1239 h 3 sum 19 need 12 matrices 82 258 1552
+space 1240 h 3 sum 21 need 8 matrices 64 256 1553
+space 1241 h 3 sum 20 need 10 matrices 66 256 1553
+space 1242 h 3 sum 19 need 12 matrices 65 258 1553
+space 1243 h 3 sum 19 need 12 matrices 66 258 1553
+space 1244 h 3 sum 19 need 12 matrices 67 258 1553
+space 1245 h 3 sum 20 need 10 matrices 80 258 1553
+space 1246 h 3 sum 21 need 8 matrices 66 256 2048
+space 1247 h 3 sum 21 need 8 matrices 64 258 2048
+space 1248 h 3 sum 20 need 10 matrices 66 258 2048
+space 1249 h 3 sum 20 need 10 matrices 67 258 2048
+space 1250 h 3 sum 21 need 8 matrices 64 256 2049
+space 1251 h 3 sum 19 need 12 matrices 67 258 2049
+space 1252 h 3 sum 21 need 8 matrices 64 256 2050
+space 1253 h 3 sum 20 need 10 matrices 65 256 2050
+space 1254 h 3 sum 20 need 10 matrices 66 256 2050
+space 1255 h 3 sum 21 need 8 matrices 64 256 2064
+space 1256 h 3 sum 20 need 10 matrices 65 256 2064
+space 1257 h 3 sum 21 need 8 matrices 64 256 2065
+space 1258 h 3 sum 19 need 12 matrices 67 258 2065
+space 1259 h 3 sum 20 need 10 matrices 66 513 1024
+space 1260 h 3 sum 21 need 8 matrices 80 513 1024
+space 1261 h 3 sum 20 need 10 matrices 82 513 1024
+space 1262 h 3 sum 20 need 10 matrices 83 513 1024
+space 1263 h 3 sum 20 need 10 matrices 66 515 1024
+space 1264 h 3 sum 20 need 10 matrices 83 515 1024
+space 1265 h 3 sum 20 need 10 matrices 65 528 1024
+space 1266 h 3 sum 21 need 8 matrices 80 528 1024
+space 1267 h 3 sum 20 need 10 matrices 81 528 1024
+space 1268 h 3 sum 21 need 8 matrices 80 529 1024
+space 1269 h 3 sum 20 need 10 matrices 81 512 1025
+space 1270 h 3 sum 20 need 10 matrices 81 513 1025
+space 1271 h 3 sum 19 need 12 matrices 66 515 1025
+space 1272 h 3 sum 19 need 12 matrices 67 528 1025
+space 1273 h 3 sum 19 need 12 matrices 81 528 1025
+space 1274 h 3 sum 19 need 12 matrices 82 528 1025
+space 1275 h 3 sum 19 need 12 matrices 83 528 1025
+space 1276 h 3 sum 19 need 12 matrices 66 529 1025
+space 1277 h 3 sum 19 need 12 matrices 81 529 1025
+space 1278 h 3 sum 19 need 12 matrices 82 529 1025
+space 1279 h 3 sum 19 need 12 matrices 83 529 1025
+space 1280 h 3 sum 20 need 10 matrices 65 512 1026
+space 1281 h 3 sum 21 need 8 matrices 80 512 1026
+space 1282 h 3 sum 20 need 10 matrices 81 512 1026
+space 1283 h 3 sum 20 need 10 matrices 64 513 1026
+space 1284 h 3 sum 20 need 10 matrices 64 528 1026
+space 1285 h 3 sum 19 need 12 matrices 65 528 1026
+space 1286 h 3 sum 20 need 10 matrices 80 528 1026
+space 1287 h 3 sum 19 need 12 matrices 82 528 1026
+space 1288 h 3 sum 19 need 12 matrices 65 529 1026
+space 1289 h 3 sum 20 need 10 matrices 66 529 1026
+space 1290 h 3 sum 19 need 12 matrices 81 529 1026
+space 1291 h 3 sum 20 need 10 matrices 82 768 1026
+space 1292 h 3 sum 19 need 12 matrices 65 769 1026
+space 1293 h 3 sum 19 need 12 matrices 81 769 1026
+space 1294 h 3 sum 19 need 12 matrices 82 769 1026
+space 1295 h 3 sum 19 need 12 matrices 83 784 1026
+space 1296 h 3 sum 20 need 10 matrices 80 785 1026
+space 1297 h 3 sum 19 need 12 matrices 82 785 1026
+space 1298 h 3 sum 19 need 12 matrices 83 785 1026
+space 1299 h 3 sum 21 need 8 matrices 64 512 1040
+space 1300 h 3 sum 20 need 10 matrices 65 512 1040
+space 1301 h 3 sum 20 need 10 matrices 66 512 1040
+space 1302 h 3 sum 20 need 10 matrices 67 512 1040
+space 1303 h 3 sum 20 need 10 matrices 81 512 1040
+space 1304 h 3 sum 20 need 10 matrices 83 512 1040
+space 1305 h 3 sum 20 need 10 matrices 64 513 1040
+space 1306 h 3 sum 19 need 12 matrices 66 513 1040
+space 1307 h 3 sum 19 need 12 matrices 67 513 1040
+space 1308 h 3 sum 19 need 12 matrices 82 513 1040
+space 1309 h 3 sum 19 need 12 matrices 83 515 1040
+space 1310 h 3 sum 21 need 8 matrices 64 528 1040
+space 1311 h 3 sum 20 need 10 matrices 65 528 1040
+space 1312 h 3 sum 20 need 10 matrices 81 528 1040
+space 1313 h 3 sum 20 need 10 matrices 64 529 1040
+space 1314 h 3 sum 20 need 10 matrices 65 512 1041
+space 1315 h 3 sum 19 need 12 matrices 65 513 1041
+space 1316 h 3 sum 19 need 12 matrices 82 515 1041
+space 1317 h 3 sum 19 need 12 matrices 65 528 1041
+space 1318 h 3 sum 19 need 12 matrices 66 528 1041
+space 1319 h 3 sum 19 need 12 matrices 67 528 1041
+space 1320 h 3 sum 19 need 12 matrices 83 528 1041
+space 1321 h 3 sum 20 need 10 matrices 65 529 1041
+space 1322 h 3 sum 20 need 10 matrices 66 529 1041
+space 1323 h 3 sum 20 need 10 matrices 67 529 1041
+space 1324 h 3 sum 20 need 10 matrices 82 529 1041
+space 1325 h 3 sum 20 need 10 matrices 66 512 1042
+space 1326 h 3 sum 19 need 12 matrices 67 513 1042
+space 1327 h 3 sum 19 need 12 matrices 81 529 1042
+space 1328 h 3 sum 21 need 8 matrices 64 768 1042
+space 1329 h 3 sum 20 need 10 matrices 67 768 1042
+space 1330 h 3 sum 20 need 10 matrices 80 769 1042
+space 1331 h 3 sum 21 need 8 matrices 65 512 2048
+space 1332 h 3 sum 21 need 8 matrices 67 512 2048
+space 1333 h 3 sum 21 need 8 matrices 64 513 2048
+space 1334 h 3 sum 20 need 10 matrices 65 513 2048
+space 1335 h 3 sum 20 need 10 matrices 67 513 2048
+space 1336 h 3 sum 20 need 10 matrices 67 515 2048
+space 1337 h 3 sum 21 need 8 matrices 64 528 2048
+space 1338 h 3 sum 20 need 10 matrices 66 528 2048
+space 1339 h 3 sum 21 need 8 matrices 64 529 2048
+space 1340 h 3 sum 20 need 10 matrices 65 529 2048
+space 1341 h 3 sum 20 need 10 matrices 67 529 2048
+space 1342 h 3 sum 21 need 8 matrices 64 512 2049
+space 1343 h 3 sum 20 need 10 matrices 65 512 2049
+space 1344 h 3 sum 20 need 10 matrices 66 512 2049
+space 1345 h 3 sum 20 need 10 matrices 64 528 2049
+space 1346 h 3 sum 19 need 12 matrices 65 528 2049
+space 1347 h 3 sum 19 need 12 matrices 66 528 2049
+space 1348 h 3 sum 20 need 10 matrices 64 529 2049
+space 1349 h 3 sum 19 need 12 matrices 65 529 2049
+space 1350 h 3 sum 19 need 12 matrices 67 529 2049
+space 1351 h 3 sum 21 need 8 matrices 64 512 2050
+space 1352 h 3 sum 19 need 12 matrices 67 513 2050
+space 1353 h 3 sum 19 need 12 matrices 66 528 2050
+space 1354 h 3 sum 19 need 12 matrices 67 529 2050
+space 1355 h 3 sum 21 need 8 matrices 64 768 2050
+space 1356 h 3 sum 20 need 10 matrices 66 768 2050
+space 1357 h 3 sum 20 need 10 matrices 67 768 2050
+space 1358 h 3 sum 21 need 8 matrices 64 512 2064
+space 1359 h 3 sum 20 need 10 matrices 66 512 2064
+space 1360 h 3 sum 20 need 10 matrices 64 513 2064
+space 1361 h 3 sum 19 need 12 matrices 65 513 2064
+space 1362 h 3 sum 19 need 12 matrices 67 513 2064
+space 1363 h 3 sum 21 need 8 matrices 64 512 2065
+space 1364 h 3 sum 20 need 10 matrices 65 512 2065
+space 1365 h 3 sum 20 need 10 matrices 66 512 2065
+space 1366 h 3 sum 20 need 10 matrices 66 512 2066
+space 1367 h 3 sum 21 need 8 matrices 82 1024 2048
+space 1368 h 3 sum 20 need 10 matrices 66 1025 2048
+space 1369 h 3 sum 20 need 10 matrices 81 1025 2048
+space 1370 h 3 sum 20 need 10 matrices 65 1026 2048
+space 1371 h 3 sum 21 need 8 matrices 80 1026 2048
+space 1372 h 3 sum 20 need 10 matrices 82 1026 2048
+space 1373 h 3 sum 20 need 10 matrices 83 1026 2048
+space 1374 h 3 sum 21 need 8 matrices 64 1040 2048
+space 1375 h 3 sum 20 need 10 matrices 65 1040 2048
+space 1376 h 3 sum 20 need 10 matrices 81 1040 2048
+space 1377 h 3 sum 20 need 10 matrices 82 1040 2048
+space 1378 h 3 sum 20 need 10 matrices 65 1041 2048
+space 1379 h 3 sum 20 need 10 matrices 82 1041 2048
+space 1380 h 3 sum 21 need 8 matrices 80 1042 2048
+space 1381 h 3 sum 21 need 8 matrices 65 1536 2048
+space 1382 h 3 sum 21 need 8 matrices 67 1536 2048
+space 1383 h 3 sum 21 need 8 matrices 64 1537 2048
+space 1384 h 3 sum 20 need 10 matrices 65 1537 2048
+space 1385 h 3 sum 20 need 10 matrices 67 1537 2048
+space 1386 h 3 sum 20 need 10 matrices 66 1538 2048
+space 1387 h 3 sum 20 need 10 matrices 82 1538 2048
+space 1388 h 3 sum 21 need 8 matrices 64 1552 2048
+space 1389 h 3 sum 20 need 10 matrices 67 1552 2048
+space 1390 h 3 sum 21 need 8 matrices 64 1553 2048
+space 1391 h 3 sum 20 need 10 matrices 65 1553 2048
+space 1392 h 3 sum 20 need 10 matrices 66 1553 2048
+space 1393 h 3 sum 20 need 10 matrices 66 1024 2049
+space 1394 h 3 sum 21 need 8 matrices 80 1024 2049
+space 1395 h 3 sum 20 need 10 matrices 64 1026 2049
+space 1396 h 3 sum 19 need 12 matrices 65 1026 2049
+space 1397 h 3 sum 19 need 12 matrices 83 1026 2049
+space 1398 h 3 sum 20 need 10 matrices 64 1040 2049
+space 1399 h 3 sum 19 need 12 matrices 82 1040 2049
+space 1400 h 3 sum 19 need 12 matrices 65 1041 2049
+space 1401 h 3 sum 19 need 12 matrices 82 1041 2049
+space 1402 h 3 sum 21 need 8 matrices 64 1536 2049
+space 1403 h 3 sum 20 need 10 matrices 65 1536 2049
+space 1404 h 3 sum 20 need 10 matrices 66 1536 2049
+space 1405 h 3 sum 20 need 10 matrices 64 1552 2049
+space 1406 h 3 sum 19 need 12 matrices 65 1552 2049
+space 1407 h 3 sum 19 need 12 matrices 67 1552 2049
+space 1408 h 3 sum 20 need 10 matrices 64 1553 2049
+space 1409 h 3 sum 19 need 12 matrices 65 1553 2049
+space 1410 h 3 sum 19 need 12 matrices 66 1553 2049
+space 1411 h 3 sum 20 need 10 matrices 65 1024 2050
+space 1412 h 3 sum 20 need 10 matrices 67 1024 2050
+space 1413 h 3 sum 21 need 8 matrices 80 1024 2050
+space 1414 h 3 sum 20 need 10 matrices 81 1024 2050
+space 1415 h 3 sum 20 need 10 matrices 82 1024 2050
+space 1416 h 3 sum 20 need 10 matrices 64 1025 2050
+space 1417 h 3 sum 19 need 12 matrices 66 1025 2050
+space 1418 h 3 sum 21 need 8 matrices 80 1040 2050
+space 1419 h 3 sum 19 need 12 matrices 82 1040 2050
+space 1420 h 3 sum 20 need 10 matrices 64 1041 2050
+space 1421 h 3 sum 19 need 12 matrices 82 1041 2050
+space 1422 h 3 sum 20 need 10 matrices 80 1042 2050
+space 1423 h 3 sum 19 need 12 matrices 66 1043 2050
+space 1424 h 3 sum 20 need 10 matrices 80 1043 2050
+space 1425 h 3 sum 19 need 12 matrices 81 1043 2050
+space 1426 h 3 sum 21 need 8 matrices 64 1536 2050
+space 1427 h 3 sum 21 need 8 matrices 80 1536 2050
+space 1428 h 3 sum 20 need 10 matrices 82 1536 2050
+space 1429 h 3 sum 20 need 10 matrices 83 1536 2050
+space 1430 h 3 sum 19 need 12 matrices 67 1537 2050
+space 1431 h 3 sum 19 need 12 matrices 82 1552 2050
+space 1432 h 3 sum 19 need 12 matrices 66 1553 2050
+space 1433 h 3 sum 20 need 10 matrices 65 1024 2064
+space 1434 h 3 sum 20 need 10 matrices 66 1024 2064
+space 1435 h 3 sum 21 need 8 matrices 80 1024 2064
+space 1436 h 3 sum 20 need 10 matrices 81 1024 2064
+space 1437 h 3 sum 19 need 12 matrices 66 1025 2064
+space 1438 h 3 sum 19 need 12 matrices 81 1025 2064
+space 1439 h 3 sum 20 need 10 matrices 64 1026 2064
+space 1440 h 3 sum 21 need 8 matrices 64 1536 2064
+space 1441 h 3 sum 20 need 10 matrices 66 1536 2064
+space 1442 h 3 sum 20 need 10 matrices 64 1537 2064
+space 1443 h 3 sum 19 need 12 matrices 65 1537 2064
+space 1444 h 3 sum 19 need 12 matrices 67 1537 2064
+space 1445 h 3 sum 20 need 10 matrices 66 1024 2065
+space 1446 h 3 sum 21 need 8 matrices 80 1024 2065
+space 1447 h 3 sum 20 need 10 matrices 64 1026 2065
+space 1448 h 3 sum 19 need 12 matrices 65 1026 2065
+space 1449 h 3 sum 19 need 12 matrices 83 1026 2065
+space 1450 h 3 sum 21 need 8 matrices 64 1536 2065
+space 1451 h 3 sum 20 need 10 matrices 65 1536 2065
+space 1452 h 3 sum 20 need 10 matrices 66 1536 2065
+space 1453 h 3 sum 22 need 6 matrices 64 1024 2066
+space 1454 h 3 sum 20 need 10 matrices 66 1024 2066
+space 1455 h 3 sum 20 need 10 matrices 66 1536 2066
+space 1456 h 3 sum 21 need 8 matrices 258 512 1024
+space 1457 h 3 sum 21 need 8 matrices 320 512 1024
+space 1458 h 3 sum 21 need 8 matrices 256 513 1024
+space 1459 h 3 sum 21 need 8 matrices 256 528 1024
+space 1460 h 3 sum 21 need 8 matrices 256 529 1024
+space 1461 h 3 sum 21 need 8 matrices 256 576 1024
+space 1462 h 3 sum 21 need 8 matrices 256 512 1025
+space 1463 h 3 sum 21 need 8 matrices 256 513 1025
+space 1464 h 3 sum 20 need 10 matrices 256 528 1025
+space 1465 h 3 sum 20 need 10 matrices 256 529 1025
+space 1466 h 3 sum 21 need 8 matrices 256 512 1026
+space 1467 h 3 sum 21 need 8 matrices 256 512 1040
+space 1468 h 3 sum 20 need 10 matrices 256 513 1040
+space 1469 h 3 sum 21 need 8 matrices 256 528 1040
+space 1470 h 3 sum 20 need 10 matrices 256 529 1040
+space 1471 h 3 sum 21 need 8 matrices 256 512 1041
+space 1472 h 3 sum 20 need 10 matrices 256 513 1041
+space 1473 h 3 sum 20 need 10 matrices 256 528 1041
+space 1474 h 3 sum 21 need 8 matrices 256 529 1041
+space 1475 h 3 sum 21 need 8 matrices 258 512 2048
+space 1476 h 3 sum 21 need 8 matrices 320 512 2048
+space 1477 h 3 sum 21 need 8 matrices 256 513 2048
+space 1478 h 3 sum 21 need 8 matrices 256 528 2048
+space 1479 h 3 sum 21 need 8 matrices 256 529 2048
+space 1480 h 3 sum 21 need 8 matrices 256 576 2048
+space 1481 h 3 sum 21 need 8 matrices 256 512 2049
+space 1482 h 3 sum 20 need 10 matrices 256 528 2049
+space 1483 h 3 sum 20 need 10 matrices 256 529 2049
+space 1484 h 3 sum 21 need 8 matrices 256 512 2050
+space 1485 h 3 sum 21 need 8 matrices 256 512 2064
+space 1486 h 3 sum 20 need 10 matrices 256 513 2064
+space 1487 h 3 sum 21 need 8 matrices 256 512 2065
+space 1488 h 3 sum 21 need 8 matrices 256 512 2112
+space 1489 h 3 sum 21 need 8 matrices 258 1024 2048
+space 1490 h 3 sum 21 need 8 matrices 320 1024 2048
+space 1491 h 3 sum 21 need 8 matrices 256 1025 2048
+space 1492 h 3 sum 21 need 8 matrices 256 1026 2048
+space 1493 h 3 sum 21 need 8 matrices 256 1040 2048
+space 1494 h 3 sum 21 need 8 matrices 256 1041 2048
+space 1495 h 3 sum 21 need 8 matrices 258 1536 2048
+space 1496 h 3 sum 21 need 8 matrices 320 1536 2048
+space 1497 h 3 sum 21 need 8 matrices 256 1537 2048
+space 1498 h 3 sum 21 need 8 matrices 256 1552 2048
+space 1499 h 3 sum 21 need 8 matrices 256 1553 2048
+space 1500 h 3 sum 21 need 8 matrices 256 1024 2049
+space 1501 h 3 sum 20 need 10 matrices 256 1040 2049
+space 1502 h 3 sum 20 need 10 matrices 256 1041 2049
+space 1503 h 3 sum 21 need 8 matrices 256 1536 2049
+space 1504 h 3 sum 20 need 10 matrices 256 1552 2049
+space 1505 h 3 sum 20 need 10 matrices 256 1553 2049
+space 1506 h 3 sum 21 need 8 matrices 256 1024 2050
+space 1507 h 3 sum 21 need 8 matrices 256 1536 2050
+space 1508 h 3 sum 21 need 8 matrices 256 1024 2064
+space 1509 h 3 sum 20 need 10 matrices 256 1025 2064
+space 1510 h 3 sum 21 need 8 matrices 256 1536 2064
+space 1511 h 3 sum 20 need 10 matrices 256 1537 2064
+space 1512 h 3 sum 21 need 8 matrices 256 1024 2065
+space 1513 h 3 sum 21 need 8 matrices 256 1536 2065
+space 1514 h 3 sum 21 need 8 matrices 256 1024 2112
+space 1515 h 3 sum 21 need 8 matrices 256 1536 2112
+space 1516 h 3 sum 21 need 8 matrices 513 1024 2048
+space 1517 h 3 sum 21 need 8 matrices 528 1024 2048
+space 1518 h 3 sum 21 need 8 matrices 529 1024 2048
+space 1519 h 3 sum 21 need 8 matrices 576 1024 2048
+space 1520 h 3 sum 21 need 8 matrices 592 1024 2048
+space 1521 h 3 sum 21 need 8 matrices 512 1025 2048
+space 1522 h 3 sum 21 need 8 matrices 513 1025 2048
+space 1523 h 3 sum 20 need 10 matrices 528 1025 2048
+space 1524 h 3 sum 20 need 10 matrices 529 1025 2048
+space 1525 h 3 sum 21 need 8 matrices 512 1026 2048
+space 1526 h 3 sum 21 need 8 matrices 768 1026 2048
+space 1527 h 3 sum 21 need 8 matrices 512 1040 2048
+space 1528 h 3 sum 20 need 10 matrices 513 1040 2048
+space 1529 h 3 sum 21 need 8 matrices 528 1040 2048
+space 1530 h 3 sum 20 need 10 matrices 529 1040 2048
+space 1531 h 3 sum 21 need 8 matrices 512 1041 2048
+space 1532 h 3 sum 20 need 10 matrices 513 1041 2048
+space 1533 h 3 sum 20 need 10 matrices 528 1041 2048
+space 1534 h 3 sum 21 need 8 matrices 529 1041 2048
+space 1535 h 3 sum 21 need 8 matrices 512 1024 2049
+space 1536 h 3 sum 20 need 10 matrices 528 1024 2049
+space 1537 h 3 sum 20 need 10 matrices 529 1024 2049
+space 1538 h 3 sum 20 need 10 matrices 512 1040 2049
+space 1539 h 3 sum 20 need 10 matrices 528 1040 2049
+space 1540 h 3 sum 20 need 10 matrices 512 1041 2049
+space 1541 h 3 sum 20 need 10 matrices 529 1041 2049
+space 1542 h 3 sum 21 need 8 matrices 512 1024 2050
+space 1543 h 3 sum 21 need 8 matrices 768 1024 2050
+space 1544 h 3 sum 21 need 8 matrices 512 1024 2064
+space 1545 h 3 sum 20 need 10 matrices 513 1024 2064
+space 1546 h 3 sum 20 need 10 matrices 512 1025 2064
+space 1547 h 3 sum 20 need 10 matrices 513 1025 2064
+space 1548 h 3 sum 21 need 8 matrices 512 1024 2065
+space 1549 h 3 sum 21 need 8 matrices 512 1024 2112
+space 1550 h 3 sum 21 need 8 matrices 512 1280 2112
+space 1551 h 4 sum 19 need 10 matrices 1 2 16 2112
+space 1552 h 4 sum 19 need 10 matrices 1 2 64 2048
+space 1553 h 4 sum 18 need 12 matrices 1 2 64 2064
+space 1554 h 4 sum 18 need 12 matrices 1 2 320 2048
+space 1555 h 4 sum 19 need 10 matrices 1 2 256 2112
+space 1556 h 4 sum 18 need 12 matrices 1 2 576 2048
+space 1557 h 4 sum 19 need 10 matrices 1 2 512 2112
+space 1558 h 4 sum 18 need 13 matrices 1 2 528 2112
+space 1559 h 4 sum 19 need 10 matrices 1 2 1024 2048
+space 1560 h 4 sum 18 need 12 matrices 1 2 1040 2048
+space 1561 h 4 sum 19 need 10 matrices 1 2 1536 2048
+space 1562 h 4 sum 18 need 12 matrices 1 2 1552 2048
+space 1563 h 4 sum 18 need 12 matrices 1 2 1024 2064
+space 1564 h 4 sum 18 need 12 matrices 1 2 1536 2064
+space 1565 h 4 sum 19 need 10 matrices 1 18 64 1024
+space 1566 h 4 sum 18 need 12 matrices 1 18 64 1536
+space 1567 h 4 sum 18 need 12 matrices 1 16 66 1538
+space 1568 h 4 sum 19 need 10 matrices 1 16 66 2048
+space 1569 h 4 sum 19 need 10 matrices 1 16 64 2050
+space 1570 h 4 sum 18 need 12 matrices 1 16 66 2050
+space 1571 h 4 sum 19 need 10 matrices 1 16 322 512
+space 1572 h 4 sum 19 need 10 matrices 1 16 322 514
+space 1573 h 4 sum 19 need 10 matrices 1 16 322 1024
+space 1574 h 4 sum 18 need 12 matrices 1 18 322 1024
+space 1575 h 4 sum 19 need 10 matrices 1 16 322 1026
+space 1576 h 4 sum 19 need 10 matrices 1 16 322 1536
+space 1577 h 4 sum 18 need 12 matrices 1 16 320 2050
+space 1578 h 4 sum 18 need 12 matrices 1 18 256 2112
+space 1579 h 4 sum 18 need 12 matrices 1 16 258 2112
+space 1580 h 4 sum 21 need 5 matrices 1 16 256 2114
+space 1581 h 4 sum 19 need 10 matrices 1 16 576 1024
+space 1582 h 4 sum 19 need 10 matrices 1 16 512 1026
+space 1583 h 4 sum 18 need 12 matrices 1 16 576 1026
+space 1584 h 4 sum 18 need 12 matrices 1 16 578 1026
+space 1585 h 4 sum 18 need 12 matrices 1 18 576 1088
+space 1586 h 4 sum 18 need 12 matrices 1 16 576 1090
+space 1587 h 4 sum 19 need 10 matrices 1 16 576 2048
+space 1588 h 4 sum 19 need 10 matrices 1 16 578 2048
+space 1589 h 4 sum 19 need 10 matrices 1 16 512 2050
+space 1590 h 4 sum 18 need 12 matrices 1 16 578 2050
+space 1591 h 4 sum 19 need 10 matrices 1 16 512 2112
+space 1592 h 4 sum 19 need 10 matrices 1 16 514 2112
+space 1593 h 4 sum 19 need 10 matrices 1 16 1026 2048
+space 1594 h 4 sum 19 need 10 matrices 1 16 1090 2048
+space 1595 h 4 sum 19 need 10 matrices 1 16 1538 2048
+space 1596 h 4 sum 19 need 10 matrices 1 16 1600 2048
+space 1597 h 4 sum 19 need 10 matrices 1 16 1602 2048
+space 1598 h 4 sum 19 need 10 matrices 1 16 1024 2050
+space 1599 h 4 sum 19 need 10 matrices 1 16 1088 2050
+space 1600 h 4 sum 18 need 12 matrices 1 16 1090 2050
+space 1601 h 4 sum 19 need 10 matrices 1 16 1536 2050
+space 1602 h 4 sum 18 need 12 matrices 1 16 1602 2050
+space 1603 h 4 sum 19 need 10 matrices 1 16 1024 2112
+space 1604 h 4 sum 19 need 10 matrices 1 16 1536 2112
+space 1605 h 4 sum 19 need 10 matrices 1 64 258 512
+space 1606 h 4 sum 18 need 13 matrices 1 64 258 528
+space 1607 h 4 sum 19 need 10 matrices 1 64 258 1024
+space 1608 h 4 sum 18 need 12 matrices 1 80 258 1040
+space 1609 h 4 sum 19 need 10 matrices 1 64 256 1042
+space 1610 h 4 sum 18 need 12 matrices 1 64 258 1536
+space 1611 h 4 sum 18 need 12 matrices 1 66 256 1538
+space 1612 h 4 sum 19 need 10 matrices 1 66 256 2048
+space 1613 h 4 sum 19 need 10 matrices 1 64 256 2050
+space 1614 h 4 sum 18 need 12 matrices 1 66 256 2050
+space 1615 h 4 sum 18 need 12 matrices 1 66 256 2064
+space 1616 h 4 sum 18 need 12 matrices 1 82 514 1024
+space 1617 h 4 sum 18 need 12 matrices 1 80 512 1026
+space 1618 h 4 sum 19 need 10 matrices 1 80 514 1026
+space 1619 h 4 sum 18 need 13 matrices 1 80 530 1026
+space 1620 h 4 sum 18 need 12 matrices 1 80 512 1042
+space 1621 h 4 sum 18 need 12 matrices 1 64 514 1042
+space 1622 h 4 sum 18 need 12 matrices 1 64 530 1042
+space 1623 h 4 sum 19 need 10 matrices 1 64 512 2048
+space 1624 h 4 sum 18 need 12 matrices 1 66 512 2048
+space 1625 h 4 sum 19 need 10 matrices 1 64 514 2048
+space 1626 h 4 sum 18 need 12 matrices 1 66 514 2048
+space 1627 h 4 sum 18 need 12 matrices 1 64 528 2048
+space 1628 h 4 sum 18 need 12 matrices 1 64 530 2048
+space 1629 h 4 sum 18 need 13 matrices 1 64 530 2050
+space 1630 h 4 sum 18 need 12 matrices 1 64 512 2064
+space 1631 h 4 sum 18 need 12 matrices 1 64 514 2064
+space 1632 h 4 sum 18 need 12 matrices 1 66 1024 2048
+space 1633 h 4 sum 18 need 12 matrices 1 64 1026 2048
+space 1634 h 4 sum 19 need 10 matrices 1 64 1536 2048
+space 1635 h 4 sum 18 need 12 matrices 1 66 1536 2048
+space 1636 h 4 sum 18 need 12 matrices 1 64 1538 2048
+space 1637 h 4 sum 18 need 12 matrices 1 64 1552 2048
+space 1638 h 4 sum 19 need 10 matrices 1 64 1024 2050
+space 1639 h 4 sum 18 need 12 matrices 1 80 1024 2050
+space 1640 h 4 sum 18 need 12 matrices 1 80 1040 2050
+space 1641 h 4 sum 18 need 12 matrices 1 64 1536 2064
+space 1642 h 4 sum 19 need 10 matrices 1 258 512 1024
+space 1643 h 4 sum 18 need 12 matrices 1 322 512 1024
+space 1644 h 4 sum 18 need 13 matrices 1 258 528 1024
+space 1645 h 4 sum 19 need 10 matrices 1 256 576 1024
+space 1646 h 4 sum 19 need 10 matrices 1 256 512 1026
+space 1647 h 4 sum 18 need 12 matrices 1 320 514 1026
+space 1648 h 4 sum 18 need 12 matrices 1 256 528 1026
+space 1649 h 4 sum 18 need 12 matrices 1 258 512 1040
+space 1650 h 4 sum 18 need 13 matrices 1 258 528 1040
+space 1651 h 4 sum 18 need 12 matrices 1 256 576 1040
+space 1652 h 4 sum 19 need 10 matrices 1 258 512 2048
+space 1653 h 4 sum 18 need 12 matrices 1 320 512 2048
+space 1654 h 4 sum 18 need 12 matrices 1 320 514 2048
+space 1655 h 4 sum 18 need 13 matrices 1 258 528 2048
+space 1656 h 4 sum 19 need 10 matrices 1 256 576 2048
+space 1657 h 4 sum 19 need 10 matrices 1 256 512 2050
+space 1658 h 4 sum 18 need 12 matrices 1 256 528 2050
+space 1659 h 4 sum 18 need 12 matrices 1 258 512 2064
+space 1660 h 4 sum 18 need 12 matrices 1 256 576 2064
+space 1661 h 4 sum 19 need 10 matrices 1 256 512 2112
+space 1662 h 4 sum 18 need 12 matrices 1 256 528 2112
+space 1663 h 4 sum 19 need 10 matrices 1 256 1026 2048
+space 1664 h 4 sum 18 need 12 matrices 1 320 1536 2048
+space 1665 h 4 sum 19 need 10 matrices 1 256 1024 2050
+space 1666 h 4 sum 18 need 12 matrices 1 256 1040 2050
+space 1667 h 4 sum 18 need 12 matrices 1 256 1042 2050
+space 1668 h 4 sum 19 need 10 matrices 1 256 1536 2050
+space 1669 h 4 sum 18 need 12 matrices 1 256 1552 2050
+space 1670 h 4 sum 18 need 12 matrices 1 256 1026 2064
+space 1671 h 4 sum 19 need 10 matrices 1 256 1024 2112
+space 1672 h 4 sum 18 need 12 matrices 1 256 1040 2112
+space 1673 h 4 sum 19 need 10 matrices 1 256 1536 2112
+space 1674 h 4 sum 18 need 12 matrices 1 256 1552 2112
+space 1675 h 4 sum 19 need 10 matrices 1 512 1024 2048
+space 1676 h 4 sum 19 need 10 matrices 1 514 1024 2048
+space 1677 h 4 sum 18 need 12 matrices 1 528 1024 2048
+space 1678 h 4 sum 18 need 12 matrices 1 530 1024 2048
+space 1679 h 4 sum 18 need 12 matrices 1 578 1024 2048
+space 1680 h 4 sum 18 need 12 matrices 1 594 1024 2048
+space 1681 h 4 sum 19 need 10 matrices 1 514 1026 2048
+space 1682 h 4 sum 18 need 13 matrices 1 530 1026 2048
+space 1683 h 4 sum 18 need 12 matrices 1 512 1040 2048
+space 1684 h 4 sum 18 need 12 matrices 1 514 1040 2048
+space 1685 h 4 sum 18 need 12 matrices 1 528 1040 2048
+space 1686 h 4 sum 18 need 13 matrices 1 530 1040 2048
+space 1687 h 4 sum 18 need 12 matrices 1 514 1042 2048
+space 1688 h 4 sum 18 need 12 matrices 1 530 1042 2048
+space 1689 h 4 sum 18 need 13 matrices 1 530 1024 2050
+space 1690 h 4 sum 18 need 13 matrices 1 530 1042 2050
+space 1691 h 4 sum 18 need 12 matrices 1 512 1024 2064
+space 1692 h 4 sum 18 need 12 matrices 1 514 1024 2064
+space 1693 h 4 sum 18 need 12 matrices 1 514 1026 2064
+space 1694 h 4 sum 19 need 10 matrices 2 16 65 512
+space 1695 h 4 sum 19 need 10 matrices 3 17 64 1536
+space 1696 h 4 sum 18 need 12 matrices 2 16 65 1536
+space 1697 h 4 sum 18 need 12 matrices 2 17 64 1537
+space 1698 h 4 sum 19 need 10 matrices 2 16 64 2048
+space 1699 h 4 sum 19 need 10 matrices 2 17 64 2048
+space 1700 h 4 sum 18 need 12 matrices 2 16 64 2049
+space 1701 h 4 sum 18 need 12 matrices 2 17 64 2049
+space 1702 h 4 sum 19 need 10 matrices 2 16 320 512
+space 1703 h 4 sum 18 need 12 matrices 3 16 321 512
+space 1704 h 4 sum 18 need 12 matrices 3 16 320 513
+space 1705 h 4 sum 19 need 10 matrices 2 16 256 577
+space 1706 h 4 sum 19 need 10 matrices 2 16 320 1024
+space 1707 h 4 sum 18 need 13 matrices 2 16 320 1025
+space 1708 h 4 sum 18 need 12 matrices 2 16 320 1536
+space 1709 h 4 sum 18 need 12 matrices 2 17 320 1536
+space 1710 h 4 sum 18 need 12 matrices 2 16 321 1536
+space 1711 h 4 sum 18 need 12 matrices 2 17 320 2048
+space 1712 h 4 sum 19 need 10 matrices 2 16 256 2112
+space 1713 h 4 sum 19 need 10 matrices 2 17 256 2112
+space 1714 h 4 sum 18 need 12 matrices 3 16 576 1024
+space 1715 h 4 sum 18 need 12 matrices 3 17 576 1024
+space 1716 h 4 sum 18 need 12 matrices 3 16 577 1024
+space 1717 h 4 sum 18 need 12 matrices 2 17 577 1024
+space 1718 h 4 sum 19 need 10 matrices 3 16 576 1088
+space 1719 h 4 sum 18 need 12 matrices 2 16 577 1088
+space 1720 h 4 sum 18 need 13 matrices 3 16 576 1089
+space 1721 h 4 sum 18 need 12 matrices 2 16 577 1089
+space 1722 h 4 sum 18 need 12 matrices 2 16 576 2048
+space 1723 h 4 sum 18 need 12 matrices 2 17 576 2048
+space 1724 h 4 sum 18 need 12 matrices 3 17 576 2048
+space 1725 h 4 sum 19 need 10 matrices 2 16 512 2112
+space 1726 h 4 sum 18 need 12 matrices 3 16 512 2112
+space 1727 h 4 sum 19 need 10 matrices 2 17 512 2112
+space 1728 h 4 sum 18 need 12 matrices 3 17 512 2112
+space 1729 h 4 sum 18 need 12 matrices 3 16 513 2112
+space 1730 h 4 sum 18 need 12 matrices 3 17 513 2112
+space 1731 h 4 sum 19 need 10 matrices 2 16 1024 2048
+space 1732 h 4 sum 19 need 10 matrices 2 17 1024 2048
+space 1733 h 4 sum 18 need 12 matrices 2 16 1025 2048
+space 1734 h 4 sum 18 need 12 matrices 2 17 1025 2048
+space 1735 h 4 sum 19 need 10 matrices 2 16 1088 2048
+space 1736 h 4 sum 19 need 10 matrices 2 17 1088 2048
+space 1737 h 4 sum 18 need 12 matrices 2 16 1089 2048
+space 1738 h 4 sum 18 need 12 matrices 2 17 1089 2048
+space 1739 h 4 sum 19 need 10 matrices 2 16 1536 2048
+space 1740 h 4 sum 19 need 10 matrices 2 17 1536 2048
+space 1741 h 4 sum 18 need 12 matrices 2 16 1537 2048
+space 1742 h 4 sum 18 need 12 matrices 2 17 1537 2048
+space 1743 h 4 sum 18 need 12 matrices 2 16 1600 2048
+space 1744 h 4 sum 18 need 12 matrices 2 17 1600 2048
+space 1745 h 4 sum 18 need 12 matrices 2 16 1024 2049
+space 1746 h 4 sum 18 need 12 matrices 2 17 1024 2049
+space 1747 h 4 sum 18 need 12 matrices 2 16 1088 2049
+space 1748 h 4 sum 18 need 12 matrices 2 17 1088 2049
+space 1749 h 4 sum 18 need 13 matrices 2 16 1089 2049
+space 1750 h 4 sum 18 need 12 matrices 2 16 1536 2049
+space 1751 h 4 sum 18 need 12 matrices 2 17 1536 2049
+space 1752 h 4 sum 19 need 10 matrices 2 64 256 513
+space 1753 h 4 sum 19 need 10 matrices 2 64 256 1040
+space 1754 h 4 sum 18 need 13 matrices 2 65 256 1040
+space 1755 h 4 sum 18 need 12 matrices 2 64 256 1537
+space 1756 h 4 sum 18 need 12 matrices 2 64 256 1552
+space 1757 h 4 sum 18 need 12 matrices 2 64 256 1553
+space 1758 h 4 sum 19 need 10 matrices 2 64 256 2048
+space 1759 h 4 sum 18 need 12 matrices 2 65 256 2048
+space 1760 h 4 sum 19 need 10 matrices 2 64 513 1024
+space 1761 h 4 sum 18 need 12 matrices 2 80 513 1024
+space 1762 h 4 sum 19 need 10 matrices 3 80 513 1024
+space 1763 h 4 sum 18 need 12 matrices 3 80 528 1024
+space 1764 h 4 sum 18 need 12 matrices 2 80 529 1024
+space 1765 h 4 sum 18 need 12 matrices 3 80 512 1025
+space 1766 h 4 sum 18 need 12 matrices 2 81 512 1025
+space 1767 h 4 sum 18 need 12 matrices 2 80 513 1025
+space 1768 h 4 sum 18 need 12 matrices 3 81 513 1025
+space 1769 h 4 sum 19 need 10 matrices 2 64 512 1040
+space 1770 h 4 sum 18 need 12 matrices 3 64 512 1040
+space 1771 h 4 sum 18 need 12 matrices 2 65 512 1040
+space 1772 h 4 sum 19 need 10 matrices 3 80 512 1040
+space 1773 h 4 sum 18 need 12 matrices 2 81 512 1040
+space 1774 h 4 sum 18 need 13 matrices 3 81 512 1040
+space 1775 h 4 sum 18 need 12 matrices 3 64 513 1040
+space 1776 h 4 sum 18 need 12 matrices 2 80 513 1040
+space 1777 h 4 sum 18 need 12 matrices 3 64 528 1040
+space 1778 h 4 sum 18 need 12 matrices 3 64 512 1041
+space 1779 h 4 sum 18 need 12 matrices 2 65 512 1041
+space 1780 h 4 sum 18 need 13 matrices 2 65 529 1041
+space 1781 h 4 sum 19 need 10 matrices 3 64 512 2048
+space 1782 h 4 sum 19 need 10 matrices 2 65 512 2048
+space 1783 h 4 sum 18 need 12 matrices 3 65 512 2048
+space 1784 h 4 sum 19 need 10 matrices 3 64 513 2048
+space 1785 h 4 sum 18 need 12 matrices 3 65 513 2048
+space 1786 h 4 sum 18 need 12 matrices 2 64 528 2048
+space 1787 h 4 sum 18 need 12 matrices 3 64 528 2048
+space 1788 h 4 sum 18 need 12 matrices 2 64 529 2048
+space 1789 h 4 sum 18 need 12 matrices 3 64 529 2048
+space 1790 h 4 sum 18 need 13 matrices 2 65 529 2048
+space 1791 h 4 sum 19 need 10 matrices 2 64 512 2049
+space 1792 h 4 sum 18 need 12 matrices 2 65 512 2049
+space 1793 h 4 sum 19 need 10 matrices 2 64 512 2064
+space 1794 h 4 sum 18 need 12 matrices 3 64 513 2064
+space 1795 h 4 sum 19 need 10 matrices 2 64 512 2065
+space 1796 h 4 sum 18 need 12 matrices 2 65 512 2065
+space 1797 h 4 sum 18 need 12 matrices 2 65 1024 2048
+space 1798 h 4 sum 19 need 10 matrices 2 80 1024 2048
+space 1799 h 4 sum 18 need 12 matrices 2 81 1024 2048
+space 1800 h 4 sum 18 need 12 matrices 2 64 1025 2048
+space 1801 h 4 sum 18 need 12 matrices 2 80 1025 2048
+space 1802 h 4 sum 19 need 10 matrices 2 80 1040 2048
+space 1803 h 4 sum 18 need 12 matrices 2 64 1041 2048
+space 1804 h 4 sum 18 need 12 matrices 2 80 1041 2048
+space 1805 h 4 sum 19 need 10 matrices 3 64 1536 2048
+space 1806 h 4 sum 18 need 12 matrices 3 65 1536 2048
+space 1807 h 4 sum 18 need 12 matrices 3 64 1537 2048
+space 1808 h 4 sum 18 need 12 matrices 3 64 1552 2048
+space 1809 h 4 sum 18 need 12 matrices 2 64 1553 2048
+space 1810 h 4 sum 19 need 10 matrices 2 64 1024 2049
+space 1811 h 4 sum 18 need 12 matrices 2 80 1040 2049
+space 1812 h 4 sum 18 need 12 matrices 2 64 1536 2049
+space 1813 h 4 sum 19 need 10 matrices 2 64 1024 2064
+space 1814 h 4 sum 18 need 12 matrices 2 64 1536 2064
+space 1815 h 4 sum 19 need 10 matrices 2 64 1024 2065
+space 1816 h 4 sum 18 need 12 matrices 2 64 1536 2065
+space 1817 h 4 sum 19 need 10 matrices 2 320 512 1024
+space 1818 h 4 sum 18 need 12 matrices 3 321 512 1024
+space 1819 h 4 sum 19 need 10 matrices 2 256 513 1024
+space 1820 h 4 sum 18 need 12 matrices 2 256 577 1024
+space 1821 h 4 sum 19 need 10 matrices 2 256 512 1025
+space 1822 h 4 sum 19 need 10 matrices 2 256 513 1025
+space 1823 h 4 sum 19 need 10 matrices 2 256 512 1040
+space 1824 h 4 sum 18 need 12 matrices 2 256 513 1040
+space 1825 h 4 sum 19 need 10 matrices 2 256 512 1041
+space 1826 h 4 sum 18 need 12 matrices 2 256 513 1041
+space 1827 h 4 sum 19 need 10 matrices 2 320 512 2048
+space 1828 h 4 sum 18 need 12 matrices 3 320 512 2048
+space 1829 h 4 sum 19 need 10 matrices 2 256 513 2048
+space 1830 h 4 sum 18 need 12 matrices 2 256 576 2048
+space 1831 h 4 sum 19 need 10 matrices 2 256 512 2049
+space 1832 h 4 sum 19 need 10 matrices 2 256 512 2064
+space 1833 h 4 sum 18 need 12 matrices 2 256 513 2064
+space 1834 h 4 sum 19 need 10 matrices 2 256 512 2065
+space 1835 h 4 sum 19 need 10 matrices 2 256 512 2112
+space 1836 h 4 sum 19 need 10 matrices 2 256 1024 2048
+space 1837 h 4 sum 18 need 12 matrices 2 321 1024 2048
+space 1838 h 4 sum 19 need 10 matrices 2 256 1536 2048
+space 1839 h 4 sum 18 need 12 matrices 3 320 1536 2048
+space 1840 h 4 sum 18 need 12 matrices 2 321 1536 2048
+space 1841 h 4 sum 19 need 10 matrices 3 512 1024 2048
+space 1842 h 4 sum 19 need 10 matrices 3 513 1024 2048
+space 1843 h 4 sum 18 need 12 matrices 2 528 1024 2048
+space 1844 h 4 sum 18 need 12 matrices 2 529 1024 2048
+space 1845 h 4 sum 18 need 12 matrices 3 577 1024 2048
+space 1846 h 4 sum 18 need 12 matrices 2 592 1024 2048
+space 1847 h 4 sum 19 need 10 matrices 2 512 1025 2048
+space 1848 h 4 sum 19 need 10 matrices 3 513 1025 2048
+space 1849 h 4 sum 19 need 10 matrices 2 512 1040 2048
+space 1850 h 4 sum 18 need 12 matrices 3 513 1040 2048
+space 1851 h 4 sum 18 need 12 matrices 2 528 1040 2048
+space 1852 h 4 sum 19 need 10 matrices 2 512 1041 2048
+space 1853 h 4 sum 18 need 12 matrices 3 513 1041 2048
+space 1854 h 4 sum 18 need 12 matrices 2 529 1041 2048
+space 1855 h 4 sum 19 need 10 matrices 2 512 1024 2049
+space 1856 h 4 sum 18 need 12 matrices 2 512 1040 2049
+space 1857 h 4 sum 18 need 12 matrices 2 512 1041 2049
+space 1858 h 4 sum 19 need 10 matrices 2 512 1024 2064
+space 1859 h 4 sum 18 need 12 matrices 3 513 1024 2064
+space 1860 h 4 sum 18 need 12 matrices 2 512 1025 2064
+space 1861 h 4 sum 18 need 12 matrices 3 513 1025 2064
+space 1862 h 4 sum 19 need 10 matrices 2 512 1024 2065
+space 1863 h 4 sum 19 need 10 matrices 2 512 1024 2112
+space 1864 h 4 sum 19 need 10 matrices 2 512 1280 2112
+space 1865 h 4 sum 18 need 13 matrices 18 64 256 513
+space 1866 h 4 sum 18 need 12 matrices 17 64 258 1536
+space 1867 h 4 sum 18 need 12 matrices 18 64 258 1536
+space 1868 h 4 sum 18 need 13 matrices 17 67 258 1536
+space 1869 h 4 sum 18 need 12 matrices 16 66 256 1538
+space 1870 h 4 sum 18 need 12 matrices 17 66 256 1538
+space 1871 h 4 sum 18 need 12 matrices 18 64 256 2048
+space 1872 h 4 sum 19 need 10 matrices 16 66 256 2048
+space 1873 h 4 sum 19 need 10 matrices 17 66 256 2048
+space 1874 h 4 sum 18 need 12 matrices 16 64 258 2048
+space 1875 h 4 sum 18 need 12 matrices 17 64 258 2048
+space 1876 h 4 sum 18 need 12 matrices 18 64 258 2048
+space 1877 h 4 sum 18 need 12 matrices 19 64 258 2048
+space 1878 h 4 sum 18 need 13 matrices 17 66 258 2048
+space 1879 h 4 sum 18 need 12 matrices 16 66 256 2049
+space 1880 h 4 sum 18 need 12 matrices 17 66 256 2049
+space 1881 h 4 sum 19 need 10 matrices 16 64 256 2050
+space 1882 h 4 sum 19 need 10 matrices 17 64 256 2050
+space 1883 h 4 sum 18 need 12 matrices 16 65 256 2050
+space 1884 h 4 sum 18 need 12 matrices 16 66 256 2050
+space 1885 h 4 sum 18 need 12 matrices 17 66 256 2050
+space 1886 h 4 sum 18 need 12 matrices 18 64 513 1024
+space 1887 h 4 sum 18 need 12 matrices 19 64 513 1024
+space 1888 h 4 sum 18 need 13 matrices 19 67 513 1024
+space 1889 h 4 sum 18 need 12 matrices 18 64 515 1024
+space 1890 h 4 sum 18 need 12 matrices 19 64 515 1024
+space 1891 h 4 sum 18 need 12 matrices 17 65 512 1026
+space 1892 h 4 sum 18 need 12 matrices 17 64 768 1026
+space 1893 h 4 sum 18 need 12 matrices 16 66 768 1026
+space 1894 h 4 sum 18 need 13 matrices 19 64 770 1026
+space 1895 h 4 sum 18 need 12 matrices 18 66 770 1026
+space 1896 h 4 sum 19 need 10 matrices 16 64 512 2048
+space 1897 h 4 sum 19 need 10 matrices 17 64 512 2048
+space 1898 h 4 sum 18 need 12 matrices 18 64 512 2048
+space 1899 h 4 sum 18 need 12 matrices 19 64 512 2048
+space 1900 h 4 sum 18 need 12 matrices 16 66 512 2048
+space 1901 h 4 sum 18 need 12 matrices 17 66 512 2048
+space 1902 h 4 sum 18 need 12 matrices 16 64 513 2048
+space 1903 h 4 sum 18 need 12 matrices 17 64 513 2048
+space 1904 h 4 sum 18 need 12 matrices 16 64 512 2049
+space 1905 h 4 sum 18 need 12 matrices 17 64 512 2049
+space 1906 h 4 sum 19 need 10 matrices 18 64 1024 2048
+space 1907 h 4 sum 18 need 12 matrices 16 66 1024 2048
+space 1908 h 4 sum 18 need 12 matrices 17 66 1024 2048
+space 1909 h 4 sum 18 need 12 matrices 18 66 1024 2048
+space 1910 h 4 sum 18 need 12 matrices 16 64 1026 2048
+space 1911 h 4 sum 18 need 12 matrices 17 64 1026 2048
+space 1912 h 4 sum 18 need 13 matrices 19 64 1026 2048
+space 1913 h 4 sum 18 need 12 matrices 17 65 1026 2048
+space 1914 h 4 sum 18 need 12 matrices 16 66 1026 2048
+space 1915 h 4 sum 18 need 12 matrices 17 66 1026 2048
+space 1916 h 4 sum 18 need 12 matrices 18 66 1026 2048
+space 1917 h 4 sum 19 need 10 matrices 16 64 1536 2048
+space 1918 h 4 sum 19 need 10 matrices 17 64 1536 2048
+space 1919 h 4 sum 18 need 12 matrices 19 64 1536 2048
+space 1920 h 4 sum 18 need 12 matrices 16 66 1536 2048
+space 1921 h 4 sum 18 need 12 matrices 17 66 1536 2048
+space 1922 h 4 sum 18 need 12 matrices 16 64 1537 2048
+space 1923 h 4 sum 18 need 12 matrices 17 64 1537 2048
+space 1924 h 4 sum 18 need 12 matrices 16 64 1536 2049
+space 1925 h 4 sum 18 need 12 matrices 17 64 1536 2049
+space 1926 h 4 sum 19 need 10 matrices 16 64 1024 2050
+space 1927 h 4 sum 19 need 10 matrices 17 64 1024 2050
+space 1928 h 4 sum 18 need 12 matrices 18 64 1024 2050
+space 1929 h 4 sum 18 need 12 matrices 19 64 1024 2050
+space 1930 h 4 sum 18 need 12 matrices 17 65 1024 2050
+space 1931 h 4 sum 18 need 13 matrices 16 64 1025 2050
+space 1932 h 4 sum 18 need 12 matrices 17 65 1025 2050
+space 1933 h 4 sum 19 need 10 matrices 16 320 512 1024
+space 1934 h 4 sum 18 need 13 matrices 18 320 512 1024
+space 1935 h 4 sum 18 need 12 matrices 16 322 512 1024
+space 1936 h 4 sum 18 need 12 matrices 17 322 512 1024
+space 1937 h 4 sum 18 need 12 matrices 18 322 512 1024
+space 1938 h 4 sum 18 need 13 matrices 18 256 513 1024
+space 1939 h 4 sum 18 need 12 matrices 16 320 513 1024
+space 1940 h 4 sum 19 need 10 matrices 16 256 576 1024
+space 1941 h 4 sum 19 need 10 matrices 17 256 576 1024
+space 1942 h 4 sum 18 need 13 matrices 18 256 512 1025
+space 1943 h 4 sum 18 need 13 matrices 16 320 512 1025
+space 1944 h 4 sum 18 need 13 matrices 18 256 513 1025
+space 1945 h 4 sum 18 need 13 matrices 16 320 513 1025
+space 1946 h 4 sum 18 need 12 matrices 16 256 576 1025
+space 1947 h 4 sum 18 need 12 matrices 17 256 576 1025
+space 1948 h 4 sum 19 need 10 matrices 16 256 512 1026
+space 1949 h 4 sum 19 need 10 matrices 17 256 512 1026
+space 1950 h 4 sum 18 need 12 matrices 16 256 513 1026
+space 1951 h 4 sum 18 need 12 matrices 17 256 513 1026
+space 1952 h 4 sum 18 need 12 matrices 17 320 512 2048
+space 1953 h 4 sum 18 need 13 matrices 18 256 513 2048
+space 1954 h 4 sum 19 need 10 matrices 16 256 576 2048
+space 1955 h 4 sum 19 need 10 matrices 17 256 576 2048
+space 1956 h 4 sum 18 need 13 matrices 18 256 512 2049
+space 1957 h 4 sum 18 need 12 matrices 16 256 576 2049
+space 1958 h 4 sum 18 need 12 matrices 17 256 576 2049
+space 1959 h 4 sum 18 need 12 matrices 16 256 577 2049
+space 1960 h 4 sum 19 need 10 matrices 16 256 512 2050
+space 1961 h 4 sum 19 need 10 matrices 17 256 512 2050
+space 1962 h 4 sum 18 need 12 matrices 16 256 513 2050
+space 1963 h 4 sum 18 need 12 matrices 17 256 513 2050
+space 1964 h 4 sum 19 need 10 matrices 16 256 512 2112
+space 1965 h 4 sum 19 need 10 matrices 17 256 512 2112
+space 1966 h 4 sum 18 need 13 matrices 18 256 512 2112
+space 1967 h 4 sum 18 need 12 matrices 16 256 513 2112
+space 1968 h 4 sum 18 need 12 matrices 17 256 513 2112
+space 1969 h 4 sum 18 need 12 matrices 18 256 1024 2048
+space 1970 h 4 sum 18 need 12 matrices 16 258 1024 2048
+space 1971 h 4 sum 18 need 12 matrices 17 258 1024 2048
+space 1972 h 4 sum 19 need 10 matrices 16 320 1024 2048
+space 1973 h 4 sum 18 need 13 matrices 16 320 1025 2048
+space 1974 h 4 sum 19 need 10 matrices 16 256 1026 2048
+space 1975 h 4 sum 19 need 10 matrices 17 256 1026 2048
+space 1976 h 4 sum 18 need 12 matrices 18 256 1536 2048
+space 1977 h 4 sum 18 need 12 matrices 16 258 1536 2048
+space 1978 h 4 sum 18 need 12 matrices 17 258 1536 2048
+space 1979 h 4 sum 18 need 12 matrices 17 320 1536 2048
+space 1980 h 4 sum 18 need 12 matrices 16 320 1024 2049
+space 1981 h 4 sum 18 need 12 matrices 16 256 1026 2049
+space 1982 h 4 sum 18 need 12 matrices 17 256 1026 2049
+space 1983 h 4 sum 19 need 10 matrices 16 256 1024 2050
+space 1984 h 4 sum 19 need 10 matrices 17 256 1024 2050
+space 1985 h 4 sum 18 need 12 matrices 16 256 1025 2050
+space 1986 h 4 sum 18 need 12 matrices 17 256 1025 2050
+space 1987 h 4 sum 19 need 10 matrices 16 256 1536 2050
+space 1988 h 4 sum 19 need 10 matrices 17 256 1536 2050
+space 1989 h 4 sum 18 need 12 matrices 16 256 1537 2050
+space 1990 h 4 sum 18 need 12 matrices 17 256 1537 2050
+space 1991 h 4 sum 19 need 10 matrices 16 256 1024 2112
+space 1992 h 4 sum 19 need 10 matrices 17 256 1024 2112
+space 1993 h 4 sum 18 need 12 matrices 16 256 1025 2112
+space 1994 h 4 sum 18 need 12 matrices 17 256 1025 2112
+space 1995 h 4 sum 19 need 10 matrices 16 256 1536 2112
+space 1996 h 4 sum 19 need 10 matrices 17 256 1536 2112
+space 1997 h 4 sum 18 need 12 matrices 16 256 1537 2112
+space 1998 h 4 sum 18 need 12 matrices 17 256 1537 2112
+space 1999 h 4 sum 19 need 10 matrices 16 512 1024 2048
+space 2000 h 4 sum 19 need 10 matrices 17 512 1024 2048
+space 2001 h 4 sum 18 need 12 matrices 18 512 1024 2048
+space 2002 h 4 sum 18 need 12 matrices 19 512 1024 2048
+space 2003 h 4 sum 18 need 12 matrices 16 513 1024 2048
+space 2004 h 4 sum 18 need 12 matrices 17 513 1024 2048
+space 2005 h 4 sum 18 need 12 matrices 16 512 1025 2048
+space 2006 h 4 sum 18 need 12 matrices 17 512 1025 2048
+space 2007 h 4 sum 18 need 12 matrices 16 513 1025 2048
+space 2008 h 4 sum 18 need 12 matrices 17 513 1025 2048
+space 2009 h 4 sum 19 need 10 matrices 16 512 1088 2048
+space 2010 h 4 sum 18 need 12 matrices 18 512 1088 2048
+space 2011 h 4 sum 18 need 12 matrices 16 513 1088 2048
+space 2012 h 4 sum 19 need 10 matrices 16 576 1088 2048
+space 2013 h 4 sum 18 need 12 matrices 18 576 1088 2048
+space 2014 h 4 sum 18 need 12 matrices 16 577 1088 2048
+space 2015 h 4 sum 18 need 12 matrices 16 512 1089 2048
+space 2016 h 4 sum 18 need 13 matrices 16 513 1089 2048
+space 2017 h 4 sum 18 need 13 matrices 16 576 1089 2048
+space 2018 h 4 sum 18 need 12 matrices 16 577 1089 2048
+space 2019 h 4 sum 18 need 12 matrices 16 512 1090 2048
+space 2020 h 4 sum 18 need 13 matrices 18 512 1090 2048
+space 2021 h 4 sum 18 need 12 matrices 17 578 1090 2048
+space 2022 h 4 sum 18 need 12 matrices 16 768 1090 2048
+space 2023 h 4 sum 18 need 12 matrices 17 834 1090 2048
+space 2024 h 4 sum 18 need 12 matrices 16 512 1024 2049
+space 2025 h 4 sum 18 need 12 matrices 17 512 1024 2049
+space 2026 h 4 sum 18 need 12 matrices 16 512 1088 2049
+space 2027 h 4 sum 18 need 12 matrices 16 576 1088 2049
+space 2028 h 4 sum 18 need 13 matrices 16 512 1089 2049
+space 2029 h 4 sum 18 need 13 matrices 16 577 1089 2049
+space 2030 h 4 sum 19 need 10 matrices 64 258 512 1024
+space 2031 h 4 sum 18 need 13 matrices 65 258 512 1024
+space 2032 h 4 sum 19 need 10 matrices 64 256 513 1024
+space 2033 h 4 sum 18 need 13 matrices 66 256 513 1024
+space 2034 h 4 sum 19 need 10 matrices 64 256 528 1024
+space 2035 h 4 sum 18 need 13 matrices 65 256 528 1024
+space 2036 h 4 sum 19 need 10 matrices 64 256 529 1024
+space 2037 h 4 sum 19 need 10 matrices 64 256 512 1040
+space 2038 h 4 sum 18 need 13 matrices 65 256 512 1040
+space 2039 h 4 sum 18 need 13 matrices 66 256 512 1040
+space 2040 h 4 sum 18 need 12 matrices 64 256 513 1040
+space 2041 h 4 sum 19 need 10 matrices 64 256 528 1040
+space 2042 h 4 sum 18 need 13 matrices 65 256 528 1040
+space 2043 h 4 sum 18 need 12 matrices 64 256 529 1040
+space 2044 h 4 sum 18 need 13 matrices 66 256 529 1041
+space 2045 h 4 sum 18 need 12 matrices 64 256 512 1042
+space 2046 h 4 sum 19 need 10 matrices 64 256 512 2048
+space 2047 h 4 sum 18 need 12 matrices 65 256 512 2048
+space 2048 h 4 sum 18 need 12 matrices 66 256 512 2048
+space 2049 h 4 sum 18 need 12 matrices 66 256 1024 2048
+space 2050 h 4 sum 19 need 10 matrices 64 258 1024 2048
+space 2051 h 4 sum 18 need 13 matrices 67 258 1024 2048
+space 2052 h 4 sum 18 need 12 matrices 80 258 1024 2048
+space 2053 h 4 sum 18 need 12 matrices 64 256 1026 2048
+space 2054 h 4 sum 19 need 10 matrices 64 256 1040 2048
+space 2055 h 4 sum 18 need 13 matrices 65 256 1040 2048
+space 2056 h 4 sum 19 need 10 matrices 64 256 1536 2048
+space 2057 h 4 sum 18 need 12 matrices 65 256 1536 2048
+space 2058 h 4 sum 18 need 12 matrices 66 256 1536 2048
+space 2059 h 4 sum 18 need 12 matrices 80 258 1536 2048
+space 2060 h 4 sum 19 need 10 matrices 64 256 1024 2049
+space 2061 h 4 sum 18 need 12 matrices 64 256 1040 2049
+space 2062 h 4 sum 19 need 10 matrices 64 256 1024 2050
+space 2063 h 4 sum 18 need 13 matrices 65 256 1024 2050
+space 2064 h 4 sum 19 need 10 matrices 64 256 1024 2064
+space 2065 h 4 sum 18 need 13 matrices 65 256 1024 2064
+space 2066 h 4 sum 19 need 10 matrices 64 256 1024 2065
+space 2067 h 4 sum 18 need 12 matrices 65 512 1024 2048
+space 2068 h 4 sum 18 need 12 matrices 67 512 1024 2048
+space 2069 h 4 sum 19 need 10 matrices 80 512 1024 2048
+space 2070 h 4 sum 18 need 12 matrices 81 512 1024 2048
+space 2071 h 4 sum 18 need 12 matrices 82 512 1024 2048
+space 2072 h 4 sum 18 need 12 matrices 83 512 1024 2048
+space 2073 h 4 sum 19 need 10 matrices 64 513 1024 2048
+space 2074 h 4 sum 18 need 13 matrices 67 513 1024 2048
+space 2075 h 4 sum 19 need 10 matrices 64 528 1024 2048
+space 2076 h 4 sum 19 need 10 matrices 64 529 1024 2048
+space 2077 h 4 sum 18 need 12 matrices 64 512 1025 2048
+space 2078 h 4 sum 18 need 12 matrices 64 513 1025 2048
+space 2079 h 4 sum 18 need 12 matrices 64 768 1026 2048
+space 2080 h 4 sum 19 need 10 matrices 80 512 1040 2048
+space 2081 h 4 sum 18 need 13 matrices 82 512 1040 2048
+space 2082 h 4 sum 18 need 12 matrices 80 513 1040 2048
+space 2083 h 4 sum 19 need 10 matrices 80 528 1040 2048
+space 2084 h 4 sum 18 need 12 matrices 80 529 1040 2048
+space 2085 h 4 sum 18 need 12 matrices 64 512 1041 2048
+space 2086 h 4 sum 18 need 12 matrices 64 529 1041 2048
+space 2087 h 4 sum 18 need 13 matrices 83 529 1041 2048
+space 2088 h 4 sum 18 need 12 matrices 80 512 1042 2048
+space 2089 h 4 sum 19 need 10 matrices 64 512 1024 2049
+space 2090 h 4 sum 18 need 13 matrices 66 512 1024 2049
+space 2091 h 4 sum 18 need 12 matrices 64 528 1024 2049
+space 2092 h 4 sum 18 need 12 matrices 64 529 1024 2049
+space 2093 h 4 sum 18 need 12 matrices 80 512 1040 2049
+space 2094 h 4 sum 18 need 12 matrices 80 528 1040 2049
+space 2095 h 4 sum 19 need 10 matrices 64 512 1024 2050
+space 2096 h 4 sum 19 need 10 matrices 64 768 1024 2050
+space 2097 h 4 sum 18 need 13 matrices 67 768 1024 2050
+space 2098 h 4 sum 19 need 10 matrices 64 512 1024 2064
+space 2099 h 4 sum 18 need 13 matrices 66 512 1024 2064
+space 2100 h 4 sum 18 need 12 matrices 64 513 1024 2064
+space 2101 h 4 sum 19 need 10 matrices 64 512 1024 2065
+space 2102 h 4 sum 18 need 13 matrices 66 512 1024 2065
+space 2103 h 4 sum 18 need 13 matrices 66 512 1024 2066
+space 2104 h 4 sum 19 need 10 matrices 256 512 1024 2048
+space 2105 h 5 sum 18 need 9 matrices 1 2 16 256 2112
+space 2106 h 5 sum 18 need 9 matrices 1 16 66 256 2048
+space 2107 h 5 sum 18 need 9 matrices 1 16 64 256 2050
+space 2108 h 5 sum 18 need 9 matrices 1 16 256 576 1024
+space 2109 h 5 sum 18 need 9 matrices 1 16 256 512 1026
+space 2110 h 5 sum 18 need 9 matrices 1 16 256 576 2048
+space 2111 h 5 sum 18 need 9 matrices 1 16 256 512 2050
+space 2112 h 5 sum 18 need 9 matrices 1 16 256 512 2112
+space 2113 h 5 sum 18 need 9 matrices 1 16 256 1026 2048
+space 2114 h 5 sum 18 need 9 matrices 1 16 256 1024 2050
+space 2115 h 5 sum 18 need 9 matrices 1 16 256 1536 2050
+space 2116 h 5 sum 18 need 9 matrices 1 16 256 1024 2112
+space 2117 h 5 sum 18 need 9 matrices 1 16 256 1536 2112
+space 2118 h 2 sum 24 need 4 matrices 1 1042
+space 2119 h 2 sum 23 need 6 matrices 19 33
+space 2120 h 2 sum 23 need 6 matrices 18 1025
+space 2121 h 2 sum 23 need 6 matrices 18 1056
+space 2122 h 2 sum 24 need 4 matrices 16 1057
+space 2123 h 2 sum 23 need 6 matrices 18 1057
+space 2124 h 2 sum 24 need 4 matrices 17 1059
+space 2125 h 2 sum 23 need 6 matrices 259 513
+space 2126 h 2 sum 23 need 6 matrices 304 528
+space 2127 h 2 sum 23 need 6 matrices 307 529
+space 2128 h 2 sum 23 need 6 matrices 258 1025
+space 2129 h 2 sum 23 need 6 matrices 288 1025
+space 2130 h 2 sum 23 need 6 matrices 290 1025
+space 2131 h 2 sum 23 need 6 matrices 258 1040
+space 2132 h 2 sum 23 need 6 matrices 288 1040
+space 2133 h 2 sum 23 need 6 matrices 290 1040
+space 2134 h 2 sum 23 need 6 matrices 258 1041
+space 2135 h 2 sum 23 need 6 matrices 288 1041
+space 2136 h 2 sum 23 need 6 matrices 290 1041
+space 2137 h 2 sum 24 need 4 matrices 256 1042
+space 2138 h 2 sum 24 need 4 matrices 256 1057
+space 2139 h 2 sum 24 need 4 matrices 256 1059
+space 2140 h 2 sum 24 need 4 matrices 1042 2048
+space 2141 h 2 sum 23 need 6 matrices 1026 2049
+space 2142 h 2 sum 23 need 6 matrices 1056 2049
+space 2143 h 2 sum 23 need 6 matrices 1058 2049
+space 2144 h 2 sum 23 need 6 matrices 1056 2064
+space 2145 h 2 sum 23 need 6 matrices 1058 2064
+space 2146 h 2 sum 23 need 6 matrices 1058 2065
+space 2147 h 3 sum 21 need 8 matrices 1 18 1024
+space 2148 h 3 sum 20 need 10 matrices 1 18 1056
+space 2149 h 3 sum 21 need 8 matrices 1 32 1042
+space 2150 h 3 sum 21 need 8 matrices 1 34 1042
+space 2151 h 3 sum 21 need 8 matrices 1 258 1024
+space 2152 h 3 sum 20 need 10 matrices 1 258 1040
+space 2153 h 3 sum 22 need 6 matrices 1 256 1042
+space 2154 h 3 sum 20 need 10 matrices 1 288 1042
+space 2155 h 3 sum 20 need 10 matrices 1 290 1042
+space 2156 h 3 sum 20 need 10 matrices 1 258 1056
+space 2157 h 3 sum 21 need 8 matrices 1 512 1026
+space 2158 h 3 sum 20 need 10 matrices 1 528 1026
+space 2159 h 3 sum 21 need 8 matrices 1 512 1056
+space 2160 h 3 sum 20 need 10 matrices 1 528 1056
+space 2161 h 3 sum 21 need 8 matrices 1 768 1056
+space 2162 h 3 sum 21 need 8 matrices 1 512 1058
+space 2163 h 3 sum 20 need 10 matrices 1 528 1058
+space 2164 h 3 sum 21 need 8 matrices 1 768 1058
+space 2165 h 3 sum 21 need 8 matrices 1 1026 2048
+space 2166 h 3 sum 21 need 8 matrices 1 1056 2048
+space 2167 h 3 sum 21 need 8 matrices 1 1058 2048
+space 2168 h 3 sum 20 need 10 matrices 1 1040 2050
+space 2169 h 3 sum 20 need 10 matrices 1 1056 2050
+space 2170 h 3 sum 20 need 10 matrices 1 1056 2064
+space 2171 h 3 sum 20 need 10 matrices 1 1058 2064
+space 2172 h 3 sum 21 need 8 matrices 18 32 1024
+space 2173 h 3 sum 21 need 8 matrices 18 33 1024
+space 2174 h 3 sum 20 need 10 matrices 18 32 1025
+space 2175 h 3 sum 21 need 8 matrices 19 32 1025
+space 2176 h 3 sum 20 need 10 matrices 18 33 1025
+space 2177 h 3 sum 19 need 12 matrices 19 33 1025
+space 2178 h 3 sum 21 need 8 matrices 16 288 1024
+space 2179 h 3 sum 20 need 10 matrices 18 288 1024
+space 2180 h 3 sum 20 need 10 matrices 19 288 1024
+space 2181 h 3 sum 20 need 10 matrices 18 289 1024
+space 2182 h 3 sum 20 need 10 matrices 19 289 1024
+space 2183 h 3 sum 21 need 8 matrices 17 290 1024
+space 2184 h 3 sum 20 need 10 matrices 18 256 1025
+space 2185 h 3 sum 20 need 10 matrices 16 288 1025
+space 2186 h 3 sum 19 need 12 matrices 18 288 1025
+space 2187 h 3 sum 19 need 12 matrices 18 289 1025
+space 2188 h 3 sum 20 need 11 matrices 19 289 1025
+space 2189 h 3 sum 20 need 10 matrices 17 290 1025
+space 2190 h 3 sum 20 need 10 matrices 16 288 1026
+space 2191 h 3 sum 19 need 12 matrices 19 288 1026
+space 2192 h 3 sum 20 need 10 matrices 17 289 1026
+space 2193 h 3 sum 20 need 10 matrices 17 290 1026
+space 2194 h 3 sum 19 need 12 matrices 18 290 1026
+space 2195 h 3 sum 20 need 10 matrices 16 291 1026
+space 2196 h 3 sum 20 need 10 matrices 18 256 1056
+space 2197 h 3 sum 20 need 10 matrices 17 259 1056
+space 2198 h 3 sum 22 need 6 matrices 16 256 1057
+space 2199 h 3 sum 20 need 10 matrices 18 256 1057
+space 2200 h 3 sum 20 need 10 matrices 16 258 1057
+space 2201 h 3 sum 22 need 6 matrices 17 256 1059
+space 2202 h 3 sum 20 need 10 matrices 18 513 1024
+space 2203 h 3 sum 20 need 10 matrices 19 513 1024
+space 2204 h 3 sum 20 need 10 matrices 18 515 1024
+space 2205 h 3 sum 20 need 10 matrices 19 515 1024
+space 2206 h 3 sum 20 need 10 matrices 18 545 1024
+space 2207 h 3 sum 20 need 10 matrices 19 547 1024
+space 2208 h 3 sum 20 need 10 matrices 18 512 1025
+space 2209 h 3 sum 20 need 10 matrices 19 512 1025
+space 2210 h 3 sum 19 need 12 matrices 18 515 1025
+space 2211 h 3 sum 19 need 12 matrices 19 515 1025
+space 2212 h 3 sum 19 need 12 matrices 18 545 1025
+space 2213 h 3 sum 19 need 12 matrices 19 547 1025
+space 2214 h 3 sum 21 need 8 matrices 16 512 1026
+space 2215 h 3 sum 21 need 8 matrices 17 512 1026
+space 2216 h 3 sum 20 need 10 matrices 16 513 1026
+space 2217 h 3 sum 20 need 10 matrices 17 513 1026
+space 2218 h 3 sum 21 need 8 matrices 16 768 1026
+space 2219 h 3 sum 21 need 8 matrices 17 768 1026
+space 2220 h 3 sum 21 need 8 matrices 16 512 1056
+space 2221 h 3 sum 21 need 8 matrices 17 512 1056
+space 2222 h 3 sum 20 need 10 matrices 18 512 1056
+space 2223 h 3 sum 20 need 10 matrices 16 513 1056
+space 2224 h 3 sum 20 need 10 matrices 17 513 1056
+space 2225 h 3 sum 19 need 12 matrices 18 513 1056
+space 2226 h 3 sum 19 need 12 matrices 19 513 1056
+space 2227 h 3 sum 19 need 12 matrices 19 515 1056
+space 2228 h 3 sum 21 need 8 matrices 17 768 1056
+space 2229 h 3 sum 20 need 10 matrices 18 768 1056
+space 2230 h 3 sum 19 need 12 matrices 19 770 1056
+space 2231 h 3 sum 20 need 10 matrices 18 512 1057
+space 2232 h 3 sum 20 need 10 matrices 18 768 1057
+space 2233 h 3 sum 21 need 8 matrices 16 512 1058
+space 2234 h 3 sum 21 need 8 matrices 17 512 1058
+space 2235 h 3 sum 20 need 10 matrices 16 513 1058
+space 2236 h 3 sum 20 need 10 matrices 17 513 1058
+space 2237 h 3 sum 21 need 8 matrices 16 768 1058
+space 2238 h 3 sum 21 need 8 matrices 18 1024 2048
+space 2239 h 3 sum 21 need 8 matrices 16 1026 2048
+space 2240 h 3 sum 21 need 8 matrices 17 1026 2048
+space 2241 h 3 sum 20 need 10 matrices 18 1026 2048
+space 2242 h 3 sum 20 need 10 matrices 19 1026 2048
+space 2243 h 3 sum 21 need 8 matrices 16 1056 2048
+space 2244 h 3 sum 21 need 8 matrices 17 1056 2048
+space 2245 h 3 sum 20 need 10 matrices 19 1056 2048
+space 2246 h 3 sum 21 need 8 matrices 16 1058 2048
+space 2247 h 3 sum 21 need 8 matrices 17 1058 2048
+space 2248 h 3 sum 20 need 10 matrices 16 1026 2049
+space 2249 h 3 sum 20 need 10 matrices 17 1026 2049
+space 2250 h 3 sum 19 need 12 matrices 18 1026 2049
+space 2251 h 3 sum 20 need 10 matrices 16 1056 2049
+space 2252 h 3 sum 20 need 10 matrices 17 1056 2049
+space 2253 h 3 sum 20 need 10 matrices 16 1058 2049
+space 2254 h 3 sum 20 need 10 matrices 17 1058 2049
+space 2255 h 3 sum 20 need 10 matrices 16 1056 2050
+space 2256 h 3 sum 20 need 10 matrices 17 1056 2050
+space 2257 h 3 sum 19 need 12 matrices 18 1056 2050
+space 2258 h 3 sum 19 need 12 matrices 19 1056 2050
+space 2259 h 3 sum 21 need 8 matrices 258 512 1024
+space 2260 h 3 sum 21 need 8 matrices 288 512 1024
+space 2261 h 3 sum 21 need 8 matrices 290 512 1024
+space 2262 h 3 sum 21 need 8 matrices 256 512 1025
+space 2263 h 3 sum 20 need 10 matrices 256 528 1025
+space 2264 h 3 sum 20 need 10 matrices 256 529 1025
+space 2265 h 3 sum 21 need 8 matrices 256 512 1040
+space 2266 h 3 sum 20 need 10 matrices 256 513 1040
+space 2267 h 3 sum 21 need 8 matrices 256 512 1041
+space 2268 h 3 sum 21 need 8 matrices 258 1024 2048
+space 2269 h 3 sum 21 need 8 matrices 288 1024 2048
+space 2270 h 3 sum 21 need 8 matrices 290 1024 2048
+space 2271 h 3 sum 21 need 8 matrices 256 1025 2048
+space 2272 h 3 sum 21 need 8 matrices 256 1026 2048
+space 2273 h 3 sum 20 need 10 matrices 288 1026 2048
+space 2274 h 3 sum 20 need 10 matrices 290 1026 2048
+space 2275 h 3 sum 21 need 8 matrices 256 1040 2048
+space 2276 h 3 sum 21 need 8 matrices 256 1041 2048
+space 2277 h 3 sum 21 need 8 matrices 256 1056 2048
+space 2278 h 3 sum 20 need 10 matrices 258 1056 2048
+space 2279 h 3 sum 21 need 8 matrices 256 1058 2048
+space 2280 h 3 sum 20 need 10 matrices 256 1040 2049
+space 2281 h 3 sum 20 need 10 matrices 256 1056 2050
+space 2282 h 4 sum 19 need 10 matrices 1 2 1024 2048
+space 2283 h 4 sum 18 need 12 matrices 1 2 1040 2048
+space 2284 h 4 sum 19 need 10 matrices 1 18 32 1024
+space 2285 h 4 sum 18 need 13 matrices 1 18 288 1024
+space 2286 h 4 sum 19 need 10 matrices 1 16 512 1026
+space 2287 h 4 sum 19 need 10 matrices 1 16 512 1056
+space 2288 h 4 sum 19 need 10 matrices 1 16 512 1058
+space 2289 h 4 sum 19 need 10 matrices 1 16 1026 2048
+space 2290 h 4 sum 19 need 10 matrices 1 16 1056 2048
+space 2291 h 4 sum 19 need 10 matrices 1 16 1058 2048
+space 2292 h 4 sum 18 need 12 matrices 1 16 1056 2050
+space 2293 h 4 sum 19 need 10 matrices 1 32 256 1042
+space 2294 h 4 sum 19 need 10 matrices 1 34 256 1042
+space 2295 h 4 sum 19 need 10 matrices 1 32 512 1042
+space 2296 h 4 sum 19 need 10 matrices 1 34 512 1042
+space 2297 h 4 sum 18 need 12 matrices 1 48 512 1042
+space 2298 h 4 sum 18 need 12 matrices 1 50 512 1042
+space 2299 h 4 sum 19 need 10 matrices 1 32 1024 2048
+space 2300 h 4 sum 19 need 10 matrices 1 34 1024 2048
+space 2301 h 4 sum 18 need 12 matrices 1 32 1026 2048
+space 2302 h 4 sum 18 need 12 matrices 1 34 1026 2048
+space 2303 h 4 sum 18 need 12 matrices 1 32 1040 2048
+space 2304 h 4 sum 18 need 12 matrices 1 34 1040 2048
+space 2305 h 4 sum 19 need 10 matrices 1 258 512 1024
+space 2306 h 4 sum 18 need 13 matrices 1 258 528 1024
+space 2307 h 4 sum 19 need 10 matrices 1 256 512 1026
+space 2308 h 4 sum 18 need 12 matrices 1 256 528 1026
+space 2309 h 4 sum 18 need 12 matrices 1 258 512 1040
+space 2310 h 4 sum 19 need 10 matrices 1 256 512 1056
+space 2311 h 4 sum 18 need 12 matrices 1 258 512 1056
+space 2312 h 4 sum 18 need 12 matrices 1 256 528 1056
+space 2313 h 4 sum 19 need 10 matrices 1 256 512 1058
+space 2314 h 4 sum 18 need 12 matrices 1 256 528 1058
+space 2315 h 4 sum 18 need 12 matrices 1 288 1024 2048
+space 2316 h 4 sum 18 need 12 matrices 1 290 1024 2048
+space 2317 h 4 sum 19 need 10 matrices 1 256 1026 2048
+space 2318 h 4 sum 19 need 10 matrices 1 256 1056 2048
+space 2319 h 4 sum 19 need 10 matrices 1 256 1058 2048
+space 2320 h 4 sum 18 need 12 matrices 1 256 1040 2050
+space 2321 h 4 sum 18 need 12 matrices 1 256 1056 2050
+space 2322 h 4 sum 18 need 12 matrices 1 256 1056 2064
+space 2323 h 4 sum 18 need 12 matrices 1 256 1058 2064
+space 2324 h 4 sum 19 need 10 matrices 1 512 1024 2048
+space 2325 h 4 sum 19 need 10 matrices 1 514 1024 2048
+space 2326 h 4 sum 18 need 12 matrices 1 528 1024 2048
+space 2327 h 4 sum 18 need 12 matrices 1 530 1024 2048
+space 2328 h 4 sum 18 need 13 matrices 1 530 1026 2048
+space 2329 h 4 sum 18 need 12 matrices 1 512 1040 2048
+space 2330 h 4 sum 18 need 12 matrices 1 514 1040 2048
+space 2331 h 4 sum 18 need 12 matrices 1 770 1056 2048
+space 2332 h 4 sum 18 need 13 matrices 16 33 258 1024
+space 2333 h 4 sum 18 need 13 matrices 17 35 258 1024
+space 2334 h 4 sum 18 need 12 matrices 19 32 256 1025
+space 2335 h 4 sum 19 need 10 matrices 17 33 256 1026
+space 2336 h 4 sum 19 need 10 matrices 16 35 256 1026
+space 2337 h 4 sum 19 need 10 matrices 16 32 1024 2048
+space 2338 h 4 sum 19 need 10 matrices 17 32 1024 2048
+space 2339 h 4 sum 19 need 10 matrices 17 34 1024 2048
+space 2340 h 4 sum 18 need 12 matrices 16 32 1025 2048
+space 2341 h 4 sum 18 need 12 matrices 17 32 1025 2048
+space 2342 h 4 sum 18 need 12 matrices 16 34 1025 2048
+space 2343 h 4 sum 18 need 12 matrices 17 34 1025 2048
+space 2344 h 4 sum 19 need 10 matrices 16 288 512 1024
+space 2345 h 4 sum 18 need 13 matrices 18 288 512 1024
+space 2346 h 4 sum 19 need 10 matrices 17 290 512 1024
+space 2347 h 4 sum 18 need 13 matrices 19 290 512 1024
+space 2348 h 4 sum 18 need 13 matrices 18 256 513 1024
+space 2349 h 4 sum 18 need 13 matrices 16 288 513 1024
+space 2350 h 4 sum 18 need 13 matrices 17 290 513 1024
+space 2351 h 4 sum 18 need 13 matrices 18 256 512 1025
+space 2352 h 4 sum 18 need 12 matrices 16 288 512 1025
+space 2353 h 4 sum 18 need 12 matrices 17 290 512 1025
+space 2354 h 4 sum 19 need 10 matrices 16 256 512 1026
+space 2355 h 4 sum 19 need 10 matrices 17 256 512 1026
+space 2356 h 4 sum 18 need 12 matrices 16 288 512 1026
+space 2357 h 4 sum 18 need 12 matrices 17 290 512 1026
+space 2358 h 4 sum 18 need 12 matrices 16 256 513 1026
+space 2359 h 4 sum 18 need 12 matrices 17 256 513 1026
+space 2360 h 4 sum 19 need 10 matrices 16 256 512 1056
+space 2361 h 4 sum 19 need 10 matrices 17 256 512 1056
+space 2362 h 4 sum 18 need 13 matrices 18 256 512 1056
+space 2363 h 4 sum 18 need 12 matrices 16 256 513 1056
+space 2364 h 4 sum 18 need 12 matrices 17 256 513 1056
+space 2365 h 4 sum 18 need 13 matrices 18 256 512 1057
+space 2366 h 4 sum 19 need 10 matrices 16 256 512 1058
+space 2367 h 4 sum 19 need 10 matrices 17 256 512 1058
+space 2368 h 4 sum 18 need 12 matrices 16 256 513 1058
+space 2369 h 4 sum 18 need 12 matrices 17 256 513 1058
+space 2370 h 4 sum 18 need 12 matrices 18 256 1024 2048
+space 2371 h 4 sum 18 need 12 matrices 16 258 1024 2048
+space 2372 h 4 sum 18 need 12 matrices 17 258 1024 2048
+space 2373 h 4 sum 18 need 12 matrices 17 288 1024 2048
+space 2374 h 4 sum 18 need 12 matrices 16 290 1024 2048
+space 2375 h 4 sum 19 need 10 matrices 16 256 1026 2048
+space 2376 h 4 sum 19 need 10 matrices 17 256 1026 2048
+space 2377 h 4 sum 19 need 10 matrices 16 256 1056 2048
+space 2378 h 4 sum 19 need 10 matrices 17 256 1056 2048
+space 2379 h 4 sum 19 need 10 matrices 16 256 1058 2048
+space 2380 h 4 sum 19 need 10 matrices 17 256 1058 2048
+space 2381 h 4 sum 18 need 12 matrices 16 256 1026 2049
+space 2382 h 4 sum 18 need 12 matrices 17 256 1026 2049
+space 2383 h 4 sum 18 need 12 matrices 16 256 1056 2049
+space 2384 h 4 sum 18 need 12 matrices 17 256 1056 2049
+space 2385 h 4 sum 18 need 12 matrices 16 256 1058 2049
+space 2386 h 4 sum 18 need 12 matrices 17 256 1058 2049
+space 2387 h 4 sum 18 need 12 matrices 16 256 1056 2050
+space 2388 h 4 sum 18 need 12 matrices 17 256 1056 2050
+space 2389 h 4 sum 19 need 10 matrices 16 512 1024 2048
+space 2390 h 4 sum 19 need 10 matrices 17 512 1024 2048
+space 2391 h 4 sum 18 need 12 matrices 18 512 1024 2048
+space 2392 h 4 sum 18 need 12 matrices 19 512 1024 2048
+space 2393 h 4 sum 18 need 12 matrices 16 513 1024 2048
+space 2394 h 4 sum 18 need 12 matrices 17 513 1024 2048
+space 2395 h 4 sum 19 need 10 matrices 16 544 1024 2048
+space 2396 h 4 sum 18 need 12 matrices 18 544 1024 2048
+space 2397 h 4 sum 19 need 10 matrices 17 546 1024 2048
+space 2398 h 4 sum 18 need 12 matrices 19 546 1024 2048
+space 2399 h 4 sum 18 need 12 matrices 16 512 1025 2048
+space 2400 h 4 sum 18 need 12 matrices 17 512 1025 2048
+space 2401 h 4 sum 18 need 12 matrices 16 544 1025 2048
+space 2402 h 4 sum 18 need 13 matrices 16 545 1025 2048
+space 2403 h 4 sum 18 need 12 matrices 17 546 1025 2048
+space 2404 h 4 sum 18 need 13 matrices 17 547 1025 2048
+space 2405 h 4 sum 18 need 12 matrices 16 800 1026 2048
+space 2406 h 4 sum 18 need 12 matrices 17 802 1026 2048
+space 2407 h 4 sum 19 need 10 matrices 256 512 1024 2048
+space 2408 h 5 sum 18 need 9 matrices 1 16 256 512 1026
+space 2409 h 5 sum 18 need 9 matrices 1 16 256 512 1056
+space 2410 h 5 sum 18 need 9 matrices 1 16 256 512 1058
+space 2411 h 5 sum 18 need 9 matrices 1 16 256 1026 2048
+space 2412 h 5 sum 18 need 9 matrices 1 16 256 1056 2048
+space 2413 h 5 sum 18 need 9 matrices 1 16 256 1058 2048
+e 0 regular 3488927 trials 24422489 rank 32557 compatible 0
+e 1 regular 175533 trials 109357059 rank 2250 compatible 0
