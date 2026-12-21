@@ -1,0 +1,117 @@
+# formalization.yaml for a Palomar entry with one compared theorem: the tensor rank of <3,2,9>
+# matrix multiplication is 45 over every field (Challenge
+# lean/MatMulRank/ChallengeRankNine.lean, Solution lean/MatMulRank/SolutionRankNine.lean,
+# Comparator configuration lean/comparatorRankNine.json).
+#
+# DRAFT, written in stage 18 of the project by task S18-01, modelled on
+# lean/palomarPlusOne/formalization.yaml, which stays unchanged. project.description is a
+# placeholder: its text is supplied by the companion session after the final run. Every other
+# open item is marked "TO BE COMPLETED". The overview lean/palomarRankNine/OVERVIEW.md is
+# written after the final run. Not submitted; no agent submits. Whether and when this entry is
+# submitted is decided by the repository owner, who alone submits.
+#
+# Use (as for the earlier entries): a submission of this repository with selected project
+# `lean`, Comparator path `lean/comparatorRankNine.json` and metadata path
+# `lean/palomarRankNine/formalization.yaml`, at a full 40-character commit id.
+version: v0.4
+
+project:
+  name: "TO BE COMPLETED (title of the entry text)"
+  description: >-
+    TO BE COMPLETED. Placeholder: the description is supplied by the companion session after
+    the final run. It states the compared theorem as it stands in
+    lean/MatMulRank/ChallengeRankNine.lean:
+    MatMulRank.rank_three_two_nine_eq_45_all: for every field K, R_K(<3,2,9>) = 45.
+    R_K(<n,p,m>) is MatMulRank.tensorRank K n p m, the least length of a bilinear algorithm
+    over [Field K]. There is no condition on the field. The upper bound 45 comes from
+    YangBounds.Upper3x2x9.rank_three_two_nine_le_45, the lower bound from
+    YangBounds.rank_3_2_9_all, which distinguishes (2 : K) = 0 from (2 : K) != 0 inside the
+    proof.
+  authors:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+      orcid: "0000-0002-4796-075X"
+  responsible_maintainers:
+    - name: "Justus Jeserigk"
+      github: "Justus42"
+      orcid: "0000-0002-4796-075X"
+  license: Apache-2.0
+
+classification:
+  arxiv: [cs.CC, math.RA]
+  msc2020: [68Q17, 15A69]
+
+sources:
+  - title: "TO BE COMPLETED (title of the entry text)"
+    type: original-proof
+    relationship: other
+    note: >-
+      TO BE COMPLETED from the entry text (provenance and the state of the literature, as
+      required by protocol 0.22, stage 18, "Literaturwache"; the entry text does not claim
+      novelty across the board).
+    contributors:
+      - name: "TO BE COMPLETED"
+        role: "TO BE COMPLETED"
+      - name: "Justus Jeserigk"
+        role: "Coordination of the project and merging of changes."
+  - title: "New lower bounds on tensor rank of (n,2,m) matrix multiplication with GPT-6"
+    authors: ["Jason Yang"]
+    type: paper
+    id: "arXiv:2609.14393"
+    location: "TO BE COMPLETED (version and theorem)"
+    relationship: background
+    note: >-
+      Yang's general lower bound gives 44 <= R(<3,2,9>). The compared theorem adds one.
+      TO BE COMPLETED.
+  - title: "On minimizing the number of multiplications necessary for matrix multiplication"
+    authors: ["J. E. Hopcroft", "L. R. Kerr"]
+    type: paper
+    location: "SIAM Journal on Applied Mathematics 20 (1971). TO BE COMPLETED (page and construction)"
+    relationship: background
+    note: >-
+      Source of the construction behind the upper bound 45: lean/YangBounds/Upper3x2x9.lean
+      joins the 30-product algorithm for <3,2,6> of verfahren/3x2x6-r30-hk71.json with its
+      first 15 products as a 15-product block for <3,2,3>. TO BE COMPLETED.
+  - title: "TO BE COMPLETED (further references of the entry text, e.g. Blaeser and results over finite fields)"
+    type: other
+    relationship: background
+    note: "TO BE COMPLETED."
+
+related_formalizations:
+  - id: "PALOMAR-2026-11-26-000064"
+    relationship: other
+    note: >-
+      Entry of the same repository: the tensor rank of <4,2,4> is 26 over every field. Same
+      definitions MatMulRank.BilinearAlgorithm and MatMulRank.tensorRank. The Solution of this
+      entry uses the bridge MatMulRank.tensorRank_eq_yangBounds from MatMulRank/Solution.lean,
+      the Solution of that entry.
+  - id: "PALOMAR-2026-12-16-000056"
+    relationship: other
+    note: "Entry of the same repository: bilinear algorithms below 5m products and tensor-rank bounds for <3,2,m>. Same definitions and shared library. TO BE COMPLETED."
+  - id: "TO BE COMPLETED"
+    relationship: other
+    note: "TO BE COMPLETED (further entries of the same repository, e.g. PALOMAR-2026-11-29-000120, PALOMAR-2026-12-03-000032, PALOMAR-2026-12-19-000180)."
+
+automation:
+  methods:
+    - method: agent
+      models: ["claude-opus-5-5"]
+      framework: "Claude Code"
+      tool_setup: >-
+        TO BE COMPLETED. In stage 18 of the project, single tasks go to fresh Claude Code
+        sessions; task S18-01 ported the 31 files of the import closure, unchanged, into the
+        main Lean tree together with this Challenge, this Solution and the Comparator
+        configuration.
+  notes: >-
+    The repository owner, who is not a mathematician, directed the work and set the rules
+    (PROTOKOLL.md). Failed attempts: versuche/. Project log: LOG.md and archiv/.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "TO BE COMPLETED (statement check: a reviewer session and GPT 6.2 Sol; red team: Gemini 4 Helium, Claude Fable, GPT Astra)"
+  notes: >-
+    No human mathematician has reviewed the proofs. TO BE COMPLETED after the final run:
+    runs (lean-project, zweitlauf, zweitlauf-b016, comparator) on the submission commit, the
+    statement check, the checking programs under protocol 5.2 for the decomposition behind
+    the upper bound, the literature watch and the red-team readings.

@@ -1,0 +1,6 @@
+{
+  "challenge_module": "MatMulRank.ChallengeRankNine",
+  "solution_module": "MatMulRank.SolutionRankNine",
+  "theorem_names": ["MatMulRank.rank_three_two_nine_eq_45_all"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

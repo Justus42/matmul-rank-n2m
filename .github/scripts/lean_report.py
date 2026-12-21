@@ -2,7 +2,7 @@
 """Helper for .github/workflows/lean-project.yml (task S1-14).
 
 Subcommands:
-  gen-check LEAN_DIR OUT_FILE [main|s15|s16|s17]
+  gen-check LEAN_DIR OUT_FILE [main|s15|s16|s17|s18]
       Write a Lean file that imports every module of the library under
       LEAN_DIR/YangBounds and, for each main theorem, runs `#print axioms`
       and logs one machine-readable line `AXIOM-RESULT|<name>|<axioms>`.
@@ -13,6 +13,8 @@ Subcommands:
       reports MAIN_THEOREMS_S16; it imports no other statement or solution file.
       With `s17` (S17-01) the file imports only SOLUTION_MODULES_S17 and
       reports MAIN_THEOREMS_S17; it imports no other statement or solution file.
+      With `s18` (S18-01) the file imports only SOLUTION_MODULES_S18 and
+      reports MAIN_THEOREMS_S18; it imports no other statement or solution file.
   import-guard FILE...
       Fail if a file imports both modules of a pair in EXCLUSIVE_IMPORTS.
   axiom-report-s15 CHECK_LOG
@@ -22,6 +24,8 @@ Subcommands:
       unless every one is STANDARD.
   axiom-report-s17 CHECK_LOG
       (S17-01) The same for MAIN_THEOREMS_S17 (MatMulRank.SolutionPlusOne).
+  axiom-report-s18 CHECK_LOG
+      (S18-01) The same for MAIN_THEOREMS_S18 (MatMulRank.SolutionRankNine).
   sorry-report LEAN_DIR BUILD_LOG
       Print every `declaration uses 'sorry'` warning of the build log and every
       `sorry` token in the Lean sources outside comments.
@@ -387,6 +391,26 @@ MAIN_THEOREMS += [(label, name) for label, name in [
     ("S17: intermediate statement, R<4,2,5> <= 32, only under 2 != 0 (Upper4x2x5.lean)",
      "YangBounds.Upper4x2x5.rank_four_two_five_le_32"),
 ] if name not in _main_names]
+# S18-01: stage 18 (protocol 0.22): the project theorems that the theorem of
+# MatMulRank/SolutionRankNine.lean uses, from the ported files and from YangBounds/Upper3x2x9.lean
+# (main tree since stage 16). They come along as intermediate statements and get no status of
+# their own; the solution module itself is checked in a separate file (`gen-check ... s18`).
+# One of them assumes 2 != 0, one assumes NoCaseA for RatFunc K.
+_main_names = {name for _, name in MAIN_THEOREMS}
+MAIN_THEOREMS += [(label, name) for label, name in [
+    ("S18: intermediate statement, R<3,2,9> <= 45, every field (Upper3x2x9.lean)",
+     "YangBounds.Upper3x2x9.rank_three_two_nine_le_45"),
+    ("S18: intermediate statement, 45 <= R<3,2,9>, only under 2 != 0 (SmallRanksNine.lean)",
+     "YangBounds.rank_3_2_9"),
+    ("S18: intermediate statement, 45 <= R<3,2,9>, only under NoCaseA (RatFunc K) (NineShortAnyChar.lean)",
+     "YangBounds.rank_3_2_9_of_noCaseA"),
+    ("S18: intermediate statement, NoCaseA k for CharP k 2 (RankNineAllO.lean)",
+     "YangBounds.noCaseA_charTwo"),
+    ("S18: intermediate statement, 45 <= R<3,2,9>, every field (RankNineAllO.lean)",
+     "YangBounds.rank_3_2_9_all"),
+    ("S18: intermediate statement, R<3,2,9> = 45, every field, package name (RankNineAllO.lean)",
+     "MatMulRank.rank_three_two_nine_eq_all"),
+] if name not in _main_names]
 # S6-28: the final theorem of stage 6 and the project theorems behind it, reported once more
 # by name in a block of their own (summary line FINAL <3,2,7>). All four are also rows above.
 FINAL_327 = [
@@ -423,7 +447,9 @@ CHALLENGE_FILES = ["MatMulRank/Challenge.lean", "MatMulRank/Challenge327.lean",
                    # S16-01: the statement file of stage 16, nine deliberate holes.
                    "MatMulRank/ChallengePappus.lean",
                    # S17-01: the statement file of stage 17, five deliberate holes.
-                   "MatMulRank/ChallengePlusOne.lean"]
+                   "MatMulRank/ChallengePlusOne.lean",
+                   # S18-01: the statement file of stage 18, one deliberate hole.
+                   "MatMulRank/ChallengeRankNine.lean"]
 # S8-07: the Solution module of the family statement and the check k = 1.
 SOLUTION_MODULES = ["MatMulRank.Definitions", "MatMulRank.Solution", "MatMulRank.Solution327",
                     "MatMulRank.SolutionFamily", "MatMulRank.FamilyCheck",
@@ -478,6 +504,19 @@ EXCLUSIVE_IMPORTS += [(S17_SOLUTION_MODULE, b) for b in
                       ["MatMulRank.ChallengePlusOne", S16_SOLUTION_MODULE]
                       + _OTHER_STATEMENT_AND_SOLUTION_MODULES]
 EXCLUSIVE_IMPORTS += [(S16_SOLUTION_MODULE, "MatMulRank.ChallengePlusOne")]
+# S18-01 (protocol 0.22, stage 18; task S18-01, step 7): the stage-18 solution module
+# MatMulRank.SolutionRankNine is never imported together with another statement or solution file.
+# It declares the name of MatMulRank.ChallengeRankNine. Excepted are, as in stages 16 and 17,
+# only MatMulRank.Definitions, MatMulRank.Solution (the bridge MatMulRank.tensorRank_eq_yangBounds,
+# also imported by the ported YangBounds/RankNineAllO.lean) and MatMulRank.YangPlusOneBundle.
+# The stage-18 statement file is excluded together with the solution modules of stages 16 and 17.
+S18_SOLUTION_MODULE = "MatMulRank.SolutionRankNine"
+EXCLUSIVE_IMPORTS += [(S18_SOLUTION_MODULE, b) for b in
+                      ["MatMulRank.ChallengeRankNine", S16_SOLUTION_MODULE, S17_SOLUTION_MODULE,
+                       "MatMulRank.ChallengePlusOne"]
+                      + _OTHER_STATEMENT_AND_SOLUTION_MODULES]
+EXCLUSIVE_IMPORTS += [(a, "MatMulRank.ChallengeRankNine")
+                      for a in [S16_SOLUTION_MODULE, S17_SOLUTION_MODULE]]
 S15_SOLUTION_FILE = "MatMulRank/SolutionBundle6313.lean"
 SOLUTION_MODULES_S15 = ["MatMulRank.Definitions", "YangBounds.SlopeSixtyThreeFinal",
                         "MatMulRank.SolutionBundle6313"]
@@ -519,6 +558,12 @@ MAIN_THEOREMS_S17 = [
     ("S17: 6m + 2 <= R<3,3,m> for m >= 5, every field",
      "MatMulRank.three_three_plus_one_ge_five"),
     ("S17: R<4,2,5> = 32, under 2 != 0", "MatMulRank.rank_four_two_five_eq_32"),
+]
+
+S18_SOLUTION_FILE = "MatMulRank/SolutionRankNine.lean"
+SOLUTION_MODULES_S18 = ["MatMulRank.Definitions", "MatMulRank.SolutionRankNine"]
+MAIN_THEOREMS_S18 = [
+    ("S18: R<3,2,9> = 45, every field", "MatMulRank.rank_three_two_nine_eq_45_all"),
 ]
 
 
@@ -576,6 +621,8 @@ def gen_check(lean_dir: Path, out: Path, which: str = "main") -> None:
         mods, theorems = list(SOLUTION_MODULES_S16), MAIN_THEOREMS_S16
     elif which == "s17":
         mods, theorems = list(SOLUTION_MODULES_S17), MAIN_THEOREMS_S17
+    elif which == "s18":
+        mods, theorems = list(SOLUTION_MODULES_S18), MAIN_THEOREMS_S18
     else:
         sys.exit(f"unknown check set {which}")
     bad = exclusive_violations(set(mods))
@@ -740,9 +787,11 @@ def palomar_rules(root: Path) -> None:
 
 def axiom_report_s16(check_log: Path, stage: str = "16") -> None:
     """Axiom result for the separate stage-16 check (MatMulRank.SolutionPappus); with
-    stage "17" (S17-01) the same for the stage-17 check (MatMulRank.SolutionPlusOne)."""
-    module, theorems = (("MatMulRank.SolutionPappus", MAIN_THEOREMS_S16) if stage == "16"
-                        else ("MatMulRank.SolutionPlusOne", MAIN_THEOREMS_S17))
+    stage "17" (S17-01) the same for the stage-17 check (MatMulRank.SolutionPlusOne), with
+    stage "18" (S18-01) for the stage-18 check (MatMulRank.SolutionRankNine)."""
+    module, theorems = {"16": ("MatMulRank.SolutionPappus", MAIN_THEOREMS_S16),
+                        "17": ("MatMulRank.SolutionPlusOne", MAIN_THEOREMS_S17),
+                        "18": ("MatMulRank.SolutionRankNine", MAIN_THEOREMS_S18)}[stage]
     log = check_log.read_text(encoding="utf-8", errors="replace")
     found = {}
     for m in re.finditer(r"AXIOM-RESULT\|([^|\n]+)\|([^\n]*)", log):
@@ -940,6 +989,8 @@ def main() -> None:
         axiom_report_s16(Path(args[0]))
     elif cmd == "axiom-report-s17":
         axiom_report_s16(Path(args[0]), "17")
+    elif cmd == "axiom-report-s18":
+        axiom_report_s16(Path(args[0]), "18")
     elif cmd == "sorry-strict":
         sorry_strict(Path(args[0]), Path(args[1]))
     elif cmd == "palomar-rules":
