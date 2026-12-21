@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T14:40+01:00"
+stand: "2026-12-21T14:50+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -225,6 +225,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: chatgpt-3213-profil-13-3-13-7, an: ChatGPT, modell: "Dot", gegenstand: "⟨3,2,13⟩ über F₂: eines der Profile 13.3 oder 13.7 ausschließen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-3213-profil-13-3-13-7.md", status: vergeben, seit: "2026-12-21" }
   - { id: gegenlesung-c12-nr2-nr7, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Gegenlesung C₁₂ Nr. 2, Nr. 7, Nr. 8", datei: "erkundung/a10-a12/auftrag-gegenlesung-c12-nr2-nr7.md", status: zurueck, seit: "2026-12-21", hinweis: "Bericht #1855: Fallabdeckung vollständig, trägt" }
   - { id: opus-lean-k6-k7, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "A₁₀ über F₂ in Lean: K6 und K7 (RestA10')", datei: "erkundung/char2-allgemein/auftrag-opus-lean-k6-k7.md", status: vergeben, seit: "2026-12-21" }
   - { id: opus-c12-eingaenge, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "C₁₂: Gegenlesung der Eingänge (E₁₁-Hebel §3/§5, Restfälle §1/§2), Nachbau der Grad-eins-Lifts von Nr. 2", datei: "erkundung/a10-a12/auftrag-opus-c12-eingaenge.md", status: vergeben, seit: "2026-12-21" }
