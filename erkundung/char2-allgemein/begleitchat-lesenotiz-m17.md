@@ -250,3 +250,19 @@ Auftrag `auftrag-opus-lean-m17.md`, Lesestand `5c52ce6`.
 **Nachgeprüft (Begleitchat).** Actions-Lauf am Pull Request grün für `paket-plus-eins`, `paket-lemma-f` und `paket-kubik`.
 
 **Einordnung.** Damit stehen für F₂ zwei exakte Werte bei m = 17 und m = 18 unten in Lean, je mit der geprüften Obergrenze B-043, dazu die Steigung 39/8. Die Prosa zu M17a/b/c ist für binäre Verfahren überholt: Lemma F schließt alle Profile mit s > 0 schon aus. Für eine Einreichung fehlen noch ein formaler Aussagen-Abgleich durch einen anderen und eine Prüfung nach Protokoll.
+
+## Opus, Pull Request 1817: `opus-lean-f2-restprofile.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-f2-restprofile.md`, Lesestand `f244931`.
+
+**Ergebnis (übernommen).**
+- Lean-Paket `erkundung/char2-allgemein/lean/paket-f2-rest/` (eine neue Datei auf `paket-lemma-f` und `BinaryKubik.lean`), ohne `sorry`, 287 Sätze mit Standardaxiomen.
+- **`binary_rest_profile`:** Für 10 ≤ m ≤ 15 und binäre Verfahren in Charakteristik 2 der Länge 5m − 1 liegt das Profil (v, g, d, e, h*, n, s) in einer ausdrücklichen Liste mit 1, 2, 2, 5, 7, 8 Einträgen. Für m = 10, 11, 12 sind das genau A₁₀; A₁₁, E₁₁; A₁₂, C₁₂. Für m = 13 bis 15 zeilengleich mit Dots Restlisten ohne dessen Prosa-Eingänge K39 und A12.
+- Gebraucht nur Lemma F, DIM1/DIM2, Nichtnegativität, `six_n_le_S`; nicht das Kubik-Lemma, nicht 3n ≤ m, nicht Yangs Schranke.
+- Nebenbei: `binary_length_ge_five_mul` (m ≤ 9: Länge ≥ 5m) und `45 ≤ tensorRank (ZMod 2) 3 2 9` ohne B-045.
+- **A₁₀ in Lean offen.** Steht nur als Reduktion `binary_ten_rank_zmod_two_of_no_A10`: 50 ≤ tensorRank (ZMod 2) 3 2 10 unter der Voraussetzung, dass kein bewegter Rahmen der Länge 49 das Profil A₁₀ hat. Abbruch nach Regel; Ansatz in `versuche/V-A10-LEAN-f2-restprofile.md`.
+- Abweichung in Dots Text (nicht in seiner Liste): bei m = 15 haben drei, nicht zwei der acht Zeilen d = 0.
+
+**Nachgeprüft (Begleitchat).** Actions-Lauf am Pull Request grün für alle vier Pakete.
+
+**Einordnung.** Die binären Lücken sind jetzt in Lean genau benannt: m = 10 hängt nur an A₁₀, m = 11 an A₁₁ und E₁₁, m = 12 an A₁₂ und C₁₂. Für A₁₀, A₁₁, A₁₂ gibt es die gegengelesene Prosa (Fables straffer Weg, Astra); sie in Lean zu bringen ist der nächste Schritt.

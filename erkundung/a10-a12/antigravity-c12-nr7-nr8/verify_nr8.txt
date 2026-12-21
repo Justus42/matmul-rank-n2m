@@ -1,0 +1,17 @@
+[OK] Cancellation & determinant identity verified on 2688 triples (frame, r4, s_j).
+[OK] r4(A) = 0 vanishing and Color 1 divisibility verified.
+[OK] Y-triple identity verified: b_d + b_e = det(v, w) * l_c(v) / (l1*l2*l3).
+
+=== Exhaustive check of all 9 (r4, target) combinations ===
+Also verifies exhaustive (s1, s2, s3) in P1(F2)^3 and h in F2^3.
+  r4=X0   , target=s  : pre=(C1: 4, C2: 0)  with T5=(C1: 4, C2: 0)  -> EXCLUDED
+  r4=X0   , target=t  : pre=(C1: 0, C2:12)  with T5=(C1: 0, C2: 0)  -> EXCLUDED
+  r4=X0   , target=s+t: pre=(C1: 0, C2: 0)  with T5=(C1: 0, C2: 0)  -> EXCLUDED
+  r4=X1   , target=s  : pre=(C1: 2, C2: 4)  with T5=(C1: 2, C2: 0)  -> EXCLUDED
+  r4=X1   , target=t  : pre=(C1: 0, C2: 2)  with T5=(C1: 0, C2: 0)  -> EXCLUDED
+  r4=X1   , target=s+t: pre=(C1: 0, C2: 4)  with T5=(C1: 0, C2: 0)  -> EXCLUDED
+  r4=X0+X1, target=s  : pre=(C1: 2, C2: 4)  with T5=(C1: 2, C2: 0)  -> EXCLUDED
+  r4=X0+X1, target=t  : pre=(C1: 0, C2: 2)  with T5=(C1: 0, C2: 0)  -> EXCLUDED
+  r4=X0+X1, target=s+t: pre=(C1: 0, C2: 4)  with T5=(C1: 0, C2: 0)  -> EXCLUDED
+
+[OK] All 9 combinations excluded (total survivors = 0).
