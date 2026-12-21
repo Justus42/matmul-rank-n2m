@@ -342,3 +342,13 @@ Upload von Justus, ohne Auftragsverweis; Fortsetzung von `chatgpt-3213-doppelrau
 **Einordnung.** Ein sauberes lokales Werkzeug, aber bei m = 13 noch ohne Ertrag (111 bleiben). Der Wert liegt im allgemeinen Defektpreis; ob er Profile ausschließt, hängt davon ab, ob die Restprofile solche Zweierkerne haben. Zusammen mit dem Doppelraum-Bericht gegenlesen.
 
 **Nachtrag (Hinweis von Dot an Justus, 21.12.2026, ohne Bericht, vermutet).** Der Defektpreis soll sich übertragen lassen: Statt identischer Kopien genüge ein fester Zweierkern, der keine der drei binären Ausgabefarben trifft. Haben seine beiden Projektionen Dimension s und überlappen in h Dimensionen, gelte für den Zusatzdefekt δ + min(δ, h) ≥ s − 1; bei h = 0 der volle Preis s − 1. Dot nennt einen nachgerechneten lokalen Kern mit s = 3, h = 1, der nur eine Zusatzdimension braucht; bei s ≥ 4 reiche eine nie. Vorgeschlagener Test für andere Breiten: an einem Zweierschnitt nur die drei Farbschnitte und die Überlappung per Rangrechnung prüfen. Kein neuer Rangausschluss. Ohne Bericht und Programm hier nicht nachgerechnet; als Bericht mit Prüfer anfordern, bevor er verwendet wird.
+
+## Dot: `chatgpt-f2-defektpreis-ueberlappung.md` (21.12.2026)
+
+Upload von Justus; Bericht zum Hinweis oben. Prüfer unter `chatgpt-f2-defektpreis-ueberlappung/pruefer.cjs`, Lauf in `begleitchat-lauf-defektpreis-ueberlappung.txt`.
+
+**Ergebnis (übernommen).** Für einen festen Kern der Dimension s, der keine binäre Ausgabefarbe trifft (Graph eines fixpunktfreien Isomorphismus f : U → V, h = dim(U ∩ V)), gilt δ + dim(D₁ ∩ D₂ ∩ D₃) ≥ s − 1, also δ + min(δ, h) ≥ s − 1; bei h = 0 der volle Preis. Bei δ = 1 exakt: Die Defektgerade muss in mindestens s Farbbildern liegen (s ≥ 4: keine; s = 3: 2^h − 1; s = 2: 9 − 2(2^h − 1)). Expliziter lokaler Zeuge s = 3, h = 1 mit einer Defektdimension (keine Matrixmultiplikationszerlegung). Kein neuer Ausschluss bei m = 13.
+
+**Nachgerechnet (Begleitchat).** `node pruefer.cjs`: Exit 0, Ausgabe zeichengleich (Tabelle der elf Fälle, W-Zeuge).
+
+**Einordnung.** Dritter lokaler Bericht in Folge auf Zweig 28/36 ohne neuen Ausschluss nach 137 → 111. Werkzeuge sauber, Ertrag für m = 13 derzeit null; der Transfer setzt einen nachgewiesenen festen Kern im konkreten Restfall voraus.
