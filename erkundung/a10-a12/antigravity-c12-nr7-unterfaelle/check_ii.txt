@@ -1,0 +1,19 @@
+IIa-1 SINGLE (fs+ft=u): #act=10, leaves=222, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-2 SINGLE (fs+ft=0): #act=10, leaves=222, surv_BD_I=0, surv_all=0, min_dim=99
+IIb   SINGLE (fs=0): #act=14, leaves=1085, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-1 TRIPLE: #act=14, leaves=2114, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-2 TRIPLE: #act=14, leaves=2114, surv_BD_I=0, surv_all=0, min_dim=99
+IIb   TRIPLE: #act=22, leaves=2047, surv_BD_I=1, surv_all=1 (stopped at first witness), min_dim=20
+  witness |A|=5 |I|=7 dim=20
+    A typ=2 a=(0,1,0) b=(0,0,1) sig=(1,1,0)
+    A typ=1 a=(0,1,0) b=(1,0,1) sig=(1,0,1)
+    A typ=1 a=(1,1,0) b=(0,0,1) sig=(0,1,1)
+    A typ=2 a=(0,0,1) b=(0,1,0) sig=(0,1,0)
+    A typ=1 a=(0,0,1) b=(1,0,1) sig=(0,0,1)
+    I n=(0,0,1) h=2
+    I n=(0,1,1) h=4
+    I n=(0,1,1) h=8
+    I n=(1,0,0) h=3
+    I n=(1,0,1) h=1
+    I n=(1,1,0) h=13
+    I n=(1,1,1) h=15

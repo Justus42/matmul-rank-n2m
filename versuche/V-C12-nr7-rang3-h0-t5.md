@@ -12,3 +12,15 @@
     2. **Unterfall III** (`j₀ ∉ H₀ P₁, (α · Q₁, c_g) ≠ (0, 0)`): `α · a` legt `r₄` nicht mehr fest (`γ j₀ = (α · a) h₄ + ∑(s_j + μ_j (α · a)) h_j`); die lokale Rahmenkompatibilität ist für alle `4` Farbe-1- und `12` Farbe-2-Rahmen erfüllt.
 - **Was fehlt:** Für Unterfall II ein gemeinsamer Lift / `Z₄`- und Brent-Filter in `W = F₂¹²` für `(H₀, T₅, j₀)` mit `Q = c Q_F + E j₀ + B′ R`; für Unterfall III eine Kopplung von `r₄` an `α · a` (bzw. `Q₄ = E E′`) sowie bei `P₀ ∉ {E′ = 0}` ein Umgang mit einem möglichen reinen `p`-Wert von `k` am Defektatom von `P₀`.
 - **Runde und Datum:** `antigravity-c12-nr7-nr8`, 21.12.2026.
+
+## Fortsetzung `antigravity-c12-nr7-unterfaelle` (21.12.2026)
+
+- **Ansatz (hergeleitet und nachgerechnet in [`antigravity-c12-nr7-unterfaelle.md`](../erkundung/a10-a12/antigravity-c12-nr7-unterfaelle.md)):** Globale Normierung `E ∩ E′ = Q₂` (`E′ = Y₁ + Y₂` ohne Binaritätsannahme an `k`), explizite Kopplung von `r₄` an `(α, β)` in Unterfall III (inkl. Bestimmung von `E′(A_t)` über `h₄′ ∈ {ζ, 1+ζ}` bzw. `{0, 1}` auf `supp(U)` und Ausschluss von `rk(s′) ≤ 2`), anschließend gemeinsamer Lift im 11-dimensionalen Quotienten `W₀ = W / ⟨w₀⟩` mit exakter `T₅`-Pfadsignatur `Σ₅`, eindeutigen 7-Punkt-`Sym₂(A)`-Schifts, Punkt-Direktheit, `Z₄`- und Brent-Filter.
+- **Was trägt ([`verify_reductions.txt`](../erkundung/a10-a12/antigravity-c12-nr7-unterfaelle/verify_reductions.txt), [`check_ii.txt`](../erkundung/a10-a12/antigravity-c12-nr7-unterfaelle/check_ii.txt), [`check_iii.txt`](../erkundung/a10-a12/antigravity-c12-nr7-unterfaelle/check_iii.txt)):**
+  - Sämtliche `SINGLE`-Fälle fallen (`IIa-1`, `IIa-2`, `IIb` sowie alle 9 `III SINGLE`-Fälle mit `leaves = 0, surv_all = 0`).
+  - `IIa-1 TRIPLE`, `IIa-2 TRIPLE` sowie 4 der 6 `III TRIPLE`-Modelle mit `rk(s′) = 3` (`c_λ = 0, β = Y₀` und `c_λ = 1, β ∈ {Y₀, Y₁, Y₀+Y₁}`) fallen (`surv_all = 0`).
+- **Woran der vollständige Ausschluss scheiterte:** Im `W₀`-Quotienten überleben genau **zwei** `TRIPLE`-Modelle (mit `E′ = Y₁ + Y₂` und Dreier-Defektatom bei `P₀`, jeweils mit `dim = 20`-Zeuge):
+  1. **`IIb TRIPLE`:** `r₄ = E′`, `p = (P₁, Y₂, E′)`, `s = (P₁, Y₂, 0)` (`E′ · T₅ = P₁ T₁ + Y₂ T₂`).
+  2. **`III TRIPLE` (`c_λ = 0, β ∈ {Y₁, Y₀+Y₁}`):** ein Modell bis auf `M(x₀,x₁,x₂) = (x₀, x₁+x₀, x₂+x₀)`, `s′ = (Y₀+Y₂, Y₂, E′)`, `E′ · T₅ = 0`, `β · T₅ = s′ · T + j₀`.
+- **Was fehlt:** Ein vollständiger 12-dimensionaler Lift in `W = W₀ ⊕ ⟨w₀⟩` (inkl. der zwölften Koordinate `w₀` bzw. `g`), die explizite Kompatibilität der drei Produkte `(Q₁, Q₂, Q₃)` des Dreier-Defektatoms bei `P₀` (`P₀ ⊗ R`-Relation in der vierten Koordinate und `T₅(Q_c)` am Punkt `P₀`) sowie der volle 36-dimensionale Brent-Ausgangsrang auf `20` guten Paaren, `3` Dreier-Produkten und `16` `Ω`-Produkten.
+
