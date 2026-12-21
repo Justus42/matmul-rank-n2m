@@ -250,3 +250,18 @@ Auftrag `auftrag-opus-gegenlesung-zweig-28-36.md`, Lesestand `305fb8f`.
 **Nachgerechnet (Begleitchat).** `profilarithmetik.py` läuft, Ausgabe gleich `profilarithmetik.txt`.
 
 **Einordnung.** Damit ist der Fall K = 5 im Zweig 28/36 einmal gegengelesen (relativ zu den Eingängen von Dot). Offen im Zweig: 16 Profile mit K ≤ 4.
+
+## Neon (Antigravity), Pull Request 1776: `antigravity-zweig-28-36-k4.md` (21.12.2026)
+
+Auftrag `auftrag-antigravity-zweig-28-36-k4.md`.
+
+**Ergebnis (übernommen).**
+- Kein Profil mit K ≤ 4 fällt ganz; alle 16 bleiben offen.
+- Ansatz 1 (Satz 1C mit Schlupf): Die Normalgraph-Hürde entfällt auf K_i-Eingaben, eine Nullprojektionsschranke kommt dazu, aber selbst optimistisch fällt kein Profil. Abgelegt in `versuche/V-2836-k4-halbschnitt-starrheit.md`.
+- Ansatz 2: Satz 3 (Schlupf 0 ⇒ g_j ≤ 3k_j, über F₂; bei k_j = 1, t − K = 1 sogar g_j = 2) und Satz 4A (Links-Rang-Schranke, über jedem Körper) schließen 12 der 149 offenen Ausgabeprofile aus (bei ID 32, 34, 38, 39, 43, 44); 137 bleiben. Satz 4B (Rang-eins-Spann über F₂) ohne Ausschluss.
+- Miniatur m = 5, t = 2 exakt ausgeschlossen.
+- Kontrolle: vier nicht ausgeartete Außenmodelle M1–M4 (N_Z ≠ 0, r_Θ > 0, Normalgraph, K < t); alle Sätze halten. Damit ist Opus' Punkt 3 erstmals erfüllt, auch für die übernommenen Sätze.
+
+**Nachgerechnet (Begleitchat).** `verify_k4.py` läuft (zwei Sekunden), Ausgabe gleich `verify_k4.txt`.
+
+**Einordnung.** Kleiner Fortschritt: Die starren Fälle sind ausgeschöpft, die Profile mit K ≤ 4 halten. Satz 3 und 4A sind neu und nicht gegengelesen. Der Zweig 28/36 ist damit an einem natürlichen Halt.

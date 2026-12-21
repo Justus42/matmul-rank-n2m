@@ -10575,3 +10575,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Stufe 18, S18-01 zurück, zweite Runde
+
+- **Zurück, S18-01** (Opus, Pull Request 1751, gemergt nach `stufe18` als `8eb2e64`): 31 Dateien zeichengleich, Aussagen- und Lösungsdatei, Comparator- und Palomar-Konfiguration; Bau, Comparator und Zweitlauf grün, nur Standard-Axiome, Probe über `ZMod 2`, `ZMod 3`, `ZMod 5`. Bericht `lean/prosa/s18_01_portierung.md`. Zeitgrenze des Zweitlaufs auf 210 Minuten (erster Lauf am Limit abgebrochen, zweiter 128 Minuten). Vom Begleitchat gelesen, `ChallengeRankNine.lean` auch.
+- **Befund zu 5.2:** Für die Zerlegung der Länge 45 gibt es außer Lean kein zweites Prüfprogramm (die Länge 30 hat zwei aus Stufe 0).
+- **Vergeben, S18-03** (Claude Code, frische Sitzung): `erkundung/stufe18/s18-03-auftrag-zweitpruefer.md`.
+- **Vergeben, S18-04** (Claude Code, Prüfer, frische Sitzung, Positivliste): `erkundung/stufe18/s18-04-auftrag-pruefer-aussagen.md`.
+- **Abgeschickt, S18-05** (GPT 6.2 Sol, Batch, Denkstufe high, freigegeben von Justus um 02:42 MEZ): `erkundung/stufe18/s18-05-anfrage-sol-aussagen.md`, Auftrag `openrouter:batch-1797817395-GJueiowYAYEllkJE7RIC`. Antwort steht aus.
+- **Verbrauch:** 3 von 6 Claude-Code-Sitzungen (S18-01, S18-03, S18-04), 1 von 1 Fremdmodell-Anfrage.
+- **Nachgeführt:** `STATUS.md` (Begleitchat als Schreibhand), Übergabe.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfundvierzigster Teil: Zweig 28/36 mit K ≤ 4 (Neon)
+
+- **Abgelegt:** Neon (Pull Request 1776, enthalten) `erkundung/moonshots/3213-fanokern/antigravity-zweig-28-36-k4.md` mit zwei Versuchsnotizen. Kein Profil fällt ganz; Satz 3 und 4A schließen 12 der 149 Ausgabeprofile aus; vier nicht ausgeartete Kontrollmodelle.
+- **Nachgerechnet:** `verify_k4.py`, Ausgabe zeichengleich.
+- **Zurück:** Auftrag `antigravity-zweig-28-36-k4`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage außerhalb der Stufe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
