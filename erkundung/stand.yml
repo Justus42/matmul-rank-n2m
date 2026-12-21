@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T05:15+01:00"
+stand: "2026-12-21T05:25+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -201,6 +201,9 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-lean-lemma-f, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Lemma F (DH = 0 für binäre Verfahren) in Lean, Folgerung 6n ≤ dim S bei d = 0, Lage der Rahmenbrücke", datei: "erkundung/char2-allgemein/auftrag-opus-lean-lemma-f.md", status: vergeben, seit: "2026-12-21" }
+  - { id: antigravity-gegenlesung-c12-singulaer, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung Dot, C₁₂ singuläre Projektionen (Reste Nr. 4 bis 6)", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-c12-singulaer.md", status: vergeben, seit: "2026-12-21" }
+  - { id: chatgpt-c12-l0-reste, an: ChatGPT, modell: "Dot", gegenstand: "C₁₂ über F₂: einen Rest mit ℓ₀ > 0 (Nr. 1, 2, 7 oder 8) ausschließen", datei: "erkundung/a10-a12/auftrag-chatgpt-c12-l0-reste.md", status: vergeben, seit: "2026-12-21" }
   - { id: chatgpt-c12-singulaere-projektion, an: ChatGPT, modell: "Dot", gegenstand: "C₁₂ über F₂: singuläre Projektionen, Reste Nr. 4 bis 6 und die Fehlerzweige", datei: "erkundung/a10-a12/chatgpt-c12-singulaere-projektion.md", status: zurueck, seit: "2026-12-21", hinweis: "ohne Auftragsdatei, Upload von Justus" }
   - { id: opus-gegenlesung-m18, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung Dot, binäres m = 18 (89), Randklassen und Steigung 327/67, Anhang m = 19", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-m18.md", status: zurueck, seit: "2026-12-21", hinweis: "#1801: A, C tragen mit Präzisierung, B trägt" }
   - { id: antigravity-gegenlesung-c12-rest3, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung Astra, C₁₂ Rest Nr. 3: Reduktion und Hebung", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-c12-rest3.md", status: zurueck, seit: "2026-12-21", hinweis: "#1799: trägt, vier Präzisierungen" }
