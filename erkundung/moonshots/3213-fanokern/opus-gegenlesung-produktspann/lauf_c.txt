@@ -1,0 +1,40 @@
+checks (statement, result): count
+  K1 dim B^E = beta: True  x138
+  K2 2beta pair products independent: True  x138
+  K2 tau(B^E) in pair span: True  x138
+  K3 Y with path in B lies in pair span: True  x138
+  K3 inactive kernel terms are Omega [maxk0]: True  x138
+  K3 inactive kernel terms are Omega [random]: True  x276
+  K4 classes independent mod B^E [maxk0]: True  x138
+  K4 classes independent mod B^E [random]: True  x276
+  K6 active per A <= pi' [maxk0]: True  x138
+  K6 active per A <= pi' [random]: False  x12
+  K6 active per A <= pi' [random]: True  x264
+  K6 dim Y_A mod inactive <= pi': True  x138
+  K7 theta <= 2 pi': True  x138
+  K8 d <= pi' [maxk0]: True  x138
+  K8 d <= pi' [random]: True  x276
+  kernel count = r - 2beta [maxk0]: True  x138
+  kernel count = r - 2beta [random]: True  x276
+m r theta pi' d(maxk0 basis) k0(maxk0) k0(random,max) #active #distinct A : count
+   5 26 1 1 1 5 4 1 1 : 2
+   5 26 1 1 1 5 5 1 1 : 14
+   5 26 2 1 1 5 4 1 1 : 1
+   5 26 2 1 1 5 5 1 1 : 18
+   5 27 1 1 1 4 4 1 1 : 1
+   5 27 2 1 1 4 4 1 1 : 1
+   5 27 2 2 2 5 5 2 2 : 3
+   5 27 3 2 2 5 5 2 2 : 23
+   5 27 4 2 2 5 5 2 2 : 6
+   6 31 1 1 1 6 6 1 1 : 15
+   6 31 2 1 1 6 5 1 1 : 1
+   6 31 2 1 1 6 6 1 1 : 14
+   6 32 2 1 1 5 5 1 1 : 1
+   6 32 2 2 2 6 4 2 2 : 1
+   6 32 2 2 2 6 6 2 1 : 1
+   6 32 2 2 2 6 6 2 2 : 3
+   6 32 3 2 2 6 4 2 2 : 1
+   6 32 3 2 2 6 6 2 2 : 17
+   6 32 4 2 2 6 6 2 1 : 1
+   6 32 4 2 2 6 6 2 2 : 14
+(14s)

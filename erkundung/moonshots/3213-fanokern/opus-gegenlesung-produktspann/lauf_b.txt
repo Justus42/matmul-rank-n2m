@@ -1,0 +1,28 @@
+(a) known algorithms: H2, pair basis (H4), choice of pure vectors
+  HK m=5: dim V=10 D=[3, 3, 4] V0=10 theta=0; H2 10/10; pair products 20 (dimV+dimV0=20), Omega 5 (3m-dimV0=5), pair basis (g,d)=(0,0)
+      no pure vector with new C-vector found (or theta > 0)
+  HK m=6: dim V=12 D=[4, 4, 4] V0=12 theta=0; H2 12/12; pair products 24 (dimV+dimV0=24), Omega 6 (3m-dimV0=6), pair basis (g,d)=(0,0)
+      no pure vector with new C-vector found (or theta > 0)
+  65er: dim V=26 D=[7, 7, 12] V0=26 theta=0; H2 28/28; pair products 52 (dimV+dimV0=52), Omega 13 (3m-dimV0=13), pair basis (g,d)=(0,0)
+      pairs on a pure vector outside the chosen basis first: pair products 52, Omega 13, (g,d)=(0,0)
+  69er: dim V=30 D=[13, 9, 8] V0=30 theta=0; H2 36/36; pair products 60 (dimV+dimV0=60), Omega 9 (3m-dimV0=9), pair basis (g,d)=(0,0)
+      pairs on a pure vector outside the chosen basis first: pair products 60, Omega 9, (g,d)=(0,0)
+  79er: dim V=31 D=[11, 11, 9] V0=31 theta=0; H2 31/31; pair products 62 (dimV+dimV0=62), Omega 17 (3m-dimV0=17), pair basis (g,d)=(0,0)
+      no pure vector with new C-vector found (or theta > 0)
+(b) padded spans: H3 (hull), H4/H5
+  m r g theta d(pair basis) d_min hull_ok bridge_violations : count
+   5 26 0 1 1 1 True 0 : 10
+   5 26 0 2 1 1 True 0 : 19
+   5 27 0 2 1 1 True 0 : 1
+   5 27 0 2 2 2 True 0 : 3
+   5 27 0 3 2 2 True 0 : 21
+   5 27 0 4 2 2 True 0 : 5
+   5 27 1 1 1 1 True 0 : 1
+   6 31 0 1 1 1 True 0 : 15
+   6 31 0 2 1 1 True 0 : 11
+   6 31 1 1 0 0 True 0 : 1
+   6 32 0 1 1 1 True 0 : 1
+   6 32 0 2 2 2 True 0 : 5
+   6 32 0 3 2 2 True 0 : 16
+   6 32 0 4 2 2 True 0 : 11
+  (25s)
