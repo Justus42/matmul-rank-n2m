@@ -1,0 +1,9 @@
+# V-M11R-LEAN – m = 11 über F₂ in Lean: A₁₁ geschlossen, Abbruch vor E₁₁
+
+- **Ziel (offen):** `55 ≤ YangBounds.tensorRank (ZMod 2) 3 2 11` in Lean ohne Zusatzannahme, außerhalb der Stufen. Auftrag `erkundung/char2-allgemein/auftrag-opus-lean-m11-rest.md`, Bericht `erkundung/char2-allgemein/opus-lean-m11-rest.md`.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`):** Paket `erkundung/char2-allgemein/lean/paket-m11-rest/`. `eleven_not_A11` (kein Verfahren der Länge 54 mit zwölf Rang-zwei-Stellen, Astras Ausnahmefall r = (9,6,6) eingeschlossen) und `eleven_rank_of_noE11 : NoProfile11 (ZMod 2) profileE11 → 55 ≤ tensorRank (ZMod 2) 3 2 11`.
+- **Offenes Ziel (Lean-Aussage):** `Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11` (`M11Reduce.lean`).
+- **Woran es hängt:** E₁₁ braucht die Räume des bewegten Rahmens (J = HP₁, S = JP₁ = ker Γ, C = SP₁, H, K35a, Θ) mit ihren Dimensionen. Weiter braucht es Astras Kubikbudget bis (11, 21, 1, 1, 1) und ChatGPTs vier Schritte mit dem Test der 216 Tripel. Nichts davon steht in Lean. Grund des Abbruchs: Aufwand, kein mathematisches Hindernis gefunden. E₁₁ ist nicht begonnen.
+- **Was hilft (hergeleitet, in Lean):** Astras Schranke e_c ≤ 1 im Ausnahmefall braucht das Spaltenargument nicht. Die Kontraktion Φ(ξ)_P = Σ_i P_i ξ_{i,P} auf Z³ und Lemma Q geben allgemein 3e_c + 2w_c ≤ 2r_c (`three_mul_add_le`). Das enthält Lemma P. R1 lässt sich mit Defekten führen: b + Σ e_c ≥ 2 (S1 für U′ = Bild von σ).
+- **Technisches:** `abbrev Dsum := ∀ P, ↥(G P)` bricht die Unifikation der Instanzen für Unterräume von `Dsum` (`Pi.addCommMonoid` gegen `AddCommGroup.toAddCommMonoid`). Abhilfe: `def` mit eigenen Instanzen. Über `ZMod 2` greift für Untermoduln `AddSubgroupClass.instZModModule`; lokal mit `attribute [-instance]` abschalten. Werkzeugkette wie bei V-RB-LEAN.
+- **Runde und Datum:** Auftragsnummer `opus-lean-m11-rest`, 21.12.2026.

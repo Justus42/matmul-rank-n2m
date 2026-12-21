@@ -40,6 +40,8 @@ on:
       - "erkundung/char2-allgemein/lean/paket-k5-k7/**"
       - "erkundung/char2-allgemein/lean/paket-k6-k7-module.txt"
       - "erkundung/char2-allgemein/lean/paket-k6-k7/**"
+      - "erkundung/char2-allgemein/lean/paket-m11-rest-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-m11-rest/**"
   push:
     branches: [main]
     paths:
@@ -63,6 +65,8 @@ on:
       - "erkundung/char2-allgemein/lean/paket-k5-k7/**"
       - "erkundung/char2-allgemein/lean/paket-k6-k7-module.txt"
       - "erkundung/char2-allgemein/lean/paket-k6-k7/**"
+      - "erkundung/char2-allgemein/lean/paket-m11-rest-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-m11-rest/**"
 
 permissions:
   contents: read
@@ -78,7 +82,7 @@ jobs:
       fail-fast: false
       matrix:
         package: [paket-plus-eins, paket-lemma-f, paket-kubik, paket-f2-rest, paket-a10, paket-m11,
-                  paket-rahmenbruecke, paket-k5-k7, paket-k6-k7]
+                  paket-rahmenbruecke, paket-k5-k7, paket-k6-k7, paket-m11-rest]
         include:
           - package: paket-plus-eins
             listdir: stufe17-vorbereitung/lean
@@ -97,6 +101,8 @@ jobs:
           - package: paket-k5-k7
             listdir: char2-allgemein/lean
           - package: paket-k6-k7
+            listdir: char2-allgemein/lean
+          - package: paket-m11-rest
             listdir: char2-allgemein/lean
     runs-on: ubuntu-latest
     timeout-minutes: 120
