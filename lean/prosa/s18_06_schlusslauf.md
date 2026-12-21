@@ -227,3 +227,19 @@ Gegenüber dem Auftrag fehlt kein Lauf. Alle Läufe des Schritts 5 liegen auf `9
 - Keine Subagenten, keine Fremdmodell-Anfragen.
 - Selbst angestoßen: ein Lauf von Hand, Second run B-016. Die übrigen Läufe startete der Push des Merges.
 - Rechenblöcke: lokal keiner. Die Läufe in Actions: siehe Abschnitt 6.
+
+## 12. Nachtrag (S18-08, 21.12.2026): Läufe nach den Red-Team-Korrekturen
+
+Kopf von `stufe18` nach den Korrekturen aus der Red-Team-Runde und dem Sprach-Check: `a907fa1de0260a451e708ae390b8881eee291faa`, der Merge von Pull Request 1847. Gegenüber `9a61d1eb` sind dort nur `lean/palomarRankNine/formalization.yaml`, `lean/palomarRankNine/OVERVIEW.md`, `lean/prosa/s18_06_schlusslauf.md` und `lean/prosa/s18_abhaengigkeiten.md` geändert; keine `.lean`-Datei (`git diff --stat 9a61d1eb a907fa1 -- '*.lean'` ist leer).
+
+| Workflow | Lauf | Job | Ergebnis |
+|---|---|---|---|
+| Lean build (`lean-project.yml`) | 50787696525 | 156729803472 „Build lean/ and report axioms“ | Erfolg, 11:11–11:23 UTC |
+| Comparator (`comparator.yml`) | 50787696514 | 156729804023 „stage 18 pair“; 156729804206 „earlier pairs“; 156729803766 „stage 16 pair“; 156729804280 „stage 17 pair“ | Erfolg, alle vier Jobs, 11:11–11:40 UTC |
+| Second run (`zweitlauf.yml`) | 50787696495 | 156800901792 „Fresh build, lean4checker, axioms“ | Erfolg, 13:14–15:25 UTC |
+| Second run B-016 (`zweitlauf-b016.yml`, von Hand) | 50787760314 | 156730035098 „Check fresh statement file“ | Erfolg, 11:11–11:14 UTC |
+
+- **Axiome:** Der Lean build meldet für `MatMulRank.rank_three_two_nine_eq_45_all` wie auf `9a61d1eb` die Axiome `propext`, `Classical.choice` und `Quot.sound`.
+- **Wartezeit des Second run:** Er stand wegen der Concurrency-Gruppe bis 13:14 UTC auf „pending“, hinter dem Second run auf dem vorigen Kopf `24c356fd` (Lauf 50768430753, Erfolg). Er lief auf `a907fa1`.
+- **`leanchecker --fresh` auf `SolutionRankNine`:** 28 min 50 s (14:56:36–15:25:26 UTC) bei einer Grenze von 30 Minuten je Schritt; vergleiche Abschnitt 10, Punkt 4. Den Workflow habe ich nicht geändert.
+- **Läufe auf `24c356fd`:** Die Läufe auf dem Kopf nach Pull Request 1838 sind hier nicht als Schlusslauf eingetragen, weil danach noch die Sprachfassung des Abstracts in der YAML folgte (Pull Request 1847).
