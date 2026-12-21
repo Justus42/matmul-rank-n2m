@@ -10566,3 +10566,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertvierundvierzigster Teil: binärer Abschluss bei m = 17 (Dot); Auftrag zur Gegenlesung (Fable)
+
+- **Abgelegt:** Dot `erkundung/char2-allgemein/chatgpt-m17-f2-abschluss.md` (Upload, ohne Auftragsdatei) mit Prüfer unter `chatgpt-m17-f2-abschluss/`. Behauptet: Fano-Kubik-Lemma 3s − w ≤ u_S ≤ g + 2d schließt M17a, M17b und M17c aus, also R über F₂ gleich 84 bei m = 17, bedingt auf übernommene Eingänge.
+- **Nachgerechnet:** `schlusspruefer.py`, Ausgabe zeichengleich.
+- **Vergeben, Claude Code (Fable, Effort high):** `erkundung/char2-allgemein/auftrag-fable-gegenlesung-m17-abschluss.md`, mit Gegenprobe des Lemmas an echten binären Verfahren.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
