@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **877.**, der nächste der **878.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **878.**, der nächste der **879.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -351,3 +351,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 12:25:** Dot C₁₂ Nr. 1 drei Rahmen: fällt (erweiterter Moment, 216/216 Rang 3), nicht gegengelesen. Nächster Dot-Auftrag: Nr. 1 Rest (Dreieratom, verschiedene Nullfarben höheren Grades). LOG-Teil 875 (vergeben), nächster der 876.
 - **21.12., 13:00:** Opus #1842 (Nr. 7/8: Lücke A1, offen jetzt IIa TRIPLE) und #1844 (Lean m = 11, Teilziel) abgelegt. Vergeben: Opus A1 + IIa, Opus Rahmenbrücke K3/K4. Stufe 18: Läufe auf stufe18 24c356fd: Build, Comparator, B-016 grün, Second run wartet. LOG-Teil 876 (vergeben), nächster der 877.
 - **21.12., 13:20:** Fable-Sprach-Check zurück (7 Vorschläge, Entscheidung Justus offen; Nacharbeit wartet). Dot Nr. 1 Rest: Nr. 1 ganz ausgeschlossen (vermutet). Vergeben: Opus Gegenlesung Nr. 1, Dot Nr. 2 Grad 2. LOG-Teil 877 (vergeben), nächster der 878.
+- **21.12., 13:50:** Dot Nr. 2 Grad 2 (Nr. 2 ganz), Opus #1849 (A1 zu, IIa-3 offen), Opus #1850 (Rahmenbrücke K3/K4 in Lean) abgelegt. Vergeben: Dot IIa-3, Opus Lean K5–K7. In C₁₂ offen nur noch Nr. 7 IIa-3 (+ IIb-Nebenbefund); alles ungegengelesen außer Teilen von Nr. 7/8. LOG-Teil 878 (vergeben), nächster der 879.
