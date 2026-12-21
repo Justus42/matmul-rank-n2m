@@ -10790,3 +10790,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (neu f2-3217-lean-84, c12-atomreste-f2; Hinweis bei f2-steigung-39-8), Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfundsechzigster Teil: Aufträge zu den binären Lücken
+
+- **Anlass:** Justus im Begleitchat (21.12.2026, 05:52): Der F₂-Strang ist noch nicht einreichungsbereit, die Lücken sollen vorher geschlossen werden.
+- **Lücken laut `erkundung/stand.yml`:** m = 10, 11 exakt nur in Prosa; m = 12 offen bis auf C₁₂; m = 13, 14, 15 Restlisten an den kritischen Längen.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/char2-allgemein/auftrag-opus-lean-f2-restprofile.md`. Restprofil-Sätze m = 10 bis 15 in Lean, dann A₁₀.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-gegenlesung-c12-lift-atome.md` (Gegenlesung) und `erkundung/a10-a12/auftrag-antigravity-c12-nr7-nr8.md` (Nr. 8 und Nr. 7 Rang 3).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

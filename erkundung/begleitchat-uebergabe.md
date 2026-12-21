@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **864.**, der nächste der **865.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **865.**, der nächste der **866.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -333,3 +333,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 06:00:** Workflow erkundung-n2n.yml: die fünf veralteten Pakete aus der Matrix genommen (Ja von Justus 04:41). Aufträge: Opus m = 17 in Lean, Opus C₁₂-Lauf j = 1, Helium Gegenlesung Dot C₁₂-Restfälle. LOG-Teil 862 (vergeben), nächster der 863.
 - **21.12., 06:20:** Opus #1809 (C₁₂ j = 1: Lücke geschlossen), Helium #1810 (Dots Restfälle tragen) und Dot C₁₂ Nr. 2 Einzelatom Grad eins (fällt) abgelegt. Lean-Lauf auf main nach #1808 grün. C₁₂ offen: Nr. 1, 2 (Grad zwei, Dreieratom), 7 (Rang 3), 8. LOG-Teil 863 (vergeben), nächster der 864.
 - **21.12., 06:55:** Opus #1811 (84 ≤ tensorRank (ZMod 2) 3 2 17, binary_slope 39m ≤ 8r, Actions grün) und Dot C₁₂-Atomreste (Nr. 1 zwei Einzelatome, Nr. 2 Dreieratom Grad eins) abgelegt; Dots Lift vollständig neu gelaufen (Ergebnis gleich, Shard-Dateien aus anderer Fassung). LOG-Teil 864 (vergeben), nächster der 865.
+- **21.12., 07:05:** Justus: F₂ noch nicht einreichungsbereit, Lücken vorher schließen. Aufträge: Opus Lean-Restprofile m = 10 bis 15 und A₁₀; Helium Gegenlesung Dot Lift/Atomreste; Helium C₁₂ Nr. 8 und Nr. 7 Rang 3. Dot behält Nr. 1 und 2. Offene F₂-Lücken: m = 10, 11 nur Prosa; m = 12 C₁₂; m = 13 bis 15 Restlisten. LOG-Teil 865 (vergeben), nächster der 866.
