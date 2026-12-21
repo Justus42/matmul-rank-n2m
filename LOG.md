@@ -10758,3 +10758,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiundsechzigster Teil: Workflow-Pflege und drei Aufträge
+
+- **Geändert (Workflow):** `.github/workflows/erkundung-n2n.yml`. Die Pakete paket-quadrat, paket-rechteck, paket-n4, paket-425 und paket-stapleton sind aus Matrix und Auslösepfaden genommen; ihre Dateien liegen inzwischen verändert im Hauptbaum, das Kopieren schlug deshalb fehl. Die Dateien bleiben im Repo. Kopfkommentar entsprechend. Ausdrückliches Ja von Justus im Begleitchat (21.12.2026, 04:41).
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/char2-allgemein/auftrag-opus-lean-m17.md`. Kubik-Lemma in Lean, Länge 83 bei binärem ⟨3,2,17⟩, Abgleich-Notiz.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/a10-a12/auftrag-opus-c12-j1-lauf.md`. Heliums Lücke bei j = 1 als endlicher Lauf.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-gegenlesung-c12-restfaelle.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

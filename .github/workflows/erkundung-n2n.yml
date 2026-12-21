@@ -1,9 +1,12 @@
-# Build the Lean packages under erkundung/n2n/lean/ (paket-quadrat, paket-rechteck, paket-n4,
-# paket-425), erkundung/format-npm/lean/ (paket-stapleton) and
-# erkundung/stufe17-vorbereitung/lean/ (paket-plus-eins).
+# Build the Lean packages under erkundung/stufe17-vorbereitung/lean/ (paket-plus-eins) and
+# erkundung/char2-allgemein/lean/ (paket-lemma-f). The earlier packages paket-quadrat,
+# paket-rechteck, paket-n4, paket-425 (erkundung/n2n/lean/) and paket-stapleton
+# (erkundung/format-npm/lean/) were removed from the matrix on 2026-12-21: their files now
+# lie, in changed form, in lean/YangBounds/, so staging them fails by design. Their files
+# stay in the repository unchanged.
 #
 # For each package (matrix entry), the files named in erkundung/<listdir>/<package>-module.txt
-# (listdir n2n/lean unless the matrix entry sets another one) are copied into
+# are copied into
 # lean/YangBounds/ of the runner's checkout (never over a differing file) and built with
 # `lake build` for exactly the listed modules. The run fails on a build error, on any
 # "declaration uses 'sorry'" warning in the listed modules and if a theorem of these modules
@@ -19,16 +22,6 @@ on:
     paths:
       - ".github/workflows/erkundung-n2n.yml"
       - ".github/scripts/erkundung_pakete.py"
-      - "erkundung/n2n/lean/paket-quadrat-module.txt"
-      - "erkundung/n2n/lean/paket-quadrat/**"
-      - "erkundung/n2n/lean/paket-rechteck-module.txt"
-      - "erkundung/n2n/lean/paket-rechteck/**"
-      - "erkundung/n2n/lean/paket-n4-module.txt"
-      - "erkundung/n2n/lean/paket-n4/**"
-      - "erkundung/n2n/lean/paket-425-module.txt"
-      - "erkundung/n2n/lean/paket-425/**"
-      - "erkundung/format-npm/lean/paket-stapleton-module.txt"
-      - "erkundung/format-npm/lean/paket-stapleton/**"
       - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins-module.txt"
       - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins/**"
       - "erkundung/char2-allgemein/lean/paket-lemma-f-module.txt"
@@ -38,16 +31,6 @@ on:
     paths:
       - ".github/workflows/erkundung-n2n.yml"
       - ".github/scripts/erkundung_pakete.py"
-      - "erkundung/n2n/lean/paket-quadrat-module.txt"
-      - "erkundung/n2n/lean/paket-quadrat/**"
-      - "erkundung/n2n/lean/paket-rechteck-module.txt"
-      - "erkundung/n2n/lean/paket-rechteck/**"
-      - "erkundung/n2n/lean/paket-n4-module.txt"
-      - "erkundung/n2n/lean/paket-n4/**"
-      - "erkundung/n2n/lean/paket-425-module.txt"
-      - "erkundung/n2n/lean/paket-425/**"
-      - "erkundung/format-npm/lean/paket-stapleton-module.txt"
-      - "erkundung/format-npm/lean/paket-stapleton/**"
       - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins-module.txt"
       - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins/**"
       - "erkundung/char2-allgemein/lean/paket-lemma-f-module.txt"
@@ -66,10 +49,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [paket-quadrat, paket-rechteck, paket-n4, paket-425, paket-stapleton, paket-plus-eins, paket-lemma-f]
+        package: [paket-plus-eins, paket-lemma-f]
         include:
-          - package: paket-stapleton
-            listdir: format-npm/lean
           - package: paket-plus-eins
             listdir: stufe17-vorbereitung/lean
           - package: paket-lemma-f
