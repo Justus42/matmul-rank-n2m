@@ -804,3 +804,27 @@ Auftrag `auftrag-chatgpt-c12-nr1-rest.md`. Programme unter `chatgpt-c12-nr1-rest
 **Nachgerechnet (Begleitchat).** `SHA256SUMS` stimmt; `run.sh` (mit `PYTHONPATH` auf den Ordner, weil `example.py` `bit.py` importiert) läuft durch: „Alle vier Ausgaben stimmen.“ (local, projection, bit, h3).
 
 **Einordnung.** Nr. 1 steht vollständig, vermutet. Neu und tragend sind der Gradfilter (§2) und das Rangbudget s − 4 (§4), dazu der Einrahmenfall. Gebündelte Gegenlesung aller vier Nr.-1-Berichte an Opus vergeben (`auftrag-opus-gegenlesung-c12-nr1.md`). Offen in C₁₂: Nr. 2 Grad zwei (an Dot), Nr. 7 IIa TRIPLE und Lücke A1 (an Opus).
+
+## Dot: `chatgpt-c12-nr2-grad2.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-c12-nr2-grad2.md`. Programme unter `chatgpt-c12-nr2-grad2/`, Lauf in `begleitchat-lauf-c12-nr2-grad2.txt`.
+
+**Ergebnis (übernommen).** Gradfilter aus Nr. 1 auf u = 1 erweitert: Beide rohen Fehler tragen dieselbe binäre U-Koordinate (R = g₁G + v_*D, W = g₂G + v_*E). Grad zwei zwingt G = e₁ + z e₂ mit P = e₃. Vollständige lokale Aufzählung aller 4096 Rohtupel und 42 Rahmen: Einzelatom 2774 realisierbare Tupel, keines besteht alle drei Trägertests; Dreieratom 3556, keines besteht alle sieben. Mit den Grad-eins-Ausschlüssen bleibt in Nr. 2 kein Atomfall. Moment und H-Kanalbudget werden nicht gebraucht; Dot weist darauf hin, dass das exakte Budget aus Nr. 1 bei 16 Ω-Stellen nicht ohne Zusatz gilt.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (mit `PYTHONPATH` auf den Ordner): Ausgabe zeichengleich; Kreuztest und Gleichungstest stimmen für alle 4096 Tupel.
+
+**Einordnung.** Nr. 2 ganz ausgeschlossen, vermutet; kurzer, rein lokaler Schluss aus dem Nichtannullator-Lemma für ganz S. Gegenlesen zusammen mit Nr. 1.
+
+## Opus, Pull Request 1849: `opus-c12-nr7-a1.md` (21.12.2026)
+
+Auftrag `auftrag-opus-c12-nr7-a1.md`. Programme unter `opus-c12-nr7-a1/`.
+
+**Ergebnis (übernommen).**
+- Lücke A1 schließt: Jede Quadrik, die g₀ bzw. j₀ annulliert, liegt in E·P₁; damit μ = 0 und q = 0. Trägt sich auf die übernommenen formalen Budgets aus `chatgpt-c12-f2-e11-hebel.md` §3 (Ü2, Ü3).
+- IIa-Normalformen: IIa-1 und IIa-2 bestätigt, dazu ein **neues Modell IIa-3** (r₄ = Y₀ + Y₁ + Y₂, p = (E′, 0, 0), s = (0, Y₁, Y₂)), das Helium nicht aufgezählt hat.
+- IIa-1 und IIa-2 fallen (TRIPLE und SINGLE) am Projektionstest (Y₀ + Y₁, j₀) bzw. (Y₁, j₀), ohne Lift; vermutet.
+- **IIa-3 offen.** Nebenbefund: Unter IIb gibt es eine dritte Bahn mit rk(p|_{E′}) = 0, für die Heliums Begründung rk = 2 nicht trägt; nicht verfolgt.
+
+**Nachgerechnet (Begleitchat).** Alle sieben Programme ausgeführt (`python3`, mit `PYTHONPATH` auf den Ordner); alle Ausgaben zeichengleich.
+
+**Einordnung.** In C₁₂ bleibt nach den Berichten (alle ungegengelesen) genau Nr. 7 IIa-3, dazu die dritte IIb-Bahn. Beides an Dot (`auftrag-chatgpt-c12-nr7-iia3.md`). Opus' eigene Ausschlüsse in Nr. 7 brauchen einen anderen Gegenleser.

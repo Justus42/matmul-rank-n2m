@@ -1,0 +1,24 @@
+IIa-1 (r4 = Y2):
+    C1 frames (alpha|beta): ['111|001'], Y1(A) on C1: ['s']; Typ-0 frames: 0
+    L = Y0    (L(A), j0(Q)) by colour: C1: [('s', 't')]; C2: [('t', 's')]
+               TRIPLE: ok, SINGLE l=s: ok, SINGLE l=t: ok, SINGLE l=s+t: ok
+    L = Y1    (L(A), j0(Q)) by colour: C1: [('s', 't')]; C2: [('0', 's'), ('s', 's'), ('s+t', 's'), ('t', 's')]
+               TRIPLE: ok, SINGLE l=s: ok, SINGLE l=t: ok, SINGLE l=s+t: ok
+    L = Y0+Y1 (L(A), j0(Q)) by colour: C1: [('0', 't')]; C2: [('0', 's'), ('s', 's'), ('s+t', 's'), ('t', 's')]
+               TRIPLE: FAILS, SINGLE l=s: FAILS, SINGLE l=t: FAILS, SINGLE l=s+t: FAILS
+IIa-2 (r4 = Y0+Y2):
+    C1 frames (alpha|beta): ['100|001'], Y1(A) on C1: ['0']; Typ-0 frames: 0
+    L = Y0    (L(A), j0(Q)) by colour: C1: [('s', 't')]; C2: [('t', 's')]
+               TRIPLE: ok, SINGLE l=s: ok, SINGLE l=t: ok, SINGLE l=s+t: ok
+    L = Y1    (L(A), j0(Q)) by colour: C1: [('0', 't')]; C2: [('0', 's'), ('s', 's'), ('s+t', 's'), ('t', 's')]
+               TRIPLE: FAILS, SINGLE l=s: FAILS, SINGLE l=t: FAILS, SINGLE l=s+t: FAILS
+    L = Y0+Y1 (L(A), j0(Q)) by colour: C1: [('s', 't')]; C2: [('0', 's'), ('s', 's'), ('s+t', 's'), ('t', 's')]
+               TRIPLE: ok, SINGLE l=s: ok, SINGLE l=t: ok, SINGLE l=s+t: ok
+IIa-3 (r4 = Y0+Y1+Y2):
+    C1 frames (alpha|beta): ['100|001', '111|001'], Y1(A) on C1: ['0', 's']; Typ-0 frames: 2
+    L = Y0    (L(A), j0(Q)) by colour: C1: [('s', 't')]; C2: [('t', 's')]; T0: [('0', 's+t'), ('0', 't')]
+               TRIPLE: ok, SINGLE l=s: ok, SINGLE l=t: ok, SINGLE l=s+t: ok
+    L = Y1    (L(A), j0(Q)) by colour: C1: [('0', 't'), ('s', 't')]; C2: [('0', 's'), ('s', 's'), ('s+t', 's'), ('t', 's')]; T0: [('s', 's+t'), ('s', 't')]
+               TRIPLE: ok, SINGLE l=s: ok, SINGLE l=t: ok, SINGLE l=s+t: ok
+    L = Y0+Y1 (L(A), j0(Q)) by colour: C1: [('0', 't'), ('s', 't')]; C2: [('0', 's'), ('s', 's'), ('s+t', 's'), ('t', 's')]; T0: [('s', 's+t'), ('s', 't')]
+               TRIPLE: ok, SINGLE l=s: ok, SINGLE l=t: ok, SINGLE l=s+t: ok

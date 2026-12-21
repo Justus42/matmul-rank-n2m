@@ -1,0 +1,36 @@
+== (a) normal forms ==
+  IIa-1: r4 = Y2, p = (Y1+Y2, 0, 0), s = (0, Y0, Y1)  N1-N4: True
+      canonical form = (((0, 0, 0), (0, 0, 0), (0, 1, 1)), ((0, 1, 0), (1, 0, 0), (0, 0, 0)))
+      F0 = <f>, f = [1, 0, z, z];  f.L' coefficients (Y0,Y1,Y2) = [0, 1, 1]
+      R'(P): P0:['z', '0', '1', '0'], Q1:['z', '0', '0', '1'], Q2:['0', '0', '1', '1'], R1:['0', '1', '0', '0'], R2:['0', '1', '1', '1'], X1:['z', '1', '1', '0'], X2:['z', '1', '0', '1']
+  IIa-2: r4 = Y0+Y2, p = (Y1+Y2, 0, 0), s = (0, Y0, Y1)  N1-N4: True
+      canonical form = (((0, 0, 0), (0, 0, 0), (0, 1, 1)), ((0, 0, 1), (0, 1, 0), (0, 0, 0)))
+      F0 = <f>, f = [1, z, z, z];  f.L' coefficients (Y0,Y1,Y2) = [0, 1, 1]
+      R'(P): P0:['z', '0', '1', '0'], Q1:['z', '0', '0', '1'], Q2:['0', '0', '1', '1'], R1:['0', '1', '0', '1'], R2:['0', '1', '1', '0'], X1:['z', '1', '1', '1'], X2:['z', '1', '0', '0']
+  IIa-3: r4 = Y0+Y1+Y2, p = (Y1+Y2, 0, 0), s = (0, Y1, Y2)  N1-N4: True
+      canonical form = (((0, 0, 0), (0, 0, 0), (0, 1, 1)), ((0, 0, 1), (0, 1, 0), (0, 0, 0)))
+      F0 = <f>, f = [1, z, z, 0];  f.L' coefficients (Y0,Y1,Y2) = [0, 1, 1]
+      R'(P): P0:['z', '1', '0', '1'], Q1:['z', '0', '1', '1'], Q2:['0', '1', '1', '0'], R1:['0', '0', '0', '1'], R2:['0', '1', '1', '1'], X1:['z', '1', '0', '0'], X2:['z', '0', '1', '0']
+
+== (b) frames, (c) projection test (L, j0) ==
+  IIa-1 (r4 = Y2): common kappa = [1+z]
+    C1: 2 frames, (r4(A), E'(A)) = [('s+t', 's+t'), ('s+t', 't')]
+    C2: 12 frames, (r4(A), E'(A)) = [('0', 's'), ('0', 's+t'), ('s', '0'), ('s', 's'), ('s', 's+t'), ('s', 't'), ('s+t', '0'), ('s+t', 's'), ('s+t', 's+t'), ('s+t', 't'), ('t', 's'), ('t', 's+t')]
+    Typ-0 frames (Y0(A) = 0, j0 != 0, U_F = 0): 2
+    projection (L = Y0, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y1, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y0+Y1, j0): m=s:ok, m=t:ok, m=s+t:ok
+  IIa-2 (r4 = Y0+Y2): common kappa = [1+z]
+    C1: 2 frames, (r4(A), E'(A)) = [('s+t', 's+t'), ('s+t', 't')]
+    C2: 12 frames, (r4(A), E'(A)) = [('0', 's'), ('0', 's+t'), ('s', '0'), ('s', 's'), ('s', 's+t'), ('s', 't'), ('s+t', '0'), ('s+t', 's'), ('s+t', 's+t'), ('s+t', 't'), ('t', 's'), ('t', 's+t')]
+    Typ-0 frames (Y0(A) = 0, j0 != 0, U_F = 0): 2
+    projection (L = Y0, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y1, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y0+Y1, j0): m=s:ok, m=t:ok, m=s+t:ok
+  IIa-3 (r4 = Y0+Y1+Y2): common kappa = [1+z]
+    C1: 2 frames, (r4(A), E'(A)) = [('s+t', 't'), ('s+t', 't')]
+    C2: 12 frames, (r4(A), E'(A)) = [('0', 't'), ('0', 't'), ('s', 's+t'), ('s', 's+t'), ('s', 's+t'), ('s', 's+t'), ('s+t', 's'), ('s+t', 's'), ('s+t', 's'), ('s+t', 's'), ('t', '0'), ('t', '0')]
+    Typ-0 frames (Y0(A) = 0, j0 != 0, U_F = 0): 2
+    projection (L = Y0, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y1, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y0+Y1, j0): m=s:ok, m=t:ok, m=s+t:ok

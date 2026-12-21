@@ -10971,3 +10971,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertachtundsiebzigster Teil: C₁₂ Nr. 2, Lücke A1, Rahmenbrücke in Lean
+
+- **Abgelegt (Upload):** Dot `erkundung/a10-a12/chatgpt-c12-nr2-grad2.md` mit Programmen: Nr. 2 in Grad zwei fällt, damit Nr. 2 ganz, vermutet.
+- **Abgelegt (Pull Request 1849, enthalten):** Opus `erkundung/a10-a12/opus-c12-nr7-a1.md`: Lücke A1 schließt; IIa-1, IIa-2 fallen; neues Modell IIa-3 offen; Nebenbefund zu IIb.
+- **Abgelegt (Pull Request 1850, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-rahmenbruecke.md` mit `paket-rahmenbruecke`: K3/K4 in Lean allgemein in m; m = 10 auf `RestA10` zurückgeführt. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Nachgerechnet:** Dots `run.sh`; Opus' sieben Programme zu A1/IIa; alle Ausgaben gleich. Actions für `paket-rahmenbruecke` bei Ablage noch nicht fertig.
+- **Zurück:** `chatgpt-c12-nr2-grad2`, `opus-c12-nr7-a1`, `opus-lean-rahmenbruecke`.
+- **Vergeben:** Dot `chatgpt-c12-nr7-iia3` (IIa-3 und dritte IIb-Bahn); Opus `opus-lean-k5-k7` (RestA10 in Lean).
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

@@ -24,3 +24,13 @@
   2. **`III TRIPLE` (`c_λ = 0, β ∈ {Y₁, Y₀+Y₁}`):** ein Modell bis auf `M(x₀,x₁,x₂) = (x₀, x₁+x₀, x₂+x₀)`, `s′ = (Y₀+Y₂, Y₂, E′)`, `E′ · T₅ = 0`, `β · T₅ = s′ · T + j₀`.
 - **Was fehlt:** Ein vollständiger 12-dimensionaler Lift in `W = W₀ ⊕ ⟨w₀⟩` (inkl. der zwölften Koordinate `w₀` bzw. `g`), die explizite Kompatibilität der drei Produkte `(Q₁, Q₂, Q₃)` des Dreier-Defektatoms bei `P₀` (`P₀ ⊗ R`-Relation in der vierten Koordinate und `T₅(Q_c)` am Punkt `P₀`) sowie der volle 36-dimensionale Brent-Ausgangsrang auf `20` guten Paaren, `3` Dreier-Produkten und `16` `Ω`-Produkten.
 
+
+## Fortsetzung `opus-c12-nr7-a1` (21.12.2026)
+
+- **Lücke A1, Weg über die Rahmenzählung (gescheitert, nachgerechnet in [`a1_kegelschnitt.txt`](../erkundung/a10-a12/opus-c12-nr7-a1/a1_kegelschnitt.txt)):** Ich habe alle Quadriken `Y₀ℓ + μY₁Y₂` mit `μ ≠ 0` gegen die 24 Farbrahmen aufgezählt. Es bleiben 612 maximale Rahmenmengen mit beiden Farben, bis zu acht Rahmen groß. Ohne Kenntnis der Rahmen auf `supp(U)` schließt dieser Weg nicht.
+- **Lücke A1, formaler Weg (hergeleitet in [`opus-c12-nr7-a1.md`](../erkundung/a10-a12/opus-c12-nr7-a1.md) §1.2):** Er benutzt die übernommenen Kerne in den Graden 2 und 3 aus `chatgpt-c12-f2-e11-hebel.md` §3. Damit liegt jede annullierende Quadrik in `E·P₁`, und `q = 0` folgt. Der Weg ist nicht gescheitert. Er steht hier nur, damit klar ist, dass die Rahmenzählung unnötig ist.
+- **IIa:**
+  - Die Normalformen habe ich nachgerechnet und dabei ein drittes Modell `IIa-3` gefunden: `r₄ = Y₀+Y₁+Y₂`.
+  - `IIa-1` und `IIa-2` fallen am Projektionstest `(L, j₀)` (vermutet).
+  - **Woran der Ausschluss von `IIa-3` scheiterte:** Es besteht den κ-Test. Es besteht den Projektionstest `(L, j₀)` mit `m = s`, weil es zwei Farbe-1-Rahmen mit `Y₁(A) ∈ {0, s}` und zwei Typ-0-Rahmen hat. Es besteht auch den allgemeinen Projektionstest über `span(T_j, T₅)`; dort tragen bei konservativem Y-Träger nur drei Paare.
+- **Was fehlt:** ein Lift für `IIa-3` mit `r₄(P₀) = 1`, der nur notwendige Filter benutzt.

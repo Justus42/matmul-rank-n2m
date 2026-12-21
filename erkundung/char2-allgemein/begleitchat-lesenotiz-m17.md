@@ -286,3 +286,13 @@ Auftrag `auftrag-opus-lean-m11.md`. Abbruch nach der Abbruchregel; 55 ≤ tensor
 **Geprüft am Pull Request (Begleitchat).** Actions: alle sechs Pakete grün, darunter `paket-m11`. Workflow: ein Matrixeintrag.
 
 **Einordnung.** m = 10 und m = 11 hängen in Lean an derselben Stelle: der Rahmenbrücke (K3/K4), also der Übertragung zwischen bewegtem Rahmen und binärem Verfahren. Ein gemeinsamer Auftrag dafür öffnet beide. E₁₁ in Lean ist ein eigener, größerer Brocken.
+
+## Opus, Pull Request 1850: `opus-lean-rahmenbruecke.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-rahmenbruecke.md`. Ziel erreicht.
+
+**Ergebnis (übernommen).** Paket `paket-rahmenbruecke` (drei neue Module, 934 Sätze im Achsen-Scan, keine nicht-standard Axiome): K3 und K4 allgemein in m (6m ≤ |Ω| + r; |Ω| + r ≤ 6m + 4g + 4d; bei g = d = 0 Gleichheit und alle Rechtswerte ≠ 0), mit Rückübertragung vom bewegten Rahmen auf F₂. Folgen: Jedes Verfahren der Länge 49 für ⟨3,2,10⟩ über ZMod 2 hat genau elf Rang-zwei-Stellen mit Rechtswerten ≠ 0; `ten_rank_of_rest` führt 50 ≤ R auf `RestA10` zurück ((L), `PointS1`, zwei Relationen). Bei m = 11 dasselbe für A₁₁, dazu der Ausschluss von E₁₁.
+
+**Geprüft am Pull Request (Begleitchat).** Lokaler Bau laut Bericht ohne `sorry`; Actions zum Zeitpunkt der Ablage noch nicht fertig (`paket-a10` grün, übrige laufen). Workflow: ein Matrixeintrag samt Pfaden.
+
+**Einordnung.** Der gemeinsame Engpass ist geschlossen. Für m = 10 bleiben in Lean K5 bis K7 (Auftrag `auftrag-opus-lean-k5-k7.md`), für m = 11 dieselben plus E₁₁.
