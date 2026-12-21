@@ -11104,3 +11104,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (`a13-f2-abstieg` gegengelesen), Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthunderteinundneunzigster Teil: 13.3 bei π′ = 1 eingeengt, Brücke des bewegten Rahmens in Lean
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-eins.md` mit Programmen unter `chatgpt-13-3-pi-eins/`: bei π′ = 1 fallen θ = 2 und κ₀ ≤ 8; drei Blätter bei θ = 1 offen.
+- **Abgelegt (Pull Request 1873, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-e11-bruecke.md` mit `paket-e11-bruecke`: Brücke zum Hauptbaum, Rahmendaten von E₁₁, Kubikbudget ohne Teil (c). Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Nachgerechnet:** Dots `run.sh --kontrolle`, gleich bis auf eine dokumentiert weggelassene Beispielzeile. Actions am Pull Request: alle zwölf Erkundungspakete grün.
+- **Zurück:** `chatgpt-13-3-pi-eins`, `opus-lean-e11-bruecke`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-eins-rest`; Opus `opus-lean-e11-kubik`.
+- **Stufe 18 (zur Kenntnis):** Second run auf `a907fa1d` grün (Lauf 50787696495); die Nacharbeit hat die Pull Requests 1875 (an `stufe18`) und 1876 (an `main`) geöffnet, Lauf- und Job-Nummern vom Begleitchat gegen die Actions-Daten abgeglichen.
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

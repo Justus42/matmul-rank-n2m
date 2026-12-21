@@ -1,0 +1,57 @@
+Traeger der Einrelation = 2 Punktmaximum = 4 Histogramm: {4: 21}
+Traeger der Einrelation = 3 Punktmaximum = 3 Histogramm: {2: 126, 3: 91}
+Traeger der Einrelation = 4 Punktmaximum = 2 Histogramm: {1: 273, 2: 441}
+Traeger der Einrelation = 5 Punktmaximum = 2 Histogramm: {1: 735, 2: 315}
+Traeger der Einrelation = 6 Punktmaximum = 2 Histogramm: {1: 595, 2: 126}
+Traeger der Einrelation = 7 Punktmaximum = 2 Histogramm: {1: 175, 2: 21}
+Linien=1 Lastbahnen=  1 Querfenster=  0
+Linien=2 Lastbahnen=  5 Querfenster=  0
+Linien=3 Lastbahnen= 20 Querfenster=  0
+Linien=4 Lastbahnen= 42 Querfenster=  9
+Linien=5 Lastbahnen= 43 Querfenster= 21
+Linien=6 Lastbahnen= 18 Querfenster= 15
+Linien=7 Lastbahnen=  7 Querfenster=  6
+kleinste Last mit Zeugen fuer das Zaehlmodell: (4, (0, 0, 0, 1, 3, 3, 4), (0, 0, 3, 0, 3, 1, 2))
+Geradenreihenfolge: [(1, 2, 3), (1, 4, 5), (1, 6, 7), (2, 4, 6), (2, 5, 7), (3, 4, 7), (3, 5, 6)]
+kappa=11 theta=1 Start=   6 Querkanal=   6 Punktzahl=   2
+  (6, 7, 11) ((0, 1, 1),)
+  (6, 8, 10) ()
+  (6, 9, 9) ()
+  (7, 7, 10) ()
+  (7, 8, 9) ((None, 0, 1), (None, 0, 2))
+  (8, 8, 8) ()
+kappa=11 theta=2 Start=   6 Querkanal=   4 Punktzahl=   0
+  (6, 7, 11) ()
+  (6, 8, 10) ()
+  (6, 9, 9) ()
+  (7, 7, 10) ()
+  (7, 8, 9) ()
+  (8, 8, 8) ()
+kappa=10 theta=1 Start= 127 Querkanal= 108 Punktzahl=  52
+  kleinste Zeile: (10, 1, (5, 7, 7), (6, 7, 11), ((0, 1, 1),))
+kappa=10 theta=2 Start= 127 Querkanal=  76 Punktzahl=   0
+  kleinste Zeile: keine
+kappa= 9 theta=1 Start= 321 Querkanal= 252 Punktzahl=  35
+kappa= 9 theta=2 Start= 321 Querkanal=  17 Punktzahl=   0
+kappa= 8 theta=1 Start= 715 Querkanal= 202 Punktzahl=   0
+kappa= 8 theta=2 Start= 715 Querkanal=  38 Punktzahl=   0
+kappa= 7 theta=1 Start= 875 Querkanal= 203 Punktzahl=   0
+kappa= 7 theta=2 Start= 875 Querkanal=  29 Punktzahl=   0
+kappa= 6 theta=1 Start=1134 Querkanal= 154 Punktzahl=   0
+kappa= 6 theta=2 Start=1134 Querkanal=  22 Punktzahl=   0
+kappa= 5 theta=1 Start=1001 Querkanal=  91 Punktzahl=   0
+kappa= 5 theta=2 Start=1001 Querkanal=  13 Punktzahl=   0
+kappa= 4 theta=1 Start= 904 Querkanal=  56 Punktzahl=   0
+kappa= 4 theta=2 Start= 904 Querkanal=   8 Punktzahl=   0
+kappa= 3 theta=1 Start= 596 Querkanal=  28 Punktzahl=   0
+kappa= 3 theta=2 Start= 596 Querkanal=   4 Punktzahl=   0
+kappa= 2 theta=1 Start= 400 Querkanal=  14 Punktzahl=   0
+kappa= 2 theta=2 Start= 400 Querkanal=   2 Punktzahl=   0
+kappa= 1 theta=1 Start= 253 Querkanal=   7 Punktzahl=   0
+kappa= 1 theta=2 Start= 253 Querkanal=   1 Punktzahl=   0
+kappa= 0 theta=1 Start= 325 Querkanal=   7 Punktzahl=   0
+kappa= 0 theta=2 Start= 325 Querkanal=   1 Punktzahl=   0
+
+Protokoll des zusätzlich ausgeführten Kontrolllaufs, ohne die erste Beispielzeile des Farbzählers:
+Last 0001334: 2370816 Rahmenmultimengen, 632 mit 632 q-Budgets
+Budgets 632, Lokalkerne 567360, Eichfilter 94176, direkt und elf Kreuze 71040, Querfenster 71040, exakte Querdefizite 61344, transverse Schnittblaetter 0, aktiv 0
