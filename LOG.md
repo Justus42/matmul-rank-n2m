@@ -11094,3 +11094,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertneunzigster Teil: straffe Kette gegengelesen, Paarzahl für 13.3
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-straffe-kette-13-3.md` mit Programmen unter `chatgpt-straffe-kette-13-3/`. Teil 1: Opus' straffe Kette trägt mit Präzisierungen; 13.1, 13.2 und der Zweig θ = 0 fallen. Teil 2: mindestens 20 Paare (1 ≤ π′ ≤ 5) und κ₀ ≤ 11 im Zweig g = 0, θ ≥ 1; 13.3 nicht ausgeschlossen.
+- **Nachgerechnet:** Dots `run.sh`, alle Ausgaben und der Lauf zeichengleich.
+- **Zurück:** `chatgpt-straffe-kette-13-3`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-eins`, mit Dots Hinweis auf einen Griesmer-Prüfstein.
+- **Nachgeführt:** `erkundung/stand.yml` (`a13-f2-abstieg` gegengelesen), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

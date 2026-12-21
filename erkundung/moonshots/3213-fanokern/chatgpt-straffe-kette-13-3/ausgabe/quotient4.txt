@@ -1,0 +1,2 @@
+left orbits=27 right reps=405
+q=4 selected=62 unique B=48 sum pair w=38158 sum active threshold=2464 full span=0 max active=0 max active omega=0 two Y same null=0 pre mix=871 passed mix=0

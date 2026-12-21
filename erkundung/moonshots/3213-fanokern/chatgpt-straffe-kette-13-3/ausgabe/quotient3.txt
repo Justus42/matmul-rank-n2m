@@ -1,0 +1,1 @@
+q=3 selected=3600 unique B=3552 sum pair w=1254948 sum active threshold=101532 full span=48 max active=4 max active omega=2 two Y same null=0 pre mix=45396 passed mix=0
