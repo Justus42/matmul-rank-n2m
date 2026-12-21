@@ -1,0 +1,14 @@
+# V-E11S-LEAN – E₁₁ über F₂ in Lean: Punktzählung mit sieben Punkten steht, die Zählung allein entscheidet keinen der beiden Fälle
+
+- **Ziel (offen):** `Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11` in Lean, außerhalb der Stufen. Siebter Abschnitt: die drei Schritte aus „Nächster Schritt“ in `opus-lean-e11-rahmenfrage.md`. Auftrag `erkundung/char2-allgemein/auftrag-opus-lean-e11-sieben.md`, Bericht `erkundung/char2-allgemein/opus-lean-e11-sieben.md`.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`):** Paket `erkundung/char2-allgemein/lean/paket-e11-sieben/`.
+  - Schritt 1 für beliebig viele Punkte: dim (W·P₁·P₁)_Y ≤ Σ_{c ∈ a(Y)} dim W_{Y_c} (`finrank_HP2_Y_le_sum`). Im Rahmen `BinaryFrame` hat a auf Y höchstens sieben Werte (`card_pts_frame`).
+  - Lokale Verluste: dim H_{Y_c} + dim Tsp(c) ≤ dim H (`local_loss`). Drei injektive Punkte mit Determinante ≠ 0 töten jede lineare Relation (`Tsp_eq_bot_of_inj3`).
+  - Für E₁₁: Fall (10, 18, 2) gibt 16 ≤ Σ_P dim H_{Y_P}, Σ_P λ_P ≤ 12, dim Tsp = 2 und keine drei injektiven Punkte in allgemeiner Lage (`k10_seven`). Fall (11, 21) gibt 19 ≤ Σ_P dim H_{Y_P}, Σ_P λ_P ≤ 9, dim Tsp = 1 (`k11_seven`). Für die Daten von `NoProfile11`: `noProfile_seven`.
+- **Gescheitert ist der Ansatz, `CrossY` oder den Fall (11, 21) allein durch Zählen zu schließen (hergeleitet, Arithmetik):** Mit sieben Punkten sind die Zählbedingungen erfüllbar. Beispiel: an allen sieben Punkten dim H_{Y_P} = 3 und λ_P = 1. Das gibt Σ = 21 ≥ 16 bzw. ≥ 19 und Σλ = 7. Im F₂-Rahmen mit vier Punkten (`paket-e11-crossy`) war 4 · 4 = 16 scharf, hier ist 7 · 4 = 28 weit darüber.
+- **Woran es hängt:** An Astras Argumenten jenseits der Zählung. Grund des Abbruchs: Rechenblöcke, kein mathematisches Hindernis gefunden. Fehlend sind (a) die Quadrikformel dim (HP₂)_Y = Σ_P dim D_P − dim ⋂ D_P, (b) „eine nichttriviale Relation hat höchstens einen projektiven Nullpunkt“ (aus K35a), (c) b ≤ 2 über die Kubiken und die Injektivität auf `Z4F`, (d) die Rang-13-Rechnung von Astra §3. Danach Astra §§4–6, deren Programmrechnungen (117 Paare in §5.1, 651 und 1834 Flachs in §6) in Lean erst einen Zuschnitt brauchen.
+- **Was hilft (hergeleitet):**
+  - Die Punktzerlegung über `Finset.image` der Werte von a statt über eine feste Punktliste. Sie braucht keine Rahmenhypothese. Der Rahmen geht nur in `card_pts_frame` ein.
+  - Die lokalen Verluste über die Auswertung `evalPt c : w ↦ Σ cᵢ wᵢ` auf `Tsp`. Das ersetzt die drei festen Punkte von `E11Crossy.Tsp_eq_bot_of_inj` durch eine Determinantenbedingung.
+- **Technisches:** `local notation` mit Argument und Projektion (`(…).map`) scheitert an `quotPrecheck`. Abhilfe: eine `def` (`Dloc`, `lam`) und Notation ohne Argument. `if_pos`/`if_neg` sind in dieser Mathlib veraltet; `simp only [h, ↓reduceIte]` nehmen. Eine Aussage mit `Finset.image` über `Fin 3 → F` braucht `open Classical in` vor dem Satz.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-sieben`, 21.12.2026.
