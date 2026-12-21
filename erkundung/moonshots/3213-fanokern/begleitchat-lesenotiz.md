@@ -380,3 +380,15 @@ Auftrag `auftrag-fable-beweisarchitektur-m13.md` mit Nachtrag (2g ≤ d + e, Aus
 **Nachgerechnet (Begleitchat).** `run.sh` (knapp acht Minuten, Eingänge aus `erkundung/` und `verfahren/`): `lauf.txt` zeichengleich, auch der zeitbegrenzte `lauf7.py`.
 
 **Einordnung.** Die straffe Kette (`opus-moonshot-a13-f2.md` §§1–2, 4) ist nicht gegengelesen; an ihr hängen 13.1, 13.2, der Zweig θ = 0 und (K5). Aufträge: Gegenlesung P0 durch Dot (`auftrag-chatgpt-gegenlesung-straffe-kette.md`), Gegenlesung P1 und P2 durch Opus (`auftrag-opus-gegenlesung-produktspann.md`). P3 bis P5 erst danach.
+
+## Opus, Pull Request 1870: `opus-gegenlesung-produktspann.md` (21.12.2026)
+
+Auftrag `auftrag-opus-gegenlesung-produktspann.md` (Fables Pakete P1, P2).
+
+**Ergebnis (übernommen).** **P1 trägt** (Satz I; Präzisierung bei n: normierungsfreie Form über drei Minoren, sonst braucht es ℓ_{v,0}(t) ≠ 0 für alle t). **P2 trägt mit Präzisierungen**: (H4) braucht Paare über einer reinen Basis von V; (H5) folgt für jedes r aus Satz 1 mit σ = 0 (Zitat von Satz 1′ zu eng); (K6) gilt nur in einer Basis mit möglichst vielen inaktiven Termen und hängt an (K5); (K8) gilt in der Paarbasis über einer reinen Basis von B, und dort ist ρ_x = π′ − 1 in jeder Basis. „13.2 und 13.3 in zwei Basen gelesen“ gilt nur für θ = 0. **Lücke: π′ ≤ 3.** Dots Paarzahl 22 gilt nur für Modulprofile; 13.3 ist (ℓ, h, k) = (12, 9, 40), ein Nichtmodulprofil in jeder Basis. Bekannt ist nur π′ ≥ 1; P4 und P5 sind damit nicht endlich. Der Abgleich der Paarbegriffe selbst trägt (β ≥ Paarzahl jeder Basis).
+
+**Teil 2 (vermutet).** Paarzahl für (12, 9, 40) aus Dots Fällen (a) bis (c); P5 und die Brücke sind eine Frage (untere Schranke für β); Tests über die Invariante κ₀ formulieren.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (eigener Code, ohne Fables Programme): Ausgaben gleich bis auf die Laufzeitangaben.
+
+**Folge.** Nachtrag in Dots laufendem Auftrag `auftrag-chatgpt-straffe-kette-13-3.md`: zuerst π′ beschränken.

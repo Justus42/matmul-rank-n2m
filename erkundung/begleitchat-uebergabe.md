@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **888.**, der nächste der **889.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **889.**, der nächste der **890.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -362,3 +362,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 16:00:** Opus #1865 (2g ≤ d + e trägt), Opus #1864 (A₁₁ in Lean, nur E₁₁ offen), Dot Typ 3000 (14.1 fällt) abgelegt. Vergeben: Opus Lean E₁₁, Dot Typ (4,0,0,1). LOG-Teil 886 (vergeben), nächster der 887.
 - **21.12., 14:45:** Fable #1867 (Beweisarchitektur m = 13, Plan P0 bis P7, 13.3 offen) abgelegt. Vergeben: Opus Gegenlesung P1/P2; abgelegt: Dot Gegenlesung straffe Kette (P0) nach Typ (4,0,0,1). LOG-Teil 887 (vergeben), nächster der 888.
 - **21.12., 15:00:** Dot Typ (4,0,0,1) abgelegt (14.2, 15.2 fallen). Dots Gegenlesung der straffen Kette ersetzt durch Auftrag chatgpt-straffe-kette-13-3 (Urteil, dann 13.3 schließen). LOG-Teil 888 (vergeben), nächster der 889.
+- **21.12., 15:20:** Opus #1870 (P1 trägt, P2 mit Präzisierungen, Lücke π′ ≤ 3) und Opus #1871 (paket-e11) abgelegt. Nachtrag an Dot (zuerst π′ beschränken). Vergeben: Opus Lean E₁₁ Brücke. LOG-Teil 889 (vergeben), nächster der 890.

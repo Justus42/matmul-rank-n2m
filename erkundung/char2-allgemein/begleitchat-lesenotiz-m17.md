@@ -372,3 +372,13 @@ Auftrag `auftrag-chatgpt-typ-4001.md`. Programme unter `chatgpt-typ-4001/` (die 
 **Nachgerechnet (Begleitchat).** `run.sh`: beide Ausgaben gleich den beigelegten Referenzen (typ-3000 und typ-4001), alle 14 Schlusslisten für 15.2 leer.
 
 **Einordnung.** Bei m = 14 bleiben 14.3, 14.7, 14.8; bei m = 15 der Einrelationenrest von 15.1 sowie 15.3, 15.9, 15.10. Hängt an `chatgpt-typ-3000.md` (nicht gegengelesen); Gegenlesung gebündelt mit typ-3000, wenn m = 14 abgeschlossen ist. Dots nächster Auftrag (`erkundung/moonshots/3213-fanokern/auftrag-chatgpt-straffe-kette-13-3.md`) ersetzt die reine Gegenlesung der straffen Kette: Urteil zur Kette, dann Versuch, 13.3 zu schließen.
+
+## Opus, Pull Request 1871: `opus-lean-e11.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-e11.md`. Ziel teilweise erreicht.
+
+**Ergebnis (übernommen).** Neues Paket `paket-e11` (drei Module, nur Mathlib): die Räume X·P_i, H, T und die Koszul-Abbildung abstrakt über einer kommutativen Algebra, unabhängig von m und F₂; `koszul_bound` (die obere Schranke hinter 2g ≤ d + e, vor dem Einsetzen der DIM-Identitäten), die formale Seite auf H (`finrank_HP_add_Rel`), E₁₁ bei (11, 21) und die C₁₂-Eingänge E1, E2 als reine Dimensionssätze. Nicht erreicht: die Brücke zum Hauptbaum und Astras Kubikbudget.
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle elf Pakete grün, darunter `paket-e11`. Workflow: ein Matrixeintrag samt Pfaden.
+
+**Folgeauftrag:** `auftrag-opus-lean-e11-bruecke.md`.
