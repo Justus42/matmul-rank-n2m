@@ -1,0 +1,42 @@
+h 1 spaces 511 orbits 3
+h 2 spaces 43435 orbits 17
+h 3 spaces 788035 orbits 95
+h 4 spaces 3309747 orbits 239
+h 5 spaces 3309747 orbits 239
+spaces 100 regular 3891 trials 971730 rank 12360 compatible 36
+survivor 2 160 1 160 left 3 delta 1
+survivor 2 160 1 160 left 3 delta 2
+survivor 2 160 1 160 left 5 delta 1
+survivor 2 160 1 160 left 5 delta 4
+survivor 2 160 1 160 left 7 delta 1
+survivor 2 160 1 160 left 7 delta 6
+survivor 2 160 1 161 left 3 delta 1
+survivor 2 160 1 161 left 3 delta 2
+survivor 2 160 1 161 left 5 delta 1
+survivor 2 160 1 161 left 5 delta 4
+survivor 2 160 1 161 left 7 delta 1
+survivor 2 160 1 161 left 7 delta 6
+survivor 2 160 160 1 left 3 delta 1
+survivor 2 160 160 1 left 3 delta 2
+survivor 2 160 160 1 left 5 delta 1
+survivor 2 160 160 1 left 5 delta 4
+survivor 2 160 160 1 left 7 delta 1
+survivor 2 160 160 1 left 7 delta 6
+survivor 2 160 160 161 left 3 delta 1
+survivor 2 160 160 161 left 3 delta 2
+survivor 2 160 160 161 left 5 delta 1
+survivor 2 160 160 161 left 5 delta 4
+survivor 2 160 160 161 left 7 delta 1
+survivor 2 160 160 161 left 7 delta 6
+survivor 2 160 161 1 left 3 delta 1
+survivor 2 160 161 1 left 3 delta 2
+survivor 2 160 161 1 left 5 delta 1
+survivor 2 160 161 1 left 5 delta 4
+survivor 2 160 161 1 left 7 delta 1
+survivor 2 160 161 1 left 7 delta 6
+survivor 2 160 161 160 left 3 delta 1
+survivor 2 160 161 160 left 3 delta 2
+survivor 2 160 161 160 left 5 delta 1
+survivor 2 160 161 160 left 5 delta 4
+survivor 2 160 161 160 left 7 delta 1
+survivor 2 160 161 160 left 7 delta 6

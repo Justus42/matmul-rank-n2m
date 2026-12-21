@@ -1,0 +1,10 @@
+normalized projected references 8, common bank 13
+fixed projected class: bank 446, five-row seeds 126
+certificate rank 4 target 32 functional 32800
+certificate rank 6 target 2 functional 2405315969026
+certificate rank 7 target 32 functional 7402380656672
+certificate rank 8 target 32 functional 6816113426592
+certificate rank 9 target 32 functional 7288762269856
+seed 75 mask 1250 completed 11797 best slots 13 best exact lift rank 9 root survivors cumulative 1562
+nodes 30570 pruned 29083 output branches 1562 graph cuts 2512 survived minimum 1562
+partial good dimensions 14:6 15:83 16:588 17:2094 18:2618 19:2713 20:6763

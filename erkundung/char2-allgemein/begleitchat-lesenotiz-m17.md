@@ -235,3 +235,18 @@ Auftrag `auftrag-opus-lean-lemma-f.md`, Lesestand `c176fe3`.
 **Nachgerechnet (Begleitchat).** `lp_punktepaar.py 80` läuft, Ausgabe zeichengleich. `punktepaar.py` (40 Läufe) nicht nachgelaufen.
 
 **Einordnung.** Über F₃ ein weiterer kleiner Schritt; über F₂ ist die neue Ungleichung 2(2n − m) + q_Y ≤ g + 2d eine Defektfassung von F3 (2n ≤ m) und gilt ohne Lemma F.
+
+## Opus, Pull Request 1811: `opus-lean-m17.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-m17.md`, Lesestand `5c52ce6`.
+
+**Ergebnis (übernommen).**
+- Lean-Paket `erkundung/char2-allgemein/lean/paket-kubik/` auf `paket-lemma-f` (fünf Module, 62 Sätze), ohne `sorry`, nur Standardaxiome.
+- `binary_kubik` (3s − w + q_Y ≤ g + 2d) steht, aber nicht über die Fano-Kubiken: Lemma F gibt im binären bewegten Rahmen schon s = w = 0, die rechte Hälfte ist `first_budget`. Im binären Fall ist das Kubik-Lemma also schwächer als Lemma F.
+- **`binary_seventeen_rank_zmod_two`: 84 ≤ tensorRank (ZMod 2) 3 2 17**, allgemein Länge ≥ 84 für binäre α-Koeffizienten über jedem Körper mit 2 = 0. An Länge 83 bleibt nur das A-Profil; es fällt an `six_n_le_S` (36 ≤ 32). B-040 wird nicht gebraucht.
+- **`binary_slope`: 39m ≤ 8r** für jedes m, aus s = 0 und DIM2 allein.
+- Abgleich-Notiz in gewöhnlicher Sprache für die Endsätze beider Pakete (§6); ersetzt keinen Aussagen-Abgleich.
+
+**Nachgeprüft (Begleitchat).** Actions-Lauf am Pull Request grün für `paket-plus-eins`, `paket-lemma-f` und `paket-kubik`.
+
+**Einordnung.** Damit stehen für F₂ zwei exakte Werte bei m = 17 und m = 18 unten in Lean, je mit der geprüften Obergrenze B-043, dazu die Steigung 39/8. Die Prosa zu M17a/b/c ist für binäre Verfahren überholt: Lemma F schließt alle Profile mit s > 0 schon aus. Für eine Einreichung fehlen noch ein formaler Aussagen-Abgleich durch einen anderen und eine Prüfung nach Protokoll.

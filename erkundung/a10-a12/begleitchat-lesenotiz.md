@@ -678,3 +678,19 @@ Upload von Justus, ohne Auftragsverweis.
 **Nachgerechnet (Begleitchat).** `run.sh` (projection, lift) läuft in etwa 15 Sekunden, Ausgabe zeichengleich.
 
 **Einordnung.** Ein Teil von Nr. 2 ist zu. Die Rechnung folgt Astras Rest-3-Muster und steht auf `chatgpt-c12-restfaelle.md` §1, das Helium gerade gegengelesen hat.
+
+## Dot: `chatgpt-c12-atomreste.md` (21.12.2026)
+
+Upload von Justus, ohne Auftragsverweis.
+
+**Ergebnis (übernommen).**
+- Nr. 1, zwei Einzelatome, Grad eins: fällt über Labelräume G_σ (direkt für die sechs Rahmentypen) und die Momentengerade (mindestens vier Rahmen) gegen dim ker M = 3. Prüfer `zwei.cpp`: 216 kompatible Treffer, alle in ⟨160, 1⟩, mit harten Assertions.
+- Nr. 1, gleiche Nullfarbe: in allen Graden, weil Primitivität auf Grad eins senkt.
+- Nr. 2, Dreieratom, Grad eins: fällt; `trio.cpp` und der Lift über alle 126 Seeds, höchster gemeinsam hebbarer Ausgaberang 10 statt 15.
+- Nr. 2, Einzelatom, Grad zwei: lokaler Test, 12 von 125 Signaturen fallen, 113 bleiben.
+- Restliste: Nr. 1 mit Dreieratom und verschiedene Nullfarben in höherem Grad; Nr. 2 Grad zwei; Nr. 7 Rang 3; Nr. 8.
+- **Quellenverweis:** §1 nennt einen „Nr.-1-Bericht §3“ unter `chatgpt-c12-l0-reste.md`; diese Datei gibt es nicht. Gemeint ist vermutlich `chatgpt-c12-restfaelle.md` §1.
+
+**Nachgerechnet (Begleitchat).** `trio`, `zwei`, `grad2.py` laufen, Ausgaben gleich; `check-coverage.py` bestätigt 126/126 Seeds aus den mitgelieferten Lift-Ausgaben. Den Lift selbst (`tl_fast`, verteilt über `shards/` und `finish/`) habe ich nicht vollständig nachgelaufen; Shard 0 von 6 lief bei der Ablage noch.
+
+**Einordnung.** Weitere Teilfälle von Nr. 1 und 2 sind zu. Fast alles bis auf die Rechnungen ist Prosa und nicht gegengelesen. Der Gesamtrang bleibt 59 oder 60.
