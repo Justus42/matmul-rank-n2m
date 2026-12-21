@@ -11116,3 +11116,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiundneunzigster Teil: 13.3 bei π′ = 1 bis auf zwei Zeilen, Kubikbudget von E₁₁ in Lean
+
+- **Stufe 18 (nachgetragen):** Auftrag S18-10 (Pull Request 1878): Zwei Rollen in `lean/palomarRankNine/formalization.yaml` überschritten Palomars mechanische Grenze von 200 Zeichen (250 und 346); gefunden beim Abgleich mit `PalomarRegistry/PalomarPolicy` (`CONTRIBUTING.md`, Stand 21.12.2026). Gekürzt mit Pull Request 1879 an `stufe18`, vom Begleitchat geprüft (nur die zwei Rollen geändert, längste 189 Zeichen, Beschreibung 9 993).
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-eins-rest.md` mit Programmen: bei π′ = 1 fallen κ₀ = 11 und 9; bei κ₀ = 10 bleiben zwei Zeilen.
+- **Abgelegt (Pull Request 1880, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-e11-kubik.md` mit `paket-e11-kubik`. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Nachgerechnet:** Dots `run.sh`, alle Ausgabezeilen in den beigelegten Belegen. Actions am Pull Request: alle dreizehn Erkundungspakete grün.
+- **Zurück:** `chatgpt-13-3-pi-eins-rest`, `opus-lean-e11-kubik`.
+- **Vergeben:** Dot `chatgpt-13-3-kappa-zehn`; Opus `opus-lean-e11-k-zehn`.
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

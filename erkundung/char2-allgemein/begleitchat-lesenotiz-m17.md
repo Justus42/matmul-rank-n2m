@@ -392,3 +392,13 @@ Auftrag `auftrag-opus-lean-e11-bruecke.md`. Ziel teilweise erreicht.
 **Geprüft am Pull Request (Begleitchat).** Actions: alle zwölf Pakete grün, darunter `paket-e11-bruecke`. Workflow: ein Matrixeintrag samt Pfaden.
 
 **Folgeauftrag:** `auftrag-opus-lean-e11-kubik.md`.
+
+## Opus, Pull Request 1880: `opus-lean-e11-kubik.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-e11-kubik.md`. Ziel teilweise erreicht.
+
+**Ergebnis (übernommen).** Neues Paket `paket-e11-kubik`: Teil (c) über F₂ (`part_c`: dim HP₂ + 12 ≤ dim HP₃ + u), u ≤ 2 (`u_le_two`), die zwei Fälle (11, 21) oder (10, 18, 2) (`e11_cases_F2`), die Gleichheiten im Fall k = 10 (`e11_k10_sharp`). Offen: Ausschluss von k = 10 (Astra §3 ab dem zweiten Absatz), §§4–6, ChatGPTs vier Schritte.
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle dreizehn Pakete grün, darunter `paket-e11-kubik`. Workflow: ein Matrixeintrag samt Pfaden.
+
+**Folgeauftrag:** `auftrag-opus-lean-e11-k-zehn.md`.

@@ -420,3 +420,13 @@ Auftrag `auftrag-chatgpt-13-3-pi-eins.md`. Programme unter `chatgpt-13-3-pi-eins
 **Nachgerechnet (Begleitchat).** `run.sh --kontrolle` (gut 20 Sekunden): Ausgabe gleich der beigelegten bis auf die erste Beispielzeile des Farbzählers, die Dot laut Protokoll aus der Ablage weggelassen hat; der Kontrolllauf zu (6, 8, 10) mit Last 0001334 endet leer.
 
 **Einordnung.** Nicht gegengelesen. Folgeauftrag `auftrag-chatgpt-13-3-pi-eins-rest.md` (die drei Blätter).
+
+## Dot: `chatgpt-13-3-pi-eins-rest.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-13-3-pi-eins-rest.md`. Programme unter `chatgpt-13-3-pi-eins-rest/` (Originalausgaben in `belege/`), Lauf in `begleitchat-lauf-13-3-pi-eins-rest.txt`.
+
+**Ergebnis (übernommen).** Bei π′ = 1, θ = 1: **κ₀ = 11 fällt** (markierte Einrelation, 56 Rahmenbahnen, Nebenklassentest an 283 Datensätzen); **κ₀ = 9 fällt** (gesättigte Schnitte, Viererquotient, blockweise Kopplung im transversen Typ, Überlappungsfall mit einer zusätzlichen Bedingung von der c-Seite). Bei **κ₀ = 10 bleiben zwei nichttransverse Zeilen**: j = 13, b = 0, β = (7, 8, 9), r = (7, 8, 8) bzw. (7, 8, 9), jeweils R₇ ∩ R₈ = 0.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (gut vier Minuten auf zwei Kernen): alle 130 Ausgabezeilen stehen wörtlich in den beigelegten `belege/`.
+
+**Einordnung.** Nicht gegengelesen. Folgeauftrag `auftrag-chatgpt-13-3-kappa-zehn.md` (die zwei Zeilen, danach Beginn von π′ = 2).
