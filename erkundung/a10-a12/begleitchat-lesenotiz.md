@@ -790,3 +790,17 @@ Auftrag `auftrag-opus-gegenlesung-c12-nr7-nr8.md`. Gegenprüfer unter `opus-gege
 **Einordnung.** Nr. 7 ist nicht kleiner geworden, sondern anders: Statt der zwei Helium-Modelle sind IIa-1/IIa-2 TRIPLE offen, und alles in Nr. 7 und Nr. 8 steht unter A1. Nächster Schritt: A1 schließen, dann IIa TRIPLE mit vollem Lift und den beiden Tests.
 
 **Korrektur zur eigenen Lesenotiz:** Die frühere Einordnung „Nr. 7 Rang 3 ist auf zwei Modelle eingeengt“ (Helium #1826) gilt so nicht mehr.
+
+## Dot: `chatgpt-c12-nr1-rest.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-c12-nr1-rest.md`. Programme unter `chatgpt-c12-nr1-rest/`, Lauf in `begleitchat-lauf-c12-nr1-rest.txt`.
+
+**Ergebnis (übernommen).**
+- Gradfilter aus beiden rohen Fehlern (u, w) und der Nichtannullierbarkeit in S: In allen sechs Atomlagen (Einzel/Einzel, Dreier/Einzel, Dreier/Dreier; gleiche oder verschiedene Punkte) hat der binäre Koeffizientenraum D nur Dimension eins, also Grad eins. Damit gibt es verschiedene Nullfarben nicht in höherem Grad.
+- Dreieratome in Grad eins: Pfadprojektion lässt 144 (Dreier + Einzel) und 108 (zwei Dreier) Listen, alle mit vier aktiven Kandidaten auf vier Rahmen, aus einer Normalform. Der erweiterte Moment allein schließt sie nicht (expliziter Sechsstellenzeuge). Einrahmenfall per Hand ausgeschlossen.
+- Abschluss durch das Rangbudget der binären H-Kanäle: Auf dem Träger mit s Stellen haben die vier H-Kanäle Rang s − 3, die binären also mindestens s − 4; dafür bräuchte es bei s = 6 eine, bei s = 7 zwei weitere binäre Masken mit Gleichung (4). Keine Multimenge schafft das (h3: 0 bei s = 4 bis 7).
+- Damit ist Nr. 1 ganz ausgeschlossen, unter den übernommenen Rahmen- und Y-Eingängen.
+
+**Nachgerechnet (Begleitchat).** `SHA256SUMS` stimmt; `run.sh` (mit `PYTHONPATH` auf den Ordner, weil `example.py` `bit.py` importiert) läuft durch: „Alle vier Ausgaben stimmen.“ (local, projection, bit, h3).
+
+**Einordnung.** Nr. 1 steht vollständig, vermutet. Neu und tragend sind der Gradfilter (§2) und das Rangbudget s − 4 (§4), dazu der Einrahmenfall. Gebündelte Gegenlesung aller vier Nr.-1-Berichte an Opus vergeben (`auftrag-opus-gegenlesung-c12-nr1.md`). Offen in C₁₂: Nr. 2 Grad zwei (an Dot), Nr. 7 IIa TRIPLE und Lücke A1 (an Opus).

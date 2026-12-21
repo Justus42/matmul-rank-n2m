@@ -10953,3 +10953,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Stufe 18, Sprach-Check von Titel und Abstract zurück
+
+- **Anfrage (Freigabe Justus 11:52):** Fable über die Bridge (`ask_claude`, Batch, high), Titel und Abstract der Fassung 3 im Wortlaut, nur Sprache, höchstens acht Vorschläge, keine Änderung an Mathematik, Zahlen, Namen, Zitaten oder Stärke einer Aussage; keine Herkunft, keine Vorgeschichte.
+- **Abgelegt:** `erkundung/stufe18/redteam/claude/sprachcheck-fable.md` (Batch `claude:msgbatch_019YK5RNZpeUCvW2ZLzGVwNU`, geschätzt ~0,12 US-$). Sieben Vorschläge, keiner zum Titel; der wichtigste: unklares „This“ im Satz zur Literaturwache.
+- **Weiter:** Justus entscheidet, was übernommen wird; die Nacharbeit-Sitzung setzt es in Fassung 3 und YAML um und trägt erst danach die Laufnummern nach.
+- **Verbrauch:** eine Bridge-Anfrage (Fable).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebenundsiebzigster Teil: C₁₂ Nr. 1 vollständig
+
+- **Abgelegt (Upload):** Dot `erkundung/a10-a12/chatgpt-c12-nr1-rest.md` mit Programmen. Gradfilter aus beiden rohen Fehlern (Grad eins), Dreieratome durch das Rangbudget der binären H-Kanäle; Nr. 1 damit ganz ausgeschlossen, vermutet.
+- **Nachgerechnet:** `run.sh`, alle vier Ausgaben gleich.
+- **Zurück:** Auftrag `chatgpt-c12-nr1-rest`.
+- **Vergeben:** Opus gebündelte Gegenlesung C₁₂ Nr. 1 (`auftrag-opus-gegenlesung-c12-nr1.md`); Dot C₁₂ Nr. 2 in Grad zwei (`auftrag-chatgpt-c12-nr2-grad2.md`).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
