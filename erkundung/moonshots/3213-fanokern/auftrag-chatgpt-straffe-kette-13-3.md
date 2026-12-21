@@ -29,3 +29,16 @@ Gelingt der Ausschluss nicht, schließe so viel wie möglich (etwa nur π′ = 1
 ## Lieferung
 
 Ein Bericht `chatgpt-straffe-kette-13-3.md`. Erste Zeile „Außerhalb der Stufen, ungeprüft, kein Status.“ Zuordnung „OpenAI ChatGPT (dot assistant; genaue Modellversion nicht verifiziert)“. Teil 1 und Teil 2 klar getrennt. Jede Aussage als hergeleitet, nachgerechnet oder übernommen (mit Fundstelle) kennzeichnen. Programme mit `run.sh` und Ausgabe als ZIP. Keine Statuswörter außer „vermutet“.
+
+## Nachtrag des Begleitchats (21.12.2026, nach der Gegenlesung von Opus)
+
+Opus hat Fables Pakete P1 und P2 gegengelesen (`erkundung/moonshots/3213-fanokern/opus-gegenlesung-produktspann.md`). P1 trägt, P2 trägt mit Präzisierungen, aber **die Schranke π′ ≤ 3 hat eine Lücke**: Deine Paarzahl „22 Paare bei k = 40“ (`chatgpt-3213-ausnahmegerade-hankel.md` §1) gilt nur für die Modulprofile. 13.3 ist in deiner Bezeichnung (ℓ, h, k) = (12, 9, 40), ein Nichtmodulprofil, und nach Satz I und (H5) in **jeder** Basis. Bekannt ist damit nur π′ ≥ 1; die Endlichkeit von P4 und P5 fehlt.
+
+Für Teil 2 heißt das:
+
+- **Zuerst π′ beschränken**, also eine Paarzahl für (12, 9, 40). Opus' Vorschlag (vermutet): deine Fälle (a) bis (c) aus §2 desselben Berichts. In (a) und (b) ist K″ bzw. M₀ + Ke_t ein Modul, und die Kette K2, K3, ε = 2w − y aus §1 gibt vielleicht wieder 192 − 3k − y Paare, falls K2 und K3 nur den Modul und nicht k = 51 − ℓ brauchen. In (c) eine schwächere Paarzahl über die Terme auf der Ausnahmegeraden.
+- Fables Zwischenschritt „ρ_x = 0“ in P5 ist kein Zwischenschritt: Wegen d = 1 in jeder Basis gilt ρ_x = π′ − 1, also ist ρ_x = 0 dasselbe wie π′ = 1. P5 und die Paarzahl sind eine Frage, eine untere Schranke für β.
+- Formuliere den endlichen Test über die Invariante κ₀ (die Zahl der inaktiven Kernterme in einer Basis mit möglichst vielen davon) statt über „eine Basis“; dann gilt auch „höchstens π′ aktive Terme je linker Matrix“ (Präzisierung zu (K6)).
+- Der Satz „13.2 und 13.3 sind dieselbe Klasse, in zwei Basen gelesen“ gilt nur für θ = 0. Ein Spann mit θ ≥ 1 hat keine Basis mit Profil 13.2.
+
+Teil 1 (Urteil zur straffen Kette) bleibt unverändert und kommt zuerst.

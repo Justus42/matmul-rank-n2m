@@ -11082,3 +11082,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertneunundachtzigster Teil: Gegenlesung des Produktspanns, Räume des bewegten Rahmens in Lean
+
+- **Abgelegt (Pull Request 1870, enthalten):** Opus `erkundung/moonshots/3213-fanokern/opus-gegenlesung-produktspann.md`: Fables P1 trägt, P2 trägt mit Präzisierungen; Lücke bei π′ ≤ 3, weil Dots Paarzahl nur für Modulprofile gilt und 13.3 in jeder Basis ein Nichtmodulprofil ist.
+- **Abgelegt (Pull Request 1871, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-e11.md` mit `paket-e11`: Räume des bewegten Rahmens abstrakt in Lean, Koszul-Schranke, E₁₁- und C₁₂-Eingänge als Dimensionssätze. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Nachgerechnet:** Opus' `run.sh` zur Gegenlesung, Ausgaben gleich bis auf Laufzeitangaben. Actions am Pull Request: alle elf Erkundungspakete grün.
+- **Zurück:** `opus-gegenlesung-produktspann`, `opus-lean-e11`.
+- **Nachtrag:** in `auftrag-chatgpt-straffe-kette-13-3.md` (Dot zuerst π′ beschränken).
+- **Vergeben:** Opus `opus-lean-e11-bruecke`.
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
