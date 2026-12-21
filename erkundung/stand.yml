@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T08:45+01:00"
+stand: "2026-12-21T09:05+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -214,7 +214,7 @@ ketten:
 auftraege:
   - { id: s18-07-redteam-helium, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Stufe 18: Red-Team-Lesung der fünf Dateien des A₉-Eintrags", datei: "erkundung/stufe18/s18-07-auftrag-redteam.md", status: vergeben, seit: "2026-12-21" }
   - { id: s18-07-redteam-fable, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Stufe 18: Red-Team-Lesung der fünf Dateien des A₉-Eintrags", datei: "erkundung/stufe18/s18-07-auftrag-redteam.md", status: vergeben, seit: "2026-12-21" }
-  - { id: s18-07-redteam-sol, an: Bridge, modell: "GPT 6.2 Sol, Batch", gegenstand: "Stufe 18: Red-Team-Lesung der fünf Dateien des A₉-Eintrags", datei: "erkundung/stufe18/s18-07-auftrag-redteam.md", status: vergeben, seit: "2026-12-21", hinweis: "statt Astra über Codex, Entscheidung Justus" }
+  - { id: s18-07-redteam-sol, an: Bridge, modell: "GPT 6.2 Sol, Batch", gegenstand: "Stufe 18: Red-Team-Lesung der fünf Dateien des A₉-Eintrags", datei: "erkundung/stufe18/s18-07-auftrag-redteam.md", status: zurueck, seit: "2026-12-21", hinweis: "statt Astra über Codex, Entscheidung Justus; Antwort erkundung/stufe18/redteam/openrouter/redteam-sol.md" }
   - { id: opus-lean-a10, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "A₁₀ in Lean: 50 ≤ tensorRank (ZMod 2) 3 2 10 ohne Zusatzannahme", datei: "erkundung/char2-allgemein/auftrag-opus-lean-a10.md", status: vergeben, seit: "2026-12-21" }
   - { id: opus-gegenlesung-binaerer-abstieg, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung Dot, binärer Abstieg und Ausschluss von 13.5", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-binaerer-abstieg.md", status: zurueck, seit: "2026-12-21", hinweis: "#1822: trägt mit Präzisierung, keine Lücke im Ergebnis" }
   - { id: chatgpt-c12-nr1-luecke, an: ChatGPT, modell: "Dot", gegenstand: "C₁₂ Nr. 1: die Lücke bei L₀ ≠ L im Momentenwiderspruch", datei: "erkundung/a10-a12/auftrag-chatgpt-c12-nr1-luecke.md", status: zurueck, seit: "2026-12-21", hinweis: "Bericht als Upload, abgelegt; Teilrücknahme" }

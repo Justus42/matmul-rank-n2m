@@ -10859,3 +10859,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Vergeben:** Auftrag `erkundung/stufe18/s18-07-auftrag-redteam.md` an Helium (Antigravity), Fable (Claude Code) und Sol (Bridge).
 - **Verbrauch:** eine Bridge-Anfrage (Sol, Batch `openrouter:batch-1797834916-doPkNmw7xznezOC2yj9m`, abgeschickt 07:35). Claude-Code-Sitzungen der Stufe: vier verbraucht, Fable wird die fünfte.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 21.12.2026 · Stufe 18, Red-Team-Lesung von Sol zurück
+
+- **Abgelegt:** `erkundung/stufe18/redteam/openrouter/redteam-sol.md`, Antwort wörtlich mit Kopf (Batch `openrouter:batch-1797834916-doPkNmw7xznezOC2yj9m`, fertig 07:41). Kein Fund der Stufe „blocking“; Aussage weder leer noch trivial; mehrere „should fix“ an Eintragstext, YAML und Übersicht (Abgrenzung berichteter von prüfbaren Belegen, Neuheitsformulierung, I.7, Zuordnung in I.6, Red-Team-Liste in der YAML nennt noch Astra).
+- **Verbrauch:** keine neue Anfrage; Kosten der Anfrage laut OpenRouter 0,06 US-$.
+- **Offen in S18-07:** Fable (Claude Code); Helium nicht über Antigravity, weil dort das Nutzungslimit erreicht ist. Ersatzweg wartet auf Justus.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
