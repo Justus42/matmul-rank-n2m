@@ -1,0 +1,130 @@
+OFFEN 10 (13, 0, (7, 8, 8), (7, 8, 9))
+OFFEN 10 (13, 0, (7, 8, 9), (7, 8, 9))
+10 28 kanonische Zeilen [('OFFEN nur ohne gemeinsame Siebener/Achterrelation', 2), ('gesaettigter Schnitt', 22), ('komplementaerer Blocktest', 1), ('markierter Vortest', 2), ('zu wenige Punkte fuer Relation', 1)]
+9 20 kanonische Zeilen [('Viererquotient', 3), ('gesaettigter Schnitt', 12), ('komplementaerer oder ueberlappender Blocktest', 4), ('lebender Defekt: Dreierquotient; verlorener Defekt: Querkanal', 1)]
+1 0 10 0 0 2 patterns 6 B 7 w 0 voll 0 pool 1 7 7
+1 0 10 0 1 1 patterns 6 B 49 w 0 voll 0 pool 1 7
+1 0 10 0 2 0 patterns 6 B 7 w 0 voll 0 pool 1 7 7
+1 0 10 1 0 1 patterns 6 B 49 w 0 voll 0 pool 1 7
+1 0 10 1 1 0 patterns 6 B 49 w 0 voll 0 pool 1 7
+1 1 9 0 0 2 patterns 1 B 7 w 0 voll 0 pool 1 7 7
+1 1 10 0 0 2 patterns 1 B 7 w 0 voll 0 pool 1 7 7
+1 1 10 0 1 1 patterns 1 B 49 w 0 voll 0 pool 1 7
+1 1 10 1 0 1 patterns 1 B 49 w 0 voll 0 pool 1 7
+1 0 10 2 0 0 patterns 6 B 7 w 0 voll 0 pool 1 7 7
+2 0 10 0 1 3 patterns 6 B 1785 w 47 voll 0 pool 1 21 154 444
+2 0 10 0 2 2 patterns 6 B 5390 w 63 voll 0 pool 1 21 154
+2 1 9 0 0 4 patterns 1 B 77 w 7 voll 0 pool 1 21 154 444 406
+2 1 9 0 1 3 patterns 1 B 1785 w 21 voll 0 pool 1 21 154 444
+2 1 9 0 2 2 patterns 1 B 5390 w 4 voll 0 pool 1 21 154
+2 1 9 1 0 3 patterns 1 B 1785 w 20 voll 0 pool 1 21 154 444
+2 1 9 1 1 2 patterns 1 B 15435 w 0 voll 0 pool 1 21 154
+2 1 10 0 0 4 patterns 1 B 77 w 7 voll 0 pool 1 21 154 444 406
+2 0 10 1 1 2 patterns 6 B 15435 w 151 voll 0 pool 1 21 154
+3 0 10 0 1 4 patterns 6 B 27097 w 293 voll 0 pool 1 49 980 10157 56987
+3 0 10 0 2 3 patterns 6 B 165620 w 1923 voll 0 pool 1 49 980 10157
+3 0 10 0 3 2 patterns 6 B 165620 w 490 voll 0 pool 1 49 980 10157
+3 0 10 1 1 3 patterns 6 B 405769 w 2519 voll 0 pool 1 49 980 10157
+3 0 10 1 2 2 patterns 6 B 1680700 w 4031 voll 0 pool 1 49 980
+3 1 9 0 0 5 patterns 1 B 1225 w 35 voll 0 pool 1 49 980 10157 56987 157535
+3 1 9 0 1 4 patterns 1 B 27097 w 343 voll 0 pool 1 49 980 10157 56987
+3 1 9 0 2 3 patterns 1 B 165620 w 1008 voll 0 pool 1 49 980 10157
+3 1 9 1 0 4 patterns 1 B 27097 w 336 voll 0 pool 1 49 980 10157 56987
+3 1 9 1 1 3 patterns 1 B 405769 w 2352 voll 0 pool 1 49 980 10157
+3 0 10 2 1 2 patterns 6 B 1680700 w 5576 voll 0 pool 1 49 980
+3 1 9 1 2 2 patterns 1 B 1680700 w 216 voll 0 pool 1 49 980
+3 1 10 0 1 4 patterns 1 B 27097 w 343 voll 0 pool 1 49 980 10157 56987
+3 1 10 0 0 5 patterns 1 B 1225 w 35 voll 0 pool 1 49 980 10157 56987 157535
+3 1 10 1 0 4 patterns 1 B 27097 w 337 voll 0 pool 1 49 980 10157 56987
+1 1 9 1 0 1 patterns 1 B 49 w 0 voll 0 pool 1 7
+1 1 9 0 1 1 patterns 1 B 49 w 0 voll 0 pool 1 7
+3 1 9 0 1 5 patterns 1 B 60025 w 1715 voll 0 pool 1 49 980 10157 56987 157535
+1 1 9 1 0 2 patterns 1 B 49 w 0 voll 0 pool 1 7 7
+1 1 9 0 1 2 patterns 1 B 49 w 0 voll 0 pool 1 7 7
+1 1 9 0 0 3 patterns 1 B 1 w 1 voll 1 pool 1 7 7 1
+Gamma 1 9 Rahmen 903 Budgets 1032 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 2 9 Rahmen 903 Budgets 832 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 3 9 Rahmen 903 Budgets 623 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 4 7 Rahmen 148995 Budgets 17227 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 5 9 Rahmen 903 Budgets 1387 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 6 9 Rahmen 903 Budgets 1092 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 7 7 Rahmen 148995 Budgets 23418 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 8 9 Rahmen 903 Budgets 1800 Kerne 3372 Eichfilter 2136 Kreuze 164 Querfenster 164 aktiv 0
+Gamma 9 8 Rahmen 13244 Budgets 14893 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 10 6 Rahmen 1370754 Budgets 389053 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 11 7 Rahmen 148995 Budgets 88973 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 12 9 Rahmen 903 Budgets 632 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 13 7 Rahmen 148995 Budgets 15435 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 14 7 Rahmen 148995 Budgets 116094 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 15 8 Rahmen 13244 Budgets 2430 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 16 9 Rahmen 903 Budgets 655 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 17 8 Rahmen 13244 Budgets 8233 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 18 9 Rahmen 903 Budgets 1425 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 19 6 Rahmen 1370754 Budgets 224574 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 20 8 Rahmen 13244 Budgets 3344 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 21 8 Rahmen 13244 Budgets 1930 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 22 9 Rahmen 903 Budgets 911 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 23 8 Rahmen 13244 Budgets 3060 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 24 8 Rahmen 13244 Budgets 3218 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 25 8 Rahmen 13244 Budgets 1174 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 26 9 Rahmen 903 Budgets 743 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 27 8 Rahmen 13244 Budgets 3060 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 28 6 Rahmen 1370754 Budgets 468739 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 29 7 Rahmen 148995 Budgets 125462 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 30 8 Rahmen 13244 Budgets 4843 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 31 9 Rahmen 903 Budgets 1381 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 32 7 Rahmen 148995 Budgets 24348 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 33 8 Rahmen 13244 Budgets 5804 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 34 8 Rahmen 13244 Budgets 14838 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 35 8 Rahmen 13244 Budgets 4320 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 36 8 Rahmen 13244 Budgets 4320 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 37 8 Rahmen 13244 Budgets 6496 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 38 11 Rahmen 1 Budgets 6 Kerne 27 Eichfilter 27 Kreuze 8 Querfenster 8 aktiv 0
+Gamma 39 10 Rahmen 42 Budgets 94 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 40 10 Rahmen 42 Budgets 124 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 41 9 Rahmen 903 Budgets 1341 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 42 10 Rahmen 42 Budgets 124 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 43 9 Rahmen 903 Budgets 1376 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 44 8 Rahmen 13244 Budgets 17092 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 45 9 Rahmen 903 Budgets 2265 Kerne 2670 Eichfilter 1767 Kreuze 111 Querfenster 111 aktiv 0
+Gamma 46 9 Rahmen 903 Budgets 1148 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 47 9 Rahmen 903 Budgets 1167 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 48 8 Rahmen 13244 Budgets 9378 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 49 9 Rahmen 903 Budgets 1188 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 50 8 Rahmen 13244 Budgets 29664 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 51 6 Rahmen 1370754 Budgets 824429 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 52 7 Rahmen 148995 Budgets 99371 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 53 8 Rahmen 13244 Budgets 11076 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 54 7 Rahmen 148995 Budgets 126556 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 55 6 Rahmen 1370754 Budgets 416013 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 56 6 Rahmen 1370754 Budgets 381240 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0
+Gamma 1 8 Rahmen 903 Budgets 1516 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 2 6 Rahmen 148995 Budgets 68962 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 1 9 Rahmen 42 Budgets 48 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 2 8 Rahmen 903 Budgets 1052 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 3 6 Rahmen 148995 Budgets 51210 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 4 7 Rahmen 13244 Budgets 10432 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 5 7 Rahmen 13244 Budgets 16476 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 6 6 Rahmen 148995 Budgets 71514 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 7 6 Rahmen 148995 Budgets 133598 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 8 7 Rahmen 13244 Budgets 19646 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 9 8 Rahmen 903 Budgets 1342 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 10 9 Rahmen 42 Budgets 72 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 11 6 Rahmen 148995 Budgets 102704 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 12 7 Rahmen 13244 Budgets 11228 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 13 7 Rahmen 13244 Budgets 18195 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 14 6 Rahmen 148995 Budgets 52581 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 15 6 Rahmen 148995 Budgets 55203 Kerne 0 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 1 6 Rahmen 148995 Budgets 151290 Kerne 337114 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+Gamma 1 6 Rahmen 148995 Budgets 68962 Kerne 160040 Eichfilter 0 Kreuze 0 Querfenster 0 aktiv 0 voll 0
+cross15.txt:Beispiel m=1 n=5: P3: 4 P5: 13 P6: 14 P7: 8
+cross15.txt:m 1 n 5 direct 5016 consistent 4
+cross26.txt:Beispiel m=2 n=6: P3: 11 P4: 16 P5: 18 P6: 30 P7: 24
+cross26.txt:m 2 n 6 direct 3094560 consistent 72
+Kernfarbe 6 k 10 Beschreibungen 72 Fano-Lasten 158720 Rechte 171186 Quotient 132474 lineare Tests mit Loesung 0
+Kernfarbe 5 Beschreibungen 160 Fano-Lasten 81920 Rechte 23952 Quotient 147672 lineare Tests mit Loesung 0
+Kernfarbe 6 Beschreibungen 160 Fano-Lasten 81920 Rechte 267288 Quotient 239064 lineare Tests mit Loesung 0
+Beispiel m=3 n=6: P3: 24 P4: 16 P5: 18 47 61 P6: 48 P7: 54
+m 3 n 6 direct 20689536 consistent 2160
+Ueberlappende Blockdaten 0 Bemaßungsloesungen {}
+Vergleichsbelegungen: 32768 voller Dualraum: 8192 C-Seite bestanden: 2048 lokal realisierbar: 0
