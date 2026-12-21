@@ -11062,3 +11062,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (2g ≤ d + e gegengelesen), Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebenundachtzigster Teil: Beweisarchitektur für den binären Dreizehner
+
+- **Abgelegt (Pull Request 1867, enthalten):** Fable `erkundung/moonshots/3213-fanokern/fable-beweisarchitektur-m13.md` mit Programmen und `versuche/V-M13-beweisarchitektur.md`. 13.3 ist nicht ausgeschlossen. Neu: Das Rahmenprofil ist bis auf d eine Größe des Produktspanns; offen bleibt bei Länge 64 genau g = 0, θ ≥ 1; Plan in Paketen P0 bis P7.
+- **Nachgerechnet:** `run.sh` mit Eingängen aus `erkundung/` und `verfahren/`; `lauf.txt` zeichengleich, Lauf in `begleitchat-lauf-fable-m13.txt`.
+- **Zurück:** `fable-beweisarchitektur-m13`.
+- **Vergeben:** Opus `opus-gegenlesung-produktspann` (P1, P2). **Abgelegt:** Dot `chatgpt-gegenlesung-straffe-kette` (P0), nach `chatgpt-typ-4001`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

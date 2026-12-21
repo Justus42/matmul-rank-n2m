@@ -1,0 +1,182 @@
+=== lauf1: invariants and frame profiles of known binary algorithms
+HK m=5: Brent=True m=5 r=25 rk_prod=25 dimV=10 D=[3, 3, 4] dimV0=10 theta=0 pure=[3, 3, 4] |Omega|=5 u=0 l0=0
+    Profil (v,g,d,e,h*,n,s)=(1,0,0,1,2,1,0)  dimS=10 dimC=15  bei omega: dimS=10 dimC=15
+HK m=8: Brent=True m=8 r=40 rk_prod=40 dimV=16 D=[4, 4, 8] dimV0=16 theta=0 pure=[4, 4, 8] |Omega|=8 u=0 l0=0
+    Profil (v,g,d,e,h*,n,s)=(1,0,0,1,5,1,0)  dimS=16 dimC=24  bei omega: dimS=16 dimC=24
+65er m=13 (HK-Bloecke): Brent=True m=13 r=65 rk_prod=65 dimV=26 D=[7, 7, 12] dimV0=26 theta=0 pure=[7, 7, 12] |Omega|=13 u=0 l0=0
+    Profil (v,g,d,e,h*,n,s)=(3,0,0,3,4,3,0)  dimS=26 dimC=39  bei omega: dimS=26 dimC=39
+69er m=13: Brent=True m=13 r=69 rk_prod=69 dimV=30 D=[13, 9, 8] dimV0=30 theta=0 pure=[13, 9, 8] |Omega|=9 u=0 l0=0
+    Profil (v,g,d,e,h*,n,s)=(0,0,1,11,9,0,0)  dimS=30 dimC=40  bei omega: dimS=30 dimC=40
+79er m=16: Brent=True m=16 r=79 rk_prod=79 dimV=31 D=[11, 11, 9] dimV0=31 theta=0 pure=[11, 11, 9] |Omega|=17 u=0 l0=0
+    Profil (v,g,d,e,h*,n,s)=(5,0,0,2,2,5,0)  dimS=31 dimC=48  bei omega: dimS=31 dimC=48
+84er m=17: Brent=True m=17 r=84 rk_prod=84 dimV=33 D=[12, 11, 10] dimV0=33 theta=0 pure=[12, 11, 10] |Omega|=18 u=0 l0=0
+    Profil (v,g,d,e,h*,n,s)=(5,0,0,2,3,5,0)  dimS=33 dimC=51  bei omega: dimS=33 dimC=51
+89er m=18: Brent=True m=18 r=89 rk_prod=89 dimV=35 D=[13, 11, 11] dimV0=35 theta=0 pure=[13, 11, 11] |Omega|=19 u=0 l0=0
+    Profil (v,g,d,e,h*,n,s)=(5,0,0,2,4,5,0)  dimS=35 dimC=54  bei omega: dimS=35 dimC=54
+=== lauf2: flip walks (no flip on equal outputs occurs)
+HK5 flips {'A': 5293} distinct spans 0
+ dimV  D            dimV0 theta pure          (v,g,d,e,h*,n,s)   count
+HK6 flips {'A': 13769} distinct spans 0
+ dimV  D            dimV0 theta pure          (v,g,d,e,h*,n,s)   count
+HK7 flips {'A': 5332} distinct spans 0
+ dimV  D            dimV0 theta pure          (v,g,d,e,h*,n,s)   count
+65er flips {'A': 16832, 'B': 29} distinct spans 0
+ dimV  D            dimV0 theta pure          (v,g,d,e,h*,n,s)   count
+79er flips {'A': 12134} distinct spans 0
+ dimV  D            dimV0 theta pure          (v,g,d,e,h*,n,s)   count
+=== lauf3: degree identity on padded product spans
+violations of (G1)-(G3): 0
+m  r  g theta e0 drop(omega) rho-sum(pure)  count
+5 26 0 0 0 0 0   12
+5 26 0 1 0 0 1   16
+5 26 0 1 1 0 1   69
+5 26 0 2 1 0 1   2
+5 26 0 2 2 0 1   52
+5 27 0 2 1 0 2   15
+5 27 0 2 2 0 2   10
+5 27 0 3 1 0 2   7
+5 27 0 3 2 0 2   53
+5 27 0 3 3 0 2   7
+5 27 0 4 2 0 2   6
+5 27 0 4 3 0 2   20
+6 31 0 0 0 0 0   7
+6 31 0 1 0 0 1   14
+6 31 0 1 1 0 1   37
+6 31 0 2 1 0 1   17
+6 31 0 2 2 0 1   102
+6 32 0 2 1 0 1   5
+6 32 0 2 2 0 2   9
+6 32 0 3 1 0 2   6
+6 32 0 3 1 1 2   16
+6 32 0 3 2 0 2   19
+6 32 0 3 3 0 2   5
+6 32 0 4 2 0 2   6
+6 32 0 4 3 0 2   14
+6 32 0 4 4 0 2   35
+=== lauf4: frame profile against theta on padded product spans
+m r theta e0 |Omega|min  (v g d e h* n s)  count
+5 25 0 0 5   (1, 0, 0, 1, 2, 1, 0)   1
+5 26 0 0 4   (0, 0, 0, 3, 4, 0, 0)   3
+5 26 0 0 4   (1, 0, 0, 4, 1, 1, 0)   1
+5 26 0 0 5   (1, 1, 0, 3, 2, 1, 0)   1
+5 26 1 0 5   (0, 0, 1, 2, 4, 0, 0)   2
+5 26 1 0 6   (0, 0, 1, 2, 4, 0, 0)   2
+5 26 1 1 5   (0, 0, 1, 2, 4, 0, 0)   29
+5 26 1 1 6   (0, 0, 1, 2, 4, 0, 0)   7
+5 26 2 1 6   (0, 0, 1, 2, 4, 0, 0)   11
+5 26 2 1 6   (1, 0, 1, 3, 1, 1, 0)   1
+5 26 2 2 6   (0, 0, 1, 2, 4, 0, 0)   37
+5 27 1 1 4   (0, 0, 1, 5, 3, 0, 0)   1
+5 27 2 1 5   (0, 0, 1, 5, 3, 0, 0)   2
+5 27 2 1 5   (0, 0, 2, 4, 3, 0, 0)   2
+5 27 2 1 6   (0, 0, 2, 4, 3, 0, 0)   3
+5 27 2 2 6   (0, 0, 2, 4, 3, 0, 0)   3
+5 27 3 1 6   (0, 0, 2, 4, 3, 0, 0)   3
+5 27 3 2 6   (0, 0, 2, 4, 3, 0, 0)   10
+5 27 3 2 7   (0, 0, 2, 4, 3, 0, 0)   7
+5 27 3 3 6   (0, 0, 2, 4, 3, 0, 0)   8
+5 27 3 3 7   (0, 0, 2, 4, 3, 0, 0)   2
+5 27 4 1 7   (0, 0, 2, 4, 3, 0, 0)   1
+5 27 4 2 7   (0, 0, 2, 4, 3, 0, 0)   3
+5 27 4 3 7   (0, 0, 2, 4, 3, 0, 0)   10
+6 31 0 0 5   (1, 0, 0, 4, 2, 1, 0)   2
+6 31 1 0 6   (0, 0, 1, 2, 5, 0, 0)   3
+6 31 1 0 6   (1, 0, 1, 3, 2, 1, 0)   3
+6 31 1 1 6   (0, 0, 1, 2, 5, 0, 0)   23
+6 31 1 1 6   (1, 0, 1, 3, 2, 1, 0)   6
+6 31 1 1 7   (0, 0, 1, 2, 5, 0, 0)   2
+6 31 1 1 7   (1, 0, 1, 3, 2, 1, 0)   1
+6 31 2 1 7   (0, 0, 1, 2, 5, 0, 0)   4
+6 31 2 1 7   (1, 0, 1, 3, 2, 1, 0)   5
+6 31 2 2 7   (0, 0, 1, 2, 5, 0, 0)   53
+6 31 2 2 7   (1, 0, 1, 3, 2, 1, 0)   2
+6 32 2 1 6   (0, 0, 1, 5, 4, 0, 0)   2
+6 32 2 1 6   (0, 0, 2, 4, 4, 0, 0)   1
+6 32 2 1 7   (0, 0, 2, 4, 4, 0, 0)   1
+6 32 2 2 6   (0, 0, 2, 4, 4, 0, 0)   5
+6 32 3 1 7   (0, 0, 2, 4, 4, 0, 0)   1
+6 32 3 2 7   (0, 0, 2, 4, 4, 0, 0)   11
+6 32 3 2 8   (0, 0, 2, 4, 4, 0, 0)   1
+6 32 3 3 7   (0, 0, 2, 4, 4, 0, 0)   8
+6 32 4 2 8   (0, 0, 2, 4, 4, 0, 0)   1
+6 32 4 3 8   (0, 0, 2, 4, 4, 0, 0)   9
+6 32 4 4 8   (0, 0, 2, 4, 4, 0, 0)   6
+=== lauf5: dependence of the frame profile on the rank one basis
+HK m=5: m=5 dim R=25 rank one generators: Y 20, Omega 5
+   |Omega| = 5  (v,g,d,e,h*,n,s) = (1, 0, 0, 1, 2, 1, 0)  x 30
+69er m=13: m=13 dim R=69 rank one generators: Y 72, Omega 12
+   |Omega| = 9  (v,g,d,e,h*,n,s) = (0, 0, 5, 7, 9, 0, 0)  x 3
+   |Omega| = 9  (v,g,d,e,h*,n,s) = (0, 0, 6, 6, 9, 0, 0)  x 1
+   |Omega| = 10  (v,g,d,e,h*,n,s) = (0, 0, 7, 5, 9, 0, 0)  x 1
+   |Omega| = 11  (v,g,d,e,h*,n,s) = (0, 0, 8, 4, 9, 0, 0)  x 1
+   |Omega| = 12  (v,g,d,e,h*,n,s) = (0, 0, 8, 4, 9, 0, 0)  x 2
+   |Omega| = 12  (v,g,d,e,h*,n,s) = (0, 0, 9, 3, 9, 0, 0)  x 4
+65er m=13: m=13 dim R=65 rank one generators: Y 56, Omega 13
+   |Omega| = 13  (v,g,d,e,h*,n,s) = (3, 0, 1, 2, 4, 3, 0)  x 1
+   |Omega| = 13  (v,g,d,e,h*,n,s) = (3, 0, 2, 1, 4, 3, 0)  x 11
+79er m=16: m=16 dim R=79 rank one generators: Y 62, Omega 17
+   |Omega| = 17  (v,g,d,e,h*,n,s) = (5, 0, 0, 2, 2, 5, 0)  x 9
+=== lauf6: GF(4) control; pair bases; theta against d
+GF(4)-64er: m = 13 r = 64 dim V = 25 left ranks {2: 14, 1: 50}
+  dim D_c: {'(1,0)': 8, '(0,1)': 8, '(1,1)': 9, '(1,w)': 25, '(1,w2)': 25}
+  triple ('(1,0)', '(0,1)', '(1,1)') theta = 0  dim V0 = 25
+  triple ('(1,0)', '(0,1)', '(1,w)') theta = 16  dim V0 = 25
+  triple ('(1,0)', '(0,1)', '(1,w2)') theta = 16  dim V0 = 25
+  triple ('(1,0)', '(1,1)', '(1,w)') theta = 17  dim V0 = 25
+  triple ('(1,0)', '(1,1)', '(1,w2)') theta = 17  dim V0 = 25
+  triple ('(1,0)', '(1,w)', '(1,w2)') theta = 33  dim V0 = 25
+  triple ('(0,1)', '(1,1)', '(1,w)') theta = 17  dim V0 = 25
+  triple ('(0,1)', '(1,1)', '(1,w2)') theta = 17  dim V0 = 25
+  triple ('(0,1)', '(1,w)', '(1,w2)') theta = 33  dim V0 = 25
+  triple ('(1,1)', '(1,w)', '(1,w2)') theta = 34  dim V0 = 25
+  left rank one terms by vanishing colour: {'(1,1)': 16, '(0,1)': 17, '(1,0)': 17}
+d+e, v, g, h*, n, s equal for three bases of every span: yes (asserted)
+theta = 0 implies d = 0 in the pair basis: yes (asserted)
+max of theta - 2*d_min over all spans: 0
+m r g theta e0 d(pair basis) d_min d_max  count
+5 26 0 0 0 0 0 1   1
+5 26 0 0 0 0 0 2   2
+5 26 0 1 0 1 1 1   1
+5 26 0 1 1 1 1 1   21
+5 26 0 2 1 1 1 1   4
+5 26 0 2 2 1 1 1   20
+5 26 0 2 2 1 1 2   1
+5 26 1 0 0 0 0 0   19
+5 27 0 1 0 1 1 2   1
+5 27 0 2 1 2 2 2   1
+5 27 0 2 1 2 2 3   1
+5 27 0 2 2 1 1 2   1
+5 27 0 2 2 2 2 2   3
+5 27 0 3 1 2 2 2   5
+5 27 0 3 2 2 2 2   5
+5 27 0 3 3 2 2 2   1
+5 27 0 4 2 2 2 2   3
+5 27 0 4 3 2 2 2   2
+6 31 0 1 0 1 1 3   4
+6 31 0 1 0 1 1 4   1
+6 31 0 1 1 1 1 3   14
+6 31 0 1 1 1 1 4   1
+6 31 0 2 0 1 1 3   2
+6 31 0 2 1 1 1 3   2
+6 31 0 2 2 1 1 3   31
+6 31 1 0 0 0 0 2   19
+6 32 0 2 0 2 2 4   1
+6 32 0 2 1 1 1 4   1
+6 32 0 2 1 2 2 4   1
+6 32 0 2 2 2 2 4   5
+6 32 0 3 1 2 2 5   1
+6 32 0 3 2 2 2 4   8
+6 32 0 3 3 2 2 4   6
+6 32 0 4 2 2 2 4   1
+6 32 0 4 3 2 2 4   7
+6 32 0 4 4 2 2 4   2
+=== lauf7: walk on product spans of length 5m, m = 3, 4, 5
+m=3 r=15: moves 0, distinct spans 1
+   g theta e0 pi' Omega-generators sorted(D)   count
+   0 0 0 0 4 (2, 2, 2)    1
+m=4 r=20: moves 0, distinct spans 1
+   g theta e0 pi' Omega-generators sorted(D)   count
+   0 0 0 0 4 (2, 2, 4)    1
+m=5 r=25: moves 0, distinct spans 1
+   g theta e0 pi' Omega-generators sorted(D)   count
+   0 0 0 0 5 (3, 3, 4)    1

@@ -364,3 +364,19 @@ Auftrag `auftrag-chatgpt-3213-profil-13-3-13-7.md`. Prüfer unter `chatgpt-3213-
 **Einordnung.** Kein Fortschritt am Profil selbst. Zusammen mit den drei Fano-Zweig-Berichten spricht das dafür, dass m = 13 eine neue Idee braucht, nicht mehr Fallarbeit; Vorschlag: Beweisarchitektur durch Fable (`auftrag-fable-beweisarchitektur-m13.md`, nicht vergeben).
 
 **Nachtrag (21.12.2026, 15:30).** Dots Schranke 2g ≤ d + e (`erkundung/char2-allgemein/chatgpt-m15-frobenius-koszul.md`, nicht gegengelesen) schließt 13.7 aus und gibt für 13.5 einen kurzen Alternativweg. Bei m = 13 bliebe nur 13.3. Fables Architektur-Auftrag ist bis zu Dots Angriff auf den Typ (4,0,1,0) zurückgestellt.
+
+## Fable, Pull Request 1867: `fable-beweisarchitektur-m13.md` (21.12.2026)
+
+Auftrag `auftrag-fable-beweisarchitektur-m13.md` mit Nachtrag (2g ≤ d + e, Ausrichtung auf 13.3). Programme unter `fable-beweisarchitektur-m13/`, gescheiterte Ansätze in `versuche/V-M13-beweisarchitektur.md`.
+
+**Ergebnis (übernommen).** 13.3 ist nicht ausgeschlossen; es bleibt 64 ≤ R_F₂(⟨3,2,13⟩) ≤ 65. Neu:
+- **Satz I:** v, g, h*, n, s und d + e hängen nur vom Produktspann ab, d nicht. 13.2 und 13.3 sind dieselbe Klasse von Spannen in zwei Basen (am binären 65er kommen (d, e) = (0, 3), (1, 2), (2, 1) im selben Spann vor).
+- **Farbhülle und θ** (Kodimension des Pfadraums in D₁ × D₂ × D₃). Bei g = 0: θ = 0 genau dann, wenn der Spann eine straffe Basis hat. θ = 0 fällt bei m = 13 mit der straffen Kette; offen ist genau g = 0, θ ≥ 1, dort d = 1 in jeder Basis.
+- **Paarbasis und Kernterme:** 25 − π′ Paare, 14 + 2π′ Kernterme, 1 ≤ π′ ≤ 3 (π′ ≤ 3 aus Dots Paarzahl, Abgleich offen); höchstens 13 inaktive Kernterme (bedingt auf die straffe Kette); bei π′ = 1 drei Typen von Zusammenstößen aktiver Terme.
+- Plan in Paketen P0 bis P7; P4 und P5 sind endliche Tests über der Fano-Ebene, ein Kandidat für V lässt sich mit `spann.py` sofort prüfen.
+- Übertrag auf 14.3 und 15.3 als Gerüst; dort ist der Zweig θ = 0 der straffe Typ, und (K5) und Lemma S brauchen die kleineren Breiten.
+- Dots Schranke 2g ≤ d + e nachvollzogen.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (knapp acht Minuten, Eingänge aus `erkundung/` und `verfahren/`): `lauf.txt` zeichengleich, auch der zeitbegrenzte `lauf7.py`.
+
+**Einordnung.** Die straffe Kette (`opus-moonshot-a13-f2.md` §§1–2, 4) ist nicht gegengelesen; an ihr hängen 13.1, 13.2, der Zweig θ = 0 und (K5). Aufträge: Gegenlesung P0 durch Dot (`auftrag-chatgpt-gegenlesung-straffe-kette.md`), Gegenlesung P1 und P2 durch Opus (`auftrag-opus-gegenlesung-produktspann.md`). P3 bis P5 erst danach.
