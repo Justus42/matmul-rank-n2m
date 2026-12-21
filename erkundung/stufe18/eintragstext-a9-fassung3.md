@@ -18,9 +18,9 @@ The tensor rank of 3×2 by 2×9 matrix multiplication is 45 over every field
 
 ## Abstract
 
-For a field K, let R_K(⟨n,p,m⟩) denote the tensor rank of multiplying an n × p matrix by a p × m matrix over K, that is, the least number of products in a bilinear algorithm. This entry registers a Lean 4 proof, with Mathlib, that R_K(⟨3,2,9⟩) = 45 for every field K, with no condition on the characteristic.
+For a field K, let R_K(⟨n,p,m⟩) denote the tensor rank of multiplying an n × p matrix by a p × m matrix over K, that is, the least number of products in a bilinear algorithm for this multiplication. This entry registers a Lean 4 proof, using Mathlib, that R_K(⟨3,2,9⟩) = 45 for every field K, with no condition on the characteristic.
 
-The upper bound 45 comes from an algorithm with 45 products built in this repository after the construction of Hopcroft and Kerr (1971); its integer tables were computed here, not copied from their paper. The contribution is the lower bound 45. The strongest lower bound we found in the literature for this format is 44, from Yang's general bound R(⟨3,2,m⟩) ≥ ⌈(24m + 2)/5⌉ (arXiv:2609.14393). Hopcroft and Kerr conjectured that their construction is optimal, which predicts 45 at m = 9; we found no earlier proof of this value. For every m ≥ 16 the conjecture fails (Section I.7). This rests on a literature check of 20 December 2026 with the limitations stated in Section I.4.
+The upper bound 45 comes from an algorithm with 45 products that was built in this repository, modeled on the construction of Hopcroft and Kerr (1971); its integer tables were computed here, not copied from their paper. The contribution is the lower bound 45. The strongest lower bound we found in the literature for this format is 44, from Yang's general bound R_K(⟨3,2,m⟩) ≥ ⌈(24m + 2)/5⌉ over every field (arXiv:2609.14393). Hopcroft and Kerr conjectured that their construction is optimal, which predicts the value 45 at m = 9; we found no earlier proof of this value. The conjecture fails for every m ≥ 16 (Section I.7). These findings rest on literature checks of 20 and 21 December 2026, subject to the limitations stated in Section I.4.
 
 The research and the formalization for this entry were carried out by AI systems; the work was coordinated by Justus Jeserigk. According to the project's records, no human wrote or reviewed the mathematical arguments of this entry or its Lean proofs.
 
@@ -143,3 +143,11 @@ Nachtrag zu Fassung 3 (21.12.2026, nach den Entscheidungen von Justus zu Nr. 37 
 
 - **I.4:** Halbsatz zur Wiederholung der Literaturwache am 21.12.2026 ohne neuen Fund, mit Pfad des Berichts (Nr. 38).
 - **I.6:** Satz zur Rolle von Justus Jeserigk unter `authors`, beim Satz zur Koordination (Nr. 37); die Wiederholung der Wache bei der Rolle von ChatGPT.
+
+Nachtrag zu Fassung 3 (21.12.2026, Sprach-Check von Titel und Abstract, `erkundung/stufe18/redteam/claude/sprachcheck-fable.md`; Übernahme nach Entscheidung von Justus):
+
+- **Abstract, Vorschläge 2, 3, 5, 6 und 7 wörtlich:** „that was built in this repository, modeled on the construction of Hopcroft and Kerr (1971)“ (2); „in a bilinear algorithm for this multiplication“ (3); „predicts the value 45 at m = 9“ (5); „The conjecture fails for every m ≥ 16 (Section I.7).“ (6); „using Mathlib“ statt „with Mathlib“ (7).
+- **Abstract, Vorschlag 1 in der Fassung von Justus:** „These findings rest on literature checks of 20 and 21 December 2026, subject to the limitations stated in Section I.4.“ statt „This rests on a literature check of 20 December 2026 with the limitations stated in Section I.4.“
+- **Abstract, Vorschlag 4 in der Fassung von Justus:** „Yang's general bound R_K(⟨3,2,m⟩) ≥ ⌈(24m + 2)/5⌉ over every field (arXiv:2609.14393)“.
+- **Titel:** unverändert.
+- **YAML:** derselbe Wortlaut in `project.description` (Pull Request an `stufe18`). Wegen der Grenze von 10 000 Zeichen ist dort der Satz zu den früheren Einträgen gestrafft, ohne Inhalt zu streichen.
