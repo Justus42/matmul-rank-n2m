@@ -1,0 +1,10 @@
+r_raw r_q Anzahl
+0 0 1
+1 1 28
+2 1 42
+2 2 336
+3 2 462
+3 3 1956
+raw2_q1 Paare [10] Ränge 2 1 Annullator [1, 2, 0]
+raw3_q2_Grad1 Paare [10, 4] Ränge 3 2 Annullator [1, 2, 0]
+raw3_q2_Grad2 Paare [10, 20] Ränge 3 2 Annullator [1, 2, 4]
