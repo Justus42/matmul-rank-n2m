@@ -10604,3 +10604,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage außerhalb der Stufe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Stufe 18, Prüfprogramm und Aussagen-Abgleich zurück
+
+- **Zurück, S18-03** (Claude Code, frische Sitzung, Pull Request 1780, auf `main`): zweites Prüfprogramm `pruefer/zweitpruefung-s18/pruefe.py` in Python mit ganzen Zahlen. 30er für ⟨3,2,6⟩: 1 296 Brent-Gleichungen; Block der Länge 15: 324; 45er für ⟨3,2,9⟩: 2 916 Gleichungen über ℤ, je ohne Verletzung, auf zwei getrennten Rechenwegen. Lean-Tabellen gleich der JSON-Datei. Vom Begleitchat auf den Repo-Dateien nachgelaufen, Ausgabe gleich.
+- **Zurück, S18-04** (Prüfer, Pull Request 1779, auf `main`): `ChallengeRankNine.lean` (SHA-256 `138f0a64…c8ca63`) **bestätigt**. Leseliste eingehalten; eingeblendet war nur `CLAUDE.md`.
+- **Zurück, S18-05** (GPT 6.2 Sol, Batch, fertig 02:50 MEZ): **CONFIRMED**. Wörtlich in `pruefvermerke/openrouter/s18-aussagenabgleich-sol.md`. Kosten unter 0,01 US-$.
+- **Stand:** Für den Satz liegen Bau, Comparator, Zweitlauf, Probe, zwei Prüfprogramme nach 5.2 und zwei bestätigende Aussagen-Abgleiche vor. Den Status setzt Justus. Offen danach: Schlusslauf mit Übersicht, Abhängigkeitsliste und Übertrag der Literaturwache, Eintragstext, Red-Team.
+- **Verbrauch:** 3 von 6 Claude-Code-Sitzungen, 1 von 1 Fremdmodell-Anfrage.
+- **Nachgeführt:** `STATUS.md` (Begleitchat als Schreibhand), Übergabe.
