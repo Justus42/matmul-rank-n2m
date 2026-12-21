@@ -1,0 +1,25 @@
+HK m=5: m=5 r=25 dim V=10 bases=20  (1s)
+   point checks: {'dimS=rank ev(V)': 60, 'n two-eq = n minors': 60, 'n = n from ev(V) only': 60, 's = s from ev(V) only': 60, 'l_v0(t) != 0 all t': 55, 'points': 60}
+   invariant classes (v,g,h*,n,s,d+e): [(1, 0, 2, 1, 0, 1.0)]
+   |Omega|=5 (v,g,d,e,h*,n,s)=(1, 0, 0, 1.0, 2, 1, 0) x20
+   identity outer basis: points with some l_v0(t)=0: 6/6, of these n(two-eq) != n(minors): 0
+65er m=13: m=13 r=65 dim V=26 bases=12  (4s)
+   point checks: {'dimS=rank ev(V)': 36, 'n two-eq = n minors': 36, 'n = n from ev(V) only': 36, 's = s from ev(V) only': 36, 'l_v0(t) != 0 all t': 34, 'points': 36}
+   invariant classes (v,g,h*,n,s,d+e): [(3, 0, 4, 3, 0, 3.0)]
+   |Omega|=13 (v,g,d,e,h*,n,s)=(3, 0, 0, 3.0, 4, 3, 0) x1
+   |Omega|=13 (v,g,d,e,h*,n,s)=(3, 0, 2, 1.0, 4, 3, 0) x11
+   identity outer basis: points with some l_v0(t)=0: 6/6, of these n(two-eq) != n(minors): 0
+69er m=13: m=13 r=69 dim V=30 bases=6  (2s)
+   point checks: {'dimS=rank ev(V)': 18, 'n two-eq = n minors': 18, 'n = n from ev(V) only': 18, 's = s from ev(V) only': 18, 'l_v0(t) != 0 all t': 16, 'points': 18}
+   invariant classes (v,g,h*,n,s,d+e): [(0, 0, 9, 0, 0, 12.0)]
+   |Omega|=9 (v,g,d,e,h*,n,s)=(0, 0, 1, 11.0, 9, 0, 0) x1
+   |Omega|=9 (v,g,d,e,h*,n,s)=(0, 0, 5, 7.0, 9, 0, 0) x1
+   |Omega|=10 (v,g,d,e,h*,n,s)=(0, 0, 5, 7.0, 9, 0, 0) x1
+   |Omega|=10 (v,g,d,e,h*,n,s)=(0, 0, 7, 5.0, 9, 0, 0) x1
+   |Omega|=11 (v,g,d,e,h*,n,s)=(0, 0, 8, 4.0, 9, 0, 0) x2
+   identity outer basis: points with some l_v0(t)=0: 6/6, of these n(two-eq) != n(minors): 0
+79er m=16: m=16 r=79 dim V=31 bases=4  (2s)
+   point checks: {'dimS=rank ev(V)': 12, 'n two-eq = n minors': 12, 'n = n from ev(V) only': 12, 's = s from ev(V) only': 12, 'l_v0(t) != 0 all t': 10, 'points': 12}
+   invariant classes (v,g,h*,n,s,d+e): [(5, 0, 2, 5, 0, 2.0)]
+   |Omega|=17 (v,g,d,e,h*,n,s)=(5, 0, 0, 2.0, 2, 5, 0) x4
+   identity outer basis: points with some l_v0(t)=0: 6/6, of these n(two-eq) != n(minors): 0
