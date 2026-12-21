@@ -450,3 +450,19 @@ Auftrag `auftrag-chatgpt-13-3-pi-zwei.md`. Programme unter `chatgpt-13-3-pi-zwei
 **Nachgerechnet (Begleitchat).** `run.sh` (zweieinhalb Minuten): alle Ausgaben gleich den Referenzen (`diff -r`).
 
 **Einordnung.** π′ = 2 ist deutlich breiter als π′ = 1; ohne Untergrenze für κ₀ reicht Zeilenarbeit nicht. Folgeauftrag `auftrag-chatgpt-13-3-pi-zwei-rest.md` (zuerst eine Untergrenze für κ₀).
+
+## Opus, Pull Request 1888: `gegenlesung-13-3-pi-eins.md` (21.12.2026)
+
+Auftrag `auftrag-gegenlesung-13-3-pi-eins.md` (Opus, Effort high, Wahl von Justus).
+
+**Ergebnis (übernommen).** Voller Lauf von `chatgpt-13-3-kappa-zehn/run.sh` (alle 56 Bahnen beider Zeilen in neunzehn Teilläufen), zeichengleich mit den Referenzen. **Kein Schritt falsch, keine Lücke mit Gegenbeispiel.** Präzisierungen P1 (Auswertungsfilter ausschreiben, braucht u ≤ 1), P2 (Übergabe an Teil 1 nur für eine Zeile, die am Rahmentest fällt), P3 bis P5. **Gesamturteil: π′ = 1 fällt** nach seiner Lesung. Nur nach Lesart, nicht im Einzelnen nachvollzogen: B1 §§2.3–2.4, B3 §2 ab den Ergänzungen, B3 §3, §5.1 ab den Dualblöcken, §5.2. Teil 2 (vermutet): Der Auswertungsfilter trägt bei π′ = 2 nur für u ≤ 1; Kapazitätsbilanz je Defektklasse für eine Untergrenze von κ₀; `kappa.cpp` auf eine Defektebene umstellen.
+
+## Dot: `chatgpt-13-3-pi-zwei-rest.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-13-3-pi-zwei-rest.md`. Programme unter `chatgpt-13-3-pi-zwei-rest/` (Eingabe `input.jsonl` hat denselben SHA-256 wie `chatgpt-13-3-pi-zwei/referenz/rest.jsonl` auf `main`), Lauf in `begleitchat-lauf-13-3-pi-zwei-rest.txt`.
+
+**Ergebnis (übernommen).** Bei π′ = 2: **κ₀ ≥ 8** (gemeinsame Kapazität der Defektebene, höchstens zehn Punkte über die drei Klassen, Auswertungs- und Schnittpreis). Bei κ₀ = 8 nur (β) = (6, 8, 9), (w) = (6, 8, 8), Klassen mit 2, 3, 5 aktiven Paaren, alle linken Faktoren auf einer Fano-Geraden. Am Zehnerrand fällt (6, 7, 10). **41 Zeilen** statt 123 (22 bei κ₀ = 8, 14 bei 9, fünf bei 10).
+
+**Nachgerechnet (Begleitchat).** `run.sh` (gut fünf Sekunden): alle Ausgaben gleich den Referenzen.
+
+**Einordnung.** Nicht gegengelesen. Folgeauftrag `auftrag-chatgpt-13-3-pi-zwei-schluss.md`. Moonshot von der Konstruktionsseite: `auftrag-opus56-moonshot-64er-suche.md`.

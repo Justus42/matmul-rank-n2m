@@ -1,0 +1,3 @@
+Aktive 12 Histogramm {3: 216, 4: 54} Zeuge None
+Aktive 11 Histogramm {3: 2394, 4: 540} Zeuge None
+Aktive 10 Histogramm {3: 12702, 4: 2670} Zeuge None

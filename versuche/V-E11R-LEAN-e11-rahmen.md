@@ -1,0 +1,21 @@
+# V-E11R-LEAN – E₁₁ über F₂ in Lean: Die Rahmenfrage ist entschieden, die Kette läuft jetzt im Rahmen `BinaryFrame` bis `CrossY`
+
+- **Ziel (offen):** `Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11` in Lean, außerhalb der Stufen. Sechster Abschnitt: die Rahmenfrage aus `opus-lean-e11-crossy.md`, dann die Kette im Rahmen mit `BinaryFrame`. Auftrag `erkundung/char2-allgemein/auftrag-opus-lean-e11-rahmenfrage.md`, Bericht `erkundung/char2-allgemein/opus-lean-e11-rahmenfrage.md`.
+- **Gescheitert ist der Ansatz, `NoProfile11` auf den binären Rahmen mit `Moves` zurückzuführen (hergeleitet, in Lean):**
+  - `not_idem_ratFunc`: Die Hypothese `∀ x : k, x * x = x` der Kette ist für `k = RatFunc (ZMod 2)`, den Körper von `alg` in `NoProfile11`, falsch. Kein Satz mit `hbin` ist dort anwendbar.
+  - `reduces_iff`: Eine profiltreue Zurückführung der `NoProfile11`-Daten auf F₂-Algorithmen mit `Moves` und `Scaled` gibt es genau dann, wenn `NoProfile11 (ZMod 2) profileE11` gilt. Der Zielrahmen ist leer (`e11_false_F2`). Die Zurückführung ist also kein schwächerer Weg, sondern die Aussage selbst.
+  - Inhaltlicher Grund: Auf Y ist a(t) = Sᵀu/(Sᵀu)₀ mit binärem u (`a_on_Y_frame`). Bei passendem S, etwa erste Spalte (1, X, X²) über F₂(X), sind das sieben verschiedene Punkte (hergeleitet von Hand, nicht in Lean). Die Zählung dim (HP₂)_Y ≤ 4 · #Punkte gibt dann nur ≤ 28.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`):** Paket `erkundung/char2-allgemein/lean/paket-e11-rahmen/`.
+  - Teil (c) für `BinaryFrame` (`part_c_frame`), die zwei Fälle (`e11_cases_frame`, `e11_cases_noProfile`) und der Gleichheitsfall k = 10 (`e11_k10_sharp_frame`).
+  - Die Kette k = 10 aus `paket-e11-k-zehn` für `BinaryFrame`: `crossU_of_crossY_frame`, `e11_k11_of_syzU_frame`, `e11_k11_of_crossU_frame`, `e11_k11_of_crossY_frame`, `e11_k11_of_crossY_noProfile`.
+  - `a_on_Y_frame`: a auf Y ist binär bis auf den gemeinsamen Basiswechsel S.
+- **Woran es hängt:** `CrossY` im Fall (10, 18, 2) bei bis zu sieben Punkten, dann der Fall (11, 21) (Astra §§4–6). Grund des Abbruchs: Rechenblöcke; kein mathematisches Hindernis gefunden.
+- **Was hilft (hergeleitet):**
+  - In den Rahmenkoordinaten ã = (Sᵀ)⁻¹a gilt ã = w/ℓ mit w = c·g. Die Räume X·Pᵢ sind für ã und a dieselben (`aT_mul_mem`, `aVec_eq`), weil S konstant ist. Auf Y sind die Werte von ã binäre Vektoren mal Skalar.
+  - Die binäre Normalenidentität wird zu κ · ℓ⁻¹(ã × b̃) = det T · (ã × ã^[2]) mit κ = g₀g₁(g₁ − g₀) (`frame_normal_identity`). Kern ist die Ringidentität `frame_pair`.
+  - Die Injektivität der neuen Normalenabbildung folgt aus der alten (`E11Kubik.normalMap_injOn`) über das Spatprodukt (`triple_transform`). Neu zu beweisen ist nichts über Θ.
+- **Technisches:**
+  - Matrixinverse und Determinanten über `RatFunc k` nicht über einen Hilfssatz `[Field L]` laufen lassen. Die Instanzen `Field.toCommRing` und die gesuchte `CommRing`-Instanz von `RatFunc` sind nur teuer definitorisch gleich (`whnf`-Zeitüberschreitung). Abhilfe: den Hilfssatz über `F` selbst formulieren (`inv_formula_SF`) oder über `[CommRing R]`.
+  - `ring` innerhalb von `first | …` nicht nehmen: Es fällt auf `ring_nf` zurück, gelingt dann ohne zu schließen, und `first` versucht keine Alternative mehr. `ring1` nehmen.
+  - `ᵀ` und `*ᵥ` brauchen `open scoped Matrix`.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-rahmenfrage`, 21.12.2026.

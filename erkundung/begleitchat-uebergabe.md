@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **894.**, der nächste der **895.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **895.**, der nächste der **896.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -368,3 +368,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 17:45:** S18-10 (Rollen gekürzt, #1879) nachgetragen; Dot π′ = 1 Rest (zwei Zeilen bei κ₀ = 10 offen) und Opus #1880 (paket-e11-kubik) abgelegt. Vergeben: Dot κ₀ = 10, Opus Lean E₁₁ k = 10. LOG-Teil 892 (vergeben), nächster der 893.
 - **21.12., 18:45:** Dot κ₀ = 10 (π′ = 1 fällt ganz, ungeprüft) und Opus #1882 (Rückführung auf CrossY) abgelegt. Vergeben: Dot π′ = 2, Opus CrossY; Gegenlesung π′ = 1 abgelegt, Modell offen. LOG-Teil 893 (vergeben), nächster der 894.
 - **21.12., 19:15:** Dot π′ = 2 (123 Zeilen offen) und Opus #1885 (E₁₁ nur im binären Rahmen widersprüchlich, Rahmenfrage offen) abgelegt. Vergeben: Dot π′ = 2 Untergrenze, Opus Rahmenfrage. Gegenlesung π′ = 1 wartet auf Modellwahl. LOG-Teil 894 (vergeben), nächster der 895.
+- **21.12., 19:15:** Gegenlesung π′ = 1 (`gegenlesung-13-3-pi-eins`) läuft mit Opus, Effort high (Wahl von Justus).
+- **21.12., 21:30:** Opus #1888 (π′ = 1 gegengelesen, fällt), Opus #1889 (Rahmenfrage: nein, Umstellung auf BinaryFrame), Dot π′ = 2 (κ₀ ≥ 8, 41 Zeilen) abgelegt. Vergeben: Dot π′ = 2 Schluss; Opus 5.6: E₁₁ sieben Punkte, Moonshot 64er-Suche, Moonshot m = 14/15. LOG-Teil 895 (vergeben), nächster der 896.

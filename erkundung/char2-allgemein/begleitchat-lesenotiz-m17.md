@@ -422,3 +422,13 @@ Auftrag `auftrag-opus-lean-e11-crossy.md`.
 **Geprüft am Pull Request (Begleitchat).** Actions: alle fünfzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
 
 **Einordnung.** E₁₁ ist für `NoProfile11` weiter offen. Folgeauftrag `auftrag-opus-lean-e11-rahmenfrage.md`: zuerst entscheiden, ob `NoProfile11` sich auf den binären Rahmen zurückführen lässt, sonst die Kette auf `BinaryFrame` umstellen.
+
+## Opus, Pull Request 1889: `opus-lean-e11-rahmenfrage.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-e11-rahmenfrage.md`.
+
+**Ergebnis (übernommen).** **Antwort: nein.** `NoProfile11 (ZMod 2) profileE11` lässt sich nicht auf den binären Rahmen mit `Moves` zurückführen: Die Kette seit `paket-e11-kubik` setzt x² = x im Koeffizientenkörper voraus, was über `RatFunc (ZMod 2)` falsch ist (`not_idem_ratFunc`); eine Zurückführung wäre so stark wie die Aussage selbst (`reduces_iff`); im Rahmen von `NoProfile11` gibt es bis zu sieben Punkte auf Y (`a_on_Y_frame`). Neues Paket `paket-e11-rahmen`: Rahmenkoordinaten ã, Normalenidentität im Rahmen (`frame_normal_identity`), Teil (c) (`part_c_frame`), Reduktion von k = 10 auf `CrossY` im Rahmen. Offen: Punktzählung mit sieben Punkten, `CrossY` bei (10, 18, 2), der Fall (11, 21).
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle sechzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
+
+**Einordnung.** Die Sätze der Pakete `paket-e11-kubik`, `paket-e11-k-zehn`, `paket-e11-crossy` tragen für `NoProfile11` nichts. Folgeauftrag `auftrag-opus-lean-e11-sieben.md` (Opus 5.6). Moonshot zu m = 14, 15: `auftrag-opus56-moonshot-m14-m15.md`.

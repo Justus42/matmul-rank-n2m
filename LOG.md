@@ -11150,3 +11150,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (Hinweis zum Rahmen bei den E₁₁-Paketen), zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfundneunzigster Teil: π′ = 1 gegengelesen, κ₀ ≥ 8 bei π′ = 2, Rahmenfrage bei E₁₁ beantwortet
+
+- **Nachgetragen:** Die Gegenlesung von π′ = 1 lief mit Opus, Effort high (Wahl von Justus; Pull Request 1887, hier enthalten).
+- **Abgelegt (Pull Request 1888, enthalten):** Opus `erkundung/moonshots/3213-fanokern/gegenlesung-13-3-pi-eins.md`: voller Lauf des Zehnerprüfers zeichengleich; kein Schritt falsch; Präzisierungen P1 bis P5; π′ = 1 fällt nach seiner Lesung, einzelne Teile nach Lesart.
+- **Abgelegt (Pull Request 1889, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-e11-rahmenfrage.md` mit `paket-e11-rahmen`: `NoProfile11` lässt sich nicht auf den binären Rahmen zurückführen; Kette im Rahmen `BinaryFrame` bis Teil (c) und `CrossY`. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-zwei-rest.md` mit Programmen: κ₀ ≥ 8 bei π′ = 2, 41 Zeilen offen.
+- **Nachgerechnet:** Dots `run.sh`, Ausgaben gleich, Eingabe byte-gleich mit der Restliste auf `main`. Actions an den Pull Requests 1888 und 1889 grün, alle sechzehn Erkundungspakete.
+- **Zurück:** `gegenlesung-13-3-pi-eins`, `opus-lean-e11-rahmenfrage`, `chatgpt-13-3-pi-zwei-rest`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-zwei-schluss`; Opus 5.6 `opus-lean-e11-sieben`, `opus56-moonshot-64er-suche`, `opus56-moonshot-m14-m15`.
+- **Nachgeführt:** `erkundung/stand.yml` (π′ = 1 gegengelesen; Hinweis zu den E₁₁-Paketen im engen Rahmen), zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
