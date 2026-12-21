@@ -1,0 +1,12 @@
+colour (1, 0)
+   E!=0: False  K3-part 9/9  rest 5/5  total 14/14  : 36 (s,r) classes
+   E!=0: True   K3-part 9/9  rest 3/5  total 12/14  : 48 (s,r) classes
+   E!=0: True   K3-part 9/9  rest 4/5  total 13/14  : 24 (s,r) classes
+colour (0, 1)
+   E!=0: True   K3-part 9/9  rest 2/5  total 11/14  : 24 (s,r) classes
+   E!=0: True   K3-part 9/9  rest 3/5  total 12/14  : 48 (s,r) classes
+   E!=0: True   K3-part 9/9  rest 4/5  total 13/14  : 48 (s,r) classes
+colour (1, 1)
+   E!=0: True   K3-part 9/9  rest 2/5  total 11/14  : 48 (s,r) classes
+   E!=0: True   K3-part 9/9  rest 3/5  total 12/14  : 24 (s,r) classes
+   E!=0: True   K3-part 9/9  rest 4/5  total 13/14  : 48 (s,r) classes
