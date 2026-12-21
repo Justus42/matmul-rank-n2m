@@ -11021,3 +11021,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertdreiundachtzigster Teil: m = 10 über F₂ in Lean, Eingänge von C₁₂, m = 19
+
+- **Abgelegt (Pull Request 1859, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-k6-k7.md` mit `paket-k6-k7`: `ten_rank_ge_50 : 50 ≤ tensorRank (ZMod 2) 3 2 10` ohne Zusatzannahme. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Abgelegt (Pull Request 1860, enthalten):** Opus `erkundung/a10-a12/opus-c12-eingaenge.md`: Rahmeneingänge von C₁₂ tragen; Nachbau von Nr. 2 Grad eins nur zur Projektionsstufe.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-m19-zwei-profile.md` mit Programmen: straffes Profil bei m = 19 fällt; 93 ≤ R_F₂ ≤ 94 bleibt.
+- **Nachgerechnet:** Dots `run.sh`; Opus' `run.sh` (C₁₂-Eingänge); Ausgaben gleich. Alle neun Erkundungspakete bauen in Actions.
+- **Zurück:** `opus-lean-k6-k7`, `opus-c12-eingaenge`.
+- **Vergeben:** Opus `opus-lean-m11-rest`.
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

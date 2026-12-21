@@ -306,3 +306,23 @@ Auftrag `auftrag-opus-lean-k5-k7.md`. Abbruch nach der Abbruchregel; Ziel nicht 
 **Geprüft am Pull Request (Begleitchat).** Actions: alle acht Pakete grün, darunter `paket-k5-k7`. Workflow: ein Matrixeintrag.
 
 **Einordnung.** Für m = 10 in Lean fehlen noch K6 und K7 (Auftrag `auftrag-opus-lean-k6-k7.md`).
+
+## Opus, Pull Request 1859: `opus-lean-k6-k7.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-k6-k7.md`. **Ziel erreicht.**
+
+**Ergebnis (übernommen).** `ten_restA10'` und `ten_rank_ge_50 : 50 ≤ tensorRank (ZMod 2) 3 2 10`, ohne Zusatzannahme und ohne `sorry`; Astras Ungleichung mitbewiesen (`card_add_finrank_S_le`). Achsen nur `propext`, `Classical.choice`, `Quot.sound`. Stützt sich auf die achtzehn unveränderten Module der Vorgängerpakete und den Hauptbaum `lean/`.
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle neun Pakete grün, darunter `paket-k6-k7`. Workflow: ein Matrixeintrag.
+
+**Einordnung.** Mit der Obergrenze 5m = 50 (Hopcroft–Kerr, im Hauptbaum) ist R_{F₂}(⟨3,2,10⟩) = 50 damit in Lean vollständig, als Erkundungspaket, nicht im Hauptbaum und nicht nach 5.1 geprüft. Für eine Einreichung bräuchte es eine Stufe mit Portierung, Aussagen-Abgleich und Schlusslauf. Nächster Lean-Schritt: m = 11 (`auftrag-opus-lean-m11-rest.md`).
+
+## Dot: `chatgpt-m19-zwei-profile.md` (21.12.2026)
+
+Upload von Justus, Fortsetzung von `chatgpt-m19-f2.md`. Programme unter `chatgpt-m19-zwei-profile/`, Lauf in `begleitchat-lauf-m19-zwei-profile.txt`.
+
+**Ergebnis (übernommen).** Bei ⟨3,2,19⟩ über F₂, Länge 93: Das straffe Profil (0, 0, 0, 3, 6) fällt, vollständige Aufzählung mit dem binären Abstieg aus 13.5 (maximaler augmentierter Rang 20 statt 21). Für das zweite Profil (0, 1, 0, 0, 7): (k_H, L) = (18, 33) oder (19, 36), H_λ = H generisch; bei k_H = 19 kein linearer Annullator in S, erster Fehler höchstens eindimensional; 39 numerische Hilfstupel bleiben. Das Intervall 93 ≤ R_{F₂}(⟨3,2,19⟩) ≤ 94 bleibt.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (Node, Python): „Aufzählung und Gegenlauf stimmen überein.“, Rest-Ausgabe gleich.
+
+**Einordnung.** Ein echter Profilausschluss bei m = 19, gestützt auf den gegengelesenen Abstieg von 13.5. Gegenlesen zusammen mit dem nächsten m = 19-Schritt.
