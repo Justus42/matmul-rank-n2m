@@ -1,0 +1,19 @@
+PROJ=1
+IIa-1 SINGLE fs=0: #act=10, leaves=196, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-1 SINGLE ft=0: #act=4, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-1 SINGLE fs+ft=0: #act=8, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-1 SINGLE fs=u: #act=8, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-1 SINGLE ft=u: #act=6, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-1 SINGLE fs+ft=u: #act=10, leaves=222, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-2 SINGLE fs=0: #act=10, leaves=196, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-2 SINGLE ft=0: #act=6, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-2 SINGLE fs+ft=0: #act=10, leaves=222, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-2 SINGLE fs=u: #act=8, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-2 SINGLE ft=u: #act=4, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIa-2 SINGLE fs+ft=u: #act=8, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIb SINGLE fs=0: #act=14, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIb SINGLE ft=0: #act=8, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIb SINGLE fs+ft=0: #act=8, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIb SINGLE fs=u: #act=10, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIb SINGLE ft=u: #act=8, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
+IIb SINGLE fs+ft=u: #act=8, leaves=0, surv_BD_I=0, surv_all=0, min_dim=99
