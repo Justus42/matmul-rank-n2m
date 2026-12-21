@@ -10696,3 +10696,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsechsundfünfzigster Teil: C₁₂ Rest Nr. 3 (Astra)
+
+- **Abgelegt:** Astra (Pull Request 1796, enthalten) `erkundung/a10-a12/codex-astra-c12-rest3.md` mit Programmen unter `codex-astra-c12-rest3/` und Versuchsnotiz `versuche/V-C12-rest3-projektion.md`. Rest Nr. 3 von C₁₂ ausgeschlossen: nach Projektion eine Normalform, danach höchstens zehn passende Ω-Stellen bei 17 benötigten.
+- **Nachgerechnet:** `run.sh` (search, lift), Ausgaben zeichengleich.
+- **Zurück:** Auftrag `codex-astra-c12-rest3`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

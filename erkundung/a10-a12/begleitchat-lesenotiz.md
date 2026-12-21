@@ -573,3 +573,19 @@ Abgelegt mit dem Programm als `chatgpt-c12-lemma-b/c12lemmab.py`. Attribution: O
 **Nachgerechnet (Begleitchat).** `kontrolle_d.py` (Positivkontrolle an neun Verfahren) und `konstanter_teil.py` (Aufzählung zu Satz F) laufen mit Exit 0, die Ausgaben sind zeichengleich mit den abgelegten Läufen (bei `konstanter_teil.py` bis auf die Laufzeitangaben; Laufzeit hier etwa viereinhalb Minuten).
 
 **Einordnung.** Der Zugang über ker ζ und ⟨2,2,12⟩ ist erledigt (`versuche/V-C12-quotient-222.md`). Neu ist, dass Rest Nr. 3 jetzt eine endliche Suchfrage ist. Ob sie in vertretbarer Zeit endet, ist offen. Die Reste Nr. 4 bis 6 sind dafür noch nicht vorbereitet.
+
+## Astra, Pull Request 1796: `codex-astra-c12-rest3.md` (21.12.2026)
+
+Auftrag `auftrag-codex-astra-c12-rest3.md`, Lesestand `e359a0a`.
+
+**Ergebnis (übernommen).**
+- Rest Nr. 3 von C₁₂ ist unter den übernommenen Profileingängen ausgeschlossen.
+- Weg: Projektion des Fehlers längs des konstanten Teils auf die Relationsmatrizen M: Λ → Mat₃(F₂); Bahnsuche über die Bildräume (h = 1 bis 5). Bei e = 1 bleibt nichts, bei e = 0 bleiben sechs Belegungen, die sich nur in der Farbwahl unterscheiden, also eine Normalform.
+- Die Normalform erzwingt sieben Stellen (je zwei pro Zeilentyp und eine inaktive). Hebt man sie in die Farbräume zurück und ergänzt auf Dimension 21, passen in jedem der 28 568 Blätter höchstens zehn Ω-Produkte zum Pfadraum; gebraucht werden 17.
+- Zwei unabhängige Zählungen (Pfadklassen und volle 45-Bit-Tensoren) stimmen an jedem Blatt überein. Kein Solver, kein Zufall.
+- Übernommen, nicht nachgeprüft: Unabhängigkeit der Produkte, 42/17 Stellen, Punkt- und Farbzerfall von B, binärer Raum 𝒟, Lemma B samt Ausschluss von Grad zwei, keine linearen Annullatoren von U.
+- Auf Nr. 4 bis 6 nicht unmittelbar übertragbar (k_H = 12 geht in die Determinante ein).
+
+**Nachgerechnet (Begleitchat).** `run.sh` (beide Programme, g++ -O3) läuft mit Exit 0 in etwa 13 Sekunden; `search.txt` und `lift.txt` zeichengleich.
+
+**Einordnung.** Der erste der acht C₁₂-Reste ist zu. Die Rechnung ist schnell und doppelt gezählt, aber die Reduktion in §§1–3 (Projektion, Normalform, die sieben notwendigen Stellen) ist Prosa von Astra und braucht eine Gegenlesung, bevor man auf ihr baut. Offen bleiben Nr. 1, 2, 7, 8 (ℓ₀ > 0) und Nr. 4 bis 6.

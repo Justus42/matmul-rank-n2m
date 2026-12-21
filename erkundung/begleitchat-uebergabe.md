@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **855.**, der nächste der **856.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **856.**, der nächste der **857.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -324,3 +324,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 04:00:** Opus #1791 (Kubik-Lemma über F_q, Steigung über F₃ 3303/680; Hinweis auf first_budget im Hauptbaum) abgelegt, nachgelaufen. LOG-Teil 853 (vergeben), nächster der 854.
 - **21.12., 04:10:** Dot m = 18 über F₂ (89 an Länge 88 geschlossen, Steigung 327/67 mit Zusatz-Eingang) abgelegt, nachgelaufen; Auftrag an Dot: m = 19, Länge 93. LOG-Teil 854 (vergeben), nächster der 855.
 - **21.12., 04:20:** Auftrag an Fable: Dimensionsformel der H-Stufe (untere Schranke für dim HP₁), Folgen über jedem Körper, F₃ und F₂. Freigabe Justus 03:45. LOG-Teil 855 (vergeben), nächster der 856.
+- **21.12., 04:30:** Astra #1796 (C₁₂ Rest Nr. 3 fällt: höchstens zehn von 17 Ω-Stellen) abgelegt, nachgelaufen. LOG-Teil 856 (vergeben), nächster der 857.
