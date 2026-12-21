@@ -352,3 +352,13 @@ Upload von Justus; Bericht zum Hinweis oben. Prüfer unter `chatgpt-f2-defektpre
 **Nachgerechnet (Begleitchat).** `node pruefer.cjs`: Exit 0, Ausgabe zeichengleich (Tabelle der elf Fälle, W-Zeuge).
 
 **Einordnung.** Dritter lokaler Bericht in Folge auf Zweig 28/36 ohne neuen Ausschluss nach 137 → 111. Werkzeuge sauber, Ertrag für m = 13 derzeit null; der Transfer setzt einen nachgewiesenen festen Kern im konkreten Restfall voraus.
+
+## Dot: `chatgpt-3213-profil-13-3-13-7.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-3213-profil-13-3-13-7.md`. Prüfer unter `chatgpt-3213-profil-13-3-13-7/`, Lauf in `begleitchat-lauf-profil-13-3.txt`.
+
+**Ergebnis (übernommen).** Dot wählt 13.3 und schließt es **nicht** aus. Gefunden: ein gemeinsames Budget Σ_a rk 𝒟(a) ≤ 42 über die drei binären Richtungen (aus einem Minor von G und der Nullstellenordnung an den binären Punkten); modulo der Summe B der drei binären Kreuzräume ein lineares Büschel vom generischen Rang höchstens eins, mit 23 ≤ dim B ≤ 25; ein Hilbertfilter mit 37 numerischen Hilfsfällen in sechs Formaten (k_H, L). Bei dim B = 25 wird der neue Test leer. Die C₁₂-Werkzeuge greifen nicht direkt (fehlende gemeinsame Rohskalierung, Diagonalrang 13 statt 11, IIa-3-Muster folgt nicht). Kontrollen an zwei echten Zertifikaten (65er, 69er) zeigen, dass der Rang-eins-Test auch ohne Zielprofil erfüllt sein kann.
+
+**Nachgerechnet (Begleitchat).** `run.sh`: Ausgabe zeichengleich; die beiden mitgelieferten Zertifikate sind byte-gleich mit `69-gegen-65-pruefer/in65.txt` und `frobenius-pruefer/bin69.json` im Repo.
+
+**Einordnung.** Kein Fortschritt am Profil selbst. Zusammen mit den drei Fano-Zweig-Berichten spricht das dafür, dass m = 13 eine neue Idee braucht, nicht mehr Fallarbeit; Vorschlag: Beweisarchitektur durch Fable (`auftrag-fable-beweisarchitektur-m13.md`, nicht vergeben).
