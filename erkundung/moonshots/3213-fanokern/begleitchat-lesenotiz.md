@@ -311,3 +311,17 @@ Auftrag `auftrag-opus-gegenlesung-binaerer-abstieg.md`.
 **Nachgerechnet (Begleitchat).** `zusatz.js` und `stichprobe-m19.js` zeichengleich; `gegenpruefer.js` gleich bis auf den Zähler `basisChecks` (2 628 234 statt 2 638 524), weil ein Stichprobenteil `Math.random` benutzt; die Ergebniswerte sind gleich.
 
 **Einordnung.** 13.5 ist gegengelesen. Bei m = 13 bleiben 13.3 und 13.7 (d = 1).
+
+## Dot: `chatgpt-3213-doppelraum.md` (21.12.2026)
+
+Upload von Justus, ohne Auftragsverweis. Prüfer unter `chatgpt-3213-doppelraum/pruefer.cjs`, Lauf in `begleitchat-lauf-doppelraum.txt`.
+
+**Ergebnis (übernommen).**
+- Zweig 28/36, eine Außengruppe j: Der Raum der inneren Abbildungen ist genau M ⊕ M (zwei linke Slots), dim M ≤ b_j = t − K + k_j. Kürzung entlang tatsächlich aktiver Ausgaberichtungen erhält diese Kerngleichung; Kürzung nach beliebigen Richtungen nicht.
+- Kleine einseitige Räume (dim M ≤ 3) versorgen nicht mehr Ausgaberichtungen als ihre Dimension: g = 2 von Hand, g = 3 exakt aufgezählt, g = 4 mit notwendigem Richtungstest (17 640 Vorfilter-Treffer brauchen zehn aktive Richtungen, haben höchstens neun). Daraus g_j ≤ b_j bei voller Eingabefaser und b_j ≤ 3.
+- 26 Ausgabeprofile fallen, 137 → 111; keine der 16 Breiten- und Kernzeilen fällt ganz. Der binäre 64er ist nicht widerlegt.
+- Offen: Restspalten (Y_j ≠ E_j), b_j ≥ 4. Nächster Test laut Dot: eine einzige Restspalte.
+
+**Nachgerechnet (Begleitchat).** `node pruefer.cjs`: Exit 0, alle Asserts erfüllt, Ausgabe zeichengleich mit `ausgabe.txt` (g = 3-Tabelle; g = 4: 0, 3 360/0, 77 280/17 640; Summe 137 → 111).
+
+**Einordnung.** Der Satz g_j ≤ b_j ist hergeleitet bis auf den g = 4-Schritt, der auf einem notwendigen Vorfilter plus der Handerklärung der Neun ruht. Vor einer Weiterentwicklung gegenlesen, zusammen mit den Eingängen aus `antigravity-zweig-28-36-k4.md`, die selbst noch nicht gegengelesen sind.

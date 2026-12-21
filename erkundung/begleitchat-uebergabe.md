@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **870.**, der nächste der **871.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **871.**, der nächste der **872.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -341,3 +341,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 08:30:** Opus #1822 (13.5 trägt mit Präzisierung) und Dot Nr.-1-Lücke (Teilrücknahme: gleiche Nullfarbe, drei aktive Rahmen offen) abgelegt. Stufe 18: S18-06 Teil 2 (Bericht Schlusslauf, Abhängigkeitsliste, OVERVIEW, YAML-Ergänzung) fehlt noch; Läufe auf stufe18 bei 9a61d1e grün. LOG-Teil 870 (vergeben), nächster der 871.
 - **21.12., 08:45:** Stufe 18: #1824 und #1825 gemergt. Verlorener Commit `e7b10e9a` (I.5 Fassung 2) nachgetragen. Red-Team S18-07 vergeben: Helium, Fable (Claude Code), Sol über die Bridge statt Astra (Justus 07:33); Sol-Batch `openrouter:batch-1797834916-doPkNmw7xznezOC2yj9m` läuft. Lesestand `redteam18-lesestand` (`3cd27a04`).
 - **21.12., 08:05:** Sol-Red-Team zurück und abgelegt (kein blocking, viele should fix, 0,06 US-$). Antigravity im Limit; Ersatz für Helium (Bridge: Neon oder Helium) wartet auf Justus.
+- **21.12., 09:30:** Red-Team: Helium (Bridge, kompakt) und Fable (#1830) zurück; alle drei Lesungen da, Lean-Aussage hält, Funde nur in Prosa und YAML, je ein blocking zum Platzhalter TO FILL. Abgelegt: Dot Doppelraum (137 → 111), Opus A₁₀ in Lean (#1828, Teilziel), Helium Nr. 7 Unterfälle (#1826, zwei Modelle offen). LOG-Teil 871 (vergeben), nächster der 872.

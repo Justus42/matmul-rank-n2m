@@ -10866,3 +10866,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch:** keine neue Anfrage; Kosten der Anfrage laut OpenRouter 0,06 US-$.
 - **Offen in S18-07:** Fable (Claude Code); Helium nicht über Antigravity, weil dort das Nutzungslimit erreicht ist. Ersatzweg wartet auf Justus.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 21.12.2026 · Stufe 18, Red-Team-Lesungen von Helium und Fable zurück
+
+- **Helium über die Bridge:** Antigravity im Nutzungslimit; auf Freigabe von Justus (07:58) kompakt über `ask_gemini` (`gemini-4-helium`, high, höchstens acht Funde), Antwort wörtlich in `erkundung/stufe18/redteam/gemini/redteam-helium.md`. Die Bridge meldet das Modell als `gemini-helium`. Ein Fund „blocking“ (Platzhalter `TO FILL` in der YAML, dort noch Astra), vier „should fix“.
+- **Fable (Pull Request 1830, enthalten):** `erkundung/stufe18/redteam/claude/redteam-fable.md`. Ein Fund „blocking“ (derselbe Platzhalter, dritter Leser falsch), sonst „should fix“ und „minor“, vor allem Prosa: Herkunft der Tabellen der oberen Schranke, I.7, Aussagen-Abgleich mit gleichem Modell, Nachweise zu Nazarov und Bläser, Neuheitswortlaut.
+- **Bild der drei Lesungen:** Die Lean-Aussage hält bei allen drei; kein Fund in Frage 2 über einen Hinweis hinaus. Alle Funde betreffen YAML, Übersicht und Eintragstext. Mehrfach genannt: Platzhalter, I.7, „one-line overview“, Aussagen-Abgleich ohne Modellhinweis, Literaturnachweise, „expected under the Hopcroft–Kerr conjecture“.
+- **Verbrauch:** eine Bridge-Anfrage (Helium; Kosten von der Bridge nicht gemeldet); Claude-Code-Sitzungen der Stufe: fünf verbraucht, eine bleibt für die Nacharbeit.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthunderteinundsiebzigster Teil: binärer Dreizehner Doppelraum, A₁₀ in Lean, C₁₂ Nr. 7
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-3213-doppelraum.md` mit Prüfer. Zweig 28/36: g_j ≤ b_j bei voller Eingabefaser und b_j ≤ 3; 137 → 111 Ausgabeprofile.
+- **Abgelegt (Pull Request 1828, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-a10.md` mit Paket `paket-a10`. Teilziel: Fano-Kern und Relationssätze, `ten_rank_of_openA10`; K3 bis K7 offen. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Abgelegt (Pull Request 1826, enthalten):** Helium `erkundung/a10-a12/antigravity-c12-nr7-unterfaelle.md` mit Programmen. E ∩ E′ = Q₂; Unterfälle II und III bis auf je ein TRIPLE-Modell ausgeschlossen.
+- **Nachgerechnet:** Dots `pruefer.cjs`; Heliums `check_ii`, `check_iii`, `verify_reductions.py`; alle Ausgaben zeichengleich. Opus' Paket baut in Actions.
+- **Zurück:** Aufträge `opus-lean-a10`, `antigravity-c12-nr7-unterfaelle`.
+- **Nachgeführt:** `erkundung/stand.yml`, drei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
