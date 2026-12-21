@@ -1,0 +1,9 @@
+2.11 old 10 rank2-in-window 18 status OPTIMAL cpsat 544 exact.cpp 544 equal True
+2.4 old 10 rank2-in-window 18 status OPTIMAL cpsat 544 exact.cpp 544 equal True
+0.2 old 8 rank2-in-window 18 status INFEASIBLE cpsat 0 exact.cpp 0 equal True
+2.8 old 8 rank2-in-window 18 status OPTIMAL cpsat 30 exact.cpp 30 equal True
+all four windows: CP-SAT solution sets equal exact.cpp
+
+real	0m17.693s
+user	0m17.705s
+sys	0m0.079s
