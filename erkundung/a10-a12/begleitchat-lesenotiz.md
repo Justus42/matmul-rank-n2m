@@ -717,3 +717,18 @@ Auftrag `auftrag-antigravity-c12-nr7-nr8.md`, Lesestand `a8c97f5`.
 **Nachgerechnet (Begleitchat).** `verify_nr8.py` und `verify_nr7_r3.py` laufen, Ausgaben zeichengleich.
 
 **Einordnung.** Stand C₁₂: zu sind Nr. 3, 4, 5, 6, Nr. 7 Rang 2, Nr. 8 (ungegengelesen), Nr. 2 Einzelatom Grad eins und Dreieratom Grad eins, Nr. 1 gleiche Nullfarbe; offen bleiben Nr. 1 mit zwei Einzelatomen bei L₀ ≠ L (Lücke), Nr. 1 mit Dreieratom und verschiedene Nullfarben höheren Grades, Nr. 2 Grad zwei, Nr. 7 Rang 3 Unterfälle II und III.
+
+## Dot: `chatgpt-c12-l0-reste.md` (21.12.2026, verspätet abgelegt)
+
+Antwort auf `auftrag-chatgpt-c12-l0-reste.md`, erst jetzt von Justus weitergegeben. Das ist die Datei, auf die `chatgpt-c12-atomreste.md` §1 verweist und die Helium (`antigravity-gegenlesung-c12-lift-atome.md`, A1d) nicht finden konnte.
+
+**Ergebnis (übernommen).**
+- Gewählt: Nr. 1 (U = 0, J = HP₁, Momententräger auf einer binären Geraden L₀).
+- Auf L₀ liegen alle rohen Zeilen der Ω-Stellen in W₀ (dim 9); der transversale Anteil des vierten Fehlers verlangt einen Rangabfall des q-Büschels Q_I gegenüber dem rohen Spann M.
+- Bei Ranggleichheit und d ∉ L₀ verschwinden f₁, f₂ auf allen Ω-Stellen von L₀; bei d ∈ L₀ nicht notwendig.
+- §3: aus a_iF ⊥ Z₄ dieselben Gewichte c_t = F_tλ_t⁻² für q und p: Σ c_t q_t = 0 und Σ c_t p_t = 0. Ausdrücklich keine Aussage über zwei unabhängige oder binäre Relationen.
+- Kein Ausschluss von Nr. 1.
+
+**Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich.
+
+**Einordnung.** Die gemeinsame Relation, auf die der Atomreste-Bericht sich beruft, steht hier (§3). Ob sie den Momentenwiderspruch bei L₀ ≠ L trägt, also mit „ohne Nullgewichte“ und „gemeinsamer Rohskalierung pro Rahmen“, ist damit nicht entschieden; das klärt der Auftrag `chatgpt-c12-nr1-luecke`.

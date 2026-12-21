@@ -10827,3 +10827,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertneunundsechzigster Teil: Dots Nr.-1-Bericht nachgetragen, vier Aufträge
+
+- **Abgelegt (Upload, verspätet):** Dot `erkundung/a10-a12/chatgpt-c12-l0-reste.md` mit Prüfer unter `chatgpt-c12-l0-reste/`, Antwort auf `auftrag-chatgpt-c12-l0-reste.md`. Vierter H-Kanal auf der Momentengeraden, gemeinsame gewichtete q/p-Relation; kein Ausschluss.
+- **Nachgerechnet:** `pruefer.py`, Ausgabe gleich.
+- **Vergeben, Claude Code (Opus, Effort medium):** `erkundung/char2-allgemein/auftrag-opus-lean-a10.md` (A₁₀ in Lean) und `erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-binaerer-abstieg.md` (Gegenlesung 13.5).
+- **Vergeben, ChatGPT (Dot):** `erkundung/a10-a12/auftrag-chatgpt-c12-nr1-luecke.md`.
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/a10-a12/auftrag-antigravity-c12-nr7-unterfaelle.md`.
+- Freigabe von Justus im Begleitchat (21.12.2026, 07:00).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
