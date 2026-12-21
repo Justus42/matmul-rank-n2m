@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T09:30+01:00"
+stand: "2026-12-21T09:50+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -215,6 +215,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: s18-08-nacharbeit, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Stufe 18: Antworten auf die Red-Team-Funde, Eintragstext Fassung 3, YAML und Übersicht, Läufe", datei: "erkundung/stufe18/s18-08-auftrag-nacharbeit.md", status: vergeben, seit: "2026-12-21" }
   - { id: s18-07-redteam-helium, an: Bridge, modell: "Gemini 4 Helium, Denkstufe high, kompakt", gegenstand: "Stufe 18: Red-Team-Lesung der fünf Dateien des A₉-Eintrags", datei: "erkundung/stufe18/s18-07-auftrag-redteam.md", status: zurueck, seit: "2026-12-21", hinweis: "Antwort erkundung/stufe18/redteam/gemini/redteam-helium.md" }
   - { id: s18-07-redteam-fable, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Stufe 18: Red-Team-Lesung der fünf Dateien des A₉-Eintrags", datei: "erkundung/stufe18/s18-07-auftrag-redteam.md", status: zurueck, seit: "2026-12-21", hinweis: "Antwort erkundung/stufe18/redteam/claude/redteam-fable.md (#1830)" }
   - { id: s18-07-redteam-sol, an: Bridge, modell: "GPT 6.2 Sol, Batch", gegenstand: "Stufe 18: Red-Team-Lesung der fünf Dateien des A₉-Eintrags", datei: "erkundung/stufe18/s18-07-auftrag-redteam.md", status: zurueck, seit: "2026-12-21", hinweis: "statt Astra über Codex, Entscheidung Justus; Antwort erkundung/stufe18/redteam/openrouter/redteam-sol.md" }
