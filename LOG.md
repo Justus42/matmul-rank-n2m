@@ -10671,3 +10671,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertdreiundfünfzigster Teil: Kubik-Lemma über F_q (Opus)
+
+- **Abgelegt:** Opus (Pull Request 1791, enthalten) `erkundung/char2-allgemein/opus-kubik-fq.md` mit Programmen und Versuchsnotiz. Moore-Formen vom Grad q + 1; Lemma 3w − w′ ≤ u_S ≤ g + 2d − q_Y über F₃; Steigung über F₃ ≥ 3303/680, knapp über 1626/335; obere Schranke über den Hauptbaum-Satz `first_budget`.
+- **Nachgerechnet:** `moore.py`, `lp_steigung.py`, `ilp_laengen.py`, `gegenprobe_f3.py`, Ausgaben gleich.
+- **Zurück:** Auftrag `opus-kubik-fq`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
