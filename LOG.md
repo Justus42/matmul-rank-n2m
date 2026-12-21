@@ -10664,3 +10664,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiundfünfzigster Teil: Auftrag an Astra, C₁₂ Rest Nr. 3 als exakte Suche
+
+- **Vergeben, Codex (GPT 6.3 Astra):** `erkundung/a10-a12/auftrag-codex-astra-c12-rest3.md`. Rest Nr. 3 von C₁₂ nach Fables Datensatz exakt entscheiden; sonst Größenschätzung nach höchstens sechs Rechenblöcken. Freigabe von Justus im Begleitchat (21.12.2026, 03:33).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
