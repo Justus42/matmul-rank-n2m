@@ -10680,3 +10680,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertvierundfünfzigster Teil: binäres m = 18 und Auftrag zu m = 19 (Dot)
+
+- **Abgelegt:** Dot `erkundung/char2-allgemein/chatgpt-m18-f2-fortsetzung.md` (Upload) mit Prüfer unter `chatgpt-m18-f2-fortsetzung/`. Länge 88 bei m = 18 geschlossen, mit B-043 also 89; Randklassen 0, 1, 2 mod 8 eins über 39/8; Steigung 327/67 mit zusätzlichem Prosa-Eingang; bei m = 19, Länge 93 zwei Profile offen.
+- **Nachgerechnet:** `pruefer.py`, Ausgabe gleich.
+- **Vergeben, ChatGPT (Dot):** `erkundung/char2-allgemein/auftrag-chatgpt-m19-f2.md`. Die zwei Profile der Länge 93 bei m = 19, das straffe zuerst; ein Ansatz.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
