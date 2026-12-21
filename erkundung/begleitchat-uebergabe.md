@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **858.**, der nächste der **859.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **859.**, der nächste der **860.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -327,3 +327,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 04:30:** Astra #1796 (C₁₂ Rest Nr. 3 fällt: höchstens zehn von 17 Ω-Stellen) abgelegt, nachgelaufen. LOG-Teil 856 (vergeben), nächster der 857.
 - **21.12., 04:40:** Dot m = 19 über F₂ (Gleichheitslage des straffen 93ers beschrieben, kein Ausschluss, Abbruchregel) abgelegt, nachgelaufen. LOG-Teil 857 (vergeben), nächster der 858.
 - **21.12., 04:50:** Gegenleseaufträge an Opus (Dot m = 18, Anhang m = 19) und Helium (Astra C₁₂ Rest Nr. 3). Freigabe Justus 03:53. LOG-Teil 858 (vergeben), nächster der 859.
+- **21.12., 05:15:** Vier Eingänge abgelegt, alle Programme nachgelaufen: Helium #1799 (C₁₂ Rest Nr. 3 trägt), Opus #1801 (m = 18 trägt, 327/67 trägt; nur Lemma F nicht in Lean), Fable #1800 (λ = 4/3, F₃-Steigung 2677/551), Dot C₁₂ singuläre Projektion (Nr. 4 fällt, Nr. 5/6 bis auf annullierbares U). LOG-Teil 859 (vergeben), nächster der 860.

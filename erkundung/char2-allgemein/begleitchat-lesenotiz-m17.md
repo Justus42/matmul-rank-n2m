@@ -176,3 +176,35 @@ Auftrag `auftrag-chatgpt-m19-f2.md`, Lesestand `0390467`.
 **Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich `ausgabe.txt`.
 
 **Einordnung.** Die Abbruchregel hat gegriffen. Neu ist eine genaue Strukturbeschreibung der Gleichheitslage HP₂ = S, die ein Ausschluss brauchen würde; der Prüfer zeigt nur, dass die lokalen Linienbedingungen allein nicht reichen. Bei m = 19 bleibt 93 ≤ R ≤ 94.
+
+## Opus, Pull Request 1801: `opus-gegenlesung-m18.md` (21.12.2026)
+
+Auftrag `auftrag-opus-gegenlesung-m18.md`, Lesestand `816501e`.
+
+**Ergebnis (übernommen).**
+- A (89er bei m = 18): trägt mit Präzisierung. Die Null-Defekt-Fassung 6n ≤ dim HP₂ ≤ dim S gilt bei d = 0 für jedes g und steht im Lean-Hauptbaum (`zero_d_brentU`, `zero_d_brentQ`, `zero_brent_quadratic_budgets`, `quadratic_budget_two`, `HP2_le_S`); offen in Lean ist nur Lemma F (DH = 0). Rahmen ist der bewegte Lean-Rahmen. Dots Prosaquellen deckten g = 1 nur dem Argument nach.
+- B (Randklassen): trägt.
+- C (327/67): trägt mit Präzisierung. Alle sechs Budgets sind Lean-Sätze im Hauptbaum; Prosa bleibt nur Lemma F und die Rahmenbrücke. Kürzerer Weg über `brent_row_seven` ohne h* und ν.
+- Profilarithmetik unabhängig aus DIM1/DIM2 nachgerechnet, Tabelle §4 und Randfamilie reproduziert.
+- Anhang m = 19: Strukturaussagen tragen; beim Fano-Zerfall eine Lücke im Wortlaut, von Opus geschlossen; Linienbedingung nur der Form nach geprüft.
+- Teil 2 (vermutet): ein kleines Lean-Paket (Lemma F als `DH M = ⊥`) schlösse A, B und C bis auf die Rahmenbrücke; beim d = 1-Tupel bei m = 19 wäre B ≤ 2d − 1 die nächste Frage; endliche Fallunterscheidung im straffen Tupel über die Dimensionsmuster der sieben Fano-Kerne.
+
+**Nachgerechnet (Begleitchat).** `nachrechnung.py` läuft, Ausgabe zeichengleich.
+
+**Einordnung.** Der 89er ist gegengelesen und hängt bis auf Lemma F an Lean-Sätzen des Hauptbaums. Damit ist Lemma F in Lean der eine Baustein, der m = 17, m = 18, 39/8 und 327/67 zugleich näher an eine formale Fassung bringt.
+
+## Fable, Pull Request 1800: `fable-dimensionsformel-h.md` (21.12.2026)
+
+Auftrag `auftrag-fable-dimensionsformel-h.md`, Lesestand `161cdd6`.
+
+**Ergebnis (übernommen).**
+- Identität der H-Stufe: w = s − v + 2(5m − r) + d + e + h* + h₂* − g_H, mit g_H = dim J/HP₁ und dem Koszul-Defekt h₂* der H-Stufe. Die neuen Defekte ließen sich nicht durch g, d, e, h* beschränken.
+- Macaulay-Schranke (jeder Körper, jeder Teilraum, ohne Brent): s − w ≤ v + ⌊v/3⌋, also λ = 4/3 statt 2; ohne Brent scharf (synthetische Räume).
+- Richtungskette s − w ≤ v + D₃(λ) ≤ v + D₂(λ) ≤ v + D₁(λ) mit D₁(λ) = γ_λ − 2(5m − r) − d − e.
+- Folgen: über jedem Körper nichts (1626/335 bleibt); über F₃ **551·R ≥ 2677m ≈ 4,85844 m** (über 3303/680), mit Prosa-Zeile N2 141/29; über F₂ nichts. Kein exakter ternärer Rang bis m = 80.
+- Gegenprobe an 16 Verfahren: alles gilt, Schranke dort leer (s = 0).
+- Hängestelle (`versuche/V-DFH-dimensionsformel-h-stufe.md`): λ ≤ 1 bräuchte ein Brent-Lemma „D₃(λ) ≤ Budget in g, d“ oder eine obere Schranke für g_H − h₂*.
+
+**Nachgerechnet (Begleitchat).** `synthetisch.py 1`, `lp.py 80` und `gegenprobe.py` (Startwerte 1, 2) laufen, alle Ausgaben zeichengleich.
+
+**Einordnung.** Ein echter, kleiner Fortschritt über F₃ und ein sauberer allgemeiner Satz (Macaulay in zwei Variablen), aber die eigentliche Dimensionsformel mit beschränkten Defekten gibt es nicht. Für F₂ und über jedem Körper ändert sich nichts. Der F₃-Faden kann ruhen.
