@@ -431,4 +431,4 @@ Auftrag `auftrag-opus-lean-e11-rahmenfrage.md`.
 
 **Geprüft am Pull Request (Begleitchat).** Actions: alle sechzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
 
-**Einordnung.** Die Sätze der Pakete `paket-e11-kubik`, `paket-e11-k-zehn`, `paket-e11-crossy` tragen für `NoProfile11` nichts. Folgeauftrag `auftrag-opus-lean-e11-sieben.md` (Opus 5.6). Moonshot zu m = 14, 15: `auftrag-opus56-moonshot-m14-m15.md`.
+**Einordnung.** Die Sätze der Pakete `paket-e11-kubik`, `paket-e11-k-zehn`, `paket-e11-crossy` tragen für `NoProfile11` nichts. Folgeauftrag `auftrag-opus-lean-e11-sieben.md` (gestartet mit Opus 5.5). Moonshot zu m = 14, 15: `auftrag-opus56-moonshot-m14-m15.md`.

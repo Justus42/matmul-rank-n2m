@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Moonshot an Claude Code (Opus 5.6, Effort medium): ein binärer 64er für ⟨3,2,13⟩ in den Restzeilen
+# Moonshot an Claude Code (Opus 5.5, Effort medium): ein binärer 64er für ⟨3,2,13⟩ in den Restzeilen
 
 Repo: github.com/Justus42/matmul-rank-n2m, Zweig `main`. Lesestand: der erste Commit auf `main`, der diese Datei enthält; nenne ihn im Bericht. Lies `CLAUDE.md` (Regeln 3, 5, 6, 7, 9, 11, 14, 15) und `versuche/`, besonders `V-FB-flip-bewertung.md` und `V-M13-beweisarchitektur.md`. Jeder Rechenblock dauert höchstens 30 Minuten. Auftragsnummer `opus56-moonshot-64er-suche`.
 

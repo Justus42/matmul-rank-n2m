@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Moonshot an Claude Code (Opus 5.6, Effort medium): die Restprofile bei ⟨3,2,14⟩ und ⟨3,2,15⟩ über F₂
+# Moonshot an Claude Code (Opus 5.5, Effort medium): die Restprofile bei ⟨3,2,14⟩ und ⟨3,2,15⟩ über F₂
 
 Repo: github.com/Justus42/matmul-rank-n2m, Zweig `main`. Lesestand: der erste Commit auf `main`, der diese Datei enthält; nenne ihn im Bericht. Lies `CLAUDE.md` (Regeln 3, 5, 6, 7, 9, 11, 14, 15) und `versuche/`. Jeder Rechenblock dauert höchstens 30 Minuten. Auftragsnummer `opus56-moonshot-m14-m15`.
 
