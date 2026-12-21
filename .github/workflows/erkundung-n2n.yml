@@ -31,6 +31,8 @@ on:
       - "erkundung/format-npm/lean/paket-stapleton/**"
       - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins-module.txt"
       - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins/**"
+      - "erkundung/char2-allgemein/lean/paket-lemma-f-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-lemma-f/**"
   push:
     branches: [main]
     paths:
@@ -48,6 +50,8 @@ on:
       - "erkundung/format-npm/lean/paket-stapleton/**"
       - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins-module.txt"
       - "erkundung/stufe17-vorbereitung/lean/paket-plus-eins/**"
+      - "erkundung/char2-allgemein/lean/paket-lemma-f-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-lemma-f/**"
 
 permissions:
   contents: read
@@ -62,12 +66,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [paket-quadrat, paket-rechteck, paket-n4, paket-425, paket-stapleton, paket-plus-eins]
+        package: [paket-quadrat, paket-rechteck, paket-n4, paket-425, paket-stapleton, paket-plus-eins, paket-lemma-f]
         include:
           - package: paket-stapleton
             listdir: format-npm/lean
           - package: paket-plus-eins
             listdir: stufe17-vorbereitung/lean
+          - package: paket-lemma-f
+            listdir: char2-allgemein/lean
     runs-on: ubuntu-latest
     timeout-minutes: 120
     defaults:
