@@ -1,0 +1,13 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für .github/workflows/erkundung-n2n.yml (Matrixeintrag paket-kubik).
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Die ersten drei Zeilen sind die unveränderten Dateien aus paket-lemma-f.
+# Auftrag: erkundung/char2-allgemein/auftrag-opus-lean-m17.md.
+# Bericht: erkundung/char2-allgemein/opus-lean-m17.md.
+
+char2-allgemein/lean/paket-lemma-f/BinaryLemmaF.lean
+char2-allgemein/lean/paket-lemma-f/BinaryFrameBridge.lean
+char2-allgemein/lean/paket-lemma-f/BinaryZeroD.lean
+char2-allgemein/lean/paket-kubik/BinaryKubik.lean
+char2-allgemein/lean/paket-kubik/BinarySeventeen.lean
