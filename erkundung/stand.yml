@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T04:40+01:00"
+stand: "2026-12-21T04:50+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -199,6 +199,8 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-gegenlesung-m18, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Gegenlesung Dot, binäres m = 18 (89), Randklassen und Steigung 327/67, Anhang m = 19", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-m18.md", status: vergeben, seit: "2026-12-21" }
+  - { id: antigravity-gegenlesung-c12-rest3, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung Astra, C₁₂ Rest Nr. 3: Reduktion und Hebung", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-c12-rest3.md", status: vergeben, seit: "2026-12-21" }
   - { id: fable-dimensionsformel-h, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Untere Schranke für dim HP₁ (Dimensionsformel der H-Stufe) und Folgen über jedem Körper, F₃ und F₂", datei: "erkundung/char2-allgemein/auftrag-fable-dimensionsformel-h.md", status: vergeben, seit: "2026-12-21" }
   - { id: chatgpt-m19-f2, an: ChatGPT, modell: "Dot", gegenstand: "Binäres ⟨3,2,19⟩: die zwei Profile der Länge 93", datei: "erkundung/char2-allgemein/auftrag-chatgpt-m19-f2.md", status: zurueck, seit: "2026-12-21", hinweis: "Bericht als Upload, abgelegt; kein Ausschluss, Abbruchregel" }
   - { id: chatgpt-m18-f2-fortsetzung, an: ChatGPT, modell: "Dot", gegenstand: "Binär: der 89er bei m = 18 und die Reichweite des Frobenius-Schritts", datei: "erkundung/char2-allgemein/chatgpt-m18-f2-fortsetzung.md", status: zurueck, seit: "2026-12-21", hinweis: "ohne Auftragsdatei, Upload von Justus" }
