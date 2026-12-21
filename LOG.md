@@ -10924,3 +10924,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertvierundsiebzigster Teil: Aufträge zur F₂-Lücke
+
+- **Entscheidung Justus (10:24):** Die F₂-Lücke zwischen m = 9 und m = 16 wird geschlossen, nicht der Eintrag auf m = 10 bis 12 beschränkt; weiterforschen bis zum nächsten Eintrag.
+- **Vergeben:** Dot C₁₂ Nr. 1 (gleiche Nullfarbe, drei aktive Rahmen, L₀ ≠ L); Opus Gegenlesung C₁₂ Nr. 7 und Nr. 8 (Helium #1818, #1826); Opus m = 11 über F₂ in Lean (A₁₁, E₁₁).
+- **Geparkt:** Dots lokale Werkzeuge am Fano-Zweig 28/36 (drei Berichte ohne neuen Ausschluss nach 137 → 111).
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
