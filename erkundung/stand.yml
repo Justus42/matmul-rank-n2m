@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T06:55+01:00"
+stand: "2026-12-21T07:05+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -206,6 +206,9 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-lean-f2-restprofile, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Binäre Restprofile m = 10 bis 15 in Lean, dann A₁₀ (50 ≤ tensorRank (ZMod 2) 3 2 10)", datei: "erkundung/char2-allgemein/auftrag-opus-lean-f2-restprofile.md", status: vergeben, seit: "2026-12-21" }
+  - { id: antigravity-gegenlesung-c12-lift-atome, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung Dot, C₁₂ gemeinsamer Lift und Atomreste", datei: "erkundung/a10-a12/auftrag-antigravity-gegenlesung-c12-lift-atome.md", status: vergeben, seit: "2026-12-21" }
+  - { id: antigravity-c12-nr7-nr8, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "C₁₂ über F₂: Nr. 8 und Nr. 7 Rang 3 schließen", datei: "erkundung/a10-a12/auftrag-antigravity-c12-nr7-nr8.md", status: vergeben, seit: "2026-12-21" }
   - { id: chatgpt-c12-atomreste, an: ChatGPT, modell: "Dot", gegenstand: "C₁₂: gemeinsame Lifttests für die verbleibenden Y-Atome (Nr. 1, 2)", datei: "erkundung/a10-a12/chatgpt-c12-atomreste.md", status: zurueck, seit: "2026-12-21", hinweis: "ohne Auftragsdatei, Upload von Justus" }
   - { id: chatgpt-c12-gemeinsamer-lift, an: ChatGPT, modell: "Dot", gegenstand: "C₁₂ Nr. 2: gemeinsamer Lift, Einzelatom, Grad eins", datei: "erkundung/a10-a12/chatgpt-c12-gemeinsamer-lift.md", status: zurueck, seit: "2026-12-21", hinweis: "ohne Auftragsdatei, Upload von Justus" }
   - { id: opus-lean-m17, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Kubik-Lemma in Lean, Länge 83 für binäres ⟨3,2,17⟩, Abgleich-Notiz zu beiden Paketen", datei: "erkundung/char2-allgemein/auftrag-opus-lean-m17.md", status: zurueck, seit: "2026-12-21", hinweis: "#1811: 84 ≤ tensorRank (ZMod 2) 3 2 17, binary_slope" }
