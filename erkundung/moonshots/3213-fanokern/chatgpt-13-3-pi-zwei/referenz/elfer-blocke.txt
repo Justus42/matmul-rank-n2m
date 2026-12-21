@@ -1,0 +1,4 @@
+Lokale Zweiebenen (1,2): 0
+Gekoppelt 0 bestanden 0
+Maximum bei mindestens vier Omega 0
+Histogramm (alle, Omega, Anzahl) []

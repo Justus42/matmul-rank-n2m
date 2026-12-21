@@ -1,0 +1,5 @@
+Ausgaben stimmen mit den Referenzen überein.
+
+real	2m32.953s
+user	2m30.637s
+sys	0m0.338s
