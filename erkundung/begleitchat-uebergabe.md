@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **871.**, der nächste der **872.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **872.**, der nächste der **873.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -343,3 +343,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 08:05:** Sol-Red-Team zurück und abgelegt (kein blocking, viele should fix, 0,06 US-$). Antigravity im Limit; Ersatz für Helium (Bridge: Neon oder Helium) wartet auf Justus.
 - **21.12., 09:30:** Red-Team: Helium (Bridge, kompakt) und Fable (#1830) zurück; alle drei Lesungen da, Lean-Aussage hält, Funde nur in Prosa und YAML, je ein blocking zum Platzhalter TO FILL. Abgelegt: Dot Doppelraum (137 → 111), Opus A₁₀ in Lean (#1828, Teilziel), Helium Nr. 7 Unterfälle (#1826, zwei Modelle offen). LOG-Teil 871 (vergeben), nächster der 872.
 - **21.12., 09:50:** Stufe 18: Nacharbeit S18-08 an Opus vergeben (Antworten, Fassung 3, YAML/OVERVIEW, Läufe). Letzte Claude-Code-Sitzung der Stufe.
+- **21.12., 10:25:** Dot Defektpreis abgelegt (lokales Lemma, s − 1 Defektdimensionen; m = 13: 111 bleiben). S18-08 geliefert: #1833 (Antworten, Fassung 3, an main) und #1834 (YAML/OVERVIEW, an stufe18); offen Nr. 37 (authors) und Nr. 38 (Wache wiederholen), Entscheidung Justus. LOG-Teil 872 (vergeben), nächster der 873.

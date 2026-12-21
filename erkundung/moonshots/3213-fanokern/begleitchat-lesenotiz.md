@@ -325,3 +325,18 @@ Upload von Justus, ohne Auftragsverweis. Prüfer unter `chatgpt-3213-doppelraum/
 **Nachgerechnet (Begleitchat).** `node pruefer.cjs`: Exit 0, alle Asserts erfüllt, Ausgabe zeichengleich mit `ausgabe.txt` (g = 3-Tabelle; g = 4: 0, 3 360/0, 77 280/17 640; Summe 137 → 111).
 
 **Einordnung.** Der Satz g_j ≤ b_j ist hergeleitet bis auf den g = 4-Schritt, der auf einem notwendigen Vorfilter plus der Handerklärung der Neun ruht. Vor einer Weiterentwicklung gegenlesen, zusammen mit den Eingängen aus `antigravity-zweig-28-36-k4.md`, die selbst noch nicht gegengelesen sind.
+
+## Dot: `chatgpt-f2-defektpreis.md` (21.12.2026)
+
+Upload von Justus, ohne Auftragsverweis; Fortsetzung von `chatgpt-3213-doppelraum.md`. Prüfer unter `chatgpt-f2-defektpreis/pruefer.cjs`, Lauf in `begleitchat-lauf-defektpreis.txt`.
+
+**Ergebnis (übernommen).**
+- Lokales Lemma bei zwei binären Ausgaberichtungen: realisierbar genau dann, wenn die drei gleichfarbigen Differenzräume den Kern um höchstens eine Dimension verfehlen (dim S − dim R ≤ 1).
+- Defektpreis: s Kopien einer vollen Zweiermatrix brauchen mindestens s − 1 Defektdimensionen; bei Gleichheit zerfällt der Defekt entlang dreier Kantenrichtungen, und die Kanalräume summieren sich direkt zu einer Hyperebene. Bei r Einheiten Mehrdefekt hat der kantenweise Teil Kodimension höchstens 2r (Argument über F₄).
+- Lokal: s = 2, δ = 1: 9 von 63 Defektgeraden zulässig; s = 3, δ = 2: 147 von 43 435 Räumen.
+- Zweig 28/36: Die Restspalte wird in genau zwei der 111 Ausgabeprofile eingeschränkt (ID 33 mit g = (6,2,2), ID 35 mit g = (4,4,2), je dritte Farbe), kein neuer Ausschluss.
+- Anschluss an ⟨n,2,m⟩ nur als Übertragungsbedingung formuliert, kein Nachweis.
+
+**Nachgerechnet (Begleitchat).** `node pruefer.cjs`: Exit 0, alle Asserts erfüllt (Gleichung (1), Stabilitätsschranke, vollständiger Hebungstest bei s = 2, δ = 1), Ausgabe zeichengleich mit `ausgabe.txt`.
+
+**Einordnung.** Ein sauberes lokales Werkzeug, aber bei m = 13 noch ohne Ertrag (111 bleiben). Der Wert liegt im allgemeinen Defektpreis; ob er Profile ausschließt, hängt davon ab, ob die Restprofile solche Zweierkerne haben. Zusammen mit dem Doppelraum-Bericht gegenlesen.
