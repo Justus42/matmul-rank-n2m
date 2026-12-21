@@ -848,3 +848,13 @@ Auftrag `auftrag-opus-gegenlesung-c12-nr1.md`.
 **Nachgerechnet (Begleitchat).** `run.sh` der Gegenprüfer (mit den Nachbarordnern): „Alle vier Gegenpruefer stimmen mit den abgelegten Ausgaben.“
 
 **Einordnung.** Nr. 1 ist gegengelesen. Die von Opus vermissten `.out`-Dateien des Restberichts liegen seit #1846 im Repo.
+
+## Fable, Pull Request 1855: `gegenlesung-c12-nr2-nr7.md` (21.12.2026)
+
+Auftrag `auftrag-gegenlesung-c12-nr2-nr7.md`. Gegenprüfer unter `gegenlesung-c12-nr2-nr7/`.
+
+**Ergebnis (übernommen).** Unter den übernommenen Rahmeneingängen ist jeder Unterfall von Nr. 2, Nr. 7 Rang 3 und Nr. 8 von einem der Berichte erfasst (Tabellen der Fallabdeckung); kein unbehandelter Unterfall, kein falscher Schritt. Zwölf Einzelurteile: trägt oder trägt mit Präzisierung. Allein programmgetragen: Nr. 2 Grad eins (Einzel- und Dreieratom). Heliums W₀-Lift-Programme tragen keinen Fall mehr. Teil 2: ein gemeinsames Lemma für II (r₄ = E′) und III über die Projektion auf (E′, k₀) und den Frobeniusfaktor; Grad eins in Nr. 2 vielleicht ohne Lift; die Eingänge (E₁₁-Hebel §3, Restfälle §2) sind jetzt der dünnste Teil.
+
+**Nachgerechnet (Begleitchat).** `run.sh`: „both outputs reproduced“.
+
+**Einordnung.** C₁₂ ist damit über F₂ ganz ausgeschlossen und gegengelesen, bedingt auf die Rahmeneingänge. Mit A₁₂ (gegengelesen) steht R_{F₂}(⟨3,2,12⟩) = 60 in Prosa, unter diesen Eingängen. Nächste Schritte: Gegenlesung der Eingänge und Nachbau der Grad-eins-Lifts (`auftrag-opus-c12-eingaenge.md`).
