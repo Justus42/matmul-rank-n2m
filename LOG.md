@@ -10613,3 +10613,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Stand:** Für den Satz liegen Bau, Comparator, Zweitlauf, Probe, zwei Prüfprogramme nach 5.2 und zwei bestätigende Aussagen-Abgleiche vor. Den Status setzt Justus. Offen danach: Schlusslauf mit Übersicht, Abhängigkeitsliste und Übertrag der Literaturwache, Eintragstext, Red-Team.
 - **Verbrauch:** 3 von 6 Claude-Code-Sitzungen, 1 von 1 Fremdmodell-Anfrage.
 - **Nachgeführt:** `STATUS.md` (Begleitchat als Schreibhand), Übergabe.
+
+## 21.12.2026 · Stufe 18, Status B-045, Schlusslauf vergeben
+
+- **Status von Justus (21.12.2026, 02:58 MEZ, im Begleitchat):** „Bestätigt inklusive Wortlaut“ zum Vorschlag des Begleitchats „B-045 `rank_three_two_nine_eq_45_all`, geprüft nach 5.1 und 5.2“. Eingetragen in `pruefvermerke/README.md` und `STATUS.md` (Begleitchat als Schreibhand).
+- **Rohfassung des Eintragstexts** vom Begleitchat: `erkundung/stufe18/eintragstext-a9.md`. Stellen [OFFEN] in I.3, I.5, I.6 und I.8 füllt S18-06 aus den Paketberichten und dem Schlusslauf.
+- **Vergeben, S18-06** (Claude Code, Opus 5.5): `erkundung/stufe18/s18-06-auftrag-schlusslauf.md`. Literaturwache nach `lit/WACHE.md`, Eintragstext gefüllt, YAML, Schlusslauf, Abhängigkeitsliste, Übersicht.
+- **Verbrauch:** 4 von 6 Claude-Code-Sitzungen, 1 von 1 Fremdmodell-Anfrage.
+- **Nachgeführt:** `STATUS.md`, `pruefvermerke/README.md` (Begleitchat als Schreibhand), Übergabe.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebenundvierzigster Teil: Aufträge zu den Eingängen bei m = 17 (Helium) und zur binären Steigung 39/8 (Dot)
+
+- **Vergeben, Antigravity (Gemini 4 Helium, Reasoning high):** `erkundung/char2-allgemein/auftrag-antigravity-gegenlesung-m17-eingaenge.md`. Gegenlesung der Prosa-Eingänge des binären Abschlusses bei m = 17 (q ≤ g + d; ε, σ, B + R; L1; Profilarithmetik).
+- **Vergeben, ChatGPT (Dot):** `erkundung/char2-allgemein/auftrag-chatgpt-steigung-39-8.md`. Vollständiger Beweis von 39m ≤ 8·R über F₂ oder kleinstes Gegenbeispiel.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage außerhalb der Stufe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
