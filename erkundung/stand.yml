@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T10:50+01:00"
+stand: "2026-12-21T11:15+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -216,7 +216,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
-  - { id: s18-09-literaturwache-nachtrag, an: ChatGPT, modell: "Dot", gegenstand: "Stufe 18: kurzer Nachtrag zur Literaturwache seit dem 20.12.2026 (R(⟨3,2,9⟩) ≥ 45)", datei: "erkundung/stufe18/s18-09-auftrag-literaturwache-nachtrag.md", status: vergeben, seit: "2026-12-21" }
+  - { id: s18-09-literaturwache-nachtrag, an: ChatGPT, modell: "Dot", gegenstand: "Stufe 18: kurzer Nachtrag zur Literaturwache seit dem 20.12.2026 (R(⟨3,2,9⟩) ≥ 45)", datei: "erkundung/stufe18/s18-09-auftrag-literaturwache-nachtrag.md", status: zurueck, seit: "2026-12-21", hinweis: "Bericht erkundung/stufe18/chatgpt-s18-literaturwache-nachtrag.md: kein neuer Fund seit dem 20.12., Abbruchregel 3 greift nicht" }
   - { id: s18-08-nacharbeit, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Stufe 18: Antworten auf die Red-Team-Funde, Eintragstext Fassung 3, YAML und Übersicht, Läufe", datei: "erkundung/stufe18/s18-08-auftrag-nacharbeit.md", status: vergeben, seit: "2026-12-21", hinweis: "#1833 und #1834 gemergt; offen: Satz zu authors, Nachtrag Literaturwache, Läufe" }
   - { id: s18-07-redteam-helium, an: Bridge, modell: "Gemini 4 Helium, Denkstufe high, kompakt", gegenstand: "Stufe 18: Red-Team-Lesung der fünf Dateien des A₉-Eintrags", datei: "erkundung/stufe18/s18-07-auftrag-redteam.md", status: zurueck, seit: "2026-12-21", hinweis: "Antwort erkundung/stufe18/redteam/gemini/redteam-helium.md" }
   - { id: s18-07-redteam-fable, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Stufe 18: Red-Team-Lesung der fünf Dateien des A₉-Eintrags", datei: "erkundung/stufe18/s18-07-auftrag-redteam.md", status: zurueck, seit: "2026-12-21", hinweis: "Antwort erkundung/stufe18/redteam/claude/redteam-fable.md (#1830)" }

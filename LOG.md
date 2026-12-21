@@ -10909,3 +10909,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Notiert:** Hinweis von Dot zur Übertragung des Defektpreises (Lesenotiz Fanokern), ohne Bericht.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 21.12.2026 · Stufe 18, Nachtrag zur Literaturwache zurück
+
+- **Abgelegt (Upload):** `erkundung/stufe18/chatgpt-s18-literaturwache-nachtrag.md` (ChatGPT, Dot; Abruf 21.12.2026, 09:57–10:01 MEZ). Alle vier Quellen ohne neuen Fund: Yang v3 und Tsyganov et al. v1 unverändert, arXiv cs.CC und math.AC bis zur Ankündigung vom 21.12. ohne Treffer, Palomar bis PALOMAR-2026-12-21-000040 ohne Eintrag zum Format, openai/math und mm325_proof ohne neuen Commit. Abbruchregel 3 greift nicht. Die Abgrenzung in I.4 bleibt; ein datierter Halbsatz zum Nachtrag genügt.
+- **Weiter:** Die Nacharbeit-Sitzung setzt `authors`-Satz und Nachtrag um, danach Läufe und Laufnummern.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
