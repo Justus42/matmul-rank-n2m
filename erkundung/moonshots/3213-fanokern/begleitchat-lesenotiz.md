@@ -440,3 +440,13 @@ Auftrag `auftrag-chatgpt-13-3-kappa-zehn.md`. Programme unter `chatgpt-13-3-kapp
 **Nachgerechnet (Begleitchat), nur Stichproben.** `run.sh` mit `FIRST`/`LAST` für die Bahnen 22, 53, 54 und 55 in beiden Zeilen, dazu `decode.py` und `pi2.py`: alle Ausgaben gleich den Referenzen. Der volle Lauf (112 Bahnen, mehrere Stunden auf zwei Kernen) ist nicht wiederholt; er ist Teil der Gegenlesung.
 
 **Einordnung.** Der Zweig π′ = 1 steht auf vier nicht gegengelesenen Berichten Dots. Gegenleseauftrag `auftrag-gegenlesung-13-3-pi-eins.md` (Modell offen). Folgeauftrag `auftrag-chatgpt-13-3-pi-zwei.md`.
+
+## Dot: `chatgpt-13-3-pi-zwei.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-13-3-pi-zwei.md`. Programme unter `chatgpt-13-3-pi-zwei/`, Lauf in `begleitchat-lauf-13-3-pi-zwei.txt`.
+
+**Ergebnis (übernommen).** Bei π′ = 2: **alle vier Elferzeilen mit j = 13 fallen** (drei über eine Fano-Rechtecksperre, die b = 1-Zeile über den Viererschnitt ohne Rang 20); saturierte reine Schnitte mit j = 10, 11, 12 fallen bei κ₀ ≤ 10; b ≤ 1, und b = 1 nur bei κ₀ = 9, 10. **Offen:** 123 numerische Zeilen für κ₀ = 0 bis 10 (`rest.jsonl`), am engsten κ₀ = 10, j = 13, e = 0, b = 0 mit sechs Rangtripeln, dazu die Neunerzeile mit b = 1. Keine Untergrenze für κ₀.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (zweieinhalb Minuten): alle Ausgaben gleich den Referenzen (`diff -r`).
+
+**Einordnung.** π′ = 2 ist deutlich breiter als π′ = 1; ohne Untergrenze für κ₀ reicht Zeilenarbeit nicht. Folgeauftrag `auftrag-chatgpt-13-3-pi-zwei-rest.md` (zuerst eine Untergrenze für κ₀).

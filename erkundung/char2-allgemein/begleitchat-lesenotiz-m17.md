@@ -412,3 +412,13 @@ Auftrag `auftrag-opus-lean-e11-k-zehn.md`. Ziel teilweise erreicht.
 **Geprüft am Pull Request (Begleitchat).** Actions: alle vierzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
 
 **Folgeauftrag:** `auftrag-opus-lean-e11-crossy.md`.
+
+## Opus, Pull Request 1885: `opus-lean-e11-crossy.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-e11-crossy.md`.
+
+**Ergebnis (übernommen).** `crossY_k10`, `e11_k11`, `k11_false`, `e11_false_F2`: Im Rahmen der Pakete seit `paket-e11-kubik` (Koeffizienten mit x² = x, `Moves`, `Scaled`) ist das Profil E₁₁ durch eine Punktzählung auf Y (nur vier Punkte (1, x, y)) widersprüchlich, ohne Astras Argument. **Wichtige Einschränkung von Opus selbst:** `NoProfile11 (ZMod 2) profileE11` quantifiziert über Algorithmen über `RatFunc (ZMod 2)` mit `BinaryFrame` (Basiswechsel, bis zu sieben Punkte auf Y). Dafür liefert `e11_false_F2` nichts, und dieselbe Einschränkung betrifft `e11_cases_F2` und `e11_k11_of_crossY`. Dass der Widerspruch so leicht kommt, spricht dafür, dass der Rahmen zu eng ist.
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle fünfzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
+
+**Einordnung.** E₁₁ ist für `NoProfile11` weiter offen. Folgeauftrag `auftrag-opus-lean-e11-rahmenfrage.md`: zuerst entscheiden, ob `NoProfile11` sich auf den binären Rahmen zurückführen lässt, sonst die Kette auf `BinaryFrame` umstellen.

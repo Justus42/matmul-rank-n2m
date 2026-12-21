@@ -11139,3 +11139,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertvierundneunzigster Teil: π′ = 2 von 13.3 eingeengt, Rahmenfrage bei E₁₁
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-zwei.md` mit Programmen: bei π′ = 2 fallen alle Elferzeilen und die saturierten Schnitte; 123 numerische Zeilen offen, keine Untergrenze für κ₀.
+- **Abgelegt (Pull Request 1885, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-e11-crossy.md` mit `paket-e11-crossy`: E₁₁ im binären Rahmen mit `Moves` widersprüchlich; nach Opus' eigener Einschränkung gilt das nicht für `NoProfile11` mit `BinaryFrame`, ebenso wenig die Fallsätze der Vorgängerpakete. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Nachgerechnet:** Dots `run.sh`, Ausgaben gleich. Actions am Pull Request 1885: alle fünfzehn Erkundungspakete grün.
+- **Zurück:** `chatgpt-13-3-pi-zwei`, `opus-lean-e11-crossy`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-zwei-rest`; Opus `opus-lean-e11-rahmenfrage`.
+- **Nachgeführt:** `erkundung/stand.yml` (Hinweis zum Rahmen bei den E₁₁-Paketen), zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

@@ -1,0 +1,3 @@
+(11, 11) nach lokal [] nach universell []
+(5, 3) nach lokal [] nach universell []
+(4, 4) nach lokal [] nach universell []
