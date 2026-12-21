@@ -61,3 +61,21 @@ Upload ohne Auftragsdatei, Lesestand `6f1fc4d`.
 **Nachgerechnet (Begleitchat).** `schlusspruefer.py` läuft, Ausgabe gleich `schlussausgabe.txt`: Identität (1) über F₄ und F₈ (512 Fälle), Opus-Tupel 124, 72 und 3351, in jeder Zelle untere Schranke größer als obere. Die Identität (1) habe ich zusätzlich von Hand an den vier Fällen geprüft. Das Programm prüft weder die Einbettung W P₃ ⊂ S noch die Normalenskalierung.
 
 **Einordnung.** Falls das trägt, ist es ein neuer exakter Rang über F₂ und ein mögliches allgemeines Werkzeug. Das Argument ist aber auffällig kurz, und es stützt sich auf Opus' ungegengelesenen Profilfilter. Gegenlesung an Fable vergeben (`auftrag-fable-gegenlesung-m17-abschluss.md`), mit einer Gegenprobe des Lemmas an echten binären Verfahren.
+
+## Fable, Pull Request 1781: `fable-gegenlesung-m17-abschluss.md` (21.12.2026)
+
+Auftrag `auftrag-fable-gegenlesung-m17-abschluss.md` (Fable lief nach der übergebenen Fassung mit Effort medium).
+
+**Urteil (übernommen).** Keine Lücke.
+- Das Kubik-Lemma 3s − w ≤ u_S trägt: Identität (1) stimmt (Moore-Determinante für q = 2), τ und der Stellenfaktor hängen nur vom gemeinsamen inneren Wechsel ab, die Kubikmultiplikate haben den Rang von ΘΔ(W³) = 3s − w, und W P₃ ⊂ S folgt direkt aus den Definitionen der Quelle.
+- Die Kette u_S ≤ d + q ≤ g + 2d trägt (L1 nachvollzogen, q ≤ g + d übernommen).
+- **Präzisierung:** Opus' Profilfilter wird nicht gebraucht. Aus DIM1/DIM2 und der schwachen Form 2s ≤ g + 2d bleibt bei Länge 83 nur das A-Profil (6, 0, 0, 0, 1, 6, 0), und das fällt an 3n ≤ m. Für Längen ≤ 82 bleibt gar kein Profil.
+- R_{F₂}(⟨3,2,17⟩) = 84 hängt damit noch an: dem bewegten Rahmen und DIM1/DIM2 (Lean in der Erkundung), Θ-Injektivität, K1, T17 (Hauptbaum), q ≤ g + d und den Ungleichungen ε ≤ g + 2d, σ ≤ d + p, B + R ≤ ε + σ (Prosa, von Fable nicht an der Quelle geprüft), dem Kubik-Lemma (gegengelesen).
+- Gegenprobe an 13 echten binären Verfahren (84er, 79er, 89er, zehn Startpunkte m = 13–15): nirgends verletzt, aber leer (überall s = 0). An echten Daten geprüft sind Identität, Stellenfaktor und Rang auf H³; dazu 600 Kunstproben für die Kette.
+- F₂ steckt nur in den linken Faktoren; rechte Faktoren und Ausgaben dürfen beliebig sein.
+
+**Was sich ergibt (vermutet, Fable).** Binäre Untergrenze 8R ≥ 39m (Steigung 39/8, über 165/34; nur die Arithmetik bis m = 60 nachgerechnet), schärfer als B-040 ab m = 22; binär fielen B₁₀, B₁₁, C₁₁; dieselbe Idee über F₃ mit Quartiken.
+
+**Nachgerechnet (Begleitchat).** `gegenprobe.py` (drei Startwerte), `kunstproben.py` und `profil_kubik.py` laufen, alle Ausgaben zeichengleich.
+
+**Einordnung.** Damit ist der binäre Abschluss bei m = 17 gegengelesen, relativ zu den genannten Eingängen. Offen sind vor allem die Prosa-Eingänge q ≤ g + d und die drei Ungleichungen im bewegten Rahmen. Teil 2 Punkt 1 wäre ein neuer allgemeiner Satz über F₂.

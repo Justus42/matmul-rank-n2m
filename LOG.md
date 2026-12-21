@@ -10594,3 +10594,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage außerhalb der Stufe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsechsundvierzigster Teil: Gegenlesung des binären Abschlusses bei m = 17 (Fable)
+
+- **Abgelegt:** Fable (Pull Request 1781, enthalten) `erkundung/char2-allgemein/fable-gegenlesung-m17-abschluss.md` mit Programmen. Keine Lücke; das Kubik-Lemma trägt; Opus' Profilfilter wird nicht gebraucht (bei Länge 83 bleibt nur das A-Profil, das an 3n ≤ m fällt). Gegenprobe an echten Verfahren nicht verletzt, aber leer.
+- **Nachgerechnet:** `gegenprobe.py`, `kunstproben.py`, `profil_kubik.py`, Ausgaben zeichengleich.
+- **Marke:** `f2-3217-kubik` in `erkundung/stand.yml` auf gegengelesen.
+- **Zurück:** Auftrag `fable-gegenlesung-m17-abschluss`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage außerhalb der Stufe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
