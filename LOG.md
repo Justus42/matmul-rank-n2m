@@ -11011,3 +11011,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Vergeben (Freigabe Justus 13:28):** Dot, eines der Profile 13.3 oder 13.7 bei ⟨3,2,13⟩ über F₂ ausschließen (`auftrag-chatgpt-3213-profil-13-3-13-7.md`), mit den Werkzeugen aus C₁₂ zuerst.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertzweiundachtzigster Teil: Profil 13.3 ohne Ausschluss
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-3213-profil-13-3-13-7.md` mit Prüfer: 13.3 nicht ausgeschlossen; gemeinsames Budget der binären Richtungen, linearer Quotient, Hilbertfilter mit 37 Hilfsfällen; die Werkzeuge aus C₁₂ greifen nicht direkt.
+- **Nachgerechnet:** `run.sh`, Ausgabe gleich; Zertifikate byte-gleich mit dem Repo.
+- **Zurück:** `chatgpt-3213-profil-13-3-13-7`.
+- **Vorbereitet, nicht vergeben:** `auftrag-fable-beweisarchitektur-m13.md` (Fable, Beweisarchitektur für m = 13).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
