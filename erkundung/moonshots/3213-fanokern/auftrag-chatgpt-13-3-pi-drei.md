@@ -17,3 +17,11 @@ Im Zweig g = 0, θ ≥ 1 des Profils 13.3 fallen π′ = 1 (gegengelesen, `gegen
 ## Lieferung
 
 Ein Bericht `chatgpt-13-3-pi-drei.md`. Erste Zeile „Außerhalb der Stufen, ungeprüft, kein Status.“ Zuordnung „OpenAI ChatGPT (dot assistant; genaue Modellversion nicht verifiziert)“. Jede Aussage als hergeleitet, nachgerechnet oder übernommen (mit Fundstelle) kennzeichnen. Programme mit `run.sh`, Referenzausgaben und Vergleich am Ende, als ZIP; nenne die Laufzeit des vollen Laufs. Python-Programme, die Nachbardateien importieren, sollen auch mit gesetztem `PYTHONSAFEPATH` laufen. Keine Statuswörter außer „vermutet“.
+
+## Nachtrag des Begleitchats (21.12.2026, nach der Gegenlesung von π′ = 2)
+
+Opus hat π′ = 2 gegengelesen (`gegenlesung-13-3-pi-zwei.md`): fällt, keine Lücke, Präzisierungen P1 bis P6. Für dich wichtig aus seinem Teil 2 (vermutet):
+
+- Bei π′ ≥ 3 folgt aus y = 50 − u − d_Ω − q_Ω, u ≤ d_Ω + q_Ω und der Paarzahl β ≥ 22 + u + d_Ω − 2q_Ω: bei π′ = 3 ist u ≤ 1, bei π′ = 4 ist q_Ω = 1 und u + d_Ω ≤ 1, bei π′ = 5 ist q_Ω = 1 und u = d_Ω = 0. Dann ist k_H ≥ 11 überall, und der Auswertungsfilter vom Typ π′ = 1 sollte sich übertragen. **Die Paarzahl wird dafür tragend**; ihre Schritte 1 bis 3 (`chatgpt-straffe-kette-13-3.md` §2.1) werden gerade gesondert gegengelesen.
+- Erzwungene Y wachsen mit π′ (bei π′ = 5 genau neun aktive Y, die V/B aufspannen müssen); Opus erwartet, dass π′ = 4, 5 schnell fallen und π′ = 3 der eigentliche Aufwand ist (sieben Defektklassen auf einer Fano-Ebene).
+- Lass den Rest von Anfang an vom Programm ausrechnen statt ihn von Hand zu streichen (seine Präzisierungen P3, P6), und achte darauf, dass `run.sh` mit Fehlercode 0 endet, auch wenn Logdateien zusätzlich entstehen.

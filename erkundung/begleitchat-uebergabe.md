@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **896.**, der nächste der **897.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **897.**, der nächste der **898.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -372,3 +372,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 21:30:** Opus #1888 (π′ = 1 gegengelesen, fällt), Opus #1889 (Rahmenfrage: nein, Umstellung auf BinaryFrame), Dot π′ = 2 (κ₀ ≥ 8, 41 Zeilen) abgelegt. Vergeben: Dot π′ = 2 Schluss; Opus 5.6: E₁₁ sieben Punkte, Moonshot 64er-Suche, Moonshot m = 14/15. LOG-Teil 895 (vergeben), nächster der 896.
 - **21.12., 21:30:** Die drei Claude-Code-Aufträge `opus-lean-e11-sieben`, `opus56-moonshot-64er-suche` und `opus56-moonshot-m14-m15` laufen mit Opus 5.5 (Effort medium); Opus 5.6 ist für das Projekt nicht nutzbar, weil seine Sicherheitsfilter bei den Mathefragen anspringen (Justus). Der Begleitchat bleibt in diesem Fenster.
 - **21.12., 22:00:** Dot π′ = 2 Schluss (alle 41 Zeilen fallen, ungeprüft) abgelegt. Vergeben: Dot π′ = 3, 4, 5; Opus 5.5 high Gegenlesung π′ = 2. LOG-Teil 896 (vergeben), nächster der 897.
+- **21.12., 22:30:** Opus #1894 (π′ = 2 gegengelesen, fällt) und Opus #1892 (paket-e11-sieben) abgelegt. Vergeben: Opus 5.5 Gegenlesung Paarzahl, Opus 5.5 E₁₁ Quadrik; Nachtrag an Dot (π′ = 3). LOG-Teil 897 (vergeben), nächster der 898.

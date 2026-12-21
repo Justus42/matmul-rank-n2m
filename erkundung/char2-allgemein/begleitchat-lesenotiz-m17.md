@@ -432,3 +432,13 @@ Auftrag `auftrag-opus-lean-e11-rahmenfrage.md`.
 **Geprüft am Pull Request (Begleitchat).** Actions: alle sechzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
 
 **Einordnung.** Die Sätze der Pakete `paket-e11-kubik`, `paket-e11-k-zehn`, `paket-e11-crossy` tragen für `NoProfile11` nichts. Folgeauftrag `auftrag-opus-lean-e11-sieben.md` (gestartet mit Opus 5.5). Moonshot zu m = 14, 15: `auftrag-opus56-moonshot-m14-m15.md`.
+
+## Opus, Pull Request 1892: `opus-lean-e11-sieben.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-e11-sieben.md` (Opus 5.5). Ziel teilweise erreicht.
+
+**Ergebnis (übernommen).** Neues Paket `paket-e11-sieben`: Punktzählung mit bis zu sieben Punkten (`finrank_HP2_Y_le_sum`, `card_pts_frame`), lokale Verluste (`local_loss`, `Tsp_eq_bot_of_inj3`), die beiden Fälle mit Zählung (`k10_seven`, `k11_seven`). Die Zählung allein entscheidet keinen Fall (Beispiel mit sieben Punkten, je dim 3 und λ = 1). Offen: Quadrikformel, K35a, Kubiken, Rang 13, dann (11, 21).
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle siebzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
+
+**Folgeauftrag:** `auftrag-opus-lean-e11-quadrik.md`.

@@ -476,3 +476,13 @@ Auftrag `auftrag-chatgpt-13-3-pi-zwei-schluss.md`. Programme unter `chatgpt-13-3
 **Nachgerechnet (Begleitchat).** `run.sh` (43 Sekunden, mit `PYTHONPATH=.` für die Nachbarimporte): alle Ausgaben gleich den Referenzen.
 
 **Einordnung.** Der Zweig π′ = 2 steht auf drei nicht gegengelesenen Berichten Dots. Aufträge: Gegenlesung `auftrag-gegenlesung-13-3-pi-zwei.md` (Opus 5.5, Effort high), Folgeauftrag `auftrag-chatgpt-13-3-pi-drei.md`.
+
+## Opus, Pull Request 1894: `gegenlesung-13-3-pi-zwei.md` (21.12.2026)
+
+Auftrag `auftrag-gegenlesung-13-3-pi-zwei.md` (Opus 5.5, Effort high).
+
+**Ergebnis (übernommen).** **π′ = 2 fällt**, kein falscher Schritt, keine Lücke, die das Ergebnis ändert. Der Auswertungsfilter bei u = 2 trägt (er erzwingt bei e > 0 den Fall ohne aktives Y; tragend für zwei Zeilen). Der reine Kernausschnitt trägt mit Präzisierung (P4). Präzisierungen P1 bis P6, darunter: Streichung von (6,7,10)/(6,7,9) fest einprogrammiert (P3), Restregister in `prove.py` leer gesetzt statt gerechnet (P6). R1: `chatgpt-13-3-pi-zwei-schluss/run.sh` endete bei ihm mit Fehlercode 1 wegen einer überzähligen Logdatei; beim Begleitchat-Lauf endete es mit 0 und vollem Abgleich. Die großen Aufzählungsprogramme sind gelaufen und teilweise gelesen, nicht neu geschrieben. **Teil 2 (vermutet):** Bei π′ ≥ 3 entfällt u = 2, der Auswertungsfilter vom Typ π′ = 1 überträgt sich, aber die Paarzahl (straffe Kette §2.1, Schritte 1 bis 3) wird tragend und sollte vorher gegengelesen werden; erzwungene Y wachsen mit π′; π′ = 3 ist der eigentliche Aufwand.
+
+**Nachgerechnet (Begleitchat).** Sein `run.sh` (Stichproben): Ausgabe gleich `stichproben.txt`.
+
+**Folge.** Gegenleseauftrag `auftrag-gegenlesung-paarzahl.md`; Nachtrag in `auftrag-chatgpt-13-3-pi-drei.md`.
