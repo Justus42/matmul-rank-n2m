@@ -1,0 +1,5 @@
+Alle Ausgaben stimmen mit referenz/ ueberein.
+
+real	0m42.953s
+user	0m42.330s
+sys	0m0.422s
