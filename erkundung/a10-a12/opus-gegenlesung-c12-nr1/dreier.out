@@ -1,0 +1,8 @@
+('augrank', 3) 216
+('lists', 1, 'diffnull') 72
+('lists', 2, 'diffnull') 144
+('lists', 2, 'samenull') 216
+('lists', 3, 'samenull') 216
+('qrank', 1, 1) 72
+('qrank', 2, 2) 360
+('qrank', 3, 2) 216
