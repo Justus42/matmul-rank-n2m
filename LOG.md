@@ -10768,3 +10768,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertdreiundsechzigster Teil: C₁₂, Lauf bei j = 1, Gegenlesung der Restfälle, Nr. 2 Einzelatom
+
+- **Abgelegt (Pull Request 1809, enthalten):** Opus `erkundung/a10-a12/opus-c12-j1-lauf.md` mit Programmen und Ausgaben. Begründete Schranke ≥ 18; in den 1 110 zusätzlichen Bahnen linear 0. Heliums Lücke 1 geschlossen.
+- **Abgelegt (Pull Request 1810, enthalten):** Helium `erkundung/a10-a12/antigravity-gegenlesung-c12-restfaelle.md`. Dots Restfälle tragen mit Präzisierung, keine Lücke.
+- **Abgelegt (Upload):** Dot `erkundung/a10-a12/chatgpt-c12-gemeinsamer-lift.md` mit Prüfer unter `chatgpt-c12-gemeinsamer-lift/`. Nr. 2, Einzelatom, Grad eins fällt.
+- **Nachgerechnet:** Opus' `run.sh`; Dots `run.sh`. Ausgaben gleich.
+- **Lean-Lauf:** Workflow `erkundung-n2n.yml` auf `main` nach Pull Request 1808 grün (paket-plus-eins, paket-lemma-f).
+- **Zurück:** Aufträge `opus-c12-j1-lauf`, `antigravity-gegenlesung-c12-restfaelle`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
