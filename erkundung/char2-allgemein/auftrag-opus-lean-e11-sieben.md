@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Auftrag an Claude Code (Opus 5.6, Effort medium): E₁₁ in Lean mit bis zu sieben Punkten
+# Auftrag an Claude Code (Opus 5.5, Effort medium): E₁₁ in Lean mit bis zu sieben Punkten
 
 Repo: github.com/Justus42/matmul-rank-n2m, Zweig `main`. Lesestand: der erste Commit auf `main`, der diese Datei enthält; nenne ihn im Bericht. Lies `CLAUDE.md` (Regeln 3, 5, 6, 7, 9, 11, 14, 15) und `versuche/`, besonders die `V-E11…`-Dateien. Jeder Rechenblock dauert höchstens 30 Minuten. Auftragsnummer `opus-lean-e11-sieben`.
 
