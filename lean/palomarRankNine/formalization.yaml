@@ -181,18 +181,9 @@ sources:
       discovery and review contributions are documented in the research log.
     contributors:
       - name: "Claude Code (Claude Opus 5.5, Anthropic, claude-opus-5-5)"
-        role: >-
-          The Lean proofs of the reduction to case A without 2 != 0 (paket-11), of the
-          exclusion of case A in characteristic 2 in fifteen packages (paket-a9-a to
-          paket-a9-o, the last of which also contains the combination); this entry's
-          Challenge and Solution.
+        role: "Lean proofs of the reduction to case A (paket-11) and of the exclusion of case A in characteristic 2 with the combination (paket-a9-a to paket-a9-o); Challenge and Solution of this entry."
       - name: "OpenAI ChatGPT (dot assistant; exact model version not verified)"
-        role: >-
-          Proof draft behind the lower bound for 2 != 0 (the quadratic bound for vanishing
-          defect and the case analysis at m = 9) and its Lean plan; proof drafts of the
-          rigidity argument that excludes case A in characteristic 2 and of its steps, and the
-          step plan; the literature check of 20 December 2026 (lit/WACHE.md) and its repeat
-          of 21 December 2026.
+        role: "Proof drafts and Lean plan for the lower bound when 2 != 0; proof drafts and step plan of the rigidity argument for case A in characteristic 2; literature checks of 20 and 21 December 2026."
       - name: "Claude Fable (Anthropic, claude-fable-5-2)"
         role: >-
           Proof draft of the reduction to case A without 2 != 0 (second Hasse derivative);
