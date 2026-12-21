@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **869.**, der nächste der **870.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **870.**, der nächste der **871.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -338,3 +338,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 07:30:** Opus #1817 (binäre Restprofile m = 10 bis 15 in Lean, A₁₀ nur als Reduktion), Helium #1816 (Gegenlesung Lift/Atomreste: eine Lücke bei Nr. 1, L₀ ≠ L) und Helium #1818 (Nr. 8 fällt, Nr. 7 Rang 3 eingeengt) abgelegt; gestapelt auf #1815. LOG-Teil 867 (vergeben), nächster der 868.
 - **21.12., 07:40:** Dot m = 13, Profil 13.5 leer (binärer Abstieg, augmentierter Rang höchstens 12 statt 15) abgelegt, Prüfer ausgeführt; gestapelt auf #1819. Offen bei m = 13: 13.3, 13.7. LOG-Teil 868 (vergeben), nächster der 869.
 - **21.12., 08:10:** Dot `chatgpt-c12-l0-reste.md` verspätet abgelegt (Quelle des Verweises im Atomreste-Bericht). Vier Aufträge: Opus A₁₀ in Lean, Opus Gegenlesung binärer Abstieg (13.5), Dot Lücke Nr. 1 bei L₀ ≠ L, Helium Nr. 7 Unterfälle II und III. Freigabe Justus 07:00. LOG-Teil 869 (vergeben), nächster der 870.
+- **21.12., 08:30:** Opus #1822 (13.5 trägt mit Präzisierung) und Dot Nr.-1-Lücke (Teilrücknahme: gleiche Nullfarbe, drei aktive Rahmen offen) abgelegt. Stufe 18: S18-06 Teil 2 (Bericht Schlusslauf, Abhängigkeitsliste, OVERVIEW, YAML-Ergänzung) fehlt noch; Läufe auf stufe18 bei 9a61d1e grün. LOG-Teil 870 (vergeben), nächster der 871.

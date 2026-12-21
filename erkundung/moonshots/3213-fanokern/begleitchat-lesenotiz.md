@@ -294,3 +294,20 @@ Upload von Justus, ohne Auftragsverweis. Prüfer aus dem Anhang unter `chatgpt-3
 **Nachgerechnet (Begleitchat).** `node pruefer.js` läuft (Exit 0, Assert erfüllt): 7 und 4 Dimensionsmuster, 10 752 und 672 Quadriktupel mit gemischtem Rang 3, Histogramme wie im Bericht, Maximum 12.
 
 **Einordnung.** Ein echter Ausschluss eines m = 13-Profils, wenn der binäre Abstieg trägt. Gerade der Abstieg in §2 (Raum 𝓜, Identitäten (1), Isomorphie zu H und J) ist neu und muss vor allem anderen gegengelesen werden. Der Ansatz könnte bei m = 19 (straffes Tupel) dieselbe Lücke schließen.
+
+## Opus, Pull Request 1822: `opus-gegenlesung-binaerer-abstieg.md` (21.12.2026)
+
+Auftrag `auftrag-opus-gegenlesung-binaerer-abstieg.md`.
+
+**Ergebnis (übernommen).**
+- Eingänge (§1): trägt; die Fehlerfreiheiten stehen im Lean-Hauptbaum, Lemma F, 6n ≤ dim S und die Profilzeile in Opus' Paketen.
+- Binäres H (§2): trägt mit Präzisierung – der Abstieg braucht auch binäre rechte Faktoren β; das Lean-Prädikat `BinaryFrame` hält nur α fest. Über F₂ ist das keine Einschränkung, wohl aber für die allgemeinere Lean-Fassung.
+- Binäre Ergänzung (§2): trägt.
+- Punktkerne (§3): trägt mit Präzisierung – „H_P⁰ binär“ ist nicht gezeigt, aber mit binären Teilkernen K_P ⊆ H_P⁰ ergeben sich dieselben Bedingungen, und der gemischte Rang drei erzwingt Σ dim K_P ≥ 3.
+- Prüfer: trägt; eigener Gegenprüfer bestätigt Maximum 12, auch ohne GL₃-Reduktion; über alle binären Kernsummen 0 bis 4 höchstens 13 < 15.
+- Gesamt: Der Ausschluss von 13.5 ist relativ zu den übernommenen Eingängen schlüssig; keine Lücke, die das Ergebnis berührt.
+- Teil 2: Der Abstieg erreicht in dieser Form weder das straffe Tupel bei m = 19 noch 13.3, 13.7 (dort HP₂ ≠ S).
+
+**Nachgerechnet (Begleitchat).** `zusatz.js` und `stichprobe-m19.js` zeichengleich; `gegenpruefer.js` gleich bis auf den Zähler `basisChecks` (2 628 234 statt 2 638 524), weil ein Stichprobenteil `Math.random` benutzt; die Ergebniswerte sind gleich.
+
+**Einordnung.** 13.5 ist gegengelesen. Bei m = 13 bleiben 13.3 und 13.7 (d = 1).
