@@ -276,3 +276,13 @@ Auftrag `auftrag-opus-lean-a10.md`. Abbruch nach der Abbruchregel; das Ziel 50 �
 **Geprüft am Pull Request (Begleitchat).** Actions am Kopf `6b8fe6bc`: alle fünf Pakete grün, darunter `paket-a10`. Workflow: ein neuer Matrixeintrag und zwei Pfade.
 
 **Einordnung.** Der lineare und kombinatorische Schluss von Fables Weg steht in Lean; der eigentliche Brocken (K3 bis K7) ist benannt. Ein Folgeauftrag sollte genau dort ansetzen, möglichst getrennt nach K3/K4 und K5 bis K7.
+
+## Opus, Pull Request 1844: `opus-lean-m11.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-m11.md`. Abbruch nach der Abbruchregel; 55 ≤ tensorRank (ZMod 2) 3 2 11 ohne Zusatzannahme nicht erreicht.
+
+**Ergebnis (übernommen).** Paket `paket-m11` (vier neue Module): 54 ≤ tensorRank (ZMod 2) 3 2 11 ohne Voraussetzung; 55 ≤ …, sobald A₁₁ und E₁₁ an der Länge 54 ausgeschlossen sind; Fables Satz 3 bei m = 11 im kombinatorisch-linearen Teil (Lemma R3 für T′ ≠ T, Dreiecksverbot, Achterzeilen von Fables Tabelle als Handbeweis); `eleven_rank_of_openA11`. Offen: E₁₁ ganz (keine der Rahmenaussagen der Kette in Lean) und für A₁₁ die Rahmenschritte K3 bis K7 wie bei `OpenA10`.
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle sechs Pakete grün, darunter `paket-m11`. Workflow: ein Matrixeintrag.
+
+**Einordnung.** m = 10 und m = 11 hängen in Lean an derselben Stelle: der Rahmenbrücke (K3/K4), also der Übertragung zwischen bewegtem Rahmen und binärem Verfahren. Ein gemeinsamer Auftrag dafür öffnet beide. E₁₁ in Lean ist ein eigener, größerer Brocken.
