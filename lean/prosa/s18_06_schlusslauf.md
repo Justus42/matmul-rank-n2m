@@ -108,7 +108,7 @@ Die Ergebnisse stammen aus den Job-Logs, abgerufen über die REST-Schnittstelle 
 |---|---|---|---|
 | Lean build (`lean-project.yml`) | 50712901122 | 156487246670 „Build lean/ and report axioms“ | Erfolg, 02:14–02:27 UTC |
 | Comparator (`comparator.yml`) | 50712901112 | 156487246671 „stage 18 pair“; 156487246652 „earlier pairs“; 156487246602 „stage 16 pair“; 156487246327 „stage 17 pair“ | Erfolg, alle vier Jobs, 02:14–02:48 UTC |
-| Second run (`zweitlauf.yml`) | 50712901123 | ZWEIT_JOB_FILL | ZWEIT_RESULT_FILL |
+| Second run (`zweitlauf.yml`) | 50712901123 | 156519185640 „Fresh build, lean4checker, axioms“ | Erfolg, 03:42–06:12 UTC |
 | Second run B-016 (`zweitlauf-b016.yml`, von Hand) | 50712970753 | 156487465621 „Check fresh statement file“ | Erfolg, 02:15–02:18 UTC |
 
 ### Lean build (Lauf 50712901122)
@@ -162,7 +162,17 @@ In Lauf A gibt das Log die Zeilen erst am Ende gesammelt aus. Getrennte Zeiten f
 
 ### Second run (Lauf 50712901123)
 
-ZWEITLAUF_FILL
+Gestartet hat ihn der Push um 02:14 UTC. Der Job lief erst um 03:42 UTC an: Die Concurrency-Gruppe `zweitlauf-refs/heads/stufe18` (`cancel-in-progress: false`) hielt ihn zurück, bis der Lauf 50709059008 für den vorherigen Kopf `8eb2e64a` um 03:41:57 UTC fertig war (Erfolg). Den habe ich nicht gestartet und nicht abgebrochen.
+
+- **Ausgangslage:** frischer Checkout, Zeile `CHECKED COMMIT: 9a61d1eb2b9d934271d58f07184fea7539b8a1ef`. Vor dem Bau war kein `.lake/build` vorhanden (`project .lake/build absent before build: OK`).
+- **Bau:** frischer Bau der Bibliothek, 03:43 bis 03:55 UTC, `Build completed successfully (18837 jobs).`
+- **`leanchecker` über alle Projektmodule:** `L4C-SUMMARY|checked=293|ok=293|failed=0`, 03:55 bis 04:35 UTC. Darunter sind die 31 portierten Module, `MatMulRank.ChallengeRankNine` und `MatMulRank.SolutionRankNine` (je `L4C-RESULT|proj_mods|…|exit=0`).
+- **`leanchecker --fresh`:** `L4C-FRESH|MatMulRank.SolutionRankNine|exit=0`. Der Schritt für die Stufe 18 dauerte 28 min 35 s (05:43:44 bis 06:12:19 UTC), bei einer Grenze von 30 Minuten im Workflow (Abschnitt 10). Die zehn früheren Prüfungen mit `--fresh` (`YangBounds.Transponiert444`, `Solution327`, `SolutionFamily`, `SolutionFamily3`, `Solution328`, `SolutionSlope40283`, `SolutionBundle`, `SolutionBundle6313`, `SolutionPappus`, `SolutionPlusOne`) endeten ebenfalls mit Exit 0.
+- **Axiome** (eigene Datei, nur `MatMulRank.SolutionRankNine` importiert): `S18-SECOND-RUN-AXIOMS|…|STANDARD` für den Satz und die sechs Zwischenaussagen:
+  - `MatMulRank.rank_three_two_nine_eq_45_all`;
+  - `YangBounds.Upper3x2x9.rank_three_two_nine_le_45`, `YangBounds.rank_3_2_9`, `YangBounds.rank_3_2_9_of_noCaseA`, `YangBounds.noCaseA_charTwo`, `YangBounds.rank_3_2_9_all`, `MatMulRank.rank_three_two_nine_eq_all`.
+- **Abhängigkeitsprogramm der Stufe 18:** Programm-SHA-256 `fa9441700fb774654d1de9f8c2f7e0a2bebeceb12ea0aee91088dabcfd624556`, `DEPS-ALL-END` vorhanden. `DEPS-CLOSURE`: 2492 Projektkonstanten erreicht, davon 2052 Sätze. `DEPS-MODULES`: 130 geladen, 92 erreicht, 38 nicht erreicht. `DEPS-TOTAL`: 1684 benutzt, 905 nicht benutzt. Die Abhängigkeitsprogramme der Stufen 13 bis 17 liefen ebenfalls durch; ihre Zahlen für die Stufe 17 sind dieselben wie in `lean/prosa/s17_abhaengigkeiten.md`.
+- Die Dauer des ganzen Jobs: 2 h 30 min. Grenze des Jobs im Workflow: 210 Minuten.
 
 ### Second run B-016 (Lauf 50712970753)
 
@@ -173,7 +183,12 @@ ZWEITLAUF_FILL
 
 ## 7. Abhängigkeitsliste (Schritt 6)
 
-DEPS_FILL
+`lean/prosa/s18_abhaengigkeiten.md`, aus den Zeilen `DEPS-…` des Second run 50712901123 (Job 156519185640) auf `9a61d1eb`.
+
+- Das Artefakt `s18-dependencies` (17 516 Byte) war aus der Arbeitsumgebung nicht abrufbar. GitHub leitet auf einen Blob-Speicher weiter, den das Netz dieser Sitzung nicht freigibt (Proxy 403). So war es auch in S17-05. Die Zeilen stammen deshalb aus dem Job-Log, das dieselbe Ausgabe enthält (`tee` in die Datei des Artefakts).
+- Ein Skript hat daraus die Tabellen gebaut und dabei geprüft: `DEPS-ALL-END` vorhanden; je Datei Zahl der `DEPS-DECL` gleich `used`, `used + unused` gleich `declarations`; Summen gleich `DEPS-TOTAL`; erreichte und nicht erreichte Dateien gleich `DEPS-MODULES` und zusammen 130; jede der 31 portierten Dateien geladen.
+- Format wie `lean/prosa/s17_abhaengigkeiten.md`, auf einen Satz zugeschnitten: Herkunft, Was gezählt wird, Übersicht, die 31 portierten Dateien mit Quelle, alle erreichten Dateien, die nicht erreichten Dateien, die benutzten Deklarationen je Datei und das Programm im Wortlaut. Den Abschnitt „Je Satz“ der Stufe 17 gibt es nicht, weil es nur einen Satz gibt.
+- 30 der 31 portierten Dateien werden erreicht. `SmallRanks.lean` ist nur über einen Import von `SmallRanksNine.lean` geladen. Das hat S18-01 schon gemeldet.
 
 ## 8. Übersicht (Schritt 7)
 
@@ -194,7 +209,17 @@ Namen und Zeilen habe ich in `lean/` am Commit `9a61d1eb` nachgesehen. Die Absä
 
 ## 10. Abweichungen
 
-ABWEICHUNGEN_FILL
+Gegenüber dem Auftrag fehlt kein Lauf. Alle Läufe des Schritts 5 liegen auf `9a61d1eb` und sind grün. Es gibt folgende Abweichungen und Auffälligkeiten:
+
+1. **I.7 der Rohfassung nicht übernommen** (Abschnitt 4): „The cases 10 ≤ m ≤ 15 are open“ ist falsch; Fassung 2 nennt die Belege für 13 ≤ m ≤ 15 und m ≥ 16.
+2. **Zeitpunkt des Second run:** Er startete wegen der Concurrency-Gruppe 88 Minuten nach dem Push (Abschnitt 6). Er lief trotzdem auf demselben Commit.
+3. **Second run B-016 von Hand angestoßen.** Der Push-Auslöser dieses Workflows greift nur bei Änderungen an seinen eigenen Pfaden, und die gab es nicht. Der Auftrag sieht das Anstoßen von Hand so vor.
+4. **`leanchecker --fresh` auf `SolutionRankNine` nahe an der Grenze:** 28 min 35 s bei einer Grenze von 30 Minuten je Schritt. In S18-01 waren es 24 min 31 s. Der Schritt ist grün; ein langsamerer Läufer könnte die Grenze reißen. Den Workflow habe ich nicht geändert.
+5. **Dauer der Läufe:** Der Job des Second run dauerte 2 h 30 min, der Schritt „leanchecker over every project module“ 40 min. Ob Läufe in Actions unter Regel 15 („Rechenblöcke dauern höchstens 30 Minuten“) fallen, entscheide ich nicht. Ich melde die Dauer.
+6. **Abhängigkeitsliste aus dem Job-Log** statt aus dem Artefakt (Abschnitt 7), wie in S17-05.
+7. **Links der Übersicht:** Sie zeigen auf den Commit des Schlusslaufs, wie der Auftrag es verlangt. Der zweite Pull Request ändert keine `.lean`-Datei, also stimmen Links und Zeilennummern auch am Kopf danach.
+8. **Lizenzangaben in der YAML:** Das Projekt steht unter `license: Apache-2.0`. Die Quellen haben kein eigenes Feld für eine Lizenz; der Text der Quelle sagt es: Von Yang ist keine Datei benutzt. Von Hopcroft–Kerr ist keine Datei und keine Tabelle kopiert; die Lean-Tabellen folgen der Konstruktion über die eigene Datei `verfahren/3x2x6-r30-hk71.json`, also gilt keine fremde Lizenz.
+9. **Red Team:** Es bleibt `TO FILL` (Kopfkommentar, `review.reviewers`, Absatz „RED TEAM“ in `review.notes`, I.5 des Eintragstexts).
 
 ## 11. Verbrauch
 

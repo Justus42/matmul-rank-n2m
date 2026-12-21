@@ -355,8 +355,26 @@ review:
     Challenge with lean/comparatorRankNine.json, with the Lean kernel and with the NanoDa
     kernel, and con-ron on the Solution export; a control run with Classical.choice removed
     from the permitted axioms is rejected, as intended. A further second run (workflow
-    zweitlauf-b016, run 50679020935) passed. FINAL RUN. TO FILL by task S18-06 after the final
-    run (lean/prosa/s18_06_schlusslauf.md). STATEMENT CHECK. Two separate AI review sessions
+    zweitlauf-b016, run 50679020935) passed. FINAL RUN. All runs below checked the single
+    commit 9a61d1eb2b9d934271d58f07184fea7539b8a1ef, the head of the branch stufe18 after
+    the configuration of this entry was merged; later commits change no .lean file (report
+    lean/prosa/s18_06_schlusslauf.md, task S18-06). Lean build (workflow lean-project, run
+    50712901122): success; the project builds; no sorry outside the statement files; the
+    axiom report lists only propext, Classical.choice and Quot.sound for the theorem; the 31
+    ported files are identical to their sources; the definition block and the header of the
+    Challenge file are identical to those of MatMulRank/Definitions.lean; every .lean file
+    in the repository (623) has a module header and at most 10,000 lines; the import guard
+    passes; and the probe over ZMod 2, ZMod 3 and ZMod 5 passes. Second run (workflow
+    zweitlauf, run 50712901123): success; fresh build; leanchecker over all 293 project
+    modules with no failure; leanchecker --fresh on the Solution module with exit 0; the
+    same axiom report for the theorem and six intermediate statements; and the dependency
+    program (lean/prosa/s18_abhaengigkeiten.md: 2492 project constants reached, 92 of 130
+    loaded project modules). Comparator (workflow comparator, run 50712901112): success; the
+    Solution checked against the Challenge with lean/comparatorRankNine.json, accepted by
+    the Lean kernel and by the NanoDa kernel (NanoDa alone 23 s in the second judge run),
+    and con-ron accepts the Solution export (36,981 declarations); the control run without
+    Classical.choice is rejected, as intended; all earlier pairs pass. Further second run
+    (workflow zweitlauf-b016, run 50712970753, started by hand): success. STATEMENT CHECK. Two separate AI review sessions
     compared the Challenge statement with its intended mathematical meaning and confirmed it: a
     fresh Claude Code session with only the Challenge file, the definitions and the
     verification rules (pruefvermerke/s18-aussagenabgleich-pruefer.md), and GPT 6.2 Sol
