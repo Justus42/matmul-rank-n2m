@@ -1,0 +1,16 @@
+# V-E11Q-LEAN – E₁₁ über F₂ in Lean: `CrossY` im Fall (10, 18, 2) steht im Rahmen, der Fall (11, 21) ist offen
+
+- **Ziel (offen):** `Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11` in Lean, außerhalb der Stufen. Achter Abschnitt: die Schritte 1 bis 4 aus „Nächster Schritt“ in `opus-lean-e11-sieben.md` (Quadrikformel, höchstens ein projektiver Nullpunkt, b ≤ 2 über Kubiken, Rang 13). Auftrag `erkundung/char2-allgemein/auftrag-opus-lean-e11-quadrik.md`, Bericht `erkundung/char2-allgemein/opus-lean-e11-quadrik.md`.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`, ungeprüft):** Paket `erkundung/char2-allgemein/lean/paket-e11-quadrik/`.
+  - `crossY_frame`: `E11KZehn.CrossY M` im Fall (10, 18, 2) für jeden Rahmen `E11Rahmen.IsFrame` mit `(2 : k) = 0`.
+  - `e11_k11_frame`, `e11_k11_noProfile`: nur (11, 21) bleibt, auch für die Daten von `NoProfile11`.
+  - Unterwegs, allgemein formuliert: Quadrikinterpolation an den sieben binären Punkten (`qint_eval`), Kubiken mit Nullstellen an den sieben Punkten liegen im Spann der Fano-Kubiken (`fc_eq`), höchstens ein projektiver Nullpunkt (`eq_zero_of_two_zeros`), b ≤ 2 als Σ λ̃ ≥ 12 (`sum_lam_ge`), Rang 13 je Ebene (`coord`, `plane`).
+- **Gescheitert bzw. verworfen ist der Weg über die Quadrikformel als Dimensionsformel (nicht versucht, als unnötig erkannt):** Gebraucht wird nur ⋂_P D_P = 0. Das folgt dual als ⨆_P (H ∩ ker(·)_{Y_P}) = H aus dim (HP₂)_Y = 16 = Σ D_P und der expliziten Relation Σ_u (Sᵀu)₀² Q(P_u) = 0. Die Kollinearität der Rahmenpunkte ist dafür nicht nötig, nur ihre Verschiedenheit (`framePt_inj`).
+- **Verworfen ist auch der binäre Außenwechsel für Rang 13 (Aufwand):** In Lean ist der Wechsel samt Kofaktorformel für Kreuzprodukte teuer. Billiger ist die Fallunterscheidung über die sieben Lagen des binären Nullpunkts. Dazu kommen feste Ebenenkoordinaten (r_{ia}, r_{ib}) und F₂-Zertifikate aus einem Programm (`coord_certificates.py`). Für `CrossY` braucht man das Kreuzprodukt gar nicht zu transformieren. Statt seiner nimmt man j'' = (Sᵀ)⁻¹ j und die Bedingung „parallel zu u modulo (Tsp ã)(u)“.
+- **Woran es hängt:** Am Fall (11, 21), Astra §§4–6. Erster Lean-Schritt: die formalen Relationen von Grad zwei und drei auf H sind die Vielfachen von R. Die Programmteile (117 Paare in §5.1, 651 und 1834 Flachs in §6) brauchen einen Zertifikatszuschnitt. Grund des Endes: Auftragsumfang erledigt (vier von zehn Rechenblöcken), kein mathematisches Hindernis gefunden.
+- **Was hilft (hergeleitet):**
+  - Lineare Rechnungen mit F₂-Koeffizienten in Charakteristik zwei: Zertifikat über F₂ suchen, Rest über ℤ ist ein gerades Vielfaches, das `(…) * h2` mit `h2 : (2 : K) = 0` aufnimmt.
+  - Zerlegung längs einer direkten Summe E₁ ⊕ E₂ per `Submodule.mem_sup` und `choose` statt Projektionsabbildungen (`split_eq`).
+  - `MovingFrame.map_lin` für die Darstellung von Elementen aus `mulP1 a H` als Σ aᵢ hᵢ.
+- **Technisches:** Nach `fin_cases` braucht `simp only` für `![…] i` zusätzlich `Fin.isValue`, `Fin.zero_eta`, `Fin.mk_one`, `Fin.reduceFinMk`. `ring` fällt still auf `ring_nf` zurück; in `first` daher `ring1`. `simp only [h]` mit `h : j l t = a l t * j 0 t` schleift.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-quadrik`, 21.12.2026.
