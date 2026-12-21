@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **875.**, der nächste der **876.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **876.**, der nächste der **877.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -349,3 +349,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 11:30:** Dot Defektpreis mit Überlappung abgelegt (kein Ausschluss). S18-08 Nachtrag: #1838 (YAML an stufe18), #1839 (Fassung 3/antworten an main) offen. LOG-Teil 873 (vergeben), nächster der 874.
 - **21.12., 11:50:** Justus: F₂-Lücke ganz schließen. Vergeben: Dot C₁₂ Nr. 1 drei Rahmen, Opus Gegenlesung Nr. 7/Nr. 8, Opus Lean m = 11. Fano-Zweig 28/36 (Dot) geparkt. LOG-Teil 874 (vergeben), nächster der 875.
 - **21.12., 12:25:** Dot C₁₂ Nr. 1 drei Rahmen: fällt (erweiterter Moment, 216/216 Rang 3), nicht gegengelesen. Nächster Dot-Auftrag: Nr. 1 Rest (Dreieratom, verschiedene Nullfarben höheren Grades). LOG-Teil 875 (vergeben), nächster der 876.
+- **21.12., 13:00:** Opus #1842 (Nr. 7/8: Lücke A1, offen jetzt IIa TRIPLE) und #1844 (Lean m = 11, Teilziel) abgelegt. Vergeben: Opus A1 + IIa, Opus Rahmenbrücke K3/K4. Stufe 18: Läufe auf stufe18 24c356fd: Build, Comparator, B-016 grün, Second run wartet. LOG-Teil 876 (vergeben), nächster der 877.

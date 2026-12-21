@@ -1,0 +1,39 @@
+== Part A: Nr. 8 (E = X0, f = X1 g0, g0 not in HP1) ==
+  r4 = X0: common kappa for both colours: none
+  r4 = X1: common kappa for both colours: none
+  r4 = X0+X1: common kappa for both colours: none
+  Nr. 8 survivors: 0
+
+== Part B: Nr. 7 Unterfall II (alpha . Q1 = 1) ==
+  r4 = (0, 0, 1): common kappa and r4(A) on support frames
+    kappa = 1+z                    frames: [('C1', 's+t'), ('C2', '0'), ('C2', 's'), ('C2', 's+t'), ('C2', 't')]
+    colour-2 values of r4(A): ['0', 's', 's+t', 't']
+  r4 = (0, 1, 1): common kappa and r4(A) on support frames
+    kappa = 1+z                    frames: [('C1', 's+t'), ('C2', '0'), ('C2', 's'), ('C2', 's+t'), ('C2', 't')]
+    colour-2 values of r4(A): ['0', 's', 's+t', 't']
+  r4 = (1, 0, 1): common kappa and r4(A) on support frames
+    kappa = 1+z                    frames: [('C1', 's+t'), ('C2', '0'), ('C2', 's'), ('C2', 's+t'), ('C2', 't')]
+    colour-2 values of r4(A): ['0', 's', 's+t', 't']
+  r4 = (1, 1, 1): common kappa and r4(A) on support frames
+    kappa = 1+z                    frames: [('C1', 's+t'), ('C2', '0'), ('C2', 's'), ('C2', 's+t'), ('C2', 't')]
+    colour-2 values of r4(A): ['0', 's', 's+t', 't']
+
+== Part C: Nr. 7 Unterfall III (E' = Y1 + Y2) ==
+  c_lam = 0, beta = Y0: no common kappa -> excluded
+  c_lam = 0, beta = Y1: no common kappa -> excluded
+  c_lam = 0, beta = Y0+Y1: no common kappa -> excluded
+  c_lam = 1, beta = Y0: no common kappa -> excluded
+  c_lam = 1, beta = Y1: common kappa, E'(A) on support frames
+    kappa = 1+z                    frames: [('C1', 's+t'), ('C2', 's+t')]
+    E'(A) takes the values ['s+t']  -> one rank-one type only (projection on (E', t0))
+  c_lam = 1, beta = Y0+Y1: common kappa, E'(A) on support frames
+    kappa = 1+z                    frames: [('C1', 's+t'), ('C2', 's+t')]
+    E'(A) takes the values ['s+t']  -> one rank-one type only (projection on (E', t0))
+
+== Part D: support frames compatible with the exact equations but dropped by the filters ==
+  II, r4 = (0, 0, 1): 6 frames dropped by check_ii.cpp, r4(A) in ['s', 't']
+  II, r4 = (0, 1, 1): 6 frames dropped by check_ii.cpp, r4(A) in ['s', 't']
+  II, r4 = (1, 0, 1): 6 frames dropped by check_ii.cpp, r4(A) in ['s', 't']
+  II, r4 = (1, 1, 1): 6 frames dropped by check_ii.cpp, r4(A) in ['s', 't']
+  III, c_lam = 0: 0 frames dropped by check_iii.cpp: []
+  III, c_lam = 1: 2 frames dropped by check_iii.cpp: [('C1', 's+t'), ('C1', 's+t')]

@@ -773,3 +773,20 @@ Auftrag `auftrag-chatgpt-c12-nr1-drei-rahmen.md`. Programme unter `chatgpt-c12-n
 **Nachgerechnet (Begleitchat).** `SHA256SUMS` stimmt; `run.sh` (g++ -O3) läuft durch, Ausgabe zeichengleich mit `ausgabe.txt`, Schlusszeile „three 216 excluded by augmented moment 216 left 0“. `zwei-original.cpp` ist gleich `chatgpt-c12-atomreste/zwei.cpp` bis auf zwei abschließende Leerzeilen; die Änderungen stehen in `aenderungen.diff`. Die Abbildung η ↦ {0, z, 1, 1 + z} im Prüfer (`ell`, `form`) entspricht ℓ_z.
 
 **Einordnung.** Damit fällt Nr. 1 mit zwei Einzelatomen vom Grad eins ganz, wenn die beiden neuen Schritte tragen: gleiches Gewicht in beiden Momenten (§1) und ℓ_z ∈ H mit h_t = ℓ_z(η_t) (§2). Genau diese beiden Stellen zuerst gegenlesen; der Schluss auf vier Richtungen in ker M ruht außerdem auf den übernommenen Aussagen „mindestens vier Rahmen im Träger“ und „direkte G_σ“. Offen in Nr. 1: Dreieratom, verschiedene Nullfarben höheren Grades (Auftrag `auftrag-chatgpt-c12-nr1-rest.md`).
+
+## Opus, Pull Request 1842: `opus-gegenlesung-c12-nr7-nr8.md` (21.12.2026)
+
+Auftrag `auftrag-opus-gegenlesung-c12-nr7-nr8.md`. Gegenprüfer unter `opus-gegenlesung-c12-nr7-nr8/`.
+
+**Ergebnis (übernommen).**
+- **Lücke A1** unter allen Rahmenrechnungen beider Helium-Berichte: Die Eindeutigkeit von u(h) und φ folgt nicht aus K35a; nicht ausgeschlossen ist eine Quadrik q = X₀ℓ + μX₁X₂ (μ ≠ 0), die g₀ annulliert. Davon hängen dim H₀ = 3, φ und die Identität s(A × T₅(Q)) = tV₀ ab.
+- Nr. 8 und Nr. 7 Unterfall I: tragen, unter Vorbehalt A1. Lemma E ∩ E′ = Q₂: trägt.
+- **Fehler bei Helium:** In Unterfall II sind die zehn Farbe-2-Rahmen falsch beschriftet (nur vier mit r₄(A) = s + t); in III fehlen bei c_λ = 1 zwei Farbe-1-Rahmen. Mit exakten Rahmen überleben IIa-1 und IIa-2 TRIPLE (je 654 Blätter mit dim 20); die SINGLE-Ausschlüsse tragen im W₀-Modell.
+- Die zwei von Helium offen gelassenen Modelle verletzen je einen notwendigen Test (κ-Test bei III, Projektionstest bei IIb). Opus vermutet: III fällt ganz, IIb fällt, offen sind **IIa-1 und IIa-2 TRIPLE**.
+- Teil 2: κ-Test und Projektionstest in jeden Lift einbauen; A1 zuerst schließen (Kegelschnitte durch P₀, Q₁ gegen die endliche Rahmenliste).
+
+**Nachgerechnet (Begleitchat).** `gegenpruefer.py`, `check_ii_exact` (auch `proj`) und `check_ii_single6` (auch `proj`) übersetzt und ausgeführt; alle fünf Ausgaben zeichengleich mit den abgelegten.
+
+**Einordnung.** Nr. 7 ist nicht kleiner geworden, sondern anders: Statt der zwei Helium-Modelle sind IIa-1/IIa-2 TRIPLE offen, und alles in Nr. 7 und Nr. 8 steht unter A1. Nächster Schritt: A1 schließen, dann IIa TRIPLE mit vollem Lift und den beiden Tests.
+
+**Korrektur zur eigenen Lesenotiz:** Die frühere Einordnung „Nr. 7 Rang 3 ist auf zwei Modelle eingeengt“ (Helium #1826) gilt so nicht mehr.

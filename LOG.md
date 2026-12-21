@@ -10942,3 +10942,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsechsundsiebzigster Teil: Gegenlesung C₁₂ Nr. 7 und Nr. 8, m = 11 in Lean
+
+- **Abgelegt (Pull Request 1842, enthalten):** Opus `erkundung/a10-a12/opus-gegenlesung-c12-nr7-nr8.md` mit Gegenprüfern. Lücke A1 unter allen Rahmenrechnungen beider Helium-Berichte; Nr. 8 und Nr. 7 Unterfall I tragen unter diesem Vorbehalt; Heliums Rahmenbeschriftung in II und III fehlerhaft; mit exakten Rahmen überleben IIa-1 und IIa-2 TRIPLE, die beiden von Helium offen gelassenen Modelle fallen vermutlich.
+- **Abgelegt (Pull Request 1844, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-m11.md` mit Paket `paket-m11`. Teilziel: 54 ≤ R, Reduktion auf A₁₁ und E₁₁, Fables Satz 3 bei m = 11 im kombinatorisch-linearen Teil, `eleven_rank_of_openA11`; offen E₁₁ und K3 bis K7. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Nachgerechnet:** Opus' `gegenpruefer.py`, `check_ii_exact`, `check_ii_single6` (je mit `proj`), Ausgaben zeichengleich; `paket-m11` baut in Actions.
+- **Zurück:** `opus-gegenlesung-c12-nr7-nr8`, `opus-lean-m11`.
+- **Vergeben:** Opus `opus-c12-nr7-a1` (Lücke A1, dann IIa TRIPLE); Opus `opus-lean-rahmenbruecke` (K3/K4 in Lean, gemeinsam für m = 10 und m = 11).
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
