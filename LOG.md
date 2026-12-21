@@ -10629,3 +10629,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage außerhalb der Stufe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertachtundvierzigster Teil: binäre Steigung 39/8 (Dot)
+
+- **Abgelegt:** Dot `erkundung/char2-allgemein/chatgpt-steigung-39-8.md` (Upload) mit Prüfer unter `chatgpt-steigung-39-8/`. 39m ≤ 8·R über F₂ für alle m, aus Kubik-Lemma und DIM2 in zwei Zeilen; der Fall s = 0 folgt direkt aus DIM2.
+- **Nachgerechnet:** `profil39.py`, Ausgabe zeichengleich; die Identitäten in §3 von Hand.
+- **Zurück:** Auftrag `chatgpt-steigung-39-8`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

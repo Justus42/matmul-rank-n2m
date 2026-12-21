@@ -79,3 +79,18 @@ Auftrag `auftrag-fable-gegenlesung-m17-abschluss.md` (Fable lief nach der überg
 **Nachgerechnet (Begleitchat).** `gegenprobe.py` (drei Startwerte), `kunstproben.py` und `profil_kubik.py` laufen, alle Ausgaben zeichengleich.
 
 **Einordnung.** Damit ist der binäre Abschluss bei m = 17 gegengelesen, relativ zu den genannten Eingängen. Offen sind vor allem die Prosa-Eingänge q ≤ g + d und die drei Ungleichungen im bewegten Rahmen. Teil 2 Punkt 1 wäre ein neuer allgemeiner Satz über F₂.
+
+## Dot: `chatgpt-steigung-39-8.md` mit Prüfer unter `chatgpt-steigung-39-8/` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-steigung-39-8.md`, Lesestand `ea80ea4`.
+
+**Ergebnis (übernommen).**
+- 8·R_{F₂}(⟨3,2,m⟩) ≥ 39m für alle m, ohne Fallprüfung. Mit x = 5r − 24m und DIM2 gilt exakt 8x − 3m = 5(8r − 39m) und 2(8r − 39m) = 3g + 4d + 6e + 2h* + κ mit dem Kubikrest κ = g + 2d − 2s ≥ 0. Alle Summanden sind nichtnegativ.
+- Der Fall s = 0 braucht nichts Zusätzliches: Dann ist 8x − 3m = 10g + 15d + 15e + 5h* direkt aus DIM2.
+- Dot baut den skalierten Rahmen ausdrücklich über F₂(y, z) aus einer kürzesten binären Zerlegung (gleiche Länge, kein Vergleich der Ränge über F und F₂).
+- Eingänge (übernommen): DIM1/DIM2 und Nichtnegativität (`SlopeDimensionsIntegrated.lean`, Lean in der Erkundung, für jeden skalierten Rahmen), Θ-Injektivität (Hauptbaum), u_S ≤ d + q und q ≤ g + d (Prosa), das Kubik-Lemma (gegengelesen von Fable).
+- Vergleich: über 165/34 (B-043); nach Aufrundung schärfer als B-040 erstmals bei m = 22 (108 statt 107).
+
+**Nachgerechnet (Begleitchat).** `profil39.py` läuft, Ausgabe gleich `ausgabe.txt` (4 970 153 DIM-Profile bis m = 60, kein Gegenprofil, Zertifikatskoeffizienten geprüft). Die beiden Identitäten in §3 habe ich von Hand nachgerechnet: 8x − 3m = 40r − 195m = 5(8r − 39m), und 2/5 von 10g + 15d + 15e + 5h* − 5s ist 3g + 4d + 6e + 2h* + (g + 2d − 2s).
+
+**Einordnung.** Sobald das Kubik-Lemma steht, ist die Steigung 39/8 eine Zeile Arithmetik. Sie hängt an denselben Prosa-Eingängen wie m = 17 (u_S ≤ d + q, q ≤ g + d), die Helium gerade gegenliest. Die Gleichheitsprofile (m durch 8 teilbar, s = g = d = e = h* = 0) sind nur Profilarithmetik; bei m = 8 ist der binäre Rang 40, nicht 39.
