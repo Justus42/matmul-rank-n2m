@@ -1,0 +1,15 @@
+group 0 36
+pass pat 0 h 2 spaces 0
+pass pat 0 h 3 spaces 40
+pass pat 0 h 4 spaces 211
+pass pat 0 h 5 spaces 0
+group 1 32
+pass pat 1 h 2 spaces 0
+pass pat 1 h 3 spaces 145
+pass pat 1 h 4 spaces 553
+pass pat 1 h 5 spaces 13
+group 2 576
+pass pat 2 h 2 spaces 0
+pass pat 2 h 3 spaces 16
+pass pat 2 h 4 spaces 126
+pass pat 2 h 5 spaces 6
