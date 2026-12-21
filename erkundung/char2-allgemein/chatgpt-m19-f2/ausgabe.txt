@@ -1,0 +1,25 @@
+point 1 dimension 3
+point 2 dimension 3
+point 3 dimension 3
+point 4 dimension 3
+point 5 dimension 3
+point 6 dimension 3
+point 7 dimension 3
+normal 1 constraint rank 7
+normal 2 constraint rank 7
+normal 3 constraint rank 7
+normal 4 constraint rank 7
+normal 5 constraint rank 7
+normal 6 constraint rank 7
+normal 7 constraint rank 7
+normal span 63 of 63
+coordinate constraints, rank 0
+augmented normal span 66 of 66
+fixed local indices [0, 1, 2, 3, 4, 5] augmented rank 19
+fixed local indices [0, 1, 3, 4, 6, 7] augmented rank 18
+fixed local indices [0, 3, 6, 9, 12, 15] augmented rank 19
+fixed local indices [0, 1, 2, 3, 6, 9] augmented rank 20
+fixed local indices [0, 1, 3, 6, 9, 12] augmented rank 19
+fixed local indices [0, 1, 6, 7, 9, 10] augmented rank 18
+fixed split example, xyz-coefficient rank 3
+fixed split example, augmented rank 20

@@ -10705,3 +10705,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebenundfünfzigster Teil: binäres m = 19, Länge 93 (Dot)
+
+- **Abgelegt:** Dot `erkundung/char2-allgemein/chatgpt-m19-f2.md` (Upload) mit Prüfer unter `chatgpt-m19-f2/`. Straffes Tupel: J = HP₁ ⊕ Fτ, drei kubische Relationen, direkter Zerfall von H über die Fano-Punkte, Linienbedingung auf den Rang-zwei-Stellen. Kein Ausschluss; Abbruchregel gegriffen; das Tupel mit d = 1 nicht angefasst.
+- **Nachgerechnet:** `pruefer.py`, Ausgabe gleich.
+- **Zurück:** Auftrag `chatgpt-m19-f2`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
