@@ -24,7 +24,7 @@ Bericht zum Auftrag `erkundung/stufe18/s18-06-auftrag-schlusslauf.md` (Stufe 18,
 
 ## 2. Pull Requests und Commits
 
-- **#1787** an `main`, „S18-06: Literaturwache der Stufe 18 und Eintragstext Fassung 2“. Commit `355607afb3437b4b306b8d56196d34d900c27e0f` legt `erkundung/stufe18/eintragstext-a9-fassung2.md` an und ergänzt `lit/WACHE.md`. Ein weiterer Commit trägt den Schlusslauf in I.5 nach (Abschnitt 9).
+- **#1787** an `main`, „S18-06: Literaturwache der Stufe 18 und Eintragstext Fassung 2“. Commit `355607afb3437b4b306b8d56196d34d900c27e0f` legt `erkundung/stufe18/eintragstext-a9-fassung2.md` an und ergänzt `lit/WACHE.md`. Commit `e7b10e9a` trägt den Schlusslauf in I.5 nach (Abschnitt 9).
 - **#1786** an `stufe18`, „S18-06: Eintragstext in die Palomar-Konfiguration der Stufe 18“. Commit `64c4e48397a98a7dce2fe88f0b05f675531d137e` ändert nur `lean/palomarRankNine/formalization.yaml`. Justus hat ihn gemergt; der Merge-Commit `9a61d1eb2b9d934271d58f07184fea7539b8a1ef` ist der Commit des Schlusslaufs.
 - **Zweiter Pull Request** an `stufe18`: dieser Bericht, `lean/palomarRankNine/OVERVIEW.md`, `lean/prosa/s18_abhaengigkeiten.md` und der Nachtrag „FINAL RUN“ in der YAML. Keine `.lean`-Datei.
 
@@ -205,7 +205,7 @@ Namen und Zeilen habe ich in `lean/` am Commit `9a61d1eb` nachgesehen. Die Absä
 ## 9. Nachträge
 
 - **`formalization.yaml`**, Absatz „FINAL RUN“ in `review.notes`: Commit, Läufe und Ergebnisse aus Abschnitt 6, mit Verweis auf diesen Bericht. `yaml.safe_load` lädt die Datei.
-- **Eintragstext Fassung 2**, I.5 „Final run“: dieselben Angaben, als weiterer Commit auf dem Zweig von #1787.
+- **Eintragstext Fassung 2**, I.5 „Final run“: Commit, die vier Läufe und die Verweise auf diesen Bericht und die Abhängigkeitsliste, als Commit `e7b10e9a` auf dem Zweig von #1787.
 
 ## 10. Abweichungen
 
