@@ -82,7 +82,7 @@ Gültigkeitsbereich: Charakteristik 2 mit binären ursprünglichen Linksfaktoren
 
 **Nachgerechnet.** `profilecheck.py` codiert 18 Zeilen als (m, g, d, e, n) mit k = 1. Ich habe sie gegen `chatgpt-f2-kubik-m12-15.md` §2 abgelesen: Alle Tupel stimmen. Die Obergrenzen sind 13.5: 37, 13.7: 38, 14.5: 40, 14.9: 41, 15.6: 43, 15.12: 44, 15.17: 42. Sie stimmen mit der Tabelle des Gegenstands.
 
-Das eigene Skript `profile_dim.py` zählt ohne die Kubik-Tabelle alle DIM-Profile mit s = 0 bei r = 5m − 1 auf. Es vergleicht sie mit den Zeilen der Quelle und prüft dim K″ = 3m + g + d für jede s = 0-Zeile. Unter den Rest-Zeilen fallen genau 13.5, 13.7, 14.5, 14.9, 15.6, 15.12 und 15.17. Es bleiben 13.3; 14.1, 14.2, 14.3, 14.7, 14.8; 15.1, 15.2, 15.3, 15.9, 15.10. Die Ausgabe steht in `opus-gegenlesung-frobenius-koszul/profile_dim.out`.
+Das eigene Skript `profile_dim.py` zählt ohne die Kubik-Tabelle alle DIM-Profile mit s = 0 bei r = 5m − 1 auf. Es vergleicht sie mit den Zeilen der Quelle und prüft dim K″ = 3m + g + d für jede s = 0-Zeile. Unter den Rest-Zeilen fallen genau 13.5, 13.7, 14.5, 14.9, 15.6, 15.12 und 15.17. Es bleiben 13.3; 14.1, 14.2, 14.3, 14.7, 14.8; 15.1, 15.2, 15.3, 15.9, 15.10. Die Ausgabe steht in `opus-gegenlesung-frobenius-koszul/profile_dim-ausgabe.txt`.
 
 **Präzisierungen.**
 - **13.5.** In der zitierten Tabelle ist 13.5 eine Rest-Zeile, nicht schon ausgeschlossen. Der Kopf des Gegenstands spricht von einem „kurzen Alternativausschluss“. Das ist nur richtig, wenn man einen Ausschluss außerhalb der zitierten Tabelle mitzählt, etwa den binären Abstieg von H, den §2 erwähnt. Gegenüber der zitierten Quelle ist es ein neuer Ausschluss.
@@ -102,7 +102,7 @@ Das eigene Skript `profile_dim.py` zählt ohne die Kubik-Tabelle alle DIM-Profil
 **Nachgerechnet (Schritt 11, Kodierung und Vollständigkeit).**
 - `run.sh` habe ich in einer frischen Kopie neu ausgeführt. Exit-Code 0, und die Ausgabe ist zeichengleich mit `ausgabe.txt`. Alle vier `exact`-Läufe melden `complete 1`.
 - Die zwölf skalaren Quotientenzeugen je Fenster 2.11 und 2.4 stehen in `*.kill`. Ich habe sie mit `kill.py` von Grund auf neu erzeugt. Sie sind byteweise gleich, und `checkcuts.py` rechnet sie nach (jeweils 12).
-- Mit eigenem Rang-zwei-Test und dem Löser OR-Tools CP-SAT (nicht `exact.cpp`) habe ich alle Lösungen der vier Systeme aufgezählt (`omega_cpsat.py`). Ergebnis: 0.2 unlösbar; 2.8 genau 30 Lösungen; 2.11 und 2.4 je genau 544. Die Lösungsmengen sind gleich mit denen von `exact.cpp`. old ist 8 (s0-Fenster) bzw. 10 (s2-Fenster), und jedes Fenster hat 18 Rang-zwei-Werte unter seinen 31 Linksfaktoren. Die Ausgabe steht in `omega_cpsat.out`.
+- Mit eigenem Rang-zwei-Test und dem Löser OR-Tools CP-SAT (nicht `exact.cpp`) habe ich alle Lösungen der vier Systeme aufgezählt (`omega_cpsat.py`). Ergebnis: 0.2 unlösbar; 2.8 genau 30 Lösungen; 2.11 und 2.4 je genau 544. Die Lösungsmengen sind gleich mit denen von `exact.cpp`. old ist 8 (s0-Fenster) bzw. 10 (s2-Fenster), und jedes Fenster hat 18 Rang-zwei-Werte unter seinen 31 Linksfaktoren. Die Ausgabe steht in `omega_cpsat-ausgabe.txt`.
 
 Die nachfolgenden Tests (Dimension, Spann, Quotient in `realize.py` und `checkcuts.py`) sind übernommen und unverändert. Ihre Richtigkeit gehört nicht zu diesem Auftrag. Die vier Ausschlüsse gelten nur für die festen Starts s0 und s2, wie der Gegenstand selbst sagt.
 
@@ -132,8 +132,8 @@ Alle Programme und Ausgaben liegen unter `erkundung/char2-allgemein/opus-gegenle
 | Block | Inhalt | Dauer | Ausgabe |
 |---|---|---|---|
 | 1 | `run.sh` in einer Kopie. Der erste Lauf scheiterte an meinem eigenen Fehler: Ich hatte die `*.kill`-Eingaben gelöscht, weil `wc -l` sie als leer zeigte. Sie sind einzeilige JSON-Dateien ohne Zeilenende. | unter 1 min | — |
-| 2 | `run.sh` vollständig neu (Exit 0, Ausgabe gleich `ausgabe.txt`); `kill.py 2.11 2.4` von Grund auf, dann `checkcuts.py` | unter 1 min | `lauf.out` |
-| 3 | `kern_mu.py` (Kern von μ, 120 Instanzen); `profile_dim.py` (DIM-Aufzählung, Abgleich mit der Kubik-Tabelle) | unter 1 min | `kern_mu.out`, `profile_dim.out` |
-| 4 | `omega_cpsat.py` (eigene Ω-Zählung, Aufzählung mit CP-SAT) | 18 s | `omega_cpsat.out` |
+| 2 | `run.sh` vollständig neu (Exit 0, Ausgabe gleich `ausgabe.txt`); `kill.py 2.11 2.4` von Grund auf, dann `checkcuts.py` | unter 1 min | `lauf-ausgabe.txt` |
+| 3 | `kern_mu.py` (Kern von μ, 120 Instanzen); `profile_dim.py` (DIM-Aufzählung, Abgleich mit der Kubik-Tabelle) | unter 1 min | `kern_mu-ausgabe.txt`, `profile_dim-ausgabe.txt` |
+| 4 | `omega_cpsat.py` (eigene Ω-Zählung, Aufzählung mit CP-SAT) | 18 s | `omega_cpsat-ausgabe.txt` |
 
 Reproduktion: `python3 kern_mu.py`; `python3 profile_dim.py` (liest `../chatgpt-f2-kubik-m12-15.md`). Für `omega_cpsat.py`: zuerst `run.sh` in einer Kopie von `chatgpt-m15-frobenius-koszul/` ausführen, dann in dieser Kopie `python3 <Pfad>/omega_cpsat.py` aufrufen.
