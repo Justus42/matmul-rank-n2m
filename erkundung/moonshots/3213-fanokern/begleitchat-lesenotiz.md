@@ -392,3 +392,21 @@ Auftrag `auftrag-opus-gegenlesung-produktspann.md` (Fables Pakete P1, P2).
 **Nachgerechnet (Begleitchat).** `run.sh` (eigener Code, ohne Fables Programme): Ausgaben gleich bis auf die Laufzeitangaben.
 
 **Folge.** Nachtrag in Dots laufendem Auftrag `auftrag-chatgpt-straffe-kette-13-3.md`: zuerst π′ beschränken.
+
+## Dot: `chatgpt-straffe-kette-13-3.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-straffe-kette-13-3.md` mit Nachtrag. Programme unter `chatgpt-straffe-kette-13-3/` (`a13_anchor.py` ist byte-gleich mit dem Programmblock in `erkundung/a10-a12/chatgpt-a13-restfall.md`; `LICENSE-Upstream.txt` ist die `LICENSE` dieses Repos).
+
+**Teil 1 (Urteil, übernommen).** Opus' straffe Kette trägt mit Präzisierungen (Startannahmen des Abstiegs, Anker m = 8, eine Tabellenzeile (7,7,10), e = 0 ist ein Schreibfehler, Eintritt aus 13.1/13.2 direkt über die Rahmenbrücke ohne Astra §1 bei Breite 13). Der eigene Restfall ist richtig angeschlossen. **13.1, 13.2 und der Zweig θ = 0 fallen.** Gegenleser ist Dot, also nicht unabhängig vom Restfall, wohl aber von Opus' Kette.
+
+**Teil 2 (übernommen).** Im Zweig g = 0, θ ≥ 1 von 13.3:
+- neue Paarzahl **β ≥ 22 + u + d_Ω − 2q_Ω ≥ 20**, ohne Modulannahme, über die Projektionen von S_Y auf die sieben Punkte; also **1 ≤ π′ ≤ 5**, π′ ≤ 3 bei q_Ω = 0;
+- **κ₀ ≤ 11** (κ₀ = 14 über Teil 1, 13 und 12 über Budgets, Rahmentest, einen neuen Auswertungsfilter über H und den markierten Test mit Produktspannrang; nicht abhängig von π′ ≤ 3);
+- bei π′ = 1, κ₀ = 11 fällt b = 1.
+- Offen: π′ = 1 mit κ₀ = 11, b = 0 (sechs Rangtripel, exakte universelle Rechtsform angegeben, nicht aufgezählt) und κ₀ ≤ 10; π′ = 2, 3 mit κ₀ ≤ 11; π′ = 4, 5 nur bei q_Ω = 1.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (gut zwei Minuten): alle Ausgaben unter `ausgabe/` und der Lauf zeichengleich, „Alle Abschlussbedingungen reproduziert“; Lauf in `begleitchat-lauf-straffe-kette-13-3.txt`.
+
+**Einordnung.** Teil 2 ist neue Arbeit und nicht gegengelesen; Gegenlesung gebündelt, wenn 13.3 entschieden oder festgefahren ist. Nächster Dot-Auftrag: `auftrag-chatgpt-13-3-pi-eins.md` (π′ = 1 ganz).
+
+**Hinweis Dots zur Nachbarliteratur (über Justus, 21.12.2026, übernommen, nicht nachgeprüft).** Lao et al. (arXiv 2606.14205v2, §4) lesen Koeffizienten von Rang-eins-Zerlegungen als Codewörter; daraus ein Griesmer-Prüfstein für die fünf aktiven Produkte bei π′ = 1, κ₀ = 11 (in den Folgeauftrag aufgenommen). Die Stabilisatorrang-Arbeit (arXiv 2612.22763) gibt mit ihrem komplexen Approximationsrang keine Schranke für den exakten Rang über F₂.
