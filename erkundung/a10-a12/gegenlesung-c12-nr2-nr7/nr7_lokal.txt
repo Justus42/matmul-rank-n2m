@@ -1,0 +1,60 @@
+local places with T5 identity: 136; frames 42
+
+== Nr. 8 / Nr. 7 Unterfall I: R' = (s, r4), r4 in <Y0,Y1>, g free, S = sigma(A) arbitrary ==
+  r4 = Y0: kappa colour 1 ['1+z'], colour 2 [], common []
+  r4 = Y1: kappa colour 1 ['1+z'], colour 2 [], common []
+  r4 = Y0+Y1: kappa colour 1 ['1+z'], colour 2 [], common []
+
+== Unterfall IIa: p = (E',0,0) (derived by hand), r4 != E', all 512 triples s ==
+  r4 = Y2: {'no common kappa': 64, 'falls at projection (L, j0)': 448}; common kappa values ['1+z']; colour-1 frames (alpha,beta; r4(A)) [((7, 4), 's+t')]; typ-0 places summed over all s 0; L that kill: {('Y0+Y1',): 448}
+  r4 = Y0+Y2: {'no common kappa': 64, 'falls at projection (L, j0)': 448}; common kappa values ['1+z']; colour-1 frames (alpha,beta; r4(A)) [((1, 4), 's+t')]; typ-0 places summed over all s 0; L that kill: {('Y1',): 448}
+  r4 = Y0+Y1+Y2: {'no common kappa': 8, 'passes projection (L, j0)': 488, 'falls at projection (L, j0)': 16}; common kappa values ['1+z']; colour-1 frames (alpha,beta; r4(A)) [((1, 4), 's+t'), ((7, 4), 's+t')]; typ-0 places summed over all s 1984; L that kill: {('Y0+Y1',): 8, ('Y1',): 8}; relation det(L, S + c* g) = 0 on all admissible places for every s: True
+
+== IIa-3 normal form s = (0, Y1, Y2): counts and rank of the projected normal matrix ==
+  kappa = 1+z: places colour1 4, colour2 8, typ0 4, g=0 96; rank of N (x) (h1,h2,h3,H4) over F2(z): 11 (12 columns); violations of (3): 0
+
+== Unterfall IIb (r4 = E') ==
+  rank 0: p = (E',0,0), all 512 s
+    (colour 1 possible, colour 2 possible, common kappa) -> number of s: {(False, False, False): 8, (False, True, False): 504}
+  rank 2, c = 0 (Opus representative):
+    colour 2, kappa = 1+z: E'(A) in ['t']
+    no common kappa
+  rank 2, c = 1 (Opus representative):
+    colour 1, kappa = 1+z: E'(A) in ['s+t']
+    colour 2, kappa = 1+z: E'(A) in ['s+t']
+    common kappa = 1+z: E'(A) on the support takes ['s+t']
+  rank 2, c = 1 (Helium normal form):
+    colour 1, kappa = 1+z: E'(A) in ['s+t']
+    colour 2, kappa = 1+z: E'(A) in ['s+t']
+    common kappa = 1+z: E'(A) on the support takes ['s+t']
+
+== Unterfall III: R' = ((c+z) s', (c+z) beta + E'), S' = sigma(A) arbitrary covector ==
+  c = 0, beta = Y0:
+    colour 1, kappa = z+z^2: (E'(A), k0(Q)) in [('t', 't')]
+    colour 2, kappa = 1+z: (E'(A), k0(Q)) in [('t', 't')]
+    common kappa: none
+  c = 0, beta = Y1:
+    colour 1, kappa = z+z^2: (E'(A), k0(Q)) in [('t', 't')]
+    colour 2, kappa = 1+z: (E'(A), k0(Q)) in [('t', 't')]
+    common kappa: none
+  c = 0, beta = Y0+Y1:
+    colour 1, kappa = z+z^2: (E'(A), k0(Q)) in [('t', 't')]
+    colour 2, kappa = 1+z: (E'(A), k0(Q)) in [('t', 't')]
+    common kappa: none
+  c = 1, beta = Y0:
+    colour 1, kappa = 1+z^2: (E'(A), k0(Q)) in [('t', 's+t')]
+    colour 1, kappa = z+z^2: (E'(A), k0(Q)) in [('s+t', 't')]
+    colour 2, kappa = 1+z: (E'(A), k0(Q)) in [('s+t', 't')]
+    common kappa: none
+  c = 1, beta = Y1:
+    colour 1, kappa = 1+z: (E'(A), k0(Q)) in [('s+t', 't')]
+    colour 1, kappa = 1+z^2: (E'(A), k0(Q)) in [('t', 's+t')]
+    colour 1, kappa = z+z^2: (E'(A), k0(Q)) in [('s+t', 't')]
+    colour 2, kappa = 1+z: (E'(A), k0(Q)) in [('s+t', 't')]
+    common kappa: ['1+z']
+  c = 1, beta = Y0+Y1:
+    colour 1, kappa = 1+z: (E'(A), k0(Q)) in [('s+t', 't')]
+    colour 1, kappa = 1+z^2: (E'(A), k0(Q)) in [('t', 's+t')]
+    colour 1, kappa = z+z^2: (E'(A), k0(Q)) in [('s+t', 't')]
+    colour 2, kappa = 1+z: (E'(A), k0(Q)) in [('s+t', 't')]
+    common kappa: ['1+z']

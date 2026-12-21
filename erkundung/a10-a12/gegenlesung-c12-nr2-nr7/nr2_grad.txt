@@ -1,0 +1,15 @@
+== degree two (the claim of the report) ==
+degree 2, single colour 10: tuples 4096, locally realisable 2774, pass U-test alone 212, histogram {0: 2418, 1: 162, 2: 194}, pass all 0
+degree 2, single colour 01: tuples 4096, locally realisable 2774, pass U-test alone 212, histogram {0: 2418, 1: 162, 2: 194}, pass all 0
+degree 2, single colour 11: tuples 4096, locally realisable 2774, pass U-test alone 212, histogram {0: 2418, 1: 162, 2: 194}, pass all 0
+degree 2, triple: tuples 4096, locally realisable 3556, pass U-test alone 1072, histogram {0: 900, 1: 1584, 2: 108, 4: 964}, pass all 0
+degree two survivors in total: 0
+== degree one (control: the local filter alone must not decide) ==
+degree 1, single colour 10: tuples 64, locally realisable 64, pass U-test alone 62, histogram {0: 2, 2: 2, 3: 60}, pass all 60
+   survivors with E0 = 0: 6 of 60
+degree 1, single colour 01: tuples 64, locally realisable 64, pass U-test alone 62, histogram {0: 2, 2: 2, 3: 60}, pass all 60
+   survivors with E0 = 0: 6 of 60
+degree 1, single colour 11: tuples 64, locally realisable 64, pass U-test alone 62, histogram {0: 2, 2: 2, 3: 60}, pass all 60
+   survivors with E0 = 0: 6 of 60
+degree 1, triple: tuples 64, locally realisable 64, pass U-test alone 64, histogram {4: 4, 7: 60}, pass all 60
+   survivors with E0 = 0: 6 of 60
