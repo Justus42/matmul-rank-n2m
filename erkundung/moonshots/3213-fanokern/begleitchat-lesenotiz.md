@@ -430,3 +430,13 @@ Auftrag `auftrag-chatgpt-13-3-pi-eins-rest.md`. Programme unter `chatgpt-13-3-pi
 **Nachgerechnet (Begleitchat).** `run.sh` (gut vier Minuten auf zwei Kernen): alle 130 Ausgabezeilen stehen wörtlich in den beigelegten `belege/`.
 
 **Einordnung.** Nicht gegengelesen. Folgeauftrag `auftrag-chatgpt-13-3-kappa-zehn.md` (die zwei Zeilen, danach Beginn von π′ = 2).
+
+## Dot: `chatgpt-13-3-kappa-zehn.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-13-3-kappa-zehn.md`. Programme unter `chatgpt-13-3-kappa-zehn/` (Referenzen in `referenz/`), Lauf in `begleitchat-lauf-13-3-kappa-zehn.txt`.
+
+**Ergebnis (übernommen).** Die zwei Zeilen bei π′ = 1, κ₀ = 10 fallen (gemeinsamer Fünferquotient X/W₉, Rechtecktest, Geradenquotient mit n_L ≤ 4, Volltest der Ω-Positionen und Produktspannrang; je 156 636 711 Rahmen, keine passende Erweiterung). **Damit fällt π′ = 1 ganz**, unter den übernommenen Eingängen. Bei π′ = 2 fallen die vier Zeilen κ₀ = 11, j = 12 (Einerquotient, Kontrolle `pi2.py` über alle 10 795 Zweiebenen); offen die vier Zeilen κ₀ = 11, j = 13 und κ₀ ≤ 10.
+
+**Nachgerechnet (Begleitchat), nur Stichproben.** `run.sh` mit `FIRST`/`LAST` für die Bahnen 22, 53, 54 und 55 in beiden Zeilen, dazu `decode.py` und `pi2.py`: alle Ausgaben gleich den Referenzen. Der volle Lauf (112 Bahnen, mehrere Stunden auf zwei Kernen) ist nicht wiederholt; er ist Teil der Gegenlesung.
+
+**Einordnung.** Der Zweig π′ = 1 steht auf vier nicht gegengelesenen Berichten Dots. Gegenleseauftrag `auftrag-gegenlesung-13-3-pi-eins.md` (Modell offen). Folgeauftrag `auftrag-chatgpt-13-3-pi-zwei.md`.

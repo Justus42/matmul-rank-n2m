@@ -1,0 +1,17 @@
+55 4411000 frames 571536 budgets 0 pre15 0 grid 0 kernels 0 raw 0 lifts 0 geometry 0 active 0 full 0
+55 4411000 frames 571536 budgets 0 pre15 0 grid 0 kernels 0 raw 0 lifts 0 geometry 0 active 0 full 0
+Vollstaendig Brent-gepruefte 64er: 0
+Zweiebenen modulo Paarraum: 10795
+Produktspannrang 6: 57
+Omega 0, Y 12: 1
+Omega 3, Y 4: 24
+Omega 3, Y 6: 32
+Maximalzahl aktiver Formen/Defektpaare mit hoechstens vier Y: 7
+Mindestens sieben Paare: 56
+Hoechstens drei Y: Maximum 6 mindestens sieben Paare 0
+  Reiner Rang 3, Nichtnullvektoren der Farben (1, 0, 3): 4
+  Reiner Rang 3, Nichtnullvektoren der Farben (1, 1, 1): 24
+  Reiner Rang 3, Nichtnullvektoren der Farben (1, 3, 0): 4
+  Reiner Rang 3, Nichtnullvektoren der Farben (3, 0, 1): 12
+  Reiner Rang 3, Nichtnullvektoren der Farben (3, 1, 0): 12
+Alle Ausgaben stimmen mit den beigelegten Referenzen überein.
