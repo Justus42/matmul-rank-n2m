@@ -1,0 +1,78 @@
+== m = 17, alle Längen bis 83 ==
+m=17 r=82 x=2: DIM-Profile 8, nach Kubikfilter 0 (d=0: 0, davon mit 3n<=m: 0; d>0: 0)
+m=17 r=83 x=7: DIM-Profile 119, nach Kubikfilter 1 (d=0: 1, davon mit 3n<=m: 0; d>0: 0)
+   Rest bei (17,83): [(6, 0, 0, 0, 1, 6, 0)]
+== Steigung: 2s <= g+2d und DIM2 erzwingen 3m <= 8x, also 39m <= 8r ==
+   bestätigt für m <= 60: kleinste Länge mit Kubik-verträglichem Profil ist >= 39m/8
+== Vergleich ceil(39m/8) mit ceil((24m+7)/5) (B-040) ==
+   erste m mit schärferem Wert: [22, 23, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+== andere Breiten, kritische Länge r = ceil((24m+7)/5) bzw. 5m-1 ==
+m=10 r=49 x=5: DIM-Profile 48, nach Kubikfilter 3 (d=0: 2, davon mit 3n<=m: 1; d>0: 1)
+   bleiben (d=0 mit 3n<=m, und d>0): [(3, 0, 0, 0, 2, 3, 0), (3, 0, 1, 0, 0, 4, 1)]
+m=11 r=54 x=6: DIM-Profile 76, nach Kubikfilter 6 (d=0: 4, davon mit 3n<=m: 1; d>0: 2)
+   bleiben (d=0 mit 3n<=m, und d>0): [(3, 0, 0, 0, 3, 3, 0), (4, 0, 1, 0, 0, 4, 0), (3, 0, 1, 0, 1, 4, 1)]
+m=12 r=59 x=7: DIM-Profile 112, nach Kubikfilter 9 (d=0: 5, davon mit 3n<=m: 3; d>0: 4)
+   bleiben (d=0 mit 3n<=m, und d>0): [(3, 0, 0, 0, 4, 3, 0), (4, 0, 0, 1, 1, 4, 0), (4, 1, 0, 0, 2, 4, 0), (4, 0, 1, 0, 1, 4, 0), (3, 0, 1, 0, 2, 4, 1), (3, 0, 2, 0, 0, 5, 2), (4, 1, 1, 0, 0, 5, 1)]
+m=13 r=64 x=8: DIM-Profile 162, nach Kubikfilter 15 (d=0: 7, davon mit 3n<=m: 3; d>0: 8)
+   bleiben (d=0 mit 3n<=m, und d>0): [(3, 0, 0, 0, 5, 3, 0), (4, 0, 0, 1, 2, 4, 0), (4, 1, 0, 0, 3, 4, 0), (4, 0, 1, 0, 2, 4, 0), (3, 0, 1, 0, 3, 4, 1), (4, 0, 1, 1, 0, 5, 1), (4, 0, 2, 0, 0, 5, 1), (3, 0, 2, 0, 1, 5, 2), (5, 1, 1, 0, 0, 5, 0), (4, 1, 1, 0, 1, 5, 1), (4, 2, 1, 0, 0, 6, 2)]
+m=14 r=69 x=9: DIM-Profile 225, nach Kubikfilter 24 (d=0: 11, davon mit 3n<=m: 3; d>0: 13)
+m=15 r=74 x=10: DIM-Profile 305, nach Kubikfilter 33 (d=0: 13, davon mit 3n<=m: 7; d>0: 20)
+m=16 r=79 x=11: DIM-Profile 404, nach Kubikfilter 48 (d=0: 17, davon mit 3n<=m: 7; d>0: 31)
+m=18 r=88 x=8: DIM-Profile 173, nach Kubikfilter 3 (d=0: 2, davon mit 3n<=m: 1; d>0: 1)
+   bleiben (d=0 mit 3n<=m, und d>0): [(6, 0, 0, 0, 2, 6, 0), (6, 0, 1, 0, 0, 7, 1)]
+m=22 r=107 x=7: DIM-Profile 120, nach Kubikfilter 0 (d=0: 0, davon mit 3n<=m: 0; d>0: 0)
+   bleiben (d=0 mit 3n<=m, und d>0): []
+m=25 r=122 x=10: DIM-Profile 335, nach Kubikfilter 1 (d=0: 1, davon mit 3n<=m: 0; d>0: 0)
+   bleiben (d=0 mit 3n<=m, und d>0): []
+== dasselbe mit der scharfen Form min(3s, 2s+3) <= g+2d ==
+m=10 r=49 x=5: DIM-Profile 48, nach Kubikfilter 2 (d=0: 2, davon mit 3n<=m: 1; d>0: 0)
+   bleiben (d=0 mit 3n<=m, und d>0): [(3, 0, 0, 0, 2, 3, 0)]
+m=11 r=54 x=6: DIM-Profile 76, nach Kubikfilter 4 (d=0: 3, davon mit 3n<=m: 1; d>0: 1)
+   bleiben (d=0 mit 3n<=m, und d>0): [(3, 0, 0, 0, 3, 3, 0), (4, 0, 1, 0, 0, 4, 0)]
+m=12 r=59 x=7: DIM-Profile 112, nach Kubikfilter 6 (d=0: 4, davon mit 3n<=m: 3; d>0: 2)
+   bleiben (d=0 mit 3n<=m, und d>0): [(3, 0, 0, 0, 4, 3, 0), (4, 0, 0, 1, 1, 4, 0), (4, 1, 0, 0, 2, 4, 0), (4, 0, 1, 0, 1, 4, 0), (4, 1, 1, 0, 0, 5, 1)]
+m=13 r=64 x=8: DIM-Profile 162, nach Kubikfilter 10 (d=0: 6, davon mit 3n<=m: 3; d>0: 4)
+   bleiben (d=0 mit 3n<=m, und d>0): [(3, 0, 0, 0, 5, 3, 0), (4, 0, 0, 1, 2, 4, 0), (4, 1, 0, 0, 3, 4, 0), (4, 0, 1, 0, 2, 4, 0), (4, 0, 2, 0, 0, 5, 1), (5, 1, 1, 0, 0, 5, 0), (4, 1, 1, 0, 1, 5, 1)]
+m=14 r=69 x=9: DIM-Profile 225, nach Kubikfilter 15 (d=0: 8, davon mit 3n<=m: 3; d>0: 7)
+   bleiben (d=0 mit 3n<=m, und d>0): [(3, 0, 0, 0, 6, 3, 0), (4, 0, 0, 1, 3, 4, 0), (4, 1, 0, 0, 4, 4, 0), (4, 0, 1, 0, 3, 4, 0), (5, 0, 1, 1, 0, 5, 0), (5, 0, 2, 0, 0, 5, 0), (4, 0, 2, 0, 1, 5, 1), (5, 1, 1, 0, 1, 5, 0), (4, 1, 1, 0, 2, 5, 1), (5, 2, 1, 0, 0, 6, 1)]
+m=15 r=74 x=10: DIM-Profile 305, nach Kubikfilter 21 (d=0: 10, davon mit 3n<=m: 6; d>0: 11)
+m=16 r=79 x=11: DIM-Profile 404, nach Kubikfilter 30 (d=0: 13, davon mit 3n<=m: 6; d>0: 17)
+m=17 r=83 x=7: DIM-Profile 119, nach Kubikfilter 1 (d=0: 1, davon mit 3n<=m: 0; d>0: 0)
+   bleiben (d=0 mit 3n<=m, und d>0): []
+m=18 r=88 x=8: DIM-Profile 173, nach Kubikfilter 2 (d=0: 2, davon mit 3n<=m: 1; d>0: 0)
+   bleiben (d=0 mit 3n<=m, und d>0): [(6, 0, 0, 0, 2, 6, 0)]
+m=22 r=107 x=7: DIM-Profile 120, nach Kubikfilter 0 (d=0: 0, davon mit 3n<=m: 0; d>0: 0)
+   bleiben (d=0 mit 3n<=m, und d>0): []
+m=25 r=122 x=10: DIM-Profile 335, nach Kubikfilter 1 (d=0: 1, davon mit 3n<=m: 0; d>0: 0)
+   bleiben (d=0 mit 3n<=m, und d>0): []
+== kleinste Länge mit einem Profil, das scharfen Kubikfilter und D0LIN übersteht ==
+   (D0LIN: d = 0 => 3n <= m, übernommen; Spalten: m, diese Länge, B-040, obere Grenze 5m - floor(m/16))
+   m=12: 59 | 59 | 60
+   m=13: 64 | 64 | 65
+   m=14: 69 | 69 | 70
+   m=15: 74 | 74 | 75
+   m=16: 79 | 79 | 79
+   m=17: 84 | 83 | 84
+   m=18: 88 | 88 | 89
+   m=19: 93 | 93 | 94
+   m=20: 98 | 98 | 99
+   m=21: 103 | 103 | 104
+   m=22: 108 | 107 | 109
+   m=23: 113 | 112 | 114
+   m=24: 118 | 117 | 119
+   m=25: 123 | 122 | 124
+   m=26: 128 | 127 | 129
+   m=27: 132 | 131 | 134
+   m=28: 137 | 136 | 139
+   m=29: 142 | 141 | 144
+   m=30: 147 | 146 | 149
+   m=31: 152 | 151 | 154
+   m=32: 157 | 155 | 158
+   m=33: 162 | 160 | 163
+   m=34: 167 | 165 | 168
+   m=35: 171 | 170 | 173
+   m=36: 176 | 175 | 178
+   m=37: 181 | 179 | 183
+   m=38: 186 | 184 | 188
+   m=39: 191 | 189 | 193
+   m=40: 196 | 194 | 198
