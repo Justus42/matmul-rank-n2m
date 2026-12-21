@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T03:35+01:00"
+stand: "2026-12-21T03:40+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -193,6 +193,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-kubik-fq, an: "Claude Code", modell: "Opus, Effort medium", gegenstand: "Kubik-Lemma über F_q: Formen vom Grad q + 1, Steigung über F₃", datei: "erkundung/char2-allgemein/auftrag-opus-kubik-fq.md", status: vergeben, seit: "2026-12-21" }
   - { id: chatgpt-f2-kubik-m12-15, an: ChatGPT, modell: "Dot", gegenstand: "Binäre exakte Ränge m = 12 bis 15 mit dem Kubik-Lemma: Restlisten und Angriff auf den kürzesten Rest", datei: "erkundung/char2-allgemein/auftrag-chatgpt-f2-kubik-m12-15.md", status: vergeben, seit: "2026-12-21" }
   - { id: antigravity-gegenlesung-m17-eingaenge, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung der Prosa-Eingänge zum binären Abschluss bei m = 17", datei: "erkundung/char2-allgemein/auftrag-antigravity-gegenlesung-m17-eingaenge.md", status: zurueck, seit: "2026-12-21", hinweis: "#1784: keine Lücke, drei Präzisierungen" }
   - { id: chatgpt-steigung-39-8, an: ChatGPT, modell: "Dot", gegenstand: "Binäre Untergrenze 39m ≤ 8·R(⟨3,2,m⟩): Beweis oder Gegenbeispiel", datei: "erkundung/char2-allgemein/auftrag-chatgpt-steigung-39-8.md", status: zurueck, seit: "2026-12-21", hinweis: "Bericht als Upload, abgelegt; allgemeiner Beweis" }
