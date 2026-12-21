@@ -10849,3 +10849,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Stufe 18, Red-Team-Runde vergeben
+
+- **Gemergt (Justus):** Pull Request 1824 (S18-06, zweiter Teil: Bericht zum Schlusslauf, `OVERVIEW.md`, Abhängigkeitsliste, Nachtrag in der YAML) an `stufe18`, Kopf jetzt `f47684dd`; Pull Request 1825 an `main`.
+- **Nachgetragen:** Commit `e7b10e9a` (Schlusslauf in I.5 des Eintragstexts, Fassung 2) lag nach dem Merge von Pull Request 1787 nur noch auf dessen Zweig. Er kommt mit diesem Pull Request auf `main`.
+- **Entscheidung Justus (07:33):** dritter Red-Team-Leser GPT 6.2 Sol über die Bridge statt GPT Astra über Codex; zweite Fremdmodell-Anfrage der Stufe, freigegeben. `PROTOKOLL.md` unverändert.
+- **Lesestand:** Zweig `redteam18-lesestand` (`3cd27a04`) = `f47684dd` plus `eintragstext-oeffentlich.md` (Teil I der Fassung 2 ohne die offene Red-Team-Zeile).
+- **Vergeben:** Auftrag `erkundung/stufe18/s18-07-auftrag-redteam.md` an Helium (Antigravity), Fable (Claude Code) und Sol (Bridge).
+- **Verbrauch:** eine Bridge-Anfrage (Sol, Batch `openrouter:batch-1797834916-doPkNmw7xznezOC2yj9m`, abgeschickt 07:35). Claude-Code-Sitzungen der Stufe: vier verbraucht, Fable wird die fünfte.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
