@@ -642,3 +642,39 @@ Upload von Justus. Der Bericht nennt keinen Auftrag und keinen Lesestand; nach Z
 **Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich `ausgabe.txt`. Es prüft nur die Zählung zu Nr. 7, Rang 2.
 
 **Einordnung.** Wenn das trägt, bleiben von C₁₂ nur noch Nr. 1, 2, 7 (Rang 3) und 8, dazu der endliche Lauf für Nr. 4 bei j = 1. Fast alles ist Prosa und braucht eine Gegenlesung.
+
+## Opus, Pull Request 1809: `opus-c12-j1-lauf.md` (21.12.2026)
+
+Auftrag `auftrag-opus-c12-j1-lauf.md`, Lesestand `5c52ce6`.
+
+**Ergebnis (übernommen).**
+- Bei j = 1 ist nur Σ_P(5 − h + dim D_P) ≥ 18 begründet (k ≤ 3 Punkte mit x₀ ∈ W_P); Fables (B4) gibt nicht mehr. Heliums Befund trifft zu. Dots drei Achtdimensionalräume decken auch Summe 18 und 19.
+- Lauf mit Schranke 18 (eine Zeile in `search4orb.cpp` geändert): 1 110 zusätzliche Bahnen, nach (h, Summe) 201, 575, 315, 19, in beiden Gradfällen **linear 0**. Dots Originallauf byte-gleich wiederholt.
+- Damit ist Heliums Lücke 1 geschlossen, im unveränderten Testrahmen.
+
+**Nachgerechnet (Begleitchat).** `run.sh` läuft, alle Ausgaben gleich.
+
+## Helium, Pull Request 1810: `antigravity-gegenlesung-c12-restfaelle.md` (21.12.2026)
+
+Auftrag `auftrag-antigravity-gegenlesung-c12-restfaelle.md`, Lesestand `b7a0293`.
+
+**Ergebnis (übernommen).**
+- Alle zehn Punkte tragen mit Präzisierung, keine Lücke: §0 (Eingänge, K35a, Budgets), §4.1 (Nr. 5), §4.2 (Nr. 6), §4.3 (Rang-eins-Fehler), §2 (Nr. 7 Rang 2 samt Prüfer, absorbierbarer Fehler, Fano-Kubikfilter; Rang 3 als Struktur), §1 (Nr. 1, 2), §3 (Nr. 8).
+- §4.1 und §4.2 umgehen die beiden §3-Lücken aus dem singulären Bericht vollständig.
+- Teil 2 (vermutet): Nr. 7 Rang 3 über eine gemeinsame Projektion auf (E, E′, j, k); Nr. 8 über einen kleinen endlichen Test mit Z₄; Nr. 1 und 2 über das Büschel 𝒟_rel.
+
+**Einordnung.** Damit sind von C₁₂ Nr. 3, 4, 5, 6 zu und von Nr. 7 der Rang 2. Offen bleiben Nr. 1, 2, 7 (Rang 3) und 8.
+
+## Dot: `chatgpt-c12-gemeinsamer-lift.md` (21.12.2026)
+
+Upload von Justus, ohne Auftragsverweis.
+
+**Ergebnis (übernommen).**
+- Nr. 2, Einzelatom, Grad eins: beide Fehler und alle drei Pfadkanäle auf denselben rohen rechten Koordinaten; ein abschließender Rangtest entscheidet für feste Y-Daten die Existenz einer Brent-Ausgabe.
+- Projektion: 65 Raumvertreter, 951 reguläre Koeffizientenpaare; es überlebt nur der Matrixraum ⟨160, 1⟩ (h = 2).
+- Lift: alle 27 Fünfer-Seeds fallen; 5 260 vollständig geprüfte Blätter, höchstens zehn passende Ω-Produkte, Ausgaberang höchstens acht.
+- Offen in Nr. 2: Grad zwei und das Dreieratom.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (projection, lift) läuft in etwa 15 Sekunden, Ausgabe zeichengleich.
+
+**Einordnung.** Ein Teil von Nr. 2 ist zu. Die Rechnung folgt Astras Rest-3-Muster und steht auf `chatgpt-c12-restfaelle.md` §1, das Helium gerade gegengelesen hat.
