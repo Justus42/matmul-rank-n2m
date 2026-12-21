@@ -160,3 +160,19 @@ Upload von Justus, ohne Auftragsdatei; Lesestand des Berichts `7e62c1e`.
 **Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich `ausgabe.txt`.
 
 **Einordnung.** Der kurze Beweis bei m = 18 hängt nur an Eingängen, die schon m = 17 trug, plus der Null-Defekt-Fassung bei g = 1. Die Steigung 327/67 trennt Dot selbst davon; sie hat einen Eingang mehr und sollte getrennt gegengelesen werden. Gegenlesung gebündelt nach m = 19.
+
+## Dot: `chatgpt-m19-f2.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-m19-f2.md`, Lesestand `0390467`.
+
+**Ergebnis (übernommen).**
+- Straffes Tupel (0, 0, 0, 3, 6) bei Länge 93: S = K′ = HP₂, dim HP₁ = 18, J = HP₁ ⊕ Fτ; drei H-wertige Quadriken Q_i mit Q_i(a) = a_iτ; der kubische Auswertungskern hat genau die Basis X_iQ_j − X_jQ_i.
+- Z = F^Ω, |Ω| = 21, |Y| = 72; H zerfällt direkt in die sieben Kerne an den Fano-Punkten.
+- Auf jeder Rang-zwei-Geraden Q(x) = xℓ(x) (aus beiden Brent-Fehlerfreiheiten); die 21 augmentierten Normalenzeilen müssen unabhängig sein.
+- Relaxationsmodell: augmentierter Rang 66 von 66, also keine universelle Nullrelation; ein fester Sechser-Split erreicht 20 von 21 (Kontrollfall, keine Schranke).
+- **Kein Ausschluss.** Es fehlt der Satz, dass jede zulässige Wahl der sieben H-Komponenten und des Quadrikvektors den augmentierten Rang auf höchstens 20 drückt. Das Tupel mit d = 1 nicht angefasst.
+- Zusätzliche Null-Defekt-Eingänge (übernommen): `chatgpt-restprofile-9-11.md` §0, `chatgpt-omega-defekt.md` §1, `paket-11/bericht-11.md`, `uebergabe-chatgpt.md` §4.3 (L1). Kein Eingang aus §3 des m-18-Berichts.
+
+**Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich `ausgabe.txt`.
+
+**Einordnung.** Die Abbruchregel hat gegriffen. Neu ist eine genaue Strukturbeschreibung der Gleichheitslage HP₂ = S, die ein Ausschluss brauchen würde; der Prüfer zeigt nur, dass die lokalen Linienbedingungen allein nicht reichen. Bei m = 19 bleibt 93 ≤ R ≤ 94.

@@ -1,0 +1,5 @@
+anchor prefixes 60 5580 36180 259140 286820 8895 315 78  sizes 19:10 20:18 21:50
+slots 7 count 9623
+slots 8 count 17484
+slots 9 count 627
+slots 10 count 834
