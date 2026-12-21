@@ -48,6 +48,8 @@ on:
       - "erkundung/char2-allgemein/lean/paket-e11-bruecke/**"
       - "erkundung/char2-allgemein/lean/paket-e11-kubik-module.txt"
       - "erkundung/char2-allgemein/lean/paket-e11-kubik/**"
+      - "erkundung/char2-allgemein/lean/paket-e11-k-zehn-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-e11-k-zehn/**"
   push:
     branches: [main]
     paths:
@@ -79,6 +81,8 @@ on:
       - "erkundung/char2-allgemein/lean/paket-e11-bruecke/**"
       - "erkundung/char2-allgemein/lean/paket-e11-kubik-module.txt"
       - "erkundung/char2-allgemein/lean/paket-e11-kubik/**"
+      - "erkundung/char2-allgemein/lean/paket-e11-k-zehn-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-e11-k-zehn/**"
 
 permissions:
   contents: read
@@ -95,7 +99,7 @@ jobs:
       matrix:
         package: [paket-plus-eins, paket-lemma-f, paket-kubik, paket-f2-rest, paket-a10, paket-m11,
                   paket-rahmenbruecke, paket-k5-k7, paket-k6-k7, paket-m11-rest, paket-e11,
-                  paket-e11-bruecke, paket-e11-kubik]
+                  paket-e11-bruecke, paket-e11-kubik, paket-e11-k-zehn]
         include:
           - package: paket-plus-eins
             listdir: stufe17-vorbereitung/lean
@@ -122,6 +126,8 @@ jobs:
           - package: paket-e11-bruecke
             listdir: char2-allgemein/lean
           - package: paket-e11-kubik
+            listdir: char2-allgemein/lean
+          - package: paket-e11-k-zehn
             listdir: char2-allgemein/lean
     runs-on: ubuntu-latest
     timeout-minutes: 120
