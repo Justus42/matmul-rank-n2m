@@ -1,0 +1,21 @@
+IIa-1 (r4 = Y2): kappa values ['1+z'], common: ['1+z']
+    C1: 1 frames; (r4(A), E'(A), h1h2h3): [('s+t', 't', (1, 0, 1)), ('s+t', 't', (1, 1, 0))]
+    C2: 4 frames; (r4(A), E'(A), h1h2h3): [('0', 's', (1, 1, 0)), ('s', 's', (1, 1, 0)), ('s', 's', (1, 1, 1)), ('s+t', 's', (1, 0, 1)), ('s+t', 's', (1, 1, 0)), ('t', 's', (1, 0, 0)), ('t', 's', (1, 1, 0))]
+    Typ-0 (frame, h) pairs: 0; frames 0
+    projection (L = Y0, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y1, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y0+Y1, j0): m=s:FAILS, m=t:ok, m=s+t:ok
+IIa-2 (r4 = Y0+Y2): kappa values ['1+z'], common: ['1+z']
+    C1: 1 frames; (r4(A), E'(A), h1h2h3): [('s+t', 't', (1, 1, 0)), ('s+t', 't', (1, 1, 1))]
+    C2: 4 frames; (r4(A), E'(A), h1h2h3): [('0', 's', (1, 1, 0)), ('s', 's', (1, 0, 1)), ('s', 's', (1, 1, 0)), ('s+t', 's', (1, 1, 0)), ('s+t', 's', (1, 1, 1)), ('t', 's', (1, 0, 0)), ('t', 's', (1, 1, 0))]
+    Typ-0 (frame, h) pairs: 0; frames 0
+    projection (L = Y0, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y1, j0): m=s:FAILS, m=t:ok, m=s+t:ok
+    projection (L = Y0+Y1, j0): m=s:ok, m=t:ok, m=s+t:ok
+IIa-3 (r4 = Y0+Y1+Y2): kappa values ['1+z'], common: ['1+z']
+    C1: 2 frames; (r4(A), E'(A), h1h2h3): [('s+t', 't', (1, 0, 1)), ('s+t', 't', (1, 1, 0)), ('s+t', 't', (1, 1, 1))]
+    C2: 4 frames; (r4(A), E'(A), h1h2h3): [('s+t', 's', (1, 0, 1)), ('s+t', 's', (1, 1, 0)), ('s+t', 's', (1, 1, 1))]
+    Typ-0 (frame, h) pairs: 4; frames 2
+    projection (L = Y0, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y1, j0): m=s:ok, m=t:ok, m=s+t:ok
+    projection (L = Y0+Y1, j0): m=s:ok, m=t:ok, m=s+t:ok

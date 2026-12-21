@@ -1,0 +1,3 @@
+IIa-1 (r4 = Y2): 106 admissible Omega products, 3 pairs (L, r) tested, 0 failing
+IIa-2 (r4 = Y0+Y2): 106 admissible Omega products, 3 pairs (L, r) tested, 0 failing
+IIa-3 (r4 = Y0+Y1+Y2): 112 admissible Omega products, 3 pairs (L, r) tested, 0 failing
