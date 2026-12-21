@@ -1,0 +1,62 @@
+{
+ "kappa2plus2_noMixedFilter": {
+  "kappa": 2,
+  "extra": 2,
+  "requireMixed": false,
+  "num": 7168,
+  "max": 12,
+  "hist": {
+   "9": 420,
+   "10": 3045,
+   "11": 3654,
+   "12": 49
+  }
+ },
+ "kappa1plus3_noMixedFilter": {
+  "kappa": 1,
+  "extra": 3,
+  "requireMixed": false,
+  "num": 448,
+  "max": 12,
+  "hist": {
+   "9": 105,
+   "10": 294,
+   "11": 42,
+   "12": 7
+  }
+ },
+ "kappa0plus4_noMixedFilter": {
+  "kappa": 0,
+  "extra": 4,
+  "requireMixed": false,
+  "num": 16,
+  "max": 12,
+  "hist": {
+   "9": 15,
+   "12": 1
+  }
+ },
+ "canon4": {
+  "classes": 7,
+  "num": 10752,
+  "max": 12,
+  "hist": {
+   "9": 334,
+   "10": 2256,
+   "11": 4292,
+   "12": 3870
+  }
+ },
+ "canon3plus1": {
+  "classes": 4,
+  "num": 672,
+  "max": 12,
+  "hist": {
+   "9": 22,
+   "10": 114,
+   "11": 200,
+   "12": 336
+  }
+ },
+ "glSize": 168
+}

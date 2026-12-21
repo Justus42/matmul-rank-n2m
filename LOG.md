@@ -10839,3 +10839,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebzigster Teil: Gegenlesung binärer Abstieg, C₁₂ Nr. 1 mit Teilrücknahme
+
+- **Abgelegt (Pull Request 1822, enthalten):** Opus `erkundung/moonshots/3213-fanokern/opus-gegenlesung-binaerer-abstieg.md` mit Gegenprüfer. Dots Ausschluss von 13.5 trägt mit Präzisierung.
+- **Abgelegt (Upload):** Dot `erkundung/a10-a12/chatgpt-c12-nr1-luecke.md` mit Prüfer unter `chatgpt-c12-nr1-luecke/`. p-Relation zurückgezogen; Nr. 1 mit höchstens zwei aktiven Rahmen fällt; gleiche Nullfarbe mit drei aktiven Rahmen bei L₀ ≠ L zurückgezogen.
+- **Nachgerechnet:** Dots `run.sh`; Opus' `zusatz.js`, `stichprobe-m19.js` gleich, `gegenpruefer.js` gleich bis auf einen Zufallszähler.
+- **Zurück:** Aufträge `opus-gegenlesung-binaerer-abstieg`, `chatgpt-c12-nr1-luecke`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

@@ -732,3 +732,17 @@ Antwort auf `auftrag-chatgpt-c12-l0-reste.md`, erst jetzt von Justus weitergegeb
 **Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich.
 
 **Einordnung.** Die gemeinsame Relation, auf die der Atomreste-Bericht sich beruft, steht hier (§3). Ob sie den Momentenwiderspruch bei L₀ ≠ L trägt, also mit „ohne Nullgewichte“ und „gemeinsamer Rohskalierung pro Rahmen“, ist damit nicht entschieden; das klärt der Auftrag `chatgpt-c12-nr1-luecke`.
+
+## Dot: `chatgpt-c12-nr1-luecke.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-c12-nr1-luecke.md`.
+
+**Ergebnis (übernommen).**
+- Der Übergang von der q- zur p-Relation in `chatgpt-c12-l0-reste.md` §3 ist nicht hergeleitet; Dot zieht die gemeinsame gestapelte Relation zurück. Gültig bleibt Σ c_t q_t = 0 mit c_t = F_tλ_t⁻² ≠ 0 auf dem Träger.
+- Exakte Rechnung (Minoren in F₂[z], 648 Listen aus 216 Treffern): Bei verschiedenen Nullfarben höchstens zwei Kandidatenrahmen je Gerade, bei gleicher Nullfarbe Zweier- und alle Dreierlisten; in den Dreierlisten Rang genau zwei. Bestätigt Heliums Befund A1d und lokalisiert ihn auf gleiche Nullfarbe.
+- Mit nur der q-Relation fällt der Fall mit höchstens zwei aktiven Rahmen, also insbesondere verschiedene Nullfarben vom Grad eins auch bei L₀ ≠ L.
+- **Zurückgezogen:** der Ausschluss für Nr. 1, zwei Einzelatome gleicher Nullfarbe, Grad eins, L₀ ≠ L, drei aktive Rahmen mit nichtnulligen Gewichten. Der Teil L₀ = L und die Gradsenkung bei gleicher Nullfarbe bleiben; die Gradsenkung landet aber gegebenenfalls in diesem Rest.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (C++ und Python) läuft, Ausgabe gleich.
+
+**Einordnung.** Saubere Klärung mit Teilrücknahme. Nr. 1 ist damit offen in: gleiche Nullfarbe mit drei aktiven Rahmen (Grad eins und, über die Gradsenkung, jeder Grad), Dreieratom, verschiedene Nullfarben höheren Grades.
