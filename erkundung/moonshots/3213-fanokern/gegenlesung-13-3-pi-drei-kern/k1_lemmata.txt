@@ -1,0 +1,26 @@
+L1 ker Pi = tau(E) (dim 3m), pair sum in tau(E), Pi injective on each (A (x) kappa) (x) X^2 onto the two visible channels: m = 2, 3 exhaustive
+L2 every Omega with a zero colour right is a sum of two Y with pure paths and the same right: 882 cases, m = 3
+L3 f(l_c) g(rho_c) = 0 in all colours => f(l) (x) g(rho) = 0 (16 cases); tau(n (x) x) has nonzero diagonal block coefficient
+L4 the seven P^2: rank 6, single relation 1111111
+L5 n = 1 exhaustive 128 tuples: dim U = sum dim N_P - s and normal rank <= 2 dim U - 9 s always; full normal span: min dim U found 2 (bound 2); with common alpha: min found 6 (bound 6)
+L5 n = 2 exhaustive 78125 tuples: dim U = sum dim N_P - s and normal rank <= 2 dim U - 9 s always; full normal span: min dim U found 3 (bound 3); with common alpha: min found 8 (bound 8)
+L5 n = 3 random 30000 tuples: dim U = sum dim N_P - s and normal rank <= 2 dim U - 9 s always; full normal span: min dim U found 5 (bound 5); with common alpha: min found 9 (bound 9)
+L5 n = 4 random 30000 tuples: dim U = sum dim N_P - s and normal rank <= 2 dim U - 9 s always; full normal span: min dim U found 6 (bound 6); with common alpha: min found 12 (bound 11)
+L6 t = 1 : (defect rank, theta, colour nullities, dim L, point blocks) -> count
+    (2, 1, (0, 0, 0), 0, (1,)) 1
+L6 t = 2 : (defect rank, theta, colour nullities, dim L, point blocks) -> count
+    (4, 1, (0, 0, 1), 1, (1, 1)) 3
+    (4, 2, (0, 0, 0), 0, (1, 1)) 1
+    (4, 2, (0, 0, 0), 0, (2,)) 1
+L6 t = 3 : (defect rank, theta, colour nullities, dim L, point blocks) -> count
+    (5, 1, (1, 1, 1), 2, (1, 1, 1)) 6
+    (6, 1, (0, 0, 2), 2, (1, 1, 1)) 3
+    (6, 1, (0, 1, 1), 2, (1, 1, 1)) 18
+    (6, 1, (0, 1, 1), 2, (1, 2)) 18
+    (6, 2, (0, 0, 1), 1, (1, 1, 1)) 12
+    (6, 2, (0, 0, 1), 1, (1, 2)) 27
+    (6, 3, (0, 0, 0), 0, (1, 1, 1)) 1
+    (6, 3, (0, 0, 0), 0, (1, 2)) 3
+    (6, 3, (0, 0, 0), 0, (3,)) 1
+L6 t = 2: packet defect rank always 4; t = 3, rank 5: only theta = 1, three lines in L = even plane, three distinct points
+Block 1: all assertions passed

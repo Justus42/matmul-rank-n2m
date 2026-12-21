@@ -1,0 +1,353 @@
+HK m = 5..8 loaded, Brent checked, theta = 0, pi' = 0
+HK m = 5: binary colourwise H of dimension 1
+HK m = 6: binary colourwise H of dimension 2
+HK m = 7: binary colourwise H of dimension 1
+HK m = 8: binary colourwise H of dimension 1
+  no A2 model for m = 5 True
+  no A2 model for m = 5 False
+  no C2 model for m = 5 None
+B1phi m=5 mode=0 dimV=12 beta=10 pi'=2 theta=1 kappa0=5 {'t': 0, 'aY': 2}
+B1phi m=5 mode=1 dimV=12 beta=10 pi'=2 theta=1 kappa0=4 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 2, 'dU': (3, 3, 4), 'sumD': 13, 'coll': {}}
+B1phi m=5 mode=2 dimV=12 beta=10 pi'=2 theta=1 kappa0=4 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 2, 'dU': (3, 3, 4), 'sumD': 13, 'coll': {}}
+  no A2 model for m = 5 True
+  no A2 model for m = 5 False
+  no C2 model for m = 5 None
+B1phi m=5 mode=0 dimV=12 beta=10 pi'=2 theta=1 kappa0=5 {'t': 0, 'aY': 2}
+B1phi m=5 mode=1 dimV=12 beta=10 pi'=2 theta=1 kappa0=4 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 2, 'dU': (4, 3, 3), 'sumD': 13, 'coll': {}}
+B1phi m=5 mode=2 dimV=12 beta=10 pi'=2 theta=1 kappa0=4 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 2, 'dU': (4, 3, 3), 'sumD': 13, 'coll': {}}
+  no A2 model for m = 5 True
+  no A2 model for m = 5 False
+  no C2 model for m = 5 None
+B1phi m=5 mode=0 dimV=12 beta=10 pi'=2 theta=1 kappa0=5 {'t': 0, 'aY': 2}
+B1phi m=5 mode=1 dimV=12 beta=10 pi'=2 theta=1 kappa0=4 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 2, 'dU': (4, 3, 4), 'sumD': 13, 'coll': {}}
+B1phi m=5 mode=2 dimV=12 beta=10 pi'=2 theta=1 kappa0=4 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 2, 'dU': (4, 3, 4), 'sumD': 13, 'coll': {}}
+  no A2 model for m = 5 True
+  no A2 model for m = 5 False
+  no C2 model for m = 5 None
+B1phi m=5 mode=0 dimV=12 beta=10 pi'=2 theta=1 kappa0=5 {'t': 0, 'aY': 2}
+B1phi m=5 mode=1 dimV=12 beta=10 pi'=2 theta=1 kappa0=4 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 2, 'dU': (3, 4, 3), 'sumD': 13, 'coll': {}}
+B1phi m=5 mode=2 dimV=12 beta=10 pi'=2 theta=1 kappa0=5 {'t': 0, 'aY': 2}
+A2-col m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+A2-col m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A2-col m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=5 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A2-tri m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 3}
+A2-tri m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A2-tri m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 5}
+C2 m=6 mode=0 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 2}
+C2 m=6 mode=1 dimV=16 beta=12 pi'=4 theta=1 kappa0=3 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (3, 2, 2), 'sumD': 17, 'coll': {1: (False,)}}
+C2 m=6 mode=2 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+B1phi m=6 mode=0 dimV=14 beta=12 pi'=2 theta=1 kappa0=6 {'t': 0, 'aY': 2}
+B1phi m=6 mode=1 dimV=14 beta=12 pi'=2 theta=1 kappa0=5 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 2, 2), 'sumD': 15, 'coll': {}}
+B1phi m=6 mode=2 dimV=14 beta=12 pi'=2 theta=1 kappa0=5 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 2, 2), 'sumD': 15, 'coll': {}}
+A2-col m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 3}
+A2-col m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A2-col m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=5 {'t': 0, 'aY': 6}
+A2-tri m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 3}
+A2-tri m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A2-tri m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 5}
+C2 m=6 mode=0 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 3}
+C2 m=6 mode=1 dimV=16 beta=12 pi'=4 theta=1 kappa0=3 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 2, 2), 'sumD': 17, 'coll': {0: (False,)}}
+C2 m=6 mode=2 dimV=16 beta=12 pi'=4 theta=1 kappa0=3 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 2, 2), 'sumD': 17, 'coll': {0: (False,)}}
+B1phi m=6 mode=0 dimV=14 beta=12 pi'=2 theta=1 kappa0=6 {'t': 0, 'aY': 1}
+B1phi m=6 mode=1 dimV=14 beta=12 pi'=2 theta=1 kappa0=5 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 2, 2), 'sumD': 15, 'coll': {}}
+B1phi m=6 mode=2 dimV=14 beta=12 pi'=2 theta=1 kappa0=5 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 2, 2), 'sumD': 15, 'coll': {}}
+A2-col m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 3}
+A2-col m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A2-col m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=5 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A2-tri m=6 mode=0 dimV=17 beta=13 pi'=4 theta=1 kappa0=5 {'t': 0, 'aY': 2}
+A2-tri m=6 mode=1 dimV=17 beta=13 pi'=4 theta=1 kappa0=3 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A2-tri m=6 mode=2 dimV=17 beta=13 pi'=4 theta=1 kappa0=4 {'t': 0, 'aY': 5}
+C2 m=6 mode=0 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+C2 m=6 mode=1 dimV=16 beta=12 pi'=4 theta=1 kappa0=4 {'t': 2, 'aY': 6, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 2, 2), 'sumD': 17, 'coll': {2: (False,)}}
+C2 m=6 mode=2 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+B1phi m=6 mode=0 dimV=14 beta=12 pi'=2 theta=1 kappa0=6 {'t': 0, 'aY': 2}
+B1phi m=6 mode=1 dimV=14 beta=12 pi'=2 theta=1 kappa0=5 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 3, 3), 'sumD': 15, 'coll': {}}
+B1phi m=6 mode=2 dimV=14 beta=12 pi'=2 theta=1 kappa0=6 {'t': 0, 'aY': 2}
+A2-col m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 3}
+A2-col m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A2-col m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=5 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A2-tri m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+A2-tri m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A2-tri m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 5}
+C2 m=6 mode=0 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 1}
+C2 m=6 mode=1 dimV=16 beta=12 pi'=4 theta=1 kappa0=3 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 2, 2), 'sumD': 17, 'coll': {0: (False,)}}
+C2 m=6 mode=2 dimV=16 beta=12 pi'=4 theta=1 kappa0=5 {'t': 1, 'aY': 5, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+B1phi m=6 mode=0 dimV=14 beta=12 pi'=2 theta=1 kappa0=6 {'t': 0, 'aY': 2}
+B1phi m=6 mode=1 dimV=14 beta=12 pi'=2 theta=1 kappa0=5 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 3, 'dU': (2, 3, 2), 'sumD': 15, 'coll': {}}
+B1phi m=6 mode=2 dimV=14 beta=12 pi'=2 theta=1 kappa0=6 {'t': 0, 'aY': 2}
+  no A2 model for m = 7 True
+  no A2 model for m = 7 False
+  no C2 model for m = 7 None
+B1phi m=7 mode=0 dimV=16 beta=14 pi'=2 theta=1 kappa0=7 {'t': 0, 'aY': 2}
+B1phi m=7 mode=1 dimV=16 beta=14 pi'=2 theta=1 kappa0=6 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 4, 'dU': (4, 4, 6), 'sumD': 17, 'coll': {}}
+B1phi m=7 mode=2 dimV=16 beta=14 pi'=2 theta=1 kappa0=6 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 4, 'dU': (4, 4, 6), 'sumD': 17, 'coll': {}}
+  no A2 model for m = 7 True
+  no A2 model for m = 7 False
+  no C2 model for m = 7 None
+B1phi m=7 mode=0 dimV=16 beta=14 pi'=2 theta=1 kappa0=7 {'t': 0, 'aY': 2}
+B1phi m=7 mode=1 dimV=16 beta=14 pi'=2 theta=1 kappa0=6 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 4, 'dU': (4, 4, 6), 'sumD': 17, 'coll': {}}
+B1phi m=7 mode=2 dimV=16 beta=14 pi'=2 theta=1 kappa0=7 {'t': 0, 'aY': 2}
+  no A2 model for m = 7 True
+  no A2 model for m = 7 False
+  no C2 model for m = 7 None
+B1phi m=7 mode=0 dimV=16 beta=14 pi'=2 theta=1 kappa0=7 {'t': 0, 'aY': 2}
+B1phi m=7 mode=1 dimV=16 beta=14 pi'=2 theta=1 kappa0=6 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 4, 'dU': (5, 4, 6), 'sumD': 17, 'coll': {}}
+B1phi m=7 mode=2 dimV=16 beta=14 pi'=2 theta=1 kappa0=6 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 4, 'dU': (5, 4, 6), 'sumD': 17, 'coll': {}}
+  no A2 model for m = 7 True
+  no A2 model for m = 7 False
+  no C2 model for m = 7 None
+B1phi m=7 mode=0 dimV=16 beta=14 pi'=2 theta=1 kappa0=7 {'t': 0, 'aY': 2}
+B1phi m=7 mode=1 dimV=16 beta=14 pi'=2 theta=1 kappa0=6 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 4, 'dU': (5, 4, 6), 'sumD': 17, 'coll': {}}
+B1phi m=7 mode=2 dimV=16 beta=14 pi'=2 theta=1 kappa0=7 {'t': 0, 'aY': 2}
+  no A2 model for m = 8 True
+  no A2 model for m = 8 False
+  no C2 model for m = 8 None
+B1phi m=8 mode=0 dimV=18 beta=16 pi'=2 theta=1 kappa0=8 {'t': 0, 'aY': 2}
+B1phi m=8 mode=1 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 5, 'dU': (4, 4, 5), 'sumD': 19, 'coll': {}}
+B1phi m=8 mode=2 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 5, 'dU': (4, 4, 5), 'sumD': 19, 'coll': {}}
+  no A2 model for m = 8 True
+  no A2 model for m = 8 False
+  no C2 model for m = 8 None
+B1phi m=8 mode=0 dimV=18 beta=16 pi'=2 theta=1 kappa0=8 {'t': 0, 'aY': 2}
+B1phi m=8 mode=1 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 5, 'dU': (4, 5, 5), 'sumD': 19, 'coll': {}}
+B1phi m=8 mode=2 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 5, 'dU': (4, 5, 5), 'sumD': 19, 'coll': {}}
+  no A2 model for m = 8 True
+  no A2 model for m = 8 False
+  no C2 model for m = 8 None
+B1phi m=8 mode=0 dimV=18 beta=16 pi'=2 theta=1 kappa0=8 {'t': 0, 'aY': 2}
+B1phi m=8 mode=1 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 5, 'dU': (4, 4, 5), 'sumD': 19, 'coll': {}}
+B1phi m=8 mode=2 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 5, 'dU': (4, 4, 5), 'sumD': 19, 'coll': {}}
+  no A2 model for m = 8 True
+  no A2 model for m = 8 False
+  no C2 model for m = 8 None
+B1phi m=8 mode=0 dimV=18 beta=16 pi'=2 theta=1 kappa0=8 {'t': 0, 'aY': 2}
+B1phi m=8 mode=1 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 5, 'dU': (4, 4, 5), 'sumD': 19, 'coll': {}}
+B1phi m=8 mode=2 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 1, 'kH': 3, 'sigma0': True, 'kerE': 5, 'dU': (4, 4, 5), 'sumD': 19, 'coll': {}}
+A-col m=5 mode=0 dimV=15 beta=10 pi'=5 theta=1 kappa0=5 {'t': 0, 'aY': 3}
+A-col m=5 mode=1 dimV=15 beta=10 pi'=5 theta=1 kappa0=3 {'t': 1, 'aY': 7, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-col m=5 mode=2 dimV=15 beta=10 pi'=5 theta=1 kappa0=4 {'t': 0, 'aY': 6}
+A-tri m=5 mode=0 dimV=15 beta=10 pi'=5 theta=1 kappa0=5 {'t': 0, 'aY': 3}
+A-tri m=5 mode=1 dimV=15 beta=10 pi'=5 theta=1 kappa0=1 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-tri m=5 mode=2 dimV=15 beta=10 pi'=5 theta=1 kappa0=2 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+C m=5 mode=0 dimV=14 beta=11 pi'=3 theta=1 kappa0=4 {'t': 0, 'aY': 1}
+C m=5 mode=1 dimV=14 beta=11 pi'=3 theta=1 kappa0=2 {'t': 1, 'aY': 5, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+C m=5 mode=2 dimV=14 beta=11 pi'=3 theta=1 kappa0=3 {'t': 1, 'aY': 4, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-col m=5 mode=0 dimV=15 beta=10 pi'=5 theta=1 kappa0=5 {'t': 0, 'aY': 4}
+A-col m=5 mode=1 dimV=15 beta=10 pi'=5 theta=1 kappa0=2 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A-col m=5 mode=2 dimV=15 beta=10 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A-tri m=5 mode=0 dimV=15 beta=11 pi'=4 theta=1 kappa0=4 {'t': 0, 'aY': 2}
+A-tri m=5 mode=1 dimV=15 beta=11 pi'=4 theta=1 kappa0=1 {'t': 1, 'aY': 7, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-tri m=5 mode=2 dimV=15 beta=11 pi'=4 theta=1 kappa0=2 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+C m=5 mode=0 dimV=14 beta=10 pi'=4 theta=1 kappa0=5 {'t': 0, 'aY': 3}
+C m=5 mode=1 dimV=14 beta=10 pi'=4 theta=1 kappa0=2 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=5 mode=2 dimV=14 beta=10 pi'=4 theta=1 kappa0=4 {'t': 0, 'aY': 5}
+A-col m=5 mode=0 dimV=15 beta=10 pi'=5 theta=1 kappa0=5 {'t': 0, 'aY': 5}
+A-col m=5 mode=1 dimV=15 beta=10 pi'=5 theta=1 kappa0=2 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A-col m=5 mode=2 dimV=15 beta=10 pi'=5 theta=1 kappa0=2 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A-tri m=5 mode=0 dimV=15 beta=11 pi'=4 theta=1 kappa0=4 {'t': 0, 'aY': 3}
+A-tri m=5 mode=1 dimV=15 beta=11 pi'=4 theta=1 kappa0=2 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-tri m=5 mode=2 dimV=15 beta=11 pi'=4 theta=1 kappa0=2 {'t': 0, 'aY': 6}
+C m=5 mode=0 dimV=14 beta=10 pi'=4 theta=1 kappa0=5 {'t': 0, 'aY': 4}
+C m=5 mode=1 dimV=14 beta=10 pi'=4 theta=1 kappa0=2 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=5 mode=2 dimV=14 beta=10 pi'=4 theta=1 kappa0=5 {'t': 0, 'aY': 4}
+B1 m=5 mode=0 dimV=12 beta=10 pi'=2 theta=1 kappa0=5 {'t': 0, 'aY': 2}
+B1 m=5 mode=1 dimV=12 beta=10 pi'=2 theta=1 kappa0=4 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B1 m=5 mode=2 dimV=12 beta=10 pi'=2 theta=1 kappa0=4 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B2 m=5 mode=0 dimV=14 beta=10 pi'=4 theta=2 kappa0=5 {'t': 0, 'aY': 4}
+B2 m=5 mode=1 dimV=14 beta=10 pi'=4 theta=2 kappa0=4 {'t': 1, 'aY': 5, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+B2 m=5 mode=2 dimV=14 beta=10 pi'=4 theta=2 kappa0=4 {'t': 1, 'aY': 5, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+B3 m=5 mode=0 dimV=16 beta=10 pi'=6 theta=3 kappa0=5 {'t': 0, 'aY': 6}
+B3 m=5 mode=1 dimV=16 beta=10 pi'=6 theta=3 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 4, 'pts': 2, 'full': False}
+B3 m=5 mode=2 dimV=16 beta=10 pi'=6 theta=3 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 4, 'pts': 2, 'full': False}
+A-col m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 5}
+A-col m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=2 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-col m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=5 {'t': 0, 'aY': 6}
+A-tri m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+A-tri m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A-tri m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=5 {'t': 0, 'aY': 6}
+C m=6 mode=0 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 1}
+C m=6 mode=1 dimV=16 beta=12 pi'=4 theta=1 kappa0=4 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+C m=6 mode=2 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+A-col m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 3}
+A-col m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=2 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-col m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 5}
+A-tri m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 5}
+A-tri m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=2 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-tri m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=5 {'t': 0, 'aY': 6}
+C m=6 mode=0 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+C m=6 mode=1 dimV=16 beta=12 pi'=4 theta=1 kappa0=3 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=6 mode=2 dimV=16 beta=12 pi'=4 theta=1 kappa0=4 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-col m=6 mode=0 dimV=17 beta=12 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 3}
+A-col m=6 mode=1 dimV=17 beta=12 pi'=5 theta=1 kappa0=3 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A-col m=6 mode=2 dimV=17 beta=12 pi'=5 theta=1 kappa0=4 {'t': 1, 'aY': 7, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-tri m=6 mode=0 dimV=17 beta=13 pi'=4 theta=1 kappa0=5 {'t': 0, 'aY': 4}
+A-tri m=6 mode=1 dimV=17 beta=13 pi'=4 theta=1 kappa0=2 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-tri m=6 mode=2 dimV=17 beta=13 pi'=4 theta=1 kappa0=4 {'t': 1, 'aY': 5, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+C m=6 mode=0 dimV=16 beta=12 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 3}
+C m=6 mode=1 dimV=16 beta=12 pi'=4 theta=1 kappa0=3 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=6 mode=2 dimV=16 beta=12 pi'=4 theta=1 kappa0=4 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+B1 m=6 mode=0 dimV=14 beta=12 pi'=2 theta=1 kappa0=6 {'t': 0, 'aY': 2}
+B1 m=6 mode=1 dimV=14 beta=12 pi'=2 theta=1 kappa0=5 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B1 m=6 mode=2 dimV=14 beta=12 pi'=2 theta=1 kappa0=5 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B2 m=6 mode=0 dimV=16 beta=12 pi'=4 theta=2 kappa0=6 {'t': 0, 'aY': 4}
+B2 m=6 mode=1 dimV=16 beta=12 pi'=4 theta=2 kappa0=4 {'t': 2, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 4, 'pts': 2, 'full': True}
+B2 m=6 mode=2 dimV=16 beta=12 pi'=4 theta=2 kappa0=6 {'t': 0, 'aY': 4}
+B3 m=6 mode=0 dimV=18 beta=12 pi'=6 theta=3 kappa0=6 {'t': 0, 'aY': 5}
+B3 m=6 mode=1 dimV=18 beta=12 pi'=6 theta=3 kappa0=3 {'t': 3, 'aY': 9, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 6, 'pts': 2, 'full': True}
+B3 m=6 mode=2 dimV=18 beta=12 pi'=6 theta=3 kappa0=5 {'t': 1, 'aY': 7, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-col m=7 mode=0 dimV=19 beta=14 pi'=5 theta=1 kappa0=7 {'t': 0, 'aY': 4}
+A-col m=7 mode=1 dimV=19 beta=14 pi'=5 theta=1 kappa0=3 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-col m=7 mode=2 dimV=19 beta=14 pi'=5 theta=1 kappa0=4 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A-tri m=7 mode=0 dimV=19 beta=14 pi'=5 theta=1 kappa0=7 {'t': 0, 'aY': 4}
+A-tri m=7 mode=1 dimV=19 beta=14 pi'=5 theta=1 kappa0=3 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-tri m=7 mode=2 dimV=19 beta=14 pi'=5 theta=1 kappa0=5 {'t': 1, 'aY': 7, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+C m=7 mode=0 dimV=18 beta=14 pi'=4 theta=1 kappa0=7 {'t': 0, 'aY': 4}
+C m=7 mode=1 dimV=18 beta=14 pi'=4 theta=1 kappa0=4 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=7 mode=2 dimV=18 beta=14 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 5}
+A-col m=7 mode=0 dimV=19 beta=14 pi'=5 theta=1 kappa0=7 {'t': 0, 'aY': 4}
+A-col m=7 mode=1 dimV=19 beta=14 pi'=5 theta=1 kappa0=3 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-col m=7 mode=2 dimV=19 beta=14 pi'=5 theta=1 kappa0=6 {'t': 0, 'aY': 6}
+A-tri m=7 mode=0 dimV=19 beta=15 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+A-tri m=7 mode=1 dimV=19 beta=15 pi'=4 theta=1 kappa0=3 {'t': 1, 'aY': 7, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-tri m=7 mode=2 dimV=19 beta=15 pi'=4 theta=1 kappa0=6 {'t': 0, 'aY': 4}
+C m=7 mode=0 dimV=18 beta=14 pi'=4 theta=1 kappa0=7 {'t': 0, 'aY': 2}
+C m=7 mode=1 dimV=18 beta=14 pi'=4 theta=1 kappa0=4 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=7 mode=2 dimV=18 beta=14 pi'=4 theta=1 kappa0=5 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-col m=7 mode=0 dimV=19 beta=14 pi'=5 theta=1 kappa0=7 {'t': 0, 'aY': 4}
+A-col m=7 mode=1 dimV=19 beta=14 pi'=5 theta=1 kappa0=3 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-col m=7 mode=2 dimV=19 beta=14 pi'=5 theta=1 kappa0=6 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-tri m=7 mode=0 dimV=19 beta=14 pi'=5 theta=1 kappa0=7 {'t': 0, 'aY': 4}
+A-tri m=7 mode=1 dimV=19 beta=14 pi'=5 theta=1 kappa0=3 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-tri m=7 mode=2 dimV=19 beta=14 pi'=5 theta=1 kappa0=5 {'t': 1, 'aY': 7, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+C m=7 mode=0 dimV=18 beta=14 pi'=4 theta=1 kappa0=7 {'t': 0, 'aY': 4}
+C m=7 mode=1 dimV=18 beta=14 pi'=4 theta=1 kappa0=4 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=7 mode=2 dimV=18 beta=14 pi'=4 theta=1 kappa0=4 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B1 m=7 mode=0 dimV=16 beta=14 pi'=2 theta=1 kappa0=7 {'t': 0, 'aY': 2}
+B1 m=7 mode=1 dimV=16 beta=14 pi'=2 theta=1 kappa0=6 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B1 m=7 mode=2 dimV=16 beta=14 pi'=2 theta=1 kappa0=6 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B2 m=7 mode=0 dimV=18 beta=14 pi'=4 theta=2 kappa0=7 {'t': 0, 'aY': 4}
+B2 m=7 mode=1 dimV=18 beta=14 pi'=4 theta=2 kappa0=5 {'t': 2, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 4, 'pts': 2, 'full': True}
+B2 m=7 mode=2 dimV=18 beta=14 pi'=4 theta=2 kappa0=6 {'t': 1, 'aY': 5, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+B3 m=7 mode=0 dimV=20 beta=14 pi'=6 theta=3 kappa0=7 {'t': 0, 'aY': 6}
+B3 m=7 mode=1 dimV=20 beta=14 pi'=6 theta=3 kappa0=4 {'t': 3, 'aY': 9, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 6, 'pts': 2, 'full': True}
+B3 m=7 mode=2 dimV=20 beta=14 pi'=6 theta=3 kappa0=5 {'t': 2, 'aY': 8, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 4, 'pts': 2, 'full': False}
+A-col m=8 mode=0 dimV=21 beta=16 pi'=5 theta=1 kappa0=8 {'t': 0, 'aY': 4}
+A-col m=8 mode=1 dimV=21 beta=16 pi'=5 theta=1 kappa0=4 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-col m=8 mode=2 dimV=21 beta=16 pi'=5 theta=1 kappa0=7 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-tri m=8 mode=0 dimV=21 beta=16 pi'=5 theta=1 kappa0=8 {'t': 0, 'aY': 3}
+A-tri m=8 mode=1 dimV=21 beta=16 pi'=5 theta=1 kappa0=4 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-tri m=8 mode=2 dimV=21 beta=16 pi'=5 theta=1 kappa0=5 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+C m=8 mode=0 dimV=20 beta=16 pi'=4 theta=1 kappa0=8 {'t': 0, 'aY': 4}
+C m=8 mode=1 dimV=20 beta=16 pi'=4 theta=1 kappa0=5 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=8 mode=2 dimV=20 beta=16 pi'=4 theta=1 kappa0=5 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-col m=8 mode=0 dimV=21 beta=16 pi'=5 theta=1 kappa0=8 {'t': 0, 'aY': 5}
+A-col m=8 mode=1 dimV=21 beta=16 pi'=5 theta=1 kappa0=4 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-col m=8 mode=2 dimV=21 beta=16 pi'=5 theta=1 kappa0=5 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A-tri m=8 mode=0 dimV=21 beta=16 pi'=5 theta=1 kappa0=8 {'t': 0, 'aY': 4}
+A-tri m=8 mode=1 dimV=21 beta=16 pi'=5 theta=1 kappa0=4 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-tri m=8 mode=2 dimV=21 beta=16 pi'=5 theta=1 kappa0=8 {'t': 0, 'aY': 5}
+C m=8 mode=0 dimV=20 beta=16 pi'=4 theta=1 kappa0=8 {'t': 0, 'aY': 4}
+C m=8 mode=1 dimV=20 beta=16 pi'=4 theta=1 kappa0=5 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=8 mode=2 dimV=20 beta=16 pi'=4 theta=1 kappa0=7 {'t': 0, 'aY': 5}
+A-col m=8 mode=0 dimV=21 beta=16 pi'=5 theta=1 kappa0=8 {'t': 0, 'aY': 3}
+A-col m=8 mode=1 dimV=21 beta=16 pi'=5 theta=1 kappa0=4 {'t': 3, 'aY': 9, 'dimL': 2, 'dLc': (1, 1, 1), 'Dp': 5, 'pts': 3, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+A-col m=8 mode=2 dimV=21 beta=16 pi'=5 theta=1 kappa0=5 {'t': 2, 'aY': 8, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': False}
+A-tri m=8 mode=0 dimV=21 beta=16 pi'=5 theta=1 kappa0=8 {'t': 0, 'aY': 5}
+A-tri m=8 mode=1 dimV=21 beta=16 pi'=5 theta=1 kappa0=6 {'t': 1, 'aY': 7, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+A-tri m=8 mode=2 dimV=21 beta=16 pi'=5 theta=1 kappa0=7 {'t': 1, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+C m=8 mode=0 dimV=20 beta=16 pi'=4 theta=1 kappa0=8 {'t': 0, 'aY': 4}
+C m=8 mode=1 dimV=20 beta=16 pi'=4 theta=1 kappa0=5 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+C m=8 mode=2 dimV=20 beta=16 pi'=4 theta=1 kappa0=5 {'t': 2, 'aY': 7, 'dimL': 1, 'dLc': (0, 0, 1), 'Dp': 4, 'pts': 2, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B1 m=8 mode=0 dimV=18 beta=16 pi'=2 theta=1 kappa0=8 {'t': 0, 'aY': 2}
+B1 m=8 mode=1 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B1 m=8 mode=2 dimV=18 beta=16 pi'=2 theta=1 kappa0=7 {'t': 1, 'aY': 3, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': True, 'parity': True, 'n': 0, 'kH': 0}
+B2 m=8 mode=0 dimV=20 beta=16 pi'=4 theta=2 kappa0=8 {'t': 0, 'aY': 4}
+B2 m=8 mode=1 dimV=20 beta=16 pi'=4 theta=2 kappa0=6 {'t': 2, 'aY': 6, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 4, 'pts': 2, 'full': True}
+B2 m=8 mode=2 dimV=20 beta=16 pi'=4 theta=2 kappa0=7 {'t': 1, 'aY': 5, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 2, 'pts': 1, 'full': False}
+B3 m=8 mode=0 dimV=22 beta=16 pi'=6 theta=3 kappa0=8 {'t': 0, 'aY': 6}
+B3 m=8 mode=1 dimV=22 beta=16 pi'=6 theta=3 kappa0=5 {'t': 3, 'aY': 9, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 6, 'pts': 3, 'full': True}
+B3 m=8 mode=2 dimV=22 beta=16 pi'=6 theta=3 kappa0=5 {'t': 3, 'aY': 9, 'dimL': 0, 'dLc': (0, 0, 0), 'Dp': 6, 'pts': 3, 'full': True}
+
+Generic (GF(2^16)) results: (label, m, n, k_H, sigma = 0, dim ker E, dim U_c, sum dim D_c, collisions alpha != 0)
+   ('B1phi', 5, 1, 3, True, 2, (3, 3, 4), 13, {})
+   ('B1phi', 5, 1, 3, True, 2, (3, 3, 4), 13, {})
+   ('B1phi', 5, 1, 3, True, 2, (4, 3, 3), 13, {})
+   ('B1phi', 5, 1, 3, True, 2, (4, 3, 3), 13, {})
+   ('B1phi', 5, 1, 3, True, 2, (4, 3, 4), 13, {})
+   ('B1phi', 5, 1, 3, True, 2, (4, 3, 4), 13, {})
+   ('B1phi', 5, 1, 3, True, 2, (3, 4, 3), 13, {})
+   ('C2', 6, 1, 3, True, 3, (3, 2, 2), 17, {1: (False,)})
+   ('B1phi', 6, 1, 3, True, 3, (2, 2, 2), 15, {})
+   ('B1phi', 6, 1, 3, True, 3, (2, 2, 2), 15, {})
+   ('C2', 6, 1, 3, True, 3, (2, 2, 2), 17, {0: (False,)})
+   ('C2', 6, 1, 3, True, 3, (2, 2, 2), 17, {0: (False,)})
+   ('B1phi', 6, 1, 3, True, 3, (2, 2, 2), 15, {})
+   ('B1phi', 6, 1, 3, True, 3, (2, 2, 2), 15, {})
+   ('C2', 6, 1, 3, True, 3, (2, 2, 2), 17, {2: (False,)})
+   ('B1phi', 6, 1, 3, True, 3, (2, 3, 3), 15, {})
+   ('C2', 6, 1, 3, True, 3, (2, 2, 2), 17, {0: (False,)})
+   ('B1phi', 6, 1, 3, True, 3, (2, 3, 2), 15, {})
+   ('B1phi', 7, 1, 3, True, 4, (4, 4, 6), 17, {})
+   ('B1phi', 7, 1, 3, True, 4, (4, 4, 6), 17, {})
+   ('B1phi', 7, 1, 3, True, 4, (4, 4, 6), 17, {})
+   ('B1phi', 7, 1, 3, True, 4, (5, 4, 6), 17, {})
+   ('B1phi', 7, 1, 3, True, 4, (5, 4, 6), 17, {})
+   ('B1phi', 7, 1, 3, True, 4, (5, 4, 6), 17, {})
+   ('B1phi', 8, 1, 3, True, 5, (4, 4, 5), 19, {})
+   ('B1phi', 8, 1, 3, True, 5, (4, 4, 5), 19, {})
+   ('B1phi', 8, 1, 3, True, 5, (4, 5, 5), 19, {})
+   ('B1phi', 8, 1, 3, True, 5, (4, 5, 5), 19, {})
+   ('B1phi', 8, 1, 3, True, 5, (4, 4, 5), 19, {})
+   ('B1phi', 8, 1, 3, True, 5, (4, 4, 5), 19, {})
+   ('B1phi', 8, 1, 3, True, 5, (4, 4, 5), 19, {})
+   ('B1phi', 8, 1, 3, True, 5, (4, 4, 5), 19, {})
+   ('A-tri', 5, 0, 0, None, None, None, None, None)
+   ('C', 5, 0, 0, None, None, None, None, None)
+   ('C', 5, 0, 0, None, None, None, None, None)
+   ('B1', 5, 0, 0, None, None, None, None, None)
+   ('B1', 5, 0, 0, None, None, None, None, None)
+   ('A-col', 6, 0, 0, None, None, None, None, None)
+   ('A-col', 6, 0, 0, None, None, None, None, None)
+   ('A-tri', 6, 0, 0, None, None, None, None, None)
+   ('C', 6, 0, 0, None, None, None, None, None)
+   ('A-tri', 6, 0, 0, None, None, None, None, None)
+   ('C', 6, 0, 0, None, None, None, None, None)
+   ('B1', 6, 0, 0, None, None, None, None, None)
+   ('B1', 6, 0, 0, None, None, None, None, None)
+   ('A-col', 7, 0, 0, None, None, None, None, None)
+   ('A-tri', 7, 0, 0, None, None, None, None, None)
+   ('C', 7, 0, 0, None, None, None, None, None)
+   ('A-col', 7, 0, 0, None, None, None, None, None)
+   ('C', 7, 0, 0, None, None, None, None, None)
+   ('A-col', 7, 0, 0, None, None, None, None, None)
+   ('A-tri', 7, 0, 0, None, None, None, None, None)
+   ('C', 7, 0, 0, None, None, None, None, None)
+   ('C', 7, 0, 0, None, None, None, None, None)
+   ('B1', 7, 0, 0, None, None, None, None, None)
+   ('B1', 7, 0, 0, None, None, None, None, None)
+   ('A-col', 8, 0, 0, None, None, None, None, None)
+   ('A-tri', 8, 0, 0, None, None, None, None, None)
+   ('C', 8, 0, 0, None, None, None, None, None)
+   ('C', 8, 0, 0, None, None, None, None, None)
+   ('A-col', 8, 0, 0, None, None, None, None, None)
+   ('A-tri', 8, 0, 0, None, None, None, None, None)
+   ('C', 8, 0, 0, None, None, None, None, None)
+   ('A-col', 8, 0, 0, None, None, None, None, None)
+   ('C', 8, 0, 0, None, None, None, None, None)
+   ('C', 8, 0, 0, None, None, None, None, None)
+   ('B1', 8, 0, 0, None, None, None, None, None)
+   ('B1', 8, 0, 0, None, None, None, None, None)
+
+Checks passed (count):
+   E surjective: full normal span and 3n <= 2 dim U_c 96
+   E(rho_c) = l_c (x) alpha, alpha common on Omega 32
+   active product: exactly two parity-one colours 363
+   collision alpha = 0: pure path over ker E 5
+   injective null colour (global) 614
+   kernel classes realised single-coloured 204
+   lambda_c w_c give one sigma 32
+   packet defect rank = 2t - sum dim L_c + dim L 125
+   sigma = 0: H_v defined over F2 32
+   t_P equals D4 triple count c_P 1539
+   theta = t - dim L when packets generate D 75
+Block 2: all assertions passed
