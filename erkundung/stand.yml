@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T03:05+01:00"
+stand: "2026-12-21T03:25+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -192,6 +192,8 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: antigravity-gegenlesung-m17-eingaenge, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung der Prosa-Eingänge zum binären Abschluss bei m = 17", datei: "erkundung/char2-allgemein/auftrag-antigravity-gegenlesung-m17-eingaenge.md", status: vergeben, seit: "2026-12-21" }
+  - { id: chatgpt-steigung-39-8, an: ChatGPT, modell: "Dot", gegenstand: "Binäre Untergrenze 39m ≤ 8·R(⟨3,2,m⟩): Beweis oder Gegenbeispiel", datei: "erkundung/char2-allgemein/auftrag-chatgpt-steigung-39-8.md", status: vergeben, seit: "2026-12-21" }
   - { id: fable-gegenlesung-m17-abschluss, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Gegenlesung Dot, binärer Abschluss bei m = 17 (Kubik-Lemma), mit Gegenprobe an echten Verfahren", datei: "erkundung/char2-allgemein/auftrag-fable-gegenlesung-m17-abschluss.md", status: zurueck, seit: "2026-12-21", hinweis: "#1781: keine Lücke, Profilfilter unnötig" }
   - { id: chatgpt-m17-f2-abschluss, an: ChatGPT, modell: "Dot", gegenstand: "Binäres ⟨3,2,17⟩: Fano-Kubiken schließen Länge 83", datei: "erkundung/char2-allgemein/chatgpt-m17-f2-abschluss.md", status: zurueck, seit: "2026-12-21", hinweis: "ohne Auftragsdatei, Upload von Justus" }
   - { id: antigravity-zweig-28-36-k4, an: Antigravity, modell: "Gemini 4 Neon, Reasoning high", gegenstand: "Binärer Dreizehner, Zweig 28/36: die 16 Profile mit K ≤ 4", datei: "erkundung/moonshots/3213-fanokern/auftrag-antigravity-zweig-28-36-k4.md", status: zurueck, seit: "2026-12-20", hinweis: "#1776: kein Profil ganz, 12 von 149 Ausgabeprofilen" }
