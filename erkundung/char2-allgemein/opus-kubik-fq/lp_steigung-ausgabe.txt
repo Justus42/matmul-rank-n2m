@@ -1,0 +1,52 @@
+Vergleich: 165/34 = 4.85294, 1626/335 = 4.85373, 39/8 = 4.87500, 29/6 = 4.83333
+
+A  Lean-Zeilen (2 != 0)                                    x/m = 18/67    Steigung = 1626/335  = 4.85373
+      Optimum: {'d': '9/67', 's': '192/335', 'bE': '156/335', 'qY': '24/335'}
+      aktive Zeilen (Duale): {'h7': '2/67', 'h11': '10/67', 'h15': '2/67'}
+B  A + Lemma L + N1                                        x/m = 97/342   Steigung = 1661/342  = 4.85673
+      Optimum: {'v': '49/342', 'd': '4/57', 's': '61/171', 'bE': '22/171', 'qY': '26/171', 'w': '4/57'}
+      aktive Zeilen (Duale): {'h7': '5/171', 'h11': '25/171', 'h15': '5/171', 'L': '35/2052', 'N1': '35/1026'}
+Bq A + Lemma Lq + N1  (Hauptfassung)                       x/m = 39/136   Steigung = 3303/680  = 4.85735
+      Optimum: {'v': '111/680', 'd': '21/340', 's': '111/340', 'bE': '3/34', 'qY': '21/170'}
+      aktive Zeilen (Duale): {'h11': '21/136', 'h15': '7/272', 'Lq': '7/272', 'N1': '11/272'}
+Cq A + Lq + N1 + N2                                        x/m = 17/57    Steigung = 277/57    = 4.85965
+      Optimum: {'v': '8/57', 'd': '3/38', 's': '41/114', 'bE': '13/57', 'w': '3/38'}
+      aktive Zeilen (Duale): {'h11': '5/38', 'Lq': '25/342', 'N1': '35/342', 'N2': '5/114'}
+B0 nur DIM + L + N1 (ohne Lean-Zeilen)                     x/m = 1/6      Steigung = 29/6      = 4.83333
+      Optimum: {'v': '1/6', 's': '1/3'}
+      aktive Zeilen (Duale): {'L': '5/36', 'N1': '5/18'}
+C0 A + N0 (Prosa-Budget, ohne Lemma)                       x/m = 18/67    Steigung = 1626/335  = 4.85373
+      Optimum: {'d': '9/67', 's': '192/335', 'bE': '156/335', 'qY': '24/335'}
+      aktive Zeilen (Duale): {'h7': '2/67', 'h11': '10/67', 'h15': '2/67'}
+C  A + L + N1 + N2                                         x/m = 17/57    Steigung = 277/57    = 4.85965
+      Optimum: {'v': '8/57', 'd': '3/38', 's': '41/114', 'bE': '13/57', 'w': '3/38'}
+      aktive Zeilen (Duale): {'h11': '5/38', 'L': '25/342', 'N1': '35/342', 'N2': '5/114'}
+D  A + L + Hypothese w = s                                 x/m = 3/8      Steigung = 39/8      = 4.87500
+      Optimum: {'v': '3/8'}
+      aktive Zeilen (Duale): {'L': '5/16', 'HYPw=s': '5/8'}
+
+Schwelle: A + L + Hypothese w >= s - lam*v
+   lam = 0     Steigung 39/8       = 4.87500   ueber 1626/335
+   lam = 1/4   Steigung 930/191    = 4.86911   ueber 1626/335
+   lam = 1/2   Steigung 180/37     = 4.86486   ueber 1626/335
+   lam = 2/3   Steigung 885/182    = 4.86264   ueber 1626/335
+   lam = 1     Steigung 345/71     = 4.85915   ueber 1626/335
+   lam = 3/2   Steigung 8340/1717  = 4.85731   ueber 1626/335
+   lam = 2     Steigung 1661/342   = 4.85673   ueber 1626/335
+
+Zertifikat B  (exakt): Rest >= 0: True, x/m >= 97/342, Steigung >= 1661/342
+   Multiplikatoren: {'h7': '5/171', 'h11': '25/171', 'h15': '5/171', 'L': '35/2052', 'N1': '35/1026'}  DIM2: 97/1026
+   Restkoeffizienten: {'v': '0', 'g': '485/2052', 'd': '0', 'e': '1955/1026', 'h': '245/342', 's': '0', 'bE': '0', 'EE': '40/171', 'qY': '0', 'aS': '25/171', 'w': '0'}
+Zertifikat Bq (exakt): Rest >= 0: True, x/m >= 39/136, Steigung >= 3303/680
+   Multiplikatoren: {'h11': '21/136', 'h15': '7/272', 'Lq': '7/272', 'N1': '11/272'}  DIM2: 13/136
+   Restkoeffizienten: {'v': '0', 'g': '65/272', 'd': '0', 'e': '259/136', 'h': '97/136', 's': '0', 'bE': '0', 'EE': '63/272', 'qY': '0', 'aS': '21/136', 'w': '3/272'}
+   3303/680 > 1626/335: True; > 165/34: True; 3303/680 > 1661/342: True
+
+Allgemeines q: Lemma Lq auf J_q, generische Kernzaehlung j_q >= s - (2^(q-1) - 2) v
+   q = 3 (2 != 0, Basis 1626/335): Steigung 3303/680 = 4.85735
+   q = 5 (2 != 0, Basis 1626/335): Steigung 24039/4952 = 4.85440
+   q = 7 (2 != 0, Basis 1626/335): Steigung 160057/32975 = 4.85389
+   Kontrolle char 2, nur Lean-Zeilen von slope_165_moving: Steigung 165/34 = 4.85294
+   q = 2 (char 2): Steigung 39/8 = 4.87500
+   q = 4 (char 2): Steigung 8976/1849 = 4.85452
+   q = 8 (char 2): Steigung 167376/34489 = 4.85303

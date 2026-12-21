@@ -127,3 +127,21 @@ Auftrag `auftrag-chatgpt-f2-kubik-m12-15.md`, Lesestand `3cdd9ee`.
 **Nachgerechnet (Begleitchat).** `restlisten.py` und `frobenius-kontrolle.py` laufen, Ausgaben und `restlisten.json` gleich.
 
 **Einordnung.** Für einen binären Rang 60 bei m = 12 fehlt allein C₁₂. Bei m = 13 bis 15 bleiben mehrere Profile; der F₂-Eintrag hätte damit sicher m = 10, 11 und 17 und die Steigung 39/8, m = 12 nur mit C₁₂.
+
+## Opus, Pull Request 1791: `opus-kubik-fq.md` (21.12.2026)
+
+Auftrag `auftrag-opus-kubik-fq.md`, Lesestand `60575ad`.
+
+**Ergebnis (übernommen).**
+- Moore-Identität G_ij(α + τβ) = (τ − τ^q)(α_iβ_j − α_jβ_i) für G_ij = X_i^q X_j − X_i X_j^q, mit gemeinsamem Stellenfaktor; q + 1 ist der kleinste Grad, und die G_ij sind dort die einzigen Formen.
+- Einbettung J_q P_{q+1} ⊂ S für die Kette J₀ = J, J₁ = H, J₂ = W, J₃ = I. Lemma über F_q: 3·dim J_q − dim J_{q+1} ≤ u_S ≤ g + 2d − q_Y; für q = 3: 3w − w′ ≤ u_S ≤ g + 2d − q_Y.
+- **Neu für die Kette:** Die obere Schranke stützt sich auf den Lean-Satz `first_budget` (u_S + q_Y ≤ g + 2d, `lean/YangBounds/SlopeBrentImage.lean`, Hauptbaum, ohne Annahme an die Charakteristik). Damit sind auch für das binäre Lemma die Prosa-Eingänge u_S ≤ d + q und q ≤ g + d durch einen Hauptbaum-Satz ersetzbar.
+- Keine Dimensionsidentität für w; als Brücke nur w ≥ s − 2v (aus Lean `finrank_HP1_le`).
+- **R_{F₃}(⟨3,2,m⟩) ≥ 3303m/680 ≈ 4,8574 m**, knapp über 1626/335 ≈ 4,8537 (2 ≠ 0) und 165/34, mit exaktem LP-Zertifikat aus dem Lemma und Lean-Zeilen von `slope_1626_moving`. Kein exakter ternärer Rang bis m = 80.
+- Allgemeines q: knapp über den Körper-freien Steigungen für q = 4, 5, 7, 8, der Gewinn schwindet mit q.
+- Gegenprobe an acht ternären bzw. ganzzahligen Verfahren: Lemma gilt, aber leer (s = w = 0).
+- Hängestelle: eine Schranke w ≥ s − λv mit kleinerem λ (λ = 0 gäbe 39/8 auch über F₃).
+
+**Nachgerechnet (Begleitchat).** `moore.py`, `lp_steigung.py`, `ilp_laengen.py 80` und `gegenprobe_f3.py` (drei Startwerte) laufen, alle Ausgaben gleich.
+
+**Einordnung.** Kleiner, aber echter Zusatz: eine Steigung über F₃ über allen Körper-freien Werten. Wichtiger ist der Hinweis auf `first_budget`: Die obere Hälfte der Kette zum binären Lemma liegt damit schon im Hauptbaum, was eine Lean-Fassung von m = 17 und 39/8 kürzer macht.

@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **852.**, der nächste der **853.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **853.**, der nächste der **854.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -321,3 +321,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 03:40:** Auftrag an Opus: Kubik-Lemma über F_q. LOG-Teil 850 (vergeben), nächster der 851.
 - **21.12., 03:45:** Dot Restlisten m = 12 bis 15 (m = 12 nur C₁₂) abgelegt, nachgelaufen. LOG-Teil 851 (vergeben), nächster der 852.
 - **21.12., 03:50:** Auftrag an Astra: C₁₂ Rest Nr. 3 als exakte Suche. LOG-Teil 852 (vergeben), nächster der 853.
+- **21.12., 04:00:** Opus #1791 (Kubik-Lemma über F_q, Steigung über F₃ 3303/680; Hinweis auf first_budget im Hauptbaum) abgelegt, nachgelaufen. LOG-Teil 853 (vergeben), nächster der 854.

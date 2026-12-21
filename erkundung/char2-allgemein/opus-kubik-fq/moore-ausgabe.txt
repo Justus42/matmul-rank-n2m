@@ -1,0 +1,10 @@
+(a) Identitaet G_ij(alpha+tau beta) = (tau - tau^q) * Minor_ij
+    {'q': 2, 'Erweiterung': 'GF(2^8)', 'Paare': 64, 'tau': 6, 'Abweichungen': 0}
+    {'q': 3, 'Erweiterung': 'GF(3^6)', 'Paare': 729, 'tau': 6, 'Abweichungen': 0}
+    {'q': 4, 'Erweiterung': 'GF(2^6)', 'Paare': 4096, 'tau': 6, 'Abweichungen': 0}
+    {'q': 5, 'Erweiterung': 'GF(5^4)', 'Paare': 15625, 'tau': 6, 'Abweichungen': 0}
+(b) Formen vom Grad D, die auf ganz P^2(F_q) verschwinden
+    {'q': 2, 'Punkte': 7, 'dim_verschwindend': [(1, 0), (2, 0), (3, 3), (4, 8)]}
+    {'q': 3, 'Punkte': 13, 'dim_verschwindend': [(1, 0), (2, 0), (3, 0), (4, 3), (5, 8)]}
+    {'q': 4, 'Punkte': 21, 'dim_verschwindend': [(1, 0), (2, 0), (3, 0), (4, 0), (5, 3), (6, 8)]}
+    {'q': 5, 'Punkte': 31, 'dim_verschwindend': [(1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 3), (7, 8)]}
