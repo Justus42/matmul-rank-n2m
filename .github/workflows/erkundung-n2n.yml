@@ -30,6 +30,8 @@ on:
       - "erkundung/char2-allgemein/lean/paket-kubik/**"
       - "erkundung/char2-allgemein/lean/paket-f2-rest-module.txt"
       - "erkundung/char2-allgemein/lean/paket-f2-rest/**"
+      - "erkundung/char2-allgemein/lean/paket-a10-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-a10/**"
   push:
     branches: [main]
     paths:
@@ -43,6 +45,8 @@ on:
       - "erkundung/char2-allgemein/lean/paket-kubik/**"
       - "erkundung/char2-allgemein/lean/paket-f2-rest-module.txt"
       - "erkundung/char2-allgemein/lean/paket-f2-rest/**"
+      - "erkundung/char2-allgemein/lean/paket-a10-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-a10/**"
 
 permissions:
   contents: read
@@ -57,7 +61,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [paket-plus-eins, paket-lemma-f, paket-kubik, paket-f2-rest]
+        package: [paket-plus-eins, paket-lemma-f, paket-kubik, paket-f2-rest, paket-a10]
         include:
           - package: paket-plus-eins
             listdir: stufe17-vorbereitung/lean
@@ -66,6 +70,8 @@ jobs:
           - package: paket-kubik
             listdir: char2-allgemein/lean
           - package: paket-f2-rest
+            listdir: char2-allgemein/lean
+          - package: paket-a10
             listdir: char2-allgemein/lean
     runs-on: ubuntu-latest
     timeout-minutes: 120
