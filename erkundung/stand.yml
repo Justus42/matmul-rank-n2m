@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-21T21:30+01:00"
+stand: "2026-12-21T22:00+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -193,6 +193,7 @@ ergebnisse:
   - { id: f2-lean-e11-crossy, format: "⟨3,2,11⟩ über F₂, Lean (Erkundung)", seite: unten, wert: "E₁₁ im binären Rahmen mit Moves widersprüchlich (e11_false_F2); für NoProfile11 mit BinaryFrame offen", koerper: "F₂", marke: gerechnet, datei: "erkundung/char2-allgemein/opus-lean-e11-crossy.md", strang: "1.2", hinweis: "gilt nur im binären Rahmen mit Moves; trägt für NoProfile11 nichts (#1889)" }
   - { id: f2-m13-pi-zwei-kappa8, format: "⟨3,2,13⟩ über F₂, Profil 13.3, π′ = 2", seite: unten, wert: "κ₀ ≥ 8; 41 numerische Zeilen offen (22 bei κ₀ = 8, 14 bei 9, fünf bei 10)", koerper: "F₂", marke: gerechnet, datei: "erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-zwei-rest.md", strang: "1.3", hinweis: "Dot; run.sh vom Begleitchat nachgelaufen, Ausgaben gleich; nicht gegengelesen" }
   - { id: f2-lean-e11-rahmen, format: "⟨3,2,11⟩ über F₂, Lean (Erkundung)", seite: unten, wert: "Rahmenfrage: NoProfile11 nicht auf den binären Rahmen zurückführbar; Kette im Rahmen BinaryFrame bis Teil (c) und Reduktion auf CrossY", koerper: "F₂", marke: gerechnet, datei: "erkundung/char2-allgemein/opus-lean-e11-rahmenfrage.md", strang: "1.2", hinweis: "Opus (#1889); Paket paket-e11-rahmen baut in Actions ohne sorry; nicht gegengelesen" }
+  - { id: f2-m13-pi-zwei-ganz, format: "⟨3,2,13⟩ über F₂, Profil 13.3, Zweig g = 0, θ ≥ 1", seite: unten, wert: "π′ = 2 fällt ganz (alle 41 Zeilen; reiner Kernausschnitt); offen π′ = 3, 4, 5", koerper: "F₂", marke: gerechnet, datei: "erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-zwei-schluss.md", strang: "1.3", hinweis: "Dot; run.sh vom Begleitchat nachgelaufen, Ausgaben gleich; nicht gegengelesen" }
   - { id: f2-3215-schnitt, format: "⟨3,2,15⟩ über F₂, Obergrenze", seite: oben, wert: "Schnitte der binären 79er auf m = 15 geben höchstens 75; lokale Neuzerlegung bis Dimension 4 spart nichts; von 21 Fenstern in Dimension 5 acht exakt ausgeschlossen, 13 offen", koerper: "F₂", marke: gerechnet, datei: "erkundung/moonshots/3215-binaer/chatgpt-3215-binaerer-79er-schnitt.md", strang: "1.2", hinweis: "Dot (zwei Berichte); Prüfer vom Begleitchat nachgelaufen; kein 74er" }
   - { id: a13-restfall-f2, format: "⟨3,2,13⟩ über F₂, A₁₃-Restfall", seite: unten, wert: "Restfall b = 1, Farbränge (10, 7, 8), e = (1, 0, 0) leer (endlicher Test lässt fünf Rahmen mit N = 9; Quotientenschluss 4 > 3)", koerper: "F₂", marke: gerechnet, datei: "erkundung/a10-a12/chatgpt-a13-restfall.md", strang: "1.3", hinweis: "Dot; Prüfer vom Begleitchat ausgeführt, Ausgabe gleich; Ansatz 2 von Hand, nicht gegengelesen" }
   - { id: a13-f2-abstieg, format: "⟨3,2,13⟩ über F₂, Profil A₁₃", seite: unten, wert: "Astras Abstieg auf m ≤ 13, k ≤ 14 verlängert; mit Dots Ausschluss des Restfalls fällt A₁₃ über F₂, ebenso die gesättigten Profile k = 39 des binären ⟨3,2,13⟩", koerper: "F₂", marke: gegengelesen, gelesen_von: ["Dot (Urteil in chatgpt-straffe-kette-13-3.md, Teil 1)"], datei: "erkundung/a10-a12/opus-moonshot-a13-f2.md", strang: "1.3", hinweis: "Opus (#1726), Restfall Dot (chatgpt-a13-restfall.md); Programme vom Begleitchat ausgeführt; Negativkontrolle an binären 79ern bis 89ern bestanden; nicht gegengelesen" }
@@ -245,7 +246,9 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
-  - { id: chatgpt-13-3-pi-zwei-schluss, an: ChatGPT, modell: "Dot", gegenstand: "13.3 über F₂, π′ = 2: die 41 Zeilen schließen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-zwei-schluss.md", status: vergeben, seit: "2026-12-21" }
+  - { id: chatgpt-13-3-pi-drei, an: ChatGPT, modell: "Dot", gegenstand: "13.3 über F₂: π′ = 3, 4, 5 ausschließen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-drei.md", status: vergeben, seit: "2026-12-21" }
+  - { id: gegenlesung-13-3-pi-zwei, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung des Zweigs π′ = 2 von 13.3 (drei Berichte von Dot)", datei: "erkundung/moonshots/3213-fanokern/auftrag-gegenlesung-13-3-pi-zwei.md", status: vergeben, seit: "2026-12-21" }
+  - { id: chatgpt-13-3-pi-zwei-schluss, an: ChatGPT, modell: "Dot", gegenstand: "13.3 über F₂, π′ = 2: die 41 Zeilen schließen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-zwei-schluss.md", status: zurueck, seit: "2026-12-21", hinweis: "alle 41 Zeilen fallen" }
   - { id: opus-lean-e11-sieben, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "E₁₁ in Lean im Rahmen BinaryFrame: sieben Punkte, CrossY, Fall (11, 21)", datei: "erkundung/char2-allgemein/auftrag-opus-lean-e11-sieben.md", status: vergeben, seit: "2026-12-21" }
   - { id: opus56-moonshot-64er-suche, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Moonshot: binärer 64er für ⟨3,2,13⟩ in den Restzeilen suchen oder Zeilen durch vollständige Suche leeren", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus56-moonshot-64er-suche.md", status: vergeben, seit: "2026-12-21" }
   - { id: opus56-moonshot-m14-m15, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Moonshot: Restprofile bei ⟨3,2,14⟩ und ⟨3,2,15⟩ über F₂", datei: "erkundung/char2-allgemein/auftrag-opus56-moonshot-m14-m15.md", status: vergeben, seit: "2026-12-21" }

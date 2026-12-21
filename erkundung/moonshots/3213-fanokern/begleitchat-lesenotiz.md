@@ -466,3 +466,13 @@ Auftrag `auftrag-chatgpt-13-3-pi-zwei-rest.md`. Programme unter `chatgpt-13-3-pi
 **Nachgerechnet (Begleitchat).** `run.sh` (gut fünf Sekunden): alle Ausgaben gleich den Referenzen.
 
 **Einordnung.** Nicht gegengelesen. Folgeauftrag `auftrag-chatgpt-13-3-pi-zwei-schluss.md`. Moonshot von der Konstruktionsseite: `auftrag-opus56-moonshot-64er-suche.md`.
+
+## Dot: `chatgpt-13-3-pi-zwei-schluss.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-13-3-pi-zwei-schluss.md`. Programme unter `chatgpt-13-3-pi-zwei-schluss/` (`input.jsonl` byte-gleich mit `chatgpt-13-3-pi-zwei-rest/referenz/rest.jsonl`), Lauf in `begleitchat-lauf-13-3-pi-zwei-schluss.txt`.
+
+**Ergebnis (übernommen).** **Alle 41 Zeilen bei π′ = 2 fallen**: κ₀ = 8 an der Querdimension (vier nötig, höchstens drei auf der Fano-Geraden), κ₀ = 9 in zehn Signaturen, κ₀ = 10 in fünf Rangtripeln. Neues Werkzeug: **reiner Kernausschnitt** (§3): Kein binärer Rechtsraum K ⊂ ker 𝓔 mit dim K ≥ 2, nach dessen Herausquotientieren der Pfadraum rein ist (n̄ ≥ 4 erzwingt k̄_H = 3n̄ ≥ 12 > 11). Abgleich zu u (Opus' Hinweis aus der Gegenlesung von π′ = 1): u wird je Modell aus den Y bestimmt. **Damit fällt π′ = 2**, unter den übernommenen Eingängen; offen in 13.3 bleiben π′ = 3, 4, 5.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (43 Sekunden, mit `PYTHONPATH=.` für die Nachbarimporte): alle Ausgaben gleich den Referenzen.
+
+**Einordnung.** Der Zweig π′ = 2 steht auf drei nicht gegengelesenen Berichten Dots. Aufträge: Gegenlesung `auftrag-gegenlesung-13-3-pi-zwei.md` (Opus 5.5, Effort high), Folgeauftrag `auftrag-chatgpt-13-3-pi-drei.md`.

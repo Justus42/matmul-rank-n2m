@@ -11163,3 +11163,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (π′ = 1 gegengelesen; Hinweis zu den E₁₁-Paketen im engen Rahmen), zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsechsundneunzigster Teil: π′ = 2 von 13.3 fällt
+
+- **Nachgetragen:** Die Claude-Code-Aufträge `opus-lean-e11-sieben`, `opus56-moonshot-64er-suche` und `opus56-moonshot-m14-m15` laufen mit Opus 5.5 (Pull Request 1891).
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-zwei-schluss.md` mit Programmen: alle 41 Zeilen bei π′ = 2 fallen; neues Werkzeug reiner Kernausschnitt. Offen in 13.3: π′ = 3, 4, 5.
+- **Nachgerechnet:** Dots `run.sh`, Ausgaben gleich; Eingabe byte-gleich mit der Restliste auf `main`.
+- **Zurück:** `chatgpt-13-3-pi-zwei-schluss`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-drei`; Opus 5.5 `gegenlesung-13-3-pi-zwei`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
