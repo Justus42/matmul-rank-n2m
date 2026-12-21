@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **861.**, der nächste der **862.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **862.**, der nächste der **863.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -330,3 +330,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 05:15:** Vier Eingänge abgelegt, alle Programme nachgelaufen: Helium #1799 (C₁₂ Rest Nr. 3 trägt), Opus #1801 (m = 18 trägt, 327/67 trägt; nur Lemma F nicht in Lean), Fable #1800 (λ = 4/3, F₃-Steigung 2677/551), Dot C₁₂ singuläre Projektion (Nr. 4 fällt, Nr. 5/6 bis auf annullierbares U). LOG-Teil 859 (vergeben), nächster der 860.
 - **21.12., 05:25:** Drei Aufträge: Opus Lemma F in Lean (Paket unter erkundung/char2-allgemein/lean/, ein Matrixeintrag in erkundung-n2n.yml erlaubt), Helium Gegenlesung Dot C₁₂ singulär, Dot ein C₁₂-Rest mit ℓ₀ > 0. Freigabe Justus 04:13. LOG-Teil 860 (vergeben), nächster der 861.
 - **21.12., 05:50:** Opus #1805 (Lemma F in Lean, 89 ≤ tensorRank (ZMod 2) 3 2 18, Actions grün), Helium #1804 (drei Lücken in Dots singulärer Projektion), Fable #1806 (Punktepaar-Lemma, F₃-Steigung 345/71) und Dot C₁₂-Restfälle (Nr. 5, 6, Nr. 7 Rang 2) abgelegt. Hinweis: fünf ältere Pakete in erkundung-n2n.yml schlagen fehl (Dateien inzwischen verändert im Hauptbaum). LOG-Teil 861 (vergeben), nächster der 862.
+- **21.12., 06:00:** Workflow erkundung-n2n.yml: die fünf veralteten Pakete aus der Matrix genommen (Ja von Justus 04:41). Aufträge: Opus m = 17 in Lean, Opus C₁₂-Lauf j = 1, Helium Gegenlesung Dot C₁₂-Restfälle. LOG-Teil 862 (vergeben), nächster der 863.
