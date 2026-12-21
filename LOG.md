@@ -10655,3 +10655,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthunderteinundfünfzigster Teil: binäre Restlisten bei m = 12 bis 15 (Dot)
+
+- **Abgelegt:** Dot `erkundung/char2-allgemein/chatgpt-f2-kubik-m12-15.md` (Upload) mit Prüfer unter `chatgpt-f2-kubik-m12-15/`. Reste an den kritischen Längen: m = 12 nur C₁₂; m = 13 drei, m = 14 sieben, m = 15 acht Profile. Frobenius-Büscheltest an C₁₂ ohne Ausschluss.
+- **Nachgerechnet:** `restlisten.py`, `frobenius-kontrolle.py`, Ausgaben gleich.
+- **Zurück:** Auftrag `chatgpt-f2-kubik-m12-15`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

@@ -111,3 +111,19 @@ Auftrag `auftrag-antigravity-gegenlesung-m17-eingaenge.md`.
 **Was sich ergibt (vermutet, Helium).** Bei g = d = 0 eine kürzere Kette ohne B, R, σ und FE; eine Lean-Fassung des m = 17-Abschlusses braucht im Wesentlichen nur das Kubik-Lemma und die Rahmenbrücke für binäre Faktoren.
 
 **Einordnung.** Damit ist die ganze Kette zu R_{F₂}(⟨3,2,17⟩) = 84 und zur binären Steigung 39/8 einmal gegengelesen (Kubik-Lemma von Fable, Eingänge von Helium). Lean wäre machbar: Die Eingänge liegen im Hauptbaum, neu wären das Kubik-Lemma und die Rahmenbrücke.
+
+## Dot: `chatgpt-f2-kubik-m12-15.md` mit Prüfer unter `chatgpt-f2-kubik-m12-15/` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-f2-kubik-m12-15.md`, Lesestand `3cdd9ee`.
+
+**Ergebnis (übernommen).** Kein neuer exakter binärer Rang. Restlisten an den kritischen Längen nach DIM, berichtigtem Kubik-Filter, 3n ≤ m bei d = 0 und Abgleich mit dem Repo:
+- m = 12 (Länge 59): 112 → 5 → **1**, nur C₁₂.
+- m = 13 (64): 162 → 7 → **3** (mit Opus' A₁₃-Abstieg und Dots Restfall; ohne sie 5).
+- m = 14 (69): 225 → 10 → **7**.
+- m = 15 (74): 305 → 17 → **8**.
+- Neu benutzt: Opus' Lemma F (Frobenius-Decodierung) schließt alle Profile mit s > 0 aus, längenunabhängig; Q0 (d = 0 ⇒ 6n ≤ 2m − 1 − g) weitere.
+- Ein Ansatz an C₁₂: Frobenius-Restbüschel, Bedingung D_a + D_b ≤ 38 für je zwei binäre Richtungen. Kein Ausschluss.
+
+**Nachgerechnet (Begleitchat).** `restlisten.py` und `frobenius-kontrolle.py` laufen, Ausgaben und `restlisten.json` gleich.
+
+**Einordnung.** Für einen binären Rang 60 bei m = 12 fehlt allein C₁₂. Bei m = 13 bis 15 bleiben mehrere Profile; der F₂-Eintrag hätte damit sicher m = 10, 11 und 17 und die Steigung 39/8, m = 12 nur mit C₁₂.
