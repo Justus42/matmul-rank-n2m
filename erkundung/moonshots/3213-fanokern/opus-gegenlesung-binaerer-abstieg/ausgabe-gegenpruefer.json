@@ -1,0 +1,87 @@
+{
+ "Wsizes": [
+  8,
+  8,
+  8,
+  8,
+  8,
+  8,
+  8
+ ],
+ "WallSize": 2,
+ "WallMixedZero": true,
+ "gaugeSpotCheck": {
+  "tested": 3000,
+  "bad": 0
+ },
+ "main4": {
+  "kappa": 4,
+  "extra": 0,
+  "requireMixed": true,
+  "num": 355488,
+  "max": 12,
+  "hist": {
+   "9": 10192,
+   "10": 71610,
+   "11": 141470,
+   "12": 132216
+  }
+ },
+ "main3plus1": {
+  "kappa": 3,
+  "extra": 1,
+  "requireMixed": true,
+  "num": 16128,
+  "max": 12,
+  "hist": {
+   "9": 448,
+   "10": 2520,
+   "11": 5096,
+   "12": 8064
+  }
+ },
+ "kappa2plus2": {
+  "kappa": 2,
+  "extra": 2,
+  "requireMixed": true,
+  "num": 0,
+  "max": -1,
+  "hist": {}
+ },
+ "kappa1plus3": {
+  "kappa": 1,
+  "extra": 3,
+  "requireMixed": true,
+  "num": 0,
+  "max": -1,
+  "hist": {}
+ },
+ "main4_noMixedFilter": {
+  "kappa": 4,
+  "extra": 0,
+  "requireMixed": false,
+  "num": 860160,
+  "max": 13,
+  "hist": {
+   "9": 17220,
+   "10": 200340,
+   "11": 419265,
+   "12": 222747,
+   "13": 588
+  }
+ },
+ "main3plus1_noMixedFilter": {
+  "kappa": 3,
+  "extra": 1,
+  "requireMixed": false,
+  "num": 86016,
+  "max": 12,
+  "hist": {
+   "9": 1974,
+   "10": 23457,
+   "11": 45990,
+   "12": 14595
+  }
+ },
+ "basisChecks": 2638524
+}
