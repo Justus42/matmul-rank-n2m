@@ -1,0 +1,12 @@
+# V-KFQ – Das Kubik-Lemma über F_q als Weg zu einer Steigung wie 39/8 oder zu einem exakten ternären Rang
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- **Ziel (offen):** Über F₃ (allgemein F_q) mit dem Gegenstück des binären Kubik-Lemmas eine Steigung wie 39/8 erreichen oder einen exakten Rang R_{F₃}(⟨3,2,m⟩), den es über jedem Körper nicht gibt. Bericht: [`erkundung/char2-allgemein/opus-kubik-fq.md`](../erkundung/char2-allgemein/opus-kubik-fq.md).
+- **Idee 1 (vermutet, von Fable):** Die Moore-Formen X_i^q X_j − X_i X_j^q vom Grad q + 1 ersetzen die Fano-Kubiken. Eine Stufe tiefer, auf I = J₃ statt W = J₂, gibt das 3w − w′ ≤ u_S ≤ g + 2d. Daraus soll wie über F₂ eine Steigung folgen.
+- **Was trägt (hergeleitet, nachgerechnet):** Die Identität mit dem gemeinsamen Stellenfaktor τ − τ^q gilt für jedes q, und q + 1 ist der kleinste Grad. Es gilt J_q P_{q+1} ⊂ S. Das Lemma 3 dim J_q − dim J_{q+1} ≤ u_S ≤ g + 2d − q_Y gilt über F_q. Zusammen mit den Lean-Zeilen der Steigung 1626/335 gibt es die Steigung 3303/680 ≈ 4,8574 über F₃ (Bericht §5).
+- **Hindernis 1 (hergeleitet):** DIM1 und DIM2 enthalten s, aber nicht w = dim I. Über F₂ sitzt das Lemma auf W, und s steht in DIM2. Über F₃ braucht man eine untere Schranke für w. Die einzige vorhandene ist die Kernzählung w ≥ 3s − 3n + dim HP₁ ≥ s − 2v (Lean `finrank_HP1_le`, `inner_space_bound`). Allein mit DIM gibt sie nur 29/6 ≈ 4,833 < 165/34. Mit den Lean-Zeilen gibt sie 3303/680 statt 39/8. Für 39/8 bräuchte man w ≥ s, also dim HP₁ ≥ n + 2v (Tabelle in `opus-kubik-fq/lp_steigung-ausgabe.txt`).
+- **Hindernis 2 (nachgerechnet):** Kein exakter ternärer Rang bis m = 80. Die neue Zeile hebt die kleinste zulässige Länge an 13 Stellen von m (erstmals bei m = 28) um eins. Sie erreicht aber nirgends die obere Schranke 5m − ⌊2m/25⌋. Bei (m, r) = (17, 83) überstehen 12 DIM-Profile, darunter das A-Profil (6,0,0,0,1,6,0).
+- **Hindernis 3 (nachgerechnet):** Die Gegenprobe an den acht ternär reduzierbaren Verfahren des Repos ist leer, weil überall s = w = 0 gilt.
+- **Folgerung:** Wer mehr will, braucht eine Schranke für dim HP₁ (oder ρ_H = 3n − dim HP₁) über Brent, so wie ρ_J = 3m − dim S für J. Eine Prosa-Schranke ρ_H ≤ 3B + 2(g + 2d) über ψ gibt 277/57 ≈ 4,8596. Sie hängt an den ε-Budgets aus `chatgpt-restprofile-9-11.md` (3) und ist nicht in Lean.
+- **Runde und Datum:** Auftrag `erkundung/char2-allgemein/auftrag-opus-kubik-fq.md`, 21.12.2026.
