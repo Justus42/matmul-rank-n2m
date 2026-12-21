@@ -48,3 +48,16 @@ Auftrag `auftrag-chatgpt-m17a-rest.md`, Lesestand `c713fda`.
 **Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich `ausgabe.txt` (Tupelfilter 26 → 20 → 8; Koordinatenidentität (4) auf 16 384 Belegungen über F₄). `profile_m17.py` ist bis auf eine Leerzeile am Dateiende gleich der Repo-Datei. Das Programm prüft Zählung und eine Termidentität, nicht die Herleitung.
 
 **Einordnung.** Guter Fortschritt in einer Sitzung. M17a hat jetzt bei u = 2 noch acht Hilfstupel, dazu 30 mit u < 2; M17b (bedingt) und M17c bleiben offen. Gegenlesung der vier M17a-Berichte gebündelt, wenn der Zweig u = 2 zu ist oder hängt.
+
+## Dot: `chatgpt-m17-f2-abschluss.md` mit Prüfer unter `chatgpt-m17-f2-abschluss/` (21.12.2026)
+
+Upload ohne Auftragsdatei, Lesestand `6f1fc4d`.
+
+**Ergebnis (übernommen, ungeprüft).**
+- Lemma: Die drei Fano-Kubiken F_ij(X) = X_i X_j (X_i + X_j) verschwinden auf binären Rang-eins-Faktoren und liefern auf Ω bis auf Stellenfaktoren die Normalen. Ihre W-Multiplikate liegen in S ∩ F^Ω (W P₃ ⊂ J P₁ = S). Daraus 3s − w ≤ u_S ≤ g + 2d.
+- M17a, M17b und M17c verletzen das (6 ≤ 2, 8 ≤ 2, 11 oder 12 ≤ 3) und fallen zugleich, ohne Hilfstupel. Mit B-040 und B-043 folgt R_{F₂}(⟨3,2,17⟩) = 84, bedingt auf die übernommenen Rahmen- und Profileingänge.
+- Ersetzt die drei früheren M17a-Berichte und den bedingten M17b-Ausschluss. Gilt nur für binäre Faktoren, nicht für Charakteristik 2 allgemein.
+
+**Nachgerechnet (Begleitchat).** `schlusspruefer.py` läuft, Ausgabe gleich `schlussausgabe.txt`: Identität (1) über F₄ und F₈ (512 Fälle), Opus-Tupel 124, 72 und 3351, in jeder Zelle untere Schranke größer als obere. Die Identität (1) habe ich zusätzlich von Hand an den vier Fällen geprüft. Das Programm prüft weder die Einbettung W P₃ ⊂ S noch die Normalenskalierung.
+
+**Einordnung.** Falls das trägt, ist es ein neuer exakter Rang über F₂ und ein mögliches allgemeines Werkzeug. Das Argument ist aber auffällig kurz, und es stützt sich auf Opus' ungegengelesenen Profilfilter. Gegenlesung an Fable vergeben (`auftrag-fable-gegenlesung-m17-abschluss.md`), mit einer Gegenprobe des Lemmas an echten binären Verfahren.

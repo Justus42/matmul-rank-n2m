@@ -1,0 +1,18 @@
+Fano-Kubiken, q = 4 : 128 Paare mit Parameter, je drei Koeffizienten
+Fano-Kubiken, q = 8 : 384 Paare mit Parameter, je drei Koeffizienten
+M17a (w,k,L) = (0, 12, 17) Tupel = 22 untere Schranke u_S = 6 obere = 2
+M17a (w,k,L) = (0, 13, 20) Tupel = 22 untere Schranke u_S = 6 obere = 2
+M17a (w,k,L) = (0, 14, 23) Tupel = 24 untere Schranke u_S = 6 obere = 2
+M17a (w,k,L) = (0, 15, 26) Tupel = 56 untere Schranke u_S = 6 obere = 2
+M17a : alte Tupel 124 nach Kubikfilter 0
+M17b (w,k,L) = (1, 12, 17) Tupel = 6 untere Schranke u_S = 8 obere = 2
+M17b (w,k,L) = (1, 12, 18) Tupel = 22 untere Schranke u_S = 8 obere = 2
+M17b (w,k,L) = (1, 13, 20) Tupel = 22 untere Schranke u_S = 8 obere = 2
+M17b (w,k,L) = (1, 13, 21) Tupel = 22 untere Schranke u_S = 8 obere = 2
+M17b : alte Tupel 72 nach Kubikfilter 0
+M17c (w,k,L) = (0, 11, 13) Tupel = 228 untere Schranke u_S = 12 obere = 3
+M17c (w,k,L) = (0, 12, 16) Tupel = 971 untere Schranke u_S = 12 obere = 3
+M17c (w,k,L) = (1, 11, 13) Tupel = 228 untere Schranke u_S = 11 obere = 3
+M17c (w,k,L) = (1, 12, 16) Tupel = 971 untere Schranke u_S = 11 obere = 3
+M17c (w,k,L) = (1, 13, 19) Tupel = 953 untere Schranke u_S = 11 obere = 3
+M17c : alte Tupel 3351 nach Kubikfilter 0
