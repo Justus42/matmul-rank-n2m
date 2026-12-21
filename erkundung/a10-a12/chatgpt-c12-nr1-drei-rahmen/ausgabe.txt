@@ -1,0 +1,25 @@
+h 1 spaces 511 orbits 3
+first nonzero augmented minor bits 6
+h 2 spaces 43435 orbits 17
+h 3 spaces 788035 orbits 95
+h 4 spaces 3309747 orbits 239
+h 5 spaces 3309747 orbits 239
+spaces 65 regular 951 trials 608364 rank 0 compatible 216
+line sizes 72 360 216; raw pairs checked in triples 648
+three 216 excluded by augmented moment 216 left 0
+survivor 0 161 null 1 1
+survivor 0 161 null 1 2
+survivor 0 161 null 2 2
+survivor 1 160 null 2 2
+survivor 1 161 null 1 1
+survivor 160 1 null 2 2
+survivor 160 161 null 1 1
+survivor 161 0 null 0 0
+survivor 161 0 null 0 2
+survivor 161 0 null 2 0
+survivor 161 0 null 2 2
+survivor 161 1 null 0 0
+survivor 161 160 null 0 0
+survivor 161 161 null 0 0
+survivor 161 161 null 1 0
+survivor 161 161 null 1 1

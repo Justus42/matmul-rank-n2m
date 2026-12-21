@@ -760,3 +760,16 @@ Auftrag `auftrag-antigravity-c12-nr7-unterfaelle.md`.
 **Nachgerechnet (Begleitchat).** `check_ii.cpp` und `check_iii.cpp` mit `g++ -O2` übersetzt, `verify_reductions.py` mit Python 3; alle drei Ausgaben zeichengleich mit den abgelegten `.txt`.
 
 **Einordnung.** Nr. 7 Rang 3 ist auf zwei Modelle eingeengt. Das Lemma E ∩ E′ = Q₂ ist kurz und trägt viel; es zuerst gegenlesen. Die Rechnungen ruhen auf den übernommenen Eingängen aus #1818, die ebenfalls noch nicht gegengelesen sind; eine gebündelte Gegenlesung von Nr. 7 und Nr. 8 liegt nahe.
+
+## Dot: `chatgpt-c12-nr1-drei-rahmen.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-c12-nr1-drei-rahmen.md`. Programme unter `chatgpt-c12-nr1-drei-rahmen/`, Lauf in `begleitchat-lauf-c12-nr1-drei-rahmen.txt`.
+
+**Ergebnis (übernommen).**
+- Erweiterter Moment: Erster Moment gibt Σ w_t Q_t(z) = 0, zweiter Moment λ⁻¹F ⊥ Z₄ gibt Σ w_t h_t = 0, mit demselben Gewicht w_t = F_t/λ_t³ ≠ 0. Eine p-Relation wird nicht gebraucht.
+- Der skalare H-Wert ist im projizierten Rahmen sichtbar: h_t = ℓ_z(η_t), mit dem Skalar ℓ_z (ℓ_z(x) = z, ℓ_z(y) = 1), der x + zy annulliert und deshalb in H liegt.
+- Alle 216 Dreierlisten: reine q-Spalten Rang 2, mit der H-Zeile Rang 3; also u_σ = 0 für alle drei Rahmen, damit liefert jeder der mindestens vier Rahmen eine Richtung in G_σ ⊆ ker M, aber dim ker M = 3. Der Teilfall fällt.
+
+**Nachgerechnet (Begleitchat).** `SHA256SUMS` stimmt; `run.sh` (g++ -O3) läuft durch, Ausgabe zeichengleich mit `ausgabe.txt`, Schlusszeile „three 216 excluded by augmented moment 216 left 0“. `zwei-original.cpp` ist gleich `chatgpt-c12-atomreste/zwei.cpp` bis auf zwei abschließende Leerzeilen; die Änderungen stehen in `aenderungen.diff`. Die Abbildung η ↦ {0, z, 1, 1 + z} im Prüfer (`ell`, `form`) entspricht ℓ_z.
+
+**Einordnung.** Damit fällt Nr. 1 mit zwei Einzelatomen vom Grad eins ganz, wenn die beiden neuen Schritte tragen: gleiches Gewicht in beiden Momenten (§1) und ℓ_z ∈ H mit h_t = ℓ_z(η_t) (§2). Genau diese beiden Stellen zuerst gegenlesen; der Schluss auf vier Richtungen in ker M ruht außerdem auf den übernommenen Aussagen „mindestens vier Rahmen im Träger“ und „direkte G_σ“. Offen in Nr. 1: Dreieratom, verschiedene Nullfarben höheren Grades (Auftrag `auftrag-chatgpt-c12-nr1-rest.md`).

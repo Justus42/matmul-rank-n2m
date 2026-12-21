@@ -10932,3 +10932,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Geparkt:** Dots lokale Werkzeuge am Fano-Zweig 28/36 (drei Berichte ohne neuen Ausschluss nach 137 → 111).
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfundsiebzigster Teil: C₁₂ Nr. 1 mit drei aktiven Rahmen
+
+- **Abgelegt (Upload):** Dot `erkundung/a10-a12/chatgpt-c12-nr1-drei-rahmen.md` mit Programmen. Erweiterter Moment mit demselben Gewicht in q-Spalte und skalarem H-Wert; alle 216 Dreierlisten haben Rang 3; der Teilfall gleiche Nullfarbe, drei aktive Rahmen, L₀ ≠ L fällt. Damit Nr. 1 mit zwei Einzelatomen vom Grad eins ganz, vorbehaltlich Gegenlesung.
+- **Nachgerechnet:** `run.sh`, Ausgabe zeichengleich; `zwei-original.cpp` gleich dem abgelegten `zwei.cpp` bis auf Leerzeilen am Ende.
+- **Zurück:** Auftrag `chatgpt-c12-nr1-drei-rahmen`.
+- **Vergeben:** Dot, übrige Teilfälle von Nr. 1 (Dreieratom, verschiedene Nullfarben höheren Grades), `auftrag-chatgpt-c12-nr1-rest.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

@@ -1,0 +1,77 @@
+--- zwei-original.cpp
++++ pruefer.cpp
+@@ -63,6 +63,29 @@
+          freeRows.reduce(outer(a,p)),a,b,d,cross(a,d)+8*cross(b,d),q,p};
+ }
+ 
++long long three=0, excluded=0, left3=0, pairs=0;
++array<long long,4> countn{};
++int mul(int a,int b){int f=0;for(;b;b>>=1,a<<=1)if(b&1)f^=a;return f;}
++int d2(int a,int b,int c,int d){return mul(a,d)^mul(b,c);}
++int d3(const array<int,3>&a,const array<int,3>&b,const array<int,3>&c){
++ return mul(a[0],d2(b[1],b[2],c[1],c[2]))^mul(a[1],d2(b[0],b[2],c[0],c[2]))^mul(a[2],d2(b[0],b[1],c[0],c[1]));
++}
++int form(int t,int x,int y){
++ assert(x&&y&&x!=y);
++ if(!t)return 0;
++ if(t==x)return 2;
++ if(t==y)return 1;
++ assert(t==(x^y)); return 3;
++}
++int ell(int a,int b,int q,int p,int x,int y){
++ int eta=-1;
++ for(int d=1;d<8;d++)for(int t=0;t<4;t++)
++ if(q==(point(d,x)^point(a,t))&&p==(point(d,y)^point(b,t))){
++   assert(eta<0||eta==t); eta=t;
++ }
++ assert(eta>=0); return form(eta,x,y);
++}
++
+ set<array<int,5>> summary;
+ void test(int x,int y){
+  reg++;
+@@ -119,6 +142,33 @@
+        for(auto &line:byline){
+          Basis h;
+          for(auto &kv:line.second)assert(h.add(kv.second));
++         int k=line.second.size();
++         assert(k>=1&&k<=3); ++countn[k];
++         if(k!=3)continue;
++         ++three;
++         assert(nullcol(u)==nullcol(v));
++         array<array<int,3>,16> rows{};
++         int j=0;
++         for(auto &kv:line.second){
++           int a=kv.first&7,b=kv.first>>3;
++           int q=kv.second&32767,p=kv.second>>15;
++           for(int i=0;i<15;i++)rows[i][j]=(q>>i&1)|((p>>i&1)<<1);
++           rows[15][j]=ell(a,b,q,p,x,y);
++           ++j;
++         }
++         for(int s=0;s<3;s++)for(int t=s+1;t<3;t++){
++           bool ok=false;
++           for(int i=0;i<15;i++)for(int j=i+1;j<15;j++)
++             ok|=d2(rows[i][s],rows[i][t],rows[j][s],rows[j][t])!=0;
++           assert(ok);++pairs;
++         }
++         for(int i=0;i<15;i++)for(int j=i+1;j<15;j++)for(int k=j+1;k<15;k++)
++           assert(d3(rows[i],rows[j],rows[k])==0);
++         int witness=0;
++         for(int i=0;i<15;i++)for(int j=i+1;j<15;j++)
++           if(auto f=d3(rows[i],rows[j],rows[15])) witness=f;
++         if(witness){++excluded; if(excluded==1)cout<<"first nonzero augmented minor bits "<<witness<<"\n";}
++         else {++left3; cout<<"survivor triple x,y,normal "<<x<<" "<<y<<" "<<line.first<<"\n";}
+        }
+        summary.insert({M[x],M[y],nullcol(u),nullcol(v),h});
+      }
+@@ -193,5 +243,10 @@
+    prev=reps;
+  }
+  cout<<"spaces "<<spaces<<" regular "<<reg<<" trials "<<trials<<" rank "<<rankpass<<" compatible "<<compatible<<endl;
++ cout<<"line sizes "<<countn[1]<<" "<<countn[2]<<" "<<countn[3]<<"; raw pairs checked in triples "<<pairs<<"\n";
++ cout<<"three "<<three<<" excluded by augmented moment "<<excluded<<" left "<<left3<<"\n";
+  for(auto s:summary)cout<<"survivor "<<s[0]<<" "<<s[1]<<" null "<<s[2]<<" "<<s[3]<<"\n";
+ }
++
++
++
