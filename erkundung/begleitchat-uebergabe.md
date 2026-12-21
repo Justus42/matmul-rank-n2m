@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **844.**, der nächste der **845.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **845.**, der nächste der **846.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -312,3 +312,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **20.12., 23:35:** Auftrag an Neon: Zweig 28/36, die 16 Profile mit K ≤ 4. LOG-Teil 842 (vergeben), nächster der 843.
 - **20.12., 23:45:** Dot M17a-Rest (B + R ≤ 2, bei u = 2 bleiben acht Hilfstupel) abgelegt, nachgelaufen. LOG-Teil 843 (vergeben), nächster der 844.
 - **21.12., 02:45:** Dot binärer Abschluss m = 17 (Kubik-Lemma, behauptet R = 84 über F₂) abgelegt, nachgelaufen; Gegenlesung an Fable vergeben. LOG-Teil 844 (vergeben), nächster der 845.
+- **21.12., 02:55:** Stufe 18: S18-01 gemergt (stufe18 bei 8eb2e64); S18-03 und S18-04 vergeben; S18-05 Sol abgeschickt (openrouter:batch-1797817395-GJueiowYAYEllkJE7RIC), Antwort abholen und wörtlich nach pruefvermerke/openrouter/s18-aussagenabgleich-sol.md. Neon #1776 (K ≤ 4: 12 von 149 Ausgabeprofilen) abgelegt. LOG-Teil 845 (vergeben), nächster der 846.
