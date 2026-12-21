@@ -362,3 +362,13 @@ Auftrag `auftrag-chatgpt-typ-3000.md`. Programme unter `chatgpt-typ-3000/`, Lauf
 **Nachgerechnet (Begleitchat).** `run.sh`: Ausgabe zeichengleich (`capuniv.cpp`, `mark14.py`).
 
 **Einordnung.** Bei m = 14 bleiben 14.2, 14.3, 14.7, 14.8; bei m = 15 dazu der Rest von 15.1. Die Vier-Fall-Argumentation für den Einrelationenfall ist neu und braucht Gegenlesung. Nächster Dot-Auftrag: Typ (4,0,0,1) (`auftrag-chatgpt-typ-4001.md`); Lean: E₁₁ erster Abschnitt (`auftrag-opus-lean-e11.md`).
+
+## Dot: `chatgpt-typ-4001.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-typ-4001.md`. Programme unter `chatgpt-typ-4001/` (die Quellen `capuniv.cpp`, `mark14.py` liegen unter `chatgpt-typ-3000/` und sind dort byte-gleich), Lauf in `begleitchat-lauf-typ-4001.txt`.
+
+**Ergebnis (übernommen).** **14.2 fällt**: Der Ausschluss des straffen 69ers aus `chatgpt-typ-3000.md` §§2–4 braucht n = 3 nicht. **15.2 fällt**: Mit 14.2 und den übrigen Profilen bei 14 gilt S1 bei 15; dann zwei gekoppelte Rang-12-Bedingungen über H₀ (dim HP₁ = 12, markierter Normalenrang 12), ein vollständiger markierter Test (27 203 Dreierräume je großer Rahmenmenge), Rechtsquotienten und ein vollständiger Vierstellen-Lift (96 affine Familien je Datensatz, keine trägt). Nebenbei: Bei diesem Typ ist dim SP₁ = 3m, nicht 3m + 1; die Koszul-Obergrenze wird um eins unterschritten.
+
+**Nachgerechnet (Begleitchat).** `run.sh`: beide Ausgaben gleich den beigelegten Referenzen (typ-3000 und typ-4001), alle 14 Schlusslisten für 15.2 leer.
+
+**Einordnung.** Bei m = 14 bleiben 14.3, 14.7, 14.8; bei m = 15 der Einrelationenrest von 15.1 sowie 15.3, 15.9, 15.10. Hängt an `chatgpt-typ-3000.md` (nicht gegengelesen); Gegenlesung gebündelt mit typ-3000, wenn m = 14 abgeschlossen ist. Dots nächster Auftrag (`erkundung/moonshots/3213-fanokern/auftrag-chatgpt-straffe-kette-13-3.md`) ersetzt die reine Gegenlesung der straffen Kette: Urteil zur Kette, dann Versuch, 13.3 zu schließen.

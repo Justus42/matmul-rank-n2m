@@ -11072,3 +11072,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertachtundachtzigster Teil: 14.2 und 15.2 fallen, Dot auf 13.3
+
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-typ-4001.md` mit Programmen unter `chatgpt-typ-4001/`: 14.2 und 15.2 fallen; bei diesem Typ ist dim SP₁ = 3m.
+- **Nachgerechnet:** Dots `run.sh`, beide Ausgaben gleich den Referenzen; Lauf in `begleitchat-lauf-typ-4001.txt`.
+- **Zurück:** `chatgpt-typ-4001`.
+- **Ersetzt (auf Wunsch von Justus):** Die reine Gegenlesung `chatgpt-gegenlesung-straffe-kette` wird nicht vergeben. **Vergeben:** Dot `chatgpt-straffe-kette-13-3`: Urteil zur straffen Kette, eine gefundene Lücke zuerst schließen, dann 13.3 schließen.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

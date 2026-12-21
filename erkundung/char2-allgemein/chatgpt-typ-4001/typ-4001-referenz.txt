@@ -1,0 +1,16 @@
+15 (11, 8, 10) (9, 8, 9) (1, 2, 3) {'frame': 57, 'small-nullity': 56, 'quotient-class-cap': 4, 'high-nullity': 1, 'high-choices': 27203} []
+15 (11, 8, 10) (9, 8, 9) (1, 2, 4) {'frame': 8, 'small-nullity': 8, 'quotient-class-cap': 1} []
+15 (11, 8, 10) (9, 8, 10) (1, 2, 3) {'frame': 57, 'small-nullity': 56, 'quotient-class-cap': 4, 'high-nullity': 1, 'high-choices': 27203} []
+15 (11, 8, 10) (9, 8, 10) (1, 2, 4) {'frame': 8, 'small-nullity': 8, 'quotient-class-cap': 1} []
+three-group extension (11, 9, 9) 12 {'affine-lift': 96}
+15 (11, 9, 9) (9, 9, 9) (1, 2, 3) {'frame': 57, 'small-nullity': 56, 'quotient-class-cap': 140, 'cut-12-14': 12, 'H-rank-realized': 752, 'high-nullity': 1, 'high-choices': 27203, 'three-groups-complete-lift': 1, 'right-cut-13': 6} []
+15 (11, 9, 9) (9, 9, 9) (1, 2, 4) {'frame': 8, 'small-nullity': 8, 'quotient-class-cap': 2} []
+three-group extension (12, 8, 9) 12 {'affine-lift': 96}
+15 (12, 8, 9) (10, 8, 9) (1, 2, 3) {'frame': 57, 'small-nullity': 56, 'quotient-class-cap': 40, 'six-cosets': 4, 'cut-12-14': 12, 'H-rank-realized': 336, 'high-nullity': 1, 'high-choices': 27203, 'three-groups-complete-lift': 1} []
+15 (12, 8, 9) (10, 8, 9) (1, 2, 4) {'frame': 8, 'small-nullity': 8, 'quotient-class-cap': 4, 'six-cosets': 1} []
+15 (11, 8, 10) (9, 8, 9) (1, 2, 3, 4) {'frame': 3306, 'small-nullity': 474, 'class': 1962, 'normal': 18, 'six-point-saturation': 852} []
+15 (11, 8, 10) (9, 8, 9) (1, 2, 4, 7) {'frame': 3274, 'small-nullity': 152, 'high-nullity': 2, 'high-choices': 54406, 'class': 2304, 'six-point-saturation': 816} []
+15 (11, 8, 10) (9, 8, 10) (1, 2, 3, 4) {'frame': 3306, 'small-nullity': 474, 'class': 1962, 'normal': 18, 'six-point-saturation': 852} []
+15 (11, 8, 10) (9, 8, 10) (1, 2, 4, 7) {'frame': 3274, 'small-nullity': 152, 'quotient-class-cap': 44, 'cut-12-14': 12, 'H-rank-realized': 336, 'high-nullity': 2, 'high-choices': 54406, 'seven-common-scalar': 1, 'class': 2304, 'six-point-saturation': 816} []
+15 (11, 9, 9) (9, 9, 9) (1, 2, 3, 4) {'frame': 3306, 'small-nullity': 474, 'class': 1962, 'normal': 18, 'six-point-saturation': 852} []
+15 (11, 9, 9) (9, 9, 9) (1, 2, 4, 7) {'frame': 3274, 'small-nullity': 152, 'six-cosets': 8, 'quotient-class-cap': 312, 'cut-12-14': 24, 'H-rank-realized': 1504, 'high-nullity': 2, 'high-choices': 54406, 'no-seven-points': 2, 'right-cut-13': 12, 'class': 2304, 'six-point-saturation': 816} []
