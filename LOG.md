@@ -10689,3 +10689,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertfünfundfünfzigster Teil: Auftrag an Fable, Dimensionsformel der H-Stufe
+
+- **Vergeben, Claude Code (Fable, Effort high):** `erkundung/char2-allgemein/auftrag-fable-dimensionsformel-h.md`. Untere Schranke für dim HP₁ in den Profilgrößen, möglichst ohne Annahme an den Körper; Folgen für 1626/335, über F₃ mit Opus' Moore-Lemma und über F₂. Abbruch, wenn keine Schranke λ < 2 gibt. Anlass: Hängestelle in `opus-kubik-fq.md`, §6. Freigabe von Justus im Begleitchat (21.12.2026, 03:45).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
