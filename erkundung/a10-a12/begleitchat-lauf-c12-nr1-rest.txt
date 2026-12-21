@@ -1,0 +1,11 @@
+type 0 trials 2753712 raw passes 288 passes 288 bad lines 0 inert lines 0 counts 0 0 0 0 0 0  surviving seeds 144 lines 144 supports 144 keys 18 same-frame removed 576 support histogram 0,0,144,0,0,0, frame histogram 0,0,0,144,0,0,
+type 1 trials 1705800 raw passes 108 passes 108 bad lines 0 inert lines 0 counts 0 0 0 0 0 0  surviving seeds 36 lines 108 supports 108 keys 9 same-frame removed 864 support histogram 0,0,108,0,0,0, frame histogram 0,0,0,108,0,0,
+size 4 trials 16 initial 0 addone 0 addrequired 0
+size 5 trials 288 initial 0 addone 0 addrequired 0
+size 6 trials 2744 initial 60 addone 0 addrequired 0
+size 7 trials 18392 initial 1112 addone 632 addrequired 0
+Alle vier Ausgaben stimmen.
+
+real	0m17.214s
+user	0m16.575s
+sys	0m0.421s
