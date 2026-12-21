@@ -265,3 +265,18 @@ Auftrag `auftrag-antigravity-zweig-28-36-k4.md`.
 **Nachgerechnet (Begleitchat).** `verify_k4.py` läuft (zwei Sekunden), Ausgabe gleich `verify_k4.txt`.
 
 **Einordnung.** Kleiner Fortschritt: Die starren Fälle sind ausgeschöpft, die Profile mit K ≤ 4 halten. Satz 3 und 4A sind neu und nicht gegengelesen. Der Zweig 28/36 ist damit an einem natürlichen Halt.
+
+## Dot: `chatgpt-3213-modulprofil-13-5.md` (21.12.2026)
+
+Upload von Justus, ohne Auftragsverweis. Prüfer als JavaScript im Anhang des Berichts; ausgeschnitten nach `chatgpt-3213-modulprofil-13-5/pruefer.js`, Lauf in `begleitchat-lauf-modulprofil-13-5.txt`.
+
+**Ergebnis (übernommen).**
+- Profil 13.5 aus Dots Restliste ((v, g, d, e, h*, n, s) = (4, 1, 0, 0, 3, 4, 0)) hat genau drei Blockformen: 24 Paare; 24 Paare plus Einzelterm; 23 Paare plus Dreierblock.
+- Im reinen Paarfall liegt ein hypothetischer 64er in B + T plus genau einer binären Klasse ω; jeder Rahmen trägt höchstens eine Dimension bei. Mit dem Ausschluss der abstrakten 14er-Daten bei Breite 13 (Opus' Abstieg, übernommen) sind mindestens drei unabhängige Rahmenbeiträge nötig.
+- Bei genau 13 defektfreien Klassen: an jeder gepaarten rechten Richtung Rang höchstens eins (Kürzung auf Breite 12 gegen Astras abstrakte Daten).
+- Ein Modell mit 24 Paaren und zwei Rahmen bleibt bei Rang 50 statt 64; das ist eine Kontrolle, kein Ausschluss.
+- Kein Ausschluss von 13.5; die beiden nicht rein gepaarten Formen nicht behandelt. 64 ≤ R ≤ 65 bleibt.
+
+**Nachgerechnet (Begleitchat).** `node pruefer.js` läuft (Exit 0), Werte wie im Anhang: Paarrang 48, defektfreier Rang 49, mit Klasse 50, 16 singuläre Räume, Dimension höchstens zwei.
+
+**Einordnung.** Ein Baustein für m = 13, kein Ausschluss. Dot arbeitet damit an den m = 13-Resten. Die Lean-Restprofile (Auftrag `opus-lean-f2-restprofile`) werden zeigen, ob 13.5 auch dort in der Liste steht.
