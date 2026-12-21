@@ -1,0 +1,50 @@
+Lauf von chatgpt-13-3-kappa-zehn/run.sh in Bereichen (FIRST LAST), JOBS=1, je Block bis zu vier Bereiche nebeneinander.
+Block 1: 17:34:58 bis 17:54:02 UTC; Block 2: 17:53:42 bis 18:20:54 UTC (2026-12-21).
+
+== Block 1
+26-26  EXIT 0 SECONDS 249 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+4-4    EXIT 0 SECONDS 1060 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+13-13  EXIT 0 SECONDS 694 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+14-14  EXIT 0 SECONDS 472 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+9-10   EXIT 0 SECONDS 858 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+12-12  EXIT 0 SECONDS 672 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+== Block 2
+8-8    EXIT 0 SECONDS 1011 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+23-23  EXIT 0 SECONDS 460 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+11-11  EXIT 0 SECONDS 597 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+2-2    EXIT 0 SECONDS 591 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+21-22  EXIT 0 SECONDS 553 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+1-1    EXIT 0 SECONDS 259 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+3-3    EXIT 0 SECONDS 170 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+24-25  EXIT 0 SECONDS 176 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+15-20  EXIT 0 SECONDS 634 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+6-6    EXIT 0 SECONDS 471 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+7-7    EXIT 0 SECONDS 296 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+5-5    EXIT 0 SECONDS 172 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+27-56  EXIT 0 SECONDS 447 | 1 Erfolgszeile | Vollstaendig Brent-gepruefte 64er: 0
+
+== Ausgaben ausserhalb der Bahnzeilen (aus Bereich 1-1):
+Vollstaendig Brent-gepruefte 64er: 0
+Zweiebenen modulo Paarraum: 10795
+Produktspannrang 6: 57
+Omega 0, Y 12: 1
+Omega 3, Y 4: 24
+Omega 3, Y 6: 32
+Maximalzahl aktiver Formen/Defektpaare mit hoechstens vier Y: 7
+Mindestens sieben Paare: 56
+Hoechstens drei Y: Maximum 6 mindestens sieben Paare 0
+  Reiner Rang 3, Nichtnullvektoren der Farben (1, 0, 3): 4
+  Reiner Rang 3, Nichtnullvektoren der Farben (1, 1, 1): 24
+  Reiner Rang 3, Nichtnullvektoren der Farben (1, 3, 0): 4
+  Reiner Rang 3, Nichtnullvektoren der Farben (3, 0, 1): 12
+  Reiner Rang 3, Nichtnullvektoren der Farben (3, 1, 0): 12
+Alle Ausgaben stimmen mit den beigelegten Referenzen überein.
+
+== Diese Ausgaben sind in allen Teillaeufen gleich (Anzahl, md5):
+     19 7371d0d14fc6b8270287a81903107aaa  -
+
+== Zusammengefuehrte Bahnzeilen (lauf-kappa8.txt, lauf-kappa9.txt):
+lauf-kappa8.txt zeichengleich mit referenz/kappa8.txt
+lauf-kappa9.txt zeichengleich mit referenz/kappa9.txt
+Summen raw/lifts/geometry/active/full, s=8: 1406 0 0 0 0
+Summen raw/lifts/geometry/active/full, s=9: 532 0 0 0 0
