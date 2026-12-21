@@ -10785,7 +10785,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Abgelegt (Pull Request 1811, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-m17.md` mit Lean-Paket `erkundung/char2-allgemein/lean/paket-kubik/` und einem Matrixeintrag in `.github/workflows/erkundung-n2n.yml`. `binary_seventeen_rank_zmod_two` (84 ≤ tensorRank (ZMod 2) 3 2 17), `binary_slope` (39m ≤ 8r), Kubik-Lemma als Folgerung aus Lemma F. Actions-Lauf grün.
 - **Abgelegt (Upload):** Dot `erkundung/a10-a12/chatgpt-c12-atomreste.md` mit Prüfern unter `chatgpt-c12-atomreste/`. Nr. 1 mit zwei Einzelatomen Grad eins und gleicher Nullfarbe, Nr. 2 Dreieratom Grad eins fallen.
-- **Nachgerechnet:** Dots `trio`, `zwei`, `grad2.py`, `check-coverage.py`; Ausgaben gleich. Der verteilte Lift nicht vollständig.
+- **Nachgerechnet:** Dots `trio`, `zwei`, `grad2.py`, `check-coverage.py`; Ausgaben gleich. Lift `tl_fast` über alle sechs Shards neu gelaufen: 126/126 Seeds, kein voller Rang, Höchstrang 10; die mitgelieferten Shard-Dateien stammen aus einer anderen Programmfassung.
 - **Zurück:** Auftrag `opus-lean-m17`.
 - **Nachgeführt:** `erkundung/stand.yml` (neu f2-3217-lean-84, c12-atomreste-f2; Hinweis bei f2-steigung-39-8), Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.

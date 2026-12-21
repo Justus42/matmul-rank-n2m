@@ -691,6 +691,6 @@ Upload von Justus, ohne Auftragsverweis.
 - Restliste: Nr. 1 mit Dreieratom und verschiedene Nullfarben in höherem Grad; Nr. 2 Grad zwei; Nr. 7 Rang 3; Nr. 8.
 - **Quellenverweis:** §1 nennt einen „Nr.-1-Bericht §3“ unter `chatgpt-c12-l0-reste.md`; diese Datei gibt es nicht. Gemeint ist vermutlich `chatgpt-c12-restfaelle.md` §1.
 
-**Nachgerechnet (Begleitchat).** `trio`, `zwei`, `grad2.py` laufen, Ausgaben gleich; `check-coverage.py` bestätigt 126/126 Seeds aus den mitgelieferten Lift-Ausgaben. Den Lift selbst (`tl_fast`, verteilt über `shards/` und `finish/`) habe ich nicht vollständig nachgelaufen; Shard 0 von 6 lief bei der Ablage noch.
+**Nachgerechnet (Begleitchat).** `trio`, `zwei`, `grad2.py` laufen, Ausgaben gleich; `check-coverage.py` bestätigt 126/126 Seeds aus den mitgelieferten Lift-Ausgaben. Den Lift `tl_fast i 6` (i = 0 bis 5) habe ich vollständig neu laufen lassen, zusammen etwa drei Minuten: 126/126 Seeds abgeschlossen, kein „FULL RANK“, höchster Ausgaberang 10, höchste Kandidatenzahl 19, wie im Bericht. **Abweichung:** Die mitgelieferten Dateien unter `shards/` passen nicht zum mitgelieferten `tl_fast.cpp`. Shard 0 bricht dort bei Seed 90 ab und zählt mehr vollständige Blätter (etwa 1 454 statt 616 bei Seed 6). Vermutlich stammen sie aus einer früheren Programmfassung. Das Endergebnis ist dasselbe.
 
 **Einordnung.** Weitere Teilfälle von Nr. 1 und 2 sind zu. Fast alles bis auf die Rechnungen ist Prosa und nicht gegengelesen. Der Gesamtrang bleibt 59 oder 60.
