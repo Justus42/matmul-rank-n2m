@@ -746,3 +746,17 @@ Auftrag `auftrag-chatgpt-c12-nr1-luecke.md`.
 **Nachgerechnet (Begleitchat).** `run.sh` (C++ und Python) läuft, Ausgabe gleich.
 
 **Einordnung.** Saubere Klärung mit Teilrücknahme. Nr. 1 ist damit offen in: gleiche Nullfarbe mit drei aktiven Rahmen (Grad eins und, über die Gradsenkung, jeder Grad), Dreieratom, verschiedene Nullfarben höheren Grades.
+
+## Helium, Pull Request 1826: `antigravity-c12-nr7-unterfaelle.md` (21.12.2026)
+
+Auftrag `auftrag-antigravity-c12-nr7-unterfaelle.md`.
+
+**Ergebnis (übernommen).**
+- Für ganz Nr. 7 Rang 3 gilt E ∩ E′ = Q₂, ohne Binaritätsannahme; damit fallen die vier Geraden E′ durch P₀ oder Q₁, und mit der Symmetrie M bleibt o. B. d. A. E′ = Y₁ + Y₂.
+- Unterfall II: SINGLE ganz und TRIPLE in IIa-1, IIa-2 ausgeschlossen (gemeinsamer W₀-Lift mit T₅-Pfadsignatur, Punktdirektheit, Z₄- und Brent-Filter). Offen: IIb TRIPLE.
+- Unterfall III: SINGLE in allen neun Fällen ausgeschlossen, TRIPLE bis auf c_λ = 0, β ∈ {Y₁, Y₀ + Y₁} (ein Modell bis auf M) ausgeschlossen.
+- In beiden offenen Fällen gibt es einen Zeugen der Dimension 20 im W₀-Quotienten. Abbruchregel: kein zweiter Ansatz.
+
+**Nachgerechnet (Begleitchat).** `check_ii.cpp` und `check_iii.cpp` mit `g++ -O2` übersetzt, `verify_reductions.py` mit Python 3; alle drei Ausgaben zeichengleich mit den abgelegten `.txt`.
+
+**Einordnung.** Nr. 7 Rang 3 ist auf zwei Modelle eingeengt. Das Lemma E ∩ E′ = Q₂ ist kurz und trägt viel; es zuerst gegenlesen. Die Rechnungen ruhen auf den übernommenen Eingängen aus #1818, die ebenfalls noch nicht gegengelesen sind; eine gebündelte Gegenlesung von Nr. 7 und Nr. 8 liegt nahe.

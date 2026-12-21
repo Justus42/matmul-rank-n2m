@@ -28,6 +28,8 @@ Zweig `redteam18-lesestand`, Commit `3cd27a04`. Er geht vom Kopf von `stufe18` n
 
 ## Antworten
 
+**Nachtrag (21.12.2026, 08:00):** Antigravity war im Nutzungslimit. Auf Justus' Freigabe lief Helium über die Bridge (`ask_gemini`, angefragtes Modell `gemini-4-helium`, Denkstufe high, sofort statt Batch), mit derselben Anfrage plus der Vorgabe „höchstens acht Funde, die wichtigsten zuerst“. Die Antwort liegt unter `erkundung/stufe18/redteam/gemini/redteam-helium.md`. Die Bridge meldet als Modell `gemini-helium`.
+
 - **Helium:** schreibt seine Antwort selbst nach `erkundung/stufe18/redteam/antigravity/redteam-helium.md` und öffnet einen eigenen Pull Request an `main`.
 - **Fable:** Die Claude-Code-Sitzung ist Prüfer im Sinne von `CLAUDE.md` Regel 1. Sie liest nur Abschnitt 5 von `PROTOKOLL.md` und die fünf Dateien. Antwort nach `erkundung/stufe18/redteam/claude/redteam-fable.md`, Pull Request an `main`.
 - **Sol:** abgeschickt am 21.12.2026 um 07:35, Auftrag `openrouter:batch-1797834916-doPkNmw7xznezOC2yj9m`, Dateien mit `ref` `3cd27a04` (zusammen 58 995 Zeichen). Der Begleitchat legt die Antwort wörtlich unter `erkundung/stufe18/redteam/openrouter/redteam-sol.md` ab, mit Modell, Zeit, Kosten und Auftrags-ID.

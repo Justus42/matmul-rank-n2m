@@ -266,3 +266,13 @@ Auftrag `auftrag-opus-lean-f2-restprofile.md`, Lesestand `f244931`.
 **Nachgeprüft (Begleitchat).** Actions-Lauf am Pull Request grün für alle vier Pakete.
 
 **Einordnung.** Die binären Lücken sind jetzt in Lean genau benannt: m = 10 hängt nur an A₁₀, m = 11 an A₁₁ und E₁₁, m = 12 an A₁₂ und C₁₂. Für A₁₀, A₁₁, A₁₂ gibt es die gegengelesene Prosa (Fables straffer Weg, Astra); sie in Lean zu bringen ist der nächste Schritt.
+
+## Opus, Pull Request 1828: `opus-lean-a10.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-a10.md`. Abbruch nach der Abbruchregel; das Ziel 50 ≤ tensorRank (ZMod 2) 3 2 10 ohne Zusatzannahme ist nicht erreicht.
+
+**Ergebnis (übernommen).** Paket `paket-a10` (vier Module): Fano-Kern mit `decide +kernel`, minimale Relationen haben mindestens acht Stellen, keine zwei Relationen bei höchstens elf Rang-zwei-Stellen, (S) aus S1 mit Punktdirektheit, Wörterbuch für `BilinearAlgorithm (ZMod 2) 3 2 m r` und `ten_rank_of_openA10`. Offen bleibt `∀ alg, OpenA10 alg`, das sind Fables Schritte K3 bis K7 (Rahmenbrücke, Gestalt straffer Verfahren, Lemma S, Punktdirektheit, R1 und (L)).
+
+**Geprüft am Pull Request (Begleitchat).** Actions am Kopf `6b8fe6bc`: alle fünf Pakete grün, darunter `paket-a10`. Workflow: ein neuer Matrixeintrag und zwei Pfade.
+
+**Einordnung.** Der lineare und kombinatorische Schluss von Fables Weg steht in Lean; der eigentliche Brocken (K3 bis K7) ist benannt. Ein Folgeauftrag sollte genau dort ansetzen, möglichst getrennt nach K3/K4 und K5 bis K7.

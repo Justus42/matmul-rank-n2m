@@ -1,0 +1,42 @@
+[OK] x^31 + x^3 + 1 is irreducible over F2 (Rabin test, prime degree 31).
+
+=== Subcase IIa orbits (E'=Y1+Y2, p=(E',0,0)) ===
+  r4=(0, 0, 1) s=((0, 0, 0), (0, 0, 0), (0, 1, 0)): R(P)=0 at [(1, 0, 0)] -> DEAD
+  r4=(0, 0, 1) s=((0, 0, 0), (1, 0, 0), (0, 1, 0)): R(P)=0 at [] -> KEEP
+  r4=(1, 0, 1) s=((0, 0, 0), (0, 0, 0), (1, 1, 0)): R(P)=0 at [(1, 1, 1)] -> DEAD
+  r4=(1, 0, 1) s=((0, 0, 0), (1, 0, 0), (0, 1, 0)): R(P)=0 at [] -> KEEP
+
+=== Subcase IIa SINGLE Sigma_5 supp(U) normal check ===
+  r4=(0, 0, 1): surviving (ell_t0, kf) = ['st,u']
+  r4=(1, 0, 1): surviving (ell_t0, kf) = ['st,0']
+
+=== Subcase IIb classification (r4 = E' = Y1+Y2) ===
+  rk(p|_E')=2 pairs (u1,u2,v1,v2): [('s=0', 42), ('s=p', 42)]
+  rk(p|_E')=1 swapped supp(U) frames: 0
+
+=== Subcase IIb SINGLE Sigma_5 + rk(Z4) check ===
+  IIb s,0 : C1=2, C2=4, rk(Z4)=11
+  IIb s,u : C1=2, C2=4, rk(Z4)=11
+  IIb t,0 : C1=4, C2=4, rk(Z4)=12
+  IIb t,u : C1=0, C2=4, rk(Z4)=11
+  IIb st,0: C1=2, C2=4, rk(Z4)=11
+  IIb st,u: C1=2, C2=4, rk(Z4)=11
+
+=== Subcase III (r_E=2, E'=Y1+Y2) classification ===
+  C1 a=(1, 0, 0) b=(0, 0, 1) E'=(0, 1): h4' in ['1+z', 'z']
+  C1 a=(1, 1, 1) b=(0, 0, 1) E'=(0, 1): h4' in ['1+z', 'z']
+  C2 a=(0, 1, 0) b=(1, 0, 0) E'=(1, 0): h4' in ['0', '1']
+  C2 a=(0, 1, 0) b=(1, 1, 0) E'=(1, 1): h4' in ['0', '1']
+  C2 a=(0, 1, 0) b=(1, 0, 1) E'=(1, 1): h4' in ['0', '1']
+  C2 a=(0, 1, 0) b=(1, 1, 1) E'=(1, 0): h4' in ['0', '1']
+  C2 a=(0, 0, 1) b=(1, 0, 0) E'=(1, 0): h4' in ['0', '1']
+  C2 a=(0, 0, 1) b=(1, 1, 0) E'=(1, 1): h4' in ['0', '1']
+  C2 a=(0, 0, 1) b=(1, 0, 1) E'=(1, 1): h4' in ['0', '1']
+  C2 a=(0, 0, 1) b=(1, 1, 1) E'=(1, 0): h4' in ['0', '1']
+  SINGLE survivor: c=0 b=Y0    vals=((1, 0, 0), (0, 1, 0), (0, 0, 1)) ok_ells=['st,0', 'st,u']
+  SINGLE survivor: c=0 b=Y1    vals=((1, 0, 0), (0, 1, 0), (0, 0, 1)) ok_ells=['st,0', 'st,u']
+  SINGLE survivor: c=0 b=Y0+Y1 vals=((1, 0, 0), (0, 1, 0), (0, 0, 1)) ok_ells=['st,0', 'st,u']
+  SINGLE survivor: c=1 b=Y0    vals=((1, 0, 0), (0, 1, 0), (0, 0, 1)) ok_ells=['t,0']
+  SINGLE survivor: c=1 b=Y1    vals=((1, 0, 0), (0, 1, 0), (0, 0, 1)) ok_ells=['t,0']
+  SINGLE survivor: c=1 b=Y0+Y1 vals=((1, 0, 0), (0, 1, 0), (0, 0, 1)) ok_ells=['t,0']
+  Summary (with rk(s')=3): triple_models=6, single_cases=9

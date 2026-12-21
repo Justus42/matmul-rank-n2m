@@ -1,0 +1,11 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für .github/workflows/erkundung-n2n.yml (Matrixeintrag paket-a10).
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Auftrag: erkundung/char2-allgemein/auftrag-opus-lean-a10.md.
+# Bericht: erkundung/char2-allgemein/opus-lean-a10.md.
+
+char2-allgemein/lean/paket-a10/A10Fano.lean
+char2-allgemein/lean/paket-a10/A10Tail.lean
+char2-allgemein/lean/paket-a10/A10Lower.lean
+char2-allgemein/lean/paket-a10/A10Dict.lean
