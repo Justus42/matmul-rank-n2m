@@ -11050,3 +11050,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Entscheidung (Vorschlag Begleitchat, Justus 14:15):** Fable arbeitet weiter und bekommt Dots Ergebnis nachgereicht; nach der Schranke bleibt bei m = 13 nur 13.3. Dots Auftrag zum Typ (4,0,1,0) wird nicht gestartet (`abgelegt`), stattdessen der straffe Typ (3,0,0,0) bei m = 14 und 15 (`auftrag-chatgpt-typ-3000.md`), damit nichts doppelt bearbeitet wird.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsechsundachtzigster Teil: 2g ≤ d + e gegengelesen, 14.1 fällt, A₁₁ in Lean
+
+- **Abgelegt (Pull Request 1865, enthalten):** Opus `erkundung/char2-allgemein/opus-gegenlesung-frobenius-koszul.md`: die Schranke 2g ≤ d + e trägt, keine Lücke.
+- **Abgelegt (Pull Request 1864, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-m11-rest.md` mit `paket-m11-rest`: A₁₁ in Lean ausgeschlossen; 55 ≤ R_F₂(⟨3,2,11⟩) hängt nur noch an E₁₁. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-typ-3000.md` mit Programmen: 14.1 fällt; bei 15.1 bleibt der Einrelationenfall.
+- **Nachgerechnet:** Dots `run.sh`; Opus' `kern_mu.py` und `profile_dim.py`; Ausgaben gleich. `omega_cpsat.py` (OR-Tools) nicht nachgelaufen. Alle zehn Erkundungspakete bauen in Actions.
+- **Zurück:** `chatgpt-typ-3000`, `opus-lean-m11-rest`, `opus-gegenlesung-frobenius-koszul`.
+- **Vergeben:** Opus `opus-lean-e11`; Dot `chatgpt-typ-4001`.
+- **Nachgeführt:** `erkundung/stand.yml` (2g ≤ d + e gegengelesen), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

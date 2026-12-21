@@ -1,0 +1,37 @@
+rows parsed 39
+13 (3, 0, 0, 0, 5, 3, 0) upper 39 lower 39 survives ['13.1'] K39
+13 (4, 0, 0, 1, 2, 4, 0) upper 40 lower 39 survives ['13.2'] K39
+13 (4, 0, 1, 0, 2, 4, 0) upper 40 lower 39 survives ['13.3'] Rest
+13 (4, 1, 0, 0, 3, 4, 0) upper 37 lower 39 EXCLUDED ['13.5'] Rest
+13 (5, 1, 0, 1, 0, 5, 0) upper 38 lower 39 EXCLUDED [] not in table
+13 (5, 1, 1, 0, 0, 5, 0) upper 38 lower 39 EXCLUDED ['13.7'] Rest
+13 (5, 2, 0, 0, 1, 5, 0) upper 35 lower 39 EXCLUDED [] not in table
+14 (3, 0, 0, 0, 6, 3, 0) upper 42 lower 42 survives ['14.1'] Rest
+14 (4, 0, 0, 1, 3, 4, 0) upper 43 lower 42 survives ['14.2'] Rest
+14 (5, 0, 0, 2, 0, 5, 0) upper 44 lower 42 survives [] not in table
+14 (4, 0, 1, 0, 3, 4, 0) upper 43 lower 42 survives ['14.3'] Rest
+14 (5, 0, 1, 1, 0, 5, 0) upper 44 lower 42 survives ['14.7'] Rest
+14 (5, 0, 2, 0, 0, 5, 0) upper 44 lower 42 survives ['14.8'] Rest
+14 (4, 1, 0, 0, 4, 4, 0) upper 40 lower 42 EXCLUDED ['14.5'] Rest
+14 (5, 1, 0, 1, 1, 5, 0) upper 41 lower 42 EXCLUDED [] not in table
+14 (5, 1, 1, 0, 1, 5, 0) upper 41 lower 42 EXCLUDED ['14.9'] Rest
+14 (5, 2, 0, 0, 2, 5, 0) upper 38 lower 42 EXCLUDED [] not in table
+14 (6, 3, 0, 0, 0, 6, 0) upper 36 lower 42 EXCLUDED [] not in table
+15 (3, 0, 0, 0, 7, 3, 0) upper 45 lower 45 survives ['15.1'] Rest
+15 (4, 0, 0, 1, 4, 4, 0) upper 46 lower 45 survives ['15.2'] Rest
+15 (5, 0, 0, 2, 1, 5, 0) upper 47 lower 45 survives ['15.8'] Q0
+15 (4, 0, 1, 0, 4, 4, 0) upper 46 lower 45 survives ['15.3'] Rest
+15 (5, 0, 1, 1, 1, 5, 0) upper 47 lower 45 survives ['15.9'] Rest
+15 (5, 0, 2, 0, 1, 5, 0) upper 47 lower 45 survives ['15.10'] Rest
+15 (4, 1, 0, 0, 5, 4, 0) upper 43 lower 45 EXCLUDED ['15.6'] Rest
+15 (5, 1, 0, 1, 2, 5, 0) upper 44 lower 45 EXCLUDED ['15.11'] Q0
+15 (5, 1, 1, 0, 2, 5, 0) upper 44 lower 45 EXCLUDED ['15.12'] Rest
+15 (5, 2, 0, 0, 3, 5, 0) upper 41 lower 45 EXCLUDED ['15.15'] Q0
+15 (6, 2, 0, 1, 0, 6, 0) upper 42 lower 45 EXCLUDED [] not in table
+15 (6, 2, 1, 0, 0, 6, 0) upper 42 lower 45 EXCLUDED ['15.17'] Rest
+15 (6, 3, 0, 0, 1, 6, 0) upper 39 lower 45 EXCLUDED [] not in table
+Rest rows excluded by 2g<=d+e: ['13.5', '13.7', '14.5', '14.9', '15.6', '15.12', '15.17']
+12 remaining Rest rows: ['12.3']
+13 remaining Rest rows: ['13.3']
+14 remaining Rest rows: ['14.1', '14.2', '14.3', '14.7', '14.8']
+15 remaining Rest rows: ['15.1', '15.2', '15.3', '15.9', '15.10']

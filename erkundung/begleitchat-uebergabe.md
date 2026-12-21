@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **885.**, der nächste der **886.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **886.**, der nächste der **887.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -359,3 +359,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 15:15:** Opus #1859: 50 ≤ R_F₂(⟨3,2,10⟩) in Lean (Erkundung). Opus #1860: C₁₂-Eingänge tragen. Dot m = 19 straffes Profil fällt. Vergeben: Opus Lean m = 11 Rest. LOG-Teil 883 (vergeben), nächster der 884.
 - **21.12., 15:30:** Dot 2g ≤ d + e: alle g = 1-Profile bei m = 13–15 fallen, m = 13 nur 13.3. Vergeben: Opus Gegenlesung, Dot Typ (4,0,1,0). Fable m = 13 zurückgestellt. LOG-Teil 884 (vergeben), nächster der 885.
 - **21.12., 15:45:** Fable m = 13 läuft (Hinweis auf 2g ≤ d + e nachgereicht); Dot statt (4,0,1,0) auf straffen Typ (3,0,0,0) bei m = 14/15. LOG-Teil 885 (vergeben), nächster der 886.
+- **21.12., 16:00:** Opus #1865 (2g ≤ d + e trägt), Opus #1864 (A₁₁ in Lean, nur E₁₁ offen), Dot Typ 3000 (14.1 fällt) abgelegt. Vergeben: Opus Lean E₁₁, Dot Typ (4,0,0,1). LOG-Teil 886 (vergeben), nächster der 887.

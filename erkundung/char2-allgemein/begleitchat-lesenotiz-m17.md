@@ -336,3 +336,29 @@ Upload von Justus. Programme unter `chatgpt-m15-frobenius-koszul/`, Lauf in `beg
 **Nachgerechnet (Begleitchat).** `run.sh`: Ausgabe zeichengleich (Profiltabelle, vollständige Aufzählung der vier Fenster, Quotientenzeugen). Die übernommenen Programme und Startdaten sind byte-gleich mit `erkundung/moonshots/3215-binaer/fenster-pruefer/`; neu sind `profilecheck.py`, `omegainput.py`, `2.11.kill`, `2.4.kill`.
 
 **Einordnung.** Wenn die Schranke trägt, ist das ein großer, kurzer Schritt: g = 0 überall, m = 13 bis auf 13.3. Die Profiltypen wiederholen sich bei m = 14 und 15: (3,0,0,0), (4,0,0,1), (4,0,1,0), (5,0,1,1), (5,0,2,0). Gegenlesung an Opus (`auftrag-opus-gegenlesung-frobenius-koszul.md`); nächster Dot-Auftrag: Typ (4,0,1,0) einheitlich (`auftrag-chatgpt-typ-4010.md`).
+
+## Opus, Pull Request 1865: `opus-gegenlesung-frobenius-koszul.md` (21.12.2026)
+
+Auftrag `auftrag-opus-gegenlesung-frobenius-koszul.md`.
+
+**Ergebnis (übernommen).** Die Schranke **2g ≤ d + e trägt**, keine Lücke, nichts falsch; die Kernbestimmung von μ ist richtig und charakteristikfrei (dim ker μ = n exakt, mit Skript). Präzisierungen: Fundstelle von Lemma F ist §1.1–§2.2 (F4, κ ≠ 0); der Rest bei m = 13 hängt außer an der Schranke an K39 (13.1, 13.2); eine Teilungleichung für 16 ≤ |Ω| ≤ 24 in §3 steht so nicht in der Quelle, das Ergebnis bleibt. Die vier Fenster sind mit einem unabhängigen Löser nachgerechnet.
+
+**Nachgerechnet (Begleitchat).** `kern_mu.py` (fester Zufallssamen) und `profile_dim.py`: Ausgaben gleich. `omega_cpsat.py` braucht OR-Tools und ist nicht nachgelaufen.
+
+## Opus, Pull Request 1864: `opus-lean-m11-rest.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-m11-rest.md`. Ziel nicht ganz erreicht.
+
+**Ergebnis (übernommen).** `eleven_not_A11` und `eleven_rank_of_noE11`: 55 ≤ tensorRank (ZMod 2) 3 2 11, sobald E₁₁ an der Länge 54 ausgeschlossen ist; Astras Ausnahmefall r = (9,6,6) mitbewiesen, über eine neue Defektschranke 3e_c + 2w_c ≤ 2r_c. Offen ist nur `NoProfile11 (ZMod 2) profileE11`; dafür fehlen in Lean zuerst die Räume des bewegten Rahmens mit Dimensionen.
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle zehn Pakete grün, darunter `paket-m11-rest`. Workflow: ein Matrixeintrag.
+
+## Dot: `chatgpt-typ-3000.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-typ-3000.md`. Programme unter `chatgpt-typ-3000/`, Lauf in `begleitchat-lauf-typ-3000.txt`.
+
+**Ergebnis (übernommen).** Schnittstabilität: Eine kritische Rechtskürzung eines straffen Verfahrens bleibt straff, wenn das Ziel g = 0 hat; damit S1 bei m = 14 ohne den Rang 65 vorauszusetzen. Zwei Verstärkungen von Fables Relationstest (Punktüberschuss höchstens eins, b ∈ {1, 2}). **14.1 fällt** (Zweirelationenfall an Kapazität 14 statt 15; Einrelationenfall in vier Fortsetzungswidersprüchen). Bei **15.1** fällt der Zweirelationenfall (alle 24 444 markierten Datensätze mit Klassenrang 15 statt 16); der Einrelationenfall mit einer Ausnahmefarbe bleibt offen.
+
+**Nachgerechnet (Begleitchat).** `run.sh`: Ausgabe zeichengleich (`capuniv.cpp`, `mark14.py`).
+
+**Einordnung.** Bei m = 14 bleiben 14.2, 14.3, 14.7, 14.8; bei m = 15 dazu der Rest von 15.1. Die Vier-Fall-Argumentation für den Einrelationenfall ist neu und braucht Gegenlesung. Nächster Dot-Auftrag: Typ (4,0,0,1) (`auftrag-chatgpt-typ-4001.md`); Lean: E₁₁ erster Abschnitt (`auftrag-opus-lean-e11.md`).
