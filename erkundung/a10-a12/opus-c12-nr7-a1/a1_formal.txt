@@ -1,0 +1,7 @@
+(1) rank of (m) -> q on the 6 generators: 5 (expected 5)
+    X2^2 outside the image: True
+    X0*X1 + X1*X0 = 0 (kernel (X1, X0, 0)): True
+(2) X1X2 in X0 P1: False
+(2) X1^2 in X0 P1: False
+(3) system for (x+y, w'): rank 2, augmented rank 3 -> inconsistent, c != 0
+(4) dim X0 P1 = 3, dim(X0 P1 + image) = 5; X0 P1 is inside the image: True
