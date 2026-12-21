@@ -11128,3 +11128,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertdreiundneunzigster Teil: π′ = 1 von 13.3 fällt, CrossY als letzter Eingang für k = 10
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-kappa-zehn.md` mit Programmen: die zwei letzten Zeilen bei π′ = 1 fallen, damit π′ = 1 ganz; bei π′ = 2 fallen vier von acht Randzeilen.
+- **Abgelegt (Pull Request 1882, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-e11-k-zehn.md` mit `paket-e11-k-zehn`: Ausschluss von (10, 18, 2) auf `CrossY` zurückgeführt. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Nachgerechnet:** Dots `run.sh` nur als Stichprobe (Bahnen 22, 53 bis 55 beider Zeilen, `decode.py`, `pi2.py`), gleich den Referenzen; der volle Lauf dauert mehrere Stunden und geht in die Gegenlesung. Actions am Pull Request 1882: alle vierzehn Erkundungspakete grün.
+- **Zurück:** `chatgpt-13-3-kappa-zehn`, `opus-lean-e11-k-zehn`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-zwei`; Opus `opus-lean-e11-crossy`. **Abgelegt:** `gegenlesung-13-3-pi-eins` (Modell wählt Justus).
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

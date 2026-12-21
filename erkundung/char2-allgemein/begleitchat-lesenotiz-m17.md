@@ -402,3 +402,13 @@ Auftrag `auftrag-opus-lean-e11-kubik.md`. Ziel teilweise erreicht.
 **Geprüft am Pull Request (Begleitchat).** Actions: alle dreizehn Pakete grün, darunter `paket-e11-kubik`. Workflow: ein Matrixeintrag samt Pfaden.
 
 **Folgeauftrag:** `auftrag-opus-lean-e11-k-zehn.md`.
+
+## Opus, Pull Request 1882: `opus-lean-e11-k-zehn.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-e11-k-zehn.md`. Ziel teilweise erreicht.
+
+**Ergebnis (übernommen).** Neues Paket `paket-e11-k-zehn`: Der Ausschluss von (k, L, u) = (10, 18, 2) ist auf die Aussage `CrossY M` zurückgeführt (Fehlertripel verschwinden, ℓ₀ = 0, Syzygien in S³ sind a × j, `e11_k11_of_crossY`); auf Y ist a(t) ein binärer Punkt. `CrossY` selbst (Astra §3, zweiter und dritter Absatz) ist offen, §4 nicht begonnen.
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle vierzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
+
+**Folgeauftrag:** `auftrag-opus-lean-e11-crossy.md`.
