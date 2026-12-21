@@ -858,3 +858,13 @@ Auftrag `auftrag-gegenlesung-c12-nr2-nr7.md`. Gegenprüfer unter `gegenlesung-c1
 **Nachgerechnet (Begleitchat).** `run.sh`: „both outputs reproduced“.
 
 **Einordnung.** C₁₂ ist damit über F₂ ganz ausgeschlossen und gegengelesen, bedingt auf die Rahmeneingänge. Mit A₁₂ (gegengelesen) steht R_{F₂}(⟨3,2,12⟩) = 60 in Prosa, unter diesen Eingängen. Nächste Schritte: Gegenlesung der Eingänge und Nachbau der Grad-eins-Lifts (`auftrag-opus-c12-eingaenge.md`).
+
+## Opus, Pull Request 1860: `opus-c12-eingaenge.md` (21.12.2026)
+
+Auftrag `auftrag-opus-c12-eingaenge.md`. Programme unter `opus-c12-eingaenge/`.
+
+**Ergebnis (übernommen).** Die Rahmeneingänge halten: E₁₁-Hebel §3 bei (11, 20) und (11, 21), §5 bei (12, 23), Restfälle §1 und §2: trägt oder trägt mit Präzisierung. Die Budgets in §3 brauchen nur Dimensionsschranken, nicht den Erzeugungssatz. Nachbau von Nr. 2 Grad eins nur zur Hälfte: Projektionsstufe für ⟨160, 1⟩ mit gleichen Überlebenden; den exakten Lift konnte Opus nicht nachbauen (Aufwand ~3·10¹⁰ Knoten), Dreieratom nicht begonnen. **Die beiden Ein-Programm-Stellen bleiben.** Fables Frage: Bei ⟨160, 1⟩ entscheidet der Büschelteil V ⊗ X′, nicht Normalenspalten oder binäre H-Kanäle.
+
+**Nachgerechnet (Begleitchat).** `run.sh`: „outputs identical“ (die Liftmessung bricht wie vorgesehen nach 60 Sekunden ab).
+
+**Einordnung.** C₁₂ ruht damit auf gegengelesenen Eingängen; offen als Belastbarkeitsfrage bleiben nur die zwei Suchprogramme zu Nr. 2 Grad eins (`lift.cpp`, `tl_fast.cpp`). Opus' Teil 2 schlägt einen kleineren Nachbau über den Büschelteil vor.
