@@ -10638,3 +10638,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertneunundvierzigster Teil: Gegenlesung der Eingänge bei m = 17 (Helium); Auftrag an Dot zu m = 12 bis 15
+
+- **Abgelegt:** Helium (Pull Request 1784, enthalten) `erkundung/char2-allgemein/antigravity-gegenlesung-m17-eingaenge.md`. Keine Lücke; alle vier Eingänge tragen, drei mit Präzisierung (Hasse-Ableitung für σ ≤ d + p in Charakteristik 2, c_λ ≠ 0 auf Ω, L1 mit Θ-Injektivität auf ganz J³); Nebenbefund zu `SHARP = True` in Fables Programm.
+- **Marke:** `f2-3217-kubik` in `erkundung/stand.yml` zusätzlich von Helium gelesen.
+- **Vergeben, ChatGPT (Dot):** `erkundung/char2-allgemein/auftrag-chatgpt-f2-kubik-m12-15.md`. Restlisten bei m = 12 bis 15 nach Kubik-Lemma, dann Angriff auf den kürzesten Rest.
+- **Zurück:** Auftrag `antigravity-gegenlesung-m17-eingaenge`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

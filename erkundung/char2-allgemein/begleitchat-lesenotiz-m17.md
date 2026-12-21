@@ -94,3 +94,20 @@ Auftrag `auftrag-chatgpt-steigung-39-8.md`, Lesestand `ea80ea4`.
 **Nachgerechnet (Begleitchat).** `profil39.py` läuft, Ausgabe gleich `ausgabe.txt` (4 970 153 DIM-Profile bis m = 60, kein Gegenprofil, Zertifikatskoeffizienten geprüft). Die beiden Identitäten in §3 habe ich von Hand nachgerechnet: 8x − 3m = 40r − 195m = 5(8r − 39m), und 2/5 von 10g + 15d + 15e + 5h* − 5s ist 3g + 4d + 6e + 2h* + (g + 2d − 2s).
 
 **Einordnung.** Sobald das Kubik-Lemma steht, ist die Steigung 39/8 eine Zeile Arithmetik. Sie hängt an denselben Prosa-Eingängen wie m = 17 (u_S ≤ d + q, q ≤ g + d), die Helium gerade gegenliest. Die Gleichheitsprofile (m durch 8 teilbar, s = g = d = e = h* = 0) sind nur Profilarithmetik; bei m = 8 ist der binäre Rang 40, nicht 39.
+
+## Helium (Antigravity), Pull Request 1784: `antigravity-gegenlesung-m17-eingaenge.md` (21.12.2026)
+
+Auftrag `auftrag-antigravity-gegenlesung-m17-eingaenge.md`.
+
+**Urteil (übernommen).** Keine Lücke. Alle vier Eingänge tragen, drei mit Präzisierung.
+- q ≤ g + d: trägt; die in `pruefung-chatgpt-omega-defekt.md` offene Inklusion P(cS) ⊆ P(aC) ist jetzt geschlossen. Charakteristikfrei. In Lean `omega_projection_bound` (verlangt `[Infinite K]`, bei F = k(z) erfüllt).
+- ε ≤ g + 2d, σ ≤ d + p, B + R ≤ ε + σ: tragen. **Wichtig für F₂:** σ ≤ d + p braucht in Charakteristik 2 die zweite Hasse-Ableitung (`SlopeHasse.lean`); die Herleitung in `uebergabe-chatgpt.md` §5.4 teilt durch 2. B + R ≤ ε + σ braucht c_λ ≠ 0 auf Ω (ausdrücklich nennen).
+- L1: trägt; braucht K^r = K′ ⊕ Θ(J³) und Θ-Injektivität auf ganz J³.
+- Fables Profilarithmetik: trägt, mit eigenem Skript nachgerechnet (nicht abgelegt).
+- Keiner der Eingänge braucht F₂, Charakteristik 2 oder FE; F₂ steckt nur im Kubik-Lemma.
+- Die Lean-Dateien der Pakete 1, 11, 13, 14 und 16 sind zeichengleich mit `lean/YangBounds/`, die Eingänge liegen also schon im Hauptbaum.
+- Nebenbefund: `profil_kubik.py` mit `SHARP = True` ist bei s = 3, w = 1 um eins zu scharf (8 statt 9); für m = 17 ohne Folgen, für spätere Rechnungen mit der scharfen Form zu beachten.
+
+**Was sich ergibt (vermutet, Helium).** Bei g = d = 0 eine kürzere Kette ohne B, R, σ und FE; eine Lean-Fassung des m = 17-Abschlusses braucht im Wesentlichen nur das Kubik-Lemma und die Rahmenbrücke für binäre Faktoren.
+
+**Einordnung.** Damit ist die ganze Kette zu R_{F₂}(⟨3,2,17⟩) = 84 und zur binären Steigung 39/8 einmal gegengelesen (Kubik-Lemma von Fable, Eingänge von Helium). Lean wäre machbar: Die Eingänge liegen im Hauptbaum, neu wären das Kubik-Lemma und die Rahmenbrücke.
