@@ -382,3 +382,13 @@ Auftrag `auftrag-opus-lean-e11.md`. Ziel teilweise erreicht.
 **Geprüft am Pull Request (Begleitchat).** Actions: alle elf Pakete grün, darunter `paket-e11`. Workflow: ein Matrixeintrag samt Pfaden.
 
 **Folgeauftrag:** `auftrag-opus-lean-e11-bruecke.md`.
+
+## Opus, Pull Request 1873: `opus-lean-e11-bruecke.md` (21.12.2026)
+
+Auftrag `auftrag-opus-lean-e11-bruecke.md`. Ziel teilweise erreicht.
+
+**Ergebnis (übernommen).** Neues Paket `paket-e11-bruecke` (baut über die Bauliste `paket-e11`, `paket-lemma-f`, `paket-kubik`, `paket-f2-rest` und `M11Reduce.lean` byte-gleich mit). Brücke: die abstrakten Räume sind die Rahmenräume des Hauptbaums (subP1, f0N, V0, HP2, J30; bei g = 0 auch K′ = JP₁, K″ = SP₁). `e11_data`: dim J = 11, dim S = 21, dim C = 34, dim H = 4, dim T = 12, kein h ≠ 0 mit P₁h ⊆ H, K35a. Astras Kubikbudget (a), (b), (d), (e); von (c) nur die binäre Normalenidentität. `e11_frame_k11`. Offen: (c) im Rahmen, u ≤ 2, Astra §§3–7, ChatGPTs vier Schritte.
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle zwölf Pakete grün, darunter `paket-e11-bruecke`. Workflow: ein Matrixeintrag samt Pfaden.
+
+**Folgeauftrag:** `auftrag-opus-lean-e11-kubik.md`.

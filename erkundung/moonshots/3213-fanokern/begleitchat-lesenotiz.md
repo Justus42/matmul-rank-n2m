@@ -410,3 +410,13 @@ Auftrag `auftrag-chatgpt-straffe-kette-13-3.md` mit Nachtrag. Programme unter `c
 **Einordnung.** Teil 2 ist neue Arbeit und nicht gegengelesen; Gegenlesung gebündelt, wenn 13.3 entschieden oder festgefahren ist. Nächster Dot-Auftrag: `auftrag-chatgpt-13-3-pi-eins.md` (π′ = 1 ganz).
 
 **Hinweis Dots zur Nachbarliteratur (über Justus, 21.12.2026, übernommen, nicht nachgeprüft).** Lao et al. (arXiv 2606.14205v2, §4) lesen Koeffizienten von Rang-eins-Zerlegungen als Codewörter; daraus ein Griesmer-Prüfstein für die fünf aktiven Produkte bei π′ = 1, κ₀ = 11 (in den Folgeauftrag aufgenommen). Die Stabilisatorrang-Arbeit (arXiv 2612.22763) gibt mit ihrem komplexen Approximationsrang keine Schranke für den exakten Rang über F₂.
+
+## Dot: `chatgpt-13-3-pi-eins.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-13-3-pi-eins.md`. Programme unter `chatgpt-13-3-pi-eins/`, Lauf in `begleitchat-lauf-13-3-pi-eins.txt`.
+
+**Ergebnis (übernommen).** Bei π′ = 1 im Zweig g = 0, θ ≥ 1 von 13.3: **θ = 2 fällt** (Querkanal und binäre Punktkapazität), **κ₀ ≤ 8 fällt**; bei κ₀ = 11 fällt (6, 7, 11) über direkt zerlegte rechte Punktblöcke, vier weitere Tripel am Punktbudget. Offen bei θ = 1: κ₀ = 11 mit (β_c) = (7, 8, 9) (dazu eine exakte Reduktion auf eine dichte Dreierschnittstelle), κ₀ = 10 (52 Zeilen), κ₀ = 9 (35 Zeilen). Der Griesmer-Weg wurde nicht genommen; stattdessen ein Geradenquotient als rangtreue Einschränkung (h ≤ 1 je Fano-Gerade).
+
+**Nachgerechnet (Begleitchat).** `run.sh --kontrolle` (gut 20 Sekunden): Ausgabe gleich der beigelegten bis auf die erste Beispielzeile des Farbzählers, die Dot laut Protokoll aus der Ablage weggelassen hat; der Kontrolllauf zu (6, 8, 10) mit Last 0001334 endet leer.
+
+**Einordnung.** Nicht gegengelesen. Folgeauftrag `auftrag-chatgpt-13-3-pi-eins-rest.md` (die drei Blätter).
