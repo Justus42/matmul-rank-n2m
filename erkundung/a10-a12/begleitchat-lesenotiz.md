@@ -616,3 +616,29 @@ Upload von Justus, ohne Auftragsdatei; Lesestand `cbc552a`.
 **Nachgerechnet (Begleitchat).** `run.sh` (search, search4orb, beweglich-exakt) läuft mit Exit 0 in etwa 15 Sekunden; drei Ausgaben zeichengleich.
 
 **Einordnung.** Die Restliste von C₁₂ schrumpft deutlich: Nr. 3 (gegengelesen) und Nr. 4 sind zu, Nr. 5 und 6 nur noch im annullierbaren Zweig offen. Die Reduktion in §§1–2 überträgt Astras Prosa und braucht ihre eigene Gegenlesung. Schwer bleiben Nr. 1, 2, 7, 8 (ℓ₀ > 0).
+
+## Helium, Pull Request 1804: `antigravity-gegenlesung-c12-singulaer.md` (21.12.2026)
+
+Auftrag `auftrag-antigravity-gegenlesung-c12-singulaer.md`, Lesestand `59fab92`.
+
+**Ergebnis (übernommen).**
+- §1 (Übernahme aus Astras Rahmen, Ersatz „U ohne Annullator“ bei Nr. 5) trägt mit Präzisierung; §4 (dim K_uw = 3, δ_Y ≤ 2ℓ₀) trägt mit Präzisierung; die Aufzählung in `search.cpp`/`search4orb.cpp` trägt innerhalb ihrer Schranke.
+- **Lücke 1 (§2):** Bei j = 1 gibt Fables (B4) nur Σ_{P,c} ≥ 20, nicht Σ_P ≥ 20. Punktsummen 18 und 19 sind nicht ausgeschlossen; `search4orb.cpp` überspringt 1 110 Bahnen. Helium hat 19 davon (h = 5, Summe 18) nachgerechnet: nichts verträglich. 1 091 Bahnen bei h = 3, 4 bleiben ungeprüft.
+- **Lücken 2 und 3 (§3):** Bei nichtbinärem E erzwingt D(a)h₁ + E(a)h₂ = 0 auf {D = 0} nicht h₂ = 0 (Gegenbeispiel), und G = D(D + E)h₁ gilt nur für binäres E.
+- Teil 2 (vermutet): die Lücke 1 durch denselben Lauf mit Grenze 18 schließen; eine korrigierte Frobenius-Formel für nichtbinäres E; ein kompakterer Test für Nr. 1, 2, 7, 8.
+
+**Einordnung.** Nr. 4 und der Fünferteil von Nr. 6 sind damit nur bis auf die Fälle j = 1 mit Punktsumme 18 oder 19 ausgeschlossen. Das ist ein endlicher Lauf, kein neues Argument. Die Lücken in §3 betreffen den annullierbaren Zweig, den Dots nächster Bericht (unten) auf anderem Weg angeht.
+
+## Dot: `chatgpt-c12-restfaelle.md` (21.12.2026)
+
+Upload von Justus. Der Bericht nennt keinen Auftrag und keinen Lesestand; nach Zeitpunkt und Inhalt wohl die Antwort auf `auftrag-chatgpt-c12-l0-reste.md`, aber über ihn hinaus (mehrere Reste, Nr. 5 und 6 entgegen der Abbruchregel).
+
+**Ergebnis (übernommen).**
+- Nr. 1, 2: Y-Punktblöcke zerfallen in Paarlinien, Dreier-Ebenen und freie Einzelstellen; die Defekte sind zwei bzw. ein Atom. Ein binäres Büschel für den vierten H-Generator vom Grad 1 bis 4 bzw. 1 bis 2. Kein Ausschluss.
+- Nr. 5 und Nr. 6 (annullierbares U): fallen ohne Binaritätsannahme (§4.1, §4.2), auf einem neuen Weg über die Y-Budgets und K35a, nicht über Dots §3 aus dem Bericht davor.
+- Nr. 7: Rang 2 fällt (Prüfer: 609 Normalensätze, Rang 6 kommt nicht vor; Fano-Kubikfilter); Rang-eins-Fehler fallen (§4.3). Rang 3 bleibt mit einer festen binären Rechtsform auf zwei Y-Punkten.
+- Nr. 8: D ist binär, nach Shift Dg = U_F, f = D′g, g binär bis auf Skalar; ein zweifarbiger Träger bleibt.
+
+**Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich `ausgabe.txt`. Es prüft nur die Zählung zu Nr. 7, Rang 2.
+
+**Einordnung.** Wenn das trägt, bleiben von C₁₂ nur noch Nr. 1, 2, 7 (Rang 3) und 8, dazu der endliche Lauf für Nr. 4 bei j = 1. Fast alles ist Prosa und braucht eine Gegenlesung.

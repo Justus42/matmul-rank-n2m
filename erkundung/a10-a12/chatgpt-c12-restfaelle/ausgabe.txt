@@ -1,0 +1,1 @@
+Nr. 7, Ausnahme (rang R=2, Q in Koeffizientenebene): {0: 1, 1: 20, 2: 147, 3: 220, 4: 189, 5: 32}
