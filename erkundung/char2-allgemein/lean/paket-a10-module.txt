@@ -7,3 +7,5 @@
 
 char2-allgemein/lean/paket-a10/A10Fano.lean
 char2-allgemein/lean/paket-a10/A10Tail.lean
+char2-allgemein/lean/paket-a10/A10Lower.lean
+char2-allgemein/lean/paket-a10/A10Dict.lean
