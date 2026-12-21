@@ -1,0 +1,6 @@
+('s', 's') same point {1: 6}
+('s', 's') distinct points {1: 8}
+('t', 's') same point {1: 6}
+('t', 's') distinct points {1: 8}
+('t', 't') same point {1: 6}
+('t', 't') distinct points {1: 8}

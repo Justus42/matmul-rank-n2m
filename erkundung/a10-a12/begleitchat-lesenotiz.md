@@ -828,3 +828,23 @@ Auftrag `auftrag-opus-c12-nr7-a1.md`. Programme unter `opus-c12-nr7-a1/`.
 **Nachgerechnet (Begleitchat).** Alle sieben Programme ausgeführt (`python3`, mit `PYTHONPATH` auf den Ordner); alle Ausgaben zeichengleich.
 
 **Einordnung.** In C₁₂ bleibt nach den Berichten (alle ungegengelesen) genau Nr. 7 IIa-3, dazu die dritte IIb-Bahn. Beides an Dot (`auftrag-chatgpt-c12-nr7-iia3.md`). Opus' eigene Ausschlüsse in Nr. 7 brauchen einen anderen Gegenleser.
+
+## Dot: `chatgpt-c12-nr7-iia3.md` (21.12.2026)
+
+Auftrag `auftrag-chatgpt-c12-nr7-iia3.md`. Prüfer unter `chatgpt-c12-nr7-iia3/`, Lauf in `begleitchat-lauf-c12-nr7-iia3.txt`.
+
+**Ergebnis (übernommen).** Kubikidentität LB(L + B) = z(1 + z)det(L, B) und daraus L·F_* = z(1 + z)(c + zd), ohne durch L zu teilen. IIa-3: Auf dem Träger ist κ = c + z, also ein einziges Bit c_*, und auf ganz Ω gilt det(L, S_* + c_*g) = 0; das gibt die Relation (3) zwischen den Normalenspalten, im Widerspruch zu Rang zwölf von Z₄ (nachgerechnet: Rang 11). Dritte IIb-Bahn: Die beiden nötigen Farben verlangen κ = (1 + z)/z bzw. 1 + z, kein gemeinsamer Faktor. Beide ohne Lift.
+
+**Nachgerechnet (Begleitchat).** `run.sh`: Ausgabe zeichengleich.
+
+**Einordnung.** Damit sind nach den Berichten alle Reste von C₁₂ ausgeschlossen. Ungegengelesen sind Nr. 2 und die ganze Nr.-7/8-Kette ab Opus' A1; gebündelte Gegenlesung vorgeschlagen (`auftrag-gegenlesung-c12-nr2-nr7.md`).
+
+## Opus, Pull Request 1852: `opus-gegenlesung-c12-nr1.md` (21.12.2026)
+
+Auftrag `auftrag-opus-gegenlesung-c12-nr1.md`.
+
+**Ergebnis (übernommen).** Der Ausschluss von Nr. 1 **trägt mit Präzisierungen**, unter den übernommenen Rahmeneingängen; kein falscher Schritt, keine Lücke. Fallabdeckung als Tabelle (gleiche/verschiedene Nullfarben, Dreier; Grad eins und höher). Unabhängig nachgerechnet: Dreirahmen-Test, Gradfilter, Geradenschritt, Rangbudget (alle neun Muster ohne Symmetriereduktion). Allein von einem Programm getragen bleibt die Seed-Aufzählung von `projection.cpp`. Teil 2: Für Nr. 2 sinkt das Budget wegen |Ω| = 16 auf s − 5; bei Nr. 7 gilt J ≠ HP₁, der q-Moment nur auf HP₁.
+
+**Nachgerechnet (Begleitchat).** `run.sh` der Gegenprüfer (mit den Nachbarordnern): „Alle vier Gegenpruefer stimmen mit den abgelegten Ausgaben.“
+
+**Einordnung.** Nr. 1 ist gegengelesen. Die von Opus vermissten `.out`-Dateien des Restberichts liegen seit #1846 im Repo.

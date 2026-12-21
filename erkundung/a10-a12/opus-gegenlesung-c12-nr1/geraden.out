@@ -1,0 +1,7 @@
+distinct line lists 198
+(0, 'cands', 2, 'frames', 1, 'rank', 1, 'listsize', 5) 54
+(0, 'cands', 3, 'frames', 1, 'rank', 1, 'listsize', 5) 18
+(0, 'cands', 4, 'frames', 4, 'rank', 3, 'listsize', 4) 9
+(1, 'cands', 2, 'frames', 1, 'rank', 1, 'listsize', 5) 54
+(1, 'cands', 3, 'frames', 1, 'rank', 1, 'listsize', 5) 18
+(1, 'cands', 4, 'frames', 4, 'rank', 3, 'listsize', 4) 9

@@ -10983,3 +10983,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertneunundsiebzigster Teil: C₁₂ Nr. 7 IIa-3, Gegenlesung Nr. 1
+
+- **Abgelegt (Upload):** Dot `erkundung/a10-a12/chatgpt-c12-nr7-iia3.md` mit Prüfer: IIa-3 und dritte IIb-Bahn fallen, ohne Lift. Damit nach den Berichten alle C₁₂-Reste ausgeschlossen.
+- **Abgelegt (Pull Request 1852, enthalten):** Opus `erkundung/a10-a12/opus-gegenlesung-c12-nr1.md` mit Gegenprüfern: Ausschluss von Nr. 1 trägt mit Präzisierungen.
+- **Nachgerechnet:** Dots `run.sh`; Opus' `run.sh` (vier Gegenprüfer); Ausgaben gleich.
+- **Zurück:** `chatgpt-c12-nr7-iia3`, `opus-gegenlesung-c12-nr1`.
+- **Vorbereitet, nicht vergeben:** `auftrag-gegenlesung-c12-nr2-nr7.md` (Nr. 2 und die Nr.-7/8-Kette); Leser wählt Justus.
+- **Nachgeführt:** `erkundung/stand.yml` (Nr. 1 gegengelesen), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
