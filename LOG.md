@@ -11005,3 +11005,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthunderteinundachtzigster Teil: Auftrag zu m = 13
+
+- **Vergeben (Freigabe Justus 13:28):** Dot, eines der Profile 13.3 oder 13.7 bei ⟨3,2,13⟩ über F₂ ausschließen (`auftrag-chatgpt-3213-profil-13-3-13-7.md`), mit den Werkzeugen aus C₁₂ zuerst.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
