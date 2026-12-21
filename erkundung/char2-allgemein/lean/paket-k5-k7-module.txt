@@ -25,3 +25,4 @@ char2-allgemein/lean/paket-rahmenbruecke/RBCount.lean
 char2-allgemein/lean/paket-rahmenbruecke/RBFrame.lean
 char2-allgemein/lean/paket-rahmenbruecke/RBBridge.lean
 char2-allgemein/lean/paket-k5-k7/K7Lines.lean
+char2-allgemein/lean/paket-k5-k7/K5Restrict.lean
