@@ -10808,3 +10808,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertsiebenundsechzigster Teil: binäre Restprofile in Lean, C₁₂ Nr. 7 und 8, Gegenlesung Lift und Atomreste
+
+- **Abgelegt (Pull Request 1817, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-f2-restprofile.md` mit Lean-Paket `erkundung/char2-allgemein/lean/paket-f2-rest/`, einem Matrixeintrag in `.github/workflows/erkundung-n2n.yml` und Versuchsnotiz. Restprofile m = 10 bis 15 in Lean; 45 ≤ tensorRank (ZMod 2) 3 2 9; A₁₀ nur als Reduktion. Actions-Lauf grün.
+- **Abgelegt (Pull Request 1816, enthalten):** Helium `erkundung/a10-a12/antigravity-gegenlesung-c12-lift-atome.md`. Eine Lücke (Nr. 1, L₀ ≠ L), sonst trägt.
+- **Abgelegt (Pull Request 1818, enthalten):** Helium `erkundung/a10-a12/antigravity-c12-nr7-nr8.md` mit Programmen und Versuchsnotiz. Nr. 8 fällt; Nr. 7 Rang 3 eingeengt.
+- **Nachgerechnet:** Heliums `verify_nr8.py`, `verify_nr7_r3.py`; Ausgaben gleich. Lean über den Actions-Lauf.
+- **Zurück:** Aufträge `opus-lean-f2-restprofile`, `antigravity-gegenlesung-c12-lift-atome`, `antigravity-c12-nr7-nr8`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen (mit Korrektur zum Verweis auf `chatgpt-c12-l0-reste.md`), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

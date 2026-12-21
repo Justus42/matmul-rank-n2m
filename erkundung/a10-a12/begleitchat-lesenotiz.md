@@ -694,3 +694,26 @@ Upload von Justus, ohne Auftragsverweis.
 **Nachgerechnet (Begleitchat).** `trio`, `zwei`, `grad2.py` laufen, Ausgaben gleich; `check-coverage.py` bestätigt 126/126 Seeds aus den mitgelieferten Lift-Ausgaben. Den Lift `tl_fast i 6` (i = 0 bis 5) habe ich vollständig neu laufen lassen, zusammen etwa drei Minuten: 126/126 Seeds abgeschlossen, kein „FULL RANK“, höchster Ausgaberang 10, höchste Kandidatenzahl 19, wie im Bericht. **Abweichung:** Die mitgelieferten Dateien unter `shards/` passen nicht zum mitgelieferten `tl_fast.cpp`. Shard 0 bricht dort bei Seed 90 ab und zählt mehr vollständige Blätter (etwa 1 454 statt 616 bei Seed 6). Vermutlich stammen sie aus einer früheren Programmfassung. Das Endergebnis ist dasselbe.
 
 **Einordnung.** Weitere Teilfälle von Nr. 1 und 2 sind zu. Fast alles bis auf die Rechnungen ist Prosa und nicht gegengelesen. Der Gesamtrang bleibt 59 oder 60.
+
+## Helium, Pull Request 1816: `antigravity-gegenlesung-c12-lift-atome.md` (21.12.2026)
+
+Auftrag `auftrag-antigravity-gegenlesung-c12-lift-atome.md`.
+
+**Ergebnis (übernommen).**
+- Lift-Bericht (Nr. 2, Einzelatom, Grad eins): trägt; Reduktion und Projektion mit Präzisierung.
+- Atomreste: Nr. 1 gleiche Nullfarbe, Nr. 1 Fall L₀ = L, Nr. 2 Dreieratom Grad eins, Grad-zwei-Filter tragen mit Präzisierung.
+- **Eine Lücke:** Nr. 1, zwei Einzelatome, Fall L₀ ≠ L. Der Momentenwiderspruch stützt sich auf eine „gemeinsame q/p-Relation ohne Nullgewichte“ aus einem nicht vorhandenen Bericht `chatgpt-c12-l0-reste.md`. Die Aussage steht nirgends im Repo; `zwei.cpp` prüft nur die F₂-Unabhängigkeit der Paare, die K-Unabhängigkeit von q + zp scheitert auf allen 216 Geraden mit drei aktiven Rahmen.
+- **Korrektur meiner Lesenotiz:** `chatgpt-c12-restfaelle.md` §1 deckt die zitierte Aussage nicht ab.
+- Teil 2 (vermutet): die Lücke über rk(Z₄|_I) = |I| − 3 auf den kompatiblen Rahmen schließen; schärfere Schranke j = 12 in `projection.cpp`; `tl_fast.cpp` und `shards/` bereinigen.
+
+## Helium, Pull Request 1818: `antigravity-c12-nr7-nr8.md` (21.12.2026)
+
+Auftrag `auftrag-antigravity-c12-nr7-nr8.md`, Lesestand `a8c97f5`.
+
+**Ergebnis (übernommen).**
+- **Nr. 8 fällt:** Reduktion über den binären Fehlerkern H₀ (dim 3), den Raum 𝒟_rel mit Basis (T₄, T₅) und Frobenius-Kürzung an r₄U_F; in `verify_nr8.py` bleibt keines der 9 (r₄, Ziel)-Paare.
+- **Nr. 7 Rang 3:** Unterfall I fällt wie Nr. 8; Unterfall II eingeengt (κ = 1 + ζ; bei P₀ auf E′ = 0 ist k binär, 4 von 8 Paaren fallen); Unterfall III offen. Abbruchregel; Ansatz in `versuche/V-C12-nr7-rang3-h0-t5.md`.
+
+**Nachgerechnet (Begleitchat).** `verify_nr8.py` und `verify_nr7_r3.py` laufen, Ausgaben zeichengleich.
+
+**Einordnung.** Stand C₁₂: zu sind Nr. 3, 4, 5, 6, Nr. 7 Rang 2, Nr. 8 (ungegengelesen), Nr. 2 Einzelatom Grad eins und Dreieratom Grad eins, Nr. 1 gleiche Nullfarbe; offen bleiben Nr. 1 mit zwei Einzelatomen bei L₀ ≠ L (Lücke), Nr. 1 mit Dreieratom und verschiedene Nullfarben höheren Grades, Nr. 2 Grad zwei, Nr. 7 Rang 3 Unterfälle II und III.
