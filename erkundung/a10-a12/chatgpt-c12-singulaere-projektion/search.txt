@@ -1,0 +1,40 @@
+h 1 spaces 511 orbits 3
+space 1 h 2 sum 25 need 6 matrices 10 1
+space 2 h 2 sum 25 need 6 matrices 20 1
+space 3 h 2 sum 25 need 6 matrices 160 1
+space 4 h 2 sum 24 need 8 matrices 68 10
+space 5 h 2 sum 24 need 8 matrices 80 10
+space 6 h 2 sum 24 need 8 matrices 258 10
+h 2 spaces 43435 orbits 17
+space 7 h 3 sum 23 need 8 matrices 4 2 1
+space 8 h 3 sum 23 need 8 matrices 32 2 1
+space 9 h 3 sum 22 need 10 matrices 96 2 1
+space 10 h 3 sum 23 need 8 matrices 20 8 1
+space 11 h 3 sum 23 need 8 matrices 132 8 1
+space 12 h 3 sum 23 need 8 matrices 16 10 1
+space 13 h 3 sum 22 need 11 matrices 80 10 1
+space 14 h 3 sum 21 need 12 matrices 258 10 1
+space 15 h 3 sum 23 need 8 matrices 36 16 1
+space 16 h 3 sum 22 need 10 matrices 96 16 1
+space 17 h 3 sum 22 need 10 matrices 100 16 1
+space 18 h 3 sum 22 need 10 matrices 228 16 1
+space 19 h 3 sum 23 need 8 matrices 256 16 1
+space 20 h 3 sum 22 need 10 matrices 258 16 1
+space 21 h 3 sum 22 need 11 matrices 100 20 1
+space 22 h 3 sum 21 need 12 matrices 196 20 1
+space 23 h 3 sum 21 need 12 matrices 264 20 1
+space 24 h 3 sum 21 need 12 matrices 164 80 1
+space 25 h 3 sum 21 need 12 matrices 264 80 1
+space 26 h 3 sum 21 need 13 matrices 160 68 10
+space 27 h 3 sum 21 need 13 matrices 178 68 10
+h 3 spaces 788035 orbits 95
+space 28 h 4 sum 21 need 10 matrices 8 4 2 1
+space 29 h 4 sum 21 need 10 matrices 32 8 2 1
+space 30 h 4 sum 21 need 10 matrices 256 8 2 1
+space 31 h 4 sum 21 need 10 matrices 256 32 2 1
+space 32 h 4 sum 22 need 7 matrices 64 20 8 1
+space 33 h 4 sum 21 need 10 matrices 260 128 8 1
+h 4 spaces 3309747 orbits 239
+h 5 spaces 3309747 orbits 239
+e 0 regular 19705 trials 137935 rank 840 compatible 0
+e 1 regular 1713 trials 1067199 rank 432 compatible 0

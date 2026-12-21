@@ -10723,3 +10723,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 21.12.2026 · Erkundung außerhalb der Stufen, achthundertneunundfünfzigster Teil: zwei Gegenlesungen, H-Stufe, C₁₂ Reste Nr. 4 bis 6
+
+- **Abgelegt (Pull Request 1799, enthalten):** Helium `erkundung/a10-a12/antigravity-gegenlesung-c12-rest3.md`. Astras Rest Nr. 3 trägt, vier Präzisierungen, kein Fallverlust.
+- **Abgelegt (Pull Request 1801, enthalten):** Opus `erkundung/char2-allgemein/opus-gegenlesung-m18.md` mit Nachrechnung. Dots 89er bei m = 18 und 327/67 tragen mit Präzisierung, Randklassen tragen; die Budgets stehen im Lean-Hauptbaum, Prosa bleibt Lemma F und die Rahmenbrücke.
+- **Abgelegt (Pull Request 1800, enthalten):** Fable `erkundung/char2-allgemein/fable-dimensionsformel-h.md` mit Programmen und Versuchsnotiz. Identität der H-Stufe, Macaulay-Schranke λ = 4/3, Steigung über F₃ 2677/551; λ ≤ 1 nicht erreicht.
+- **Abgelegt (Upload):** Dot `erkundung/a10-a12/chatgpt-c12-singulaere-projektion.md` mit Programmen unter `chatgpt-c12-singulaere-projektion/`. Projektionstest für k_H = 11: Nr. 4 fällt, Nr. 5 und 6 bis auf annullierbares U; Nr. 1, 2, 7, 8 offen.
+- **Nachgerechnet:** `nachrechnung.py`; `synthetisch.py`, `lp.py`, `gegenprobe.py`; Dots `run.sh`. Alle Ausgaben zeichengleich.
+- **Zurück:** Aufträge `antigravity-gegenlesung-c12-rest3`, `opus-gegenlesung-m18`, `fable-dimensionsformel-h`.
+- **Nachgeführt:** `erkundung/stand.yml` (Marken der gegengelesenen Einträge), Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

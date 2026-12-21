@@ -589,3 +589,30 @@ Auftrag `auftrag-codex-astra-c12-rest3.md`, Lesestand `e359a0a`.
 **Nachgerechnet (Begleitchat).** `run.sh` (beide Programme, g++ -O3) läuft mit Exit 0 in etwa 13 Sekunden; `search.txt` und `lift.txt` zeichengleich.
 
 **Einordnung.** Der erste der acht C₁₂-Reste ist zu. Die Rechnung ist schnell und doppelt gezählt, aber die Reduktion in §§1–3 (Projektion, Normalform, die sieben notwendigen Stellen) ist Prosa von Astra und braucht eine Gegenlesung, bevor man auf ihr baut. Offen bleiben Nr. 1, 2, 7, 8 (ℓ₀ > 0) und Nr. 4 bis 6.
+
+## Helium, Pull Request 1799: `antigravity-gegenlesung-c12-rest3.md` (21.12.2026)
+
+Auftrag `auftrag-antigravity-gegenlesung-c12-rest3.md`, Lesestand `cbc552a`.
+
+**Ergebnis (übernommen).**
+- Urteil zu Astras Rest Nr. 3: Punkte 1 bis 4 tragen mit Präzisierung, Punkt 5 (Hebung, `lift.cpp`) trägt. Keine Lücke, kein Fallverlust.
+- Präzisierungen: Erzeugung von X durch die rechten Y-Werte folgt aus J → J_Y injektiv; H ist kein beliebiger generischer Hyperraum, sondern ker(c_F(·)(1, ζ)), Astra benutzt nur das; der Ausschluss von e = 2 folgt in Nr. 3 über r = 1 (anders als in Nr. 4); die Bezeichnung der Diagonal- und Nebendiagonalblöcke.
+- Nachgerechnet von Helium: GL₃(F₂)-Erzeugung der Züge, Graßmann-Anzahlen, `path` in allen 9216 Kombinationen gegen die Rohtensoren.
+- Teil 2 (vermutet): Übertragung auf Nr. 4 und 6 mit geschwächter Determinantenbedingung; ein kurzer Schrankenbeweis hinter 10 < 17; die Projektion als allgemeiner Vorfilter.
+
+**Einordnung.** Rest Nr. 3 ist damit gegengelesen. Heliums erster Punkt aus Teil 2 ist inzwischen von Dot ausgeführt (nächster Abschnitt).
+
+## Dot: `chatgpt-c12-singulaere-projektion.md` (21.12.2026)
+
+Upload von Justus, ohne Auftragsdatei; Lesestand `cbc552a`.
+
+**Ergebnis (übernommen).**
+- Astras Projektionstest auf k_H = 11 übertragen, mit Rangbedingung statt Determinante (Rang 2 bei j = 0, 3 bei j = 1, a₀ = 3 + j Gleichungen). In allen vier Läufen (a₀ = 3, 4; Grad 0, 1) bleibt **keine** linear verträgliche Konfiguration.
+- Damit fallen Nr. 4 und der Fünferteil von Nr. 6, in beiden Fällen des gemeinsamen rechten Kerns; bei Nr. 5 die Fälle, in denen S, aber nicht U einen Annullator hat.
+- Mit annullierbarem U (Nr. 5, Nr. 6) bleibt die gemischte Syzygie; ein beweglicher Zeuge (`beweglich-exakt.py`) zeigt, dass die naive Rangzählung „höchstens fünf“ dort nicht trägt.
+- Nr. 1, 2, 8: dim K_uw = 3; Nr. 7 ebenso außer im Rang-2-Fall von R. Kein Ausschluss; Astras Test passt dort nicht, weil die Y-Pfade kein direktes Produkt sind.
+- 59 ≤ R_{F₂}(⟨3,2,12⟩) ≤ 60 bleibt.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (search, search4orb, beweglich-exakt) läuft mit Exit 0 in etwa 15 Sekunden; drei Ausgaben zeichengleich.
+
+**Einordnung.** Die Restliste von C₁₂ schrumpft deutlich: Nr. 3 (gegengelesen) und Nr. 4 sind zu, Nr. 5 und 6 nur noch im annullierbaren Zweig offen. Die Reduktion in §§1–2 überträgt Astras Prosa und braucht ihre eigene Gegenlesung. Schwer bleiben Nr. 1, 2, 7, 8 (ℓ₀ > 0).
