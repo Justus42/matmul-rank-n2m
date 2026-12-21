@@ -345,3 +345,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **21.12., 09:50:** Stufe 18: Nacharbeit S18-08 an Opus vergeben (Antworten, Fassung 3, YAML/OVERVIEW, Läufe). Letzte Claude-Code-Sitzung der Stufe.
 - **21.12., 10:25:** Dot Defektpreis abgelegt (lokales Lemma, s − 1 Defektdimensionen; m = 13: 111 bleiben). S18-08 geliefert: #1833 (Antworten, Fassung 3, an main) und #1834 (YAML/OVERVIEW, an stufe18); offen Nr. 37 (authors) und Nr. 38 (Wache wiederholen), Entscheidung Justus. LOG-Teil 872 (vergeben), nächster der 873.
 - **21.12., 10:50:** #1833/#1834 gemergt. Justus: authors-Satz ja; Wache-Nachtrag über Dot (S18-09 vergeben). Nacharbeit wartet auf Dots Wache, dann ein PR (authors + Wache), Läufe, Nachträge. Dots Hinweis zum Defektpreis in der Fanokern-Lesenotiz.
+- **21.12., 11:15:** Dots Wache-Nachtrag abgelegt: kein neuer Fund seit 20.12. Nacharbeit kann den letzten PR bauen.
