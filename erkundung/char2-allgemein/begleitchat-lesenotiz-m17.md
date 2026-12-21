@@ -145,3 +145,18 @@ Auftrag `auftrag-opus-kubik-fq.md`, Lesestand `60575ad`.
 **Nachgerechnet (Begleitchat).** `moore.py`, `lp_steigung.py`, `ilp_laengen.py 80` und `gegenprobe_f3.py` (drei Startwerte) laufen, alle Ausgaben gleich.
 
 **Einordnung.** Kleiner, aber echter Zusatz: eine Steigung über F₃ über allen Körper-freien Werten. Wichtiger ist der Hinweis auf `first_budget`: Die obere Hälfte der Kette zum binären Lemma liegt damit schon im Hauptbaum, was eine Lean-Fassung von m = 17 und 39/8 kürzer macht.
+
+## Dot: `chatgpt-m18-f2-fortsetzung.md` (21.12.2026)
+
+Upload von Justus, ohne Auftragsdatei; Lesestand des Berichts `7e62c1e`.
+
+**Ergebnis (übernommen).**
+- Mit k = 5m − r, s = 0 (Lemma F) und DIM1/DIM2: 2g + 3d + 3e + h* = m − 8k, n = 3k + g + d + e, dim S = 2m − k − g (vom Begleitchat aus DIM1/DIM2 nachvollzogen).
+- **m = 18, Länge 88:** nur (0, 0, 0, 2, 6) und (1, 0, 0, 0, 7); Null-Defekt-Fassung L = 6n ≤ dim S verlangt 36 ≤ 34 bzw. 42 ≤ 33. Mit B-043 oben: R_{F₂}(⟨3,2,18⟩) = 89. Benutzt die FE-Fassung auch bei g = 1, d = 0.
+- Randklassen: bei d = 0 gilt 2m ≥ 19k + 7g + 6e, bei d > 0 m ≥ 8k + 3; damit eins über 39/8 für m ≡ 0, 1, 2 mod 8 ab m = 16.
+- §3, mit zusätzlichem Prosa-Eingang (Dreieckszeugenbudget, gemeinsame Fehlerabschätzung aus `chatgpt-restprofile.md`): 67·R ≥ 327m ≈ 4,8806 m für alle m.
+- m = 19, Länge 93: zwei Tupel offen, das straffe (0, 0, 0, 3, 6) mit HP₂ = S und (0, 1, 0, 0, 7) mit sechs fehlenden Dimensionen.
+
+**Nachgerechnet (Begleitchat).** `pruefer.py` läuft, Ausgabe gleich `ausgabe.txt`.
+
+**Einordnung.** Der kurze Beweis bei m = 18 hängt nur an Eingängen, die schon m = 17 trug, plus der Null-Defekt-Fassung bei g = 1. Die Steigung 327/67 trennt Dot selbst davon; sie hat einen Eingang mehr und sollte getrennt gegengelesen werden. Gegenlesung gebündelt nach m = 19.
