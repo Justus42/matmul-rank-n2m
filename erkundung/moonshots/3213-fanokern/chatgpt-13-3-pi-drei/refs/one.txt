@@ -1,0 +1,25 @@
+ideal width-1 spaces 339
+pure rank, active capacity, active omega capacity, frequency
+3 0 0 339
+Detailed cuts: dim Bbar, cap (all, omega, Y), Vbar/Bbar models
+0 9 3 6 168
+0 11 3 8 168
+0 14 0 14 3
+1 7 3 4 504
+1 9 3 6 672
+1 12 0 12 21
+2 4 2 2 504
+2 5 3 2 168
+2 6 2 4 504
+2 8 0 8 21
+3 0 0 0 339
+at least 9 active, 3 omega [(0, 336), (1, 672)]
+omega support
+(0, 1, 2) 8 8 (2, 2, 2) 28
+(0, 2, 1) 8 8 (2, 2, 2) 28
+(1, 0, 2) 8 8 (1, 1, 1) 28
+(1, 1, 1) 4 8 (1, 2, 3) 168
+(1, 2, 0) 8 8 (3, 3, 3) 28
+(2, 0, 1) 8 8 (1, 1, 1) 28
+(2, 1, 0) 8 8 (3, 3, 3) 28
+no optimal width-1 space contains a nonzero Y triple
