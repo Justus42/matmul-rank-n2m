@@ -908,3 +908,36 @@ Antwort auf `auftrag-chatgpt-13-3-ohne-fuenfundfuenfzig.md`. Bericht und Prüfer
 **Einordnung.** Damit ist der Rest auf eine einzige Strukturfrage geschrumpft. Zwei Wege führen weiter, und sie ergänzen sich:
 - Dot leitet die Punktdirektheit ohne die 60 her (`auftrag-chatgpt-13-3-punktdirektheit.md`).
 - Opus bringt E₁₁ (11,21) in Lean (`opus-lean-e11-elf`), dann trägt die 55 und mit C₁₂ die 60.
+
+## Dot, Upload: `chatgpt-13-3-punktdirektheit.md` (22.12.2026)
+
+Das ist die Antwort auf `auftrag-chatgpt-13-3-punktdirektheit.md`. Dot hat nichts gerechnet und kein ZIP mitgeliefert. Den Abgleich der zitierten Programmzeilen enthält `begleitchat-lauf-13-3-punktdirektheit.txt`.
+
+**Ergebnis (übernommen):**
+- **Satz P, H-Vererbung.**
+  - Ist f(U) ≥ 2 für eine binäre rechte Linie U, so verschwindet jede generische H-Abbildung auf U.
+  - Der Produktspann-Quotient nach U hat dann denselben H-Raum, mit n′ = n und k_H′ = k_H.
+  - Der Beweis ist kurz: P∧T(r) = Q∧T(r) = 0 mit P, Q unabhängig.
+- **Länge und Profil des Quotienten.**
+  - Lemma S mit 59 ergibt f(U) = 2. Der Quotient ist ein echter binärer 59er.
+  - Mit n′ = 4 lassen DIM und 2g ≤ d+e nur B₁₂ oder C₁₂ zu.
+  - B₁₂ fällt mit Lemma F (dim H′P₂ = 24 > 23).
+  - A₁₂ tritt auf diesem Weg gar nicht auf.
+- **Abhängigkeit der C₁₂-Fallbeweise (Nr. 1–8).** Dot führt sie auf ihre Rang-Eingänge zurück:
+  - B4 bei j = 1 wird durch die Punktsumme 18 ersetzt, die Opus schon gerechnet hat;
+  - die guten Pfade brauchen nur den Rang 11 der Breite zwei;
+  - der Labeltest braucht nur die 45;
+  - der „E₁₁-Hebel“ geht nur als Methode ein, nicht als Nichtexistenz von E₁₁.
+- **Folgerung:** f(U) ≤ 1 gilt ohne die 55 und die 60, bedingt auf die C₁₂-Fallbeweise. Die beiden Grad-eins-Lifts von Nr. 2 (`lift.cpp`, `tl_fast.cpp`) bleiben als Rechenbelege nötig.
+
+**Abgeglichen (Begleitchat):**
+- Alle zitierten Filterzeilen (j1-Lauf Z. 141, gemeinsamer Lift, Atomreste, Nr. 1-Rest, singuläre Projektion) stehen so auf `main`.
+- Die Grad-0/1-Tabelle ist gleich `opus-c12-j1-lauf.md`.
+
+**Einordnung.** Mit dem Atlas zusammen wäre die 13.3-Kette frei von der 55 und der 60, und m = 13 hinge nicht mehr an E₁₁ (11,21). Das ist zugleich die stärkste und die heikelste Behauptung dieses Strangs. Die Gegenlesung `auftrag-opus-gegenlesung-ohne-fuenfundfuenfzig-und-sechzig.md` bündelt Atlas und Punktdirektheit.
+
+Vorbehalte, die die Gegenlesung beantworten muss:
+- C₁₂ trägt jetzt die ganze Last. Seine Front 9 (`lift.cpp`, `tl_fast.cpp`) ist nicht neu gebaut.
+- Die Aussage „C₁₂ braucht die Nichtexistenz von E₁₁ nicht“ widerspricht der bisherigen Darstellung in `lage-n2m.md` §3.
+
+Das Lagebild bleibt unverändert, bis die Gegenlesung zurück ist.
