@@ -131,6 +131,31 @@ theorem par_of_minor {v w e : Fin 3 → K} {r : Fin 3} (hr : e r ≠ 0)
     first
       | exact hA | exact hA.symm | exact hB | exact hB.symm | exact hm | exact hm.symm
 
+/-- `x × y = 0` with `x ≠ 0` gives `y ∈ K·x`. -/
+theorem eq_smul_of_crs3 {x y : Fin 3 → K} (hx : x ≠ 0) (h : crs3 x y = 0) : ∃ μ : K, y = μ • x := by
+  obtain ⟨k, hk⟩ := Function.ne_iff.1 hx
+  have hk' : x k ≠ 0 := hk
+  have h0 := congrFun h 0
+  have h1 := congrFun h 1
+  have h2 := congrFun h 2
+  simp only [crs3, Fin.isValue, Matrix.cons_val, Pi.zero_apply] at h0 h1 h2
+  refine ⟨y k / x k, funext fun i => ?_⟩
+  simp only [Pi.smul_apply, smul_eq_mul]
+  field_simp
+  fin_cases k <;> fin_cases i <;>
+    simp only [Fin.isValue, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk] <;>
+    first | linear_combination h0 | linear_combination -h0 | linear_combination h1 |
+      linear_combination -h1 | linear_combination h2 | linear_combination -h2
+
+/-- The antisymmetric differences of a `3 × 3` matrix (column `l` is `N l`, entry `(k, l)` is
+`N l k`). -/
+def anti {A : Type*} [AddCommGroup A] [Module K A] : (Fin 3 → Fin 3 → A) →ₗ[K] (Fin 3 → A) where
+  toFun N := ![N 2 1 - N 1 2, N 0 2 - N 2 0, N 1 0 - N 0 1]
+  map_add' x y := by
+    funext i; fin_cases i <;> simp <;> abel
+  map_smul' c x := by
+    funext i; fin_cases i <;> simp [smul_sub]
+
 end Vec
 
 section E11
@@ -980,6 +1005,209 @@ theorem finrank_D (hm : Slope.Moves alg M) (hs : Scaled M)
   have h3 := finrank_span_singleton (K := F) (fun h : j₁ = 0 => hc₁ (by rw [h, map_zero]))
   rw [finrank_Dker hm hs hP] at h2
   omega
+
+/-! ## Step 2(d): the symmetric matrix -/
+
+/-- On `Y` an element of `D` is parallel to `a`: `jₖ(t) = aₖ(t) j₀(t)`. -/
+theorem col_on_Y (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) {x : Fin 3 → V} (hx : x ∈ Dtr M) {t : Fin 54} (ht : t ∈ Yset M)
+    (k : Fin 3) : x k t = aVec M k t * x 0 t := by
+  obtain ⟨h0, -⟩ := E11Bridge.e11_data hm hs hP
+  have hY := (mem_Dtr_iff hm hs hP hx.1).1 hx
+  have c1 := congrFun (hY 1) t
+  have c2 := congrFun (hY 2) t
+  simp only [onSet_apply, ht, ↓reduceIte, MovingFrame.cross_apply, Matrix.cons_val,
+    Pi.sub_apply, Pi.mul_apply, Fin.isValue, Pi.zero_apply] at c1 c2
+  have e0 : aVec M 0 t = 1 := congrFun h0 t
+  rw [e0] at c1 c2
+  fin_cases k
+  · simp [e0]
+  · simp only [Fin.mk_one, Fin.isValue]; linear_combination c2
+  · simp only [Fin.reduceFinMk, Fin.isValue]; linear_combination -c1
+
+/-- `dim S_Y = 21 − u = 19`. -/
+theorem finrank_SY (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hu : Slope.Brent.uDim M = 2) :
+    finrank F ((mulP1 (aVec M) (Jspace M)).map (onSet (Yset M))) = 19 := by
+  obtain ⟨-, hKp, -, -, -, -, -, dS, -⟩ := E11Bridge.e11_data hm hs hP
+  have hker : mulP1 (aVec M) (Jspace M) ⊓ LinearMap.ker (onSet (Yset M)) = R328.Usp M := by
+    ext x
+    constructor
+    · rintro ⟨hx, hx0⟩
+      refine ⟨by rw [hKp]; exact hx, mem_KOn.mpr fun t ht => ?_⟩
+      have e := congrFun (LinearMap.mem_ker.1 hx0) t
+      simp only [onSet_apply, Slope.Brent.mem_Y_of_not_mem_Om hm ht, ↓reduceIte,
+        Pi.zero_apply] at e
+      exact e
+    · rintro ⟨hx, hx0⟩
+      exact ⟨by rw [← hKp]; exact hx,
+        LinearMap.mem_ker.2 (Slope.Brent.onSet_Y_eq_zero_of_KOn M hx0)⟩
+  have e := MovingFrame.finrank_map_add_inf_ker (onSet (Yset M)) (mulP1 (aVec M) (Jspace M))
+  rw [hker, dS] at e
+  have hU2 : finrank F (R328.Usp M) = 2 := hu
+  omega
+
+/-- The triples in `J³` orthogonal to `a` on `Y` form a space of dimension `33 − 19 = 14`. -/
+theorem finrank_K0 (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hu : Slope.Brent.uDim M = 2) :
+    finrank F ↥(piU 3 (Jspace M) ⊓
+      LinearMap.ker ((onSet (Yset M)).comp (MovingFrame.lin F (aVec M)))) = 14 := by
+  obtain ⟨-, -, -, -, -, -, dJ, -⟩ := E11Bridge.e11_data hm hs hP
+  have e := MovingFrame.finrank_map_add_inf_ker
+    ((onSet (Yset M)).comp (MovingFrame.lin F (aVec M))) (piU 3 (Jspace M))
+  rw [Submodule.map_comp, MovingFrame.map_lin, finrank_SY hm hs hP hu, MovingFrame.finrank_piU,
+    dJ] at e
+  omega
+
+/-- **Step 2(d), existence** (Astra §4, sixth paragraph): there is a nonzero symmetric matrix `N`
+of elements of `J` with all columns in `D`. The antisymmetric differences of `N ∈ D³` are
+orthogonal to `a` on `Y`; the source has dimension `15`, the target `14`. -/
+theorem exists_sym (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2) :
+    ∃ N : Fin 3 → Fin 3 → V, N ≠ 0 ∧ (∀ l, N l ∈ Dtr M) ∧ ∀ k l, N l k = N k l := by
+  have hle : (piU 3 (Dtr M)).map (anti (K := F)) ≤ piU 3 (Jspace M) ⊓
+      LinearMap.ker ((onSet (Yset M)).comp (MovingFrame.lin F (aVec M))) := by
+    rintro _ ⟨N, hN, rfl⟩
+    have hNm := mem_piU.1 hN
+    have hJ : ∀ l k, N l k ∈ Jspace M := fun l k => mem_piU.1 (hNm l).1 k
+    refine ⟨mem_piU.2 fun i => ?_, ?_⟩
+    · fin_cases i <;> simp only [anti, LinearMap.coe_mk, AddHom.coe_mk, Fin.zero_eta,
+        Fin.mk_one, Fin.reduceFinMk, Fin.isValue, Matrix.cons_val] <;>
+        exact Submodule.sub_mem _ (hJ _ _) (hJ _ _)
+    · rw [SetLike.mem_coe, LinearMap.mem_ker, LinearMap.comp_apply, MovingFrame.lin_apply]
+      funext t
+      simp only [onSet_apply, Pi.zero_apply]
+      split_ifs with ht
+      · have hc := fun l k => col_on_Y hm hs hP (hNm l) ht k
+        simp only [Finset.sum_apply, Pi.mul_apply, Fin.sum_univ_three, anti, LinearMap.coe_mk,
+          AddHom.coe_mk, Matrix.cons_val, Fin.isValue, Pi.sub_apply]
+        obtain ⟨h0, -⟩ := E11Bridge.e11_data hm hs hP
+        have e0 : aVec M 0 t = 1 := congrFun h0 t
+        rw [hc 2 1, hc 1 2, hc 0 2, hc 0 1, e0]
+        ring
+      · rfl
+  have e := MovingFrame.finrank_map_add_inf_ker (anti (K := F) (A := Fin 54 → F))
+    (piU 3 (Dtr M))
+  rw [MovingFrame.finrank_piU, finrank_D hm hs hP hk hu] at e
+  have h14 := Submodule.finrank_mono hle
+  rw [finrank_K0 hm hs hP hu] at h14
+  have hpos : 1 ≤ finrank F ↥(piU 3 (Dtr M) ⊓ LinearMap.ker (anti (K := F) (A := Fin 54 → F))) := by
+    omega
+  obtain ⟨N, hN, hN0⟩ := Submodule.exists_mem_ne_zero_of_ne_bot
+    (Submodule.one_le_finrank_iff.1 hpos)
+  have ha := LinearMap.mem_ker.1 hN.2
+  have a0 : N 2 1 = N 1 2 := sub_eq_zero.1 (by simpa [anti] using congrFun ha 0)
+  have a1 : N 0 2 = N 2 0 := sub_eq_zero.1 (by simpa [anti] using congrFun ha 1)
+  have a2 : N 1 0 = N 0 1 := sub_eq_zero.1 (by simpa [anti] using congrFun ha 2)
+  refine ⟨N, hN0, fun l => mem_piU.1 hN.1 l, fun k l => ?_⟩
+  fin_cases k <;> fin_cases l <;>
+    simp only [Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk, Fin.isValue] <;>
+    first | exact a0 | exact a0.symm | exact a1 | exact a1.symm | exact a2 | exact a2.symm
+
+/-- **On `Y` the matrix is a multiple of `a aᵀ`** (Astra §4, sixth paragraph, "Auf W_P ist M
+ein Vielfaches von PPᵀ"). -/
+theorem sym_on_Y (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) {N : Fin 3 → Fin 3 → V} (hN : ∀ l, N l ∈ Dtr M)
+    (hsym : ∀ k l, N l k = N k l) {t : Fin 54} (ht : t ∈ Yset M) (k l : Fin 3) :
+    N l k t = N 0 0 t * aVec M k t * aVec M l t := by
+  rw [col_on_Y hm hs hP (hN l) ht k, hsym 0 l, col_on_Y hm hs hP (hN 0) ht l]
+  ring
+
+/-- `N x` on `Y`, first component: `N₀₀ · (a · x)`. -/
+theorem Nx_on_Y (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) {N : Fin 3 → Fin 3 → V} (hN : ∀ l, N l ∈ Dtr M)
+    (hsym : ∀ k l, N l k = N k l) {t : Fin 54} (ht : t ∈ Yset M) (z : Fin 3 → F) :
+    Fintype.linearCombination F N z 0 t = N 0 0 t * ∑ l, z l * aVec M l t := by
+  obtain ⟨h0, -⟩ := E11Bridge.e11_data hm hs hP
+  have e0 : aVec M 0 t = 1 := congrFun h0 t
+  rw [Fintype.linearCombination_apply, Finset.mul_sum]
+  simp only [Finset.sum_apply, Pi.smul_apply, smul_eq_mul]
+  refine Finset.sum_congr rfl fun l _ => ?_
+  rw [sym_on_Y hm hs hP hN hsym ht 0 l, e0]
+  ring
+
+/-- Elements of `a·H`: `y = a·y₀` with `y₀ ∈ H`. -/
+theorem mem_Dker_iff (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) {y : Fin 3 → V} (hy : y ∈ Dker M) :
+    y 0 ∈ Hᴱ ∧ ∀ k, y k = aVec M k * y 0 := by
+  obtain ⟨h0, -⟩ := E11Bridge.e11_data hm hs hP
+  have hc : MovingFrame.cross F (aVec M) y = 0 := LinearMap.mem_ker.1 hy.2
+  have e1 := congrFun hc 1
+  have e2 := congrFun hc 2
+  simp only [MovingFrame.cross_apply, Matrix.cons_val, Pi.zero_apply, h0, one_mul,
+    Fin.isValue] at e1 e2
+  have hk : ∀ k, y k = aVec M k * y 0 := by
+    intro k
+    fin_cases k
+    · simp [h0]
+    · simp only [Fin.mk_one, Fin.isValue]; linear_combination e2
+    · simp only [Fin.reduceFinMk, Fin.isValue]; linear_combination -e1
+  have hym := mem_piU.1 hy.1
+  exact ⟨mem_Hsp.2 ⟨hym 0, fun i => by rw [← hk i]; exact hym i⟩, hk⟩
+
+/-- **Rank two is impossible** (Astra §4, seventh paragraph): for a symmetric `N` with columns
+in `D`, the map `x ↦ N x` does not have rank two. Its image meets `a·H` in some `a h ≠ 0`; on `Y`
+all values are carried where `a · x₀ = 0` (`x₀` spanning the kernel), so `(x₀ · a) h ∈ J`
+vanishes on `Y`, against K35a. -/
+theorem rank_ne_two (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2)
+    {N : Fin 3 → Fin 3 → V} (hN : ∀ l, N l ∈ Dtr M) (hsym : ∀ k l, N l k = N k l) :
+    finrank F (LinearMap.range (Fintype.linearCombination F N)) ≠ 2 := by
+  intro h2
+  obtain ⟨h0, -, -, -, -, -, -, -, -, -, -, -, hK⟩ := E11Bridge.e11_data hm hs hP
+  set φ := Fintype.linearCombination F N with hφdef
+  have hrange : LinearMap.range φ ≤ Dtr M := by
+    rw [hφdef, Fintype.range_linearCombination, Submodule.span_le]
+    rintro _ ⟨l, rfl⟩
+    exact hN l
+  have hDle : Dker M ≤ Dtr M := (five_le_finrank_D hm hs hP hk hu).1.le
+  have e := Submodule.finrank_sup_add_finrank_inf_eq (LinearMap.range φ) (Dker M)
+  have hsup := Submodule.finrank_mono (sup_le hrange hDle)
+  rw [finrank_D hm hs hP hk hu] at hsup
+  rw [h2, finrank_Dker hm hs hP] at e
+  have hpos : 1 ≤ finrank F ↥(LinearMap.range φ ⊓ Dker M) := by omega
+  obtain ⟨y, ⟨⟨x, rfl⟩, hyK⟩, hy0⟩ := Submodule.exists_mem_ne_zero_of_ne_bot
+    (Submodule.one_le_finrank_iff.1 hpos)
+  have r := LinearMap.finrank_range_add_finrank_ker φ
+  rw [h2, Module.finrank_fin_fun] at r
+  obtain ⟨x₀, hx₀, hx₀0⟩ := Submodule.exists_mem_ne_zero_of_ne_bot
+    (Submodule.one_le_finrank_iff.1 (by omega : 1 ≤ finrank F ↥(LinearMap.ker φ)))
+  obtain ⟨hH, hyk⟩ := mem_Dker_iff hm hs hP hyK
+  set h := φ x 0 with hhdef
+  have hh0 : h ≠ 0 := fun h' => hy0 (funext fun k => by rw [hyk k, h', mul_zero]; rfl)
+  have hx₀Y : ∀ t ∈ Yset M, N 0 0 t * ∑ l, x₀ l * aVec M l t = 0 := by
+    intro t ht
+    rw [← Nx_on_Y hm hs hP hN hsym ht x₀, LinearMap.mem_ker.1 hx₀]
+    rfl
+  set ℓ : MvPolynomial (Fin 3) F := ∑ i, C (x₀ i) * X i with hℓ
+  have hℓh : ℓ.IsHomogeneous 1 := IsHomogeneous.sum _ _ _ fun i _ => isHomogeneous_C_mul_X _ i
+  have haev : ∀ t, (aeval (aVec M) ℓ) t = ∑ i, x₀ i * aVec M i t := fun t => by
+    simp [hℓ, Finset.sum_apply, Algebra.algebraMap_eq_smul_one]
+  have hfJ : aeval (aVec M) ℓ * h ∈ Jspace M :=
+    MovingFrame.mulP1_Hsp_le _ (MovingFrame.aeval_lin_mul_mem hℓh hH)
+  have hfY : onSet (Yset M) (aeval (aVec M) ℓ * h) = 0 := by
+    funext t
+    simp only [onSet_apply, Pi.zero_apply]
+    split_ifs with ht
+    · rw [Pi.mul_apply, haev, hhdef, Nx_on_Y hm hs hP hN hsym ht x]
+      linear_combination (∑ l, x l * aVec M l t) * hx₀Y t ht
+    · rfl
+  have hf0 := eq_zero_of_onY hm hs hP hfJ hfY
+  rcases hK h (MovingFrame.Hsp_le _ hH) ℓ hℓh hf0 with hl0 | hh
+  · apply hx₀0
+    funext i
+    have e := congrArg (eval (Pi.single i 1)) hl0
+    simp [hℓ, Pi.single_apply] at e
+    simpa using e
+  · exact hh0 hh
 
 end E11
 
