@@ -11587,3 +11587,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `r-3213`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechsunddreißigster Teil: Gegenlesung der Lage bei vierzehn und Fables Ersparnis
+
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-gegenlesung-m14-lage.md` mit ZIP. §§2–5 tragen, Satz P′ trägt. Korrekturen betreffen den Übertrag auf 14.3: π′ = 1, 2 und die Kernebene.
+- **Aufgenommen (Merge-Commit):** #1965, Fable `fable-ersparnis-und-steigung`. Kennzahlen n und T erklären die Ersparnis; Ivanovs Technik endet bei (2,3) genau bei 24m/5; vermutete Steigungen. Keine neue Schranke.
+- **Nachgerechnet:** beide, gleich.
+- **Zurück:** `chatgpt-gegenlesung-m14-lage`, `fable-ersparnis-und-steigung`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `r-3213`.
