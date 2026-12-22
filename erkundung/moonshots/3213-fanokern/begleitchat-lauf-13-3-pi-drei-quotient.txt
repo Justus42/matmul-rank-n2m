@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu opus-13-3-pi-drei-quotient (#1939), 22.12.2026, Cloud-Container
+PYTHONSAFEPATH=1 ./run.sh mit verfahren/ aus dem PR-Stand: „All three reference outputs match (166 s)“, Rückgabecode 0.

@@ -941,3 +941,50 @@ Vorbehalte, die die Gegenlesung beantworten muss:
 - Die Aussage „C₁₂ braucht die Nichtexistenz von E₁₁ nicht“ widerspricht der bisherigen Darstellung in `lage-n2m.md` §3.
 
 Das Lagebild bleibt unverändert, bis die Gegenlesung zurück ist.
+
+## Opus, #1939: `opus-13-3-pi-drei-quotient.md` (22.12.2026)
+
+**Ergebnis (übernommen):** Der Zweig π′ = 3, (0,0,1) fällt über eine Farbbilanz.
+- Lemma K gibt je Farbe E = E₀ + A⊗Ŵ_c + ein Vektor je unsichtbarem Einzel-Y. Daraus folgen β₀ ≥ 5 und β₁, β₂ ≥ 8.
+- In der Kollisionsfarbe mit α ≠ 0 gilt dim D_c ≥ 11 (erschöpfend), also β_c ≥ 10.
+- Zusammen 23 > β = 22.
+- Der vom Auftrag vorgeschlagene 60er-Quotient wird nicht gebraucht; Lemma S ist dort nicht eng.
+- Nebenbefund: Das Minimum in GK §5 ist 11, nicht 12. Das ändert nichts.
+
+**Nachgerechnet (Begleitchat):** `run.sh` mit `verfahren/` aus dem Repo, drei von drei Ausgaben gleich, 166 s.
+
+**Einordnung:** Damit sind alle drei Nebentupel bei π′ = 3 leer: (1,1,1) und (0,1,1) nach Dot, (0,0,1) nach Opus. Opus nimmt f₁ ≤ 1 noch über die 60. Nach der Punktdirektheit und ihrer Gegenlesung (#1942) gilt f₁ ≤ 1 auch ohne die 60.
+
+## Opus, #1942: Gegenlesung „13.3 ohne die 55 und die 60“ (22.12.2026)
+
+**Urteil (übernommen):** trägt mit Vorbehalten.
+- Satz P, H_v^map ≅ H, die Vererbung in beide Richtungen, der 59er-Quotient, nur C₁₂ (B₁₂ fällt mit 24 > 23), S24 und die Punktsumme 18 tragen.
+- Präzisierungen:
+  - Die 59 Stellen des Quotienten sind eine Teilmenge der ursprünglichen 64 mit projizierter Rechter; deshalb bleiben die linken Faktoren binär.
+  - PV §4 stützt sich auf Astra §6, erster Absatz. Das ist Prosa und nicht gegengelesen.
+  - Der 60er-Quotient in P3 §4.1 darf in späteren Schritten nicht als optimales Verfahren behandelt werden.
+- Korrektur: Die Eingangsliste muss R(⟨3,2,1⟩) = 6 und R(⟨3,2,2⟩) = 11 ausdrücklich führen.
+- Die C₁₂-Fallbeweise sind auf ihre Abhängigkeit geprüft, nicht auf ihre Richtigkeit.
+
+Teil 2 (vermutet):
+- Kürzerer Weg über k_H: Bei f(⟨r⟩) ≥ 2 liegt r im gemeinsamen H-Kern. Aus k_H = 13 folgte f₁ ≤ 1 ohne C₁₂.
+- Satz P für Ebenen.
+- Astra §6 gegenlesen und Satz P an echten Hopcroft–Kerr-Verfahren nachrechnen.
+
+**Nachgerechnet (Begleitchat):** `atlas-nachlauf.sh` und `j1-nachlauf.sh` laufen gleich; `ausgabe-j1-voll.txt` ist reproduziert.
+
+**Zum Vorbehalt der Rang 11:** Die Fundstelle fehlt nicht. Es gibt `stand.yml` r-223 (⟨2,2,3⟩ = 11 über jedem Körper, Marke Literatur: Alekseyev, Shitov über Yang §2) und `lit/WACHE.md` Z. 169. Der Eingang ist Literatur, nicht im Projekt geprüft.
+
+**Lage im Zweig g = 0, θ ≥ 1 des Profils 13.3 (Begleitchat, vermutet):**
+- Nach `stand.yml` liegt π′ zwischen 1 und 5.
+- π′ = 1, 2, 4 und 5 sind leer, π′ = 4 gegengelesen.
+- π′ = 3 ist jetzt in allen drei Nebentupeln leer.
+- Damit wäre der einzige offene Zweig von 13.3 leer, und R_F₂(⟨3,2,13⟩) = 65 wäre hergeleitet, als Prosa mit Programmen.
+
+Vorher muss Folgendes gegengelesen sein:
+- Dots π′ = 3 mit Astra §6: `auftrag-opus-gegenlesung-13-3-pi-drei.md`;
+- Opus' (0,0,1): `auftrag-chatgpt-gegenlesung-13-3-pi-drei-null-null-eins.md`.
+
+Weiterhin nicht neu gebaut sind die C₁₂-Programme `lift.cpp` und `tl_fast.cpp` (Front 9).
+
+`r-3213` und das Lagebild bleiben bis dahin unverändert.

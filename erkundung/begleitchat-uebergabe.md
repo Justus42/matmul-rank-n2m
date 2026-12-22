@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **923.**, der nächste der **924.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **924.**, der nächste der **925.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -406,3 +406,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 17:10:** Dot-Atlas der kleinen Ränge: 55 direkt ersetzt, offen ist die allgemeine Punktdirektheit über die 60. Vergeben: Dot Punktdirektheit. Die Opus-Aufträge zu π′ = 3 (0,0,1) und Lean E₁₁ waren seit dem Morgen nicht gestartet; Justus startet sie jetzt. S18-12 als #1935: Bericht fehlt noch, Actions fast ganz grün. LOG-Teil 922, nächster der 923.
 - **Titel ohne Zahlwörter:** #1916 („Siebenerklasse“), #1928 („drei Einsen“) und #1931 („null eins eins“) verstoßen gegen die Titelregel und sind schon gemergt. Künftig vor dem Öffnen jedes PR-Titels auf Zahlwörter prüfen, auch auf „null“, „eins“, „elf“ und Zusammensetzungen wie „Dreier“.
 - **22.12., 17:40:** Dots Bericht zur Punktdirektheit ist abgelegt. Satz P zeigt: Der geerbte 59er gehört nur zu C₁₂, damit gilt f₁ ≤ 1 ohne die 60, bedingt auf die C₁₂-Fallbeweise. Atlas und Punktdirektheit gehen gebündelt an Opus zur Gegenlesung. Das Lagebild §3 (m = 13 hängt an E₁₁) bleibt bis zum Urteil unverändert. LOG-Teil 923, nächster der 924.
+- **22.12., 18:10:** #1939 und #1942 aufgenommen. Bei π′ = 3 sind alle drei Nebentupel leer. Die Kette ohne 55 und 60 ist gegengelesen: trägt mit Vorbehalten. Zwei Gegenleseaufträge abgelegt, Ausgabe nach Merge: Opus liest Dots π′ = 3 und Astra §6, Dot liest Opus' (0,0,1). Danach Entscheidung über `r-3213` (F₂-Spalte) und das Lagebild. #1940 (Lean E₁₁, mit Workflow-Eintrag) wird nach grünen Actions eigens abgelegt. LOG-Teil 924, nächster der 925.
