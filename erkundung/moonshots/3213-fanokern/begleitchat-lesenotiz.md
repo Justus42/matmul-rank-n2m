@@ -1004,3 +1004,35 @@ Gegenlesung von Opus' Ausschluss π′ = 3, (0,0,1). Das ZIP liegt unter `chatgp
 **Nachgerechnet (Begleitchat):** Die elf Originaldateien im ZIP sind mit `main` byte-gleich. Das Ergebnis von `run.sh` steht in der Lauf-Datei.
 
 **Einordnung:** Damit ist (0,0,1) gegengelesen. K3 ist neu und selbst nicht gegengelesen. Er entlastet diesen Zweig, ändert aber nichts an der Lage der übrigen Kette, die über PD und C₁₂ läuft. Offen bleibt die Gegenlesung von Dots π′ = 3 (Nebentupel, (1,1,1), (0,1,1)) und Astra §6. Den Auftrag dazu hat Opus.
+
+## Opus, #1947: Gegenlesung von Dots π′ = 3 und Astra §6 (22.12.2026)
+
+**Urteil (übernommen):** trägt unter den übernommenen Eingängen.
+- Ohne Korrektur.
+- Drei Präzisierungen:
+  - P1: Bei `normal.py` und k = 2 ist nur der Fall k = 1 maßgeblich, weil K eine Gerade ist.
+  - P2: f₁ ≤ 1 geht in N3 genau einmal ein, an der Kerngeraden K = ker ℰ. E111, N011 und HB brauchen f₁ nicht.
+  - P3: zur Hebung.
+- Astra §6, erster Absatz, trägt: |Ω| ≥ 14 folgt aus Astra §§1–3 und dem Annullatorverbot in §4.
+- Drei Vorbehalte:
+  - V1: Die Registerregeln von D3 §§5–6 und ihre Programme sind nicht gegengelesen.
+  - V2: Die Filterkaskaden von N3 sind nur nachlaufen gelassen.
+  - V3: `hyper.cpp` in E111 ist nicht unabhängig nachgebaut.
+- Eigener Nachbau des Eingangsregisters (111 Zeilen, 388 925 Signaturen), des Abgaberegisters (66 Zeilen) und der Hebung, ohne Abweichung.
+- Teil 2 (vermutet):
+  - H1 könnte in allen 78 Zeilen mit D_in = κ₀ + j gelten.
+  - Atlas S24 könnte im Binärzweig PD ersetzen.
+  - Für (0,1,1) könnte ein Paar von Annullator-Funktionalen alles in einem Lauf erledigen.
+
+**Nachgerechnet (Begleitchat):** `run.sh` mit beiden Nachbauten, Ausgaben gleich.
+
+**Lage (Begleitchat, vermutet):** Im offenen Zweig g = 0, θ ≥ 1 des Profils 13.3 sind jetzt alle π′ = 1 bis 5 leer, und jeder Teil ist von einem anderen Modell gegengelesen.
+- π′ = 3: (0,0,1) durch Dot, (1,1,1) und (0,1,1) durch Opus.
+- Die Kette braucht weder die 55 noch die 60 (Opus #1942, Vorbehalte dort).
+
+Damit wäre R_F₂(⟨3,2,13⟩) = 65 hergeleitet, als Prosa mit Programmen. Was die Kette noch nicht trägt, sind die offenen Vorbehalte:
+- die Registerregeln von D3 §§5–6 (V1);
+- die C₁₂-Fallbeweise, darunter die zwei Lifts `lift.cpp` und `tl_fast.cpp`, die nie neu gebaut wurden;
+- Lemma D und die Paarzahl aus SK §2.1, beide Prosa.
+
+Bevor `r-3213` (F₂) oder das Lagebild etwas Neues sagen, sollten diese Stellen gegengelesen oder nachgebaut sein. Die Entscheidung trifft Justus.

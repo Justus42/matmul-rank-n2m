@@ -11499,3 +11499,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Zurück:** S18-13.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `stufe18`, alles unter `lean/`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertachtundzwanzigster Teil: Gegenlesung von Dots Teilen bei π′ = 3
+
+- **Aufgenommen (Merge-Commit):** #1947, Opus `opus-gegenlesung-13-3-pi-drei`. Dots Nebentupel, (1,1,1) und (0,1,1) mit Hebung tragen unter den übernommenen Eingängen. Astra §6, erster Absatz, trägt.
+- **Nachgerechnet:** die beiden Nachbauten von Opus, Ausgaben gleich.
+- **Zurück:** `opus-gegenlesung-13-3-pi-drei`.
+- **Gegengelesen:** vier Einträge zu π′ = 3 in `erkundung/stand.yml`.
+- **Nachgeführt:** Lesenotiz (mit Lage und offenen Vorbehalten), Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.
