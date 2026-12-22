@@ -425,3 +425,6 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 19:25:** #1952 aufgenommen: Registerregeln und Lemma D tragen. #1940 nachgetragen. Für m = 13 über F₂ ist nur noch der Nachbau der C₁₂-Lifts offen. Stufe 18: #1949 ist grün und noch nicht gemergt, danach folgen Withdraw und Neueinreichung. LOG-Teil 930, nächster der 931.
 - **22.12., 19:35, Stufe 18:** Die Durchsicht von 4ee9cddc fand nur die unvollständige Aufgabenliste im Claude-Code-Eintrag. Dafür ist S18-15 abgelegt. Nach dem Merge gleicht der Begleitchat den Stand noch einmal ab und gibt dann Commit und Notes für die Neueinreichung. LOG-Teil 931, nächster der 932.
   - **Prüfliste, Punkt 4 (neu):** Nach jeder Korrektur der YAML die Aufgaben- und Revisionsangaben (`S18-…`) gegen `git log` abgleichen.
+- **22.12., 21:25, Stufe 18:** Palomars Vorprüfung hat die Rolle von A-10 mit 380 Zeichen abgelehnt; erlaubt sind höchstens 200. Dafür ist S18-16 abgelegt.
+  - **Prüfliste, Punkt 5 (neu):** Vor jeder Einreichung die bekannten Feldgrenzen von Palomar maschinell prüfen: jede `role` höchstens 200 Zeichen, `project.description` höchstens 10 000 Zeichen.
+  - LOG-Teil 933, nächster der 934.

@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-22T19:35+01:00"
+stand: "2026-12-22T21:25+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -273,6 +273,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: s18-16-rollenlaenge, an: "Claude Code", modell: "Opus 5.5, Effort low", gegenstand: "Stufe 18: Rolle von A-10 unter sources[0].contributors auf höchstens 200 Zeichen (Palomar-Vorprüfung)", datei: "erkundung/stufe18/s18-16-auftrag-rollenlaenge.md", status: abgelegt, seit: "2026-12-22" }
   - { id: s18-15-aufgabenliste, an: "Claude Code", modell: "Opus 5.5, Effort low", gegenstand: "Stufe 18: Aufgabenliste im Claude-Code-Eintrag von automation.methods vervollständigen (S18-10 bis S18-15)", datei: "erkundung/stufe18/s18-15-auftrag-aufgabenliste.md", status: abgelegt, seit: "2026-12-22" }
   - { id: opus-gegenlesung-register-und-lemma-d, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "13.3: Registerregeln von D3 §§5–6 und Lemma D gegenlesen", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-register-und-lemma-d.md", status: zurueck, seit: "2026-12-22", hinweis: "trägt ohne Korrektur" }
   - { id: opus-nachbau-c12-lifts, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "C₁₂ Nr. 2: unabhängiger Nachbau der Grad-eins-Lifts (Einzelatom, Dreieratom)", datei: "erkundung/a10-a12/auftrag-opus-nachbau-c12-lifts.md", status: abgelegt, seit: "2026-12-22" }
