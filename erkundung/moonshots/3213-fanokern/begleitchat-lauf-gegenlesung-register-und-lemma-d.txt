@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu opus-gegenlesung-register-und-lemma-d (#1952), 22.12.2026
+run.sh (regeln.py, breite_eins.py, lemma_d.py mit python3 -I): „Alle drei Ausgaben stimmen.“, Rückgabecode 0, 60 s; zusätzlich byte-gleich mit den abgelegten Dateien.
