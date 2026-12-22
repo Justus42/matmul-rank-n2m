@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-22T18:10+01:00"
+stand: "2026-12-22T18:25+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -271,12 +271,13 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: s18-13-quellen-und-herkunft, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Stufe 18: Yang auf other, alle Quellen Label gegen Notiz, Stapletons Voraussetzung, Urheber der Datensuche", datei: "erkundung/stufe18/s18-13-auftrag-quellen-und-herkunft.md", status: abgelegt, seit: "2026-12-22" }
   - { id: opus-gegenlesung-13-3-pi-drei, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung von Dots π′ = 3 (Nebentupel, (1,1,1), (0,1,1) mit Hebung) und Astra §6 erster Absatz", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-13-3-pi-drei.md", status: abgelegt, seit: "2026-12-22" }
   - { id: chatgpt-gegenlesung-13-3-pi-drei-null-null-eins, an: ChatGPT, modell: "Dot", gegenstand: "Gegenlesung von Opus' Ausschluss π′ = 3, (0,0,1)", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-gegenlesung-13-3-pi-drei-null-null-eins.md", status: abgelegt, seit: "2026-12-22" }
   - { id: opus-gegenlesung-ohne-fuenfundfuenfzig-und-sechzig, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung Atlas und Punktdirektheit: 13.3 ohne 55 und 60", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-ohne-fuenfundfuenfzig-und-sechzig.md", status: zurueck, seit: "2026-12-22", hinweis: "trägt mit Vorbehalten" }
   - { id: chatgpt-13-3-punktdirektheit, an: ChatGPT, modell: "Dot", gegenstand: "13.3: allgemeine Punktdirektheit (f₁ ≤ 1) ohne R_F₂(⟨3,2,12⟩) ≥ 60", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-punktdirektheit.md", status: zurueck, seit: "2026-12-22", hinweis: "f₁ ≤ 1 ohne 60, bedingt auf die C₁₂-Fallbeweise" }
   - { id: chatgpt-13-3-ohne-fuenfundfuenfzig, an: ChatGPT, modell: "Dot", gegenstand: "13.3-Kette: Liste der Nutzungen binärer Untergrenzen kleinerer Breiten (45, 50, 55, 60) und Ersatz der 55", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-ohne-fuenfundfuenfzig.md", status: zurueck, seit: "2026-12-22", hinweis: "55 direkt ersetzt; offen die allgemeine Punktdirektheit über 60" }
-  - { id: s18-12-herkunftskennzeichnung, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Stufe 18: Hopcroft–Kerr und Lacelle in formalization.yaml von background auf other (Palomar-Hinweis, nicht blockierend)", datei: "erkundung/stufe18/s18-12-auftrag-herkunftskennzeichnung.md", status: vergeben, seit: "2026-12-22", hinweis: "Justus: korrigieren und neu einreichen, vorher bezahlte Probedurchsicht mit gpt-6.2-sol" }
+  - { id: s18-12-herkunftskennzeichnung, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Stufe 18: Hopcroft–Kerr und Lacelle in formalization.yaml von background auf other (Palomar-Hinweis, nicht blockierend)", datei: "erkundung/stufe18/s18-12-auftrag-herkunftskennzeichnung.md", status: zurueck, seit: "2026-12-22", hinweis: "#1935 nach stufe18 gemergt; Probedurchsicht findet Yang mit demselben Fehler" }
   - { id: chatgpt-13-3-pi-drei-null-eins-eins-hebung, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 3, (0,1,1): die drei letzten Zeilen durch exakte Hebung", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-drei-null-eins-eins-hebung.md", status: zurueck, seit: "2026-12-22", hinweis: "(0,1,1) leer" }
   - { id: fable-ersparnis-und-steigung, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Warum spart ⟨3,2,m⟩ (Blöcke), anders als n + p ≥ 6; Vermutung oder Weg zur exakten Steigung", datei: "erkundung/moonshots/auftrag-fable-ersparnis-und-steigung.md", status: vergeben, seit: "2026-12-22" }
   - { id: opus-lagebild, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "lage-n2m.md neu: Stand nach m, m > 20, Steigung, Körper, F₂-Abhängigkeitskette, Formate, Fronten, Regeln", datei: "erkundung/auftrag-opus-lagebild.md", status: zurueck, seit: "2026-12-22", hinweis: "#1930: lage-n2m.md neu (Stand 22.12., 15:30)" }
