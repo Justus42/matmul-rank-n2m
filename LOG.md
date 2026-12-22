@@ -11487,3 +11487,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebenundzwanzigster Teil: zweite Probedurchsicht und Auftrag zum Sol-Eintrag
+
+- **Stand:** #1945 (S18-13) ist nach `stufe18` gemergt. Seit 65c5d389 sind nur die YAML, eine Zeile in OVERVIEW und der Bericht geändert.
+- **Bezahlte Anfrage (von Justus freigegeben):** zweite Probedurchsicht mit openai/gpt-6.2-sol, 0,11 US-$. Ergebnis in `erkundung/stufe18/s18-probedurchsicht-zweite.md`.
+  - Punkt 1 (`other` bei Hopcroft–Kerr, Lacelle und Yang) widerspricht Palomars eigener Empfehlung und bleibt unberücksichtigt.
+  - Punkt 2 ist ein echter Widerspruch: `models` nennt nur Astra, `tool_setup` aber auch Sol.
+- **Entscheidung Justus:** Weg B. Punkt 2 wird mit S18-14 behoben, danach wird ohne weitere Probe zurückgezogen und neu eingereicht.
+- **Abgelegt (Ausgabe nach Merge):** S18-14.
+- **Zurück:** S18-13.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `stufe18`, alles unter `lean/`.

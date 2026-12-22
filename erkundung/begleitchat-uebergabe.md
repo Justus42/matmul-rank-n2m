@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **926.**, der nächste der **927.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **927.**, der nächste der **928.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -412,3 +412,6 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - **Prüfliste, Punkt 1 erweitert:** Label gegen Notiz bei **jeder** Quelle prüfen, nicht nur bei den genannten. Ein Korrekturauftrag nach einem Palomar-Hinweis prüft immer die ganze Klasse des Fehlers.
   - LOG-Teil 925, nächster der 926.
 - **22.12., 18:25:** Dots Gegenlesung von (0,0,1) ist abgelegt: Der Ausschluss trägt, und mit K3 genügt in diesem Zweig die 59 statt f₁ ≤ 1. Für π′ = 3 fehlt noch die Gegenlesung durch Opus (Dots drei Teile und Astra §6). Erst danach wird über `r-3213` (F₂) und das Lagebild entschieden. LOG-Teil 926, nächster der 927.
+- **22.12., 18:25, Stufe 18:** #1945 ist in `stufe18`. Die zweite Probedurchsicht beanstandet `other` bei drei Quellen; das ist Rauschen, weil Palomar selbst `other` empfohlen hat. Daneben findet sie den Widerspruch Sol/Astra in `automation.methods`. Justus hat Weg B gewählt: S18-14, danach Withdraw und Neueinreichung ohne weitere Probe.
+  - **Hinweis für Antworten an Justus:** Wartebedingungen vor einem Merge (z. B. „erst nach grünem Check“) stehen künftig als eigene, fett markierte erste Zeile ganz oben. Justus hat das ausdrücklich gewünscht.
+  - LOG-Teil 927, nächster der 928.
