@@ -11219,3 +11219,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhunderterster Teil: Durchsicht der Nacharbeit zum A₉-Eintrag
+
+- **Stufe 18, Pull Request 1904 (S18-11, an `stufe18`) geprüft:** elf Dateien byte-gleich von `main` (dazu `pruefer/zweitpruefung-s18/`, vom Agenten zusätzlich gefunden), alle 35 genannten Pfade vorhanden, Beschreibung 9 985 Zeichen, längste Rolle 189, keine `.lean`-Datei, kein Workflow, keine Comparator-Konfiguration gegen `9a61d1eb` geändert, Bau grün, Wortlaut zu Lacelle passt zum Feld `origin`.
+- **Zwei Folgefehler:** (1) Die jetzt mitgelieferte Fassung 3 des Eintragstexts behält im Abstract den beanstandeten Satz, und die Beschreibung verweist auf sie; (2) beim Kürzen fiel die Red-Team-Korrektur Nr. 5 (Yangs Schranke formalisiert, nicht vorausgesetzt) weg.
+- **Vergeben:** Nachtrag zu `S18-11` im Auftrag (Fassung 4, Nr. 5 wieder einsetzen, Kürzungen gegen Nr. 1 bis 38 abgleichen), auf demselben Pull Request.
+- **Nachgeführt:** Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiter Teil: D'Ambrosios Relationspreis leert zwei Zeilen bei π′ = 4
+
+- **Abgelegt (Upload, ohne Auftragsdatei):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-dambrosio-transfer.md` mit Prüfer: Acht-Slot-Bilanz im Quotienten X/W₀ nach D'Ambrosio; bei π′ = 4, θ = 2 fallen (8, 12, (4,8,8)) und (8, 13, (5,8,8)); 71 Zeilen bleiben.
+- **Nachgerechnet:** `run.sh` und `run-independent.sh`, alle Referenzen gleich.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

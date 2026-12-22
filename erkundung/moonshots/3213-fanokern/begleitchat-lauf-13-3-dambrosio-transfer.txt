@@ -1,0 +1,7 @@
+Begleitchat-Nachlauf von chatgpt-13-3-dambrosio-transfer (22.12.2026, Cloud-Container, zwei Kerne)
+PYTHONSAFEPATH=1 ./run.sh: Referenzen stimmen, Rückgabecode 0, 23 s.
+  distinct: basepairs 14400 basegood 2080 basecand 80 witness 0
+  equal:    first 72 basegood 0 basecand 0 witness 0
+PYTHONSAFEPATH=1 ./run-independent.sh: gleich ref/independent-distinct.txt, Rückgabecode 0, 65 s.
+  nodes 4037028 max_capped 8 witness 0
+Eingangszeilen ref/rows.jsonl: beide wörtlich in chatgpt-13-3-pi-vier/ref/rest.jsonl.

@@ -1,0 +1,2 @@
+valid pairs 120 120
+basepairs 14400 basegood 2080 basecand 80 witness 0 maxcoef 5 nodes 0 0 0 0 80 2 0 0 0
