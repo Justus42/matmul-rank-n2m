@@ -11417,3 +11417,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Vergeben:** `s18-12-herkunftskennzeichnung`.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhunderteinundzwanzigster Teil: Nebentupel (0,1,1) leer
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei-null-eins-eins-hebung.md` mit Prüfer. Die drei letzten Zeilen fallen, also ist (0,1,1) leer. Die Begründung nutzt den exakten Relationsraum der inaktiven Ω, skalare Funktionale und einen Viererschnitt nach Lemma S mit 45.
+- **Nachgerechnet:** Dots `run.sh`, alle Dateien gleich.
+- **Zurück:** `chatgpt-13-3-pi-drei-null-eins-eins-hebung`.
+- **Vergeben:** Dot `chatgpt-13-3-ohne-fuenfundfuenfzig`.
+- **Stufe 18:** S18-12 liegt als Pull Request 1935 an `stufe18` vor. Der Bericht folgt noch als zweiter Commit, die Actions laufen.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
