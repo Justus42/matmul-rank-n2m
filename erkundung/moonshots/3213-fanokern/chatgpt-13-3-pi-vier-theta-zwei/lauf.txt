@@ -1,0 +1,40 @@
+Binary low-budget label models: [(2, 18), (6, 3)] maximum 6
+Universal 0 only1 [(1, 2), (2, 4)]
+Universal 0 only2 [(1, 2), (2, 4)]
+Universal 0 equal [(1, 4), (2, 6)]
+Universal 0 independent [(2, 12)]
+Universal 0 proportional4 [(2, 4)]
+Universal 0 ratio2/1 [(2, 12)]
+Universal 0 ratio3/1 [(2, 12)]
+Universal 0 ratio1/2 [(2, 12)]
+Universal 0 ratio1/3 [(2, 12)]
+Universal 0 ratio2/3 [(2, 12)]
+Universal 0 ratio3/2 [(2, 12)]
+Universal 1 only1 [(1, 2), (2, 4)]
+Universal 1 only2 [(1, 2), (2, 4)]
+Universal 1 equal [(1, 2), (2, 4)]
+Universal 1 independent [(2, 6)]
+Universal 1 proportional4 [(2, 6)]
+Universal 1 ratio2/1 [(2, 6)]
+Universal 1 ratio3/1 [(2, 6)]
+Universal 1 ratio1/2 [(2, 6)]
+Universal 1 ratio1/3 [(2, 6)]
+Universal 1 ratio2/3 [(2, 6)]
+Universal 1 ratio3/2 [(2, 6)]
+Maximum binary coefficient span of admissible skew models: 2
+Smallest equal-model candidates: 36 transverse patterns [(4, 0, 0), (4, 0, 1), (4, 0, 2), (4, 0, 3), (4, 0, 4), (4, 1, 0), (4, 2, 0), (4, 3, 0), (4, 4, 0)]
+Both remaining normal coefficients binary multiples of gamma.
+Numeric rows 73
+Signatures 3965
+Binary allowed rows 65
+Binary allowed signatures 2390
+Nonzero allowed signatures 2534
+12 [4, 8, 8] 1 0 ['equal']
+12 [5, 7, 8] 7 3 ['equal', 'independent', 'only1', 'only2', 'ratio1/2', 'ratio1/3', 'ratio2/1', 'ratio2/3', 'ratio3/1', 'ratio3/2']
+12 [6, 6, 8] 5 1 ['equal', 'independent', 'only1', 'only2', 'ratio1/2', 'ratio1/3', 'ratio2/1', 'ratio2/3', 'ratio3/1', 'ratio3/2']
+12 [6, 7, 7] 5 0 ['equal', 'independent', 'only1', 'only2', 'ratio1/2', 'ratio1/3', 'ratio2/1', 'ratio2/3', 'ratio3/1', 'ratio3/2']
+13 [5, 8, 8] 1 0 ['equal']
+13 [6, 7, 8] 1 0 ['equal', 'independent', 'only1', 'only2', 'ratio1/2', 'ratio1/3', 'ratio2/1', 'ratio2/3', 'ratio3/1', 'ratio3/2']
+13 [7, 7, 7] 1 0 ['equal', 'independent', 'only1', 'only2', 'ratio1/2', 'ratio1/3', 'ratio2/1', 'ratio2/3', 'ratio3/1', 'ratio3/2']
+Minimum kappa row: {'pi': 4, 'kappa0': 0, 'j': 0, 'r': [0, 0, 0], 'e': [0, 0, 0], 'b': 0, 'D': 0, 'sides': [[0, 1, 1]], 'theta': [2], 'keilmask': 15}
+Alle sechs Referenzvergleiche stimmen.

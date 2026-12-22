@@ -11236,3 +11236,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertdritter Teil: gemeinsamer Keilraum bei π′ = 4
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-vier-theta-zwei.md` mit Prüfer: gemeinsamer Normalenpunkt der Keilabbildung, Binärzweig fällt bei max β_c ≤ 8, neuer Rangpreis; keine ganze Zeile fällt, 3 965 Breitensignaturen. Mit dem D'Ambrosio-Transfer bleiben bei π′ = 4 71 Zeilen.
+- **Nachgerechnet:** Dots `run.sh`, alle sechs Vergleiche gleich.
+- **Zurück:** `chatgpt-13-3-pi-vier-theta-zwei`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-vier-rest`; Opus 5.5 `gegenlesung-13-3-pi-vier-werkzeuge`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

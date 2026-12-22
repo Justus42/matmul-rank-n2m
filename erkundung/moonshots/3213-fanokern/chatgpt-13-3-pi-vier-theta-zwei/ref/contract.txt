@@ -1,0 +1,11 @@
+Rows: 73 by kappa [(0, 1), (1, 1), (2, 2), (3, 4), (4, 8), (5, 13), (6, 20), (7, 17), (8, 7)]
+Masks: [(4, 4), (5, 2), (12, 4), (15, 63)]
+Models: [('equal', 3263), ('independent', 752), ('only1', 1401), ('only2', 1401), ('proportional4', 642), ('ratio1/2', 752), ('ratio1/3', 752), ('ratio2/1', 752), ('ratio2/3', 752), ('ratio3/1', 752), ('ratio3/2', 752)]
+Surviving signatures: 3965
+{'pi': 4, 'kappa0': 8, 'j': 12, 'r': [4, 8, 8], 'e': [0, 0, 0], 'b': 0, 'D': 20, 'sides': [[0, 1, 1]], 'theta': [2], 'cut_loss': [20, 21, 22], 'keilmask': 4} signatures 1
+{'pi': 4, 'kappa0': 8, 'j': 12, 'r': [5, 7, 8], 'e': [0, 0, 0], 'b': 0, 'D': 20, 'sides': [[0, 1, 1]], 'theta': [2], 'cut_loss': [20, 21, 22], 'keilmask': 5} signatures 7
+{'pi': 4, 'kappa0': 8, 'j': 12, 'r': [6, 6, 8], 'e': [0, 0, 0], 'b': 0, 'D': 20, 'sides': [[0, 1, 1]], 'theta': [2], 'cut_loss': [20, 21, 22], 'keilmask': 5} signatures 5
+{'pi': 4, 'kappa0': 8, 'j': 12, 'r': [6, 7, 7], 'e': [0, 0, 0], 'b': 0, 'D': 20, 'sides': [[0, 1, 1]], 'theta': [2], 'cut_loss': [20, 21, 22], 'keilmask': 4} signatures 5
+{'pi': 4, 'kappa0': 8, 'j': 13, 'r': [5, 8, 8], 'e': [0, 0, 0], 'b': 0, 'D': 21, 'sides': [[0, 1, 1]], 'theta': [2], 'keilmask': 4} signatures 1
+{'pi': 4, 'kappa0': 8, 'j': 13, 'r': [6, 7, 8], 'e': [0, 0, 0], 'b': 0, 'D': 21, 'sides': [[0, 1, 1]], 'theta': [2], 'keilmask': 12} signatures 1
+{'pi': 4, 'kappa0': 8, 'j': 13, 'r': [7, 7, 7], 'e': [0, 0, 0], 'b': 0, 'D': 21, 'sides': [[0, 1, 1]], 'theta': [2], 'keilmask': 12} signatures 1
