@@ -34,7 +34,7 @@ Alle Rahmen brauchen eine Farbe und eine Zeile in allgemeiner Lage. Über kleine
 
 **Hergeleitet.** In der Schreibweise oben ist das für ⟨3,2,m⟩:
 - d₀(t) = v₀ᵀA_tφ₀ ≠ 0 für alle t; a_i = (v_iᵀA_tφ₀)/d₀ für i = 1, 2 mit einer Basis v₀, v₁, v₂; ε = (v₀ᵀA_tφ₁)/d₀ für eine zweite Farbe φ₁.
-- P = {(d₀(t)·ρ_{φ₀}(t)·x)_t : x ∈ K^m}, Dimension m. Q = ker Γ, Dimension r − 3m. Brent gibt P + a₁P + a₂P ⊆ Q.
+- p(x) = (d₀(t)·ρ_{φ₀}(t)·x)_t für x ∈ K^m, und P = {p(x)}, Dimension m. Q = ker Γ, Dimension r − 3m. Brent gibt P + a₁P + a₂P ⊆ Q.
 - Ivanovs J ist Q/P, Dimension r − 4m = m − k. Seine F_i sind x ↦ [a_i·p(x)].
 - H = {h ∈ P : a₁h, a₂h ∈ P} ist der gemeinsame Kern von F₁ und F₂ (bei Ivanov N). W = {h ∈ H : a₁h, a₂h ∈ H}.
 
