@@ -692,3 +692,18 @@ Antwort auf `auftrag-chatgpt-13-3-klassen-elf-bis-dreizehn.md` (Schritt S4, Rest
 **Nachgerechnet (Begleitchat).** `run.sh` (1 s): alle sechs Dateien gleich. Der Eingang ist byte-gleich mit dem Register aus Klasse 14.
 
 **Einordnung.** In meinem Auftrag stand irrtümlich „β_c < w_c“ statt „β_c > w_c“. Dot hat den Fehler erkannt und richtig gelesen. Die Wirkung hängt am neuen Test §4.1 und an der t = 0-Normalform. Bei der gebündelten Gegenlesung sind beide genau zu prüfen. Folgeauftrag an Dot: der Rest von Klasse 13 über den gesättigten Schnitt (`auftrag-chatgpt-13-3-klasse-dreizehn-schnitt.md`).
+
+## Opus, Pull Request 1917: `opus-13-3-klassen-eins-zwei.md` (22.12.2026)
+
+Antwort auf `auftrag-opus-13-3-klassen-eins-zwei.md` mit Nachtrag (Schritt S1). Programme unter `opus-13-3-klassen-eins-zwei/`, gescheiterte Vollsuche in `versuche/V-O133-klassen-eins-zwei-vollsuche.md`, Stichprobe in `begleitchat-lauf-13-3-klassen-eins-zwei.txt`.
+
+**Ergebnis (übernommen).**
+- Für die Schnittdimension der beiden Fünferhüllen gilt d = dim(Ŵ₀ ∩ Ŵ₁) ∈ {1, 2}. Genauer gilt d + k ≤ 2 (Lemma A, deckt sich mit V2).
+- **Relationssatz R:** Relationen unter den Farbe-2-Komponenten der 16 Ω liefern injektiv Elemente von A ⊗ (Ŵ₀ ∩ Ŵ₁). Sie liegen in Λ₀, und es gibt mindestens drei.
+- **d = 1 ist leer (Satz B).** Die Begründung ist eine Zählung: An einem Punkt im Träger des Schnittvektors müssen die ℓ₂ ganz A aufspannen. Dafür braucht es drei verschiedene ℓ₁ außerhalb starrer Punkte, der Überschuss gibt nur zwei.
+- **d = 2 bleibt offen**, mit den notwendigen Bedingungen N1 bis N6. Kein Ω hat ρ₀ = 0 oder ρ₁ = 0. Es gilt dim 𝔎 ∈ {4, 5, 6}. Beide Seiten sehen denselben Relationsraum, und er liegt in Λ₀.
+- In 26 Lagen (15 vollständig, 135 358 Ω-Mengen) gab es keinen Treffer. In der Stichprobe spannen „Quadrate“ den Relationsraum auf, und N4 scheitert an den Paketpunkten (vermutet).
+
+**Nachgerechnet (Begleitchat, Stichprobe).** Die 19 325 Lagen stimmen. Die vollständig durchlaufenen Lagen der vier Teillisten stimmen mit `lauf3.txt` überein, ohne Treffer. In der allgemeinsten Lage gibt es keinen d = 1-Treffer. Die Vollsuche ist nicht nachgelaufen.
+
+**Einordnung.** Opus' Vorschlag für d = 2, die Quadratstruktur herzuleiten und N4 an den Paketpunkten zu zählen, ist ein Weg ohne Rechnung wie bei Satz B. Damit sollte es weitergehen, nach der gebündelten Gegenlesung oder als eigener Auftrag. Bis dahin geht eine Bestandsaufnahme der Werkzeuge an Opus (`erkundung/auftrag-opus-bestandsaufnahme-werkzeuge-f2.md`). Sie soll für diese und die anderen offenen Stellen vorhandene Werkzeuge und Kombinationen finden.

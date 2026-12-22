@@ -1,0 +1,6 @@
+Begleitchat-Stichprobe zu opus-13-3-klassen-eins-zwei (22.12.2026, Cloud-Container, zwei Kerne)
+place.py: 19325 Lagen (145 s), wie im Bericht.
+enum3 (alle Tests N1-N6), je Teil die ersten Lagen mit Deckel 15 s, 140 s je Teil: 16 Lagen gestartet, 9 vollständig, keine Treffer.
+Vollständige Lagen haben dieselbe Zahl Konfigurationen (0) und keine Treffer wie lauf3.txt; gedeckelte Lagen hängen von der Rechnergeschwindigkeit ab.
+enum, allgemeinste Lage, 90 s: 0 Treffer für d = 1.
+Die Vollsuche ist nicht nachgelaufen (im Bericht als zu teuer ausgewiesen).
