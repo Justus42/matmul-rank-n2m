@@ -11277,3 +11277,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebter Teil: Fables Satz U gegengelesen
+
+- **Abgelegt (Pull Request 1913, enthalten):** Opus `erkundung/moonshots/3213-fanokern/gegenlesung-fable-13-3-rest.md`: Schritt S0 trägt, Satz U gilt für jeden binären Produktspann, (5,5,11) mit Breite 9 fällt in jeder Zeile; Präzisierungen P1 bis P5.
+- **Nachgerechnet:** Opus' `run.sh`, bis auf Zeitangaben gleich.
+- **Zurück:** `gegenlesung-fable-13-3-rest`.
+- **Vergeben:** Opus 5.5 `opus-13-3-gleichheitsfaelle` (S2). Nachtrag zu `opus-13-3-klassen-eins-zwei` mit dem Filter V2.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

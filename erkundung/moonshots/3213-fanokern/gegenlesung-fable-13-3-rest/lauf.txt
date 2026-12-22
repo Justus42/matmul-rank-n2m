@@ -1,0 +1,71 @@
+=== run U: Satz U on spans the report did not use
+A: Hopcroft-Kerr m = 6 and m = 7 (not used in the report)
+  HK6: m=6 dim V=12 theta=0 beta=[4, 4, 4] w=[4, 4, 4] what=[4, 4, 4] Omega basis solutions=8
+     (012) 3*2-4<= 2+0; (021) 3*2-4<= 2+0; (102) 3*2-4<= 2+0; (120) 3*2-4<= 2+0; (201) 3*2-4<= 2+0; (210) 3*2-4<= 2+0
+  HK7: m=7 dim V=14 theta=0 beta=[4, 4, 6] w=[4, 4, 6] what=[4, 4, 6] Omega basis solutions=7
+     (012) 3*1-3<= 1+1; (021) 3*3-6<= 3+1; (102) 3*1-3<= 1+1; (120) 3*3-6<= 3+1; (201) 3*3-4<= 3+5; (210) 3*3-4<= 3+5
+B: direct sums with own colour permutation and GL(A) per summand, then GL(X)
+  HK6+HK5: m=11 dim V=22 theta=0 beta=[7, 7, 8] w=[7, 7, 8] what=[7, 7, 8] Omega basis solutions=13
+     (012) 3*3-6<= 3+1; (021) 3*4-8<= 4+1; (102) 3*3-7<= 3+1; (120) 3*4-8<= 4+1; (201) 3*4-7<= 4+3; (210) 3*4-7<= 4+3
+  HK6+HK8+HK5: m=19 dim V=38 theta=0 beta=[11, 11, 16] w=[11, 11, 15] what=[11, 11, 15] Omega basis solutions=21
+     (012) 3*4-9<= 4+1; (021) 3*8-16<= 8+1; (102) 3*4-10<= 4+1; (120) 3*8-16<= 8+1; (201) 3*8-11<= 8+11; (210) 3*8-11<= 8+11
+  HK5+HK8+HK6: m=19 dim V=38 theta=0 beta=[11, 11, 16] w=[11, 11, 15] what=[11, 11, 15] Omega basis solutions=21
+     (012) 3*4-9<= 4+1; (021) 3*8-16<= 8+1; (102) 3*4-10<= 4+1; (120) 3*8-16<= 8+1; (201) 3*8-11<= 8+11; (210) 3*8-11<= 8+11
+  65er+HK5: m=18 dim V=36 theta=0 beta=[10, 16, 10] w=[10, 14, 10] what=[10, 14, 10] Omega basis solutions=18
+     (012) 3*8-16<= 8+2; (021) 3*4-9<= 4+2; (102) 3*8-10<= 8+18; (120) 3*8-10<= 8+18; (201) 3*4-9<= 4+2; (210) 3*8-16<= 8+2
+  65er+HK6: m=19 dim V=38 theta=0 beta=[11, 16, 11] w=[11, 14, 11] what=[11, 14, 11] Omega basis solutions=21
+     (012) 3*8-16<= 8+1; (021) 3*5-10<= 5+1; (102) 3*8-11<= 8+15; (120) 3*8-11<= 8+15; (201) 3*5-11<= 5+1; (210) 3*8-16<= 8+1
+   after A, B: 104 spans
+C: non-minimal spans: a direct sum plus one to three random rank-one products
+  HK7+HK5+rand: m=12 dim V=26 theta=3 beta=[7, 9, 8] w=[7, 9, 8] what=[8, 11, 10] Omega basis solutions=13
+     (012) 3*2-5<= 2+3; (021) 3*1-3<= 1+3; (102) 3*2-5<= 2+9; (120) 3*4-10<= 4+9; (201) 3*1-3<= 1+7; (210) 3*4-10<= 4+7
+  HK8+HK6+rand: m=14 dim V=30 theta=4 beta=[8, 8, 12] w=[8, 8, 11] what=[10, 9, 13] Omega basis solutions=18
+     (012) 3*1-3<= 1+2; (021) 3*5-12<= 5+2; (102) 3*1-3<= 1+2; (120) 3*4-11<= 4+2; (201) 3*5-9<= 5+10; (210) 3*4-10<= 4+10
+   after C: 204 spans
+D: small m, pairs in random colours plus random rank-one products
+  triv m=3: m=3 dim V=10 theta=1 beta=[3, 5, 1] w=[2, 3, 1] what=[2, 3, 2] Omega basis solutions=11
+     (012) 3*1-2<= 1+5; (021) 3*0-0<= 0+5; (102) 3*1-2<= 1+6; (120) 3*1-1<= 1+6; (201) 3*0-0<= 0+0; (210) 3*1-2<= 1+0
+  triv m=4: m=4 dim V=13 theta=2 beta=[3, 6, 3] w=[3, 4, 3] what=[4, 4, 3] Omega basis solutions=13
+     (012) 3*1-2<= 1+1; (021) 3*0-0<= 0+1; (102) 3*1-1<= 1+9; (120) 3*0-0<= 0+9; (201) 3*0-0<= 0+1; (210) 3*0-0<= 0+1
+   after D: 2204 spans
+ordered colour triples checked: 13224
+slack ubar_a + Delta_a - (3 z_c - dim G_b), counts (9 = 9 or more): {0: 1857, 1: 1073, 2: 1364, 3: 1542, 4: 1156, 5: 964, 6: 847, 7: 590, 8: 492, 9: 3339}
+slack 0 with z_c > 0 and positive left side: 511; examples (span, (a,b,c), z_c, dim G_b, ubar_a, Delta_a): [('HK6', (0, 1, 2), 2, 4, 2, 0), ('HK6', (0, 2, 1), 2, 4, 2, 0), ('HK6', (1, 0, 2), 2, 4, 2, 0), ('HK6', (1, 2, 0), 2, 4, 2, 0)]
+orders with Delta_a = 0: 1982, of these with slack 0: 1857
+Satz U, its chain bound, step 1 (G_a + G_b = A (x) Z_c, E = D + K) and 'Omega = tau(l_b (x) rho_c) mod hull pairs, Y in hull pairs' hold everywhere (18 s)
+=== run P: Satz 1 to 3, Hilfssatz K, Satz U with two packets
+HK6: m=6, 40 spans with two packets (53 tries)
+HK7: m=7, 40 spans with two packets (47 tries)
+HK5+HK6: m=11, 40 spans with two packets (43 tries)
+HK5+HK5: m=10, 40 spans with two packets (40 tries)
+HK5+HK6: m=11, 40 spans with two packets (41 tries)
+HK7+HK5: m=12, 40 spans with two packets (40 tries)
+modes: {'on': 38, 'random': 74, 'off': 128, 'discarded: packet products dependent on the pairs': 13}
+rank-one Omega products checked: 2687, active among them: 187
+point-direct colours: 376, with excess 0: 0 (ordered pairs)
+foreign representatives tested against Hilfssatz K: 187
+third colours under two right-direct colours with an active Omega off the line: 29
+Lemma H and Hilfssatz K on random point spaces: 1021 kernel vectors
+failed checks: none (4 s)
+=== run R: recount of section 5.2
+rows 71, width signatures 3955, classes (beta, w) 70
+signatures with beta = (5,5,11) up to order, by (w of the 11-colour, other w): {(9, (5, 5)): 164, (10, (5, 5)): 160, (11, (5, 5)): 109}
+removed (w of the 11-colour <= 9): 164, by kappa0: {0: 3, 1: 3, 2: 6, 3: 16, 4: 31, 5: 61, 6: 44}
+remaining signatures 3791, classes 67, rows left empty 0
+classes up to colour order: 14
+    ((5, 5), (5, 5), (11, 10))
+    ((5, 5), (5, 5), (11, 11))
+    ((5, 5), (6, 6), (10, 9))
+    ((5, 5), (6, 6), (10, 10))
+    ((5, 5), (7, 6), (9, 9))
+    ((5, 5), (7, 7), (9, 8))
+    ((5, 5), (7, 7), (9, 9))
+    ((5, 5), (8, 6), (8, 8))
+    ((5, 5), (8, 7), (8, 8))
+    ((5, 5), (8, 8), (8, 8))
+    ((6, 6), (6, 6), (9, 9))
+    ((6, 6), (7, 6), (8, 8))
+    ((6, 6), (7, 7), (8, 8))
+    ((7, 7), (7, 7), (7, 7))
+report's file rest-nach-farbquotient.jsonl equals own filter: True
+classes up to order in the kappa0 = 0 rows: 10

@@ -628,3 +628,20 @@ Auftrag `auftrag-fable-13-3-rest.md` (Claude Code, Fable, Effort high).
 - Laut Dot enthält der Beweis auch R(⟨3,4,4⟩) ≥ 33 in Charakteristik null. Vom Begleitchat nicht nachgesehen.
 
 **Hinweis von Dot (übernommen, nicht geprüft).** Wierengas Stationarität beweglicher Räume (`proof/stability.md`, Kapitel 8) braucht einen Faktor 2. Dot schlägt einen Ersatz über Hasse-Koeffizienten vor und will ihn am Keilraum von 13.3 testen. Daraus der Auftrag `auftrag-chatgpt-13-3-stationaritaet.md`, Ziel: der Zweig σ ≠ 0 bei π′ = 4. Schritt S1 geht dafür an Claude Code (`auftrag-opus-13-3-klassen-eins-zwei.md`).
+
+## Opus, Pull Request 1913: `gegenlesung-fable-13-3-rest.md` (22.12.2026)
+
+Auftrag `auftrag-gegenlesung-fable-13-3-rest.md` (Opus 5.5, Effort high), Schritt S0.
+
+**Ergebnis (übernommen).** **Kein falscher Schritt, keine Lücke, die ein Ergebnis von S0 ändert.** Präzisierungen P1 bis P5.
+- **Satz U gilt für jeden binären Produktspann.** Gebraucht wird nur τ(E) ⊆ R und dass R von Rang-eins-Tensoren erzeugt wird. Ohne Verletzung nachgerechnet an 2 204 Spannen, die Fable nicht benutzt hat, und an 240 eigenen mit zwei Paketen. Scharf bei Hopcroft–Kerr m = 6.
+- Alle vier Prüfstellen Fables tragen; t₂ = 0 in §5.1 mit P3.
+- **(5,5,11) mit Breite 9 fällt in jeder Zeile.** Die Zählung (164 Signaturen, 14 Klassen) ist nachgerechnet, Fables Register stimmt zeilenweise.
+- **Teil 2 (vermutet):**
+  - V1: Eine starre und eine rechts direkte Farbe geben t = 0 in der dritten; zwei rechts direkte geben t ≤ 1. Das teilt die Klassen 6, 7, 10, 11, 13, 14 weiter auf. Bei (7,7,7) fällt das Muster (2,2,2).
+  - V2: Filter für S1, d + k ≤ 2.
+  - V3: S4 braucht die Kollisionen aus Hilfssatz K; ein endlicher Test über die t-Muster von (7,7,7) liegt nahe.
+
+**Nachgerechnet (Begleitchat).** Sein `run.sh` (15 s): bis auf Zeitangaben gleich.
+
+**Folge.** S2 an Opus (`auftrag-opus-13-3-gleichheitsfaelle.md`). Nachtrag mit V2 an S1. V1 und V3 sind für S3/S4 vorgemerkt.
