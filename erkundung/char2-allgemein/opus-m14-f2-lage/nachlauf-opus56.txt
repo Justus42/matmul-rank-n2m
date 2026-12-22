@@ -1,0 +1,14 @@
+Nachlauf von erkundung/char2-allgemein/opus56-moonshot-m14-m15/run.sh
+(Kopie des Ordners im Arbeitsverzeichnis, unverändert; katalog-export verlinkt).
+
+Laufzeit (time):  real 7m31.790s   user 28m46.537s   sys 0m0.673s
+
+Vergleich mit der Originalausgabe lauf.txt:
+  diff lauf.txt lauf-neu.txt
+  66d65
+  < exit 0
+Einziger Unterschied ist die Zeile "exit 0" am Ende der Originaldatei,
+die run.sh selbst nicht schreibt.
+
+survivors-0.json bis survivors-3.json: byte-gleich mit den Dateien im Ordner
+(cmp ohne Abweichung).
