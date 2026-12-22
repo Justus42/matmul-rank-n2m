@@ -11228,3 +11228,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiter Teil: D'Ambrosios Relationspreis leert zwei Zeilen bei π′ = 4
+
+- **Abgelegt (Upload, ohne Auftragsdatei):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-dambrosio-transfer.md` mit Prüfer: Acht-Slot-Bilanz im Quotienten X/W₀ nach D'Ambrosio; bei π′ = 4, θ = 2 fallen (8, 12, (4,8,8)) und (8, 13, (5,8,8)); 71 Zeilen bleiben.
+- **Nachgerechnet:** `run.sh` und `run-independent.sh`, alle Referenzen gleich.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

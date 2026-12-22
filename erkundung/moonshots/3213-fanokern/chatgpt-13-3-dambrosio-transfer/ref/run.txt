@@ -1,0 +1,8 @@
+1552 630
+1488 174
+1440 630
+1440 198
+valid pairs 120 120
+basepairs 14400 basegood 2080 basecand 80 witness 0 maxcoef 5 nodes 0 0 0 0 80 2 0 0 0
+first 72 basegood 0 basecand 0 witness 0 maxcoef 0 depths 1 68 384 0 0 nodes 0 0 0 0 0 0 0 0 0
+Referenzen stimmen; Exitcode 0.

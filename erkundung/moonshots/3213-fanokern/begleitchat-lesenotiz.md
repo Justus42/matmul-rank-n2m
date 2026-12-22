@@ -543,3 +543,18 @@ Antwort auf `auftrag-chatgpt-13-3-pi-vier.md`. Bericht und Prüfer unter `chatgp
 **Nachgerechnet (Begleitchat).** `PYTHONSAFEPATH=1 ./run.sh`: alle Vergleiche gleich, Rückgabecode 0.
 
 **Einordnung.** Für §4 ist die binäre Untergrenze 55 bei Breite elf ein Eingang; E₁₁ über F₂ steht in Prosa, in Lean ist (11, 21) noch offen.
+
+## Dot, Upload: `chatgpt-13-3-dambrosio-transfer.md` (22.12.2026)
+
+Ohne Auftragsdatei: Anfrage von Justus direkt an Dot. Bericht und Prüfer unter `chatgpt-13-3-dambrosio-transfer/`, Lauf in `begleitchat-lauf-13-3-dambrosio-transfer.txt`.
+
+**Ergebnis (übernommen).**
+- Übertragen wird das algebraische Prinzip aus I. D’Ambrosio, „The Exact F₂-Rank of 2×3 by 3×4 Matrix Multiplication“, §§2–5 (Fundstelle laut Dot: hexagonmath.org/pdf/2612.04535, indexiert unter aixiv.online/abs/2612.07630; vom Begleitchat nicht geprüft). Kern ist eine Quotienten-Rangbilanz für Relationen.
+- Im Profil 13.3 sind die drei unmittelbaren Schnittungleichungen schon scharf (Σ Überschüsse 27 = 25 + θ). Neu ist ein gemeinsamer Quotient X/W₀ mit acht Slots, in dem zwei Paketspalten und die Reste der acht aktiven Ω Rang acht haben müssen. Rang ≤ 3 dim F₀ + 2 erzwingt dim F₀ = 2.
+- Vollständiger endlicher Test (174 bzw. 198 Schlüssel): **Die zwei Zeilen (κ₀, j, r) = (8, 12, (4,8,8)) und (8, 13, (5,8,8)) bei π′ = 4, θ = 2 fallen**, für gleiche und verschiedene Paketpunkte. **71 Zeilen bleiben.**
+- Allgemein: Rang ≤ 3 dim F₀ + t bei t Dreierpaketen in derselben Slotarchitektur. Vermutet: nächster Transfer auf (6,7,8), j = 13, mit Ausnahmeachsen.
+- Dot nennt einen „jüngsten Halbbinaritätsbericht“, den er nicht braucht. Der liegt dem Begleitchat nicht vor.
+
+**Nachgerechnet (Begleitchat).** `PYTHONSAFEPATH=1 ./run.sh`: alle Referenzen gleich, Rückgabecode 0. `run-independent.sh` (zweite Kontrolle für verschiedene Punkte, 4 037 028 Zustände, kein Zeuge): gleich, Rückgabecode 0. Die beiden Eingangszeilen in `ref/rows.jsonl` stehen wörtlich in `chatgpt-13-3-pi-vier/ref/rest.jsonl`.
+
+**Einordnung.** Der Auftrag `chatgpt-13-3-pi-vier-theta-zwei` (alle 73 Zeilen) bleibt vergeben. Dieser Bericht leert davon zwei.

@@ -1,0 +1,1 @@
+first 72 basegood 0 basecand 0 witness 0 maxcoef 0 depths 1 68 384 0 0 nodes 0 0 0 0 0 0 0 0 0
