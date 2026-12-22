@@ -1,0 +1,84 @@
+A blob D3 rest.jsonl ba6bf098f9885b57d327cbb2608097757aadac21
+A sha256 N3 input.jsonl b1b62ab06bd22de16b344e1d9777637da186d2bcbb1e8906de183891dbbaf2b7
+A rows pi=3 in D3: 111  rows in N3 input: 111
+A rows identical apart from sides: True
+A sides in D3: [(((0, 0, 1), (0, 1, 1), (1, 1, 1)), 111)]
+A sides in N3 input: [(((0, 1, 1), (1, 1, 1)), 111)]
+A width signatures per side tuple: 388925
+A rows by kappa0: [(0, 1), (1, 1), (2, 2), (3, 4), (4, 8), (5, 13), (6, 22), (7, 26), (8, 25), (9, 9)]
+A (b,e) values: [((0, (0, 0, 0)), 111)]
+A rows with D_in = sum r: 111  with D_in >= kappa0 + j: 111  with D_in = kappa0 + j: 78
+A kappa0=9 row (12, (5, 7, 9), 21, '{"21": [[0, 0, 1]], "22": [[0, 0, 1], [0, 1, 1], [1, 1, 1]]}')
+A kappa0=9 row (12, (5, 8, 8), 21, '{"21": [[0, 0, 1]], "22": [[0, 0, 1], [0, 1, 1], [1, 1, 1]]}')
+A kappa0=9 row (12, (6, 6, 9), 21, '{"21": [[0, 0, 1]], "22": [[0, 0, 1], [0, 1, 1], [1, 1, 1]]}')
+A kappa0=9 row (12, (6, 7, 8), 21, '{"21": [[0, 0, 1]], "22": [[0, 0, 1], [0, 1, 1], [1, 1, 1]]}')
+A kappa0=9 row (12, (7, 7, 7), 21, '{"21": [[0, 0, 1]], "22": [[0, 0, 1], [0, 1, 1], [1, 1, 1]]}')
+A kappa0=9 row (13, (5, 8, 9), 22, 'null')
+A kappa0=9 row (13, (6, 7, 9), 22, 'null')
+A kappa0=9 row (13, (6, 8, 8), 22, 'null')
+A kappa0=9 row (13, (7, 7, 8), 22, 'null')
+A2 own numeric rows: 111  own signatures: 388925
+A2 rows equal to register: True  signature counts equal: True
+B final-0 rows 66 signatures 149 models 24 [0, 1, 2, 3, 5, 6, 8, 11, 12, 13, 14, 15, 24, 26, 27, 28, 29, 31, 32, 33, 35, 36, 38, 39]
+B final-0 rows by kappa0 [(6, 22), (7, 23), (8, 19), (9, 2)] beta/w types [(((6, 8, 8), (6, 8, 8)), 66), (((8, 6, 8), (8, 6, 8)), 51), (((8, 8, 6), (8, 8, 6)), 32)]
+B final-1 rows 5 signatures 8 models 20 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+B final-1 rows by kappa0 [(9, 5)] beta/w types [(((6, 8, 8), (6, 8, 8)), 3), (((7, 7, 8), (7, 7, 8)), 3), (((7, 8, 7), (7, 8, 7)), 1), (((8, 7, 7), (8, 7, 7)), 1)]
+B handover final-0.jsonl -> chatgpt-13-3-pi-drei-null-eins-eins/rows.jsonl True 5ffd7ec6be190a05e27d2b1317ab9d821b98f4d4
+B handover contract-0.jsonl -> chatgpt-13-3-pi-drei-null-eins-eins/models.jsonl True 54c6ccd0637736d34c2720153d9e55d644084a64
+B handover final-1.jsonl -> chatgpt-13-3-pi-drei-eins-eins-eins/rows.jsonl True 9e0f4a2cbde3905ae4f8ef0066daff66684203b9
+B handover contract-1.jsonl -> chatgpt-13-3-pi-drei-eins-eins-eins/models.jsonl True e703b638e510e776ed5f633e3615a47576551f13
+B handover rest.jsonl -> chatgpt-13-3-pi-drei-null-eins-eins-hebung/input/rest.jsonl True 49094950b09340351ffbd32afa4620007926ad7d
+B handover rest-models.jsonl -> chatgpt-13-3-pi-drei-null-eins-eins-hebung/input/rest-models.jsonl True 76239c966d71d9cbf8083bc9f2e929d9dfa8fe37
+B N011 rest rows 3 signatures 3 models [0, 1, 2, 3, 24, 28, 32, 36] [(6, 11, [5, 6, 6], 17), (7, 12, [5, 7, 7], 19), (8, 12, [6, 7, 7], 20)]
+B N011 rest rows contained in the 66: True
+B 111 -> 66 removes 45 rows; 66 -> 3 removes 63
+C (1,1,1) model 0 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 27
+C (1,1,1) model 1 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 28
+C (1,1,1) model 2 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 28
+C (1,1,1) model 3 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 27
+C (1,1,1) model 4 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 27
+C (1,1,1) model 5 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 28
+C (1,1,1) model 6 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 28
+C (1,1,1) model 7 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 27
+C (1,1,1) model 8 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 27
+C (1,1,1) model 9 beta [6, 8, 8] w [6, 8, 8] e_c [2, 2, 2] dims D_c [8, 10, 10] sum 28 L_D 27
+C (1,1,1) model 10 beta [7, 7, 8] w [7, 7, 8] e_c [0, 2, 2] dims D_c [8, 9, 10] sum 27 L_D 27
+C (1,1,1) model 11 beta [7, 7, 8] w [7, 7, 8] e_c [2, 0, 2] dims D_c [9, 8, 10] sum 27 L_D 27
+C (1,1,1) model 12 beta [7, 8, 7] w [7, 8, 7] e_c [0, 2, 2] dims D_c [8, 10, 9] sum 27 L_D 27
+C (1,1,1) model 13 beta [7, 8, 7] w [7, 8, 7] e_c [2, 2, 0] dims D_c [9, 10, 8] sum 27 L_D 27
+C (1,1,1) model 14 beta [8, 6, 8] w [8, 6, 8] e_c [2, 2, 2] dims D_c [10, 8, 10] sum 28 L_D 27
+C (1,1,1) model 15 beta [8, 6, 8] w [8, 6, 8] e_c [2, 2, 2] dims D_c [10, 8, 10] sum 28 L_D 27
+C (1,1,1) model 16 beta [8, 7, 7] w [8, 7, 7] e_c [2, 0, 2] dims D_c [10, 8, 9] sum 27 L_D 27
+C (1,1,1) model 17 beta [8, 7, 7] w [8, 7, 7] e_c [2, 2, 0] dims D_c [10, 9, 8] sum 27 L_D 27
+C (1,1,1) model 18 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 2] dims D_c [10, 10, 8] sum 28 L_D 27
+C (1,1,1) model 19 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 2] dims D_c [10, 10, 8] sum 28 L_D 27
+C (1,1,1) summary [(((8, 9, 10), 27, 27), 1), (((8, 10, 9), 27, 27), 1), (((8, 10, 10), 28, 27), 6), (((8, 10, 10), 28, 28), 4), (((9, 8, 10), 27, 27), 1), (((9, 10, 8), 27, 27), 1), (((10, 8, 9), 27, 27), 1), (((10, 8, 10), 28, 27), 2), (((10, 9, 8), 27, 27), 1), (((10, 10, 8), 28, 27), 2)]
+C (0,1,1) model 0 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 1 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 2 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 3 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 5 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 6 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 8 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 11 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 12 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 13 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 14 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 15 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 24 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 26 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 27 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 28 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 29 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 31 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 32 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 33 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 35 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 36 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 38 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) model 39 beta [8, 8, 6] w [8, 8, 6] e_c [2, 2, 0] dims D_c [10, 10, 7] sum 27 L_D 27
+C (0,1,1) summary [(((10, 10, 7), 27, 27), 24)]
+D subspaces of F2^6 of dim <= 3: [1, 63, 651, 1395] 2110
+D forms per Z nonzero on ker Psi: 8642496  times 64: 553119744
+D forms per Z also killing both carriers: 2160576  times 64: 138276864
+D Lemma S at width four: 64 - 3*4 - 45 = 7
