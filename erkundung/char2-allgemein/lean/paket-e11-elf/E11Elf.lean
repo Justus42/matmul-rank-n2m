@@ -4,7 +4,8 @@ public import YangBounds.E11Quadrik
 
 @[expose] public section
 
-/-! # E₁₁, the case `(k, L) = (11, 21)`: formal relations, the space `D` and its direction
+/-! # E₁₁, the case `(k, L) = (11, 21)` with `u = 2`: formal relations, the space `D`, the
+symmetric matrix and its rank
 
 Außerhalb der Stufen, ungeprüft, kein Status.
 
