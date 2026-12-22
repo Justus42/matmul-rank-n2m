@@ -11317,3 +11317,24 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe. Die Übergabe hält fest, dass Dot immer derselbe Chat ist.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertelfter Teil: Fünferklassen bis auf einen Schnittfall, Bestandsaufnahme der Werkzeuge
+
+- **Abgelegt (Pull Request 1917):** Opus `erkundung/moonshots/3213-fanokern/opus-13-3-klassen-eins-zwei.md` mit Programmen. In Fables Klassen 1 und 2 ist d = 1 leer. d = 2 bleibt mit den Bedingungen N1 bis N6 offen.
+- **Nachgerechnet:** eine Stichprobe der Lagen und der Aufzählung; die Werte sind gleich.
+- **Zurück:** `opus-13-3-klassen-eins-zwei`.
+- **Vergeben:** Opus `opus-bestandsaufnahme-werkzeuge-f2`, auf Anregung von Justus: ein Werkzeugblatt für den Fanokern sowie Übertragungen und Kombinationen für die offenen Stellen über F₂.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertzwölfter Teil: Klasse dreizehn leer, Klassen ohne Fünferfarbe erledigt
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-klasse-dreizehn-schnitt.md` mit Prüfer. Der Rest von Fables Klasse 13 ist leer, gezeigt über die Direktheit der Farbhüllen und eine Normalform auf dem Elf-Spalten-Quotienten. Damit sind die Klassen 11 bis 14 leer. Sieben Zeilen fallen, 60 Zeilen und 2 731 Signaturen bleiben.
+- **Nachgerechnet:** Dots `run.sh`, alle sechs Dateien gleich.
+- **Zurück:** `chatgpt-13-3-klasse-dreizehn-schnitt`.
+- **Vergeben:** Dot `chatgpt-13-3-schluesselzaehlung-fuenferklassen`.
+- **Geändert:** Die Zielliste in `erkundung/auftrag-opus-bestandsaufnahme-werkzeuge-f2.md` ist an das neue Ergebnis angepasst. Der Auftrag ist noch nicht hinausgegangen.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.

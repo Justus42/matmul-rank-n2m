@@ -692,3 +692,39 @@ Antwort auf `auftrag-chatgpt-13-3-klassen-elf-bis-dreizehn.md` (Schritt S4, Rest
 **Nachgerechnet (Begleitchat).** `run.sh` (1 s): alle sechs Dateien gleich. Der Eingang ist byte-gleich mit dem Register aus Klasse 14.
 
 **Einordnung.** In meinem Auftrag stand irrtümlich „β_c < w_c“ statt „β_c > w_c“. Dot hat den Fehler erkannt und richtig gelesen. Die Wirkung hängt am neuen Test §4.1 und an der t = 0-Normalform. Bei der gebündelten Gegenlesung sind beide genau zu prüfen. Folgeauftrag an Dot: der Rest von Klasse 13 über den gesättigten Schnitt (`auftrag-chatgpt-13-3-klasse-dreizehn-schnitt.md`).
+
+## Opus, Pull Request 1917: `opus-13-3-klassen-eins-zwei.md` (22.12.2026)
+
+Antwort auf `auftrag-opus-13-3-klassen-eins-zwei.md` mit Nachtrag (Schritt S1). Programme unter `opus-13-3-klassen-eins-zwei/`, gescheiterte Vollsuche in `versuche/V-O133-klassen-eins-zwei-vollsuche.md`, Stichprobe in `begleitchat-lauf-13-3-klassen-eins-zwei.txt`.
+
+**Ergebnis (übernommen).**
+- Für die Schnittdimension der beiden Fünferhüllen gilt d = dim(Ŵ₀ ∩ Ŵ₁) ∈ {1, 2}. Genauer gilt d + k ≤ 2 (Lemma A, deckt sich mit V2).
+- **Relationssatz R:** Relationen unter den Farbe-2-Komponenten der 16 Ω liefern injektiv Elemente von A ⊗ (Ŵ₀ ∩ Ŵ₁). Sie liegen in Λ₀, und es gibt mindestens drei.
+- **d = 1 ist leer (Satz B).** Die Begründung ist eine Zählung: An einem Punkt im Träger des Schnittvektors müssen die ℓ₂ ganz A aufspannen. Dafür braucht es drei verschiedene ℓ₁ außerhalb starrer Punkte, der Überschuss gibt nur zwei.
+- **d = 2 bleibt offen**, mit den notwendigen Bedingungen N1 bis N6. Kein Ω hat ρ₀ = 0 oder ρ₁ = 0. Es gilt dim 𝔎 ∈ {4, 5, 6}. Beide Seiten sehen denselben Relationsraum, und er liegt in Λ₀.
+- In 26 Lagen (15 vollständig, 135 358 Ω-Mengen) gab es keinen Treffer. In der Stichprobe spannen „Quadrate“ den Relationsraum auf, und N4 scheitert an den Paketpunkten (vermutet).
+
+**Nachgerechnet (Begleitchat, Stichprobe).** Die 19 325 Lagen stimmen. Die vollständig durchlaufenen Lagen der vier Teillisten stimmen mit `lauf3.txt` überein, ohne Treffer. In der allgemeinsten Lage gibt es keinen d = 1-Treffer. Die Vollsuche ist nicht nachgelaufen.
+
+**Einordnung.** Opus' Vorschlag für d = 2, die Quadratstruktur herzuleiten und N4 an den Paketpunkten zu zählen, ist ein Weg ohne Rechnung wie bei Satz B. Damit sollte es weitergehen, nach der gebündelten Gegenlesung oder als eigener Auftrag. Bis dahin geht eine Bestandsaufnahme der Werkzeuge an Opus (`erkundung/auftrag-opus-bestandsaufnahme-werkzeuge-f2.md`). Sie soll für diese und die anderen offenen Stellen vorhandene Werkzeuge und Kombinationen finden.
+
+## Dot, Upload: `chatgpt-13-3-klasse-dreizehn-schnitt.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-klasse-dreizehn-schnitt.md`. Bericht und Prüfer liegen unter `chatgpt-13-3-klasse-dreizehn-schnitt/`, der Lauf in `begleitchat-lauf-13-3-klasse-dreizehn-schnitt.txt`.
+
+**Ergebnis (übernommen).** **Der Rest von Fables Klasse 13 ist leer, damit sind die Klassen 11 bis 14 leer.**
+- §1: Die drei Farbhüllen sind schon in E direkt (Rang 27). Das folgt aus dem gemeinsamen Keil mit den zwei unabhängigen Normalen P_i ∧ U. Im Quotienten X/S bleibt deshalb Rang ≥ 21.
+- §2: Der Raum H_v hat eine Basis aus drei binären Ausrichtern h₁, h₂, h₃ und genau einem beweglichen Generator φ₀ + zφ₁.
+- §3, die zwölf Modelle mit gemeinsamem Träger: Hier liegen u und v beide über U. Daraus ergibt sich auf X/S ein Isomorphismus nach (A ⊗ F₂³) ⊕ A/⟨U⟩. Ist die zweite bewegliche Auswertung abhängig, entsteht eine skalare Abbildung E/E_Y → A/⟨U⟩. Sie ist surjektiv, aber jede aktive Ω-Klasse hat das Bild null; das ist der Widerspruch. Dabei geht ein, dass am Punkt U nur das Nulllabel erlaubt ist; das kontrolliert das Programm.
+- §4: Ist sie unabhängig, bleibt eine Normalform mit 18 Bits. Unter allen 262 143 Formen haben 5 463 eine reine Hülle vom Rang ≥ 21. Keine davon erreicht die volle Ausgabe 33; das Maximum ist 31.
+- §5, die acht übrigen Modelle: Sie kommen nur bei κ₀ = 8, j = 12 vor. Im Einerquotienten ist bei keiner der 120 Achtermengen jeder Schlüssel realisierbar.
+- **Sieben Zeilen fallen ganz. 60 Zeilen und 2 731 Signaturen bleiben.** Die Schranke R(⟨3,2,11⟩) ≥ 55 wird für den Ausschluss nicht gebraucht.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (9 s): alle sechs Dateien gleich. Die drei Eingänge sind byte-gleich mit dem Register des Vorberichts.
+
+**Einordnung.** Mit den Klassen 11 bis 14 sind Fables Klassen ohne starre Fünferfarbe vollständig erledigt, wenn sich die vier Dot-Berichte halten. Für die Gegenlesung gilt:
+- Sie muss vor allem §1 prüfen, den Koeffizientenvergleich der binären Labeltupel über F = F₂(z).
+- Ebenso §3.1, die Ausrichtung der Ω-Endpunkte an U.
+- Außerdem die Exaktheit der Rangformel (5), die als Vorfilter dient.
+
+Die Werkzeuge aus §§1 und 3–5 gehen in die Bestandsaufnahme der Werkzeuge ein. Folgeauftrag an Dot: seine Schlüsselzählung auf Fables Klassen 1 bis 10 (`auftrag-chatgpt-13-3-schluesselzaehlung-fuenferklassen.md`). Dort haben mehrere Klassen zwei Farben mit t = 2.
