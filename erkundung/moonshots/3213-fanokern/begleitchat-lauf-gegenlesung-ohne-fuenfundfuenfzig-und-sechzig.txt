@@ -1,0 +1,4 @@
+Begleitchat-Nachlauf zu opus-gegenlesung-ohne-fuenfundfuenfzig-und-sechzig (#1942), 22.12.2026
+atlas-nachlauf.sh: Ausgabe gleich atlas-run.txt (nur die angehängten Zeitzeilen fehlen dort), Rückgabecode 0.
+j1-nachlauf.sh: ausgabe-j1-voll.txt reproduziert; e 0: 3488927 / 24422489 / 32557 / 0, e 1: 175533 / 109357059 / 2250 / 0.
+Zum Vorbehalt R(⟨3,2,2⟩) = 11 (Gegenlesung Punkt 7): Fundstelle im Repo ist erkundung/stand.yml, Eintrag r-223 (⟨2,2,3⟩ = 11 über jedem Körper, Marke literatur: Alekseyev; Shitov über Yang, arXiv:2609.14393 §2; oben Hopcroft–Kerr 1971), dazu lit/WACHE.md Z. 169 und lit/LESUNG-2026-11-29-S9.md Z. 202.
