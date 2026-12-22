@@ -47,3 +47,14 @@ Hinweis von Dot: Lao, Pham, Ta, Vu, „Block Tensor Rank of Sum-Rank Metric Code
 - **Kontrollfall E₁₁, D mit dim D = 5:** Das Lemma greift nicht, weil mindestens 24 der 31 Elemente vollen Rang 3 haben.
 - **Nebenbefund:** Die Rang-≤2-Lage von D liegt in sieben Teilräumen D_G, einem je Fano-Gerade, mit dim D_G ≤ dim D − dim H. Bei Defekt eins sind das höchstens sieben Kandidaten. Das kann künftige Aufzählungen verkleinern.
 - **Einsatz:** erst an einem echten gemeinsamen Fehlerkanal bei m = 14, dessen Maximalrang kleiner ist als beide Matrixmaße. Kandidaten liefert `opus-m14-f2-lage.md`.
+
+## Fable, #1965: Ersparnis und Steigung (22.12.2026)
+
+`erkundung/moonshots/claude/fable-ersparnis-und-steigung.md` mit Programmen. Die Programme sind nachgelaufen und gleich; dafür braucht es PYTHONPATH=. und `--big` für die Profile. Nicht gegengelesen.
+- Die Ersparnis k eines Verfahrens erfüllt k ≤ n/3 und k ≤ T/2. Dabei ist n die H-Dimension, T die Dimension des Transporterraums im zweiten Rahmen.
+- Alle 13 gerechneten Sparblöcke haben T = 2k. Die Blöcke mit drittem Körperelement haben auch n = 3k. Hopcroft–Kerr hat n ≤ 1 und T = 0.
+- Ivanovs Indexformel ist zu einer Gleichung umgeordnet: (d+1)Δ = dim 𝒦 − m + κ₁ + κ₂ + κ₃. Seine Untergrenze braucht drei freie Zeilen oder zwei Zeilen mit zwei freien inneren Koordinaten; genau das fehlt (2,2) und (2,3).
+- **Negativ und scharf:** Bei (2,3) gibt Ivanovs Technik genau Yangs 24m/5.
+- Zählen trägt bis 39/8 bzw. 44/9, und nur unter Zusatzannahmen. Bis 54/11 fehlt ein geometrisches Argument.
+- **Vermutet:** Steigung 54/11 bei mindestens drei Körperelementen, 79/16 über F₂.
+- **Werkzeug:** die beiden Kennzahlen n und T je Verfahren, berechenbar mit `profile.py`. Als Kandidat für die untere Seite: Eine Schranke für T oder n in Abhängigkeit von k würde direkt eine Steigungsschranke geben.

@@ -1,0 +1,14 @@
+3x2x5-r25-hk71.json {'m': 5, 'r': 25, 'k': 0, 'Omega': 5, 'dimG': [1, 1], 'dimG_sum_two_colours': 1, 'rk_S_on_Omega': 1, 'rk_S_on_stars': 1, 'supp_Omega': 5, 'supp_stars': 20, 'rk_VS': 3, 'dim_Ntot': 3}
+3x2x6-r30-hk71.json {'m': 6, 'r': 30, 'k': 0, 'Omega': 6, 'dimG': [0, 0], 'dimG_sum_two_colours': 0}
+3x2x7-r35-hk71.json {'m': 7, 'r': 35, 'k': 0, 'Omega': 7, 'dimG': [1, 1], 'dimG_sum_two_colours': 1, 'rk_S_on_Omega': 1, 'rk_S_on_stars': 1, 'supp_Omega': 7, 'supp_stars': 28, 'rk_VS': 3, 'dim_Ntot': 3}
+3x2x8-r40-hk71.json {'m': 8, 'r': 40, 'k': 0, 'Omega': 8, 'dimG': [1, 1], 'dimG_sum_two_colours': 1, 'rk_S_on_Omega': 1, 'rk_S_on_stars': 1, 'supp_Omega': 8, 'supp_stars': 32, 'rk_VS': 3, 'dim_Ntot': 3}
+3x2x13-r64-q-from3.json {'m': 13, 'r': 64, 'k': 1, 'Omega': 14, 'dimG': [3, 3], 'dimG_sum_two_colours': 3, 'rk_S_on_Omega': 3, 'rk_S_on_stars': 3, 'supp_Omega': 14, 'supp_stars': 50, 'rk_VS': 9, 'dim_Ntot': 9}
+3x2x13-r64-q-from11.json {'m': 13, 'r': 64, 'k': 1, 'Omega': 14, 'dimG': [3, 3], 'dimG_sum_two_colours': 3, 'rk_S_on_Omega': 3, 'rk_S_on_stars': 3, 'supp_Omega': 14, 'supp_stars': 50, 'rk_VS': 9, 'dim_Ntot': 9}
+3x2x13-r64-q-from13.json {'m': 13, 'r': 64, 'k': 1, 'Omega': 14, 'dimG': [3, 3], 'dimG_sum_two_colours': 3, 'rk_S_on_Omega': 3, 'rk_S_on_stars': 3, 'supp_Omega': 14, 'supp_stars': 50, 'rk_VS': 9, 'dim_Ntot': 9}
+3x2x14-r69-q-m7.json {'m': 14, 'r': 69, 'k': 1, 'Omega': 15, 'dimG': [3, 3], 'dimG_sum_two_colours': 3, 'rk_S_on_Omega': 3, 'rk_S_on_stars': 3, 'supp_Omega': 15, 'supp_stars': 54, 'rk_VS': 9, 'dim_Ntot': 9}
+3x2x15-r74-q.json {'m': 15, 'r': 74, 'k': 1, 'Omega': 16, 'dimG': [3, 3], 'dimG_sum_two_colours': 3, 'rk_S_on_Omega': 3, 'rk_S_on_stars': 3, 'supp_Omega': 16, 'supp_stars': 58, 'rk_VS': 9, 'dim_Ntot': 9}
+3x2x16-r79-q.json {'m': 16, 'r': 79, 'k': 1, 'Omega': 17, 'dimG': [3, 3], 'dimG_sum_two_colours': 3, 'rk_S_on_Omega': 3, 'rk_S_on_stars': 3, 'supp_Omega': 17, 'supp_stars': 62, 'rk_VS': 9, 'dim_Ntot': 9}
+3x2x25-r123-q-f27.json {'m': 25, 'r': 123, 'k': 2, 'Omega': 27, 'dimG': [6, 6], 'dimG_sum_two_colours': 6, 'rk_S_on_Omega': 6, 'rk_S_on_stars': 6, 'supp_Omega': 27, 'supp_stars': 96, 'rk_VS': 18, 'dim_Ntot': 18}
+3x2x27-r133-q-g2.json {'m': 27, 'r': 133, 'k': 2, 'Omega': 29, 'dimG': [6, 6], 'dimG_sum_two_colours': 6, 'rk_S_on_Omega': 6, 'rk_S_on_stars': 6, 'supp_Omega': 29, 'supp_stars': 104, 'rk_VS': 18, 'dim_Ntot': 18}
+3x2x27-r133-q-23.json {'m': 27, 'r': 133, 'k': 2, 'Omega': 29, 'dimG': [6, 6], 'dimG_sum_two_colours': 6, 'rk_S_on_Omega': 6, 'rk_S_on_stars': 6, 'supp_Omega': 29, 'supp_stars': 104, 'rk_VS': 18, 'dim_Ntot': 18}
+3x2x99-r486-q-f108.json {'m': 99, 'r': 486, 'k': 9, 'Omega': 108, 'dimG': [27, 27], 'dimG_sum_two_colours': 27, 'rk_S_on_Omega': 27, 'rk_S_on_stars': 27, 'supp_Omega': 108, 'supp_stars': 378, 'rk_VS': 81, 'dim_Ntot': 81}

@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu chatgpt-gegenlesung-m14-lage (22.12.2026)
+Originalprogramme und restlisten.json im ZIP byte-gleich mit main. sh run.sh (PYTHONSAFEPATH gesetzt): „Original (einschließlich --j3) und unabhängiger Prüfer: Referenzen identisch.“, Rückgabecode 0, 67 s.

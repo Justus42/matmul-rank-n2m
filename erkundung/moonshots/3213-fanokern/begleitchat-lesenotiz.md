@@ -1105,3 +1105,27 @@ Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und 
 **Formfehler:** Der Bericht verlinkt `pruefer-lauf.log`, `nachbau.log` und `nachbau-allH.log`, die im PR fehlen. `run.sh` erzeugt sie neu.
 
 **Lage m = 13 über F₂:** Damit ist auch der A₁₃-Restfall gegengelesen. Offen bleibt nur der Projektionsschritt der C₁₂-Lifts (nur nachgelaufen). Nichts davon ist in Lean.
+
+## Dot, Upload: Gegenlesung der Lage bei m = 14 (22.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-gegenlesung-m14-lage.md` mit ZIP. Der Lauf ist gleich (`begleitchat-lauf-gegenlesung-m14-lage.txt`).
+
+**Urteil (übernommen):** Die zentralen Sätze und die Zahlen tragen.
+- Die Profilliste ist unabhängig nachgerechnet und kurz hergeleitet: nach s = 0 gilt g = 0 und d + e ≤ 2.
+- f₁ ≤ 1 in 14.7/14.8 ohne die 65, mit einem kurzen DIM-Schluss ohne Zählung.
+- Satz P′ trägt über jedem Körper; die Adm-Zählung ist dual nachgebaut (21 bzw. 105 Fälle mit Adm = 1).
+- f₂ ≤ 3 gilt bedingt auf den C₁₂-Ausschluss.
+
+**Korrekturen und Präzisierungen:**
+- K1: K5 (k₀ ≤ m) hat jetzt einen direkten Ergänzungsbeweis aus dem Ausschluss straffer 69er.
+- K2: A1–A6 gelten nur bei π′ = 1. Bei 14.3 sind π′ = 1, 2 nicht automatisch ausgeschlossen.
+- K3/K4: Die Paarzahl bei d = 2 läuft über die rahmenfreie Variante; zusätzlich gilt u ≤ d_Ω + q.
+- K6: Der 13er-Abstand bei π′ = 5 war zwei, nicht eins.
+- **K7:** Bei 14.3 ist ker ℰ eine Ebene, keine Gerade. Die Nichtnull-Fallabdeckung aus 13.3 ist deshalb neu zu leisten. Die Bilanzen 24 = 24 und 28 = 28 sind bedingte Proben.
+
+**Teil 2 (vermutet):**
+- Rangabschälung am gemeinsamen Fehlerkanal bei n = 5, d = 1.
+- Bei 14.3 eine zusätzliche Hüllendimension im Ebenenschnitt.
+- Gleichzeitig d = 1 und eine maximal inaktive Paarbasis bei 14.7/14.8.
+
+**Einordnung:** Die Klasse {14.7, 14.8} bleibt der richtige erste Angriff. 14.3 ist schwerer als gedacht, wegen π′ = 1, 2 und der Kernebene. Der nächste Auftrag (Klasse 14.7/14.8) wartet auf Opus' Gegenlesung von typ-3000/4001, weil K5 an deren straffem Ausschluss hängt.

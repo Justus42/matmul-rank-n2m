@@ -1,0 +1,3 @@
+Begleitchat-Nachlauf zu fable-ersparnis-und-steigung (#1965), 22.12.2026
+Alle neun Skripte (check_all, ivanov_frame, explore_N, transporters, koszul_strand, dual_frame, bigraded, vframe_family, colour_dependence) mit PYTHONPATH=. sowie profile.py 1 --big und profile.py 2 --big: Ausgaben byte-gleich mit ausgaben/.
+Hinweis: Die Skripte importieren Nachbarmodule (modp, profile) und brauchen PYTHONPATH=. bei gesetztem PYTHONSAFEPATH; profile-seed*.txt entstehen nur mit --big.
