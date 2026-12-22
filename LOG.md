@@ -11287,3 +11287,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertachter Teil: Hasse-Stationarität, S4 an Dot
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-stationaritaet.md` mit Prüfer: Hasse-Ersatz für Wierengas Stationarität charakteristikfrei, am H-Raum von 13.3 aber nicht direkt anwendbar; Koeffizientenschranke und Satz N; am Achterrand (8,13) eine binäre Keilrichtung und engere Trägerregister; keine Maske und keine Zeile fällt.
+- **Nachgerechnet:** Dots `run.sh`, alle 11 Vergleiche gleich.
+- **Zurück:** `chatgpt-13-3-stationaritaet`.
+- **Vergeben:** Dot `chatgpt-13-3-klasse-siebensiebensieben` (S4).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

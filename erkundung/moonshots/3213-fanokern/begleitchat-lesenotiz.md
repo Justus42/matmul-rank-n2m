@@ -645,3 +645,18 @@ Auftrag `auftrag-gegenlesung-fable-13-3-rest.md` (Opus 5.5, Effort high), Schrit
 **Nachgerechnet (Begleitchat).** Sein `run.sh` (15 s): bis auf Zeitangaben gleich.
 
 **Folge.** S2 an Opus (`auftrag-opus-13-3-gleichheitsfaelle.md`). Nachtrag mit V2 an S1. V1 und V3 sind für S3/S4 vorgemerkt.
+
+## Dot, Upload: `chatgpt-13-3-stationaritaet.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-stationaritaet.md`. Bericht und Prüfer unter `chatgpt-13-3-stationaritaet/`, Lauf in `begleitchat-lauf-13-3-stationaritaet.txt`.
+
+**Ergebnis (übernommen).** **Der Zweig σ ≠ 0 bei π′ = 4 ist nicht ausgeschlossen; keine Maske und keine Zeile fällt.**
+- **Satz H:** Der Hasse-Ersatz für Wierengas Stationarität trägt charakteristikfrei, mit dem kleinsten bewegten Index r und dem Koeffizienten s^{2r} statt s². Er braucht aber Wierengas Voraussetzungen H1 bis H4. H1 ist am H-Raum von 13.3 in der direkten Lesart nie erfüllt (§2).
+- Eine Negativkontrolle zeigt, dass die bisherigen Stiftdaten allein keine Stationarität erzwingen. Sie erfüllt die Stiftdaten, ist aber kein Brent-Spann, weil sie nur zwei statt 16 Ausgabeklassen hat.
+- **Neu:** Koeffizientenschranke dim G ≥ 4 + t und Satz N, ein Normalenlift für jeden polynomialen H-Generator.
+- In den Zeilen (8, 13, (6,7,8)) und (8, 13, (7,7,7)) hat der Keil genau eine binäre Richtung (t = 1); 28 Modellnamen fallen.
+- Einzel-Slot-Schluss und Trägerfilter: bei (7,7,7) 165 statt 1 229 Trägerzählungen, bei (6,7,8) höchstens 350 statt 1 403.
+
+**Nachgerechnet (Begleitchat).** `run.sh`: alle 11 Vergleiche gleich, Rückgabecode 0. `input.jsonl` ist byte-gleich mit Fables Register.
+
+**Einordnung.** Der Wierenga-Transfer schließt σ ≠ 0 nicht direkt. Dot hat dabei aber Werkzeuge für die Klasse (7,7,7) gebaut. Darum geht Fables Schritt S4 (Klasse (7,7,7) in allen Zeilen) an Dot: `auftrag-chatgpt-13-3-klasse-siebensiebensieben.md`.
