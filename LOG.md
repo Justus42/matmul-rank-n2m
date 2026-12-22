@@ -11466,3 +11466,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.
 - **Nicht aufgenommen:** #1940 (Lean E₁₁, ändert den Workflow nach Auftrag). Er bleibt für eine eigene Ablage nach grünen Actions.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfundzwanzigster Teil: Probedurchsicht vor der dritten Einreichung
+
+- **Stand:** #1935 (S18-12) ist nach `stufe18` gemergt. Abgleich gegen 926ced2d: nur die zwei Zeilen `relationship` und der Bericht. YAML gültig.
+- **Bezahlte Anfrage (von Justus freigegeben):** eine Probedurchsicht mit openai/gpt-6.2-sol über die Bridge, 0,11 US-$. Die Antwort steht wörtlich in `erkundung/stufe18/s18-probedurchsicht-erste.md`. Sie nennt drei blockierende Punkte:
+  - Yang steht auf `background`; das ist derselbe Fehler wie bei Hopcroft–Kerr.
+  - Der Urheber der Datensuche fehlt.
+  - Stapletons Voraussetzung ist nicht genannt.
+- **Abgelegt (Ausgabe nach Merge):** S18-13. Danach folgt eine weitere Probedurchsicht, nur nach Freigabe. Withdraw und Neueinreichung erst danach.
+- **Nachgeführt:** `erkundung/stand.yml` (S18-12 zurück, S18-13 abgelegt), Übergabe mit erweiterter Prüfliste.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `stufe18`, alles unter `lean/`.
