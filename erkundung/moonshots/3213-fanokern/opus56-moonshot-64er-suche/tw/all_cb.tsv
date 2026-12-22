@@ -1,0 +1,245 @@
+[3, 3, 3, 4]	lib/k3_s1.txt lib/k3_s1.txt lib/k3_s1.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt lib/k3_s1.txt lib/k3_s1.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt lib/k3_s1.txt lib/k3_s1.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt lib/k3_s1.txt hk3.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt lib/k3_s1.txt hk3.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt lib/k3_s1.txt hk3.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt lib/k3_s1.txt cb/w3_79_2-5-6.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt lib/k3_s1.txt cb/w3_79_2-5-6.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt lib/k3_s1.txt cb/w3_79_2-5-6.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt hk3.txt hk3.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt hk3.txt hk3.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt hk3.txt hk3.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt hk3.txt cb/w3_79_2-5-6.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt hk3.txt cb/w3_79_2-5-6.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt hk3.txt cb/w3_79_2-5-6.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	lib/k3_s1.txt cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	hk3.txt hk3.txt hk3.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	hk3.txt hk3.txt hk3.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	hk3.txt hk3.txt hk3.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	hk3.txt hk3.txt cb/w3_79_2-5-6.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	hk3.txt hk3.txt cb/w3_79_2-5-6.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	hk3.txt hk3.txt cb/w3_79_2-5-6.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	hk3.txt cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	hk3.txt cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	hk3.txt cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt lib/k4_s1.txt	# U=6 nodes=267863 hits=0
+[3, 3, 3, 4]	cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt lib/k4_s10.txt	# U=4 nodes=7 hits=0
+[3, 3, 3, 4]	cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt hk4.txt	# U=6 nodes=267863 hits=0
+[3, 3, 7]	lib/k3_s1.txt lib/k3_s1.txt lib/k7_s13.txt	# U=3 nodes=1 hits=0
+[3, 3, 7]	lib/k3_s1.txt lib/k3_s1.txt lib/k7_s19.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	lib/k3_s1.txt lib/k3_s1.txt lib/k7_s20.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	lib/k3_s1.txt lib/k3_s1.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	lib/k3_s1.txt lib/k3_s1.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	lib/k3_s1.txt hk3.txt lib/k7_s13.txt	# U=3 nodes=1 hits=0
+[3, 3, 7]	lib/k3_s1.txt hk3.txt lib/k7_s19.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	lib/k3_s1.txt hk3.txt lib/k7_s20.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	lib/k3_s1.txt hk3.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	lib/k3_s1.txt hk3.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	lib/k3_s1.txt cb/w3_79_2-5-6.txt lib/k7_s13.txt	# U=3 nodes=1 hits=0
+[3, 3, 7]	lib/k3_s1.txt cb/w3_79_2-5-6.txt lib/k7_s19.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	lib/k3_s1.txt cb/w3_79_2-5-6.txt lib/k7_s20.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	lib/k3_s1.txt cb/w3_79_2-5-6.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	lib/k3_s1.txt cb/w3_79_2-5-6.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	hk3.txt hk3.txt lib/k7_s13.txt	# U=3 nodes=1 hits=0
+[3, 3, 7]	hk3.txt hk3.txt lib/k7_s19.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	hk3.txt hk3.txt lib/k7_s20.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	hk3.txt hk3.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	hk3.txt hk3.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	hk3.txt cb/w3_79_2-5-6.txt lib/k7_s13.txt	# U=3 nodes=1 hits=0
+[3, 3, 7]	hk3.txt cb/w3_79_2-5-6.txt lib/k7_s19.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	hk3.txt cb/w3_79_2-5-6.txt lib/k7_s20.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	hk3.txt cb/w3_79_2-5-6.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	hk3.txt cb/w3_79_2-5-6.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt lib/k7_s13.txt	# U=3 nodes=1 hits=0
+[3, 3, 7]	cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt lib/k7_s19.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt lib/k7_s20.txt	# U=5 nodes=1015 hits=0
+[3, 3, 7]	cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=4 nodes=7 hits=0
+[3, 3, 7]	cb/w3_79_2-5-6.txt cb/w3_79_2-5-6.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=4 nodes=7 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s1.txt lib/k6_s1.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s1.txt lib/k6_s2.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s1.txt lib/k6_s3.txt	# U=6 nodes=7 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s1.txt lib/k6_s13.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s1.txt lib/k6_s4.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s10.txt lib/k6_s1.txt	# U=3 nodes=1 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s10.txt lib/k6_s2.txt	# U=3 nodes=1 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s10.txt lib/k6_s3.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s10.txt lib/k6_s13.txt	# U=2 nodes=1 hits=0
+[3, 4, 6]	lib/k3_s1.txt lib/k4_s10.txt lib/k6_s4.txt	# U=2 nodes=1 hits=0
+[3, 4, 6]	lib/k3_s1.txt hk4.txt lib/k6_s1.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	lib/k3_s1.txt hk4.txt lib/k6_s2.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	lib/k3_s1.txt hk4.txt lib/k6_s3.txt	# U=6 nodes=7 hits=0
+[3, 4, 6]	lib/k3_s1.txt hk4.txt lib/k6_s13.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	lib/k3_s1.txt hk4.txt lib/k6_s4.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s1.txt lib/k6_s1.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s1.txt lib/k6_s2.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s1.txt lib/k6_s3.txt	# U=6 nodes=7 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s1.txt lib/k6_s13.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s1.txt lib/k6_s4.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s10.txt lib/k6_s1.txt	# U=3 nodes=1 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s10.txt lib/k6_s2.txt	# U=3 nodes=1 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s10.txt lib/k6_s3.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s10.txt lib/k6_s13.txt	# U=2 nodes=1 hits=0
+[3, 4, 6]	hk3.txt lib/k4_s10.txt lib/k6_s4.txt	# U=2 nodes=1 hits=0
+[3, 4, 6]	hk3.txt hk4.txt lib/k6_s1.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	hk3.txt hk4.txt lib/k6_s2.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	hk3.txt hk4.txt lib/k6_s3.txt	# U=6 nodes=7 hits=0
+[3, 4, 6]	hk3.txt hk4.txt lib/k6_s13.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	hk3.txt hk4.txt lib/k6_s4.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s1.txt lib/k6_s1.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s1.txt lib/k6_s2.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s1.txt lib/k6_s3.txt	# U=6 nodes=7 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s1.txt lib/k6_s13.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s1.txt lib/k6_s4.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s10.txt lib/k6_s1.txt	# U=3 nodes=1 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s10.txt lib/k6_s2.txt	# U=3 nodes=1 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s10.txt lib/k6_s3.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s10.txt lib/k6_s13.txt	# U=2 nodes=1 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt lib/k4_s10.txt lib/k6_s4.txt	# U=2 nodes=1 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt hk4.txt lib/k6_s1.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt hk4.txt lib/k6_s2.txt	# U=5 nodes=7 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt hk4.txt lib/k6_s3.txt	# U=6 nodes=7 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt hk4.txt lib/k6_s13.txt	# U=4 nodes=1 hits=0
+[3, 4, 6]	cb/w3_79_2-5-6.txt hk4.txt lib/k6_s4.txt	# U=4 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s10.txt lib/k5_s10.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s10.txt lib/k5_s13.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s10.txt lib/k5_s23.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s10.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s10.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s13.txt lib/k5_s13.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s13.txt lib/k5_s23.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s13.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s13.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s23.txt lib/k5_s23.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s23.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s23.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s29.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt lib/k5_s29.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	lib/k3_s1.txt hk5.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s10.txt lib/k5_s10.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s10.txt lib/k5_s13.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s10.txt lib/k5_s23.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s10.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s10.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s13.txt lib/k5_s13.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s13.txt lib/k5_s23.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s13.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s13.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s23.txt lib/k5_s23.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s23.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s23.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s29.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt lib/k5_s29.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	hk3.txt hk5.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s10.txt lib/k5_s10.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s10.txt lib/k5_s13.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s10.txt lib/k5_s23.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s10.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s10.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s13.txt lib/k5_s13.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s13.txt lib/k5_s23.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s13.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s13.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s23.txt lib/k5_s23.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s23.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s23.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s29.txt lib/k5_s29.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt lib/k5_s29.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 5, 5]	cb/w3_79_2-5-6.txt hk5.txt hk5.txt	# U=2 nodes=1 hits=0
+[3, 10]	lib/k3_s1.txt cb/w10_79_0-1-2-3-4-5-6-7-8-9.txt	# U=4 nodes=7 hits=0
+[3, 10]	lib/k3_s1.txt cb/w10_79_0-1-2-3-4-5-6-11-14-15.txt	# U=4 nodes=7 hits=0
+[3, 10]	lib/k3_s1.txt cb/w10_79_0-7-8-9-10-11-12-13-14-15.txt	# U=4 nodes=7 hits=0
+[3, 10]	lib/k3_s1.txt cb/w10_84_0-1-2-3-4-5-6-7-8-10.txt	# U=3 nodes=1 hits=0
+[3, 10]	lib/k3_s1.txt cb/w10_89_0-1-2-3-4-5-6-7-8-17.txt	# U=3 nodes=1 hits=0
+[3, 10]	lib/k3_s1.txt cb/w10_89_0-9-10-11-12-13-14-15-16-17.txt	# U=3 nodes=1 hits=0
+[3, 10]	hk3.txt cb/w10_79_0-1-2-3-4-5-6-7-8-9.txt	# U=4 nodes=7 hits=0
+[3, 10]	hk3.txt cb/w10_79_0-1-2-3-4-5-6-11-14-15.txt	# U=4 nodes=7 hits=0
+[3, 10]	hk3.txt cb/w10_79_0-7-8-9-10-11-12-13-14-15.txt	# U=4 nodes=7 hits=0
+[3, 10]	hk3.txt cb/w10_84_0-1-2-3-4-5-6-7-8-10.txt	# U=3 nodes=1 hits=0
+[3, 10]	hk3.txt cb/w10_89_0-1-2-3-4-5-6-7-8-17.txt	# U=3 nodes=1 hits=0
+[3, 10]	hk3.txt cb/w10_89_0-9-10-11-12-13-14-15-16-17.txt	# U=3 nodes=1 hits=0
+[3, 10]	cb/w3_79_2-5-6.txt cb/w10_79_0-1-2-3-4-5-6-7-8-9.txt	# U=4 nodes=7 hits=0
+[3, 10]	cb/w3_79_2-5-6.txt cb/w10_79_0-1-2-3-4-5-6-11-14-15.txt	# U=4 nodes=7 hits=0
+[3, 10]	cb/w3_79_2-5-6.txt cb/w10_79_0-7-8-9-10-11-12-13-14-15.txt	# U=4 nodes=7 hits=0
+[3, 10]	cb/w3_79_2-5-6.txt cb/w10_84_0-1-2-3-4-5-6-7-8-10.txt	# U=3 nodes=1 hits=0
+[3, 10]	cb/w3_79_2-5-6.txt cb/w10_89_0-1-2-3-4-5-6-7-8-17.txt	# U=3 nodes=1 hits=0
+[3, 10]	cb/w3_79_2-5-6.txt cb/w10_89_0-9-10-11-12-13-14-15-16-17.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s1.txt lib/k5_s10.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s1.txt lib/k5_s13.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s1.txt lib/k5_s23.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s1.txt lib/k5_s29.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s1.txt hk5.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s10.txt lib/k5_s10.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s10.txt lib/k5_s13.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s10.txt lib/k5_s23.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s10.txt lib/k5_s29.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s1.txt lib/k4_s10.txt hk5.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s1.txt hk4.txt lib/k5_s10.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s1.txt hk4.txt lib/k5_s13.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s1.txt hk4.txt lib/k5_s23.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s1.txt hk4.txt lib/k5_s29.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s1.txt hk4.txt hk5.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	lib/k4_s10.txt lib/k4_s10.txt lib/k5_s10.txt	# U=1 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s10.txt lib/k4_s10.txt lib/k5_s13.txt	# U=1 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s10.txt lib/k4_s10.txt lib/k5_s23.txt	# U=1 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s10.txt lib/k4_s10.txt lib/k5_s29.txt	# U=1 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s10.txt lib/k4_s10.txt hk5.txt	# U=1 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s10.txt hk4.txt lib/k5_s10.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s10.txt hk4.txt lib/k5_s13.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s10.txt hk4.txt lib/k5_s23.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s10.txt hk4.txt lib/k5_s29.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	lib/k4_s10.txt hk4.txt hk5.txt	# U=3 nodes=1 hits=0
+[4, 4, 5]	hk4.txt hk4.txt lib/k5_s10.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	hk4.txt hk4.txt lib/k5_s13.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	hk4.txt hk4.txt lib/k5_s23.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	hk4.txt hk4.txt lib/k5_s29.txt	# U=5 nodes=5 hits=0
+[4, 4, 5]	hk4.txt hk4.txt hk5.txt	# U=5 nodes=5 hits=0
+[4, 9]	lib/k4_s1.txt cb/w9_79_7-8-9-10-11-12-13-14-15.txt	# U=4 nodes=1 hits=0
+[4, 9]	lib/k4_s1.txt cb/w9_84_0-1-2-3-4-5-6-7-8.txt	# U=4 nodes=1 hits=0
+[4, 9]	lib/k4_s1.txt cb/w9_84_8-9-10-11-12-13-14-15-16.txt	# U=4 nodes=1 hits=0
+[4, 9]	lib/k4_s1.txt cb/w9_89_9-10-11-12-13-14-15-16-17.txt	# U=4 nodes=1 hits=0
+[4, 9]	lib/k4_s10.txt cb/w9_79_7-8-9-10-11-12-13-14-15.txt	# U=2 nodes=1 hits=0
+[4, 9]	lib/k4_s10.txt cb/w9_84_0-1-2-3-4-5-6-7-8.txt	# U=2 nodes=1 hits=0
+[4, 9]	lib/k4_s10.txt cb/w9_84_8-9-10-11-12-13-14-15-16.txt	# U=2 nodes=1 hits=0
+[4, 9]	lib/k4_s10.txt cb/w9_89_9-10-11-12-13-14-15-16-17.txt	# U=2 nodes=1 hits=0
+[4, 9]	hk4.txt cb/w9_79_7-8-9-10-11-12-13-14-15.txt	# U=4 nodes=1 hits=0
+[4, 9]	hk4.txt cb/w9_84_0-1-2-3-4-5-6-7-8.txt	# U=4 nodes=1 hits=0
+[4, 9]	hk4.txt cb/w9_84_8-9-10-11-12-13-14-15-16.txt	# U=4 nodes=1 hits=0
+[4, 9]	hk4.txt cb/w9_89_9-10-11-12-13-14-15-16-17.txt	# U=4 nodes=1 hits=0
+[5, 8]	lib/k5_s10.txt cb/w8_84_0-1-2-3-4-5-6-7.txt	# U=2 nodes=1 hits=0
+[5, 8]	lib/k5_s10.txt cb/w8_84_9-10-11-12-13-14-15-16.txt	# U=2 nodes=1 hits=0
+[5, 8]	lib/k5_s13.txt cb/w8_84_0-1-2-3-4-5-6-7.txt	# U=2 nodes=1 hits=0
+[5, 8]	lib/k5_s13.txt cb/w8_84_9-10-11-12-13-14-15-16.txt	# U=2 nodes=1 hits=0
+[5, 8]	lib/k5_s23.txt cb/w8_84_0-1-2-3-4-5-6-7.txt	# U=2 nodes=1 hits=0
+[5, 8]	lib/k5_s23.txt cb/w8_84_9-10-11-12-13-14-15-16.txt	# U=2 nodes=1 hits=0
+[5, 8]	lib/k5_s29.txt cb/w8_84_0-1-2-3-4-5-6-7.txt	# U=2 nodes=1 hits=0
+[5, 8]	lib/k5_s29.txt cb/w8_84_9-10-11-12-13-14-15-16.txt	# U=2 nodes=1 hits=0
+[5, 8]	hk5.txt cb/w8_84_0-1-2-3-4-5-6-7.txt	# U=2 nodes=1 hits=0
+[5, 8]	hk5.txt cb/w8_84_9-10-11-12-13-14-15-16.txt	# U=2 nodes=1 hits=0
+[6, 7]	lib/k6_s1.txt lib/k7_s13.txt	# U=2 nodes=1 hits=0
+[6, 7]	lib/k6_s1.txt lib/k7_s19.txt	# U=4 nodes=1 hits=0
+[6, 7]	lib/k6_s1.txt lib/k7_s20.txt	# U=4 nodes=1 hits=0
+[6, 7]	lib/k6_s1.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=3 nodes=1 hits=0
+[6, 7]	lib/k6_s1.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=3 nodes=1 hits=0
+[6, 7]	lib/k6_s2.txt lib/k7_s13.txt	# U=2 nodes=1 hits=0
+[6, 7]	lib/k6_s2.txt lib/k7_s19.txt	# U=4 nodes=1 hits=0
+[6, 7]	lib/k6_s2.txt lib/k7_s20.txt	# U=4 nodes=1 hits=0
+[6, 7]	lib/k6_s2.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=3 nodes=1 hits=0
+[6, 7]	lib/k6_s2.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=3 nodes=1 hits=0
+[6, 7]	lib/k6_s3.txt lib/k7_s13.txt	# U=3 nodes=1 hits=0
+[6, 7]	lib/k6_s3.txt lib/k7_s19.txt	# U=5 nodes=19 hits=0
+[6, 7]	lib/k6_s3.txt lib/k7_s20.txt	# U=5 nodes=19 hits=0
+[6, 7]	lib/k6_s3.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=4 nodes=1 hits=0
+[6, 7]	lib/k6_s3.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=4 nodes=1 hits=0
+[6, 7]	lib/k6_s13.txt lib/k7_s13.txt	# U=1 nodes=1 hits=0
+[6, 7]	lib/k6_s13.txt lib/k7_s19.txt	# U=3 nodes=1 hits=0
+[6, 7]	lib/k6_s13.txt lib/k7_s20.txt	# U=3 nodes=1 hits=0
+[6, 7]	lib/k6_s13.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=2 nodes=1 hits=0
+[6, 7]	lib/k6_s13.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=2 nodes=1 hits=0
+[6, 7]	lib/k6_s4.txt lib/k7_s13.txt	# U=1 nodes=1 hits=0
+[6, 7]	lib/k6_s4.txt lib/k7_s19.txt	# U=3 nodes=1 hits=0
+[6, 7]	lib/k6_s4.txt lib/k7_s20.txt	# U=3 nodes=1 hits=0
+[6, 7]	lib/k6_s4.txt cb/w7_79_0-1-2-3-4-5-6.txt	# U=2 nodes=1 hits=0
+[6, 7]	lib/k6_s4.txt cb/w7_89_2-3-4-5-6-7-8.txt	# U=2 nodes=1 hits=0
