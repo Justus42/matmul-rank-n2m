@@ -11529,3 +11529,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neu in der Werkzeug-Lesenotiz:** der Kandidat „gemeinsamer Farbfilter nach Sum-Rank-Codes“ (Hinweis von Dot).
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhunderteinunddreißigster Teil: Durchsicht vor der Neueinreichung
+
+- **Stand:** #1949 (S18-14) ist nach `stufe18` gemergt, Kopf 4ee9cddc.
+- **Durchsicht (Begleitchat):**
+  - Lean, Comparator und Workflows sind seit 9a61d1eb unverändert.
+  - Die sha256 der Challenge-Datei stimmt.
+  - Alle 46 Pfade aus YAML und OVERVIEW sind vorhanden.
+  - Die YAML ist gültig, die Beschreibung hat 9 983 Zeichen.
+- **Gefunden:** Im Claude-Code-Eintrag fehlt S18-14 in der Aufgabenliste („S18-10 to S18-13“), außerdem die Änderungen am Overview.
+- **Entscheidung Justus:** beheben (S18-15), dann einreichen ohne weitere Probe.
+- **Abgelegt (Ausgabe nach Merge):** S18-15.
+- **Zurück:** S18-14.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `stufe18`, alles unter `lean/`.
