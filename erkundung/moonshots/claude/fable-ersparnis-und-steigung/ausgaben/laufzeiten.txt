@@ -1,0 +1,10 @@
+check_all 1.0 s
+ivanov_frame 1.6 s
+explore_N 3.2 s
+transporters 1.3 s
+koszul_strand 3.3 s
+dual_frame 1.3 s
+bigraded 1.5 s
+vframe_family 5.4 s
+profile(seed 1) 3.3 s
+profile(seed 2) 3.1 s

@@ -1,0 +1,20 @@
+3x2x13-r64-q-from3.json dims H', W': [(14, 2), (14, 2), (14, 2), (14, 2)]
+   sum of H'(v0) over 1..4 rows: [14, 28, 28, 28]
+   sum of W'(v0) over 1..4 rows: [2, 4, 6, 8]
+   other colour pair, same row: dim(H'+H'_alt), dim(W'+W'_alt): 26 4
+3x2x16-r79-q.json dims H', W': [(17, 2), (17, 2), (17, 2), (17, 2)]
+   sum of H'(v0) over 1..4 rows: [17, 34, 34, 34]
+   sum of W'(v0) over 1..4 rows: [2, 4, 6, 8]
+   other colour pair, same row: dim(H'+H'_alt), dim(W'+W'_alt): 32 4
+3x2x16-r79-gf2.json dims H', W': [(17, 2), (17, 2), (17, 2), (17, 2)]
+   sum of H'(v0) over 1..4 rows: [17, 32, 32, 32]
+   sum of W'(v0) over 1..4 rows: [2, 4, 6, 8]
+   other colour pair, same row: dim(H'+H'_alt), dim(W'+W'_alt): 32 4
+3x2x25-r123-q-f27.json dims H', W': [(27, 4), (27, 4), (27, 4), (27, 4)]
+   sum of H'(v0) over 1..4 rows: [27, 54, 54, 54]
+   sum of W'(v0) over 1..4 rows: [4, 8, 12, 16]
+   other colour pair, same row: dim(H'+H'_alt), dim(W'+W'_alt): 50 8
+3x2x99-r486-q-f108.json dims H', W': [(108, 18), (108, 18), (108, 18), (108, 18)]
+   sum of H'(v0) over 1..4 rows: [108, 216, 216, 216]
+   sum of W'(v0) over 1..4 rows: [18, 36, 54, 72]
+   other colour pair, same row: dim(H'+H'_alt), dim(W'+W'_alt): 198 36

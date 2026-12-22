@@ -1,0 +1,14 @@
+3x2x5-r25-hk71.json m 5 r 25 save 0 brent True Omega 5
+3x2x6-r30-hk71.json m 6 r 30 save 0 brent True Omega 6
+3x2x7-r35-hk71.json m 7 r 35 save 0 brent True Omega 7
+3x2x8-r40-hk71.json m 8 r 40 save 0 brent True Omega 8
+3x2x13-r64-q-from11.json m 13 r 64 save 1 brent True Omega 14
+3x2x13-r64-q-from13.json m 13 r 64 save 1 brent True Omega 14
+3x2x13-r64-q-from3.json m 13 r 64 save 1 brent True Omega 14
+3x2x14-r69-q-m7.json m 14 r 69 save 1 brent True Omega 15
+3x2x15-r74-q.json m 15 r 74 save 1 brent True Omega 16
+3x2x16-r79-q.json m 16 r 79 save 1 brent True Omega 17
+3x2x25-r123-q-f27.json m 25 r 123 save 2 brent True Omega 27
+3x2x27-r133-q-23.json m 27 r 133 save 2 brent True Omega 29
+3x2x27-r133-q-g2.json m 27 r 133 save 2 brent True Omega 29
+3x2x99-r486-q-f108.json m 99 r 486 save 9 brent True Omega 108
