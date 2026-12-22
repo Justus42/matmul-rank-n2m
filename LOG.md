@@ -11559,3 +11559,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Abgelegt (Ausgabe nach Merge):** S18-16, mit dem vorgegebenen Text (194 Zeichen) und der Aufgabenliste bis S18-16.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe mit erweiterter Prüfliste.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `stufe18`, alles unter `lean/`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierunddreißigster Teil: Neueinreichung, Lagebild und nächste Aufträge
+
+- **Stufe 18:** #1960 (S18-16) ist nach `stufe18` gemergt, Kopf 2f2a8f12. Justus hat diesen Stand eingereicht; die mechanische Prüfung ist bestanden (Lauf 51170961719). Die Durchsicht läuft noch.
+- **Lagebild nachgeführt (Begleitchat):** `erkundung/lage-n2m.md` §3: m = 13 über F₂ liegt als Prosa mit Programmen vor, ohne 55 und 60. Offen sind E₁₁, der A₁₃-Restfall und m = 14/15.
+- **Neu in `erkundung/stand.yml`:** der Eintrag `f2-m13-gesamt` (Marke Prosa). `r-3213` bleibt unverändert.
+- **Fable `fable-ersparnis-und-steigung`:** Der Auftrag wurde nie gestartet. Er steht wieder auf abgelegt und wird neu ausgegeben.
+- **Abgelegt (Ausgabe nach Merge):**
+  - `opus-gegenlesung-a13-restfall`;
+  - `opus-lean-e11-rang-drei` (mit einem Matrixeintrag im Workflow, von Justus freigegeben);
+  - `opus-m14-f2-lage`.
+- **Zurück:** S18-16.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
