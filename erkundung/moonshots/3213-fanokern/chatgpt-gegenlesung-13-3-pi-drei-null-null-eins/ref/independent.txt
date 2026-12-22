@@ -1,0 +1,13 @@
+subspace dimensions: [(0, 1), (1, 7), (2, 7), (3, 1)]
+quotient dimension sum 0: 1 tuples; 0 full normal quotient
+quotient dimension sum 1: 49 tuples; 0 full normal quotient
+quotient dimension sum 2: 1078 tuples; 0 full normal quotient
+quotient dimension sum 3: 14070 tuples; 0 full normal quotient
+quotient dimension sum 4: 121373 tuples; 0 full normal quotient
+quotient dimension sum 5: 730541 tuples; 192864 full normal quotient
+first witness (subspaces in F2^3, P=1,...,7): ((0,), (0,), (0,), (0,), (0, 1), (0, 2, 4, 6), (0, 3, 5, 6))
+Fano square relations: [0, 127]
+class splits: [(5, 8, 9), (5, 9, 8), (6, 8, 8)]
+nonzero collision pattern (1, 0) left 0
+nonzero collision pattern (0, 1) left 0
+nonzero collision pattern (1, 1) left 0

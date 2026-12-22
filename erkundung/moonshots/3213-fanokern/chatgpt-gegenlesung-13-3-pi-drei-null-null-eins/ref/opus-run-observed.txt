@@ -1,0 +1,5 @@
+All three reference outputs match (79 s).
+
+real	1m18.915s
+user	1m18.821s
+sys	0m0.067s

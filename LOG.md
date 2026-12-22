@@ -11477,3 +11477,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Abgelegt (Ausgabe nach Merge):** S18-13. Danach folgt eine weitere Probedurchsicht, nur nach Freigabe. Withdraw und Neueinreichung erst danach.
 - **Nachgeführt:** `erkundung/stand.yml` (S18-12 zurück, S18-13 abgelegt), Übergabe mit erweiterter Prüfliste.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `stufe18`, alles unter `lean/`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechsundzwanzigster Teil: Gegenlesung des letzten Nebentupels bei π′ = 3
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-gegenlesung-13-3-pi-drei-null-null-eins.md` mit ZIP. Opus' Ausschluss von (0,0,1) trägt. Neu ist K3: f₁ ≤ 1 lässt sich in diesem Zweig durch die 59 ersetzen.
+- **Nachgerechnet:** Dots `run.sh`; die Originaldateien im ZIP sind mit `main` gleich.
+- **Zurück:** `chatgpt-gegenlesung-13-3-pi-drei-null-null-eins`.
+- **Gegengelesen:** `f2-m13-pi-drei-null-null-eins-leer`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.
