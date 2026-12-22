@@ -27,6 +27,7 @@
 # of section I.8 are listed under sources and related_formalizations. The report of task
 # S18-06 is lean/prosa/s18_06_schlusslauf.md. The red-team findings and the answers to them
 # are in erkundung/stufe18/redteam/antworten.md.
+# Revised by task S18-13 after a probe review (Yang, Stapleton, credit for the data search).
 # Modelled on lean/palomarPlusOne/formalization.yaml, which stays unchanged. No agent submits.
 # Whether and when this entry is submitted is decided by the repository owner, who alone
 # submits.
@@ -208,6 +209,13 @@ sources:
         role: >-
           Lean proofs of the lower bound for 2 != 0 (paket-5, paket-7) and of the upper bound
           (lean/YangBounds/Upper3x2x9.lean, in the main Lean tree before this entry).
+      - name: "Verfahrenssucher, A-10 (a Claude Code session of task A-10; model unknown)"
+        role: >-
+          Data search behind the upper bound (verfahren/3x2x6-r30-hk71.json): the 18 products
+          for pairs of rows by exhaustive search over linear forms with coefficients -1, 0, 1,
+          the choice of the completion matrix and the exact solution for the output
+          coefficients over Q. The 12 products of the diagonal methods are verbatim from
+          Lacelle. The search script was not kept in the repository.
       - name: "Gemini 4 Neon (Google, gemini-4-neon, in the Gemini app)"
         role: "Cross-readings of the rigidity argument."
       - name: "Claude companion session (Claude Opus 5.5, Anthropic, in the Claude app)"
@@ -219,7 +227,7 @@ sources:
     type: paper
     id: "arXiv:2609.14393"
     location: "version 3 of 12 October 2026; Theorem 1"
-    relationship: background
+    relationship: other
     note: >-
       Yang proves R(<3,2,m>) >= ceil((24m + 2)/5) over every field for m >= 3, which is 44 at
       m = 9. At m = 9 the lower-bound half of the compared theorem exceeds this bound by one.
@@ -299,9 +307,20 @@ sources:
     authors: ["M. Drake Stapleton"]
     type: other
     id: "doi:10.5281/zenodo.24732045"
-    location: "1 December 2026"
+    location: "1 December 2026; Theorems A and B"
     relationship: background
-    note: "Its general bounds do not apply to an orientation of <3,2,9>."
+    note: >-
+      Theorem A: R_K(<3,3,m>) >= 6m + 1 for every field K and every m >= 1. Theorem B:
+      R_K(<n,l,m>) >= (n+l)m + n - 2 for every field K and all n >= 4, l >= 3, m >= 1 with
+      n - 1 <= (l - 1)m, where l is the middle dimension. Neither applies to an orientation of
+      <3,2,9>. Theorem A concerns formats with two dimensions equal to 3. Theorem B needs
+      n >= 4 and l >= 3, which among the orientations of <3,2,9> leaves only (n,l,m) =
+      (9,3,2), and there n - 1 = 8 > 4 = (l - 1)m. Without these hypotheses the formula of
+      Theorem B would give 46 at (n,l,m) = (3,2,9). The hypotheses are quoted from the TeX
+      source of the paper in the author's repository on interplane.io (commit
+      f7d9f356c8f9c26343098b96ca6c73c1c2800d04, same DOI), as recorded in lit/WACHE.md
+      (literature checks of 17 and 20 December 2026); the Zenodo record itself was not
+      reachable there.
   - title: "Collection of fast matrix multiplication algorithms"
     authors: ["A. Sedoglavic"]
     type: other
@@ -361,7 +380,7 @@ automation:
         the transfer of the literature watch and the entry text, the final run, the dependency
         list and the overview (S18-06); the answers to the red-team findings and the
         corrections of this file, the overview and the entry text (S18-08); later revisions
-        of this file (S18-10, S18-11). A Claude companion
+        of this file (S18-10 to S18-13). A Claude companion
         session (Claude Opus 5.5, in the
         Claude app) coordinated the tasks and drafted the entry text.
     - method: agent
@@ -374,6 +393,25 @@ automation:
         of the lower bound for 2 != 0 (erkundung/steigung-150-31/lean/paket-5/ and paket-7/)
         and of the upper bound (lean/YangBounds/Upper3x2x9.lean), from prompts of an earlier
         companion chat.
+    - method: agent
+      models: ["unknown"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Task A-10 of stage 0 of the project, in the role Verfahrenssucher, is the creator
+        recorded in the origin field of verfahren/3x2x6-r30-hk71.json ("Verfahrenssucher,
+        A-10"). It was a Claude Code session of 25 November 2026 (pull request 11). It built
+        the 30-product decomposition of <3,2,6> after the construction of Hopcroft and Kerr:
+        the three diagonal methods of each block are taken verbatim from Lacelle, Section
+        7.1(i) (12 of the 30 products); the three products for each pair of rows (Lemma 2 of
+        Hopcroft and Kerr; 18 of the 30 products) were found by an exhaustive search over
+        linear forms with coefficients -1, 0, 1; the completion matrix was chosen by this
+        session; the output coefficients were solved exactly over Q by Gaussian elimination.
+        The search script was a throwaway script and was not kept in the repository. The
+        research log (LOG.md and archiv/) and versuche/ do not record which model ran this
+        session, hence "unknown"; the commit that added the file (97f98a20) carries the
+        attribution line "Co-Authored-By: Claude Opus 5.5", which the log does not confirm.
+        The project's two checking programs (Python and Rust), written by other sessions,
+        accepted the file.
     - method: other
       models: ["OpenAI ChatGPT (dot assistant; exact model version not verified)", "claude-fable-5-2", "gemini-4-neon", "openai/gpt-6.2-sol", "gemini-4-helium"]
       tool_setup: >-
