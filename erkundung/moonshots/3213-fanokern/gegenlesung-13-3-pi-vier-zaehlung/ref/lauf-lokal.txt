@@ -1,0 +1,45 @@
+== DP families (d = extra pure places, t = new directions)
+d t pc families states finals maxdepth witness_checks padded_checks
+0 2 diff 1 1 1 0 1 1  label-direct: True
+0 2 same 1 1 1 0 1 1  label-direct: True
+1 2 diff 1 26 19 1 19 19  label-direct: True
+1 2 same 1 20 13 1 13 13  label-direct: True
+2 2 diff 1 889 513 2 513 147  label-direct: True
+2 2 same 1 491 205 2 205 133  label-direct: True
+0 1 diff 16 18 16 2 16 8 
+0 1 same 21 24 21 2 21 9 
+1 1 diff 54 1106 856 3 856 63 
+1 1 same 78 1401 1047 3 1047 63 
+0 0 diff 88 104 88 3 88 3 
+0 0 same 115 137 115 3 115 3 
+1 0 diff 701 13789 11257 4 11257 21 
+1 0 same 886 18328 14791 4 14791 21 
+== random hulls in A (x) F2^13 without normal form, label set must be in the DP family
+11 10 0 diff samples 120, distinct label sets 32 of 701 all in family
+11 10 0 same samples 120, distinct label sets 44 of 886 all in family
+11 11 0 diff samples 120, distinct label sets 30 of 88 all in family
+11 11 0 same samples 120, distinct label sets 35 of 115 all in family
+10 9 0 diff samples 120, distinct label sets 39 of 701 all in family
+10 9 0 same samples 120, distinct label sets 54 of 886 all in family
+9 9 0 diff samples 120, distinct label sets 29 of 88 all in family
+9 9 0 same samples 120, distinct label sets 40 of 115 all in family
+9 9 1 diff samples 120, distinct label sets 16 of 16 all in family
+9 9 1 same samples 120, distinct label sets 20 of 21 all in family
+9 8 1 diff samples 120, distinct label sets 14 of 54 all in family
+9 8 1 same samples 120, distinct label sets 25 of 78 all in family
+8 8 0 diff samples 120, distinct label sets 30 of 88 all in family
+8 8 0 same samples 120, distinct label sets 45 of 115 all in family
+8 8 1 diff samples 120, distinct label sets 13 of 16 all in family
+8 8 1 same samples 120, distinct label sets 20 of 21 all in family
+8 7 1 diff samples 120, distinct label sets 17 of 54 all in family
+8 7 1 same samples 120, distinct label sets 27 of 78 all in family
+7 7 1 diff samples 120, distinct label sets 15 of 16 all in family
+7 7 1 same samples 120, distinct label sets 20 of 21 all in family
+7 6 2 diff samples 120, distinct label sets 1 of 1 all in family
+7 6 2 same samples 120, distinct label sets 1 of 1 all in family
+8 6 2 diff samples 120, distinct label sets 1 of 1 all in family
+8 6 2 same samples 120, distinct label sets 1 of 1 all in family
+6 6 2 diff samples 120, distinct label sets 1 of 1 all in family
+6 6 2 same samples 120, distinct label sets 1 of 1 all in family
+5 5 2 diff samples 120, distinct label sets 1 of 1 all in family
+5 5 2 same samples 120, distinct label sets 1 of 1 all in family
