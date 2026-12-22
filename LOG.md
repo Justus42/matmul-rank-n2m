@@ -11544,3 +11544,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Zurück:** S18-14.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `stufe18`, alles unter `lean/`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiunddreißigster Teil: Nachbau der Lifts von C₁₂
+
+- **Aufgenommen (Merge-Commit):** #1956, Opus `opus-nachbau-c12-lifts`. Beide Grad-eins-Lifts von C₁₂ Nr. 2 tragen. Korrigiert ist eine Nebenangabe: volle Belegungen erreichen Ausgaberang 11.
+- **Nachgerechnet:** Stichprobenmodus, gleich.
+- **Zurück:** `opus-nachbau-c12-lifts`, S18-15 (#1955 in `stufe18`, Kopf 3d49078c).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.

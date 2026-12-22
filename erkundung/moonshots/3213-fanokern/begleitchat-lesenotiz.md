@@ -1072,3 +1072,23 @@ Opus `opus-lean-e11-elf`: Fall (11,21) mit u = 2 teilweise in Lean. Actions grü
 - Offen: der Rest von Rang drei und Schritt 2(b).
 
 Für m = 13 ist E₁₁ nach #1942 nicht mehr nötig, für ⟨3,2,11⟩ selbst bleibt es der offene Fall.
+
+## Opus, #1956: unabhängiger Nachbau der C₁₂-Lifts (22.12.2026)
+
+**Urteil (übernommen):**
+- **Fall 1 (Nr. 2, Einzelatom, Grad eins): trägt.** 27 Seeds, kein Treffer, auch in der zweiten Normierung. Normalform, 414 Produkte und Seeds sind aus der Prosa nachgerechnet.
+- **Fall 2 (Nr. 2, Dreieratom, Grad eins): trägt mit Korrektur einer Nebenangabe.** 126 Seeds, kein Treffer, in beiden Normierungen. „Ausgaberang höchstens 10“ gilt nur über die Blätter der Originalsuche; gültige volle Belegungen erreichen 11. Der Abstand zu 15 bleibt.
+- Der Prüfer ist aus der Prosa gebaut; den Originalcode hat Opus erst zum Vergleich gelesen. Übernommen ist nur der Projektionsschritt: Matrixraum ⟨160, 1⟩ und die Koeffizientenpaare.
+- Teil 2 (vermutet):
+  - Der Projektionsschritt ist der einzige rechnerische Eingang ohne Nachbau.
+  - Lemma S könnte die Lifts stark verkleinern.
+  - Kein Zustand kommt in die Nähe von Rang 15.
+
+**Nachgerechnet (Begleitchat):** Stichprobenmodus (Fall 1 ganz, Fall 2 mit 21 Seeds, Kontrollen, Zeugen), alle 52 Seed-Zeilen gleich, kein Treffer. Den vollen Lauf über 126 Seeds hat Opus abgelegt; ich habe ihn nicht wiederholt.
+
+**Lage m = 13 über F₂ (Begleitchat, vermutet):** Die drei Vorbehalte aus der Gegenlesung #1947 sind abgearbeitet:
+- Registerregeln und Lemma D: #1952;
+- Paarzahl: GP;
+- C₁₂-Lifts: #1956.
+
+Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und `trio.cpp` mit Astras Orbitgeneratoren. Er ist gelesen und nachgelaufen, aber nicht nachgebaut. Damit ist R_F₂(⟨3,2,13⟩) = 65 hergeleitet, als Prosa mit Programmen und ohne Lean. Ob und wie `r-3213` und das Lagebild das zeigen, entscheidet Justus.

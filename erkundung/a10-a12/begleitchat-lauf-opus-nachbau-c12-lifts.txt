@@ -1,0 +1,5 @@
+Begleitchat-Nachlauf zu opus-nachbau-c12-lifts (#1956), 22.12.2026, Cloud-Container (zwei Kerne)
+PYTHONSAFEPATH=1 bash run.sh (Stichprobenmodus): Rückgabecode 0, 14 min 44 s.
+Fall 1: 27 Seeds, 0 Treffer, volle Zustände Ausgaberang höchstens 8. Fall 2: 21 Seeds, 0 Treffer, höchstens 11; Normierung (1,161) Seeds 0-3: 0 Treffer.
+Positivkontrolle 229/229, Zeugen 18/18 und 20/20; Vergleich: alle 52 Seed-Zeilen gleich der Referenz („comparison OK“).
+Der volle Lauf (--full, Fall 2 alle 126 Seeds) wurde nicht wiederholt.
