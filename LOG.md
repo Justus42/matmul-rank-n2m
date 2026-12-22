@@ -11518,3 +11518,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Korrigiert (Lesenotiz):** Die Paarzahl aus SK §2.1 ist bereits gegengelesen (`gegenlesung-paarzahl.md`).
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreißigster Teil: Registerregeln, Lemma D und Lean zu E₁₁
+
+- **Aufgenommen (Merge-Commit):** #1952, Opus `opus-gegenlesung-register-und-lemma-d`. D3 §§5–6 und Lemma D tragen ohne Korrektur. Lemma D braucht weder die 55 noch die 60, die Punktdirektheit oder C₁₂.
+- **Nachgerechnet:** Opus' drei Skripte, gleich.
+- **Nachgetragen:** #1940 (Lean E₁₁, Fall (11,21), u = 2 teilweise). Justus hat ihn direkt gemergt; Actions grün.
+- **Zurück:** `opus-gegenlesung-register-und-lemma-d`, `opus-lean-e11-elf`.
+- **Vergeben:** S18-14 (#1949 offen, Check grün).
+- **Neu in der Werkzeug-Lesenotiz:** der Kandidat „gemeinsamer Farbfilter nach Sum-Rank-Codes“ (Hinweis von Dot).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.

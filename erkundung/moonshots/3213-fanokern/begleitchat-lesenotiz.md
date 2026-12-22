@@ -1049,3 +1049,26 @@ Aufträge:
 - `erkundung/a10-a12/auftrag-opus-nachbau-c12-lifts.md`: unabhängiger Nachbau der Lifts. Er geht an Opus und nicht an Dot, weil die Programme von ChatGPT stammen.
 
 Beide laufen unabhängig voneinander.
+
+## Opus, #1952: Gegenlesung der Registerregeln von D3 und von Lemma D (22.12.2026)
+
+**Urteil (übernommen):** D3 §§5–6 und Lemma D tragen ohne Korrektur (vier Präzisierungen P1–P4).
+- Den Breite-eins-Ausschluss hat Opus mit einem anderen Verfahren neu gebaut: 339 Pfadräume, keiner mit Y-Dreierpaket.
+- Bei π′ = 3 schließen tatsächlich diese Regeln Zeilen aus:
+  - die Budgets aus SK §2.2;
+  - die b = 1-Regeln aus B2;
+  - die dichten Schnitte j = 10 bis 12;
+  - der markierte Neuner.
+- Lemma D stammt aus FA §8 (Frobenius-Dreh): u ≥ 3n − k_H. Es braucht nur Brent, binäre linke Faktoren, Charakteristik 2 und den bewegten Rahmen. Weder die 55 noch die 60, die Punktdirektheit, C₁₂ oder Lemma S gehen ein. Nachgerechnet an sechs Verfahren in je elf Rahmen.
+
+**Nachgerechnet (Begleitchat):** Opus' drei Skripte laufen gleich (60 s).
+
+**Lage:** Von den Vorbehalten zu m = 13 über F₂ bleibt nur der Nachbau der zwei C₁₂-Lifts (`opus-nachbau-c12-lifts`).
+
+## Lean E₁₁, #1940 (direkt gemergt, 22.12.2026)
+
+Opus `opus-lean-e11-elf`: Fall (11,21) mit u = 2 teilweise in Lean. Actions grün in allen 19 Paketen.
+- In Lean: formale Relationen, dim D = 5, die symmetrische Matrix, Rang zwei ausgeschlossen.
+- Offen: der Rest von Rang drei und Schritt 2(b).
+
+Für m = 13 ist E₁₁ nach #1942 nicht mehr nötig, für ⟨3,2,11⟩ selbst bleibt es der offene Fall.

@@ -31,3 +31,11 @@ Der Begleitchat hat es gelesen. Zwei Abweichungen:
 - Die Zeile „F₂ bei m = 19“ in der Kurzfassung meint 93 ≤ R₂ ≤ 94, wie in Tabelle 1.
 
 `LANDKARTE.md` bleibt als Archiv der Stränge. Das aktuelle Lagebild ist `lage-n2m.md`.
+
+## Kandidat (22.12.2026): gemeinsamer Farbfilter nach Sum-Rank-Codes
+
+Hinweis von Dot: Lao, Pham, Ta, Vu, „Block Tensor Rank of Sum-Rank Metric Codes“, arXiv:2606.14205 (Fassung 1 vom 12.06.2026; die von Dot genannte Fassung vom 16.12. ist nicht nachgesehen, ebenso wenig §4).
+- Die Arbeit übersetzt Rangbedingungen in Mindestabstände eines Koordinatencodes.
+- Idee für m = 14/15: die drei Fano-Farben gemeinsam als gewichteten Code behandeln (Y belastet zwei Farbblöcke, Ω drei). Statt drei getrennter Budgets entstünde ein Filter über alle Linearkombinationen der Projektionen.
+- **Einschränkung:** Ihre Schranke gilt für einen blockgebundenen Rang, nicht für unseren Tensorrang. Übertragbar ist nur die Methode. Der Abstandsansatz gehört zur Familie Brockett–Dobkin/JaJa, die bei ⟨3,2,m⟩ über F₂ bisher schwächere Werte gab.
+- **Erster Test, wenn m = 14/15 dran ist:** den gemeinsamen Filter auf ein bekanntes Register anwenden (etwa die 111 Zeilen bei π′ = 3) und prüfen, ob er dort etwas von selbst ausschließt.
