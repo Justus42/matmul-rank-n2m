@@ -1,0 +1,39 @@
+H1 kappa 6 j 11 D_in 17 r normalised [6, 6, 5] dim K_c [0, 0, 1] sum 1 2kappa-j 1 equal True
+H1 kappa 7 j 12 D_in 19 r normalised [7, 7, 5] dim K_c [0, 0, 2] sum 2 2kappa-j 2 equal True
+H1 kappa 8 j 12 D_in 20 r normalised [7, 7, 6] dim K_c [1, 1, 2] sum 4 2kappa-j 4 equal True
+H5 config 3 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 4 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 5 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 6 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 7 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 8 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 9 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 10 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 11 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 12 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 13 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [] both carriers possible False
+H5 config 14 kappa 7 map [1, 1, 1, 1] v-solutions [(6, 6)] w-solutions [] both carriers possible False
+H5 config 15 kappa 7 map [1, 1, 1, 1] v-solutions [(6, 6)] w-solutions [] both carriers possible False
+H5 config 16 kappa 7 map [1, 1, 1, 1] v-solutions [(6, 6)] w-solutions [] both carriers possible False
+H5 config 17 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [(5, 14)] both carriers possible False
+H5 config 18 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [(5, 14)] both carriers possible False
+H5 config 19 kappa 7 map [1, 1, 1, 1] v-solutions [] w-solutions [(5, 14)] both carriers possible False
+H5 config 177 kappa 6 map [1, 2, 3, 1, 2, 3] v-solutions [] w-solutions [] both carriers possible False
+H5 config 177 kappa 6 map [1, 2, 2, 1, 2, 3] v-solutions [] w-solutions [] both carriers possible False
+H5 config 178 kappa 6 map [1, 2, 3, 1, 2, 3] v-solutions [] w-solutions [] both carriers possible False
+H5 config 178 kappa 6 map [1, 2, 2, 1, 2, 3] v-solutions [] w-solutions [] both carriers possible False
+H5 config 179 kappa 6 map [1, 2, 3, 1, 2, 3] v-solutions [] w-solutions [] both carriers possible False
+H5 config 179 kappa 6 map [1, 2, 2, 1, 2, 3] v-solutions [] w-solutions [] both carriers possible False
+H5 maps with kappa 6 or 7 surviving: 0
+H7 config 0 a carrier bit with both relation bits zero possible: False
+H8 config 0 d 3 cases 3211264 parity passes 0 both carriers on one left matrix 0
+H8 config 0 d 4 cases 3211264 parity passes 1216 both carriers on one left matrix 1216
+H7 config 1 a carrier bit with both relation bits zero possible: False
+H8 config 1 d 3 cases 3211264 parity passes 0 both carriers on one left matrix 0
+H8 config 1 d 4 cases 3211264 parity passes 1216 both carriers on one left matrix 1216
+H7 config 2 a carrier bit with both relation bits zero possible: False
+H8 config 2 d 3 cases 3211264 parity passes 0 both carriers on one left matrix 0
+H8 config 2 d 4 cases 3211264 parity passes 1216 both carriers on one left matrix 1216
+loc summary [((0, 4, (1, 1)), 1216), ((1, 4, (1, 1)), 1216), ((2, 4, (1, 1)), 1216)]
+cut pairs 36 min rank pure 6 min rank with both defect classes 8 defect classes always independent mod pure: True
+cut Lemma S bound 64 - 12 - 45 = 7

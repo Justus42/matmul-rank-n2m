@@ -1,0 +1,37 @@
+start 2026-12-22T16:56:46Z
+Small: exact local quotient coefficient sets, all scalar extensions
+config 3 kappa 7 map 1,1,1,1 v [] w []
+config 4 kappa 7 map 1,1,1,1 v [] w []
+config 5 kappa 7 map 1,1,1,1 v [] w []
+config 6 kappa 7 map 1,1,1,1 v [] w []
+config 7 kappa 7 map 1,1,1,1 v [] w []
+config 8 kappa 7 map 1,1,1,1 v [] w []
+config 9 kappa 7 map 1,1,1,1 v [] w []
+config 10 kappa 7 map 1,1,1,1 v [] w []
+config 11 kappa 7 map 1,1,1,1 v [] w []
+config 12 kappa 7 map 1,1,1,1 v [] w []
+config 13 kappa 7 map 1,1,1,1 v [] w []
+config 14 kappa 7 map 1,1,1,1 v [[6, 6]] w []
+config 15 kappa 7 map 1,1,1,1 v [[6, 6]] w []
+config 16 kappa 7 map 1,1,1,1 v [[6, 6]] w []
+config 17 kappa 7 map 1,1,1,1 v [] w [[5, 14]]
+config 18 kappa 7 map 1,1,1,1 v [] w [[5, 14]]
+config 19 kappa 7 map 1,1,1,1 v [] w [[5, 14]]
+config 177 kappa 6 map 1,2,3,1,2,3 v [] w []
+config 177 kappa 6 map 1,2,2,1,2,3 v [] w []
+config 178 kappa 6 map 1,2,3,1,2,3 v [] w []
+config 178 kappa 6 map 1,2,2,1,2,3 v [] w []
+config 179 kappa 6 map 1,2,3,1,2,3 v [] w []
+config 179 kappa 6 map 1,2,2,1,2,3 v [] w []
+small rejected 23 / 23 maps
+config 0 d 3 lambda cases 3211264 delta 0 carrier support upper bounds {}
+config 0 d 4 lambda cases 3211264 delta 1216 carrier support upper bounds {(1, 1): 1216}
+config 1 d 3 lambda cases 3211264 delta 0 carrier support upper bounds {}
+config 1 d 4 lambda cases 3211264 delta 1216 carrier support upper bounds {(1, 1): 1216}
+config 2 d 3 lambda cases 3211264 delta 0 carrier support upper bounds {}
+config 2 d 4 lambda cases 3211264 delta 1216 carrier support upper bounds {(1, 1): 1216}
+four-cut: minimum path dimension 8 maximum allowed 7
+All 26 maps rejected; 23 configurations; 3 rows. No Brent list.
+Literal scalar equation control: {0: 1216, 1: 1216, 2: 1216}
+All reference files identical.
+exit 0, wall 4 s

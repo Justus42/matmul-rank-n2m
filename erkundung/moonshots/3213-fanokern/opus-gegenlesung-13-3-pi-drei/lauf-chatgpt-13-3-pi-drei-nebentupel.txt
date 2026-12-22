@@ -1,0 +1,24 @@
+start 2026-12-22T16:58:14Z
+u 0 rows 111 signatures 10705 models 452 by kappa [(0, 1), (1, 1), (2, 2), (3, 4), (4, 8), (5, 13), (6, 22), (7, 26), (8, 25), (9, 9)]
+u 1 rows 111 signatures 5066 models 1468 by kappa [(0, 1), (1, 1), (2, 2), (3, 4), (4, 8), (5, 13), (6, 22), (7, 26), (8, 25), (9, 9)]
+u 0 number of local model tuples 6618 coarse records 452 coarse surviving 64 max models per coarse 3408 by beta Counter({(6, 8, 8): 5952, (6, 7, 9): 344, (6, 6, 10): 192, (5, 8, 9): 60, (7, 7, 8): 40, (5, 6, 11): 18, (5, 7, 10): 12})
+u 1 number of local model tuples 494 coarse records 1468 coarse surviving 82 max models per coarse 32 by beta Counter({(7, 7, 8): 224, (6, 8, 8): 214, (5, 7, 10): 28, (5, 8, 9): 28})
+u 0 normal counts [((0, True, False), 4424), ((0, True, True), 132), ((1, False, False), 140), ((1, True, False), 1640), ((1, True, True), 278), ((4, False, True), 4)] remaining 554 by beta [((5, 6, 11), 18), ((5, 7, 10), 12), ((6, 6, 10), 192), ((6, 7, 9), 192), ((6, 8, 8), 140)]
+u 1 normal counts [((0, True, True), 474), ((1, False, True), 20)] remaining 494 by beta [((5, 7, 10), 28), ((5, 8, 9), 28), ((6, 8, 8), 214), ((7, 7, 8), 224)]
+u 0 contract [((False, False, True), 410), ((True, True, False), 140), ((True, True, True), 4)] remain 554
+u 1 contract [((False, False, True), 474), ((True, True, True), 20)] remain 494
+u 0 after star quotient 548 stats [(((5, 6, 11), False), 6), (((5, 6, 11), True), 12), (((5, 7, 10), True), 12), (((6, 6, 10), True), 192), (((6, 7, 9), True), 192), (((6, 8, 8), True), 140)]
+u 1 after star quotient 494 stats [(((5, 7, 10), True), 28), (((5, 8, 9), True), 28), (((6, 8, 8), True), 214), (((7, 7, 8), True), 224)]
+u 0 relation [((False, False, True), 140), ((True, False, False), 328), ((True, True, False), 80)] remain 220
+u 1 relation [((True, False, False), 460), ((True, False, True), 20), ((True, True, False), 14)] remain 34
+u 0 slice conditions [((10, 1, 7, 3, 7), 16), ((10, 2, 7, 15, 7), 56), ((11, 1, 7, 3, 7), 8)] remain 140
+u 1 slice conditions [((10, 1, 7, 3, 7), 14)] remain 20
+u 0 carrier [((True, True, False), 140)] remain 140
+u 1 carrier [((True, True, False), 20)] remain 20
+u 0 pencil transfer [((True, False, False), 100), ((True, True, False), 40)] dependent [((0, 0, 0), 60), ((0, 1, 0), 20), ((1, 0, 0), 20)] remain 40
+u 1 pencil transfer [((True, True, False), 20)] dependent [] remain 20
+joint cases 156 by rank {3: 8, 4: 148}
+u 0 remaining rows 66 signatures 149 rows by kappa [(6, 22), (7, 23), (8, 19), (9, 2)] classes [((6, 6), (8, 8), (8, 8))]
+u 1 remaining rows 5 signatures 8 rows by kappa [(9, 5)] classes [((6, 6), (8, 8), (8, 8)), ((7, 7), (7, 7), (8, 8))]
+Alle neun Referenzausgaben stimmen.
+exit 0, wall 143 s
