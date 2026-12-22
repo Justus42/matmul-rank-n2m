@@ -660,3 +660,18 @@ Antwort auf `auftrag-chatgpt-13-3-stationaritaet.md`. Bericht und Prüfer unter 
 **Nachgerechnet (Begleitchat).** `run.sh`: alle 11 Vergleiche gleich, Rückgabecode 0. `input.jsonl` ist byte-gleich mit Fables Register.
 
 **Einordnung.** Der Wierenga-Transfer schließt σ ≠ 0 nicht direkt. Dot hat dabei aber Werkzeuge für die Klasse (7,7,7) gebaut. Darum geht Fables Schritt S4 (Klasse (7,7,7) in allen Zeilen) an Dot: `auftrag-chatgpt-13-3-klasse-siebensiebensieben.md`.
+
+## Dot, Upload: `chatgpt-13-3-klasse-siebensiebensieben.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-klasse-siebensiebensieben.md` (Schritt S4). Bericht und Prüfer unter `chatgpt-13-3-klasse-siebensiebensieben/`, Lauf in `begleitchat-lauf-13-3-klasse-siebensiebensieben.txt`.
+
+**Ergebnis (übernommen).** **Fables Klasse 14 (β = w = (7,7,7)) ist leer.**
+- Opus' V1(b) ist hergeleitet (§1).
+- Neuer Satz (§2): Bei β_c = w_c = 7 und t_c = 1 hat die Farbhülle genau eine Rechtsrelation. Fremde Labelvertreter liegen dann nur an einem Punkt R = U + V. Das ist mit einem zweiten, direkten Tensortest nachgerechnet.
+- Muster mit einer Farbe t = 2 haben höchstens fünf aktive Schlüssel, nötig sind acht (§3).
+- Bei (1,1,1) liegt nach dem Querquotienten aus Fables Satz 1 in jedem der 324 bzw. 1 296 Modelle die ganze Keilabbildung auf einer binären Normalengeraden. Dann folgt σ = 0 aus dem gegengelesenen Normalenpunkt-Satz. Weil max β_c ≤ 8, fällt auch σ = 0 (§§4–5).
+- **68 Signaturen fallen, die Zeilen (8, 13, (7,7,7)) und (7, 13, (7,7,7)) ganz. 69 Zeilen bleiben.**
+
+**Nachgerechnet (Begleitchat).** `run.sh` (1 s): alle fünf Dateien gleich. Eingang byte-gleich mit Fables Register.
+
+**Einordnung.** Erster Zeilenausschluss über Fables Klassen. Die Stationaritätswerkzeuge brauchte Dot nicht; tragend sind Fables Satz 1 und die gegengelesenen Sätze zu π′ = 4. Folge: Klassen 11 bis 13 an Dot (`auftrag-chatgpt-13-3-klassen-elf-bis-dreizehn.md`). Eine gebündelte Gegenlesung der Klassenausschlüsse folgt, wenn S1, S2 und die Klassen 11 bis 13 zurück sind.

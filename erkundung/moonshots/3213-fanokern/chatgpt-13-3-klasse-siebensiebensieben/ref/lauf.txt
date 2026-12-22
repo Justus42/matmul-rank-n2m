@@ -1,0 +1,27 @@
+direct tensor control 1 2 support-point sets 158 distinct options 16
+equal 0 t (1, 1, 1) models 4096 maxkeys 10 after count 744 after quotient 324 normal rank histogram [(1, 324)] after 0
+equal 0 t (1, 1, 2) models 256 maxkeys 5 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 0 t (1, 2, 1) models 256 maxkeys 5 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 0 t (1, 2, 2) models 16 maxkeys 2 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 0 t (2, 1, 1) models 256 maxkeys 5 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 0 t (2, 1, 2) models 16 maxkeys 2 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 0 t (2, 2, 1) models 16 maxkeys 2 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 0 t (2, 2, 2) models 1 maxkeys 0 after count 0 after quotient 0 normal rank histogram [] after 0
+direct tensor control 1 1 support-point sets 189 distinct options 21
+equal 1 t (1, 1, 1) models 9261 maxkeys 9 after count 1926 after quotient 1296 normal rank histogram [(1, 1296)] after 0
+equal 1 t (1, 1, 2) models 441 maxkeys 5 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 1 t (1, 2, 1) models 441 maxkeys 5 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 1 t (1, 2, 2) models 21 maxkeys 2 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 1 t (2, 1, 1) models 441 maxkeys 5 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 1 t (2, 1, 2) models 21 maxkeys 2 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 1 t (2, 2, 1) models 21 maxkeys 2 after count 0 after quotient 0 normal rank histogram [] after 0
+equal 1 t (2, 2, 2) models 1 maxkeys 0 after count 0 after quotient 0 normal rank histogram [] after 0
+source blob 117f93375edff4399d6f42ade2fd10b137485ce8
+input rows 71 signatures 3791
+class14 removed 68 rows 68 signatures
+removed by kappa0 [(0, 1), (1, 1), (2, 2), (3, 4), (4, 8), (5, 13), (6, 20), (7, 17), (8, 2)]
+class14 survivors 0
+all classes residual rows 69 signatures 3723
+empty full rows 2
+empty row 8 13 [7, 7, 7] [0, 0, 0] 0 21
+empty row 7 13 [7, 7, 7] [0, 0, 0] 0 21

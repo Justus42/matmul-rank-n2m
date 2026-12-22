@@ -1,0 +1,4 @@
+Begleitchat-Nachlauf von chatgpt-13-3-klasse-siebensiebensieben (22.12.2026, Cloud-Container)
+PYTHONSAFEPATH=1 ./run.sh: alle 5 Dateien identisch mit ref/, Rückgabecode 0, 1,2 s.
+Klasse 14: 68 Signaturen entfernt, keine überlebt; leere Zeilen (8,13,(7,7,7)) und (7,13,(7,7,7)); Rest 69 Zeilen, 3723 Signaturen.
+input.jsonl byte-gleich mit fable-13-3-rest/rest-nach-farbquotient.jsonl
