@@ -1,0 +1,137 @@
+=== run 1: lemmas on the known binary algorithms
+HK m=5: m=5 dim V=10 rank of rank-one products=25 (3m+dim V=25) theta=0 beta=[3, 3, 4] w=[3, 3, 4] what=[3, 3, 4] dim E_Y=10 dim B^E=10 Omega products=5
+    class formula: violations=0, active Omega products=0, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[1, 1, 3]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*1-2<=1+1; (021): 3*2-4<=2+1; (102): 3*1-3<=1+1; (120): 3*2-4<=2+1; (201): 3*2-3<=2+3; (210): 3*2-3<=2+3
+    point-direct hull colours: [True, True, True], Delta_a=[1, 1, 3]
+    left substitution: dim V_P=[1, 1, 2, 1, 1, 2, 2] <= 2; dim V_L=[4, 3, 5, 4, 4, 5, 5] <= 5
+    binary aligned maps: dim=1, largest number of dead points=0
+    (0.0 s)
+HK m=8: m=8 dim V=16 rank of rank-one products=40 (3m+dim V=40) theta=0 beta=[4, 4, 8] w=[4, 4, 7] what=[4, 4, 7] dim E_Y=16 dim B^E=16 Omega products=8
+    class formula: violations=0, active Omega products=0, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[0, 0, 5]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*1-3<=1+0; (021): 3*4-8<=4+0; (102): 3*1-3<=1+0; (120): 3*4-8<=4+0; (201): 3*4-4<=4+8; (210): 3*4-4<=4+8
+    point-direct hull colours: [True, True, False], Delta_a=[0, 0, 8]
+    left substitution: dim V_P=[2, 2, 3, 3, 2, 3, 1] <= 4; dim V_L=[8, 7, 7, 7, 5, 6, 8] <= 8
+    binary aligned maps: dim=1, largest number of dead points=0
+    (0.0 s)
+65er m=13: m=13 dim V=26 rank of rank-one products=65 (3m+dim V=65) theta=0 beta=[7, 7, 12] w=[7, 7, 10] what=[7, 7, 10] dim E_Y=26 dim B^E=26 Omega products=13
+    class formula: violations=0, active Omega products=0, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[1, 1, 5]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*3-6<=3+1; (021): 3*6-12<=6+1; (102): 3*3-7<=3+1; (120): 3*6-12<=6+1; (201): 3*6-7<=6+15; (210): 3*6-7<=6+15
+    point-direct hull colours: [True, True, False], Delta_a=[1, 1, 15]
+    left substitution: dim V_P=[3, 3, 6, 3, 3, 6, 4] <= 6; dim V_L=[12, 9, 13, 12, 10, 13, 13] <= 13
+    binary aligned maps: dim=3, largest number of dead points=1
+    (0.0 s)
+69er m=13: m=13 dim V=30 rank of rank-one products=69 (3m+dim V=69) theta=0 beta=[13, 9, 8] w=[10, 8, 6] what=[10, 8, 6] dim E_Y=30 dim B^E=30 Omega products=12
+    class formula: violations=0, active Omega products=0, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[8, 6, 1]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*7-9<=7+20; (021): 3*5-7<=5+20; (102): 3*7-12<=7+8; (120): 3*3-7<=3+8; (201): 3*5-9<=5+9; (210): 3*3-6<=3+9
+    point-direct hull colours: [False, False, False], Delta_a=[20, 8, 9]
+    left substitution: dim V_P=[7, 5, 4, 8, 5, 2, 5] <= 10; dim V_L=[14, 17, 16, 16, 14, 14, 11] <= 17
+    binary aligned maps: dim=0, largest number of dead points=0
+    (0.0 s)
+79er m=16: m=16 dim V=31 rank of rank-one products=79 (3m+dim V=79) theta=0 beta=[11, 11, 9] w=[11, 11, 9] what=[11, 11, 9] dim E_Y=31 dim B^E=31 Omega products=17
+    class formula: violations=0, active Omega products=0, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[5, 5, 1]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*7-11<=7+5; (021): 3*5-9<=5+5; (102): 3*7-11<=7+5; (120): 3*5-9<=5+5; (201): 3*5-10<=5+1; (210): 3*5-11<=5+1
+    point-direct hull colours: [True, True, True], Delta_a=[5, 5, 1]
+    left substitution: dim V_P=[3, 4, 4, 5, 6, 5, 4] <= 7; dim V_L=[14, 14, 13, 11, 14, 12, 15] <= 15
+    binary aligned maps: dim=5, largest number of dead points=1
+    (0.0 s)
+84er m=17: m=17 dim V=33 rank of rank-one products=84 (3m+dim V=84) theta=0 beta=[12, 11, 10] w=[12, 11, 10] what=[12, 11, 10] dim E_Y=33 dim B^E=33 Omega products=18
+    class formula: violations=0, active Omega products=0, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[6, 4, 2]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*7-11<=7+6; (021): 3*6-10<=6+6; (102): 3*7-12<=7+4; (120): 3*5-10<=5+4; (201): 3*6-12<=6+2; (210): 3*5-11<=5+2
+    point-direct hull colours: [True, True, True], Delta_a=[6, 4, 2]
+    left substitution: dim V_P=[4, 4, 4, 4, 5, 6, 6] <= 7; dim V_L=[14, 13, 14, 12, 15, 16, 15] <= 16
+    binary aligned maps: dim=5, largest number of dead points=1
+    (0.0 s)
+89er m=18: m=18 dim V=35 rank of rank-one products=89 (3m+dim V=89) theta=0 beta=[13, 11, 11] w=[13, 11, 11] what=[13, 11, 11] dim E_Y=35 dim B^E=35 Omega products=19
+    class formula: violations=0, active Omega products=0, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[7, 3, 3]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*7-11<=7+7; (021): 3*7-11<=7+7; (102): 3*7-13<=7+3; (120): 3*5-11<=5+3; (201): 3*7-13<=7+3; (210): 3*5-11<=5+3
+    point-direct hull colours: [True, True, True], Delta_a=[7, 3, 3]
+    left substitution: dim V_P=[5, 5, 3, 5, 5, 6, 6] <= 8; dim V_L=[16, 15, 14, 13, 16, 17, 14] <= 17
+    binary aligned maps: dim=5, largest number of dead points=1
+    (0.0 s)
+run 1: all assertions hold
+=== run 2: product spans with two packets and active Omega products
+HK m=5 with two packets (first sample with active Omega products): m=5 dim V=14 rank of rank-one products=29 (3m+dim V=29) theta=2 beta=[3, 3, 4] w=[3, 3, 4] what=[3, 4, 4] dim E_Y=12 dim B^E=10 Omega products=9
+    class formula: violations=0, active Omega products=5, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[3, 6, 5]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*1-3<=1+6; (021): 3*1-3<=1+6; (102): 3*1-3<=1+2; (120): 3*2-5<=2+2; (201): 3*1-3<=1+8; (210): 3*2-4<=2+8
+    point-direct hull colours: [False, False, False], Delta_a=[6, 2, 8]
+    left substitution: dim V_P=[1, 1, 4, 1, 3, 2, 2] <= 6; dim V_L=[5, 6, 7, 6, 6, 5, 9] <= 9
+    binary aligned maps: dim=0, largest number of dead points=0
+HK m=5: 40 spans with two packets checked (53 tries), active Omega products in total: 92
+HK m=8 with two packets (first sample with active Omega products): m=8 dim V=20 rank of rank-one products=44 (3m+dim V=44) theta=2 beta=[4, 4, 8] w=[4, 4, 7] what=[5, 5, 8] dim E_Y=18 dim B^E=16 Omega products=9
+    class formula: violations=0, active Omega products=1, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[5, 5, 10]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*0-0<=0+3; (021): 3*3-9<=3+3; (102): 3*0-0<=0+5; (120): 3*3-7<=3+5; (201): 3*3-6<=3+12; (210): 3*3-5<=3+12
+    point-direct hull colours: [False, False, False], Delta_a=[3, 5, 12]
+    left substitution: dim V_P=[6, 2, 3, 3, 2, 3, 1] <= 8; dim V_L=[8, 11, 7, 11, 5, 10, 8] <= 12
+    binary aligned maps: dim=0, largest number of dead points=0
+HK m=8: 40 spans with two packets checked (45 tries), active Omega products in total: 78
+65er m=13 with two packets (first sample with active Omega products): m=13 dim V=30 rank of rank-one products=69 (3m+dim V=69) theta=2 beta=[7, 7, 12] w=[7, 7, 10] what=[8, 9, 11] dim E_Y=28 dim B^E=26 Omega products=14
+    class formula: violations=0, active Omega products=1, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[6, 9, 10]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*2-4<=2+6; (021): 3*4-11<=4+6; (102): 3*2-6<=2+4; (120): 3*5-12<=5+4; (201): 3*4-8<=4+18; (210): 3*5-8<=5+18
+    point-direct hull colours: [False, True, False], Delta_a=[6, 4, 18]
+    left substitution: dim V_P=[7, 3, 6, 3, 3, 6, 4] <= 10; dim V_L=[12, 13, 13, 16, 10, 17, 13] <= 17
+    binary aligned maps: dim=0, largest number of dead points=0
+65er m=13: 40 spans with two packets checked (44 tries), active Omega products in total: 67
+69er m=13 with two packets (first sample with active Omega products): m=13 dim V=34 rank of rank-one products=73 (3m+dim V=73) theta=2 beta=[13, 9, 8] w=[10, 8, 6] what=[11, 8, 8] dim E_Y=32 dim B^E=30 Omega products=14
+    class formula: violations=0, active Omega products=2, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[13, 8, 9]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*5-8<=5+22; (021): 3*5-8<=5+22; (102): 3*5-11<=5+14; (120): 3*2-6<=2+14; (201): 3*5-11<=5+11; (210): 3*2-5<=2+11
+    point-direct hull colours: [False, False, False], Delta_a=[22, 14, 11]
+    left substitution: dim V_P=[7, 5, 6, 8, 5, 2, 7] <= 14; dim V_L=[14, 17, 20, 18, 16, 16, 13] <= 21
+    binary aligned maps: dim=0, largest number of dead points=0
+69er m=13: 40 spans with two packets checked (56 tries), active Omega products in total: 70
+79er m=16 with two packets (first sample with active Omega products): m=16 dim V=35 rank of rank-one products=83 (3m+dim V=83) theta=2 beta=[11, 11, 9] w=[11, 11, 9] what=[12, 12, 11] dim E_Y=33 dim B^E=31 Omega products=18
+    class formula: violations=0, active Omega products=1, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[10, 10, 9]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*5-12<=5+8; (021): 3*4-10<=4+8; (102): 3*5-10<=5+10; (120): 3*4-11<=4+10; (201): 3*4-8<=4+5; (210): 3*4-11<=4+5
+    point-direct hull colours: [False, False, True], Delta_a=[8, 10, 5]
+    left substitution: dim V_P=[3, 6, 6, 5, 6, 5, 4] <= 11; dim V_L=[16, 14, 15, 15, 16, 12, 17] <= 19
+    binary aligned maps: dim=0, largest number of dead points=0
+79er m=16: 40 spans with two packets checked (42 tries), active Omega products in total: 71
+84er m=17 with two packets (first sample with active Omega products): m=17 dim V=37 rank of rank-one products=88 (3m+dim V=88) theta=2 beta=[12, 11, 10] w=[12, 11, 10] what=[14, 12, 11] dim E_Y=35 dim B^E=33 Omega products=20
+    class formula: violations=0, active Omega products=2, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[14, 9, 7]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*6-13<=6+8; (021): 3*5-12<=5+8; (102): 3*6-12<=6+9; (120): 3*3-8<=3+9; (201): 3*5-11<=5+7; (210): 3*3-8<=3+7
+    point-direct hull colours: [True, False, False], Delta_a=[8, 9, 7]
+    left substitution: dim V_P=[4, 4, 6, 4, 7, 6, 6] <= 11; dim V_L=[14, 15, 16, 14, 17, 16, 19] <= 20
+    binary aligned maps: dim=0, largest number of dead points=0
+84er m=17: 40 spans with two packets checked (43 tries), active Omega products in total: 65
+89er m=18 with two packets (first sample with active Omega products): m=18 dim V=39 rank of rank-one products=93 (3m+dim V=93) theta=2 beta=[13, 11, 11] w=[13, 11, 11] what=[15, 13, 11] dim E_Y=37 dim B^E=35 Omega products=21
+    class formula: violations=0, active Omega products=2, classes span E/E_Y: True
+    colour span A(x)What_c + E_Y = E: [True, True, True], excess e_c=[15, 11, 5]
+    colour quotient inequality 3z_c - dim G_b <= ubar_a + Delta_a: (012): 3*7-13<=7+9; (021): 3*5-13<=5+9; (102): 3*7-15<=7+5; (120): 3*3-9<=3+5; (201): 3*5-11<=5+9; (210): 3*3-9<=3+9
+    point-direct hull colours: [True, True, False], Delta_a=[9, 5, 9]
+    left substitution: dim V_P=[7, 5, 3, 5, 5, 8, 6] <= 12; dim V_L=[18, 17, 14, 15, 16, 21, 16] <= 21
+    binary aligned maps: dim=0, largest number of dead points=0
+89er m=18: 40 spans with two packets checked (41 tries), active Omega products in total: 71
+run 2: all assertions hold
+=== run 3: colour quotient inequality on the rest register of pi' = 4
+rows: 71, rows without signature after the filter: 0
+width signatures: 3955 -> 3791
+signature classes (beta, w): 70 -> 67
+removed signatures by kappa0: {0: 3, 1: 3, 2: 6, 3: 16, 4: 31, 5: 61, 6: 44}
+classes (beta sorted, w in the same order) with possible t_c and excess e_c:
+   beta=5 w=5 t in [2] e in [0] | beta=5 w=5 t in [2] e in [0] | beta=11 w=10 t in [0, 1, 2] e in [3, 6, 9]
+   beta=5 w=5 t in [2] e in [0] | beta=5 w=5 t in [2] e in [0] | beta=11 w=11 t in [0, 1, 2] e in [6, 9, 12]
+   beta=5 w=5 t in [2] e in [0] | beta=6 w=6 t in [2] e in [2] | beta=10 w=9 t in [0, 1, 2] e in [1, 4, 7]
+   beta=5 w=5 t in [2] e in [0] | beta=6 w=6 t in [2] e in [2] | beta=10 w=10 t in [0, 1, 2] e in [4, 7, 10]
+   beta=5 w=5 t in [2] e in [0] | beta=7 w=6 t in [2] e in [1] | beta=9 w=9 t in [0, 1, 2] e in [2, 5, 8]
+   beta=5 w=5 t in [2] e in [0] | beta=7 w=7 t in [1, 2] e in [1, 4] | beta=9 w=8 t in [1, 2] e in [2, 5]
+   beta=5 w=5 t in [2] e in [0] | beta=7 w=7 t in [1, 2] e in [1, 4] | beta=9 w=9 t in [0, 1, 2] e in [2, 5, 8]
+   beta=5 w=5 t in [2] e in [0] | beta=8 w=6 t in [2] e in [0] | beta=8 w=8 t in [0, 1, 2] e in [0, 3, 6]
+   beta=5 w=5 t in [2] e in [0] | beta=8 w=7 t in [1, 2] e in [0, 3] | beta=8 w=8 t in [0, 1, 2] e in [0, 3, 6]
+   beta=5 w=5 t in [2] e in [0] | beta=8 w=8 t in [0, 1, 2] e in [0, 3, 6] | beta=8 w=8 t in [0, 1, 2] e in [0, 3, 6]
+   beta=6 w=6 t in [2] e in [2] | beta=6 w=6 t in [2] e in [2] | beta=9 w=9 t in [0, 1, 2] e in [2, 5, 8]
+   beta=6 w=6 t in [2] e in [2] | beta=7 w=6 t in [2] e in [1] | beta=8 w=8 t in [0, 1, 2] e in [0, 3, 6]
+   beta=6 w=6 t in [2] e in [2] | beta=7 w=7 t in [1, 2] e in [1, 4] | beta=8 w=8 t in [0, 1, 2] e in [0, 3, 6]
+   beta=7 w=7 t in [1, 2] e in [1, 4] | beta=7 w=7 t in [1, 2] e in [1, 4] | beta=7 w=7 t in [1, 2] e in [1, 4]
+classes up to colour order after the filter: 14
