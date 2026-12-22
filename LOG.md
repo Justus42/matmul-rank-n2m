@@ -11258,3 +11258,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (drei Ergebnisse zu π′ = 4 gegengelesen), Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfter Teil: Fables Farbquotienten-Ungleichung, neue A₉-Einreichung
+
+- **Stufe 18:** Pull Request 1904 (S18-11 mit Nachtrag) an `stufe18` gemergt, Kopf `926ced2d968c4b397ff9df83f121dc69e89b48f6`. Lean-Bau, Comparator und Zweitlauf mit lean4checker dort grün. Vom Begleitchat vor der Einreichung geprüft: Lean unverändert gegen `9a61d1eb`; 12 Diagonal- und 18 Paarprodukte in `verfahren/3x2x6-r30-hk71.json` wie beschrieben; Literaturwache vom 20. und 21.12. im Stand. Justus hat die alte Einreichung (`6f2dd992`) zurückgezogen und `926ced2d` neu eingereicht.
+- **Abgelegt (Pull Request 1910, enthalten):** Fable `erkundung/moonshots/3213-fanokern/fable-13-3-rest.md`: Klassenraum, starre Farben, Satz U; β = (5,5,11) mit Breite 9 fällt in jeder Zeile; 14 Klassen bleiben, keine Zeile fällt.
+- **Nachgerechnet:** Fables `run.sh`, Ausgabe und Register gleich.
+- **Zurück:** `fable-13-3-rest`.
+- **Vergeben:** Opus 5.5 `gegenlesung-fable-13-3-rest` (S0); Dot `chatgpt-13-3-klassen-eins-zwei` (S1).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
