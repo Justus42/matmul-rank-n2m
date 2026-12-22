@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **928.**, der nächste der **929.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **929.**, der nächste der **930.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -421,3 +421,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - Lemma D und die Paarzahl aus SK §2.1.
 
   Justus entscheidet, ob ein Abschlussauftrag folgt. LOG-Teil 928, nächster der 929.
+- **22.12., 18:45:** Zwei Abschlussaufträge für m = 13 über F₂ an Opus: Registerregeln und Lemma D sowie der Nachbau der C₁₂-Lifts. Die Paarzahl ist schon gegengelesen. Danach entscheidet Justus über `r-3213` (F₂) und das Lagebild. LOG-Teil 929, nächster der 930.
