@@ -1,0 +1,5 @@
+Begleitchat-Nachlauf von chatgpt-13-3-klassen-elf-bis-dreizehn (22.12.2026, Cloud-Container)
+PYTHONSAFEPATH=1 ./run.sh: alle 6 Dateien identisch mit ref/, Rückgabecode 0, 1,1 s.
+Klassen 11 und 12: 172 bzw. 458 Signaturen entfernt; Klasse 13: 288 von 362 entfernt, 74 bleiben (κ₀ = 7: 68, κ₀ = 8: 6).
+Leere Zeilen: κ₀ = 6, r = (6,6,6), j = 12 und j = 11, D_in = 18. Rest 67 Zeilen, 2805 Signaturen.
+input.jsonl byte-gleich mit chatgpt-13-3-klasse-siebensiebensieben/ref/rest.jsonl

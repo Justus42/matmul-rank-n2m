@@ -11307,3 +11307,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertzehnter Teil: Klassen 11 und 12 leer, Klasse 13 bis auf einen Schnittfall
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-klassen-elf-bis-dreizehn.md` mit Prüfer. Fables Klassen 11 und 12 sind leer. Von Klasse 13 bleiben 74 Signaturen, alle mit einem gesättigten Zweierschnitt. Zwei weitere Zeilen fallen, 67 Zeilen und 2 805 Signaturen bleiben.
+- **Nachgerechnet:** Dots `run.sh`, alle sechs Dateien gleich.
+- **Zurück:** `chatgpt-13-3-klassen-elf-bis-dreizehn`.
+- **Vergeben:** Dot `chatgpt-13-3-klasse-dreizehn-schnitt`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe. Die Übergabe hält fest, dass Dot immer derselbe Chat ist.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.

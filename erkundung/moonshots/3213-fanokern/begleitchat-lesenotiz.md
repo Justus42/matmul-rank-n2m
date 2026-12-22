@@ -675,3 +675,20 @@ Antwort auf `auftrag-chatgpt-13-3-klasse-siebensiebensieben.md` (Schritt S4). Be
 **Nachgerechnet (Begleitchat).** `run.sh` (1 s): alle fünf Dateien gleich. Eingang byte-gleich mit Fables Register.
 
 **Einordnung.** Erster Zeilenausschluss über Fables Klassen. Die Stationaritätswerkzeuge brauchte Dot nicht; tragend sind Fables Satz 1 und die gegengelesenen Sätze zu π′ = 4. Folge: Klassen 11 bis 13 an Dot (`auftrag-chatgpt-13-3-klassen-elf-bis-dreizehn.md`). Eine gebündelte Gegenlesung der Klassenausschlüsse folgt, wenn S1, S2 und die Klassen 11 bis 13 zurück sind.
+
+## Dot, Upload: `chatgpt-13-3-klassen-elf-bis-dreizehn.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-klassen-elf-bis-dreizehn.md` (Schritt S4, Rest). Bericht und Prüfer liegen unter `chatgpt-13-3-klassen-elf-bis-dreizehn/`, der Lauf in `begleitchat-lauf-13-3-klassen-elf-bis-dreizehn.txt`.
+
+**Ergebnis (übernommen).**
+- Bei t = 2 ist eine Farbe schon dann *label-direkt*, wenn eine Rechtsrelation rein liegt. Das gilt auch für (7,6). V1(b) gilt damit in stärkerer Form.
+- Für t = 0 beschreibt eine Normalform beide Rechtsrelationen exakt durch die Bedingungen (D1) und (D2). Ein DP zählt alle lokalen Labelmengen auf. Ein direkter Tensortest an jedem Zustand bestätigt sie (§1).
+- **Die Klassen 11 und 12 sind leer.** Zwei label-direkte Farben lassen höchstens sechs aktive Schlüssel zu, nötig sind acht (§2).
+- **Klasse 13:** Nur das Muster (t₆,t₇,t₈) = (2,1,0) mit verschiedenen Paketpunkten bleibt. Bei 20 Modellen ist dim N = 2. Die Achterfarbe hat dort einen gemeinsamen äußeren Träger U, und die Keilabbildung ist ein Vielfaches von (P₁∧U, P₂∧U) (§3).
+- Neuer Test (§4.1): Bei fester Linksmatrix sind die Labels der aktiven Basis-Ω unabhängig. Mit diesem Test, den Querkanälen und dem gemeinsamen Zweifarbenquotienten fallen 288 von 362 Signaturen. **74 bleiben.**
+- Die Zeilen κ₀ = 6, r = (6,6,6), j ∈ {11, 12} fallen ganz. **67 Zeilen bleiben.**
+- **Strukturhebel (§5):** Jede Restkonfiguration hat einen gesättigten rechten Zweierschnitt S. Dort ist der Quotient X/S elf breit, mit Produktrang 55 und farbgetrennten Kanälen (8,7,7). Das unterschreitet R(⟨3,2,11⟩) ≥ 55 nicht. Diese Stelle ist die Hängestelle.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (1 s): alle sechs Dateien gleich. Der Eingang ist byte-gleich mit dem Register aus Klasse 14.
+
+**Einordnung.** In meinem Auftrag stand irrtümlich „β_c < w_c“ statt „β_c > w_c“. Dot hat den Fehler erkannt und richtig gelesen. Die Wirkung hängt am neuen Test §4.1 und an der t = 0-Normalform. Bei der gebündelten Gegenlesung sind beide genau zu prüfen. Folgeauftrag an Dot: der Rest von Klasse 13 über den gesättigten Schnitt (`auftrag-chatgpt-13-3-klasse-dreizehn-schnitt.md`).
