@@ -2,7 +2,7 @@
 
 Not a status. This file lists what the Lean files state and where. The statement below is quoted from the Lean files; the descriptions of how the proof is assembled are prose, not checked by Lean, and follow the Lean sources and the dependency list `lean/prosa/s18_abhaengigkeiten.md`.
 
-Links point to the final-run commit [`9a61d1eb2b9d934271d58f07184fea7539b8a1ef`](https://github.com/Justus42/matmul-rank-n2m/tree/9a61d1eb2b9d934271d58f07184fea7539b8a1ef/lean) of the branch `stufe18`. Up to the merge of the red-team corrections, no `.lean` file has changed on `stufe18` since this commit; later commits change only `formalization.yaml`, this overview and reports under `lean/prosa/`, and, with task S18-11, add files outside `lean/` that `formalization.yaml` names, unchanged from `main`. If the submission commit changes no `.lean` file either, the links and line numbers also hold there.
+Links point to the final-run commit [`9a61d1eb2b9d934271d58f07184fea7539b8a1ef`](https://github.com/Justus42/matmul-rank-n2m/tree/9a61d1eb2b9d934271d58f07184fea7539b8a1ef/lean) of the branch `stufe18`. Up to the merge of the red-team corrections, no `.lean` file has changed on `stufe18` since this commit; later commits change only `formalization.yaml`, this overview and reports under `lean/prosa/`, and, with task S18-11, add files outside `lean/` that `formalization.yaml` names: unchanged from `main`, except version 4 of the entry text (`erkundung/stufe18/eintragstext-a9-fassung4.md`), which is new. If the submission commit changes no `.lean` file either, the links and line numbers also hold there.
 
 ## The statement
 

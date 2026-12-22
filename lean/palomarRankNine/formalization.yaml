@@ -7,20 +7,19 @@
 # task S18-06, corrected after the red-team readings by task S18-08, roles shortened by task
 # S18-10, revised by task S18-11 after Palomar's automated review of the submission at commit
 # 6f2dd9929d565bb002b6d7248a71e795a0ed6cbe. The text of record is section I of
-# erkundung/stufe18/eintragstext-a9-fassung3.md (version 3 of 21 December 2026). Task S18-11
-# deviates from version 3 in one point: the abstract and the METHODS summary in
-# project.description and the note of the source Hopcroft-Kerr now describe the provenance of
-# the upper bound as the origin field of verfahren/3x2x6-r30-hk71.json does (diagonal methods
-# verbatim from Lacelle, Section 7.1(i); products for pairs of rows found in this repository),
-# and Lacelle has a source entry of its own. Reason: version 3 says that the integer tables
-# were computed here and not copied, and the note said that the 30 products were determined
-# here, which the origin field contradicts for the diagonal methods. Task S18-11 also took
-# over, unchanged from main, the files that this file names and that the submitted commit
-# lacked (the literature checks of 20 and 21 December 2026, the entry text, the red-team
-# readings and answers, the statement checks, the second checking program); the references
-# no longer say "on main". To stay under 10,000 characters, S18-11 shortened wording in
-# SETTING and METHODS and dropped there repetitions and names that stand elsewhere in this
-# file or in OVERVIEW.md. project.description contains its abstract and
+# erkundung/stufe18/eintragstext-a9-fassung4.md (version 4 of 22 December 2026, written by
+# task S18-11; version 3 stays unchanged beside it). Version 4 and this file describe the
+# provenance of the upper bound as the origin field of verfahren/3x2x6-r30-hk71.json does
+# (diagonal methods verbatim from Lacelle, Section 7.1(i); products for pairs of rows found in
+# this repository), and Lacelle has a source entry of its own. Reason: the abstract of
+# version 3 said that the integer tables were computed here and not copied, and the note on
+# Hopcroft-Kerr said that the 30 products were determined here, which the origin field
+# contradicts for the diagonal methods. Task S18-11 also took over, unchanged from main, the
+# files that this file names and that the submitted commit lacked (the literature checks of
+# 20 and 21 December 2026, version 3 of the entry text, the red-team readings and answers,
+# the statement checks, the second checking program); the references no longer say "on
+# main". To stay under 10,000 characters, S18-11 shortened wording in project.description
+# outside the passages corrected after the red-team readings. project.description contains its abstract and
 # sections I.1, I.2, I.4, I.6 and I.7 and a summary of I.3, in plain ASCII except for the name
 # Bläser, so that it stays under 10,000 characters; the methods of I.3 are summarized (full
 # text in the entry text). The provenance by part of the proof asked for in I.6 is in
@@ -43,9 +42,9 @@ project:
     For a field K, let R_K(<n,p,m>) denote the tensor rank of multiplying an n x p matrix by a p
     x m matrix over K, that is, the least number of products in a bilinear algorithm for this
     multiplication. This entry registers a Lean 4 proof, using Mathlib, that R_K(<3,2,9>) = 45
-    for every field K, with no condition on the characteristic. The upper bound 45 follows the
-    construction of Hopcroft and Kerr (1971); part of its tables is taken verbatim from Lacelle
-    (arXiv:2606.13408v3), the rest was found in this repository (METHODS). The contribution is
+    for every field K, with no condition on the characteristic. The upper bound 45 follows
+    Hopcroft and Kerr (1971); its tables are partly verbatim from Lacelle (arXiv:2606.13408v3),
+    partly found here (METHODS). The contribution is
     the lower bound 45. The strongest lower bound we found in the literature for this format is
     44, from Yang's general bound R_K(<3,2,m>) >= ceil((24m +
     2)/5) over every field (arXiv:2609.14393). Hopcroft and Kerr conjectured that their
@@ -63,30 +62,30 @@ project:
     non-bilinear (for example commutative) algorithms. In Lean the rank is MatMulRank.tensorRank
     K n p m, the infimum of the lengths of bilinear algorithms over [Field K]. In the registered
     statement, 2 is the inner dimension: a 3 x 2 matrix is multiplied by a 2 x 9 matrix. The
-    Solution imports the same definition block from MatMulRank/Definitions.lean (compared in
-    every CI build). By the standard symmetry of tensor rank under permutations of the format,
+    definition block of the statement file is identical to the one in
+    MatMulRank/Definitions.lean, which the Solution imports (compared in every CI build); the
+    earlier entries of this repository use the same definitions. By the standard symmetry of tensor rank under permutations of the format,
     which is not formalized in this entry, the same value holds for <2,3,9>, <9,2,3> and the
-    other orientations. Only <3,2,9> is registered. THE REGISTERED STATEMENT, stated in
-    lean/MatMulRank/ChallengeRankNine.lean and proved in lean/MatMulRank/SolutionRankNine.lean:
-    MatMulRank.rank_three_two_nine_eq_45_all: for every field K, R_K(<3,2,9>) = 45. Overview with
-    links to the proof and its lemmas: lean/palomarRankNine/OVERVIEW.md. METHODS (summary; Lean checks the proofs, not this
-    summary). Only the statement above is registered and compared; the lemmas named in
-    OVERVIEW.md are kernel-checked in the build but not registered. No self-contained, reviewed
+    other orientations. Only <3,2,9> is registered. THE REGISTERED STATEMENT (in
+    lean/MatMulRank/ChallengeRankNine.lean, proof in lean/MatMulRank/SolutionRankNine.lean):
+    MatMulRank.rank_three_two_nine_eq_45_all: for every field K, R_K(<3,2,9>) = 45. An overview
+    of the statement, with links to the proof and to the lemmas that carry it, is in
+    lean/palomarRankNine/OVERVIEW.md. METHODS (summary, not checked by Lean). The
+    lemmas in OVERVIEW.md are kernel-checked but not registered. No self-contained, reviewed
     prose proof accompanies this entry; the prose drafts in the repository are working notes
     without review status. The lower bound assumes an algorithm with fewer than 45 products and
     derives a contradiction; the proof is uniform in K and enumerates neither fields nor
-    algorithms over finite fields. Upper bound: a 30-product algorithm for <3,2,6> and its first
-    15 products restricted to three columns, a 15-product algorithm for <3,2,3>, on disjoint
-    column blocks. The 30 products follow Hopcroft and Kerr in two blocks of three columns. The
-    three diagonal methods of each block, two products each (12 of the 30), are taken verbatim
-    from Lacelle's reproduction of their construction (Section 7.1(i)); the three products for
-    each pair of rows (Hopcroft-Kerr Lemma 2; 18 of the 30) were found here by an exhaustive
-    search over linear forms with coefficients -1, 0, 1; the completion matrix was chosen here,
-    the output coefficients solved exactly over Q. Lean checks both identities over Z by kernel
+    algorithms over finite fields. Upper bound: a 30-product algorithm for <3,2,6> after Hopcroft
+    and Kerr (two blocks of 15 products, three columns each) and its first block as a
+    15-product algorithm for <3,2,3>, on disjoint columns. In each block the three diagonal methods
+    (two products each; 12 of the 30) are taken verbatim from Lacelle, Section 7.1(i); the
+    three products for each pair of rows (Hopcroft-Kerr Lemma 2; 18 of the 30) were found here
+    by exhaustive search over linear forms with coefficients -1, 0, 1; the completion matrix
+    was chosen here, the output coefficients solved exactly over Q. Lean checks both identities over Z by kernel
     computation (decide +kernel), maps them into K and joins the blocks; a separate
     program checks the combined identity. Lower bound when 2 != 0: over the field of rational
-    functions K(t), which is infinite, Yang's bound
-    leaves exactly 44 products; in Yang's normal form and a
+    functions K(t), which is infinite, Yang's bound (formalized here,
+    not assumed) leaves exactly 44 products; in Yang's normal form and a
     moving frame over a further field of rational functions, a kernel inequality, dimension
     identities and two defect estimates leave two parameter profiles with vanishing defect, and
     a quadratic bound (all second-order Brent errors vanish) excludes both. The hypothesis 2 !=
@@ -95,14 +94,14 @@ project:
     bound without 2 != 0, and characteristic 2: for every field, a second Hasse derivative
     replaces the second ordinary derivative and excludes one profile; the remaining profile
     (case A) is excluded over fields of characteristic 2 by a rigidity argument formalized in
-    fifteen Lean packages (frame dimensions and
+    fifteen Lean packages, the last of which also contains the combination (frame dimensions and
     ten distinguished normals; a 17-dimensional row model with a one-dimensional defect space;
     global rank statements and a deformation argument; the geometry of two exceptional lines
     with three outer blocks and at least five defective lines; and coordinate cubics, which have
     at most three common torus zeros when their linear parts are independent and are excluded by
-    a quadric through eight normals otherwise). Combination: the proof splits on (2 : K) = 0
-    inside; with the upper bound this gives the registered equality. Details:
-    section I.3 of erkundung/stufe18/eintragstext-a9-fassung3.md. RELATION TO PREVIOUS WORK. A
+    a quadric through eight normals otherwise). Combination: the proof splits on (2 : K) =
+    0; with the upper bound this gives the registered equality. Details:
+    section I.3 of erkundung/stufe18/eintragstext-a9-fassung4.md. RELATION TO PREVIOUS WORK. A
     literature check of 20 December 2026, recorded in lit/WACHE.md with its sources, search
     terms, databases and registry queries, found no prior result that proves R_K(<3,2,9>) >= 45,
     over every field or over any particular field; repeated on 21 December 2026 without a new
@@ -454,8 +453,10 @@ review:
     S18-08) change only this file, lean/palomarRankNine/OVERVIEW.md and reports under
     lean/prosa/, and no .lean file, workflow or Comparator configuration. Task S18-11 also
     took over, unchanged from the branch main, files outside lean/ that this file names
-    (lit/WACHE.md with the check of 20 December 2026, the entry text, the red-team readings
-    and answers, the statement checks and the second checking program). The submission state
+    (lit/WACHE.md with the check of 20 December 2026, version 3 of the entry text, the
+    red-team readings and answers, the statement checks and the second checking program),
+    and added version 4 of the entry text
+    (erkundung/stufe18/eintragstext-a9-fassung4.md) as a new file. The submission state
     is a commit of the branch stufe18 at or after the merge of task S18-11 at which no .lean
     file, workflow or Comparator configuration differs from
     9a61d1eb2b9d934271d58f07184fea7539b8a1ef; the repository owner chooses the commit. Lean

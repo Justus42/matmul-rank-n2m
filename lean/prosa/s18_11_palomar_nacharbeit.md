@@ -414,3 +414,80 @@ print('ALLES BESTANDEN' if ok else 'NICHT BESTANDEN')
 - Die Übernahme von `pruefer/zweitpruefung-s18/` (zwei Dateien) geht über die Liste des Auftrags hinaus, siehe Teil A.
 - Die Fassung 3 des Eintragstexts (`eintragstext-a9-fassung3.md`, byte-gleich übernommen) hat im Abstract und in I.3 noch den alten Wortlaut zur Herkunft der oberen Schranke. Das ist der Grund für den Hinweis im Kopfkommentar. Eine Fassung 4 gehört nicht zu diesem Auftrag.
 - Die Läufe in Actions auf dem neuen Kopf habe ich nicht abgewartet und nicht ausgewertet. Keine `.lean`-Datei, kein Workflow und keine Comparator-Konfiguration hat sich geändert.
+
+## Nachtrag
+
+Nachtrag des Begleitchats zu S18-11 vom 22.12.2026, nach seiner Prüfung von Pull Request 1904. Bearbeitet auf demselben Zweig `claude/eager-carson-41zyg4` im selben Pull Request, ohne Force-Push. Nach der Nachricht steht der Nachtrag auch am Ende des Auftrags auf `main`. Bei der Bearbeitung war `origin/main` aber noch `2b921ef7`, und der Auftrag dort endete ohne Nachtrag. Gearbeitet wurde nach dem Wortlaut der Nachricht. Wo dieser Nachtrag den Abschnitten oben widerspricht, gilt der Nachtrag. Das betrifft die Liste der Kürzungen, die Länge und den Kopfkommentar.
+
+### N.1 Fassung 4 des Eintragstexts
+
+Neue Datei `erkundung/stufe18/eintragstext-a9-fassung4.md`: eine Kopie von Fassung 3 mit diesen Änderungen:
+- **Titelzeile:** „(Fassung 4)“ statt „(Fassung 3)“.
+- **Kopfteil:** eine neue Zeile „Fassung 4: …“ nach der Zeile zu Fassung 3.
+- **Abstract:** der Satz zur oberen Schranke.
+- **I.3:** der Absatz „Upper bound“. Neu sind nur die Sätze zur Herkunft. Der Rest bleibt, von „All coefficients lie in …“ an.
+- **I.6:** die Zeile „Upper bound“. Neu ist nur der Teil zur Herkunft, der Rest der Zeile bleibt.
+- **Teil II:** am Ende ein Abschnitt „Fassung 4“ mit Liste und Grund.
+
+Titelzeile und Kopfteil liegen außerhalb von Teil I. Sie sind nur geändert, damit die Datei sich selbst richtig benennt. `diff` gegen Fassung 3 zeigt genau diese sechs Stellen. Fassung 3 ist unverändert und gleich `main`, geprüft mit `git diff origin/main --`.
+
+Neuer Wortlaut:
+- **Abstract:** „The upper bound 45 follows Hopcroft and Kerr (1971); its tables are partly verbatim from Lacelle (arXiv:2606.13408v3), partly found in this repository (Section I.3).“
+- **I.3:** „… placed on disjoint column blocks. The 30 products follow the construction of Hopcroft and Kerr, in two blocks of 15 products for three columns each. In each block, the three diagonal methods (two products each; 12 of the 30 products) are taken verbatim from Lacelle's reproduction of that construction (arXiv:2606.13408v3, Section 7.1(i)). The three products for each pair of rows (Lemma 2 of Hopcroft and Kerr; 18 of the 30 products) were found in this repository by an exhaustive search over linear forms with coefficients −1, 0, 1; the completion matrix was chosen in this repository, and the output coefficients were solved exactly over ℚ. All coefficients lie in {−1, 0, 1}. …“
+- **I.6:** „Upper bound: after the construction of Hopcroft and Kerr; diagonal methods taken verbatim from Lacelle's reproduction (arXiv:2606.13408v3, Section 7.1(i)), products for pairs of rows found in this repository by an exhaustive search (Section I.3); Lean proof written with Codex …“
+
+Inhaltlich stimmt das mit `project.description` (Abstract, METHODS) und der Notiz zu Hopcroft–Kerr in der YAML überein. Die YAML ist wegen der Längengrenze knapper gefasst.
+
+### N.2 Verweise auf Fassung 4 und Folgestellen
+
+- **`project.description`:** „Details: section I.3 of erkundung/stufe18/eintragstext-a9-fassung3.md.“ wird zu „… eintragstext-a9-fassung4.md.“
+- **Kopfkommentar:** Die maßgebliche Fassung ist jetzt Fassung 4 (22.12.2026, von S18-11). Fassung 3 bleibt daneben unverändert. Der Kommentar spricht nicht mehr von einer Abweichung. Er nennt die Herkunft nach dem Feld `origin`, die eigene Quelle Lacelle und den Grund. Unter den übernommenen Dateien steht jetzt ausdrücklich „version 3 of the entry text“. Zu den Kürzungen sagt er: „S18-11 shortened wording in project.description outside the passages corrected after the red-team readings.“
+- **`review.notes`, FINAL RUN:** Ergänzt ist „…, and added version 4 of the entry text (erkundung/stufe18/eintragstext-a9-fassung4.md) as a new file.“ Bei den übernommenen Dateien heißt es jetzt „version 3 of the entry text“ statt „the entry text“.
+- **`OVERVIEW.md`:** Aus „… add files outside `lean/` that `formalization.yaml` names, unchanged from `main`.“ wird „… add files outside `lean/` that `formalization.yaml` names: unchanged from `main`, except version 4 of the entry text (`erkundung/stufe18/eintragstext-a9-fassung4.md`), which is new.“
+
+### N.3 Abgleich der Kürzungen mit Nr. 1 bis 38
+
+Grundlage ist `erkundung/stufe18/redteam/antworten.md`, Tabelle Nr. 1 bis 38. Verglichen wird `project.description` beim eingereichten Commit `6f2dd992` mit dem neuen Stand, Satz für Satz per Skript (`difflib` über die an `.`, `;` und `:` getrennten Sätze).
+
+**Kürzungen der ersten Runde und was mit ihnen geschah:**
+
+| Kürzung (erste Runde) | berührte Nr. | jetzt |
+|---|---|---|
+| Satz zum Definitionsblock gekürzt, „the earlier entries of this repository use the same definitions“ gestrichen | **21** | **zurückgenommen**, Wortlaut wie bei `6f2dd992` |
+| „There is no restriction on K beyond [Field K].“ gestrichen | keine | bleibt gestrichen. Gleiches sagen der Abstract („for every field K, with no condition on the characteristic“), der Satz zu `tensorRank` („over [Field K]“) und die Aussage („for every field K“). |
+| „An overview of the statement, with links to the proof and to the lemmas that carry it, is in …“ umformuliert | **7** | **zurückgenommen**, Wortlaut wie bei `6f2dd992` |
+| „(formalized in this repository, YangN3.yang_theorem_one_proof)“ gestrichen | **5** | **ersetzt** durch „Yang's bound (formalized here, not assumed)“. Der Kern von Nr. 5 steht damit wieder da, sogar mit „not assumed“, das vorher in der Beschreibung fehlte. Der Lean-Name `YangN3.yang_theorem_one_proof` steht in `OVERVIEW.md` und in I.3 von Fassung 4. |
+| „, the last of which also contains the combination“ gestrichen | **8** | **zurückgenommen**, Wortlaut wie bei `6f2dd992` |
+| „Combination: the proof distinguishes (2 : K) = 0 from (2 : K) != 0 inside; …“ umformuliert | keine (Nr. 39 betrifft „Combination“ in `OVERVIEW.md`, nicht hier) | jetzt „Combination: the proof splits on (2 : K) = 0; with the upper bound this gives the registered equality.“ |
+
+**Neue Kürzungen in diesem Nachtrag:**
+
+| Kürzung | berührte Nr. |
+|---|---|
+| „THE REGISTERED STATEMENT, stated in … and proved in …:“ wird zu „THE REGISTERED STATEMENT (in …, proof in …):“ | keine |
+| „METHODS (summary; Lean checks the proofs, not this summary). Only the statement above is registered and compared; the lemmas named in OVERVIEW.md are kernel-checked in the build but not registered.“ wird zu „METHODS (summary, not checked by Lean). The lemmas in OVERVIEW.md are kernel-checked but not registered.“ Dass nur ⟨3,2,9⟩ registriert ist, sagt der Satz aus Nr. 9 in SETTING („Only <3,2,9> is registered.“), der unverändert bleibt. | keine |
+| Eigener Text von S18-11, Abstract: „… follows Hopcroft and Kerr (1971), with tables partly taken verbatim from Lacelle … and partly found here (METHODS).“ wird zu „… follows Hopcroft and Kerr (1971); its tables are partly verbatim from Lacelle (arXiv:2606.13408v3), partly found here (METHODS).“ | 2 (siehe unten) |
+| Eigener Text von S18-11, METHODS: Der Aufbau der oberen Schranke ist knapper gefasst: „a 30-product algorithm for <3,2,6> after Hopcroft and Kerr (two blocks of 15 products, three columns each) and its first block as a 15-product algorithm for <3,2,3>, on disjoint columns“. Die Angaben zu Lacelle, Suche, Ergänzungsmatrix und ℚ sind vollständig. | 2 (siehe unten) |
+
+**Zu Nr. 2.** Die Stellen zur oberen Schranke im Abstract und in METHODS sind die Stellen, die Nr. 2 korrigiert hat und die Palomar jetzt beanstandet. S18-11 ersetzt sie, nimmt Nr. 2 aber nicht zurück. Nr. 2 wollte drei Dinge: nicht „the classical construction“, Lacelle nennen und die eigene Suche nennen. Das steht weiter da, nach dem Feld `origin` genauer als vorher.
+
+**Unverändert** bleiben in `project.description` die übrigen korrigierten Stellen. Am Satzvergleich nachgesehen: Nr. 3, 4, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 27, 28, 29, 30, 35, 37 und 38. Nr. 1, 6, 23, 31 bis 34 und 36 betreffen `review`, I.5, I.8 oder Stellen außerhalb der Beschreibung. Dort hat S18-11 nur den FINAL-RUN-Satz zu Nr. 34 geändert (oben B.7 und N.2): Er nennt jetzt den Stand nach S18-11. Die Bedingung „no .lean file … differs from 9a61d1eb…“ bleibt.
+
+### N.4 Prüfungen auf dem neuen Stand
+
+Skripte wie oben. `pruefe_yaml.py` hat zusätzlich eine Prüfung auf Nicht-ASCII:
+
+```python
+D = d['project']['description']
+fremd = sorted({w for w in __import__('re').findall(r'\S*[^\x00-\x7f]\S*', D)})
+print(('ok   ' if fremd == ['Bläser'] or all(w.startswith('Bläser') for w in fremd) else 'FEHL ') + 'Nicht-ASCII in project.description nur in: ' + ', '.join(fremd))
+```
+
+Ergebnisse:
+- **YAML:** lädt ohne doppelte Schlüssel und ohne Merge-Schlüssel, 40 652 Bytes. Alle Prüfungen von oben sind bestanden.
+- **`project.description`:** **9 983 Zeichen** (bei `6f2dd992`: 9 993).
+- **Nicht-ASCII in der Beschreibung:** nur im Wort „Bläser's“.
+- **Rollen:** 187, 189, 156, 77, 159, 40, 72 und 51 Zeichen, alle ≤ 200.
+- **Pflichtfelder nach v0.4 und eindeutige Herkunft (Alternative original):** bestanden.
+- **Pfade:** `pfade.py` meldet „ALLE VORHANDEN“, 53 Pfade und Kurznamen mit „ja“. Gegenüber der Liste oben ist eine Zeile anders: `erkundung/stufe18/eintragstext-a9-fassung4.md (OVERVIEW.md,formalization.yaml)` steht statt `erkundung/stufe18/eintragstext-a9-fassung3.md (formalization.yaml)`. Fassung 3 nennt die YAML nur noch als „version 3“ ohne Pfad. Die Datei liegt trotzdem im Stand. `eintragstext-oeffentlich.md` bleibt wie oben ein Pfad des Lesestands `3cd27a04`.
+- **`.lean`, Workflows, Comparator:** `git diff --name-only 9a61d1eb2b9d934271d58f07184fea7539b8a1ef` gegen die Arbeitskopie, gefiltert auf `\.lean$`, `^\.github/` und `comparator`, gibt nichts aus. Gegenüber `9a61d1eb` ist keine `.lean`-Datei, kein Workflow und keine Comparator-Konfiguration geändert.
