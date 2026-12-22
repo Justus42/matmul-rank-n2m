@@ -11572,3 +11572,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `opus-m14-f2-lage`.
 - **Zurück:** S18-16.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfunddreißigster Teil: A₁₃-Restfall gegengelesen, Lage bei vierzehn, Rangabschälung
+
+- **Aufgenommen (Merge-Commits):**
+  - #1962, Opus `opus-gegenlesung-a13-restfall`: trägt.
+  - #1963, Opus `opus-m14-f2-lage`: fünf Profile; θ = 0 von 14.3 fällt mit 14.2; 14.7/14.8 ohne die 65; Satz P′ für Ebenen.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-rangabschaelung-e11.md` mit Prüfer. Das Abschällemma trägt, greift aber am E₁₁-Raum D nicht; Nebenbefund Fano-Teilräume.
+- **Nachgerechnet:** alle drei, gleich.
+- **Zurück:** `opus-gegenlesung-a13-restfall`, `opus-m14-f2-lage`.
+- **Abgelegt (Ausgabe nach Merge):**
+  - `opus-gegenlesung-typ-3000-4001`;
+  - `chatgpt-gegenlesung-m14-lage`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `r-3213`.
