@@ -729,6 +729,258 @@ theorem common_dir (hm : Slope.Moves alg M) (hs : Scaled M)
       rw [hd, eq_comm, smul_eq_zero] at e
       exact e.resolve_left hd00
 
+/-- **Two elements of `D` with a common direction have proportional cross products**
+(Astra §4, fifth paragraph: "Ein Basiswechsel mit mindestens drei Eigenrichtungen ist skalar").
+Let `c = a × j ≠ 0`, `c' = a × j'` with `j, j' ∈ D` and `e · c = e · c' = 0`, `e ≠ 0`, `e_r ≠ 0`.
+Then `c_{r+1}, c_{r+2}` is a basis of `U`, and `c'_{r+1}, c'_{r+2}` are given by a constant
+`2 × 2` matrix `B`. At a point `t` with `a(t) × e ≠ 0`, both `c(t)` and `c'(t)` are parallel to
+`a(t) × e`, so `(c_{r+1}(t), c_{r+2}(t))` is an eigenvector of `B`. Three pairwise independent
+such eigenvectors make `B` scalar. If there are no three, a nonzero `u ∈ U` and a nonzero linear
+form vanishing at `e` (through a second class `s'`, or arbitrary) give `ℓ(a)·u = 0`, against the
+missing linear annihilator. -/
+theorem cross_smul (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2)
+    {e : Fin 3 → F} (he : e ≠ 0) {j j' : Fin 3 → V} (hj : j ∈ Dtr M) (hj' : j' ∈ Dtr M)
+    (hc : MovingFrame.cross F (aVec M) j ≠ 0)
+    (hej : ∑ i, e i • MovingFrame.cross F (aVec M) j i = 0)
+    (hej' : ∑ i, e i • MovingFrame.cross F (aVec M) j' i = 0) :
+    ∃ β : F, MovingFrame.cross F (aVec M) j' = β • MovingFrame.cross F (aVec M) j := by
+  obtain ⟨-, hKp, -⟩ := E11Bridge.e11_data hm hs hP
+  have hspanU := span_cross_eq_U hm hs hP hk hu hj hc
+  set c := MovingFrame.cross F (aVec M) j with hcdef
+  set c' := MovingFrame.cross F (aVec M) j' with hc'def
+  have hU2 : finrank F (R328.Usp M) = 2 := hu
+  have hcU : ∀ i, c i ∈ R328.Usp M := fun i => mem_piU.1 hj.2 i
+  have hc'U : ∀ i, c' i ∈ R328.Usp M := fun i => mem_piU.1 hj'.2 i
+  obtain ⟨r, hr⟩ := Function.ne_iff.1 he
+  have hr' : e r ≠ 0 := hr
+  have hrel : ∀ x : Fin 3 → V, ∑ i, e i • x i = 0 → ∀ t,
+      x r t = -((e r)⁻¹ * (e (r + 1) * x (r + 1) t + e (r + 2) * x (r + 2) t)) := by
+    intro x hx t
+    rw [sum_rot _ r] at hx
+    have h := congrFun hx t
+    simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul, Pi.zero_apply] at h
+    rw [← mul_right_inj' hr']
+    rw [mul_neg, ← mul_assoc, mul_inv_cancel₀ hr', one_mul]
+    linear_combination h
+  have hcr := hrel c hej
+  have hc'r := hrel c' hej'
+  have hE : ∀ x : Fin 3 → V, ∑ i, e i • x i = 0 → ∀ t, ∑ i, e i * x i t = 0 := by
+    intro x hx t
+    have h := congrFun hx t
+    simpa [Finset.sum_apply] using h
+  have hA : ∀ (x : Fin 3 → V) t, ∑ i, MovingFrame.cross F (aVec M) x i t * aVec M i t = 0 := by
+    intro x t
+    have h := congrFun (MovingFrame.lin_cross (K := F) (a := aVec M) x) t
+    rw [MovingFrame.lin_apply] at h
+    simpa [Finset.sum_apply, mul_comm] using h
+  have hEc : ∀ t, ∑ i, c i t * e i = 0 := fun t => by
+    rw [← hE c hej t]; exact Finset.sum_congr rfl fun i _ => mul_comm _ _
+  have hEc' : ∀ t, ∑ i, c' i t * e i = 0 := fun t => by
+    rw [← hE c' hej' t]; exact Finset.sum_congr rfl fun i _ => mul_comm _ _
+  have hparN : ∀ t, Par (fun i => c i t) (crs3 (fun i => aVec M i t) e) := fun t =>
+    par_of_perp (hA j t) (hEc t)
+  have hparN' : ∀ t, Par (fun i => c' i t) (crs3 (fun i => aVec M i t) e) := fun t =>
+    par_of_perp (hA j' t) (hEc' t)
+  -- the pair basis of `U`
+  have hcr' : c r = (-((e r)⁻¹ * e (r + 1))) • c (r + 1) + (-((e r)⁻¹ * e (r + 2))) • c (r + 2) := by
+    funext t
+    rw [hcr t]
+    simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul]
+    ring
+  have hspan2 : Submodule.span F {c (r + 1), c (r + 2)} = R328.Usp M := by
+    apply le_antisymm
+    · rw [Submodule.span_le]
+      rintro _ (rfl | rfl)
+      · exact hcU _
+      · exact hcU _
+    · rw [← hspanU, Submodule.span_le]
+      rintro _ ⟨i, rfl⟩
+      rcases fin3_cases r i with h | h | h <;> rw [h]
+      · rw [hcr']
+        exact add_mem (Submodule.smul_mem _ _ (Submodule.subset_span (Set.mem_insert _ _)))
+          (Submodule.smul_mem _ _ (Submodule.subset_span (Set.mem_insert_of_mem _ rfl)))
+      · exact Submodule.subset_span (Set.mem_insert _ _)
+      · exact Submodule.subset_span (Set.mem_insert_of_mem _ rfl)
+  have hli : LinearIndependent F ![c (r + 1), c (r + 2)] := by
+    rw [linearIndependent_iff_card_eq_finrank_span, Set.finrank, Matrix.range_cons_cons_empty,
+      hspan2, hU2]
+    simp
+  obtain ⟨α, β, hαβ⟩ := Submodule.mem_span_pair.1 (show c' (r + 1) ∈
+    Submodule.span F {c (r + 1), c (r + 2)} by rw [hspan2]; exact hc'U _)
+  obtain ⟨γ, δ, hγδ⟩ := Submodule.mem_span_pair.1 (show c' (r + 2) ∈
+    Submodule.span F {c (r + 1), c (r + 2)} by rw [hspan2]; exact hc'U _)
+  have hαβt : ∀ t, c' (r + 1) t = α * c (r + 1) t + β * c (r + 2) t := fun t => by
+    rw [← hαβ]; rfl
+  have hγδt : ∀ t, c' (r + 2) t = γ * c (r + 1) t + δ * c (r + 2) t := fun t => by
+    rw [← hγδ]; rfl
+  -- the eigen condition
+  have heig : ∀ t, crs3 (fun i => aVec M i t) e ≠ 0 →
+      β * c (r + 2) t ^ 2 + (α - δ) * (c (r + 1) t * c (r + 2) t) - γ * c (r + 1) t ^ 2 = 0 := by
+    intro t hn
+    have h1 := par_trans (hparN t) (par_symm (hparN' t)) hn (r + 1) (r + 2)
+    rw [hαβt, hγδt] at h1
+    linear_combination -h1
+  -- points where `c` vanishes
+  have hG : ∀ t, (fun i => c i t) ≠ 0 → ¬(c (r + 1) t = 0 ∧ c (r + 2) t = 0) := by
+    rintro t hct ⟨h1, h2⟩
+    apply hct
+    funext i
+    rcases fin3_cases r i with h | h | h <;> rw [h]
+    · rw [Pi.zero_apply, hcr t, h1, h2]; ring
+    · exact h1
+    · exact h2
+  -- points with `a(t) ∥ e`
+  have hN : ∀ t (g : Fin 3 → F), crs3 (fun i => aVec M i t) e = 0 →
+      ∑ i, crs3 e g i * aVec M i t = 0 := by
+    intro t g hn
+    have h := dot_crs3 (fun i => aVec M i t) e g
+    rw [h, hn]
+    simp
+  -- two points of one class
+  have hL : ∀ t s, (fun i => c i t) ≠ 0 → (fun i => c i s) ≠ 0 →
+      c (r + 1) t * c (r + 2) s = c (r + 2) t * c (r + 1) s →
+      ∑ i, crs3 e (fun i => aVec M i s) i * aVec M i t = 0 := by
+    intro t s ht hs hmn
+    have hts : Par (fun i => c i t) (fun i => c i s) :=
+      par_of_minor hr' (hE c hej t) (hE c hej s) hmn
+    have h1 := par_trans (par_symm (hparN t)) hts ht
+    have h2 := par_trans h1 (hparN s) hs
+    have h3 := det_zero_of_par_crs h2 he
+    rw [← h3]
+    exact Finset.sum_congr rfl fun i _ => mul_comm _ _
+  -- the annihilator contradiction
+  have ann : ∀ g : Fin 3 → F, crs3 e g ≠ 0 → ∀ μ ν : F, ¬(μ = 0 ∧ ν = 0) →
+      (∀ t, μ * c (r + 1) t + ν * c (r + 2) t = 0 ∨ ∑ i, crs3 e g i * aVec M i t = 0) →
+      False := by
+    intro g hg μ ν hμν hall
+    set u : V := μ • c (r + 1) + ν • c (r + 2) with hudef
+    have huU : u ∈ R328.Usp M :=
+      add_mem (Submodule.smul_mem _ _ (hcU _)) (Submodule.smul_mem _ _ (hcU _))
+    have huS : u ∈ mulP1 (aVec M) (Jspace M) := by rw [← hKp]; exact huU.1
+    have hu0 : u ≠ 0 := fun h0 => hμν (LinearIndependent.pair_iff.1 hli μ ν h0)
+    set D : MvPolynomial (Fin 3) F := ∑ i, C (crs3 e g i) * X i with hD
+    have hDh : D.IsHomogeneous 1 :=
+      IsHomogeneous.sum _ _ _ fun i _ => isHomogeneous_C_mul_X (crs3 e g i) i
+    have hD0 : D ≠ 0 := by
+      intro h
+      apply hg
+      funext i
+      have e := congrArg (eval (Pi.single i 1)) h
+      simp [hD, Pi.single_apply] at e
+      simpa using e
+    apply hu0
+    refine no_annihilator hm hs hP hk hDh hD0 huS ?_
+    funext t
+    have haev : (aeval (aVec M) D) t = ∑ i, crs3 e g i * aVec M i t := by
+      simp [hD, Finset.sum_apply, Algebra.algebraMap_eq_smul_one]
+    simp only [Pi.mul_apply, haev, Pi.zero_apply, hudef, Pi.add_apply, Pi.smul_apply,
+      smul_eq_mul]
+    rcases hall t with h | h
+    · rw [h, mul_zero]
+    · rw [h, zero_mul]
+  have hg₀ : crs3 e (Pi.single (r + 1) 1) ≠ 0 := fun h =>
+    hr' (by rw [← crs3_single e r, h]; rfl)
+  -- three pairwise independent eigenvectors
+  have key : ∃ t₁ t₂ t₃ : Fin 54,
+      crs3 (fun i => aVec M i t₁) e ≠ 0 ∧ crs3 (fun i => aVec M i t₂) e ≠ 0 ∧
+      crs3 (fun i => aVec M i t₃) e ≠ 0 ∧
+      c (r + 1) t₁ * c (r + 2) t₂ - c (r + 1) t₂ * c (r + 2) t₁ ≠ 0 ∧
+      c (r + 1) t₁ * c (r + 2) t₃ - c (r + 1) t₃ * c (r + 2) t₁ ≠ 0 ∧
+      c (r + 1) t₂ * c (r + 2) t₃ - c (r + 1) t₃ * c (r + 2) t₂ ≠ 0 := by
+    by_contra H3
+    simp only [not_exists, not_and, not_not] at H3
+    by_cases hA' : ∃ s, crs3 (fun i => aVec M i s) e ≠ 0 ∧ (fun i => c i s) ≠ 0
+    · obtain ⟨s, hns, hcs⟩ := hA'
+      have hGs := hG s hcs
+      by_cases hB : ∃ s', crs3 (fun i => aVec M i s') e ≠ 0 ∧ (fun i => c i s') ≠ 0 ∧
+          c (r + 1) s * c (r + 2) s' - c (r + 1) s' * c (r + 2) s ≠ 0
+      · obtain ⟨s', hns', hcs', hm'⟩ := hB
+        refine ann (fun i => aVec M i s') ?_ (c (r + 2) s) (-c (r + 1) s) ?_ ?_
+        · rw [crs3_anti]; exact neg_ne_zero.2 hns'
+        · rintro ⟨h1, h2⟩; exact hGs ⟨neg_eq_zero.1 h2, h1⟩
+        · intro t
+          by_cases hct : (fun i => c i t) = 0
+          · left
+            have h1 := congrFun hct (r + 1)
+            have h2 := congrFun hct (r + 2)
+            simp only [Pi.zero_apply] at h1 h2
+            rw [h1, h2]; ring
+          by_cases hnt : crs3 (fun i => aVec M i t) e = 0
+          · right; exact hN t _ hnt
+          by_cases hts : c (r + 1) s * c (r + 2) t - c (r + 1) t * c (r + 2) s = 0
+          · left; linear_combination -hts
+          · right
+            have h23 := H3 s s' t hns hns' hnt hm' hts
+            exact hL t s' hct hcs' (by linear_combination -h23)
+      · simp only [not_exists, not_and, not_not] at hB
+        refine ann (Pi.single (r + 1) 1) hg₀ (c (r + 2) s) (-c (r + 1) s) ?_ ?_
+        · rintro ⟨h1, h2⟩; exact hGs ⟨neg_eq_zero.1 h2, h1⟩
+        · intro t
+          by_cases hct : (fun i => c i t) = 0
+          · left
+            have h1 := congrFun hct (r + 1)
+            have h2 := congrFun hct (r + 2)
+            simp only [Pi.zero_apply] at h1 h2
+            rw [h1, h2]; ring
+          by_cases hnt : crs3 (fun i => aVec M i t) e = 0
+          · right; exact hN t _ hnt
+          · left
+            have h := hB t hnt hct
+            linear_combination -h
+    · refine ann (Pi.single (r + 1) 1) hg₀ 1 0 (by simp) ?_
+      intro t
+      by_cases hct : (fun i => c i t) = 0
+      · left
+        have h1 := congrFun hct (r + 1)
+        simp only [Pi.zero_apply] at h1
+        rw [h1]; ring
+      by_cases hnt : crs3 (fun i => aVec M i t) e = 0
+      · right; exact hN t _ hnt
+      · exact absurd ⟨t, hnt, hct⟩ hA'
+  obtain ⟨t₁, t₂, t₃, hn1, hn2, hn3, m12, m13, m23⟩ := key
+  obtain ⟨hβ, hαδ, hγ⟩ := quad_zero (x := ![c (r + 1) t₁, c (r + 1) t₂, c (r + 1) t₃])
+    (y := ![c (r + 2) t₁, c (r + 2) t₂, c (r + 2) t₃]) (by simpa using m12) (by simpa using m13)
+    (by simpa using m23) (β := β) (δ := α - δ) (γ := γ) (fun k => by
+      fin_cases k
+      · simpa using heig t₁ hn1
+      · simpa using heig t₂ hn2
+      · simpa using heig t₃ hn3)
+  have hδ : δ = α := by linear_combination -hαδ
+  refine ⟨α, ?_⟩
+  funext i t
+  simp only [Pi.smul_apply, smul_eq_mul]
+  rcases fin3_cases r i with h | h | h <;> rw [h]
+  · rw [hc'r t, hcr t, hαβt, hγδt, hβ, hγ, hδ]; ring
+  · rw [hαβt, hβ]; ring
+  · rw [hγδt, hγ, hδ]; ring
+
+/-- **`dim D = 5`** (Astra §4, fifth paragraph, "Also gibt es nur eine Klasse bis auf
+Skalierung"): in the case `(11, 21)` with `u = 2`, `D = a·H ⊕ F·j₁`. -/
+theorem finrank_D (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2) :
+    finrank F (Dtr M) = 5 := by
+  obtain ⟨hlt, h5⟩ := five_le_finrank_D hm hs hP hk hu
+  obtain ⟨j₁, hj₁, hj₁n⟩ := IsConcreteLE.exists_of_lt hlt
+  have hc₁ : MovingFrame.cross F (aVec M) j₁ ≠ 0 := fun h => hj₁n ⟨hj₁.1, h⟩
+  obtain ⟨e, he, hed⟩ := common_dir hm hs hP hk hu
+  have hle : Dtr M ≤ Dker M ⊔ F ∙ j₁ := by
+    intro j hj
+    obtain ⟨β, hβ⟩ := cross_smul hm hs hP hk hu he hj₁ hj hc₁ (hed j₁ hj₁) (hed j hj)
+    have hk' : j - β • j₁ ∈ Dker M := by
+      refine ⟨Submodule.sub_mem _ hj.1 (Submodule.smul_mem _ _ hj₁.1), ?_⟩
+      change MovingFrame.cross F (aVec M) (j - β • j₁) = 0
+      rw [map_sub, map_smul, hβ, sub_self]
+    rw [Submodule.mem_sup]
+    exact ⟨_, hk', β • j₁, Submodule.mem_span_singleton.2 ⟨β, rfl⟩, by abel⟩
+  have h1 := Submodule.finrank_mono hle
+  have h2 := Submodule.finrank_add_le_finrank_add_finrank (Dker M) (F ∙ j₁)
+  have h3 := finrank_span_singleton (K := F) (fun h : j₁ = 0 => hc₁ (by rw [h, map_zero]))
+  rw [finrank_Dker hm hs hP] at h2
+  omega
+
 end E11
 
 end YangBounds.E11Elf
