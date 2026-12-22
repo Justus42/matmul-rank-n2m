@@ -1,0 +1,39 @@
+case1 seed 122 133 144 177 511: search rank 7 / compatible 8, recomputed rank 7 / compatible 8  ok
+case1 seed 122 133 144 155 711: search rank 8 / compatible 9, recomputed rank 8 / compatible 9  ok
+case1 seed 122 133 144 177 711: search rank 7 / compatible 8, recomputed rank 7 / compatible 8  ok
+case1 seed 122 144 155 177 511: search rank 7 / compatible 8, recomputed rank 7 / compatible 8  ok
+case1 seed 122 144 155 311 711: search rank 8 / compatible 9, recomputed rank 8 / compatible 9  ok
+case1 seed 122 144 155 177 711: search rank 8 / compatible 10, recomputed rank 8 / compatible 10  ok
+case1 seed 133 144 155 166 511: search rank 7 / compatible 8, recomputed rank 7 / compatible 8  ok
+case1 seed 122 144 177 311 511: search rank 8 / compatible 10, recomputed rank 8 / compatible 10  ok
+case1 seed 122 144 177 311 711: search rank 8 / compatible 10, recomputed rank 8 / compatible 10  ok
+case1 seed 122 144 177 511 711: search rank 5 / compatible 6, recomputed rank 5 / compatible 6  ok
+case1 seed 133 144 155 166 711: search rank 8 / compatible 9, recomputed rank 8 / compatible 9  ok
+case1 seed 133 144 155 311 711: search rank 8 / compatible 9, recomputed rank 8 / compatible 9  ok
+case1 seed 133 144 177 311 511: search rank 7 / compatible 9, recomputed rank 7 / compatible 9  ok
+case1 seed 133 144 177 511 711: search rank 5 / compatible 6, recomputed rank 5 / compatible 6  ok
+case1 seed 133 144 177 311 711: search rank 8 / compatible 11, recomputed rank 8 / compatible 11  ok
+case1 seed 144 155 166 177 511: search rank 7 / compatible 9, recomputed rank 7 / compatible 9  ok
+case1 seed 144 155 166 311 711: search rank 8 / compatible 9, recomputed rank 8 / compatible 9  ok
+case1 seed 144 155 177 311 711: search rank 8 / compatible 11, recomputed rank 8 / compatible 11  ok
+verified 18 of 18 witnesses
+case1 seed 122 144 155 177 711: search rank 9 / compatible 11, recomputed rank 9 / compatible 11  ok
+verified 1 of 1 witnesses
+case1 seed 211 233 411 677 766: search rank 8 / compatible 9, recomputed rank 8 / compatible 9  ok
+case1 seed 211 233 411 455 766: search rank 8 / compatible 11, recomputed rank 8 / compatible 11  ok
+case1 seed 211 233 411 544 677: search rank 8 / compatible 10, recomputed rank 8 / compatible 10  ok
+case1 seed 211 322 411 677 766: search rank 8 / compatible 9, recomputed rank 8 / compatible 9  ok
+case1 seed 211 322 411 455 766: search rank 8 / compatible 10, recomputed rank 8 / compatible 10  ok
+case1 seed 211 322 411 544 677: search rank 7 / compatible 8, recomputed rank 7 / compatible 8  ok
+case1 seed 211 411 455 677 766: search rank 8 / compatible 11, recomputed rank 8 / compatible 11  ok
+case1 seed 233 322 411 544 677: search rank 8 / compatible 9, recomputed rank 8 / compatible 9  ok
+case1 seed 233 322 411 455 766: search rank 8 / compatible 9, recomputed rank 8 / compatible 9  ok
+case1 seed 211 411 544 677 766: search rank 8 / compatible 10, recomputed rank 8 / compatible 10  ok
+case1 seed 233 411 455 544 766: search rank 7 / compatible 8, recomputed rank 7 / compatible 8  ok
+case1 seed 233 322 411 677 766: search rank 9 / compatible 10, recomputed rank 9 / compatible 10  ok
+case1 seed 233 411 455 611 766: search rank 9 / compatible 10, recomputed rank 9 / compatible 10  ok
+case1 seed 233 411 544 677 766: search rank 9 / compatible 11, recomputed rank 9 / compatible 11  ok
+case1 seed 322 411 455 611 766: search rank 7 / compatible 9, recomputed rank 7 / compatible 9  ok
+case1 seed 411 455 544 677 766: search rank 7 / compatible 9, recomputed rank 7 / compatible 9  ok
+case1 seed 322 411 455 677 766: search rank 9 / compatible 11, recomputed rank 9 / compatible 11  ok
+verified 17 of 17 witnesses

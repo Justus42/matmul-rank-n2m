@@ -1,0 +1,6 @@
+active frame types (a,b,d) with q,p in X: 21 ; with signature (n,0): 9
+active products: 72  inactive products: 342
+seeds: 54  modulo 4<->6: 27
+WITNESS (((1, 2, 2), (1, 4, 4), (1, 5, 5), (1, 7, 7), (7, 1, 1)), 9, 11, (1, 4, 4), (0, 0, 4), (5185, 262145, 5, 855638067, 513, 1, 1, 1, 257, 1, 33, 513, 1, 257, 285212689, 771, 1, 1179681, 65537, 285212689, 1))
+seed  5 122 144 155 177 711 start-states 790 nodes 12840 pruned 11063 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 6963 full-max-compatible 11 full-max-rank 9  32s
+total seeds 1 nodes 12840 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 6963 full-max-compatible 11 full-max-rank 9

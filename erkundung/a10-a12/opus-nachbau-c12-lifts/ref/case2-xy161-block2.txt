@@ -1,0 +1,122 @@
+active frame types (a,b,d) with q,p in X: 21 ; in the signature plane: 13
+active products: 104  inactive products: 342
+seeds: 252  modulo 4<->6: 126
+WITNESS (((1, 3, 2), (1, 3, 3), (1, 4, 4), (1, 7, 7), (5, 1, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (17040385, 16385, 5, 3, 1, 33620481, 1, 269484289, 1, 3, 513, 8193, 268505089, 1, 257, 3, 1, 268574721, 4097, 65537, 1))
+seed 64 132 133 144 177 511 start-states 388 nodes 6587 pruned 6206 hits 0 max-compatible 12 max-rank-mod-Bmax 8 full-states 2986 full-max-compatible 12 full-max-rank 9  15s
+WITNESS (((1, 3, 2), (1, 3, 3), (1, 4, 4), (1, 7, 7), (7, 1, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (17425, 262145, 5, 3, 1, 4641, 1, 269484289, 1, 3, 513, 1, 268505089, 1, 257, 771, 1, 268574721, 65537, 4097, 1))
+seed 66 132 133 144 177 711 start-states 436 nodes 7509 pruned 7031 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 3789 full-max-compatible 12 full-max-rank 9  17s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (1, 7, 7), (5, 1, 1)), 7, 9, (1, 4, 4), (0, 4, 4, 8), (17425, 262145, 5, 3, 1, 4097, 1, 269484289, 1, 3, 513, 268574721, 65537, 4097, 257, 3, 1, 513, 268505089, 257, 1))
+seed 68 132 144 155 177 511 start-states 540 nodes 1345 pruned 1228 hits 0 max-compatible 9 max-rank-mod-Bmax 8 full-states 127 full-max-compatible 9 full-max-rank 7  17s
+WITNESS (((1, 3, 2), (1, 3, 3), (1, 4, 4), (1, 5, 5), (7, 3, 1)), 11, 14, (1, 4, 4), (0, 4, 8, 16), (336871745, 1, 5, 3, 8193, 2228241, 1, 65537, 4097, 1, 131073, 8481, 1, 4369, 65537, 805515267, 1, 1, 17, 1, 1))
+seed 63 132 133 144 155 731 start-states 1940 nodes 54432 pruned 50207 hits 0 max-compatible 19 max-rank-mod-Bmax 11 full-states 29010 full-max-compatible 19 full-max-rank 11  80s
+WITNESS (((1, 3, 2), (1, 3, 3), (1, 4, 4), (1, 7, 7), (7, 3, 1)), 10, 12, (1, 4, 4), (0, 4, 8, 16), (336871745, 1, 5, 3, 8193, 2228241, 1, 65537, 4097, 8193, 131073, 33, 1, 17, 65537, 196611, 1, 8193, 17, 4097, 1))
+seed 67 132 133 144 177 731 start-states 2200 nodes 40424 pruned 37763 hits 0 max-compatible 14 max-rank-mod-Bmax 10 full-states 21334 full-max-compatible 14 full-max-rank 10  75s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (1, 7, 7), (5, 3, 1)), 9, 14, (1, 4, 4), (0, 4, 4, 8), (289686545, 1, 5, 3, 1, 304157217, 1, 269484289, 1, 3, 513, 131073, 4097, 65537, 257, 513, 1, 8193, 65537, 4097, 1))
+seed 69 132 144 155 177 531 start-states 2242 nodes 31371 pruned 29461 hits 0 max-compatible 14 max-rank-mod-Bmax 9 full-states 15488 full-max-compatible 14 full-max-rank 9  64s
+seed 72 132 144 155 311 511 start-states 56 nodes 56 pruned 56 hits 0 max-compatible 5 max-rank-mod-Bmax 4 full-states 0 full-max-compatible 0 full-max-rank 0  12s
+WITNESS (((1, 3, 2), (1, 3, 3), (1, 4, 4), (1, 7, 7), (5, 3, 1)), 10, 15, (1, 4, 4), (0, 4, 4, 8), (1091834945, 1, 5, 3, 1, 571548177, 1, 269484289, 1, 805306371, 513, 1, 65537, 1, 257, 257, 536870913, 131073, 1, 65537, 268435457))
+seed 65 132 133 144 177 531 start-states 2718 nodes 70436 pruned 65422 hits 0 max-compatible 18 max-rank-mod-Bmax 10 full-states 38223 full-max-compatible 18 full-max-rank 10  114s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (1, 7, 7), (7, 1, 1)), 9, 11, (1, 4, 4), (0, 4, 8, 16), (1310785, 67108865, 5, 196611, 1, 17, 1, 16777217, 4097, 1, 131073, 553648161, 1, 17, 65537, 3, 1, 33685761, 285212689, 65537, 1))
+seed 70 132 144 155 177 711 start-states 1092 nodes 11959 pruned 11454 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 5510 full-max-compatible 11 full-max-rank 9  36s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (3, 1, 1), (5, 3, 1)), 7, 8, (1, 4, 4), (0, 4, 4, 8), (5185, 262145, 5, 771, 1, 2228241, 65537, 16777217, 1, 3, 513, 33, 268435457, 17, 257, 3, 1, 537920001, 17, 1, 1))
+seed 73 132 144 155 311 531 start-states 32 nodes 565 pruned 535 hits 0 max-compatible 8 max-rank-mod-Bmax 7 full-states 117 full-max-compatible 8 full-max-rank 7  12s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (3, 1, 1), (7, 1, 1)), 8, 11, (1, 4, 4), (0, 4, 4, 8), (17425, 262145, 5, 3, 1, 554832417, 65537, 257, 1, 1, 537920001, 8193, 1, 4097, 257, 808452867, 1, 131073, 65537, 1, 1))
+seed 74 132 144 155 311 711 start-states 192 nodes 2091 pruned 1973 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 863 full-max-compatible 11 full-max-rank 8  15s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (5, 1, 1), (5, 3, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (17040385, 16385, 5, 3, 1, 33620481, 1, 269484289, 1, 3, 513, 268574721, 4097, 65537, 257, 3, 1, 8193, 268505089, 1, 1))
+seed 76 132 144 155 511 531 start-states 56 nodes 207 pruned 182 hits 0 max-compatible 12 max-rank-mod-Bmax 8 full-states 26 full-max-compatible 12 full-max-rank 9  11s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (3, 1, 1), (7, 3, 1)), 9, 11, (1, 4, 4), (0, 4, 4, 8), (17040385, 1073741825, 5, 771, 1, 536944641, 268435457, 1048577, 1, 1, 513, 1179681, 1, 65537, 257, 3, 1, 513, 1114129, 257, 1))
+seed 75 132 144 155 311 731 start-states 210 nodes 9818 pruned 9147 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 5196 full-max-compatible 12 full-max-rank 9  21s
+seed 77 132 144 155 511 711 start-states 182 nodes 182 pruned 182 hits 0 max-compatible 7 max-rank-mod-Bmax 5 full-states 0 full-max-compatible 0 full-max-rank 0  11s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (5, 3, 1), (7, 3, 1)), 9, 14, (1, 4, 4), (0, 4, 4, 8), (339809345, 1, 5, 3, 1, 571548177, 1, 16843009, 1, 3, 513, 33, 1048577, 17, 257, 3, 1, 2097153, 17, 1048577, 1))
+seed 78 132 144 155 531 731 start-states 358 nodes 4164 pruned 3872 hits 0 max-compatible 14 max-rank-mod-Bmax 9 full-states 2264 full-max-compatible 14 full-max-rank 9  18s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 7, 7), (3, 1, 1), (5, 1, 1)), 8, 10, (1, 4, 4), (0, 4, 4, 8), (5185, 262145, 5, 3, 1, 287449617, 65537, 1, 1, 3, 270533121, 131073, 1114129, 1, 257, 270533121, 1, 33, 1, 17, 1))
+seed 80 132 144 177 311 511 start-states 531 nodes 4012 pruned 3860 hits 0 max-compatible 10 max-rank-mod-Bmax 8 full-states 1530 full-max-compatible 10 full-max-rank 8  24s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 7, 7), (3, 1, 1), (5, 3, 1)), 9, 12, (1, 4, 4), (4, 8, 12, 12), (20987905, 65, 5, 12291, 1, 1179681, 17, 268435457, 1, 3, 8193, 1, 269484289, 1, 4097, 1, 1, 287449617, 1, 17829889, 1))
+seed 81 132 144 177 311 531 start-states 376 nodes 11977 pruned 11265 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 5802 full-max-compatible 12 full-max-rank 9  29s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (7, 1, 1), (7, 3, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (17425, 262145, 5, 3, 1, 4641, 1, 16843009, 1, 1, 513, 18882561, 1, 4097, 257, 771, 1, 131073, 286331153, 1, 1))
+seed 79 132 144 155 711 731 start-states 1658 nodes 26263 pruned 24950 hits 0 max-compatible 14 max-rank-mod-Bmax 9 full-states 14494 full-max-compatible 14 full-max-rank 9  48s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 7, 7), (3, 1, 1), (7, 1, 1)), 8, 10, (1, 4, 4), (0, 4, 4, 8), (5185, 262145, 5, 771, 1, 2228241, 16843009, 1, 1, 1, 513, 1, 1, 16777217, 257, 3, 1, 554832417, 65537, 4369, 1))
+seed 82 132 144 177 311 711 start-states 579 nodes 5103 pruned 4880 hits 0 max-compatible 10 max-rank-mod-Bmax 8 full-states 2174 full-max-compatible 10 full-max-rank 8  22s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 7, 7), (3, 1, 1), (7, 3, 1)), 9, 11, (1, 4, 4), (0, 4, 4, 8), (17040385, 1073741825, 5, 771, 1, 536944641, 268435457, 1048577, 1, 1, 513, 1179681, 1, 65537, 257, 3, 1, 513, 1114129, 257, 1))
+seed 83 132 144 177 311 731 start-states 248 nodes 4319 pruned 4058 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 1957 full-max-compatible 11 full-max-rank 9  20s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 7, 7), (5, 1, 1), (7, 1, 1)), 7, 9, (1, 4, 4), (0, 4, 4, 4), (5185, 262145, 5, 3, 1, 17, 1, 269484289, 1, 3, 33, 131073, 268505089, 1, 17, 3, 1, 287449617, 65537, 257, 1))
+seed 85 132 144 177 511 711 start-states 295 nodes 3434 pruned 3374 hits 0 max-compatible 10 max-rank-mod-Bmax 7 full-states 2710 full-max-compatible 9 full-max-rank 7  19s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 7, 7), (5, 1, 1), (5, 3, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (17040385, 16385, 5, 3, 1, 33620481, 1, 269484289, 1, 3, 513, 8193, 268505089, 1, 257, 3, 1, 268574721, 4097, 65537, 1))
+seed 84 132 144 177 511 531 start-states 1851 nodes 19769 pruned 18646 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 9781 full-max-compatible 12 full-max-rank 9  43s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (1, 6, 6), (5, 1, 1)), 8, 9, (1, 4, 4), (0, 4, 4, 8), (17040385, 65, 5, 196611, 1, 513, 1, 257, 1, 3, 513, 1179681, 17, 65537, 257, 1, 131073, 4641, 1, 257, 65537))
+seed 88 133 144 155 166 511 start-states 280 nodes 461 pruned 432 hits 0 max-compatible 9 max-rank-mod-Bmax 8 full-states 32 full-max-compatible 9 full-max-rank 8  8s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 7, 7), (5, 3, 1), (7, 3, 1)), 9, 14, (1, 4, 4), (0, 4, 4, 8), (339809345, 1, 5, 3, 1, 571548177, 1, 16843009, 1, 3, 513, 2097153, 17, 1048577, 257, 3, 1, 33, 1048577, 17, 1))
+seed 86 132 144 177 531 731 start-states 620 nodes 9724 pruned 9293 hits 0 max-compatible 14 max-rank-mod-Bmax 9 full-states 6500 full-max-compatible 14 full-max-rank 9  38s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 7, 7), (7, 1, 1), (7, 3, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (17040385, 16385, 5, 3, 1, 33620481, 1, 269484289, 1, 3, 513, 8193, 268505089, 1, 257, 3, 1, 268574721, 4097, 65537, 1))
+seed 87 132 144 177 711 731 start-states 1524 nodes 14729 pruned 13852 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 7393 full-max-compatible 12 full-max-rank 9  42s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (1, 6, 6), (7, 1, 1)), 7, 9, (1, 4, 4), (0, 4, 4, 8), (17040385, 65, 5, 805515267, 1, 513, 1, 257, 1, 1, 513, 268574721, 1, 65537, 257, 3, 268574721, 33, 17, 1, 65537))
+seed 90 133 144 155 166 711 start-states 476 nodes 3231 pruned 3120 hits 0 max-compatible 9 max-rank-mod-Bmax 8 full-states 1328 full-max-compatible 9 full-max-rank 7  12s
+seed 92 133 144 155 311 511 start-states 16 nodes 16 pruned 16 hits 0 max-compatible 5 max-rank-mod-Bmax 4 full-states 0 full-max-compatible 0 full-max-rank 0  5s
+WITNESS (((1, 3, 2), (1, 4, 4), (1, 5, 5), (1, 7, 7), (7, 3, 1)), 11, 14, (1, 4, 4), (0, 4, 4, 8), (289686545, 1, 5, 196611, 1, 4641, 1, 257, 1, 1, 16908801, 8193, 1, 4097, 16843009, 771, 1, 131073, 4097, 65537, 1))
+seed 71 132 144 155 177 731 start-states 5331 nodes 82398 pruned 77686 hits 0 max-compatible 15 max-rank-mod-Bmax 11 full-states 47406 full-max-compatible 15 full-max-rank 11  165s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (3, 1, 1), (5, 3, 1)), 7, 9, (1, 4, 4), (4, 8, 12, 16), (268713985, 65, 5, 3, 1, 1179681, 17, 65537, 1, 3, 1179681, 8193, 257, 4097, 65537, 3342387, 1, 513, 1, 1, 1))
+seed 93 133 144 155 311 531 start-states 32 nodes 429 pruned 399 hits 0 max-compatible 9 max-rank-mod-Bmax 7 full-states 97 full-max-compatible 9 full-max-rank 7  5s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (3, 1, 1), (7, 1, 1)), 8, 11, (1, 4, 4), (0, 4, 4, 8), (17425, 262145, 5, 3, 1, 554832417, 65537, 257, 1, 1, 513, 8193, 1, 17829889, 257, 3, 1, 131073, 286331153, 1, 1))
+seed 94 133 144 155 311 711 start-states 80 nodes 508 pruned 486 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 122 full-max-compatible 11 full-max-rank 8  5s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (1, 6, 6), (5, 3, 1)), 9, 11, (1, 4, 4), (0, 4, 4, 8), (289686545, 1, 5, 3145731, 1, 537006081, 1, 16843009, 1, 3, 513, 2097153, 4097, 1048577, 257, 1, 2097153, 8193, 1, 4097, 1048577))
+seed 89 133 144 155 166 531 start-states 950 nodes 12593 pruned 11847 hits 0 max-compatible 13 max-rank-mod-Bmax 9 full-states 6207 full-max-compatible 13 full-max-rank 9  28s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (5, 1, 1), (5, 3, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (17040385, 16385, 5, 3, 1, 33620481, 1, 269484289, 1, 3, 513, 268574721, 4097, 65537, 257, 3, 1, 8193, 268505089, 1, 1))
+seed 96 133 144 155 511 531 start-states 56 nodes 277 pruned 229 hits 0 max-compatible 12 max-rank-mod-Bmax 8 full-states 57 full-max-compatible 12 full-max-rank 9  5s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (3, 1, 1), (7, 3, 1)), 8, 12, (1, 4, 4), (0, 4, 4, 8), (5185, 262145, 5, 3, 1, 287449617, 65537, 257, 1, 1, 513, 8481, 1, 285212689, 257, 3, 1, 1, 286331153, 1, 1))
+seed 95 133 144 155 311 731 start-states 126 nodes 2627 pruned 2421 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 1455 full-max-compatible 12 full-max-rank 8  7s
+seed 97 133 144 155 511 711 start-states 108 nodes 108 pruned 108 hits 0 max-compatible 7 max-rank-mod-Bmax 5 full-states 0 full-max-compatible 0 full-max-rank 0  5s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (5, 3, 1), (7, 3, 1)), 9, 14, (1, 4, 4), (0, 4, 4, 8), (1091834945, 1, 5, 3, 1, 571548177, 1, 269484289, 1, 3, 513, 131073, 17, 65537, 257, 771, 1, 33, 65537, 1, 1))
+seed 98 133 144 155 531 731 start-states 240 nodes 2687 pruned 2468 hits 0 max-compatible 14 max-rank-mod-Bmax 9 full-states 1324 full-max-compatible 14 full-max-rank 9  9s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 7, 7), (3, 1, 1), (5, 1, 1)), 8, 10, (1, 4, 4), (4, 8, 12, 16), (67371265, 65, 5, 3, 1, 554832417, 17, 65537, 1, 771, 131073, 33, 285212689, 1, 65537, 1, 513, 33554433, 1, 16777217, 1))
+seed 100 133 144 177 311 511 start-states 162 nodes 886 pruned 855 hits 0 max-compatible 10 max-rank-mod-Bmax 8 full-states 279 full-max-compatible 10 full-max-rank 8  7s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 7, 7), (3, 1, 1), (7, 1, 1)), 8, 10, (1, 4, 4), (4, 8, 12, 16), (17040385, 65, 5, 3, 1, 303178017, 17, 65537, 1, 1, 131073, 1, 268435457, 1, 65537, 196611, 1, 4641, 17, 269484289, 1))
+seed 102 133 144 177 311 711 start-states 162 nodes 701 pruned 666 hits 0 max-compatible 10 max-rank-mod-Bmax 8 full-states 209 full-max-compatible 10 full-max-rank 8  7s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 7, 7), (3, 1, 1), (5, 3, 1)), 9, 12, (1, 4, 4), (4, 8, 12, 16), (17040385, 65, 5, 3, 1, 303178017, 17, 65537, 1, 3, 131073, 1, 269484289, 1, 65537, 196611, 1, 513, 1, 269484289, 1))
+seed 101 133 144 177 311 531 start-states 188 nodes 3379 pruned 3173 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 1808 full-max-compatible 12 full-max-rank 9  10s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (7, 1, 1), (7, 3, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (5185, 262145, 5, 3, 1, 8721, 1, 16843009, 1, 1, 513, 553648161, 1, 17, 257, 771, 1, 131073, 286331153, 1, 1))
+seed 99 133 144 155 711 731 start-states 979 nodes 10535 pruned 9904 hits 0 max-compatible 14 max-rank-mod-Bmax 9 full-states 5568 full-max-compatible 14 full-max-rank 9  21s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 7, 7), (3, 1, 1), (7, 3, 1)), 8, 11, (1, 4, 4), (4, 8, 12, 16), (17040385, 65, 5, 3, 1, 303178017, 17, 65537, 1, 1, 268574721, 33554433, 1, 1, 65537, 805515267, 1, 513, 16777217, 257, 1))
+seed 103 133 144 177 311 731 start-states 164 nodes 2140 pruned 2000 hits 0 max-compatible 11 max-rank-mod-Bmax 8 full-states 968 full-max-compatible 11 full-max-rank 8  8s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 7, 7), (5, 1, 1), (7, 1, 1)), 7, 9, (1, 4, 4), (0, 4, 4, 4), (5185, 262145, 5, 3, 1, 513, 1, 269484289, 1, 3, 33, 131073, 16843009, 1, 17, 3, 1, 303178017, 65537, 17, 1))
+seed 105 133 144 177 511 711 start-states 162 nodes 1112 pruned 1094 hits 0 max-compatible 9 max-rank-mod-Bmax 6 full-states 858 full-max-compatible 9 full-max-rank 7  8s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 7, 7), (5, 1, 1), (5, 3, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (17425, 262145, 5, 3, 1, 4641, 1, 269484289, 1, 3, 513, 131073, 268505089, 1, 257, 771, 1, 268574721, 1, 4097, 1))
+seed 104 133 144 177 511 531 start-states 1159 nodes 9623 pruned 9082 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 4568 full-max-compatible 12 full-max-rank 9  22s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 7, 7), (5, 3, 1), (7, 3, 1)), 9, 14, (1, 4, 4), (0, 4, 4, 8), (1091834945, 1, 5, 3, 1, 571548177, 1, 269484289, 1, 3, 513, 33, 65537, 1, 257, 771, 1, 131073, 17, 65537, 1))
+seed 106 133 144 177 531 731 start-states 509 nodes 9054 pruned 8660 hits 0 max-compatible 14 max-rank-mod-Bmax 9 full-states 5504 full-max-compatible 14 full-max-rank 9  22s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 7, 7), (7, 1, 1), (7, 3, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (17040385, 16385, 5, 3, 1, 33620481, 1, 269484289, 1, 3, 513, 8193, 268505089, 1, 257, 3, 1, 268574721, 4097, 65537, 1))
+seed 107 133 144 177 711 731 start-states 1087 nodes 7962 pruned 7470 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 3858 full-max-compatible 12 full-max-rank 9  20s
+WITNESS (((1, 3, 3), (1, 4, 4), (1, 5, 5), (1, 6, 6), (7, 3, 1)), 10, 15, (1, 4, 4), (0, 4, 4, 8), (339809345, 1, 5, 3, 1, 287449617, 1, 269484289, 1, 1048577, 513, 33554433, 1, 16777217, 257, 771, 2097153, 1, 16777217, 1, 1048577))
+seed 91 133 144 155 166 731 start-states 2424 nodes 34559 pruned 32644 hits 0 max-compatible 15 max-rank-mod-Bmax 10 full-states 19163 full-max-compatible 15 full-max-rank 10  69s
+seed 110 144 155 166 311 511 start-states 264 nodes 264 pruned 264 hits 0 max-compatible 6 max-rank-mod-Bmax 5 full-states 0 full-max-compatible 0 full-max-rank 0  25s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 6, 6), (3, 1, 1), (5, 3, 1)), 8, 9, (1, 4, 4), (0, 4, 4, 8), (17040385, 4194305, 5, 196611, 1, 270533121, 1048577, 257, 1, 3, 513, 131073, 4097, 65537, 257, 513, 131073, 8193, 1, 1, 65537))
+seed 111 144 155 166 311 531 start-states 284 nodes 2688 pruned 2567 hits 0 max-compatible 9 max-rank-mod-Bmax 8 full-states 1480 full-max-compatible 9 full-max-rank 8  28s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 6, 6), (1, 7, 7), (5, 1, 1)), 8, 9, (1, 4, 4), (0, 4, 4, 8), (17040385, 65, 5, 196611, 1, 1, 257, 1, 1, 3, 513, 1179681, 17, 65537, 257, 1, 33685761, 4641, 1, 257, 65537))
+seed 108 144 155 166 177 511 start-states 1022 nodes 2159 pruned 2047 hits 0 max-compatible 10 max-rank-mod-Bmax 9 full-states 356 full-max-compatible 9 full-max-rank 8  44s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 6, 6), (3, 1, 1), (7, 1, 1)), 8, 9, (1, 4, 4), (4, 8, 12, 16), (67371265, 65, 5, 50331651, 1, 4641, 17, 1, 1, 513, 131073, 33554433, 1, 16777217, 65537, 3, 33620481, 33, 17, 1, 16777217))
+seed 112 144 155 166 311 711 start-states 456 nodes 3293 pruned 3216 hits 0 max-compatible 9 max-rank-mod-Bmax 8 full-states 1507 full-max-compatible 9 full-max-rank 8  30s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 6, 6), (5, 1, 1), (5, 3, 1)), 9, 10, (1, 4, 4), (0, 4, 4, 8), (17040385, 16385, 5, 196611, 1, 513, 1, 257, 1, 3, 513, 268574721, 4097, 65537, 257, 771, 131073, 8193, 1, 1, 65537))
+seed 114 144 155 166 511 531 start-states 292 nodes 779 pruned 708 hits 0 max-compatible 10 max-rank-mod-Bmax 9 full-states 153 full-max-compatible 10 full-max-rank 9  22s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 6, 6), (3, 1, 1), (7, 3, 1)), 9, 10, (1, 4, 4), (0, 4, 4, 8), (17040385, 4194305, 5, 196611, 1, 270533121, 1048577, 257, 1, 1, 513, 268574721, 1, 65537, 257, 771, 131073, 1, 4097, 1, 65537))
+seed 113 144 155 166 311 731 start-states 584 nodes 6475 pruned 6226 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 3476 full-max-compatible 11 full-max-rank 9  31s
+seed 115 144 155 166 511 711 start-states 518 nodes 518 pruned 518 hits 0 max-compatible 7 max-rank-mod-Bmax 5 full-states 0 full-max-compatible 0 full-max-rank 0  24s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 6, 6), (5, 3, 1), (7, 3, 1)), 9, 10, (1, 4, 4), (0, 4, 4, 8), (17040385, 1, 5, 196611, 1, 513, 1, 257, 1, 3, 513, 1179681, 4097, 65537, 257, 771, 131073, 8193, 17, 1, 65537))
+seed 116 144 155 166 531 731 start-states 811 nodes 2419 pruned 2272 hits 0 max-compatible 10 max-rank-mod-Bmax 9 full-states 1229 full-max-compatible 10 full-max-rank 9  27s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 6, 6), (1, 7, 7), (5, 3, 1)), 9, 11, (1, 4, 4), (0, 4, 4, 8), (339809345, 1, 5, 53489667, 1, 17, 1, 1, 1, 3, 513, 18882561, 17, 1048577, 257, 1, 18882561, 33, 1, 17, 1048577))
+seed 109 144 155 166 177 531 start-states 3516 nodes 24811 pruned 23611 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 13948 full-max-compatible 11 full-max-rank 9  88s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 6, 6), (7, 1, 1), (7, 3, 1)), 8, 9, (1, 4, 4), (0, 4, 4, 8), (17040385, 65, 5, 196611, 17, 1, 1, 1, 1, 1, 513, 1179681, 1, 65537, 4369, 3, 131073, 4641, 17, 257, 65537))
+seed 117 144 155 166 711 731 start-states 1965 nodes 9055 pruned 8772 hits 0 max-compatible 10 max-rank-mod-Bmax 9 full-states 3868 full-max-compatible 9 full-max-rank 8  39s
+seed 118 144 155 177 311 511 start-states 264 nodes 264 pruned 264 hits 0 max-compatible 6 max-rank-mod-Bmax 5 full-states 0 full-max-compatible 0 full-max-rank 0  24s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 7, 7), (3, 1, 1), (5, 3, 1)), 8, 9, (1, 4, 4), (0, 4, 8, 16), (268713985, 67108865, 5, 196611, 8193, 33554433, 16777217, 1, 4097, 3, 131073, 8193, 17, 4097, 65537, 8193, 1, 1179681, 1, 65537, 1))
+seed 119 144 155 177 311 531 start-states 300 nodes 2863 pruned 2730 hits 0 max-compatible 9 max-rank-mod-Bmax 8 full-states 1561 full-max-compatible 9 full-max-rank 8  26s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 7, 7), (3, 1, 1), (7, 1, 1)), 8, 10, (1, 4, 4), (4, 8, 12, 8), (17040385, 65, 5, 3, 1, 555819297, 17, 16777217, 1, 1, 513, 131073, 1, 65537, 257, 3, 1, 4641, 1114129, 257, 1))
+seed 120 144 155 177 311 711 start-states 488 nodes 3898 pruned 3788 hits 0 max-compatible 10 max-rank-mod-Bmax 8 full-states 1893 full-max-compatible 10 full-max-rank 8  29s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 7, 7), (5, 1, 1), (5, 3, 1)), 8, 9, (1, 4, 4), (0, 4, 4, 8), (17040385, 65, 5, 196611, 1, 1, 257, 1, 1, 3, 513, 1179681, 17, 65537, 257, 1, 33685761, 4641, 1, 257, 65537))
+seed 122 144 155 177 511 531 start-states 318 nodes 884 pruned 790 hits 0 max-compatible 10 max-rank-mod-Bmax 9 full-states 182 full-max-compatible 9 full-max-rank 8  20s
+seed 123 144 155 177 511 711 start-states 518 nodes 518 pruned 518 hits 0 max-compatible 7 max-rank-mod-Bmax 5 full-states 0 full-max-compatible 0 full-max-rank 0  18s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 7, 7), (3, 1, 1), (7, 3, 1)), 9, 11, (1, 4, 4), (0, 4, 4, 8), (17040385, 1073741825, 5, 771, 1, 536944641, 268435457, 1048577, 1, 1, 513, 1179681, 1, 65537, 257, 3, 1, 513, 1114129, 257, 1))
+seed 121 144 155 177 311 731 start-states 584 nodes 7587 pruned 7233 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 4093 full-max-compatible 11 full-max-rank 9  31s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 7, 7), (5, 3, 1), (7, 3, 1)), 9, 12, (1, 4, 4), (0, 4, 4, 8), (339809345, 1, 5, 3, 1, 1114129, 1, 65537, 1, 3, 513, 33, 1048577, 17, 257, 3, 1, 35655681, 17, 17829889, 1))
+seed 124 144 155 177 531 731 start-states 903 nodes 3235 pruned 3032 hits 0 max-compatible 12 max-rank-mod-Bmax 9 full-states 1657 full-max-compatible 12 full-max-rank 9  27s
+WITNESS (((1, 4, 4), (1, 5, 5), (1, 7, 7), (7, 1, 1), (7, 3, 1)), 9, 11, (1, 4, 4), (4, 8, 12, 16), (17040385, 1073741825, 5, 196611, 1, 257, 17, 1048577, 1, 1, 131073, 537920001, 1, 257, 65537, 3, 1, 537006081, 269484289, 65537, 1))
+seed 125 144 155 177 711 731 start-states 2151 nodes 13081 pruned 12435 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 6633 full-max-compatible 11 full-max-rank 9  40s
+total seeds 63 nodes 610553 hits 0 max-compatible 19 max-rank-mod-Bmax 11 full-states 320121 full-max-compatible 19 full-max-rank 11
