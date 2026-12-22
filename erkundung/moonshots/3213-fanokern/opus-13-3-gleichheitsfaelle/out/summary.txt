@@ -1,0 +1,27 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+w=6 pp=(1,1) items=11981088 N1=11981088 B2=11981088 card=8448000 pre=8448000 indep=8448000 final=49190400
+w=6 pp=(1,2) items=45768096 N1=21766080 B2=21473000 card=21303072 pre=21303072 indep=15511080 final=129225503
+w=7 pp=(1,1) items=530628 N1=0 B2=0 card=0 pre=0 indep=0 final=0
+w=7 pp=(1,2) items=530628 N1=28028 B2=28028 card=27780 pre=27780 indep=0 final=0
+case 11 S=(1,2,2,2,4) surviving_items=2939904 example R=2,4,4,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=1,62
+case 11 S=(1,2,2,3,4) surviving_items=2939904 example R=2,4,4,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=1,62
+case 11 S=(1,2,2,4,4) surviving_items=6337536 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+case 11 S=(1,2,2,4,5) surviving_items=6337536 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+case 11 S=(1,2,2,4,6) surviving_items=8099328 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+case 11 S=(1,2,2,4,7) surviving_items=8099328 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+case 11 S=(1,2,3,4,5) surviving_items=6337536 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+case 11 S=(1,2,3,4,6) surviving_items=8099328 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+case 12 S=(1,1,2,2,4) surviving_items=4311996 example R=1,4,4,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,1
+case 12 S=(1,1,2,3,4) surviving_items=4311996 example R=1,4,4,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,1
+case 12 S=(1,1,2,4,4) surviving_items=6930292 example R=1,4,4,6,6,6,2,4 V=1,2,4,8,16,32,63,63 r=63,1
+case 12 S=(1,1,2,4,5) surviving_items=6930292 example R=1,4,4,6,6,6,2,4 V=1,2,4,8,16,32,63,63 r=63,1
+case 12 S=(1,1,2,4,6) surviving_items=9690268 example R=1,4,4,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,1
+case 12 S=(1,1,2,4,7) surviving_items=9690268 example R=1,4,4,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,1
+case 12 S=(1,2,3,3,4) surviving_items=4311996 example R=1,4,4,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,1
+case 12 S=(1,2,3,4,4) surviving_items=12217118 example R=1,1,1,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,7
+case 12 S=(1,2,3,4,5) surviving_items=13063972 example R=1,1,1,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,7
+case 12 S=(1,2,3,4,7) surviving_items=13063972 example R=1,1,1,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,7
+case 12 S=(1,2,4,4,4) surviving_items=4573555 example R=1,1,1,6,6,6,2,4 V=1,2,4,8,16,32,63,63 r=63,7
+case 12 S=(1,2,4,4,5) surviving_items=10527872 example R=1,1,1,6,6,6,2,4 V=1,2,4,8,16,32,63,63 r=63,7
+case 12 S=(1,2,4,4,7) surviving_items=14377526 example R=1,1,1,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,7
+case 12 S=(1,2,4,5,6) surviving_items=15224380 example R=1,1,1,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=63,7

@@ -1,0 +1,10 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+S=(1,2,2,2,4) surviving_items=2939904 example R=2,4,4,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=1,62
+S=(1,2,2,3,4) surviving_items=2939904 example R=2,4,4,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=1,62
+S=(1,2,2,4,4) surviving_items=6337536 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+S=(1,2,2,4,5) surviving_items=6337536 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+S=(1,2,2,4,6) surviving_items=8099328 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+S=(1,2,2,4,7) surviving_items=8099328 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+S=(1,2,3,4,5) surviving_items=6337536 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+S=(1,2,3,4,6) surviving_items=8099328 example R=2,2,2,4,4,4,2,4 V=1,2,4,8,16,32,63,63 r=7,56
+W=6 pp=(1,1) items=11981088 N1=11981088 B2=11981088 card=8448000 pre=8448000 indep=8448000 final=49190400

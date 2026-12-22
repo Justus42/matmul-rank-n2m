@@ -1,0 +1,209 @@
+DP 1 2 11 10 0 (1,) 0 rounds 5 states 2322 labelsets 513
+DP 1 2 11 10 0 (2,) 0 rounds 5 states 2322 labelsets 635
+DP 1 2 11 10 0 (3,) 0 rounds 5 states 1769 labelsets 701
+DP 1 2 11 10 0 (4,) 0 rounds 5 states 1844 labelsets 701
+DP 1 2 11 10 0 (5,) 0 rounds 5 states 1844 labelsets 701
+DP 1 2 11 10 0 (6,) 0 rounds 5 states 1844 labelsets 701
+DP 1 2 11 10 0 (7,) 0 rounds 5 states 1844 labelsets 701
+SUMMARY 1 (2, 2, 0) 1 2 models 701 cap 10 after count 92 after Q 0 normal [] kept 0
+DP 1 1 11 10 0 (1,) 0 rounds 5 states 4030 labelsets 730
+DP 1 1 11 10 0 (2,) 0 rounds 5 states 2383 labelsets 820
+DP 1 1 11 10 0 (3,) 0 rounds 5 states 2383 labelsets 886
+DP 1 1 11 10 0 (4,) 0 rounds 5 states 2383 labelsets 886
+DP 1 1 11 10 0 (5,) 0 rounds 5 states 2383 labelsets 886
+DP 1 1 11 10 0 (6,) 0 rounds 5 states 2383 labelsets 886
+DP 1 1 11 10 0 (7,) 0 rounds 5 states 2383 labelsets 886
+SUMMARY 1 (2, 2, 0) 1 1 models 886 cap 10 after count 144 after Q 0 normal [] kept 0
+DP 1 2 11 11 0 () 0 rounds 4 states 104 labelsets 88
+SUMMARY 2 (2, 2, 0) 1 2 models 88 cap 6 after count 0 after Q 0 normal [] kept 0
+DP 1 1 11 11 0 () 0 rounds 4 states 137 labelsets 115
+SUMMARY 2 (2, 2, 0) 1 1 models 115 cap 4 after count 0 after Q 0 normal [] kept 0
+DP 1 2 10 9 0 (1,) 0 rounds 5 states 2322 labelsets 513
+DP 1 2 10 9 0 (2,) 0 rounds 5 states 2322 labelsets 635
+DP 1 2 10 9 0 (3,) 0 rounds 5 states 1769 labelsets 701
+DP 1 2 10 9 0 (4,) 0 rounds 5 states 1844 labelsets 701
+DP 1 2 10 9 0 (5,) 0 rounds 5 states 1844 labelsets 701
+DP 1 2 10 9 0 (6,) 0 rounds 5 states 1844 labelsets 701
+DP 1 2 10 9 0 (7,) 0 rounds 5 states 1844 labelsets 701
+SUMMARY 3 (2, 2, 0) 1 2 models 701 cap 10 after count 92 after Q 0 normal [] kept 0
+DP 1 1 10 9 0 (1,) 0 rounds 5 states 4030 labelsets 730
+DP 1 1 10 9 0 (2,) 0 rounds 5 states 2383 labelsets 820
+DP 1 1 10 9 0 (3,) 0 rounds 5 states 2383 labelsets 886
+DP 1 1 10 9 0 (4,) 0 rounds 5 states 2383 labelsets 886
+DP 1 1 10 9 0 (5,) 0 rounds 5 states 2383 labelsets 886
+DP 1 1 10 9 0 (6,) 0 rounds 5 states 2383 labelsets 886
+DP 1 1 10 9 0 (7,) 0 rounds 5 states 2383 labelsets 886
+SUMMARY 3 (2, 2, 0) 1 1 models 886 cap 10 after count 144 after Q 0 normal [] kept 0
+DP 1 2 10 10 0 () 0 rounds 4 states 104 labelsets 88
+SUMMARY 4 (2, 2, 0) 1 2 models 88 cap 6 after count 0 after Q 0 normal [] kept 0
+DP 1 1 10 10 0 () 0 rounds 4 states 137 labelsets 115
+SUMMARY 4 (2, 2, 0) 1 1 models 115 cap 4 after count 0 after Q 0 normal [] kept 0
+DP 1 2 9 9 0 () 0 rounds 4 states 104 labelsets 88
+SUMMARY 5 (2, 2, 0) 1 2 models 88 cap 6 after count 0 after Q 0 normal [] kept 0
+DP 1 1 9 9 0 () 0 rounds 4 states 137 labelsets 115
+SUMMARY 5 (2, 2, 0) 1 1 models 115 cap 4 after count 0 after Q 0 normal [] kept 0
+DP 1 2 9 9 1 () 1 rounds 3 states 8 labelsets 7
+DP 1 2 9 9 1 () 2 rounds 3 states 8 labelsets 14
+DP 1 2 9 9 1 () 3 rounds 2 states 2 labelsets 16
+SUMMARY 5 (2, 2, 1) 1 2 models 16 cap 2 after count 0 after Q 0 normal [] kept 0
+DP 1 1 9 9 1 () 1 rounds 3 states 8 labelsets 7
+DP 1 1 9 9 1 () 2 rounds 3 states 8 labelsets 14
+DP 1 1 9 9 1 () 3 rounds 3 states 8 labelsets 21
+SUMMARY 5 (2, 2, 1) 1 1 models 21 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 5 (2, 2, 2) 1 2 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+SUMMARY 5 (2, 2, 2) 1 1 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+DP 1 2 7 7 1 () 1 rounds 3 states 8 labelsets 7
+DP 1 2 7 7 1 () 2 rounds 3 states 8 labelsets 14
+DP 1 2 7 7 1 () 3 rounds 2 states 2 labelsets 16
+DP 1 2 9 8 1 (1,) 1 rounds 4 states 66 labelsets 20
+DP 1 2 9 8 1 (1,) 2 rounds 4 states 82 labelsets 42
+DP 1 2 9 8 1 (1,) 3 rounds 3 states 9 labelsets 44
+DP 1 2 9 8 1 (2,) 1 rounds 4 states 82 labelsets 48
+DP 1 2 9 8 1 (2,) 2 rounds 4 states 66 labelsets 50
+DP 1 2 9 8 1 (2,) 3 rounds 3 states 9 labelsets 50
+DP 1 2 9 8 1 (3,) 1 rounds 4 states 72 labelsets 52
+DP 1 2 9 8 1 (3,) 2 rounds 4 states 72 labelsets 54
+DP 1 2 9 8 1 (3,) 3 rounds 3 states 8 labelsets 54
+DP 1 2 9 8 1 (4,) 1 rounds 4 states 74 labelsets 54
+DP 1 2 9 8 1 (4,) 2 rounds 4 states 74 labelsets 54
+DP 1 2 9 8 1 (4,) 3 rounds 3 states 12 labelsets 54
+DP 1 2 9 8 1 (5,) 1 rounds 4 states 74 labelsets 54
+DP 1 2 9 8 1 (5,) 2 rounds 4 states 74 labelsets 54
+DP 1 2 9 8 1 (5,) 3 rounds 3 states 12 labelsets 54
+DP 1 2 9 8 1 (6,) 1 rounds 4 states 74 labelsets 54
+DP 1 2 9 8 1 (6,) 2 rounds 4 states 74 labelsets 54
+DP 1 2 9 8 1 (6,) 3 rounds 3 states 12 labelsets 54
+DP 1 2 9 8 1 (7,) 1 rounds 4 states 74 labelsets 54
+DP 1 2 9 8 1 (7,) 2 rounds 4 states 74 labelsets 54
+DP 1 2 9 8 1 (7,) 3 rounds 3 states 12 labelsets 54
+SUMMARY 6 (2, 1, 1) 1 2 models 864 cap 10 after count 176 after Q 0 normal [] kept 0
+DP 1 1 7 7 1 () 1 rounds 3 states 8 labelsets 7
+DP 1 1 7 7 1 () 2 rounds 3 states 8 labelsets 14
+DP 1 1 7 7 1 () 3 rounds 3 states 8 labelsets 21
+DP 1 1 9 8 1 (1,) 1 rounds 4 states 71 labelsets 22
+DP 1 1 9 8 1 (1,) 2 rounds 4 states 71 labelsets 44
+DP 1 1 9 8 1 (1,) 3 rounds 4 states 71 labelsets 66
+DP 1 1 9 8 1 (2,) 1 rounds 4 states 66 labelsets 68
+DP 1 1 9 8 1 (2,) 2 rounds 4 states 66 labelsets 70
+DP 1 1 9 8 1 (2,) 3 rounds 4 states 66 labelsets 72
+DP 1 1 9 8 1 (3,) 1 rounds 4 states 66 labelsets 74
+DP 1 1 9 8 1 (3,) 2 rounds 4 states 66 labelsets 76
+DP 1 1 9 8 1 (3,) 3 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (4,) 1 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (4,) 2 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (4,) 3 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (5,) 1 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (5,) 2 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (5,) 3 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (6,) 1 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (6,) 2 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (6,) 3 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (7,) 1 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (7,) 2 rounds 4 states 66 labelsets 78
+DP 1 1 9 8 1 (7,) 3 rounds 4 states 66 labelsets 78
+SUMMARY 6 (2, 1, 1) 1 1 models 1638 cap 10 after count 324 after Q 0 normal [] kept 0
+SUMMARY 6 (2, 1, 2) 1 2 models 16 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 6 (2, 1, 2) 1 1 models 21 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 6 (2, 2, 1) 1 2 models 54 cap 6 after count 0 after Q 0 normal [] kept 0
+SUMMARY 6 (2, 2, 1) 1 1 models 78 cap 6 after count 0 after Q 0 normal [] kept 0
+SUMMARY 6 (2, 2, 2) 1 2 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+SUMMARY 6 (2, 2, 2) 1 1 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 1, 0) 1 2 models 1408 cap 10 after count 52 after Q 4 normal [(2, 4)] kept 4
+SUMMARY 7 (2, 1, 0) 1 1 models 2415 cap 7 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 1, 1) 1 2 models 256 cap 5 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 1, 1) 1 1 models 441 cap 5 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 1, 2) 1 2 models 16 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 1, 2) 1 1 models 21 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 2, 0) 1 2 models 88 cap 6 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 2, 0) 1 1 models 115 cap 4 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 2, 1) 1 2 models 16 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 2, 1) 1 1 models 21 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 2, 2) 1 2 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+SUMMARY 7 (2, 2, 2) 1 1 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+DP 1 2 8 8 0 () 0 rounds 4 states 104 labelsets 88
+SUMMARY 8 (2, 2, 0) 1 2 models 88 cap 6 after count 0 after Q 0 normal [] kept 0
+DP 1 1 8 8 0 () 0 rounds 4 states 137 labelsets 115
+SUMMARY 8 (2, 2, 0) 1 1 models 115 cap 4 after count 0 after Q 0 normal [] kept 0
+DP 1 2 8 8 1 () 1 rounds 3 states 8 labelsets 7
+DP 1 2 8 8 1 () 2 rounds 3 states 8 labelsets 14
+DP 1 2 8 8 1 () 3 rounds 2 states 2 labelsets 16
+SUMMARY 8 (2, 2, 1) 1 2 models 16 cap 2 after count 0 after Q 0 normal [] kept 0
+DP 1 1 8 8 1 () 1 rounds 3 states 8 labelsets 7
+DP 1 1 8 8 1 () 2 rounds 3 states 8 labelsets 14
+DP 1 1 8 8 1 () 3 rounds 3 states 8 labelsets 21
+SUMMARY 8 (2, 2, 1) 1 1 models 21 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 8 (2, 2, 2) 1 2 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+SUMMARY 8 (2, 2, 2) 1 1 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+DP 1 2 8 7 1 (1,) 1 rounds 4 states 66 labelsets 20
+DP 1 2 8 7 1 (1,) 2 rounds 4 states 82 labelsets 42
+DP 1 2 8 7 1 (1,) 3 rounds 3 states 9 labelsets 44
+DP 1 2 8 7 1 (2,) 1 rounds 4 states 82 labelsets 48
+DP 1 2 8 7 1 (2,) 2 rounds 4 states 66 labelsets 50
+DP 1 2 8 7 1 (2,) 3 rounds 3 states 9 labelsets 50
+DP 1 2 8 7 1 (3,) 1 rounds 4 states 72 labelsets 52
+DP 1 2 8 7 1 (3,) 2 rounds 4 states 72 labelsets 54
+DP 1 2 8 7 1 (3,) 3 rounds 3 states 8 labelsets 54
+DP 1 2 8 7 1 (4,) 1 rounds 4 states 74 labelsets 54
+DP 1 2 8 7 1 (4,) 2 rounds 4 states 74 labelsets 54
+DP 1 2 8 7 1 (4,) 3 rounds 3 states 12 labelsets 54
+DP 1 2 8 7 1 (5,) 1 rounds 4 states 74 labelsets 54
+DP 1 2 8 7 1 (5,) 2 rounds 4 states 74 labelsets 54
+DP 1 2 8 7 1 (5,) 3 rounds 3 states 12 labelsets 54
+DP 1 2 8 7 1 (6,) 1 rounds 4 states 74 labelsets 54
+DP 1 2 8 7 1 (6,) 2 rounds 4 states 74 labelsets 54
+DP 1 2 8 7 1 (6,) 3 rounds 3 states 12 labelsets 54
+DP 1 2 8 7 1 (7,) 1 rounds 4 states 74 labelsets 54
+DP 1 2 8 7 1 (7,) 2 rounds 4 states 74 labelsets 54
+DP 1 2 8 7 1 (7,) 3 rounds 3 states 12 labelsets 54
+SUMMARY 9 (2, 1, 0) 1 2 models 4752 cap 16 after count 2496 after Q 4 normal [(2, 4)] kept 4
+DP 1 1 8 7 1 (1,) 1 rounds 4 states 71 labelsets 22
+DP 1 1 8 7 1 (1,) 2 rounds 4 states 71 labelsets 44
+DP 1 1 8 7 1 (1,) 3 rounds 4 states 71 labelsets 66
+DP 1 1 8 7 1 (2,) 1 rounds 4 states 66 labelsets 68
+DP 1 1 8 7 1 (2,) 2 rounds 4 states 66 labelsets 70
+DP 1 1 8 7 1 (2,) 3 rounds 4 states 66 labelsets 72
+DP 1 1 8 7 1 (3,) 1 rounds 4 states 66 labelsets 74
+DP 1 1 8 7 1 (3,) 2 rounds 4 states 66 labelsets 76
+DP 1 1 8 7 1 (3,) 3 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (4,) 1 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (4,) 2 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (4,) 3 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (5,) 1 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (5,) 2 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (5,) 3 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (6,) 1 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (6,) 2 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (6,) 3 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (7,) 1 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (7,) 2 rounds 4 states 66 labelsets 78
+DP 1 1 8 7 1 (7,) 3 rounds 4 states 66 labelsets 78
+SUMMARY 9 (2, 1, 0) 1 1 models 8970 cap 12 after count 5796 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 1, 1) 1 2 models 864 cap 10 after count 176 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 1, 1) 1 1 models 1638 cap 10 after count 324 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 1, 2) 1 2 models 54 cap 6 after count 0 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 1, 2) 1 1 models 78 cap 6 after count 0 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 2, 0) 1 2 models 88 cap 6 after count 0 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 2, 0) 1 1 models 115 cap 4 after count 0 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 2, 1) 1 2 models 16 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 2, 1) 1 1 models 21 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 2, 2) 1 2 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+SUMMARY 9 (2, 2, 2) 1 1 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 0, 0) 1 2 models 7744 cap 18 after count 3572 after Q 248 normal [(0, 116), (2, 132)] kept 132
+SUMMARY 10 (2, 0, 0) 1 1 models 13225 cap 10 after count 9216 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 0, 1) 1 2 models 1408 cap 10 after count 52 after Q 4 normal [(2, 4)] kept 4
+SUMMARY 10 (2, 0, 1) 1 1 models 2415 cap 7 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 0, 2) 1 2 models 88 cap 6 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 0, 2) 1 1 models 115 cap 4 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 1, 0) 1 2 models 1408 cap 10 after count 52 after Q 4 normal [(2, 4)] kept 4
+SUMMARY 10 (2, 1, 0) 1 1 models 2415 cap 7 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 1, 1) 1 2 models 256 cap 5 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 1, 1) 1 1 models 441 cap 5 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 1, 2) 1 2 models 16 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 1, 2) 1 1 models 21 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 2, 0) 1 2 models 88 cap 6 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 2, 0) 1 1 models 115 cap 4 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 2, 1) 1 2 models 16 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 2, 1) 1 1 models 21 cap 2 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 2, 2) 1 2 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+SUMMARY 10 (2, 2, 2) 1 1 models 1 cap 0 after count 0 after Q 0 normal [] kept 0
+ALL MODELS 148

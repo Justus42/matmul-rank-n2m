@@ -1,0 +1,2 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+W=7 pp=(1,1) items=530628 N1=0 B2=0 card=0 pre=0 indep=0 final=0

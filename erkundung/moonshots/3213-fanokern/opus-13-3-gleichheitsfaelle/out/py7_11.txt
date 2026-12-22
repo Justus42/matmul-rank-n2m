@@ -1,0 +1,2 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+{"pp": [1, 1], "w": 7, "survivors": 0, "sec": 19.8}
