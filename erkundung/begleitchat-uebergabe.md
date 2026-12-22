@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **932.**, der nächste der **933.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **933.**, der nächste der **934.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -426,3 +426,6 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 19:35, Stufe 18:** Die Durchsicht von 4ee9cddc fand nur die unvollständige Aufgabenliste im Claude-Code-Eintrag. Dafür ist S18-15 abgelegt. Nach dem Merge gleicht der Begleitchat den Stand noch einmal ab und gibt dann Commit und Notes für die Neueinreichung. LOG-Teil 931, nächster der 932.
   - **Prüfliste, Punkt 4 (neu):** Nach jeder Korrektur der YAML die Aufgaben- und Revisionsangaben (`S18-…`) gegen `git log` abgleichen.
 - **22.12., 20:40:** #1956 aufgenommen, die C₁₂-Lifts tragen. Für m = 13 über F₂ sind alle Vorbehalte abgearbeitet bis auf den Projektionsschritt der Lifts, der nur nachgelaufen ist. Offen ist die Entscheidung von Justus zu `r-3213` und zum Lagebild. Stufe 18: Kopf 3d49078c; nach grünen Checks Withdraw und Neueinreichung. LOG-Teil 932, nächster der 933.
+- **22.12., 21:25, Stufe 18:** Palomars Vorprüfung hat die Rolle von A-10 mit 380 Zeichen abgelehnt; erlaubt sind höchstens 200. Dafür ist S18-16 abgelegt.
+  - **Prüfliste, Punkt 5 (neu):** Vor jeder Einreichung die bekannten Feldgrenzen von Palomar maschinell prüfen: jede `role` höchstens 200 Zeichen, `project.description` höchstens 10 000 Zeichen.
+  - LOG-Teil 933, nächster der 934.
