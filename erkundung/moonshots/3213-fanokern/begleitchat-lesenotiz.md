@@ -988,3 +988,19 @@ Vorher muss Folgendes gegengelesen sein:
 Weiterhin nicht neu gebaut sind die C₁₂-Programme `lift.cpp` und `tl_fast.cpp` (Front 9).
 
 `r-3213` und das Lagebild bleiben bis dahin unverändert.
+
+## Dot, Upload: `chatgpt-gegenlesung-13-3-pi-drei-null-null-eins.md` (22.12.2026)
+
+Gegenlesung von Opus' Ausschluss π′ = 3, (0,0,1). Das ZIP liegt unter `chatgpt-gegenlesung-13-3-pi-drei-null-null-eins/`, der Lauf in `begleitchat-lauf-gegenlesung-13-3-pi-drei-null-null-eins.txt`.
+
+**Urteil (übernommen):** trägt, ohne ergebnisändernde Lücke.
+- Anschluss, Lemma K, β₀ ≥ 5 und β₁, β₂ ≥ 8, Normalenpreis 11 und die Bilanz 23 > 22 tragen.
+- Präzisierungen:
+  - K1: Unsichtbare Zusatzvektoren werden je Farbe höchstens einmal gebraucht; die Korrektur gilt für N(Y₀).
+  - K2: α kann von der Darstellung abhängen. Geprüft wird, dass nicht beide Kollisionsfarben eine Darstellung mit α = 0 haben.
+- Der Normalenpreis 11 ist zusätzlich von Hand hergeleitet (9 ≤ 2 dim Ũ). Dots eigener Prüfer reproduziert das Minimum und genau 192 864 Minimaltupel, mit einem anderen Verfahren als Opus.
+- **K3 (neu, hergeleitet):** Die einzige Stelle, an der f₁ ≤ 1 eingeht, lässt sich durch die 59 (B-040) ersetzen. Bei α = 0 in beiden Farben verlieren D₁ und D₂ im Linienschnitt nach ⟨k⟩ je zwei Dimensionen. Daraus folgt ein binärer 58er-Quotient, Widerspruch zu 59. Dieser Zweig braucht damit weder die 60 noch die Punktdirektheit noch C₁₂.
+
+**Nachgerechnet (Begleitchat):** Die elf Originaldateien im ZIP sind mit `main` byte-gleich. Das Ergebnis von `run.sh` steht in der Lauf-Datei.
+
+**Einordnung:** Damit ist (0,0,1) gegengelesen. K3 ist neu und selbst nicht gegengelesen. Er entlastet diesen Zweig, ändert aber nichts an der Lage der übrigen Kette, die über PD und C₁₂ läuft. Offen bleibt die Gegenlesung von Dots π′ = 3 (Nebentupel, (1,1,1), (0,1,1)) und Astra §6. Den Auftrag dazu hat Opus.
