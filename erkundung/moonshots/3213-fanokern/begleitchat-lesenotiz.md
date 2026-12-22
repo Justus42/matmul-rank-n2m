@@ -765,3 +765,23 @@ Klasse 3 ist nicht erreicht.
 **Nachgerechnet (Begleitchat, Stichprobe).** Der Teil w = 7 in C und in Python stimmt, 0 Überlebende.
 
 **Einordnung.** Dots F5 überholt diesen Bericht für die Klassen 3 und 8 bis 10, wenn die Kette trägt. Er bleibt wertvoll als unabhängige Teilbestätigung (w = 7, w = 8). Er wird nicht weiterverfolgt, solange die Gegenlesung läuft.
+
+## Opus, Pull Request 1924: `gegenlesung-13-3-pi-vier-zaehlung.md` (22.12.2026)
+
+Antwort auf `auftrag-gegenlesung-13-3-pi-vier-zaehlung.md`. Opus hat eigene Programme geschrieben und Dots Code weder benutzt noch gelesen. Programme liegen unter `gegenlesung-13-3-pi-vier-zaehlung/`, der Lauf in `begleitchat-lauf-gegenlesung-13-3-pi-vier-zaehlung.txt`.
+
+**Urteil (übernommen).** Alle fünf Prüfpunkte tragen, **keine Lücke**.
+- **P1:** Ein Endzustand des DP muss mit höchstens w Stellen erreichbar sein, nicht mit β. Gemessen sind Tiefen bis 4 bei w ≥ 7, das trägt.
+- **P2:** Die Klassen 1 und 3 hängen an der Kanalschranke aus PV §3 (gegengelesen), und zwar je Kanal einzeln. Der Klassenquotient allein ließe dort je 76 Modelle stehen.
+- **Modellzahlen:** Alle stimmen mit eigenem Code überein (F5 §2, E13 §§2–3, K14 §3). Dazu kommen 550 Vergleiche über alle sechs Farbreihenfolgen und die Registerzuordnung in allen vier Registern.
+- **Robust:** Der Ausschluss hält auch ohne Kapazität (nur acht verschiedene Schlüssel) und ohne t = 0 als Eingang.
+- **Ergebnis:** Allein durch den Zählteil fallen die Klassen 1 bis 6, 8, 11, 12 und **14**. Klasse 14 braucht also den Normalenschluss aus K14 §§4–5 gar nicht. Den Strukturteil brauchen noch die Klassen 7, 9, 10 (4 + 4 + 256 Modelle) und der Rest von 13 (52 Modelle, Muster (2,1,0)).
+
+**Teil 2 (vermutet).**
+- V1: Der Normalenpunkt wird nur noch für die Reste von 9, 10 und 13 gebraucht.
+- V2: Die Reste von 9 und 10 liegen im Gleichheitsfall von Satz 4. Fables Slot-Normalform könnte sie ohne Auswertungsträger leeren.
+- V3: Zeilenweise gilt C ≥ 16 − κ₀. Damit fallen schon im Zählteil 244 von 283 Signaturen der Klasse 7, 349 von 412 der Klasse 9 und 168 von 362 der Klasse 13.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (38 s): alle acht Ausgaben gleich.
+
+**Einordnung.** Der Zählteil der Kette trägt. In `stand.yml` ist K14 jetzt als gegengelesen geführt. Die Klassen 7, 9, 10 und 13 warten auf die Gegenlesung des Strukturteils. V2 ist eine mögliche zweite, unabhängige Route für 9 und 10. Ob sie gebraucht wird, entscheidet die Strukturgegenlesung.

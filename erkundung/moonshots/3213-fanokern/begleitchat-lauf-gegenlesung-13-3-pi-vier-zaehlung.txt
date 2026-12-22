@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf von gegenlesung-13-3-pi-vier-zaehlung (22.12.2026, Cloud-Container)
+PYTHONSAFEPATH=1 PYTHONPATH=. ./run.sh: alle 8 Ausgaben identisch mit ref/, Rückgabecode 0, 38 s.

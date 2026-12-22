@@ -11350,3 +11350,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierzehnter Teil: Zählteil des Viererzweigs gegengelesen
+
+- **Abgelegt (Pull Request 1924):** Opus `erkundung/moonshots/3213-fanokern/gegenlesung-13-3-pi-vier-zaehlung.md`, mit eigenen Programmen. Der Zählteil trägt, keine Lücke, zwei Präzisierungen. Allein dadurch fallen die Klassen 1 bis 6, 8, 11, 12 und 14. Die Klassen 7, 9, 10 und der Rest von 13 brauchen den Strukturteil.
+- **Nachgerechnet:** `run.sh` der Gegenlesung, alle acht Ausgaben gleich.
+- **Zurück:** `gegenlesung-13-3-pi-vier-zaehlung`.
+- **Nachgeführt:** `erkundung/stand.yml` (K14 gegengelesen, Hinweise bei E13, K13, F5), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.

@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **913.**, der nächste der **914.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **914.**, der nächste der **915.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -390,3 +390,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 13:05:** Opus S1 (#1917) abgelegt: d = 1 leer, d = 2 offen (N1 bis N6; ungeprüft). Vergeben: Opus-Bestandsaufnahme der Werkzeuge über F₂ (Vorbild 14.12.). Laufend: Opus S2, Opus π′ = 3 Quotient, Opus Lean E₁₁, Dot Klasse-13-Schnitt. LOG-Teil 911, nächster der 912.
 - **22.12., 13:25:** Dot Klasse 13 leer (Klassen 11 bis 14 erledigt; 60 Zeilen bleiben; ungeprüft) abgelegt. Vergeben: Dot Schlüsselzählung auf Klassen 1 bis 10. Zielliste der Werkzeug-Bestandsaufnahme angepasst. Gebündelte Gegenlesung fällig, sobald S2 zurück ist: vier Dot-Berichte (Klasse 14, 11–13, 13-Schnitt, ggf. Fünferklassen) plus Opus S1/S2. LOG-Teil 912, nächster der 913.
 - **22.12., 13:45:** Dot F5: Klassen 1 bis 10 leer, damit π′ = 4 leer (Kette K14, E13, K13, F5 ungeprüft). Opus S2 (#1921) und die Bestandsaufnahme der Werkzeuge (#1922) abgelegt. Vergeben: zwei parallele Opus-Gegenlesungen zu π′ = 4 (Zählung, Struktur) und Dot π′ = 3, Nebentupel (0,1,1), (1,1,1). Laufend außerdem: Opus π′ = 3 (0,0,1), Opus Lean E₁₁. LOG-Teil 913, nächster der 914.
+- **22.12., 14:15:** Opus-Gegenlesung Zählteil π′ = 4 (#1924): trägt, keine Lücke; Klassen 1–6, 8, 11, 12, 14 fallen im Zählteil, K14 gegengelesen. Offen: Strukturgegenlesung (Klassen 7, 9, 10, 13). LOG-Teil 914, nächster der 915.
