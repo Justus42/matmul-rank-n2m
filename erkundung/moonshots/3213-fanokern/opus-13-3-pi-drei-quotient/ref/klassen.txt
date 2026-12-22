@@ -1,0 +1,55 @@
+cross maps: N^(c,c') o tau = id, Pi o tau = 0, m = 5..8
+HK m=5: E = B^E + A(x)W_c in all colours; (beta_c, w_c, slack) = [(3, 3, 0), (3, 3, 0), (4, 4, 0)]
+  model m=5 P=4 Q=5 R=2 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=5 Q=4 R=3 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=7 Q=3 R=4 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=6 Q=2 R=5 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=7 Q=2 R=1 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=1 Q=4 R=7 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=6 Q=2 R=5 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=6 Q=2 R=5 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=7 Q=3 R=4 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=7 Q=3 R=4 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=4 Q=5 R=2 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+  model m=5 P=2 Q=7 R=5 beta=10 beta_c=[3, 3, 4] dimE0=11 | c0: w=3 hatw=4 inv=0 cap=8 slack=0 ; c1: w=3 hatw=3 inv=1 cap=5 slack=1 ; c2: w=4 hatw=4 inv=1 cap=8 slack=1
+HK m=6: E = B^E + A(x)W_c in all colours; (beta_c, w_c, slack) = [(4, 4, 0), (4, 4, 0), (4, 4, 0)]
+  model m=6 P=6 Q=7 R=5 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=4 inv=0 cap=7 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=4 Q=5 R=7 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=5 inv=0 cap=10 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=2 Q=3 R=6 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=5 inv=0 cap=10 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=5 Q=4 R=6 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=5 inv=0 cap=10 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=4 Q=5 R=7 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=4 inv=0 cap=7 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=4 Q=2 R=7 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=5 inv=0 cap=10 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=3 Q=5 R=7 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=5 inv=0 cap=10 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=7 Q=1 R=3 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=4 inv=0 cap=7 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=2 Q=3 R=1 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=5 inv=0 cap=10 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=5 Q=4 R=6 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=4 inv=0 cap=7 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=7 Q=6 R=4 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=5 inv=0 cap=10 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+  model m=6 P=1 Q=7 R=5 beta=12 beta_c=[4, 4, 4] dimE0=13 | c0: w=4 hatw=5 inv=0 cap=10 slack=0 ; c1: w=4 hatw=4 inv=1 cap=7 slack=1 ; c2: w=4 hatw=4 inv=1 cap=7 slack=1
+HK m=7: E = B^E + A(x)W_c in all colours; (beta_c, w_c, slack) = [(4, 4, 0), (4, 4, 0), (6, 6, 0)]
+  model m=7 P=4 Q=7 R=7 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=5 inv=0 cap=9 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=6 Q=5 R=5 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=5 inv=0 cap=9 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=6 Q=5 R=2 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=5 inv=0 cap=9 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=5 Q=6 R=6 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=5 inv=0 cap=9 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=7 Q=1 R=6 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=5 inv=0 cap=9 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=1 Q=5 R=6 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=5 inv=0 cap=9 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=7 Q=3 R=3 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=6 inv=0 cap=12 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=7 Q=6 R=6 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=6 inv=0 cap=12 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=7 Q=4 R=6 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=5 inv=0 cap=9 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=2 Q=4 R=6 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=5 inv=0 cap=9 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=4 Q=5 R=5 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=6 inv=0 cap=12 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+  model m=7 P=1 Q=5 R=2 beta=14 beta_c=[4, 4, 6] dimE0=15 | c0: w=4 hatw=5 inv=0 cap=9 slack=0 ; c1: w=4 hatw=4 inv=1 cap=6 slack=1 ; c2: w=6 hatw=6 inv=1 cap=12 slack=1
+HK m=8: E = B^E + A(x)W_c in all colours; (beta_c, w_c, slack) = [(4, 4, 0), (4, 4, 0), (8, 7, 0)]
+  model m=8 P=5 Q=1 R=1 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=6 inv=0 cap=11 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=7 Q=3 R=3 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=6 inv=0 cap=11 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=4 Q=5 R=1 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=5 inv=0 cap=8 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=1 Q=5 R=5 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=6 inv=0 cap=11 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=5 Q=6 R=6 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=6 inv=0 cap=11 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=6 Q=2 R=2 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=6 inv=0 cap=11 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=5 Q=6 R=3 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=5 inv=0 cap=8 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=4 Q=7 R=7 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=6 inv=0 cap=11 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=6 Q=2 R=2 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=5 inv=0 cap=8 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=2 Q=1 R=1 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=6 inv=0 cap=11 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=5 Q=6 R=6 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=6 inv=0 cap=11 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+  model m=8 P=5 Q=7 R=6 beta=16 beta_c=[4, 4, 8] dimE0=17 | c0: w=4 hatw=5 inv=0 cap=8 slack=0 ; c1: w=4 hatw=4 inv=1 cap=5 slack=1 ; c2: w=7 hatw=7 inv=1 cap=14 slack=1
+planted (0,0,1)-shape models checked: 48, no violation
+ALL CHECKS PASSED

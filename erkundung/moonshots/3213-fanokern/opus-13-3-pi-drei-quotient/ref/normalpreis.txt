@@ -1,0 +1,22 @@
+example dim U = 11: P1:{} P2:{} P3:{} P4:{} P5:{1,} P6:{2,4,6,} P7:{2,5,7,}  (subspaces of M/alpha, alpha common)
+example dim U = 11: P1:{} P2:{} P3:{} P4:{} P5:{1,} P6:{2,4,6,} P7:{3,4,7,}  (subspaces of M/alpha, alpha common)
+example dim U = 11: P1:{} P2:{} P3:{} P4:{} P5:{1,} P6:{2,4,6,} P7:{3,5,6,}  (subspaces of M/alpha, alpha common)
+tuples: 268435456 (expected 268435456)
+formula dim U = sum dim N_P - dim cap N_P violated: 0
+full normal span, histogram of dim U:
+  dim U = 11 : 192864
+  dim U = 12 : 1902789
+  dim U = 13 : 8084433
+  dim U = 14 : 21518007
+  dim U = 15 : 39970903
+  dim U = 16 : 54204388
+  dim U = 17 : 54749905
+  dim U = 18 : 41507102
+  dim U = 19 : 23611875
+  dim U = 20 : 10011820
+  dim U = 21 : 3118381
+  dim U = 22 : 692566
+  dim U = 23 : 102165
+  dim U = 24 : 8044
+minimum dim U with full normal span: 11
+OK: dim U >= 11, attained
