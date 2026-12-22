@@ -1,0 +1,4 @@
+Begleitchat-Nachlauf von chatgpt-13-3-pi-vier-rest (22.12.2026, Cloud-Container)
+./run.sh (setzt PYTHONSAFEPATH=1 selbst): Alle 14 Referenzvergleiche stimmen, Rückgabecode 0, 71 s.
+PYTHONSAFEPATH=1 ./run-search.sh: gleich ref/slot7-new.out, Rückgabecode 0, 22 s.
+input.jsonl byte-gleich mit chatgpt-13-3-pi-vier-theta-zwei/ref/rest.jsonl

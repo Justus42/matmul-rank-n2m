@@ -1,0 +1,12 @@
+L1 lift residue (p+q)(x)x: 1024 cases ok
+L2 pair partners: 63 cases ok
+L3 contraction iso Lambda2A/Lambda2L = L: all 7 planes ok
+L4 extra output class <= 1 for all 67 subspaces U cap L(x)<a0,a1> (plane f=4), max 1
+L4 ok for all 7 planes
+L5 weights, 1/lambda sum, normal projection: 2000 random cases ok
+L6 billig, zweite in c    sum beta >= 22
+L6 billig, zweite in d    sum beta >= 22
+L6 voll, zweite in d      sum beta >= 22
+L6 voll, zweite in c      sum beta >= 22
+L6 all four rows give 22 > 21
+L7 2h+max(...)<=17 fails for proportional4 exactly when j>=11

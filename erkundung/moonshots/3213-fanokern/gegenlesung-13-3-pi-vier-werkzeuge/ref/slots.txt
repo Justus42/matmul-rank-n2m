@@ -1,0 +1,2 @@
+verschieden: 2304 Slottypen, 299536 Loesungen geprueft (Formel (1), Wahlunabhaengigkeit), 1648 zulaessige Nulllinks-Schluessel mit Restwert 0; Schluessel nach §5: 174
+gleich: 1536 Slottypen, 231552 Loesungen geprueft (Formel (1), Wahlunabhaengigkeit), 1152 zulaessige Nulllinks-Schluessel mit Restwert 0; Schluessel nach §5: 198

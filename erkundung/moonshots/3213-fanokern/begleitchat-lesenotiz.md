@@ -575,3 +575,29 @@ Antwort auf `auftrag-chatgpt-13-3-pi-vier-theta-zwei.md`. Bericht und Prüfer un
 **Zusammen mit dem Transfer.** Die zwei Zeilen, die Dot hier als „nächsten Prüfstein“ nennt ((8,12,(4,8,8)) und (8,13,(5,8,8))), hat der D'Ambrosio-Transfer schon geleert. Bei π′ = 4 bleiben 71 Zeilen.
 
 **Folge.** Dot `auftrag-chatgpt-13-3-pi-vier-rest.md` (die 71 Zeilen, beide Werkzeuge gemeinsam). Gegenlesung der Werkzeuge `auftrag-gegenlesung-13-3-pi-vier-werkzeuge.md` (Opus 5.5, Effort high), weil der Rest darauf aufbaut.
+
+## Opus, Pull Request 1908: `gegenlesung-13-3-pi-vier-werkzeuge.md` (22.12.2026)
+
+Auftrag `auftrag-gegenlesung-13-3-pi-vier-werkzeuge.md` (Opus 5.5, Effort high).
+
+**Ergebnis (übernommen).** Kein falscher Schritt, keine Lücke, die ein Ergebnis ändert; Präzisierungen P1 bis P8.
+- **θ = 1 bei π′ = 4 fällt** (Außengeradensatz und Falltabelle tragen). P1: Die reine Basis von B muss eine reine Basis von B_innen enthalten. Das ist erlaubt.
+- **Der Binärzweig bei max β_c ≤ 8 fällt.** Opus zählt unabhängig und großzügiger und kommt ebenfalls auf höchstens sechs Schlüssel bei acht nötigen.
+- **Die Acht-Slot-Bilanz trägt.** P7: Elemente von V mit verschwindender Projektion deckt Dots Begründung nicht ab. Opus zeigt, dass sie keinen Restwert tragen. Der Ausschluss der zwei Zeilen hängt damit nur am Volltest, den Opus reproduziert, aber nicht beurteilt hat.
+- **Teil 2 (vermutet):** (1) Aus P7 folgt eine Gleichheit V ∩ (A⊗W₀)³ = B₀, möglicherweise ein neuer Filter. (2) Der Außengeradensatz gilt vielleicht ohne κ₀-Schranke außer bei h = 4. (3) Kürzerer Beweis von PV §2 über das Kreuzblock-Argument.
+
+**Nachgerechnet (Begleitchat).** Sein `run.sh` (15 s): alle drei Vergleiche gleich.
+
+## Dot, Upload: `chatgpt-13-3-pi-vier-rest.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-pi-vier-rest.md`. Bericht und Prüfer unter `chatgpt-13-3-pi-vier-rest/`, Lauf in `begleitchat-lauf-13-3-pi-vier-rest.txt`.
+
+**Ergebnis (übernommen).**
+- Neue gemeinsame Ausgabeschnitte für zwei Farbquotienten (§2), ein Aggregationslemma g ≥ t + 1 für inaktive Ω (§3), ein kleiner Codeschnitt der Breite eins (§4.1) und ein Sieben-Slot-Modell mit einer Zusatzrichtung bei (6,7,8) (§5).
+- Bei (8,13,(7,7,7)) muss W₀ ∩ W₁ ∩ W₂ = 0 gelten. Restformen: 1 229 Trägerzählungen, bei (6,7,8) höchstens 1 403.
+- Eine konkrete Achter-Schlüsselmenge bei (6,7,8), die den gemeinsamen Slot-/Keiltest besteht, fällt im rohen linearen Lift (34 560 Datensätze, keine Ergänzung).
+- **Keine ganze Zeile fällt.** 71 Zeilen, 3 955 statt 3 963 Breitensignaturen.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (alle 14 Vergleiche gleich) und `run-search.sh` (gleich), Rückgabecode 0. `input.jsonl` ist byte-gleich mit `chatgpt-13-3-pi-vier-theta-zwei/ref/rest.jsonl`.
+
+**Einordnung.** Dots letzte drei Berichte zu π′ = 4 haben zusammen zwei Zeilen geleert. Die Werkzeuge greifen am Achterrand, nicht bei kleinem κ₀; die kleinste Zeile κ₀ = j = 0 ist unberührt. Darum ein Auftrag an Fable für einen einheitlichen Schluss (`auftrag-fable-13-3-rest.md`). Dot bekommt vorerst keinen weiteren Zeilenauftrag bei π′ = 4.

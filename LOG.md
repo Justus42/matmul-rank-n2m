@@ -11246,3 +11246,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierter Teil: Werkzeuge für π′ = 4 gegengelesen, Rest an Fable
+
+- **Abgelegt (Pull Request 1908, enthalten):** Opus `erkundung/moonshots/3213-fanokern/gegenlesung-13-3-pi-vier-werkzeuge.md`: θ = 1 fällt, Binärzweig bei max β_c ≤ 8 fällt, Acht-Slot-Bilanz trägt; Präzisierungen P1 bis P8.
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-vier-rest.md` mit Prüfer: neue gemeinsame Schnitte und Trägerreduktionen, keine Zeile fällt; 71 Zeilen bleiben.
+- **Nachgerechnet:** Opus' Stichproben, Dots `run.sh` und `run-search.sh`, alle gleich.
+- **Stufe 18:** Pull Request 1904 (S18-11 mit Nachtrag) vom Begleitchat geprüft: Fassung 4 ändert gegenüber Fassung 3 nur Abstract, I.3 und I.6 zur oberen Schranke; Nr. 5 wieder eingesetzt; Kürzungen gegen Nr. 1 bis 38 abgeglichen; Beschreibung 9 983 Zeichen, ASCII außer „Bläser“, längste Rolle 189, alle 35 Pfade vorhanden, nichts an `.lean`, Workflows oder Comparator gegen `9a61d1eb`, Bau grün. Bereit zum Merge an `stufe18`.
+- **Zurück:** `gegenlesung-13-3-pi-vier-werkzeuge`, `chatgpt-13-3-pi-vier-rest`.
+- **Vergeben:** Fable `fable-13-3-rest`.
+- **Nachgeführt:** `erkundung/stand.yml` (drei Ergebnisse zu π′ = 4 gegengelesen), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
