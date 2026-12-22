@@ -1,0 +1,4 @@
+Begleitchat-Nachlauf von chatgpt-13-3-pi-drei-null-eins-eins (22.12.2026, Cloud-Container)
+rows, models, priorbudget, priorshapes byte-gleich mit chatgpt-13-3-pi-drei-nebentupel/ref/ (final-0, contract-0, jointbudget, jointinput).
+PYTHONSAFEPATH=1 ./run.sh: alle 18 Referenzausgaben stimmen, Rückgabecode 0, 108 s.
+Stufen: 66 → 46 (skalar) → 33 (fehlende Farbe) → 27 → 3 Zeilen; 1464 Aufträge, 26 Quotienten in 23 Konfigurationen; Modelle 0, 1, 2, 3, 24, 28, 32, 36.

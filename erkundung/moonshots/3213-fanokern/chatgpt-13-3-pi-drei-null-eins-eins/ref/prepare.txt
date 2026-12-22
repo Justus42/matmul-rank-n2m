@@ -1,0 +1,25 @@
+model 0 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 11 cap 10 rows 66
+model 1 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 11 cap 10 rows 66
+model 2 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 11 cap 10 rows 66
+model 3 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 11 cap 10 rows 66
+model 5 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 8 cap 7 rows 2
+model 6 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 8 cap 7 rows 2
+model 8 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 8 cap 7 rows 2
+model 11 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 8 cap 7 rows 2
+model 12 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 7 cap 7 rows 2
+model 13 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 7 cap 7 rows 2
+model 14 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 7 cap 7 rows 2
+model 15 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 11} keys 7 cap 7 rows 2
+model 24 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 11 cap 10 rows 66
+model 26 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 8 cap 7 rows 2
+model 27 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 7 cap 7 rows 2
+model 28 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 11 cap 10 rows 66
+model 29 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 8 cap 7 rows 2
+model 31 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 7 cap 7 rows 2
+model 32 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 11 cap 10 rows 66
+model 33 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 8 cap 7 rows 2
+model 35 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 7 cap 7 rows 2
+model 36 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 11 cap 10 rows 66
+model 38 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 8 cap 7 rows 2
+model 39 minD 27 dims D_c [10, 10, 7] Z counts {3: 1, 4: 25} keys 7 cap 7 rows 2
+shapes {3: 8, 4: 138} model shapes 456 match previous

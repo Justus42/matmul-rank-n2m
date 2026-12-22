@@ -11390,3 +11390,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertachtzehnter Teil: Nebentupel (0,1,1) bis auf drei Zeilen, neues Lagebild
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei-null-eins-eins.md` mit Prüfer. 63 von 66 Zeilen fallen. Drei Zeilen eines Symmetrietyps bleiben.
+- **Abgelegt (Pull Request 1930):** Opus `erkundung/lage-n2m.md` neu, mit Stand nach m, Steigung, F₂-Abhängigkeitskette, Formaten, Fronten und Regeln.
+- **Nachgerechnet:** Dots `run.sh`; die Eingänge sind byte-gleich mit dem Vorbericht.
+- **Zurück:** `chatgpt-13-3-pi-drei-null-eins-eins`, `opus-lagebild`. In `stand.yml` als zurück nachgezogen: `s18-11-palomar-nacharbeit`, `s18-08-nacharbeit`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-drei-null-eins-eins-hebung`; Fable `fable-ersparnis-und-steigung` (bisher abgelegt, jetzt freigegeben).
+- **Nachgeführt:** `erkundung/stand.yml`, die Lesenotizen, die Übergabe und ein Hinweis in `LANDKARTE.md`.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.

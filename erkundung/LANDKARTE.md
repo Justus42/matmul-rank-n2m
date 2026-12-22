@@ -1,5 +1,7 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
+**Hinweis (22.12.2026):** Das aktuelle Lagebild steht in `erkundung/lage-n2m.md` (Stand 22.12.). Diese Landkarte bleibt als Archiv der Stränge.
+
 # Landkarte der Forschungsstränge (Stand 15.12.2026, vormittags; Nachträge 17.12. und 18.12.2026 unten)
 
 Diese Datei ordnet die Arbeit des Projekts nach Forschungssträngen. Sie setzt keinen Status und enthält keine neuen mathematischen Aussagen. Jeder Eintrag verweist auf seine Fundstelle. Maßgeblich bleiben `STATUS.md`, `pruefvermerke/` und die genannten Dateien. Wo diese Landkarte von einer Fundstelle abweicht, gilt die Fundstelle.
