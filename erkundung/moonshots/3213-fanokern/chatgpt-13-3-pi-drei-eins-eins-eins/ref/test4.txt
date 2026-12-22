@@ -1,0 +1,84 @@
+witness 2 4 13 24 35 Z 2 12 16 36 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 2 12 16 36 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 2 12 18 36 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 2 12 18 38 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 2 12 28 36 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 2 12 28 40 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 2 12 30 36 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 2 12 30 42 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 2 13 16 32 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 2 13 16 32 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 2 13 18 32 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 2 13 18 34 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 2 13 29 32 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 2 13 29 45 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 2 13 31 32 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 2 13 31 47 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 3 12 20 36 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 3 12 20 36 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 3 12 23 36 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 3 12 23 39 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 3 12 24 36 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 3 12 24 40 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 3 12 27 36 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 3 12 27 43 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 3 13 21 32 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 3 13 21 32 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 3 13 22 32 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 3 13 22 35 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 3 13 24 32 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 3 13 24 45 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 3 13 27 32 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 3 13 27 46 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 4 10 18 32 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 4 10 22 36 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 4 10 24 42 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 4 10 28 46 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 4 11 16 32 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 4 11 20 36 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 4 11 27 43 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 4 11 31 47 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 5 10 18 34 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 5 10 23 39 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 5 10 24 40 maps 0 0 0 D 29 norm 16 15
+witness 5 4 13 24 35 Z 5 10 29 45 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 5 11 16 35 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 5 11 21 38 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 5 11 27 40 maps 0 0 0 D 29 norm 16 15
+witness 6 4 13 24 35 Z 5 11 30 45 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 6 10 18 34 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 6 10 20 34 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 6 10 24 34 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 6 10 30 34 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 6 11 16 32 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 6 11 22 32 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 6 11 27 32 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 6 11 29 32 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 7 10 18 32 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 7 10 21 32 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 7 10 24 32 maps 0 0 0 D 29 norm 16 15
+witness 1 4 13 24 35 Z 7 10 31 32 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 7 11 16 35 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 7 11 23 35 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 7 11 27 35 maps 0 0 0 D 29 norm 16 15
+witness 2 4 13 24 35 Z 7 11 28 35 maps 0 0 0 D 29 norm 16 15
+model 0 d 4 total 18300 key 18300 in 11242 ip 7570 ic 5938 Ds 1536 full 18 norm 0 pass 0 best 13,24,36
+model 1 d 4 total 10524 key 5698 in 4228 ip 3244 ic 2304 Ds 466 full 86 norm 16 pass 16 best 13,24,35
+model 2 d 4 total 10524 key 5698 in 4228 ip 3244 ic 2304 Ds 466 full 86 norm 16 pass 16 best 13,24,35
+model 3 d 4 total 18300 key 18300 in 11242 ip 7570 ic 5938 Ds 1536 full 18 norm 0 pass 0 best 13,24,36
+model 4 d 4 total 18300 key 18300 in 11242 ip 7570 ic 5938 Ds 1536 full 18 norm 0 pass 0 best 13,24,36
+model 5 d 4 total 10524 key 5698 in 4228 ip 3244 ic 2304 Ds 466 full 86 norm 16 pass 16 best 13,24,35
+model 6 d 4 total 10524 key 5698 in 4228 ip 3244 ic 2304 Ds 466 full 86 norm 16 pass 16 best 13,24,35
+model 7 d 4 total 18300 key 18300 in 11242 ip 7570 ic 5938 Ds 1536 full 18 norm 0 pass 0 best 13,24,36
+model 8 d 4 total 73200 key 73200 in 44968 ip 30280 ic 23752 Ds 6144 full 72 norm 0 pass 0 best 13,24,36
+model 9 d 4 total 18300 key 18300 in 11242 ip 7570 ic 5938 Ds 1536 full 18 norm 0 pass 0 best 13,24,36
+model 10 d 4 total 5724 key 3634 in 2452 ip 1764 ic 1244 Ds 270 full 16 norm 0 pass 0 best 13,24,36
+model 11 d 4 total 52812 key 24508 in 17758 ip 13350 ic 8582 Ds 1548 full 226 norm 0 pass 0 best 13,24,36
+model 12 d 4 total 5724 key 3634 in 2452 ip 1764 ic 1244 Ds 270 full 16 norm 0 pass 0 best 13,24,36
+model 13 d 4 total 52812 key 24508 in 17758 ip 13350 ic 8582 Ds 1548 full 226 norm 0 pass 0 best 13,24,36
+model 14 d 4 total 40296 key 40296 in 25344 ip 17360 ic 13648 Ds 3540 full 36 norm 0 pass 0 best 13,24,36
+model 15 d 4 total 18300 key 18300 in 11242 ip 7570 ic 5938 Ds 1536 full 18 norm 0 pass 0 best 13,24,36
+model 16 d 4 total 19944 key 13268 in 8804 ip 6316 ic 4396 Ds 936 full 52 norm 0 pass 0 best 13,24,36
+model 17 d 4 total 19944 key 13268 in 8804 ip 6316 ic 4396 Ds 936 full 52 norm 0 pass 0 best 13,24,36
+model 18 d 4 total 40296 key 40296 in 25344 ip 17360 ic 13648 Ds 3540 full 36 norm 0 pass 0 best 13,24,36
+model 19 d 4 total 18300 key 18300 in 11242 ip 7570 ic 5938 Ds 1536 full 18 norm 0 pass 0 best 13,24,36

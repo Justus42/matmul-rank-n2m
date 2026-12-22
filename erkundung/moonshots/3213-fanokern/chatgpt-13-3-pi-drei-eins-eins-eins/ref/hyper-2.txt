@@ -1,0 +1,16 @@
+hyper 2 2 12 16 36 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 2 12 18 36 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 2 12 28 36 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 2 12 30 36 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 3 12 20 36 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 3 12 23 36 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 3 12 24 36 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 3 12 27 36 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 6 10 18 34 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 6 10 20 34 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 6 10 24 34 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 6 10 30 34 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 7 11 16 35 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 7 11 23 35 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 7 11 27 35 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
+hyper 2 7 11 28 35 total 8642496 key 731702 in 67882 ip 25064 ic 13968 ds 9400 norm 256 carrierzero 0 best 13,23,34
