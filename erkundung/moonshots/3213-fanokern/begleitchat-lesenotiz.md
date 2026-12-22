@@ -785,3 +785,48 @@ Antwort auf `auftrag-gegenlesung-13-3-pi-vier-zaehlung.md`. Opus hat eigene Prog
 **Nachgerechnet (Begleitchat).** `run.sh` (38 s): alle acht Ausgaben gleich.
 
 **Einordnung.** Der Zählteil der Kette trägt. In `stand.yml` ist K14 jetzt als gegengelesen geführt. Die Klassen 7, 9, 10 und 13 warten auf die Gegenlesung des Strukturteils. V2 ist eine mögliche zweite, unabhängige Route für 9 und 10. Ob sie gebraucht wird, entscheidet die Strukturgegenlesung.
+
+## Opus, Pull Request 1926: `gegenlesung-13-3-pi-vier-struktur.md` (22.12.2026)
+
+Antwort auf `auftrag-gegenlesung-13-3-pi-vier-struktur.md`. Opus hat eigene Programme geschrieben und Dots Code weder benutzt noch gelesen. Programme liegen unter `gegenlesung-13-3-pi-vier-struktur/`, der Lauf in `begleitchat-lauf-gegenlesung-13-3-pi-vier-struktur.txt`.
+
+**Urteil (übernommen).** **Keine Lücke.** Die Prüfpunkte 1–4, 6 und 7 tragen, 5 und 8 tragen mit Präzisierung.
+- **P1:** Die Linearkombination im Trägerlemma gilt für jede wirkliche Basis. Bei d = 1 ist das feste k nötig; die Vergröberung „k je Rolle“ würde in 24 von 28 Systemen scheitern.
+- **P2:** „Produktspann mindestens sechs“ folgt aus R(⟨3,2,1⟩) = 6. Ohne diesen Schritt blieben 480 Belegungen.
+- **P3:** K13 §5 braucht von E13 §4 nur die Labelunabhängigkeit. Ohne sie bliebe je Modell eine Achtermenge.
+- Alle Zahlen hat Opus mit eigenem Code wiedergefunden, auch beide Histogramme der 18-Bit-Normalform. Eine zweite, getrennt geschriebene Python-Fassung prüft jede 101. Form.
+- **Wo die Last liegt:**
+  - In F5 trägt die Untergrenze 21 aus der Direktheit. Ohne sie erreicht der gelockerte U-Test bei 80 640 Formen den Rang 33.
+  - Der strenge Test von K13 bleibt dagegen bei jeder Form unter 32.
+- **Ergebnis:** Unter Annahme des Zählteils fallen die Klassen 7, 9, 10, 13 und 14.
+
+**Zusammen mit `gegenlesung-13-3-pi-vier-zaehlung.md`** (#1924) ist damit die ganze Kette K14 → E13 → K13 → F5 gegengelesen. **Das Register von π′ = 4 ist leer.** In `stand.yml` sind die vier Ergebnisse als gegengelesen geführt. Den Status setzt Justus.
+
+**Teil 2 (vermutet), wichtig für π′ = 3:**
+- Der gelockerte U-Test trägt nur, wenn der Bildrang mindestens 21 ist. Bei einem Paket allein gäbe die Direktheit nur 19.
+- Bei einem Paket ist U nur bis auf U ↦ U + P festgelegt.
+- Bei u = 1 ist k_H = 12 nicht von selbst gesichert.
+- Der Einerquotient wird bei einem Paket enger.
+
+## Dot, Upload: `chatgpt-13-3-pi-drei-nebentupel.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-pi-drei-nebentupel.md`. Dot erreichte die Auftragsdatei noch nicht (HTTP 404), weil der Pull Request 1923 zu der Zeit nicht gemergt war. Er arbeitete nach dem Text im Chat, der mit der Datei übereinstimmt. Bericht und Prüfer liegen unter `chatgpt-13-3-pi-drei-nebentupel/`, der Lauf in `begleitchat-lauf-13-3-pi-drei-nebentupel.txt`.
+
+**Ergebnis (übernommen).**
+- **§1, Klassenraum für ein Paket mit Zusatzgenerator:** Die Klassen werden durch das Bit b und n₀, n₁, n₂ modulo E₀ beschrieben, mit dim E₀ = 23.
+- **§2, Farbspann:** Es gilt 3ŵ − β ≥ 16. In der fehlenden Y-Farbe gilt nur ≥ 15.
+- **§4.1, neuer Satz:** Bei vollständiger farbweiser Ausrichtung kann der Auswertungsrang nicht genau 3n − 1 sein. Das gilt allgemein, unabhängig von m und π′. Daraus folgen k_H = 12 und Kerngerade K auch bei u = 1, außerdem Rang neun der drei Konstanten.
+- **§5, ausgerichteter Binärzweig:** Er fällt in beiden Nebentupeln. Die Fano-Relationen werden gemeinsam gehalten. Der gesättigte Viererschnitt S ergibt dim E′ ≤ 24 < 27.
+- **§§6–7:** Von u = 0 fallen 100 der 140 Modelle über Auswertungsträger und Stift. Dabei gilt die Direktheit ΣD_c mit Rang 27, weil ein Paket und ein Zusatz-Y zusammen Σd_c = 5 ergeben.
+- **§8:** Die Fünferbild-Prüfung lässt 24 der restlichen 40 Modelle stehen.
+- **Rest:**
+  - (0,1,1), also u = 0: 66 Zeilen, 149 Signaturen;
+  - (1,1,1), also u = 1: 5 Zeilen, 8 Signaturen, alle mit κ₀ = 9.
+
+**Nachgerechnet (Begleitchat).** Der Eingang stimmt mit dem Register `chatgpt-13-3-pi-drei/refs/rest.jsonl` überein, eingeschränkt auf die beiden Tupel (111 Zeilen). Das Ergebnis des Laufs steht in der Lauf-Datei.
+
+**Einordnung.**
+- Der Satz §4.1 ist ein neues allgemeines Werkzeug und gehört ins Werkzeugblatt.
+- Dots Direktheit mit Rang 27 widerspricht Opus' Bedenken aus #1926, Teil 2 nicht. Opus rechnete mit einem Paket ohne Zusatzgenerator (Σ = 25). Dot hat bei u = 0 zusätzlich das einzelne Y. Bei der späteren Gegenlesung von π′ = 3 ist trotzdem Σd_c = 5 je Modell zu prüfen.
+- **Folgeauftrag an Dot:** der Rest von (1,1,1) (`auftrag-chatgpt-13-3-pi-drei-eins-eins-eins.md`).
+- Der Rest von (0,1,1) mit 66 Zeilen wartet, bis Opus' Zweig (0,0,1) zurück ist. Dann wird entschieden, ob Dot ihn übernimmt oder Fable einen neuen Ansatz bekommt.

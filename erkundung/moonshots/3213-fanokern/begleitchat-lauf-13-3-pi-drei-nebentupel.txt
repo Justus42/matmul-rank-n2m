@@ -1,0 +1,5 @@
+Begleitchat-Nachlauf von chatgpt-13-3-pi-drei-nebentupel (22.12.2026, Cloud-Container)
+input.jsonl: 111 Zeilen, gleich dem Register chatgpt-13-3-pi-drei/refs/rest.jsonl eingeschränkt auf (0,1,1), (1,1,1).
+PYTHONSAFEPATH=1 ./run.sh: alle neun Referenzausgaben stimmen, Rückgabecode 0, 277 s (teils parallel zu einem anderen Lauf).
+verify_witness.sh: lokale Masken-Referenz stimmt (u = 0: 80 Masken, 40 label-direkt; u = 1: 40 bzw. 20).
+Rest: u = 0 66 Zeilen, 149 Signaturen; u = 1 5 Zeilen, 8 Signaturen, alle κ₀ = 9.

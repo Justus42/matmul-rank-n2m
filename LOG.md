@@ -11359,3 +11359,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (K14 gegengelesen, Hinweise bei E13, K13, F5), Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfzehnter Teil: Viererzweig gegengelesen, Dreierzweig eingeengt
+
+- **Abgelegt (Pull Request 1926):** Opus `erkundung/moonshots/3213-fanokern/gegenlesung-13-3-pi-vier-struktur.md` mit eigenen Programmen. Der Strukturteil trägt, keine Lücke, drei Präzisierungen. Zusammen mit dem Zählteil ist die Kette zu π′ = 4 gegengelesen, und das Register von π′ = 4 ist leer.
+- **Abgelegt (Upload):** Dot `chatgpt-13-3-pi-drei-nebentupel.md` mit Prüfer. Bei π′ = 3 fällt der ausgerichtete Binärzweig in den Nebentupeln (0,1,1) und (1,1,1). Es bleiben 66 bzw. 5 Zeilen. Dazu kommt ein neuer allgemeiner Satz zum Auswertungsrang 3n − 1.
+- **Nachgerechnet:** beide `run.sh`; Dots Eingang gegen das Register abgeglichen.
+- **Zurück:** `gegenlesung-13-3-pi-vier-struktur`, `chatgpt-13-3-pi-drei-nebentupel`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-drei-eins-eins-eins`.
+- **Nachgeführt:** `erkundung/stand.yml` (E13, K13 und F5 als gegengelesen geführt), Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
