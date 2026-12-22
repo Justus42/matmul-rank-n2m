@@ -54,3 +54,31 @@ Prüfe danach mit einem Skript:
 - Eigener Zweig von `stufe18`, Pull Request an `stufe18`. Titel: `S18-11: Herkunft der oberen Schranke und Protokolle der Literaturwache im Eintrag` (ohne Ziffern außer der Auftragsnummer).
 - Commit mit `git commit -F <datei>`. Kein Force-Push.
 - Nichts einreichen. Die neue Einreichung macht Justus selbst, mit dem Kopf von `stufe18` nach dem Merge.
+
+## Nachtrag des Begleitchats (22.12.2026, nach Durchsicht von Pull Request 1904)
+
+Der Begleitchat hat Pull Request 1904 geprüft:
+- Die elf übernommenen Dateien sind byte-gleich mit `main`. Die Übernahme von `pruefer/zweitpruefung-s18/` ist richtig.
+- Alle 35 genannten Pfade sind vorhanden.
+- Beschreibung 9 985 Zeichen, längste Rolle 189 Zeichen.
+- Keine `.lean`-Datei, kein Workflow und keine Comparator-Konfiguration weicht von `9a61d1eb` ab. Der Bau ist grün.
+- Der Wortlaut zu Lacelle stimmt mit dem Feld `origin` überein.
+
+Zwei Folgefehler sind vor dem Merge zu beheben, auf demselben Zweig und im selben Pull Request:
+
+1. **Fassung 3 im Schnappschuss widerspricht dem neuen Text.** `eintragstext-a9-fassung3.md` liegt jetzt im eingereichten Stand. Ihr Abstract sagt weiter „its integer tables were computed here, not copied from their paper“, also genau den Satz, den Palomar beanstandet hat. `project.description` verweist für Einzelheiten auf ihren Abschnitt I.3. Lege deshalb `erkundung/stufe18/eintragstext-a9-fassung4.md` an:
+   - Inhalt ist Fassung 3. Geändert werden nur der Satz im Abstract, der Absatz zur oberen Schranke in I.3 und die Zeile zur oberen Schranke in I.6. Jede dieser Stellen bekommt denselben Inhalt wie die neue YAML, in der Schreibweise des Eintragstexts.
+   - Am Ende steht ein Abschnitt „Fassung 4“ mit diesen Änderungen und dem Grund (Palomars automatische Durchsicht vom 22.12.2026).
+   - Fassung 3 bleibt unverändert.
+   - `formalization.yaml` nennt danach Fassung 4 als maßgeblichen Text, in Kopfkommentar und `project.description`. Der Kopfkommentar spricht dann nicht mehr von einer Abweichung.
+2. **Eine Red-Team-Korrektur ist beim Kürzen verloren gegangen.** Nr. 5 in `erkundung/stufe18/redteam/antworten.md` hat in METHODS eingeführt, dass Yangs Schranke im Repo formalisiert ist und nicht vorausgesetzt wird. S18-11 hat das gestrichen. Die Notiz der Quelle Yang nennt nur Normalform und Lemmata. Setze das in kurzer Form wieder ein, etwa „Yang's bound (formalized here, not assumed)“. Kürze dafür an anderer Stelle.
+   - Gleiche danach jede Kürzung von S18-11 und dieses Nachtrags mit der Liste Nr. 1 bis 38 in `antworten.md` ab.
+   - Keine Kürzung darf eine dort als korrigiert oder übernommen geführte Stelle rückgängig machen.
+   - Nenne im Bericht je Kürzung die berührte Nummer, oder „keine“.
+
+Achte auf diese Folgestellen:
+- Der Satz in `OVERVIEW.md` zu S18-11 sagt bisher „add files outside `lean/` that `formalization.yaml` names, unchanged from `main`“.
+- Der Satz in `review.notes` sagt bisher „took over, unchanged from the branch main, files outside lean/“.
+- Beide müssen Fassung 4 als neue Datei nennen, die nicht von `main` stammt.
+
+Danach alle Prüfungen erneut: YAML lädt, `project.description` hat höchstens 10 000 Zeichen und ist ASCII außer „Bläser“, jede Rolle hat höchstens 200 Zeichen, alle genannten Pfade sind vorhanden, keine `.lean`-Datei, kein Workflow und keine Comparator-Konfiguration weicht von `9a61d1eb` ab. Ergänze den Bericht `lean/prosa/s18_11_palomar_nacharbeit.md` um einen Abschnitt „Nachtrag“. Kein Force-Push.

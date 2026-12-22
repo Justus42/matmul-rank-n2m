@@ -11219,3 +11219,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhunderterster Teil: Durchsicht der Nacharbeit zum A₉-Eintrag
+
+- **Stufe 18, Pull Request 1904 (S18-11, an `stufe18`) geprüft:** elf Dateien byte-gleich von `main` (dazu `pruefer/zweitpruefung-s18/`, vom Agenten zusätzlich gefunden), alle 35 genannten Pfade vorhanden, Beschreibung 9 985 Zeichen, längste Rolle 189, keine `.lean`-Datei, kein Workflow, keine Comparator-Konfiguration gegen `9a61d1eb` geändert, Bau grün, Wortlaut zu Lacelle passt zum Feld `origin`.
+- **Zwei Folgefehler:** (1) Die jetzt mitgelieferte Fassung 3 des Eintragstexts behält im Abstract den beanstandeten Satz, und die Beschreibung verweist auf sie; (2) beim Kürzen fiel die Red-Team-Korrektur Nr. 5 (Yangs Schranke formalisiert, nicht vorausgesetzt) weg.
+- **Vergeben:** Nachtrag zu `S18-11` im Auftrag (Fassung 4, Nr. 5 wieder einsetzen, Kürzungen gegen Nr. 1 bis 38 abgleichen), auf demselben Pull Request.
+- **Nachgeführt:** Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
