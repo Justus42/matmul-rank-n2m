@@ -1,0 +1,2 @@
+distinct points: max admissible keys with an outer key = 6 (outer keys 4 )
+equal points: configurations with a key outside <P,S>: none
