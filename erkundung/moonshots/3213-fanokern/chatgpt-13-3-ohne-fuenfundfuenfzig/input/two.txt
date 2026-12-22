@@ -1,0 +1,6 @@
+triple 111, quotient paths 769, spaces 58290633, cap 852537, rank11 0
+triple 011, quotient paths 759, spaces 55723302, cap 4342109, rank11 0
+triple 012, quotient paths 714, spaces 46439676, cap 4322771, rank11 0
+triple 112, quotient paths 763, spaces 56595546, cap 452484, rank11 0
+triple 123, quotient paths 814, spaces 68838351, cap 653405, rank11 0
+

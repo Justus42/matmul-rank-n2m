@@ -1,0 +1,10 @@
+P3 original rows Counter({3: 111, 4: 88}) weakened Counter({3: 112, 4: 89})
+new rows 2 [(3, 2, 2, (1, 1, 2), (0, 0, 0), 0, 4), (4, 2, 2, (1, 1, 2), (0, 0, 0), 0, 4)] removed 0 []
+width tuples changed 0
+P2 original rows 127 weakened 128
+new rows 1 [(2, 2, (1, 1, 2), (0, 0, 0), 0)] removed 0
+width tuples changed 0 []
+Caution: only numerical f replacement; inherited point-directness / e filters unchanged.
+P1 k 2 400 631 new 231
+[(2, 0, (1, 1, 2))]
+new point filtered 0

@@ -1,0 +1,4 @@
+Begleitchat-Nachlauf von chatgpt-13-3-ohne-fuenfundfuenfzig (22.12.2026, Cloud-Container)
+PYTHONSAFEPATH=1 ./run.sh: alle drei Referenzausgaben byte-gleich, Rückgabecode 0, 14 s.
+Eingangsprogramme unter input/ stimmen mit den Repo-Fassungen überein bis auf je einen zusätzlichen Zeilenumbruch am Dateiende (geprüft: quot.cpp, budget.py von π′ = 3).
+PV n = 2, v = 1: G = 11 288 Fälle, G = 12 144 Fälle, stets zwei Y-Matrizen im Linksraum; Register P1/P2/P3 mit f₁ = 2, f₂ = 4: nur Typ κ = 2, j = 2, r = (1,1,2) neu; lokaler P2S-Test {1: 10, 4: 10, 5: 54}.

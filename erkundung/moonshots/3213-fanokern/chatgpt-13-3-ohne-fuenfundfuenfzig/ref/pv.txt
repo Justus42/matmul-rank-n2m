@@ -1,0 +1,2 @@
+PV full projection cases, v=1, n=2; (Y groups rank, Omega groups rank, left relation rank, Y matrices in left span): {(9, 3, 2, 2): 144}
+G=11, rank 11: 288 G=12, rank 11: 144
