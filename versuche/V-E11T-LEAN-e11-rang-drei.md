@@ -1,0 +1,31 @@
+# V-E11T-LEAN: E₁₁ in Lean, Fall (11, 21), Rang drei – der nichtbinäre Nullpunkt ist geschlossen, der binäre offen
+
+- **Ziel (offen):** `Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11` in Lean, außerhalb der Stufen.
+  - Zehnter Abschnitt: der Fall Rang drei aus Astra §4, Abs. 8 und 9 (`erkundung/a10-a12/codex-astra-e11-c12-f2.md`).
+  - Eingang ist `E11Elf.rank_three`.
+  - Auftrag: `erkundung/char2-allgemein/auftrag-opus-lean-e11-rang-drei.md`. Bericht: `erkundung/char2-allgemein/opus-lean-e11-rang-drei.md`.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`, ungeprüft):** Paket `erkundung/char2-allgemein/lean/paket-e11-rang-drei/`, für jeden Grundkörper k mit 2 = 0.
+  - `scalar_of_quartic`: Aus aᵀB(a × a^[2]) = 0 als Polynom folgt, dass B skalar ist. Das gilt über jedem Körper.
+  - `rank_three_nonbinary_false`: Ein nichtbinärer gemeinsamer Nullpunkt x̃ × ỹ ist unmöglich, ohne Zusatzannahme. Die Summe Σ D_P ≤ 19 kommt aus zwei Sätzen:
+    - der kubischen Trennung (`sum_D_le_CY`);
+    - C_Y ⊆ K′_Y (`CY_le`, über ℓ = 0 und die Brent-Zerlegung).
+  - `rank_three_binary`, `rank_three_binary_point`: Bei Rang drei ist x̃ × ỹ ein Vielfaches ≠ 0 eines binären Punkts.
+  - `normal_columns`, `exists_omega_place`: die Unabhängigkeit der Normalenspalten in der Form, die der binäre Fall braucht.
+- **Umgangen, nicht gescheitert: Basiswahl „R = (X, Y, 0, 0)“ und „Basis der Ebene mit sechs Punkten in D_P“.**
+  - Stattdessen eine H-Basis mit b₀ = h_x und b₁ = h_y.
+  - Dazu ein Zählschluss über die lokalen Kerne: Σ dim K_P ≤ 9 gibt vier Punkte außerhalb einer Fano-Geraden mit K_P = F·rr_P (`count_quad`).
+  - Skalarität aus vier Punkten in allgemeiner Lage (`scalar_of_quad`).
+- **Zuerst als Annahme, dann hergeleitet: Σ_P D_P ≤ 19.** `rank_three_nonbinary` trägt sie noch als Hypothese. Die kubische Trennung (je Punkt ein Produkt dreier Fano-Geraden, `cub_bpt`) und `CY_le` beseitigen sie. Astras dΩ = 1 braucht man dafür nicht ausdrücklich.
+- **Woran es hängt: am binären Nullpunkt (Astra §4 Abs. 8).**
+  - Es fehlt ein lokales Modell an Ω-Stellen. Gemeint ist (ã × b̃)(t) als Vielfaches der binären Normalen der Rohgeraden und der linke Wert A linear in den inneren Variablen. In den Paketen steht davon nur die Y-Seite (`E11Rahmen.crossT_on_Y`).
+  - Danach fehlen Schritt 2(b) oder ein Ersatz („Urbild genau zweidimensional“, dann x, y über k) und der Teilerschluss c = 0 für die Form c A (A|_{d⊥})ᵀ.
+  - Grund des Endes: Ich habe fünf von zwölf Rechenblöcken verbraucht. Das Ω-Modell ist neue Infrastruktur und passte nicht mehr sinnvoll in diesen Auftrag. Ein mathematisches Hindernis habe ich nicht gefunden.
+- **Was hilft (hergeleitet):**
+  - Polynomidentitäten in `MvPolynomial (Fin 3) K` auf Geraden (1, X, 0), (1, 1, X), … in K[X] auswerten. Lineare Polynome lassen sich dort direkt ablesen (`lin_zero`), statt `coeff` über Monome zu führen.
+  - Die Brent-Zerlegung `decomp_Kprime_sup_span` zusammen mit `Slope.Brent.ell_eq` gibt C_Y ⊆ K′_Y ohne neue Dimensionsrechnung.
+  - Disjunkt getragene Teilräume: `Submodule.pi` mit einem Hand-`LinearEquiv` nach `∀ i, W i` und der Summenabbildung (`sum_le_of_disj`).
+- **Technisches:**
+  - `simp_all` mit Quotienten-Hypothesen (`v 1 / v 0 = 0`) läuft in die Rekursionsgrenze. Stattdessen gezieltes `simp […, r1, r2, mul_comm]`.
+  - `Submodule.span_induction` mitten in einem Beweis zieht abhängige Hypothesen ins Motiv. Abhilfe: vorher ein eigenes `have : ∀ w ∈ span …`.
+  - Eine alte Kopie unter `lean/YangBounds/` lässt `stage` scheitern.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-rang-drei`, 22.12.2026.
