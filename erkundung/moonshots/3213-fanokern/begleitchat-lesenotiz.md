@@ -830,3 +830,22 @@ Antwort auf `auftrag-chatgpt-13-3-pi-drei-nebentupel.md`. Dot erreichte die Auft
 - Dots Direktheit mit Rang 27 widerspricht Opus' Bedenken aus #1926, Teil 2 nicht. Opus rechnete mit einem Paket ohne Zusatzgenerator (Σ = 25). Dot hat bei u = 0 zusätzlich das einzelne Y. Bei der späteren Gegenlesung von π′ = 3 ist trotzdem Σd_c = 5 je Modell zu prüfen.
 - **Folgeauftrag an Dot:** der Rest von (1,1,1) (`auftrag-chatgpt-13-3-pi-drei-eins-eins-eins.md`).
 - Der Rest von (0,1,1) mit 66 Zeilen wartet, bis Opus' Zweig (0,0,1) zurück ist. Dann wird entschieden, ob Dot ihn übernimmt oder Fable einen neuen Ansatz bekommt.
+
+## Dot, Upload: `chatgpt-13-3-pi-drei-eins-eins-eins.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-pi-drei-eins-eins-eins.md`. Bericht und Prüfer liegen unter `chatgpt-13-3-pi-drei-eins-eins-eins/`, der Lauf in `begleitchat-lauf-13-3-pi-drei-eins-eins-eins.txt`.
+
+**Ergebnis (übernommen). Das Nebentupel (1,1,1) bei π′ = 3 ist leer:** 5 Zeilen, 8 Signaturen, 20 Modelle.
+- **Warnung (b):** Der Rang neun der drei Konstanten folgt aus dem Satz zur Kodimension eins (N3 §4.1). k_H = 12 wird dafür nicht vorausgesetzt. Es gilt 2 ≤ dim Z ≤ 4.
+- **Warnung (a):** Σ dim D_c ist 27 oder 28. Für dim D^E gilt die Untergrenze L_D = 23 + Rang der beweglichen Keile, also 27 oder 28. Im Bild ergibt das Rang ≥ 21, auch bei dim Z = 2. Der gelockerte U-Test von π′ = 4 wird nicht benutzt.
+- **Fünfertest:** Er koppelt den Schlüsseltest, das Inaktivenbudget (IN, IP, IC), die Farbhüllen, den vollen Kreuzspann und Norm plus b in derselben Bildform. Übrig bleiben 64 Bildformen in vier Modellen, alle mit dim Z = 4 und ker J = 0. Erst dort ist k_H = 12 erzwungen.
+- **Neuer Hebel (§5):** ein Funktional f mit f(D^E) = 0 und f ≠ 0 auf ker Ψ. Dazu kommen zwei Punktträger U_c ⊗ J(v_c) ∈ B_c^E, die f töten muss. Die vollständige Normalform hat 553 Mio. Kandidaten.
+  - Ohne die Punktträger bleiben 16 384 Formen.
+  - Mit beiden Punktträgern bleibt keine.
+  - Ein zweiter, gelockerter Lauf zieht die Punktträger vor und lässt den Farbhüllenfilter weg. Auch er endet bei 0.
+
+**Nachgerechnet (Begleitchat).** Die Eingänge sind byte-gleich mit `chatgpt-13-3-pi-drei-nebentupel/ref/final/final-1.jsonl` und `pencilout/contract-1.jsonl`. Das Ergebnis des Laufs steht in der Lauf-Datei.
+
+**Einordnung.** Bei π′ = 3 bleiben damit (0,1,1) mit 66 Zeilen und (0,0,1) bei Opus. Der Annullator-Hebel ist neu und rechnerisch schwer: über 500 Mio. Formen. Er gehört in die spätere Gegenlesung von π′ = 3, mit eigener Nachrechnung.
+
+Folgeauftrag an Dot: der Rest von (0,1,1) (`auftrag-chatgpt-13-3-pi-drei-null-eins-eins.md`). Ursprünglich wollte ich die Rückkehr von Opus' Zweig (0,0,1) abwarten. Der neue Hebel passt aber unmittelbar auf die 24 Bildtypen von (0,1,1). Fable bleibt in Reserve, falls Dot dort hängen bleibt.

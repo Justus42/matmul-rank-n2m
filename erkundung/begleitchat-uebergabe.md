@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **915.**, der nächste der **916.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **916.**, der nächste der **917.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -393,3 +393,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 14:15:** Opus-Gegenlesung Zählteil π′ = 4 (#1924): trägt, keine Lücke; Klassen 1–6, 8, 11, 12, 14 fallen im Zählteil, K14 gegengelesen. Offen: Strukturgegenlesung (Klassen 7, 9, 10, 13). LOG-Teil 914, nächster der 915.
 - **22.12., 14:40:** Opus-Strukturgegenlesung π′ = 4 (#1926) trägt. Damit ist die π′ = 4-Kette ganz gegengelesen, das Register ist leer (Status bei Justus). Dot π′ = 3, Nebentupel: der Binärzweig fällt; Rest (0,1,1) 66 Zeilen, (1,1,1) 5 Zeilen. Vergeben: Dot (1,1,1). Laufend: Opus π′ = 3 (0,0,1), Opus Lean E₁₁. LOG-Teil 915, nächster der 916.
 - **Hinweis zur Reihenfolge:** Aufträge erst verteilen, wenn der PR mit der Auftragsdatei gemergt ist. Dot bekam am 22.12. ein 404 auf eine noch ungemergte Datei.
+- **22.12., 15:05:** Dot π′ = 3, (1,1,1) leer (Annullator plus Punktträger; ungeprüft). Vergeben: Dot (0,1,1), 66 Zeilen. Laufend: Opus π′ = 3 (0,0,1), Opus Lean E₁₁. Gegenlesung von π′ = 3 gebündelt, wenn alle drei Nebentupel zurück sind. LOG-Teil 916, nächster der 917.

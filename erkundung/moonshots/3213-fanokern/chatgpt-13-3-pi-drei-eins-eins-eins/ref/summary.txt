@@ -1,0 +1,11 @@
+joint 2 {'total': 65229900, 'key': 1202226, 'in': 2856, 'ip': 2856, 'ic': 104, 'Ds': 104, 'full': 6, 'norm': 0, 'pass': 0}
+joint 3 {'total': 8982690, 'key': 5708170, 'in': 241436, 'ip': 80642, 'ic': 14315, 'Ds': 14315, 'full': 80, 'norm': 0, 'pass': 0}
+joint 4 {'total': 480948, 'key': 387504, 'in': 249290, 'ip': 173826, 'ic': 130274, 'Ds': 31348, 'full': 1202, 'norm': 64, 'pass': 64}
+hyper shapes 64 {'total': 553119744, 'key': 46828928, 'in': 4344448, 'ip': 1604096, 'ic': 893952, 'ds': 601600, 'norm': 16384, 'carrierzero': 0} surviving forms 0
+early shapes 64 {'total': 138276864, 'key': 16199040, 'in': 2123776, 'ip': 919936, 'ic': 587392, 'ds': 587392, 'norm': 0, 'carrierzero': 0} surviving forms 0
+row 12 21 [5, 8, 8] remaining signatures 0
+row 12 21 [6, 7, 8] remaining signatures 0
+row 12 21 [7, 7, 7] remaining signatures 0
+row 13 22 [6, 8, 8] remaining signatures 0
+row 13 22 [7, 7, 8] remaining signatures 0
+Rest: 0 rows, 0 signatures, 0 models

@@ -1,0 +1,10 @@
+model 1 d 2 total 6522990 key 98172 in 321 ip 321 ic 5 Ds 5 full 0 norm 0 pass 0 best 13,24,31
+model 2 d 2 total 6522990 key 98172 in 321 ip 321 ic 5 Ds 5 full 0 norm 0 pass 0 best 13,24,31
+model 5 d 2 total 6522990 key 98172 in 321 ip 321 ic 5 Ds 5 full 0 norm 0 pass 0 best 13,24,31
+model 6 d 2 total 6522990 key 98172 in 321 ip 321 ic 5 Ds 5 full 0 norm 0 pass 0 best 13,24,31
+model 10 d 2 total 6522990 key 134923 in 262 ip 262 ic 14 Ds 14 full 1 norm 0 pass 0 best 13,24,32
+model 11 d 2 total 6522990 key 134923 in 262 ip 262 ic 14 Ds 14 full 1 norm 0 pass 0 best 13,24,32
+model 12 d 2 total 6522990 key 134923 in 262 ip 262 ic 14 Ds 14 full 1 norm 0 pass 0 best 13,24,32
+model 13 d 2 total 6522990 key 134923 in 262 ip 262 ic 14 Ds 14 full 1 norm 0 pass 0 best 13,24,32
+model 16 d 2 total 6522990 key 134923 in 262 ip 262 ic 14 Ds 14 full 1 norm 0 pass 0 best 13,24,32
+model 17 d 2 total 6522990 key 134923 in 262 ip 262 ic 14 Ds 14 full 1 norm 0 pass 0 best 13,24,32

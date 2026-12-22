@@ -11370,3 +11370,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml` (E13, K13 und F5 als gegengelesen geführt), Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechzehnter Teil: Nebentupel (1,1,1) leer
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei-eins-eins-eins.md` mit Prüfer. Bei π′ = 3 ist das Nebentupel (1,1,1) leer. Neu ist dafür ein gemeinsamer Annullator mit zwei Punktträgern.
+- **Nachgerechnet:** Dots `run.sh`; die Eingänge sind byte-gleich mit dem Vorbericht.
+- **Zurück:** `chatgpt-13-3-pi-drei-eins-eins-eins`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-drei-null-eins-eins`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.

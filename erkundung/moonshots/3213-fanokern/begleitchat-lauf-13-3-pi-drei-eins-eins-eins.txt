@@ -1,0 +1,5 @@
+Begleitchat-Nachlauf von chatgpt-13-3-pi-drei-eins-eins-eins (22.12.2026, Cloud-Container)
+rows.jsonl und models.jsonl byte-gleich mit chatgpt-13-3-pi-drei-nebentupel/ref/final/final-1.jsonl bzw. pencilout/contract-1.jsonl.
+PYTHONSAFEPATH=1 ./run.sh: alle 17 Referenzausgaben stimmen, Rückgabecode 0, 110 s.
+Fünfertest: 64 Bildformen (d = 4); f-Test: 553119744 Formen, 16384 nach Rang 17, 0 mit beiden Punktträgern; gelockerter Lauf ebenfalls 0.
+Rest: 0 Zeilen, 0 Signaturen, 0 Modelle.

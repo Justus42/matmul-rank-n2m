@@ -1,0 +1,16 @@
+hyper 6 2 12 16 36 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 2 12 18 38 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 2 12 28 40 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 2 12 30 42 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 3 13 21 32 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 3 13 22 35 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 3 13 24 45 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 3 13 27 46 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 4 10 18 32 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 4 10 22 36 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 4 10 24 42 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 4 10 28 46 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 5 11 16 35 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 5 11 21 38 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 5 11 27 40 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
+hyper 6 5 11 30 45 total 2160576 key 253110 in 33184 ip 14374 ic 9178 ds 9178 norm 0 carrierzero 0 best 13,23,34
