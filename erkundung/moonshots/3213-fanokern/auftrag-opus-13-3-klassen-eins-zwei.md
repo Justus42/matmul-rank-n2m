@@ -26,3 +26,5 @@ Fables Schritt S1 (§7): **Klassen 1 und 2, β = (5, 5, 11) mit w = 10 bzw. 11.*
 - Gescheiterte Ansätze nach `versuche/`.
 - Jeder Rechenblock dauert höchstens 30 Minuten.
 - Eigener Zweig, Pull Request an `main`, Titel mit der Auftragsnummer, ohne Ziffern und Zahlwörter. Am Ende: Verbrauch (Agenten, Dauer, keine Fremdmodell-Anfragen).
+
+**Nachtrag (22.12.2026, 12:00):** Fables Sätze sind gegengelesen (`gegenlesung-fable-13-3-rest.md`, trägt, Präzisierungen P1 bis P5). Opus' Teil 2, V2 (vermutet) gibt dir einen Vorfilter aus Satz U. Sei d = dim(Ŵ₀ ∩ Ŵ₁) für die beiden Fünferfarben und k = dim(D₂ ∩ A ⊗ Ŵ₁). Dann gilt **d + k ≤ 2** und d ≥ 1, ebenso mit vertauschten Fünferfarben. Die beiden Hüllen schneiden sich also in Dimension 1 oder 2. Prüfe den Filter, bevor du ihn benutzt.
