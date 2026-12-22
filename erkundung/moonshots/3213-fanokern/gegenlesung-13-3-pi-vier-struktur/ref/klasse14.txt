@@ -1,0 +1,25 @@
+class 14: beta = w = (7,7,7)
+package points distinct: t=1 colour models 16, t=2 colour models 1
+  pattern (1, 1, 1): max active keys 10
+  pattern (1, 1, 2): max active keys 5
+  pattern (1, 2, 1): max active keys 5
+  pattern (1, 2, 2): max active keys 2
+  pattern (2, 1, 1): max active keys 5
+  pattern (2, 1, 2): max active keys 2
+  pattern (2, 2, 1): max active keys 2
+  pattern (2, 2, 2): max active keys 0
+  (1,1,1): triples 4096, >= 8 keys 744, quotient ranks >= 2: 324
+  (1,1,1): dim N among >= 8 keys: {1: 324, 2: 396, 3: 24}
+  (1,1,1): dim N after quotient filter: {1: 324}
+package points equal: t=1 colour models 21, t=2 colour models 1
+  pattern (1, 1, 1): max active keys 9
+  pattern (1, 1, 2): max active keys 5
+  pattern (1, 2, 1): max active keys 5
+  pattern (1, 2, 2): max active keys 2
+  pattern (2, 1, 1): max active keys 5
+  pattern (2, 1, 2): max active keys 2
+  pattern (2, 2, 1): max active keys 2
+  pattern (2, 2, 2): max active keys 0
+  (1,1,1): triples 9261, >= 8 keys 1926, quotient ranks >= 2: 1296
+  (1,1,1): dim N among >= 8 keys: {1: 1296, 2: 630}
+  (1,1,1): dim N after quotient filter: {1: 1296}

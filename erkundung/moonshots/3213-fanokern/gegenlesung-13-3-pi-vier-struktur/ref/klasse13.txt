@@ -1,0 +1,5 @@
+distinct: t=0 closure states 104, admissible 88; t=1 models 16; t=2 models 1
+  (2,1,0): models 1408, >= 8 keys 120, dim N: {0: 32, 1: 68, 2: 20}
+equal: t=0 closure states 137, admissible 115; t=1 models 21; t=2 models 1
+  (2,1,0): models 2415, >= 8 keys 252, dim N: {1: 252}
+dim N = 2 models: 20; identical to the 20 E13 models: True

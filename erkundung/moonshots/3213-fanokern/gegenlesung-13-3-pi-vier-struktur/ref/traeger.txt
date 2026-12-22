@@ -1,0 +1,14 @@
+carrier systems, as in F5: solved 348 of 348
+carrier systems, union over k (not needed): solved 4 of 28
+  unsolved: m4/c1/D=1 m4/c1/D=2 m4/c1/D=4 m4/c1/D=5 m4/c1/D=6 m4/c1/D=7 m5/c1/D=1 m5/c1/D=2 m5/c1/D=4 m5/c1/D=5 m5/c1/D=6 m5/c1/D=7 m6/c1/D=1 m6/c1/D=2 m6/c1/D=4 m6/c1/D=5 m6/c1/D=6 m6/c1/D=7 m7/c1/D=1 m7/c1/D=2 m7/c1/D=4 m7/c1/D=5 m7/c1/D=6 m7/c1/D=7
+first instance per (class, t, colour):
+  class 7 t (2, 1, 0) colour 1 model 0 U=4 d=0: 11 roles, solution space dim 12, v = u(10,2) + u(01,1) + u(11,1) + u(11,2) + u(11,3) + u(11,4) + u(11,5) + u(11,6) + u(11,7) + y
+  class 7 t (2, 1, 0) colour 2 model 0 U=4 d=0: 3 roles, solution space dim 3, v = u(11,4)
+  class 9 t (2, 1, 0) colour 1 model 4 U=4 D=1 k=0: 29 roles, solution space dim 28, v = u(10,2) + u(10+x,2) + u(01,1) + u(01+x,1) + u(11,1) + u(11,2) + u(11,3) + u(11,4) + u(11,5) + u(11,6) + u(11,7) + u(11+x,1) + u(11+x,2) + u(11+x,3) + u(11+x,4) + u(11+x,5) + u(11+x,6) + u(11+x,7) + y
+  class 9 t (2, 1, 0) colour 2 model 4 U=4 d=0: 3 roles, solution space dim 3, v = u(11,4)
+  class 10 t (2, 0, 0) colour 1 model 8 U=4 d=0: 3 roles, solution space dim 3, v = u(11,4)
+  class 10 t (2, 0, 0) colour 2 model 8 U=4 d=0: 3 roles, solution space dim 3, v = u(11,4)
+  class 10 t (2, 0, 1) colour 1 model 140 U=4 d=0: 3 roles, solution space dim 3, v = u(11,4)
+  class 10 t (2, 0, 1) colour 2 model 140 U=4 d=0: 11 roles, solution space dim 12, v = u(10,2) + u(01,1) + u(11,1) + u(11,2) + u(11,3) + u(11,4) + u(11,5) + u(11,6) + u(11,7) + y
+  class 10 t (2, 1, 0) colour 1 model 144 U=4 d=0: 11 roles, solution space dim 12, v = u(10,2) + u(01,1) + u(11,1) + u(11,2) + u(11,3) + u(11,4) + u(11,5) + u(11,6) + u(11,7) + y
+  class 10 t (2, 1, 0) colour 2 model 144 U=4 d=0: 3 roles, solution space dim 3, v = u(11,4)
