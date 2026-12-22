@@ -1,0 +1,14 @@
+1 keys>=8 336 and zq 76 and cross 0 and cross+outer 0
+2 keys>=8 0 and zq 0 and cross 0 and cross+outer 0
+3 keys>=8 336 and zq 76 and cross 0 and cross+outer 0
+4 keys>=8 0 and zq 0 and cross 0 and cross+outer 0
+5 keys>=8 0 and zq 0 and cross 0 and cross+outer 0
+6 keys>=8 622 and zq 0 and cross 0 and cross+outer 0
+7 keys>=8 372 and zq 52 and cross 4 and cross+outer 4
+8 keys>=8 0 and zq 0 and cross 0 and cross+outer 0
+9 keys>=8 9492 and zq 1548 and cross 4 and cross+outer 4
+10 keys>=8 14588 and zq 6176 and cross 256 and cross+outer 256
+11 keys>=8 0 and zq 0 and cross 0 and cross+outer 0
+12 keys>=8 0 and zq 0 and cross 0 and cross+outer 0
+13 keys>=8 372 and zq 372 and cross 53 and cross+outer 52
+14 keys>=8 2670 and zq 1620 and cross 6 and cross+outer 0

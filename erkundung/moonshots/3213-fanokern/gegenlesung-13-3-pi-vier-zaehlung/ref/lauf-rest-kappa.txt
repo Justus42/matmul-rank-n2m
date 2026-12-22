@@ -1,0 +1,8 @@
+7 survivors by (t, pc, C): {((2, 1, 0), 'diff', 9): 4} max C 9
+9 survivors by (t, pc, C): {((2, 1, 0), 'diff', 9): 4} max C 9
+10 survivors by (t, pc, C): {((2, 0, 0), 'diff', 8): 48, ((2, 0, 0), 'diff', 9): 8, ((2, 0, 0), 'diff', 11): 40, ((2, 0, 0), 'diff', 12): 112, ((2, 0, 0), 'diff', 13): 24, ((2, 0, 0), 'diff', 16): 8, ((2, 0, 0), 'diff', 17): 4, ((2, 0, 0), 'diff', 18): 4, ((2, 0, 1), 'diff', 9): 4, ((2, 1, 0), 'diff', 9): 4} max C 18
+13 survivors by (t, pc, C): {((2, 1, 0), 'diff', 8): 8, ((2, 1, 0), 'diff', 9): 36, ((2, 1, 0), 'diff', 10): 8} max C 10
+7 register signatures 283 with 16 - kappa0 > max C: 244 remain 39
+9 register signatures 412 with 16 - kappa0 > max C: 349 remain 63
+10 register signatures 142 with 16 - kappa0 > max C: 0 remain 142
+13 register signatures 362 with 16 - kappa0 > max C: 168 remain 194

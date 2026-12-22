@@ -1,0 +1,3 @@
+colour orders compared: 550 mismatches: 0
+one relation diff DP 16 formula 16 equal True
+one relation same DP 21 formula 21 equal True

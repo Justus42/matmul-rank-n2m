@@ -1,0 +1,132 @@
+== t column versus budget e_c >= 0 (differences only)
+   (1, 2, (11, 10), 'budget', (0, 1, 2), 'table', (0,))
+   (2, 2, (11, 11), 'budget', (0, 1, 2), 'table', (0,))
+   (3, 2, (10, 9), 'budget', (0, 1, 2), 'table', (0,))
+   (4, 2, (10, 10), 'budget', (0, 1, 2), 'table', (0,))
+== per class, pattern, package points
+cls t pc models maxkeys maxC keys>=8 C>=8 cross cross+outer +zq +normal>=2
+1 220 diff 701 10 10 102 92 0 0 0 0
+1 220 same 886 10 10 234 144 0 0 0 0
+2 220 diff 88 6 6 0 0 0 0 0 0
+2 220 same 115 6 4 0 0 0 0 0 0
+3 220 diff 701 10 10 102 92 0 0 0 0
+3 220 same 886 10 10 234 144 0 0 0 0
+4 220 diff 88 6 6 0 0 0 0 0 0
+4 220 same 115 6 4 0 0 0 0 0 0
+5 220 diff 88 6 6 0 0 0 0 0 0
+5 220 same 115 6 4 0 0 0 0 0 0
+5 221 diff 16 2 2 0 0 0 0 0 0
+5 221 same 21 2 2 0 0 0 0 0 0
+5 222 diff 1 0 0 0 0 0 0 0 0
+5 222 same 1 0 0 0 0 0 0 0 0
+6 211 diff 864 11 10 226 176 0 0 0 0
+6 211 same 1638 11 10 396 324 0 0 0 0
+6 212 diff 16 2 2 0 0 0 0 0 0
+6 212 same 21 2 2 0 0 0 0 0 0
+6 221 diff 54 6 6 0 0 0 0 0 0
+6 221 same 78 6 6 0 0 0 0 0 0
+6 222 diff 1 0 0 0 0 0 0 0 0
+6 222 same 1 0 0 0 0 0 0 0 0
+7 210 diff 1408 11 10 120 52 4 4 4 4
+7 210 same 2415 11 7 252 0 0 0 0 0
+7 211 diff 256 5 5 0 0 0 0 0 0
+7 211 same 441 5 5 0 0 0 0 0 0
+7 212 diff 16 2 2 0 0 0 0 0 0
+7 212 same 21 2 2 0 0 0 0 0 0
+7 220 diff 88 6 6 0 0 0 0 0 0
+7 220 same 115 6 4 0 0 0 0 0 0
+7 221 diff 16 2 2 0 0 0 0 0 0
+7 221 same 21 2 2 0 0 0 0 0 0
+7 222 diff 1 0 0 0 0 0 0 0 0
+7 222 same 1 0 0 0 0 0 0 0 0
+8 220 diff 88 6 6 0 0 0 0 0 0
+8 220 same 115 6 4 0 0 0 0 0 0
+8 221 diff 16 2 2 0 0 0 0 0 0
+8 221 same 21 2 2 0 0 0 0 0 0
+8 222 diff 1 0 0 0 0 0 0 0 0
+8 222 same 1 0 0 0 0 0 0 0 0
+9 210 diff 4752 17 16 2750 2496 4 4 4 4
+9 210 same 8970 17 12 6120 5796 0 0 0 0
+9 211 diff 864 11 10 226 176 0 0 0 0
+9 211 same 1638 11 10 396 324 0 0 0 0
+9 212 diff 54 6 6 0 0 0 0 0 0
+9 212 same 78 6 6 0 0 0 0 0 0
+9 220 diff 88 6 6 0 0 0 0 0 0
+9 220 same 115 6 4 0 0 0 0 0 0
+9 221 diff 16 2 2 0 0 0 0 0 0
+9 221 same 21 2 2 0 0 0 0 0 0
+9 222 diff 1 0 0 0 0 0 0 0 0
+9 222 same 1 0 0 0 0 0 0 0 0
+10 200 diff 7744 18 18 4124 3572 248 248 248 132
+10 200 same 13225 21 10 9720 9216 0 0 0 0
+10 201 diff 1408 11 10 120 52 4 4 4 4
+10 201 same 2415 11 7 252 0 0 0 0 0
+10 202 diff 88 6 6 0 0 0 0 0 0
+10 202 same 115 6 4 0 0 0 0 0 0
+10 210 diff 1408 11 10 120 52 4 4 4 4
+10 210 same 2415 11 7 252 0 0 0 0 0
+10 211 diff 256 5 5 0 0 0 0 0 0
+10 211 same 441 5 5 0 0 0 0 0 0
+10 212 diff 16 2 2 0 0 0 0 0 0
+10 212 same 21 2 2 0 0 0 0 0 0
+10 220 diff 88 6 6 0 0 0 0 0 0
+10 220 same 115 6 4 0 0 0 0 0 0
+10 221 diff 16 2 2 0 0 0 0 0 0
+10 221 same 21 2 2 0 0 0 0 0 0
+10 222 diff 1 0 0 0 0 0 0 0 0
+10 222 same 1 0 0 0 0 0 0 0 0
+11 220 diff 88 6 6 0 0 0 0 0 0
+11 220 same 115 6 4 0 0 0 0 0 0
+11 221 diff 16 2 2 0 0 0 0 0 0
+11 221 same 21 2 2 0 0 0 0 0 0
+11 222 diff 1 0 0 0 0 0 0 0 0
+11 222 same 1 0 0 0 0 0 0 0 0
+12 220 diff 88 6 6 0 0 0 0 0 0
+12 220 same 115 6 4 0 0 0 0 0 0
+12 221 diff 16 2 2 0 0 0 0 0 0
+12 221 same 21 2 2 0 0 0 0 0 0
+12 222 diff 1 0 0 0 0 0 0 0 0
+12 222 same 1 0 0 0 0 0 0 0 0
+13 210 diff 1408 11 10 120 52 52 52 52 20
+13 210 same 2415 11 7 252 0 0 0 0 0
+13 211 diff 256 5 5 0 0 0 0 0 0
+13 211 same 441 5 5 0 0 0 0 0 0
+13 212 diff 16 2 2 0 0 0 0 0 0
+13 212 same 21 2 2 0 0 0 0 0 0
+13 220 diff 88 6 6 0 0 0 0 0 0
+13 220 same 115 6 4 0 0 0 0 0 0
+13 221 diff 16 2 2 0 0 0 0 0 0
+13 221 same 21 2 2 0 0 0 0 0 0
+13 222 diff 1 0 0 0 0 0 0 0 0
+13 222 same 1 0 0 0 0 0 0 0 0
+14 111 diff 4096 10 9 744 384 0 0 0 0
+14 111 same 9261 9 9 1926 576 0 0 0 0
+14 112 diff 256 5 5 0 0 0 0 0 0
+14 112 same 441 5 5 0 0 0 0 0 0
+14 121 diff 256 5 5 0 0 0 0 0 0
+14 121 same 441 5 5 0 0 0 0 0 0
+14 122 diff 16 2 2 0 0 0 0 0 0
+14 122 same 21 2 2 0 0 0 0 0 0
+14 211 diff 256 5 5 0 0 0 0 0 0
+14 211 same 441 5 5 0 0 0 0 0 0
+14 212 diff 16 2 2 0 0 0 0 0 0
+14 212 same 21 2 2 0 0 0 0 0 0
+14 221 diff 16 2 2 0 0 0 0 0 0
+14 221 same 21 2 2 0 0 0 0 0 0
+14 222 diff 1 0 0 0 0 0 0 0 0
+14 222 same 1 0 0 0 0 0 0 0 0
+== per class totals
+1 {'models': 1587, 'maxkeys': 10, 'maxcap': 10, 'keys8': 336, 'cap8': 236, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}
+2 {'models': 203, 'maxkeys': 6, 'maxcap': 6, 'keys8': 0, 'cap8': 0, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}
+3 {'models': 1587, 'maxkeys': 10, 'maxcap': 10, 'keys8': 336, 'cap8': 236, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}
+4 {'models': 203, 'maxkeys': 6, 'maxcap': 6, 'keys8': 0, 'cap8': 0, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}
+5 {'models': 242, 'maxkeys': 6, 'maxcap': 6, 'keys8': 0, 'cap8': 0, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}
+6 {'models': 2673, 'maxkeys': 11, 'maxcap': 10, 'keys8': 622, 'cap8': 500, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}
+7 {'models': 4799, 'maxkeys': 11, 'maxcap': 10, 'keys8': 372, 'cap8': 52, 'cross': 4, 'cross_outer': 4, 'zq': 4, 'normal2': 4}
+8 {'models': 242, 'maxkeys': 6, 'maxcap': 6, 'keys8': 0, 'cap8': 0, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}
+9 {'models': 16598, 'maxkeys': 17, 'maxcap': 16, 'keys8': 9492, 'cap8': 8792, 'cross': 4, 'cross_outer': 4, 'zq': 4, 'normal2': 4}
+10 {'models': 29794, 'maxkeys': 21, 'maxcap': 18, 'keys8': 14588, 'cap8': 12892, 'cross': 256, 'cross_outer': 256, 'zq': 256, 'normal2': 140}
+11 {'models': 242, 'maxkeys': 6, 'maxcap': 6, 'keys8': 0, 'cap8': 0, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}
+12 {'models': 242, 'maxkeys': 6, 'maxcap': 6, 'keys8': 0, 'cap8': 0, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}
+13 {'models': 4799, 'maxkeys': 11, 'maxcap': 10, 'keys8': 372, 'cap8': 52, 'cross': 52, 'cross_outer': 52, 'zq': 52, 'normal2': 20}
+14 {'models': 15561, 'maxkeys': 10, 'maxcap': 9, 'keys8': 2670, 'cap8': 960, 'cross': 0, 'cross_outer': 0, 'zq': 0, 'normal2': 0}

@@ -1,0 +1,4 @@
+fable-13-3-rest/rest-nach-farbquotient.jsonl rows 71 signatures 3791 per class [(1, 160), (10, 142), (11, 172), (12, 458), (13, 362), (14, 68), (2, 109), (3, 406), (4, 270), (5, 406), (6, 420), (7, 283), (8, 123), (9, 412)]
+chatgpt-13-3-klasse-siebensiebensieben/ref/rest.jsonl rows 69 signatures 3723 per class [(1, 160), (10, 142), (11, 172), (12, 458), (13, 362), (2, 109), (3, 406), (4, 270), (5, 406), (6, 420), (7, 283), (8, 123), (9, 412)]
+chatgpt-13-3-klassen-elf-bis-dreizehn/ref/rest.jsonl rows 67 signatures 2805 per class [(1, 160), (10, 142), (13, 74), (2, 109), (3, 406), (4, 270), (5, 406), (6, 420), (7, 283), (8, 123), (9, 412)]
+chatgpt-13-3-klasse-dreizehn-schnitt/ref/rest-new.jsonl rows 60 signatures 2731 per class [(1, 160), (10, 142), (2, 109), (3, 406), (4, 270), (5, 406), (6, 420), (7, 283), (8, 123), (9, 412)]

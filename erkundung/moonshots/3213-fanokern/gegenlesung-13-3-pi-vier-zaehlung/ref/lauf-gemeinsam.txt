@@ -1,0 +1,3 @@
+7 (kappa0, joint selection exists): models {(7, True): 4, (8, True): 4}
+9 (kappa0, joint selection exists): models {(7, True): 4, (8, True): 4}
+13 (kappa0, joint selection exists): models {(6, True): 8, (7, True): 44, (8, True): 52}
