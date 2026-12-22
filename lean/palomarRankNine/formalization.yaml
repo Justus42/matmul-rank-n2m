@@ -28,6 +28,7 @@
 # S18-06 is lean/prosa/s18_06_schlusslauf.md. The red-team findings and the answers to them
 # are in erkundung/stufe18/redteam/antworten.md.
 # Revised by task S18-13 after a probe review (Yang, Stapleton, credit for the data search).
+# Revised by task S18-14 (separate entry for Sol).
 # Modelled on lean/palomarPlusOne/formalization.yaml, which stays unchanged. No agent submits.
 # Whether and when this entry is submitted is decided by the repository owner, who alone
 # submits.
@@ -388,11 +389,17 @@ automation:
       framework: "Codex"
       tool_setup: >-
         GPT 6.2 Astra (OpenAI), used through Codex, wrote the Lean plan for the exclusion of
-        case A (erkundung/char2-allgemein/claude/codex-astra-a9-lean-bauplan.md). Codex
-        (OpenAI; the research log names the model Sol, without version) wrote the Lean files
-        of the lower bound for 2 != 0 (erkundung/steigung-150-31/lean/paket-5/ and paket-7/)
-        and of the upper bound (lean/YangBounds/Upper3x2x9.lean), from prompts of an earlier
-        companion chat.
+        case A in characteristic 2
+        (erkundung/char2-allgemein/claude/codex-astra-a9-lean-bauplan.md).
+    - method: agent
+      models: ["Sol (OpenAI, version unknown)"]
+      framework: "Codex"
+      tool_setup: >-
+        Codex (OpenAI; the research log names the model Sol, without version) wrote the Lean
+        files of the lower bound for 2 != 0 (erkundung/steigung-150-31/lean/paket-5/ and
+        paket-7/) and of the upper bound (lean/YangBounds/Upper3x2x9.lean), from prompts of
+        an earlier companion chat. This model Sol is not to be identified with GPT 6.2 Sol
+        (openai/gpt-6.2-sol), which this file names elsewhere as a reviewer.
     - method: agent
       models: ["unknown"]
       framework: "Claude Code"
