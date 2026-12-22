@@ -11438,3 +11438,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreiundzwanzigster Teil: Punktdirektheit über die Vererbung des H-Raums
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-punktdirektheit.md`.
+  - Satz P zur Vererbung des H-Raums: Der geerbte 59er gehört nur zum Profil C₁₂.
+  - Mit den C₁₂-Fallbeweisen gilt f(U) ≤ 1 ohne die 55 und die 60.
+- **Abgeglichen:** die zitierten Programmzeilen und Zählungen.
+- **Zurück:** `chatgpt-13-3-punktdirektheit`.
+- **Vergeben:** `opus-gegenlesung-ohne-fuenfundfuenfzig-und-sechzig` (Atlas und Punktdirektheit gebündelt).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild.

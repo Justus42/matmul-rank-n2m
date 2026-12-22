@@ -1,0 +1,10 @@
+Begleitchat-Abgleich zu chatgpt-13-3-punktdirektheit (22.12.2026). Kein ZIP, kein Rechenlauf von Dot.
+Zitierte Programmzeilen auf main (erkundung/a10-a12/) gegen den Bericht abgeglichen, alle gleich:
+- opus-c12-j1-lauf/search4orb-j1.cpp Z. 141: if(sum<18||X.n!=3*h-4)return;  (Blob 1a9ef495… wie zitiert)
+- chatgpt-c12-gemeinsamer-lift/projection.cpp Z. 118: if(sum<21||X.n<3*h-4)return;
+- chatgpt-c12-atomreste/trio.cpp Z. 123: if(sum<20||X.n<3*h-4)return;
+- chatgpt-c12-atomreste/zwei.cpp Z. 138: if(sum<21||X.n<3*h-4)return;
+- chatgpt-c12-nr1-rest/projection.cpp Z. 241: sum<19; Z. 246: Ast mit sum>=20
+- chatgpt-c12-singulaere-projektion/search.cpp Z. 117: if(sum<21||X.n!=3*h-3)return;
+Tabelle Grad 0/1 (3 488 927 / 24 422 489 / 32 557 / 0 und 175 533 / 109 357 059 / 2 250 / 0) gleich opus-c12-j1-lauf.md Z. 91–92.
+Auftragsblob c4016ef5… gleich dem Stand auf main.
