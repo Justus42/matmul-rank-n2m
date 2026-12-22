@@ -1,0 +1,3 @@
+seed 0 checked, 56s
+seed 12 checked, 330s
+control: start states 2041, consistent 2041, histogram of max rank mod Bmax {4: 161, 5: 894, 6: 508, 7: 259, 8: 137, 9: 82}
