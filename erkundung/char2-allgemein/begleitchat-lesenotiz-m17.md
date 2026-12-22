@@ -442,3 +442,27 @@ Auftrag `auftrag-opus-lean-e11-sieben.md` (Opus 5.5). Ziel teilweise erreicht.
 **Geprüft am Pull Request (Begleitchat).** Actions: alle siebzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
 
 **Folgeauftrag:** `auftrag-opus-lean-e11-quadrik.md`.
+
+## Opus, Pull Request 1901: `opus-lean-e11-quadrik.md` (22.12.2026)
+
+Auftrag `auftrag-opus-lean-e11-quadrik.md` (Opus 5.5, Effort medium), vier von zehn Rechenblöcken.
+
+**Ergebnis (übernommen).** Neues Paket `paket-e11-quadrik` (eine Datei `E11Quadrik.lean`, 1855 Zeilen, dazu `coord_certificates.py`). Quadrikrelation in der gebrauchten Form ⨆_P (H ∩ ker(·)_{Y_P}) = H (`sup_ker_eq`), höchstens ein Nullpunkt, b ≤ 2 über Kubiken, Rang 13 je Ebene in sieben Lagen mit F₂-Zertifikaten. Damit **`CrossY` im Fall (10, 18, 2)** im Rahmen `BinaryFrame` (`crossY_frame`), und **nur (11, 21) bleibt** (`e11_k11_frame`, `e11_k11_noProfile`). Die Rangzahl 13 selbst ist nur per Programm nachgerechnet; Lean prüft die 18 Identitäten. Nächster Schritt: Astra §§4–6, zuerst u = 2 (formale Kerne in Grad zwei und drei).
+
+**Geprüft am Pull Request (Begleitchat).** Actions: alle achtzehn Pakete grün. Workflow: ein Matrixeintrag samt Pfaden.
+
+**Folgeauftrag:** `auftrag-opus-lean-e11-elf.md`.
+
+## Opus, Pull Request 1900: `opus56-moonshot-m14-m15.md` (22.12.2026)
+
+Auftrag `auftrag-opus56-moonshot-m14-m15.md` (lief mit Opus 5.5, Effort medium), zehn Rechenblöcke.
+
+**Ergebnis (übernommen).**
+- 14.3, 14.7, 14.8, 15.3, 15.9, 15.10 liegen alle im Zweig θ ≥ 1 (keine Basis mit d = 0; über Satz I, Q0 und den Fall von 14.2, 15.2). Nicht ausgeschlossen.
+- Neues Werkzeug **Quotientenlemma (Q)** für straffe Schemata, an den Katalogschemata der Breiten 16 bis 18 nachgerechnet.
+- Einrelationenrest von 15.1: der Fall r = (11,8,10), w = (9,8,9) fällt; drei Zwölferdatensätze von Hand; **62 markierte Datensätze bleiben** (§7, Bauarten α, β, γ). Vermutet: α und β fallen mit einem Fortsetzungstest über die unmarkierten Stellen.
+- Nebenbefund: (Q) ersetzt bei 14 drei der vier Fortsetzungsschlüsse aus `chatgpt-typ-3000.md`.
+
+**Nachgerechnet (Begleitchat).** Nur die Kontrollteile (`quotlemma_control.py`, `planes15_check.py`, `mark15.py control`); der volle Lauf (rund 40 CPU-Minuten) nicht.
+
+**Einordnung.** Die sechs θ ≥ 1-Profile brauchen Fables Architektur für m = 14, 15, und die braucht R(⟨3,2,13⟩) = 65 als Eingang. Darum zuerst 13.3.

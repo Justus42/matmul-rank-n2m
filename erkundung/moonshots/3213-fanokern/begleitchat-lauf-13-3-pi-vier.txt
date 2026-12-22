@@ -1,0 +1,6 @@
+Begleitchat-Nachlauf von chatgpt-13-3-pi-vier/run.sh (22.12.2026, Cloud-Container, zwei Kerne)
+Befehl: PYTHONSAFEPATH=1 ./run.sh
+Ausgabe: Alle Ausgaben stimmen mit den Referenzen überein.
+Rest: 73 Zeilen bei theta = 2 (kappa0 = 0 bis 8), 15 straffe Zeilen gefiltert
+Rückgabecode: 0
+Laufzeit: 4 min 33 s einschließlich Kompilieren
