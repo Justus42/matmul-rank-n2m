@@ -1,0 +1,734 @@
+module
+
+public import YangBounds.E11Quadrik
+
+@[expose] public section
+
+/-! # E₁₁, the case `(k, L) = (11, 21)`: formal relations, the space `D` and its direction
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Prose source for the outline: `erkundung/a10-a12/codex-astra-e11-c12-f2.md` §4 and the section
+"Nächster Schritt (genau benannt)", step 2, of `erkundung/char2-allgemein/opus-lean-e11-quadrik.md`.
+-/
+
+noncomputable section
+
+namespace YangBounds.E11Elf
+
+open Module S4BedingterAusschluss K327 Fam Fam3 MvPolynomial
+open MovingFrame (mulP1 HP Hsp Tsp piU mem_Hsp mem_piU mul_mem_mulP1)
+
+universe u
+
+/-! ## Vectors in `K³`: parallelism, cross products, eigenvectors -/
+
+section Vec
+
+variable {K : Type*} [Field K]
+
+/-- The cross product in `K³`. -/
+def crs3 (v w : Fin 3 → K) : Fin 3 → K :=
+  ![v 1 * w 2 - v 2 * w 1, v 2 * w 0 - v 0 * w 2, v 0 * w 1 - v 1 * w 0]
+
+/-- `v ∥ w`: all `2 × 2` minors vanish. -/
+def Par (v w : Fin 3 → K) : Prop := ∀ i l, v i * w l = v l * w i
+
+theorem par_symm {v w : Fin 3 → K} (h : Par v w) : Par w v := fun i l => by
+  linear_combination -(h i l)
+
+theorem par_trans {u v w : Fin 3 → K} (huv : Par u v) (hvw : Par v w) (hv : v ≠ 0) :
+    Par u w := by
+  obtain ⟨k, hk⟩ := Function.ne_iff.1 hv
+  intro i l
+  apply mul_right_cancel₀ (mul_ne_zero hk hk)
+  linear_combination (w l * v k) * huv i k - (w i * v k) * huv l k +
+    -(u k * v i) * hvw l k + (u k * v l) * hvw i k
+
+/-- A vector orthogonal to `a` and `e` is parallel to `a × e` (`v × (a × e) = a(v·e) − e(v·a)`). -/
+theorem par_of_perp {v a e : Fin 3 → K} (hva : ∑ i, v i * a i = 0) (hve : ∑ i, v i * e i = 0) :
+    Par v (crs3 a e) := by
+  simp only [Fin.sum_univ_three] at hva hve
+  intro i l
+  fin_cases i <;> fin_cases l <;>
+    simp only [crs3, Fin.isValue, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val] <;>
+    first | linear_combination a 0 * hve - e 0 * hva |
+      linear_combination -(a 0 * hve - e 0 * hva) | linear_combination a 1 * hve - e 1 * hva |
+      linear_combination -(a 1 * hve - e 1 * hva) | linear_combination a 2 * hve - e 2 * hva |
+      linear_combination -(a 2 * hve - e 2 * hva)
+
+/-- `(a × e) ∥ (b × e)` with `e ≠ 0` forces `det(a, e, b) = 0`, since
+`(a × e) × (b × e) = −det(a, e, b) e`. -/
+theorem det_zero_of_par_crs {a b e : Fin 3 → K} (h : Par (crs3 a e) (crs3 b e)) (he : e ≠ 0) :
+    ∑ i, a i * crs3 e b i = 0 := by
+  obtain ⟨k, hk⟩ := Function.ne_iff.1 he
+  have h12 := h 1 2
+  have h20 := h 2 0
+  have h01 := h 0 1
+  simp only [crs3, Fin.isValue, Matrix.cons_val] at h12 h20 h01 ⊢
+  simp only [Fin.sum_univ_three, Fin.isValue, Matrix.cons_val]
+  apply mul_right_cancel₀ hk
+  fin_cases k <;> simp only [Fin.isValue, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk] <;>
+    first | linear_combination h12 | linear_combination -h12 | linear_combination h20 |
+      linear_combination -h20 | linear_combination h01 | linear_combination -h01
+
+/-- **A `2 × 2` matrix with three pairwise independent eigenvectors is scalar.** In the form
+used: the binary quadric `β y² + δ x y − γ x²` (the eigen condition `det(Bv, v) = 0` for
+`B = [[α, β], [γ, α + δ]]`) vanishes at three pairwise independent points, so `β = δ = γ = 0`. -/
+theorem quad_zero {x y : Fin 3 → K} (h01 : x 0 * y 1 - x 1 * y 0 ≠ 0)
+    (h02 : x 0 * y 2 - x 2 * y 0 ≠ 0) (h12 : x 1 * y 2 - x 2 * y 1 ≠ 0) {β δ γ : K}
+    (he : ∀ k, β * y k ^ 2 + δ * (x k * y k) - γ * x k ^ 2 = 0) : β = 0 ∧ δ = 0 ∧ γ = 0 := by
+  have e1 := he 0
+  have e2 := he 1
+  have e3 := he 2
+  have hd : (x 0 * y 1 - x 1 * y 0) * (x 0 * y 2 - x 2 * y 0) * (x 1 * y 2 - x 2 * y 1) ≠ 0 :=
+    mul_ne_zero (mul_ne_zero h01 h02) h12
+  refine ⟨?_, ?_, ?_⟩ <;> apply (mul_eq_zero.1 _).resolve_left hd
+  · linear_combination (x 1 * x 2 * (x 1 * y 2 - x 2 * y 1)) * e1 -
+      (x 0 * x 2 * (x 0 * y 2 - x 2 * y 0)) * e2 + (x 0 * x 1 * (x 0 * y 1 - x 1 * y 0)) * e3
+  · linear_combination -((x 1 * y 2 - x 2 * y 1) * (x 1 * y 2 + x 2 * y 1)) * e1 +
+      ((x 0 * y 2 - x 2 * y 0) * (x 0 * y 2 + x 2 * y 0)) * e2 -
+      ((x 0 * y 1 - x 1 * y 0) * (x 0 * y 1 + x 1 * y 0)) * e3
+  · linear_combination -(y 1 * y 2 * (x 1 * y 2 - x 2 * y 1)) * e1 +
+      (y 0 * y 2 * (x 0 * y 2 - x 2 * y 0)) * e2 - (y 0 * y 1 * (x 0 * y 1 - x 1 * y 0)) * e3
+
+/-- The sum over `Fin 3` starting at `r`. -/
+theorem sum_rot {A : Type*} [AddCommMonoid A] (f : Fin 3 → A) (r : Fin 3) :
+    ∑ i, f i = f r + f (r + 1) + f (r + 2) := by
+  rw [Fin.sum_univ_three]
+  fin_cases r <;> simp <;> abel
+
+theorem crs3_single (e : Fin 3 → K) (r : Fin 3) : crs3 e (Pi.single (r + 1) 1) (r + 2) = e r := by
+  fin_cases r <;> simp [crs3]
+
+/-- `a · (e × g) = (a × e) · g`. -/
+theorem dot_crs3 (a e g : Fin 3 → K) :
+    ∑ i, crs3 e g i * a i = ∑ i, crs3 a e i * g i := by
+  simp only [crs3, Fin.sum_univ_three, Fin.isValue, Matrix.cons_val]
+  ring
+
+theorem crs3_anti (a e : Fin 3 → K) : crs3 e a = -crs3 a e := by
+  funext i
+  fin_cases i <;> simp [crs3] <;> ring
+
+theorem fin3_cases (r i : Fin 3) : i = r ∨ i = r + 1 ∨ i = r + 2 := by
+  fin_cases r <;> fin_cases i <;> simp
+
+/-- With `e · v = e · w = 0` and `e_r ≠ 0`, the minor at `(r + 1, r + 2)` decides `v ∥ w`. -/
+theorem par_of_minor {v w e : Fin 3 → K} {r : Fin 3} (hr : e r ≠ 0)
+    (hv : ∑ i, e i * v i = 0) (hw : ∑ i, e i * w i = 0)
+    (hm : v (r + 1) * w (r + 2) = v (r + 2) * w (r + 1)) : Par v w := by
+  rw [sum_rot _ r] at hv hw
+  have hA : v r * w (r + 1) = v (r + 1) * w r := by
+    apply mul_right_cancel₀ hr
+    linear_combination w (r + 1) * hv - v (r + 1) * hw + e (r + 2) * hm
+  have hB : v r * w (r + 2) = v (r + 2) * w r := by
+    apply mul_right_cancel₀ hr
+    linear_combination w (r + 2) * hv - v (r + 2) * hw - e (r + 1) * hm
+  intro i l
+  rcases fin3_cases r i with hi | hi | hi <;> rcases fin3_cases r l with hl | hl | hl <;>
+    rw [hi, hl] <;>
+    first
+      | exact hA | exact hA.symm | exact hB | exact hB.symm | exact hm | exact hm.symm
+
+end Vec
+
+section E11
+
+variable {k : Type u} [Field k] {alg : BilinearAlgorithm k 3 2 11 54}
+  {M : BilinearAlgorithm (RatFunc k) 3 2 11 54}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin 54 → RatFunc k)
+local notation "Hᴱ" => Hsp (aVec M) (Jspace M)
+local notation "HP₁ᴱ" => mulP1 (aVec M) (Hsp (aVec M) (Jspace M))
+local notation "HP₂ᴱ" => mulP1 (aVec M) (mulP1 (aVec M) (Hsp (aVec M) (Jspace M)))
+
+/-- In the case `k = 11`: `J = H·P₁`. -/
+theorem J_eq_HP1 (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) :
+    HP₁ᴱ = Jspace M := by
+  obtain ⟨-, -, -, -, -, -, dJ, -⟩ := E11Bridge.e11_data hm hs hP
+  exact Submodule.eq_of_le_of_finrank_eq (MovingFrame.mulP1_Hsp_le _) (by rw [hk, dJ])
+
+/-- A family spanning `H` (four vectors). -/
+theorem exists_span_H (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) :
+    ∃ h : Fin 4 → V, Submodule.span F (Set.range h) = Hᴱ := by
+  obtain ⟨-, -, -, -, -, -, -, -, -, dH, -⟩ := E11Bridge.e11_data hm hs hP
+  let b := Module.finBasisOfFinrankEq F Hᴱ dH
+  refine ⟨fun i => (b i : V), ?_⟩
+  have e : Set.range (fun i => (b i : V)) = Hᴱ.subtype '' Set.range b := by
+    rw [← Set.range_comp]; rfl
+  rw [e, Submodule.span_image, b.span_eq, Submodule.map_top, Submodule.range_subtype]
+
+/-- **Step 2(a)** (Astra §4, first paragraph): for every family `h` spanning `H`, there is a
+linear relation `R ≠ 0` of rank two, the formal relations of degree one, two and three are
+exactly `K·R`, `P₁R`, `P₂R`, and no nonzero vector of `S = J·P₁` has a linear annihilator. -/
+theorem e11_rel (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (h : Fin 4 → V)
+    (hh : Submodule.span F (Set.range h) = Hᴱ) :
+    LinearIndependent F h ∧
+    ∃ R ∈ MovingFrame.Rel F (aVec M) h 1, R ≠ 0 ∧ MovingFrame.RankTwo R ∧
+      MovingFrame.Rel F (aVec M) h 1 = (MovingFrame.Pdeg F 0).map (MovingFrame.byVec 4 R) ∧
+      MovingFrame.Rel F (aVec M) h 2 = (MovingFrame.Pdeg F 1).map (MovingFrame.byVec 4 R) ∧
+      MovingFrame.Rel F (aVec M) h 3 = (MovingFrame.Pdeg F 2).map (MovingFrame.byVec 4 R) ∧
+      ∀ D : MvPolynomial (Fin 3) F, D.IsHomogeneous 1 → D ≠ 0 →
+        ∀ x ∈ mulP1 (aVec M) (Jspace M), aeval (aVec M) D * x = 0 → x = 0 := by
+  obtain ⟨h0, -, -, -, -, -, dJ, dS, dC, dH, -, -, hK⟩ := E11Bridge.e11_data hm hs hP
+  have hJ := J_eq_HP1 hm hs hP hk
+  have hind : LinearIndependent F h := by
+    rw [linearIndependent_iff_card_eq_finrank_span, Set.finrank, hh, dH]; simp
+  have hJ' : mulP1 (aVec M) (Submodule.span F (Set.range h)) = Jspace M := by rw [hh]; exact hJ
+  obtain ⟨R, hR, hR0, hR2, r1, r2, r3, hD⟩ := MovingFrame.e11_frame h hind h0
+    (by rw [hJ']; exact hK) (by rw [hJ']; exact dJ) (by rw [hJ']; exact dS)
+    (by rw [hJ']; exact dC)
+  exact ⟨hind, R, hR, hR0, hR2, r1, r2, r3, fun D hD1 hD0 x hx => hD D hD1 hD0 x
+    (by rw [hJ']; exact hx)⟩
+
+/-- No nonzero vector of `S = J·P₁` has a linear annihilator (case `k = 11`). -/
+theorem no_annihilator (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) {D : MvPolynomial (Fin 3) F}
+    (hD : D.IsHomogeneous 1) (hD0 : D ≠ 0) {x : V} (hx : x ∈ mulP1 (aVec M) (Jspace M))
+    (hDx : aeval (aVec M) D * x = 0) : x = 0 := by
+  obtain ⟨h, hh⟩ := exists_span_H hm hs hP
+  obtain ⟨-, -, -, -, -, -, -, -, hN⟩ := e11_rel hm hs hP hk h hh
+  exact hN D hD hD0 x hx hDx
+
+/-- **`J → J_Y` is injective** (Astra §2, "J→J_Y ist injektiv nach K35a"): a nonzero `f ∈ J`
+vanishing on `Y` would give three independent vectors `aᵢf` in `U`, but `u ≤ 2`. -/
+theorem eq_zero_of_onY (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) {f : V} (hf : f ∈ Jspace M) (hY : onSet (Yset M) f = 0) :
+    f = 0 := by
+  by_contra hf0
+  obtain ⟨h0, hKp, -⟩ := E11Bridge.e11_data hm hs hP
+  have hli := Slope.Brent.degree_one_independent hm hf hf0
+  have hU : Submodule.span F (Set.range ![f, aVec M 1 * f, aVec M 2 * f]) ≤ R328.Usp M := by
+    rw [Submodule.span_le]
+    rintro _ ⟨i, rfl⟩
+    have hmem : ∀ i : Fin 3, aVec M i * f ∈ R328.Usp M := by
+      intro i
+      refine ⟨by rw [hKp]; exact mul_mem_mulP1 hf i, ?_⟩
+      intro t ht
+      have htY := Slope.Brent.mem_Y_of_not_mem_Om hm ht
+      have e := congrFun hY t
+      simp only [onSet_apply, htY, ↓reduceIte] at e
+      simp [e]
+    fin_cases i
+    · simpa [h0] using hmem 0
+    · simpa using hmem 1
+    · simpa using hmem 2
+  have h3 := finrank_span_eq_card hli
+  have hle := Submodule.finrank_mono hU
+  have hu := E11Kubik.u_le_two hs hP
+  unfold Slope.Brent.uDim at hu
+  simp at h3
+  omega
+
+/-! ## `u = 2`: the space `D` is larger than `a·H` -/
+
+/-- `T(J) = a × H³` (both have dimension `12`). -/
+theorem Tsp_eq_cross (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) :
+    (piU 3 Hᴱ).map (MovingFrame.cross F (aVec M)) = Tsp (aVec M) (Jspace M) := by
+  obtain ⟨h0, -, -, -, -, -, -, -, -, dH, dT, hV, -⟩ := E11Bridge.e11_data hm hs hP
+  have hle : (piU 3 Hᴱ).map (MovingFrame.cross F (aVec M)) ≤ Tsp (aVec M) (Jspace M) := by
+    rintro _ ⟨h, hh, rfl⟩
+    exact MovingFrame.Tsp_mono (MovingFrame.mulP1_Hsp_le _) (MovingFrame.cross_mem_Tsp hh)
+  have hker : piU 3 Hᴱ ⊓ LinearMap.ker (MovingFrame.cross F (aVec M)) = ⊥ := by
+    rw [eq_bot_iff]
+    rintro h ⟨hh, hc⟩
+    exact (Submodule.mem_bot _).2 (MovingFrame.cross_injective h0 hV hh hc)
+  have hr := MovingFrame.finrank_map_add_inf_ker (MovingFrame.cross F (aVec M)) (piU 3 Hᴱ)
+  rw [hker, finrank_bot, MovingFrame.finrank_piU, dH] at hr
+  exact Submodule.eq_of_le_of_finrank_le hle (by omega)
+
+/-- **`SyzU` fails in the case `(11, 21)` with `u = 2`.** The argument of
+`E11KZehn.k10_excluded` (Astra §3, last two paragraphs) applies verbatim: `SyzU` and `ℓ₀ = 0`
+kill every linear relation on `H`, but `dim T(H) = 3 · 4 − 11 = 1`. -/
+theorem syzU_false (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2)
+    (hU : E11KZehn.SyzU M) : False := by
+  obtain ⟨-, -, -, -, -, -, -, -, -, dH, -, -, -⟩ := E11Bridge.e11_data hm hs hP
+  have hℓ := E11KZehn.ell_eq_zero hs hP hu
+  have hH := E11Bridge.f0N_eq M hs
+  have hδ := fun h t ht => E11KZehn.delta_zero_on_Om M hs hℓ hU h (t := t) ht
+  have hbot : Tsp (aVec M) Hᴱ = ⊥ := by
+    rw [eq_bot_iff]
+    intro j hj
+    obtain ⟨hjH, hsum⟩ := MovingFrame.mem_Tsp.1 hj
+    have hj' (i : Fin 3) : j i ∈ S8.f0N M := by rw [hH]; exact hjH i
+    rw [decomp_aVec_zero M hs, one_mul] at hsum
+    exact (Submodule.mem_bot _).2 (E11KZehn.relation_zero M hs hδ hj' hsum)
+  have hc := MovingFrame.finrank_Tsp (K := F) (a := aVec M) (J := Hᴱ)
+  rw [hbot, finrank_bot, hk, dH] at hc
+  omega
+
+/-- `CrossU` fails in the case `(11, 21)` with `u = 2`. -/
+theorem not_crossU (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2) :
+    ¬ E11KZehn.CrossU M := fun hC =>
+  syzU_false hm hs hP hk hu (E11KZehn.syzU_of_crossU hm hs hP hC)
+
+variable (M) in
+/-- Astra's space `D` (§4, third paragraph): triples `j ∈ J³` with `a × j ∈ U³`. By
+`mem_Dtr_iff` these are the `j ∈ J³` with `j(t) ∥ a(t)` on `Y`, i.e. the maps `W → F³` with
+`W_P ↦ F·P`. -/
+def Dtr : Submodule F (Fin 3 → V) :=
+  piU 3 (Jspace M) ⊓ (piU 3 (R328.Usp M)).comap (MovingFrame.cross F (aVec M))
+
+variable (M) in
+/-- The kernel of `a×` on `J³`: the triples `a·h`, `h ∈ H`. -/
+def Dker : Submodule F (Fin 3 → V) :=
+  piU 3 (Jspace M) ⊓ LinearMap.ker (MovingFrame.cross F (aVec M))
+
+/-- `j ∈ J³` lies in `D` iff `a × j` vanishes on `Y`. -/
+theorem mem_Dtr_iff (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) {j : Fin 3 → V} (hj : j ∈ piU 3 (Jspace M)) :
+    j ∈ Dtr M ↔ ∀ i, onSet (Yset M) (MovingFrame.cross F (aVec M) j i) = 0 := by
+  obtain ⟨-, hKp, -⟩ := E11Bridge.e11_data hm hs hP
+  constructor
+  · rintro ⟨-, hc⟩ i
+    exact Slope.Brent.onSet_Y_eq_zero_of_KOn M (mem_piU.1 hc i).2
+  · intro hY
+    refine ⟨hj, mem_piU.2 fun i => ⟨?_, mem_KOn.mpr fun t ht => ?_⟩⟩
+    · rw [hKp]; exact mem_piU.1 (MovingFrame.cross_mem_Tsp hj).1 i
+    · have e := congrFun (hY i) t
+      simp only [onSet_apply, Slope.Brent.mem_Y_of_not_mem_Om hm ht, ↓reduceIte] at e
+      exact e
+
+/-- `dim (a·H) = 4`. -/
+theorem finrank_Dker (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) : finrank F (Dker M) = 4 := by
+  obtain ⟨h0, -, -, -, -, -, -, -, -, dH, -⟩ := E11Bridge.e11_data hm hs hP
+  apply le_antisymm
+  · have := E11KZehn.finrank_ker_cross_le h0 (Jspace M)
+    rw [dH] at this
+    exact this
+  · let φ : V →ₗ[F] (Fin 3 → V) := LinearMap.pi fun i => LinearMap.mulLeft F (aVec M i)
+    have hφ : Function.Injective φ := fun x y e => by
+      have := congrFun e 0
+      simpa [φ, h0] using this
+    have hle : Hᴱ.map φ ≤ Dker M := by
+      rintro _ ⟨x, hx, rfl⟩
+      refine ⟨mem_piU.2 fun i => (mem_Hsp.1 hx).2 i, ?_⟩
+      change MovingFrame.cross F (aVec M) (φ x) = 0
+      funext i
+      fin_cases i <;>
+        simp only [φ, MovingFrame.cross_apply, LinearMap.pi_apply, LinearMap.mulLeft_apply,
+          Pi.zero_apply, Matrix.cons_val, Fin.isValue, Fin.zero_eta, Fin.mk_one,
+          Fin.reduceFinMk] <;> ring
+    have e := LinearEquiv.finrank_eq (Submodule.equivMapOfInjective φ hφ Hᴱ)
+    rw [dH] at e
+    have := Submodule.finrank_mono hle
+    omega
+
+/-- **`D` is larger than four-dimensional** (Astra §4, third paragraph): `dim D ≥ 5` in the
+case `(11, 21)` with `u = 2`. -/
+theorem five_le_finrank_D (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2) :
+    Dker M < Dtr M ∧ 5 ≤ finrank F (Dtr M) := by
+  have hle : Dker M ≤ Dtr M := by
+    rintro j ⟨hj, hc⟩
+    refine ⟨hj, ?_⟩
+    change MovingFrame.cross F (aVec M) j ∈ piU 3 (R328.Usp M)
+    rw [LinearMap.mem_ker.1 hc]
+    exact zero_mem _
+  have hne : Dker M ≠ Dtr M := by
+    intro e
+    apply not_crossU hm hs hP hk hu
+    intro j hj hjU
+    have h1 : j ∈ Dtr M := ⟨hj, mem_piU.2 hjU⟩
+    rw [← e] at h1
+    exact LinearMap.mem_ker.1 h1.2
+  have hlt := lt_of_le_of_ne hle hne
+  have := Submodule.finrank_lt_finrank_of_lt hlt
+  rw [finrank_Dker hm hs hP] at this
+  exact ⟨hlt, by omega⟩
+
+/-! ## The components of `a × j` and the direction `d` -/
+
+/-- **Rank two from a missing linear annihilator.** If no nonzero vector of `W` has a linear
+annihilator and `x ∈ W³` is a nonzero `a`-syzygy, its components span at least two
+dimensions. -/
+theorem two_le_finrank_span {W : Submodule F V}
+    (hW : ∀ D : MvPolynomial (Fin 3) F, D.IsHomogeneous 1 → D ≠ 0 →
+      ∀ v ∈ W, aeval (aVec M) D * v = 0 → v = 0)
+    {x : Fin 3 → V} (hx : ∀ i, x i ∈ W) (hsum : ∑ i, aVec M i * x i = 0) (hx0 : x ≠ 0) :
+    2 ≤ finrank F (Submodule.span F (Set.range x)) := by
+  by_contra hlt
+  have h1 : finrank F (Submodule.span F (Set.range x)) ≤ 1 := by omega
+  obtain ⟨v, hv⟩ := finrank_le_one_iff.1 h1
+  choose μ hμ using fun i => hv ⟨x i, Submodule.subset_span ⟨i, rfl⟩⟩
+  have hxi : ∀ i, x i = μ i • (v : V) := fun i => by
+    have := congrArg Subtype.val (hμ i); simpa using this.symm
+  have hvW : (v : V) ∈ W := by
+    have hle : Submodule.span F (Set.range x) ≤ W := by
+      rw [Submodule.span_le]; rintro _ ⟨i, rfl⟩; exact hx i
+    exact hle v.2
+  set D : MvPolynomial (Fin 3) F := ∑ i, C (μ i) * X i with hD
+  have hDh : D.IsHomogeneous 1 :=
+    IsHomogeneous.sum _ _ _ fun i _ => isHomogeneous_C_mul_X (μ i) i
+  have hDv : aeval (aVec M) D * (v : V) = 0 := by
+    rw [← hsum, hD, map_sum, Finset.sum_mul]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    rw [hxi i, map_mul, aeval_C, aeval_X, Algebra.algebraMap_eq_smul_one, smul_mul_assoc,
+      one_mul, smul_mul_assoc, mul_smul_comm]
+  by_cases hD0 : D = 0
+  · apply hx0
+    funext i
+    have e := congrArg (eval (Pi.single i 1)) hD0
+    simp [hD, Pi.single_apply] at e
+    rw [hxi i, e, zero_smul, Pi.zero_apply]
+  · have := hW D hDh hD0 v hvW hDv
+    apply hx0
+    funext i
+    rw [hxi i, this, smul_zero, Pi.zero_apply]
+
+/-- **The components of `a × j` span `U`** (Astra §4, fourth paragraph): for `j ∈ D` outside
+`a·H`, otherwise `a · (a × j) = 0` would contradict the missing linear annihilator. -/
+theorem span_cross_eq_U (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2)
+    {j : Fin 3 → V} (hj : j ∈ Dtr M) (hc : MovingFrame.cross F (aVec M) j ≠ 0) :
+    Submodule.span F (Set.range (MovingFrame.cross F (aVec M) j)) = R328.Usp M := by
+  obtain ⟨-, hKp, -⟩ := E11Bridge.e11_data hm hs hP
+  have hle : Submodule.span F (Set.range (MovingFrame.cross F (aVec M) j)) ≤ R328.Usp M := by
+    rw [Submodule.span_le]; rintro _ ⟨i, rfl⟩; exact mem_piU.1 hj.2 i
+  have hU2 : finrank F (R328.Usp M) = 2 := hu
+  apply Submodule.eq_of_le_of_finrank_eq hle
+  have h2 := two_le_finrank_span (M := M) (W := mulP1 (aVec M) (Jspace M))
+    (fun D hD hD0 v hv hDv => no_annihilator hm hs hP hk hD hD0 hv hDv)
+    (fun i => by rw [← hKp]; exact (mem_piU.1 hj.2 i).1)
+    (by rw [← MovingFrame.lin_apply (K := F)]; exact MovingFrame.lin_cross j) hc
+  have := Submodule.finrank_mono hle
+  omega
+
+/-- **The direction `d` is unique up to a scalar** (Astra §4, fourth paragraph, "Die eine
+konstante Relation zwischen den drei Komponenten"): the constant relations `Σ dᵢ (a × j)ᵢ = 0`
+form a line. -/
+theorem finrank_dirs (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2)
+    {j : Fin 3 → V} (hj : j ∈ Dtr M) (hc : MovingFrame.cross F (aVec M) j ≠ 0) :
+    finrank F (LinearMap.ker (Fintype.linearCombination F (MovingFrame.cross F (aVec M) j))) =
+      1 := by
+  have r := LinearMap.finrank_range_add_finrank_ker
+    (Fintype.linearCombination F (MovingFrame.cross F (aVec M) j))
+  rw [Fintype.range_linearCombination, span_cross_eq_U hm hs hP hk hu hj hc] at r
+  have hU2 : finrank F (R328.Usp M) = 2 := hu
+  simp only [hU2, Module.finrank_fin_fun] at r
+  omega
+
+/-- Constant vectors. -/
+def cst (d : Fin 3 → F) : Fin 3 → V := fun i _ => d i
+
+/-- A triple with `x × d = 0` is `d ⊗ f`. -/
+theorem eq_smul_of_cross_cst {x : Fin 3 → V} {d : Fin 3 → F} {i0 : Fin 3} (hi0 : d i0 ≠ 0)
+    (hx : MovingFrame.cross F x (cst d) = 0) (i : Fin 3) (t : Fin 54) :
+    x i t = d i * ((d i0)⁻¹ * x i0 t) := by
+  have e0 := congrFun (congrFun hx 0) t
+  have e1 := congrFun (congrFun hx 1) t
+  have e2 := congrFun (congrFun hx 2) t
+  simp only [MovingFrame.cross_apply, cst, Matrix.cons_val, Fin.isValue, Pi.sub_apply,
+    Pi.mul_apply, Pi.zero_apply] at e0 e1 e2
+  have p : x i t * d i0 = x i0 t * d i := by
+    fin_cases i <;> fin_cases i0 <;>
+      simp only [Fin.isValue, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk] <;>
+      first | linear_combination e0 | linear_combination -e0 | linear_combination e1 |
+        linear_combination -e1 | linear_combination e2 | linear_combination -e2
+  rw [show x i t = x i t * d i0 * (d i0)⁻¹ by rw [mul_assoc, mul_inv_cancel₀ hi0, mul_one], p]
+  ring
+
+/-- **The direction `d` is a zero of the relation or a point of `a(Y)`** (Astra §4, fourth
+paragraph, "Also ist d ein binärer Punkt oder R(d)=0"). Let `j ∈ J³` with `(a × j)_Y = 0` and
+`a × j ≠ 0`, and let `d ≠ 0` be constant with `Σ dᵢ (a × j)ᵢ = 0`. Then the linear relation on
+`H` vanishes at `d` (a nonzero `w ∈ T(H)` with `Σ dᵢwᵢ = 0`), or `d ∥ a(t)` for a `t ∈ Y`.
+Coordinate-free proof: `j × d ∈ T(J) = a × H³`, say `j × d = a × g`; `w = g × d ∈ T(H)` and
+`Σ dᵢwᵢ = 0`. If `w = 0`, then `g = d ⊗ G`, `j = a G + d ⊗ f` with `G ∈ H`, `f ∈ J`, and
+`a × j = f · (a × d)`; then `f` vanishes on `Y` unless `d ∥ a(t)` there, and `J → J_Y` is
+injective. -/
+theorem zero_or_point (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) {j : Fin 3 → V} (hj : j ∈ piU 3 (Jspace M))
+    (hY : ∀ i, onSet (Yset M) (MovingFrame.cross F (aVec M) j i) = 0)
+    (hc : MovingFrame.cross F (aVec M) j ≠ 0) {d : Fin 3 → F} (hd0 : d ≠ 0)
+    (hd : ∑ i, d i • MovingFrame.cross F (aVec M) j i = 0) :
+    (∃ w ∈ Tsp (aVec M) Hᴱ, w ≠ 0 ∧ ∑ i, d i • w i = 0) ∨
+      ∃ t ∈ Yset M, ∀ i, d i = d 0 * aVec M i t := by
+  obtain ⟨h0, -⟩ := E11Bridge.e11_data hm hs hP
+  have h0t : ∀ t, aVec M 0 t = 1 := fun t => congrFun h0 t
+  have hjm := mem_piU.1 hj
+  have hcst : ∀ (x : V) (n : Fin 3), x * cst d n = d n • x := fun x n => by
+    funext t; simp [cst, mul_comm]
+  have hcrossW : ∀ (W : Submodule F V) (x : Fin 3 → V), (∀ i, x i ∈ W) →
+      MovingFrame.cross F x (cst d) ∈ piU 3 W := fun W x hx => mem_piU.2 fun i => by
+    rw [MovingFrame.cross_apply]
+    fin_cases i <;> simp only [Matrix.cons_val, Fin.isValue, Fin.zero_eta, Fin.mk_one,
+      Fin.reduceFinMk, hcst] <;>
+      exact Submodule.sub_mem _ (Submodule.smul_mem _ _ (hx _)) (Submodule.smul_mem _ _ (hx _))
+  set v := MovingFrame.cross F j (cst d) with hv
+  have hvT : v ∈ Tsp (aVec M) (Jspace M) := by
+    refine ⟨hcrossW _ j hjm, ?_⟩
+    change MovingFrame.lin F (aVec M) v = 0
+    rw [MovingFrame.lin_apply]
+    funext t
+    have e := congrFun hd t
+    simp only [hv, cst, MovingFrame.cross_apply, Matrix.cons_val, Fin.isValue, Pi.sub_apply, Pi.mul_apply, Pi.zero_apply, Pi.smul_apply, smul_eq_mul, Finset.sum_apply, Fin.sum_univ_three] at e ⊢
+    linear_combination e
+  rw [← Tsp_eq_cross hm hs hP] at hvT
+  obtain ⟨g, hg, hgv⟩ := hvT
+  have hgm := mem_piU.1 hg
+  have hgv' : ∀ i t, MovingFrame.cross F (aVec M) g i t = v i t := fun i t => by rw [hgv]
+  set w := MovingFrame.cross F g (cst d) with hw
+  have hwT : w ∈ Tsp (aVec M) Hᴱ := by
+    refine ⟨hcrossW _ g hgm, ?_⟩
+    change MovingFrame.lin F (aVec M) w = 0
+    rw [MovingFrame.lin_apply]
+    funext t
+    have e0 := hgv' 0 t
+    have e1 := hgv' 1 t
+    have e2 := hgv' 2 t
+    simp only [hv, hw, cst, MovingFrame.cross_apply, Matrix.cons_val, Fin.isValue, Pi.sub_apply, Pi.mul_apply, Pi.zero_apply, Finset.sum_apply, Fin.sum_univ_three] at e0 e1 e2 ⊢
+    linear_combination d 0 * e0 + d 1 * e1 + d 2 * e2
+  have hdw : ∑ i, d i • w i = 0 := by
+    funext t
+    simp only [hw, cst, MovingFrame.cross_apply, Matrix.cons_val, Fin.isValue, Pi.sub_apply, Pi.mul_apply, Pi.zero_apply, Pi.smul_apply, smul_eq_mul, Finset.sum_apply, Fin.sum_univ_three]
+    ring
+  by_cases hw0 : w = 0
+  swap
+  · exact Or.inl ⟨w, hwT, hw0, hdw⟩
+  right
+  by_contra hno
+  simp only [not_exists, not_and, not_forall] at hno
+  obtain ⟨i0, hi0⟩ := Function.ne_iff.1 hd0
+  set G : V := (d i0)⁻¹ • g i0 with hG
+  have hGH : G ∈ Hᴱ := Submodule.smul_mem _ _ (hgm i0)
+  have hgG : ∀ i t, g i t = d i * G t := fun i t => by
+    rw [eq_smul_of_cross_cst hi0 hw0 i t]; simp [hG]
+  set y : Fin 3 → V := fun i => j i - aVec M i * G with hy
+  have hyJ : ∀ i, y i ∈ Jspace M := fun i => Submodule.sub_mem _ (hjm i) ((mem_Hsp.1 hGH).2 i)
+  have hy0 : MovingFrame.cross F y (cst d) = 0 := by
+    funext i t
+    have e := hgv' i t
+    fin_cases i <;>
+      simp only [hy, hv, cst, MovingFrame.cross_apply, hgG, Fin.zero_eta, Fin.mk_one,
+        Fin.reduceFinMk, Matrix.cons_val, Fin.isValue, Pi.sub_apply, Pi.mul_apply, Pi.zero_apply] at e ⊢ <;>
+      linear_combination -e
+  set f : V := (d i0)⁻¹ • y i0 with hf
+  have hfJ : f ∈ Jspace M := Submodule.smul_mem _ _ (hyJ i0)
+  have hjf : ∀ i t, j i t = aVec M i t * G t + d i * f t := fun i t => by
+    have := eq_smul_of_cross_cst hi0 hy0 i t
+    simp only [hy, Pi.sub_apply, Pi.mul_apply] at this
+    simp only [hf, Pi.smul_apply, smul_eq_mul, hy, Pi.sub_apply, Pi.mul_apply]
+    linear_combination this
+  have hfY : onSet (Yset M) f = 0 := by
+    funext t
+    simp only [onSet_apply, Pi.zero_apply]
+    split_ifs with ht
+    swap
+    · rfl
+    obtain ⟨i, hi⟩ := hno t ht
+    have c1 := congrFun (hY 1) t
+    have c2 := congrFun (hY 2) t
+    simp only [onSet_apply, ht, ↓reduceIte, MovingFrame.cross_apply, hjf, h0t, Matrix.cons_val, Fin.isValue, Pi.sub_apply, Pi.mul_apply, Pi.zero_apply] at c1 c2
+    fin_cases i
+    · simp [h0t] at hi
+    · simp only [Fin.isValue, Fin.mk_one] at hi
+      have e : f t * (d 1 - aVec M 1 t * d 0) = 0 := by linear_combination c2
+      exact (mul_eq_zero.1 e).resolve_right
+        (sub_ne_zero.2 fun h => hi (by rw [h, mul_comm]))
+    · simp only [Fin.isValue, Fin.reduceFinMk] at hi
+      have e : f t * (aVec M 2 t * d 0 - d 2) = 0 := by linear_combination c1
+      exact (mul_eq_zero.1 e).resolve_right
+        (sub_ne_zero.2 fun h => hi (by rw [← h, mul_comm]))
+  have hf0 := eq_zero_of_onY hm hs hP hfJ hfY
+  have hft : ∀ t, f t = 0 := fun t => by rw [hf0]; rfl
+  apply hc
+  funext i t
+  fin_cases i <;>
+    simp only [MovingFrame.cross_apply, hjf, hft, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk,
+      Matrix.cons_val, Fin.isValue, Pi.sub_apply, Pi.mul_apply, Pi.zero_apply] <;> ring
+
+/-- `dim T(H) = 1`: in the case `k = 11` there is exactly one linear relation on `H`. -/
+theorem finrank_Tsp_H (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) :
+    finrank F (Tsp (aVec M) Hᴱ) = 1 := by
+  obtain ⟨-, -, -, -, -, -, -, -, -, dH, -⟩ := E11Bridge.e11_data hm hs hP
+  have hc := MovingFrame.finrank_Tsp (K := F) (a := aVec M) (J := Hᴱ)
+  rw [hk, dH] at hc
+  omega
+
+/-- **A nonzero relation has at most one projective zero** (Astra §3, "eine Kombination hat
+höchstens einen projektiven Nullpunkt", here for arbitrary points): by K35a. -/
+theorem zero_unique (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) {w : Fin 3 → V} (hw : w ∈ Tsp (aVec M) Hᴱ) (hw0 : w ≠ 0)
+    {d d' : Fin 3 → F} (hd0 : d ≠ 0) (hd : ∑ i, d i • w i = 0) (hd' : ∑ i, d' i • w i = 0) :
+    ∃ μ : F, d' = μ • d := by
+  obtain ⟨-, -, -, -, -, -, -, -, -, -, -, -, hK⟩ := E11Bridge.e11_data hm hs hP
+  have h2 := two_le_finrank_span (M := M) (W := Jspace M)
+    (fun D hD hD0 v hv hDv => (hK v hv D hD hDv).resolve_left hD0)
+    (fun i => MovingFrame.Hsp_le _ (mem_piU.1 hw.1 i))
+    (by rw [← MovingFrame.lin_apply (K := F)]; exact LinearMap.mem_ker.1 hw.2) hw0
+  have r := LinearMap.finrank_range_add_finrank_ker (Fintype.linearCombination F w)
+  rw [Fintype.range_linearCombination] at r
+  simp only [Module.finrank_fin_fun] at r
+  have hker : finrank F (LinearMap.ker (Fintype.linearCombination F w)) ≤ 1 := by omega
+  have hdk : d ∈ LinearMap.ker (Fintype.linearCombination F w) := by
+    rw [LinearMap.mem_ker, Fintype.linearCombination_apply]; exact hd
+  have hdk' : d' ∈ LinearMap.ker (Fintype.linearCombination F w) := by
+    rw [LinearMap.mem_ker, Fintype.linearCombination_apply]; exact hd'
+  obtain ⟨v, hv⟩ := finrank_le_one_iff.1 hker
+  obtain ⟨c, hc⟩ := hv ⟨d, hdk⟩
+  obtain ⟨c', hc'⟩ := hv ⟨d', hdk'⟩
+  have e := congrArg Subtype.val hc
+  have e' := congrArg Subtype.val hc'
+  simp only [Submodule.coe_smul] at e e'
+  have hc0 : c ≠ 0 := by
+    rintro rfl
+    apply hd0
+    rw [← e, zero_smul]
+  refine ⟨c' * c⁻¹, ?_⟩
+  rw [← e', ← e, smul_smul, mul_assoc, inv_mul_cancel₀ hc0, mul_one]
+
+/-- **Finitely many directions** (Astra §4, fourth paragraph, "Nur endlich viele projektive d
+sind möglich"): there is a vector `d₀` (a zero of the relation on `H`, or `0`) such that the
+direction `d` of every `j ∈ J³` with `(a × j)_Y = 0`, `a × j ≠ 0` is a multiple of `d₀` or
+parallel to `a(t)` for a `t ∈ Y`. -/
+theorem dirs_finite (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) :
+    ∃ d₀ : Fin 3 → F, ∀ j ∈ piU 3 (Jspace M),
+      (∀ i, onSet (Yset M) (MovingFrame.cross F (aVec M) j i) = 0) →
+      MovingFrame.cross F (aVec M) j ≠ 0 → ∀ d : Fin 3 → F, d ≠ 0 →
+      ∑ i, d i • MovingFrame.cross F (aVec M) j i = 0 →
+      (∃ μ : F, d = μ • d₀) ∨ ∃ t ∈ Yset M, ∀ i, d i = d 0 * aVec M i t := by
+  have h1 : finrank F (Tsp (aVec M) Hᴱ) = 1 := finrank_Tsp_H hm hs hP hk
+  obtain ⟨w₀, hw₀0, hw₀⟩ := finrank_eq_one_iff'.1 h1
+  have hw₀m := w₀.2
+  have hw₀0' : (w₀ : Fin 3 → V) ≠ 0 := fun h => hw₀0 (Subtype.ext h)
+  by_cases hz : ∃ d₀ : Fin 3 → F, d₀ ≠ 0 ∧ ∑ i, d₀ i • (w₀ : Fin 3 → V) i = 0
+  · obtain ⟨d₀, hd₀0, hd₀⟩ := hz
+    refine ⟨d₀, fun j hj hY hc d hd0 hd => ?_⟩
+    rcases zero_or_point hm hs hP hj hY hc hd0 hd with ⟨w, hw, hw0, hdw⟩ | h
+    · left
+      obtain ⟨c, hc⟩ := hw₀ ⟨w, hw⟩
+      have e := congrArg Subtype.val hc
+      simp only [Submodule.coe_smul] at e
+      have hc0 : c ≠ 0 := by rintro rfl; apply hw0; rw [← e, zero_smul]
+      have hd' : ∑ i, d i • (w₀ : Fin 3 → V) i = 0 := by
+        rw [← e] at hdw
+        simp only [Pi.smul_apply, smul_comm (d _) c, ← Finset.smul_sum] at hdw
+        exact (smul_eq_zero.1 hdw).resolve_left hc0
+      exact zero_unique hm hs hP hw₀m hw₀0' hd₀0 hd₀ hd'
+    · exact Or.inr h
+  · refine ⟨0, fun j hj hY hc d hd0 hd => ?_⟩
+    rcases zero_or_point hm hs hP hj hY hc hd0 hd with ⟨w, hw, hw0, hdw⟩ | h
+    · exfalso
+      obtain ⟨c, hc⟩ := hw₀ ⟨w, hw⟩
+      have e := congrArg Subtype.val hc
+      simp only [Submodule.coe_smul] at e
+      have hc0 : c ≠ 0 := by rintro rfl; apply hw0; rw [← e, zero_smul]
+      apply hz
+      refine ⟨d, hd0, ?_⟩
+      rw [← e] at hdw
+      simp only [Pi.smul_apply, smul_comm (d _) c, ← Finset.smul_sum] at hdw
+      exact (smul_eq_zero.1 hdw).resolve_left hc0
+    · exact Or.inr h
+
+/-! ## `dim D = 5` -/
+
+/-- **One common direction** (Astra §4, fifth paragraph, "wegen des unendlichen Körpers …
+endliche Vereinigung linearer Unterräume"): there is `e ≠ 0` with `Σ eᵢ (a × j)ᵢ = 0` for every
+`j ∈ D`. -/
+theorem common_dir (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2) :
+    ∃ e : Fin 3 → F, e ≠ 0 ∧ ∀ j ∈ Dtr M, ∑ i, e i • MovingFrame.cross F (aVec M) j i = 0 := by
+  obtain ⟨d₀, hd₀⟩ := dirs_finite hm hs hP hk
+  obtain ⟨h0, -⟩ := E11Bridge.e11_data hm hs hP
+  let E : Option (Fin 54) → (Fin 3 → F) := fun o => match o with
+    | none => d₀
+    | some t => fun i => aVec M i t
+  let φ : (Fin 3 → F) → (Dtr M →ₗ[F] V) := fun e =>
+    (∑ i, e i • (LinearMap.proj i).comp (MovingFrame.cross F (aVec M))).comp (Dtr M).subtype
+  have hφ : ∀ e (j : Dtr M), φ e j = ∑ i, e i • MovingFrame.cross F (aVec M) (j : Fin 3 → V) i :=
+    fun e j => by simp [φ]
+  by_contra hno
+  simp only [not_exists, not_and] at hno
+  classical
+  let p : Option (Fin 54) → Submodule F (Dtr M) := fun o =>
+    if E o = 0 then ⊥ else LinearMap.ker (φ (E o))
+  have hnt : Nontrivial (Dtr M) := by
+    apply Module.nontrivial_of_finrank_pos (R := F)
+    have := (five_le_finrank_D hm hs hP hk hu).2
+    omega
+  have hp : ∀ o, p o ≠ ⊤ := by
+    intro o
+    by_cases hE : E o = 0
+    · simp only [p, hE, ↓reduceIte]
+      exact bot_ne_top
+    · simp only [p, hE, ↓reduceIte]
+      intro htop
+      apply hno (E o) hE
+      intro j hj
+      rw [← hφ (E o) ⟨j, hj⟩]
+      rw [LinearMap.ker_eq_top.1 htop]
+      rfl
+  obtain ⟨x, hx⟩ := Submodule.exists_forall_notMem_of_forall_ne_top p hp
+  have hmem : ∀ o, E o ≠ 0 → ∑ i, E o i • MovingFrame.cross F (aVec M) (x : Fin 3 → V) i = 0 →
+      x ∈ p o := by
+    intro o hE h
+    simp only [p, hE, ↓reduceIte, LinearMap.mem_ker, hφ]
+    exact h
+  have hEt : ∀ t, E (some t) ≠ 0 := by
+    intro t h
+    have := congrFun h 0
+    simp only [E, Pi.zero_apply, h0, Pi.one_apply] at this
+    exact one_ne_zero this
+  by_cases hc : MovingFrame.cross F (aVec M) (x : Fin 3 → V) = 0
+  · exact hx (some 0) (hmem (some 0) (hEt 0) (by simp [hc]))
+  have hdim := finrank_dirs hm hs hP hk hu x.2 hc
+  obtain ⟨d, hd, hd0⟩ := Submodule.exists_mem_ne_zero_of_ne_bot
+    (Submodule.one_le_finrank_iff.1 (le_of_eq hdim.symm))
+  rw [LinearMap.mem_ker, Fintype.linearCombination_apply] at hd
+  have hxm := x.2
+  have hY := (mem_Dtr_iff hm hs hP hxm.1).1 hxm
+  rcases hd₀ x hxm.1 hY hc d hd0 hd with ⟨μ, hμ⟩ | ⟨t, -, ht⟩
+  · have hμ0 : μ ≠ 0 := by rintro rfl; apply hd0; rw [hμ, zero_smul]
+    have hd₀0 : d₀ ≠ 0 := by rintro rfl; apply hd0; rw [hμ, smul_zero]
+    apply hx none (hmem none hd₀0 ?_)
+    have e : ∑ i, d i • MovingFrame.cross F (aVec M) (x : Fin 3 → V) i =
+        μ • ∑ i, d₀ i • MovingFrame.cross F (aVec M) (x : Fin 3 → V) i := by
+      rw [Finset.smul_sum]
+      refine Finset.sum_congr rfl fun i _ => ?_
+      rw [hμ, Pi.smul_apply, smul_eq_mul, mul_smul]
+    rw [hd, eq_comm, smul_eq_zero] at e
+    exact e.resolve_left hμ0
+  · have hd00 : d 0 ≠ 0 := by
+      intro h; apply hd0; funext i; rw [ht i, h, zero_mul, Pi.zero_apply]
+    apply hx (some t) (hmem (some t) (hEt t) ?_)
+    · have e : ∑ i, d i • MovingFrame.cross F (aVec M) (x : Fin 3 → V) i =
+          d 0 • ∑ i, E (some t) i • MovingFrame.cross F (aVec M) (x : Fin 3 → V) i := by
+        rw [Finset.smul_sum]
+        refine Finset.sum_congr rfl fun i _ => ?_
+        rw [ht i, mul_smul]
+      rw [hd, eq_comm, smul_eq_zero] at e
+      exact e.resolve_left hd00
+
+end E11
+
+end YangBounds.E11Elf
