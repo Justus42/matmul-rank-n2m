@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-22T18:35+01:00"
+stand: "2026-12-22T18:45+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -271,6 +271,8 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-gegenlesung-register-und-lemma-d, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "13.3: Registerregeln von D3 §§5–6 und Lemma D gegenlesen", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-register-und-lemma-d.md", status: abgelegt, seit: "2026-12-22" }
+  - { id: opus-nachbau-c12-lifts, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "C₁₂ Nr. 2: unabhängiger Nachbau der Grad-eins-Lifts (Einzelatom, Dreieratom)", datei: "erkundung/a10-a12/auftrag-opus-nachbau-c12-lifts.md", status: abgelegt, seit: "2026-12-22" }
   - { id: s18-14-sol-eintrag, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Stufe 18: Sol als eigener Eintrag in automation.methods (Widerspruch models gegen tool_setup)", datei: "erkundung/stufe18/s18-14-auftrag-sol-eintrag.md", status: abgelegt, seit: "2026-12-22" }
   - { id: s18-13-quellen-und-herkunft, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Stufe 18: Yang auf other, alle Quellen Label gegen Notiz, Stapletons Voraussetzung, Urheber der Datensuche", datei: "erkundung/stufe18/s18-13-auftrag-quellen-und-herkunft.md", status: zurueck, seit: "2026-12-22", hinweis: "#1945 nach stufe18 gemergt" }
   - { id: opus-gegenlesung-13-3-pi-drei, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung von Dots π′ = 3 (Nebentupel, (1,1,1), (0,1,1) mit Hebung) und Astra §6 erster Absatz", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus-gegenlesung-13-3-pi-drei.md", status: zurueck, seit: "2026-12-22", hinweis: "trägt unter den übernommenen Eingängen; Astra §6 trägt" }

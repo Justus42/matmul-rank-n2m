@@ -11509,3 +11509,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** Lesenotiz (mit Lage und offenen Vorbehalten), Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertneunundzwanzigster Teil: Abschlussaufträge für den binären Dreizehner
+
+- **Abgelegt (Ausgabe nach Merge):**
+  - `opus-gegenlesung-register-und-lemma-d`: Registerregeln von D3 §§5–6 und Lemma D.
+  - `opus-nachbau-c12-lifts`: unabhängiger Nachbau der zwei Grad-eins-Lifts von C₁₂ Nr. 2 (Front 9).
+- **Korrigiert (Lesenotiz):** Die Paarzahl aus SK §2.1 ist bereits gegengelesen (`gegenlesung-paarzahl.md`).
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.

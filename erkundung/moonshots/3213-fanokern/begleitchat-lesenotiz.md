@@ -1036,3 +1036,16 @@ Damit wäre R_F₂(⟨3,2,13⟩) = 65 hergeleitet, als Prosa mit Programmen. Was
 - Lemma D und die Paarzahl aus SK §2.1, beide Prosa.
 
 Bevor `r-3213` (F₂) oder das Lagebild etwas Neues sagen, sollten diese Stellen gegengelesen oder nachgebaut sein. Die Entscheidung trifft Justus.
+
+## Abschlussaufträge für m = 13 über F₂ (22.12.2026)
+
+**Korrektur zum vorigen Eintrag:** Die Paarzahl aus SK §2.1 ist schon gegengelesen (`gegenlesung-paarzahl.md`). Offen sind nur noch:
+- die Registerregeln von D3 §§5–6;
+- Lemma D;
+- die zwei Grad-eins-Lifts von C₁₂ Nr. 2.
+
+Aufträge:
+- `auftrag-opus-gegenlesung-register-und-lemma-d.md`: Registerregeln und Lemma D.
+- `erkundung/a10-a12/auftrag-opus-nachbau-c12-lifts.md`: unabhängiger Nachbau der Lifts. Er geht an Opus und nicht an Dot, weil die Programme von ChatGPT stammen.
+
+Beide laufen unabhängig voneinander.
