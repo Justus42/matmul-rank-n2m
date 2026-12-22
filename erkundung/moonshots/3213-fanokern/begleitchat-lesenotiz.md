@@ -618,3 +618,13 @@ Auftrag `auftrag-fable-13-3-rest.md` (Claude Code, Fable, Effort high).
 **Nachgerechnet (Begleitchat).** `run.sh` (6 s): `lauf.txt` und `rest-nach-farbquotient.jsonl` gleich.
 
 **Folge.** S0 an Opus (`auftrag-gegenlesung-fable-13-3-rest.md`), S1 an Dot (`auftrag-chatgpt-13-3-klassen-eins-zwei.md`), parallel.
+
+## Fremde Weiterverwendung und Wierengas Stationarität (22.12.2026)
+
+**Nachgesehen (Begleitchat, Repo von N. Wierenga bei `879ac7e4e413c470c8f92c40a545bbcba642b8a4`).** Wierengas Beweis für R_ℂ(⟨4,4,4⟩) ≥ 40 (PALOMAR-2026-12-21-000099) benutzt unsere Untergrenze R(⟨4,2,4⟩) ≥ 26 (PALOMAR-2026-11-26-000064) als Eingang:
+- `YangBridge.lean` wendet `YangBounds.Transponiert444.rank_four_two_four_ge_26` an.
+- `formalization.yaml` führt unseren Lean-Baum bei `53e96083…` als `builds-on`. Er nennt Justus Jeserigk als Autor des ⟨4,2,4⟩-Eintrags.
+- 26 Module aus `YangBounds/` sind unverändert gebündelt, mit `YangBounds/LICENSE` (Apache 2.0).
+- Laut Dot enthält der Beweis auch R(⟨3,4,4⟩) ≥ 33 in Charakteristik null. Vom Begleitchat nicht nachgesehen.
+
+**Hinweis von Dot (übernommen, nicht geprüft).** Wierengas Stationarität beweglicher Räume (`proof/stability.md`, Kapitel 8) braucht einen Faktor 2. Dot schlägt einen Ersatz über Hasse-Koeffizienten vor und will ihn am Keilraum von 13.3 testen. Daraus der Auftrag `auftrag-chatgpt-13-3-stationaritaet.md`, Ziel: der Zweig σ ≠ 0 bei π′ = 4. Schritt S1 geht dafür an Claude Code (`auftrag-opus-13-3-klassen-eins-zwei.md`).

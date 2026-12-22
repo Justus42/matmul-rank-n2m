@@ -11269,3 +11269,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechster Teil: Wierengas Stationarität, Aufträge umverteilt
+
+- **Fremde Weiterverwendung:** N. Wierengas Eintrag zu R_ℂ(⟨4,4,4⟩) ≥ 40 (PALOMAR-2026-12-21-000099) baut auf unserem Lean-Baum bei `53e96083` auf. Er benutzt `rank_four_two_four_ge_26` und bündelt 26 Module aus `YangBounds/` unverändert, mit Lizenzdatei. Vom Begleitchat am Repo nachgesehen.
+- **Vergeben:** Dot `chatgpt-13-3-stationaritaet` (Hasse-Ersatz für Wierengas Stationarität gegen σ ≠ 0 bei π′ = 4); Opus 5.5 `opus-13-3-klassen-eins-zwei` (S1, statt Dot). `chatgpt-13-3-klassen-eins-zwei` ging nicht hinaus.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

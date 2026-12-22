@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **905.**, der nächste der **906.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **906.**, der nächste der **907.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -381,3 +381,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 07:45:** Dot π′ = 4, θ = 2 (Keilraum; Binärzweig bei max β_c ≤ 8 fällt; keine Zeile fällt; ungeprüft) abgelegt; zusammen mit dem Transfer 71 Zeilen. Vergeben: Dot π′ = 4 Rest; Opus 5.5 high Gegenlesung der π′ = 4-Werkzeuge. #1904 (S18-11) wartet auf den Nachtrag. LOG-Teil 903, nächster der 904.
 - **22.12., 08:45:** Opus #1908 (π′ = 4-Werkzeuge tragen) und Dot π′ = 4 Rest (keine Zeile fällt, 71 bleiben) abgelegt. #1904 (S18-11 mit Nachtrag) geprüft, bereit zum Merge an `stufe18`, danach neue Palomar-Einreichung. Vergeben: Fable `fable-13-3-rest`; Dot vorerst kein Zeilenauftrag bei π′ = 4. LOG-Teil 904, nächster der 905.
 - **22.12., 11:30:** A₉ neu eingereicht bei `926ced2d` (alte Einreichung zurückgezogen). Fable #1910 (Satz U, 14 Klassen, keine Zeile fällt) abgelegt. Vergeben: Opus 5.5 high S0-Gegenlesung; Dot S1 (Klassen 1 und 2). LOG-Teil 905, nächster der 906.
+- **22.12., 11:45:** Wierengas ⟨4,4,4⟩-Beweis baut auf unserem ⟨4,2,4⟩ ≥ 26 auf (26 Module übernommen). Dot bekommt die Stationarität (Hasse) gegen σ ≠ 0 bei π′ = 4; S1 an Opus 5.5 medium; S0 an Opus 5.5 high unverändert. LOG-Teil 906, nächster der 907.
