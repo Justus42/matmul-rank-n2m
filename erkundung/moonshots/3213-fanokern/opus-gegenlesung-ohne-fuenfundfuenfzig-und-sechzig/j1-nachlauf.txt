@@ -1,0 +1,8 @@
+141: if(sum<18||X.n!=3*h-4)return;
+ausgabe-j1-voll.txt reproduziert
+e 0 regular 3488927 trials 24422489 rank 32557 compatible 0
+e 1 regular 175533 trials 109357059 rank 2250 compatible 0
+
+real	0m25.934s
+user	0m25.551s
+sys	0m0.185s
