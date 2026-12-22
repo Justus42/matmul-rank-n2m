@@ -132,7 +132,7 @@ R₂(12) = 60             [Prosa gg, bedingt auf Rahmeneingänge; zwei Suchprogr
    │  m = 13: Lemma S mit k ≤ 12; Quotient nach einem Paarvektor ist ein 60er für ⟨3,2,12⟩;
    │          55 direkt in PV §4, E13 §5, P3 §5 (Bestandsaufnahme A28); 50 im Brent-Außenquotienten (d = 3)
    ▼
-R₂(13) = 65 ?           [offen: 13.3, π′ = 3]
+R₂(13) = 65            [Prosa mit Programmen, alle Teile gegengelesen (Stand 22.12.); ohne 55 und 60, siehe unten]
    │  m = 14: Lemma S braucht R₂(13) = 65; Paarschranke π′ ≤ 3 neu zu rechnen
    ▼
 R₂(14) = 70 ? ──► R₂(15) = 75 ?   [offen]
@@ -149,15 +149,17 @@ R₂(14) = 70 ? ──► R₂(15) = 75 ?   [offen]
 - A₁₃ fällt über Opus' Abstieg und Dots Restfall [ger, nicht gegengelesen; Dot urteilt in `chatgpt-straffe-kette-13-3.md`].
 - π′ = 1 fällt [gg: Opus #1888], π′ = 2 fällt [gg: Opus #1894], π′ = 5 fällt [gg: Opus #1899].
 - π′ = 4: Register leer [gg: Opus #1924 Zählteil, #1926 Strukturteil].
-- π′ = 3: Nebentupel (1,1,1) leer [ger]. Offen sind (0,1,1) mit 66 Zeilen und (0,0,1), der 60er-Quotient.
+- π′ = 3: alle drei Nebentupel leer: (1,1,1) und (0,1,1) nach Dot [gg: Opus #1947], (0,0,1) nach Opus #1939 [gg: Dot].
+- Registerregeln von D3 §§5–6 und Lemma D [gg: Opus #1952]; C₁₂-Lifts von Nr. 2 unabhängig nachgebaut [Opus #1956, Projektionsschritt nur nachgelaufen].
 
-**Glieder, die offen oder nur Prosa sind:**
-1. E₁₁ in Lean. Daran hängen 55 in Lean, C₁₂ über den E₁₁-Hebel und mittelbar m = 13 bis 15.
-2. R₂(12) = 60. Nur Prosa, gegengelesen, bedingt auf die Rahmeneingänge; Ein-Programm-Stellen `lift.cpp` und `tl_fast.cpp`.
-3. A₁₃-Abstieg, nicht gegengelesen.
-4. 13.3 bei π′ = 3.
-5. m = 14, 15: setzt R₂(13) und R₂(14) voraus. Dazu ist der Zweig θ = 0 von 14.3 und 15.3 der straffe Typ und offen.
-6. Gegenlesungen, die fehlen: `chatgpt-13-3-pi-drei-eins-eins-eins.md`, die Teile §§5–6 von `chatgpt-13-3-pi-drei.md` und `opus56-moonshot-m14-m15.md`.
+**Nachtrag 22.12.2026 (Begleitchat): 13.3 ohne die 55 und die 60.** Dots Atlas (`moonshots/3213-fanokern/chatgpt-13-3-ohne-fuenfundfuenfzig.md`) ersetzt die direkten Nutzungen der 55. Dots Satz P (`…/chatgpt-13-3-punktdirektheit.md`) gibt f₁ ≤ 1 ohne die 60: Ein Linienschnitt mit f(U) = 2 vererbt den H-Raum, und der geerbte 59er gehört nur zu C₁₂. Die C₁₂-Fallbeweise brauchen nach der Abhängigkeitsprüfung weder die 55 noch die 60 noch die Nichtexistenz von E₁₁ [gg: Opus #1942, trägt mit Vorbehalten]. Damit hängt m = 13 über F₂ **nicht** mehr an E₁₁ (11,21). Die Pfeile oben von 11 und 12 nach 13 gelten nur noch für den alten Weg. m = 11 und m = 12 hängen weiter an E₁₁ (A₁₂ über Lemma S mit k ≤ 11).
+
+**Glieder, die offen oder nur Prosa sind** (Stand 22.12.2026, Begleitchat):
+1. E₁₁ (11,21). Daran hängen die 55 und über A₁₂ die 60, nicht mehr m = 13. In Lean ist u = 2 teilweise erledigt (`paket-e11-elf`, #1940).
+2. R₂(12) = 60. Nur Prosa, gegengelesen, bedingt auf die Rahmeneingänge und auf E₁₁. Die C₁₂-Lifts sind nachgebaut (#1956).
+3. A₁₃: Dots Restfall (`a10-a12/chatgpt-a13-restfall.md`) ist nicht gegengelesen. Opus' Abstieg hat Dot in SK Teil 1 gegengelesen.
+4. m = 13 insgesamt: Prosa mit Programmen, nicht in Lean. Projektionsschritt der C₁₂-Lifts nur nachgelaufen.
+5. m = 14, 15: R₂(13) = 65 liegt jetzt als Prosa vor. Der Zweig θ = 0 von 14.3 und 15.3 ist der straffe Typ und offen. `opus56-moonshot-m14-m15.md` ist nicht gegengelesen.
 
 **Rang 2 der Bestandsaufnahme** (`bestandsaufnahme-werkzeuge-f2.md`, Teil B) [vermutet]: Ersetzt man an jeder Stelle der 13.3-Kette, die 55 benutzt, die Untergrenze durch die Direktheit der Farbhüllen aus K13 §1, so hinge die Kette nicht mehr an E₁₁ (11,21). Erster Schritt: eine Liste der Nutzungsstellen in PV, E13, P3, PR, TZ. Satz U und die rahmenfreie Paarzahl brauchen nach den Gegenlesungen keinen exakten Rang (ebenda, Ränge 11, 12).
 
