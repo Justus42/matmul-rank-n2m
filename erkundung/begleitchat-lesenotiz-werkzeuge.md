@@ -39,3 +39,11 @@ Hinweis von Dot: Lao, Pham, Ta, Vu, „Block Tensor Rank of Sum-Rank Metric Code
 - Idee für m = 14/15: die drei Fano-Farben gemeinsam als gewichteten Code behandeln (Y belastet zwei Farbblöcke, Ω drei). Statt drei getrennter Budgets entstünde ein Filter über alle Linearkombinationen der Projektionen.
 - **Einschränkung:** Ihre Schranke gilt für einen blockgebundenen Rang, nicht für unseren Tensorrang. Übertragbar ist nur die Methode. Der Abstandsansatz gehört zur Familie Brockett–Dobkin/JaJa, die bei ⟨3,2,m⟩ über F₂ bisher schwächere Werte gab.
 - **Erster Test, wenn m = 14/15 dran ist:** den gemeinsamen Filter auf ein bekanntes Register anwenden (etwa die 111 Zeilen bei π′ = 3) und prüfen, ob er dort etwas von selbst ausschließt.
+
+## Dot: Rangabschälung (Anthropic crypto-notes 211) am E₁₁-Kontrollfall (22.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-rangabschaelung-e11.md` mit Prüfer. Den Prüfer hat der Begleitchat nachgelaufen, die Ausgabe ist gleich. Die Quelle (github.com/anthropics/crypto-notes, Notiz 211) ist nicht nachgesehen.
+- **Abschällemma (hergeleitet, unabhängig vom Partitionsrang-Hauptsatz).** Für einen linearen Matrixraum über F₂ mit Maximalrang r gilt: Nach einem Maximalrang-Pivot hat die gemeinsame Restecke Rang ≤ ⌊r/2⌋. Bei r = 2 oder 3 genügt danach eine weitere Zeile oder Spalte. Voraussetzung ist ein Ranglimit für den **ganzen** linearen Raum, nicht nur für Erzeuger oder Punkte.
+- **Kontrollfall E₁₁, D mit dim D = 5:** Das Lemma greift nicht, weil mindestens 24 der 31 Elemente vollen Rang 3 haben.
+- **Nebenbefund:** Die Rang-≤2-Lage von D liegt in sieben Teilräumen D_G, einem je Fano-Gerade, mit dim D_G ≤ dim D − dim H. Bei Defekt eins sind das höchstens sieben Kandidaten. Das kann künftige Aufzählungen verkleinern.
+- **Einsatz:** erst an einem echten gemeinsamen Fehlerkanal bei m = 14, dessen Maximalrang kleiner ist als beide Matrixmaße. Kandidaten liefert `opus-m14-f2-lage.md`.

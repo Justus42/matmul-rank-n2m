@@ -1092,3 +1092,16 @@ Für m = 13 ist E₁₁ nach #1942 nicht mehr nötig, für ⟨3,2,11⟩ selbst b
 - C₁₂-Lifts: #1956.
 
 Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und `trio.cpp` mit Astras Orbitgeneratoren. Er ist gelesen und nachgelaufen, aber nicht nachgebaut. Damit ist R_F₂(⟨3,2,13⟩) = 65 hergeleitet, als Prosa mit Programmen und ohne Lean. Ob und wie `r-3213` und das Lagebild das zeigen, entscheidet Justus.
+
+## Opus, #1962: Gegenlesung des A₁₃-Restfalls (22.12.2026)
+
+**Urteil (übernommen):** trägt, bedingt auf die übernommenen Eingänge (Opus §1.6, Astra §§2–3).
+- Der Quotientenschluss 4 > 3 trägt.
+- Der endliche Test ist vollständig und unabhängig nachgebaut.
+- Weder der Restfall noch sein Anschluss brauchen die 55, die 60 oder E₁₁.
+
+**Nachgerechnet (Begleitchat):** `run.sh` läuft durch: Dots Prüfer gibt eine zeichengleiche Ausgabe, der Nachbau läuft mit allen H.
+
+**Formfehler:** Der Bericht verlinkt `pruefer-lauf.log`, `nachbau.log` und `nachbau-allH.log`, die im PR fehlen. `run.sh` erzeugt sie neu.
+
+**Lage m = 13 über F₂:** Damit ist auch der A₁₃-Restfall gegengelesen. Offen bleibt nur der Projektionsschritt der C₁₂-Lifts (nur nachgelaufen). Nichts davon ist in Lean.

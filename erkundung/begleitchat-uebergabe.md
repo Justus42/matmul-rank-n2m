@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **934.**, der nächste der **935.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **935.**, der nächste der **936.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -430,3 +430,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - **Prüfliste, Punkt 5 (neu):** Vor jeder Einreichung die bekannten Feldgrenzen von Palomar maschinell prüfen: jede `role` höchstens 200 Zeichen, `project.description` höchstens 10 000 Zeichen.
   - LOG-Teil 933, nächster der 934.
 - **22.12., 22:45:** A₉ ist eingereicht bei 2f2a8f12, die mechanische Prüfung ist bestanden. Lagebild §3 und `stand.yml` (`f2-m13-gesamt`) zeigen jetzt m = 13 über F₂. Abgelegt sind A₁₃-Restfall, Lean E₁₁ Rang drei und m = 14 Lage. Fable Ersparnis wird neu ausgegeben, weil er nie gestartet war. LOG-Teil 934, nächster der 935.
+- **22.12., 23:05:** A₁₃-Restfall gegengelesen (#1962). Lage bei m = 14 (#1963) aufgenommen, dazu Dots Rangabschälung als Werkzeug. Für m = 13 über F₂ ist nur der Projektionsschritt der C₁₂-Lifts offen; die Entscheidung zu `r-3213` liegt bei Justus. Für m = 14 sind abgelegt: Gegenlesung typ-3000/4001 (Opus) und Gegenlesung der Lage (Dot). Lean E₁₁ Rang drei und Fable Ersparnis laufen oder sind ausgegeben. LOG-Teil 935, nächster der 936.
