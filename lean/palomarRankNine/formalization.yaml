@@ -231,7 +231,7 @@ sources:
     type: paper
     id: "doi:10.1137/0120004"
     location: "SIAM J. Appl. Math. 20(1) (1971), 30-36; technical report TR 69-44, Cornell University (1969)"
-    relationship: background
+    relationship: other
     note: >-
       R(<a,2,b>) <= ceil((3ab + max(a,b))/2), independently of the field, which is 45 at
       (a,b) = (3,9); the technical report of 1969 conjectures optimality. Source of the
@@ -251,7 +251,7 @@ sources:
     type: paper
     id: "arXiv:2606.13408"
     location: "version 3 of 14 August 2026; Section 7.1(i), building blocks in Section 7.1 (i) to (v)"
-    relationship: background
+    relationship: other
     note: >-
       Reproduces the construction of Hopcroft and Kerr. The three diagonal methods of
       Section 7.1(i), two products each, are taken verbatim into the data file
