@@ -202,7 +202,7 @@ Fall A, P₁ = 1, P₂ = 2. Von 17 Konfigurationen haben 14 Überlebende:
 
 Ohne Überlebende: (1,1,2,2,3), (1,1,2,3,3), (1,2,3,3,3). Das sind genau die Konfigurationen mit allen reinen Punkten auf der Geraden {1, 2, 3}. Die SAT-Läufe aus §6 schließen sie ebenfalls aus.
 
-**Einordnung.** Die Beispiele stammen alle aus der ersten Typverteilung der Aufzählung, u = v = (1,…,1). Dort haben zwei reine Basisvektoren der Farbe 2 denselben rechten Vektor an verschiedenen Punkten. Nach den Zwischenständen in `out/c6_*.log` kommen auch Überlebende mit u ≠ v vor (nachgerechnet). Die Filter sehen weder die Farbe 1 noch die Ω einzeln. Nach meiner Einschätzung muss ein weiterer Schritt die Bedingung (Mb) aus `model2.py` einbeziehen, also die Projektion auf A ⊗ W₀, und die Farbe 1 mit (G5). *Vermutet:* Das wird die Zahl stark senken. Belegt ist das nicht.
+**Einordnung.** Die Beispiele stammen alle aus der ersten Typverteilung der Aufzählung, u = v = (1,…,1). Dort haben zwei reine Basisvektoren der Farbe 2 denselben rechten Vektor an verschiedenen Punkten. Nach den Zwischenständen in `out/c6_*_layouts.txt` kommen auch Überlebende mit u ≠ v vor (nachgerechnet). Die Filter sehen weder die Farbe 1 noch die Ω einzeln. Nach meiner Einschätzung muss ein weiterer Schritt die Bedingung (Mb) aus `model2.py` einbeziehen, also die Projektion auf A ⊗ W₀, und die Farbe 1 mit (G5). *Vermutet:* Das wird die Zahl stark senken. Belegt ist das nicht.
 
 ## 6. SAT-Modelle (Nebenergebnis)
 

@@ -18,12 +18,12 @@ python3 run7.py 1 2 > "$OUT/py7_12.txt"
 python3 run7.py 1 1 > "$OUT/py7_11.txt"
 cat "$OUT"/c7_*.txt "$OUT"/py7_*.txt
 # w = 6: case B in one part, case A in three parts, in parallel
-"$OUT/enumc" 6 1 1 "$OUT/slist_11.txt" 1 0 > "$OUT/c6_11_0.txt" 2> "$OUT/c6_11_0.log" &
+"$OUT/enumc" 6 1 1 "$OUT/slist_11.txt" 1 0 > "$OUT/c6_11_0.txt" 2> "$OUT/c6_11_0_layouts.txt" &
 for p in 0 1 2; do
-  "$OUT/enumc" 6 1 2 "$OUT/slist_12.txt" 3 $p > "$OUT/c6_12_$p.txt" 2> "$OUT/c6_12_$p.log" &
+  "$OUT/enumc" 6 1 2 "$OUT/slist_12.txt" 3 $p > "$OUT/c6_12_$p.txt" 2> "$OUT/c6_12_${p}_layouts.txt" &
 done
 wait
-python3 collect.py "$OUT"/c6_*_?.txt "$OUT"/c7_*_?.txt | tee "$OUT/summary.txt"
+python3 collect.py "$OUT"/c6_1?_?.txt "$OUT"/c7_*_?.txt | tee "$OUT/summary.txt"
 if [ "$1" = "sat" ]; then
   python3 smoke.py 7 1 5 5 8 2 0 1 2 | tee "$OUT/smoke.txt"
   for a in "1 2 6" "1 2 7" "1 1 6" "1 1 7"; do
