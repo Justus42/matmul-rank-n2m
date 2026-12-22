@@ -1,0 +1,7 @@
+3-dim quotient subspaces spanned by product images: 206209
+product spans of optimal decompositions: 339
+distinct path spaces V: 339
+spaces with a nonzero Y triple: 0
+pure rank of V -> number of spaces: [(3, 339)]
+positive control flagged: True
+spaces containing two of the three canonical Y paths at one point: 0
