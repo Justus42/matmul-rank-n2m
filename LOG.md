@@ -11380,3 +11380,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebzehnter Teil: Lagebild und Verständnisfrage zur Steigung
+
+- **Anlass:** Justus fragt nach einem Lagebild für m > 20, nach allgemeinen Regeln und danach, warum ⟨3,2,m⟩ anders als n + p ≥ 6 spart.
+- **Vergeben:** Opus `opus-lagebild`, das neue `erkundung/lage-n2m.md`.
+- **Abgelegt, geht nach dem Lagebild hinaus:** Fable `fable-ersparnis-und-steigung`.
+- **Korrigiert:** Die Bestandsaufnahme hat sechzehn, nicht zwölf Kandidaten. Berichtigt in `stand.yml` und in der Lesenotiz der Werkzeuge; der Eintrag im dreizehnten Teil weiter oben nennt keine Zahl.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.

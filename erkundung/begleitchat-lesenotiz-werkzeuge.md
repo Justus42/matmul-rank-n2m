@@ -7,7 +7,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 Antwort auf `auftrag-opus-bestandsaufnahme-werkzeuge-f2.md`. Lesestand d5116ff1, also nach K13 und vor F5.
 
 **Inhalt (übernommen).**
-- Teil B nennt zwölf Kandidaten für Übertragungen und Kombinationen.
+- Teil B nennt sechzehn Kandidaten für Übertragungen und Kombinationen (in einer früheren Fassung dieser Notiz und in `stand.yml` irrtümlich zwölf).
 - Teil A ist ein Werkzeugblatt für den Fanokern, mit Voraussetzungen und Prüfstand. Es markiert auch gleiche Namen für verschiedene Aussagen.
 
 **Einordnung nach F5.** Dot hat in F5 die Klassen 1 bis 10 geleert. Damit sind die Kandidaten für die Ziele 2 und 3 der Zielliste überholt, falls die Kette trägt. Das betrifft die Ränge 3, 7, 8, 9 und 10. Weiter einschlägig bleiben:
