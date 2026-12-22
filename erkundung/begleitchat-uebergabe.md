@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **918.**, der nächste der **919.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **919.**, der nächste der **920.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -396,3 +396,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 15:05:** Dot π′ = 3, (1,1,1) leer (Annullator plus Punktträger; ungeprüft). Vergeben: Dot (0,1,1), 66 Zeilen. Laufend: Opus π′ = 3 (0,0,1), Opus Lean E₁₁. Gegenlesung von π′ = 3 gebündelt, wenn alle drei Nebentupel zurück sind. LOG-Teil 916, nächster der 917.
 - **22.12., 15:30:** Vergeben: Opus Lagebild (lage-n2m.md neu). Abgelegt: Fable „Ersparnis und Steigung“, geht nach dem Lagebild hinaus. LOG-Teil 917, nächster der 918.
 - **22.12., 16:05:** Dot (0,1,1): 63 von 66 Zeilen fallen (ungeprüft). Lagebild neu (#1930), lage-n2m.md ist jetzt das aktuelle Lagebild. Vergeben: Dot Hebung der drei Zeilen; Fable Ersparnis und Steigung (freigegeben). Laufend: Opus π′ = 3 (0,0,1), Opus Lean E₁₁. LOG-Teil 918, nächster der 919.
+- **22.12., 16:20:** Palomar, zweite A₉-Einreichung: keine blockierenden Probleme, ein Hinweis (Hopcroft–Kerr und Lacelle als other statt background). S18-12 abgelegt, Entscheidung bei Justus: korrigieren und neu einreichen oder so registrieren. LOG-Teil 919, nächster der 920.
