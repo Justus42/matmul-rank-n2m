@@ -95,10 +95,10 @@ Alle Läufe prüfen den Commit `371f8cc296eb0fd083968bd0f201090a7cb06e2f`. Die v
 | Lean build (lean-project) | 51092384981 | pull_request | success (Job 157765532377) |
 | Comparator | 51092323994 | workflow_dispatch | success (vier Jobs: frühere Paare, Paare der Stufen 16, 17 und 18) |
 | Second run B-016 (zweitlauf-b016) | 51092328537 | workflow_dispatch | success (Job 157765346081) |
-| Second run (zweitlauf) | 51092334045 | workflow_dispatch, `ref` = obiger Commit | läuft noch; Ergebnis folgt als Nachtrag |
+| Second run (zweitlauf) | 51092334045 | workflow_dispatch, `ref` = obiger Commit | success (Job 157765373155) |
 
 ## Offen und für den Begleitchat
 
 - **Zweig.** Die Sitzung war für den Zweig `claude/nice-galileo-7b4n9i` eingerichtet. Er stand auf `main` (`621a627d`) und ist kein Vorfahr von `stufe18`. Ihn auf `stufe18` zu setzen, hätte einen Force-Push verlangt. Deshalb liegt die Arbeit auf dem neuen Zweig `claude/s18-12-herkunft-17979523338230`.
 - **Kopfkommentar und `automation`.** Der Kopfkommentar der YAML zählt die Aufträge auf, die die Datei geändert haben („revised by task S18-11 …"), und `automation.methods[0].tool_setup` nennt „later revisions of this file (S18-10, S18-11)". S18-12 fehlt in beiden. Das widerspricht der YAML nicht; der Auftrag erlaubt nur Änderungen an widersprechenden Stellen. Ich habe beides deshalb nicht ergänzt.
-- **Läufe auf `stufe18`.** Die Läufe oben liefen auf dem Zweig dieses Pull Requests. Nach dem Merge startet der Push auf `stufe18` die Workflows erneut. Den Merge gibt nur Justus frei. Diese Läufe stehen daher noch aus.
+- **Läufe auf `stufe18`.** Alle fünf Läufe oben sind grün. Sie liefen auf dem Zweig dieses Pull Requests. Nach dem Merge startet der Push auf `stufe18` die Workflows erneut. Den Merge gibt nur Justus frei. Diese Läufe stehen daher noch aus.
