@@ -11196,3 +11196,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, achthundertneunundneunzigster Teil: Kern von π′ = 3 bis 5 gegengelesen, θ = 1 bei π′ = 4 fällt nach Dot
+
+- **Abgelegt (Pull Request 1899, enthalten):** Opus `erkundung/moonshots/3213-fanokern/gegenlesung-13-3-pi-drei-kern.md`: Dots §§2–4 tragen, π′ = 5 fällt.
+- **Abgelegt (Pull Request 1898, enthalten):** Opus `erkundung/moonshots/3213-fanokern/opus56-moonshot-64er-suche.md`: kein binärer 64er in den abgesuchten Familien.
+- **Abgelegt (Pull Request 1900, enthalten):** Opus `erkundung/char2-allgemein/opus56-moonshot-m14-m15.md`: Quotientenlemma, ein Fall des Einrelationenrests von 15.1 fällt, 62 markierte Datensätze bleiben.
+- **Abgelegt (Pull Request 1901, enthalten):** Opus `erkundung/char2-allgemein/opus-lean-e11-quadrik.md` mit `paket-e11-quadrik`: `CrossY` im Fall (10, 18, 2), nur (11, 21) bleibt. Ein neuer Matrixeintrag im Erkundungs-Workflow.
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-vier.md` mit Prüfer: bei π′ = 4 fällt θ = 1, bei θ = 2 bleiben 73 Zeilen.
+- **Nachgerechnet:** Dots `run.sh`, alle Vergleiche gleich; Opus' Kerngegenlesung, Ausgaben gleich; Kontrollteile der beiden Moonshots, gleich. Actions an Pull Request 1901: alle achtzehn Erkundungspakete grün.
+- **Zurück:** `gegenlesung-13-3-pi-drei-kern`, `opus56-moonshot-64er-suche`, `opus56-moonshot-m14-m15`, `opus-lean-e11-quadrik`, `chatgpt-13-3-pi-vier`.
+- **Vergeben:** Dot `chatgpt-13-3-pi-vier-theta-zwei`; Opus 5.5 `opus-13-3-pi-drei-quotient`, `opus-lean-e11-elf`.
+- **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

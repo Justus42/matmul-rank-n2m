@@ -510,3 +510,36 @@ Antwort auf `auftrag-chatgpt-13-3-pi-drei.md` (mit Nachtrag). Bericht und Prüfe
 **Nachgerechnet (Begleitchat).** `PYTHONSAFEPATH=1 ./run.sh`: alle acht Referenzausgaben gleich, Rückgabecode 0.
 
 **Folge.** Dot `auftrag-chatgpt-13-3-pi-vier.md` (π′ = 4 schließen; mit Opus' Zählung folgt dort c = 2, s = 0, p = β = 21). Gegenlesung des Kerns (§§2–4) `auftrag-gegenlesung-13-3-pi-drei-kern.md` (Opus 5.5, Effort high), weil π′ = 3 und 4 darauf weiterbauen.
+
+## Opus, Pull Request 1899: `gegenlesung-13-3-pi-drei-kern.md` (22.12.2026)
+
+Auftrag `auftrag-gegenlesung-13-3-pi-drei-kern.md` (Opus 5.5, Effort high).
+
+**Ergebnis (übernommen).** **π′ = 5 fällt** unter den übernommenen Eingängen; die Einschränkungen für π′ = 4 und 3 tragen. Kein falscher Schritt, keine Lücke; Präzisierungen P1 bis P6. Dots Dreierpakete sind die Dreierblöcke aus der Paarzahl-Gegenlesung, c = t = π′ − 1 − q_Ω, s = a_Y − 3t. Ungenannter Eingang dim D_Y = π′ − u folgt aus dim S_Y = 25 − u (P1). Stichproben: 228 Modellbasen aus HK-Zerlegungen, 32 Läufe mit generischem H_v; der Zweig σ ≠ 0 und die Kollision mit α ≠ 0 kommen dort nicht vor. **Teil 2 (vermutet):** (1) §3.2 überträgt sich auf θ = 2 mit einer linearen Keilabbildung σ: T → Λ²A_F ⊗ H*; (2) Normalenpreis mit Punktlage für π′ = 4, θ = 1; (3) im Zweig π′ = 3, (0, 0, 1) macht der reine 60er-Quotient ℰ̄ zur Isomorphie.
+
+**Nachgerechnet (Begleitchat).** Sein `run.sh`: Ausgaben gleich.
+
+**Folge.** Punkt 1 geht an Dot (`auftrag-chatgpt-13-3-pi-vier-theta-zwei.md`), Punkt 3 an Opus (`auftrag-opus-13-3-pi-drei-quotient.md`). Punkt 2 ist durch Dots θ = 1-Ausschluss (unten) überholt.
+
+## Opus, Pull Request 1898: `opus56-moonshot-64er-suche.md` (22.12.2026)
+
+Auftrag `auftrag-opus56-moonshot-64er-suche.md` (lief mit Opus 5.5, Effort medium), vier von zehn Rechenblöcken.
+
+**Ergebnis (übernommen).** **Kein binärer 64er.** Vollständig abgesucht: alle verdrehten Spaltenblocksummen der Breite 13 aus einer Bibliothek optimaler Blöcke (Kodimension 1, über 7,5 Millionen Knoten), alle Koordinatenschnitte des 79ers, 84ers und 89ers mit Spann ≤ 66. Stichprobe bei θ = 2 (45 verdrehte 66er, kein Treffer). Prüfkriterium für Hyperebenen mit Kreuzprobe und Positivkontrollen (findet eingepflanzte 31er in Kodimension 1 und 2). Alle bekannten binären Verfahren haben θ = 0; ein 64er bräuchte θ ≥ 1. Schließt keine Zeile von 13.3. Engpass für θ = 2: Reduktion nach Stabilisatoren der Blöcke.
+
+**Nachgerechnet (Begleitchat).** Kreuzprobe, Brent-Kontrollen und Farbhüllen: Ausgaben gleich. Der volle Lauf (mehrere Stunden) nicht.
+
+## Dot, Upload: `chatgpt-13-3-pi-vier.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-pi-vier.md`. Bericht und Prüfer unter `chatgpt-13-3-pi-vier/`, Lauf in `begleitchat-lauf-13-3-pi-vier.txt`.
+
+**Ergebnis (übernommen).**
+- Opus' Dreierblöcke sind die beiden Dreierpakete; die 21 Graphpaare sind eine Basis von B.
+- Jede Fano-Gerade durch beide Paketpunkte wird von einem aktiven Ω verlassen (§2; mit einem Widerspruch über ⟨2,2,9⟩ ≤ 30 gegen Hopcroft–Kerr 32).
+- **θ = 1 fällt**: in allen vier Kollisionslagen sind 22 reine Pfaddimensionen nötig, 21 verfügbar (§3).
+- Bei θ = 2 fallen 15 straffe Zeilen (j = 10, 11), auch mit einer verlorenen Defektdimension; dabei wird die Untergrenze 55 für Breite elf benutzt (A₁₁ und E₁₁ ausgeschlossen, übernommen).
+- **73 numerische Zeilen bleiben** (θ = 2, κ₀ = 0 bis 8). Fehlend: eine gemeinsame Bedingung für die äußeren aktiven Ω bei zwei Keilrichtungen.
+
+**Nachgerechnet (Begleitchat).** `PYTHONSAFEPATH=1 ./run.sh`: alle Vergleiche gleich, Rückgabecode 0.
+
+**Einordnung.** Für §4 ist die binäre Untergrenze 55 bei Breite elf ein Eingang; E₁₁ über F₂ steht in Prosa, in Lean ist (11, 21) noch offen.

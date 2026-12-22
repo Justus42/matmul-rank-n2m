@@ -1,0 +1,27 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für .github/workflows/erkundung-n2n.yml (Matrixeintrag paket-e11-quadrik).
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Die ersten sechzehn Zeilen sind unveränderte Dateien vorhandener Pakete (paket-e11,
+# paket-lemma-f, paket-kubik, paket-f2-rest, paket-m11, paket-e11-bruecke, paket-e11-kubik,
+# paket-e11-k-zehn, paket-e11-crossy, paket-e11-rahmen, paket-e11-sieben); neu ist nur die letzte.
+# Auftrag: erkundung/char2-allgemein/auftrag-opus-lean-e11-quadrik.md.
+# Bericht: erkundung/char2-allgemein/opus-lean-e11-quadrik.md.
+
+char2-allgemein/lean/paket-e11/MovingSpaces.lean
+char2-allgemein/lean/paket-e11/MovingFormal.lean
+char2-allgemein/lean/paket-e11/MovingBudget.lean
+char2-allgemein/lean/paket-lemma-f/BinaryLemmaF.lean
+char2-allgemein/lean/paket-lemma-f/BinaryFrameBridge.lean
+char2-allgemein/lean/paket-lemma-f/BinaryZeroD.lean
+char2-allgemein/lean/paket-kubik/BinaryKubik.lean
+char2-allgemein/lean/paket-f2-rest/BinaryRestProfiles.lean
+char2-allgemein/lean/paket-m11/M11Reduce.lean
+char2-allgemein/lean/paket-e11-bruecke/E11Cubic.lean
+char2-allgemein/lean/paket-e11-bruecke/E11Bridge.lean
+char2-allgemein/lean/paket-e11-kubik/E11Kubik.lean
+char2-allgemein/lean/paket-e11-k-zehn/E11KZehn.lean
+char2-allgemein/lean/paket-e11-crossy/E11Crossy.lean
+char2-allgemein/lean/paket-e11-rahmen/E11Rahmen.lean
+char2-allgemein/lean/paket-e11-sieben/E11Sieben.lean
+char2-allgemein/lean/paket-e11-quadrik/E11Quadrik.lean

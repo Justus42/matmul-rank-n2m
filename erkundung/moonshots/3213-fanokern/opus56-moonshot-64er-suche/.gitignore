@@ -1,0 +1,18 @@
+# regenerable intermediate data and binaries (see run.sh)
+*.dump
+*.d2
+*.hits
+*.fg
+*.cur.txt
+*.tmp.txt
+__pycache__/
+tw2/cache/
+hyp
+twistc
+twist2c
+fg
+fgdump
+ls
+tw2/*_p*.txt
+!tw2/k3_s1_p0_1_3.txt
+*.arrivals
