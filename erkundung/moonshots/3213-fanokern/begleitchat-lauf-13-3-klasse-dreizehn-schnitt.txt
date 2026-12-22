@@ -1,0 +1,6 @@
+Begleitchat-Nachlauf von chatgpt-13-3-klasse-dreizehn-schnitt (22.12.2026, Cloud-Container)
+Drei Eingänge byte-gleich mit chatgpt-13-3-klassen-elf-bis-dreizehn/ref/.
+PYTHONSAFEPATH=1 ./run.sh: alle 6 Dateien identisch mit ref/, Rückgabecode 0, 8,8 s.
+12 Modelle mit gemeinsamem Träger: skalare Prüfung (0,0,0) in 36 Fällen; 262143 Formen, 5463 mit reinem Rang >= 21, keine erreicht 33.
+120 Einträge j = 12: 30720 Fälle, 4608 trägerverträglich, 2640 mit Rang >= 6, 0 mit allen acht Schlüsseln.
+Klasse 13: 74 Signaturen entfernt, 0 bleiben; 7 Zeilen leer; Register 60 Zeilen, 2731 Signaturen.

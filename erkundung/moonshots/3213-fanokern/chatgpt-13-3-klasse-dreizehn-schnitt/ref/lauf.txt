@@ -1,0 +1,18 @@
+input models.jsonl blob c184eccfc031851bff8e83934edaab9a4ee8381f
+input surviving-signatures.jsonl blob 7fd89efcc448885ce2aa87d87b3d85dcdf215601
+input rest.jsonl blob db0a90a43a9d5bcbb56ceea211830ad536124dcf
+common carrier models 12 scalar checks [((0, 0, 0), 36)]
+nonzero normalized pencils 262143 pure histogram [(17, 336), (18, 28995), (19, 150108), (20, 77241), (21, 5418), (22, 45)]
+direct full-span checks 5463 pure/joint rank histogram [((21, 29), 1890), ((21, 30), 3528), ((22, 31), 45)]
+pencils spanning 33 0
+selection counts [('common_carrier_removed', 1328), ('j12_models', 120), ('j12_removed', 120)]
+one column counts [('carrier_bits', 4608), ('nontrivial_rank', 2640), ('packet_bit_cases', 30720)]
+signature survivors 0
+initial register 67 2805 removed 20 74 rest 60 2731 full rows empty 7
+empty row 8 13 [6, 7, 8] [0, 0, 0] 0 21
+empty row 8 12 [6, 6, 8] [0, 0, 0] 0 20
+empty row 8 12 [6, 7, 7] [0, 0, 0] 0 20
+empty row 7 13 [6, 7, 7] [0, 0, 0] 0 20
+empty row 7 12 [6, 6, 7] [0, 0, 0] 0 19
+empty row 7 12 [6, 7, 7] [0, 0, 0] 0 20
+empty row 7 11 [6, 6, 6] [0, 0, 0] 0 18

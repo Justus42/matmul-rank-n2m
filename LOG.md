@@ -11327,3 +11327,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertzwölfter Teil: Klasse dreizehn leer, Klassen ohne Fünferfarbe erledigt
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-klasse-dreizehn-schnitt.md` mit Prüfer. Der Rest von Fables Klasse 13 ist leer, gezeigt über die Direktheit der Farbhüllen und eine Normalform auf dem Elf-Spalten-Quotienten. Damit sind die Klassen 11 bis 14 leer. Sieben Zeilen fallen, 60 Zeilen und 2 731 Signaturen bleiben.
+- **Nachgerechnet:** Dots `run.sh`, alle sechs Dateien gleich.
+- **Zurück:** `chatgpt-13-3-klasse-dreizehn-schnitt`.
+- **Vergeben:** Dot `chatgpt-13-3-schluesselzaehlung-fuenferklassen`.
+- **Geändert:** Die Zielliste in `erkundung/auftrag-opus-bestandsaufnahme-werkzeuge-f2.md` ist an das neue Ergebnis angepasst. Der Auftrag ist noch nicht hinausgegangen.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
