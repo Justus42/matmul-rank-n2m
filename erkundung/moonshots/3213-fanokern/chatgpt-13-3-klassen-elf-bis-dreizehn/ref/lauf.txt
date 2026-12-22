@@ -1,0 +1,43 @@
+two-relation DP 1 2 8 rounds 4 states 104 independent states 88 direct tensor checks 88
+two-relation DP 1 2 9 rounds 4 states 104 independent states 88 direct tensor checks 88
+case 11 equal 0 t (2, 2, 0) models 88 maxkeys 6 after count 0 after quotient 0 normal hist [] survivors 0
+case 11 equal 0 t (2, 2, 1) models 16 maxkeys 2 after count 0 after quotient 0 normal hist [] survivors 0
+case 11 equal 0 t (2, 2, 2) models 1 maxkeys 0 after count 0 after quotient 0 normal hist [] survivors 0
+case 12 equal 0 t (2, 2, 0) models 88 maxkeys 6 after count 0 after quotient 0 normal hist [] survivors 0
+case 12 equal 0 t (2, 2, 1) models 16 maxkeys 2 after count 0 after quotient 0 normal hist [] survivors 0
+case 12 equal 0 t (2, 2, 2) models 1 maxkeys 0 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 0 t (2, 1, 0) models 1408 maxkeys 11 after count 120 after quotient 120 normal hist [(0, 32), (1, 68), (2, 20)] survivors 20
+case 13 equal 0 t (2, 1, 1) models 256 maxkeys 5 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 0 t (2, 1, 2) models 16 maxkeys 2 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 0 t (2, 2, 0) models 88 maxkeys 6 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 0 t (2, 2, 1) models 16 maxkeys 2 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 0 t (2, 2, 2) models 1 maxkeys 0 after count 0 after quotient 0 normal hist [] survivors 0
+two-relation DP 1 1 8 rounds 4 states 137 independent states 115 direct tensor checks 115
+two-relation DP 1 1 9 rounds 4 states 137 independent states 115 direct tensor checks 115
+case 11 equal 1 t (2, 2, 0) models 115 maxkeys 6 after count 0 after quotient 0 normal hist [] survivors 0
+case 11 equal 1 t (2, 2, 1) models 21 maxkeys 2 after count 0 after quotient 0 normal hist [] survivors 0
+case 11 equal 1 t (2, 2, 2) models 1 maxkeys 0 after count 0 after quotient 0 normal hist [] survivors 0
+case 12 equal 1 t (2, 2, 0) models 115 maxkeys 6 after count 0 after quotient 0 normal hist [] survivors 0
+case 12 equal 1 t (2, 2, 1) models 21 maxkeys 2 after count 0 after quotient 0 normal hist [] survivors 0
+case 12 equal 1 t (2, 2, 2) models 1 maxkeys 0 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 1 t (2, 1, 0) models 2415 maxkeys 11 after count 252 after quotient 252 normal hist [(1, 252)] survivors 0
+case 13 equal 1 t (2, 1, 1) models 441 maxkeys 5 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 1 t (2, 1, 2) models 21 maxkeys 2 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 1 t (2, 2, 0) models 115 maxkeys 6 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 1 t (2, 2, 1) models 21 maxkeys 2 after count 0 after quotient 0 normal hist [] survivors 0
+case 13 equal 1 t (2, 2, 2) models 1 maxkeys 0 after count 0 after quotient 0 normal hist [] survivors 0
+selected 8 13 test hist [('joint_quotient', 64), ('raw_cross', 16), ('same_left', 48), ('yes', 52)] models 12
+selected 8 12 test hist [('raw_cross', 16), ('same_left', 48), ('yes', 116)] models 20
+selected 7 13 test hist [('same_left', 8), ('yes', 12)] models 12
+selected 7 12 test hist [('same_left', 8), ('yes', 12)] models 12
+selected 7 11 test hist [('same_left', 8), ('yes', 12)] models 12
+selected 7 10 test hist [('same_left', 8), ('yes', 12)] models 12
+selected 7 9 test hist [('same_left', 8), ('yes', 12)] models 12
+selected 7 8 test hist [('same_left', 8), ('yes', 12)] models 12
+source blob 448758547474415ff5b9f617285d716ea151ea2c
+input rows 69 signatures 3723
+class counts [(11, 172), (12, 458), (13, 362)] removed [(11, 172), (12, 458), (13, 288)] remaining [(13, 74)]
+class13 remaining by kappa [(7, 68), (8, 6)]
+remaining total rows 67 signatures 2805 empty 2
+empty row 6 12 [6, 6, 6] [0, 0, 0] 0 18
+empty row 6 11 [6, 6, 6] [0, 0, 0] 0 18
