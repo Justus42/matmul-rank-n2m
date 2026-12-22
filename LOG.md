@@ -11210,3 +11210,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, zwei Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertster Teil: Palomars Durchsicht zum A₉-Eintrag, Nacharbeit vergeben
+
+- **Stufe 18:** Palomar zur Einreichung von `stufe18` bei `6f2dd9929d565bb002b6d7248a71e795a0ed6cbe`: mechanische Prüfung bestanden (Lauf 50849303401), automatische Durchsicht (`codex:gpt-6.2-sol`) bietet keine Registrierung an. Zwei Punkte: (1) Zusammenfassung und Quellennotiz zu Hopcroft–Kerr sagen, alle Produkte seien im Repo bestimmt; laut `verfahren/3x2x6-r30-hk71.json` sind die drei Diagonalverfahren wörtlich aus Lacelle §7.1(i), nur die Zeilenpaarprodukte aus eigener Suche. (2) Die Protokolle der Literaturwache vom 20. und 21.12. fehlen im eingereichten Stand (nur auf `main`).
+- **Befund des Begleitchats:** Neun in `formalization.yaml` genannte Pfade gibt es beim eingereichten Commit nicht, wohl aber auf `main`, darunter der Abschnitt vom 20.12. in `lit/WACHE.md` und der Nachtrag vom 21.12.
+- **Vergeben:** Opus 5.5 `S18-11` (Auftrag `erkundung/stufe18/s18-11-auftrag-palomar-nacharbeit.md`), Pull Request an `stufe18`. Danach neue Einreichung durch Justus.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README; der Einseiter.

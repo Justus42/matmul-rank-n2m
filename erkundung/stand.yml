@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-22T06:30+01:00"
+stand: "2026-12-22T06:15+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -253,6 +253,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: s18-11-palomar-nacharbeit, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Stufe 18: Herkunft der oberen Schranke (Lacelle §7.1(i)) und Protokolle der Literaturwache im eingereichten Stand, nach Palomars automatischer Durchsicht", datei: "erkundung/stufe18/s18-11-auftrag-palomar-nacharbeit.md", status: vergeben, seit: "2026-12-22" }
   - { id: chatgpt-13-3-pi-vier-theta-zwei, an: ChatGPT, modell: "Dot", gegenstand: "13.3 über F₂: π′ = 4 bei θ = 2 ausschließen (73 Zeilen)", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-vier-theta-zwei.md", status: vergeben, seit: "2026-12-22" }
   - { id: opus-13-3-pi-drei-quotient, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "13.3 über F₂: π′ = 3, Zweig (0, 0, 1), über den reinen 60er-Quotienten", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus-13-3-pi-drei-quotient.md", status: vergeben, seit: "2026-12-22" }
   - { id: opus-lean-e11-elf, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "E₁₁ in Lean: Fall (11, 21), zuerst u = 2", datei: "erkundung/char2-allgemein/auftrag-opus-lean-e11-elf.md", status: vergeben, seit: "2026-12-22" }
