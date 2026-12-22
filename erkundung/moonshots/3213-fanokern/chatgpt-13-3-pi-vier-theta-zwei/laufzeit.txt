@@ -1,0 +1,3 @@
+PYTHONSAFEPATH=1 ./run.sh
+Exitcode 0
+Wandzeit 16.725

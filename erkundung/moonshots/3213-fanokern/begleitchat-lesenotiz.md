@@ -558,3 +558,20 @@ Ohne Auftragsdatei: Anfrage von Justus direkt an Dot. Bericht und Prüfer unter 
 **Nachgerechnet (Begleitchat).** `PYTHONSAFEPATH=1 ./run.sh`: alle Referenzen gleich, Rückgabecode 0. `run-independent.sh` (zweite Kontrolle für verschiedene Punkte, 4 037 028 Zustände, kein Zeuge): gleich, Rückgabecode 0. Die beiden Eingangszeilen in `ref/rows.jsonl` stehen wörtlich in `chatgpt-13-3-pi-vier/ref/rest.jsonl`.
 
 **Einordnung.** Der Auftrag `chatgpt-13-3-pi-vier-theta-zwei` (alle 73 Zeilen) bleibt vergeben. Dieser Bericht leert davon zwei.
+
+## Dot, Upload: `chatgpt-13-3-pi-vier-theta-zwei.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-pi-vier-theta-zwei.md`. Bericht und Prüfer unter `chatgpt-13-3-pi-vier-theta-zwei/`, Lauf in `begleitchat-lauf-13-3-pi-vier-theta-zwei.txt`. Das ist der „Halbbinaritätsbericht“, den der D'Ambrosio-Transfer nennt.
+
+**Ergebnis (übernommen).**
+- Opus' lineare Keilabbildung σ: T → Λ²A_F ⊗ M stimmt. Der Annullatorschluss trägt aber nur für einen **gemeinsamen** binären Normalenpunkt des ganzen Bildes, nicht für die Labels einzeln (§2).
+- **Binärzweig σ = 0 fällt bei max β_c ≤ 8**: höchstens sechs aktive Ω-Schlüssel, nötig sind acht (§3; K-Paketpreis aus f₁ = 1).
+- Bei σ ≠ 0 hat der binäre Koeffizientenspann der Keile höchstens Dimension zwei, also mindestens zwei binäre H-Abbildungen (§5, endlicher Test).
+- Neuer Rangpreis aus den inaktiven Endpunkten: 2h + max(⌈(12−h)/2⌉, ⌈(j−1)/3⌉) ≤ 17 (§6).
+- **Keine ganze Zeile fällt**: 73 Zeilen, 3 965 statt 5 402 Breitensignaturen; acht Zeilen haben keinen Binärzweig mehr.
+
+**Nachgerechnet (Begleitchat).** `PYTHONSAFEPATH=1 ./run.sh` (27 s): alle sechs Vergleiche gleich, Rückgabecode 0. `input.jsonl` ist byte-gleich mit `chatgpt-13-3-pi-vier/ref/rest.jsonl`.
+
+**Zusammen mit dem Transfer.** Die zwei Zeilen, die Dot hier als „nächsten Prüfstein“ nennt ((8,12,(4,8,8)) und (8,13,(5,8,8))), hat der D'Ambrosio-Transfer schon geleert. Bei π′ = 4 bleiben 71 Zeilen.
+
+**Folge.** Dot `auftrag-chatgpt-13-3-pi-vier-rest.md` (die 71 Zeilen, beide Werkzeuge gemeinsam). Gegenlesung der Werkzeuge `auftrag-gegenlesung-13-3-pi-vier-werkzeuge.md` (Opus 5.5, Effort high), weil der Rest darauf aufbaut.

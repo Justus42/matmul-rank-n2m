@@ -1,0 +1,6 @@
+Begleitchat-Nachlauf von chatgpt-13-3-pi-vier-theta-zwei/run.sh (22.12.2026, Cloud-Container)
+Befehl: PYTHONSAFEPATH=1 ./run.sh
+Ausgabe: Alle sechs Referenzvergleiche stimmen.
+Rückgabecode: 0
+Laufzeit: 27 s
+input.jsonl byte-gleich mit chatgpt-13-3-pi-vier/ref/rest.jsonl
