@@ -1,0 +1,15 @@
+E13 class 13 models: 20
+  normal system = {0, (P1^U, P2^U)} with U outside <P1,P2>: 20 of 20
+  common carrier: 12, other (I = e_i, R = U): 8
+  eight-colour roles exactly (1,P1), (2,P2), (3,U) in every model, equal to the stored list
+  colours with a nonzero label at U over all 20 models: 8
+F5 models: 148
+  P1 != P2 in all models: True
+  normal system = {0, (P1^U, P2^U)} with U outside <P1,P2>: 148 of 148
+  class 7 t (2, 1, 0): models 4, with nonzero label at U 0
+  class 9 t (2, 1, 0): models 4, with nonzero label at U 0
+  class 10 t (2, 0, 0): models 132, with nonzero label at U 48
+  class 10 t (2, 0, 1): models 4, with nonzero label at U 0
+  class 10 t (2, 1, 0): models 4, with nonzero label at U 0
+  class 7: seven-colour t=1, n=3, (P1+P2, 3) present; nine-colour roles exactly (1,P1),(2,P2),(3,U)
+  class 9: (P1+P2, 3) present in the (8,7) colour, n = 3

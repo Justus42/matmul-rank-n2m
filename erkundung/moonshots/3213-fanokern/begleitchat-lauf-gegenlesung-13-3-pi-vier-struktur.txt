@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf von gegenlesung-13-3-pi-vier-struktur (22.12.2026, Cloud-Container)
+PYTHONSAFEPATH=1 ./run.sh: alle zehn Referenzvergleiche stimmen, Rückgabecode 0, 123 s (parallel zu einem anderen Lauf).

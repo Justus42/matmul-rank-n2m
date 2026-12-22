@@ -1,0 +1,9 @@
+entries with I = e_i, R = U: 120; rows (kappa0, j, D_in): [(8, 12, 20)]
+deficit vectors beta_c - r_c (canonical): [(0, 0, 1), (0, 1, 0), (1, 0, 0)]
+P* and package bit assignments: 30720
+carrier bits compatible: 4608
+projected path dimension >= 3 (product span >= 6): 2640
+all selected keys realisable, with dimension filter: 0
+all selected keys realisable, without dimension filter: 480
+robustness: eight models, any c*, all nine keys: at most 8 realisable keys (8 needed)
+robustness: eight-sets of realisable keys with independent labels per left matrix: 0

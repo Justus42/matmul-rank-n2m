@@ -1,0 +1,7 @@
+H1 coefficient comparison, violations: 0
+H2 weights (1, z, 1+z): True
+H3 determinant step, violations: 0
+H4 carrier table, violations: 0
+H5 images with label 0 at U, nonzero: 0; with nonzero label at U, nonzero images: 144
+H6 ranks of symmetric point tensors and of P (x) Pbar: (6, 5)
+H7 normalisation changes the admissible set: 0 of 3000 x 7 cases
