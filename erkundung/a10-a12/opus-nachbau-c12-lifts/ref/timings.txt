@@ -1,0 +1,8 @@
+case1-full: real	1m53.304s
+case1-xy160161: real	1m18.490s
+case2-block1: real	9m18.602s
+case2-block2: real	5m10.898s
+control-case2-0: real	0m43.924s
+control-case1: real	6m26.181s
+case2-xy161-block1: real	7m42.679s
+case2-xy161-block2: real	7m57.021s

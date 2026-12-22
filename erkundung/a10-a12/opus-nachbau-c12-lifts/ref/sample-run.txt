@@ -1,0 +1,29 @@
+== case 1: all seeds ==
+total seeds 27 nodes 66894 hits 0 max-compatible 11 max-rank-mod-Bmax 9 full-states 30053 full-max-compatible 11 full-max-rank 8
+== case 2: sample seeds 0 1 2 3 4 5 6 7 9 18 27 36 45 54 63 72 81 90 99 108 117 ==
+total seeds 21 nodes 313779 hits 0 max-compatible 19 max-rank-mod-Bmax 11 full-states 159858 full-max-compatible 19 full-max-rank 11
+== case 2 in the normalisation (x,y) = (1,161) of the original, seeds 0-3 ==
+total seeds 4 nodes 27293 hits 0 max-compatible 14 max-rank-mod-Bmax 11 full-states 12029 full-max-compatible 14 full-max-rank 11
+== positive control (case 1, seed 0) ==
+control: start states 229, consistent 229, histogram of max rank mod Bmax {5: 69, 6: 48, 7: 48, 8: 18, 9: 46}
+== independent recomputation of the witnesses ==
+verified 18 of 18 witnesses
+verified 20 of 20 witnesses
+== comparison ==
+== fresh run against stored reference outputs ==
+case1.txt        seeds  27, equal to reference  27, not in reference 0, hits 0
+case2.txt        seeds  21, equal to reference  21, not in reference 0, hits 0
+case2-xy161.txt  seeds   4, equal to reference   4, not in reference 0, hits 0
+
+== stored reference outputs against the original outputs ==
+case 1 original: bank 414, seeds 27, best slots 10, best exact lift rank 8
+case 1 own:      bank 414, seeds 27, hits 0, max compatible at full states 11, max rank at full states 8
+case 2 original: 126/126 Seeds; maximale Kandidatenzahl 19; maximaler geprüfter Ausgaberang 10.
+case 2 own:      bank 446, seeds 126, hits 0, max compatible at full states 19, max rank at full states 11
+
+comparison OK
+
+real	6m32.640s
+user	20m34.298s
+sys	0m0.412s
+exit 0

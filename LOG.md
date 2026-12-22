@@ -11544,3 +11544,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Zurück:** S18-14.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `stufe18`, alles unter `lean/`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiunddreißigster Teil: Nachbau der Lifts von C₁₂
+
+- **Aufgenommen (Merge-Commit):** #1956, Opus `opus-nachbau-c12-lifts`. Beide Grad-eins-Lifts von C₁₂ Nr. 2 tragen. Korrigiert ist eine Nebenangabe: volle Belegungen erreichen Ausgaberang 11.
+- **Nachgerechnet:** Stichprobenmodus, gleich.
+- **Zurück:** `opus-nachbau-c12-lifts`, S18-15 (#1955 in `stufe18`, Kopf 3d49078c).
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, Lagebild, `r-3213`.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreiunddreißigster Teil: Vorprüfung von Palomar zur Länge einer Rolle
+
+- **Befund (Bildschirmfotos von Justus):** Palomars Vorprüfung beim Einreichen von 3d49078c meldet: „sources entry 1 contributor 6 role must be at most 200 characters.“ Es geht um die Rolle von A-10 aus S18-13 mit 380 Zeichen. S18-10 hatte die Rollen schon einmal auf diese Grenze gekürzt. Weder der Begleitchat noch S18-13 haben die Länge geprüft. Sonst meldet die Vorprüfung nichts.
+- **Abgelegt (Ausgabe nach Merge):** S18-16, mit dem vorgegebenen Text (194 Zeichen) und der Aufgabenliste bis S18-16.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe mit erweiterter Prüfliste.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `stufe18`, alles unter `lean/`.
