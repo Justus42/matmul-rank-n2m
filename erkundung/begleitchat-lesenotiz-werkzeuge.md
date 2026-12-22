@@ -17,3 +17,17 @@ Antwort auf `auftrag-opus-bestandsaufnahme-werkzeuge-f2.md`. Lesestand d5116ff1,
 - **Ränge 11 und 12:** Satz U und rahmenfreie Paarzahl für m = 14 und 15.
 
 Rang 2 ist für eine spätere Einreichung wichtig: Er zeigt, an welchen Stellen das Ergebnis über ⟨3,2,13⟩ von der binären Untergrenze für ⟨3,2,11⟩ abhängt.
+
+## Opus, Pull Request 1930: `lage-n2m.md` neu (22.12.2026)
+
+Antwort auf `auftrag-opus-lagebild.md`. Stand 22.12., 15:30, auf `main` bei 2b63c8bf. Inhalt:
+- Stand nach m von 7 bis ≥ 20, getrennt nach Körperklassen;
+- Steigungen und die Blöcke mit Ersparnis;
+- Abhängigkeitskette über F₂ als Graph;
+- Nachbarformate, zehn Fronten, allgemeine Regeln.
+
+Der Begleitchat hat es gelesen. Zwei Abweichungen:
+- Front 5 führt S18-11 und S18-08 noch als vergeben. Beide sind zurück, das ist in `stand.yml` nachgezogen.
+- Die Zeile „F₂ bei m = 19“ in der Kurzfassung meint 93 ≤ R₂ ≤ 94, wie in Tabelle 1.
+
+`LANDKARTE.md` bleibt als Archiv der Stränge. Das aktuelle Lagebild ist `lage-n2m.md`.

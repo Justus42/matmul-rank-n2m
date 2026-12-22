@@ -1,0 +1,25 @@
+0 normal [0, 10] carrier-rank 3 point carriers [4, 40, 48] D 27 sum 27
+1 normal [0, 42] carrier-rank 3 point carriers [5, 32, 56] D 27 sum 27
+2 normal [0, 14] carrier-rank 3 point carriers [6, 32, 56] D 27 sum 27
+3 normal [0, 46] carrier-rank 3 point carriers [7, 40, 48] D 27 sum 27
+5 normal [0, 10] carrier-rank 3 point carriers [4, 40, 48] D 27 sum 27
+6 normal [0, 42] carrier-rank 3 point carriers [5, 32, 56] D 27 sum 27
+8 normal [0, 14] carrier-rank 3 point carriers [6, 32, 56] D 27 sum 27
+11 normal [0, 46] carrier-rank 3 point carriers [7, 40, 48] D 27 sum 27
+12 normal [0, 10] carrier-rank 3 point carriers [4, 40, 48] D 27 sum 27
+13 normal [0, 42] carrier-rank 3 point carriers [5, 32, 56] D 27 sum 27
+14 normal [0, 14] carrier-rank 3 point carriers [6, 32, 56] D 27 sum 27
+15 normal [0, 46] carrier-rank 3 point carriers [7, 40, 48] D 27 sum 27
+24 normal [0, 42] carrier-rank 3 point carriers [4, 7, 40] D 27 sum 27
+26 normal [0, 42] carrier-rank 3 point carriers [4, 7, 40] D 27 sum 27
+27 normal [0, 42] carrier-rank 3 point carriers [4, 7, 40] D 27 sum 27
+28 normal [0, 14] carrier-rank 3 point carriers [4, 7, 48] D 27 sum 27
+29 normal [0, 14] carrier-rank 3 point carriers [4, 7, 48] D 27 sum 27
+31 normal [0, 14] carrier-rank 3 point carriers [4, 7, 48] D 27 sum 27
+32 normal [0, 10] carrier-rank 3 point carriers [5, 6, 32] D 27 sum 27
+33 normal [0, 10] carrier-rank 3 point carriers [5, 6, 32] D 27 sum 27
+35 normal [0, 10] carrier-rank 3 point carriers [5, 6, 32] D 27 sum 27
+36 normal [0, 46] carrier-rank 3 point carriers [5, 6, 56] D 27 sum 27
+38 normal [0, 46] carrier-rank 3 point carriers [5, 6, 56] D 27 sum 27
+39 normal [0, 46] carrier-rank 3 point carriers [5, 6, 56] D 27 sum 27
+split form records [(3, 24), (4, 36)] all generic rank 3; full pure 25, normal 14

@@ -849,3 +849,21 @@ Antwort auf `auftrag-chatgpt-13-3-pi-drei-eins-eins-eins.md`. Bericht und Prüfe
 **Einordnung.** Bei π′ = 3 bleiben damit (0,1,1) mit 66 Zeilen und (0,0,1) bei Opus. Der Annullator-Hebel ist neu und rechnerisch schwer: über 500 Mio. Formen. Er gehört in die spätere Gegenlesung von π′ = 3, mit eigener Nachrechnung.
 
 Folgeauftrag an Dot: der Rest von (0,1,1) (`auftrag-chatgpt-13-3-pi-drei-null-eins-eins.md`). Ursprünglich wollte ich die Rückkehr von Opus' Zweig (0,0,1) abwarten. Der neue Hebel passt aber unmittelbar auf die 24 Bildtypen von (0,1,1). Fable bleibt in Reserve, falls Dot dort hängen bleibt.
+
+## Dot, Upload: `chatgpt-13-3-pi-drei-null-eins-eins.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-pi-drei-null-eins-eins.md`. Bericht und Prüfer liegen unter `chatgpt-13-3-pi-drei-null-eins-eins/`, der Lauf in `begleitchat-lauf-13-3-pi-drei-null-eins-eins.txt`.
+
+**Ergebnis (übernommen).** **63 der 66 Zeilen von (0,1,1) fallen.**
+- §1: In allen 24 Modellen gilt Σ dim D_c = dim D^E = 27, die Farbhüllen sind also direkt. Das zusätzliche Y belegt die b-Klasse. Der Zielrang ist 16, nicht 17 wie bei (1,1,1).
+- §2.1: Der Annullator-Hebel aus (1,1,1) entscheidet hier allein nicht. ker Ψ hat Rang 25, man bräuchte zwei Funktionale. Die Negativkontrolle `hyper_pilot` zeigt das.
+- §3: der skalare Inaktivenhyperplan J_all mit genau einem äußeren Punkt U. Es bleiben 46 Zeilen. Der Neunerrand fällt.
+- §4, exakte Klassenquotienten:
+  - In der fehlenden Farbe erzwingt Gleichheit E/E₀ ≅ F₂b ⊕ (A⊗Ŵ₂)/B₂. Es bleiben 33 Zeilen.
+  - In den beiden sichtbaren Farben gilt (A⊗W_c)/B_c, mit Punktbudgets. Es bleiben 27 Zeilen.
+- §5, gemeinsamer Quotient nach den wirklichen inaktiven Rechten: Für 1 464 Aufträge werden alle Kernräume aufgezählt, zusammen mit einem simultanen Test aller drei Klassenränge und des vollen Produktspanns. 26 Quotienten bleiben, in 23 Konfigurationen. Jede ist mit einem Direktprüfer belegt.
+- **Rest:** drei Zeilen, ein Symmetrietyp: κ₀ = 6, 7, 8. Hängestelle (§6.1) ist die gemeinsame Rekonstruktion der reinen Punktgruppen im gespaltenen Bild. Die Hebungsprobe `lift.py` schließt nichts aus.
+
+**Nachgerechnet (Begleitchat).** Die vier Eingänge sind byte-gleich mit dem Paket `chatgpt-13-3-pi-drei-nebentupel/ref/`. Das Ergebnis des Laufs steht in der Lauf-Datei.
+
+**Einordnung.** Bei π′ = 3 bleiben damit diese drei Zeilen und der Zweig (0,0,1) bei Opus. Folgeauftrag an Dot: exakte Hebung der drei Zeilen (`auftrag-chatgpt-13-3-pi-drei-null-eins-eins-hebung.md`). Die Gegenlesung von π′ = 3 kommt gebündelt, wenn (0,0,1) und die Hebung zurück sind.
