@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-22T11:30+01:00"
+stand: "2026-12-22T11:45+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -257,8 +257,10 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: chatgpt-13-3-stationaritaet, an: ChatGPT, modell: "Dot", gegenstand: "Wierengas Stationarität in Charakteristik zwei (Hasse-Koeffizienten) gegen den Zweig σ ≠ 0 bei π′ = 4", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-stationaritaet.md", status: vergeben, seit: "2026-12-22" }
+  - { id: opus-13-3-klassen-eins-zwei, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "13.3, π′ = 4: Fables Klassen 1 und 2 (β = (5,5,11)) leeren (Schritt S1)", datei: "erkundung/moonshots/3213-fanokern/auftrag-opus-13-3-klassen-eins-zwei.md", status: vergeben, seit: "2026-12-22" }
   - { id: gegenlesung-fable-13-3-rest, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung von Fables Klassenraum und Satz U (Schritt S0)", datei: "erkundung/moonshots/3213-fanokern/auftrag-gegenlesung-fable-13-3-rest.md", status: vergeben, seit: "2026-12-22" }
-  - { id: chatgpt-13-3-klassen-eins-zwei, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 4: Fables Klassen 1 und 2 (β = (5,5,11)) leeren (Schritt S1)", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-klassen-eins-zwei.md", status: vergeben, seit: "2026-12-22" }
+  - { id: chatgpt-13-3-klassen-eins-zwei, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 4: Fables Klassen 1 und 2 (β = (5,5,11)) leeren (Schritt S1)", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-klassen-eins-zwei.md", status: abgelegt, seit: "2026-12-22", hinweis: "nicht hinausgegangen; umgewidmet an opus-13-3-klassen-eins-zwei" }
   - { id: fable-13-3-rest, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "13.3 über F₂: ein einheitlicher Schluss für den Rest (π′ = 4, 71 Zeilen; π′ = 3), besonders bei kleinem κ₀", datei: "erkundung/moonshots/3213-fanokern/auftrag-fable-13-3-rest.md", status: zurueck, seit: "2026-12-22", hinweis: "keine Zeile fällt, 14 Klassen, Plan S0–S6; #1910" }
   - { id: chatgpt-13-3-pi-vier-rest, an: ChatGPT, modell: "Dot", gegenstand: "13.3 über F₂: π′ = 4, die 71 übrigen Zeilen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-vier-rest.md", status: zurueck, seit: "2026-12-22", hinweis: "keine Zeile fällt, 71 bleiben" }
   - { id: gegenlesung-13-3-pi-vier-werkzeuge, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung der Werkzeuge für π′ = 4 (θ = 1, Binärzweig, Acht-Slot-Bilanz)", datei: "erkundung/moonshots/3213-fanokern/auftrag-gegenlesung-13-3-pi-vier-werkzeuge.md", status: zurueck, seit: "2026-12-22", hinweis: "trägt; #1908" }

@@ -26,3 +26,5 @@ Fables Schritt S1 (§7): **Klassen 1 und 2, β = (5, 5, 11) mit w = 10 bzw. 11.*
 - Programme mit `run.sh`, Referenzausgaben und Vergleich am Ende, als ZIP; nenne die Laufzeit des vollen Laufs.
 - `run.sh` endet mit Fehlercode 0, auch mit gesetztem `PYTHONSAFEPATH`.
 - Keine Statuswörter außer „vermutet“.
+
+**Nachtrag (22.12.2026, 11:30):** Dieser Auftrag ging nicht hinaus. S1 ist an Claude Code umgewidmet (`auftrag-opus-13-3-klassen-eins-zwei.md`). Dot übernimmt die Stationarität (`auftrag-chatgpt-13-3-stationaritaet.md`).
