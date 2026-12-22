@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **908.**, der nächste der **909.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **909.**, der nächste der **910.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -384,3 +384,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 11:45:** Wierengas ⟨4,4,4⟩-Beweis baut auf unserem ⟨4,2,4⟩ ≥ 26 auf (26 Module übernommen). Dot bekommt die Stationarität (Hasse) gegen σ ≠ 0 bei π′ = 4; S1 an Opus 5.5 medium; S0 an Opus 5.5 high unverändert. LOG-Teil 906, nächster der 907.
 - **22.12., 12:00:** Opus #1913 (S0 trägt, Satz U allgemein) abgelegt. Vergeben: S2 an Opus 5.5 medium; Nachtrag V2 an S1. LOG-Teil 907, nächster der 908.
 - **22.12., 12:20:** Dot Stationarität (σ ≠ 0 nicht ausgeschlossen, neue Achterrand-Werkzeuge) abgelegt. Vergeben: Dot S4 (Klasse (7,7,7)). LOG-Teil 908, nächster der 909.
+- **22.12., 12:30:** Dot Klasse (7,7,7) leer (zwei Zeilen fallen, 69 bleiben; ungeprüft) abgelegt. Vergeben: Dot Klassen 11 bis 13. Gebündelte Gegenlesung der Klassenausschlüsse nach S1, S2 und 11–13. LOG-Teil 909, nächster der 910.
