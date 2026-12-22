@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **924.**, der nächste der **925.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **925.**, der nächste der **926.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -407,3 +407,7 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **Titel ohne Zahlwörter:** #1916 („Siebenerklasse“), #1928 („drei Einsen“) und #1931 („null eins eins“) verstoßen gegen die Titelregel und sind schon gemergt. Künftig vor dem Öffnen jedes PR-Titels auf Zahlwörter prüfen, auch auf „null“, „eins“, „elf“ und Zusammensetzungen wie „Dreier“.
 - **22.12., 17:40:** Dots Bericht zur Punktdirektheit ist abgelegt. Satz P zeigt: Der geerbte 59er gehört nur zu C₁₂, damit gilt f₁ ≤ 1 ohne die 60, bedingt auf die C₁₂-Fallbeweise. Atlas und Punktdirektheit gehen gebündelt an Opus zur Gegenlesung. Das Lagebild §3 (m = 13 hängt an E₁₁) bleibt bis zum Urteil unverändert. LOG-Teil 923, nächster der 924.
 - **22.12., 18:10:** #1939 und #1942 aufgenommen. Bei π′ = 3 sind alle drei Nebentupel leer. Die Kette ohne 55 und 60 ist gegengelesen: trägt mit Vorbehalten. Zwei Gegenleseaufträge abgelegt, Ausgabe nach Merge: Opus liest Dots π′ = 3 und Astra §6, Dot liest Opus' (0,0,1). Danach Entscheidung über `r-3213` (F₂-Spalte) und das Lagebild. #1940 (Lean E₁₁, mit Workflow-Eintrag) wird nach grünen Actions eigens abgelegt. LOG-Teil 924, nächster der 925.
+- **22.12., 18:25, Stufe 18:** #1935 ist in `stufe18`. Die bezahlte Probedurchsicht (0,11 $) findet Yang mit `background`, obwohl der Beweis von Yangs Schranke und Normalform ausgeht. Das ist derselbe Fehler, den Palomar bei Hopcroft–Kerr gemeldet hat; S18-12 hatte Yang auf Anweisung ausgespart. Dazu kommen Stapletons Voraussetzung und der Urheber der Datensuche (A-10). Daraus folgt S18-13.
+  - Die laufende Einreichung bleibt bis zur sauberen Probe stehen.
+  - **Prüfliste, Punkt 1 erweitert:** Label gegen Notiz bei **jeder** Quelle prüfen, nicht nur bei den genannten. Ein Korrekturauftrag nach einem Palomar-Hinweis prüft immer die ganze Klasse des Fehlers.
+  - LOG-Teil 925, nächster der 926.
