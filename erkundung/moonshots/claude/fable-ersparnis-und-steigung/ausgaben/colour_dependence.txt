@@ -1,0 +1,5 @@
+3x2x16-r79-q.json F_32003 dim N per colour [3, 3, 3, 3] dim of sums over colours [3, 3, 3, 3] dim N(phi) cap N(phi') 3
+3x2x13-r64-q-from3.json F_32003 dim N per colour [3, 3, 3, 3] dim of sums over colours [3, 3, 3, 3] dim N(phi) cap N(phi') 3
+3x2x16-r79-gf2.json GF(2^16) dim N per colour [5, 5, 5, 5] dim of sums over colours [5, 5, 5, 5] dim N(phi) cap N(phi') 5
+3x2x17-r84-gf2.json GF(2^16) dim N per colour [5, 5, 5, 5] dim of sums over colours [5, 5, 5, 5] dim N(phi) cap N(phi') 5
+3x2x18-r89-gf2.json GF(2^16) dim N per colour [5, 5, 5, 5] dim of sums over colours [5, 5, 5, 5] dim N(phi) cap N(phi') 5
