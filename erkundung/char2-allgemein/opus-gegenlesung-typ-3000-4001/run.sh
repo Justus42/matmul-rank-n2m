@@ -21,8 +21,8 @@ sed 's/if unrestricted+(m+1-N)<9:cnt\[.normal.\]+=1;continue/pass/' mark14.py > 
 python3 mark14.py > a.out; python3 mark14-ohne-normal.py > b.out
 diff a.out b.out && echo "mark14.py without the 3n filter: identical output"
 python3 "$here/nachbau14.py" > nachbau14.neu
-diff nachbau14.neu "$here/nachbau14.out" && echo "independent rebuild: identical to nachbau14.out"
+diff nachbau14.neu "$here/nachbau14.txt" && echo "independent rebuild: identical to nachbau14.txt"
 if [ "${1:-}" = "--rahmen" ]; then
   python3 "$src/../a10-a12/opus-moonshot-a13-f2/rahmen.py" 18 > rahmen18.neu
-  diff rahmen18.neu "$here/rahmen18.out" && echo "rahmen.py 18: identical to rahmen18.out"
+  diff rahmen18.neu "$here/rahmen18.txt" && echo "rahmen.py 18: identical to rahmen18.txt"
 fi

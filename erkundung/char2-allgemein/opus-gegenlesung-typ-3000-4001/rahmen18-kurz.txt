@@ -1,0 +1,6 @@
+== S=14: maximal capacity none, needed 11
+== S=15: maximal capacity 11, needed 12
+== S=16: maximal capacity 11, needed 13
+== S=17: maximal capacity 12, needed 14
+== S=18: maximal capacity 14, needed 15
+all budgets fail the capacity test

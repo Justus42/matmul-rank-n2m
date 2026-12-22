@@ -74,7 +74,7 @@ Ergebnis:
 
 Das ist genau Dots Tafel in §4 (10, 36, 12, 1 bei den Vertretern). Alle Überlebenden erfüllen S1 auf U = W^T, auch die schärfere Schranke 22 bei j = 12. Universelle Dimension n = N + 2 kommt nur bei der Zwölfer-Rahmenmenge vor (je kollineares H einmal), sonst n ≤ N + 1.
 
-**(b) Zweirelationenfall bei m = 14.** Dafür habe ich Opus' `rahmen.py` aus OA mit Budget 18 laufen lassen (`rahmen18.out`, 3 min 11 s). Das ist eine von `capuniv.cpp` unabhängige Umsetzung von Astras Rahmentest. Ergebnis:
+**(b) Zweirelationenfall bei m = 14.** Dafür habe ich Opus' `rahmen.py` aus OA mit Budget 18 laufen lassen (`rahmen18.txt`, 3 min 11 s). Das ist eine von `capuniv.cpp` unabhängige Umsetzung von Astras Rahmentest. Ergebnis:
 
 | S | max. Kapazität | nötig S − 3 | Belegungen |
 |---:|---:|---:|---:|
@@ -244,8 +244,8 @@ Lage §0 und §7.1 tragen.
 | Datei | Inhalt |
 |---|---|
 | `run.sh` | Nachlauf von typ-3000 und typ-4001 gegen ihre Ausgaben, `mark14.py` ohne 3n-Filter, eigener Nachbau; mit `--rahmen` zusätzlich `rahmen.py 18` |
-| `nachbau14.py`, `nachbau14.out` | eigene Neufassung des markierten Einrelationentests bei m = 14, alle 35 H (1.2 a) |
-| `rahmen18.out`, `rahmen18-kurz.out` | Opus' `rahmen.py` (OA) mit Budget bis 18 (1.2 b) |
+| `nachbau14.py`, `nachbau14.txt` | eigene Neufassung des markierten Einrelationentests bei m = 14, alle 35 H (1.2 a) |
+| `rahmen18.txt`, `rahmen18-kurz.txt` | Opus' `rahmen.py` (OA) mit Budget bis 18 (1.2 b) |
 | `nachlauf.txt` | Zeiten und Vergleichsergebnisse |
 
 **Rechenblöcke (alle unter 30 Minuten):**

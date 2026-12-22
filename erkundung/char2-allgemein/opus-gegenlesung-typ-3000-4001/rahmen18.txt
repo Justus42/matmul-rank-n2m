@@ -1,0 +1,22 @@
+types per cost {2: 21, 3: 42, 4: 30, 5: 9, 6: 1} reduced
+S=14 cost=(2, 2, 2, 2, 2, 2, 2) nodes=[1, 2, 42, 882, 18522, 26352, 740, 0] survivors=0 capacity={} needed>=11
+== S=14: maximal capacity none, needed 11
+S=15 cost=(2, 2, 2, 2, 2, 2, 3) nodes=[1, 2, 42, 882, 18522, 26352, 740, 28] survivors=28 capacity={11: 28} needed>=12
+== S=15: maximal capacity 11, needed 12
+S=16 cost=(2, 2, 2, 2, 2, 3, 3) nodes=[1, 2, 42, 882, 18522, 26352, 5464, 288] survivors=288 capacity={11: 288} needed>=13
+S=16 cost=(2, 2, 2, 2, 2, 2, 4) nodes=[1, 2, 42, 882, 18522, 26352, 740, 84] survivors=84 capacity={11: 84} needed>=13
+== S=16: maximal capacity 11, needed 13
+S=17 cost=(2, 2, 3, 2, 3, 3, 2) nodes=[1, 2, 42, 1764, 37044, 245873, 251990, 2736] survivors=2736 capacity={12: 468, 11: 2268} needed>=14
+S=17 cost=(2, 2, 2, 2, 3, 3, 3) nodes=[1, 2, 42, 882, 18522, 84527, 38413, 2708] survivors=2708 capacity={12: 364, 11: 2344} needed>=14
+S=17 cost=(2, 2, 2, 2, 2, 3, 4) nodes=[1, 2, 42, 882, 18522, 26352, 5464, 680] survivors=680 capacity={11: 624, 12: 56} needed>=14
+S=17 cost=(2, 2, 2, 2, 2, 2, 5) nodes=[1, 2, 42, 882, 18522, 26352, 740, 84] survivors=84 capacity={11: 84} needed>=14
+== S=17: maximal capacity 12, needed 14
+S=18 cost=(2, 2, 3, 2, 3, 4, 2) nodes=[1, 2, 42, 1764, 37044, 245873, 506862, 6662] survivors=6662 capacity={12: 2282, 14: 128, 11: 4196, 13: 56} needed>=15
+S=18 cost=(2, 2, 3, 2, 3, 3, 3) nodes=[1, 2, 42, 1764, 37044, 245873, 251990, 29720] survivors=29720 capacity={12: 7928, 11: 20808, 13: 464, 14: 520} needed>=15
+S=18 cost=(2, 2, 2, 3, 3, 3, 3) nodes=[1, 2, 42, 882, 37044, 281948, 255796, 32168] survivors=32168 capacity={12: 6448, 13: 864, 14: 520, 11: 24336} needed>=15
+S=18 cost=(2, 2, 2, 2, 3, 3, 4) nodes=[1, 2, 42, 882, 18522, 84527, 38413, 7110] survivors=7110 capacity={12: 1724, 14: 142, 11: 5200, 13: 44} needed>=15
+S=18 cost=(2, 2, 2, 2, 2, 4, 4) nodes=[1, 2, 42, 882, 18522, 26352, 12840, 1552] survivors=1552 capacity={14: 56, 11: 1056, 12: 432, 13: 8} needed>=15
+S=18 cost=(2, 2, 2, 2, 2, 3, 5) nodes=[1, 2, 42, 882, 18522, 26352, 5464, 600] survivors=600 capacity={11: 488, 12: 112} needed>=15
+S=18 cost=(2, 2, 2, 2, 2, 2, 6) nodes=[1, 2, 42, 882, 18522, 26352, 740, 28] survivors=28 capacity={11: 28} needed>=15
+== S=18: maximal capacity 14, needed 15
+all budgets fail the capacity test

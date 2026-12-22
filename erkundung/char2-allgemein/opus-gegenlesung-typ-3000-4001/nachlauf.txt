@@ -4,6 +4,6 @@ capuniv (typ-3000)          1,5 s   zusammen mit mark14.py zeichengleich zu chat
 mark14.py (typ-3000)        3,9 s   (ebenso zu chatgpt-typ-4001/typ-3000-referenz.txt)
 pruefe15.py (typ-4001)     48,4 s   zeichengleich zu chatgpt-typ-4001/typ-4001-referenz.txt
 mark14.py ohne 3n-Filter    ~4 s    Ausgabe zeichengleich zu mark14.py
-nachbau14.py               36,7 s   eigene Neufassung, alle 35 Dreiermengen H, Ausgabe nachbau14.out
-rahmen.py 18 (Opus)       190,6 s   Budgets 14 bis 18, Ausgabe rahmen18.out; Auszug rahmen18-kurz.out
+nachbau14.py               36,7 s   eigene Neufassung, alle 35 Dreiermengen H, Ausgabe nachbau14.txt
+rahmen.py 18 (Opus)       190,6 s   Budgets 14 bis 18, Ausgabe rahmen18.txt; Auszug rahmen18-kurz.txt
 run.sh (ohne --rahmen)     98,4 s   alle Vergleiche "identical"
