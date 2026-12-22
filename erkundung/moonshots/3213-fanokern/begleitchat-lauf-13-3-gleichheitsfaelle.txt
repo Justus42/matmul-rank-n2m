@@ -1,0 +1,4 @@
+Begleitchat-Stichprobe zu opus-13-3-gleichheitsfaelle (22.12.2026, Cloud-Container)
+configs.py, enumc w = 7 für (1,2) und (1,1): Ausgaben gleich out/ bis auf die dort nachträglich eingefügte Kopfzeile.
+run7.py (1,2), unabhängige Python-Fassung: 0 Überlebende, wie im Bericht.
+Der w = 6-Teil (etwa 13 Minuten auf vier Kernen) und die SAT-Läufe sind nicht nachgelaufen.

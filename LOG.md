@@ -11338,3 +11338,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreizehnter Teil: Register von π′ = 4 leer, gebündelte Gegenlesung
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-schluesselzaehlung-fuenferklassen.md` mit Prüfer. Fables Klassen 1 bis 10 sind leer. Zusammen mit den Klassen 11 bis 14 ist das Register von π′ = 4 leer (nicht gegengelesen).
+- **Abgelegt (Pull Request 1921):** Opus `opus-13-3-gleichheitsfaelle.md`. Unter einer vermuteten Normalform sind w = 8 und w = 7 leer; w = 6 und Klasse 3 bleiben offen.
+- **Abgelegt (Pull Request 1922):** Opus `erkundung/bestandsaufnahme-werkzeuge-f2.md` mit Lesenotiz `erkundung/begleitchat-lesenotiz-werkzeuge.md`.
+- **Nachgerechnet:** Dots `run.sh`, alle elf Dateien gleich; dazu eine Stichprobe von Opus' Teil w = 7, gleich.
+- **Zurück:** `chatgpt-13-3-schluesselzaehlung-fuenferklassen`, `opus-13-3-gleichheitsfaelle`, `opus-bestandsaufnahme-werkzeuge-f2`.
+- **Vergeben:** Opus `gegenlesung-13-3-pi-vier-zaehlung` und `gegenlesung-13-3-pi-vier-struktur`, parallel, beide mit eigener Nachrechnung; Dot `chatgpt-13-3-pi-drei-nebentupel`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.

@@ -728,3 +728,40 @@ Antwort auf `auftrag-chatgpt-13-3-klasse-dreizehn-schnitt.md`. Bericht und Prüf
 - Außerdem die Exaktheit der Rangformel (5), die als Vorfilter dient.
 
 Die Werkzeuge aus §§1 und 3–5 gehen in die Bestandsaufnahme der Werkzeuge ein. Folgeauftrag an Dot: seine Schlüsselzählung auf Fables Klassen 1 bis 10 (`auftrag-chatgpt-13-3-schluesselzaehlung-fuenferklassen.md`). Dort haben mehrere Klassen zwei Farben mit t = 2.
+
+## Dot, Upload: `chatgpt-13-3-schluesselzaehlung-fuenferklassen.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-schluesselzaehlung-fuenferklassen.md`. Bericht und Prüfer liegen unter `chatgpt-13-3-schluesselzaehlung-fuenferklassen/`, der Lauf in `begleitchat-lauf-13-3-schluesselzaehlung-fuenferklassen.txt`.
+
+**Ergebnis (übernommen). Fables Klassen 1 bis 10 sind leer.** Zusammen mit Klasse 14 und den Klassen 11 bis 13 ist damit das Register von π′ = 4 leer. Im Einzelnen:
+- §1: Der lokale DP ist um eine zusätzliche reine Relation erweitert, d = β − w ∈ {0, 1}, mit einem Tensortest an jedem Ausgabezustand.
+- §2: Die Klassen 2, 4, 5 und 8 fallen an der Schlüsselkapazität. Die Klassen 1, 3 und 6 fallen am erweiterten DP zusammen mit den Querkanälen. Bei Klasse 1 ist dafür die dritte Rechtsrelation nötig.
+- §§3–6: Von den Klassen 7, 9 und 10 bleiben 148 Modelle, alle mit σ(e_i) = (P_i∧U) ⊗ γ.
+  - Klasse 7 hat β_max = 9 und bekommt einen eigenen Schluss auf σ ≠ 0 über Lemma S.
+  - Neu ist das **Auswertungsträger-Lemma**: Eine Spannrechnung über alle lokal möglichen Rollen findet v₁ und v₂ ohne gemeinsame Paketwerte.
+  - Die Abhängigkeitsalternative fällt an Rang 2 (0 oder 1 in allen 444 Fällen).
+  - Für die unabhängige Alternative ist der Elf-Spalten-Test am Punkt U gelockert. Kein Fall erreicht 33, das Maximum ist 32.
+- Opus' Bedingungen N1 bis N6 (Klassen 1 und 2, d = 2) werden dabei nicht gebraucht.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (52 s): alle elf Dateien gleich. Der Eingang ist byte-gleich mit dem Register aus K13.
+
+**Einordnung.** Damit ist π′ = 4 bis auf die Gegenlesung erledigt. Die Kette K14 → E13 → K13 → F5 ist ganz von Dot und nicht gegengelesen. Ihr Abschluss ist das Ende eines Abschnitts. Die gebündelte Gegenlesung geht deshalb jetzt hinaus, in zwei parallelen Teilen, jeweils mit eigener, unabhängiger Nachrechnung:
+- `auftrag-gegenlesung-13-3-pi-vier-zaehlung.md`: lokale Modelle, Kapazität, Querkanäle;
+- `auftrag-gegenlesung-13-3-pi-vier-struktur.md`: Keil, Farbhüllen, Auswertungsträger, Elf-Spalten-Normalform.
+
+Folgeauftrag an Dot: π′ = 3, Nebentupel (0,1,1) und (1,1,1) (`auftrag-chatgpt-13-3-pi-drei-nebentupel.md`). Den Zweig (0,0,1) bearbeitet Opus.
+
+## Opus, Pull Request 1921: `opus-13-3-gleichheitsfaelle.md` (22.12.2026)
+
+Antwort auf `auftrag-opus-13-3-gleichheitsfaelle.md` (S2). Programme unter `opus-13-3-gleichheitsfaelle/`, gescheiterte SAT-Läufe in `versuche/V-O133-gleichheitsfaelle-sat.md`, Stichprobe in `begleitchat-lauf-13-3-gleichheitsfaelle.txt`.
+
+**Ergebnis (übernommen).** Für die Klassen 8 bis 10 mit ŵ = 8 gelten (G1) bis (G5). Unter einer vermuteten Normalform (NF) gilt:
+- w = 8 ist leer (von Hand).
+- w = 7 ist leer, nachgerechnet mit zwei unabhängigen Implementierungen.
+- w = 6 bleibt offen.
+
+Klasse 3 ist nicht erreicht.
+
+**Nachgerechnet (Begleitchat, Stichprobe).** Der Teil w = 7 in C und in Python stimmt, 0 Überlebende.
+
+**Einordnung.** Dots F5 überholt diesen Bericht für die Klassen 3 und 8 bis 10, wenn die Kette trägt. Er bleibt wertvoll als unabhängige Teilbestätigung (w = 7, w = 8). Er wird nicht weiterverfolgt, solange die Gegenlesung läuft.

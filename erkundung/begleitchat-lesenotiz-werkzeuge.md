@@ -1,0 +1,19 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+# Lesenotiz des Begleitchats zur Bestandsaufnahme der Werkzeuge über F₂
+
+## Opus, Pull Request 1922: `bestandsaufnahme-werkzeuge-f2.md` (22.12.2026)
+
+Antwort auf `auftrag-opus-bestandsaufnahme-werkzeuge-f2.md`. Lesestand d5116ff1, also nach K13 und vor F5.
+
+**Inhalt (übernommen).**
+- Teil B nennt zwölf Kandidaten für Übertragungen und Kombinationen.
+- Teil A ist ein Werkzeugblatt für den Fanokern, mit Voraussetzungen und Prüfstand. Es markiert auch gleiche Namen für verschiedene Aussagen.
+
+**Einordnung nach F5.** Dot hat in F5 die Klassen 1 bis 10 geleert. Damit sind die Kandidaten für die Ziele 2 und 3 der Zielliste überholt, falls die Kette trägt. Das betrifft die Ränge 3, 7, 8, 9 und 10. Weiter einschlägig bleiben:
+- **Ränge 1 und 2:** der Bausatz aus K13 und die Frage, wo die Kette noch an R(⟨3,2,11⟩) ≥ 55 hängt, also mittelbar an E₁₁.
+- **Rang 4:** Koszul-Werkzeuge für Lean E₁₁.
+- **Ränge 5 und 6:** π′ = 3, Zweig (0,0,1).
+- **Ränge 11 und 12:** Satz U und rahmenfreie Paarzahl für m = 14 und 15.
+
+Rang 2 ist für eine spätere Einreichung wichtig: Er zeigt, an welchen Stellen das Ergebnis über ⟨3,2,13⟩ von der binären Untergrenze für ⟨3,2,11⟩ abhängt.

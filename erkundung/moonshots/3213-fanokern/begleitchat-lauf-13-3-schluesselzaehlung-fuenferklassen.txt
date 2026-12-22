@@ -1,0 +1,5 @@
+Begleitchat-Nachlauf von chatgpt-13-3-schluesselzaehlung-fuenferklassen (22.12.2026, Cloud-Container)
+input.jsonl byte-gleich mit chatgpt-13-3-klasse-dreizehn-schnitt/ref/rest-new.jsonl.
+PYTHONSAFEPATH=1 ./run.sh: alle 11 Dateien identisch mit ref/, Rückgabecode 0, 52 s.
+Klassen 1 bis 10: 2731 Signaturen entfernt, 0 bleiben, 60 Zeilen leer.
+Träger: 148 Modelle; skalare Ränge (0,0,0) 388-mal, (1,1,1) 56-mal; gelockerter Stift: keiner erreicht 33 (Maximum 32).
