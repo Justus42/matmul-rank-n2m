@@ -1,0 +1,3 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+(1, 2) 90 17 75
+(1, 1) 40 11 28

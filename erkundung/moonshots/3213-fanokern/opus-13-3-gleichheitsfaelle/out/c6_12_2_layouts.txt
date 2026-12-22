@@ -1,0 +1,24 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+layout 0 0 2 4 items=293664 pre=134064 final=704012
+layout 0 0 5 1 items=499320 pre=188700 final=1191476
+layout 0 1 2 3 items=1046520 pre=429452 final=2263535
+layout 0 1 5 0 items=1266384 pre=496316 final=2820767
+layout 0 2 2 2 items=1923408 pre=783104 final=4073584
+layout 0 3 0 3 items=2252592 pre=929112 final=4839439
+layout 0 3 3 0 items=2617200 pre=1106088 final=5957383
+layout 0 4 2 0 items=2946000 pre=1252536 final=6866179
+layout 1 0 0 5 items=3171624 pre=1337436 final=7556599
+layout 1 0 3 2 items=3880584 pre=1651580 final=9371271
+layout 1 1 1 3 items=4900008 pre=2140052 final=11737251
+layout 1 1 4 0 items=5447184 pre=2341892 final=13296003
+layout 1 2 2 1 items=6725328 pre=2952140 final=16455875
+layout 1 3 1 1 items=7816320 pre=3432932 final=19126171
+layout 1 4 1 0 items=8363496 pre=3634772 final=20684923
+layout 2 0 2 2 items=9303912 pre=4113268 final=23515220
+layout 2 1 1 2 items=10717512 pre=4854528 final=27359868
+layout 2 2 0 2 items=11657928 pre=5333024 final=30190165
+layout 2 3 0 1 items=12402672 pre=5630252 final=32537455
+layout 3 0 1 2 items=13239168 pre=6096652 final=35202591
+layout 3 1 1 1 items=14539200 pre=6827572 final=39331191
+layout 3 2 1 0 items=15383688 pre=7279684 final=42821031
+layout 4 1 0 1 items=15998640 pre=7576900 final=44725983
