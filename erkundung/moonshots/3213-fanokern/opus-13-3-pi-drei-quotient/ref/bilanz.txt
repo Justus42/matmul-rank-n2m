@@ -1,0 +1,10 @@
+smallest beta_c allowed by the class bound: [5, 8, 8]
+splits allowed by the class bound alone: 3
+   (5, 8, 9)
+   (5, 9, 8)
+   (6, 8, 8)
+alpha != 0 in colours [1] -> splits left: 0
+alpha != 0 in colours [2] -> splits left: 0
+alpha != 0 in colours [1, 2] -> splits left: 0
+TOTAL LEFT: 0
+OK: no split survives
