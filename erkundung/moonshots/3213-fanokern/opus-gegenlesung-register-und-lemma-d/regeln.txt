@@ -1,0 +1,50 @@
+pi=3: own rows 111, reference rows 111, equal sets True, own signatures 388925, reference signatures 388925
+  by kappa0 [(0, 1), (1, 1), (2, 2), (3, 4), (4, 8), (5, 13), (6, 22), (7, 26), (8, 25), (9, 9)]
+pi=4: own rows 88, reference rows 88, equal sets True, own signatures 247443, reference signatures 247443
+  by kappa0 [(0, 1), (1, 1), (2, 2), (3, 4), (4, 8), (5, 13), (6, 21), (7, 22), (8, 16)]
+pi=5: own rows 0, reference rows 0, equal sets True, own signatures 0, reference signatures 0
+
+Ablation: rows that appear if exactly one rule is dropped
+pi=3 drop kmax      : +  0 rows, by kappa0 []
+pi=3 drop budget_b  : +183 rows, by kappa0 [(2, 1), (3, 1), (4, 4), (5, 5), (6, 13), (7, 14), (8, 29), (9, 26), (10, 36), (11, 54)]
+pi=3 drop b_marked  : + 36 rows, by kappa0 [(6, 2), (7, 3), (8, 13), (9, 9), (10, 9)]
+pi=3 drop dense_cut : + 22 rows, by kappa0 [(7, 3), (8, 8), (9, 8), (10, 3)]
+pi=3 drop span13    : +  0 rows, by kappa0 []
+pi=3 drop marked_rim: +  1 rows, by kappa0 [(9, 1)]
+      (9, 9, (5, 6, 6), 1, 17)
+pi=3 drop widths    : +  0 rows, by kappa0 []
+pi=4 drop kmax      : +  0 rows, by kappa0 []
+pi=4 drop budget_b  : +154 rows, by kappa0 [(2, 1), (3, 1), (4, 4), (5, 5), (6, 13), (7, 14), (8, 29), (9, 26), (10, 25), (11, 36)]
+pi=4 drop b_marked  : + 23 rows, by kappa0 [(6, 2), (7, 3), (8, 9), (9, 9)]
+pi=4 drop dense_cut : +  0 rows, by kappa0 []
+pi=4 drop span13    : +  9 rows, by kappa0 [(7, 1), (8, 3), (9, 5)]
+      (7, 12, (7, 7, 7), 0, 21)
+      (8, 12, (5, 8, 8), 0, 21)
+      (8, 12, (6, 7, 8), 0, 21)
+      (8, 12, (7, 7, 7), 0, 21)
+      (9, 12, (5, 7, 9), 0, 21)
+      (9, 12, (5, 8, 8), 0, 21)
+      (9, 12, (6, 6, 9), 0, 21)
+      (9, 12, (6, 7, 8), 0, 21)
+      (9, 12, (7, 7, 7), 0, 21)
+pi=4 drop marked_rim: +  9 rows, by kappa0 [(6, 1), (7, 3), (8, 4), (9, 1)]
+      (6, 9, (5, 6, 6), 0, 17)
+      (7, 9, (4, 6, 7), 0, 17)
+      (7, 9, (5, 5, 7), 0, 17)
+      (7, 9, (5, 6, 6), 0, 17)
+      (8, 9, (4, 5, 8), 0, 17)
+      (8, 9, (4, 6, 7), 0, 17)
+      (8, 9, (5, 5, 7), 0, 17)
+      (8, 9, (5, 6, 6), 0, 17)
+      (9, 9, (5, 6, 6), 1, 17)
+pi=4 drop widths    : +  0 rows, by kappa0 []
+
+pi=3 rows with j=9, D=17 still in the register: 8
+      (6, 9, (5, 6, 6), 0, 17) active Omega >= 9
+      (7, 9, (4, 6, 7), 0, 17) active Omega >= 8
+      (7, 9, (5, 5, 7), 0, 17) active Omega >= 8
+      (7, 9, (5, 6, 6), 0, 17) active Omega >= 8
+      (8, 9, (4, 5, 8), 0, 17) active Omega >= 7
+      (8, 9, (4, 6, 7), 0, 17) active Omega >= 7
+      (8, 9, (5, 5, 7), 0, 17) active Omega >= 7
+      (8, 9, (5, 6, 6), 0, 17) active Omega >= 7

@@ -1,0 +1,6 @@
+Alle acht Referenzausgaben stimmen.
+
+real	2m26.435s
+user	2m25.113s
+sys	0m0.755s
+exit 0
