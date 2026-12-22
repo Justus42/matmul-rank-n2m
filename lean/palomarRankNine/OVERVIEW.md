@@ -58,4 +58,4 @@ theorem noCaseA_charTwo (k : Type u) [Field k] [CharP k 2] : NoCaseA k :=
 
 ## Checks
 
-The runs on the final-run commit, the axiom report of the statement and the Comparator result are listed in `lean/prosa/s18_06_schlusslauf.md` and in `review.notes` of `formalization.yaml`. The dependency list of the statement is `lean/prosa/s18_abhaengigkeiten.md`.
+The runs on the final-run commit, the axiom report for the Solution theorem and the Comparator result are listed in `lean/prosa/s18_06_schlusslauf.md` and in `review.notes` of `formalization.yaml`. The dependency list of the statement is `lean/prosa/s18_abhaengigkeiten.md`.
