@@ -601,3 +601,20 @@ Antwort auf `auftrag-chatgpt-13-3-pi-vier-rest.md`. Bericht und Prüfer unter `c
 **Nachgerechnet (Begleitchat).** `run.sh` (alle 14 Vergleiche gleich) und `run-search.sh` (gleich), Rückgabecode 0. `input.jsonl` ist byte-gleich mit `chatgpt-13-3-pi-vier-theta-zwei/ref/rest.jsonl`.
 
 **Einordnung.** Dots letzte drei Berichte zu π′ = 4 haben zusammen zwei Zeilen geleert. Die Werkzeuge greifen am Achterrand, nicht bei kleinem κ₀; die kleinste Zeile κ₀ = j = 0 ist unberührt. Darum ein Auftrag an Fable für einen einheitlichen Schluss (`auftrag-fable-13-3-rest.md`). Dot bekommt vorerst keinen weiteren Zeilenauftrag bei π′ = 4.
+
+## Fable, Pull Request 1910: `fable-13-3-rest.md` (22.12.2026)
+
+Auftrag `auftrag-fable-13-3-rest.md` (Claude Code, Fable, Effort high).
+
+**Ergebnis (übernommen).** **Nicht entschieden, keine Zeile fällt.** Neu sind Werkzeuge, die nicht an κ₀ hängen:
+- Klassenraum: Die Y berechnen E_Y = B^E ⊕ S (Dimension 23). Die 16 Ω sind eine Basis von Q = E/E_Y, mit geschlossener Klassenformel in jeder Farbe.
+- Farbspannsatz mit Überschuss e_c = 3ŵ_c − β_c − 16 ≥ 0.
+- Starre Farben bei β_c = 5.
+- **Satz U**, die Farbquotienten-Ungleichung für jeden binären Produktspann, nachgerechnet an sieben bekannten Verfahren und 280 künstlichen Spannen. Bei β_a = 5 folgt 2ŵ_c + β_b ≥ 24.
+- **β = (5, 5, 11) mit Breite 9 fällt** in jeder Zeile: 164 von 3 955 Breitensignaturen. Bis auf die Farbreihenfolge bleiben 14 Klassen.
+- Gleichheitsfall mit Slot-Normalform bei jedem κ₀; Dots Acht-Slot-Bild ist der Fall κ₀ = 8.
+- Plan S0 bis S6 in §7. S3 und S4 brauchen einen neuen Gedanken. Die Klasse (7,7,7) berührt keiner der Sätze.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (6 s): `lauf.txt` und `rest-nach-farbquotient.jsonl` gleich.
+
+**Folge.** S0 an Opus (`auftrag-gegenlesung-fable-13-3-rest.md`), S1 an Dot (`auftrag-chatgpt-13-3-klassen-eins-zwei.md`), parallel.
