@@ -1,0 +1,4 @@
+Begleitchat-Nachlauf von chatgpt-13-3-stationaritaet (22.12.2026, Cloud-Container)
+./run.sh (setzt PYTHONSAFEPATH=1 selbst): Alle 11 Referenzvergleiche stimmen, Rückgabecode 0, 3 min 10 s.
+Masken ein- und ausgangs gleich (71 Zeilen); 28 Modellnamen entfernt, 2 Signaturen mit engeren Modelllisten.
+input.jsonl byte-gleich mit fable-13-3-rest/rest-nach-farbquotient.jsonl
