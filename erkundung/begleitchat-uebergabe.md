@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **903.**, der nächste der **904.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **904.**, der nächste der **905.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -379,3 +379,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 07:10:** #1904 (S18-11) geprüft: korrekt bis auf zwei Folgefehler (Fassung 3 im Schnappschuss mit altem Satz; Red-Team Nr. 5 weggekürzt). Nachtrag im Auftrag; #1904 erst nach dem Nachtrag mergen. LOG-Teil 901, nächster der 902.
 - **22.12., 07:30:** Dot D'Ambrosio-Transfer (zwei Zeilen bei π′ = 4, θ = 2 fallen, 71 bleiben; ohne Auftragsdatei, ungeprüft) abgelegt, gestapelt auf #1905. LOG-Teil 902, nächster der 903.
 - **22.12., 07:45:** Dot π′ = 4, θ = 2 (Keilraum; Binärzweig bei max β_c ≤ 8 fällt; keine Zeile fällt; ungeprüft) abgelegt; zusammen mit dem Transfer 71 Zeilen. Vergeben: Dot π′ = 4 Rest; Opus 5.5 high Gegenlesung der π′ = 4-Werkzeuge. #1904 (S18-11) wartet auf den Nachtrag. LOG-Teil 903, nächster der 904.
+- **22.12., 08:45:** Opus #1908 (π′ = 4-Werkzeuge tragen) und Dot π′ = 4 Rest (keine Zeile fällt, 71 bleiben) abgelegt. #1904 (S18-11 mit Nachtrag) geprüft, bereit zum Merge an `stufe18`, danach neue Palomar-Einreichung. Vergeben: Fable `fable-13-3-rest`; Dot vorerst kein Zeilenauftrag bei π′ = 4. LOG-Teil 904, nächster der 905.
