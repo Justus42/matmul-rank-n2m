@@ -1,0 +1,1 @@
+Literal scalar equation control: {0: 1216, 1: 1216, 2: 1216}

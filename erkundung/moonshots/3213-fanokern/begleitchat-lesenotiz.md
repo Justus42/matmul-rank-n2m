@@ -867,3 +867,22 @@ Antwort auf `auftrag-chatgpt-13-3-pi-drei-null-eins-eins.md`. Bericht und Prüfe
 **Nachgerechnet (Begleitchat).** Die vier Eingänge sind byte-gleich mit dem Paket `chatgpt-13-3-pi-drei-nebentupel/ref/`. Das Ergebnis des Laufs steht in der Lauf-Datei.
 
 **Einordnung.** Bei π′ = 3 bleiben damit diese drei Zeilen und der Zweig (0,0,1) bei Opus. Folgeauftrag an Dot: exakte Hebung der drei Zeilen (`auftrag-chatgpt-13-3-pi-drei-null-eins-eins-hebung.md`). Die Gegenlesung von π′ = 3 kommt gebündelt, wenn (0,0,1) und die Hebung zurück sind.
+
+## Dot, Upload: `chatgpt-13-3-pi-drei-null-eins-eins-hebung.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-pi-drei-null-eins-eins-hebung.md`. Bericht und Prüfer liegen unter `chatgpt-13-3-pi-drei-null-eins-eins-hebung/`, der Lauf in `begleitchat-lauf-13-3-pi-drei-null-eins-eins-hebung.txt`.
+
+**Ergebnis (übernommen). Die drei letzten Zeilen fallen, damit ist (0,1,1) leer.**
+- **(H1):** Der Relationsraum der inaktiven Ω ist genau K₀ × 0 ⊕ 0 × K₁ ⊕ diag K₂. Die Dimensionen sind in allen drei Zeilen scharf.
+- **κ₀ = 6 und 7:** Es gibt Koordinatenfunktionale f_i nach (H4). Die Träger v und w lassen sich in keiner der 23 Abbildungen darstellen.
+- **κ₀ = 8:**
+  - Mit (H7) bleiben 49 · 2¹⁶ Multiplikatorfälle.
+  - Im Bild d = 3 scheitert schon die bewegliche Parität. Im Bild d = 4 bleiben je Konfiguration 1 216 Fälle.
+  - In jedem dieser Fälle sitzen beide Träger auf einer einzigen linken Matrix. Daraus folgt dim(V ∩ (A ⊗ M)³) ≥ 8.
+  - Lemma S erlaubt mit R_F₂(⟨3,2,9⟩) ≥ 45 höchstens 7, das ist der Widerspruch. Die 45 stehen in Lean unter `paket-k5-k7`, nicht nach Abschnitt 5 geprüft. Mit B-045 gilt 45 über jedem Körper.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (4 s): alle Referenzdateien gleich, die Literalkontrolle ebenso. Die Eingänge sind byte-gleich mit dem Vorbericht.
+
+**Einordnung.**
+- Bei π′ = 3 ist damit nur noch (0,0,1) offen, bei Opus.
+- Der Schluss braucht nur die 45 bei Breite neun, nicht die 55. Dazu passt Folgeauftrag `auftrag-chatgpt-13-3-ohne-fuenfundfuenfzig.md`: Wo braucht die 13.3-Kette noch 50, 55 oder 60, und lassen sich diese Stellen ersetzen? Gelingt das, hinge m = 13 über F₂ nicht mehr an E₁₁ (11,21).

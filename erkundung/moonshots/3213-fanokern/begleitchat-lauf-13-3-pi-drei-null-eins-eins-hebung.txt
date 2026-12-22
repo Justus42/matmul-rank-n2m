@@ -1,0 +1,4 @@
+Begleitchat-Nachlauf von chatgpt-13-3-pi-drei-null-eins-eins-hebung (22.12.2026, Cloud-Container)
+input/rest.jsonl und input/rest-models.jsonl byte-gleich mit chatgpt-13-3-pi-drei-null-eins-eins/ref/.
+PYTHONSAFEPATH=1 ./run.sh: alle Referenzdateien identisch, Rückgabecode 0, 4 s.
+κ₀ = 6, 7: 23 von 23 Abbildungen fallen (H4, H5); κ₀ = 8: d = 3 ohne Paritätstreffer, d = 4 je 1216 Fälle, Viererschnitt min. Pfaddimension 8 > 7; Kontrolle control.py gleich.
