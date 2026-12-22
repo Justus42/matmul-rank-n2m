@@ -11428,3 +11428,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiundzwanzigster Teil: Abhängigkeitsatlas der kleinen Ränge
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3213-fanokern/chatgpt-13-3-ohne-fuenfundfuenfzig.md` mit Prüfer. Der Atlas zeigt, wo die 13.3-Kette 45, 50, 55 und 60 nutzt. Die direkten Nutzungen der 55 sind ersetzt. Offen bleibt die allgemeine Punktdirektheit über die 60.
+- **Nachgerechnet:** Dots `run.sh`, alle drei Ausgaben gleich.
+- **Zurück:** `chatgpt-13-3-ohne-fuenfundfuenfzig`.
+- **Vergeben:** Dot `chatgpt-13-3-punktdirektheit`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.

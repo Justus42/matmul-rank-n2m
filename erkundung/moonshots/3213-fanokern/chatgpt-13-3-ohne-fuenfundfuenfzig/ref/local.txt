@@ -1,0 +1,23 @@
+Maske (3, 5, 6) kumuliert {1: 1, 4: 3, 5: 11}
+Maske (3, 5, 7) kumuliert {1: 2, 4: 3, 5: 13}
+Maske (3, 6, 5) kumuliert {1: 3, 4: 6, 5: 24}
+Maske (3, 6, 7) kumuliert {1: 4, 4: 6, 5: 26}
+Maske (3, 7, 5) kumuliert {1: 5, 4: 6, 5: 28}
+Maske (3, 7, 6) kumuliert {1: 6, 4: 6, 5: 30}
+Maske (3, 7, 7) kumuliert {1: 8, 4: 6, 5: 30}
+Maske (7, 0, 7) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 3, 5) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 3, 6) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 3, 7) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 5, 3) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 5, 6) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 5, 7) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 6, 3) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 6, 5) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 6, 7) kumuliert {1: 9, 4: 8, 5: 42}
+Maske (7, 7, 0) kumuliert {1: 10, 4: 10, 5: 54}
+Maske (7, 7, 3) kumuliert {1: 10, 4: 10, 5: 54}
+Maske (7, 7, 5) kumuliert {1: 10, 4: 10, 5: 54}
+Maske (7, 7, 6) kumuliert {1: 10, 4: 10, 5: 54}
+Maske (7, 7, 7) kumuliert {1: 10, 4: 10, 5: 54}
+788 direkt, transvers: {1: 10, 4: 10, 5: 54}

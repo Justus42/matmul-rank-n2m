@@ -886,3 +886,25 @@ Antwort auf `auftrag-chatgpt-13-3-pi-drei-null-eins-eins-hebung.md`. Bericht und
 **Einordnung.**
 - Bei π′ = 3 ist damit nur noch (0,0,1) offen, bei Opus.
 - Der Schluss braucht nur die 45 bei Breite neun, nicht die 55. Dazu passt Folgeauftrag `auftrag-chatgpt-13-3-ohne-fuenfundfuenfzig.md`: Wo braucht die 13.3-Kette noch 50, 55 oder 60, und lassen sich diese Stellen ersetzen? Gelingt das, hinge m = 13 über F₂ nicht mehr an E₁₁ (11,21).
+
+## Dot, Upload: `chatgpt-13-3-ohne-fuenfundfuenfzig.md` (22.12.2026)
+
+Antwort auf `auftrag-chatgpt-13-3-ohne-fuenfundfuenfzig.md`. Bericht und Prüfer liegen unter `chatgpt-13-3-ohne-fuenfundfuenfzig/`, der Lauf in `begleitchat-lauf-13-3-ohne-fuenfundfuenfzig.txt`.
+
+**Ergebnis (übernommen). Atlas aller Stellen, an denen die 13.3-Kette 45, 50, 55 oder 60 benutzt (§6).**
+- **Ersetzt:**
+  - PV §4: Ein 53er widerspricht der 54. Ein 54er hat höchstens 13 Ω, das widerspricht A₁₁ bzw. der frühen E₁₁-Reduktion auf mindestens 14 Ω. Der letzte E₁₁-Datensatz (11,21) wird nicht gebraucht.
+  - E13 §5, K13, F5: Hier reicht die Rang-21-Obstruktion.
+  - P1 §6 und P2R §5: Ein zusätzlicher nichtreiner Pfad widerspricht schon f₂ ≤ 4.
+  - Nullendpunkte in PR und ST: Aggregatlemma §2.3.
+- **Neu:**
+  - Summenrang-Satz S24 (§2.1): Im binär ausgerichteten Zweig gilt Rang F = 24. Daraus folgen f₁ ≤ 1 und f₂ ≤ 3 ohne 55 und 60.
+  - Der reine 60er-Quotient in P3 §4.1 folgt ohne die 60 (§2.2).
+- **Korrektur an A28 der Bestandsaufnahme:** In P3 §5 ist Kerndimension elf gemeint, nicht Restbreite elf. Dort gehen nur die Ränge 15, 11 und 6 ein.
+- **Nicht ersetzt:** die allgemeine Punktdirektheit über f₁ ≤ 1 aus der 60. Sie steht am Anfang der Kette (SK §2.2, FA §6.2, P1 §5, P2R §2) und kommt vor der binären Ausrichtung. Ein lineares Gegenmodell zeigt, dass die bloße Direktheit der Farbhüllen sie nicht liefert (§4). Damit hängt m = 13 weiter transitiv über C₁₂ an E₁₁.
+
+**Nachgerechnet (Begleitchat).** `run.sh` (14 s): alle drei Ausgaben gleich. Die mitgegebenen Eingangsprogramme sind die Repo-Fassungen; sie unterscheiden sich nur durch einen Zeilenumbruch am Dateiende.
+
+**Einordnung.** Damit ist der Rest auf eine einzige Strukturfrage geschrumpft. Zwei Wege führen weiter, und sie ergänzen sich:
+- Dot leitet die Punktdirektheit ohne die 60 her (`auftrag-chatgpt-13-3-punktdirektheit.md`).
+- Opus bringt E₁₁ (11,21) in Lean (`opus-lean-e11-elf`), dann trägt die 55 und mit C₁₂ die 60.
