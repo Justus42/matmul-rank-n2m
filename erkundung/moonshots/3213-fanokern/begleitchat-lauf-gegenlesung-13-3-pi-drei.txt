@@ -1,0 +1,3 @@
+Begleitchat-Nachlauf zu opus-gegenlesung-13-3-pi-drei (#1947), 22.12.2026
+run.sh (zaehlung.py, hebung_nachbau.py, python3 -I): beide Ausgaben byte-gleich mit den abgelegten, 10 s.
+Dots vier run.sh (dot-laeufe.sh) nicht erneut: sie wurden bei der jeweiligen Ablage vom Begleitchat nachgelaufen.

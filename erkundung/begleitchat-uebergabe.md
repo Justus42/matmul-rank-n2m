@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **927.**, der nächste der **928.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **928.**, der nächste der **929.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -415,3 +415,9 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 18:25, Stufe 18:** #1945 ist in `stufe18`. Die zweite Probedurchsicht beanstandet `other` bei drei Quellen; das ist Rauschen, weil Palomar selbst `other` empfohlen hat. Daneben findet sie den Widerspruch Sol/Astra in `automation.methods`. Justus hat Weg B gewählt: S18-14, danach Withdraw und Neueinreichung ohne weitere Probe.
   - **Hinweis für Antworten an Justus:** Wartebedingungen vor einem Merge (z. B. „erst nach grünem Check“) stehen künftig als eigene, fett markierte erste Zeile ganz oben. Justus hat das ausdrücklich gewünscht.
   - LOG-Teil 927, nächster der 928.
+- **22.12., 18:35:** #1947 aufgenommen. π′ = 3 ist in allen drei Nebentupeln gegengelesen, Astra §6 trägt. Damit ist der Zweig g = 0, θ ≥ 1 von 13.3 vollständig leer und gegengelesen, als Prosa mit Programmen. Offene Vorbehalte vor einer Änderung an `r-3213` oder am Lagebild:
+  - Registerregeln von D3 §§5–6;
+  - C₁₂-Fallbeweise und Front 9 (`lift.cpp`, `tl_fast.cpp`);
+  - Lemma D und die Paarzahl aus SK §2.1.
+
+  Justus entscheidet, ob ein Abschlussauftrag folgt. LOG-Teil 928, nächster der 929.
