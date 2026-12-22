@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-22T15:05+01:00"
+stand: "2026-12-22T15:30+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -266,13 +266,15 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: fable-ersparnis-und-steigung, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Warum spart ⟨3,2,m⟩ (Blöcke), anders als n + p ≥ 6; Vermutung oder Weg zur exakten Steigung", datei: "erkundung/moonshots/auftrag-fable-ersparnis-und-steigung.md", status: abgelegt, seit: "2026-12-22", hinweis: "geht nach dem Lagebild hinaus" }
+  - { id: opus-lagebild, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "lage-n2m.md neu: Stand nach m, m > 20, Steigung, Körper, F₂-Abhängigkeitskette, Formate, Fronten, Regeln", datei: "erkundung/auftrag-opus-lagebild.md", status: vergeben, seit: "2026-12-22" }
   - { id: chatgpt-13-3-pi-drei-null-eins-eins, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 3: Rest des Nebentupels (0,1,1), 66 Zeilen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-drei-null-eins-eins.md", status: vergeben, seit: "2026-12-22" }
   - { id: chatgpt-13-3-pi-drei-eins-eins-eins, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 3: Rest des Nebentupels (1,1,1), fünf Zeilen", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-drei-eins-eins-eins.md", status: zurueck, seit: "2026-12-22", hinweis: "(1,1,1) leer" }
   - { id: gegenlesung-13-3-pi-vier-zaehlung, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung π′ = 4, Zählteil: Labelmodelle, DP, Schlüsselkapazität, Querkanäle (K14, E13, K13, F5), mit eigener Nachrechnung", datei: "erkundung/moonshots/3213-fanokern/auftrag-gegenlesung-13-3-pi-vier-zaehlung.md", status: zurueck, seit: "2026-12-22", hinweis: "#1924: trägt, keine Lücke; P1, P2; Klassen 1–6, 8, 11, 12, 14 fallen im Zählteil" }
   - { id: gegenlesung-13-3-pi-vier-struktur, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung π′ = 4, Strukturteil: Keil, Farbhüllen, Auswertungsträger, Elf-Spalten-Normalform (K14, E13, K13, F5), mit eigener Nachrechnung", datei: "erkundung/moonshots/3213-fanokern/auftrag-gegenlesung-13-3-pi-vier-struktur.md", status: zurueck, seit: "2026-12-22", hinweis: "#1926: trägt, keine Lücke; P1–P3; Klassen 7, 9, 10, 13, 14 fallen" }
   - { id: chatgpt-13-3-pi-drei-nebentupel, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 3: Nebentupel (0,1,1) und (1,1,1) mit den Werkzeugen von π′ = 4", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-drei-nebentupel.md", status: zurueck, seit: "2026-12-22", hinweis: "Binärzweig fällt; Rest 66 + 5 Zeilen" }
   - { id: chatgpt-13-3-schluesselzaehlung-fuenferklassen, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 4: Schlüsselzählung auf Fables Klassen 1 bis 10", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-schluesselzaehlung-fuenferklassen.md", status: zurueck, seit: "2026-12-22", hinweis: "Klassen 1 bis 10 leer; π′ = 4 leer" }
-  - { id: opus-bestandsaufnahme-werkzeuge-f2, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Bestandsaufnahme der Werkzeuge für die offenen Stellen über F₂: Werkzeugblatt Fanokern, Übertragungen und Kombinationen", datei: "erkundung/auftrag-opus-bestandsaufnahme-werkzeuge-f2.md", status: zurueck, seit: "2026-12-22", hinweis: "#1922: zwölf Kandidaten, Werkzeugblatt Fanokern" }
+  - { id: opus-bestandsaufnahme-werkzeuge-f2, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Bestandsaufnahme der Werkzeuge für die offenen Stellen über F₂: Werkzeugblatt Fanokern, Übertragungen und Kombinationen", datei: "erkundung/auftrag-opus-bestandsaufnahme-werkzeuge-f2.md", status: zurueck, seit: "2026-12-22", hinweis: "#1922: sechzehn Kandidaten, Werkzeugblatt Fanokern" }
   - { id: chatgpt-13-3-klasse-dreizehn-schnitt, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 4: Rest von Klasse 13 über den gesättigten Zweierschnitt leeren", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-klasse-dreizehn-schnitt.md", status: zurueck, seit: "2026-12-22", hinweis: "Klasse 13 leer, 60 Zeilen bleiben" }
   - { id: chatgpt-13-3-klassen-elf-bis-dreizehn, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 4: Fables Klassen 11 bis 13 (ohne Fünferfarbe) leeren", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-klassen-elf-bis-dreizehn.md", status: zurueck, seit: "2026-12-22", hinweis: "Klassen 11 und 12 leer, Klasse 13 bis auf 74 Signaturen" }
   - { id: chatgpt-13-3-klasse-siebensiebensieben, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 4: Fables Klasse (7,7,7) leeren (Schritt S4)", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-klasse-siebensiebensieben.md", status: zurueck, seit: "2026-12-22", hinweis: "Klasse 14 leer, zwei Zeilen fallen" }
