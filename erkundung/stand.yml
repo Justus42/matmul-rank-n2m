@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-22T16:05+01:00"
+stand: "2026-12-22T16:15+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -267,6 +267,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: s18-12-herkunftskennzeichnung, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Stufe 18: Hopcroft–Kerr und Lacelle in formalization.yaml von background auf other (Palomar-Hinweis, nicht blockierend)", datei: "erkundung/stufe18/s18-12-auftrag-herkunftskennzeichnung.md", status: vergeben, seit: "2026-12-22", hinweis: "Justus: korrigieren und neu einreichen, vorher bezahlte Probedurchsicht mit gpt-6.2-sol" }
   - { id: chatgpt-13-3-pi-drei-null-eins-eins-hebung, an: ChatGPT, modell: "Dot", gegenstand: "13.3, π′ = 3, (0,1,1): die drei letzten Zeilen durch exakte Hebung", datei: "erkundung/moonshots/3213-fanokern/auftrag-chatgpt-13-3-pi-drei-null-eins-eins-hebung.md", status: vergeben, seit: "2026-12-22" }
   - { id: fable-ersparnis-und-steigung, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "Warum spart ⟨3,2,m⟩ (Blöcke), anders als n + p ≥ 6; Vermutung oder Weg zur exakten Steigung", datei: "erkundung/moonshots/auftrag-fable-ersparnis-und-steigung.md", status: vergeben, seit: "2026-12-22" }
   - { id: opus-lagebild, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "lage-n2m.md neu: Stand nach m, m > 20, Steigung, Körper, F₂-Abhängigkeitskette, Formate, Fronten, Regeln", datei: "erkundung/auftrag-opus-lagebild.md", status: zurueck, seit: "2026-12-22", hinweis: "#1930: lage-n2m.md neu (Stand 22.12., 15:30)" }
