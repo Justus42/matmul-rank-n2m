@@ -11408,3 +11408,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Abgelegt:** Auftrag `erkundung/stufe18/s18-12-auftrag-herkunftskennzeichnung.md`. Er wird vergeben, wenn Justus die Korrektur vor der Registrierung will.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
+
+## 22.12.2026 · Erkundung außerhalb der Stufen, neunhundertzwanzigster Teil: Entscheidung zur dritten A₉-Einreichung
+
+- **Entscheidung von Justus:** korrigieren (S18-12) und neu einreichen. Vorher läuft eine bezahlte Probedurchsicht mit `gpt-6.2-sol` über die Bridge auf dem korrigierten Commit. Justus hat diese eine Anfrage freigegeben.
+- **Ursache, festgehalten:** S18-11 korrigierte die Herkunft nur in den Textnotizen, nicht im strukturierten Feld `relationship`. Die Prüfung vor der zweiten Einreichung las die Herkunft als Text, nicht als Daten mit Palomars Vokabular.
+- **Neu in der Übergabe:** eine Prüfliste für Einreichungen.
+- **Vergeben:** `s18-12-herkunftskennzeichnung`.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, der Einseiter.
