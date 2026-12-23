@@ -1,0 +1,28 @@
+Part A: 20m - 181k = 1*[I1 (HP2 in S)] + 18*[I2 (HP1 in J)] + 1*[I3 (Satz 1)] + 18*[I4 (rho <= u)] + 23*[I5 (u <= D1)] + 30*[I6 (D1 <= g+d+q)] + 30*[I7 (q <= g+d)] + 3*[a2 >= 0] + 1*[g >= 0] + 60*[e >= 0]
+        certificate verified;  181 r >= 885 m  (r = 5m - k),  885/181 - 44/9 = 1/1629
+        if dim K2(H) <=  6 (g+d):  m/k >= 19/2 = 9.5000,  slope >= 4.89474
+        if dim K2(H) <=  8 (g+d):  m/k >= 37/4 = 9.2500,  slope >= 4.89189
+        if dim K2(H) <= 12 (g+d):  m/k >= 73/8 = 9.1250,  slope >= 4.89041
+        if dim K2(H) <= 17 (g+d):  m/k >= 118/13 = 9.0769,  slope >= 4.88983
+        if dim K2(H) <= 24 (g+d):  m/k >= 181/20 = 9.0500,  slope >= 4.88950
+
+Part B: largest saving k = 5m - r that survives the integer rows
+  m | old (rows of the 44/9 report) | new (with Satz 1) | floor(20m/181) | r >= old | r >= new
+  first m with new < old: 209
+  m <= 700 with new < old: 105 values; the first twelve: [209, 218, 227, 236, 245, 254, 263, 272, 281, 290, 299, 308]
+   99 | 10 | 10 | 10 |  485 |  485
+  209 | 23 | 22 | 23 | 1022 | 1023
+  218 | 24 | 23 | 24 | 1066 | 1067
+  227 | 25 | 24 | 25 | 1110 | 1111
+  371 | 41 | 40 | 40 | 1814 | 1815
+  380 | 42 | 41 | 41 | 1858 | 1859
+  500 | 55 | 55 | 55 | 2445 | 2445
+  600 | 66 | 66 | 66 | 2934 | 2934
+  700 | 77 | 77 | 77 | 3423 | 3423
+
+Part C: the boundary type m = 9k + 2, g = e = 0, d = 1, rho_H = 1, q = dOmega = 1, u <= 2
+  k =  5, m =  47: dim K2(H) >=  7, Satz 1 allows at most 24 -> not excluded
+  k = 10, m =  92: dim K2(H) >= 12, Satz 1 allows at most 24 -> not excluded
+  k = 22, m = 200: dim K2(H) >= 24, Satz 1 allows at most 24 -> not excluded
+  k = 23, m = 209: dim K2(H) >= 25, Satz 1 allows at most 24 -> excluded
+  k = 30, m = 272: dim K2(H) >= 32, Satz 1 allows at most 24 -> excluded
