@@ -1,0 +1,24 @@
+F GL3(F2) on PG(2,4): 21 points, orbit sizes [7, 14]
+F Fano quadrics: rank 6, relations [127]
+F det(z,Mz): kernel [0, 9] (0 and identity); binary quadrics with two binary roots [(0, 1, 0), (0, 1, 1), (1, 1, 0)]
+D1 (B 4.1): pairs of 3x3 blocks with e1xM0+e2xM1 alternating: 4096; violating (a,0),(0,a): 0
+D2 (B 4.1, (4.3)): e3 x M alternating for 16 blocks; equal to {aI + e3 y^T}: True
+D3 (B 4.4): 1036110 label tuples under the rank-three condition, max(rank - L) = 0
+D4 (B 4.4): 1489 normal forms; dim W_p^* table and dim B^* = 24 + rank - L by direct spans in A(x)X: ok; max dim B^* = 24
+subspaces of F2^6: 2825
+E (R 2.2): independent pairs 2778; B_0 >= 24 table:
+   d'=1 B0=25 ranks=(1, 1, 1) r_p=(0, 1, 1, 1, 1, 1, 1): 42
+   d'=2 B0=24 ranks=(1, 1, 1) r_p=(0, 0, 0, 2, 2, 2, 2): 7
+   d'=2 B0=24 ranks=(1, 1, 2) r_p=(0, 1, 1, 1, 1, 2, 2): 126
+B (binary, B 3.1): rank-three models by d: [(3, 1248), (4, 644), (5, 63), (6, 1)], total 1956; survivors 0
+C (GF(4), B 3.2) mode 0: F4-rank-three models by d: [(3, 1080), (4, 630), (5, 63), (6, 1)], total 1774; survivors 0
+C (GF(4), B 3.2) mode 1: F4-rank-three models by d: [(3, 1080), (4, 630), (5, 63), (6, 1)], total 1774; survivors 0
+A 3x2x16-r79-gf2.json: r=79, m=16; (A1) True, (A2) True, (A3) True; generic n=5, k_H=15, (2.2) with eta_t: True; at v=(1,w): n=5, k_H=15
+A 3x2x16-r79-gf2.json: Lemma F at v=(1,w): rank of J + a1^2 J + a2^2 J = 48 = 3m: True
+A 3x2x17-r84-gf2.json: r=84, m=17; (A1) True, (A2) True, (A3) True; generic n=5, k_H=15, (2.2) with eta_t: True; at v=(1,w): n=5, k_H=15
+A 3x2x17-r84-gf2.json: Lemma F at v=(1,w): rank of J + a1^2 J + a2^2 J = 51 = 3m: True
+A 3x2x5-r25-hk71.json mod 2: r=25, m=5; (A1) True, (A2) True, (A3) True; generic n=1, k_H=3, (2.2) with eta_t: True; at v=(1,w): n=1, k_H=3
+A 3x2x5-r25-hk71.json mod 2: Lemma F at v=(1,w): rank of J + a1^2 J + a2^2 J = 15 = 3m: True
+A 3x2x6-r30-hk71.json mod 2: r=30, m=6; (A1) True, (A2) True, (A3) True; generic n=2, k_H=6, (2.2) with eta_t: True; at v=(1,w): n=2, k_H=6
+A 3x2x6-r30-hk71.json mod 2: Lemma F at v=(1,w): rank of J + a1^2 J + a2^2 J = 18 = 3m: True
+all checks passed
