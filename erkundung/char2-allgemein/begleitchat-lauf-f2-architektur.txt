@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu chatgpt-f2-architektur (23.12.2026)
+bash run.sh: „All reference outputs match.“ (architecture, partial_image, m19-image), Rückgabecode 0, 7 s. color4.cpp nicht gelaufen (laut OPTIONAL.txt nicht Teil von run.sh).

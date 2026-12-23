@@ -1,0 +1,4 @@
+r678 (old conservative) before {'vectors': 1403, 'types': 1900}
+removed [(('fixed repeated key', 'types'), 641), (('fixed repeated key', 'vectors'), 501), (('no assignment', 'types'), 0), (('uncovered', 'types'), 762), (('uncovered', 'vectors'), 552)]
+remaining {'vectors': 350, 'types': 497}
+old test stats {'coarse rejection': 3198, 'actual-left test': 607, 'retained without actual-left test': 1293}

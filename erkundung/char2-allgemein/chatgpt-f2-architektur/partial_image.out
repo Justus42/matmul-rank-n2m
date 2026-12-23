@@ -1,0 +1,21 @@
+point spaces [2, 4, 4, 4, 8, 4, 4, 4] wall 80
+(0, 0) {'total': 1}
+(0, 1) {'mixed': 12, 'r3': 12, 'total': 18}
+(0, 2) {'mixed': 132, 'r5': 36, 'r6': 84, 'r7': 12, 'total': 136}
+(0, 3) {'mixed': 568, 'r10': 156, 'r11': 4, 'r8': 60, 'r9': 348, 'total': 568}
+(0, 4) {'mixed': 1440, 'r12': 510, 'r13': 834, 'r14': 96, 'total': 1440}
+(1, 1) {'total': 1}
+(1, 2) {'mixed': 6, 'r6': 6, 'total': 9}
+(1, 3) {'mixed': 33, 'r10': 30, 'r9': 3, 'total': 34}
+(1, 4) {'mixed': 71, 'r13': 33, 'r14': 38, 'total': 71}
+n 3 images with full augmented rank 4 allowed product span / missing targets / common transporters [((87, 0, 3), 4)]
+n3 four image bases [(240, 210, 208), (147, 144, 160), (184, 195, 128), (232, 192, 130)]
+n 4 images with full augmented rank 138 allowed product span / missing targets / common transporters [((114, 0, 4), 138)]
+n3 actual omega endpoints (240, 210, 208) 15 [((19, 11), 81)]
+n3 actual omega endpoints (147, 144, 160) 15 [((19, 11), 81)]
+n3 actual omega endpoints (184, 195, 128) 15 [((19, 11), 81)]
+n3 actual omega endpoints (232, 192, 130) 15 [((19, 11), 81)]
+n3 color test (240, 210, 208) [((False, 7), 6), ((False, 8), 21), ((False, 9), 42), ((False, 10), 9), ((False, 11), 3)]
+n3 color test (147, 144, 160) [((False, 7), 6), ((False, 8), 21), ((False, 9), 42), ((False, 10), 9), ((False, 11), 3)]
+n3 color test (184, 195, 128) [((False, 7), 6), ((False, 8), 21), ((False, 9), 42), ((False, 10), 9), ((False, 11), 3)]
+n3 color test (232, 192, 130) [((False, 7), 6), ((False, 8), 21), ((False, 9), 42), ((False, 10), 9), ((False, 11), 3)]

@@ -1,0 +1,4 @@
+OFFEN 10 (13, 0, (7, 8, 8), (7, 8, 9))
+OFFEN 10 (13, 0, (7, 8, 9), (7, 8, 9))
+10 28 kanonische Zeilen [('OFFEN nur ohne gemeinsame Siebener/Achterrelation', 2), ('gesaettigter Schnitt', 22), ('komplementaerer Blocktest', 1), ('markierter Vortest', 2), ('zu wenige Punkte fuer Relation', 1)]
+9 20 kanonische Zeilen [('Viererquotient', 3), ('gesaettigter Schnitt', 12), ('komplementaerer oder ueberlappender Blocktest', 4), ('lebender Defekt: Dreierquotient; verlorener Defekt: Querkanal', 1)]

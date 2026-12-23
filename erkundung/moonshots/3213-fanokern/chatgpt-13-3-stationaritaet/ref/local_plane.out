@@ -1,0 +1,7 @@
+patterns 49 orbits 6
+(1, 2, 4) multiplicity 6 ranks [(1, 730), (2, 624)] witness None geometry []
+(1, 6, 6) multiplicity 9 ranks [(1, 538), (2, 624), (3, 192)] witness (4, 4, 2, 4, 1, 0) geometry [((False, False, False, 1, 0), 72), ((False, False, False, 1, 1), 72), ((False, False, True, 1, 0), 24), ((False, False, True, 1, 1), 24)]
+(3, 5, 6) multiplicity 6 ranks [(1, 466), (2, 600), (3, 288)] witness (4, 4, 2, 4, 1, 0) geometry [((False, False, False, 0, 1), 72), ((False, False, False, 1, 0), 72), ((False, False, False, 1, 1), 72), ((False, False, True, 0, 1), 24), ((False, False, True, 1, 0), 24), ((False, False, True, 1, 1), 24)]
+(3, 5, 7) multiplicity 18 ranks [(1, 362), (2, 704), (3, 288)] witness (4, 4, 2, 4, 1, 0) geometry [((False, False, False, 0, 1), 72), ((False, False, False, 1, 0), 72), ((False, False, False, 1, 1), 72), ((False, False, True, 0, 1), 24), ((False, False, True, 1, 0), 24), ((False, False, True, 1, 1), 24)]
+(3, 7, 7) multiplicity 9 ranks [(1, 282), (2, 784), (3, 288)] witness (4, 4, 2, 4, 1, 0) geometry [((False, False, False, 0, 1), 72), ((False, False, False, 1, 0), 72), ((False, False, False, 1, 1), 72), ((False, False, True, 0, 1), 24), ((False, False, True, 1, 0), 24), ((False, False, True, 1, 1), 24)]
+(7, 7, 7) multiplicity 1 ranks [(1, 202), (2, 864), (3, 288)] witness (4, 4, 2, 4, 1, 0) geometry [((False, False, False, 0, 1), 72), ((False, False, False, 1, 0), 72), ((False, False, False, 1, 1), 72), ((False, False, True, 0, 1), 24), ((False, False, True, 1, 0), 24), ((False, False, True, 1, 1), 24)]

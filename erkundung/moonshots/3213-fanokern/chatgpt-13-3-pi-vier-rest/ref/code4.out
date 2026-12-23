@@ -1,0 +1,5 @@
+ROW 8 13 [6, 7, 8] total 4 1 -> 1
+ROW 8 13 [7, 7, 7] total 4 1 -> 1
+ROW 7 13 [6, 7, 7] total 4 3 -> 3
+ROW 7 13 [7, 7, 7] total 4 1 -> 1
+REMAIN 71 3963

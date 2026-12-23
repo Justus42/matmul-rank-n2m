@@ -1,0 +1,7 @@
+edge [6, 7, 8] same points False old: ['only1', 'only2', 'equal', 'independent', 'ratio2/1', 'ratio3/1', 'ratio1/2', 'ratio1/3', 'ratio2/3', 'ratio3/2'] rank-one models: {'only1': 12, 'only2': 12, 'equal': 24} keep: ['only1', 'only2', 'equal']
+edge [6, 7, 8] same points True old: ['only1', 'only2', 'equal', 'independent', 'ratio2/1', 'ratio3/1', 'ratio1/2', 'ratio1/3', 'ratio2/3', 'ratio3/2'] rank-one models: {'only1': 20, 'only2': 20, 'equal': 20} keep: ['only1', 'only2', 'equal']
+edge [7, 7, 7] same points False old: ['only1', 'only2', 'equal', 'independent', 'ratio2/1', 'ratio3/1', 'ratio1/2', 'ratio1/3', 'ratio2/3', 'ratio3/2'] rank-one models: {'only1': 36, 'only2': 36, 'equal': 96} keep: ['only1', 'only2', 'equal']
+edge [7, 7, 7] same points True old: ['only1', 'only2', 'equal', 'independent', 'ratio2/1', 'ratio3/1', 'ratio1/2', 'ratio1/3', 'ratio2/3', 'ratio3/2'] rank-one models: {'only1': 84, 'only2': 84, 'equal': 84} keep: ['only1', 'only2', 'equal']
+input masks: [(1, 394), (3, 917), (4, 728), (5, 307), (7, 461), (8, 192), (11, 63), (12, 645), (15, 84)] rows 71
+output masks: [(1, 394), (3, 917), (4, 728), (5, 307), (7, 461), (8, 192), (11, 63), (12, 645), (15, 84)] rows 71
+changes: [('model occurrences removed', 28), ('signatures with stricter model lists', 2)] bit losses: []
