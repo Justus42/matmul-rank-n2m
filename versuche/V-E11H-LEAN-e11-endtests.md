@@ -1,0 +1,27 @@
+# V-E11H-LEAN: E₁₁ in Lean, Dots kurze Endtests – Kernsätze gebaut, Anschluss an den Algorithmus offen
+
+- **Ziel (offen):** `Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11` in Lean, außerhalb der Stufen. Damit über `M11Rest.eleven_rank_of_noE11` R_F₂(⟨3,2,11⟩) ≥ 55.
+  - Vierzehnter Abschnitt: die beiden Endtests nach Dot (`erkundung/char2-allgemein/chatgpt-e11-endtests-kurz.md`) statt Astras Listen.
+  - Auftrag: `erkundung/char2-allgemein/auftrag-opus-lean-e11-endtests.md`. Bericht: `erkundung/char2-allgemein/opus-lean-e11-endtests.md`.
+- **Erreicht (hergeleitet und nachgerechnet, in Lean, ohne `sorry`, ungeprüft):** Module `E11EndtestZwei.lean` und `E11EndtestDrei.lean` in `erkundung/char2-allgemein/lean/paket-e11-rang-drei/`.
+  - `sec2_core`: Dot §2 abstrakt. Ω-Stellen mit binären Labels x, y, J, B, C, die x·f·B = (x+y)·J und y·g·C = (x+y)·J mit festen f, g ≠ 0 erfüllen, erreichen die drei Zielvektoren 006, 060, 600 nicht.
+  - `check_ok` (alle 162 Saaten), `dot_table_ok` (Dots 27 Zeugenpaare): `decide`.
+  - `sec3_core`, `sec3_aug`: Dot §3.2 für alle 42 rohen Rahmen, mit `check3_ok` (`decide +kernel`, Tabelle aus 217 Flächen und 1722 Paaren).
+  - `bpE_X_ne_zero`: Die Voraussetzung an τ gilt für τ = X in `RatFunc k`.
+- **Woran es hängt:**
+  - `BinaryFrame` hält nur binäre α fest. Dot §2.2, Astra §5.1 und `chatgpt-e11-f2-letzter-datensatz.md` §4 brauchen binäre rechte Formen in denselben inneren Variablen. Nötig ist eine β-Erweiterung von `BinaryFrame` und eine neue Führung der Reduktionskette bis `eleven_rank_of_noE11`.
+  - Astra §5.1 Abs. 1–2 (B₁, B₂, T₁, T₂), Dots Projektion (1) und die Zielvektoren (2) am Algorithmus.
+  - Astra §6 bis zur Momentenabhängigkeit, die Multiplizitätsrechnung und die Schlussrechnung.
+- **Was hilft (hergeleitet):**
+  - Labels als Bitcodes: 0 ↦ 0, 1 ↦ s, 2 ↦ t, 3 ↦ s + t, Summe = `xor`. Die Exponentengleichheit kommt über `Polynomial.rootMultiplicity` an den Wurzeln der nichtkonstanten Formen; höchstens eine der drei Formen ist konstant.
+  - Keine Saatnormierung: Mit fester Basis s, t prüft `check_ok` alle 162 Saaten; das zweite Zeugenpaar wird aus den zulässigen Zeilen gelesen.
+  - Bitpolynome über F₂ als Zahlen, Produkt als carry-less Produkt, Determinante durch Entwicklung nach der ersten Zeile; `detF_correct` bringt sie zu `Matrix.det` in jedem Körper mit 2 = 0.
+  - Für Dot §3 genügt eine Fläche je Rahmenpaar: Zwei Rahmen bestimmen die Ebene ihrer X, also liegen alle X der Gruppe in der Fläche des Paars.
+- **Gescheitert (Technik):** Minorensuche im Kernel über alle 4-Teilmengen von 12 Koordinaten je Paar. Grund: Speichergrenze des Containers überschritten. Ersetzt durch eine erzeugte Tabelle mit gewählten Koordinaten, die der Test nachrechnet.
+- **Technisches:**
+  - `decide` bleibt an `termination_by`-Definitionen stecken; Treibstoff-Rekursion (`clmulF`) geht.
+  - Großer Test: `decide +kernel` statt `decide`, kein `native_decide`.
+  - `∀ x < 4, …` ist nicht entscheidbar; Listen `∀ x ∈ [0, 1, 2, 3], …` gehen.
+  - `ulimit -v` verhindert das Laden der `.olean`-Dateien.
+  - Kopien unter `lean/YangBounds/` vor dem Commit löschen.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-endtests`, 23.12.2026.

@@ -1,0 +1,12 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3, numpy 2.5.3, galois 0.5.1)
+
+1. Dot, chatgpt-bueschel-14-7 (Prüfer aus dem ZIP), run.sh mit PYTHONSAFEPATH=1:
+   Gesamtausgabe zeichengleich mit ref.txt, rc=0, 17 s.
+
+2. #2002 Opus, opus-gegenlesung-quadrikpreis/run.sh (PYTHONPATH mit den Ordnern der
+   Fable-Gegenlesung und Fables Programmen), 26 s, rc=0:
+   arithmetik.txt, hebel.txt   gleich
+   raeume-seed1.txt, raeume-seed2.txt   gleich bis auf die Laufzeitzeile, "all checks passed"
+
+3. #2003 (paket-m19) und #2004 (paket-e11-rang-drei): GitHub Actions je 22 Jobs grün
+   vor der Aufnahme. Kein sorry, kein native_decide.

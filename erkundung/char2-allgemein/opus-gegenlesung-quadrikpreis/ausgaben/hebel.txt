@@ -1,0 +1,21 @@
+Dot Q2 -9rho +2u +13D -1K -1t
+    with Satz 1, Q1, Dot Q2                                  m/k >= 619/68    = 9.102941  slope 3027/619 = 4.8901454
+    without Satz 1, Q1, Dot Q2                               m/k >= 91/10     = 9.100000  slope 445/91 = 4.8901099
+zz eta-cost 0 (3->2 eta0) -6rho -1u +13D -1K
+    with Satz 1, Q1, zz eta-cost 0 (3->2 eta0)               m/k >= 1459/160  = 9.118750  slope 7135/1459 = 4.8903358
+    without Satz 1, Q1, zz eta-cost 0 (3->2 eta0)            m/k >= 237/26    = 9.115385  slope 1159/237 = 4.8902954
+zz cost 0 (2t+eta0 -> 0) -6rho -1u +13D -1K -2t
+    with Satz 1, Q1, zz cost 0 (2t+eta0 -> 0)                m/k >= 529/58    = 9.120690  slope 2587/529 = 4.8903592
+    without Satz 1, Q1, zz cost 0 (2t+eta0 -> 0)             m/k >= 237/26    = 9.115385  slope 1159/237 = 4.8902954
+ground 5u -9rho +1u +13D -1K -1t
+    with Satz 1, Q1, ground 5u                               m/k >= 1895/208  = 9.110577  slope 9267/1895 = 4.8902375
+    without Satz 1, Q1, ground 5u                            m/k >= 255/28    = 9.107143  slope 1247/255 = 4.8901961
+ground 4u -9rho +13D -1K -1t
+    with Satz 1, Q1, ground 4u                               m/k >= 1933/212  = 9.117925  slope 9453/1933 = 4.8903259
+    without Satz 1, Q1, ground 4u                            m/k >= 237/26    = 9.115385  slope 1159/237 = 4.8902954
+ground 3u -9rho -1u +13D -1K -1t
+    with Satz 1, Q1, ground 3u                               m/k >= 73/8      = 9.125000  slope 357/73 = 4.8904110
+    without Satz 1, Q1, ground 3u                            m/k >= 237/26    = 9.115385  slope 1159/237 = 4.8902954
+  q = 0: I1, I2, Satz 1, Q (Dot)                             m/k >= 157/17    = 9.235294  slope 768/157 = 4.8917197
+  q = 0: all rows, Q1 and Q2 separately                      m/k >= 157/17    = 9.235294  slope 768/157 = 4.8917197
+  q = 0: without Satz 1                                      m/k >= 46/5      = 9.200000  slope 225/46 = 4.8913043
