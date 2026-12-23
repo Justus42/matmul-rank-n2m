@@ -11746,3 +11746,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhunderteinundfünfzigster Teil: Dot-Auftrag zu den Endtests von E₁₁
+
+- **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-chatgpt-e11-endtests-kurz.md`. Justus' Vorgabe: Fokus auf F₂; Astra steht bis zum nächsten Codex-Reset nicht zur Verfügung. Ziel ist, Astras Rechnerlisten in §5.1 und §6 durch kurze Herleitungen zu ersetzen, damit die 55 in Lean billiger wird.
+- **A₁₀ über jedem Körper:** vorerst geparkt.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
