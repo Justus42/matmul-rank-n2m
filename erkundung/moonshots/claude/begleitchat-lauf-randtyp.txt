@@ -1,0 +1,18 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3, numpy 2.5.3, gcc)
+
+1. Dot, chatgpt-e11-endtests-kurz (Prüferordner aus dem ZIP), run.sh mit PYTHONSAFEPATH=1:
+   All reference outputs match.  rc=0
+
+2. #1994 Opus, opus-gegenlesung-f2-architektur/run.sh (vollständig, mit Positivkontrolle):
+   All reference outputs match.  rc=0
+
+3. #1992 Fable, fable-randtyp-steigung/run.sh (PYTHONPATH=., Eingaben aus verfahren/ und
+   erkundung/steigung-fuenf/pappus/ mitgenommen), 1 min 29 s, rc=0:
+   schranke.txt          gleich
+   grundverfahren.txt    gleich
+   stichprobe-seed1.txt  gleich bis auf die Laufzeitzeile (42 s statt 39 s), "all checks passed"
+   stichprobe-seed2.txt  gleich bis auf die Laufzeitzeile (45 s statt 46 s), "all checks passed"
+   suche_k2.py 1 600 und 2 600 (nicht im Standardlauf, zeitbegrenzt): kein HIT, also wie bei
+   Fable kein gestörtes Verfahren mit linearer oder quadratischer H-Relation gefunden.
+   Die Zählwerte hängen von der Rechengeschwindigkeit ab und sind nicht zeichengleich:
+   Seed 1: 52698 Verfahren in 600 s (Fable 49942); Seed 2: 51670 (Fable 50696).

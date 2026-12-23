@@ -1301,3 +1301,25 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **Ohne Wand:** Gemischter Rang drei erzwingt mindestens vier aktive Geraden, über die Zwei-Linien-Identität N + N′ = P × Q(P).
 - **Folge:** Der Rang ist höchstens j + 14 ≤ 20. Damit ist der endliche Test bei m = 19 ohne Aufzählung erledigt.
 - **Einordnung:** Für Lean ein großer Gewinn, denn statt etwa 8 000 Bahnzertifikaten genügen vier kleine Lemmata. Der Beweis ist nicht gegengelesen. Opus wird ihn bei der Formalisierung ohnehin Schritt für Schritt prüfen.
+
+## Fable: Randtyp und Steigung 885/181 über F₂ (#1992, 23.12.2026)
+
+`erkundung/moonshots/claude/fable-randtyp-steigung.md`. Programme nachgelaufen (siehe `begleitchat-lauf-randtyp.txt`).
+- **Satz 1:** dim K₂(H) ≤ 7D + 5u − 3μ₀ ≤ 12(g + d + q) ≤ 24(g + d). Daraus 20m ≥ 181k + g + 60e, also 181·R ≥ 885·m. Die Steigung liegt um 1/1629 über 44/9.
+- **Randtyp:** g = e = 0, d = 1, ρ_H = 1 fällt für k ≥ 23. Eine neue Untergrenze gibt es erst ab m = 209.
+- **Hindernis:** die Konstante β = 24. β = 6 ist die Grenze der Technik und gäbe 93/19. Am meisten verspricht, Dots (G3) zu verallgemeinern; dafür ist der Auftrag `chatgpt-quadrikpreis-allgemein` abgelegt.
+- **Einordnung:** Der Gewinn ist klein. Der Kernschritt ließ sich nicht an echten Kernvektoren nachrechnen, weil kein Testverfahren eine quadratische H-Relation hat. Nicht gegengelesen; Auftrag `opus-gegenlesung-fable-randtyp`.
+
+## Opus: Gegenlesung der F₂-Architektur (#1994, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-gegenlesung-f2-architektur.md`. Gesamturteil: trägt mit einer Präzisierung.
+- Restliste, H-Quadrikpreis (G1)–(G3), partieller Quadriklift und der neue A₁₀-Weg tragen. Den A₁₀-Weg hat Opus mit anderer Eichung unabhängig nachgebaut: 324 Vollranglisten, keine besteht den Farbtest.
+- **Präzisierung:** Das Festigkeitslemma ist richtig. `IsConstMat` ist aber nur im Sinn „es gibt ein binäres N“ eine Instanz. Die Lean-Empfehlung ist durch #1986 überholt.
+
+## Dot: Kurze Endtests für E₁₁ (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-e11-endtests-kurz.md`, Prüfer nachgelaufen und gleich.
+- **§5.1:** Die Projektion auf die drei rechten Koordinaten j, b, c braucht drei unabhängige Zielvektoren. Die zulässigen Produkte spannen nach 27 expliziten Zertifikaten (je zwei 12-Bit-Zeilen) höchstens zwei Dimensionen auf. Damit entfallen 117 Paare, der Normalentest und 48 Pfadebenen.
+- **§6:** Bei X-Rang ≤ 2 sind die Momente unabhängig, außer alle Rahmen liegen auf einer festen binären Fano-Geraden (Normalenpolynom vom Grad null). Beide Flachlisten (651 und 1834) entfallen.
+- **Bleibt:** die vorgelagerte Reduktion aus Astra §5 bis zur Rang-zwei-Relation, die Multiplizitätsrechnung in §6 und die Schlussrechnung aus `chatgpt-e11-f2-letzter-datensatz.md`.
+- **Einordnung:** Für Lean ein klarer Gewinn, denn statt großer Listen genügen 27 kleine decide-Sätze und ein Handbeweis. Nicht gegengelesen. Nach Justus' Regel liest Opus gegen, nicht Dot. Das soll gebündelt mit dem Lean-Auftrag `opus-lean-e11-rang-eins` oder dessen Folgeauftrag geschehen.

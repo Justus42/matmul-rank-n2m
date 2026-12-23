@@ -1,0 +1,29 @@
+seed 1 1 1 rows 3 certificate 415 82a
+seed 1 1 2 rows 1 certificate 815 000
+seed 1 1 3 rows 1 certificate c15 000
+seed 1 2 1 rows 2 certificate 245 425
+seed 1 2 2 rows 1 certificate 825 000
+seed 1 2 3 rows 2 certificate a43 c25
+seed 1 3 1 rows 2 certificate 435 453
+seed 1 3 2 rows 2 certificate 835 853
+seed 1 3 3 rows 2 certificate c35 c53
+seed 2 1 1 rows 1 certificate 41a 000
+seed 2 1 2 rows 1 certificate 81a 000
+seed 2 1 3 rows 2 certificate a1c c1a
+seed 2 2 1 rows 2 certificate 24a 42a
+seed 2 2 2 rows 3 certificate 415 82a
+seed 2 2 3 rows 2 certificate a2c c2a
+seed 2 3 1 rows 2 certificate 25c 43a
+seed 2 3 2 rows 1 certificate 83a 000
+seed 2 3 3 rows 2 certificate a3c c3a
+seed 3 1 1 rows 1 certificate 41f 000
+seed 3 1 2 rows 1 certificate 81f 000
+seed 3 1 3 rows 1 certificate c1f 000
+seed 3 2 1 rows 2 certificate 24f 42f
+seed 3 2 2 rows 1 certificate 82f 000
+seed 3 2 3 rows 1 certificate c2f 000
+seed 3 3 1 rows 1 certificate 43f 000
+seed 3 3 2 rows 1 certificate 83f 000
+seed 3 3 3 rows 3 certificate 415 82a
+projection certificate count 27 row-count histogram [(1, 13), (2, 11), (3, 3)]
+primitive normals (degree, frames, moment rank) histogram [((0, 6, 3), 7), ((1, 4, 4), 42), ((2, 0, 0), 168), ((2, 3, 3), 168)]
