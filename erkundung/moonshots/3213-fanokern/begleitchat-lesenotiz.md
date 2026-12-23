@@ -1323,3 +1323,21 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **§6:** Bei X-Rang ≤ 2 sind die Momente unabhängig, außer alle Rahmen liegen auf einer festen binären Fano-Geraden (Normalenpolynom vom Grad null). Beide Flachlisten (651 und 1834) entfallen.
 - **Bleibt:** die vorgelagerte Reduktion aus Astra §5 bis zur Rang-zwei-Relation, die Multiplizitätsrechnung in §6 und die Schlussrechnung aus `chatgpt-e11-f2-letzter-datensatz.md`.
 - **Einordnung:** Für Lean ein klarer Gewinn, denn statt großer Listen genügen 27 kleine decide-Sätze und ein Handbeweis. Nicht gegengelesen. Nach Justus' Regel liest Opus gegen, nicht Dot. Das soll gebündelt mit dem Lean-Auftrag `opus-lean-e11-rang-eins` oder dessen Folgeauftrag geschehen.
+
+## Opus: E₁₁ Rang eins in Lean (#1995, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-lean-e11-rang-eins.md`. Astra §5 Absätze 1–4 stehen in Lean: genau ein binärer Nullpunkt C, C ≠ p₀, und die Normalform j = X·h₁ = Y·h₂. Ohne `sorry`, nur Standardachsen, 21 Jobs grün.
+- Offen sind §5.1, §6 und der Endsatz. Opus kannte Dots kurze Endtests noch nicht. Der Folgeauftrag `opus-lean-e11-endtests` nimmt sie.
+
+## Opus: m = 19 in Lean, Teile (#1997, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-lean-m19.md`. Es stehen (NS), (K+), die Schranke (B), 44m + 2 ≤ 9R ab m = 20, das Profil (2,0,0,0,3,6) und Dots Fano-Bildrang ≤ 4j − 4. Dots Kurzbeweis hat Opus beim Nachbau ohne Fehler gefunden.
+- **Abweichung:** (K+) geht in Lean ohne dΩ.
+- **Offen:** die straffe Lage, also Dimensionsanschluss, β-Erweiterung von `BinaryFrame`, binärer Abstieg, Punktkerne und augmentierte Zeilen. Nach Opus sind Abstieg und Zeilen je mindestens so groß wie das ganze bisherige Paket.
+
+## Dot: allgemeiner H-Quadrikpreis (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-quadrikpreis-allgemein.md`. Prüfer nachgelaufen; die Zertifikate habe ich unabhängig nachgerechnet.
+- **Satz Q:** 7K ≤ 91D + 17u − 72ρ. Der Kern ist der gemeinsame Normalenkanal der Fehler E und E′. Mit einer dritten Richtung ℓ kostet der nichtnormale Teil drei statt sechs Auswertungen.
+- **Steigung:** 3027/619 ≈ 4,89015 mit Fables Satz 1, ohne ihn 3819/781 ≈ 4,88988. Die erste neue Untergrenze liegt bei m = 173.
+- **Einordnung:** β_eff = 96/7, nicht 6. Der Zugewinn gegenüber 885/181 ist 72/112039. Die Ecke der Relaxation (ρ = 2/3, t = 0) hängt jetzt an den Rängen von Φ, Ξ und η. Nicht gegengelesen.

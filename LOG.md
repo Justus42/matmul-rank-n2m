@@ -11768,3 +11768,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** alle drei Programmsätze, Ergebnisse in `erkundung/moonshots/claude/begleitchat-lauf-randtyp.txt`.
 - **Neue Aufträge:** `opus-gegenlesung-fable-randtyp` (Satz 1 und 885/181) und `chatgpt-quadrikpreis-allgemein` (Hebel 3: (G3) verallgemeinern, β senken).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierundfünfzigster Teil: Lean zu E₁₁ und m = 19, allgemeiner Quadrikpreis
+
+- **Aufgenommen:** #1995 (Opus, `opus-lean-e11-rang-eins`): Astra §5 Absätze 1–4 in Lean, ohne `sorry`, 21 Jobs grün. §5.1, §6 und der Satz 55 bleiben offen.
+- **Aufgenommen:** #1997 (Opus, `opus-lean-m19`): Schritte 1, 2 und 4 in Lean, darunter 44m + 2 ≤ 9R ab m = 20. 22 Jobs grün. Die Workflow-Zeile für `paket-m19` war im Auftrag freigegeben. Die straffe Lage (Schritt 3) fehlt, damit auch 94.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-quadrikpreis-allgemein.md` mit Prüfer. Satz Q gibt 619·R ≥ 3027·m, ohne Fables Satz 1 noch 781·R ≥ 3819·m. β = 6 ist nicht erreicht. Nicht gegengelesen.
+- **Nachgerechnet:** Prüfer gleich, die linearen Zertifikate unabhängig bestätigt (`begleitchat-lauf-quadrikpreis.txt`).
+- **Neue Aufträge:** `opus-lean-e11-endtests` und `opus-gegenlesung-quadrikpreis`; der zweite erst nach Rückkehr von `opus-gegenlesung-fable-randtyp`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
