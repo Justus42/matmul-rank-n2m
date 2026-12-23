@@ -1,0 +1,29 @@
+# V-E11G-LEAN: E₁₁ in Lean, Fall (11, 21) – Astra §5 Abs. 1–4 hergeleitet, §5.1, §6 und Endsatz offen
+
+- **Ziel (offen):** `Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11` in Lean, außerhalb der Stufen. Damit R_F₂(⟨3,2,11⟩) ≥ 55.
+  - Dreizehnter Abschnitt: Rang-eins-Fall, Astra §5 Abs. 1–4 aus `erkundung/a10-a12/codex-astra-e11-c12-f2.md` (Zählung, Ausschluss r = 3, Normalform bei r = 2).
+  - Auftrag: `erkundung/char2-allgemein/auftrag-opus-lean-e11-rang-eins.md`. Bericht: `erkundung/char2-allgemein/opus-lean-e11-rang-eins.md`.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`, ungeprüft):** Modul `erkundung/char2-allgemein/lean/paket-e11-rang-drei/E11RangEins.lean`, für jeden Grundkörper k mit 2 = 0.
+  - `sec5`: abstrakte Fassung von §5 Abs. 1–3 über jedem Körper K mit 2 = 0. Aus lokalen Kernen (Σ dim ≤ 9, Summe = K⁴), einer Relation R vom Rang ≥ 2 und einem Träger A, der genau bei p₀ aus dem lokalen Kern fällt, folgt: R hat genau einen binären Nullpunkt C ≠ p₀, A(C) = 0, Bild A ⊆ Bild R, und genau der dritte Punkt der Geraden C p₀ ist schlecht.
+  - `sec5_xy`: A = μ R + X·w längs zweier unabhängiger binärer Geraden X, Y durch C, beide nicht durch p₀.
+  - `local_kernels`, `exists_rel`: lokale Kerne und Relation vom Rang ≥ 2 am Algorithmus.
+  - `normal_form`, `exists_normal_form`: fester Träger j = Σ Λ_j q_j (Λ über k), auf Y nur in Y_p getragen, mit j = X·h₁ = Y·h₂, h₁, h₂ ∈ H, X = C × q₂, Y = C × q₃, C ≠ p.
+- **Woran es hängt:**
+  - §5.1 Abs. 2: T₁ = P j + f B₁, T₂ = P j + g B₂. Dafür muss man die zwei freien Dimensionsverluste aus der Zählung (l = 7) zurückgewinnen und die Koordinaten C = (0,0,1), P = (1,1,0) wählen.
+  - §5.1 Abs. 3–5: Der Schluss ist ein Rechnertest über F₂ (117 Paare, 48 Pfadebenen). Für Lean braucht er eine endliche Kodierung, eine `decide`-Prüfung und einen Satz, der jeden Algorithmus auf eine der Ebenen abbildet.
+  - §6 (u ≤ 1) ruht auf den Flach-Listen (651 und 1834).
+- **Nicht versucht: Eingang über die symmetrische Matrix N** (`Dtr_eq_carrier`, N = R + A·(ζ_P j)), wie ihn der Vorbericht vorschlug. Stattdessen Koordinaten einer Basis von H. R ist eine Relation zwischen den ã_i b_m, A die Darstellung des Trägers aus `E11RangDrei.exists_rep`. Das war kürzer, weil die lokalen Kerne dann Kerne einer Auswertung auf Y_q sind.
+- **Was hilft (hergeleitet):**
+  - Die Zählung l ≤ 5 + b über den Quotienten V/B (`count_le`): Die Bilder der lokalen Kerne spannen V/B. Die untere Schranke für die lokalen Ränge kommt aus `lb_span` gegen eine wählbare Familie P_q (Bild R oder K·R(q)).
+  - Statt Eigenpunkte zu zählen: Höchstens zwei Ausnahmepunkte lassen ein binäres Viereck frei (`E11RangDrei.exists_two_cover`, `exists_quad`). Dort greift `E11RangDrei.scalar_of_quad`.
+  - Parallelität von R(q) und A(q) ist eine quadratische Bedingung. In Charakteristik zwei verschwindet eine quadratische Form, die an sechs binären Punkten null ist, identisch (`quad_zero_of_six`).
+  - Fano-Tatsachen über `ZMod 2` mit `decide`, dann Übertragung über `ZMod 2 →+* K`.
+  - Rang R ≥ 2 aus `E11Elf.no_annihilator`: Bei Rang ≤ 1 hätte ein h ∈ H einen linearen Annullator.
+- **Technisches:**
+  - `decide` über `Finset (Fin 7)` läuft in die Rekursionsgrenze. Über `Fin 7 → Bool` mit `set_option maxRecDepth 100000 in` (vor dem Doc-Kommentar) geht es.
+  - `set` mit `Module.finBasisOfFinrankEq` führt zu einer Zeitüberschreitung in `whnf`. `have b' : Module.Basis …` und `obtain ⟨b, hb⟩ : ∃ b, b = Hᴱ.subtype ∘ b'` gehen.
+  - `(2 : RatFunc k) = ι 2`: `simp` hinterlässt `RatFunc.C 2`. `(map_ofNat ι 2).symm` geht.
+  - `fin_cases` greift nicht auf Werte in `ZMod 2`. `(by decide : ∀ x : ZMod 2, x = 0 ∨ x = 1)` hilft.
+  - Lean 4.36.0 direkt aus dem Release-Archiv (zstd über `zstandard`), ohne elan.
+  - Kopien unter `lean/YangBounds/` vor dem Commit löschen.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-rang-eins`, 23.12.2026.
