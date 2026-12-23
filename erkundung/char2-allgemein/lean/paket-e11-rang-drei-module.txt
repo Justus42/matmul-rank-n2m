@@ -16,6 +16,10 @@
 #   Bericht erkundung/char2-allgemein/opus-lean-e11-rang-eins.md.
 # E11EndtestZwei, E11EndtestDrei: Auftrag erkundung/char2-allgemein/auftrag-opus-lean-e11-endtests.md,
 #   Bericht erkundung/char2-allgemein/opus-lean-e11-endtests.md.
+# E11Anschluss: Auftrag erkundung/char2-allgemein/auftrag-opus-lean-e11-anschluss.md,
+#   Bericht erkundung/char2-allgemein/opus-lean-e11-anschluss.md. Davor stehen unveränderte
+#   Dateien der Pakete paket-kopplungspreis, paket-m19, paket-a10, paket-m11,
+#   paket-rahmenbruecke, paket-k5-k7, paket-k6-k7 und paket-m11-rest, die E11Anschluss importiert.
 
 char2-allgemein/lean/paket-e11/MovingSpaces.lean
 char2-allgemein/lean/paket-e11/MovingFormal.lean
@@ -41,3 +45,28 @@ char2-allgemein/lean/paket-e11-rang-drei/E11Festigkeit.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11RangEins.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11EndtestZwei.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11EndtestDrei.lean
+char2-allgemein/lean/paket-kopplungspreis/BinaryRelationFrobenius.lean
+char2-allgemein/lean/paket-kopplungspreis/BinarySlopeFortyFour.lean
+char2-allgemein/lean/paket-m19/BinaryNormalSyzygy.lean
+char2-allgemein/lean/paket-m19/BinaryFrameKappa.lean
+char2-allgemein/lean/paket-m19/BinaryCouplingPlus.lean
+char2-allgemein/lean/paket-m19/BinaryProfileM19.lean
+char2-allgemein/lean/paket-m19/BinaryTightM19.lean
+char2-allgemein/lean/paket-m19/BinaryFrameBeta.lean
+char2-allgemein/lean/paket-a10/A10Fano.lean
+char2-allgemein/lean/paket-a10/A10Tail.lean
+char2-allgemein/lean/paket-a10/A10Lower.lean
+char2-allgemein/lean/paket-a10/A10Dict.lean
+char2-allgemein/lean/paket-m11/M11Tail.lean
+char2-allgemein/lean/paket-m11/M11Eight.lean
+char2-allgemein/lean/paket-m11/M11Dict.lean
+char2-allgemein/lean/paket-rahmenbruecke/RBCount.lean
+char2-allgemein/lean/paket-rahmenbruecke/RBFrame.lean
+char2-allgemein/lean/paket-rahmenbruecke/RBBridge.lean
+char2-allgemein/lean/paket-k5-k7/K7Lines.lean
+char2-allgemein/lean/paket-k5-k7/K5Restrict.lean
+char2-allgemein/lean/paket-k6-k7/K6Direct.lean
+char2-allgemein/lean/paket-k6-k7/K7Rel.lean
+char2-allgemein/lean/paket-m11-rest/M11Defect.lean
+char2-allgemein/lean/paket-m11-rest/M11Rest.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11Anschluss.lean
