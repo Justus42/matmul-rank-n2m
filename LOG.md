@@ -11806,3 +11806,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** Prüfer gleich (`begleitchat-lauf-bueschel-r2.txt`).
 - **Neuer Auftrag:** `opus-gegenlesung-bueschel-14-7`, gebündelt für beide Berichte.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertneunundfünfzigster Teil: 14.8 mit dem Büschelansatz
+
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-14-8-bueschel.md` mit Prüfer. Justus hat ihn direkt im Gespräch vergeben, ohne Auftragsdatei. Rang zwei fällt für alle 16 Hilfstupel, die sechs Tupel mit D = 2 fallen ganz. Offen sind zehn Rang-drei-Tupel. Nicht gegengelesen.
+- **Nachgerechnet:** Prüfer gleich, aber nur mit bash (`begleitchat-lauf-14-8.txt`).
+- **Neuer Auftrag:** `chatgpt-14-8-rest`.
+- **Offen:** #2007 und #2008 warten auf Actions und kommen mit der nächsten Ablage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

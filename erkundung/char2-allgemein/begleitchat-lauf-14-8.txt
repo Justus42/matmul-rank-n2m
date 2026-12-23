@@ -1,0 +1,7 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3)
+
+Dot, chatgpt-14-8-bueschel (Prüfer aus dem ZIP):
+  `sh run.sh` bricht ab (set -o pipefail ist keine sh-Option); `bash run.sh` läuft.
+  bash run.sh mit PYTHONSAFEPATH=1: Referenzvergleich OK, rc=0, 0,5 s.
+  Beide F₄-Modi: 27585 Produkte, Spannrang 66, Zielrichtungen 0, 21, 42, 63.
+  Register: 6 Tupel ganz ausgeschlossen, Rest 10 (Rang drei).

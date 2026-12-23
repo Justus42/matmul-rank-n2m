@@ -1381,3 +1381,12 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **h = 6:** Der Quotiententest auf einem zweidimensionalen Relationsraum ist vollständig über alle 2825 Unterräume von F₂⁶ gerechnet und schließt mit den 25 Graphpaaren alles aus.
 - **h = 7:** Die erweiterte Normalendecodierung (9) lässt höchstens eine Rang-eins-Gerade zu; gebraucht würden zwei.
 - **Einordnung:** 14.7 fällt damit ganz, wenn beide Büschelberichte tragen. Bei m = 14 bleiben 14.3 (θ ≥ 1) und 14.8. Nicht gegengelesen.
+
+## Dot: 14.8 mit dem Büschelansatz (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-14-8-bueschel.md`. Prüfer nachgelaufen und gleich; er läuft nur mit bash.
+- **Rang zwei:** Er fällt für alle 16 Hilfstupel. Statt 1774 Quotienten genügen zwei universelle Spannrechnungen über F₄: Die zulässigen Zielrichtungen bilden nur eine F₄-Gerade, gebraucht wird Dimension drei.
+- **D = 2:** Der neue Syzygienpreis j(ℒ) ≤ 0, 1, 3 für dim ℒ = 2, 3, 4 gilt bei eindeutiger Relation vom Rang drei mit Kubikkern RP₂. Er erzwingt c = 5, also fallen die sechs Tupel mit D = 2.
+- **β ≥ 25:** Jeder solche Spann hat einen Vertreter mit d ≤ 1 und fällt damit, sofern der Ausschluss von 14.7 trägt.
+- **Offen:** zehn Rang-drei-Tupel mit D = 3, 4. Dort fehlt der eine Normalenplatz, der R2 schloss.
+- Nicht gegengelesen.
