@@ -11655,3 +11655,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - 65 in Prosa.
 - **Werte und Marken der Einträge bleiben unverändert.** `deckt` kennt keine eigene Stellung für F₂. Darum steht die Angabe nach dem Vorbild von `r-333` im Hinweis.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiundvierzigster Teil: A₉ registriert, Steigung 44/9 gegengelesen
+
+- **Stufe 18:** Der A₉-Eintrag ist registriert als **PALOMAR-2026-12-23-000068 Version 1** (23.12.2026, 05:00:33 UTC; Bildschirmfotos von Justus). Commit 2f2a8f12 auf `stufe18`, Prüflauf 51170961719.
+  - In `erkundung/stand.yml` steht das als Hinweis am Ergebnis `a9`. Unter `stufen` steht jetzt `letzte: 18`.
+  - Status- und Logbuch der Stufe werden nur auf Anweisung von Justus archiviert. Der Merge von `stufe18` nach `main` ist allein seine Entscheidung.
+- **Aufgenommen (Merge-Commit):** #1977, Opus `opus-gegenlesung-kopplungspreis`: trägt.
+- **Nachgerechnet:**
+  - #1977: gleich.
+  - Nachtrag zu #1974: Der volle Lift-Nachbau ist durchgelaufen und gleich. Alle Vergleiche sind damit gleich.
+- **Zurück:** `opus-gegenlesung-kopplungspreis`.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `stufe18`.

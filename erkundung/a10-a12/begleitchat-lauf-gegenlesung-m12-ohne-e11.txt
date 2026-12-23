@@ -4,3 +4,7 @@ bis auf „Dot Nr. 1 Rest“. Die Abweichung ist ein Umgebungsfehler: example.py
 PYTHONSAFEPATH fehlt der Suchpfad. Mit PYTHONPATH=. einzeln neu gelaufen: alle zehn Einträge in SHA256SUMS OK.
 Der Teil „unabhängiger Nachbau (opus-nachbau-c12-lifts, --full)“ und der Rest liefen beim Ablegen noch
 (auf zwei Kernen über 30 Minuten); das Ergebnis folgt im nächsten LOG-Teil.
+Nachtrag 23.12.2026: Der Gesamtlauf endete nach 47 min 20 s mit Rückgabecode 0. Der volle unabhängige Lift-Nachbau
+(opus-nachbau-c12-lifts, --full) meldete „comparison OK“ und „gleich: Nachbau --full gegen ref/ (compare.py)“ nach 2144 s:
+case 2 original 126/126 Seeds, maximale Kandidatenzahl 19, maximaler geprüfter Ausgaberang 10; case 2 own bank 446,
+seeds 126, hits 0, max compatible at full states 19, max rank at full states 11. Damit sind alle Vergleiche gleich.
