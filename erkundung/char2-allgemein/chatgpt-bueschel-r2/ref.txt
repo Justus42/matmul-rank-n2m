@@ -1,0 +1,8 @@
+Unterraeume F2^6: 2825 [(0, 1), (1, 63), (2, 651), (3, 1395), (4, 651), (5, 63), (6, 1)]
+Unabhaengige Relationspaare: 2778
+Direkte Spannkontrollen: 2778
+(1, 25, (1, 1, 1), (0, 1, 1, 1, 1, 1, 1)) 42
+(2, 24, (1, 1, 1), (0, 0, 0, 2, 2, 2, 2)) 7
+(2, 24, (1, 1, 2), (0, 1, 1, 1, 1, 2, 2)) 126
+Fano-Quadrik: Rang 6, einzige Relation alle sieben.
+Quadriken mit zwei binaeren Wurzeln: [2, 3, 6]
