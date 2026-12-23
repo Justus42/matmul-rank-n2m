@@ -1466,3 +1466,11 @@ Beide Berichte tragen. Die Begründung in UZ §3.2 ist zu ersetzen (K1), die Aus
 - **Neu:** der Sättigungssatz dim V_sat ≤ 8 (1784 F₄-Muster), der Nullfarbensatz und „drei lineare Syzygien in U ⇒ höchstens eine feste Normalsyzygie“.
 - **Ergebnis:** (2,2,4) fällt. Bei u = 4 ist Y rein, und der letzte Siebenerraum scheitert am Punkt 7.
 - **Offen:** (2,2,1), (2,2,2), (2,2,3). Nicht gegengelesen.
+
+## Opus: Lean-Plan, 14.3 mit θ ≥ 1 und m = 15 (#2026–#2028, 23.12.2026)
+
+- **Lean-Plan:** Die Reihenfolge in Lean ist 55 → 60 → 65 → 70 → 75. Die Pakete können trotzdem parallel entstehen, weil Ränge kleinerer Breite als Hypothesen eingehen. Mit exakten Rängen gibt Lemma S direkt f₁ ≤ 1, ohne Satz P.
+  - Größter Kostenblock der 60 ist C₁₂ mit 17–30 Sitzungen.
+  - Größtes Risiko der 65 ist 13.3 bei π′ = 3, wo kein Umbau der Programme bekannt ist.
+- **14.3:** Bei m = 14 ist der Kern von ℰ eine Ebene statt einer Geraden. Dadurch sind billige Kollisionen in zwei oder drei Farben zugleich möglich, und die Schlupf-0-Stellen der 13.3-Kette werden offen. Büschel, Sättigung und Nullfarbensatz greifen dort nicht, weil θ = 1 rein binär ist.
+- **m = 15:** Die Restliste stimmt mit der Architekturkarte überein. Jedes straffe binäre 74er-Verfahren fällt. Die 70 wird nur für f₁ bei 15.3 und bei 15.9/15.10 mit k_H = 14 gebraucht. Eine Lösung von 14.3 und 14.8 nützt also doppelt.

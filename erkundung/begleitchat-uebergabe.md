@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **966.**, der nächste der **967.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **967.**, der nächste der **968.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -472,3 +472,8 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **23.12., 18:30:** Dots fünfter 14.8-Bericht ist abgelegt, (1,2,u) fällt. Bei 14.8 bleiben vier Tupel (2,2,u). Neu abgelegt: `opus-gegenlesung-14-8-zwei` und `chatgpt-14-8-d-vier`. Laufend: `opus-lean-e11-dot-schluss`, `opus-lean-m19-algodaten`. LOG-Teil 964, nächster der 965.
 - **23.12., 21:00:** Die Endsätze 55 (#2022) und 94 (#2021) stehen in Lean unter `erkundung/`. Damit hat Fassung 1 des F₂-Eintrags alle vier Werte in Lean: 44/9 (#1984), 50, 55 und 94. Offen ist die Entscheidung über Portierung, Prüfung und Literaturwache; das ist Justus' Sache und braucht eine Stufe. #2023 (14.8, D = 3) trägt. Dots (2,2,4)-Bericht ist abgelegt, neu abgelegt `chatgpt-14-8-d-vier-rest`. LOG-Teil 965, nächster der 966.
 - **23.12., 22:30:** Justus hat entschieden, dass der F₂-Eintrag m = 10 bis 19 umfasst, also 70 und 75 eingeschlossen. Erst dann wird portiert und eingereicht. Neu abgelegt sind `opus-f2-lean-plan`, `opus-14-3-theta` und `opus-m15-f2-lage`, alle parallel. Mit dem Lean-Plan zurück werden die ersten Lean-Pakete für 60 bis 75 verteilt. Das Lagebild `lage-n2m.md` ist seit dem 22.12. veraltet. Es wird nach dem Lean-Plan erneuert. LOG-Teil 966, nächster der 967.
+- **23.12., 23:15:** #2026 (Lean-Plan), #2027 (14.3 θ ≥ 1) und #2028 (m = 15) sind aufgenommen.
+  - Bei m = 15 fällt der straffe Zweig ganz. Der Rest hängt an m = 14, an 14.3 mit θ ≥ 1 und an 14.8.
+  - Bei 14.3 sind die Hängestellen H1 bis H7 offen.
+  - Die Lean-Pakete L1 bis L5 aus dem Plan warten auf Justus' Entscheidung zu neuen Workflow-Dateien. Der bestehende Workflow `erkundung-n2n.yml` baut neue Pakete nicht.
+  - LOG-Teil 967, nächster der 968.
