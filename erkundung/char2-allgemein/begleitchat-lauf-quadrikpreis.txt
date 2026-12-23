@@ -1,0 +1,16 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3)
+
+Dot, chatgpt-quadrikpreis-allgemein (Prüfer aus dem ZIP), run.sh mit PYTHONSAFEPATH=1:
+  Referenzvergleich: OK, rc=0, 0,2 s.
+
+Unabhängig nachgerechnet (eigene Linearformen, ganzzahlig):
+  Q1 + 6·Q2            = 91D + 17u − 72ρ − 7K          (Satz Q)          gleich
+  Q + 5·Q1′            = 12·(13D + 11u − 21ρ − K)      (QP)              gleich
+  Zertifikat 1         ergibt 272m − 2476k, also 68m ≥ 619k + …           gleich
+  Zertifikat ohne Alt  ergibt 86m − 781k                                  gleich
+  Zertifikat q = 0     ergibt 136m − 1256k, also 17m ≥ 157k + …           gleich
+  Steigungen: 5 − 68/619 = 3027/619 ≈ 4,8901454; 5 − 86/781 = 3819/781 ≈ 4,8898848;
+  Abstand 3027/619 − 885/181 = 72/112039.
+
+Abhängigkeiten: 3027/619 benutzt Fables Satz 1 (Zeile I3) und Dots Satz Q;
+3819/781 benutzt nur Dots Satz Q. Beide nicht gegengelesen.

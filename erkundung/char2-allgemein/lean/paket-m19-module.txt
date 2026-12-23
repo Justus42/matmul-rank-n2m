@@ -1,0 +1,18 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für .github/workflows/erkundung-n2n.yml (Matrixeintrag paket-m19).
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Die ersten fünf Zeilen bauen paket-lemma-f und paket-kopplungspreis unverändert mit.
+# Auftrag: erkundung/char2-allgemein/auftrag-opus-lean-m19.md.
+# Bericht: erkundung/char2-allgemein/opus-lean-m19.md.
+
+char2-allgemein/lean/paket-lemma-f/BinaryLemmaF.lean
+char2-allgemein/lean/paket-lemma-f/BinaryFrameBridge.lean
+char2-allgemein/lean/paket-lemma-f/BinaryZeroD.lean
+char2-allgemein/lean/paket-kopplungspreis/BinaryRelationFrobenius.lean
+char2-allgemein/lean/paket-kopplungspreis/BinarySlopeFortyFour.lean
+char2-allgemein/lean/paket-m19/BinaryNormalSyzygy.lean
+char2-allgemein/lean/paket-m19/BinaryFrameKappa.lean
+char2-allgemein/lean/paket-m19/BinaryCouplingPlus.lean
+char2-allgemein/lean/paket-m19/BinaryProfileM19.lean
+char2-allgemein/lean/paket-m19/BinaryFanoImageRank.lean
