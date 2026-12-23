@@ -1,0 +1,28 @@
+# V-E11F-LEAN: E₁₁ in Lean, Fall (11, 21) – Festigkeit von N hergeleitet, Rang eins erreicht, §5 und §6 offen
+
+- **Ziel (offen):** `Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11` in Lean, außerhalb der Stufen. Damit R_F₂(⟨3,2,11⟩) ≥ 55.
+  - Zwölfter Abschnitt: Festigkeit von N (Astra Schritt 2(b), §4 Abs. 3 und 6) und Rang eins (§5) aus `erkundung/a10-a12/codex-astra-e11-c12-f2.md`.
+  - Auftrag: `erkundung/char2-allgemein/auftrag-opus-lean-e11-festigkeit.md`. Bericht: `erkundung/char2-allgemein/opus-lean-e11-festigkeit.md`.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`, ungeprüft):** Modul `erkundung/char2-allgemein/lean/paket-e11-rang-drei/E11Festigkeit.lean`, für jeden Grundkörper k mit 2 = 0.
+  - `pi_zero_of_zero`: feste rechte Räume. Verschwindet Σ v_j q_j auf Y_P, dann auch Σ v_j p_j. Der Beweis braucht M_Y = 0 (ℓ = 0), Brent und S_Y stabil unter Einschränkung auf Y_P (`Kpp_Y_le`, `onSet_Ys_mem`).
+  - `exists_ne_zero_of_map`: Abstieg eines k-definierten linearen Systems von F nach k.
+  - `exists_const_sym`: festes symmetrisches N ≠ 0 mit Spalten in D, also `IsConstMat` ohne Annahme.
+  - `exists_const_rank_one`, `exists_point_carrier`, `exists_fixed_carrier`: Rang eins, Astras Sonderfall, fester Träger j über k.
+  - `Dtr_eq_carrier`, `carrier_span_U`, `carrier_unique`: D = aH ⊕ F·ζ_P j, a × ζ_P j spannt U, Träger am selben Punkt proportional (§5.1 Abs. 1).
+- **Woran es hängt:**
+  - Astra §5 Abs. 1–4: Zählung l ≤ 5 + b, Ausschluss r = 3, Normalform bei r = 2. Das ist von Hand machbar, aber lang.
+  - §5.1 Abs. 2–5: Der Schluss ist ein Rechnertest über F₂ (117 Paare, 48 Pfadebenen). Für Lean braucht er eine eigene endliche Kodierung oder eine Herleitung, die ihn ersetzt.
+  - §6 (u ≤ 1) ruht auf den Flach-Listen von `geometry` (651 und 1834).
+- **Gescheitert: Rang eins über eine Gradbetrachtung ausschließen.** Versucht habe ich eine Derivation über k(z²). In Charakteristik zwei liegen B² und A² schon in k(z²), deshalb gibt der Ansatz nichts. Der Rang-eins-Fall ist ein echter Sonderfall. Gerechnet habe ich von Hand, nicht in Lean.
+- **Was hilft (hergeleitet):**
+  - Statt der Zerlegung in drei Gruppen genügt M_Y = 0. Dann zerfallen die Bedingungen an N in Q- und P-Zeilenbedingungen mit Koeffizienten in k.
+  - Linke Inverse über `LinearMap.exists_leftInverse_of_injective`, `LinearMap.toMatrix'` und `Matrix.map_mul` für den Abstieg von F nach k.
+  - Die Eindeutigkeit des festen N (Lösungsraum der Dimension eins, erweitertes System) ließe `IsConstMat` auch aus `rank_three_false_of_const` herausfallen. Sie ist nicht ausgeführt.
+- **Technisches:**
+  - `λ` ist reserviert.
+  - `toMatrix'` verlangt `[DecidableEq e]`.
+  - `classical` für `DecidableEq (Fin 3 → F)`.
+  - `rw [← crs3_sum]` greift nicht auf entfaltete Summen, `calc` mit `.symm` hilft.
+  - Lean 4.36.0 aus den GitHub-Releases, `elan toolchain link`.
+  - Kopien unter `lean/YangBounds/` vor dem Commit löschen.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-festigkeit`, 23.12.2026.
