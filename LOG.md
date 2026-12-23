@@ -11784,3 +11784,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** Opus' Programme, Ergebnisse in `erkundung/moonshots/claude/begleitchat-lauf-gegenlesung-randtyp.txt`.
 - **Neuer Auftrag:** `chatgpt-bueschel-14-7` (Dots Weg 1, Prüfstein Restzeilen von 14.7). `opus-gegenlesung-quadrikpreis` ist jetzt verteilbar.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechsundfünfzigster Teil: Lean-Auftrag zur straffen Lage bei m = 19
+
+- **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-opus-lean-m19-straff.md`. Justus' Entscheidung: Schritt 3 wird gemacht. Vorab prüft Opus im ersten Rechenblock, ob eine Dimensionszeile, der Verzicht auf die β-Erweiterung oder schwächere Eingänge für den Bildrang den Weg verkürzen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
