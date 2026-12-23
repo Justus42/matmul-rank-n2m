@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **967.**, der nächste der **968.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **968.**, der nächste der **969.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -477,3 +477,8 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - Bei 14.3 sind die Hängestellen H1 bis H7 offen.
   - Die Lean-Pakete L1 bis L5 aus dem Plan warten auf Justus' Entscheidung zu neuen Workflow-Dateien. Der bestehende Workflow `erkundung-n2n.yml` baut neue Pakete nicht.
   - LOG-Teil 967, nächster der 968.
+- **23.12., 23:30:** Dots (2,2,3) ist abgelegt, bei 14.8 bleiben (2,2,1) und (2,2,2). Justus fragt, ob sich Lean durch einen übergreifenden Satz stark verkürzen lässt.
+  - **Antwort:** Ja, über den Sechzehner-Satz m ≥ 16k über F₂, Fables Ungleichung für c = 16 in `fable-ersparnis-und-steigung.md` §8.
+  - **Neu abgelegt:** `fable-sechzehner-satz`.
+  - **Vorschlag:** L1, L3, L4 und L5 aus dem Lean-Plan starten jetzt, weil sie in jedem Fall gebraucht werden. Die teuren Teile (C₁₂, 13.3, A₁₂) warten auf Fable. Die Workflow-Frage liegt weiter bei Justus.
+  - LOG-Teil 968, nächster der 969.

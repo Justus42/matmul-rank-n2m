@@ -1,0 +1,63 @@
+KEYSPACE 6 3 actualdim 3
+COLOR 6 tests 4 maps 112 choices 4
+COLOR 1 tests 392 maps 107121 choices 55
+COLOR 2 tests 392 maps 140114 choices 15
+COLOR 3 tests 392 maps 113316 choices 23
+COLOR 4 tests 392 maps 140114 choices 15
+COLOR 5 tests 392 maps 113316 choices 23
+COLOR 7 tests 392 maps 107121 choices 55
+COMB 6 4
+COMB 2 38
+COMB 4 194
+COMB 3 124
+COMB 5 24
+COMB 1 0
+KEYSPACE 6 2 actualdim 2
+COLOR 6 tests 4 maps 112 choices 4
+COLOR 1 tests 392 maps 466280 choices 671
+COLOR 2 tests 392 maps 700360 choices 403
+COLOR 3 tests 392 maps 502104 choices 565
+COLOR 4 tests 392 maps 700360 choices 403
+COLOR 5 tests 392 maps 502104 choices 565
+COLOR 7 tests 392 maps 466280 choices 671
+COMB 6 4
+COMB 2 597
+COMB 4 4981
+COMB 3 3472
+COMB 5 32
+COMB 1 0
+KEYSPACE 6 3 actualdim 3
+COLOR 6 tests 4 maps 112 choices 4
+COLOR 1 tests 392 maps 113316 choices 23
+COLOR 2 tests 392 maps 140114 choices 15
+COLOR 3 tests 392 maps 107121 choices 55
+COLOR 4 tests 392 maps 140114 choices 15
+COLOR 5 tests 392 maps 107121 choices 55
+COLOR 7 tests 392 maps 113316 choices 23
+COMB 6 4
+COMB 2 38
+COMB 4 194
+COMB 1 124
+COMB 7 24
+COMB 3 0
+KEYSPACE 6 2 actualdim 2
+COLOR 6 tests 4 maps 112 choices 4
+COLOR 1 tests 392 maps 502104 choices 565
+COLOR 2 tests 392 maps 700360 choices 403
+COLOR 3 tests 392 maps 466280 choices 671
+COLOR 4 tests 392 maps 700360 choices 403
+COLOR 5 tests 392 maps 466280 choices 671
+COLOR 7 tests 392 maps 502104 choices 565
+COMB 6 4
+COMB 2 597
+COMB 4 4981
+COMB 1 3472
+COMB 7 32
+COMB 3 0
+T 81 1024 8226 131072 B 24 Y 24 l 18 ok 000
+summary 1 0 0 0
+0 18 7 0 : 1
+0 18 9 0 : 4
+0 18 11 0 : 4
+1 18 4 0 : 1
+1 18 7 0 : 2

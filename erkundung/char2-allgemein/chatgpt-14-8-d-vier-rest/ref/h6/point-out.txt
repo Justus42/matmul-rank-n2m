@@ -1,0 +1,128 @@
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 4 cap 6
+PRICE 1 d 4 min 5 cap 7
+PRICE 2 d 4 min 5 cap 7
+PRICE 3 d 4 min 5 cap 7
+PRICE 4 d 4 min 5 cap 7
+PRICE 5 d 4 min 5 cap 7
+PRICE 7 d 4 min 5 cap 7
+LOW 13 over 0
+PASS_BLOCK 1 rta 18 groups 7 Q 1170916048961 2281701376 0 0 0 10377437033554509824 1116672 2176 
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 4 cap 6
+PRICE 1 d 4 min 5 cap 7
+PRICE 2 d 4 min 5 cap 7
+PRICE 3 d 4 min 5 cap 7
+PRICE 4 d 4 min 5 cap 7
+PRICE 5 d 4 min 5 cap 7
+PRICE 7 d 4 min 5 cap 7
+LOW 13 over 0
+PASS_BLOCK 1 rta 18 groups 7 Q 4504770543419457 139720654848 0 0 0 10377437033554509824 4296083968 133248 
+T 81 1024 8226 131072 B 24 Y 24 l 18 ok 010
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+KEYSPACE 6 3 actualdim 3
+PRICE 6 d 2 min 5 cap 6
+PRICE 1 d 4 min 8 cap 7
+T 147 1088 65699 131072 B 24 Y 24 l 18 ok 000
+summary 2 0 1 0
+0 18 7 0 : 1
+0 18 9 0 : 4
+0 18 11 0 : 4
+0 18 15 0 : 3
+0 18 16 0 : 6
+1 18 4 0 : 1
+1 18 7 1 : 2
+1 18 9 0 : 1
+1 18 14 0 : 2
