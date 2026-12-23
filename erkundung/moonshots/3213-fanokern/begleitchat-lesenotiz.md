@@ -1432,3 +1432,13 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **Neu:** der feste Rohsyzygienraum K₁ mit dim K₁ ≤ j(ℒ) + j(U), auch bei Y-Fehler. Er erzwingt bei u = 2 ein lineares Büschel ohne festes ξ, bei u = 3 einen Sechserraum. Dazu kommt der Mehrreferenzlift, bei dem alle Reste im selben u-dimensionalen Ausgabekern liegen.
 - **Ergebnis:** (2,1,2) fällt bei 24 + Einzel und bei 23 + Dreier, (2,1,3) im linearen und im quadratischen Zweig. Den quadratischen Zweig hat ein zweiter, unabhängig kodierter Prüfer bestätigt.
 - **Rest:** sieben Tupel, (1,2,u) und (2,2,u). Nicht gegengelesen.
+
+## Opus: Gegenlesung der ersten drei 14.8-Berichte (#2016, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-gegenlesung-14-8-teil.md`. Gesamturteil: kein mathematischer Fehler. Ergänzungen: K1 (Belegart der Spezialfarbe), K2 (dim V_Y = 26 in Bl §3.4 unvollständig begründet, die Aussage stimmt). `global --full` hat Opus über alle 61 Schlüssel nachgerechnet; die Reduktion auf Bahnvertreter ist damit überflüssig.
+- **Teil 2:** Der Fano-Label-Lift lässt sich höchstens auf (2,1,·) übertragen. Für (1,2,u) und (2,2,u) braucht es neues Werkzeug. Der F₄-Spanntest ist breitenunabhängig, vielleicht auch bei 15.9 und 15.10. Der Multiplikationssatz gilt in jedem Profil mit straffem Kubikkern.
+
+## Opus: E₁₁ bedingt auf NoE11U1 (#2017) und m = 19 binäre Hälfte (#2018), 23.12.2026
+
+- **#2017:** 55 folgt in Lean aus `NoE11U1`. Es fehlen die vier Schritte aus Dots letztem Datensatz §§3–5. Opus vermutet, dass Dots §5 die Multiplizitätsrechnung von Astra §6 ganz ersetzt.
+- **#2018:** `not_binTightY` steht basisfrei. 94 folgt, sobald die Daten jedes Algorithmus `BinTightY` erfüllen; der größte Teil davon ist `LocGen`.

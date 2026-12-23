@@ -1,0 +1,21 @@
+# V-M19B-LEAN – Erweiterte binäre Form `BinTightY` bei m = 19 und ihr Widerspruch in Lean; F-seitige Herleitung der vier Zusatzfelder nicht begonnen
+
+- **Ziel:** `BinTight` so erweitern, dass `binTight_of` weiter gilt, dann `∀ X, ¬ BinTight X` beweisen und mit `rank_m19_of_binary` den Endsatz `94 ≤ tensorRank (ZMod 2) 3 2 19` erreichen. Außerhalb der Stufen. Auftrag `erkundung/char2-allgemein/auftrag-opus-lean-m19-bintight.md`, Bericht `erkundung/char2-allgemein/opus-lean-m19-bintight.md`.
+- **Erreicht (in Lean, lokal ohne `sorry`, nur Standardaxiome; der Actions-Lauf startet mit dem Pull Request):** zwei neue Module in `erkundung/char2-allgemein/lean/paket-m19/`.
+  - `BinaryFanoCount.lean`: basisfreie Fano-Zählung `sum_finrank_E_le` (Σ_N dim E_N + 4 ≤ 4n + 3 dim G unter Nullwert, Parität, `LocGen` und `hmix`). Sie ersetzt `image_rank_six`, das eine an die K_P angepasste Basis (`LocalImage`) braucht.
+  - `BinaryTightRank.lean`: Koordinaten crd(A, s), Quadriktafeln aus `KQ`, Zeilenlemma an Ω (Θ_t = Φ_N(η, λ)), Eichanteil Φ_N = Σ_k N_k α_k, Rangschranke `finrank_range_Tm` (≤ 20), `not_binTightY` und der bedingte Endsatz `rank_m19_of_tightY`.
+- **Nicht erreicht:** der Endsatz. Grund: Die vier Zusatzfelder von `BinTightY` (Rang 2 auf Ω, `KQ`, `LocGen`, `hmix`) sind F-seitig nicht hergeleitet; `binTightY_of` fehlt. Kein mathematisches Hindernis gesehen; der größte Brocken ist `LocGen` (Y-Punkte und Direktheit der K_P). Plan im Bericht, §5.
+- **Was hilft (hergeleitet):**
+  - Die Funktionale nicht auf V, sondern auf W = {(A, s) | crd(A, s) ∈ V} zählen. Dort sind Φ_N und α_k explizite Formeln, ohne Koordinatenextraktion.
+  - Die Unabhängigkeit der Θ_t überträgt sich von V auf W, weil crd: W → V surjektiv ist. Eine Basis von F₂^19 braucht man dafür nicht, nur Spannen.
+  - Die Dimension über die Kernabschätzung zählen: T ∘ ι = 0 mit ι injektiv auf Π_N (G × F₂). Komplemente oder Quotienten braucht man dann nicht.
+  - `hmix` ist für die Zählung nötig: Es gibt lokal erzeugte Tafeln mit Σ_N dim E_N = 21 (Bildrang dort 18; eigene Python-Rechnung).
+- **Technisches:**
+  - `dot` ist im Namensraum `YangBounds.Slope.Binary` schon vergeben (eine Derivation). Im Binary-Namensraum immer `Fano.dot` schreiben.
+  - Endliche Aussagen über F₂³ mit 9 Variablen: `simp only [forall_V3]; decide` braucht `set_option synthInstance.maxSize 2048` und `synthInstance.maxHeartbeats 400000`; dann wenige Sekunden. Existenzquantoren über `pt8 i : Fin 8` statt über `V3` formulieren.
+  - Für Untermodule von Untermodulen über `ZMod 2` wählt die Instanzsuche `AddSubgroupClass.instZModModule`. Dann scheitern `rw [← LinearMap.ker_eq_bot]`, `injective_iff_map_eq_zero` und `rw [Fintype.linearIndependent_iff]`. Abhilfe: Injektivität über `map_sub` zeigen, `refine Fintype.linearIndependent_iff.mpr` statt `rw` benutzen, Familien im umgebenden Raum (`W →ₗ ZMod 2`) bilden und `finrank_span_eq_card` mit `Submodule.finrank_mono` verbinden.
+  - `rfl` und `rw` auf Zielen mit `dotProduct` über `Fin 3 × Fin 19` laufen in die Rekursionsgrenze; `simp only` mit eigenem `_apply`-Lemma benutzen.
+  - `Finset.sum_subtype` lässt eine `Fintype`-Instanz offen; `Finset.sum_coe_sort` geht.
+  - Mit `set` gebundene Variablen sind für `ring`/`linear_combination` eigene Atome; vorher `simp only [← ha]` auf die Hypothesen anwenden.
+  - Toolchain wie in V-M19S: Archiv aus den GitHub-Releases entpacken und mit `elan toolchain link` einhängen.
+- **Runde und Datum:** Auftragsnummer `opus-lean-m19-bintight`, 23.12.2026.
