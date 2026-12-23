@@ -1271,3 +1271,12 @@ Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und 
 - **Was bleibt:** C₁₂ Nr. 1–5 und 8, die π′-Kette von 13.3 sowie die Reste von 14 und 15.
 - **Lean-Reihenfolge laut Dot:** zuerst Arithmetik und (G3), dann Abstieg und Festigkeit, die Fallmaschine zuletzt.
 - **Einordnung:** Nicht gegengelesen; Auftrag `opus-gegenlesung-f2-architektur`. Der Weg zu den 60 wird dadurch etwas kürzer, die Größenordnung aus #1983 ändert sich aber noch nicht.
+
+## Dot, Zwischenstand zu A₁₀–A₁₂ über jedem Körper (23.12.2026, nur im Chat)
+
+Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
+- Der straffe H-Raum und seine quadratischen Relationen lassen sich auch ohne Binarität über dem Grundkörper wählen.
+- Bei A₁₀ erzwingt eine Knotenrechnung eine Wiederholung der H-Richtung, wenn alle Ω-Pfade reine Dreipunktträger sind.
+- In jedem straffen A-Profil ist der Rang der rechten Ω-Paare höchstens m − 1, ohne S^(1) = J. Daraus folgen zwei gemeinsame Relationen.
+- In den beiden tatsächlichen Pappus-64ern fallen damit alle H-erhaltenden Ω-Quotienten auf m = 10, 11 und 12.
+- Das ist noch kein Ausschluss, aber eine deutliche Eingrenzung.
