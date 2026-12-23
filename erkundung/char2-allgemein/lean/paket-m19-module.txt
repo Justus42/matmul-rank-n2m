@@ -15,3 +15,4 @@ char2-allgemein/lean/paket-m19/BinaryNormalSyzygy.lean
 char2-allgemein/lean/paket-m19/BinaryFrameKappa.lean
 char2-allgemein/lean/paket-m19/BinaryCouplingPlus.lean
 char2-allgemein/lean/paket-m19/BinaryProfileM19.lean
+char2-allgemein/lean/paket-m19/BinaryFanoImageRank.lean
