@@ -5,9 +5,11 @@
 # Die ersten achtzehn Zeilen sind unveränderte Dateien vorhandener Pakete (paket-e11,
 # paket-lemma-f, paket-kubik, paket-f2-rest, paket-m11, paket-e11-bruecke, paket-e11-kubik,
 # paket-e11-k-zehn, paket-e11-crossy, paket-e11-rahmen, paket-e11-sieben, paket-e11-quadrik,
-# paket-e11-elf); neu ist nur die letzte.
-# Auftrag: erkundung/char2-allgemein/auftrag-opus-lean-e11-rang-drei.md.
-# Bericht: erkundung/char2-allgemein/opus-lean-e11-rang-drei.md.
+# paket-e11-elf); dann folgen die Module dieses Pakets.
+# E11RangDrei: Auftrag erkundung/char2-allgemein/auftrag-opus-lean-e11-rang-drei.md,
+#   Bericht erkundung/char2-allgemein/opus-lean-e11-rang-drei.md.
+# E11BinaerPunkt: Auftrag erkundung/char2-allgemein/auftrag-opus-lean-e11-binaerer-punkt.md,
+#   Bericht erkundung/char2-allgemein/opus-lean-e11-binaerer-punkt.md.
 
 char2-allgemein/lean/paket-e11/MovingSpaces.lean
 char2-allgemein/lean/paket-e11/MovingFormal.lean
@@ -28,3 +30,4 @@ char2-allgemein/lean/paket-e11-sieben/E11Sieben.lean
 char2-allgemein/lean/paket-e11-quadrik/E11Quadrik.lean
 char2-allgemein/lean/paket-e11-elf/E11Elf.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11RangDrei.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11BinaerPunkt.lean
