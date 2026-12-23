@@ -11799,3 +11799,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-bueschel-runde.txt`.
 - **Neue Aufträge:** `opus-lean-e11-anschluss`, `opus-lean-m19-abstieg`, `chatgpt-bueschel-r2`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertachtundfünfzigster Teil: R2 von 14.7, Gegenlesungsauftrag
+
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-bueschel-r2.md` mit Prüfer. Der Rang-drei-Zweig von R2 fällt in allen drei Gradmustern. Zusammen mit dem ersten Büschelbericht fällt damit das Profil 14.7, unter den übernommenen Eingängen. Nicht gegengelesen.
+- **Nachgerechnet:** Prüfer gleich (`begleitchat-lauf-bueschel-r2.txt`).
+- **Neuer Auftrag:** `opus-gegenlesung-bueschel-14-7`, gebündelt für beide Berichte.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

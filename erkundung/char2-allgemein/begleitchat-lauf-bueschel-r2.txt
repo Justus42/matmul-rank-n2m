@@ -1,0 +1,6 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3)
+
+Dot, chatgpt-bueschel-r2 (Prüfer aus dem ZIP), run.sh mit PYTHONSAFEPATH=1:
+  2825 Unterräume von F₂⁶, 2778 unabhängige Relationspaare, 2778 direkte Spannkontrollen;
+  Tafel B₀ ≥ 24: 42 + 7 + 126 Kerne wie im Bericht.
+  Referenzvergleich: OK, rc=0, 0,6 s.

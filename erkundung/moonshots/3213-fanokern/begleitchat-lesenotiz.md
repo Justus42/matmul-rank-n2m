@@ -1373,3 +1373,11 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **Neu:** der rohe Relationslift (Satz B) aus dem festen Ausgabekern, der Spezialfarbensatz (§1.1) an jeder nichtbinären inneren Farbe und der Paarpreis ≤ 24 im Rang-drei-Fall.
 - **Ergebnis:** R1a, R1b und R1c fallen ganz. Bei R2 fällt der Rang-zwei-Zweig über eine Spezialisierung auf F₄. Offen bleibt R2 mit Rang drei in drei Gradmustern.
 - **Einordnung:** Das ist der größte Schritt bei 14.7 seit Ziel B. Nicht gegengelesen. Die Gegenlesung kommt gebündelt mit R2 an Opus.
+
+## Dot: R2 von 14.7 (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-bueschel-r2.md`. Prüfer nachgelaufen und gleich.
+- **Kern:** der alternierende Kern S_alt des gemeinsamen binären Koeffizientenspanns V. Weil alle Kontraktionen e_i × G im 17-dimensionalen Ausgaberaum liegen, gibt jeder zusätzliche Kernvektor Zeilenrelationen vom Rang ≤ 2, gegen den Rang drei der einzigen H-Relation.
+- **h = 6:** Der Quotiententest auf einem zweidimensionalen Relationsraum ist vollständig über alle 2825 Unterräume von F₂⁶ gerechnet und schließt mit den 25 Graphpaaren alles aus.
+- **h = 7:** Die erweiterte Normalendecodierung (9) lässt höchstens eine Rang-eins-Gerade zu; gebraucht würden zwei.
+- **Einordnung:** 14.7 fällt damit ganz, wenn beide Büschelberichte tragen. Bei m = 14 bleiben 14.3 (θ ≥ 1) und 14.8. Nicht gegengelesen.
