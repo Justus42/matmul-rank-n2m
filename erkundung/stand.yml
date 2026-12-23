@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-23T10:00+01:00"
+stand: "2026-12-23T10:05+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -292,6 +292,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: chatgpt-e11-endtests-kurz, an: ChatGPT, modell: "Dot", gegenstand: "E₁₁ (11,21): Rechnertests von Astra §5.1 (117 Paare, 48 Pfadebenen) und §6 (Flachs) durch kurze Herleitung oder kleines Zertifikat ersetzen", datei: "erkundung/char2-allgemein/auftrag-chatgpt-e11-endtests-kurz.md", status: abgelegt, seit: "2026-12-23" }
   - { id: opus-lean-e11-rang-eins, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "E₁₁ in Lean: Astra §5 Abs. 1–4, §5.1 Rechnertest, §6 (u ≤ 1), Satz 55 ohne NoProfile11", datei: "erkundung/char2-allgemein/auftrag-opus-lean-e11-rang-eins.md", status: abgelegt, seit: "2026-12-23" }
   - { id: opus-lean-m19, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: R(⟨3,2,19⟩) ≥ 94 in Lean ((NS), (K+), Reduktion auf das straffe Profil, binärer Abstieg, Bildraumtest mit Zertifikaten)", datei: "erkundung/char2-allgemein/auftrag-opus-lean-m19.md", status: abgelegt, seit: "2026-12-23", hinweis: "#1984 ist mit dieser Ablage aufgenommen" }
   - { id: opus-gegenlesung-f2-architektur, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: Gegenlesung der neuen Aussagen in Dots Beweisarchitektur (Restliste, H-Quadrikpreis, partieller Lift, Festigkeitslemma, A₁₀-Kurzweg)", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-f2-architektur.md", status: abgelegt, seit: "2026-12-23" }

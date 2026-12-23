@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **950.**, der nächste der **951.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **951.**, der nächste der **952.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -457,3 +457,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 947, nächster der 948.
 - **23.12., 09:45:** Der Lean-Auftrag `opus-lean-m19` ist abgelegt. Er hängt an #1984; vorher nicht verteilen. Fassung 1 des F₂-Eintrags wäre damit 44/9, 50, 55 und 94. LOG-Teil 948, nächster der 949.
 - **23.12., 10:00:** #1986 ist aufgenommen, Dots A-Profile-Bericht abgelegt (kein Ausschluss). Neu abgelegt ist der Auftrag `opus-lean-e11-rang-eins`. Laufend oder vergeben: `opus-lean-m19`, `opus-gegenlesung-f2-architektur`, `fable-randtyp-steigung`. LOG-Teil 950, nächster der 951.
+- **23.12., 10:05:** Fokus F₂, A₁₀ über jedem Körper ist geparkt. Astra steht erst nach dem nächsten Codex-Reset wieder zur Verfügung. Neu abgelegt: der Dot-Auftrag `chatgpt-e11-endtests-kurz`. LOG-Teil 951, nächster der 952.
