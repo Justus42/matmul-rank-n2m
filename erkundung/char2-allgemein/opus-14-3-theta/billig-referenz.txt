@@ -1,0 +1,18 @@
+Lemma H: solutions 256 all affine True
+admissible single relations by type (over all P<Q): [('kollinear', 63), ('rang2', 504)]
+dim of the kernel part D_c cap A(x)K forced by the relation: [('kollinear', [2]), ('rang2', [4])]
+triangle, packet points collinear = False
+   cheap colours 1, types ('kollinear',), distinct pure paths 1, hull bound 30 (> 28): 1512
+   cheap colours 1, types ('rang2',), distinct pure paths 3, hull bound 32 (> 28): 12096
+   cheap colours 2, types ('kollinear', 'kollinear'), distinct pure paths 2, hull bound 27 (<= 28): 3024
+   cheap colours 3, types ('kollinear', 'kollinear', 'kollinear'), distinct pure paths 3, hull bound 24 (<= 28): 1008
+triangle, packet points collinear = True
+   cheap colours 1, types ('kollinear',), distinct pure paths 1, hull bound 30 (> 28): 378
+   cheap colours 1, types ('rang2',), distinct pure paths 3, hull bound 32 (> 28): 3024
+   cheap colours 2, types ('kollinear', 'kollinear'), distinct pure paths 2, hull bound 27 (<= 28): 756
+   cheap colours 3, types ('kollinear', 'kollinear', 'kollinear'), distinct pure paths 3, hull bound 24 (<= 28): 252
+same pair, exactly one colour cheap
+   type kollinear, beta bound 24 (<= 24): 63
+   type rang2, beta bound 25 (> 24): 504
+same pair, both colours cheap
+   types ('kollinear', 'kollinear'), distinct pure paths 2, different k at P, beta bound 22 (<= 24): 126
