@@ -1,0 +1,45 @@
+case r=(11, 8, 10) w=(9, 8, 10) key=[12, 14, [8, 8, 9], [8, 8, 9]]: saturated colour 1, one new dimension in colour 2
+  marked points per colour: [[4, 5, 6, 7], [4, 5, 6, 7], [1, 2, 3]]  tensor ranks [8, 8, 9]  phi rank 11
+  P* = 1: candidates 348, nodes 111542, complete 4-sets 17
+  P* = 2: candidates 348, nodes 109894, complete 4-sets 17
+  P* = 3: candidates 348, nodes 108166, complete 4-sets 17
+  P* = 4: candidates 261, nodes 66127, complete 4-sets 9
+  P* = 5: candidates 261, nodes 66015, complete 4-sets 9
+  P* = 6: candidates 261, nodes 65672, complete 4-sets 9
+  P* = 7: candidates 261, nodes 65008, complete 4-sets 9
+  final checks: {'V0-direct': 24, 'ranks': 63}
+  survivors: 0
+case r=(11, 9, 9) w=(9, 9, 9) key=[12, 14, [8, 9, 8], [8, 9, 8]]: saturated colour 1, one new dimension in colour 2
+  marked points per colour: [[4, 5, 6, 7], [1, 2, 3], [4, 5, 6, 7]]  tensor ranks [8, 9, 8]  phi rank 11
+  P* = 1: candidates 266, nodes 72735, complete 4-sets 9
+  P* = 2: candidates 266, nodes 72159, complete 4-sets 9
+  P* = 3: candidates 266, nodes 70784, complete 4-sets 9
+  P* = 4: candidates 336, nodes 103885, complete 4-sets 9
+  P* = 5: candidates 336, nodes 103577, complete 4-sets 9
+  P* = 6: candidates 336, nodes 105341, complete 4-sets 9
+  P* = 7: candidates 336, nodes 105181, complete 4-sets 9
+  final checks: {'ranks': 63}
+  survivors: 0
+case r=(11, 9, 9) w=(9, 9, 9) key=[12, 14, [8, 8, 9], [8, 8, 9]]: saturated colour 2, one new dimension in colour 1
+  marked points per colour: [[4, 5, 6, 7], [4, 5, 6, 7], [1, 2, 3]]  tensor ranks [8, 8, 9]  phi rank 11
+  P* = 1: candidates 266, nodes 72904, complete 4-sets 9
+  P* = 2: candidates 266, nodes 72328, complete 4-sets 9
+  P* = 3: candidates 266, nodes 70940, complete 4-sets 9
+  P* = 4: candidates 336, nodes 104093, complete 4-sets 9
+  P* = 5: candidates 336, nodes 103593, complete 4-sets 9
+  P* = 6: candidates 336, nodes 105549, complete 4-sets 9
+  P* = 7: candidates 336, nodes 105581, complete 4-sets 9
+  final checks: {'ranks': 63}
+  survivors: 0
+case r=(12, 8, 9) w=(10, 8, 9) key=[12, 14, [9, 8, 8], [9, 8, 8]]: saturated colour 1, one new dimension in colour 2
+  marked points per colour: [[1, 2, 3], [4, 5, 6, 7], [4, 5, 6, 7]]  tensor ranks [9, 8, 8]  phi rank 11
+  P* = 1: candidates 120, nodes 14994, complete 4-sets 12
+  P* = 2: candidates 120, nodes 14994, complete 4-sets 12
+  P* = 3: candidates 120, nodes 14994, complete 4-sets 12
+  P* = 4: candidates 144, nodes 20857, complete 4-sets 12
+  P* = 5: candidates 144, nodes 21109, complete 4-sets 12
+  P* = 6: candidates 144, nodes 20881, complete 4-sets 12
+  P* = 7: candidates 144, nodes 19633, complete 4-sets 12
+  final checks: {'ranks': 84}
+  survivors: 0
+all twelve-site data sets: survivors 0

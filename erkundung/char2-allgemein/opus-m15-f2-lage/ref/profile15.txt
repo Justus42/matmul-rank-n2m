@@ -1,0 +1,135 @@
+== A. Profile chain, length 5m - 1 ==
+m=13: DIM:162 -> Kubik:10 -> d=0 => 3n<=m:7 -> Lemma F: s=0:5 -> Q0:5 -> 2g<=d+e:3
+m=14: DIM:225 -> Kubik:15 -> d=0 => 3n<=m:10 -> Lemma F: s=0:7 -> Q0:7 -> 2g<=d+e:5
+m=15: DIM:305 -> Kubik:21 -> d=0 => 3n<=m:17 -> Lemma F: s=0:11 -> Q0:8 -> 2g<=d+e:5
+
+-- m = 15: rows after Kubik and 3n <= m, first failing filter --
+  15.1   (3, 0, 0, 0, 7, 3, 0)  fails: -
+  15.2   (4, 0, 0, 1, 4, 4, 0)  fails: -
+  15.3   (4, 0, 1, 0, 4, 4, 0)  fails: -
+  15.4   (4, 0, 2, 0, 2, 5, 1)  fails: Lemma F: s=0
+  15.5   (4, 0, 3, 0, 0, 6, 2)  fails: Lemma F: s=0
+  15.6   (4, 1, 0, 0, 5, 4, 0)  fails: 2g<=d+e
+  15.7   (4, 1, 1, 0, 3, 5, 1)  fails: Lemma F: s=0
+  15.8   (5, 0, 0, 2, 1, 5, 0)  fails: Q0
+  15.9   (5, 0, 1, 1, 1, 5, 0)  fails: -
+  15.10  (5, 0, 2, 0, 1, 5, 0)  fails: -
+  15.11  (5, 1, 0, 1, 2, 5, 0)  fails: Q0
+  15.12  (5, 1, 1, 0, 2, 5, 0)  fails: 2g<=d+e
+  15.13  (5, 1, 1, 1, 0, 6, 1)  fails: Lemma F: s=0
+  15.14  (5, 1, 2, 0, 0, 6, 1)  fails: Lemma F: s=0
+  15.15  (5, 2, 0, 0, 3, 5, 0)  fails: Q0
+  15.16  (5, 2, 1, 0, 1, 6, 1)  fails: Lemma F: s=0
+  15.17  (6, 2, 1, 0, 0, 6, 0)  fails: 2g<=d+e
+  rest: ['15.1', '15.2', '15.3', '15.9', '15.10']
+  equal to the architecture's list after SK (k-form (1,g,d,e,h*,n)).
+
+== B. Frame numbers and Satz-I classes at m = 15 ==
+  15.1   (3, 0, 0, 0, 7, 3, 0): dimV=29 dimS=29 rho_J=16 dimC=45 class(v,g,h*,n,s,d+e)=(3, 0, 7, 3, 0, 0) k_H in 6..9; (G3) k_H >= 3n-1 = 8
+  15.2   (4, 0, 0, 1, 4, 4, 0): dimV=29 dimS=29 rho_J=16 dimC=45 class(v,g,h*,n,s,d+e)=(4, 0, 4, 4, 0, 1) k_H in 7..12; (G3) k_H >= 3n-1 = 11
+  15.3   (4, 0, 1, 0, 4, 4, 0): dimV=29 dimS=29 rho_J=16 dimC=46 class(v,g,h*,n,s,d+e)=(4, 0, 4, 4, 0, 1) k_H in 7..12; (G3) k_H >= 3n-1 = 11
+  15.9   (5, 0, 1, 1, 1, 5, 0): dimV=29 dimS=29 rho_J=16 dimC=46 class(v,g,h*,n,s,d+e)=(5, 0, 1, 5, 0, 2) k_H in 8..15; (G3) k_H >= 3n-1 = 14
+  15.10  (5, 0, 2, 0, 1, 5, 0): dimV=29 dimS=29 rho_J=16 dimC=47 class(v,g,h*,n,s,d+e)=(5, 0, 1, 5, 0, 2) k_H in 8..15; (G3) k_H >= 3n-1 = 14
+  d=0 representative of class (5,0,1,5,0,2) is (5,0,0,2,1,5,0): 6n = 30 > 2m-1-g = 29 (Q0)
+  d=0 representative of class (4,0,4,4,0,1) is 15.2 = (4,0,0,1,4,4,0)
+
+== C. Local tuples (k_H, L, u, d_Omega, q), l0 = d_Omega + q - u ==
+  15.3: 18 tuples (= architecture)
+     k_H=12 L=23 u=0 dO=0 q=0 rho_H=0 l0=0
+     k_H=12 L=23 u=0 dO=0 q=1 rho_H=0 l0=1
+     k_H=12 L=23 u=0 dO=1 q=0 rho_H=0 l0=1
+     k_H=12 L=23 u=0 dO=1 q=1 rho_H=0 l0=2
+     k_H=12 L=23 u=1 dO=0 q=1 rho_H=0 l0=0
+     k_H=12 L=23 u=1 dO=1 q=0 rho_H=0 l0=0
+     k_H=12 L=23 u=1 dO=1 q=1 rho_H=0 l0=1
+     k_H=12 L=23 u=2 dO=1 q=1 rho_H=0 l0=0
+     k_H=12 L=24 u=0 dO=0 q=0 rho_H=0 l0=0
+     k_H=12 L=24 u=0 dO=0 q=1 rho_H=0 l0=1
+     k_H=12 L=24 u=0 dO=1 q=0 rho_H=0 l0=1
+     k_H=12 L=24 u=0 dO=1 q=1 rho_H=0 l0=2
+     k_H=12 L=24 u=1 dO=0 q=1 rho_H=0 l0=0
+     k_H=12 L=24 u=1 dO=1 q=0 rho_H=0 l0=0
+     k_H=12 L=24 u=1 dO=1 q=1 rho_H=0 l0=1
+     k_H=12 L=24 u=2 dO=1 q=1 rho_H=0 l0=0
+     k_H=11 L=21 u=1 dO=1 q=1 rho_H=1 l0=1
+     k_H=11 L=21 u=2 dO=1 q=1 rho_H=1 l0=0
+  15.9: 10 tuples (= architecture)
+     k_H=15 L=29 u=0 dO=0 q=0 rho_H=0 l0=0
+     k_H=15 L=29 u=0 dO=0 q=1 rho_H=0 l0=1
+     k_H=15 L=29 u=0 dO=1 q=0 rho_H=0 l0=1
+     k_H=15 L=29 u=0 dO=1 q=1 rho_H=0 l0=2
+     k_H=15 L=29 u=1 dO=0 q=1 rho_H=0 l0=0
+     k_H=15 L=29 u=1 dO=1 q=0 rho_H=0 l0=0
+     k_H=15 L=29 u=1 dO=1 q=1 rho_H=0 l0=1
+     k_H=15 L=29 u=2 dO=1 q=1 rho_H=0 l0=0
+     k_H=14 L=27 u=1 dO=1 q=1 rho_H=1 l0=1
+     k_H=14 L=27 u=2 dO=1 q=1 rho_H=1 l0=0
+  15.10: 43 tuples (= architecture)
+     k_H=15 L=29 u=0 dO=0 q=0 rho_H=0 l0=0
+     k_H=15 L=29 u=0 dO=0 q=1 rho_H=0 l0=1
+     k_H=15 L=29 u=0 dO=0 q=2 rho_H=0 l0=2
+     k_H=15 L=29 u=0 dO=1 q=0 rho_H=0 l0=1
+     k_H=15 L=29 u=0 dO=1 q=1 rho_H=0 l0=2
+     k_H=15 L=29 u=0 dO=1 q=2 rho_H=0 l0=3
+     k_H=15 L=29 u=0 dO=2 q=0 rho_H=0 l0=2
+     k_H=15 L=29 u=0 dO=2 q=1 rho_H=0 l0=3
+     k_H=15 L=29 u=0 dO=2 q=2 rho_H=0 l0=4
+     k_H=15 L=29 u=1 dO=0 q=1 rho_H=0 l0=0
+     k_H=15 L=29 u=1 dO=0 q=2 rho_H=0 l0=1
+     k_H=15 L=29 u=1 dO=1 q=0 rho_H=0 l0=0
+     k_H=15 L=29 u=1 dO=1 q=1 rho_H=0 l0=1
+     k_H=15 L=29 u=1 dO=1 q=2 rho_H=0 l0=2
+     k_H=15 L=29 u=1 dO=2 q=0 rho_H=0 l0=1
+     k_H=15 L=29 u=1 dO=2 q=1 rho_H=0 l0=2
+     k_H=15 L=29 u=1 dO=2 q=2 rho_H=0 l0=3
+     k_H=15 L=29 u=2 dO=0 q=2 rho_H=0 l0=0
+     k_H=15 L=29 u=2 dO=1 q=1 rho_H=0 l0=0
+     k_H=15 L=29 u=2 dO=1 q=2 rho_H=0 l0=1
+     k_H=15 L=29 u=2 dO=2 q=0 rho_H=0 l0=0
+     k_H=15 L=29 u=2 dO=2 q=1 rho_H=0 l0=1
+     k_H=15 L=29 u=2 dO=2 q=2 rho_H=0 l0=2
+     k_H=15 L=29 u=3 dO=1 q=2 rho_H=0 l0=0
+     k_H=15 L=29 u=3 dO=2 q=1 rho_H=0 l0=0
+     k_H=15 L=29 u=3 dO=2 q=2 rho_H=0 l0=1
+     k_H=15 L=29 u=4 dO=2 q=2 rho_H=0 l0=0
+     k_H=14 L=27 u=1 dO=0 q=2 rho_H=1 l0=1
+     k_H=14 L=27 u=1 dO=1 q=1 rho_H=1 l0=1
+     k_H=14 L=27 u=1 dO=1 q=2 rho_H=1 l0=2
+     k_H=14 L=27 u=1 dO=2 q=0 rho_H=1 l0=1
+     k_H=14 L=27 u=1 dO=2 q=1 rho_H=1 l0=2
+     k_H=14 L=27 u=1 dO=2 q=2 rho_H=1 l0=3
+     k_H=14 L=27 u=2 dO=0 q=2 rho_H=1 l0=0
+     k_H=14 L=27 u=2 dO=1 q=1 rho_H=1 l0=0
+     k_H=14 L=27 u=2 dO=1 q=2 rho_H=1 l0=1
+     k_H=14 L=27 u=2 dO=2 q=0 rho_H=1 l0=0
+     k_H=14 L=27 u=2 dO=2 q=1 rho_H=1 l0=1
+     k_H=14 L=27 u=2 dO=2 q=2 rho_H=1 l0=2
+     k_H=14 L=27 u=3 dO=1 q=2 rho_H=1 l0=0
+     k_H=14 L=27 u=3 dO=2 q=1 rho_H=1 l0=0
+     k_H=14 L=27 u=3 dO=2 q=2 rho_H=1 l0=1
+     k_H=14 L=27 u=4 dO=2 q=2 rho_H=1 l0=0
+  remaining after the saturation lemma: {'15.3': 18, '15.9': 10, '15.10': 43}
+
+== D. Lemma S at m = 15, r = 74: f_j <= 74 - 3j - R(15 - j) ==
+  j= 1 k=14: with R=70: f_j <= 1 (2j-1 = 1); with B-040 R>=69: f_j <= 2
+  j= 2 k=13: with R=65: f_j <= 3 (2j-1 = 3); with B-040 R>=64: f_j <= 4
+  j= 3 k=12: with R=60: f_j <= 5 (2j-1 = 5); with B-040 R>=59: f_j <= 6
+  j= 4 k=11: with R=55: f_j <= 7 (2j-1 = 7); with B-040 R>=54: f_j <= 8
+  j= 5 k=10: with R=50: f_j <= 9 (2j-1 = 9); with B-040 R>=50: f_j <= 9
+  j= 6 k= 9: with R=45: f_j <= 11 (2j-1 = 11); with B-040 R>=45: f_j <= 11
+  j= 7 k= 8: with R=40: f_j <= 13 (2j-1 = 13); with B-040 R>=40: f_j <= 13
+  j= 8 k= 7: with R=35: f_j <= 15 (2j-1 = 15); with B-040 R>=35: f_j <= 15
+  j= 9 k= 6: with R=30: f_j <= 17 (2j-1 = 17); with B-040 R>=30: f_j <= 17
+  j=10 k= 5: with R=25: f_j <= 19 (2j-1 = 19); with B-040 R>=25: f_j <= 19
+  j=11 k= 4: with R=20: f_j <= 21 (2j-1 = 21); with B-040 R>=20: f_j <= 21
+  j=12 k= 3: with R=15: f_j <= 23 (2j-1 = 23); with B-040 R>=15: f_j <= 23
+  j=13 k= 2: with R=11: f_j <= 24 (2j-1 = 25); with B-040 R>=11: f_j <= 24
+  j=14 k= 1: with R=6: f_j <= 26 (2j-1 = 27); with B-040 R>=6: f_j <= 26
+
+== E. Quotient lists for Satz P (j=1) and Satz P' (j=2) ==
+  length 64 at m'=13: n' -> {3: ['13.1'], 4: ['13.2', '13.3']}
+  length 69 at m'=14: n' -> {3: ['14.1'], 4: ['14.2', '14.3'], 5: ['14.7', '14.8']}
+  j=1 (f_1 = 2, quotient a 69er with n' = n, k_H' = k_H <= 14):
+     n=3 (15.1): straight quotient -> 14.1 (falls); n=4 (15.3): 14.2 or 14.3; n=5 (15.9, 15.10): 14.7 or 14.8, and only if k_H = 14 (k_H = 15 > 14 = m').
+  j=2 (f_2 = 4, quotient a 64er with n' in {n-1, n}):
+     n=4: 13.1, 13.2, 13.3; n=5: 13.2, 13.3.
