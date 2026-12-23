@@ -11789,3 +11789,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-opus-lean-m19-straff.md`. Justus' Entscheidung: Schritt 3 wird gemacht. Vorab prüft Opus im ersten Rechenblock, ob eine Dimensionszeile, der Verzicht auf die β-Erweiterung oder schwächere Eingänge für den Bildrang den Weg verkürzen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebenundfünfzigster Teil: Gegenlesung des Quadrikpreises, Lean-Teile zu E₁₁ und m = 19, Büschel bei 14.7
+
+- **Aufgenommen:** #2002 (Opus, `opus-gegenlesung-quadrikpreis`): Satz Q trägt. Nebenbefund: (Q2) allein gibt 91·R ≥ 445·m.
+- **Aufgenommen:** #2003 (Opus, `opus-lean-m19-straff`): Dimensionsanschluss, β-Erweiterung `BinaryFrameAB` und die generischen Punktkerne mit H = ⊕ H_P⁰. Keine reine Dimensionszeile reicht. Es fehlen der Abstieg und die Zeilen. 22 Jobs grün.
+- **Aufgenommen:** #2004 (Opus, `opus-lean-e11-endtests`): Dots beide Endtests als abstrakte Kernsätze, 22 Jobs grün. Dot §2 trägt mit Korrektur, §3 trägt. Für den Anschluss fehlt die Binarität der rechten Formen; diese liefert `BinaryFrameAB` aus #2003.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-bueschel-14-7.md` mit Prüfer: R1a–c fallen, bei R2 der Rang-zwei-Zweig. Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-bueschel-runde.txt`.
+- **Neue Aufträge:** `opus-lean-e11-anschluss`, `opus-lean-m19-abstieg`, `chatgpt-bueschel-r2`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

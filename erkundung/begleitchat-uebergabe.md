@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **956.**, der nächste der **957.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **957.**, der nächste der **958.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -462,3 +462,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **23.12., 11:00:** #1995 und #1997 sind aufgenommen (beide grün), Dots Quadrikpreis ist abgelegt. Neu abgelegt: `opus-lean-e11-endtests` (sofort verteilbar) und `opus-gegenlesung-quadrikpreis` (erst nach Rückkehr von `opus-gegenlesung-fable-randtyp`). Offen ist die Entscheidung, ob Schritt 3 von m = 19 (straffe Lage) jetzt vergeben wird. LOG-Teil 954, nächster der 955.
 - **23.12., 11:20:** #1998 ist aufgenommen (Fables Steigung trägt). Dot bekommt Weg 1 (Büschel, `chatgpt-bueschel-14-7`). Seine Wege 2–4 sind zurückgestellt: 2 bringt wenig und liegt unter der Decke 93/19, 3 ist zu breit, 4 kommt erst nach Fassung 1. `opus-gegenlesung-quadrikpreis` ist verteilbar. Offen ist die Entscheidung über Schritt 3 von m = 19. LOG-Teil 955, nächster der 956.
 - **23.12., 11:15:** Abgelegt ist `opus-lean-m19-straff`; Justus hat Schritt 3 entschieden. Laufend oder verteilbar: `opus-lean-e11-endtests`, `opus-gegenlesung-quadrikpreis`, `chatgpt-bueschel-14-7`. LOG-Teil 956, nächster der 957.
+- **23.12., 12:15:** #2002, #2003 und #2004 sind aufgenommen, Dots Büschelbericht ist abgelegt. Neu abgelegt: `opus-lean-e11-anschluss` (Vorrang, nimmt `BinaryFrameAB` aus `paket-m19`), `opus-lean-m19-abstieg` und `chatgpt-bueschel-r2`. Die Gegenlesung von 14.7 kommt gebündelt an Opus, wenn R2 zurück ist. LOG-Teil 957, nächster der 958.

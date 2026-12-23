@@ -1,0 +1,31 @@
+normal contraction 64 basis-bit cases
+pure span rank minus cost [(-4, 420), (-3, 85680), (-2, 591000), (-1, 352140), (0, 19080)]
+counts [((3, False), 1248), ((4, False), 644), ((5, False), 63), ((6, False), 1)]
+survivors 0
+all relation spaces 2825
+independent direct product enumeration agrees
+dimension 3 missed target basis vectors 4 cases 89
+dimension 3 missed target basis vectors 5 cases 466
+dimension 3 missed target basis vectors 6 cases 693
+dimension 4 missed target basis vectors 5 cases 50
+dimension 4 missed target basis vectors 6 cases 179
+dimension 4 missed target basis vectors 7 cases 261
+dimension 4 missed target basis vectors 8 cases 154
+dimension 5 missed target basis vectors 6 cases 6
+dimension 5 missed target basis vectors 7 cases 32
+dimension 5 missed target basis vectors 8 cases 21
+dimension 5 missed target basis vectors 9 cases 3
+dimension 5 missed target basis vectors 10 cases 1
+dimension 6 missed target basis vectors 8 cases 1
+two-row GF4 pilot [((3, False), 1080), ((4, False), 630), ((5, False), 63), ((6, False), 1)]
+0 [((3, False), 1080), ((4, False), 630), ((5, False), 63), ((6, False), 1)]
+1 [((3, False), 1080), ((4, False), 630), ((5, False), 63), ((6, False), 1)]
+GF4 independent direct product enumeration agrees
+mode 0 dimension 3 excluded 1080
+mode 0 dimension 4 excluded 630
+mode 0 dimension 5 excluded 63
+mode 0 dimension 6 excluded 1
+mode 1 dimension 3 excluded 1080
+mode 1 dimension 4 excluded 630
+mode 1 dimension 5 excluded 63
+mode 1 dimension 6 excluded 1

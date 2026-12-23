@@ -1349,3 +1349,27 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **Korrektur:** Hebel 3 bringt β nahe 6 nur für c ≤ 3. Allgemein gilt m/k ≥ 9 + 3/(2c), denn der schlechteste Fall ist ρ_H = 0.
 - **Decke:** 93/19 ist die Grenze der Zeilen I1 und I2 überhaupt. Die Profile mit d = 0 und 2m = 19k erfüllen alle heutigen Zeilen. Wer weiter will, braucht eine neue Zeile auch für d = 0.
 - **Kernschritt:** Er ist nur hergeleitet. Kein bekanntes Verfahren hat eine quadratische H-Relation. Opus empfiehlt, ihn durch Lean zu sichern; geschätzter Umfang wie `SlopePairSpace.lean`.
+
+## Opus: Gegenlesung des Quadrikpreises (#2002, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-gegenlesung-quadrikpreis.md`. Gesamturteil: trägt. Alle vier Prüfpunkte tragen.
+- **Nebenbefund:** (Q2) allein gibt mit t ≥ 0 und ρ ≥ 0 schon 91·R ≥ 445·m (≈ 4,89011). Das ist nur 3,5·10⁻⁵ unter 3027/619 und braucht weder Fables Satz 1 noch die Elimination von t.
+- **Teil 2:** Einzelne Hebel an (Q2) bringen höchstens 4,89041. Für mehr braucht man eine gemeinsame Verbesserung an der Ecke t = 0. Wer etwas absichern will, fängt in Lean mit (Q2) an.
+
+## Opus: m = 19 straff in Lean, Teil (#2003, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-lean-m19-straff.md`. Verschlankung (a): HP₃ ⊆ SP₁ gibt im straffen Fall Gleichheit statt Widerspruch, erzwingt aber H = ⊕_P H_P⁰ (`point_kernels_tight`). (b): Die β-Erweiterung ist nötig, aber klein, und gebaut. (c): `image_rank_six` braucht den vollen Abstieg.
+- Offen sind der binäre Abstieg und die augmentierten Zeilen. Opus vermutet, dass der Abstieg kleiner ausfällt, wenn er als Rang-Invarianz unter Körpererweiterung geschrieben wird.
+
+## Opus: E₁₁-Endtests in Lean (#2004, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-lean-e11-endtests.md`. Beide Endtests stehen als abstrakte Kernsätze; Dots Tabelle stimmt für alle 162 Saaten.
+- **Lücke:** `BinaryFrame` hält nur die α-Seite binär. Dots §2, Astras §5.1 und die Schlussrechnung brauchen binäre rechte Formen. `BinaryFrameAB` aus #2003 liefert genau diese Erweiterung. Der Folgeauftrag `opus-lean-e11-anschluss` soll prüfen, ob sie reicht.
+- Der Zweig u ≤ 1 hängt vermutlich nicht an der β-Seite.
+
+## Dot: Büschel der H-Räume bei 14.7 (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-bueschel-14-7.md`. Prüfer nachgelaufen und gleich.
+- **Neu:** der rohe Relationslift (Satz B) aus dem festen Ausgabekern, der Spezialfarbensatz (§1.1) an jeder nichtbinären inneren Farbe und der Paarpreis ≤ 24 im Rang-drei-Fall.
+- **Ergebnis:** R1a, R1b und R1c fallen ganz. Bei R2 fällt der Rang-zwei-Zweig über eine Spezialisierung auf F₄. Offen bleibt R2 mit Rang drei in drei Gradmustern.
+- **Einordnung:** Das ist der größte Schritt bei 14.7 seit Ziel B. Nicht gegengelesen. Die Gegenlesung kommt gebündelt mit R2 an Opus.
