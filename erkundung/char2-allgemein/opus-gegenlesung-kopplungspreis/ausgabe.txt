@@ -1,0 +1,35 @@
+A  n = {'d': '1', 'e': '1', 'g': '1', 'k': '3'}
+A  h* = {'d': '-3', 'e': '-3', 'g': '-2', 'k': '-8', 'm': '1', 's': '1'}
+A  dim S = {'g': '-1', 'k': '-1', 'm': '2'}
+A  s enters only h*: n and dim S do not depend on s
+B  3n - d - q + nu == 9k + 2g + d + 3e + nu + (g+d-q): identity holds
+B  variant with u: 3n - g - d - q + nu = {'d': '2', 'e': '3', 'g': '2', 'k': '9', 'nu': '1', 'q': '-1'}  (>= 9k + g + d + 3e + nu with q <= g + d)
+B  Fable (3'): 3n - rho_H = {'d': '3', 'e': '3', 'g': '3', 'k': '9', 'rho': '-1'}
+C  case analysis vs. formula (B), m = 1..400, mismatches: []
+C  9R >= 44m+1 for 1 <= m <= 4000, and 9R >= 44m+2 for 20 <= m <= 4000
+C  m < 20 where (B) gives only 44m+1: [1, 10, 19]
+C  slope gaps: 44/9 - 327/67 = 5/603 ; 54/11 - 44/9 = 2/99
+D  m | old | new | 5m - floor(m/16) | as in report
+D  27 132 133 134 True
+D  28 137 138 139 True
+D  35 171 172 173 True
+D  36 176 177 178 True
+D  37 181 182 183 True
+D  44 215 216 218 True
+D  45 220 221 223 True
+D  46 225 226 228 True
+D  64 313 314 316 True
+D  99 484 485 489 True
+D  13 <= m <= 200 with new > old: 150 first: [27, 28, 35, 36, 37, 43, 44, 45, 46, 51, 52, 53]
+D  is the new bound ever = construction bound (m <= 200)? [16, 17, 18]
+E  m = 9k+2, 5 <= k <= 60: only g=e=0, d=1, rho_H=1, k_H=m, h*=k-1, d_Om=q=1, u in {1,2}
+E  k = 5, only Sec. 2 (no (K+)): admissible (g,d,e): [(0, 1, 0), (0, 2, 0)]
+F  cubic monomials: 10  rank of evaluation at F2^3\0: 7  kernel = span{X_i^2 X_j + X_i X_j^2} (dim 3)
+G1 a x a^[2] = v0 v1 (v0+v1) lam^-3 (A0 x A1): 1280 random cases ok
+G2 det(C^[2]) = det(C)^2: 2000 random cases ok
+G3 Frobenius turn under a constant change of outer basis: 2000 cases ok
+G4 Y-place vanishing (binary P): ok
+G5 coefficient comparison in Sec. 3 (P formally zero <=> M symmetric): ok
+G6 a^T M a = sum a_i^2 M_ii (M symmetric), M a = a x z (M alternating): ok
+G7 (a x b).h = b.(a x h); a.E = 0 and a.E' = b.E: ok
+done
