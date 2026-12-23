@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **968.**, der nächste der **969.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **969.**, der nächste der **970.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -482,3 +482,7 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - **Neu abgelegt:** `fable-sechzehner-satz`.
   - **Vorschlag:** L1, L3, L4 und L5 aus dem Lean-Plan starten jetzt, weil sie in jedem Fall gebraucht werden. Die teuren Teile (C₁₂, 13.3, A₁₂) warten auf Fable. Die Workflow-Frage liegt weiter bei Justus.
   - LOG-Teil 968, nächster der 969.
+- **23.12., 23:25:** Fable arbeitet am Sechzehner-Satz. Weil Dot in einem anderen Projekt arbeitet, geht der Rest von 14.8 an Codex (GPT 6.2 Sol, `codex-14-8-schluss`).
+  - Die Lean-Pakete L1 bis L5 und ihre Workflow-Dateien warten auf Fables Ergebnis.
+  - Kommt Fable zurück, braucht der Bericht eine gründliche Gegenlesung aus einer anderen Modellfamilie (OpenAI oder Gemini). Dazu kommen Nachläufe und eine Prüfung gegen alle bekannten binären Verfahren.
+  - LOG-Teil 969, nächster der 970.
