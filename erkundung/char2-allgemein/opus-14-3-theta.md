@@ -227,7 +227,7 @@ Ordner `opus-14-3-theta/`:
 
 - `bilanz.py`: alle Bilanzen dieses Berichts bei m = 13 (Kontrolle gegen die 13.3-Berichte) und m = 14.
 - `billig.py`: Lemma H durch Aufzählung, Klassifikation der billigen Relationen über K = F₂², Kernanteile, alle Typwahlen im Dreieck und am Punktpaar (P, Q).
-- `bilanz.out`, `billig.out`: Referenzausgaben.
+- `bilanz-referenz.txt`, `billig-referenz.txt`: Referenzausgaben.
 - `run.sh`: POSIX, vergleicht mit den Referenzen und endet mit Rückgabewert 0, auch mit PYTHONSAFEPATH=1. Laufzeit etwa 12 s, nur Python-Standardbibliothek.
 
 Die m = 13-Zeilen von `bilanz.py` geben die bekannten Werte wieder: 33/30/28 > 26 bei π′ = 5, β₀ ≥ 5 und β_c ≥ 8 mit 23 > 22 bei (0,0,1), 16 und 22 > 21 bei π′ = 4, ⟨2,2,9⟩: 30 gegen 32. Die Zeilen „neu bei 14“ sind bei 13 nicht einschlägig.

@@ -5,8 +5,8 @@ set -eu
 cd "$(dirname "$0")"
 python3 bilanz.py > bilanz.neu
 python3 billig.py > billig.neu
-cmp bilanz.neu bilanz.out
-cmp billig.neu billig.out
+cmp bilanz.neu bilanz-referenz.txt
+cmp billig.neu billig-referenz.txt
 rm -f bilanz.neu billig.neu
-cat bilanz.out billig.out
+cat bilanz-referenz.txt billig-referenz.txt
 echo "opus-14-3-theta: reference output reproduced"
