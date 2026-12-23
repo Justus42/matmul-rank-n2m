@@ -5,6 +5,8 @@
 # Die ersten fünf Zeilen bauen paket-lemma-f und paket-kopplungspreis unverändert mit.
 # Auftrag: erkundung/char2-allgemein/auftrag-opus-lean-m19.md.
 # Bericht: erkundung/char2-allgemein/opus-lean-m19.md.
+# Die letzten drei Zeilen: Auftrag opus-lean-m19-straff,
+# Bericht erkundung/char2-allgemein/opus-lean-m19-straff.md.
 
 char2-allgemein/lean/paket-lemma-f/BinaryLemmaF.lean
 char2-allgemein/lean/paket-lemma-f/BinaryFrameBridge.lean
@@ -16,3 +18,6 @@ char2-allgemein/lean/paket-m19/BinaryFrameKappa.lean
 char2-allgemein/lean/paket-m19/BinaryCouplingPlus.lean
 char2-allgemein/lean/paket-m19/BinaryProfileM19.lean
 char2-allgemein/lean/paket-m19/BinaryFanoImageRank.lean
+char2-allgemein/lean/paket-m19/BinaryTightM19.lean
+char2-allgemein/lean/paket-m19/BinaryFrameBeta.lean
+char2-allgemein/lean/paket-m19/BinaryPointKernels.lean
