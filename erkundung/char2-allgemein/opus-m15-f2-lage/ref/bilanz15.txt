@@ -1,0 +1,87 @@
+== control ==
+   m=13: (0,0,1) balance: need 23, have beta = 22, margin 1
+   m=14: (0,0,1) balance: need 24, have beta = 24, margin 0
+   m=13: pi'=5 normal price: need 28, hull 26, margin 2
+   m=14: pi'=5 normal price: need 28, hull 28, margin 0
+   m = 13, 14 reproduced (margins 1/0 and 2/0)
+
+== pair counts at m = 15 ==
+   general, d = 1: beta >= 26 + u + d_O - 2q, pi' <= 3 + 2q - u - d_O
+-- pair count, 15.3: m = 15, n = 4, basis with d = 1 --
+   u=0 d_O=0 q=0: beta >= 26, pi' <= 3
+   u=0 d_O=0 q=1: beta >= 24, pi' <= 5
+   u=0 d_O=1 q=0: beta >= 27, pi' <= 2
+   u=0 d_O=1 q=1: beta >= 25, pi' <= 4
+   u=1 d_O=0 q=0: beta >= 27, pi' <= 2
+   u=1 d_O=0 q=1: beta >= 25, pi' <= 4
+   u=1 d_O=1 q=0: beta >= 28, pi' <= 1
+   u=1 d_O=1 q=1: beta >= 26, pi' <= 3
+   u=2 d_O=0 q=1: beta >= 26, pi' <= 3
+   u=2 d_O=1 q=1: beta >= 27, pi' <= 2
+   max pi' = 5
+-- pair count, 15.9 (basis d = 1): m = 15, n = 5, basis with d = 1 --
+   u=0 d_O=0 q=0: beta >= 26, pi' <= 3
+   u=0 d_O=0 q=1: beta >= 24, pi' <= 5
+   u=0 d_O=1 q=0: beta >= 27, pi' <= 2
+   u=0 d_O=1 q=1: beta >= 25, pi' <= 4
+   u=1 d_O=0 q=0: beta >= 27, pi' <= 2
+   u=1 d_O=0 q=1: beta >= 25, pi' <= 4
+   u=1 d_O=1 q=0: beta >= 28, pi' <= 1
+   u=1 d_O=1 q=1: beta >= 26, pi' <= 3
+   u=2 d_O=0 q=1: beta >= 26, pi' <= 3
+   u=2 d_O=1 q=1: beta >= 27, pi' <= 2
+   max pi' = 5
+-- pair count, 15.10 (basis d = 2): m = 15, n = 5, basis with d = 2 --
+   u=0 d_O=0 q=0: beta >= 23, pi' <= 6
+   u=0 d_O=0 q=1: beta >= 21, pi' <= 8
+   u=0 d_O=0 q=2: beta >= 19, pi' <= 10
+   u=0 d_O=1 q=0: beta >= 24, pi' <= 5
+   u=0 d_O=1 q=1: beta >= 22, pi' <= 7
+   u=0 d_O=1 q=2: beta >= 20, pi' <= 9
+   u=0 d_O=2 q=0: beta >= 25, pi' <= 4
+   u=0 d_O=2 q=1: beta >= 23, pi' <= 6
+   u=0 d_O=2 q=2: beta >= 21, pi' <= 8
+   u=1 d_O=0 q=0: beta >= 24, pi' <= 5
+   u=1 d_O=0 q=1: beta >= 22, pi' <= 7
+   u=1 d_O=0 q=2: beta >= 20, pi' <= 9
+   u=1 d_O=1 q=0: beta >= 25, pi' <= 4
+   u=1 d_O=1 q=1: beta >= 23, pi' <= 6
+   u=1 d_O=1 q=2: beta >= 21, pi' <= 8
+   u=1 d_O=2 q=0: beta >= 26, pi' <= 3
+   u=1 d_O=2 q=1: beta >= 24, pi' <= 5
+   u=1 d_O=2 q=2: beta >= 22, pi' <= 7
+   u=2 d_O=0 q=0: beta >= 25, pi' <= 4
+   u=2 d_O=0 q=1: beta >= 23, pi' <= 6
+   u=2 d_O=0 q=2: beta >= 21, pi' <= 8
+   u=2 d_O=1 q=0: beta >= 26, pi' <= 3
+   u=2 d_O=1 q=1: beta >= 24, pi' <= 5
+   u=2 d_O=1 q=2: beta >= 22, pi' <= 7
+   u=2 d_O=2 q=0: beta >= 27, pi' <= 2
+   u=2 d_O=2 q=1: beta >= 25, pi' <= 4
+   u=2 d_O=2 q=2: beta >= 23, pi' <= 6
+   u=3 d_O=0 q=1: beta >= 24, pi' <= 5
+   u=3 d_O=0 q=2: beta >= 22, pi' <= 7
+   u=3 d_O=1 q=1: beta >= 25, pi' <= 4
+   u=3 d_O=1 q=2: beta >= 23, pi' <= 6
+   u=3 d_O=2 q=1: beta >= 26, pi' <= 3
+   u=3 d_O=2 q=2: beta >= 24, pi' <= 5
+   u=4 d_O=0 q=2: beta >= 23, pi' <= 6
+   u=4 d_O=1 q=2: beta >= 24, pi' <= 5
+   u=4 d_O=2 q=2: beta >= 25, pi' <= 4
+   max pi' = 10
+
+== 13.3 closing balances at m = 15 ==
+   m=15: (0,0,1) balance: need 25, have beta = 26, margin -1
+   m=15: pi'=5 normal price: need 28, hull 30, margin -2
+
+== K3 ==
+   m=13, K3 with j=1: projected span <= 58; B-040 gives R(12) >= 59: contradiction; exact 60: contradiction
+   m=13, K3 with j=2: projected span <= 55; B-040 gives R(11) >= 54: none; exact 55: none
+   m=14, K3 with j=1: projected span <= 63; B-040 gives R(13) >= 64: contradiction; exact 65: contradiction
+   m=14, K3 with j=2: projected span <= 60; B-040 gives R(12) >= 59: none; exact 60: none
+   m=15, K3 with j=1: projected span <= 68; B-040 gives R(14) >= 69: contradiction; exact 70: contradiction
+   m=15, K3 with j=2: projected span <= 65; B-040 gives R(13) >= 64: none; exact 65: none
+
+== S24 / E ==
+   m=15, n=4: dim V = 29, 6n = 24, ker F >= 5; E: 15 -> 12: ker E >= 3, coker >= 0
+   m=15, n=5: dim V = 29, 6n = 30, ker F >= 0; E: 15 -> 15: ker E >= 0, coker >= 0

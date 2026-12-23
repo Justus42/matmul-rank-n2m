@@ -1,0 +1,15 @@
+Nachlauf des Begleitchats, 23.12.2026 (außerhalb der Stufen, kein Status)
+
+1) Opus #2027, opus-14-3-theta/run.sh (PYTHONSAFEPATH=1 sh run.sh)
+   rc=0; bilanz.py und billig.py gleich den Referenzen
+   "opus-14-3-theta: reference output reproduced"
+
+2) Opus #2028, opus-m15-f2-lage/run.sh (PYTHONSAFEPATH=1 sh run.sh, ohne --mark15)
+   rc=0
+   profile15: output agrees with ref/profile15.txt
+   bilanz15: output agrees with ref/bilanz15.txt
+   rest15: output agrees with ref/rest15.txt
+   zwoelfer: output agrees with ref/zwoelfer.txt
+   Der optionale Nachlauf --mark15 (etwa fünf Minuten mit vier Prozessen) wurde nicht gefahren.
+
+3) Opus #2026, Lean-Plan: kein Programm geliefert, nichts nachzulaufen.

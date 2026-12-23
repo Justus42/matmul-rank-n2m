@@ -11878,3 +11878,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `opus-m15-f2-lage`: Lage bei m = 15 und erste Ausschlüsse.
 - Die drei Aufträge können parallel laufen. Dot bleibt bei 14.8.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebenundsechzigster Teil: Lean-Plan F₂, Profil 14.3, Lage bei m = 15
+
+- **Aufgenommen:** #2026 (Opus, `opus-f2-lean-plan`): Lean-Plan für 60 bis 75 mit neuen Schätzungen und fünf parallelen Startpaketen L1 bis L5.
+- **Aufgenommen:** #2027 (Opus, `opus-14-3-theta`): Das 13.3-Gerüst trägt bei 14.3. Mehrere Zweige fallen. Offen sind die Hängestellen H1 bis H7, Kern ist eine Kernebene statt einer Geraden.
+- **Aufgenommen:** #2028 (Opus, `opus-m15-f2-lage`): Der straffe Zweig bei m = 15 fällt ganz. Offen sind 15.3 mit θ ≥ 1 und 15.9/15.10; beide hängen an m = 14.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-f2-lagen.txt`.
+- **Offen:** Für die Startpakete L1 bis L5 braucht jedes neue Lean-Paket einen Build in Actions. Die Workflow-Frage liegt bei Justus.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
