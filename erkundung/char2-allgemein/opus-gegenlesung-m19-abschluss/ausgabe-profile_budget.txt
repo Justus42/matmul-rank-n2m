@@ -1,0 +1,4 @@
+surviving r<=93 (r,k,g,d,e,h*,n,dimS) = (93, 2, 0, 0, 0, 3, 6, 36)
+number of budget profiles surviving at r = 94 (k = 1, not excluded, as expected): 25
+r <= 93 forces exactly (k,g,d,e,h*,n) = (2,0,0,0,3,6), dim S = 36
+dimension identities at the tight profile: 6n = 36 ; dim J^3_0 = 3m - dim S = 21 ; dim C = 3m = 57 ; |Y| = r - |Omega| = 72
