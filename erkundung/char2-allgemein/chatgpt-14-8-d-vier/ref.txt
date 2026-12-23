@@ -1,0 +1,1365 @@
+7457
+unique projective 3637636
+21 165288
+22 1929623
+23 1540120
+24 2605
+patterns 1535845
+23 1 1531456
+23 2 1456
+23 3 328
+24 1 2605
+total 1535845
+B24 2605 high base 1784
+pair compatible 6024 unique total 1784
+23 2 1456
+23 3 328
+joint-high.txt
+(23, 2, 0, (0, 0, 0, 0, 0, 0, 2), 2, 2) 8
+(23, 2, 0, (0, 0, 0, 0, 0, 1, 1), 2, 2) 136
+(23, 2, 0, (0, 0, 0, 0, 1, 1, 1), 3, 1) 1280
+(23, 2, 0, (0, 0, 0, 0, 1, 1, 1), 3, 2) 32
+(23, 3, 1, (1, 1, 1, 1, 1, 1, 1), 3, 1) 320
+(23, 3, 1, (1, 1, 1, 1, 1, 1, 1), 3, 2) 8
+formal U coefficient price
+(2, 0, (0, 0, 0, 0, 0, 0, 2), 4, True) 8
+(2, 0, (0, 0, 0, 0, 0, 1, 1), 4, True) 136
+(2, 0, (0, 0, 0, 0, 1, 1, 1), 3, False) 1312
+(3, 1, (1, 1, 1, 1, 1, 1, 1), 3, False) 328
+Counter({((0, 0, 0, 0, 0, 1, 1), 2): 136, ((0, 0, 0, 0, 0, 0, 2), 2): 8})
+Counter({((2, 3), False): 96, ((2, 2), False): 40, ((3, 3), True): 8})
+Q orbit (1, 2, 4, 8) 21
+Q orbit (1, 2, 8, 16) 7
+Q orbit (1, 2, 8, 20) 63
+Q orbit (1, 2, 8, 32) 126
+Q orbit (1, 2, 12, 32) 252
+Q orbit (1, 8, 20, 38) 14
+Q orbit (1, 10, 20, 32) 168
+Q (1, 2, 4, 8) S 19175 L 27346
+after [(23, 966), (24, 128), (26, 1)]
+invalid F4 corank (1, 2, 8, 16) 15
+Q (1, 2, 8, 20) S 3550 L 5324
+after [(23, 14)]
+Q (1, 2, 8, 32) S 8075 L 12347
+after [(23, 184), (24, 13)]
+Q (1, 2, 12, 32) S 3145 L 5777
+after [(23, 155), (24, 9)]
+invalid F4 corank (1, 8, 20, 38) 15
+Q (1, 10, 20, 32) S 1345 L 2329
+after [(23, 25)]
+Modelle 1495 Brent-voll 0
+15 1
+16 2
+17 3
+18 16
+19 6
+20 13
+21 29
+22 47
+23 61
+24 71
+25 94
+26 148
+27 174
+28 231
+29 157
+30 151
+31 126
+32 79
+33 48
+34 22
+35 11
+36 5
+Q3 (1, 2, 4, 8) S 19175 L 27216 after [(23, 842), (24, 128), (26, 1)]
+Q3 (1, 4, 8, 16) S 8075 L 12315 after [(23, 156), (24, 13)]
+Q3 (3, 4, 9, 16) S 3145 L 5761 after [(23, 139), (24, 9)]
+Q3 (1, 2, 12, 16) S 3550 L 5318 after [(23, 10)]
+Q3 (5, 10, 17, 32) S 1345 L 2328 after [(23, 24)]
+Q3 (4, 11, 17, 32) S 1699 L 2347 after []
+Q3 (2, 4, 8, 64) S 644 L 731 after [(23, 45), (24, 3)]
+Q3 (1, 4, 10, 64) S 256 L 307 after [(23, 8)]
+Q3 (1, 4, 16, 64) S 604 L 711 after [(23, 25), (24, 1)]
+Q3 (3, 4, 16, 64) S 575 L 691 after [(23, 77), (24, 7)]
+Q3 (4, 9, 16, 64) S 220 L 285 after [(23, 6)]
+Q3 (4, 10, 16, 64) S 81 L 111 after [(23, 4)]
+Q3 (4, 11, 16, 64) S 223 L 291 after [(23, 20)]
+Q3 (1, 12, 16, 64) S 73 L 92 after []
+Q3 (2, 12, 16, 64) S 232 L 256 after []
+Q3 (3, 12, 16, 64) S 80 L 104 after []
+Q3 (2, 4, 17, 64) S 232 L 321 after [(23, 33), (24, 2)]
+Q3 (4, 11, 17, 64) S 29 L 38 after []
+Q3 (2, 12, 17, 64) S 11 L 32 after []
+Q3 (1, 2, 20, 64) S 223 L 306 after [(23, 3)]
+Q3 (2, 8, 20, 64) S 76 L 104 after []
+Q3 (1, 10, 20, 64) S 11 L 32 after []
+Q3 (6, 18, 32, 64) S 37 L 116 after [(23, 9)]
+Q3 (7, 18, 32, 64) S 207 L 289 after [(23, 32), (24, 1)]
+Q3 (14, 18, 32, 64) S 83 L 122 after [(23, 7)]
+Q3 (14, 19, 32, 64) S 31 L 43 after []
+Q3 (15, 19, 32, 64) S 17 L 50 after [(23, 1)]
+Q3 (14, 19, 33, 64) S 8 L 8 after []
+Q3 (1, 22, 34, 64) S 29 L 41 after []
+Q3 (4, 8, 16, 66) S 215 L 289 after [(23, 15), (24, 2)]
+Q3 (4, 9, 16, 66) S 81 L 111 after [(23, 4)]
+Q3 (1, 12, 16, 66) S 22 L 26 after []
+Q3 (4, 8, 17, 66) S 29 L 38 after []
+Q3 (1, 8, 20, 66) S 6 L 17 after []
+Q3 (1, 8, 32, 66) S 35 L 115 after [(23, 2)]
+Q3 (4, 8, 32, 66) S 223 L 306 after [(23, 3)]
+Q3 (5, 9, 32, 66) S 11 L 32 after []
+Q3 (1, 12, 32, 66) S 11 L 32 after []
+Q3 (1, 16, 32, 66) S 39 L 141 after [(23, 16), (24, 1)]
+Q3 (4, 16, 32, 66) S 219 L 300 after [(23, 3)]
+Q3 (5, 16, 32, 66) S 211 L 309 after [(23, 31), (24, 3)]
+Q3 (8, 16, 32, 66) S 1230 L 1519 after [(23, 243), (24, 52), (26, 1)]
+Q3 (12, 16, 32, 66) S 82 L 128 after [(23, 13)]
+Q3 (4, 17, 32, 66) S 96 L 113 after []
+Q3 (5, 17, 32, 66) S 33 L 48 after []
+Q3 (6, 17, 32, 66) S 30 L 42 after []
+Q3 (7, 17, 32, 66) S 84 L 130 after [(23, 9)]
+Q3 (8, 17, 32, 66) S 17 L 67 after [(23, 7)]
+Q3 (12, 17, 32, 66) S 3 L 8 after []
+Q3 (15, 17, 32, 66) S 10 L 10 after []
+Q3 (6, 18, 32, 66) S 79 L 103 after []
+Q3 (7, 18, 32, 66) S 241 L 272 after [(23, 17)]
+Q3 (14, 18, 32, 66) S 95 L 107 after [(23, 1)]
+Q3 (14, 19, 32, 66) S 34 L 37 after []
+Q3 (15, 19, 32, 66) S 29 L 32 after []
+Q3 (1, 20, 32, 66) S 29 L 39 after []
+Q3 (8, 20, 32, 66) S 84 L 130 after [(23, 14)]
+Q3 (1, 22, 32, 66) S 15 L 49 after [(23, 4)]
+Q3 (8, 22, 32, 66) S 43 L 157 after [(23, 16), (24, 2)]
+Q3 (9, 23, 32, 66) S 5 L 14 after []
+Q3 (8, 16, 33, 66) S 6 L 27 after [(23, 3)]
+Q3 (14, 19, 33, 66) S 5 L 5 after []
+Q3 (8, 20, 33, 66) S 3 L 8 after []
+Q3 (1, 4, 34, 66) S 210 L 234 after [(23, 14)]
+Q3 (1, 8, 34, 66) S 68 L 73 after []
+Q3 (4, 8, 34, 66) S 79 L 88 after []
+Q3 (1, 12, 34, 66) S 22 L 24 after []
+Q3 (1, 22, 34, 66) S 30 L 31 after []
+Q3 (1, 2, 8, 84) S 3 L 27 after []
+Q3 (1, 8, 38, 84) S 1 L 5 after []
+Q3 (12, 17, 64, 128) S 6 L 27 after [(23, 3)]
+Q3 (13, 33, 64, 128) S 4 L 38 after [(23, 3)]
+Q3 (14, 33, 64, 128) S 14 L 56 after [(23, 7)]
+Q3 (20, 33, 64, 128) S 13 L 53 after [(23, 7)]
+Q3 (12, 16, 65, 128) S 76 L 104 after []
+Q3 (12, 17, 65, 128) S 2 L 5 after []
+Q3 (12, 20, 65, 128) S 11 L 32 after []
+Q3 (11, 32, 65, 128) S 12 L 40 after [(23, 2)]
+Q3 (13, 32, 65, 128) S 37 L 116 after [(23, 9)]
+Q3 (14, 32, 65, 128) S 15 L 49 after [(23, 4)]
+Q3 (15, 32, 65, 128) S 83 L 122 after [(23, 7)]
+Q3 (28, 32, 65, 128) S 15 L 49 after [(23, 4)]
+Q3 (31, 32, 65, 128) S 207 L 289 after [(23, 32), (24, 1)]
+Q3 (10, 33, 65, 128) S 2 L 5 after []
+Q3 (11, 33, 65, 128) S 22 L 26 after []
+Q3 (13, 33, 65, 128) S 4 L 11 after []
+Q3 (14, 33, 65, 128) S 29 L 39 after []
+Q3 (15, 33, 65, 128) S 5 L 14 after []
+Q3 (20, 33, 65, 128) S 5 L 14 after []
+Q3 (22, 33, 65, 128) S 17 L 50 after [(23, 1)]
+Q3 (27, 33, 65, 128) S 79 L 103 after []
+Q3 (28, 33, 65, 128) S 30 L 42 after []
+Q3 (29, 33, 65, 128) S 6 L 17 after []
+Q3 (31, 33, 65, 128) S 31 L 43 after []
+Q3 (8, 35, 65, 128) S 11 L 32 after []
+Q3 (13, 35, 65, 128) S 1 L 5 after []
+Q3 (24, 35, 65, 128) S 1 L 5 after []
+Q3 (31, 35, 65, 128) S 1 L 5 after []
+Q3 (12, 16, 66, 128) S 22 L 26 after []
+Q3 (12, 32, 66, 128) S 5 L 14 after []
+Q3 (14, 32, 66, 128) S 5 L 14 after []
+Q3 (15, 32, 66, 128) S 29 L 39 after []
+Q3 (17, 32, 66, 128) S 4 L 11 after []
+Q3 (20, 32, 66, 128) S 2 L 5 after []
+Q3 (21, 32, 66, 128) S 5 L 14 after []
+Q3 (13, 33, 66, 128) S 1 L 2 after []
+Q3 (14, 33, 66, 128) S 9 L 9 after []
+Q3 (15, 33, 66, 128) S 1 L 2 after []
+Q3 (16, 33, 66, 128) S 11 L 32 after []
+Q3 (19, 33, 66, 128) S 4 L 4 after []
+Q3 (20, 33, 66, 128) S 1 L 2 after []
+Q3 (21, 33, 66, 128) S 8 L 8 after []
+Q3 (22, 33, 66, 128) S 1 L 5 after []
+Q3 (28, 33, 66, 128) S 9 L 9 after []
+Q3 (31, 33, 66, 128) S 1 L 2 after []
+Q3 (13, 34, 66, 128) S 30 L 31 after []
+Q3 (22, 34, 66, 128) S 2 L 5 after []
+Q3 (11, 21, 68, 128) S 4 L 4 after []
+Q3 (10, 32, 68, 128) S 90 L 90 after []
+Q3 (11, 32, 68, 128) S 29 L 39 after []
+Q3 (14, 32, 68, 128) S 29 L 39 after []
+Q3 (15, 32, 68, 128) S 90 L 105 after [(23, 1)]
+Q3 (10, 33, 68, 128) S 1 L 2 after []
+Q3 (11, 33, 68, 128) S 2 L 5 after []
+Q3 (15, 33, 68, 128) S 1 L 2 after []
+Q3 (16, 33, 68, 128) S 29 L 41 after []
+Q3 (17, 33, 68, 128) S 6 L 17 after []
+Q3 (18, 33, 68, 128) S 29 L 41 after []
+Q3 (19, 33, 68, 128) S 3 L 8 after []
+Q3 (21, 33, 68, 128) S 25 L 28 after []
+Q3 (23, 33, 68, 128) S 31 L 43 after []
+Q3 (26, 33, 68, 128) S 10 L 10 after []
+Q3 (27, 33, 68, 128) S 30 L 42 after []
+Q3 (29, 33, 68, 128) S 10 L 10 after []
+Q3 (9, 34, 68, 128) S 5 L 14 after []
+Q3 (11, 34, 68, 128) S 9 L 9 after []
+Q3 (14, 34, 68, 128) S 9 L 9 after []
+Q3 (17, 34, 68, 128) S 1 L 2 after []
+Q3 (21, 34, 68, 128) S 2 L 5 after []
+Q3 (21, 41, 68, 128) S 29 L 32 after []
+Q3 (19, 42, 68, 128) S 1 L 2 after []
+Q3 (25, 42, 68, 128) S 9 L 9 after []
+Q3 (18, 43, 68, 128) S 5 L 14 after []
+Q3 (21, 43, 68, 128) S 1 L 2 after []
+Q3 (26, 43, 68, 128) S 1 L 2 after []
+Q3 (30, 43, 68, 128) S 1 L 2 after []
+Q3 (30, 32, 74, 128) S 1 L 5 after []
+Q3 (4, 33, 74, 128) S 5 L 14 after []
+Q3 (21, 33, 74, 128) S 8 L 8 after []
+Q3 (22, 33, 74, 128) S 1 L 2 after []
+Q3 (28, 33, 74, 128) S 1 L 2 after []
+Q3 (30, 33, 74, 128) S 6 L 17 after []
+Q3 (26, 34, 76, 128) S 5 L 14 after []
+Q3 (24, 35, 76, 128) S 1 L 5 after []
+Q3 (27, 35, 76, 128) S 2 L 16 after [(23, 2)]
+Q3 (27, 37, 76, 128) S 1 L 5 after []
+Q3 (24, 38, 76, 128) S 1 L 5 after []
+Q3 (25, 38, 76, 128) S 5 L 14 after []
+Q3 (13, 33, 67, 129) S 1 L 2 after []
+Q3 (14, 33, 67, 129) S 1 L 1 after []
+Q3 (20, 33, 67, 129) S 1 L 1 after []
+Q3 (22, 33, 67, 129) S 1 L 2 after []
+Q3 (10, 33, 68, 129) S 4 L 4 after []
+Q3 (11, 33, 68, 129) S 1 L 1 after []
+Q3 (14, 33, 68, 129) S 1 L 1 after []
+Q3 (15, 33, 68, 129) S 6 L 6 after []
+Q3 (20, 33, 68, 129) S 31 L 31 after []
+Q3 (21, 33, 68, 129) S 5 L 5 after []
+Q3 (11, 34, 68, 129) S 1 L 2 after []
+Q3 (14, 34, 68, 129) S 1 L 2 after []
+Q3 (21, 34, 68, 129) S 1 L 1 after []
+Q3 (25, 34, 68, 129) S 1 L 1 after []
+Q3 (31, 34, 68, 129) S 1 L 2 after []
+Q3 (20, 35, 68, 129) S 1 L 1 after []
+Q3 (28, 32, 74, 129) S 1 L 2 after []
+Q3 (29, 32, 74, 129) S 1 L 2 after []
+Q3 (4, 33, 74, 129) S 9 L 9 after []
+Q3 (6, 33, 74, 129) S 3 L 8 after []
+Q3 (7, 33, 74, 129) S 11 L 11 after []
+Q3 (25, 32, 76, 129) S 1 L 2 after []
+Q3 (24, 33, 76, 129) S 1 L 5 after []
+Q3 (25, 33, 76, 129) S 1 L 2 after []
+Q3 (27, 33, 76, 129) S 1 L 2 after []
+Q3 (28, 35, 76, 129) S 1 L 2 after []
+Q3 (27, 36, 76, 129) S 3 L 27 after [(23, 3)]
+Q3 (24, 38, 76, 129) S 1 L 2 after []
+Q3 (27, 39, 76, 129) S 1 L 2 after []
+Q3 (2, 20, 96, 129) S 2 L 5 after []
+Q3 (2, 21, 96, 129) S 8 L 8 after []
+Q3 (2, 17, 96, 132) S 1 L 2 after []
+Q orbit (1, 2, 4, 8) 21
+Q orbit (1, 2, 8, 16) 7
+Q orbit (1, 2, 8, 20) 63
+Q orbit (1, 2, 8, 32) 126
+Q orbit (1, 2, 12, 32) 252
+Q orbit (1, 8, 20, 38) 14
+Q orbit (1, 10, 20, 32) 168
+Q (1, 2, 4, 8) S 19175 L 27346
+after [(23, 966), (24, 128), (26, 1)]
+Q (1, 2, 8, 20) S 3550 L 5324
+after [(23, 14)]
+Q (1, 2, 8, 32) S 8075 L 12347
+after [(23, 184), (24, 13)]
+Q (1, 2, 12, 32) S 3145 L 5777
+after [(23, 155), (24, 9)]
+Q (1, 8, 20, 38) S 1699 L 2347
+after []
+Q (1, 10, 20, 32) S 1345 L 2329
+after [(23, 25)]
+c 3 models 2168 parametercases 364224 F4 249360 active 208404 Brent 12 (Universaltest)
+TARGET 0 14 : 276
+TARGET 0 15 : 180
+TARGET 0 16 : 60
+TARGET 0 17 : 864
+TARGET 0 18 : 1596
+TARGET 0 19 : 1020
+TARGET 0 20 : 1476
+TARGET 0 21 : 2148
+TARGET 0 22 : 1584
+TARGET 0 23 : 3252
+TARGET 0 24 : 4404
+TARGET 0 25 : 4560
+TARGET 0 26 : 2598
+TARGET 0 27 : 7572
+TARGET 0 28 : 4914
+TARGET 0 29 : 2106
+TARGET 0 30 : 456
+TARGET 0 31 : 1602
+TARGET 0 32 : 288
+TARGET 1 9 : 66
+TARGET 1 10 : 54
+TARGET 1 11 : 6
+TARGET 1 12 : 24
+TARGET 1 13 : 270
+TARGET 1 14 : 960
+TARGET 1 15 : 1554
+TARGET 1 16 : 2448
+TARGET 1 17 : 4026
+TARGET 1 18 : 5388
+TARGET 1 19 : 5916
+TARGET 1 20 : 9408
+TARGET 1 21 : 11796
+TARGET 1 22 : 14280
+TARGET 1 23 : 20664
+TARGET 1 24 : 24108
+TARGET 1 25 : 22488
+TARGET 1 26 : 18738
+TARGET 1 27 : 20394
+TARGET 1 28 : 18462
+TARGET 1 29 : 9804
+TARGET 1 30 : 6462
+TARGET 1 31 : 5574
+TARGET 1 32 : 2472
+TARGET 1 33 : 1236
+TARGET 1 34 : 876
+TARGET 1 35 : 306
+TARGET 1 36 : 210
+TARGET 1 37 : 246
+TARGET 1 38 : 36
+TARGET 1 39 : 54
+TARGET 1 40 : 66
+TARGET 1 42 : 12
+c 4 models 1495 parametercases 35880 F4 17460 active 13224 Brent 0 (Universaltest)
+TARGET 0 14 : 45
+TARGET 0 15 : 27
+TARGET 0 16 : 9
+TARGET 0 17 : 126
+TARGET 0 18 : 183
+TARGET 0 19 : 141
+TARGET 0 20 : 198
+TARGET 0 21 : 237
+TARGET 0 22 : 186
+TARGET 0 23 : 366
+TARGET 0 24 : 546
+TARGET 0 25 : 444
+TARGET 0 26 : 291
+TARGET 0 27 : 645
+TARGET 0 28 : 450
+TARGET 0 29 : 162
+TARGET 0 30 : 30
+TARGET 0 31 : 132
+TARGET 0 32 : 18
+TARGET 1 9 : 15
+TARGET 1 10 : 6
+TARGET 1 11 : 6
+TARGET 1 12 : 3
+TARGET 1 13 : 48
+TARGET 1 14 : 174
+TARGET 1 15 : 138
+TARGET 1 16 : 246
+TARGET 1 17 : 453
+TARGET 1 18 : 435
+TARGET 1 19 : 531
+TARGET 1 20 : 783
+TARGET 1 21 : 903
+TARGET 1 22 : 939
+TARGET 1 23 : 1413
+TARGET 1 24 : 1584
+TARGET 1 25 : 1398
+TARGET 1 26 : 1053
+TARGET 1 27 : 1155
+TARGET 1 28 : 942
+TARGET 1 29 : 477
+TARGET 1 30 : 195
+TARGET 1 31 : 240
+TARGET 1 32 : 78
+TARGET 1 33 : 9
+1690 66186 33073 2048 1 2 6 18 23
+1690 66186 33073 2048 1 3 6 18 23
+1690 66186 33073 2048 4 2 3 18 23
+1690 66186 33073 2048 4 6 3 18 23
+1690 66186 33073 2048 5 3 2 18 23
+1690 66186 33073 2048 5 6 2 18 23
+33553 65536 42 2048 1 6 2 18 23
+33553 65536 42 2048 1 6 3 18 23
+33553 65536 42 2048 4 3 2 18 23
+33553 65536 42 2048 4 3 6 18 23
+33553 65536 42 2048 5 2 3 18 23
+33553 65536 42 2048 5 2 6 18 23
+full19 groups 18 tested 698 pass 0
+full19 groups 18 tested 698 pass 0
+full19 groups 18 tested 698 pass 0
+full19 groups 18 tested 698 pass 0
+full19 groups 18 tested 698 pass 0
+full19 groups 18 tested 698 pass 0
+full19 groups 18 tested 703 pass 0
+full19 groups 18 tested 703 pass 0
+full19 groups 18 tested 703 pass 0
+full19 groups 18 tested 703 pass 0
+full19 groups 18 tested 703 pass 0
+full19 groups 18 tested 703 pass 0
+c 3 models 2168 parametercases 12 F4 12 active 12 Brent 12 lift 12 survivors 0
+TARGET 1 42 : 12
+18 18 0 : 12
+same-point-two-rights [((0, False), 216), ((1, False), 972), ((2, False), 1566), ((3, False), 864), ((4, True), 126)] pass 126 first [(0, 2, 2, 0), (0, 2, 2, 2), (0, 2, 3, 0), (0, 2, 3, 1), (0, 2, 3, 2)]
+normal key [((8, True), 126)] pass 126
+model 7 7 0 0 B 23 groups 543807 W0 101 target 10
+lowspaces 21 first3 2177280 forms 4749696 tested 210312 pass 108
+model 3 5 0 0 B 23 groups 460671 W0 101 target 10
+lowspaces 9 first3 746496 forms 1635264 tested 51624 pass 0
+model 3 5 0 2 B 22 skipped
+model 3 7 0 0 B 23 groups 439743 W0 101 target 10
+lowspaces 9 first3 746496 forms 1623168 tested 40920 pass 0
+model 3 5 4 0 B 22 skipped
+model 3 5 4 2 B 21 skipped
+model 3 7 4 0 B 22 skipped
+P 67971 Q 524696 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 67611 Q 524696 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 67779 Q 524528 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 65923 Q 525232 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 67635 Q 524528 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 65587 Q 525232 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 65734 Q 526552 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 66438 Q 524696 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 65566 Q 526552 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 66078 Q 524696 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 66246 Q 524528 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 66102 Q 524528 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 67992 Q 524675 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 65776 Q 526531 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 66480 Q 524675 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 65944 Q 526363 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 67824 Q 524339 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 66480 Q 524339 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 67611 Q 524675 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 65587 Q 526531 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 66099 Q 524675 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 65923 Q 526363 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 67779 Q 524339 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 66435 Q 524339 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 67800 Q 524486 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 65944 Q 525190 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 66288 Q 524486 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 67800 Q 524318 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 66456 Q 524318 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 65776 Q 524854 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 67614 Q 524486 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 65566 Q 525190 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 66102 Q 524486 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 67782 Q 524318 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 66438 Q 524318 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 65734 Q 524854 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 100738 Q 786832 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 100370 Q 786832 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 100482 Q 786608 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 98690 Q 787376 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 100402 Q 786608 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 98354 Q 787376 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 98438 Q 788624 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 99206 Q 786832 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 98326 Q 788624 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 98838 Q 786832 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 98950 Q 786608 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 98870 Q 786608 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 100752 Q 786818 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 98480 Q 788610 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 99248 Q 786818 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 98704 Q 788498 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 100528 Q 786482 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 99248 Q 786482 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 100370 Q 786818 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 98354 Q 788610 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 98866 Q 786818 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 98690 Q 788498 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 100482 Q 786482 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 99202 Q 786482 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 100496 Q 786566 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 98704 Q 787334 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 98992 Q 786566 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 100496 Q 786454 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 99216 Q 786454 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 98480 Q 786998 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 100374 Q 786566 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 98326 Q 787334 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 98870 Q 786566 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 100486 Q 786454 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 99206 Q 786454 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 98438 Q 786998 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197314 Q 1573072 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197138 Q 1573072 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197250 Q 1573016 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 196802 Q 1573592 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 197146 Q 1573016 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 196634 Q 1573592 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 196739 Q 1573520 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 197315 Q 1573072 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 196627 Q 1573520 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 197139 Q 1573072 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 197251 Q 1573016 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197147 Q 1573016 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197328 Q 1573058 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 196760 Q 1573506 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 197336 Q 1573058 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 196816 Q 1573394 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197272 Q 1572890 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 197336 Q 1572890 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 197138 Q 1573058 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 196634 Q 1573506 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 197146 Q 1573058 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 196802 Q 1573394 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197250 Q 1572890 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 197314 Q 1572890 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 197264 Q 1572995 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 196816 Q 1573571 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 197272 Q 1572995 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197264 Q 1572883 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 197328 Q 1572883 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 196760 Q 1573403 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197139 Q 1572995 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 196627 Q 1573571 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 197147 Q 1572995 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+P 197251 Q 1572883 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 1 3 3 3 3 2 0
+P 197315 Q 1572883 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 1 3 3 2 3 0
+P 196739 Q 1573403 groups 10 nonzero 9 tested 1 pass 1
+point minimum 117 caps 25 local lists 3 3 2 1 3 3 0
+lift cases 108 pass 108 point pass 0
+Modelle 1495 Brent-voll 564
+25 1
+26 10
+27 8
+28 11
+29 25
+30 32
+31 23
+32 43
+33 45
+34 38
+35 94
+36 135
+37 259
+38 158
+39 36
+40 6
+41 7
+42 564
+T 17 1152 65825 131072 B 23 Y 23 l 18 ok 011
+T 17 1152 65825 131328 B 23 Y 23 l 18 ok 011
+T 17 1152 65830 131072 B 23 Y 23 l 18 ok 011
+T 17 1155 65825 131072 B 23 Y 23 l 18 ok 011
+T 17 1155 65825 131328 B 23 Y 23 l 18 ok 011
+T 17 1280 66082 131072 B 23 Y 23 l 18 ok 011
+T 19 1153 65826 131072 B 23 Y 23 l 18 ok 011
+T 19 1153 65826 131329 B 23 Y 23 l 18 ok 011
+T 19 1280 66081 131586 B 23 Y 23 l 18 ok 011
+T 19 1287 66081 131586 B 23 Y 23 l 18 ok 011
+T 19 17825 67718 131072 B 23 Y 23 l 18 ok 001
+T 19 17830 67713 131072 B 23 Y 23 l 18 ok 001
+T 20 17825 67713 131072 B 23 Y 23 l 18 ok 001
+T 21 1152 65825 131072 B 23 Y 23 l 18 ok 011
+T 21 1152 65825 131332 B 23 Y 23 l 18 ok 011
+T 21 1159 65825 131072 B 23 Y 23 l 18 ok 011
+T 21 1159 65825 131332 B 23 Y 23 l 18 ok 011
+T 21 1281 66082 131072 B 23 Y 23 l 18 ok 011
+T 23 1152 65830 131329 B 23 Y 23 l 18 ok 011
+T 27 34593 67842 131072 B 23 Y 23 l 18 ok 001
+T 80 1088 65536 8224 B 24 Y 24 l 17 ok 111
+T 80 1088 65536 8288 B 24 Y 24 l 17 ok 111
+T 80 1088 65536 8352 B 24 Y 24 l 17 ok 111
+T 80 1088 65536 16544 B 24 Y 24 l 17 ok 111
+T 80 1088 65600 8224 B 24 Y 24 l 17 ok 111
+T 80 1088 65600 8288 B 24 Y 24 l 17 ok 111
+T 80 1088 65600 8352 B 24 Y 24 l 17 ok 111
+T 80 1088 65600 16544 B 24 Y 24 l 17 ok 111
+T 81 1024 8226 131072 B 24 Y 24 l 18 ok 111
+T 81 1024 8290 131072 B 23 Y 23 l 18 ok 111
+T 81 1024 8290 131136 B 23 Y 23 l 18 ok 111
+T 81 1024 8291 131072 B 23 Y 23 l 18 ok 111
+T 81 1024 8291 131137 B 23 Y 23 l 18 ok 111
+T 81 1024 8352 131072 B 23 Y 23 l 18 ok 111
+T 81 1024 8352 131202 B 23 Y 23 l 18 ok 111
+T 81 1024 8354 131072 B 23 Y 23 l 18 ok 111
+T 81 1024 8354 131200 B 23 Y 23 l 18 ok 111
+T 81 1024 16548 131072 B 23 Y 23 l 18 ok 111
+T 81 1024 16548 131200 B 23 Y 23 l 18 ok 111
+T 81 1024 16550 131072 B 23 Y 23 l 18 ok 111
+T 81 1024 16550 131202 B 23 Y 23 l 18 ok 111
+T 81 1024 65536 8224 B 24 Y 24 l 17 ok 111
+T 81 1024 65536 8288 B 24 Y 24 l 17 ok 111
+T 81 1024 65536 8352 B 24 Y 24 l 17 ok 111
+T 81 1024 65536 16544 B 24 Y 24 l 17 ok 111
+T 81 1024 65601 8224 B 24 Y 24 l 17 ok 111
+T 81 1024 65601 8288 B 24 Y 24 l 17 ok 111
+T 81 1024 65601 8352 B 24 Y 24 l 17 ok 111
+T 81 1024 65601 16544 B 24 Y 24 l 17 ok 111
+T 83 1152 65536 16416 B 23 Y 23 l 18 ok 111
+T 83 1152 65536 16672 B 23 Y 23 l 18 ok 111
+T 83 1152 65536 33056 B 23 Y 23 l 18 ok 111
+T 83 1152 65664 16416 B 23 Y 23 l 18 ok 111
+T 83 1152 65664 16544 B 23 Y 23 l 18 ok 111
+T 83 1152 65664 16672 B 23 Y 23 l 18 ok 111
+T 83 1152 65664 33056 B 23 Y 23 l 18 ok 111
+T 83 1152 65827 131072 B 23 Y 23 l 18 ok 011
+T 83 1152 65830 131072 B 23 Y 23 l 18 ok 011
+T 86 1472 65606 16544 B 23 Y 23 l 18 ok 111
+T 87 1408 65536 16544 B 23 Y 23 l 18 ok 111
+T 87 1408 65607 16544 B 23 Y 23 l 18 ok 111
+T 145 1024 16420 131072 B 23 Y 23 l 18 ok 111
+T 145 1024 65536 16416 B 23 Y 23 l 17 ok 111
+T 145 1024 65536 16544 B 23 Y 23 l 17 ok 111
+T 145 1024 65536 16672 B 23 Y 23 l 17 ok 111
+T 145 1024 65536 33056 B 23 Y 23 l 17 ok 111
+T 145 1024 65665 16416 B 23 Y 23 l 17 ok 111
+T 145 1024 65665 16544 B 23 Y 23 l 17 ok 111
+T 145 1024 65665 16672 B 23 Y 23 l 17 ok 111
+T 145 1024 65665 33056 B 23 Y 23 l 17 ok 111
+T 145 1153 65536 16416 B 23 Y 23 l 17 ok 111
+T 145 1153 65536 16544 B 23 Y 23 l 17 ok 111
+T 145 1153 65536 16672 B 23 Y 23 l 17 ok 111
+T 145 1153 65536 33056 B 23 Y 23 l 17 ok 111
+T 145 1153 65665 16416 B 23 Y 23 l 17 ok 111
+T 145 1153 65665 16544 B 23 Y 23 l 17 ok 111
+T 145 1153 65665 16672 B 23 Y 23 l 17 ok 111
+T 145 1153 65665 33056 B 23 Y 23 l 17 ok 111
+T 145 1216 65601 16544 B 23 Y 23 l 18 ok 111
+T 146 1024 16417 131072 B 23 Y 23 l 18 ok 111
+T 146 1024 16421 131073 B 23 Y 23 l 18 ok 111
+T 146 1024 16545 131072 B 23 Y 23 l 18 ok 111
+T 146 1024 16549 131201 B 23 Y 23 l 18 ok 111
+T 146 1024 16673 131072 B 23 Y 23 l 18 ok 111
+T 146 1024 16677 131329 B 23 Y 23 l 18 ok 111
+T 146 1024 33057 131072 B 23 Y 23 l 18 ok 111
+T 146 1024 33065 131329 B 23 Y 23 l 18 ok 111
+T 147 1025 16420 131072 B 23 Y 23 l 18 ok 111
+T 147 1088 65536 16544 B 23 Y 23 l 18 ok 111
+T 147 1088 65600 16544 B 23 Y 23 l 18 ok 111
+T 147 1088 65667 16416 B 23 Y 23 l 18 ok 111
+T 147 1088 65667 16544 B 23 Y 23 l 18 ok 111
+T 147 1088 65667 16672 B 23 Y 23 l 18 ok 111
+T 147 1088 65667 33056 B 23 Y 23 l 18 ok 111
+T 147 1088 65699 131072 B 24 Y 24 l 18 ok 011
+T 150 1280 65825 131072 B 23 Y 23 l 18 ok 011
+T 150 1280 66081 131072 B 23 Y 23 l 18 ok 011
+T 208 1216 65536 8288 B 24 Y 24 l 17 ok 111
+T 208 1216 65728 8288 B 24 Y 24 l 17 ok 111
+T 209 1152 65601 16544 B 23 Y 23 l 18 ok 111
+T 210 1088 65600 16544 B 23 Y 23 l 18 ok 111
+T 210 1088 65666 16416 B 23 Y 23 l 18 ok 111
+T 210 1088 65666 16544 B 23 Y 23 l 18 ok 111
+T 210 1088 65666 16672 B 23 Y 23 l 18 ok 111
+T 210 1088 65666 33056 B 23 Y 23 l 18 ok 111
+T 211 1024 8290 131072 B 23 Y 23 l 18 ok 111
+T 211 1024 8290 131136 B 23 Y 23 l 18 ok 111
+T 211 1024 8291 131072 B 23 Y 23 l 18 ok 111
+T 211 1024 8291 131137 B 23 Y 23 l 18 ok 111
+T 211 1024 65536 8288 B 24 Y 24 l 17 ok 111
+T 211 1024 65731 8288 B 24 Y 24 l 17 ok 111
+T 273 1152 65825 131072 B 23 Y 23 l 18 ok 011
+T 273 1159 65825 131072 B 23 Y 23 l 18 ok 011
+T 278 1152 65825 131072 B 23 Y 23 l 18 ok 011
+T 278 1152 65831 131073 B 23 Y 23 l 18 ok 011
+T 401 1024 65536 16544 B 23 Y 23 l 17 ok 111
+T 401 1024 65921 16544 B 23 Y 23 l 17 ok 111
+T 401 1409 65536 16544 B 23 Y 23 l 17 ok 111
+T 401 1409 65921 16544 B 23 Y 23 l 17 ok 111
+T 401 1472 65601 16544 B 23 Y 23 l 18 ok 111
+T 402 1280 65699 131329 B 23 Y 23 l 18 ok 011
+T 404 1152 65701 131329 B 23 Y 23 l 18 ok 011
+T 404 1152 65825 131072 B 23 Y 23 l 18 ok 011
+T 406 1024 16545 131072 B 23 Y 23 l 18 ok 111
+T 406 1024 16549 131201 B 23 Y 23 l 18 ok 111
+T 407 1088 65536 16544 B 23 Y 23 l 18 ok 111
+T 407 1088 65600 16544 B 23 Y 23 l 18 ok 111
+T 407 1088 65699 131332 B 23 Y 23 l 18 ok 011
+T 407 1088 65703 131328 B 23 Y 23 l 18 ok 011
+T 407 1088 65927 16544 B 23 Y 23 l 18 ok 111
+T 470 1088 65536 16544 B 23 Y 23 l 18 ok 111
+T 798 1152 65839 131585 B 23 Y 23 l 18 ok 011
+T 4113 1024 65536 8352 B 24 Y 24 l 17 ok 111
+T 4113 1024 65536 8416 B 24 Y 24 l 17 ok 111
+T 4113 1088 65536 8352 B 24 Y 24 l 17 ok 111
+T 4113 1088 65536 8416 B 24 Y 24 l 17 ok 111
+T 4113 5121 65536 8352 B 24 Y 24 l 17 ok 111
+T 4113 5121 65536 8416 B 24 Y 24 l 17 ok 111
+T 4113 5184 65536 8352 B 24 Y 24 l 17 ok 111
+T 4113 5184 65536 8416 B 24 Y 24 l 17 ok 111
+T 4113 9344 65536 16672 B 23 Y 23 l 18 ok 111
+T 4113 9344 65536 16736 B 23 Y 23 l 18 ok 111
+T 4113 9410 65536 16672 B 23 Y 23 l 18 ok 111
+T 4113 9410 65536 16736 B 23 Y 23 l 18 ok 111
+T 4176 1024 8226 131072 B 23 Y 23 l 18 ok 111
+T 4176 5121 8226 131072 B 23 Y 23 l 18 ok 111
+T 4176 5121 65601 8224 B 24 Y 24 l 17 ok 111
+T 4176 5121 65601 8288 B 24 Y 24 l 17 ok 111
+T 4176 5184 65536 8224 B 24 Y 24 l 17 ok 111
+T 4176 5184 65536 8288 B 24 Y 24 l 17 ok 111
+T 4177 1024 8226 131072 B 23 Y 23 l 18 ok 111
+T 4177 1024 65536 8224 B 24 Y 24 l 17 ok 111
+T 4177 1024 65536 8288 B 24 Y 24 l 17 ok 111
+T 4177 1088 65600 8224 B 24 Y 24 l 17 ok 111
+T 4177 1088 65600 8288 B 24 Y 24 l 17 ok 111
+T 4177 5120 8226 131072 B 23 Y 23 l 18 ok 111
+T 4179 9344 65536 16416 B 23 Y 23 l 18 ok 111
+T 4179 9344 65536 16480 B 23 Y 23 l 18 ok 111
+T 4179 9410 65602 16416 B 23 Y 23 l 18 ok 111
+T 4179 9410 65602 16480 B 23 Y 23 l 18 ok 111
+T 4240 5248 65536 8352 B 23 Y 23 l 17 ok 111
+T 4240 5313 65665 8352 B 23 Y 23 l 17 ok 111
+T 4241 1024 65536 8352 B 23 Y 23 l 17 ok 111
+T 4241 1088 65664 8352 B 23 Y 23 l 17 ok 111
+T 4241 1152 65664 8352 B 23 Y 23 l 18 ok 111
+T 4241 1216 65536 8352 B 23 Y 23 l 18 ok 111
+T 4241 5249 65536 8352 B 23 Y 23 l 17 ok 111
+T 4241 5312 65664 8352 B 23 Y 23 l 17 ok 111
+T 4242 1024 65536 8352 B 23 Y 23 l 17 ok 111
+T 4242 1088 65667 8352 B 23 Y 23 l 17 ok 111
+T 4243 1024 65536 8352 B 23 Y 23 l 17 ok 111
+T 4243 1088 65666 8352 B 23 Y 23 l 17 ok 111
+T 4243 5121 65666 8352 B 23 Y 23 l 18 ok 111
+T 4243 5184 65536 8352 B 23 Y 23 l 18 ok 111
+T 4243 5251 65536 8352 B 23 Y 23 l 17 ok 111
+T 4243 5314 65666 8352 B 23 Y 23 l 17 ok 111
+T 4304 5249 65729 8224 B 23 Y 23 l 17 ok 111
+T 4304 5312 65536 8224 B 23 Y 23 l 17 ok 111
+T 4305 1024 65536 8224 B 23 Y 23 l 17 ok 111
+T 4305 1088 65728 8224 B 23 Y 23 l 17 ok 111
+T 4305 1152 65536 8224 B 23 Y 23 l 18 ok 111
+T 4305 1216 65728 8224 B 23 Y 23 l 18 ok 111
+T 4305 5248 65728 8224 B 23 Y 23 l 17 ok 111
+T 4305 5313 65536 8224 B 23 Y 23 l 17 ok 111
+T 4306 1024 8226 131072 B 23 Y 23 l 18 ok 111
+T 4306 1024 65536 8224 B 23 Y 23 l 17 ok 111
+T 4306 1088 65731 8224 B 23 Y 23 l 17 ok 111
+T 4306 5121 8226 131072 B 23 Y 23 l 18 ok 111
+T 4306 5121 65731 8224 B 23 Y 23 l 18 ok 111
+T 4306 5184 65536 8224 B 23 Y 23 l 18 ok 111
+T 4306 5251 65731 8224 B 23 Y 23 l 17 ok 111
+T 4306 5314 65536 8224 B 23 Y 23 l 17 ok 111
+T 4307 1024 8226 131072 B 23 Y 23 l 18 ok 111
+T 4307 1024 65536 8224 B 23 Y 23 l 17 ok 111
+T 4307 1088 65730 8224 B 23 Y 23 l 17 ok 111
+T 4307 5120 8226 131072 B 23 Y 23 l 18 ok 111
+T 8209 1024 65536 16672 B 23 Y 23 l 17 ok 111
+T 8209 1024 65536 16800 B 23 Y 23 l 17 ok 111
+T 8209 9217 65536 16672 B 23 Y 23 l 17 ok 111
+T 8209 9217 65536 16800 B 23 Y 23 l 17 ok 111
+T 8210 1024 65536 96 B 24 Y 24 l 17 ok 111
+T 8210 1024 65536 8288 B 24 Y 24 l 17 ok 111
+T 8210 1024 65536 16480 B 24 Y 24 l 17 ok 111
+T 8210 1088 65536 16672 B 23 Y 23 l 18 ok 111
+T 8210 1088 65536 16800 B 23 Y 23 l 18 ok 111
+T 8210 1152 65536 96 B 24 Y 24 l 17 ok 111
+T 8210 1152 65536 8288 B 24 Y 24 l 17 ok 111
+T 8210 1152 65536 16480 B 24 Y 24 l 17 ok 111
+T 8210 1344 65536 16480 B 23 Y 23 l 18 ok 111
+T 8210 1472 65536 16480 B 23 Y 23 l 18 ok 111
+T 8210 9218 65536 96 B 24 Y 24 l 17 ok 111
+T 8210 9218 65536 8288 B 24 Y 24 l 17 ok 111
+T 8210 9218 65536 16480 B 24 Y 24 l 17 ok 111
+T 8210 9283 65536 16672 B 23 Y 23 l 18 ok 111
+T 8210 9283 65536 16800 B 23 Y 23 l 18 ok 111
+T 8210 9344 65536 96 B 24 Y 24 l 17 ok 111
+T 8210 9344 65536 8288 B 24 Y 24 l 17 ok 111
+T 8210 9344 65536 16480 B 24 Y 24 l 17 ok 111
+T 8210 9543 65536 16480 B 23 Y 23 l 18 ok 111
+T 8210 9669 65536 16480 B 23 Y 23 l 18 ok 111
+T 8210 17664 65536 96 B 23 Y 23 l 18 ok 111
+T 8210 17664 65536 16480 B 23 Y 23 l 18 ok 111
+T 8210 17664 65536 32864 B 23 Y 23 l 18 ok 111
+T 8210 17796 65536 96 B 23 Y 23 l 18 ok 111
+T 8210 17796 65536 16480 B 23 Y 23 l 18 ok 111
+T 8210 17796 65536 32864 B 23 Y 23 l 18 ok 111
+T 8211 1152 65537 16672 B 23 Y 23 l 17 ok 111
+T 8211 1152 65537 16800 B 23 Y 23 l 17 ok 111
+T 8211 9345 65537 16672 B 23 Y 23 l 17 ok 111
+T 8211 9345 65537 16800 B 23 Y 23 l 17 ok 111
+T 8272 9280 65536 96 B 23 Y 23 l 17 ok 111
+T 8272 9280 65536 8224 B 23 Y 23 l 17 ok 111
+T 8272 9280 65536 8352 B 23 Y 23 l 17 ok 111
+T 8272 9280 65536 16416 B 23 Y 23 l 17 ok 111
+T 8272 9280 65536 16480 B 23 Y 23 l 17 ok 111
+T 8272 9280 65536 16672 B 23 Y 23 l 17 ok 111
+T 8272 9410 65602 96 B 23 Y 23 l 17 ok 111
+T 8272 9410 65602 8224 B 23 Y 23 l 17 ok 111
+T 8272 9410 65602 8352 B 23 Y 23 l 17 ok 111
+T 8272 9410 65602 16416 B 23 Y 23 l 17 ok 111
+T 8272 9410 65602 16480 B 23 Y 23 l 17 ok 111
+T 8272 9410 65602 16672 B 23 Y 23 l 17 ok 111
+T 8273 1024 8226 131072 B 23 Y 23 l 18 ok 111
+T 8273 1024 16420 131072 B 23 Y 23 l 18 ok 111
+T 8273 1024 65536 96 B 23 Y 23 l 17 ok 111
+T 8273 1024 65536 8224 B 23 Y 23 l 17 ok 111
+T 8273 1024 65536 8352 B 23 Y 23 l 17 ok 111
+T 8273 1024 65536 16416 B 23 Y 23 l 17 ok 111
+T 8273 1024 65536 16480 B 23 Y 23 l 17 ok 111
+T 8273 1024 65536 16672 B 23 Y 23 l 17 ok 111
+T 8273 1152 65603 96 B 23 Y 23 l 17 ok 111
+T 8273 1152 65603 8224 B 23 Y 23 l 17 ok 111
+T 8273 1152 65603 8352 B 23 Y 23 l 17 ok 111
+T 8273 1152 65603 16416 B 23 Y 23 l 17 ok 111
+T 8273 1152 65603 16480 B 23 Y 23 l 17 ok 111
+T 8273 1152 65603 16672 B 23 Y 23 l 17 ok 111
+T 8273 9216 8226 131072 B 23 Y 23 l 18 ok 111
+T 8273 9216 16420 131072 B 23 Y 23 l 18 ok 111
+T 8274 1024 65536 96 B 23 Y 23 l 17 ok 111
+T 8274 1024 65536 8224 B 23 Y 23 l 17 ok 111
+T 8274 1024 65536 8352 B 23 Y 23 l 17 ok 111
+T 8274 1024 65536 16416 B 23 Y 23 l 17 ok 111
+T 8274 1024 65536 16480 B 23 Y 23 l 17 ok 111
+T 8274 1024 65536 16672 B 23 Y 23 l 17 ok 111
+T 8274 1088 65600 96 B 23 Y 23 l 18 ok 111
+T 8274 1088 65600 8224 B 23 Y 23 l 18 ok 111
+T 8274 1088 65600 8352 B 23 Y 23 l 18 ok 111
+T 8274 1088 65600 16416 B 23 Y 23 l 18 ok 111
+T 8274 1088 65600 16480 B 23 Y 23 l 18 ok 111
+T 8274 1088 65600 16672 B 23 Y 23 l 18 ok 111
+T 8274 1152 65600 96 B 23 Y 23 l 17 ok 111
+T 8274 1152 65600 8224 B 23 Y 23 l 17 ok 111
+T 8274 1152 65600 8352 B 23 Y 23 l 17 ok 111
+T 8274 1152 65600 16416 B 23 Y 23 l 17 ok 111
+T 8274 1152 65600 16480 B 23 Y 23 l 17 ok 111
+T 8274 1152 65600 16672 B 23 Y 23 l 17 ok 111
+T 8274 1216 65536 96 B 23 Y 23 l 18 ok 111
+T 8274 1216 65536 16480 B 23 Y 23 l 18 ok 111
+T 8274 9282 65536 96 B 23 Y 23 l 17 ok 111
+T 8274 9282 65536 8224 B 23 Y 23 l 17 ok 111
+T 8274 9282 65536 8352 B 23 Y 23 l 17 ok 111
+T 8274 9282 65536 16416 B 23 Y 23 l 17 ok 111
+T 8274 9282 65536 16480 B 23 Y 23 l 17 ok 111
+T 8274 9282 65536 16672 B 23 Y 23 l 17 ok 111
+T 8274 9408 65600 96 B 23 Y 23 l 17 ok 111
+T 8274 9408 65600 8224 B 23 Y 23 l 17 ok 111
+T 8274 9408 65600 8352 B 23 Y 23 l 17 ok 111
+T 8274 9408 65600 16416 B 23 Y 23 l 17 ok 111
+T 8274 9408 65600 16480 B 23 Y 23 l 17 ok 111
+T 8274 9408 65600 16672 B 23 Y 23 l 17 ok 111
+T 8275 1024 8226 131072 B 23 Y 23 l 18 ok 111
+T 8275 1024 16420 131072 B 23 Y 23 l 18 ok 111
+T 8275 1024 65536 96 B 23 Y 23 l 17 ok 111
+T 8275 1024 65536 8224 B 23 Y 23 l 17 ok 111
+T 8275 1024 65536 8352 B 23 Y 23 l 17 ok 111
+T 8275 1024 65536 16416 B 23 Y 23 l 17 ok 111
+T 8275 1024 65536 16480 B 23 Y 23 l 17 ok 111
+T 8275 1024 65536 16672 B 23 Y 23 l 17 ok 111
+T 8275 1152 65601 96 B 23 Y 23 l 17 ok 111
+T 8275 1152 65601 8224 B 23 Y 23 l 17 ok 111
+T 8275 1152 65601 8352 B 23 Y 23 l 17 ok 111
+T 8275 1152 65601 16416 B 23 Y 23 l 17 ok 111
+T 8275 1152 65601 16480 B 23 Y 23 l 17 ok 111
+T 8275 1152 65601 16672 B 23 Y 23 l 17 ok 111
+T 8275 9218 8226 131072 B 23 Y 23 l 18 ok 111
+T 8275 9218 16420 131072 B 23 Y 23 l 18 ok 111
+T 8275 9218 65601 96 B 23 Y 23 l 18 ok 111
+T 8275 9218 65601 8224 B 23 Y 23 l 18 ok 111
+T 8275 9218 65601 8352 B 23 Y 23 l 18 ok 111
+T 8275 9218 65601 16416 B 23 Y 23 l 18 ok 111
+T 8275 9218 65601 16480 B 23 Y 23 l 18 ok 111
+T 8275 9218 65601 16672 B 23 Y 23 l 18 ok 111
+T 8275 9283 65536 96 B 23 Y 23 l 17 ok 111
+T 8275 9283 65536 8224 B 23 Y 23 l 17 ok 111
+T 8275 9283 65536 8352 B 23 Y 23 l 17 ok 111
+T 8275 9283 65536 16416 B 23 Y 23 l 17 ok 111
+T 8275 9283 65536 16480 B 23 Y 23 l 17 ok 111
+T 8275 9283 65536 16672 B 23 Y 23 l 17 ok 111
+T 8275 9344 65536 96 B 23 Y 23 l 18 ok 111
+T 8275 9344 65536 8224 B 23 Y 23 l 18 ok 111
+T 8275 9344 65536 8352 B 23 Y 23 l 18 ok 111
+T 8275 9344 65536 16416 B 23 Y 23 l 18 ok 111
+T 8275 9344 65536 16480 B 23 Y 23 l 18 ok 111
+T 8275 9344 65536 16672 B 23 Y 23 l 18 ok 111
+T 8275 9409 65601 96 B 23 Y 23 l 17 ok 111
+T 8275 9409 65601 8224 B 23 Y 23 l 17 ok 111
+T 8275 9409 65601 8352 B 23 Y 23 l 17 ok 111
+T 8275 9409 65601 16416 B 23 Y 23 l 17 ok 111
+T 8275 9409 65601 16480 B 23 Y 23 l 17 ok 111
+T 8275 9409 65601 16672 B 23 Y 23 l 17 ok 111
+T 8336 9218 65666 96 B 24 Y 24 l 17 ok 111
+T 8336 9218 65666 8288 B 24 Y 24 l 17 ok 111
+T 8336 9218 65666 16480 B 24 Y 24 l 17 ok 111
+T 8336 9283 65731 16480 B 23 Y 23 l 18 ok 111
+T 8336 9344 65536 96 B 24 Y 24 l 17 ok 111
+T 8336 9344 65536 8288 B 24 Y 24 l 17 ok 111
+T 8336 9344 65536 16480 B 24 Y 24 l 17 ok 111
+T 8336 9409 65601 16416 B 23 Y 23 l 18 ok 111
+T 8336 9409 65601 16480 B 23 Y 23 l 18 ok 111
+T 8336 9409 65601 16544 B 23 Y 23 l 18 ok 111
+T 8337 1024 16420 131072 B 23 Y 23 l 18 ok 111
+T 8337 1024 65536 16416 B 23 Y 23 l 17 ok 111
+T 8337 1024 65536 16544 B 23 Y 23 l 17 ok 111
+T 8337 1088 65699 131072 B 23 Y 23 l 18 ok 011
+T 8337 9282 65699 131072 B 23 Y 23 l 18 ok 011
+T 8337 9345 65536 16416 B 23 Y 23 l 17 ok 111
+T 8337 9345 65536 16544 B 23 Y 23 l 17 ok 111
+T 8338 1024 65536 96 B 24 Y 24 l 17 ok 111
+T 8338 1024 65536 8288 B 24 Y 24 l 17 ok 111
+T 8338 1024 65536 16480 B 24 Y 24 l 17 ok 111
+T 8338 1088 65600 16416 B 23 Y 23 l 18 ok 111
+T 8338 1088 65600 16480 B 23 Y 23 l 18 ok 111
+T 8338 1088 65600 16544 B 23 Y 23 l 18 ok 111
+T 8338 1152 65664 96 B 24 Y 24 l 17 ok 111
+T 8338 1152 65664 8288 B 24 Y 24 l 17 ok 111
+T 8338 1152 65664 16480 B 24 Y 24 l 17 ok 111
+T 8338 1216 65728 16480 B 23 Y 23 l 18 ok 111
+T 8339 1088 65697 131072 B 23 Y 23 l 18 ok 011
+T 8339 1152 65665 16416 B 23 Y 23 l 17 ok 111
+T 8339 1152 65665 16544 B 23 Y 23 l 17 ok 111
+T 8339 9217 16420 131072 B 23 Y 23 l 18 ok 111
+T 8339 9217 65665 16416 B 23 Y 23 l 17 ok 111
+T 8339 9217 65665 16544 B 23 Y 23 l 17 ok 111
+T 8339 9280 65697 131072 B 23 Y 23 l 18 ok 011
+T 8342 17664 65536 96 B 23 Y 23 l 18 ok 111
+T 8342 17664 65536 16480 B 23 Y 23 l 18 ok 111
+T 8342 17664 65536 32864 B 23 Y 23 l 18 ok 111
+T 8342 17796 65668 96 B 23 Y 23 l 18 ok 111
+T 8342 17796 65668 16480 B 23 Y 23 l 18 ok 111
+T 8342 17796 65668 32864 B 23 Y 23 l 18 ok 111
+T 8400 9282 65730 96 B 23 Y 23 l 17 ok 111
+T 8400 9408 65536 96 B 23 Y 23 l 17 ok 111
+T 8401 1024 65536 96 B 23 Y 23 l 17 ok 111
+T 8401 1152 65731 96 B 23 Y 23 l 17 ok 111
+T 8401 9218 65731 96 B 23 Y 23 l 18 ok 111
+T 8401 9283 65731 96 B 23 Y 23 l 17 ok 111
+T 8401 9344 65536 96 B 23 Y 23 l 18 ok 111
+T 8401 9409 65536 96 B 23 Y 23 l 17 ok 111
+T 8402 1024 65536 96 B 23 Y 23 l 17 ok 111
+T 8402 1088 65536 96 B 23 Y 23 l 18 ok 111
+T 8402 1088 65536 8224 B 23 Y 23 l 18 ok 111
+T 8402 1088 65536 8352 B 23 Y 23 l 18 ok 111
+T 8402 1088 65536 16416 B 23 Y 23 l 18 ok 111
+T 8402 1088 65536 16672 B 23 Y 23 l 18 ok 111
+T 8402 1152 65728 96 B 23 Y 23 l 17 ok 111
+T 8402 1216 65728 96 B 23 Y 23 l 18 ok 111
+T 8402 9280 65728 96 B 23 Y 23 l 17 ok 111
+T 8402 9410 65536 96 B 23 Y 23 l 17 ok 111
+T 8403 1024 65536 96 B 23 Y 23 l 17 ok 111
+T 8403 1152 65729 96 B 23 Y 23 l 17 ok 111
+T 8465 1024 65536 16672 B 23 Y 23 l 17 ok 111
+T 8465 9473 65536 16672 B 23 Y 23 l 17 ok 111
+T 8467 1152 65793 16672 B 23 Y 23 l 17 ok 111
+T 8467 9601 65793 16672 B 23 Y 23 l 17 ok 111
+T 8593 1024 16420 131072 B 23 Y 23 l 18 ok 111
+T 8593 1024 65536 16416 B 23 Y 23 l 17 ok 111
+T 8593 9601 65536 16416 B 23 Y 23 l 17 ok 111
+T 8595 1152 65921 16416 B 23 Y 23 l 17 ok 111
+T 8595 9473 65921 16416 B 23 Y 23 l 17 ok 111
+T 8599 9217 16420 131072 B 23 Y 23 l 18 ok 111
+T 8656 9538 65986 16480 B 23 Y 23 l 17 ok 111
+T 8656 9664 65536 16480 B 23 Y 23 l 17 ok 111
+T 8658 1024 65536 16480 B 23 Y 23 l 17 ok 111
+T 8658 1152 65984 16480 B 23 Y 23 l 17 ok 111
+T 8658 1344 65536 16480 B 23 Y 23 l 18 ok 111
+T 8658 1472 65984 16480 B 23 Y 23 l 18 ok 111
+T 8658 9536 65984 16480 B 23 Y 23 l 17 ok 111
+T 8658 9666 65536 16480 B 23 Y 23 l 17 ok 111
+T 8661 1024 65536 16480 B 23 Y 23 l 17 ok 111
+T 8661 1152 65991 16480 B 23 Y 23 l 17 ok 111
+T 8661 9218 65991 16480 B 23 Y 23 l 18 ok 111
+T 8661 9344 65536 16480 B 23 Y 23 l 18 ok 111
+T 8661 9543 65991 16480 B 23 Y 23 l 17 ok 111
+T 8661 9669 65536 16480 B 23 Y 23 l 17 ok 111
+T 8663 1024 65536 16480 B 23 Y 23 l 17 ok 111
+T 8663 1152 65989 16480 B 23 Y 23 l 17 ok 111
+T 16401 1024 65536 160 B 23 Y 23 l 17 ok 111
+T 16401 1024 65536 16544 B 23 Y 23 l 17 ok 111
+T 16401 1024 65536 32928 B 23 Y 23 l 17 ok 111
+T 16401 17409 65536 160 B 23 Y 23 l 17 ok 111
+T 16401 17409 65536 16544 B 23 Y 23 l 17 ok 111
+T 16401 17409 65536 32928 B 23 Y 23 l 17 ok 111
+T 16404 1088 65536 160 B 23 Y 23 l 18 ok 111
+T 16404 1088 65536 16544 B 23 Y 23 l 18 ok 111
+T 16404 1088 65536 32928 B 23 Y 23 l 18 ok 111
+T 16404 9344 65536 16480 B 23 Y 23 l 18 ok 111
+T 16404 9602 65536 16480 B 23 Y 23 l 18 ok 111
+T 16404 17477 65536 160 B 23 Y 23 l 18 ok 111
+T 16404 17477 65536 16544 B 23 Y 23 l 18 ok 111
+T 16404 17477 65536 32928 B 23 Y 23 l 18 ok 111
+T 16405 1280 65537 160 B 23 Y 23 l 17 ok 111
+T 16405 1280 65537 16544 B 23 Y 23 l 17 ok 111
+T 16405 1280 65537 32928 B 23 Y 23 l 17 ok 111
+T 16405 17665 65537 160 B 23 Y 23 l 17 ok 111
+T 16405 17665 65537 16544 B 23 Y 23 l 17 ok 111
+T 16405 17665 65537 32928 B 23 Y 23 l 17 ok 111
+T 16464 17472 65536 160 B 23 Y 23 l 17 ok 111
+T 16464 17472 65536 16544 B 23 Y 23 l 17 ok 111
+T 16464 17472 65536 32928 B 23 Y 23 l 17 ok 111
+T 16464 17732 65604 160 B 23 Y 23 l 17 ok 111
+T 16464 17732 65604 16544 B 23 Y 23 l 17 ok 111
+T 16464 17732 65604 32928 B 23 Y 23 l 17 ok 111
+T 16465 1024 65536 160 B 23 Y 23 l 17 ok 111
+T 16465 1024 65536 16544 B 23 Y 23 l 17 ok 111
+T 16465 1024 65536 32928 B 23 Y 23 l 17 ok 111
+T 16465 1280 65605 160 B 23 Y 23 l 17 ok 111
+T 16465 1280 65605 16544 B 23 Y 23 l 17 ok 111
+T 16465 1280 65605 32928 B 23 Y 23 l 17 ok 111
+T 16468 1024 65536 160 B 23 Y 23 l 17 ok 111
+T 16468 1024 65536 16544 B 23 Y 23 l 17 ok 111
+T 16468 1024 65536 32928 B 23 Y 23 l 17 ok 111
+T 16468 1088 65600 160 B 23 Y 23 l 18 ok 111
+T 16468 1088 65600 16544 B 23 Y 23 l 18 ok 111
+T 16468 1088 65600 32928 B 23 Y 23 l 18 ok 111
+T 16468 1280 65600 160 B 23 Y 23 l 17 ok 111
+T 16468 1280 65600 16544 B 23 Y 23 l 17 ok 111
+T 16468 1280 65600 32928 B 23 Y 23 l 17 ok 111
+T 16468 17476 65536 160 B 23 Y 23 l 17 ok 111
+T 16468 17476 65536 16544 B 23 Y 23 l 17 ok 111
+T 16468 17476 65536 32928 B 23 Y 23 l 17 ok 111
+T 16468 17728 65600 160 B 23 Y 23 l 17 ok 111
+T 16468 17728 65600 16544 B 23 Y 23 l 17 ok 111
+T 16468 17728 65600 32928 B 23 Y 23 l 17 ok 111
+T 16469 1024 65536 160 B 23 Y 23 l 17 ok 111
+T 16469 1024 65536 16544 B 23 Y 23 l 17 ok 111
+T 16469 1024 65536 32928 B 23 Y 23 l 17 ok 111
+T 16469 1280 65601 160 B 23 Y 23 l 17 ok 111
+T 16469 1280 65601 16544 B 23 Y 23 l 17 ok 111
+T 16469 1280 65601 32928 B 23 Y 23 l 17 ok 111
+T 16469 17412 65601 160 B 23 Y 23 l 18 ok 111
+T 16469 17412 65601 16544 B 23 Y 23 l 18 ok 111
+T 16469 17412 65601 32928 B 23 Y 23 l 18 ok 111
+T 16469 17477 65536 160 B 23 Y 23 l 17 ok 111
+T 16469 17477 65536 16544 B 23 Y 23 l 17 ok 111
+T 16469 17477 65536 32928 B 23 Y 23 l 17 ok 111
+T 16469 17664 65536 160 B 23 Y 23 l 18 ok 111
+T 16469 17664 65536 16544 B 23 Y 23 l 18 ok 111
+T 16469 17664 65536 32928 B 23 Y 23 l 18 ok 111
+T 16469 17729 65601 160 B 23 Y 23 l 17 ok 111
+T 16469 17729 65601 16544 B 23 Y 23 l 17 ok 111
+T 16469 17729 65601 32928 B 23 Y 23 l 17 ok 111
+T 16529 1024 16420 131072 B 23 Y 23 l 18 ok 111
+T 16529 1024 32808 131072 B 23 Y 23 l 18 ok 111
+T 16529 1024 65536 160 B 23 Y 23 l 17 ok 111
+T 16529 1024 65536 16416 B 23 Y 23 l 17 ok 111
+T 16529 1024 65536 16672 B 23 Y 23 l 17 ok 111
+T 16529 1024 65536 32800 B 23 Y 23 l 17 ok 111
+T 16529 1024 65536 32928 B 23 Y 23 l 17 ok 111
+T 16529 1024 65536 33312 B 23 Y 23 l 17 ok 111
+T 16529 17537 65536 160 B 23 Y 23 l 17 ok 111
+T 16529 17537 65536 16416 B 23 Y 23 l 17 ok 111
+T 16529 17537 65536 16672 B 23 Y 23 l 17 ok 111
+T 16529 17537 65536 32800 B 23 Y 23 l 17 ok 111
+T 16529 17537 65536 32928 B 23 Y 23 l 17 ok 111
+T 16529 17537 65536 33312 B 23 Y 23 l 17 ok 111
+T 16531 1088 65703 131072 B 23 Y 23 l 18 ok 011
+T 16531 17409 16420 131072 B 23 Y 23 l 18 ok 111
+T 16531 17409 32808 131072 B 23 Y 23 l 18 ok 111
+T 16531 17472 65703 131072 B 23 Y 23 l 18 ok 011
+T 16533 1152 65697 131072 B 23 Y 23 l 18 ok 011
+T 16533 1280 65665 160 B 23 Y 23 l 17 ok 111
+T 16533 1280 65665 16416 B 23 Y 23 l 17 ok 111
+T 16533 1280 65665 16672 B 23 Y 23 l 17 ok 111
+T 16533 1280 65665 32800 B 23 Y 23 l 17 ok 111
+T 16533 1280 65665 32928 B 23 Y 23 l 17 ok 111
+T 16533 1280 65665 33312 B 23 Y 23 l 17 ok 111
+T 16533 1280 65697 131072 B 23 Y 23 l 18 ok 011
+T 16533 17415 65697 131072 B 23 Y 23 l 18 ok 011
+T 16533 17793 65665 160 B 23 Y 23 l 17 ok 111
+T 16533 17793 65665 16416 B 23 Y 23 l 17 ok 111
+T 16533 17793 65665 16672 B 23 Y 23 l 17 ok 111
+T 16533 17793 65665 32800 B 23 Y 23 l 17 ok 111
+T 16533 17793 65665 32928 B 23 Y 23 l 17 ok 111
+T 16533 17793 65665 33312 B 23 Y 23 l 17 ok 111
+T 16533 17793 65697 131072 B 23 Y 23 l 18 ok 011
+T 16535 1088 65699 131072 B 23 Y 23 l 18 ok 011
+T 16535 17476 65699 131072 B 23 Y 23 l 18 ok 011
+T 16656 17729 65601 160 B 23 Y 23 l 18 ok 111
+T 16656 17729 65601 16544 B 23 Y 23 l 18 ok 111
+T 16656 17729 65601 32928 B 23 Y 23 l 18 ok 111
+T 16657 1024 65536 160 B 23 Y 23 l 17 ok 111
+T 16657 1024 65536 16544 B 23 Y 23 l 17 ok 111
+T 16657 1024 65536 32928 B 23 Y 23 l 17 ok 111
+T 16657 17665 65536 160 B 23 Y 23 l 17 ok 111
+T 16657 17665 65536 16544 B 23 Y 23 l 17 ok 111
+T 16657 17665 65536 32928 B 23 Y 23 l 17 ok 111
+T 16660 1088 65600 160 B 23 Y 23 l 18 ok 111
+T 16660 1088 65600 16544 B 23 Y 23 l 18 ok 111
+T 16660 1088 65600 32928 B 23 Y 23 l 18 ok 111
+T 16661 1152 65825 131072 B 23 Y 23 l 18 ok 011
+T 16661 1280 65793 160 B 23 Y 23 l 17 ok 111
+T 16661 1280 65793 16544 B 23 Y 23 l 17 ok 111
+T 16661 1280 65793 32928 B 23 Y 23 l 17 ok 111
+T 16661 17409 65793 160 B 23 Y 23 l 17 ok 111
+T 16661 17409 65793 16544 B 23 Y 23 l 17 ok 111
+T 16661 17409 65793 32928 B 23 Y 23 l 17 ok 111
+T 16661 17539 65825 131072 B 23 Y 23 l 18 ok 011
+T 16662 9344 65536 16480 B 23 Y 23 l 18 ok 111
+T 16662 9602 65794 16480 B 23 Y 23 l 18 ok 111
+T 16724 1088 65536 160 B 23 Y 23 l 18 ok 111
+T 16724 1088 65536 16544 B 23 Y 23 l 18 ok 111
+T 16724 1088 65536 32928 B 23 Y 23 l 18 ok 111
+T 16785 1024 65536 160 B 23 Y 23 l 17 ok 111
+T 16785 17793 65536 160 B 23 Y 23 l 17 ok 111
+T 16789 1280 65921 160 B 23 Y 23 l 17 ok 111
+T 16789 17537 65921 160 B 23 Y 23 l 17 ok 111
+T 17297 1024 65536 32928 B 23 Y 23 l 17 ok 111
+T 17297 18305 65536 32928 B 23 Y 23 l 17 ok 111
+T 17301 1280 66433 32928 B 23 Y 23 l 17 ok 111
+T 17301 18049 66433 32928 B 23 Y 23 l 17 ok 111
+T 24598 9344 65536 16480 B 23 Y 23 l 18 ok 111
+T 24598 9474 65536 16480 B 23 Y 23 l 18 ok 111
+T 24980 9344 65536 16480 B 23 Y 23 l 18 ok 111
+T 24980 9474 65922 16480 B 23 Y 23 l 18 ok 111
+T 32913 1024 65536 288 B 23 Y 23 l 17 ok 111
+T 32913 1024 65536 33056 B 23 Y 23 l 17 ok 111
+T 32913 33921 65536 288 B 23 Y 23 l 17 ok 111
+T 32913 33921 65536 33056 B 23 Y 23 l 17 ok 111
+T 32921 1536 65665 288 B 23 Y 23 l 17 ok 111
+T 32921 1536 65665 33056 B 23 Y 23 l 17 ok 111
+T 32921 34433 65665 288 B 23 Y 23 l 17 ok 111
+T 32921 34433 65665 33056 B 23 Y 23 l 17 ok 111
+T 33049 1152 65825 131072 B 23 Y 23 l 18 ok 011
+T 33049 33935 65825 131072 B 23 Y 23 l 18 ok 011
+summary 564 513 560 564
+0 17 1 1 : 324
+0 18 1 1 : 189
+0 18 3 0 : 47
+0 18 6 0 : 1
+0 18 7 0 : 3
+1 17 1 1 : 324
+1 18 1 1 : 189
+1 18 3 1 : 47
+1 18 6 0 : 1
+1 18 7 0 : 3
+2 17 1 1 : 324
+2 18 1 1 : 189
+2 18 3 1 : 47
+2 18 6 1 : 1
+2 18 7 1 : 3
+GL 168 6
+keys 564
+orbit 504 4 (16529, 1024, 32808, 131072)
+orbit 504 4 (145, 1024, 16420, 131072)
+orbit 504 4 (16529, 1024, 16420, 131072)
+orbit 504 4 (8337, 1024, 16420, 131072)
+orbit 504 4 (8593, 1024, 16420, 131072)
+orbit 1008 8 (8273, 1024, 16420, 131072)
+orbit 126 1 (81, 1024, 8226, 131072)
+orbit 1008 8 (8273, 1024, 8226, 131072)
+orbit 1008 8 (81, 1024, 8352, 131072)
+orbit 1008 8 (4306, 1024, 8226, 131072)
+orbit 1008 4 (17, 1280, 66082, 131072)
+orbit 1008 4 (17, 1152, 65830, 131072)
+orbit 504 2 (150, 1280, 66081, 131072)
+orbit 1008 4 (150, 1280, 65825, 131072)
+orbit 1008 4 (83, 1152, 65830, 131072)
+orbit 504 2 (33049, 1152, 65825, 131072)
+orbit 504 2 (16533, 1152, 65697, 131072)
+orbit 1008 4 (16535, 1088, 65699, 131072)
+orbit 1008 4 (17, 1152, 65825, 131072)
+orbit 1008 4 (21, 1152, 65825, 131072)
+orbit 504 2 (273, 1152, 65825, 131072)
+orbit 504 2 (16661, 1152, 65825, 131072)
+orbit 504 2 (278, 1152, 65825, 131072)
+orbit 504 2 (16533, 1280, 65697, 131072)
+orbit 1008 4 (8339, 1088, 65697, 131072)
+orbit 252 1 (147, 1088, 65699, 131072)
+orbit 168 1 (27, 34593, 67842, 131072)
+orbit 336 2 (19, 17825, 67718, 131072)
+orbit 168 1 (20, 17825, 67713, 131072)
+orbit 504 24 (32913, 1024, 65536, 288)
+orbit 252 12 (145, 1024, 65536, 33056)
+orbit 1008 48 (145, 1024, 65536, 16416)
+orbit 504 24 (16529, 1024, 65536, 16416)
+orbit 252 12 (16468, 1024, 65536, 32928)
+orbit 504 24 (16468, 1024, 65536, 160)
+orbit 1008 48 (8274, 1024, 65536, 16416)
+orbit 1008 48 (8274, 1024, 65536, 8224)
+orbit 252 12 (83, 1152, 65536, 33056)
+orbit 84 4 (16469, 17664, 65536, 32928)
+orbit 252 12 (81, 1024, 65536, 16544)
+orbit 504 24 (16469, 17664, 65536, 160)
+orbit 504 24 (83, 1152, 65536, 16416)
+orbit 504 24 (83, 1152, 65664, 16416)
+orbit 504 24 (83, 1152, 65664, 16544)
+orbit 1008 48 (81, 1024, 65536, 8224)
+orbit 504 24 (8275, 1024, 65536, 8224)
+orbit 504 24 (8275, 9344, 65536, 8224)
+T 17 1152 65825 131072 B 23 l 18 ok 000
+T 17 1152 65830 131072 B 23 l 18 ok 000
+T 17 1280 66082 131072 B 23 l 18 ok 000
+T 19 17825 67718 131072 B 23 l 18 ok 000
+T 20 17825 67713 131072 B 23 l 18 ok 000
+T 21 1152 65825 131072 B 23 l 18 ok 000
+T 27 34593 67842 131072 B 23 l 18 ok 000
+MIN 1 18 21 3 3 3 3 3 3 3
+T 81 1024 8226 131072 B 24 l 18 ok 100
+MIN 1 18 23 3 4 4 3 3 3 3
+T 81 1024 8352 131072 B 23 l 18 ok 100
+MIN 1 17 24 4 3 3 3 3 4 4
+T 81 1024 65536 8224 B 24 l 17 ok 100
+MIN 1 17 18 3 2 3 3 2 2 3
+T 81 1024 65536 16544 B 24 l 17 ok 100
+MIN 1 18 18 2 3 2 3 2 4 2
+T 83 1152 65536 16416 B 23 l 18 ok 100
+MIN 1 18 15 2 2 2 3 2 2 2
+T 83 1152 65536 33056 B 23 l 18 ok 100
+MIN 1 18 18 2 3 2 3 2 4 2
+T 83 1152 65664 16416 B 23 l 18 ok 100
+MIN 1 18 21 3 2 3 3 3 4 3
+T 83 1152 65664 16544 B 23 l 18 ok 100
+T 83 1152 65830 131072 B 23 l 18 ok 000
+MIN 1 18 18 2 3 2 3 2 4 2
+T 145 1024 16420 131072 B 23 l 18 ok 100
+MIN 1 17 20 3 3 2 3 2 5 2
+T 145 1024 65536 16416 B 23 l 17 ok 100
+MIN 1 17 16 3 2 2 3 2 2 2
+T 145 1024 65536 33056 B 23 l 17 ok 100
+T 147 1088 65699 131072 B 24 l 18 ok 000
+T 150 1280 65825 131072 B 23 l 18 ok 000
+T 150 1280 66081 131072 B 23 l 18 ok 000
+T 273 1152 65825 131072 B 23 l 18 ok 000
+T 278 1152 65825 131072 B 23 l 18 ok 000
+MIN 1 18 20 3 3 2 4 3 3 2
+T 4306 1024 8226 131072 B 23 l 18 ok 100
+MIN 1 18 22 3 3 3 3 3 4 3
+T 8273 1024 8226 131072 B 23 l 18 ok 100
+MIN 1 18 16 3 3 2 2 2 2 2
+T 8273 1024 16420 131072 B 23 l 18 ok 100
+MIN 1 17 28 5 3 4 3 3 5 5
+T 8274 1024 65536 8224 B 23 l 17 ok 000
+MIN 1 17 18 3 3 2 2 3 2 3
+T 8274 1024 65536 16416 B 23 l 17 ok 100
+MIN 1 17 24 4 3 3 3 3 5 3
+T 8275 1024 65536 8224 B 23 l 17 ok 100
+MIN 1 18 22 3 3 3 3 2 5 3
+T 8275 9344 65536 8224 B 23 l 18 ok 100
+MIN 1 18 18 2 3 2 4 2 3 2
+T 8337 1024 16420 131072 B 23 l 18 ok 100
+T 8339 1088 65697 131072 B 23 l 18 ok 000
+MIN 1 18 18 2 3 2 4 2 3 2
+T 8593 1024 16420 131072 B 23 l 18 ok 100
+MIN 1 17 19 5 2 2 3 3 2 2
+T 16468 1024 65536 160 B 23 l 17 ok 100
+MIN 1 17 16 3 2 2 2 3 2 2
+T 16468 1024 65536 32928 B 23 l 17 ok 100
+MIN 1 18 18 3 2 3 3 2 2 3
+T 16469 17664 65536 160 B 23 l 18 ok 100
+MIN 1 18 14 2 2 2 2 2 2 2
+T 16469 17664 65536 32928 B 23 l 18 ok 100
+MIN 1 18 18 2 3 2 3 2 4 2
+T 16529 1024 16420 131072 B 23 l 18 ok 100
+MIN 1 18 15 2 3 2 2 2 2 2
+T 16529 1024 32808 131072 B 23 l 18 ok 100
+MIN 1 17 20 3 3 2 3 2 5 2
+T 16529 1024 65536 16416 B 23 l 17 ok 100
+T 16533 1152 65697 131072 B 23 l 18 ok 000
+T 16533 1280 65697 131072 B 23 l 18 ok 000
+T 16535 1088 65699 131072 B 23 l 18 ok 000
+T 16661 1152 65825 131072 B 23 l 18 ok 000
+MIN 1 17 16 3 2 2 3 2 2 2
+T 32913 1024 65536 288 B 23 l 17 ok 100
+T 33049 1152 65825 131072 B 23 l 18 ok 000
+u1-only summary 47 27
+0 17 1 0 : 1
+0 17 1 1 : 10
+0 18 1 1 : 17
+0 18 3 0 : 16
+0 18 6 0 : 1
+0 18 7 0 : 2
