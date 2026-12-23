@@ -1412,3 +1412,11 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **Ergebnis:** (2,1,1) fällt bei β = 24 in maximaler Paarbasis. Das Werkzeug ist ein gemeinsamer Normalen- und Brent-Lift: Alle Ω-Produkte müssen auf denselben Wert v_* abgestimmt sein. Dafür bräuchte man drei zusätzliche Y-Klassen, der Rand lässt aber nur zwei zu.
 - **Offen:** β ≤ 23. Eine gelockerte Probe mit drei beliebigen Y-Klassen lässt alle 2477 Modelle durch. Die Hängestelle ist die gleichzeitige Auswahl der Paar- und Dreierblöcke.
 - Bei β = 24 bleiben noch (2,1,2) und (2,1,3). Von den zehn Tupeln ist keines ganz geschlossen. Nicht gegengelesen.
+
+## Dot: 14.8, Tupel (2,1,1) bei 23 und 22 Paaren (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-14-8-bloecke.md`. Prüfer nachgelaufen und gleich.
+- Die Blockbilanz lässt nur (P, C, S) = (24,0,2), (23,1,1), (22,2,0) zu. Den ersten Fall hat R erledigt.
+- **23 Paare:** Der gemeinsame Kandidatenschnitt über alle gewöhnlichen Punkte lässt keinen der 61 Schlüssel übrig.
+- **22 Paare:** Eine Lage überlebt den lokalen Paarpreis. Sie fällt erst am gemeinsamen Fano-Label-Lift: Alle sieben Punkte müssen dieselbe Verschiebung in I³ tragen. Die Negativkontrolle `--control` zeigt, dass genau diese Bedingung den Ausschluss trägt.
+- **Einordnung:** (2,1,1) fällt ganz, neun Tupel bleiben. Die Rechnung ist umfangreich. Gegenlesung jetzt gebündelt mit D und R.

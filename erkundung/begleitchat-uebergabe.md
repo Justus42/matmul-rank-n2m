@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **960.**, der nächste der **961.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **961.**, der nächste der **962.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -466,3 +466,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **23.12., 12:45:** Dots R2-Bericht ist abgelegt, 14.7 fällt (nicht gegengelesen). Neu abgelegt: `opus-gegenlesung-bueschel-14-7`. Bei m = 14 bleiben 14.3 (θ ≥ 1) und 14.8. Laufend: `opus-lean-e11-anschluss`, `opus-lean-m19-abstieg`. LOG-Teil 958, nächster der 959.
 - **23.12., 13:20:** Dots 14.8-Bericht ist abgelegt, neu abgelegt ist `chatgpt-14-8-rest`. #2007 (E₁₁-Anschluss) und #2008 (m = 19, Abstieg) sind offen und warten auf Actions. Die Folgeaufträge `opus-lean-e11-schluss` und `opus-lean-m19-zeilen` sind entworfen und kommen mit deren Aufnahme. LOG-Teil 959, nächster der 960.
 - **23.12., 13:50:** #2007, #2008 und #2010 sind aufgenommen, 14.7 ist gegengelesen (trägt). Dots 14.8-Rest ist abgelegt. Neu abgelegt: `opus-lean-e11-schluss`, `opus-lean-m19-zeilen` und `chatgpt-14-8-bloecke`. Die 14.8-Berichte sollen gebündelt gegengelesen werden, wenn 14.8 weiter ist. LOG-Teil 960, nächster der 961.
+- **23.12., 14:35:** Dots 14.8-Blockbericht ist abgelegt, (2,1,1) fällt ganz. Neu abgelegt: `opus-gegenlesung-14-8-teil` und `chatgpt-14-8-u-zwei`. #2012 (E₁₁, u = 2 steht) und #2013 (m = 19, bedingter Endsatz) warten auf Actions. Die Folgeaufträge `opus-lean-e11-u-eins` und `opus-lean-m19-bintight` sind entworfen, sie liegen noch nicht im Repo. LOG-Teil 961, nächster der 962.

@@ -1,0 +1,176 @@
+orbit (1, 2) 3
+orbit (1, 4) 3
+orbit (1, 6) 9
+orbit (1, 8) 18
+orbit (6, 11) 2
+Q (1, 2) S 5887 L 208473
+after [(24, 5836), (26, 29)]
+generisch unzulaessig (1, 4)
+Q (1, 6) S 1004 L 27313
+after []
+Q (1, 8) S 2439 L 78105
+after [(24, 613)]
+Q (6, 11) S 403 L 8714
+after []
+=== check ===
+Modelle 6478 Brent-voll 2477
+16 1
+18 6
+20 4
+21 5
+22 25
+23 9
+24 21
+25 45
+26 116
+27 65
+28 92
+29 116
+30 235
+31 212
+32 348
+33 248
+34 473
+35 384
+36 817
+37 318
+38 445
+39 16
+42 2477
+=== independent rank check ===
+Alt-Rang [(17, 2448), (18, 29)]
+gemeinsamer Labelrang [(1, 1056), (2, 1421)]
+=== reduce ===
+Aequivalenzklassen 61 Multiplizitaet [(29, 49), (88, 12)]
+=== orbits ===
+GL 168 6
+keys 61
+orbit 126 1 (65537, 131200, 17, 2176)
+orbit 252 12 (65537, 147588, 17, 1024)
+orbit 1008 48 (65537, 131200, 17, 1024)
+=== blocks ===
+Modelle 2477 gemeinsam hebbar (notwendig) 2477
+2477 2477
+0 17 1 12 0 2448
+0 17 1 13 1 9456
+0 17 1 14 1 4896
+0 17 1 14 2 3504
+0 17 1 15 1 3504
+0 17 1 15 2 2448
+0 17 1 15 3 1392
+0 17 1 16 3 7360
+0 17 1 17 3 3840
+0 17 1 18 3 6320
+0 18 0 12 0 29
+0 18 0 13 1 174
+0 18 0 14 1 58
+0 18 0 15 1 29
+0 18 0 15 2 87
+0 18 0 17 3 116
+0 18 0 18 3 87
+0 18 0 19 3 87
+1 17 1 12 0 2448
+1 17 1 14 2 3504
+1 17 1 15 2 2448
+1 17 1 18 4 2448
+1 18 0 12 0 29
+1 18 0 15 2 87
+1 18 0 19 4 29
+=== simultaneous local ===
+Modelle 61 gemeinsam hebbar (notwendig) 48
+0 48
+COMB 0 6 0 4
+COMB 1 7 0 27
+COMB 1 7 14 48
+LOCAL 0 1 1 84
+LOCAL 0 2 1 84
+LOCAL 0 3 1 80
+LOCAL 0 4 0 72
+LOCAL 0 4 1 52
+LOCAL 0 5 0 40
+LOCAL 0 5 1 24
+LOCAL 0 6 0 20
+LOCAL 0 6 1 12
+LOCAL 0 7 0 12
+LOCAL 0 7 1 4
+LOCAL 1 1 1 87
+LOCAL 1 2 1 87
+LOCAL 1 3 1 87
+LOCAL 1 4 0 3
+LOCAL 1 4 1 84
+LOCAL 1 5 0 3
+LOCAL 1 5 1 81
+LOCAL 1 6 0 3
+LOCAL 1 6 1 78
+LOCAL 1 7 0 3
+LOCAL 1 7 1 75
+0 17 -1 0 0 2940
+0 17 -1 0 1 2772
+0 17 -1 0 2 1320
+0 17 1 0 3 144
+0 17 1 15 3 48
+0 17 1 16 3 192
+0 17 1 17 3 120
+0 18 -1 0 0 49
+0 18 -1 0 1 63
+0 18 -1 0 2 30
+0 18 0 0 3 4
+0 18 0 17 3 8
+0 18 0 18 3 6
+1 17 -1 0 0 1680
+1 17 -1 0 2 1056
+1 17 1 0 4 36
+1 17 1 18 4 48
+1 18 -1 0 0 28
+1 18 -1 0 2 24
+1 18 0 0 4 3
+=== exact global ===
+Modelle 3 gemeinsam hebbar (notwendig) 0
+0 0
+GLOBAL 0 1
+GLOBAL 1 119521
+GLOBAL 2 56
+GLOBAL 3 88704
+GLOBAL 4 5432
+COMB 1 7 0 5
+COMB 1 7 2 1
+LOCAL 1 1 1 7
+LOCAL 1 2 1 7
+LOCAL 1 3 1 7
+LOCAL 1 4 1 7
+LOCAL 1 5 0 1
+LOCAL 1 5 1 6
+LOCAL 1 6 1 6
+LOCAL 1 7 1 6
+1 17 -1 0 0 56
+1 17 -1 0 2 40
+1 17 1 0 4 4
+1 18 -1 0 0 28
+1 18 -1 0 2 24
+1 18 0 0 4 3
+=== ablated global shift (control) ===
+Modelle 3 gemeinsam hebbar (notwendig) 1
+0 1
+GLOBAL 0 1
+GLOBAL 1 119521
+GLOBAL 2 1
+GLOBAL 3 1584
+GLOBAL 4 777
+GLOBAL 5 1
+COMB 1 7 0 5
+COMB 1 7 2 1
+LOCAL 1 1 1 7
+LOCAL 1 2 1 7
+LOCAL 1 3 1 7
+LOCAL 1 4 1 7
+LOCAL 1 5 0 1
+LOCAL 1 5 1 6
+LOCAL 1 6 1 6
+LOCAL 1 7 1 6
+1 17 -1 0 0 56
+1 17 -1 0 2 40
+1 17 1 0 4 3
+1 17 1 18 4 1
+1 18 -1 0 0 28
+1 18 -1 0 2 24
+1 18 0 0 4 3
