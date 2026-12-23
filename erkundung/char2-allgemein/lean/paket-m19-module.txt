@@ -7,6 +7,8 @@
 # Bericht: erkundung/char2-allgemein/opus-lean-m19.md.
 # Die letzten drei Zeilen: Auftrag opus-lean-m19-straff,
 # Bericht erkundung/char2-allgemein/opus-lean-m19-straff.md.
+# Die beiden Zeilen danach: Auftrag opus-lean-m19-abstieg,
+# Bericht erkundung/char2-allgemein/opus-lean-m19-abstieg.md.
 
 char2-allgemein/lean/paket-lemma-f/BinaryLemmaF.lean
 char2-allgemein/lean/paket-lemma-f/BinaryFrameBridge.lean
@@ -21,3 +23,5 @@ char2-allgemein/lean/paket-m19/BinaryFanoImageRank.lean
 char2-allgemein/lean/paket-m19/BinaryTightM19.lean
 char2-allgemein/lean/paket-m19/BinaryFrameBeta.lean
 char2-allgemein/lean/paket-m19/BinaryPointKernels.lean
+char2-allgemein/lean/paket-m19/BinaryDescentRank.lean
+char2-allgemein/lean/paket-m19/BinaryDescentM19.lean
