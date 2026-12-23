@@ -11850,3 +11850,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-8-gegenlesung.txt`.
 - **Neue Aufträge:** `opus-lean-e11-dot-schluss`, `opus-lean-m19-algodaten`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierundsechzigster Teil: 14.8, Tupel (1,2,u)
+
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-14-8-d-eins.md` mit Prüfer: (1,2,1), (1,2,2) und (1,2,3) fallen. Bei 14.8 bleiben die vier Tupel (2,2,u). Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-8-d-eins.txt`.
+- **Neue Aufträge:** `opus-gegenlesung-14-8-zwei` (gebündelt `chatgpt-14-8-u-zwei.md` und `chatgpt-14-8-d-eins.md`), `chatgpt-14-8-d-vier`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

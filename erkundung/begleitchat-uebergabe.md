@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **963.**, der nächste der **964.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **964.**, der nächste der **965.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -469,3 +469,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **23.12., 14:35:** Dots 14.8-Blockbericht ist abgelegt, (2,1,1) fällt ganz. Neu abgelegt: `opus-gegenlesung-14-8-teil` und `chatgpt-14-8-u-zwei`. #2012 (E₁₁, u = 2 steht) und #2013 (m = 19, bedingter Endsatz) warten auf Actions. Die Folgeaufträge `opus-lean-e11-u-eins` und `opus-lean-m19-bintight` sind entworfen, sie liegen noch nicht im Repo. LOG-Teil 961, nächster der 962.
 - **23.12., 15:10:** #2012 und #2013 sind aufgenommen. Dots vierter 14.8-Bericht ist abgelegt, (2,1,·) fällt ganz, sieben Tupel bleiben. Neu abgelegt: `opus-lean-e11-u-eins`, `opus-lean-m19-bintight` und `chatgpt-14-8-d-eins`. Laufend: `opus-gegenlesung-14-8-teil` (drei Berichte); der vierte, `chatgpt-14-8-u-zwei.md`, ist noch nicht gegengelesen. LOG-Teil 962, nächster der 963.
 - **23.12., 16:50:** #2016, #2017 und #2018 sind aufgenommen. Die ersten drei 14.8-Berichte sind gegengelesen (trägt). E₁₁ und m = 19 sind in Lean jeweils bis auf einen Schritt fertig. Neu abgelegt: `opus-lean-e11-dot-schluss` und `opus-lean-m19-algodaten`. Laufend: Dot `chatgpt-14-8-d-eins`. Den vierten 14.8-Bericht mit dessen Ergebnis bündeln. LOG-Teil 963, nächster der 964.
+- **23.12., 18:30:** Dots fünfter 14.8-Bericht ist abgelegt, (1,2,u) fällt. Bei 14.8 bleiben vier Tupel (2,2,u). Neu abgelegt: `opus-gegenlesung-14-8-zwei` und `chatgpt-14-8-d-vier`. Laufend: `opus-lean-e11-dot-schluss`, `opus-lean-m19-algodaten`. LOG-Teil 964, nächster der 965.

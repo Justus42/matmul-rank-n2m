@@ -1,0 +1,4 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3, g++)
+
+Dot, chatgpt-14-8-d-eins (Prüfer aus dem ZIP), PYTHONSAFEPATH=1 sh run.sh:
+  "Referenzvergleich identisch, beide Restlisten leer.", rc=0, 2 min 31 s.
