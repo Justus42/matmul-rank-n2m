@@ -14,6 +14,8 @@
 #   Bericht erkundung/char2-allgemein/opus-lean-e11-festigkeit.md.
 # E11RangEins: Auftrag erkundung/char2-allgemein/auftrag-opus-lean-e11-rang-eins.md,
 #   Bericht erkundung/char2-allgemein/opus-lean-e11-rang-eins.md.
+# E11EndtestZwei, E11EndtestDrei: Auftrag erkundung/char2-allgemein/auftrag-opus-lean-e11-endtests.md,
+#   Bericht erkundung/char2-allgemein/opus-lean-e11-endtests.md.
 
 char2-allgemein/lean/paket-e11/MovingSpaces.lean
 char2-allgemein/lean/paket-e11/MovingFormal.lean
@@ -37,3 +39,5 @@ char2-allgemein/lean/paket-e11-rang-drei/E11RangDrei.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11BinaerPunkt.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11Festigkeit.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11RangEins.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11EndtestZwei.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11EndtestDrei.lean
