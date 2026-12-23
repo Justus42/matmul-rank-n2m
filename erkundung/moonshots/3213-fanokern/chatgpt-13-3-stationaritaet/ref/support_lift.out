@@ -1,0 +1,2 @@
+support-count vectors: [('fixed repeated key', 549), ('remains', 168), ('uncovered', 512)]
+support/point-type pairs: [('fixed repeated key', 894), ('remains', 369), ('uncovered', 905)]

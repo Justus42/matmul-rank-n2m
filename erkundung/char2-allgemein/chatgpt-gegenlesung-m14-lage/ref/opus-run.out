@@ -1,0 +1,148 @@
+== A. Profile lists at length 5m - 1 (v,g,d,e,h*,n,s) ==
+m=9 r=44: DIM:29 -> Kubik:1 -> d=0 => 3n<=m:1 -> Lemma F: s=0:1 -> Q0: d=0 => 6n<=2m-1-g:0 -> 2g<=d+e:0
+m=10 r=49: DIM:48 -> Kubik:2 -> d=0 => 3n<=m:1 -> Lemma F: s=0:1 -> Q0: d=0 => 6n<=2m-1-g:1 -> 2g<=d+e:1
+m=11 r=54: DIM:76 -> Kubik:4 -> d=0 => 3n<=m:2 -> Lemma F: s=0:2 -> Q0: d=0 => 6n<=2m-1-g:2 -> 2g<=d+e:2
+m=12 r=59: DIM:112 -> Kubik:6 -> d=0 => 3n<=m:5 -> Lemma F: s=0:4 -> Q0: d=0 => 6n<=2m-1-g:2 -> 2g<=d+e:2
+m=13 r=64: DIM:162 -> Kubik:10 -> d=0 => 3n<=m:7 -> Lemma F: s=0:5 -> Q0: d=0 => 6n<=2m-1-g:5 -> 2g<=d+e:3
+m=14 r=69: DIM:225 -> Kubik:15 -> d=0 => 3n<=m:10 -> Lemma F: s=0:7 -> Q0: d=0 => 6n<=2m-1-g:7 -> 2g<=d+e:5
+m=15 r=74: DIM:305 -> Kubik:21 -> d=0 => 3n<=m:17 -> Lemma F: s=0:11 -> Q0: d=0 => 6n<=2m-1-g:8 -> 2g<=d+e:5
+Source lists (chatgpt-f2-kubik-m12-15/restlisten.json) reproduced for m = 12..15: DIM count, list after Kubik and 3n<=m.
+
+-- m = 14, r = 69, every row of the source list and its first failing filter --
+  14.1   (3, 0, 0, 0, 6, 3, 0)  fails: -
+  14.2   (4, 0, 0, 1, 3, 4, 0)  fails: -
+  14.3   (4, 0, 1, 0, 3, 4, 0)  fails: -
+  14.4   (4, 0, 2, 0, 1, 5, 1)  fails: Lemma F: s=0
+  14.5   (4, 1, 0, 0, 4, 4, 0)  fails: 2g<=d+e
+  14.6   (4, 1, 1, 0, 2, 5, 1)  fails: Lemma F: s=0
+  14.7   (5, 0, 1, 1, 0, 5, 0)  fails: -
+  14.8   (5, 0, 2, 0, 0, 5, 0)  fails: -
+  14.9   (5, 1, 1, 0, 1, 5, 0)  fails: 2g<=d+e
+  14.10  (5, 2, 1, 0, 0, 6, 1)  fails: Lemma F: s=0
+  remaining after DIM, Kubik, 3n<=m, Lemma F, Q0, 2g<=d+e: ['14.1', '14.2', '14.3', '14.7', '14.8']
+
+-- Satz I classes at m = 14 (key (v,g,h*,n,s,d+e)) and frame numbers --
+  class (3, 0, 6, 3, 0, 0): rows ['14.1']; basis with d=0 in list: True
+     14.1: dimV=27 dimS=27 rho_J=15 dimC=42 n+3<=k_H<=min(m,3n): 6..9; Lemma D forces u >= 0
+  class (4, 0, 3, 4, 0, 1): rows ['14.2', '14.3']; basis with d=0 in list: True
+     14.2: dimV=27 dimS=27 rho_J=15 dimC=42 n+3<=k_H<=min(m,3n): 7..12; Lemma D forces u >= 0
+     14.3: dimV=27 dimS=27 rho_J=15 dimC=43 n+3<=k_H<=min(m,3n): 7..12; Lemma D forces u >= 0
+  class (5, 0, 0, 5, 0, 2): rows ['14.7', '14.8']; basis with d=0 in list: False
+     14.7: dimV=27 dimS=27 rho_J=15 dimC=43 n+3<=k_H<=min(m,3n): 8..14; Lemma D forces u >= 1
+     14.8: dimV=27 dimS=27 rho_J=15 dimC=44 n+3<=k_H<=min(m,3n): 8..14; Lemma D forces u >= 1
+  d=0 representative of (5,0,0,5,0,2) would be (5,0,0,2,0,5,0): 3n=15 > m=14, 6n=30 > 2m-1-g=27
+
+== B. Quotient lists for the H-inheritance route (Satz P / plane form) ==
+  length 54 for m'=11: n' -> rows {3: ['(3, 0, 0, 0, 3, 3, 0)'], 4: ['(4, 0, 1, 0, 0, 4, 0)']}
+  length 59 for m'=12: n' -> rows {3: ['12.1'], 4: ['12.3']}
+  length 64 for m'=13: n' -> rows {3: ['13.1'], 4: ['13.2', '13.3']}
+  No binary scheme of length 5k-1 with n' >= 5 at k = 11, 12, 13 (after Lemma F and 2g<=d+e).
+== D. Lemma S cut bounds ==
+-- Lemma S at m = 13, r = 64: f_j <= r - 3j - R(m - j) --
+   j= 1: R(12) = 60 -> f_j <= 1; with 59 only f_j <= 2
+   j= 2: R(11) = 55 -> f_j <= 3; with 54 only f_j <= 4
+   j= 3: R(10) = 50 -> f_j <= 5
+   j= 4: R(9) = 45 -> f_j <= 7
+   j= 5: R(8) = 40 -> f_j <= 9
+   j= 6: R(7) = 35 -> f_j <= 11
+   j= 7: R(6) = 30 -> f_j <= 13
+   j= 8: R(5) = 25 -> f_j <= 15
+   j= 9: R(4) = 20 -> f_j <= 17
+   j=10: R(3) = 15 -> f_j <= 19
+   j=11: R(2) = 11 -> f_j <= 20
+   j=12: R(1) = 6 -> f_j <= 22
+   j=13: f = dim V = 25
+-- Lemma S at m = 14, r = 69: f_j <= r - 3j - R(m - j) --
+   j= 1: R(13) = 65 -> f_j <= 1; with 64 only f_j <= 2
+   j= 2: R(12) = 60 -> f_j <= 3; with 59 only f_j <= 4
+   j= 3: R(11) = 55 -> f_j <= 5; with 54 only f_j <= 6
+   j= 4: R(10) = 50 -> f_j <= 7
+   j= 5: R(9) = 45 -> f_j <= 9
+   j= 6: R(8) = 40 -> f_j <= 11
+   j= 7: R(7) = 35 -> f_j <= 13
+   j= 8: R(6) = 30 -> f_j <= 15
+   j= 9: R(5) = 25 -> f_j <= 17
+   j=10: R(4) = 20 -> f_j <= 19
+   j=11: R(3) = 15 -> f_j <= 21
+   j=12: R(2) = 11 -> f_j <= 22
+   j=13: R(1) = 6 -> f_j <= 24
+   j=14: f = dim V = 27
+
+== E. Pair count (SK 2.1, general form) ==
+   control m=13, d=1: beta >= 22 + u + d_O - 2q reproduced
+-- pair count at m = 14, n = 4, basis with d = 1 --
+   u=0 d_O=0 q=0: beta >= 24, pi' <= 3, k_H >= 12
+   u=0 d_O=0 q=1: beta >= 22, pi' <= 5, k_H >= 12
+   u=0 d_O=1 q=0: beta >= 25, pi' <= 2, k_H >= 12
+   u=0 d_O=1 q=1: beta >= 23, pi' <= 4, k_H >= 12
+   u=1 d_O=0 q=0: beta >= 25, pi' <= 2, k_H >= 11
+   u=1 d_O=0 q=1: beta >= 23, pi' <= 4, k_H >= 11
+   u=1 d_O=1 q=0: beta >= 26, pi' <= 1, k_H >= 11
+   u=1 d_O=1 q=1: beta >= 24, pi' <= 3, k_H >= 11
+   u=2 d_O=0 q=1: beta >= 24, pi' <= 3, k_H >= 10
+   u=2 d_O=1 q=1: beta >= 25, pi' <= 2, k_H >= 10
+   max pi' = 5
+-- pair count at m = 14, n = 5, basis with d = 1 --
+   u=1 d_O=0 q=0: beta >= 25, pi' <= 2, k_H >= 14
+   u=1 d_O=0 q=1: beta >= 23, pi' <= 4, k_H >= 14
+   u=1 d_O=1 q=0: beta >= 26, pi' <= 1, k_H >= 14
+   u=1 d_O=1 q=1: beta >= 24, pi' <= 3, k_H >= 14
+   u=2 d_O=0 q=1: beta >= 24, pi' <= 3, k_H >= 13
+   u=2 d_O=1 q=1: beta >= 25, pi' <= 2, k_H >= 13
+   max pi' = 4
+-- pair count at m = 14, n = 5, basis with d = 2 --
+   u=1 d_O=0 q=0: beta >= 22, pi' <= 5, k_H >= 14
+   u=1 d_O=0 q=1: beta >= 20, pi' <= 7, k_H >= 14
+   u=1 d_O=0 q=2: beta >= 18, pi' <= 9, k_H >= 14
+   u=1 d_O=1 q=0: beta >= 23, pi' <= 4, k_H >= 14
+   u=1 d_O=1 q=1: beta >= 21, pi' <= 6, k_H >= 14
+   u=1 d_O=1 q=2: beta >= 19, pi' <= 8, k_H >= 14
+   u=1 d_O=2 q=0: beta >= 24, pi' <= 3, k_H >= 14
+   u=1 d_O=2 q=1: beta >= 22, pi' <= 5, k_H >= 14
+   u=1 d_O=2 q=2: beta >= 20, pi' <= 7, k_H >= 14
+   u=2 d_O=0 q=0: beta >= 23, pi' <= 4, k_H >= 13
+   u=2 d_O=0 q=1: beta >= 21, pi' <= 6, k_H >= 13
+   u=2 d_O=0 q=2: beta >= 19, pi' <= 8, k_H >= 13
+   u=2 d_O=1 q=0: beta >= 24, pi' <= 3, k_H >= 13
+   u=2 d_O=1 q=1: beta >= 22, pi' <= 5, k_H >= 13
+   u=2 d_O=1 q=2: beta >= 20, pi' <= 7, k_H >= 13
+   u=2 d_O=2 q=0: beta >= 25, pi' <= 2, k_H >= 13
+   u=2 d_O=2 q=1: beta >= 23, pi' <= 4, k_H >= 13
+   u=2 d_O=2 q=2: beta >= 21, pi' <= 6, k_H >= 13
+   u=3 d_O=0 q=1: beta >= 22, pi' <= 5, k_H >= 12
+   u=3 d_O=0 q=2: beta >= 20, pi' <= 7, k_H >= 12
+   u=3 d_O=1 q=1: beta >= 23, pi' <= 4, k_H >= 12
+   u=3 d_O=1 q=2: beta >= 21, pi' <= 6, k_H >= 12
+   u=3 d_O=2 q=1: beta >= 24, pi' <= 3, k_H >= 12
+   u=3 d_O=2 q=2: beta >= 22, pi' <= 5, k_H >= 12
+   u=4 d_O=0 q=2: beta >= 21, pi' <= 6, k_H >= 11
+   u=4 d_O=1 q=2: beta >= 22, pi' <= 5, k_H >= 11
+   u=4 d_O=2 q=2: beta >= 23, pi' <= 4, k_H >= 11
+   max pi' = 9
+
+== F. Margins of the 13.3 balance arguments ==
+ (0,0,1) colour balance (Lemma K + normal price 11):
+   m=13: beta=22, dim E/E0=16, beta_0>=5, beta_1,2>=8, normal price beta_c*>=10: need 23, have 22; admissible splits []
+   m=14: beta=24, dim E/E0=17, beta_0>=6, beta_1,2>=8, normal price beta_c*>=10: need 24, have 24; admissible splits [(6, 8, 10), (6, 10, 8)]
+ pi' = 5 normal price (D3 3.3):
+   m=13: pi'=5 normal price needs 28, hull dimension 26: contradiction
+   m=14: pi'=5 normal price needs 28, hull dimension 28: no contradiction
+ K3 (both collision colours with alpha = 0):
+   m=13, j=1 (both alpha=0 vectors on one line): dim Rbar <= 58, lower bound R(12) >= 59: contradiction
+   m=13, j=2 (alpha=0 vectors on two lines of a plane kernel): dim Rbar <= 55, lower bound R(11) >= 54: no contradiction
+   m=14, j=1 (both alpha=0 vectors on one line): dim Rbar <= 63, lower bound R(13) >= 64: contradiction
+   m=14, j=2 (alpha=0 vectors on two lines of a plane kernel): dim Rbar <= 60, lower bound R(12) >= 59: no contradiction
+ S24 (summed rank map F):
+   m=13, n=4: F: V -> Sym^2(A) (x) M, dim V = 25, dim target = 24; rank F <= 24 -> dim ker F >= 1; E: X -> A (x) M, 13 -> 12: dim ker E >= 1, codim im E >= 0
+   m=14, n=4: F: V -> Sym^2(A) (x) M, dim V = 27, dim target = 24; rank F <= 24 -> dim ker F >= 3; E: X -> A (x) M, 14 -> 12: dim ker E >= 2, codim im E >= 0
+   m=14, n=5: F: V -> Sym^2(A) (x) M, dim V = 27, dim target = 30; rank F <= 27 -> dim ker F >= 0; E: X -> A (x) M, 14 -> 15: dim ker E >= 0, codim im E >= 1
+== C. Adm(S) for evaluated cuts ==
+GF(2) j=1 dim S=2: 7 subspaces, dim Adm histogram {0: 7}
+GF(4) j=1 dim S=2: 21 subspaces, dim Adm histogram {0: 21}
+GF(8) j=1 dim S=2: 73 subspaces, dim Adm histogram {0: 73}
+GF(2) j=2 dim S=4: 651 subspaces, dim Adm histogram {0: 630, 1: 21}
+GF(2) j=2 dim S=5: 63 subspaces, dim Adm histogram {0: 63}
+GF(4) j=2 dim S=4: 93093 subspaces, dim Adm histogram {0: 92988, 1: 105}
+GF(4) j=2 dim S=5: 1365 subspaces, dim Adm histogram {0: 1365}
+example j=3, S = A (x) U0 (dim 6): dim Adm = 3
+Checks passed: j=1 gives Adm=0, j=2 and dim S=4 gives dim Adm <= 1.

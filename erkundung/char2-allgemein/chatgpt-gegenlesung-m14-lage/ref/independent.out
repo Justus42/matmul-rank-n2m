@@ -1,0 +1,27 @@
+m = 12 counts = [112, 6, 5, 4, 2, 2]
+   (3, 0, 0, 0, 4, 3, 0)
+   (4, 0, 1, 0, 1, 4, 0)
+m = 13 counts = [162, 10, 7, 5, 5, 3]
+   (3, 0, 0, 0, 5, 3, 0)
+   (4, 0, 0, 1, 2, 4, 0)
+   (4, 0, 1, 0, 2, 4, 0)
+m = 14 counts = [225, 15, 10, 7, 7, 5]
+   (3, 0, 0, 0, 6, 3, 0)
+   (4, 0, 0, 1, 3, 4, 0)
+   (4, 0, 1, 0, 3, 4, 0)
+   (5, 0, 1, 1, 0, 5, 0)
+   (5, 0, 2, 0, 0, 5, 0)
+m = 15 counts = [305, 21, 17, 11, 8, 5]
+   (3, 0, 0, 0, 7, 3, 0)
+   (4, 0, 0, 1, 4, 4, 0)
+   (4, 0, 1, 0, 4, 4, 0)
+   (5, 0, 1, 1, 1, 5, 0)
+   (5, 0, 2, 0, 1, 5, 0)
+GF 2 phi rank counts [(0, 1), (1, 21), (2, 42)] S dim4 Adm histogram {0: 630, 1: 21} S dim5 {0: 63}
+GF 4 phi rank counts [(0, 1), (1, 315), (2, 3780)] S dim4 Adm histogram {0: 92988, 1: 105} S dim5 {0: 1365}
+pairs n,d = 4 1 max pi 5 min kH 10 max u 2 extremal tuples [(0, 0, 1, 5, 12)]
+pairs n,d = 5 1 max pi 4 min kH 13 max u 2 extremal tuples [(1, 0, 1, 4, 14)]
+pairs n,d = 5 2 max pi 9 min kH 11 max u 4 extremal tuples [(1, 0, 2, 9, 14)]
+conditional balance 13 beta 22 Q 16 b0,b12 5 8 price 23 splits [] pi5 hull 26 price 28
+conditional balance 14 beta 24 Q 17 b0,b12 6 8 price 24 splits [(6, 8, 10), (6, 10, 8)] pi5 hull 28 price 28
+All independent checks passed.

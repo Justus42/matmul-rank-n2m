@@ -11703,3 +11703,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-chatgpt-a-profile-allgemein.md`, auf Dots Vorschlag aus Justus' Chat. Ziel: A₁₀ bis A₁₂ über jedem Körper über eine Mindestbreite des straffen Transporterkerns. Er geht erst an Dot, wenn `chatgpt-f2-architektur` zurück ist.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebenundvierzigster Teil: Machbarkeit, die Breite neunzehn gegengelesen, Beweisarchitektur, Referenzdateien nachgetragen
+
+- **Aufgenommen (Merge-Commits):**
+  - #1983, Opus `opus-machbarkeit-f2-eintrag`: Vorschlag in Fassungen.
+  - #1985, Opus `opus-gegenlesung-m19-abschluss`: trägt.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-f2-architektur.md` mit ZIP.
+- **Nachgerechnet:**
+  - #1985 einschließlich des Rust-Nachbaus: gleich.
+  - Dots Architektur-Prüfer: gleich.
+- **Korrektur:** `.gitignore` schließt `*.out` aus. Dadurch fehlten 50 Referenzdateien aus hochgeladenen ZIPs im Repo. Betroffen waren unter anderem m = 19, die Gegenlesung zur Lage bei vierzehn, typ-3000, mehrere 13.3-Ordner und der Nr.-1-Rest von C₁₂. Sie sind jetzt mit `git add -f` nachgetragen, dazu die `.out` des Architektur-Ordners.
+- **Zurück:** `opus-machbarkeit-f2-eintrag`, `opus-gegenlesung-m19-abschluss`, `chatgpt-f2-architektur`.
+- **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-opus-gegenlesung-f2-architektur.md`.
+- **Freigegeben:** `chatgpt-a-profile-allgemein` kann jetzt an Dot gehen.
+- **Offen:** #1984 (Lean 44/9) und #1986 (Lean E₁₁-Festigkeit). Ihre Checks liefen beim Ablegen noch.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `.gitignore`.

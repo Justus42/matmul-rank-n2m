@@ -1241,3 +1241,33 @@ Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und 
 - **§§2–4:** Das straffe Profil fällt über einen neuen, vom alten Tupellauf unabhängigen Bildraumtest. Der augmentierte Rang ist höchstens 20, gebraucht werden 21.
 - **Behauptet: R_F₂(⟨3,2,19⟩) = 94**, ohne exakte Ränge kleinerer Breite. Nicht gegengelesen; Auftrag `opus-gegenlesung-m19-abschluss`.
 - **Einordnung:** Das wäre der erste exakte F₂-Wert jenseits von 16 und ein starker Kandidat für den F₂-Eintrag. In Lean dürfte er billiger sein als 60 oder 65: Kopplungspreis, Null-Defekt-Satz und ein endlicher Test.
+
+## Opus, #1983: Lean-Machbarkeit des F₂-Eintrags (23.12.2026)
+
+`erkundung/lean-machbarkeit/opus-machbarkeit-f2-eintrag.md`.
+- 60 und 65 kosten in Lean eine Größenordnung mehr als 50 und 55: etwa 20–55 Sitzungen für die 60, weitere 50–120 für die 65.
+- Engpass sind die Suchprogramme der Klassen II und III, also der C₁₂-Kette und des π′-Atlas von 13.3. Sie gehen nicht direkt in den Kern.
+- Vorschlag in Fassungen: 44/9, 50 und 55 zuerst (9–18 Sitzungen), 60 und 65 später.
+- m = 19 und Dots Architektur waren beim Schreiben noch nicht berücksichtigt.
+
+## Opus, #1985: Gegenlesung von R_F₂(⟨3,2,19⟩) = 94 (23.12.2026)
+
+`erkundung/char2-allgemein/opus-gegenlesung-m19-abschluss.md`. Der Lauf ist gleich (Rust-Nachbau, 41 s).
+- **Urteil: trägt.** R_F₂(⟨3,2,19⟩) = 94, ohne exakte Ränge kleinerer Breite. Der Test ist in Rust nachgebaut, und auch das volle Sechsermodell ohne Bildreduktion erreicht höchstens Rang 20.
+- Formaler Mangel: Dots `image.out` und `profiles.out` fehlten im Repo. Ursache war `.gitignore` (`*.out`). Das betraf auch weitere Ablagen; mit dieser Ablage sind alle 50 Referenzdateien nachgetragen.
+- **Teil 2 (vermutet):**
+  1. Außer 19 gibt die Kette mit der heutigen Obergrenze keine neue Breite. 79, 84 und 89 bei 16–18 folgen damit aber ohne Profiltest.
+  2. Der Bildrang folgt vermutlich der Schranke 4j − 4. Ein Handbeweis davon würde den Test ersetzen.
+  3. Für Lean genügt ein Zertifikat je GL₃-Bahn, das sind etwa 8 000.
+
+## Dot, Auftrag chatgpt-f2-architektur: Beweisarchitektur (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-f2-architektur.md` mit ZIP. Der Lauf ist gleich.
+- **Restliste:** Nach Kopplungspreis, Null-Defekt-Satz und Koszul bleiben für m = 10–15 und 19 nur 1, 2, 2, 3, 5, 5 und 1 Profile, alle mit g = 0.
+- **Neu, der H-Quadrikpreis (G3):** Bei k = 1 und d + e ≤ 2 gilt ρ_H ≤ 1, und bei ρ_H = 1 ist der quadratische H-Kern R·P₁. Damit entfallen C₁₂ Nr. 6 und 7 sowie k_H = 12, 13 bei 14.8 und 15.10.
+- **Neu, der partielle Quadriklift:** B₀ ist binär mit dim B₀ = h*. Das ist ein Abstieg auch bei HP₂ ≠ S.
+- **Neu, das Festigkeitslemma:** Feste W_P an Punkten mit ℓ_P = 0. `IsConstMat` wäre eine Instanz davon.
+- **Neu, ein kurzer A₁₀-Weg:** Bildraum mit Matroid-Farbtest; alle 324 Vollranglisten fallen.
+- **Was bleibt:** C₁₂ Nr. 1–5 und 8, die π′-Kette von 13.3 sowie die Reste von 14 und 15.
+- **Lean-Reihenfolge laut Dot:** zuerst Arithmetik und (G3), dann Abstieg und Festigkeit, die Fallmaschine zuletzt.
+- **Einordnung:** Nicht gegengelesen; Auftrag `opus-gegenlesung-f2-architektur`. Der Weg zu den 60 wird dadurch etwas kürzer, die Größenordnung aus #1983 ändert sich aber noch nicht.

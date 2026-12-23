@@ -1,0 +1,11 @@
+== C. Adm(S) for evaluated cuts ==
+GF(2) j=1 dim S=2: 7 subspaces, dim Adm histogram {0: 7}
+GF(4) j=1 dim S=2: 21 subspaces, dim Adm histogram {0: 21}
+GF(8) j=1 dim S=2: 73 subspaces, dim Adm histogram {0: 73}
+GF(2) j=2 dim S=4: 651 subspaces, dim Adm histogram {0: 630, 1: 21}
+GF(2) j=2 dim S=5: 63 subspaces, dim Adm histogram {0: 63}
+GF(4) j=2 dim S=4: 93093 subspaces, dim Adm histogram {0: 92988, 1: 105}
+GF(4) j=2 dim S=5: 1365 subspaces, dim Adm histogram {0: 1365}
+GF(2) j=3 dim S=6: 788035 subspaces, dim Adm histogram {0: 781392, 1: 6636, 3: 7}
+example j=3, S = A (x) U0 (dim 6): dim Adm = 3
+Checks passed: j=1 gives Adm=0, j=2 and dim S=4 gives dim Adm <= 1.

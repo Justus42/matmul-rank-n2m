@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu opus-gegenlesung-m19-abschluss (#1985), 23.12.2026
+bash run.sh (mit RUSTUP_HOME gesetzt): „All outputs match the stored ausgabe-*.txt.“, Rückgabecode 0, 41 s. Dots eigenes run.sh läuft jetzt auch im Ordner, weil image.out und profiles.out mit dieser Ablage nachgetragen sind.

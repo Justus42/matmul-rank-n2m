@@ -1,0 +1,5 @@
+input support count vectors [('dependent', 303), ('independent', 3971)]
+surviving support/point-type pairs [(0, 65), (1, 1333), (2, 45), (3, 45), (4, 206), (5, 206)]
+counts by number of point types [(0, 2568), (1, 1142), (2, 125), (3, 56), (4, 70), (6, 10)]
+remaining support-count vectors 1403
+test counts [('actual-left test', 607), ('coarse rejection', 3198), ('retained without actual-left test', 1293)]

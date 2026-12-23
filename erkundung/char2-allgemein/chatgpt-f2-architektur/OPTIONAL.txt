@@ -1,0 +1,1 @@
+color4.cpp is an exploratory 13.2 test, not part of run.sh. Aborted in first case, no result claimed.

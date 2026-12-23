@@ -1,0 +1,2 @@
+membership count vectors (slot permutations only): [('rank2', 101), ('rank2 excluded', 101), ('rank3', 4293), ('rank3 excluded', 1188), ('rank3 remains', 3105)]
+excluded by aggregate right-support cut: [((2, 1, 1), 30), ((2, 2, 3), 15), ((2, 3, 3), 56), ((3, 1, 1), 715), ((3, 2, 2), 265), ((3, 3, 3), 208)]

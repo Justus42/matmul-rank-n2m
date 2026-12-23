@@ -1,0 +1,15 @@
+wall dimension 1, nonzero mask 1541
+wall 0 image 0 cases 1 mixed3 0 max 0 hist
+wall 0 image 1 cases 42 mixed3 0 max 0 hist
+wall 0 image 2 cases 784 mixed3 0 max 0 hist
+wall 0 image 3 cases 8568 mixed3 4704 max 8 hist 6:448 7:1680 8:2576
+wall 0 image 4 cases 60816 mixed3 50736 max 12 hist 9:2688 10:17304 11:24864 12:5880
+wall 0 image 5 cases 294336 mixed3 278432 max 16 hist 13:54992 14:144564 15:74172 16:4704
+wall 0 image 6 cases 994112 mixed3 978880 max 20 hist 16:8148 17:398146 18:479430 19:91756 20:1400
+wall 1 image 1 cases 1 mixed3 0 max 0 hist
+wall 1 image 2 cases 21 mixed3 0 max 0 hist
+wall 1 image 3 cases 196 mixed3 0 max 0 hist
+wall 1 image 4 cases 1071 mixed3 588 max 12 hist 12:588
+wall 1 image 5 cases 3801 mixed3 3171 max 16 hist 15:252 16:2919
+wall 1 image 6 cases 9198 mixed3 8701 max 20 hist 18:28 19:2520 20:6153
+NO FULL AUGMENTED RANK
