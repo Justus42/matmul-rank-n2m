@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **947.**, der nächste der **948.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **949.**, der nächste der **950.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -455,3 +455,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - **Achtung, `.gitignore` schließt `*.out` aus:** Referenzdateien aus ZIPs immer mit `git add -f` aufnehmen. Prüfen mit `git ls-files --others --ignored --exclude-standard | grep .out`.
   - Noch abzulegen: #1984 und #1986, sobald ihre Checks grün sind.
   - LOG-Teil 947, nächster der 948.
+- **23.12., 09:45:** Der Lean-Auftrag `opus-lean-m19` ist abgelegt. Er hängt an #1984; vorher nicht verteilen. Fassung 1 des F₂-Eintrags wäre damit 44/9, 50, 55 und 94. LOG-Teil 948, nächster der 949.

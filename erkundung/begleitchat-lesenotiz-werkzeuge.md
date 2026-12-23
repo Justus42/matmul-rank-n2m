@@ -66,3 +66,11 @@ Aus `erkundung/char2-allgemein/chatgpt-zweiter-rahmen-frobenius.md` (nicht gegen
 Grund: Jede auf Ω getragene Ausgaberichtung w ⊗ x mit binär unabhängigem w hat zwei Eigenschaften. Ihr Träger spannt links den ganzen sechsdimensionalen Faktorraum. Und sie erzwingt mindestens vier unabhängige rechte Relationen.
 
 Einsetzbar als Trägertest für jede künftige Aufzählung mit Ω-Ausgabeträgern. Als Bindeglied zu Fables Kennzahlen n und T der Kandidat, um die zweite Kette zu begrenzen.
+
+## Opus, #1984: Steigung 44/9 in Lean (23.12.2026)
+
+`erkundung/char2-allgemein/opus-lean-kopplungspreis.md`, Paket `paket-kopplungspreis`. Alle 21 Jobs in Actions sind grün.
+- `lower_bound_slope_44_9_zmod_two`: 44m ≤ 9·R über `ZMod 2` für jedes m; mit +1 für m ≥ 1, über den Null-Defekt-Satz `six_n_le_S`.
+- Allgemeiner gilt `binary_slope_length` über jedem Körper mit 2 = 0 für Verfahren mit binären α.
+- Nicht formalisiert sind (NS) und (K+). Daran hängen +2 ab m = 20 und die Schranke (B); der nächste Schritt steht in §7.
+- Für den F₂-Eintrag müssten `paket-lemma-f` und dieses Paket in den Hauptbaum portiert werden.

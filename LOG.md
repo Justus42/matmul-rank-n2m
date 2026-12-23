@@ -11720,3 +11720,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Offen:** #1984 (Lean 44/9) und #1986 (Lean E₁₁-Festigkeit). Ihre Checks liefen beim Ablegen noch.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `.gitignore`.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertachtundvierzigster Teil: Lean-Auftrag für die binäre Breite neunzehn
+
+- **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-opus-lean-m19.md`, auf Justus' Wunsch. Zu zeigen ist 94 ≤ R über `ZMod 2` bei m = 19. Ein Matrixeintrag ist mit dem Auftrag freigegeben. Verteilen erst nach dem Merge von #1984.
+- **Lesenotiz:** Dots Zwischenstand zu A₁₀–A₁₂ über jedem Körper, so wie Justus ihn aus dem Chat weitergegeben hat.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertneunundvierzigster Teil: binäre Steigung in Lean
+
+- **Aufgenommen (Merge-Commit):** #1984, Opus `opus-lean-kopplungspreis`. 44m + 1 ≤ 9·R über `ZMod 2` steht in Lean. Alle 21 Jobs in Actions sind grün. Der Workflow hat genau einen neuen Matrixeintrag, wie der Auftrag ihn erlaubt.
+- **Zurück:** `opus-lean-kopplungspreis`.
+- **Damit verteilbar:** `opus-lean-m19`.
+- **Offen:** #1986, die Checks laufen noch.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
