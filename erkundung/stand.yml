@@ -313,6 +313,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: chatgpt-14-8-schluss, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.8, Tupel (2,2,1) und (2,2,2)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-8-schluss.md", status: abgelegt, seit: "2026-12-23" }
   - { id: fable-sechzehner-satz, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "F₂: Kostet jedes gesparte Produkt sechzehn Spalten (m ≥ 16k)? Übergreifender Satz statt Fallanalysen für 50 bis 75", datei: "erkundung/moonshots/auftrag-fable-sechzehner-satz.md", status: abgelegt, seit: "2026-12-23" }
   - { id: opus-f2-lean-plan, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂-Eintrag m = 10 bis 19: Abhängigkeitskarte, Wiederverwendung der Pakete e11 und m19, neuer Lean-Plan für 60, 65, 70, 75 mit Arbeitspaketen", datei: "erkundung/lean-machbarkeit/auftrag-opus-f2-lean-plan.md", status: zurueck, seit: "2026-12-23", hinweis: "#2026" }
   - { id: opus-14-3-theta, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: ⟨3,2,14⟩, Profil 14.3 mit θ ≥ 1, Übertragung der 13.3-Kette", datei: "erkundung/char2-allgemein/auftrag-opus-14-3-theta.md", status: zurueck, seit: "2026-12-23", hinweis: "#2027; offen H1–H7" }

@@ -11892,5 +11892,6 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-14-8-d-vier-rest.md` mit Prüfer: (2,2,3) fällt. Offen bei 14.8 sind (2,2,1) und (2,2,2). Nicht gegengelesen.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-d-vier-rest.txt`.
+- **Neuer Auftrag (Dot):** `chatgpt-14-8-schluss`, die Tupel (2,2,1) und (2,2,2).
 - **Neuer Auftrag (Fable):** `fable-sechzehner-satz`. Erzwingt über F₂ jede Ersparnis k die Breite m ≥ 16k? Ein solcher Satz ersetzt die Fallanalysen für 50 bis 75. Verteilt wird er nur auf Justus' Wort.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
