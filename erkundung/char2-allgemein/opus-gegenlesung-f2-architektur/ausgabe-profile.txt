@@ -1,0 +1,59 @@
+== check point 1: residual profiles (k,g,d,e,h*,n) ==
+m=10 stages={'DIM': 2, 'F': 2, 'K': 1, 'K+': 1, 'Q0': 1, 'SK': 1}
+   A10    (1, 0, 0, 0, 2, 3) rho_H in [0]  SK keeps
+m=11 stages={'DIM': 4, 'F': 4, 'K': 3, 'K+': 3, 'Q0': 2, 'SK': 2}
+   A11    (1, 0, 0, 0, 3, 3) rho_H in [0]  SK keeps
+   E11    (1, 0, 1, 0, 0, 4) rho_H in [1]  SK keeps
+m=12 stages={'DIM': 5, 'F': 5, 'K': 4, 'K+': 4, 'Q0': 2, 'SK': 2}
+   12.1   (1, 0, 0, 0, 4, 3) rho_H in [0]  SK keeps
+   12.3   (1, 0, 1, 0, 1, 4) rho_H in [0, 1]  SK keeps
+m=13 stages={'DIM': 7, 'F': 7, 'K': 6, 'K+': 6, 'Q0': 5, 'SK': 3}
+   13.1   (1, 0, 0, 0, 5, 3) rho_H in [0]  SK keeps
+   13.2   (1, 0, 0, 1, 2, 4) rho_H in [0]  SK keeps
+   13.3   (1, 0, 1, 0, 2, 4) rho_H in [0, 1]  SK keeps
+   13.5   (1, 1, 0, 0, 3, 4) rho_H in [0, 1]  SK removes
+   13.7   (1, 1, 1, 0, 0, 5) rho_H in [2, 3]  SK removes
+m=14 stages={'DIM': 11, 'F': 11, 'K': 9, 'K+': 9, 'Q0': 7, 'SK': 5}
+   14.1   (1, 0, 0, 0, 6, 3) rho_H in [0]  SK keeps
+   14.2   (1, 0, 0, 1, 3, 4) rho_H in [0]  SK keeps
+   14.3   (1, 0, 1, 0, 3, 4) rho_H in [0, 1]  SK keeps
+   14.7   (1, 0, 1, 1, 0, 5) rho_H in [1]  SK keeps
+   14.8   (1, 0, 2, 0, 0, 5) rho_H in [1, 2, 3]  SK keeps
+   14.5   (1, 1, 0, 0, 4, 4) rho_H in [0, 1]  SK removes
+   14.9   (1, 1, 1, 0, 1, 5) rho_H in [1, 2, 3]  SK removes
+m=15 stages={'DIM': 13, 'F': 13, 'K': 12, 'K+': 12, 'Q0': 8, 'SK': 5}
+   15.1   (1, 0, 0, 0, 7, 3) rho_H in [0]  SK keeps
+   15.2   (1, 0, 0, 1, 4, 4) rho_H in [0]  SK keeps
+   15.3   (1, 0, 1, 0, 4, 4) rho_H in [0, 1]  SK keeps
+   15.9   (1, 0, 1, 1, 1, 5) rho_H in [0, 1]  SK keeps
+   15.10  (1, 0, 2, 0, 1, 5) rho_H in [0, 1, 2, 3]  SK keeps
+   15.6   (1, 1, 0, 0, 5, 4) rho_H in [0, 1]  SK removes
+   15.12  (1, 1, 1, 0, 2, 5) rho_H in [0, 1, 2, 3]  SK removes
+   15.17  (1, 2, 1, 0, 0, 6) rho_H in [3, 4]  SK removes
+m=19 stages={'DIM': 4, 'F': 4, 'K': 2, 'K+': 1, 'Q0': 1, 'SK': 1}
+   19     (2, 0, 0, 0, 3, 6) rho_H in [0]  SK keeps
+counts after K/K+/Q0 and after SK: [(1, 1), (2, 2), (2, 2), (5, 3), (7, 5), (8, 5), (1, 1)]
+
+== check point 2: arithmetic of (G1)-(G3) on the SK residue with d>0 ==
+   E11    kH before (G3): [11]  pairs after (G1)-(G2): [(11, 21)]  tuples {(11, 21): 2}
+   12.3   kH before (G3): [11, 12]  pairs after (G1)-(G2): [(12, 23), (11, 21)]  tuples {(12, 23): 8, (11, 21): 2}
+   13.3   kH before (G3): [11, 12]  pairs after (G1)-(G2): [(12, 23), (12, 24), (11, 21)]  tuples {(12, 23): 8, (12, 24): 8, (11, 21): 2}
+   14.3   kH before (G3): [11, 12]  pairs after (G1)-(G2): [(12, 23), (12, 24), (11, 21)]  tuples {(12, 23): 8, (12, 24): 8, (11, 21): 2}
+   14.7   kH before (G3): [14]  pairs after (G1)-(G2): [(14, 27)]  tuples {(14, 27): 2}
+   14.8   kH before (G3): [12, 13, 14]  pairs after (G1)-(G2): [(14, 27)]  tuples {(14, 27): 16}
+   15.3   kH before (G3): [11, 12]  pairs after (G1)-(G2): [(12, 23), (12, 24), (11, 21)]  tuples {(12, 23): 8, (12, 24): 8, (11, 21): 2}
+   15.9   kH before (G3): [14, 15]  pairs after (G1)-(G2): [(15, 29), (14, 27)]  tuples {(15, 29): 8, (14, 27): 2}
+   15.10  kH before (G3): [12, 13, 14, 15]  pairs after (G1)-(G2): [(15, 29), (14, 27)]  tuples {(15, 29): 27, (14, 27): 16}
+
+== check point 3: partial lift arithmetic for d=0 (Dot section 2.2) ==
+   A10    n=3 c=1 delta=1 dim B0=2 = h*=2
+   A11    n=3 c=2 delta=3 dim B0=3 = h*=3
+   12.1   n=3 c=3 delta=5 dim B0=4 = h*=4
+   13.1   n=3 c=4 delta=7 dim B0=5 = h*=5
+   13.2   n=4 c=1 delta=1 dim B0=2 = h*=2
+   14.1   n=3 c=5 delta=9 dim B0=6 = h*=6
+   14.2   n=4 c=2 delta=3 dim B0=3 = h*=3
+   15.1   n=3 c=6 delta=11 dim B0=7 = h*=7
+   15.2   n=4 c=3 delta=5 dim B0=4 = h*=4
+   19     n=6 c=1 delta=0 dim B0=3 = h*=3
+all asserts passed
