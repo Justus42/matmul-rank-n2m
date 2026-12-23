@@ -1,0 +1,6 @@
+Begleitchat-Nachlauf zu opus-gegenlesung-m12-ohne-e11 (#1974), 23.12.2026, zwei Kerne
+sh run.sh alle, Teile eigen, A12, C12 Rahmen/Nr. 3/Nr. 4, C12 Nr. 1/5–8/Lemma B, C12 Nr. 2 Lifts: alle Vergleiche „gleich“
+bis auf „Dot Nr. 1 Rest“. Die Abweichung ist ein Umgebungsfehler: example.py importiert bit.py, und bei gesetztem
+PYTHONSAFEPATH fehlt der Suchpfad. Mit PYTHONPATH=. einzeln neu gelaufen: alle zehn Einträge in SHA256SUMS OK.
+Der Teil „unabhängiger Nachbau (opus-nachbau-c12-lifts, --full)“ und der Rest liefen beim Ablegen noch
+(auf zwei Kernen über 30 Minuten); das Ergebnis folgt im nächsten LOG-Teil.

@@ -1169,3 +1169,45 @@ Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und 
 - **Ansatz 3:** π′ ≥ 2 in der ganzen Klasse n = 5. Die Resttafel hat die Zeilen R1a, R1b, R1c (Ω = 18) und R2 (Ω = 19). Ziel B verlangt dort rechte Ränge ≥ 15 bzw. ≥ 16; die sind nicht hergeleitet.
 - **Nächster Angriff (vermutet):** R1a oder R2. Der gemeinsame Fehlerkanal modulo H₀ soll T gleichzeitig mit den beiden Defektklassen erzwingen.
 - **Einordnung:** 14.7 ist deutlich enger geworden, aber nicht geschlossen. Gebündelte Gegenlesung beider Dot-Berichte an Opus: `auftrag-opus-gegenlesung-frobenius-ziel-b.md`.
+
+## Opus, #1973: Gegenlesung von Dots zweitem Rahmen und Profil 14.7 (23.12.2026)
+
+`erkundung/char2-allgemein/opus-gegenlesung-frobenius-ziel-b.md`. Der Lauf ist gleich: beide Dot-Prüfer und `gegen.py`.
+- **Urteil: Beide Berichte tragen.** Fehler in der Mathematik gibt es keine. Die fünf Korrekturen betreffen Belegart und Verweise.
+- F §4 ist für die ganze Klasse {14.7, 14.8} gegenstandslos, auch nicht mit H₀ zu retten.
+- Z §2.3 benutzt weder die 55 noch die Nichtexistenz von E₁₁.
+- **Teil 2 (vermutet):**
+  1. Ziel B über den konstanten Teil: rank{B_t} ≥ rank{A_t ⊗ η_t} ist hergeleitet; dass dieser Rang die Schwellen 15 und 16 erreicht, ist vermutet.
+  2. In R1 bestimmt der erste Fehler die Kubikklasse T. Der nächste Ausschluss liegt eher in einer Trägertafel mit T als in Ziel B.
+  3. R1a, R1b, R2 lassen sich in der Paarbasis einheitlich behandeln.
+
+## Opus, #1974: Hängt die 60 an E₁₁? (23.12.2026)
+
+`erkundung/a10-a12/opus-gegenlesung-m12-ohne-e11.md`. Der Nachlauf (alle sechs Teile) ist unten im LOG-Eintrag vermerkt.
+- **Urteil: trägt mit Korrektur. R₂(12) = 60 hängt weder an E₁₁ noch an der 55 noch an Lemma S mit k = 11.**
+  - A₁₂ fällt über die Rahmenbrücke und AS §§3–6. Fables Weg über Satz 3 wird nicht gebraucht.
+  - C₁₂ braucht zwei Ersetzungen: K5e (Restbreite zwei statt eins) und K5f (Schranke 18 bei j = 1 statt der 55).
+  - Gebraucht werden nur R(9) ≥ 45, R(2) = 11, R(1) = 6, B-040 und B-043.
+- **Vorbehalte:**
+  - V1: Ein C₁₂-Teilfall schließt mit demselben Beweismuster wie E₁₁ §§3–5. Hätte jenes einen Fehler, wäre der Teilfall neu zu prüfen.
+  - V2: Der Projektionsschritt ist nur nachgelaufen.
+  - V4: Die `.out`-Dateien von Nr. 1 Rest fehlen wegen `.gitignore`; das widerspricht der Lesenotiz a10-a12, Z. 850.
+- **Teil 2:** Lage §3 lösen (ist im Nachtrag 23.12. geschehen); Lean-Satz „60 ≤ R, falls A₁₂ und C₁₂ fallen“ ohne `NoProfile11`; gezielte Gegenlesung des Absatzes L = 21, u = 1, ℓ₀ = 1 in Hebel §3.
+
+## Opus, #1972: Lean, binärer Nullpunkt (23.12.2026)
+
+`erkundung/char2-allgemein/opus-lean-e11-binaerer-punkt.md`. Der Build in Actions ist grün.
+- Lokales Modell, Teilerschluss und Widerspruch beim binären Nullpunkt stehen. Die Festigkeit der Matrix N (Astra Schritt 2(b)) ist nur als Annahme `IsConstMat` eingebaut.
+- Rang drei ist damit bis auf diese eine Annahme geschlossen. Astra §5 ist nicht begonnen.
+
+## Dot, Upload: Kopplungspreis und Steigung 44/9 über F₂ (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-f2-kopplungspreis-44-9.md`. Der Prüfer stand im Text; ich habe ihn als `pruefer.py` herausgelöst, er ist nachgelaufen und gleich.
+- **Behauptet ist über F₂: 9R ≥ 44m + 1 für jedes m, also Steigung ≥ 44/9.** Bisher stand dort 327/67 [gg].
+- Der Schritt über Fable hinaus: ρ_H ≤ u_S (Frobenius-Dreh, Lemma D mit u_S statt u) zusammen mit den Lean-Sätzen u_S + ν ≤ d + q und q ≤ g + d. Fable hatte dafür ρ_H = 0 angenommen.
+- Ohne Rang kleinerer Breite, ohne E₁₁, C₁₂, A₁₃.
+- §§3–6 verschärfen nur endlich:
+  - Syzygienfreiheit für jedes ρ_H;
+  - R ≥ 5m − max(⌊2m/19⌋, ⌊(m − 2)/9⌋), um eins besser als bisher ab etwa m = 27;
+  - ein einziger Rand bei m = 9k + 2.
+- **Einordnung:** Das hebt die asymptotische Untergrenze über F₂ von 327/67 ≈ 4,8806 auf 44/9 ≈ 4,8889. Der Abstand zu 54/11, der oberen Schranke bei Körpern mit mindestens drei Elementen, wäre dann 2/99. Die neue Schranke gilt nur über F₂. Sie ist nicht gegengelesen. Gegenlesung an Opus vergeben (`auftrag-opus-gegenlesung-kopplungspreis.md`), zuerst §2.

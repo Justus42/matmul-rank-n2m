@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **939.**, der nächste der **940.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **940.**, der nächste der **941.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -435,3 +435,8 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **23.12., 06:30:** #1967 (straffer Zweig bei 14 ohne E₁₁) und #1968 (Lean, Rang drei, nichtbinär) sind aufgenommen. Dots zweiter Rahmen ist abgelegt. Neue Aufträge: Lean binärer Nullpunkt (Opus) und 14.7 mit Ziel B (Dot). Offen ist die Entscheidung, ob Opus' Vermutung „60 ohne E₁₁“ geprüft wird. Dots Frobenius-Bericht wird zusammen mit der Antwort zu 14.7 gegengelesen. LOG-Teil 937, nächster der 938.
 - **23.12., 06:00, Stufe 18:** Die A₉-Einreichung (2f2a8f12) hat Palomars automatische Durchsicht ohne Befund bestanden. Justus hat die Registrierung beantragt. Sobald die Registernummer da ist: Nummer und Datum im Hinweis am Ergebnis `a9` nachtragen, Stufe 18 abschließen (Archivierung nur auf Anweisung von Justus). Außerdem ist der Auftrag `opus-gegenlesung-m12-ohne-e11` abgelegt. LOG-Teil 938, nächster der 939.
 - **23.12., 06:15:** Dots Antwort zu 14.7 ist abgelegt; kein Ausschluss, Rest R1a–c und R2. Die gebündelte Gegenlesung beider Dot-Berichte ist an Opus vergeben (`opus-gegenlesung-frobenius-ziel-b`). Offen sind außerdem `opus-lean-e11-binaerer-punkt`, `opus-gegenlesung-m12-ohne-e11` und die Registernummer für A₉. LOG-Teil 939, nächster der 940.
+- **23.12., 08:30:** #1972, #1973 und #1974 sind aufgenommen, Dots Steigung 44/9 über F₂ ist abgelegt. Die Gegenlesung dazu ist an Opus vergeben (`opus-gegenlesung-kopplungspreis`).
+  - Lage §3: Die 60 hängt nicht mehr an E₁₁; an E₁₁ hängt nur noch die 55.
+  - Nachtragen: das Ergebnis des vollen Lift-Nachbaus aus dem Nachlauf zu #1974.
+  - Offen: die Registernummer für A₉; die Entscheidung von Justus, ob `r-3213` und die anderen F₂-Ränge die Prosa-Ergebnisse zeigen sollen.
+  - LOG-Teil 940, nächster der 941.
