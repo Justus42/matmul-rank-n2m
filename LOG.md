@@ -11832,3 +11832,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neue Aufträge:** `opus-gegenlesung-14-8-teil` (alle drei 14.8-Berichte gebündelt) und `chatgpt-14-8-u-zwei`.
 - **Offen:** #2012 und #2013 warten auf Actions; ihre Folgeaufträge sind entworfen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiundsechzigster Teil: E₁₁ u = 2 in Lean, m = 19 bedingt, 14.8 (2,1,2) und (2,1,3)
+
+- **Aufgenommen:** #2012 (Opus, `opus-lean-e11-schluss`): E₁₁ Fall u = 2 in Lean abgeschlossen. 22 Jobs grün.
+- **Aufgenommen:** #2013 (Opus, `opus-lean-m19-zeilen`): bedingter Endsatz `rank_m19_of_binary`; `BinTight` ist vermutlich noch zu schwach. 22 Jobs grün.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-14-8-u-zwei.md` mit Prüfer: (2,1,2) und (2,1,3) fallen ganz; bei 14.8 bleiben sieben Tupel. Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-8-u-zwei.txt`.
+- **Neue Aufträge:** `opus-lean-e11-u-eins` (mit Hinweis, dass Astras offene Frage aus §7 durch Dots letzten Datensatz beantwortet und gegengelesen ist), `opus-lean-m19-bintight`, `chatgpt-14-8-d-eins`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

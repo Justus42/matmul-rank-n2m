@@ -1420,3 +1420,15 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **23 Paare:** Der gemeinsame Kandidatenschnitt über alle gewöhnlichen Punkte lässt keinen der 61 Schlüssel übrig.
 - **22 Paare:** Eine Lage überlebt den lokalen Paarpreis. Sie fällt erst am gemeinsamen Fano-Label-Lift: Alle sieben Punkte müssen dieselbe Verschiebung in I³ tragen. Die Negativkontrolle `--control` zeigt, dass genau diese Bedingung den Ausschluss trägt.
 - **Einordnung:** (2,1,1) fällt ganz, neun Tupel bleiben. Die Rechnung ist umfangreich. Gegenlesung jetzt gebündelt mit D und R.
+
+## Opus: E₁₁ u = 2 in Lean (#2012) und m = 19 bedingt (#2013), 23.12.2026
+
+- **#2012:** Der Fall u = 2 von E₁₁ steht in Lean (`u_two_false`). Offen sind u ≤ 1 und die Fallunterscheidung nach k_H (`hbin` in `E11Kubik`, `SyzU` für k_H = 10). Opus fragte, ob die Prosa u ≤ 1 schließt. Das tut sie: Dots letzter Datensatz beantwortet die offene Frage aus Astra §7 und ist in #1720 und #1733 gegengelesen.
+- **#2013:** Der Endsatz 94 steht bedingt auf `∀ X, ¬ BinTight X`. Der Syzygienraum ist jetzt Kern einer binären Matrix, und die 21 Ω-Zeilen sind binär unabhängig. Opus vermutet, dass `BinTight` ohne Y-Daten zu schwach ist.
+
+## Dot: 14.8, (2,1,2) und (2,1,3) (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-14-8-u-zwei.md`. Prüfer nachgelaufen und gleich.
+- **Neu:** der feste Rohsyzygienraum K₁ mit dim K₁ ≤ j(ℒ) + j(U), auch bei Y-Fehler. Er erzwingt bei u = 2 ein lineares Büschel ohne festes ξ, bei u = 3 einen Sechserraum. Dazu kommt der Mehrreferenzlift, bei dem alle Reste im selben u-dimensionalen Ausgabekern liegen.
+- **Ergebnis:** (2,1,2) fällt bei 24 + Einzel und bei 23 + Dreier, (2,1,3) im linearen und im quadratischen Zweig. Den quadratischen Zweig hat ein zweiter, unabhängig kodierter Prüfer bestätigt.
+- **Rest:** sieben Tupel, (1,2,u) und (2,2,u). Nicht gegengelesen.
