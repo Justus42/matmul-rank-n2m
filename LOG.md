@@ -11610,3 +11610,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `r-3213`.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertachtunddreißigster Teil: Palomars Durchsicht des A₉-Eintrags und Auftrag zur Breite zwölf
+
+- **Stufe 18, Palomar:** Die Einreichung bei `stufe18` 2f2a8f12 hat die mechanische Prüfung bestanden. Die automatische Durchsicht (23.12., 02:09:18 UTC, codex:gpt-6.2-sol) fand keine Probleme. Justus hat am 23.12. um 04:50:42 UTC die Registrierung beantragt (Bildschirmfoto). Eine Registernummer steht noch aus. In `erkundung/stand.yml` als Hinweis am Ergebnis `a9` eingetragen. Unter `palomar` geht das nicht, weil das Schema dort eine B-Nummer verlangt und A₉ keine hat.
+- **Neuer Auftrag:** `erkundung/a10-a12/auftrag-opus-gegenlesung-m12-ohne-e11.md`, auf Justus' Ja. Er prüft Opus' Vermutung aus #1967, dass R₂(12) = 60 nicht an E₁₁ hängt.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `stufe18`.
