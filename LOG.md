@@ -11597,3 +11597,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `r-3213`.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebenunddreißigster Teil: straffer Zweig bei vierzehn, Rang drei in Lean, zweiter Rahmen
+
+- **Aufgenommen (Merge-Commits):**
+  - #1967, Opus `opus-gegenlesung-typ-3000-4001`: trägt mit Korrektur. Der straffe Zweig bei 14 hängt nicht an E₁₁.
+  - #1968, Opus `opus-lean-e11-rang-drei`: Rang drei, der nichtbinäre Nullpunkt ist in Lean geschlossen. Der Build in Actions ist grün. Der Workflow hat genau einen neuen Matrixeintrag, wie der Auftrag ihn erlaubt.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-zweiter-rahmen-frobenius.md` mit ZIP. Ohne Auftrag, im Anschluss an #1965.
+- **Nachgerechnet:** Dots Kontrollen und Opus' `run.sh --rahmen`, beide gleich.
+- **Zurück:** `opus-gegenlesung-typ-3000-4001`, `opus-lean-e11-rang-drei`.
+- **Neue Aufträge:** `auftrag-opus-lean-e11-binaerer-punkt.md` (ohne Workflowänderung), `auftrag-chatgpt-14-7-ziel-b.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotizen, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `r-3213`.

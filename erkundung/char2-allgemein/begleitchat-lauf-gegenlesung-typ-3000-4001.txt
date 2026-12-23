@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu opus-gegenlesung-typ-3000-4001 (#1967), 23.12.2026
+sh run.sh --rahmen: typ-3000 identical, typ-4001 identical, mark14.py ohne 3n-Filter identical, nachbau14 identical, rahmen.py 18 identical; Rückgabecode 0, 4 min 10 s.

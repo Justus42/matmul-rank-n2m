@@ -58,3 +58,11 @@ Hinweis von Dot: Lao, Pham, Ta, Vu, „Block Tensor Rank of Sum-Rank Metric Code
 - Zählen trägt bis 39/8 bzw. 44/9, und nur unter Zusatzannahmen. Bis 54/11 fehlt ein geometrisches Argument.
 - **Vermutet:** Steigung 54/11 bei mindestens drei Körperelementen, 79/16 über F₂.
 - **Werkzeug:** die beiden Kennzahlen n und T je Verfahren, berechenbar mit `profile.py`. Als Kandidat für die untere Seite: Eine Schranke für T oder n in Abhängigkeit von k würde direkt eine Steigungsschranke geben.
+
+## Dot: Ω-Relationsbudget im zweiten Rahmen (23.12.2026)
+
+Aus `erkundung/char2-allgemein/chatgpt-zweiter-rahmen-frobenius.md` (nicht gegengelesen). Werkzeug: i′ ≤ max(0, b_Ω − 3), mit b_Ω = |Ω| − rank(B_t : t ∈ Ω).
+
+Grund: Jede auf Ω getragene Ausgaberichtung w ⊗ x mit binär unabhängigem w hat zwei Eigenschaften. Ihr Träger spannt links den ganzen sechsdimensionalen Faktorraum. Und sie erzwingt mindestens vier unabhängige rechte Relationen.
+
+Einsetzbar als Trägertest für jede künftige Aufzählung mit Ω-Ausgabeträgern. Als Bindeglied zu Fables Kennzahlen n und T der Kandidat, um die zweite Kette zu begrenzen.
