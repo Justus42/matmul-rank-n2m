@@ -1,0 +1,25 @@
+# V-E11I-LEAN: E₁₁ in Lean, Anschluss an den Algorithmus – Reduktion mit binären rechten Formen und Astra §5.1 Abs. 1–2 gebaut, Festigkeit und Endsatz offen
+
+- **Ziel (offen):** R_F₂(⟨3,2,11⟩) ≥ 55 in Lean ohne die Annahme `NoProfile11`, außerhalb der Stufen.
+  - Fünfzehnter Abschnitt: Anschluss der Endtests an den Algorithmus über `BinaryFrameAB` (`paket-m19`, `BinaryFrameBeta.lean`).
+  - Auftrag: `erkundung/char2-allgemein/auftrag-opus-lean-e11-anschluss.md`. Bericht: `erkundung/char2-allgemein/opus-lean-e11-anschluss.md`.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`, ungeprüft):** Modul `E11Anschluss.lean` in `erkundung/char2-allgemein/lean/paket-e11-rang-drei/`.
+  - `eleven_rank_of_noE11AB`: 55 ≤ R_F₂(⟨3,2,11⟩) aus `NoProfile11AB (ZMod 2) profileE11`, der Aussage über Rahmen mit binären linken **und** rechten Faktoren. `NoProfile11` ⇒ `NoProfile11AB`.
+  - `sheared_path`, `q_path`, `p_path`, `carrier_label`, `wv_label`: Linker und rechter Pfad sind binäre Formen in denselben inneren Variablen s' = T₀₀ + zT₁₀, t' = T₀₁ + zT₁₁; rechts mit vertauschten Zeilen und dem gemeinsamen Faktor (det T)⁻¹.
+  - `exists_binary_carrier`: Astra §5.1 Abs. 1 mit binärem Träger Λ.
+  - `second_par`: Astra §5.1 Abs. 2 ohne Festigkeit. B = a·h − X(p)⁻¹·ζ_p·f liegt in D, ist nicht null, verschwindet auf Y außerhalb der Geraden und spannt die Abbildungen in D mit dieser Verschwindung.
+  - `pair_zero`: Verschwinden von Σ v q_M und Σ v p_M an einer Stelle ⇒ beide binären Zeilensummen null.
+- **Woran es hängt:**
+  - Festigkeit und Binarität von B₁, B₂ (Astra: „Er ist konstant“), Koordinaten C = (0,0,1), P = (1,1,0), Unabhängigkeit der fünf Formen.
+  - Dot §2.1 am Algorithmus (Projektion, Ziele), dann `sec2_core` für u = 2.
+  - Astra §6 für u ≤ 1: Annullator F, K = Z^⊥, Paarung mit Z fehlen im Paket vollständig.
+- **Was hilft (hergeleitet):**
+  - `BinaryFrameAB` zerfällt definitionsgemäß in `E11Rahmen.IsFrame` und zwei β-Voraussetzungen; die vorhandenen E₁₁-Module bleiben unverändert benutzbar.
+  - Fremde Module über Pfade in der Bauliste einbinden statt Dateien zu kopieren; `stage` nimmt jeden Pfad unter `erkundung/` an. Der Workflow bleibt unverändert.
+  - Binarität einer Lösung: das lineare System mit binären Einträgen über F₂ lösen (`exists_ne_zero_of_map` mit `E11RangEins.phi`) und das Bild ≠ 0 über die Unabhängigkeit der q_j zeigen.
+- **Gescheitert:** nichts Mathematisches. Den Zweig u ≤ 1 vorzuziehen habe ich nicht versucht, weil im Paket die Grundlagen von Astra §6 fehlen.
+- **Technisches:**
+  - Inverse von T: `Matrix.inv_def`, `Matrix.adjugate_fin_two`, `Ring.inverse_eq_inv'`, `field_simp`, `linear_combination … * h2'`.
+  - `*ᵥ` braucht `open scoped Matrix`; `if_true` ist veraltet (`ite_true`).
+  - Kopien unter `lean/YangBounds/` vor dem Commit löschen.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-anschluss`, 23.12.2026.
