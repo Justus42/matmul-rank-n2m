@@ -1,0 +1,414 @@
+== lists of the report folders: UZ product-rest 62, DE product-rest 564, DE full-output-rest 62, q3 representatives 145
+== linreg 24
+Q spaces 651
+Q with unique F4 relation line: 630, search nodes 136317684, tables after point price, B*>=24, rank-3 relation: 6615
+B* distribution: 24:6594 26:21
+universal Brent test passed (all Q): 1638
+Y target kernel distribution after Brent: 24:1638
+Y target kernel >= 24 (all Q): 1638
+  Dot representative Q (1,2,4,8): tables 129, Brent 60, Y kernel 60
+  Dot representative Q (1,2,8,16): tables 0, Brent 0, Y kernel 0
+  Dot representative Q (1,2,8,20): tables 0, Brent 0, Y kernel 0
+  Dot representative Q (1,2,8,32): tables 13, Brent 1, Y kernel 1
+  Dot representative Q (1,2,12,32): tables 9, Brent 1, Y kernel 1
+  Dot representative Q (1,8,20,38): tables 0, Brent 0, Y kernel 0
+  Dot representative Q (1,10,20,32): tables 0, Brent 0, Y kernel 0
+  sum over the seven representatives: tables 151, Brent 62, Y kernel 62
+  Brent orbit size 252, in set 252, with Q among the seven representatives 12
+  Brent orbit size 1008, in set 1008, with Q among the seven representatives 48
+  Brent orbit size 126, in set 126, with Q among the seven representatives 1
+  Brent orbit size 252, in set 252, with Q among the seven representatives 1
+  Brent: 1638 keys, 4 orbits, closed under GL3 x GL2: yes
+  final orbit size 252, in set 252, with Q among the seven representatives 12
+  final orbit size 1008, in set 1008, with Q among the seven representatives 48
+  final orbit size 126, in set 126, with Q among the seven representatives 1
+  final orbit size 252, in set 252, with Q among the seven representatives 1
+  final: 1638 keys, 4 orbits, closed under GL3 x GL2: yes
+file uz/product-rest.txt: 62 tables (62 keys), Q among representatives 62, in own Brent set 62, in own final set 62; own Brent set restricted to the representatives: 62
+file de/full-output-rest.txt: 62 tables (62 keys), Q among representatives 62, in own Brent set 62, in own final set 62; own Brent set restricted to the representatives: 62
+== linreg 23 (representative Q only)
+Q spaces 651
+Q with unique F4 relation line: 5, search nodes 4063900, tables after point price, B*>=23, rank-3 relation: 1495
+B* distribution: 23:1344 24:150 26:1
+universal Brent test passed (all Q): 564
+Y target kernel distribution after Brent: 23:502 24:62
+Y target kernel >= 24 (all Q): 62
+  Dot representative Q (1,2,4,8): tables 1095, Brent 460, Y kernel 60
+  Dot representative Q (1,2,8,16): tables 0, Brent 0, Y kernel 0
+  Dot representative Q (1,2,8,20): tables 14, Brent 0, Y kernel 0
+  Dot representative Q (1,2,8,32): tables 197, Brent 53, Y kernel 1
+  Dot representative Q (1,2,12,32): tables 164, Brent 47, Y kernel 1
+  Dot representative Q (1,8,20,38): tables 0, Brent 0, Y kernel 0
+  Dot representative Q (1,10,20,32): tables 25, Brent 4, Y kernel 0
+  sum over the seven representatives: tables 1495, Brent 564, Y kernel 62
+file ../de/product-rest.txt: 564 tables (564 keys), Q among representatives 564, in own Brent set 564, in own final set 62; own final set restricted to the representatives: 62
+file ../de/full-output-rest.txt: 62 tables (62 keys), Q among representatives 62, in own Brent set 62, in own final set 62; own final set restricted to the representatives: 62
+== quadreg 2 (c = 4)
+t 2: Q spaces 651, point price <= 18: 651
+orbits 7, covered 651
+bases of moving forms: 24
+Dot representatives read: 7, in 7 own orbits
+  orbit 0 rep (1,2,4,8) size 21: tables 165, with F4 basis 129  [Dot representative]
+  orbit 1 rep (1,2,8,16) size 7: tables 0, with F4 basis 0  [Dot representative]
+  orbit 2 rep (1,2,8,20) size 63: tables 0, with F4 basis 0  [Dot representative]
+  orbit 3 rep (1,2,8,32) size 126: tables 30, with F4 basis 13  [Dot representative]
+  orbit 4 rep (1,2,12,32) size 252: tables 15, with F4 basis 9  [Dot representative]
+  orbit 5 rep (1,8,20,38) size 14: tables 1, with F4 basis 0  [Dot representative]
+  orbit 6 rep (1,10,20,32) size 168: tables 2, with F4 basis 0  [Dot representative]
+tables (ranks >= 2, B* >= 24) on own representatives: 213, B*: 24:212 26:1
+tables with at least one F4-admissible basis: 151
+cases (table, basis): 5112, F4 cases 2028, active 1728 (F4 and active 1026)
+universal product-space test (active and 42 targets): all cases 0, F4 cases 0
+histogram over F4 cases, orbits of Dot representatives (active, dim of S cap targets : count):
+  0 34 : 648
+  0 35 : 336
+  0 39 : 18
+  1 34 : 240
+  1 35 : 234
+  1 36 : 180
+  1 37 : 360
+  1 38 : 12
+== quadreg 2 1 (control)
+t 2: Q spaces 651, point price <= 18: 651
+orbits 7, covered 651
+bases of moving forms: 24
+Dot representatives read: 7, in 7 own orbits
+  orbit 0 rep (1,2,4,8) size 21: tables 165, with F4 basis 129  [Dot representative]
+  orbit 1 rep (1,2,8,16) size 7: tables 0, with F4 basis 0  [Dot representative]
+  orbit 2 rep (1,2,8,20) size 63: tables 0, with F4 basis 0  [Dot representative]
+  orbit 3 rep (1,2,8,32) size 126: tables 30, with F4 basis 13  [Dot representative]
+  orbit 4 rep (1,2,12,32) size 252: tables 15, with F4 basis 9  [Dot representative]
+  orbit 5 rep (1,8,20,38) size 14: tables 1, with F4 basis 0  [Dot representative]
+  orbit 6 rep (1,10,20,32) size 168: tables 2, with F4 basis 0  [Dot representative]
+tables (ranks >= 2, B* >= 24) on own representatives: 213, B*: 24:212 26:1
+tables with at least one F4-admissible basis: 151
+cases (table, basis): 5112, F4 cases 2028, active 1728 (F4 and active 1026)
+universal product-space test (active and 42 targets): all cases 0, F4 cases 0
+histogram over F4 cases, orbits of Dot representatives (active, dim of S cap targets : count):
+  0 34 : 648
+  0 35 : 336
+  0 39 : 18
+  1 34 : 240
+  1 35 : 234
+  1 36 : 180
+  1 37 : 360
+  1 38 : 12
+== quadreg 3 (c = 3)
+t 3: Q spaces 3309747, point price <= 18: 1720243
+orbits 145, covered 1720243
+bases of moving forms: 168
+Dot representatives read: 145, in 145 own orbits
+  orbit 0 rep (1,2,4,8) size 147: tables 165, with F4 basis 129  [Dot representative]
+  orbit 1 rep (1,2,4,80) size 294: tables 53, with F4 basis 53  [Dot representative]
+  orbit 2 rep (1,2,8,16) size 49: tables 0, with F4 basis 0  [Dot representative]
+  orbit 3 rep (1,2,8,20) size 441: tables 0, with F4 basis 0  [Dot representative]
+  orbit 4 rep (1,2,8,32) size 882: tables 30, with F4 basis 13  [Dot representative]
+  orbit 5 rep (1,2,8,64) size 147: tables 0, with F4 basis 0  [Dot representative]
+  orbit 6 rep (1,2,8,68) size 441: tables 0, with F4 basis 0  [Dot representative]
+  orbit 7 rep (1,2,8,80) size 441: tables 0, with F4 basis 0  [Dot representative]
+  orbit 8 rep (1,2,8,84) size 441: tables 0, with F4 basis 0  [Dot representative]
+  orbit 9 rep (1,2,8,96) size 1764: tables 0, with F4 basis 0  [Dot representative]
+  orbit 10 rep (1,2,8,128) size 882: tables 0, with F4 basis 0  [Dot representative]
+  orbit 11 rep (1,2,8,132) size 1764: tables 0, with F4 basis 0  [Dot representative]
+  orbit 12 rep (1,2,8,160) size 3528: tables 0, with F4 basis 0  [Dot representative]
+  orbit 13 rep (1,2,8,256) size 7056: tables 2, with F4 basis 1  [Dot representative]
+  orbit 14 rep (1,2,8,272) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 15 rep (1,2,12,32) size 1764: tables 15, with F4 basis 9  [Dot representative]
+  orbit 16 rep (1,2,12,80) size 882: tables 0, with F4 basis 0  [Dot representative]
+  orbit 17 rep (1,2,12,96) size 1764: tables 0, with F4 basis 0  [Dot representative]
+  orbit 18 rep (1,2,12,132) size 882: tables 0, with F4 basis 0  [Dot representative]
+  orbit 19 rep (1,2,12,160) size 3528: tables 0, with F4 basis 0  [Dot representative]
+  orbit 20 rep (1,2,12,256) size 7056: tables 2, with F4 basis 2  [Dot representative]
+  orbit 21 rep (1,2,12,272) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 22 rep (1,2,32,80) size 7056: tables 2, with F4 basis 2  [Dot representative]
+  orbit 23 rep (1,2,32,84) size 7056: tables 2, with F4 basis 2  [Dot representative]
+  orbit 24 rep (1,2,32,256) size 784: tables 3, with F4 basis 3  [Dot representative]
+  orbit 25 rep (1,2,32,264) size 7056: tables 1, with F4 basis 1  [Dot representative]
+  orbit 26 rep (1,2,32,320) size 7056: tables 7, with F4 basis 7  [Dot representative]
+  orbit 27 rep (1,2,32,336) size 14112: tables 4, with F4 basis 3  [Dot representative]
+  orbit 28 rep (1,2,80,160) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 29 rep (1,2,84,160) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 30 rep (1,2,96,272) size 4704: tables 0, with F4 basis 0  [Dot representative]
+  orbit 31 rep (1,2,96,304) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 32 rep (1,8,20,38) size 98: tables 1, with F4 basis 0  [Dot representative]
+  orbit 33 rep (1,8,20,64) size 294: tables 0, with F4 basis 0  [Dot representative]
+  orbit 34 rep (1,8,20,66) size 882: tables 0, with F4 basis 0  [Dot representative]
+  orbit 35 rep (1,8,20,68) size 882: tables 0, with F4 basis 0  [Dot representative]
+  orbit 36 rep (1,8,20,102) size 294: tables 0, with F4 basis 0  [Dot representative]
+  orbit 37 rep (1,8,20,128) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 38 rep (1,8,20,160) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 39 rep (1,8,66,128) size 1764: tables 0, with F4 basis 0  [Dot representative]
+  orbit 40 rep (1,8,66,132) size 1764: tables 0, with F4 basis 0  [Dot representative]
+  orbit 41 rep (1,8,66,160) size 3528: tables 0, with F4 basis 0  [Dot representative]
+  orbit 42 rep (1,8,66,256) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 43 rep (1,8,66,272) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 44 rep (1,8,84,128) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 45 rep (1,8,84,160) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 46 rep (1,8,128,258) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 47 rep (1,8,128,260) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 48 rep (1,8,128,276) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 49 rep (1,8,132,262) size 2352: tables 0, with F4 basis 0  [Dot representative]
+  orbit 50 rep (1,8,132,272) size 4704: tables 0, with F4 basis 0  [Dot representative]
+  orbit 51 rep (1,8,132,276) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 52 rep (1,10,16,68) size 1764: tables 0, with F4 basis 0  [Dot representative]
+  orbit 53 rep (1,10,16,96) size 3528: tables 0, with F4 basis 0  [Dot representative]
+  orbit 54 rep (1,10,16,256) size 4704: tables 0, with F4 basis 0  [Dot representative]
+  orbit 55 rep (1,10,16,258) size 4704: tables 0, with F4 basis 0  [Dot representative]
+  orbit 56 rep (1,10,20,32) size 1176: tables 2, with F4 basis 0  [Dot representative]
+  orbit 57 rep (1,10,20,68) size 1764: tables 0, with F4 basis 0  [Dot representative]
+  orbit 58 rep (1,10,20,96) size 3528: tables 0, with F4 basis 0  [Dot representative]
+  orbit 59 rep (1,10,20,128) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 60 rep (1,10,20,160) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 61 rep (1,10,20,256) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 62 rep (1,10,20,258) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 63 rep (1,10,32,68) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 64 rep (1,10,32,80) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 65 rep (1,10,32,84) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 66 rep (1,10,32,128) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 67 rep (1,10,32,132) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 68 rep (1,10,32,258) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 69 rep (1,10,32,272) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 70 rep (1,10,32,320) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 71 rep (1,10,32,336) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 72 rep (1,10,32,384) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 73 rep (1,10,32,386) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 74 rep (1,10,68,160) size 1176: tables 0, with F4 basis 0  [Dot representative]
+  orbit 75 rep (1,10,68,176) size 3528: tables 0, with F4 basis 0  [Dot representative]
+  orbit 76 rep (1,10,68,304) size 2352: tables 0, with F4 basis 0  [Dot representative]
+  orbit 77 rep (1,10,96,384) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 78 rep (1,10,96,386) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 79 rep (1,10,128,260) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 80 rep (1,10,128,288) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 81 rep (1,10,128,290) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 82 rep (1,10,132,260) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 83 rep (1,10,132,262) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 84 rep (1,10,132,288) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 85 rep (1,10,132,290) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 86 rep (1,10,160,256) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 87 rep (1,10,160,258) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 88 rep (1,10,160,260) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 89 rep (1,10,160,262) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 90 rep (1,10,160,288) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 91 rep (1,10,160,290) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 92 rep (1,10,160,292) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 93 rep (1,16,36,192) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 94 rep (1,16,36,196) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 95 rep (1,16,36,448) size 4704: tables 2, with F4 basis 1  [Dot representative]
+  orbit 96 rep (1,16,36,450) size 4704: tables 1, with F4 basis 0  [Dot representative]
+  orbit 97 rep (1,16,96,132) size 3528: tables 0, with F4 basis 0  [Dot representative]
+  orbit 98 rep (1,16,96,140) size 7056: tables 0, with F4 basis 0  [Dot representative]
+  orbit 99 rep (1,16,96,164) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 100 rep (1,16,96,258) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 101 rep (1,16,96,290) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 102 rep (1,16,96,296) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 103 rep (1,16,96,298) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 104 rep (1,16,98,256) size 9408: tables 0, with F4 basis 0  [Dot representative]
+  orbit 105 rep (1,16,98,258) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 106 rep (1,16,98,288) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 107 rep (1,16,100,164) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 108 rep (1,16,100,258) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 109 rep (1,16,100,288) size 4704: tables 0, with F4 basis 0  [Dot representative]
+  orbit 110 rep (1,16,100,290) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 111 rep (1,16,100,386) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 112 rep (1,16,100,416) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 113 rep (1,16,100,424) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 114 rep (1,16,192,294) size 4704: tables 0, with F4 basis 0  [Dot representative]
+  orbit 115 rep (1,16,196,262) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 116 rep (1,16,196,264) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 117 rep (1,16,196,268) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 118 rep (1,16,196,290) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 119 rep (1,16,196,294) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 120 rep (1,16,228,258) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 121 rep (1,16,228,262) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 122 rep (1,16,228,292) size 1176: tables 2, with F4 basis 1  [Dot representative]
+  orbit 123 rep (1,16,228,294) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 124 rep (1,20,38,136) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 125 rep (1,20,38,196) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 126 rep (1,20,96,164) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 127 rep (1,20,96,290) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 128 rep (1,20,96,386) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 129 rep (1,20,100,136) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 130 rep (1,20,100,160) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 131 rep (1,20,100,258) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 132 rep (1,20,100,290) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 133 rep (1,20,160,268) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 134 rep (1,20,160,322) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 135 rep (1,20,160,328) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 136 rep (1,20,224,290) size 9408: tables 0, with F4 basis 0  [Dot representative]
+  orbit 137 rep (1,20,224,296) size 28224: tables 0, with F4 basis 0  [Dot representative]
+  orbit 138 rep (1,80,160,280) size 9408: tables 0, with F4 basis 0  [Dot representative]
+  orbit 139 rep (1,80,164,284) size 9408: tables 0, with F4 basis 0  [Dot representative]
+  orbit 140 rep (10,20,35,68) size 9408: tables 0, with F4 basis 0  [Dot representative]
+  orbit 141 rep (10,20,68,160) size 4704: tables 0, with F4 basis 0  [Dot representative]
+  orbit 142 rep (10,20,68,166) size 14112: tables 0, with F4 basis 0  [Dot representative]
+  orbit 143 rep (10,20,68,258) size 1176: tables 0, with F4 basis 0  [Dot representative]
+  orbit 144 rep (10,20,68,262) size 28224: tables 0, with F4 basis 0  [Dot representative]
+tables (ranks >= 2, B* >= 24) on own representatives: 294, B*: 24:292 26:2
+tables with at least one F4-admissible basis: 227
+cases (table, basis): 49392, F4 cases 28512, active 26184 (F4 and active 18528)
+universal product-space test (active and 42 targets): all cases 0, F4 cases 0
+histogram over F4 cases, orbits of Dot representatives (active, dim of S cap targets : count):
+  0 34 : 5664
+  0 35 : 4032
+  0 39 : 288
+  1 34 : 3852
+  1 35 : 4260
+  1 36 : 2532
+  1 37 : 5478
+  1 38 : 996
+  1 39 : 1344
+  1 40 : 60
+  1 41 : 6
+== o18 on lin-final-24.txt (all key parts)
+key parts 7, models 1638, O18 (u=3, Y'=Y_pure) passes 0
+best rank(a,z)-rank(z): 14:252 15:1260 16:126
+all keys rank(a,z)-rank(z): 15:1260 16:378
+normal rank l: 17:1260 18:378
+== o18 on lin-final-24.txt (key r only: product-space test with Y pure)
+key parts 0, models 1638, O18 (u=3, Y'=Y_pure) passes 0
+best rank(a,z)-rank(z): 14:252 15:1260 16:126
+all keys rank(a,z)-rank(z): 15:1260 16:378
+normal rank l: 17:1260 18:378
+== o18 on the 62 tables of de/full-output-rest.txt
+table 4098 8194 16384 32800 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4098 8194 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4098 8194 16384 32816 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4098 8194 16384 33040 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4098 8194 16386 32800 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4098 8194 16386 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4098 8194 16386 32816 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4098 8194 16386 33040 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4099 8192 32808 131072 (Q -1 rep): Y_pure target kernel 24, l 18, groups 16, best rank(a,z)-rank(z) 16 (all keys 16), O18 fails
+table 4099 8192 16384 32800 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4099 8192 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4099 8192 16384 32816 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4099 8192 16384 33040 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4099 8192 16387 32800 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4099 8192 16387 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4099 8192 16387 32816 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4099 8192 16387 33040 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4121 8194 49177 131072 (Q -1 rep): Y_pure target kernel 24, l 18, groups 21, best rank(a,z)-rank(z) 14 (all keys 16), O18 fails
+table 4114 8210 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4114 8210 16402 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4123 8192 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4123 8192 16411 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4101 8192 16384 32816 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4101 8192 16384 32818 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4101 8194 16384 32816 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4101 8194 16384 32818 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4101 8197 16384 32816 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4101 8197 16384 32818 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4101 8198 16384 32816 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4101 8198 16384 32818 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4102 8197 16387 32800 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4102 8197 16387 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4102 8198 16384 32800 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4102 8198 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4103 8192 16384 32800 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4103 8192 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4103 8194 16386 32800 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4103 8194 16386 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8192 16384 32770 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8192 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8192 16384 33026 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8208 16384 32770 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8208 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8208 16384 33026 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8232 16384 32770 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8232 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8232 16384 33026 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8240 16384 32770 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8240 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4136 8240 16384 33026 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4144 8232 16408 32770 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4144 8232 16408 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4144 8232 16408 33026 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4144 8240 16384 32770 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4144 8240 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4144 8240 16384 33026 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4152 8192 16384 32770 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4152 8192 16384 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4152 8192 16384 33026 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4152 8208 16400 32770 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4152 8208 16400 32802 (Q -1 rep): Y_pure target kernel 24, l 17, groups 12, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+table 4152 8208 16400 33026 (Q -1 rep): Y_pure target kernel 24, l 17, groups 15, best rank(a,z)-rank(z) 15 (all keys 15), O18 fails
+key parts 7, models 62, O18 (u=3, Y'=Y_pure) passes 0
+best rank(a,z)-rank(z): 14:1 15:60 16:1
+all keys rank(a,z)-rank(z): 15:60 16:2
+normal rank l: 17:60 18:2
+final tables on the representatives: bound 24 and bound 23 identical (62)
+== DE simcost on alternative representatives
+GL 168 6
+keys 62
+orbit 1008 48 (211, 1024, 65731, 8288)
+orbit 252 12 (8336, 9218, 65666, 16480)
+orbit 252 1 (147, 1088, 65699, 131072)
+orbit 126 1 (81, 1024, 8226, 131072)
+MIN 1 18 28 4 4 4 4 4 4 4
+MIN 2 18 21 3 3 3 3 3 3 3
+POINT 1 86 cap 8
+POINT 2 61 cap 8
+POINT 3 86 cap 8
+POINT 4 61 cap 8
+POINT 5 86 cap 8
+POINT 6 3 cap 6
+POINT 7 86 cap 8
+JOIN 6 3
+JOIN 2 128
+JOIN 4 1497
+JOIN 1 7108
+JOIN 3 6356
+JOIN 5 492
+JOIN 7 0
+T 81 1024 8226 131072 B 24 l 18 ok 000
+MIN 2 18 34 5 5 5 5 5 4 5
+MIN 2 18 34 5 5 5 5 5 4 5
+MIN 2 18 34 5 5 5 5 5 4 5
+T 147 1088 65699 131072 B 24 l 18 ok 000
+MIN 1 17 31 4 5 4 4 5 4 5
+MIN 2 17 24 3 4 3 3 4 3 4
+POINT 1 11 cap 6
+POINT 2 3 cap 7
+POINT 3 20 cap 6
+POINT 4 13 cap 6
+POINT 5 7 cap 7
+POINT 6 29 cap 6
+POINT 7 6 cap 7
+JOIN 2 3
+JOIN 7 13
+JOIN 5 11
+JOIN 1 1
+JOIN 4 1
+JOIN 3 0
+T 211 1024 65731 8288 B 24 l 17 ok 000
+MIN 1 17 25 3 3 4 3 4 4 4
+POINT 1 152 cap 5
+POINT 2 178 cap 5
+POINT 3 170 cap 6
+POINT 4 178 cap 5
+POINT 5 170 cap 6
+POINT 6 96 cap 6
+POINT 7 508 cap 6
+JOIN 6 96
+JOIN 1 451
+JOIN 3 706
+JOIN 5 0
+MIN 2 17 18 2 2 3 2 3 3 3
+POINT 1 221 cap 7
+POINT 2 261 cap 7
+POINT 3 229 cap 8
+POINT 4 261 cap 7
+POINT 5 229 cap 8
+POINT 6 167 cap 8
+POINT 7 696 cap 8
+JOIN 6 167
+JOIN 1 6564
+JOIN 3 163539
+JOIN 5 966802
+JOIN 2 362112
+JOIN 4 72
+JOIN 7 0
+T 8336 9218 65666 16480 B 24 l 17 ok 000
+summary 4 0 0 0
+simcost-rest.txt empty
+== end
