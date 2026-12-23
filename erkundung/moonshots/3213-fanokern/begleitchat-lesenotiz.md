@@ -1280,3 +1280,14 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - In jedem straffen A-Profil ist der Rang der rechten Ω-Paare höchstens m − 1, ohne S^(1) = J. Daraus folgen zwei gemeinsame Relationen.
 - In den beiden tatsächlichen Pappus-64ern fallen damit alle H-erhaltenden Ω-Quotienten auf m = 10, 11 und 12.
 - Das ist noch kein Ausschluss, aber eine deutliche Eingrenzung.
+
+## Dot, Auftrag chatgpt-a-profile-allgemein: A₁₀–A₁₂ über jedem Körper (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-a-profile-allgemein.md` mit ZIP. Der Lauf ist gleich, die Eingaben sind byte-gleich mit den Pappus-Dateien im Repo. Kein Ausschluss; Dot hat nach drei Ansätzen nach der Abbruchregel abgebrochen.
+- **Körperunabhängig:** Der straffe H-Raum und der ganze quadratische Relationsraum lassen sich über dem Grundkörper wählen. Der Abstieg funktioniert also ohne Binarität.
+- **Neu:** Der rechte Ω-Paarrang ist höchstens m − 1, und es gibt mindestens zwei gemeinsame Pfadrelationen, ohne S^(1) = J. Bei primitiver Matrix gilt ein Grad-(j+2)-Preis.
+- **Neu bei A₁₀ (L = 18, reine Dreipunktpfade):** Jede gemeinsame Relationsebene braucht ein lokales proportionales H-Paar. Die Teilklasse ohne ein solches Paar fällt, über jedem Körper und ohne Annahme über die Wurzelzahl.
+- **Pappus-Kontrolle:** Die echten 64er über F₃ und F₄ haben genau solche lokalen Wiederholungen. Kein H-erhaltender Ω-Quotient fällt auf 10–12.
+- **B₁₀:** #1418 deckt Charakteristik zwei ab und ist frei-modular, nicht binär. Für 2 ≠ 0 gibt es die ältere Fall-2-Kette. #1418 ist weiterhin nicht gegengelesen.
+- **Rest:** A₁₀ mit lokalen H-Paaren (Paarklassen zusammen mit der Kompatibilitätskubik), unreine und nichtinzidente Pfade, L = 17 in Charakteristik zwei, A₁₁ und A₁₂.
+- **Einordnung:** solide Teilfortschritte, aber noch kein Weg zu R(⟨3,2,10⟩) = 50 über jedem Körper. Nicht gegengelesen.

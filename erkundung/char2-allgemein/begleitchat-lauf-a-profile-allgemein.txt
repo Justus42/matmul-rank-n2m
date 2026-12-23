@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu chatgpt-a-profile-allgemein (23.12.2026)
+sh run.sh: „All reference outputs match.“ (budgets, aprofile, skeleton), Rückgabecode 0, 17 s. Die beiden JSON-Eingaben sind byte-gleich mit erkundung/steigung-fuenf/pappus/3x2x13-r64-gf3-new.json und -gf4-new.json (SHA-256 wie im Bericht).
