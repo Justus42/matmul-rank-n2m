@@ -1341,3 +1341,11 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **Satz Q:** 7K ≤ 91D + 17u − 72ρ. Der Kern ist der gemeinsame Normalenkanal der Fehler E und E′. Mit einer dritten Richtung ℓ kostet der nichtnormale Teil drei statt sechs Auswertungen.
 - **Steigung:** 3027/619 ≈ 4,89015 mit Fables Satz 1, ohne ihn 3819/781 ≈ 4,88988. Die erste neue Untergrenze liegt bei m = 173.
 - **Einordnung:** β_eff = 96/7, nicht 6. Der Zugewinn gegenüber 885/181 ist 72/112039. Die Ecke der Relaxation (ρ = 2/3, t = 0) hängt jetzt an den Rängen von Φ, Ξ und η. Nicht gegengelesen.
+
+## Opus: Gegenlesung von Fables Randtyp-Steigung (#1998, 23.12.2026)
+
+`erkundung/moonshots/claude/opus-gegenlesung-fable-randtyp.md`. Gesamturteil: trägt. Prüfpunkt 4 trägt mit Korrektur.
+- Satz 1, der Paarraum D₁ und 181·R ≥ 885·m tragen. Die Kette ist an 688 Rahmen nachgerechnet, mit eigener Körperarithmetik.
+- **Korrektur:** Hebel 3 bringt β nahe 6 nur für c ≤ 3. Allgemein gilt m/k ≥ 9 + 3/(2c), denn der schlechteste Fall ist ρ_H = 0.
+- **Decke:** 93/19 ist die Grenze der Zeilen I1 und I2 überhaupt. Die Profile mit d = 0 und 2m = 19k erfüllen alle heutigen Zeilen. Wer weiter will, braucht eine neue Zeile auch für d = 0.
+- **Kernschritt:** Er ist nur hergeleitet. Kein bekanntes Verfahren hat eine quadratische H-Relation. Opus empfiehlt, ihn durch Lean zu sichern; geschätzter Umfang wie `SlopePairSpace.lean`.

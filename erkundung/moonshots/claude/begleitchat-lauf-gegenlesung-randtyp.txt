@@ -1,0 +1,7 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3, numpy 2.5.3, galois 0.5.1)
+
+#1998 Opus, opus-gegenlesung-fable-randtyp/run.sh (PYTHONPATH=., Eingaben aus verfahren/ und
+erkundung/steigung-fuenf/pappus/ mitgenommen), 58 s, rc=0:
+  arithmetik.txt         gleich
+  kernschritt-seed1.txt  gleich (344 Rahmen, K2(H) != 0: 0, "all checks passed")
+  kernschritt-seed2.txt  gleich (344 Rahmen, K2(H) != 0: 0, "all checks passed")

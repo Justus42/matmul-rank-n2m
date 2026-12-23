@@ -11777,3 +11777,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** Prüfer gleich, die linearen Zertifikate unabhängig bestätigt (`begleitchat-lauf-quadrikpreis.txt`).
 - **Neue Aufträge:** `opus-lean-e11-endtests` und `opus-gegenlesung-quadrikpreis`; der zweite erst nach Rückkehr von `opus-gegenlesung-fable-randtyp`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfundfünfzigster Teil: Gegenlesung der Randtyp-Steigung, Büschelauftrag an Dot
+
+- **Aufgenommen:** #1998 (Opus, `opus-gegenlesung-fable-randtyp`). Fables Satz 1 und 181·R ≥ 885·m tragen. Korrektur zu Hebel 3: β nahe 6 verlangt c ≤ 3. 93/19 ist die Decke der heutigen Zeilen I1 und I2. Der Kernschritt ist nur hergeleitet, an echten quadratischen Relationen ist er nicht nachgerechnet.
+- **Nachgerechnet:** Opus' Programme, Ergebnisse in `erkundung/moonshots/claude/begleitchat-lauf-gegenlesung-randtyp.txt`.
+- **Neuer Auftrag:** `chatgpt-bueschel-14-7` (Dots Weg 1, Prüfstein Restzeilen von 14.7). `opus-gegenlesung-quadrikpreis` ist jetzt verteilbar.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
