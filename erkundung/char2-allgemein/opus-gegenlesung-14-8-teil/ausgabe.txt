@@ -1,0 +1,37 @@
+=== f4_rang_zwei.py ===
+mode 0 allowed nonzero products 27585 span rank 66 admissible y [0, 21, 42, 63] as GF4 triples [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]
+mode 1 allowed nonzero products 27585 span rank 66 admissible y [0, 21, 42, 63] as GF4 triples [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]
+GL3(F2) orbits on PG(2,4): [7, 14] group order 168
+mode 0 null point [(0, 0, 1)] binary
+mode 1 null point [(1, 2, 0)] non-binary
+control without (P4): span rank 72
+=== syzygien.cpp ===
+dim R P1=3, dim R P2=6, j(<F_R>)=0
+b=2: spaces <F_R,F> tested 67108863, with j>0: 0
+b=3: random spaces 2000000, max j=1, histogram: j=0:1995672 j=1:4328
+b=4: random spaces 2000000, max j=3, histogram: j=0:1986753 j=1:13091 j=2:134 j=3:22
+=== modelle.py ===
+Q' classes under GL2 x GL2: [2, 3, 3, 9, 18]
+  class size 18 rep (1, 8) determinant nonzero
+  class size 9 rep (1, 6) determinant nonzero
+  class size 2 rep (6, 11) determinant nonzero
+  class size 3 rep (1, 2) generically inadmissible
+  class size 3 rep (1, 4) determinant nonzero
+Q' rep (1, 8) dfs nodes 404933 keys with sum rk<=18 3558 keys after B*>=24 and rank 3 at w 13
+Q' rep (1, 6) dfs nodes 190087 keys with sum rk<=18 1394 keys after B*>=24 and rank 3 at w 0
+Q' rep (6, 11) dfs nodes 73387 keys with sum rk<=18 433 keys after B*>=24 and rank 3 at w 0
+Q' rep (1, 4) dfs nodes 735954 keys with sum rk<=18 8100 keys after B*>=24 and rank 3 at w 129
+keys before Brent 142 B* formula (1) vs direct span: disagreements 0
+keys passing own Brent span test 61 B* values [24]
+R register: tables 6478 keys 142 ; after Brent: tables 2477 keys 61
+key sets equal before Brent: True ; after Brent: True
+every key class complete under Brent (all tables of a passing key pass): True
+class sizes after Brent [(29, 49), (88, 12)]
+own Brent test on all 6478 tables agrees with key verdict: True
+=== bahnen.py ===
+orbit sizes of all keys / members among the 61 / representative:
+   126 1 (65537, 131200, 17, 2176)
+   252 12 (65537, 147588, 17, 1024)
+   1008 48 (65537, 131200, 17, 1024)
+keys of the 61 not reached by the three representatives: 0
+all.cpp 22-pair rest: 48 keys; equal to third orbit: True
