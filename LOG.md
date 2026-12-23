@@ -11868,3 +11868,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neuer Auftrag:** `chatgpt-14-8-d-vier-rest`.
 - **Status:** Alle Lean-Ergebnisse liegen unter `erkundung/` und sind ungeprüft. Den Status setzt Justus.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechsundsechzigster Teil: Zuschnitt des F₂-Eintrags, drei Opus-Aufträge
+
+- **Entscheidung von Justus:** Der F₂-Eintrag umfasst m = 10 bis 19, also auch die 70 und die 75. Er wartet, bis beide stehen.
+- **Neue Aufträge an Opus 5.5:**
+  - `opus-f2-lean-plan`: Abhängigkeitskarte und neuer Lean-Plan für 60 bis 75.
+  - `opus-14-3-theta`: Profil 14.3 mit θ ≥ 1.
+  - `opus-m15-f2-lage`: Lage bei m = 15 und erste Ausschlüsse.
+- Die drei Aufträge können parallel laufen. Dot bleibt bei 14.8.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`.
