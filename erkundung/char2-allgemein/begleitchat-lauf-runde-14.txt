@@ -1,0 +1,10 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3, gcc/g++)
+
+1. Dot, chatgpt-14-8-rest (Prüfer aus dem ZIP), PYTHONSAFEPATH=1 sh run.sh:
+   Referenzvergleich OK, rc=0, 73 s (mit Übersetzung der C++-Programme).
+
+2. #2010 Opus, opus-gegenlesung-bueschel-14-7/run.sh: beide Berichtsprüfer gleich,
+   gegen.py identisch mit ausgabe.txt, rc=0, 36 s.
+
+3. #2007 (paket-e11-rang-drei) und #2008 (paket-m19): GitHub Actions je 22 Jobs grün
+   vor der Aufnahme.

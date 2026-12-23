@@ -1390,3 +1390,25 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **β ≥ 25:** Jeder solche Spann hat einen Vertreter mit d ≤ 1 und fällt damit, sofern der Ausschluss von 14.7 trägt.
 - **Offen:** zehn Rang-drei-Tupel mit D = 3, 4. Dort fehlt der eine Normalenplatz, der R2 schloss.
 - Nicht gegengelesen.
+
+## Opus: Gegenlesung der Büschelberichte zu 14.7 (#2010, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-gegenlesung-bueschel-14-7.md`. Fünf Prüfpunkte tragen, R §§1–2 trägt mit Korrektur. Gesamturteil: 14.7 fällt unter den übernommenen Eingängen.
+- **Ergänzungen:** K1: K35a an fester Farbe folgt aus Lemma F, nicht aus dem Lean-Satz. K2: R §2.2 gilt im Sinn der W*-Räume, nicht kanalweise.
+- Alle Zählungen hat Opus mit eigener Kodierung nachgebaut; sie stimmen.
+- **Teil 2:** Relationslift und Normalendecodierung sind breitenunabhängig und könnten als allgemeines Lemma die C₁₂-Analysen verkürzen. Die Spezialfarbe ist profilgebunden und für 14.8 und C₁₂ neu zu rechnen. Der alternierende Kern ist der stärkste Kandidat für 14.8.
+
+## Opus: E₁₁-Anschluss in Lean (#2007, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-lean-e11-anschluss.md`. Die β-Lücke war Buchführung: Mit `BinaryFrameAB` sind die rechten Pfade binär. Es stehen die Reduktion `eleven_rank_of_noE11AB` und Astra §5.1 bis `second_par`. Offen sind die Festigkeit von B (nach Opus ein bis zwei Rechenblöcke), die Koordinaten, Dot §2.1 am Algorithmus und der Zweig u ≤ 1. Für u ≤ 1 fehlt Astras §6 noch ganz.
+
+## Opus: binärer Abstieg bei m = 19 (#2008, 23.12.2026)
+
+`erkundung/char2-allgemein/opus-lean-m19-abstieg.md`. `binary_descent_m19` liefert sechs binäre Lösungen, deren Bilder eine Basis von H sind. Der allgemeine Satz `BinaryDescentRank` (Rang und Basis unter Körpererweiterung) ist auch für E₁₁ nutzbar. K_P ⊗ F = H_P⁰ ist offen und streicht die Wand nicht ganz. Offen sind das τ-System, die binären Punktkerne und die augmentierten Zeilen.
+
+## Dot: 14.8 am 24-Paar-Rand (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-14-8-rest.md`. Prüfer nachgelaufen und gleich.
+- **Ergebnis:** (2,1,1) fällt bei β = 24 in maximaler Paarbasis. Das Werkzeug ist ein gemeinsamer Normalen- und Brent-Lift: Alle Ω-Produkte müssen auf denselben Wert v_* abgestimmt sein. Dafür bräuchte man drei zusätzliche Y-Klassen, der Rand lässt aber nur zwei zu.
+- **Offen:** β ≤ 23. Eine gelockerte Probe mit drei beliebigen Y-Klassen lässt alle 2477 Modelle durch. Die Hängestelle ist die gleichzeitige Auswahl der Paar- und Dreierblöcke.
+- Bei β = 24 bleiben noch (2,1,2) und (2,1,3). Von den zehn Tupeln ist keines ganz geschlossen. Nicht gegengelesen.
