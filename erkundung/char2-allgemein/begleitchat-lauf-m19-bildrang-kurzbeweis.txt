@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu chatgpt-m19-bildrang-kurzbeweis (23.12.2026)
+Regressionstest aus §5 als regression.py herausgelöst: Ausgabe „2 42 0“, Assertion erfüllt, 0,4 s.

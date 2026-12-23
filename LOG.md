@@ -11752,3 +11752,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-chatgpt-e11-endtests-kurz.md`. Justus' Vorgabe: Fokus auf F₂; Astra steht bis zum nächsten Codex-Reset nicht zur Verfügung. Ziel ist, Astras Rechnerlisten in §5.1 und §6 durch kurze Herleitungen zu ersetzen, damit die 55 in Lean billiger wird.
 - **A₁₀ über jedem Körper:** vorerst geparkt.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiundfünfzigster Teil: Kurzbeweis des Bildrangs bei neunzehn
+
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-m19-bildrang-kurzbeweis.md`, ohne Auftragsdatei. Er gibt Bildrang ≤ 4j − 4 von Hand und ersetzt damit den endlichen Test bei m = 19.
+- **Nachgerechnet:** Den Regressionstest der lokalen Identitäten hat der Begleitchat herausgelöst und laufen lassen; das Ergebnis ist gleich.
+- **Hinweis:** Der Lean-Auftrag `opus-lean-m19`, Schritt 4, kann diesen Weg nehmen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

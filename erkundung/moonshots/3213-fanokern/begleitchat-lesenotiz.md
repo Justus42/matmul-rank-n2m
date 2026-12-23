@@ -1291,3 +1291,13 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **B₁₀:** #1418 deckt Charakteristik zwei ab und ist frei-modular, nicht binär. Für 2 ≠ 0 gibt es die ältere Fall-2-Kette. #1418 ist weiterhin nicht gegengelesen.
 - **Rest:** A₁₀ mit lokalen H-Paaren (Paarklassen zusammen mit der Kompatibilitätskubik), unreine und nichtinzidente Pfade, L = 17 in Charakteristik zwei, A₁₁ und A₁₂.
 - **Einordnung:** solide Teilfortschritte, aber noch kein Weg zu R(⟨3,2,10⟩) = 50 über jedem Körper. Nicht gegengelesen.
+
+## Dot, Nachtrag: Kurzbeweis Bildrang ≤ 4j − 4 bei m = 19 (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-m19-bildrang-kurzbeweis.md`. Den Regressionstest aus §5 habe ich herausgelöst; er ist nachgelaufen und gleich (2, 42, 0).
+- Er beweist Opus' Vermutung aus #1985, Teil 2 Punkt 2, von Hand.
+- **Fano-Parität:** Jede skalare Quadrik hat an den sieben Punkten eine gerade Summe. Die Wand W₀ wird von Q_* = (X₀², X₁², X₂²) erzeugt.
+- **Linienpreis:** Auf einer Geraden ist die formale Eichung genau eine Summenbedingung. Jede Nichtwandkoordinate steht auf vier Geraden zur Verfügung, jede aktive Gerade kostet eine Dimension.
+- **Ohne Wand:** Gemischter Rang drei erzwingt mindestens vier aktive Geraden, über die Zwei-Linien-Identität N + N′ = P × Q(P).
+- **Folge:** Der Rang ist höchstens j + 14 ≤ 20. Damit ist der endliche Test bei m = 19 ohne Aufzählung erledigt.
+- **Einordnung:** Für Lean ein großer Gewinn, denn statt etwa 8 000 Bahnzertifikaten genügen vier kleine Lemmata. Der Beweis ist nicht gegengelesen. Opus wird ihn bei der Formalisierung ohnehin Schritt für Schritt prüfen.
