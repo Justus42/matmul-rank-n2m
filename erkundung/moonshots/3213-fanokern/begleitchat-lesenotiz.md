@@ -1442,3 +1442,10 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 
 - **#2017:** 55 folgt in Lean aus `NoE11U1`. Es fehlen die vier Schritte aus Dots letztem Datensatz §§3–5. Opus vermutet, dass Dots §5 die Multiplizitätsrechnung von Astra §6 ganz ersetzt.
 - **#2018:** `not_binTightY` steht basisfrei. 94 folgt, sobald die Daten jedes Algorithmus `BinTightY` erfüllen; der größte Teil davon ist `LocGen`.
+
+## Dot: 14.8, (1,2,u) (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-14-8-d-eins.md`. Prüfer nachgelaufen und gleich.
+- **Neu:** Ohne C_Y = S_Y gibt es lokal nur 23 reine τ-Richtungen, aber eine einzige quer liegende Y-Relation, und die trifft alle sieben Punkte (Y3). Jeder lokale Pfadraum verliert dadurch im Punktquotienten eine Dimension. Dazu kommt der volle 18er-Ausgabelift (O18), der die fehlende Normalendimension als Koordinate behält.
+- **Ergebnis:** (1,2,1) und (1,2,2) fallen am gekoppelten Punktkostentest, (1,2,3) schon am Ausgabelift und im quadratischen Zweig.
+- **Rest bei 14.8:** (2,2,u), u = 1 bis 4. Nicht gegengelesen.
