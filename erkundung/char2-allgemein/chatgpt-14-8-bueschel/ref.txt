@@ -1,0 +1,19 @@
+GF4-Modus 0 Produkte 27585 Spannrang 66 Zielrichtungen [0, 21, 42, 63]
+GF4-Modus 1 Produkte 27585 Spannrang 66 Zielrichtungen [0, 21, 42, 63]
+(0, 2, 1) Rang2 und Rang3 ausgeschlossen
+(0, 2, 2) Rang2 und Rang3 ausgeschlossen
+(1, 1, 1) Rang2 und Rang3 ausgeschlossen
+(1, 1, 2) Rang2 und Rang3 ausgeschlossen
+(1, 2, 1) Rang3-Rest c>= 4 Omega= 19 Ausgabespann= 18
+(1, 2, 2) Rang3-Rest c>= 4 Omega= 20 Ausgabespann= 18
+(1, 2, 3) Rang3-Rest c>= 3 Omega= 21 Ausgabespann= 18
+(2, 0, 1) Rang2 und Rang3 ausgeschlossen
+(2, 0, 2) Rang2 und Rang3 ausgeschlossen
+(2, 1, 1) Rang3-Rest c>= 4 Omega= 19 Ausgabespann= 18
+(2, 1, 2) Rang3-Rest c>= 4 Omega= 20 Ausgabespann= 18
+(2, 1, 3) Rang3-Rest c>= 3 Omega= 21 Ausgabespann= 18
+(2, 2, 1) Rang3-Rest c>= 2 Omega= 20 Ausgabespann= 19
+(2, 2, 2) Rang3-Rest c>= 2 Omega= 21 Ausgabespann= 19
+(2, 2, 3) Rang3-Rest c>= 1 Omega= 22 Ausgabespann= 19
+(2, 2, 4) Rang3-Rest c>= 0 Omega= 23 Ausgabespann= 19
+Rest 10
