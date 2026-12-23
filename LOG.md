@@ -11841,3 +11841,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-8-u-zwei.txt`.
 - **Neue Aufträge:** `opus-lean-e11-u-eins` (mit Hinweis, dass Astras offene Frage aus §7 durch Dots letzten Datensatz beantwortet und gegengelesen ist), `opus-lean-m19-bintight`, `chatgpt-14-8-d-eins`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreiundsechzigster Teil: 14.8 gegengelesen, E₁₁ und m = 19 je bis auf einen Schritt
+
+- **Aufgenommen:** #2016 (Opus, `opus-gegenlesung-14-8-teil`): Die drei ersten 14.8-Berichte tragen, mit zwei Ergänzungen. Der vierte Bericht ist noch nicht gegengelesen.
+- **Aufgenommen:** #2017 (Opus, `opus-lean-e11-u-eins`): 55 in Lean bedingt auf `NoE11U1`. 22 Jobs grün.
+- **Aufgenommen:** #2018 (Opus, `opus-lean-m19-bintight`): die binäre Hälfte `not_binTightY`; 94 bedingt auf `binTightY_of`. 22 Jobs grün.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-8-gegenlesung.txt`.
+- **Neue Aufträge:** `opus-lean-e11-dot-schluss`, `opus-lean-m19-algodaten`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

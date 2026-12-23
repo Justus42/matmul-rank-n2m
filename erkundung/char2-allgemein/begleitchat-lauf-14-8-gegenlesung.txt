@@ -1,0 +1,8 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3, g++)
+
+1. #2016 Opus, opus-gegenlesung-14-8-teil/run.sh (Standardlauf, ohne --full): die drei
+   Berichtsprüfer melden "Referenzvergleich: OK"; eigene Ausgabe gleich ausgabe.txt;
+   rc=0, 7 min 21 s. Bahnen: 126/252/1008, alle 61 Schlüssel erreicht.
+
+2. #2017 (paket-e11-rang-drei) und #2018 (paket-m19): GitHub Actions je 22 Jobs grün
+   vor der Aufnahme.
