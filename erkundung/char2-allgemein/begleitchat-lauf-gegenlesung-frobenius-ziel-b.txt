@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu opus-gegenlesung-frobenius-ziel-b (#1973), 23.12.2026
+sh run.sh: beide Dot-Prüfer gleich, gegen.py identisch mit ausgabe.txt, Rückgabecode 0, 2 s.

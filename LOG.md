@@ -11627,3 +11627,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierzigster Teil: die Breite zwölf ohne E₁₁, Gegenlesung zur nächsten Breite, Steigung über F₂
+
+- **Aufgenommen (Merge-Commits):**
+  - #1972, Opus `opus-lean-e11-binaerer-punkt`: Der binäre Nullpunkt ist in Lean bis auf die Annahme `IsConstMat` geschlossen. Der Build in Actions ist grün.
+  - #1973, Opus `opus-gegenlesung-frobenius-ziel-b`: Beide Dot-Berichte tragen.
+  - #1974, Opus `opus-gegenlesung-m12-ohne-e11`: R₂(12) = 60 hängt nicht an E₁₁. Urteil: trägt mit Korrektur.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-f2-kopplungspreis-44-9.md`, ohne Auftragsdatei. Behauptet ist die Steigung 44/9 über F₂. Den Prüfer aus §7 hat der Begleitchat herausgelöst.
+- **Nachgerechnet:**
+  - Dots Prüfer und #1973: gleich.
+  - #1974: alle Teile bis auf den vollen Lift-Nachbau gleich. Eine Abweichung kam vom Suchpfad und war bei einem Einzellauf gleich. Der volle Nachbau lief beim Ablegen noch, siehe `begleitchat-lauf-gegenlesung-m12-ohne-e11.txt`.
+- **Zurück:** `opus-lean-e11-binaerer-punkt`, `opus-gegenlesung-frobenius-ziel-b`, `opus-gegenlesung-m12-ohne-e11`.
+- **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-opus-gegenlesung-kopplungspreis.md`.
+- **Nachgeführt:**
+  - `erkundung/lage-n2m.md` §3: Nachtrag vom 23.12. und die Liste der offenen Glieder.
+  - `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, die Ränge in `stand.yml`.

@@ -154,10 +154,15 @@ R₂(14) = 70 ? ──► R₂(15) = 75 ?   [offen]
 
 **Nachtrag 22.12.2026 (Begleitchat): 13.3 ohne die 55 und die 60.** Dots Atlas (`moonshots/3213-fanokern/chatgpt-13-3-ohne-fuenfundfuenfzig.md`) ersetzt die direkten Nutzungen der 55. Dots Satz P (`…/chatgpt-13-3-punktdirektheit.md`) gibt f₁ ≤ 1 ohne die 60: Ein Linienschnitt mit f(U) = 2 vererbt den H-Raum, und der geerbte 59er gehört nur zu C₁₂. Die C₁₂-Fallbeweise brauchen nach der Abhängigkeitsprüfung weder die 55 noch die 60 noch die Nichtexistenz von E₁₁ [gg: Opus #1942, trägt mit Vorbehalten]. Damit hängt m = 13 über F₂ **nicht** mehr an E₁₁ (11,21). Die Pfeile oben von 11 und 12 nach 13 gelten nur noch für den alten Weg. m = 11 und m = 12 hängen weiter an E₁₁ (A₁₂ über Lemma S mit k ≤ 11).
 
-**Glieder, die offen oder nur Prosa sind** (Stand 22.12.2026, Begleitchat):
-1. E₁₁ (11,21). Daran hängen die 55 und über A₁₂ die 60, nicht mehr m = 13. In Lean ist u = 2 teilweise erledigt (`paket-e11-elf`, #1940).
-2. R₂(12) = 60. Nur Prosa, gegengelesen, bedingt auf die Rahmeneingänge und auf E₁₁. Die C₁₂-Lifts sind nachgebaut (#1956).
-3. A₁₃: Dots Restfall (`a10-a12/chatgpt-a13-restfall.md`) ist nicht gegengelesen. Opus' Abstieg hat Dot in SK Teil 1 gegengelesen.
+**Nachtrag 23.12.2026 (Begleitchat): 12 ohne E₁₁, der straffe Zweig bei 14, Steigung 44/9.**
+- R₂(12) = 60 hängt weder an E₁₁ noch an der 55 noch an Lemma S mit k = 11 [gg: Opus #1974, trägt mit Korrektur; `a10-a12/opus-gegenlesung-m12-ohne-e11.md`]. A₁₂ fällt über die Rahmenbrücke und AS §§3–6. C₁₂ braucht nach zwei Ersetzungen (K5e, K5f) die 55 nicht. Der Pfeil 11 → 12 oben gilt nur noch für Fables Weg über Satz 3. Vorbehalt V1: Ein C₁₂-Teilfall schließt mit demselben Beweismuster wie E₁₁ §§3–5, ohne logisch davon abzuhängen.
+- Bei 14 fällt der straffe Zweig (14.1, 14.2, θ = 0 von 14.3) ohne E₁₁, C₁₂ und ohne die 55, 60, 65 [gg: Opus #1967]. 14.7 ist auf vier Restzeilen R1a–c, R2 eingeengt [Dot, gg: Opus #1973].
+- Dot behauptet über F₂ die Steigung 44/9 für jedes m, ohne Rang kleinerer Breite (`char2-allgemein/chatgpt-f2-kopplungspreis-44-9.md`). Das ist nicht gegengelesen; die Gegenlesung `opus-gegenlesung-kopplungspreis` ist vergeben.
+
+**Glieder, die offen oder nur Prosa sind** (Stand 23.12.2026, Begleitchat):
+1. E₁₁ (11,21). Daran hängt nur noch die 55, nicht mehr die 60 und nicht mehr m = 13. In Lean sind u = 2 und Rang drei teilweise erledigt (`paket-e11-elf` #1940, `paket-e11-rang-drei` #1968, #1972). Beim binären Nullpunkt fehlt noch die Festigkeit von N.
+2. R₂(12) = 60. Nur Prosa, gegengelesen, ohne E₁₁ [#1974]. Die C₁₂-Lifts sind nachgebaut (#1956), der Projektionsschritt ist nur nachgelaufen.
+3. A₁₃: Dots Restfall ist gegengelesen [Opus #1962]. Opus' Abstieg hat Dot in SK Teil 1 gegengelesen.
 4. m = 13 insgesamt: Prosa mit Programmen, nicht in Lean. Projektionsschritt der C₁₂-Lifts nur nachgelaufen.
 5. m = 14, 15: R₂(13) = 65 liegt jetzt als Prosa vor. Der Zweig θ = 0 von 14.3 und 15.3 ist der straffe Typ und offen. `opus56-moonshot-m14-m15.md` ist nicht gegengelesen.
 

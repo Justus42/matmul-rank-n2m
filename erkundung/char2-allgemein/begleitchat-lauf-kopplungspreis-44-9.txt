@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu chatgpt-f2-kopplungspreis-44-9 (23.12.2026)
+Prüfer aus §7 des Berichts als pruefer.py herausgelöst, Ausgabe aus dem Bericht als ausgabe.txt; sh run.sh: zeichengleich.

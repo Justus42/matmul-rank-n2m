@@ -1,0 +1,30 @@
+# V-E11P-LEAN: E₁₁ in Lean, Fall (11, 21), Rang drei – der binäre Nullpunkt ist bis auf die Festigkeit von N geschlossen
+
+- **Ziel (offen):** `Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11` in Lean, außerhalb der Stufen.
+  - Elfter Abschnitt: der binäre Nullpunkt im Fall Rang drei, Astra §4 Abs. 8 (`erkundung/a10-a12/codex-astra-e11-c12-f2.md`).
+  - Eingang sind `E11RangDrei.rank_three_binary_point` und `E11RangDrei.exists_omega_place`.
+  - Auftrag: `erkundung/char2-allgemein/auftrag-opus-lean-e11-binaerer-punkt.md`. Bericht: `erkundung/char2-allgemein/opus-lean-e11-binaerer-punkt.md`.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`, ungeprüft):** Modul `erkundung/char2-allgemein/lean/paket-e11-rang-drei/E11BinaerPunkt.lean`, für jeden Grundkörper k mit 2 = 0.
+  - `cross_raw`: ã × b̃ = det T · ℓ⁻² · (p′ × q′) an jeder Stelle, p′, q′ die Spalten von c_t. Dazu `aT_raw`, `Lf_aT`.
+  - `deg_neg_one`: der Teilerschluss in k[z] („Faktor vom Grad −1 null“).
+  - `perp_basis`, `mem_span_of_perp`: zwei konstante Vektoren senkrecht zu P liegen im Urbild. „Urbild genau zweidimensional“ braucht man dafür nicht.
+  - `rank_three_binary_false_of_const`, `rank_three_false_of_const`: Rang drei ist unmöglich, wenn N fest ist (`IsConstMat`).
+- **Woran es hängt: an der Festigkeit von N (Astra Schritt 2(b) und §4 Abs. 3).**
+  - `IsConstMat M N` heißt: Jeder Eintrag ist μ mal eine feste k-Kombination der Beta-Vektoren der ersten Zeile. Das steht als Annahme, nicht hergeleitet.
+  - Ohne Festigkeit gibt es punktweise keinen Widerspruch. An einer einzelnen Stelle lassen sich h_x(t), h_y(t) mit B h_x = A h_y frei wählen. Die Annahme trägt also den Schluss.
+  - Astra leitet die Festigkeit aus Brent ab: Die Koeffizienten von (s a + t b) ⊗ (s q + t p) liegen in S, in Charakteristik zwei also a_i q_k, b_i p_k und a_i p_k − b_i q_k. Dazu kommt die Zerlegung von V_Y nach den drei Gruppen mit gleicher linker Kernrichtung. Das ist neue Infrastruktur und passte nicht in diesen Auftrag.
+- **Gescheitert: Ersatz über lokale Kerne.** Die Zählung aus dem nichtbinären Fall (`E11RangDrei.core`, `count_quad`) trägt im binären Fall nicht.
+  - Am Nullpunkt P selbst ist rr_P = 0.
+  - Die übrigen sechs Punkte geben nicht genug für einen Widerspruch.
+  - Ich habe das von Hand gerechnet, nicht in Lean.
+- **Was hilft (hergeleitet):**
+  - Teilerschluss über Koeffizientenvergleich eines kubischen Polynoms (`cubic_coeffs`), mit Koeffizienten für `linear_combination` aus der Identität L₁ B² = L₃ A².
+  - Diagonaleinträge statt ganzer Matrixform: x′ᵀN x′ = (x′·a) h_{x′} über `sum_Dker`, die Symmetrie über `E11Elf.sym_pair`.
+  - Unabhängigkeit der beiden linearen Polynome über die Binet-Formel (`binet`): Determinante = lam · (P · (p′ × q′)) · det T.
+- **Technisches:**
+  - `λ` ist reserviert, `n i⁻¹` heißt `n (i⁻¹)`.
+  - Nach `set` passt `rw` auf entfaltete Summen nicht, `change … at h` hilft.
+  - `RatFunc.algebraMap_eq_C` für den Übergang von `Polynomial k` nach `RatFunc k`.
+  - `release.lean-lang.org` gesperrt: Lean 4.36.0 aus den GitHub-Releases holen und mit `elan toolchain link` einbinden.
+  - Kopien unter `lean/YangBounds/` vor dem Commit löschen.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-binaerer-punkt`, 23.12.2026.
