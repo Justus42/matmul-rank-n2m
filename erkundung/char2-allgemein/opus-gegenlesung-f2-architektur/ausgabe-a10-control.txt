@@ -1,0 +1,4 @@
+size 5: subsets 3003, colourable 3003, with independent augmented rows 2739, both 2739
+size 7: subsets 6435, colourable 6174, with independent augmented rows 4509, both 4254
+size 9: subsets 5005, colourable 2219, with independent augmented rows 1809, both 256
+size 11: subsets 1365, colourable 27, with independent augmented rows 81, both 0
