@@ -1224,3 +1224,12 @@ Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und 
   1. Lean ist auf vorhandenen Sätzen machbar. Es fehlen vier Bausteine: ℛ als Kern, die Frobenius-Abbildung nach USp, das Verschwinden auf Y und die Injektivität über `diag_injective`. Umfang etwa wie `BinaryFrameBridge.lean`, dazu die Portierung von `paket-lemma-f`.
   2. Die Aussage gilt wohl für jedes Verfahren in Charakteristik 2 mit binären α bis auf Skalare und Basiswechsel.
   3. Für eine Steigung über 44/9 genügt ein mit k wachsender Preis in den Randprofilen g = 0, d = 1, ρ_H = 1.
+
+## Dot, Upload: freie Nahthebung bei Breite 31 (23.12.2026)
+
+`erkundung/moonshots/3215-binaer/chatgpt-3231-nahthebung.md` mit Prüfer. Der Lauf ist gleich. Ziel war R_F₂(⟨3,2,31⟩) ≤ 153; damit fiele die binäre obere Steigung unter 79/16.
+- **Graphform des Nahtproblems:** Bei festen privaten Spannen W₁ ⊕ W₂ gibt es keinen 153er. Getestet sind alle 390 optimalen 15er-Schnitte, mit frei gewählten Naht- und Ausgabewerten. Der Grund: Jeder Schnitt hat ein Kapazitätsbudget von genau 77, und die Nahtrelationen verschwinden.
+- **Neuer Weg:** die privaten Spannen selbst verändern. Ein Suchpilot fand einen neuen 75er mit 78 reinen Koordinatendimensionen; das Faktorzeugnis besteht den Brent-Test. Zwei Kopien davon geben aber ebenfalls keinen 153er (Nahtdimension null, gebraucht drei).
+- Der Suchpilot ist bewusst unvollständig. Nicht gegengelesen.
+- Im Bericht stimmt eine Ordnerangabe nicht: Er nennt `pruefer/`, die Eingaben sind aber byte-gleich mit `naht-pruefer/`.
+- **Einordnung:** Die obere Seite über F₂ bleibt bei 79/16. Der Bericht liefert einen genauen Vortest: Ein neuer privater Spann braucht mehr als 77 Koordinatendimensionen und eine nichtverschwindende Nahtrelation.

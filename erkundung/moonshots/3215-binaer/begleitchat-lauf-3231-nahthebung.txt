@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu chatgpt-3231-nahthebung (23.12.2026)
+bash run.sh: „All reference outputs match.“, Rückgabecode 0, 22 s. Die fünf 79er im ZIP sind byte-gleich mit erkundung/moonshots/3215-binaer/naht-pruefer/ (der Bericht nennt pruefer/, dort liegen andere Fassungen). hk5.json kommt im Repo-Ordner nicht vor.

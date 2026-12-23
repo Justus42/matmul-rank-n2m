@@ -1,0 +1,1 @@
+new private span 76 intersection 74 75-factor Brent test passed (78, 32, 15, 0, 0)
