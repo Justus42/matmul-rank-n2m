@@ -76,3 +76,4 @@ char2-allgemein/lean/paket-m11-rest/M11Rest.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11Anschluss.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11Schluss.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11UEins.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11DotSchluss.lean
