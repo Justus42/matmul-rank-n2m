@@ -22,6 +22,8 @@
 #   paket-rahmenbruecke, paket-k5-k7, paket-k6-k7 und paket-m11-rest, die E11Anschluss importiert.
 # E11Schluss: Auftrag erkundung/char2-allgemein/auftrag-opus-lean-e11-schluss.md,
 #   Bericht erkundung/char2-allgemein/opus-lean-e11-schluss.md.
+# E11UEins: Auftrag erkundung/char2-allgemein/auftrag-opus-lean-e11-u-eins.md,
+#   Bericht erkundung/char2-allgemein/opus-lean-e11-u-eins.md.
 
 char2-allgemein/lean/paket-e11/MovingSpaces.lean
 char2-allgemein/lean/paket-e11/MovingFormal.lean
@@ -73,3 +75,4 @@ char2-allgemein/lean/paket-m11-rest/M11Defect.lean
 char2-allgemein/lean/paket-m11-rest/M11Rest.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11Anschluss.lean
 char2-allgemein/lean/paket-e11-rang-drei/E11Schluss.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11UEins.lean
