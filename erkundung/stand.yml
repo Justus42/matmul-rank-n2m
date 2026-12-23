@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-23T11:20+01:00"
+stand: "2026-12-23T11:15+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -298,6 +298,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-lean-m19-straff, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: m = 19 in Lean, straffe Lage (no_tight_m19) und 94 ≤ tensorRank (ZMod 2) 3 2 19; zuerst Verschlankung prüfen (Dimensionszeile, β-Erweiterung, Abstieg)", datei: "erkundung/char2-allgemein/auftrag-opus-lean-m19-straff.md", status: abgelegt, seit: "2026-12-23" }
   - { id: chatgpt-bueschel-14-7, an: ChatGPT, modell: "Dot", gegenstand: "F₂: Büschel der H-Räume (Minimalindizes, Gradpreis) an den Restzeilen R1a–c und R2 von 14.7; Zusatzfrage nach ersetzbaren Fallanalysen bei 12, 13, 14.8", datei: "erkundung/char2-allgemein/auftrag-chatgpt-bueschel-14-7.md", status: abgelegt, seit: "2026-12-23" }
   - { id: opus-lean-e11-endtests, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "E₁₁ in Lean mit Dots kurzen Endtests: §5.1 Abs. 2, Projektion mit 27 Zertifikaten, §6 über primitive Normalen, Satz 55 ohne NoProfile11; Dots Endtests nebenbei gegenlesen", datei: "erkundung/char2-allgemein/auftrag-opus-lean-e11-endtests.md", status: abgelegt, seit: "2026-12-23" }
   - { id: opus-gegenlesung-quadrikpreis, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: Gegenlesung von Dots Satz Q und der Steigungen 3027/619 und 3819/781", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-quadrikpreis.md", status: abgelegt, seit: "2026-12-23", hinweis: "verteilbar, opus-gegenlesung-fable-randtyp ist zurück (#1998)" }
