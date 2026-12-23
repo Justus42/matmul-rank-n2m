@@ -11697,3 +11697,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-chatgpt-f2-architektur.md`, auf Dots Vorschlag aus Justus' Chat. Er soll eine Karte der kürzesten Beweiswege für m = 10 bis 15 und 19 liefern, gebaut aus drei Werkzeugen: Kopplungspreis, binärer Abstieg und Bildräume. Damit soll vermieden werden, Fallunterscheidungen in Lean zu schreiben, die ein allgemeines Lemma später überflüssig macht.
 - **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechsundvierzigster Teil: Auftrag zu den A-Profilen über jedem Körper
+
+- **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-chatgpt-a-profile-allgemein.md`, auf Dots Vorschlag aus Justus' Chat. Ziel: A₁₀ bis A₁₂ über jedem Körper über eine Mindestbreite des straffen Transporterkerns. Er geht erst an Dot, wenn `chatgpt-f2-architektur` zurück ist.
+- **Nachgeführt:** `erkundung/stand.yml`, Übergabe.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
