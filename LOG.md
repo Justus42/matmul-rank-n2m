@@ -11759,3 +11759,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** Den Regressionstest der lokalen Identitäten hat der Begleitchat herausgelöst und laufen lassen; das Ergebnis ist gleich.
 - **Hinweis:** Der Lean-Auftrag `opus-lean-m19`, Schritt 4, kann diesen Weg nehmen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreiundfünfzigster Teil: Randtyp-Steigung, Gegenlesung der Architektur, kurze Endtests von E₁₁
+
+- **Aufgenommen:** #1992 (Fable, `fable-randtyp-steigung`): Satz 1, dim K₂(H) ≤ 24(g + d), daraus 181·R ≥ 885·m über F₂, knapp über 44/9. Nicht gegengelesen.
+- **Aufgenommen:** #1994 (Opus, `opus-gegenlesung-f2-architektur`): Dots Architektur trägt, mit einer Präzisierung zum Festigkeitslemma.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-e11-endtests-kurz.md` mit Prüferordner. Astras Endtests in §5.1 und §6 sind durch eine Projektion auf drei rechte Koordinaten (27 kleine Zertifikate) und durch die Klassifikation primitiver binärer Normalenpolynome ersetzt. Nicht gegengelesen.
+- **Nachgerechnet:** alle drei Programmsätze, Ergebnisse in `erkundung/moonshots/claude/begleitchat-lauf-randtyp.txt`.
+- **Neue Aufträge:** `opus-gegenlesung-fable-randtyp` (Satz 1 und 885/181) und `chatgpt-quadrikpreis-allgemein` (Hebel 3: (G3) verallgemeinern, β senken).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

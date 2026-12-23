@@ -1,0 +1,172 @@
+|W_P| for P=0 (no violation), 1..7: 2 4 4 4 8 4 4 4
+n=3 dim=3 pointcond=1 mixed=1 basis 25 32 256
+n=3 dim=3 pointcond=1 mixed=1 basis 17 34 257
+n=3 dim=3 pointcond=1 mixed=1 basis 24 40 320
+n=3 dim=3 pointcond=1 mixed=1 basis 16 42 321
+model n=3: histogram (dim, pointcond, mixed) -> rank:count
+  dim=1 pc=0 mixed=0 total=248: r6:176 r7:54 r8:18
+  dim=1 pc=0 mixed=1 total=244: r6:180 r7:52 r8:12
+  dim=1 pc=1 mixed=0 total=7: r8:7
+  dim=1 pc=1 mixed=1 total=12: r9:12
+  dim=2 pc=0 mixed=0 total=10788: r3:3432 r4:3390 r5:2740 r6:877 r7:321 r8:28
+  dim=2 pc=0 mixed=1 total=32502: r3:10766 r4:10352 r5:6148 r6:3688 r7:1230 r8:312 r9:6
+  dim=2 pc=1 mixed=0 total=7: r8:4 r9:3
+  dim=2 pc=1 mixed=1 total=138: r8:36 r9:90 r10:12
+  dim=3 pc=0 mixed=0 total=97154: r0:5600 r1:15138 r2:25409 r3:23585 r4:16182 r5:7613 r6:2803 r7:679 r8:145
+  dim=3 pc=0 mixed=1 total=690279: r0:42548 r1:116556 r2:159134 r3:155762 r4:112494 r5:62430 r6:27933 r7:10113 r8:3045 r9:264
+  dim=3 pc=1 mixed=0 total=1: r10:1
+  dim=3 pc=1 mixed=1 total=601: r8:60 r9:351 r10:186 r11:4
+n=4 dim=3 pointcond=1 mixed=1 basis 25 32 256
+n=4 dim=3 pointcond=1 mixed=1 basis 17 34 257
+n=4 dim=3 pointcond=1 mixed=1 basis 24 40 320
+n=4 dim=3 pointcond=1 mixed=1 basis 16 42 321
+n=4 dim=4 pointcond=1 mixed=1 basis 1 24 32 256
+n=4 dim=4 pointcond=1 mixed=1 basis 1 16 34 256
+n=4 dim=4 pointcond=1 mixed=1 basis 1 24 40 256
+n=4 dim=4 pointcond=1 mixed=1 basis 1 16 42 256
+n=4 dim=4 pointcond=1 mixed=1 basis 1 24 32 320
+n=4 dim=4 pointcond=1 mixed=1 basis 1 16 34 320
+n=4 dim=4 pointcond=1 mixed=1 basis 1 24 40 320
+n=4 dim=4 pointcond=1 mixed=1 basis 1 16 42 320
+n=4 dim=4 pointcond=1 mixed=1 basis 1 16 34 384
+n=4 dim=4 pointcond=1 mixed=1 basis 1 16 42 384
+n=4 dim=4 pointcond=1 mixed=1 basis 1 24 32 392
+n=4 dim=4 pointcond=1 mixed=1 basis 1 24 40 392
+n=4 dim=4 pointcond=1 mixed=1 basis 3 25 32 256
+n=4 dim=4 pointcond=1 mixed=1 basis 3 17 33 257
+n=4 dim=4 pointcond=1 mixed=1 basis 3 24 40 264
+n=4 dim=4 pointcond=1 mixed=1 basis 3 16 41 265
+n=4 dim=4 pointcond=1 mixed=1 basis 3 24 40 320
+n=4 dim=4 pointcond=1 mixed=1 basis 3 16 41 321
+n=4 dim=4 pointcond=1 mixed=1 basis 3 25 32 328
+n=4 dim=4 pointcond=1 mixed=1 basis 3 17 33 329
+n=4 dim=4 pointcond=1 mixed=1 basis 3 16 41 388
+n=4 dim=4 pointcond=1 mixed=1 basis 3 17 33 389
+n=4 dim=4 pointcond=1 mixed=1 basis 3 24 40 396
+n=4 dim=4 pointcond=1 mixed=1 basis 3 25 32 397
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 32 256
+n=4 dim=4 pointcond=1 mixed=1 basis 8 17 32 256
+n=4 dim=4 pointcond=1 mixed=1 basis 10 19 32 256
+n=4 dim=4 pointcond=1 mixed=1 basis 13 20 32 256
+n=4 dim=4 pointcond=1 mixed=1 basis 8 17 34 256
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 35 256
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 36 256
+n=4 dim=4 pointcond=1 mixed=1 basis 8 17 37 256
+n=4 dim=4 pointcond=1 mixed=1 basis 8 17 32 257
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 33 257
+n=4 dim=4 pointcond=1 mixed=1 basis 8 17 34 257
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 34 257
+n=4 dim=4 pointcond=1 mixed=1 basis 10 17 34 257
+n=4 dim=4 pointcond=1 mixed=1 basis 15 17 34 257
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 36 257
+n=4 dim=4 pointcond=1 mixed=1 basis 8 17 37 257
+n=4 dim=4 pointcond=1 mixed=1 basis 10 17 34 258
+n=4 dim=4 pointcond=1 mixed=1 basis 10 19 32 259
+n=4 dim=4 pointcond=1 mixed=1 basis 13 20 32 260
+n=4 dim=4 pointcond=1 mixed=1 basis 9 20 36 260
+n=4 dim=4 pointcond=1 mixed=1 basis 10 20 39 260
+n=4 dim=4 pointcond=1 mixed=1 basis 15 17 34 263
+n=4 dim=4 pointcond=1 mixed=1 basis 9 23 36 263
+n=4 dim=4 pointcond=1 mixed=1 basis 10 20 39 263
+n=4 dim=4 pointcond=1 mixed=1 basis 8 16 32 320
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 33 320
+n=4 dim=4 pointcond=1 mixed=1 basis 8 16 34 320
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 34 320
+n=4 dim=4 pointcond=1 mixed=1 basis 10 18 34 320
+n=4 dim=4 pointcond=1 mixed=1 basis 8 16 36 320
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 36 320
+n=4 dim=4 pointcond=1 mixed=1 basis 12 20 36 320
+n=4 dim=4 pointcond=1 mixed=1 basis 8 16 32 321
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 32 321
+n=4 dim=4 pointcond=1 mixed=1 basis 10 16 32 321
+n=4 dim=4 pointcond=1 mixed=1 basis 8 16 34 321
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 35 321
+n=4 dim=4 pointcond=1 mixed=1 basis 8 16 36 321
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 36 321
+n=4 dim=4 pointcond=1 mixed=1 basis 14 16 36 321
+n=4 dim=4 pointcond=1 mixed=1 basis 10 16 32 322
+n=4 dim=4 pointcond=1 mixed=1 basis 10 18 34 323
+n=4 dim=4 pointcond=1 mixed=1 basis 9 20 36 325
+n=4 dim=4 pointcond=1 mixed=1 basis 10 20 36 325
+n=4 dim=4 pointcond=1 mixed=1 basis 12 20 36 325
+n=4 dim=4 pointcond=1 mixed=1 basis 14 16 36 326
+n=4 dim=4 pointcond=1 mixed=1 basis 10 20 36 326
+n=4 dim=4 pointcond=1 mixed=1 basis 9 23 36 326
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 32 384
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 33 384
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 34 384
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 35 384
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 36 384
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 36 384
+n=4 dim=4 pointcond=1 mixed=1 basis 9 20 36 384
+n=4 dim=4 pointcond=1 mixed=1 basis 9 23 36 384
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 32 388
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 33 389
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 34 390
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 35 391
+n=4 dim=4 pointcond=1 mixed=1 basis 25 32 65 256
+n=4 dim=4 pointcond=1 mixed=1 basis 16 35 65 256
+n=4 dim=4 pointcond=1 mixed=1 basis 25 41 65 256
+n=4 dim=4 pointcond=1 mixed=1 basis 16 42 65 256
+n=4 dim=4 pointcond=1 mixed=1 basis 25 32 72 256
+n=4 dim=4 pointcond=1 mixed=1 basis 25 35 72 256
+n=4 dim=4 pointcond=1 mixed=1 basis 24 33 65 257
+n=4 dim=4 pointcond=1 mixed=1 basis 17 34 65 257
+n=4 dim=4 pointcond=1 mixed=1 basis 24 40 65 257
+n=4 dim=4 pointcond=1 mixed=1 basis 17 43 65 257
+n=4 dim=4 pointcond=1 mixed=1 basis 17 33 72 257
+n=4 dim=4 pointcond=1 mixed=1 basis 17 34 72 257
+n=4 dim=4 pointcond=1 mixed=1 basis 24 40 72 264
+n=4 dim=4 pointcond=1 mixed=1 basis 24 43 72 264
+n=4 dim=4 pointcond=1 mixed=1 basis 16 41 72 265
+n=4 dim=4 pointcond=1 mixed=1 basis 16 42 72 265
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 164 256
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 165 257
+n=4 dim=4 pointcond=1 mixed=1 basis 9 17 228 320
+n=4 dim=4 pointcond=1 mixed=1 basis 9 16 229 321
+n=4 dim=4 pointcond=1 mixed=1 basis 9 36 144 272
+n=4 dim=4 pointcond=1 mixed=1 basis 9 48 144 272
+n=4 dim=4 pointcond=1 mixed=1 basis 9 51 144 272
+n=4 dim=4 pointcond=1 mixed=1 basis 9 36 209 337
+n=4 dim=4 pointcond=1 mixed=1 basis 9 48 209 337
+n=4 dim=4 pointcond=1 mixed=1 basis 9 51 209 337
+n=4 dim=4 pointcond=1 mixed=1 basis 25 32 137 256
+n=4 dim=4 pointcond=1 mixed=1 basis 25 41 137 256
+n=4 dim=4 pointcond=1 mixed=1 basis 25 32 141 256
+n=4 dim=4 pointcond=1 mixed=1 basis 17 34 129 257
+n=4 dim=4 pointcond=1 mixed=1 basis 17 43 129 257
+n=4 dim=4 pointcond=1 mixed=1 basis 17 34 135 257
+n=4 dim=4 pointcond=1 mixed=1 basis 24 43 135 264
+n=4 dim=4 pointcond=1 mixed=1 basis 16 41 141 265
+n=4 dim=4 pointcond=1 mixed=1 basis 24 33 201 320
+n=4 dim=4 pointcond=1 mixed=1 basis 24 40 201 320
+n=4 dim=4 pointcond=1 mixed=1 basis 24 40 204 320
+n=4 dim=4 pointcond=1 mixed=1 basis 16 35 193 321
+n=4 dim=4 pointcond=1 mixed=1 basis 16 42 193 321
+n=4 dim=4 pointcond=1 mixed=1 basis 16 42 198 321
+n=4 dim=4 pointcond=1 mixed=1 basis 25 35 198 328
+n=4 dim=4 pointcond=1 mixed=1 basis 17 33 204 329
+n=4 dim=4 pointcond=1 mixed=1 basis 25 72 173 256
+n=4 dim=4 pointcond=1 mixed=1 basis 17 72 165 257
+n=4 dim=4 pointcond=1 mixed=1 basis 24 72 172 264
+n=4 dim=4 pointcond=1 mixed=1 basis 16 72 164 265
+n=4 dim=4 pointcond=1 mixed=1 basis 51 65 144 272
+n=4 dim=4 pointcond=1 mixed=1 basis 58 65 144 272
+n=4 dim=4 pointcond=1 mixed=1 basis 48 65 144 281
+n=4 dim=4 pointcond=1 mixed=1 basis 57 65 144 281
+model n=4: histogram (dim, pointcond, mixed) -> rank:count
+  dim=1 pc=0 mixed=0 total=248: r9:176 r10:54 r11:18
+  dim=1 pc=0 mixed=1 total=244: r9:180 r10:52 r11:12
+  dim=1 pc=1 mixed=0 total=7: r11:7
+  dim=1 pc=1 mixed=1 total=12: r12:12
+  dim=2 pc=0 mixed=0 total=10788: r6:3432 r7:3390 r8:2740 r9:877 r10:321 r11:28
+  dim=2 pc=0 mixed=1 total=32502: r6:10766 r7:10352 r8:6148 r9:3688 r10:1230 r11:312 r12:6
+  dim=2 pc=1 mixed=0 total=7: r11:4 r12:3
+  dim=2 pc=1 mixed=1 total=138: r11:36 r12:90 r13:12
+  dim=3 pc=0 mixed=0 total=97154: r3:5600 r4:15138 r5:25409 r6:23585 r7:16182 r8:7613 r9:2803 r10:679 r11:145
+  dim=3 pc=0 mixed=1 total=690279: r3:42548 r4:116556 r5:159134 r6:155762 r7:112494 r8:62430 r9:27933 r10:10113 r11:3045 r12:264
+  dim=3 pc=1 mixed=0 total=1: r13:1
+  dim=3 pc=1 mixed=1 total=601: r11:60 r12:351 r13:186 r14:4
+  dim=4 pc=0 mixed=0 total=200787: r0:144 r1:1392 r2:6470 r3:18954 r4:35658 r5:45758 r6:42702 r7:27973 r8:14140 r9:5766 r10:1436 r11:367 r12:27
+  dim=4 pc=0 mixed=1 total=3107449: r0:2384 r1:25168 r2:110194 r3:287158 r4:503886 r5:650149 r6:619262 r7:453365 r8:263602 r9:124947 r10:47351 r11:16452 r12:3471 r13:60
+  dim=4 pc=1 mixed=1 total=1511: r12:510 r13:867 r14:134
