@@ -11735,3 +11735,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Damit verteilbar:** `opus-lean-m19`.
 - **Offen:** #1986, die Checks laufen noch.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfzigster Teil: A-Profile über jedem Körper und Festigkeit in Lean
+
+- **Aufgenommen (Merge-Commit):** #1986, Opus `opus-lean-e11-festigkeit`. `IsConstMat` ist hergeleitet; Rang eins ist der einzige verbleibende Fall. Alle 20 Jobs in Actions sind grün.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-a-profile-allgemein.md` mit ZIP. Kein Ausschluss von A₁₀–A₁₂, aber körperunabhängige Teilschritte.
+- **Nachgerechnet:** Dots Prüfer, gleich; die Eingaben sind byte-gleich mit dem Repo.
+- **Zurück:** `chatgpt-a-profile-allgemein`, `opus-lean-e11-festigkeit`.
+- **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-opus-lean-e11-rang-eins.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

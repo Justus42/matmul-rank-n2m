@@ -1,0 +1,10 @@
+3x2x13-r64-gf3-new.json Brent 6084 OK, Omega/Y 14 50
+H,kH,L,c,t,rank rel3 3 9 18 4 5 15 JP_i [13, 25, 39, 39]
+raw roots, pairrank, right triple kernel 3 12 2 line multiplicities [1, 1, 1, 1, 2, 2, 2, 2, 2]
+h multiplicities [1, 1, 1, 1, 1, 2, 3, 4] colors [(8, 8, 3, [4, 5, 5]), (8, 8, 3, [4, 5, 5]), (9, 9, 4, [2, 3, 3, 6])]
+local node (multiplicity, distinct h) histogram [((2, 1), 1), ((3, 1), 2), ((4, 3), 2), ((5, 5), 4), ((6, 6), 1)]
+3x2x13-r64-gf4-new.json Brent 6084 OK, Omega/Y 14 50
+H,kH,L,c,t,rank rel3 3 9 18 4 5 15 JP_i [13, 25, 39, 39]
+raw roots, pairrank, right triple kernel 3 12 2 line multiplicities [1, 1, 1, 1, 2, 2, 2, 2, 2]
+h multiplicities [1, 1, 1, 1, 2, 4, 4] colors [(8, 8, 3, [4, 5, 5]), (8, 8, 3, [4, 5, 5]), (9, 9, 4, [2, 3, 3, 6])]
+local node (multiplicity, distinct h) histogram [((2, 1), 1), ((3, 1), 2), ((4, 2), 2), ((5, 5), 4), ((6, 6), 1)]
