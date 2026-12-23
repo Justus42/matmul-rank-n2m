@@ -1,0 +1,82 @@
+Nachlauf zu opus-gegenlesung-m12-ohne-e11.md (Lesestand 17bacec).
+Gefiltert: Ueberschriften, Vergleichszeilen, Zeiten. 'gleich' = zeichengleich mit der abgelegten Ausgabe.
+Vier Kerne, g++ 13.3.0, Python 3.13.18.
+
+=== Rechenblock 2: ./run.sh eigen; ./run.sh a12 (erster Lauf, Ausgaben abgelegt)
+### eigen
+abgelegt: profil12.txt (profil12.py)
+gleich: scan.py
+real	0m1.151s
+### A12
+gleich: Astra test.py (A11/A12)
+  Zeit 3 s
+abgelegt: rahmen16.txt (OA rahmen.py 16 )
+abgelegt: rahmen16-full.txt (OA rahmen.py 16 --full)
+  Zeit 78 s
+real	1m22.549s
+
+=== Rechenblock 3: ./run.sh c12a
+### C12 Rahmen, Nr. 3, Nr. 4
+gleich: Astra E11/C12 test.py (Paarliste)
+gleich: Dot E11-Hebel Pruefer
+gleich: Astra Rest 3 search
+gleich: Astra Rest 3 lift
+gleich: Dot singulaer search (j=0)
+gleich: Dot singulaer search4orb
+gleich: Dot beweglich-exakt
+gleich: Opus j1 (Summe >= 18)
+gleich: Opus j1 nur 18/19
+  Zeit 92 s
+real	1m32.458s
+
+=== Rechenblock 4: ./run.sh c12b
+### C12 Nr. 1, 5-8, Lemma B
+gleich: Dot Restfaelle pruefer (Nr. 7 Rang 2)
+gleich: Dot l0-Reste pruefer (Nr. 1)
+gleich: Dot Nr.-1-Luecke
+gleich: Dot Nr. 1 drei Rahmen
+gleich: Dot Nr. 1 Rest (SHA256SUMS samt vier .out)
+gleich: Dot Nr. 2 Grad zwei
+gleich: Helium Nr. 8
+gleich: Helium Nr. 7 Rang 3
+gleich: Opus Nr. 7 A1 a1_formal
+gleich: Opus Nr. 7 A1 a1_kegelschnitt
+gleich: Opus Nr. 7 A1 iia_normalformen
+gleich: Opus Nr. 7 A1 iia_projektion
+gleich: Opus Nr. 7 A1 iia_projektion_allg
+gleich: Opus Nr. 7 A1 iia_rahmen
+gleich: Opus Nr. 7 A1 iia_rahmen_h0
+gleich: Dot Nr. 7 IIa-3
+gleich: Dot Lemma B
+gleich: Helium C12-Reste
+gleich: Opus Moonshot C12 lokal.py
+  Zeit 168 s
+real	2m48.744s
+
+=== Rechenblock 6: ./run.sh c12d
+### C12 Nr. 2 Lifts, unabhaengiger Nachbau (opus-nachbau-c12-lifts, --full)
+case 2 original: 126/126 Seeds; maximale Kandidatenzahl 19; maximaler geprüfter Ausgaberang 10.
+case 2 own:      bank 446, seeds 126, hits 0, max compatible at full states 19, max rank at full states 11
+comparison OK
+gleich: Nachbau --full gegen ref/ (compare.py)
+  Zeit 1066 s
+real	17m46.664s
+
+=== Rechenblock 7: ./run.sh eigen; ./run.sh c12c (endgueltige run.sh)
+### eigen
+gleich: profil12.py
+gleich: scan.py
+### C12 Nr. 2 Lifts
+gleich: Dot Nr. 2 gemeinsamer Lift (projection, lift)
+gleich: Dot Atomreste trio
+gleich: Dot Atomreste zwei
+gleich: Dot Atomreste grad2
+gleich: Dot Atomreste tl_fast, 126 Seeds neu gelaufen
+gleich: Dot Atomreste, abgelegte shards/ sind Anfangsstuecke neuer Laeufe tl.cpp i 6
+  tl.cpp, alle 126 Seeds: hoechster best slots / Rang am Shard-Ende: 19/9 14/9 19/10 19/9 19/10 19/10 
+gleich: Dot Atomreste, 55 Einzellaeufe = finish/
+  Zeit 255 s
+real	4m16.757s
+
+Rechenblock 5 (./run.sh c12c, drei Laeufe waehrend der Korrektur des Shard-Vergleichs) ist durch Block 7 ersetzt.
+Block 6 lief mit einer Kopie von run.sh, die nur HERE fest setzt.

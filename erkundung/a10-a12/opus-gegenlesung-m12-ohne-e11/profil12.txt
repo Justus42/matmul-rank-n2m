@@ -1,0 +1,31 @@
+== Part 1: profiles at m=12, r=59, s=0
+r'=59 (v,g,d,e,h*,n,s)=(3,0,0,0,4,3,0) dimS=23 six_n_le_S=ok 2g<=d+e=ok
+r'=59 (v,g,d,e,h*,n,s)=(4,0,0,1,1,4,0) dimS=23 six_n_le_S=FAILS 2g<=d+e=ok
+r'=59 (v,g,d,e,h*,n,s)=(4,0,1,0,1,4,0) dimS=23 six_n_le_S=ok 2g<=d+e=ok
+r'=59 (v,g,d,e,h*,n,s)=(4,1,0,0,2,4,0) dimS=22 six_n_le_S=FAILS 2g<=d+e=FAILS
+r'=59 (v,g,d,e,h*,n,s)=(5,2,0,0,0,5,0) dimS=21 six_n_le_S=FAILS 2g<=d+e=FAILS
+surviving with six_n_le_S: [(3, 0, 0, 0, 4, 3, 0), (4, 0, 1, 0, 1, 4, 0)]
+surviving with 2g<=d+e  : [(3, 0, 0, 0, 4, 3, 0), (4, 0, 0, 1, 1, 4, 0), (4, 0, 1, 0, 1, 4, 0)]
+equal to restProfiles 12 in paket-f2-rest: True
+== Part 2: frame bridge at m=12, r=59
+profile (v,g,d,e,h*,n,s)=(3,0,0,0,4,3,0): 13 <= |Omega| <= 13
+  g=d=0: |Omega| = 13 = m+1; count_le forces |Omega'| >= 13 = |Omega|, so all right values on Omega are nonzero (T3)
+  12m = 144, 2r + |Omega| + |Omega'| = 144: equality, hence (W1), (W2) for each colour, (W3) and sum dim D_c = dim V0 are equalities
+  dim V = r - 3m = 23 = 2m - 1 = 23; codim V0 = 13
+profile (v,g,d,e,h*,n,s)=(4,0,1,0,1,4,0): 13 <= |Omega| <= 17
+== Part 3: Astra par. 3, colour ranks (k <= 3w_c - r_c, w_c <= r_c, r_c >= ceil(k/2), sum r_c <= 2m-1)
+m=8 k=9 r_c in [5] triples=1 max(r_c-w_c)=0
+m=8 k=10 r_c in [5] triples=1 max(r_c-w_c)=0
+m=8 k=11 r_c in [] triples=0 max(r_c-w_c)=None
+m=8 k=12 r_c in [] triples=0 max(r_c-w_c)=None
+m=8 k=13 r_c in [] triples=0 max(r_c-w_c)=None
+m=9 k=10 r_c in [5, 6, 7] triples=4 max(r_c-w_c)=1
+m=9 k=11 r_c in [] triples=0 max(r_c-w_c)=None
+m=9 k=12 r_c in [] triples=0 max(r_c-w_c)=None
+m=9 k=13 r_c in [] triples=0 max(r_c-w_c)=None
+m=10 k=11 r_c in [6, 7] triples=2 max(r_c-w_c)=1
+m=10 k=12 r_c in [6, 7] triples=2 max(r_c-w_c)=0
+m=10 k=13 r_c in [] triples=0 max(r_c-w_c)=None
+m=11 k=12 r_c in [6, 7, 8, 9] triples=7 max(r_c-w_c)=2
+m=11 k=13 r_c in [7] triples=1 max(r_c-w_c)=0
+m=12 k=13 r_c in [7, 8, 9] triples=4 max(r_c-w_c)=1

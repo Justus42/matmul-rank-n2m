@@ -1,0 +1,9 @@
+types per cost {2: 21, 3: 42, 4: 30, 5: 9, 6: 1} full
+S=14 cost=(2, 2, 2, 2, 2, 2, 2) nodes=[1, 21, 441, 9261, 194481, 195216, 4560, 0] survivors=0 capacity={} needed>=11
+== S=14: maximal capacity none, needed 11
+S=15 cost=(2, 2, 2, 2, 2, 2, 3) nodes=[1, 21, 441, 9261, 194481, 195216, 4560, 144] survivors=144 capacity={11: 144} needed>=12
+== S=15: maximal capacity 11, needed 12
+S=16 cost=(2, 2, 2, 2, 2, 3, 3) nodes=[1, 21, 441, 9261, 194481, 195216, 35352, 1584] survivors=1584 capacity={11: 1584} needed>=13
+S=16 cost=(2, 2, 2, 2, 2, 2, 4) nodes=[1, 21, 441, 9261, 194481, 195216, 4560, 432] survivors=432 capacity={11: 432} needed>=13
+== S=16: maximal capacity 11, needed 13
+all budgets fail the capacity test

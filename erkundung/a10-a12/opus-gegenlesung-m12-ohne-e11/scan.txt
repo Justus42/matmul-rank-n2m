@@ -1,0 +1,209 @@
+######## A12
+== a10-a12/codex-astra-a11-a12-f2.md: 2 hits
+  91: [Lemma S/Einsetzen] **Hergeleitet.** Nenne die neuen Summen der lokalen rechten Dimensionen D′ und den neuen rechten Gesamtrang w′. Die Endpunkttensoren haben zusammen Rang D′, denn zuvor waren alle lokalen Räume nach Einsetzen des linke...
+  95: [Lemma S/Einsetzen] Einsetzen ergibt 2N−3≤D′≤3N−S, also N≥S−3. Diese Schranke behandelt auch Nullspalten und beliebige Wiederholungen.
+== a10-a12/codex-astra-a11-a12-f2/test.py: 0 hits
+== char2-allgemein/chatgpt-a-familie-9-11.md: 1 hits
+  5: [55/54] **übernommen (Quelle)** — Repository `Justus42/matmul-rank-n2m`, `main`, festgehaltener Lesestand [`6eec188694ed24568e42d0f8c55ab4fc5bb198db`](https://github.com/Justus42/matmul-rank-n2m/commit/6eec188694ed24568e42d0f...
+== a10-a12/codex-astra-a10-f2-aufzaehlung.md: 1 hits
+  71: [Lemma S/Einsetzen] * κ ist nicht identisch null. Sonst wäre wegen der teilerfremden ℓ_i jeweils F_i = ℓ_i G mit gemeinsamem linearem G, entgegen der Injektivität der linearen Relationsmultiplikation AF (6). Die zehn Kubikmonome ergeben ...
+== a10-a12/fable-beweisarchitektur.md: 28 hits
+  17: [Lemma S/Einsetzen] - Einsetzen (Spalten streichen) mit dem bekannten Rang von ⟨3,2,k⟩ für k < m ersetzt Astras abstrakte Induktion.
+  74: [Lemma S/Einsetzen] Beweis: Einsetzen von dim V = r − 3m und |Y| = r − |Ω| und Aufsummieren. ∎
+  105: [Lemma S/Einsetzen] ## 3. Einsetzen
+  107: [Lemma S/Einsetzen] **Hergeleitet. Lemma S.** Es sei U′ ⊆ X ein Teilraum der Dimension j. Dann gilt
+  113: [Lemma S/Einsetzen,5k] **Folgerung S1.** Ist r = 5m − 1 und R_{F₂}(⟨3,2,k⟩) ≥ 5k für alle k < m, so gilt im straffen Fall für jedes U′ ≠ 0:
+  115: [2j-1] Σ_c dim (D_c ∩ (F₂³ ⊗ U′)) ≤ 2j − 1.
+  117: [5k] Für k = 1, 2 ist der Rang 6 und 11 (übernommen, README-Tabelle), für 3 ≤ k ≤ 8 ist er 5k (übernommen; in Lean für 6, 7, 8, siehe README), für k = 9 liefert ihn das A₉-Paket (übernommen). Für m = 11 und 12 kommt der We...
+  119: [Lemma S/Einsetzen] **Folgerung S2 (j = 1).** Zu jedem u ≠ 0 gibt es höchstens ein Paar (P, c) mit P uᵀ ∈ D_c.
+  121: [Lemma S/Einsetzen] **Hergeleitet und nachgerechnet.** Dasselbe Argument mit Zeilen statt Spalten gibt dim(V ∩ (P ⊗ X)³) ≤ r − m − ⌈7m/2⌉ für einen Punkt und ≤ r − 4m für eine Gerade. Diese beiden Schranken braucht der Beweis nicht. `str...
+  131: [Lemma S/Einsetzen] **Lemma P.** Im straffen Fall mit S2 gilt: Ist e_c ≥ 1, so ist r_c − w_c ≥ 2.
+  133: [Lemma S/Einsetzen] Beweis: Eine Relation Σ_P P w_Pᵀ = 0 mit w_P ∈ G_{P,c} ist nach Lemma H affin. Nach S2 sind verschiedene w_P ≠ 0 an verschiedenen Punkten verschieden. Daraus folgt: x ist injektiv, und höchstens ein w_P verschwindet. ...
+  156: [Lemma S/Einsetzen] **Lemma R3 (S).** Es gelte S1 und e_c = 0. Es sei T ∈ Λ inklusionsminimal und ∅ ≠ T′ ⊆ T. Es sei ρ(T′) der formale Rang der Gruppenrelationen von T, deren Gruppe ganz in T′ liegt (Unbekannte: zwei rechte Werte je Stel...
+  163: [Lemma S/Einsetzen] - S1 mit Punktdirektheit: Σ dim G′_{P,c} ≤ Σ_c dim(D_c ∩ F₂³ ⊗ U′) ≤ 2j′ − 1. Zusammen j′ ≥ |T′| − λ + 1.
+  184: [60] Von Hand sieht man die ersten drei Zeilen so (hergeleitet): Bei je einer Stelle auf jeder getroffenen Geraden erzwingt (G) an jedem Punkt eine einzige Farbe. Das wäre eine Färbung der Fano-Ebene mit sechs oder sieben ...
+  186: [Lemma S/Einsetzen] **Nachgerechnet, Positivkontrolle** (`relationen.py`, Teil 2): In den drei Katalogverfahren ist dim Λ = 2, die Relationen haben die Größen (9, 9, 16), (9, 9, 18) und (9, 10, 19). Jede minimale Relation erfüllt (L), (G...
+  190: [5k] **Hergeleitet. Satz 3.** Es sei 10 ≤ m ≤ 12 und R_{F₂}(⟨3,2,k⟩) ≥ 5k für alle k < m. Dann gibt es kein straffes binäres Verfahren der Länge 5m − 1 für ⟨3,2,m⟩. (Für m = 11 bedingt auf die übernommene Schranke e_c ≤ 1 ...
+  209: [55/54,R<3,2,10..12>] | 12 | (0,0,0), (0,0,1) | A₁₂, B₁₂ | Satz 3 (straff), sobald R_{F₂}(⟨3,2,11⟩) = 55 steht |
+  253: [5k] | K0 | Bestand | R ≥ 5m − 1; DIM1/DIM2; R(⟨3,2,k⟩) = 5k für 3 ≤ k ≤ 9 | – | Lean; k = 9 aus dem A₉-Paket | 0 | 0 | übernommen |
+  258: [Lemma S/Einsetzen] | K5 | Lemma S | Einsetzen, S1, S2 | §3 | K0, Einschränkung des Tensorrangs | 300–600 | ½–1 | hergeleitet, nachgerechnet |
+  266: [60] Zu K8: Für Lean bieten sich zwei Wege an. Entweder die Handklassifikation: Färbungsschranke (3⁷ Färbungen, mit `decide` klein), dann γ ≤ |T| + 1 und das Dreiecksverbot für die 60 Grenzfälle. Oder eine geschachtelte Au...
+  272: [R<3,2,10..12>] | K11 | A₁₁, D₁₁ | Satz 3 bei m = 11 | K4–K9 parametrisch in m; R_{F₂}(⟨3,2,10⟩) = 50; Ausnahme aus K6 | 0 | hergeleitet |
+  319: [Lemma S/Einsetzen] - A₉ wird zur logischen Voraussetzung von m = 10 (über Lemma S). Als eigene Einreichung vorab bleibt es möglich. Aus dem Bündel herauslösen lässt sich m = 10 dann aber nicht mehr.
+  328: [Lemma S/Einsetzen] | Lemma S, S1, S2, Punkt- und Geradenschranke | hergeleitet; an acht Verfahren nachgerechnet |
+  337: [5k] | R(⟨3,2,k⟩) = 5k für k ≤ 9, 6 und 11 für k = 1, 2 | übernommen (README; A₉-Paket) |
+  347: [Lemma S/Einsetzen] 1. **Lemma S.** Die Einschränkung auf Zeilen in U′^⊥ ist wirklich ⟨3,2,m − j⟩, und der Kern der Projektion auf dem Produktspann ist genau τ(F₂³ ⊗ U′) plus das Π-Urbild von V ∩ (F₂³ ⊗ U′)³.
+  348: [Lemma S/Einsetzen] 2. **Lemma R3.** Der Rang der φ(t), t ∈ T′, ist |T′| − dim(Λ ∩ F₂^{T′}); die Gruppenrelationen sind als formale Relationen unabhängig gezählt; S1 wird auf die Spanne G′ ⊆ G angewandt und braucht Punktdirektheit.
+  354: [Lemma S/Einsetzen,tensorRank] **Grenzen.** Kein Ergebnis zu C₁₂ und keines für Körper außer F₂. Lemma S benutzt binäre Einschränkungen und den Rang über F₂; über F₂(z) stünde die Rangvoraussetzung nicht zur Verfügung. Die Lean-Zahlen sind Schätzun...
+  361: [Lemma S/Einsetzen] - `struktur.py`: Einsetzschranken (Teil A), straffe Verfahren (Teil B), zwei Fano-Tatsachen (Teil C).
+== char2-allgemein/opus-lean-rahmenbruecke.md: 20 hits
+  14: [55/54] Das Ziel des Auftrags – die ersten beiden Teile von `OpenA10` und `OpenA11` – ist in Lean ohne `sorry` hergeleitet, mit folgender Einschränkung bei m = 11: Die beiden Teile folgen für alle Verfahren mit Profil A₁₁; ei...
+  21: [R<3,2,10..12>,Lemma S/Einsetzen] 2. **m = 10, ohne Voraussetzung** (`ten_omega_rval`, hergeleitet): Jedes Verfahren der Länge 49 für ⟨3,2,10⟩ über `ZMod 2` hat genau elf Rang-zwei-Stellen, und alle ihre Rechtswerte sind ≠ 0. Damit ist `OpenA10 alg ↔ ...
+  22: [55/54,R<3,2,10..12>] 3. **m = 11** (`eleven_omega_rval`, hergeleitet): Jedes Verfahren der Länge 54 für ⟨3,2,11⟩ über `ZMod 2` hat genau zwölf Rang-zwei-Stellen mit Rechtswerten ≠ 0, oder es besitzt einen bewegten Rahmen mit Profil E₁₁. `...
+  65: [tensorRank] theorem indepProducts_of_le (h : r ≤ tensorRank (ZMod 2) 3 2 m) : IndepProducts alg
+  135: [tensorRank] theorem rahmenbruecke (hR : r ≤ tensorRank (ZMod 2) 3 2 m) :
+  144: [tensorRank] theorem ten_rank_ge_49 : 49 ≤ tensorRank (ZMod 2) 3 2 10
+  151: [Lemma S/Einsetzen] PointS1 (frameOf alg) (rval alg) ∧
+  158: [tensorRank] 50 ≤ tensorRank (ZMod 2) 3 2 10
+  160: [55/54] theorem eleven_omega_rval (alg : BilinearAlgorithm (ZMod 2) 3 2 11 54) :
+  162: [55/54] ∃ (alg' : BilinearAlgorithm (RatFunc (ZMod 2)) 3 2 11 54)
+  163: [55/54] (M : BilinearAlgorithm (RatFunc (RatFunc (ZMod 2))) 3 2 11 54),
+  169: [E11-Ergebnis] theorem eleven_rank_of_rest (hE : Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11)
+  170: [55/54] (hRest : ∀ alg : BilinearAlgorithm (ZMod 2) 3 2 11 54, RestA10 alg) :
+  171: [55/54,tensorRank] 55 ≤ tensorRank (ZMod 2) 3 2 11
+  200: [60] - `ten_omega_rval` (hergeleitet): Mit r = 49 und g = d = 0 gilt 60 ≤ |Ω| + 49 ≤ 60, also |Ω| = 11, und (T3) gibt die Rechtswerte.
+  201: [55/54] - `eleven_omega_rval` (hergeleitet): Bei A₁₁ dasselbe mit 66 ≤ |Ω| + 54 ≤ 66; bei E₁₁ wird der Rahmen zurückgegeben.
+  206: [tensorRank] **Hauptbaum `lean/YangBounds/`** (übernommen, unverändert benutzt): für bewegte Rahmen über beliebigen Körpern `Moves`, `exists_moving_frame`, `shearedA` (`SlopeFrame`), `moving_fiberProp` (`SlopeFiberK52`), `qOm_le`,...
+  208: [55/54,E11-Ergebnis,tensorRank] **Vorhandene Pakete** (übernommen, unverändert benutzt): `binaryFrame_scaleAlg_changeBasis`, `form_expand`, `mul_unit_mul`, die `BinaryCoeffs`-Sätze und `two_eq_zero_ratFunc` (`paket-lemma-f`); `binary_s_eq_zero`, `bi...
+  214: [R<3,2,10..12>] Für 50 ≤ R_{F₂}(⟨3,2,10⟩) bleibt in Lean (`ten_rank_of_rest`):
+  220: [55/54,R<3,2,10..12>,Lemma S/Einsetzen,E11-Ergebnis] also (L), `PointS1` und zwei verschiedene nichtleere Relationen. Für 55 ≤ R_{F₂}(⟨3,2,11⟩) bleibt (`eleven_rank_of_rest`) dasselbe bei Länge 54 und zusätzlich `NoProfile11 (ZMod 2) profileE11`. Die Rahmenschritte K5–K...
+== char2-allgemein/lean/paket-rahmenbruecke/RBCount.lean: 3 hits
+  26: [tensorRank] Independent products (`IndepProducts`) follow from `r ≤ tensorRank` (`indepProducts_of_le`):
+  145: [tensorRank] theorem indepProducts_of_le (h : r ≤ tensorRank (ZMod 2) 3 2 m) : IndepProducts alg := by
+  156: [tensorRank] have := tensorRank_le alg'
+== char2-allgemein/lean/paket-rahmenbruecke/RBFrame.lean: 0 hits
+== char2-allgemein/lean/paket-rahmenbruecke/RBBridge.lean: 23 hits
+  21: [R<3,2,10..12>] `ten_rank_of_rest` reduces `50 ≤ R_{F₂}(⟨3,2,10⟩)` to the remaining three parts.
+  22: [55/54] * `eleven_omega_rval`: at `m = 11`, every algorithm of length 54 over `ZMod 2` has exactly twelve
+  24: [55/54,R<3,2,10..12>] frame of profile `E₁₁`. `eleven_rank_of_rest` reduces `55 ≤ R_{F₂}(⟨3,2,11⟩)` to the
+  37: [tensorRank] theorem rahmenbruecke (hR : r ≤ tensorRank (ZMod 2) 3 2 m) :
+  57: [tensorRank] theorem ten_rank_ge_49 : 49 ≤ tensorRank (ZMod 2) 3 2 10 := by
+  58: [tensorRank] obtain ⟨alg⟩ := tensorRank_attained (K := ZMod 2) (n := 3) (l := 2) (m := 10)
+  62: [R<3,2,10..12>] /-- **The first two parts of `OpenA10`**: every algorithm of length 49 for `⟨3,2,10⟩` over
+  66: [tensorRank] have hI := indepProducts_of_le alg ten_rank_ge_49
+  80: [Lemma S/Einsetzen] PointS1 (frameOf alg) (rval alg) ∧
+  93: [R<3,2,10..12>] length 49 give `50 ≤ R_{F₂}(⟨3,2,10⟩)`. -/
+  95: [tensorRank] 50 ≤ tensorRank (ZMod 2) 3 2 10 :=
+  96: [tensorRank] ten_rank_of_openA10 ten_rank_ge_49 fun alg => (openA10_iff alg).mpr (hRest alg)
+  100: [55/54] /-- **The first two parts of `OpenA11`, or `E₁₁`**: every algorithm of length 54 for
+  101: [R<3,2,10..12>] `⟨3,2,11⟩` over `ZMod 2` has exactly twelve rank-two terms with nonzero right values, or a
+  103: [55/54] theorem eleven_omega_rval (alg : BilinearAlgorithm (ZMod 2) 3 2 11 54) :
+  105: [55/54] ∃ (alg' : BilinearAlgorithm (RatFunc (ZMod 2)) 3 2 11 54)
+  106: [55/54] (M : BilinearAlgorithm (RatFunc (RatFunc (ZMod 2))) 3 2 11 54),
+  111: [55/54,tensorRank] have hI := indepProducts_of_le alg Slope.Binary.binary_eleven_rank_ge_54
+  121: [55/54] have hle : Fintype.card (OmegaT alg) + 54 ≤ 6 * 11 := by omega
+  127: [55/54,R<3,2,10..12>] for every algorithm of length 54 give `55 ≤ R_{F₂}(⟨3,2,11⟩)`. -/
+  128: [E11-Ergebnis] theorem eleven_rank_of_rest (hE : Slope.Binary.NoProfile11 (ZMod 2) Slope.Binary.profileE11)
+  129: [55/54] (hRest : ∀ alg : BilinearAlgorithm (ZMod 2) 3 2 11 54, RestA10 alg) :
+  130: [55/54,tensorRank] 55 ≤ tensorRank (ZMod 2) 3 2 11 := by
+== char2-allgemein/lean/paket-f2-rest/BinaryRestProfiles.lean: 11 hits
+  154: [55/54] /-- `m = 11`, length 54: `A₁₁` or `E₁₁`. -/
+  156: [55/54] (alg0 : BilinearAlgorithm K 3 2 11 54) (hbin : BinaryCoeffs alg0) :
+  157: [55/54] ∃ (alg : BilinearAlgorithm (RatFunc K) 3 2 11 54)
+  158: [55/54] (M : BilinearAlgorithm (RatFunc (RatFunc K)) 3 2 11 54),
+  235: [tensorRank] /-- Over `F₂`, `45 ≤ tensorRank (ZMod 2) 3 2 9`, without B-045. -/
+  236: [tensorRank] theorem binary_nine_rank_zmod_two : 45 ≤ YangBounds.tensorRank (ZMod 2) 3 2 9 := by
+  237: [tensorRank] obtain ⟨alg⟩ := tensorRank_attained (K := ZMod 2) (n := 3) (l := 2) (m := 9)
+  246: [R<3,2,10..12>] `⟨3,2,10⟩` with binary coefficients has length at least 50. -/
+  260: [tensorRank] /-- Over `F₂`: `50 ≤ tensorRank (ZMod 2) 3 2 10`, under the hypothesis that the profile
+  267: [tensorRank] 50 ≤ YangBounds.tensorRank (ZMod 2) 3 2 10 := by
+  268: [tensorRank] obtain ⟨alg⟩ := tensorRank_attained (K := ZMod 2) (n := 3) (l := 2) (m := 10)
+######## C12-frame
+== a10-a12/codex-astra-e11-c12-f2.md: 0 hits
+== a10-a12/codex-astra-e11-c12-f2/test.py: 0 hits
+== a10-a12/chatgpt-c12-f2-e11-hebel.md: 0 hits
+== a10-a12/chatgpt-c12-f2-e11-hebel/c12-e11-hebel-pruefer.py: 0 hits
+== a10-a12/chatgpt-e11-f2-letzter-datensatz.md: 2 hits
+  13: [55/54,R<3,2,10..12>] | Mit der übernommenen Profilreduktion und dem A₁₁-Ausschluss folgt \(R_{\mathbb F_2}(\langle3,2,11\rangle)=55\). | hergeleitet aus übernommenen Eingängen | Die Obergrenze 55 wird aus B-043 übernommen; keine neue Form...
+  132: [55/54] **Hergeleitet.** Unter den in §1 genannten Rahmen- und Restdateneingängen fällt E₁₁ über F₂ vollständig. Die Rank-55-Folgerung benutzt zusätzlich den übernommenen Ausschluss A₁₁ und die Schranke \(R\le55\) aus B-043 (...
+== a10-a12/codex-astra-e11-u2-luecke.md: 2 hits
+  64: [Lemma S/Einsetzen] **Hergeleitet.** Einsetzen von d gibt B = 0, da d × d^[2] ≠ 0 (sonst wären alle Koordinatenverhältnisse binär). Wegen der teilerfremden Variablen ist L(v)(Y(v),X(v))ᵀ somit v mal einer Linearform. Diese verschwindet b...
+  103: [60] | Paare | 12 | 21 | 18 | 28 | 60 |
+== a10-a12/opus-c12-resttest.md: 6 hits
+  5: [55/54] **Autor:** Claude Code (Opus). **Auftrag:** [auftrag-opus-c12-resttest.md](auftrag-opus-c12-resttest.md). **Lesestand:** `main` bei [`2d0107734752e64826de88f540db6191fca54da8`](https://github.com/Justus42/matmul-rank-...
+  16: [R<3,2,10..12>] 2. **Der Test ist aber das volle Problem** (hergeleitet). Er entscheidet, ob ⟨3,2,12⟩ über F₂ eine Zerlegung der Länge 59 hat. Vom Profil C₁₂ enthält er nur die Zahl |Ω|. Die Größen k_H, L, n, d_Ω und q_Ω sind global ...
+  31: [R<3,2,10..12>] Sei V der Spann der r Produktzeilen. Die Ziele liegen genau dann in V, wenn dim(V ∩ ker Φ) = 3m ist. Das ist gleichwertig mit rk(Produkte) − rk(Pfade) = 3m, denn dim Φ(V) = dim V − dim(V ∩ ker Φ). Bei r = 59 und der U...
+  42: [R<3,2,10..12>] **Hergeleitet.** Über F₂ ist jede Zerlegung binär. Der Test mit 21 bzw. 42 Typen links und beliebigen binären Zeilen rechts ist deshalb die vollständige Frage, ob R_{F₂}(⟨3,2,12⟩) = 59. Die Einschränkung auf C₁₂ geht ...
+  86: [R<3,2,10..12>] **Hergeleitet.** Die Symmetrien sind GL₃(F₂) × GL₂(F₂) links (Ordnung 1008), GL₁₂(F₂) rechts (Ordnung ≈ 2^142,2) und die Vertauschung der Terme. Skalierungen sind über F₂ trivial. Eine Transpositionssymmetrie bildet ⟨...
+  125: [E11-Ergebnis] - *Schritt A, Beweis, keine Rechnung.* Ein Lemma wie Astras §4 für E₁₁ bei u = 2: Die rechten Y-Zeilen liegen nach Skalierung an jedem der sieben Fano-Punkte P in einem festen binären Raum W_P. Für C₁₂ ist u = 2 nur m...
+== a10-a12/opus-binaerer-schritt-m10-12.md: 3 hits
+  251: [55/54] HK m=11, binaer Brent True {'m': 11, 'r': 55, 'n': 3, 's': 0, 'dimDJ': 0, 'dimDH': 0, 'kH': 9, 'L': 18, 'dimK2': 0, 'dim_H_cap_a1H': 0}   (3x)
+  252: [60] HK m=12, binaer Brent True {'m': 12, 'r': 60, 'n': 4, 's': 0, 'dimDJ': 0, 'dimDH': 0, 'kH': 12, 'L': 24, 'dimK2': 0, 'dim_H_cap_a1H': 0}  (3x)
+  334: [Lemma S/Einsetzen] **B4. DIM2 bei s = 0.** Aus 5s = 3m − 8x + 10g + 15d + 15e + 5h* mit x = m − 5 und h* = x − v − g − 2d − 2e folgt s = 3 − v + g + d + e (Bestandsaufnahme, B1). Mit s = 0 ist v = 3 + g + d + e und h* = m − 8 − 2g − 3d ...
+== char2-allgemein/chatgpt-restprofile-9-11.md: 3 hits
+  182: [Lemma S/Einsetzen] **hergeleitet (Prosa)** — Weiter: Für J_b=HP₁ hat J_b³₀ Dimension 27−L=10, und Δ(H³) darin Dimension 9. Die Syzygie j=(h₀,a₁h₁,a₂h₂) der Diagonalrelation liegt nicht in Δ(H³): Wenn j=Δ(f,g,k), liefern die ψ_J-Identitä...
+  435: [Lemma S/Einsetzen] **hergeleitet (Prosa)** — Wegen e_i∈H liegen a₁j,a₂j in J³₀, und Θ(a_i j)=a_iΘ(j). Die drei Syzygien j,a₁j,a₂j sind unabhängig (K35a auf einer nichtnulligen J-Komponente). Also sind f|Ω,a₁f|Ω,a₂f|Ω unabhängig, insbeso...
+  670: [55/54] m 11 r 54
+== chatgpt-m12-defektreduktion.md: 2 hits
+  9: [60] Gesucht ist ein Beweis von `R_K(<3,2,12>)=60` oder ein Verfahren mit 59 Produkten. Bekannter Rahmen: 59 ≤ R ≤ 60 über jedem Körper. Kein vollständiger Ausschluss und kein 59er-Verfahren gefunden.
+  24: [55/54] Stufe 16: laut gelesenem Protokoll Einreichung mit neun geprüften Aussagen; kein neuer eigener Lean-Build. Maßgebliche Aussage-Datei: [ChallengePappus.lean](https://github.com/Justus42/matmul-rank-n2m/blob/0599b77ac64...
+######## C12-cases
+== a10-a12/antigravity-c12-reste.md: 0 hits
+== a10-a12/opus-moonshot-c12.md: 0 hits
+== a10-a12/chatgpt-c12-lemma-b.md: 0 hits
+== a10-a12/fable-c12-neuer-ansatz.md: 21 hits
+  27: [Lemma S/Einsetzen,5k] 3. **Auf Ω₀ läuft die Maschine der straffen Verfahren** (hergeleitet, §3). Einsetzen mit R_F₂(⟨3,2,k⟩) = 5k für k ≤ 11, Relationen unter den Stellen und der Satz „jede Relation hat mindestens neun Stellen“ gelten für ...
+  33: [R<3,2,10..12>,Lemma S/Einsetzen] 7. **F₂ wird an drei Stellen gebraucht** (§8): beim Einsetzen (Rang von ⟨3,2,10⟩ und ⟨3,2,11⟩ über F₂), bei der Aufzählung über die 42 Rahmen der Fano-Ebene und bei drei Farben statt fünf.
+  48: [Lemma S/Einsetzen] - Lemma S (Einsetzen): dim(V ∩ (F₂³ ⊗ U′)³) ≤ r − 3j − R_F₂(⟨3,2,m − j⟩) für dim U′ = j.
+  51: [5k] **Übernommen (Auftrag, Abschnitt „Lage“).** R_F₂(⟨3,2,k⟩) = 5k für k = 10, 11; für k ≤ 9 wie in `fable-beweisarchitektur.md` §3.
+  95: [Lemma S/Einsetzen,2j-1] - (B4) Für jedes U′ ⊆ X mit dim U′ = j ≥ 1 ist Σ_c dim(B_c ∩ F₂³ ⊗ U′) ≤ 2j − 1. Für j = 1: Zu jedem w ≠ 0 gibt es höchstens ein Paar (P, c) mit w ∈ W_{P,c}.
+  96: [Lemma S/Einsetzen] - (B5) Für t ∈ Ω₀ liegen alle drei Endpunkttensoren in den Farbräumen, R_t ist injektiv, und die Klassen der Stellen aus Ω₀ sind modulo B unabhängig. Also |Ω₀| ≤ 15.
+  102: [Lemma S/Einsetzen,5k] - (B4) ist Lemma S, angewandt auf ∏ B_c ⊆ V, mit R_F₂(⟨3,2,12 − j⟩) = 5(12 − j).
+  103: [Lemma S/Einsetzen] - (B5): Wäre R_t nicht injektiv, so wären zwei rechte Werte gleich einem w ≠ 0 an zwei verschiedenen Punkten und Farben. Das widerspricht (B4). Der Rest ist (B3). ∎
+  105: [Lemma S/Einsetzen] **Einordnung (hergeleitet).** (B1)–(B5) hat dieselbe Gestalt wie der straffe Datensatz (T1)–(T3) der Beweisarchitektur, mit B an der Stelle von V₀ und Ω₀ an der Stelle von Ω. Der Unterschied: Ω₀ füllt E/B nicht aus, u...
+  113: [Lemma S/Einsetzen] *Beweis.* Wie in `fable-beweisarchitektur.md` §4. Jede Klasse aus Ω₀ hat einen Vertreter mit rechtem Faktor in Σ_P G⁰_{P,c} (Dimension w_c). Mit r_c = dim Σ_P P ⊗ G⁰_{P,c} folgt |Ω₀| ≤ 3w_c − r_c aus (B5), dazu w_c ≤ ...
+  121: [Lemma S/Einsetzen] - höchstens 2(12 − l) − 1 nach (B4),
+  127: [Lemma S/Einsetzen] - (G) gilt, weil R_t auf Ω₀ injektiv ist (B5).
+  128: [Lemma S/Einsetzen] - (L): Der Beweis braucht zweierlei. Erstens ist für t ∈ Ω₀ die Klasse [P R_t(Q)ᵀ] für je zwei verschiedene Punkte der Geraden dieselbe; das gilt, weil die Endpunkttensoren in B liegen. Zweitens ist keine nichtleere S...
+  129: [Lemma S/Einsetzen,2j-1] - (S): Der Beweis von Lemma R3 braucht den Rang der φ₀(t) auf Teilmengen, die Punktdirektheit und die Schranke Σ_c dim(B_c ∩ F₂³ ⊗ U′) ≤ 2j − 1. Das ist (B4).
+  139: [Lemma S/Einsetzen,5k] **Satz C.** Es sei m = 12, r = 59, u = 2, ℓ₀ = 0, und R_F₂(⟨3,2,k⟩) = 5k für k ≤ 11. Dann gilt:
+  160: [Lemma S/Einsetzen] - Dot findet im Fall e = 0 mindestens vier oder fünf *inaktive* Stellen (`chatgpt-c12-lemma-b.md` §3). Inaktive Stellen haben Signatur null, liegen also in Ω₀. Satz C begrenzt Ω₀ von oben. Beide Schranken zusammen: 4 ...
+  161: [Lemma S/Einsetzen] - Im Fall e = 0 liegt der Träger von U auf den Stellen der drei Geraden durch d (`opus-moonshot-c12.md` §3.4). Satz C sagt: Dort liegen mindestens sechs Stellen.
+  162: [Lemma S/Einsetzen] - Satz C unterscheidet nicht nach e, r oder der Bahn. Er gilt auch im Fall „H binär“.
+  176: [Lemma S/Einsetzen] - Im Fall e = 0 trägt jedes der drei binären Elemente von U auf zwei Geraden durch d. Die Einschränkung auf den Quotienten nach d (Format ⟨2,2,12⟩, Rang 42) habe ich nicht mit Satz C verbunden.
+  198: [Lemma S/Einsetzen] 2. **Einsetzen allein.** Lemma S gibt für U′ = X nur 21 ≤ 23. Die Lücke ist genau u. Links gibt es w_P ≤ 5 je Punkt und ≤ 11 je Gerade für w_P = Σ_c dim W_{P,c}; bei Σ_P w_P = 21 ist das erfüllbar.
+  208: [55/54,R<3,2,10..12>,Lemma S/Einsetzen] - **(B4)** braucht R(⟨3,2,10⟩) = 50 und R(⟨3,2,11⟩) = 55. Beides steht nur über F₂. Über F₄ oder F₂(z) fehlt die Voraussetzung. Ohne (B4) gibt es weder injektive R_t noch (S).
+== a10-a12/codex-astra-c12-rest3.md: 1 hits
+  40: [Lemma S/Einsetzen] Einsetzen liefert den vorgegebenen Kreuzfehler, die Differenz zweier Lösungen hat Fehler null. Bei festem Rahmen genügt eine passende Wahl von η. Alle weiteren ändern die Pfade nur um B' je Kanal und die Zusatzkoordin...
+== a10-a12/codex-astra-c12-rest3/search.cpp: 0 hits
+== a10-a12/codex-astra-c12-rest3/lift.cpp: 0 hits
+== a10-a12/chatgpt-c12-singulaere-projektion.md: 2 hits
+  16: [60,R<3,2,10..12>] **Ergebnis:** C₁₂ insgesamt nicht ausgeschlossen. Die beiden projektiven Ausschlüsse sind eine Übertragung von Astras Test, bedingt auf die übernommenen Struktureingänge. Sie betreffen **nicht** die Zweige mit tatsäch...
+  38: [Lemma S/Einsetzen] **Hergeleitet.** Für \(D_P=\{m\in D:mP=0\}\) müssen die reinen Punkte den projizierten rechten Raum erzeugen. Falls \(j=1\), kann beim Wechsel \(\Xi\) insgesamt höchstens **eine** Dimension aus den Punkt-Farbräumen ve...
+== a10-a12/chatgpt-c12-singulaere-projektion/search.cpp: 0 hits
+== a10-a12/chatgpt-c12-singulaere-projektion/search4orb.cpp: 0 hits
+== a10-a12/opus-c12-j1-lauf.md: 8 hits
+  9: [Lemma S/Einsetzen] Gelesen: `CLAUDE.md`, `PROTOKOLL.md` (Abschnitte 1, 4 bis 6, 11), `STATUS.md` und `LOG.md` (Kopf und letzte Einträge), `versuche/` (Liste der C₁₂-Einträge), Dots `chatgpt-c12-singulaere-projektion.md` mit Anhang, Heli...
+  15: [Lemma S/Einsetzen] | Begründete Punktsumme bei j = 1 | Σ_P (5 − h + dim D_P) ≥ 21 − k mit k ≤ 3, also **≥ 18**. Fables (B4) liefert keine stärkere Schranke. Heliums Befund trifft zu. | hergeleitet |
+  27: [Lemma S/Einsetzen,2j-1] - (B4): Für U′ ⊆ X mit dim U′ = j ≥ 1 gilt Σ_c dim(B_c ∩ F₂³ ⊗ U′) ≤ 2j − 1. Für j = 1: Zu jedem w ≠ 0 gibt es höchstens ein Paar (P, c) mit w ∈ W_{P,c}.
+  28: [Lemma S/Einsetzen,5k] - (B4) ist Lemma S aus `fable-beweisarchitektur.md` §3 mit R_{F₂}(⟨3,2,12 − j⟩) = 5(12 − j). Die Aussage betrifft die **einzelnen Farbräume** B_c, nicht ihre Summe.
+  37: [Lemma S/Einsetzen] 4. **(B4) erzwingt nicht k ≤ 1.** (B4) mit j = 1 zählt nur Paare (P, c) mit x₀ ∈ W_{P,c}. Liegt x₀ in W_P als Summe x₀ = w_{P,1} + w_{P,2} (+ w_{P,3}) mit mindestens zwei nichtnullen Anteilen, so liegt P ⊗ x₀ in B, ab...
+  38: [Lemma S/Einsetzen] 5. Auch (B4) mit größerem U′ schließt k = 2, 3 nicht allgemein aus. Sei N die Zahl der nichtnullen Anteile w_{P,c} über die k Punkte und U′ ihr Spann. Die P ⊗ w_{P,c} sind unabhängig und liegen in den B_c ∩ F₂³ ⊗ U′, ...
+  75: [55/54] | | | 1 | 89.424 | 55.711.152 | 0 | **0** |
+  103: [Lemma S/Einsetzen] - Die Struktureingänge (Astras Rahmen, Fables (B1)–(B4), die Voraussetzungen zu Nr. 4 bis 6) sind übernommen, wie bei Dot.
+== a10-a12/opus-c12-j1-lauf/search4orb-j1.cpp: 0 hits
+== a10-a12/chatgpt-c12-restfaelle.md: 1 hits
+  14: [60,R<3,2,10..12>] | Gesamtrang | Kein vollständiger Ausschluss von C₁₂: \(59\le R_{\mathbf F_2}(\langle3,2,12\rangle)\le60\). | übernommen; kein neuer exakter Wert |
+== a10-a12/chatgpt-c12-restfaelle/pruefer.py: 0 hits
+== a10-a12/chatgpt-c12-gemeinsamer-lift.md: 2 hits
+  10: [Lemma S/Einsetzen] | 65 zulässige projizierte Raumvertreter, 951 reguläre Koeffizientenpaare; nur ein Matrixraum überlebt die gemeinsame Projektion. | nachgerechnet | mit Lemma S und den Rangwerten bis 11 |
+  38: [Lemma S/Einsetzen,2j-1] **Hergeleitet.** An einem Punkt \(P\) sind die rechten Richtungen der guten Paare von der Form \(P\otimes\lambda\) mit \(M(\lambda)P=0\). Ihre 21 Pfade sind unabhängig. Wenn ihre binären rechten Richtungen einen Raum ...
+== a10-a12/chatgpt-c12-gemeinsamer-lift/projection.cpp: 0 hits
+== a10-a12/chatgpt-c12-gemeinsamer-lift/lift.cpp: 0 hits
+== a10-a12/chatgpt-c12-atomreste.md: 3 hits
+  29: [Lemma S/Einsetzen] Denn die einzige Relation zwischen den sieben \(P P^\top\) ist ihre Summe. Eine abweichende Darstellung hätte an allen sechs anderen Punkten denselben nichtnulligen \(\eta\)-Anteil. Das ergäbe sechs unabhängige gute P...
+  49: [Lemma S/Einsetzen] Die sechs binären Fehlerkomponenten liegen in der festen binären Erweiterung der Dreier-Summen-Null-Ebene durch \(U\), die Dimension drei hat. Der Signaturrang ist auch mindestens drei: die ersten beiden Atomsignature...
+  73: [60] **Restliste nach diesem Bericht:** Nr. 1 mit mindestens einem Dreieratom, sowie die verschiedenen Nullfarben bei zwei Einzelstellen in höherem Grad; Nr. 2 in Grad zwei (Einzel- oder Dreieratom); Nr. 7 in Rang 3; Nr. 8...
+== a10-a12/chatgpt-c12-atomreste/trio.cpp: 0 hits
+== a10-a12/chatgpt-c12-atomreste/zwei.cpp: 0 hits
+== a10-a12/chatgpt-c12-atomreste/tl_fast.cpp: 0 hits
+== a10-a12/chatgpt-c12-l0-reste.md: 0 hits
+== a10-a12/chatgpt-c12-nr1-luecke.md: 0 hits
+== a10-a12/chatgpt-c12-nr1-drei-rahmen.md: 0 hits
+== a10-a12/chatgpt-c12-nr1-rest.md: 3 hits
+  63: [Lemma S/Einsetzen] **Hergeleitet.** Bei Dreier + Einzel bleiben 20 gute Paare; bei zwei Dreiern 19. Ihr rechter Spann hat Dimension mindestens 11: Eine Einbettung in Dimension 10 gestattet nach [Fable, Lemma S](https://github.com/Justus...
+  108: [60] | 6 | 2744 | 60 | 0 | 0 |
+  113: [R<3,2,10..12>] **Hergeleitet.** Damit fallen beide Dreieratomtypen im Grad-eins-Rest, und der Gradfilter aus §2 deckt ihre höheren Grade ab. Für die verschiedenen Nullfarben ist kein höherer Grad möglich. Die Aussagen über Nr. 1 ver...
+== a10-a12/chatgpt-c12-nr1-rest/projection.cpp: 0 hits
+== a10-a12/chatgpt-c12-nr1-rest/h3.cpp: 0 hits
+== a10-a12/chatgpt-c12-nr2-grad2.md: 0 hits
+== a10-a12/antigravity-c12-nr7-nr8.md: 2 hits
+  131: [60] **Übernommen** ([`chatgpt-c12-restfaelle.md`](chatgpt-c12-restfaelle.md) §2 Z. 60–64 und §4.3; Gegenlesung §4d):
+  153: [Lemma S/Einsetzen] Multiplikation von `U_F = κ · Y₀ j₀` mit `r₄` und Einsetzen von `r₄ h₄ = ∑ r_j h_j` kürzt wieder alle `μ_j r₄³`-Terme weg und ergibt (in `verify_nr7_r3.py` über `1344` Tripel nachgerechnet):
+== a10-a12/antigravity-c12-nr7-unterfaelle.md: 0 hits
+== a10-a12/opus-c12-nr7-a1.md: 3 hits
+  112: [R<3,2,10..12>] - `C₁₂` ist `⟨3,2,12⟩`. Ein Produkt ist `A_t ⊗ Q_t ⊗ γ_t` mit `A_t` der Größe 3×2 und `Q_t` der Größe 12×2.
+  113: [R<3,2,10..12>] - Kontrahiert man `⟨3,2,12⟩` mit einer Außenform `L ≠ 0` auf dem Dreierindex und einer Rechtsform `r ≠ 0` auf dem Zwölferindex, so erhält man `I₂ ⊗ Z` mit `Z ≠ 0` im dritten Raum.
+  142: [Lemma S/Einsetzen] **Folgerung (vermutet).** `IIa-1` und `IIa-2` fallen ganz, also TRIPLE wie SINGLE. Der Schluss braucht keinen `W₀`-Lift und keinen der ungeklärten Filter aus der Gegenlesung (B4.3). Er stützt sich auf:
+== a10-a12/chatgpt-c12-nr7-iia3.md: 0 hits
+total hits 153
