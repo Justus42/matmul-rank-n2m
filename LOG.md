@@ -11857,3 +11857,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-8-d-eins.txt`.
 - **Neue Aufträge:** `opus-gegenlesung-14-8-zwei` (gebündelt `chatgpt-14-8-u-zwei.md` und `chatgpt-14-8-d-eins.md`), `chatgpt-14-8-d-vier`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfundsechzigster Teil: Endsätze 55 und 94 in Lean (Erkundung), 14.8 (2,2,4)
+
+- **Aufgenommen:** #2022 (Opus, `opus-lean-e11-dot-schluss`): `55 ≤ tensorRank (ZMod 2) 3 2 11` in Lean ohne `sorry`, nur Standardachsen, 22 Jobs grün. Er stützt sich auf die 52 Module von `paket-e11-rang-drei` unter `erkundung/`.
+- **Aufgenommen:** #2021 (Opus, `opus-lean-m19-algodaten`): `94 ≤ tensorRank (ZMod 2) 3 2 19` in Lean ohne `sorry`, nur Standardachsen, 22 Jobs grün (`paket-m19`).
+- **Aufgenommen:** #2023 (Opus, `opus-gegenlesung-14-8-zwei`): Dots Berichte zu (2,1,2), (2,1,3) und (1,2,u) tragen, Ergänzung K1.
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-14-8-d-vier.md` mit Prüfer: (2,2,4) fällt. Offen sind (2,2,1), (2,2,2), (2,2,3). Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-endsaetze.txt`.
+- **Neuer Auftrag:** `chatgpt-14-8-d-vier-rest`.
+- **Status:** Alle Lean-Ergebnisse liegen unter `erkundung/` und sind ungeprüft. Den Status setzt Justus.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

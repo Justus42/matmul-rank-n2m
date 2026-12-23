@@ -1449,3 +1449,20 @@ Von Justus aus dem Dot-Chat weitergegeben, noch kein Bericht.
 - **Neu:** Ohne C_Y = S_Y gibt es lokal nur 23 reine τ-Richtungen, aber eine einzige quer liegende Y-Relation, und die trifft alle sieben Punkte (Y3). Jeder lokale Pfadraum verliert dadurch im Punktquotienten eine Dimension. Dazu kommt der volle 18er-Ausgabelift (O18), der die fehlende Normalendimension als Koordinate behält.
 - **Ergebnis:** (1,2,1) und (1,2,2) fallen am gekoppelten Punktkostentest, (1,2,3) schon am Ausgabelift und im quadratischen Zweig.
 - **Rest bei 14.8:** (2,2,u), u = 1 bis 4. Nicht gegengelesen.
+
+## Opus: Endsätze 55 (#2022) und 94 (#2021) in Lean, 23.12.2026
+
+- **#2022:** `YangBounds.E11DotSchluss.eleven_rank : 55 ≤ tensorRank (ZMod 2) 3 2 11`. Opus brauchte die Lokalisierung an P₀ nicht, die klassenweise Auswertung genügt. Der Endsatz stützt sich auf 52 Module unter `erkundung/` mit 2953 Sätzen, alle nur mit Standardachsen. Opus vermutet, dass sich die Module zeichengleich nach `lean/YangBounds/` portieren lassen.
+- **#2021:** `YangBounds.Slope.Binary.rank_m19 : 94 ≤ tensorRank (ZMod 2) 3 2 19`. Alle vier Felder von `BinTightY` stehen für die Daten eines Algorithmus.
+- Beides ist ungeprüft. Den Status setzt Justus.
+
+## Opus: Gegenlesung von UZ und DE (#2023, 23.12.2026)
+
+Beide Berichte tragen. Die Begründung in UZ §3.2 ist zu ersetzen (K1), die Aussage stimmt. (2,1,·) und (1,2,·) fallen. Bei 14.8 bleibt (2,2,·).
+
+## Dot: 14.8, D = 4 (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-14-8-d-vier.md`. Prüfer nachgelaufen und gleich.
+- **Neu:** der Sättigungssatz dim V_sat ≤ 8 (1784 F₄-Muster), der Nullfarbensatz und „drei lineare Syzygien in U ⇒ höchstens eine feste Normalsyzygie“.
+- **Ergebnis:** (2,2,4) fällt. Bei u = 4 ist Y rein, und der letzte Siebenerraum scheitert am Punkt 7.
+- **Offen:** (2,2,1), (2,2,2), (2,2,3). Nicht gegengelesen.
