@@ -11645,3 +11645,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, die Ränge in `stand.yml`.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhunderteinundvierzigster Teil: Ränge über F₂ im Rangkatalog
+
+- **Auf Justus' Ja:** Im Rangkatalog von `erkundung/stand.yml` nennen die Einträge `r-3210` bis `r-3213` jetzt im Hinweis die F₂-Werte, jeweils mit Belegart:
+  - 50 in Lean (Erkundung);
+  - 55 in Prosa, in Lean nur unter ¬E₁₁;
+  - 60 in Prosa, ohne E₁₁;
+  - 65 in Prosa.
+- **Werte und Marken der Einträge bleiben unverändert.** `deckt` kennt keine eigene Stellung für F₂. Darum steht die Angabe nach dem Vorbild von `r-333` im Hinweis.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
