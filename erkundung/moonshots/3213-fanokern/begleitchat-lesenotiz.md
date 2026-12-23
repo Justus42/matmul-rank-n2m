@@ -1233,3 +1233,11 @@ Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und 
 - Der Suchpilot ist bewusst unvollständig. Nicht gegengelesen.
 - Im Bericht stimmt eine Ordnerangabe nicht: Er nennt `pruefer/`, die Eingaben sind aber byte-gleich mit `naht-pruefer/`.
 - **Einordnung:** Die obere Seite über F₂ bleibt bei 79/16. Der Bericht liefert einen genauen Vortest: Ein neuer privater Spann braucht mehr als 77 Koordinatendimensionen und eine nichtverschwindende Nahtrelation.
+
+## Dot, Upload: R_F₂(⟨3,2,19⟩) = 94 über den Kopplungspreis (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-m19-f2-kopplungspreis-abschluss.md` mit Prüfer. Der Lauf ist gleich (3 s).
+- **§1:** Mit d > 0 ⇒ m ≥ 9k + 2 fällt der ganze positive Defektfall bei m = 19 auf einen Schlag, auch die 39 Hilfstupel des alten zweiten Profils. Übrig bleibt nur das straffe Profil (2, 0, 0, 0, 3, 6).
+- **§§2–4:** Das straffe Profil fällt über einen neuen, vom alten Tupellauf unabhängigen Bildraumtest. Der augmentierte Rang ist höchstens 20, gebraucht werden 21.
+- **Behauptet: R_F₂(⟨3,2,19⟩) = 94**, ohne exakte Ränge kleinerer Breite. Nicht gegengelesen; Auftrag `opus-gegenlesung-m19-abschluss`.
+- **Einordnung:** Das wäre der erste exakte F₂-Wert jenseits von 16 und ein starker Kandidat für den F₂-Eintrag. In Lean dürfte er billiger sein als 60 oder 65: Kopplungspreis, Null-Defekt-Satz und ein endlicher Test.
