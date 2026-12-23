@@ -1,0 +1,43 @@
+H (1, 2, 3) collinear {'frame sets': 57, 'frame sets into quotient test': 57, 'n - N = 2 (N=12, n=14)': 1} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 4), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 4), ((10, 10, (7, 6, 6), (7, 6, 6), 'S1 ok'), 36), ((11, 12, (8, 7, 7), (8, 7, 7), 'S1 ok'), 12), ((12, 14, (9, 8, 8), (9, 8, 8), 'S1 ok'), 1)]
+H (1, 2, 4) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 2, 5) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 2, 6) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 2, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 3, 4) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 3, 5) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 3, 6) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 3, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 4, 5) collinear {'frame sets': 57, 'frame sets into quotient test': 57, 'n - N = 2 (N=12, n=14)': 1} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 4), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 4), ((10, 10, (7, 6, 6), (7, 6, 6), 'S1 ok'), 36), ((11, 12, (8, 7, 7), (8, 7, 7), 'S1 ok'), 12), ((12, 14, (9, 8, 8), (9, 8, 8), 'S1 ok'), 1)]
+H (1, 4, 6) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 4, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 5, 6) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 5, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (1, 6, 7) collinear {'frame sets': 57, 'frame sets into quotient test': 57, 'n - N = 2 (N=12, n=14)': 1} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 4), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 4), ((10, 10, (7, 6, 6), (7, 6, 6), 'S1 ok'), 36), ((11, 12, (8, 7, 7), (8, 7, 7), 'S1 ok'), 12), ((12, 14, (9, 8, 8), (9, 8, 8), 'S1 ok'), 1)]
+H (2, 3, 4) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (2, 3, 5) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (2, 3, 6) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (2, 3, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (2, 4, 5) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (2, 4, 6) collinear {'frame sets': 57, 'frame sets into quotient test': 57, 'n - N = 2 (N=12, n=14)': 1} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 4), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 4), ((10, 10, (7, 6, 6), (7, 6, 6), 'S1 ok'), 36), ((11, 12, (8, 7, 7), (8, 7, 7), 'S1 ok'), 12), ((12, 14, (9, 8, 8), (9, 8, 8), 'S1 ok'), 1)]
+H (2, 4, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (2, 5, 6) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (2, 5, 7) collinear {'frame sets': 57, 'frame sets into quotient test': 57, 'n - N = 2 (N=12, n=14)': 1} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 4), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 4), ((10, 10, (7, 6, 6), (7, 6, 6), 'S1 ok'), 36), ((11, 12, (8, 7, 7), (8, 7, 7), 'S1 ok'), 12), ((12, 14, (9, 8, 8), (9, 8, 8), 'S1 ok'), 1)]
+H (2, 6, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (3, 4, 5) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (3, 4, 6) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (3, 4, 7) collinear {'frame sets': 57, 'frame sets into quotient test': 57, 'n - N = 2 (N=12, n=14)': 1} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 4), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 4), ((10, 10, (7, 6, 6), (7, 6, 6), 'S1 ok'), 36), ((11, 12, (8, 7, 7), (8, 7, 7), 'S1 ok'), 12), ((12, 14, (9, 8, 8), (9, 8, 8), 'S1 ok'), 1)]
+H (3, 5, 6) collinear {'frame sets': 57, 'frame sets into quotient test': 57, 'n - N = 2 (N=12, n=14)': 1} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 4), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 4), ((10, 10, (7, 6, 6), (7, 6, 6), 'S1 ok'), 36), ((11, 12, (8, 7, 7), (8, 7, 7), 'S1 ok'), 12), ((12, 14, (9, 8, 8), (9, 8, 8), 'S1 ok'), 1)]
+H (3, 5, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (3, 6, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (4, 5, 6) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (4, 5, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (4, 6, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+H (5, 6, 7) triangle {'frame sets': 2, 'frame sets into quotient test': 2} [((9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok'), 1), ((9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok'), 1)]
+orbit collinear distinct results: 1
+orbit triangle distinct results: 1
+TOTAL over all 35 H:
+  (9, 9, (6, 5, 6), (6, 5, 6), 'S1 ok') 56
+  (9, 9, (6, 6, 5), (6, 6, 5), 'S1 ok') 56
+  (10, 10, (7, 6, 6), (7, 6, 6), 'S1 ok') 252
+  (11, 12, (8, 7, 7), (8, 7, 7), 'S1 ok') 84
+  (12, 14, (9, 8, 8), (9, 8, 8), 'S1 ok') 7
