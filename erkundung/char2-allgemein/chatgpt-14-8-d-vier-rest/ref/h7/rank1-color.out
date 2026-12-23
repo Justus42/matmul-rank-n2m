@@ -1,0 +1,40 @@
+MODEL same seeds 980
+SUMMARY same 0 0 0 0 0 0
+MODEL diff22 seeds 1620
+SUMMARY diff22 0 0 0 0 0 0
+MODEL diff23 seeds 1530
+KEY diff23 1164 524492 3 3
+COLOR 7 tests 90 maps 219 choices 1
+COLOR 1 tests 392 maps 1773 choices 1
+COLOR 2 tests 392 maps 1439 choices 0
+KEY diff23 1164 524684 3 3
+COLOR 7 tests 90 maps 648 choices 1
+COLOR 1 tests 392 maps 3419 choices 0
+KEY diff23 1168 786573 3 3
+COLOR 7 tests 90 maps 219 choices 1
+COLOR 1 tests 392 maps 1773 choices 1
+COLOR 2 tests 392 maps 1439 choices 0
+KEY diff23 1168 786829 3 3
+COLOR 7 tests 90 maps 648 choices 1
+COLOR 1 tests 392 maps 3419 choices 0
+KEY diff23 1173 524513 3 3
+COLOR 7 tests 90 maps 648 choices 1
+COLOR 1 tests 392 maps 2759 choices 0
+KEY diff23 1173 524705 3 3
+COLOR 7 tests 90 maps 219 choices 1
+COLOR 1 tests 392 maps 1439 choices 1
+COLOR 2 tests 392 maps 1773 choices 0
+KEY diff23 1180 786601 3 3
+COLOR 7 tests 90 maps 648 choices 1
+COLOR 1 tests 392 maps 2759 choices 0
+KEY diff23 1180 786857 3 3
+COLOR 7 tests 90 maps 219 choices 1
+COLOR 1 tests 392 maps 1439 choices 1
+COLOR 2 tests 392 maps 1773 choices 0
+SUMMARY diff23 8 8 8 8 8 0
+MODEL D3-3 seeds 68
+SUMMARY D3-3 0 0 0 0 0 0
+MODEL D3-2-3 seeds 101
+SUMMARY D3-2-3 0 0 0 0 0 0
+MODEL D3-2-7 seeds 68
+SUMMARY D3-2-7 0 0 0 0 0 0

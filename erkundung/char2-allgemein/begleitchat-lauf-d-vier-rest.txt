@@ -1,0 +1,7 @@
+Nachlauf des Begleitchats, 23.12.2026 (außerhalb der Stufen, kein Status)
+
+Dot, chatgpt-14-8-d-vier-rest, Prüfer (erkundung/char2-allgemein/chatgpt-14-8-d-vier-rest/)
+Aufruf: PYTHONSAFEPATH=1 sh run.sh   (POSIX sh, 2 Kerne)
+rc=0
+Referenzvergleich identisch; (2,2,3): h=6 und h=7 Rest leer.
+real 4m58.561s
