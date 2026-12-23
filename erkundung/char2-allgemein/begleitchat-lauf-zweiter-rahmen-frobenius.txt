@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu chatgpt-zweiter-rahmen-frobenius (23.12.2026)
+sh run.sh (PYTHONSAFEPATH=1 im Skript): „10 Kontrollläufe stimmen mit der Referenz überein.“, Rückgabecode 0, 0,7 s.

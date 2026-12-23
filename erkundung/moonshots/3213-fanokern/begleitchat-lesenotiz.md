@@ -1129,3 +1129,31 @@ Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und 
 - Gleichzeitig d = 1 und eine maximal inaktive Paarbasis bei 14.7/14.8.
 
 **Einordnung:** Die Klasse {14.7, 14.8} bleibt der richtige erste Angriff. 14.3 ist schwerer als gedacht, wegen π′ = 1, 2 und der Kernebene. Der nächste Auftrag (Klasse 14.7/14.8) wartet auf Opus' Gegenlesung von typ-3000/4001, weil K5 an deren straffem Ausschluss hängt.
+
+## Opus, #1967: Gegenlesung typ-3000/4001 bei m = 14 (23.12.2026)
+
+`erkundung/char2-allgemein/opus-gegenlesung-typ-3000-4001.md`. Alle Programme sind nachgelaufen und gleich, auch `rahmen.py` bis Budget 18.
+
+**Urteil (übernommen): trägt mit Korrektur.**
+- 14.1, 14.2 und der Zweig θ = 0 von 14.3 fallen.
+- Die Zählungen sind unabhängig nachgebaut: der markierte Einrelationentest (alle 35 Dreiermengen H) und der Kapazitätstest bis Budget 18.
+- Der einzige n = 3-Filter in `mark14.py` greift bei m = 14 nie. Ohne ihn ist die Ausgabe zeichengleich, also gilt der Ausschluss auch für 14.2.
+- **Korrektur, und sie wiegt mehr als ein Fehler:** S1 bei j = 2, 3 braucht nicht die 60 und die 55. Es genügen B-040 (59, 54) und der abstrakte Ausschluss straffer 59er und 54er (Astras Abstieg, [gg: Helium #1699]). Der straffe Zweig bei 14 hängt damit nicht an E₁₁, C₁₂ oder an der 55, 60 und 65.
+- Vier kleine Textkorrekturen (1.7) ändern das Ergebnis nicht.
+
+**Teil 2 (vermutet):**
+1. R₂(12) = 60 hängt nicht an E₁₁. A₁₂ fällt nach der Rahmenbrücke abstrakt; C₁₂ braucht nach #1942 weder 55 noch 60. Nicht geprüft: Rahmenbrücke bei m = 12 und die C₁₂-Kette in dieser Hinsicht.
+2. θ fällt unter Rechtsprojektion nicht (θ′ ≤ θ ist hergeleitet). E₁₁ wäre bei f₃ nur nötig, wenn ein kritischer 54er-Quotient θ′ ≥ 1 hat.
+3. Bei m = 15 braucht S1 ebenso keine 55, 60 oder 65.
+
+**Einordnung:** Vermutung 1 wäre ein echter Knoten. Dann hinge im F₂-Strang nur noch die 55 an E₁₁, nicht mehr die 60. Bei m = 14 bleiben 14.3 (θ ≥ 1), 14.7 und 14.8.
+
+## Dot, Upload ohne Auftrag: zweiter Rahmen und Frobenius-Endpunkte (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-zweiter-rahmen-frobenius.md` mit ZIP. Der Lauf ist gleich: zehn Kontrollläufe, Rückgabecode 0.
+- Frobenius-Schritt im zweiten Rahmen: Q ∩ ε⁻⁴Q = 0. Daraus folgen 2s′ ≤ m und 4i′ ≤ m. Fünfstufige Ketten gibt es nicht, vierstufige sind nicht ausgeschlossen.
+- **Neuer Satz:** i′ ≤ j_Ω ≤ max(0, b_Ω − 3). Dabei ist b_Ω die Dimension der linearen Relationen der rechten Ω-Faktoren. Also folgt aus b_Ω ≤ 3, dass I′ = 0. Das erklärt I′ = 0 in den vier Sparblöcken (dort ist b_Ω = 2).
+- 4i′ ≤ m − rank L_v, mit einer neuen gemischten Abbildung.
+- Bedingt auf farbunabhängiges H gilt bei 14.7: k_H = 14 ⇒ I′ = 0, k_H = 13 ⇒ i′ ≤ 1. Bei 14.8 nur mit kleinem Ω-Budget.
+- Offen ist Ziel B: rank(B_t : t ∈ Ω) ≥ 12 + u + d_Ω + q. Daraus würde der direkte Ausschluss vierstufiger Ketten folgen.
+- Nicht gegengelesen. Die Gegenlesung wird gebündelt, sobald die Antwort zu 14.7 zurück ist.

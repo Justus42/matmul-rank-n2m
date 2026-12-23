@@ -1,0 +1,10 @@
+3x2x16-r79-gf2-codex.json trial 0 m 16 k 1 n 5 kH 15 dimWprime 2 dimIprime 0 rkL 10 bOmega 2 dimLOmega 2 kerCYw 0 rkY 2 intersection K,X0 1 K,X2 1 K,X0+X2 3 K,Y 1
+3x2x16-r79-gf2-codex.json trial 1 m 16 k 1 n 5 kH 15 dimWprime 2 dimIprime 0 rkL 10 bOmega 2 dimLOmega 2 kerCYw 0 rkY 2 intersection K,X0 1 K,X2 1 K,X0+X2 3 K,Y 1
+3x2x16-r79-gf2.json trial 0 m 16 k 1 n 5 kH 15 dimWprime 2 dimIprime 0 rkL 10 bOmega 2 dimLOmega 2 kerCYw 0 rkY 2 intersection K,X0 1 K,X2 1 K,X0+X2 3 K,Y 1
+3x2x16-r79-gf2.json trial 1 m 16 k 1 n 5 kH 15 dimWprime 2 dimIprime 0 rkL 10 bOmega 2 dimLOmega 2 kerCYw 0 rkY 2 intersection K,X0 1 K,X2 1 K,X0+X2 3 K,Y 1
+3x2x17-r84-gf2.json trial 0 m 17 k 1 n 5 kH 15 dimWprime 2 dimIprime 0 rkL 11 bOmega 2 dimLOmega 2 kerCYw 0 rkY 2 intersection K,X0 0 K,X2 0 K,X0+X2 2 K,Y 0
+3x2x17-r84-gf2.json trial 1 m 17 k 1 n 5 kH 15 dimWprime 2 dimIprime 0 rkL 11 bOmega 2 dimLOmega 2 kerCYw 0 rkY 2 intersection K,X0 0 K,X2 0 K,X0+X2 2 K,Y 0
+3x2x18-r89-gf2.json trial 0 m 18 k 1 n 5 kH 15 dimWprime 2 dimIprime 0 rkL 12 bOmega 2 dimLOmega 2 kerCYw 0 rkY 2 intersection K,X0 0 K,X2 0 K,X0+X2 2 K,Y 0
+3x2x18-r89-gf2.json trial 1 m 18 k 1 n 5 kH 15 dimWprime 2 dimIprime 0 rkL 12 bOmega 2 dimLOmega 2 kerCYw 0 rkY 2 intersection K,X0 0 K,X2 0 K,X0+X2 2 K,Y 0
+direct sum 16+16 trial 0 m 32 k 2 n 10 kH 30 dimWprime 4 dimIprime 0 rkL 20 bOmega 4 dimLOmega 4 kerCYw 0 rkY 4 intersection K,X0 2 K,X2 2 K,X0+X2 6 K,Y 2
+direct sum 16+16 trial 1 m 32 k 2 n 10 kH 30 dimWprime 4 dimIprime 0 rkL 20 bOmega 4 dimLOmega 4 kerCYw 0 rkY 4 intersection K,X0 2 K,X2 2 K,X0+X2 6 K,Y 2

@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **936.**, der nächste der **937.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **937.**, der nächste der **938.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -432,3 +432,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **22.12., 22:45:** A₉ ist eingereicht bei 2f2a8f12, die mechanische Prüfung ist bestanden. Lagebild §3 und `stand.yml` (`f2-m13-gesamt`) zeigen jetzt m = 13 über F₂. Abgelegt sind A₁₃-Restfall, Lean E₁₁ Rang drei und m = 14 Lage. Fable Ersparnis wird neu ausgegeben, weil er nie gestartet war. LOG-Teil 934, nächster der 935.
 - **22.12., 23:05:** A₁₃-Restfall gegengelesen (#1962). Lage bei m = 14 (#1963) aufgenommen, dazu Dots Rangabschälung als Werkzeug. Für m = 13 über F₂ ist nur der Projektionsschritt der C₁₂-Lifts offen; die Entscheidung zu `r-3213` liegt bei Justus. Für m = 14 sind abgelegt: Gegenlesung typ-3000/4001 (Opus) und Gegenlesung der Lage (Dot). Lean E₁₁ Rang drei und Fable Ersparnis laufen oder sind ausgegeben. LOG-Teil 935, nächster der 936.
 - **22.12., 23:30:** Dots Gegenlesung der Lage bei m = 14 und Fables Ersparnis (#1965) sind abgelegt. Offen sind Opus typ-3000/4001 und Lean E₁₁ Rang drei. Nach typ-3000/4001 kommt der Auftrag zur Klasse 14.7/14.8, mit dem Abschälungstest am Fehlerkanal als Option. LOG-Teil 936, nächster der 937.
+- **23.12., 06:30:** #1967 (straffer Zweig bei 14 ohne E₁₁) und #1968 (Lean, Rang drei, nichtbinär) sind aufgenommen. Dots zweiter Rahmen ist abgelegt. Neue Aufträge: Lean binärer Nullpunkt (Opus) und 14.7 mit Ziel B (Dot). Offen ist die Entscheidung, ob Opus' Vermutung „60 ohne E₁₁“ geprüft wird. Dots Frobenius-Bericht wird zusammen mit der Antwort zu 14.7 gegengelesen. LOG-Teil 937, nächster der 938.
