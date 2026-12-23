@@ -1,0 +1,28 @@
+[gauge] quotient A has 32768 classes (expected 2^15 = 32768)
+[mixed] X0X1X2-coefficient of X x Q equals sum_P P x Q(P) for all 2^18 quadrics: true
+[mixed] cubic monomials with odd Fano evaluation sum: [(1, 1, 1)]
+[rows] admissibility and phi identical on all 6 ordered bases of each line (86016 admissible (quadric,basis) pairs)
+[rows] gauge quadrics X*l are admissible on every line and their phi is linear in N
+[W] W_0 = [0, 2193] (dimension 1)
+[W] every W_P has 8 elements (dimension 3) and eps_P maps it onto P^perp; eps: A -> (+)P^perp is onto, kernel W_0
+[W] U = union of the W_P has 44 classes
+[A] 13478460 combinations of local subspaces, 1372947 distinct image spaces of dimension <= 6
+[A] W0 in image: 0 j=0 spaces 1 (generating function 1) mixed-rank-3 0 max None bound 3j+3=3 hist
+[A] W0 in image: 0 j=1 spaces 42 (generating function 42) mixed-rank-3 0 max None bound 3j+3=6 hist
+[A] W0 in image: 0 j=2 spaces 784 (generating function 784) mixed-rank-3 0 max None bound 3j+3=9 hist
+[A] W0 in image: 0 j=3 spaces 8568 (generating function 8568) mixed-rank-3 4704 max Some(8) bound 3j+3=12 hist 6:448 7:1680 8:2576
+[A] W0 in image: 0 j=4 spaces 60816 (generating function 60816) mixed-rank-3 50736 max Some(12) bound 3j+3=15 hist 9:2688 10:17304 11:24864 12:5880
+[A] W0 in image: 0 j=5 spaces 294336 (generating function 294336) mixed-rank-3 278432 max Some(16) bound 3j+3=18 hist 13:54992 14:144564 15:74172 16:4704
+[A] W0 in image: 0 j=6 spaces 994112 (generating function 994112) mixed-rank-3 978880 max Some(20) bound 3j+3=21 hist 16:8148 17:398146 18:479430 19:91756 20:1400
+[A] W0 in image: 1 j=1 spaces 1 (generating function 1) mixed-rank-3 0 max None bound 3j+3=6 hist
+[A] W0 in image: 1 j=2 spaces 21 (generating function 21) mixed-rank-3 0 max None bound 3j+3=9 hist
+[A] W0 in image: 1 j=3 spaces 196 (generating function 196) mixed-rank-3 0 max None bound 3j+3=12 hist
+[A] W0 in image: 1 j=4 spaces 1071 (generating function 1071) mixed-rank-3 588 max Some(12) bound 3j+3=15 hist 12:588
+[A] W0 in image: 1 j=5 spaces 3801 (generating function 3801) mixed-rank-3 3171 max Some(16) bound 3j+3=18 hist 15:252 16:2919
+[A] W0 in image: 1 j=6 spaces 9198 (generating function 9198) mixed-rank-3 8701 max Some(20) bound 3j+3=21 hist 18:28 19:2520 20:6153
+[A] total image spaces 1372947 , with mixed rank 3: 1325212
+[A] maximal six-coordinate rank via the image formula: 20 (needed 21)
+[B] multisets of six classes from U: 13983816 ; mixed rank 3: 12768084 ; image formula confirmed in 12768084 ; rank histogram 15:61376 16:1091006 17:3820040 18:3357550 19:2845752 20:1592360
+[B] maximal augmented rank of the full six-coordinate model: 20 (needed 21)
+[B] without the mixed-rank filter (mixed rank < 3): rank histogram 15:12130 16:191947 17:269983 18:387864 19:311052 20:42756
+NO SIX-COORDINATE MODEL REACHES RANK 21

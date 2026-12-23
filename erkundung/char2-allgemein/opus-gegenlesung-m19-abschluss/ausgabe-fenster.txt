@@ -1,0 +1,15 @@
+m =   1  u = 0  floor(2m/19) = 0  floor((m-2)/9) = 0 : exact from (B) alone
+m =   2  u = 0  floor(2m/19) = 0  floor((m-2)/9) = 0 : exact from (B) alone
+m =   3  u = 0  floor(2m/19) = 0  floor((m-2)/9) = 0 : exact from (B) alone
+m =   4  u = 0  floor(2m/19) = 0  floor((m-2)/9) = 0 : exact from (B) alone
+m =   5  u = 0  floor(2m/19) = 0  floor((m-2)/9) = 0 : exact from (B) alone
+m =   6  u = 0  floor(2m/19) = 0  floor((m-2)/9) = 0 : exact from (B) alone
+m =   7  u = 0  floor(2m/19) = 0  floor((m-2)/9) = 0 : exact from (B) alone
+m =   8  u = 0  floor(2m/19) = 0  floor((m-2)/9) = 0 : exact from (B) alone
+m =   9  u = 0  floor(2m/19) = 0  floor((m-2)/9) = 0 : exact from (B) alone
+m =  10  u = 0  floor(2m/19) = 1  floor((m-2)/9) = 0 : only d = 0 at k = 1; (g, e, dim S - 6n) in [(0, 0, 1)]
+m =  16  u = 1  floor(2m/19) = 1  floor((m-2)/9) = 1 : exact from (B) alone
+m =  17  u = 1  floor(2m/19) = 1  floor((m-2)/9) = 1 : exact from (B) alone
+m =  18  u = 1  floor(2m/19) = 1  floor((m-2)/9) = 1 : exact from (B) alone
+m =  19  u = 1  floor(2m/19) = 2  floor((m-2)/9) = 1 : only d = 0 at k = 2; (g, e, dim S - 6n) in [(0, 0, 0)]
+no further m <= 100 with floor((m-2)/9) <= floor(m/16)

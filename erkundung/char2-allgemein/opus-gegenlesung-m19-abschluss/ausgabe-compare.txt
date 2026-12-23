@@ -1,0 +1,1 @@
+Dot's image.cpp and check.rs part A agree in all 13 rows (counts, mixed-rank-3 counts, rank histograms)
