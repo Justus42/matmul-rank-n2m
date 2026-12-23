@@ -64,6 +64,8 @@ on:
       - "erkundung/char2-allgemein/lean/paket-e11-rang-drei/**"
       - "erkundung/char2-allgemein/lean/paket-kopplungspreis-module.txt"
       - "erkundung/char2-allgemein/lean/paket-kopplungspreis/**"
+      - "erkundung/char2-allgemein/lean/paket-m19-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-m19/**"
   push:
     branches: [main]
     paths:
@@ -111,6 +113,8 @@ on:
       - "erkundung/char2-allgemein/lean/paket-e11-rang-drei/**"
       - "erkundung/char2-allgemein/lean/paket-kopplungspreis-module.txt"
       - "erkundung/char2-allgemein/lean/paket-kopplungspreis/**"
+      - "erkundung/char2-allgemein/lean/paket-m19-module.txt"
+      - "erkundung/char2-allgemein/lean/paket-m19/**"
 
 permissions:
   contents: read
@@ -129,7 +133,7 @@ jobs:
                   paket-rahmenbruecke, paket-k5-k7, paket-k6-k7, paket-m11-rest, paket-e11,
                   paket-e11-bruecke, paket-e11-kubik, paket-e11-k-zehn, paket-e11-crossy,
                   paket-e11-rahmen, paket-e11-sieben, paket-e11-quadrik, paket-e11-elf,
-                  paket-e11-rang-drei, paket-kopplungspreis]
+                  paket-e11-rang-drei, paket-kopplungspreis, paket-m19]
         include:
           - package: paket-plus-eins
             listdir: stufe17-vorbereitung/lean
@@ -172,6 +176,8 @@ jobs:
           - package: paket-e11-rang-drei
             listdir: char2-allgemein/lean
           - package: paket-kopplungspreis
+            listdir: char2-allgemein/lean
+          - package: paket-m19
             listdir: char2-allgemein/lean
     runs-on: ubuntu-latest
     timeout-minutes: 120
