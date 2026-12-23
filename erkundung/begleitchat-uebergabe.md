@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **942.**, der nächste der **943.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **943.**, der nächste der **944.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -442,3 +442,9 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 940, nächster der 941.
 - **23.12., 08:15:** Auf Justus' Ja nennen `r-3210` bis `r-3213` im Hinweis die F₂-Werte 50, 55, 60 und 65 mit Belegart. Eine neue F₂-Zeile gibt es nicht, weil `deckt` dafür keine Stellung hat. Weiter offen: der volle Lift-Nachbau aus dem Nachlauf zu #1974 und die Registernummer für A₉. LOG-Teil 941, nächster der 942.
 - **23.12., 08:45:** A₉ ist registriert als PALOMAR-2026-12-23-000068 v1. Die Palomar-Warteschlange des Repos ist damit frei. #1977 ist aufgenommen: 44/9 über F₂ trägt. Der Nachlauf zu #1974 ist vollständig gleich. Offen: Justus' Entscheidung über die nächste Einreichung (F₂-Steigung mit Lean oder Stapleton + 2) und über das Archivieren von Stufe 18. LOG-Teil 942, nächster der 943.
+- **23.12., 09:00:** Justus will die F₂-Story möglichst in einem Lean-Eintrag einreichen. Drei Aufträge sind abgelegt, alle drei laufen parallel:
+  - Lean 44/9: `opus-lean-kopplungspreis`;
+  - E₁₁-Rest in Lean: `opus-lean-e11-festigkeit`;
+  - Machbarkeit für 60 und 65 in Lean: `opus-machbarkeit-f2-eintrag`.
+  - Dots Nahthebung bei 31 ist abgelegt; dort kein 153er.
+  - LOG-Teil 943, nächster der 944.

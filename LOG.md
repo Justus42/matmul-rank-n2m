@@ -11668,3 +11668,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Zurück:** `opus-gegenlesung-kopplungspreis`.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `stufe18`.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreiundvierzigster Teil: Nahthebung bei einunddreißig und Lean-Aufträge für den binären Eintrag
+
+- **Abgelegt (Upload):** Dot `erkundung/moonshots/3215-binaer/chatgpt-3231-nahthebung.md` mit Prüfer, ohne Auftragsdatei. Kein 153er; die binäre obere Steigung bleibt 79/16.
+- **Nachgerechnet:** Dots Prüfer, gleich.
+- **Neue Aufträge** (auf Justus' Ja zu Lean und seinen Wunsch, die F₂-Ergebnisse gemeinsam einzureichen):
+  - `erkundung/char2-allgemein/auftrag-opus-lean-kopplungspreis.md`: 44/9 in Lean; ein Matrixeintrag ist mit dem Auftrag freigegeben.
+  - `erkundung/char2-allgemein/auftrag-opus-lean-e11-festigkeit.md`: E₁₁-Rest in Lean.
+  - `erkundung/lean-machbarkeit/auftrag-opus-machbarkeit-f2-eintrag.md`: Kosten für 60 und 65 in Lean und der Zuschnitt des Eintrags.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
