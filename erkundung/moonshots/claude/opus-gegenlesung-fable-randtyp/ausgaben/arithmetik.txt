@@ -1,0 +1,55 @@
+A. Certificate for 20 m - 181 k >= 0
+     1 x [I1  6n - K2 <= dim S]
+    18 x [I2  3n - rho <= m]
+     1 x [I3  K2 <= 7D + 5u - 3mu0]
+    18 x [I4  rho <= u]
+    23 x [    u <= D]
+    30 x [    D <= g + d + q]
+    30 x [    q <= g + d]
+     3 x [    mu0 >= 0]
+     1 x [    g >= 0]
+    60 x [    e >= 0]
+   sum = 20 m - 181 k  (checked coefficient by coefficient)
+   primal point m = 181, k = 20, d = 1, q = 1, D = u = rho = 2, K2 = 24: all rows hold; tight: 10 of 10
+   hence min m/k over these rows is exactly 181/20; slope 5 - 20/181 = 885/181; 885/181 - 44/9 = 1/1629
+   note: the point has rho = 2d, which Dot (K+) excludes at g = 0 (rho <= 2d - 1); this changes the optimum
+         only by O(1/d), not the slope.
+
+B. Boundary type g = e = 0, d = 1, rho_H = 1, n = 3k + 1, m = 9k + 2, dOm = q = 1, u in {1, 2}
+   k = 17: dim K2(H) = 19, Satz 1 cap: u=1 -> 19, u=2 -> 24
+   k = 18: dim K2(H) = 20, Satz 1 cap: u=1 -> 19, u=2 -> 24
+   k = 22: dim K2(H) = 24, Satz 1 cap: u=1 -> 19, u=2 -> 24
+   k = 23: dim K2(H) = 25, Satz 1 cap: u=1 -> 19, u=2 -> 24
+   largest k not excluded: u=1 -> 17, u=2 -> 22
+
+C. dim K2(H) <= beta (g + d):  min m/k with rows I1, I2, rho <= 2(g + d), e >= 0
+   beta =  4: m/k >= 19/2    = 9.5000   slope >= 4.89474   (grid min 9.5000)
+   beta =  5: m/k >= 19/2    = 9.5000   slope >= 4.89474   (grid min 9.5000)
+   beta =  6: m/k >= 19/2    = 9.5000   slope >= 4.89474   (grid min 9.5000)
+   beta =  7: m/k >= 28/3    = 9.3333   slope >= 4.89286   (grid min 9.3333)
+   beta =  8: m/k >= 37/4    = 9.2500   slope >= 4.89189   (grid min 9.2500)
+   beta = 12: m/k >= 73/8    = 9.1250   slope >= 4.89041   (grid min 9.1333)
+   beta = 17: m/k >= 118/13  = 9.0769   slope >= 4.88983   (grid min 9.0833)
+   beta = 24: m/k >= 181/20  = 9.0500   slope >= 4.88950   (grid min 9.0500)
+   for beta <= 6 the optimum is the d = 0 profile 2m = 19k: below 6 nothing is gained (93/19 = 4.89474)
+
+D. Lever 3 of the report: dim K2(H) <= 3 rho + c (g + d + q - rho), with rho <= u <= D <= g + d + q, q <= g + d
+   c =  3: grid min m/k = 9.5000 at (d, rho, q) = (1/40, 0, 1/40); formula 19/2 = 9.5000
+   c =  4: grid min m/k = 9.3750 at (d, rho, q) = (1/8, 0, 1/8); formula 75/8 = 9.3750
+   c =  6: grid min m/k = 9.2600 at (d, rho, q) = (1/10, 1/25, 1/10); formula 37/4 = 9.2500
+   c = 12: grid min m/k = 9.1350 at (d, rho, q) = (1/20, 3/200, 1/20); formula 73/8 = 9.1250
+   the worst case is rho = 0, not rho = 2d: the lever reaches 19/2 only for c <= 3
+
+E. Integer profiles, m <= 700, rows written out here
+   first m where the new row lowers the largest saving: 209
+   m <= 700 improved: 105 values; first twelve [209, 218, 227, 236, 245, 254, 263, 272, 281, 290, 299, 308]
+   m = 209: k <= 23 before, k <= 22 with Satz 1;  R >= 1023
+   m = 218: k <= 24 before, k <= 23 with Satz 1;  R >= 1067
+   m = 227: k <= 25 before, k <= 24 with Satz 1;  R >= 1111
+   m = 371: k <= 41 before, k <= 40 with Satz 1;  R >= 1815
+   m = 380: k <= 42 before, k <= 41 with Satz 1;  R >= 1859
+
+F. Split of Satz 1 at the LP corner (g = e = 0, q = d, D = u = 2d, mu0 = 0):
+   6B <= 6 (D + u - mu0) = 24 d,  3 dim EE <= 3 mu0 = 0,  D - u = 0;  total 24 d
+   so the whole constant 24 is 6 x (D + u): six entries times the doubled pair space
+done
