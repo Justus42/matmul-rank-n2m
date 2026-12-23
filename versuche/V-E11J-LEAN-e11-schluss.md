@@ -1,0 +1,25 @@
+# V-E11J-LEAN: E₁₁ in Lean, der Fall u = 2 gebaut; u ≤ 1 und Endsatz offen
+
+- **Ziel (offen):** R_F₂(⟨3,2,11⟩) ≥ 55 in Lean ohne die Annahme `NoProfile11`, außerhalb der Stufen.
+  - Sechzehnter Abschnitt: E₁₁ bis zum Satz 55 fortsetzen, über `NoProfile11AB (ZMod 2) profileE11` und `eleven_rank_of_noE11AB`.
+  - Auftrag: `erkundung/char2-allgemein/auftrag-opus-lean-e11-schluss.md`. Bericht: `erkundung/char2-allgemein/opus-lean-e11-schluss.md`.
+- **Erreicht (hergeleitet, in Lean, ohne `sorry`, ungeprüft):** Modul `E11Schluss.lean` in `erkundung/char2-allgemein/lean/paket-e11-rang-drei/`.
+  - `u_two_false`, `u_ne_two_AB`, `noE11AB_u_two`: Im Profil E₁₁ mit k_H = 11 hat kein Rahmen mit binären linken und rechten Faktoren u = 2. Das gilt über jedem Körper der Charakteristik zwei, auch in der Lage von `NoProfile11AB (ZMod 2)`.
+  - `fix_coord` (2c): Astras „Er ist konstant“. Zu einer binären Geraden N durch p ist ã h − u_p f bis auf einen Faktor μ ≠ 0 gleich Σ Γ q mit binärem Γ.
+  - `comb_rel`, `indep_three` (2d): Die Kontraktionen λ_B = N₂ · Γ¹ und λ_C = N₁ · Γ² erfüllen Σ λ_B q = μ₁ N₃(ã)h₁ und Σ λ_C q = μ₂ N₃(ã)h₂. Zusammen mit Λ sind sie über k unabhängig, weil die Träger auf Y paarweise disjunkt sind.
+  - `frame_brent`, `brent_proj`, `dot_targets`: Dot §2.1 über dem Grundkörper. Die drei Ziele liegen im Spann der projizierten Zeilen aller 54 Terme.
+  - `lab_form`: N(ã_t) = lfK(Label)/ℓ_t. Damit gelten Dots Gleichungen (3) an jeder Stelle, und `sec2_core` schließt den Fall.
+- **Woran es hängt:**
+  - Astra §6 für u ≤ 1. Im Paket fehlen die Fehlertripel, der Annullator F, K = Z^⊥ und die Paarung mit Z. Astra §7 nennt die gleichzeitige Realisierung auf der Geraden selbst offen.
+  - Die Fallunterscheidung nach k_H für `BinaryFrameAB`: `E11Kubik.e11_cases` verlangt `hbin : ∀ x : k, x * x = x`, was für k = RatFunc (ZMod 2) nicht gilt. `k10_excluded` braucht zusätzlich `SyzU`.
+- **Was hilft (hergeleitet):**
+  - Die Koordinatennormierung C = (0,0,1), P = (1,1,0) ist am Algorithmus überflüssig. Die beiden Kontraktionen ersetzen die fünf Formen.
+  - Die Gleichungen (3) gelten an allen Stellen. `sec2_core` braucht keine Einschränkung auf Ω, und die Projektion braucht kein Verschwinden auf Y.
+  - Disjunkte Träger auf Y geben die Unabhängigkeit: Aus paarweisen Produkten null folgt, dass jeder Summand einzeln verschwindet. Dann greift `eq_zero_of_onY`.
+  - `RingHom.ext_zmod` übersetzt binäre Vektoren über F₂ zugleich nach k und nach RatFunc k.
+- **Gescheitert:** nichts Mathematisches. Den Zweig u ≤ 1 habe ich nicht begonnen, weil die Grundlagen von Astra §6 im Paket fehlen.
+- **Technisches:**
+  - `set_option hygiene false in local notation …` für Schreibweisen mit einer Hypothese aus dem Kontext.
+  - In `linear_combination` keine Koeffizienten mit `_`.
+  - Kopien unter `lean/YangBounds/` vor dem Commit löschen.
+- **Runde und Datum:** Auftragsnummer `opus-lean-e11-schluss`, 23.12.2026.
