@@ -1,0 +1,16 @@
+Fano evaluation 1 3
+Fano evaluation 2 6
+Fano evaluation 3 7
+canonical wedge 2 2 8
+canonical wedge 4 4 64
+all independent binary D pairs 2688
+tuple (13, 2, 1, 1) Omega 19 ell0 0 excluded
+tuple (14, 1, 0, 1) Omega 17 ell0 0 excluded
+tuple (14, 1, 1, 0) Omega 17 ell0 0 excluded
+tuple (14, 1, 1, 1) Omega 18 ell0 1 rest
+  pairs 25 triple 0 singleton 1 pi [2] Ziel B 15
+  pairs 24 triple 1 singleton 0 pi [2, 3] Ziel B 15
+tuple (14, 2, 1, 1) Omega 19 ell0 0 rest
+  pairs 25 triple 0 singleton 0 pi [2] Ziel B 16
+Omega<=17 across basis types [(1, 1, 0, 1), (1, 1, 1, 0), (2, 1, 0, 1), (2, 1, 1, 0)] all saturated u=rho=1,ell0=0
+Checks passed.

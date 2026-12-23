@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu chatgpt-14-7-ziel-b (23.12.2026)
+sh run.sh (PYTHONSAFEPATH=1 im Skript): „Referenz identisch.“, Rückgabecode 0, 0,1 s.

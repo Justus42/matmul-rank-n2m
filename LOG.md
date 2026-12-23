@@ -11617,3 +11617,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neuer Auftrag:** `erkundung/a10-a12/auftrag-opus-gegenlesung-m12-ohne-e11.md`, auf Justus' Ja. Er prüft Opus' Vermutung aus #1967, dass R₂(12) = 60 nicht an E₁₁ hängt.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README, `stufe18`.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertneununddreißigster Teil: Profil vierzehn Punkt sieben
+
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-14-7-ziel-b.md` mit ZIP, Antwort auf `chatgpt-14-7-ziel-b`. Kein Ausschluss von 14.7. Der Rest ist auf die Tafel R1a–c und R2 eingeengt.
+- **Nachgerechnet:** Dots Prüfer, gleich.
+- **Zurück:** `chatgpt-14-7-ziel-b`.
+- **Neuer Auftrag:** `erkundung/char2-allgemein/auftrag-opus-gegenlesung-frobenius-ziel-b.md`, eine gebündelte Gegenlesung beider Dot-Berichte.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.

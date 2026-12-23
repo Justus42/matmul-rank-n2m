@@ -1157,3 +1157,15 @@ Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und 
 - Bedingt auf farbunabhängiges H gilt bei 14.7: k_H = 14 ⇒ I′ = 0, k_H = 13 ⇒ i′ ≤ 1. Bei 14.8 nur mit kleinem Ω-Budget.
 - Offen ist Ziel B: rank(B_t : t ∈ Ω) ≥ 12 + u + d_Ω + q. Daraus würde der direkte Ausschluss vierstufiger Ketten folgen.
 - Nicht gegengelesen. Die Gegenlesung wird gebündelt, sobald die Antwort zu 14.7 zurück ist.
+
+## Dot, Auftrag chatgpt-14-7-ziel-b: Profil 14.7 (23.12.2026)
+
+`erkundung/char2-allgemein/chatgpt-14-7-ziel-b.md` mit ZIP. Der Lauf ist gleich. Ein Ausschluss von 14.7 ist nicht erreicht; Dot hat nach drei Ansätzen nach der Abbruchregel abgebrochen.
+- **Ansatz 1:** Der Frobenius-Raum der linearen H-Relationen hat bei ρ ≤ 2 keine lineare Syzygie. Damit fallen die gesättigten Hilfstupel, drei von fünf. Es bleiben k_H = 14 und d_Ω = q = 1, mit u = 1 (R1) oder u = 2 (R2).
+- **Ansatz 2:**
+  - Der konstante Transporterteil H₀ hat 3·dim H₀ unabhängige rechte Formen, also 3c ≤ m und c ≤ 4. Ein ganz farbunabhängiges H ist bei 14.7 damit unmöglich, und der bedingte Weg aus Dots Frobenius-Bericht §4 greift dort nicht.
+  - Im Rest ist R eindeutig. Neben R P₂ gibt es genau eine zusätzliche Kubikrelation T.
+  - In R1 muss der tatsächliche erste Fehler T benutzen. Den reinen R P₂-Teil schließt der lokale E₁₁-Mechanismus aus, nach Dot ohne die 55.
+- **Ansatz 3:** π′ ≥ 2 in der ganzen Klasse n = 5. Die Resttafel hat die Zeilen R1a, R1b, R1c (Ω = 18) und R2 (Ω = 19). Ziel B verlangt dort rechte Ränge ≥ 15 bzw. ≥ 16; die sind nicht hergeleitet.
+- **Nächster Angriff (vermutet):** R1a oder R2. Der gemeinsame Fehlerkanal modulo H₀ soll T gleichzeitig mit den beiden Defektklassen erzwingen.
+- **Einordnung:** 14.7 ist deutlich enger geworden, aber nicht geschlossen. Gebündelte Gegenlesung beider Dot-Berichte an Opus: `auftrag-opus-gegenlesung-frobenius-ziel-b.md`.
