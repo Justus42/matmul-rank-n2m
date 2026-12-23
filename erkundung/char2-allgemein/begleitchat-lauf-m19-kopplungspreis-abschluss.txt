@@ -1,0 +1,2 @@
+Begleitchat-Nachlauf zu chatgpt-m19-f2-kopplungspreis-abschluss (23.12.2026)
+bash run.sh: „All reference outputs match.“ (image.out, profiles.out), Rückgabecode 0, 3 s. profiles.py: einziges kritisches Profil (k,g,d,e,h*,n,dim S) = (2,0,0,0,3,6,36).

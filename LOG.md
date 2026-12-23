@@ -11680,3 +11680,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
 - **Verbrauch:** keine Bridge-Anfrage.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
+
+## 23.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierundvierzigster Teil: die Breite neunzehn über F₂ und ein Angriff auf den Randtyp
+
+- **Abgelegt (Upload):** Dot `erkundung/char2-allgemein/chatgpt-m19-f2-kopplungspreis-abschluss.md` mit Prüfer, ohne Auftragsdatei. Behauptet ist R_F₂(⟨3,2,19⟩) = 94.
+- **Nachgerechnet:** Dots Prüfer, gleich.
+- **Neue Aufträge:**
+  - `erkundung/char2-allgemein/auftrag-opus-gegenlesung-m19-abschluss.md`;
+  - `erkundung/moonshots/claude/auftrag-fable-randtyp-steigung.md`.
+- **Nachgeführt:** `erkundung/stand.yml`, Lesenotiz, Übergabe.
+- **Verbrauch:** keine Bridge-Anfrage.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, README.
