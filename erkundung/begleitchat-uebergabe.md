@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **945.**, der nächste der **946.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **946.**, der nächste der **947.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -450,3 +450,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 943, nächster der 944.
 - **23.12., 09:15:** Dots m = 19 (R_F₂ = 94) ist abgelegt; die Gegenlesung ist an Opus vergeben. Fable greift den Randtyp für eine Steigung über 44/9 an. Wenn die Gegenlesung trägt, gehört m = 19 in die Machbarkeitsfrage des F₂-Eintrags. LOG-Teil 944, nächster der 945.
 - **23.12., 09:30:** Der Auftrag `chatgpt-f2-architektur` (Dot) ist abgelegt. Die Lean-Formalisierung von 60 und 65 wartet auf diese Karte. Der Lean-Kopplungspreis läuft unabhängig davon weiter, weil er in jeder Architektur gebraucht wird. LOG-Teil 945, nächster der 946.
+- **23.12., 09:45:** Der Auftrag `chatgpt-a-profile-allgemein` (A₁₀ bis A₁₂ über jedem Körper) ist abgelegt. An Dot geht er erst nach der Rückkehr von `chatgpt-f2-architektur`. LOG-Teil 946, nächster der 947.

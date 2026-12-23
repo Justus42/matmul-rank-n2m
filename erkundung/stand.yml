@@ -22,7 +22,7 @@
 
 version: 1
 hinweis: "Außerhalb der Stufen, ungeprüft, kein Status. Kein Mensch vom Fach hat einen der Beweise gelesen."
-stand: "2026-12-23T09:30+01:00"
+stand: "2026-12-23T09:45+01:00"
 quellen:
   - STATUS.md
   - pruefvermerke/README.md
@@ -287,6 +287,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: chatgpt-a-profile-allgemein, an: ChatGPT, modell: "Dot", gegenstand: "A₁₀ bis A₁₂ über jedem Körper über die Mindestbreite des straffen Transporterkerns (Vergleich mit dem Pappus-64er)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-a-profile-allgemein.md", status: abgelegt, seit: "2026-12-23", hinweis: "erst nach Rückkehr von chatgpt-f2-architektur an Dot geben" }
   - { id: chatgpt-f2-architektur, an: ChatGPT, modell: "Dot", gegenstand: "F₂: Karte der kürzesten Beweiswege für m = 10 bis 15 und 19 aus Kopplungspreis, binärem Abstieg und Bildräumen; gemeinsame Lemmata nach Lean-Aufwand", datei: "erkundung/char2-allgemein/auftrag-chatgpt-f2-architektur.md", status: abgelegt, seit: "2026-12-23" }
   - { id: fable-randtyp-steigung, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "F₂: Steigung echt über 44/9 über einen mit k wachsenden Preis im Randtyp g = 0, d = 1, ρ_H = 1, oder begründetes Hindernis", datei: "erkundung/moonshots/claude/auftrag-fable-randtyp-steigung.md", status: abgelegt, seit: "2026-12-23" }
   - { id: opus-gegenlesung-m19-abschluss, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: Gegenlesung von Dots R(⟨3,2,19⟩) = 94 (Profilreduktion, Anschluss n = 6, Abstieg, Bildraumtest mit Nachbau)", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-m19-abschluss.md", status: abgelegt, seit: "2026-12-23" }
