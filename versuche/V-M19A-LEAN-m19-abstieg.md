@@ -1,0 +1,26 @@
+# V-M19A-LEAN – binärer Abstieg von H bei m = 19 in Lean; Baustein 3, Punkte 1 bis 3; τ-System, K_P und Baustein 5 nicht begonnen
+
+- **Ziel:** Endsatz `94 ≤ tensorRank (ZMod 2) 3 2 19` ohne `sorry`, über `no_tight_m19`, nach dem Plan in `opus-lean-m19-straff.md` §4. Außerhalb der Stufen. Auftrag `erkundung/char2-allgemein/auftrag-opus-lean-m19-abstieg.md`, Bericht `erkundung/char2-allgemein/opus-lean-m19-abstieg.md`.
+- **Erreicht (in Lean, lokal ohne `sorry`, nur Standardaxiome; der Actions-Lauf startet mit dem Pull Request):** zwei neue Module in `erkundung/char2-allgemein/lean/paket-m19/`.
+  - `BinaryDescentRank.lean`, nur Mathlib: dim_L ker(A_L) = dim_k ker A, und ker(A_L) hat eine k-Basis (`exists_basis_ker_map`). Für `opus-lean-e11-anschluss` unverändert verwendbar.
+  - `BinaryDescentM19.lean`:
+    - die binären Rahmendaten aus `BinaryFrameAB` (`frameData_of_moves`);
+    - das System 𝓜 über `ZMod 2` (`sysMat`) und 𝓜 ⊗ F ≅ H (`descent_iff`);
+    - eine Basis h(B_ν) von H aus binären B_ν ∈ 𝓜 (`binary_basis_H`) und binäres η auf Ω (`eta_omega`);
+    - Endsatz `binary_descent_m19`: sechs solche B_ν bei m = 19.
+- **Nicht begonnen:** das τ-System (1) mit der Eichung ≅ HP₁, der binäre Teil der Punktkerne (K_P, `LocalImage`) und Baustein 5. Grund: Umfang. Ein mathematisches Hindernis habe ich nicht gesehen. Der nächste Schritt steht im Bericht, §4.
+- **Hinweise des Auftrags (hergeleitet, Prosa):**
+  - K_P ⊗ F = H_P⁰ gilt genau dann, wenn π(h) auf Y_P für h ∈ H_P⁰ verschwindet. Offen.
+  - Selbst dann fallen `wall` und `wall_unique` nur zusammen mit `indep` weg. Eine in einem Block an P verschwindende Kombination hat Wandform.
+  - Der Abstieg ist Rang unter Körpererweiterung: gebaut.
+- **Was hilft (hergeleitet):**
+  - H ist kein Kern einer binären Matrix, die Rahmendaten u, w, λ_t und C sind generisch. Binär wird es in den Unbekannten Y_i = q⁻¹(ℓ_i h). Die Hilfsunbekannten η_t und ρ_t des Plans lassen sich durch 2×2-Minoren ersetzen (Ω: G_t(Y) parallel zu c_t mit vertauschten inneren Richtungen; Y: jede Spalte von G_t(Y) parallel zu jeder Spalte von c_t). Dann ist 𝓜 ein reiner Kern.
+  - Die Inversionsidentität G_{ib} = p_i u_b + q_i w_b (mit Faktor λ_t δ) trägt beide Richtungen der Übersetzung.
+  - Die π-Identitäten der straffen Lage (π(h) = b₀h usw. auf Ω, π(a_i h) = a_i π(h) auf Y) folgen aus dem Verschwinden der Fehlertripel. Sie sind als Prädikate `PiOmega` und `PiY` abgelegt, sodass Teil C allgemein über F mit `Algebra (ZMod 2) F` läuft.
+  - `RatFunc (RatFunc (ZMod 2))` trägt `Algebra (ZMod 2) _` über `RatFunc.instAlgebraOfPolynomial`. Eine eigene Instanz ist nicht nötig.
+- **Technisches:**
+  - Abhängiges `rw` in einem Untertyp scheitert. `show _ = R328.lVec M (direction 0) * h` vor dem `rw` hilft.
+  - Für dim (Bild einer injektiven Abbildung eines Teilraums) geht `f = hOfL.comp K.subtype` mit `LinearMap.range_comp`, `Submodule.range_subtype` und `LinearMap.finrank_range_of_inj`.
+  - `fin_cases` auf `ZMod 2` scheitert, `decide` geht.
+  - `elan` lädt die Toolchain von einem gesperrten Host. Wie in V-M19S: das Archiv aus den GitHub-Releases entpacken und mit `elan toolchain link` einhängen.
+- **Runde und Datum:** Auftragsnummer `opus-lean-m19-abstieg`, 23.12.2026.
