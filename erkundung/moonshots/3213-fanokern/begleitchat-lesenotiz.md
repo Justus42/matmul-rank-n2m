@@ -1211,3 +1211,16 @@ Offen bleibt der Projektionsschritt der beiden Lifts, also `projection.cpp` und 
   - R ≥ 5m − max(⌊2m/19⌋, ⌊(m − 2)/9⌋), um eins besser als bisher ab etwa m = 27;
   - ein einziger Rand bei m = 9k + 2.
 - **Einordnung:** Das hebt die asymptotische Untergrenze über F₂ von 327/67 ≈ 4,8806 auf 44/9 ≈ 4,8889. Der Abstand zu 54/11, der oberen Schranke bei Körpern mit mindestens drei Elementen, wäre dann 2/99. Die neue Schranke gilt nur über F₂. Sie ist nicht gegengelesen. Gegenlesung an Opus vergeben (`auftrag-opus-gegenlesung-kopplungspreis.md`), zuerst §2.
+
+## Opus, #1977: Gegenlesung der Steigung 44/9 (23.12.2026)
+
+`erkundung/char2-allgemein/opus-gegenlesung-kopplungspreis.md`. Der Lauf ist gleich.
+- **Urteil: trägt.** Unter den Eingängen gilt 9·R_{F₂}(⟨3,2,m⟩) ≥ 44m für jedes m.
+- Das fehlende Glied bei Fable war eine obere Schranke für ρ_H. Sie lautet ρ_H ≤ u_S ≤ d + q ≤ g + 2d.
+- Die Lean-Eingänge passen: `uS_add_nu_le` braucht nur Moves und Scaled, `qOm_le` nur Scaled.
+- Der binäre Rahmen steht nicht im Hauptbaum. Er steht in `paket-lemma-f` (`binary_moving_frame`), und dieses Paket ist ungeprüft.
+- Das „+1“ braucht den Null-Defekt-Satz.
+- **Teil 2 (vermutet):**
+  1. Lean ist auf vorhandenen Sätzen machbar. Es fehlen vier Bausteine: ℛ als Kern, die Frobenius-Abbildung nach USp, das Verschwinden auf Y und die Injektivität über `diag_injective`. Umfang etwa wie `BinaryFrameBridge.lean`, dazu die Portierung von `paket-lemma-f`.
+  2. Die Aussage gilt wohl für jedes Verfahren in Charakteristik 2 mit binären α bis auf Skalare und Basiswechsel.
+  3. Für eine Steigung über 44/9 genügt ein mit k wachsender Preis in den Randprofilen g = 0, d = 1, ρ_H = 1.

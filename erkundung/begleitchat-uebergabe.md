@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **940.**, der nächste der **941.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **942.**, der nächste der **943.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -440,3 +440,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - Nachtragen: das Ergebnis des vollen Lift-Nachbaus aus dem Nachlauf zu #1974.
   - Offen: die Registernummer für A₉; die Entscheidung von Justus, ob `r-3213` und die anderen F₂-Ränge die Prosa-Ergebnisse zeigen sollen.
   - LOG-Teil 940, nächster der 941.
+- **23.12., 08:15:** Auf Justus' Ja nennen `r-3210` bis `r-3213` im Hinweis die F₂-Werte 50, 55, 60 und 65 mit Belegart. Eine neue F₂-Zeile gibt es nicht, weil `deckt` dafür keine Stellung hat. Weiter offen: der volle Lift-Nachbau aus dem Nachlauf zu #1974 und die Registernummer für A₉. LOG-Teil 941, nächster der 942.
+- **23.12., 08:45:** A₉ ist registriert als PALOMAR-2026-12-23-000068 v1. Die Palomar-Warteschlange des Repos ist damit frei. #1977 ist aufgenommen: 44/9 über F₂ trägt. Der Nachlauf zu #1974 ist vollständig gleich. Offen: Justus' Entscheidung über die nächste Einreichung (F₂-Steigung mit Lean oder Stapleton + 2) und über das Archivieren von Stufe 18. LOG-Teil 942, nächster der 943.
