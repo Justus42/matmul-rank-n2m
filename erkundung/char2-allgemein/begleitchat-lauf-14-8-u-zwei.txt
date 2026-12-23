@@ -1,0 +1,9 @@
+Begleitchat, Nachlauf vom 23.12.2026 (Cloud-Kernel, Python 3, g++)
+
+1. Dot, chatgpt-14-8-u-zwei (Prüfer aus dem ZIP), PYTHONSAFEPATH=1 sh run.sh:
+   Referenzvergleich identisch, rc=0, 56 s.
+   Unabhängiger Prüfer: c = 3: 28512 Fälle, 18528 aktiv, 0 volle Zielspannen;
+   c = 4: 2028 Fälle, 1026 aktiv, 0 volle Zielspannen.
+
+2. #2012 (paket-e11-rang-drei) und #2013 (paket-m19): GitHub Actions je 22 Jobs grün
+   vor der Aufnahme.
