@@ -4,7 +4,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 - **Auftrag:** opus-m15-f2-lage (`erkundung/char2-allgemein/auftrag-opus-m15-f2-lage.md`).
 - **Lesestand:** `main` bei `45eab05`.
-- **Programme und Ausgaben:** `erkundung/char2-allgemein/opus-m15-f2-lage/`, Reproduktion mit `run.sh` (nur Python-Standardbibliothek, etwa vierzig Sekunden; Referenzausgaben in `ref/`; `sh run.sh --mark15` rechnet zusätzlich `mark15.py` aus `opus56-moonshot-m14-m15/` nach, etwa fünf Minuten).
+- **Programme und Ausgaben:** `erkundung/char2-allgemein/opus-m15-f2-lage/`, Reproduktion mit `run.sh` (nur Python-Standardbibliothek, etwa vierzig Sekunden; Referenzausgaben in `ref/*.txt`; `sh run.sh --mark15` rechnet zusätzlich `mark15.py` aus `opus56-moonshot-m14-m15/` nach, etwa fünf Minuten).
 - **Kennzeichnung:** *hergeleitet* (hier von mir hergeleitet), *nachgerechnet* (von einem Programm im Ordner ausgerechnet oder von mir nachgelaufen), *übernommen* (aus der genannten Datei, von mir nicht neu durchgesehen), *vermutet*. Das einzige Statuswort in diesem Bericht ist „vermutet“. Wo ein Satz auf einem übernommenen Eingang ruht, steht der Eingang dabei.
 - **Bezeichnungen** wie in `opus-m14-f2-lage.md` (dort §1): Profil (v,g,d,e,h*,n,s), r = 74, m = 15, V Pfadraum, f(U) = Σ_c dim(D_c ∩ (A ⊗ U)) für rechte Unterräume U (bei g = 0), f_j das Maximum über U der Dimension j, H-Raum der Dimension n, k_H = dim HP₁, ρ_H, u, d_Ω, q, Paarzahl β, π′. Für straffe Verfahren wie in `chatgpt-typ-3000.md` und `opus56-moonshot-m14-m15.md` §1.5: Ω mit m + 1 = 16 Stellen, Farben c = 0, 1, 2 (0 die Ausnahmefarbe), T_c, r_c, W_c, w_c, G_{P,c}, e_c, Stellenabbildung φ, b = dim ker φ, markierte Daten (N, w_T, ds, w^T).
 - **Eingang R₂(k) = 5k für k ≤ 14** (Auftrag). Die 70 (k = 14) wird im straffen Zweig nicht gebraucht; wo sie sonst eingeht, steht in §4.
@@ -269,7 +269,7 @@ Eine eigene Datei in `versuche/` habe ich nicht angelegt, weil der Auftrag genau
 | `bilanz15.py` | Paarzählung, 13.3-Schlussbilanzen, K3, S24 und ℰ bei 13, 14 (Kontrolle) und 15 | < 1 s |
 | `rest15.py` | Sortierung der 65 Überlebenden aus opus56 in α, β, Zwölfer; Auslösebedingungen | < 1 s |
 | `zwoelfer.py` | exakter Fortsetzungstest der vier Zwölfer | 31 s |
-| `run.sh` | alle vier Programme, Vergleich mit `ref/`; `--mark15` zusätzlich `mark15.py` aus `opus56-moonshot-m14-m15/` in einem temporären Ordner mit Vergleich der JSON-Dateien | 40 s bzw. etwa 5 min |
+| `run.sh` | alle vier Programme, Vergleich mit `ref/*.txt`; `--mark15` zusätzlich `mark15.py` aus `opus56-moonshot-m14-m15/` in einem temporären Ordner mit Vergleich der JSON-Dateien | 40 s bzw. etwa 5 min |
 
 `PYTHONSAFEPATH=1 sh run.sh` gibt Rückgabecode 0 (getestet, auch aus einem fremden Arbeitsordner). Rechenblöcke: der längste war der Nachlauf von `mark15.py` mit 4,5 Minuten Wandzeit. Insgesamt deutlich unter einer Stunde Rechenzeit. Keine Subagenten, keine Fremdmodell-Anfragen.
 

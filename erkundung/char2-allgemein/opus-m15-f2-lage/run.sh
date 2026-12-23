@@ -1,7 +1,7 @@
 #!/bin/sh
 # Reproduction for opus-m15-f2-lage.  Python 3 standard library only.
 # About forty seconds (zwoelfer.py takes about thirty).  The outputs are
-# compared with the reference outputs in ref/; the return code is 0 only if
+# compared with the reference outputs ref/*.txt; the return code is 0 only if
 # every program succeeds and every output agrees.
 # Optional: "sh run.sh --mark15" also reruns mark15.py of
 # opus56-moonshot-m14-m15 in a temporary directory (about five minutes with
@@ -10,8 +10,8 @@ set -eu
 cd "$(dirname "$0")"
 for p in profile15 bilanz15 rest15 zwoelfer; do
   python3 "$p.py" > "$p.out"
-  cmp "$p.out" "ref/$p.out"
-  echo "$p: output agrees with ref/$p.out"
+  cmp "$p.out" "ref/$p.txt"
+  echo "$p: output agrees with ref/$p.txt"
 done
 if [ "${1:-}" = "--mark15" ]; then
   src=$(cd ../opus56-moonshot-m14-m15 && pwd)
