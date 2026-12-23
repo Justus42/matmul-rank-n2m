@@ -69,3 +69,4 @@ char2-allgemein/lean/paket-k6-k7/K6Direct.lean
 char2-allgemein/lean/paket-k6-k7/K7Rel.lean
 char2-allgemein/lean/paket-m11-rest/M11Defect.lean
 char2-allgemein/lean/paket-m11-rest/M11Rest.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11Anschluss.lean

@@ -21,9 +21,15 @@ which records only the binary left factors. `BinaryFrameAB` (`paket-m19`,
   `55 ≤ R_{F₂}(⟨3,2,11⟩)` of `M11Rest.eleven_rank_of_noE11` with `BinaryFrameAB` in place of
   `BinaryFrame`. The frame built from the binary algorithm is a `BinaryFrameAB`
   (`frame_gen_binaryAB_of`), so only frames with binary left and right factors remain.
-* Part B (`left_path`, `right_path`): in a `BinaryFrameAB`, the left and the right path of a term
-  are binary linear forms in the same two inner variables `(s', t') = (s, t) · T`; the right
-  path has the swapped order and the common factor `det T⁻¹`.
+* Part B (`sheared_path`, `q_path`, `p_path`, `pair_zero`): in a frame with binary left and right
+  factors, the left and the right path of a term are binary linear forms in the same two inner
+  variables `(s', t') = (s, t) · T`; the right path has the swapped order and the common factor
+  `det T⁻¹`. If both `Σ v q_M` and `Σ v p_M` vanish at a term, both binary row sums vanish.
+* Part C (`exists_binary_carrier`): Astra §5.1, first paragraph, with a binary coefficient
+  vector `Λ`.
+* Part D (`second_par`): Astra §5.1, second paragraph, without fixedness: the map
+  `B = a·h − X(p)⁻¹·ζ_p f` lies in `D`, is nonzero, vanishes off the line `X = 0` and spans the
+  maps of `D` with this vanishing.
 
 The proofs of the frame lemmas in Part A repeat the proofs of `frame_gen_binary_of`,
 `binary_moving_frame_omega`, `binary_frame_omega`, `binary_rest_profile_omega` (`paket-rahmenbruecke`)
@@ -452,6 +458,58 @@ theorem wv_label (hc : ∀ t a b, c t a b * c t a b = c t a b) (a : Fin 3) (t : 
   rw [← lfK_lab _ _ _ _ (hc t a 0) (hc t a 1)]
   simp only [E11Rahmen.wv, Slope.Binary.gRow, Fin.sum_univ_two, Slope.z]
 
+/-- The row-zero path `p_M = p` of a frame term. -/
+theorem p_path (hT : T.det ≠ 0)
+    (hβ : ∀ (t : Fin r) (Y : Matrix (Fin 2) (Fin m) k),
+      alg.beta t Y = ∑ b, ∑ j, e t b j * (T⁻¹ * Y) b j)
+    (hm : Slope.Moves alg M) (j : Fin m) (t : Fin r) :
+    pVec M j t = (ι T.det)⁻¹ * (ι (e t 0 j) * ι (T 1 1) - ι (e t 1 j) * ι (T 1 0)) := by
+  rw [hm.p_eq]
+  simp only [Slope.pCoeff, pVec, beta_unit hβ, Fin.sum_univ_two, Matrix.inv_def,
+    Matrix.adjugate_fin_two, Matrix.smul_apply, smul_eq_mul, Ring.inverse_eq_inv',
+    Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.empty_val', Matrix.cons_val_fin_one, map_add, map_mul, map_neg, map_inv₀]
+  have hD : ι T.det ≠ 0 := (map_ne_zero ι).2 hT
+  field_simp
+  ring
+
+/-- **Both rows vanish**: if `Σ_j v_j q_M(j)` and `Σ_j v_j p_M(j)` vanish at `t` (`v` over the
+moving field), then `Σ_j v_j e_t(1,j) = Σ_j v_j e_t(0,j) = 0`. -/
+theorem pair_zero (h2 : (2 : k) = 0) (hT : T.det ≠ 0)
+    (hβ : ∀ (t : Fin r) (Y : Matrix (Fin 2) (Fin m) k),
+      alg.beta t Y = ∑ b, ∑ j, e t b j * (T⁻¹ * Y) b j)
+    (he : ∀ t b j, e t b j * e t b j = e t b j) (hm : Slope.Moves alg M) (v : Fin m → RatFunc k)
+    (t : Fin r) (hq : ∑ j, v j * qVec M j t = 0) (hp : ∑ j, v j * pVec M j t = 0) :
+    ∑ j, v j * ι (e t 1 j) = 0 ∧ ∑ j, v j * ι (e t 0 j) = 0 := by
+  set E1 := ∑ j, v j * ι (e t 1 j) with hE1
+  set E0 := ∑ j, v j * ι (e t 0 j) with hE0
+  have hD : ι T.det ≠ 0 := (map_ne_zero ι).2 hT
+  have h2' : (2 : RatFunc k) = 0 := by rw [← map_ofNat ι 2, h2, map_zero]
+  have eq1 : (ι T.det)⁻¹ * (E1 * (ι (T 0 0) + RatFunc.X * ι (T 1 0)) +
+      E0 * (ι (T 0 1) + RatFunc.X * ι (T 1 1))) = 0 := by
+    rw [← hq]
+    simp only [q_path' h2 hT hβ he hm, hE1, hE0, Finset.sum_mul, Finset.mul_sum,
+      ← Finset.sum_add_distrib]
+    exact Finset.sum_congr rfl fun j _ => by ring
+  have eq2 : (ι T.det)⁻¹ * (E0 * ι (T 1 1) - E1 * ι (T 1 0)) = 0 := by
+    rw [← hp]
+    simp only [p_path hT hβ hm, hE1, hE0, Finset.sum_mul, Finset.mul_sum,
+      ← Finset.sum_sub_distrib]
+    exact Finset.sum_congr rfl fun j _ => by ring
+  have e1 := (mul_eq_zero.1 eq1).resolve_left (inv_ne_zero hD)
+  have e2 := (mul_eq_zero.1 eq2).resolve_left (inv_ne_zero hD)
+  have hdet : ι T.det = ι (T 0 0) * ι (T 1 1) - ι (T 0 1) * ι (T 1 0) := by
+    rw [Matrix.det_fin_two, map_sub, map_mul, map_mul]
+  have a1 : E1 * ι T.det = 0 := by
+    rw [hdet]
+    linear_combination ι (T 1 1) * e1 - (ι (T 0 1) + RatFunc.X * ι (T 1 1)) * e2 -
+      E1 * (ι (T 0 1) * ι (T 1 0) + RatFunc.X * ι (T 1 0) * ι (T 1 1)) * h2'
+  have a0 : E0 * ι T.det = 0 := by
+    rw [hdet]
+    linear_combination -(ι (T 1 0) * e1) + (ι (T 0 0) + RatFunc.X * ι (T 1 0)) * e2 +
+      E1 * ι (T 1 0) * (ι (T 0 0) + RatFunc.X * ι (T 1 0)) * h2'
+  exact ⟨(mul_eq_zero.1 a1).resolve_right hD, (mul_eq_zero.1 a0).resolve_right hD⟩
+
 end Path
 
 /-! ## Part C: the carrier `j` is binary (Astra §5.1, first paragraph)
@@ -581,5 +639,193 @@ theorem exists_binary_carrier (h2 : (2 : k) = 0) (hF : E11Rahmen.IsFrame alg c S
     simp
 
 end Carrier
+
+/-! ## Part D: Astra §5.1, second paragraph (the maps `T₁`, `T₂`)
+
+Astra §5.1: "Bezeichne die H-Abbildungen zu h₁,h₂ mit T₁,T₂. Dann ist T₁+Pj auf Y nur auf X=0
+getragen. Der Teilraum solcher Abbildungen in D ist höchstens eindimensional, denn er schneidet
+H trivial nach K35a und Injektivität auf Y. … Daher T₁ = Pj + f B₁".
+
+Here, for a carrier `j` at `Y_p` in the normal form `j = X(ã)·h` (`E11RangEins.normal_form`)
+and `T = a·h ∈ D⁰`, `B = T − X(p)⁻¹·ζ_p j` (`bMap`) lies in `D`, is nonzero, vanishes on every
+point class `Y_q` off the line `X = 0`, and every element of `D` with this vanishing is a multiple
+of `B` (`second_par`). Whether `B` can be chosen with fixed binary coefficients is left open
+here (Astra: "Er ist konstant"). -/
+
+section SecondPar
+
+universe u
+
+open MovingFrame (Hsp piU mem_Hsp mem_piU)
+
+variable {k : Type u} [Field k] {alg : BilinearAlgorithm k 3 2 11 54}
+  {M : BilinearAlgorithm (RatFunc k) 3 2 11 54}
+  {c : Fin 54 → Fin 3 → Fin 2 → k} {S : Matrix (Fin 3) (Fin 3) k}
+  {T : Matrix (Fin 2) (Fin 2) k} {ν : Fin 54 → k}
+
+local notation "F" => RatFunc k
+local notation "V" => (Fin 54 → RatFunc k)
+local notation "ι" => algebraMap k (RatFunc k)
+local notation "ã" => E11Rahmen.aT c S T
+local notation "Hᴱ" => Hsp (aVec M) (Jspace M)
+local notation "HP₁ᴱ" => MovingFrame.mulP1 (aVec M) (Hsp (aVec M) (Jspace M))
+local notation "pt" => E11Quadrik.bpt (RatFunc k)
+
+/-- `a·h ∈ D⁰` for `h ∈ H`. -/
+theorem aH_mem_Dker {h : V} (hh : h ∈ Hᴱ) : (fun i => aVec M i * h) ∈ E11Elf.Dker M := by
+  refine ⟨mem_piU.2 fun i => (mem_Hsp.1 hh).2 i, ?_⟩
+  change MovingFrame.cross F (aVec M) (fun i => aVec M i * h) = 0
+  funext i
+  fin_cases i <;>
+    simp only [MovingFrame.cross_apply, Pi.zero_apply, Matrix.cons_val, Fin.isValue, Fin.zero_eta,
+      Fin.mk_one, Fin.reduceFinMk] <;> ring
+
+/-- `Lf N (ã t)` on a point class `Y_q`. -/
+theorem Lf_aT_on_Ys (hF : E11Rahmen.IsFrame alg c S T ν) (hm : Slope.Moves alg M) (N : Fin 3 → F)
+    {q : Fin 7} {t : Fin 54} (ht : t ∈ E11Festigkeit.Ys M S q) :
+    E11Quadrik.Lf N (fun i => ã i t) = (ι (E11Quadrik.sTu S q))⁻¹ * E11Quadrik.Lf N (pt q) := by
+  simp only [E11Quadrik.Lf, E11Quadrik.aT_on_Yc hF hm ht]
+  ring
+
+/-- **`D⁰` meets the maps carried on a line trivially** (K35a and `J → J_Y` injective): an
+element of `D⁰ = a·H` that vanishes on every point class `Y_q` with `N·u_q ≠ 0` is zero. -/
+theorem Dker_eq_zero_of_line (hF : E11Rahmen.IsFrame alg c S T ν) (hm : Slope.Moves alg M)
+    (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) {N : Fin 3 → F} (hN : N ≠ 0)
+    {y : Fin 3 → V} (hy : y ∈ E11Elf.Dker M)
+    (hvan : ∀ q, E11Quadrik.Lf N (pt q) ≠ 0 → ∀ t ∈ E11Festigkeit.Ys M S q, ∀ i, y i t = 0) :
+    y = 0 := by
+  obtain ⟨hy0, hyk⟩ := E11Elf.mem_Dker_iff hm hs hP hy
+  set g : V := ∑ n, N n • (ã n * y 0) with hg
+  have hgJ : g ∈ Jspace M := by
+    rw [← E11Elf.J_eq_HP1 hm hs hP hk]
+    exact Submodule.sum_mem _ fun n _ =>
+      Submodule.smul_mem _ _ (E11Rahmen.aT_mul_mem hF hm hy0 n)
+  have hgY : onSet (Yset M) g = 0 := by
+    funext t
+    rw [onSet_apply]
+    split_ifs with htY
+    · obtain ⟨q, hq⟩ := E11Festigkeit.Ys_cover hF hm hs htY
+      have hgt : g t = E11Quadrik.Lf N (fun i => ã i t) * y 0 t := by
+        rw [hg, Finset.sum_apply]
+        simp only [Pi.smul_apply, Pi.mul_apply, smul_eq_mul, E11Quadrik.Lf, Fin.sum_univ_three]
+        ring
+      rw [hgt, Pi.zero_apply]
+      by_cases hLq : E11Quadrik.Lf N (pt q) = 0
+      · rw [Lf_aT_on_Ys hF hm N hq, hLq, mul_zero, zero_mul]
+      · rw [hvan q hLq t hq 0, mul_zero]
+    · rfl
+  have hg0 := E11Elf.eq_zero_of_onY hm hs hP hgJ hgY
+  by_contra hne
+  have hy00 : y 0 ≠ 0 := by
+    intro h
+    apply hne
+    funext i t
+    rw [hyk i, h]
+    simp
+  exact hN (E11Quadrik.indep_frame hF hm hs (y 0) hy0 hy00 N hg0)
+
+/-- Astra's `T₁ + P j`: `B = a·h − X(p)⁻¹·ζ_p j`. -/
+def bMap (M : BilinearAlgorithm (RatFunc k) 3 2 11 54) (S : Matrix (Fin 3) (Fin 3) k)
+    (p : Fin 7) (N : Fin 3 → RatFunc k) (h f : Fin 54 → RatFunc k) : Fin 3 → Fin 54 → RatFunc k :=
+  fun i => aVec M i * h - ((E11Quadrik.Lf N (pt p))⁻¹ * E11Festigkeit.zeta S p i) • f
+
+/-- **Astra §5.1, second paragraph** (without fixedness). For a nonzero carrier `f ∈ J` at
+`Y_p` with `f = X(ã)·h`, `h ∈ H`, `X(p) ≠ 0`, the map `B = a·h − X(p)⁻¹·ζ_p f` lies in `D`, is
+nonzero, vanishes on every `Y_q` with `X(q) ≠ 0`, and spans the maps of `D` with this
+vanishing. -/
+theorem second_par (hF : E11Rahmen.IsFrame alg c S T ν)
+    (hm : Slope.Moves alg M) (hs : Scaled M)
+    (hP : (Slope.v M, Slope.g M, Slope.d M, Slope.e M, Slope.hStar M, Slope.n M, Slope.s M) =
+      Slope.Binary.profileE11) (hk : finrank F HP₁ᴱ = 11) (hu : Slope.Brent.uDim M = 2)
+    {p : Fin 7} {f : V} (hfJ : f ∈ Jspace M) (hf0 : f ≠ 0)
+    (hcar : E11Festigkeit.CarriedAt M S p f) {N : Fin 3 → F}
+    (hNp : E11Quadrik.Lf N (pt p) ≠ 0) {h : V} (hh : h ∈ Hᴱ)
+    (hf : ∀ t, f t = E11Quadrik.Lf N (fun i => ã i t) * h t) :
+    bMap M S p N h f ∈ E11Elf.Dtr M ∧ bMap M S p N h f ≠ 0 ∧
+      (∀ q, E11Quadrik.Lf N (pt q) ≠ 0 → ∀ t ∈ E11Festigkeit.Ys M S q, ∀ i,
+        bMap M S p N h f i t = 0) ∧
+      ∀ d ∈ E11Elf.Dtr M,
+        (∀ q, E11Quadrik.Lf N (pt q) ≠ 0 → ∀ t ∈ E11Festigkeit.Ys M S q, ∀ i, d i t = 0) →
+          ∃ μ : F, d = μ • bMap M S p N h f := by
+  have hN : N ≠ 0 := by
+    intro h0; apply hNp; simp [h0, E11Quadrik.Lf]
+  have hZ := E11Festigkeit.carrier_mem_Dtr hm hs hP hfJ hcar
+  have hnot := E11Festigkeit.carrier_not_mem_Dker hm hs hP hk hfJ hf0 hcar
+  obtain ⟨hlt, -⟩ := E11Elf.five_le_finrank_D hm hs hP hk hu
+  have hA := aH_mem_Dker (M := M) hh
+  have hBeq : bMap M S p N h f =
+      (fun i => aVec M i * h) - (E11Quadrik.Lf N (pt p))⁻¹ • (fun i => E11Festigkeit.zeta S p i • f) := by
+    funext i
+    simp only [bMap, Pi.sub_apply, Pi.smul_apply, smul_smul]
+  have hBD : bMap M S p N h f ∈ E11Elf.Dtr M := by
+    rw [hBeq]
+    exact Submodule.sub_mem _ (hlt.le hA) (Submodule.smul_mem _ _ hZ)
+  -- vanishing off the line
+  have hvan : ∀ q, E11Quadrik.Lf N (pt q) ≠ 0 → ∀ t ∈ E11Festigkeit.Ys M S q, ∀ i,
+      bMap M S p N h f i t = 0 := by
+    intro q hq t ht i
+    have hsq : ι (E11Quadrik.sTu S q) ≠ 0 :=
+      (map_ne_zero ι).2 (E11RangDrei.sTu_ne_of_mem hs ht)
+    have hft := hf t
+    rw [Lf_aT_on_Ys hF hm N ht] at hft
+    simp only [bMap, Pi.sub_apply, Pi.mul_apply, Pi.smul_apply, smul_eq_mul]
+    by_cases hqp : q = p
+    · subst hqp
+      rw [E11Festigkeit.a_on_Ys ht, hft, E11Festigkeit.zeta]
+      field_simp
+      ring
+    · have htY := E11Festigkeit.Ys_sub q ht
+      have hfz : f t = 0 := hcar t htY fun htp => E11Festigkeit.Ys_disj hF hs hqp ht htp
+      have hht : h t = 0 := by
+        rw [hfz] at hft
+        have := hft.symm
+        rcases mul_eq_zero.1 this with h1 | h1
+        · rcases mul_eq_zero.1 h1 with h3 | h3
+          · exact absurd h3 (inv_ne_zero hsq)
+          · exact absurd h3 hq
+        · exact h1
+      rw [hht, hfz]
+      ring
+  -- `B ∉ D⁰`
+  have hBnot : bMap M S p N h f ∉ E11Elf.Dker M := by
+    intro hB
+    have h0 := Dker_eq_zero_of_line hF hm hs hP hk hN hB hvan
+    apply hnot
+    have e : (fun i => E11Festigkeit.zeta S p i • f) =
+        E11Quadrik.Lf N (pt p) • (fun i => aVec M i * h) := by
+      rw [hBeq, sub_eq_zero] at h0
+      rw [h0, smul_smul, mul_inv_cancel₀ hNp, one_smul]
+    rw [e]
+    exact Submodule.smul_mem _ _ hA
+  have hB0 : bMap M S p N h f ≠ 0 := fun e => hBnot (e ▸ Submodule.zero_mem _)
+  refine ⟨hBD, hB0, hvan, fun d hd hdv => ?_⟩
+  -- `D = D⁰ ⊕ F·B`
+  have hle : E11Elf.Dker M ⊔ F ∙ bMap M S p N h f ≤ E11Elf.Dtr M :=
+    sup_le hlt.le ((Submodule.span_singleton_le_iff_mem _ _).2 hBD)
+  have heq : E11Elf.Dker M ⊔ F ∙ bMap M S p N h f = E11Elf.Dtr M := by
+    refine Submodule.eq_of_le_of_finrank_le hle ?_
+    rw [E11Elf.finrank_D hm hs hP hk hu]
+    have hlt' : E11Elf.Dker M < E11Elf.Dker M ⊔ F ∙ bMap M S p N h f :=
+      lt_of_le_of_ne le_sup_left fun e => hBnot (e ▸ Submodule.mem_sup_right
+        (Submodule.mem_span_singleton_self _))
+    have := Submodule.finrank_lt_finrank_of_lt hlt'
+    rw [E11Elf.finrank_Dker hm hs hP] at this
+    omega
+  rw [← heq] at hd
+  obtain ⟨y, hy, z, hz, hyz⟩ := Submodule.mem_sup.1 hd
+  obtain ⟨μ, rfl⟩ := Submodule.mem_span_singleton.1 hz
+  refine ⟨μ, ?_⟩
+  have hy0 : y = 0 := by
+    refine Dker_eq_zero_of_line hF hm hs hP hk hN hy fun q hq t ht i => ?_
+    have e1 := hdv q hq t ht i
+    have e2 := hvan q hq t ht i
+    have : y = d - μ • bMap M S p N h f := by rw [← hyz]; abel
+    rw [this]
+    simp [e1, e2]
+  rw [← hyz, hy0, zero_add]
+
+end SecondPar
 
 end YangBounds.E11Anschluss
