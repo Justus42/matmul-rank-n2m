@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **971.**, der nächste der **972.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **972.**, der nächste der **973.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -494,3 +494,10 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - **Drei parallele Opus-Aufträge:** `opus-sechzehner-keimpaare` (straff und punktdirekt, m = 14 und 15), `opus-sechzehner-schlupf` (k = 1 ohne Straffheit und Punktdirektheit) und `opus-14-8-siebener`.
   - Dots Flaggenpilot ist abgelegt.
   - LOG-Teil 971, nächster der 972.
+- **24.12., 09:30:** Sechzehner-Satz, erster Schritt (k = 1 ⇒ m ≥ 16).
+  - **Erledigt:** straff und punktdirekt bis m = 15 (#2038).
+  - **Offen:**
+    1. sieben straffe Profile mit einem Defekt (`opus-sechzehner-defekt` für b = 1, `chatgpt-sechzehner-defekt-m15` für die vier übrigen bei m = 15);
+    2. die Klasse θ ≥ 1, wohl der nicht straffe Zweig von 13.3, 14.3 und 15.3 (`opus-sechzehner-theta-karte`).
+  - Ist beides zu, folgt R₂ = 5m für m ≤ 15 einheitlich, und die Lean-Arbeit schrumpft auf diese Bausteine.
+  - LOG-Teil 972, nächster der 973.
