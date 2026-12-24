@@ -1,0 +1,77 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste des Pakets paket-f2-induktion (Auftrag erkundung/lean-machbarkeit/auftrag-opus-lean-f2-induktion.md,
+# Bericht erkundung/char2-allgemein/lean/paket-f2-induktion/bericht.md), im Format von
+# erkundung/steigung-150-31/lean/paket-a9-module.txt.
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung, die Abhängigkeiten zuerst. Jede Datei
+# wird als lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Die ersten sieben Zeilen sind unveränderte Dateien vorhandener Pakete (paket-lemma-f,
+# paket-kopplungspreis, paket-kubik, paket-f2-rest); dann folgt F2Induction. F2Induction
+# importiert dazu YangBounds.PappusBinary16 aus dem Hauptbaum lean/YangBounds/.
+# Danach folgen unveränderte Dateien vorhandener Pakete (paket-a10, paket-m11, paket-rahmenbruecke,
+# paket-k5-k7, paket-k6-k7, paket-e11, paket-e11-*, paket-m11-rest, paket-m19) und zuletzt
+# F2InductionLeaves.
+
+char2-allgemein/lean/paket-lemma-f/BinaryLemmaF.lean
+char2-allgemein/lean/paket-lemma-f/BinaryFrameBridge.lean
+char2-allgemein/lean/paket-lemma-f/BinaryZeroD.lean
+char2-allgemein/lean/paket-kopplungspreis/BinaryRelationFrobenius.lean
+char2-allgemein/lean/paket-kopplungspreis/BinarySlopeFortyFour.lean
+char2-allgemein/lean/paket-kubik/BinaryKubik.lean
+char2-allgemein/lean/paket-f2-rest/BinaryRestProfiles.lean
+char2-allgemein/lean/paket-f2-induktion/F2Induction.lean
+
+char2-allgemein/lean/paket-a10/A10Fano.lean
+char2-allgemein/lean/paket-a10/A10Tail.lean
+char2-allgemein/lean/paket-a10/A10Lower.lean
+char2-allgemein/lean/paket-a10/A10Dict.lean
+char2-allgemein/lean/paket-rahmenbruecke/RBCount.lean
+char2-allgemein/lean/paket-rahmenbruecke/RBFrame.lean
+char2-allgemein/lean/paket-m11/M11Tail.lean
+char2-allgemein/lean/paket-m11/M11Eight.lean
+char2-allgemein/lean/paket-m11/M11Reduce.lean
+char2-allgemein/lean/paket-m11/M11Dict.lean
+char2-allgemein/lean/paket-rahmenbruecke/RBBridge.lean
+char2-allgemein/lean/paket-k5-k7/K7Lines.lean
+char2-allgemein/lean/paket-k5-k7/K5Restrict.lean
+char2-allgemein/lean/paket-k6-k7/K6Direct.lean
+char2-allgemein/lean/paket-k6-k7/K7Rel.lean
+char2-allgemein/lean/paket-e11/MovingSpaces.lean
+char2-allgemein/lean/paket-e11/MovingFormal.lean
+char2-allgemein/lean/paket-e11/MovingBudget.lean
+char2-allgemein/lean/paket-e11-bruecke/E11Cubic.lean
+char2-allgemein/lean/paket-e11-bruecke/E11Bridge.lean
+char2-allgemein/lean/paket-e11-kubik/E11Kubik.lean
+char2-allgemein/lean/paket-e11-k-zehn/E11KZehn.lean
+char2-allgemein/lean/paket-e11-crossy/E11Crossy.lean
+char2-allgemein/lean/paket-e11-rahmen/E11Rahmen.lean
+char2-allgemein/lean/paket-e11-sieben/E11Sieben.lean
+char2-allgemein/lean/paket-e11-quadrik/E11Quadrik.lean
+char2-allgemein/lean/paket-e11-elf/E11Elf.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11RangDrei.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11BinaerPunkt.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11Festigkeit.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11RangEins.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11EndtestZwei.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11EndtestDrei.lean
+char2-allgemein/lean/paket-m19/BinaryNormalSyzygy.lean
+char2-allgemein/lean/paket-m19/BinaryFrameKappa.lean
+char2-allgemein/lean/paket-m19/BinaryCouplingPlus.lean
+char2-allgemein/lean/paket-m19/BinaryProfileM19.lean
+char2-allgemein/lean/paket-m19/BinaryTightM19.lean
+char2-allgemein/lean/paket-m19/BinaryFrameBeta.lean
+char2-allgemein/lean/paket-m11-rest/M11Defect.lean
+char2-allgemein/lean/paket-m11-rest/M11Rest.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11Anschluss.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11Schluss.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11UEins.lean
+char2-allgemein/lean/paket-e11-rang-drei/E11DotSchluss.lean
+char2-allgemein/lean/paket-kubik/BinarySeventeen.lean
+char2-allgemein/lean/paket-m19/BinaryPointKernels.lean
+char2-allgemein/lean/paket-m19/BinaryDescentRank.lean
+char2-allgemein/lean/paket-m19/BinaryDescentM19.lean
+char2-allgemein/lean/paket-m19/BinarySyzygyM19.lean
+char2-allgemein/lean/paket-m19/BinaryFanoImageRank.lean
+char2-allgemein/lean/paket-m19/BinaryFanoCount.lean
+char2-allgemein/lean/paket-m19/BinaryTightRank.lean
+char2-allgemein/lean/paket-m19/BinaryTightData.lean
+char2-allgemein/lean/paket-f2-induktion/F2InductionLeaves.lean
