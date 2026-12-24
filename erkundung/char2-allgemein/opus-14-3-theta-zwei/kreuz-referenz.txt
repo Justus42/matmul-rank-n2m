@@ -1,0 +1,2 @@
+m = 14: Pi o tau = 0 and N^(c,c') o tau = id on 42 basis vectors, violations: 0
+random Dreierpakete: 300 trials, violations: 0

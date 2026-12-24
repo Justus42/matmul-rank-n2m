@@ -1,0 +1,11 @@
+Lemma S at m = 14, j = 2: f(K) <= 69 - 6 - R(12) = 3
+pi'=5 (0,0,1), three cheap collinear:
+   three pure + one Y: rank min 4 max 4 -> f(K) >= 4 > 3, excluded
+   three pure + three Y: rank min 5 max 5
+pi'=4 (0,0,1) seventh Y, three cheap collinear:
+   three pure + one Y: rank min 4 max 4 -> f(K) >= 4 > 3, excluded
+   three pure + three Y: rank min 5 max 5
+pi'=3 (0,0,1) Q!=R, three cheap collinear:
+   three pure + one Y: rank min 4 max 4 -> f(K) >= 4 > 3, excluded
+   three pure + three Y: rank min 5 max 5
+H2 (Q = R), two cheap collinear: rank min 3 max 3 -> no contradiction from these vectors
