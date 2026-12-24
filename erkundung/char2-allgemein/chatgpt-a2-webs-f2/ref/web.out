@@ -1,0 +1,7 @@
+local field 2 {(1, 2, 4): 21, (2, 3, 5): 42}
+local field 4 {(1, 2, 4): 315, (2, 3, 5): 3780}
+3x2x13-r64-f2t-terms13.json Brent OK Omega 14 K0 0 K1 0 H0 3 K_A 0 K_A meet J=0 (4 frames)
+3x2x16-r79-gf2-binaryTerms16.json Brent OK Omega 17 K0 0 K1 0 H0 5 K_A 0 K_A meet J=0 (4 frames)
+3x2x18-r89-gf2-binaryTerms18.json Brent OK Omega 19 K0 0 K1 0 H0 5 K_A 0 K_A meet J=0 (4 frames)
+3x2x3-r15-z-hk3.json Brent OK Omega 3 K0 0 K1 0 H0 1 K_A 0 K_A meet J=0 (4 frames)
+nonminimal duplicate control Brent OK K0 0 K1 4 K_A 2 K_A meet J=0

@@ -1,0 +1,23 @@
+GF256 modulus 0x11b; GF4 root 188
+negative control 0 0 kappa 0 Brent OK {'F': 2, 'n': 2, 's': 2, 'kh': 2, 'rho': 4, 'L': 2, 'g': 10, 'C': 2, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 0}
+negative control 188 188 kappa 1 Brent OK {'F': 2, 'n': 2, 's': 2, 'kh': 2, 'rho': 4, 'L': 2, 'g': 10, 'C': 2, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 0}
+3x2x13-r64-f2t-terms13.json Brent OK; alpha binary False
+ z 2 x [1, 2, 4] {'F': 39, 'n': 3, 's': 0, 'kh': 9, 'rho': 0, 'L': 18, 'g': 0, 'C': 39, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 9}
+ z 3 x [1, 2, 4] {'F': 39, 'n': 3, 's': 0, 'kh': 9, 'rho': 0, 'L': 18, 'g': 0, 'C': 39, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 9}
+ z 5 x [1, 2, 4] {'F': 39, 'n': 3, 's': 0, 'kh': 9, 'rho': 0, 'L': 18, 'g': 0, 'C': 39, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 9}
+ z 11 x [1, 2, 4] {'F': 39, 'n': 3, 's': 0, 'kh': 9, 'rho': 0, 'L': 18, 'g': 0, 'C': 39, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 9}
+3x2x16-r79-gf2-binaryTerms16.json Brent OK; alpha binary True
+ z 2 x [1, 2, 4] {'F': 48, 'n': 5, 's': 0, 'kh': 15, 'rho': 0, 'L': 30, 'g': 0, 'C': 48, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 15}
+ z 3 x [1, 2, 4] {'F': 48, 'n': 5, 's': 0, 'kh': 15, 'rho': 0, 'L': 30, 'g': 0, 'C': 48, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 15}
+ z 5 x [1, 2, 4] {'F': 48, 'n': 5, 's': 0, 'kh': 15, 'rho': 0, 'L': 30, 'g': 0, 'C': 48, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 15}
+ z 11 x [1, 2, 4] {'F': 48, 'n': 5, 's': 0, 'kh': 15, 'rho': 0, 'L': 30, 'g': 0, 'C': 48, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 15}
+3x2x18-r89-gf2-binaryTerms18.json Brent OK; alpha binary True
+ z 2 x [1, 2, 4] {'F': 54, 'n': 5, 's': 0, 'kh': 15, 'rho': 0, 'L': 30, 'g': 0, 'C': 54, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 15}
+ z 3 x [1, 2, 4] {'F': 54, 'n': 5, 's': 0, 'kh': 15, 'rho': 0, 'L': 30, 'g': 0, 'C': 54, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 15}
+ z 5 x [1, 2, 4] {'F': 54, 'n': 5, 's': 0, 'kh': 15, 'rho': 0, 'L': 30, 'g': 0, 'C': 54, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 15}
+ z 11 x [1, 2, 4] {'F': 54, 'n': 5, 's': 0, 'kh': 15, 'rho': 0, 'L': 30, 'g': 0, 'C': 54, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 15}
+3x2x3-r15-z-hk3.json Brent OK; alpha binary True
+ z 2 x [1, 17, 93] {'F': 9, 'n': 1, 's': 0, 'kh': 3, 'rho': 0, 'L': 6, 'g': 0, 'C': 9, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 3}
+ z 3 x [1, 2, 4] {'F': 9, 'n': 1, 's': 0, 'kh': 3, 'rho': 0, 'L': 6, 'g': 0, 'C': 9, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 3}
+ z 5 x [1, 17, 93] {'F': 9, 'n': 1, 's': 0, 'kh': 3, 'rho': 0, 'L': 6, 'g': 0, 'C': 9, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 3}
+ z 11 x [1, 2, 4] {'F': 9, 'n': 1, 's': 0, 'kh': 3, 'rho': 0, 'L': 6, 'g': 0, 'C': 9, 'Qrank': 0, 'QY': 0, 'NS': 0, 'Kubik': 3}

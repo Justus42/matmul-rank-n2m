@@ -1474,3 +1474,25 @@ Beide Berichte tragen. Die Begründung in UZ §3.2 ist zu ersetzen (K1), die Aus
   - Größtes Risiko der 65 ist 13.3 bei π′ = 3, wo kein Umbau der Programme bekannt ist.
 - **14.3:** Bei m = 14 ist der Kern von ℰ eine Ebene statt einer Geraden. Dadurch sind billige Kollisionen in zwei oder drei Farben zugleich möglich, und die Schlupf-0-Stellen der 13.3-Kette werden offen. Büschel, Sättigung und Nullfarbensatz greifen dort nicht, weil θ = 1 rein binär ist.
 - **m = 15:** Die Restliste stimmt mit der Architekturkarte überein. Jedes straffe binäre 74er-Verfahren fällt. Die 70 wird nur für f₁ bei 15.3 und bei 15.9/15.10 mit k_H = 14 gebraucht. Eine Lösung von 14.3 und 14.8 nützt also doppelt.
+
+## Fable: Sechzehner-Satz (#2033, 24.12.2026)
+
+- **Ergebnis:** Nicht erreicht. Die Frage lautet in Profilzahlen h* + 2g + 3(d + e) ≥ 8k.
+- **Neu und für jedes binäre Verfahren:**
+  - 2k gewichtete Ω-Relationen.
+  - Das Flaggenlemma.
+  - Im straffen Fall: h* ≥ b_Ω ≥ 2k + 2l − e_tot.
+  - Eine Preisbilanz, nach der jede Relation höchstens zehn Gruppen braucht, und der „Keim“.
+- **Teilsatz G:** Kein straffes punktdirektes 5m − 1 für m ≤ 13. Eingänge sind nur die Ränge bis zur Breite 9.
+- **Hängestellen:**
+  - Paare mit höchstens einem Keim (m = 14, 15).
+  - Fehlende Punktdirektheit.
+  - Nicht straffe Verfahren, bei denen fast alles fehlt.
+  - Additivität für k ≥ 2.
+- **Vermutung (V-h) h* ≥ 2k:** Sie würde E₁₁, C₁₂, 14.7, 14.8, 15.9 und 15.10 ersetzen, aber nicht 13.3, 14.3 und 15.3.
+
+## Dot: A₂-Netze und Jordan-Pilot; Codex: 14.8 (24.12.2026)
+
+- **Bestätigung über zwei Wege:** Codex und Dot finden unabhängig dieselben h = 7-Normalformen, c = 3 mit zwei linearen Richtungen und c = 4 mit einer quadratischen Geraden. Das ist eine gute Bestätigung über zwei Modellfamilien, aber keine Gegenlesung.
+- **Dots Schranke:** dim K₁ ≤ 2 aus projektiver Keilfestigkeit. Bei dim K₁ ≥ 2 verträgt ein fester Skalar Brent nicht.
+- **Jordan-Pilot:** Er findet keine Lücke. Er zeigt aber, dass Ausschluss-Banner Mutationen überleben und dass der NS-Test auf den bekannten Verfahren leer läuft. Künftige Prüfer sollen deshalb Gegenproben enthalten.

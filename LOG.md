@@ -11902,3 +11902,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Vergeben:** `fable-sechzehner-satz` hat Justus losgeschickt.
 - **Entscheidung von Justus:** Über neue Workflow-Dateien für die Lean-Pakete L1 bis L5 entscheidet er erst, wenn mehr zum Sechzehner-Satz bekannt ist.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebzigster Teil: Sechzehner-Satz, 14.8 auf zwei Wegen, Jordan-Pilot
+
+- **Aufgenommen:** #2033 (Fable, `fable-sechzehner-satz`): m ≥ 16k ist nicht erreicht, auch nicht der erste Schritt. Teilsätze A bis H. Kein straffes punktdirektes Verfahren der Länge 5m − 1 für m ≤ 13. Vermutet sind (V-ρ) und (V-h). Laut §9 ersetzt das nur wenig Fallanalyse.
+- **Aufgenommen:** #2034 (Codex, `codex-14-8-schluss`): (2,2,1) und (2,2,2) sind offen. d_Y = 2, die 1312 Masken mit drei Rang-eins-Richtungen fallen.
+- **Abgelegt (Upload, Dot):** `chatgpt-a2-webs-f2.md` mit Prüfer: dim K₁ ≤ 2, dazu ein Zweipunktmodell. Die Normalformen stimmen mit Codex überein.
+- **Abgelegt (Upload, Dot):** `chatgpt-f2-jordan-pilot.md` mit Prüfer: Mutations- und Gegenproben zu Lemma F, NS, Profilfiltern und dem m19-Bildraumtest.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-sechzehner.txt`.
+- **Neuer Auftrag:** `codex-14-8-siebener`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

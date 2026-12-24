@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **969.**, der nächste der **970.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **970.**, der nächste der **971.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -486,3 +486,7 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - Die Lean-Pakete L1 bis L5 und ihre Workflow-Dateien warten auf Fables Ergebnis.
   - Kommt Fable zurück, braucht der Bericht eine gründliche Gegenlesung aus einer anderen Modellfamilie (OpenAI oder Gemini). Dazu kommen Nachläufe und eine Prüfung gegen alle bekannten binären Verfahren.
   - LOG-Teil 969, nächster der 970.
+- **24.12., 07:30:** Fable hat den Sechzehner-Satz nicht erreicht (#2033), deshalb gibt es keine große Abkürzung für Lean. Die Entscheidung über L1 bis L5 und ihre Workflow-Dateien liegt wieder bei Justus.
+  - **14.8:** Codex (#2034) und Dot (A₂-Netze) kommen unabhängig zu denselben Normalformen. Neu abgelegt ist `codex-14-8-siebener`.
+  - **Dots Jordan-Pilot:** Er gehört in die Lean-Aufträge, als Schutzmodul zu Lemma F und NS und als Gegenproben für Programme.
+  - LOG-Teil 970, nächster der 971.
