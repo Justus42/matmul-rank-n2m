@@ -1,0 +1,118 @@
+=== m = 13, r = 64, dim V = 25, dim E = 39, |K \ 0| = 1, f1 <= 1, f2 <= 3 ===
+H1a pi'=5 (0,0,1): beta = 20, |Y0| = 49, dim Pi(Y0) = 25, dim E0 = 24, dim E/E0 = 15
+   excess e = (1, 1, 1), invisible i = (0, 0, 0), hull delta = (2, 2, 2), class bound beta_c >= [6, 6, 6] (sum 18)
+   full,full,full         [9, 9, 9] = 27: excluded, 27 > 20
+   full,full,coll         [9, 9, 6] = 24: excluded, 24 > 20
+   full,coll,full         [9, 6, 9] = 24: excluded, 24 > 20
+   coll,full,full         [6, 9, 9] = 24: excluded, 24 > 20
+   23 further type choices incompatible (f1 <= 1 over K)
+H1b pi'=4 (0,0,1), seventh Y: beta = 21, |Y0| = 48, dim Pi(Y0) = 25, dim E0 = 23, dim E/E0 = 16
+   excess e = (0, 1, 1), invisible i = (1, 0, 0), hull delta = (1, 2, 2), class bound beta_c >= [8, 7, 7] (sum 22)
+   full,full,full         [10, 9, 9] = 28: excluded, 28 > 21
+   full,full,coll         [10, 9, 7] = 26: excluded, 26 > 21
+   full,coll,full         [10, 7, 9] = 26: excluded, 26 > 21
+   coll,full,full         [8, 9, 9] = 26: excluded, 26 > 21
+   23 further type choices incompatible (f1 <= 1 over K)
+H1c pi'=3 (0,0,1), Q != R: beta = 22, |Y0| = 47, dim Pi(Y0) = 24, dim E0 = 23, dim E/E0 = 16
+   excess e = (1, 0, 0), invisible i = (0, 1, 1), hull delta = (2, 1, 1), class bound beta_c >= [7, 8, 8] (sum 23)
+   full,full,full         [9, 10, 10] = 29: excluded, 29 > 22
+   full,full,coll         [9, 10, 8] = 27: excluded, 27 > 22
+   full,coll,full         [9, 8, 10] = 27: excluded, 27 > 22
+   coll,full,full         [7, 10, 10] = 27: excluded, 27 > 22
+   23 further type choices incompatible (f1 <= 1 over K)
+H2 pi'=3 (0,0,1), Q = R: beta = 22, |Y0| = 47, dim Pi(Y0) = 24, dim E0 = 23, dim E/E0 = 16
+   excess e = (2, 0, 0), invisible i = (0, 1, 1), hull delta = (2, 1, 1), class bound beta_c >= [5, 8, 8] (sum 21)
+   none,full,full         [5, 10, 10] = 25: excluded, 25 > 22
+   none,full,coll         [5, 10, 8] = 23: excluded, 23 > 22
+   none,coll,full         [5, 8, 10] = 23: excluded, 23 > 22
+   6 further type choices incompatible (f1 <= 1 over K)
+=== m = 14, r = 69, dim V = 27, dim E = 42, |K \ 0| = 3, f1 <= 1, f2 <= 3 ===
+H1a pi'=5 (0,0,1): beta = 22, |Y0| = 53, dim Pi(Y0) = 27, dim E0 = 26, dim E/E0 = 16
+   excess e = (1, 1, 1), invisible i = (0, 0, 0), hull delta = (2, 2, 2), class bound beta_c >= [7, 7, 7] (sum 21)
+   full,full,full         [9, 9, 9] = 27: excluded, 27 > 22
+   full,full,coll         [9, 9, 7] = 25: excluded, 25 > 22
+   full,full,rank2        [9, 9, 8] = 26: excluded, 26 > 22
+   full,coll,full         [9, 7, 9] = 25: excluded, 25 > 22
+   full,coll,coll         [9, 7, 7] = 23: excluded, 23 > 22
+   full,rank2,full        [9, 8, 9] = 26: excluded, 26 > 22
+   coll,full,full         [7, 9, 9] = 25: excluded, 25 > 22
+   coll,full,coll         [7, 9, 7] = 23: excluded, 23 > 22
+   coll,coll,full         [7, 7, 9] = 23: excluded, 23 > 22
+   coll,coll,coll         [7, 7, 7] = 21: excluded by Lemma S at K, f(K) >= 4 > 3 (sum 21 <= 22)
+   rank2,full,full        [8, 9, 9] = 26: excluded, 26 > 22
+   16 further type choices incompatible (f1 <= 1 over K)
+H1b pi'=4 (0,0,1), seventh Y: beta = 23, |Y0| = 52, dim Pi(Y0) = 27, dim E0 = 25, dim E/E0 = 17
+   excess e = (0, 1, 1), invisible i = (1, 0, 0), hull delta = (1, 2, 2), class bound beta_c >= [8, 7, 7] (sum 22)
+   full,full,full         [10, 9, 9] = 28: excluded, 28 > 23
+   full,full,coll         [10, 9, 7] = 26: excluded, 26 > 23
+   full,full,rank2        [10, 9, 8] = 27: excluded, 27 > 23
+   full,coll,full         [10, 7, 9] = 26: excluded, 26 > 23
+   full,coll,coll         [10, 7, 7] = 24: excluded, 24 > 23
+   full,rank2,full        [10, 8, 9] = 27: excluded, 27 > 23
+   coll,full,full         [8, 9, 9] = 26: excluded, 26 > 23
+   coll,full,coll         [8, 9, 7] = 24: excluded, 24 > 23
+   coll,coll,full         [8, 7, 9] = 24: excluded, 24 > 23
+   coll,coll,coll         [8, 7, 7] = 22: excluded by Lemma S at K, f(K) >= 4 > 3 (sum 22 <= 23)
+   rank2,full,full        [9, 9, 9] = 27: excluded, 27 > 23
+   16 further type choices incompatible (f1 <= 1 over K)
+H1c pi'=3 (0,0,1), Q != R: beta = 24, |Y0| = 51, dim Pi(Y0) = 26, dim E0 = 25, dim E/E0 = 17
+   excess e = (1, 0, 0), invisible i = (0, 1, 1), hull delta = (2, 1, 1), class bound beta_c >= [7, 8, 8] (sum 23)
+   full,full,full         [9, 10, 10] = 29: excluded, 29 > 24
+   full,full,coll         [9, 10, 8] = 27: excluded, 27 > 24
+   full,full,rank2        [9, 10, 9] = 28: excluded, 28 > 24
+   full,coll,full         [9, 8, 10] = 27: excluded, 27 > 24
+   full,coll,coll         [9, 8, 8] = 25: excluded, 25 > 24
+   full,rank2,full        [9, 9, 10] = 28: excluded, 28 > 24
+   coll,full,full         [7, 10, 10] = 27: excluded, 27 > 24
+   coll,full,coll         [7, 10, 8] = 25: excluded, 25 > 24
+   coll,coll,full         [7, 8, 10] = 25: excluded, 25 > 24
+   coll,coll,coll         [7, 8, 8] = 23: excluded by Lemma S at K, f(K) >= 4 > 3 (sum 23 <= 24)
+   rank2,full,full        [8, 10, 10] = 28: excluded, 28 > 24
+   16 further type choices incompatible (f1 <= 1 over K)
+H2 pi'=3 (0,0,1), Q = R: beta = 24, |Y0| = 51, dim Pi(Y0) = 26, dim E0 = 25, dim E/E0 = 17
+   excess e = (2, 0, 0), invisible i = (0, 1, 1), hull delta = (2, 1, 1), class bound beta_c >= [6, 8, 8] (sum 22)
+   none,full,full         [6, 10, 10] = 26: excluded, 26 > 24
+   none,full,coll         [6, 10, 8] = 24: open, 24 <= 24
+   none,full,rank2        [6, 10, 9] = 25: excluded, 25 > 24
+   none,coll,full         [6, 8, 10] = 24: open, 24 <= 24
+   none,coll,coll         [6, 8, 8] = 22: open, 22 <= 24
+   none,rank2,full        [6, 9, 10] = 25: excluded, 25 > 24
+   3 further type choices incompatible (f1 <= 1 over K)
+=== (A) colourwise equality a_c = pi' - delta_c (any m) ===
+   pi'=5            a = (3, 3, 3), delta = (2, 2, 2), sigma3_c = [0, 0, 0], sum a = 9 = 2pi'-1
+   pi'=4 seventh Y  a = (3, 2, 2), delta = (1, 2, 2), sigma3_c = [0, 0, 0], sum a = 7 = 2pi'-1
+   pi'=3 (0,0,1)    a = (1, 2, 2), delta = (2, 1, 1), sigma3_c = [0, 0, 0], sum a = 5 = 2pi'-1
+=== (C) tuple list at m = 14, theta <= s = u + dO + q, theta <= 2 pi', a_Y = 2 pi' - s >= 0 ===
+   pi'=1 (0,0,1): a_Y = 1, theta in [1], sigma3 = s - theta in [0]
+   pi'=1 (0,1,0): a_Y = 1, theta in [1], sigma3 = s - theta in [0]
+   pi'=1 (0,1,1): a_Y = 0, theta in [1, 2], sigma3 = s - theta in [1, 0]
+   pi'=1 (1,0,1): a_Y = 0, theta in [1, 2], sigma3 = s - theta in [1, 0]
+   pi'=1 (1,1,0): a_Y = 0, theta in [1, 2], sigma3 = s - theta in [1, 0]
+   pi'=2 (0,0,1): a_Y = 3, theta in [1], sigma3 = s - theta in [0]
+   pi'=2 (0,1,0): a_Y = 3, theta in [1], sigma3 = s - theta in [0]
+   pi'=2 (0,1,1): a_Y = 2, theta in [1, 2], sigma3 = s - theta in [1, 0]
+   pi'=2 (1,0,1): a_Y = 2, theta in [1, 2], sigma3 = s - theta in [1, 0]
+   pi'=2 (1,1,1): a_Y = 1, theta in [1, 2, 3], sigma3 = s - theta in [2, 1, 0]
+   pi'=2 (2,1,1): a_Y = 0, theta in [1, 2, 3, 4], sigma3 = s - theta in [3, 2, 1, 0]
+   pi'=3 (0,0,1): a_Y = 5, theta in [1], sigma3 = s - theta in [0]
+   pi'=3 (0,1,1): a_Y = 4, theta in [1, 2], sigma3 = s - theta in [1, 0]
+   pi'=3 (1,0,1): a_Y = 4, theta in [1, 2], sigma3 = s - theta in [1, 0] (D3 sec. 2 / 4.1: excluded)
+   pi'=3 (1,1,1): a_Y = 3, theta in [1, 2, 3], sigma3 = s - theta in [2, 1, 0]
+   pi'=4 (0,0,1): a_Y = 7, theta in [1], sigma3 = s - theta in [0]
+   pi'=4 (0,1,1): a_Y = 6, theta in [1, 2], sigma3 = s - theta in [1, 0]
+   pi'=4 (1,0,1): a_Y = 6, theta in [1, 2], sigma3 = s - theta in [1, 0] (D3 sec. 2 / 4.1: excluded)
+   pi'=5 (0,0,1): a_Y = 9, theta in [1], sigma3 = s - theta in [0]
+=== H3: pi'=4 (0,1,1), m = 13, beta = 21, dim E/E0 = 16 ===
+   collision colour (e=0)   beta_c >= 8
+   second collision (e=1)   beta_c >= 7
+   no collision (e=2)       beta_c >= 5
+   H3a: inner = beta - m = 8, dim K_f = 9, preimage rank 2*9 + 8 + 4 = 30, Hopcroft-Kerr <2,2,9> >= 32, |Omega| = 16
+      kappa_out =  8: products in preimage 30 -> products span, length <= 30 < 32: contradiction
+      kappa_out = 9..16: products in preimage 29..22 < 30, do not span: open
+=== H3: pi'=4 (0,1,1), m = 14, beta = 23, dim E/E0 = 17 ===
+   collision colour (e=0)   beta_c >= 9
+   second collision (e=1)   beta_c >= 7
+   no collision (e=2)       beta_c >= 6
+   H3a: inner = beta - m = 9, dim K_f = 10, preimage rank 2*10 + 9 + 4 = 33, Hopcroft-Kerr <2,2,10> >= 35, |Omega| = 17
+      kappa_out =  8: products in preimage 33 -> products span, length <= 33 < 35: contradiction
+      kappa_out = 9..17: products in preimage 32..24 < 33, do not span: open
