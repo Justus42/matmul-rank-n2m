@@ -224,7 +224,7 @@ Ordner `opus-14-3-kappa/`.
   5. Kontrollen: (8, 7, 6) frei erfüllbar, (8, 8, 8) erfüllbar mit und ohne Lemma-S-Klauseln; jedes Modell durch `pruefe_modell.py`. Dazu die Gegenprobe: Ein Modell mit verfälschter Schranke muss `pruefe_modell.py` ablehnen;
   6. optional (`ZWEITER_LOESER=1`): Block 4 mit Glucose 4.
 
-  Fehlt pysat, legt `run.sh` ein temporäres venv an und installiert `python-sat==1.9.dev27`. Geht das nicht, endet es mit Rückgabewert 3. Rückgabewert 0 gibt es nur, wenn alle Blöcke stimmen. Gelaufen unter `sh` (dash) mit `PYTHONSAFEPATH=1` und `JOBS=2` aus einem fremden Arbeitsverzeichnis, mit frischer Installation von pysat in ein temporäres venv: Rückgabewert 0 nach 465 s.
+  Fehlt pysat, legt `run.sh` ein temporäres venv an und installiert `python-sat==1.9.dev27`. Geht das nicht, endet es mit Rückgabewert 3. Rückgabewert 0 gibt es nur, wenn alle Blöcke stimmen. Gelaufen unter `sh` (dash) mit `PYTHONSAFEPATH=1` und `JOBS=2` aus einem fremden Arbeitsverzeichnis, mit frischer Installation von pysat in ein temporäres venv: Rückgabewert 0 nach 465 s. Mit `ZWEITER_LOESER=1` und `JOBS=4` ebenso: Rückgabewert 0 nach 828 s.
 
 ## 8. Gelesen, Offenlegung, Verbrauch
 
@@ -246,5 +246,5 @@ Ordner `opus-14-3-kappa/`.
 - 14 Klassenläufe mit Glucose 4 (je 21 s bis 393 s);
 - Kontrollen (Sekunden bis 3 Minuten);
 - vier Läufe zu {7, 8, 9} und {7, 7, 10}, je 1700 s bzw. 1600 s, ohne Ergebnis abgebrochen;
-- zwei Gesamtläufe von `run.sh` (der erste brach an einer wirkungslosen Gegenprobe ab, die ich danach ersetzt habe; der zweite 465 s);
+- drei Gesamtläufe von `run.sh`: Der erste brach an einer wirkungslosen Gegenprobe ab, die ich danach ersetzt habe; der zweite dauerte 465 s, der dritte mit Block 6 828 s;
 - zwei abgebrochene Tiefensuchen (je etwa 10 Minuten).
