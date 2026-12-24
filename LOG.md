@@ -11979,3 +11979,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nicht aufgenommen:** die Lean-Pakete #2051, #2052, #2054 und #2055. Kein Workflow baut sie; sie warten auf eine Entscheidung von Justus.
 - **Neue Aufträge:** `opus-14-8-d2`, `opus-14-3-h3` und `chatgpt-m15-theta-vier`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebenundsiebzigster Teil: Workflow für die F₂-Lean-Pakete
+
+- **Neuer Auftrag:** `opus-workflow-f2-pakete`. Justus hat eine neue Workflow-Datei freigegeben. Sie soll die fünf F₂-Lean-Pakete aus #2051, #2052, #2054, #2055 und #2057 bauen und offene Pull Requests über `workflow_dispatch` prüfen können.
+- **Umvergeben:** `chatgpt-m15-theta-vier` bearbeitet Opus statt Dot.
+- **Noch nicht aufgenommen:** #2056 (Opus, `opus-vh-ersparnis-eins`) und die Lean-Pakete.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
