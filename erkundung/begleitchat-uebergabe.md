@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **978.**, der nächste der **979.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **979.**, der nächste der **980.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -523,3 +523,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 977, nächster der 978.
 - **24.12., 22:45:** 14.3: Das Ergänzungslemma schließt große Teile von H3a aus; H3b zur Hälfte (#2061). (V-h) nur bedingt (#2056). Der Workflow #2060 ist grün; nach dem Merge laufen die fünf Lean-PRs über `workflow_dispatch` mit `pr`.
   - LOG-Teil 978, nächster der 979.
+- **24.12., 23:00:** Die fünf Lean-Startpakete L-A bis L-E bauen in Actions (Workflow `erkundung-f2-pakete.yml`, je ein Lauf über `workflow_dispatch` mit `pr`) und sind aufgenommen.
+  - LOG-Teil 979, nächster der 980.
