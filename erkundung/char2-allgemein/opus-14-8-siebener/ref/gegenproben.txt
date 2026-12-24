@@ -1,0 +1,29 @@
+gen minor D3-3 DIFF
+gen minor diff-3-7 DIFF
+gen h0 D3-3 DIFF
+gen h0 diff-3-7 DIFF
+gen h7 D3-3 DIFF
+gen h7 diff-3-7 DIFF
+gen f4 D3-3 SAME
+gen f4 diff-3-7 DIFF
+lift universal diff-3-5 DIFF
+lift universal D3-3 DIFF
+lift omega diff-3-5 ABORT
+lift omega D3-3 ABORT
+lift lT diff-3-5 SAME
+lift lT D3-3 SAME
+lift normal diff-3-5 DIFF
+lift normal D3-3 SAME
+lift xi diff-3-5 DIFF
+lift xi D3-3 SAME
+lift single diff-3-5 DIFF
+lift single D3-3 SAME
+lift rank diff-3-5 DIFF
+lift rank D3-3 SAME
+lift price diff-3-5 DIFF
+lift price D3-3 SAME
+twopoint f2 DIFF
+twopoint chi DIFF
+twopoint blocks DIFF
+twopoint onenormal SAME
+twopoint rank DIFF

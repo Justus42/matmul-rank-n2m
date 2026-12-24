@@ -1,0 +1,18 @@
+MODEL same-7-7 Bstar 23 generated A1 0 A2 2995200 classes 188656 c<=4,H0 126672 h=7 121020 F4 86892
+  c=3 85092
+  c=4 1800
+MODEL diff-3-5 Bstar 23 generated A1 175104 A2 506112 classes 47488 c<=4,H0 31520 h=7 30232 F4 17400
+  c=3 17016
+  c=4 384
+MODEL diff-3-7 Bstar 23 generated A1 184320 A2 330240 classes 47456 c<=4,H0 28960 h=7 27536 F4 12376
+  c=3 12168
+  c=4 208
+MODEL D3-3 Bstar 23 generated A1 3840 A2 46080 classes 4608 c<=4,H0 4536 h=7 4284 F4 4284
+  c=3 4172
+  c=4 112
+MODEL D3-2-3 Bstar 23 generated A1 4608 A2 27648 classes 3200 c<=4,H0 2992 h=7 2782 F4 1638
+  c=3 1606
+  c=4 32
+MODEL D3-2-7 Bstar 23 generated A1 1152 A2 55296 classes 5504 c<=4,H0 5264 h=7 4946 F4 3768
+  c=3 3648
+  c=4 120

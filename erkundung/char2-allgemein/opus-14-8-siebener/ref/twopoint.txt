@@ -1,0 +1,33 @@
+pencil p q block-options omega-rows dropped-by-F2 block-sets passing
+1 4 - - 28 no two-point normal form
+1 6 - - 4 no two-point normal form
+PASS 1 8 [(1, 2, 'first'), (2, 1, 'pair')]
+PASS 1 8 [(1, 2, 'first'), (2, 1, 'second')]
+PASS 1 8 [(1, 2, 'pair'), (2, 1, 'first')]
+PASS 1 8 [(1, 2, 'pair'), (2, 1, 'pair')]
+PASS 1 8 [(1, 2, 'pair'), (2, 1, 'second')]
+PASS 1 8 [(1, 2, 'pair'), (2, 1, 'sum')]
+PASS 1 8 [(1, 2, 'second'), (2, 1, 'pair')]
+PASS 1 8 [(1, 2, 'sum'), (2, 1, 'pair')]
+1 8 1 2 8 13 0 16 8
+PASS 1 10 [(3, 2, 'first'), (2, 1, 'pair')]
+PASS 1 10 [(3, 2, 'first'), (2, 1, 'second')]
+PASS 1 10 [(3, 2, 'pair'), (2, 1, 'first')]
+PASS 1 10 [(3, 2, 'pair'), (2, 1, 'pair')]
+PASS 1 10 [(3, 2, 'pair'), (2, 1, 'second')]
+PASS 1 10 [(3, 2, 'pair'), (2, 1, 'sum')]
+PASS 1 10 [(3, 2, 'second'), (2, 1, 'pair')]
+PASS 1 10 [(3, 2, 'sum'), (2, 1, 'pair')]
+1 10 3 2 8 13 0 16 8
+4 9 - - 4 no two-point normal form
+PASS 4 10 [(3, 2, 'first'), (1, 1, 'pair')]
+PASS 4 10 [(3, 2, 'first'), (1, 1, 'second')]
+PASS 4 10 [(3, 2, 'pair'), (1, 1, 'first')]
+PASS 4 10 [(3, 2, 'pair'), (1, 1, 'pair')]
+PASS 4 10 [(3, 2, 'pair'), (1, 1, 'second')]
+PASS 4 10 [(3, 2, 'pair'), (1, 1, 'sum')]
+PASS 4 10 [(3, 2, 'second'), (1, 1, 'pair')]
+PASS 4 10 [(3, 2, 'sum'), (1, 1, 'pair')]
+4 10 3 1 8 13 0 16 8
+5 11 - - 4 no two-point normal form
+total block-sets 48 passing 24
