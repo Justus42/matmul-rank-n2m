@@ -12033,3 +12033,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Nicht gegengelesen.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-theta-vier.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiundachtzigster Teil: Fable zur Quadrik bei k_H = 15
+
+- **Neuer Auftrag:** `fable-m15-q-merkmal`. Er betrifft die sieben Qp-Zeilen von {15.9, 15.10}. Gesucht ist eine Bedingung aus Q, die den fehlenden Relationsvektor von k_H = 14 ersetzt. Opus kam dort mit drei Ansätzen nicht weiter.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

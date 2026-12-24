@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **981.**, der nächste der **982.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **982.**, der nächste der **983.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -529,3 +529,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 980, nächster der 981.
 - **25.12., 00:15:** Qp-Zeilen bei {15.9, 15.10}: keine fällt; für dim K₀ = 1 auf 228 bzw. 54 Modelle reduziert. Die Hängestelle H1 (Merkmalszeile aus Q ohne R_v) ist ein Kandidat für Fable.
   - LOG-Teil 981, nächster der 982.
+- **25.12., 00:20:** Fable-Auftrag `fable-m15-q-merkmal` zu den Qp-Zeilen vergeben (Freigabe von Justus).
+  - LOG-Teil 982, nächster der 983.
