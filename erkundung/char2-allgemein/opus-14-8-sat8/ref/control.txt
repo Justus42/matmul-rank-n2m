@@ -1,0 +1,5 @@
+control diff-3-5 tables 400 lift-python agree
+control universal pass python 34 lift 34
+control universal pass python -fault=noomega 0
+control universal pass python -fault=noblocks 0
+control universal pass python -fault=nolambda 0

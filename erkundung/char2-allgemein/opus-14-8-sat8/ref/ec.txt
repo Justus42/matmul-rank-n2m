@@ -1,0 +1,9 @@
+type I M [1, 2, 32] stabiliser 6 classes 4
+  nu=1 E=[2, 4, 6] c=0 dim im(E)=2 members=[(1, 0), (2, 0), (3, 0)]
+  nu=4 E=[1, 2, 3] c=0 dim im(E)=1 members=[(4, 0)]
+  nu=4 E=[1, 2, 3] c=2 dim im(E)=1 members=[(4, 2)]
+  nu=5 E=[2, 5, 7] c=0 dim im(E)=2 members=[(5, 0), (6, 0), (7, 0)]
+type II M [1, 2, 4, 8] stabiliser 48 classes 3
+  nu=1 E=[2, 4, 6] c=0 dim im(E)=1 members=[(1, 0)]
+  nu=1 E=[2, 4, 6] c=2 dim im(E)=1 members=[(1, 2)]
+  nu=2 E=[1, 4, 5] c=0 dim im(E)=2 members=[(2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (7, 0)]

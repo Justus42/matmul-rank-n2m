@@ -1,0 +1,43 @@
+Block H3a
+m=13 r=64 dimV=25 beta=21 Omega=16 dimK_f=9 HK(<2,2,9>)>=32
+  (i,o)=(8,13) sum dim X_c=13 dim(B cap (LxX)^3)=8 urbild=30 kappa_out=8 produkte=30  spannt: Laenge <= 30 < 32
+  (i,o)=(8,13) sum dim X_c=13 dim(B cap (LxX)^3)=8 urbild=30 kappa_out=9 produkte=29  Luecke 1
+  (i,o)=(8,13) sum dim X_c=13 dim(B cap (LxX)^3)=8 urbild=30 kappa_out=10 produkte=28  Luecke 2
+  (i,o)=(8,13) sum dim X_c=13 dim(B cap (LxX)^3)=8 urbild=30 kappa_out=11 produkte=27  Luecke 3
+  (i,o)=(8,13) sum dim X_c=13 dim(B cap (LxX)^3)=8 urbild=30 kappa_out=12 produkte=26  Luecke 4
+  (i,o)=(8,13) sum dim X_c=13 dim(B cap (LxX)^3)=8 urbild=30 kappa_out=13 produkte=25  Luecke 5
+m=14 r=69 dimV=27 beta=23 Omega=17 dimK_f=10 HK(<2,2,10>)>=35
+  (i,o)=(8,15) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=8 produkte=31  Luecke 2
+  (i,o)=(8,15) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=9 produkte=30  Luecke 3
+  (i,o)=(8,15) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=10 produkte=29  Luecke 4
+  (i,o)=(8,15) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=11 produkte=28  Luecke 5
+  (i,o)=(8,15) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=12 produkte=27  Luecke 6
+  (i,o)=(8,15) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=13 produkte=26  Luecke 7
+  (i,o)=(8,15) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=14 produkte=25  Luecke 8
+  (i,o)=(8,15) sum dim X_c=15 dim(B cap (LxX)^3)=8 urbild=32 kappa_out=8 produkte=31  Luecke 1
+  (i,o)=(8,15) sum dim X_c=15 dim(B cap (LxX)^3)=8 urbild=32 kappa_out=9 produkte=30  Luecke 2
+  (i,o)=(8,15) sum dim X_c=15 dim(B cap (LxX)^3)=8 urbild=32 kappa_out=10 produkte=29  Luecke 3
+  (i,o)=(8,15) sum dim X_c=15 dim(B cap (LxX)^3)=8 urbild=32 kappa_out=11 produkte=28  Luecke 4
+  (i,o)=(8,15) sum dim X_c=15 dim(B cap (LxX)^3)=8 urbild=32 kappa_out=12 produkte=27  Luecke 5
+  (i,o)=(8,15) sum dim X_c=15 dim(B cap (LxX)^3)=8 urbild=32 kappa_out=13 produkte=26  Luecke 6
+  (i,o)=(8,15) sum dim X_c=15 dim(B cap (LxX)^3)=8 urbild=32 kappa_out=14 produkte=25  Luecke 7
+  (i,o)=(9,14) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=8 produkte=33  spannt: Laenge <= 33 < 35
+  (i,o)=(9,14) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=9 produkte=32  Luecke 1
+  (i,o)=(9,14) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=10 produkte=31  Luecke 2
+  (i,o)=(9,14) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=11 produkte=30  Luecke 3
+  (i,o)=(9,14) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=12 produkte=29  Luecke 4
+  (i,o)=(9,14) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=13 produkte=28  Luecke 5
+  (i,o)=(9,14) sum dim X_c=14 dim(B cap (LxX)^3)=9 urbild=33 kappa_out=14 produkte=27  Luecke 6
+Block H6 (nur die einfachen Budgetungleichungen, erster Filter)
+  m=13 pi'=1 k0=9: Breiten j mit Restfaellen [8, 9, 10, 11, 12, 13] (648 Tupel)
+  m=13 pi'=1 k0=10: Breiten j mit Restfaellen [9, 10, 11, 12, 13] (976 Tupel)
+  m=13 pi'=1 k0=11: Breiten j mit Restfaellen [10, 11, 12, 13] (450 Tupel)
+  m=13 pi'=1 k0=12: Breiten j mit Restfaellen [10, 11, 12, 13] (545 Tupel)
+  m=13 pi'=1 k0=13: Breiten j mit Restfaellen [12, 13] (146 Tupel)
+  m=14 pi'=1 k0=9: Breiten j mit Restfaellen [8, 9, 10, 11, 12, 13, 14] (843 Tupel)
+  m=14 pi'=1 k0=10: Breiten j mit Restfaellen [9, 10, 11, 12, 13, 14] (1400 Tupel)
+  m=14 pi'=1 k0=11: Breiten j mit Restfaellen [10, 11, 12, 13, 14] (811 Tupel)
+  m=14 pi'=1 k0=12: Breiten j mit Restfaellen [10, 11, 12, 13, 14] (1041 Tupel)
+  m=14 pi'=1 k0=13: Breiten j mit Restfaellen [12, 13, 14] (381 Tupel)
+  m=14 pi'=1 k0=14: Breiten j mit Restfaellen [12, 13, 14] (436 Tupel)
+  f_j bei m=14: [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 22, 24, 27]

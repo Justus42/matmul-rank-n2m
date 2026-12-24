@@ -1,0 +1,14 @@
+voll klasse 0 [1, 1, 1, 1, 3, 85, 105] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 1 [1, 1, 1, 3, 5, 17, 105] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 2 [1, 1, 1, 3, 5, 17, 153] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 3 [1, 1, 3, 1, 5, 17, 105] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 4 [1, 1, 3, 1, 5, 17, 153] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 5 [1, 1, 3, 1, 5, 51, 65] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 6 [1, 1, 3, 1, 5, 105, 17] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 7 [1, 1, 3, 3, 5, 17, 65] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 8 [1, 1, 3, 3, 5, 17, 129] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 9 [1, 1, 3, 5, 5, 17, 33] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 10 [1, 1, 3, 5, 5, 17, 129] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 11 [1, 1, 3, 5, 9, 17, 33] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 12 [1, 1, 3, 5, 9, 17, 65] schranken [8, 7, 5] cadical153 UNSAT
+voll klasse 13 [1, 1, 3, 5, 17, 33, 65] schranken [8, 7, 5] cadical153 UNSAT

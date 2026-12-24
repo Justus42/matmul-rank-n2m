@@ -1,0 +1,14 @@
+rank2 outside Q dim 3 j 1 jbar 1
+rank3 with Q dim 3 j 1 jbar 1
+maximal D4 dim 4 j 3 jbar 3
+R3h 10 R3e 2
+(1, 1, 2) B 25 jL<= 1 jU<= 0 K1<= 1 open
+(1, 2, 1) B 26 jL<= 1 jU<= 0 K1<= 1 open
+(1, 2, 2) B 25 jL<= 3 jU<= 0 K1<= 3 open
+(2, 1, 2) B 25 jL<= 1 jU<= 0 K1<= 1 open
+(2, 2, 1) B 26 jL<= 1 jU<= 0 K1<= 1 open
+(2, 2, 2) B 25 jL<= 3 jU<= 0 K1<= 3 open
+(3, 1, 2) B 25 jL<= 1 jU<= 1 K1<= 2 excluded
+(3, 2, 1) B 26 jL<= 1 jU<= 1 K1<= 2 excluded
+(3, 2, 2) B 25 jL<= 3 jU<= 1 K1<= 4 open
+(4, 2, 2) B 25 jL<= 3 jU<= 3 K1<= 6 open

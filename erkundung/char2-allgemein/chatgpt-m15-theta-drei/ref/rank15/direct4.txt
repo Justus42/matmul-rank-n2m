@@ -1,0 +1,25 @@
+27 106 12 spaces 31 max 45 pass 1
+27 234 12 spaces 31 max 45 pass 1
+27 298 12 spaces 31 max 45 pass 1
+27 426 12 spaces 31 max 45 pass 1
+27 99 12 spaces 31 max 45 pass 1
+27 163 12 spaces 31 max 45 pass 1
+27 355 12 spaces 31 max 45 pass 1
+27 419 12 spaces 31 max 45 pass 1
+27 142 12 spaces 31 max 45 pass 1
+27 206 12 spaces 31 max 45 pass 1
+27 270 12 spaces 31 max 45 pass 1
+27 334 12 spaces 31 max 45 pass 1
+26 330 22 spaces 31 max 45 pass 4
+26 354 22 spaces 31 max 45 pass 4
+26 267 22 spaces 31 max 45 pass 4
+26 299 22 spaces 31 max 45 pass 4
+26 102 22 spaces 31 max 45 pass 4
+26 110 22 spaces 31 max 45 pass 4
+26 106 22 spaces 31 max 45 pass 4
+26 298 22 spaces 31 max 45 pass 4
+26 99 22 spaces 31 max 45 pass 4
+26 355 22 spaces 31 max 45 pass 4
+26 270 22 spaces 31 max 45 pass 4
+26 334 22 spaces 31 max 45 pass 4
+models 24 pass 24
