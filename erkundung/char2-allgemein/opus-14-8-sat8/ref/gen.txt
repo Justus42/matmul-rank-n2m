@@ -1,0 +1,14 @@
+MODEL I-1-0 Bstar 23 generated A1 30720 A2 9216 classes 4864 c<=4,H0 3472 h=7 3240 F4 1172
+  c=3 1172
+MODEL I-4-0 Bstar 23 generated A1 19968 A2 24576 classes 7680 c<=4,H0 5568 h=7 5340 F4 0
+MODEL I-4-2 Bstar 23 generated A1 19968 A2 0 classes 1536 c<=4,H0 1456 h=7 1348 F4 924
+  c=3 924
+MODEL I-5-0 Bstar 23 generated A1 21504 A2 24576 classes 8704 c<=4,H0 6528 h=7 6168 F4 3316
+  c=3 3272
+  c=4 44
+MODEL II-1-0 Bstar 23 generated A1 24576 A2 24576 classes 7680 c<=4,H0 5664 h=7 5436 F4 0
+MODEL II-1-2 Bstar 23 generated A1 24576 A2 0 classes 1536 c<=4,H0 1504 h=7 1384 F4 1384
+  c=3 1384
+MODEL II-2-0 Bstar 23 generated A1 30720 A2 24576 classes 8704 c<=4,H0 6672 h=7 6292 F4 4480
+  c=3 4424
+  c=4 56
