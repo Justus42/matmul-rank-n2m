@@ -1,0 +1,6 @@
+D3-2-3 capped 0 tables 1638 universal 0 lift-u2 0 lift-u1 0
+D3-2-7 capped 0 tables 3768 universal 0 lift-u2 0 lift-u1 0
+D3-3 capped 0 tables 4284 universal 0 lift-u2 0 lift-u1 0
+diff-3-5 capped 0 tables 17400 universal 728 lift-u2 152 lift-u1 132
+diff-3-7 capped 0 tables 12376 universal 840 lift-u2 152 lift-u1 208
+same-7-7 capped 0 tables 86892 universal 5328 lift-u2 864 lift-u1 1872

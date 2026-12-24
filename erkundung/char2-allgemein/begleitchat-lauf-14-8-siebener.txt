@@ -1,0 +1,4 @@
+Nachlauf des Begleitchats, 24.12.2026 (außerhalb der Stufen, kein Status)
+
+Opus #2041, erkundung/char2-allgemein/opus-14-8-siebener/run.sh (PYTHONSAFEPATH=1 sh, 2 Kerne, anfangs parallel zu anderen Läufen)
+rc=0, "Referenzvergleich identisch.", real 49m10s (Bericht: 22 min auf vier Kernen)

@@ -1,0 +1,1660 @@
+TABLE diff-3-7 M 2138722 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=13 x1=12321
+TABLE diff-3-7 M 2142278 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=7 x1=12308
+TABLE diff-3-7 M 2167110 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=35 x1=12308
+TABLE diff-3-7 M 2298178 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=163 x1=12292
+TABLE diff-3-7 M 2306118 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=83 x1=12308
+PASS u2 diff-3-7 M 2400864 blocks (5,40,2) (6,15,3)
+PASS u2 diff-3-7 M 2400864 blocks (5,40,3) (6,15,3)
+PASS u1 diff-3-7 M 2400864 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 2400864 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 2400864 blocks (5,40,3) (6,15,2) (7,27,3)
+TABLE diff-3-7 M 2400864 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=1549 x1=12320
+PASS u2 diff-3-7 M 2404420 blocks (5,58,3) (6,6,2)
+PASS u2 diff-3-7 M 2404420 blocks (5,58,3) (6,6,3)
+PASS u1 diff-3-7 M 2404420 blocks (5,58,2) (6,6,3) (7,27,3)
+PASS u1 diff-3-7 M 2404420 blocks (5,58,3) (6,6,2) (7,27,2)
+PASS u1 diff-3-7 M 2404420 blocks (5,58,3) (6,6,2) (7,27,3)
+TABLE diff-3-7 M 2404420 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=519 x1=12304
+TABLE diff-3-7 M 2429286 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=529 x1=12301
+PASS u2 diff-3-7 M 2560354 blocks (6,14,2) (7,24,3)
+PASS u2 diff-3-7 M 2560354 blocks (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 2560354 blocks (5,45,2) (6,14,2) (7,24,3)
+PASS u1 diff-3-7 M 2560354 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 2560354 blocks (5,45,3) (6,14,2) (7,24,3)
+TABLE diff-3-7 M 2560354 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=593 x1=12300
+TABLE diff-3-7 M 2568258 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=595 x1=12292
+TABLE diff-3-7 M 2630210 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=4097 x1=8236
+TABLE diff-3-7 M 2630218 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=4097 x1=8364
+TABLE diff-3-7 M 2630226 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=4097 x1=9260
+TABLE diff-3-7 M 2630234 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=4097 x1=9388
+PASS u1 diff-3-7 M 2662976 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 2662976 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=4109 x1=8224
+TABLE diff-3-7 M 2663018 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=8353
+TABLE diff-3-7 M 2663022 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=8337
+TABLE diff-3-7 M 2663026 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=9249
+TABLE diff-3-7 M 2663030 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=9233
+TABLE diff-3-7 M 2663034 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=9377
+TABLE diff-3-7 M 2663038 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=9361
+PASS u2 diff-3-7 M 3150102 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 3150102 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 3150102 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 3150102 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 3150102 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 3150102 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 3150102 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4628 x1=8195
+TABLE diff-3-7 M 3150134 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=5164 x1=8193
+TABLE diff-3-7 M 3215622 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4116 x1=8227
+TABLE diff-3-7 M 3215638 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4628 x1=8227
+TABLE diff-3-7 M 3215662 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=8209
+TABLE diff-3-7 M 3215678 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=8209
+TABLE diff-3-7 M 4264165 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=36 x1=12295
+TABLE diff-3-7 M 4272197 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=44 x1=12321
+PASS u2 diff-3-7 M 4350560 blocks (5,23,3) (6,48,2)
+PASS u2 diff-3-7 M 4350560 blocks (5,23,3) (6,48,3)
+PASS u1 diff-3-7 M 4350560 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 4350560 blocks (5,23,3) (6,48,2) (7,27,2)
+PASS u1 diff-3-7 M 4350560 blocks (5,23,3) (6,48,2) (7,27,3)
+TABLE diff-3-7 M 4350560 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=199 x1=12304
+PASS u2 diff-3-7 M 4354116 blocks (5,5,2) (6,57,3)
+PASS u2 diff-3-7 M 4354116 blocks (5,5,3) (6,57,3)
+PASS u1 diff-3-7 M 4354116 blocks (5,5,2) (6,57,3) (7,27,2)
+PASS u1 diff-3-7 M 4354116 blocks (5,5,2) (6,57,3) (7,27,3)
+PASS u1 diff-3-7 M 4354116 blocks (5,5,3) (6,57,2) (7,27,3)
+TABLE diff-3-7 M 4354116 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=141 x1=12320
+PASS u2 diff-3-7 M 4395233 blocks (5,21,2) (7,24,3)
+PASS u2 diff-3-7 M 4395233 blocks (5,21,3) (7,24,3)
+PASS u1 diff-3-7 M 4395233 blocks (5,21,2) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 4395233 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 4395233 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 4395233 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=164 x1=12291
+TABLE diff-3-7 M 4481633 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1543 x1=12308
+TABLE diff-3-7 M 4485189 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1037 x1=12321
+TABLE diff-3-7 M 4526277 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=540 x1=12321
+TABLE diff-3-7 M 4534337 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=1068 x1=12289
+TABLE diff-3-7 M 4657345 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=604 x1=12289
+PASS u1 diff-3-7 M 4743744 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 4743744 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4103 x1=8208
+PASS u2 diff-3-7 M 5247125 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 5247125 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 5247125 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 5247125 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 5247125 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 5247125 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 5247125 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=5153 x1=8204
+TABLE diff-3-7 M 5247157 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4627 x1=8196
+TABLE diff-3-7 M 5312757 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8228
+TABLE diff-3-7 M 6443237 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=135 x1=12308
+TABLE diff-3-7 M 6574309 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1031 x1=12308
+TABLE diff-3-7 M 6705381 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1159 x1=12308
+PASS u1 diff-3-7 M 7360516 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 7360516 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 7360516 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 7360516 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=4128 x1=8205
+PASS u1 diff-3-7 M 7360548 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 7360548 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 7360548 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 7360548 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4112 x1=8199
+PASS u2 diff-3-7 M 7360589 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 7360589 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,10 y=160,8193
+PASS u2 diff-3-7 M 7360630 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 7360630 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,10 y=528,8196
+TABLE diff-3-7 M 7360653 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=4257 x1=8205
+TABLE diff-3-7 M 7360685 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8199
+TABLE diff-3-7 M 7360717 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=8205
+TABLE diff-3-7 M 7360749 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4180 x1=8199
+TABLE diff-3-7 M 8544608 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=211 x1=12292
+TABLE diff-3-7 M 8560866 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=236 x1=12321
+TABLE diff-3-7 M 8675618 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=1571 x1=12292
+TABLE diff-3-7 M 8679715 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1041 x1=12301
+TABLE diff-3-7 M 8691875 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1564 x1=12321
+TABLE diff-3-7 M 8695971 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=548 x1=12295
+TABLE diff-3-7 M 8806752 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=1747 x1=12292
+TABLE diff-3-7 M 8823010 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1772 x1=12321
+TABLE diff-3-7 M 8937738 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4115 x1=8260
+TABLE diff-3-7 M 8937746 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4115 x1=8708
+TABLE diff-3-7 M 8937754 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4115 x1=8772
+TABLE diff-3-7 M 8953993 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=4140 x1=8321
+TABLE diff-3-7 M 8954001 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=4140 x1=9217
+TABLE diff-3-7 M 8954009 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=4140 x1=9345
+PASS u1 diff-3-7 M 9441705 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 9441705 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4167 x1=8208
+PASS u1 diff-3-7 M 9441713 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 9441713 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4615 x1=8208
+PASS u1 diff-3-7 M 9441721 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 9441721 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4679 x1=8208
+PASS u2 diff-3-7 M 10621282 blocks (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 10621282 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 10621282 blocks (5,45,3) (6,14,2) (7,24,3)
+PASS u1 diff-3-7 M 10621282 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 10621282 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=97 x1=12300
+TABLE diff-3-7 M 10637668 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=147 x1=12308
+TABLE diff-3-7 M 10752358 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=545 x1=12301
+PASS u2 diff-3-7 M 10772514 blocks (6,55,2) (7,3,3)
+PASS u2 diff-3-7 M 10772514 blocks (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 10772514 blocks (5,40,2) (6,55,2) (7,3,3)
+PASS u1 diff-3-7 M 10772514 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 10772514 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 10772514 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=1553 x1=12300
+TABLE diff-3-7 M 10772643 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1553 x1=12301
+TABLE diff-3-7 M 10776614 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=547 x1=12308
+PASS u2 diff-3-7 M 10887266 blocks (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 10887266 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 10887266 blocks (5,40,3) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 10887266 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 10887266 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=1761 x1=12300
+PASS u1 diff-3-7 M 11538738 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 11538738 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 11538738 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=6 x0=5132 x1=8225
+TABLE diff-3-7 M 11555116 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4180 x1=8211
+TABLE diff-3-7 M 11555132 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4692 x1=8211
+TABLE diff-3-7 M 11555188 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8211
+PASS u2 diff-3-7 M 12718305 blocks (5,21,3) (7,24,3)
+PASS u1 diff-3-7 M 12718305 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 12718305 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 12718305 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 12718305 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=148 x1=12291
+TABLE diff-3-7 M 12722529 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=212 x1=12295
+PASS u2 diff-3-7 M 12754977 blocks (5,47,2) (7,3,3)
+PASS u2 diff-3-7 M 12754977 blocks (5,47,3) (7,3,3)
+PASS u1 diff-3-7 M 12754977 blocks (5,47,2) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 12754977 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 12754977 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 12754977 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=228 x1=12291
+TABLE diff-3-7 M 12759077 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=156 x1=12321
+TABLE diff-3-7 M 12849381 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1044 x1=12295
+PASS u2 diff-3-7 M 12853345 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 12853345 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 12853345 blocks (5,23,3) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 12853345 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 12853345 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=1556 x1=12291
+TABLE diff-3-7 M 13013216 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=620 x1=12289
+TABLE diff-3-7 M 13017379 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1764 x1=12295
+TABLE diff-3-7 M 13021217 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=1180 x1=12289
+TABLE diff-3-7 M 13635757 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8212
+TABLE diff-3-7 M 13635773 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8212
+TABLE diff-3-7 M 13635821 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8212
+TABLE diff-3-7 M 13635837 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8212
+TABLE diff-3-7 M 13668532 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5153 x1=8236
+TABLE diff-3-7 M 13668596 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=8236
+PASS u2 diff-3-7 M 17133858 blocks (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 17133858 blocks (5,45,2) (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 17133858 blocks (5,45,3) (6,49,2) (7,3,3)
+PASS u1 diff-3-7 M 17133858 blocks (5,45,3) (6,49,3) (7,3,3)
+TABLE diff-3-7 M 17133858 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=1121 x1=12300
+PASS u2 diff-3-7 M 17150144 blocks (5,58,3) (7,27,3)
+PASS u1 diff-3-7 M 17150144 blocks (5,58,2) (6,6,3) (7,27,3)
+PASS u1 diff-3-7 M 17150144 blocks (5,58,3) (6,6,2) (7,27,3)
+PASS u1 diff-3-7 M 17150144 blocks (5,58,3) (6,6,3) (7,27,3)
+TABLE diff-3-7 M 17150144 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=724 x1=12291
+PASS u1 diff-3-7 M 17326862 blocks (5,47,3) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 17326862 blocks (5,47,3) (6,48,3) (7,3,3)
+TABLE diff-3-7 M 17326862 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:46:12:0 u1:0:0:6:257:5:2 | A1 p=5 x0=4163 x1=8276
+PASS u1 diff-3-7 M 17326870 blocks (5,47,3) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 17326870 blocks (5,47,3) (6,48,3) (7,3,3)
+TABLE diff-3-7 M 17326870 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:46:12:0 u1:0:0:6:257:5:2 | A1 p=5 x0=4163 x1=8724
+PASS u1 diff-3-7 M 17326878 blocks (5,47,3) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 17326878 blocks (5,47,3) (6,48,3) (7,3,3)
+TABLE diff-3-7 M 17326878 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:46:12:0 u1:0:0:6:257:5:2 | A1 p=5 x0=4163 x1=8788
+PASS u1 diff-3-7 M 17343117 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 17343117 blocks (5,40,3) (6,55,3) (7,3,3)
+TABLE diff-3-7 M 17343117 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:47:11:0 u1:0:0:6:258:4:2 | A1 p=6 x0=4236 x1=8353
+PASS u1 diff-3-7 M 17343125 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 17343125 blocks (5,40,3) (6,55,3) (7,3,3)
+TABLE diff-3-7 M 17343125 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:47:11:0 u1:0:0:6:258:4:2 | A1 p=6 x0=4236 x1=9249
+PASS u1 diff-3-7 M 17343133 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 17343133 blocks (5,40,3) (6,55,3) (7,3,3)
+TABLE diff-3-7 M 17343133 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:47:11:0 u1:0:0:6:258:4:2 | A1 p=6 x0=4236 x1=9377
+TABLE diff-3-7 M 19178082 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1677 x1=12321
+TABLE diff-3-7 M 19181638 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=711 x1=12308
+PASS u2 diff-3-7 M 19194400 blocks (5,40,2) (6,55,3)
+PASS u2 diff-3-7 M 19194400 blocks (5,40,3) (6,55,3)
+PASS u1 diff-3-7 M 19194400 blocks (5,40,2) (6,55,3) (7,3,2)
+PASS u1 diff-3-7 M 19194400 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 19194400 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 19194400 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=1613 x1=12320
+PASS u2 diff-3-7 M 19197988 blocks (5,42,3) (6,54,2)
+PASS u2 diff-3-7 M 19197988 blocks (5,42,3) (6,54,3)
+PASS u1 diff-3-7 M 19197988 blocks (5,42,2) (6,54,3) (7,3,3)
+PASS u1 diff-3-7 M 19197988 blocks (5,42,3) (6,54,2) (7,3,2)
+PASS u1 diff-3-7 M 19197988 blocks (5,42,3) (6,54,2) (7,3,3)
+TABLE diff-3-7 M 19197988 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:51:5:2 u1:0:0:0:264:1:5 | A1 p=5 x0=647 x1=12304
+TABLE diff-3-7 M 19206470 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1251 x1=12308
+TABLE diff-3-7 M 19222884 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1123 x1=12308
+TABLE diff-3-7 M 19230754 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=659 x1=12292
+TABLE diff-3-7 M 19440202 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=8364
+PASS u2 diff-3-7 M 19927310 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 19927310 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 19927310 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 19927310 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 19927310 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 19927310 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 19927310 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4180 x1=8259
+TABLE diff-3-7 M 19927350 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=5164 x1=8321
+TABLE diff-3-7 M 19992854 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4628 x1=8291
+TABLE diff-3-7 M 19992886 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=8337
+TABLE diff-3-7 M 21258849 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1607 x1=12308
+TABLE diff-3-7 M 21262405 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1229 x1=12321
+TABLE diff-3-7 M 21303493 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=732 x1=12321
+TABLE diff-3-7 M 21311553 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=1260 x1=12289
+PASS u2 diff-3-7 M 21336256 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 21336256 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 21336256 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 21336256 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 21336256 blocks (5,61,3) (6,6,2) (7,24,3)
+TABLE diff-3-7 M 21336256 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=1252 x1=12291
+PASS u1 diff-3-7 M 21520968 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 21520968 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4167 x1=8272
+PASS u2 diff-3-7 M 22024349 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 22024349 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 22024349 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 22024349 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 22024349 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 22024349 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 22024349 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=5281 x1=8332
+TABLE diff-3-7 M 22089973 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8292
+TABLE diff-3-7 M 23351525 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1095 x1=12308
+TABLE diff-3-7 M 23367876 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1223 x1=12308
+PASS u1 diff-3-7 M 24137740 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 24137740 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 24137740 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 24137740 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=4256 x1=8333
+PASS u1 diff-3-7 M 24137780 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 24137780 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 24137780 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 24137780 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4624 x1=8263
+PASS u2 diff-3-7 M 24137846 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 24137846 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,202 y=592,8196
+TABLE diff-3-7 M 24137877 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=5153 x1=8333
+TABLE diff-3-7 M 24137917 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8263
+TABLE diff-3-7 M 24137957 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4180 x1=8263
+TABLE diff-3-7 M 25452896 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=1619 x1=12292
+TABLE diff-3-7 M 25469154 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1708 x1=12321
+TABLE diff-3-7 M 25518370 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=1683 x1=12292
+PASS u2 diff-3-7 M 25522496 blocks (6,57,2) (7,27,3)
+PASS u2 diff-3-7 M 25522496 blocks (6,57,3) (7,27,3)
+PASS u1 diff-3-7 M 25522496 blocks (5,5,2) (6,57,2) (7,27,3)
+PASS u1 diff-3-7 M 25522496 blocks (5,5,2) (6,57,3) (7,27,3)
+PASS u1 diff-3-7 M 25522496 blocks (5,5,3) (6,57,2) (7,27,3)
+TABLE diff-3-7 M 25522496 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=1233 x1=12300
+TABLE diff-3-7 M 25534627 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1644 x1=12321
+PASS u2 diff-3-7 M 25538752 blocks (5,58,2) (7,27,3)
+PASS u2 diff-3-7 M 25538752 blocks (5,58,3) (7,27,3)
+PASS u1 diff-3-7 M 25538752 blocks (5,58,2) (6,6,2) (7,27,3)
+PASS u1 diff-3-7 M 25538752 blocks (5,58,2) (6,6,3) (7,27,3)
+PASS u1 diff-3-7 M 25538752 blocks (5,58,3) (6,6,2) (7,27,3)
+TABLE diff-3-7 M 25538752 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=740 x1=12291
+PASS u1 diff-3-7 M 26218929 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 26218929 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4615 x1=8272
+PASS u1 diff-3-7 M 26218937 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 26218937 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4679 x1=8272
+PASS u2 diff-3-7 M 27529570 blocks (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 27529570 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 27529570 blocks (5,45,3) (6,14,2) (7,24,3)
+PASS u1 diff-3-7 M 27529570 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 27529570 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=673 x1=12300
+TABLE diff-3-7 M 27545956 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1107 x1=12308
+PASS u2 diff-3-7 M 27611456 blocks (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 27611456 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 27611456 blocks (5,5,3) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 27611456 blocks (5,5,3) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 27611456 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=737 x1=12300
+TABLE diff-3-7 M 27795666 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=4257 x1=9229
+TABLE diff-3-7 M 27795674 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=4257 x1=9357
+TABLE diff-3-7 M 27795682 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4257 x1=8364
+TABLE diff-3-7 M 27795702 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4257 x1=9372
+TABLE diff-3-7 M 27795710 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4257 x1=9244
+PASS u1 diff-3-7 M 28315962 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 28315962 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 28315962 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=6 x0=5260 x1=8353
+TABLE diff-3-7 M 28316030 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=8353
+TABLE diff-3-7 M 28332348 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4692 x1=8275
+TABLE diff-3-7 M 29659364 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=684 x1=12321
+TABLE diff-3-7 M 29692101 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=748 x1=12321
+TABLE diff-3-7 M 29696353 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1636 x1=12295
+PASS u2 diff-3-7 M 29724864 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 29724864 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 29724864 blocks (5,61,3) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 29724864 blocks (5,61,3) (6,6,3) (7,24,3)
+TABLE diff-3-7 M 29724864 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=1236 x1=12291
+TABLE diff-3-7 M 29892945 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4180 x1=8711
+TABLE diff-3-7 M 29892953 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4180 x1=8775
+PASS u1 diff-3-7 M 30412977 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 30412977 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 30412977 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=5 x0=4611 x1=8276
+TABLE diff-3-7 M 30413053 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8276
+TABLE diff-3-7 M 30445744 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=6 x0=5121 x1=8364
+TABLE diff-3-7 M 30445820 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=8364
+TABLE diff-3-7 M 36184658 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=5121 x1=9260
+TABLE diff-3-7 M 36184666 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=5121 x1=9388
+PASS u1 diff-3-7 M 36217424 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 36217424 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=5133 x1=9248
+TABLE diff-3-7 M 36217450 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=9377
+TABLE diff-3-7 M 36217454 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=9361
+TABLE diff-3-7 M 36704566 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=5164 x1=9217
+TABLE diff-3-7 M 36770070 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4628 x1=8739
+TABLE diff-3-7 M 36770110 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=9233
+PASS u1 diff-3-7 M 38298192 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 38298192 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4615 x1=8720
+TABLE diff-3-7 M 38801589 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4627 x1=8708
+PASS u1 diff-3-7 M 40914964 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 40914964 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 40914964 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 40914964 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=5152 x1=9229
+PASS u2 diff-3-7 M 40915037 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 40915037 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,1546 y=1184,8193
+PASS u2 diff-3-7 M 40915046 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 40915046 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,1546 y=528,8196
+TABLE diff-3-7 M 40915101 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=5281 x1=9229
+TABLE diff-3-7 M 40915165 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=9229
+TABLE diff-3-7 M 44572890 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=5153 x1=9357
+TABLE diff-3-7 M 44572898 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5153 x1=9260
+TABLE diff-3-7 M 44572910 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5153 x1=9372
+TABLE diff-3-7 M 45109556 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4628 x1=8723
+TABLE diff-3-7 M 47190253 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8724
+TABLE diff-3-7 M 47222972 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5281 x1=9260
+PASS u1 diff-3-7 M 50881310 blocks (5,47,3) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 50881310 blocks (5,47,3) (6,48,3) (7,3,3)
+TABLE diff-3-7 M 50881310 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:46:12:0 u1:0:0:6:257:5:2 | A1 p=5 x0=4675 x1=8788
+PASS u1 diff-3-7 M 50897565 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 50897565 blocks (5,40,3) (6,55,3) (7,3,3)
+TABLE diff-3-7 M 50897565 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:47:11:0 u1:0:0:6:258:4:2 | A1 p=6 x0=5260 x1=9377
+TABLE diff-3-7 M 52961882 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=5249 x1=9388
+PASS u1 diff-3-7 M 52994648 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 52994648 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=5261 x1=9376
+TABLE diff-3-7 M 53547294 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4692 x1=8803
+TABLE diff-3-7 M 53547326 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=9361
+PASS u1 diff-3-7 M 55075416 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 55075416 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4679 x1=8784
+PASS u1 diff-3-7 M 57692188 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 57692188 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 57692188 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 57692188 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=5280 x1=9357
+TABLE diff-3-7 M 57692349 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8775
+SUMMARY diff-3-7 capped 0 tables 3094 universal 190 lift-u2 31 lift-u1 55
+TABLE diff-3-7 M 2167106 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=35 x1=12292
+TABLE diff-3-7 M 2175046 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=19 x1=12308
+PASS u2 diff-3-7 M 2269792 blocks (5,40,2) (6,15,3)
+PASS u2 diff-3-7 M 2269792 blocks (5,40,3) (6,15,3)
+PASS u1 diff-3-7 M 2269792 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 2269792 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 2269792 blocks (5,40,3) (6,15,2) (7,27,3)
+TABLE diff-3-7 M 2269792 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=205 x1=12320
+PASS u2 diff-3-7 M 2273348 blocks (5,58,3) (6,6,2)
+PASS u2 diff-3-7 M 2273348 blocks (5,58,3) (6,6,3)
+PASS u1 diff-3-7 M 2273348 blocks (5,58,2) (6,6,3) (7,27,3)
+PASS u1 diff-3-7 M 2273348 blocks (5,58,3) (6,6,2) (7,27,2)
+PASS u1 diff-3-7 M 2273348 blocks (5,58,3) (6,6,2) (7,27,3)
+TABLE diff-3-7 M 2273348 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=71 x1=12304
+TABLE diff-3-7 M 2298214 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=81 x1=12301
+PASS u2 diff-3-7 M 2429282 blocks (6,14,2) (7,24,3)
+PASS u2 diff-3-7 M 2429282 blocks (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 2429282 blocks (5,45,2) (6,14,2) (7,24,3)
+PASS u1 diff-3-7 M 2429282 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 2429282 blocks (5,45,3) (6,14,2) (7,24,3)
+TABLE diff-3-7 M 2429282 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=529 x1=12300
+TABLE diff-3-7 M 2437186 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=531 x1=12292
+TABLE diff-3-7 M 2531938 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1741 x1=12321
+TABLE diff-3-7 M 2535494 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=583 x1=12308
+TABLE diff-3-7 M 2560326 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1187 x1=12308
+TABLE diff-3-7 M 2662982 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=8220
+TABLE diff-3-7 M 2662986 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=8364
+TABLE diff-3-7 M 2662990 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=8348
+TABLE diff-3-7 M 2662994 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=9260
+TABLE diff-3-7 M 2662998 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=9244
+TABLE diff-3-7 M 2663002 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=9388
+TABLE diff-3-7 M 2663006 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=9372
+TABLE diff-3-7 M 2663010 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=8225
+TABLE diff-3-7 M 2663014 c 4 xi 1 items 12 cand 122 u2 0/58 u1 0/0 stages u2:0:0:0:54:4:0 u1:0:0:0:0:0:0 | A1 p=6 x0=4109 x1=8209
+PASS u2 diff-3-7 M 3150094 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 3150094 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 3150094 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 3150094 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 3150094 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 3150094 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 3150094 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4180 x1=8195
+TABLE diff-3-7 M 3150126 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=4268 x1=8193
+TABLE diff-3-7 M 3215686 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8227
+TABLE diff-3-7 M 3215702 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8227
+TABLE diff-3-7 M 3215726 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=8209
+TABLE diff-3-7 M 3215742 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=8209
+PASS u2 diff-3-7 M 4264161 blocks (5,21,2) (7,24,3)
+PASS u2 diff-3-7 M 4264161 blocks (5,21,3) (7,24,3)
+PASS u1 diff-3-7 M 4264161 blocks (5,21,2) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 4264161 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 4264161 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 4264161 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=36 x1=12291
+TABLE diff-3-7 M 4350561 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=199 x1=12308
+TABLE diff-3-7 M 4354117 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=141 x1=12321
+TABLE diff-3-7 M 4395205 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=92 x1=12321
+TABLE diff-3-7 M 4403265 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=172 x1=12289
+TABLE diff-3-7 M 4526273 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=540 x1=12289
+TABLE diff-3-7 M 4657381 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1188 x1=12295
+TABLE diff-3-7 M 4665413 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1196 x1=12321
+TABLE diff-3-7 M 4743745 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8211
+TABLE diff-3-7 M 4743785 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8276
+TABLE diff-3-7 M 4743789 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8292
+TABLE diff-3-7 M 4743793 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8724
+TABLE diff-3-7 M 4743797 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8740
+TABLE diff-3-7 M 4743801 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8788
+TABLE diff-3-7 M 4743805 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8804
+PASS u2 diff-3-7 M 5247117 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 5247117 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 5247117 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 5247117 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 5247117 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 5247117 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 5247117 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=4257 x1=8204
+TABLE diff-3-7 M 5247149 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4179 x1=8196
+TABLE diff-3-7 M 5312653 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4257 x1=8220
+TABLE diff-3-7 M 5312669 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5281 x1=8220
+TABLE diff-3-7 M 5312677 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8228
+TABLE diff-3-7 M 5312693 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8228
+TABLE diff-3-7 M 5312717 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=8220
+TABLE diff-3-7 M 5312733 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=8220
+PASS u2 diff-3-7 M 6443108 blocks (5,21,3) (6,54,2)
+PASS u2 diff-3-7 M 6443108 blocks (5,21,3) (6,54,3)
+PASS u1 diff-3-7 M 6443108 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 6443108 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 6443108 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 6443108 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:51:5:2 u1:0:0:0:264:1:5 | A1 p=5 x0=135 x1=12304
+TABLE diff-3-7 M 6443205 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=77 x1=12321
+PASS u2 diff-3-7 M 6574180 blocks (5,21,3) (6,54,2)
+PASS u2 diff-3-7 M 6574180 blocks (5,21,3) (6,54,3)
+PASS u1 diff-3-7 M 6574180 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 6574180 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 6574180 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 6574180 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:51:5:2 u1:0:0:0:264:1:5 | A1 p=5 x0=1031 x1=12304
+TABLE diff-3-7 M 6574277 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=525 x1=12321
+PASS u2 diff-3-7 M 6705252 blocks (5,21,3) (6,54,2)
+PASS u2 diff-3-7 M 6705252 blocks (5,21,3) (6,54,3)
+PASS u1 diff-3-7 M 6705252 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 6705252 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 6705252 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 6705252 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:51:5:2 u1:0:0:0:264:1:5 | A1 p=5 x0=1159 x1=12304
+TABLE diff-3-7 M 6705349 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=589 x1=12321
+PASS u1 diff-3-7 M 7360540 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 7360540 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 7360540 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 7360540 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=5280 x1=8205
+PASS u1 diff-3-7 M 7360572 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 7360572 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 7360572 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 7360572 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4688 x1=8199
+PASS u2 diff-3-7 M 7360581 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 7360581 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,10 y=32,8193
+PASS u2 diff-3-7 M 7360622 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 7360622 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,10 y=80,8196
+TABLE diff-3-7 M 7360645 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=4129 x1=8205
+TABLE diff-3-7 M 7360677 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8199
+TABLE diff-3-7 M 7360709 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=8205
+TABLE diff-3-7 M 7360741 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4116 x1=8199
+TABLE diff-3-7 M 8544609 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=211 x1=12308
+PASS u2 diff-3-7 M 8548642 blocks (6,49,2) (7,3,3)
+PASS u2 diff-3-7 M 8548642 blocks (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 8548642 blocks (5,45,2) (6,49,2) (7,3,3)
+PASS u1 diff-3-7 M 8548642 blocks (5,45,2) (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 8548642 blocks (5,45,3) (6,49,2) (7,3,3)
+TABLE diff-3-7 M 8548642 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=145 x1=12300
+TABLE diff-3-7 M 8560801 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=220 x1=12289
+PASS u2 diff-3-7 M 8564897 blocks (5,42,2) (7,3,3)
+PASS u2 diff-3-7 M 8564897 blocks (5,42,3) (7,3,3)
+PASS u1 diff-3-7 M 8564897 blocks (5,42,2) (6,54,2) (7,3,3)
+PASS u1 diff-3-7 M 8564897 blocks (5,42,2) (6,54,3) (7,3,3)
+PASS u1 diff-3-7 M 8564897 blocks (5,42,3) (6,54,2) (7,3,3)
+TABLE diff-3-7 M 8564897 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=100 x1=12291
+TABLE diff-3-7 M 8675619 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1571 x1=12308
+TABLE diff-3-7 M 8691936 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=1580 x1=12289
+TABLE diff-3-7 M 8806753 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1747 x1=12308
+PASS u2 diff-3-7 M 8810786 blocks (6,49,2) (7,3,3)
+PASS u2 diff-3-7 M 8810786 blocks (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 8810786 blocks (5,45,2) (6,49,2) (7,3,3)
+PASS u1 diff-3-7 M 8810786 blocks (5,45,2) (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 8810786 blocks (5,45,3) (6,49,2) (7,3,3)
+TABLE diff-3-7 M 8810786 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=1169 x1=12300
+TABLE diff-3-7 M 8822945 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=1756 x1=12289
+PASS u2 diff-3-7 M 8827041 blocks (5,42,2) (7,3,3)
+PASS u2 diff-3-7 M 8827041 blocks (5,42,3) (7,3,3)
+PASS u1 diff-3-7 M 8827041 blocks (5,42,2) (6,54,2) (7,3,3)
+PASS u1 diff-3-7 M 8827041 blocks (5,42,2) (6,54,3) (7,3,3)
+PASS u1 diff-3-7 M 8827041 blocks (5,42,3) (6,54,2) (7,3,3)
+TABLE diff-3-7 M 8827041 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=612 x1=12291
+PASS u1 diff-3-7 M 8921235 blocks (5,40,2) (6,55,3) (7,3,2)
+PASS u1 diff-3-7 M 8921235 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 8921235 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 8921235 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=6 x0=4128 x1=9229
+PASS u1 diff-3-7 M 8921355 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 8921355 blocks (5,47,3) (6,48,2) (7,3,2)
+PASS u1 diff-3-7 M 8921355 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 8921355 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=5 x0=4112 x1=8263
+PASS u1 diff-3-7 M 8921371 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 8921371 blocks (5,47,3) (6,48,2) (7,3,2)
+PASS u1 diff-3-7 M 8921371 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 8921371 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=5 x0=4112 x1=8775
+TABLE diff-3-7 M 8937739 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8263
+TABLE diff-3-7 M 8937747 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8711
+TABLE diff-3-7 M 8937755 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8775
+TABLE diff-3-7 M 8937767 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8212
+TABLE diff-3-7 M 8937775 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8276
+TABLE diff-3-7 M 8937783 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8724
+TABLE diff-3-7 M 8937791 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8788
+TABLE diff-3-7 M 8953995 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=8333
+TABLE diff-3-7 M 8954003 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=9229
+TABLE diff-3-7 M 8954011 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=9357
+TABLE diff-3-7 M 8954023 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=8225
+TABLE diff-3-7 M 8954031 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=8353
+TABLE diff-3-7 M 8954039 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=9249
+TABLE diff-3-7 M 8954047 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=9377
+PASS u2 diff-3-7 M 8970379 blocks (5,40,3) (7,3,3)
+TABLE diff-3-7 M 8970379 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,202 y=32,8193
+PASS u2 diff-3-7 M 8970387 blocks (5,40,3) (7,3,3)
+TABLE diff-3-7 M 8970387 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,1546 y=32,8193
+PASS u2 diff-3-7 M 8970395 blocks (5,40,3) (7,3,3)
+TABLE diff-3-7 M 8970395 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,1738 y=32,8193
+PASS u2 diff-3-7 M 8970507 blocks (6,48,3) (7,3,3)
+TABLE diff-3-7 M 8970507 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,202 y=16,8196
+PASS u2 diff-3-7 M 8970515 blocks (6,48,3) (7,3,3)
+TABLE diff-3-7 M 8970515 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,1546 y=16,8196
+PASS u2 diff-3-7 M 8970523 blocks (6,48,3) (7,3,3)
+TABLE diff-3-7 M 8970523 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,1738 y=16,8196
+PASS u1 diff-3-7 M 9441706 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 9441706 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=6 x0=4237 x1=8224
+PASS u1 diff-3-7 M 9441714 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 9441714 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=6 x0=5133 x1=8224
+PASS u1 diff-3-7 M 9441722 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 9441722 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=6 x0=5261 x1=8224
+TABLE diff-3-7 M 10625250 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=225 x1=12301
+TABLE diff-3-7 M 10637664 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=147 x1=12292
+TABLE diff-3-7 M 10645538 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=99 x1=12292
+PASS u2 diff-3-7 M 10752354 blocks (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 10752354 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 10752354 blocks (5,45,3) (6,14,2) (7,24,3)
+PASS u1 diff-3-7 M 10752354 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 10752354 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=545 x1=12300
+TABLE diff-3-7 M 10768740 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1043 x1=12308
+TABLE diff-3-7 M 10883430 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=609 x1=12301
+PASS u2 diff-3-7 M 10903586 blocks (6,55,2) (7,3,3)
+PASS u2 diff-3-7 M 10903586 blocks (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 10903586 blocks (5,40,2) (6,55,2) (7,3,3)
+PASS u1 diff-3-7 M 10903586 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 10903586 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 10903586 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=1745 x1=12300
+TABLE diff-3-7 M 10903715 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1745 x1=12301
+TABLE diff-3-7 M 10907686 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=611 x1=12308
+TABLE diff-3-7 M 11018442 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=4129 x1=8333
+TABLE diff-3-7 M 11018450 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=4129 x1=9229
+TABLE diff-3-7 M 11018458 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=4129 x1=9357
+TABLE diff-3-7 M 11018466 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4129 x1=8236
+TABLE diff-3-7 M 11018478 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4129 x1=8348
+TABLE diff-3-7 M 11018486 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4129 x1=9244
+TABLE diff-3-7 M 11018494 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4129 x1=9372
+TABLE diff-3-7 M 11538734 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=8225
+TABLE diff-3-7 M 11538750 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=8225
+TABLE diff-3-7 M 11538806 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=8225
+TABLE diff-3-7 M 11555112 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4164 x1=8211
+TABLE diff-3-7 M 11555128 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4676 x1=8211
+TABLE diff-3-7 M 12751076 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=108 x1=12321
+PASS u2 diff-3-7 M 12849377 blocks (5,21,3) (7,24,3)
+PASS u1 diff-3-7 M 12849377 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 12849377 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 12849377 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 12849377 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=1044 x1=12291
+TABLE diff-3-7 M 12853601 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1556 x1=12295
+PASS u2 diff-3-7 M 12886049 blocks (5,47,2) (7,3,3)
+PASS u2 diff-3-7 M 12886049 blocks (5,47,3) (7,3,3)
+PASS u1 diff-3-7 M 12886049 blocks (5,47,2) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 12886049 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 12886049 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 12886049 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=1572 x1=12291
+TABLE diff-3-7 M 12890149 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1052 x1=12321
+TABLE diff-3-7 M 12980453 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1172 x1=12295
+PASS u2 diff-3-7 M 12984417 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 12984417 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 12984417 blocks (5,23,3) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 12984417 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 12984417 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=1748 x1=12291
+TABLE diff-3-7 M 13115757 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4116 x1=8291
+TABLE diff-3-7 M 13115765 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4116 x1=8739
+TABLE diff-3-7 M 13115773 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4116 x1=8803
+PASS u1 diff-3-7 M 13635753 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 13635753 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 13635753 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=5 x0=4163 x1=8212
+PASS u1 diff-3-7 M 13635769 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 13635769 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 13635769 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=5 x0=4675 x1=8212
+TABLE diff-3-7 M 13668528 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=6 x0=5121 x1=8236
+TABLE diff-3-7 M 17133859 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1121 x1=12301
+TABLE diff-3-7 M 17150146 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=724 x1=12295
+TABLE diff-3-7 M 19206466 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=1251 x1=12292
+TABLE diff-3-7 M 19214406 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=723 x1=12308
+TABLE diff-3-7 M 19222880 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=1123 x1=12292
+PASS u1 diff-3-7 M 19440208 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 19440208 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=4237 x1=9248
+PASS u1 diff-3-7 M 19440216 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 19440216 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=4237 x1=9376
+TABLE diff-3-7 M 19927342 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=4268 x1=8321
+TABLE diff-3-7 M 19992918 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8291
+TABLE diff-3-7 M 19992950 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=8337
+PASS u2 diff-3-7 M 21291552 blocks (5,47,3) (6,48,2)
+PASS u2 diff-3-7 M 21291552 blocks (5,47,3) (6,48,3)
+PASS u1 diff-3-7 M 21291552 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 21291552 blocks (5,47,3) (6,48,2) (7,3,2)
+PASS u1 diff-3-7 M 21291552 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 21291552 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=1671 x1=12304
+PASS u2 diff-3-7 M 21295140 blocks (5,45,2) (6,49,3)
+PASS u2 diff-3-7 M 21295140 blocks (5,45,3) (6,49,3)
+PASS u1 diff-3-7 M 21295140 blocks (5,45,2) (6,49,3) (7,3,2)
+PASS u1 diff-3-7 M 21295140 blocks (5,45,2) (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 21295140 blocks (5,45,3) (6,49,2) (7,3,3)
+TABLE diff-3-7 M 21295140 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=1101 x1=12320
+TABLE diff-3-7 M 21303489 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=732 x1=12289
+TABLE diff-3-7 M 21336292 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=668 x1=12321
+TABLE diff-3-7 M 21344289 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=1132 x1=12289
+TABLE diff-3-7 M 21520969 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8275
+TABLE diff-3-7 M 21521009 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8788
+TABLE diff-3-7 M 21521013 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8804
+TABLE diff-3-7 M 21521017 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8724
+TABLE diff-3-7 M 21521021 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8740
+PASS u2 diff-3-7 M 22024341 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 22024341 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 22024341 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 22024341 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 22024341 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 22024341 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 22024341 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=5153 x1=8332
+TABLE diff-3-7 M 22024381 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4691 x1=8260
+TABLE diff-3-7 M 22089877 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5153 x1=8348
+TABLE diff-3-7 M 22089909 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8292
+TABLE diff-3-7 M 22089941 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=8348
+PASS u2 diff-3-7 M 23351396 blocks (5,21,3) (6,54,2)
+PASS u2 diff-3-7 M 23351396 blocks (5,21,3) (6,54,3)
+PASS u1 diff-3-7 M 23351396 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 23351396 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 23351396 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 23351396 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:51:5:2 u1:0:0:0:264:1:5 | A1 p=5 x0=1095 x1=12304
+TABLE diff-3-7 M 23351493 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=717 x1=12321
+PASS u2 diff-3-7 M 23367780 blocks (5,45,2) (6,14,3)
+PASS u2 diff-3-7 M 23367780 blocks (5,45,3) (6,14,3)
+PASS u1 diff-3-7 M 23367780 blocks (5,45,2) (6,14,3) (7,24,2)
+PASS u1 diff-3-7 M 23367780 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 23367780 blocks (5,45,3) (6,14,2) (7,24,3)
+TABLE diff-3-7 M 23367780 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=653 x1=12320
+PASS u1 diff-3-7 M 24137772 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 24137772 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 24137772 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 24137772 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4176 x1=8263
+PASS u2 diff-3-7 M 24137821 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 24137821 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,202 y=1184,8193
+PASS u2 diff-3-7 M 24137830 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 24137830 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,202 y=80,8196
+TABLE diff-3-7 M 24137869 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=4257 x1=8333
+TABLE diff-3-7 M 24137909 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8263
+TABLE diff-3-7 M 24137949 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=8333
+TABLE diff-3-7 M 25452897 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1619 x1=12308
+PASS u2 diff-3-7 M 25456930 blocks (6,49,2) (7,3,3)
+PASS u2 diff-3-7 M 25456930 blocks (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 25456930 blocks (5,45,2) (6,49,2) (7,3,3)
+PASS u1 diff-3-7 M 25456930 blocks (5,45,2) (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 25456930 blocks (5,45,3) (6,49,2) (7,3,3)
+TABLE diff-3-7 M 25456930 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=1105 x1=12300
+TABLE diff-3-7 M 25469089 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=1628 x1=12289
+PASS u2 diff-3-7 M 25473185 blocks (5,42,2) (7,3,3)
+PASS u2 diff-3-7 M 25473185 blocks (5,42,3) (7,3,3)
+PASS u1 diff-3-7 M 25473185 blocks (5,42,2) (6,54,2) (7,3,3)
+PASS u1 diff-3-7 M 25473185 blocks (5,42,2) (6,54,3) (7,3,3)
+PASS u1 diff-3-7 M 25473185 blocks (5,42,3) (6,54,2) (7,3,3)
+TABLE diff-3-7 M 25473185 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=676 x1=12291
+TABLE diff-3-7 M 25518371 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1683 x1=12308
+TABLE diff-3-7 M 25522497 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1233 x1=12301
+TABLE diff-3-7 M 25534688 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=1692 x1=12289
+TABLE diff-3-7 M 25538754 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=740 x1=12295
+PASS u1 diff-3-7 M 25698451 blocks (5,40,2) (6,55,3) (7,3,2)
+PASS u1 diff-3-7 M 25698451 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 25698451 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 25698451 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=6 x0=4256 x1=9229
+PASS u1 diff-3-7 M 25698587 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 25698587 blocks (5,47,3) (6,48,2) (7,3,2)
+PASS u1 diff-3-7 M 25698587 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 25698587 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=5 x0=4176 x1=8775
+TABLE diff-3-7 M 25714995 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8740
+TABLE diff-3-7 M 25715003 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8804
+TABLE diff-3-7 M 25731251 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=9233
+TABLE diff-3-7 M 25731259 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=9361
+PASS u1 diff-3-7 M 26218930 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 26218930 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=6 x0=5133 x1=8352
+PASS u1 diff-3-7 M 26218938 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 26218938 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=6 x0=5261 x1=8352
+TABLE diff-3-7 M 27533538 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1697 x1=12301
+TABLE diff-3-7 M 27545952 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=1107 x1=12292
+TABLE diff-3-7 M 27553826 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=675 x1=12292
+TABLE diff-3-7 M 27595078 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1235 x1=12308
+TABLE diff-3-7 M 27603010 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=739 x1=12292
+PASS u2 diff-3-7 M 27615266 blocks (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 27615266 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 27615266 blocks (5,40,3) (6,55,2) (7,3,3)
+PASS u1 diff-3-7 M 27615266 blocks (5,40,3) (6,55,3) (7,3,3)
+TABLE diff-3-7 M 27615266 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=1633 x1=12300
+TABLE diff-3-7 M 27615395 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1633 x1=12301
+TABLE diff-3-7 M 28315958 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=8353
+TABLE diff-3-7 M 28332332 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4180 x1=8275
+TABLE diff-3-7 M 28332344 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4676 x1=8275
+TABLE diff-3-7 M 28332412 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8275
+TABLE diff-3-7 M 29659360 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=684 x1=12289
+TABLE diff-3-7 M 29663523 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1700 x1=12295
+TABLE diff-3-7 M 29667361 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=1116 x1=12289
+TABLE diff-3-7 M 29692097 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=748 x1=12289
+TABLE diff-3-7 M 29700161 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=1244 x1=12289
+PASS u2 diff-3-7 M 29728801 blocks (5,47,3) (7,3,3)
+PASS u1 diff-3-7 M 29728801 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 29728801 blocks (5,47,3) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 29728801 blocks (5,47,3) (6,48,3) (7,3,3)
+TABLE diff-3-7 M 29728801 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=1684 x1=12291
+PASS u2 diff-3-7 M 29892689 blocks (5,23,2) (7,27,3)
+PASS u2 diff-3-7 M 29892689 blocks (5,23,3) (7,27,2)
+PASS u2 diff-3-7 M 29892689 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 29892689 blocks (5,23,2) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 29892689 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 29892689 blocks (5,23,3) (6,48,2) (7,27,2)
+TABLE diff-3-7 M 29892689 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4180 x1=8707
+PASS u2 diff-3-7 M 29892697 blocks (5,23,2) (7,27,3)
+PASS u2 diff-3-7 M 29892697 blocks (5,23,3) (7,27,2)
+PASS u2 diff-3-7 M 29892697 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 29892697 blocks (5,23,2) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 29892697 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 29892697 blocks (5,23,3) (6,48,2) (7,27,2)
+TABLE diff-3-7 M 29892697 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4180 x1=8771
+TABLE diff-3-7 M 29892977 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4180 x1=8787
+TABLE diff-3-7 M 29892985 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4180 x1=8723
+TABLE diff-3-7 M 30412989 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8276
+TABLE diff-3-7 M 30445756 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5281 x1=8364
+TABLE diff-3-7 M 36217430 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=9244
+TABLE diff-3-7 M 36217434 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=9388
+TABLE diff-3-7 M 36217438 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=9372
+TABLE diff-3-7 M 36217442 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=9249
+TABLE diff-3-7 M 36217446 c 4 xi 1 items 12 cand 122 u2 0/58 u1 0/0 stages u2:0:0:0:54:4:0 u1:0:0:0:0:0:0 | A1 p=6 x0=5133 x1=9233
+PASS u2 diff-3-7 M 36704542 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 36704542 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 36704542 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 36704542 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 36704542 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 36704542 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 36704542 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4692 x1=8707
+TABLE diff-3-7 M 36770134 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8739
+TABLE diff-3-7 M 36770158 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=9233
+TABLE diff-3-7 M 38298193 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8723
+TABLE diff-3-7 M 38298217 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8788
+TABLE diff-3-7 M 38298221 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8804
+PASS u2 diff-3-7 M 38801565 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 38801565 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 38801565 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 38801565 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 38801565 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 38801565 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 38801565 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=5281 x1=9228
+TABLE diff-3-7 M 38867101 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5281 x1=9244
+TABLE diff-3-7 M 38867125 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8740
+TABLE diff-3-7 M 38867165 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=9244
+PASS u1 diff-3-7 M 40915004 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 40915004 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 40915004 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 40915004 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4688 x1=8711
+PASS u2 diff-3-7 M 40915029 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 40915029 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,1546 y=1056,8193
+TABLE diff-3-7 M 40915093 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=5153 x1=9229
+TABLE diff-3-7 M 40915157 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=9229
+PASS u1 diff-3-7 M 42475675 blocks (5,40,2) (6,55,3) (7,3,2)
+PASS u1 diff-3-7 M 42475675 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 42475675 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 42475675 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=6 x0=5152 x1=9357
+TABLE diff-3-7 M 42492219 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8804
+TABLE diff-3-7 M 42508475 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=9361
+TABLE diff-3-7 M 45109564 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4692 x1=8723
+TABLE diff-3-7 M 45109612 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8723
+TABLE diff-3-7 M 46670189 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4628 x1=8803
+TABLE diff-3-7 M 47222968 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=6 x0=5249 x1=9260
+TABLE diff-3-7 M 52994654 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=9372
+TABLE diff-3-7 M 52994658 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=9377
+TABLE diff-3-7 M 52994662 c 4 xi 1 items 12 cand 122 u2 0/58 u1 0/0 stages u2:0:0:0:54:4:0 u1:0:0:0:0:0:0 | A1 p=6 x0=5261 x1=9361
+TABLE diff-3-7 M 53481790 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=5292 x1=9345
+TABLE diff-3-7 M 53547358 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8803
+TABLE diff-3-7 M 55075417 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8787
+TABLE diff-3-7 M 55578813 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4691 x1=8772
+TABLE diff-3-7 M 57692317 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=5281 x1=9357
+TABLE diff-3-7 M 61886780 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4692 x1=8787
+SUMMARY diff-3-7 capped 0 tables 3094 universal 240 lift-u2 42 lift-u1 50
+PASS u2 diff-3-7 M 2138720 blocks (5,40,2) (6,15,3)
+PASS u2 diff-3-7 M 2138720 blocks (5,40,3) (6,15,3)
+PASS u1 diff-3-7 M 2138720 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 2138720 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 2138720 blocks (5,40,3) (6,15,2) (7,27,3)
+TABLE diff-3-7 M 2138720 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=13 x1=12320
+PASS u2 diff-3-7 M 2142276 blocks (5,58,3) (6,6,2)
+PASS u2 diff-3-7 M 2142276 blocks (5,58,3) (6,6,3)
+PASS u1 diff-3-7 M 2142276 blocks (5,58,2) (6,6,3) (7,27,3)
+PASS u1 diff-3-7 M 2142276 blocks (5,58,3) (6,6,2) (7,27,2)
+PASS u1 diff-3-7 M 2142276 blocks (5,58,3) (6,6,2) (7,27,3)
+TABLE diff-3-7 M 2142276 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=7 x1=12304
+TABLE diff-3-7 M 2167142 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=17 x1=12301
+PASS u2 diff-3-7 M 2298210 blocks (6,14,2) (7,24,3)
+PASS u2 diff-3-7 M 2298210 blocks (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 2298210 blocks (5,45,2) (6,14,2) (7,24,3)
+PASS u1 diff-3-7 M 2298210 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 2298210 blocks (5,45,3) (6,14,2) (7,24,3)
+TABLE diff-3-7 M 2298210 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=81 x1=12300
+TABLE diff-3-7 M 2306114 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=83 x1=12292
+TABLE diff-3-7 M 2400866 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1549 x1=12321
+TABLE diff-3-7 M 2404422 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=519 x1=12308
+TABLE diff-3-7 M 2429254 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1059 x1=12308
+TABLE diff-3-7 M 2560322 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=1187 x1=12292
+TABLE diff-3-7 M 2568262 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=595 x1=12308
+TABLE diff-3-7 M 2662978 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4109 x1=8236
+PASS u2 diff-3-7 M 3150086 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 3150086 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 3150086 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 3150086 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 3150086 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 3150086 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 3150086 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4116 x1=8195
+TABLE diff-3-7 M 3150118 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=4140 x1=8193
+TABLE diff-3-7 M 3215630 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4180 x1=8227
+TABLE diff-3-7 M 3215646 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4692 x1=8227
+TABLE diff-3-7 M 3215654 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=8209
+TABLE diff-3-7 M 3215670 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=8209
+TABLE diff-3-7 M 4264133 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=28 x1=12321
+TABLE diff-3-7 M 4272193 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=44 x1=12289
+TABLE diff-3-7 M 4395201 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=92 x1=12289
+TABLE diff-3-7 M 4526309 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1060 x1=12295
+TABLE diff-3-7 M 4534341 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1068 x1=12321
+PASS u2 diff-3-7 M 4612704 blocks (5,23,3) (6,48,2)
+PASS u2 diff-3-7 M 4612704 blocks (5,23,3) (6,48,3)
+PASS u1 diff-3-7 M 4612704 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 4612704 blocks (5,23,3) (6,48,2) (7,27,2)
+PASS u1 diff-3-7 M 4612704 blocks (5,23,3) (6,48,2) (7,27,3)
+TABLE diff-3-7 M 4612704 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=1735 x1=12304
+PASS u2 diff-3-7 M 4616260 blocks (5,5,2) (6,57,3)
+PASS u2 diff-3-7 M 4616260 blocks (5,5,3) (6,57,3)
+PASS u1 diff-3-7 M 4616260 blocks (5,5,2) (6,57,3) (7,27,2)
+PASS u1 diff-3-7 M 4616260 blocks (5,5,2) (6,57,3) (7,27,3)
+PASS u1 diff-3-7 M 4616260 blocks (5,5,3) (6,57,2) (7,27,3)
+TABLE diff-3-7 M 4616260 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=1165 x1=12320
+PASS u2 diff-3-7 M 4657377 blocks (5,21,2) (7,24,3)
+PASS u2 diff-3-7 M 4657377 blocks (5,21,3) (7,24,3)
+PASS u1 diff-3-7 M 4657377 blocks (5,21,2) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 4657377 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 4657377 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 4657377 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=1188 x1=12291
+TABLE diff-3-7 M 4727369 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4100 x1=8275
+TABLE diff-3-7 M 4727377 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4100 x1=8723
+TABLE diff-3-7 M 4727385 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4100 x1=8787
+PASS u1 diff-3-7 M 4743752 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 4743752 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4103 x1=8272
+PASS u1 diff-3-7 M 4743760 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 4743760 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4103 x1=8720
+PASS u1 diff-3-7 M 4743768 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 4743768 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4103 x1=8784
+PASS u2 diff-3-7 M 5247109 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 5247109 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 5247109 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 5247109 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 5247109 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 5247109 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 5247109 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=4129 x1=8204
+TABLE diff-3-7 M 5247141 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4115 x1=8196
+TABLE diff-3-7 M 5312749 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8228
+TABLE diff-3-7 M 5312765 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8228
+PASS u2 diff-3-7 M 6443076 blocks (5,5,2) (6,62,3)
+PASS u2 diff-3-7 M 6443076 blocks (5,5,3) (6,62,3)
+PASS u1 diff-3-7 M 6443076 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 6443076 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 6443076 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 6443076 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=77 x1=12320
+PASS u2 diff-3-7 M 6574148 blocks (5,5,2) (6,62,3)
+PASS u2 diff-3-7 M 6574148 blocks (5,5,3) (6,62,3)
+PASS u1 diff-3-7 M 6574148 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 6574148 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 6574148 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 6574148 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=525 x1=12320
+PASS u2 diff-3-7 M 6705220 blocks (5,5,2) (6,62,3)
+PASS u2 diff-3-7 M 6705220 blocks (5,5,3) (6,62,3)
+PASS u1 diff-3-7 M 6705220 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 6705220 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 6705220 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 6705220 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=589 x1=12320
+PASS u1 diff-3-7 M 7360532 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 7360532 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 7360532 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 7360532 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=5152 x1=8205
+PASS u1 diff-3-7 M 7360564 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 7360564 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 7360564 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 7360564 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4624 x1=8199
+PASS u2 diff-3-7 M 7360605 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 7360605 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,10 y=1184,8193
+PASS u2 diff-3-7 M 7360614 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 7360614 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,10 y=16,8196
+TABLE diff-3-7 M 7360669 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=5281 x1=8205
+TABLE diff-3-7 M 7360701 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8199
+TABLE diff-3-7 M 7360733 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=8205
+TABLE diff-3-7 M 7360765 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4692 x1=8199
+TABLE diff-3-7 M 8544546 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=227 x1=12292
+TABLE diff-3-7 M 8548643 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=145 x1=12301
+TABLE diff-3-7 M 8560803 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=220 x1=12321
+TABLE diff-3-7 M 8564899 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=100 x1=12295
+TABLE diff-3-7 M 8675680 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=1555 x1=12292
+TABLE diff-3-7 M 8691938 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1580 x1=12321
+TABLE diff-3-7 M 8806690 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=1763 x1=12292
+TABLE diff-3-7 M 8810787 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1169 x1=12301
+TABLE diff-3-7 M 8822947 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1756 x1=12321
+TABLE diff-3-7 M 8827043 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=612 x1=12295
+PASS u2 diff-3-7 M 10625122 blocks (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 10625122 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 10625122 blocks (5,40,3) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 10625122 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 10625122 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=225 x1=12300
+TABLE diff-3-7 M 10756322 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1569 x1=12301
+TABLE diff-3-7 M 10768736 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=1043 x1=12292
+TABLE diff-3-7 M 10776610 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=547 x1=12292
+PASS u2 diff-3-7 M 10883426 blocks (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 10883426 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 10883426 blocks (5,45,3) (6,14,2) (7,24,3)
+PASS u1 diff-3-7 M 10883426 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 10883426 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=609 x1=12300
+TABLE diff-3-7 M 10899812 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1171 x1=12308
+PASS u1 diff-3-7 M 11538730 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 11538730 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 11538730 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=6 x0=4236 x1=8225
+PASS u1 diff-3-7 M 11538746 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 11538746 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 11538746 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=6 x0=5260 x1=8225
+TABLE diff-3-7 M 11555124 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4628 x1=8211
+TABLE diff-3-7 M 11555180 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8211
+TABLE diff-3-7 M 11555196 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8211
+TABLE diff-3-7 M 12751072 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=108 x1=12289
+TABLE diff-3-7 M 12755235 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=228 x1=12295
+TABLE diff-3-7 M 12759073 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=156 x1=12289
+TABLE diff-3-7 M 12882148 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=556 x1=12321
+PASS u2 diff-3-7 M 12980449 blocks (5,21,3) (7,24,3)
+PASS u1 diff-3-7 M 12980449 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 12980449 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 12980449 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 12980449 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=1172 x1=12291
+TABLE diff-3-7 M 12984673 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1748 x1=12295
+PASS u2 diff-3-7 M 13017121 blocks (5,47,2) (7,3,3)
+PASS u2 diff-3-7 M 13017121 blocks (5,47,3) (7,3,3)
+PASS u1 diff-3-7 M 13017121 blocks (5,47,2) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 13017121 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 13017121 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 13017121 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=1764 x1=12291
+TABLE diff-3-7 M 13021221 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1180 x1=12321
+TABLE diff-3-7 M 13115721 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4116 x1=8263
+TABLE diff-3-7 M 13115729 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4116 x1=8711
+TABLE diff-3-7 M 13115737 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4116 x1=8775
+TABLE diff-3-7 M 13635765 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8212
+TABLE diff-3-7 M 13635829 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8212
+TABLE diff-3-7 M 13668524 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4257 x1=8236
+TABLE diff-3-7 M 13668540 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5281 x1=8236
+TABLE diff-3-7 M 13668588 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=8236
+TABLE diff-3-7 M 13668604 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=8236
+PASS u2 diff-3-7 M 17133888 blocks (6,57,3) (7,27,3)
+PASS u1 diff-3-7 M 17133888 blocks (5,5,2) (6,57,3) (7,27,3)
+PASS u1 diff-3-7 M 17133888 blocks (5,5,3) (6,57,2) (7,27,3)
+PASS u1 diff-3-7 M 17133888 blocks (5,5,3) (6,57,3) (7,27,3)
+TABLE diff-3-7 M 17133888 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=1249 x1=12300
+PASS u2 diff-3-7 M 17150113 blocks (5,42,3) (7,3,3)
+PASS u1 diff-3-7 M 17150113 blocks (5,42,2) (6,54,3) (7,3,3)
+PASS u1 diff-3-7 M 17150113 blocks (5,42,3) (6,54,2) (7,3,3)
+PASS u1 diff-3-7 M 17150113 blocks (5,42,3) (6,54,3) (7,3,3)
+TABLE diff-3-7 M 17150113 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=660 x1=12291
+PASS u2 diff-3-7 M 19178080 blocks (5,40,2) (6,15,3)
+PASS u2 diff-3-7 M 19178080 blocks (5,40,3) (6,15,3)
+PASS u1 diff-3-7 M 19178080 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 19178080 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 19178080 blocks (5,40,3) (6,15,2) (7,27,3)
+TABLE diff-3-7 M 19178080 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=1677 x1=12320
+PASS u2 diff-3-7 M 19181636 blocks (5,58,3) (6,6,2)
+PASS u2 diff-3-7 M 19181636 blocks (5,58,3) (6,6,3)
+PASS u1 diff-3-7 M 19181636 blocks (5,58,2) (6,6,3) (7,27,3)
+PASS u1 diff-3-7 M 19181636 blocks (5,58,3) (6,6,2) (7,27,2)
+PASS u1 diff-3-7 M 19181636 blocks (5,58,3) (6,6,2) (7,27,3)
+TABLE diff-3-7 M 19181636 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=711 x1=12304
+TABLE diff-3-7 M 19194402 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1613 x1=12321
+TABLE diff-3-7 M 19197990 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=647 x1=12308
+TABLE diff-3-7 M 19206502 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=657 x1=12301
+TABLE diff-3-7 M 19222852 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=721 x1=12301
+TABLE diff-3-7 M 19230758 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=659 x1=12308
+TABLE diff-3-7 M 19407434 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=4225 x1=8364
+TABLE diff-3-7 M 19407442 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=4225 x1=9260
+TABLE diff-3-7 M 19407450 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:50:8:0 u1:0:0:2:261:7:0 | A1 p=6 x0=4225 x1=9388
+PASS u1 diff-3-7 M 19440200 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 19440200 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=4237 x1=8352
+TABLE diff-3-7 M 19440242 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=9377
+TABLE diff-3-7 M 19440246 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=9361
+TABLE diff-3-7 M 19440250 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=9249
+TABLE diff-3-7 M 19440254 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=9233
+PASS u2 diff-3-7 M 19927326 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 19927326 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 19927326 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 19927326 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 19927326 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 19927326 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 19927326 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4692 x1=8259
+TABLE diff-3-7 M 19992846 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4180 x1=8291
+TABLE diff-3-7 M 19992862 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4692 x1=8291
+TABLE diff-3-7 M 19992878 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=8337
+TABLE diff-3-7 M 19992894 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=8337
+TABLE diff-3-7 M 21291553 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1671 x1=12308
+TABLE diff-3-7 M 21295141 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1101 x1=12321
+TABLE diff-3-7 M 21303525 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1124 x1=12295
+TABLE diff-3-7 M 21311557 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1260 x1=12321
+TABLE diff-3-7 M 21336288 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=668 x1=12289
+TABLE diff-3-7 M 21504593 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4164 x1=8723
+TABLE diff-3-7 M 21504601 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4164 x1=8787
+PASS u1 diff-3-7 M 21520976 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 21520976 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4167 x1=8720
+PASS u1 diff-3-7 M 21520984 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 21520984 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4167 x1=8784
+PASS u2 diff-3-7 M 22024333 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 22024333 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 22024333 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 22024333 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 22024333 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 22024333 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 22024333 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=4257 x1=8332
+TABLE diff-3-7 M 22024373 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4627 x1=8260
+TABLE diff-3-7 M 22089981 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8292
+PASS u2 diff-3-7 M 23351364 blocks (5,5,2) (6,62,3)
+PASS u2 diff-3-7 M 23351364 blocks (5,5,3) (6,62,3)
+PASS u1 diff-3-7 M 23351364 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 23351364 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 23351364 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 23351364 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=717 x1=12320
+PASS u2 diff-3-7 M 23367748 blocks (5,61,3) (6,6,2)
+PASS u2 diff-3-7 M 23367748 blocks (5,61,3) (6,6,3)
+PASS u1 diff-3-7 M 23367748 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 23367748 blocks (5,61,3) (6,6,2) (7,24,2)
+PASS u1 diff-3-7 M 23367748 blocks (5,61,3) (6,6,2) (7,24,3)
+TABLE diff-3-7 M 23367748 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:51:5:2 u1:0:0:0:264:1:5 | A1 p=5 x0=1223 x1=12304
+PASS u1 diff-3-7 M 24137756 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 24137756 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 24137756 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 24137756 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=5280 x1=8333
+PASS u2 diff-3-7 M 24137813 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 24137813 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,202 y=1056,8193
+TABLE diff-3-7 M 24137901 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8263
+TABLE diff-3-7 M 24137941 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=8333
+TABLE diff-3-7 M 24137981 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4628 x1=8263
+TABLE diff-3-7 M 25452834 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=1699 x1=12292
+TABLE diff-3-7 M 25456931 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1105 x1=12301
+TABLE diff-3-7 M 25469091 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1628 x1=12321
+TABLE diff-3-7 M 25473187 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=676 x1=12295
+TABLE diff-3-7 M 25518432 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=1635 x1=12292
+TABLE diff-3-7 M 25534690 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1692 x1=12321
+TABLE diff-3-7 M 25714962 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4179 x1=8708
+TABLE diff-3-7 M 25714970 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4179 x1=8772
+TABLE diff-3-7 M 25731217 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=4268 x1=9217
+TABLE diff-3-7 M 25731225 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=4268 x1=9345
+PASS u2 diff-3-7 M 27533410 blocks (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 27533410 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 27533410 blocks (5,40,3) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 27533410 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 27533410 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=1697 x1=12300
+TABLE diff-3-7 M 27595074 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=1235 x1=12292
+TABLE diff-3-7 M 27599074 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1681 x1=12301
+PASS u2 diff-3-7 M 27795538 blocks (5,40,3) (7,27,3)
+PASS u2 diff-3-7 M 27795538 blocks (6,15,2) (7,27,3)
+PASS u2 diff-3-7 M 27795538 blocks (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 27795538 blocks (5,40,2) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 27795538 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 27795538 blocks (5,40,2) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 27795538 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=6 x0=4257 x1=9228
+PASS u2 diff-3-7 M 27795546 blocks (5,40,3) (7,27,3)
+PASS u2 diff-3-7 M 27795546 blocks (6,15,2) (7,27,3)
+PASS u2 diff-3-7 M 27795546 blocks (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 27795546 blocks (5,40,2) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 27795546 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 27795546 blocks (5,40,2) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 27795546 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=6 x0=4257 x1=9356
+TABLE diff-3-7 M 27795698 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4257 x1=9388
+TABLE diff-3-7 M 27795706 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4257 x1=9260
+PASS u1 diff-3-7 M 28315954 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 28315954 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 28315954 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=6 x0=5132 x1=8353
+TABLE diff-3-7 M 28316022 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=8353
+TABLE diff-3-7 M 28332340 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4628 x1=8275
+TABLE diff-3-7 M 29626597 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1108 x1=12295
+PASS u2 diff-3-7 M 29630561 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 29630561 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 29630561 blocks (5,23,3) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 29630561 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 29630561 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=1620 x1=12291
+PASS u1 diff-3-7 M 30412985 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 30412985 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 30412985 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=5 x0=4675 x1=8276
+TABLE diff-3-7 M 30413045 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8276
+TABLE diff-3-7 M 30445752 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=6 x0=5249 x1=8364
+TABLE diff-3-7 M 30445812 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=8364
+PASS u1 diff-3-7 M 34104086 blocks (5,47,3) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 34104086 blocks (5,47,3) (6,48,3) (7,3,3)
+TABLE diff-3-7 M 34104086 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:46:12:0 u1:0:0:6:257:5:2 | A1 p=5 x0=4611 x1=8724
+PASS u1 diff-3-7 M 34104094 blocks (5,47,3) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 34104094 blocks (5,47,3) (6,48,3) (7,3,3)
+TABLE diff-3-7 M 34104094 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:46:12:0 u1:0:0:6:257:5:2 | A1 p=5 x0=4611 x1=8788
+PASS u1 diff-3-7 M 34120341 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 34120341 blocks (5,40,3) (6,55,3) (7,3,3)
+TABLE diff-3-7 M 34120341 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:47:11:0 u1:0:0:6:258:4:2 | A1 p=6 x0=5132 x1=9249
+PASS u1 diff-3-7 M 34120349 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 34120349 blocks (5,40,3) (6,55,3) (7,3,3)
+TABLE diff-3-7 M 34120349 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:47:11:0 u1:0:0:6:258:4:2 | A1 p=6 x0=5132 x1=9377
+TABLE diff-3-7 M 36217426 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=9260
+PASS u2 diff-3-7 M 36704534 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 36704534 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 36704534 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 36704534 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 36704534 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 36704534 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 36704534 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4628 x1=8707
+TABLE diff-3-7 M 36770078 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4692 x1=8739
+TABLE diff-3-7 M 36770102 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=9233
+TABLE diff-3-7 M 38281817 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4612 x1=8787
+PASS u1 diff-3-7 M 38298200 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 38298200 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4615 x1=8784
+PASS u2 diff-3-7 M 38801557 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 38801557 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 38801557 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 38801557 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 38801557 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 38801557 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 38801557 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=5153 x1=9228
+TABLE diff-3-7 M 38867181 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8740
+PASS u1 diff-3-7 M 40914996 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 40914996 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 40914996 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 40914996 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4624 x1=8711
+TABLE diff-3-7 M 40915133 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8711
+TABLE diff-3-7 M 40915181 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4692 x1=8711
+TABLE diff-3-7 M 42492186 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4627 x1=8772
+TABLE diff-3-7 M 42508441 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=5164 x1=9345
+PASS u1 diff-3-7 M 42996153 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 42996153 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=5 x0=4679 x1=8720
+PASS u2 diff-3-7 M 44572762 blocks (5,40,3) (7,27,3)
+PASS u2 diff-3-7 M 44572762 blocks (6,15,2) (7,27,3)
+PASS u2 diff-3-7 M 44572762 blocks (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 44572762 blocks (5,40,2) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 44572762 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 44572762 blocks (5,40,2) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 44572762 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=6 x0=5153 x1=9356
+TABLE diff-3-7 M 44572906 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5153 x1=9388
+TABLE diff-3-7 M 45093182 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=9249
+TABLE diff-3-7 M 45093230 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=9249
+TABLE diff-3-7 M 45109560 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4676 x1=8723
+TABLE diff-3-7 M 46670169 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4628 x1=8775
+TABLE diff-3-7 M 47190205 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8724
+TABLE diff-3-7 M 47223020 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=9260
+TABLE diff-3-7 M 52994650 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=9388
+PASS u2 diff-3-7 M 53481758 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 53481758 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 53481758 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 53481758 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 53481758 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 53481758 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 53481758 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4692 x1=8771
+PASS u2 diff-3-7 M 55578781 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 55578781 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 55578781 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 55578781 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 55578781 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 55578781 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 55578781 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=5281 x1=9356
+TABLE diff-3-7 M 57692389 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4692 x1=8775
+TABLE diff-3-7 M 61350114 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5281 x1=9388
+SUMMARY diff-3-7 capped 0 tables 3094 universal 182 lift-u2 35 lift-u1 52
+PASS u2 diff-3-7 M 2167138 blocks (6,14,2) (7,24,3)
+PASS u2 diff-3-7 M 2167138 blocks (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 2167138 blocks (5,45,2) (6,14,2) (7,24,3)
+PASS u1 diff-3-7 M 2167138 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 2167138 blocks (5,45,3) (6,14,2) (7,24,3)
+TABLE diff-3-7 M 2167138 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=17 x1=12300
+TABLE diff-3-7 M 2175042 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=19 x1=12292
+TABLE diff-3-7 M 2269794 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=205 x1=12321
+TABLE diff-3-7 M 2273350 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=71 x1=12308
+TABLE diff-3-7 M 2298182 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=163 x1=12308
+TABLE diff-3-7 M 2429250 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=1059 x1=12292
+TABLE diff-3-7 M 2437190 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=531 x1=12308
+PASS u2 diff-3-7 M 2531936 blocks (5,40,2) (6,15,3)
+PASS u2 diff-3-7 M 2531936 blocks (5,40,3) (6,15,3)
+PASS u1 diff-3-7 M 2531936 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 2531936 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 2531936 blocks (5,40,3) (6,15,2) (7,27,3)
+TABLE diff-3-7 M 2531936 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=1741 x1=12320
+PASS u2 diff-3-7 M 2535492 blocks (5,58,3) (6,6,2)
+PASS u2 diff-3-7 M 2535492 blocks (5,58,3) (6,6,3)
+PASS u1 diff-3-7 M 2535492 blocks (5,58,2) (6,6,3) (7,27,3)
+PASS u1 diff-3-7 M 2535492 blocks (5,58,3) (6,6,2) (7,27,2)
+PASS u1 diff-3-7 M 2535492 blocks (5,58,3) (6,6,2) (7,27,3)
+TABLE diff-3-7 M 2535492 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=583 x1=12304
+TABLE diff-3-7 M 2560358 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=593 x1=12301
+PASS u1 diff-3-7 M 2662984 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 2662984 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=4109 x1=8352
+PASS u1 diff-3-7 M 2662992 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 2662992 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=4109 x1=9248
+PASS u1 diff-3-7 M 2663000 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 2663000 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=4109 x1=9376
+PASS u2 diff-3-7 M 3150110 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 3150110 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 3150110 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 3150110 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 3150110 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 3150110 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 3150110 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4692 x1=8195
+TABLE diff-3-7 M 3150142 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=5292 x1=8193
+TABLE diff-3-7 M 3215694 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8227
+TABLE diff-3-7 M 3215710 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8227
+TABLE diff-3-7 M 3215734 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=8209
+TABLE diff-3-7 M 4264129 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=28 x1=12289
+TABLE diff-3-7 M 4395237 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=164 x1=12295
+TABLE diff-3-7 M 4403269 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=172 x1=12321
+PASS u2 diff-3-7 M 4481632 blocks (5,23,3) (6,48,2)
+PASS u2 diff-3-7 M 4481632 blocks (5,23,3) (6,48,3)
+PASS u1 diff-3-7 M 4481632 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 4481632 blocks (5,23,3) (6,48,2) (7,27,2)
+PASS u1 diff-3-7 M 4481632 blocks (5,23,3) (6,48,2) (7,27,3)
+TABLE diff-3-7 M 4481632 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=1543 x1=12304
+PASS u2 diff-3-7 M 4485188 blocks (5,5,2) (6,57,3)
+PASS u2 diff-3-7 M 4485188 blocks (5,5,3) (6,57,3)
+PASS u1 diff-3-7 M 4485188 blocks (5,5,2) (6,57,3) (7,27,2)
+PASS u1 diff-3-7 M 4485188 blocks (5,5,2) (6,57,3) (7,27,3)
+PASS u1 diff-3-7 M 4485188 blocks (5,5,3) (6,57,2) (7,27,3)
+TABLE diff-3-7 M 4485188 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=1037 x1=12320
+PASS u2 diff-3-7 M 4526305 blocks (5,21,2) (7,24,3)
+PASS u2 diff-3-7 M 4526305 blocks (5,21,3) (7,24,3)
+PASS u1 diff-3-7 M 4526305 blocks (5,21,2) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 4526305 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 4526305 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 4526305 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=1060 x1=12291
+TABLE diff-3-7 M 4612705 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1735 x1=12308
+TABLE diff-3-7 M 4616261 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1165 x1=12321
+TABLE diff-3-7 M 4657349 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=604 x1=12321
+TABLE diff-3-7 M 4665409 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=1196 x1=12289
+TABLE diff-3-7 M 4727361 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4100 x1=8211
+TABLE diff-3-7 M 4743753 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8275
+TABLE diff-3-7 M 4743757 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8291
+TABLE diff-3-7 M 4743761 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8723
+TABLE diff-3-7 M 4743765 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8739
+TABLE diff-3-7 M 4743769 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8787
+TABLE diff-3-7 M 4743773 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8803
+TABLE diff-3-7 M 4743777 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4103 x1=8212
+TABLE diff-3-7 M 4743781 c 4 xi 1 items 12 cand 122 u2 0/58 u1 0/0 stages u2:0:0:0:54:4:0 u1:0:0:0:0:0:0 | A1 p=5 x0=4103 x1=8228
+PASS u2 diff-3-7 M 5247133 blocks (5,5,3) (7,24,3)
+PASS u2 diff-3-7 M 5247133 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 5247133 blocks (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 5247133 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 5247133 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 5247133 blocks (5,5,2) (6,62,3) (7,24,3)
+TABLE diff-3-7 M 5247133 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=6 x0=5281 x1=8204
+TABLE diff-3-7 M 5247165 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4691 x1=8196
+TABLE diff-3-7 M 5312645 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4129 x1=8220
+TABLE diff-3-7 M 5312661 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5153 x1=8220
+TABLE diff-3-7 M 5312685 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8228
+TABLE diff-3-7 M 5312701 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8228
+TABLE diff-3-7 M 5312725 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=8220
+PASS u1 diff-3-7 M 7360524 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 7360524 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 7360524 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 7360524 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=4256 x1=8205
+PASS u1 diff-3-7 M 7360556 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 7360556 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 7360556 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 7360556 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4176 x1=8199
+PASS u2 diff-3-7 M 7360597 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 7360597 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,10 y=1056,8193
+PASS u2 diff-3-7 M 7360638 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 7360638 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,10 y=592,8196
+TABLE diff-3-7 M 7360661 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=5153 x1=8205
+TABLE diff-3-7 M 7360693 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8199
+TABLE diff-3-7 M 7360725 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=8205
+TABLE diff-3-7 M 7360757 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4628 x1=8199
+TABLE diff-3-7 M 8544547 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=227 x1=12308
+TABLE diff-3-7 M 8560864 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=236 x1=12289
+TABLE diff-3-7 M 8675681 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1555 x1=12308
+PASS u2 diff-3-7 M 8679714 blocks (6,49,2) (7,3,3)
+PASS u2 diff-3-7 M 8679714 blocks (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 8679714 blocks (5,45,2) (6,49,2) (7,3,3)
+PASS u1 diff-3-7 M 8679714 blocks (5,45,2) (6,49,3) (7,3,3)
+PASS u1 diff-3-7 M 8679714 blocks (5,45,3) (6,49,2) (7,3,3)
+TABLE diff-3-7 M 8679714 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=1041 x1=12300
+TABLE diff-3-7 M 8691873 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=1564 x1=12289
+PASS u2 diff-3-7 M 8695969 blocks (5,42,2) (7,3,3)
+PASS u2 diff-3-7 M 8695969 blocks (5,42,3) (7,3,3)
+PASS u1 diff-3-7 M 8695969 blocks (5,42,2) (6,54,2) (7,3,3)
+PASS u1 diff-3-7 M 8695969 blocks (5,42,2) (6,54,3) (7,3,3)
+PASS u1 diff-3-7 M 8695969 blocks (5,42,3) (6,54,2) (7,3,3)
+TABLE diff-3-7 M 8695969 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=548 x1=12291
+TABLE diff-3-7 M 8806691 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1763 x1=12308
+TABLE diff-3-7 M 8823008 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=1772 x1=12289
+PASS u1 diff-3-7 M 8921227 blocks (5,40,2) (6,55,3) (7,3,2)
+PASS u1 diff-3-7 M 8921227 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 8921227 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 8921227 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=6 x0=4128 x1=8333
+PASS u1 diff-3-7 M 8921243 blocks (5,40,2) (6,55,3) (7,3,2)
+PASS u1 diff-3-7 M 8921243 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 8921243 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 8921243 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=6 x0=4128 x1=9357
+PASS u1 diff-3-7 M 8921363 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 8921363 blocks (5,47,3) (6,48,2) (7,3,2)
+PASS u1 diff-3-7 M 8921363 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 8921363 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=5 x0=4112 x1=8711
+TABLE diff-3-7 M 8937771 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8292
+TABLE diff-3-7 M 8937779 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8740
+TABLE diff-3-7 M 8937787 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4115 x1=8804
+TABLE diff-3-7 M 8954027 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=8337
+TABLE diff-3-7 M 8954035 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=9233
+TABLE diff-3-7 M 8954043 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4140 x1=9361
+TABLE diff-3-7 M 10621286 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=97 x1=12301
+PASS u2 diff-3-7 M 10641442 blocks (6,55,2) (7,3,3)
+PASS u2 diff-3-7 M 10641442 blocks (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 10641442 blocks (5,40,2) (6,55,2) (7,3,3)
+PASS u1 diff-3-7 M 10641442 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 10641442 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 10641442 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=209 x1=12300
+TABLE diff-3-7 M 10641571 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=209 x1=12301
+TABLE diff-3-7 M 10645542 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=99 x1=12308
+PASS u2 diff-3-7 M 10756194 blocks (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 10756194 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 10756194 blocks (5,40,3) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 10756194 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 10756194 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=6 x0=1569 x1=12300
+TABLE diff-3-7 M 10887394 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1761 x1=12301
+TABLE diff-3-7 M 10899808 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=1171 x1=12292
+TABLE diff-3-7 M 10907682 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=611 x1=12292
+PASS u2 diff-3-7 M 11018314 blocks (5,40,3) (7,27,3)
+PASS u2 diff-3-7 M 11018314 blocks (6,15,2) (7,27,3)
+PASS u2 diff-3-7 M 11018314 blocks (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 11018314 blocks (5,40,2) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 11018314 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 11018314 blocks (5,40,2) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 11018314 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=6 x0=4129 x1=8332
+PASS u2 diff-3-7 M 11018322 blocks (5,40,3) (7,27,3)
+PASS u2 diff-3-7 M 11018322 blocks (6,15,2) (7,27,3)
+PASS u2 diff-3-7 M 11018322 blocks (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 11018322 blocks (5,40,2) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 11018322 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 11018322 blocks (5,40,2) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 11018322 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=6 x0=4129 x1=9228
+PASS u2 diff-3-7 M 11018330 blocks (5,40,3) (7,27,3)
+PASS u2 diff-3-7 M 11018330 blocks (6,15,2) (7,27,3)
+PASS u2 diff-3-7 M 11018330 blocks (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 11018330 blocks (5,40,2) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 11018330 blocks (5,40,2) (6,15,3) (7,27,2)
+PASS u1 diff-3-7 M 11018330 blocks (5,40,2) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 11018330 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=6 x0=4129 x1=9356
+TABLE diff-3-7 M 11018474 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4129 x1=8364
+TABLE diff-3-7 M 11018482 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4129 x1=9260
+TABLE diff-3-7 M 11018490 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4129 x1=9388
+TABLE diff-3-7 M 11538742 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=8225
+TABLE diff-3-7 M 11538798 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=8225
+TABLE diff-3-7 M 11538814 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=8225
+TABLE diff-3-7 M 11555108 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4116 x1=8211
+TABLE diff-3-7 M 11555120 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4612 x1=8211
+TABLE diff-3-7 M 12718309 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=148 x1=12295
+PASS u2 diff-3-7 M 12722273 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 12722273 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 12722273 blocks (5,23,3) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 12722273 blocks (5,23,3) (6,48,3) (7,27,3)
+TABLE diff-3-7 M 12722273 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=212 x1=12291
+TABLE diff-3-7 M 12882144 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=556 x1=12289
+TABLE diff-3-7 M 12886307 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1572 x1=12295
+TABLE diff-3-7 M 12890145 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=1052 x1=12289
+TABLE diff-3-7 M 13013220 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=620 x1=12321
+PASS u2 diff-3-7 M 13115465 blocks (5,23,2) (7,27,3)
+PASS u2 diff-3-7 M 13115465 blocks (5,23,3) (7,27,2)
+PASS u2 diff-3-7 M 13115465 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 13115465 blocks (5,23,2) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 13115465 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 13115465 blocks (5,23,3) (6,48,2) (7,27,2)
+TABLE diff-3-7 M 13115465 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4116 x1=8259
+PASS u2 diff-3-7 M 13115473 blocks (5,23,2) (7,27,3)
+PASS u2 diff-3-7 M 13115473 blocks (5,23,3) (7,27,2)
+PASS u2 diff-3-7 M 13115473 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 13115473 blocks (5,23,2) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 13115473 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 13115473 blocks (5,23,3) (6,48,2) (7,27,2)
+TABLE diff-3-7 M 13115473 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4116 x1=8707
+PASS u2 diff-3-7 M 13115481 blocks (5,23,2) (7,27,3)
+PASS u2 diff-3-7 M 13115481 blocks (5,23,3) (7,27,2)
+PASS u2 diff-3-7 M 13115481 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 13115481 blocks (5,23,2) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 13115481 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 13115481 blocks (5,23,3) (6,48,2) (7,27,2)
+TABLE diff-3-7 M 13115481 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4116 x1=8771
+TABLE diff-3-7 M 13115753 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4116 x1=8275
+TABLE diff-3-7 M 13115761 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4116 x1=8723
+TABLE diff-3-7 M 13115769 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4116 x1=8787
+PASS u1 diff-3-7 M 13635761 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 13635761 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 13635761 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=5 x0=4611 x1=8212
+TABLE diff-3-7 M 13668520 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=6 x0=4225 x1=8236
+TABLE diff-3-7 M 13668536 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=6 x0=5249 x1=8236
+TABLE diff-3-7 M 17133889 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1249 x1=12301
+TABLE diff-3-7 M 17150115 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=660 x1=12295
+PASS u2 diff-3-7 M 19206498 blocks (6,14,2) (7,24,3)
+PASS u2 diff-3-7 M 19206498 blocks (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 19206498 blocks (5,45,2) (6,14,2) (7,24,3)
+PASS u1 diff-3-7 M 19206498 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 19206498 blocks (5,45,3) (6,14,2) (7,24,3)
+TABLE diff-3-7 M 19206498 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=657 x1=12300
+TABLE diff-3-7 M 19214402 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=5 x0=723 x1=12292
+PASS u2 diff-3-7 M 19222848 blocks (6,62,2) (7,24,3)
+PASS u2 diff-3-7 M 19222848 blocks (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 19222848 blocks (5,5,2) (6,62,2) (7,24,3)
+PASS u1 diff-3-7 M 19222848 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 19222848 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 19222848 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=721 x1=12300
+TABLE diff-3-7 M 19440206 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=8348
+TABLE diff-3-7 M 19440210 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=9260
+TABLE diff-3-7 M 19440214 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=9244
+TABLE diff-3-7 M 19440218 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=9388
+TABLE diff-3-7 M 19440222 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=9372
+TABLE diff-3-7 M 19440226 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4237 x1=8353
+TABLE diff-3-7 M 19440230 c 4 xi 1 items 12 cand 122 u2 0/58 u1 0/0 stages u2:0:0:0:54:4:0 u1:0:0:0:0:0:0 | A1 p=6 x0=4237 x1=8337
+PASS u2 diff-3-7 M 19927318 blocks (5,61,2) (7,24,3)
+PASS u2 diff-3-7 M 19927318 blocks (5,61,3) (7,24,2)
+PASS u2 diff-3-7 M 19927318 blocks (5,61,3) (7,24,3)
+PASS u1 diff-3-7 M 19927318 blocks (5,61,2) (6,6,2) (7,24,3)
+PASS u1 diff-3-7 M 19927318 blocks (5,61,2) (6,6,3) (7,24,3)
+PASS u1 diff-3-7 M 19927318 blocks (5,61,3) (6,6,2) (7,24,2)
+TABLE diff-3-7 M 19927318 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:46:8:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4628 x1=8259
+TABLE diff-3-7 M 19927358 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=5292 x1=8321
+TABLE diff-3-7 M 19992910 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8291
+TABLE diff-3-7 M 19992926 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8291
+TABLE diff-3-7 M 19992958 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5133 x1=8337
+PASS u2 diff-3-7 M 21258848 blocks (5,23,3) (6,48,2)
+PASS u2 diff-3-7 M 21258848 blocks (5,23,3) (6,48,3)
+PASS u1 diff-3-7 M 21258848 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 21258848 blocks (5,23,3) (6,48,2) (7,27,2)
+PASS u1 diff-3-7 M 21258848 blocks (5,23,3) (6,48,2) (7,27,3)
+TABLE diff-3-7 M 21258848 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:47:9:2 u1:0:0:0:264:1:5 | A1 p=5 x0=1607 x1=12304
+PASS u2 diff-3-7 M 21262404 blocks (5,5,2) (6,57,3)
+PASS u2 diff-3-7 M 21262404 blocks (5,5,3) (6,57,3)
+PASS u1 diff-3-7 M 21262404 blocks (5,5,2) (6,57,3) (7,27,2)
+PASS u1 diff-3-7 M 21262404 blocks (5,5,2) (6,57,3) (7,27,3)
+PASS u1 diff-3-7 M 21262404 blocks (5,5,3) (6,57,2) (7,27,3)
+TABLE diff-3-7 M 21262404 c 3 xi 1 items 12 cand 122 u2 2/58 u1 5/270 stages u2:0:0:0:46:10:2 u1:0:0:0:262:3:5 | A1 p=6 x0=1229 x1=12320
+PASS u2 diff-3-7 M 21303521 blocks (5,21,2) (7,24,3)
+PASS u2 diff-3-7 M 21303521 blocks (5,21,3) (7,24,3)
+PASS u1 diff-3-7 M 21303521 blocks (5,21,2) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 21303521 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 21303521 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 21303521 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=1124 x1=12291
+TABLE diff-3-7 M 21336260 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1252 x1=12295
+TABLE diff-3-7 M 21344293 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1132 x1=12321
+TABLE diff-3-7 M 21504585 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4164 x1=8275
+TABLE diff-3-7 M 21520977 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8723
+TABLE diff-3-7 M 21520981 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8739
+TABLE diff-3-7 M 21520985 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8787
+TABLE diff-3-7 M 21520989 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8803
+TABLE diff-3-7 M 21520993 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4167 x1=8276
+TABLE diff-3-7 M 21520997 c 4 xi 1 items 12 cand 122 u2 0/58 u1 0/0 stages u2:0:0:0:54:4:0 u1:0:0:0:0:0:0 | A1 p=5 x0=4167 x1=8292
+TABLE diff-3-7 M 22024365 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4179 x1=8260
+TABLE diff-3-7 M 22089869 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4257 x1=8348
+TABLE diff-3-7 M 22089885 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5281 x1=8348
+TABLE diff-3-7 M 22089901 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8292
+TABLE diff-3-7 M 22089917 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8292
+TABLE diff-3-7 M 22089949 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5261 x1=8348
+TABLE diff-3-7 M 23367908 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=653 x1=12321
+PASS u1 diff-3-7 M 24137748 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 24137748 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 24137748 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 24137748 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=5152 x1=8333
+PASS u1 diff-3-7 M 24137788 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 24137788 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 24137788 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 24137788 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4688 x1=8263
+PASS u2 diff-3-7 M 24137805 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 24137805 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,202 y=160,8193
+PASS u2 diff-3-7 M 24137854 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 24137854 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,202 y=528,8196
+TABLE diff-3-7 M 24137885 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=6 x0=5281 x1=8333
+TABLE diff-3-7 M 24137933 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=8333
+TABLE diff-3-7 M 24137973 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4692 x1=8263
+TABLE diff-3-7 M 25452835 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1699 x1=12308
+TABLE diff-3-7 M 25469152 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=1708 x1=12289
+TABLE diff-3-7 M 25518433 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1635 x1=12308
+TABLE diff-3-7 M 25534625 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:1:262:7:0 | A1 p=6 x0=1644 x1=12289
+PASS u1 diff-3-7 M 25698459 blocks (5,40,2) (6,55,3) (7,3,2)
+PASS u1 diff-3-7 M 25698459 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 25698459 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 25698459 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=6 x0=4256 x1=9357
+PASS u1 diff-3-7 M 25698579 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 25698579 blocks (5,47,3) (6,48,2) (7,3,2)
+PASS u1 diff-3-7 M 25698579 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 25698579 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=5 x0=4176 x1=8711
+TABLE diff-3-7 M 25714963 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8711
+TABLE diff-3-7 M 25714971 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8775
+TABLE diff-3-7 M 25714991 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8276
+TABLE diff-3-7 M 25714999 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8724
+TABLE diff-3-7 M 25715007 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4179 x1=8788
+TABLE diff-3-7 M 25731219 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=9229
+TABLE diff-3-7 M 25731227 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=9357
+TABLE diff-3-7 M 25731247 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=8353
+TABLE diff-3-7 M 25731255 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=9249
+TABLE diff-3-7 M 25731263 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=4268 x1=9377
+PASS u2 diff-3-7 M 25747603 blocks (5,40,3) (7,3,3)
+TABLE diff-3-7 M 25747603 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,1546 y=160,8193
+PASS u2 diff-3-7 M 25747611 blocks (5,40,3) (7,3,3)
+TABLE diff-3-7 M 25747611 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,1738 y=160,8193
+PASS u2 diff-3-7 M 25747731 blocks (6,48,3) (7,3,3)
+TABLE diff-3-7 M 25747731 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,1546 y=80,8196
+PASS u2 diff-3-7 M 25747739 blocks (6,48,3) (7,3,3)
+TABLE diff-3-7 M 25747739 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,1738 y=80,8196
+TABLE diff-3-7 M 27529574 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=673 x1=12301
+PASS u2 diff-3-7 M 27549730 blocks (6,55,2) (7,3,3)
+PASS u2 diff-3-7 M 27549730 blocks (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 27549730 blocks (5,40,2) (6,55,2) (7,3,3)
+PASS u1 diff-3-7 M 27549730 blocks (5,40,2) (6,55,3) (7,3,3)
+PASS u1 diff-3-7 M 27549730 blocks (5,40,3) (6,55,2) (7,3,3)
+TABLE diff-3-7 M 27549730 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=1617 x1=12300
+TABLE diff-3-7 M 27549859 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1617 x1=12301
+TABLE diff-3-7 M 27553830 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=675 x1=12308
+PASS u2 diff-3-7 M 27598946 blocks (6,15,2) (7,27,3)
+PASS u2 diff-3-7 M 27598946 blocks (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 27598946 blocks (5,40,2) (6,15,2) (7,27,3)
+PASS u1 diff-3-7 M 27598946 blocks (5,40,2) (6,15,3) (7,27,3)
+PASS u1 diff-3-7 M 27598946 blocks (5,40,3) (6,15,2) (7,27,3)
+TABLE diff-3-7 M 27598946 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=6 x0=1681 x1=12300
+TABLE diff-3-7 M 27603014 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=739 x1=12308
+TABLE diff-3-7 M 27611460 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=737 x1=12301
+TABLE diff-3-7 M 28315966 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=8353
+TABLE diff-3-7 M 28332336 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4612 x1=8275
+TABLE diff-3-7 M 28332404 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8275
+PASS u2 diff-3-7 M 29626593 blocks (5,21,3) (7,24,3)
+PASS u1 diff-3-7 M 29626593 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 29626593 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 29626593 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 29626593 c 3 xi 1 items 12 cand 121 u2 1/58 u1 3/270 stages u2:0:0:0:43:14:1 u1:0:0:3:258:6:3 | A1 p=5 x0=1108 x1=12291
+TABLE diff-3-7 M 29630817 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1620 x1=12295
+PASS u2 diff-3-7 M 29663265 blocks (5,47,2) (7,3,3)
+PASS u2 diff-3-7 M 29663265 blocks (5,47,3) (7,3,3)
+PASS u1 diff-3-7 M 29663265 blocks (5,47,2) (6,48,2) (7,3,3)
+PASS u1 diff-3-7 M 29663265 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 29663265 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 29663265 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=1700 x1=12291
+TABLE diff-3-7 M 29667365 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1116 x1=12321
+PASS u2 diff-3-7 M 29696097 blocks (5,23,2) (7,27,3)
+PASS u2 diff-3-7 M 29696097 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 29696097 blocks (5,23,2) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 29696097 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 29696097 blocks (5,23,3) (6,48,2) (7,27,3)
+TABLE diff-3-7 M 29696097 c 3 xi 1 items 12 cand 121 u2 2/58 u1 4/270 stages u2:0:0:0:44:12:2 u1:0:0:3:255:8:4 | A1 p=5 x0=1636 x1=12291
+TABLE diff-3-7 M 29700165 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=1244 x1=12321
+TABLE diff-3-7 M 29724868 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1236 x1=12295
+TABLE diff-3-7 M 29729059 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=1684 x1=12295
+TABLE diff-3-7 M 29892981 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4180 x1=8803
+TABLE diff-3-7 M 29892989 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4180 x1=8739
+TABLE diff-3-7 M 30412981 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8276
+TABLE diff-3-7 M 30445748 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5153 x1=8364
+PASS u1 diff-3-7 M 36217432 blocks (5,40,3) (6,15,3) (7,27,3)
+TABLE diff-3-7 M 36217432 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:7:1 | A1 p=6 x0=5133 x1=9376
+TABLE diff-3-7 M 36704574 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=6 x0=5292 x1=9217
+TABLE diff-3-7 M 36770142 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8739
+TABLE diff-3-7 M 38281809 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4612 x1=8723
+TABLE diff-3-7 M 38298201 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8787
+TABLE diff-3-7 M 38298205 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8803
+TABLE diff-3-7 M 38298209 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4615 x1=8724
+TABLE diff-3-7 M 38298213 c 4 xi 1 items 12 cand 122 u2 0/58 u1 0/0 stages u2:0:0:0:54:4:0 u1:0:0:0:0:0:0 | A1 p=5 x0=4615 x1=8740
+TABLE diff-3-7 M 38801597 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:46:12:0 u1:0:0:1:261:8:0 | A1 p=5 x0=4691 x1=8708
+TABLE diff-3-7 M 38867093 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5153 x1=9244
+TABLE diff-3-7 M 38867133 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8740
+PASS u1 diff-3-7 M 40914972 blocks (5,5,2) (6,62,3) (7,24,2)
+PASS u1 diff-3-7 M 40914972 blocks (5,5,2) (6,62,3) (7,24,3)
+PASS u1 diff-3-7 M 40914972 blocks (5,5,3) (6,62,2) (7,24,3)
+TABLE diff-3-7 M 40914972 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=6 x0=5280 x1=9229
+PASS u2 diff-3-7 M 40915054 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 40915054 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,1546 y=592,8196
+TABLE diff-3-7 M 40915125 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8711
+TABLE diff-3-7 M 40915173 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:0:270:0:0 | A1 p=5 x0=4628 x1=8711
+PASS u1 diff-3-7 M 42475803 blocks (5,47,2) (6,48,3) (7,3,3)
+PASS u1 diff-3-7 M 42475803 blocks (5,47,3) (6,48,2) (7,3,2)
+PASS u1 diff-3-7 M 42475803 blocks (5,47,3) (6,48,2) (7,3,3)
+TABLE diff-3-7 M 42475803 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:46:12:0 u1:0:0:0:262:3:5 | A1 p=5 x0=4624 x1=8775
+TABLE diff-3-7 M 42492187 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8775
+TABLE diff-3-7 M 42492215 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8724
+TABLE diff-3-7 M 42492223 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4627 x1=8788
+TABLE diff-3-7 M 42508443 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=9357
+TABLE diff-3-7 M 42508471 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=9249
+TABLE diff-3-7 M 42508479 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5164 x1=9377
+PASS u2 diff-3-7 M 42524827 blocks (5,40,3) (7,3,3)
+TABLE diff-3-7 M 42524827 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,1738 y=1056,8193
+PASS u2 diff-3-7 M 42524955 blocks (6,48,3) (7,3,3)
+TABLE diff-3-7 M 42524955 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:12:3:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,1738 y=528,8196
+PASS u1 diff-3-7 M 42996154 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 42996154 c 3 xi 1 items 12 cand 119 u2 0/58 u1 1/270 stages u2:0:0:0:48:10:0 u1:0:0:1:261:7:1 | A1 p=6 x0=5261 x1=9248
+PASS u1 diff-3-7 M 45093178 blocks (5,45,2) (6,14,3) (7,24,3)
+PASS u1 diff-3-7 M 45093178 blocks (5,45,3) (6,14,3) (7,24,3)
+TABLE diff-3-7 M 45093178 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=6 x0=5260 x1=9249
+PASS u2 diff-3-7 M 46669913 blocks (5,23,2) (7,27,3)
+PASS u2 diff-3-7 M 46669913 blocks (5,23,3) (7,27,2)
+PASS u2 diff-3-7 M 46669913 blocks (5,23,3) (7,27,3)
+PASS u1 diff-3-7 M 46669913 blocks (5,23,2) (6,48,2) (7,27,3)
+PASS u1 diff-3-7 M 46669913 blocks (5,23,2) (6,48,3) (7,27,3)
+PASS u1 diff-3-7 M 46669913 blocks (5,23,3) (6,48,2) (7,27,2)
+TABLE diff-3-7 M 46669913 c 3 xi 1 items 12 cand 122 u2 4/58 u1 6/270 stages u2:0:0:0:48:6:4 u1:0:0:0:262:2:6 | A1 p=5 x0=4628 x1=8771
+TABLE diff-3-7 M 46670185 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:58:0:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4628 x1=8787
+PASS u1 diff-3-7 M 47190201 blocks (5,21,3) (6,54,2) (7,24,3)
+PASS u1 diff-3-7 M 47190201 blocks (5,21,3) (6,54,3) (7,24,3)
+TABLE diff-3-7 M 47190201 c 3 xi 1 items 12 cand 120 u2 0/58 u1 2/270 stages u2:0:0:0:49:9:0 u1:0:0:6:258:4:2 | A1 p=5 x0=4675 x1=8724
+TABLE diff-3-7 M 55059033 c 3 xi 1 items 12 cand 120 u2 0/58 u1 0/270 stages u2:0:0:0:49:9:0 u1:0:0:2:261:7:0 | A1 p=5 x0=4676 x1=8787
+TABLE diff-3-7 M 55075425 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4679 x1=8788
+TABLE diff-3-7 M 55075429 c 4 xi 1 items 12 cand 122 u2 0/58 u1 0/0 stages u2:0:0:0:54:4:0 u1:0:0:0:0:0:0 | A1 p=5 x0=4679 x1=8804
+TABLE diff-3-7 M 55644317 c 3 xi 1 items 12 cand 121 u2 0/58 u1 0/270 stages u2:0:0:0:57:1:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5281 x1=9372
+TABLE diff-3-7 M 55644349 c 3 xi 1 items 12 cand 122 u2 0/58 u1 0/270 stages u2:0:0:0:54:4:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8804
+PASS u1 diff-3-7 M 57692220 blocks (5,21,2) (6,54,3) (7,24,3)
+PASS u1 diff-3-7 M 57692220 blocks (5,21,3) (6,54,2) (7,24,2)
+PASS u1 diff-3-7 M 57692220 blocks (5,21,3) (6,54,2) (7,24,3)
+TABLE diff-3-7 M 57692220 c 3 xi 1 items 12 cand 121 u2 0/58 u1 5/270 stages u2:0:0:0:53:5:0 u1:0:0:0:264:1:5 | A1 p=5 x0=4688 x1=8775
+PASS u2 diff-3-7 M 57692253 blocks (5,5,3) (7,24,3)
+TABLE diff-3-7 M 57692253 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=5 x=4106,1738 y=1184,8193
+PASS u2 diff-3-7 M 57692262 blocks (6,54,3) (7,24,3)
+TABLE diff-3-7 M 57692262 c 3 xi 1 items 8 cand 120 u2 1/16 u1 0/64 stages u2:0:0:0:14:1:1 u1:0:0:0:64:0:0 | A2 i=5 j=6 pb=7 pc=6 x=4106,1738 y=592,8196
+TABLE diff-3-7 M 57692381 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:55:3:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=9357
+TABLE diff-3-7 M 59269439 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=5 x0=4691 x1=8788
+TABLE diff-3-7 M 59285695 c 3 xi 1 items 12 cand 123 u2 0/58 u1 0/270 stages u2:0:0:0:56:2:0 u1:0:0:2:268:0:0 | A1 p=6 x0=5292 x1=9377
+SUMMARY diff-3-7 capped 0 tables 3094 universal 228 lift-u2 44 lift-u1 51
