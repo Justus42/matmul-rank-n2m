@@ -1,0 +1,61 @@
+== sechs.py
+subspaces of F_2^6: dim 3 total 1395, dim 4 total 651
+with both projections onto: dim 3: 168, dim 4: 294
+allocations per colour: 84
+tested 3259872, alpha rank six 0, both ranks six 0
+dim Z = 3: largest alpha rank 3, largest min(alpha rank, beta rank) 3
+dim Z = 4: largest alpha rank 5, largest min(alpha rank, beta rank) 5
+counter-check without Z: allocation pairs with both ranks six: 1344 of 7056
+== kontrolle.py
+3x2x16-r79-gf2.json: m=16 r=79 Brent True |Omega|=17 tight True e_tot=0 l=0 r=[11, 11, 9] w=[11, 11, 9] sum r=31 dim V0=31
+   relation with 9 places: N=9 p=[3, 3, 4] gamma=10 j0=9 j=9 Delta=0 rT=[6, 6, 5] wT=[6, 6, 5] a=[0, 0, 0] S1=17<=17 h=7 slack(2)=[3, 3, 1]
+      all inequalities hold
+   relation with 9 places: N=9 p=[3, 3, 4] gamma=10 j0=9 j=9 Delta=0 rT=[6, 6, 5] wT=[6, 6, 5] a=[0, 0, 0] S1=17<=17 h=7 slack(2)=[3, 3, 1]
+      all inequalities hold
+   relation with 16 places: N=11 p=[3, 4, 4] gamma=11 j0=12 j=12 Delta=0 rT=[8, 7, 7] wT=[8, 7, 7] a=[0, 0, 0] S1=22<=23 h=4 slack(2)=[3, 5, 1]
+      all inequalities hold
+3x2x16-r79-gf2-codex.json: m=16 r=79 Brent True |Omega|=17 tight True e_tot=0 l=0 r=[11, 10, 10] w=[11, 10, 10] sum r=31 dim V0=31
+   relation with 9 places: N=9 p=[3, 4, 3] gamma=10 j0=9 j=9 Delta=0 rT=[6, 5, 6] wT=[6, 5, 6] a=[0, 0, 0] S1=17<=17 h=7 slack(2)=[3, 3, 1]
+      all inequalities hold
+   relation with 13 places: N=13 p=[4, 5, 5] gamma=14 j0=13 j=13 Delta=0 rT=[9, 8, 8] wT=[9, 8, 8] a=[0, 0, 0] S1=25<=25 h=3 slack(2)=[1, 1, 1]
+      all inequalities hold
+   relation with 12 places: N=9 p=[3, 3, 4] gamma=10 j0=9 j=9 Delta=0 rT=[6, 6, 5] wT=[6, 6, 5] a=[0, 0, 0] S1=17<=17 h=7 slack(2)=[3, 1, 3]
+      all inequalities hold
+3x2x17-r84-gf2.json: m=17 r=84 Brent True |Omega|=18 tight True e_tot=0 l=0 r=[12, 11, 10] w=[12, 11, 10] sum r=33 dim V0=33
+   relation with 9 places: N=9 p=[3, 3, 4] gamma=10 j0=9 j=9 Delta=0 rT=[6, 6, 5] wT=[6, 6, 5] a=[0, 0, 0] S1=17<=17 h=8 slack(2)=[4, 2, 2]
+      all inequalities hold
+   relation with 9 places: N=9 p=[3, 3, 4] gamma=10 j0=9 j=9 Delta=0 rT=[6, 6, 5] wT=[6, 6, 5] a=[0, 0, 0] S1=17<=17 h=8 slack(2)=[4, 2, 2]
+      all inequalities hold
+   relation with 18 places: not minimal, skipped
+3x2x18-r89-gf2.json: m=18 r=89 Brent True |Omega|=19 tight True e_tot=0 l=0 r=[13, 11, 11] w=[13, 11, 11] sum r=35 dim V0=35
+   relation with 9 places: N=9 p=[3, 3, 4] gamma=10 j0=9 j=9 Delta=0 rT=[6, 6, 5] wT=[6, 6, 5] a=[0, 0, 0] S1=17<=17 h=9 slack(2)=[5, 1, 3]
+      all inequalities hold
+   relation with 10 places: N=10 p=[3, 4, 4] gamma=11 j0=10 j=10 Delta=0 rT=[7, 6, 6] wT=[7, 6, 6] a=[0, 0, 0] S1=19<=19 h=8 slack(2)=[4, 2, 2]
+      all inequalities hold
+   relation with 19 places: not minimal, skipped
+relations checked: 10, smallest slack in (2): 1
+positive control passed
+== lokal.py
+random configurations 20000, rank identity holds in 20000
+== hebung.py (input: Dot's quotient register, checked above by Dot's run.sh)
+model A N=12 j=14 h=1: {'allocations': 7, 'candidates': 2004}, hits 0
+model C N=12 j=14 h=1: {'allocations': 7, 'candidates': 2058}, hits 0
+model C N=12 j=14 h=1: {'allocations': 7, 'candidates': 2058}, hits 0
+model A N=11 j=12 h=3: {'allocations': 196, 'candidates': 56636}, hits 0
+model A N=11 j=12 h=3: {'allocations': 196, 'candidates': 56636}, hits 0
+model C N=11 j=12 h=3: {'allocations': 196, 'candidates': 58106}, hits 0
+model C N=11 j=12 h=3: {'allocations': 196, 'candidates': 58106}, hits 0
+model C N=11 j=12 h=3: {'allocations': 196, 'candidates': 58106}, hits 0
+model C N=11 j=12 h=3: {'allocations': 196, 'candidates': 58106}, hits 0
+models 9, total hits 0
+== hebung.py --no-classes (counter-check)
+model A N=12 j=14 h=1: {'allocations': 7, 'candidates': 2004, 'leaves': 7}, hits 7
+model C N=12 j=14 h=1: {'allocations': 7, 'candidates': 2058, 'leaves': 7}, hits 7
+model C N=12 j=14 h=1: {'allocations': 7, 'candidates': 2058, 'leaves': 7}, hits 7
+model A N=11 j=12 h=3: {'allocations': 196, 'candidates': 56636, 'leaves': 196}, hits 196
+model A N=11 j=12 h=3: {'allocations': 196, 'candidates': 56636, 'leaves': 196}, hits 196
+model C N=11 j=12 h=3: {'allocations': 196, 'candidates': 58106, 'leaves': 196}, hits 196
+model C N=11 j=12 h=3: {'allocations': 196, 'candidates': 58106, 'leaves': 196}, hits 196
+model C N=11 j=12 h=3: {'allocations': 196, 'candidates': 58106, 'leaves': 196}, hits 196
+model C N=11 j=12 h=3: {'allocations': 196, 'candidates': 58106, 'leaves': 196}, hits 196
+models 9, total hits 1197 (without class conditions)
