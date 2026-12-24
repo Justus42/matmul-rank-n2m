@@ -1,0 +1,247 @@
+# Build the F2 Lean packages under erkundung/char2-allgemein/lean/ whose module list lies
+# inside the package folder (erkundung/char2-allgemein/lean/<package>/<package>-module.txt):
+# paket-sk, paket-f2-arith, paket-a12, paket-f2-induktion, paket-fano-schutz.
+#
+# For each package (matrix entry), the files named in its module list are copied into
+# lean/YangBounds/ of the runner's checkout (never over a differing file) by
+# .github/scripts/erkundung_pakete.py and built with `lake build` for exactly the listed
+# modules. The run fails on a build error, on any "declaration uses 'sorry'" warning in the
+# listed modules and if a theorem of these modules depends on an axiom other than propext,
+# Classical.choice and Quot.sound. Nothing is written back to the repository; lean/,
+# lakefile.toml, lake-manifest.json and lean-toolchain stay untouched.
+#
+# If the module list of an entry is missing in the checked-out tree (e.g. while the package
+# is not yet on main), the entry ends with the warning "übersprungen: Modulliste fehlt" and
+# counts as success, not as failure.
+#
+# Triggers: pull_request and push to main touching one of the package folders or this file;
+# workflow_dispatch with an optional input `pr` (digits only). With `pr` set, the run builds
+# refs/pull/<pr>/merge, the merge state of that pull request, without pushing to its branch.
+#
+# Dependencies between the packages (read off the module lists and the imports of the new
+# files): none of the five depends on another of the five; no module list names a file of
+# another of the five folders. Each list instead stages unchanged files of older packages
+# that already lie on main under erkundung/char2-allgemein/lean/:
+#   paket-sk           paket-e11 (MovingSpaces), paket-lemma-f, paket-kubik, paket-f2-rest
+#   paket-f2-arith     none (imports Mathlib only)
+#   paket-a12          the list of paket-m11-rest (paket-lemma-f, paket-kubik, paket-f2-rest,
+#                      paket-a10, paket-m11, paket-rahmenbruecke, paket-k5-k7, paket-k6-k7,
+#                      paket-m11-rest)
+#   paket-f2-induktion paket-lemma-f, paket-kopplungspreis, paket-kubik, paket-f2-rest,
+#                      paket-a10, paket-m11, paket-rahmenbruecke, paket-k5-k7, paket-k6-k7,
+#                      paket-e11, paket-e11-*, paket-m11-rest, paket-m19; besides,
+#                      F2Induction imports YangBounds.PappusBinary16 from lean/YangBounds/
+#   paket-fano-schutz  paket-a10
+# Every matrix entry runs on its own runner with its own copy, so overlapping lists do not
+# interfere.
+#
+# To add a package: put its module list into the package folder as
+# erkundung/char2-allgemein/lean/<package>/<package>-module.txt (format of
+# erkundung/steigung-150-31/lean/paket-a9-module.txt), add one `include` entry with
+# `package` and `modules` below, and add the folder "erkundung/char2-allgemein/lean/<package>/**"
+# to both `paths` lists. Note new dependencies on the other packages in the list above.
+
+name: Lean build (erkundung F2 packages)
+
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: "Optional: number of a pull request; the run then builds refs/pull/<pr>/merge"
+        required: false
+        type: string
+        default: ""
+  pull_request:
+    paths:
+      - ".github/workflows/erkundung-f2-pakete.yml"
+      - "erkundung/char2-allgemein/lean/paket-sk/**"
+      - "erkundung/char2-allgemein/lean/paket-f2-arith/**"
+      - "erkundung/char2-allgemein/lean/paket-a12/**"
+      - "erkundung/char2-allgemein/lean/paket-f2-induktion/**"
+      - "erkundung/char2-allgemein/lean/paket-fano-schutz/**"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/erkundung-f2-pakete.yml"
+      - "erkundung/char2-allgemein/lean/paket-sk/**"
+      - "erkundung/char2-allgemein/lean/paket-f2-arith/**"
+      - "erkundung/char2-allgemein/lean/paket-a12/**"
+      - "erkundung/char2-allgemein/lean/paket-f2-induktion/**"
+      - "erkundung/char2-allgemein/lean/paket-fano-schutz/**"
+
+permissions:
+  contents: read
+
+jobs:
+  resolve:
+    name: Resolve the ref to build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      ref: ${{ steps.ref.outputs.ref }}
+      group: ${{ steps.ref.outputs.group }}
+    steps:
+      - name: Check the input pr and choose the ref
+        id: ref
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_INPUT: ${{ inputs.pr }}
+          DEFAULT_REF: ${{ github.ref }}
+        run: |
+          set -euo pipefail
+          ref=""
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ -n "$PR_INPUT" ]; then
+            if ! [[ "$PR_INPUT" =~ ^[1-9][0-9]{0,9}$ ]]; then
+              echo "::error title=Invalid input pr::pr must be a pull request number (digits only, no leading zero)"
+              exit 1
+            fi
+            ref="refs/pull/${PR_INPUT}/merge"
+          fi
+          group="${ref:-$DEFAULT_REF}"
+          echo "ref: ${ref:-(default checkout of the event)}"
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+          echo "group=$group" >> "$GITHUB_OUTPUT"
+          echo "- ref built: \`${group}\`" >> "$GITHUB_STEP_SUMMARY"
+
+  build:
+    name: Build ${{ matrix.package }} and report axioms
+    needs: resolve
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - package: paket-sk
+            modules: erkundung/char2-allgemein/lean/paket-sk/paket-sk-module.txt
+          - package: paket-f2-arith
+            modules: erkundung/char2-allgemein/lean/paket-f2-arith/paket-f2-arith-module.txt
+          - package: paket-a12
+            modules: erkundung/char2-allgemein/lean/paket-a12/paket-a12-module.txt
+          - package: paket-f2-induktion
+            modules: erkundung/char2-allgemein/lean/paket-f2-induktion/paket-f2-induktion-module.txt
+          - package: paket-fano-schutz
+            modules: erkundung/char2-allgemein/lean/paket-fano-schutz/paket-fano-schutz-module.txt
+    concurrency:
+      group: erkundung-f2-pakete-${{ needs.resolve.outputs.group }}-${{ matrix.package }}
+      cancel-in-progress: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+        working-directory: lean
+    env:
+      PACKAGE: ${{ matrix.package }}
+      MODULE_LIST: ${{ matrix.modules }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Empty: the default ref of the event; otherwise refs/pull/<pr>/merge (digits checked).
+          ref: ${{ needs.resolve.outputs.ref }}
+
+      - name: Is the module list present?
+        id: list
+        run: |
+          set -euo pipefail
+          echo "commit: $(git rev-parse HEAD)"
+          if [ -f "../$MODULE_LIST" ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+            echo "module list found: $MODULE_LIST"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::warning title=$PACKAGE::übersprungen: Modulliste fehlt ($MODULE_LIST)"
+            {
+              echo "### $PACKAGE: übersprungen: Modulliste fehlt"
+              echo ""
+              echo "- missing: \`$MODULE_LIST\` in commit \`$(git rev-parse HEAD)\`"
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Read toolchain and mathlib revision
+        if: ${{ steps.list.outputs.present == 'true' }}
+        run: |
+          set -euo pipefail
+          tc="$(tr -d '[:space:]' < lean-toolchain)"
+          echo "lean-toolchain: $tc"
+          echo "LEAN_TOOLCHAIN=$tc" >> "$GITHUB_ENV"
+          rev="$(python3 -c 'import json; print({p["name"]: p["rev"] for p in json.load(open("lake-manifest.json"))["packages"]}["mathlib"])')"
+          echo "mathlib rev: $rev"
+          echo "MATHLIB_REV=$rev" >> "$GITHUB_ENV"
+
+      - name: Restore elan toolchain cache
+        if: ${{ steps.list.outputs.present == 'true' }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.elan
+          key: elan-${{ runner.os }}-${{ env.LEAN_TOOLCHAIN }}
+
+      - name: Restore mathlib cache downloads
+        if: ${{ steps.list.outputs.present == 'true' }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/mathlib
+          key: mathlib-cache-${{ runner.os }}-${{ env.MATHLIB_REV }}
+
+      - name: Install elan and toolchain
+        if: ${{ steps.list.outputs.present == 'true' }}
+        run: |
+          set -euo pipefail
+          if [ ! -x "$HOME/.elan/bin/elan" ]; then
+            curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+              | sh -s -- -y --default-toolchain none
+          fi
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          elan toolchain install "$LEAN_TOOLCHAIN"
+          lean --version
+          lake --version
+
+      - name: Fetch mathlib build cache
+        if: ${{ steps.list.outputs.present == 'true' }}
+        run: |
+          set -euo pipefail
+          lake exe cache get
+          # The manifest must stay untouched (no lake update).
+          git diff --exit-code -- lake-manifest.json lakefile.toml lean-toolchain
+
+      - name: Copy the listed files into lean/YangBounds/ (runner copy only)
+        if: ${{ steps.list.outputs.present == 'true' }}
+        run: |
+          set -euo pipefail
+          echo "commit: $(git rev-parse HEAD)"
+          echo "module list: $MODULE_LIST sha256 $(sha256sum "../$MODULE_LIST" | cut -d' ' -f1)"
+          python3 ../.github/scripts/erkundung_pakete.py stage "../$MODULE_LIST" .. "$RUNNER_TEMP/modules.txt"
+          echo "- module list: \`$MODULE_LIST\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- modules: $(tr '\n' ' ' < "$RUNNER_TEMP/modules.txt")" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Build exactly the listed modules
+        id: build
+        if: ${{ steps.list.outputs.present == 'true' }}
+        run: |
+          set -euo pipefail
+          # shellcheck disable=SC2046
+          lake build $(cat "$RUNNER_TEMP/modules.txt") 2>&1 | tee "$RUNNER_TEMP/build.txt"
+
+      - name: No sorry in the listed modules
+        if: ${{ steps.list.outputs.present == 'true' }}
+        run: python3 ../.github/scripts/erkundung_pakete.py sorry-check "$RUNNER_TEMP/modules.txt" "$RUNNER_TEMP/build.txt"
+
+      - name: "#print axioms for every theorem of the listed modules"
+        id: axioms
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          check="$RUNNER_TEMP/PaketAxioms.lean"
+          python3 ../.github/scripts/erkundung_pakete.py gen-axioms "$RUNNER_TEMP/modules.txt" "$check"
+          lake env lean "$check" 2>&1 | tee "$RUNNER_TEMP/axioms.txt"
+
+      - name: Axiom result per theorem
+        if: ${{ !cancelled() && steps.axioms.outcome == 'success' }}
+        run: python3 ../.github/scripts/erkundung_pakete.py axiom-report "$RUNNER_TEMP/modules.txt" "$RUNNER_TEMP/axioms.txt"
+
+      - name: Nothing written back (tracked files unchanged)
+        if: ${{ !cancelled() && steps.list.outputs.present == 'true' }}
+        run: |
+          set -euo pipefail
+          # Staged copies are untracked; every tracked file must be unchanged.
+          git diff --exit-code --stat
