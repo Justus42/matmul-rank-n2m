@@ -1,0 +1,53 @@
+block 1: Pi(tau)=0 and tau(a(x)b) as two products: checked; rank-one tensors tested: 3969 none in tau(E): True
+block 1: W cap tau(E) = tau(L (x) K) on random instances: True
+block 2: completion lemma, 60 random sets S: all covered and count = 40 - |S| + 2j: True
+block 2: sizes (|S|, j, d) of the first five: [(3, 3, 20), (23, 15, 12), (24, 15, 11), (16, 16, 20), (18, 14, 16)]
+block 3: 40 random aligned models: identity (id (x) fE) = E (f (x) id) on B^E and B^E cap L(x)X in L(x)K_f: True
+block 3 counter-check (non-aligned path) detected: True
+block 4: H3a counts
+m=13 beta=21 Omega=16 dimK_f=9 R(<2,2,9>)>=32
+  (i,o)=(8,13) sum dim X_c=13 eps=0 kappa_out=8 |S|=30 j=12 urbild=30  Widerspruch (30 < 32)
+  (i,o)=(8,13) sum dim X_c=13 eps=0 kappa_out=9 |S|=29 j=12 urbild=30  Widerspruch (31 < 32)
+  (i,o)=(8,13) sum dim X_c=13 eps=0 kappa_out=10 |S|=28 j=12 urbild=30  kein Widerspruch (32 >= 32)
+  (i,o)=(8,13) sum dim X_c=13 eps=0 kappa_out=11 |S|=27 j=12 urbild=30  kein Widerspruch (33 >= 32)
+  (i,o)=(8,13) sum dim X_c=13 eps=0 kappa_out=12 |S|=26 j=12 urbild=30  kein Widerspruch (34 >= 32)
+  (i,o)=(8,13) sum dim X_c=13 eps=0 kappa_out=13 |S|=25 j=12 urbild=30  kein Widerspruch (35 >= 32)
+m=14 beta=23 Omega=17 dimK_f=10 R(<2,2,10>)>=35
+  (i,o)=(8,15) sum dim X_c=14 eps=0 kappa_out=8 |S|=31 j=12 urbild=33  Widerspruch (33 < 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=0 kappa_out=9 |S|=30 j=12 urbild=33  Widerspruch (34 < 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=0 kappa_out=10 |S|=29 j=12 urbild=33  kein Widerspruch (35 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=0 kappa_out=11 |S|=28 j=12 urbild=33  kein Widerspruch (36 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=0 kappa_out=12 |S|=27 j=12 urbild=33  kein Widerspruch (37 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=0 kappa_out=13 |S|=26 j=12 urbild=33  kein Widerspruch (38 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=0 kappa_out=14 |S|=25 j=12 urbild=33  kein Widerspruch (39 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=1 kappa_out=8 |S|=31 j=13 urbild=33  kein Widerspruch (35 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=1 kappa_out=9 |S|=30 j=13 urbild=33  kein Widerspruch (36 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=1 kappa_out=10 |S|=29 j=13 urbild=33  kein Widerspruch (37 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=1 kappa_out=11 |S|=28 j=13 urbild=33  kein Widerspruch (38 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=1 kappa_out=12 |S|=27 j=13 urbild=33  kein Widerspruch (39 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=1 kappa_out=13 |S|=26 j=13 urbild=33  kein Widerspruch (40 >= 35)
+  (i,o)=(8,15) sum dim X_c=14 eps=1 kappa_out=14 |S|=25 j=13 urbild=33  kein Widerspruch (41 >= 35)
+  (i,o)=(8,15) sum dim X_c=15 eps=0 kappa_out=8 |S|=31 j=12 urbild=32  Widerspruch (33 < 35)
+  (i,o)=(8,15) sum dim X_c=15 eps=0 kappa_out=9 |S|=30 j=12 urbild=32  Widerspruch (34 < 35)
+  (i,o)=(8,15) sum dim X_c=15 eps=0 kappa_out=10 |S|=29 j=12 urbild=32  kein Widerspruch (35 >= 35)
+  (i,o)=(8,15) sum dim X_c=15 eps=0 kappa_out=11 |S|=28 j=12 urbild=32  kein Widerspruch (36 >= 35)
+  (i,o)=(8,15) sum dim X_c=15 eps=0 kappa_out=12 |S|=27 j=12 urbild=32  kein Widerspruch (37 >= 35)
+  (i,o)=(8,15) sum dim X_c=15 eps=0 kappa_out=13 |S|=26 j=12 urbild=32  kein Widerspruch (38 >= 35)
+  (i,o)=(8,15) sum dim X_c=15 eps=0 kappa_out=14 |S|=25 j=12 urbild=32  kein Widerspruch (39 >= 35)
+  (i,o)=(9,14) sum dim X_c=14 eps=0 kappa_out=8 |S|=33 j=13 urbild=33  Widerspruch (33 < 35)
+  (i,o)=(9,14) sum dim X_c=14 eps=0 kappa_out=9 |S|=32 j=13 urbild=33  Widerspruch (34 < 35)
+  (i,o)=(9,14) sum dim X_c=14 eps=0 kappa_out=10 |S|=31 j=13 urbild=33  kein Widerspruch (35 >= 35)
+  (i,o)=(9,14) sum dim X_c=14 eps=0 kappa_out=11 |S|=30 j=13 urbild=33  kein Widerspruch (36 >= 35)
+  (i,o)=(9,14) sum dim X_c=14 eps=0 kappa_out=12 |S|=29 j=13 urbild=33  kein Widerspruch (37 >= 35)
+  (i,o)=(9,14) sum dim X_c=14 eps=0 kappa_out=13 |S|=28 j=13 urbild=33  kein Widerspruch (38 >= 35)
+  (i,o)=(9,14) sum dim X_c=14 eps=0 kappa_out=14 |S|=27 j=13 urbild=33  kein Widerspruch (39 >= 35)
+block 4: H3b rows (theta = 1, beta = 23, delta = (1,2,2) with c0 first) -> coupling bounds
+  voll c0 / billig d     beta=(10, 7, 6) u<=(11, 7, 8) sum=26 -> voll: ubar <= 5; Modell = H2 (a) mit (8,7,11) bis auf Farbtausch
+  billig c0 / billig d   beta=(10, 7, 6) u<=(9, 7, 8) sum=24
+  billig c0 / billig d   beta=(9, 8, 6) u<=(8, 8, 8) sum=24
+  billig c0 / billig d   beta=(9, 7, 7) u<=(8, 7, 9) sum=24
+  billig c0 zweimal (k != k')  beta=(9, 6, 8) u<=(6, 8, 10) sum=24
+  billig c0 zweimal (k != k')  beta=(9, 7, 7) u<=(6, 9, 9) sum=24
+  billig c0 zweimal (k != k')  beta=(10, 6, 7) u<=(7, 8, 9) sum=24
+  billig c0 zweimal (k != k')  beta=(11, 6, 6) u<=(8, 8, 8) sum=24
+block 4: H4, case h = 5: 3h - dim U >= 15 - (m) at m = 13, 14: [(13, 2), (14, 1)] ; active contribution at most 1
