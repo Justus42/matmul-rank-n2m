@@ -1,0 +1,129 @@
+FLAGP 17 1152 65825 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 17 1152 65825 131072 B 23 l 18 ok 000
+FLAGP 17 1152 65830 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 17 1152 65830 131072 B 23 l 18 ok 000
+FLAGP 17 1280 66082 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 17 1280 66082 131072 B 23 l 18 ok 000
+FLAGP 19 17825 67718 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 19 17825 67718 131072 B 23 l 18 ok 000
+FLAGP 20 17825 67713 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 20 17825 67713 131072 B 23 l 18 ok 000
+FLAGP 21 1152 65825 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 21 1152 65825 131072 B 23 l 18 ok 000
+FLAGP 27 34593 67842 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 27 34593 67842 131072 B 23 l 18 ok 000
+MIN 1 18 21 3 3 3 3 3 3 3
+FLAGP 81 1024 8226 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 81 1024 8226 131072 B 24 l 18 ok 100
+MIN 1 18 23 3 4 4 3 3 3 3
+FLAGP 81 1024 8352 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 81 1024 8352 131072 B 23 l 18 ok 100
+MIN 1 17 24 4 3 3 3 3 4 4
+FLAGP 81 1024 65536 8224 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 81 1024 65536 8224 B 24 l 17 ok 100
+MIN 1 17 18 3 2 3 3 2 2 3
+FLAGP 81 1024 65536 16544 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 81 1024 65536 16544 B 24 l 17 ok 100
+MIN 1 18 18 2 3 2 3 2 4 2
+FLAGP 83 1152 65536 16416 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 83 1152 65536 16416 B 23 l 18 ok 100
+MIN 1 18 15 2 2 2 3 2 2 2
+FLAGP 83 1152 65536 33056 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 83 1152 65536 33056 B 23 l 18 ok 100
+MIN 1 18 18 2 3 2 3 2 4 2
+FLAGP 83 1152 65664 16416 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 83 1152 65664 16416 B 23 l 18 ok 100
+MIN 1 18 21 3 2 3 3 3 4 3
+FLAGP 83 1152 65664 16544 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 83 1152 65664 16544 B 23 l 18 ok 100
+FLAGP 83 1152 65830 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 83 1152 65830 131072 B 23 l 18 ok 000
+MIN 1 18 18 2 3 2 3 2 4 2
+FLAGP 145 1024 16420 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 145 1024 16420 131072 B 23 l 18 ok 100
+MIN 1 17 20 3 3 2 3 2 5 2
+FLAGP 145 1024 65536 16416 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 145 1024 65536 16416 B 23 l 17 ok 100
+MIN 1 17 16 3 2 2 3 2 2 2
+FLAGP 145 1024 65536 33056 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 145 1024 65536 33056 B 23 l 17 ok 100
+FLAGP 147 1088 65699 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 147 1088 65699 131072 B 24 l 18 ok 000
+FLAGP 150 1280 65825 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 150 1280 65825 131072 B 23 l 18 ok 000
+FLAGP 150 1280 66081 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 150 1280 66081 131072 B 23 l 18 ok 000
+FLAGP 273 1152 65825 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 273 1152 65825 131072 B 23 l 18 ok 000
+FLAGP 278 1152 65825 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 278 1152 65825 131072 B 23 l 18 ok 000
+MIN 1 18 20 3 3 2 4 3 3 2
+FLAGP 4306 1024 8226 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 4306 1024 8226 131072 B 23 l 18 ok 100
+MIN 1 18 22 3 3 3 3 3 4 3
+FLAGP 8273 1024 8226 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 8273 1024 8226 131072 B 23 l 18 ok 100
+MIN 1 18 16 3 3 2 2 2 2 2
+FLAGP 8273 1024 16420 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 8273 1024 16420 131072 B 23 l 18 ok 100
+MIN 1 17 28 5 3 4 3 3 5 5
+FLAGP 8274 1024 65536 8224 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 8274 1024 65536 8224 B 23 l 17 ok 000
+MIN 1 17 18 3 3 2 2 3 2 3
+FLAGP 8274 1024 65536 16416 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 8274 1024 65536 16416 B 23 l 17 ok 100
+MIN 1 17 24 4 3 3 3 3 5 3
+FLAGP 8275 1024 65536 8224 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 8275 1024 65536 8224 B 23 l 17 ok 100
+MIN 1 18 22 3 3 3 3 2 5 3
+FLAGP 8275 9344 65536 8224 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 8275 9344 65536 8224 B 23 l 18 ok 100
+MIN 1 18 18 2 3 2 4 2 3 2
+FLAGP 8337 1024 16420 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 8337 1024 16420 131072 B 23 l 18 ok 100
+FLAGP 8339 1088 65697 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 8339 1088 65697 131072 B 23 l 18 ok 000
+MIN 1 18 18 2 3 2 4 2 3 2
+FLAGP 8593 1024 16420 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 8593 1024 16420 131072 B 23 l 18 ok 100
+MIN 1 17 19 5 2 2 3 3 2 2
+FLAGP 16468 1024 65536 160 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 16468 1024 65536 160 B 23 l 17 ok 100
+MIN 1 17 16 3 2 2 2 3 2 2
+FLAGP 16468 1024 65536 32928 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 16468 1024 65536 32928 B 23 l 17 ok 100
+MIN 1 18 18 3 2 3 3 2 2 3
+FLAGP 16469 17664 65536 160 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 16469 17664 65536 160 B 23 l 18 ok 100
+MIN 1 18 14 2 2 2 2 2 2 2
+FLAGP 16469 17664 65536 32928 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 16469 17664 65536 32928 B 23 l 18 ok 100
+MIN 1 18 18 2 3 2 3 2 4 2
+FLAGP 16529 1024 16420 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 16529 1024 16420 131072 B 23 l 18 ok 100
+MIN 1 18 15 2 3 2 2 2 2 2
+FLAGP 16529 1024 32808 131072 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 16529 1024 32808 131072 B 23 l 18 ok 100
+MIN 1 17 20 3 3 2 3 2 5 2
+FLAGP 16529 1024 65536 16416 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 16529 1024 65536 16416 B 23 l 17 ok 100
+FLAGP 16533 1152 65697 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 16533 1152 65697 131072 B 23 l 18 ok 000
+FLAGP 16533 1280 65697 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 16533 1280 65697 131072 B 23 l 18 ok 000
+FLAGP 16535 1088 65699 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 16535 1088 65699 131072 B 23 l 18 ok 000
+FLAGP 16661 1152 65825 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 16661 1152 65825 131072 B 23 l 18 ok 000
+MIN 1 17 16 3 2 2 3 2 2 2
+FLAGP 32913 1024 65536 288 u 1 checks 7 failed 0 relaxed 0 pointpasses 1 flagpasses 1
+T 32913 1024 65536 288 B 23 l 17 ok 100
+FLAGP 33049 1152 65825 131072 u 1 checks 0 failed 0 relaxed 0 pointpasses 0 flagpasses 0
+T 33049 1152 65825 131072 B 23 l 18 ok 000
+u1-only summary 47 27
+0 17 1 0 : 1
+0 17 1 1 : 10
+0 18 1 1 : 17
+0 18 3 0 : 16
+0 18 6 0 : 1
+0 18 7 0 : 2

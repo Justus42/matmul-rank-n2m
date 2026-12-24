@@ -11912,3 +11912,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-sechzehner.txt`.
 - **Neuer Auftrag:** `codex-14-8-siebener`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhunderteinundsiebzigster Teil: Sechzehner-Satz weiter mit Opus, Flaggenpilot
+
+- **Entscheidung von Justus:** Der Sechzehner-Satz wird weiterverfolgt. Forschungsaufträge gehen zuerst an Opus, Fable erst, wenn Opus nicht weiterkommt.
+- **Abgelegt (Upload, Dot):** `chatgpt-sechzehner-flaggenpilot.md` mit Prüfer. Neu sind der Dreipunkt-Gruppenpreis P3 je Flagge und die Bilanz 4D_G + 3e_tot ≥ 24k. Bei 14.8 im Sechserraum gibt es keinen zusätzlichen Ausschluss.
+- **Neue Aufträge an Opus 5.5:**
+  - `opus-sechzehner-keimpaare`: Satz G auf m = 14 und 15.
+  - `opus-sechzehner-schlupf`: Punktdirektheit und Schlupf bei k = 1.
+  - `opus-14-8-siebener`: ersetzt `codex-14-8-siebener`, weil Codex im Nutzungslimit ist.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
