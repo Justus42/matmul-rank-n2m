@@ -1,6 +1,6 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Auftrag an Claude Code (Opus 5.5, Effort high): Sechzehner-Satz, straffe Verfahren mit einem Defekt bei m = 13, 14, 15
+# Auftrag an Claude Code (Opus 5.5, Effort high): Sechzehner-Satz, straffe Verfahren mit einem Defekt und einer einzigen Relation
 
 Repo: github.com/Justus42/matmul-rank-n2m, Zweig `main`. Lies zuerst `CLAUDE.md`, dann `versuche/V-SZ-sechzehner-satz.md` und `versuche/V-SS-sechzehner-schlupf.md`.
 
