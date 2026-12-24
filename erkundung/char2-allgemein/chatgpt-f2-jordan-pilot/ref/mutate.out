@@ -1,0 +1,10 @@
+architecture canonical exit 0 same original stdout True
+architecture no F3 exit 0 same original stdout True
+architecture no K stage exit 0 same original stdout False
+architecture weak K+ stage exit 1 same original stdout False
+architecture strict Q0 exit 1 same original stdout False
+m19-image canonical exit 0 same original stdout True exclusion banner True
+m19-image erase lift exit 0 same original stdout False exclusion banner True
+m19-image omit mixed coefficient exit 1 same original stdout False exclusion banner False
+ diagnostic COUNTEREXAMPLE 0 3 12; 640 130 133
+m19-image omit seventh normal exit 0 same original stdout False exclusion banner True

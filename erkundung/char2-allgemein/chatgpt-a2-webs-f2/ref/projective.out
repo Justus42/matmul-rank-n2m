@@ -1,0 +1,6 @@
+F4 projective gauge 2 {'eligible': 162, 'common scalar': 126, 'third collinear': 126, 'third independent': 126, 'varying': 36}
+F4 projective gauge 3 {'eligible': 1638, 'common scalar': 1386, 'third collinear': 1386, 'third independent': 1386, 'varying': 252}
+local rational proportionality {'inside': 378, 'nonconstant ratio': 252, 'outside': 168}
+two-point special-color filter rank2 counts [(0, 0, 42), (0, 1, 6), (1, 0, 6), (1, 1, 1)]
+normal-key counts rank2 [((0, 0, 0), 42), ((0, 1, 0), 2), ((0, 1, 1), 4), ((1, 0, 0), 2), ((1, 0, 1), 4), ((1, 1, 0), 1)]
+two-point local countermodel: rank2, both point restrictions binary up to different nonzero scalars

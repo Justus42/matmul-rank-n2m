@@ -1,0 +1,6 @@
+local decisions 229376 permitted 1792
+omit mixed coefficient mismatches 12544 first (N,Q,oracle,mutant) (1, 16, None, 0)
+erase lift mismatches 672 first (N,Q,oracle,mutant) (4, 129, 2, 0)
+wrong endpoint mismatches 512 first (N,Q,oracle,mutant) (4, 129, 2, 1)
+swap ordered endpoints correctly mismatches 0 first (N,Q,oracle,mutant) None
+omit seventh normal mismatches 256 first (N,Q,oracle,mutant) (7, 0, 0, None)

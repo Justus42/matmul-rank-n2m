@@ -1,0 +1,8 @@
+synthetic model 1 |slots| 189 dim J 8 H 3 rho 1 F 24 normal 9 NS 3
+ mutant no square Q rank 0 < 1
+ mutant square in arbitrary normalized basis: nonzero Y positions 54 of 63
+ mutant square relation coefficients: fails extension-linearity at scalar 188
+synthetic model 2 |slots| 252 dim J 16 H 6 rho 2 F 48 normal 18 NS 6
+ mutant no square Q rank 0 < 2
+ mutant square in arbitrary normalized basis: nonzero Y positions 72 of 84
+ mutant square relation coefficients: fails extension-linearity at scalar 188
