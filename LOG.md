@@ -12011,3 +12011,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - L-B `paket-fano-schutz` (#2057).
 - Nicht gegengelesen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertachtzigster Teil: gemeinsame Ω-Auswahl bei 14.8
+
+- **Aufgenommen:** #2064 (Opus, `opus-14-8-d2`).
+  - Bei h = 7 fallen beide D₂-Klassen für (2,2,1) und (2,2,2).
+  - Bei h = 6 fällt (2,2,1) ganz.
+  - Bei h = 6, (2,2,2) bleiben drei Tafeln offen: (81,1024,8226,131072), (81,1024,65536,8224), (81,1024,65536,16544). Es fehlt die Kopplung über U_r.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-8-d2.txt`.
+- **Neuer Auftrag:** `opus-14-8-kopplung`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

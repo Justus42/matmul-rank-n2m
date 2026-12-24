@@ -1,0 +1,7 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 24.12.2026, zwei Kerne, frische Arbeitskopie des Zweigs.
+
+opus-14-8-d2 (#2064): PYTHONSAFEPATH=1 sh opus-14-8-d2/run.sh (aus erkundung/char2-allgemein)
+Rückgabecode 0. „Referenzvergleich identisch.“ Laufzeit 747 s (Wandzeit 12 min 27 s).
+Der Vergleich umfasst die Gegenproben (Läufe mit -fault) und die Rohdatenprüfung der Zeugen.
