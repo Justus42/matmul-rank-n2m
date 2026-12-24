@@ -1,0 +1,180 @@
+== typen.py
+admissible frame sets: 762321, types (orbits under G): 823
+   groups 10, frames  9:    1 types,    168 frame sets
+   groups 11, frames 10:    2 types,    756 frame sets
+   groups 11, frames 11:    1 types,    252 frame sets
+   groups 11, frames 12:    1 types,     21 frame sets
+   groups 13, frames 12:    4 types,   3276 frame sets
+   groups 14, frames 13:   67 types,  56448 frame sets
+   groups 14, frames 14:   13 types,   9576 frame sets
+   groups 15, frames 14:  734 types, 691824 frame sets
+types with group rank != groups - 1: 0
+types whose own universal space has dependent classes or a non-injective R: 544
+   10.9.1   frames: 123 132 145 624 635 642 725 734 743
+            groups 10, group rank 9, lines 6, orbit 168, universal m 9, endpoint rank 17, classes 9 of 9, R injective True, group sizes [2, 2, 2, 3, 3, 3, 3, 3, 3, 3]
+   11.10.1  frames: 123 132 145 154 624 635 642 653 725 734
+            groups 11, group rank 10, lines 6, orbit 252, universal m 10, endpoint rank 19, classes 10 of 10, R injective True, group sizes [2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4]
+   11.10.2  frames: 123 132 145 154 624 635 642 725 743 752
+            groups 11, group rank 10, lines 6, orbit 504, universal m 10, endpoint rank 19, classes 10 of 10, R injective True, group sizes [2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4]
+   11.11.1  frames: 123 132 145 154 624 635 642 653 725 734 743
+            groups 11, group rank 10, lines 6, orbit 252, universal m 12, endpoint rank 22, classes 11 of 11, R injective True, group sizes [2, 2, 3, 3, 3, 3, 3, 3, 3, 4, 4]
+   11.12.1  frames: 123 132 145 154 624 635 642 653 725 734 743 752
+            groups 11, group rank 10, lines 6, orbit 21, universal m 14, endpoint rank 25, classes 12 of 12, R injective True, group sizes [3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4]
+   13.12.1  frames: 123 132 145 167 312 347 365 415 437 462 725 743
+            groups 13, group rank 12, lines 7, orbit 1008, universal m 12, endpoint rank 23, classes 12 of 12, R injective True, group sizes [2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4]
+   13.12.2  frames: 123 132 145 167 415 437 462 527 563 617 635 642
+            groups 13, group rank 12, lines 7, orbit 1008, universal m 12, endpoint rank 23, classes 12 of 12, R injective True, group sizes [2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4]
+   13.12.3  frames: 123 132 145 167 312 347 365 415 437 462 527 563
+            groups 13, group rank 12, lines 7, orbit 1008, universal m 12, endpoint rank 23, classes 12 of 12, R injective True, group sizes [2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4]
+   13.12.4  frames: 123 132 145 167 437 462 527 563 635 642 725 743
+            groups 13, group rank 12, lines 7, orbit 252, universal m 12, endpoint rank 23, classes 11 of 12, R injective True, group sizes [2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 4]
+types with ten and eleven groups equal to those of fable-sechzehner-satz/atome.py: True
+all checks passed
+== paare.py
+type representatives with at most 10 frames (F_1): 10.9.1 11.10.1 11.10.2
+admissible frame sets with at most 11 frames (F_2): 1176
+pairs (F_1, F_2) with at most 16 frames together: 631
+configurations with admissible T_3 and at most 16 merged places: 2358
+   group rank 17, merged places 15: 162
+   group rank 17, merged places 16: 189
+   group rank 18, merged places 16: 2007
+   relations of seed type 1: 6 configurations, group rank 18 to 18
+   relations of seed type 2: 2028 configurations, group rank 17 to 18
+   relations of seed type 3: 324 configurations, group rank 17 to 17
+type triples that occur: 12
+   10.9.1 + 10.9.1 + 10.9.1     324 configurations, group rank 17 to 17, merged places 15 to 16
+   10.9.1 + 10.9.1 + 11.10.1    486 configurations, group rank 18 to 18, merged places 16 to 16
+   10.9.1 + 10.9.1 + 11.10.2   1458 configurations, group rank 18 to 18, merged places 16 to 16
+   10.9.1 + 10.9.1 + 13.12.4     27 configurations, group rank 17 to 17, merged places 16 to 16
+   10.9.1 + 10.9.1 + 15.14.104     6 configurations, group rank 18 to 18, merged places 16 to 16
+   10.9.1 + 10.9.1 + 15.14.105    12 configurations, group rank 18 to 18, merged places 16 to 16
+   10.9.1 + 10.9.1 + 15.14.140     6 configurations, group rank 18 to 18, merged places 16 to 16
+   10.9.1 + 10.9.1 + 15.14.495    12 configurations, group rank 18 to 18, merged places 16 to 16
+   10.9.1 + 10.9.1 + 15.14.539    12 configurations, group rank 18 to 18, merged places 16 to 16
+   10.9.1 + 10.9.1 + 15.14.552     3 configurations, group rank 18 to 18, merged places 16 to 16
+   10.9.1 + 10.9.1 + 15.14.722     6 configurations, group rank 18 to 18, merged places 16 to 16
+   10.9.1 + 11.10.2 + 14.13.46     6 configurations, group rank 18 to 18, merged places 16 to 16
+configurations with group rank <= 17: 351
+   10.9.1 + 10.9.1 + 10.9.1 (seed type 3): group rank 17, merged places 15, universal m 13, classes independent False, R injective True: 162
+   10.9.1 + 10.9.1 + 10.9.1 (seed type 3): group rank 17, merged places 16, universal m 15, classes independent False, R injective True: 162
+   10.9.1 + 10.9.1 + 13.12.4 (seed type 2): group rank 17, merged places 16, universal m 15, classes independent False, R injective True: 27
+   certificates (merged places with class sum in the endpoint span), by size: 3: 324, 12: 12, 13: 12, 14: 3
+   example 10.9.1 + 10.9.1 + 13.12.4, 16 merged places: 154A 246A 257A 264A 356A 123B 321B 527B 541B 563B 145C 167A 167B 347A 347B 365C; certificate 154A 246A 257A 264A 356A 123B 321B 527B 541B 563B 167A 167B 347A 347B
+   example 10.9.1 + 10.9.1 + 10.9.1, 15 merged places: 145A 246A 347A 176B 275B 374B 154A 154B 167C 257A 257B 264C 356A 356B 365C; certificate 145A 275B 365C
+   example 10.9.1 + 10.9.1 + 10.9.1, 16 merged places: 145A 246A 347A 176B 275B 374B 154A 154B 167C 257A 257B 264C 356A 356B 356C 365C; certificate 145A 275B 365C
+   at most one seed: 10.9.1 + 11.10.2 + 14.13.46, group rank [18], example: 145A 154A 167A 257A 264A 365A 213B 312B 617B 642B 653B 743B 752B 246C 347C 356C
+m = 14: configurations with M <= 15 and group rank <= 16: 0
+m = 15: configurations with M <= 16 and group rank <= 17: 351, of them with independent classes and injective R: 0
+at most one relation of seed type: least group rank 18
+no configuration for m = 14 and m = 15
+== kontrolle.py
+3x2x16-r79-gf2.json: m=16 r=79 Brent=True |Omega|=17 tight=True e_tot=0 dim Lambda=2
+   relations: 9 places, type 10.9.1; 9 places, type 10.9.1; 16 places, type 11.11.1
+   merged places 17, group rank 18, 2|Omega| - group rank = 16, real values satisfy the equations: True
+   universal m 16, classes independent True, R injective True; real classes independent mod V0: True
+3x2x16-r79-gf2-codex.json: m=16 r=79 Brent=True |Omega|=17 tight=True e_tot=0 dim Lambda=2
+   relations: 9 places, type 10.9.1; 12 places, type 10.9.1; 13 places, type 14.13.55
+   merged places 17, group rank 18, 2|Omega| - group rank = 16, real values satisfy the equations: True
+   universal m 16, classes independent True, R injective True; real classes independent mod V0: True
+3x2x17-r84-gf2.json: m=17 r=84 Brent=True |Omega|=18 tight=True e_tot=0 dim Lambda=2
+   relations: 9 places, type 10.9.1; 9 places, type 10.9.1; 18 places, type 10.9.1
+   merged places 18, group rank 18, 2|Omega| - group rank = 18, real values satisfy the equations: True
+   universal m 18, classes independent True, R injective True; real classes independent mod V0: True
+3x2x18-r89-gf2.json: m=18 r=89 Brent=True |Omega|=19 tight=True e_tot=0 dim Lambda=2
+   relations: 9 places, type 10.9.1; 10 places, type 11.10.1; 19 places, type 11.12.1
+   merged places 19, group rank 19, 2|Omega| - group rank = 19, real values satisfy the equations: True
+   universal m 19, classes independent True, R injective True; real classes independent mod V0: True
+all checks passed
+== abgleich_fable.py
+   group rank <= 17, merged places 15, T_3 with 9 frames and 10 groups, type 10.9.1: 162
+   group rank <= 17, merged places 15, T_3 with 11 frames and 13 groups, type not in the list: 18
+   group rank <= 17, merged places 16, T_3 with 9 frames and 10 groups, type 10.9.1: 162
+   group rank <= 17, merged places 16, T_3 with 11 frames and 13 groups, type not in the list: 6
+   group rank <= 17, merged places 16, T_3 with 12 frames and 13 groups, type 13.12.4: 27
+group rank <= 17 by merged places: 15: 180, 16: 195
+all checks passed
+== gegen E
+mode E: group order 1008, admissible frame sets with at most 14 frames: 762321
+   groups 10, frames  9: 1 types, 168 frame sets
+   groups 11, frames 10: 2 types, 756 frame sets
+   groups 11, frames 11: 1 types, 252 frame sets
+   groups 11, frames 12: 1 types, 21 frame sets
+   groups 13, frames 12: 4 types, 3276 frame sets
+   groups 14, frames 13: 67 types, 56448 frame sets
+   groups 14, frames 14: 13 types, 9576 frame sets
+   groups 15, frames 14: 734 types, 691824 frame sets
+search without ordering: pairs (F_1, F_2) with at most 16 frames together: 270901
+configurations: 5240
+   group rank 17, merged places 15: 162
+   group rank 17, merged places 16: 234
+   group rank 18, merged places 16: 4844
+of them with the ordering of paare.py:
+   group rank 17, merged places 15: 162
+   group rank 17, merged places 16: 189
+   group rank 18, merged places 16: 2007
+   relations of seed type 1: 18 configurations, group rank 18 to 18
+   relations of seed type 2: 4898 configurations, group rank 17 to 18
+   relations of seed type 3: 324 configurations, group rank 17 to 17
+type triples that occur: 12
+   10.9.1 + 10.9.1 + 10.9.1      324 configurations, group rank 17 to 17
+   10.9.1 + 10.9.1 + 11.10.1    1296 configurations, group rank 18 to 18
+   10.9.1 + 10.9.1 + 11.10.2    3402 configurations, group rank 18 to 18
+   10.9.1 + 10.9.1 + 13.12.4      72 configurations, group rank 17 to 17
+   10.9.1 + 10.9.1 + 15.14.104     14 configurations, group rank 18 to 18
+   10.9.1 + 10.9.1 + 15.14.105     26 configurations, group rank 18 to 18
+   10.9.1 + 10.9.1 + 15.14.140     14 configurations, group rank 18 to 18
+   10.9.1 + 10.9.1 + 15.14.495     26 configurations, group rank 18 to 18
+   10.9.1 + 10.9.1 + 15.14.539     26 configurations, group rank 18 to 18
+   10.9.1 + 10.9.1 + 15.14.552      8 configurations, group rank 18 to 18
+   10.9.1 + 10.9.1 + 15.14.722     14 configurations, group rank 18 to 18
+   10.9.1 + 11.10.2 + 14.13.46     18 configurations, group rank 18 to 18
+configurations with group rank <= 17: 396, failing the universal test: 396, surviving: 0
+no configuration for m = 14 and m = 15
+== gegen relaxed
+mode relaxed: group order 1008, admissible frame sets with at most 11 frames: 250488
+   groups 10, frames  9: 1 types, 168 frame sets
+   groups 11, frames  9: 2 types, 672 frame sets
+   groups 11, frames 10: 2 types, 756 frame sets
+   groups 11, frames 11: types not counted, 252 frame sets
+   groups 12, frames  9: 5 types, 3696 frame sets
+   groups 12, frames 10: 3 types, 1680 frame sets
+   groups 13, frames 10: 22 types, 18900 frame sets
+   groups 13, frames 11: types not counted, 16884 frame sets
+   groups 14, frames 10: 21 types, 18144 frame sets
+   groups 14, frames 11: types not counted, 101808 frame sets
+   groups 15, frames 10: 14 types, 11004 frame sets
+   groups 15, frames 11: types not counted, 76524 frame sets
+search with ordering: pairs (F_1, F_2) with at most 16 frames together: 1892244
+configurations: 1382033
+   group rank 17, merged places 15: 180
+   group rank 17, merged places 16: 195
+   group rank 18, merged places 14: 63
+   group rank 18, merged places 15: 295
+   group rank 18, merged places 16: 17786
+   group rank 19, merged places 14: 619
+   group rank 19, merged places 15: 14909
+   group rank 19, merged places 16: 84089
+   group rank 20, merged places 14: 152
+   group rank 20, merged places 15: 10964
+   group rank 20, merged places 16: 143867
+   group rank 21, merged places 14: 34
+   group rank 21, merged places 15: 16896
+   group rank 21, merged places 16: 211063
+   group rank 22, merged places 14: 5
+   group rank 22, merged places 15: 10198
+   group rank 22, merged places 16: 285136
+   group rank 23, merged places 15: 16963
+   group rank 23, merged places 16: 260641
+   group rank 24, merged places 15: 11333
+   group rank 24, merged places 16: 164465
+   group rank 25, merged places 15: 3216
+   group rank 25, merged places 16: 90985
+   group rank 26, merged places 16: 34091
+   group rank 27, merged places 16: 3888
+   relations of seed type 0: 1196952 configurations, group rank 18 to 27
+   relations of seed type 1: 166973 configurations, group rank 18 to 23
+   relations of seed type 2: 17784 configurations, group rank 17 to 18
+   relations of seed type 3: 324 configurations, group rank 17 to 17
+type triples that occur: 516
+configurations with group rank <= 17: 375, failing the universal test: 375, surviving: 0
+no configuration for m = 14 and m = 15
