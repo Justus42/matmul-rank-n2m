@@ -11986,3 +11986,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Umvergeben:** `chatgpt-m15-theta-vier` bearbeitet Opus statt Dot.
 - **Noch nicht aufgenommen:** #2056 (Opus, `opus-vh-ersparnis-eins`) und die Lean-Pakete.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertachtundsiebzigster Teil: Ergänzungslemma bei 14.3, (V-h) reduziert
+
+- **Aufgenommen:** #2061 (Opus, `opus-14-3-h3`).
+  - Ein neues Ergänzungslemma schließt bei H3a κ_out ≤ 9 aus, in (9, 14) und (8, 15), bis auf den Unterfall ε = 1.
+  - H3b „voll c₀ / billig d“ fällt mit der Kopplung von H2 (a).
+  - Offen: H3a mit κ_out ≥ 10 oder ε = 1, H3b „billig / billig“, H4, H2 (b), H5, H6.
+- **Aufgenommen:** #2056 (Opus, `opus-vh-ersparnis-eins`). (V-h) ist nicht gezeigt, und kein Profil fällt. Opus führt (V-h) auf zwei Vermutungen (λ = 0, τ = 0) und eine Defektbedingung zurück. Kein Testverfahren liegt in der Zielklasse.
+- Beides ist nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-h3-vh.txt`.
+- **Zurück, nicht hier gemergt:** #2060 (Workflow für die F₂-Lean-Pakete). Den Merge macht Justus.
+- **Neuer Auftrag:** `opus-14-3-acht`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
