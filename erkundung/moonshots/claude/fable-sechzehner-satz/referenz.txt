@@ -1,0 +1,94 @@
+== atome.py
+points per colour (3, 3, 3), at least 6 frames: 2450 point triples, types up to symmetry: 1
+   frames: 123 132 145 635 642 725 743
+   |T|=7 groups=9 group rank=8 (S)=False | universal space: m=6, endpoint ranks [4, 4, 4] (sum 12, total 12), classes 6 of 7, R injective=True | group sizes [2, 2, 2, 2, 2, 2, 3, 3, 3]
+points per colour (3, 3, 4), at least 6 frames: 2450 point triples, types up to symmetry: 1
+   frames: 123 132 145 624 635 642 725 734 743
+   |T|=9 groups=10 group rank=9 (S)=True | universal space: m=9, endpoint ranks [6, 6, 5] (sum 17, total 17), classes 9 of 9, R injective=True | group sizes [2, 2, 2, 3, 3, 3, 3, 3, 3, 3]
+points per colour (3, 4, 4), at least 10 frames: 2450 point triples, types up to symmetry: 4
+   frames: 123 132 145 154 624 635 642 653 725 734
+   |T|=10 groups=11 group rank=10 (S)=True | universal space: m=10, endpoint ranks [7, 6, 6] (sum 19, total 19), classes 10 of 10, R injective=True | group sizes [2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4]
+   frames: 123 132 145 154 624 635 642 725 743 752
+   |T|=10 groups=11 group rank=10 (S)=True | universal space: m=10, endpoint ranks [7, 6, 6] (sum 19, total 19), classes 10 of 10, R injective=True | group sizes [2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4]
+   frames: 123 132 145 154 624 635 642 653 725 734 743
+   |T|=11 groups=11 group rank=10 (S)=True | universal space: m=12, endpoint ranks [8, 7, 7] (sum 22, total 22), classes 11 of 11, R injective=True | group sizes [2, 2, 3, 3, 3, 3, 3, 3, 3, 4, 4]
+   frames: 123 132 145 154 624 635 642 653 725 734 743 752
+   |T|=12 groups=11 group rank=10 (S)=True | universal space: m=14, endpoint ranks [9, 8, 8] (sum 25, total 25), classes 12 of 12, R injective=True | group sizes [3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4]
+all checks passed
+== keimpaare.py
+frame sets of seed type: 168
+configurations with admissible third relation (at least ten groups): 473978
+block count minus two (group rank if only two relations): 17: 456, 18: 473522
+configurations with block count minus two <= 17: 456
+   group rank 17, merged places 15, universal m 13, classes independent False, R injective True: 180
+   group rank 17, merged places 16, universal m 15, classes independent False, R injective True: 195
+   group rank 17, merged places 17, universal m 17, classes independent False, R injective True: 72
+   group rank 17, merged places 18, universal m 19, classes independent False, R injective True: 9
+configurations with group rank <= 17, independent classes and injective R: 0
+all checks passed
+== straff.py
+3x2x16-r79-gf2.json: m=16 r=79 k=1 Brent=True |Omega|=17 dim D_c=[11, 11, 9] dim V0=31 tight=True
+   syzygies 17 (nu of rank 17), transporters n=5, Koszul code 15, h*=2, dim(Y+K)=15
+   Lambda: dim 2, weights [9, 9, 16], Lambda perp K: True, h* >= dim Lambda: True
+   right span of Omega 16 (l=0), sum of point spaces 31, Omega endpoint ranks [11, 11, 9] (e_tot=0), group rank 18, 2|Omega| - group rank = 16
+   relations: (16 places, 11 frames, 11 groups, group rank 10, seed type False); (9 places, 9 frames, 10 groups, group rank 9, seed type True); (9 places, 9 frames, 10 groups, group rank 9, seed type True)
+3x2x16-r79-gf2-codex.json: m=16 r=79 k=1 Brent=True |Omega|=17 dim D_c=[11, 10, 10] dim V0=31 tight=True
+   syzygies 17 (nu of rank 17), transporters n=5, Koszul code 15, h*=2, dim(Y+K)=15
+   Lambda: dim 2, weights [9, 12, 13], Lambda perp K: True, h* >= dim Lambda: True
+   right span of Omega 16 (l=0), sum of point spaces 31, Omega endpoint ranks [11, 10, 10] (e_tot=0), group rank 18, 2|Omega| - group rank = 16
+   relations: (12 places, 9 frames, 10 groups, group rank 9, seed type True); (13 places, 13 frames, 14 groups, group rank 13, seed type False); (9 places, 9 frames, 10 groups, group rank 9, seed type True)
+3x2x17-r84-gf2.json: m=17 r=84 k=1 Brent=True |Omega|=18 dim D_c=[12, 11, 10] dim V0=33 tight=True
+   syzygies 18 (nu of rank 18), transporters n=5, Koszul code 15, h*=3, dim(Y+K)=15
+   Lambda: dim 2, weights [9, 9, 18], Lambda perp K: True, h* >= dim Lambda: True
+   right span of Omega 17 (l=0), sum of point spaces 33, Omega endpoint ranks [12, 11, 10] (e_tot=0), group rank 18, 2|Omega| - group rank = 18
+   relations: (18 places, 9 frames, 10 groups, group rank 9, seed type True); (9 places, 9 frames, 10 groups, group rank 9, seed type True); (9 places, 9 frames, 10 groups, group rank 9, seed type True)
+3x2x18-r89-gf2.json: m=18 r=89 k=1 Brent=True |Omega|=19 dim D_c=[13, 11, 11] dim V0=35 tight=True
+   syzygies 19 (nu of rank 19), transporters n=5, Koszul code 15, h*=4, dim(Y+K)=16
+   Lambda: dim 2, weights [9, 10, 19], Lambda perp K: True, h* >= dim Lambda: True
+   right span of Omega 18 (l=0), sum of point spaces 35, Omega endpoint ranks [13, 11, 11] (e_tot=0), group rank 19, 2|Omega| - group rank = 19
+   relations: (10 places, 10 frames, 11 groups, group rank 10, seed type False); (19 places, 12 frames, 11 groups, group rank 10, seed type False); (9 places, 9 frames, 10 groups, group rank 9, seed type True)
+3x2x5-r25-hk71.json: m=5 r=25 k=0 Brent=True |Omega|=5 dim D_c=[3, 3, 4] dim V0=10 tight=True
+   syzygies 5 (nu of rank 5), transporters n=1, Koszul code 3, h*=2, dim(Y+K)=4
+   Lambda: dim 0, weights [], Lambda perp K: True, h* >= dim Lambda: True
+   right span of Omega 5 (l=0), sum of point spaces 10, Omega endpoint ranks [3, 3, 4] (e_tot=0), group rank 0, 2|Omega| - group rank = 10
+3x2x6-r30-hk71.json: m=6 r=30 k=0 Brent=True |Omega|=6 dim D_c=[4, 4, 4] dim V0=12 tight=True
+   syzygies 6 (nu of rank 6), transporters n=2, Koszul code 6, h*=0, dim(Y+K)=6
+   Lambda: dim 0, weights [], Lambda perp K: True, h* >= dim Lambda: True
+   right span of Omega 6 (l=0), sum of point spaces 12, Omega endpoint ranks [4, 4, 4] (e_tot=0), group rank 0, 2|Omega| - group rank = 12
+3x2x7-r35-hk71.json: m=7 r=35 k=0 Brent=True |Omega|=7 dim D_c=[4, 4, 6] dim V0=14 tight=True
+   syzygies 7 (nu of rank 7), transporters n=1, Koszul code 3, h*=4, dim(Y+K)=4
+   Lambda: dim 0, weights [], Lambda perp K: True, h* >= dim Lambda: True
+   right span of Omega 7 (l=0), sum of point spaces 14, Omega endpoint ranks [4, 4, 6] (e_tot=0), group rank 0, 2|Omega| - group rank = 14
+3x2x8-r40-hk71.json: m=8 r=40 k=0 Brent=True |Omega|=8 dim D_c=[4, 4, 8] dim V0=16 tight=True
+   syzygies 8 (nu of rank 8), transporters n=1, Koszul code 3, h*=5, dim(Y+K)=4
+   Lambda: dim 0, weights [], Lambda perp K: True, h* >= dim Lambda: True
+   right span of Omega 8 (l=0), sum of point spaces 16, Omega endpoint ranks [4, 4, 8] (e_tot=0), group rank 0, 2|Omega| - group rank = 16
+all checks passed
+== flaggen.py
+3x2x16-r79-gf2.json: k=1, flags 168, sum of the three dimensions between 2 and 6, lemma holds: True
+3x2x16-r79-gf2-codex.json: k=1, flags 168, sum of the three dimensions between 2 and 6, lemma holds: True
+3x2x17-r84-gf2.json: k=1, flags 168, sum of the three dimensions between 2 and 6, lemma holds: True
+3x2x18-r89-gf2.json: k=1, flags 168, sum of the three dimensions between 2 and 6, lemma holds: True
+3x2x5-r25-hk71.json: k=0, flags 168, sum of the three dimensions between 0 and 2, lemma holds: True
+3x2x6-r30-hk71.json: k=0, flags 168, sum of the three dimensions between 0 and 2, lemma holds: True
+3x2x7-r35-hk71.json: k=0, flags 168, sum of the three dimensions between 0 and 3, lemma holds: True
+3x2x8-r40-hk71.json: k=0, flags 168, sum of the three dimensions between 0 and 3, lemma holds: True
+all checks passed
+== zweiter_rahmen.py
+3x2x16-r79-gf2.json seed 1: k=1 dim W'=2, rank of weights on Omega=2, weights are pointwise relations: True, defined over F_2: True
+3x2x16-r79-gf2.json seed 2: k=1 dim W'=2, rank of weights on Omega=2, weights are pointwise relations: True, defined over F_2: True
+3x2x16-r79-gf2-codex.json seed 1: k=1 dim W'=2, rank of weights on Omega=2, weights are pointwise relations: True, defined over F_2: True
+3x2x16-r79-gf2-codex.json seed 2: k=1 dim W'=2, rank of weights on Omega=2, weights are pointwise relations: True, defined over F_2: True
+3x2x17-r84-gf2.json seed 1: k=1 dim W'=2, rank of weights on Omega=2, weights are pointwise relations: True, defined over F_2: True
+3x2x17-r84-gf2.json seed 2: k=1 dim W'=2, rank of weights on Omega=2, weights are pointwise relations: True, defined over F_2: True
+3x2x18-r89-gf2.json seed 1: k=1 dim W'=2, rank of weights on Omega=2, weights are pointwise relations: True, defined over F_2: True
+3x2x18-r89-gf2.json seed 2: k=1 dim W'=2, rank of weights on Omega=2, weights are pointwise relations: True, defined over F_2: True
+3x2x5-r25-hk71.json seed 1: k=0 dim W'=0, rank of weights on Omega=0, weights are pointwise relations: True, defined over F_2: True
+3x2x5-r25-hk71.json seed 2: k=0 dim W'=0, rank of weights on Omega=0, weights are pointwise relations: True, defined over F_2: True
+3x2x6-r30-hk71.json seed 1: k=0 dim W'=0, rank of weights on Omega=0, weights are pointwise relations: True, defined over F_2: True
+3x2x6-r30-hk71.json seed 2: k=0 dim W'=0, rank of weights on Omega=0, weights are pointwise relations: True, defined over F_2: True
+3x2x7-r35-hk71.json seed 1: k=0 dim W'=0, rank of weights on Omega=0, weights are pointwise relations: True, defined over F_2: True
+3x2x7-r35-hk71.json seed 2: k=0 dim W'=0, rank of weights on Omega=0, weights are pointwise relations: True, defined over F_2: True
+3x2x8-r40-hk71.json seed 1: k=0 dim W'=0, rank of weights on Omega=0, weights are pointwise relations: True, defined over F_2: True
+3x2x8-r40-hk71.json seed 2: k=0 dim W'=0, rank of weights on Omega=0, weights are pointwise relations: True, defined over F_2: True
+all checks passed
