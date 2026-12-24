@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **970.**, der nächste der **971.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **971.**, der nächste der **972.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -490,3 +490,7 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - **14.8:** Codex (#2034) und Dot (A₂-Netze) kommen unabhängig zu denselben Normalformen. Neu abgelegt ist `codex-14-8-siebener`.
   - **Dots Jordan-Pilot:** Er gehört in die Lean-Aufträge, als Schutzmodul zu Lemma F und NS und als Gegenproben für Programme.
   - LOG-Teil 970, nächster der 971.
+- **24.12., 08:00:** Justus will den Sechzehner-Satz nicht aufgeben. Forschung geht zuerst an Opus. Codex ist im Nutzungslimit.
+  - **Drei parallele Opus-Aufträge:** `opus-sechzehner-keimpaare` (straff und punktdirekt, m = 14 und 15), `opus-sechzehner-schlupf` (k = 1 ohne Straffheit und Punktdirektheit) und `opus-14-8-siebener`.
+  - Dots Flaggenpilot ist abgelegt.
+  - LOG-Teil 971, nächster der 972.

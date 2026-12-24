@@ -1,0 +1,152 @@
+FLAG 17 1152 65825 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 17 1152 65825 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 17 1152 65825 131072 B 23 Y 23 l 18 ok 010
+FLAG 17 1152 65830 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 17 1152 65830 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 18 minP 9
+T 17 1152 65830 131072 B 23 Y 23 l 18 ok 010
+FLAG 17 1280 66082 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 17 1280 66082 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+T 17 1280 66082 131072 B 23 Y 23 l 18 ok 010
+FLAG 19 17825 67718 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 19 17825 67718 131072 u 2 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+T 19 17825 67718 131072 B 23 Y 23 l 18 ok 000
+FLAG 20 17825 67713 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 20 17825 67713 131072 u 2 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+T 20 17825 67713 131072 B 23 Y 23 l 18 ok 000
+FLAG 21 1152 65825 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 21 1152 65825 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 21 1152 65825 131072 B 23 Y 23 l 18 ok 010
+FLAG 27 34593 67842 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 27 34593 67842 131072 u 2 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+T 27 34593 67842 131072 B 23 Y 23 l 18 ok 000
+FLAG 81 1024 8226 131072 u 1 rta 18 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+FLAG 81 1024 8226 131072 u 2 rta 18 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 81 1024 8226 131072 B 24 Y 24 l 18 ok 110
+FLAG 81 1024 8352 131072 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 18 minP 7
+FLAG 81 1024 8352 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 18 minP 7
+T 81 1024 8352 131072 B 23 Y 23 l 18 ok 110
+FLAG 81 1024 65536 8224 u 1 rta 18 fullpasses 1 raw 1 augmented 1 projected 1 minA 18 minP 7
+FLAG 81 1024 65536 8224 u 2 rta 18 fullpasses 1 raw 1 augmented 1 projected 1 minA 18 minP 7
+T 81 1024 65536 8224 B 24 Y 24 l 17 ok 110
+FLAG 81 1024 65536 16544 u 1 rta 18 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 7
+FLAG 81 1024 65536 16544 u 2 rta 18 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 7
+T 81 1024 65536 16544 B 24 Y 24 l 17 ok 110
+FLAG 83 1152 65536 16416 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 9
+FLAG 83 1152 65536 16416 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 9
+T 83 1152 65536 16416 B 23 Y 23 l 18 ok 110
+FLAG 83 1152 65536 33056 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+FLAG 83 1152 65536 33056 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+T 83 1152 65536 33056 B 23 Y 23 l 18 ok 110
+FLAG 83 1152 65664 16416 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+FLAG 83 1152 65664 16416 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+T 83 1152 65664 16416 B 23 Y 23 l 18 ok 110
+FLAG 83 1152 65664 16544 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+FLAG 83 1152 65664 16544 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+T 83 1152 65664 16544 B 23 Y 23 l 18 ok 110
+FLAG 83 1152 65830 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 83 1152 65830 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 10
+T 83 1152 65830 131072 B 23 Y 23 l 18 ok 010
+FLAG 145 1024 16420 131072 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 9
+FLAG 145 1024 16420 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 9
+T 145 1024 16420 131072 B 23 Y 23 l 18 ok 110
+FLAG 145 1024 65536 16416 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+FLAG 145 1024 65536 16416 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 145 1024 65536 16416 B 23 Y 23 l 17 ok 110
+FLAG 145 1024 65536 33056 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 10
+FLAG 145 1024 65536 33056 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 10
+T 145 1024 65536 33056 B 23 Y 23 l 17 ok 110
+FLAG 147 1088 65699 131072 u 1 rta 18 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 147 1088 65699 131072 u 2 rta 18 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 147 1088 65699 131072 B 24 Y 24 l 18 ok 010
+FLAG 150 1280 65825 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 150 1280 65825 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+T 150 1280 65825 131072 B 23 Y 23 l 18 ok 010
+FLAG 150 1280 66081 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 150 1280 66081 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 22 minP 12
+T 150 1280 66081 131072 B 23 Y 23 l 18 ok 010
+FLAG 273 1152 65825 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 273 1152 65825 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 273 1152 65825 131072 B 23 Y 23 l 18 ok 010
+FLAG 278 1152 65825 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 278 1152 65825 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+T 278 1152 65825 131072 B 23 Y 23 l 18 ok 010
+FLAG 4306 1024 8226 131072 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+FLAG 4306 1024 8226 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 4306 1024 8226 131072 B 23 Y 23 l 18 ok 110
+FLAG 8273 1024 8226 131072 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+FLAG 8273 1024 8226 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 8273 1024 8226 131072 B 23 Y 23 l 18 ok 110
+FLAG 8273 1024 16420 131072 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+FLAG 8273 1024 16420 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 8273 1024 16420 131072 B 23 Y 23 l 18 ok 110
+FLAG 8274 1024 65536 8224 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 18 minP 8
+FLAG 8274 1024 65536 8224 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 18 minP 8
+T 8274 1024 65536 8224 B 23 Y 23 l 17 ok 110
+FLAG 8274 1024 65536 16416 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+FLAG 8274 1024 65536 16416 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+T 8274 1024 65536 16416 B 23 Y 23 l 17 ok 110
+FLAG 8275 1024 65536 8224 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+FLAG 8275 1024 65536 8224 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 8275 1024 65536 8224 B 23 Y 23 l 17 ok 110
+FLAG 8275 9344 65536 8224 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+FLAG 8275 9344 65536 8224 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 8275 9344 65536 8224 B 23 Y 23 l 18 ok 110
+FLAG 8337 1024 16420 131072 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+FLAG 8337 1024 16420 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+T 8337 1024 16420 131072 B 23 Y 23 l 18 ok 110
+FLAG 8339 1088 65697 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 8339 1088 65697 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 17 minP 7
+T 8339 1088 65697 131072 B 23 Y 23 l 18 ok 010
+FLAG 8593 1024 16420 131072 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+FLAG 8593 1024 16420 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 8593 1024 16420 131072 B 23 Y 23 l 18 ok 110
+FLAG 16468 1024 65536 160 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+FLAG 16468 1024 65536 160 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 10
+T 16468 1024 65536 160 B 23 Y 23 l 17 ok 110
+FLAG 16468 1024 65536 32928 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 22 minP 11
+FLAG 16468 1024 65536 32928 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 22 minP 11
+T 16468 1024 65536 32928 B 23 Y 23 l 17 ok 110
+FLAG 16469 17664 65536 160 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 10
+FLAG 16469 17664 65536 160 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 10
+T 16469 17664 65536 160 B 23 Y 23 l 18 ok 110
+FLAG 16469 17664 65536 32928 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 22 minP 12
+FLAG 16469 17664 65536 32928 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 22 minP 12
+T 16469 17664 65536 32928 B 23 Y 23 l 18 ok 110
+FLAG 16529 1024 16420 131072 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 9
+FLAG 16529 1024 16420 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 20 minP 9
+T 16529 1024 16420 131072 B 23 Y 23 l 18 ok 110
+FLAG 16529 1024 32808 131072 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+FLAG 16529 1024 32808 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+T 16529 1024 32808 131072 B 23 Y 23 l 18 ok 110
+FLAG 16529 1024 65536 16416 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 10
+FLAG 16529 1024 65536 16416 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 10
+T 16529 1024 65536 16416 B 23 Y 23 l 17 ok 110
+FLAG 16533 1152 65697 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 16533 1152 65697 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 10
+T 16533 1152 65697 131072 B 23 Y 23 l 18 ok 010
+FLAG 16533 1280 65697 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 16533 1280 65697 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 17 minP 7
+T 16533 1280 65697 131072 B 23 Y 23 l 18 ok 010
+FLAG 16535 1088 65699 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 16535 1088 65699 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 10
+T 16535 1088 65699 131072 B 23 Y 23 l 18 ok 010
+FLAG 16661 1152 65825 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 16661 1152 65825 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 19 minP 9
+T 16661 1152 65825 131072 B 23 Y 23 l 18 ok 010
+FLAG 32913 1024 65536 288 u 1 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+FLAG 32913 1024 65536 288 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+T 32913 1024 65536 288 B 23 Y 23 l 17 ok 110
+FLAG 33049 1152 65825 131072 u 1 rta 19 fullpasses 0 raw 0 augmented 0 projected 0 minA 999 minP 999
+FLAG 33049 1152 65825 131072 u 2 rta 19 fullpasses 1 raw 1 augmented 1 projected 1 minA 21 minP 11
+T 33049 1152 65825 131072 B 23 Y 23 l 18 ok 010
+summary 47 28 44 0
+0 17 1 1 : 11
+0 18 1 1 : 17
+0 18 3 0 : 16
+0 18 6 0 : 1
+0 18 7 0 : 2
+1 17 1 1 : 11
+1 18 1 1 : 17
+1 18 3 1 : 16
+1 18 6 0 : 1
+1 18 7 0 : 2
