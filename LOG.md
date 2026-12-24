@@ -11999,3 +11999,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Zurück, nicht hier gemergt:** #2060 (Workflow für die F₂-Lean-Pakete). Den Merge macht Justus.
 - **Neuer Auftrag:** `opus-14-3-acht`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertneunundsiebzigster Teil: fünf F₂-Lean-Pakete aufgenommen
+
+- **Prüfläufe:** Der neue Workflow `erkundung-f2-pakete.yml` (#2060) lief über `workflow_dispatch` je einmal für #2051, #2052, #2054, #2055 und #2057 (Läufe 51671644047, 51671646791, 51671649496, 51671651904, 51671654372). Jedes Paket wurde wirklich gebaut, ohne `sorry`, nur mit den Standardachsen. Die übrigen Matrixeinträge waren wie vorgesehen übersprungen.
+- **Aufgenommen:** die Startpakete aus dem Lean-Plan:
+  - L-E `paket-sk` (#2051);
+  - L-C `paket-f2-arith` (#2052);
+  - L-D `paket-a12` (#2054);
+  - L-A `paket-f2-induktion` (#2055);
+  - L-B `paket-fano-schutz` (#2057).
+- Nicht gegengelesen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

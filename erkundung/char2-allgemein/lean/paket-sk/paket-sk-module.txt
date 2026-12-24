@@ -1,0 +1,16 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für das Paket paket-sk (Auftrag opus-lean-sk, Plan L-E).
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Die ersten sechs Zeilen sind unveränderte Dateien vorhandener Pakete (paket-e11,
+# paket-lemma-f, paket-kubik, paket-f2-rest); neu ist nur die letzte.
+# Auftrag: erkundung/lean-machbarkeit/auftrag-opus-lean-sk.md.
+# Bericht: erkundung/char2-allgemein/lean/paket-sk/bericht.md.
+
+char2-allgemein/lean/paket-e11/MovingSpaces.lean
+char2-allgemein/lean/paket-lemma-f/BinaryLemmaF.lean
+char2-allgemein/lean/paket-lemma-f/BinaryFrameBridge.lean
+char2-allgemein/lean/paket-lemma-f/BinaryZeroD.lean
+char2-allgemein/lean/paket-kubik/BinaryKubik.lean
+char2-allgemein/lean/paket-f2-rest/BinaryRestProfiles.lean
+char2-allgemein/lean/paket-sk/SKBound.lean

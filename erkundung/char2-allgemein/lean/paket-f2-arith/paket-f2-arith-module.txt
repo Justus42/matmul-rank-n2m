@@ -1,0 +1,9 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste im Format von erkundung/steigung-150-31/lean/paket-a9-module.txt.
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Die Datei importiert nur Mathlib; es gibt keine Abhängigkeiten aus anderen Paketen.
+# Auftrag: erkundung/lean-machbarkeit/auftrag-opus-lean-f2-arith.md (L-C, J1′).
+# Bericht: erkundung/char2-allgemein/lean/paket-f2-arith/bericht.md.
+
+char2-allgemein/lean/paket-f2-arith/F2DefectArith.lean

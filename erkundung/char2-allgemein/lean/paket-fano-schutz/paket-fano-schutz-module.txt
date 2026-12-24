@@ -1,0 +1,15 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste im Format von erkundung/steigung-150-31/lean/paket-a9-module.txt.
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung, die Abhängigkeiten zuerst.
+# Jede Datei wird als lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Die ersten vier Zeilen sind die unveränderten Dateien aus paket-a10 (dieselbe Liste wie
+# paket-a10-module.txt).
+# Auftrag: erkundung/lean-machbarkeit/auftrag-opus-lean-fano-schutz.md (L-B aus
+# erkundung/lean-machbarkeit/opus-f2-lean-plan-zwei.md §6).
+# Bericht: erkundung/char2-allgemein/lean/paket-fano-schutz/bericht.md.
+
+char2-allgemein/lean/paket-a10/A10Fano.lean
+char2-allgemein/lean/paket-a10/A10Tail.lean
+char2-allgemein/lean/paket-a10/A10Lower.lean
+char2-allgemein/lean/paket-a10/A10Dict.lean
+char2-allgemein/lean/paket-fano-schutz/FanoGuard.lean

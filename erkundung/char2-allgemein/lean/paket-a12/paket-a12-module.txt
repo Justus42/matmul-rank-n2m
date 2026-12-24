@@ -1,0 +1,32 @@
+# Außerhalb der Stufen, ungeprüft, kein Status.
+# Bauliste für paket-a12 im Format von erkundung/steigung-150-31/lean/paket-a9-module.txt.
+# Je Zeile ein Quellpfad unter erkundung/, in Bauordnung. Jede Datei wird als
+# lean/YangBounds/<Dateiname> kopiert und als YangBounds.<Name> gebaut.
+# Die ersten zweiundzwanzig Zeilen sind unveränderte Dateien, dieselbe Liste wie paket-m11-rest
+# (erkundung/char2-allgemein/lean/paket-m11-rest-module.txt). Neu ist nur die letzte Zeile.
+# Auftrag: erkundung/lean-machbarkeit/auftrag-opus-lean-a12.md (L-D aus opus-f2-lean-plan-zwei.md §6).
+# Bericht: erkundung/char2-allgemein/lean/paket-a12/bericht.md.
+
+char2-allgemein/lean/paket-lemma-f/BinaryLemmaF.lean
+char2-allgemein/lean/paket-lemma-f/BinaryFrameBridge.lean
+char2-allgemein/lean/paket-lemma-f/BinaryZeroD.lean
+char2-allgemein/lean/paket-kubik/BinaryKubik.lean
+char2-allgemein/lean/paket-f2-rest/BinaryRestProfiles.lean
+char2-allgemein/lean/paket-a10/A10Fano.lean
+char2-allgemein/lean/paket-a10/A10Tail.lean
+char2-allgemein/lean/paket-a10/A10Lower.lean
+char2-allgemein/lean/paket-a10/A10Dict.lean
+char2-allgemein/lean/paket-m11/M11Reduce.lean
+char2-allgemein/lean/paket-m11/M11Tail.lean
+char2-allgemein/lean/paket-m11/M11Eight.lean
+char2-allgemein/lean/paket-m11/M11Dict.lean
+char2-allgemein/lean/paket-rahmenbruecke/RBCount.lean
+char2-allgemein/lean/paket-rahmenbruecke/RBFrame.lean
+char2-allgemein/lean/paket-rahmenbruecke/RBBridge.lean
+char2-allgemein/lean/paket-k5-k7/K7Lines.lean
+char2-allgemein/lean/paket-k5-k7/K5Restrict.lean
+char2-allgemein/lean/paket-k6-k7/K6Direct.lean
+char2-allgemein/lean/paket-k6-k7/K7Rel.lean
+char2-allgemein/lean/paket-m11-rest/M11Defect.lean
+char2-allgemein/lean/paket-m11-rest/M11Rest.lean
+char2-allgemein/lean/paket-a12/A12Rest.lean
