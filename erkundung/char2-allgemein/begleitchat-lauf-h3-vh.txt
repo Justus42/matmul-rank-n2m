@@ -1,0 +1,13 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 24.12.2026, zwei Kerne, frische Arbeitskopien der Zweige.
+
+1. opus-14-3-h3 (#2061): env -u PIP_TARGET JOBS=2 PYTHONSAFEPATH=1 sh run.sh
+   Rückgabecode 0, Wandzeit 3 min 46 s, python-sat 1.9.dev27 in der venv des Skripts.
+   block 1: h3a.py reproduced; counter-checks --kosten-eins, --nur-spannen detected
+   block 2: encoding test of kopplung.py reproduced (40 cases, 0 mismatches)
+   block 3: H3b row voll c0 / billig d (= H2 row (a) up to colour permutation): all 14 classes UNSAT
+   block 4: control (8,8,8) SAT, model verified; counter-check detected
+
+2. opus-vh-ersparnis-eins (#2056): PYTHONSAFEPATH=1 sh run.sh
+   Rückgabecode 0, Wandzeit 24 s. „run.sh: output equals referenz.txt“ (pruefung.py und gegenproben.py).
