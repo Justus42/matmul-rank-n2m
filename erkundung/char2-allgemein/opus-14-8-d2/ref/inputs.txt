@@ -1,0 +1,6 @@
+models.txt SAME as opus-14-8-siebener/ref/models.txt
+h6-orbits.tsv cksum 818475169 1435
+1881070475 4808752 ytables-same-7-7.txt SAME as opus-14-8-siebener/ref/ytables.cksum
+387048586 804912 ytables-diff-3-5.txt SAME as opus-14-8-siebener/ref/ytables.cksum
+1253097500 517456 ytables-diff-3-7.txt SAME as opus-14-8-siebener/ref/ytables.cksum
+h6inst.txt cksum 2466160314 6608011
