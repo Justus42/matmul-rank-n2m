@@ -11930,3 +11930,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/moonshots/claude/begleitchat-lauf-sechzehner-opus.txt`.
 - **Neue Aufträge:** `opus-sechzehner-defekt` (Opus 5.5, drei Profile mit b = 1), `chatgpt-sechzehner-defekt-m15` (Dot, vier Profile bei m = 15) und `opus-sechzehner-theta-karte` (Opus 5.5).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreiundsiebzigster Teil: straffe Seite des Sechzehner-Satzes geschlossen, Karte der Klasse θ ≥ 1
+
+- **Aufgenommen:** #2042 (Opus, `opus-sechzehner-defekt`): Die drei Profile mit b = 1 fallen.
+- **Abgelegt (Upload):** Dot, `chatgpt-sechzehner-defekt-m15.md` mit Prüfer: Die vier übrigen Profile bei m = 15 fallen.
+- **Damit:** Unter (IH_m) gibt es kein straffes binäres Verfahren der Länge 5m − 1 für m ≤ 15. Nicht gegengelesen.
+- **Aufgenommen:** #2040 (Opus, `opus-sechzehner-theta-karte`): Die Klasse θ ≥ 1 umfasst 13.3, dann 14.3 und {14.7, 14.8}, dann 15.3 und {15.9, 15.10}. Die 13.3-Kette trägt unter (IH_13), dazu Hopcroft–Kerr ⟨2,2,9⟩.
+- **Nicht aufgenommen:** #2041 (`opus-14-8-siebener`). Sein Nachlauf braucht länger und folgt in der nächsten Ablage.
+- **Nachgerechnet:** `erkundung/moonshots/claude/begleitchat-lauf-straff.txt`.
+- **Neue Aufträge:** `antigravity-gegenlesung-straff`, `opus-gegenlesung-defekt-m15`, `opus-14-3-theta-zwei` und `chatgpt-m15-theta`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

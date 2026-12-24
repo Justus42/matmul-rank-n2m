@@ -1,0 +1,2 @@
+allocations 84, simultaneous-surjective subspaces 462
+tested 3259872, both ranks six 0, common basis 0, missing-point cover >=2 0, >=3 0

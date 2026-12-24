@@ -1,0 +1,13 @@
+START A 12 14 6
+RESULT {'alloc': 7}
+START A 12 14 7
+RESULT {'alloc': 7}
+START C 12 14 6
+RESULT {'alloc': 7}
+START C 12 14 7
+RESULT {'alloc': 7}
+START C 12 14 6
+RESULT {'alloc': 7}
+START C 12 14 7
+RESULT {'alloc': 7}
+TOTAL {'alloc': 42}
