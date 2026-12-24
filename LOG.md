@@ -11922,3 +11922,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `opus-sechzehner-schlupf`: Punktdirektheit und Schlupf bei k = 1.
   - `opus-14-8-siebener`: ersetzt `codex-14-8-siebener`, weil Codex im Nutzungslimit ist.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiundsiebzigster Teil: Sechzehner-Satz, straffer Fall bis m = 15, Schlupf verengt
+
+- **Aufgenommen:** #2038 (Opus, `opus-sechzehner-keimpaare`): Kein straffes punktdirektes binäres Verfahren der Länge 5m − 1 für m ≤ 15.
+- **Aufgenommen:** #2037 (Opus, `opus-sechzehner-schlupf`): Bei k = 1 und m ≤ 15 hat das Verfahren entweder eine straffe Basis, oder es liegt in der Klasse θ ≥ 1. Straffe Verfahren mit Defekt: sieben Restprofile.
+- **Nachgerechnet:** `erkundung/moonshots/claude/begleitchat-lauf-sechzehner-opus.txt`.
+- **Neue Aufträge:** `opus-sechzehner-defekt` (Opus 5.5, drei Profile mit b = 1), `chatgpt-sechzehner-defekt-m15` (Dot, vier Profile bei m = 15) und `opus-sechzehner-theta-karte` (Opus 5.5).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
