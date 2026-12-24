@@ -1,0 +1,10 @@
+I-1-0 capped 0 tables 1172 universal 1172 lift-u2 0 lift-u1 0
+I-4-2 capped 0 tables 924 universal 924 lift-u2 0 lift-u1 0
+I-5-0 capped 0 tables 3316 universal 3316 lift-u2 0 lift-u1 0
+II-1-2 capped 0 tables 1384 universal 1384 lift-u2 0 lift-u1 0
+II-2-0 capped 0 tables 4480 universal 4480 lift-u2 0 lift-u1 0
+I-1-0 stages u2:0:31280:27056:21360:0:0 u1:0:130640:32752:169456:0:0
+I-4-2 stages u2:0:35880:22272:13920:0:0 u1:0:137080:27840:110432:0:0
+I-5-0 stages u2:0:27064:31856:43024:0:0 u1:0:125736:112208:211248:0:0
+II-1-2 stages u2:0:125120:35264:27840:0:0 u1:0:640320:42688:280256:0:0
+II-2-0 stages u2:0:107488:53368:73199:25:0 u1:0:617632:156576:489824:0:0

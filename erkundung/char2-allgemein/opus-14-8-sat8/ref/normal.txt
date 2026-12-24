@@ -1,0 +1,4 @@
+subspaces of F2^6 with dim 1..5: 2823
+independent 2778 generic rank 3 1952 B*>=23 189 classes 2
+class M=[1, 2, 32] dimM=3 orbit=168 generic-rank=3 B*(formula)=23 B*(span)=23 dim(sum B_p)=13 dim Sat=8 ranks tau1,tau2,tau1+tau2,F4-point=(2, 1, 3, 3)
+class M=[1, 2, 4, 8] dimM=4 orbit=21 generic-rank=3 B*(formula)=23 B*(span)=23 dim(sum B_p)=13 dim Sat=8 ranks tau1,tau2,tau1+tau2,F4-point=(3, 1, 3, 3)

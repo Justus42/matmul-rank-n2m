@@ -1,0 +1,26 @@
+normal indep ABORT
+normal rank DIFF
+normal bstar DIFF
+ec noshift DIFF
+dvcheck all DIFF
+models noc gen DIFF
+gen minor I-5-0 DIFF
+gen minor II-1-2 DIFF
+gen h0 I-5-0 DIFF
+gen h0 II-1-2 DIFF
+gen h7 I-5-0 DIFF
+gen h7 II-1-2 DIFF
+gen f4 I-5-0 DIFF
+gen f4 II-1-2 SAME
+lift universal I-5-0 DIFF
+lift universal II-2-0 DIFF
+lift omega I-5-0 ABORT
+lift omega II-2-0 ABORT
+lift lT I-5-0 SAME
+lift lT II-2-0 SAME
+universal noomega I-5-0 DIFF
+universal noomega II-2-0 DIFF
+universal noblocks I-5-0 DIFF
+universal noblocks II-2-0 DIFF
+universal nolambda I-5-0 DIFF
+universal nolambda II-2-0 DIFF
