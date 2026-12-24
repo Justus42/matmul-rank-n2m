@@ -1,0 +1,133 @@
+15.9 tuples 9 excluded 2
+15.10 tuples 42 excluded 2
+remaining 47
+15.9 14 (1, 1, 1) open ['R3'] HP3 (43, 44) K0/K1 1 3 c/h 2 8 pure block directions 27
+15.9 14 (2, 1, 1) open ['R3', 'pure'] HP3 (43, 44) K0/K1 2 4 c/h 1 7 pure block directions 27
+15.9 15 (0, 0, 1) open ['Q3', 'Q-pencil-if-constant'] HP3 (46,) K0/K1 0 1 c/h 4 6 pure block directions 27
+15.9 15 (0, 1, 0) open ['Q3', 'Q-pencil-if-constant', 'sat28'] HP3 (46,) K0/K1 0 1 c/h 4 6 pure block directions 28
+15.9 15 (0, 1, 1) open ['Q3'] HP3 (46,) K0/K1 0 2 c/h 3 7 pure block directions 27
+15.9 15 (1, 0, 1) excluded ['Q3', 'pure'] HP3 (46,) K0/K1 1 2 c/h 3 6 pure block directions 27
+15.9 15 (1, 1, 0) excluded ['Q3', 'pure'] HP3 (46,) K0/K1 1 2 c/h 3 6 pure block directions 28
+15.9 15 (1, 1, 1) open ['Q3'] HP3 (46,) K0/K1 1 3 c/h 2 8 pure block directions 27
+15.9 15 (2, 1, 1) open ['Q3', 'pure'] HP3 (46,) K0/K1 2 4 c/h 1 7 pure block directions 27
+15.10 14 (1, 0, 2) open ['R3', 'Lstar'] HP3 (44,) K0/K1 0 1 c/h 4 6 pure block directions 25
+15.10 14 (1, 1, 1) open ['R3', 'Lstar'] HP3 (44,) K0/K1 0 1 c/h 4 6 pure block directions 26
+15.10 14 (1, 1, 2) open ['R3'] HP3 (44,) K0/K1 0 3 c/h 2 8 pure block directions 25
+15.10 14 (1, 2, 0) open ['R3', 'Lstar'] HP3 (44,) K0/K1 0 1 c/h 4 6 pure block directions 27
+15.10 14 (1, 2, 1) open ['R3'] HP3 (44,) K0/K1 0 3 c/h 2 8 pure block directions 26
+15.10 14 (1, 2, 2) open ['R3'] HP3 (44,) K0/K1 0 4 c/h 1 9 pure block directions 25
+15.10 14 (2, 0, 2) open ['R3', 'Lstar', 'pure'] HP3 (44,) K0/K1 1 2 c/h 3 6 pure block directions 25
+15.10 14 (2, 1, 1) open ['R3', 'Lstar', 'pure'] HP3 (44,) K0/K1 1 2 c/h 3 6 pure block directions 26
+15.10 14 (2, 1, 2) open ['R3'] HP3 (44,) K0/K1 1 4 c/h 1 9 pure block directions 25
+15.10 14 (2, 2, 0) open ['R3', 'Lstar', 'pure'] HP3 (44,) K0/K1 1 2 c/h 3 6 pure block directions 27
+15.10 14 (2, 2, 1) open ['R3'] HP3 (44,) K0/K1 1 4 c/h 1 9 pure block directions 26
+15.10 14 (2, 2, 2) open ['R3'] HP3 (44,) K0/K1 1 5 c/h 0 10 pure block directions 25
+15.10 14 (3, 1, 2) open ['R3', 'pure'] HP3 (44,) K0/K1 3 6 c/h 0 8 pure block directions 25
+15.10 14 (3, 2, 1) open ['R3', 'pure'] HP3 (44,) K0/K1 3 6 c/h 0 8 pure block directions 26
+15.10 14 (3, 2, 2) open ['R3'] HP3 (44,) K0/K1 3 7 c/h 0 12 pure block directions 25
+15.10 14 (4, 2, 2) open ['R3', 'pure'] HP3 (44,) K0/K1 4 8 c/h 0 9 pure block directions 25
+15.10 15 (0, 0, 1) open ['Q3', 'constant', 'Q-pencil-if-constant'] HP3 (47,) K0/K1 0 0 c/h 5 5 pure block directions 26
+15.10 15 (0, 0, 2) open ['Q3'] HP3 (47,) K0/K1 0 1 c/h 4 6 pure block directions 25
+15.10 15 (0, 1, 0) open ['Q3', 'constant', 'Q-pencil-if-constant'] HP3 (47,) K0/K1 0 0 c/h 5 5 pure block directions 27
+15.10 15 (0, 1, 1) open ['Q3'] HP3 (47,) K0/K1 0 1 c/h 4 6 pure block directions 26
+15.10 15 (0, 1, 2) open ['Q3'] HP3 (47,) K0/K1 0 3 c/h 2 8 pure block directions 25
+15.10 15 (0, 2, 0) open ['Q3'] HP3 (47,) K0/K1 0 1 c/h 4 6 pure block directions 27
+15.10 15 (0, 2, 1) open ['Q3'] HP3 (47,) K0/K1 0 3 c/h 2 8 pure block directions 26
+15.10 15 (0, 2, 2) open ['Q3'] HP3 (47,) K0/K1 0 4 c/h 1 9 pure block directions 25
+15.10 15 (1, 0, 1) excluded ['Q3', 'pure'] HP3 (47,) K0/K1 0 0 c/h 5 5 pure block directions 26
+15.10 15 (1, 0, 2) open ['Q3'] HP3 (47,) K0/K1 0 1 c/h 4 6 pure block directions 25
+15.10 15 (1, 1, 0) excluded ['Q3', 'pure'] HP3 (47,) K0/K1 0 0 c/h 5 5 pure block directions 27
+15.10 15 (1, 1, 1) open ['Q3'] HP3 (47,) K0/K1 0 1 c/h 4 6 pure block directions 26
+15.10 15 (1, 1, 2) open ['Q3'] HP3 (47,) K0/K1 0 3 c/h 2 8 pure block directions 25
+15.10 15 (1, 2, 0) open ['Q3'] HP3 (47,) K0/K1 0 1 c/h 4 6 pure block directions 27
+15.10 15 (1, 2, 1) open ['Q3'] HP3 (47,) K0/K1 0 3 c/h 2 8 pure block directions 26
+15.10 15 (1, 2, 2) open ['Q3'] HP3 (47,) K0/K1 0 4 c/h 1 9 pure block directions 25
+15.10 15 (2, 0, 2) open ['Q3', 'pure'] HP3 (47,) K0/K1 1 2 c/h 3 6 pure block directions 25
+15.10 15 (2, 1, 1) open ['Q3', 'pure'] HP3 (47,) K0/K1 1 2 c/h 3 6 pure block directions 26
+15.10 15 (2, 1, 2) open ['Q3'] HP3 (47,) K0/K1 1 4 c/h 1 9 pure block directions 25
+15.10 15 (2, 2, 0) open ['Q3', 'pure'] HP3 (47,) K0/K1 1 2 c/h 3 6 pure block directions 27
+15.10 15 (2, 2, 1) open ['Q3'] HP3 (47,) K0/K1 1 4 c/h 1 9 pure block directions 26
+15.10 15 (2, 2, 2) open ['Q3'] HP3 (47,) K0/K1 1 5 c/h 0 10 pure block directions 25
+15.10 15 (3, 1, 2) open ['Q3', 'pure'] HP3 (47,) K0/K1 3 6 c/h 0 8 pure block directions 25
+15.10 15 (3, 2, 1) open ['Q3', 'pure'] HP3 (47,) K0/K1 3 6 c/h 0 8 pure block directions 26
+15.10 15 (3, 2, 2) open ['Q3'] HP3 (47,) K0/K1 3 7 c/h 0 12 pure block directions 25
+15.10 15 (4, 2, 2) open ['Q3', 'pure'] HP3 (47,) K0/K1 4 8 c/h 0 9 pure block directions 25
+shadow minima degrees 0..9 [3, 5, 6, 8]
+0 27585 66 [0, 21, 42, 63]
+1 27585 66 [0, 21, 42, 63]
+{'local': 65, 'polar below 3': 12, 'normal-15': 53} survivors 53
+universal Brent with one extra point Counter({(131, 45): 67, (130, 43): 6})
+extended normal ranks {17: 49, 16: 4}
+pointwise color independence (I=0) {'I>0': 23, '17': 44}
+simultaneous local color subspaces (separately each point) {'passes all local': 44} largest search 139
+same candidates across all ordinary points (I=0; capped) {'None': 43, 'False': 1} largest search 301
+mark (0, 0, 1, 0, 1, 2, 4) 7 I>0
+mark (0, 0, 1, 0, 1, 4, 2) 6 I>0
+mark (0, 0, 1, 0, 1, 4, 4) 6 I>0
+mark (0, 0, 1, 0, 1, 4, 4) 7 I>0
+mark (0, 0, 1, 0, 2, 3, 4) 7 I>0
+mark (0, 0, 1, 0, 2, 4, 3) 6 I>0
+mark (0, 0, 1, 0, 2, 4, 4) 6 I>0
+mark (0, 0, 1, 0, 2, 4, 4) 7 I>0
+mark (0, 0, 1, 0, 4, 4, 2) 5 I>0
+mark (0, 0, 1, 0, 4, 4, 2) 6 I>0
+mark (0, 0, 1, 0, 4, 4, 4) 5 None
+mark (0, 0, 1, 0, 4, 4, 4) 6 None
+mark (0, 0, 1, 0, 4, 4, 4) 7 None
+mark (0, 0, 1, 1, 1, 2, 4) 7 I>0
+mark (0, 0, 1, 1, 1, 4, 4) 6 None
+mark (0, 0, 1, 1, 1, 4, 4) 7 None
+mark (0, 0, 1, 1, 2, 2, 4) 7 I>0
+mark (0, 0, 1, 1, 2, 3, 4) 7 I>0
+mark (0, 0, 1, 1, 2, 4, 2) 6 I>0
+mark (0, 0, 1, 1, 2, 4, 3) 6 I>0
+mark (0, 0, 1, 1, 2, 4, 4) 6 None
+mark (0, 0, 1, 1, 2, 4, 4) 7 None
+mark (0, 0, 1, 1, 4, 4, 2) 5 None
+mark (0, 0, 1, 1, 4, 4, 2) 6 None
+mark (0, 0, 1, 2, 2, 2, 4) 7 I>0
+mark (0, 0, 1, 2, 2, 3, 4) 7 I>0
+mark (0, 0, 1, 2, 2, 4, 4) 6 None
+mark (0, 0, 1, 2, 2, 4, 4) 7 None
+mark (0, 0, 1, 2, 3, 3, 4) 7 I>0
+mark (0, 0, 1, 2, 3, 4, 4) 6 None
+mark (0, 0, 1, 2, 3, 4, 4) 7 None
+mark (0, 0, 1, 2, 4, 4, 2) 5 None
+mark (0, 0, 1, 2, 4, 4, 2) 6 None
+mark (0, 0, 1, 2, 4, 4, 3) 5 None
+mark (0, 0, 1, 2, 4, 4, 3) 6 None
+mark (0, 0, 4, 0, 4, 4, 1) 3 None
+mark (0, 0, 4, 0, 4, 4, 1) 5 None
+mark (0, 0, 4, 0, 4, 4, 1) 6 None
+mark (0, 0, 4, 1, 1, 1, 2) 3 I>0
+mark (0, 0, 4, 1, 1, 1, 4) 3 False
+mark (0, 0, 4, 1, 1, 1, 4) 7 None
+mark (0, 0, 4, 1, 1, 2, 2) 3 I>0
+mark (0, 0, 4, 1, 1, 2, 3) 3 I>0
+mark (0, 0, 4, 1, 1, 2, 4) 3 None
+mark (0, 0, 4, 1, 1, 2, 4) 7 None
+mark (0, 0, 4, 1, 2, 2, 1) 3 I>0
+mark (0, 0, 4, 1, 2, 2, 3) 3 I>0
+mark (0, 0, 4, 1, 2, 2, 4) 3 None
+mark (0, 0, 4, 1, 2, 2, 4) 7 None
+mark (0, 0, 4, 1, 2, 3, 4) 3 None
+mark (0, 0, 4, 1, 2, 3, 4) 7 None
+mark (0, 1, 1, 1, 1, 2, 4) 7 None
+mark (0, 1, 1, 1, 2, 1, 4) 7 None
+mark (0, 1, 1, 1, 2, 2, 4) 7 None
+mark (0, 1, 1, 1, 2, 3, 4) 7 None
+mark (0, 1, 1, 1, 4, 2, 2) 5 None
+mark (0, 1, 1, 1, 4, 2, 3) 5 None
+mark (0, 1, 1, 2, 2, 3, 4) 7 None
+mark (0, 1, 1, 2, 3, 2, 4) 7 None
+mark (0, 1, 2, 1, 2, 1, 4) 7 None
+mark (0, 1, 2, 1, 2, 3, 4) 7 None
+mark (0, 1, 2, 1, 2, 4, 1) 6 None
+mark (0, 1, 2, 1, 2, 4, 3) 6 None
+mark (0, 1, 2, 1, 3, 1, 4) 7 None
+mark (0, 1, 2, 1, 3, 2, 4) 7 None
+mark (0, 1, 2, 1, 3, 4, 1) 6 None
+mark (0, 1, 2, 1, 3, 4, 2) 6 None
+negative control 1: mutated pure-grade filter rejected
+negative control 2: wrong third rank-two form rejected
+all reference comparisons OK

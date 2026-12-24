@@ -1,0 +1,12 @@
+Nachlauf des Begleitchats, 24.12.2026 (außerhalb der Stufen, kein Status)
+
+1) Opus #2045, opus-gegenlesung-defekt-m15/run.sh (PYTHONSAFEPATH=1 sh, 2 Kerne)
+   rc=0; Dots run.sh "Alle Referenzvergleiche und Gegenproben OK."; "Alle eigenen Läufe wie in referenz.txt, Rückgabecodes 0."; real 10m50s
+
+2) Opus #2046, opus-14-3-theta-zwei/run.sh
+   rc=0; zwei Gegenproben "detected"; "opus-14-3-theta-zwei: all checks passed"; real 0.5s
+
+3) Dot, chatgpt-m15-theta/run.sh
+   rc=0; "negative control 1/2 ... rejected"; "all reference comparisons OK"; real 24s
+
+4) Antigravity #2044: Gegenlesung ohne Programme; ihre eigenen Läufe stehen in ihrer Datei.

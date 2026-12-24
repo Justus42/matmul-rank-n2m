@@ -11941,3 +11941,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/moonshots/claude/begleitchat-lauf-straff.txt`.
 - **Neue Aufträge:** `antigravity-gegenlesung-straff`, `opus-gegenlesung-defekt-m15`, `opus-14-3-theta-zwei` und `chatgpt-m15-theta`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierundsiebzigster Teil: Gegenlesung der straffen Seite, 14.3, 14.8 und 15.9/15.10
+
+- **Aufgenommen:** #2044 (Antigravity, Gemini 4 Helium): S1 bis S4, P1 bis P5, Satz G bis m = 15 und Lemma B tragen. Hinweis: Der Induktionsschritt braucht k ≤ 1 bei m₀, über B-040/B-043.
+- **Aufgenommen:** #2045 (Opus): Dots vier Defektprofile bei m = 15 tragen. Eine Formulierung ist zu streichen (K1).
+- **Aufgenommen:** #2046 (Opus, `opus-14-3-theta-zwei`): H1 fällt. H2 bis H7 sind offen, H3a hängt an κ₀ ≤ 8.
+- **Aufgenommen:** #2041 (Opus, `opus-14-8-siebener`): Die D₃-Klasse fällt. Offen sind die D₂-Klassen und die Sättigung acht.
+- **Abgelegt (Upload):** Dot, `chatgpt-m15-theta.md` mit Prüfer: 4 der 51 Tupel von {15.9, 15.10} fallen, 47 sind offen.
+- **Nachgerechnet:**
+  - `erkundung/char2-allgemein/begleitchat-lauf-14-8-siebener.txt`;
+  - `erkundung/char2-allgemein/begleitchat-lauf-gegenlesung-straff.txt`.
+- **Neue Aufträge:** `opus-f2-lean-plan-zwei`, `opus-14-3-kappa`, `opus-14-8-sat8` und `chatgpt-m15-theta-zwei`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
