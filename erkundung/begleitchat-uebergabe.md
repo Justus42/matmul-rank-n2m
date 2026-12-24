@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **974.**, der nächste der **975.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **975.**, der nächste der **976.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -511,3 +511,8 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - **Für 50 bis 65:** Es gibt einen einheitlichen Weg (straffe Seite, 13.3, Hopcroft–Kerr ⟨2,2,9⟩, k ≤ 1 aus B-040/B-043). Den neuen Lean-Plan dazu schreibt `opus-f2-lean-plan-zwei`.
   - **Für 70 und 75:** Es bleibt die Klasse θ ≥ 1, also 14.3 (H2 bis H7), 14.8 (D₂ und Sättigung acht), 15.3 und 47 Tupel von {15.9, 15.10}. Das ist noch weit.
   - LOG-Teil 974, nächster der 975.
+- **24.12., 15:45:** Korrektur: E₁₁ und C₁₂ liegen in der Klasse θ ≥ 1 (#2048). Der Sechzehner-Weg spart in Lean für 60 und 65 nichts, macht die 65 aber planbar.
+  - **Größter Hebel:** (V-h) bei k = 1 (`opus-vh-ersparnis-eins`).
+  - **Lean:** L-A bis L-E bauen lokal, ohne Workflow.
+  - **15.10:** R3l fällt (Dot). Bei {15.9, 15.10} bleiben 41 Tupel offen.
+  - LOG-Teil 975, nächster der 976.

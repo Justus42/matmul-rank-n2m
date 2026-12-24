@@ -1,0 +1,4 @@
+Nachlauf des Begleitchats, 24.12.2026 (außerhalb der Stufen, kein Status)
+
+Dot, chatgpt-m15-theta-zwei/run.sh (PYTHONSAFEPATH=1 sh run.sh)
+rc=0; "15.10 rows [...] R3l", "15.9 rows [...] R3e", "OK"; "mutation square detected", "mutation mixed detected"; real 0.2s

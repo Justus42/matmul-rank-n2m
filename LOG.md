@@ -11954,3 +11954,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `erkundung/char2-allgemein/begleitchat-lauf-gegenlesung-straff.txt`.
 - **Neue Aufträge:** `opus-f2-lean-plan-zwei`, `opus-14-3-kappa`, `opus-14-8-sat8` und `chatgpt-m15-theta-zwei`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfundsiebzigster Teil: Lean-Plan über den Sechzehner-Weg, R3l bei 15.10
+
+- **Aufgenommen:** #2048 (Opus, `opus-f2-lean-plan-zwei`).
+  - E₁₁ und C₁₂ liegen ganz in der Klasse θ ≥ 1. Die Annahme im Auftrag, θ ≥ 1 sei für m ≤ 12 leer, war falsch.
+  - Für 60 und 65 bleiben in Lean 56–106 Sitzungen (vermutet).
+  - Fünf Startpakete L-A bis L-E bauen lokal, ohne Workflow.
+- **Abgelegt (Upload):** Dot, `chatgpt-m15-theta-zwei.md` mit Prüfer: Die sechs R3l-Zeilen fallen. Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-theta-zwei.txt`.
+- **Neue Aufträge:** `opus-lean-f2-induktion`, `opus-lean-fano-schutz`, `opus-lean-f2-arith`, `opus-lean-a12`, `opus-lean-sk`, `opus-vh-ersparnis-eins` und `chatgpt-m15-theta-drei`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

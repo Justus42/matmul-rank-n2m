@@ -1,0 +1,11 @@
+symbolic identity: exact, x1*h0 coefficient beta, x2 coefficient zero
+F4 nonproportional cases 48
+F8 nonproportional cases 448
+R3e formal countermodel HP3 dim(C)=46 HP3=43 square channels=45 first syzygy=1
+R3e formal countermodel complement dim(C)=46 HP3=44 square channels=45 first syzygy=1
+pinned R3l/R3e fields
+15.10 rows [(1, 0, 2), (1, 1, 1), (1, 2, 0), (2, 0, 2), (2, 1, 1), (2, 2, 0)] R3l
+15.9 rows [(1, 1, 1), (2, 1, 1)] R3e
+OK
+mutation square detected
+mutation mixed detected
