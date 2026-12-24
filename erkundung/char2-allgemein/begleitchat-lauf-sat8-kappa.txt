@@ -1,0 +1,22 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 24.12.2026, zwei Kerne, frische Arbeitskopien der Zweige.
+
+1. opus-14-8-sat8 (#2050): sh opus-14-8-sat8/run.sh
+   Rückgabecode 0. „Referenzvergleich identisch.“ Laufzeit 1624 s (parallel zu den anderen Läufen).
+   Der Lauf enthält die Kontrollen mit -fault (Positivkontrolle diff-3-5 und Ausgabelift ohne universellen Spann).
+
+2. opus-14-3-kappa (#2053): JOBS=2 PYTHONSAFEPATH=1 sh run.sh
+   Rückgabecode 0, Wandzeit 10 min 55 s. python-sat 1.9.dev27 in der temporären venv des Skripts.
+   block 1: colour-2 classes reproduced; counter-check detected
+   block 2: counts reproduced; counter-check detected
+   block 3: encoding test reproduced (40 cases, 0 mismatches)
+   block 4: H2 row (a): all 14 colour-2 classes UNSAT (cadical153)
+   block 5: controls SAT, models verified by pruefe_modell.py; counter-check detected
+   Block 6 (zweiter Löser) nicht gelaufen.
+   Hinweis: Steht in der Umgebung PIP_TARGET, installiert pip im Skript an der venv vorbei, und Block 3 bricht ab. Mit „env -u PIP_TARGET“ läuft das Skript durch.
+
+3. chatgpt-m15-theta-drei (Upload): sh run.sh im entpackten ZIP
+   Rückgabecode 0, Wandzeit 2 min 11 s. „Reference comparison: OK“.
+   rank15/pure.txt c8b8e29304543fd4e10700ffc1ebef81cf2be2aaa836b422c65c9f41904c94c4
+   rank15/search.txt c70b9a0b7f84af4098309257502f98a71cdac19fbcffad1f4ec4956a7f4652ec

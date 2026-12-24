@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **975.**, der nächste der **976.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **976.**, der nächste der **977.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -516,3 +516,6 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - **Lean:** L-A bis L-E bauen lokal, ohne Workflow.
   - **15.10:** R3l fällt (Dot). Bei {15.9, 15.10} bleiben 41 Tupel offen.
   - LOG-Teil 975, nächster der 976.
+- **24.12., 17:45:** 14.8 Sättigung acht fällt (#2050); 14.3 H2 (a) fällt, H3a hat eine Lücke (#2053); 15.10: vier weitere Zeilen fallen (Dot), 37 offen.
+  - **Lean:** #2051, #2052, #2054, #2055 haben keine Actions-Prüfung. Workflow-Entscheidung liegt bei Justus.
+  - LOG-Teil 976, nächster der 977.

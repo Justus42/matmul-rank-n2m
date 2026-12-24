@@ -1,0 +1,13 @@
+27 106 12 sub 756 max 38 pass 0
+27 234 12 sub 756 max 38 pass 0
+27 298 12 sub 756 max 38 pass 0
+27 426 12 sub 756 max 38 pass 0
+27 99 12 sub 756 max 38 pass 0
+27 163 12 sub 756 max 38 pass 0
+27 355 12 sub 756 max 38 pass 0
+27 419 12 sub 756 max 38 pass 0
+27 142 12 sub 756 max 38 pass 0
+27 206 12 sub 756 max 38 pass 0
+27 270 12 sub 756 max 38 pass 0
+27 334 12 sub 756 max 38 pass 0
+models 12 pass 0

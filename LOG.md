@@ -11965,3 +11965,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-theta-zwei.txt`.
 - **Neue Aufträge:** `opus-lean-f2-induktion`, `opus-lean-fano-schutz`, `opus-lean-f2-arith`, `opus-lean-a12`, `opus-lean-sk`, `opus-vh-ersparnis-eins` und `chatgpt-m15-theta-drei`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 24.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechsundsiebzigster Teil: Sättigung acht bei 14.8, Kopplung bei 14.3, R3h bei 15.10
+
+- **Aufgenommen:** #2050 (Opus, `opus-14-8-sat8`). Der Zweig dim V_sat = 8 fällt für (2,2,1) und (2,2,2). Bei 14.8 bleiben die D₂-Klassen (h = 7) und der Sechserraum (h = 6).
+- **Aufgenommen:** #2053 (Opus, `opus-14-3-kappa`).
+  - H2 (a) fällt.
+  - Bei H3a zählt κ_out. Der Vorgänger hatte eine Lücke: (8, 15) ist neben (9, 14) möglich.
+  - Offen: (9, 14) mit κ_out ≥ 9, (8, 15), H2 (b), H3b, H4, H5, H6.
+- **Abgelegt (Upload):** Dot, `chatgpt-m15-theta-drei.md` mit Prüfer. Zwei R3h-Zeilen und beide R3e-Zeilen fallen; 37 der 51 Zeilen bleiben offen.
+- Alle drei Ergebnisse sind nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-sat8-kappa.txt`.
+- **Nicht aufgenommen:** die Lean-Pakete #2051, #2052, #2054 und #2055. Kein Workflow baut sie; sie warten auf eine Entscheidung von Justus.
+- **Neue Aufträge:** `opus-14-8-d2`, `opus-14-3-h3` und `chatgpt-m15-theta-vier`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

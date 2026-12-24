@@ -1,0 +1,82 @@
+rank2 outside Q dim 3 j 1 jbar 1
+rank3 with Q dim 3 j 1 jbar 1
+maximal D4 dim 4 j 3 jbar 3
+R3h 10 R3e 2
+(1, 1, 2) B 25 jL<= 1 jU<= 0 K1<= 1 open
+(1, 2, 1) B 26 jL<= 1 jU<= 0 K1<= 1 open
+(1, 2, 2) B 25 jL<= 3 jU<= 0 K1<= 3 open
+(2, 1, 2) B 25 jL<= 1 jU<= 0 K1<= 1 open
+(2, 2, 1) B 26 jL<= 1 jU<= 0 K1<= 1 open
+(2, 2, 2) B 25 jL<= 3 jU<= 0 K1<= 3 open
+(3, 1, 2) B 25 jL<= 1 jU<= 1 K1<= 2 excluded
+(3, 2, 1) B 26 jL<= 1 jU<= 1 K1<= 2 excluded
+(3, 2, 2) B 25 jL<= 3 jU<= 1 K1<= 4 open
+(4, 2, 2) B 25 jL<= 3 jU<= 3 K1<= 6 open
+14 models.txt 151 [(24, 150), (26, 1)]
+14 product-rest.txt 62 [(24, 62)]
+14 all-models.txt 213 [(24, 212), (26, 1)]
+14 mixed 1 pairs [(24, 61)] models [(24, 61)]
+14 mixed 2 pairs [(24, 916)] models [(24, 62)]
+15 models.txt 390 [(25, 361), (26, 28), (27, 1)]
+15 product-rest.txt 217 [(25, 203), (26, 14)]
+15 all-models.txt 1731 [(25, 1508), (26, 198), (27, 23), (28, 2)]
+15 mixed 1 pairs [(25, 133), (26, 5)] models [(25, 133), (26, 5)]
+15 mixed 2 pairs [(25, 2037), (26, 84)] models [(25, 175), (26, 14)]
+direct controls: u=3 none; u=4 60 u=5 24
+rank14/Q3.txt 23812045da9098c2208148647b79b3ca6247668e257ef7e362b159af7410174f
+rank14/all-models.txt 91a46950baaa7d88b0312ccd3bf25fc6ba0721eaf16b25464c548776e8e7eaaa
+rank14/all.txt 7236d3b56ec873a72791fa9936ff077f87d8d78d42b0e6c1acef140a7e4e25d1
+rank14/c3-gen.txt 558fef0314b6d8c0900a1acf85648efad5705f9f660be50b42c22e07c320e60a
+rank14/c3-models.txt 8d177cab43bba8ff86a5647ae068ad8c44040863b929623aeeaba69a30112c47
+rank14/c3-rest.txt 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+rank14/c3.txt 32be8ff63fd9660af9a2d890bfab89e9a7922d7b455b6799b284d31add77d6a4
+rank14/check.txt f5aec59a487ab7ef70d5ec2bba1fb6fc7ac3588b35f95cf0d4437c719eca7b94
+rank14/general-rest.txt 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+rank14/general.txt f65c35f03e878edbb3be017943658a1ba2162e1c044bc1ee14c1f23abf69b67f
+rank14/mixed1-rest.txt 6b3caaf408515ba1238fc439d8566404672cac5f43b6850f0c6d56dcd5ac0026
+rank14/mixed1.txt ff11faacb747dfc01d07dd777faf69d9bce686f5165703a3c7e8a985fc269483
+rank14/mixed2-rest.txt e5e12e2a26a3593396a9975c5f4723a04321b4b12f0a6e8c2ce30d6076b1f8d2
+rank14/mixed2.txt edff8c42fa0d32e6eeb872e98fe0163001fac5a862f4dbb494f478735a35d52d
+rank14/models.txt c896111837f834b391c9e7b363924aaaf07aae0ed4cc8c2cdb1ce7c5c540b7e9
+rank14/orbits.txt c956fe85ed2552c3bea1f98c5eea659d891d7c8289cdd7f358093b5c10eda971
+rank14/path1-rest.txt 82be9d7520439a6bce0e687ab5184e434ac9cd71c24256a6d54c330d188fc692
+rank14/path2-rest.txt cea3c64c8186c661d094aed4d0d9170baa1be0a786f1e1df07b169154c835e56
+rank14/paths.txt e3b8409eece64de5455a6fc7f4c868595d9e85dfaf77bbcb19adb5a4312878d1
+rank14/product-rest.txt 4530f902a780d500bcc6cc3625cf1be4c78f61bf52f0ada985867bfcb5334fd6
+rank14/pure-rest.txt 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+rank14/pure.txt a1b047026c80770263db863c945324eba826f8cd66623f130b72e9c380104348
+rank14/search.txt 9eac8678927e596aa4c8b9d1a112ca939089980f5e12fdcd2a860101275cd3a5
+rank15/Q3.txt 7609e868a4f4de6b0c3e400acac5ae9816b6a54f9f03a76edc2293f959c9433a
+rank15/all-models.txt 081f17c706c068d93677cc36e7d973c0d54616f6b1c625295d64082585355f86
+rank15/all.txt 8535ab48385994a7da201e4dab20d6f1a3a052e6ded31b93dc8d8b1b86da946b
+rank15/c3-gen.txt 7fbbe6b4027a3a1a93d1d2fb3a8f006e82d923b214399485cb7cd451001eddd1
+rank15/c3-models.txt 72ae7b608d593dfc5cc188f588dc6ab9dc92088ea31f4e42de691290474785ab
+rank15/c3-rest.txt 1f56c5e1c065637f958a121fd3d2eb215a612529ddd06afab888e2459b016aa5
+rank15/c3.txt c9355c25f5ebb013a258989b330cd80d3e876f1ea1e03888d9c46993ff0489af
+rank15/check.txt c53593b660a19733206c759b472811160faa2f31001541b8bcb9792c1d77394d
+rank15/direct3-rest.txt 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+rank15/direct3.txt 364b56e3f10e290295d17f3963d0ec5f7114f68aa2183c8ea7a23fb4ca1e33be
+rank15/direct4-rest.txt e13052a589ac7903c988b5a75517a2bb8ead5b3ae774c88245b262c3bfbd2a5d
+rank15/direct4.txt 3f1471f89b0250581ee7fc874bef86c6bf5445df9e81db60145a402572dc0858
+rank15/direct5-rest.txt f815c63854bf7bd65b30423ded8a0f4483e7c85b7c06816e91db4b6631e03fa9
+rank15/direct5.txt 6034441df625a53c00a46ecdb741060b9a1e77a673b2493733257d4e63752f86
+rank15/feature-rest.txt 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+rank15/feature.txt eba10faeb5b07817f1d667476110dd8423d203352feb85e6fe1035be3c7edf16
+rank15/general-rest.txt 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+rank15/general.txt d83d6d22bfdcb4254a6bc87ffde0ef60fb8f8d569312d647d46a3bda9f18caf5
+rank15/lift-rest.txt c67c38c10b14920e3b7782a383c98f3006a5fc7b8ba6e7d3fe9a3b67923a6e78
+rank15/lift.txt 6b9029267a73406d35a9f83421a8dd3aec6a06112d30c49fb3980976fd8b9ea2
+rank15/mixed1-rest.txt 31944fdeb74f180f43c9111769e7c0a719999f8050ee2b1ffb29ad696a2b2062
+rank15/mixed1.txt e588e83459fce776489d25fb3ebb3f6a7962d6f852b35e2a64ff60582e5fb7d5
+rank15/mixed2-rest.txt 8ceef2932ae20ad585869541b095690b7c5758674bd34b6eba8cdf935602b03d
+rank15/mixed2.txt d51d426aa06b733fe79403c0f61421289c330c8286488e9ceb460f15b72a6abf
+rank15/models.txt 042d276d5ec3cd48fdb7ca3259df270d02a6177fea05a8686331dd2e90acf9f7
+rank15/orbits.txt 052abf54d5a35fc62f77b7a72d72ee5ee37ba7f96e9094c4459f51a6e64122f3
+rank15/path1-rest.txt 3c33b2fc7c27cb65f06ec8a28ec87ee417a94f8cb431b67831236d674ec1f459
+rank15/path2-rest.txt 8593e03b4efee94d6fa03fbca42a4b76c908e156272054f5bc7a7db77eb4b948
+rank15/paths.txt f87cb0243dab22b2621294b1bb8e9c1c9c818ebce16ef61e36e4a3f743e810a3
+rank15/product-rest.txt ab50fad0a3d1343369d9f7b3b1cd1f0e3d7f71486b4bf28a0cb17ed192e15cdf
+rank15/pure-rest.txt 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+rank15/pure.txt c8b8e29304543fd4e10700ffc1ebef81cf2be2aaa836b422c65c9f41904c94c4
+rank15/search.txt c70b9a0b7f84af4098309257502f98a71cdac19fbcffad1f4ec4956a7f4652ec
+Reference comparison: OK
