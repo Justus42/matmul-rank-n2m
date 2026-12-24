@@ -44,9 +44,16 @@ twin-free (`condG_typeOf_of_twinFree`), and always from the type back to the ter
 168 matrices are checked by `decide +kernel`.
 
 **Guards.** `seven_type` (the Siebener 3 + 3 + 3 passes (G), (L) with `γ = 9`), `germ_type` (the
-Keim 10.9.1 passes everything), `no_type_le_six` (no frame set with at most six frames passes
-(G) and (L)), and the probe `small_search` of plan §2.1 with two mutants of its filter that do
-find frame sets. -/
+Keim 10.9.1 passes everything), `seven_le_card`/`no_type_le_six` (no frame set with at most six
+frames passes (G) and (L)), and the probe `small_search` of plan §2.1 with two mutants of its
+filter that do find frame sets.
+
+**The probe and its bridge.** `searchWith` is the depth-first search of plan §2.1 as a bare
+`Nat.rec` on bit masks, evaluated by `decide +kernel`. `searchWith_sound` proves, for every bound
+and every filter, that "no hit" means "no frame set with at most `maxs` frames passes (G), the
+line bound and the group bound"; `small_search_sound` is the reading of `small_search`. The
+later packages can run larger searches of the same form and use this theorem as their semantic
+bridge. -/
 
 namespace YangBounds.FanoGuard
 
@@ -723,8 +730,8 @@ noncomputable def searchWith (maxs minLines minGamma : ℕ) (useG : Bool) : ℕ 
 noncomputable def search (maxs : ℕ) : ℕ × ℕ := searchWith maxs 6 10 true
 
 set_option maxRecDepth 100000 in
-/-- **The probe** (plan §2.1, measuring point for the piece rule): 162 439 nodes, no hit. It is
-not used for any mathematical statement; `seven_le_card` is the statement by hand. -/
+/-- **The probe** (plan §2.1, measuring point for the piece rule): 162 439 nodes, no hit. Its
+semantic reading is `small_search_sound` (§9); `seven_le_card` is a stronger statement by hand. -/
 theorem small_search : search 5 = (162439, 0) := by decide +kernel
 
 set_option maxRecDepth 100000 in
@@ -740,5 +747,347 @@ theorem tiny_search : searchWith 3 3 9 true = (6087, 0) := by decide +kernel
 set_option maxRecDepth 100000 in
 /-- ... and without it 2 184 hits in 136 697 nodes. The (G) test is not vacuous. -/
 theorem tiny_search_mutant_G : searchWith 3 3 9 false = (136697, 2184) := by decide +kernel
+
+/-! ## 9. Soundness of the probe (semantic bridge for the search)
+
+`Inv S pos seen multi lines size` says what the state of the search means after the frames
+`< pos` have been decided with chosen set `S`. `searchGo_sound` shows by induction over the
+frames still to decide: if the search reports no hit, no frame set that extends `S` by frames
+`≥ pos` passes the filter. The (G) test is sound because a group that closes at `pos` meets no
+later frame (`cntG_union_of_closes`), and (G) forbids a group with exactly one frame
+(`cntG_ne_one`). The tables enter only through `field_GM`, `field_LB`, `field_CM`. -/
+
+theorem popc_eq (k n : ℕ) : popc k n = ((range k).filter (fun j => n.testBit j = true)).card := by
+  rw [card_filter]
+  induction k generalizing n with
+  | zero => rfl
+  | succ k ih =>
+    rw [popc, ih, sum_range_succ']
+    simp only [Nat.testBit_add_one, Nat.testBit_zero]
+    rcases Nat.mod_two_eq_zero_or_one n with h | h <;> simp [h]; omega
+
+/-- Frame `i` lies in the group with number `g`. -/
+def InGroup (i : Fin 42) (g : ℕ) : Prop := ∃ c, groupNum i c = g
+
+instance (i : Fin 42) (g : ℕ) : Decidable (InGroup i g) := by unfold InGroup; infer_instance
+
+theorem groupNum_lt : ∀ i c, groupNum i c < 21 := by decide +kernel
+
+theorem groupNum_eq_iff : ∀ i j : Fin 42, ∀ c c' : Fin 3,
+    groupNum i c = groupNum j c' ↔ c = c' ∧ frameAt i c = frameAt j c' := by
+  decide +kernel
+
+theorem testBit_GM_aux : ∀ i : Fin 42, ∀ g : Fin 21,
+    (field GM 21 i).testBit g = decide (InGroup i g) := by
+  decide +kernel
+
+theorem testBit_field_ge {T w i g : ℕ} (hg : w ≤ g) : (field T w i).testBit g = false := by
+  rw [field, Nat.testBit_mod_two_pow]
+  simp only [Bool.and_eq_false_iff, decide_eq_false_iff_not, not_lt]
+  exact Or.inl hg
+
+theorem testBit_GM (i : Fin 42) (g : ℕ) : (field GM 21 i).testBit g = true ↔ InGroup i g := by
+  by_cases hg : g < 21
+  · have := testBit_GM_aux i ⟨g, hg⟩
+    simp only at this
+    rw [this, decide_eq_true_iff]
+  · rw [testBit_field_ge (by omega)]
+    simp only [Bool.false_eq_true, false_iff]
+    rintro ⟨c, rfl⟩
+    exact hg (groupNum_lt i c)
+
+theorem testBit_LB (i : Fin 42) (l : ℕ) : (field LB 7 i).testBit l = true ↔ (lineOfIdx i).val = l := by
+  rw [field_LB, Nat.testBit_two_pow, decide_eq_true_iff]
+
+theorem testBit_CM (i : Fin 42) (g : ℕ) : (field CM 21 i).testBit g = true ↔ ClosesAt i g := by
+  by_cases hg : g < 21
+  · have := field_CM i ⟨g, hg⟩
+    simp only at this
+    rw [this, decide_eq_true_iff]
+  · rw [testBit_field_ge (by omega)]
+    simp only [Bool.false_eq_true, false_iff]
+    rintro ⟨⟨c, rfl⟩, -⟩
+    exact hg (groupNum_lt i c)
+
+/-- The number of frames of `S` in group `g`. -/
+def cntG (S : Finset (Fin 42)) (g : ℕ) : ℕ := (S.filter (fun i => InGroup i g)).card
+
+theorem one_le_cntG_iff {S : Finset (Fin 42)} {g : ℕ} : 1 ≤ cntG S g ↔ ∃ i ∈ S, InGroup i g := by
+  rw [cntG, Nat.one_le_iff_ne_zero, Ne, card_eq_zero, ← Ne, ← nonempty_iff_ne_empty,
+    filter_nonempty_iff]
+
+/-- The meaning of the state of the search after the frames `< pos`, with chosen set `S`. -/
+structure Inv (S : Finset (Fin 42)) (pos seen multi lines size : ℕ) : Prop where
+  lt : ∀ i ∈ S, i.val < pos
+  hseen : ∀ g, seen.testBit g = true ↔ ∃ i ∈ S, InGroup i g
+  hmulti : ∀ g, multi.testBit g = true ↔ 2 ≤ cntG S g
+  hlines : ∀ l, lines.testBit l = true ↔ ∃ i ∈ S, (lineOfIdx i).val = l
+  hsize : size = S.card
+
+theorem inv_init : Inv ∅ 0 0 0 0 0 where
+  lt := by simp
+  hseen := by simp
+  hmulti := by simp [cntG]
+  hlines := by simp
+  hsize := rfl
+
+theorem Inv.skip {S : Finset (Fin 42)} {pos seen multi lines size : ℕ}
+    (h : Inv S pos seen multi lines size) : Inv S (pos + 1) seen multi lines size :=
+  { h with lt := fun i hi => Nat.lt_succ_of_lt (h.lt i hi) }
+
+theorem Inv.take {S : Finset (Fin 42)} {pos seen multi lines size : ℕ}
+    (h : Inv S pos seen multi lines size) (hpos : pos < 42) :
+    Inv (insert ⟨pos, hpos⟩ S) (pos + 1) (seen ||| field GM 21 pos)
+      (multi ||| (seen &&& field GM 21 pos)) (lines ||| field LB 7 pos) (size + 1) := by
+  have hnot : (⟨pos, hpos⟩ : Fin 42) ∉ S := fun hm => absurd (h.lt _ hm) (lt_irrefl _)
+  have hGM := testBit_GM ⟨pos, hpos⟩
+  have hLB := testBit_LB ⟨pos, hpos⟩
+  simp only at hGM hLB
+  have hcnt : ∀ g, cntG (insert ⟨pos, hpos⟩ S) g =
+      cntG S g + if InGroup ⟨pos, hpos⟩ g then 1 else 0 := by
+    intro g
+    rw [cntG, cntG, filter_insert]
+    split_ifs with hg
+    · rw [card_insert_of_notMem (fun hm => hnot (mem_filter.mp hm).1)]
+    · rfl
+  refine ⟨?_, ?_, ?_, ?_, ?_⟩
+  · intro i hi
+    rcases mem_insert.mp hi with rfl | hi
+    · exact Nat.lt_succ_self _
+    · exact Nat.lt_succ_of_lt (h.lt i hi)
+  · intro g
+    rw [Nat.testBit_or, Bool.or_eq_true, h.hseen, hGM]
+    simp only [mem_insert, exists_eq_or_imp]
+    exact Or.comm
+  · intro g
+    rw [Nat.testBit_or, Bool.or_eq_true, Nat.testBit_and, Bool.and_eq_true, h.hmulti, h.hseen,
+      hGM, hcnt, ← one_le_cntG_iff]
+    split_ifs with hg <;> simp only [hg, and_true, and_false, or_false] <;> omega
+  · intro l
+    rw [Nat.testBit_or, Bool.or_eq_true, h.hlines, hLB]
+    simp only [mem_insert, exists_eq_or_imp]
+    exact Or.comm
+  · rw [h.hsize, card_insert_of_notMem hnot]
+
+theorem multi_le_seen {S : Finset (Fin 42)} {pos seen multi lines size : ℕ}
+    (h : Inv S pos seen multi lines size) (g : ℕ) :
+    multi.testBit g = true → seen.testBit g = true := by
+  rw [h.hmulti, h.hseen, ← one_le_cntG_iff]
+  omega
+
+/-- The (G) test passes if no group closing at `pos` has exactly one frame of `S`. -/
+theorem closedOk_of {S : Finset (Fin 42)} {pos seen multi lines size : ℕ}
+    (h : Inv S (pos + 1) seen multi lines size) (hpos : pos < 42)
+    (H : ∀ g, ClosesAt ⟨pos, hpos⟩ g → cntG S g ≠ 1) : closedOk true seen multi pos = true := by
+  simp only [closedOk, Bool.not_true, Bool.false_or, beq_iff_eq]
+  apply Nat.eq_of_testBit_eq
+  intro g
+  rw [Nat.zero_testBit, Nat.testBit_and, Nat.testBit_xor]
+  have hCM := testBit_CM ⟨pos, hpos⟩ g
+  simp only at hCM
+  cases hc : (field CM 21 pos).testBit g
+  · simp
+  · have hne := H g (hCM.mp hc)
+    have key : seen.testBit g = multi.testBit g := by
+      apply Bool.eq_iff_iff.mpr
+      rw [h.hseen, h.hmulti, ← one_le_cntG_iff]
+      constructor <;> intro <;> omega
+    rw [key, Bool.xor_self, Bool.false_and]
+
+/-- (G) forbids a group with exactly one frame. -/
+theorem cntG_ne_one {F : Finset (Fin 42)} (hG : condG F) (g : ℕ) : cntG F g ≠ 1 := by
+  intro h1
+  rw [cntG, card_eq_one] at h1
+  obtain ⟨i, hi⟩ := h1
+  have hiF : i ∈ F.filter (fun j => InGroup j g) := by rw [hi]; exact mem_singleton_self i
+  rw [mem_filter] at hiF
+  obtain ⟨hiF, c, hc⟩ := hiF
+  obtain ⟨j, hj, hji, hjc⟩ := hG i hiF c
+  have : j ∈ F.filter (fun j => InGroup j g) :=
+    mem_filter.mpr ⟨hj, c, by rw [← hc]; exact (groupNum_eq_iff j i c c).mpr ⟨rfl, hjc⟩⟩
+  rw [hi, mem_singleton] at this
+  exact hji this
+
+/-- A group closing at `pos` meets no frame after `pos`. -/
+theorem cntG_union_of_closes {S E : Finset (Fin 42)} {pos : ℕ} (hpos : pos < 42)
+    (hE : ∀ i ∈ E, pos < i.val) {g : ℕ} (hcl : ClosesAt ⟨pos, hpos⟩ g) :
+    cntG (S ∪ E) g = cntG S g := by
+  rw [cntG, cntG, filter_union]
+  have : E.filter (fun i => InGroup i g) = ∅ := by
+    rw [filter_eq_empty_iff]
+    rintro i hi ⟨c, hc⟩
+    exact hcl.2 i (Fin.lt_def.mpr (hE i hi)) c hc
+  rw [this, union_empty]
+
+theorem card_linesHit_eq_popc {F : Finset (Fin 42)} {lines : ℕ}
+    (h : ∀ l, lines.testBit l = true ↔ ∃ i ∈ F, (lineOfIdx i).val = l) :
+    (linesHit F).card = popc 7 lines := by
+  rw [popc_eq, ← card_map Fin.valEmbedding]
+  congr 1
+  ext l
+  simp only [mem_map, linesHit, mem_image, Fin.valEmbedding_apply, mem_filter, mem_range, h]
+  constructor
+  · rintro ⟨n, ⟨i, hi, rfl⟩, rfl⟩
+    exact ⟨(lineOfIdx i).isLt, i, hi, rfl⟩
+  · rintro ⟨-, i, hi, rfl⟩
+    exact ⟨lineOfIdx i, ⟨i, hi, rfl⟩, rfl⟩
+
+/-- Number of a group `(P, c)`. -/
+def gnum (g : Fin 8 × Fin 3) : ℕ := 7 * g.2.val + g.1.val - 1
+
+theorem gnum_inj_aux : ∀ g h : Fin 8 × Fin 3, g.1 ≠ 0 → h.1 ≠ 0 → gnum g = gnum h → g = h := by
+  decide +kernel
+
+theorem gamma_eq_popc {F : Finset (Fin 42)} {seen : ℕ}
+    (h : ∀ g, seen.testBit g = true ↔ ∃ i ∈ F, InGroup i g) : gamma F = popc 21 seen := by
+  rw [popc_eq, gamma]
+  have hne : ∀ g ∈ groupsOf F, g.1 ≠ 0 := by
+    intro g hg
+    obtain ⟨i, -, hi⟩ := mem_groupsOf.mp hg
+    rw [← hi]
+    exact valid_ne_zero _ (frameAt_valid i) _
+  rw [← card_image_of_injOn (f := gnum) (fun g hg g' hg' e => gnum_inj_aux g g' (hne g hg)
+    (hne g' hg') e)]
+  congr 1
+  ext g
+  simp only [mem_image, mem_filter, mem_range, h, mem_groupsOf, InGroup]
+  constructor
+  · rintro ⟨⟨P, c⟩, ⟨i, hi, hP⟩, rfl⟩
+    refine ⟨?_, i, hi, c, ?_⟩
+    · have := groupNum_lt i c
+      simp only [groupNum, hP] at this
+      exact this
+    · simp only [groupNum, gnum, hP]
+  · rintro ⟨-, i, hi, c, rfl⟩
+    exact ⟨(frameAt i c, c), ⟨i, hi, rfl⟩, rfl⟩
+
+theorem searchGo_succ_snd (maxs mL mG : ℕ) (useG : Bool) (k pos seen multi lines size : ℕ) :
+    (searchGo maxs mL mG useG (k + 1) pos seen multi lines size).2 =
+      (cond (closedOk useG seen multi pos)
+        (searchGo maxs mL mG useG k (pos + 1) seen multi lines size) (0, 0)).2 +
+      (cond (size < maxs && closedOk useG (seen ||| field GM 21 pos)
+          (multi ||| (seen &&& field GM 21 pos)) pos)
+        (searchGo maxs mL mG useG k (pos + 1) (seen ||| field GM 21 pos)
+          (multi ||| (seen &&& field GM 21 pos)) (lines ||| field LB 7 pos) (size + 1))
+        (0, 0)).2 := rfl
+
+theorem searchGo_zero (maxs mL mG : ℕ) (useG : Bool) (pos seen multi lines size : ℕ) :
+    searchGo maxs mL mG useG 0 pos seen multi lines size =
+      (1, cond (leafHit mL mG seen lines size) 1 0) := rfl
+
+/-- **Soundness of the search**, by induction over the frames still to decide. -/
+theorem searchGo_sound (maxs mL mG : ℕ) : ∀ k pos (S : Finset (Fin 42)) seen multi lines size,
+    pos + k = 42 → Inv S pos seen multi lines size →
+    (searchGo maxs mL mG true k pos seen multi lines size).2 = 0 →
+    ∀ E : Finset (Fin 42), (∀ i ∈ E, pos ≤ i.val) → (S ∪ E).card ≤ maxs → 1 ≤ (S ∪ E).card →
+      condG (S ∪ E) → mL ≤ (linesHit (S ∪ E)).card → mG ≤ gamma (S ∪ E) → False := by
+  intro k
+  induction k with
+  | zero =>
+    intro pos S seen multi lines size hk h hz E hE hmax h1 hG hL hγ
+    simp only [Nat.add_zero] at hk
+    subst hk
+    have hE0 : E = ∅ := by
+      rw [eq_empty_iff_forall_notMem]
+      intro i hi
+      exact absurd (hE i hi) (by omega)
+    subst hE0
+    rw [union_empty] at hmax h1 hG hL hγ
+    rw [searchGo_zero] at hz
+    have hleaf : leafHit mL mG seen lines size = true := by
+      simp only [leafHit, Bool.and_eq_true, decide_eq_true_eq]
+      refine ⟨⟨by rw [h.hsize]; exact h1, ?_⟩, ?_⟩
+      · rw [← card_linesHit_eq_popc h.hlines]; exact hL
+      · rw [← gamma_eq_popc h.hseen]; exact hγ
+    rw [hleaf] at hz
+    exact absurd hz (by decide)
+  | succ k ih =>
+    intro pos S seen multi lines size hk h hz E hE hmax h1 hG hL hγ
+    have hpos : pos < 42 := by omega
+    set p : Fin 42 := ⟨pos, hpos⟩ with hp
+    rw [searchGo_succ_snd] at hz
+    by_cases hpE : p ∈ E
+    · -- take frame `pos`
+      have hpS : p ∉ S := fun hm => absurd (h.lt p hm) (lt_irrefl _)
+      have hunion : S ∪ E = insert p S ∪ E.erase p := by
+        ext i
+        simp only [mem_union, mem_insert, mem_erase]
+        constructor
+        · rintro (hi | hi)
+          · exact Or.inl (Or.inr hi)
+          · by_cases hip : i = p
+            · exact Or.inl (Or.inl hip)
+            · exact Or.inr ⟨hip, hi⟩
+        · rintro ((rfl | hi) | ⟨-, hi⟩)
+          · exact Or.inr hpE
+          · exact Or.inl hi
+          · exact Or.inr hi
+      have hE' : ∀ i ∈ E.erase p, pos < i.val := by
+        intro i hi
+        rw [mem_erase] at hi
+        have h1 := hE i hi.2
+        have h2 : i.val ≠ pos := fun e => hi.1 (Fin.ext e)
+        omega
+      have hinv := h.take hpos
+      have hsize : size < maxs := by
+        have : (insert p S).card ≤ (S ∪ E).card := by
+          rw [hunion]; exact card_le_card subset_union_left
+        rw [card_insert_of_notMem hpS] at this
+        rw [h.hsize]; omega
+      have hok : closedOk true (seen ||| field GM 21 pos) (multi ||| (seen &&& field GM 21 pos))
+          pos = true := by
+        apply closedOk_of hinv hpos
+        intro g hcl
+        rw [← cntG_union_of_closes hpos hE' hcl, ← hunion]
+        exact cntG_ne_one hG g
+      have hsz : decide (size < maxs) = true := decide_eq_true hsize
+      rw [hsz, hok, Bool.true_and, Bool.cond_true] at hz
+      rw [hunion] at hmax h1 hG hL hγ
+      exact ih (pos + 1) (insert p S) _ _ _ _ (by omega) hinv (by omega) (E.erase p)
+        (fun i hi => hE' i hi) hmax h1 hG hL hγ
+    · -- skip frame `pos`
+      have hE' : ∀ i ∈ E, pos < i.val := by
+        intro i hi
+        have h1 := hE i hi
+        have h2 : i.val ≠ pos := fun e => hpE (by
+          have : i = p := Fin.ext e
+          rw [← this]
+          exact hi)
+        omega
+      have hinv := h.skip
+      have hok : closedOk true seen multi pos = true := by
+        apply closedOk_of hinv hpos
+        intro g hcl
+        rw [← cntG_union_of_closes hpos hE' hcl]
+        exact cntG_ne_one hG g
+      rw [hok, Bool.cond_true] at hz
+      exact ih (pos + 1) S _ _ _ _ (by omega) hinv (by omega) E (fun i hi => hE' i hi) hmax h1 hG
+        hL hγ
+
+/-- **Soundness of the probe.** If the search with the (G) test reports no hit, then no frame
+set with at most `maxs` frames, (G), at least `mL` lines and at least `mG` groups exists. -/
+theorem searchWith_sound {maxs mL mG : ℕ} (h : (searchWith maxs mL mG true).2 = 0)
+    {F : Finset (Fin 42)} (hmax : F.card ≤ maxs) (h1 : 1 ≤ F.card) (hG : condG F)
+    (hL : mL ≤ (linesHit F).card) (hγ : mG ≤ gamma F) : False := by
+  have := searchGo_sound maxs mL mG 42 0 ∅ 0 0 0 0 rfl inv_init h F (fun _ _ => Nat.zero_le _)
+  rw [empty_union] at this
+  exact this hmax h1 hG hL hγ
+
+/-- The semantic reading of `small_search`: no frame set with at most five frames has (G), (L)
+and ten groups. -/
+theorem small_search_sound {F : Finset (Fin 42)} (hF : F.card ≤ 5) (hG : condG F)
+    (hL : condL F) : gamma F < 10 := by
+  by_contra hγ
+  push Not at hγ
+  have h1 : 1 ≤ F.card := by
+    have := card_image_le (s := F) (f := lineOfIdx)
+    have hL' : 6 ≤ (linesHit F).card := hL
+    rw [linesHit] at hL'
+    omega
+  have hz : (searchWith 5 6 10 true).2 = 0 := by
+    have := small_search
+    rw [search] at this
+    rw [this]
+  exact searchWith_sound hz hF h1 hG hL hγ
 
 end YangBounds.FanoGuard
