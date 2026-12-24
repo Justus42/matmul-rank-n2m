@@ -1,0 +1,4 @@
+SUMMARY D3-3 capped 0 tables 1071 universal 0 lift-u2 0 lift-u1 0
+SUMMARY D3-3 capped 0 tables 1071 universal 0 lift-u2 0 lift-u1 0
+SUMMARY D3-3 capped 0 tables 1071 universal 0 lift-u2 0 lift-u1 0
+SUMMARY D3-3 capped 0 tables 1071 universal 0 lift-u2 0 lift-u1 0

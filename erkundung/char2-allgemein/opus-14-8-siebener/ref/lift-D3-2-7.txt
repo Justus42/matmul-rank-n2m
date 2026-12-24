@@ -1,0 +1,4 @@
+SUMMARY D3-2-7 capped 0 tables 942 universal 0 lift-u2 0 lift-u1 0
+SUMMARY D3-2-7 capped 0 tables 942 universal 0 lift-u2 0 lift-u1 0
+SUMMARY D3-2-7 capped 0 tables 942 universal 0 lift-u2 0 lift-u1 0
+SUMMARY D3-2-7 capped 0 tables 942 universal 0 lift-u2 0 lift-u1 0
