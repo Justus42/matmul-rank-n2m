@@ -338,6 +338,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: fable-m15-q-merkmal, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "F₂: {15.9, 15.10}, Qp-Zeilen (k_H = 15), Bedingung aus der Quadrik Q (H1 bis H3 aus chatgpt-m15-theta-vier)", datei: "erkundung/char2-allgemein/auftrag-fable-m15-q-merkmal.md", status: abgelegt, seit: "2026-12-25" }
   - { id: opus-14-8-kopplung, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: 14.8, h = 6, (2,2,2), Kopplung über U_r in den drei offenen Tafeln", datei: "erkundung/char2-allgemein/auftrag-opus-14-8-kopplung.md", status: vergeben, seit: "2026-12-24" }
   - { id: opus-14-3-acht, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: 14.3 mit θ ≥ 1, fehlende Bedingung bei der erfüllbaren Kopplung (8, 8, 8) (H2 (b), H3b billig / billig)", datei: "erkundung/char2-allgemein/auftrag-opus-14-3-acht.md", status: vergeben, seit: "2026-12-24" }
   - { id: opus-workflow-f2-pakete, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "neue Workflow-Datei für die F₂-Lean-Pakete (paket-sk, paket-f2-arith, paket-a12, paket-f2-induktion, paket-fano-schutz), Freigabe von Justus", datei: "erkundung/lean-machbarkeit/auftrag-opus-workflow-f2-pakete.md", status: zurueck, seit: "2026-12-24", hinweis: "#2060, Workflow, Merge durch Justus nach grünem Check" }
