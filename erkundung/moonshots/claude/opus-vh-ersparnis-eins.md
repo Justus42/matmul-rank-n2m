@@ -2,7 +2,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 # (V-h) bei Ersparnis eins in der Klasse θ ≥ 1: Rahmen, Zählung und Hängepunkte
 
-Claude Code, Auftrag `erkundung/moonshots/auftrag-opus-vh-ersparnis-eins.md`. Lesestand: `main` beim Start dieser Sitzung. Pfade sind relativ zur Wurzel des Repos. Die Programme stehen im gleichnamigen Ordner `erkundung/moonshots/claude/opus-vh-ersparnis-eins/`. `run.sh` dort ruft `pruefung.py` und `gegenproben.py` auf und vergleicht mit `referenz.txt` (etwa 10 s, braucht python3 mit numpy).
+Claude Code, Auftrag `erkundung/moonshots/auftrag-opus-vh-ersparnis-eins.md`. Lesestand: `main` bei b8fa516. Pfade sind relativ zur Wurzel des Repos. Die Programme stehen im gleichnamigen Ordner `erkundung/moonshots/claude/opus-vh-ersparnis-eins/`. `run.sh` dort ruft `pruefung.py` und `gegenproben.py` auf und vergleicht mit `referenz.txt` (etwa 10 s, braucht python3 mit numpy).
 
 Kennzeichnung: **hergeleitet** heißt, die Herleitung steht hier. **Nachgerechnet** heißt, ein Programm des Ordners prüft es. **Übernommen** heißt, es kommt aus der genannten Fundstelle und wurde hier nicht neu kontrolliert. **Vermutet** heißt, es ist nicht belegt.
 
