@@ -1,0 +1,11 @@
+VERIFY 7 u2 81 1024 8226 131072 ok N 19 vrank 19 dims 6 6 6 5 6 4 5 cost 24 limit 25 excess 0 closure 218 productrank 60
+VERIFY 9 u2 81 1024 8226 131072 ok N 19 vrank 19 dims 6 6 6 5 6 4 5 cost 24 limit 25 excess 0 closure 206 productrank 60
+VERIFY 11 u2 81 1024 8226 131072 ok N 19 vrank 19 dims 6 5 6 5 6 5 5 cost 24 limit 25 excess 0 closure 210 productrank 60
+VERIFY 12 u2 81 1024 8226 131072 ok N 19 vrank 19 dims 6 5 6 5 6 5 5 cost 24 limit 25 excess 0 closure 210 productrank 60
+VERIFY 25 u2 81 1024 8226 131072 ok N 19 vrank 19 dims 6 6 6 5 6 4 5 cost 24 limit 25 excess 0 closure 206 productrank 60
+VERIFY 29 u2 81 1024 8226 131072 ok N 19 vrank 19 dims 6 6 6 5 6 4 5 cost 24 limit 25 excess 0 closure 218 productrank 60
+VERIFY 31 u2 81 1024 8226 131072 ok N 19 vrank 19 dims 6 5 6 5 6 5 5 cost 24 limit 25 excess 0 closure 210 productrank 60
+VERIFY 146 u2 81 1024 65536 8224 ok N 19 vrank 19 dims 6 6 5 5 4 6 6 cost 24 limit 25 excess 0 closure 202 productrank 60
+VERIFY 148 u2 81 1024 65536 8224 ok N 19 vrank 19 dims 6 5 6 5 6 5 6 cost 25 limit 25 excess 0 closure 214 productrank 62
+VERIFY 177 u2 81 1024 65536 16544 ok N 19 vrank 19 dims 6 6 6 5 6 5 5 cost 25 limit 25 excess 0 closure 78 productrank 37
+VERIFY 187 u2 81 1024 65536 16544 ok N 19 vrank 19 dims 6 5 5 5 6 6 6 cost 25 limit 25 excess 0 closure 78 productrank 37

@@ -1,0 +1,3 @@
+diff-3-5 local-u2 152 lift-u2 152 local-u1 132 lift-u1 132 SAME
+diff-3-7 local-u2 152 lift-u2 152 local-u1 208 lift-u1 208 SAME
+same-7-7 local-u2 864 lift-u2 864 local-u1 1872 lift-u1 1872 SAME
