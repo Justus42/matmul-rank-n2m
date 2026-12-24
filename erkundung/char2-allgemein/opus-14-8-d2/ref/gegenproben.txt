@@ -1,0 +1,16 @@
+h7 simrank DIFF verdicts DIFF witnesses 4 check-ok 4 check-fail 0
+h7 simclosure SAME verdicts SAME witnesses 0 check-ok 0 check-fail 0
+h7 simbudget SAME verdicts SAME witnesses 0 check-ok 0 check-fail 0
+h7 simlb SAME verdicts SAME witnesses 0 check-ok 0 check-fail 0
+h7 nobound2 SAME verdicts SAME witnesses 0 check-ok 0 check-fail 0
+h7 noforbid SAME verdicts SAME witnesses 0 check-ok 0 check-fail 0
+h7 simphi SAME verdicts SAME witnesses 0 check-ok 0 check-fail 0
+h7 nopair verdicts SAME
+h7 pointcheck 826/0
+h6 simrank DIFF witnesses 72 verify-ok 2 verify-fail 70
+h6 simclosure DIFF witnesses 67 verify-ok 5 verify-fail 62
+h6 simbudget SAME witnesses 7 verify-ok 7 verify-fail 0
+h6 simlb SAME witnesses 7 verify-ok 7 verify-fail 0
+h6 nobound2 SAME witnesses 7 verify-ok 7 verify-fail 0
+h6 noforbid SAME witnesses 7 verify-ok 7 verify-fail 0
+h6 nopair verdicts SAME

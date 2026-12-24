@@ -1,0 +1,3 @@
+diff-3-5 tables 252 local-u2 152 simul-u2 0 local-u1 132 simul-u1 0 keyspaces 2064 pair 1552 full 512
+diff-3-7 tables 240 local-u2 152 simul-u2 0 local-u1 208 simul-u1 0 keyspaces 1728 pair 1312 full 416
+same-7-7 tables 1872 local-u2 864 simul-u2 0 local-u1 1872 simul-u1 0 keyspaces 6336 pair 3744 full 2592
