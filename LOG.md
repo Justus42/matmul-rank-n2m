@@ -12022,3 +12022,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-8-d2.txt`.
 - **Neuer Auftrag:** `opus-14-8-kopplung`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhunderteinundachtzigster Teil: Qp-Zeilen bei 15.10
+
+- **Abgelegt (Upload):** `chatgpt-m15-theta-vier.md` mit Prüfer. Den Auftrag hat Opus statt Dot bearbeitet.
+  - Keine der sieben Qp-Zeilen fällt.
+  - Für dim K₀ = 1 ist der reine Sechserraum bei k_H = 15 registriert: 228 Modelle in 11 Tafeln.
+  - Bei u = 2 bleiben 54 Modelle, alle mit beweglichem Rang-eins-Transporter.
+  - Offen: H1 (eine fehlende Merkmalszeile aus Q bei u = 2), H2 (u = 3, 4) und H3 (dim K₀ ≥ 2).
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-theta-vier.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

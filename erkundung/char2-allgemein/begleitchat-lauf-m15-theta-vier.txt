@@ -1,0 +1,10 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 25.12.2026, zwei Kerne, aus / gestartet, PYTHONSAFEPATH=1.
+
+chatgpt-m15-theta-vier (Upload, bearbeitet von Opus): sh chatgpt-m15-theta-vier/run.sh
+Rückgabecode 0, Wandzeit 18 min 37 s. „ALL CHECKS PASSED“.
+Gegenprobe A: checked 266 mismatches 0.
+Gegenprobe B: mode 1: 252 full spans, mode 2: 6, mode 3: 0 (mode 0: 6), je gegen die eigene Referenz.
+Gegenprobe C: Bahnüberdeckung gleich den Gaußschen Binomialkoeffizienten.
+Hinweis: Der Bericht liegt im Repo neben dem Ordner; die gleichlautende Kopie im ZIP wurde nicht übernommen.

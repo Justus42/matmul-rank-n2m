@@ -1,0 +1,11 @@
+26 c=3 T= 1137 2048 32912  models 24 u2-models 0
+26 c=3 T= 17 640 33824  models 24 u2-models 0
+26 c=3 T= 25 9248 32768  models 24 u2-models 0
+26 c=3 T= 32 8784 32768  models 24 u2-models 0
+26 c=3 T= 585 2048 32912  models 24 u2-models 0
+26 c=3 T= 617 2048 32912  models 24 u2-models 0
+26 c=3 T= 8800 1024 32768  models 24 u2-models 0
+27 c=3 T= 32 1024 32768  models 6 u2-models 0
+27 c=3 T= 8 5152 32768  models 24 u2-models 24
+28 c=3 T= 16 512 32768  models 24 u2-models 24
+28 c=4 T= 32 1024 65536  models 6 u2-models 6

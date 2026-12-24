@@ -1,0 +1,37 @@
+[1] build
+[2] register c=4 (two moving labels) and [3] c=3 (three moving labels, three parts), in parallel
+[4] survivor summary per relation table and u=2 plane test
+26 c=3 T= 1137 2048 32912  models 24 u2-models 0
+26 c=3 T= 17 640 33824  models 24 u2-models 0
+26 c=3 T= 25 9248 32768  models 24 u2-models 0
+26 c=3 T= 32 8784 32768  models 24 u2-models 0
+26 c=3 T= 585 2048 32912  models 24 u2-models 0
+26 c=3 T= 617 2048 32912  models 24 u2-models 0
+26 c=3 T= 8800 1024 32768  models 24 u2-models 0
+27 c=3 T= 32 1024 32768  models 6 u2-models 0
+27 c=3 T= 8 5152 32768  models 24 u2-models 24
+28 c=3 T= 16 512 32768  models 24 u2-models 24
+28 c=4 T= 32 1024 65536  models 6 u2-models 6
+[5] counter-check B runs in the background: mutated models on c=4
+[6] counter-check A: independent recomputation (python, other parametrisation, det by evaluation in GF(256))
+survivors B*=26 c=3 moving-rank-one=False: 168
+survivors B*=27 c=3 moving-rank-one=False: 6
+survivors B*=27 c=3 moving-rank-one=True: 24
+survivors B*=28 c=3 moving-rank-one=True: 24
+survivors B*=28 c=4 moving-rank-one=True: 6
+survivors B*=26 dim(targets cap Y_univ)=38: 168
+survivors B*=27 dim(targets cap Y_univ)=39: 6
+survivors B*=27 dim(targets cap Y_univ)=40: 24
+survivors B*=28 dim(targets cap Y_univ)=41: 30
+checked 266 mismatches 0
+    waiting for counter-check B
+    mode 1: 252 full spans (mode 0: 6)
+    mode 2: 6 full spans (mode 0: 6)
+    mode 3: 0 full spans (mode 0: 6)
+[7] counter-check C: orbit cover counts equal Gaussian binomials
+ALL CHECKS PASSED
+
+real	11m44.018s
+user	26m29.138s
+sys	0m0.596s
+rc=0
