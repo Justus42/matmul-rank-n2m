@@ -1,0 +1,12 @@
+Nachlauf des Begleitchats, 24.12.2026 (außerhalb der Stufen, kein Status)
+
+1) Opus #2042, opus-sechzehner-defekt/run.sh (PYTHONSAFEPATH=1 sh run.sh, 2 Kerne, parallel zu einem anderen Lauf)
+   rc=0, "run.sh: output equals referenz.txt", sechs Gegenproben "detected", real 12m8s
+
+2) Opus #2040, opus-sechzehner-theta-karte/run.sh
+   rc=0, "run.sh: output equals referenz.txt", real 1.5s
+
+3) Dot, chatgpt-sechzehner-defekt-m15/run.sh (erkundung/char2-allgemein/)
+   rc=0, alle Referenzvergleiche OK, Gegenproben 1 und 2 "erkannt", real 1m4s
+
+4) Opus #2041 (opus-14-8-siebener): Nachlauf läuft noch, nicht Teil dieser Ablage.

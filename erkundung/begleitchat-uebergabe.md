@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **972.**, der nächste der **973.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **973.**, der nächste der **974.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -501,3 +501,9 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
     2. die Klasse θ ≥ 1, wohl der nicht straffe Zweig von 13.3, 14.3 und 15.3 (`opus-sechzehner-theta-karte`).
   - Ist beides zu, folgt R₂ = 5m für m ≤ 15 einheitlich, und die Lean-Arbeit schrumpft auf diese Bausteine.
   - LOG-Teil 972, nächster der 973.
+- **24.12., 11:45:** Die straffe Seite des Sechzehner-Satzes ist für m ≤ 15 geschlossen (#2038, #2042, Dots m = 15). Die Gegenlesungen sind vergeben.
+  - **Offen für 70 und 75:** nur noch die Klasse θ ≥ 1, also 14.3 mit θ ≥ 1, der Rest von 14.8, 15.3 mit θ ≥ 1 und {15.9, 15.10}.
+  - **Für 60 und 65:** Unter (IH) tragen der straffe Satz und die 13.3-Kette. Das könnte die Lean-Pakete für C₁₂ und E₁₁ ersetzen. Prüfen, sobald die Gegenlesung zurück ist.
+  - **Eingangsfrage:** Hopcroft–Kerr ⟨2,2,9⟩ ≥ 31 über F₂.
+  - #2041 ist noch nicht abgelegt (Nachlauf etwa 45 Minuten).
+  - LOG-Teil 973, nächster der 974.

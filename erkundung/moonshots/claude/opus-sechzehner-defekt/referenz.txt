@@ -1,0 +1,80 @@
+== kontrolle.py
+3x2x16-r79-gf2.json: Brent True, |Omega| = 17, m = 16, universal dimension 16, real span 16
+   b = 2, profiles (r, w, e) = [(11, 11, 0), (11, 11, 0), (9, 9, 0)]
+   rank V_0 = 31 (2m - 1 = 31), sum of colour ranks 31, V_0 + classes 48 (3m = 48), R injective True
+   local (T2) test at every point and colour: True; local kernels exact: True
+   Lemma S over 224 tested subspaces: smallest slack 2j - 1 - lhs = 0 (U_T, j = 9)
+3x2x16-r79-gf2-codex.json: Brent True, |Omega| = 17, m = 16, universal dimension 16, real span 16
+   b = 2, profiles (r, w, e) = [(11, 11, 0), (10, 10, 0), (10, 10, 0)]
+   rank V_0 = 31 (2m - 1 = 31), sum of colour ranks 31, V_0 + classes 48 (3m = 48), R injective True
+   local (T2) test at every point and colour: True; local kernels exact: True
+   Lemma S over 264 tested subspaces: smallest slack 2j - 1 - lhs = 0 (G_(7,2), j = 1)
+3x2x17-r84-gf2.json: Brent True, |Omega| = 18, m = 17, universal dimension 17, real span 17
+   b = 2, profiles (r, w, e) = [(12, 12, 0), (11, 11, 0), (10, 10, 0)]
+   rank V_0 = 33 (2m - 1 = 33), sum of colour ranks 33, V_0 + classes 51 (3m = 51), R injective True
+   local (T2) test at every point and colour: True; local kernels exact: True
+   Lemma S over 231 tested subspaces: smallest slack 2j - 1 - lhs = 0 (U_T, j = 9)
+3x2x18-r89-gf2.json: Brent True, |Omega| = 19, m = 18, universal dimension 18, real span 18
+   b = 2, profiles (r, w, e) = [(13, 13, 0), (11, 11, 0), (11, 11, 0)]
+   rank V_0 = 35 (2m - 1 = 35), sum of colour ranks 35, V_0 + classes 54 (3m = 54), R injective True
+   local (T2) test at every point and colour: True; local kernels exact: True
+   Lemma S over 261 tested subspaces: smallest slack 2j - 1 - lhs = 0 (U_T, j = 9)
+all checks passed
+== bsuche 13
+m = 13: delta = (6, 7), excess = (0, 2, 0)
+   type 10.9.1    T-lists    220, search nodes     154384, survivors 0
+   type 11.10.1   T-lists     22, search nodes       1070, survivors 0
+   type 11.10.2   T-lists     22, search nodes       1848, survivors 0
+   type 11.11.1   T-lists      2, search nodes        170, survivors 0
+   T-lists 266, T-assignments 2408448, after the T-only test 49152, search nodes 157472
+   nodes with (B1) 798, nodes with (B3) 0, survivors 0
+no space B exists
+== bsuche 14
+m = 14: delta = (7, 7), excess = (1, 1, 1)
+   type 10.9.1    T-lists    880, search nodes    5378324, survivors 0
+   type 11.10.1   T-lists    132, search nodes     151280, survivors 0
+   type 11.10.2   T-lists    132, search nodes     194506, survivors 0
+   type 11.11.1   T-lists     24, search nodes      19328, survivors 0
+   type 11.12.1   T-lists      2, search nodes        982, survivors 0
+   T-lists 1170, T-assignments 26656768, after the T-only test 1053270, search nodes 5744420
+   nodes with (B1) 33178, nodes with (B3) 0, survivors 0
+no space B exists
+== bsuche 15
+m = 15: delta = (7, 8), excess = (2, 2, 0)
+   type 10.9.1    T-lists   2860, search nodes   91490200, survivors 0
+   type 11.10.1   T-lists    572, search nodes    2422067, survivors 0
+   type 11.10.2   T-lists    572, search nodes    2821451, survivors 0
+   type 11.11.1   T-lists    156, search nodes     385712, survivors 0
+   type 11.12.1   T-lists     26, search nodes      32854, survivors 0
+   type 14.13.49  T-lists      2, search nodes        116, survivors 0
+   T-lists 4188, T-assignments 201244672, after the T-only test 9183185, search nodes 97152400
+   nodes with (B1) 682254, nodes with (B3) 0, survivors 0
+no space B exists
+== braum.py 13
+m = 13: delta = (6, 7), excess = (0, 2, 0)
+   type 10.9.1    T-lists    220, search nodes     154384, survivors 0
+   type 11.10.1   T-lists     22, search nodes       1070, survivors 0
+   type 11.10.2   T-lists     22, search nodes       1848, survivors 0
+   type 11.11.1   T-lists      2, search nodes        170, survivors 0
+   T-lists 266, T-assignments 2408448, after the T-only test 49152, search nodes 157472
+   nodes with (B1) 798, nodes with (B3) 0, survivors 0
+no space B exists
+== suche.py 13
+m = 13: profile (r, w, e) = [(10, 8, 1), (8, 8, 0), (7, 7, 0)], delta = [3, 6, 7], excess = [0, 2, 0]
+   type choices (type, defect colour, order of the other two colours): 10 over 4 types
+   frame configurations after the frame filters: 25683, after the local test in the defect colour: 25683
+   configurations with local kernels: 887144
+      ended at lambda    0
+      ended at dimension 0
+      ended at kernels   0
+      ended at T3        0
+      ended at profile   887144
+      ended at T1        0
+      ended at T2        0
+      ended at S1        0
+      ended at pass      0
+   type 10.9.1    profile:873192
+   type 11.10.1   profile:6016
+   type 11.10.2   profile:7936
+   surviving configurations: 0
+no configuration survives

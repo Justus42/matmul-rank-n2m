@@ -1,0 +1,47 @@
+mode relaxed: group order 1008, admissible frame sets with at most 11 frames: 250488
+   groups 10, frames  9: 1 types, 168 frame sets
+   groups 11, frames  9: 2 types, 672 frame sets
+   groups 11, frames 10: 2 types, 756 frame sets
+   groups 11, frames 11: types not counted, 252 frame sets
+   groups 12, frames  9: 5 types, 3696 frame sets
+   groups 12, frames 10: 3 types, 1680 frame sets
+   groups 13, frames 10: 22 types, 18900 frame sets
+   groups 13, frames 11: types not counted, 16884 frame sets
+   groups 14, frames 10: 21 types, 18144 frame sets
+   groups 14, frames 11: types not counted, 101808 frame sets
+   groups 15, frames 10: 14 types, 11004 frame sets
+   groups 15, frames 11: types not counted, 76524 frame sets
+search with ordering: pairs (F_1, F_2) with at most 16 frames together: 1892244
+configurations: 1382033
+   group rank 17, merged places 15: 180
+   group rank 17, merged places 16: 195
+   group rank 18, merged places 14: 63
+   group rank 18, merged places 15: 295
+   group rank 18, merged places 16: 17786
+   group rank 19, merged places 14: 619
+   group rank 19, merged places 15: 14909
+   group rank 19, merged places 16: 84089
+   group rank 20, merged places 14: 152
+   group rank 20, merged places 15: 10964
+   group rank 20, merged places 16: 143867
+   group rank 21, merged places 14: 34
+   group rank 21, merged places 15: 16896
+   group rank 21, merged places 16: 211063
+   group rank 22, merged places 14: 5
+   group rank 22, merged places 15: 10198
+   group rank 22, merged places 16: 285136
+   group rank 23, merged places 15: 16963
+   group rank 23, merged places 16: 260641
+   group rank 24, merged places 15: 11333
+   group rank 24, merged places 16: 164465
+   group rank 25, merged places 15: 3216
+   group rank 25, merged places 16: 90985
+   group rank 26, merged places 16: 34091
+   group rank 27, merged places 16: 3888
+   relations of seed type 0: 1196952 configurations, group rank 18 to 27
+   relations of seed type 1: 166973 configurations, group rank 18 to 23
+   relations of seed type 2: 17784 configurations, group rank 17 to 18
+   relations of seed type 3: 324 configurations, group rank 17 to 17
+type triples that occur: 516
+configurations with group rank <= 17: 375, failing the universal test: 375, surviving: 0
+no configuration for m = 14 and m = 15

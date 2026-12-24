@@ -1,0 +1,2 @@
+raw rows 28 unique oriented models 22
+coverage [(('A', 1), 2), (('A', 3), 4), (('C', 1), 4), (('C', 3), 8), (('C', 6), 4)]

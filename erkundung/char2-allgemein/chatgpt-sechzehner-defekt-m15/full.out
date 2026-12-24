@@ -1,0 +1,14 @@
+pairs.txt: OK
+marked.txt: OK
+marked-register.json: OK
+quotient.txt: OK
+quotient-register.json: OK
+coverage.txt: OK
+lift1.txt: OK
+lift3.txt: OK
+six.txt: OK
+Gegenprobe 1 (relative Bilanz entfernt): erkannt
+Gegenprobe 2 (Klassenvertreter durch Endpunkt ersetzt): erkannt
+Alle Referenzvergleiche und Gegenproben OK.
+
+Vollständiger Lauf: 39.996 Sekunden Wandzeit; Rückgabecode 0.

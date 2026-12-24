@@ -1,0 +1,25 @@
+START A 11 12 6
+RESULT {'alloc': 196, 'space': 7480}
+START A 11 12 7
+RESULT {'alloc': 196, 'space': 42}
+START C 11 12 6
+RESULT {'alloc': 196, 'space': 9516, 'pool': 28}
+START C 11 12 7
+RESULT {'alloc': 196, 'space': 128}
+START C 11 12 6
+RESULT {'alloc': 196, 'space': 9516, 'pool': 28}
+START C 11 12 7
+RESULT {'alloc': 196, 'space': 128}
+START A 11 12 6
+RESULT {'alloc': 196, 'space': 7480}
+START A 11 12 7
+RESULT {'alloc': 196, 'space': 42}
+START C 11 12 6
+RESULT {'alloc': 196, 'space': 9516, 'pool': 28}
+START C 11 12 7
+RESULT {'alloc': 196, 'space': 128}
+START C 11 12 6
+RESULT {'alloc': 196, 'space': 9516, 'pool': 28}
+START C 11 12 7
+RESULT {'alloc': 196, 'space': 128}
+TOTAL {'alloc': 2352, 'space': 53620, 'pool': 112}
