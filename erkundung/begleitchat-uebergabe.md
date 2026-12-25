@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **983.**, der nächste der **984.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **984.**, der nächste der **985.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -533,3 +533,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 982, nächster der 983.
 - **25.12., 09:40:** 14.8 vollständig ausgeschlossen (#2070, nicht gegengelesen; Gegenlesung an Antigravity). 15.x Qp: Fable reduziert auf 30 (u = 2) bzw. 66 (u = 3) Modelle; als Nächstes `opus-m15-qp-farben`. 14.3 hängt am Löser bei (8, 8, 8); dafür ist eine Idee nötig, Kandidat Fable.
   - LOG-Teil 983, nächster der 984.
+- **25.12., 09:35:** Dot bekommt 14.3 bei (8, 8, 8) (`chatgpt-14-3-acht`). Seine Vorschläge F₃ m = 17, ⟨4,2,5⟩ char 2, ⟨4,2,6/7⟩ und die Körperabstandsschranke als Eintrag stehen nach dem F₂-Eintrag an.
+  - LOG-Teil 984, nächster der 985.
