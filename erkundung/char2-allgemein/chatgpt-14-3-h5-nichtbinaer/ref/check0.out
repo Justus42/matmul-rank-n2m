@@ -1,0 +1,3 @@
+nonbin-1 {'input': 4496, 'key': 2880, 'rest': 1104, 'branches': 11472, 'growth': 512} k {0: 4512, 1: 4128, 2: 2832}
+nonbin-2 {'input': 2044, 'key': 1540, 'rest': 240, 'branches': 6800, 'growth': 264} k {0: 2848, 1: 2240, 2: 1712}
+cache CacheInfo(hits=53000, misses=352, maxsize=None, currsize=352)
