@@ -1,0 +1,29 @@
+pi 1
+((0, 0, 0), 0, 2, 1, 15, 'Y injection')
+((0, 1, 0), 0, 1, 1, 16, 'remaining labels')
+((1, 1, 0), 0, 0, 0, 17, 'remaining labels')
+((0, 0, 1), -1, 1, 1, 16, 'arithmetic')
+((1, 0, 1), -1, 0, 0, 17, 'arithmetic')
+((0, 1, 1), -1, 0, 1, 17, 'arithmetic')
+((1, 1, 1), -1, -1, 0, 18, 'arithmetic')
+((2, 1, 1), -1, -2, -1, 19, 'arithmetic')
+pi 2
+((0, 0, 0), 1, 4, 2, 15, 'packet injection')
+((0, 1, 0), 1, 3, 2, 16, 'single packet, theta=1')
+((0, 0, 1), 0, 3, 2, 16, 'three distinct Y null colours, theta=1')
+((1, 0, 1), 0, 2, 1, 17, 'Y injection')
+((0, 1, 1), 0, 2, 2, 17, 'remaining labels')
+((1, 1, 1), 0, 1, 1, 18, 'remaining labels')
+((2, 1, 1), 0, 0, 0, 19, 'remaining labels')
+higher theta, u 0 Omega 17
+(2, (0, 2, 2), 'same Y null') {'aligned': 387, 'budget': 3648, 'cap_K5': 1371, 'generic': 387, 'kernel triples': 3} example ((6, 10, 9), (6, 8, 8), (2, 1, 0), ((0,), (0,), (0, 1, 2, 3)), ((0,), (0, 1), (0, 1, 2, 3)), 7, 1)
+(2, (1, 1, 2), 'different Y null') {'aligned': 672, 'budget': 5268, 'cap_K5': 2016, 'generic': 672, 'kernel triples': 6} example ((6, 7, 12), (6, 7, 10), (2, 1, 0), ((0,), (0, 1), (0, 2)), ((0,), (0, 1), (0, 1, 2, 3)), 7, 1)
+higher theta, u 1 Omega 18
+(2, (0, 2, 2), 'one Y') {'aligned': 327, 'budget': 2964, 'cap_K5': 1098, 'generic': 1098, 'kernel triples': 3} example ((6, 9, 10), (6, 8, 9), (2, 1, 0), ((0,), (0,), (0, 1, 2, 3)), ((0,), (0, 1), (0, 1, 2, 3)), 4, 0)
+(2, (1, 1, 2), 'one Y') {'aligned': 732, 'budget': 7704, 'cap_K5': 2652, 'generic': 2652, 'kernel triples': 12} example ((6, 7, 12), (6, 7, 10), (2, 1, 0), ((0,), (0, 1), (0, 2)), ((0,), (0, 1), (0, 1, 2, 3)), 8, 1)
+(3, (1, 2, 2), 'one Y') {'aligned': 531, 'budget': 10107, 'cap_K5': 1929, 'generic': 1929, 'kernel triples': 3} example ((6, 9, 10), (6, 8, 8), (2, 1, 1), ((0,), (0,), (0, 1)), ((0,), (0, 1), (0, 1)), 4, 1)
+higher theta, u 2 Omega 19
+(2, (0, 2, 2), 'no Y') {'aligned': 60, 'budget': 1632, 'cap_K5': 483, 'generic': 483, 'kernel triples': 3} example ((6, 9, 10), (6, 8, 9), (2, 1, 0), ((0,), (0,), (0, 1, 2, 3)), ((0,), (0, 1), (0, 1, 2, 3)), 5, 0)
+(2, (1, 1, 2), 'no Y') {'aligned': 468, 'budget': 9702, 'cap_K5': 2508, 'generic': 2508, 'kernel triples': 21} example ((6, 7, 12), (6, 7, 10), (2, 1, 0), ((0,), (0, 1), (0, 2)), ((0,), (0, 1), (0, 1, 2, 3)), 9, 1)
+(3, (1, 2, 2), 'no Y') {'aligned': 819, 'budget': 22329, 'cap_K5': 3699, 'generic': 3699, 'kernel triples': 9} example ((6, 9, 10), (6, 8, 8), (2, 1, 1), ((0,), (0,), (0, 1)), ((0,), (0, 1), (0, 1)), 5, 1)
+(4, (2, 2, 2), 'no Y') {'aligned': 63, 'budget': 12615, 'cap_K5': 561, 'generic': 561, 'kernel triples': 1} example ((6, 9, 10), (6, 8, 8), (2, 1, 1), ((0,), (0,), (0,)), ((0,), (0, 1), (0, 1)), 5, 1)

@@ -1,0 +1,23 @@
+subspaces 0: 1
+subspaces 1: 7
+subspaces 2: 7
+subspaces 3: 1
+all tuples 730541 independent 698740
+deficit 0 normal 3 count 147
+deficit 0 normal 6 count 55713
+deficit 1 normal 6 count 882
+deficit 1 normal 8 count 4704
+deficit 2 normal 3 count 7350
+deficit 2 normal 6 count 289884
+deficit 3 normal 6 count 162288
+deficit 3 normal 7 count 42336
+deficit 4 normal 3 count 79625
+deficit 4 normal 5 count 14112
+deficit 4 normal 6 count 4704
+deficit 5 normal 5 count 7056
+deficit 6 normal 3 count 44100
+deficit 7 normal 3 count 14112
+deficit 10 normal 0 count 3528
+max normal 8
+no saturation witness 9
+six-direction witness 9
