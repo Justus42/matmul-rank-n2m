@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1007.**, der nächste der **1008.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1008.**, der nächste der **1009.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -581,3 +581,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 1006, nächster der 1007 (Zahlwort „tausendundsiebter“).
 - **26.12., 00:50:** Dot H5-Reste bei θ = 2 abgelegt (298 von 1 265 fallen, Rest 967). Nächster Dot-Auftrag: chatgpt-14-3-h5-saettigung.
   - LOG-Teil 1007, nächster der 1008 (Zahlwort „tausendundachter“).
+- **26.12., 01:00:** u = 4 (sechs Modelle) an Antigravity, parallel zu Dot (H5-Sättigung) und Opus (H6 ungesättigt).
+  - LOG-Teil 1008, nächster der 1009 (Zahlwort „tausendundneunter“).
