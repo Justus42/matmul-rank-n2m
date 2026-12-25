@@ -12242,3 +12242,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Nicht gegengelesen. Prüfer nachgelaufen (im selben Lauf-Protokoll).
 - **Neue Aufträge:** `opus-gegenlesung-m15-qp` (die ganze Qp-Kette bei m = 15), `chatgpt-14-3-theta-zwei-binaer` (binäre Masken bei θ ≥ 2, vor u = 4), `opus-theta-zwei-laenge` (nichtbinäres θ ≥ 2 mit der Länge) und `chatgpt-m15-u-vier` (danach).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, tausendster Teil: die binären Masken bei θ ≥ 2
+
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-theta-zwei-binaer.md` mit Prüfer.
+  - Satz L: Alle vollen Labelrelationen einer Farbe haben höchstens eine gemeinsame α-Richtung. Der billige Relationskern erzwingt eine gemeinsame K-Graphstruktur.
+  - Affiner Preis L1.
+  - Alle binären Masken von H4 außen (2 108) und von H5 bei θ = 2, 3 (54 180 und 55 965) sind ausgeschlossen. Jedes verträgliche Modell ist gesättigt, damit farbdirekt, und B′ gibt |Ω| ≤ 16.
+  - Nicht gegengelesen.
+- **Aufgenommen:** #2102 (Opus, `opus-theta-zwei-laenge`).
+  - Der nichtbinäre Typ (3,1) ist nicht ausgeschlossen.
+  - Neu: Kreuzidentität, Satz P als Gleichung, Labelisomorphismus, Paketgeometrie.
+  - Hängestelle und Wiedereinstiege in §7, gescheiterte Ansätze in `versuche/V-OTZL-theta-zwei-laenge.md`.
+  - Nicht gegengelesen.
+- **Aufgenommen:** #2103 (Opus, `opus-gegenlesung-m15-qp`). Die Qp-Kette bei m = 15 (dim K₀ = 1, ε = 0, u = 2 und 3) trägt mit Präzisierungen; kein Schritt trägt nicht. Am empfindlichsten ist rem = 0 in der Tafel T = (16,512,32768). `f2-m15-q-merkmal`, `f2-m15-qp-farben` (gegengelesen von einer anderen Opus-Sitzung), `f2-m15-qp-rest` und `f2-m15-u-drei` stehen auf gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-theta-zwei-binaer.txt`.
+- **Lage bei 14.3:** Offen sind nur noch die nichtbinären θ ≥ 2-Teile von H4 außen und H5 sowie H6 bei θ ≥ 2.
+- **Neue Aufträge:** `antigravity-gegenlesung-theta-zwei` und `chatgpt-14-3-h4-nichtbinaer` (vor `chatgpt-m15-u-vier`).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

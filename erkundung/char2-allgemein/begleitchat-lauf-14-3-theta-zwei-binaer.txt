@@ -1,0 +1,11 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachläufe des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1, pip ohne geerbtes PIP_TARGET.
+
+chatgpt-14-3-theta-zwei-binaer (Upload): sh chatgpt-14-3-theta-zwei-binaer/run.sh
+Rückgabecode 0, Wandzeit 1 min 31 s. „all reference comparisons and negative controls passed“.
+Die Eingaberegister unter input/ sind byte-gleich mit Dateien auf main: h4.jsonl = chatgpt-14-3-h4/ref/rest.jsonl, h5.jsonl = chatgpt-14-3-h5/ref/bin.jsonl, u1.jsonl = chatgpt-14-3-h5/ref/uone-bin.jsonl.
+Die Ausschlüsse ruhen auf den Handschritten §2 (Satz L, affiner Preis L1) und §3 (gemeinsamer K-Schnitt, Endschluss mit B′); die Programme führen die notwendigen Aufzählungen vollständig aus.
+
+opus-theta-zwei-laenge (#2102): sh erkundung/moonshots/claude/opus-theta-zwei-laenge/run.sh
+Rückgabecode 0, Wandzeit 8 s.

@@ -1,0 +1,3 @@
+hist 5 14 0 12192
+hist 5 16 0 5040
+h5 rows 54180 survivors 0 subsets 2564692 indep/ref-cut 597870 cross-cut 660944 lowcap 8818 unions 0 localtypes 1910 jointtypes 49048 jointnodes 18912

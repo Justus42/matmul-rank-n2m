@@ -1,0 +1,70 @@
+input/h4.jsonl: OK
+input/h5.jsonl: OK
+input/u1.jsonl: OK
+h4 rows 2108
+h5 rows 54180
+u1 rows 55965
+hist 5 14 0 672
+hist 5 16 0 432
+h4 rows 2108 survivors 0 subsets 2445660 indep/ref-cut 447484 cross-cut 1711244 lowcap 176 unions 0 localtypes 800 jointtypes 3260 jointnodes 1440
+h4.final.rest rows 0
+hist 5 14 0 12192
+hist 5 16 0 5040
+h5 rows 54180 survivors 0 subsets 2564692 indep/ref-cut 597870 cross-cut 660944 lowcap 8818 unions 0 localtypes 1910 jointtypes 49048 jointnodes 18912
+h5.final.rest rows 0
+hist 5 14 0 12540
+hist 5 16 0 8844
+u1 rows 55965 survivors 0 subsets 3306100 indep/ref-cut 1828848 cross-cut 551658 lowcap 14022 unions 0 localtypes 4103 jointtypes 43055 jointnodes 25296
+u1.final.rest rows 0
+7 8 0 5 lower 1 direct 10648
+15 9 0 5 lower 3 direct 177
+17 9 1 5 lower 1 direct 98686
+79 11 1 5 lower 6 direct 42
+81 10 0 5 lower 27 direct 1671
+535 11 0 5 lower 30 direct 78
+791 12 1 5 lower 12 direct 12
+3665 12 1 5 lower 0 direct 0
+9361 11 1 5 lower 0 direct 0
+10513 12 0 5 lower 3 direct 381
+41239 13 1 5 lower 12 direct 12
+9 11 0 0 lower 0 direct 0
+9 11 1 0 lower 1 direct 1
+1 8 0 5 lower 1 direct 2710
+1 9 0 5 lower 1 direct 13258
+1 9 1 5 lower 1 direct 13258
+9 10 0 5 lower 27 direct 405
+15 11 0 5 lower 27 direct 3681
+73 11 1 5 lower 6 direct 6
+191 12 1 5 lower 0 direct 0
+599 12 1 5 lower 12 direct 12
+5207 13 1 5 lower 12 direct 12
+7 9 0 6 lower 1 direct 98686
+15 10 0 6 lower 27 direct 1671
+63 11 0 5 lower 6 direct 42
+63 11 0 6 lower 6 direct 42
+521 11 1 5 lower 18 direct 36
+575 12 1 5 lower 0 direct 0
+3599 12 1 6 lower 0 direct 0
+4680 11 1 5 lower 0 direct 0
+5135 12 1 6 lower 12 direct 24
+33953 12 0 5 lower 3 direct 381
+local direct checks 32
+h4 rows 2108 survivors 376 subsets 2438674 indep/ref-cut 447484 cross-cut 1708810 lowcap 176 unions 3484 localtypes 788 jointtypes 3200 jointnodes 184
+h4.nopoint.rest rows 376
+counterprobe h4 nopoint detected (7)
+h4 rows 2108 survivors 1916 subsets 14324 indep/ref-cut 7342 cross-cut 3018 lowcap 176 unions 3964 localtypes 0 jointtypes 0 jointnodes 0
+h4.nojoint.rest rows 1916
+counterprobe h4 nojoint detected (7)
+h5 rows 54180 survivors 4424 subsets 2554049 indep/ref-cut 596974 cross-cut 658190 lowcap 8818 unions 17203 localtypes 1818 jointtypes 48583 jointnodes 1736
+h5.nopoint.rest rows 4424
+counterprobe h5 nopoint detected (7)
+h5 rows 54180 survivors 43200 subsets 273603 indep/ref-cut 148029 cross-cut 24079 lowcap 8818 unions 101495 localtypes 0 jointtypes 0 jointnodes 0
+h5.nojoint.rest rows 43200
+counterprobe h5 nojoint detected (7)
+u1 rows 55965 survivors 3696 subsets 3274026 indep/ref-cut 1812927 cross-cut 545300 lowcap 14022 unions 12476 localtypes 3957 jointtypes 42171 jointnodes 2406
+u1.nopoint.rest rows 3696
+counterprobe u1 nopoint detected (7)
+u1 rows 55965 survivors 37957 subsets 349814 indep/ref-cut 248421 cross-cut 15973 lowcap 14022 unions 85420 localtypes 0 jointtypes 0 jointnodes 0
+u1.nojoint.rest rows 37957
+counterprobe u1 nojoint detected (7)
+all reference comparisons and negative controls passed

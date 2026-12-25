@@ -1,0 +1,25 @@
+Rmax (1, 0, None, None) m 3 dim 27 covers True
+Rmax (2, 0, None, None) m 6 dim 54 covers True
+Rmax (3, 0, None, None) m 9 dim 81 covers True
+Rmax (0, 1, 7, None) m 5 dim 48 covers True
+Rmax (0, 1, 1, 1) m 5 dim 46 covers True
+Rmax (3, 1, None, None) m 15 dim 141 covers True
+search (1, 0, None, None) rounds 300 seed 1 best 15 covers True
+search (0, 1, 1, 1) rounds 6000 seed 11 best 26 covers True
+register rows 3148 nonbinary 1040
+  compatible 888
+  compatible:minbeta6 208
+  compatible:minbeta7 680
+  different-points:equal:delta-in-gamma 744
+  different-points:equal:delta-new 152
+  equal-points:equal 48
+  equal-points:only1 48
+  equal-points:only2 48
+  incompatible 152
+  minbeta6 236
+  minbeta7 804
+  a0 (0, 0, 1) 186
+  a0 (0, 1, 1) 186
+  a0 (1, 0, 1) 186
+  a0 (1, 1, 1) 186
+  a0 P 144
