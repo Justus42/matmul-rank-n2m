@@ -1,0 +1,1 @@
+hebung schranken [8, 8, 8] --ohne-n omega>=16 cadical153 SAT

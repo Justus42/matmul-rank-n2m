@@ -1,0 +1,5 @@
+modell 1 dimV=27 beta=[6, 9, 9] D=[8, 10, 10] u=[8, 8, 8] fK=3 f1_verletzt=0 realisierbar=17 normalenrang=12 sum_dim_Y_Omega=14 dim_R_Y=53 dim_R_Omega=14 rang_eins_spann=65 dim_R=69 schnitt_tauK=2 tau3K_im_spann=1 spann_plus_tauK=69 ok []
+modell 2 dimV=27 beta=[6, 9, 9] D=[8, 10, 10] u=[8, 8, 8] fK=3 f1_verletzt=0 realisierbar=16 normalenrang=12 sum_dim_Y_Omega=13 dim_R_Y=53 dim_R_Omega=13 rang_eins_spann=65 dim_R=69 schnitt_tauK=2 tau3K_im_spann=1 spann_plus_tauK=69 ok []
+modell 3 dimV=27 beta=[6, 9, 9] D=[8, 10, 10] u=[8, 8, 8] fK=3 f1_verletzt=0 realisierbar=17 normalenrang=12 sum_dim_Y_Omega=14 dim_R_Y=53 dim_R_Omega=14 rang_eins_spann=65 dim_R=69 schnitt_tauK=2 tau3K_im_spann=1 spann_plus_tauK=69 ok []
+modell 4 dimV=27 beta=[6, 9, 9] D=[8, 10, 10] u=[8, 8, 8] fK=3 f1_verletzt=0 realisierbar=16 normalenrang=12 sum_dim_Y_Omega=13 dim_R_Y=53 dim_R_Omega=13 rang_eins_spann=65 dim_R=69 schnitt_tauK=2 tau3K_im_spann=1 spann_plus_tauK=69 ok []
+geprueft: 4 modelle
