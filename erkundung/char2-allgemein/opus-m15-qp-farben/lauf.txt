@@ -1,0 +1,46 @@
+Referenzlauf: dash, aus / gestartet, PYTHONSAFEPATH=1, taskset -c 0,1, 2026-12-25T10:11Z
+g++: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0; python3: Python 3.13.18
+
+[1] build
+[2] rank bound on every (theta, n) of the register, all 30 models, two processes
+[3] reference to the register of fable-m15-q-merkmal: same number of classes and of passing classes
+[4] counter-check A: independent recomputation of the bound on sampled pairs (python)
+    sampled pairs 4021, differences 0, structure lemma Z violations 0
+[5] counter-check B: without the form condition the maximal colouring reaches all targets
+[6] counter-check C: strong relaxed test, annealing on the first remaining pairs of one model per table
+    28 4 10 2 6 | 32 1024 65536 | strong relaxed test, best count after annealing on 20 pairs: 35:2 36:3 37:6 38:9
+    28 3 67 3 6 7 | 16 512 32768 | strong relaxed test, best count after annealing on 20 pairs: 36:2 37:4 38:10 39:4
+    28 4 10 2 6 | 32 1024 65536 : rank bound excludes 2130, remaining pairs 249 in 103 classes
+    28 4 13 3 2 | 32 1024 65536 : rank bound excludes 2130, remaining pairs 249 in 103 classes
+    28 4 16 3 6 | 32 1024 65536 : rank bound excludes 2130, remaining pairs 249 in 103 classes
+    28 4 31 6 2 | 32 1024 65536 : rank bound excludes 2130, remaining pairs 249 in 103 classes
+    28 4 32 6 3 | 32 1024 65536 : rank bound excludes 2130, remaining pairs 249 in 103 classes
+    28 4 7 2 3 | 32 1024 65536 : rank bound excludes 2130, remaining pairs 249 in 103 classes
+    28 3 124 6 2 1 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 125 6 2 3 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 126 6 2 5 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 127 6 2 7 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 128 6 3 1 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 129 6 3 2 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 130 6 3 4 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 131 6 3 7 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 28 2 3 4 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 29 2 3 5 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 30 2 3 6 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 31 2 3 7 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 40 2 6 1 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 41 2 6 3 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 42 2 6 5 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 43 2 6 7 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 52 3 2 4 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 53 3 2 5 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 54 3 2 6 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 55 3 2 7 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 64 3 6 1 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 65 3 6 2 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 66 3 6 4 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+    28 3 67 3 6 7 | 16 512 32768 : rank bound excludes 31110, remaining pairs 1623 in 649 classes
+ALL CHECKS PASSED
+
+Rückgabecode: 0
+Laufzeit (Wanduhr): 347 s
