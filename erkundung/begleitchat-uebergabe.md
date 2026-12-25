@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **999.**, der nächste der **1000.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1000.**, der nächste der **1001.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -565,3 +565,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 998, nächster der 999.
 - **25.12., 19:55:** H6 bei θ = 1 gegengelesen (trägt nach Schließung von L1). m = 15: u = 3 (66 Modelle) fällt (Dot, nicht gegengelesen). Fable zu θ ≥ 2: nichts ausgeschlossen, Ausschluss braucht die Länge. Gegenlesung der Qp-Kette und nichtbinäres θ ≥ 2 an Opus; Dot zuerst binäre θ ≥ 2-Masken, dann u = 4.
   - LOG-Teil 999, nächster der 1000 (Zahlwort: „tausendster“).
+- **25.12., 20:45:** Binäre θ ≥ 2-Masken von H4 und H5 alle ausgeschlossen (Dot, Satz L, nicht gegengelesen). Opus: nichtbinärer Typ (3,1) offen. Offen bei 14.3: nichtbinär θ ≥ 2 (H4, H5), H6 θ ≥ 2. Gegenlesung an Antigravity, H4 nichtbinär an Dot.
+  - LOG-Teil 1000, nächster der 1001 (Zahlwort „tausendunderster“).

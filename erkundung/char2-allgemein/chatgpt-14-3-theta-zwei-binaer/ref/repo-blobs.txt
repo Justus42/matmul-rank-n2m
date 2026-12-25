@@ -1,0 +1,14 @@
+c8c5f3b143cfcff968214faa7429200a6e5246b2  erkundung/char2-allgemein/auftrag-chatgpt-14-3-theta-zwei-binaer.md
+86a7ee0ae0667aaf5f11381592d14bbbafc83184  erkundung/char2-allgemein/chatgpt-14-3-h4.md
+28c19b34e7d5639d2961e8bf111fd4ec59f7de3a  erkundung/char2-allgemein/chatgpt-14-3-h5.md
+dd140ab8c3e5cd6edb321a391e35c9137ca6f813  erkundung/char2-allgemein/chatgpt-14-3-h5-theta-eins.md
+ecb81d11277ef24d52a942f288989824f86a31cb  erkundung/char2-allgemein/chatgpt-14-3-h5-gleichpunktig.md
+6e0f488269da03bff6525a90e18a37061dd3533b  erkundung/char2-allgemein/chatgpt-14-3-h6.md
+e29df8508f56e2561e0243b191c054a6673e0e47  erkundung/char2-allgemein/chatgpt-14-3-h6-sechzehn.md
+bf19660ebb893106f3922afedf4a8f272fdce160  erkundung/char2-allgemein/opus-gegenlesung-dot-h5-theta-eins.md
+10b3e18af2089aadf68676d05fb5ebb8ded74e59  erkundung/char2-allgemein/opus-14-3-normalen.md
+52c868a3f01468ce1cc1b87b01102cb7a085478b  erkundung/char2-allgemein/chatgpt-14-3-acht.md
+91cf6ac5e6d4773c6d3d44a19294e2d4d924b5c0  erkundung/char2-allgemein/opus-gegenlesung-dot-h4.md
+bed4ea7fc4dd9292d689b8fe56b405f1ac509c51  erkundung/moonshots/claude/opus-satz-k-d-allgemein.md
+f6d8353e429ffc49323866bb4f63889723136c35  erkundung/moonshots/claude/fable-theta-zwei.md
+087a0dbe0025d6983487e91567134fbb4cc024aa  erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei.md
