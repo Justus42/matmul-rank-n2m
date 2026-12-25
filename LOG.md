@@ -12235,5 +12235,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - 15.10 (3,2,1) bei dim K₀ = 1 hat keinen Rest mehr.
   - Nicht gegengelesen.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-u-drei.txt`.
-- **Neue Aufträge:** `opus-gegenlesung-m15-qp` (die ganze Qp-Kette bei m = 15) und `chatgpt-m15-u-vier`.
+- **Aufgenommen:** #2100 (Fable, `fable-theta-zwei`).
+  - Kein θ ≥ 2-Zweig ausgeschlossen.
+  - Satz M: Ohne die Länge lassen Brent und Ausrichtung ein nichtbinäres ℰ zu (Maximalmodell). Jeder Ausschluss muss also die Länge 69 benutzen.
+  - Neue Werkzeuge: Gradform, Normalensatz, Äquivarianz, Keilpunkt, Normalenpreis mit Keilpunkt.
+  - Nicht gegengelesen. Prüfer nachgelaufen (im selben Lauf-Protokoll).
+- **Neue Aufträge:** `opus-gegenlesung-m15-qp` (die ganze Qp-Kette bei m = 15), `chatgpt-14-3-theta-zwei-binaer` (binäre Masken bei θ ≥ 2, vor u = 4), `opus-theta-zwei-laenge` (nichtbinäres θ ≥ 2 mit der Länge) und `chatgpt-m15-u-vier` (danach).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

@@ -8,3 +8,6 @@ ref/fable-u3.sum und ref/all-models.txt sind byte-gleich mit fable-m15-q-merkmal
 Die Ausschlüsse ruhen auf den Handschritten §1 (Farbzerlegung bei u = 3), §3 (Signatur KS), §4.2 (Kodimension-zwei-Normalform), §6.1 (dritte Referenz); die Programme führen die notwendigen Suchen vollständig aus.
 
 opus-gegenlesung-dot-h6-theta-eins (#2098): nur Prosa, nichts nachzurechnen.
+
+fable-theta-zwei (#2100): sh erkundung/moonshots/claude/fable-theta-zwei/run.sh
+Rückgabecode 0, Wandzeit 2 min 14 s. „fable-theta-zwei: alle Pruefungen bestanden, Ausgabe gleich referenz.txt“.
