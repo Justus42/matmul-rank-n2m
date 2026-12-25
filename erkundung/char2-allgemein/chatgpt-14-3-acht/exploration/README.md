@@ -1,0 +1,1 @@
+Nicht tragende Erkundung vor Satz A: `g++ -O3 -std=c++17 search.cpp -o search && ./search 3000000 42 > search.out 2> search.log`. Mutationen, keine vollständige Aufzählung; keine Verbesserung gegenüber O=14 gefunden. Nicht Teil von run.sh oder dem mathematischen Argument. Der Start ist das Upstream-Referenzmodell, durch Basislisten kodiert. 

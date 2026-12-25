@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **984.**, der nächste der **985.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **985.**, der nächste der **986.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -535,3 +535,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 983, nächster der 984.
 - **25.12., 09:35:** Dot bekommt 14.3 bei (8, 8, 8) (`chatgpt-14-3-acht`). Seine Vorschläge F₃ m = 17, ⟨4,2,5⟩ char 2, ⟨4,2,6/7⟩ und die Körperabstandsschranke als Eintrag stehen nach dem F₂-Eintrag an.
   - LOG-Teil 984, nächster der 985.
+- **25.12., 09:55:** Dot schließt bei 14.3 per Hand H2 (b) (6, 9, 9) und beide H3b-Zeilen (Sätze A, B; nicht gegengelesen). Gegenlesung `opus-gegenlesung-dot-143` und Anwendung auf die übrigen Zweige `opus-14-3-normalen` sind vergeben.
+  - LOG-Teil 985, nächster der 986.

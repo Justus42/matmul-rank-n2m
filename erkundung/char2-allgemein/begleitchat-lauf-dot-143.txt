@@ -1,0 +1,8 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1.
+
+chatgpt-14-3-acht (Upload): sh chatgpt-14-3-acht/run.sh
+Rückgabecode 0, Wandzeit 1,4 s. „all exact checks passed“, „POSIX reference comparison: OK“.
+Die Dateien unter upstream/ sind byte-gleich mit opus-14-3-acht/ auf main (gf2.py, hebung.py, raum.py, pruefe_hebung.py, kappa_hyperebene.py, modell-888.txt, kappa-modell-888.txt).
+Der Prüfer rechnet konkrete Modelle und die Gegenproben nach; die Allgemeinheit der Sätze A und B ruht auf dem Handbeweis.
