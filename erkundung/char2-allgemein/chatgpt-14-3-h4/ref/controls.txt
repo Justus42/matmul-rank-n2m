@@ -1,0 +1,5 @@
+inner label capacities 1 1 25 8
+inner label capacities 1 2 20 12
+NEG1 no common-label collision injection: max 12 > 8
+NEG2 drop inner right directness: 3 defective groups no longer contradict pair sums
+NEG3 uncorrected all-inner cross rank 2 labelzero rank 0

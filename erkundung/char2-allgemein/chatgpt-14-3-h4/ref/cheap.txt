@@ -1,0 +1,4 @@
+1 1 high=-1 pure 9325 tuples 27362944 pass 2641060 masks 1702
+1 1 high=2 pure 9325 tuples 1919008 pass 796222 masks 811
+1 2 high=-1 pure 9325 tuples 23630938 pass 1296382 masks 1459
+1 2 high=2 pure 9325 tuples 1747720 pass 496843 masks 700

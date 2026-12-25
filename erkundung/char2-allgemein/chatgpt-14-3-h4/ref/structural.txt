@@ -1,0 +1,10 @@
+inner label capacities 1 1 16 4
+inner label capacities 1 2 13 8
+four-line glue: 56 scalar maps; 3^7 Fano colourings, max rainbow 4
+relation price: length 12 dimension >= 3 Griesmer 13
+relation price: length 13 dimension >= 4 Griesmer 14
+relation price: length 14 dimension >= 5 Griesmer 15
+all-inner contraction: 22 gamma/point models, all corrected crosses zero
+delta canonical pair orbits 1 11
+delta canonical pair orbits 2 29
+structural checks passed

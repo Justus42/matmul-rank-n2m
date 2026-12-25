@@ -12116,3 +12116,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-ueberschuss.txt`. Die ZIP-Kopien gelesener Repo-Dateien, darunter `CLAUDE.md`, liegen unter `chatgpt-14-3-ueberschuss/inputs/`, weil der Prüfer sie liest. Maßgeblich bleibt die `CLAUDE.md` im Wurzelverzeichnis.
 - **Neue Aufträge:** `opus-gegenlesung-dot-ueberschuss` und `chatgpt-14-3-h4`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhunderteinundneunzigster Teil: H4 bei 14.3, H3a gegengelesen, Lean-Schätzung
+
+- **Aufgenommen:** #2082 (Opus, `opus-gegenlesung-dot-ueberschuss`). Dots Satz C und der Ausschluss von H3a tragen, mit den Präzisierungen P1 bis P4. Damit steht `f2-14-3-h3a` auf gegengelesen.
+- **Aufgenommen:** #2081 (Opus, `opus-lean-sechzehner`). Geschätzte Lean-Sitzungen in drei Szenarien:
+  - bisheriger Plan Profil für Profil: etwa 130 bis 250;
+  - voller einheitlicher Satz: etwa 40 bis 90;
+  - nur θ ≥ 1 einheitlich: etwa 45 bis 105.
+  - Den größten Hebel hat (V-h) für k = 1, vollständig bewiesen.
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-h4.md` mit Prüfer.
+  - H4 mit allen aktiven Ω in L fällt für h = 4, 5 und 6.
+  - Bei β = w gilt κ₀ ≤ 11.
+  - Der Außenzweig ist auf ein Register notwendiger Masken reduziert, entschieden ist er nicht.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h4.txt`.
+- **Neue Aufträge:** `opus-gegenlesung-dot-h4` und `chatgpt-14-3-h5`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
