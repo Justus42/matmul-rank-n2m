@@ -1,0 +1,6 @@
+h6-orbits.tsv cksum 818475169 1435
+opus-14-8-d2/ref/h6sim.txt cksum 2167929592 167244
+opus-14-8-d2/h6inst.py cksum 3477632353 18976
+opus-14-8-d2/h6sim.cpp cksum 3379009806 6584
+opus-14-8-d2/search.hpp cksum 36630063 10151
+opus-14-8-d2/common.hpp cksum 607328294 4385

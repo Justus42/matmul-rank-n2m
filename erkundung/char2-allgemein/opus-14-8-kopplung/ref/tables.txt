@@ -1,0 +1,3 @@
+table 81,1024,65536,16544 output-spaces 19 excluded-d2 17 d2-witnesses 2 excluded-coupling 2 -> excluded
+table 81,1024,65536,8224 output-spaces 4 excluded-d2 2 d2-witnesses 2 excluded-coupling 2 -> excluded
+table 81,1024,8226,131072 output-spaces 37 excluded-d2 30 d2-witnesses 7 excluded-coupling 7 -> excluded

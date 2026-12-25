@@ -1,0 +1,6 @@
+mu0 witness-closures: 11 of 11 PASS
+nobound2 SAME
+simlb SAME
+noforbid SAME
+sizes 7 only: decisions SAME
+space 146 by cases: 362 cases, 0 PASS
