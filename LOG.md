@@ -12294,3 +12294,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h4-nichtbinaer.txt`.
 - **Neuer Auftrag:** `chatgpt-14-3-h5-nichtbinaer`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, tausendundvierter Teil: Auftrag zu den ungesättigten Resten von H6
+
+- **Neuer Auftrag:** `opus-14-3-h6-ungesaettigt` (binäre Reste von H6 bei θ ≥ 2; gesucht ist ein Punktpreis für nicht direkte Farbhüllen).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
