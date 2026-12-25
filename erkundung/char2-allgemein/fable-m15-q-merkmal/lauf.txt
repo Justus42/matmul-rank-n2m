@@ -1,0 +1,27 @@
+[1] build
+[2] input lines: base test recomputed (all targets, plane set)
+[3] Q feature test: u = 2 (moving rank-one models) and u = 3 (B* = 26, 27 without rank-one transporter), in parallel
+    u = 2: models 54, excluded 24, left with the forced class 0, left with a class register 30
+    u = 3: models 174, excluded 162, left with the forced class 6, left with a class register 6
+[4] counter-check A starts in the background: independent recomputation (python)
+[5] counter-check B: value of the form on chi = 1 types left free
+    u2free: models 54, excluded 0, left with the forced class 24, left with a class register 30
+    u3free: models 174, excluded 0, left with the forced class 168, left with a class register 6
+[6] counter-check C: orbit sizes of the class representatives against a brute-force count
+    28 4 10 2 6 | 32 1024 65536 | u 2 | representatives 544 | orbit sum 3898579 | brute force 3898579 | equal
+    28 3 124 6 2 1 | 16 512 32768 | u 2 | representatives 4678 | orbit sum 3898579 | brute force 3898579 | equal
+    27 3 125 6 2 3 | 32 1024 32768 | u 3 | representatives 2358 | orbit sum 289854 | brute force 289854 | equal
+    waiting for counter-check A
+    V5 tables 11, models with a moving rank-one transporter 54: sigma = 1 there, 0 elsewhere; its quadric has two distinct binary roots
+    V1 consistent forms accepted for exactly the predicted n: 55 forms on 5 models
+    V2 forced form classes recomputed with another representative: 192 models, all histograms equal
+    V3 sampled candidates recomputed: 990, all best counts equal
+    V4 pure dimension = B* - nu + r' on 1500 random functionals
+    V6 shape of the admissible types (Y, Omega with chi = 0 and chi = 1) on 315 left factors
+    verify: all checks passed
+ALL CHECKS PASSED
+
+real	2m38.124s
+user	3m0.478s
+sys	0m0.254s
+rc=0

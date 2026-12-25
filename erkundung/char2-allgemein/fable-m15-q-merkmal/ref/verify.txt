@@ -1,0 +1,7 @@
+V5 tables 11, models with a moving rank-one transporter 54: sigma = 1 there, 0 elsewhere; its quadric has two distinct binary roots
+V1 consistent forms accepted for exactly the predicted n: 55 forms on 5 models
+V2 forced form classes recomputed with another representative: 192 models, all histograms equal
+V3 sampled candidates recomputed: 990, all best counts equal
+V4 pure dimension = B* - nu + r' on 1500 random functionals
+V6 shape of the admissible types (Y, Omega with chi = 0 and chi = 1) on 315 left factors
+verify: all checks passed
