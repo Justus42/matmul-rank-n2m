@@ -12255,6 +12255,7 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Neu: Kreuzidentität, Satz P als Gleichung, Labelisomorphismus, Paketgeometrie.
   - Hängestelle und Wiedereinstiege in §7, gescheiterte Ansätze in `versuche/V-OTZL-theta-zwei-laenge.md`.
   - Nicht gegengelesen.
+- **Aufgenommen:** #2103 (Opus, `opus-gegenlesung-m15-qp`). Die Qp-Kette bei m = 15 (dim K₀ = 1, ε = 0, u = 2 und 3) trägt mit Präzisierungen; kein Schritt trägt nicht. Am empfindlichsten ist rem = 0 in der Tafel T = (16,512,32768). `f2-m15-q-merkmal`, `f2-m15-qp-farben` (gegengelesen von einer anderen Opus-Sitzung), `f2-m15-qp-rest` und `f2-m15-u-drei` stehen auf gegengelesen.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-theta-zwei-binaer.txt`.
 - **Lage bei 14.3:** Offen sind nur noch die nichtbinären θ ≥ 2-Teile von H4 außen und H5 sowie H6 bei θ ≥ 2.
 - **Neue Aufträge:** `antigravity-gegenlesung-theta-zwei` und `chatgpt-14-3-h4-nichtbinaer` (vor `chatgpt-m15-u-vier`).

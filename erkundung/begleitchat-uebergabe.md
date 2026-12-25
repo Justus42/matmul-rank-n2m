@@ -565,5 +565,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 998, nächster der 999.
 - **25.12., 19:55:** H6 bei θ = 1 gegengelesen (trägt nach Schließung von L1). m = 15: u = 3 (66 Modelle) fällt (Dot, nicht gegengelesen). Fable zu θ ≥ 2: nichts ausgeschlossen, Ausschluss braucht die Länge. Gegenlesung der Qp-Kette und nichtbinäres θ ≥ 2 an Opus; Dot zuerst binäre θ ≥ 2-Masken, dann u = 4.
   - LOG-Teil 999, nächster der 1000 (Zahlwort: „tausendster“).
-- **25.12., 20:45:** Binäre θ ≥ 2-Masken von H4 und H5 alle ausgeschlossen (Dot, Satz L, nicht gegengelesen). Opus: nichtbinärer Typ (3,1) offen. Offen bei 14.3: nichtbinär θ ≥ 2 (H4, H5), H6 θ ≥ 2. Gegenlesung an Antigravity, H4 nichtbinär an Dot.
+- **25.12., 20:45:** Qp-Kette bei m = 15 gegengelesen (trägt). Binäre θ ≥ 2-Masken von H4 und H5 alle ausgeschlossen (Dot, Satz L, nicht gegengelesen). Opus: nichtbinärer Typ (3,1) offen. Offen bei 14.3: nichtbinär θ ≥ 2 (H4, H5), H6 θ ≥ 2. Gegenlesung an Antigravity, H4 nichtbinär an Dot.
   - LOG-Teil 1000, nächster der 1001 (Zahlwort „tausendunderster“).
