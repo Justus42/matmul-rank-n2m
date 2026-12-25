@@ -1,0 +1,8 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1.
+
+chatgpt-14-3-ueberschuss (Upload): sh chatgpt-14-3-ueberschuss/run.sh
+Rückgabecode 0, Wandzeit 0,4 s. „deliberately falsified-f1 test failed as expected; all three reference comparisons identical“.
+Der Prüfer prüft lokale Identitäten und Zählungen; die Ausschlüsse ruhen auf dem Handbeweis (Satz C).
+Die Kopien unter inputs/ sind byte-gleich mit den Dateien auf main (Stand 25.12., darunter CLAUDE.md); check.py liest sie für die Prüfsummen. Maßgeblich bleibt die CLAUDE.md im Wurzelverzeichnis.

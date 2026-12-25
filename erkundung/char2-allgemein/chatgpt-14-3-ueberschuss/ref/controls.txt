@@ -1,0 +1,3 @@
+NEG1 deliberately drop f1: 273 wrong ranks; explicit (4,5) share k=1, rank 1
+NEG2 deliberately drop colour directness: 2 independent Omega, inner group rank 1; f1 still holds
+NEG3 deliberately enlarge Delta kernel: 2 colour directions with equal nonzero Phi
