@@ -1,0 +1,10 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1.
+
+chatgpt-m15-u-drei (Upload): sh chatgpt-m15-u-drei/run.sh
+Rückgabecode 0 (set -e, Schlusszeile „all comparisons passed“), Wandzeit 6 min 42 s. „66/66 models; no remaining model under inputs“; beide absichtlich verfälschten Bedingungen mit Code 7 erkannt.
+ref/fable-u3.sum und ref/all-models.txt sind byte-gleich mit fable-m15-q-merkmal/ref/u3.sum und models.txt auf main.
+Die Ausschlüsse ruhen auf den Handschritten §1 (Farbzerlegung bei u = 3), §3 (Signatur KS), §4.2 (Kodimension-zwei-Normalform), §6.1 (dritte Referenz); die Programme führen die notwendigen Suchen vollständig aus.
+
+opus-gegenlesung-dot-h6-theta-eins (#2098): nur Prosa, nichts nachzurechnen.

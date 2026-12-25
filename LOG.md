@@ -12225,3 +12225,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-qp-rest.txt`.
 - **Neuer Auftrag:** `chatgpt-m15-u-drei`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertneunundneunzigster Teil: H6 bei θ = 1 gegengelesen, u = 3 für m = 15
+
+- **Aufgenommen:** #2098 (Opus, `opus-gegenlesung-dot-h6-theta-eins`). Dots H6-Kette bei θ = 1 und π′ = 1 bei θ = 2 trägt. Opus fand eine Lücke (L1, ein fehlender Fall bei (0,1,1)) und schloss sie selbst mit Dots Werkzeugen (§7.3), dazu Präzisierungen R1 bis R7. `f2-14-3-h6` (nur θ = 1) und `f2-14-3-h6-sechzehn` stehen auf gegengelesen. Damit ist θ = 1 bei 14.3 ganz gegengelesen.
+- **Abgelegt (Upload):** Dot, `chatgpt-m15-u-drei.md` mit Prüfer.
+  - Die Farbzerlegung gilt auch bei u = 3.
+  - Alle 66 Modelle bei u = 3, dim K₀ = 1, ε = 0 sind ausgeschlossen (DFS, Signaturpreis, Kodimension-zwei-Normalform, dritte Referenz).
+  - 15.10 (3,2,1) bei dim K₀ = 1 hat keinen Rest mehr.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-u-drei.txt`.
+- **Neue Aufträge:** `opus-gegenlesung-m15-qp` (die ganze Qp-Kette bei m = 15) und `chatgpt-m15-u-vier`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

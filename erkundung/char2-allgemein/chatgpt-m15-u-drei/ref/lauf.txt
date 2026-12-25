@@ -1,0 +1,33 @@
+[1] build
+[2] all twelve sigma=0 models, exact DFS (two processes)
+67686 pairs, zero open, zero leaves
+[3] exact B*=27 signature test, all 24
+[4] all B*=28 representatives: codimension-two normal form and strict reference test (two processes)
+M 28 4 10 2 6 | 32 1024 65536 | total 283721 pass 0 localfail 16678 | 29/14/14:2250 30/14/14:281471
+M 28 3 124 6 2 1 | 16 512 32768 | total 3543099 pass 3524883 localfail 135109 | 29/14/15:18198 29/15/15:18 30/15/15:3524883
+M 28 3 125 6 2 3 | 16 512 32768 | total 3543099 pass 3524883 localfail 135109 | 29/14/15:18198 29/15/15:18 30/15/15:3524883
+M 28 3 126 6 2 5 | 16 512 32768 | total 3543099 pass 3524883 localfail 135109 | 29/14/15:18198 29/15/15:18 30/15/15:3524883
+M 28 3 127 6 2 7 | 16 512 32768 | total 3543099 pass 3524883 localfail 135109 | 29/14/15:18198 29/15/15:18 30/15/15:3524883
+28 3 124 6 2 1 | 16 512 32768 | universal_rem 2 active_rem 0 S 17 DYW 30 chi 7 | OUT 172341 0 2445749 19866013 80041
+28 3 125 6 2 3 | 16 512 32768 | universal_rem 2 active_rem 0 S 17 DYW 30 chi 7 | OUT 172341 0 2445749 19866013 80041
+28 3 126 6 2 5 | 16 512 32768 | universal_rem 2 active_rem 0 S 17 DYW 30 chi 7 | OUT 172341 0 2445749 19866013 80041
+28 3 127 6 2 7 | 16 512 32768 | universal_rem 2 active_rem 0 S 17 DYW 30 chi 7 | OUT 172341 0 2445749 19866013 80041
+[5] independent normal-form count and all thirty raw symmetry matches
+count 4 10 283721 16678 patterns 29442
+count 3 124 3543099 135109 patterns 322609
+GL3 normalisation control: 512 sequences, 168 maps, unique representative
+[6] independent raw rank calculations for P2 and five u3 samples
+c 3 family 126 slack 1 chi 9 S 16 rem 0 Qrank 12 relax 0 global 0 OUT nodes 712 leaves 0
+c 3 family 125 slack 1 chi 9 S 17 rem 1 Qrank 12 relax 0 global 0 OUT nodes 888 leaves 0
+c 3 family 125 slack 1 chi 11 S 16 rem 0 Qrank 11 relax 0 global 0 OUT nodes 541 leaves 0
+c 3 family 125 slack 0 chi 10 S 17 rem 1 Qrank 12 relax 0 global 0 OUT nodes 297 leaves 0
+c 3 family 125 slack 0 chi 9 S 16 rem 0 Qrank 12 relax 0 global 0 OUT nodes 62 leaves 0
+[7] deliberately false combined signature rank: expected code 7
+27 3 120 6 1 2 [8, 5152, 32768] types 12 sigmax 4 targetneed 5 good 96 {4: 96}
+[8] deliberately false rank threshold 44: expected code 7
+P2 raw 4 10 30 14 14 rem -1
+wrong threshold 44 allows 44
+12 sigma=0 models; 67686 exact rest-pair exclusions
+24 sigma=1 B*=27 models; 30 sigma=1 B*=28 models via 5 representatives
+66/66 models; no remaining model under inputs
+all comparisons passed

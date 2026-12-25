@@ -1,0 +1,4 @@
+28 3 124 6 2 1 | 16 512 32768 | universal_rem 2 active_rem 0 S 17 DYW 30 chi 7 | OUT 172341 0 2445749 19866013 80041
+28 3 125 6 2 3 | 16 512 32768 | universal_rem 2 active_rem 0 S 17 DYW 30 chi 7 | OUT 172341 0 2445749 19866013 80041
+28 3 126 6 2 5 | 16 512 32768 | universal_rem 2 active_rem 0 S 17 DYW 30 chi 7 | OUT 172341 0 2445749 19866013 80041
+28 3 127 6 2 7 | 16 512 32768 | universal_rem 2 active_rem 0 S 17 DYW 30 chi 7 | OUT 172341 0 2445749 19866013 80041
