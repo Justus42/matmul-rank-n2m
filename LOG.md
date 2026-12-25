@@ -12183,3 +12183,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Neuer Auftrag:** `antigravity-gegenlesung-satz-k-d`. Helium liest Opus' Satz K und Satz D in allgemeiner Form gegen (andere Modellfamilie als der Autor).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechsundneunzigster Teil: zwei Gegenlesungen tragen, H6 bei 14.3
+
+- **Aufgenommen:** #2094 (Opus, `opus-gegenlesung-dot-h5-theta-eins`). Dots Ausschluss von H5 bei θ = 1 trägt, keine Lücke, Präzisierungen R1 bis R8. Die Programme hat Opus erneut laufen lassen, die Zahl der Pfadräume mit eigenem Code nachgerechnet. `f2-14-3-h5` (nur θ = 1), `f2-14-3-h5-theta-eins` und `f2-14-3-h5-gleichpunktig` stehen auf gegengelesen.
+- **Aufgenommen:** #2093 (Antigravity, Helium, `antigravity-gegenlesung-satz-k-d`). Satz K und Satz D in allgemeiner Form tragen, mit kleinen Präzisierungen zu K.4 und Lemma P. `f2-satz-k-d-allgemein` steht auf gegengelesen.
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-h6.md` mit Prüfer.
+  - θ = 1 erzwingt auch in H6 binäre ℰ.
+  - Neuer einseitiger Fünf-Richtungen-Satz.
+  - Ausgeschlossen: π′ = 1 mit 17 Ω (θ = 1 und 2) sowie alle θ = 1-Lagen bei π′ = 2 mit qΩ = 1.
+  - Offen: die beiden 16-Ω-Tupel bei θ = 1 mit je zwei straffen Kernlagen und π′ = 2 bei θ ≥ 2.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h6.txt`.
+- **Neue Aufträge:** `opus-theta-zwei-allgemein` (ein Werkzeug für alle offenen θ ≥ 2-Zweige) und `chatgpt-14-3-h6-sechzehn`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

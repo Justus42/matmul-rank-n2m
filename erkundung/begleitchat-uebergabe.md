@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **995.**, der nächste der **996.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **996.**, der nächste der **997.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -557,3 +557,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 994, nächster der 995.
 - **25.12., 16:10:** Gegenlesung von Satz K und D (allgemein) an Antigravity (Helium).
   - LOG-Teil 995, nächster der 996.
+- **25.12., 17:25:** H5 bei θ = 1 und Satz K/D gegengelesen (tragen). H6 bei θ = 1 bis auf vier straffe 16-Ω-Lagen ausgeschlossen (Dot, nicht gegengelesen), an Dot. Offen bei 14.3 sonst nur θ ≥ 2 (H4 außen, H5, H6): allgemeines Werkzeug an Opus.
+  - LOG-Teil 996, nächster der 997.

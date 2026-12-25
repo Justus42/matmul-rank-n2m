@@ -1,0 +1,6 @@
+pi1 theta2 geometry [('distinct_difference_plane', 42), ('same_difference_independent', 210), ('third_spans_A', 840), ('three_independent_normals', 168)]
+gap-one quotient maxima [(2, 4), (3, 3), (4, 2), (5, 2), (6, 2), (7, 2)]
+cheap comparisons [('collinear', 63), ('rank2', 504)]
+saturated K large classes [((3, 2, 3), 42), ((3, 3, 3), 504)]
+K witness independent ((7, 6, 5), 4, (2, 3, 5))
+two-cheap K witness: f2=3, f1<=1
