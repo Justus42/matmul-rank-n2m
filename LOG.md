@@ -12260,3 +12260,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Lage bei 14.3:** Offen sind nur noch die nichtbinären θ ≥ 2-Teile von H4 außen und H5 sowie H6 bei θ ≥ 2.
 - **Neue Aufträge:** `antigravity-gegenlesung-theta-zwei` und `chatgpt-14-3-h4-nichtbinaer` (vor `chatgpt-m15-u-vier`).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, tausendunderster Teil: Auftrag zu H6 bei θ ≥ 2
+
+- **Neuer Auftrag:** `opus-14-3-h6-theta-zwei` (H6 bei θ ≥ 2, binärer und nichtbinärer Teil). Damit ist jeder offene Zweig von 14.3 vergeben.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
