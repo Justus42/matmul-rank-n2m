@@ -12214,3 +12214,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Lage bei 14.3:** θ = 1 ist ganz ausgeschlossen (H5 gegengelesen, H6 noch nicht). Offen sind nur die θ ≥ 2-Zweige: H4 außen, H5 bei θ = 2, 3, H6 bei θ ≥ 2.
 - **Neue Aufträge:** `opus-gegenlesung-dot-h6-theta-eins`, `fable-theta-zwei` und `chatgpt-m15-qp-rest`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertachtundneunzigster Teil: die dreißig Modelle bei u = 2 für m = 15
+
+- **Abgelegt (Upload):** Dot, `chatgpt-m15-qp-rest.md` mit Prüfer.
+  - Neu: Teilrangpreis (RP), gemeinsame Hebung der χ = 1-Vertreter, Zielpreis (ZP).
+  - Alle 30 Modelle mit B* = 28 bei u = 2, dim K₀ = 1, ε = 0 sind ausgeschlossen (40 446 Restpaare, vollständige Suche, ohne Färbungsaufzählung). Damit ist 15.9 (2,1,1) bei ε = 0 ohne Rest, ebenso 15.10 (2,2,0), sofern dim K₀ = 1 dort erzwungen ist.
+  - Offen bei m = 15 bleiben ε > 0, u ≥ 3, die Qm-, Q1c- und gemischten D-Zeilen sowie 15.3.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-qp-rest.txt`.
+- **Neuer Auftrag:** `chatgpt-m15-u-drei`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
