@@ -12149,3 +12149,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Entscheidung von Justus:** Bei ähnlichem Lean-Aufwand gilt der allgemeinere oder elegantere Beweis als vorzugswürdig.
 - **Neue Aufträge:** `opus-kartierung-allgemein` und `chatgpt-14-3-h5-theta-eins`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreiundneunzigster Teil: H5 bei θ = 1, Karte der allgemeinen Werkzeuge
+
+- **Aufgenommen:** #2088 (Opus, `opus-kartierung-allgemein`). Katalog der allgemeinen Werkzeuge über F₂, Zuordnung der entschiedenen Zweige, Gerüst für m = 12 bis 15 und Hebelliste. Vorne liegen der Ebenensatz K in m-Form und Satz D mit Dimensionsparameter, weil beide fast nur Umschrift kosten. Den größten Nutzen haben die vollständige (V-h)-Reduktion und ein einheitlicher x.3-Satz, bei hohem Risiko. Alles vermutet, keine neue Mathematik.
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-h5-theta-eins.md` mit Prüfer.
+  - Neuer reiner Relationspreis: Eine volle reine Punktrelation kostet β_c − w_c ≥ 2; daraus κ₀ ≤ 11 ohne K5.
+  - (0,1,1) bei θ = 1 ist ganz ausgeschlossen, die acht Masken fallen.
+  - Bei θ = 1 bleibt nur (1,1,1) mit gleichen Kollisionspunkten, 848 notwendige Masken.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h5-theta-eins.txt`.
+- **Neue Aufträge:** `opus-satz-k-d-allgemein` und `chatgpt-14-3-h5-gleichpunktig`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
