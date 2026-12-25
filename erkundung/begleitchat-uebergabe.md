@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1002.**, der nächste der **1003.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1003.**, der nächste der **1004.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -571,3 +571,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 1001, nächster der 1002 (Zahlwort „tausendundzweiter“).
 - **25.12., 21:30:** Binäre θ ≥ 2-Masken (Dot) und Fables Satz M gegengelesen (tragen). m = 15, u = 4: 222 von 228 fallen, sechs offen. Dot als Nächstes H4 außen nichtbinär (Auftrag liegt), Opus H6 bei θ ≥ 2.
   - LOG-Teil 1002, nächster der 1003 (Zahlwort „tausendunddritter“).
+- **25.12., 22:05:** H4 außen nichtbinär: 844 von 1 040 fallen, 196 offen (Dot). H6 θ ≥ 2: binär bis auf ungesättigte Reste, nichtbinär offen (Opus). Dot an H5 nichtbinär. Nur ein Dot-Auftrag auf einmal (Justus).
+  - LOG-Teil 1003, nächster der 1004 (Zahlwort „tausendundvierter“).

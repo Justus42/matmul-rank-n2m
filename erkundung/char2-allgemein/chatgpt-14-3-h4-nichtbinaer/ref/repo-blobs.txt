@@ -1,0 +1,10 @@
+bbd370cda47c317541e729989194ba2f946cea4a  erkundung/char2-allgemein/auftrag-chatgpt-14-3-h4-nichtbinaer.md
+86a7ee0ae0667aaf5f11381592d14bbbafc83184  erkundung/char2-allgemein/chatgpt-14-3-h4.md
+fe233ae303dcb806c30ab6458f0d91fc8c7ff800  erkundung/char2-allgemein/chatgpt-14-3-theta-zwei-binaer.md
+e928f331f5733b64e1691008366d39d6b773a093  erkundung/moonshots/claude/opus-theta-zwei-laenge.md
+f6d8353e429ffc49323866bb4f63889723136c35  erkundung/moonshots/claude/fable-theta-zwei.md
+f46544e7f0847c77a0e5373b084cbabdb8a82a88  erkundung/moonshots/claude/opus-theta-zwei-allgemein.md
+bed4ea7fc4dd9292d689b8fe56b405f1ac509c51  erkundung/moonshots/claude/opus-satz-k-d-allgemein.md
+945efab68b2c1b99d0149c73d9b665400d6c0a32  erkundung/moonshots/claude/opus-kartierung-allgemein.md
+91cf6ac5e6d4773c6d3d44a19294e2d4d924b5c0  erkundung/char2-allgemein/opus-gegenlesung-dot-h4.md
+full upstream register SHA256 f8637472fbffc32af85946aa498d7eb88f3f5e4d7b43534df5c5c6dedb6c7e5b
