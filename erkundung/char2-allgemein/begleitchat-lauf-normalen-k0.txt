@@ -1,0 +1,11 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 25.12.2026, zwei Kerne.
+
+1. opus-14-3-normalen (#2077): env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh
+   Rückgabecode 0, Wandzeit 17 s. „alle Gegenproben greifen“ (sieben Gegenproben, darunter ohne K-Anteil, gleiche Kerngerade, ohne Direktheitsfilter).
+
+2. chatgpt-m15-k0-zwei (Upload): PYTHONSAFEPATH=1 sh run.sh, aus / gestartet
+   Rückgabecode 0, Wandzeit 34 s. „Fixed-field class tests: 346608, no full target spans. Without normal mask: 227 classes of first model survive.“ „POSIX reference comparison: OK“.
+
+3. opus-gegenlesung-dot-143 (#2076): nur Prosa, kein run.sh.

@@ -1,0 +1,9 @@
+K0 support cases 704 dimension2 154 one-normal 28 two-normal 126
+rank-one representative criterion 3584 matrix-point pairs
+optional u=3 support cases 3359232 dimension2 10220 all contain a single-normal field
+moving direct X-coordinate samples 24 agree
+counterprobe: missing J2 swap 45 -> 28
+independent form sample 1 best 43 choices 64
+independent form sample 2 best 43 choices 64
+independent form sample 3 best 44 choices 64
+independent form samples 3 agree
