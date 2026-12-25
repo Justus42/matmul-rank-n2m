@@ -12260,3 +12260,37 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Lage bei 14.3:** Offen sind nur noch die nichtbinären θ ≥ 2-Teile von H4 außen und H5 sowie H6 bei θ ≥ 2.
 - **Neue Aufträge:** `antigravity-gegenlesung-theta-zwei` und `chatgpt-14-3-h4-nichtbinaer` (vor `chatgpt-m15-u-vier`).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, tausendunderster Teil: Auftrag zu H6 bei θ ≥ 2
+
+- **Neuer Auftrag:** `opus-14-3-h6-theta-zwei` (H6 bei θ ≥ 2, binärer und nichtbinärer Teil). Damit ist jeder offene Zweig von 14.3 vergeben.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, tausendundzweiter Teil: binäre θ ≥ 2 gegengelesen, u = 4 für m = 15
+
+- **Aufgenommen:** #2106 (Antigravity, Helium, `antigravity-gegenlesung-theta-zwei`).
+  - Dots Ausschluss der binären θ ≥ 2-Masken (Satz L) trägt, mit einer Präzisierung.
+  - Fables Sätze G, N und M tragen mit Präzisierungen. Satz N gilt nur als Inklusion; ein Gegenbeispiel zeigt, dass die Gleichheit nicht gilt. Die Lücke beim Nachweis von a = 4 im Maximalmodell hat Helium allgemein geschlossen.
+  - `f2-14-3-theta-zwei-binaer` und `f2-theta-zwei-laenge` stehen auf gegengelesen.
+- **Abgelegt (Upload):** Dot, `chatgpt-m15-u-vier.md` mit Prüfer.
+  - Bei 15.10 (4,2,2), dim K₀ = 1, fallen 222 von 228 Modellen.
+  - Offen sind sechs Modelle einer Symmetrieklasse (B* = 27, σ = 0). Der begrenzte Lift dort bricht ab, ohne Ergebnis.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-u-vier.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, tausendunddritter Teil: H4 außen nichtbinär, H6 bei θ ≥ 2
+
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-h4-nichtbinaer.md` mit Prüfer.
+  - 844 von 1 040 nichtbinären Masken von H4 außen sind ausgeschlossen, über den nichtbinären Codepreis, affine Rechtskarten, den gemeinsamen Verdrehungsschnitt (D1)/(D2) und den Aktiv-/Inaktiv-Lift.
+  - Ganz ausgeschlossen: ω_L = 0, alle h = 6, alle 152 Masken ohne (3,1)-Keil und alle 144 mit gleichen Paketpunkten.
+  - Rest: 196 Masken mit verschiedenen Paketpunkten, h = 5, ω_L ≥ 1; 633 Rohsuchfälle enden an der Suchgrenze.
+  - Nicht gegengelesen.
+- **Aufgenommen:** #2108 (Opus, `opus-14-3-h6-theta-zwei`).
+  - Binär ist (2,1,1) mit δ = (0,2,2) bei θ = 2 ausgeschlossen.
+  - Die übrigen acht Labeltypen haben kleine Restregister. Alle Überlebenden sind ungesättigt, deshalb greift B′ nicht.
+  - Nichtbinär kein Ausschluss.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h4-nichtbinaer.txt`.
+- **Neuer Auftrag:** `chatgpt-14-3-h5-nichtbinaer`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

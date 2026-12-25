@@ -1,0 +1,10 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1.
+
+chatgpt-m15-u-vier (Upload): sh chatgpt-m15-u-vier/run.sh
+Rückgabecode 0, Wandzeit 4 min 1 s. „models 228 excluded 222 open 6“, „reference checks and both deliberate counterprobes (7) passed“.
+input/models.txt ist byte-gleich mit fable-m15-q-merkmal/ref/models.txt auf main.
+Der Lift für die letzten sechs Modelle ist auf 1 000 001 Knoten begrenzt und bricht ab (LIMIT); daraus folgt kein Ausschluss.
+
+antigravity-gegenlesung-theta-zwei (#2106): nur Prosa, nichts nachzurechnen.

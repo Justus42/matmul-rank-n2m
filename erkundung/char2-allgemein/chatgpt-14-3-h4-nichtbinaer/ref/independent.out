@@ -1,0 +1,7 @@
+active threshold fixture row 192 six-key set (5, 21, 33, 98, 115, 270) min7 rejects
+Griesmer difference 11 14
+scalar relation kernel 16 exactly affine
+normal annihilator ranks {4: 217, 8: 32550}
+triple overlap ordered types [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]
+joint fixture row 194 keys (5, 21, 33, 98, 115, 127, 270) lower twist [0, 16, 32, 48] first bad W [0, 16, 32, 48]
+joint annihilators 15 none extends with W; separate rank passes

@@ -1,0 +1,3 @@
+case 0  26 3 125 6 2 3 | 8800 1024 32768 | r 4 D 31 S_cap 15 types 15 forms 1345 extra 0 rem 1 | OUT 17430 0 16156 123816 6277 0 depth 10
+case 1  26 3 125 6 2 3 | 8800 1024 32768 | r 4 D 31 S_cap 15 types 17 forms 1345 extra 0 rem 1 | OUT 100308 0 105480 793880 32597 0 depth 12
+case 2  26 3 126 6 2 5 | 8800 1024 32768 | r 4 D 30 S_cap 15 types 17 forms 1345 extra 0 rem 0 | OUT 127160 0 190440 722687 46369 0 depth 12

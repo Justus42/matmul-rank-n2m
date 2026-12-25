@@ -1,0 +1,3 @@
+equal orbits 2 members 288 hist Counter({144: 2})
+rep 0 sel 8 orbit 144 result ('OUT', 3649, 8, {'cut': 20, 'defect': 3540, 'inactiveupper': 1373, 'local': 39142, 'pure': 4579, 'quotient': 142, 'right': 2981})
+rep 0 sel 9 orbit 144 result ('OUT', 16645, 9, {'cut': 12, 'defect': 23969, 'inactiveupper': 2776, 'local': 321167, 'normal': 112, 'pure': 40101, 'quotient': 1222, 'right': 16226})

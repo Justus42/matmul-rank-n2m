@@ -1,0 +1,11 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachläufe des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1, pip ohne geerbtes PIP_TARGET.
+
+chatgpt-14-3-h4-nichtbinaer (Upload): sh chatgpt-14-3-h4-nichtbinaer/run.sh
+Rückgabecode 0, Wandzeit 1 min 23 s. „All reference checks and counterprobes passed.“ (Gegenprobe „false threshold recognised“ wie verlangt.)
+input/masks.jsonl besteht genau aus den 1 040 nichtbinären Zeilen von chatgpt-14-3-h4/ref/rest.jsonl auf main, in derselben Reihenfolge.
+Die 633 Rohsuchfälle an der Suchgrenze sind behalten; aus LIMIT folgt kein Ausschluss.
+
+opus-14-3-h6-theta-zwei (#2108): sh erkundung/char2-allgemein/opus-14-3-h6-theta-zwei/run.sh
+Rückgabecode 0, Wandzeit 9 min 31 s. „run.sh: all checks passed“, Gegenprobe ohne B′ erkannt (24 Überlebende).

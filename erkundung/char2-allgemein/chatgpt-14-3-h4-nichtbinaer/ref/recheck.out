@@ -1,0 +1,146 @@
+1 OUT 4331 8 defect=3121 inactiveupper=149 local=22586 normalbudget=2920 pure=6853 quotient=45 right=2430
+2 OUT 7285 9 defect=7793 inactiveupper=124 local=51443 normalbudget=4440 pure=14753 quotient=148 right=3890
+3 LIMIT 10001 7 defect=990 inactiveupper=2324 local=35 normal=235 normalbudget=6927 pure=8614 quotient=471
+4 OUT 2415 7 defect=6033 inactiveupper=98 local=113 normal=415 normalbudget=205 pure=47677 quotient=2254
+6 OUT 7379 7 defect=11744 inactiveupper=700 local=230 normal=184 normalbudget=1051 pure=116449 quotient=7319
+8 OUT 1000 7 defect=2684 inactiveupper=19 local=49 normal=135 normalbudget=67 pure=21404 quotient=1093
+9 OUT 1478 7 defect=3955 inactiveupper=97 local=73 normal=251 normalbudget=176 pure=25249 quotient=1375
+10 OUT 1057 7 defect=1847 inactiveupper=20 local=5 normal=93 normalbudget=57 pure=23118 quotient=1327
+12 OUT 7527 7 defect=12225 inactiveupper=667 local=306 normal=213 normalbudget=1122 pure=119257 quotient=7559
+29 OUT 137 7 defect=875 inactiveupper=20 local=1 normal=4 normalbudget=36 pure=778 quotient=33
+30 OUT 148 7 defect=907 inactiveupper=23 normal=6 normalbudget=39 pure=800 quotient=34
+42 OUT 142 7 defect=267 inactiveupper=28 local=3 normal=3 normalbudget=31 pure=1155 quotient=74
+93 OUT 119 7 defect=267 inactiveupper=26 local=10 normalbudget=17 pure=1019 quotient=67
+116 OUT 158 7 defect=267 inactiveupper=32 local=12 normalbudget=35 pure=1246 quotient=93
+131 OUT 144 7 defect=347 inactiveupper=22 local=5 normal=2 normalbudget=40 pure=1205 quotient=95
+189 OUT 5229 8 defect=11376 inactiveupper=126 local=14682 normal=1148 normalbudget=735 pure=90061 quotient=5430
+192 OUT 9995 8 defect=22314 inactiveupper=44 local=365 normal=2241 normalbudget=1000 pure=226034 quotient=9953
+193 OUT 2967 8 defect=6489 inactiveupper=21 local=71 normal=553 normalbudget=275 pure=66518 quotient=3465
+194 OUT 5231 8 defect=11516 inactiveupper=132 local=15435 normal=1144 normalbudget=633 pure=91448 quotient=5569
+204 OUT 1945 8 defect=5148 inactiveupper=18 local=154 normal=297 normalbudget=279 pure=40152 quotient=2026
+205 OUT 2024 8 defect=5317 inactiveupper=19 local=105 normal=305 normalbudget=277 pure=42327 quotient=2121
+206 OUT 3016 8 defect=7350 inactiveupper=134 local=7877 normal=544 normalbudget=524 pure=46215 quotient=2594
+207 OUT 3248 8 defect=7796 inactiveupper=130 local=7144 normal=556 normalbudget=656 pure=49110 quotient=2780
+208 OUT 1511 8 defect=2765 inactiveupper=39 local=28 normal=194 normalbudget=62 pure=34224 quotient=2113
+209 OUT 1539 8 defect=2781 inactiveupper=41 local=9 normal=194 normalbudget=74 pure=34456 quotient=2121
+231 OUT 171 8 defect=1643 local=35 normal=16 normalbudget=60 pure=1442 quotient=101
+234 OUT 257 8 defect=576 inactiveupper=27 local=17 normal=51 normalbudget=69 pure=2858 quotient=117
+246 OUT 207 8 defect=843 inactiveupper=14 local=29 normal=4 normalbudget=68 pure=2166 quotient=173
+248 OUT 6583 8 defect=18524 inactiveupper=687 local=3727 normal=81 normalbudget=2733 pure=53920 quotient=2646
+249 OUT 6401 8 defect=15463 inactiveupper=725 local=3658 normal=39 normalbudget=2752 pure=50859 quotient=2478
+252 OUT 194 8 defect=843 inactiveupper=16 local=22 normal=5 normalbudget=56 pure=2046 quotient=154
+254 OUT 6912 8 defect=18389 inactiveupper=657 local=11001 normal=82 normalbudget=3230 pure=43616 quotient=1995
+255 OUT 6803 8 defect=16475 inactiveupper=701 local=9579 normal=40 normalbudget=3247 pure=42556 quotient=1981
+259 OUT 7406 8 defect=19516 inactiveupper=478 local=5081 normal=464 normalbudget=4826 pure=28125 quotient=836 right=3552
+260 OUT 7126 8 defect=18862 inactiveupper=444 local=4433 normal=578 normalbudget=4593 pure=30817 quotient=1000 right=1760
+270 OUT 2782 8 defect=2431 inactiveupper=377 local=34 normal=45 normalbudget=1825 pure=3906 quotient=183
+274 OUT 8929 8 defect=19911 inactiveupper=786 local=7325 normal=512 normalbudget=5850 pure=29995 quotient=851 right=2784
+275 OUT 8600 8 defect=17685 inactiveupper=755 local=6007 normal=530 normalbudget=5695 pure=30661 quotient=775 right=2464
+290 OUT 206 8 defect=907 inactiveupper=20 local=21 normal=10 normalbudget=56 pure=2101 quotient=151
+295 OUT 280 8 defect=1506 inactiveupper=12 local=101 normal=108 normalbudget=91 pure=2705 quotient=93
+296 OUT 252 8 defect=1428 inactiveupper=8 local=92 normal=108 normalbudget=95 pure=2154 quotient=47
+297 OUT 9987 8 defect=13616 inactiveupper=1204 local=10668 normal=111 normalbudget=6376 pure=34721 quotient=766 right=176
+299 OUT 265 8 defect=561 inactiveupper=31 local=51 normal=46 normalbudget=62 pure=3028 quotient=153
+300 OUT 4309 8 defect=7956 inactiveupper=392 local=7424 normal=49 normalbudget=1636 pure=44599 quotient=1942
+302 OUT 244 8 defect=628 inactiveupper=31 local=37 normal=45 normalbudget=42 pure=2926 quotient=132
+303 OUT 226 8 defect=576 inactiveupper=27 local=24 normal=45 normalbudget=45 pure=2671 quotient=110
+304 OUT 4222 8 defect=8061 inactiveupper=382 local=12610 normal=44 normalbudget=1605 pure=38644 quotient=1536
+314 OUT 236 8 defect=907 inactiveupper=21 local=9 normal=12 normalbudget=78 pure=2264 quotient=161
+319 OUT 266 8 defect=1516 inactiveupper=13 local=112 normal=114 normalbudget=96 pure=2126 quotient=48
+320 OUT 275 8 defect=1448 inactiveupper=9 local=2 normal=114 normalbudget=99 pure=2633 quotient=94
+323 OUT 266 8 defect=665 inactiveupper=29 local=39 normal=44 normalbudget=74 pure=2740 quotient=124
+324 OUT 301 8 defect=595 inactiveupper=36 local=37 normal=44 normalbudget=66 pure=3579 quotient=197
+325 OUT 3180 8 defect=3548 inactiveupper=249 local=6445 normal=43 normalbudget=1071 pure=38377 quotient=1508 right=384
+327 OUT 283 8 defect=625 inactiveupper=29 local=7 normal=48 normalbudget=67 pure=3456 quotient=167
+328 OUT 3948 8 defect=8252 inactiveupper=262 local=13212 normal=53 normalbudget=1378 pure=40230 quotient=1723
+336 OUT 264 8 defect=861 inactiveupper=29 local=137 normal=42 normalbudget=71 pure=2489 quotient=117
+337 OUT 270 8 defect=697 inactiveupper=27 local=12 normal=48 normalbudget=73 pure=2971 quotient=166
+371 OUT 2918 9 defect=3235 local=7480 normal=906 normalbudget=348 pure=60093 quotient=3576 right=1708
+372 OUT 6237 9 defect=5906 inactiveupper=23 local=60833 normal=2088 normalbudget=1060 pure=75957 quotient=5943 right=2872
+382 OUT 1967 9 defect=2442 local=7720 normal=535 normalbudget=348 pure=34878 quotient=1910 right=1468
+383 OUT 4286 9 defect=4423 inactiveupper=25 local=41251 normal=1207 normalbudget=1026 pure=45516 quotient=2731 right=1648
+384 OUT 1026 9 defect=1062 local=4182 normal=186 normalbudget=196 pure=17745 quotient=1247 right=464
+402 OUT 196 9 defect=1691 local=121 normal=25 normalbudget=53 pure=2242 quotient=157
+404 OUT 9127 9 defect=28855 inactiveupper=475 local=31418 normal=1333 normalbudget=3425 pure=83445 quotient=2649 right=1184
+405 OUT 8901 9 defect=29059 inactiveupper=550 local=31000 normal=715 normalbudget=3542 pure=72188 quotient=2286 right=404
+407 OUT 318 9 defect=2222 local=718 normal=456 normalbudget=74 pure=3417 quotient=178
+408 OUT 312 9 defect=2158 local=826 normal=456 normalbudget=76 pure=3131 quotient=170
+411 OUT 348 9 defect=1610 inactiveupper=13 local=448 normal=196 normalbudget=78 pure=4469 quotient=251
+412 OUT 348 9 defect=1482 inactiveupper=13 local=425 normal=192 normalbudget=83 pure=4473 quotient=242
+413 OUT 9512 9 defect=22788 inactiveupper=34 local=52871 normal=477 normalbudget=627 pure=187123 quotient=5481
+415 OUT 357 9 defect=1610 inactiveupper=18 local=1081 normal=198 normalbudget=75 pure=3926 quotient=219
+416 OUT 352 9 defect=1569 inactiveupper=16 local=876 normal=192 normalbudget=84 pure=3870 quotient=210
+417 OUT 9599 9 defect=24216 inactiveupper=48 local=60161 normal=453 normalbudget=744 pure=176705 quotient=5276
+418 OUT 6167 9 defect=22982 inactiveupper=83 local=16713 normal=1400 normalbudget=2214 pure=65724 quotient=2935 right=4208
+421 OUT 9410 9 defect=35637 inactiveupper=28 local=52047 normal=7800 normalbudget=3407 pure=70220 quotient=3244 right=6863
+422 OUT 9809 9 defect=28116 inactiveupper=252 local=42687 normal=3092 normalbudget=3362 pure=95086 quotient=4554 right=2880
+425 OUT 6165 9 defect=21891 inactiveupper=245 local=15046 normal=1234 normalbudget=2132 pure=64005 quotient=1962 right=3440
+426 OUT 5837 9 defect=19447 inactiveupper=223 local=13818 normal=1001 normalbudget=2012 pure=63010 quotient=1852 right=3508
+428 OUT 8604 9 defect=33755 inactiveupper=67 local=55209 normal=7846 normalbudget=2984 pure=58178 quotient=1966 right=8275
+429 OUT 8697 9 defect=27134 inactiveupper=515 local=45996 normal=3125 normalbudget=2084 pure=87269 quotient=2269 right=2880
+430 OUT 8538 9 defect=28015 inactiveupper=539 local=53185 normal=2869 normalbudget=2344 pure=66389 quotient=1863 right=2932
+433 OUT 340 9 defect=1063 inactiveupper=17 local=541 normal=145 normalbudget=65 pure=4857 quotient=284
+434 OUT 323 9 defect=1486 inactiveupper=15 local=354 normal=149 normalbudget=73 pure=4104 quotient=200
+435 OUT 6360 9 defect=13789 inactiveupper=312 local=37154 normal=786 normalbudget=2001 pure=64812 quotient=1982 right=388
+436 OUT 455 9 defect=1366 inactiveupper=4 local=216 normal=328 normalbudget=72 pure=7979 quotient=234
+437 OUT 459 9 defect=830 inactiveupper=12 local=219 normal=228 normalbudget=60 pure=8558 quotient=292
+438 OUT 437 9 defect=920 inactiveupper=9 local=242 normal=217 normalbudget=48 pure=8372 quotient=267
+442 OUT 357 9 defect=1228 inactiveupper=12 local=407 normal=155 normalbudget=103 pure=4518 quotient=220 right=48
+443 OUT 358 9 defect=1463 inactiveupper=16 local=207 normal=148 normalbudget=90 pure=4638 quotient=255
+444 OUT 4790 9 defect=9661 inactiveupper=197 local=28731 normal=149 normalbudget=1369 pure=52770 quotient=2020 right=624
+445 OUT 454 9 defect=1392 inactiveupper=4 local=255 normal=336 normalbudget=68 pure=8003 quotient=234
+446 OUT 470 9 defect=919 inactiveupper=13 local=199 normal=218 normalbudget=74 pure=8347 quotient=274
+447 OUT 461 9 defect=855 inactiveupper=8 local=231 normal=231 normalbudget=67 pure=8622 quotient=278
+450 OUT 354 9 defect=960 inactiveupper=6 local=104 normal=120 normalbudget=56 pure=6096 quotient=158
+463 OUT 6479 10 defect=3280 local=73086 normal=2845 normalbudget=1221 pure=71373 quotient=6155 right=3400
+469 OUT 346 10 defect=2254 local=1372 normal=484 normalbudget=66 pure=3802 quotient=203
+470 OUT 346 10 defect=2194 local=1652 normal=484 normalbudget=67 pure=3552 quotient=201
+472 OUT 1035 10 defect=3157 local=1205 normal=981 normalbudget=42 pure=21786 quotient=2126
+473 OUT 1011 9 defect=3093 local=620 normal=611 normalbudget=15 pure=22877 quotient=2174
+474 OUT 1042 10 defect=3173 inactiveupper=2 local=1699 normal=610 normalbudget=44 pure=21674 quotient=2126
+476 OUT 9635 10 defect=36265 inactiveupper=17 local=96563 normal=11786 normalbudget=1549 pure=87657 quotient=3323 right=10636
+477 OUT 478 10 defect=1109 local=1112 normal=422 normalbudget=40 pure=9150 quotient=319
+478 OUT 492 10 defect=1140 local=833 normal=405 normalbudget=61 pure=9146 quotient=302 right=48
+480 OUT 1039 10 defect=3157 local=1654 normal=1130 normalbudget=25 pure=21853 quotient=2129
+586 OUT 8334 8 defect=3335 inactiveupper=121 local=39307 normal=340 normalbudget=2929 pure=104141 quotient=1559 right=656
+591 OUT 3568 8 defect=7888 inactiveupper=190 local=192 normal=176 normalbudget=2407 pure=10753 quotient=731
+592 OUT 3568 8 defect=7888 inactiveupper=190 local=192 normal=176 normalbudget=2407 pure=10753 quotient=731
+593 OUT 8274 8 defect=4226 inactiveupper=1188 local=98 normal=94 normalbudget=6290 pure=6863 quotient=410
+594 OUT 3568 8 defect=7865 inactiveupper=190 local=192 normal=176 normalbudget=2407 pure=10776 quotient=731
+597 OUT 7434 8 defect=2857 inactiveupper=1143 local=88 normal=49 normalbudget=5621 pure=5371 quotient=252
+608 OUT 1834 8 defect=2761 inactiveupper=113 local=72 normal=49 normalbudget=1296 pure=4184 quotient=136
+610 OUT 1834 8 defect=2761 inactiveupper=113 local=72 normal=49 normalbudget=1296 pure=4184 quotient=136
+613 OUT 1834 8 defect=2753 inactiveupper=113 local=72 normal=49 normalbudget=1296 pure=4192 quotient=136
+626 OUT 191 8 defect=1040 local=32 normal=10 normalbudget=71 pure=2054 quotient=62
+628 OUT 191 8 defect=1040 local=32 normal=10 normalbudget=71 pure=2054 quotient=62
+631 OUT 191 8 defect=1035 local=32 normal=10 normalbudget=71 pure=2059 quotient=62
+656 OUT 206 8 defect=1024 local=17 normal=10 normalbudget=85 pure=2105 quotient=59
+658 OUT 206 8 defect=1024 local=17 normal=10 normalbudget=85 pure=2105 quotient=59
+661 OUT 206 8 defect=1019 local=17 normal=10 normalbudget=85 pure=2110 quotient=59
+701 OUT 342 9 defect=2636 local=106 normal=39 normalbudget=66 pure=4159 quotient=96
+703 OUT 342 9 defect=2636 local=106 normal=39 normalbudget=66 pure=4159 quotient=96
+706 OUT 342 9 defect=2613 local=106 normal=39 normalbudget=66 pure=4182 quotient=96
+722 OUT 1644 9 defect=5461 local=1948 normal=178 normalbudget=526 pure=22533 quotient=624 right=1264
+724 OUT 1644 9 defect=5461 local=1948 normal=178 normalbudget=526 pure=22533 quotient=624 right=1264
+727 OUT 1644 9 defect=5405 local=1948 normal=172 normalbudget=526 pure=22595 quotient=624 right=1264
+730 OUT 1289 9 defect=6843 local=905 normal=212 normalbudget=423 pure=17337 quotient=345
+731 OUT 1289 9 defect=6843 local=905 normal=212 normalbudget=423 pure=17337 quotient=345
+732 OUT 1289 9 defect=6838 local=905 normal=212 normalbudget=423 pure=17342 quotient=345
+737 OUT 1598 9 defect=5637 local=1405 normal=239 normalbudget=592 pure=20922 quotient=650 right=960
+739 OUT 1598 9 defect=5637 local=1405 normal=239 normalbudget=592 pure=20922 quotient=650 right=960
+742 OUT 1598 9 defect=5632 local=1405 normal=239 normalbudget=592 pure=20927 quotient=650 right=960
+745 OUT 1427 9 defect=6381 local=1007 normal=215 normalbudget=551 pure=17821 quotient=370
+746 OUT 1427 9 defect=6381 local=1007 normal=215 normalbudget=551 pure=17821 quotient=370
+747 OUT 1427 9 defect=6376 local=1007 normal=215 normalbudget=551 pure=17826 quotient=370
+755 OUT 3030 10 defect=17703 local=9273 normal=862 normalbudget=227 pure=49708 quotient=527 right=1536
+757 OUT 3030 10 defect=17703 local=9273 normal=862 normalbudget=227 pure=49708 quotient=527 right=1536
+760 OUT 3036 10 defect=17403 local=9273 normal=846 normalbudget=227 pure=50135 quotient=527 right=1536
+763 OUT 2315 10 defect=11679 local=11499 normal=836 normalbudget=228 pure=37712 quotient=509
+764 OUT 2315 10 defect=11679 local=11499 normal=836 normalbudget=228 pure=37712 quotient=509
+765 OUT 2315 10 defect=11656 local=11499 normal=836 normalbudget=228 pure=37735 quotient=509
+769 OUT 7350 10 defect=25789 local=36329 normal=2735 normalbudget=1384 pure=110871 quotient=1715 right=3024
+770 OUT 7350 10 defect=25789 local=36329 normal=2735 normalbudget=1384 pure=110871 quotient=1715 right=3024
+771 OUT 7350 10 defect=25733 local=36329 normal=2729 normalbudget=1384 pure=110933 quotient=1715 right=3024
+772 OUT 8039 10 defect=23818 local=39680 normal=3019 normalbudget=1883 pure=116903 quotient=2681 right=1066
+773 OUT 8039 10 defect=23818 local=39680 normal=3019 normalbudget=1883 pure=116903 quotient=2681 right=1066
+774 OUT 8039 10 defect=23813 local=39680 normal=3019 normalbudget=1883 pure=116908 quotient=2681 right=1066

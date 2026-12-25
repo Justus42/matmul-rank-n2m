@@ -1,0 +1,42 @@
+input/models.txt: OK
+work/upper.jsonl: OK
+work/hyper.jsonl: OK
+work/pure1.jsonl: OK
+work/cases.jsonl: OK
+work/search.txt: OK
+work/fixed.txt: OK
+work/fixed-map.jsonl: OK
+work/fixedfull.out: OK
+work/lift26.out: OK
+work/p27target.out: OK
+work/p27-remaining.txt: OK
+work/tight.txt: OK
+work/tightsig.out: OK
+work/p26forms.txt: OK
+work/p26sig.out: OK
+work/p26summary.out: OK
+work/lift27cut.out: OK
+work/rawkernel.out: OK
+work/independent.out: OK
+work/upperfalse.out: OK
+work/fixedfalse.out: OK
+work/rest.jsonl: OK
+work/summary.out: OK
+case 0  26 3 125 6 2 3 | 8800 1024 32768 | r 4 D 31 S_cap 15 types 15 forms 1345 extra 0 rem 1 | OUT 17430 0 16156 123816 6277 0 depth 10
+case 1  26 3 125 6 2 3 | 8800 1024 32768 | r 4 D 31 S_cap 15 types 17 forms 1345 extra 0 rem 1 | OUT 100308 0 105480 793880 32597 0 depth 12
+case 2  26 3 126 6 2 5 | 8800 1024 32768 | r 4 D 30 S_cap 15 types 17 forms 1345 extra 0 rem 0 | OUT 127160 0 190440 722687 46369 0 depth 12
+P26 hyperplanes 2358 with target 2207 signature spaces with target 471768
+case 3  27 3 125 6 2 3 | 32 1024 32768 | r 3 D 33 S_cap 16 types 17 forms -1 extra 1 rem 4 | LIMIT 1000001 0 27652549 1884215 289954 0 depth 16
+ extraind 0 rawind 4 cuts 73 cutfail 369230
+independent raw factors 228 [((174, 120), 168), ((294, 96), 24), ((438, 208), 6), ((726, 144), 30)]
+fixed.txt 0 spaces 118922 target 0
+tight.txt 0 spaces 7803 target 0
+independent P27 pairs 1205670
+raw P27 target rank 32 16 16 20 20
+raw P27 target rank 33 16 16 18 18
+raw P27 target rank 33 16 16 19 19
+raw P27 target rank 33 16 16 20 20
+false base signature rank 5: 0 -> 1 [[5, 30, 16, 1]]
+false unbounded signature case 0 group span 29 target contained 1
+models 228 excluded 222 open 6; residual relation {'32 1024 32768': 6}
+reference checks and both deliberate counterprobes (7) passed
