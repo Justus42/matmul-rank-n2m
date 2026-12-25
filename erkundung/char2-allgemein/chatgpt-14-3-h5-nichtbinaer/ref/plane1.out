@@ -1,0 +1,1 @@
+counts {'2': Counter({'branches': 187, 'input': 65, 'rest': 65})} branches Counter({'limit': 156, 'out': 34, 'pass': 31}) checks Counter({'pure-width': 29001, 'pure-price': 16228, 'Y': 14456, 'active': 12703, 'Brent': 4145, 'inactive-normal-price': 3064, 'normal-cover': 2229, 'pass': 31}) cache CacheInfo(hits=28, misses=193, maxsize=None, currsize=193)
