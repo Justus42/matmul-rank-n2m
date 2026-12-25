@@ -1,0 +1,54 @@
+== Block zweige ==
+Rule (A*): sum_c u_c >= 24 always; sum = 24 iff the colour hulls are direct;
+then O <= 2 min_c (u_c + s_c) <= 16.  At theta = 1: sum_c u_c = 28 - sum_c kappa_c.
+Zweig  Zeile                        beta         u <=          Sum  dir   2min |Om|  Ergebnis
+H2(b)  billig/billig                (6, 8, 10)   (8, 7, 9)      24   ja     14   16  ausgeschlossen (14 < 16)
+H2(b)  billig/billig                (6, 9, 9)    (8, 8, 8)      24   ja     16   16  Schranke 16 = |Omega|, B allein reicht nicht
+H2(b)  billig/billig                (6, 10, 8)   (8, 9, 7)      24   ja     14   16  ausgeschlossen (14 < 16)
+H2(b)  billig/billig                (7, 8, 9)    (9, 7, 8)      24   ja     14   16  ausgeschlossen (14 < 16)
+H2(b)  billig/billig                (7, 9, 8)    (9, 8, 7)      24   ja     14   16  ausgeschlossen (14 < 16)
+H2(b)  billig/billig                (8, 8, 8)    (10, 7, 7)     24   ja     14   16  ausgeschlossen (14 < 16)
+H3b    billig c0/billig d           (9, 7, 7)    (8, 7, 9)      24   ja     14   17  ausgeschlossen (14 < 17)
+H3b    billig c0/billig d           (9, 8, 6)    (8, 8, 8)      24   ja     16   17  ausgeschlossen (16 < 17)
+H3b    billig c0/billig d           (10, 7, 6)   (9, 7, 8)      24   ja     14   17  ausgeschlossen (14 < 17)
+H3b    zweimal billig in c0         (9, 6, 8)    (6, 8, 10)     24   ja     12   17  ausgeschlossen (12 < 17)
+H3b    zweimal billig in c0         (9, 7, 7)    (6, 9, 9)      24   ja     12   17  ausgeschlossen (12 < 17)
+H3b    zweimal billig in c0         (9, 8, 6)    (6, 10, 8)     24   ja     12   17  ausgeschlossen (12 < 17)
+H3b    zweimal billig in c0         (10, 6, 7)   (7, 8, 9)      24   ja     14   17  ausgeschlossen (14 < 17)
+H3b    zweimal billig in c0         (10, 7, 6)   (7, 9, 8)      24   ja     14   17  ausgeschlossen (14 < 17)
+H3b    zweimal billig in c0         (11, 6, 6)   (8, 8, 8)      24   ja     16   17  ausgeschlossen (16 < 17)
+pi'=4  Paketkollision Rang 2        (9, 6, 8)    (6, 8, 10)     24   ja     12   17  ausgeschlossen (12 < 17)
+pi'=4  Paketkollision Rang 2        (9, 7, 7)    (6, 9, 9)      24   ja     12   17  ausgeschlossen (12 < 17)
+pi'=4  Paketkollision Rang 2        (9, 8, 6)    (6, 10, 8)     24   ja     12   17  ausgeschlossen (12 < 17)
+pi'=4  Paketkollision Rang 2        (10, 6, 7)   (7, 8, 9)      24   ja     14   17  ausgeschlossen (14 < 17)
+pi'=4  Paketkollision Rang 2        (10, 7, 6)   (7, 9, 8)      24   ja     14   17  ausgeschlossen (14 < 17)
+pi'=4  Paketkollision Rang 2        (11, 6, 6)   (8, 8, 8)      24   ja     16   17  ausgeschlossen (16 < 17)
+H3a    Paketkollision kollinear     (9, 6, 8)    (8, 8, 10)     26 nein      -   17  nicht direkt erzwungen (fehlen 2)
+H3a    Paketkollision kollinear     (9, 7, 7)    (8, 9, 9)      26 nein      -   17  nicht direkt erzwungen (fehlen 2)
+H3a    Paketkollision kollinear     (9, 8, 6)    (8, 10, 8)     26 nein      -   17  nicht direkt erzwungen (fehlen 2)
+H3a    Paketkollision kollinear     (10, 6, 7)   (9, 8, 9)      26 nein      -   17  nicht direkt erzwungen (fehlen 2)
+H3a    Paketkollision kollinear     (10, 7, 6)   (9, 9, 8)      26 nein      -   17  nicht direkt erzwungen (fehlen 2)
+H3a    Paketkollision kollinear     (11, 6, 6)   (10, 8, 8)     26 nein      -   17  nicht direkt erzwungen (fehlen 2)
+== Block inj ==
+H2(b)                              configurations    126  with Omega-shaped K-vector 0
+H3b billig c0/billig d             configurations  15876  with Omega-shaped K-vector 0
+H3b zweimal billig in c0           configurations   7938  with Omega-shaped K-vector 0
+Lemma H relations: kollinear 63 (K-dims [2]), rang2 504 (K-dims [4])
+Paketkollision Rang 2 (E sonst 0)  configurations   1512  with Omega-shaped K-vector 0
+drei billige Farben ueber allen drei Kerngeraden: 6 Omega-foermige Vektoren, z.B. (1, 2, 1, 2)
+== Block variante ==
+random models 3000, colour hulls direct 410, of these with some s_c >= 1: 86
+rows with sum dim Z >= 2: 1166; rows with non-injective F: 0; rows above 2 dim M: 0
+explicit non-direct model: sum u = 5, dim of sum = 3, rows with non-injective F: [(0, 1)]
+== Block kappa ==
+kappa model (8,8,8): u = [8, 8, 8], dim sum = 24, s = [0, 0, 0], normal rank 12, O = 16, 2 min(u+s) = 16
+one extra vector, 279 models with normal rank 12
+best: colour 0, point 1, vector 2: u = [9, 8, 8] (sum 25), dim of sum 24, s = [0, 0, 0], O = 16, 2 min(u+s) = 16
+point price O <= 2 min(u+s) holds for every one-vector extension
+random models with normal rank 12 and sum of hulls 24: 2637; with O > 2 min(u+s): 2
+smallest sum u among them: (34, [10, 11, 13], [0, 0, 0], 21, 20)
+== Block karte ==
+m  dim V  sum dim D_c (theta=1)  kappa for direct hulls  |Omega| = m+1+s  s allowed by O <= 16
+13    25         26                      2         14 + s         s <= 2
+14    27         28                      4         15 + s         s <= 1
+15    29         30                      6         16 + s         s <= 0
