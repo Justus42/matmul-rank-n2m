@@ -12060,3 +12060,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neuer Auftrag:** `chatgpt-14-3-acht` an Dot, auf Wunsch von Justus. Ziel ist H2 (b) bei (8, 8, 8): Sind (Z), (D), (N) und (O) zusammen erfüllbar? Dot ist eine andere Modellfamilie als der Autor der 14.3-Berichte.
 - **Zurückgestellt auf nach dem F₂-Eintrag:** Dots Vorschläge F₃ bei m = 17, ⟨4,2,5⟩ in Charakteristik 2 und ⟨4,2,6/7⟩. Die Körperabstandsschranke `fq-koerperabstand-1q-p2` ist als späterer eigener Eintrag vorgemerkt; sie braucht vorher Lean.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfundachtzigster Teil: Dots Normalendirektheit bei 14.3
+
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-acht.md` mit Prüfer.
+  - Satz A (Normalendirektheit) und Satz B (Punktpreis) sind von Hand hergeleitet, ohne Suche.
+  - Damit fallen H2 (b) bei β = (6, 9, 9) mit O ≤ 14 < 16 und H3b bei (9, 8, 6) und (11, 6, 6) mit O ≤ 16 < 17.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-dot-143.txt`. Das betrifft nur die konkreten Modelle und die Gegenproben.
+- **Neue Aufträge:** `opus-gegenlesung-dot-143` (Gegenlesung) und `opus-14-3-normalen` (die übrigen Zweige von 14.3 mit den Sätzen A und B).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechsundachtzigster Teil: Gegenlesung der 14.8-Kette
+
+- **Aufgenommen:** #2073 (Antigravity, Gemini 4 Helium, `antigravity-gegenlesung-14-8`):
+  - `opus-14-8-sat8` und `opus-14-8-kopplung` tragen.
+  - `opus-14-8-siebener` und `opus-14-8-d2` tragen mit Präzisierung. Dort sind Eingänge übernommen, an keiner Stelle gibt es eine Lücke.
+  - Als nächste Prüfsteine nennt Helium die übernommenen Eingänge DV §2 (Vollständigkeit der Masken), DV §6.3, DV §8.2 (die 20 nicht wiederholten Bahnen) und `codex-14-8-schluss.md` §2.
+- **stand.yml:** Die vier 14.8-Einträge stehen auf gegengelesen.

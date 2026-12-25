@@ -1,0 +1,14 @@
+tensor identities 630 alternating rank 12
+nonzero T checked 4095
+lifted original:
+color_dims [8, 8, 8] N 12 U 24 diag 12 O 14
+point_sums [3, 1, 4, 0, 0, 0, 6] normal_ranks [3, 1, 4, 0, 0, 0, 6] caps [3, 1, 4, 0, 0, 0, 6] total_cap 14
+independent Z agrees with original and direct Pi kernel: 17 nonzero alphas, rank-one span 65
+counterprobe 1: reversed parity rejected by direct Pi comparison
+unlifted original, both hyperplane restrictions deleted:
+color_dims [8, 8, 8] N 12 U 24 diag 12 O 16
+point_sums [2, 4, 4, 0, 0, 2, 4] normal_ranks [2, 4, 4, 0, 0, 2, 4] caps [2, 4, 4, 0, 0, 2, 4] total_cap 16
+counterprobe 2: O<=14 with hyperplanes deleted is false
+unlifted hyperplane placements 92 max O 14 min N 9
+H3b zero-alpha tests 24696 all only zero
+all exact checks passed
