@@ -1,0 +1,3 @@
+rest-foreign.jsonl rows 848 branches 848 capacity fail 0 cross fail 0 reference fail 0 branches pass 848 rows pass 848
+max capacity histogram [(7, 160), (8, 152), (10, 208), (11, 160), (12, 48), (14, 120)]
+first survivor 0

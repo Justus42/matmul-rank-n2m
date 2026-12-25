@@ -1,0 +1,11 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachläufe des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1, pip ohne geerbtes PIP_TARGET.
+
+chatgpt-14-3-h5-gleichpunktig (Upload): sh chatgpt-14-3-h5-gleichpunktig/run.sh
+Rückgabecode 0, Wandzeit 4,4 s. „All reference comparisons and all counterprobes passed.“
+Die Eingaberegister unter input/ sind byte-gleich mit chatgpt-14-3-h5-theta-eins/ref/rest-foreign.jsonl und chatgpt-14-3-h5/ref/uone-theta1.jsonl auf main.
+Der Ausschluss ruht auf dem Handbeweis von Satz E (§3) und den übernommenen H5-Eingängen; das Programm prüft die lokalen Tafeln und die endlichen Registertests.
+
+opus-satz-k-d-allgemein (#2090): sh erkundung/moonshots/claude/opus-satz-k-d-allgemein/run.sh
+Rückgabecode 0, Wandzeit 18,5 s. „run.sh: alle Pruefungen bestanden, Ausgabe gleich referenz.txt“.

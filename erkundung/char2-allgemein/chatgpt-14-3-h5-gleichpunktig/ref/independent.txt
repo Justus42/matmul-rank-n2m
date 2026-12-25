@@ -1,0 +1,2 @@
+rest-foreign 848 maximal 1928 capacity fail 984 cross fail 944 reference fail 0 pass 0 rows pass 0
+uone-theta1 1468 maximal 3264 capacity fail 2272 cross fail 992 reference fail 0 pass 0 rows pass 0
