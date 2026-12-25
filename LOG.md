@@ -12099,3 +12099,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-normalen-k0.txt`.
 - **Neuer Auftrag:** `chatgpt-14-3-ueberschuss` (H3a).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertneunundachtzigster Teil: Schwerpunkt Sechzehner-Satz
+
+- **Entscheidung von Justus:** Der Sechzehner-Satz bekommt deutlich mehr Gewicht, weil er Lean für 60 bis 75 erheblich erleichtern würde. Bei 70 geht die Arbeit Profil für Profil weiter.
+- **Neue Aufträge:** `fable-sechzehner-eins` (zweiter Anlauf mit Dots Sätzen A und B, Ein-Normalen-Lemma, Lemma P und Satz Z, V-h-Reduktion) und `opus-lean-sechzehner` (Lean-Schätzung der Szenarien).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
