@@ -363,6 +363,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-14-3-h6-ungesaettigt, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: 14.3, H6 bei θ ≥ 2, die ungesättigten binären Reste (Punktpreis für nicht direkte Farbhüllen)", datei: "erkundung/char2-allgemein/auftrag-opus-14-3-h6-ungesaettigt.md", status: abgelegt, seit: "2026-12-25" }
   - { id: chatgpt-14-3-h5-nichtbinaer, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.3, H5 bei θ = 2, 3, der nichtbinäre Teil", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-3-h5-nichtbinaer.md", status: abgelegt, seit: "2026-12-25" }
   - { id: opus-14-3-h6-theta-zwei, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: 14.3, H6 bei θ ≥ 2 (binärer und nichtbinärer Teil)", datei: "erkundung/char2-allgemein/auftrag-opus-14-3-h6-theta-zwei.md", status: zurueck, seit: "2026-12-25" }
   - { id: antigravity-gegenlesung-theta-zwei, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung von Dots binärem θ ≥ 2-Bericht (Satz L) und Fables theta-zwei (Satz M)", datei: "erkundung/char2-allgemein/auftrag-antigravity-gegenlesung-theta-zwei.md", status: zurueck, seit: "2026-12-25" }
