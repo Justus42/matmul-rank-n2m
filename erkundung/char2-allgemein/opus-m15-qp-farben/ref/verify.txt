@@ -1,0 +1,1 @@
+sampled pairs 4021, differences 0, structure lemma Z violations 0
