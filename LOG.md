@@ -12070,3 +12070,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-dot-143.txt`. Das betrifft nur die konkreten Modelle und die Gegenproben.
 - **Neue Aufträge:** `opus-gegenlesung-dot-143` (Gegenlesung) und `opus-14-3-normalen` (die übrigen Zweige von 14.3 mit den Sätzen A und B).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertsechsundachtzigster Teil: Gegenlesung der 14.8-Kette
+
+- **Aufgenommen:** #2073 (Antigravity, Gemini 4 Helium, `antigravity-gegenlesung-14-8`):
+  - `opus-14-8-sat8` und `opus-14-8-kopplung` tragen.
+  - `opus-14-8-siebener` und `opus-14-8-d2` tragen mit Präzisierung. Dort sind Eingänge übernommen, an keiner Stelle gibt es eine Lücke.
+  - Als nächste Prüfsteine nennt Helium die übernommenen Eingänge DV §2 (Vollständigkeit der Masken), DV §6.3, DV §8.2 (die 20 nicht wiederholten Bahnen) und `codex-14-8-schluss.md` §2.
+- **stand.yml:** Die vier 14.8-Einträge stehen auf gegengelesen.
