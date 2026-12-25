@@ -1,0 +1,2 @@
+part1 {(9, 6, 8): 4, (10, 6, 8): 4} nonforeign cap {4: 8}
+affine carrier 256 ranks {(3, 3): 64, (4, 4): 192}

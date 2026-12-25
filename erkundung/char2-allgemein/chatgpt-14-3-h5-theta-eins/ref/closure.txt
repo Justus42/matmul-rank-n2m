@@ -1,0 +1,15 @@
+subspaces 0: 1
+subspaces 1: 7
+subspaces 2: 7
+subspaces 3: 1
+all tuples 730541 independent 698740
+closure 0 normal 0 count 76440
+closure 2 normal 3 count 220500
+closure 3 normal 3 count 79625
+closure 4 normal 3 count 7350
+closure 4 normal 6 count 290766
+closure 5 normal 3 count 147
+closure 5 normal 6 count 55713
+one-sided witness 5 9
+six-direction witness J=6 closure 6 9
+no five-direction jointly saturated normal-rank-nine tuple
