@@ -1,0 +1,14 @@
+Lesestand 10e6231f63aeb09b2fb7caa60ff1f83f22397d96
+Parent a22f3685ce6a34de56135c1d9c985dd6f9e53084: Auftragsdatei HTTP 404.
+579526df13848b96986067201cce07179f3a7773  erkundung/char2-allgemein/auftrag-chatgpt-14-3-h5-nichtbinaer.md
+28c19b34e7d5639d2961e8bf111fd4ec59f7de3a  erkundung/char2-allgemein/chatgpt-14-3-h5.md
+aa7ed2905b56082a352abac684fa5858583d3b87  erkundung/char2-allgemein/chatgpt-14-3-h4-nichtbinaer.md
+fe233ae303dcb806c30ab6458f0d91fc8c7ff800  erkundung/char2-allgemein/chatgpt-14-3-theta-zwei-binaer.md
+c7b273292d39f3078b8fe9b3886084016f20857c  erkundung/char2-allgemein/antigravity-gegenlesung-theta-zwei.md
+f46544e7f0847c77a0e5373b084cbabdb8a82a88  erkundung/moonshots/claude/opus-theta-zwei-allgemein.md
+f6d8353e429ffc49323866bb4f63889723136c35  erkundung/moonshots/claude/fable-theta-zwei.md
+e928f331f5733b64e1691008366d39d6b773a093  erkundung/moonshots/claude/opus-theta-zwei-laenge.md
+bed4ea7fc4dd9292d689b8fe56b405f1ac509c51  erkundung/moonshots/claude/opus-satz-k-d-allgemein.md
+f47b2faf91213952c9efe018517da55fd3803802  erkundung/char2-allgemein/chatgpt-14-3-h5/ref/nonbin-1.jsonl
+fe05a5ae21e5d524fc7dd4d5dda4a4e5b9a5a9c0  erkundung/char2-allgemein/chatgpt-14-3-h5/ref/nonbin-2.jsonl
+a39fe0de9b08beb557793a64411cb603fea96bb1  erkundung/char2-allgemein/chatgpt-14-3-h5/ref/uone-nonbin.jsonl

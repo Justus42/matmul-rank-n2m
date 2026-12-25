@@ -1,0 +1,5 @@
+affine kernel relations {1: (0, None), 2: (0, None), 3: (1344, 2)}
+Griesmer excludes kappa0=12..18; beta=24, rank X=14
+actual weaker-five selection nonbin-1 0 (6, 13, 14, 31, 127)
+theta3 row320 full union 48 per-plane 0 actual cuts
+theta3 row279 proper C0 supported 5 of 6 union rank 2 deficit >=4
