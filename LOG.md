@@ -12311,3 +12311,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Aufgenommen:** #2112, Antigravity-Gegenlesung `antigravity-gegenlesung-reste.md`. Alle drei Berichte tragen, mit Präzisierungen. In `stand.yml` sind f2-14-3-h4-nichtbinaer, f2-14-3-h6-theta-zwei und f2-m15-u-vier jetzt als gegengelesen markiert.
 - **Neuer Auftrag:** `chatgpt-14-3-h5-nichtbinaer-rest` (nichtbinäre H5-Reste bei θ = 2).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundsiebter Teil: nichtbinäre H5-Reste bei θ = 2
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest.md` mit Prüferordner (nicht gegengelesen). Von den 1 265 Restmasken sind 298 ausgeschlossen, es bleiben 967. Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h5-nichtbinaer-rest.txt`.
+- **Neuer Auftrag:** `chatgpt-14-3-h5-saettigung` (exakter Inaktivtest bei κ₀ = 11).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
