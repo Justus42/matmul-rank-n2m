@@ -1,0 +1,36 @@
+reference structural.txt matches
+inner label capacities 1 1 16 4
+inner label capacities 1 2 13 8
+four-line glue: 56 scalar maps; 3^7 Fano colourings, max rainbow 4
+relation price: length 12 dimension >= 3 Griesmer 13
+relation price: length 13 dimension >= 4 Griesmer 14
+relation price: length 14 dimension >= 5 Griesmer 15
+all-inner contraction: 22 gamma/point models, all corrected crosses zero
+delta canonical pair orbits 1 11
+delta canonical pair orbits 2 29
+structural checks passed
+reference controls.txt matches
+inner label capacities 1 1 25 8
+inner label capacities 1 2 20 12
+NEG1 no common-label collision injection: max 12 > 8
+NEG2 drop inner right directness: 3 defective groups no longer contradict pair sums
+NEG3 uncorrected all-inner cross rank 2 labelzero rank 0
+reference falsified.txt matches
+falsified inner-label price rejected as expected
+reference cheap.txt matches
+1 1 high=-1 pure 9325 tuples 27362944 pass 2641060 masks 1702
+1 1 high=2 pure 9325 tuples 1919008 pass 796222 masks 811
+1 2 high=-1 pure 9325 tuples 23630938 pass 1296382 masks 1459
+1 2 high=2 pure 9325 tuples 1747720 pass 496843 masks 700
+reference cheap_filter.txt matches
+reference keil.txt matches
+reference dp.txt matches
+1 1 DP key sets Counter({(7, 7, 9): 720, (6, 7, 10): 180}) max capacities {(6, 7, 10): 13, (7, 7, 9): 10} surviving signatures Counter({(7, 7, 9): 6, (6, 7, 10): 3}) cache CacheInfo(hits=47178, misses=110844, maxsize=None, currsize=110844)
+1 2 DP key sets Counter({(7, 7, 9): 716, (6, 7, 10): 448, (7, 8, 8): 144, (6, 8, 9): 28, (6, 6, 11): 16}) max capacities {(6, 6, 11): 8, (6, 7, 10): 13, (6, 8, 9): 9, (7, 7, 9): 13, (7, 8, 8): 7} surviving signatures Counter({(7, 7, 9): 20, (7, 8, 8): 8, (6, 7, 10): 5, (6, 8, 9): 3, (6, 6, 11): 1}) cache CacheInfo(hits=23041, misses=45122, maxsize=None, currsize=45122)
+reference final.txt matches
+reference allcheap.txt matches
+cheap-masks.txt: OK
+dp-survivors.jsonl: OK
+rest.jsonl: OK
+rest-allcheap.jsonl: OK
+all three counterprobes and all reference comparisons passed

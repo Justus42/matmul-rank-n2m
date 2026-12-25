@@ -1,0 +1,2 @@
+inner label capacities 1 1 25 8
+inner label capacities 1 2 20 12
