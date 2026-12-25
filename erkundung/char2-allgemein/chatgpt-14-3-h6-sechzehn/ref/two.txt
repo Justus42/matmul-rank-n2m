@@ -1,0 +1,5 @@
+one colour 3801
+orbits 15 covered 3801
+two-colour pairs 57015 third max pass 737 triples tested 1163
+saturated 24 split 24 non-split 0 multiplicity6 0:0 1:0 2:22 3:2
+positive double-cycle and falsified missing dimension detected

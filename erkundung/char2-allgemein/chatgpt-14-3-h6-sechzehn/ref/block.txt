@@ -1,0 +1,7 @@
+scalar cycles 42 two encodings agree; each rank 15 and sum zero
+P=1 R=2 S= 2 ({0: 66}, 66, 0, [])
+P=1 R=2 S= 3 ({0: 70}, 70, 0, [])
+P=1 R=2 S= 4 ({0: 70, 2: 2, 1: 4}, 70, 2, [558362787840, 8813541851136, 9371904638976])
+residue span cardinality 4
+pure endpoint K corrections 45 all constant in each group
+falsified parity condition changes rank 2 to 5

@@ -12197,3 +12197,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h6.txt`.
 - **Neue Aufträge:** `opus-theta-zwei-allgemein` (ein Werkzeug für alle offenen θ ≥ 2-Zweige) und `chatgpt-14-3-h6-sechzehn`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebenundneunzigster Teil: H6 bei θ = 1 ohne Rest, Werkzeuge für θ ≥ 2
+
+- **Aufgenommen:** #2096 (Opus, `opus-theta-zwei-allgemein`).
+  - Keilvektor-Lemma, exakte Mehrebenen-Kontraktion (Satz KM) und Keilquotient (Satz Q), alle frei von m.
+  - Kein θ ≥ 2-Zweig von 14.3 wird dadurch ausgeschlossen. Hängestelle ist die Lage von U ∩ (A_F ⊗ M_σ) zum Defektspann.
+  - Gescheiterte Ansätze in `versuche/V-TZ-theta-zwei-kopplung.md`.
+  - Nicht gegengelesen.
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-h6-sechzehn.md` mit Prüfer.
+  - Satz F: Saturierte Koeffizientenkonfigurationen zerfallen in vier skalare Viererzyklen (endliche Klassifikation).
+  - Satz G und Satz H erzwingen daraus Relationen im ursprünglichen Produktspann.
+  - Alle vier straffen 16-Ω-Lagen fallen. H6 bei θ = 1 hat keinen Rest mehr.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h6-sechzehn.txt`.
+- **Lage bei 14.3:** θ = 1 ist ganz ausgeschlossen (H5 gegengelesen, H6 noch nicht). Offen sind nur die θ ≥ 2-Zweige: H4 außen, H5 bei θ = 2, 3, H6 bei θ ≥ 2.
+- **Neue Aufträge:** `opus-gegenlesung-dot-h6-theta-eins`, `fable-theta-zwei` und `chatgpt-m15-qp-rest`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

@@ -1,0 +1,10 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachläufe des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1, pip ohne geerbtes PIP_TARGET.
+
+chatgpt-14-3-h6-sechzehn (Upload): sh chatgpt-14-3-h6-sechzehn/run.sh
+Rückgabecode 0, Wandzeit 23 s. „all reference comparisons passed; deliberate false condition rejected with code 7“.
+Der Ausschluss ruht auf den Handbeweisen (Sätze G und H, Anwendung §6); four.cpp prüft die endliche Klassifikation von Satz F, block.py die Skalarzyklen und den Rohlift.
+
+opus-theta-zwei-allgemein (#2096): sh erkundung/moonshots/claude/opus-theta-zwei-allgemein/run.sh
+Rückgabecode 0, Wandzeit 4,9 s. „run.sh: alle Pruefungen bestanden, Gegenprobe erkannt, Ausgabe gleich referenz.txt“.
