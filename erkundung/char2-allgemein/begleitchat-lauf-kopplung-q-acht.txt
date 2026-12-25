@@ -1,0 +1,15 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 25.12.2026, zwei Kerne, frische Arbeitskopien der Zweige.
+
+1. opus-14-8-kopplung (#2070): PYTHONSAFEPATH=1 sh run.sh
+   Rückgabecode 0. „Referenzvergleich identisch“, Laufzeit 1679 s (die ersten 5 Minuten parallel zu Lauf 2 und 3).
+
+2. fable-m15-q-merkmal (#2069): PYTHONSAFEPATH=1 sh run.sh, aus / gestartet
+   Rückgabecode 0, Wandzeit 3 min 16 s. „verify: all checks passed“, „ALL CHECKS PASSED“ (Gegenproben A bis C).
+
+3. opus-14-3-acht (#2068): JOBS=1 PYTHONSAFEPATH=1 sh run.sh
+   Rückgabecode 0, Wandzeit 2 min 12 s. „opus-14-3-acht: all checks passed“.
+   block 4: control: (O) alone satisfiable, model rejected by the normal rank
+   block 5: with (N), sum dim Z >= 14 is satisfiable (CP-SAT); model verified, span < 69
+   Die langen Löserläufe aus §6 des Berichts (bis 1700 s ohne Antwort) sind nicht Teil von run.sh und nicht nachgelaufen.
