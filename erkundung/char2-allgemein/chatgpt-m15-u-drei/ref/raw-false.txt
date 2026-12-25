@@ -1,0 +1,1 @@
+27 3 120 6 1 2 [8, 5152, 32768] types 12 sigmax 4 targetneed 5 good 96 {4: 96}

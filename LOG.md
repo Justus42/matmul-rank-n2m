@@ -12225,3 +12225,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-qp-rest.txt`.
 - **Neuer Auftrag:** `chatgpt-m15-u-drei`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertneunundneunzigster Teil: H6 bei θ = 1 gegengelesen, u = 3 für m = 15
+
+- **Aufgenommen:** #2098 (Opus, `opus-gegenlesung-dot-h6-theta-eins`). Dots H6-Kette bei θ = 1 und π′ = 1 bei θ = 2 trägt. Opus fand eine Lücke (L1, ein fehlender Fall bei (0,1,1)) und schloss sie selbst mit Dots Werkzeugen (§7.3), dazu Präzisierungen R1 bis R7. `f2-14-3-h6` (nur θ = 1) und `f2-14-3-h6-sechzehn` stehen auf gegengelesen. Damit ist θ = 1 bei 14.3 ganz gegengelesen.
+- **Abgelegt (Upload):** Dot, `chatgpt-m15-u-drei.md` mit Prüfer.
+  - Die Farbzerlegung gilt auch bei u = 3.
+  - Alle 66 Modelle bei u = 3, dim K₀ = 1, ε = 0 sind ausgeschlossen (DFS, Signaturpreis, Kodimension-zwei-Normalform, dritte Referenz).
+  - 15.10 (3,2,1) bei dim K₀ = 1 hat keinen Rest mehr.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-m15-u-drei.txt`.
+- **Aufgenommen:** #2100 (Fable, `fable-theta-zwei`).
+  - Kein θ ≥ 2-Zweig ausgeschlossen.
+  - Satz M: Ohne die Länge lassen Brent und Ausrichtung ein nichtbinäres ℰ zu (Maximalmodell). Jeder Ausschluss muss also die Länge 69 benutzen.
+  - Neue Werkzeuge: Gradform, Normalensatz, Äquivarianz, Keilpunkt, Normalenpreis mit Keilpunkt.
+  - Nicht gegengelesen. Prüfer nachgelaufen (im selben Lauf-Protokoll).
+- **Neue Aufträge:** `opus-gegenlesung-m15-qp` (die ganze Qp-Kette bei m = 15), `chatgpt-14-3-theta-zwei-binaer` (binäre Masken bei θ ≥ 2, vor u = 4), `opus-theta-zwei-laenge` (nichtbinäres θ ≥ 2 mit der Länge) und `chatgpt-m15-u-vier` (danach).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

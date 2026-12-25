@@ -1,0 +1,10 @@
+459882e804ab56c70a42b1efc38a48a0a7924a33ce8eed10a19117ffe0cbd7d7  erkundung/char2-allgemein/auftrag-chatgpt-m15-u-drei.md
+a945eabfd4684f18251865c4e4d6dd96eedc9903204004500d70167d9f763dd8  erkundung/char2-allgemein/fable-m15-q-merkmal.md
+9fb3d2f379220f2b2b6b3eb1fb1fb59b991478e0825b0028032c2be213358901  erkundung/char2-allgemein/chatgpt-m15-theta-vier.md
+938ce6afb1380febb9df528aa480d43a487b61b38d9b091c1458b17064b59e91  erkundung/char2-allgemein/chatgpt-m15-theta.md
+7a1ba49533a0b743f36852816b84100d2d9f82302d795d610486a1f07effc759  erkundung/char2-allgemein/chatgpt-m15-qp-rest.md
+411de175fd99690d2f94d46b6d83ff50b62a00ef78d69fe840c952543c1482f3  erkundung/char2-allgemein/opus-m15-qp-farben.md
+7216bfb1215567ac8a32cf8935d26bdf2a402579b4c23c7e9a2b6d53e00a14a5  erkundung/char2-allgemein/fable-m15-q-merkmal/src/qmerk.cpp
+2ef11c3399812178d52ab12acb57cf35aaf6763fa691b2802e945bda823be60d  erkundung/char2-allgemein/fable-m15-q-merkmal/ref/models.txt
+e18dd06f06f95d91884bf6e645f1263163fe0a735a0c6114d01b54bb2b80cee0  erkundung/char2-allgemein/fable-m15-q-merkmal/ref/u3.sum
+b1adabbd506f4c66cc2ce221b8d6cf93e5d5c1040df154a153fcc159333e4fd6  Dot prior local qp.cpp (chatgpt-m15-qp-rest checker)

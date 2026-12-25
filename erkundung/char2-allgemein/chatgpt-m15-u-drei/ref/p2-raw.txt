@@ -1,0 +1,14 @@
+P2 raw 4 10 30 14 14 rem -1
+P2 raw 4 10 29 14 14 rem -2
+P2 raw 3 124 30 15 15 rem 0
+P2 raw 3 124 29 15 15 rem -1
+P2 raw 3 124 29 14 15 rem -2
+P2 raw 3 125 30 15 15 rem 0
+P2 raw 3 125 29 15 15 rem -1
+P2 raw 3 125 29 14 15 rem -2
+P2 raw 3 126 30 15 15 rem 0
+P2 raw 3 126 29 15 15 rem -1
+P2 raw 3 126 29 14 15 rem -2
+P2 raw 3 127 30 15 15 rem 0
+P2 raw 3 127 29 15 15 rem -1
+P2 raw 3 127 29 14 15 rem -2
