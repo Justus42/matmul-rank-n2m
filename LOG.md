@@ -12054,3 +12054,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-kopplung-q-acht.txt`.
 - **Neue Aufträge:** `antigravity-gegenlesung-14-8` und `opus-m15-qp-farben`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierundachtzigster Teil: Dot zur gehobenen Kopplung bei 14.3
+
+- **Neuer Auftrag:** `chatgpt-14-3-acht` an Dot, auf Wunsch von Justus. Ziel ist H2 (b) bei (8, 8, 8): Sind (Z), (D), (N) und (O) zusammen erfüllbar? Dot ist eine andere Modellfamilie als der Autor der 14.3-Berichte.
+- **Zurückgestellt auf nach dem F₂-Eintrag:** Dots Vorschläge F₃ bei m = 17, ⟨4,2,5⟩ in Charakteristik 2 und ⟨4,2,6/7⟩. Die Körperabstandsschranke `fq-koerperabstand-1q-p2` ist als späterer eigener Eintrag vorgemerkt; sie braucht vorher Lean.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

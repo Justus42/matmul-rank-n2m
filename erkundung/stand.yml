@@ -341,6 +341,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: chatgpt-14-3-acht, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.3 mit θ ≥ 1, H2 (b) bei (8, 8, 8): (Z), (D), (N), (O) zusammen entscheiden", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-3-acht.md", status: abgelegt, seit: "2026-12-25" }
   - { id: antigravity-gegenlesung-14-8, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung der Kette zu 14.8 (siebener, sat8, d2, kopplung)", datei: "erkundung/char2-allgemein/auftrag-antigravity-gegenlesung-14-8.md", status: abgelegt, seit: "2026-12-25" }
   - { id: opus-m15-qp-farben, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: Qp-Zeilen bei u = 2, Farbstruktur der Y-Stellen für die 30 Modelle mit B* = 28", datei: "erkundung/char2-allgemein/auftrag-opus-m15-qp-farben.md", status: abgelegt, seit: "2026-12-25" }
   - { id: fable-m15-q-merkmal, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "F₂: {15.9, 15.10}, Qp-Zeilen (k_H = 15), Bedingung aus der Quadrik Q (H1 bis H3 aus chatgpt-m15-theta-vier)", datei: "erkundung/char2-allgemein/auftrag-fable-m15-q-merkmal.md", status: zurueck, seit: "2026-12-25", hinweis: "#2069" }
