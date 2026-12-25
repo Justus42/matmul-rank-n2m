@@ -1,0 +1,1 @@
+c 4 family 10 slack 2 chi 6 S 15 rem 0 Qrank 13 relax 1 global 0 REST nodes 1614 leaves 1

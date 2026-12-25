@@ -1,0 +1,6 @@
+c 4 family 10 slack 2 chi 6 S 15 rem 0 Qrank 13 relax 0 global 0 OUT nodes 43 leaves 0
+c 4 family 10 slack 1 chi 7 S 15 rem 0 Qrank 13 relax 0 global 0 OUT nodes 70 leaves 0
+c 4 family 10 slack 0 chi 7 S 15 rem 0 Qrank 13 relax 0 global 0 OUT nodes 46 leaves 0
+c 3 family 124 slack 2 chi 6 S 16 rem 1 Qrank 13 relax 0 global 0 OUT nodes 23 leaves 0
+c 3 family 124 slack 1 chi 7 S 16 rem 1 Qrank 13 relax 0 global 0 OUT nodes 70 leaves 0
+c 3 family 124 slack 0 chi 7 S 16 rem 1 Qrank 13 relax 0 global 0 OUT nodes 46 leaves 0

@@ -1,0 +1,9 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1.
+
+chatgpt-m15-qp-rest (Upload): sh chatgpt-m15-qp-rest/run.sh
+Rückgabecode 0, Wandzeit 4 min 21 s, Schlusszeile „all comparisons passed“ (set -e; Gegenprobe mit Code 7 erkannt).
+TOTAL pairs=40446 s0=28620 s1=11592 s2=234 nodes=12259510, gleich der Referenz.
+Die Eingaberegister ref/models.txt, ref/rank.sum und ref/rest.cksum sind byte-gleich mit opus-m15-qp-farben/ref/ auf main.
+Der Ausschluss ruht auf den Handschritten RP (§2), der gemeinsamen Hebung (§3) und dem Zielpreis (§4); das Programm führt die vollständige notwendige Suche aus.

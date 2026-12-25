@@ -1,0 +1,8 @@
+e2b3e9ac9fc9af5011c3c75067b26a6bbe85ef9ddab1bb34dae724ee8971a53b  erkundung/char2-allgemein/auftrag-chatgpt-m15-qp-rest.md
+411de175fd99690d2f94d46b6d83ff50b62a00ef78d69fe840c952543c1482f3  erkundung/char2-allgemein/opus-m15-qp-farben.md
+a945eabfd4684f18251865c4e4d6dd96eedc9903204004500d70167d9f763dd8  erkundung/char2-allgemein/fable-m15-q-merkmal.md
+492f923ada66e767c778ef4f9fc3454b9e4cb199caeebe0f1f2f6afeb9f8ae6f  versuche/V-QPF-qp-farben-m15.md
+bb508c09546450eab48de885c56e8d1a5e80dcffabd2807b4521f2e889e4bcf6  erkundung/char2-allgemein/opus-m15-qp-farben/src/qpf.cpp
+93005bdac3621ebcc33e631ceb8aad7ea5c59225a1a7d73ef5b0dc15fdf022f2  erkundung/char2-allgemein/opus-m15-qp-farben/ref/models.txt
+d808bfc69afee407be0f984b05196a9cf80790e86fbd6a41d9e587feb2c84054  erkundung/char2-allgemein/opus-m15-qp-farben/ref/rank.sum
+cbc1a92c65239e80e2c06e71d1e0c955536f843af9604dfdb633e8afe595d018  erkundung/char2-allgemein/opus-m15-qp-farben/ref/rest.cksum

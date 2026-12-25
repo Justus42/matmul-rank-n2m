@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **997.**, der nächste der **998.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **998.**, der nächste der **999.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -561,3 +561,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 996, nächster der 997.
 - **25.12., 18:50:** H6 bei θ = 1 ohne Rest (Dot, Sätze F–H, nicht gegengelesen); Gegenlesung an Opus. Opus' θ ≥ 2-Werkzeuge (KM, Q) schließen nichts; θ ≥ 2 an Fable. Dot an ⟨3,2,15⟩ (30 Modelle bei u = 2).
   - LOG-Teil 997, nächster der 998.
+- **25.12., 19:20:** m = 15: die 30 Modelle bei u = 2 fallen (Dot, nicht gegengelesen). u = 3 (66 Modelle) an Dot.
+  - LOG-Teil 998, nächster der 999.

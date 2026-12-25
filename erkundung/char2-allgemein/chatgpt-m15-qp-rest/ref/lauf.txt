@@ -1,0 +1,15 @@
+[1] build
+[2] all models, complete two-process search
+TOTAL pairs=40446 s0=28620 s1=11592 s2=234 nodes=12259510 max=4876 direct=15739784 budget=56347912 rank=5406618
+[3] six independent raw-factor checks: two tables x three slacks
+c 4 family 10 slack 2 chi 6 S 15 rem 0 Qrank 13 relax 0 global 0 OUT nodes 43 leaves 0
+c 4 family 10 slack 1 chi 7 S 15 rem 0 Qrank 13 relax 0 global 0 OUT nodes 70 leaves 0
+c 4 family 10 slack 0 chi 7 S 15 rem 0 Qrank 13 relax 0 global 0 OUT nodes 46 leaves 0
+c 3 family 124 slack 2 chi 6 S 16 rem 1 Qrank 13 relax 0 global 0 OUT nodes 23 leaves 0
+c 3 family 124 slack 1 chi 7 S 16 rem 1 Qrank 13 relax 0 global 0 OUT nodes 70 leaves 0
+c 3 family 124 slack 0 chi 7 S 16 rem 1 Qrank 13 relax 0 global 0 OUT nodes 46 leaves 0
+[4] counterprobe: weaken point-locality, keep global directness
+c 4 family 10 slack 2 chi 6 S 15 rem 0 Qrank 13 relax 0 global 1 REST nodes 9 leaves 1
+[5] deliberately falsified rank budget; OUT assertion must fail with code 7
+c 4 family 10 slack 2 chi 6 S 15 rem 0 Qrank 13 relax 1 global 0 REST nodes 1614 leaves 1
+all comparisons passed
