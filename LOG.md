@@ -12083,3 +12083,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Neuer Auftrag:** `chatgpt-m15-k0-zwei` an Dot, die noch nicht registrierte Hängestelle H3 bei ⟨3,2,15⟩, zuerst 15.9 (2,1,1). Gegenlesungen der Ketten von Dot oder Codex gibt der Begleitchat nicht an Dot.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertachtundachtzigster Teil: Sätze A und B gegengelesen, 14.3 weit eingeengt, dim K₀ = 2 bei 15.9 ausgeschlossen
+
+- **Aufgenommen:** #2076 (Opus, `opus-gegenlesung-dot-143`). Dots Sätze A und B tragen, mit einer Präzisierung zu (A0) und s_c = 0. Ebenso tragen §4 und §5. Der Eintrag `f2-14-3-normalendirektheit` steht damit auf gegengelesen.
+- **Aufgenommen:** #2077 (Opus, `opus-14-3-normalen`).
+  - Mit A und B fallen H2 (b) in allen Aufteilungen, H3b in allen billigen Lagen und die Paketkollision vom Rang zwei.
+  - Offen sind H3a mit kollinearer oder voller Kollision, H4, H5 und H6.
+  - Nicht gegengelesen.
+- **Abgelegt (Upload):** Dot, `chatgpt-m15-k0-zwei.md` mit Prüfer.
+  - Bei 15.9 (2,1,1) ist dim K₀ ≤ 2.
+  - Das Ein-Normalen-Lemma erzwingt h = 6.
+  - Beide Sechserfälle haben keine volle Zielspanne. Damit ist der Fall dim K₀ = 2 ausgeschlossen.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-normalen-k0.txt`.
+- **Neuer Auftrag:** `chatgpt-14-3-ueberschuss` (H3a).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

@@ -1,0 +1,2 @@
+28 4 10 2 6 | 32 1024 65536 | normals 2,4 | u 2 | representatives 544 | orbit sum 3898579 | brute force 3898579 | equal
+28 3 124 6 2 1 | 16 512 32768 | normals 2,4 | u 2 | representatives 4678 | orbit sum 3898579 | brute force 3898579 | equal

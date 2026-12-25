@@ -1,0 +1,33 @@
+models 30 masks 90 tests 1260
+40 240
+41 408
+42 84
+43 414
+44 24
+45 90
+part 0 Qspaces 1395 orbits 11 T 441078 inj 441077 B 140 det 130 tests 16380 pass 0
+39 2976
+40 6564
+41 4692
+42 1980
+43 168
+part 1 Qspaces 1395 orbits 11 T 132085 inj 132085 B 11 det 10 tests 1260 pass 0
+39 570
+40 207
+41 378
+42 51
+43 48
+44 6
+28 4 10 2 6 | 32 1024 65536 | normals 2,4 | u 2 | representatives 544 | orbit sum 3898579 | brute force 3898579 | equal
+28 3 124 6 2 1 | 16 512 32768 | normals 2,4 | u 2 | representatives 4678 | orbit sum 3898579 | brute force 3898579 | equal
+K0 support cases 704 dimension2 154 one-normal 28 two-normal 126
+rank-one representative criterion 3584 matrix-point pairs
+optional u=3 support cases 3359232 dimension2 10220 all contain a single-normal field
+moving direct X-coordinate samples 24 agree
+counterprobe: missing J2 swap 45 -> 28
+independent form sample 1 best 43 choices 64
+independent form sample 2 best 43 choices 64
+independent form sample 3 best 44 choices 64
+independent form samples 3 agree
+Fixed-field class tests: 346608, no full target spans. Without normal mask: 227 classes of first model survive.
+POSIX reference comparison: OK

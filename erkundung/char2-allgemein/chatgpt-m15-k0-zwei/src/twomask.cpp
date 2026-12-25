@@ -1,0 +1,3 @@
+#define NOMAIN
+#include "twomask_base.cpp"
+int main(int argc,char**argv){ if(argc<2)return 2;ifstream in(argv[1]);string line;int n=0,pass=0,models=0;map<int,int> hist;while(getline(in,line)){istringstream ss(line);int B,idx;ss>>B>>C>>idx;if(B<27)continue;MM=6-C;Fam f{};for(int g=0;g<MM;g++)ss>>f.p[g];string x;ss>>x;U T[3];ss>>T[0]>>T[1]>>T[2];ss>>x>>x;int planes;ss>>planes;MODE=0;int cnt=0;for(int a=1;a<8;a++)for(int b=a+1;b<8;b++){ALLOWED=(1<<a)|(1<<b);int k=productTest(T,f,0);hist[k]++;n++;if(k==45){cnt++;pass++;cout<<line<<" | normals "<<a<<","<<b<<"\n";}}if(cnt)models++;}cerr<<"models "<<models<<" masks "<<pass<<" tests "<<n<<"\n";for(auto [k,v]:hist)cerr<<k<<" "<<v<<"\n";}
