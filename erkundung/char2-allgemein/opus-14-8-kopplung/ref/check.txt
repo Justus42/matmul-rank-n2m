@@ -1,0 +1,14 @@
+STAT 2 81 1024 8226 131072 18 78 0 37 33
+CHECK 7 81.1024.8226.131072 n 226 N 20 span 7 7 7 6 7 5 6 caps 6 6 6 6 6 6 6 -> excluded at 3,5
+CHECK 9 81.1024.8226.131072 n 202 N 20 span 7 7 7 6 7 5 6 caps 6 6 6 6 6 6 6 -> excluded at 3
+CHECK 11 81.1024.8226.131072 n 210 N 20 span 7 6 7 6 7 6 6 caps 6 6 6 6 6 6 6 -> excluded at 3
+CHECK 12 81.1024.8226.131072 n 210 N 20 span 7 6 7 6 7 6 6 caps 6 6 6 6 6 6 6 -> excluded at 3
+CHECK 25 81.1024.8226.131072 n 202 N 20 span 7 7 7 6 7 5 6 caps 6 6 6 6 6 6 6 -> excluded at 3
+CHECK 29 81.1024.8226.131072 n 226 N 20 span 7 7 7 6 7 5 6 caps 6 6 6 6 6 6 6 -> excluded at 3,5
+CHECK 31 81.1024.8226.131072 n 210 N 20 span 7 6 7 6 7 6 6 caps 6 6 6 6 6 6 6 -> excluded at 3
+STAT 2 81 1024 65536 8224 18 36 0 4 3
+CHECK 146 81.1024.65536.8224 n 194 N 20 span 7 7 6 6 5 7 7 caps 6 6 6 6 6 6 6 -> excluded at 1
+CHECK 148 81.1024.65536.8224 n 218 N 20 span 7 6 7 6 7 6 7 caps 6 6 6 6 6 6 6 -> excluded at 3
+STAT 2 81 1024 65536 16544 18 78 0 19 11
+CHECK 177 81.1024.65536.16544 n 86 N 20 span 7 7 7 6 7 6 6 caps 6 6 6 6 6 5 6 -> excluded at 1,2,3,5,6
+CHECK 187 81.1024.65536.16544 n 86 N 20 span 7 6 6 6 7 7 7 caps 6 5 6 6 6 6 6 -> excluded at 1,2,5,6,7

@@ -1,0 +1,11 @@
+space 7 cases 386 local 17 full 369 -> excluded
+space 9 cases 386 local 17 full 369 -> excluded
+space 11 cases 394 local 17 full 377 -> excluded
+space 12 same as 11 -> excluded
+space 25 same as 9 -> excluded
+space 29 same as 7 -> excluded
+space 31 same as 11 -> excluded
+space 146 cases 1 sub 1 -> excluded
+space 148 cases 1 full 1 -> excluded
+space 177 cases 1 sub 1 -> excluded
+space 187 cases 2618 local 58 sub 2560 -> excluded
