@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **986.**, der nächste der **987.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **987.**, der nächste der **988.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -539,3 +539,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 985, nächster der 986.
 - **25.12., 10:05:** Gegenlesung der 14.8-Kette durch Helium (#2073): Alle vier Berichte tragen, zwei davon mit Präzisierung. Offene Eingänge: DV §2, §6.3, §8.2 und codex-14-8-schluss §2.
   - LOG-Teil 986, nächster der 987.
+- **25.12., 10:10:** Dot bekommt H3 (dim K₀ = 2) bei den Qp-Zeilen (`chatgpt-m15-k0-zwei`).
+  - LOG-Teil 987, nächster der 988.

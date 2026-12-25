@@ -12078,3 +12078,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `opus-14-8-siebener` und `opus-14-8-d2` tragen mit Präzisierung. Dort sind Eingänge übernommen, an keiner Stelle gibt es eine Lücke.
   - Als nächste Prüfsteine nennt Helium die übernommenen Eingänge DV §2 (Vollständigkeit der Masken), DV §6.3, DV §8.2 (die 20 nicht wiederholten Bahnen) und `codex-14-8-schluss.md` §2.
 - **stand.yml:** Die vier 14.8-Einträge stehen auf gegengelesen.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertsiebenundachtzigster Teil: Dot zu dim K₀ = 2 bei den Qp-Zeilen
+
+- **Neuer Auftrag:** `chatgpt-m15-k0-zwei` an Dot, die noch nicht registrierte Hängestelle H3 bei ⟨3,2,15⟩, zuerst 15.9 (2,1,1). Gegenlesungen der Ketten von Dot oder Codex gibt der Begleitchat nicht an Dot.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
