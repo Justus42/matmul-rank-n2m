@@ -1,0 +1,5 @@
+weighted orbit cover 12739322771 expected 12739322771
+dimension patterns 33 X representatives 7625 pass 6973
+two-colour pairs 775731927 third max pass 3781 triples tested 3781
+saturated 3510 split 3510 non-split 0 multiplicity6 0:0 1:0 2:0 3:0 4:1752 5:920 6:576 7:0 8:260 9:0 10:0 11:0 12:0 13:0 14:0 15:2
+positive four-cycle model and falsified missing dimension detected

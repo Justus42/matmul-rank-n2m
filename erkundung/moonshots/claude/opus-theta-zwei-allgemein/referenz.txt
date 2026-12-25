@@ -1,0 +1,12 @@
+km fake_bad 128016
+km fake_ok 170688
+km km_bad 0
+km km_ok 298704
+km omega_dim4 10668
+km omega_spaces 10668
+km point_bad 0
+km point_ok 298704
+km y_bad 0
+km y_ok 149352
+km section result PASS
+km falsified variant detected YES

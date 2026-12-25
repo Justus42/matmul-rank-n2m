@@ -1,0 +1,23 @@
+one colour 3801
+orbits 15 covered 3801
+two-colour pairs 57015 third max pass 737 triples tested 1163
+saturated 24 split 24 non-split 0 multiplicity6 0:0 1:0 2:22 3:2
+positive double-cycle and falsified missing dimension detected
+one colour 3162824 orbits 266 covered 3162824
+two-colour pairs 382231 third max pass 281 triples tested 281
+saturated 274 split 274 non-split 0 multiplicity6 0:0 1:0 2:0 3:196 4:76 5:0 6:0 7:2
+weighted orbit cover 12739322771 expected 12739322771
+dimension patterns 33 X representatives 7625 pass 6973
+two-colour pairs 775731927 third max pass 3781 triples tested 3781
+saturated 3510 split 3510 non-split 0 multiplicity6 0:0 1:0 2:0 3:0 4:1752 5:920 6:576 7:0 8:260 9:0 10:0 11:0 12:0 13:0 14:0 15:2
+positive four-cycle model and falsified missing dimension detected
+scalar cycles 42 two encodings agree; each rank 15 and sum zero
+P=1 R=2 S= 2 ({0: 66}, 66, 0, [])
+P=1 R=2 S= 3 ({0: 70}, 70, 0, [])
+P=1 R=2 S= 4 ({0: 70, 2: 2, 1: 4}, 70, 2, [558362787840, 8813541851136, 9371904638976])
+residue span cardinality 4
+pure endpoint K corrections 45 all constant in each group
+falsified parity condition changes rank 2 to 5
+scalar cycles 42 two encodings agree; each rank 15 and sum zero
+without parity 5
+all reference comparisons passed; deliberate false condition rejected with code 7

@@ -1,0 +1,3 @@
+one colour 3162824 orbits 266 covered 3162824
+two-colour pairs 382231 third max pass 281 triples tested 281
+saturated 274 split 274 non-split 0 multiplicity6 0:0 1:0 2:0 3:196 4:76 5:0 6:0 7:2

@@ -1,0 +1,2 @@
+scalar cycles 42 two encodings agree; each rank 15 and sum zero
+without parity 5

@@ -1,0 +1,14 @@
+43d8a4e9681fd98f7ad12d8fe2b629c4e8fbea2f0158071560753e7468eaf810  inputs/antigravity-gegenlesung-satz-k-d.md
+a5ba366e501594937a1e6d1526a05386bb1320bd632f1c803c20ff48a7650b93  inputs/auftrag-chatgpt-14-3-h6-sechzehn.md
+925c8fec5d497d8c36a85ca417d8f4481e27a96046b6de7ccd9c278976f8d5e3  inputs/chatgpt-14-3-acht.md
+05e417c200c8c8c75b1bb277f889f25f96805ff106885e060738db67e527ca75  inputs/chatgpt-14-3-h4.md
+ca4846ccce21baaef928a85ac2571625f7570de6992425c5d874dda00163f146  inputs/chatgpt-14-3-h5-gleichpunktig.md
+6a96aa546d5de732d0fb39d81f3313598a6edf4888ec1f6705ec017eb12a0ee6  inputs/chatgpt-14-3-h5-theta-eins.md
+d89fdaf2ad54cc46ffd9de29bc7d49ba708cd937eb37883479a969a97e25ba19  inputs/chatgpt-14-3-h5.md
+846f614e7e3e1a9769ea1fbc5679a8a757aba504981ff5e6a0c6f2c8ed0ca9f5  inputs/chatgpt-14-3-h6.md
+50c62fc21e80ee97b9815b392f0b37d1e96dc96229fe73f38d9de73ec35e7026  inputs/chatgpt-14-3-ueberschuss.md
+b9b6c7bfe09074a504643b32c2149f373a91d5c14d79a6edb81a5579772b42e0  inputs/opus-14-3-kappa.md
+171bb8fc3cf40e500ea36c06fb9d239c00539b5094ff60341c5bdf9b4739c1c0  inputs/opus-14-3-normalen.md
+187e0ca7a09f9fdf5e4b9c01cf79d1b3af3221e4cf88831081842b12cc8b7186  inputs/opus-14-3-theta.md
+63989242854ecdcbb51c2ad64571ffb4a048c571684d2b941fa4510371a4c5e1  inputs/opus-gegenlesung-dot-h5-theta-eins.md
+7ce603bfc6257225ab21c645fc516b09daabf663011c775d10ca6186295f698f  inputs/opus-satz-k-d-allgemein.md
