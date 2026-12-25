@@ -1,0 +1,4 @@
+Fano squares: rank 6; affine relations 256
+cheap classification [('collinear', 63), ('rank2', 504)]
+two comparisons [('distinct_k_cost4', 630), ('equal_alpha_cost2', 945), ('same_k_forbidden', 315)]
+positive one-foreign local support [1, 2]

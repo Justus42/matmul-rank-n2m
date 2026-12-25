@@ -12161,3 +12161,20 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h5-theta-eins.txt`.
 - **Neue Aufträge:** `opus-satz-k-d-allgemein` und `chatgpt-14-3-h5-gleichpunktig`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertvierundneunzigster Teil: H5 bei θ = 1 ohne Rest, Satz K und Satz D allgemein
+
+- **Aufgenommen:** #2090 (Opus, `opus-satz-k-d-allgemein`).
+  - Satz K für allgemeines m: Liegen alle Keilprodukte in einer Ebene, gilt U = A ⊗ M_f und 3h = m − dim K₂. Ein ausgerichtetes Bild hat stets eine durch drei teilbare Kodimension.
+  - Die Binarität bei θ = 1 folgt für m ≤ 14, bei 15 nicht ohne Zusatz.
+  - Satz D ist frei von m und ℰ und braucht nur (K4). Der reine Relationspreis trägt bei dim K₂ ≤ 2, bei dim K₂ = 3 nicht.
+  - Dots Fano-Tafel ist mit eigenem Code unabhängig nachgerechnet. Keinen falschen Schluss in den gelesenen Quellen gefunden, einige Eingänge sind entbehrlich.
+  - Nicht gegengelesen.
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-h5-gleichpunktig.md` mit Prüfer.
+  - Satz E: Je Farbe und Label ist höchstens ein Fremdpunkt möglich.
+  - Damit fallen alle 848 Restmasken bei (1,1,1) mit gleichen Kollisionspunkten. Ein zweiter, unabhängiger Test über maximale Cliquen kommt zum selben Ergebnis.
+  - H5 bei θ = 1 hat keinen Rest mehr; θ = 2 und 3 bleiben offen.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h5-gleichpunktig.txt`.
+- **Neue Aufträge:** `opus-gegenlesung-dot-h5-theta-eins` und `chatgpt-14-3-h6`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
