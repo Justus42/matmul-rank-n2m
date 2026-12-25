@@ -1,0 +1,150 @@
+1. Normalform (Satz G2): Parameterfamilie = Loesungsraum der Ausrichtungsgleichungen
+  ok   Typ (0,1): alle 63 Lagen (p,q), Familie gleich Loesungsraum
+  ok   Typ (0,1): Gegenprobe mit vertauschtem Keilanteil wird erkannt
+  ok   Typ (1,1): alle 63 Lagen (p,q), Familie gleich Loesungsraum
+  ok   Typ (1,1): Gegenprobe mit vertauschtem Keilanteil wird erkannt
+  ok   Typ (3,1): alle 63 Lagen (p,q), Familie gleich Loesungsraum
+  ok   Typ (3,1): Gegenprobe mit vertauschtem Keilanteil wird erkannt
+  ok   Typ (2,2): alle 63 Lagen (p,q), Familie gleich Loesungsraum
+  ok   Typ (2,2): Gegenprobe mit vertauschtem Keilanteil wird erkannt
+  ok   Typ (0,4): alle 63 Lagen (p,q), Familie gleich Loesungsraum
+  ok   Typ (0,4): Gegenprobe mit vertauschtem Keilanteil wird erkannt
+2. Keilpunkt (Lemma S1): zulaessige Keilvektoren
+  ok   alle a0, alle Lagen: n in <a0> bzw. <p,q>, m in <P,a0> bzw. A
+3. Maximalmodell
+  ok   Typ (3,0): dim R_max(A(x)N) = 81 = 24h + 3(n0+4n1)
+  ok   Typ (3,1): dim R_max(A(x)N) = 141 = 24h + 3(n0+4n1)
+  ok   Typ (2,2): dim R_max(A(x)N) = 174 = 24h + 3(n0+4n1)
+  ok   Typ (1,3): dim R_max(A(x)N) = 207 = 24h + 3(n0+4n1)
+  ok   Typ (0,4): dim R_max(A(x)N) = 240 = 24h + 3(n0+4n1)
+  ok   Gegenprobe: ohne Y-Produkte ist A(x)N nicht selbstvertraeglich (dim U_inf = 6 < 15)
+  Typ (3,1), Maximalmodell: alle 32767 Hyperebenen; (Rang eta, Rang N0-Teil, Rang N1-Teil), eta(a0(x)J*)!=0, dim U_inf: Anzahl
+     ((1, 0, 1), 0, 14) 9
+     ((1, 0, 1), 1, 14) 12
+     ((1, 1, 0), 0, 6) 7
+     ((1, 1, 0), 0, 9) 21
+     ((1, 1, 0), 0, 12) 21
+     ((1, 1, 1), 0, 14) 63
+     ((1, 1, 1), 1, 14) 84
+     ((2, 0, 2), 0, 14) 6
+     ((2, 0, 2), 1, 14) 36
+     ((2, 1, 1), 0, 14) 378
+     ((2, 1, 1), 1, 14) 504
+     ((2, 1, 2), 0, 14) 126
+     ((2, 1, 2), 1, 14) 756
+     ((2, 2, 0), 0, 6) 168
+     ((2, 2, 0), 0, 9) 126
+     ((2, 2, 1), 0, 14) 1134
+     ((2, 2, 1), 1, 14) 1512
+     ((2, 2, 2), 0, 14) 252
+     ((2, 2, 2), 1, 14) 1512
+     ((3, 1, 2), 0, 14) 168
+     ((3, 1, 2), 1, 14) 1008
+     ((3, 2, 1), 0, 14) 1512
+     ((3, 2, 1), 1, 14) 2016
+     ((3, 2, 2), 0, 14) 1512
+     ((3, 2, 2), 1, 14) 9072
+     ((3, 3, 0), 0, 6) 168
+     ((3, 3, 1), 0, 14) 1512
+     ((3, 3, 1), 1, 14) 2016
+     ((3, 3, 2), 0, 14) 1008
+     ((3, 3, 2), 1, 14) 6048
+    selbstvertraeglich: 32256  dim R_max(U_eta) -> Anzahl: [(128, 10584), (129, 21672)]
+  ok   Maximalmodell: U_eta selbstvertraeglich genau dann, wenn der N1-Teil von eta nicht null ist
+  ok   Maximalmodell: H_v des Modells hat genau drei Erzeuger vom Grad 0 und einen vom Grad 1 (12 Hyperebenen)
+  Typ (3,1), verfeinert, a0 = 1: alle 32767 Hyperebenen; (Rang eta, Rang N0-Teil, Rang N1-Teil), eta(a0(x)J*)!=0, dim U_inf: Anzahl
+     ((1, 0, 1), 0, 9) 3
+     ((1, 0, 1), 0, 13) 6
+     ((1, 0, 1), 1, 14) 12
+     ((1, 1, 0), 0, 6) 7
+     ((1, 1, 0), 0, 9) 21
+     ((1, 1, 0), 0, 12) 21
+     ((1, 1, 1), 0, 0) 3
+     ((1, 1, 1), 0, 3) 9
+     ((1, 1, 1), 0, 4) 6
+     ((1, 1, 1), 0, 6) 9
+     ((1, 1, 1), 0, 7) 18
+     ((1, 1, 1), 0, 10) 18
+     ((1, 1, 1), 1, 14) 84
+     ((2, 0, 2), 0, 9) 6
+     ((2, 0, 2), 1, 14) 36
+     ((2, 1, 1), 0, 0) 6
+     ((2, 1, 1), 0, 3) 18
+     ((2, 1, 1), 0, 4) 12
+     ((2, 1, 1), 0, 6) 18
+     ((2, 1, 1), 0, 7) 36
+     ((2, 1, 1), 0, 10) 36
+     ((2, 1, 1), 0, 14) 252
+     ((2, 1, 1), 1, 14) 504
+     ((2, 1, 2), 0, 0) 18
+     ((2, 1, 2), 0, 3) 54
+     ((2, 1, 2), 0, 6) 54
+     ((2, 1, 2), 1, 14) 756
+     ((2, 2, 0), 0, 6) 168
+     ((2, 2, 0), 0, 9) 126
+     ((2, 2, 1), 0, 0) 72
+     ((2, 2, 1), 0, 3) 54
+     ((2, 2, 1), 0, 4) 144
+     ((2, 2, 1), 0, 7) 108
+     ((2, 2, 1), 0, 14) 756
+     ((2, 2, 1), 1, 14) 1512
+     ((2, 2, 2), 0, 0) 144
+     ((2, 2, 2), 0, 3) 108
+     ((2, 2, 2), 1, 14) 1512
+     ((3, 1, 2), 0, 14) 168
+     ((3, 1, 2), 1, 14) 1008
+     ((3, 2, 1), 0, 14) 1512
+     ((3, 2, 1), 1, 14) 2016
+     ((3, 2, 2), 0, 14) 1512
+     ((3, 2, 2), 1, 14) 9072
+     ((3, 3, 0), 0, 6) 168
+     ((3, 3, 1), 0, 14) 1512
+     ((3, 3, 1), 1, 14) 2016
+     ((3, 3, 2), 0, 14) 1008
+     ((3, 3, 2), 1, 14) 6048
+    selbstvertraeglich: 31296  dim R_max(U_eta) -> Anzahl: [(126, 10080), (127, 21216)]
+  ok   verfeinert: alle 24576 Hyperebenen mit eta(a0(x)J*) != 0 sind selbstvertraeglich, insgesamt 31296
+  ok   verfeinert, a0 = 1: H_v des Modells hat genau drei Erzeuger vom Grad 0 und einen vom Grad 1 (12 Hyperebenen)
+  Stichprobe Typ (3,1), dim U = 13: dim U_inf -> Anzahl [(0, 3), (5, 7), (8, 5), (13, 135)]; Grade [(3, 1, 0)]
+  Stichprobe Typ (3,1), dim U = 12: dim U_inf -> Anzahl [(0, 22), (3, 2), (4, 7), (5, 1), (7, 1), (12, 117)]; Grade [(3, 1, 0)]
+  Stichprobe Typ (3,1), verfeinert, dim U = 13: dim U_inf -> Anzahl [(0, 11), (3, 4), (5, 3), (6, 1), (8, 1), (9, 1), (13, 129)]; Grade [(3, 1, 0)]
+  Stichprobe Typ (3,1), verfeinert, dim U = 12: dim U_inf -> Anzahl [(0, 141), (3, 5), (7, 2), (12, 2)]; Grade [(3, 1, 0)]
+  Stichprobe Typ (2,2), dim U = 14: dim U_inf -> Anzahl [(0, 2), (14, 38)]; Grade [(2, 2, 0)]
+  Stichprobe Typ (2,2), dim U = 13: dim U_inf -> Anzahl [(0, 2), (8, 1), (13, 37)]; Grade [(2, 2, 0)]
+  Stichprobe Typ (2,2), dim U = 12: dim U_inf -> Anzahl [(0, 35), (7, 1), (12, 4)]; Grade [(2, 2, 0)]
+  Stichprobe Typ (2,2), verfeinert, dim U = 14: dim U_inf -> Anzahl [(0, 18), (9, 1), (14, 21)]; Grade [(2, 2, 0)]
+  Stichprobe Typ (2,2), verfeinert, dim U = 13: dim U_inf -> Anzahl [(0, 40)]; Grade []
+  Stichprobe Typ (2,2), verfeinert, dim U = 12: dim U_inf -> Anzahl [(0, 40)]; Grade []
+4. Vorhandene Verfahren
+  zeuge-verdreht.json: m = 17, r = 85, Grade [1, 2, 0], n0 = 1, n1 = 2
+  ok   zeuge-verdreht.json: Grade <= 1 erschoepfen H_v (kein Erzeuger vom Grad 2)
+  ok   zeuge-verdreht.json: U = A (x) N, dim U = 15 = 3 dim N
+  ok   zeuge-verdreht.json: dim A^U = 3h - dim Z(U) (= 15)
+  ok   zeuge-verdreht.json: jedes Produkt hat die Normalform
+  ok   zeuge-verdreht.json: die Normalen der Omega spannen A^U
+    dim Summe der Farbhuellen = 32, Keilwerte: dim 2, Koeffizientenraum in L2A: dim 2, Keilpunkte [7]
+  ok   zeuge-verdreht.json: genau ein Keilpunkt
+  ok   zeuge-verdreht.json: Saettigung, Summe der Farbhuellen + T = S (x) N + T (dim 38)
+  ok   zeuge-verdreht.json: Gegenprobe, mit jedem falschen Keilpunkt scheitert die Saettigung
+  3x2x17-r84-gf2.json: m = 17, r = 84, Grade [5, 0, 0], n0 = 5, n1 = 0
+  ok   3x2x17-r84-gf2.json: Grade <= 1 erschoepfen H_v (kein Erzeuger vom Grad 2)
+  ok   3x2x17-r84-gf2.json: U = A (x) N, dim U = 15 = 3 dim N
+  ok   3x2x17-r84-gf2.json: dim A^U = 3h - dim Z(U) (= 15)
+  ok   3x2x17-r84-gf2.json: jedes Produkt hat die Normalform
+  ok   3x2x17-r84-gf2.json: die Normalen der Omega spannen A^U
+    dim Summe der Farbhuellen = 30, Keilwerte: dim 0, Koeffizientenraum in L2A: dim 0, Keilpunkte beliebig
+  3x2x16-r79-gf2.json: m = 16, r = 79, Grade [5, 0, 0], n0 = 5, n1 = 0
+  ok   3x2x16-r79-gf2.json: Grade <= 1 erschoepfen H_v (kein Erzeuger vom Grad 2)
+  ok   3x2x16-r79-gf2.json: U = A (x) N, dim U = 15 = 3 dim N
+  ok   3x2x16-r79-gf2.json: dim A^U = 3h - dim Z(U) (= 15)
+  ok   3x2x16-r79-gf2.json: jedes Produkt hat die Normalform
+  ok   3x2x16-r79-gf2.json: die Normalen der Omega spannen A^U
+    dim Summe der Farbhuellen = 30, Keilwerte: dim 0, Koeffizientenraum in L2A: dim 0, Keilpunkte beliebig
+  3x2x7-r35-hk71.json: m = 7, r = 35, Grade [1, 0, 0], n0 = 1, n1 = 0
+  ok   3x2x7-r35-hk71.json: Grade <= 1 erschoepfen H_v (kein Erzeuger vom Grad 2)
+  ok   3x2x7-r35-hk71.json: U = A (x) N, dim U = 3 = 3 dim N
+  ok   3x2x7-r35-hk71.json: dim A^U = 3h - dim Z(U) (= 3)
+  ok   3x2x7-r35-hk71.json: jedes Produkt hat die Normalform
+  ok   3x2x7-r35-hk71.json: die Normalen der Omega spannen A^U
+    dim Summe der Farbhuellen = 6, Keilwerte: dim 0, Koeffizientenraum in L2A: dim 0, Keilpunkte beliebig
+Fehler: 0
