@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1004.**, der nächste der **1005.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1005.**, der nächste der **1006.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -575,3 +575,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 1003, nächster der 1004 (Zahlwort „tausendundvierter“).
 - **25.12., 22:05:** Ungesättigte H6-Reste an Opus.
   - LOG-Teil 1004, nächster der 1005 (Zahlwort „tausendundfünfter“).
+- **25.12., 22:10:** Gebündelte Gegenlesung (H4 nichtbinär, H6 bei θ ≥ 2, m = 15 u = 4) an Antigravity.
+  - LOG-Teil 1005, nächster der 1006 (Zahlwort „tausendundsechster“).
