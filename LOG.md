@@ -12317,3 +12317,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest.md` mit Prüferordner (nicht gegengelesen). Von den 1 265 Restmasken sind 298 ausgeschlossen, es bleiben 967. Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h5-nichtbinaer-rest.txt`.
 - **Neuer Auftrag:** `chatgpt-14-3-h5-saettigung` (exakter Inaktivtest bei κ₀ = 11).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundachter Teil: m = 15, u = 4 an Antigravity
+
+- **Neuer Auftrag:** `antigravity-m15-u-vier-rest` (die letzten sechs Modelle bei u = 4, Neun-Bit-Signatur und Registerkreuzung).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

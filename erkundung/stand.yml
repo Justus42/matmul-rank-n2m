@@ -365,6 +365,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: antigravity-m15-u-vier-rest, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "F₂: m = 15, u = 4, die letzten sechs Modelle (Neun-Bit-Signatur, Registerkreuzung)", datei: "erkundung/char2-allgemein/auftrag-antigravity-m15-u-vier-rest.md", status: abgelegt, seit: "2026-12-26" }
   - { id: chatgpt-14-3-h5-saettigung, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.3, H5 bei θ = 2, gesättigter Inaktivraum (exakte Zielränge 10 und 9)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-3-h5-saettigung.md", status: abgelegt, seit: "2026-12-26" }
   - { id: chatgpt-14-3-h5-nichtbinaer-rest, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.3, H5 bei θ = 2, die nichtbinären Reste (Längenpreis im gemeinsamen Bild)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-3-h5-nichtbinaer-rest.md", status: zurueck, seit: "2026-12-26" }
   - { id: antigravity-gegenlesung-reste, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "F₂: Gegenlesung Dot H4 nichtbinär, Opus H6 bei θ ≥ 2, Dot m = 15 u = 4", datei: "erkundung/char2-allgemein/auftrag-antigravity-gegenlesung-reste.md", status: zurueck, seit: "2026-12-25" }
