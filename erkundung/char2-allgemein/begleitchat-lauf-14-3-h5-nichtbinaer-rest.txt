@@ -1,0 +1,38 @@
+Nachlauf des Prüfers chatgpt-14-3-h5-nichtbinaer-rest (Dot-Upload) durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <Kopie>/run.sh
+Eingaberegister rest-u0.jsonl, rest-u1.jsonl bytegleich (cmp) mit chatgpt-14-3-h5-nichtbinaer/ref/ auf main; check.py, common.py, plane.py, uone.py bytegleich mit chatgpt-14-3-h5-nichtbinaer/src/.
+Rückgabecode 0, Dauer 426 s (Referenz 306 s).
+Ausgabe:
+input/rest-u0.jsonl: OK
+input/rest-u1.jsonl: OK
+src/check.py: OK
+src/uone.py: OK
+src/common.py: OK
+src/plane.py: OK
+Referenz identisch: first-u1.out
+Referenz identisch: main-u1-0.out
+Referenz identisch: main-u0-0.out
+Referenz identisch: main-u0-1.out
+Referenz identisch: pilot-u1-0.out
+Referenz identisch: pilot-u0-0.out
+Referenz identisch: pilot-u0-1.out
+Referenz identisch: independent.out
+Referenz identisch: false.out
+Referenz identisch: summary.out
+Register identisch: new-u1-0.jsonl
+Register identisch: joint-u1-0.jsonl
+Register identisch: joint-u0-0.jsonl
+Register identisch: joint-u0-1.jsonl
+Register identisch: pilot-u1-0.jsonl
+Register identisch: pilot-u0-0.jsonl
+Register identisch: pilot-u0-1.jsonl
+u,eq 1 0 counts {'rows': 65, 'branches': 187, 'out': 156, 'row-out': 34, 'pass': 20, 'limit': 11} checks {'common-signature': 1279, 'image-low': 13833, 'raw-price': 503, 'raw-point-line': 156, 'pass': 20, 'lift-pass': 20, 'lift-limit': 11} cache 187
+u,eq 0 0 counts {'rows': 192, 'branches': 3000, 'out': 1144, 'row-out': 72, 'pass': 1192, 'limit': 664} checks {'common-signature': 1652, 'pass': 318, 'lift-pass': 318, 'image-low': 125, 'exact-seven': 38, 'lift-limit': 190, 'raw-price': 1854, 'raw-point-line': 265} cache 792
+u,eq 0 1 counts {'rows': 1008, 'branches': 4128, 'limit': 768, 'out': 864, 'row-out': 192, 'pass': 2496} checks {'lift-limit': 32, 'common-signature': 48, 'pass': 104, 'lift-pass': 104} cache 172
+pilot 1 0 counts {'rows': 31, 'limit': 25, 'pass': 6} checks {'raw-price': 503, 'raw-point-line': 156, 'image-low': 20, 'pass': 76, 'length-nodes': 20326, 'length-active-price': 19127, 'length-normal-budget': 283398, 'length-limit': 56, 'length-call-limit': 14, 'lift-limit': 11, 'lift-pass': 6} cache 31
+pilot 0 0 counts {'rows': 120, 'limit': 16, 'not-enumerated': 1840} checks {'pass': 20, 'length-nodes': 5616, 'length-active-price': 580, 'length-normal-budget': 4912, 'length-normal-upper': 448, 'length-limit': 16, 'length-call-limit': 4, 'length-cross-upper': 48, 'length-normal-relation': 4} cache 4
+pilot 0 1 counts {'rows': 816, 'not-enumerated': 3168, 'limit': 96} checks {'pass': 20, 'length-nodes': 5616, 'length-active-price': 808, 'length-normal-relation': 4, 'length-normal-budget': 4304, 'length-normal-upper': 1032, 'length-limit': 16, 'length-call-limit': 4, 'length-cross-upper': 4} cache 4
+signature counterexample 14 k 1 U_C (32, 16, 12, 3) W ((32, 19, 12, 3), (60, 16, 3), (48, 16, 12, 3), (32, 16, 8, 2, 1), (32, 16, 8, 5, 2, 1), (32, 16, 4, 2, 1), (48, 18, 8, 6, 3)) p,q 1 2 rhs 0 4 individual 2 2 joint-pairs 2
+gauge affine 16 lifts, normalized orbits 2 image rank 3
+point counterexample independent tensor rank 2 f1 detected 1
+Gegenprobe absichtlich verfälscht erkannt, Rückgabecode 1. Vollständiger Referenzvergleich erfolgreich.

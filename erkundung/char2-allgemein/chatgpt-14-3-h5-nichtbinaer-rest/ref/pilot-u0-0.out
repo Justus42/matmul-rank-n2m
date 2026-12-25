@@ -1,0 +1,1 @@
+pilot 0 0 counts {'rows': 120, 'limit': 16, 'not-enumerated': 1840} checks {'pass': 20, 'length-nodes': 5616, 'length-active-price': 580, 'length-normal-budget': 4912, 'length-normal-upper': 448, 'length-limit': 16, 'length-call-limit': 4, 'length-cross-upper': 48, 'length-normal-relation': 4} cache 4

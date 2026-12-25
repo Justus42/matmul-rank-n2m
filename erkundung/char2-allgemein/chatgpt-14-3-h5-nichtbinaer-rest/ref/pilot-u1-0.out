@@ -1,0 +1,1 @@
+pilot 1 0 counts {'rows': 31, 'limit': 25, 'pass': 6} checks {'raw-price': 503, 'raw-point-line': 156, 'image-low': 20, 'pass': 76, 'length-nodes': 20326, 'length-active-price': 19127, 'length-normal-budget': 283398, 'length-limit': 56, 'length-call-limit': 14, 'lift-limit': 11, 'lift-pass': 6} cache 31

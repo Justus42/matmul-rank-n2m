@@ -1,0 +1,1 @@
+u,eq 0 1 counts {'rows': 1008, 'branches': 4128, 'limit': 768, 'out': 864, 'row-out': 192, 'pass': 2496} checks {'lift-limit': 32, 'common-signature': 48, 'pass': 104, 'lift-pass': 104} cache 172

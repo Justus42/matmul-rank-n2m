@@ -1,0 +1,4 @@
+signature counterexample 14 k 1 U_C (32, 16, 12, 3) W ((32, 19, 12, 3), (60, 16, 3), (48, 16, 12, 3), (32, 16, 8, 2, 1), (32, 16, 8, 5, 2, 1), (32, 16, 4, 2, 1), (48, 18, 8, 6, 3)) p,q 1 2 rhs 0 4 individual 2 2 joint-pairs 2
+gauge affine 16 lifts, normalized orbits 2 image rank 3
+point counterexample independent tensor rank 2 f1 detected 1
+VERFAELSCHT: separate Signaturen akzeptieren den Zeugen

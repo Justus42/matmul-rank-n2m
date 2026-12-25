@@ -1,0 +1,10 @@
+7a3343d6b0a45f9a300551b87ea1e26c8e32fad7 main merge #2115
+70769228e8451ecee7a1e9c9c268c4244b66df6c erkundung/char2-allgemein/auftrag-chatgpt-14-3-h5-nichtbinaer-rest.md
+d4cdba4662171cb39c95d2cd0b6eb296199267cc erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer.md
+c95d5be286d705e8a3effb4ec29743ea20c18491 erkundung/char2-allgemein/antigravity-gegenlesung-reste.md
+2c7b50493f7929f9b0cfe7c616c51c8e67184114 erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer/ref/rest-u0.jsonl
+771d95d2146a0259e082258574d3bb5ea3dac8c3 erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer/ref/rest-u1.jsonl
+f32e433f5b91a2e3bd9373b636a0e1cf389fd1af erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer/src/check.py
+5378042b25b6d6165e8dd079d851240129b42cab erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer/src/uone.py
+c93cde41cce54056cc1621b3e8c312dd8c4e6f3f erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer/src/common.py
+1071e6f21af7433d6ae93650b00553e498dc0117 erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer/src/plane.py
