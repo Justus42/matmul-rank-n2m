@@ -1,0 +1,15 @@
+source references: hashes match
+Fano and Phi identities: 1344 elementary; full collision: 6720 ; grouped zero-right relation: 336
+outer K assignments: 1792 accepted: 175 wrong ranks: 0
+cheap collision: 256 raw relations; 63 collinear; 504 rank-two
+one-dimensional colour-kernel: 84 abstract cases
+inner active classes: 252 oriented point triples, exactly one per left; max 6
+full colour beta: [(10, 6, 7), (10, 7, 6), (11, 6, 6)] all extra full/rank-two collisions impossible
+i=9, o=14: k_out 8 extension upper 33 < 35
+i=9, o=14: k_out 9 extension upper 34 < 35
+i=8 full: k_out<=8, inactive inner=0, active inner<=6: 14 < 17
+all exact local checks passed
+NEG1 deliberately drop f1: 273 wrong ranks; explicit (4,5) share k=1, rank 1
+NEG2 deliberately drop colour directness: 2 independent Omega, inner group rank 1; f1 still holds
+NEG3 deliberately enlarge Delta kernel: 2 colour directions with equal nonzero Phi
+deliberately falsified-f1 test failed as expected; all three reference comparisons identical

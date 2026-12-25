@@ -12105,3 +12105,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Entscheidung von Justus:** Der Sechzehner-Satz bekommt deutlich mehr Gewicht, weil er Lean für 60 bis 75 erheblich erleichtern würde. Bei 70 geht die Arbeit Profil für Profil weiter.
 - **Neue Aufträge:** `fable-sechzehner-eins` (zweiter Anlauf mit Dots Sätzen A und B, Ein-Normalen-Lemma, Lemma P und Satz Z, V-h-Reduktion) und `opus-lean-sechzehner` (Lean-Schätzung der Szenarien).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertneunzigster Teil: H3a bei 14.3
+
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-ueberschuss.md` mit Prüfer.
+  - Satz C, der äußere Punktpreis, ist von Hand hergeleitet.
+  - H3a kollinear und jeder Fall i = 9 fallen über das Ergänzungslemma, H3a voll mit i = 8 über die Zählung 8 + 6 < 17.
+  - Bei 14.3 bleiben H4 (bis auf i = 9 bei h = 4), H5 und H6.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-ueberschuss.txt`. Die ZIP-Kopien gelesener Repo-Dateien, darunter `CLAUDE.md`, liegen unter `chatgpt-14-3-ueberschuss/inputs/`, weil der Prüfer sie liest. Maßgeblich bleibt die `CLAUDE.md` im Wurzelverzeichnis.
+- **Neue Aufträge:** `opus-gegenlesung-dot-ueberschuss` und `chatgpt-14-3-h4`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

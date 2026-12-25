@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **989.**, der nächste der **990.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **990.**, der nächste der **991.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -545,3 +545,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 988, nächster der 989.
 - **25.12., 10:40:** Schwerpunkt Sechzehner-Satz (Entscheidung Justus): `fable-sechzehner-eins` und `opus-lean-sechzehner` vergeben.
   - LOG-Teil 989, nächster der 990.
+- **25.12., 10:55:** Dot schließt H3a von 14.3 per Hand (Satz C, nicht gegengelesen). Offen bei 14.3: H4, H5, H6. Gegenlesung an Opus, H4 an Dot.
+  - LOG-Teil 990, nächster der 991.
