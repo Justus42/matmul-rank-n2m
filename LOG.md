@@ -12133,3 +12133,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h4.txt`.
 - **Neue Aufträge:** `opus-gegenlesung-dot-h4` und `chatgpt-14-3-h5`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertzweiundneunzigster Teil: H4 gegengelesen, H5 bei 14.3, Sechzehner-Werkzeuge, Kartierung
+
+- **Aufgenommen:** #2086 (Opus, `opus-gegenlesung-dot-h4`). Dots H4-Innenfall trägt, mit den Präzisierungen Q1 bis Q3; (K5) wird nicht gebraucht. Der Außenzweig war nicht Gegenstand. `f2-14-3-h4` steht auf gegengelesen.
+- **Aufgenommen:** #2084 (Fable, `fable-sechzehner-eins`). Der Sechzehner-Satz ist nicht erreicht. Neu sind m-unabhängige Werkzeuge, darunter der Kernsatz N1, die Submodularität N4 und die vier Sparblöcke N8. Nicht gegengelesen.
+- **Aufgenommen:** #2085 (Opus, `opus-m15-qp-farben`). Farbzerlegung und Rangschranke (Satz R) hergeleitet; keines der 30 Modelle fällt. Nicht gegengelesen.
+- **Abgelegt (Upload):** Dot, `chatgpt-14-3-h5.md` mit Prüfer.
+  - Bei θ = 1 ist ℰ binär vom Rang 12.
+  - Satz D: Der gruppennullige Relationscode der inaktiven Ω hat Mindestgewicht mindestens neun.
+  - Ausgeschlossen: bei (0,1,1), θ = 1 die billige Kollision, bei (1,1,1), θ = 1 verschiedene Kollisionspunkte.
+  - Offen: θ = 1 voll (acht Masken) und gleichpunktig (1468 Masken), θ = 2 und 3 als Register notwendiger Masken.
+  - Nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h5.txt` (drei Prüfer, alle Rückgabecode 0).
+- **Entscheidung von Justus:** Bei ähnlichem Lean-Aufwand gilt der allgemeinere oder elegantere Beweis als vorzugswürdig.
+- **Neue Aufträge:** `opus-kartierung-allgemein` und `chatgpt-14-3-h5-theta-eins`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

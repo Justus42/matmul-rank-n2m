@@ -1,0 +1,12 @@
+masks-0.jsonl: OK
+masks-1.jsonl: OK
+cheap-masks.txt: OK
+cheap-uone-masks.txt: OK
+bin.jsonl: OK
+allcheap.jsonl: OK
+nonbin-1.jsonl: OK
+nonbin-2.jsonl: OK
+uone-bin.jsonl: OK
+uone-nonbin.jsonl: OK
+uone-theta1.jsonl: OK
+All reference comparisons and negative controls passed.

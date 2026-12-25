@@ -1,0 +1,86 @@
+== kern.py
+== Part A: kernel theorem and linear syzygies
+3x2x5-r25-hk71.json          m= 5 r=25 k= 0 |Om|= 5 theta=0 sigma3=0 u=0 g=0 n=1 s=0 h*=2  bound=1 kappa=1 kappaY=1  binary points 1121122  lines 1111111
+3x2x6-r30-hk71.json          m= 6 r=30 k= 0 |Om|= 6 theta=0 sigma3=0 u=0 g=0 n=2 s=0 h*=0  bound=2 kappa=2 kappaY=2  binary points 2222222  lines 2222222
+3x2x7-r35-hk71.json          m= 7 r=35 k= 0 |Om|= 7 theta=0 sigma3=0 u=0 g=0 n=1 s=0 h*=4  bound=1 kappa=1 kappaY=1  binary points 2132222  lines 1111121
+3x2x8-r40-hk71.json          m= 8 r=40 k= 0 |Om|= 8 theta=0 sigma3=0 u=0 g=0 n=1 s=0 h*=5  bound=1 kappa=1 kappaY=1  binary points 2233231  lines 2212111
+3x2x16-r79-gf2.json          m=16 r=79 k= 1 |Om|=17 theta=0 sigma3=0 u=0 g=0 n=5 s=0 h*=2  bound=4 kappa=4 kappaY=4  binary points 4445655  lines 4444444
+3x2x16-r79-gf2-codex.json    m=16 r=79 k= 1 |Om|=17 theta=0 sigma3=0 u=0 g=0 n=5 s=0 h*=2  bound=4 kappa=4 kappaY=4  binary points 4454556  lines 4444444
+3x2x17-r84-gf2.json          m=17 r=84 k= 1 |Om|=18 theta=0 sigma3=0 u=0 g=0 n=5 s=0 h*=3  bound=4 kappa=4 kappaY=4  binary points 4444566  lines 4444444
+3x2x18-r89-gf2.json          m=18 r=89 k= 1 |Om|=19 theta=0 sigma3=0 u=0 g=0 n=5 s=0 h*=4  bound=4 kappa=4 kappaY=4  binary points 5545566  lines 4444444
+zeuge-verdreht.json          m=17 r=85 k= 0 |Om|=18 theta=1 sigma3=0 u=0 g=0 n=3 s=0 h*=8  bound=3 kappa=4 kappaY=4  binary points 4444567  lines 4444444
+3x2x5-r25+R3                 m= 5 r=26 k=-1 |Om|= 5 theta=1 sigma3=0 u=0 g=0 n=0 s=0 h*=4  bound=1 kappa=1 kappaY=1  binary points 1222122  lines 1112111
+3x2x5-r25+R11                m= 5 r=26 k=-1 |Om|= 5 theta=1 sigma3=0 u=0 g=0 n=0 s=0 h*=4  bound=1 kappa=1 kappaY=1  binary points 1131222  lines 1111112
+3x2x5-r25+R2                 m= 5 r=26 k=-1 |Om|= 5 theta=1 sigma3=0 u=0 g=0 n=0 s=0 h*=4  bound=1 kappa=1 kappaY=1  binary points 2221122  lines 2111111
+3x2x5-r25+L23                m= 5 r=26 k=-1 |Om|= 6 theta=1 sigma3=1 u=0 g=0 n=0 s=0 h*=4  bound=1 kappa=1 kappaY=0  binary points 1132122  lines 1111121
+3x2x5-r25+L11                m= 5 r=26 k=-1 |Om|= 6 theta=0 sigma3=2 u=0 g=0 n=0 s=0 h*=4  bound=1 kappa=1 kappaY=0  binary points 1122123  lines 1111121
+3x2x5-r25+R14                m= 5 r=26 k=-1 |Om|= 5 theta=1 sigma3=0 u=0 g=0 n=0 s=0 h*=4  bound=1 kappa=1 kappaY=1  binary points 1121132  lines 1111111
+3x2x6-r30+L12                m= 6 r=31 k=-1 |Om|= 8 theta=1 sigma3=2 u=1 g=0 n=1 s=0 h*=2  bound=2 kappa=2 kappaY=1  binary points 2222322  lines 2222222
+3x2x6-r30+R7                 m= 6 r=31 k=-1 |Om|= 6 theta=1 sigma3=0 u=0 g=0 n=1 s=0 h*=2  bound=2 kappa=2 kappaY=2  binary points 2232332  lines 2222223
+3x2x6-r30+L22                m= 6 r=31 k=-1 |Om|= 7 theta=0 sigma3=2 u=0 g=0 n=1 s=0 h*=2  bound=2 kappa=2 kappaY=1  binary points 2232332  lines 2222223
+3x2x6-r30+L3                 m= 6 r=31 k=-1 |Om|= 8 theta=1 sigma3=2 u=1 g=0 n=1 s=0 h*=2  bound=2 kappa=2 kappaY=1  binary points 2322222  lines 2222222
+3x2x8-r40+L31                m= 8 r=41 k=-1 |Om|= 9 theta=1 sigma3=1 u=0 g=0 n=0 s=0 h*=7  bound=1 kappa=1 kappaY=0  binary points 2333332  lines 2212211
+3x2x8-r40+L28                m= 8 r=41 k=-1 |Om|= 8 theta=1 sigma3=0 u=0 g=0 n=0 s=0 h*=7  bound=1 kappa=1 kappaY=1  binary points 2233331  lines 2212111
+3x2x8-r40+L14                m= 8 r=41 k=-1 |Om|=10 theta=1 sigma3=2 u=1 g=0 n=0 s=0 h*=7  bound=1 kappa=1 kappaY=0  binary points 2233331  lines 2212111
+3x2x8-r40+R38                m= 8 r=41 k=-1 |Om|= 8 theta=1 sigma3=0 u=0 g=0 n=0 s=0 h*=7  bound=1 kappa=1 kappaY=1  binary points 2234232  lines 2212121
+3x2x16-r79+L40               m=16 r=80 k= 0 |Om|=19 theta=1 sigma3=2 u=1 g=0 n=4 s=0 h*=4  bound=4 kappa=4 kappaY=3  binary points 5446755  lines 4544444
+3x2x16-r79+R65               m=16 r=80 k= 0 |Om|=17 theta=1 sigma3=0 u=0 g=0 n=3 s=0 h*=7  bound=3 kappa=4 kappaY=4  binary points 4445665  lines 4444444
+3x2x16-r79+L56               m=16 r=80 k= 0 |Om|=18 theta=0 sigma3=2 u=0 g=0 n=4 s=0 h*=4  bound=4 kappa=4 kappaY=3  binary points 4546665  lines 4445444
+3x2x16-r79+R60               m=16 r=80 k= 0 |Om|=17 theta=1 sigma3=0 u=0 g=0 n=3 s=0 h*=7  bound=3 kappa=4 kappaY=4  binary points 4446655  lines 4444444
+3x2x16-r79+L49               m=16 r=80 k= 0 |Om|=19 theta=1 sigma3=2 u=1 g=0 n=4 s=0 h*=4  bound=4 kappa=4 kappaY=3  binary points 4445655  lines 4444444
+3x2x16-r79+R14               m=16 r=80 k= 0 |Om|=18 theta=2 sigma3=0 u=1 g=0 n=3 s=0 h*=7  bound=3 kappa=4 kappaY=4  binary points 4445655  lines 4444444
+3x2x17-r84+R50               m=17 r=85 k= 0 |Om|=18 theta=1 sigma3=0 u=0 g=0 n=3 s=0 h*=8  bound=3 kappa=4 kappaY=4  binary points 4444576  lines 4444444
+3x2x17-r84+L17               m=17 r=85 k= 0 |Om|=18 theta=1 sigma3=0 u=0 g=0 n=4 s=0 h*=5  bound=4 kappa=4 kappaY=4  binary points 4444666  lines 4444444
+3x2x17-r84+L13               m=17 r=85 k= 0 |Om|=19 theta=2 sigma3=0 u=1 g=0 n=4 s=0 h*=5  bound=4 kappa=4 kappaY=4  binary points 4545576  lines 4445444
+3x2x17-r84+L53               m=17 r=85 k= 0 |Om|=19 theta=1 sigma3=1 u=0 g=0 n=4 s=0 h*=5  bound=4 kappa=4 kappaY=3  binary points 5444576  lines 4454444
+splittings with theta > 0: 21; with kappa above the bound: 4
+== Part B: kernel module of the straight schemes
+3x2x5-r25-hk71.json          kernel module [0, 0, 0, 1, 3, 6]  degrees [3]  tau=0  sum(delta-1)=2 = h*+k+g-tau  row syzygies [0, 1, 3, 6] (n*binom: [0, 1, 3, 6])
+3x2x6-r30-hk71.json          kernel module [0, 2, 6, 12, 20, 30]  degrees [1, 1]  tau=0  sum(delta-1)=0 = h*+k+g-tau  row syzygies [0, 2, 6, 12] (n*binom: [0, 2, 6, 12])  h*=0: evaluation map bijective, all sections linear
+3x2x7-r35-hk71.json          kernel module [0, 0, 0, 0, 1, 3]  degrees [4]  tau=1  sum(delta-1)=3 = h*+k+g-tau  row syzygies [0, 1, 3, 6] (n*binom: [0, 1, 3, 6])
+3x2x8-r40-hk71.json          kernel module [0, 0, 0, 1, 3, 6]  degrees [3]  tau=3  sum(delta-1)=2 = h*+k+g-tau  row syzygies [0, 1, 3, 6] (n*binom: [0, 1, 3, 6])
+3x2x16-r79-gf2.json          kernel module [0, 1, 6, 15, 28, 45]  degrees [1, 2, 2, 2]  tau=0  sum(delta-1)=3 = h*+k+g-tau  row syzygies [0, 5, 15, 30] (n*binom: [0, 5, 15, 30])
+3x2x16-r79-gf2-codex.json    kernel module [0, 1, 6, 15, 28, 45]  degrees [1, 2, 2, 2]  tau=0  sum(delta-1)=3 = h*+k+g-tau  row syzygies [0, 5, 15, 30] (n*binom: [0, 5, 15, 30])
+3x2x17-r84-gf2.json          kernel module [0, 0, 4, 12, 24, 40]  degrees [2, 2, 2, 2]  tau=0  sum(delta-1)=4 = h*+k+g-tau  row syzygies [0, 5, 15, 30] (n*binom: [0, 5, 15, 30])
+3x2x18-r89-gf2.json          kernel module [0, 0, 3, 10, 21, 36]  degrees [2, 2, 2, 3]  tau=0  sum(delta-1)=5 = h*+k+g-tau  row syzygies [0, 5, 15, 30] (n*binom: [0, 5, 15, 30])
+== Part C: supports of the Omega relations and quotients
+3x2x16-r79-gf2.json          dim Lambda=2 sizes [9, 9, 16]
+    |T|= 9  j=dim U_T= 9  f(U_T)=17  2j-1=17  saving of quotient=0  dim V0 cap F^3(x)U=17  kappa_sub=2  kappa_quot=2  quotient width=7  places outside T: 8 with class rank 7, class dependencies of sizes [2]
+    |T|= 9  j=dim U_T= 9  f(U_T)=17  2j-1=17  saving of quotient=0  dim V0 cap F^3(x)U=17  kappa_sub=2  kappa_quot=2  quotient width=7  places outside T: 8 with class rank 7, class dependencies of sizes [1]
+    |T|=16  j=dim U_T=16  f(U_T)=31  2j-1=31  saving of quotient=0  dim V0 cap F^3(x)U=31  kappa_sub=4  kappa_quot=0  quotient width=0  places outside T: 1 with class rank 0, class dependencies of sizes [1]
+3x2x16-r79-gf2-codex.json    dim Lambda=2 sizes [9, 12, 13]
+    |T|= 9  j=dim U_T= 9  f(U_T)=17  2j-1=17  saving of quotient=0  dim V0 cap F^3(x)U=17  kappa_sub=2  kappa_quot=2  quotient width=7  places outside T: 8 with class rank 7, class dependencies of sizes [2]
+    |T|=12  j=dim U_T=14  f(U_T)=25  2j-1=27  saving of quotient=-2  dim V0 cap F^3(x)U=25  kappa_sub=2  kappa_quot=2  quotient width=2  places outside T: 5 with class rank 0, class dependencies of sizes [1, 1, 1, 1, 1]
+    |T|=13  j=dim U_T=13  f(U_T)=25  2j-1=25  saving of quotient=0  dim V0 cap F^3(x)U=25  kappa_sub=3  kappa_quot=1  quotient width=3  places outside T: 4 with class rank 3, class dependencies of sizes [4]
+3x2x17-r84-gf2.json          dim Lambda=2 sizes [9, 9, 18]
+    |T|= 9  j=dim U_T= 9  f(U_T)=17  2j-1=17  saving of quotient=0  dim V0 cap F^3(x)U=17  kappa_sub=2  kappa_quot=2  quotient width=8  places outside T: 9 with class rank 8, class dependencies of sizes [1]
+    |T|= 9  j=dim U_T= 9  f(U_T)=17  2j-1=17  saving of quotient=0  dim V0 cap F^3(x)U=17  kappa_sub=2  kappa_quot=2  quotient width=8  places outside T: 9 with class rank 8, class dependencies of sizes [1]
+    |T|=18  j=dim U_T=17  f(U_T)=33  2j-1=33  saving of quotient=0  dim V0 cap F^3(x)U=33  kappa_sub=4  kappa_quot=0  quotient width=0  places outside T: 0 with class rank 0, class dependencies of sizes []
+3x2x18-r89-gf2.json          dim Lambda=2 sizes [9, 10, 19]
+    |T|= 9  j=dim U_T= 9  f(U_T)=17  2j-1=17  saving of quotient=0  dim V0 cap F^3(x)U=17  kappa_sub=2  kappa_quot=2  quotient width=9  places outside T: 10 with class rank 9, class dependencies of sizes [1]
+    |T|=10  j=dim U_T=10  f(U_T)=19  2j-1=19  saving of quotient=0  dim V0 cap F^3(x)U=19  kappa_sub=2  kappa_quot=2  quotient width=8  places outside T: 9 with class rank 8, class dependencies of sizes [1]
+    |T|=19  j=dim U_T=18  f(U_T)=35  2j-1=35  saving of quotient=0  dim V0 cap F^3(x)U=35  kappa_sub=4  kappa_quot=0  quotient width=0  places outside T: 0 with class rank 0, class dependencies of sizes []
+== Part D: group relations against Koszul syzygies
+3x2x16-r79-gf2.json          dim Lambda=2 n=5 transporters with error vectors=0  pairs (x,G)=10  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x16-r79-gf2-codex.json    dim Lambda=2 n=5 transporters with error vectors=0  pairs (x,G)=10  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x17-r84-gf2.json          dim Lambda=2 n=5 transporters with error vectors=0  pairs (x,G)=10  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x18-r89-gf2.json          dim Lambda=2 n=5 transporters with error vectors=0  pairs (x,G)=10  formula holds; a != 0 in 0, tau != 0 in 0
+zeuge-verdreht.json          dim Lambda=2 n=3 transporters with error vectors=0  pairs (x,G)=6  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x16-r79+L40               dim Lambda=2 n=4 transporters with error vectors=0  pairs (x,G)=8  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x16-r79+R65               dim Lambda=2 n=3 transporters with error vectors=0  pairs (x,G)=6  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x16-r79+L56               dim Lambda=2 n=4 transporters with error vectors=0  pairs (x,G)=8  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x16-r79+R60               dim Lambda=2 n=3 transporters with error vectors=0  pairs (x,G)=6  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x16-r79+L49               dim Lambda=2 n=4 transporters with error vectors=0  pairs (x,G)=8  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x16-r79+R14               dim Lambda=2 n=3 transporters with error vectors=3  pairs (x,G)=6  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x17-r84+R50               dim Lambda=2 n=3 transporters with error vectors=0  pairs (x,G)=6  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x17-r84+L17               dim Lambda=1 n=4 transporters with error vectors=0  pairs (x,G)=4  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x17-r84+L13               dim Lambda=1 n=4 transporters with error vectors=0  pairs (x,G)=4  formula holds; a != 0 in 0, tau != 0 in 0
+3x2x17-r84+L53               dim Lambda=2 n=4 transporters with error vectors=0  pairs (x,G)=8  formula holds; a != 0 in 0, tau != 0 in 0
+== gegenproben.py
+1 flipped output bit: Brent check fails, as it must
+2 sharpened bound n - k - g - s + 1 is false at 8 of 8 catalog schemes
+3 random space of dimension 31 in K^(3x16): generic kernel 0 (the scheme has 4)
+4 linear syzygies: random space 0, scheme 5 = n
+5 degree identity: false with h* + 1 at 8 of 8; false without tau at Hopcroft-Kerr 7 and 8
+6 random U of dimension 9 in the 79er: f(U) = 2 < 17, kappa_sub = 0, kappa_quot = 7
+7 colour s = 1 (binary): dim D = 4 instead of 10; the frame needs a generic colour

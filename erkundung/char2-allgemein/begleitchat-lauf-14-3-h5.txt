@@ -1,0 +1,15 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachläufe des Begleitchats, 25.12.2026, aus / gestartet, PYTHONSAFEPATH=1, pip ohne geerbtes PIP_TARGET.
+
+chatgpt-14-3-h5 (Upload): sh chatgpt-14-3-h5/run.sh
+Rückgabecode 0, Wandzeit 2 min 0 s. „uone-theta1.jsonl: OK“, „All reference comparisons and negative controls passed.“
+Die Register sind notwendige Masken, keine Realisierungen; die Ausschlüsse ruhen auf den Handbeweisen (§§2–4, Satz D).
+
+fable-sechzehner-eins (#2084): sh erkundung/moonshots/claude/fable-sechzehner-eins/run.sh
+Rückgabecode 0, Wandzeit 0,4 s. „run.sh: output equals referenz.txt“.
+
+opus-m15-qp-farben (#2085): sh erkundung/char2-allgemein/opus-m15-qp-farben/run.sh
+Rückgabecode 0, Wandzeit 6 min 49 s. „ALL CHECKS PASSED“; Stichprobe 4021 Paare, 0 Abweichungen, 0 Verstöße gegen Lemma Z.
+
+opus-gegenlesung-dot-h4 (#2086): nur Prosa, nichts nachzurechnen.

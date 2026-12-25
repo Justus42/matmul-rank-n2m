@@ -1,0 +1,16 @@
+0db22c8d803adf2297f94fa62e7e200b58d1fb77  CLAUDE.md
+c9cb7df676a736459adaa8e05886e3d8dc82a69f  erkundung/char2-allgemein/auftrag-chatgpt-14-3-h5.md
+10b3e18af2089aadf68676d05fb5ebb8ded74e59  erkundung/char2-allgemein/opus-14-3-normalen.md
+b60cae88ce5e3a70101968d3644baa1c3d7cccf8  erkundung/char2-allgemein/opus-14-3-theta-zwei.md
+ea501cec7ac6ac92037fd68f216a44c672dd6772  erkundung/char2-allgemein/opus-gegenlesung-dot-ueberschuss.md
+86a7ee0ae0667aaf5f11381592d14bbbafc83184  erkundung/char2-allgemein/chatgpt-14-3-h4.md
+087a0dbe0025d6983487e91567134fbb4cc024aa  erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei.md
+e0842121928a694ebc62e8b4c8051038c359d568  erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei-eins-eins-eins.md
+e3db8f30dca6a44b64e7da976b2fa66fec055ce6  erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei-null-eins-eins.md
+3ceb4c8cbac251b9d7430938364465f2931978ae  erkundung/char2-allgemein/opus-14-3-theta.md
+6affa7ce0571010479bded6d27e0c786a28d5263  erkundung/char2-allgemein/opus-14-3-kappa.md
+0e542d959afae978541a3294d9c6aec3cf5e5f71  erkundung/char2-allgemein/opus-14-3-h3.md
+44d412260c6e09fb338c5b4311feda39f5f72fd0  erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei-nebentupel.md
+9ac3457b9b3b04c31fcbcbc03fafe60ffb207048  erkundung/char2-allgemein/chatgpt-14-3-ueberschuss.md
+87181623ac36374da95c40bec9132c04c4047c45  erkundung/char2-allgemein/opus-gegenlesung-dot-143.md
+c98707232e41f9e2475a1ca9b5ad47c3f6b0ca6e  versuche/README.md

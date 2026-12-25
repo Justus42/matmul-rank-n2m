@@ -1,0 +1,7 @@
+width one 339 9492 packet checks
+no K-valued pure point relation 358
+high directions 0 max kappa 11
+high directions 1 max kappa 12
+high directions 2 max kappa 14
+NEG duplicate pure K right at three points: zero sum
+NEG dimension 15 permits 5 binary coefficient directions
