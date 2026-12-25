@@ -344,6 +344,8 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: fable-sechzehner-eins, an: "Claude Code", modell: "Fable, Effort high", gegenstand: "F₂: Ersparnis eins erzwingt m ≥ 16, zweiter Anlauf mit den neuen Werkzeugen (A, B, Ein-Normalen-Lemma, P, Z, V-h-Reduktion)", datei: "erkundung/moonshots/auftrag-fable-sechzehner-eins.md", status: abgelegt, seit: "2026-12-25" }
+  - { id: opus-lean-sechzehner, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Lean-Schätzung: Ersparnis durch einen einheitlichen Satz k = 1 ⇒ m ≥ 16", datei: "erkundung/lean-machbarkeit/auftrag-opus-lean-sechzehner.md", status: abgelegt, seit: "2026-12-25" }
   - { id: chatgpt-14-3-ueberschuss, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.3, H3a (kollinear, voll) mit Budgetüberschuss zwei, Sätze A und B", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-3-ueberschuss.md", status: abgelegt, seit: "2026-12-25" }
   - { id: chatgpt-m15-k0-zwei, an: ChatGPT, modell: "Dot", gegenstand: "F₂: Qp-Zeilen bei ⟨3,2,15⟩, Fall dim K₀ = 2 (H3), zuerst 15.9 (2,1,1)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-m15-k0-zwei.md", status: zurueck, seit: "2026-12-25", hinweis: "Upload" }
   - { id: opus-gegenlesung-dot-143, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung von Dots Sätzen A und B bei 14.3 (chatgpt-14-3-acht)", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-dot-143.md", status: zurueck, seit: "2026-12-25", hinweis: "#2076, trägt" }
