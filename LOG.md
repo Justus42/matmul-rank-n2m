@@ -12178,3 +12178,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-14-3-h5-gleichpunktig.txt`.
 - **Neue Aufträge:** `opus-gegenlesung-dot-h5-theta-eins` und `chatgpt-14-3-h6`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertfünfundneunzigster Teil: Gegenlesung der allgemeinen Sätze
+
+- **Neuer Auftrag:** `antigravity-gegenlesung-satz-k-d`. Helium liest Opus' Satz K und Satz D in allgemeiner Form gegen (andere Modellfamilie als der Autor).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

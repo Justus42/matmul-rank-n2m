@@ -352,6 +352,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: antigravity-gegenlesung-satz-k-d, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung von Opus' Satz K und Satz D in allgemeiner Form", datei: "erkundung/moonshots/auftrag-antigravity-gegenlesung-satz-k-d.md", status: abgelegt, seit: "2026-12-25" }
   - { id: opus-gegenlesung-dot-h5-theta-eins, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "Gegenlesung von Dots H5-Kette bei θ = 1 (h5, h5-theta-eins, h5-gleichpunktig)", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-dot-h5-theta-eins.md", status: abgelegt, seit: "2026-12-25" }
   - { id: chatgpt-14-3-h6, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.3, Zweig H6 (π′ = 1, 2)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-3-h6.md", status: abgelegt, seit: "2026-12-25" }
   - { id: opus-satz-k-d-allgemein, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: Ebenensatz K und Satz D für allgemeines m, Instanzen bei 13 bis 15, unabhängige Nachrechnung der Fano-Tafel", datei: "erkundung/moonshots/auftrag-opus-satz-k-d-allgemein.md", status: zurueck, seit: "2026-12-25" }
