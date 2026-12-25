@@ -1,0 +1,2 @@
+models 54, excluded 24, left with the forced class 0, left with a class register 30
+models 174, excluded 162, left with the forced class 6, left with a class register 6

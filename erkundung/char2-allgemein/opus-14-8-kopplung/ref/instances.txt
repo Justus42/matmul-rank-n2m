@@ -1,0 +1,7 @@
+instances plain.txt:60
+instances witness.txt:11
+instances plan.txt:3787
+SAME 12 11
+SAME 25 9
+SAME 29 7
+SAME 31 11

@@ -12038,3 +12038,19 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Neuer Auftrag:** `fable-m15-q-merkmal`. Er betrifft die sieben Qp-Zeilen von {15.9, 15.10}. Gesucht ist eine Bedingung aus Q, die den fehlenden Relationsvektor von k_H = 14 ersetzt. Opus kam dort mit drei Ansätzen nicht weiter.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 25.12.2026 · Erkundung außerhalb der Stufen, neunhundertdreiundachtzigster Teil: 14.8 ausgeschlossen, Quadrik bei 15.10, gehobene Kopplung bei 14.3
+
+- **Aufgenommen:** #2070 (Opus, `opus-14-8-kopplung`). Die Kopplung über U_r mit einem gemeinsamen μ schließt die letzten drei Tafeln bei h = 6, (2,2,2) aus. Zusammen mit `opus-14-8-siebener`, `-sat8` und `-d2` ist Profil 14.8 damit vollständig ausgeschlossen.
+- **Aufgenommen:** #2069 (Fable, `fable-m15-q-merkmal`).
+  - Neu sind Lemma P und Satz Z.
+  - Bei u = 2 fallen 24 der 54 Modelle, bei u = 3 fallen 162 der 228.
+  - Keine Qp-Zeile fällt ganz.
+- **Aufgenommen:** #2068 (Opus, `opus-14-3-acht`).
+  - Das Kopplungsmodell bei (8, 8, 8) ist gehoben.
+  - Die notwendige Ω-Bilanz verlangt mindestens 16; die gerechneten Modelle erreichen 13 oder 14.
+  - Ob die Bedingungen zusammen erfüllbar sind, hat kein Löserlauf entschieden. H2 (b) und H3b bleiben offen.
+- Alles drei ist nicht gegengelesen.
+- **Nachgerechnet:** `erkundung/char2-allgemein/begleitchat-lauf-kopplung-q-acht.txt`.
+- **Neue Aufträge:** `antigravity-gegenlesung-14-8` und `opus-m15-qp-farben`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

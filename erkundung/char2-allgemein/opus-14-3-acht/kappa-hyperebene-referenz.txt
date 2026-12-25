@@ -1,0 +1,22 @@
+M-Ebene ohne Hyperebenenbedingung: sum dim Z = 16
+P=1 Q=2: max sum dim Z = 13
+P=1 Q=3: max sum dim Z = 13
+P=1 Q=6: max sum dim Z = 12
+P=1 Q=7: max sum dim Z = 12
+P=2 Q=1: max sum dim Z = 13
+P=2 Q=3: max sum dim Z = 12
+P=2 Q=6: max sum dim Z = 14
+P=2 Q=7: max sum dim Z = 14
+P=3 Q=1: max sum dim Z = 13
+P=3 Q=2: max sum dim Z = 12
+P=3 Q=6: max sum dim Z = 14
+P=3 Q=7: max sum dim Z = 14
+P=6 Q=1: max sum dim Z = 12
+P=6 Q=2: max sum dim Z = 14
+P=6 Q=3: max sum dim Z = 14
+P=6 Q=7: max sum dim Z = 12
+P=7 Q=1: max sum dim Z = 12
+P=7 Q=2: max sum dim Z = 14
+P=7 Q=3: max sum dim Z = 14
+P=7 Q=6: max sum dim Z = 12
+Maximum mit Hyperebenenbedingung: 14
