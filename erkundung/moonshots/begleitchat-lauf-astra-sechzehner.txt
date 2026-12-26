@@ -1,0 +1,9 @@
+Nachlauf des Prüfers astra-sechzehner (#2127) durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <PR-Baum>/run.sh
+Rückgabecode 0, Dauer unter 1 s; Ausgabe bytegleich mit reference.txt (Abgleich durch den Begleitchat); beide Gegenproben (Ausgabebit, Gruppe) verworfen.
+Ausgabe:
+m=6 r=58 independent Brent G(s) dimV=40 theta=2
+x: group N=(e1+e2)*f4^T pairing=s
+y: group N=e1*f2^T+e2*f1^T pure path (N,0,0)
+rejected: Brent
+rejected: group

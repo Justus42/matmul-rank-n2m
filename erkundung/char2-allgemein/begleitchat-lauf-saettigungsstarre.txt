@@ -1,0 +1,28 @@
+Nachlauf des Prüfers antigravity-saettigungsstarre (#2126) durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <PR-Baum>/run.sh
+Rückgabecode 0, Dauer 3 s; Vergleich mit ref/verify.out und ref/false.out im Prüfer; verfälschte Gegenprobe erkannt.
+Ausgabe:
+inactive_models=3505 all_saturated=True all_bc_eq_vc=True all_2col_nullity_eq_1=True
+  hist k=0 m_rel=9 d=4 j=12: 103
+  hist k=0 m_rel=9 d=5 j=13: 170
+  hist k=0 m_rel=10 d=4 j=12: 64
+  hist k=0 m_rel=10 d=5 j=13: 66
+  hist k=0 m_rel=11 d=4 j=12: 19
+  hist k=0 m_rel=11 d=5 j=13: 10
+  hist k=1 m_rel=9 d=4 j=12: 719
+  hist k=1 m_rel=9 d=4 j=13: 1056
+  hist k=1 m_rel=9 d=5 j=13: 170
+  hist k=1 m_rel=10 d=4 j=12: 459
+  hist k=1 m_rel=10 d=4 j=13: 432
+  hist k=1 m_rel=10 d=5 j=13: 66
+  hist k=1 m_rel=11 d=4 j=12: 105
+  hist k=1 m_rel=11 d=4 j=13: 56
+  hist k=1 m_rel=11 d=5 j=13: 10
+lemma3a_affine_planes_checked=42
+corner_point_3subsets_checked=84
+k23_k1_witness: b=13 j=7 bcs=[4,3,6] wcs=[4,3,5] f1=True direct=True K4=True lemmaS_groups=True
+m9_subcases_checked: sub1=54 sub2a=36 sub2b=36
+g10_model=c789 rg=10 b=24 j=14 h=5 k=0 dim_im_D=10 dim_ker_D=4 bcs=[7, 8, 9] wcs=[7, 8, 9] lemmaS_groups=True
+g10_model=c888 rg=10 b=24 j=14 h=5 k=0 dim_im_D=10 dim_ker_D=4 bcs=[8, 8, 8] wcs=[8, 8, 8] lemmaS_groups=True
+FALSE_COUNTERTEST_DETECTED cross_rank=4 h5_eq_h6=True h5_mask=15
+All checks and falsified counter-test passed.

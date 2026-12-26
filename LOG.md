@@ -12355,3 +12355,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Neuer Auftrag:** `astra-sechzehner`. Dritter Anlauf auf „Ersparnis eins erzwingt m ≥ 16“, an GPT-6.2 Astra über Codex, Reasoning medium nach Wahl von Justus.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausenddreizehnter Teil: Sättigungsstarre und Astras Anlauf auf den Sechzehner-Satz
+
+- **Aufgenommen:**
+  - #2126, Antigravity `antigravity-saettigungsstarre.md`: Die Sättigungsstarre folgt ohne Aufzählung aus Zweifarbenrelationen, auch allgemein in β − m.
+  - #2127, Astra `astra-sechzehner.md`: Bei θ ≤ 1 gelten (V1′) und (V1). Bei θ = 2 gibt es einen Zeugen, an dem (V1′), (V1) und (V2) scheitern. Der Sechzehner-Satz bleibt offen.
+  - Beide Prüfer hat der Begleitchat nachlaufen lassen. Beide Berichte sind nicht gegengelesen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
