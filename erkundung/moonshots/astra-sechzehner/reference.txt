@@ -1,0 +1,5 @@
+m=6 r=58 independent Brent G(s) dimV=40 theta=2
+x: group N=(e1+e2)*f4^T pairing=s
+y: group N=e1*f2^T+e2*f1^T pure path (N,0,0)
+rejected: Brent
+rejected: group
