@@ -1,0 +1,169 @@
+u=0 theta=2 delta=022 n=1 SURV J 14
+u=0 theta=2 delta=022 n=2 EXCL free 5
+u=0 theta=2 delta=022 n=2 SURV J 55
+u=0 theta=2 delta=022 n=3 EXCL free 15
+u=0 theta=2 delta=112 n=1 SURV J 28
+u=0 theta=2 delta=112 n=2 EXCL free 8
+u=0 theta=2 delta=112 n=2 SURV J 100
+u=0 theta=2 delta=112 n=3 EXCL free 24
+u=0 theta=2 delta=121 n=1 SURV J 28
+u=0 theta=2 delta=121 n=2 EXCL free 8
+u=0 theta=2 delta=121 n=2 SURV J 100
+u=0 theta=2 delta=121 n=3 EXCL free 24
+u=0 theta=2 delta=202 n=1 SURV J 14
+u=0 theta=2 delta=202 n=2 EXCL free 5
+u=0 theta=2 delta=202 n=2 SURV J 55
+u=0 theta=2 delta=202 n=3 EXCL free 15
+u=0 theta=2 delta=211 n=1 SURV J 28
+u=0 theta=2 delta=211 n=2 EXCL free 8
+u=0 theta=2 delta=211 n=2 SURV J 100
+u=0 theta=2 delta=211 n=3 EXCL free 24
+u=0 theta=2 delta=220 n=1 SURV J 14
+u=0 theta=2 delta=220 n=2 EXCL free 5
+u=0 theta=2 delta=220 n=2 SURV J 55
+u=0 theta=2 delta=220 n=3 EXCL free 15
+u=1 theta=2 delta=022 n=1 SURV J 108
+u=1 theta=2 delta=022 n=2 EXCL free 42
+u=1 theta=2 delta=022 n=2 SURV J 234
+u=1 theta=2 delta=022 n=3 EXCL free 42
+u=1 theta=2 delta=112 n=1 SURV J 360
+u=1 theta=2 delta=112 n=2 EXCL free 84
+u=1 theta=2 delta=112 n=2 SURV J 564
+u=1 theta=2 delta=112 n=3 EXCL free 84
+u=1 theta=2 delta=121 n=1 SURV J 360
+u=1 theta=2 delta=121 n=2 EXCL free 84
+u=1 theta=2 delta=121 n=2 SURV J 564
+u=1 theta=2 delta=121 n=3 EXCL free 84
+u=1 theta=2 delta=202 n=1 SURV J 108
+u=1 theta=2 delta=202 n=2 EXCL free 42
+u=1 theta=2 delta=202 n=2 SURV J 234
+u=1 theta=2 delta=202 n=3 EXCL free 42
+u=1 theta=2 delta=211 n=1 SURV J 360
+u=1 theta=2 delta=211 n=2 EXCL free 84
+u=1 theta=2 delta=211 n=2 SURV J 564
+u=1 theta=2 delta=211 n=3 EXCL free 84
+u=1 theta=2 delta=220 n=1 SURV J 108
+u=1 theta=2 delta=220 n=2 EXCL free 42
+u=1 theta=2 delta=220 n=2 SURV J 234
+u=1 theta=2 delta=220 n=3 EXCL free 42
+u=1 theta=3 delta=122 n=1 SURV J 996
+u=1 theta=3 delta=122 n=2 EXCL free 582
+u=1 theta=3 delta=122 n=2 SURV J 4362
+u=1 theta=3 delta=122 n=3 EXCL free 1848
+u=1 theta=3 delta=122 n=3 SURV J 612
+u=1 theta=3 delta=122 n=4 EXCL free 126
+u=1 theta=3 delta=122 n=4 SURV free-pass 42
+u=1 theta=3 delta=212 n=1 SURV J 996
+u=1 theta=3 delta=212 n=2 EXCL free 582
+u=1 theta=3 delta=212 n=2 SURV J 4362
+u=1 theta=3 delta=212 n=3 EXCL free 1848
+u=1 theta=3 delta=212 n=3 SURV J 612
+u=1 theta=3 delta=212 n=4 EXCL free 126
+u=1 theta=3 delta=212 n=4 SURV free-pass 42
+u=1 theta=3 delta=221 n=1 SURV J 996
+u=1 theta=3 delta=221 n=2 EXCL free 582
+u=1 theta=3 delta=221 n=2 SURV J 4362
+u=1 theta=3 delta=221 n=3 EXCL free 1848
+u=1 theta=3 delta=221 n=3 SURV J 612
+u=1 theta=3 delta=221 n=4 EXCL free 126
+u=1 theta=3 delta=221 n=4 SURV free-pass 42
+u=2 theta=2 delta=022 n=1 SURV J 36
+u=2 theta=2 delta=022 n=2 SURV J 36
+u=2 theta=2 delta=112 n=1 SURV J 168
+u=2 theta=2 delta=112 n=2 SURV J 120
+u=2 theta=2 delta=121 n=1 SURV J 168
+u=2 theta=2 delta=121 n=2 SURV J 120
+u=2 theta=2 delta=202 n=1 SURV J 36
+u=2 theta=2 delta=202 n=2 SURV J 36
+u=2 theta=2 delta=211 n=1 SURV J 168
+u=2 theta=2 delta=211 n=2 SURV J 120
+u=2 theta=2 delta=220 n=1 SURV J 36
+u=2 theta=2 delta=220 n=2 SURV J 36
+u=2 theta=3 delta=122 n=1 SURV J 1116
+u=2 theta=3 delta=122 n=2 EXCL free 510
+u=2 theta=3 delta=122 n=2 SURV J 2610
+u=2 theta=3 delta=122 n=3 EXCL free 1105
+u=2 theta=3 delta=122 n=3 SURV J 183
+u=2 theta=3 delta=122 n=4 EXCL free 85
+u=2 theta=3 delta=212 n=1 SURV J 1116
+u=2 theta=3 delta=212 n=2 EXCL free 510
+u=2 theta=3 delta=212 n=2 SURV J 2610
+u=2 theta=3 delta=212 n=3 EXCL free 1105
+u=2 theta=3 delta=212 n=3 SURV J 183
+u=2 theta=3 delta=212 n=4 EXCL free 85
+u=2 theta=3 delta=221 n=1 SURV J 1116
+u=2 theta=3 delta=221 n=2 EXCL free 510
+u=2 theta=3 delta=221 n=2 SURV J 2610
+u=2 theta=3 delta=221 n=3 EXCL free 1105
+u=2 theta=3 delta=221 n=3 SURV J 183
+u=2 theta=3 delta=221 n=4 EXCL free 85
+u=2 theta=4 delta=222 n=1 SURV J 2340
+u=2 theta=4 delta=222 n=2 EXCL free 510
+u=2 theta=4 delta=222 n=2 SURV J 18054
+u=2 theta=4 delta=222 n=3 EXCL free 7225
+u=2 theta=4 delta=222 n=3 SURV J 9655
+u=2 theta=4 delta=222 n=4 EXCL free 595
+u=2 theta=4 delta=222 n=4 SURV free-pass 2331
+u=2 theta=4 delta=222 n=5 SURV free-pass 85
+witness u=0 theta=2 delta=022 n=1 K=123/0/0 place=(1, 1) w=00,42,42 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=0 theta=2 delta=022 n=2 K=123/0/0 place=(1, 1) w=00,20,20 w=00,42,42 keys=6 cap=6 dimVvis=4 dimDelta=4
+witness u=0 theta=2 delta=112 n=1 K=1/2/0 place=(1, 1) w=02,40,42 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=0 theta=2 delta=112 n=2 K=1/2/0 place=(1, 1) w=00,20,20 w=02,40,42 keys=6 cap=6 dimVvis=4 dimDelta=4
+witness u=0 theta=2 delta=121 n=1 K=1/0/2 place=(1, 1) w=04,24,20 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=0 theta=2 delta=121 n=2 K=1/0/2 place=(1, 1) w=02,02,00 w=04,24,20 keys=6 cap=6 dimVvis=4 dimDelta=4
+witness u=0 theta=2 delta=202 n=1 K=0/123/0 place=(1, 1) w=42,00,42 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=0 theta=2 delta=202 n=2 K=0/123/0 place=(1, 1) w=20,00,20 w=42,00,42 keys=6 cap=6 dimVvis=4 dimDelta=4
+witness u=0 theta=2 delta=211 n=1 K=0/1/2 place=(1, 1) w=24,04,20 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=0 theta=2 delta=211 n=2 K=0/1/2 place=(1, 1) w=02,02,00 w=24,04,20 keys=6 cap=6 dimVvis=4 dimDelta=4
+witness u=0 theta=2 delta=220 n=1 K=0/0/123 place=(1, 1) w=42,42,00 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=0 theta=2 delta=220 n=2 K=0/0/123 place=(1, 1) w=20,20,00 w=42,42,00 keys=6 cap=6 dimVvis=4 dimDelta=4
+witness u=1 theta=2 delta=022 n=1 K=123/0/0 place=(1, 1, 2) w=00,24,24 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=1 theta=2 delta=022 n=2 K=123/0/0 place=(1, 1, 2) w=00,20,20 w=00,04,04 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=1 theta=2 delta=112 n=1 K=1/2/0 place=(1, 1, 2) w=04,20,24 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=1 theta=2 delta=112 n=2 K=1/2/0 place=(1, 1, 2) w=00,20,20 w=04,00,04 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=1 theta=2 delta=121 n=1 K=1/0/2 place=(1, 1, 2) w=04,24,20 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=1 theta=2 delta=121 n=2 K=1/0/2 place=(1, 1, 2) w=04,04,00 w=00,20,20 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=1 theta=2 delta=202 n=1 K=0/123/0 place=(1, 1, 2) w=24,00,24 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=1 theta=2 delta=202 n=2 K=0/123/0 place=(1, 1, 2) w=20,00,20 w=04,00,04 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=1 theta=2 delta=211 n=1 K=0/1/2 place=(1, 1, 2) w=24,04,20 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=1 theta=2 delta=211 n=2 K=0/1/2 place=(1, 1, 2) w=04,04,00 w=20,00,20 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=1 theta=2 delta=220 n=1 K=0/0/123 place=(1, 1, 2) w=24,24,00 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=1 theta=2 delta=220 n=2 K=0/0/123 place=(1, 1, 2) w=20,20,00 w=04,04,00 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=1 theta=3 delta=122 n=1 K=1/0/0 place=(1, 1, 2) w=04,24,20 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=1 theta=3 delta=122 n=2 K=1/0/0 place=(1, 1, 2) w=04,04,00 w=00,20,20 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=1 theta=3 delta=122 n=3 K=1/0/0 place=(1, 1, 2) w=04,04,00 w=00,20,20 w=04,00,04 keys=12 cap=12 dimVvis=5 dimDelta=12
+witness u=1 theta=3 delta=122 n=4 K=1/0/0 place=(1, 1, 2) w=04,04,00 w=00,20,20 w=00,40,40 w=04,00,04 keys=6 cap=6 dimVvis=7 dimDelta=8
+witness u=1 theta=3 delta=212 n=1 K=0/1/0 place=(1, 1, 2) w=24,04,20 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=1 theta=3 delta=212 n=2 K=0/1/0 place=(1, 1, 2) w=04,04,00 w=20,00,20 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=1 theta=3 delta=212 n=3 K=0/1/0 place=(1, 1, 2) w=04,04,00 w=20,00,20 w=04,00,04 keys=12 cap=12 dimVvis=5 dimDelta=12
+witness u=1 theta=3 delta=212 n=4 K=0/1/0 place=(1, 1, 2) w=04,04,00 w=20,00,20 w=40,00,40 w=04,00,04 keys=6 cap=6 dimVvis=7 dimDelta=8
+witness u=1 theta=3 delta=221 n=1 K=0/0/1 place=(1, 1, 2) w=24,24,00 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=1 theta=3 delta=221 n=2 K=0/0/1 place=(1, 1, 2) w=20,20,00 w=04,04,00 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=1 theta=3 delta=221 n=3 K=0/0/1 place=(1, 1, 2) w=20,20,00 w=04,04,00 w=04,00,04 keys=12 cap=12 dimVvis=5 dimDelta=12
+witness u=1 theta=3 delta=221 n=4 K=0/0/1 place=(1, 1, 2) w=20,20,00 w=40,40,00 w=04,04,00 w=04,00,04 keys=6 cap=6 dimVvis=7 dimDelta=8
+witness u=2 theta=2 delta=022 n=1 K=123/0/0 place=(1, 2, 1, 4) w=00,42,42 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=2 theta=2 delta=022 n=2 K=123/0/0 place=(1, 2, 1, 4) w=00,40,40 w=00,02,02 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=2 theta=2 delta=112 n=1 K=1/2/0 place=(1, 2, 1, 4) w=02,40,42 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=2 theta=2 delta=112 n=2 K=1/2/0 place=(1, 2, 1, 4) w=00,40,40 w=02,00,02 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=2 theta=2 delta=121 n=1 K=1/0/2 place=(1, 2, 1, 4) w=02,42,40 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=2 theta=2 delta=121 n=2 K=1/0/2 place=(1, 2, 1, 4) w=02,02,00 w=00,40,40 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=2 theta=2 delta=202 n=1 K=0/123/0 place=(1, 2, 1, 4) w=42,00,42 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=2 theta=2 delta=202 n=2 K=0/123/0 place=(1, 2, 1, 4) w=40,00,40 w=02,00,02 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=2 theta=2 delta=211 n=1 K=0/1/2 place=(1, 2, 1, 4) w=42,02,40 keys=16 cap=16 dimVvis=2 dimDelta=6
+witness u=2 theta=2 delta=211 n=2 K=0/1/2 place=(1, 2, 1, 4) w=02,02,00 w=40,00,40 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=2 theta=2 delta=220 n=1 K=0/0/123 place=(1, 2, 1, 4) w=42,42,00 keys=18 cap=18 dimVvis=2 dimDelta=6
+witness u=2 theta=2 delta=220 n=2 K=0/0/123 place=(1, 2, 1, 4) w=40,40,00 w=02,02,00 keys=12 cap=12 dimVvis=4 dimDelta=8
+witness u=2 theta=3 delta=122 n=1 K=1/0/0 place=(1, 2, 1, 2) w=02,01,03 keys=50 cap=46 dimVvis=2 dimDelta=2
+witness u=2 theta=3 delta=122 n=2 K=1/0/0 place=(1, 2, 1, 2) w=04,04,00 w=02,41,43 keys=8 cap=7 dimVvis=4 dimDelta=6
+witness u=2 theta=3 delta=122 n=3 K=1/0/0 place=(1, 2, 1, 2) w=04,04,00 w=02,41,43 w=04,00,04 keys=8 cap=7 dimVvis=5 dimDelta=6
+witness u=2 theta=3 delta=212 n=1 K=0/1/0 place=(1, 2, 1, 2) w=02,01,03 keys=50 cap=46 dimVvis=2 dimDelta=2
+witness u=2 theta=3 delta=212 n=2 K=0/1/0 place=(1, 2, 1, 2) w=04,04,00 w=42,01,43 keys=8 cap=7 dimVvis=4 dimDelta=6
+witness u=2 theta=3 delta=212 n=3 K=0/1/0 place=(1, 2, 1, 2) w=04,04,00 w=42,01,43 w=04,00,04 keys=8 cap=7 dimVvis=5 dimDelta=6
+witness u=2 theta=3 delta=221 n=1 K=0/0/1 place=(1, 2, 1, 2) w=02,01,03 keys=50 cap=46 dimVvis=2 dimDelta=2
+witness u=2 theta=3 delta=221 n=2 K=0/0/1 place=(1, 2, 1, 2) w=40,40,00 w=02,01,03 keys=11 cap=10 dimVvis=4 dimDelta=6
+witness u=2 theta=3 delta=221 n=3 K=0/0/1 place=(1, 2, 1, 2) w=04,04,00 w=42,41,03 w=04,00,04 keys=8 cap=7 dimVvis=5 dimDelta=6
+witness u=2 theta=4 delta=222 n=1 K=0/0/0 place=(1, 2, 1, 2) w=20,10,30 keys=50 cap=46 dimVvis=2 dimDelta=2
+witness u=2 theta=4 delta=222 n=2 K=0/0/0 place=(1, 2, 1, 2) w=40,40,00 w=24,14,30 keys=8 cap=7 dimVvis=4 dimDelta=6
+witness u=2 theta=4 delta=222 n=3 K=0/0/0 place=(1, 2, 1, 2) w=40,40,00 w=04,04,00 w=42,01,43 keys=8 cap=7 dimVvis=6 dimDelta=10
+witness u=2 theta=4 delta=222 n=4 K=0/0/0 place=(1, 2, 1, 2) w=40,40,00 w=04,04,00 w=20,10,30 w=04,00,04 keys=8 cap=7 dimVvis=7 dimDelta=10
+witness u=2 theta=4 delta=222 n=5 K=0/0/0 place=(1, 2, 1, 2) w=40,40,00 w=04,04,00 w=20,10,30 w=40,00,40 w=04,00,04 keys=8 cap=7 dimVvis=8 dimDelta=10
