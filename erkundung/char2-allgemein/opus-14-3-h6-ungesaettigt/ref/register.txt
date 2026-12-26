@@ -1,0 +1,7 @@
+TYPE (0, 2, (0, 2, 2), 'same Y null') rows 27 surv 0 {}
+TYPE (0, 2, (1, 1, 2), 'different Y null') rows 36 surv 0 {}
+TYPE (1, 2, (0, 2, 2), 'one Y') rows 27 surv 0 {}
+TYPE (1, 2, (1, 1, 2), 'one Y') rows 24 surv 0 {}
+TYPE (1, 3, (1, 2, 2), 'one Y') rows 54 surv 6 {'variant030': 2, 'variant300': 2, 'variant003': 2}
+TYPE (2, 2, (1, 1, 2), 'no Y') rows 36 surv 0 {}
+TYPE (2, 3, (1, 2, 2), 'no Y') rows 108 surv 18 {'variant030': 6, 'variant300': 6, 'variant003': 6}
