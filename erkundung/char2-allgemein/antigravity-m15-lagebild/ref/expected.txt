@@ -1,0 +1,46 @@
+== audit_rows ==
+CLASS 15.10 D1u1 2
+CLASS 15.10 Q1c 2
+CLASS 15.10 Qm 16
+CLASS 15.10 Qp 6
+CLASS 15.10 R3h 10
+CLASS 15.10 R3l 6
+CLASS 15.9 D1u1 2
+CLASS 15.9 Q1c 2
+CLASS 15.9 Qm 2
+CLASS 15.9 Qp 1
+CLASS 15.9 R3e 2
+TOTAL_ROWS 51 EXCL_PRIOR_ALL_REPORTS 16 OPEN_AFTER_PRIOR 35
+EXCL_FULL_ROW_GG_ONLY 1
+AUDIT_ROWS_OK
+== one_normal ==
+ONE_NORMAL u=3 dim_K0=2 distinct_Ni_full_eq_bad=0
+ONE_NORMAL u=4 dim_K0=3 distinct_Ni_full_eq_bad=0
+ONE_NORMAL u=5 dim_K0=4 distinct_Ni_full_eq_bad=0
+ONE_NORMAL u=6 dim_K0=5 distinct_Ni_full_eq_bad=0
+ONE_NORMAL u=7 dim_K0=6 distinct_Ni_full_eq_bad=0
+CE_U4_K0_2 size=4 min_normals=3 fields=['0b0', '0b101', '0b1010', '0b1111']
+ONE_NORMAL_ALL_OK
+== r3h_422_close (normal) ==
+ROW row=0 B=27 ps=106 opts=12 tr=5 ks=0 max_r4_sum=0 r4_pass=0
+ROW row=15 B=26 ps=330 opts=14 tr=7 ks=7 max_r4_sum=44 r4_pass=0
+ROW row=23 B=26 ps=267 opts=14 tr=7 ks=7 max_r4_sum=44 r4_pass=0
+ROW row=28 B=26 ps=102 opts=14 tr=7 ks=7 max_r4_sum=44 r4_pass=0
+ROW row=35 B=26 ps=110 opts=14 tr=7 ks=7 max_r4_sum=44 r4_pass=0
+SUMMARY mode=normal rows=60 b27_rows=12 b27_ks=0 b26_rows=48 b26_ks_markings=30 ks_cases=138 max_r4_sum=44 r4_cases=0 alive=0
+== u3_eps_ks + independent r3h_422 check ==
+Y_ALL_EQ_Y_PAIR tables=11 ok
+U3_EPS_KS u_bound=3 models=24 killed=24 max_good=0 hist=[(0, 24)]
+PY_ROW row=0 B=27 ps=106 opts=12 tr=5 ks=0 max_r4_sum=0 r4=0
+PY_ROW row=15 B=26 ps=330 opts=14 tr=7 ks=7 max_r4_sum=44 r4=0
+PY_ROW row=23 B=26 ps=267 opts=14 tr=7 ks=7 max_r4_sum=44 r4=0
+PY_ROW row=28 B=26 ps=102 opts=14 tr=7 ks=7 max_r4_sum=44 r4=0
+PY_ROW row=35 B=26 ps=110 opts=14 tr=7 ks=7 max_r4_sum=44 r4=0
+PY_ALL_OK
+== counter-probes (must all return exit 7) ==
+SUMMARY mode=false-u5 rows=60 b27_rows=12 b27_ks=12 b26_rows=48 b26_ks_markings=48 ks_cases=2760 max_r4_sum=0 r4_cases=2760 alive=2760
+SUMMARY mode=false-r4-44 rows=60 b27_rows=12 b27_ks=0 b26_rows=48 b26_ks_markings=30 ks_cases=138 max_r4_sum=44 r4_cases=6 alive=6
+Y_ALL_EQ_Y_PAIR tables=11 ok
+U3_EPS_KS u_bound=4 models=24 killed=12 max_good=96 hist=[(0, 12), (96, 12)]
+FALSE_U2 bad=21
+ALL_CHECKS_PASSED
