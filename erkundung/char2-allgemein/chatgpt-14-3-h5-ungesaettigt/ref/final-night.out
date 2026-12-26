@@ -1,0 +1,4 @@
+scalar orbit verification [((0, 0, 8), 2), ((0, 0, 9), 18), ((0, 0, 10), 76), ((0, 1, 8), 2), ((0, 1, 9), 18), ((0, 1, 10), 72), ((1, 0, 10), 18)]
+exact U coverage 70 6 all final joint out
+final branch counts [((0, 0, 8, 'rawlo'), 4), ((0, 0, 9, 'ranklo'), 48), ((0, 0, 10, 'defect'), 260), ((0, 1, 8, 'u8joint'), 4), ((0, 1, 9, 'rawlo'), 48), ((0, 1, 10, 'rank10'), 244), ((1, 0, 10, 'defect'), 48), ((1, 0, 10, 'rank10'), 384)]
+total branches 1040 remaining masks 0 branches 0

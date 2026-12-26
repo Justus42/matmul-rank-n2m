@@ -1,0 +1,4 @@
+1 0 {'input-branch': 31, 'sat-out': 31, 'mask-out': 31, 'input-mask': 31, 'rest-mask': 0, 'rest-branch': 0} remaining (k,kappa) []
+0 1 {'input-branch': 3264, 'sat-out': 2832, 'input-mask': 816, 'mask-out': 576, 'rest-mask': 240, 'rest-branch': 432} remaining (k,kappa) [((0, 10), 432)]
+0 0 {'input-branch': 1856, 'sat-out': 1248, 'input-mask': 120, 'mask-out': 80, 'rest-mask': 40, 'rest-branch': 608} remaining (k,kappa) [((0, 8), 4), ((0, 9), 48), ((0, 10), 260), ((1, 8), 4), ((1, 9), 48), ((1, 10), 244)]
+total {'input-branch': 5151, 'sat-out': 4111, 'mask-out': 687, 'input-mask': 967, 'rest-mask': 280, 'rest-branch': 1040}

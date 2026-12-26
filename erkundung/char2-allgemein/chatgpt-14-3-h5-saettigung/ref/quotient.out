@@ -1,0 +1,3 @@
+register 1 0 {'input-branch': 31, 'saturation-out': 31, 'row-out': 31, 'input-row': 31} quotient-checks {}
+register 0 1 {'input-branch': 3264, 'saturation-out': 624, 'not-saturated': 432, 'input-row': 816, 'row-out': 576, 'quotient-out': 2208} quotient-checks {'Brent': 554208}
+register 0 0 {'input-branch': 1856, 'saturation-out': 1056, 'not-saturated': 608, 'input-row': 120, 'quotient-out': 168, 'quotient-pass': 24, 'row-out': 80} quotient-checks {'Brent': 42012}

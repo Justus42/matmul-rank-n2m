@@ -1,0 +1,15 @@
+1e14f065d5466536f0eee2078507badc312e3a66 main merge #2116
+4c05deed9e16eb2e0843a6bc9826181949813d7f erkundung/char2-allgemein/auftrag-chatgpt-14-3-h5-saettigung.md
+2c14c17c5e8e2ef8ffb2f9569891f61f41ec56f5 erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest.md
+d4cdba4662171cb39c95d2cd0b6eb296199267cc erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer.md
+28c19b34e7d5639d2961e8bf111fd4ec59f7de3a erkundung/char2-allgemein/chatgpt-14-3-h5.md
+dd140ab8c3e5cd6edb321a391e35c9137ca6f813 erkundung/char2-allgemein/chatgpt-14-3-h5-theta-eins.md
+bed4ea7fc4dd9292d689b8fe56b405f1ac509c51 erkundung/moonshots/claude/opus-satz-k-d-allgemein.md
+80fcf887e3aca1fc37960d41e5ac1c58f0e1c340 erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest/ref/pilot-u0-0.jsonl
+353ad453f326c6965e541d3e8f8cf8616b220b92 erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest/ref/pilot-u0-1.jsonl
+c685ae58cdb8894e11104a603dcbf3ccb564929f erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest/ref/pilot-u1-0.jsonl
+f32e433f5b91a2e3bd9373b636a0e1cf389fd1af erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest/src/check.py
+5378042b25b6d6165e8dd079d851240129b42cab erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest/src/uone.py
+1071e6f21af7433d6ae93650b00553e498dc0117 erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest/src/plane.py
+c93cde41cce54056cc1621b3e8c312dd8c4e6f3f erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest/src/common.py
+cc7c498c029de8a0ab949649aa957e2ac0bceeb0 erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest/src/rest.py

@@ -1,0 +1,1 @@
+rank10 0 1 {'out': 244} checks {'length-nodes': 1024, 'length-all-inactive-group-cover': 48, 'no-active': 2000, 'seed': 64, 'length-all-inactive-width-cover': 976} cache 72

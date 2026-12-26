@@ -1,0 +1,24 @@
+15207 SURV variant030 need 4 support 4 keys (1,2;1) (1,3;1) (3,2;1) (3,2;2) L 449 120 1 joint 1 ksum 2 graphs 17 34 0 0 1 0 0 0 1 0 0 0
+16562 SURV variant300 need 4 support 4 keys (1,2;1) (1,3;1) (3,2;1) (3,2;2) L 449 120 1 joint 1 ksum 2 graphs 1 0 0 0 3 48 0 0 1 0 0 0
+17630 SURV variant003 need 4 support 4 keys (1,2;1) (1,3;1) (3,1;1) (3,2;2) L 449 8 74 joint 1 ksum 2 graphs 17 34 0 0 1 0 0 0 1 0 0 0
+19650 SURV variant300 need 4 support 4 keys (1,2;1) (1,3;1) (3,1;1) (3,2;2) L 449 8 74 joint 1 ksum 2 graphs 1 0 0 0 1 0 0 0 3 48 0 0
+22728 SURV variant003 need 4 support 4 keys (1,3;1) (2,1;1) (3,1;1) (3,2;2) L 64 81 74 joint 1 ksum 2 graphs 1 0 0 0 17 34 0 0 1 0 0 0
+23033 SURV variant030 need 4 support 4 keys (1,3;1) (2,1;1) (3,1;1) (3,2;2) L 64 81 74 joint 1 ksum 2 graphs 1 0 0 0 1 0 0 0 3 48 0 0
+38568 SURV variant030 need 5 support 5 keys (1,3;1) (1,4;1) (2,3;1) (2,4;1) (3,2;2) L 137 592 1 joint 1 ksum 2 graphs 33 18 0 0 1 0 0 0 1 0 0 0
+39533 SURV variant300 need 5 support 5 keys (1,3;1) (1,4;1) (2,3;1) (2,4;1) (3,2;2) L 137 592 1 joint 1 ksum 2 graphs 1 0 0 0 2097153 65568 0 0 1 0 0 0
+40373 SURV variant030 need 5 support 5 keys (1,2;2) (1,3;2) (3,2;1) (4,2;2) (4,3;2) L 1090 184 1 joint 1 ksum 2 graphs 131073 0 65538 0 1 0 0 0 1 0 0 0
+41328 SURV variant300 need 5 support 5 keys (1,2;2) (1,3;2) (3,2;1) (4,2;2) (4,3;2) L 1090 184 1 joint 1 ksum 2 graphs 1 0 0 0 3 0 48 0 1 0 0 0
+42178 SURV variant030 need 5 support 5 keys (1,2;3) (1,3;3) (3,2;1) (4,2;3) (4,3;3) L 2116 312 1 joint 1 ksum 2 graphs 131073 0 0 65538 1 0 0 0 1 0 0 0
+43123 SURV variant300 need 5 support 5 keys (1,2;3) (1,3;3) (3,2;1) (4,2;3) (4,3;3) L 2116 312 1 joint 1 ksum 2 graphs 1 0 0 0 3 0 0 48 1 0 0 0
+43824 SURV variant003 need 5 support 5 keys (1,3;1) (1,5;1) (2,3;2) (3,1;1) (3,7;1) L 81 64 522 joint 1 ksum 2 graphs 17 34 0 0 1 0 0 0 1 0 0 0
+45284 SURV variant300 need 5 support 5 keys (1,3;1) (1,5;1) (2,3;2) (3,1;1) (3,7;1) L 81 64 522 joint 1 ksum 2 graphs 1 0 0 0 1 0 0 0 1048577 65552 0 0
+46417 SURV variant003 need 5 support 5 keys (2,1;1) (3,1;2) (3,2;2) (4,5;2) (4,6;2) L 1160 1 82 joint 1 ksum 2 graphs 2097153 0 65568 0 1 0 0 0 1 0 0 0
+47867 SURV variant300 need 5 support 5 keys (2,1;1) (3,1;2) (3,2;2) (4,5;2) (4,6;2) L 1160 1 82 joint 1 ksum 2 graphs 1 0 0 0 1 0 0 0 33 0 18 0
+49010 SURV variant003 need 5 support 5 keys (2,1;1) (3,1;3) (3,2;3) (4,5;3) (4,6;3) L 2312 1 100 joint 1 ksum 2 graphs 2097153 0 0 65568 1 0 0 0 1 0 0 0
+50450 SURV variant300 need 5 support 5 keys (2,1;1) (3,1;3) (3,2;3) (4,5;3) (4,6;3) L 2312 1 100 joint 1 ksum 2 graphs 1 0 0 0 1 0 0 0 33 0 0 18
+51775 SURV variant003 need 5 support 5 keys (2,1;1) (3,1;1) (3,2;2) (6,4;1) (7,4;1) L 64 529 74 joint 1 ksum 2 graphs 1 0 0 0 131073 65538 0 0 1 0 0 0
+52080 SURV variant030 need 5 support 5 keys (2,1;1) (3,1;1) (3,2;2) (6,4;1) (7,4;1) L 64 529 74 joint 1 ksum 2 graphs 1 0 0 0 1 0 0 0 3 48 0 0
+55156 SURV variant003 need 5 support 5 keys (1,3;2) (2,3;1) (2,3;2) (5,4;2) (6,4;2) L 8 1472 23 joint 1 ksum 2 graphs 1 0 0 0 2097153 0 65568 0 1 0 0 0
+55451 SURV variant030 need 5 support 5 keys (1,3;2) (2,3;1) (2,3;2) (5,4;2) (6,4;2) L 8 1472 23 joint 1 ksum 2 graphs 1 0 0 0 1 0 0 0 33 0 18 0
+58537 SURV variant003 need 5 support 5 keys (1,3;3) (2,3;1) (2,3;2) (5,4;3) (6,4;3) L 8 2496 39 joint 1 ksum 2 graphs 1 0 0 0 2097153 0 0 65568 1 0 0 0
+58822 SURV variant030 need 5 support 5 keys (1,3;3) (2,3;1) (2,3;2) (5,4;3) (6,4;3) L 8 2496 39 joint 1 ksum 2 graphs 1 0 0 0 1 0 0 0 33 0 0 18

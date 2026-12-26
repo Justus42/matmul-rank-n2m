@@ -1,0 +1,17 @@
+Nachlauf des Prüfers chatgpt-14-3-h5-ungesaettigt (Dot-Upload, Nachtauftrag im Chat) durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <Kopie>/run.sh
+Eingaberegister final-u0-0.jsonl, final-u0-1.jsonl bytegleich (cmp) mit chatgpt-14-3-h5-saettigung/ref/ (PR #2118).
+Rückgabecode 0, Dauer 594 s (Referenz 387 s; parallel liefen weitere Nachläufe).
+Ausgabe:
+input/final-u0-0.jsonl: OK
+input/final-u0-1.jsonl: OK
+scalar orbit verification [((0, 0, 8), 2), ((0, 0, 9), 18), ((0, 0, 10), 76), ((0, 1, 8), 2), ((0, 1, 9), 18), ((0, 1, 10), 72), ((1, 0, 10), 18)]
+exact U coverage 70 6 all final joint out
+final branch counts [((0, 0, 8, 'rawlo'), 4), ((0, 0, 9, 'ranklo'), 48), ((0, 0, 10, 'defect'), 260), ((0, 1, 8, 'u8joint'), 4), ((0, 1, 9, 'rawlo'), 48), ((0, 1, 10, 'rank10'), 244), ((1, 0, 10, 'defect'), 48), ((1, 0, 10, 'rank10'), 384)]
+total branches 1040 remaining masks 0 branches 0
+independent relation 9 models {0: 1, 1: 1} unique group relation, zero observed D defect, direct colors
+independent relation 10 models {0: 12, 1: 40} unique group relation, zero observed D defect, direct colors
+independent scalar orbits 206 singles 0 pairs 3258 triples 34124
+actual local graph 695 [6, 21, 22, 148, 169, 213, 222] old active capacities [31, 30, 31, 31, 31, 31, 31] with color map [30, 30, 0, 0, 0, 0, 31]
+FALSE drop label conditions detected at orbit 0 singles=21
+All references match; false control exited 1; full run returns 0.

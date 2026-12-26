@@ -1,0 +1,13 @@
+zero (0, 0, 0) sizes (0, 0, 0) count 3738
+zero (0, 0, 0) sizes (0, 0, 1) count 56
+zero (0, 0, 0) sizes (0, 1, 0) count 56
+zero (0, 0, 0) sizes (1, 0, 0) count 56
+zero (0, 0, 1) sizes (0, 0, 0) count 28
+zero (0, 0, 1) sizes (0, 0, 1) count 28
+zero (0, 0, 1) sizes (0, 0, 3) count 7
+zero (0, 1, 0) sizes (0, 0, 0) count 28
+zero (0, 1, 0) sizes (0, 1, 0) count 28
+zero (0, 1, 0) sizes (0, 3, 0) count 7
+zero (1, 0, 0) sizes (0, 0, 0) count 28
+zero (1, 0, 0) sizes (1, 0, 0) count 28
+zero (1, 0, 0) sizes (3, 0, 0) count 7

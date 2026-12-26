@@ -1,0 +1,26 @@
+inactive projected models 242
+branch 322 [14, 15, 59, 104, 127, 190] models 81312 surviving 0 counts {'branch': 1, 'oriented': 81312, 'pure-out': 73062, 'image-pass': 8250, 'KM-out': 8250, 'control': 1}
+branch 322 [14, 16, 59, 104, 127, 190] models 81312 surviving 0 counts {'branch': 2, 'oriented': 162624, 'pure-out': 146124, 'image-pass': 16500, 'KM-out': 16500, 'control': 1}
+branch 322 [15, 16, 59, 104, 127, 190] models 81312 surviving 0 counts {'branch': 3, 'oriented': 243936, 'pure-out': 219186, 'image-pass': 24750, 'KM-out': 24750, 'control': 1}
+branch 326 [21, 22, 66, 111, 148, 169] models 81312 surviving 0 counts {'branch': 4, 'oriented': 325248, 'pure-out': 292248, 'image-pass': 33000, 'KM-out': 33000, 'control': 1}
+branch 326 [21, 23, 66, 111, 148, 169] models 81312 surviving 0 counts {'branch': 5, 'oriented': 406560, 'pure-out': 365310, 'image-pass': 41250, 'KM-out': 41250, 'control': 1}
+branch 326 [22, 23, 66, 111, 148, 169] models 81312 surviving 0 counts {'branch': 6, 'oriented': 487872, 'pure-out': 438372, 'image-pass': 49500, 'KM-out': 49500, 'control': 1}
+branch 330 [28, 29, 73, 118, 211, 288] models 81312 surviving 0 counts {'branch': 7, 'oriented': 569184, 'pure-out': 511434, 'image-pass': 57750, 'KM-out': 57750, 'control': 1}
+branch 330 [28, 30, 73, 118, 211, 288] models 81312 surviving 0 counts {'branch': 8, 'oriented': 650496, 'pure-out': 584496, 'image-pass': 66000, 'KM-out': 66000, 'control': 1}
+branch 330 [29, 30, 73, 118, 211, 288] models 81312 surviving 0 counts {'branch': 9, 'oriented': 731808, 'pure-out': 657558, 'image-pass': 74250, 'KM-out': 74250, 'control': 1}
+branch 334 [35, 36, 80, 125, 246, 253] models 81312 surviving 0 counts {'branch': 10, 'oriented': 813120, 'pure-out': 730620, 'image-pass': 82500, 'KM-out': 82500, 'control': 1}
+branch 334 [35, 37, 80, 125, 246, 253] models 81312 surviving 0 counts {'branch': 11, 'oriented': 894432, 'pure-out': 803682, 'image-pass': 90750, 'KM-out': 90750, 'control': 1}
+branch 334 [36, 37, 80, 125, 246, 253] models 81312 surviving 0 counts {'branch': 12, 'oriented': 975744, 'pure-out': 876744, 'image-pass': 99000, 'KM-out': 99000, 'control': 1}
+branch 1299 [14, 126, 127, 136, 146, 147] models 81312 surviving 0 counts {'branch': 13, 'oriented': 1057056, 'pure-out': 949806, 'image-pass': 107250, 'KM-out': 107250, 'control': 1}
+branch 1299 [14, 126, 128, 136, 146, 147] models 81312 surviving 0 counts {'branch': 14, 'oriented': 1138368, 'pure-out': 1022868, 'image-pass': 115500, 'KM-out': 115500, 'control': 1}
+branch 1299 [14, 127, 128, 136, 146, 147] models 81312 surviving 0 counts {'branch': 15, 'oriented': 1219680, 'pure-out': 1095930, 'image-pass': 123750, 'KM-out': 123750, 'control': 1}
+branch 1305 [21, 168, 169, 178, 188, 189] models 81312 surviving 0 counts {'branch': 16, 'oriented': 1300992, 'pure-out': 1168992, 'image-pass': 132000, 'KM-out': 132000, 'control': 1}
+branch 1305 [21, 168, 170, 178, 188, 189] models 81312 surviving 0 counts {'branch': 17, 'oriented': 1382304, 'pure-out': 1242054, 'image-pass': 140250, 'KM-out': 140250, 'control': 1}
+branch 1305 [21, 169, 170, 178, 188, 189] models 81312 surviving 0 counts {'branch': 18, 'oriented': 1463616, 'pure-out': 1315116, 'image-pass': 148500, 'KM-out': 148500, 'control': 1}
+branch 1307 [28, 210, 211, 220, 230, 245] models 81312 surviving 0 counts {'branch': 19, 'oriented': 1544928, 'pure-out': 1388178, 'image-pass': 156750, 'KM-out': 156750, 'control': 1}
+branch 1307 [28, 210, 212, 220, 230, 245] models 81312 surviving 0 counts {'branch': 20, 'oriented': 1626240, 'pure-out': 1461240, 'image-pass': 165000, 'KM-out': 165000, 'control': 1}
+branch 1307 [28, 211, 212, 220, 230, 245] models 81312 surviving 0 counts {'branch': 21, 'oriented': 1707552, 'pure-out': 1534302, 'image-pass': 173250, 'KM-out': 173250, 'control': 1}
+branch 1313 [35, 252, 253, 262, 272, 287] models 81312 surviving 0 counts {'branch': 22, 'oriented': 1788864, 'pure-out': 1607364, 'image-pass': 181500, 'KM-out': 181500, 'control': 1}
+branch 1313 [35, 252, 254, 262, 272, 287] models 81312 surviving 0 counts {'branch': 23, 'oriented': 1870176, 'pure-out': 1680426, 'image-pass': 189750, 'KM-out': 189750, 'control': 1}
+branch 1313 [35, 253, 254, 262, 272, 287] models 81312 surviving 0 counts {'branch': 24, 'oriented': 1951488, 'pure-out': 1753488, 'image-pass': 198000, 'KM-out': 198000, 'control': 1}
+final {'branch': 24, 'oriented': 1951488, 'pure-out': 1753488, 'image-pass': 198000, 'KM-out': 198000, 'control': 1} cache 24
