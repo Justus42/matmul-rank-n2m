@@ -1,0 +1,4 @@
+k 1 single relations 0 admissible pairs 0 min T0-f_k None
+k 2 single relations 0 admissible pairs 0 min T0-f_k None
+k 3 single relations 1344 admissible pairs 0 min T0-f_k None
+k 4 single relations 40320 admissible pairs 48 min T0-f_k 2

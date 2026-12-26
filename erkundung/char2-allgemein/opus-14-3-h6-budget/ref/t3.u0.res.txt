@@ -1,0 +1,6 @@
+RES u=0 theta=2 delta=022 register=old survive=True masks=14
+RES u=0 theta=2 delta=112 register=old survive=True masks=28
+RES u=0 theta=2 delta=121 register=old survive=True masks=28
+RES u=0 theta=2 delta=202 register=old survive=True masks=14
+RES u=0 theta=2 delta=211 register=old survive=True masks=28
+RES u=0 theta=2 delta=220 register=old survive=True masks=14
