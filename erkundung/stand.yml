@@ -370,6 +370,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: astra-sechzehner, an: "Codex", modell: "GPT-6.2 Astra, Reasoning medium", gegenstand: "F₂: Erzwingt Ersparnis eins m ≥ 16? Dritter Anlauf mit den m-unabhängigen Werkzeugen aus 14.3 (S*, Slotcode, Farbpreis, B″)", datei: "erkundung/moonshots/auftrag-astra-sechzehner.md", status: abgelegt, seit: "2026-12-26" }
   - { id: chatgpt-14-3-h4-transporter, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.3, H4 außen, die letzten acht Masken (U-Register, Farb-Koeffizienten-Transporter)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-3-h4-transporter.md", status: abgelegt, seit: "2026-12-26" }
   - { id: opus-14-3-h6-rest, an: "Claude Code", modell: "Opus 5.5, Effort high", gegenstand: "F₂: 14.3, H6 bei θ ≥ 2, Fehler in core.hpp beheben, 33 binäre Zeilen, nichtbinärer Teil", datei: "erkundung/char2-allgemein/auftrag-opus-14-3-h6-rest.md", status: abgelegt, seit: "2026-12-26" }
   - { id: antigravity-saettigungsstarre, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "F₂: Satz zur Sättigungsstarre (b_c = v_c bei κ₀ = 11) ohne Aufzählung", datei: "erkundung/char2-allgemein/auftrag-antigravity-saettigungsstarre.md", status: abgelegt, seit: "2026-12-26" }

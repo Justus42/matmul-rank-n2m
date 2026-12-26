@@ -12350,3 +12350,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2122, Antigravity-Gegenlesung von B″: trägt, mit Präzisierungen. Zwei Fehler in `core.hpp` ändern das Ergebnis auf θ ≤ 3 nicht; sie gehen an den nächsten Opus-Auftrag.
 - **Neue Aufträge:** `chatgpt-14-3-h4-transporter`, `opus-14-3-h6-rest`, `antigravity-saettigungsstarre`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundzwölfter Teil: Sechzehner-Satz an Astra
+
+- **Neuer Auftrag:** `astra-sechzehner`. Dritter Anlauf auf „Ersparnis eins erzwingt m ≥ 16“, an GPT-6.2 Astra über Codex, Reasoning medium nach Wahl von Justus.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
