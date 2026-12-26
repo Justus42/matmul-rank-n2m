@@ -1,0 +1,8 @@
+m=176 r=879 independent, 528 Brent slices, all outputs nonzero
+dim V=351 g=0 colors=[128, 126, 105] theta=8 dim V0=357
+Omega=197 u=10 a=10
+x: support dimension 4, path rank 7, N(x)=3 x r4, G(s)r4=s e1
+y: grid, N(y)=7 x r7
+contraction rank=351 equality bounds=[176, 174, 162, 113, 44, 8, 0]
+rejected: group
+rejected: contraction
