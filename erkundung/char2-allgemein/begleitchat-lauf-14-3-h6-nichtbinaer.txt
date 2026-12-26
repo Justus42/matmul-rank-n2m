@@ -1,0 +1,16 @@
+Nachlauf des Prüfers opus-14-3-h6-nichtbinaer (#2134) durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <PR-Baum>/run.sh
+Rückgabecode 0, Dauer 219 s (Referenz 247 s); alle Prüfschritte OK, drei verfälschte Gegenproben erkannt.
+Ausgabe:
+OK relation types 1 7 225
+OK point directness at k = 4 (maps 40320 min excess 2)
+OK kmc
+OK kmc.free
+OK uc1
+OK u = 0 independent of the capacity filter
+OK F-rank condition carries no exclusion
+OK falsified claim (a) detected (1912 versus 0 excluded)
+OK falsified claim (b) detected (771 versus 591 survive at u = 0)
+OK falsified claim (c) detected
+wall seconds 219
+run.sh: all checks passed

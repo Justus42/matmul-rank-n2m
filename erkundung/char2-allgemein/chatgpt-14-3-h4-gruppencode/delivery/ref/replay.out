@@ -1,0 +1,209 @@
+input/fixed-map.jsonl: OK
+input/fixed-orbit0.in: OK
+input/fixed-orbit1.in: OK
+input/in-old.jsonl: OK
+input/keptgraphs.jsonl: OK
+input/plane-rest.jsonl: OK
+input/qregister.jsonl: OK
+input/rest-branches.jsonl: OK
+rest9a.txt: OK
+branches excluded 36 remain 220 qregister 1075
+215 8 1
+241 8 1
+265 8 1
+286 8 1
+656 7 1
+656 8 10
+656 9 43
+689 7 1
+689 8 10
+689 9 43
+727 7 1
+727 8 10
+727 9 43
+757 7 1
+757 8 10
+757 9 43
+graphs 69 -> 33
+6 1852200 1707048 0 0 0 0 0 0 145152
+7 254016 233280 0 0 0 0 0 0 20736
+8 20664 19416 0 0 0 0 0 0 1248
+9 1292 1244 0 0 0 0 0 0 48
+PASS 167184
+input 167184 distinct raw E arrangements 144760 orbits 9692
+6 tested 9692 pass 9692
+7 tested 0 pass 0
+8 tested 0 pass 0
+9 tested 0 pass 0
+graph 1 pass 0
+graph 2 pass 0
+graph 17 pass 0
+graph 18 pass 0
+graph 89 pass 0
+graph 90 pass 0
+graph 105 pass 0
+graph 106 pass 0
+graph 177 pass 0
+graph 178 pass 0
+graph 193 pass 0
+graph 194 pass 0
+graph 265 pass 0
+graph 266 pass 0
+graph 281 pass 0
+graph 282 pass 0
+graph 353 pass 0
+graph 354 pass 0
+graph 369 pass 0
+graph 370 pass 0
+graph 441 pass 9692
+graph 442 pass 0
+graph 457 pass 0
+graph 458 pass 0
+graph 529 pass 0
+graph 530 pass 0
+graph 545 pass 0
+graph 546 pass 0
+graph 617 pass 0
+graph 618 pass 0
+graph 633 pass 0
+graph 634 pass 0
+graph 705 pass 9692
+graph 706 pass 0
+graph 721 pass 0
+graph 722 pass 0
+RAW 38768 upper 0
+bad 8 1212
+bad 9 4928
+bad 10 2676
+bad 11 1560
+bad 12 8636
+bad 13 13304
+bad 14 432
+bad 15 632
+bad 16 1808
+bad 17 3580
+6 tested 9692 pass 0
+7 tested 0 pass 0
+8 tested 0 pass 0
+9 tested 0 pass 0
+graph 1 pass 0
+graph 2 pass 0
+graph 17 pass 0
+graph 18 pass 0
+graph 89 pass 0
+graph 90 pass 0
+graph 105 pass 0
+graph 106 pass 0
+graph 177 pass 0
+graph 178 pass 0
+graph 193 pass 0
+graph 194 pass 0
+graph 265 pass 0
+graph 266 pass 0
+graph 281 pass 0
+graph 282 pass 0
+graph 353 pass 0
+graph 354 pass 0
+graph 369 pass 0
+graph 370 pass 0
+graph 441 pass 0
+graph 442 pass 0
+graph 457 pass 0
+graph 458 pass 0
+graph 529 pass 0
+graph 530 pass 0
+graph 545 pass 0
+graph 546 pass 0
+graph 617 pass 0
+graph 618 pass 0
+graph 633 pass 0
+graph 634 pass 0
+graph 705 pass 0
+graph 706 pass 0
+graph 721 pass 0
+graph 722 pass 0
+Independent raw groups 9692 [((9, 9), 7512), ((10, 9), 2004), ((11, 9), 170), ((12, 9), 6)]
+Independent Brent lift 10 53 68 8
+AssertionError: false T(ker E)=0 detected
+0 n=7 27 patterns pass 23 137 0 0 0 0 24 0 4
+1 n=7 27 patterns pass 23 552 161 208 0 48 158 0 4
+2 n=7 27 patterns pass 23 552 161 208 0 48 158 0 4
+3 n=7 27 patterns pass 23 137 0 0 0 0 24 0 4
+4 n=7 27 patterns pass 23 552 161 208 0 48 158 0 4
+5 n=7 27 patterns pass 23 137 0 0 0 0 24 0 4
+6 n=7 27 patterns pass 13 66 0 0 0 3 22 0 14
+7 n=7 27 patterns pass 13 66 0 0 0 3 22 0 14
+8 n=7 27 patterns pass 13 66 0 0 0 3 22 0 14
+9 n=7 27 patterns pass 13 13 0 0 0 0 0 0 14
+10 n=8 63 patterns pass 40 4191 0 11609 0 1252 3948 0 23
+11 n=8 63 patterns pass 40 4191 4200 7409 0 1252 3948 0 23
+12 n=8 63 patterns pass 40 4191 4200 7409 0 1252 3948 0 23
+13 n=8 63 patterns pass 40 16932 25800 42906 18480 10758 20064 60 23
+14 n=8 63 patterns pass 40 3606 600 1472 0 1420 1902 0 23
+models 123921
+0 66410 167072 8 14352
+1 66409 167084 8 14341
+2 66409 167084 8 14341
+3 66424 166817 0 14601
+4 66422 166342 4 15074
+5 66430 166346 0 15066
+6 66424 166817 0 14601
+7 66422 166342 4 15074
+8 66430 166346 0 15066
+10 66436 167140 0 14266
+11 66436 167140 0 14266
+12 66436 167126 0 14280
+13 66440 167120 0 14282
+14 66440 167120 0 14282
+15 66436 167142 0 14264
+16 66440 167124 0 14278
+17 66436 167142 0 14264
+18 66440 167124 0 14278
+20 66436 167146 0 14260
+21 66440 167132 0 14270
+22 66440 167126 0 14276
+23 66436 167142 0 14264
+24 66440 167128 0 14274
+25 66436 167150 0 14256
+26 66440 167126 0 14276
+28 66440 167126 0 14276
+29 66440 167132 0 14270
+30 66440 167126 0 14276
+31 66436 167142 0 14264
+32 66440 167128 0 14274
+34 66440 167112 0 14290
+35 66440 167112 0 14290
+rep-index 0 patterns 79 code 355835 code-gamma 1914614
+rep-index 1 patterns 79 code 355835 code-gamma 1914614
+rep-index 2 patterns 79 code 355835 code-gamma 1914614
+rep-index 3 patterns 79 code 355835 code-gamma 1914614
+rep-index 4 patterns 88 code 406166 code-gamma 3767471
+rep-index 5 patterns 88 code 406166 code-gamma 3767471
+rep-index 6 patterns 79 code 355835 code-gamma 1914614
+rep-index 7 patterns 88 code 406166 code-gamma 3767471
+rep-index 8 patterns 88 code 406166 code-gamma 3767471
+rep-index 9 patterns 79 code 354034 code-gamma 1908220
+rep-index 10 patterns 79 code 354034 code-gamma 1908220
+rep-index 11 patterns 79 code 354034 code-gamma 1908220
+rep-index 12 patterns 79 code 354034 code-gamma 1908220
+rep-index 13 patterns 79 code 354034 code-gamma 1908220
+rep-index 14 patterns 79 code 354034 code-gamma 1908220
+rep-index 15 patterns 79 code 354034 code-gamma 1908220
+rep-index 16 patterns 79 code 354034 code-gamma 1908220
+rep-index 17 patterns 79 code 354034 code-gamma 1908220
+rep-index 18 patterns 79 code 354034 code-gamma 1908220
+rep-index 19 patterns 79 code 354034 code-gamma 1908220
+rep-index 20 patterns 79 code 354034 code-gamma 1908220
+rep-index 21 patterns 79 code 354034 code-gamma 1908220
+rep-index 22 patterns 79 code 354034 code-gamma 1908220
+rep-index 23 patterns 79 code 354034 code-gamma 1908220
+rep-index 24 patterns 79 code 354034 code-gamma 1908220
+rep-index 25 patterns 79 code 354034 code-gamma 1908220
+rep-index 26 patterns 79 code 354034 code-gamma 1908220
+rep-index 27 patterns 79 code 354034 code-gamma 1908220
+rep-index 28 patterns 79 code 354034 code-gamma 1908220
+rep-index 29 patterns 79 code 354034 code-gamma 1908220
+rep-index 30 patterns 79 code 354034 code-gamma 1908220
+rep-index 31 patterns 79 code 354034 code-gamma 1908220
+Total 438716 5415098 3054884 356286 791552 9660
+Referenzvergleich: identisch

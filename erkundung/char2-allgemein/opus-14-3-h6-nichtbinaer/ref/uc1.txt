@@ -1,0 +1,76 @@
+u=0 theta=2 delta=022 n=1 SURV 14
+u=0 theta=2 delta=112 n=1 SURV 28
+u=0 theta=2 delta=121 n=1 SURV 28
+u=0 theta=2 delta=202 n=1 SURV 14
+u=0 theta=2 delta=211 n=1 SURV 28
+u=0 theta=2 delta=220 n=1 SURV 14
+u=1 theta=2 delta=022 n=1 SURV 108
+u=1 theta=2 delta=112 n=1 SURV 360
+u=1 theta=2 delta=121 n=1 SURV 360
+u=1 theta=2 delta=202 n=1 SURV 108
+u=1 theta=2 delta=211 n=1 SURV 360
+u=1 theta=2 delta=220 n=1 SURV 108
+u=1 theta=3 delta=122 n=1 EXCL 168
+u=1 theta=3 delta=122 n=1 SURV 828
+u=1 theta=3 delta=212 n=1 EXCL 168
+u=1 theta=3 delta=212 n=1 SURV 828
+u=1 theta=3 delta=221 n=1 EXCL 168
+u=1 theta=3 delta=221 n=1 SURV 828
+u=2 theta=2 delta=022 n=1 SURV 36
+u=2 theta=2 delta=112 n=1 SURV 168
+u=2 theta=2 delta=121 n=1 SURV 168
+u=2 theta=2 delta=202 n=1 SURV 36
+u=2 theta=2 delta=211 n=1 SURV 168
+u=2 theta=2 delta=220 n=1 SURV 36
+u=2 theta=3 delta=122 n=1 EXCL 352
+u=2 theta=3 delta=122 n=1 SURV 764
+u=2 theta=3 delta=212 n=1 EXCL 352
+u=2 theta=3 delta=212 n=1 SURV 764
+u=2 theta=3 delta=221 n=1 EXCL 352
+u=2 theta=3 delta=221 n=1 SURV 764
+u=2 theta=4 delta=222 n=1 EXCL 352
+u=2 theta=4 delta=222 n=1 SURV 1988
+pattern u=0 theta=2 dimC0=2 k=0 v=3 dimUC=5 masks=126
+pattern u=0 theta=2 dimC0=2 k=0 v=4 dimUC=2 masks=126
+pattern u=0 theta=2 dimC0=2 k=1 v=3 dimUC=4 masks=126
+pattern u=0 theta=2 dimC0=2 k=1 v=4 dimUC=1 masks=126
+pattern u=0 theta=2 dimC0=2 k=2 v=3 dimUC=3 masks=126
+pattern u=0 theta=2 dimC0=2 k=2 v=4 dimUC=0 masks=126
+pattern u=1 theta=2 dimC0=2 k=0 v=3 dimUC=5 masks=1404
+pattern u=1 theta=2 dimC0=2 k=0 v=4 dimUC=2 masks=1404
+pattern u=1 theta=2 dimC0=2 k=1 v=3 dimUC=4 masks=1404
+pattern u=1 theta=2 dimC0=2 k=1 v=4 dimUC=1 masks=1404
+pattern u=1 theta=2 dimC0=2 k=2 v=3 dimUC=3 masks=1404
+pattern u=1 theta=2 dimC0=2 k=2 v=4 dimUC=0 masks=1404
+pattern u=1 theta=2 dimC0=2 k=3 v=3 dimUC=2 masks=1404
+pattern u=1 theta=3 dimC0=2 k=0 v=3 dimUC=5 masks=2484
+pattern u=1 theta=3 dimC0=2 k=0 v=4 dimUC=2 masks=2268
+pattern u=1 theta=3 dimC0=2 k=1 v=3 dimUC=4 masks=2268
+pattern u=1 theta=3 dimC0=2 k=1 v=4 dimUC=1 masks=2268
+pattern u=1 theta=3 dimC0=2 k=2 v=3 dimUC=3 masks=2268
+pattern u=1 theta=3 dimC0=2 k=2 v=4 dimUC=0 masks=2268
+pattern u=1 theta=3 dimC0=2 k=3 v=3 dimUC=2 masks=2268
+pattern u=2 theta=2 dimC0=2 k=0 v=3 dimUC=5 masks=612
+pattern u=2 theta=2 dimC0=2 k=0 v=4 dimUC=2 masks=612
+pattern u=2 theta=2 dimC0=2 k=1 v=3 dimUC=4 masks=612
+pattern u=2 theta=2 dimC0=2 k=1 v=4 dimUC=1 masks=612
+pattern u=2 theta=2 dimC0=2 k=2 v=3 dimUC=3 masks=612
+pattern u=2 theta=2 dimC0=2 k=2 v=4 dimUC=0 masks=612
+pattern u=2 theta=2 dimC0=2 k=3 v=3 dimUC=2 masks=612
+pattern u=2 theta=2 dimC0=2 k=4 v=3 dimUC=1 masks=612
+pattern u=2 theta=3 dimC0=2 k=0 v=3 dimUC=5 masks=2292
+pattern u=2 theta=3 dimC0=2 k=0 v=4 dimUC=2 masks=2100
+pattern u=2 theta=3 dimC0=2 k=1 v=3 dimUC=4 masks=2100
+pattern u=2 theta=3 dimC0=2 k=1 v=4 dimUC=1 masks=2100
+pattern u=2 theta=3 dimC0=2 k=2 v=3 dimUC=3 masks=2100
+pattern u=2 theta=3 dimC0=2 k=2 v=4 dimUC=0 masks=2100
+pattern u=2 theta=3 dimC0=2 k=3 v=3 dimUC=2 masks=2100
+pattern u=2 theta=3 dimC0=2 k=4 v=3 dimUC=1 masks=2100
+pattern u=2 theta=4 dimC0=2 k=0 v=3 dimUC=5 masks=1988
+pattern u=2 theta=4 dimC0=2 k=0 v=4 dimUC=2 masks=1764
+pattern u=2 theta=4 dimC0=2 k=1 v=3 dimUC=4 masks=1796
+pattern u=2 theta=4 dimC0=2 k=1 v=4 dimUC=1 masks=1764
+pattern u=2 theta=4 dimC0=2 k=2 v=3 dimUC=3 masks=1764
+pattern u=2 theta=4 dimC0=2 k=2 v=4 dimUC=0 masks=1764
+pattern u=2 theta=4 dimC0=2 k=3 v=3 dimUC=2 masks=1764
+pattern u=2 theta=4 dimC0=2 k=4 v=3 dimUC=1 masks=1764
