@@ -1,0 +1,3 @@
+Hauptlauf: Rückgabecode 0.
+Zusätzlicher N1-Pilot: Rückgabecode 0.
+Unabhängige Spaltenkontrolle: Rückgabecode 0.

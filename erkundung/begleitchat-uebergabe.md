@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1018.**, der nächste der **1019.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1019.**, der nächste der **1020.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -604,3 +604,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 1017, nächster der 1018 (Zahlwort „tausendundachtzehnter“).
 - **26.12., 21:25:** Zweiter Astra-Anlauf auf den Sechzehner-Satz (high empfohlen). #2138 (Antigravity Qm) ist eingegangen, noch nicht aufgenommen.
   - LOG-Teil 1018, nächster der 1019 (Zahlwort „tausendundneunzehnter“).
+- **26.12., 21:50:** Dot H4-Achter abgelegt (48 Zweige bleiben, N₂ fällt), #2138 aufgenommen (Qm-Register, keine Zeile ganz). Neu: Dot `chatgpt-14-3-h4-asym` (vier asymmetrische Masken), Antigravity `antigravity-m15-qm-d-zwei`. Offen: Opus h6-budget, Astra sechzehner-zwei.

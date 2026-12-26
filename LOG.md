@@ -12406,3 +12406,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Neuer Auftrag:** `astra-sechzehner-zwei`. Er baut auf Opus' Vorschlägen aus der Gegenlesung auf: V1′ mit Lemma-S-Zusatz und a = d_Ω + q.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundneunzehnter Teil: H4-Achter, Qm-Register bei m = 15
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h4-achter.md` mit Prüferordner (nicht gegengelesen).
+  - Neu sind ein Präfixrang und ein Sättigungsfilter. Damit sinken die Register stark: asymmetrisch 12 980 → 4 034 Wahlen, symmetrisch 25 420 → 17 284 Code-γ-Wahlen.
+  - Das Siebenermuster N₂ ist ganz ausgeschlossen, N₁ bleibt mit CAP.
+  - Kein Zweig fällt ganz. Es bleiben 48 Zweige, alle acht Masken sind vertreten.
+  - Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h4-achter.txt`.
+- **Aufgenommen:** #2138, Antigravity `antigravity-m15-qm.md` (nicht gegengelesen).
+  - Register für alle 18 Qm-Zeilen.
+  - Die sechs Zeilen 15.10 mit D = 2 sind im Zweig h = 6, c = 4 stark verkleinert.
+  - Keine Zeile ist ganz ausgeschlossen.
+  - Der Begleitchat hat den Prüfer nachlaufen lassen.
+- **Neue Aufträge:** `chatgpt-14-3-h4-asym`, `antigravity-m15-qm-d-zwei`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

@@ -1,0 +1,178 @@
+=== 1. QM_AUDIT ===
+QM_COUNT 18 (15.9=2, 15.10=16)
+LEMMA_S f13=24 f14=26 false_f14=0
+GRIESMER_TABLE:
+  delta=10 max_kappa0=11 g(mk-delta+1,9)=14>12
+  delta=11 max_kappa0=12 g(mk-delta+1,9)=14>13
+  delta=12 max_kappa0=14 g(mk-delta+1,9)=17>15
+QM_ROWS:
+  nr= 7 15.9 (u,do,q)=(1,1,1) D=2 l0=1 B=27 eps=1 y=55 om=19 dimP0=27 dimEY=28 ey_rel=0 K0<=1 K1<=3 h<=8 c>=2 W_P0>=15 W_X=1 P=P0:0 sP=[1,2] Bm15=12 bts=2
+  nr=38 15.10 (u,do,q)=(1,2,0) D=2 l0=1 B=27 eps=1 y=55 om=19 dimP0=27 dimEY=28 ey_rel=0 K0<=0 K1<=1 h<=6 c>=4 W_P0>=15 W_X=1 P=P0:0 sP=[1,2] Bm15=12 bts=2
+  nr=45 15.10 (u,do,q)=(2,2,1) D=3 l0=1 B=26 eps=1 y=53 om=21 dimP0=26 dimEY=27 ey_rel=0 K0<=1 K1<=4 h<=9 c>=1 W_P0>=14 W_X=0 P=P0:0 sP=[1,2] Bm15=11 bts=2
+  nr=49 15.10 (u,do,q)=(3,2,2) D=4 l0=1 B=25 eps=1 y=51 om=23 dimP0=25 dimEY=26 ey_rel=0 K0<=3 K1<=7 h<=12 c>=0 W_P0>=14 W_X=0 P=P0:0 sP=[1,2] Bm15=10 bts=2
+  nr= 4 15.9 (u,do,q)=(0,1,1) D=2 l0=2 B=27 eps=2 y=56 om=18 dimP0=27 dimEY=29 ey_rel=0 K0<=0 K1<=2 h<=7 c>=3 W_P0>=15 W_X=1 P=P0:0 sP=[2,4] Bm15=12 bts=3
+  nr=30 15.10 (u,do,q)=(0,2,0) D=2 l0=2 B=27 eps=2 y=56 om=18 dimP0=27 dimEY=29 ey_rel=0 K0<=0 K1<=1 h<=6 c>=4 W_P0>=15 W_X=1 P=P0:0 sP=[2,4] Bm15=12 bts=3
+  nr=39 15.10 (u,do,q)=(1,2,1) D=3 l0=2 B=26 eps=2 y=54 om=20 dimP0=26 dimEY=28 ey_rel=0 K0<=0 K1<=3 h<=8 c>=2 W_P0>=14 W_X=0 P=P0:0 sP=[2,4] Bm15=11 bts=3
+  nr=46 15.10 (u,do,q)=(2,2,2) D=4 l0=2 B=25 eps=2 y=52 om=22 dimP0=25 dimEY=27 ey_rel=0 K0<=1 K1<=5 h<=10 c>=0 W_P0>=14 W_X=0 P=P0:0 sP=[2,4] Bm15=10 bts=3
+  nr=36 15.10 (u,do,q)=(1,1,1) D=2 l0=1 B=26 eps=3 y=55 om=19 dimP0=27 dimEY=28 ey_rel=1 K0<=0 K1<=1 h<=6 c>=4 W_P0>=15 W_X=1 P=P0:0 sP=[1,2] Bm15=11 bts=4
+  nr=43 15.10 (u,do,q)=(2,1,2) D=3 l0=1 B=25 eps=3 y=53 om=21 dimP0=26 dimEY=27 ey_rel=1 K0<=1 K1<=4 h<=9 c>=1 W_P0>=14 W_X=0 P=P0:0 sP=[1,2] Bm15=10 bts=4
+  nr=31 15.10 (u,do,q)=(0,2,1) D=3 l0=3 B=26 eps=3 y=55 om=19 dimP0=26 dimEY=29 ey_rel=0 K0<=0 K1<=3 h<=8 c>=2 W_P0>=14 W_X=0 P=P0:0 sP=[3,6] Bm15=11 bts=4
+  nr=40 15.10 (u,do,q)=(1,2,2) D=4 l0=3 B=25 eps=3 y=53 om=21 dimP0=25 dimEY=28 ey_rel=0 K0<=0 K1<=4 h<=9 c>=1 W_P0>=14 W_X=0 P=P0:0 sP=[3,6] Bm15=10 bts=4
+  nr=28 15.10 (u,do,q)=(0,1,1) D=2 l0=2 B=26 eps=4 y=56 om=18 dimP0=27 dimEY=29 ey_rel=1 K0<=0 K1<=1 h<=6 c>=4 W_P0>=15 W_X=1 P=P0:0 sP=[2,4] Bm15=11 bts=5
+  nr=37 15.10 (u,do,q)=(1,1,2) D=3 l0=2 B=25 eps=4 y=54 om=20 dimP0=26 dimEY=28 ey_rel=1 K0<=0 K1<=3 h<=8 c>=2 W_P0>=14 W_X=0 P=P0:0 sP=[2,4] Bm15=10 bts=5
+  nr=32 15.10 (u,do,q)=(0,2,2) D=4 l0=4 B=25 eps=4 y=54 om=20 dimP0=25 dimEY=29 ey_rel=0 K0<=0 K1<=4 h<=9 c>=1 W_P0>=14 W_X=0 P=P0:0 sP=[4,8] Bm15=10 bts=5
+  nr=34 15.10 (u,do,q)=(1,0,2) D=2 l0=1 B=25 eps=5 y=55 om=19 dimP0=27 dimEY=28 ey_rel=2 K0<=0 K1<=1 h<=6 c>=4 W_P0>=15 W_X=1 P=P0:0 sP=[1,2] Bm15=10 bts=6
+  nr=29 15.10 (u,do,q)=(0,1,2) D=3 l0=3 B=25 eps=5 y=55 om=19 dimP0=26 dimEY=29 ey_rel=1 K0<=0 K1<=3 h<=8 c>=2 W_P0>=14 W_X=0 P=P0:0 sP=[3,6] Bm15=10 bts=6
+  nr=26 15.10 (u,do,q)=(0,0,2) D=2 l0=2 B=25 eps=6 y=56 om=18 dimP0=27 dimEY=29 ey_rel=2 K0<=0 K1<=1 h<=6 c>=4 W_P0>=15 W_X=1 P=P0:0 sP=[2,4] Bm15=10 bts=7
+SUMMARY w_p0_full=8 d2_h6_linear=6 direct_ey=11 total_bts=70
+D2_BLOCK_TYPES:
+  nr=38 (1,2,0) B=27 eps=1: [(27, 0, 1), (26, 1, 0)]
+  nr=30 (0,2,0) B=27 eps=2: [(27, 0, 2), (26, 1, 1), (25, 2, 0)]
+  nr=36 (1,1,1) B=26 eps=3: [(26, 0, 3), (25, 1, 2), (24, 2, 1), (23, 3, 0)]
+  nr=28 (0,1,1) B=26 eps=4: [(26, 0, 4), (25, 1, 3), (24, 2, 2), (23, 3, 1), (22, 4, 0)]
+  nr=34 (1,0,2) B=25 eps=5: [(25, 0, 5), (24, 1, 4), (23, 2, 3), (22, 3, 2), (21, 4, 1), (20, 5, 0)]
+  nr=26 (0,0,2) B=25 eps=6: [(25, 0, 6), (24, 1, 5), (23, 2, 4), (22, 3, 3), (21, 4, 2), (20, 5, 1), (19, 6, 0)]
+=== COUNTERCHECK qm_audit_false_f14 (rc=7) ===
+  nr=34 (1,0,2) B=25 eps=5: [(25, 0, 5), (24, 1, 4), (23, 2, 3), (22, 3, 2), (21, 4, 1), (20, 5, 0)]
+  nr=26 (0,0,2) B=25 eps=6: [(25, 0, 6), (24, 1, 5), (23, 2, 4), (22, 3, 3), (21, 4, 2), (20, 5, 1), (19, 6, 0)]
+COUNTERCHECK_FALSE_F14 w_p0_full_changed 0
+=== 2. SATZ_D_CHECK ===
+MULTIS=[0, 0, 1, 2, 3, 4, 5] no_grp=0 orients=6 max_cross_gen=6 max_cross_eta=6
+MULTIS=[0, 0, 1, 1, 2, 3, 4, 5] orients=12 max_cross_gen=7 max_cross_eta=7
+=== COUNTERCHECK satz_d_no_group_eqs (rc=7) ===
+MULTIS=[0, 0, 1, 2, 3, 4, 5] no_grp=1 orients=6 max_cross_gen=7 max_cross_eta=7
+COUNTERCHECK_NO_GRP_EQS max_cross_gen=7
+=== 3. COMPILE_QM_LINEAR6 ===
+=== 4. QM_LINEAR6_FULL_B25 ===
+c=4 moving=2 Qspaces=1395 orbits=11 minB=25 mode=0
+U1_SURV 28 3 32 1024 65536 | pl=2 u1=1 r1=1 kosz=7
+U1_SURV 27 3 96 1024 65536 | pl=2 u1=1 r1=1 kosz=3
+U1_SURV 27 3 4192 1024 65536 | pl=2 u1=1 r1=1 kosz=3
+U1_SURV 27 3 4128 1024 65536 | pl=2 u1=1 r1=1 kosz=3
+U1_SURV 27 3 8288 1024 65536 | pl=2 u1=1 r1=1 kosz=3
+STATS mode=0 minB=25 Q=1395 orb=11 T=573163 inj=573162 B=5301 det=4530 univ45=3015 om0=0 pure45=0 u0=404 u0_kosz=266 u1=127
+BY_B_B 25:4336 26:814 27:121 28:30
+BY_B_DET 25:3669 26:721 27:111 28:29
+BY_B_UNIV 25:2377 26:523 27:86 28:29
+BY_B_U0 25:290 26:32 27:53 28:29
+BY_B_U1 25:110 26:12 27:4 28:1
+HIST_UNIV 37:56 38:42 39:9 40:1 41:449 42:259 43:355 44:344 45:3015
+=== 5. QM_LINEAR6_NR38_U1_PAIRS ===
+c=4 moving=2 Qspaces=1395 orbits=11 minB=27 mode=5
+U1_PAIR 28 3 32 1024 65536 n=2 u0=4 u1=4
+U1_PAIR 28 3 32 1024 65536 n=4 u0=2 u1=2
+U1_PAIR 28 3 32 1024 65536 n=6 u0=2 u1=2
+U1_SURV 28 3 32 1024 65536 | pl=2 u1=3 r1=1 kosz=7
+U1_PAIR 27 3 96 1024 65536 n=4 u0=2 u1=0
+U1_PAIR 27 3 96 1024 65536 n=4 u0=2 u1=2
+U1_PAIR 27 3 96 1024 65536 n=6 u0=2 u1=0
+U1_PAIR 27 3 96 1024 65536 n=6 u0=2 u1=2
+U1_SURV 27 3 96 1024 65536 | pl=2 u1=4 r1=1 kosz=3
+U1_PAIR 27 3 4192 1024 65536 n=2 u0=4 u1=0
+U1_PAIR 27 3 4192 1024 65536 n=2 u0=4 u1=4
+U1_PAIR 27 3 4192 1024 65536 n=4 u0=2 u1=0
+U1_PAIR 27 3 4192 1024 65536 n=4 u0=2 u1=2
+U1_SURV 27 3 4192 1024 65536 | pl=2 u1=4 r1=1 kosz=3
+U1_PAIR 27 3 4128 1024 65536 n=2 u0=4 u1=0
+U1_PAIR 27 3 4128 1024 65536 n=2 u0=4 u1=4
+U1_PAIR 27 3 4128 1024 65536 n=6 u0=2 u1=0
+U1_PAIR 27 3 4128 1024 65536 n=6 u0=2 u1=2
+U1_SURV 27 3 4128 1024 65536 | pl=2 u1=4 r1=1 kosz=3
+U1_PAIR 27 3 8288 1024 65536 n=2 u0=4 u1=0
+U1_PAIR 27 3 8288 1024 65536 n=2 u0=4 u1=4
+U1_PAIR 27 3 8288 1024 65536 n=4 u0=2 u1=0
+U1_PAIR 27 3 8288 1024 65536 n=4 u0=2 u1=2
+U1_PAIR 27 3 8288 1024 65536 n=6 u0=2 u1=0
+U1_PAIR 27 3 8288 1024 65536 n=6 u0=2 u1=2
+U1_SURV 27 3 8288 1024 65536 | pl=2 u1=6 r1=1 kosz=3
+STATS mode=5 minB=27 Q=1395 orb=11 T=573163 inj=573162 B=151 det=140 univ45=115 om0=0 pure45=0 u0=82 u0_kosz=57 u1=5
+BY_B_B 27:121 28:30
+BY_B_DET 27:111 28:29
+BY_B_UNIV 27:86 28:29
+BY_B_U0 27:53 28:29
+BY_B_U1 27:4 28:1
+HIST_UNIV 41:21 43:1 44:3 45:115
+=== 6. QM_LINEAR6_GL2_CHECK ===
+c=4 moving=2 Qspaces=1395 orbits=11 minB=27 mode=4
+GL2_CHECK orbit0 checked=9 OK
+=== 7. QM_LINEAR6_COUNTERCHECKS_B27 ===
+c=4 moving=2 Qspaces=1395 orbits=11 minB=27 mode=1
+STATS mode=1 minB=27 Q=1395 orb=11 T=573163 inj=573162 B=151 det=151 univ45=115 om0=0 pure45=0 u0=82 u0_kosz=57 u1=5
+BY_B_B 27:121 28:30
+BY_B_DET 27:121 28:30
+BY_B_UNIV 27:86 28:29
+BY_B_U0 27:53 28:29
+BY_B_U1 27:4 28:1
+HIST_UNIV 40:1 41:23 42:5 43:4 44:3 45:115
+c=4 moving=2 Qspaces=1395 orbits=11 minB=27 mode=2
+STATS mode=2 minB=27 Q=1395 orb=11 T=573163 inj=573162 B=151 det=140 univ45=0 om0=0 pure45=0 u0=0 u0_kosz=0 u1=0
+BY_B_B 27:121 28:30
+BY_B_DET 27:111 28:29
+BY_B_UNIV
+BY_B_U0
+BY_B_U1
+HIST_UNIV 27:111 28:29
+c=4 moving=2 Qspaces=1395 orbits=11 minB=27 mode=3
+STATS mode=3 minB=27 Q=1395 orb=11 T=573163 inj=573162 B=151 det=140 univ45=115 om0=0 pure45=0 u0=82 u0_kosz=57 u1=82
+BY_B_B 27:121 28:30
+BY_B_DET 27:111 28:29
+BY_B_UNIV 27:86 28:29
+BY_B_U0 27:53 28:29
+BY_B_U1 27:53 28:29
+HIST_UNIV 41:21 43:1 44:3 45:115
+=== 8. QM_VERIFY_INDEPENDENT ===
+XI0_FORMULA_OK tables=5
+VERIFY_U1_PASS B*=28 T=(32, 1024, 65536) u1_pairs=3
+VERIFY_U1_PASS B*=27 T=(96, 1024, 65536) u1_pairs=4
+VERIFY_U1_PASS B*=27 T=(4192, 1024, 65536) u1_pairs=4
+VERIFY_U1_PASS B*=27 T=(4128, 1024, 65536) u1_pairs=4
+VERIFY_U1_PASS B*=27 T=(8288, 1024, 65536) u1_pairs=6
+VERIFY_U1_FAIL_SAMPLE B*=27 T=(16, 1153, 65536) univ=45 u1_ok=0
+VERIFY_U1_FAIL_SAMPLE B*=27 T=(16, 1153, 65665) univ=45 u1_ok=0
+VERIFY_U1_FAIL_SAMPLE B*=27 T=(16529, 1024, 65536) univ=45 u1_ok=0
+VERIFY_U1_FAIL_SAMPLE B*=27 T=(17, 5378, 65858) univ=45 u1_ok=0
+VERIFY_U1_FAIL_SAMPLE B*=27 T=(48, 2048, 65536) univ=45 u1_ok=0
+VERIFY_U0_PLANES pass_mask=64 fail_mask=0
+=== COUNTERCHECK qm_verify_false_u1_relax (rc=7) ===
+VERIFY_U1_FAIL_SAMPLE B*=27 T=(48, 2048, 65536) univ=45 u1_ok=0
+VERIFY_U0_PLANES pass_mask=64 fail_mask=0
+COUNTERCHECK_U1_RELAX_Y done
+=== 9. QM_U1_R4_GAMMA ===
+B*=28 T=(32, 1024, 65536) (n,u0,u1)=(2,4,4) o0=100 gam=99 w0=27 y0=112 yn=2 y0tau=28 Dmax=30 S0=16 single=47 triple=48
+B*=28 T=(32, 1024, 65536) (n,u0,u1)=(4,2,2) o0=100 gam=99 w0=27 y0=112 yn=2 y0tau=28 Dmax=30 S0=16 single=47 triple=48
+B*=28 T=(32, 1024, 65536) (n,u0,u1)=(6,2,2) o0=100 gam=99 w0=27 y0=112 yn=2 y0tau=28 Dmax=30 S0=16 single=47 triple=48
+B*=27 T=(96, 1024, 65536) (n,u0,u1)=(4,2,0) o0=93 gam=92 w0=21 y0=108 yn=4 y0tau=27 Dmax=27 S0=15 single=43 triple=44
+B*=27 T=(96, 1024, 65536) (n,u0,u1)=(4,2,2) o0=95 gam=94 w0=23 y0=108 yn=4 y0tau=27 Dmax=29 S0=15 single=45 triple=46
+B*=27 T=(96, 1024, 65536) (n,u0,u1)=(6,2,0) o0=93 gam=92 w0=21 y0=108 yn=4 y0tau=27 Dmax=27 S0=15 single=43 triple=44
+B*=27 T=(96, 1024, 65536) (n,u0,u1)=(6,2,2) o0=95 gam=94 w0=23 y0=108 yn=4 y0tau=27 Dmax=29 S0=15 single=45 triple=46
+B*=27 T=(4192, 1024, 65536) (n,u0,u1)=(2,4,0) o0=93 gam=92 w0=21 y0=108 yn=4 y0tau=27 Dmax=27 S0=15 single=43 triple=44
+B*=27 T=(4192, 1024, 65536) (n,u0,u1)=(2,4,4) o0=95 gam=94 w0=23 y0=108 yn=4 y0tau=27 Dmax=29 S0=15 single=45 triple=46
+B*=27 T=(4192, 1024, 65536) (n,u0,u1)=(4,2,0) o0=93 gam=92 w0=21 y0=108 yn=4 y0tau=27 Dmax=27 S0=15 single=43 triple=44
+B*=27 T=(4192, 1024, 65536) (n,u0,u1)=(4,2,2) o0=95 gam=94 w0=23 y0=108 yn=4 y0tau=27 Dmax=29 S0=15 single=45 triple=46
+B*=27 T=(4128, 1024, 65536) (n,u0,u1)=(2,4,0) o0=93 gam=92 w0=21 y0=108 yn=4 y0tau=27 Dmax=27 S0=15 single=43 triple=44
+B*=27 T=(4128, 1024, 65536) (n,u0,u1)=(2,4,4) o0=95 gam=94 w0=23 y0=108 yn=4 y0tau=27 Dmax=29 S0=15 single=45 triple=46
+B*=27 T=(4128, 1024, 65536) (n,u0,u1)=(6,2,0) o0=93 gam=92 w0=21 y0=108 yn=4 y0tau=27 Dmax=27 S0=15 single=43 triple=44
+B*=27 T=(4128, 1024, 65536) (n,u0,u1)=(6,2,2) o0=95 gam=94 w0=23 y0=108 yn=4 y0tau=27 Dmax=29 S0=15 single=45 triple=46
+B*=27 T=(8288, 1024, 65536) (n,u0,u1)=(2,4,0) o0=92 gam=91 w0=19 y0=108 yn=4 y0tau=27 Dmax=28 S0=15 single=44 triple=45
+B*=27 T=(8288, 1024, 65536) (n,u0,u1)=(2,4,4) o0=92 gam=91 w0=21 y0=108 yn=4 y0tau=27 Dmax=30 S0=15 single=46 triple=47
+B*=27 T=(8288, 1024, 65536) (n,u0,u1)=(4,2,0) o0=92 gam=91 w0=19 y0=108 yn=4 y0tau=27 Dmax=28 S0=15 single=44 triple=45
+B*=27 T=(8288, 1024, 65536) (n,u0,u1)=(4,2,2) o0=92 gam=91 w0=21 y0=108 yn=4 y0tau=27 Dmax=30 S0=15 single=46 triple=47
+B*=27 T=(8288, 1024, 65536) (n,u0,u1)=(6,2,0) o0=92 gam=91 w0=19 y0=108 yn=4 y0tau=27 Dmax=28 S0=15 single=44 triple=45
+B*=27 T=(8288, 1024, 65536) (n,u0,u1)=(6,2,2) o0=92 gam=91 w0=21 y0=108 yn=4 y0tau=27 Dmax=30 S0=15 single=46 triple=47
+SUMMARY thr=45 total=21 kill_single=9 kill_triple=6
+=== COUNTERCHECK qm_u1_r4_false_44 (rc=7) ===
+B*=27 T=(8288, 1024, 65536) (n,u0,u1)=(6,2,2) o0=92 gam=91 w0=21 y0=108 yn=4 y0tau=27 Dmax=30 S0=15 single=46 triple=47
+SUMMARY thr=44 total=21 kill_single=6 kill_triple=0
+COUNTERCHECK_FALSE_R4_44 OK
+=== 10. QM_CONST_PENCIL_B27 ===
+MIN_B=27 MAX_SUM=8 raw_tuples=63837
+ORBITS=174
+BY_B_MODELS={27: 3257, 28: 105}
+BY_B_POLAR_OK={27: 3006, 28: 78}
+BY_B_NORM15_OK={27: 2916, 28: 73}
+SQ_RANKS_B27={}
+STATS={'b27_norm15_13': 2, 'b27_norm15_14': 88, 'b27_norm17_15': 12, 'b27_norm17_16': 180, 'b27_norm17_17': 2724, 'b27_polar_1': 3, 'b27_polar_2': 248, 'b28_norm15_14': 5, 'b28_norm17_16': 12, 'b28_norm17_17': 61, 'b28_polar_1': 4, 'b28_polar_2': 23, 'invalid_quot': 31}
+=== COUNTERCHECK qm_const_pencil_false_polar2 (rc=7) ===
+SQ_RANKS_B27={}
+STATS={'b27_norm15_12': 7, 'b27_norm15_13': 3, 'b27_norm15_14': 164, 'b27_norm17_15': 107, 'b27_norm17_16': 249, 'b27_norm17_17': 2724, 'b27_polar_1': 3, 'b28_norm15_13': 3, 'b28_norm15_14': 14, 'b28_norm17_15': 9, 'b28_norm17_16': 14, 'b28_norm17_17': 61, 'b28_polar_1': 4, 'invalid_quot': 31}
+COUNTERCHECK_FALSE_POLAR2 b28_polar=101 b27_polar=3254
