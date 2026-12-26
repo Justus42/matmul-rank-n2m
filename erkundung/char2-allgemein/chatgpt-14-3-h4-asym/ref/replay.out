@@ -1,0 +1,20 @@
+asym-code-rest.txt: OK
+asym-rest-new.txt: OK
+asym-slots.txt: OK
+asymforced.txt: OK
+fixed-map.jsonl: OK
+rest-branches-new.jsonl: OK
+rest-keptgraphs-new.jsonl: OK
+rest-qregister-new.jsonl: OK
+smallkeys.txt: OK
+smallplus.out: OK
+transport input checks 4034 rank L=3; all words annihilate alpha
+row equivalence certificates 4034 representatives 830
+exhausted rows 830 visits 871644 leaves 0 CAP 0
+graph exclusions [(793, 1556), (794, 897), (809, 897), (810, 684)]
+masks removed [215, 241, 265, 286] branches 48 -> 44 graphs [890, 898, 904, 907, 908, 909] quotients 1036 -> 1029
+nonzero diagonal transporter control: OK
+column replay {0: 96, 1: 64} strata 20
+quotient checks 2280 witness ((1, 2), (1, 4), (2, 4)) 14
+GL3 independent checks 168
+Referenzen identisch; beide 830er-Baeume vollstaendig negativ.

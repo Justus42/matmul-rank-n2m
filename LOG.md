@@ -12421,3 +12421,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Der Begleitchat hat den Prüfer nachlaufen lassen.
 - **Neue Aufträge:** `chatgpt-14-3-h4-asym`, `antigravity-m15-qm-d-zwei`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundzwanzigster Teil: asymmetrische H4-Masken, H6-Budget, zweiter Sechzehner-Anlauf
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h4-asym.md` mit Prüferordner (nicht gegengelesen).
+  - Die vier asymmetrischen Masken 215, 241, 265 und 286 sind ausgeschlossen.
+  - Werkzeug: der Farbtransporter T_in auf X₀ und die Verschärfung (D) des zweiten Slots.
+  - Es bleiben 44 Zweige in den vier symmetrischen Masken.
+  - Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h4-asym.txt`.
+- **Aufgenommen:**
+  - #2140, Opus `opus-14-3-h6-budget.md` (nicht gegengelesen): Lemma A und Lemma B. Die Budgetzeilen sind mit dem Maskenregister verbunden. Muster und einzelne Masken fallen, aber keine ganze Lage. Der Begleitchat hat den Prüfer ohne die vollen Läufe (FULL) nachlaufen lassen.
+  - #2142, Astra `astra-sechzehner-zwei.md` (nicht gegengelesen): Ein Zeuge bei m = 176 widerlegt V1′, V1 und V2 auch mit Lemma S und positiver Ersparnis. Dazu kommen Teilschranken für kleines a. Der Sechzehner-Satz bleibt offen. Der Begleitchat hat den Prüfer nachlaufen lassen.
+- **Neue Aufträge:** `chatgpt-14-3-h4-sym`, `opus-14-3-h6-saettigt`, `opus-gegenlesung-sechzehner-zwei`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

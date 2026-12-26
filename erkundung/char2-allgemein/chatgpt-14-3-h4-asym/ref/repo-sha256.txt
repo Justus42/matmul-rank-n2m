@@ -1,0 +1,14 @@
+fdcf9452cfe1455b3f5e701d482f4e88aa1308ef4bb3d998775eef69eba8d851  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/input/asym-code-rest.txt
+99269426ae79d591b1b93d612c27213fcf622065f02f1fc44435df75a908db3d  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/input/asym-slots.txt
+8b4ab07a398f674561b46d5c1c044117038b5cd82599ecae0498274d7da85ea2  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/input/asymforced.txt
+f17e5ea2c1ca8efa3db9dc44b5f000fa5d03aaa79c19b9b8a90744633ba7188b  erkundung/char2-allgemein/auftrag-chatgpt-14-3-h4-asym.md
+6d6cc44122291f8e4a0cd5f1406607f35ad8f45df16a823111810c3f3f8a9726  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/ref/asym-rest-new.txt
+ce3f7d654b9301b35a4cb2f8770080cfd732ccc4fd603d03f07cf58ca0e92a69  erkundung/char2-allgemein/chatgpt-14-3-h4-achter.md
+6ca252adb00bf0c06d1f726bcde033416364bb33cdf135f6d4d5648db39647b0  erkundung/char2-allgemein/chatgpt-14-3-h4-klebung.md
+368b8a1831dc802143023106470dadcc0193794ddb163b00c09edc8d7ff4d34e  erkundung/char2-allgemein/chatgpt-14-3-h4-transporter.md
+64e88c4481b92be77070c4ce1e04ed0cd097d66b687983b90318c0b734b07340  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/input/fixed-map.jsonl
+91bbca3ce1565e3404081911b015b26609c23c0d131dbfd7c0bfa879b4f9070d  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/ref/rest-branches-new.jsonl
+f530f57a76c763844fab4e2da5de759b480e0bf2c14bff24dcc21e1cae30e8b1  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/ref/rest-keptgraphs-new.jsonl
+1908d2abb821c68137e2e758c975d0bc62cf6ac4ed5c10cedb7e7f84afd7e7a8  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/ref/rest-qregister-new.jsonl
+6f2685a55668483360c1977a567da74f74f1179ce20f72efdbac778f2e8ea453  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/input/smallkeys.txt
+21d54d077dbcdbff1b1b9752e22f7dc84f883acaa4ca5dc3e552f4b7f3a4b30f  erkundung/char2-allgemein/chatgpt-14-3-h4-achter/input/smallplus.out

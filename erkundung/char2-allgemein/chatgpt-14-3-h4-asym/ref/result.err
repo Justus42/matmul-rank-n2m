@@ -1,0 +1,36 @@
+progress 25 rows 25 0 0 visits 1075 scalar 6279 0 8211 sym 7161
+progress 50 rows 50 0 0 visits 2150 scalar 8484 0 11886 sym 9786
+progress 75 rows 75 0 0 visits 3225 scalar 8484 0 15561 sym 12411
+progress 100 rows 100 0 0 visits 20626 scalar 56140 2690 475102 sym 228536
+progress 125 rows 125 0 0 visits 25475 scalar 57652 2690 537842 sym 266350
+progress 150 rows 150 0 0 visits 49492 scalar 58312 2786 615696 sym 319256
+progress 175 rows 175 0 0 visits 77140 scalar 103158 8093 873928 sym 486203
+progress 200 rows 200 0 0 visits 81208 scalar 108724 8860 908874 sym 514450
+progress 225 rows 225 0 0 visits 84841 scalar 108724 8860 912294 sym 515792
+progress 250 rows 250 0 0 visits 85916 scalar 108724 8860 915969 sym 518417
+progress 275 rows 275 0 0 visits 86991 scalar 108724 8860 919644 sym 521042
+progress 300 rows 300 0 0 visits 88066 scalar 108724 8860 923319 sym 523667
+progress 325 rows 325 0 0 visits 89141 scalar 108724 8860 926994 sym 526292
+progress 350 rows 350 0 0 visits 90216 scalar 108724 8860 930669 sym 528917
+progress 375 rows 375 0 0 visits 91291 scalar 108724 8860 934344 sym 531542
+progress 400 rows 400 0 0 visits 92366 scalar 108724 8860 938019 sym 534167
+progress 425 rows 425 0 0 visits 93441 scalar 108724 8860 941694 sym 536792
+progress 450 rows 450 0 0 visits 94516 scalar 108724 8860 945369 sym 539417
+progress 475 rows 475 0 0 visits 95591 scalar 108724 8860 949044 sym 542042
+progress 500 rows 500 0 0 visits 96666 scalar 108724 8860 952719 sym 544667
+progress 525 rows 525 0 0 visits 97741 scalar 108724 8860 956394 sym 547292
+progress 550 rows 550 0 0 visits 98816 scalar 108724 8860 960069 sym 549917
+progress 575 rows 575 0 0 visits 99891 scalar 108724 8860 963744 sym 552542
+progress 600 rows 600 0 0 visits 108790 scalar 109674 8884 984930 sym 564734
+progress 625 rows 625 0 0 visits 176195 scalar 126524 9326 1031204 sym 584003
+progress 650 rows 650 0 0 visits 200744 scalar 129915 9371 1048892 sym 584810
+progress 675 rows 675 0 0 visits 241246 scalar 144627 11361 1240397 sym 594035
+progress 700 rows 700 0 0 visits 311872 scalar 156141 12721 1420558 sym 655296
+progress 725 rows 725 0 0 visits 464807 scalar 196466 19433 1692280 sym 716082
+progress 750 rows 750 0 0 visits 566284 scalar 198914 19755 1832272 sym 765265
+progress 775 rows 775 0 0 visits 707271 scalar 198914 19755 2084338 sym 783941
+progress 800 rows 800 0 0 visits 860156 scalar 198914 19755 2414246 sym 864229
+progress 825 rows 825 0 0 visits 870995 scalar 198914 19755 2433188 sym 867013
+scalar-final 198914 19755 14 rejected 2433512 symmetry 867043
+kernel-target 0 0 0 0 0 0 0 0 eta-target 0 0 0 0 0 0 0 0
+rows 830 0 0 visits 871644 leaves 0 relaxed 0 image 0 rawlocal 0 rawsys 0 rawupper 0 erfail 0 exfail 0 mrfail 0 k4fail 0 prefixE 0 prefixK 15378 slotempty 0 slotcand 0 prefixbad 84 rawcap 0
