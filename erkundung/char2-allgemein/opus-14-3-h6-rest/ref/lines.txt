@@ -1,0 +1,4 @@
+dim S 6
+nonzero elements of S 63 max |R(X)| 3 shapes [(0, 'empty'), (1, 'point'), (3, 'line')]
+r 1 dim P_r 3
+P_r and P_t (r != t) share exactly one nonzero element (the sum over the line through r, t)

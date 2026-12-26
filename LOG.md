@@ -12368,3 +12368,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Neuer Auftrag:** `opus-gegenlesung-starre-astra`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundfünfzehnter Teil: H4-Transporter, binäres H6 abgeschlossen, Gegenlesung Sättigungsstarre und Astra
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h4-transporter.md` mit Prüferordner (nicht gegengelesen). Die Bildlage U ist für alle acht H4-Masken festgelegt, die Masken selbst fallen noch nicht. Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h4-transporter.txt`.
+- **Aufgenommen:**
+  - #2130, Opus `opus-14-3-h6-rest.md`: Beide Fehler in `core.hpp` sind behoben. Mit dem neuen Lemma R fallen alle 33 binären Restzeilen, der binäre Teil von H6 bei θ ≥ 2 ist damit leer. Im nichtbinären Teil gibt es keinen Ausschluss. Der Begleitchat hat den Prüfer nachlaufen lassen.
+  - #2131, Opus-Gegenlesung von Sättigungsstarre und Astra:
+    - Der Hauptsatz der Sättigungsstarre trägt.
+    - Die beiden Modelle bei g = 10 haben eine Lücke: Sie verletzen Lemma S.
+    - Astras Zeuge ist gültig. Er widerlegt V1′, V1 und V2 in der wörtlichen Allgemeinheit, sagt aber nichts über positive Ersparnis.
+- **Neue Aufträge:** `chatgpt-14-3-h4-gruppencode`, `opus-14-3-h6-nichtbinaer`, `antigravity-gegenlesung-lemma-r`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

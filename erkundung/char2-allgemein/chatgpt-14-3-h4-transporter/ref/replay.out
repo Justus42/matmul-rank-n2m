@@ -1,0 +1,57 @@
+in-old.jsonl: OK
+raw-reps.jsonl: OK
+raw.in: OK
+rest-branches.jsonl: OK
+rest.jsonl: OK
+U total 1332851 hist [('Brent', 107053), ('active', 851739), ('normalprice', 180320), ('normalspan', 119674), ('pass', 39), ('pureprice', 15208), ('purewidth', 58818)]
+slot counts {'input_explicit': 396, 'after_explicit': 317}
+0 215 9 in 1 out 1
+1 215 9 in 1 out 1
+2 215 9 in 1 out 1
+3 215 9 in 1 out 1
+4 215 9 in 1 out 1
+5 215 9 in 1 out 1
+6 215 9 in 1 out 1
+7 215 9 in 1 out 1
+8 215 9 in 1 out 1
+9 215 8 in 30 out 7
+10 656 9 in 1 out 1
+11 656 9 in 1 out 1
+12 656 9 in 1 out 1
+13 656 9 in 1 out 1
+14 656 9 in 1 out 1
+15 656 9 in 1 out 1
+16 656 9 in 1 out 1
+17 656 9 in 1 out 1
+18 656 9 in 1 out 1
+19 656 8 in 45 out 22
+20 656 9 in 1 out 1
+21 656 9 in 1 out 1
+22 656 9 in 1 out 1
+23 656 9 in 1 out 1
+24 656 9 in 1 out 1
+25 656 9 in 1 out 1
+26 656 9 in 1 out 1
+27 656 8 in 45 out 22
+28 656 9 in 1 out 1
+29 656 9 in 1 out 1
+30 656 9 in 1 out 1
+31 656 9 in 1 out 1
+32 656 9 in 1 out 1
+33 656 8 in 45 out 22
+34 656 9 in 1 out 1
+35 656 9 in 1 out 1
+36 656 8 in 45 out 22
+37 656 8 in 45 out 22
+38 656 7 in 31 out 8
+counts [((7, 30, 7), 1), ((8, 1, 1), 5), ((8, 30, 7), 1), ((8, 44, 21), 5), ((9, 1, 1), 32)]
+singles [17]
+duos 24
+cliques 72 Counter({2: 24, 3: 23, 1: 21, 4: 3, 0: 1})
+prelim 34645 survivors 928 hist [(3, 164), (4, 764)]
+orbit fixed {True: 69, False: 840}
+independent point fibres: all 7 points and 42 ordered pairs, M dimension 4
+independent scalar quotient 0: exact span 8 native mask 27
+negative eta/slot test: slot-free quotient rejected
+Transporter LIMIT 69
+Referenzvergleich: identisch

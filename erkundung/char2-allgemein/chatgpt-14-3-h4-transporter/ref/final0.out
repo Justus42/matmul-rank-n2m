@@ -1,0 +1,34 @@
+2 LIMIT 2501 Tmemo=2358 Tupper=4 f1=30 local=55 native=24 pure=105 trans=109
+18 LIMIT 2501 Tdomain=36 Tmemo=1208 Torbit=64 Tupper=111 f1=19 inactupper=57 iupper=28 local=868 native=137 pure=1484 trans=1273
+90 LIMIT 2501 Tmemo=888 Torbit=1023 Tupper=4 f1=30 iupper=433 local=56 native=21 pure=108 trans=104
+106 LIMIT 2501 Tdomain=20 Tmemo=257 Torbit=667 Tupper=15 f1=9 iupper=372 local=77 native=19 pure=182 trans=157
+178 LIMIT 2501 Tmemo=2473 Tupper=1 f1=5 local=58 native=6 pure=125 trans=50
+194 LIMIT 2501 Tdomain=21 Tmemo=370 Torbit=398 Tupper=31 f1=9 iupper=446 local=77 native=19 pure=158 trans=175
+266 LIMIT 2501 Tmemo=888 Torbit=1023 Tupper=4 f1=22 iupper=433 local=61 native=10 pure=131 trans=106
+282 LIMIT 2501 Tmemo=19 Torbit=399 Tupper=5 f1=9 iupper=753 local=70 native=6 pure=194 trans=139
+354 LIMIT 2501 Torbit=1816 f1=22 iupper=596 local=64 native=14 pure=95 trans=69
+370 LIMIT 2501 Tdomain=8 Tmemo=22 Torbit=1936 Tupper=2 f1=7 iupper=176 local=91 native=10 pure=137 trans=104
+442 LIMIT 2501 Tmemo=2358 Tupper=4 f1=20 local=71 native=14 pure=113 trans=97
+458 LIMIT 2501 Tmemo=310 Torbit=1861 Tupper=2 f1=7 iupper=125 local=86 native=10 pure=133 trans=107
+530 LIMIT 2501 Torbit=1161 f1=25 iupper=1117 local=59 native=20 pure=115 trans=97
+546 LIMIT 2501 Tdomain=21 Tmemo=263 Torbit=657 Tupper=17 f1=9 iupper=358 local=83 native=19 pure=163 trans=168
+618 LIMIT 2501 Tmemo=888 Torbit=1023 Tupper=4 f1=19 iupper=433 local=69 native=20 pure=118 trans=97
+634 LIMIT 2501 Tdomain=29 Tmemo=655 Torbit=918 Tupper=65 f1=28 inactupper=60 iupper=78 local=1148 native=53 pure=546 trans=1221
+706 LIMIT 2501 Tmemo=888 Torbit=1023 Tupper=4 f1=19 iupper=433 local=69 native=20 pure=118 trans=97
+722 LIMIT 2501 Tdomain=29 Tmemo=918 Torbit=782 Tupper=66 f1=30 inactupper=60 iupper=28 local=1144 native=53 pure=540 trans=1232
+794 LIMIT 15 Dslot=5 f1=19 local=202 native=59 pure=99 trans=24
+810 LIMIT 15 Dslot=17 f1=14 local=199 native=60 pure=107 trans=17
+882 LIMIT 2501 Tdomain=4 Torbit=1992 f1=15 iupper=397 local=55 pure=155 trans=82
+884 LIMIT 2501 Tdomain=29 Torbit=1438 f1=24 iupper=408 local=53 pure=136 trans=93
+886 LIMIT 2501 Tdomain=4 Tmemo=526 Torbit=1320 Tupper=2 f1=15 iupper=537 local=53 pure=150 trans=92
+888 LIMIT 2501 Tdomain=4 Tmemo=15 Torbit=2227 Tupper=1 f1=17 iupper=161 local=52 pure=154 trans=93
+890 LIMIT 15 f1=34 local=138 pure=180 trans=31
+892 LIMIT 2501 Tdomain=4 Tmemo=2333 Tupper=2 f1=28 local=58 pure=101 trans=112
+894 LIMIT 2501 Tdomain=4 Tmemo=2333 Tupper=2 f1=17 local=60 pure=105 trans=121
+896 LIMIT 2501 Tdomain=4 Tmemo=15 Torbit=2220 Tupper=1 f1=19 iupper=167 local=59 pure=112 trans=120
+898 LIMIT 15 f1=42 local=139 pure=152 trans=33
+900 LIMIT 2501 Tdomain=4 Torbit=1992 f1=7 iupper=397 local=74 pure=113 trans=100
+902 LIMIT 2501 Tdomain=4 Tmemo=2333 Tupper=2 f1=17 local=55 pure=130 trans=108
+904 LIMIT 15 f1=49 local=112 pure=181 trans=78
+906 LIMIT 2501 Torbit=2349 f1=5 iupper=86 local=90 pure=115 trans=70
+908 LIMIT 15 f1=43 local=147 pure=136 trans=41
