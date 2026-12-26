@@ -1,0 +1,12 @@
+Nachlauf des Prüferordners chatgpt-14-3-h4-achter durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+Vorab: keine symbolischen Links, keine CLAUDE.md im ZIP. Alle Eingaberegister unter input/ sind bytegleich mit Dateien auf main (Klebungsordner; previous-qregister.jsonl = chatgpt-14-3-h4-klebung/input/rest-qregister.jsonl).
+Rückgabecode 0, Dauer 993 s.
+Letzte Ausgabezeilen:
+lost shapes []
+qregister 1036 -> 1036 rows removed 0 eta models removed 0 unmapped kept 0
+branches 48 -> 48 graphs [793, 794, 809, 810, 890, 898, 904, 907, 908, 909]
+mask counts [((215, 8), 1), ((241, 8), 1), ((265, 8), 1), ((286, 8), 1), ((656, 7), 1), ((656, 8), 10), ((689, 7), 1), ((689, 8), 10), ((727, 7), 1), ((727, 8), 10), ((757, 7), 1), ((757, 8), 10)]
+asym graph/slot [((793, 0), 78), ((793, 1), 78), ((793, 2), 84), ((793, 3), 186), ((793, 4), 186), ((793, 5), 186), ((793, 6), 292), ((793, 7), 292), ((793, 8), 174), ((794, 0), 76), ((794, 1), 160), ((794, 2), 132), ((794, 3), 76), ((794, 4), 76), ((794, 5), 76), ((794, 6), 76), ((794, 7), 135), ((794, 8), 90), ((809, 0), 160), ((809, 1), 76), ((809, 2), 132), ((809, 3), 76), ((809, 4), 76), ((809, 5), 76), ((809, 6), 135), ((809, 7), 76), ((809, 8), 90), ((810, 0), 76), ((810, 1), 76), ((810, 2), 76), ((810, 3), 76), ((810, 4), 76), ((810, 5), 76), ((810, 6), 76), ((810, 7), 76), ((810, 8), 76)]
+Referenzvergleich: identisch
+Den Zusatzlauf run-n1.sh hat der Begleitchat nicht nachlaufen lassen.

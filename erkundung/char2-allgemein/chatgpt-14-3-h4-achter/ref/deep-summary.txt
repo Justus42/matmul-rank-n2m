@@ -1,0 +1,5 @@
+NEW steps 21963 visits 161463442 leaves 11795 cap 16226 terminal 13990 E 52769340 K 8625396 G 5103066 S 1482875180
+profile 11 codes 2635 gammas 4157
+profile 12 codes 2470 gammas 3644
+profile 13 codes 7542 gammas 11694
+profile 14 codes 1656 gammas 2468

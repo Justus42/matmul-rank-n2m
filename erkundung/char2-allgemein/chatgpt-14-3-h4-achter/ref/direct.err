@@ -1,0 +1,13 @@
+progress 1000 rows 855 135 10 visits 991495
+progress 2000 rows 1366 437 197 visits 2710709
+progress 3000 rows 2184 438 378 visits 3162408
+progress 4000 rows 2854 453 693 visits 4214134
+progress 5000 rows 3854 453 693 visits 4570144
+progress 6000 rows 4814 493 693 visits 5112198
+progress 7000 rows 5702 531 767 visits 6445251
+progress 8000 rows 5702 1298 1000 visits 10557063
+progress 9000 rows 5702 2152 1146 visits 15102822
+progress 10000 rows 6376 2388 1236 visits 16708205
+progress 11000 rows 7252 2408 1340 visits 17274103
+progress 12000 rows 8112 2451 1437 visits 18574212
+rows 8928 2451 1601 visits 18828971 leaves 1601 relaxed 0 image 0 rawlocal 0 rawsys 0 rawupper 0 erfail 0 exfail 0 mrfail 0 k4fail 0 prefixE 44031447 prefixK 856764 slotempty 0 slotcand 3449 prefixbad 94813 rawcap 0

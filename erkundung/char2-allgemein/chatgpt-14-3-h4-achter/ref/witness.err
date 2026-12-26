@@ -1,0 +1,6 @@
+progress 1000 rows 0 0 10 visits 17146
+progress 2000 rows 0 0 197 visits 135753
+progress 3000 rows 0 0 378 visits 188916
+progress 11000 rows 0 0 1340 visits 1004158
+progress 12000 rows 0 0 1437 visits 1022114
+rows 0 0 1601 visits 1039596 leaves 1601 relaxed 0 image 0 rawlocal 0 rawsys 0 rawupper 0 erfail 0 exfail 0 mrfail 0 k4fail 0 prefixE 4192517 prefixK 37063 slotempty 0 slotcand 3449 prefixbad 5136 rawcap 0
