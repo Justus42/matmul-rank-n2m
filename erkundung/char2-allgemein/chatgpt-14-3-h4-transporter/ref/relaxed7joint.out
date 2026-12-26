@@ -1,0 +1,4 @@
+singles [17]
+duos 24
+cliques 72 Counter({2: 24, 3: 23, 1: 21, 4: 3, 0: 1})
+prelim 34645 survivors 928 hist [(3, 164), (4, 764)]

@@ -1,0 +1,28 @@
+Nachlauf des Prüfers opus-14-3-h6-rest (#2130) durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <PR-Baum>/run.sh
+Rückgabecode 0, Dauer 832 s (Referenz 845 s); alle Prüfschritte OK, drei verfälschte Gegenproben erkannt.
+Ausgabe:
+build/rows.txt: OK
+OK rows equal to opus-14-3-h6-theta-zwei
+old survivors 321: theta <= 3 312, theta = 4 9
+excluded 146 survivors 10 jcalls 120312 nodes 1601760 localtypes 20909 b2calls 518104 b2ext 3727653
+excluded 142 survivors 14 jcalls 127252 nodes 1649162 localtypes 21184 b2calls 592119 b2ext 3249513
+OK survivor list (24 rows at theta = 3)
+OK register
+build/result.txt: OK
+OK result hash equal to opus-14-3-h6-ungesaettigt
+excluded 161 survivors 0 jcalls 151336 nodes 1754181 localtypes 26691 b2calls 623780 b2ext 76265638
+excluded 160 survivors 0 jcalls 133931 nodes 1597920 localtypes 26984 b2calls 540580 b2ext 67559639
+OK Lemma R: all 321 rows excluded
+OK all 9 rows at theta = 4 excluded
+build/strict.txt: OK
+OK strict result hash
+OK scalar filter table
+OK no single slot word when both Y share their point
+excluded 0 survivors 12 jcalls 960 nodes 16274 localtypes 499 b2calls 0 b2ext 0
+excluded 0 survivors 12 jcalls 928 nodes 17184 localtypes 616 b2calls 0 b2ext 0
+OK falsified claim (a) detected (24 of 24 survive)
+OK falsified claim (b) detected (9 types gain single slots)
+OK falsified claim (c) detected (24 survive without Lemma R)
+wall seconds 832
+run.sh: all checks passed

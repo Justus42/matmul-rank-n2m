@@ -1,0 +1,10 @@
+independent point fibres: all 7 points and 42 ordered pairs, M dimension 4
+independent scalar quotient 0: exact span 8 native mask 27
+Traceback (most recent call last):
+  File "/workspace/scratch/b190d9a86f2c/h4transport/delivery/src/control.py", line 62, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/b190d9a86f2c/h4transport/delivery/src/control.py", line 58, in main
+    assert all(contains(tn(1,v,5),B)and contains(tn(2,v,5),B)for v in bad),'false extra coefficient detected'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: false extra coefficient detected

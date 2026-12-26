@@ -1,0 +1,2 @@
+U total 1332851 hist [('Brent', 107053), ('active', 851739), ('normalprice', 180320), ('normalspan', 119674), ('pass', 39), ('pureprice', 15208), ('purewidth', 58818)]
+slot counts {'input_explicit': 396, 'after_explicit': 317}
