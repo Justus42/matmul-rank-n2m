@@ -1,0 +1,32 @@
+Nachlauf des Prüfers antigravity-m15-u-vier-rest (#2120) durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <PR-Baum>/run.sh
+Rückgabecode 0, Dauer 433 s. Drei verfälschte Gegenproben erkannt (Code 7). Zeilen raw_masks, masks, masks_r4, masks_leaf des vollen Laufs gleich ref/full-run.txt (der Prüfer vergleicht nicht selbst; Abgleich durch den Begleitchat).
+Ausgabe:
+../chatgpt-m15-u-vier/input/models.txt: OK
+../chatgpt-m15-u-vier/ref/p27-remaining.txt: OK
+../chatgpt-m15-u-vier/ref/cases.jsonl: OK
+../chatgpt-m15-u-vier/ref/p27target.out: OK
+../chatgpt-m15-u-vier/ref/rest.jsonl: OK
+check 6: unique Fano square relation sum_{p=1}^7 p^2 = 0 OK
+check 1: all 168 GL3(I) automorphisms preserve X', Q, 17 C1 types, Z, P* OK
+check 2: all 1304 same-type chi=1 differences lie in Q_raw OK
+check 3: 9-bit signature bijection verified on [('tight0', 24), ('m[0]', 25), ('m[4]', 90), ('capI[0]', 25), ('m[335984]', 111)] OK
+check 4: all 6 representative (P25, WP) pairs match raw 216-bit (D, S, tar_rk) OK
+check 5: all 18 pure P26 projections cover target rank 19 OK
+sample_masks 100 stride 3680
+threads 1 prep_sec 0.000 run_sec 0.643
+masks 100 c3 1607491 masks_tp 50 tp 883 masks_d3 0 d3_tp 0
+masks_r4 15 r4 82 lift_out 82 lift_leaf 0 lift_limit 0 lift_capI 0
+masks_leaf 0 masks_limit 0 max_nodes 1288 sum_nodes 5296
+false_r4 m[335984] tp=26 r4=26 leaf=0 limit=0 out=26
+false_r4: relaxation detected (exit 7)
+false_r4_direct m[335984] tp=26 r4=26 leaf=26 limit=0 out=0
+false_r4_direct: relaxation detected (exit 7)
+false_sig m[353280] tp=16 r4=16 leaf=16 limit=0 out=0
+false_sig: relaxation detected (exit 7)
+raw_masks 368293 gl3_orbits 154926
+threads 2 prep_sec 5.084 run_sec 420.743
+masks 154926 c3 2058975613 masks_tp 73759 tp 1443685 masks_d3 0 d3_tp 0
+masks_r4 26547 r4 164984 lift_out 164984 lift_leaf 0 lift_limit 0 lift_capI 232
+masks_leaf 0 masks_limit 0 max_nodes 20878 sum_nodes 36406837
+all checks, deliberate counterprobes (7), and full run passed

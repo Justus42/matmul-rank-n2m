@@ -12328,3 +12328,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h5-saettigung.md` mit Prüferordner (nicht gegengelesen). Alle gesättigten Zweige sind ausgeschlossen, auch die ganze Schicht u = 1. Es bleiben 280 Masken. Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h5-saettigung.txt`.
 - **Neuer Auftrag:** `chatgpt-14-3-h5-kappa-zehn`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundzehnter Teil: H5 nichtbinär abgeschlossen, Opus H6, Antigravity u = 4
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h5-ungesaettigt.md` mit Prüferordner (nicht gegengelesen). Justus hat den Auftrag als Nachtauftrag im Chat erteilt; er deckt den Auftrag `chatgpt-14-3-h5-kappa-zehn` ab und geht darüber hinaus. Alle 1 040 ungesättigten Restzweige sind ausgeschlossen. Damit ist das nichtbinäre H5 bei θ = 2 und 3 unter der Kette der vier Dot-Berichte leer. Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h5-ungesaettigt.txt`.
+- **Aufgenommen:**
+  - #2119, Opus `opus-14-3-h6-ungesaettigt.md`: Punktpreis B″; der binäre Teil von H6 ist bei θ = 2 ganz ausgeschlossen, bei θ = 3 bleiben 24 Zeilen, bei θ = 4 neun.
+  - #2120, Antigravity `antigravity-m15-u-vier-rest.md`: die letzten sechs Modelle bei m = 15, u = 4 sind ausgeschlossen.
+  - Beide Prüfer hat der Begleitchat nachlaufen lassen, siehe die Lauf-Dateien.
+- **Neue Aufträge:**
+  - `chatgpt-14-3-h4-rest`: H4-Reste mit den Werkzeugen aus der H5-Kette.
+  - `opus-gegenlesung-h5-kette`: Gegenlesung der vier H5-Berichte.
+  - `antigravity-gegenlesung-h6-ungesaettigt`: Gegenlesung von Opus' B″.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

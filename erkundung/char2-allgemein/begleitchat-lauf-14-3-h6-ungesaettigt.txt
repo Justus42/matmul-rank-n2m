@@ -1,0 +1,23 @@
+Nachlauf des Prüfers opus-14-3-h6-ungesaettigt (#2119) durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <PR-Baum>/run.sh
+Rückgabecode 0, Dauer 1088 s (Referenz 753 s; parallel lief ein weiterer Nachlauf). Alle Kontrollen OK, verfälschte Gegenprobe erkannt.
+Ausgabe:
+build/rows.txt: OK
+OK rows equal to opus-14-3-h6-theta-zwei
+old survivors 321, rerun (theta <= 3) 312, kept (theta = 4) 9
+excluded 146 survivors 10 jcalls 120312 nodes 1601760 localtypes 20909 b2calls 505354 b2ext 188878350
+excluded 142 survivors 14 jcalls 127252 nodes 1649162 localtypes 21184 b2calls 579885 b2ext 171912330
+OK survivor list
+OK register
+build/result.txt: OK
+OK result hash
+OK no survivor at theta = 2
+OK incidence tables
+OK header from tables
+OK line facts
+OK element types
+excluded 0 survivors 32 jcalls 1734 nodes 28244 localtypes 705 b2calls 444 b2ext 0
+excluded 0 survivors 31 jcalls 1724 nodes 27632 localtypes 676 b2calls 432 b2ext 0
+OK falsified counter-check detected (63 of 63 survive without B'')
+wall seconds 1088
+run.sh: all checks passed
