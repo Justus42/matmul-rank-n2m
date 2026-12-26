@@ -1,0 +1,10 @@
+Nachlauf des Prüferordners chatgpt-14-3-h4-asym durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+Vorab: keine symbolischen Links, keine CLAUDE.md im ZIP. Alle zehn Eingabedateien unter input/ sind bytegleich mit Dateien unter chatgpt-14-3-h4-achter/ auf main.
+Rückgabecode 0.
+Letzte Ausgabezeilen:
+nonzero diagonal transporter control: OK
+column replay {0: 96, 1: 64} strata 20
+quotient checks 2280 witness ((1, 2), (1, 4), (2, 4)) 14
+GL3 independent checks 168
+Referenzen identisch; beide 830er-Baeume vollstaendig negativ.

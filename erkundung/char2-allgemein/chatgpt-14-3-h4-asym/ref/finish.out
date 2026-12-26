@@ -1,0 +1,5 @@
+transport input checks 4034 rank L=3; all words annihilate alpha
+row equivalence certificates 4034 representatives 830
+exhausted rows 830 visits 871644 leaves 0 CAP 0
+graph exclusions [(793, 1556), (794, 897), (809, 897), (810, 684)]
+masks removed [215, 241, 265, 286] branches 48 -> 44 graphs [890, 898, 904, 907, 908, 909] quotients 1036 -> 1029
