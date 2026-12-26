@@ -1,0 +1,2 @@
+215 [5, 21, 48, 98, 115, 157, 360, 466] 19761 1
+stats {'active': 11521, 'purewidth': 885, 'normalprice': 3568, 'Brent': 1910, 'normalspan': 1620, 'pureprice': 256, 'pass': 1} U cache CacheInfo(hits=0, misses=1, maxsize=None, currsize=1)

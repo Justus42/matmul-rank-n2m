@@ -12341,3 +12341,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `opus-gegenlesung-h5-kette`: Gegenlesung der vier H5-Berichte.
   - `antigravity-gegenlesung-h6-ungesaettigt`: Gegenlesung von Opus' B″.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundelfter Teil: H4-Reste, zwei Gegenlesungen, neue Aufträge
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h4-rest.md` mit Prüferordner (nicht gegengelesen). Die nichtbinären H4-Reste sinken von 196 auf 8 Masken. Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h4-rest.txt`.
+- **Aufgenommen:**
+  - #2123, Opus-Gegenlesung der H5-Kette: alle Punkte tragen, mit Präzisierungen, ohne Lücke. In `stand.yml` sind die vier H5-Berichte jetzt als gegengelesen markiert.
+  - #2122, Antigravity-Gegenlesung von B″: trägt, mit Präzisierungen. Zwei Fehler in `core.hpp` ändern das Ergebnis auf θ ≤ 3 nicht; sie gehen an den nächsten Opus-Auftrag.
+- **Neue Aufträge:** `chatgpt-14-3-h4-transporter`, `opus-14-3-h6-rest`, `antigravity-saettigungsstarre`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

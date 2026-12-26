@@ -1,0 +1,309 @@
+1 PASS 18 Dslot=366 f1=26 local=94 native=21 noactive=1 pure=190 twist=294
+2 PASS 14 Dslot=109 f1=30 local=55 native=24 pure=105 twist=118
+3 OUT 4 f1=6 local=16
+4 OUT 4 f1=6 local=16
+5 OUT 4 f1=6 local=16
+6 OUT 4 f1=6 local=16
+7 PASS 14 Dslot=71 f1=10 local=55 native=24 pure=94 twist=85
+8 PASS 14 Dslot=119 f1=4 local=69 native=22 pure=201 twist=161
+9 OUT 4 local=22
+10 OUT 4 f1=12 local=10
+11 OUT 3 local=11
+12 OUT 4 f1=6 local=16
+13 OUT 4 local=22
+14 OUT 4 local=22
+15 OUT 4 local=22
+16 OUT 4 f1=12 local=10
+17 OUT 3 local=11
+18 OUT 4 f1=6 local=16
+19 OUT 4 local=22
+20 OUT 4 local=22
+21 OUT 4 local=22
+22 OUT 3 local=11
+23 OUT 4 f1=6 local=16
+24 OUT 4 f1=12 local=10
+25 OUT 4 local=22
+26 OUT 3 local=11
+27 OUT 4 f1=6 local=16
+28 OUT 4 f1=12 local=10
+29 PASS 22 Dslot=424 f1=25 inactupper=1 local=289 native=25 pure=249 twist=360
+30 PASS 14 Dslot=104 f1=30 local=56 native=21 pure=108 twist=118
+31 OUT 4 local=22
+32 OUT 4 local=22
+33 OUT 4 local=22
+34 OUT 4 local=22
+35 PASS 14 Dslot=52 f1=7 local=53 native=24 pure=118 twist=85
+36 PASS 14 Dslot=145 f1=9 local=71 native=19 pure=174 twist=161
+37 OUT 4 local=22
+38 OUT 6 f1=12 local=44
+39 OUT 5 f1=1 local=10
+40 OUT 4 local=22
+41 OUT 4 local=22
+42 OUT 4 local=22
+43 OUT 4 local=22
+44 OUT 6 f1=12 local=44
+45 OUT 5 f1=1 local=10
+46 OUT 4 local=22
+47 OUT 4 local=22
+48 OUT 4 local=22
+49 OUT 4 local=22
+50 OUT 5 f1=1 local=10
+51 OUT 4 local=22
+52 OUT 6 f1=12 local=44
+53 OUT 4 local=22
+54 OUT 5 f1=1 local=10
+55 OUT 4 local=22
+56 OUT 6 f1=12 local=44
+57 PASS 18 Dslot=337 f1=37 local=78 native=19 noactive=1 pure=186 twist=278
+58 PASS 14 Dslot=50 f1=5 local=58 native=6 pure=125 twist=89
+59 OUT 4 local=22
+60 OUT 4 local=22
+61 OUT 4 local=22
+62 OUT 4 local=22
+63 PASS 14 Dslot=149 f1=19 local=62 native=19 pure=170 twist=164
+64 PASS 14 Dslot=162 f1=9 local=71 native=19 pure=153 twist=165
+65 OUT 4 local=22
+66 OUT 6 f1=12 local=44
+67 OUT 5 f1=1 local=10
+68 OUT 4 local=22
+69 OUT 4 local=22
+70 OUT 4 local=22
+71 OUT 4 local=22
+72 OUT 6 f1=12 local=44
+73 OUT 5 f1=1 local=10
+74 OUT 4 local=22
+75 OUT 4 local=22
+76 OUT 4 local=22
+77 OUT 4 local=22
+78 OUT 5 f1=1 local=10
+79 OUT 4 local=22
+80 OUT 6 f1=12 local=44
+81 OUT 4 local=22
+82 OUT 5 f1=1 local=10
+83 OUT 4 local=22
+84 OUT 6 f1=12 local=44
+85 PASS 18 Dslot=335 f1=33 local=89 native=12 noactive=1 pure=203 twist=278
+86 PASS 14 Dslot=106 f1=22 local=61 native=10 pure=131 twist=118
+87 OUT 4 local=22
+88 OUT 4 local=22
+89 OUT 4 local=22
+90 OUT 4 local=22
+91 PASS 14 Dslot=61 f1=7 local=59 native=14 pure=117 twist=85
+92 PASS 14 Dslot=139 f1=9 local=70 native=6 pure=194 twist=161
+93 OUT 4 local=22
+94 OUT 6 f1=12 local=44
+95 OUT 5 f1=1 local=10
+96 OUT 4 local=22
+97 OUT 4 local=22
+98 OUT 4 local=22
+99 OUT 4 local=22
+100 OUT 6 f1=12 local=44
+101 OUT 5 f1=1 local=10
+102 OUT 4 local=22
+103 OUT 4 local=22
+104 OUT 4 local=22
+105 OUT 4 local=22
+106 OUT 5 f1=1 local=10
+107 OUT 4 local=22
+108 OUT 6 f1=12 local=44
+109 OUT 4 local=22
+110 OUT 5 f1=1 local=10
+111 OUT 4 local=22
+112 OUT 6 f1=12 local=44
+113 PASS 48 Dslot=720 KMfit=72 f1=31 inactupper=13 local=1379 native=14 noactive=2 pure=317 twist=396 width=160
+114 PASS 14 Dslot=69 f1=22 local=64 native=14 pure=95 twist=89
+115 OUT 4 local=22
+116 OUT 4 local=22
+117 OUT 4 local=22
+118 OUT 4 local=22
+119 PASS 14 Dslot=73 f1=9 local=70 native=14 pure=99 twist=89
+120 PASS 14 Dslot=104 f1=7 local=91 native=10 pure=137 twist=123
+121 OUT 4 local=22
+122 OUT 6 f1=12 local=44
+123 OUT 5 f1=1 local=10
+124 OUT 4 local=22
+125 OUT 4 local=22
+126 OUT 4 local=22
+127 OUT 4 local=22
+128 OUT 6 f1=12 local=44
+129 OUT 5 f1=1 local=10
+130 OUT 4 local=22
+131 OUT 4 local=22
+132 OUT 4 local=22
+133 OUT 4 local=22
+134 OUT 5 f1=1 local=10
+135 OUT 4 local=22
+136 OUT 6 f1=12 local=44
+137 OUT 4 local=22
+138 OUT 5 f1=1 local=10
+139 OUT 4 local=22
+140 OUT 6 f1=12 local=44
+141 PASS 37 Dslot=569 KMfit=60 f1=39 inactupper=8 local=881 native=28 noactive=2 pure=224 twist=328 width=112
+142 PASS 14 Dslot=97 f1=20 local=71 native=14 pure=113 twist=123
+143 OUT 4 local=22
+144 OUT 4 local=22
+145 OUT 4 local=22
+146 OUT 4 local=22
+147 PASS 14 Dslot=62 f1=9 local=72 native=14 pure=108 twist=89
+148 PASS 14 Dslot=107 f1=7 local=86 native=10 pure=133 twist=123
+149 OUT 4 local=22
+150 OUT 6 f1=12 local=44
+151 OUT 5 f1=1 local=10
+152 OUT 4 local=22
+153 OUT 4 local=22
+154 OUT 4 local=22
+155 OUT 4 local=22
+156 OUT 6 f1=12 local=44
+157 OUT 5 f1=1 local=10
+158 OUT 4 local=22
+159 OUT 4 local=22
+160 OUT 4 local=22
+161 OUT 4 local=22
+162 OUT 5 f1=1 local=10
+163 OUT 4 local=22
+164 OUT 6 f1=12 local=44
+165 OUT 4 local=22
+166 OUT 5 f1=1 local=10
+167 OUT 4 local=22
+168 OUT 6 f1=12 local=44
+169 PASS 18 Dslot=337 f1=26 local=87 native=21 noactive=1 pure=185 twist=280
+170 PASS 14 Dslot=97 f1=25 local=59 native=20 pure=115 twist=124
+171 OUT 4 local=22
+172 OUT 4 local=22
+173 OUT 4 local=22
+174 OUT 4 local=22
+175 PASS 14 Dslot=72 f1=14 local=62 native=18 pure=87 twist=94
+176 PASS 14 Dslot=160 f1=9 local=75 native=19 pure=155 twist=165
+177 OUT 4 local=22
+178 OUT 6 f1=12 local=44
+179 OUT 5 f1=1 local=10
+180 OUT 4 local=22
+181 OUT 4 local=22
+182 OUT 4 local=22
+183 OUT 4 local=22
+184 OUT 6 f1=12 local=44
+185 OUT 5 f1=1 local=10
+186 OUT 4 local=22
+187 OUT 4 local=22
+188 OUT 4 local=22
+189 OUT 4 local=22
+190 OUT 5 f1=1 local=10
+191 OUT 4 local=22
+192 OUT 6 f1=12 local=44
+193 OUT 4 local=22
+194 OUT 5 f1=1 local=10
+195 OUT 4 local=22
+196 OUT 6 f1=12 local=44
+197 PASS 37 Dslot=573 KMfit=90 f1=35 inactupper=8 local=1027 native=60 noactive=2 pure=252 twist=332 width=128
+198 PASS 14 Dslot=97 f1=19 local=69 native=20 pure=118 twist=119
+199 OUT 4 local=22
+200 OUT 4 local=22
+201 OUT 4 local=22
+202 OUT 4 local=22
+203 PASS 14 Dslot=61 f1=7 local=63 native=18 pure=116 twist=85
+204 PASS 14 Dslot=145 f1=7 local=89 native=19 pure=152 twist=163
+205 OUT 4 local=22
+206 OUT 6 f1=12 local=44
+207 OUT 5 f1=1 local=10
+208 OUT 4 local=22
+209 OUT 4 local=22
+210 OUT 4 local=22
+211 OUT 4 local=22
+212 OUT 6 f1=12 local=44
+213 OUT 5 f1=1 local=10
+214 OUT 4 local=22
+215 OUT 4 local=22
+216 OUT 4 local=22
+217 OUT 4 local=22
+218 OUT 5 f1=1 local=10
+219 OUT 4 local=22
+220 OUT 6 f1=12 local=44
+221 OUT 4 local=22
+222 OUT 5 f1=1 local=10
+223 OUT 4 local=22
+224 OUT 6 f1=12 local=44
+225 PASS 37 Dslot=544 KMfit=90 f1=46 inactupper=8 local=1019 native=62 noactive=2 pure=239 twist=312 width=128
+226 PASS 14 Dslot=97 f1=19 local=69 native=20 pure=118 twist=119
+227 OUT 4 local=22
+228 OUT 4 local=22
+229 OUT 4 local=22
+230 OUT 4 local=22
+231 PASS 14 Dslot=56 f1=7 local=67 native=18 pure=118 twist=85
+232 PASS 14 Dslot=150 f1=7 local=85 native=19 pure=150 twist=163
+233 OUT 4 local=22
+234 OUT 6 f1=12 local=44
+235 OUT 5 f1=1 local=10
+236 OUT 4 local=22
+237 OUT 4 local=22
+238 OUT 4 local=22
+239 OUT 4 local=22
+240 OUT 6 f1=12 local=44
+241 OUT 5 f1=1 local=10
+242 OUT 4 local=22
+243 OUT 4 local=22
+244 OUT 4 local=22
+245 OUT 4 local=22
+246 OUT 5 f1=1 local=10
+247 OUT 4 local=22
+248 OUT 6 f1=12 local=44
+249 OUT 4 local=22
+250 OUT 5 f1=1 local=10
+251 OUT 4 local=22
+252 OUT 6 f1=12 local=44
+253 PASS 37 Dslot=549 KMfit=90 f1=31 inactupper=6 local=1168 native=96 noactive=4 pure=455 twist=484 width=72
+254 PASS 15 Dslot=29 KMfit=33 f1=19 local=202 native=59 pure=99 twist=118
+255 OUT 4 local=22
+256 OUT 4 local=22
+257 OUT 4 local=22
+258 OUT 4 local=22
+259 PASS 15 Dslot=6 f1=9 local=58 native=36 pure=130 twist=109
+260 PASS 15 Dslot=34 KMfit=47 f1=14 local=199 native=60 pure=107 twist=90
+261 OUT 4 local=22
+262 OUT 6 f1=12 local=44
+263 OUT 5 f1=1 local=10
+264 OUT 4 local=22
+265 OUT 4 local=22
+266 OUT 4 local=22
+267 OUT 4 local=22
+268 OUT 6 f1=12 local=44
+269 OUT 5 f1=1 local=10
+270 OUT 4 local=22
+271 OUT 4 local=22
+272 OUT 4 local=22
+273 OUT 4 local=22
+274 OUT 5 f1=1 local=10
+275 OUT 4 local=22
+276 OUT 6 f1=12 local=44
+277 OUT 4 local=22
+278 OUT 5 f1=1 local=10
+279 OUT 4 local=22
+280 OUT 6 f1=12 local=44
+281 PASS 14 Dslot=92 f1=15 local=55 pure=145 twist=126
+282 PASS 14 Dslot=82 f1=15 local=55 pure=155 twist=126
+283 PASS 14 Dslot=71 f1=13 local=57 pure=172 twist=127
+284 PASS 14 Dslot=93 f1=24 local=53 pure=136 twist=131
+285 PASS 14 Dslot=83 f1=5 local=77 pure=139 twist=136
+286 PASS 14 Dslot=92 f1=15 local=53 pure=150 twist=126
+287 PASS 14 Dslot=65 KMfit=10 f1=10 local=76 pure=119 twist=96
+288 PASS 14 Dslot=93 f1=17 local=52 pure=154 twist=120
+289 PASS 14 Dslot=67 KMfit=10 f1=11 local=76 pure=116 twist=96
+290 PASS 15 Dslot=31 f1=34 local=138 pure=180 twist=162
+291 PASS 14 Dslot=104 f1=17 local=62 pure=120 twist=125
+292 PASS 14 Dslot=112 f1=28 local=58 pure=101 twist=132
+293 PASS 14 Dslot=113 f1=7 local=81 pure=98 twist=136
+294 PASS 14 Dslot=121 f1=17 local=60 pure=105 twist=127
+295 PASS 14 Dslot=76 KMfit=10 f1=11 local=81 pure=102 twist=96
+296 PASS 14 Dslot=120 f1=19 local=59 pure=112 twist=120
+297 PASS 14 Dslot=67 f1=11 local=68 pure=97 twist=94
+298 PASS 15 Dslot=33 f1=42 local=139 pure=152 twist=162
+299 PASS 14 Dslot=104 f1=21 local=60 pure=117 twist=130
+300 PASS 14 Dslot=100 f1=7 local=74 pure=113 twist=134
+301 PASS 14 Dslot=67 f1=11 local=68 pure=97 twist=94
+302 PASS 14 Dslot=108 f1=17 local=55 pure=130 twist=120
+303 PASS 14 Dslot=79 KMfit=10 f1=12 local=81 pure=98 twist=96
+304 PASS 15 Dslot=78 f1=49 local=112 pure=181 twist=202
+305 PASS 14 Dslot=113 f1=8 local=79 pure=98 twist=141
+306 PASS 14 Dslot=70 KMfit=12 f1=5 local=90 pure=115 twist=99
+307 PASS 15 Dslot=52 f1=45 local=127 pure=135 twist=170
+308 PASS 15 Dslot=41 f1=43 local=147 pure=136 twist=170
+309 PASS 16 KMfit=28 f1=29 local=270 pure=183 twist=182
