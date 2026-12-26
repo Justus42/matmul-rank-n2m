@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1011.**, der nächste der **1012.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1012.**, der nächste der **1013.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -590,3 +590,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
   - LOG-Teil 1010, nächster der 1011 (Zahlwort „tausendundelfter“).
 - **26.12., 09:30:** Dot H4-Rest abgelegt (Rest 8 Masken). #2122 und #2123 aufgenommen (H5-Kette gegengelesen; B″ gegengelesen, zwei Fehler in core.hpp). Neue Aufträge: Dot H4-Transporter, Opus H6-Rest, Antigravity Sättigungsstarre.
   - LOG-Teil 1011, nächster der 1012 (Zahlwort „tausendundzwölfter“).
+- **26.12., 09:35:** Sechzehner-Satz an Astra (Codex, medium). Astra-Texte liest später Opus oder Helium gegen.
+  - LOG-Teil 1012, nächster der 1013 (Zahlwort „tausendunddreizehnter“).
