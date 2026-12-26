@@ -12363,3 +12363,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2127, Astra `astra-sechzehner.md`: Bei θ ≤ 1 gelten (V1′) und (V1). Bei θ = 2 gibt es einen Zeugen, an dem (V1′), (V1) und (V2) scheitern. Der Sechzehner-Satz bleibt offen.
   - Beide Prüfer hat der Begleitchat nachlaufen lassen. Beide Berichte sind nicht gegengelesen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundvierzehnter Teil: Gegenlesung Sättigungsstarre und Astra
+
+- **Neuer Auftrag:** `opus-gegenlesung-starre-astra`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
