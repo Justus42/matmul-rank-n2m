@@ -12389,3 +12389,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2134, Opus `opus-14-3-h6-nichtbinaer.md`: Maskenregister des nichtbinären H6. Bei u = 0 fallen alle Masken mit n ≥ 3, kein Labeltyp fällt ganz. Der Begleitchat hat den Prüfer nachlaufen lassen.
 - **Neue Aufträge:** `chatgpt-14-3-h4-klebung`, `opus-14-3-h6-budget`, `antigravity-m15-lagebild`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundsiebzehnter Teil: H4-Neuner ausgeschlossen, Lagebild m = 15
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h4-klebung.md` mit Prüferordner (nicht gegengelesen). Alle 172 Neunerzweige von H4 sind ausgeschlossen, es bleiben 48 Zweige. Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h4-klebung.txt`.
+- **Aufgenommen:** #2136, Antigravity `antigravity-m15-lagebild.md`.
+  - Lagebild der offenen Lagen bei m = 15.
+  - Eine Lage ist ausgeschlossen: 15.10, k_H = 14, (4,2,2), dim K₀ = 1.
+  - Eine Lage ist verkleinert: (3,1,2) bei k_H = 15.
+  - Ergebnis: Die Werkzeuge aus 14.3 sind übertragbar, aber es fehlen die Register.
+  - Der Begleitchat hat den Prüfer nachlaufen lassen.
+- **Neue Aufträge:** `chatgpt-14-3-h4-achter`, `antigravity-m15-qm`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

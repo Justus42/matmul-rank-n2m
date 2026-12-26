@@ -1,0 +1,28 @@
+profile 0 codes 89 gammas 103
+profile 1 codes 528 gammas 948
+profile 2 codes 528 gammas 948
+profile 3 codes 89 gammas 103
+profile 4 codes 528 gammas 948
+profile 5 codes 23 gammas 23
+profile 6 codes 63 gammas 181
+profile 7 codes 63 gammas 181
+profile 8 codes 20 gammas 20
+profile 9 codes 2 gammas 2
+profile 11 codes 2635 gammas 4157
+profile 12 codes 2470 gammas 3644
+profile 13 codes 7542 gammas 11694
+profile 14 codes 1656 gammas 2468
+0 n=7 27 patterns pass 19 89 0 0 0 0 24 0 4 0 0 0 48
+1 n=7 27 patterns pass 21 528 161 208 0 48 158 0 4 0 0 0 24
+2 n=7 27 patterns pass 21 528 161 208 0 48 158 0 4 0 0 0 24
+3 n=7 27 patterns pass 19 89 0 0 0 0 24 0 4 0 0 0 48
+4 n=7 27 patterns pass 21 528 161 208 0 48 158 0 4 0 0 0 24
+5 n=7 27 patterns pass 5 23 0 0 0 0 24 0 4 0 0 0 114
+6 n=7 27 patterns pass 12 63 0 0 0 3 22 0 14 0 0 0 3
+7 n=7 27 patterns pass 12 63 0 0 0 3 22 0 14 0 0 0 3
+8 n=7 27 patterns pass 9 20 0 0 0 3 22 0 14 0 0 0 46
+9 n=7 27 patterns pass 2 2 0 0 0 0 0 0 14 0 0 0 11
+11 n=8 63 patterns pass 37 2635 4200 7409 0 1252 3948 0 23 0 0 0 1556
+12 n=8 63 patterns pass 37 2470 4200 7409 0 1252 3948 0 23 0 0 0 1721
+13 n=8 63 patterns pass 37 7542 25800 42906 18480 10758 20064 60 23 0 0 234 9156
+14 n=8 63 patterns pass 23 1656 600 1472 0 1420 1902 0 23 0 0 0 1950

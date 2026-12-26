@@ -1,0 +1,5 @@
+Nachlauf des Prüfers antigravity-m15-lagebild (#2136) durch den Begleitchat, 26.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <PR-Baum>/run.sh
+Rückgabecode 0, Dauer 10 s; Vergleich mit ref/expected.txt im Prüfer: REFERENCE_MATCH_OK.
+Ausgabe:
+REFERENCE_MATCH_OK

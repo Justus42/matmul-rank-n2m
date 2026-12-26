@@ -1,0 +1,4 @@
+branches 220 -> 48 ; graphs 33 -> 10
+quotient records 1075 -> 1036 deleted 39 removed smaller scalar models 64 surviving scalar models 6542
+branch counts [((215, 8), 1), ((241, 8), 1), ((265, 8), 1), ((286, 8), 1), ((656, 7), 1), ((656, 8), 10), ((689, 7), 1), ((689, 8), 10), ((727, 7), 1), ((727, 8), 10), ((757, 7), 1), ((757, 8), 10)]
+asym residual code/slot choices 12980 [(1, 11572), (2, 1408)]
