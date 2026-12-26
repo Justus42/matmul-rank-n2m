@@ -12380,3 +12380,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
     - Astras Zeuge ist gültig. Er widerlegt V1′, V1 und V2 in der wörtlichen Allgemeinheit, sagt aber nichts über positive Ersparnis.
 - **Neue Aufträge:** `chatgpt-14-3-h4-gruppencode`, `opus-14-3-h6-nichtbinaer`, `antigravity-gegenlesung-lemma-r`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundsechzehnter Teil: H4-Gruppencode, H6 nichtbinär, Gegenlesung Lemma R
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h4-gruppencode.md` mit Prüferordner (nicht gegengelesen). Der asymmetrische Neunerrand ist ausgeschlossen, es bleiben 8 Masken mit 220 Zweigen. Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h4-gruppencode.txt`.
+- **Aufgenommen:**
+  - #2133, Antigravity-Gegenlesung von Lemma R: Alle Punkte tragen, keine Lücke. Damit ist das binäre H6 bei θ ≥ 2 gegengelesen ausgeschlossen.
+  - #2134, Opus `opus-14-3-h6-nichtbinaer.md`: Maskenregister des nichtbinären H6. Bei u = 0 fallen alle Masken mit n ≥ 3, kein Labeltyp fällt ganz. Der Begleitchat hat den Prüfer nachlaufen lassen.
+- **Neue Aufträge:** `chatgpt-14-3-h4-klebung`, `opus-14-3-h6-budget`, `antigravity-m15-lagebild`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
