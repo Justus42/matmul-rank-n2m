@@ -1,0 +1,12 @@
+Erster tatsächlich beobachteter Lauf vor Rechnerneustart:
+row equivalence certificates 17284 representatives 4101 stabilizers 25094
+eight-direct.txt processed 2454 possible 0 CAP 0
+fourteen-direct.txt processed 402 possible 1 CAP 1
+fourteen-direct-tail.txt processed 1 possible 0 CAP 0
+nine-direct.txt processed 1 possible 0 CAP 0
+seven678-new.txt processed 165 possible 0 CAP 0
+seven-direct.txt processed 1079 possible 0 CAP 0
+original rows 17284 -> 0 profiles [] status []
+shape incidences 0 shapes 0 rep count 0
+branches 44 -> 0 graphs [] qregister 1029 -> 0 models removed 6533
+mask counts []

@@ -1,0 +1,18 @@
+Nachlauf des Prüferordners chatgpt-14-3-h4-sym durch den Begleitchat, 27.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+Vorab: keine symbolischen Links, keine CLAUDE.md im ZIP. Alle zehn Eingabedateien unter input/ sind bytegleich mit Dateien unter chatgpt-14-3-h4-achter/ und chatgpt-14-3-h4-asym/ auf main.
+Dot hatte den zusammenhängenden run.sh der rekonstruierten Fassung nach eigener Angabe nicht am Stück laufen lassen. Dieser Nachlauf ist der erste Lauf am Stück.
+Rückgabecode 0, Dauer 725 s.
+Ausgabe:
+eight.txt processed 2454 positive 0 CAP 0
+fourteen.txt processed 402 positive 1 CAP 1
+nine.txt processed 1 positive 0 CAP 0
+six-eight.txt processed 165 positive 0 CAP 0
+seven.txt processed 1079 positive 0 CAP 0
+tail.txt processed 1 positive 0 CAP 0
+original rows 17284 -> 0
+remaining representatives 0
+branches 44 -> 0; graphs 6 -> 0
+qregister 1029 -> 0; models 6533 -> 0
+mask counts [(656, 11), (689, 11), (727, 11), (757, 11)] -> []
+reference comparison OK
