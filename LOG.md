@@ -12434,3 +12434,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2142, Astra `astra-sechzehner-zwei.md` (nicht gegengelesen): Ein Zeuge bei m = 176 widerlegt V1′, V1 und V2 auch mit Lemma S und positiver Ersparnis. Dazu kommen Teilschranken für kleines a. Der Sechzehner-Satz bleibt offen. Der Begleitchat hat den Prüfer nachlaufen lassen.
 - **Neue Aufträge:** `chatgpt-14-3-h4-sym`, `opus-14-3-h6-saettigt`, `opus-gegenlesung-sechzehner-zwei`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendundeinundzwanzigster Teil: H4 außen leer, Gegenlesung zweiter Sechzehner-Anlauf
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h4-sym.md` mit Prüferordner (nicht gegengelesen).
+  - Die vier symmetrischen Masken 656, 689, 727 und 757 sind ausgeschlossen.
+  - Zusammen mit `chatgpt-14-3-h4-asym.md` ist das Register von H4 außen im Profil 14.3 leer, unter den übernommenen Eingängen.
+  - Den Prüfer hat Dot nach einem Rechnerneustart rekonstruiert und nicht am Stück laufen lassen. Der Nachlauf des Begleitchats ist der erste Lauf am Stück, siehe `begleitchat-lauf-14-3-h4-sym.txt`.
+- **Aufgenommen:** #2144, Opus `erkundung/moonshots/opus-gegenlesung-sechzehner-zwei.md`.
+  - Alle Punkte tragen, einige mit Präzisierung.
+  - Der Zeuge ist gültig. Er hat aber h* = 60 und liegt damit weit weg von den Profilen mit h* ≤ 1.
+  - Teil 2: Der eigentliche Knoten ist die Verdrehung n − n₀.
+- **Neue Aufträge:** `chatgpt-m15-r3h`, `opus-gegenlesung-h4-schluss`, `antigravity-gegenlesung-h4-kette`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
