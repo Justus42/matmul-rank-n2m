@@ -1,0 +1,413 @@
+1 OUT 0 KMfit=1
+2 OUT 0 KMfit=1
+3 OUT 0 KMfit=1
+4 OUT 0 KMfit=1
+5 OUT 0 KMfit=1
+6 OUT 0 KMfit=1
+7 OUT 0 KMfit=1
+8 OUT 0 KMfit=1
+9 OUT 0 KMfit=1
+10 OUT 0 KMfit=1
+11 OUT 0 KMfit=1
+12 OUT 0 KMfit=1
+13 OUT 0 KMfit=1
+14 OUT 0 KMfit=1
+15 OUT 0 KMfit=1
+16 OUT 0 KMfit=1
+17 OUT 0 KMfit=1
+18 OUT 0 KMfit=1
+19 OUT 0 KMfit=1
+20 OUT 0 KMfit=1
+21 OUT 0 KMfit=1
+22 OUT 0 KMfit=1
+23 OUT 0 KMfit=1
+24 OUT 0 KMfit=1
+25 OUT 0 KMfit=1
+26 OUT 0 KMfit=1
+27 OUT 0 KMfit=1
+28 OUT 0 KMfit=1
+29 OUT 0 KMfit=1
+30 OUT 0 KMfit=1
+31 OUT 0 KMfit=1
+32 OUT 0 KMfit=1
+33 OUT 0 KMfit=1
+34 OUT 0 KMfit=1
+35 OUT 0 KMfit=1
+36 OUT 0 KMfit=1
+37 OUT 0 KMfit=1
+38 OUT 0 KMfit=1
+39 OUT 0 KMfit=1
+40 OUT 0 KMfit=1
+41 OUT 0 KMfit=1
+42 OUT 0 KMfit=1
+43 OUT 0 KMfit=1
+44 OUT 0 KMfit=1
+45 OUT 0 KMfit=1
+46 OUT 0 KMfit=1
+47 OUT 0 KMfit=1
+48 OUT 0 KMfit=1
+49 OUT 0 KMfit=1
+50 OUT 0 KMfit=1
+51 OUT 0 KMfit=1
+52 OUT 0 KMfit=1
+53 OUT 0 KMfit=1
+54 OUT 0 KMfit=1
+55 OUT 0 KMfit=1
+56 OUT 0 KMfit=1
+57 OUT 0 KMfit=1
+58 OUT 0 KMfit=1
+59 OUT 0 KMfit=1
+60 OUT 0 KMfit=1
+61 OUT 0 KMfit=1
+62 OUT 0 KMfit=1
+63 OUT 0 KMfit=1
+64 OUT 0 KMfit=1
+65 OUT 0 KMfit=1
+66 OUT 0 KMfit=1
+67 OUT 0 KMfit=1
+68 OUT 0 KMfit=1
+69 OUT 0 KMfit=1
+70 OUT 0 KMfit=1
+71 OUT 0 KMfit=1
+72 OUT 0 KMfit=1
+73 OUT 0 KMfit=1
+74 OUT 0 KMfit=1
+75 OUT 0 KMfit=1
+76 OUT 0 KMfit=1
+77 PASS 26 Dslot=243 KMfit=48 inactupper=4 local=115 noactive=3 twist=270 width=48
+78 PASS 9 Dslot=7 twist=72
+79 OUT 25 Dslot=166 KMfit=32 inactupper=8 local=791 noactive=3 twist=238
+80 OUT 25 Dslot=166 KMfit=32 inactupper=8 local=791 noactive=3 twist=238
+81 OUT 25 Dslot=166 KMfit=32 inactupper=8 local=791 noactive=3 twist=238
+82 OUT 25 Dslot=166 KMfit=32 inactupper=8 local=791 noactive=3 twist=238
+83 PASS 9 Dslot=7 twist=72
+84 PASS 9 Dslot=12 pure=2 twist=72
+85 OUT 25 Dslot=165 KMfit=32 inactupper=8 local=787 noactive=3 twist=240
+86 OUT 25 Dslot=157 KMfit=32 inactupper=8 local=798 noactive=3 twist=240
+87 PASS 9 Dslot=27 local=106 twist=84
+88 PASS 17 Dslot=110 KMfit=10 local=456 noactive=6 twist=207
+89 PASS 17 Dslot=98 KMfit=10 local=388 noactive=6 pure=1 twist=169
+90 PASS 17 Dslot=98 KMfit=10 local=388 noactive=6 pure=1 twist=169
+91 OUT 25 Dslot=165 KMfit=32 inactupper=8 local=787 noactive=3 twist=240
+92 OUT 25 Dslot=157 KMfit=32 inactupper=8 local=798 noactive=3 twist=240
+93 PASS 9 Dslot=27 local=106 twist=84
+94 PASS 17 Dslot=110 KMfit=10 local=456 noactive=6 twist=207
+95 PASS 17 Dslot=98 KMfit=10 local=388 noactive=6 pure=1 twist=169
+96 PASS 17 Dslot=98 KMfit=10 local=388 noactive=6 pure=1 twist=169
+97 OUT 25 Dslot=165 KMfit=32 inactupper=8 local=787 noactive=3 twist=240
+98 PASS 9 Dslot=27 local=106 twist=84
+99 PASS 17 Dslot=110 KMfit=10 local=456 noactive=6 twist=207
+100 OUT 25 Dslot=157 KMfit=32 inactupper=8 local=798 noactive=3 twist=240
+101 OUT 25 Dslot=165 KMfit=32 inactupper=8 local=787 noactive=3 twist=240
+102 PASS 9 Dslot=27 local=106 twist=84
+103 PASS 17 Dslot=110 KMfit=10 local=456 noactive=6 twist=207
+104 OUT 25 Dslot=157 KMfit=32 inactupper=8 local=798 noactive=3 twist=240
+105 PASS 45 Dslot=224 KMfit=52 inactupper=21 local=155 twist=278 width=48
+106 PASS 9 Dslot=7 twist=72
+107 OUT 38 Dslot=252 KMfit=56 inactupper=8 local=1351 noactive=7 twist=344
+108 OUT 38 Dslot=252 KMfit=56 inactupper=8 local=1351 noactive=7 twist=344
+109 OUT 38 Dslot=252 KMfit=56 inactupper=8 local=1351 noactive=7 twist=344
+110 OUT 38 Dslot=252 KMfit=56 inactupper=8 local=1351 noactive=7 twist=344
+111 PASS 9 Dslot=7 twist=72
+112 PASS 9 Dslot=13 twist=72
+113 OUT 29 Dslot=164 KMfit=32 inactupper=8 local=1041 noactive=4 twist=256
+114 OUT 29 Dslot=163 KMfit=32 inactupper=8 local=1052 noactive=4 twist=256
+115 OUT 167 Dslot=768 KMfit=78 inactupper=43 local=5148 noactive=20 pure=2 twist=790
+116 OUT 147 Dslot=685 KMfit=75 inactupper=35 local=4682 noactive=20 pure=3 twist=801
+117 OUT 145 Dslot=837 KMfit=70 inactupper=25 local=4664 noactive=31 pure=7 twist=928
+118 OUT 145 Dslot=837 KMfit=70 inactupper=25 local=4664 noactive=31 pure=7 twist=928
+119 OUT 29 Dslot=164 KMfit=32 inactupper=8 local=1041 noactive=4 twist=256
+120 OUT 29 Dslot=163 KMfit=32 inactupper=8 local=1052 noactive=4 twist=256
+121 OUT 167 Dslot=768 KMfit=78 inactupper=43 local=5148 noactive=20 pure=2 twist=790
+122 OUT 147 Dslot=685 KMfit=75 inactupper=35 local=4682 noactive=20 pure=3 twist=801
+123 OUT 145 Dslot=837 KMfit=70 inactupper=25 local=4664 noactive=31 pure=7 twist=928
+124 OUT 145 Dslot=837 KMfit=70 inactupper=25 local=4664 noactive=31 pure=7 twist=928
+125 OUT 29 Dslot=164 KMfit=32 inactupper=8 local=1041 noactive=4 twist=256
+126 OUT 167 Dslot=768 KMfit=78 inactupper=43 local=5148 noactive=20 pure=2 twist=790
+127 OUT 147 Dslot=685 KMfit=75 inactupper=35 local=4682 noactive=20 pure=3 twist=801
+128 OUT 29 Dslot=163 KMfit=32 inactupper=8 local=1052 noactive=4 twist=256
+129 OUT 29 Dslot=164 KMfit=32 inactupper=8 local=1041 noactive=4 twist=256
+130 OUT 167 Dslot=768 KMfit=78 inactupper=43 local=5148 noactive=20 pure=2 twist=790
+131 OUT 147 Dslot=685 KMfit=75 inactupper=35 local=4682 noactive=20 pure=3 twist=801
+132 OUT 29 Dslot=163 KMfit=32 inactupper=8 local=1052 noactive=4 twist=256
+133 PASS 42 Dslot=213 KMfit=52 inactupper=20 local=83 twist=266 width=48
+134 PASS 9 Dslot=7 twist=72
+135 OUT 29 Dslot=165 KMfit=32 inactupper=8 local=1073 noactive=4 twist=256
+136 OUT 29 Dslot=165 KMfit=32 inactupper=8 local=1073 noactive=4 twist=256
+137 OUT 29 Dslot=165 KMfit=32 inactupper=8 local=1073 noactive=4 twist=256
+138 OUT 29 Dslot=165 KMfit=32 inactupper=8 local=1073 noactive=4 twist=256
+139 PASS 9 Dslot=7 twist=72
+140 PASS 9 Dslot=13 twist=72
+141 OUT 40 Dslot=248 KMfit=60 inactupper=8 local=1296 noactive=10 twist=338
+142 OUT 40 Dslot=245 KMfit=60 inactupper=8 local=1307 noactive=10 twist=338
+143 OUT 164 Dslot=835 KMfit=104 inactupper=43 local=4926 noactive=22 pure=2 twist=813
+144 OUT 129 Dslot=743 KMfit=92 inactupper=25 local=4490 noactive=24 pure=6 twist=823
+145 OUT 169 Dslot=920 KMfit=112 inactupper=35 local=4992 noactive=34 pure=4 twist=1006
+146 OUT 169 Dslot=920 KMfit=112 inactupper=35 local=4992 noactive=34 pure=4 twist=1006
+147 OUT 40 Dslot=248 KMfit=60 inactupper=8 local=1296 noactive=10 twist=338
+148 OUT 40 Dslot=245 KMfit=60 inactupper=8 local=1307 noactive=10 twist=338
+149 OUT 164 Dslot=835 KMfit=104 inactupper=43 local=4926 noactive=22 pure=2 twist=813
+150 OUT 129 Dslot=743 KMfit=92 inactupper=25 local=4490 noactive=24 pure=6 twist=823
+151 OUT 169 Dslot=920 KMfit=112 inactupper=35 local=4992 noactive=34 pure=4 twist=1006
+152 OUT 169 Dslot=920 KMfit=112 inactupper=35 local=4992 noactive=34 pure=4 twist=1006
+153 OUT 40 Dslot=248 KMfit=60 inactupper=8 local=1296 noactive=10 twist=338
+154 OUT 164 Dslot=835 KMfit=104 inactupper=43 local=4926 noactive=22 pure=2 twist=813
+155 OUT 129 Dslot=743 KMfit=92 inactupper=25 local=4490 noactive=24 pure=6 twist=823
+156 OUT 40 Dslot=245 KMfit=60 inactupper=8 local=1307 noactive=10 twist=338
+157 OUT 40 Dslot=248 KMfit=60 inactupper=8 local=1296 noactive=10 twist=338
+158 OUT 164 Dslot=835 KMfit=104 inactupper=43 local=4926 noactive=22 pure=2 twist=813
+159 OUT 129 Dslot=743 KMfit=92 inactupper=25 local=4490 noactive=24 pure=6 twist=823
+160 OUT 40 Dslot=245 KMfit=60 inactupper=8 local=1307 noactive=10 twist=338
+161 PASS 36 Dslot=220 KMfit=48 inactupper=14 local=91 noactive=1 twist=266 width=48
+162 PASS 9 Dslot=7 twist=72
+163 OUT 25 Dslot=163 KMfit=32 inactupper=8 local=763 noactive=3 twist=236
+164 OUT 25 Dslot=163 KMfit=32 inactupper=8 local=763 noactive=3 twist=236
+165 OUT 25 Dslot=163 KMfit=32 inactupper=8 local=763 noactive=3 twist=236
+166 OUT 25 Dslot=163 KMfit=32 inactupper=8 local=763 noactive=3 twist=236
+167 PASS 9 Dslot=7 twist=72
+168 PASS 9 Dslot=13 twist=72
+169 OUT 25 Dslot=165 KMfit=32 inactupper=8 local=701 noactive=3 twist=236
+170 OUT 25 Dslot=162 KMfit=32 inactupper=8 local=712 noactive=3 twist=236
+171 OUT 159 Dslot=733 KMfit=103 inactupper=43 local=4395 noactive=17 pure=2 twist=727
+172 OUT 144 Dslot=640 KMfit=110 inactupper=35 local=4379 noactive=16 pure=3 twist=732
+173 OUT 143 Dslot=825 KMfit=104 inactupper=25 local=4114 noactive=28 pure=9 twist=892
+174 OUT 143 Dslot=825 KMfit=104 inactupper=25 local=4114 noactive=28 pure=9 twist=892
+175 OUT 25 Dslot=165 KMfit=32 inactupper=8 local=701 noactive=3 twist=236
+176 OUT 25 Dslot=162 KMfit=32 inactupper=8 local=712 noactive=3 twist=236
+177 OUT 159 Dslot=733 KMfit=103 inactupper=43 local=4395 noactive=17 pure=2 twist=727
+178 OUT 144 Dslot=640 KMfit=110 inactupper=35 local=4379 noactive=16 pure=3 twist=732
+179 OUT 143 Dslot=825 KMfit=104 inactupper=25 local=4114 noactive=28 pure=9 twist=892
+180 OUT 143 Dslot=825 KMfit=104 inactupper=25 local=4114 noactive=28 pure=9 twist=892
+181 OUT 25 Dslot=165 KMfit=32 inactupper=8 local=701 noactive=3 twist=236
+182 OUT 159 Dslot=733 KMfit=103 inactupper=43 local=4395 noactive=17 pure=2 twist=727
+183 OUT 144 Dslot=640 KMfit=110 inactupper=35 local=4379 noactive=16 pure=3 twist=732
+184 OUT 25 Dslot=162 KMfit=32 inactupper=8 local=712 noactive=3 twist=236
+185 OUT 25 Dslot=165 KMfit=32 inactupper=8 local=701 noactive=3 twist=236
+186 OUT 159 Dslot=733 KMfit=103 inactupper=43 local=4395 noactive=17 pure=2 twist=727
+187 OUT 144 Dslot=640 KMfit=110 inactupper=35 local=4379 noactive=16 pure=3 twist=732
+188 OUT 25 Dslot=162 KMfit=32 inactupper=8 local=712 noactive=3 twist=236
+189 PASS 175 Dslot=1615 KMfit=392 inactupper=67 local=369 noactive=28 twist=694 width=944
+190 PASS 9 Dslot=10 twist=72
+191 OUT 31 Dslot=249 KMfit=46 local=1086 noactive=15 twist=326
+192 OUT 31 Dslot=249 KMfit=46 local=1086 noactive=15 twist=326
+193 OUT 31 Dslot=249 KMfit=46 local=1086 noactive=15 twist=326
+194 OUT 31 Dslot=249 KMfit=46 local=1086 noactive=15 twist=326
+195 PASS 9 Dslot=11 twist=72
+196 PASS 9 Dslot=13 KMfit=2 pure=2 twist=72
+197 OUT 24 Dslot=173 KMfit=46 local=1045 noactive=11 twist=234
+198 OUT 24 Dslot=168 KMfit=46 local=1056 noactive=11 twist=234
+199 OUT 146 Dslot=691 KMfit=115 inactupper=29 local=5179 noactive=21 twist=714 width=12
+200 OUT 97 Dslot=615 KMfit=79 inactupper=9 local=4253 noactive=27 pure=2 twist=672 width=16
+201 OUT 99 Dslot=511 KMfit=84 inactupper=9 local=3875 noactive=33 twist=634 width=16
+202 OUT 99 Dslot=511 KMfit=84 inactupper=9 local=3875 noactive=33 twist=634 width=16
+203 OUT 24 Dslot=173 KMfit=46 local=1045 noactive=11 twist=234
+204 OUT 24 Dslot=168 KMfit=46 local=1056 noactive=11 twist=234
+205 OUT 146 Dslot=691 KMfit=115 inactupper=29 local=5179 noactive=21 twist=714 width=12
+206 OUT 97 Dslot=615 KMfit=79 inactupper=9 local=4253 noactive=27 pure=2 twist=672 width=16
+207 OUT 99 Dslot=511 KMfit=84 inactupper=9 local=3875 noactive=33 twist=634 width=16
+208 OUT 99 Dslot=511 KMfit=84 inactupper=9 local=3875 noactive=33 twist=634 width=16
+209 OUT 24 Dslot=173 KMfit=46 local=1045 noactive=11 twist=234
+210 OUT 146 Dslot=691 KMfit=115 inactupper=29 local=5179 noactive=21 twist=714 width=12
+211 OUT 97 Dslot=615 KMfit=79 inactupper=9 local=4253 noactive=27 pure=2 twist=672 width=16
+212 OUT 24 Dslot=168 KMfit=46 local=1056 noactive=11 twist=234
+213 OUT 24 Dslot=173 KMfit=46 local=1045 noactive=11 twist=234
+214 OUT 146 Dslot=691 KMfit=115 inactupper=29 local=5179 noactive=21 twist=714 width=12
+215 OUT 97 Dslot=615 KMfit=79 inactupper=9 local=4253 noactive=27 pure=2 twist=672 width=16
+216 OUT 24 Dslot=168 KMfit=46 local=1056 noactive=11 twist=234
+217 PASS 32 Dslot=257 KMfit=48 inactupper=8 local=163 noactive=2 twist=246 width=112
+218 PASS 9 Dslot=10 pure=1 twist=72
+219 OUT 27 Dslot=242 KMfit=46 local=1034 noactive=13 twist=268 width=32
+220 OUT 27 Dslot=242 KMfit=46 local=1034 noactive=13 twist=268 width=32
+221 OUT 27 Dslot=242 KMfit=46 local=1034 noactive=13 twist=268 width=32
+222 OUT 27 Dslot=242 KMfit=46 local=1034 noactive=13 twist=268 width=32
+223 PASS 9 Dslot=11 twist=72
+224 PASS 9 Dslot=16 KMfit=2 pure=2 twist=72
+225 OUT 25 Dslot=194 KMfit=46 local=882 noactive=12 twist=232 width=32
+226 OUT 31 Dslot=249 KMfit=46 inactupper=1 local=1207 noactive=12 twist=290 width=32
+227 OUT 133 Dslot=522 KMfit=121 inactupper=24 local=4887 noactive=22 twist=632 width=16
+228 OUT 86 Dslot=455 KMfit=74 inactupper=9 local=3832 noactive=25 pure=2 twist=516 width=16
+229 OUT 102 Dslot=593 KMfit=86 inactupper=9 local=3935 noactive=33 pure=1 twist=629 width=16
+230 OUT 102 Dslot=593 KMfit=86 inactupper=9 local=3935 noactive=33 pure=1 twist=629 width=16
+231 OUT 25 Dslot=194 KMfit=46 local=882 noactive=12 twist=232 width=32
+232 OUT 31 Dslot=249 KMfit=46 inactupper=1 local=1207 noactive=12 twist=290 width=32
+233 OUT 133 Dslot=522 KMfit=121 inactupper=24 local=4887 noactive=22 twist=632 width=16
+234 OUT 86 Dslot=455 KMfit=74 inactupper=9 local=3832 noactive=25 pure=2 twist=516 width=16
+235 OUT 102 Dslot=593 KMfit=86 inactupper=9 local=3935 noactive=33 pure=1 twist=629 width=16
+236 OUT 102 Dslot=593 KMfit=86 inactupper=9 local=3935 noactive=33 pure=1 twist=629 width=16
+237 OUT 25 Dslot=194 KMfit=46 local=882 noactive=12 twist=232 width=32
+238 OUT 133 Dslot=522 KMfit=121 inactupper=24 local=4887 noactive=22 twist=632 width=16
+239 OUT 86 Dslot=455 KMfit=74 inactupper=9 local=3832 noactive=25 pure=2 twist=516 width=16
+240 OUT 31 Dslot=249 KMfit=46 inactupper=1 local=1207 noactive=12 twist=290 width=32
+241 OUT 25 Dslot=194 KMfit=46 local=882 noactive=12 twist=232 width=32
+242 OUT 133 Dslot=522 KMfit=121 inactupper=24 local=4887 noactive=22 twist=632 width=16
+243 OUT 86 Dslot=455 KMfit=74 inactupper=9 local=3832 noactive=25 pure=2 twist=516 width=16
+244 OUT 31 Dslot=249 KMfit=46 inactupper=1 local=1207 noactive=12 twist=290 width=32
+245 PASS 43 Dslot=410 KMfit=48 inactupper=14 local=67 noactive=3 twist=406 width=128
+246 PASS 9 Dslot=7 twist=72
+247 OUT 29 Dslot=170 KMfit=32 inactupper=8 local=1101 noactive=4 twist=256
+248 OUT 29 Dslot=170 KMfit=32 inactupper=8 local=1101 noactive=4 twist=256
+249 OUT 29 Dslot=170 KMfit=32 inactupper=8 local=1101 noactive=4 twist=256
+250 OUT 29 Dslot=170 KMfit=32 inactupper=8 local=1101 noactive=4 twist=256
+251 PASS 9 Dslot=7 twist=72
+252 PASS 9 Dslot=9 twist=72
+253 OUT 38 Dslot=247 KMfit=56 inactupper=8 local=1381 noactive=7 twist=344
+254 OUT 38 Dslot=238 KMfit=56 inactupper=8 local=1371 noactive=7 twist=342
+255 OUT 192 Dslot=1143 KMfit=92 inactupper=43 local=5541 noactive=34 pure=4 twist=1111
+256 OUT 158 Dslot=1025 KMfit=87 inactupper=25 local=4601 noactive=40 pure=7 twist=1070
+257 OUT 181 Dslot=1026 KMfit=107 inactupper=35 local=5105 noactive=40 pure=4 twist=1096
+258 OUT 181 Dslot=1026 KMfit=107 inactupper=35 local=5105 noactive=40 pure=4 twist=1096
+259 OUT 38 Dslot=247 KMfit=56 inactupper=8 local=1381 noactive=7 twist=344
+260 OUT 38 Dslot=238 KMfit=56 inactupper=8 local=1371 noactive=7 twist=342
+261 OUT 192 Dslot=1143 KMfit=92 inactupper=43 local=5541 noactive=34 pure=4 twist=1111
+262 OUT 158 Dslot=1025 KMfit=87 inactupper=25 local=4601 noactive=40 pure=7 twist=1070
+263 OUT 181 Dslot=1026 KMfit=107 inactupper=35 local=5105 noactive=40 pure=4 twist=1096
+264 OUT 181 Dslot=1026 KMfit=107 inactupper=35 local=5105 noactive=40 pure=4 twist=1096
+265 OUT 38 Dslot=247 KMfit=56 inactupper=8 local=1381 noactive=7 twist=344
+266 OUT 192 Dslot=1143 KMfit=92 inactupper=43 local=5541 noactive=34 pure=4 twist=1111
+267 OUT 158 Dslot=1025 KMfit=87 inactupper=25 local=4601 noactive=40 pure=7 twist=1070
+268 OUT 38 Dslot=238 KMfit=56 inactupper=8 local=1371 noactive=7 twist=342
+269 OUT 38 Dslot=247 KMfit=56 inactupper=8 local=1381 noactive=7 twist=344
+270 OUT 192 Dslot=1143 KMfit=92 inactupper=43 local=5541 noactive=34 pure=4 twist=1111
+271 OUT 158 Dslot=1025 KMfit=87 inactupper=25 local=4601 noactive=40 pure=7 twist=1070
+272 OUT 38 Dslot=238 KMfit=56 inactupper=8 local=1371 noactive=7 twist=342
+273 PASS 151 Dslot=1290 KMfit=322 inactupper=62 local=194 noactive=26 twist=500 width=832
+274 PASS 9 Dslot=10 pure=1 twist=72
+275 OUT 24 Dslot=173 KMfit=46 local=989 noactive=11 twist=232
+276 OUT 24 Dslot=173 KMfit=46 local=989 noactive=11 twist=232
+277 OUT 24 Dslot=173 KMfit=46 local=989 noactive=11 twist=232
+278 OUT 24 Dslot=173 KMfit=46 local=989 noactive=11 twist=232
+279 PASS 9 Dslot=10 twist=72
+280 PASS 9 Dslot=18 KMfit=2 pure=2 twist=72
+281 OUT 28 Dslot=238 KMfit=46 local=1156 noactive=13 twist=296
+282 OUT 24 Dslot=171 KMfit=46 local=1025 noactive=11 twist=234
+283 OUT 135 Dslot=649 KMfit=101 inactupper=29 local=4717 noactive=19 twist=635 width=8
+284 OUT 89 Dslot=449 KMfit=77 inactupper=9 local=3836 noactive=27 twist=576 width=16
+285 OUT 89 Dslot=620 KMfit=67 inactupper=9 local=3882 noactive=25 pure=1 twist=633 width=12
+286 OUT 89 Dslot=620 KMfit=67 inactupper=9 local=3882 noactive=25 pure=1 twist=633 width=12
+287 OUT 28 Dslot=238 KMfit=46 local=1156 noactive=13 twist=296
+288 OUT 24 Dslot=171 KMfit=46 local=1025 noactive=11 twist=234
+289 OUT 135 Dslot=649 KMfit=101 inactupper=29 local=4717 noactive=19 twist=635 width=8
+290 OUT 89 Dslot=449 KMfit=77 inactupper=9 local=3836 noactive=27 twist=576 width=16
+291 OUT 89 Dslot=620 KMfit=67 inactupper=9 local=3882 noactive=25 pure=1 twist=633 width=12
+292 OUT 89 Dslot=620 KMfit=67 inactupper=9 local=3882 noactive=25 pure=1 twist=633 width=12
+293 OUT 28 Dslot=238 KMfit=46 local=1156 noactive=13 twist=296
+294 OUT 135 Dslot=649 KMfit=101 inactupper=29 local=4717 noactive=19 twist=635 width=8
+295 OUT 89 Dslot=449 KMfit=77 inactupper=9 local=3836 noactive=27 twist=576 width=16
+296 OUT 24 Dslot=171 KMfit=46 local=1025 noactive=11 twist=234
+297 OUT 28 Dslot=238 KMfit=46 local=1156 noactive=13 twist=296
+298 OUT 135 Dslot=649 KMfit=101 inactupper=29 local=4717 noactive=19 twist=635 width=8
+299 OUT 89 Dslot=449 KMfit=77 inactupper=9 local=3836 noactive=27 twist=576 width=16
+300 OUT 24 Dslot=171 KMfit=46 local=1025 noactive=11 twist=234
+301 PASS 32 Dslot=257 KMfit=66 inactupper=8 local=197 noactive=2 twist=228 width=128
+302 PASS 9 Dslot=10 pure=1 twist=72
+303 OUT 25 Dslot=204 KMfit=46 local=940 noactive=12 twist=234 width=32
+304 OUT 25 Dslot=204 KMfit=46 local=940 noactive=12 twist=234 width=32
+305 OUT 25 Dslot=204 KMfit=46 local=940 noactive=12 twist=234 width=32
+306 OUT 25 Dslot=204 KMfit=46 local=940 noactive=12 twist=234 width=32
+307 PASS 9 Dslot=11 twist=72
+308 PASS 9 Dslot=16 KMfit=2 pure=2 twist=72
+309 OUT 25 Dslot=211 KMfit=46 local=1037 noactive=12 twist=238 width=32
+310 OUT 30 Dslot=222 KMfit=46 inactupper=1 local=1178 noactive=11 twist=262 width=32
+311 OUT 125 Dslot=484 KMfit=109 inactupper=24 local=4594 noactive=20 twist=595 width=12
+312 OUT 100 Dslot=593 KMfit=86 inactupper=9 local=3845 noactive=33 twist=622 width=16
+313 OUT 86 Dslot=463 KMfit=74 inactupper=9 local=3772 noactive=25 pure=1 twist=514 width=16
+314 OUT 86 Dslot=463 KMfit=74 inactupper=9 local=3772 noactive=25 pure=1 twist=514 width=16
+315 OUT 25 Dslot=211 KMfit=46 local=1037 noactive=12 twist=238 width=32
+316 OUT 30 Dslot=222 KMfit=46 inactupper=1 local=1178 noactive=11 twist=262 width=32
+317 OUT 125 Dslot=484 KMfit=109 inactupper=24 local=4594 noactive=20 twist=595 width=12
+318 OUT 100 Dslot=593 KMfit=86 inactupper=9 local=3845 noactive=33 twist=622 width=16
+319 OUT 86 Dslot=463 KMfit=74 inactupper=9 local=3772 noactive=25 pure=1 twist=514 width=16
+320 OUT 86 Dslot=463 KMfit=74 inactupper=9 local=3772 noactive=25 pure=1 twist=514 width=16
+321 OUT 25 Dslot=211 KMfit=46 local=1037 noactive=12 twist=238 width=32
+322 OUT 125 Dslot=484 KMfit=109 inactupper=24 local=4594 noactive=20 twist=595 width=12
+323 OUT 100 Dslot=593 KMfit=86 inactupper=9 local=3845 noactive=33 twist=622 width=16
+324 OUT 30 Dslot=222 KMfit=46 inactupper=1 local=1178 noactive=11 twist=262 width=32
+325 OUT 25 Dslot=211 KMfit=46 local=1037 noactive=12 twist=238 width=32
+326 OUT 125 Dslot=484 KMfit=109 inactupper=24 local=4594 noactive=20 twist=595 width=12
+327 OUT 100 Dslot=593 KMfit=86 inactupper=9 local=3845 noactive=33 twist=622 width=16
+328 OUT 30 Dslot=222 KMfit=46 inactupper=1 local=1178 noactive=11 twist=262 width=32
+329 PASS 10 Dslot=17 KMfit=2 local=5 pure=4 twist=90
+330 PASS 10 Dslot=1 pure=2 twist=90
+331 OUT 222 Dslot=947 KMfit=274 inactupper=12 local=6786 noactive=111 pure=45 twist=1894
+332 OUT 222 Dslot=947 KMfit=274 inactupper=12 local=6786 noactive=111 pure=45 twist=1894
+333 OUT 222 Dslot=947 KMfit=274 inactupper=12 local=6786 noactive=111 pure=45 twist=1894
+334 OUT 222 Dslot=947 KMfit=274 inactupper=12 local=6786 noactive=111 pure=45 twist=1894
+335 PASS 10 local=1 pure=1 twist=90
+336 PASS 10 KMfit=2 pure=2 twist=90
+337 OUT 199 Dslot=834 KMfit=256 inactupper=12 local=6637 noactive=94 pure=65 twist=1760
+338 OUT 138 Dslot=586 KMfit=64 inactupper=5 local=4040 noactive=68 pure=52 twist=1262
+339 OUT 779 Dslot=2309 KMfit=471 inactupper=79 local=29796 noactive=300 pure=295 twist=3876 width=24
+340 OUT 735 Dslot=1837 KMfit=426 inactupper=22 local=26409 noactive=391 pure=279 twist=3751 width=28
+341 OUT 560 Dslot=1708 KMfit=331 inactupper=22 local=21317 noactive=281 pure=294 twist=3151 width=18
+342 OUT 560 Dslot=1708 KMfit=331 inactupper=22 local=21317 noactive=281 pure=294 twist=3151 width=18
+343 OUT 199 Dslot=834 KMfit=256 inactupper=12 local=6637 noactive=94 pure=65 twist=1760
+344 OUT 138 Dslot=586 KMfit=64 inactupper=5 local=4040 noactive=68 pure=52 twist=1262
+345 OUT 779 Dslot=2309 KMfit=471 inactupper=79 local=29796 noactive=300 pure=295 twist=3876 width=24
+346 OUT 735 Dslot=1837 KMfit=426 inactupper=22 local=26409 noactive=391 pure=279 twist=3751 width=28
+347 OUT 560 Dslot=1708 KMfit=331 inactupper=22 local=21317 noactive=281 pure=294 twist=3151 width=18
+348 OUT 560 Dslot=1708 KMfit=331 inactupper=22 local=21317 noactive=281 pure=294 twist=3151 width=18
+349 OUT 199 Dslot=834 KMfit=256 inactupper=12 local=6637 noactive=94 pure=65 twist=1760
+350 OUT 779 Dslot=2309 KMfit=471 inactupper=79 local=29796 noactive=300 pure=295 twist=3876 width=24
+351 OUT 735 Dslot=1837 KMfit=426 inactupper=22 local=26409 noactive=391 pure=279 twist=3751 width=28
+352 OUT 138 Dslot=586 KMfit=64 inactupper=5 local=4040 noactive=68 pure=52 twist=1262
+353 OUT 199 Dslot=834 KMfit=256 inactupper=12 local=6637 noactive=94 pure=65 twist=1760
+354 OUT 779 Dslot=2309 KMfit=471 inactupper=79 local=29796 noactive=300 pure=295 twist=3876 width=24
+355 OUT 735 Dslot=1837 KMfit=426 inactupper=22 local=26409 noactive=391 pure=279 twist=3751 width=28
+356 OUT 138 Dslot=586 KMfit=64 inactupper=5 local=4040 noactive=68 pure=52 twist=1262
+357 OUT 0 KMfit=1
+358 OUT 0 KMfit=1
+359 OUT 0 KMfit=1
+360 OUT 0 KMfit=1
+361 OUT 0 KMfit=1
+362 OUT 0 KMfit=1
+363 OUT 0 KMfit=1
+364 OUT 0 KMfit=1
+365 OUT 0 KMfit=1
+366 OUT 0 KMfit=1
+367 OUT 0 KMfit=1
+368 OUT 0 KMfit=1
+369 OUT 0 KMfit=1
+370 OUT 0 KMfit=1
+371 OUT 0 KMfit=1
+372 OUT 0 KMfit=1
+373 OUT 0 KMfit=1
+374 OUT 0 KMfit=1
+375 OUT 0 KMfit=1
+376 OUT 0 KMfit=1
+377 OUT 0 KMfit=1
+378 OUT 0 KMfit=1
+379 OUT 0 KMfit=1
+380 OUT 0 KMfit=1
+381 OUT 0 KMfit=1
+382 OUT 0 KMfit=1
+383 OUT 0 KMfit=1
+384 OUT 0 KMfit=1
+385 PASS 9 Dslot=4 local=12 pure=1 twist=66
+386 PASS 9 Dslot=4 local=12 pure=1 twist=66
+387 PASS 9 Dslot=4 local=12 pure=8 twist=72
+388 PASS 9 Dslot=5 local=20 pure=3 twist=64
+389 PASS 9 Dslot=5 local=20 pure=4 twist=64
+390 PASS 9 Dslot=4 local=12 twist=66
+391 PASS 9 Dslot=10 pure=1 twist=72
+392 PASS 9 local=16 twist=62
+393 PASS 9 Dslot=12 pure=2 twist=72
+394 PASS 10 local=20 pure=8 twist=86
+395 PASS 9 Dslot=4 local=12 twist=66
+396 PASS 9 Dslot=5 local=20 twist=62
+397 PASS 9 Dslot=5 local=22 pure=1 twist=61
+398 PASS 9 Dslot=4 local=12 twist=66
+399 PASS 9 Dslot=10 twist=72
+400 PASS 9 local=16 twist=62
+401 PASS 9 Dslot=12 pure=2 twist=72
+402 PASS 10 local=22 pure=1 twist=79
+403 PASS 9 Dslot=5 local=22 pure=1 twist=61
+404 PASS 9 Dslot=5 local=20 twist=62
+405 PASS 9 Dslot=9 pure=1 twist=72
+406 PASS 9 local=16 twist=62
+407 PASS 9 Dslot=13 twist=72
+408 PASS 10 local=22 pure=1 twist=79
+409 PASS 9 Dslot=6 KMfit=1 local=32 pure=1 twist=57
+410 PASS 9 Dslot=16 local=2 pure=3 twist=72
+411 PASS 10 KMfit=2 local=36 pure=3 twist=76
+412 PASS 10 KMfit=2 local=36 pure=4 twist=76
+413 PASS 11 KMfit=3 local=40 pure=8 twist=99

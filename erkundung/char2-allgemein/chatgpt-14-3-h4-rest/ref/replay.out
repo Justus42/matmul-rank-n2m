@@ -1,0 +1,32 @@
+input/rest-branches.jsonl: OK
+input/rest.jsonl: OK
+scalar orbits 6532 rows 8336
+formal raw full 9 6 11 36
+slot result [((6, 0, 'keep'), 56), ((7, 0, 'keep'), 256), ((7, 1, 'keep'), 28), ((7, 2, 'keep'), 24), ((8, 0, 'keep'), 996), ((8, 0, 'out'), 172), ((8, 1, 'keep'), 116), ((8, 2, 'keep'), 64), ((9, 0, 'keep'), 1440), ((9, 0, 'out'), 956), ((9, 1, 'keep'), 240), ((9, 1, 'out'), 144), ((9, 2, 'out'), 56), ((10, 0, 'out'), 3008), ((10, 1, 'out'), 764), ((10, 2, 'out'), 16)] remain masks 108 branches 3220
+graphprep unique 3204 graphs 5548 reject {'twist': 1744}
+representatives 83 branches 532 kap/k Counter({(9, 1): 32, (9, 0): 31, (7, 1): 7, (8, 0): 6, (8, 1): 6, (7, 0): 1})
+graphprep unique 83 graphs 413 reject {'twist': 132}
+rawprep reps 39 graphs 309 reject {'twist': 120}
+rawprep reps 1 graphs 88 reject {}
+scalar.in: OK
+orbits.jsonl: OK
+price.in: OK
+price-map.jsonl: OK
+refine.in: OK
+refine-map.jsonl: OK
+raw.in: OK
+raw-map.jsonl: OK
+fixed.in: OK
+price-fast Counter({'PASS': 4260, 'OUT': 1288}) 1916 92 {(6, 0): 56, (7, 0): 256, (7, 1): 28, (7, 2): 24, (8, 0): 844, (8, 1): 116, (8, 2): 64, (9, 0): 288, (9, 1): 240}
+price-joint Counter({'OUT': 3480, 'PASS': 780}) 532 16 {(7, 0): 4, (7, 1): 28, (8, 0): 44, (8, 1): 44, (9, 0): 204, (9, 1): 208}
+fit Counter({'OUT': 332, 'PASS': 81}) branches 256 masks 8 reps 39 {(7, 1): 4, (8, 1): 44, (9, 1): 208}
+raw Counter({'OUT': 240, 'PASS': 69}) branches 256 masks 8 reps 39 {(7, 1): 4, (8, 1): 44, (9, 1): 208}
+215 [5, 21, 48, 98, 115, 157, 360, 466] 19761 1
+stats {'active': 11521, 'purewidth': 885, 'normalprice': 3568, 'Brent': 1910, 'normalspan': 1620, 'pureprice': 256, 'pass': 1} U cache CacheInfo(hits=0, misses=1, maxsize=None, currsize=1)
+fixed U independent KM ranks [13, 13, 13, 15, 15, 15, 15] normal rank 14
+1 LIMIT 201 Dslot=20837 local=1675 native=613 noactive=169 pure=4725
+Referenzvergleich: identisch
+
+real	3m40.962s
+user	5m17.703s
+sys	0m4.647s

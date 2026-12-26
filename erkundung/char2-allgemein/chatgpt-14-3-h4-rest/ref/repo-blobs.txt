@@ -1,0 +1,13 @@
+d845c1cf42eb77dd68a9894163a188787d7da6a0f081f38e10d9370529f938f7  erkundung/char2-allgemein/auftrag-chatgpt-14-3-h4-rest.md
+5c1918f56dba1ec3c7ac7a74986198d7e64201800357ed4638b2ef3b6c7eb6ae  erkundung/char2-allgemein/antigravity-gegenlesung-reste.md
+05e417c200c8c8c75b1bb277f889f25f96805ff106885e060738db67e527ca75  erkundung/char2-allgemein/chatgpt-14-3-h4.md
+f76a12928274a82190e6cfb11b8bd09e090f147a445f88b596c5f4d7ee9358ee  erkundung/char2-allgemein/chatgpt-14-3-h4-nichtbinaer.md
+fda7f3be2529ac1e335cec34251b69e5604854dc3876bb5560bc88414fa65f2d  erkundung/char2-allgemein/chatgpt-14-3-h4-nichtbinaer/ref/rest.jsonl
+32137f89dc043199a98c1e074ed295e92937dc95fccf9aa3da730e3aade42192  erkundung/char2-allgemein/chatgpt-14-3-h4-nichtbinaer/ref/rest-branches.jsonl
+3b9cb32ee362a4c500cf078ff65d9b03e73bfb4a6326e3e74c609e1d9ce47d42  erkundung/char2-allgemein/chatgpt-14-3-h5-nichtbinaer-rest.md
+239c38ac14b888d68b8565e330d28e0363bed382b656c74f1585c7a2aaef0748  erkundung/char2-allgemein/chatgpt-14-3-h5-saettigung.md
+57b2ff40f0daf0390630d61f9fb423557f70b9f9ce5b3041efa33fa81ef22cca  erkundung/char2-allgemein/chatgpt-14-3-h5-ungesaettigt.md
+e6cec6654d6e6d4bb2a8ac2cc9082f754645315d0eb3ed26733a4d2258f76283  erkundung/moonshots/claude/opus-theta-zwei-laenge.md
+7ce603bfc6257225ab21c645fc516b09daabf663011c775d10ca6186295f698f  erkundung/moonshots/claude/opus-satz-k-d-allgemein.md
+6a949470e881a37c2a95a7cc6b78fe54ddad8c1198aa2371addab99965b36216  erkundung/moonshots/claude/opus-theta-zwei-allgemein.md
+1dd34ba9c7b908f0cd263fd786f0e16a39b1bf4289aa667a9574c6d43b0ee452  erkundung/moonshots/claude/fable-theta-zwei.md

@@ -1,0 +1,1 @@
+quotient test {'pattern': 14016, (8, 0, True): 996, (7, 0, True): 256, (6, 0, True): 56, (8, 1, True): 116, (7, 1, True): 28, (8, 2, True): 64, (7, 2, True): 24, (9, 0, True): 1440, (9, 1, True): 240} remaining 3220 108 cache CacheInfo(hits=6908, misses=13700, maxsize=None, currsize=13700)
