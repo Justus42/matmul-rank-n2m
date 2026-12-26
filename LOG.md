@@ -12401,3 +12401,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Der Begleitchat hat den Prüfer nachlaufen lassen.
 - **Neue Aufträge:** `chatgpt-14-3-h4-achter`, `antigravity-m15-qm`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundachtzehnter Teil: Sechzehner-Satz, zweiter Anlauf an Astra
+
+- **Neuer Auftrag:** `astra-sechzehner-zwei`. Er baut auf Opus' Vorschlägen aus der Gegenlesung auf: V1′ mit Lemma-S-Zusatz und a = d_Ω + q.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
