@@ -593,4 +593,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **26.12., 09:35:** Sechzehner-Satz an Astra (Codex, medium). Astra-Texte liest später Opus oder Helium gegen.
   - LOG-Teil 1012, nächster der 1013 (Zahlwort „tausendunddreizehnter“).
 - **26.12., 10:00:** #2126 (Sättigungsstarre) und #2127 (Astra, Sechzehner) aufgenommen. Gegenlesung beider steht aus (andere Familie: Opus).
-  - LOG-Teil 1013, nächster der 1014 (Zahlwort „tausendvierzehnter“).
+  - LOG-Teil 1013, nächster der 1014 (Zahlwort „tausendundvierzehnter“).
