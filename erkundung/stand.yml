@@ -378,6 +378,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: astra-sechzehner-zwei, an: "Codex", modell: "GPT-6.2 Astra, Reasoning high empfohlen", gegenstand: "F₂: Sechzehner-Satz, zweiter Anlauf (V1′ mit Lemma-S-Zusatz, a = d_Ω + q)", datei: "erkundung/moonshots/auftrag-astra-sechzehner-zwei.md", status: abgelegt, seit: "2026-12-26" }
   - { id: chatgpt-14-3-h4-achter, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.3, H4 außen, die 44 Achter- und 4 Siebenerzweige", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-3-h4-achter.md", status: abgelegt, seit: "2026-12-26" }
   - { id: antigravity-m15-qm, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "F₂: m = 15, Schlüsselregister für die 18 Qm-Zeilen und Anwendung der Werkzeuge", datei: "erkundung/char2-allgemein/auftrag-antigravity-m15-qm.md", status: abgelegt, seit: "2026-12-26" }
   - { id: chatgpt-14-3-h4-klebung, an: ChatGPT, modell: "Dot", gegenstand: "F₂: 14.3, H4 außen, die 220 verbliebenen Zweige (Klebung der Orientierungen, Fehlerwerte)", datei: "erkundung/char2-allgemein/auftrag-chatgpt-14-3-h4-klebung.md", status: zurueck, seit: "2026-12-26" }
