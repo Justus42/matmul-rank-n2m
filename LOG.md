@@ -12322,3 +12322,9 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Neuer Auftrag:** `antigravity-m15-u-vier-rest` (die letzten sechs Modelle bei u = 4, Neun-Bit-Signatur und Registerkreuzung).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 26.12.2026 · Erkundung außerhalb der Stufen, tausendundneunter Teil: gesättigter Inaktivraum bei H5
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-14-3-h5-saettigung.md` mit Prüferordner (nicht gegengelesen). Alle gesättigten Zweige sind ausgeschlossen, auch die ganze Schicht u = 1. Es bleiben 280 Masken. Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-14-3-h5-saettigung.txt`.
+- **Neuer Auftrag:** `chatgpt-14-3-h5-kappa-zehn`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

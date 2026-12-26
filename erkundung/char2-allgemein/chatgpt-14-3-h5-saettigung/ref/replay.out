@@ -1,0 +1,15 @@
+input/pilot-u0-0.jsonl: OK
+input/pilot-u0-1.jsonl: OK
+input/pilot-u1-0.jsonl: OK
+1 0 {'input-branch': 31, 'sat-out': 31, 'mask-out': 31, 'input-mask': 31, 'rest-mask': 0, 'rest-branch': 0} remaining (k,kappa) []
+0 1 {'input-branch': 3264, 'sat-out': 2832, 'input-mask': 816, 'mask-out': 576, 'rest-mask': 240, 'rest-branch': 432} remaining (k,kappa) [((0, 10), 432)]
+0 0 {'input-branch': 1856, 'sat-out': 1248, 'input-mask': 120, 'mask-out': 80, 'rest-mask': 40, 'rest-branch': 608} remaining (k,kappa) [((0, 8), 4), ((0, 9), 48), ((0, 10), 260), ((1, 8), 4), ((1, 9), 48), ((1, 10), 244)]
+total {'input-branch': 5151, 'sat-out': 4111, 'mask-out': 687, 'input-mask': 967, 'rest-mask': 280, 'rest-branch': 1040}
+independent raw models: {0: 432, 1: 3073} including nontrivial kernel-bit lift
+independent quotient witnesses 24 all six-dimensional, true Brent target contained
+independent KM control C pair 17 1 failed contractions [(1, (1, 8)), (2, (1, 8)), (3, (1, 8)), (4, (1, 8)), (6, (1, 8)), (7, (1, 8))]
+independent formal 9 1698 6
+independent formal 10 20082 36
+independent formal 11 100650 186
+FALSE assertion detected: saturated group rank is 10, not <10
+References match; false control returned 1; full run returned 0.
