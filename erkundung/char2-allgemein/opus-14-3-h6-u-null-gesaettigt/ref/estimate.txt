@@ -1,0 +1,2 @@
+samples 100 mean_local_combinations 20447.7
+K4=46 no_combination=23 ok=31
