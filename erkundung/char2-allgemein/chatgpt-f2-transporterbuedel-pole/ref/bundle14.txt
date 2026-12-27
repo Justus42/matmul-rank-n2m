@@ -1,0 +1,3 @@
+counts [('all', 32316), ('generic', 19806), ('generic-fold', 12510), ('nonbinary-fold', 2656), (('miss', 10, False), 436), (('miss', 10, True), 1154), (('miss', 11, False), 387), (('miss', 11, True), 1184), (('miss', 2, True), 60), (('miss', 3, True), 382), (('miss', 4, True), 1266), (('miss', 5, False), 80), (('miss', 5, True), 2566), (('miss', 6, False), 391), (('miss', 6, True), 3384), (('miss', 7, False), 443), (('miss', 7, True), 2820), (('miss', 8, False), 480), (('miss', 8, True), 2457), (('miss', 9, False), 439), (('miss', 9, True), 1877)]
+B [] Q []
+kept 0

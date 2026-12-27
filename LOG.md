@@ -12532,3 +12532,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Der Begleitchat hat beide Prüfer ohne FULL nachlaufen lassen, siehe `begleitchat-lauf-defektquotient-und-h6.txt`.
 - **Neue Aufträge:** `chatgpt-m15-r3h-nr23`, `opus-14-3-h6-punktrelation`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendunddreißigster Teil: Transporterbündel und Polpreis
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-transporterbuedel-pole.md` mit Prüferordner (nicht gegengelesen).
+  - Dot hat ihn auf freien Auftrag von Justus erarbeitet.
+  - Inhalt: Sätze B, Pol, 9, S und F sowie der Ein-Defekt-Satz.
+  - Folgen: Bei den R3h-Zeilen Nr. 14, 20 und 23 fallen alle h = 8 und bei j(ℒ) = 3 alle h = 7.
+  - Der Begleitchat hat den Prüfer am Stück nachlaufen lassen.
+- **Ersetzt:** Den noch nicht verteilten Auftrag `chatgpt-m15-r3h-nr23` hat der Bericht überholt. Er ist entfernt; an seine Stelle tritt `chatgpt-m15-r3h-h-sieben`.
+- **Neue Aufträge:** `chatgpt-m15-r3h-h-sieben`, `opus-gegenlesung-mehrkanal-pole`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

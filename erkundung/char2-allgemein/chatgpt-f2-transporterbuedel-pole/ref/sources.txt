@@ -1,0 +1,12 @@
+Repository read-only: Justus42/matmul-rank-n2m, main at c1fa6e2d502e9808d236f6b54e8c0b2e9a81f53f.
+Git blobs, independently checked against connector and local source copy:
+erkundung/char2-allgemein/chatgpt-f2-rohrelationssatz.md bc3ba42790a8e0a8bdf61dde80853ba8fc477034
+erkundung/char2-allgemein/chatgpt-m15-r3h.md 43e72b802097653645ffd7ccb848dcf50cfab74e
+erkundung/char2-allgemein/chatgpt-m15-theta-drei.md 1d609d3e0dc2b5294bd5a7b500bb1d91faf7936f
+erkundung/char2-allgemein/chatgpt-m15-theta.md 35c184c07158b747149d549037b6f69000e801c8
+erkundung/char2-allgemein/chatgpt-bueschel-14-7.md 453959d6a751b2b336232767499fb713d6da11bb
+erkundung/char2-allgemein/antigravity-m15-qm.md a221fef15558901b709300d1f6acea401c1741b7
+erkundung/char2-allgemein/chatgpt-14-8-u-zwei.md dfb259f74a075d6847b3284f9c1ae1544c30081d
+Previous Dot report (delivered earlier, not assumed merged):
+chatgpt-defektquotient-mehrkanal.md SHA256 a9957166d166a5c23b158eaceda4eadd7bb24f8b89df26982de2ec615f9a9f8a
+All code is newly written for this work, except the reused general F2 basis routines linear.py from the previous Dot report.
