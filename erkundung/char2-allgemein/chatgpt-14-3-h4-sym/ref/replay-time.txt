@@ -1,0 +1,1 @@
+Rekonstruierte Hauptketten: Status 0 0; ca. 5:35 parallel; Vorbereitung und Kompilation zusätzlich ca. 1 Minute. Kontroll- und Abschlussprogramme mit PYTHONSAFEPATH=1 erneut gelaufen. POSIX-Wrapper syntaktisch geprüft, Komponenten und Referenzvergleich ausgeführt.

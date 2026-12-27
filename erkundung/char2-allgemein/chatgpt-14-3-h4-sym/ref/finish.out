@@ -1,0 +1,11 @@
+eight.txt processed 2454 positive 0 CAP 0
+fourteen.txt processed 402 positive 1 CAP 1
+nine.txt processed 1 positive 0 CAP 0
+six-eight.txt processed 165 positive 0 CAP 0
+seven.txt processed 1079 positive 0 CAP 0
+tail.txt processed 1 positive 0 CAP 0
+original rows 17284 -> 0
+remaining representatives 0
+branches 44 -> 0; graphs 6 -> 0
+qregister 1029 -> 0; models 6533 -> 0
+mask counts [(656, 11), (689, 11), (727, 11), (757, 11)] -> []
