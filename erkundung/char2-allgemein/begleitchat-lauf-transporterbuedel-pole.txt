@@ -1,0 +1,10 @@
+Nachlauf des Prüferordners chatgpt-f2-transporterbuedel-pole durch den Begleitchat, 27.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+Vorab: keine symbolischen Links, keine CLAUDE.md, keine Eingabedateien aus dem Repo (alle Register werden im Ordner erzeugt oder liegen unter ref/).
+Rückgabecode 0, Dauer 1030 s am Stück (Dot hatte die drei Teile nach eigener Angabe einzeln laufen lassen). Letzte Zeilen:
+exceptional registers match
+six-point transporters 6; missing-point defect rank 2; outside rank 12; canonical annihilator matches
+polar ranks [(0, 2), (2, 14)] rank-one endpoints [([1, 1, 0], 1, 2, 1), ([1, 1, 0], 1, 1, 2)]
+omitted alpha rank-three models 0 0
+additional audits match
+all three reference comparisons match

@@ -1,0 +1,3 @@
+Fano line-generation: full core 6, scalar 4/3, all single line deletions
+pure Fano rank 26
+diagonal independent local kernels 1386 missing-factor probe detected True

@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1029.**, der nächste der **1030.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1030.**, der nächste der **1031.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -615,3 +615,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **27.12., 11:45:** Dot Nr. 17 abgelegt (fällt), #2155 (Ganz gegengelesen, trägt) und #2157 (Opus u = 0 Rest) aufgenommen. Neu: Dot `chatgpt-rohrelationssatz` (allgemeiner Satz statt Nr. 11 allein), Opus `opus-14-3-h6-u-null-gesaettigt`. Offen: Helium `antigravity-14-3-h6-u-eins-zwei-rest`.
 - **27.12., 13:30:** Dots Rohrelationssatz abgelegt (gestapelt auf #2158). Neu: Opus `opus-gegenlesung-rohrelationssatz` (medium), Dot `chatgpt-defektquotient-mehrkanal`. Der Auftrag `chatgpt-rohrelationssatz` ist durch den Bericht erledigt, nicht mehr verteilen.
 - **27.12., 16:00:** Dot Mehrkanal abgelegt; #2160 (Rohrelationssatz gegengelesen, trägt), #2162 und #2161 (zwei Läufe, ρ′ = 1, κ₀ ∈ {13,14} bei u = 0 fallen; #2161 als `-b` abgelegt, PR #2161 wird geschlossen) aufgenommen. Neu: Dot `chatgpt-m15-r3h-nr23`, Opus `opus-14-3-h6-punktrelation`. Offen: Helium `antigravity-14-3-h6-u-eins-zwei-rest`.
+- **27.12., 18:00:** Dots Transporterbündel/Pole abgelegt (gestapelt auf #2163). Auftrag `chatgpt-m15-r3h-nr23` entfernt (überholt), neu `chatgpt-m15-r3h-h-sieben` und `opus-gegenlesung-mehrkanal-pole`. `opus-14-3-h6-punktrelation` aus #2163 gilt weiter.

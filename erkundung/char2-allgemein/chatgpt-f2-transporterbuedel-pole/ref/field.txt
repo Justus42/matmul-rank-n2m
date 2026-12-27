@@ -1,0 +1,5 @@
+2 types 3 span 3 plus target 5
+3 types 12 span 6 plus target 6
+3 six explicit types span full target
+5 types 48 span 6 plus target 6
+5 six explicit types span full target
