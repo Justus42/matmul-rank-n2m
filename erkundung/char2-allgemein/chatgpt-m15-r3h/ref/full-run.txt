@@ -1,0 +1,65 @@
+14 62
+15 217
+r 14 u 1 B 24 groups 67 done 67 maxsig 7 nodes 103 positive 61 CAP 0
+r 14 u 2 B 24 groups 74 done 74 maxsig 14 nodes 411 positive 68 CAP 0
+r 15 u 1 B 25 groups 689 done 689 maxsig 31 nodes 8329 positive 176 CAP 0
+r 15 u 1 B 26 groups 38 done 38 maxsig 30 nodes 540 positive 2 CAP 0
+r 15 u 2 B 25 groups 977 done 977 maxsig 57 nodes 87235 positive 731 CAP 0
+r 15 u 2 B 26 groups 110 done 110 maxsig 51 nodes 18750 positive 36 CAP 0
+r 14 u 1 B 24 groups 12505 done 12505 maxsig 15 nodes 80077 positive 2122 CAP 0
+Y rank 14 1 dOmega 1 rows 2122 distinct 2122 pass 2122 hist 26,27:720 26,28:1402
+r 15 u 1 B 25 groups 35058 done 35058 maxsig 107 nodes 1287421 positive 3656 CAP 0
+Y rank 15 1 dOmega 1 rows 3656 distinct 3656 pass 1896 hist 28,28:1760 28,29:1792 28,30:104
+r 15 u 1 B 26 groups 402 done 402 maxsig 51 nodes 8970 positive 108 CAP 0
+Y rank 15 1 dOmega 1 rows 108 distinct 108 pass 108 hist 28,29:96 28,30:12
+r 15 u 1 B 26 groups 81 done 81 maxsig 51 nodes 2778 positive 6 CAP 0
+Y rank 15 1 dOmega 2 rows 6 distinct 6 pass 6 hist 28,29:6
+r 14 u 2 B 24 groups 15 done 15 maxsig 15 nodes 792 positive 8 CAP 0
+Y rank 14 2 dOmega 1 rows 8 distinct 8 pass 8 hist 25,27:8
+r 15 u 2 B 25 groups 846 done 846 maxsig 107 nodes 1263718 positive 224 CAP 0
+Y rank 15 2 dOmega 1 rows 224 distinct 224 pass 112 hist 27,27:112 27,28:112
+r 15 u 2 B 26 groups 29 done 29 maxsig 51 nodes 16480 positive 16 CAP 0
+Y rank 15 2 dOmega 1 rows 16 distinct 16 pass 16 hist 27,28:16
+r 15 u 2 B 26 groups 13 done 13 maxsig 51 nodes 11512 positive 4 CAP 0
+Y rank 15 2 dOmega 2 rows 4 distinct 4 pass 4 hist 27,28:4
+saturation tests 552 pass 552 maxsig 4 EY hist 82:552
+saturation tests 272 pass 272 maxsig 30 EY hist 80:272
+r 14 u 1 B 24 groups 78629 done 78629 maxsig 15 nodes 757477 positive 1507 CAP 0
+Y rank 14 1 dOmega 2 rows 1507 distinct 1507 pass 1507 hist 26,27:612 26,28:895
+r 15 u 1 B 25 groups 171437 done 171437 maxsig 107 nodes 5271121 positive 1856 CAP 0
+Y rank 15 1 dOmega 2 rows 1856 distinct 1856 pass 1856 hist 28,28:1136 28,29:720
+r 15 u 1 B 26 groups 6445 done 6445 maxsig 51 nodes 131633 positive 206 CAP 0
+Y rank 15 1 dOmega 2 rows 206 distinct 206 pass 206 hist 28,29:72 28,30:2 29,30:52 29,31:80
+r 14 u 2 B 24 groups 2976 done 2976 maxsig 20 nodes 151228 positive 136 CAP 0
+Y rank 14 2 dOmega 2 rows 136 distinct 124 pass 136 hist 25,27:50 26,27:36 26,28:50
+r 15 u 2 B 25 groups 25268 done 25268 maxsig 111 nodes 39494781 positive 680 CAP 0
+Y rank 15 2 dOmega 2 rows 680 distinct 488 pass 680 hist 27,27:432 27,28:248
+r 15 u 2 B 26 groups 2452 done 2452 maxsig 67 nodes 2058114 positive 142 CAP 0
+Y rank 15 2 dOmega 2 rows 142 distinct 118 pass 142 hist 27,28:72 28,29:26 28,30:44
+r 14 u 3 B 24 groups 14 done 14 maxsig 20 nodes 5204 positive 2 CAP 0
+Y rank 14 3 dOmega 2 rows 2 distinct 2 pass 2 hist 25,27:2
+r 15 u 3 B 25 groups 21 done 21 maxsig 28 nodes 47400 positive 0 CAP 0
+Y rank 15 3 dOmega 2 rows 0 distinct 0 pass 0 hist
+r 15 u 3 B 26 groups 122 done 122 maxsig 67 nodes 1418522 positive 12 CAP 0
+Y rank 15 3 dOmega 2 rows 12 distinct 12 pass 12 hist 27,28:4 27,29:8
+11-r14-B24.txt: 2122
+11-r15-B25.txt: 1896
+11-r15-B26.txt: 108
+13-cuts.txt: 552
+13-r15-B26.txt: 6
+14-r14-B24.txt: 1507
+14-r15-B25.txt: 1856
+14-r15-B26.txt: 206
+17-r14-B24.txt: 8
+17-r15-B25.txt: 112
+17-r15-B26.txt: 16
+19-cuts.txt: 272
+19-r15-B26.txt: 4
+20-r14-B24.txt: 136
+20-r15-B25.txt: 680
+20-r15-B26.txt: 142
+23-r14-B24.txt: 2
+23-r15-B25.txt: 0
+23-r15-B26.txt: 12
+Reference comparisons OK
+rc=0 seconds=322
