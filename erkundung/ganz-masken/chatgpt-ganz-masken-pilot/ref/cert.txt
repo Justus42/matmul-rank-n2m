@@ -1,0 +1,4 @@
+integer certificate: 14 terms, 400 coefficients, 15 ones, exact
+negative control: all 14 deletions detected
+all 10 two-layer cubes contain six points
+packing control: 14641 multiplicity vectors

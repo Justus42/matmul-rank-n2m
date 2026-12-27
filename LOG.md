@@ -12458,3 +12458,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2147, Antigravity `antigravity-m15-qm-d-zwei.md` (nicht gegengelesen): Die sechs Qm-Zeilen mit D = 2 sind verkleinert, keine fällt ganz. Der Begleitchat hat den Prüfer nachlaufen lassen.
 - **Neue Aufträge:** `opus-14-3-h6-u-null-rest`, `antigravity-14-3-h6-u-eins-zwei`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendunddreiundzwanzigster Teil: Ganz-Pilot
+
+- **Abgelegt:** Dot, `erkundung/ganz-masken/chatgpt-ganz-masken-pilot.md` mit Prüferordner (nicht gegengelesen).
+  - Gegenstand ist Frage 15.3 aus David Ganz, hexagon:2612.07615v1 (25.12.2026): Haben dreipunktige Schichtmasken in [2]×[2]×[n] stets die Ersparnis 0?
+  - Dot gibt eine ganzzahlige Zerlegung der Länge 14 für eine Maske mit 15 Punkten an (n = 5). Dazu kommen Schranken 3n − a ≤ R ≤ 3n − min(a, ⌊n/5⌋). Für ⟨3,2,m⟩ ergibt sich kein neuer Wert.
+  - Der Begleitchat hat die Zerlegung unabhängig über den ganzen Zahlen nachgerechnet. Den Prüfer hat er voll laufen lassen (mit n = 8), siehe `begleitchat-lauf-ganz-pilot.txt`.
+- **Neuer Auftrag:** `opus-gegenlesung-ganz-pilot`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

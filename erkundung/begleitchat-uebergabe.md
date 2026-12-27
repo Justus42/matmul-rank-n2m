@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1022.**, der nächste der **1023.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1023.**, der nächste der **1024.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -608,3 +608,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **26.12., 23:20:** Dot H4-asym abgelegt (vier asymmetrische Masken fallen, 44 Zweige bleiben), #2140 (Opus H6-Budget) und #2142 (Astra, Zeuge m = 176 widerlegt V1′/V1/V2 mit Lemma S) aufgenommen. Neu: Dot `chatgpt-14-3-h4-sym`, Opus `opus-14-3-h6-saettigt`, Opus `opus-gegenlesung-sechzehner-zwei`. Offen: Antigravity `antigravity-m15-qm-d-zwei`.
 - **27.12., 00:45:** Dot H4-sym abgelegt: H4 außen leer (Nachlauf am Stück OK). #2144 (Opus-Gegenlesung Sechzehner zwei) aufgenommen, f2-sechzehner-astra-zwei gegengelesen. Neu: Dot `chatgpt-m15-r3h`, Opus `opus-gegenlesung-h4-schluss`, Helium `antigravity-gegenlesung-h4-kette`. Offen: Opus `opus-14-3-h6-saettigt`, Antigravity `antigravity-m15-qm-d-zwei`. Für 70 bleibt im Profil 14.3 nur das nichtbinäre H6.
 - **27.12., 09:30:** #2146–#2149 aufgenommen. H4-Kette ganz gegengelesen (keine Lücke). Gesättigtes H6 bei u = 0 fällt. Neu: Opus `opus-14-3-h6-u-null-rest`, Helium `antigravity-14-3-h6-u-eins-zwei`. Offen: Dot `chatgpt-m15-r3h`. Für 70 bleibt nur das nichtbinäre H6 (u = 0 Rest, u = 1, u = 2).
+- **27.12., 10:00:** Dots Ganz-Pilot (Nebenfund: 14er für eine Ganz-Maske, Frage 15.3 aus hexagon:2612.07615v1) unter `erkundung/ganz-masken/` abgelegt, Zerlegung unabhängig nachgerechnet. Neu: Opus `opus-gegenlesung-ganz-pilot` (medium). Dot `chatgpt-m15-r3h` noch offen (der Ganz-Bericht nennt schon `chatgpt-m15-r3h.md` und `-nr19-farblift.md`).
