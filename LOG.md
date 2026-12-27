@@ -12518,3 +12518,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-f2-rohrelationssatz.txt`.
 - **Neue Aufträge:** `opus-gegenlesung-rohrelationssatz`, `chatgpt-defektquotient-mehrkanal`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendundneunundzwanzigster Teil: Mehrkanal-Defektquotient, Rohrelationssatz gegengelesen, gesättigtes H6 bei u = 0
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-defektquotient-mehrkanal.md` mit Prüferordner (nicht gegengelesen).
+  - Neue Sätze A+, G+, Kε, (H+), P und der Fano-Vollpunktpreis.
+  - Die R3h-Zeilen Nr. 14, 20, 23 bei h ≥ 7 sind auf kleine Kurvenregister verkleinert. Keine Zeile fällt ganz.
+  - Der Begleitchat hat den Prüfer nachlaufen lassen.
+- **Aufgenommen:**
+  - #2160, Opus `opus-gegenlesung-rohrelationssatz.md`: Alle Punkte tragen, teils mit Präzisierung, keine Lücke. `f2-rohrelationssatz` ist in `erkundung/stand.yml` gegengelesen.
+  - #2162, Opus `opus-14-3-h6-u-null-gesaettigt.md` (nicht gegengelesen): ρ′ = 1, κ₀ ∈ {13, 14} bei u = 0 ausgeschlossen.
+  - #2161, zweiter, unabhängiger Lauf desselben Auftrags, gleiches Ergebnis mit anderen Hebeln. Wegen gleicher Dateinamen ist er als `opus-14-3-h6-u-null-gesaettigt-b.md` mit Ordner abgelegt.
+  - Der Begleitchat hat beide Prüfer ohne FULL nachlaufen lassen, siehe `begleitchat-lauf-defektquotient-und-h6.txt`.
+- **Neue Aufträge:** `chatgpt-m15-r3h-nr23`, `opus-14-3-h6-punktrelation`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

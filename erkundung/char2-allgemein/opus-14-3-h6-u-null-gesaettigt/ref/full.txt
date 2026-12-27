@@ -1,0 +1,2 @@
+f9 m=9 supports=1 candidates=945917 inter1=918561 inter2=27356 minpts=41568 pointrel0=415599 pointrel1=530318 relprof_00=945917
+f10 m=10 supports=4 candidates=473659 inter1=464493 inter2=9166 minpts=46702 pointrel0=214213 pointrel1=118171 pointrel2=141275 relprof_00=473659

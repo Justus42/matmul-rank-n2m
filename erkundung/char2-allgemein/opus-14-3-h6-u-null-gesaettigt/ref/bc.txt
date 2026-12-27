@@ -1,0 +1,5 @@
+r9 m=9 supports=1 minpts=41568 twocol=198121
+r10 m=10 supports=4 minpts=46702 twocol=83305
+s9 m=9 supports=1 minpts=56406 twocol=6669958
+s10 m=10 supports=4 minpts=76006 twocol=5495383
+s11 m=11 supports=21 minpts=39375 twocol=1290160

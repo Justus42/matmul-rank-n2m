@@ -1,0 +1,8 @@
+input/rows.json: OK
+rows.txt: match
+curves.txt: match
+curves.jsonl: match
+compress.txt: match
+rest-curves.jsonl: match
+price.txt: match
+capacity.txt: match

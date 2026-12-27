@@ -1,0 +1,1208 @@
+[
+  {
+    "profile": "15.9",
+    "kh": 14,
+    "L": 27,
+    "u": 1,
+    "do": 1,
+    "q": 1,
+    "l0": 1,
+    "D": 2,
+    "hp3": [
+      43,
+      44
+    ],
+    "cmin": 2,
+    "hmax": 8,
+    "K0max": 1,
+    "K1max": 3,
+    "b": 27,
+    "eps": 1,
+    "codes": [
+      "R3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.9",
+    "kh": 14,
+    "L": 27,
+    "u": 2,
+    "do": 1,
+    "q": 1,
+    "l0": 0,
+    "D": 2,
+    "hp3": [
+      43,
+      44
+    ],
+    "cmin": 1,
+    "hmax": 7,
+    "K0max": 2,
+    "K1max": 4,
+    "b": 27,
+    "eps": 0,
+    "codes": [
+      "R3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.9",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 0,
+    "q": 1,
+    "l0": 1,
+    "D": 1,
+    "hp3": [
+      46
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 27,
+    "eps": 3,
+    "codes": [
+      "Q3",
+      "Q-pencil-if-constant"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.9",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 1,
+    "q": 0,
+    "l0": 1,
+    "D": 1,
+    "hp3": [
+      46
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 28,
+    "eps": 1,
+    "codes": [
+      "Q3",
+      "Q-pencil-if-constant",
+      "sat28"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.9",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 1,
+    "q": 1,
+    "l0": 2,
+    "D": 2,
+    "hp3": [
+      46
+    ],
+    "cmin": 3,
+    "hmax": 7,
+    "K0max": 0,
+    "K1max": 2,
+    "b": 27,
+    "eps": 2,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.9",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 0,
+    "q": 1,
+    "l0": 0,
+    "D": 1,
+    "hp3": [
+      46
+    ],
+    "cmin": 3,
+    "hmax": 6,
+    "K0max": 1,
+    "K1max": 2,
+    "b": 27,
+    "eps": 2,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "excluded"
+  },
+  {
+    "profile": "15.9",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 1,
+    "q": 0,
+    "l0": 0,
+    "D": 1,
+    "hp3": [
+      46
+    ],
+    "cmin": 3,
+    "hmax": 6,
+    "K0max": 1,
+    "K1max": 2,
+    "b": 28,
+    "eps": 0,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "excluded"
+  },
+  {
+    "profile": "15.9",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 1,
+    "q": 1,
+    "l0": 1,
+    "D": 2,
+    "hp3": [
+      46
+    ],
+    "cmin": 2,
+    "hmax": 8,
+    "K0max": 1,
+    "K1max": 3,
+    "b": 27,
+    "eps": 1,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.9",
+    "kh": 15,
+    "L": 29,
+    "u": 2,
+    "do": 1,
+    "q": 1,
+    "l0": 0,
+    "D": 2,
+    "hp3": [
+      46
+    ],
+    "cmin": 1,
+    "hmax": 7,
+    "K0max": 2,
+    "K1max": 4,
+    "b": 27,
+    "eps": 0,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 1,
+    "do": 0,
+    "q": 2,
+    "l0": 1,
+    "D": 2,
+    "hp3": [
+      44
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 25,
+    "eps": 5,
+    "codes": [
+      "R3",
+      "Lstar"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 1,
+    "do": 1,
+    "q": 1,
+    "l0": 1,
+    "D": 2,
+    "hp3": [
+      44
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 26,
+    "eps": 3,
+    "codes": [
+      "R3",
+      "Lstar"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 1,
+    "do": 1,
+    "q": 2,
+    "l0": 2,
+    "D": 3,
+    "hp3": [
+      44
+    ],
+    "cmin": 2,
+    "hmax": 8,
+    "K0max": 0,
+    "K1max": 3,
+    "b": 25,
+    "eps": 4,
+    "codes": [
+      "R3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 1,
+    "do": 2,
+    "q": 0,
+    "l0": 1,
+    "D": 2,
+    "hp3": [
+      44
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 27,
+    "eps": 1,
+    "codes": [
+      "R3",
+      "Lstar"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 1,
+    "do": 2,
+    "q": 1,
+    "l0": 2,
+    "D": 3,
+    "hp3": [
+      44
+    ],
+    "cmin": 2,
+    "hmax": 8,
+    "K0max": 0,
+    "K1max": 3,
+    "b": 26,
+    "eps": 2,
+    "codes": [
+      "R3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 1,
+    "do": 2,
+    "q": 2,
+    "l0": 3,
+    "D": 4,
+    "hp3": [
+      44
+    ],
+    "cmin": 1,
+    "hmax": 9,
+    "K0max": 0,
+    "K1max": 4,
+    "b": 25,
+    "eps": 3,
+    "codes": [
+      "R3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 2,
+    "do": 0,
+    "q": 2,
+    "l0": 0,
+    "D": 2,
+    "hp3": [
+      44
+    ],
+    "cmin": 3,
+    "hmax": 6,
+    "K0max": 1,
+    "K1max": 2,
+    "b": 25,
+    "eps": 4,
+    "codes": [
+      "R3",
+      "Lstar",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 2,
+    "do": 1,
+    "q": 1,
+    "l0": 0,
+    "D": 2,
+    "hp3": [
+      44
+    ],
+    "cmin": 3,
+    "hmax": 6,
+    "K0max": 1,
+    "K1max": 2,
+    "b": 26,
+    "eps": 2,
+    "codes": [
+      "R3",
+      "Lstar",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 2,
+    "do": 1,
+    "q": 2,
+    "l0": 1,
+    "D": 3,
+    "hp3": [
+      44
+    ],
+    "cmin": 1,
+    "hmax": 9,
+    "K0max": 1,
+    "K1max": 4,
+    "b": 25,
+    "eps": 3,
+    "codes": [
+      "R3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 2,
+    "do": 2,
+    "q": 0,
+    "l0": 0,
+    "D": 2,
+    "hp3": [
+      44
+    ],
+    "cmin": 3,
+    "hmax": 6,
+    "K0max": 1,
+    "K1max": 2,
+    "b": 27,
+    "eps": 0,
+    "codes": [
+      "R3",
+      "Lstar",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 2,
+    "do": 2,
+    "q": 1,
+    "l0": 1,
+    "D": 3,
+    "hp3": [
+      44
+    ],
+    "cmin": 1,
+    "hmax": 9,
+    "K0max": 1,
+    "K1max": 4,
+    "b": 26,
+    "eps": 1,
+    "codes": [
+      "R3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 2,
+    "do": 2,
+    "q": 2,
+    "l0": 2,
+    "D": 4,
+    "hp3": [
+      44
+    ],
+    "cmin": 0,
+    "hmax": 10,
+    "K0max": 1,
+    "K1max": 5,
+    "b": 25,
+    "eps": 2,
+    "codes": [
+      "R3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 3,
+    "do": 1,
+    "q": 2,
+    "l0": 0,
+    "D": 3,
+    "hp3": [
+      44
+    ],
+    "cmin": 0,
+    "hmax": 8,
+    "K0max": 3,
+    "K1max": 6,
+    "b": 25,
+    "eps": 2,
+    "codes": [
+      "R3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 3,
+    "do": 2,
+    "q": 1,
+    "l0": 0,
+    "D": 3,
+    "hp3": [
+      44
+    ],
+    "cmin": 0,
+    "hmax": 8,
+    "K0max": 3,
+    "K1max": 6,
+    "b": 26,
+    "eps": 0,
+    "codes": [
+      "R3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 3,
+    "do": 2,
+    "q": 2,
+    "l0": 1,
+    "D": 4,
+    "hp3": [
+      44
+    ],
+    "cmin": 0,
+    "hmax": 12,
+    "K0max": 3,
+    "K1max": 7,
+    "b": 25,
+    "eps": 1,
+    "codes": [
+      "R3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 14,
+    "L": 27,
+    "u": 4,
+    "do": 2,
+    "q": 2,
+    "l0": 0,
+    "D": 4,
+    "hp3": [
+      44
+    ],
+    "cmin": 0,
+    "hmax": 9,
+    "K0max": 4,
+    "K1max": 8,
+    "b": 25,
+    "eps": 0,
+    "codes": [
+      "R3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 0,
+    "q": 1,
+    "l0": 1,
+    "D": 1,
+    "hp3": [
+      47
+    ],
+    "cmin": 5,
+    "hmax": 5,
+    "K0max": 0,
+    "K1max": 0,
+    "b": 26,
+    "eps": 5,
+    "codes": [
+      "Q3",
+      "constant",
+      "Q-pencil-if-constant"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 0,
+    "q": 2,
+    "l0": 2,
+    "D": 2,
+    "hp3": [
+      47
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 25,
+    "eps": 6,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 1,
+    "q": 0,
+    "l0": 1,
+    "D": 1,
+    "hp3": [
+      47
+    ],
+    "cmin": 5,
+    "hmax": 5,
+    "K0max": 0,
+    "K1max": 0,
+    "b": 27,
+    "eps": 3,
+    "codes": [
+      "Q3",
+      "constant",
+      "Q-pencil-if-constant"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 1,
+    "q": 1,
+    "l0": 2,
+    "D": 2,
+    "hp3": [
+      47
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 26,
+    "eps": 4,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 1,
+    "q": 2,
+    "l0": 3,
+    "D": 3,
+    "hp3": [
+      47
+    ],
+    "cmin": 2,
+    "hmax": 8,
+    "K0max": 0,
+    "K1max": 3,
+    "b": 25,
+    "eps": 5,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 2,
+    "q": 0,
+    "l0": 2,
+    "D": 2,
+    "hp3": [
+      47
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 27,
+    "eps": 2,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 2,
+    "q": 1,
+    "l0": 3,
+    "D": 3,
+    "hp3": [
+      47
+    ],
+    "cmin": 2,
+    "hmax": 8,
+    "K0max": 0,
+    "K1max": 3,
+    "b": 26,
+    "eps": 3,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 0,
+    "do": 2,
+    "q": 2,
+    "l0": 4,
+    "D": 4,
+    "hp3": [
+      47
+    ],
+    "cmin": 1,
+    "hmax": 9,
+    "K0max": 0,
+    "K1max": 4,
+    "b": 25,
+    "eps": 4,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 0,
+    "q": 1,
+    "l0": 0,
+    "D": 1,
+    "hp3": [
+      47
+    ],
+    "cmin": 5,
+    "hmax": 5,
+    "K0max": 0,
+    "K1max": 0,
+    "b": 26,
+    "eps": 4,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "excluded"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 0,
+    "q": 2,
+    "l0": 1,
+    "D": 2,
+    "hp3": [
+      47
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 25,
+    "eps": 5,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 1,
+    "q": 0,
+    "l0": 0,
+    "D": 1,
+    "hp3": [
+      47
+    ],
+    "cmin": 5,
+    "hmax": 5,
+    "K0max": 0,
+    "K1max": 0,
+    "b": 27,
+    "eps": 2,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "excluded"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 1,
+    "q": 1,
+    "l0": 1,
+    "D": 2,
+    "hp3": [
+      47
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 26,
+    "eps": 3,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 1,
+    "q": 2,
+    "l0": 2,
+    "D": 3,
+    "hp3": [
+      47
+    ],
+    "cmin": 2,
+    "hmax": 8,
+    "K0max": 0,
+    "K1max": 3,
+    "b": 25,
+    "eps": 4,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 2,
+    "q": 0,
+    "l0": 1,
+    "D": 2,
+    "hp3": [
+      47
+    ],
+    "cmin": 4,
+    "hmax": 6,
+    "K0max": 0,
+    "K1max": 1,
+    "b": 27,
+    "eps": 1,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 2,
+    "q": 1,
+    "l0": 2,
+    "D": 3,
+    "hp3": [
+      47
+    ],
+    "cmin": 2,
+    "hmax": 8,
+    "K0max": 0,
+    "K1max": 3,
+    "b": 26,
+    "eps": 2,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 1,
+    "do": 2,
+    "q": 2,
+    "l0": 3,
+    "D": 4,
+    "hp3": [
+      47
+    ],
+    "cmin": 1,
+    "hmax": 9,
+    "K0max": 0,
+    "K1max": 4,
+    "b": 25,
+    "eps": 3,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 2,
+    "do": 0,
+    "q": 2,
+    "l0": 0,
+    "D": 2,
+    "hp3": [
+      47
+    ],
+    "cmin": 3,
+    "hmax": 6,
+    "K0max": 1,
+    "K1max": 2,
+    "b": 25,
+    "eps": 4,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 2,
+    "do": 1,
+    "q": 1,
+    "l0": 0,
+    "D": 2,
+    "hp3": [
+      47
+    ],
+    "cmin": 3,
+    "hmax": 6,
+    "K0max": 1,
+    "K1max": 2,
+    "b": 26,
+    "eps": 2,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 2,
+    "do": 1,
+    "q": 2,
+    "l0": 1,
+    "D": 3,
+    "hp3": [
+      47
+    ],
+    "cmin": 1,
+    "hmax": 9,
+    "K0max": 1,
+    "K1max": 4,
+    "b": 25,
+    "eps": 3,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 2,
+    "do": 2,
+    "q": 0,
+    "l0": 0,
+    "D": 2,
+    "hp3": [
+      47
+    ],
+    "cmin": 3,
+    "hmax": 6,
+    "K0max": 1,
+    "K1max": 2,
+    "b": 27,
+    "eps": 0,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 2,
+    "do": 2,
+    "q": 1,
+    "l0": 1,
+    "D": 3,
+    "hp3": [
+      47
+    ],
+    "cmin": 1,
+    "hmax": 9,
+    "K0max": 1,
+    "K1max": 4,
+    "b": 26,
+    "eps": 1,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 2,
+    "do": 2,
+    "q": 2,
+    "l0": 2,
+    "D": 4,
+    "hp3": [
+      47
+    ],
+    "cmin": 0,
+    "hmax": 10,
+    "K0max": 1,
+    "K1max": 5,
+    "b": 25,
+    "eps": 2,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 3,
+    "do": 1,
+    "q": 2,
+    "l0": 0,
+    "D": 3,
+    "hp3": [
+      47
+    ],
+    "cmin": 0,
+    "hmax": 8,
+    "K0max": 3,
+    "K1max": 6,
+    "b": 25,
+    "eps": 2,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 3,
+    "do": 2,
+    "q": 1,
+    "l0": 0,
+    "D": 3,
+    "hp3": [
+      47
+    ],
+    "cmin": 0,
+    "hmax": 8,
+    "K0max": 3,
+    "K1max": 6,
+    "b": 26,
+    "eps": 0,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 3,
+    "do": 2,
+    "q": 2,
+    "l0": 1,
+    "D": 4,
+    "hp3": [
+      47
+    ],
+    "cmin": 0,
+    "hmax": 12,
+    "K0max": 3,
+    "K1max": 7,
+    "b": 25,
+    "eps": 1,
+    "codes": [
+      "Q3"
+    ],
+    "result": "open"
+  },
+  {
+    "profile": "15.10",
+    "kh": 15,
+    "L": 29,
+    "u": 4,
+    "do": 2,
+    "q": 2,
+    "l0": 0,
+    "D": 4,
+    "hp3": [
+      47
+    ],
+    "cmin": 0,
+    "hmax": 9,
+    "K0max": 4,
+    "K1max": 8,
+    "b": 25,
+    "eps": 0,
+    "codes": [
+      "Q3",
+      "pure"
+    ],
+    "result": "open"
+  }
+]

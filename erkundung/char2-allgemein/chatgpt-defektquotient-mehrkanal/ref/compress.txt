@@ -1,0 +1,11 @@
+curve-orbits 14 7 2 raw 2 representatives 2 u1-drop 1 remaining 1
+curve-orbits 14 8 3 raw 3 representatives 3 u1-drop 1 remaining 2
+curve-orbits 20 7 2 raw 2 representatives 2 u1-drop 0 remaining 2
+curve-orbits 20 8 3 raw 3 representatives 3 u1-drop 0 remaining 3
+curve-orbits 23 7 1 raw 68 representatives 11 u1-drop 0 remaining 11
+curve-orbits 23 7 2 raw 2 representatives 2 u1-drop 0 remaining 2
+curve-orbits 23 8 2 raw 1040 representatives 32 u1-drop 0 remaining 32
+symbolic minors independent 55 comparisons
+excluded {'nr': 14, 'h': 7, 'r': 2, 'sY': 2, 'K': [6], 'rows': [[1, 2], [2, 4]], 'c': 4, 's': 2, 'degree': 2, 'minK0': 0, 'linearH': 0, 'drop_u1': True}
+excluded {'nr': 14, 'h': 8, 'r': 3, 'sY': 3, 'K': [10, 20], 'rows': [[1, 2], [2, 4], [4, 8]], 'c': 4, 's': 3, 'degree': 3, 'minK0': 0, 'linearH': 0, 'drop_u1': True}
+remaining 53
