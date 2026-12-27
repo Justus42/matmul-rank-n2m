@@ -1,0 +1,8 @@
+line=5000 u1 refs=(('Y', 1, 0), ('O', 1, 4)) tgt=2 res=FOUND
+line=5000 u1 refs=(('Y', 1, 0), ('O', 1, 4)) tgt=5 res=excl
+line=15000 u2 refs=(('O', 1, 2), ('O', 1, 7)) tgt=2 res=FOUND
+line=15000 u2 refs=(('O', 1, 2), ('O', 1, 7)) tgt=5 res=excl
+line=0 u1 refs=(('Y', 1, 2), ('O', 1, 2)) tgt=5 res=sup
+line=0 u2 refs=(('O', 1, 2), ('O', 2, 3)) tgt=5 res=sup
+line=10000 u1 refs=(('Y', 1, 0), ('O', 2, 3)) tgt=3 res=excl
+line=10000 u2 refs=(('O', 1, 2), ('O', 3, 5)) tgt=3 res=excl

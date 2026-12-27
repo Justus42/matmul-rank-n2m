@@ -1,0 +1,20 @@
+SUMMARY mode=1 target=5 start=0 step=4 models=9349 cases=8245818 sup=5206610 excl=3039208 other=0 flats=92207314
+M 9 sup=2407410 excl=1393128 other=0
+M 10 sup=2045588 excl=1180768 other=0
+M 11 sup=669308 excl=406732 other=0
+M 12 sup=84304 excl=58580 other=0
+SUMMARY mode=1 target=5 start=1 step=4 models=9349 cases=8245818 sup=5204754 excl=3041064 other=0 flats=92327570
+M 9 sup=2407408 excl=1393130 other=0
+M 10 sup=2045896 excl=1180460 other=0
+M 11 sup=667678 excl=408362 other=0
+M 12 sup=83772 excl=59112 other=0
+SUMMARY mode=1 target=5 start=2 step=4 models=9349 cases=8245818 sup=5203206 excl=3042612 other=0 flats=92355182
+M 9 sup=2407590 excl=1392948 other=0
+M 10 sup=2044802 excl=1181554 other=0
+M 11 sup=666688 excl=409352 other=0
+M 12 sup=84126 excl=58758 other=0
+SUMMARY mode=1 target=5 start=3 step=4 models=9349 cases=8245818 sup=5202238 excl=3043580 other=0 flats=92384961
+M 9 sup=2404944 excl=1395594 other=0
+M 10 sup=2042656 excl=1182818 other=0
+M 11 sup=669800 excl=407122 other=0
+M 12 sup=84838 excl=58046 other=0

@@ -1,0 +1,37 @@
+=== u=2 T1_new intersect (UC1/KMC) ===
+  u=2 th=2 n=1 survive=120
+  u=2 th=3 n=1 survive=1380
+  u=2 th=3 n=2 survive=2166
+  u=2 th=3 n=3 survive=111
+  u=2 th=4 n=1 survive=1880
+  u=2 th=4 n=2 survive=3628
+  u=2 th=4 n=3 survive=358
+  by (th, delta, n, m_new):
+    th=2 delta=112 n=1 mnew=1 masks=40
+    th=2 delta=121 n=1 mnew=1 masks=40
+    th=2 delta=211 n=1 mnew=1 masks=40
+    th=3 delta=122 n=1 mnew=1 masks=40
+    th=3 delta=122 n=1 mnew=2 masks=4
+    th=3 delta=122 n=1 mnew=3 masks=416
+    th=3 delta=122 n=2 mnew=2 masks=202
+    th=3 delta=122 n=2 mnew=3 masks=520
+    th=3 delta=122 n=3 mnew=2 masks=11
+    th=3 delta=122 n=3 mnew=3 masks=26
+    th=3 delta=212 n=1 mnew=1 masks=40
+    th=3 delta=212 n=1 mnew=2 masks=4
+    th=3 delta=212 n=1 mnew=3 masks=416
+    th=3 delta=212 n=2 mnew=2 masks=202
+    th=3 delta=212 n=2 mnew=3 masks=520
+    th=3 delta=212 n=3 mnew=2 masks=11
+    th=3 delta=212 n=3 mnew=3 masks=26
+    th=3 delta=221 n=1 mnew=1 masks=40
+    th=3 delta=221 n=1 mnew=2 masks=4
+    th=3 delta=221 n=1 mnew=3 masks=416
+    th=3 delta=221 n=2 mnew=2 masks=202
+    th=3 delta=221 n=2 mnew=3 masks=520
+    th=3 delta=221 n=3 mnew=2 masks=11
+    th=3 delta=221 n=3 mnew=3 masks=26
+    th=4 delta=222 n=1 mnew=3 masks=1880
+    th=4 delta=222 n=2 mnew=2 masks=3612
+    th=4 delta=222 n=2 mnew=3 masks=16
+    th=4 delta=222 n=3 mnew=2 masks=358
