@@ -1,0 +1,13 @@
+#include "base.h"
+#include "defect.h"
+#include "affine.h"
+int main(int argc,char**argv){ifstream f(argv[1]);string l;map<int,long long> marks,dead,unreach;map<vector<int>,long long> hist,maxhist,affhist;map<pair<int,vector<U>>,int> tablepass,tablecount;map<pair<int,vector<U>>,int> maxcache;long long all=0;while(getline(f,l)){
+ istringstream is(l);string tag;is>>tag;if(tag!="U1_PAIR"&&tag!="U0_PL")continue;int B,orb;vector<U>T(3);is>>B>>orb>>T[0]>>T[1]>>T[2];auto C=makeMark(T);assert(C.B==B);int u=tag=="U1_PAIR"?1:0;vector<int> W;string s;int n=0,u0=0,u1=0;if(u){is>>s;n=stoi(s.substr(2));is>>s;u0=stoi(s.substr(3));is>>s;u1=stoi(s.substr(3));W.push_back(1|(1<<n));}else{is>>s;int pl=stoi(s.substr(3));for(int a=1;a<8;a++)if(pl>>a&1){int W0=0;for(int w=0;w<8;w++)if(!__builtin_parity(w&a))W0|=1<<w;W.push_back(W0);}}
+ // Both Qm nr36 and34 for u=1, and nr28 and26 for u=0. All require 27 target directions.
+ vector<pair<int,int>> rows;if(u){if(B>=26)rows.push_back({36,3});if(B>=25)rows.push_back({34,5});}else{if(B>=26)rows.push_back({28,4});if(B>=25)rows.push_back({26,6});}
+ auto maximal=defect(C);auto AM=affine(C);assert(AM.extra==maximal.extra);affhist[{B,AM.dimF,AM.dimA,AM.dimK,AM.rank0,AM.rank1,AM.rankPair,AM.extra}]++;auto fullwp=C.wp;maxhist[{B,maximal.extra}]++;for(int W0:W){array<U,8> avail{};for(int p=1;p<8;p++)avail[p]=fullwp[p]&W0;for(auto [nr,epsilon]:rows){tablecount[{nr,T}]++;int id=marks[nr];
+ auto rec=[&](auto&&self,int p,int rest,int nonzero)->void{if(p==8){if(!nonzero)return;marks[nr]++;auto Q=defect(C);auto A=affine(C);assert(A.extra==Q.extra);assert(Q.reach);assert(Q.extra<=maximal.extra);hist[{nr,B,Q.s,Q.extra}]++;if(Q.B+Q.extra<27){dead[nr]++;return;}tablepass[{nr,T}]++;cout<<"KEEP "<<nr<<' '<<B<<" T";for(U t:T)cout<<' '<<t;cout<<" W "<<W0<<" n "<<n<<" u0 "<<u0<<" u1 "<<u1<<" wp";for(int p=1;p<8;p++)cout<<' '<<C.wp[p];cout<<" price "<<Q.B+Q.extra<<" defect "<<Q.s<<' '<<Q.r0<<' '<<Q.r1<<' '<<Q.rpair<<' '<<Q.k0<<' '<<Q.k1<<' '<<Q.extra<<"\n";return;}
+ vector<U> ss{1};for(int w=1;w<8;w++)if(avail[p]>>w&1)ss.push_back(1|(1ull<<w));if(dim(avail[p])==2)ss.push_back(avail[p]);for(U m:ss){int c=dim(m);if(c<=rest){C.wp[p]=m;self(self,p+1,rest-c,nonzero|c);}}};rec(rec,1,epsilon,0);
+ }}all++;}
+ for(int nr:{26,28,34,36}){int tables=0,passed=0;for(auto [k,v]:tablecount)if(k.first==nr){tables++;passed+=tablepass.count(k);}cerr<<"nr "<<nr<<" tables "<<tables<<" pass_tables "<<passed<<" marks "<<marks[nr]<<" killed "<<dead[nr]<<" rest "<<marks[nr]-dead[nr]<<"\n";}
+ for(auto [k,v]:hist){for(int a:k)cerr<<a<<' ';cerr<<": "<<v<<'\n';}cerr<<"max histogram\n";for(auto [k,v]:maxhist)cerr<<k[0]<<' '<<k[1]<<": "<<v<<'\n';cerr<<"affine histogram\n";for(auto [k,v]:affhist){for(int a:k)cerr<<a<<' ';cerr<<": "<<v<<'\n';}return 0;}

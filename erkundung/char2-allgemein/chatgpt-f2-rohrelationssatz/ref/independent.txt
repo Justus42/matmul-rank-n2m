@@ -1,0 +1,12 @@
+T 81 1024 16544 W 255 pure 26 target 26 affine_dim 6 extra 0
+T 145 1024 16416 W 255 pure 25 target 25 affine_dim 7 extra 0
+T 81 1024 8226 131072 W 255 pure 24 target 24 affine_dim 1 extra 0
+T 4241 8354 67584 W 3 pure 25 target 26 affine_dim 3 extra 1
+T 4192 1088 65536 W 255 pure 25 target 26 affine_dim 5 extra 1
+T 4192 1088 65536 W 85 pure 25 target 25 affine_dim 4 extra 0
+T 131345 1188 67584 W 85 pure 22 target 23 affine_dim 4 extra 1
+T 1056 W 17 pure 32 target 33 affine_dim 3 extra 1
+nonzero determinant polynomial 4192 1088 65536 2
+nonzero determinant polynomial 131345 1188 67584 9
+three false weakenings rejected
+GF(2^64) irreducible

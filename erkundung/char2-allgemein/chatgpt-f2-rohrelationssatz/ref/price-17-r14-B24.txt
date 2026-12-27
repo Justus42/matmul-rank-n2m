@@ -1,0 +1,2 @@
+1 24 2 6 4 24 24 0 defect 1 1 1 1 0 0 0 maximal 0 affine 4 4 1 0 0 0 0 | PASS 24 1 65 2 2 0 6 | 81 1024 8226 131072 sig 7 nodes 9 EY 74 wp 1 1 1 1 1 65 1  YR 25 27
+3 24 2 6 4 24 24 0 defect 1 1 1 1 0 0 0 maximal 0 affine 4 4 1 0 0 0 0 | PASS 24 1 129 2 2 0 6 | 81 1024 8226 131072 sig 7 nodes 9 EY 74 wp 1 1 1 1 1 129 1  YR 25 27

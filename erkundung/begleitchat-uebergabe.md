@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1027.**, der nächste der **1028.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1028.**, der nächste der **1029.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -613,3 +613,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **27.12., 10:30:** Radar #4 (ChatGPT) mit Lesenotiz unter `erkundung/radar/` abgelegt. #2152 (Helium, H6 u = 1, 2) noch nicht aufgenommen.
 - **27.12., 10:45:** #2152 aufgenommen (H6 u = 1, 2: gesättigte Lagen fallen) und Dot R3h Nr. 13 abgelegt (fällt), gestapelt auf #2154. Neu: Helium `antigravity-14-3-h6-u-eins-zwei-rest`, Dot `chatgpt-m15-r3h-nr17`. Offen: Opus `opus-14-3-h6-u-null-rest`, Opus `opus-gegenlesung-ganz-pilot`.
 - **27.12., 11:45:** Dot Nr. 17 abgelegt (fällt), #2155 (Ganz gegengelesen, trägt) und #2157 (Opus u = 0 Rest) aufgenommen. Neu: Dot `chatgpt-rohrelationssatz` (allgemeiner Satz statt Nr. 11 allein), Opus `opus-14-3-h6-u-null-gesaettigt`. Offen: Helium `antigravity-14-3-h6-u-eins-zwei-rest`.
+- **27.12., 13:30:** Dots Rohrelationssatz abgelegt (gestapelt auf #2158). Neu: Opus `opus-gegenlesung-rohrelationssatz` (medium), Dot `chatgpt-defektquotient-mehrkanal`. Der Auftrag `chatgpt-rohrelationssatz` ist durch den Bericht erledigt, nicht mehr verteilen.
