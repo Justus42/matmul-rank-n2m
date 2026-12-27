@@ -1,0 +1,21 @@
+=== u=1 T1+SatzP intersect (UC1/KMC) ===
+  u=1 th=2 n=1 survive=828
+  u=1 th=3 n=1 survive=2484
+  u=1 th=3 n=2 survive=10260
+  u=1 th=3 n=3 survive=702
+  by (th, delta, n, m_new):
+    th=2 delta=022 n=1 mnew=1 masks=84
+    th=2 delta=112 n=1 mnew=1 masks=192
+    th=2 delta=121 n=1 mnew=1 masks=192
+    th=2 delta=202 n=1 mnew=1 masks=84
+    th=2 delta=211 n=1 mnew=1 masks=192
+    th=2 delta=220 n=1 mnew=1 masks=84
+    th=3 delta=122 n=1 mnew=1 masks=828
+    th=3 delta=122 n=2 mnew=1 masks=3420
+    th=3 delta=122 n=3 mnew=1 masks=234
+    th=3 delta=212 n=1 mnew=1 masks=828
+    th=3 delta=212 n=2 mnew=1 masks=3420
+    th=3 delta=212 n=3 mnew=1 masks=234
+    th=3 delta=221 n=1 mnew=1 masks=828
+    th=3 delta=221 n=2 mnew=1 masks=3420
+    th=3 delta=221 n=3 mnew=1 masks=234

@@ -1,0 +1,2 @@
+=== u=2 T1+SatzP intersect (UC1/KMC) ===
+  by (th, delta, n, m_new):

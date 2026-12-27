@@ -1,0 +1,4 @@
+rho1_pure_max=6 (<7)
+rowA_min_sumset=4 (>3)
+rho0_hit_types=18
+mode=exact rowB_checked=40795 rowB_surviving=0

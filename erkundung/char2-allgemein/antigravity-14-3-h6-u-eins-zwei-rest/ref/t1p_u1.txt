@@ -1,0 +1,14 @@
+T1P u=1 th=2 n=1 prev=1 new=0 masks=576
+T1P u=1 th=2 n=1 prev=1 new=1 masks=828
+T1P u=1 th=2 n=2 prev=0 new=0 masks=1458
+T1P u=1 th=2 n=2 prev=1 new=0 masks=936
+T1P u=1 th=2 n=2 prev=1 new=1 masks=378
+T1P u=1 th=2 n=3 prev=0 new=0 masks=378
+T1P u=1 th=3 n=1 prev=1 new=1 masks=2988
+T1P u=1 th=3 n=2 prev=0 new=0 masks=2916
+T1P u=1 th=3 n=2 prev=1 new=0 masks=900
+T1P u=1 th=3 n=2 prev=1 new=1 masks=11016
+T1P u=1 th=3 n=3 prev=0 new=0 masks=2016
+T1P u=1 th=3 n=3 prev=1 new=1 masks=5364
+T1P u=1 th=3 n=4 prev=0 new=0 masks=126
+T1P u=1 th=3 n=4 prev=1 new=1 masks=378
