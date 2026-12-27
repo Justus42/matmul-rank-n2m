@@ -1,0 +1,7 @@
+positive control (seven inactives, plane sums of colour-0 values in K): per colour [1, 0, 0] total 1
+Lemma W tested, rho+delta=0 7437
+Lemma W tested, rho+delta=1 31
+Lemma W tested, rho+delta=2 1
+local K4 holds 7469
+local K4 violated 112854
+zero value 79677

@@ -1,0 +1,8 @@
+candidates 1950
+cross_colour_relations=1 1950
+delta=1 162
+delta=2 1535
+delta=3 253
+local_K4_violated=yes 1950
+point_relations_in_one_colour=0 1950
+rho_total=1 1950
