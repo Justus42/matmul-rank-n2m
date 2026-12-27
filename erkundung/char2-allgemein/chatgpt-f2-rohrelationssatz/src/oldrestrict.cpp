@@ -1,0 +1,4 @@
+#include "base.h"
+#include "defect.h"
+#include "affine.h"
+int main(int argc,char**argv){int u=atoi(argv[1]);ifstream f(argv[2]);set<vector<U>> seen;string l;int tab=0,kill=0,keep=0;map<vector<int>,int>hist;while(getline(f,l)){istringstream is(l);int B;U S;vector<U>T(3);is>>B>>S>>T[0]>>T[1]>>T[2];if(B!=25||!seen.insert(T).second)continue;tab++;auto C=makeMark(T);auto P=defect(C);if(!P.extra){kill++;continue;}int good=0;auto full=C.wp;for(int n=1;n<8;n++){U W=1|(1<<n);if(u==1){W=0;for(int w=0;w<8;w++)if(!__builtin_parity(w&n))W|=1ull<<w;}for(int p=1;p<8;p++)C.wp[p]=full[p]&W;auto A=affine(C);auto D=defect(C);assert(A.extra==D.extra);good+=A.extra>0;hist[{A.extra,D.s}]++;cout<<"T "<<T[0]<<' '<<T[1]<<' '<<T[2]<<" W "<<W<<" extra "<<A.extra<<"\n";}if(good)keep++;else kill++;}cerr<<"u "<<u<<" B25 tables "<<tab<<" kill "<<kill<<" rest "<<keep<<"\n";for(auto [k,v]:hist){for(int a:k)cerr<<a<<' ';cerr<<": "<<v<<'\n';}return 0;}

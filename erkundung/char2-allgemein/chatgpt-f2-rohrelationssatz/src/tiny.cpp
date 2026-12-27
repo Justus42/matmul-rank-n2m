@@ -1,0 +1,11 @@
+#include "base.h"
+#include "defect.h"
+#include "affine.h"
+int main(int argc,char**argv){int u=atoi(argv[1]),epsilon=u==1?4:3;ifstream f(argv[2]);map<vector<U>,set<unsigned>>data;string l;while(getline(f,l)){istringstream is(l);int B;unsigned mask;vector<U>T(3);is>>B>>mask>>T[0]>>T[1]>>T[2];if(B==25)data[T].insert(mask);}long long marks=0,passed=0,tests=0;int exceptional=0;for(auto [T,old]:data){auto C=makeMark(T);auto P=defect(C);if(C.B+P.extra<26)continue;exceptional++;Rel R=rel(T);Bin X(18);for(U t:T)X.add(t);VV goals;for(int p=0;p<3;p++)for(U x:X.ker())goals.push_back(target(p,x));vector<Cand> OM;set<int> sig;for(int a=1;a<64;a++)if(cross(a&7,a>>3))for(U b:elems(local(a,T)))if(b){int s=xi(a,b,R);OM.push_back({prod(a,b),eps(a,b),s});if(s)sig.insert(s);}set<vector<int>>spaces;for(int x:sig){spaces.insert({0,x});if(u==2)for(int y:sig)if(x!=y)spaces.insert(subspace({x,y}));}int okay=0,ns=0,nprice=0,np=0;auto full=C.wp;
+ for(auto S:spaces){unsigned pm=0;bool f4=false,f8=false;for(int s:S){int z=pr(s,R);pm|=1u<<z;f4|=bool(z&3);f8|=bool(z>>2);}if(!f4||!f8)continue;bool ok=false;for(auto m:old)if((pm&m)==pm)ok=true;if(!ok)continue;ns++;Tester test;test.S=S;test.goals=goals;for(auto cand:OM)if(binary_search(S.begin(),S.end(),cand.xi))test.OM.push_back(cand);
+ for(int n=1;n<8;n++){U W=1|(1<<n);if(u==1){W=0;for(int w=0;w<8;w++)if(!__builtin_parity(w&n))W|=1ull<<w;}array<U,8> avail{};for(int p=1;p<8;p++)avail[p]=full[p]&W;
+ auto rec=[&](auto&&self,int p,int rest)->void{if(p==8){marks++;np++;auto A=affine(C);if(C.B+A.extra<26)return;nprice++;Big Y,E;for(int p=1;p<8;p++){auto bs=localquot(C,p,1);Bin Rb(36);for(U b:bs)Rb.add(b);for(U b:Rb.a)if(b)putpair(Y,E,p,b);}if(test(Y,E,u)){okay++;passed++;cout<<"KEEP u "<<u<<" T";for(U t:T)cout<<' '<<t;cout<<" S";for(int s:S)cout<<' '<<s;cout<<" W "<<W<<" wp";for(int p=1;p<8;p++)cout<<' '<<C.wp[p];cout<<'\n';}return;}
+ vector<U> ss{1};for(int w=1;w<8;w++)if(avail[p]>>w&1)ss.push_back(1|(1<<w));if(dim(avail[p])==2)ss.push_back(avail[p]);for(U m:ss){int c=dim(m);if(c<=rest){C.wp[p]=m;self(self,p+1,rest-c);}}};rec(rec,1,epsilon);}
+ tests+=test.tests;}
+ cout<<"TABLE "<<u;for(U t:T)cout<<' '<<t;cout<<" S "<<ns<<" marks "<<np<<" price "<<nprice<<" keep "<<okay<<'\n';}
+ cerr<<"u "<<u<<" tables "<<data.size()<<" maxextra "<<exceptional<<" marks "<<marks<<" tests "<<tests<<" pass "<<passed<<"\n";return 0;}

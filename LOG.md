@@ -12508,3 +12508,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - `chatgpt-rohrelationssatz`, auf Dots Vorschlag statt eines weiteren Profilauftrags;
   - `opus-14-3-h6-u-null-gesaettigt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendundachtundzwanzigster Teil: Rohrelationssatz
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-rohrelationssatz.md` mit Prüferordner (nicht gegengelesen).
+  - Dot hat ihn auf eigenen Vorschlag erarbeitet, noch bevor der Auftrag `chatgpt-rohrelationssatz` verteilt war. Der Bericht beantwortet diesen Auftrag.
+  - Inhalt: allgemeine Zielkernsätze Z, A, G und E.
+  - Folgerungen: Bei den Qm-Zeilen 26, 28, 34 und 36 fallen im linearen Sechserraum alle Fälle mit B* ≤ 26. R3h Nr. 11 und 17 fallen bei B* = 25 auf kurzem Weg.
+  - Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-f2-rohrelationssatz.txt`.
+- **Neue Aufträge:** `opus-gegenlesung-rohrelationssatz`, `chatgpt-defektquotient-mehrkanal`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

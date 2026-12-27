@@ -1,0 +1,13 @@
+Lesestand: d9fa6eb335032eff4f560f9fb317e08e939d9042 (main am 27.12.2026)
+Git-Blob-SHA1 (Eingänge):
+fa6284a78139138f626c2a12ca5803d05243adcb erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/11-r14-B24.txt
+61f6801ae92be1d4606b3fbabae0f1d8c9083358 erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/11-r15-B25.txt
+aec884c5353cb147163b636e6f959469c31cb4bc erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/11-r15-B26.txt
+1b006ca0904bfcb502f6b0c520fc19c3f7118263 erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/17-r14-B24.txt
+e68e5e9bd683d6422f4021c62918e2a8e6a71141 erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/17-r15-B25.txt
+493d6c17cfa4f69d6d3c97a0ae83ee43bb65f91d erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/17-r15-B26.txt
+a261616128b2774777a9f46a54335edf682b2111 erkundung/char2-allgemein/chatgpt-m15-theta-drei/ref/rank14/mixed1-rest.txt
+6f4b8c03b237f5b6307bffa965cbc65165abc0c2 erkundung/char2-allgemein/chatgpt-m15-theta-drei/ref/rank14/mixed2-rest.txt
+4cb6ca20c40ed640d879b6b0e7d7523d67568752 erkundung/char2-allgemein/chatgpt-m15-theta-drei/ref/rank15/mixed1-rest.txt
+5507fad5e2094af44c99a4d94bedc9c2ead32d71 erkundung/char2-allgemein/chatgpt-m15-theta-drei/ref/rank15/mixed2-rest.txt
+444075404ff1250795b02244c3e27e3dd0aa2d1b erkundung/char2-allgemein/antigravity-m15-qm/src/qm_linear6.cpp (unveränderte Quelle vor den Ausgabezusätzen)

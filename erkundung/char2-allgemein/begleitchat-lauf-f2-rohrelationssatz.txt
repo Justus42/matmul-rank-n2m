@@ -1,0 +1,9 @@
+Nachlauf des Prüferordners chatgpt-f2-rohrelationssatz durch den Begleitchat, 27.12.2026.
+Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+Vorab: keine symbolischen Links, keine CLAUDE.md im ZIP; Bericht im ZIP bytegleich mit dem hochgeladenen und nur einmal abgelegt.
+Eingaben bytegleich mit main: die sechs R3h-Register (chatgpt-m15-r3h/ref/rest/1[17]-*.txt) und die vier theta-drei-Register (chatgpt-m15-theta-drei/ref/rank1[45]/mixed[12]-rest.txt). input/11-r15-B26-two.txt enthält die zwei PASS-Zeilen aus dem Nr.-17-Bericht.
+src/qm_register.cpp gegen antigravity-m15-qm/src/qm_linear6.cpp: zwei zusätzliche printf-Zeilen im Modus 5 und die Bedingung "MODE == 5 && Bs >= 27" zu "MODE == 5" geändert (Ausgabe für alle B*). Ob das die Filterlogik berührt, prüft die Gegenlesung.
+Rückgabecode 0, Dauer 89 s. Letzte Zeilen:
+controls: Referenzen gleich
+R3h B25: 308 T-Tafeln, nur 15 gekoppelte Signaturtests; Qm D2: linearer Sechserraum B*<=26 leer; Nr11 B26: zwei Reste, 29976 nicht ausgeschlossene Schnitte.
+Alle Referenzen identisch.

@@ -1,0 +1,17 @@
+KEEP 26 0 multiplicity 1 T 17 9249 2048
+KEEP 26 0 multiplicity 1 T 17 9249 10240
+KEEP 26 0 multiplicity 1 T 17 17442 2048
+KEEP 26 0 multiplicity 1 T 19 9249 2048
+KEEP 26 0 multiplicity 1 T 19 9249 10242
+KEEP 26 0 multiplicity 1 T 19 17441 18434
+KEEP 26 0 multiplicity 15 T 81 1024 8224
+KEEP 26 0 multiplicity 15 T 81 1024 8288
+KEEP 26 0 multiplicity 15 T 81 1024 8352
+KEEP 26 0 multiplicity 15 T 81 1024 16544
+KEEP 26 0 multiplicity 15 T 211 1024 8288
+KEEP 25 1 multiplicity 15 T 4241 8354 67584
+KEEP 26 0 multiplicity 1 T 8209 9249 2048
+KEEP 25 1 multiplicity 15 T 8210 97 67584
+KEEP 25 1 multiplicity 15 T 8338 8289 67584
+KEEP 26 0 multiplicity 1 T 8339 9249 2048
+KEEP 26 0 multiplicity 1 T 16531 17441 2048

@@ -1,0 +1,41 @@
+input/11-r14-B24.txt: OK
+input/11-r15-B25.txt: OK
+input/11-r15-B26-two.txt: OK
+input/11-r15-B26.txt: OK
+input/17-r14-B24.txt: OK
+input/17-r15-B25.txt: OK
+input/17-r15-B26.txt: OK
+input/theta-r14-mixed1.txt: OK
+input/theta-r14-mixed2.txt: OK
+input/theta-r15-mixed1.txt: OK
+input/theta-r15-mixed2.txt: OK
+price-11-r15-B26: Referenzen gleich
+rmax-11-r15-B26: Referenzen gleich
+price-11-r15-B25: Referenzen gleich
+rmax-11-r15-B25: Referenzen gleich
+price-11-r14-B24: Referenzen gleich
+rmax-11-r14-B24: Referenzen gleich
+price-17-r15-B26: Referenzen gleich
+rmax-17-r15-B26: Referenzen gleich
+price-17-r15-B25: Referenzen gleich
+rmax-17-r15-B25: Referenzen gleich
+price-17-r14-B24: Referenzen gleich
+rmax-17-r14-B24: Referenzen gleich
+rmax-theta-r15-mixed1: Referenzen gleich
+rmax-theta-r15-mixed2: Referenzen gleich
+rmax-theta-r14-mixed1: Referenzen gleich
+rmax-theta-r14-mixed2: Referenzen gleich
+oldrestrict1: Referenzen gleich
+tiny1: Referenzen gleich
+oldrestrict2: Referenzen gleich
+tiny2: Referenzen gleich
+qmreg: Referenzen gleich
+maximal: Referenzen gleich
+line: Referenzen gleich
+plane: Referenzen gleich
+qmprice: Referenzen gleich
+cut11: Referenzen gleich
+lift11: Referenzen gleich
+controls: Referenzen gleich
+R3h B25: 308 T-Tafeln, nur 15 gekoppelte Signaturtests; Qm D2: linearer Sechserraum B*<=26 leer; Nr11 B26: zwei Reste, 29976 nicht ausgeschlossene Schnitte.
+Alle Referenzen identisch.
