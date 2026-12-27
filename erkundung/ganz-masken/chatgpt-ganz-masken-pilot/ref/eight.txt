@@ -1,0 +1,1 @@
+types 2 2 2 2 r=6 A-multisets=38760 nodes=249636110 SAT=0

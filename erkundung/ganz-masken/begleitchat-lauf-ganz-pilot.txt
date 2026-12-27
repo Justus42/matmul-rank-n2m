@@ -1,0 +1,17 @@
+Nachlauf und Gegenrechnung zum Ganz-Pilot durch den Begleitchat, 27.12.2026.
+Vorab: keine symbolischen Links, keine CLAUDE.md im ZIP. Die Datei __pycache__/certificate.cpython-312.pyc aus dem ZIP ist nicht abgelegt (Python-Zwischenstand, kein Inhalt). Der Bericht im ZIP ist bytegleich mit dem hochgeladenen Bericht.
+
+1. Eigene Gegenrechnung, unabhängig von Dots Programmen:
+   Die 14 Zeilen der Tafel in §2 des Berichts wurden aus dem Markdown gelesen und über den ganzen Zahlen expandiert.
+   Die Maske ist nach der Beschreibung in §2 gebaut (Typ t = 2i + j; in Schicht k fehlt die Zelle t_k xor 3; x-Index 2i + j, y-Index 2k + j, z-Index 2k + i).
+   Ergebnis: Die Summe der 14 Tensoren ist gleich dem Maskentensor mit 15 Einsen. Abflachungsränge der Maske 4, 10, 10.
+
+2. Voller Lauf von run.sh (ohne --quick, also mit n = 8):
+   Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+   Rückgabecode 0, Dauer 206 s. Letzte Zeilen:
+types 3 1 1 2 r=5 A-multisets=11628 nodes=1324105 SAT=0
+types 2 2 2 1 r=5 A-multisets=11628 nodes=2154429 SAT=0
+types 2 2 2 2 r=6 A-multisets=38760 nodes=249636110 SAT=0
+Referenzvergleich: OK
+
+Dot hatte den vollen Lauf nach eigener Angabe nicht am Stück ausgeführt. Dieser Lauf ist der erste am Stück.

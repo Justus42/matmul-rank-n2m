@@ -1,0 +1,15 @@
+integer certificate: 14 terms, 400 coefficients, 15 ones, exact
+negative control: all 14 deletions detected
+all 10 two-layer cubes contain six points
+packing control: 14641 multiplicity vectors
+types 1 1 1 1 r=3 A-multisets=680 nodes=2008 SAT=0
+WITNESS A: 3 5 7 15 B: 2 5 14 7 14 C: 7 1 7 13 13
+types 2 1 1 1 r=4 A-multisets=1439 nodes=30273 SAT=1
+types 3 1 1 1 r=4 A-multisets=3060 nodes=33137 SAT=0
+types 2 2 1 1 r=4 A-multisets=3060 nodes=38026 SAT=0
+types 2 1 1 2 r=4 A-multisets=3060 nodes=27087 SAT=0
+types 4 1 1 1 r=5 A-multisets=11628 nodes=1787388 SAT=0
+types 3 2 1 1 r=5 A-multisets=11628 nodes=2183107 SAT=0
+types 3 1 1 2 r=5 A-multisets=11628 nodes=1324105 SAT=0
+types 2 2 2 1 r=5 A-multisets=11628 nodes=2154429 SAT=0
+Referenzvergleich: OK
