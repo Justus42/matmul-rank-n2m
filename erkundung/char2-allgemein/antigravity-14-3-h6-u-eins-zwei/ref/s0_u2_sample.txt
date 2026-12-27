@@ -1,0 +1,5 @@
+SUMMARY mode=2 target=5 start=0 step=20 models=1870 cases=1688610 sup=1512860 excl=175750 other=0 flats=3102862
+M 9 sup=698224 excl=80162 other=0
+M 10 sup=593326 excl=67670 other=0
+M 11 sup=196419 excl=23913 other=0
+M 12 sup=24891 excl=4005 other=0
