@@ -1,0 +1,3 @@
+COUPLED th=3 delta=122 in=828 surv=0 lim=0
+COUPLED th=3 delta=212 in=828 surv=0 lim=0
+COUPLED th=3 delta=221 in=828 surv=0 lim=0

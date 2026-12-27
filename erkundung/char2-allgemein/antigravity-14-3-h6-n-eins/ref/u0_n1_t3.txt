@@ -1,0 +1,70 @@
+SUMMARY max_rho=2 use_satzp=1 use_d1=0
+U0_N1 delta=022 sameY=0 in=8 satzp=8 surv=8
+  PAT (0,3,5): 8
+  PAT (0,4,2): 8
+  PAT (1,3,4): 8
+  PAT (1,4,1): 4
+  PAT (2,3,3): 8
+U0_N1 delta=022 sameY=1 in=6 satzp=6 surv=6
+  PAT (0,3,5): 6
+  PAT (0,4,2): 6
+  PAT (1,3,4): 6
+  PAT (1,4,1): 6
+  PAT (2,3,3): 6
+U0_N1 delta=112 sameY=0 in=16 satzp=16 surv=16
+  PAT (0,3,5): 16
+  PAT (0,4,2): 16
+  PAT (1,3,4): 16
+  PAT (1,4,1): 8
+  PAT (2,3,3): 16
+U0_N1 delta=112 sameY=1 in=12 satzp=12 surv=12
+  PAT (0,3,5): 12
+  PAT (0,4,2): 12
+  PAT (1,3,4): 12
+  PAT (2,3,3): 12
+U0_N1 delta=121 sameY=0 in=16 satzp=16 surv=16
+  PAT (0,3,5): 16
+  PAT (0,4,2): 16
+  PAT (1,3,4): 16
+  PAT (1,4,1): 8
+  PAT (2,3,3): 16
+U0_N1 delta=121 sameY=1 in=12 satzp=12 surv=12
+  PAT (0,3,5): 12
+  PAT (0,4,2): 12
+  PAT (1,3,4): 12
+  PAT (2,3,3): 12
+U0_N1 delta=202 sameY=0 in=8 satzp=8 surv=8
+  PAT (0,3,5): 8
+  PAT (0,4,2): 8
+  PAT (1,3,4): 8
+  PAT (1,4,1): 4
+  PAT (2,3,3): 8
+U0_N1 delta=202 sameY=1 in=6 satzp=6 surv=6
+  PAT (0,3,5): 6
+  PAT (0,4,2): 6
+  PAT (1,3,4): 6
+  PAT (1,4,1): 6
+  PAT (2,3,3): 6
+U0_N1 delta=211 sameY=0 in=16 satzp=16 surv=16
+  PAT (0,3,5): 16
+  PAT (0,4,2): 16
+  PAT (1,3,4): 16
+  PAT (1,4,1): 8
+  PAT (2,3,3): 16
+U0_N1 delta=211 sameY=1 in=12 satzp=12 surv=12
+  PAT (0,3,5): 12
+  PAT (0,4,2): 12
+  PAT (1,3,4): 12
+  PAT (2,3,3): 12
+U0_N1 delta=220 sameY=0 in=8 satzp=8 surv=8
+  PAT (0,3,5): 8
+  PAT (0,4,2): 8
+  PAT (1,3,4): 8
+  PAT (1,4,1): 4
+  PAT (2,3,3): 8
+U0_N1 delta=220 sameY=1 in=6 satzp=6 surv=6
+  PAT (0,3,5): 6
+  PAT (0,4,2): 6
+  PAT (1,3,4): 6
+  PAT (1,4,1): 6
+  PAT (2,3,3): 6
