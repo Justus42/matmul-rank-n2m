@@ -1,0 +1,74 @@
+=== 1. TABLES (c=4, h=6, K0=0, dim K1=1, B*>=25) ===
+STATS mode=5 minB=25 Q=1395 orb=11 T=573163 inj=573162 B=5301 det=4530 univ45=3015 om0=0 pure45=0 u0=404 u0_kosz=266 u1=127
+BY_B_B 25:4336 26:814 27:121 28:30
+BY_B_DET 25:3669 26:721 27:111 28:29
+BY_B_UNIV 25:2377 26:523 27:86 28:29
+BY_B_U0 25:290 26:32 27:53 28:29
+BY_B_U1 25:110 26:12 27:4 28:1
+=== 2. SATZ R (all 295 u=1 pairs & all 404 u=0 tables) ===
+U1_SATZ_R thr=45 (295 pairs, 127 tables):
+  B*=28: 46:3
+  B*=27: 42:6 43:3 44:6 45:3
+  B*=26: 40:12 41:6
+  B*=25: 38:80 39:74 40:72 41:30
+  NR38 P_b=27 (add=1): pairs=12/21 tables=5/5
+  NR38 P_b=26 (add=2): pairs=15/21 tables=5/5
+  NR38 P_b=25 (add=3): pairs=21/21 tables=5/5
+  NR36 P_b=26 (add=2): pairs=15/39 tables=5/17
+  NR36 P_b=25 (add=3): pairs=21/39 tables=5/17
+  NR36 P_b=24 (add=4): pairs=27/39 tables=8/17
+  NR34 P_b=25 (add=3): pairs=21/295 tables=5/127
+  NR34 P_b=24 (add=4): pairs=57/295 tables=32/127
+  NR34 P_b=23 (add=5): pairs=141/295 tables=80/127
+U0_SATZ_R thr=45 (404 tables):
+  B*=28: 46:29
+  B*=27: 44:45 45:8
+  B*=26: 40:6 41:12 42:5 44:6 45:3
+  B*=25: 39:8 40:69 41:47 42:27 43:94 44:45
+  NR30 P_b=27 (add=2): tables=82/82
+  NR30 P_b=26 (add=3): tables=82/82
+  NR30 P_b=25 (add=4): tables=82/82
+  NR28 P_b=26 (add=3): tables=96/114
+  NR28 P_b=25 (add=4): tables=108/114
+  NR28 P_b=24 (add=5): tables=114/114
+  NR26 P_b=25 (add=4): tables=321/404
+  NR26 P_b=24 (add=5): tables=396/404
+  NR26 P_b=23 (add=6): tables=404/404
+=== 3. THETA + Q + SATZ R (nr 38 B*=28, nr 38 B*=27 triple, nr 30 B*=28) ===
+THETA_NR38_B28 T=(32,1024,65536) (2,4,4) thr=45 noQ=0 cands=544 orb_sum=3898579 q_pass=259 r4_single=123 r4_triple=239
+  HIST_SINGLE 43:20 44:116 45:9 46:114
+  HIST_TRIPLE 44:20 45:116 46:9 47:114
+THETA_NR38_B27_TRIPLE T=(8288,1024,65536) (2,4,0) thr=45 noQ=0 cands=3657 orb_sum=20521 q_pass=1356 r4_triple=0
+THETA_NR38_B27_TRIPLE T=(8288,1024,65536) (2,4,0) thr=45 noQ=1 cands=3657 orb_sum=20521 q_pass=2330 r4_triple=0
+THETA_NR38_B27_TRIPLE T=(8288,1024,65536) (2,4,4) thr=45 noQ=0 cands=3657 orb_sum=20521 q_pass=1454 r4_triple=654
+THETA_NR38_B27_TRIPLE T=(96,1024,65536) (4,2,2) thr=45 noQ=0 cands=2067 orb_sum=252963 q_pass=864 r4_triple=406
+THETA_NR30_B28 T=(32,1024,65536) (27,0,2) a=1 cands=544 surv_noY=361
+=== 4. INDEPENDENT PYTHON VERIFIER (B_alt/F8, Q-filter B*=27, GL2, Theta brute) ===
+B_ALT_F8_CHECK [((26, 18, 16), 18), ((27, 17, 15), 18), ((28, 17, 15), 3)] B26_POLAR_RK {3: 18} OK
+Q_FILTER_NR38_B27_SINGLE total=18 kill=18 max_rk_hist {43: 12, 44: 6} OK
+Q_FILTER_NR30_B27_2702 total=53 kill=53 max_rk_hist {43: 45, 44: 8} OK
+GL2_ORBIT_CHECK 96 -> [96, 4128, 4192] OK
+THETA_BRUTE_CHECK T0=8288 cands=3657 orb_sum=20521 brute=20521 OK
+THETA_BRUTE_CHECK T0=96 cands=2067 orb_sum=252963 brute=252963 OK
+=== 5. COUNTERCHECKS (expect exit code 7) ===
+U1_SATZ_R thr=44 (295 pairs, 127 tables):
+  B*=28: 46:3
+  B*=27: 42:6 43:3 44:6 45:3
+  B*=26: 40:12 41:6
+  B*=25: 38:80 39:74 40:72 41:30
+  NR38 P_b=27 (add=1): pairs=15/21 tables=5/5
+  NR38 P_b=26 (add=2): pairs=21/21 tables=5/5
+  NR38 P_b=25 (add=3): pairs=21/21 tables=5/5
+  NR36 P_b=26 (add=2): pairs=21/39 tables=5/17
+  NR36 P_b=25 (add=3): pairs=27/39 tables=8/17
+  NR36 P_b=24 (add=4): pairs=39/39 tables=17/17
+  NR34 P_b=25 (add=3): pairs=57/295 tables=32/127
+  NR34 P_b=24 (add=4): pairs=141/295 tables=80/127
+  NR34 P_b=23 (add=5): pairs=215/295 tables=98/127
+COUNTERCHECK_FALSE_R4_44 OK nr38_kill_s=6 nr38_kill_t=0
+THETA_NR38_B27_TRIPLE T=(8288,1024,65536) (2,4,0) thr=44 noQ=0 cands=3657 orb_sum=20521 q_pass=1356 r4_triple=792
+COUNTERCHECK_FALSE_R4_44 OK r4_triple=792
+THETA_NR38_B27_TRIPLE T=(8288,1024,65536) (2,4,4) thr=45 noQ=1 cands=3657 orb_sum=20521 q_pass=2330 r4_triple=2330
+COUNTERCHECK_FALSE_NO_Q OK r4_triple=2330
+COUNTERCHECK_FALSE_DROP_Q OK T=(96,1024,65536) (4,2,2) rk=45/45
+COUNTERCHECK_RCS satz_r44=7 theta_r44=7 theta_noq=7 qfilter_dropq=7
