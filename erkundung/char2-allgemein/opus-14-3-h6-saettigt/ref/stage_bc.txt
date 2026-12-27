@@ -1,0 +1,5 @@
+m=9 supports=1 K4=14208 candidates=31444 ok=17236
+m=10 supports=4 K4=11229 candidates=25860 ok=14631
+m=11 supports=21 K4=3884 candidates=8765 ok=4881
+m=12 supports=87 K4=526 candidates=1174 ok=648
+total K4=29847 candidates=67243 ok=37396
