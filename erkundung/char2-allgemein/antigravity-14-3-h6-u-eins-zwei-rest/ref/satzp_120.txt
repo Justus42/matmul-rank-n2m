@@ -1,0 +1,1 @@
+mode=exact total=120 surv_n9=0 max_sel=8 surviving_SatzP=0 killed_q_eq_p1xp2=120
