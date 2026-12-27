@@ -1,0 +1,12 @@
+272 -> 48 -> 0; CAP 0
+OM terms 630 decomps 0:1 1:3 2:21 3:339 4:12483
+input 272 distinct 48 tests 267196 positives 0 calls 267156 sig 57238252
+OM terms 630
+case9 exact (2, 21, 0)
+wrong quotient control (2, 1, 1)
+independent decomposition count 1 3
+independent decomposition count 2 21
+independent decomposition count 3 339
+orbit coverage 272 representatives 48 explicit nontrivial certificates 224
+Reference comparisons OK
+rc=0 seconds=274

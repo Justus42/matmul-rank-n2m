@@ -1,0 +1,16 @@
+independent (17, 9249, 2048) 0 4026
+independent (17, 9249, 10240) 0 4026
+independent (17, 17442, 2048) 0 3213
+independent (19, 9249, 2048) 0 4026
+independent (19, 9249, 10242) 0 4026
+independent (19, 17441, 18434) 0 3213
+independent (81, 1024, 8224) 0 1682
+independent (81, 1024, 8288) 0 1682
+independent (81, 1024, 8352) 0 1682
+independent (81, 1024, 16544) 16 872
+independent (211, 1024, 8288) 0 1682
+independent (8209, 9249, 2048) 0 4026
+independent (8339, 9249, 2048) 0 4026
+independent (16531, 17441, 2048) 0 3213
+independent histogram [(0, 13), (16, 1)]
+false omit raw quotient recognized (17, 9249, 2048) 1 20

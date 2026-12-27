@@ -12467,3 +12467,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Der Begleitchat hat die Zerlegung unabhängig über den ganzen Zahlen nachgerechnet. Den Prüfer hat er voll laufen lassen (mit n = 8), siehe `begleitchat-lauf-ganz-pilot.txt`.
 - **Neuer Auftrag:** `opus-gegenlesung-ganz-pilot`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendundvierundzwanzigster Teil: R3h-Zeilen bei m = 15
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-m15-r3h.md` und `chatgpt-m15-r3h-nr19-farblift.md`, je mit Prüferordner (nicht gegengelesen).
+  - Der erste Bericht verkleinert die sieben R3h-Zeilen von 15.10 bei k_H = 14, ohne dass eine ganz fällt.
+  - Der zweite schließt Nr. 19 relativ zum Register aus (Zweipunkt-Farblift).
+  - Der Begleitchat hat beide Prüfer nachlaufen lassen, siehe `begleitchat-lauf-m15-r3h.txt`.
+- **Neuer Auftrag:** `chatgpt-m15-r3h-nr13`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

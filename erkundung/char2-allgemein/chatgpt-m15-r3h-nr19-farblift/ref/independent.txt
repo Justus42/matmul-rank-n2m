@@ -1,0 +1,6 @@
+OM terms 630
+case9 exact (2, 21, 0)
+wrong quotient control (2, 1, 1)
+independent decomposition count 1 3
+independent decomposition count 2 21
+independent decomposition count 3 339
