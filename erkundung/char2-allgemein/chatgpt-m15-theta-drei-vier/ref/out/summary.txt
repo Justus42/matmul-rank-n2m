@@ -1,0 +1,10 @@
+test1.txt 5 964 [((23, 2), 384), ((23, 3), 452), ((24, 1), 2), ((24, 2), 65), ((24, 3), 61)]
+test2.txt 5 1138 [((23, 2), 504), ((23, 3), 498), ((24, 1), 4), ((24, 2), 70), ((24, 3), 62)]
+test3.txt 5 1155 [((23, 2), 517), ((23, 3), 502), ((24, 1), 4), ((24, 2), 70), ((24, 3), 62)]
+Nr 17 B* 23 marks 0
+Nr 17 B* 24 marks 8
+Nr 23 B* 23 marks 0
+Nr 23 B* 24 marks 2
+pure feature checked: 12, 0 surviving
+diagonal liftable residuals by degree [(0, 1), (1, 24), (2, 6)]
+reference coarse h7 decomposition: nonliftable 196; refined dimension patterns 105

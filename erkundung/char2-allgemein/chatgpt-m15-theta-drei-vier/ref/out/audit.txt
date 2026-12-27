@@ -1,0 +1,2 @@
+independent all B23 u<=3 502 [('negative', 502)]
+false weakened conditions detected (17, 1152, 65825, 131072) target 42

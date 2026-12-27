@@ -12558,3 +12558,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Prüfer von #2166 und #2167 nachgelaufen.
 - **Neue Aufträge:** `chatgpt-m15-theta-drei-vier`, `opus-14-3-h6-punktrelation-rest`, `antigravity-14-3-h6-rho-null`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendzweiunddreißigster Teil: Zweiverlust bei m′ = 14 und weitere H6-Reste
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-m15-theta-drei-vier.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Neu ist der unbedingte Zweiverlust B* ≥ B − 2.
+  - Nr. 17 ist bei m′ = 14 ohne (4) ausgeschlossen.
+  - Nr. 23 bei h = 6: B* = 23 ausgeschlossen, zwei B24-Markierungen bleiben.
+  - h = 7, j(ℒ) = 2: B* = 22 fällt; offen bleibt der B23-Rand.
+- **Gemergt:**
+  - #2169, Antigravity H6 ρ′ = 0 bei u = 1: n = 2 und n = 3 ausgeschlossen, Rest nur bei n = 1.
+  - #2170, Opus H6 Punktrelation-Rest: ρ′ = 1, κ₀ = 12 ohne Gruppenrelation bei u = 0 ausgeschlossen.
+  - Prüfer beider PRs nachgelaufen.
+- **Neue Aufträge:** `chatgpt-m15-h-sieben-b23`, `opus-14-3-h6-rho-eins-rest`, `antigravity-14-3-h6-n-eins`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

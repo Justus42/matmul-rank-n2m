@@ -1,0 +1,13 @@
+23 458 active 17 max 17 pass 0 relaxed 42
+23 482 active 17 max 17 pass 0 relaxed 42
+23 459 active 17 max 17 pass 0 relaxed 42
+23 491 active 17 max 17 pass 0 relaxed 42
+23 486 active 17 max 17 pass 0 relaxed 42
+23 494 active 17 max 17 pass 0 relaxed 42
+23 266 active 17 max 25 pass 0 relaxed 42
+23 98 active 17 max 25 pass 0 relaxed 42
+23 331 active 17 max 25 pass 0 relaxed 42
+23 107 active 17 max 25 pass 0 relaxed 42
+23 358 active 17 max 25 pass 0 relaxed 42
+23 302 active 17 max 25 pass 0 relaxed 42
+models 12 pass 0

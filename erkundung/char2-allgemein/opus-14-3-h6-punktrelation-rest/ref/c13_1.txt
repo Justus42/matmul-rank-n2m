@@ -1,0 +1,1 @@
+j=13 dimL0=1 budget=10 relmin=6 DI=on part=0/1 U1=966 colour0=3 leaves=6106 maxrel=2 survivors=0
