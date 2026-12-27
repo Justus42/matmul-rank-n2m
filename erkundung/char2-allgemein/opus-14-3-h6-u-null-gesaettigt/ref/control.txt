@@ -1,0 +1,4 @@
+control point relation: dimX 11 verdict K4 rel [0, 0, 1]
+point relation detected: yes
+[14,2,>=9] column types (z,a,b,c): (0,4,5,5) (0,5,4,5) (0,5,5,4)
+zero column possible: no
