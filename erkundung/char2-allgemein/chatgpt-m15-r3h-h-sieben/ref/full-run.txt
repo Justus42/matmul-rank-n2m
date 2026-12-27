@@ -1,0 +1,39 @@
+input/diag-y1.jsonl: OK
+input/diag-y2.jsonl: OK
+input/diag-y3.jsonl: OK
+input/nr23-r14.txt: OK
+input/nr23-r15.txt: OK
+counts [('blocks', 14976), ('models', 54), ('old', 808), ('signatures', 204752), ('surviving', 1672)]
+counts [('marks', 1672), ('nodes', 3360), ('surviving', 0), (('pointcounts', 5), 1464), (('pointcounts', 6), 208)]
+counts [('blocks', 55296), ('models', 42), ('old', 576), ('signatures', 302256), ('surviving', 3640)]
+counts [('marks', 3640), ('nodes', 7280), ('surviving', 0), (('pointcounts', 4), 2360), (('pointcounts', 5), 1280)]
+counts [('blocks', 1280), ('models', 144), ('old', 320), ('signatures', 31560), ('surviving', 344)]
+counts [('marks', 344), ('nodes', 688), ('surviving', 0), (('pointcounts', 6), 344)]
+intentional weakening (single dual only) detected: 77 survivors
+identical single.txt
+identical liftline.jsonl
+identical liftline.txt
+identical lifttables.jsonl
+identical lifttables.txt
+identical liftiso.jsonl
+identical liftiso.txt
+identical curvepilot.jsonl
+identical curvepilot.txt
+identical singular.jsonl
+identical singular.txt
+identical audits.txt
+identical projection_control.txt
+identical liftpole.jsonl
+identical poleblocks.jsonl
+identical nr23-15.jsonl
+identical nr23-14.jsonl
+identical nr23-sixdual.jsonl
+identical sixdual.txt
+identical final1.jsonl
+identical final2.jsonl
+identical final3.jsonl
+block1.jsonl: OK
+block2.jsonl: OK
+block3.jsonl: OK
+all comparisons successful
+return_code=0 wall_seconds=952

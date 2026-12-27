@@ -1,0 +1,8 @@
+free-label lift: 56 exact ranks 4, no extra mode
+negative control double omission detected: 5
+raw independent bit-products 5120
+negative control erased middle coefficient detected: 3/3
+joint masks vs brute: 250
+binary singular T isomorphism (32, 4, 65, 2, 49, 29, 64)
+six-core line relations: 4
+independent F4 rank controls: 250

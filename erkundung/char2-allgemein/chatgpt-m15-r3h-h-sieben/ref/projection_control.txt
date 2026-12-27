@@ -1,0 +1,2 @@
+raw loss 0 pure tau loss 2
+control same pair colour: raw loss 2

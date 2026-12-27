@@ -12543,3 +12543,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Ersetzt:** Den noch nicht verteilten Auftrag `chatgpt-m15-r3h-nr23` hat der Bericht überholt. Er ist entfernt; an seine Stelle tritt `chatgpt-m15-r3h-h-sieben`.
 - **Neue Aufträge:** `chatgpt-m15-r3h-h-sieben`, `opus-gegenlesung-mehrkanal-pole`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendeinunddreißigster Teil: h = 7-Reste, H6-Reste und Gegenlesung der Pol- und Mehrkanalsätze
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-m15-r3h-h-sieben.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Ausgeschlossen: der Faktorfall auf der Diagonaltafel (h = 7, j(ℒ) = 2, m′ = 15, s_k = 2) in Nr. 14, 20 und 23, mit einem gemeinsamen Farbquotienten.
+  - Reduziert: s_k = 1 auf elf binäre T-Tafeln; der Kurventest dort ist offen.
+  - Echter Einpunktfall: Nr. 14 und 20 ausgeschlossen, Nr. 23 bis auf die (1,2)-Annullatorkurve.
+  - Weiter offen: m′ = 14 hängt an (4); Nr. 23 bei h ≤ 6 mit 248 bzw. vier Markierungen.
+- **Gemergt:**
+  - #2165, Opus-Gegenlesung der Mehrkanal- und Polberichte: alle Punkte tragen, teils mit Präzisierung, keine Lücke. In stand.yml gegengelesen.
+  - #2166, Antigravity H6 u = 1, 2: u = 2 ganz ausgeschlossen; bei u = 1 bleibt ρ′ = 0, κ₀ ≤ 11.
+  - #2167, Opus H6 Punktrelation: Vermutung P offen, Satz 1 und Restfälle.
+  - Prüfer von #2166 und #2167 nachgelaufen.
+- **Neue Aufträge:** `chatgpt-m15-theta-drei-vier`, `opus-14-3-h6-punktrelation-rest`, `antigravity-14-3-h6-rho-null`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

@@ -1,0 +1,1 @@
+counts [('marks', 1672), ('nodes', 3360), ('surviving', 0), (('pointcounts', 5), 1464), (('pointcounts', 6), 208)]
