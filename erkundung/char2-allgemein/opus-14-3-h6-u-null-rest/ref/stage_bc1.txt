@@ -1,0 +1,4 @@
+m=9 supports=1 K4=169744 candidates=190440 need2=2294 ok=20696
+m=10 supports=4 K4=179013 candidates=205820 need1=716 need2=1374 ok=25904 zero=903
+m=11 supports=21 K4=82060 candidates=95194 need1=339 need2=330 ok=12786 zero=348
+m=12 supports=87 K4=15541 candidates=18109 need1=56 need2=31 ok=2528 zero=40
