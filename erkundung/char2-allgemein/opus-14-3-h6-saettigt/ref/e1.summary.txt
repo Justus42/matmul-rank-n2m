@@ -1,0 +1,21 @@
+models 37396 instances 7067844
+m=10 P<Q diff-null excl 1180584
+m=10 P<Q diff-null sup 662922
+m=10 P<Q same-null excl 590292
+m=10 P<Q same-null sup 331461
+m=11 P<Q diff-null excl 401742
+m=11 P<Q diff-null sup 213264
+m=11 P<Q same-null excl 200871
+m=11 P<Q same-null sup 106632
+m=12 P<Q diff-null excl 55458
+m=12 P<Q diff-null sup 26190
+m=12 P<Q same-null excl 27729
+m=12 P<Q same-null sup 13095
+m=9 P<Q diff-null excl 1391688
+m=9 P<Q diff-null sup 780048
+m=9 P<Q same-null excl 695844
+m=9 P<Q same-null sup 390024
+flats P<Q diff-null 227774156
+flats P<Q same-null 145851156
+every instance excluded: yes
+sha256 of sorted lines fbf4c567b78bc05fb662793482e853df7f73601a11a56065e3efcb69d7a16c06
