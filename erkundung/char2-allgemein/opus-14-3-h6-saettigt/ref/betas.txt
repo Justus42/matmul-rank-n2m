@@ -1,0 +1,3 @@
+excess beta_c - w_c = (0, 0, 0): 37396 models
+sorted beta = (7, 9, 9): 7498 models
+sorted beta = (8, 8, 9): 29898 models
