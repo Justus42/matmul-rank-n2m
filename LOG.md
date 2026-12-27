@@ -12447,3 +12447,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Teil 2: Der eigentliche Knoten ist die Verdrehung n − n₀.
 - **Neue Aufträge:** `chatgpt-m15-r3h`, `opus-gegenlesung-h4-schluss`, `antigravity-gegenlesung-h4-kette`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendundzweiundzwanzigster Teil: H4-Kette gegengelesen, gesättigtes H6, Qm-Zeilen mit D = 2
+
+- **Aufgenommen:**
+  - #2148, Antigravity `antigravity-gegenlesung-h4-kette.md`: Die ersten vier H4-Berichte von Dot (rest, transporter, gruppencode, klebung) tragen, teils mit Präzisierung. Keine Lücke.
+  - #2149, Opus `opus-gegenlesung-h4-schluss.md`: Die letzten drei (achter, asym, sym) tragen, teils mit Präzisierung. Keine Lücke. Zusätzlich hat Opus den asymmetrischen Prüfer ohne alte Tabellen und ohne Symmetriereduktion auf allen 12 980 ursprünglichen Wahlen laufen lassen, alle negativ.
+  - Damit ist die ganze H4-Kette in `erkundung/stand.yml` gegengelesen.
+  - #2146, Opus `opus-14-3-h6-saettigt.md` (nicht gegengelesen): Die gesättigte Lage des nichtbinären H6 bei u = 0 mit s_* = 0 ist ausgeschlossen. Der Begleitchat hat den Prüfer ohne die vollen Läufe (FULL) nachlaufen lassen.
+  - #2147, Antigravity `antigravity-m15-qm-d-zwei.md` (nicht gegengelesen): Die sechs Qm-Zeilen mit D = 2 sind verkleinert, keine fällt ganz. Der Begleitchat hat den Prüfer nachlaufen lassen.
+- **Neue Aufträge:** `opus-14-3-h6-u-null-rest`, `antigravity-14-3-h6-u-eins-zwei`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
