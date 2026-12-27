@@ -1,0 +1,14 @@
+SUMMARY max_rho=2 use_satzp=1 use_f=1 use_d1=0 only_dj1=0 use_uc=0 vvis_not_full=0 skipped_uc=0
+U0_N2 delta=022 sameY=0 in=28 satzp=26 kmcf=12 dJ0=12 dJ1=12 surv=12
+U0_N2 delta=022 sameY=1 in=27 satzp=27 kmcf=18 dJ0=18 dJ1=18 surv=18
+U0_N2 delta=112 sameY=0 in=52 satzp=52 kmcf=16 dJ0=16 dJ1=16 surv=16
+U0_N2 delta=112 sameY=1 in=48 satzp=48 kmcf=12 dJ0=12 dJ1=12 surv=12
+U0_N2 delta=121 sameY=0 in=52 satzp=52 kmcf=16 dJ0=16 dJ1=16 surv=16
+U0_N2 delta=121 sameY=1 in=48 satzp=48 kmcf=12 dJ0=12 dJ1=12 surv=12
+U0_N2 delta=202 sameY=0 in=28 satzp=26 kmcf=12 dJ0=12 dJ1=12 surv=12
+U0_N2 delta=202 sameY=1 in=27 satzp=27 kmcf=18 dJ0=18 dJ1=18 surv=18
+U0_N2 delta=211 sameY=0 in=52 satzp=52 kmcf=16 dJ0=16 dJ1=16 surv=16
+U0_N2 delta=211 sameY=1 in=48 satzp=48 kmcf=12 dJ0=12 dJ1=12 surv=12
+U0_N2 delta=220 sameY=0 in=28 satzp=26 kmcf=12 dJ0=12 dJ1=12 surv=12
+U0_N2 delta=220 sameY=1 in=27 satzp=27 kmcf=18 dJ0=18 dJ1=18 surv=18
+TOTAL in=465 satzp=459 kmcf=174 dJ0=174 dJ1=174 surv=174

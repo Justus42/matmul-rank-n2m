@@ -1,0 +1,3 @@
+u0_n2_cert_id0 delta=220 pl=(1, 1) nk=6 use_f=True surv_dJ=[]
+u0_n2_cert_d1_id411 delta=022 pl=(1, 1) nsels=8 pass_no_d1=8 use_d1=True pass_d1=0
+u1_th3_id0_brent_cert dimU=14 nr=15 pure_w=14 pure_p=26 alive=7 dimI=12 dimIA=15 dimR=121 tau_miss=4
