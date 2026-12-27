@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1032.**, der nächste der **1033.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1033.**, der nächste der **1034.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -618,3 +618,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **27.12., 18:00:** Dots Transporterbündel/Pole abgelegt (gestapelt auf #2163). Auftrag `chatgpt-m15-r3h-nr23` entfernt (überholt), neu `chatgpt-m15-r3h-h-sieben` und `opus-gegenlesung-mehrkanal-pole`. `opus-14-3-h6-punktrelation` aus #2163 gilt weiter.
 - **27.12., 20:30:** Dot h-sieben abgelegt; #2165–#2167 gemergt. Offen für später: Kurventest auf den elf T-Tafeln (s_k = 1), Nr. 23 (1,2)-Kurve und h ≤ 6, gebündelte Gegenlesung der H6-Kette 14.3 und der m = 15-Kette. Neu: Dot theta-drei-vier, Opus punktrelation-rest, Antigravity rho-null.
 - **27.12., 22:30:** Dot theta-drei-vier abgelegt; #2169 und #2170 gemergt. Neu: Dot h-sieben-b23, Opus rho-eins-rest, Antigravity n-eins. Weiter offen bei m = 15: s_k = 1-Kurventest (elf T-Tafeln), Nr. 23 (1,2)-Kurve und h ≤ 6, Nr. 23 zwei B24-Markierungen. Die H6-Kette 14.3 ist ungegengelesen und wird lang; ihre gebündelte Gegenlesung bald einplanen.
+- **28.12., 00:30:** Dot h-sieben-b23 abgelegt, #2172 gemergt. Neu: Dot b23-diagonal, Antigravity h6-endrest. Opus rho-eins-rest steht noch aus. Danach die gebündelte Gegenlesung der H6-Kette 14.3 einplanen; bei m = 15 bleiben Kernzweig Nr. 14/20 (81 Zeilen), s_k = 1-Kurventest, Nr. 23 (1,2)-Kurve und h ≤ 6.

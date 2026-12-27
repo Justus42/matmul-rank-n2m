@@ -1,0 +1,3 @@
+1 3 153 15 165 195 105 F4 1296 linear 38880 coeff 38880 pos 1152 posu 552,1152,1152 quadratic 1119744 coeff 1105968 pos 168 unreachableL 7776
+5 3 129 15 165 195 105 F4 1620 linear 48600 coeff 48600 pos 2052 posu 1296,2052,2052 quadratic 1399680 coeff 1399680 pos 864 unreachableL 9720
+5 3 153 15 129 195 105 F4 324 linear 9720 coeff 7128 pos 324 posu 144,324,324 quadratic 186624 coeff 124416 pos 24 unreachableL 2916

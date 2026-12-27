@@ -1,0 +1,8 @@
+Nachläufe durch den Begleitchat, 28.12.2026, Aufruf jeweils: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+chatgpt-m15-h-sieben-b23 (Dot, Upload): keine symbolischen Links, keine CLAUDE.md.
+  Vier Eingaberegister unter data/ sind bytegleich mit chatgpt-m15-theta-drei-vier/ref/out/:
+    core-models.txt, coreF4-rest.txt, diag3-rest.jsonl, h7-nonliftable.jsonl.
+  core-end-images.txt ist neu (von Dot erzeugt) und durch numerical-sha256.txt gepinnt.
+  Rückgabecode 0, 717 s am Stück; Ende: "Alle Referenzen identisch."
+antigravity-14-3-h6-n-eins (#2172): Rückgabecode 0, 273 s; Ende: "ALL CHECKS PASSED."

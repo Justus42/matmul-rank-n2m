@@ -12572,3 +12572,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Prüfer beider PRs nachgelaufen.
 - **Neue Aufträge:** `chatgpt-m15-h-sieben-b23`, `opus-14-3-h6-rho-eins-rest`, `antigravity-14-3-h6-n-eins`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 28.12.2026 · Erkundung außerhalb der Stufen, tausenddreiunddreißigster Teil: B23-Rand und H6 n = 1
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-m15-h-sieben-b23.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Die nichtbinäre Tangente fällt ganz.
+  - Der binäre Kernzweig fällt bei Nr. 23 ganz. Bei Nr. 14 und 20 bleiben dort 81 Bahn–u-Zeilen, 25 davon wegen Kappung offen.
+  - Der Diagonalzweig hat 29 Restzeilen.
+- **Gemergt:** #2172, Antigravity H6 n = 1 (Prüfer nachgelaufen).
+  - Bei u = 1 fällt θ = 3 ganz; θ = 2, n = 1 bleibt.
+  - Bei u = 0 sind n = 1 und n = 2 verkleinert.
+- **Neue Aufträge:** `chatgpt-m15-b23-diagonal`, `antigravity-14-3-h6-endrest`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
