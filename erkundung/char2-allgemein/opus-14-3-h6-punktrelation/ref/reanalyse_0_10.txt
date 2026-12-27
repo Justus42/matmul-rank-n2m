@@ -1,0 +1,7 @@
+candidates 222
+cross_colour_relations=1 222
+delta=1 114
+delta=2 108
+local_K4_violated=yes 222
+point_relations_in_one_colour=0 222
+rho_total=1 222

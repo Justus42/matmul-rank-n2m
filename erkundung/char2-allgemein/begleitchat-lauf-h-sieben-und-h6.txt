@@ -1,0 +1,10 @@
+Nachläufe durch den Begleitchat, 27.12.2026, Aufruf jeweils: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+chatgpt-m15-r3h-h-sieben (Dot, Upload): keine symbolischen Links, keine CLAUDE.md. Die fünf Eingabedateien stimmen byteweise mit main überein:
+  input/diag-y{1,2,3}.jsonl = chatgpt-f2-transporterbuedel-pole/ref/diag-y{1,2,3}.jsonl
+  input/nr23-r15.txt = chatgpt-m15-r3h/ref/rest/23-r15-B26.txt
+  input/nr23-r14.txt = chatgpt-m15-r3h/ref/rest/23-r14-B24.txt
+  Rückgabecode 0, 799 s am Stück; Ende: "all comparisons successful".
+antigravity-14-3-h6-u-eins-zwei-rest (#2166): Rückgabecode 0, 165 s; Ende: "ALL CHECKS PASSED."
+opus-14-3-h6-punktrelation (#2167): Rückgabecode 0, 294 s; Ende: "ALL CHECKS PASSED".
+opus-gegenlesung-mehrkanal-pole (#2165): Bericht ohne Prüferordner, nichts nachzulaufen.

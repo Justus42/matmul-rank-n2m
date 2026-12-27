@@ -1,0 +1,6 @@
+two missing 1 2 basis (813571, 2388017, 9447985)
+local matrices p [[[0, 1], [1, 0]], [[0, 0], [0, 0]], [[0, 1], [0, 1]]]
+local matrices q [[[0, 0], [0, 0]], [[0, 1], [1, 0]], [[0, 1], [0, 1]]]
+det coefficient p,q [1, 0, 1, 0, 0, 0] [0, 0, 0, 1, 1, 0]
+binary points ranks [(0, 0, 0), (1, 2, 0), (2, 0, 2), (3, 2, 2), (4, 1, 1), (5, 1, 1), (6, 1, 1), (7, 1, 1)]
+t1 core allowed 6 3 rank-one subspace 8 intersection 3

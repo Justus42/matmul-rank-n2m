@@ -1,0 +1,6 @@
+candidates 114
+cross_colour_relations=1 114
+delta=1 114
+local_K4_violated=yes 114
+point_relations_in_one_colour=0 114
+rho_total=1 114
