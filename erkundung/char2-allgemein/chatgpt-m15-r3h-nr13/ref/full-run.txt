@@ -1,0 +1,30 @@
+full runtime 180.115s; exit 0; PYTHONSAFEPATH=1; CPU affinity 0,1
+input-cuts.txt: OK
+input-marks.txt: OK
+11-r15-B26.txt: OK
+17-r15-B26.txt: OK
+OM terms 630 decomps 0:1 1:3 2:21 3:339 4:12483
+input 552 distinct 108 tests 1064406 positives 0 calls 1063886 sig 88220770
+six Wp marks; all 552 cuts in exact generation order; pure label spaces independently reconstructed
+OM terms 630
+case9 exact (2, 21, 0)
+wrong quotient control (2, 1, 1)
+independent decomposition count 1 3
+independent decomposition count 2 21
+independent decomposition count 3 339
+orbit coverage 552 representatives 108 explicit nontrivial certificates 444
+wrong orbit certificate rejected 1 117
+552 -> 108 -> 0; CAP 0
+first, second, coupled 78 5 25
+individual tested 715404 325914 positive 544 1004 joined nodes 23088
+wp 1 1 1 1 1 195 1 first second coupled 9 3 6
+wp 1 3 1 1 1 65 1 first second coupled 15 0 3
+wp 1 3 1 1 1 129 1 first second coupled 14 1 3
+wp 1 17 1 1 1 3 1 first second coupled 15 0 3
+wp 1 33 1 1 1 3 1 first second coupled 14 0 4
+wp 1 51 1 1 1 1 1 first second coupled 11 1 6
+optional 11 excluded 0 positive relaxed 30 CAP 78
+optional 17 excluded 0 positive relaxed 0 CAP 16
+nr 11 marks 108 excluded 0 rest 108 tests 243478
+nr 17 marks 16 excluded 0 rest 16 tests 48016
+REFERENCE_MATCH_OK

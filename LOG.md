@@ -12476,3 +12476,21 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Der Begleitchat hat beide Prüfer nachlaufen lassen, siehe `begleitchat-lauf-m15-r3h.txt`.
 - **Neuer Auftrag:** `chatgpt-m15-r3h-nr13`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendundfünfundzwanzigster Teil: Radar #4
+
+- **Abgelegt:** ChatGPT, Wochenbericht „Hopcroft–Kerr-Forschungsradar #4“ als `erkundung/radar/radar-2026-12-27.md`. Dazu die Lesenotiz des Begleitchats `begleitchat-lesenotiz-radar-4.md` (Eintrag bei Leaps in Bounds nachgesehen, Einordnung).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendundsechsundzwanzigster Teil: H6 bei u = 1 und u = 2, R3h Nr. 13
+
+- **Aufgenommen:** #2152, Antigravity `antigravity-14-3-h6-u-eins-zwei.md` (nicht gegengelesen).
+  - Bei u = 1 und u = 2 fallen die gesättigten Lagen ρ′ = 0, κ₀ = 12 ganz, außerdem ganz ρ′ = 2 und die Maximalfälle bei ρ′ = 1.
+  - Das Restregister ist deutlich verkleinert.
+  - Der Begleitchat hat den Prüfer ohne die vollen Läufe (FULL) nachlaufen lassen.
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-m15-r3h-nr13.md` mit Prüferordner (nicht gegengelesen).
+  - Nr. 13 fällt relativ zum R3h-Register.
+  - Nr. 11 und 17 sind im gelockerten Pilot nicht entschieden.
+  - Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-m15-r3h-nr13.txt`.
+- **Neue Aufträge:** `antigravity-14-3-h6-u-eins-zwei-rest`, `chatgpt-m15-r3h-nr17`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
