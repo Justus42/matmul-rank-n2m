@@ -1,0 +1,6 @@
+Nachläufe durch den Begleitchat, 27.12.2026. Aufruf jeweils: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+1. chatgpt-defektquotient-mehrkanal (Dot): keine symbolischen Links, keine CLAUDE.md im ZIP. input/rows.json bytegleich mit chatgpt-m15-theta/rows.json auf main.
+   Rückgabecode 0, Dauer 8 s. Ausgabe: compress.txt, rest-curves.jsonl, price.txt, capacity.txt: match.
+2. #2162 opus-14-3-h6-u-null-gesaettigt: Rückgabecode 0, Dauer 689 s, "run.sh: all checks passed".
+3. #2161 (zweiter Lauf desselben Auftrags, abgelegt als opus-14-3-h6-u-null-gesaettigt-b): Rückgabecode 0, Dauer 1106 s, "ALL CHECKS PASSED". Ohne FULL.

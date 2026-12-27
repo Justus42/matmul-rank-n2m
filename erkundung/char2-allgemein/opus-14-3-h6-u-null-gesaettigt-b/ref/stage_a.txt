@@ -1,0 +1,5 @@
+m=9 leaves=102984 passK4raw=168 classes=1
+m=9 leaves=102984 passK4raw=168 classes=1
+m=10 leaves=859404 passK4raw=2268 classes=4
+m=10 leaves=933492 passK4raw=2268 classes=4
+m=11 leaves=7075068 passK4raw=15372 classes=21
