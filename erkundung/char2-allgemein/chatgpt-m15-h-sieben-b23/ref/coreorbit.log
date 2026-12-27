@@ -1,0 +1,3 @@
+orbit (1, 3, 153, 15, 165, 195, 105) end 7 F4 1296 compatible 1296 hom dimensions [(1, 1296)]
+orbit (5, 3, 129, 15, 165, 195, 105) end 7 F4 1620 compatible 1620 hom dimensions [(1, 1620)]
+orbit (5, 3, 153, 15, 129, 195, 105) end 6 F4 1296 compatible 324 hom dimensions [(0, 972), (1, 324)]
