@@ -1,0 +1,1 @@
+DI check: groups tested 36268, DI holds 3677, DI fails 32591, disagreements 0
