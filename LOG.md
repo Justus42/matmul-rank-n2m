@@ -12494,3 +12494,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-m15-r3h-nr13.txt`.
 - **Neue Aufträge:** `antigravity-14-3-h6-u-eins-zwei-rest`, `chatgpt-m15-r3h-nr17`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendundsiebenundzwanzigster Teil: R3h Nr. 17, H6-Rest bei u = 0, Gegenlesung Ganz-Pilot
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-m15-r3h-nr17.md` mit Prüferordner (nicht gegengelesen).
+  - Nr. 17 fällt aus allen drei Registern, bei m′ = 14 unter dem Eingang (4).
+  - Von Nr. 11 bleiben Reste.
+  - Der Begleitchat hat den Prüfer nachlaufen lassen, siehe `begleitchat-lauf-m15-r3h-nr17.txt`.
+- **Aufgenommen:**
+  - #2157, Opus `opus-14-3-h6-u-null-rest.md` (nicht gegengelesen): ρ′ = 0, κ₀ = 12, s_* = 1 bei u = 0 ausgeschlossen. ρ′ = 1 kommt vor. Weitere Lagen sind als gesättigt erkannt. Der Begleitchat hat den Prüfer ohne FULL nachlaufen lassen.
+  - #2155, Opus `erkundung/ganz-masken/opus-gegenlesung-ganz-pilot.md`: Alle Punkte des Ganz-Pilots tragen, keine Lücke. `ganz-masken-pilot` ist in `erkundung/stand.yml` gegengelesen.
+- **Neue Aufträge:**
+  - `chatgpt-rohrelationssatz`, auf Dots Vorschlag statt eines weiteren Profilauftrags;
+  - `opus-14-3-h6-u-null-gesaettigt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
