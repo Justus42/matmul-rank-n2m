@@ -12476,3 +12476,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Der Begleitchat hat beide Prüfer nachlaufen lassen, siehe `begleitchat-lauf-m15-r3h.txt`.
 - **Neuer Auftrag:** `chatgpt-m15-r3h-nr13`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 27.12.2026 · Erkundung außerhalb der Stufen, tausendundfünfundzwanzigster Teil: Radar #4
+
+- **Abgelegt:** ChatGPT, Wochenbericht „Hopcroft–Kerr-Forschungsradar #4“ als `erkundung/radar/radar-2026-12-27.md`. Dazu die Lesenotiz des Begleitchats `begleitchat-lesenotiz-radar-4.md` (Eintrag bei Leaps in Bounds nachgesehen, Einordnung).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

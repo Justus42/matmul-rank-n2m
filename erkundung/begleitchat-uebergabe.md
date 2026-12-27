@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1024.**, der nächste der **1025.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1025.**, der nächste der **1026.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -610,3 +610,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **27.12., 09:30:** #2146–#2149 aufgenommen. H4-Kette ganz gegengelesen (keine Lücke). Gesättigtes H6 bei u = 0 fällt. Neu: Opus `opus-14-3-h6-u-null-rest`, Helium `antigravity-14-3-h6-u-eins-zwei`. Offen: Dot `chatgpt-m15-r3h`. Für 70 bleibt nur das nichtbinäre H6 (u = 0 Rest, u = 1, u = 2).
 - **27.12., 10:00:** Dots Ganz-Pilot (Nebenfund: 14er für eine Ganz-Maske, Frage 15.3 aus hexagon:2612.07615v1) unter `erkundung/ganz-masken/` abgelegt, Zerlegung unabhängig nachgerechnet. Neu: Opus `opus-gegenlesung-ganz-pilot` (medium). Dot `chatgpt-m15-r3h` noch offen (der Ganz-Bericht nennt schon `chatgpt-m15-r3h.md` und `-nr19-farblift.md`).
 - **27.12., 10:30:** Dot R3h-Grundbericht und Nr. 19 abgelegt (Nr. 19 fällt relativ zum Register) (eigener PR nach Merge von #2151). Neu: Dot `chatgpt-m15-r3h-nr13`. Offen: Opus `opus-14-3-h6-u-null-rest`, Helium `antigravity-14-3-h6-u-eins-zwei`, Opus `opus-gegenlesung-ganz-pilot`.
+- **27.12., 10:30:** Radar #4 (ChatGPT) mit Lesenotiz unter `erkundung/radar/` abgelegt. #2152 (Helium, H6 u = 1, 2) noch nicht aufgenommen.
