@@ -1,0 +1,13 @@
+Lesestand f7ff3b516f58233b66e211c9f9a6815fad12ad38 (main), einziger Commit der Auftragsdateihistorie; Elterncommit f9df325d9f38441d119a17cc8fca4675495910c2: Auftragsdatei 404.
+Git blob SHA-1, Pfade unter erkundung/char2-allgemein/:
+159494567d4244e98b56f20272a576ebec87b2b1 auftrag-chatgpt-m15-r3h-nr13.md
+43e72b802097653645ffd7ccb848dcf50cfab74e chatgpt-m15-r3h.md
+474aa2a418740cbbbbb029e3061612d13e6cfe6a chatgpt-m15-r3h-nr19-farblift.md
+1d609d3e0dc2b5294bd5a7b500bb1d91faf7936f chatgpt-m15-theta-drei.md
+454ab507e191c967b4d757234e03520d24aabb72 chatgpt-m15-r3h/ref/rest/13-cuts.txt
+e4e08e6ff1337df13bf6398b6bbecc8000950420 chatgpt-m15-r3h/ref/rest/13-r15-B26.txt
+aec884c5353cb147163b636e6f959469c31cb4bc chatgpt-m15-r3h/ref/rest/11-r15-B26.txt
+493d6c17cfa4f69d6d3c97a0ae83ee43bb65f91d chatgpt-m15-r3h/ref/rest/17-r15-B26.txt
+e8dfa05ae01aa0559f9dc24c2406db01991cb2fe chatgpt-m15-r3h/src/saturation.cpp
+4f61ad11a8667efbbfa6bbce63c2802c5e2830c8 chatgpt-m15-r3h-nr19-farblift/src/symcut.cpp
+397c15be7286178bd017844851256a43fa52a187 ../moonshots/3213-fanokern/gegenlesung-paarzahl.md

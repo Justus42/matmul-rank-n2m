@@ -1,0 +1,660 @@
+representative 1 normalizer 2
+case 1 p 1 2 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 2 representative 1 normalizer 3
+orbit 3 representative 1 normalizer 0
+orbit 4 representative 1 normalizer 1
+orbit 5 representative 1 normalizer 6
+orbit 6 representative 1 normalizer 7
+orbit 7 representative 1 normalizer 4
+orbit 8 representative 1 normalizer 5
+representative 9 normalizer 4
+case 9 p 2 1 tested 21 joined 0 pass 0 CAP 0 levels 21:0 0:0
+orbit 10 representative 9 normalizer 0
+representative 11 normalizer 4
+case 11 p 2 1 tested 21 joined 0 pass 0 CAP 0 levels 21:0 0:0
+orbit 12 representative 11 normalizer 0
+representative 13 normalizer 1
+case 13 p 2 3 tested 678 joined 0 pass 0 CAP 0 levels 339:4 339:0
+orbit 14 representative 13 normalizer 0
+orbit 15 representative 13 normalizer 3
+orbit 16 representative 13 normalizer 2
+orbit 17 representative 13 normalizer 5
+orbit 18 representative 13 normalizer 4
+orbit 19 representative 13 normalizer 7
+orbit 20 representative 13 normalizer 6
+representative 21 normalizer 1
+case 21 p 2 1 tested 12822 joined 168 pass 0 CAP 0 levels 339:8 12483:20
+orbit 22 representative 21 normalizer 0
+orbit 23 representative 21 normalizer 3
+orbit 24 representative 21 normalizer 2
+representative 25 normalizer 1
+case 25 p 2 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 26 representative 25 normalizer 0
+orbit 27 representative 25 normalizer 3
+orbit 28 representative 25 normalizer 2
+representative 29 normalizer 1
+case 29 p 2 1 tested 12822 joined 252 pass 0 CAP 0 levels 339:4 12483:62
+orbit 30 representative 29 normalizer 0
+orbit 31 representative 29 normalizer 3
+orbit 32 representative 29 normalizer 2
+representative 33 normalizer 1
+case 33 p 2 1 tested 12822 joined 252 pass 0 CAP 0 levels 339:4 12483:62
+orbit 34 representative 33 normalizer 0
+orbit 35 representative 33 normalizer 3
+orbit 36 representative 33 normalizer 2
+representative 37 normalizer 2
+case 37 p 2 5 tested 678 joined 0 pass 0 CAP 0 levels 339:4 339:0
+orbit 38 representative 37 normalizer 3
+orbit 39 representative 37 normalizer 0
+orbit 40 representative 37 normalizer 1
+orbit 41 representative 37 normalizer 6
+orbit 42 representative 37 normalizer 7
+orbit 43 representative 37 normalizer 4
+orbit 44 representative 37 normalizer 5
+representative 45 normalizer 5
+case 45 p 2 1 tested 12822 joined 164 pass 0 CAP 0 levels 339:4 12483:40
+representative 46 normalizer 5
+case 46 p 2 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+representative 47 normalizer 5
+case 47 p 2 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+representative 48 normalizer 5
+case 48 p 2 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 49 representative 45 normalizer 3
+orbit 50 representative 46 normalizer 3
+orbit 51 representative 47 normalizer 3
+orbit 52 representative 48 normalizer 3
+orbit 53 representative 45 normalizer 4
+orbit 54 representative 46 normalizer 4
+orbit 55 representative 47 normalizer 4
+orbit 56 representative 48 normalizer 4
+orbit 57 representative 45 normalizer 2
+orbit 58 representative 46 normalizer 2
+orbit 59 representative 47 normalizer 2
+orbit 60 representative 48 normalizer 2
+orbit 61 representative 45 normalizer 7
+orbit 62 representative 46 normalizer 7
+orbit 63 representative 47 normalizer 7
+orbit 64 representative 48 normalizer 7
+orbit 65 representative 45 normalizer 1
+orbit 66 representative 46 normalizer 1
+orbit 67 representative 47 normalizer 1
+orbit 68 representative 48 normalizer 1
+orbit 69 representative 45 normalizer 6
+orbit 70 representative 46 normalizer 6
+orbit 71 representative 47 normalizer 6
+orbit 72 representative 48 normalizer 6
+orbit 73 representative 45 normalizer 0
+orbit 74 representative 46 normalizer 0
+orbit 75 representative 47 normalizer 0
+orbit 76 representative 48 normalizer 0
+representative 77 normalizer 5
+case 77 p 2 1 tested 12822 joined 84 pass 0 CAP 0 levels 339:2 12483:41
+representative 78 normalizer 5
+case 78 p 2 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+representative 79 normalizer 5
+case 79 p 2 1 tested 12822 joined 84 pass 0 CAP 0 levels 339:2 12483:41
+representative 80 normalizer 5
+case 80 p 2 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 81 representative 77 normalizer 3
+orbit 82 representative 78 normalizer 3
+orbit 83 representative 79 normalizer 3
+orbit 84 representative 80 normalizer 3
+orbit 85 representative 77 normalizer 4
+orbit 86 representative 78 normalizer 4
+orbit 87 representative 79 normalizer 4
+orbit 88 representative 80 normalizer 4
+orbit 89 representative 77 normalizer 2
+orbit 90 representative 78 normalizer 2
+orbit 91 representative 79 normalizer 2
+orbit 92 representative 80 normalizer 2
+orbit 93 representative 77 normalizer 7
+orbit 94 representative 78 normalizer 7
+orbit 95 representative 79 normalizer 7
+orbit 96 representative 80 normalizer 7
+orbit 97 representative 77 normalizer 1
+orbit 98 representative 78 normalizer 1
+orbit 99 representative 79 normalizer 1
+orbit 100 representative 80 normalizer 1
+orbit 101 representative 77 normalizer 6
+orbit 102 representative 78 normalizer 6
+orbit 103 representative 79 normalizer 6
+orbit 104 representative 80 normalizer 6
+orbit 105 representative 77 normalizer 0
+orbit 106 representative 78 normalizer 0
+orbit 107 representative 79 normalizer 0
+orbit 108 representative 80 normalizer 0
+representative 109 normalizer 1
+case 109 p 2 7 tested 678 joined 0 pass 0 CAP 0 levels 339:4 339:0
+orbit 110 representative 109 normalizer 0
+orbit 111 representative 109 normalizer 3
+orbit 112 representative 109 normalizer 2
+orbit 113 representative 109 normalizer 5
+orbit 114 representative 109 normalizer 4
+orbit 115 representative 109 normalizer 7
+orbit 116 representative 109 normalizer 6
+representative 117 normalizer 2
+case 117 p 1 3 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 118 representative 117 normalizer 3
+orbit 119 representative 117 normalizer 0
+orbit 120 representative 117 normalizer 1
+orbit 121 representative 117 normalizer 6
+orbit 122 representative 117 normalizer 7
+orbit 123 representative 117 normalizer 4
+orbit 124 representative 117 normalizer 5
+representative 125 normalizer 4
+case 125 p 1 3 tested 24966 joined 3192 pass 0 CAP 0 levels 12483:56 12483:56
+representative 126 normalizer 4
+case 126 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 127 normalizer 4
+case 127 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 128 normalizer 4
+case 128 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 129 representative 125 normalizer 0
+orbit 130 representative 126 normalizer 0
+orbit 131 representative 127 normalizer 0
+orbit 132 representative 128 normalizer 0
+representative 133 normalizer 4
+case 133 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 134 normalizer 4
+case 134 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 135 normalizer 4
+case 135 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 136 normalizer 4
+case 136 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 137 representative 133 normalizer 0
+orbit 138 representative 134 normalizer 0
+orbit 139 representative 135 normalizer 0
+orbit 140 representative 136 normalizer 0
+representative 141 normalizer 1
+case 141 p 3 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 142 representative 141 normalizer 0
+orbit 143 representative 141 normalizer 3
+orbit 144 representative 141 normalizer 2
+orbit 145 representative 141 normalizer 5
+orbit 146 representative 141 normalizer 4
+orbit 147 representative 141 normalizer 7
+orbit 148 representative 141 normalizer 6
+representative 149 normalizer 1
+case 149 p 1 3 tested 24966 joined 420 pass 0 CAP 0 levels 12483:20 12483:20
+orbit 150 representative 149 normalizer 0
+orbit 151 representative 149 normalizer 3
+orbit 152 representative 149 normalizer 2
+representative 153 normalizer 1
+case 153 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 154 representative 153 normalizer 0
+orbit 155 representative 153 normalizer 3
+orbit 156 representative 153 normalizer 2
+representative 157 normalizer 1
+case 157 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 158 representative 157 normalizer 0
+orbit 159 representative 157 normalizer 3
+orbit 160 representative 157 normalizer 2
+representative 161 normalizer 1
+case 161 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 162 representative 161 normalizer 0
+orbit 163 representative 161 normalizer 3
+orbit 164 representative 161 normalizer 2
+representative 165 normalizer 2
+case 165 p 5 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 166 representative 165 normalizer 3
+orbit 167 representative 165 normalizer 0
+orbit 168 representative 165 normalizer 1
+orbit 169 representative 165 normalizer 6
+orbit 170 representative 165 normalizer 7
+orbit 171 representative 165 normalizer 4
+orbit 172 representative 165 normalizer 5
+representative 173 normalizer 5
+case 173 p 1 3 tested 24966 joined 1640 pass 0 CAP 0 levels 12483:40 12483:40
+orbit 174 representative 173 normalizer 3
+orbit 175 representative 173 normalizer 4
+orbit 176 representative 173 normalizer 2
+orbit 177 representative 173 normalizer 7
+orbit 178 representative 173 normalizer 1
+orbit 179 representative 173 normalizer 6
+orbit 180 representative 173 normalizer 0
+representative 181 normalizer 5
+case 181 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 182 representative 181 normalizer 3
+orbit 183 representative 181 normalizer 4
+orbit 184 representative 181 normalizer 2
+orbit 185 representative 181 normalizer 7
+orbit 186 representative 181 normalizer 1
+orbit 187 representative 181 normalizer 6
+orbit 188 representative 181 normalizer 0
+representative 189 normalizer 1
+case 189 p 7 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 190 representative 189 normalizer 0
+orbit 191 representative 189 normalizer 3
+orbit 192 representative 189 normalizer 2
+orbit 193 representative 189 normalizer 5
+orbit 194 representative 189 normalizer 4
+orbit 195 representative 189 normalizer 7
+orbit 196 representative 189 normalizer 6
+representative 197 normalizer 2
+case 197 p 1 3 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 198 representative 197 normalizer 3
+orbit 199 representative 197 normalizer 0
+orbit 200 representative 197 normalizer 1
+orbit 201 representative 197 normalizer 6
+orbit 202 representative 197 normalizer 7
+orbit 203 representative 197 normalizer 4
+orbit 204 representative 197 normalizer 5
+representative 205 normalizer 4
+case 205 p 1 3 tested 24966 joined 3192 pass 0 CAP 0 levels 12483:56 12483:56
+representative 206 normalizer 4
+case 206 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 207 normalizer 4
+case 207 p 1 3 tested 24966 joined 0 pass 0 CAP 0 levels 12483:8 12483:0
+representative 208 normalizer 4
+case 208 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 209 representative 205 normalizer 0
+orbit 210 representative 206 normalizer 0
+orbit 211 representative 207 normalizer 0
+orbit 212 representative 208 normalizer 0
+representative 213 normalizer 4
+case 213 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 214 normalizer 4
+case 214 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 215 normalizer 4
+case 215 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 216 normalizer 4
+case 216 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 217 representative 213 normalizer 0
+orbit 218 representative 214 normalizer 0
+orbit 219 representative 215 normalizer 0
+orbit 220 representative 216 normalizer 0
+representative 221 normalizer 1
+case 221 p 3 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 222 representative 221 normalizer 0
+orbit 223 representative 221 normalizer 3
+orbit 224 representative 221 normalizer 2
+orbit 225 representative 221 normalizer 5
+orbit 226 representative 221 normalizer 4
+orbit 227 representative 221 normalizer 7
+orbit 228 representative 221 normalizer 6
+representative 229 normalizer 1
+case 229 p 1 3 tested 24966 joined 420 pass 0 CAP 0 levels 12483:20 12483:20
+orbit 230 representative 229 normalizer 0
+orbit 231 representative 229 normalizer 3
+orbit 232 representative 229 normalizer 2
+representative 233 normalizer 1
+case 233 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 234 representative 233 normalizer 0
+orbit 235 representative 233 normalizer 3
+orbit 236 representative 233 normalizer 2
+representative 237 normalizer 1
+case 237 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 238 representative 237 normalizer 0
+orbit 239 representative 237 normalizer 3
+orbit 240 representative 237 normalizer 2
+representative 241 normalizer 1
+case 241 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 242 representative 241 normalizer 0
+orbit 243 representative 241 normalizer 3
+orbit 244 representative 241 normalizer 2
+representative 245 normalizer 2
+case 245 p 5 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 246 representative 245 normalizer 3
+orbit 247 representative 245 normalizer 0
+orbit 248 representative 245 normalizer 1
+orbit 249 representative 245 normalizer 6
+orbit 250 representative 245 normalizer 7
+orbit 251 representative 245 normalizer 4
+orbit 252 representative 245 normalizer 5
+representative 253 normalizer 4
+case 253 p 1 3 tested 24966 joined 1640 pass 0 CAP 0 levels 12483:40 12483:40
+orbit 254 representative 253 normalizer 2
+orbit 255 representative 253 normalizer 5
+orbit 256 representative 253 normalizer 3
+orbit 257 representative 253 normalizer 6
+orbit 258 representative 253 normalizer 0
+orbit 259 representative 253 normalizer 7
+orbit 260 representative 253 normalizer 1
+representative 261 normalizer 4
+case 261 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 262 representative 261 normalizer 2
+orbit 263 representative 261 normalizer 5
+orbit 264 representative 261 normalizer 3
+orbit 265 representative 261 normalizer 6
+orbit 266 representative 261 normalizer 0
+orbit 267 representative 261 normalizer 7
+orbit 268 representative 261 normalizer 1
+representative 269 normalizer 1
+case 269 p 7 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 270 representative 269 normalizer 0
+orbit 271 representative 269 normalizer 3
+orbit 272 representative 269 normalizer 2
+orbit 273 representative 269 normalizer 5
+orbit 274 representative 269 normalizer 4
+orbit 275 representative 269 normalizer 7
+orbit 276 representative 269 normalizer 6
+representative 277 normalizer 2
+case 277 p 1 3 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 278 representative 277 normalizer 3
+orbit 279 representative 277 normalizer 0
+orbit 280 representative 277 normalizer 1
+orbit 281 representative 277 normalizer 6
+orbit 282 representative 277 normalizer 7
+orbit 283 representative 277 normalizer 4
+orbit 284 representative 277 normalizer 5
+representative 285 normalizer 5
+case 285 p 1 3 tested 24966 joined 1640 pass 0 CAP 0 levels 12483:40 12483:40
+orbit 286 representative 285 normalizer 7
+orbit 287 representative 285 normalizer 4
+orbit 288 representative 285 normalizer 6
+orbit 289 representative 285 normalizer 1
+orbit 290 representative 285 normalizer 3
+orbit 291 representative 285 normalizer 0
+orbit 292 representative 285 normalizer 2
+representative 293 normalizer 5
+case 293 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 294 representative 293 normalizer 7
+orbit 295 representative 293 normalizer 4
+orbit 296 representative 293 normalizer 6
+orbit 297 representative 293 normalizer 1
+orbit 298 representative 293 normalizer 3
+orbit 299 representative 293 normalizer 0
+orbit 300 representative 293 normalizer 2
+representative 301 normalizer 1
+case 301 p 3 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 302 representative 301 normalizer 0
+orbit 303 representative 301 normalizer 3
+orbit 304 representative 301 normalizer 2
+orbit 305 representative 301 normalizer 5
+orbit 306 representative 301 normalizer 4
+orbit 307 representative 301 normalizer 7
+orbit 308 representative 301 normalizer 6
+representative 309 normalizer 1
+case 309 p 1 3 tested 24966 joined 420 pass 0 CAP 0 levels 12483:20 12483:20
+orbit 310 representative 309 normalizer 0
+orbit 311 representative 309 normalizer 3
+orbit 312 representative 309 normalizer 2
+representative 313 normalizer 1
+case 313 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 314 representative 313 normalizer 0
+orbit 315 representative 313 normalizer 3
+orbit 316 representative 313 normalizer 2
+representative 317 normalizer 1
+case 317 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 318 representative 317 normalizer 0
+orbit 319 representative 317 normalizer 3
+orbit 320 representative 317 normalizer 2
+representative 321 normalizer 1
+case 321 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 322 representative 321 normalizer 0
+orbit 323 representative 321 normalizer 3
+orbit 324 representative 321 normalizer 2
+representative 325 normalizer 2
+case 325 p 5 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 326 representative 325 normalizer 3
+orbit 327 representative 325 normalizer 0
+orbit 328 representative 325 normalizer 1
+orbit 329 representative 325 normalizer 6
+orbit 330 representative 325 normalizer 7
+orbit 331 representative 325 normalizer 4
+orbit 332 representative 325 normalizer 5
+representative 333 normalizer 2
+case 333 p 1 3 tested 24966 joined 3192 pass 0 CAP 0 levels 12483:56 12483:56
+representative 334 normalizer 2
+case 334 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 335 normalizer 2
+case 335 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 336 normalizer 2
+case 336 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 337 representative 333 normalizer 0
+orbit 338 representative 334 normalizer 0
+orbit 339 representative 335 normalizer 0
+orbit 340 representative 336 normalizer 0
+representative 341 normalizer 2
+case 341 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 342 normalizer 2
+case 342 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 343 normalizer 2
+case 343 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 344 normalizer 2
+case 344 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 345 representative 341 normalizer 0
+orbit 346 representative 342 normalizer 0
+orbit 347 representative 343 normalizer 0
+orbit 348 representative 344 normalizer 0
+representative 349 normalizer 1
+case 349 p 7 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 350 representative 349 normalizer 0
+orbit 351 representative 349 normalizer 3
+orbit 352 representative 349 normalizer 2
+orbit 353 representative 349 normalizer 5
+orbit 354 representative 349 normalizer 4
+orbit 355 representative 349 normalizer 7
+orbit 356 representative 349 normalizer 6
+representative 357 normalizer 2
+case 357 p 1 3 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 358 representative 357 normalizer 3
+orbit 359 representative 357 normalizer 0
+orbit 360 representative 357 normalizer 1
+orbit 361 representative 357 normalizer 6
+orbit 362 representative 357 normalizer 7
+orbit 363 representative 357 normalizer 4
+orbit 364 representative 357 normalizer 5
+representative 365 normalizer 4
+case 365 p 1 3 tested 24966 joined 1640 pass 0 CAP 0 levels 12483:40 12483:40
+orbit 366 representative 365 normalizer 6
+orbit 367 representative 365 normalizer 5
+orbit 368 representative 365 normalizer 7
+orbit 369 representative 365 normalizer 0
+orbit 370 representative 365 normalizer 2
+orbit 371 representative 365 normalizer 1
+orbit 372 representative 365 normalizer 3
+representative 373 normalizer 4
+case 373 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 374 representative 373 normalizer 6
+orbit 375 representative 373 normalizer 5
+orbit 376 representative 373 normalizer 7
+orbit 377 representative 373 normalizer 0
+orbit 378 representative 373 normalizer 2
+orbit 379 representative 373 normalizer 1
+orbit 380 representative 373 normalizer 3
+representative 381 normalizer 1
+case 381 p 3 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 382 representative 381 normalizer 0
+orbit 383 representative 381 normalizer 3
+orbit 384 representative 381 normalizer 2
+orbit 385 representative 381 normalizer 5
+orbit 386 representative 381 normalizer 4
+orbit 387 representative 381 normalizer 7
+orbit 388 representative 381 normalizer 6
+representative 389 normalizer 1
+case 389 p 1 3 tested 24966 joined 420 pass 0 CAP 0 levels 12483:20 12483:20
+orbit 390 representative 389 normalizer 0
+orbit 391 representative 389 normalizer 3
+orbit 392 representative 389 normalizer 2
+representative 393 normalizer 1
+case 393 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 394 representative 393 normalizer 0
+orbit 395 representative 393 normalizer 3
+orbit 396 representative 393 normalizer 2
+representative 397 normalizer 1
+case 397 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 398 representative 397 normalizer 0
+orbit 399 representative 397 normalizer 3
+orbit 400 representative 397 normalizer 2
+representative 401 normalizer 1
+case 401 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 402 representative 401 normalizer 0
+orbit 403 representative 401 normalizer 3
+orbit 404 representative 401 normalizer 2
+representative 405 normalizer 2
+case 405 p 5 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 406 representative 405 normalizer 3
+orbit 407 representative 405 normalizer 0
+orbit 408 representative 405 normalizer 1
+orbit 409 representative 405 normalizer 6
+orbit 410 representative 405 normalizer 7
+orbit 411 representative 405 normalizer 4
+orbit 412 representative 405 normalizer 5
+representative 413 normalizer 2
+case 413 p 1 3 tested 24966 joined 3192 pass 0 CAP 0 levels 12483:56 12483:56
+representative 414 normalizer 2
+case 414 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 415 normalizer 2
+case 415 p 1 3 tested 24966 joined 72 pass 0 CAP 0 levels 12483:8 12483:8
+representative 416 normalizer 2
+case 416 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 417 representative 413 normalizer 0
+orbit 418 representative 414 normalizer 0
+orbit 419 representative 415 normalizer 0
+orbit 420 representative 416 normalizer 0
+representative 421 normalizer 2
+case 421 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 422 normalizer 2
+case 422 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 423 normalizer 2
+case 423 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+representative 424 normalizer 2
+case 424 p 1 3 tested 12483 joined 0 pass 0 CAP 0 levels 12483:0 0:0
+orbit 425 representative 421 normalizer 0
+orbit 426 representative 422 normalizer 0
+orbit 427 representative 423 normalizer 0
+orbit 428 representative 424 normalizer 0
+representative 429 normalizer 1
+case 429 p 7 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 430 representative 429 normalizer 0
+orbit 431 representative 429 normalizer 3
+orbit 432 representative 429 normalizer 2
+orbit 433 representative 429 normalizer 5
+orbit 434 representative 429 normalizer 4
+orbit 435 representative 429 normalizer 7
+orbit 436 representative 429 normalizer 6
+representative 437 normalizer 2
+case 437 p 1 6 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 438 representative 437 normalizer 3
+orbit 439 representative 437 normalizer 0
+orbit 440 representative 437 normalizer 1
+orbit 441 representative 437 normalizer 6
+orbit 442 representative 437 normalizer 7
+orbit 443 representative 437 normalizer 4
+orbit 444 representative 437 normalizer 5
+representative 445 normalizer 5
+case 445 p 6 1 tested 12822 joined 164 pass 0 CAP 0 levels 339:4 12483:40
+representative 446 normalizer 5
+case 446 p 6 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+representative 447 normalizer 5
+case 447 p 6 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+representative 448 normalizer 5
+case 448 p 6 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 449 representative 445 normalizer 7
+orbit 450 representative 446 normalizer 7
+orbit 451 representative 447 normalizer 7
+orbit 452 representative 448 normalizer 7
+orbit 453 representative 445 normalizer 4
+orbit 454 representative 446 normalizer 4
+orbit 455 representative 447 normalizer 4
+orbit 456 representative 448 normalizer 4
+orbit 457 representative 445 normalizer 6
+orbit 458 representative 446 normalizer 6
+orbit 459 representative 447 normalizer 6
+orbit 460 representative 448 normalizer 6
+orbit 461 representative 445 normalizer 1
+orbit 462 representative 446 normalizer 1
+orbit 463 representative 447 normalizer 1
+orbit 464 representative 448 normalizer 1
+orbit 465 representative 445 normalizer 3
+orbit 466 representative 446 normalizer 3
+orbit 467 representative 447 normalizer 3
+orbit 468 representative 448 normalizer 3
+orbit 469 representative 445 normalizer 0
+orbit 470 representative 446 normalizer 0
+orbit 471 representative 447 normalizer 0
+orbit 472 representative 448 normalizer 0
+orbit 473 representative 445 normalizer 2
+orbit 474 representative 446 normalizer 2
+orbit 475 representative 447 normalizer 2
+orbit 476 representative 448 normalizer 2
+representative 477 normalizer 5
+case 477 p 6 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+representative 478 normalizer 5
+case 478 p 6 1 tested 12822 joined 84 pass 0 CAP 0 levels 339:2 12483:41
+representative 479 normalizer 5
+case 479 p 6 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+representative 480 normalizer 5
+case 480 p 6 1 tested 12822 joined 84 pass 0 CAP 0 levels 339:2 12483:41
+orbit 481 representative 477 normalizer 7
+orbit 482 representative 478 normalizer 7
+orbit 483 representative 479 normalizer 7
+orbit 484 representative 480 normalizer 7
+orbit 485 representative 477 normalizer 4
+orbit 486 representative 478 normalizer 4
+orbit 487 representative 479 normalizer 4
+orbit 488 representative 480 normalizer 4
+orbit 489 representative 477 normalizer 6
+orbit 490 representative 478 normalizer 6
+orbit 491 representative 479 normalizer 6
+orbit 492 representative 480 normalizer 6
+orbit 493 representative 477 normalizer 1
+orbit 494 representative 478 normalizer 1
+orbit 495 representative 479 normalizer 1
+orbit 496 representative 480 normalizer 1
+orbit 497 representative 477 normalizer 3
+orbit 498 representative 478 normalizer 3
+orbit 499 representative 479 normalizer 3
+orbit 500 representative 480 normalizer 3
+orbit 501 representative 477 normalizer 0
+orbit 502 representative 478 normalizer 0
+orbit 503 representative 479 normalizer 0
+orbit 504 representative 480 normalizer 0
+orbit 505 representative 477 normalizer 2
+orbit 506 representative 478 normalizer 2
+orbit 507 representative 479 normalizer 2
+orbit 508 representative 480 normalizer 2
+representative 509 normalizer 1
+case 509 p 3 6 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 510 representative 509 normalizer 0
+orbit 511 representative 509 normalizer 3
+orbit 512 representative 509 normalizer 2
+orbit 513 representative 509 normalizer 5
+orbit 514 representative 509 normalizer 4
+orbit 515 representative 509 normalizer 7
+orbit 516 representative 509 normalizer 6
+representative 517 normalizer 1
+case 517 p 6 1 tested 12822 joined 168 pass 0 CAP 0 levels 339:8 12483:20
+orbit 518 representative 517 normalizer 0
+orbit 519 representative 517 normalizer 3
+orbit 520 representative 517 normalizer 2
+representative 521 normalizer 1
+case 521 p 6 1 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 522 representative 521 normalizer 0
+orbit 523 representative 521 normalizer 3
+orbit 524 representative 521 normalizer 2
+representative 525 normalizer 1
+case 525 p 6 1 tested 12822 joined 252 pass 0 CAP 0 levels 339:4 12483:62
+orbit 526 representative 525 normalizer 0
+orbit 527 representative 525 normalizer 3
+orbit 528 representative 525 normalizer 2
+representative 529 normalizer 1
+case 529 p 6 1 tested 12822 joined 252 pass 0 CAP 0 levels 339:4 12483:62
+orbit 530 representative 529 normalizer 0
+orbit 531 representative 529 normalizer 3
+orbit 532 representative 529 normalizer 2
+representative 533 normalizer 2
+case 533 p 5 6 tested 339 joined 0 pass 0 CAP 0 levels 339:0 0:0
+orbit 534 representative 533 normalizer 3
+orbit 535 representative 533 normalizer 0
+orbit 536 representative 533 normalizer 1
+orbit 537 representative 533 normalizer 6
+orbit 538 representative 533 normalizer 7
+orbit 539 representative 533 normalizer 4
+orbit 540 representative 533 normalizer 5
+representative 541 normalizer 2
+case 541 p 6 1 tested 21 joined 0 pass 0 CAP 0 levels 21:0 0:0
+orbit 542 representative 541 normalizer 0
+representative 543 normalizer 2
+case 543 p 6 1 tested 21 joined 0 pass 0 CAP 0 levels 21:0 0:0
+orbit 544 representative 543 normalizer 0
+representative 545 normalizer 1
+case 545 p 6 7 tested 678 joined 0 pass 0 CAP 0 levels 339:4 339:0
+orbit 546 representative 545 normalizer 0
+orbit 547 representative 545 normalizer 3
+orbit 548 representative 545 normalizer 2
+orbit 549 representative 545 normalizer 5
+orbit 550 representative 545 normalizer 4
+orbit 551 representative 545 normalizer 7
+orbit 552 representative 545 normalizer 6
