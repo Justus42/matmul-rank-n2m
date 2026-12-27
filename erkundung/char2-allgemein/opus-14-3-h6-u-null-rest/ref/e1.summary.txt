@@ -1,0 +1,23 @@
+models 61914 instances 11701746 placement-instances 245736666
+m=10 in_excl 3187405
+m=10 in_sup 1479438
+m=10 in_survive 229013
+m=10 placement_x 2444772
+m=10 placement_z 2364501
+m=11 in_excl 1572969
+m=11 in_sup 715662
+m=11 in_survive 127923
+m=11 placement_x 1363540
+m=11 placement_z 1322843
+m=12 in_excl 311896
+m=12 in_sup 134730
+m=12 in_survive 31166
+m=12 placement_x 332248
+m=12 placement_z 322238
+m=9 in_excl 2523073
+m=9 in_sup 1205766
+m=9 in_survive 182705
+m=9 placement_x 1950672
+m=9 placement_z 1886133
+every instance excluded: yes
+sha256 of sorted lines c1947d32b9b56827e32c334893275204bebbaf261df8044699bc7951cf4df004

@@ -1,0 +1,10 @@
+17-r15-B26 total 16 reachable 4 kernel histogram [(3, 4)]
+17-r15-B25 total 112 reachable 56 kernel histogram [(3, 56)]
+17-r14-B24 total 8 reachable 2 kernel histogram [(6, 2)]
+11-r15-B26 total 108 reachable 8 kernel histogram [(3, 6), (5, 2)]
+11-r15-B25 total 1896 reachable 648 kernel histogram [(2, 232), (3, 312), (5, 104)]
+11-r14-B24 total 2122 reachable 97 kernel histogram [(3, 36), (5, 12), (6, 49)]
+mutated Wp rejected (65, 1, 1, 1, 1, 65, 1) (1, 1, 1, 1, 1, 65, 1)
+direct decompositions 339 one color of I 57 forged two colors 0
+independent width14 relaxed witness 338 positive; remove necessary nonzero Frobenius class: rejected
+GF(2^64) modulus irreducible by Rabin

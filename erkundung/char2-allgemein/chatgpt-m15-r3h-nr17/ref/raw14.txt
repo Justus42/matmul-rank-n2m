@@ -1,0 +1,8 @@
+MARK 1 kernel 6 patterns 63 testedpat 63 deadpat 54 supports 135 prefix 92502 joins 201312 status 0 tests 291030
+MARK 2 unreachable 1
+MARK 3 kernel 6 patterns 63 testedpat 63 deadpat 54 supports 135 prefix 92502 joins 201312 status 0 tests 291030
+MARK 4 unreachable 1
+MARK 5 unreachable 1
+MARK 6 unreachable 1
+MARK 7 unreachable 1
+MARK 8 unreachable 1

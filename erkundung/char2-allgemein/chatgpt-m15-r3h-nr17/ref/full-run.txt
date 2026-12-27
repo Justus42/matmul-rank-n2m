@@ -1,0 +1,15 @@
+input/11-r14-B24.txt: OK
+input/11-r15-B25.txt: OK
+input/11-r15-B26.txt: OK
+input/17-r14-B24.txt: OK
+input/17-r15-B25.txt: OK
+input/17-r15-B26.txt: OK
+cuts25: Referenzen gleich
+cuts26: Referenzen gleich
+exact26: Referenzen gleich
+exact25: Referenzen gleich
+nr11: Referenzen gleich
+raw14: Referenzen gleich
+near14: Referenzen gleich
+Nr17: 16/16, 112/112, 8/8 (letzteres bei max. zwei Verlustpunkten); breite Lockerung: 2 positive; Nr11 B26: 106/108, 2 CAP.
+Alle Referenzen identisch.

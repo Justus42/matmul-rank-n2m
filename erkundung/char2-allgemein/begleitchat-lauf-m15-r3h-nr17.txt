@@ -1,0 +1,9 @@
+Nachläufe durch den Begleitchat, 27.12.2026. Aufruf jeweils: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+1. chatgpt-m15-r3h-nr17 (Dot): keine symbolischen Links, keine CLAUDE.md im ZIP; Bericht im ZIP bytegleich mit dem hochgeladenen und nur einmal abgelegt. Alle sechs Eingaberegister unter input/ bytegleich mit chatgpt-m15-r3h/ref/rest/ auf main.
+   Rückgabecode 0, Dauer 864 s (parallel zu 2.). Letzte Zeilen:
+near14: Referenzen gleich
+Nr17: 16/16, 112/112, 8/8 (letzteres bei max. zwei Verlustpunkten); breite Lockerung: 2 positive; Nr11 B26: 106/108, 2 CAP.
+Alle Referenzen identisch.
+
+2. #2157 opus-14-3-h6-u-null-rest (Opus), ohne FULL: Rückgabecode 0, Dauer 775 s. Letzte Zeile: run.sh: all checks passed

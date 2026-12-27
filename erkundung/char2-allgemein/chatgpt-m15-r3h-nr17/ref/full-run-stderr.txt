@@ -1,0 +1,15 @@
+In file included from src/exact.cpp:2:
+src/cuts.cpp: In function ‘int cutmain(int, char**)’:
+src/cuts.cpp:83:1: warning: control reaches end of non-void function [-Wreturn-type]
+   83 | }
+      | ^
+In file included from src/rawcolors.cpp:2:
+src/cuts.cpp: In function ‘int cutmain(int, char**)’:
+src/cuts.cpp:83:1: warning: control reaches end of non-void function [-Wreturn-type]
+   83 | }
+      | ^
+In file included from src/rawnear.cpp:2:
+src/cuts.cpp: In function ‘int cutmain(int, char**)’:
+src/cuts.cpp:83:1: warning: control reaches end of non-void function [-Wreturn-type]
+   83 | }
+      | ^

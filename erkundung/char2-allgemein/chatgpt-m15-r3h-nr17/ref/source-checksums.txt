@@ -1,0 +1,17 @@
+Lesestand: 6b7be07dc339c30d40ed0e90b552054073513b0f (main); einziger Commit der Dateihistorie. Elterncommit d57c3254b8d2674ef77b3e839c81e6e9dc9f34ca: Auftragsdatei HTTP 404.
+Git-Blob-SHA1:
+b98fb3b2075293f34e629929e945637cf7e5ce67 erkundung/char2-allgemein/auftrag-chatgpt-m15-r3h-nr17.md
+43e72b802097653645ffd7ccb848dcf50cfab74e erkundung/char2-allgemein/chatgpt-m15-r3h.md
+0e95aaa8f11297f95b1e165e4a4ecbf9efbe8d9d erkundung/char2-allgemein/chatgpt-m15-r3h-nr13.md
+474aa2a418740cbbbbb029e3061612d13e6cfe6a erkundung/char2-allgemein/chatgpt-m15-r3h-nr19-farblift.md
+35c184c07158b747149d549037b6f69000e801c8 erkundung/char2-allgemein/chatgpt-m15-theta.md
+1d609d3e0dc2b5294bd5a7b500bb1d91faf7936f erkundung/char2-allgemein/chatgpt-m15-theta-drei.md
+97378c2eef5d7eb9365566a658e2ef39648b34d1 erkundung/char2-allgemein/antigravity-m15-lagebild.md
+ab73c94735d885fd7995388948499584963dcd96 erkundung/a10-a12/fable-beweisarchitektur.md
+397c15be7286178bd017844851256a43fa52a187 erkundung/moonshots/3213-fanokern/gegenlesung-paarzahl.md
+fa6284a78139138f626c2a12ca5803d05243adcb erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/11-r14-B24.txt
+61f6801ae92be1d4606b3fbabae0f1d8c9083358 erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/11-r15-B25.txt
+aec884c5353cb147163b636e6f959469c31cb4bc erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/11-r15-B26.txt
+1b006ca0904bfcb502f6b0c520fc19c3f7118263 erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/17-r14-B24.txt
+e68e5e9bd683d6422f4021c62918e2a8e6a71141 erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/17-r15-B25.txt
+493d6c17cfa4f69d6d3c97a0ae83ee43bb65f91d erkundung/char2-allgemein/chatgpt-m15-r3h/ref/rest/17-r15-B26.txt
