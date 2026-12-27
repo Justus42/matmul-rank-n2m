@@ -1,0 +1,4 @@
+cubic Fano ideal rank 3 derivative ranks 7 x2
+nonliftable necessary cubic marks 196 [((1, 1, (0,), 3), 28), ((2, 1, (1,), 2), 84), ((3, 1, (2,), 1), 84)]
+h7 refined dimension patterns 105
+h7 refined labelled loss marks 61838 [(0, 539), (1, 11907), (2, 49392)]

@@ -1,0 +1,22 @@
+test1.txt 5 964 [((23, 2), 384), ((23, 3), 452), ((24, 1), 2), ((24, 2), 65), ((24, 3), 61)]
+test2.txt 5 1138 [((23, 2), 504), ((23, 3), 498), ((24, 1), 4), ((24, 2), 70), ((24, 3), 62)]
+test3.txt 5 1155 [((23, 2), 517), ((23, 3), 502), ((24, 1), 4), ((24, 2), 70), ((24, 3), 62)]
+Nr 17 B* 23 marks 0
+Nr 17 B* 24 marks 8
+Nr 23 B* 23 marks 0
+Nr 23 B* 24 marks 2
+pure feature checked: 12, 0 surviving
+diagonal liftable residuals by degree [(0, 1), (1, 24), (2, 6)]
+reference coarse h7 decomposition: nonliftable 196; refined dimension patterns 105
+independent all B23 u<=3 502 [('negative', 502)]
+false weakened conditions detected (17, 1152, 65825, 131072) target 42
+cubic Fano ideal rank 3 derivative ranks 7 x2
+nonliftable necessary cubic marks 196 [((1, 1, (0,), 3), 28), ((2, 1, (1,), 2), 84), ((3, 1, (2,), 1), 84)]
+h7 refined dimension patterns 105
+h7 refined labelled loss marks 61838 [(0, 539), (1, 11907), (2, 49392)]
+diagonal3 hist [((0, True, True), 1), ((1, True, True), 24), ((2, False, False), 132), ((2, True, True), 6), ((3, False, False), 432), ((4, False, False), 996)]
+diagonal3 survivors 31
+1 3 153 15 165 195 105 H 5797 rank8 3888 R3 1296 Brent-max 24 pass 1296
+5 3 129 15 165 195 105 H 5797 rank8 3780 R3 1620 Brent-max 24 pass 1620
+5 3 153 15 129 195 105 H 5797 rank8 4032 R3 1296 Brent-max 24 pass 1296
+Reference comparisons OK

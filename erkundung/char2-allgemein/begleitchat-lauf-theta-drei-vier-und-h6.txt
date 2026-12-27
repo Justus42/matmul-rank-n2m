@@ -1,0 +1,7 @@
+Nachläufe durch den Begleitchat, 27.12.2026, Aufruf jeweils: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+chatgpt-m15-theta-drei-vier (Dot, Upload): keine symbolischen Links, keine CLAUDE.md, keine Eingaben aus dem Repo.
+  Der Bericht lag auch im ZIP und war bytegleich mit dem Upload; er liegt nur einmal neben dem Ordner.
+  Rückgabecode 0, 169 s am Stück; Ende: "Reference comparisons OK".
+antigravity-14-3-h6-rho-null (#2169): Rückgabecode 0, 130 s; Ende: "ALL CHECKS PASSED."
+opus-14-3-h6-punktrelation-rest (#2170): Rückgabecode 0, 350 s; Ende: "ALL CHECKS PASSED".

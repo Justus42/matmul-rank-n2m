@@ -1,0 +1,2 @@
+diagonal3 hist [((0, True, True), 1), ((1, True, True), 24), ((2, False, False), 132), ((2, True, True), 6), ((3, False, False), 432), ((4, False, False), 996)]
+diagonal3 survivors 31
