@@ -1,0 +1,10 @@
+KEEP 1 pattern 0 0 4 0 0 4 0 0 4 0 0 4 0 0 4 0 0 0 0 0 4 extra 6 lost 56 selected 7 4 3 choices 1 5 26265 858993459 16777217 571548177 4432406249985 140754668232705 225176545407795
+MARK 1 kernel 6 patterns 63 orbit 14 testedpat 1 deadpat 0 supports 1 prefix 15762 joins 366 status 1 tests 16127
+MARK 2 unreachable 1
+KEEP 3 pattern 0 0 4 0 0 4 0 0 4 0 0 4 0 0 4 0 0 0 0 0 4 extra 6 lost 56 selected 7 4 3 choices 9 5 8721 16777217 858993459 571548177 513 876173328435 225176545407795
+MARK 3 kernel 6 patterns 63 orbit 14 testedpat 1 deadpat 0 supports 1 prefix 15762 joins 188 status 1 tests 15949
+MARK 4 unreachable 1
+MARK 5 unreachable 1
+MARK 6 unreachable 1
+MARK 7 unreachable 1
+MARK 8 unreachable 1
