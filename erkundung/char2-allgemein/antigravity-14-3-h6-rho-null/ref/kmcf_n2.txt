@@ -1,0 +1,3 @@
+KMCF th=3 delta=122 n=2 kmc_in=4362 satzp=3420 surv=2772 by_dJ=(0,2772,0)
+KMCF th=3 delta=212 n=2 kmc_in=4362 satzp=3420 surv=2772 by_dJ=(0,2772,0)
+KMCF th=3 delta=221 n=2 kmc_in=4362 satzp=3420 surv=2772 by_dJ=(0,2772,0)

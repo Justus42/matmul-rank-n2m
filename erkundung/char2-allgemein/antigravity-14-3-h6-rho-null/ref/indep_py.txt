@@ -1,0 +1,3 @@
+n3_cert_mask1 use_f=True pass=False info=None
+n3_cert_J0_f2 dv=5 Dq=6 Din=4 Sf2=0 Df2_in=0 rhs2=0 LB=15 dU_max=11
+n2_cert_id4 dimSL=14 kept=1 dropped=7 refs_ok=False
