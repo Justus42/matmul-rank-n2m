@@ -1,0 +1,4 @@
+Gegenprobe 1: alle 81 Normalisierungen decken 256 Erweiterungen; verfälschter Rang-3-Fall nur 64, erkannt.
+Gegenprobe 2: beide freien Fano-Summenrelationen exakt, kein weiterer Kern.
+Gegenprobe 3: unabhängige lokale freie Farbwerte lassen Faktor 0 zu; gemeinsame Wahl verwirft ihn.
+Gegenprobe 4: echte positive notwendige Markierung 28 (0, 0) 3 ohne Ausnahme-Farbkontrolle; mit ihr leer.

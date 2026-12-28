@@ -1,0 +1,47 @@
+row 11 (0, 0) remain 0
+row 11 (0, 2) remain 0
+row 12 (0, 0) remain 0
+row 12 (0, 2) remain 0
+row 13 (0, 0) remain 0
+row 13 (0, 2) remain 0
+row 14 (0, 0) remain 0
+row 15 (0, 0) remain 0
+row 16 (0, 0) remain 0
+row 17 (0, 0) remain 0
+row 18 (0, 0) remain 0
+row 19 (0, 0) remain 0
+row 20 (0, 0) remain 0
+row 21 (0, 0) remain 0
+row 22 (0, 0) remain 0
+row 23 (0, 0) remain 0
+row 24 (0, 0) remain 0
+row 25 (0, 0) remain 0
+row 26 (0, 0) remain 0
+row 27 (0, 0) remain 0
+row 49 (0, 0) remain 0
+row 50 (0, 0) remain 0
+row 51 (0, 0) remain 0
+row 52 (0, 0) remain 0
+row 53 (0, 0) remain 0
+row 54 (0, 0) remain 0
+row 55 (0, 0) remain 0
+row 56 (0, 0) remain 0
+row 57 (0, 0) remain 0
+row 58 (0, 0) remain 0
+row 59 (0, 0) remain 0
+row 60 (0, 0) remain 0
+dual 72 (0, 0) 1 (328830184118829589205090380, 85070591730234618227171342732912263244) empty 282 19 60395 ((4, 14, 17), (5, 58, 185), (6, 48, 196), (2, 62, 203), (3, 124, 346)) 930627
+row 72 (0, 0) remain 0
+dual 72 (0, 2) 1 (158785155212683533573311955020, 85070591809791606203205372940382142464) empty 282 19 60395 ((4, 14, 17), (5, 58, 185), (6, 48, 196), (2, 62, 203), (3, 124, 346)) 930627
+row 72 (0, 2) remain 0
+row 73 (0, 0) remain 0
+row 73 (0, 8) remain 0
+row 74 (0, 0) remain 0
+row 75 (0, 0) remain 0
+dual 76 (0, 0) 3 (2361183650453685010680, 85070591730234615865987841812808630272) empty 298 19 25958 ((4, 14, 17), (6, 36, 204), (2, 58, 185), (5, 62, 203), (3, 86, 299)) 648726
+row 76 (0, 0) remain 0
+row 77 (0, 0) remain 0
+row 78 (0, 0) remain 0
+row 79 (0, 0) remain 0
+row 80 (0, 0) remain 0
+counts [('excluded', 3), ('signature', 3), ('tested', 3)] rows 0

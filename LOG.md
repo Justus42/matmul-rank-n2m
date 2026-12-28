@@ -12597,3 +12597,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Prüfer beider PRs nachgelaufen.
 - **Neue Aufträge:** `chatgpt-m15-b23-kern`, `opus-gegenlesung-h6-antigravity`, `antigravity-14-3-h6-fuenf`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 28.12.2026 · Erkundung außerhalb der Stufen, tausendfünfunddreißigster Teil: B23-Kernzweig und Gegenlesung von Antigravitys H6-Strang
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-m15-b23-kern.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Alle 81 Kernzeilen bei Nr. 14 und 20 fallen, ohne Kappung.
+  - Mit den beiden vorigen Berichten ist der B23-Rand bei h = 7, j(ℒ) = 2, m′ = 14 für Nr. 14, 20 und 23 leer, relativ zu nicht gegengelesenen Eingängen.
+- **Gemergt:** #2177, Opus-Gegenlesung der fünf Antigravity-Berichte zu H6.
+  - Alle Punkte tragen, teils mit Präzisierung; kein gemeldetes Register ändert sich.
+  - Lücke in AGU Satz 2 (2), (3) bei u = 0, von keinem späteren Bericht benutzt.
+  - D1 trägt durch die Prosa, nicht durch das Programm.
+  - In stand.yml gegengelesen.
+- **Neue Aufträge:** `chatgpt-m15-sk-eins`, `opus-14-3-h6-gleichheit`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
