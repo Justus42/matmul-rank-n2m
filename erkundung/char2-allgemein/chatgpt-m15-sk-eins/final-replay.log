@@ -1,0 +1,8 @@
+input/liftiso.jsonl: OK
+input/tables.txt: OK
+f4.txt: OK
+Alle Referenzvergleiche und Gegenproben OK.
+
+real	12m38.122s
+user	15m11.202s
+sys	0m3.186s

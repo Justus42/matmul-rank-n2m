@@ -12618,3 +12618,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Bei h = 5, κ₀ = 12 bleibt nur s_* = 0, j = 14, b = 25.
 - **Neuer Auftrag:** `antigravity-14-3-h6-einbettung`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 28.12.2026 · Erkundung außerhalb der Stufen, tausendsiebenunddreißigster Teil: Restatlas m = 15, s_k = 1, Satz Q und Einbettung
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-m15-sk-eins.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Teil 1 ist ein Restatlas aller offenen m = 15-Teilfälle.
+  - Der echte Einpunktfall bei Nr. 23 entfällt.
+  - Bei s_k = 1 bleiben 495 Kurven-Oberbahnen.
+- **Gemergt:**
+  - #2180, Opus H6 Gleichheit: Satz Q, j = 11 fällt.
+  - #2181, Antigravity H6 Einbettung: κ₀ = 12 bei ρ′ = 0, h = 5 fällt.
+  - Prüfer beider PRs nachgelaufen; bei #2181 wie im run.sh mit Stichprobe für ktype 1, 2.
+- **Neue Aufträge:** `chatgpt-m15-sk-eins-quotient`, `opus-14-3-h6-slot`, `antigravity-gegenlesung-h6-opus`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
