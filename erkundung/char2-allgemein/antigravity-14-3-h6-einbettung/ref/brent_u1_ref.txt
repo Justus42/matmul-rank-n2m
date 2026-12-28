@@ -1,0 +1,6 @@
+REF_OK ktype=0 model=0 target=2 checked=8 found_in_sample=5 bad=0
+REF_OK ktype=0 model=10000 target=5 checked=5 found_in_sample=0 bad=0
+REF_OK ktype=1 model=0 target=2 checked=8 found_in_sample=3 bad=0
+REF_OK ktype=1 model=10000 target=5 checked=5 found_in_sample=0 bad=0
+REF_OK ktype=2 model=0 target=2 checked=8 found_in_sample=5 bad=0
+REF_OK ktype=2 model=10000 target=5 checked=5 found_in_sample=0 bad=0
