@@ -1,0 +1,11 @@
+Nachläufe durch den Begleitchat, 28.12.2026, Aufruf jeweils: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+chatgpt-f2-x-drei-satz (Dot, Upload): keine symbolischen Links, keine CLAUDE.md, keine Eingaben aus dem Repo.
+  Rückgabecode 0, unter 1 s; Ende: "Referenzvergleich: identisch."
+chatgpt-guan-transfer (Dot, Upload; Bericht hieß GUAN_N2M_TRANSFER_DOT.md, Archiv METHODENTRANSFER_2812_DOT.zip):
+  keine symbolischen Links, keine CLAUDE.md. pappus79.json ist bytegleich mit
+  chatgpt-a2-webs-f2/data/3x2x16-r79-gf2-binaryTerms16.json.
+  Das Archiv enthält auch den Prüfer eines zweiten Piloten (check-bai.js, Bai, Überdeckungscodes); dessen Bericht lag nicht bei.
+  Rückgabecode 0, 1 s; Ende: "Referenzvergleich: OK".
+opus-14-3-h6-slot (#2184): Rückgabecode 0, 1164 s; Ende: "ALL CHECKS PASSED".
+antigravity-gegenlesung-h6-opus (#2183): Bericht ohne Prüferordner, nichts nachzulaufen.
