@@ -1,0 +1,3 @@
+PURE_WIDTH_LEMMA checked=400 pos=114 nonpure_uc=146 nonpure_uc_with_full_pureU=4
+U0_YREF_KEIL n1_masks=126 n2_masks=594 ok=1
+F2_6_PURE_1DIM pure=21 nonpure=42 ok=1

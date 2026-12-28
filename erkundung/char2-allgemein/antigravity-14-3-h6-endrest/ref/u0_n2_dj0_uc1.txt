@@ -1,0 +1,14 @@
+U0_N2_DJ0_UC1 max_rho=2 d1=1 max_exam=5000000 skipped=2
+DJ0 delta=022 sameY=0 in=28 kmcf=8 surv=4 lim=0
+DJ0 delta=022 sameY=1 in=27 kmcf=0 surv=0 lim=0
+DJ0 delta=112 sameY=0 in=52 kmcf=16 surv=8 lim=0
+DJ0 delta=112 sameY=1 in=48 kmcf=0 surv=0 lim=0
+DJ0 delta=121 sameY=0 in=52 kmcf=16 surv=8 lim=1
+DJ0 delta=121 sameY=1 in=48 kmcf=0 surv=0 lim=0
+DJ0 delta=202 sameY=0 in=28 kmcf=8 surv=4 lim=0
+DJ0 delta=202 sameY=1 in=27 kmcf=0 surv=0 lim=0
+DJ0 delta=211 sameY=0 in=52 kmcf=16 surv=8 lim=1
+DJ0 delta=211 sameY=1 in=48 kmcf=0 surv=0 lim=0
+DJ0 delta=220 sameY=0 in=28 kmcf=8 surv=4 lim=0
+DJ0 delta=220 sameY=1 in=27 kmcf=0 surv=0 lim=0
+TOTAL in=465 kmcf=72 surv=36 lim=2
