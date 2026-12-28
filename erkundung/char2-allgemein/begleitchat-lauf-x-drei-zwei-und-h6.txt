@@ -1,0 +1,7 @@
+Nachläufe durch den Begleitchat, 28.12.2026, Aufruf jeweils: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+chatgpt-f2-x-drei-zwei (Dot, Upload): keine symbolischen Links, keine CLAUDE.md, keine Eingaben aus dem Repo.
+  Rückgabecode 0, 32 s; Ende: "Referenzvergleich: alle identisch".
+opus-14-3-h6-r-alpha (#2189): Rückgabecode 0, 844 s; Ende: "ALL CHECKS PASSED".
+  Teil 1, s = 1, m = 9, 10 rechnet das run.sh als Stichprobe; die vollen Läufe hat der Begleitchat nicht wiederholt.
+astra-verdrehung (#2188) und antigravity-gegenlesung-x-drei (#2186): ohne Programme, nichts nachzulaufen.

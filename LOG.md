@@ -12658,3 +12658,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Grundlage sind Opus' Lean-Schätzung (größter Hebel) und Teil 2 der Gegenlesung `opus-gegenlesung-sechzehner-zwei.md`.
   - Ergänzt Dots x.3-Satz, der die Seite h* ≥ 2 bearbeitet.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 28.12.2026 · Erkundung außerhalb der Stufen, tausendeinundvierzigster Teil: x.3 Teil II, X3 gegengelesen, Verdrehung, r = 0 geschlossen
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-x-drei-zwei.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - X3-ZW: Der verdrehte Zweig mit zwei Punkten fällt.
+  - X3-ZA: Beide reinen Kollisionstypen fallen.
+  - Rest 1 ist kleiner, aber noch nicht leer.
+- **Gemergt:**
+  - #2186, Antigravitys Gegenlesung von X3: alle Punkte tragen, teils mit Präzisierung. In stand.yml gegengelesen.
+  - #2188, Astra verdrehung: Teilresultate zur Verdrehung bei h* ≤ 1, ohne Rechnung; (V-h) bleibt offen.
+  - #2189, Opus r-alpha: Die Reparatur von `stage_bc13.py` ändert kein Ergebnis; r = 0 ist geschlossen, offen sind 86 Zeilen. Prüfer nachgelaufen.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-drei`, `opus-14-3-h6-fall-zwei`, `antigravity-gegenlesung-x-drei-zwei` (bündelt Dot Teil II und Astra).
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

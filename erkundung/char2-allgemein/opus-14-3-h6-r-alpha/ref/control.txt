@@ -1,0 +1,2 @@
+r_alpha in K: yes  dim K = 3  result: K4  point relations per colour [1, 0, 0]
+r_alpha in K: no  dim K = 0  result: relc0  point relations per colour [0, 0, 0]
