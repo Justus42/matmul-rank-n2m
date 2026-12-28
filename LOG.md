@@ -12650,3 +12650,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2184, Opus H6 slot: Satz Q bei j = 10, (11, 1, 10) fällt.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-zwei`, `opus-14-3-h6-r-alpha` (mit der Reparatur), `antigravity-gegenlesung-x-drei`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 28.12.2026 · Erkundung außerhalb der Stufen, tausendvierzigster Teil: Astra-Auftrag zu verdrehten Transportern
+
+- **Neuer Auftrag:** `astra-verdrehung` (Codex, Astra, Reasoning medium), auf Wunsch von Justus.
+  - Ziel: (V-h) für die sechs Profile E₁₁, C₁₂, 14.7, 14.8, 15.9 und 15.10, über die Frage nach verdrehten Transportern bei h* ≤ 1.
+  - Grundlage sind Opus' Lean-Schätzung (größter Hebel) und Teil 2 der Gegenlesung `opus-gegenlesung-sechzehner-zwei.md`.
+  - Ergänzt Dots x.3-Satz, der die Seite h* ≥ 2 bearbeitet.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
