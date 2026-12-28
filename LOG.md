@@ -12631,3 +12631,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Prüfer beider PRs nachgelaufen; bei #2181 wie im run.sh mit Stichprobe für ktype 1, 2.
 - **Neue Aufträge:** `chatgpt-m15-sk-eins-quotient`, `opus-14-3-h6-slot`, `antigravity-gegenlesung-h6-opus`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 28.12.2026 · Erkundung außerhalb der Stufen, tausendachtunddreißigster Teil: Richtungswechsel bei Dot
+
+- **Auf Anweisung von Justus:** Weg von der Registerarbeit, hin zu einem einheitlichen Satz.
+  - Der nie verteilte Auftrag `chatgpt-m15-sk-eins-quotient` ist entfernt.
+  - Neu ist `chatgpt-f2-x-drei-satz`: ein einheitlicher x.3-Satz (θ ≥ 1, h* ≥ 2) für 13.3, 14.3, 15.3.
+  - Hintergrund: Opus' Lean-Schätzung in `opus-lean-sechzehner.md` §§3–4.
+- **Unverändert:** Opus und Antigravity schließen 70 bei 14.3 H6 weiter ab.
