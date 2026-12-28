@@ -416,6 +416,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: astra-verdrehung, an: "Codex", modell: "Astra, Reasoning medium", gegenstand: "F₂: verdrehte Transporter bei h* ≤ 1, (V-h) für E₁₁, C₁₂, 14.7, 14.8, 15.9, 15.10", datei: "erkundung/moonshots/auftrag-astra-verdrehung.md", status: abgelegt, seit: "2026-12-28" }
   - { id: chatgpt-f2-x-drei-zwei, an: ChatGPT, modell: "Dot", gegenstand: "F₂: x.3-Satz, zweiter Teil, θ = 1 ohne Dreikollision", datei: "erkundung/char2-allgemein/auftrag-chatgpt-f2-x-drei-zwei.md", status: abgelegt, seit: "2026-12-28" }
   - { id: opus-14-3-h6-r-alpha, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "F₂: 14.3, H6, u = 0, (12, 1, 12) über r_α; Reparatur stage_bc13.py", datei: "erkundung/char2-allgemein/auftrag-opus-14-3-h6-r-alpha.md", status: abgelegt, seit: "2026-12-28" }
   - { id: antigravity-gegenlesung-x-drei, an: "Antigravity", modell: "Gemini 4 Helium, Reasoning high", gegenstand: "F₂: Gegenlesung von Dots x.3-Teilsatz X3-T", datei: "erkundung/char2-allgemein/auftrag-antigravity-gegenlesung-x-drei.md", status: abgelegt, seit: "2026-12-28" }
