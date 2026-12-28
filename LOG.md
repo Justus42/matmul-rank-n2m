@@ -12610,3 +12610,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - In stand.yml gegengelesen.
 - **Neue Aufträge:** `chatgpt-m15-sk-eins`, `opus-14-3-h6-gleichheit`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 28.12.2026 · Erkundung außerhalb der Stufen, tausendsechsunddreißigster Teil: H6 u = 0, n = 2 leer
+
+- **Gemergt:** #2178, Antigravity H6 fuenf (Prüfer nachgelaufen).
+  - u = 0, n = 2 ist ganz leer, ohne Suchgrenze.
+  - Bei h = 5, κ₀ = 12 bleibt nur s_* = 0, j = 14, b = 25.
+- **Neuer Auftrag:** `antigravity-14-3-h6-einbettung`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

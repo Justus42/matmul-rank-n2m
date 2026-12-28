@@ -6,3 +6,4 @@ chatgpt-m15-b23-kern (Dot, Upload): keine symbolischen Links, keine CLAUDE.md.
     data/core-models.txt = chatgpt-m15-h-sieben-b23/data/core-models.txt
   Rückgabecode 0, 356 s am Stück; Ende: "Alle Referenzdateien identisch. Kein Rest. Code 0."
 opus-gegenlesung-h6-antigravity (#2177): Bericht ohne Prüferordner, nichts nachzulaufen.
+antigravity-14-3-h6-fuenf (#2178): Rückgabecode 0, 327 s; Ende: "[DONE] all checks and counter-probes passed".
