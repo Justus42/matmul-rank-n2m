@@ -1,0 +1,8 @@
+Guan: https://github.com/Kisketch/mmrank22-all-fields/blob/a6cfc227d798e300de7e09c9c9c574e846e9499d/01_paper/main.tex §§3.3–3.4, §4, Anhang D.
+N2M: https://github.com/Justus42/matmul-rank-n2m/blob/main/erkundung/moonshots/3213-fanokern/chatgpt-3213-ausnahmegerade-hankel.md
+Pappus79: https://github.com/Justus42/matmul-rank-n2m/blob/main/erkundung/char2-allgemein/chatgpt-a2-webs-f2/data/3x2x16-r79-gf2-binaryTerms16.json
+Git-Blob pappus79.json (byte-identisch): 0d57b223a8528fe9146bb4190796b0531ae7f310
+Bai: https://www.alphaxiv.org/abs/2612.covering-codes-radius-n-2-rodemich-bound.pdf Theorems 4.1, 7.1.
+DP: https://arxiv.org/abs/2408.04538
+CA: https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/LEMMA_Z_ST_STERN_RESTFALL_DOT.md
+CA: https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/LEMMA_Z_GROSS_PHANTOME.md

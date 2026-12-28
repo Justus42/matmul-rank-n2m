@@ -1,0 +1,24 @@
+price 13 2 beta 23 delta (1, 1, 1) null-Y (1, 1, 1) lower (8, 8, 8)
+price 13 3 beta 22 delta (2, 1, 1) null-Y (1, 2, 2) lower (7, 8, 8)
+price 13 4 beta 21 delta (1, 2, 2) null-Y (3, 2, 2) lower (8, 7, 7)
+price 13 5 beta 20 delta (2, 2, 2) null-Y (3, 3, 3) lower (7, 7, 7)
+price 14 2 beta 25 delta (1, 1, 1) null-Y (1, 1, 1) lower (8, 8, 8)
+price 14 3 beta 24 delta (2, 1, 1) null-Y (1, 2, 2) lower (7, 8, 8)
+price 14 4 beta 23 delta (1, 2, 2) null-Y (3, 2, 2) lower (8, 7, 7)
+price 14 5 beta 22 delta (2, 2, 2) null-Y (3, 3, 3) lower (7, 7, 7)
+price 15 2 beta 27 delta (1, 1, 1) null-Y (1, 1, 1) lower (9, 9, 9)
+price 15 3 beta 26 delta (2, 1, 1) null-Y (1, 2, 2) lower (8, 9, 9)
+price 15 4 beta 25 delta (1, 2, 2) null-Y (3, 2, 2) lower (9, 8, 8)
+price 15 5 beta 24 delta (2, 2, 2) null-Y (3, 3, 3) lower (8, 8, 8)
+affine scalar maps 4096; admissible [(0, 2), (1, 2)]
+twist 2 inner relation dim 0 active keys 9 cap all inner 0 outer cap 16 total 16 states 1 transitions 9
+twist 2 inner relation dim 1 active keys 9 cap all inner 2 outer cap 13 total 15 states 81 transitions 637
+twist 2 inner relation dim 2 active keys 9 cap all inner 4 outer cap 12 total 16 states 24701 transitions 352228
+twist 3 inner relation dim 0 active keys 11 cap all inner 1 outer cap 12 total 13 states 3 transitions 38
+twist 3 inner relation dim 1 active keys 11 cap all inner 3 outer cap 11 total 14 states 373 transitions 6897
+twist 4 inner relation dim 0 active keys 14 cap all inner 3 outer cap 10 total 13 states 18 transitions 549
+false condition missing independence of special rights: cap 4
+total DP transitions (main cases) 360358
+independent nine 1D slots 462 valid relation patterns, max 2 false dependent special k max 4 witness 273
+positive aligned width 3: 15 independent products, full Brent target
+all checks passed

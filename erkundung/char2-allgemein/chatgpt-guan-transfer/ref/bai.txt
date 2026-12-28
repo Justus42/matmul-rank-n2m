@@ -1,0 +1,8 @@
+p d h holes bad maxedges saturation tau M maxface
+5 0 0 120 0 10 40 0 0 1
+5 1 1 119 0 13 40 2 2 2
+7 2 2 334 0 32 126 4 4 2
+11 2 2 1318 0 92 550 4 4 2
+q size c holes badword heavyfaces
+3 6 3 21 000 3,3,3
+4 63 47 193 0000 1,1,1,1,1,1

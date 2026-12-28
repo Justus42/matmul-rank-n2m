@@ -1,0 +1,20 @@
+planes 651 koszul [(8, 7), (9, 21), (10, 203), (11, 252), (12, 168)]
+exceptions 7
+rank1-free F2 points 182
+d1 points [(6, 2), (16, 1), (22, 2), (32, 1), (38, 2), (48, 1), (54, 2)]
+d1 nonexception 6
+m 13 pure-rank2 max 24 min rank1 at old saturation 3
+m 14 pure-rank2 max 26 min rank1 at old saturation 3
+m 15 pure-rank2 max 28 min rank1 at old saturation 3
+probe (1, 2, 3) exception True rank 8
+probe (1, 4, 5) exception False rank 9
+probe (6, 16, 22) exception False rank 11
+probe (6, 24, 30) exception False rank 12
+probe (7, 9, 14) exception False rank 10
+Brent 9216 coefficients OK
+pappus79 max occupancy by Koszul rank [(8, 12), (9, 11), (10, 12), (11, 8), (12, 4)]
+pappus79 exception max 12
+pappus79 all 644 nonexception caps OK
+pappus79 H=(5,34,39) 12 10
+integer Hankel 2 size 6 det 1
+integer Hankel 3 size 12 det -1

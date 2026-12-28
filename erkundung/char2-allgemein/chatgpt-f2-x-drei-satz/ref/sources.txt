@@ -1,0 +1,11 @@
+main 964197ac4b80cc9009144135edc98750ead51e19
+erkundung/char2-allgemein/auftrag-chatgpt-f2-x-drei-satz.md a2597bcd54cec98293eacbcd11570104ede1c663
+erkundung/a10-a12/fable-beweisarchitektur.md ab73c94735d885fd7995388948499584963dcd96
+erkundung/moonshots/3213-fanokern/fable-beweisarchitektur-m13.md 9b4fc26c544a15d0176a7b86186fa601f250f634
+erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei.md 087a0dbe0025d6983487e91567134fbb4cc024aa
+erkundung/moonshots/3213-fanokern/gegenlesung-paarzahl.md 397c15be7286178bd017844851256a43fa52a187
+erkundung/moonshots/claude/opus-satz-k-d-allgemein.md bed4ea7fc4dd9292d689b8fe56b405f1ac509c51
+erkundung/char2-allgemein/chatgpt-14-3-acht.md 52c868a3f01468ce1cc1b87b01102cb7a085478b
+erkundung/char2-allgemein/opus-14-3-normalen.md 10b3e18af2089aadf68676d05fb5ebb8ded74e59
+erkundung/char2-allgemein/chatgpt-14-3-h6.md 6e0f488269da03bff6525a90e18a37061dd3533b
+erkundung/moonshots/claude/opus-sechzehner-theta-karte.md 38f6ef2c4e29b061a46dd3800e64723568fb5c73

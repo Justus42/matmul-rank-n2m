@@ -12639,3 +12639,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Neu ist `chatgpt-f2-x-drei-satz`: ein einheitlicher x.3-Satz (θ ≥ 1, h* ≥ 2) für 13.3, 14.3, 15.3.
   - Hintergrund: Opus' Lean-Schätzung in `opus-lean-sechzehner.md` §§3–4.
 - **Unverändert:** Opus und Antigravity schließen 70 bei 14.3 H6 weiter ab.
+
+## 28.12.2026 · Erkundung außerhalb der Stufen, tausendneununddreißigster Teil: x.3-Teilsatz, Guan-Transfer, Gegenlesung des Opus-Strangs
+
+- **Abgelegt, Dot (nicht gegengelesen, nachgelaufen):**
+  - `chatgpt-f2-x-drei-satz.md`: Satz X3-T schließt den Dreikollisionszweig der x.3-Profile für 13 ≤ m ≤ 15 einheitlich aus, ohne Profilregister. Dazu die allgemeinen Sätze SKl, Kt, O und L.
+  - `chatgpt-guan-transfer.md`: Methodentransfer aus Guan, mit einer körperunabhängigen Kapazität linker Matrixebenen; kein neuer Ausschluss.
+- **Gemergt:**
+  - #2183, Antigravitys Gegenlesung von Opus' u = 0-Strang: alle sieben Berichte tragen, teils mit Präzisierung. Gefunden ist eine Programmlücke in `stage_bc13.py` des zweiten κ₀ = 13-Laufs; der erste Lauf ist unberührt.
+  - #2184, Opus H6 slot: Satz Q bei j = 10, (11, 1, 10) fällt.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-zwei`, `opus-14-3-h6-r-alpha` (mit der Reparatur), `antigravity-gegenlesung-x-drei`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
