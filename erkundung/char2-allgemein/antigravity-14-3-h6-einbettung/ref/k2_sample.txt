@@ -1,0 +1,1 @@
+AGG ktype=2 target=5 models=1870 flats=6494701 pruned=6384603 excl=302544 noref=361776 sup=2634360 extra_lines=0
