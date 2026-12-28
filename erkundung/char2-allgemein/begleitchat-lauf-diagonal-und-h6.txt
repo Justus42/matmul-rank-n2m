@@ -1,0 +1,8 @@
+Nachläufe durch den Begleitchat, 28.12.2026, Aufruf jeweils: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+chatgpt-m15-b23-diagonal (Dot, Upload): keine symbolischen Links, keine CLAUDE.md.
+  data/diag-rest.jsonl bytegleich mit chatgpt-m15-h-sieben-b23/ref/diag-rest.jsonl.
+  Der Bericht lag auch im ZIP und war bytegleich mit dem Upload; er liegt nur einmal neben dem Ordner.
+  Rückgabecode 0, 166 s am Stück; Ende: "independent certificates verified 19264", "Alle 17 Referenzen identisch; Rest leer."
+opus-14-3-h6-rho-eins-rest (#2174): Rückgabecode 0, 147 s; Ende: "ALL CHECKS PASSED".
+antigravity-14-3-h6-endrest (#2175): Rückgabecode 0, 229 s; Ende: "ALL CHECKS AND COUNTER-CHECKS PASSED."

@@ -1,0 +1,7 @@
+id 0 h 8 cases 64 gap 1:51 2:12 3:1
+counterprobe drop common H constraints: 3 -> 0
+counterprobe corrupted D-sum rejected
+id 0 h 3 cases 256 gap 1:128 2:32 3:56 4:40
+id 0 h 5 cases 256 gap 1:128 2:32 3:56 4:40
+id 0 h 6 cases 256 gap 1:128 2:32 3:56 4:40
+id 0 h 7 cases 256 gap 1:128 2:40 3:48 4:40

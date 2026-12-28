@@ -12584,3 +12584,16 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Bei u = 0 sind n = 1 und n = 2 verkleinert.
 - **Neue Aufträge:** `chatgpt-m15-b23-diagonal`, `antigravity-14-3-h6-endrest`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 28.12.2026 · Erkundung außerhalb der Stufen, tausendvierunddreißigster Teil: Diagonalzweig, H6 u = 0 und Endrest
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-m15-b23-diagonal.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Die Spur-Diagonal-Obstruktion leert den ganzen Diagonalzweig des B23-Rands.
+  - Damit ist Nr. 23 im B23-Rand leer.
+  - Bei Nr. 14 und 20 bleiben die Kernzeilen.
+- **Gemergt:**
+  - #2174, Opus H6 ρ′ = 1 bei u = 0: Lemma Z, T′, G und Satz 4, 5; Restregister nach r.
+  - #2175, Antigravity H6 Endrest: D1 hergeleitet, h = 5-Reste.
+  - Prüfer beider PRs nachgelaufen.
+- **Neue Aufträge:** `chatgpt-m15-b23-kern`, `opus-gegenlesung-h6-antigravity`, `antigravity-14-3-h6-fuenf`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

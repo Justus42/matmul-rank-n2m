@@ -1,0 +1,5 @@
+Lesestand main 0233b00c2d08491f1ff722383d66ddb4e9f08604
+6581d704d7fa274a32c3197cd69f9207931c8998061d4f3720e231fbd5e56fbd  erkundung/char2-allgemein/auftrag-chatgpt-m15-b23-diagonal.md
+30b29442c7b66fe9d623f52ec01f188ef54f1d7d5db75971b7376f19a69812ae  erkundung/char2-allgemein/chatgpt-m15-h-sieben-b23.md
+5f021b5f63ecd19c2ec4bfc95b2d2474a660c36ca3f61b80b50391e683c6f642  erkundung/char2-allgemein/chatgpt-m15-theta-drei-vier.md
+17149e5dfe5841a6756f704c6d9cbabdb6847d25c6ce3fdcb65eaafc945ab83d  erkundung/char2-allgemein/chatgpt-m15-h-sieben-b23/ref/diag-rest.jsonl
