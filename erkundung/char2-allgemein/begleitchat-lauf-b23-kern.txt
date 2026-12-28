@@ -1,0 +1,9 @@
+Nachlauf durch den Begleitchat, 28.12.2026, Aufruf: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+chatgpt-m15-b23-kern (Dot, Upload): keine symbolischen Links, keine CLAUDE.md.
+  Eingaben bytegleich mit main:
+    data/core-final-rest.jsonl = chatgpt-m15-h-sieben-b23/ref/core-final-rest.jsonl
+    data/core-models.txt = chatgpt-m15-h-sieben-b23/data/core-models.txt
+  Rückgabecode 0, 356 s am Stück; Ende: "Alle Referenzdateien identisch. Kein Rest. Code 0."
+opus-gegenlesung-h6-antigravity (#2177): Bericht ohne Prüferordner, nichts nachzulaufen.
+antigravity-14-3-h6-fuenf (#2178): Rückgabecode 0, 327 s; Ende: "[DONE] all checks and counter-probes passed".

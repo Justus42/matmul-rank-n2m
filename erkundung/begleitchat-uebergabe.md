@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1034.**, der nächste der **1035.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1036.**, der nächste der **1037.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -620,3 +620,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **27.12., 22:30:** Dot theta-drei-vier abgelegt; #2169 und #2170 gemergt. Neu: Dot h-sieben-b23, Opus rho-eins-rest, Antigravity n-eins. Weiter offen bei m = 15: s_k = 1-Kurventest (elf T-Tafeln), Nr. 23 (1,2)-Kurve und h ≤ 6, Nr. 23 zwei B24-Markierungen. Die H6-Kette 14.3 ist ungegengelesen und wird lang; ihre gebündelte Gegenlesung bald einplanen.
 - **28.12., 00:30:** Dot h-sieben-b23 abgelegt, #2172 gemergt. Neu: Dot b23-diagonal, Antigravity h6-endrest. Opus rho-eins-rest steht noch aus. Danach die gebündelte Gegenlesung der H6-Kette 14.3 einplanen; bei m = 15 bleiben Kernzweig Nr. 14/20 (81 Zeilen), s_k = 1-Kurventest, Nr. 23 (1,2)-Kurve und h ≤ 6.
 - **28.12., 10:15:** Dot b23-diagonal abgelegt; #2174 und #2175 gemergt. Neu: Dot b23-kern, Opus-Gegenlesung von Antigravitys H6-Strang, Antigravity h6-fuenf. Danach offen: Gegenlesung von Opus’ u = 0-Strang (OUNb, OPR, OPRR, OHRER) durch eine andere Modellfamilie; Opus’ Hängestelle Gleichheit in Lemma S.
+- **28.12., 12:00:** Dot b23-kern abgelegt (B23-Rand leer), #2177 gemergt (Antigravitys H6-Strang gegengelesen). Neu: Dot sk-eins (mit Restliste m = 15), Opus h6-gleichheit. Antigravity h6-fuenf läuft. Offen: Gegenlesung von Opus’ u = 0-Strang durch eine andere Modellfamilie; Gegenlesung der m = 15-Kette (Dot) durch Opus, sobald die Restliste steht.
+- **28.12., 12:20:** #2178 im selben PR mitgemergt; neu Antigravity h6-einbettung.

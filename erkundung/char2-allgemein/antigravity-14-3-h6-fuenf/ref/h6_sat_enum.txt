@@ -1,0 +1,64 @@
+H6_SAT_ENUM total_pass=503686 max_e=4 skipped_e=0
+CHECK K4 436558
+CHECK f1 210619
+CHECK group 373418
+CHECK image-width 52311
+CHECK nu-zero 1070347
+CHECK pass 503686
+CHECK sat 56831499
+HIST k=0 m=9 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=1328
+HIST k=0 m=9 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=3170
+HIST k=0 m=10 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=1012
+HIST k=0 m=10 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=2887
+HIST k=0 m=11 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=356
+HIST k=0 m=11 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=1066
+HIST k=0 m=12 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=54
+HIST k=0 m=12 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=153
+HIST k=1 m=9 b=(6,9,9) dc=(0,0,0) j=13 dim=4 cnt=496
+HIST k=1 m=9 b=(7,8,9) dc=(0,0,0) j=13 dim=4 cnt=6942
+HIST k=1 m=9 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=3504
+HIST k=1 m=9 b=(8,8,8) dc=(0,0,0) j=13 dim=4 cnt=3352
+HIST k=1 m=9 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=13732
+HIST k=1 m=10 b=(6,9,9) dc=(0,0,0) j=13 dim=4 cnt=472
+HIST k=1 m=10 b=(7,8,9) dc=(0,0,0) j=13 dim=4 cnt=7720
+HIST k=1 m=10 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=2882
+HIST k=1 m=10 b=(8,8,8) dc=(0,0,0) j=13 dim=4 cnt=4006
+HIST k=1 m=10 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=11749
+HIST k=1 m=11 b=(6,9,9) dc=(0,0,0) j=13 dim=4 cnt=224
+HIST k=1 m=11 b=(7,8,9) dc=(0,0,0) j=13 dim=4 cnt=3692
+HIST k=1 m=11 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=976
+HIST k=1 m=11 b=(8,8,8) dc=(0,0,0) j=13 dim=4 cnt=2082
+HIST k=1 m=11 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=3905
+HIST k=1 m=12 b=(6,9,9) dc=(0,0,0) j=13 dim=4 cnt=64
+HIST k=1 m=12 b=(7,8,9) dc=(0,0,0) j=13 dim=4 cnt=776
+HIST k=1 m=12 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=136
+HIST k=1 m=12 b=(8,8,8) dc=(0,0,0) j=13 dim=4 cnt=410
+HIST k=1 m=12 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=512
+HIST k=2 m=9 b=(6,9,9) dc=(0,0,0) j=13 dim=4 cnt=496
+HIST k=2 m=9 b=(7,8,9) dc=(0,0,0) j=13 dim=4 cnt=12632
+HIST k=2 m=9 b=(7,9,9) dc=(0,0,0) j=14 dim=4 cnt=33984
+HIST k=2 m=9 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=3504
+HIST k=2 m=9 b=(8,8,8) dc=(0,0,0) j=13 dim=4 cnt=7200
+HIST k=2 m=9 b=(8,8,9) dc=(0,0,0) j=14 dim=4 cnt=117184
+HIST k=2 m=9 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=13732
+HIST k=2 m=10 b=(6,9,9) dc=(0,0,0) j=13 dim=4 cnt=472
+HIST k=2 m=10 b=(7,8,9) dc=(0,0,0) j=13 dim=4 cnt=15488
+HIST k=2 m=10 b=(7,9,9) dc=(0,0,0) j=14 dim=4 cnt=27208
+HIST k=2 m=10 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=2882
+HIST k=2 m=10 b=(8,8,8) dc=(0,0,0) j=13 dim=4 cnt=9114
+HIST k=2 m=10 b=(8,8,9) dc=(0,0,0) j=14 dim=4 cnt=101786
+HIST k=2 m=10 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=11749
+HIST k=2 m=11 b=(6,9,9) dc=(0,0,0) j=13 dim=4 cnt=224
+HIST k=2 m=11 b=(7,8,9) dc=(0,0,0) j=13 dim=4 cnt=7636
+HIST k=2 m=11 b=(7,9,9) dc=(0,0,0) j=14 dim=4 cnt=9144
+HIST k=2 m=11 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=976
+HIST k=2 m=11 b=(8,8,8) dc=(0,0,0) j=13 dim=4 cnt=4288
+HIST k=2 m=11 b=(8,8,9) dc=(0,0,0) j=14 dim=4 cnt=33994
+HIST k=2 m=11 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=3905
+HIST k=2 m=12 b=(6,9,9) dc=(0,0,0) j=13 dim=4 cnt=64
+HIST k=2 m=12 b=(7,8,9) dc=(0,0,0) j=13 dim=4 cnt=1536
+HIST k=2 m=12 b=(7,9,9) dc=(0,0,0) j=14 dim=4 cnt=1220
+HIST k=2 m=12 b=(7,9,9) dc=(0,0,0) j=14 dim=5 cnt=136
+HIST k=2 m=12 b=(8,8,8) dc=(0,0,0) j=13 dim=4 cnt=794
+HIST k=2 m=12 b=(8,8,9) dc=(0,0,0) j=14 dim=4 cnt=4168
+HIST k=2 m=12 b=(8,8,9) dc=(0,0,0) j=14 dim=5 cnt=512

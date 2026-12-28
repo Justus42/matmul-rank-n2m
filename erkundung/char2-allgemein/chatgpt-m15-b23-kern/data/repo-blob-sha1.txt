@@ -1,0 +1,12 @@
+Lesestand fed08b25f9aa0a08239189084e9f7652292eac95
+f73de29a939077c63db955802059de7609c9980d  erkundung/char2-allgemein/auftrag-chatgpt-m15-b23-kern.md
+1707dfa118802279326620b462aee962c9a5eb5c  erkundung/char2-allgemein/chatgpt-m15-b23-diagonal.md
+2aa6af59dcb837a850d92832c75b97d06ba9545c  erkundung/char2-allgemein/chatgpt-m15-h-sieben-b23.md
+01ed6f7a79d2041e55f27042d6fa8852baeacf92  erkundung/char2-allgemein/chatgpt-m15-h-sieben-b23/ref/core-final-rest.jsonl
+5e7db322476617a2a01288591fb81a082c16dea8  erkundung/char2-allgemein/chatgpt-m15-h-sieben-b23/data/core-models.txt
+0a099a78d299ff308874e93220b6146120c7af1c  erkundung/char2-allgemein/chatgpt-m15-theta-drei-vier.md
+ff6bc438e9a85daa36a35d0f5479713cabdee300  erkundung/char2-allgemein/chatgpt-m15-r3h-h-sieben.md
+35c184c07158b747149d549037b6f69000e801c8  erkundung/char2-allgemein/chatgpt-m15-theta.md
+43e72b802097653645ffd7ccb848dcf50cfab74e  erkundung/char2-allgemein/chatgpt-m15-r3h.md
+90476eca62b7f61372a034ffffa9908dd1c1a074  erkundung/char2-allgemein/chatgpt-defektquotient-mehrkanal.md
+1350db6b8a70f5ca0a5428324c84c2c34d9a545a  erkundung/char2-allgemein/chatgpt-f2-transporterbuedel-pole.md
