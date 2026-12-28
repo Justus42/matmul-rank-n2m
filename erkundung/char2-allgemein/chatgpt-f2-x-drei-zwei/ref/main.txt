@@ -1,0 +1,46 @@
+cheap 1 repeat_allowed False stats [((2, 1), 21)]
+examples [((2, 1), (1, 2, (1, 1, 1, 0, 0, 0, 0)))]
+cheap 2 repeat_allowed False stats [((2, 1), 63), ((4, 2), 504)]
+examples [((2, 1), (1, 2, (1, 1, 1, 0, 0, 0, 0))), ((4, 2), (4, 6, (1, 0, 0, 3, 3, 2, 2)))]
+cheap 3 repeat_allowed False stats [((2, 1), 147), ((4, 2), 3528), ((5, 3), 17640), ((6, 3), 3528)]
+examples [((2, 1), (1, 2, (1, 1, 1, 0, 0, 0, 0))), ((4, 2), (4, 6, (1, 0, 0, 3, 3, 2, 2))), ((5, 3), (2, 3, (0, 3, 2, 5, 4, 7, 6))), ((6, 3), (1, 2, (1, 2, 3, 4, 5, 6, 7)))]
+cheap 1 repeat_allowed True stats [((2, 1), 21), ((3, 1), 42)]
+examples [((2, 1), (1, 2, (1, 1, 1, 0, 0, 0, 0))), ((3, 1), (4, 5, (0, 0, 0, 1, 1, 1, 1)))]
+minimal local locus 2 [((1, 2, True), 63), ((2, 4, False), 504)]
+additional loci [((2, 4, False), (4, 6, (1, 4, 6), (1, 0, 0, 3, 3, 2, 2)))]
+twist 2 0 weak indep True Kt True innerdefect False n 1 inner 1 outer 14 total 15 states 8 steps 71
+twist 2 0 extra indep True Kt True innerdefect False n 0 inner 0 outer 14 total 14 states 1 steps 9
+twist 2 1 weak indep True Kt True innerdefect False n 1 inner 2 outer 13 total 15 states 967 steps 11669
+twist 2 1 extra indep True Kt True innerdefect False n 0 inner 2 outer 13 total 15 states 86 steps 594
+twist 2 2 weak indep True Kt True innerdefect False n 1 inner 3 outer 12 total 15 states 421768 steps 12510018
+twist 2 2 extra indep True Kt True innerdefect False n 0 inner 4 outer 12 total 16 states 26702 steps 317248
+twist 3 0 weak indep True Kt True innerdefect False n 2 inner 2 outer 12 total 14 states 77 steps 1182
+twist 3 0 extra indep True Kt True innerdefect False n 1 inner 1 outer 12 total 13 states 8 steps 74
+twist 3 1 weak indep True Kt True innerdefect False n 2 inner 3 outer 11 total 14 states 18415 steps 605363
+twist 3 1 extra indep True Kt True innerdefect False n 1 inner 3 outer 11 total 14 states 1317 steps 17973
+twist 2 1 weak indep True Kt False innerdefect False n 1 inner 4 outer 13 total 17 states 647 steps 11354
+twist 2 1 weak indep True Kt True innerdefect True n 1 inner 1 outer 14 total 15 states 967 steps 11669
+twist 2 2 weak indep True Kt True innerdefect True n 1 inner 3 outer 12 total 15 states 421768 steps 12510018
+twist 3 1 weak indep True Kt True innerdefect True n 2 inner 2 outer 11 total 13 states 18415 steps 605363
+twist 3 0 weak indep True Kt True innerdefect False n 0 inner 0 outer 12 total 12 states 1 steps 9
+twist 3 1 weak indep True Kt True innerdefect False n 0 inner 1 outer 11 total 12 states 63 steps 390
+twist 3 1 weak indep True Kt True innerdefect True n 0 inner 0 outer 11 total 11 states 63 steps 390
+twist 2 2 weak indep True Kt True innerdefect False n 0 inner 2 outer 12 total 14 states 13493 steps 139072
+twist 2 2 weak indep True Kt True innerdefect True n 0 inner 1 outer 12 total 13 states 13493 steps 139072
+twist 3 0 weak indep True Kt True innerdefect False n 1 inner 1 outer 12 total 13 states 8 steps 71
+twist 3 1 weak indep True Kt True innerdefect False n 1 inner 2 outer 11 total 13 states 967 steps 11669
+twist 3 1 weak indep True Kt True innerdefect True n 1 inner 1 outer 11 total 12 states 967 steps 11669
+aligned two cheap budget 14 2 max 13 variants 4
+aligned two cheap budget 14 3 max 12 variants 1
+aligned two cheap budget 15 2 max 15 variants 11
+aligned two cheap budget 15 3 max 14 variants 5
+false-Kt direct quotient witness 292 4 inner capacity 4 [1, 1, 0, 0, 1, 1]
+pure raw relations 1 []
+pure raw relations 2 []
+pure raw relations 3 [((5, 3), 1176), ((6, 3), 168)]
+class budget 13 2 s (15, 15, 15) base (6, 8, 8) L (7, 8, 8) full/full [] mixed raw [] mixed confined []
+class budget 13 3 s (16, 15, 15) base (5, 8, 8) L (6, 8, 8) full/full [] mixed raw [] mixed confined []
+class budget 14 2 s (16, 16, 16) base (7, 8, 8) L (7, 8, 8) full/full [] mixed raw [(7, 10, 8)] mixed confined [(7, 10, 8)]
+class budget 14 3 s (17, 16, 16) base (6, 8, 8) L (7, 8, 8) full/full [] mixed raw [(6, 10, 8)] mixed confined []
+class budget 15 2 s (17, 17, 17) base (7, 9, 9) L (8, 9, 9) full/full [(7, 10, 10)] mixed raw [(7, 10, 10), (7, 11, 9), (8, 10, 9)] mixed confined [(8, 10, 9)]
+class budget 15 3 s (18, 17, 17) base (6, 9, 9) L (7, 9, 9) full/full [(6, 10, 10)] mixed raw [(6, 10, 10), (6, 11, 9), (7, 10, 9)] mixed confined [(7, 10, 9)]

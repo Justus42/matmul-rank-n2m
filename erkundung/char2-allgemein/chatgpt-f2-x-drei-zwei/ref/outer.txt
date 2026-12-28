@@ -1,0 +1,8 @@
+ND relaxation t 0 cheapR 0 inner 4 outer bound 12 total 16 states 66 steps 3584
+ND relaxation t 0 cheapR 1 inner 2 outer bound 12 total 14 states 27 steps 509
+ND relaxation t 0 cheapR 2 inner 2 outer bound 12 total 14 states 39 steps 734
+ND relaxation t 0 cheapR 3 inner 3 outer bound 12 total 15 states 47 steps 798
+ND relaxation t 1 cheapR 0 inner 5 outer bound 11 total 16 states 18554 steps 2772796
+ND relaxation t 1 cheapR 1 inner 4 outer bound 11 total 15 states 5871 steps 225103
+ND relaxation t 1 cheapR 2 inner 4 outer bound 11 total 15 states 8994 steps 326507
+ND relaxation t 1 cheapR 3 inner 4 outer bound 11 total 15 states 10495 steps 346700

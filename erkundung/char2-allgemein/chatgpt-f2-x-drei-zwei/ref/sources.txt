@@ -1,0 +1,8 @@
+Lesestand main: cda3db5487853ba1e1b0c5f0ed3bc3a0adbdeab9, Merge #2185.
+Erster Elterncommit (Auftragsdatei fehlt): 964197ac4b80cc9009144135edc98750ead51e19
+Auftragsblob: 79576126ffbdbd51216e06b07acaad72beb67cd6
+https://github.com/Justus42/matmul-rank-n2m/blob/cda3db5487853ba1e1b0c5f0ed3bc3a0adbdeab9/erkundung/char2-allgemein/auftrag-chatgpt-f2-x-drei-zwei.md
+https://github.com/Justus42/matmul-rank-n2m/blob/cda3db5487853ba1e1b0c5f0ed3bc3a0adbdeab9/erkundung/char2-allgemein/chatgpt-f2-x-drei-satz.md
+https://github.com/Justus42/matmul-rank-n2m/blob/cda3db5487853ba1e1b0c5f0ed3bc3a0adbdeab9/erkundung/char2-allgemein/opus-14-3-theta.md
+https://github.com/Justus42/matmul-rank-n2m/blob/cda3db5487853ba1e1b0c5f0ed3bc3a0adbdeab9/erkundung/moonshots/3213-fanokern/opus-13-3-pi-drei-quotient.md
+Rahmenquellen: X3, §§1–3 und dortige Quellen. Keine fremden Texte oder Modelle im Prüfer.

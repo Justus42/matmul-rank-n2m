@@ -1,0 +1,1 @@
+inner defect: pi2 t2 triple locus 3 outer 12 total 15 states 8401 steps 86369
