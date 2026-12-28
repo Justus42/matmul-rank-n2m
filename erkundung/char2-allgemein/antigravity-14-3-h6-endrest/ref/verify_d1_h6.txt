@@ -1,0 +1,5 @@
+CHECK_PURE_ALIGN tested=1016 ok=1
+CHECK_WOUT_PI tested=784 ok=1
+CHECK_COUNTERMODEL_NONMANDATORY ok=1
+CHECK_U0_N2_411 delta=022 pl=(1, 1) mand=[2, 4, 6] mand_ranks=[4, 4, 8] non_mand=[1, 3, 5, 7] non_mand_ranks=[8, 8, 8, 8] all_keys_ok=1
+CHECK_U1_BONUS_PLANES [((1, 2, 3), [4]), ((2, 1, 3), [4]), ((2, 3, 1), [4]), ((2, 4, 6), [])]
