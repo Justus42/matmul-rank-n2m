@@ -1,0 +1,11 @@
+d=4 j=10 sB=6 smax=7 disj=0 br=1 slack=0 part=2/4 normalforms=0 reps=181000 survivors=0
+nodes=0 stopped=0 exact=55140 cut=7493053130
+shapes=10452750 shapes_fullspan=2902989 brpass=0
+H tdim=6 best=0 count=34567
+H tdim=6 best=1 count=7342
+H tdim=6 best=2 count=358
+H tdim=6 best=3 count=14
+H tdim=6 best=4 count=10
+H tdim=7 best=0 count=2911
+H tdim=7 best=1 count=39
+H tdim=8 best=0 count=9
