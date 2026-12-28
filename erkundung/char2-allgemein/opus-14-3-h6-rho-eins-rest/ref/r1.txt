@@ -1,0 +1,9 @@
+W=3 N=12 relmin=6 budget=1000 total=12 part=0/1 assignments=29821 orbits=1487 searched=1487 nodes=31238701 leaves=17218 maxrel=7 survivors=17218
+H total=10 cap=8 count=228
+H total=11 cap=8 count=744
+H total=11 cap=9 count=544
+H total=11 cap=10 count=1336
+H total=12 cap=9 count=2036
+H total=12 cap=10 count=9800
+H total=12 cap=11 count=1096
+H total=12 cap=12 count=1434
