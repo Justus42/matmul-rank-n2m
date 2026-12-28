@@ -1,0 +1,7 @@
+J_SWAP_INV dim1=[6, 7, 9, 11, 13, 14] ok=1
+N2_112_DJ1_ORBITS count=3 groups=[[24, 28, 35, 39, 74, 78, 85, 89], [26, 37, 76, 87], [30, 33, 80, 83]] ok=1
+EXACT_ISO_24_74 ok=1
+N2_022_DJ0_SURV_ORBIT groups=[[27, 31, 38, 42]] ok=1
+ENDREST_LIM_IDS_IN_ORB24 ids=[144, 299, 349] rep_local=24 ok=1
+AFFINE_SOLVER_CHECK trials=600 ok=322 empty=278 mismatch=0
+INTERSECT_SUB8_CHECK trials=300 mismatch=0

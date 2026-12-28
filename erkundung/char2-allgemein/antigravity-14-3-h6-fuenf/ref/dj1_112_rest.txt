@@ -1,0 +1,12 @@
+U0_N2_DJ1_FAST max_rho=2 d1=1 satzp=1 pure=1 pure_red=1 y=1 cover=1 brent=1 max_exam=0 orbits_uniq=1 skipped_f0=0
+COUPLED_N2_DJ1 delta=112 sameY=0 in=1 dj1_kmcf=1 surv=0 lim=0
+TOTAL in=1 dj1_kmcf=1 surv=0 lim=0 uc_seen=148136 uc_fx=0 exam=0
+U0_N2_DJ1_FAST max_rho=2 d1=1 satzp=1 pure=1 pure_red=1 y=1 cover=1 brent=1 max_exam=0 orbits_uniq=1 skipped_f0=0
+COUPLED_N2_DJ1 delta=112 sameY=0 in=1 dj1_kmcf=1 surv=0 lim=0
+TOTAL in=1 dj1_kmcf=1 surv=0 lim=0 uc_seen=148136 uc_fx=0 exam=0
+U0_N2_DJ1_FAST max_rho=2 d1=1 satzp=1 pure=1 pure_red=1 y=1 cover=1 brent=1 max_exam=0 orbits_uniq=1 skipped_f0=0
+COUPLED_N2_DJ1 delta=112 sameY=0 in=1 dj1_kmcf=1 surv=0 lim=0
+TOTAL in=1 dj1_kmcf=1 surv=0 lim=0 uc_seen=148136 uc_fx=0 exam=0
+U0_N2_DJ1_FAST max_rho=2 d1=1 satzp=1 pure=1 pure_red=1 y=1 cover=1 brent=1 max_exam=0 orbits_uniq=1 skipped_f0=0
+COUPLED_N2_DJ1 delta=112 sameY=0 in=1 dj1_kmcf=1 surv=0 lim=0
+TOTAL in=1 dj1_kmcf=1 surv=0 lim=0 uc_seen=148136 uc_fx=0 exam=0
