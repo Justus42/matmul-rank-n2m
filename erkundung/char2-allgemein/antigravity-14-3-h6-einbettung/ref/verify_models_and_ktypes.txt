@@ -1,0 +1,13 @@
+MODELS_HIST_MATCH ok=1 total=37396 buckets=8 k0_subset=10026 all_dc_zero=1
+  m=9 b=(7, 9, 9) dc=(0, 0, 0) cnt=3504
+  m=9 b=(8, 8, 9) dc=(0, 0, 0) cnt=13732
+  m=10 b=(7, 9, 9) dc=(0, 0, 0) cnt=2882
+  m=10 b=(8, 8, 9) dc=(0, 0, 0) cnt=11749
+  m=11 b=(7, 9, 9) dc=(0, 0, 0) cnt=976
+  m=11 b=(8, 8, 9) dc=(0, 0, 0) cnt=3905
+  m=12 b=(7, 9, 9) dc=(0, 0, 0) cnt=136
+  m=12 b=(8, 8, 9) dc=(0, 0, 0) cnt=512
+KTYPES_COVERED ok=1 total=15 ktype0=3 ktype1=6 ktype2=6
+S3_AND_SWAP_SYM ok=1 samples=3 pairs_covered=42
+OHS_U0_REF e0.summary.txt models=37396 instances=1570632 every_excluded=yes sha256=21b9a4041507a6d870b39f264dd9f49926a7083045a2aa4aff36c890eff4dc31
+OHS_U0_REF e1.summary.txt models=37396 instances=7067844 every_excluded=yes sha256=fbf4c567b78bc05fb662793482e853df7f73601a11a56065e3efcb69d7a16c06

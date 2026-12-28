@@ -1,0 +1,6 @@
+line1=0 d=3 j=11 sB=4 smax=5 ls=1 br=1 qsym=1 part=1/2 raw=5362560 reps=426 survivors=0
+shapes=93933 fullspan_pass=30834
+H tdim=5 best=2 count=24
+H tdim=5 best=3 count=185
+H tdim=5 best=4 count=1
+H tdim=6 best=2 count=3

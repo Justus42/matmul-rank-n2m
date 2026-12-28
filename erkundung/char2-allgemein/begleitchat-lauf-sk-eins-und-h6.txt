@@ -1,0 +1,9 @@
+Nachläufe durch den Begleitchat, 28.12.2026, Aufruf jeweils: cd / && env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/run.sh
+
+chatgpt-m15-sk-eins (Dot, Upload): keine symbolischen Links, keine CLAUDE.md.
+  Das ZIP enthielt den Ordner chatgpt-m15-sk-eins/, dessen Inhalt hier liegt.
+  input/liftiso.jsonl ist bytegleich mit chatgpt-m15-r3h-h-sieben/ref/liftiso.jsonl.
+  Rückgabecode 0, 950 s am Stück; Ende: "Alle Referenzvergleiche und Gegenproben OK."
+opus-14-3-h6-gleichheit (#2180): Rückgabecode 0, 523 s; Ende: "ALL CHECKS PASSED".
+antigravity-14-3-h6-einbettung (#2181): Rückgabecode 0, 1190 s; Ende: "run.sh: all checks passed".
+  Das run.sh rechnet ktype 0 voll und ktype 1, 2 auf einer festen Stichprobe (step 20). Den Volllauf mit FULL=1 hat der Begleitchat nicht wiederholt.

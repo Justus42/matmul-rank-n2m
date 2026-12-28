@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1036.**, der nächste der **1037.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1038.**, der nächste der **1039.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -622,3 +622,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **28.12., 10:15:** Dot b23-diagonal abgelegt; #2174 und #2175 gemergt. Neu: Dot b23-kern, Opus-Gegenlesung von Antigravitys H6-Strang, Antigravity h6-fuenf. Danach offen: Gegenlesung von Opus’ u = 0-Strang (OUNb, OPR, OPRR, OHRER) durch eine andere Modellfamilie; Opus’ Hängestelle Gleichheit in Lemma S.
 - **28.12., 12:00:** Dot b23-kern abgelegt (B23-Rand leer), #2177 gemergt (Antigravitys H6-Strang gegengelesen). Neu: Dot sk-eins (mit Restliste m = 15), Opus h6-gleichheit. Antigravity h6-fuenf läuft. Offen: Gegenlesung von Opus’ u = 0-Strang durch eine andere Modellfamilie; Gegenlesung der m = 15-Kette (Dot) durch Opus, sobald die Restliste steht.
 - **28.12., 12:20:** #2178 im selben PR mitgemergt; neu Antigravity h6-einbettung.
+- **28.12., 15:30:** Dot sk-eins (mit Restatlas m = 15) abgelegt; #2180, #2181 gemergt. Neu: Dot sk-eins-quotient, Opus h6-slot, Antigravity-Gegenlesung von Opus’ u = 0-Strang. Restatlas zeigt: bei m = 15 sind 15.3 θ ≥ 1 ohne Endliste, viele Qm- und Qp-Zeilen ohne Vollregister; Zeitrahmen für 75 mit Justus besprechen.
+- **28.12., 16:00:** Richtungswechsel auf Anweisung von Justus: Dot arbeitet am einheitlichen x.3-Satz statt an m = 15-Registern; Opus und Antigravity bleiben bei 70. Grundlage: opus-lean-sechzehner §§3–4 (Profil für Profil etwa 130 bis 250 Lean-Sitzungen, mit einheitlichem θ-Teil etwa 45 bis 105; größter Hebel (V-h), dann x.3-Satz).
