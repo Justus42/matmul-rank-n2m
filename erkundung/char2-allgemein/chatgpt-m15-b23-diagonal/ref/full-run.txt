@@ -1,0 +1,31 @@
+Vollständiger Lauf: PYTHONSAFEPATH=1 sh run.sh
+Rückgabecode 0
+
+real	2m13.625s
+user	2m12.946s
+sys	0m0.603s
+Referenz identisch: allpairs.log
+Referenz identisch: allpairs.jsonl
+Referenz identisch: allpairs.txt
+Referenz identisch: D-all.txt
+Referenz identisch: D-expected.log
+Referenz identisch: D-direct.log
+Referenz identisch: verify.log
+Referenz identisch: raw-positives.txt
+Referenz identisch: raw-full.log
+Referenz identisch: summary.log
+Referenz identisch: direct8.log
+Referenz identisch: certificates.txt
+Referenz identisch: cert-hist.log
+Referenz identisch: projected8.log
+Referenz identisch: cert-check.log
+Referenz identisch: probes.log
+Referenz identisch: rest.jsonl
+L raw normalized pairs 344 orbits 17 D gap histogram [(0, 5), (1, 2), (2, 2), (3, 1), (4, 5), (6, 2)]
+Q raw normalized pairs 5424 orbits 183 D gap histogram [(0, 3), (1, 2), (2, 8), (3, 15), (4, 86), (5, 13), (6, 56)]
+D universal orbits 8 rows 135
+all 29 inherited rows covered
+full raw counts [((0, 3), 20736), ((0, 5), 20736), ((0, 6), 20736), ((0, 7), 20736), ((0, 8), 331776), ((1, 3), 55296), ((1, 5), 55296), ((1, 6), 55296), ((1, 7), 55296), ((1, 8), 1769472)] total 2405376
+final rest 0 (all exact, no CAP)
+independent certificates verified 19264
+Alle 17 Referenzen identisch; Rest leer.

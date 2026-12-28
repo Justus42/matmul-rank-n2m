@@ -1,0 +1,8 @@
+normal h 8 dimV 7 fibers 4,4,3,4,3,3,3 projection 11
+normal h 3 dimV 7 fibers 4,4,4,4,3,3,3 projection 8
+normal h 5 dimV 7 fibers 4,4,3,4,4,3,3 projection 8
+normal h 6 dimV 7 fibers 4,4,3,4,3,4,3 projection 8
+normal h 7 dimV 7 fibers 4,4,3,4,3,3,4 projection 8
+raw D input independently enumerated 5768 Counter({1: 5424, 0: 344})
+raw D positive Counter({0: 81, 1: 54})
+all 29 inherited rows in raw universe

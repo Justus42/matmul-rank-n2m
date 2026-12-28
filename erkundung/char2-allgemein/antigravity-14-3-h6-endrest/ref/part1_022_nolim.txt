@@ -1,0 +1,2 @@
+PART1_NOLIM only_141_233=1 pure_red=1 u1_d1=0 pure=1 brent=1 max_exam=0
+COUPLED th=2 delta=022 in=108 surv=0 lim=0 orbits_uniq=6

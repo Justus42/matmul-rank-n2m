@@ -1,0 +1,9 @@
+U0_N2_DJ1_COUPLED max_rho=2 d1=1 satzp=1 pure=1 pure_red=1 y=1 cover=1 brent=1 max_exam=0 skipped_f0=0
+COUPLED_N2_DJ1 delta=022 sameY=0 in=28 dj1_kmcf=8 surv=0 lim=0
+TOTAL in=28 dj1_kmcf=8 surv=0 lim=0 uc_seen=6952896 uc_pure=6952896 uc_fx=42368 exam=2945472
+U0_N2_DJ1_COUPLED max_rho=2 d1=1 satzp=1 pure=1 pure_red=1 y=1 cover=1 brent=1 max_exam=0 skipped_f0=0
+COUPLED_N2_DJ1 delta=202 sameY=0 in=28 dj1_kmcf=8 surv=0 lim=0
+TOTAL in=28 dj1_kmcf=8 surv=0 lim=0 uc_seen=6952896 uc_pure=6952896 uc_fx=42368 exam=2945472
+U0_N2_DJ1_COUPLED max_rho=2 d1=1 satzp=1 pure=1 pure_red=1 y=1 cover=1 brent=1 max_exam=0 skipped_f0=0
+COUPLED_N2_DJ1 delta=220 sameY=0 in=28 dj1_kmcf=8 surv=0 lim=0
+TOTAL in=28 dj1_kmcf=8 surv=0 lim=0 uc_seen=6952896 uc_pure=6952896 uc_fx=42368 exam=2945472
