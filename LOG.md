@@ -12725,3 +12725,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - In stand.yml sind die drei Einträge gegengelesen.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-sieben`, `opus-14-3-h6-codewort-inzidenz`. Teil VI wird mit Teil VII gemeinsam gegengelesen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendsiebenundvierzigster Teil: x.3 Teil VII, Inzidenztest H6
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-x-drei-sieben.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Neue Sätze: Frobenius-Sättigung FS, Doppelpunktpreis P2, UQ7.
+  - Im Zweig H6 fällt h = 6 ganz; es bleibt h = 5, n = 1.
+  - Eine Schranke für den Summenschnitt a ist nicht hergeleitet; reine Gegenmodelle zeigen ihre Grenze.
+- **Gemergt:** #2203, Opus' Codewort-Inzidenztest: 10 der 13 Zeilen mit k = 1, r = 2 fallen, drei bleiben (t = 2, e = 0). Prüfer nachgelaufen.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-acht`, `antigravity-gegenlesung-x-drei-sechs-sieben`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

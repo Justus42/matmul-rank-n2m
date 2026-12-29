@@ -1,0 +1,15 @@
+pureprice: identisch
+planeprice: identisch
+pointmask: identisch
+keilpoint: identisch
+keilfilter: identisch
+keilsubset: identisch
+keilcolumns: identisch
+sumcut: identisch
+sumcut_full: identisch
+h5prepare: identisch
+h5: identisch
+h5audit: identisch
+pencil: identisch
+h5joint: identisch
+Alle Referenzen identisch.
