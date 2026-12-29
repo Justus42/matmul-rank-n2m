@@ -1,0 +1,9 @@
+NIN=6 R=3 J=9 TOT=0 CAP=4 WMIN=6 NOK4=0 NOPRUNE=0 PARTS=1 PART=0 SAMPLE=1 leaves=2013 multisets=2013 orbitsum=326592 with_model=0 models=0 codes=2013 flag_dfs=2013
+NIN=6 R=3 J=9 TOT=0 CAP=4 WMIN=6 NOK4=0 NOPRUNE=0 PARTS=1 PART=0 SAMPLE=1 leaves=2013 multisets=2013 orbitsum=326592 with_model=0 models=0 K4=2013 choices=2013 codes=2013 wpts_dfs=12078
+NIN=6 R=3 J=9 TOT=0 CAP=4 WMIN=6 NOK4=1 NOPRUNE=0 PARTS=1 PART=0 SAMPLE=1 leaves=2013 multisets=2013 orbitsum=326592 with_model=2013 models=2013 choices=2013 codes=2013 ok=2013 wpts_dfs=12078
+NIN=7 R=3 J=11 TOT=0 CAP=2 WMIN=6 NOK4=0 NOPRUNE=0 PARTS=1 PART=0 SAMPLE=1 leaves=39256 multisets=39256 orbitsum=6559104 with_model=0 models=0 codes=39256 flag_dfs=39256 flagprefix=1708
+NIN=7 R=3 J=11 TOT=0 CAP=2 WMIN=6 NOK4=0 NOPRUNE=0 PARTS=1 PART=0 SAMPLE=1 leaves=42798 multisets=42798 orbitsum=7138368 with_model=0 models=0 K4=136914 choices=136914 codes=42798 wpts_dfs=693288
+NIN=7 R=3 J=11 TOT=0 CAP=2 WMIN=6 NOK4=1 NOPRUNE=0 PARTS=1 PART=0 SAMPLE=1 leaves=42798 multisets=42798 orbitsum=7138368 with_model=42798 models=136914 choices=136914 codes=42798 ok=136914 wpts_dfs=693288
+NIN=8 R=3 J=13 TOT=0 CAP=0 WMIN=6 NOK4=0 NOPRUNE=0 PARTS=1 PART=0 SAMPLE=1 leaves=48334 multisets=48334 orbitsum=8117760 with_model=48334 models=48334 choices=48334 codes=48334 flag_dfs=230456 flagprefix=46263 ok=48334 wpts_dfs=245460
+NIN=8 R=3 J=13 TOT=0 CAP=0 WMIN=6 NOK4=0 NOPRUNE=0 PARTS=1 PART=0 SAMPLE=1 leaves=508326 multisets=508326 orbitsum=85158864 with_model=48334 models=48334 K4=4842269 choices=4890603 codes=508326 ok=48334 wpts_dfs=16340949
+NIN=8 R=3 J=13 TOT=0 CAP=0 WMIN=6 NOK4=1 NOPRUNE=0 PARTS=1 PART=0 SAMPLE=1 leaves=508326 multisets=508326 orbitsum=85158864 with_model=508326 models=4890603 choices=4890603 codes=508326 ok=4890603 wpts_dfs=16340949
