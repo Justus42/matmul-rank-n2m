@@ -12750,3 +12750,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Gemergt:** #2205, Antigravitys Gegenlesung von Teil VI und VII: alle Punkte tragen, fast alle mit Präzisierung. Damit fällt h = 6 gegengelesen. In stand.yml gegengelesen.
 - **Neuer Auftrag:** `chatgpt-f2-x-drei-neun`. Teil VIII und der Inzidenzbericht werden später gebündelt gegengelesen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendfünfzigster Teil: Methodentransfer aus constantterm/gln
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-gln-methodentransfer.md` mit Prüferordner (Auftrag im Chat; nicht gegengelesen, nachgelaufen).
+  - Für N2M: endlicher Büschelpreis FQ und Rang-zwei-Struktursatz R2 über F₂. R2 ist als Literaturresultat älter, keine Neuheit beansprucht.
+  - Ein Matroid-Schnitt-Test für die Ω-Kreuzbasis: Alle 242 Formen aus Teil VIII bestehen, keine neue Streichung.
+  - Dazu Lean-Kandidaten. Teile zu CA und SIRS stehen mit im Bericht.
+  - Es wird kein fremder Code übernommen; Herkunft und Lizenz (Apache-2.0) sind im Bericht genannt.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendeinundfünfzigster Teil: Werkzeugtransfer und Folgeaufträge
+
+- **Gemergt:** #2208, Opus' Landkarte `opus-werkzeug-transfer.md` (nicht gegengelesen, Prüfer nachgelaufen).
+  - Bei m = 20 bleiben zwei Profile; fallen beide, folgt R₂(20) ≥ 99.
+  - Den übrigen θ ≥ 2-Tupeln bei m = 14 und der Randfamilie m = 9k + 2 fehlt derselbe Baustein, ein Normalenquotient für Ω-Referenzen.
+  - Für die Steigung zählt nur die Konstante β.
+  - Für andere Körper gibt es keinen Anknüpfungspunkt.
+- **Neue Aufträge:** `opus-omega-normalenquotient`, `opus-vh-frobenius`, `antigravity-m20-bildraum`. Dots Auftrag `chatgpt-f2-x-drei-neun` bleibt bestehen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

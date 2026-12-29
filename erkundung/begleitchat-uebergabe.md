@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1049.**, der nächste der **1050.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1051.**, der nächste der **1052.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -635,3 +635,5 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 29.12.2026: Dot Teil VII abgelegt (h = 6 fällt, Rest h = 5, n = 1; nicht gegengelesen); #2203 (Inzidenztest, 3 von 13 Zeilen offen) gemergt; Aufträge chatgpt-f2-x-drei-acht, antigravity-gegenlesung-x-drei-sechs-sieben. Inzidenzbericht später gebündelt gegenlesen.
 - 29.12.2026: Auftrag opus-werkzeug-transfer (Übertragbarkeit der neuen Werkzeuge, auch m > 20).
 - 29.12.2026: Dot Teil VIII abgelegt (k = 1, r = 2 ganz leer; 235 Formen im Fünferraum offen; nicht gegengelesen); #2205 (VI, VII gegengelesen, h = 6 fällt) gemergt; Auftrag chatgpt-f2-x-drei-neun. Offen zur gebündelten Gegenlesung: Teil VIII und opus-14-3-h6-codewort-inzidenz.
+- 29.12.2026: Dots gln-Methodentransfer abgelegt (FQ, R2, Matroid-Test; kein Ausschluss). #2208 (Opus werkzeug-transfer) liegt offen.
+- 29.12.2026: #2208 (Opus-Landkarte Werkzeugtransfer) gemergt; Aufträge opus-omega-normalenquotient, opus-vh-frobenius, antigravity-m20-bildraum. Dot arbeitet gerade für das CA-Projekt; chatgpt-f2-x-drei-neun wartet.
