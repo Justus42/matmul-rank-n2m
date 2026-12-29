@@ -1,0 +1,9 @@
+h=2 erschoepfend: rein erzeugte Raeume 1090 davon mit vollem N: 1044 {'n': 1044, 'ph_bad': 0, 'sub_bad': 0, 'sat': 708, 'fs_bad': 0, 'fs_fails_unsat': 0, 'wrong_ph': 385, 'wrong_fs': 385}
+h=3 erschoepfend bis dim U <= 5: True Raeume 225709 davon mit vollem N: 218302 {'n': 218302, 'ph_bad': 0, 'sub_bad': 0, 'sat': 103348, 'fs_bad': 0, 'fs_fails_unsat': 0, 'wrong_ph': 78064, 'wrong_fs': 39844}
+h=3 zufaellig (6000 Ziehungen): {'n': 5203, 'ph_bad': 0, 'sub_bad': 0, 'sat': 4067, 'fs_bad': 0, 'fs_fails_unsat': 30, 'wrong_ph': 2341, 'wrong_fs': 2087}
+h=4 zufaellig (6000 Ziehungen): {'n': 5142, 'ph_bad': 0, 'sub_bad': 0, 'sat': 3131, 'fs_bad': 0, 'fs_fails_unsat': 82, 'wrong_ph': 2055, 'wrong_fs': 1499}
+h=5 zufaellig (6000 Ziehungen): {'n': 5274, 'ph_bad': 0, 'sub_bad': 0, 'sat': 2244, 'fs_bad': 0, 'fs_fails_unsat': 189, 'wrong_ph': 1676, 'wrong_fs': 838}
+h=6 zufaellig (6000 Ziehungen): {'n': 5299, 'ph_bad': 0, 'sub_bad': 0, 'sat': 1644, 'fs_bad': 0, 'fs_fails_unsat': 363, 'wrong_ph': 1404, 'wrong_fs': 677}
+bewusst falsche Varianten verletzt in 130485 Faellen (muss > 0 sein)
+Gegenprobe ohne reine Erzeugung: u = 1 PH-Deckel = -1 (negativ, also Voraussetzung echt)
+ERGEBNIS: OK
