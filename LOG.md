@@ -12759,3 +12759,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Dazu Lean-Kandidaten. Teile zu CA und SIRS stehen mit im Bericht.
   - Es wird kein fremder Code übernommen; Herkunft und Lizenz (Apache-2.0) sind im Bericht genannt.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendeinundfünfzigster Teil: Werkzeugtransfer und Folgeaufträge
+
+- **Gemergt:** #2208, Opus' Landkarte `opus-werkzeug-transfer.md` (nicht gegengelesen, Prüfer nachgelaufen).
+  - Bei m = 20 bleiben zwei Profile; fallen beide, folgt R₂(20) ≥ 99.
+  - Den übrigen θ ≥ 2-Tupeln bei m = 14 und der Randfamilie m = 9k + 2 fehlt derselbe Baustein, ein Normalenquotient für Ω-Referenzen.
+  - Für die Steigung zählt nur die Konstante β.
+  - Für andere Körper gibt es keinen Anknüpfungspunkt.
+- **Neue Aufträge:** `opus-omega-normalenquotient`, `opus-vh-frobenius`, `antigravity-m20-bildraum`. Dots Auftrag `chatgpt-f2-x-drei-neun` bleibt bestehen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
