@@ -1,0 +1,19 @@
+# Lesestand: 7357a995e4c3de266314d3e8940e8262e01ab2fe
+# Git blob SHA-1 (nur lesender Abruf)
+0ebd11ae01f61b4da83b15c00ef6a8cc6017333b  erkundung/char2-allgemein/auftrag-chatgpt-f2-x-drei-vier.md
+1a8524227e2eccee69d4ada84838137261824d50  erkundung/char2-allgemein/chatgpt-f2-x-drei-satz.md
+c61280ce38ac4bf0914029ff40f7059103f31d20  erkundung/char2-allgemein/chatgpt-f2-x-drei-zwei.md
+4cba773ffffb205852900adff1b51f6c1a38efaf  erkundung/char2-allgemein/chatgpt-f2-x-drei-drei.md
+906176c6889d0bd05fb2430a8ea203d6ebf6ef4f  erkundung/char2-allgemein/antigravity-gegenlesung-x-drei.md
+700461630bbb917ebd39371a5c1b87792210ac94  erkundung/char2-allgemein/antigravity-gegenlesung-x-drei-zwei.md
+397c15be7286178bd017844851256a43fa52a187  erkundung/moonshots/3213-fanokern/gegenlesung-paarzahl.md
+3888d6a5a4c888219ad37dd73bb98dbc2e55588c  erkundung/moonshots/3213-fanokern/chatgpt-straffe-kette-13-3.md
+087a0dbe0025d6983487e91567134fbb4cc024aa  erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-drei.md
+9b4fc26c544a15d0176a7b86186fa601f250f634  erkundung/moonshots/3213-fanokern/fable-beweisarchitektur-m13.md
+cb46355ef3bb6edc9062b768434e5b5ed20c05e7  erkundung/moonshots/3213-fanokern/opus-gegenlesung-produktspann.md
+9945f9a2091dbd075a5f98a85d3ea8ddb381331a  erkundung/moonshots/3213-fanokern/chatgpt-13-3-pi-zwei-schluss.md
+bed4ea7fc4dd9292d689b8fe56b405f1ac509c51  erkundung/moonshots/claude/opus-satz-k-d-allgemein.md
+38f6ef2c4e29b061a46dd3800e64723568fb5c73  erkundung/moonshots/claude/opus-sechzehner-theta-karte.md
+3ceb4c8cbac251b9d7430938364465f2931978ae  erkundung/char2-allgemein/opus-14-3-theta.md
+6e0f488269da03bff6525a90e18a37061dd3533b  erkundung/char2-allgemein/chatgpt-14-3-h6.md
+e29df8508f56e2561e0243b191c054a6673e0e47  erkundung/char2-allgemein/chatgpt-14-3-h6-sechzehn.md

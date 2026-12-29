@@ -1,0 +1,7 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachläufe des Begleitchats, 29.12.2026 (POSIX sh, PYTHONSAFEPATH=1, aus / aufgerufen)
+
+chatgpt-f2-x-drei-vier/run.sh (Dot, Upload): Rückgabecode 0, 122 s, SHA256SUMS stimmen, "Rest 2: alle 9 Referenzvergleiche identisch; auch ohne N2R identisch."
+opus-14-3-h6-abgleich-x-drei/run.sh (#2195): Rückgabecode 0, 626 s, "ALL CHECKS PASSED" (Brent-Test auf der Auswahl wie im run.sh)
+#2194 (Antigravity-Gegenlesung): keine Rechnung.

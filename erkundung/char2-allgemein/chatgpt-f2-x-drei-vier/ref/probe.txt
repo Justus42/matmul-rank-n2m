@@ -1,0 +1,2 @@
+pair relaxation (11,7), normal rank 12
+four scalar directions, six slots per scalar ((1, 2, 3), (1, 4, 5), (7, 2, 5), (7, 4, 3)) rank 12 color dims [8, 8, 8]
