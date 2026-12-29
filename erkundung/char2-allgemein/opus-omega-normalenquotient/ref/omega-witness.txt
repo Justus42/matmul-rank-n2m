@@ -1,0 +1,4 @@
+witness P=1 c=0 d=(0, 0, 1, 0, 2, 1, 2) u=(19, 0, 8, 36): keys with a solution 13, output rank 6 of 6
+witness P=1 c=1 d=(0, 0, 1, 0, 2, 1, 2) u=(0, 19, 8, 36): keys with a solution 13, output rank 6 of 6
+witness P=1 c=2 d=(0, 0, 1, 0, 2, 1, 2) u=(0, 19, 8, 36): keys with a solution 15, output rank 6 of 6
+witness P=4 c=0 d=(0, 0, 0, 0, 2, 2, 2) u=(21, 0, 8, 34): keys with a solution 16, output rank 6 of 6
