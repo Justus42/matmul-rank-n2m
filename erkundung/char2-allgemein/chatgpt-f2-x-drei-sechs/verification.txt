@@ -1,0 +1,8 @@
+model: identisch
+pointbudget: identisch
+joint: identisch
+pureprice: identisch
+pointvp: identisch
+h5injective: identisch
+aggregate: identisch
+Alle Referenzen identisch.

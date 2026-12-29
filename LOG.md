@@ -12711,3 +12711,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Gemergt:** #2197, Opus' Gegenlesung der Normalenquotienten: alle Punkte tragen, teils mit Präzisierung. In stand.yml gegengelesen. Fall I hängt noch an Lemma K.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-sechs`, `opus-gegenlesung-x-drei-fuenf`, `antigravity-gegenlesung-lemma-k`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendsechsundvierzigster Teil: x.3 Teil VI, drei Gegenlesungen
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-x-drei-sechs.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Neue Sätze: Hüllenpreis PH und NKern.
+  - Im H6-Zweig gilt h ∈ {5, 6}. Bei h = 6 muss der Summenschnitt a groß sein.
+  - Bei h = 5 gibt es bedingte Normalformen; k₂ = 0 bleibt offen. Das Gesamtziel ist nicht entschieden.
+- **Gemergt** (alle Punkte tragen, teils mit Präzisierung):
+  - #2199: Antigravitys Gegenlesung von Teil IV;
+  - #2200: Opus' Gegenlesung von Teil V und dem Defektkern-Bericht;
+  - #2201: Antigravitys Gegenlesung von Lemma K. Die Fall-I-Zeilen haben damit keine offene Fremdlücke mehr.
+  - In stand.yml sind die drei Einträge gegengelesen.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-sieben`, `opus-14-3-h6-codewort-inzidenz`. Teil VI wird mit Teil VII gemeinsam gegengelesen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

@@ -1,0 +1,20 @@
+Repository: https://github.com/Justus42/matmul-rank-n2m
+Main-Eingang: cebf5572227c1b715e5573611b2efee00aa05411 (erster Elter ecd8f453e0fe3c0d22ad4b6adddc90cfa220a0ab ohne Auftrag)
+Git blobs:
+4f7f90f8f3afd4f903ddf449de179c2a21ed4cad erkundung/char2-allgemein/auftrag-chatgpt-f2-x-drei-sechs.md
+1a8524227e2eccee69d4ada84838137261824d50 erkundung/char2-allgemein/chatgpt-f2-x-drei-satz.md
+39f53a2b1b4e7b7d2558c538fdda54080ede7e51 erkundung/char2-allgemein/chatgpt-f2-x-drei-vier.md
+3d5fb5833c52ec3e1bfa792fca412a4a469ec257 erkundung/char2-allgemein/chatgpt-f2-x-drei-fuenf.md
+5518c05b8bbf583568a05664d1b77a9f5633b35c erkundung/char2-allgemein/chatgpt-f2-dualer-defektkern.md
+78b03187206ce601768a3f69ca03c28cc5afa762 erkundung/char2-allgemein/opus-gegenlesung-normalen-relationspreis.md
+3c8a0803c1b99a565020a940ed6468eee37d70aa erkundung/char2-allgemein/opus-14-3-h6-nichtbinaer.md
+1b0a94ab94bf80da47de492a8aa4bff6d0734ec3 erkundung/char2-allgemein/opus-14-3-h6-u-null-rest.md
+3d8029f2a38bb9fa89012c3a01cd14720c5ae1c2 erkundung/char2-allgemein/opus-14-3-h6-rho-eins-rest.md
+3d0ec5f7a971422fc0cc8bf955c90eba0dfa732a erkundung/char2-allgemein/opus-14-3-h6-u-null-gesaettigt-b.md
+9e80e00212b52139aa4e7b9d0aae9c71ab29b36d erkundung/char2-allgemein/opus-14-3-h6-abgleich-x-drei.md
+ab73c94735d885fd7995388948499584963dcd96 erkundung/a10-a12/fable-beweisarchitektur.md
+bed4ea7fc4dd9292d689b8fe56b405f1ac509c51 erkundung/moonshots/claude/opus-satz-k-d-allgemein.md
+f46544e7f0847c77a0e5373b084cbabdb8a82a88 erkundung/moonshots/claude/opus-theta-zwei-allgemein.md
+0d57b223a8528fe9146bb4190796b0531ae7f310 erkundung/char2-allgemein/chatgpt-f2-dualer-defektkern/pappus79.json
+79er lokale Git-Blob-ID: 0d57b223a8528fe9146bb4190796b0531ae7f310
+3209b2868789abd643edd911ca5f0dbaed88a3250af3386f419265cb99b70093  pappus79.json
