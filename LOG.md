@@ -12735,3 +12735,8 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Gemergt:** #2203, Opus' Codewort-Inzidenztest: 10 der 13 Zeilen mit k = 1, r = 2 fallen, drei bleiben (t = 2, e = 0). Prüfer nachgelaufen.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-acht`, `antigravity-gegenlesung-x-drei-sechs-sieben`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendachtundvierzigster Teil: Auftrag Werkzeugtransfer
+
+- **Neuer Auftrag** (auf Justus' Wunsch): `opus-werkzeug-transfer`. Opus prüft, wo sich die neuen x.3-Werkzeuge sonst anwenden lassen: Steigung und große m (auch m > 20), m = 15 bis 20, die übrigen θ ≥ 2-Tupel bei m = 14, andere Formate und Lean. Er liefert eine Rangtafel und höchstens zwei Pilotrechnungen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
