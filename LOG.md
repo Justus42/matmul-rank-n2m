@@ -12683,3 +12683,22 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2192, Opus fall-zwei: Lemma P, Lemma Z₂; offen 82 Zeilen. Prüfer nachgelaufen.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-vier` (Rest 2), `antigravity-gegenlesung-x-drei-drei`, `opus-14-3-h6-abgleich-x-drei`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausenddreiundvierzigster Teil: x.3 Teil IV, Teil III gegengelesen, H6-Rest bei θ = 2
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-x-drei-vier.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Rest 2 ist bei m = 13 leer, bei m = 14 leer relativ zu den Sätzen F, G, H aus h6-sechzehn, bei m = 15 offen.
+  - Neue Werkzeuge: Paletten mit QK, Dreifarb-Normalentest N(11,7,8), O_f. Ohne N2R bytegleich.
+- **Gemergt:**
+  - #2194, Antigravitys Gegenlesung von Dots Teil III: alle Punkte tragen, teils mit Präzisierung. In stand.yml gegengelesen; Rest 1 ist damit leer.
+  - #2195, Opus abgleich-x-drei: Alle offenen H6-Zeilen liegen bei θ = 2. Die vollständige Brent-Prüfung ist nicht machbar. Prüfer nachgelaufen.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-fuenf` (θ ≥ 2, Vorrang m = 14), `opus-gegenlesung-x-drei-vier`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendvierundvierzigster Teil: Normalenquotienten, Fall I von H6
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-normalen-relationspreis.md` mit Prüferordner (Auftrag im Chat; nicht gegengelesen, nachgelaufen).
+  - Neue Werkzeuge: Normalenquotienten (Sätze N, C, C0, N6, NL, N0, SLOT) und Satz BM.
+  - Die vier Fall-I-Zeilen von 14.3, H6, u = 0, ρ′ = 1 fallen für alle Modelle, relativ zu Opus' Modellgleichungen. Offen bleiben 78 Fall-II-Zeilen.
+- **Aufträge geändert:** `chatgpt-f2-x-drei-fuenf` nimmt den Bericht und die Fall-II-Zeilen als Prüfstein auf. Die Gegenlesung von Teil IV geht an Antigravity (`antigravity-gegenlesung-x-drei-vier`) statt an Opus. Neu: `opus-gegenlesung-normalen-relationspreis`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

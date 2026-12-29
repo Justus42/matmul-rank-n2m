@@ -1,0 +1,3 @@
+counterprobe arbitrary core: sum=7 relation (15, 60, 117) Xdim 4 rights [85, 0, 106, 0] keys 8 output rank 6 core=3
+counterprobe low inactive model: actual old conditions, dimensions [0, 1, 0, 0, 1, 1, 0] normal-only surviving signatures 81 with pure zero 0 example ((1, 1, 0, 0, 1, 2, 1), 6, 3, 4, 2, 2)
+sparse minor 1002 comparisons 998 positive; diagonal sharpness j=1..7

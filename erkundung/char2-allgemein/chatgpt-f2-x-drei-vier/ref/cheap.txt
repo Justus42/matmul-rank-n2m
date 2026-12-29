@@ -1,0 +1,1 @@
+cheap K=2 (point count, point span) [((3, 2), 336), ((3, 3), 4032)]

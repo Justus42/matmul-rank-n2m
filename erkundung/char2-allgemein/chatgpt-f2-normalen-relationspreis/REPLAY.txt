@@ -1,0 +1,13 @@
+absolute: identisch
+universal: identisch
+core2: identisch
+plane: identisch
+pure: identisch
+pure-independent: identisch
+external-independent: identisch
+models: identisch
+probes: identisch
+m15code: identisch
+m15lift: identisch
+Alle 11 Referenzvergleiche identisch.
+WALL_SECONDS=143

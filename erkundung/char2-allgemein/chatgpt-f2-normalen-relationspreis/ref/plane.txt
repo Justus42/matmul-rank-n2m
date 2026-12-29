@@ -1,0 +1,4 @@
+equal True [(5, 144, 0), (6, 90, 0), (7, 36, 0), (8, 9, 0)]
+equal False [(5, 270, 0), (6, 153, 0), (7, 54, 0), (8, 9, 0)]
+core None plane True stats {'block': 134844, 'iterations': 269688, 'leaves': 134844, 'nodes': 487839}
+witness []

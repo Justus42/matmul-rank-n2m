@@ -1,0 +1,4 @@
+inner 0 6 (1, 0, 0) None
+inner 1 7 (384, 0, 0) None
+inner 2 8 (884736, 0, 0) None
+negative control no transverse independence: 0 vs None

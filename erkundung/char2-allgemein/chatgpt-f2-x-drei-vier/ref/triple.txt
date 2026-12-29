@@ -1,0 +1,1 @@
+triple 730541 reps 91 covered 730541 hits 0 bcand 15168 nodes 87689343 1581097760
