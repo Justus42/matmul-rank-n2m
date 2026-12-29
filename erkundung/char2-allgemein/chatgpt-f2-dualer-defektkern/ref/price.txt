@@ -1,0 +1,6 @@
+d 0 spaces 1 skew_kernel_hist [(0, 1)]
+d 1 spaces 63 skew_kernel_hist [(0, 63)]
+d 2 spaces 2116 skew_kernel_hist [(0, 2032), (1, 84)]
+d 3 spaces 48454 skew_kernel_hist [(0, 42344), (1, 5334), (2, 776)]
+d4 example (256, 128, 2, 1) rank 7 skew 3
+sharp projection 30 rank 19 pathrank 10

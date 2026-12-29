@@ -1,0 +1,5 @@
+affine 0 right rank 3 tensor rank 6
+affine 8 right rank 4 tensor rank 6
+r2 six relaxed (6, 5, 6, (0, 0, 0, 0, 1, 0, 1), 5)
+r1 false K4 (10, 11, 8, (0, 0, 0, 0, 0, 0, 0), 13)
+incidence inverse 2187 integer tuples

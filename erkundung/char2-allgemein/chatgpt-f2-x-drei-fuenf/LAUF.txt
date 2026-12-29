@@ -1,0 +1,33 @@
+Finaler Aufruf: PYTHONSAFEPATH=1 taskset -c 0,1 sh run.sh
+OK counter-k4.txt
+OK counter-normal.txt
+OK fano-r1.txt
+OK fano-r2-6.txt
+OK fano-r2-7.txt
+OK fano-r2-8.txt
+OK fano-r2-9.txt
+OK independent.txt
+OK masks.txt
+OK normal-cap10.txt
+OK normal-cap11.txt
+OK normal-cap12.txt
+OK normal-cap13.txt
+OK normal-cap14.txt
+OK normal-cap15.txt
+OK normal-cap5.txt
+OK normal-cap9.txt
+OK r1-cap10.txt
+OK r1-k1.txt
+OK r2-eight-t1.txt
+OK r2-eight-t2.txt
+OK r2-nine-t1.txt
+OK r2-seven-eq.txt
+OK r2-seven-loss4.txt
+OK r2-seven-t1.txt
+OK r2-six.txt
+Alle Referenzen identisch.
+
+real	2m25.614s
+user	2m24.246s
+sys	0m1.129s
+code=0

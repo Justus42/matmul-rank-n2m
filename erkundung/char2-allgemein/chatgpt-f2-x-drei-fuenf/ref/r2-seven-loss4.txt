@@ -1,0 +1,3 @@
+W 15 cap 7 K4 1 nodes 3860 loss_limit 4 missingrank 2 totalbudget -1 full 1048 mtries 0 mfit 0 mstrong 0 eqsig 0 eqtries 0 eqpass 0
+cost 5 total 96 pass 0
+cost 6 total 128 pass 0
