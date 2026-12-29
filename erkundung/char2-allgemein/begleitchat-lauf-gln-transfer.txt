@@ -1,0 +1,7 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 29.12.2026 (POSIX sh, PYTHONSAFEPATH=1, aus / aufgerufen; Bash im Container)
+
+chatgpt-gln-methodentransfer/run.sh (Dot, Upload): Rückgabecode 0, 3 s, SHA256SUMS stimmen, "All 3 reference outputs identical."
+Keine fremden Lean-Dateien im ZIP. pappus79.json bytegleich mit chatgpt-guan-transfer/pappus79.json; slot.txt bytegleich mit chatgpt-f2-x-drei-acht/ref/slot.txt; core.py, duals.py, ledger.py, slot.py bytegleich mit den Dateien in chatgpt-f2-x-drei-acht/.
+Der Bericht heißt im Upload GLN_METHODENTRANSFER_DOT.md und liegt hier als chatgpt-gln-methodentransfer.md.
