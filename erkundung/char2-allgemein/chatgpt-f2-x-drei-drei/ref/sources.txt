@@ -1,0 +1,7 @@
+Repo https://github.com/Justus42/matmul-rank-n2m
+main 77119dce48eefe897c88b824426e57f175702ef5 (Merge #2190; first-parent added assignment)
+erkundung/char2-allgemein/auftrag-chatgpt-f2-x-drei-drei.md 5a39296bc805071a435337090c6d500dd3b78ae3
+erkundung/char2-allgemein/chatgpt-f2-x-drei-satz.md 1a8524227e2eccee69d4ada84838137261824d50
+erkundung/char2-allgemein/antigravity-gegenlesung-x-drei.md 906176c6889d0bd05fb2430a8ea203d6ebf6ef4f
+erkundung/char2-allgemein/chatgpt-f2-x-drei-zwei.md c61280ce38ac4bf0914029ff40f7059103f31d20
+erkundung/moonshots/3213-fanokern/gegenlesung-paarzahl.md §3.4

@@ -1,0 +1,30 @@
+pure affine 1 []
+counterprobe remove f1 (0, 0, 1, 1, (1, 1, 1, 0, 0, 0, 0), 1)
+pure affine 2 []
+pure affine 3 [((5, 3), 1176), ((6, 3), 168)]
+pure affine 4 [((5, 3), 17640), ((6, 3), 2520), ((6, 4), 20160)]
+inner cycle direct [(0, 2), (16, 2)]
+counterprobe inner nondirect 4 256 1 261 A not in the full Q slot
+outer translation 1 2 representative sums [1, 2]
+outer translation 1 3 representative sums [1, 3]
+outer translation 2 3 representative sums [2, 3]
+period triple arrays 490 490 [(3, 3752), (4, 210)]
+period plane quotient [((3, 3), 7), ((4, 3), 7), ((7, 6), 42)]
+counterprobe drop quotient normal rank 7 instead of 9
+big core 4 0 U overlap 2 alpha+kernel upper 16
+big core 4 1 U overlap 1 alpha+kernel upper 16
+big core 4 2 U overlap 0 alpha+kernel upper 16
+big core 5 0 U overlap 1 alpha+kernel upper 13
+big core 5 1 U overlap 0 alpha+kernel upper 13
+big beta-nine shortcut 0 total 14
+big beta-nine shortcut 1 total 14
+big beta-nine shortcut 2 total 14
+small mixed 14 9 0 2 12 3 15
+small mixed 15 10 0 2 13 3 16
+small mixed 15 9 0 3 13 3 16
+small mixed 15 9 1 2 12 4 16
+triple equal m14 10 0 2 13 2 15
+triple equal m14 11 1 1 11 3 14
+triple equal cheap price 10 9 8
+triple equal cheap price 11 9 7
+triple equal cheap price 10 10 7

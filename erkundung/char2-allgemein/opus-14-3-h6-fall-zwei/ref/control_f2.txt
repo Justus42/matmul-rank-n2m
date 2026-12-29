@@ -1,0 +1,2 @@
+dim K = 2 relations with s1: [1, 0, 0] evaluate: K4
+relations without s1 (falsified): [0, 0, 0]
