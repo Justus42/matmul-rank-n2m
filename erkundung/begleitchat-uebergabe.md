@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1046.**, der nächste der **1047.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1047.**, der nächste der **1048.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -632,3 +632,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 29.12.2026: Dots Normalenquotienten-Bericht abgelegt (Fall I von H6 fällt, 78 Fall-II-Zeilen offen); Gegenlesung Teil IV an Antigravity, Gegenlesung des Normalen-Berichts an Opus.
 - 29.12.2026: Dot Teil V und Defektkern-Bericht abgelegt (H6 r = 1 leer, weitere r = 2/3-Ausschlüsse); #2197 (Normalenquotienten gegengelesen, Lemma K offen) gemergt; Aufträge chatgpt-f2-x-drei-sechs, opus-gegenlesung-x-drei-fuenf, antigravity-gegenlesung-lemma-k. Antigravitys Gegenlesung von Teil IV steht noch aus.
 - 29.12.2026: Dot Teil VI abgelegt (h ∈ {5, 6}, Rest nach a, k₂, h; nicht gegengelesen, wird mit VII gebündelt); #2199 (IV), #2200 (V, Defektkern), #2201 (Lemma K) gegengelesen und gemergt; Aufträge chatgpt-f2-x-drei-sieben, opus-14-3-h6-codewort-inzidenz.
+- 29.12.2026: Dot Teil VII abgelegt (h = 6 fällt, Rest h = 5, n = 1; nicht gegengelesen); #2203 (Inzidenztest, 3 von 13 Zeilen offen) gemergt; Aufträge chatgpt-f2-x-drei-acht, antigravity-gegenlesung-x-drei-sechs-sieben. Inzidenzbericht später gebündelt gegenlesen.
