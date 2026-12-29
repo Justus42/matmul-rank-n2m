@@ -1,0 +1,22 @@
+W=3 N=12 relmin=7 budget=1000 total=12 part=0/1 assignments=29821 orbits=1487 searched=1487 nodes=19458899 leaves=3818 maxrel=7 survivors=3818
+H total=11 cap=10 count=314
+H total=12 cap=10 count=2372
+H total=12 cap=11 count=280
+H total=12 cap=12 count=852
+scalarpass=1342
+S total=11 cap=10 count=42
+S total=12 cap=10 count=744
+S total=12 cap=12 count=556
+L total=11 cap=10 loss=11 count=4
+L total=11 cap=10 loss=12 count=32
+L total=11 cap=10 loss=13 count=6
+L total=12 cap=10 loss=11 count=16
+L total=12 cap=10 loss=12 count=200
+L total=12 cap=10 loss=13 count=312
+L total=12 cap=10 loss=14 count=120
+L total=12 cap=10 loss=16 count=96
+L total=12 cap=12 loss=10 count=8
+L total=12 cap=12 loss=11 count=48
+L total=12 cap=12 loss=12 count=92
+L total=12 cap=12 loss=13 count=288
+L total=12 cap=12 loss=14 count=120

@@ -1,0 +1,9 @@
+W=15 N=7 relmin=7 budget=1000 total=6 part=0/1 assignments=64 orbits=11 searched=11 nodes=813 leaves=56 maxrel=7 survivors=56
+H total=5 cap=6 count=24
+H total=6 cap=6 count=32
+scalarpass=56
+S total=5 cap=6 count=24
+S total=6 cap=6 count=32
+L total=5 cap=6 loss=5 count=24
+L total=6 cap=6 loss=3 count=8
+L total=6 cap=6 loss=5 count=24

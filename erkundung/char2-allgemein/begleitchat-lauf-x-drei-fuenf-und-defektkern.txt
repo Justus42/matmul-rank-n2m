@@ -1,0 +1,8 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachläufe des Begleitchats, 29.12.2026 (POSIX sh, PYTHONSAFEPATH=1, taskset -c 0,1, aus / aufgerufen; Bash im Container)
+
+chatgpt-f2-x-drei-fuenf/run.sh (Dot, Upload): Rückgabecode 0, 103 s, SHA256SUMS stimmen, "Alle Referenzen identisch." (26 Dateien)
+chatgpt-f2-dualer-defektkern/run.sh (Dot, Upload): Rückgabecode 0, 13 s, SHA256SUMS stimmen, "Alle Referenzvergleiche identisch."
+Die Faktordaten im Defektkern-Ordner sind bytegleich mit pappus79.json (chatgpt-guan-transfer), den beiden Bausteinen unter katalog-export/bausteine und den beiden HK71-Dateien unter verfahren/.
+#2197 (Opus-Gegenlesung): keine eigene Rechnung des Begleitchats.

@@ -12702,3 +12702,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Die vier Fall-I-Zeilen von 14.3, H6, u = 0, ρ′ = 1 fallen für alle Modelle, relativ zu Opus' Modellgleichungen. Offen bleiben 78 Fall-II-Zeilen.
 - **Aufträge geändert:** `chatgpt-f2-x-drei-fuenf` nimmt den Bericht und die Fall-II-Zeilen als Prüfstein auf. Die Gegenlesung von Teil IV geht an Antigravity (`antigravity-gegenlesung-x-drei-vier`) statt an Opus. Neu: `opus-gegenlesung-normalen-relationspreis`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendfünfundvierzigster Teil: x.3 Teil V, dualer Defektkern, Normalenquotienten gegengelesen
+
+- **Abgelegt** (Dot, nicht gegengelesen, nachgelaufen):
+  - `chatgpt-f2-x-drei-fuenf.md`: In H6 fällt Fall II r = 1 ganz; bei r = 2 fallen κ ≤ 6 sowie κ = 7, 8 mit t = 1; r = 3 bekommt untere Schranken; dazu NK, MPreis und ZK. θ ≥ 2 ist nicht leer.
+  - `chatgpt-f2-dualer-defektkern.md` (Auftrag im Chat): DK, exakter Verklebungspreis VP, SP19. Die direkte Produktabspaltung trägt am 79er nicht. Pilot: in H6 bei k₂ = 2 fallen alle r = 3.
+- **Gemergt:** #2197, Opus' Gegenlesung der Normalenquotienten: alle Punkte tragen, teils mit Präzisierung. In stand.yml gegengelesen. Fall I hängt noch an Lemma K.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-sechs`, `opus-gegenlesung-x-drei-fuenf`, `antigravity-gegenlesung-lemma-k`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

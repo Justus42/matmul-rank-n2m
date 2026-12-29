@@ -1,0 +1,14 @@
+PYTHONSAFEPATH=1 taskset -c 0,1 sh run.sh
+catalogue.txt: identisch
+jointcore.txt: identisch
+lift.txt: identisch
+pointjoin.txt: identisch
+prepare.txt: identisch
+price.txt: identisch
+shapes.txt: identisch
+verify.txt: identisch
+Alle Referenzvergleiche identisch.
+Rückgabecode 0
+real 0m16.636s
+user 0m15.815s
+sys 0m0.798s
