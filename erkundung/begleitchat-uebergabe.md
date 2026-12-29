@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1041.**, der nächste der **1042.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1042.**, der nächste der **1043.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -627,3 +627,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - **28.12., 18:45:** Dot x-drei-satz (X3-T, einheitlich) und Guan-Transfer abgelegt; #2183, #2184 gemergt. Neu: Dot x-drei-zwei, Opus h6-r-alpha (mit Reparatur stage_bc13.py), Antigravity-Gegenlesung von X3-T. Bai-Pilot: nur der Prüfer liegt im Guan-Ordner, Bericht fehlt.
 - **28.12., 19:30:** Astra-Moonshot `astra-verdrehung` ((V-h) über verdrehte Transporter bei h* ≤ 1) abgelegt; ergänzt Dots x.3-Satz (h* ≥ 2).
 - **28.12., 20:15:** Dot x-drei-zwei abgelegt; #2186 (X3 gegengelesen), #2188 (Astra verdrehung), #2189 (Opus r-alpha) gemergt. Neu: Dot x-drei-drei, Opus h6-fall-zwei, Antigravity-Gegenlesung von x-drei-zwei und astra-verdrehung. Astra vorerst ohne Folgeauftrag, bis die Gegenlesung zurück ist.
+- 29.12.2026: Dot Teil III abgelegt (Rest 1 leer nach §7, nicht gegengelesen); #2191 (Teil II und Verdrehung gegengelesen) und #2192 gemergt; Aufträge chatgpt-f2-x-drei-vier, antigravity-gegenlesung-x-drei-drei, opus-14-3-h6-abgleich-x-drei.

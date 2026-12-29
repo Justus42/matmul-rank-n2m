@@ -12671,3 +12671,15 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2189, Opus r-alpha: Die Reparatur von `stage_bc13.py` ändert kein Ergebnis; r = 0 ist geschlossen, offen sind 86 Zeilen. Prüfer nachgelaufen.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-drei`, `opus-14-3-h6-fall-zwei`, `antigravity-gegenlesung-x-drei-zwei` (bündelt Dot Teil II und Astra).
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendzweiundvierzigster Teil: x.3 Teil III, Teil II gegengelesen, H6 Fall II
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-x-drei-drei.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Neuer Normalen-Relationspreis N2R schließt den großen billigen Kernanteil.
+  - Innerer Zyklus und Jout schließen die kleinen Mischränder; die reine Affinrelation schließt den Gleichpunktfall.
+  - Nach §7 ist Rest 1 leer (θ = 1, (u, d_Ω, q) = (0, 0, 1) in Paarbasis, 13 ≤ m ≤ 15), relativ zu Teil I bis III. Offen: Rest 2 und θ ≥ 2.
+- **Gemergt:**
+  - #2191, Antigravitys Gegenlesung von Dots Teil II und Astras Verdrehung: alle Punkte tragen, teils mit Präzisierung. Beide Einträge in stand.yml gegengelesen.
+  - #2192, Opus fall-zwei: Lemma P, Lemma Z₂; offen 82 Zeilen. Prüfer nachgelaufen.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-vier` (Rest 2), `antigravity-gegenlesung-x-drei-drei`, `opus-14-3-h6-abgleich-x-drei`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
