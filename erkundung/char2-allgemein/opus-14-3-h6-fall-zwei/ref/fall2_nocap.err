@@ -1,0 +1,6 @@
+NIN=12 J=13 TOT=12 CAP=12 m=9 supports=1 P1=1454320 candidates=139627 completions=2108 nocolour=186 wpts=1466368
+total P1=1454320 candidates=139627 completions=2108 nocolour=186 wpts=1466368
+NIN=12 J=13 TOT=12 CAP=12 m=10 supports=4 P1=1136835 candidates=124361 completions=1716 nocolour=374 wpts=1145643
+NIN=12 J=13 TOT=12 CAP=12 m=11 supports=21 P1=243089 candidates=33790 completions=376 nocolour=293 wpts=245105
+NIN=12 J=13 TOT=12 CAP=12 m=12 supports=90 needneg=3 nocolour=87
+total P1=1379924 candidates=158151 completions=2092 needneg=3 nocolour=754 wpts=1390748

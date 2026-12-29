@@ -1,0 +1,4 @@
+NIN=6 R=3 J=9 TOT=0 CAP=4 MODE=plain TRIALS=300 models=0 K4=13 points=287 rdim=338 wpts=481
+NIN=6 R=3 J=9 TOT=0 CAP=4 MODE=plain TRIALS=300 models=13 ok=13 points=287 rdim=338 wpts=481
+NIN=7 R=3 J=11 TOT=0 CAP=2 MODE=plain TRIALS=300 models=0 K4=158 points=249 rdim=2136 wpts=4234
+NIN=7 R=3 J=11 TOT=0 CAP=2 MODE=plain TRIALS=300 models=51 ok=51 points=249 rdim=2000 wpts=3513
