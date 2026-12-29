@@ -1,0 +1,4 @@
+# support wmin=9 wmax=11 costmax=9 K4=1 lines=1 group=GL3
+setreps 2925 leaves 1226 passK4 0 classes 0 orbitsum 0 weighted 0
+# support wmin=9 wmax=11 costmax=11 K4=1 lines=0 group=GL3
+setreps 7569 leaves 190539 passK4 1554 classes 132 orbitsum 17808 weighted 17808

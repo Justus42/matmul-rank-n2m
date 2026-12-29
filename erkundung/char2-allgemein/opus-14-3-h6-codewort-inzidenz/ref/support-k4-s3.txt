@@ -1,0 +1,28 @@
+# support wmin=9 wmax=11 costmax=11 K4=1 lines=1 group=GL3xS3
+setreps 1420 leaves 4117 passK4 463 classes 26 orbitsum 17808 weighted 17808
+C w=9 n=3,4,3 cost=10 lines=6 orbit=168 types=54,56,57,64,65,67,74,75,76
+C w=10 n=3,4,3 cost=10 lines=6 orbit=1008 types=54,56,57,64,65,67,74,75,76,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=1008 types=54,56,57,64,65,67,74,75,76,76,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=504 types=54,56,57,64,65,67,74,75,75,76,76
+C w=10 n=3,4,3 cost=10 lines=6 orbit=504 types=54,56,57,64,65,67,74,74,75,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=1008 types=54,56,57,64,65,67,74,74,75,76,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=504 types=54,56,57,64,65,67,74,74,74,75,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=504 types=54,56,57,64,65,67,67,74,75,76,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=1008 types=54,56,57,64,65,67,67,74,75,75,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=1008 types=54,56,57,64,65,67,67,74,74,75,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=504 types=54,56,57,64,65,65,67,74,75,75,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=1008 types=54,56,57,64,65,65,67,74,74,75,76
+C w=11 n=3,4,3 cost=10 lines=6 orbit=504 types=54,56,57,64,64,65,67,74,74,75,76
+C w=10 n=4,4,3 cost=11 lines=6 orbit=504 types=46,47,54,57,64,65,67,74,75,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=1008 types=46,47,54,57,64,65,67,74,75,76,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=1008 types=46,47,54,57,64,65,67,74,75,75,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=1008 types=46,47,54,57,64,65,67,74,74,75,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=1008 types=46,47,54,57,64,65,65,67,74,75,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=504 types=46,47,54,57,64,64,65,67,74,75,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=504 types=46,47,54,56,57,65,65,67,74,75,76
+C w=10 n=4,4,3 cost=11 lines=6 orbit=252 types=46,47,54,56,57,64,65,74,75,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=504 types=46,47,54,56,57,64,65,74,75,76,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=1008 types=46,47,54,56,57,64,65,74,75,75,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=504 types=46,47,54,56,57,64,65,74,74,75,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=252 types=46,47,54,56,57,64,65,67,74,75,76
+C w=11 n=4,4,3 cost=11 lines=6 orbit=504 types=46,47,54,56,57,64,65,67,74,75,75
