@@ -1,0 +1,21 @@
+h5prepare: identisch
+h5-input: identisch
+pencil: identisch
+model: identisch
+pointbudget: identisch
+h5injective: identisch
+slot: identisch
+audit: identisch
+ownership: identisch
+orbits: identisch
+normnew: identisch
+normold: identisch
+normzero: identisch
+support-own: identisch
+support-nok4: identisch
+support-noc3: identisch
+graph: identisch
+spalten2: identisch
+pilot: identisch
+pointlift: identisch
+Alle Referenzen identisch.

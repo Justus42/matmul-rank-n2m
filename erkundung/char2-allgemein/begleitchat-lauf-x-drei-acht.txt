@@ -1,0 +1,7 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 29.12.2026 (POSIX sh, PYTHONSAFEPATH=1, taskset -c 0,1, aus / aufgerufen; Bash im Container)
+
+chatgpt-f2-x-drei-acht/run.sh (Dot, Upload): Rückgabecode 0, 326 s, SHA256SUMS stimmen, "Alle Referenzen identisch."
+pappus79.json ist bytegleich mit chatgpt-guan-transfer/pappus79.json; opussupport.txt ist bytegleich mit opus-14-3-h6-codewort-inzidenz/ref/support-k4.txt. Der Bericht lag bytegleich im ZIP und steht nur einmal neben dem Ordner.
+#2205 (Gegenlesung): keine eigene Rechnung des Begleitchats.

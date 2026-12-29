@@ -12740,3 +12740,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 
 - **Neuer Auftrag** (auf Justus' Wunsch): `opus-werkzeug-transfer`. Opus prüft, wo sich die neuen x.3-Werkzeuge sonst anwenden lassen: Steigung und große m (auch m > 20), m = 15 bis 20, die übrigen θ ≥ 2-Tupel bei m = 14, andere Formate und Lean. Er liefert eine Rangtafel und höchstens zwei Pilotrechnungen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendneunundvierzigster Teil: x.3 Teil VIII, Teile VI und VII gegengelesen
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-x-drei-acht.md` mit Prüferordner (nicht gegengelesen, nachgelaufen).
+  - Neue Werkzeuge: LQ8, CQ8, E8 und das Graphlemma G8.
+  - G8 mit SP schließt die drei Restzeilen des Inzidenzberichts, also den ganzen Fall II mit k = 1, r = 2.
+  - Im Fünferraum bleiben 235 markierte Formen.
+- **Gemergt:** #2205, Antigravitys Gegenlesung von Teil VI und VII: alle Punkte tragen, fast alle mit Präzisierung. Damit fällt h = 6 gegengelesen. In stand.yml gegengelesen.
+- **Neuer Auftrag:** `chatgpt-f2-x-drei-neun`. Teil VIII und der Inzidenzbericht werden später gebündelt gegengelesen.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

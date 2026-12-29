@@ -1,0 +1,3 @@
+ROW 10 11 Tot 10 [('codes', 264), ('supports', 18)] witness None
+ROW 11 12 Tot 11 [('codes', 50544), ('supports', 132)] witness None
+ROW 11 13 Tot 10 [('codes', 5982), ('supports', 78)] witness None
