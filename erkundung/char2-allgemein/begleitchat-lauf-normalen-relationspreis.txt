@@ -1,0 +1,7 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+Nachlauf des Begleitchats, 29.12.2026 (POSIX sh, PYTHONSAFEPATH=1, aus / aufgerufen)
+
+chatgpt-f2-normalen-relationspreis/run.sh (Dot, Upload): Rückgabecode 0, 135 s, "Alle 11 Referenzvergleiche identisch." SHA256SUMS stimmen.
+Die vier Dateien unter input/ sind Opus' Stichproben aus opus-14-3-h6-fall-zwei/ref/; sie unterscheiden sich nur durch eine zusätzliche Leerzeile am Ende.
+Der Bericht lag bytegleich im ZIP und steht nur einmal neben dem Ordner.

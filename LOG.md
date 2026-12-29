@@ -12694,3 +12694,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2195, Opus abgleich-x-drei: Alle offenen H6-Zeilen liegen bei θ = 2. Die vollständige Brent-Prüfung ist nicht machbar. Prüfer nachgelaufen.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-fuenf` (θ ≥ 2, Vorrang m = 14), `opus-gegenlesung-x-drei-vier`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 29.12.2026 · Erkundung außerhalb der Stufen, tausendvierundvierzigster Teil: Normalenquotienten, Fall I von H6
+
+- **Abgelegt:** Dot, `erkundung/char2-allgemein/chatgpt-f2-normalen-relationspreis.md` mit Prüferordner (Auftrag im Chat; nicht gegengelesen, nachgelaufen).
+  - Neue Werkzeuge: Normalenquotienten (Sätze N, C, C0, N6, NL, N0, SLOT) und Satz BM.
+  - Die vier Fall-I-Zeilen von 14.3, H6, u = 0, ρ′ = 1 fallen für alle Modelle, relativ zu Opus' Modellgleichungen. Offen bleiben 78 Fall-II-Zeilen.
+- **Aufträge geändert:** `chatgpt-f2-x-drei-fuenf` nimmt den Bericht und die Fall-II-Zeilen als Prüfstein auf. Die Gegenlesung von Teil IV geht an Antigravity (`antigravity-gegenlesung-x-drei-vier`) statt an Opus. Neu: `opus-gegenlesung-normalen-relationspreis`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

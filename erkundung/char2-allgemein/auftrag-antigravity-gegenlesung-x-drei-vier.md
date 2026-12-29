@@ -1,8 +1,8 @@
 Außerhalb der Stufen, ungeprüft, kein Status.
 
-# Auftrag an Claude Code (Opus): Gegenlesung von Dots x.3-Satz, Teil IV
+# Auftrag an Antigravity: Gegenlesung von Dots x.3-Satz, Teil IV
 
-Auftragsnummer: `opus-gegenlesung-x-drei-vier`. Repo: github.com/Justus42/matmul-rank-n2m, Zweig `main`. Lies zuerst `CLAUDE.md`.
+Repo: github.com/Justus42/matmul-rank-n2m, Zweig `main`. Schreibe deine Ergebnisdatei selbst ins Repo und öffne einen eigenen Pull Request gegen `main`. Ändere nur deine Zieldatei.
 
 ## Gegenstand
 
@@ -13,7 +13,7 @@ Auftragsnummer: `opus-gegenlesung-x-drei-vier`. Repo: github.com/Justus42/matmul
 
 Eingänge, die du nur zum Nachschlagen liest:
 - Teil I bis III (`chatgpt-f2-x-drei-satz.md`, `-zwei.md`, `-drei.md`) mit den drei Antigravity-Gegenlesungen;
-- `chatgpt-14-3-h6-sechzehn.md` und deine Gegenlesung dazu (#2098);
+- `chatgpt-14-3-h6-sechzehn.md` und Opus’ Gegenlesung dazu (#2098);
 - die übrigen Eingänge aus §1 des Berichts, wo ein Schluss an ihnen hängt.
 
 ## Teil 1: Urteil (zuerst und vollständig)
@@ -38,6 +38,6 @@ Neue Ideen, übersehene Werkzeuge oder nächste Fragen, besonders zu θ ≥ 2 be
 
 ## Lieferung
 
-- Bericht `erkundung/char2-allgemein/opus-gegenlesung-x-drei-vier.md`. Erste Zeile: „Außerhalb der Stufen, ungeprüft, kein Status.“
-- Eigener Zweig, Pull Request gegen `main`. Der Titel beginnt mit der Auftragsnummer. Titel und Commit-Betreff nennen keine Zählerstände, Statuswörter oder Urteile.
+- Datei `erkundung/char2-allgemein/antigravity-gegenlesung-x-drei-vier.md`. Erste Zeile: „Außerhalb der Stufen, ungeprüft, kein Status.“
+- Pull Request gegen `main`. Der Titel beginnt mit `antigravity-gegenlesung-x-drei-vier`. Titel und Commit-Betreff nennen keine Zählerstände, Statuswörter oder Urteile.
 - Nur die Statuswörter vermutet, behauptet, geprüft, widerlegt, aufgegeben.

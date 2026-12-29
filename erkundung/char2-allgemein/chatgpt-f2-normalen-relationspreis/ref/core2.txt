@@ -1,0 +1,4 @@
+equal True [(7, 36, 0), (8, 9, 0)]
+equal False [(7, 54, 0), (8, 9, 0)]
+core 2 plane False stats {'Y': 24, 'block': 55452, 'iterations': 122640, 'leaves': 60996, 'local': 5400, 'nodes': 221994, 'stable': 120, 'superspaces': 2856}
+witness []

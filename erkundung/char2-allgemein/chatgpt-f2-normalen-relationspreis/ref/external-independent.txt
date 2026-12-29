@@ -1,0 +1,4 @@
+anchors 1 1 arbitrary-slots J arrangements 77
+anchors 1 2 arbitrary-slots J arrangements 315
+[(True, [(7, 2736, 0), (8, 693, 0)]), (False, [(7, 11268, 0), (8, 2835, 0)])] Counter({'nodes': 447084})
+pass 0

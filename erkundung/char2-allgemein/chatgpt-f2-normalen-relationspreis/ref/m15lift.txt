@@ -1,0 +1,3 @@
+m15 kernel signatures after exact normal-plane relaxation
+0 [('all', 5375202), ('sum', 82824), ('allcolors', 515550), ('pass', 4776828), ('colored_total', 47631402), ('colored_pass', 42991452)] [('patterns', 76), ('patterns_extra', 14), ('patterns_pass', 36)]
+1 [('all', 14682780), ('sum', 648578), ('allcolors', 4523743), ('pass', 9510459), ('colored_total', 126307818), ('colored_pass', 85594131)] [('patterns', 144), ('patterns_extra', 36), ('patterns_pass', 54)]
