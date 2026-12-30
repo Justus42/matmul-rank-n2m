@@ -1,0 +1,355 @@
+KLEIN report=AGU rho=0 tuples_where_klein_bound_reaches_tau=0 of 113
+TUPLES report=AGU rho=0 kappa<=11 count=113 j=0..14 min_tau=2 max_tau=23
+  rho=0 rho_in=0 j= 0 s=25 v=14 tau=  9 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 2 s=22 v=12 tau= 11 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 3 s=20 v=11 tau= 10 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 4 s=18 v=10 tau=  9 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 4 s=19 v=10 tau= 13 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 5 s=16 v= 9 tau=  8 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 5 s=17 v= 9 tau= 12 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 6 s=14 v= 8 tau=  7 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 6 s=15 v= 8 tau= 11 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 6 s=16 v= 8 tau= 15 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 7 s=12 v= 7 tau=  6 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 7 s=13 v= 7 tau= 10 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 7 s=14 v= 7 tau= 14 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 8 s=10 v= 6 tau=  5 (sum_n r_n^in >= 9) tuples=3
+  rho=0 rho_in=0 j= 8 s=11 v= 6 tau=  9 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 8 s=12 v= 6 tau= 13 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 8 s=13 v= 6 tau= 17 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 9 s= 8 v= 5 tau=  4 (sum_n r_n^in >= 9) tuples=4
+  rho=0 rho_in=0 j= 9 s= 9 v= 5 tau=  8 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 9 s=10 v= 5 tau= 12 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 9 s=11 v= 5 tau= 16 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=10 s= 6 v= 4 tau=  3 (sum_n r_n^in >= 9) tuples=5
+  rho=0 rho_in=0 j=10 s= 7 v= 4 tau=  7 (sum_n r_n^in >= 9) tuples=4
+  rho=0 rho_in=0 j=10 s= 8 v= 4 tau= 11 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j=10 s= 9 v= 4 tau= 15 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=10 s=10 v= 4 tau= 19 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=11 s= 4 v= 3 tau=  2 (sum_n r_n^in >= 9) tuples=7
+  rho=0 rho_in=0 j=11 s= 5 v= 3 tau=  6 (sum_n r_n^in >= 9) tuples=5
+  rho=0 rho_in=0 j=11 s= 6 v= 3 tau= 10 (sum_n r_n^in >= 9) tuples=3
+  rho=0 rho_in=0 j=11 s= 7 v= 3 tau= 14 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j=11 s= 8 v= 3 tau= 18 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=12 s= 3 v= 2 tau=  5 (sum_n r_n^in >= 9) tuples=6
+  rho=0 rho_in=0 j=12 s= 4 v= 2 tau=  9 (sum_n r_n^in >= 9) tuples=5
+  rho=0 rho_in=0 j=12 s= 5 v= 2 tau= 13 (sum_n r_n^in >= 9) tuples=3
+  rho=0 rho_in=0 j=12 s= 6 v= 2 tau= 17 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=12 s= 7 v= 2 tau= 21 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=13 s= 2 v= 1 tau=  8 (sum_n r_n^in >= 9) tuples=6
+  rho=0 rho_in=0 j=13 s= 3 v= 1 tau= 12 (sum_n r_n^in >= 9) tuples=4
+  rho=0 rho_in=0 j=13 s= 4 v= 1 tau= 16 (sum_n r_n^in >= 9) tuples=3
+  rho=0 rho_in=0 j=13 s= 5 v= 1 tau= 20 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=14 s= 0 v= 0 tau=  7 (sum_n r_n^in >= 9) tuples=6
+  rho=0 rho_in=0 j=14 s= 1 v= 0 tau= 11 (sum_n r_n^in >= 9) tuples=6
+  rho=0 rho_in=0 j=14 s= 2 v= 0 tau= 15 (sum_n r_n^in >= 9) tuples=4
+  rho=0 rho_in=0 j=14 s= 3 v= 0 tau= 19 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j=14 s= 4 v= 0 tau= 23 (sum_n r_n^in >= 9) tuples=1
+KLEIN report=AGU rho=1 tuples_where_klein_bound_reaches_tau=0 of 317
+TUPLES report=AGU rho=1 kappa<=13 count=317 j=0..14 min_tau=2 max_tau=27
+  rho=1 rho_in=0 j= 0 s=25 v=14 tau=  9 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 1 s=24 v=13 tau= 12 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 2 s=22 v=12 tau= 11 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 2 s=22 v=12 tau= 11 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j= 2 s=23 v=12 tau= 15 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 3 s=20 v=11 tau= 10 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 3 s=20 v=11 tau= 10 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j= 3 s=21 v=11 tau= 14 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 4 s=18 v=10 tau=  9 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 4 s=18 v=10 tau=  9 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 4 s=19 v=10 tau= 13 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 4 s=19 v=10 tau= 13 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j= 4 s=20 v=10 tau= 17 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 5 s=16 v= 9 tau=  8 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 5 s=16 v= 9 tau=  8 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 5 s=17 v= 9 tau= 12 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 5 s=17 v= 9 tau= 12 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j= 5 s=18 v= 9 tau= 16 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 6 s=14 v= 8 tau=  7 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 6 s=14 v= 8 tau=  7 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j= 6 s=15 v= 8 tau= 11 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 6 s=15 v= 8 tau= 11 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 6 s=16 v= 8 tau= 15 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 6 s=16 v= 8 tau= 15 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j= 6 s=17 v= 8 tau= 19 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 7 s=12 v= 7 tau=  6 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 7 s=12 v= 7 tau=  6 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j= 7 s=13 v= 7 tau= 10 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 7 s=13 v= 7 tau= 10 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 7 s=14 v= 7 tau= 14 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 7 s=14 v= 7 tau= 14 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j= 7 s=15 v= 7 tau= 18 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 8 s=10 v= 6 tau=  5 (sum_n r_n^in >= 9) tuples=3
+  rho=1 rho_in=1 j= 8 s=10 v= 6 tau=  5 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j= 8 s=11 v= 6 tau=  9 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 8 s=11 v= 6 tau=  9 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j= 8 s=12 v= 6 tau= 13 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 8 s=12 v= 6 tau= 13 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 8 s=13 v= 6 tau= 17 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 8 s=13 v= 6 tau= 17 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j= 8 s=14 v= 6 tau= 21 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 9 s= 8 v= 5 tau=  4 (sum_n r_n^in >= 9) tuples=4
+  rho=1 rho_in=1 j= 9 s= 8 v= 5 tau=  4 (sum_n r_n^in >= 13) tuples=6
+  rho=1 rho_in=0 j= 9 s= 9 v= 5 tau=  8 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 9 s= 9 v= 5 tau=  8 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j= 9 s=10 v= 5 tau= 12 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 9 s=10 v= 5 tau= 12 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 9 s=11 v= 5 tau= 16 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 9 s=11 v= 5 tau= 16 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j= 9 s=12 v= 5 tau= 20 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=10 s= 6 v= 4 tau=  3 (sum_n r_n^in >= 9) tuples=5
+  rho=1 rho_in=1 j=10 s= 6 v= 4 tau=  3 (sum_n r_n^in >= 13) tuples=7
+  rho=1 rho_in=0 j=10 s= 7 v= 4 tau=  7 (sum_n r_n^in >= 9) tuples=4
+  rho=1 rho_in=1 j=10 s= 7 v= 4 tau=  7 (sum_n r_n^in >= 13) tuples=5
+  rho=1 rho_in=0 j=10 s= 8 v= 4 tau= 11 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j=10 s= 8 v= 4 tau= 11 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j=10 s= 9 v= 4 tau= 15 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=10 s= 9 v= 4 tau= 15 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j=10 s=10 v= 4 tau= 19 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=10 s=10 v= 4 tau= 19 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j=10 s=11 v= 4 tau= 23 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=11 s= 4 v= 3 tau=  2 (sum_n r_n^in >= 9) tuples=7
+  rho=1 rho_in=1 j=11 s= 4 v= 3 tau=  2 (sum_n r_n^in >= 13) tuples=8
+  rho=1 rho_in=0 j=11 s= 5 v= 3 tau=  6 (sum_n r_n^in >= 9) tuples=5
+  rho=1 rho_in=1 j=11 s= 5 v= 3 tau=  6 (sum_n r_n^in >= 13) tuples=7
+  rho=1 rho_in=0 j=11 s= 6 v= 3 tau= 10 (sum_n r_n^in >= 9) tuples=3
+  rho=1 rho_in=1 j=11 s= 6 v= 3 tau= 10 (sum_n r_n^in >= 13) tuples=5
+  rho=1 rho_in=0 j=11 s= 7 v= 3 tau= 14 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j=11 s= 7 v= 3 tau= 14 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j=11 s= 8 v= 3 tau= 18 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=11 s= 8 v= 3 tau= 18 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j=11 s= 9 v= 3 tau= 22 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=12 s= 3 v= 2 tau=  5 (sum_n r_n^in >= 9) tuples=6
+  rho=1 rho_in=1 j=12 s= 3 v= 2 tau=  5 (sum_n r_n^in >= 13) tuples=8
+  rho=1 rho_in=0 j=12 s= 4 v= 2 tau=  9 (sum_n r_n^in >= 9) tuples=5
+  rho=1 rho_in=1 j=12 s= 4 v= 2 tau=  9 (sum_n r_n^in >= 13) tuples=6
+  rho=1 rho_in=0 j=12 s= 5 v= 2 tau= 13 (sum_n r_n^in >= 9) tuples=3
+  rho=1 rho_in=1 j=12 s= 5 v= 2 tau= 13 (sum_n r_n^in >= 13) tuples=5
+  rho=1 rho_in=0 j=12 s= 6 v= 2 tau= 17 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=12 s= 6 v= 2 tau= 17 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j=12 s= 7 v= 2 tau= 21 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=12 s= 7 v= 2 tau= 21 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j=12 s= 8 v= 2 tau= 25 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=13 s= 1 v= 1 tau=  4 (sum_n r_n^in >= 9) tuples=8
+  rho=1 rho_in=1 j=13 s= 1 v= 1 tau=  4 (sum_n r_n^in >= 13) tuples=9
+  rho=1 rho_in=0 j=13 s= 2 v= 1 tau=  8 (sum_n r_n^in >= 9) tuples=6
+  rho=1 rho_in=1 j=13 s= 2 v= 1 tau=  8 (sum_n r_n^in >= 13) tuples=8
+  rho=1 rho_in=0 j=13 s= 3 v= 1 tau= 12 (sum_n r_n^in >= 9) tuples=4
+  rho=1 rho_in=1 j=13 s= 3 v= 1 tau= 12 (sum_n r_n^in >= 13) tuples=6
+  rho=1 rho_in=0 j=13 s= 4 v= 1 tau= 16 (sum_n r_n^in >= 9) tuples=3
+  rho=1 rho_in=1 j=13 s= 4 v= 1 tau= 16 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j=13 s= 5 v= 1 tau= 20 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=13 s= 5 v= 1 tau= 20 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=1 j=13 s= 6 v= 1 tau= 24 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=14 s=-1 v= 0 tau=  3 (sum_n r_n^in >= 9) tuples=9
+  rho=1 rho_in=0 j=14 s= 0 v= 0 tau=  7 (sum_n r_n^in >= 9) tuples=7
+  rho=1 rho_in=1 j=14 s= 0 v= 0 tau=  7 (sum_n r_n^in >= 13) tuples=9
+  rho=1 rho_in=0 j=14 s= 1 v= 0 tau= 11 (sum_n r_n^in >= 9) tuples=6
+  rho=1 rho_in=1 j=14 s= 1 v= 0 tau= 11 (sum_n r_n^in >= 13) tuples=7
+  rho=1 rho_in=0 j=14 s= 2 v= 0 tau= 15 (sum_n r_n^in >= 9) tuples=4
+  rho=1 rho_in=1 j=14 s= 2 v= 0 tau= 15 (sum_n r_n^in >= 13) tuples=6
+  rho=1 rho_in=0 j=14 s= 3 v= 0 tau= 19 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j=14 s= 3 v= 0 tau= 19 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j=14 s= 4 v= 0 tau= 23 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=14 s= 4 v= 0 tau= 23 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j=14 s= 5 v= 0 tau= 27 (sum_n r_n^in >= 13) tuples=1
+KLEIN report=AG2 rho=0 tuples_where_klein_bound_reaches_tau=0 of 113
+TUPLES report=AG2 rho=0 kappa<=11 count=113 j=0..14 min_tau=2 max_tau=23
+  rho=0 rho_in=0 j= 0 s=25 v=14 tau=  9 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 2 s=22 v=12 tau= 11 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 3 s=20 v=11 tau= 10 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 4 s=18 v=10 tau=  9 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 4 s=19 v=10 tau= 13 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 5 s=16 v= 9 tau=  8 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 5 s=17 v= 9 tau= 12 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 6 s=14 v= 8 tau=  7 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 6 s=15 v= 8 tau= 11 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 6 s=16 v= 8 tau= 15 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 7 s=12 v= 7 tau=  6 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 7 s=13 v= 7 tau= 10 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 7 s=14 v= 7 tau= 14 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 8 s=10 v= 6 tau=  5 (sum_n r_n^in >= 9) tuples=3
+  rho=0 rho_in=0 j= 8 s=11 v= 6 tau=  9 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 8 s=12 v= 6 tau= 13 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 8 s=13 v= 6 tau= 17 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j= 9 s= 8 v= 5 tau=  4 (sum_n r_n^in >= 9) tuples=4
+  rho=0 rho_in=0 j= 9 s= 9 v= 5 tau=  8 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 9 s=10 v= 5 tau= 12 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j= 9 s=11 v= 5 tau= 16 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=10 s= 6 v= 4 tau=  3 (sum_n r_n^in >= 9) tuples=5
+  rho=0 rho_in=0 j=10 s= 7 v= 4 tau=  7 (sum_n r_n^in >= 9) tuples=4
+  rho=0 rho_in=0 j=10 s= 8 v= 4 tau= 11 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j=10 s= 9 v= 4 tau= 15 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=10 s=10 v= 4 tau= 19 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=11 s= 4 v= 3 tau=  2 (sum_n r_n^in >= 9) tuples=7
+  rho=0 rho_in=0 j=11 s= 5 v= 3 tau=  6 (sum_n r_n^in >= 9) tuples=5
+  rho=0 rho_in=0 j=11 s= 6 v= 3 tau= 10 (sum_n r_n^in >= 9) tuples=3
+  rho=0 rho_in=0 j=11 s= 7 v= 3 tau= 14 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j=11 s= 8 v= 3 tau= 18 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=12 s= 3 v= 2 tau=  5 (sum_n r_n^in >= 9) tuples=6
+  rho=0 rho_in=0 j=12 s= 4 v= 2 tau=  9 (sum_n r_n^in >= 9) tuples=5
+  rho=0 rho_in=0 j=12 s= 5 v= 2 tau= 13 (sum_n r_n^in >= 9) tuples=3
+  rho=0 rho_in=0 j=12 s= 6 v= 2 tau= 17 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=12 s= 7 v= 2 tau= 21 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=13 s= 2 v= 1 tau=  8 (sum_n r_n^in >= 9) tuples=6
+  rho=0 rho_in=0 j=13 s= 3 v= 1 tau= 12 (sum_n r_n^in >= 9) tuples=4
+  rho=0 rho_in=0 j=13 s= 4 v= 1 tau= 16 (sum_n r_n^in >= 9) tuples=3
+  rho=0 rho_in=0 j=13 s= 5 v= 1 tau= 20 (sum_n r_n^in >= 9) tuples=1
+  rho=0 rho_in=0 j=14 s= 0 v= 0 tau=  7 (sum_n r_n^in >= 9) tuples=6
+  rho=0 rho_in=0 j=14 s= 1 v= 0 tau= 11 (sum_n r_n^in >= 9) tuples=6
+  rho=0 rho_in=0 j=14 s= 2 v= 0 tau= 15 (sum_n r_n^in >= 9) tuples=4
+  rho=0 rho_in=0 j=14 s= 3 v= 0 tau= 19 (sum_n r_n^in >= 9) tuples=2
+  rho=0 rho_in=0 j=14 s= 4 v= 0 tau= 23 (sum_n r_n^in >= 9) tuples=1
+KLEIN report=AG2 rho=1 tuples_where_klein_bound_reaches_tau=0 of 314
+TUPLES report=AG2 rho=1 kappa<=12 count=314 j=0..14 min_tau=2 max_tau=27
+  rho=1 rho_in=0 j= 0 s=25 v=14 tau=  9 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 1 s=24 v=13 tau= 12 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 2 s=22 v=12 tau= 11 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 2 s=22 v=12 tau= 11 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j= 2 s=23 v=12 tau= 15 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 3 s=20 v=11 tau= 10 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 3 s=20 v=11 tau= 10 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j= 3 s=21 v=11 tau= 14 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 4 s=18 v=10 tau=  9 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 4 s=18 v=10 tau=  9 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 4 s=19 v=10 tau= 13 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 4 s=19 v=10 tau= 13 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j= 4 s=20 v=10 tau= 17 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 5 s=16 v= 9 tau=  8 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 5 s=16 v= 9 tau=  8 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 5 s=17 v= 9 tau= 12 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 5 s=17 v= 9 tau= 12 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j= 5 s=18 v= 9 tau= 16 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 6 s=14 v= 8 tau=  7 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 6 s=14 v= 8 tau=  7 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j= 6 s=15 v= 8 tau= 11 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 6 s=15 v= 8 tau= 11 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 6 s=16 v= 8 tau= 15 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 6 s=16 v= 8 tau= 15 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j= 6 s=17 v= 8 tau= 19 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 7 s=12 v= 7 tau=  6 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 7 s=12 v= 7 tau=  6 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j= 7 s=13 v= 7 tau= 10 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 7 s=13 v= 7 tau= 10 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 7 s=14 v= 7 tau= 14 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 7 s=14 v= 7 tau= 14 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j= 7 s=15 v= 7 tau= 18 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 8 s=10 v= 6 tau=  5 (sum_n r_n^in >= 9) tuples=3
+  rho=1 rho_in=1 j= 8 s=10 v= 6 tau=  5 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j= 8 s=11 v= 6 tau=  9 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 8 s=11 v= 6 tau=  9 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j= 8 s=12 v= 6 tau= 13 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 8 s=12 v= 6 tau= 13 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 8 s=13 v= 6 tau= 17 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 8 s=13 v= 6 tau= 17 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j= 8 s=14 v= 6 tau= 21 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j= 9 s= 8 v= 5 tau=  4 (sum_n r_n^in >= 9) tuples=4
+  rho=1 rho_in=1 j= 9 s= 8 v= 5 tau=  4 (sum_n r_n^in >= 13) tuples=6
+  rho=1 rho_in=0 j= 9 s= 9 v= 5 tau=  8 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 9 s= 9 v= 5 tau=  8 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j= 9 s=10 v= 5 tau= 12 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j= 9 s=10 v= 5 tau= 12 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j= 9 s=11 v= 5 tau= 16 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j= 9 s=11 v= 5 tau= 16 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j= 9 s=12 v= 5 tau= 20 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=10 s= 6 v= 4 tau=  3 (sum_n r_n^in >= 9) tuples=5
+  rho=1 rho_in=1 j=10 s= 6 v= 4 tau=  3 (sum_n r_n^in >= 13) tuples=7
+  rho=1 rho_in=0 j=10 s= 7 v= 4 tau=  7 (sum_n r_n^in >= 9) tuples=4
+  rho=1 rho_in=1 j=10 s= 7 v= 4 tau=  7 (sum_n r_n^in >= 13) tuples=5
+  rho=1 rho_in=0 j=10 s= 8 v= 4 tau= 11 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j=10 s= 8 v= 4 tau= 11 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j=10 s= 9 v= 4 tau= 15 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=10 s= 9 v= 4 tau= 15 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=0 j=10 s=10 v= 4 tau= 19 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=10 s=10 v= 4 tau= 19 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j=10 s=11 v= 4 tau= 23 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=11 s= 4 v= 3 tau=  2 (sum_n r_n^in >= 9) tuples=7
+  rho=1 rho_in=1 j=11 s= 4 v= 3 tau=  2 (sum_n r_n^in >= 13) tuples=8
+  rho=1 rho_in=0 j=11 s= 5 v= 3 tau=  6 (sum_n r_n^in >= 9) tuples=5
+  rho=1 rho_in=1 j=11 s= 5 v= 3 tau=  6 (sum_n r_n^in >= 13) tuples=7
+  rho=1 rho_in=0 j=11 s= 6 v= 3 tau= 10 (sum_n r_n^in >= 9) tuples=3
+  rho=1 rho_in=1 j=11 s= 6 v= 3 tau= 10 (sum_n r_n^in >= 13) tuples=5
+  rho=1 rho_in=0 j=11 s= 7 v= 3 tau= 14 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j=11 s= 7 v= 3 tau= 14 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j=11 s= 8 v= 3 tau= 18 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=11 s= 8 v= 3 tau= 18 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j=11 s= 9 v= 3 tau= 22 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=12 s= 3 v= 2 tau=  5 (sum_n r_n^in >= 9) tuples=6
+  rho=1 rho_in=1 j=12 s= 3 v= 2 tau=  5 (sum_n r_n^in >= 13) tuples=8
+  rho=1 rho_in=0 j=12 s= 4 v= 2 tau=  9 (sum_n r_n^in >= 9) tuples=5
+  rho=1 rho_in=1 j=12 s= 4 v= 2 tau=  9 (sum_n r_n^in >= 13) tuples=6
+  rho=1 rho_in=0 j=12 s= 5 v= 2 tau= 13 (sum_n r_n^in >= 9) tuples=3
+  rho=1 rho_in=1 j=12 s= 5 v= 2 tau= 13 (sum_n r_n^in >= 13) tuples=5
+  rho=1 rho_in=0 j=12 s= 6 v= 2 tau= 17 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=12 s= 6 v= 2 tau= 17 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=0 j=12 s= 7 v= 2 tau= 21 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=12 s= 7 v= 2 tau= 21 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=1 j=12 s= 8 v= 2 tau= 25 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=13 s= 1 v= 1 tau=  4 (sum_n r_n^in >= 9) tuples=8
+  rho=1 rho_in=1 j=13 s= 1 v= 1 tau=  4 (sum_n r_n^in >= 13) tuples=8
+  rho=1 rho_in=0 j=13 s= 2 v= 1 tau=  8 (sum_n r_n^in >= 9) tuples=6
+  rho=1 rho_in=1 j=13 s= 2 v= 1 tau=  8 (sum_n r_n^in >= 13) tuples=8
+  rho=1 rho_in=0 j=13 s= 3 v= 1 tau= 12 (sum_n r_n^in >= 9) tuples=4
+  rho=1 rho_in=1 j=13 s= 3 v= 1 tau= 12 (sum_n r_n^in >= 13) tuples=6
+  rho=1 rho_in=0 j=13 s= 4 v= 1 tau= 16 (sum_n r_n^in >= 9) tuples=3
+  rho=1 rho_in=1 j=13 s= 4 v= 1 tau= 16 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j=13 s= 5 v= 1 tau= 20 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=13 s= 5 v= 1 tau= 20 (sum_n r_n^in >= 13) tuples=3
+  rho=1 rho_in=1 j=13 s= 6 v= 1 tau= 24 (sum_n r_n^in >= 13) tuples=1
+  rho=1 rho_in=0 j=14 s=-1 v= 0 tau=  3 (sum_n r_n^in >= 9) tuples=8
+  rho=1 rho_in=0 j=14 s= 0 v= 0 tau=  7 (sum_n r_n^in >= 9) tuples=7
+  rho=1 rho_in=1 j=14 s= 0 v= 0 tau=  7 (sum_n r_n^in >= 13) tuples=8
+  rho=1 rho_in=0 j=14 s= 1 v= 0 tau= 11 (sum_n r_n^in >= 9) tuples=6
+  rho=1 rho_in=1 j=14 s= 1 v= 0 tau= 11 (sum_n r_n^in >= 13) tuples=7
+  rho=1 rho_in=0 j=14 s= 2 v= 0 tau= 15 (sum_n r_n^in >= 9) tuples=4
+  rho=1 rho_in=1 j=14 s= 2 v= 0 tau= 15 (sum_n r_n^in >= 13) tuples=6
+  rho=1 rho_in=0 j=14 s= 3 v= 0 tau= 19 (sum_n r_n^in >= 9) tuples=2
+  rho=1 rho_in=1 j=14 s= 3 v= 0 tau= 19 (sum_n r_n^in >= 13) tuples=4
+  rho=1 rho_in=0 j=14 s= 4 v= 0 tau= 23 (sum_n r_n^in >= 9) tuples=1
+  rho=1 rho_in=1 j=14 s= 4 v= 0 tau= 23 (sum_n r_n^in >= 13) tuples=2
+  rho=1 rho_in=1 j=14 s= 5 v= 0 tau= 27 (sum_n r_n^in >= 13) tuples=1
+
+ROW AGU th=2 delta=022 n=1 mnew=3 masks=108 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=022 n=2 mnew=2 masks=144 tuples=317 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=112 n=1 mnew=1 masks=168 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=112 n=1 mnew=3 masks=192 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=112 n=2 mnew=2 masks=168 tuples=317 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=121 n=1 mnew=1 masks=168 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=121 n=1 mnew=3 masks=192 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=121 n=2 mnew=2 masks=168 tuples=317 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=202 n=1 mnew=3 masks=108 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=202 n=2 mnew=2 masks=144 tuples=317 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=211 n=1 mnew=1 masks=168 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=211 n=1 mnew=3 masks=192 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=211 n=2 mnew=2 masks=168 tuples=317 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=220 n=1 mnew=3 masks=108 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=2 delta=220 n=2 mnew=2 masks=144 tuples=317 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=122 n=1 mnew=3 masks=828 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=122 n=2 mnew=2 masks=300 tuples=317 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=122 n=2 mnew=3 masks=3420 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=122 n=3 mnew=3 masks=234 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=212 n=1 mnew=3 masks=828 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=212 n=2 mnew=2 masks=300 tuples=317 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=212 n=2 mnew=3 masks=3420 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=212 n=3 mnew=3 masks=234 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=221 n=1 mnew=3 masks=828 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=221 n=2 mnew=2 masks=300 tuples=317 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=221 n=2 mnew=3 masks=3420 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AGU th=3 delta=221 n=3 mnew=3 masks=234 tuples=430 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+SUM AGU masks=16686 falling_by_N6Omega_SLOT_alone=0
+ROW AG2 th=2 delta=022 n=1 mnew=1 masks=84 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=2 delta=112 n=1 mnew=1 masks=192 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=2 delta=121 n=1 mnew=1 masks=192 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=2 delta=202 n=1 mnew=1 masks=84 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=2 delta=211 n=1 mnew=1 masks=192 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=2 delta=220 n=1 mnew=1 masks=84 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=3 delta=122 n=1 mnew=1 masks=828 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=3 delta=122 n=2 mnew=1 masks=3420 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=3 delta=122 n=3 mnew=1 masks=234 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=3 delta=212 n=1 mnew=1 masks=828 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=3 delta=212 n=2 mnew=1 masks=3420 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=3 delta=212 n=3 mnew=1 masks=234 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=3 delta=221 n=1 mnew=1 masks=828 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=3 delta=221 n=2 mnew=1 masks=3420 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+ROW AG2 th=3 delta=221 n=3 mnew=1 masks=234 tuples=113 falls=0 min_tau=2 at(kappa,k0,j,b',rho_in,s,v)=(7, 0, 11, 21, 0, 4, 3)
+SUM AG2 masks=14274 falling_by_N6Omega_SLOT_alone=0

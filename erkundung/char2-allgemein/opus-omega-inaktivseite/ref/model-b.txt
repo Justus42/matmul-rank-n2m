@@ -1,0 +1,4 @@
+# Inactive model B: kappa = 10, rho' = 0, target (j, b) = (14, 24), s = 1, v = 0.
+# Found by: python3 climb.py 10 14 24 1 3000.
+LINES 7,4 4,6 5,7 7,5 5,6 1,4 5,4 3,5 4,5 7,6
+K 524808 163968 262209 10242 65540 4368
