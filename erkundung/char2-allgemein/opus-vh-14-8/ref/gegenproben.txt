@@ -1,0 +1,4 @@
+G1 flipped bit detected: True
+G2/G3 true model passes: True | Y-only input test fails: True [15, 0] | prices with one hull element left out of L_0: [3, 3, 3, 3, 3] all positive: True
+G4 orbit invariance agreements: 60 | falsified symmetry changes a verdict: True
+G5 falsified rank-two filter contradicted by the table: True
