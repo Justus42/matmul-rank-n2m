@@ -1,0 +1,2 @@
+231_2_0.txt all automorphisms 1344 free dimension 40 affine coordinates 2630
+231_3_0.txt all automorphisms 1344 free dimension 40 affine coordinates 2630

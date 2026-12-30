@@ -12818,3 +12818,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lauf-Datei: `erkundung/moonshots/3215-binaer/begleitchat-lauf-methodenpilot-mergeshared.txt`.
 - Gestapelt auf die noch offene Ablage des tausendsechsundfünfzigsten Teils.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendachtundfünfzigster Teil: x.3 Teil XIV, zwei Gegenlesungen
+
+- **Abgelegt:** Dots `chatgpt-f2-x-drei-vierzehn.md` mit Prüferordner (nachgelaufen, nicht gegengelesen). Der Rest R13 aus Teil XIII ist leer: 64 Zeilen fallen an der Einpunkt-Sperre S14a, 8 an S14b, 2 am Lift J14. Damit ist der H6-Zweig (0, 1, 1), π′ = 2, θ = 2, h = 5, n = 1 bei m = 14 relativ zu den Eingängen geschlossen.
+- **Gemergt:** #2224 (Helium liest Teile XI bis XIII gegen: kein Punkt trägt nicht, mehrere mit Präzisierung; das Wort „geprüft“ im Bericht setzt keinen Status), #2225 (Opus liest Astras 14.8-Brücke gegen: 14.8 ist bei a_Ω = 3, 4 bedingt auf die ältere Kette ausgeschlossen, H1, H2 und H3; offen bleiben die Eingänge DV §2, §6.3, §8.2 und CX §2).
+- **Neue Aufträge:** `opus-gegenlesung-x-drei-vierzehn`, `antigravity-gegenlesung-14-8-eingaenge`, `opus-lagebild-siebzig`.
+- Lauf-Datei: `begleitchat-lauf-x-drei-vierzehn.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

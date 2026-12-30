@@ -1,0 +1,57 @@
+MANDATORY 1 1 1 pass=0
+MANDATORY 1 1 2 pass=0
+MANDATORY 1 1 5 pass=0
+MANDATORY 1 2 1 pass=0
+MANDATORY 1 2 2 pass=0
+MANDATORY 1 2 5 pass=0
+MANDATORY 1 5 1 pass=0
+MANDATORY 1 5 2 pass=0
+MANDATORY 1 5 5 pass=0
+MANDATORY 1 5 6 pass=0
+MANDATORY 1 5 9 pass=1
+SUBTREE pass=0 nodes=29 dead=6 cap=0 exactleaves=0 points=0
+MANDATORY 2 1 1 pass=0
+MANDATORY 2 1 2 pass=0
+MANDATORY 2 1 5 pass=0
+MANDATORY 2 2 1 pass=0
+MANDATORY 2 2 2 pass=0
+MANDATORY 2 2 5 pass=0
+MANDATORY 2 5 1 pass=0
+MANDATORY 2 5 2 pass=0
+MANDATORY 2 5 5 pass=0
+MANDATORY 2 5 6 pass=0
+MANDATORY 2 5 9 pass=0
+MANDATORY 5 1 1 pass=0
+MANDATORY 5 1 2 pass=0
+MANDATORY 5 1 5 pass=0
+MANDATORY 5 1 6 pass=0
+MANDATORY 5 1 9 pass=1
+SUBTREE pass=0 nodes=12 dead=2 cap=0 exactleaves=0 points=0
+MANDATORY 5 2 1 pass=0
+MANDATORY 5 2 2 pass=0
+MANDATORY 5 2 5 pass=0
+MANDATORY 5 2 6 pass=0
+MANDATORY 5 2 9 pass=1
+SUBTREE pass=0 nodes=196 dead=84 cap=0 exactleaves=0 points=0
+MANDATORY 5 5 1 pass=0
+MANDATORY 5 5 2 pass=0
+MANDATORY 5 5 5 pass=0
+MANDATORY 5 5 6 pass=0
+MANDATORY 5 5 9 pass=0
+MANDATORY 5 6 1 pass=0
+MANDATORY 5 6 2 pass=0
+MANDATORY 5 6 5 pass=0
+MANDATORY 5 6 6 pass=0
+MANDATORY 5 6 9 pass=0
+MANDATORY 5 9 1 pass=0
+MANDATORY 5 9 2 pass=0
+MANDATORY 5 9 5 pass=0
+MANDATORY 5 9 6 pass=0
+MANDATORY 5 9 9 pass=0
+MANDATORY 5 9 10 pass=0
+MANDATORY 5 9 13 pass=1
+SUBTREE pass=0 nodes=12 dead=2 cap=0 exactleaves=0 points=0
+MANDATORY 5 9 14 pass=0
+MANDATORY 5 9 17 pass=1
+SUBTREE pass=0 nodes=36 dead=5 cap=0 exactleaves=0 points=0
+MANDATORY total=51 dead=46 open=5 covered=4096

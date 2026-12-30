@@ -1,0 +1,5 @@
+231_2_0.txt tree2.txt orbit coverage 4096 all 51 representatives excluded; continuation nodes 285
+231_2_0.txt weak2.txt orbit coverage 4096 all 51 representatives excluded; continuation nodes 1545
+231_3_0.txt tree3.txt orbit coverage 4096 all 51 representatives excluded; continuation nodes 285
+231_3_0.txt weak3.txt orbit coverage 4096 all 51 representatives excluded; continuation nodes 1620
+literal no-symmetry replay SUBTREE pass=0 nodes=27 dead=5 cap=0 exactleaves=0 points=0

@@ -1,0 +1,23 @@
+normal replay 58 [((36, 40), 4), ((37, 40), 54)] mutant all MP permits target rank 58
+FORM 101 input 8 rest 8 101_3_0.txt,101_7_0.txt,101_9_0.txt,101_16_0.txt,101_17_0.txt,101_18_0.txt,101_19_0.txt,101_20_0.txt
+FORM 106 input 8 rest 0 -
+FORM 108 input 8 rest 8 108_3_0.txt,108_9_0.txt,108_15_0.txt,108_16_0.txt,108_17_0.txt,108_18_0.txt,108_19_0.txt,108_20_0.txt
+FORM 113 input 8 rest 8 113_2_0.txt,113_8_0.txt,113_17_0.txt,113_18_0.txt,113_19_0.txt,113_20_0.txt,113_21_0.txt,113_22_0.txt
+FORM 114 input 8 rest 8 114_2_0.txt,114_8_0.txt,114_9_0.txt,114_12_0.txt,114_13_0.txt,114_14_0.txt,114_15_0.txt,114_16_0.txt
+FORM 117 input 7 rest 0 -
+FORM 119 input 8 rest 0 -
+FORM 121 input 7 rest 0 -
+FORM 156 input 7 rest 0 -
+FORM 157 input 8 rest 8 157_3_0.txt,157_11_0.txt,157_12_0.txt,157_20_0.txt,157_21_0.txt,157_22_0.txt,157_23_0.txt,157_24_0.txt
+FORM 164 input 7 rest 0 -
+FORM 168 input 7 rest 0 -
+FORM 169 input 8 rest 8 169_3_0.txt,169_12_0.txt,169_19_0.txt,169_20_0.txt,169_21_0.txt,169_22_0.txt,169_23_0.txt,169_24_0.txt
+FORM 174 input 7 rest 0 -
+FORM 176 input 8 rest 8 176_4_0.txt,176_9_0.txt,176_17_0.txt,176_20_0.txt,176_21_0.txt,176_22_0.txt,176_23_0.txt,176_24_0.txt
+FORM 177 input 8 rest 8 177_4_0.txt,177_8_0.txt,177_12_0.txt,177_15_0.txt,177_16_0.txt,177_17_0.txt,177_18_0.txt,177_19_0.txt
+FORM 212 input 1 rest 0 -
+FORM 220 input 7 rest 0 -
+FORM 224 input 1 rest 0 -
+FORM 231 input 10 rest 10 231_1_0.txt,231_2_0.txt,231_3_0.txt,231_4_0.txt,231_6_0.txt,231_7_0.txt,231_8_0.txt,231_9_0.txt,231_10_0.txt,231_11_0.txt
+FORM 234 input 1 rest 0 -
+TOTAL 142 closed rows 68 rest rows 74 rest forms 9

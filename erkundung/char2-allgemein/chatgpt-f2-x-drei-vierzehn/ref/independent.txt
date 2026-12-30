@@ -1,0 +1,4 @@
+pinned XIII: all 74 residual card digests, exact list and source baselines verified
+independent span-set survivor 231_2_0.txt [((6, 3, 7), 52)]
+independent span-set survivor 231_3_0.txt [((5, 6, 7), 35)]
+independent direct scalar test [((False, 0), 64), ((True, 0), 8), ((True, 1), 2)]
