@@ -1,0 +1,9 @@
+Begleitchat, Nachlauf vom 30.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+Dot, chatgpt-methodenpilot-mergeshared (ZIP, Auftrag im Chat, keine Auftragsdatei)
+- Keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien.
+- s0, s2, s3, s4, s5 (.json) bytegleich mit erkundung/moonshots/3215-binaer/pruefer/.
+- Rückgabecode 0, 127 s, „all checks OK (11 reference files)".
+- Fremdquelle matmulcatalog #132 nur als Methodenbeschreibung gelesen; keine fremden Dateien im ZIP.
+
+Kein Status.

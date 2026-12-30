@@ -1,0 +1,20 @@
+input s0
+pure window 3 [('both defect', 4), ('rigid', 1391)] mutable examples []
+pure window 4 [('both defect', 35), ('rigid', 616)] mutable examples []
+mutable 3D pure elementary neighbors 0 cut loss [] best None
+input s2
+pure window 3 [('both defect', 6), ('rigid', 1389)] mutable examples []
+pure window 4 [('both defect', 48), ('rigid', 603)] mutable examples []
+mutable 3D pure elementary neighbors 0 cut loss [] best None
+input s3
+pure window 3 [('both defect', 4), ('rigid', 1391)] mutable examples []
+pure window 4 [('both defect', 35), ('rigid', 616)] mutable examples []
+mutable 3D pure elementary neighbors 0 cut loss [] best None
+input s4
+pure window 3 [('both defect', 4), ('rigid', 1391)] mutable examples []
+pure window 4 [('both defect', 35), ('rigid', 616)] mutable examples []
+mutable 3D pure elementary neighbors 0 cut loss [] best None
+input s5
+pure window 3 [('both defect', 4), ('rigid', 1391)] mutable examples []
+pure window 4 [('both defect', 35), ('rigid', 616)] mutable examples []
+mutable 3D pure elementary neighbors 0 cut loss [] best None

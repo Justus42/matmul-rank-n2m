@@ -12811,3 +12811,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-vierzehn` (Dot), `opus-gegenlesung-astra-vh-14-8` (Opus), `antigravity-gegenlesung-x-drei-elf-bis-dreizehn` (Antigravity).
 - Lauf-Datei: `begleitchat-lauf-x-drei-dreizehn.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendsiebenundfünfzigster Teil: Dots Methodenpilot MergeShared
+
+- **Abgelegt:** Dots `erkundung/moonshots/3215-binaer/chatgpt-methodenpilot-mergeshared.md` mit Prüferordner (Auftrag im Chat; nachgelaufen, nicht gegengelesen). Import der MergeShared-Methode aus matmulcatalog #132 auf die binären 79er: keine neue Schranke. Verlustformel LP; ein gemischter Einspaltenschnitt spart höchstens 4, ein Zweierschnitt höchstens 9. Alle 3D- und 645 von 651 4D-Linksfenster der fünf 79er sind starr; sechs 4D-Fenster je 79er bleiben offen. Die binäre obere Steigung bleibt 79/16.
+- Lauf-Datei: `erkundung/moonshots/3215-binaer/begleitchat-lauf-methodenpilot-mergeshared.txt`.
+- Gestapelt auf die noch offene Ablage des tausendsechsundfünfzigsten Teils.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
