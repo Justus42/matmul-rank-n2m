@@ -1,0 +1,13 @@
+G1 falsified transporter (full width)
+  lin with transporter of quad: 979 survivors, verdict changed for 979
+  full with transporter of lin (third block constant): 8 survivors, verdict changed for 2
+G2 single-bit changes of the maps
+  lin, price 0: neighbours 281, pass all tests 52; of these in a survivor orbit 52, in no survivor orbit 0, moving part not scanned 0
+  full: neighbours 576, pass all tests 48; of these in a survivor orbit 48, in no survivor orbit 0, moving part not scanned 0
+G3 symmetry GL_4 x GL_3 x shifts
+  configurations 80, transformed copies with the same verdict 160, different 0
+G4 C scanner against the formula and Model.price
+  configurations 60, C = formula = Model.price for 60
+  falsified type flag (lin formula on 32 full configurations): price differs for 5
+G5 C scanner against Model.price on the neighbours of G2
+  configurations 857, C = Model.price for 857; prices [(0, 30), (1, 211), (2, 186), (3, 341), (4, 76), (5, 13)]
