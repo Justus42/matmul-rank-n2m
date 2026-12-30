@@ -1,0 +1,44 @@
+F 0 2 0 0 0 Y 4096 cap 0 nodes 79718 leaves 0 irank 0 pass 0 limit 0
+F 1 2 0 0 0 Y 4096 cap 0 nodes 79718 leaves 0 irank 0 pass 0 limit 0
+F 2 2 0 0 0 Y 4096 cap 0 nodes 79718 leaves 0 irank 0 pass 0 limit 0
+F 3 2 0 0 0 Y 4096 cap 0 nodes 79718 leaves 0 irank 0 pass 0 limit 0
+F 4 2 0 0 0 Y 4096 cap 0 nodes 79718 leaves 0 irank 0 pass 0 limit 0
+F 5 2 0 0 0 Y 4096 cap 0 nodes 79718 leaves 0 irank 0 pass 0 limit 0
+F 6 2 0 0 0 Y 4096 cap 0 nodes 79718 leaves 0 irank 0 pass 0 limit 0
+F 7 2 0 0 0 Y 4096 cap 0 nodes 79718 leaves 0 irank 0 pass 0 limit 0
+F 8 2 0 0 0 Y 4096 cap 0 nodes 191468 leaves 0 irank 0 pass 0 limit 0
+F 9 2 0 0 0 Y 4096 cap 0 nodes 126156 leaves 0 irank 0 pass 0 limit 0
+F 10 2 0 0 0 Y 4096 cap 0 nodes 191468 leaves 0 irank 0 pass 0 limit 0
+F 11 2 0 0 0 Y 4096 cap 0 nodes 126156 leaves 0 irank 0 pass 0 limit 0
+F 12 2 0 0 0 Y 4096 cap 0 nodes 191468 leaves 0 irank 0 pass 0 limit 0
+F 13 2 0 0 0 Y 4096 cap 0 nodes 126156 leaves 0 irank 0 pass 0 limit 0
+F 14 2 0 0 0 Y 4096 cap 0 nodes 191468 leaves 0 irank 0 pass 0 limit 0
+F 15 2 0 0 0 Y 4096 cap 0 nodes 126156 leaves 0 irank 0 pass 0 limit 0
+F 16 2 0 0 0 Y 4096 cap 0 nodes 52736 leaves 0 irank 0 pass 0 limit 0
+F 17 2 0 0 0 Y 4096 cap 0 nodes 47360 leaves 0 irank 0 pass 0 limit 0
+F 18 2 0 0 0 Y 4096 cap 0 nodes 52736 leaves 0 irank 0 pass 0 limit 0
+F 19 2 0 0 0 Y 4096 cap 0 nodes 47360 leaves 0 irank 0 pass 0 limit 0
+F 20 2 0 0 0 Y 4096 cap 0 nodes 41920 leaves 0 irank 0 pass 0 limit 0
+F 21 2 0 0 0 Y 4096 cap 0 nodes 41920 leaves 0 irank 0 pass 0 limit 0
+F 22 2 0 0 0 Y 4096 cap 0 nodes 41920 leaves 0 irank 0 pass 0 limit 0
+F 23 2 0 0 0 Y 4096 cap 0 nodes 41920 leaves 0 irank 0 pass 0 limit 0
+F 24 2 0 0 0 Y 4096 cap 0 nodes 139888 leaves 0 irank 0 pass 0 limit 0
+F 25 2 0 0 0 Y 4096 cap 0 nodes 133504 leaves 0 irank 0 pass 0 limit 0
+F 26 2 0 0 0 Y 4096 cap 0 nodes 139888 leaves 0 irank 0 pass 0 limit 0
+F 27 2 0 0 0 Y 4096 cap 0 nodes 133504 leaves 0 irank 0 pass 0 limit 0
+F 28 2 0 0 0 Y 4096 cap 0 nodes 154352 leaves 0 irank 0 pass 0 limit 0
+F 29 2 0 0 0 Y 4096 cap 0 nodes 154352 leaves 0 irank 0 pass 0 limit 0
+F 30 2 0 0 0 Y 4096 cap 0 nodes 154352 leaves 0 irank 0 pass 0 limit 0
+F 31 2 0 0 0 Y 4096 cap 0 nodes 154352 leaves 0 irank 0 pass 0 limit 0
+F 32 2 0 0 0 Y 4096 cap 0 nodes 55424 leaves 0 irank 0 pass 0 limit 0
+F 33 2 0 0 0 Y 4096 cap 0 nodes 33792 leaves 0 irank 0 pass 0 limit 0
+F 34 2 0 0 0 Y 4096 cap 0 nodes 55424 leaves 0 irank 0 pass 0 limit 0
+F 35 2 0 0 0 Y 4096 cap 0 nodes 33792 leaves 0 irank 0 pass 0 limit 0
+F 36 2 0 0 0 Y 4096 cap 0 nodes 55424 leaves 0 irank 0 pass 0 limit 0
+F 37 2 0 0 0 Y 4096 cap 0 nodes 33792 leaves 0 irank 0 pass 0 limit 0
+F 38 2 0 0 0 Y 4096 cap 0 nodes 55424 leaves 0 irank 0 pass 0 limit 0
+F 39 2 0 0 0 Y 4096 cap 0 nodes 33792 leaves 0 irank 0 pass 0 limit 0
+F 40 2 0 1 0 Y 4096 cap 0 nodes 505696 leaves 0 irank 0 pass 0 limit 0
+H 2 0 0 40 0 0
+H 2 0 1 1 0 0
+TOTAL 41 0 0
