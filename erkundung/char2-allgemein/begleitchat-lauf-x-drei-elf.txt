@@ -1,0 +1,14 @@
+Begleitchat, Nachläufe vom 30.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+1. Dot, chatgpt-f2-x-drei-elf (ZIP)
+   - Keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien.
+   - Datendateien bytegleich mit chatgpt-f2-x-drei-zehn/: pappus79.json, h5-input.txt, h5injective.txt, pointbudget.txt, normnew.txt, normold.txt.
+   - Rückgabecode 0, 60 s; alle Vergleichsdateien identisch, „all checks OK".
+   - Der Bericht hatte keine Kopfzeile und eine Spalte „Status" mit Dots eigenen Angaben; Kopfzeile ergänzt, sonst unverändert.
+
+2. #2217 opus-vh-14-8
+   - Rückgabecode 0, 1117 s (mit PYTHONSAFEPATH), „run.sh: all outputs agree with ref/".
+
+3. #2218 antigravity-gegenlesung-x-drei-acht-bis-zehn: nur die Berichtsdatei, nichts zu rechnen.
+
+Alle Pull Requests ändern nur erkundung/ und versuche/. Kein Status.

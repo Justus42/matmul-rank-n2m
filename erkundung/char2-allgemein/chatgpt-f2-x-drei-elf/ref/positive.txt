@@ -1,0 +1,4 @@
+79er 16 79 path rank 31
+quotient 3 V quotient 9 V kernel 22 product rank 18 Brent ok
+quotient 3 V quotient 15 V kernel 16 product rank 24 Brent ok
+quotient 4 V quotient 16 V kernel 15 product rank 28 Brent ok
