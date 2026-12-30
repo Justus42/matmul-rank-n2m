@@ -1,0 +1,8 @@
+79 widths 96 target 96 defect 0 types [((1, 0), 62), ((2, 0), 17)] reconstructed 79
+SPLIT 1 terms 80 types [((1, 0), 43), ((1, 1), 20), ((2, 0), 10), ((2, 1), 7)] reconstructed 60
+SPLIT 2 terms 81 types [((1, 0), 39), ((1, 1), 25), ((2, 0), 6), ((2, 1), 11)] reconstructed 56
+PROJECT 15 terms 79 defect 6 types [((1, 0), 48), ((1, 1), 14), ((2, 0), 14), ((2, 2), 3)] reconstructed 62
+PROJECT 14 terms 78 defect 10 types [((1, 0), 40), ((1, 1), 22), ((2, 0), 12), ((2, 2), 4)] reconstructed 52
+PROJECT 13 terms 74 defect 12 types [((1, 0), 34), ((1, 1), 24), ((2, 0), 9), ((2, 2), 7)] reconstructed 43
+INPUT MUTANT 0 0 0 rank 96 defect 0 bad 8 first (3, 1)
+OUTPUT MUTANT 0 unique reconstructed C differs

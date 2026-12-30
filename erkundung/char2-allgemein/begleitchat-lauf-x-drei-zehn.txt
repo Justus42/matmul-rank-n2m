@@ -1,0 +1,22 @@
+Begleitchat, Nachläufe vom 30.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+1. Dot, chatgpt-f2-x-drei-zehn (ZIP)
+   - Keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien.
+   - Datendateien bytegleich mit chatgpt-f2-nachtsitzung/: pappus79.json, h5-input.txt, h5injective.txt, pointbudget.txt, normnew.txt, normold.txt.
+   - Rückgabecode 0, 156 s; slot und alle elf weiteren Referenzen identisch.
+
+2. Dot, chatgpt-defektprojektor-transfer-333 (ZIP)
+   - Prüfungen wie oben ohne Befund; pappus79.json bytegleich.
+   - Rückgabecode 0, unter 1 s, „Vergleich identisch."
+
+3. #2214 antigravity-gegenlesung-verdrehungspreis: nur die Berichtsdatei, nichts zu rechnen.
+
+4. #2215 opus-omega-inaktivseite
+   - run.sh (mit PYTHONSAFEPATH): Schritte 1 und 2 (Registerübersetzung, Identität an 400 Zufallsmodellen) gleich den Referenzen.
+   - Schritt 3 bricht ab: ref/model-*.out, ref/f2-*.out und ref/relax-a.out fehlen im PR, weil .gitignore *.out ausschließt. Rückgabecode 2.
+   - Schritte 3 bis 6 von Hand gerechnet: Modelle A, B, C geben sum_d_in = 1, 4, 3; Lemma S f1 = 1, f2 = 3 bei allen drei;
+     CΩ-Lockerung für A: 828 von 828 Lagen; die drei verfälschten Gegenproben schlagen wie verlangt an.
+   - Diese Zahlen stimmen mit der Ergebnistafel des Berichts überein. Mangel: Referenzen fehlen im Repo.
+
+Alle Pull Requests ändern nur erkundung/ und versuche/.
+Nichts davon hat Status. Gegengelesen ist nur Dots Verdrehungspreis (#2214).

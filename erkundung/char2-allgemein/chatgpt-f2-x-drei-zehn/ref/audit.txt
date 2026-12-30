@@ -1,0 +1,2 @@
+audit signatures 139 [((0, 0), 1), ((1, 0), 9), ((1, 1), 2), ((2, 0), 11), ((2, 1), 46), ((2, 2), 70)]
+mutant independent labels accepts 2 (18, 20, 8) joint gap 1
