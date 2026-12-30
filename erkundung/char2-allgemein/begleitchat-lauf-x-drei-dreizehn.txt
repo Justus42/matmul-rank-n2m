@@ -1,0 +1,15 @@
+Begleitchat, Nachläufe vom 30.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+1. Dot, chatgpt-f2-x-drei-dreizehn (ZIP)
+   - Keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien.
+   - repo-summary12.txt und repo-xii.sha bytegleich mit chatgpt-f2-x-drei-zwoelf/ref/summary12.txt und SHA256SUMS; pappus79.json bytegleich.
+   - Rückgabecode 0, 47 s, „TOTAL 142 closed rows 68 rest rows 74 rest forms 9", „all checks OK".
+
+2. #2221 astra-vh-14-8
+   - Rückgabecode 0, 447 s; alle diff-Vergleiche (scan, summary, result, control, full, masks) ohne Abweichung.
+   - Baut den Löser aus erkundung/char2-allgemein/opus-14-8-d2/h6sim.cpp.
+
+3. #2222 opus-vh-14-8-injektiv
+   - Rückgabecode 0, 1468 s (JOBS=4 auf 2 Kernen), „run.sh: all outputs agree with ref/".
+
+Alle Pull Requests ändern nur erkundung/ und versuche/. Kein Status.

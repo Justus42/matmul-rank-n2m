@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1055.**, der nächste der **1056.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1056.**, der nächste der **1057.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -641,3 +641,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 30.12.2026: Dot Teil X abgelegt (153 Formen offen, ρ′ = 0) und Defektprojektor-Transfer (kein Ausschluss); #2214 (V0 gegengelesen, trägt) und #2215 (Inaktivseite u = 1: keine Untergrenze; .out-Referenzen fehlen) gemergt. Aufträge chatgpt-f2-x-drei-elf, antigravity-gegenlesung-x-drei-acht-bis-zehn; opus-vh-14-8 läuft.
 - 30.12.2026: Dot Teil XI abgelegt (41 Formen offen); #2218 (VIII–X gegengelesen, tragen) und #2217 (14.8 nicht entschieden, H1–H3) gemergt. Aufträge chatgpt-f2-x-drei-zwoelf, opus-vh-14-8-injektiv. H1 (Gegenmodell im lokalen Quotienten) und H3 sind Kandidaten für Fable.
 - 30.12.2026: Dot Teil XII abgelegt (21 injektive Formen offen, k₂ = 1 erledigt). Aufträge chatgpt-f2-x-drei-dreizehn, astra-vh-14-8 (H1, H3); opus-vh-14-8-injektiv läuft. Gegenlesung XI und XII gebündelt, sobald Teil XIII zurück ist.
+- 30.12.2026: Dot Teil XIII abgelegt (9 Formen, Typ R13); #2221 (Astra: 14.8 H1/H3 bedingt auf die ältere 14.8-Kette #2070/#2073) und #2222 (Opus: H2 linear nicht schließbar) gemergt. Achtung: 14.8 war über die ältere Kette schon am 25.12. bedingt ausgeschlossen; die (V-h)-Behandlung ist dazu parallel. Aufträge chatgpt-f2-x-drei-vierzehn, opus-gegenlesung-astra-vh-14-8, antigravity-gegenlesung-x-drei-elf-bis-dreizehn. Astra im Nutzungslimit.

@@ -1,0 +1,10 @@
+pinned XII certificate handoff hashes match
+J dimension, remains, count [((2, False), 65), ((4, False), 3), ((4, True), 74)]
+STRUCTURE ('distinct', (7, 8, 10), (0, 0, 1), (1, 0, 0), 6) 1
+STRUCTURE ('distinct', (8, 7, 10), (0, 0, 1), (0, 1, 0), 6) 1
+STRUCTURE ('distinct', (8, 8, 9), (0, 0, 0), (0, 0, 0), 6) 7
+STRUCTURE ('distinct', (8, 8, 9), (0, 0, 0), (0, 0, 0), 7) 1
+STRUCTURE ('same', (8, 7, 10), (0, 0, 1), (0, 1, 0), 6) 28
+STRUCTURE ('same', (8, 7, 10), (0, 0, 1), (0, 1, 0), 7) 4
+STRUCTURE ('same', (8, 10, 7), (0, 1, 0), (0, 0, 1), 6) 28
+STRUCTURE ('same', (8, 10, 7), (0, 1, 0), (0, 0, 1), 7) 4

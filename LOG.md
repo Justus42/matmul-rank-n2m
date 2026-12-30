@@ -12803,3 +12803,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-dreizehn` (Dot), `astra-vh-14-8` (Codex, Astra medium, H1 und H3 von 14.8; auf Wunsch von Justus). `opus-vh-14-8-injektiv` läuft weiter.
 - Lauf-Datei: `begleitchat-lauf-x-drei-zwoelf.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendsechsundfünfzigster Teil: x.3 Teil XIII, Astra und Opus zu 14.8
+
+- **Abgelegt:** Dots `chatgpt-f2-x-drei-dreizehn.md` mit Prüferordner (nachgelaufen, nicht gegengelesen). 12 der 21 Formen fallen. Es bleiben 9 Formen mit 74 Budgetzeilen, alle vom Typ R13.
+- **Gemergt:** #2221 (Astra: H1 und H3 von 14.8 fallen bedingt auf die ältere 14.8-Kette vom 23. bis 25.12.; aus den Auftragseingängen allein nur Strukturbedingungen), #2222 (Opus: H2 ist mit linearen Tests nicht zu schließen, Gegenmodelle). Beide nachgelaufen, nicht gegengelesen.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-vierzehn` (Dot), `opus-gegenlesung-astra-vh-14-8` (Opus), `antigravity-gegenlesung-x-drei-elf-bis-dreizehn` (Antigravity).
+- Lauf-Datei: `begleitchat-lauf-x-drei-dreizehn.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

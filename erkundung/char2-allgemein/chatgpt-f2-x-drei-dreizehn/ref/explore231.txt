@@ -1,0 +1,10 @@
+TREE 231 10 0 k=0 pass=1 nodes=601 dead=272 cap=1 orbitcuts=373 aut=1344 cross=53406 hall=1 br=64 joint=15 exactleaves=0 points=0
+TREE 231 11 0 k=0 pass=1 nodes=601 dead=283 cap=1 orbitcuts=541 aut=1344 cross=49915 hall=9 br=66 joint=17 exactleaves=0 points=0
+TREE 231 1 0 k=0 pass=1 nodes=601 dead=344 cap=1 orbitcuts=253 aut=1344 cross=77719 hall=7 br=60 joint=10 exactleaves=0 points=0
+TREE 231 2 0 k=0 pass=1 nodes=601 dead=384 cap=1 orbitcuts=103 aut=1344 cross=69881 hall=9 br=136 joint=4 exactleaves=0 points=0
+TREE 231 3 0 k=0 pass=1 nodes=601 dead=385 cap=1 orbitcuts=103 aut=1344 cross=75882 hall=9 br=136 joint=4 exactleaves=0 points=0
+TREE 231 4 0 k=0 pass=1 nodes=601 dead=344 cap=1 orbitcuts=253 aut=1344 cross=80745 hall=7 br=60 joint=10 exactleaves=0 points=0
+TREE 231 6 0 k=0 pass=1 nodes=601 dead=339 cap=1 orbitcuts=355 aut=1344 cross=35402 hall=2 br=54 joint=40 exactleaves=0 points=0
+TREE 231 7 0 k=0 pass=1 nodes=601 dead=355 cap=1 orbitcuts=260 aut=1344 cross=60940 hall=34 br=101 joint=15 exactleaves=0 points=0
+TREE 231 8 0 k=0 pass=1 nodes=601 dead=354 cap=1 orbitcuts=271 aut=1344 cross=63862 hall=20 br=98 joint=15 exactleaves=0 points=0
+TREE 231 9 0 k=0 pass=1 nodes=601 dead=330 cap=1 orbitcuts=340 aut=1344 cross=39323 hall=19 br=58 joint=35 exactleaves=0 points=0
