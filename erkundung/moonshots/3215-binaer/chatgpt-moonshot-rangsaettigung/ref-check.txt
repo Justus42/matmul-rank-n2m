@@ -1,0 +1,38 @@
+counterprobe rank-tight but mutable (6, 4, 2, ((2, 3), (3, 1)))
+counterprobe invalid balance rejected
+counterprobe unsaturated opposite flatten rejected
+counterprobe corrupted Brent rejected
+input s0 Brent 9216 exact
+ dimension 2 [('one full flatten', 651)]
+ dimension 3 [('balanced', 4), ('one full flatten', 1391)]
+ dimension 4 [('balanced', 31), ('old defect 1', 3), ('old defect 2', 1), ('one full flatten', 616)]
+ small kernel s0 5 (0, 1, 4, 5, 8, 9, 12, 13, 18, 19, 22, 23, 26, 27, 30, 31, 32, 33, 36, 37, 40, 41, 44, 45, 50, 51, 54, 55, 58, 59, 62, 63) 39 (446, 436, 10, ((39, 1), (41, 33), (42, 990)))
+ dimension 5 [('balanced', 7), ('balanced+small kernel', 1), ('not certified', 19), ('one full flatten', 36)]
+ open 5D [(16, 59), (8, 49), (40, 45), (4, 42), (20, 40), (12, 50), (60, 46), (2, 47), (34, 49), (10, 43), (42, 53), (1, 44), (17, 44), (5, 43), (21, 45), (3, 50), (51, 48), (15, 49), (63, 49)]
+input s2 Brent 9216 exact
+ dimension 2 [('one full flatten', 651)]
+ dimension 3 [('balanced', 6), ('one full flatten', 1389)]
+ dimension 4 [('balanced', 44), ('old defect 1', 2), ('old defect 2', 2), ('one full flatten', 603)]
+ dimension 5 [('balanced', 12), ('not certified', 21), ('one full flatten', 30)]
+ open 5D [(32, 54), (16, 37), (48, 38), (8, 43), (40, 46), (4, 39), (20, 49), (12, 43), (60, 46), (2, 38), (34, 47), (10, 46), (42, 47), (1, 37), (17, 53), (5, 49), (21, 53), (3, 54), (51, 47), (15, 46), (63, 47)]
+input s3 Brent 9216 exact
+ dimension 2 [('one full flatten', 651)]
+ dimension 3 [('balanced', 4), ('one full flatten', 1391)]
+ dimension 4 [('balanced', 31), ('old defect 1', 3), ('old defect 2', 1), ('one full flatten', 616)]
+ small kernel s3 5 (0, 1, 4, 5, 8, 9, 12, 13, 18, 19, 22, 23, 26, 27, 30, 31, 32, 33, 36, 37, 40, 41, 44, 45, 50, 51, 54, 55, 58, 59, 62, 63) 39 (446, 436, 10, ((39, 1), (41, 33), (42, 990)))
+ dimension 5 [('balanced', 7), ('balanced+small kernel', 1), ('not certified', 19), ('one full flatten', 36)]
+ open 5D [(16, 59), (8, 49), (40, 45), (4, 42), (20, 40), (12, 50), (60, 46), (2, 47), (34, 49), (10, 43), (42, 53), (1, 44), (17, 44), (5, 43), (21, 45), (3, 50), (51, 48), (15, 49), (63, 49)]
+input s4 Brent 9216 exact
+ dimension 2 [('one full flatten', 651)]
+ dimension 3 [('balanced', 4), ('one full flatten', 1391)]
+ dimension 4 [('balanced', 31), ('old defect 1', 3), ('old defect 2', 1), ('one full flatten', 616)]
+ small kernel s4 5 (0, 1, 4, 5, 8, 9, 12, 13, 18, 19, 22, 23, 26, 27, 30, 31, 32, 33, 36, 37, 40, 41, 44, 45, 50, 51, 54, 55, 58, 59, 62, 63) 39 (446, 436, 10, ((39, 1), (41, 33), (42, 990)))
+ dimension 5 [('balanced', 7), ('balanced+small kernel', 1), ('not certified', 19), ('one full flatten', 36)]
+ open 5D [(16, 59), (8, 49), (40, 45), (4, 42), (20, 40), (12, 50), (60, 46), (2, 47), (34, 49), (10, 43), (42, 53), (1, 44), (17, 44), (5, 43), (21, 45), (3, 50), (51, 48), (15, 49), (63, 49)]
+input s5 Brent 9216 exact
+ dimension 2 [('one full flatten', 651)]
+ dimension 3 [('balanced', 4), ('one full flatten', 1391)]
+ dimension 4 [('balanced', 31), ('old defect 1', 3), ('old defect 2', 1), ('one full flatten', 616)]
+ small kernel s5 5 (0, 1, 4, 5, 8, 9, 12, 13, 18, 19, 22, 23, 26, 27, 30, 31, 32, 33, 36, 37, 40, 41, 44, 45, 50, 51, 54, 55, 58, 59, 62, 63) 39 (446, 436, 10, ((39, 1), (41, 33), (42, 990)))
+ dimension 5 [('balanced', 7), ('balanced+small kernel', 1), ('not certified', 19), ('one full flatten', 36)]
+ open 5D [(16, 59), (8, 49), (40, 45), (4, 42), (20, 40), (12, 50), (60, 46), (2, 47), (34, 49), (10, 43), (42, 53), (1, 44), (17, 44), (5, 43), (21, 45), (3, 50), (51, 48), (15, 49), (63, 49)]

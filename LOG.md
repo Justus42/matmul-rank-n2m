@@ -12826,3 +12826,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neue Aufträge:** `opus-gegenlesung-x-drei-vierzehn`, `antigravity-gegenlesung-14-8-eingaenge`, `opus-lagebild-siebzig`.
 - Lauf-Datei: `begleitchat-lauf-x-drei-vierzehn.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendneunundfünfzigster Teil: drei Moonshots von Dot
+
+- **Abgelegt** (ohne Auftragsdatei, nachgelaufen, nicht gegengelesen):
+  - `erkundung/moonshots/3215-binaer/chatgpt-moonshot-rangsaettigung.md`: gewichtete Rangsättigung; alle 4D-Linksfenster der fünf 79er starr, im Blockbau 640 von 651. Obere Steigung bleibt 79/16.
+  - `erkundung/moonshots/chatgpt-moonshot-f2-relationsfreiheit.md`: freie Koeffizientenblöcke der H-Relationen (A2, B, C), Satz D, S1; Steigung 212259/43405.
+  - `erkundung/moonshots/chatgpt-moonshot-f2-frobenius-kanalpreis.md`: polarisierter Kanalpreis P, Moore-Normierung M; Steigung 16632/3401 (≈ 4,89033). Mehrrelations-Starrheit durch einen binären 246er widerlegt.
+- Beide Zertifikate vom Begleitchat unabhängig nachgerechnet. Lauf-Datei: `erkundung/moonshots/begleitchat-lauf-moonshots-dot.txt`.
+- **Neuer Auftrag:** `opus-gegenlesung-moonshot-f2-steigung`.
+- Gestapelt auf die noch offene Ablage des tausendachtundfünfzigsten Teils.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
