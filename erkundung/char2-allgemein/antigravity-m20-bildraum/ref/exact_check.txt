@@ -1,0 +1,39 @@
+== 1. Exakter Test W0 <= B (m19 und alle 7 Bahnen von m20) ==
+m19 (W0 <= B, d0=1): j=1:1(rows=0,max_rk=0/6) j=2:21(rows=4,max_rk=4/9) j=3:196(rows=8,max_rk=8/12) j=4:1071(rows=12,max_rk=12/15) j=5:3801(rows=16,max_rk=16/18) j=6:9198(rows=20,max_rk=20/21) total=14288
+  Gegenprobe (ohne st-Koeffizient bei j=6): fake_hits_rk>=21 = 9198 / 9198
+m20-Orbit-0 (W0 <= B, d0=1): j=1:1(rows=2,max_rk=0/7) j=2:33(rows=6,max_rk=4/10) j=3:478(rows=10,max_rk=8/13) j=4:4018(rows=14,max_rk=12/16) j=5:21861(rows=18,max_rk=16/19) j=6:81385(rows=22,max_rk=20/22) total=107776
+m20-Orbit-1 (W0 <= B, d0=2): j=2:1(rows=6,max_rk=4/10) j=3:33(rows=10,max_rk=8/13) j=4:446(rows=14,max_rk=12/16) j=5:3390(rows=18,max_rk=16/19) j=6:16426(rows=22,max_rk=20/22) total=20296
+m20-Orbit-2 (W0 <= B, d0=2): j=2:1(rows=6,max_rk=4/10) j=3:29(rows=10,max_rk=8/13) j=4:368(rows=14,max_rk=12/16) j=5:2705(rows=18,max_rk=16/19) j=6:12853(rows=22,max_rk=20/22) total=15956
+m20-Orbit-3 (W0 <= B, d0=3): j=3:1(rows=10,max_rk=8/13) j=4:25(rows=14,max_rk=12/16) j=5:274(rows=18,max_rk=16/19) j=6:1744(rows=22,max_rk=20/22) total=2044
+m20-Orbit-4 (W0 <= B, d0=3): j=3:1(rows=10,max_rk=8/13) j=4:25(rows=14,max_rk=12/16) j=5:274(rows=18,max_rk=16/19) j=6:1744(rows=22,max_rk=20/22) total=2044
+m20-Orbit-5 (W0 <= B, d0=4): j=4:1(rows=14,max_rk=12/16) j=5:21(rows=18,max_rk=16/19) j=6:196(rows=22,max_rk=20/22) total=218
+  Gegenprobe (ohne st-Koeffizient bei j=6): fake_hits_rk>=22 = 196 / 196
+m20-Orbit-6 (W0 <= B, d0=4): j=4:1(rows=14,max_rk=12/16) j=5:21(rows=18,max_rk=16/19) j=6:196(rows=22,max_rk=20/22) total=218
+
+== 2. Exakte (B0,T)-Siebung fuer k0 < d0 (Orbits 1..6) ==
+m20-Orbit-1 (k0 < d0, Zielrang 22):
+  k0=0 #B0=1 surv(B0,T)=18 max_U=24 exact_checked=0 max_rk=-1 hit>=22=0
+  k0=1 #B0=3 surv(B0,T)=21 max_U=23 exact_checked=0 max_rk=-1 hit>=22=0
+m20-Orbit-2 (k0 < d0, Zielrang 22):
+  k0=0 #B0=1 surv(B0,T)=17 max_U=24 exact_checked=0 max_rk=-1 hit>=22=0
+  k0=1 #B0=3 surv(B0,T)=14 max_U=23 exact_checked=0 max_rk=-1 hit>=22=0
+m20-Orbit-3 (k0 < d0, Zielrang 22):
+  k0=0 #B0=1 surv(B0,T)=6 max_U=24 exact_checked=0 max_rk=-1 hit>=22=0
+  k0=1 #B0=7 surv(B0,T)=23 max_U=23 exact_checked=0 max_rk=-1 hit>=22=0
+  k0=2 #B0=7 surv(B0,T)=8 max_U=23 exact_checked=0 max_rk=-1 hit>=22=0
+m20-Orbit-4 (k0 < d0, Zielrang 22):
+  k0=0 #B0=1 surv(B0,T)=6 max_U=24 exact_checked=0 max_rk=-1 hit>=22=0
+  k0=1 #B0=7 surv(B0,T)=21 max_U=23 exact_checked=2 max_rk=21 hit>=22=0
+  k0=2 #B0=7 surv(B0,T)=8 max_U=23 exact_checked=0 max_rk=-1 hit>=22=0
+m20-Orbit-5 (k0 < d0, Zielrang 22):
+  k0=0 #B0=1 surv(B0,T)=0 max_U=-1 exact_checked=0 max_rk=-1 hit>=22=0
+  k0=1 #B0=15 surv(B0,T)=0 max_U=-1 exact_checked=0 max_rk=-1 hit>=22=0
+  k0=2 #B0=35 surv(B0,T)=3 max_U=22 exact_checked=3 max_rk=19 hit>=22=0
+  k0=3 #B0=15 surv(B0,T)=0 max_U=-1 exact_checked=0 max_rk=-1 hit>=22=0
+m20-Orbit-6 (k0 < d0, Zielrang 22):
+  k0=0 #B0=1 surv(B0,T)=0 max_U=-1 exact_checked=0 max_rk=-1 hit>=22=0
+  k0=1 #B0=15 surv(B0,T)=0 max_U=-1 exact_checked=0 max_rk=-1 hit>=22=0
+  k0=2 #B0=35 surv(B0,T)=2 max_U=22 exact_checked=2 max_rk=22 hit>=22=2
+  k0=3 #B0=15 surv(B0,T)=0 max_U=-1 exact_checked=0 max_rk=-1 hit>=22=0
+
+EXACT_CHECK: OK

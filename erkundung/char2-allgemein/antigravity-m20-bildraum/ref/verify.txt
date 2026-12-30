@@ -1,0 +1,44 @@
+== Teil A: Positivtest m = 19 (d_free = 1, W = P_1, dim W = 3) ==
+dim_G=3 dim_A=15 sum_ker=14 rk_eps=14 dim_W0=1 dim_WP=[3, 3, 3, 3, 3, 3, 3] dim_RW=3 ker_l=[0, 0, 0, 0, 0, 0, 0]
+Basisunabhaengigkeit, Eichlinearitaet in N und (adm(N)+W0)/W0: OK
+aug_rk(W0)=0/6  aug_rk(W_P1)=8/12
+
+== Teil B: GL2(F2) x GL3(F2)-Bahnen von W <= F2^2 x P1 (dim 4) ==
+GL2=6 GL3=168 Unterraeume=651 Bahnen=7
+Orbit 0: Groesse= 21 Stab= 48 W_perp=[(x1,0), (x0,0)]
+  W=[(0,x2), (0,x1), (0,x0), (x2,0)]
+  dim_G=6 dim_A=18 sum_ker=17 rk_eps=17 dim_W0=1 dim_WP=[4, 4, 4, 3, 3, 3, 3] dim_RW=3 eval_rk(0,1,2)=(0, 3, 4) ker_l=[0, 0, 0, 2, 0, 0, 0]
+Orbit 1: Groesse=  7 Stab=144 W_perp=[(0,x0), (x0,0)]
+  W=[(0,x2), (0,x1), (x2,0), (x1,0)]
+  dim_G=6 dim_A=18 sum_ker=16 rk_eps=16 dim_W0=2 dim_WP=[6, 4, 4, 4, 4, 4, 4] dim_RW=2 eval_rk(0,1,2)=(1, 0, 6) ker_l=[0, 0, 0, 0, 0, 0, 0]
+Orbit 2: Groesse=126 Stab=  8 W_perp=[(0,x0), (x1,0)]
+  W=[(0,x2), (0,x1), (x2,0), (x0,0)]
+  dim_G=6 dim_A=18 sum_ker=16 rk_eps=16 dim_W0=2 dim_WP=[5, 5, 4, 4, 4, 4, 4] dim_RW=2 eval_rk(0,1,2)=(0, 2, 5) ker_l=[0, 0, 0, 0, 0, 0, 0]
+Orbit 3: Groesse= 63 Stab= 16 W_perp=[(x1,x0), (x0,0)]
+  W=[(0,x2), (0,x1), (x1,x0), (x2,0)]
+  dim_G=6 dim_A=18 sum_ker=15 rk_eps=15 dim_W0=3 dim_WP=[6, 5, 5, 5, 5, 5, 5] dim_RW=2 eval_rk(0,1,2)=(0, 1, 6) ker_l=[0, 0, 0, 0, 0, 0, 0]
+Orbit 4: Groesse=252 Stab=  4 W_perp=[(x1,x0), (x2,0)]
+  W=[(0,x2), (0,x1), (x1,x0), (x0,0)]
+  dim_G=6 dim_A=18 sum_ker=15 rk_eps=15 dim_W0=3 dim_WP=[5, 5, 5, 6, 5, 5, 5] dim_RW=1 eval_rk(0,1,2)=(0, 1, 6) ker_l=[0, 0, 0, 0, 0, 0, 0]
+Orbit 5: Groesse= 14 Stab= 72 W_perp=[(x0,x1), (x0+x1,x0)]
+  W=[(0,x2), (x0+x1,x1), (x1,x0), (x2,0)]
+  dim_G=6 dim_A=18 sum_ker=14 rk_eps=14 dim_W0=4 dim_WP=[6, 6, 6, 6, 6, 6, 6] dim_RW=2 eval_rk(0,1,2)=(0, 0, 7) ker_l=[0, 0, 0, 0, 0, 0, 0]
+Orbit 6: Groesse=168 Stab=  6 W_perp=[(x0,x1), (x2,x0)]
+  W=[(0,x2), (x0,x1), (x2,x0), (x1,0)]
+  dim_G=6 dim_A=18 sum_ker=14 rk_eps=14 dim_W0=4 dim_WP=[6, 6, 6, 6, 6, 6, 6] dim_RW=0 eval_rk(0,1,2)=(0, 0, 7) ker_l=[0, 0, 0, 0, 0, 0, 0]
+
+== Teil C: Gegenmodelle CM #1 und CM #2 in Orbit 6 (Rang 22/22) ==
+CM #1: dim_B=6 roles=[0, 0, 1, 3, 5, 7] rk(S/HP2)=2/2 Zeilen_je_Gerade=[4, 3, 3, 3, 3, 3, 3] Zeilen=22 Koszul_N=18/18 aug_rk=22/22 Eichungsverschoben=22/22
+  e(i,0)=[(0, 1), (0, 0), (1, 0)] e(i,1)=[(1, 0), (0, 1), (0, 0)]
+CM #2: dim_B=6 roles=[0, 0, 1, 3, 5, 7] rk(S/HP2)=2/2 Zeilen_je_Gerade=[4, 3, 3, 3, 3, 3, 3] Zeilen=22 Koszul_N=18/18 aug_rk=22/22 Eichungsverschoben=22/22
+  e(i,0)=[(0, 1), (0, 0), (1, 1)] e(i,1)=[(1, 1), (0, 1), (0, 0)]
+
+== Teil D: Gegenproben ==
+Gegenprobe 1 (m19 W0 ohne st-Koeffizient): aug_rk=6/6 (echt: 0/6), Basisabweichungen=28
+Gegenprobe 2 (Orbit-0-Projektion auf m19): dim_B=6 rk(Orbit0)=20 rk(Proj21)=19 <= rk(m19)=19
+Gegenprobe 3 (Orbit-6 W0 mit/ohne st-Koeffizient): mit_st=12/16 ohne_st=16/16
+
+== Teil E: Profilarithmetik m = 20, r = 98 (k = 2) ==
+m=20 r=98 k=2 profil=(0, 0, 0, 4, 6): dimJ=20 dimHP1=18 dim(J/HP1)=2 dimHP2=36 dimS=38 dim(S/HP2)=2 dimC=60 |Omega|=dimJ30=22 |Y|=76 dim(J30/Koszul)=4
+
+ERGEBNIS: OK
