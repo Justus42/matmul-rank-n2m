@@ -1,0 +1,6 @@
+# Inactive model A: kappa = 11, rho' = 0, target (j, b) = (14, 25).
+# Found by: python3 climb.py 11 14 25 4 6000 (deterministic for this seed).
+# LINES: oriented left pairs (p_i, q_i); points are 3-bit integers.
+# K: generators of K in F_2^{22}, coordinate a_i = bit 2i, b_i = bit 2i+1.
+LINES 6,4 4,1 2,6 3,6 2,7 3,1 4,3 2,5 1,6 2,3 6,1
+K 3403776 2099208 131232 1048577 278544 3075 532480 972

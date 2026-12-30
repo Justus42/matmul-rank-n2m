@@ -1,0 +1,62 @@
+JMASK 24 1 18 {(5, True): 4, (6, False): 14}
+BOUND 24 5 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 24 5 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+BOUND 24 6 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 24 6 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+JMASK 25 1 18 {(5, True): 4, (6, False): 14}
+BOUND 25 5 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 25 5 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+BOUND 25 6 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 25 6 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+JMASK 26 1 18 {(5, True): 4, (6, False): 14}
+BOUND 26 5 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 26 5 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+BOUND 26 6 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 26 6 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+JMASK 27 1 1 {(6, False): 1}
+BOUND 27 6 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 27 6 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+JMASK 28 1 18 {(5, True): 4, (6, False): 14}
+BOUND 28 5 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 28 5 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+BOUND 28 6 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 28 6 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+JMASK 29 1 1 {(6, False): 1}
+BOUND 29 6 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 29 6 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+JMASK 78 2 16 {(6, False): 16}
+BOUND 78 6 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 78 6 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+JMASK 79 2 16 {(6, False): 16}
+BOUND 79 6 11 [('entries', 14592), ('missing key', 5616), ('pure slice', 6), ('shapes', 57), ('slice', 8976)]
+BOUND 79 6 12 [('entries', 96), ('missing key', 48), ('shapes', 6), ('slice', 48)]
+JMASK 80 2 0 {}
+JMASK 81 2 0 {}
+JMASK 82 2 0 {}
+JMASK 97 0 62 {(6, False): 62}
+JMASK 101 0 135 {(6, False): 127, (7, False): 8}
+JMASK 102 0 62 {(6, False): 62}
+JMASK 108 0 135 {(6, False): 127, (7, False): 8}
+JMASK 109 0 62 {(6, False): 62}
+JMASK 112 0 164 {(6, False): 152, (7, False): 12}
+JMASK 113 0 135 {(6, False): 127, (7, False): 8}
+JMASK 114 0 135 {(6, False): 127, (7, False): 8}
+JMASK 115 0 62 {(6, False): 62}
+JMASK 150 0 62 {(6, False): 62}
+JMASK 157 0 135 {(6, False): 127, (7, False): 8}
+JMASK 158 0 62 {(6, False): 62}
+JMASK 169 0 135 {(6, False): 127, (7, False): 8}
+JMASK 170 0 62 {(6, False): 62}
+JMASK 175 0 164 {(6, False): 152, (7, False): 12}
+JMASK 176 0 135 {(6, False): 127, (7, False): 8}
+JMASK 177 0 135 {(6, False): 127, (7, False): 8}
+JMASK 178 0 62 {(6, False): 62}
+JMASK 204 0 23 {(6, False): 23}
+JMASK 211 0 39 {(6, False): 39}
+JMASK 212 0 23 {(6, False): 23}
+JMASK 223 0 39 {(6, False): 39}
+JMASK 224 0 23 {(6, False): 23}
+JMASK 231 0 107 {(6, False): 103, (7, False): 4}
+JMASK 232 0 39 {(6, False): 39}
+JMASK 233 0 39 {(6, False): 39}
+JMASK 234 0 23 {(6, False): 23}

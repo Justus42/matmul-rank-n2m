@@ -12779,3 +12779,12 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-zehn` (Dot), `opus-vh-14-8`, `opus-omega-inaktivseite` (Opus), `antigravity-gegenlesung-verdrehungspreis` (Antigravity).
 - Lauf-Datei: `begleitchat-lauf-nachtsitzung.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausenddreiundfünfzigster Teil: x.3 Teil X, Defektprojektor und zwei Agentenberichte
+
+- **Abgelegt:** Dots `chatgpt-f2-x-drei-zehn.md` mit Prüferordner (nachgelaufen, nicht gegengelesen). B10, GL10 und IQ10 nehmen 58 der 211 Formen heraus. Es bleiben 153 Formen (20 mit k₂ = 1, 133 mit k₂ = 0), alle ρ′ = 0.
+- **Abgelegt:** Dots `chatgpt-defektprojektor-transfer-333.md` mit Prüferordner (nachgelaufen, nicht gegengelesen): Defektprojektor und Slotdualitätstest, kein Ausschluss.
+- **Gemergt:** #2214 (Helium liest Dots Verdrehungspreis gegen: alle Punkte tragen, teils mit Präzisierung), #2215 (Opus, Inaktivseite bei u = 1: keine Registerzeile fällt durch N6Ω und SLOT allein, keine Untergrenze, Gegenmodelle; die `.out`-Referenzen fehlen wegen `.gitignore`, von Hand nachgerechnet).
+- **Neue Aufträge:** `chatgpt-f2-x-drei-elf` (Dot), `antigravity-gegenlesung-x-drei-acht-bis-zehn` (Antigravity). `opus-vh-14-8` läuft weiter.
+- Lauf-Datei: `begleitchat-lauf-x-drei-zehn.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
