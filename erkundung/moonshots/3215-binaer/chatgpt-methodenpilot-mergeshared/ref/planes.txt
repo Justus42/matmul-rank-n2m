@@ -1,0 +1,20 @@
+input s0
+plane-card sizes 2934 373 rank2 supports 118 117 loss hist L [(4, 2912), (7, 22)] D [(1, 31), (2, 295), (3, 15), (4, 32)] generic bounds 2 3
+generic output high-line types [((10, 2), 10)]
+potential >= 9 pairs 7524 nondegenerate 544 hist (potential,pairing) [((9, 0), 97), ((9, 1), 292), ((9, 2), 59), ((10, 3), 25), ((11, 2), 59), ((11, 3), 12)] best among these 9 generic cap 6 witness cuts (4, 12, 40, 8)
+input s2
+plane-card sizes 1957 584 rank2 supports 117 107 loss hist L [(4, 1937), (7, 20)] D [(1, 21), (2, 482), (3, 16), (4, 64), (6, 1)] generic bounds 2 3
+generic output high-line types [((10, 2), 16)]
+potential >= 9 pairs 13197 nondegenerate 1086 hist (potential,pairing) [((9, 0), 118), ((9, 1), 404), ((9, 2), 99), ((10, 2), 207), ((10, 3), 137), ((11, 2), 92), ((11, 3), 28), ((13, 4), 1)] best among these 9 generic cap 8 witness cuts (1, 1537, 513, 4097)
+input s3
+plane-card sizes 2934 373 rank2 supports 118 117 loss hist L [(4, 2912), (7, 22)] D [(1, 31), (2, 295), (3, 15), (4, 32)] generic bounds 2 3
+generic output high-line types [((10, 2), 10)]
+potential >= 9 pairs 7524 nondegenerate 544 hist (potential,pairing) [((9, 0), 97), ((9, 1), 292), ((9, 2), 59), ((10, 3), 25), ((11, 2), 59), ((11, 3), 12)] best among these 9 generic cap 6 witness cuts (4, 12, 40, 8)
+input s4
+plane-card sizes 2934 373 rank2 supports 118 117 loss hist L [(4, 2912), (7, 22)] D [(1, 31), (2, 295), (3, 15), (4, 32)] generic bounds 2 3
+generic output high-line types [((10, 2), 10)]
+potential >= 9 pairs 7524 nondegenerate 544 hist (potential,pairing) [((9, 0), 97), ((9, 1), 292), ((9, 2), 59), ((10, 3), 25), ((11, 2), 59), ((11, 3), 12)] best among these 9 generic cap 6 witness cuts (4, 12, 40, 8)
+input s5
+plane-card sizes 2934 373 rank2 supports 118 117 loss hist L [(4, 2912), (7, 22)] D [(1, 31), (2, 295), (3, 15), (4, 32)] generic bounds 2 3
+generic output high-line types [((10, 2), 10)]
+potential >= 9 pairs 7524 nondegenerate 544 hist (potential,pairing) [((9, 0), 97), ((9, 1), 292), ((9, 2), 59), ((10, 3), 25), ((11, 2), 59), ((11, 3), 12)] best among these 9 generic cap 6 witness cuts (4, 12, 40, 8)

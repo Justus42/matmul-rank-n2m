@@ -1,0 +1,4 @@
+212_2_0.txt initial 3270
+0 rank 29 pure 25 counts {'Brent': 15, 'actdep': 2}
+20 rank 35 pure 25 counts {'Brent': 212, 'actdep': 2, 'right': 1}
+STOP 24 unknown {'Brent': 241, 'actdep': 2, 'right': 1}

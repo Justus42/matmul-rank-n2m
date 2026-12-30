@@ -1,0 +1,3 @@
+TREE 212 2 0 k=0 pass=0 nodes=251 dead=154 cap=0 orbitcuts=318 aut=1344 cross=30098 hall=3 br=32 joint=23 exactleaves=0 points=0
+TREE 224 0 0 k=0 pass=0 nodes=252 dead=154 cap=0 orbitcuts=318 aut=1344 cross=28221 hall=3 br=32 joint=23 exactleaves=0 points=0
+TREE 234 0 0 k=0 pass=0 nodes=248 dead=146 cap=0 orbitcuts=294 aut=1344 cross=28631 hall=4 br=27 joint=24 exactleaves=0 points=0

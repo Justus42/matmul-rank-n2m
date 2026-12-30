@@ -1,0 +1,4 @@
+lin: R_U orbits 15 k_H fails 1
+full: pair orbits 8012 column triples with an allowed pair 234
+full: R_U total 3309747 all planes allowed 136164
+full: GL_3-orbits 815 k_H fails 0

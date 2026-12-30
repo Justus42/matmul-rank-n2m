@@ -1,0 +1,27 @@
+defect-one window (0, 1, 2, 3, 32, 33, 34, 35) target rank 19 pure core 16 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 32, 36, 40, 44) target rank 20 pure core 17 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 34, 38, 42, 46) target rank 20 pure core 17 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-two deferred s0 (0, 5, 10, 15, 34, 39, 40, 45)
+input s0 new extensions 0 cut loss []
+defect-one window (0, 1, 2, 3, 20, 21, 22, 23) target rank 18 pure core 15 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 17, 21, 25, 29) target rank 18 pure core 15 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 51, 55, 59, 63) target rank 18 pure core 15 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 5, 10, 15, 17, 20, 27, 30) target rank 21 pure core 18 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 15, 16, 31, 32, 47, 48, 63) target rank 18 pure core 15 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 15, 20, 27, 39, 40, 51, 60) target rank 21 pure core 18 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+input s2 new extensions 0 cut loss []
+defect-one window (0, 1, 2, 3, 32, 33, 34, 35) target rank 19 pure core 16 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 32, 36, 40, 44) target rank 20 pure core 17 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 34, 38, 42, 46) target rank 20 pure core 17 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-two deferred s3 (0, 5, 10, 15, 34, 39, 40, 45)
+input s3 new extensions 0 cut loss []
+defect-one window (0, 1, 2, 3, 32, 33, 34, 35) target rank 19 pure core 16 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 32, 36, 40, 44) target rank 20 pure core 17 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 34, 38, 42, 46) target rank 20 pure core 17 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-two deferred s4 (0, 5, 10, 15, 34, 39, 40, 45)
+input s4 new extensions 0 cut loss []
+defect-one window (0, 1, 2, 3, 32, 33, 34, 35) target rank 19 pure core 16 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 32, 36, 40, 44) target rank 20 pure core 17 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-one window (0, 4, 8, 12, 34, 38, 42, 46) target rank 20 pure core 17 required colors 4 intersection dims [(0, 34), (1, 1)] candidate extensions 1 pure extensions 1 new 0
+defect-two deferred s5 (0, 5, 10, 15, 34, 39, 40, 45)
+input s5 new extensions 0 cut loss []

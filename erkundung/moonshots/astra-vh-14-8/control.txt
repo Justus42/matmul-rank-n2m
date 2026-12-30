@@ -1,0 +1,1 @@
+closure 101 dimensions [6, 5, 4, 6, 6, 6, 6] joined ranks [20, 20, 20, 20, 22, 20, 22] cost [6, 5, 4, 6, 6, 6, 6]

@@ -1,0 +1,28 @@
+defect2 intersection order 2 dims [(0, 1), (2, 7), (4, 4), (5, 1), (6, 2), (7, 2), (8, 4)] nonzero q 1425
+defect2 intersection order 3 dims [(0, 27), (2, 6), (4, 2)] nonzero q 39
+defect2 intersection order 4 dims [(0, 34), (2, 1)] nonzero q 3
+defect2 intersection order 5 dims [(0, 21)] nonzero q 0
+defect2 (0, 5, 10, 15, 34, 39, 40, 45) target rank 21 pure core 15 plane cands 46711 capacity hist [(5, 42924), (6, 3660), (7, 126), (8, 1)] capacity >=8 1 pure extensions 1 new 0
+original color sum 23 23
+s0 new plane extensions 0 cut hist []
+defect2 intersection order 2 dims [(0, 1), (2, 7), (4, 4), (5, 1), (6, 2), (7, 2), (8, 4)] nonzero q 1425
+defect2 intersection order 3 dims [(0, 27), (2, 6), (4, 2)] nonzero q 39
+defect2 intersection order 4 dims [(0, 34), (2, 1)] nonzero q 3
+defect2 intersection order 5 dims [(0, 21)] nonzero q 0
+defect2 (0, 5, 10, 15, 34, 39, 40, 45) target rank 21 pure core 15 plane cands 46711 capacity hist [(5, 42924), (6, 3660), (7, 126), (8, 1)] capacity >=8 1 pure extensions 1 new 0
+original color sum 23 23
+s3 new plane extensions 0 cut hist []
+defect2 intersection order 2 dims [(0, 1), (2, 7), (4, 4), (5, 1), (6, 2), (7, 2), (8, 4)] nonzero q 1425
+defect2 intersection order 3 dims [(0, 27), (2, 6), (4, 2)] nonzero q 39
+defect2 intersection order 4 dims [(0, 34), (2, 1)] nonzero q 3
+defect2 intersection order 5 dims [(0, 21)] nonzero q 0
+defect2 (0, 5, 10, 15, 34, 39, 40, 45) target rank 21 pure core 15 plane cands 46711 capacity hist [(5, 42924), (6, 3660), (7, 126), (8, 1)] capacity >=8 1 pure extensions 1 new 0
+original color sum 23 23
+s4 new plane extensions 0 cut hist []
+defect2 intersection order 2 dims [(0, 1), (2, 7), (4, 4), (5, 1), (6, 2), (7, 2), (8, 4)] nonzero q 1425
+defect2 intersection order 3 dims [(0, 27), (2, 6), (4, 2)] nonzero q 39
+defect2 intersection order 4 dims [(0, 34), (2, 1)] nonzero q 3
+defect2 intersection order 5 dims [(0, 21)] nonzero q 0
+defect2 (0, 5, 10, 15, 34, 39, 40, 45) target rank 21 pure core 15 plane cands 46711 capacity hist [(5, 42924), (6, 3660), (7, 126), (8, 1)] capacity >=8 1 pure extensions 1 new 0
+original color sum 23 23
+s5 new plane extensions 0 cut hist []

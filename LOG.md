@@ -12803,3 +12803,18 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-dreizehn` (Dot), `astra-vh-14-8` (Codex, Astra medium, H1 und H3 von 14.8; auf Wunsch von Justus). `opus-vh-14-8-injektiv` läuft weiter.
 - Lauf-Datei: `begleitchat-lauf-x-drei-zwoelf.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendsechsundfünfzigster Teil: x.3 Teil XIII, Astra und Opus zu 14.8
+
+- **Abgelegt:** Dots `chatgpt-f2-x-drei-dreizehn.md` mit Prüferordner (nachgelaufen, nicht gegengelesen). 12 der 21 Formen fallen. Es bleiben 9 Formen mit 74 Budgetzeilen, alle vom Typ R13.
+- **Gemergt:** #2221 (Astra: H1 und H3 von 14.8 fallen bedingt auf die ältere 14.8-Kette vom 23. bis 25.12.; aus den Auftragseingängen allein nur Strukturbedingungen), #2222 (Opus: H2 ist mit linearen Tests nicht zu schließen, Gegenmodelle). Beide nachgelaufen, nicht gegengelesen.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-vierzehn` (Dot), `opus-gegenlesung-astra-vh-14-8` (Opus), `antigravity-gegenlesung-x-drei-elf-bis-dreizehn` (Antigravity).
+- Lauf-Datei: `begleitchat-lauf-x-drei-dreizehn.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendsiebenundfünfzigster Teil: Dots Methodenpilot MergeShared
+
+- **Abgelegt:** Dots `erkundung/moonshots/3215-binaer/chatgpt-methodenpilot-mergeshared.md` mit Prüferordner (Auftrag im Chat; nachgelaufen, nicht gegengelesen). Import der MergeShared-Methode aus matmulcatalog #132 auf die binären 79er: keine neue Schranke. Verlustformel LP; ein gemischter Einspaltenschnitt spart höchstens 4, ein Zweierschnitt höchstens 9. Alle 3D- und 645 von 651 4D-Linksfenster der fünf 79er sind starr; sechs 4D-Fenster je 79er bleiben offen. Die binäre obere Steigung bleibt 79/16.
+- Lauf-Datei: `erkundung/moonshots/3215-binaer/begleitchat-lauf-methodenpilot-mergeshared.txt`.
+- Gestapelt auf die noch offene Ablage des tausendsechsundfünfzigsten Teils.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

@@ -1,0 +1,5 @@
+4D defect1 s0 hist (candidates,pure extensions,pure surplus) [((1, 1, 0), 15), ((12, 1, 0), 3)] remaining defect>=2 17 mutable []
+4D defect1 s2 hist (candidates,pure extensions,pure surplus) [((1, 1, 0), 34), ((12, 1, 0), 2)] remaining defect>=2 12 mutable []
+4D defect1 s3 hist (candidates,pure extensions,pure surplus) [((1, 1, 0), 15), ((12, 1, 0), 3)] remaining defect>=2 17 mutable []
+4D defect1 s4 hist (candidates,pure extensions,pure surplus) [((1, 1, 0), 15), ((12, 1, 0), 3)] remaining defect>=2 17 mutable []
+4D defect1 s5 hist (candidates,pure extensions,pure surplus) [((1, 1, 0), 15), ((12, 1, 0), 3)] remaining defect>=2 17 mutable []

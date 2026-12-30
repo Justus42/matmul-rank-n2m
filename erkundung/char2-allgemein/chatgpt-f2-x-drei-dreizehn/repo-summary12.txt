@@ -1,0 +1,348 @@
+ROW 51_0_0.txt 1 PASS N12
+ROW 51_1_0.txt 1 PASS N12
+ROW 51_2_0.txt 1 PASS N12
+ROW 51_3_0.txt 1 PASS N12
+ROW 51_4_0.txt 1 PASS N12
+ROW 51_5_0.txt 1 PASS N12
+ROW 51_6_0.txt 1 PASS N12
+ROW 51_7_0.txt 1 PASS N12
+ROW 55_0_0.txt 1 PASS N12
+ROW 55_1_0.txt 1 PASS N12
+ROW 55_2_0.txt 1 PASS N12
+ROW 55_3_0.txt 1 PASS N12
+ROW 55_4_0.txt 1 PASS N12
+ROW 55_5_0.txt 1 PASS N12
+ROW 55_6_0.txt 1 PASS N12
+ROW 55_7_0.txt 1 PASS N12
+ROW 58_0_0.txt 1 PASS N12
+ROW 58_1_0.txt 1 PASS N12
+ROW 58_2_0.txt 1 PASS N12
+ROW 58_3_0.txt 1 PASS N12
+ROW 58_4_0.txt 1 PASS N12
+ROW 58_5_0.txt 1 PASS N12
+ROW 58_6_0.txt 1 PASS N12
+ROW 58_7_0.txt 1 PASS N12
+ROW 60_0_0.txt 1 PASS N12
+ROW 60_1_0.txt 1 PASS N12
+ROW 60_2_0.txt 1 PASS N12
+ROW 60_3_0.txt 1 PASS N12
+ROW 60_4_0.txt 1 PASS N12
+ROW 60_5_0.txt 1 PASS N12
+ROW 60_6_0.txt 1 PASS N12
+ROW 60_7_0.txt 1 PASS N12
+ROW 67_0_0.txt 1 PASS N12
+ROW 67_1_0.txt 1 PASS N12
+ROW 67_2_0.txt 1 PASS N12
+ROW 67_3_0.txt 1 PASS N12
+ROW 67_4_0.txt 1 PASS N12
+ROW 67_5_0.txt 1 PASS N12
+ROW 67_6_0.txt 1 PASS N12
+ROW 67_7_0.txt 1 PASS N12
+ROW 71_0_0.txt 1 PASS N12
+ROW 71_1_0.txt 1 PASS N12
+ROW 71_2_0.txt 1 PASS N12
+ROW 71_3_0.txt 1 PASS N12
+ROW 71_4_0.txt 1 PASS N12
+ROW 71_5_0.txt 1 PASS N12
+ROW 71_6_0.txt 1 PASS N12
+ROW 71_7_0.txt 1 PASS N12
+ROW 74_0_0.txt 1 PASS N12
+ROW 74_1_0.txt 1 PASS N12
+ROW 74_2_0.txt 1 PASS N12
+ROW 74_3_0.txt 1 PASS N12
+ROW 74_4_0.txt 1 PASS N12
+ROW 74_5_0.txt 1 PASS N12
+ROW 74_6_0.txt 1 PASS N12
+ROW 74_7_0.txt 1 PASS N12
+ROW 76_0_0.txt 1 PASS N12
+ROW 76_1_0.txt 1 PASS N12
+ROW 76_2_0.txt 1 PASS N12
+ROW 76_3_0.txt 1 PASS N12
+ROW 76_4_0.txt 1 PASS N12
+ROW 76_5_0.txt 1 PASS N12
+ROW 76_6_0.txt 1 PASS N12
+ROW 76_7_0.txt 1 PASS N12
+ROW 83_0_0.txt 0 CAP affine
+ROW 83_1_0.txt 0 CAP affine
+ROW 83_3_0.txt 0 CAP affine
+ROW 83_4_0.txt 0 PASS deeper
+ROW 83_5_0.txt 0 CAP affine
+ROW 83_6_0.txt 0 CAP affine
+ROW 83_7_0.txt 0 CAP affine
+ROW 83_8_0.txt 0 CAP affine
+ROW 85_0_0.txt 0 CAP affine
+ROW 85_1_0.txt 0 CAP affine
+ROW 85_3_0.txt 0 CAP affine
+ROW 85_4_0.txt 0 PASS deeper
+ROW 85_5_0.txt 0 CAP affine
+ROW 85_6_0.txt 0 CAP affine
+ROW 85_7_0.txt 0 CAP affine
+ROW 85_8_0.txt 0 CAP affine
+ROW 87_0_0.txt 0 CAP tree50
+ROW 87_1_0.txt 0 CAP affine
+ROW 87_2_0.txt 0 CAP affine
+ROW 87_4_0.txt 0 PASS deeper
+ROW 87_5_0.txt 0 CAP tree50
+ROW 87_6_0.txt 0 CAP affine
+ROW 87_7_0.txt 0 CAP tree50
+ROW 87_8_0.txt 0 CAP tree50
+ROW 90_0_0.txt 0 CAP tree50
+ROW 90_1_0.txt 0 PASS tree50
+ROW 90_3_0.txt 0 PASS tree50
+ROW 90_4_0.txt 0 PASS deeper2
+ROW 90_5_0.txt 0 CAP tree50
+ROW 90_6_0.txt 0 PASS tree50
+ROW 90_7_0.txt 0 PASS tree50
+ROW 90_8_0.txt 0 PASS tree50
+ROW 91_0_0.txt 0 PASS tree50
+ROW 91_1_0.txt 0 PASS tree50
+ROW 91_2_0.txt 0 PASS tree50
+ROW 91_4_0.txt 0 PASS deeper2
+ROW 91_5_0.txt 0 PASS tree50
+ROW 91_6_0.txt 0 PASS tree50
+ROW 91_7_0.txt 0 PASS tree50
+ROW 91_8_0.txt 0 PASS tree50
+ROW 92_0_0.txt 0 CAP tree50
+ROW 92_1_0.txt 0 CAP affine
+ROW 92_2_0.txt 0 CAP affine
+ROW 92_4_0.txt 0 PASS deeper
+ROW 92_5_0.txt 0 CAP tree50
+ROW 92_6_0.txt 0 CAP affine
+ROW 92_7_0.txt 0 CAP tree50
+ROW 92_8_0.txt 0 CAP tree50
+ROW 94_0_0.txt 0 PASS tree50
+ROW 94_1_0.txt 0 PASS tree50
+ROW 94_3_0.txt 0 PASS tree50
+ROW 94_4_0.txt 0 PASS deeper2
+ROW 94_5_0.txt 0 PASS tree50
+ROW 94_6_0.txt 0 PASS tree50
+ROW 94_7_0.txt 0 PASS tree50
+ROW 94_8_0.txt 0 PASS tree50
+ROW 95_0_0.txt 0 PASS tree50
+ROW 95_1_0.txt 0 PASS tree50
+ROW 95_2_0.txt 0 PASS tree50
+ROW 95_4_0.txt 0 PASS deeper2
+ROW 95_5_0.txt 0 PASS tree50
+ROW 95_6_0.txt 0 PASS tree50
+ROW 95_7_0.txt 0 PASS tree50
+ROW 95_8_0.txt 0 PASS tree50
+ROW 101_3_0.txt 0 PASS REST
+ROW 101_7_0.txt 0 PASS REST
+ROW 101_9_0.txt 0 PASS REST
+ROW 101_16_0.txt 0 PASS REST
+ROW 101_17_0.txt 0 PASS REST
+ROW 101_18_0.txt 0 PASS REST
+ROW 101_19_0.txt 0 PASS REST
+ROW 101_20_0.txt 0 PASS REST
+ROW 106_2_0.txt 0 PASS REST
+ROW 106_6_0.txt 0 PASS REST
+ROW 106_8_0.txt 0 PASS REST
+ROW 106_15_0.txt 0 PASS REST
+ROW 106_16_0.txt 0 PASS REST
+ROW 106_17_0.txt 0 PASS REST
+ROW 106_18_0.txt 0 PASS REST
+ROW 106_19_0.txt 0 PASS REST
+ROW 108_3_0.txt 0 PASS REST
+ROW 108_9_0.txt 0 PASS REST
+ROW 108_15_0.txt 0 PASS REST
+ROW 108_16_0.txt 0 PASS REST
+ROW 108_17_0.txt 0 PASS REST
+ROW 108_18_0.txt 0 PASS REST
+ROW 108_19_0.txt 0 PASS REST
+ROW 108_20_0.txt 0 PASS REST
+ROW 113_2_0.txt 0 PASS REST
+ROW 113_8_0.txt 0 PASS REST
+ROW 113_17_0.txt 0 PASS REST
+ROW 113_18_0.txt 0 PASS REST
+ROW 113_19_0.txt 0 PASS REST
+ROW 113_20_0.txt 0 PASS REST
+ROW 113_21_0.txt 0 PASS REST
+ROW 113_22_0.txt 0 PASS REST
+ROW 114_2_0.txt 0 PASS REST
+ROW 114_8_0.txt 0 PASS REST
+ROW 114_9_0.txt 0 PASS REST
+ROW 114_12_0.txt 0 PASS REST
+ROW 114_13_0.txt 0 PASS REST
+ROW 114_14_0.txt 0 PASS REST
+ROW 114_15_0.txt 0 PASS REST
+ROW 114_16_0.txt 0 PASS REST
+ROW 117_0_0.txt 0 PASS sym150
+ROW 117_3_0.txt 0 PASS REST
+ROW 117_4_0.txt 0 PASS REST
+ROW 117_7_0.txt 0 PASS REST
+ROW 117_8_0.txt 0 PASS REST
+ROW 117_9_0.txt 0 PASS REST
+ROW 117_10_0.txt 0 PASS REST
+ROW 117_11_0.txt 0 PASS REST
+ROW 119_2_0.txt 0 PASS REST
+ROW 119_8_0.txt 0 PASS REST
+ROW 119_14_0.txt 0 PASS REST
+ROW 119_15_0.txt 0 PASS REST
+ROW 119_16_0.txt 0 PASS REST
+ROW 119_17_0.txt 0 PASS REST
+ROW 119_18_0.txt 0 PASS REST
+ROW 119_19_0.txt 0 CAP REST
+ROW 121_1_0.txt 0 PASS sym150
+ROW 121_3_0.txt 0 PASS REST
+ROW 121_12_0.txt 0 PASS REST
+ROW 121_13_0.txt 0 PASS REST
+ROW 121_14_0.txt 0 PASS REST
+ROW 121_15_0.txt 0 PASS REST
+ROW 121_16_0.txt 0 PASS REST
+ROW 121_17_0.txt 0 PASS REST
+ROW 156_2_0.txt 0 PASS REST
+ROW 156_6_0.txt 0 PASS sym150
+ROW 156_7_0.txt 0 PASS REST
+ROW 156_15_0.txt 0 PASS REST
+ROW 156_16_0.txt 0 PASS REST
+ROW 156_17_0.txt 0 PASS REST
+ROW 156_18_0.txt 0 PASS REST
+ROW 156_19_0.txt 0 PASS REST
+ROW 157_3_0.txt 0 PASS REST
+ROW 157_11_0.txt 0 PASS REST
+ROW 157_12_0.txt 0 PASS REST
+ROW 157_20_0.txt 0 PASS REST
+ROW 157_21_0.txt 0 PASS REST
+ROW 157_22_0.txt 0 PASS REST
+ROW 157_23_0.txt 0 PASS REST
+ROW 157_24_0.txt 0 PASS REST
+ROW 164_2_0.txt 0 PASS REST
+ROW 164_7_0.txt 0 PASS REST
+ROW 164_14_0.txt 0 PASS sym150
+ROW 164_15_0.txt 0 PASS REST
+ROW 164_16_0.txt 0 PASS REST
+ROW 164_17_0.txt 0 PASS REST
+ROW 164_18_0.txt 0 PASS REST
+ROW 164_19_0.txt 0 PASS REST
+ROW 168_1_0.txt 0 PASS sym150
+ROW 168_4_0.txt 0 PASS REST
+ROW 168_12_0.txt 0 PASS REST
+ROW 168_15_0.txt 0 PASS REST
+ROW 168_16_0.txt 0 PASS REST
+ROW 168_17_0.txt 0 PASS REST
+ROW 168_18_0.txt 0 PASS REST
+ROW 168_19_0.txt 0 PASS REST
+ROW 169_3_0.txt 0 PASS REST
+ROW 169_12_0.txt 0 PASS REST
+ROW 169_19_0.txt 0 PASS REST
+ROW 169_20_0.txt 0 PASS REST
+ROW 169_21_0.txt 0 PASS REST
+ROW 169_22_0.txt 0 PASS REST
+ROW 169_23_0.txt 0 PASS REST
+ROW 169_24_0.txt 0 PASS REST
+ROW 174_0_0.txt 0 PASS sym150
+ROW 174_3_0.txt 0 PASS REST
+ROW 174_7_0.txt 0 PASS REST
+ROW 174_10_0.txt 0 PASS REST
+ROW 174_11_0.txt 0 PASS REST
+ROW 174_12_0.txt 0 PASS REST
+ROW 174_13_0.txt 0 PASS REST
+ROW 174_14_0.txt 0 PASS REST
+ROW 176_4_0.txt 0 PASS REST
+ROW 176_9_0.txt 0 PASS REST
+ROW 176_17_0.txt 0 PASS REST
+ROW 176_20_0.txt 0 PASS REST
+ROW 176_21_0.txt 0 PASS REST
+ROW 176_22_0.txt 0 PASS REST
+ROW 176_23_0.txt 0 PASS REST
+ROW 176_24_0.txt 0 PASS REST
+ROW 177_4_0.txt 0 PASS REST
+ROW 177_8_0.txt 0 PASS REST
+ROW 177_12_0.txt 0 PASS REST
+ROW 177_15_0.txt 0 PASS REST
+ROW 177_16_0.txt 0 PASS REST
+ROW 177_17_0.txt 0 PASS REST
+ROW 177_18_0.txt 0 PASS REST
+ROW 177_19_0.txt 0 PASS REST
+ROW 204_1_0.txt 0 PASS match2000
+ROW 212_2_0.txt 0 PASS REST
+ROW 219_0_0.txt 0 PASS sym150
+ROW 219_1_0.txt 0 PASS sym150
+ROW 219_2_0.txt 0 CAP sym150
+ROW 219_3_0.txt 0 PASS sym150
+ROW 219_4_0.txt 0 PASS sym150
+ROW 219_5_0.txt 0 CAP sym150
+ROW 219_6_0.txt 0 CAP sym150
+ROW 220_0_0.txt 0 PASS REST
+ROW 220_1_0.txt 0 PASS REST
+ROW 220_2_0.txt 0 CAP REST
+ROW 220_3_0.txt 0 PASS REST
+ROW 220_4_0.txt 0 PASS REST
+ROW 220_5_0.txt 0 CAP REST
+ROW 220_6_0.txt 0 CAP sym150
+ROW 220_7_0.txt 0 CAP REST
+ROW 221_0_0.txt 0 CAP deeper
+ROW 221_1_0.txt 0 PASS deeper2
+ROW 221_2_0.txt 0 PASS tree50
+ROW 221_4_0.txt 0 CAP tree50
+ROW 221_5_0.txt 0 PASS tree50
+ROW 221_6_0.txt 0 CAP deeper
+ROW 221_7_0.txt 0 CAP tree50
+ROW 221_8_0.txt 0 CAP tree50
+ROW 221_9_0.txt 0 CAP tree50
+ROW 224_0_0.txt 0 PASS REST
+ROW 229_0_0.txt 0 PASS tree50
+ROW 229_1_0.txt 0 PASS match2000
+ROW 229_2_0.txt 0 CAP sym150
+ROW 229_3_0.txt 0 CAP tree50
+ROW 229_4_0.txt 0 CAP sym150
+ROW 229_5_0.txt 0 PASS tree50
+ROW 229_6_0.txt 0 CAP affine
+ROW 229_7_0.txt 0 CAP tree50
+ROW 229_8_0.txt 0 CAP sym150
+ROW 231_1_0.txt 0 PASS REST
+ROW 231_2_0.txt 0 PASS REST
+ROW 231_3_0.txt 0 PASS REST
+ROW 231_4_0.txt 0 PASS REST
+ROW 231_6_0.txt 0 PASS REST
+ROW 231_7_0.txt 0 PASS REST
+ROW 231_8_0.txt 0 PASS REST
+ROW 231_9_0.txt 0 PASS REST
+ROW 231_10_0.txt 0 PASS REST
+ROW 231_11_0.txt 0 PASS REST
+ROW 231_12_0.txt 0 CAP sym150
+ROW 234_0_0.txt 0 PASS REST
+FORM 51 ('old', 1, 3, 0, 4, 1, (325, 73)) rest 0 -
+FORM 55 ('old', 1, 3, 0, 2, 4, (360, 73)) rest 0 -
+FORM 58 ('old', 1, 3, 0, 4, 1, (365, 65)) rest 0 -
+FORM 60 ('old', 1, 3, 0, 2, 4, (365, 72)) rest 0 -
+FORM 67 ('old', 1, 3, 0, 4, 1, (455, 219)) rest 0 -
+FORM 71 ('old', 1, 3, 0, 2, 4, (504, 219)) rest 0 -
+FORM 74 ('old', 1, 3, 0, 4, 1, (511, 195)) rest 0 -
+FORM 76 ('old', 1, 3, 0, 2, 4, (511, 216)) rest 0 -
+FORM 83 ('zero', 0, 4, 0, 2, 4, (2113,)) rest 0 -
+FORM 85 ('zero', 0, 4, 0, 2, 4, (2115,)) rest 0 -
+FORM 87 ('zero', 0, 4, 0, 4, 1, (2068,)) rest 0 -
+FORM 90 ('zero', 0, 3, 0, 2, 4, (267,)) rest 0 -
+FORM 91 ('zero', 0, 3, 0, 4, 1, (267,)) rest 0 -
+FORM 92 ('zero', 0, 4, 0, 4, 1, (2100,)) rest 0 -
+FORM 94 ('zero', 0, 3, 0, 2, 4, (281,)) rest 0 -
+FORM 95 ('zero', 0, 3, 0, 4, 1, (281,)) rest 0 -
+FORM 101 ('zero', 0, 2, 0, 4, 1, (17,)) rest 8 101_3_0.txt,101_7_0.txt,101_9_0.txt,101_16_0.txt,101_17_0.txt,101_18_0.txt,101_19_0.txt,101_20_0.txt
+FORM 106 ('zero', 0, 3, 0, 4, 1, (98,)) rest 8 106_2_0.txt,106_6_0.txt,106_8_0.txt,106_15_0.txt,106_16_0.txt,106_17_0.txt,106_18_0.txt,106_19_0.txt
+FORM 108 ('zero', 0, 2, 0, 2, 4, (20,)) rest 8 108_3_0.txt,108_9_0.txt,108_15_0.txt,108_16_0.txt,108_17_0.txt,108_18_0.txt,108_19_0.txt,108_20_0.txt
+FORM 113 ('zero', 0, 2, 0, 2, 4, (21,)) rest 8 113_2_0.txt,113_8_0.txt,113_17_0.txt,113_18_0.txt,113_19_0.txt,113_20_0.txt,113_21_0.txt,113_22_0.txt
+FORM 114 ('zero', 0, 2, 0, 4, 1, (21,)) rest 8 114_2_0.txt,114_8_0.txt,114_9_0.txt,114_12_0.txt,114_13_0.txt,114_14_0.txt,114_15_0.txt,114_16_0.txt
+FORM 117 ('zero', 0, 3, 0, 4, 1, (330,)) rest 7 117_3_0.txt,117_4_0.txt,117_7_0.txt,117_8_0.txt,117_9_0.txt,117_10_0.txt,117_11_0.txt
+FORM 119 ('zero', 0, 3, 0, 2, 4, (84,)) rest 8 119_2_0.txt,119_8_0.txt,119_14_0.txt,119_15_0.txt,119_16_0.txt,119_17_0.txt,119_18_0.txt,119_19_0.txt
+FORM 121 ('zero', 0, 3, 0, 2, 4, (337,)) rest 7 121_3_0.txt,121_12_0.txt,121_13_0.txt,121_14_0.txt,121_15_0.txt,121_16_0.txt,121_17_0.txt
+FORM 156 ('zero', 0, 3, 0, 4, 1, (226,)) rest 7 156_2_0.txt,156_7_0.txt,156_15_0.txt,156_16_0.txt,156_17_0.txt,156_18_0.txt,156_19_0.txt
+FORM 157 ('zero', 0, 2, 0, 4, 1, (51,)) rest 8 157_3_0.txt,157_11_0.txt,157_12_0.txt,157_20_0.txt,157_21_0.txt,157_22_0.txt,157_23_0.txt,157_24_0.txt
+FORM 164 ('zero', 0, 3, 0, 2, 4, (212,)) rest 7 164_2_0.txt,164_7_0.txt,164_15_0.txt,164_16_0.txt,164_17_0.txt,164_18_0.txt,164_19_0.txt
+FORM 168 ('zero', 0, 3, 0, 2, 4, (467,)) rest 7 168_4_0.txt,168_12_0.txt,168_15_0.txt,168_16_0.txt,168_17_0.txt,168_18_0.txt,168_19_0.txt
+FORM 169 ('zero', 0, 2, 0, 2, 4, (60,)) rest 8 169_3_0.txt,169_12_0.txt,169_19_0.txt,169_20_0.txt,169_21_0.txt,169_22_0.txt,169_23_0.txt,169_24_0.txt
+FORM 174 ('zero', 0, 3, 0, 4, 1, (474,)) rest 7 174_3_0.txt,174_7_0.txt,174_10_0.txt,174_11_0.txt,174_12_0.txt,174_13_0.txt,174_14_0.txt
+FORM 176 ('zero', 0, 2, 0, 2, 4, (63,)) rest 8 176_4_0.txt,176_9_0.txt,176_17_0.txt,176_20_0.txt,176_21_0.txt,176_22_0.txt,176_23_0.txt,176_24_0.txt
+FORM 177 ('zero', 0, 2, 0, 4, 1, (63,)) rest 8 177_4_0.txt,177_8_0.txt,177_12_0.txt,177_15_0.txt,177_16_0.txt,177_17_0.txt,177_18_0.txt,177_19_0.txt
+FORM 204 ('zero', 0, 2, 1, 4, 4, (48,)) rest 0 -
+FORM 212 ('zero', 0, 2, 1, 4, 4, (51,)) rest 1 212_2_0.txt
+FORM 219 ('zero', 0, 2, 1, 2, 1, (57,)) rest 0 -
+FORM 220 ('zero', 0, 3, 1, 2, 1, (465,)) rest 7 220_0_0.txt,220_1_0.txt,220_2_0.txt,220_3_0.txt,220_4_0.txt,220_5_0.txt,220_7_0.txt
+FORM 221 ('zero', 0, 3, 1, 2, 1, (467,)) rest 0 -
+FORM 224 ('zero', 0, 2, 1, 4, 4, (60,)) rest 1 224_0_0.txt
+FORM 229 ('zero', 0, 3, 1, 2, 1, (473,)) rest 0 -
+FORM 231 ('zero', 0, 2, 1, 2, 1, (63,)) rest 10 231_1_0.txt,231_2_0.txt,231_3_0.txt,231_4_0.txt,231_6_0.txt,231_7_0.txt,231_8_0.txt,231_9_0.txt,231_10_0.txt,231_11_0.txt
+FORM 234 ('zero', 0, 2, 1, 4, 4, (63,)) rest 1 234_0_0.txt
+counts [((0, 'CAP', False), 47), ((0, 'CAP', True), 4), ((0, 'PASS', False), 51), ((0, 'PASS', True), 138), ((1, 'PASS', False), 64)]
+closed [(51, 8), (55, 8), (58, 8), (60, 8), (67, 8), (71, 8), (74, 8), (76, 8), (83, 8), (85, 8), (87, 8), (90, 8), (91, 8), (92, 8), (94, 8), (95, 8), (204, 1), (219, 7), (221, 9), (229, 9)]
+rest forms 21 rest rows 142

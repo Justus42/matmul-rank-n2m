@@ -1,0 +1,7 @@
+79er cross-price 0 loss 5 budget 5
+79er cross-price 1 loss 5 budget 5
+79er cross-price 2 loss 1 budget 1
+79er marked-slot kernel subsets 1536
+mutant equal active columns: mask capacity 2, true rank 1 demand 2
+mutant omit invisible reference: false acceptance 2<=2, exact 3>2
+target membership all 142 affine cards
