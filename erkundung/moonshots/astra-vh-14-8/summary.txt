@@ -1,0 +1,4 @@
+F4 interpolation and scalar dependence OK
+star ranks original / corrupted 1 2
+[(('1', 'full'), 13), (('1', 'local'), 507), (('1', 'pair'), 75), (('2', 'PASS'), 6), (('2', 'full'), 1), (('2', 'local'), 8), (('2', 'pair'), 12)]
+without shared key [22, 24, 45, 48, 202, 212]
