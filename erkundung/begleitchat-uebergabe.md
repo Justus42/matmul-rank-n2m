@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1054.**, der nächste der **1055.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1055.**, der nächste der **1056.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -640,3 +640,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 30.12.2026: Dots Nachtsitzung abgelegt (Teil IX: 24er-Familie fällt, 211 Formen offen; Verdrehungspreis V0: E₁₁, 14.7, 14.8 bei a_Ω = 2 fallen); #2210, #2211, #2212 gemergt (FS greift in (V-h) nicht; m = 20 straffes Profil bleibt; NΩ/N6Ω). Aufträge chatgpt-f2-x-drei-zehn, opus-vh-14-8, opus-omega-inaktivseite, antigravity-gegenlesung-verdrehungspreis.
 - 30.12.2026: Dot Teil X abgelegt (153 Formen offen, ρ′ = 0) und Defektprojektor-Transfer (kein Ausschluss); #2214 (V0 gegengelesen, trägt) und #2215 (Inaktivseite u = 1: keine Untergrenze; .out-Referenzen fehlen) gemergt. Aufträge chatgpt-f2-x-drei-elf, antigravity-gegenlesung-x-drei-acht-bis-zehn; opus-vh-14-8 läuft.
 - 30.12.2026: Dot Teil XI abgelegt (41 Formen offen); #2218 (VIII–X gegengelesen, tragen) und #2217 (14.8 nicht entschieden, H1–H3) gemergt. Aufträge chatgpt-f2-x-drei-zwoelf, opus-vh-14-8-injektiv. H1 (Gegenmodell im lokalen Quotienten) und H3 sind Kandidaten für Fable.
+- 30.12.2026: Dot Teil XII abgelegt (21 injektive Formen offen, k₂ = 1 erledigt). Aufträge chatgpt-f2-x-drei-dreizehn, astra-vh-14-8 (H1, H3); opus-vh-14-8-injektiv läuft. Gegenlesung XI und XII gebündelt, sobald Teil XIII zurück ist.

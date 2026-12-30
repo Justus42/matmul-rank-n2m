@@ -1,0 +1,281 @@
+CASE 51 0 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 51 1 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 51 2 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 51 3 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 51 4 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 51 5 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 51 6 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 51 7 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 55 0 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 55 1 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 55 2 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 55 3 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 55 4 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 55 5 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 55 6 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 55 7 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 58 0 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 58 1 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 58 2 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 58 3 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 58 4 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 58 5 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 58 6 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 58 7 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 60 0 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 60 1 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 60 2 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 60 3 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 60 4 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 60 5 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 60 6 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 60 7 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 67 0 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 67 1 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 67 2 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 67 3 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 67 4 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 67 5 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 67 6 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 67 7 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 71 0 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 71 1 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 71 2 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 71 3 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 71 4 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 71 5 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 71 6 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 71 7 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 74 0 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 74 1 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 74 2 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 74 3 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 74 4 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 74 5 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 74 6 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 74 7 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 76 0 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 76 1 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 76 2 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 76 3 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 76 4 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 76 5 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 76 6 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 76 7 0 k=1 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 83 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 85 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 87 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 90 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 90 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 90 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 90 6 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 90 7 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 90 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 91 0 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 91 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 91 2 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 91 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 91 5 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 91 6 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 91 7 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 91 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 92 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 94 0 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 94 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 94 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 94 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 94 5 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 94 6 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 94 7 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 94 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 95 0 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 95 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 95 2 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 95 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 95 5 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 95 6 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 95 7 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 95 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 101 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 101 7 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=35102654465 missing=5 rank=42 groups 17 1 327685 513 165 1 4097 5 1 65537 5 16705 1 4325505 9 17 1285 1 3 32769 1
+CASE 101 9 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 101 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=35471753217 missing=5 rank=42 groups 17 1025 327685 513 165 1 1 5 1 65537 5 16705 513 4325505 9 17 1285 1 3 1 1
+CASE 101 17 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 101 18 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 101 19 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 101 20 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 106 2 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 106 6 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 106 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 106 15 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 106 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 106 17 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 106 18 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 106 19 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 108 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=17922785281 missing=5 rank=42 groups 33 2565 1 257 1 327685 4097 5 1 65537 5 17425 257 85 1 1 67241985 9 3 32769 1
+CASE 108 9 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 108 15 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 108 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=35471753217 missing=5 rank=42 groups 33 2565 1 257 65 327685 1 5 1 65537 5 17425 257 85 1 33 67241985 9 3 1 1
+CASE 108 17 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 108 18 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 108 19 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 108 20 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 113 2 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 113 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 113 17 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=438661808129 missing=5 rank=42 groups 17 327685 1 257 67108865 5 131073 134217729 1 1 5 289686545 131073 165 1 33554433 2049 9 16777217 262145 1
+CASE 113 18 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 113 19 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 113 20 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=877285343233 missing=5 rank=42 groups 1 1285 1 17 16385 327685 513 32769 1 65537 5 5185 513 5 1 8193 4325505 9 4097 1025 1
+CASE 113 21 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 113 22 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 114 2 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 114 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 114 9 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 114 12 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 114 13 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=845073088513 missing=5 rank=42 groups 17 16385 327685 1 1285 1 513 32769 1 65537 5 5185 8193 4325505 9 513 5 1 4097 1025 1
+CASE 114 14 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 114 15 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 114 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 117 0 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 117 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 117 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 117 7 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 117 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 117 9 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 117 10 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 117 11 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 119 2 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 119 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 119 14 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 119 15 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 119 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 119 17 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 119 18 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 121 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 121 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 121 12 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 121 13 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 121 14 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 121 15 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 121 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 121 17 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 156 2 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 156 6 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 156 7 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 156 15 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 156 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 156 17 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 156 18 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 156 19 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 157 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 157 11 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=35102654465 missing=5 rank=42 groups 17 589833 1 513 1 105 4097 1 9 65537 33153 9 1 5 8519745 17 1 2313 3 1 16385
+CASE 157 12 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 157 20 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=35471753217 missing=5 rank=42 groups 17 589833 2049 513 1 105 1 1 9 65537 33153 9 513 5 8519745 17 1 2313 3 1 1
+CASE 157 21 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 157 22 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 157 23 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 157 24 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 164 2 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 164 7 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 164 14 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 164 15 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 164 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 164 17 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 164 18 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 164 19 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 168 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 168 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 168 12 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 168 15 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 168 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 168 17 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 168 18 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 168 19 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 169 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=17922785281 missing=5 rank=42 groups 33 1 1545 257 589833 1 4097 1 9 65537 34833 9 257 1 153 1 5 134349825 3 1 16385
+CASE 169 12 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 169 19 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 169 20 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=35471753217 missing=5 rank=42 groups 33 1 1545 257 589833 129 1 1 9 65537 34833 9 257 1 153 33 5 134349825 3 1 1
+CASE 169 21 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 169 22 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 169 23 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 169 24 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 174 0 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 174 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 174 7 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 174 10 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 174 11 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 174 12 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 174 13 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 174 14 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 176 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 176 9 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 176 17 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=438661808129 missing=5 rank=42 groups 17 1 589833 257 9 134217729 131073 1 67108865 1 294160401 9 131073 1 105 33554433 5 1025 16777217 1 524289
+CASE 176 20 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 176 21 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 176 22 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=877285343233 missing=5 rank=42 groups 1 1 2313 17 589833 32769 513 1 16385 65537 6273 9 513 1 9 8193 5 8519745 4097 1 2049
+CASE 176 23 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 176 24 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 177 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 177 8 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 177 12 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 177 15 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 177 16 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=845073088513 missing=5 rank=42 groups 17 589833 32769 1 1 2313 513 1 16385 65537 6273 9 8193 5 8519745 513 1 9 4097 1 2049
+CASE 177 17 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 177 18 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 177 19 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=148248199169 missing=5 rank=42 groups 3 65 134480385 33 5 134349825 1 1 1 257 524289 153 1114129 2049 9 65537 34833 9 1 1 1
+CASE 204 1 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=558954446849 missing=5 rank=42 groups 4369 524289 9 513 5 8650785 1 1 1 65537 129 2313 3 1025 8519745 17 134742273 9 1 1 1
+CASE 212 2 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 219 0 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 219 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 219 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 219 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 220 0 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 220 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 220 3 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 220 4 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 221 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 221 2 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 221 5 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=551939244033 missing=6 rank=42 groups 3 65 655365 257 8912913 9 1 1 1 65537 2313 129 17 524289 9 33 5 134480385 1 1 1
+CASE 224 0 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 229 0 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 229 1 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+CASE 229 5 0 k=0 nodes=0 leaves=1 pass=0 cap=0 dp_fail=1 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=146104385537 missing=7 rank=42 groups 17 9 524289 257 589833 1 1 1 3 65537 6273 9 3 262145 165 1 5 134349825 1 1 1
+CASE 231 1 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=1109183692801 missing=8 rank=42 groups 17 9 524289 1 257 9 1 1 3 16843009 129 9 3 262145 165 5 1 1545 1 1 1
+CASE 231 2 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=567743350785 missing=5 rank=42 groups 2165840001 1 9 65537 2313 129 1 1 513 257 8912913 9 1 3 393225 33 5 134480385 1 1 1
+CASE 231 3 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=833299152897 missing=7 rank=42 groups 17 9 1 257 589833 32769 1 1 3 65537 6273 9 3 1 165 8193 5 134349825 1 1 1
+CASE 231 4 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=833299152897 missing=7 rank=42 groups 17 9 524289 257 9 32769 1 1 3 65537 6273 9 3 262145 165 8193 5 1025 1 1 1
+CASE 231 6 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=833836023809 missing=7 rank=42 groups 17 1 524289 257 589833 32769 1 1 3 65537 6273 9 3 262145 33 8193 5 134349825 1 1 1
+CASE 231 7 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=1658939506689 missing=7 rank=42 groups 17 9 524289 1 2313 17 1 1 3 16843009 129 9 3 262145 165 65 5 513 1 1 1
+CASE 231 8 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=155700953089 missing=7 rank=42 groups 1 9 2049 17 2313 524289 1 1 3 257 8454273 9 3 1025 5 131073 5 33345 1 1 1
+CASE 231 9 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=448826441737 missing=7 rank=42 groups 257 9 129 65537 129 134217729 1 1 1 17 17303553 9 3 65 2565 33554433 5 8650785 1 1 1
+CASE 231 10 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=13340243918849 missing=5 rank=42 groups 17 9 524289 257 589833 32769 1 1 3 65537 6273 9 3 262145 165 8193 5 134349825 1 1 1
+CASE 231 11 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
+WIT assignment=558958116865 missing=6 rank=42 groups 17 524289 9 257 8912913 9 1 1 1 65537 2313 129 3 65 655365 33 5 134480385 1 1 1
+CASE 234 0 0 k=0 nodes=0 leaves=1 pass=1 cap=0 dp_fail=0 indfail=0 localfail=0 symcut=0 levels 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0 0:0
