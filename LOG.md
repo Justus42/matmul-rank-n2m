@@ -12788,3 +12788,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neue Aufträge:** `chatgpt-f2-x-drei-elf` (Dot), `antigravity-gegenlesung-x-drei-acht-bis-zehn` (Antigravity). `opus-vh-14-8` läuft weiter.
 - Lauf-Datei: `begleitchat-lauf-x-drei-zehn.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendvierundfünfzigster Teil: x.3 Teil XI, Gegenlesung VIII bis X und 14.8
+
+- **Abgelegt:** Dots `chatgpt-f2-x-drei-elf.md` mit Prüferordner (nachgelaufen, nicht gegengelesen). T11, G11 und R11 nehmen 112 der 153 Formen heraus. Es bleiben 41 Formen (8 mit k₂ = 1, 33 mit k₂ = 0) und 51 gedeckelte Budgetzeilen. Kopfzeile vom Begleitchat ergänzt; die Spalte „Status“ im Bericht setzt keinen Status.
+- **Gemergt:** #2218 (Helium liest Teile VIII, IX und X gegen: kein Punkt trägt nicht, einige mit Präzisierung), #2217 (Opus, 14.8 bei a_Ω = 3, 4: nicht entschieden; Teilausschlüsse, neue Schranke j ≤ 2a − 2, offen H1, H2, H3; nachgelaufen, nicht gegengelesen).
+- **Neue Aufträge:** `chatgpt-f2-x-drei-zwoelf` (Dot), `opus-vh-14-8-injektiv` (Opus).
+- Lauf-Datei: `begleitchat-lauf-x-drei-elf.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
