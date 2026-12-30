@@ -1,0 +1,1 @@
+TOTAL [(('new', 1, 1, 2, False), 24), (('old', 1, 0, 2, False), 48), (('old', 1, 0, 3, False), 6), (('old', 2, 0, 3, False), 5), (('zero', 0, 0, 2, False), 27), (('zero', 0, 1, 2, False), 125)]

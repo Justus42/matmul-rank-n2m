@@ -1,0 +1,2 @@
+independent RREF and intersection DP 24 47264
+independent affine key brute comparisons 208

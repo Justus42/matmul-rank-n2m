@@ -1,0 +1,4 @@
+equal True [(7, 36, 0), (8, 9, 0)]
+equal False [(7, 54, 18), (8, 9, 0)]
+passing d-vectors [(1, 1, 1, 0, 1, 1, 2), (1, 1, 2, 0, 1, 1, 1)]
+passing 18

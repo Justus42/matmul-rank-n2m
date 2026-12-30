@@ -1,0 +1,23 @@
+Begleitchat, Nachläufe vom 30.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+1. Dot, chatgpt-f2-nachtsitzung (Prüfer zu chatgpt-f2-x-drei-neun und chatgpt-f2-verdrehungspreis)
+   - ZIP geprüft: keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf in run.sh; sha256sum -c SHA256SUMS ohne Abweichung.
+   - Datendateien bytegleich mit dem Repo: pappus79.json; h5-input.txt = chatgpt-f2-x-drei-sieben/ref/h5.txt;
+     h5injective.txt und pointbudget.txt = chatgpt-f2-x-drei-sechs/ref; normnew.txt, normold.txt und ref/slot.txt = chatgpt-f2-x-drei-acht/ref.
+   - Rückgabecode 0, 661 s, Ausgabe „Alle Referenzen identisch."
+   - Der Bericht liegt nicht im ZIP; beide Berichte teilen sich den Ordner chatgpt-f2-nachtsitzung/.
+
+2. #2210 opus-vh-frobenius
+   - Mit PYTHONSAFEPATH=1: Abbruch, ModuleNotFoundError: No module named 'gf' (Module werden über den Skriptordner geladen).
+   - Ohne PYTHONSAFEPATH: Rückgabecode 0, 2 s, „output equals ref/ausgabe.txt".
+   - Braucht verfahren/3x2x7-r35-hk71.json aus dem Repo.
+   - Mangel vermerkt; der Folgeauftrag opus-vh-14-8 verlangt PYTHONSAFEPATH-Festigkeit.
+
+3. #2211 antigravity-m20-bildraum
+   - Rückgabecode 0, 5 s, „ALL CHECKS MATCH REFERENCE OUTPUTS".
+
+4. #2212 opus-omega-normalenquotient
+   - Mit PYTHONSAFEPATH=1: Rückgabecode 0, 788 s, „Alle 10 Referenzvergleiche identisch." (einschließlich der Gegenproben falsify-free, falsify-noblock, falsify-yfix).
+
+Alle Pull Requests ändern nur erkundung/ und versuche/.
+Nichts davon ist gegengelesen; kein Status.

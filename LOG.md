@@ -12769,3 +12769,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - Für andere Körper gibt es keinen Anknüpfungspunkt.
 - **Neue Aufträge:** `opus-omega-normalenquotient`, `opus-vh-frobenius`, `antigravity-m20-bildraum`. Dots Auftrag `chatgpt-f2-x-drei-neun` bleibt bestehen.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendzweiundfünfzigster Teil: Dots Nachtsitzung und drei Agentenberichte
+
+- **Abgelegt:** Dots Berichte `chatgpt-f2-x-drei-neun.md` und `chatgpt-f2-verdrehungspreis.md` mit gemeinsamem Prüferordner `chatgpt-f2-nachtsitzung/` (nachgelaufen, nicht gegengelesen).
+  - Teil IX: Faserkapazität und Farb-Split lassen die neue 24er-Familie bei h = 5, n = 1 ganz fallen; im H6-Zweig bleiben 211 markierte Formen.
+  - Verdrehungspreis: Satz V0 nimmt in (V-h) E₁₁ und 14.7 heraus, bei 14.8 den Zweig a_Ω = 2. Offen bleibt 14.8 bei a_Ω = 3, 4.
+- **Gemergt:** #2210 (Opus, Frobenius-Sättigung in (V-h): greift nicht, Gegenmodell T5; run.sh nicht PYTHONSAFEPATH-fest), #2211 (Antigravity, m = 20: das straffe Profil fällt nicht, Gegenmodelle in Orbit 6), #2212 (Opus, Normalenquotient für Ω-Referenzen: D_N ≤ 6 bei (1, 1, 1) ohne Kopplungskernschranke; offen die Inaktivseite bei u = 1). Alle nachgelaufen, nicht gegengelesen.
+- **Neue Aufträge:** `chatgpt-f2-x-drei-zehn` (Dot), `opus-vh-14-8`, `opus-omega-inaktivseite` (Opus), `antigravity-gegenlesung-verdrehungspreis` (Antigravity).
+- Lauf-Datei: `begleitchat-lauf-nachtsitzung.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

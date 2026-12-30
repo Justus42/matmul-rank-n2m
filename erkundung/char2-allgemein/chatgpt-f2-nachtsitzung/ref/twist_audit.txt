@@ -1,0 +1,8 @@
+symmetric GF8 comparisons 441
+rank one GF8 comparisons 1890
+multi GF8 comparisons 1134
+independent prices 178 [((2, 1), 12), ((2, 2), 18), ((3, 1), 3), ((3, 2), 90), ((3, 4), 24), ((4, 2), 30), ((5, 2), 1)]
+independent two-moving prices 12
+79 Brent 16 79 Lrank 17 Yrank 62
+counterprobe remove output direction (0, 1)
+counterprobe omitted top coefficients (1, 2, 0, 2, 5, 4)
