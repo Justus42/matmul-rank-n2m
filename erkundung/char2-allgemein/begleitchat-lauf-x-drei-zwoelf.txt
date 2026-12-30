@@ -1,0 +1,10 @@
+Begleitchat, Nachlauf vom 30.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+Dot, chatgpt-f2-x-drei-zwoelf (ZIP)
+- Keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf in run.sh und run-all.sh; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien.
+- Datendateien bytegleich mit chatgpt-f2-x-drei-elf/: pappus79.json, h5-input.txt, h5injective.txt, pointbudget.txt, normnew.txt, normold.txt.
+- Ordner inherited/: finalsearch, gaugeall, lastsearch, moresearch, prepare3, rest, slot, summary bytegleich mit chatgpt-f2-x-drei-elf/ref/; XI-SHA256SUMS.txt bytegleich mit chatgpt-f2-x-drei-elf/SHA256SUMS.
+- run.sh: Rückgabecode 0, 163 s, „all checks OK" (79er-Kontrolle: reiner Rang 31, Kreuz 17, zusammen 48; 192 Brent-Koeffizienten).
+- run-all.sh (offene Suchstufen) nicht nachgelaufen; sie begründet keinen Ausschluss.
+
+Kein Status.

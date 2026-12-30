@@ -1,0 +1,5 @@
+TREE 204 1 0 k=0 pass=0 nodes=1887 dead=1117 cap=0 orbitcuts=1190 aut=1344
+TREE 212 2 0 k=0 pass=1 nodes=2001 dead=1270 cap=1 orbitcuts=1035 aut=1344
+TREE 224 0 0 k=0 pass=1 nodes=2001 dead=1248 cap=1 orbitcuts=1080 aut=1344
+TREE 234 0 0 k=0 pass=1 nodes=2001 dead=1316 cap=1 orbitcuts=942 aut=1344
+TREE 229 1 0 k=0 pass=0 nodes=175 dead=108 cap=0 orbitcuts=3 aut=6

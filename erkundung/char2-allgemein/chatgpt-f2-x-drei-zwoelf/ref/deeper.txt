@@ -1,0 +1,15 @@
+TREE 83 4 0 k=0 pass=0 nodes=131 dead=82 cap=0
+TREE 85 4 0 k=0 pass=0 nodes=131 dead=82 cap=0
+TREE 87 4 0 k=0 pass=0 nodes=107 dead=66 cap=0
+TREE 90 4 0 k=0 pass=1 nodes=351 dead=196 cap=1
+TREE 91 4 0 k=0 pass=1 nodes=351 dead=251 cap=1
+TREE 92 4 0 k=0 pass=0 nodes=107 dead=66 cap=0
+TREE 94 4 0 k=0 pass=1 nodes=351 dead=196 cap=1
+TREE 95 4 0 k=0 pass=1 nodes=351 dead=251 cap=1
+TREE 204 1 0 k=0 pass=1 nodes=351 dead=266 cap=1
+TREE 212 2 0 k=0 pass=1 nodes=351 dead=191 cap=1
+TREE 224 0 0 k=0 pass=1 nodes=351 dead=280 cap=1
+TREE 234 0 0 k=0 pass=1 nodes=351 dead=205 cap=33
+TREE 221 0 0 k=0 pass=0 nodes=153 dead=100 cap=0
+TREE 221 1 0 k=0 pass=1 nodes=351 dead=214 cap=1
+TREE 221 6 0 k=0 pass=0 nodes=150 dead=97 cap=0

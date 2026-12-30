@@ -1,0 +1,1 @@
+direct certificates 122 slot-tree certificates 40 closed rows 162 open rows 142
