@@ -1,0 +1,16 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Nachlauf des Begleitchats, 31.12.2026: opus-f2-14-8-b-gleich-j/run.sh (Stand #2243), Aufruf aus /, env -u PIP_TARGET PYTHONSAFEPATH=1, zwei Kerne.
+Rückgabecode 0, Wandzeit 921 s. Ausgabe:
+alt-fullgen: identisch mit Dots Referenz
+alt-full0: identisch mit Dots Referenz
+alt-full1: identisch mit Dots Referenz
+alt-refine: identisch mit Dots Referenz
+alt-key: identisch mit Dots Referenz
+fullgen: identisch
+full0: identisch
+full1: identisch
+refine: identisch
+key: identisch
+key-strict-b: identisch
+witness: identisch
+Referenzvergleich identisch; Register-Ueberlebende: Modus 32 29504, Modus 42 27648 (kein Ausschluss durch das LUE-Register).
