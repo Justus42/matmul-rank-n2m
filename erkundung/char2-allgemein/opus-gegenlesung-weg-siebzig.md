@@ -60,7 +60,39 @@ Dass A in einer maximalen Auswahl liegt, ist eine Eigenschaft von `maximal_satzp
 
 ### 1.2 E47: Volllauf ktype 1 und 2 mit `--no-noref` — trägt
 
-VOLLLAUF_PLATZHALTER
+**Gegenstand.** #2233 G2 hat ktype 0 voll mit `--no-noref` gerechnet, ktype 1 und 2 nur als Stichprobe wie in `run.sh`. Für ktype 1 und 2 lag damit nur der Lauf mit dem Schnitt `noref` vor, also mit der unbegründeten Annahme x_ref ≠ 0 bzw. y_ref ≠ 0 (#2233 B2, B3).
+
+**Lauf [N].** In `antigravity-14-3-h6-einbettung/`: `brent_u1.cpp` unverändert mit g++ 13.3 übersetzt. `models.txt` aus OHS `stage_bc.py` neu erzeugt: 37 396 Zeilen, SHA-256 gleich `ref/models.sha256`. Aufruf je Scherbe `./brent_u1 models.txt k s 32 5 --no-noref`, also Ziel 5 wie im Standardlauf, 32 Scherben je ktype, vier gleichzeitig. Zusammengefasst mit `src/summary_u1.py`.
+
+| | ktype 1 | ktype 2 |
+|---|---|---|
+| Rückgabecode des Treibers | 0 | 0 |
+| Wandzeit | 2 230 s | 3 192 s |
+| Scherben mit `SUMMARY`-Zeile | 32 von 32 | 32 von 32 |
+| Ausgabe auf stderr | leer | leer |
+| FOUND-Zeilen | 0 | 0 |
+| `extra_lines` | 0 | 0 |
+| models | 37 396 | 37 396 |
+| flats | 284 492 151 | 129 809 415 |
+| pruned | 281 272 928 | 127 614 019 |
+| excl | 19 997 616 | 6 058 944 |
+| sup | 45 968 928 | 59 907 600 |
+
+Der Treiber hat die Rückgabecodes der einzelnen Scherben nicht getrennt festgehalten. Jede Scherbe hat aber ihre Schlusszeile geschrieben, und stderr ist leer. Ein Block aus vier Scherben dauerte höchstens 481 s, also weniger als 30 Minuten.
+
+**Summenprobe [N].** Je ktype gilt excl + sup = 37 396 · 1 764 = 65 966 544:
+- ktype 1: 19 997 616 + 45 968 928 = 65 966 544.
+- ktype 2: 6 058 944 + 59 907 600 = 65 966 544.
+
+Ein Feld `noref` gibt es in diesem Lauf nicht. Abgleich mit den Referenzläufen mit Schnitt (`ref/k1_full.txt`, `ref/k2_full.txt`):
+- ktype 1: Dort gilt excl 12 204 132, noref 25 674 432, sup 28 087 980. Ohne Schnitt kommen 7 793 484 Fälle zu excl und 17 880 948 zu sup. Zusammen sind das 25 674 432, genau die früheren noref-Fälle.
+- ktype 2: Dort gilt excl 6 058 944, noref 7 247 616, sup 52 659 984. excl bleibt gleich. sup wächst um 7 247 616, genau die früheren noref-Fälle.
+
+Alle Fälle, die sonst `noref` abschneidet, fallen also im Flachtest oder über `sup`. Keiner führt zu einem Fund.
+
+**Urteil E47: trägt.** Für den Ausschluss bei u = 1 werden x_ref ≠ 0 und y_ref ≠ 0 nicht gebraucht. Der Stichprobenvorbehalt aus #2233 B2/B3 entfällt für ktype 1 und 2. Zusammen mit ktype 0 aus #2233 G2 ist der Lauf mit `--no-noref` damit für alle drei K-Typen vollständig. Weiter offen bleibt, was der Lauf voraussetzt: die K-Typen aus ONB §3.1 (Prosa, E45) und die Modellerzeugung in OHS.
+
+**Blätter ohne ungelesene Teile danach:** keines. E47 fällt aus der Restliste von B41. B41 steht noch auf E11, E45 und über E6 auf E9.
 
 ### 1.3 E15: Θ-Injektivität und Normalenrang 3n − s — trägt mit Präzisierung
 
@@ -99,7 +131,7 @@ VOLLLAUF_PLATZHALTER
 ## Verbrauch und Offenlegung
 
 - Eine Sitzung, keine Subagenten, keine Fremdmodell-Anfragen.
-- Rechenzeit: VERBRAUCH_PLATZHALTER
+- Rechenzeit: Volllauf E47 ktype 1 in 2 230 s und ktype 2 in 3 192 s Wandzeit auf vier Kernen, in Blöcken von höchstens 481 s. Die Gegenproben G1 bis G3 dauerten zusammen wenige Minuten.
 - Gegenproben G1 bis G3 als Kopie von `lift.cpp` mit den Schaltern `--nodedup`, `--sub`, `--noorb`, `--satzptest`, nur im Arbeitsverzeichnis, nicht im Repo. Laufzeiten jeweils unter einer Minute.
 - Umgebung: g++ 13.3, Python 3.13, vier Kerne.
 - Gelesen:
