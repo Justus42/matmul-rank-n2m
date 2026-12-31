@@ -1,0 +1,3 @@
+420 dual exterior certificates agree; target-only quotient shortage [(6, 84), (7, 336)]
+all alternating 2-input / 3-output maps of rank <=4 [((0, 0), 1), ((2, 1), 147), ((3, 1), 294), ((3, 2), 1386), ((4, 2), 8820)]
+rank5 counterprobe [[4, 6], [7, 5], [0, 2]] outer rank3

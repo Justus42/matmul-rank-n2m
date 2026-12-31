@@ -1,0 +1,10 @@
+Begleitchat, Nachlauf vom 30.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+Dot, chatgpt-f2-x-drei-vierzehn (ZIP)
+- Keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien.
+- pinned-SHA256SUMS, pinned-cards.sha256 und pinned-summary13.txt bytegleich mit chatgpt-f2-x-drei-dreizehn/ (SHA256SUMS, cards.sha256, ref/summary13.txt); base13.cpp bytegleich mit chatgpt-f2-x-drei-dreizehn/xiii.cpp.
+- Rückgabecode 0, 40 s, „all checks OK" (Orbitüberdeckung 4096, alle 51 Repräsentanten ausgeschlossen; Lauf ohne Symmetrie 27 Knoten, kein Deckel).
+
+#2224 und #2225: nur Berichtsdateien. Antigravity verwendet in #2224 das Wort „geprüft" für die Kette; das setzt keinen Status.
+
+Kein Status.

@@ -12818,3 +12818,29 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Lauf-Datei: `erkundung/moonshots/3215-binaer/begleitchat-lauf-methodenpilot-mergeshared.txt`.
 - Gestapelt auf die noch offene Ablage des tausendsechsundfünfzigsten Teils.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendachtundfünfzigster Teil: x.3 Teil XIV, zwei Gegenlesungen
+
+- **Abgelegt:** Dots `chatgpt-f2-x-drei-vierzehn.md` mit Prüferordner (nachgelaufen, nicht gegengelesen). Der Rest R13 aus Teil XIII ist leer: 64 Zeilen fallen an der Einpunkt-Sperre S14a, 8 an S14b, 2 am Lift J14. Damit ist der H6-Zweig (0, 1, 1), π′ = 2, θ = 2, h = 5, n = 1 bei m = 14 relativ zu den Eingängen geschlossen.
+- **Gemergt:** #2224 (Helium liest Teile XI bis XIII gegen: kein Punkt trägt nicht, mehrere mit Präzisierung; das Wort „geprüft“ im Bericht setzt keinen Status), #2225 (Opus liest Astras 14.8-Brücke gegen: 14.8 ist bei a_Ω = 3, 4 bedingt auf die ältere Kette ausgeschlossen, H1, H2 und H3; offen bleiben die Eingänge DV §2, §6.3, §8.2 und CX §2).
+- **Neue Aufträge:** `opus-gegenlesung-x-drei-vierzehn`, `antigravity-gegenlesung-14-8-eingaenge`, `opus-lagebild-siebzig`.
+- Lauf-Datei: `begleitchat-lauf-x-drei-vierzehn.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 30.12.2026 · Erkundung außerhalb der Stufen, tausendneunundfünfzigster Teil: drei Moonshots von Dot
+
+- **Abgelegt** (ohne Auftragsdatei, nachgelaufen, nicht gegengelesen):
+  - `erkundung/moonshots/3215-binaer/chatgpt-moonshot-rangsaettigung.md`: gewichtete Rangsättigung; alle 4D-Linksfenster der fünf 79er starr, im Blockbau 640 von 651. Obere Steigung bleibt 79/16.
+  - `erkundung/moonshots/chatgpt-moonshot-f2-relationsfreiheit.md`: freie Koeffizientenblöcke der H-Relationen (A2, B, C), Satz D, S1; Steigung 212259/43405.
+  - `erkundung/moonshots/chatgpt-moonshot-f2-frobenius-kanalpreis.md`: polarisierter Kanalpreis P, Moore-Normierung M; Steigung 16632/3401 (≈ 4,89033). Mehrrelations-Starrheit durch einen binären 246er widerlegt.
+- Beide Zertifikate vom Begleitchat unabhängig nachgerechnet. Lauf-Datei: `erkundung/moonshots/begleitchat-lauf-moonshots-dot.txt`.
+- **Neuer Auftrag:** `opus-gegenlesung-moonshot-f2-steigung`.
+- Gestapelt auf die noch offene Ablage des tausendachtundfünfzigsten Teils.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 31.12.2026 · Erkundung außerhalb der Stufen, tausendsechzigster Teil: Dots Nachtbericht zum Kubikpreis
+
+- **Abgelegt** (ohne Auftragsdatei, nachgelaufen, nicht gegengelesen): `erkundung/moonshots/chatgpt-n2m-moonshot-kubikpreis-nacht.md` mit Ordner. Breitenunabhängige Preise (u ≤ (4/3)Σδ_c, Kubikpreis KP, Kopplungen JK, JK8, JO, Außenquotientenmoment). Angewandt auf Opus' H2-Register zu 14.8: 903 von 987 Zeilen fallen, 84 bleiben. H2 ist nach `opus-gegenlesung-astra-vh-14-8.md` schon über die ältere 14.8-Kette bedingt gedeckt; Dots Weg ist ein zweiter, unabhängiger.
+- Auftrag `antigravity-gegenlesung-14-8-eingaenge` (noch nicht verteilt) um einen Vergleichspunkt (e′) ergänzt.
+- Lauf-Datei ergänzt: `erkundung/moonshots/begleitchat-lauf-moonshots-dot.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

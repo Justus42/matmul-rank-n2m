@@ -1,0 +1,5 @@
+raw 79er: all 192 Brent coefficients exact
+actual binary 79er, exact Brent check; scalar price in 136 functionals x 3 colours x 4 markings 1632
+projected deficit and slack histogram [((0, 0, 5), 300), ((0, 1, 5), 216), ((0, 2, 5), 20), ((0, 3, 5), 8), ((1, 0, 5), 544), ((2, 0, 1), 544)]
+mutant eta(mu)!=0: would assign different images to same quotient class; rejected
+mutant same point in two colours of one inactive: no legal p,q,p+q

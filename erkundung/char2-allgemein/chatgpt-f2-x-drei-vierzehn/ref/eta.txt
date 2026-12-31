@@ -1,0 +1,13 @@
+231_1_0.txt flags (2, 6, 7) survive [] local reject 130
+231_2_0.txt flags (6, 2, 7) survive [((6, 3, 7), 52)] local reject 129
+231_3_0.txt flags (4, 6, 7) survive [((5, 6, 7), 35)] local reject 129
+231_4_0.txt flags (6, 4, 7) survive [] local reject 130
+231_6_0.txt flags (6, 6, 7) survive [] local reject 100
+231_7_0.txt flags (6, 6, 7) survive [] local reject 100
+231_8_0.txt flags (6, 6, 7) survive [] local reject 100
+231_9_0.txt flags (6, 6, 7) survive [] local reject 100
+231_10_0.txt flags (6, 6, 6) survive [] local reject 125
+231_11_0.txt flags (6, 6, 7) survive [] local reject 100
+same-null uniform local obstruction (high occupied slots, deficient rank) [((2, 1), 16), ((3, 1), 48)]
+mutant permit independent orientation at forbidden high slot: rank 2 for all 64
+mixed rows by remaining scalar patterns [(0, 8), (1, 2)]

@@ -1,0 +1,17 @@
+Begleitchat, Nachläufe vom 30.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+Drei eigenständige Arbeiten von Dot (ohne Auftragsdatei). Alle ZIPs: keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien. s0 bis s5 (.json) bytegleich mit erkundung/moonshots/3215-binaer/pruefer/.
+
+1. chatgpt-moonshot-rangsaettigung: Rückgabecode 0, 43 s, „Both exact references identical."
+2. chatgpt-moonshot-f2-relationsfreiheit: Rückgabecode 0, 1 s, „Referenzvergleich: OK". run.sh prüft Zertifikat (cert.py) und Zeugen (verify.py); die Generatoren laufen nicht mit.
+3. chatgpt-moonshot-f2-frobenius-kanalpreis: Rückgabecode 0, 2 s, „Referenzvergleich: OK". Wie 2.
+- fable/lib.py und fable/raeume.py in 2 und 3 unterscheiden sich von erkundung/moonshots/claude/fable-randtyp-steigung/ nur durch eine Leerzeile am Ende.
+- Beide ganzzahligen Identitäten (4766m − 43405k = …, 17904m − 163248k = …) vom Begleitchat unabhängig durch Koeffizientenvergleich nachgerechnet: stimmen.
+- In 2 und 3 Kopfzeile ergänzt; die Wörter „behauptet“ und „geprüft“ dort sind Dots Angaben.
+
+Kein Status.
+
+Nachtrag 31.12.2026: chatgpt-n2m-moonshot-kubikpreis-nacht (ZIP)
+- Keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien.
+- h2-input.txt und h2-reference-source.txt bytegleich mit erkundung/char2-allgemein/opus-vh-14-8-injektiv/ref/ueberlebende.txt und ref/ausgabe.txt; zeuge-verdreht.json bytegleich mit erkundung/moonshots/claude/opus-vh-ersparnis-eins/; s0 bis s5 bytegleich. coupled246.json ist neu (Dots 246er).
+- Rückgabecode 0, 436 s, „all checks OK".

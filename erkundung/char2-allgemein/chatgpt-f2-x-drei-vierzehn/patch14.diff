@@ -1,0 +1,68 @@
+--- base13.cpp	2026-12-30 18:17:12.093837781 +0100
++++ four.cpp	2026-12-30 18:16:36.841568625 +0100
+@@ -82,10 +82,13 @@
+  return min(int(R.size()),S.n);
+ }
+ vector<Gen> byslot[21];
++int extra[21]{}; int eflag[21];
++long long mandatory_try=0,mandatory_dead=0;
++
+ U bitsval(array<U,5>const &x){U z=0;for(int j=0;j<5;j++)if(x[j]&1)z|=1<<j;return z;}
+ int forced(Aff const &L,int slot){vector<array<U,5>> g;for(auto f:byslot[slot]){for(auto &v:f.v)v=L.reduce(v);g.push_back(f.v);}int h=0;
+  // g <= 6 in the input; all zero-variable combinations are actual forced values.
+- assert(g.size()<=12);for(int a=1;a<(1<<g.size());a++){array<U,5>x{};for(int j=0;j<(int)g.size();j++)if(a>>j&1)for(int b=0;b<5;b++)x[b]^=g[j][b];bool cons=true;for(U v:x)if(v>1)cons=false;if(cons)h=tab.add[h][bitsval(x)];}return h;
++ assert(g.size()<=12);for(int a=1;a<(1<<g.size());a++){array<U,5>x{};for(int j=0;j<(int)g.size();j++)if(a>>j&1)for(int b=0;b<5;b++)x[b]^=g[j][b];bool cons=true;for(U v:x)if(v>1)cons=false;if(cons)h=tab.add[h][bitsval(x)];}return tab.join[h][extra[slot]];
+ }
+ bool contain(Aff &L,int slot,int h){for(int w=1;w<32;w++){bool ann=true;for(int v:tab.basis[h])if(pc(w&v)&1){ann=false;break;}if(!ann)continue;
+  for(auto &f:byslot[slot]){U q=0;for(int j=0;j<5;j++)if(w>>j&1)q^=f.v[j];if(!L.add(q))return false;}
+@@ -130,6 +133,7 @@
+    int slot=3*(P-1)+c;int best[6];fill(best,best+6,1000);bool almu=any_of(rmue[c][P-1].begin(),rmue[c][P-1].end(),[](U v){return v!=0;});
+    for(int h=0;h<(int)tab.S.size();h++){
+     U32 M=tab.S[h];if((M&~MP[P-1])||(tab.S[root[slot]]&~M)||tab.dim[h]>b[c])continue;
++    if(eflag[slot]>=0 && bool(M&~Jmask)!=bool(eflag[slot]))continue;
+     if(lockopts[slot].h>=0&&lockopts[slot].h!=h)continue;Aff L=empty;if(!contain(L,slot,h))continue;
+     for(U32 z=almu?M:1;z;z&=z-1){int mu=low(z);if(almu&&!k&&!mu)continue;if(lockopts[slot].h>=0&&lockopts[slot].mu!=mu)continue;
+      Aff H=L;for(int i=0;i<5;i++)H.add(rmue[c][P-1][i]^((mu>>i)&1));if(!H.ok)continue;
+@@ -400,7 +404,7 @@
+  int choose=-1;for(int j=0;j<21;j++)if(lockopts[j].h<0&&(choose<0||ropts[j].size()<ropts[choose].size()))choose=j;
+  if(choose<0&&(mode&256))return affineleaf(L);if(depth==tmaxdepth||choose<0){if(tmaxdepth==0){for(int j=0;j<21;j++){cout<<"OPT "<<j;for(auto o:ropts[j])cout<<" "<<tab.S[o.h];cout<<endl;}}++tcap;return 1;}
+  auto opts=ropts[choose];bool open=false;vector<int> stab;
+- for(int i=0;i<(int)aut.size();i++){auto &A=aut[i];bool ok=true;for(int j=0;j<21;j++)if(lockopts[j].h>=0){ok&=mapmask(A,tab.S[lockopts[j].h])==tab.S[lockopts[j].h]&&A[lockopts[j].mu]==lockopts[j].mu;if(!ok)break;}if(ok)stab.push_back(i);}
++ for(int i=0;i<(int)aut.size();i++){auto &A=aut[i];bool ok=true;for(int j=0;j<21;j++)if(mapmask(A,tab.S[extra[j]])!=tab.S[extra[j]])ok=false;for(int j=0;j<21;j++)if(lockopts[j].h>=0){ok&=mapmask(A,tab.S[lockopts[j].h])==tab.S[lockopts[j].h]&&A[lockopts[j].mu]==lockopts[j].mu;if(!ok)break;}if(ok)stab.push_back(i);}
+  set<pair<int,int>>seen;
+  for(auto v:opts){if(seen.count({v.h,v.mu})){++orbitcut;continue;}for(int i:stab){auto&A=aut[i];seen.insert({tab.ind.at(mapmask(A,tab.S[v.h])),A[v.mu]});}
+  Aff K=L;assert(contain(K,choose,v.h));for(int i=0;i<5;i++)assert(K.add(rmue[choose%3][choose/3][i]^((v.mu>>i)&1)));lockopts[choose]=v;
+@@ -455,5 +459,32 @@
+  vector<int> ends{0};for(int c:C)ends.push_back(ends.back()+c);assert(ends.back()==n);at.resize(nh+1);for(int a=0;a<ng;a++){Gen f;cin>>f.c>>f.P>>f.d;for(auto&x:f.v)cin>>x;int h=lower_bound(ends.begin(),ends.end(),f.d)-ends.begin();at[h].push_back(f);byslot[3*(f.P-1)+f.c].push_back(f);}
+  MU.resize(nmu);for(auto&a:MU)for(auto&v:a)cin>>v;I.resize(ni);for(auto &[p,q,v]:I)cin>>p>>q>>v;EC.resize(ne);for(auto&a:EC)for(auto&v:a)cin>>v;int nb;cin>>nb;S.resize(nb);for(auto&v:S)cin>>v;
+  for(int h=0;h<2+ne;h++){int p,q,l;cin>>p>>q;if(h>=2)cin>>l;array<U,15>x,y,z;for(auto&v:x)cin>>v;for(auto&v:y)cin>>v;for(int j=0;j<15;j++)z[j]=x[j]^y[j];if(h>=2){rights.push_back(x);rights.push_back(y);rights.push_back(z);Ax.push_back(x);Ay.push_back(y);Ap.push_back(p);Aq.push_back(q);Al.push_back(l);}else{Yx.push_back(x);Yy.push_back(y);Yp.push_back(p);Yq.push_back(q);}}
+- for(auto&x:tdim)cin>>x;for(int c=0;c<3;c++){for(int P=0;P<7;P++)for(auto&v:rmue[c][P])cin>>v;for(int j=0;j<ne;j++)for(int P=0;P<7;P++){array<U,15>v;for(auto&x:v)cin>>x;block[c][P].push_back(v);}}U j,e;cin>>j>>e;Jmask=j;Emask=e;gv.resize(nh);for(int h=0;h<nh;h++){gv[h].resize(1<<C[h]);for(auto&v:gv[h])cin>>v;}assert(cin.good());visits.assign(nh+1,0);okn=visits;State s{};for(auto &v:lockopts)v={-1,0,0};if(fixedmode==3){makeaut();int v=tree(Aff(),0);cout<<"TREE "<<i0<<" "<<ix<<" "<<jx<<" k="<<k<<" pass="<<v<<" nodes="<<tnodes<<" dead="<<tdead<<" cap="<<tcap<<" orbitcuts="<<orbitcut<<" aut="<<aut.size()<<" cross="<<crosscut<<" hall="<<hallcut<<" br="<<brcut<<" joint="<<arccut<<" exactleaves="<<exactleaves<<" points="<<leaftries<<endl;return 0;}else if(fixedmode==2){bool ok=rootopts();cout<<"ROOT "<<i0<<" "<<ix<<" "<<jx<<" k="<<k<<" pass="<<ok<<" min";for(int v:rmin)cout<<" "<<v;cout<<" opts";for(int v:roptcount)cout<<" "<<v;cout<<" counts";for(auto &v:ropts)cout<<" "<<v.size();cout<<" bad="<<rbad<<endl;return 0;}else if(fixedmode){for(auto &a:at)for(auto &f:a){int idx=3*(f.P-1)+f.c;s[idx]=tab.add[s[idx]][val(f.v,fixedu)];}assert(check(s));leaf(s,fixedu);}else dfs(s,1,0,0,Emask);cout<<"CASE "<<i0<<" "<<ix<<" "<<jx<<" k="<<k<<" nodes="<<nodes<<" leaves="<<leaves<<" pass="<<pass<<" cap="<<cap<<" dp_fail="<<dp_fail<<" indfail="<<indfail<<" localfail="<<localfail<<" symcut="<<symcut<<" levels";for(int j=0;j<=nh;j++)cout<<" "<<visits[j]<<":"<<okn[j];cout<<endl;
++ for(auto&x:tdim)cin>>x;for(int c=0;c<3;c++){for(int P=0;P<7;P++)for(auto&v:rmue[c][P])cin>>v;for(int j=0;j<ne;j++)for(int P=0;P<7;P++){array<U,15>v;for(auto&x:v)cin>>x;block[c][P].push_back(v);}}U j,e;cin>>j>>e;Jmask=j;Emask=e;gv.resize(nh);for(int h=0;h<nh;h++){gv[h].resize(1<<C[h]);for(auto&v:gv[h])cin>>v;}assert(cin.good());visits.assign(nh+1,0);okn=visits;State s{};for(auto &v:lockopts)v={-1,0,0};fill(eflag,eflag+21,-1);
++ if(fixedmode==3 && argc>6){
++  // Masks are verified by the independent eta-channel program.
++  int fl[3]={stoi(argv[6]),stoi(argv[7]),stoi(argv[8])};int sm=stoi(argv[9]);
++  vector<int>L;for(int P=1;P<=7;P++)if(MP[P-1]!=Jmask){assert(MP[P-1]==~U32(0));L.push_back(P);}assert(L.size()==3);
++  vector<pair<int,int>> pairs;for(int p:L)for(int q:L)if(p!=q)pairs.push_back({p,q});
++  auto pos=[&](int P){return find(L.begin(),L.end(),P)-L.begin();};
++  for(int P=1;P<=7;P++)for(int c=0;c<3;c++)eflag[3*(P-1)+c]=pos(P)<3?((fl[c]>>pos(P))&1):0;
++  vector<pair<int,int>> req;vector<IOpt> allow;for(int j=0;j<6;j++)if(sm>>j&1)req.push_back(pairs[j]);
++  for(auto a:I){if(Jmask>>a.v&1 || find(req.begin(),req.end(),make_pair(a.p,a.q))!=req.end())allow.push_back(a);}
++  I.swap(allow);makeaut();
++  bool direct=argc>10 && string(argv[10])=="direct";
++  if(direct){array<int,32>A{};iota(A.begin(),A.end(),0);aut={A};assert(argc==14);}
++  vector<vector<int>> cv;for(auto[p,q]:req){vector<int>vs;for(auto a:I)if(a.p==p&&a.q==q&&!(Jmask>>a.v&1))vs.push_back(a.v);cv.push_back(vs);}
++  if(direct){assert(req.size()==3);for(int j=0;j<3;j++){int v=stoi(argv[11+j]);assert(find(cv[j].begin(),cv[j].end(),v)!=cv[j].end());cv[j]={v};}}
++  set<vector<int>>seen;vector<int>curr;int open=0;
++  auto go=[&](auto &self,int j)->void{
++   if(j<(int)req.size()){for(int v:cv[j]){curr.push_back(v);self(self,j+1);curr.pop_back();}return;}
++   if(seen.count(curr))return;
++   for(auto&A:aut){vector<int>vs;for(int v:curr)vs.push_back(A[v]);seen.insert(vs);}
++   ++mandatory_try;fill(extra,extra+21,0);
++   for(int a=0;a<(int)req.size();a++){auto[p,q]=req[a];int P[]={p,q,p^q};for(int c=0;c<3;c++){int slot=3*(P[c]-1)+c;extra[slot]=tab.add[extra[slot]][curr[a]];}}
++   bool ok=rootopts();cout<<"MANDATORY";for(int v:curr)cout<<" "<<v;cout<<" pass="<<ok<<endl;
++   if(!ok){++mandatory_dead;return;}++open;
++   if(tmaxdepth>0){tnodes=tdead=tcap=orbitcut=0;leaftries=exactleaves=0;witnessfound=false;int v=tree(Aff(),0);cout<<"SUBTREE pass="<<v<<" nodes="<<tnodes<<" dead="<<tdead<<" cap="<<tcap<<" exactleaves="<<exactleaves<<" points="<<leaftries<<endl;}
++  };go(go,0);cout<<"MANDATORY total="<<mandatory_try<<" dead="<<mandatory_dead<<" open="<<open<<" covered="<<seen.size()<<endl;return 0;
++ }
++ if(fixedmode==3){makeaut();int v=tree(Aff(),0);cout<<"TREE "<<i0<<" "<<ix<<" "<<jx<<" k="<<k<<" pass="<<v<<" nodes="<<tnodes<<" dead="<<tdead<<" cap="<<tcap<<" orbitcuts="<<orbitcut<<" aut="<<aut.size()<<" cross="<<crosscut<<" hall="<<hallcut<<" br="<<brcut<<" joint="<<arccut<<" exactleaves="<<exactleaves<<" points="<<leaftries<<endl;return 0;}else if(fixedmode==2){bool ok=rootopts();cout<<"ROOT "<<i0<<" "<<ix<<" "<<jx<<" k="<<k<<" pass="<<ok<<" min";for(int v:rmin)cout<<" "<<v;cout<<" opts";for(int v:roptcount)cout<<" "<<v;cout<<" counts";for(auto &v:ropts)cout<<" "<<v.size();cout<<" bad="<<rbad<<endl;return 0;}else if(fixedmode){for(auto &a:at)for(auto &f:a){int idx=3*(f.P-1)+f.c;s[idx]=tab.add[s[idx]][val(f.v,fixedu)];}assert(check(s));leaf(s,fixedu);}else dfs(s,1,0,0,Emask);cout<<"CASE "<<i0<<" "<<ix<<" "<<jx<<" k="<<k<<" nodes="<<nodes<<" leaves="<<leaves<<" pass="<<pass<<" cap="<<cap<<" dp_fail="<<dp_fail<<" indfail="<<indfail<<" localfail="<<localfail<<" symcut="<<symcut<<" levels";for(int j=0;j<=nh;j++)cout<<" "<<visits[j]<<":"<<okn[j];cout<<endl;
+ }

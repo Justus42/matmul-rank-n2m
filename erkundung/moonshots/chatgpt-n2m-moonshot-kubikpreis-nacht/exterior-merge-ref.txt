@@ -1,0 +1,2 @@
+remaining 84 u-patterns [((1, 2, 4), 12), ((2,), 36), ((2, 3, 4), 12), ((4,), 24)]
+conditional u<=2 remaining 60

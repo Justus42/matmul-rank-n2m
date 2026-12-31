@@ -1,0 +1,7 @@
+s0 (17, 0, 0)
+s2 (17, 0, 0)
+s3 (17, 0, 0)
+s4 (17, 0, 0)
+s5 (17, 0, 0)
+exterior relation weight 2 moment rank 1
+A-split (19, 1, 1)
