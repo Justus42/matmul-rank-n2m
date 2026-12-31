@@ -12865,3 +12865,11 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - `stand.yml`: Hinweis auf die Lücke beim Eintrag `f2-14-8-bueschel`.
 - Lauf-Datei: `begleitchat-lauf-h6-u-eins.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 31.12.2026 · Erkundung außerhalb der Stufen, tausenddreiundsechzigster Teil: Reparatur der 14.8-Lücke, Gegenlesung H6 bei u = 1
+
+- **Abgelegt:** Dots `chatgpt-f2-14-8-luecke.md` mit Prüferordner (nachgelaufen, nicht gegengelesen). Ohne die Inklusion K₁^Ω ⊂ P₁(z)K₀ fallen (2,2,3) bei b = 0, j(U) = 1 und (2,2,4) bei b < j(U). Ein lokales Gegenmodell bestätigt, dass die Inklusion als solche falsch ist.
+- **Gemergt:** #2235 (Opus liest Dots H6 bei u = 1 gegen: kein Punkt trägt nicht; der Zweig ist relativ zu den Eingängen leer; ungelesene Eingänge im Gesamturteil aufgelistet).
+- **Neue Aufträge:** `opus-gegenlesung-14-8-luecke`, `opus-wegdatei-siebzig`.
+- Lauf-Datei: `begleitchat-lauf-14-8-luecke.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
