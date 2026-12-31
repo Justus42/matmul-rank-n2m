@@ -1,0 +1,1 @@
+independent literal scalar spans [('fail', 362), ('pass', 8), ('skip', 8)]

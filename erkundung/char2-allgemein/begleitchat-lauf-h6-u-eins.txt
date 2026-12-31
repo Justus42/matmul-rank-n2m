@@ -1,0 +1,8 @@
+Begleitchat, Nachlauf vom 31.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+Dot, chatgpt-f2-h6-u-eins (ZIP)
+- Keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien.
+- upstream/ bytegleich mit erkundung/char2-allgemein/antigravity-14-3-h6-n-eins/src/feed_u1_n1.py und opus-14-3-h6-budget/src/{budget,kmc,masks,sol,uc1}.py; satzp_h6.hpp bytegleich mit antigravity-14-3-h6-n-eins/src/; pappus79.json bytegleich.
+- Rückgabecode 0, 599 s, „all checks OK".
+
+#2232, #2233: nur Berichtsdateien. Kein Status.

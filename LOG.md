@@ -12854,3 +12854,14 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
   - #2230 (Opus liest Teil XIV gegen: kein Punkt trägt nicht; der H6-Zweig (0, 1, 1), h = 5, n = 1 ist relativ zu den Eingängen leer).
 - **Neue Aufträge:** `chatgpt-f2-h6-u-eins` (Dot), `antigravity-gegenlesung-opus-eingaenge-siebzig`, `opus-gegenlesung-eingaenge-siebzig`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 31.12.2026 · Erkundung außerhalb der Stufen, tausendzweiundsechzigster Teil: H6 bei u = 1, Gegenlesungen der Eingänge, Lücke in der 14.8-Kette
+
+- **Abgelegt:** Dots `chatgpt-f2-h6-u-eins.md` mit Prüferordner (nachgelaufen, nicht gegengelesen). Der nach `lage-siebzig.md` letzte offene Zweig, H6 (1, 1, 1), π′ = 2, θ = 2, u = 1, ist mit allen 828 Masken leer, relativ zu den Eingängen.
+- **Gemergt:**
+  - #2232 (Helium liest OST Satz 1′, den Inzidenzbericht und die fünf θ = 1-Berichte von Opus gegen: kein Punkt trägt nicht; bei `opus-14-3-kappa` lief Block 5 nicht zu Ende).
+  - #2233 (Opus liest DV, DVR, CX, D §2.1 und die Antigravity-Berichte zu H6 gegen). **Befund:** In DV §1.1 ist K₁^Ω ⊂ P₁(z)K₀ unbegründet. Bei u ≤ 2 reparabel; (2,2,3) bei b = 0, j(U) = 1 und (2,2,4) bei b < j(U) sind damit wieder offen. 14.8 ist für die 70 nicht lückenlos ausgeschlossen. Block B (Einbettung, FÜNF) trägt mit Präzisierungen.
+- **Neue Aufträge:** `opus-gegenlesung-h6-u-eins`, `chatgpt-f2-14-8-luecke` (Dot).
+- `stand.yml`: Hinweis auf die Lücke beim Eintrag `f2-14-8-bueschel`.
+- Lauf-Datei: `begleitchat-lauf-h6-u-eins.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

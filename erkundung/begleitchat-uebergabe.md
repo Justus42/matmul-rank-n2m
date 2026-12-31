@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1061.**, der nächste der **1062.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1062.**, der nächste der **1063.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -647,3 +647,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 30.12.2026: Drei Dot-Moonshots abgelegt (Rangsättigung obere Seite; F₂-Steigung 16632/3401 über Sätze P und M; Relationsfreiheit A2/B/C). Auftrag opus-gegenlesung-moonshot-f2-steigung.
 - 31.12.2026: Dots Nachtbericht Kubikpreis abgelegt (H2-Register 903/987 aus, 84 bleiben; zweiter Weg neben der älteren 14.8-Kette).
 - 31.12.2026: Lagebild 70 (erkundung/lage-siebzig.md): einziger offener Zweig H6 (1,1,1), u = 1, 828 Masken. #2228 (14.8-Eingänge tragen), #2229 (Steigungen tragen), #2230 (XIV trägt) gemergt. Aufträge chatgpt-f2-h6-u-eins, antigravity-gegenlesung-opus-eingaenge-siebzig, opus-gegenlesung-eingaenge-siebzig. Danach: Wegdatei 70 (Opus).
+- 31.12.2026: Dot schließt H6 u = 1 (828 Masken, nicht gegengelesen). #2232 (Opus-Eingänge tragen), #2233 (Lücke in DV: K₁^Ω ⊂ P₁(z)K₀; 14.8 bei (2,2,3) b = 0 und (2,2,4) b < j(U) wieder offen). Aufträge opus-gegenlesung-h6-u-eins, chatgpt-f2-14-8-luecke. Offen für 70 damit: 14.8-Lücke; Gegenlesung H6 u = 1; Volllauf ktype 1, 2 in EIN (Opus Teil 2, Punkt 3).
