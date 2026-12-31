@@ -1,0 +1,2 @@
+mode 32 model same card 1 meta 0 lift 10 87 key dim 3 targets 42 in span; product rank 115 active row types 19 visible b 1
+mode 42 model same card 78 meta 0 lift 27 1055 key dim 4 targets 42 in span; product rank 115 active row types 19 visible b 2
