@@ -1,0 +1,11 @@
+unique 1890
+mode 0 keygroups 126 leaves 9792531 full 103320 max 3 witness 0 10 11 1 17 27 26 16 296 290 291 297 313 307 306 312
+mode 1 keygroups 126 leaves 324744 full 0 max 2 witness
+unique 199
+mode 2 keygroups 105 leaves 186666 full 2512 max 3 witness 0 10 16 26 296 290 312 306
+unique 350
+mode 3 keygroups 96 leaves 142162 full 5264 max 3 witness 0 2 17 19 289 291 304 306
+unique 350
+mode 4 keygroups 96 leaves 142162 full 5264 max 3 witness 0 2 16 18 288 290 304 306
+unique 697
+mode 5 keygroups 63 leaves 39339 full 9600 max 3 witness 0 2 16 18 288 290 304 306

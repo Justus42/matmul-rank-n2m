@@ -1,0 +1,8 @@
+Begleitchat, Nachlauf vom 31.12.2026 (Container, 2 Kerne, Aufruf aus /: env -u PIP_TARGET PYTHONSAFEPATH=1 sh run.sh)
+
+Dot, chatgpt-f2-14-8-luecke (ZIP)
+- Keine Links, keine CLAUDE.md, kein __pycache__, kein Netzaufruf; sha256sum -c SHA256SUMS ohne Abweichung; keine vom Repo ignorierten Dateien.
+- h6search.py bytegleich mit chatgpt-14-8-d-vier/h6lin/search.py; h6ypure.cpp unterscheidet sich von chatgpt-14-8-d-vier/h6lin/check.cpp nur durch eine Kommentarzeile und das Weglassen der Ω-Normalengleichung (Korrektur G1).
+- Rückgabecode 0, 138 s, „Referenzvergleich identisch; korrigierter Endrest leer."
+
+#2235: nur Berichtsdatei. Kein Status.

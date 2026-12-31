@@ -1,0 +1,12 @@
+active projected pairs 9
+at 0 {'models': 4, 'cards': 4096}
+at 20 {'models': 84, 'cards': 86016}
+at 40 {'models': 164, 'cards': 167936}
+at 60 {'models': 244, 'cards': 249856}
+at 80 {'models': 324, 'cards': 331776}
+at 100 {'models': 404, 'cards': 413696}
+at 120 {'models': 484, 'cards': 495616}
+at 140 {'models': 564, 'cards': 577536}
+at 160 {'models': 644, 'cards': 659456}
+at 180 {'models': 724, 'cards': 741376}
+sat8 full {'models': 756, 'cards': 774144} survivors []
