@@ -12844,3 +12844,13 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - Auftrag `antigravity-gegenlesung-14-8-eingaenge` (noch nicht verteilt) um einen Vergleichspunkt (e′) ergänzt.
 - Lauf-Datei ergänzt: `erkundung/moonshots/begleitchat-lauf-moonshots-dot.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 31.12.2026 · Erkundung außerhalb der Stufen, tausendeinundsechzigster Teil: Lagebild für die 70 und drei Gegenlesungen
+
+- **Gemergt:**
+  - #2227 (Opus, `erkundung/lage-siebzig.md`): Für R₂(⟨3,2,14⟩) ≥ 70 ist nur noch ein Zweig offen, 14.3, H6 nichtbinär, (1, 1, 1), π′ = 2, θ = 2, u = 1 (828 Masken). Dazu eine Liste ungelesener Eingänge und doppelter Wege.
+  - #2228 (Helium liest DV §2, §6.3, §8.2 und CX §2 gegen: kein Punkt trägt nicht; Dots 84 H2-Restzeilen sind von der älteren Kette gedeckt).
+  - #2229 (Opus liest Dots Moonshots Relationsfreiheit und Kanalpreis gegen: beide Steigungen tragen, 16632/3401 mit Präzisierung R).
+  - #2230 (Opus liest Teil XIV gegen: kein Punkt trägt nicht; der H6-Zweig (0, 1, 1), h = 5, n = 1 ist relativ zu den Eingängen leer).
+- **Neue Aufträge:** `chatgpt-f2-h6-u-eins` (Dot), `antigravity-gegenlesung-opus-eingaenge-siebzig`, `opus-gegenlesung-eingaenge-siebzig`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
