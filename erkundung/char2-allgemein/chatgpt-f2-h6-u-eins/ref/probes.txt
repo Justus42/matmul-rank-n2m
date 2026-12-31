@@ -1,0 +1,3 @@
+79er: 192 Brent entries; scalar prices 408 hist [((0, 0, 5), 75), ((0, 1, 5), 54), ((0, 2, 5), 5), ((0, 3, 5), 2), ((1, 0, 5), 136), ((2, 0, 1), 136)]
+joint lift changes: 1500 path differences and 500 corrected crosses; missing Omega correction can be nonzero 326
+mutant nonzero eta(mu): quotient is not well-defined

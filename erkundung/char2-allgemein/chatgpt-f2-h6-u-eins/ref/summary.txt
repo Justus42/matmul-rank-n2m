@@ -1,0 +1,5 @@
+lift forms 112
+cards 1020, root negative 642, remaining 378
+scalar [('fail', 362), ('pass', 8), ('skip', 8)]
+8 rank-3 cards negative; scalar seeds 2900, 320 root-pass; 160 representative trees, 132 first-stage negative, 28 second-stage negative
+no unresolved case; 828 inherited masks relative to inputs
