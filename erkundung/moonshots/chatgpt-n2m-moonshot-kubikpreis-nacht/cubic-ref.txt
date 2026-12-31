@@ -1,0 +1,7 @@
+s0 binary h, star kernel, fixed kernel (0, 0, 0) 17 17
+s2 binary h, star kernel, fixed kernel (0, 0, 0) 17 17
+s3 binary h, star kernel, fixed kernel (0, 0, 0) 17 17
+s4 binary h, star kernel, fixed kernel (0, 0, 0) 17 17
+s5 binary h, star kernel, fixed kernel (0, 0, 0) 17 17
+actual nonminimal A-split (0, 0, 2) 16 15
+actual coupled 246er (0, 34, 48) 18 0

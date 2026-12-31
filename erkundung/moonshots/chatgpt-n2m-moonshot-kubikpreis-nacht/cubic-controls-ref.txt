@@ -1,0 +1,9 @@
+s0 AB independent True degree-one coefficient pairs 10 cubic eq ranks (160, 160) h (0, 0, 0) eps 0 budget 11
+s2 AB independent True degree-one coefficient pairs 10 cubic eq ranks (160, 160) h (0, 0, 0) eps 0 budget 11
+s3 AB independent True degree-one coefficient pairs 10 cubic eq ranks (160, 160) h (0, 0, 0) eps 0 budget 11
+s4 AB independent True degree-one coefficient pairs 10 cubic eq ranks (160, 160) h (0, 0, 0) eps 0 budget 11
+s5 AB independent True degree-one coefficient pairs 10 cubic eq ranks (160, 160) h (0, 0, 0) eps 0 budget 11
+A-split AB independent True degree-one coefficient pairs 8 cubic eq ranks (128, 128) h (0, 0, 2) eps 1 budget 22
+Opus twisted 85er AB independent True degree-one coefficient pairs 4 cubic eq ranks (112, 112) h (0, 0, 0) eps 0 budget 19
+reversed coefficient pairs rejected by cubic relaxation 0 of 4
+single-coordinate false transporter controls rejected 102 of 102

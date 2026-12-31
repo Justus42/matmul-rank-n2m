@@ -1,0 +1,2 @@
+target-only quotient stats [(((0, 1, 2, 3, 4), ('fails linear',)), 156), (((1, 2, 3, 4), ('fails linear',)), 24), (((2, 3, 4), ('fails linear',)), 72), (((2, 4), ('fails linear',)), 168)]
+examples [(((0, 1, 2, 3, 4), ('fails linear',)), [1, 2114, 16, 34, 66, 256]), (((1, 2, 3, 4), ('fails linear',)), [33, 2052, 1, 16, 1028]), (((2, 3, 4), ('fails linear',)), [1, 2114, 16, 34, 1602]), (((2, 4), ('fails linear',)), [1, 2114, 16, 64, 514])]

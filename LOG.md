@@ -12837,3 +12837,10 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neuer Auftrag:** `opus-gegenlesung-moonshot-f2-steigung`.
 - Gestapelt auf die noch offene Ablage des tausendachtundfünfzigsten Teils.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## 31.12.2026 · Erkundung außerhalb der Stufen, tausendsechzigster Teil: Dots Nachtbericht zum Kubikpreis
+
+- **Abgelegt** (ohne Auftragsdatei, nachgelaufen, nicht gegengelesen): `erkundung/moonshots/chatgpt-n2m-moonshot-kubikpreis-nacht.md` mit Ordner. Breitenunabhängige Preise (u ≤ (4/3)Σδ_c, Kubikpreis KP, Kopplungen JK, JK8, JO, Außenquotientenmoment). Angewandt auf Opus' H2-Register zu 14.8: 903 von 987 Zeilen fallen, 84 bleiben. H2 ist nach `opus-gegenlesung-astra-vh-14-8.md` schon über die ältere 14.8-Kette bedingt gedeckt; Dots Weg ist ein zweiter, unabhängiger.
+- Auftrag `antigravity-gegenlesung-14-8-eingaenge` (noch nicht verteilt) um einen Vergleichspunkt (e′) ergänzt.
+- Lauf-Datei ergänzt: `erkundung/moonshots/begleitchat-lauf-moonshots-dot.txt`.
+- **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.

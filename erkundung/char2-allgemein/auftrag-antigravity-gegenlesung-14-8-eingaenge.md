@@ -22,6 +22,7 @@ Prüfe diese Punkte. Gib je Punkt ein Urteil: trägt, trägt mit Präzisierung, 
 - (c) DV §8.2: der gelockerte Punktpreis, das h = 6-Register, die 20 Bahnen bei u = 1.
 - (d) CX §2.
 - (e) Opus' Präzisierung P2: Deckt die h = 6-Rechnung der älteren Kette den injektiven Fall (H2) mit ab? Wo scheitern Opus' Gegenmodelle aus `opus-vh-14-8-injektiv.md` E6 dort?
+- (e′) Zum Vergleich: Dots Nachtbericht `erkundung/moonshots/chatgpt-n2m-moonshot-kubikpreis-nacht.md` §§7–10 schließt auf anderem Weg (Kubikpreis, Außenquotientenmoment) 903 der 987 Registerzeilen aus Opus' H2-Register aus; 84 bleiben. Nicht gegenlesen, nur vermerken, ob die ältere Kette diese 84 abdeckt.
 - (f) Prüferordner: `run.sh` von DV und CX laufen lassen, Rückgabecode, Laufzeit, Referenzen gleich.
 
 Am Ende eine Zeile: Welche Voraussetzungen bleiben für den bedingten Ausschluss von 14.8 bei a_Ω = 3, 4 noch offen?
