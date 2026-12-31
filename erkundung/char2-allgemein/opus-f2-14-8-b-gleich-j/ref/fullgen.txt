@@ -1,0 +1,13 @@
+same 32 78
+same 42 21
+diff22 32 39
+diff22 42 9
+diff23 32 39
+diff23 42 9
+D3-3 32 15
+D3-3 42 6
+D3-2-3 32 15
+D3-2-3 42 6
+D3-2-7 32 15
+D3-2-7 42 6
+total cards 258 metadata 258
