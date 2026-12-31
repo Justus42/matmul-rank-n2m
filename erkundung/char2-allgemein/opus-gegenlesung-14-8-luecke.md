@@ -253,7 +253,7 @@ Bei Dot liefen 160 s. Die eingebaute Mutante `key weak-b` wird erkannt. `run.sh`
   - `full.in`, `full0/1.out` und `refine.in` habe ich mit den Programmen des Ordners neu erzeugt. `full0.out` und `refine.out` sind byte-gleich mit der Referenz.
 - **G-C (Mutante für `sat8.py`):**
   - (i) Ohne die τ-Relationsprüfung der Hebungen (`v=None` als 0 behandelt) bleibt das Ergebnis leer: 774 144 Tafeln, keine überlebt, 93 s. Der Ausschluss hängt also nicht an der Relationsprüfung.
-  - (ii) Zur Kontrolle, dass der Test überhaupt etwas ausschließt: Ich habe die F_i-Fehler von den zwei Kanälen gelöst, also an jedem aktiven Typ beliebige rechte Werte in X zugelassen. Dann erreichen alle 48 geprüften (Modell, c)-Paare der ersten 12 Modelle den Zielspann.
+  - (ii) Zur Kontrolle, dass der Test überhaupt etwas ausschließt: Ich habe die F_i-Fehler von den zwei Kanälen entkoppelt, also an jedem aktiven Typ beliebige rechte Werte in X zugelassen. Dann erreichen alle 48 getesteten (Modell, c)-Paare der ersten 12 Modelle den Zielspann.
   - Der Ausschluss liegt also genau an der Kanalbindung W_{F_i} ∈ P₁⟨T_a, T_b⟩.
 - **G-D** (§1.2): lokaler Dreiraum an allen 42 Rang-zwei-A.
 
