@@ -12887,3 +12887,9 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - `opus-gegenlesung-weg-siebzig`: E49, Volllauf E47, E15 (Ränge 4, 9, 11);
   - `chatgpt-f2-14-8-b-gleich-j` (Dot): die Fälle b = j(U) ins LÜ-Register (Rang 6, nach #2238 Teil 2 Punkt 2).
   - Rang 13 (Lesart Hopcroft–Kerr) bleibt beim Lean-Paket J9.
+
+## Begleitchat, tausendfünfundsechzigster Teil (31.12.2026)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Der Auftrag zu den Fällen b = j(U) der 14.8-Kette geht statt an Dot (belegt) an Opus: `opus-f2-14-8-b-gleich-j` (`erkundung/char2-allgemein/auftrag-opus-f2-14-8-b-gleich-j.md`). Die unverteilte Dot-Fassung ist entfernt; `stand.yml` ist angepasst. Die Gegenlesung des Ergebnisses kommt danach aus einer anderen Modellfamilie.
