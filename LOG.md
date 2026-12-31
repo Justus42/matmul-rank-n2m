@@ -12873,3 +12873,17 @@ Außerhalb der Stufen, ungeprüft, kein Status, keine Prüfung nach Abschnitt 5.
 - **Neue Aufträge:** `opus-gegenlesung-14-8-luecke`, `opus-wegdatei-siebzig`.
 - Lauf-Datei: `begleitchat-lauf-14-8-luecke.txt`.
 - **Nicht geändert:** `PROTOKOLL.md`, `CLAUDE.md`, `ergebnisse/`, alles unter `lean/`, `verfahren/` und `lit/`, Workflows.
+
+## Begleitchat, tausendvierundsechzigster Teil (31.12.2026)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gemergt: #2237 (`erkundung/weg-siebzig.md`, Opus, Wegdatei für den Wert 70 bei m = 14 über F₂) und #2238 (`opus-gegenlesung-14-8-luecke.md`, Opus). Beide ändern nur je eine Datei unter `erkundung/`.
+- #2238: Kein Punkt trägt nicht; (a), (c), (d), (e) tragen mit Präzisierung (P1–P6), (b), (f), (g) tragen; `run.sh` dort 138 s. Nach der Schlusszeile ist 14.8 relativ zu den Eingängen lückenlos ausgeschlossen, relativ zu den gegengelesenen Eingängen noch nicht (ungelesen: DV §§6.1, 6.2, 7.1–7.3; DVR §3.1; nur als Gang gelesen: DVR §§5.2–7). `stand.yml`: `f2-14-8-luecke` gegengelesen (Opus #2238).
+- #2237: Baum mit je einer tragenden Fundstelle, Eingangsliste E1–E53, Restliste mit dreizehn Rängen, Lean-Zuschnitt. Die Wegdatei wurde vor #2238 geschrieben und führt Rang 3 (LÜ) noch als laufend. Sie nennt einen Widerspruch: mehrere `f2-14-3-*`-Einträge stehen in `stand.yml` noch als Prosa oder gerechnet, obwohl #2232 und #2233 sie gegengelesen haben. Der Abgleich der Marken steht aus.
+- Neue Aufträge aus der Restliste (Gegenleser jeweils aus einer anderen Familie als der Autor):
+  - `antigravity-gegenlesung-weg-siebzig-a`: E11 FA, E17 GP, E36 K5, E13 OA (Ränge 1, 2, 5, 12);
+  - `antigravity-gegenlesung-weg-siebzig-b`: zweite Lesung LÜ, E51 mit Volllauf, E45, E53 (Ränge 3, 7, 8, 10);
+  - `opus-gegenlesung-weg-siebzig`: E49, Volllauf E47, E15 (Ränge 4, 9, 11);
+  - `chatgpt-f2-14-8-b-gleich-j` (Dot): die Fälle b = j(U) ins LÜ-Register (Rang 6, nach #2238 Teil 2 Punkt 2).
+  - Rang 13 (Lesart Hopcroft–Kerr) bleibt beim Lean-Paket J9.
