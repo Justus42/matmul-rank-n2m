@@ -1,0 +1,152 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Nachlauf des Begleitchats, 01.01.2027: chatgpt-m15-kernkosets/run.sh, Aufruf aus /, env -u PIP_TARGET PYTHONSAFEPATH=1, SHA256SUMS ok. palette_original.cpp und aligned_original.txt per cmp gleich mit chatgpt-f2-x-drei-vier/palette.cpp und ref/aligned.txt.
+Rückgabecode 0, Wandzeit 48 s. Ausgabe:
+affine3_relax.cpp: OK
+affine3_strong.cpp: OK
+cheap_all.cpp: OK
+cheap_no_f2.cpp: OK
+cheaprel.cpp: OK
+independent.cpp: OK
+palette_original.cpp: OK
+scan.cpp: OK
+affine3_relax.ref: OK
+affine3_strong.ref: OK
+cheap_all.ref: OK
+cheap_no_f2.ref: OK
+cheaprel.ref: OK
+independent.ref: OK
+scan-new.ref: OK
+scan-old.ref: OK
+summary.ref: OK
+aligned_original.txt: OK
+SOURCES.txt: OK
+scanner.patch: OK
+summarize.py: OK
+run.sh: OK
+spaces visited 174889 admissible by rank 1 49 931 8533 38220 70560
+max single coset by pure rank 1 2 2 3 3 4
+max union two cosets 0 0 4 4 5 0
+rho_required_min=6 rank_alpha_max=0 t=2 k_min=2 P 7 cosets 56 0
+rho_required_min=6 rank_alpha_max=0 t=3 k_min=4 P 3 29 40 cosets 5 0
+rho_required_min=99 rank_alpha_max=0 t=4 k_min=6 P 3 8 21 32 448 cosets 5 0
+rho_required_min=99 rank_alpha_max=0 t=5 k_min=99 P cosets 0 0
+rho_required_min=99 rank_alpha_max=0 t=6 k_min=99 P cosets 0 0
+rho_required_min=99 rank_alpha_max=0 t=7 k_min=99 P cosets 0 0
+rho_required_min=6 rank_alpha_max=1 t=3 k_min=2 P 7 cosets 56 0
+rho_required_min=6 rank_alpha_max=1 t=4 k_min=4 P 1 6 cosets 8 384
+rho_required_min=99 rank_alpha_max=1 t=5 k_min=6 P 1 4 10 48 cosets 2 256
+rho_required_min=99 rank_alpha_max=1 t=6 k_min=99 P cosets 0 0
+rho_required_min=99 rank_alpha_max=1 t=7 k_min=99 P cosets 0 0
+spaces visited 174889 admissible by rank 1 49 931 8533 38220 70560
+max single coset by pure rank 1 2 2 3 3 4
+max union two cosets 0 4 4 5 5 6
+rank_alpha_max=0 t=2 k_min=2 P 7 cosets 56 0
+rank_alpha_max=0 t=3 k_min=4 P 3 29 40 cosets 5 0
+rank_alpha_max=0 t=4 k_min=6 P 3 8 21 32 448 cosets 5 0
+rank_alpha_max=0 t=5 k_min=99 P cosets 0 0
+rank_alpha_max=0 t=6 k_min=99 P cosets 0 0
+rank_alpha_max=0 t=7 k_min=99 P cosets 0 0
+rank_alpha_max=1 t=3 k_min=2 P 7 cosets 56 0
+rank_alpha_max=1 t=4 k_min=3 P 7 cosets 56 448
+rank_alpha_max=1 t=5 k_min=5 P 3 29 40 cosets 5 192
+rank_alpha_max=1 t=6 k_min=7 P 3 8 21 32 448 cosets 1 192
+rank_alpha_max=1 t=7 k_min=99 P cosets 0 0
+spaces visited 174889 admissible by rank 1 49 931 8533 38220 70560
+max single coset by pure rank 1 2 2 3 3 4
+max union two cosets 0 0 4 5 5 0
+rho_required_min=6 rank_alpha_max=0 t=2 k_min=2 P 7 cosets 56 0
+rho_required_min=6 rank_alpha_max=0 t=3 k_min=4 P 3 29 40 cosets 5 0
+rho_required_min=99 rank_alpha_max=0 t=4 k_min=6 P 3 8 21 32 448 cosets 5 0
+rho_required_min=99 rank_alpha_max=0 t=5 k_min=99 P cosets 0 0
+rho_required_min=99 rank_alpha_max=0 t=6 k_min=99 P cosets 0 0
+rho_required_min=99 rank_alpha_max=0 t=7 k_min=99 P cosets 0 0
+rho_required_min=6 rank_alpha_max=1 t=3 k_min=2 P 7 cosets 56 0
+rho_required_min=6 rank_alpha_max=1 t=4 k_min=4 P 1 6 cosets 8 384
+rho_required_min=99 rank_alpha_max=1 t=5 k_min=5 P 3 40 384 cosets 5 216
+rho_required_min=99 rank_alpha_max=1 t=6 k_min=99 P cosets 0 0
+rho_required_min=99 rank_alpha_max=1 t=7 k_min=99 P cosets 0 0
+0 1 1
+1 511 49
+2 43435 931
+3 788035 8533
+4 3309747 38220
+5 3309747 70560
+GL3 affine lift representatives 66
+R=3 typ=0 counts 270336 30180 604 280 280 32
+ k,l 4,1 n=6 witness 513,3591
+ k,l 6,2 n=26 witness 678,2722
+R=3 typ=1 counts 8192 5922 6 6 6 6
+ k,l 2,2 n=6 witness 3591,1
+R=4 typ=0 counts 270336 43068 944 247 247 95
+ k,l 4,1 n=13 witness 513,574
+ k,l 6,2 n=82 witness 677,65
+R=4 typ=1 counts 8192 5922 6 6 6 6
+ k,l 2,2 n=6 witness 3591,1
+GL3 affine lift representatives 66
+R=3 typ=0 counts 270336 30180 604 280 280 280
+ k,l 4,1 n=6 witness 513,3591
+ k,l 6,2 n=274 witness 679,2210
+R=3 typ=1 counts 8192 5922 6 6 6 6
+ k,l 2,2 n=6 witness 3591,1
+R=4 typ=0 counts 270336 43068 944 247 247 247
+ k,l 4,1 n=13 witness 513,574
+ k,l 6,2 n=234 witness 677,666
+R=4 typ=1 counts 8192 5922 6 6 6 6
+ k,l 2,2 n=6 witness 3591,1
+done 1010 110
+done 1110 110
+done 2010 111
+done 2010 210
+done 2011 111
+done 2011 210
+done 2111 111
+done 2111 210
+done 2211 111
+done 2211 210
+done 3011 211
+done 3111 211
+done 4011 221
+done 1010 110
+done 1110 110
+done 2010 111
+done 2010 210
+done 2011 111
+done 2011 210
+done 2111 111
+done 2111 210
+done 2211 111
+done 2211 210
+done 3011 211
+done 3111 211
+done 4011 221
+1010 110 23 9
+1110 110 17 9
+2010 111 36 15
+2010 210 0 0
+2011 111 87 33
+2011 210 13 4
+2111 111 129 75
+2111 210 20 13
+2211 111 39 30
+2211 210 12 9
+3011 211 41 19
+3111 211 75 50
+4011 221 16 7
+all rows 508 273
+PAL 2100000 2100000 1100000 survives
+PAL 2100000 2100000 1100110 excluded
+PAL 2100000 2100000 1101000 survives
+PAL 2100000 2100000 1101100 excluded
+PAL 2100000 2100000 1101110 excluded
+PAL 2100000 2100000 1101111 excluded
+PAL 2100000 2100000 1110000 survives
+PAL 2100000 2100000 1110110 excluded
+PAL 2100000 2100000 1111000 excluded
+PAL 2100000 2100000 1111100 excluded
+PAL 2100000 2100000 1111110 excluded
+PAL 2100000 2100000 1111111 excluded
+PAL 2100000 2101000 1100000 survives
+PAL 2100000 2110000 1100000 survives
+PAL 2101000 2100000 1100000 survives
+PAL 2110000 2100000 1100000 survives
+All references identical.

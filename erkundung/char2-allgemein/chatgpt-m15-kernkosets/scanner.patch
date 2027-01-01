@@ -1,0 +1,54 @@
+--- palette_original.cpp	2027-01-01 10:38:47.619428905 +0100
++++ scan.cpp	2027-01-01 10:38:47.623966448 +0100
+@@ -137,7 +137,7 @@
+    Info I=info(a);if(I.dy!=C.pi-C.u||I.aY<reqY)continue;
+    if(C.pi==4){bool pkt=false;for(int p=1;p<8;p++)for(int q=p+1;q<8;q++)if(a0.a[p]&&a1.a[p]&&a2.a[p]&&a0.a[q]&&a1.a[q]&&a2.a[q]&&a0.a[p]!=a0.a[q]&&a1.a[p]!=a1.a[q])pkt=true;if(!pkt)continue;}
+    // if no active Y requested, exact D_Y=0 is already checked. Need at least t triple choices.
+-   for(int m=13;m<=15;m++){auto &ct=cc[m-13];ct.geom++;
++   for(int m=15;m<=15;m++){auto &ct=cc[m-13];ct.geom++;
+     int beta=2*m-1-C.pi,om=m+1+C.u+C.d+C.q,j=m-(C.pi>=3?1:0),k=m-12;
+     array<vector<Opt>,3>v;bool ok=true;for(int c=0;c<3;c++){v[c]=opts(a,I,C,m,c,false,weak);if(v[c].empty())ok=false;}if(!ok)continue;
+     ct.cross++;bool bud=false,gr=false,dir=false;
+@@ -146,7 +146,18 @@
+       for(int k0=x.k;k0<=min(2*k,x.b+dims[0]-x.full);k0++)for(int k1=y.k;k1<=min(2*k-k0,y.b+dims[1]-y.full);k1++)for(int k2=z.k;k2<=min(2*k-k0-k1,z.b+dims[2]-z.full);k2++){
+        bud=true;
+        int U[3]={x.b+dims[0]-k0,y.b+dims[1]-k1,z.b+dims[2]-k2};int ks[3]={k0,k1,k2};int rmax[3]={},kernrho=0;
+-       for(int c=0;c<3;c++){int u=U[c];int l=o[c].l;int r=(u>=11)+(u>=15)+(u>=20)+(u>=24);if(a[c]->ncoll&&o[c].b+dims[c]<=12)r=0;rmax[c]=min(r,l/2);if(k==3&&ks[c]>=5&&l>=2)kernrho=1;}
++       for(int c=0;c<3;c++){int u=U[c];int l=o[c].l;int r=(u>=11)+(u>=15)+(u>=20)+(u>=24);if(a[c]->ncoll&&o[c].b+dims[c]<=12)r=0;rmax[c]=min(r,l/2);if(k==3&&ks[c]>=5&&l>=2){
++        bool possible=true;
++        if(argc>1&&string(argv[1])=="new"){
++          int r0[8]={0,0,6,6,99,99,99,99},r1[8]={0,0,0,6,6,99,99,99};
++          for(int lab=1;lab<=a[c]->d;lab++){
++            int t=a[c]->nr[lab];if(t<2)continue;
++            if(o[c].full==6&&ks[c]<r0[t])possible=false;
++            else if(o[c].full>=11&&U[c]<=14&&ks[c]<min(r0[t],r1[t]))possible=false;
++          }
++        }
++        if(possible)kernrho=1;
++       }}
+        for(int pm=0;pm<8;pm++){
+        int rho=kernrho;int lower[3]={x.full,y.full,z.full};bool real=true;for(int c=0;c<3;c++)if(pm>>c&1){if(!rmax[c])real=false;rho+=rmax[c];lower[c]=max(11,lower[c]);}if(!real)continue;
+        int kap=capGr(beta+rho-j,om);if(om-kap>I.cap)continue;gr=true;
+@@ -165,6 +176,17 @@
+         if(O+ncap<om)continue;
+        }
+        if(C.pi==4 && !x.l&&!y.l&&!z.l&&x.t==2&&y.t==2 && a0.mask==a1.mask&&a1.mask==a2.mask && __builtin_popcount((unsigned)a0.mask)==2  )continue;
++       if(argc>1&&string(argv[1])=="new"){
++        int q0[8]={0,0,2,4,6,99,99,99},q1[8]={0,0,0,2,4,6,99,99};
++        bool valid=true;
++        for(int c=0;c<3;c++)for(int l=1;l<=a[c]->d;l++){
++          int t=a[c]->nr[l];if(t<2)continue;
++          if(o[c].full==6){if(ks[c]<q0[t])valid=false;}
++          else if(U[c]<=14&&ks[c]<min(q0[t],q1[t]))valid=false;
++          if(t>=3 && a[c]->ncoll==1 && o[c].full==11 && U[c]<=14 && o[c].l<2)valid=false;
++        }
++        if(!valid)continue;
++       }
+        dir=true;if(C.pi==4&&m==15){cout<<"PAL15 ";for(int c=0;c<3;c++){for(int p=1;p<8;p++)cout<<a[c]->a[p];cout<<" ";}cout<<"\n";}if(!printed[m-13]){printed[m-13]=1;show(a,C,m,o);}if(m==14&&C.q==0){vector<int>sg;for(int c=0;c<3;c++){sg.push_back(o[c].b);sg.push_back(o[c].l);sg.push_back(o[c].t);sg.push_back(ks[c]);sg.push_back(a[c]->maxocc);sg.push_back(lower[c]);}sg.push_back(rho);sg.push_back(I.cap);sig14.insert(sg);}else goto finished;
+        }
+       }
+@@ -175,3 +197,4 @@
+   for(int m=13;m<=15;m++){auto &a=cc[m-13];cout<<"CASE "<<m<<" "<<C.pi<<C.u<<C.d<<C.q<<" "<<dims[0]<<dims[1]<<dims[2]<<" "<<a.geom<<" "<<a.cross<<" "<<a.budget<<" "<<a.gr<<" "<<a.direct<<"\n";}for(const auto&v:sig14){cout<<"SIG14 "<<C.pi<<C.u<<C.d<<C.q;for(auto x:v)cout<<" "<<x;cout<<"\n";}cerr<<"done "<<C.pi<<C.u<<C.d<<C.q<<" "<<dims[0]<<dims[1]<<dims[2]<<"\n";
+  }}
+ }
++

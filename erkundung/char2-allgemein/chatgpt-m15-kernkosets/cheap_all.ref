@@ -1,0 +1,14 @@
+spaces visited 174889 admissible by rank 1 49 931 8533 38220 70560
+max single coset by pure rank 1 2 2 3 3 4
+max union two cosets 0 4 4 5 5 6
+rank_alpha_max=0 t=2 k_min=2 P 7 cosets 56 0
+rank_alpha_max=0 t=3 k_min=4 P 3 29 40 cosets 5 0
+rank_alpha_max=0 t=4 k_min=6 P 3 8 21 32 448 cosets 5 0
+rank_alpha_max=0 t=5 k_min=99 P cosets 0 0
+rank_alpha_max=0 t=6 k_min=99 P cosets 0 0
+rank_alpha_max=0 t=7 k_min=99 P cosets 0 0
+rank_alpha_max=1 t=3 k_min=2 P 7 cosets 56 0
+rank_alpha_max=1 t=4 k_min=3 P 7 cosets 56 448
+rank_alpha_max=1 t=5 k_min=5 P 3 29 40 cosets 5 192
+rank_alpha_max=1 t=6 k_min=7 P 3 8 21 32 448 cosets 1 192
+rank_alpha_max=1 t=7 k_min=99 P cosets 0 0

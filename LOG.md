@@ -12933,3 +12933,16 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - **`stand.yml`:** `f2-14-8-bueschel` und `f2-14-8-b-gleich-j` gegengelesen (Antigravity #2246). Neu: `f2-methodenpilot-hermite` (gerechnet) und `f2-methodenpilot-zertifikat` (Lean in der Erkundung).
 - **Neuer Auftrag:** `opus-gegenlesung-a10-basisstellen`.
 - **Offen für die 70:** Volllauf E51 (Opus, läuft) und Lesart Hopcroft–Kerr (Lean J9).
+
+## Begleitchat, tausendachtundsechzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gemergt:
+  - **#2249** (Opus, `opus-volllauf-u-null-rest`): Alle 62 Teile laufen mit Rückgabecode 0 und ohne Fundzeile, in sechs Blöcken mit zusammen 6085 s. Die Zusammenfassung ist bytegleich mit `ref/e1.summary.txt`. Damit ist E51 nachgelaufen. `stand.yml` ist ergänzt.
+  - **#2248** (Opus, `opus-gegenlesung-a10-basisstellen`): Kein Punkt trägt nicht. Sieben Punkte tragen mit Präzisierung, darunter S-Jets, §§5.2, 5.3, 5.5 Fall A, §6 und §7.
+    - Bei L = 18 sind danach Chart (i) und Chart (g) für r = 0, 1 erledigt, in Charakteristik 3 ganz. Das gilt relativ zu AF (10)–(15); AF selbst ist nur über die Lesenotiz gedeckt.
+    - Offen bleiben der Hesse-Rest, K₀ = 0 und L = 17.
+- Abgelegt: Dot-Lieferung ohne Auftrag, `chatgpt-m15-kernkosets.md` mit Ordner. Für 15.3, θ = 1, Rest 2 fallen 235 von 508 Paletten, keine Tupelzeile wird leer. Nachlauf: Rückgabecode 0, 48 s, gleich. Originalscanner und -referenz sind per cmp gleich mit `chatgpt-f2-x-drei-vier`. Neuer Eintrag `f2-m15-kernkosets` (Prosa).
+- Neuer Auftrag: `opus-wegdatei-siebzig-zwei`.
+- Für die 70 bleibt nach der Restliste die Lesart Hopcroft–Kerr (E9, Lean J9).
