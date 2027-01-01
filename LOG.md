@@ -13009,3 +13009,14 @@ Außerhalb der Stufen, ungeprüft, kein Status.
     Nachlauf auf dem ganzen Baum `erkundung/`: Rückgabecode 0, 12 s, gleich. Isoliert schlug der Lauf fehl, weil das Skript `chatgpt-methodenpilot-hermite/phi-spaces.txt` liest. Neuer Eintrag `f2-astra-lean-kuerzung` (Prosa).
 - **Dot-Lieferung ohne Auftrag abgelegt:** `erkundung/moonshots/chatgpt-333-m13-schnittkern-verklebung.md` (Satz VK; für ⟨3,3,13⟩ fällt der Zweig Δ = 0, j = 18 mit gemeinsamem Nullschnittrang 9). Nur der N2M-Teil des ZIPs ist abgelegt. Nachlauf des ganzen ZIPs: Rückgabecode 0, 8 s, gleich.
 - **Neuer Auftrag:** `opus-gegenlesung-astra-lean-kuerzung`. Vorrang hat §1 J9, denn trägt es, entfällt R1.
+
+## Begleitchat, tausenddreiundsiebzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Dot hat `chatgpt-a10-hesse-bueschel-kegelschnitt.md` vollständig nachgeliefert; die Fassung ersetzt die in §3.2 abgebrochene.
+  - §3.3–3.5: keine aktive reine Stelle, Seitenpreis (P5), Markerrelaxation `marks5.cpp` mit Mindestpreisen 20. Damit fällt r = 2 für alle Fünferbögen.
+  - §4: Satz ZG (Zwei-Geraden-Gluing).
+  - §5: offener Anschluss (Rang-eins-Fünferbogen, Nichtbogenfünfer, Stützen ab sechs Punkten).
+- Die Programme sind byte-gleich mit der ersten Lieferung. Nachlauf: Rückgabecode 0, 66 s, gleich. Das Ordner-`SHA256SUMS` bleibt das der ersten Lieferung.
+- Die Gegenlesung wird mit der nächsten A₁₀-Lieferung gebündelt.
