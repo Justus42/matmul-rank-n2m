@@ -12970,3 +12970,16 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - **Neue Aufträge:**
   - `antigravity-restliste-siebzig` (R2–R6);
   - `opus-gegenlesung-a10-hesse-y`.
+
+## Begleitchat, tausendsiebzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gemergt:
+  - **#2253** (Antigravity, `antigravity-restliste-siebzig`): R2, R3, R6, R4 und R5 der Wegdatei tragen alle mit Präzisierung, keiner trägt nicht. Danach stehen B1–B23 auf keinem Lesepunkt der Restliste mehr, B24–B41 nur noch auf R1 (E9, Hopcroft–Kerr, Lean-Paket J9). R7 und R8 waren schon in Teil 1069 erledigt. Die Präzisierungen aus #2253 sind mitzuführen.
+  - **#2254** (Opus, `opus-gegenlesung-a10-hesse-y`): O, T (2) und (T), I, D3 §§4.1–4.5 (Fall „C keine Seite“), Test R und die Resttafel tragen. T (Dreieck), D3 (Fall „C Seite“, dort b = 3), C und Q4 tragen mit Präzisierung.
+- **Drei Dot-Lieferungen ohne Auftrag abgelegt**, alle mit ergänzter Kopfzeile:
+  - `chatgpt-a10-hesse-vierpunkt.md` (Satz V4, Lemma EP, Satz EK). Nachlauf: Rückgabecode 0, 11 s, gleich.
+  - `chatgpt-a10-hesse-kollinear.md` (Sätze RD, KL, ZP; jede Vierpunktstütze und jede kollineare Stütze). Nachlauf: Rückgabecode 0, 7 s, gleich.
+  - `chatgpt-a10-hesse-bueschel-kegelschnitt.md` (Sätze RK, AK, F5-2, ZG). Der Bericht bricht in §3.2 ab, auch die Fassung im ZIP. Nachlauf: Rückgabecode 0, 64 s, gleich.
+- **Neuer Auftrag:** `antigravity-gegenlesung-a10-hesse-v4-kl`. Der Kegelschnitt-Bericht kommt erst nach vollständiger Lieferung dazu.

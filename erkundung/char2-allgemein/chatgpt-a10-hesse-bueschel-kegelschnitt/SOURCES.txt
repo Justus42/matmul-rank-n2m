@@ -1,0 +1,4 @@
+Read-only main: 1623d26c74609a3b78d7b7a4a56be92978b74945 (merge #2252).
+Predecessors chatgpt-a10-hesse-vierpunkt.md and chatgpt-a10-hesse-kollinear.md delivered separately, not yet in pinned main.
+Inherited helper arithmetic points.py from erkundung/char2-allgemein/chatgpt-a10-hesse-y/points.py; ring.py extracted from that directory's uniform.py; finite_caps.py and markers.py from immediate predecessor.
+New scripts: b3.py, cap5.py, conic_moments.py, conic_six.py, two_lines.py, active_check.py, marks5.cpp. All exact integers/finitary field arithmetic. No Lean run; no repository write.

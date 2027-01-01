@@ -1,0 +1,29 @@
+C=-1 side=0 low Dline patterns=0
+  coincidences 0 masks 11496 feasible 9180 leaves 2420140 min 11
+    c=0 price=11 count=32
+    c=0 price=12 count=217
+    c=0 price=13 count=264
+    c=0 price=14 count=1018
+    c=0 price=15 count=900
+    c=0 price=16 count=163
+    c=1 price=11 count=48
+    c=1 price=12 count=475
+    c=1 price=13 count=620
+    c=1 price=14 count=2542
+    c=1 price=15 count=2412
+    c=1 price=16 count=489
+  coincidences 1 masks 10208 feasible 5744 leaves 208832 min 11
+    c=0 price=11 count=144
+    c=0 price=12 count=264
+    c=0 price=13 count=1016
+    c=0 price=14 count=520
+    c=1 price=11 count=168
+    c=1 price=12 count=576
+    c=1 price=13 count=2064
+    c=1 price=14 count=992
+  coincidences 2 masks 2560 feasible 664 leaves 2888 min 11
+    c=0 price=11 count=108
+    c=0 price=12 count=172
+    c=1 price=11 count=180
+    c=1 price=12 count=204
+  coincidences 3 masks 192 feasible 0 leaves 0 min 99

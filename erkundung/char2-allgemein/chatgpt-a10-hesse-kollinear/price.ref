@@ -1,0 +1,353 @@
+C=-1 side=0 low Dline patterns=200
+  coincidences 0 masks 11496 feasible 9180 leaves 2420140 min 13
+    c=0 price=14 count=32
+    c=0 price=15 count=217
+    c=0 price=16 count=264
+    c=0 price=17 count=1018
+    c=0 price=18 count=900
+    c=0 price=19 count=163
+    c=1 price=13 count=48
+    c=1 price=14 count=475
+    c=1 price=15 count=620
+    c=1 price=16 count=2542
+    c=1 price=17 count=2412
+    c=1 price=18 count=489
+  coincidences 1 masks 10208 feasible 5744 leaves 208832 min 13
+    c=0 price=14 count=72
+    c=0 price=15 count=216
+    c=0 price=16 count=696
+    c=0 price=17 count=776
+    c=0 price=18 count=184
+    c=1 price=13 count=48
+    c=1 price=14 count=168
+    c=1 price=15 count=816
+    c=1 price=16 count=1344
+    c=1 price=17 count=1120
+    c=1 price=18 count=304
+  coincidences 2 masks 2560 feasible 664 leaves 2888 min 14
+    c=0 price=14 count=48
+    c=0 price=15 count=144
+    c=0 price=16 count=72
+    c=0 price=17 count=12
+    c=0 price=18 count=4
+    c=1 price=14 count=48
+    c=1 price=15 count=192
+    c=1 price=16 count=96
+    c=1 price=17 count=24
+    c=1 price=18 count=8
+    c=1 price=19 count=12
+    c=1 price=20 count=4
+  coincidences 3 masks 192 feasible 0 leaves 0 min 99
+C=-1 side=1 low Dline patterns=0
+  coincidences 0 masks 7087 feasible 193 leaves 193 min 13
+    c=0 price=13 count=9
+    c=0 price=15 count=90
+    c=0 price=16 count=72
+    c=0 price=17 count=22
+  coincidences 1 masks 4280 feasible 0 leaves 0 min 99
+  coincidences 2 masks 552 feasible 0 leaves 0 min 99
+  coincidences 3 masks 0 feasible 0 leaves 0 min 99
+C=0 side=0 low Dline patterns=0
+  coincidences 0 masks 9353 feasible 4974 leaves 372742 min 12
+    c=0 price=13 count=4
+    c=0 price=14 count=116
+    c=0 price=15 count=411
+    c=0 price=16 count=624
+    c=0 price=17 count=172
+    c=1 price=12 count=8
+    c=1 price=13 count=291
+    c=1 price=14 count=1086
+    c=1 price=15 count=1746
+    c=1 price=16 count=516
+  coincidences 1 masks 5697 feasible 2044 leaves 23104 min 12
+    c=0 price=13 count=27
+    c=0 price=14 count=189
+    c=0 price=15 count=290
+    c=0 price=16 count=102
+    c=1 price=12 count=36
+    c=1 price=13 count=207
+    c=1 price=14 count=486
+    c=1 price=15 count=537
+    c=1 price=16 count=170
+  coincidences 2 masks 876 feasible 141 leaves 201 min 13
+    c=0 price=13 count=21
+    c=0 price=14 count=15
+    c=1 price=13 count=42
+    c=1 price=14 count=36
+    c=1 price=15 count=15
+    c=1 price=16 count=12
+  coincidences 3 masks 30 feasible 0 leaves 0 min 99
+C=0 side=1 low Dline patterns=0
+  coincidences 0 masks 319 feasible 7 leaves 7 min 13
+    c=0 price=13 count=3
+    c=0 price=14 count=3
+    c=0 price=15 count=1
+  coincidences 1 masks 160 feasible 0 leaves 0 min 99
+  coincidences 2 masks 18 feasible 0 leaves 0 min 99
+  coincidences 3 masks 0 feasible 0 leaves 0 min 99
+C=1 side=0 low Dline patterns=0
+  coincidences 0 masks 9353 feasible 4974 leaves 372742 min 12
+    c=0 price=13 count=4
+    c=0 price=14 count=116
+    c=0 price=15 count=411
+    c=0 price=16 count=624
+    c=0 price=17 count=172
+    c=1 price=12 count=8
+    c=1 price=13 count=291
+    c=1 price=14 count=1086
+    c=1 price=15 count=1746
+    c=1 price=16 count=516
+  coincidences 1 masks 5697 feasible 2044 leaves 23104 min 12
+    c=0 price=13 count=27
+    c=0 price=14 count=189
+    c=0 price=15 count=290
+    c=0 price=16 count=102
+    c=1 price=12 count=36
+    c=1 price=13 count=207
+    c=1 price=14 count=486
+    c=1 price=15 count=537
+    c=1 price=16 count=170
+  coincidences 2 masks 876 feasible 141 leaves 201 min 13
+    c=0 price=13 count=21
+    c=0 price=14 count=15
+    c=1 price=13 count=42
+    c=1 price=14 count=36
+    c=1 price=15 count=15
+    c=1 price=16 count=12
+  coincidences 3 masks 30 feasible 0 leaves 0 min 99
+C=1 side=1 low Dline patterns=0
+  coincidences 0 masks 319 feasible 7 leaves 7 min 13
+    c=0 price=13 count=3
+    c=0 price=14 count=3
+    c=0 price=15 count=1
+  coincidences 1 masks 160 feasible 0 leaves 0 min 99
+  coincidences 2 masks 18 feasible 0 leaves 0 min 99
+  coincidences 3 masks 0 feasible 0 leaves 0 min 99
+C=2 side=0 low Dline patterns=0
+  coincidences 0 masks 9353 feasible 4974 leaves 372742 min 12
+    c=0 price=13 count=4
+    c=0 price=14 count=116
+    c=0 price=15 count=411
+    c=0 price=16 count=624
+    c=0 price=17 count=172
+    c=1 price=12 count=8
+    c=1 price=13 count=291
+    c=1 price=14 count=1086
+    c=1 price=15 count=1746
+    c=1 price=16 count=516
+  coincidences 1 masks 5697 feasible 2044 leaves 23104 min 12
+    c=0 price=13 count=27
+    c=0 price=14 count=189
+    c=0 price=15 count=290
+    c=0 price=16 count=102
+    c=1 price=12 count=36
+    c=1 price=13 count=207
+    c=1 price=14 count=486
+    c=1 price=15 count=537
+    c=1 price=16 count=170
+  coincidences 2 masks 876 feasible 141 leaves 201 min 13
+    c=0 price=13 count=21
+    c=0 price=14 count=15
+    c=1 price=13 count=42
+    c=1 price=14 count=36
+    c=1 price=15 count=15
+    c=1 price=16 count=12
+  coincidences 3 masks 30 feasible 0 leaves 0 min 99
+C=2 side=1 low Dline patterns=0
+  coincidences 0 masks 319 feasible 7 leaves 7 min 13
+    c=0 price=13 count=3
+    c=0 price=14 count=3
+    c=0 price=15 count=1
+  coincidences 1 masks 160 feasible 0 leaves 0 min 99
+  coincidences 2 masks 18 feasible 0 leaves 0 min 99
+  coincidences 3 masks 0 feasible 0 leaves 0 min 99
+C=3 side=0 low Dline patterns=0
+  coincidences 0 masks 9353 feasible 4974 leaves 372742 min 12
+    c=0 price=13 count=4
+    c=0 price=14 count=116
+    c=0 price=15 count=411
+    c=0 price=16 count=624
+    c=0 price=17 count=172
+    c=1 price=12 count=8
+    c=1 price=13 count=291
+    c=1 price=14 count=1086
+    c=1 price=15 count=1746
+    c=1 price=16 count=516
+  coincidences 1 masks 5697 feasible 2044 leaves 23104 min 12
+    c=0 price=13 count=27
+    c=0 price=14 count=189
+    c=0 price=15 count=290
+    c=0 price=16 count=102
+    c=1 price=12 count=36
+    c=1 price=13 count=207
+    c=1 price=14 count=486
+    c=1 price=15 count=537
+    c=1 price=16 count=170
+  coincidences 2 masks 876 feasible 141 leaves 201 min 13
+    c=0 price=13 count=21
+    c=0 price=14 count=15
+    c=1 price=13 count=42
+    c=1 price=14 count=36
+    c=1 price=15 count=15
+    c=1 price=16 count=12
+  coincidences 3 masks 30 feasible 0 leaves 0 min 99
+C=3 side=1 low Dline patterns=0
+  coincidences 0 masks 319 feasible 7 leaves 7 min 13
+    c=0 price=13 count=3
+    c=0 price=14 count=3
+    c=0 price=15 count=1
+  coincidences 1 masks 160 feasible 0 leaves 0 min 99
+  coincidences 2 masks 18 feasible 0 leaves 0 min 99
+  coincidences 3 masks 0 feasible 0 leaves 0 min 99
+C=4 side=0 low Dline patterns=0
+  coincidences 0 masks 9353 feasible 4974 leaves 372742 min 12
+    c=0 price=13 count=4
+    c=0 price=14 count=116
+    c=0 price=15 count=411
+    c=0 price=16 count=624
+    c=0 price=17 count=172
+    c=1 price=12 count=8
+    c=1 price=13 count=291
+    c=1 price=14 count=1086
+    c=1 price=15 count=1746
+    c=1 price=16 count=516
+  coincidences 1 masks 5697 feasible 2044 leaves 23104 min 12
+    c=0 price=13 count=27
+    c=0 price=14 count=189
+    c=0 price=15 count=290
+    c=0 price=16 count=102
+    c=1 price=12 count=36
+    c=1 price=13 count=207
+    c=1 price=14 count=486
+    c=1 price=15 count=537
+    c=1 price=16 count=170
+  coincidences 2 masks 876 feasible 141 leaves 201 min 13
+    c=0 price=13 count=21
+    c=0 price=14 count=15
+    c=1 price=13 count=42
+    c=1 price=14 count=36
+    c=1 price=15 count=15
+    c=1 price=16 count=12
+  coincidences 3 masks 30 feasible 0 leaves 0 min 99
+C=4 side=1 low Dline patterns=0
+  coincidences 0 masks 319 feasible 7 leaves 7 min 13
+    c=0 price=13 count=3
+    c=0 price=14 count=3
+    c=0 price=15 count=1
+  coincidences 1 masks 160 feasible 0 leaves 0 min 99
+  coincidences 2 masks 18 feasible 0 leaves 0 min 99
+  coincidences 3 masks 0 feasible 0 leaves 0 min 99
+C=5 side=0 low Dline patterns=0
+  coincidences 0 masks 9353 feasible 4974 leaves 372742 min 12
+    c=0 price=13 count=4
+    c=0 price=14 count=116
+    c=0 price=15 count=411
+    c=0 price=16 count=624
+    c=0 price=17 count=172
+    c=1 price=12 count=8
+    c=1 price=13 count=291
+    c=1 price=14 count=1086
+    c=1 price=15 count=1746
+    c=1 price=16 count=516
+  coincidences 1 masks 5697 feasible 2044 leaves 23104 min 12
+    c=0 price=13 count=27
+    c=0 price=14 count=189
+    c=0 price=15 count=290
+    c=0 price=16 count=102
+    c=1 price=12 count=36
+    c=1 price=13 count=207
+    c=1 price=14 count=486
+    c=1 price=15 count=537
+    c=1 price=16 count=170
+  coincidences 2 masks 876 feasible 141 leaves 201 min 13
+    c=0 price=13 count=21
+    c=0 price=14 count=15
+    c=1 price=13 count=42
+    c=1 price=14 count=36
+    c=1 price=15 count=15
+    c=1 price=16 count=12
+  coincidences 3 masks 30 feasible 0 leaves 0 min 99
+C=5 side=1 low Dline patterns=0
+  coincidences 0 masks 319 feasible 7 leaves 7 min 13
+    c=0 price=13 count=3
+    c=0 price=14 count=3
+    c=0 price=15 count=1
+  coincidences 1 masks 160 feasible 0 leaves 0 min 99
+  coincidences 2 masks 18 feasible 0 leaves 0 min 99
+  coincidences 3 masks 0 feasible 0 leaves 0 min 99
+C=6 side=0 low Dline patterns=0
+  coincidences 0 masks 9353 feasible 4974 leaves 372742 min 12
+    c=0 price=13 count=4
+    c=0 price=14 count=116
+    c=0 price=15 count=411
+    c=0 price=16 count=624
+    c=0 price=17 count=172
+    c=1 price=12 count=8
+    c=1 price=13 count=291
+    c=1 price=14 count=1086
+    c=1 price=15 count=1746
+    c=1 price=16 count=516
+  coincidences 1 masks 5697 feasible 2044 leaves 23104 min 12
+    c=0 price=13 count=27
+    c=0 price=14 count=189
+    c=0 price=15 count=290
+    c=0 price=16 count=102
+    c=1 price=12 count=36
+    c=1 price=13 count=207
+    c=1 price=14 count=486
+    c=1 price=15 count=537
+    c=1 price=16 count=170
+  coincidences 2 masks 876 feasible 141 leaves 201 min 13
+    c=0 price=13 count=21
+    c=0 price=14 count=15
+    c=1 price=13 count=42
+    c=1 price=14 count=36
+    c=1 price=15 count=15
+    c=1 price=16 count=12
+  coincidences 3 masks 30 feasible 0 leaves 0 min 99
+C=6 side=1 low Dline patterns=0
+  coincidences 0 masks 319 feasible 7 leaves 7 min 13
+    c=0 price=13 count=3
+    c=0 price=14 count=3
+    c=0 price=15 count=1
+  coincidences 1 masks 160 feasible 0 leaves 0 min 99
+  coincidences 2 masks 18 feasible 0 leaves 0 min 99
+  coincidences 3 masks 0 feasible 0 leaves 0 min 99
+C=7 side=0 low Dline patterns=0
+  coincidences 0 masks 9353 feasible 4974 leaves 372742 min 12
+    c=0 price=13 count=4
+    c=0 price=14 count=116
+    c=0 price=15 count=411
+    c=0 price=16 count=624
+    c=0 price=17 count=172
+    c=1 price=12 count=8
+    c=1 price=13 count=291
+    c=1 price=14 count=1086
+    c=1 price=15 count=1746
+    c=1 price=16 count=516
+  coincidences 1 masks 5697 feasible 2044 leaves 23104 min 12
+    c=0 price=13 count=27
+    c=0 price=14 count=189
+    c=0 price=15 count=290
+    c=0 price=16 count=102
+    c=1 price=12 count=36
+    c=1 price=13 count=207
+    c=1 price=14 count=486
+    c=1 price=15 count=537
+    c=1 price=16 count=170
+  coincidences 2 masks 876 feasible 141 leaves 201 min 13
+    c=0 price=13 count=21
+    c=0 price=14 count=15
+    c=1 price=13 count=42
+    c=1 price=14 count=36
+    c=1 price=15 count=15
+    c=1 price=16 count=12
+  coincidences 3 masks 30 feasible 0 leaves 0 min 99
+C=7 side=1 low Dline patterns=0
+  coincidences 0 masks 319 feasible 7 leaves 7 min 13
+    c=0 price=13 count=3
+    c=0 price=14 count=3
+    c=0 price=15 count=1
+  coincidences 1 masks 160 feasible 0 leaves 0 min 99
+  coincidences 2 masks 18 feasible 0 leaves 0 min 99
+  coincidences 3 masks 0 feasible 0 leaves 0 min 99

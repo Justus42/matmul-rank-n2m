@@ -1,0 +1,25 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Nachlauf des Begleitchats, 01.01.2027: chatgpt-a10-hesse-kollinear/run.sh, Aufruf aus /, env -u PIP_TARGET PYTHONSAFEPATH=1, SHA256SUMS ok.
+Rückgabecode 0, Wandzeit 7 s. Ausgabe:
+SOURCES.txt: OK
+ring.py: OK
+points.py: OK
+finite_caps.py: OK
+markers.py: OK
+cert_markers.py: OK
+moments.py: OK
+special_price.py: OK
+price.cpp: OK
+cert_markers.ref: OK
+moments.ref: OK
+special_price.ref: OK
+price.ref: OK
+weak.ref: OK
+tight.ref: OK
+run.sh: OK
+cert_markers: reference identical
+moments: reference identical
+special_price: reference identical
+price: reference identical
+weak: reference identical
+tight: reference identical

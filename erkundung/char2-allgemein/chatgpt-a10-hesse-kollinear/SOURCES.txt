@@ -1,0 +1,5 @@
+Read-only main: 1623d26c74609a3b78d7b7a4a56be92978b74945 (merge #2252).
+Predecessor chatgpt-a10-hesse-vierpunkt.md delivered separately, not yet in pinned main.
+Inherited arithmetic: points.py copied from erkundung/char2-allgemein/chatgpt-a10-hesse-y/points.py; ring.py extracted from that directory's uniform.py. finite_caps.py from immediate predecessor for explicit geometry helpers.
+New: markers.py, cert_markers.py, moments.py, special_price.py, price.cpp. See report for precise conditional inputs and limitations.
+No Lean run. No repository write.

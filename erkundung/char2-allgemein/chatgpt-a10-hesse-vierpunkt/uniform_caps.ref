@@ -1,0 +1,11 @@
+marker determinants Counter({(3,): 139, (): 45, 'zero': 36}) bad []
+nontrue secants [((0, 4), 1), ((1, 1), 8), ((2, 0), 4)]
+cap counts Counter({'aug rank4': 24, 'aug rank3': 6, 'equality covers': 6}) nonzero augmented determinant patterns 19
+cover (0, 1, 3, 4) [(0, 3), (1, 4), (8, 9, 10, 11)]
+cover (0, 2, 3, 5) [(0, 3), (2, 5), (8, 9, 10, 11)]
+cover (0, 3, 6, 7) [(0, 3), (6, 7), (8, 9, 10, 11)]
+cover (1, 2, 4, 5) [(1, 4), (2, 5), (8, 9, 10, 11)]
+cover (1, 4, 6, 7) [(1, 4), (6, 7), (8, 9, 10, 11)]
+cover (2, 5, 6, 7) [(2, 5), (6, 7), (8, 9, 10, 11)]
+counterprobe no G: 30 caps, not 6
+counterprobe two omitted double vertices 10

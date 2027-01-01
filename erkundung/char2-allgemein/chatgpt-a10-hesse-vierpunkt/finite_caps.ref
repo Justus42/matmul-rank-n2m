@@ -1,0 +1,6 @@
+F 4 augmented caps [(3, 6), (4, 24)] rank1 class [('fail G', 84), ('ordinary split', 36), ('special split', 3)]
+pole quadruples 1 rank(square)=3, rank(square+G)=4
+F 7 augmented caps [(3, 6), (4, 24)] rank1 class [('fail G', 1860), ('ordinary split', 441), ('special split', 60)]
+pole quadruples 35 rank(square)=3, rank(square+G)=4
+F 13 augmented caps [(3, 6), (4, 24)] rank1 class [('fail G', 35112), ('ordinary split', 6084), ('special split', 660)]
+pole quadruples 715 rank(square)=3, rank(square+G)=4

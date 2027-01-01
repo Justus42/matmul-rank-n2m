@@ -1,0 +1,2 @@
+F 4 lines [('ordinary', 8), ('other B', 8), ('other P*', 1), ('special', 4)] independent subset checks [('q', 491), ('v', 599)] counterprobe {'q, three points, drop G': 16}
+F 7 lines [('ordinary', 8), ('other B', 32), ('other P*', 4), ('other zero', 9), ('special', 4)] independent subset checks [('q', 8674), ('v', 11558)] counterprobe {'q, three points, drop G': 140}
