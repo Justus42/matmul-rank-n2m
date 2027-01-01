@@ -458,6 +458,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: astra-lean-kuerzung, an: Codex, modell: "GPT-6.2 Astra, Reasoning medium", gegenstand: "F₂, 70: Hebel zur Kürzung des Lean-Aufwands; dritter Anlauf auf den Sechzehner-Satz", datei: "erkundung/moonshots/auftrag-astra-lean-kuerzung.md", status: abgelegt, seit: "2027-01-01" }
   - { id: antigravity-gegenlesung-a10-hesse-v4-kl, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "A₁₀: Gegenlesung von Dots Viererbogen- und Kollinear-Bericht (V4, EP, EK; RD, KL, ZP)", datei: "erkundung/char2-allgemein/auftrag-antigravity-gegenlesung-a10-hesse-v4-kl.md", status: abgelegt, seit: "2027-01-01" }
   - { id: antigravity-restliste-siebzig, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "F₂: Restpunkte R2–R6 der Wegdatei für die 70", datei: "erkundung/char2-allgemein/auftrag-antigravity-restliste-siebzig.md", status: zurueck, seit: "2027-01-01" }
   - { id: opus-gegenlesung-a10-hesse-y, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "A₁₀ über allen Körpern: Gegenlesung von Dots Hesse-Rest (Sätze O, T, I, D3, C, Q4)", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-a10-hesse-y.md", status: zurueck, seit: "2027-01-01" }

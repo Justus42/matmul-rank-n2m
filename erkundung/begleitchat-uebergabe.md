@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1070.**, der nächste der **1071.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1071.**, der nächste der **1072.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -656,3 +656,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 01.01.2027 (LOG 1068): #2248 (A₁₀-Gegenlesung, nichts trägt nicht) und #2249 (Volllauf E51, gleich) gemergt; Dots m15-Kernkosets abgelegt; Auftrag `opus-wegdatei-siebzig-zwei`. Gegenlesung der m15-Kernkosets noch nicht vergeben (bündeln mit weiteren m15-Lieferungen).
 - 01.01.2027 (LOG 1069): #2251 (Wegdatei Stand 01.01.) gemergt; R7 (rahmen --full) und R8 (Marken) erledigt; Dots A₁₀-Hesse-Rest abgelegt; Aufträge antigravity-restliste-siebzig (R2–R6) und opus-gegenlesung-a10-hesse-y. Für die 70 bleibt danach R1 (Hopcroft–Kerr, Lean J9); ein Palomar-Eintrag braucht den Lean-Zuschnitt (Wegdatei §4).
 - 01.01.2027 (LOG 1070): #2253 (R2–R6 tragen) und #2254 (Hesse-Y trägt) gemergt. Für die 70 bleibt nur R1 (Lean J9). Drei Dot-A₁₀-Berichte abgelegt (Kegelschnitt unvollständig, Rest bei Dot anfordern); Auftrag antigravity-gegenlesung-a10-hesse-v4-kl.
+- 01.01.2027 (LOG 1071): Auftrag astra-lean-kuerzung (Lean-Hebel für die 70, Nebenziel Sechzehner-Satz), auf dem Zweig von #2255 gestapelt.

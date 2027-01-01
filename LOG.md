@@ -12983,3 +12983,11 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - `chatgpt-a10-hesse-kollinear.md` (Sätze RD, KL, ZP; jede Vierpunktstütze und jede kollineare Stütze). Nachlauf: Rückgabecode 0, 7 s, gleich.
   - `chatgpt-a10-hesse-bueschel-kegelschnitt.md` (Sätze RK, AK, F5-2, ZG). Der Bericht bricht in §3.2 ab, auch die Fassung im ZIP. Nachlauf: Rückgabecode 0, 64 s, gleich.
 - **Neuer Auftrag:** `antigravity-gegenlesung-a10-hesse-v4-kl`. Der Kegelschnitt-Bericht kommt erst nach vollständiger Lieferung dazu.
+
+## Begleitchat, tausendeinundsiebzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Auf Wunsch von Justus: Auftrag `astra-lean-kuerzung` an Codex (Astra, Reasoning medium).
+  - Teil A sucht Hebel, die den Lean-Aufwand für die 70 deutlich kürzen (Wegdatei §4; Dots Piloten Zertifikat und Hermite).
+  - Teil B ist ein dritter Anlauf auf den Sechzehner-Satz. Er kommt nur, wenn die Ersparnis groß ist.
