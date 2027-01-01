@@ -9,9 +9,9 @@ for line in open('rank1-lift.out'):
  free=tuple(sorted(basis(red(vals[j],b) for j in (3,4)).values()))
  # use canonical RREF for quotient comparison
  bb=basis(free)
- for i in sorted(bb):
+ for pi in sorted(bb):
   for j in bb:
-   if j>i and bb[j]>>i&1:bb[j]^=bb[i]
+   if j>pi and bb[j]>>pi&1:bb[j]^=bb[pi]
  key=(name,p,d,fix,tuple(bb[i] for i in sorted(bb)),side)
  if key in D:
   old=D[key];L0,P0=old[4],old[5]

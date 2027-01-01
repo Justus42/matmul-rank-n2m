@@ -1,0 +1,14 @@
+cards [('fail', 362), ('pass', 8), ('skip', 8)] raw coefficient rows 8955
+independent source hashes and scalar coordinates [('fail', 362), ('pass', 8), ('skip', 8), ('without_color', 362)] explicit mutant proofs 2
+independent literal scalar spans [('fail', 362), ('pass', 8), ('skip', 8)]
+'H6Scalar.exactSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H6Scalar.sound_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H6Scalar.modPoint_equal' depends on axioms: [propext]
+'H6Scalar.modPoint_add' depends on axioms: [propext]
+'H6Scalar.masks_decode' depends on axioms: [propext]
+kernel batches: 25
+'pilot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cardinal' depends on axioms: [propext]
+'shapes' depends on axioms: [propext]
+'pilot_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+8 positive controls and 2 explicit weakened-rule counterprobes: kernel checked

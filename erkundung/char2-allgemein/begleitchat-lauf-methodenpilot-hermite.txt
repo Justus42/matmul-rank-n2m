@@ -1,0 +1,6 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Nachlauf des Begleitchats, 01.01.2027: chatgpt-methodenpilot-hermite/run.sh, Aufruf aus /, env -u PIP_TARGET PYTHONSAFEPATH=1, SHA256SUMS ok.
+Rückgabecode 0, Wandzeit 3s. Ausgabe:
+counterprobes: three point values miss nonzero cubic; rank-two pencil; inseparable square; Hasse maps degrees0..12 full
+tau all 2823 class counts [(('jet', False), 273), (('jet', True), 168), (('multiplicity', False), 595), (('value', True), 1787)] after point filter [(('jet', False), 273), (('jet', True), 168), (('multiplicity', False), 553), (('value', True), 1784)] final 189
+phi all true input spaces 1890 tuple distribution [((0, 1, 1), 1512), ((0, 2, 2), 378)] pivot count [(2, 3780)]

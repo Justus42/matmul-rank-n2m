@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1066.**, der nächste der **1067.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1067.**, der nächste der **1068.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -652,3 +652,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 31.12.2026 (LOG 1064): #2237 (Wegdatei `erkundung/weg-siebzig.md`) und #2238 (Gegenlesung der 14.8-Reparatur, kein Punkt trägt nicht) gemergt. Vier Aufträge aus der Restliste der Wegdatei vergeben (zweimal Antigravity, einmal Opus, einmal Dot). Offen: Abgleich der `f2-14-3-*`-Marken in `stand.yml` mit #2232/#2233.
 - 31.12.2026 (LOG 1065): Auftrag b = j(U) von Dot auf Opus umgestellt (`opus-f2-14-8-b-gleich-j`), weil Dot für das CA-Projekt arbeitet.
 - 31.12.2026 (LOG 1066): #2241–#2244 gemergt (Gegenlesungen der Wegdatei-Restliste, Fälle b = j(U)). Offen für die 70: Naht B23 (Antigravity beauftragt), Volllauf E51 (Opus beauftragt), Lesart Hopcroft–Kerr (Lean J9), Markenabgleich nach #2232/#2233.
+- 01.01.2027 (LOG 1067): #2246 gemergt; Fehler in DVR `rank1-orbits.py` korrigiert (zwölf statt acht, alle fallen); drei Dot-Lieferungen abgelegt (Hermite-Pilot, Lean-Zertifikatspilot mit Lean 4.36.0 nachgelaufen, A₁₀-Basisstellen). Lean 4.36.0 liegt im Container unter /opt/lean (ohne src/include/Lake). Offen für die 70: Volllauf E51, Lesart Hopcroft–Kerr.

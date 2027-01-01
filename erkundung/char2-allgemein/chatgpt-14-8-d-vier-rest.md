@@ -278,3 +278,20 @@ Die vollständigen vorherigen D=4-Erzeuger befinden sich unter `erkundung/char2-
 **Zusatzkontrolle:** Für jeden der 237 Quotientenrepräsentanten prüft `rank1-orbits.py` zusätzlich bei jeder Kollision des Orbitkeys explizit einen der sechs invertierbaren Wechsel der zwei freien Generatoren modulo der festgehaltenen fünf Werte. In beiden Y-Pencilgeneratoren werden die bei der L-Normalisierung verwendeten Verschiebungsvektoren ausdrücklich auf Zugehörigkeit zum erlaubten Auswertungsraum geprüft. Für die letzten acht Modelle läuft `rank1-color-check.cpp` den Farbschritt außerdem mit **allen 28 unabhängigen Dreierbasen** des Schlüssels (ohne die Beschleunigung auf eine Basis aus zwingend belegten Gruppen). Auch dieser Kontrolllauf liefert acht leere lokale Endbedingungen. Das ist eine zusätzliche Variantenprüfung desselben endlichen Tests, keine unabhängige Fremdgegenlesung.
 
 **Vollständiger Referenzlauf:** `PYTHONSAFEPATH=1 sh run.sh`, Laufzeit 133,71 Sekunden, Rückgabecode 0. Ausgabe: `Referenzvergleich identisch; (2,2,3): h=6 und h=7 Rest leer.`
+
+---
+
+## Nachtrag des Begleitchats (01.01.2027): Korrektur in `h7/rank1-orbits.py`
+
+Außerhalb der Stufen, ungeprüft, kein Status. Der Text oben bleibt unverändert.
+
+- **Fund:** Antigravity (`antigravity-gegenlesung-naht-b-dreiundzwanzig.md`, DVR-5/DVR-6) hat ihn gemeldet. In `h7/rank1-orbits.py` überschrieb die Schleife `for i in sorted(bb):` (Zeile 12) die Seed-ID `i` aus Zeile 7. Dadurch schrieb das Programm für 68 der 237 Bahnenvertreter eine falsche Seed-ID nach `rank1-point-input.txt`. `rank1-point.cpp` übersprang diese Vertreter still.
+- **Korrektur:** Die Laufvariable heißt jetzt `pi` (Zeilen 12 und 14). Die Rechnung ist sonst unverändert.
+- **Neue Referenzen**, erzeugt mit `MAKE_REF=1`: `ref/h7/rank1-point-input.txt`, `rank1-point.out`, `rank1-color.out`, `rank1-color-check.out`. Alle übrigen Referenzen blieben bytegleich.
+- **Ergebnis des korrigierten Laufs:**
+  - Alle 237 Vertreter erreichen `KEY`.
+  - Im Typ (3,7) (`diff23`) bleiben nach dem Punktpreis **zwölf** Tafel/Blockart-Vertreter, nicht acht wie in §7 oben. Dazu kommen die Seeds 1164, 1168, 1173 und 1180.
+  - Alle zwölf fallen in `rank1-color` und in `rank1-color-check` (alle 28 Basen).
+  - `same` und `diff22` sind nach dem Punktpreis leer.
+  - Der Schluss von §7, „(2,2,3): h = 7 Rest leer“, bleibt.
+- **Läufe:** siehe `begleitchat-lauf-dvr-korrektur.txt`.

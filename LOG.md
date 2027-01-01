@@ -12910,3 +12910,26 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - die Lesart Hopcroft–Kerr (E9, Lean-Paket J9).
 - Der übrige Markenabgleich nach #2232/#2233 steht weiter aus.
 - Neue Aufträge: `antigravity-gegenlesung-naht-b-dreiundzwanzig` und `opus-volllauf-u-null-rest`.
+
+## Begleitchat, tausendsiebenundsechzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- **#2246** (Antigravity, `antigravity-gegenlesung-naht-b-dreiundzwanzig`) ist gemergt.
+  - DV §§6.2, 7.1–7.3, DVR §3.1, §§5.2–5.3, §6.1 und Opus' Normalformen (32), (42) tragen, zum Teil mit Präzisierung.
+  - Opus' Normalformen ersetzen den Gebrauch von K₁^Ω ⊂ P₁(z)K₀ in DV §6.2, §7.1.
+  - DVR §6.2 und §7 tragen nicht. Grund ist ein Programmfehler in `chatgpt-14-8-d-vier-rest/h7/rank1-orbits.py`: Die Schleifenvariable überschrieb die Seed-ID, 68 von 237 Vertretern wurden still übersprungen.
+  - Die Schlusszeile dort nennt GP als ungelesen; GP ist seit #2241 gegengelesen. Den vollen Lauf von `opus-f2-14-8-b-gleich-j/run.sh` hat der Begleitchat in Teil 1066 gemacht (921 s, gleich).
+- **Korrektur durch den Begleitchat:**
+  - In `rank1-orbits.py` heißt die Schleifenvariable jetzt `pi`.
+  - Vier Referenzen sind mit `MAKE_REF=1` neu erzeugt, alle übrigen blieben gleich.
+  - Der Lauf gegen die neuen Referenzen: Rückgabecode 0, 186 s.
+  - Im Typ (3,7) bleiben zwölf statt acht Vertreter; alle zwölf fallen in `rank1-color` und `rank1-color-check`. „(2,2,3): h = 7 Rest leer“ bleibt.
+  - Nachtrag am Ende von DVR, Lauf-Datei `begleitchat-lauf-dvr-korrektur.txt`.
+- **Drei Dot-Lieferungen ohne Auftrag abgelegt** (alle mit Hinweiszeile, dass „geprüft“ dort keinen Status meint):
+  - `chatgpt-methodenpilot-hermite.md`: Rangtests im 14.8-Büschel ohne Erweiterungskörper. Nachlauf: Rückgabecode 0, 3 s, gleich.
+  - `chatgpt-methodenpilot-zertifikat.md`: 362 negative Karten des H6-Skalarregisters in Lean ausgeschlossen. Nachlauf mit Lean 4.36.0 (Release-Archiv, ohne Mathlib): Rückgabecode 0, 515 s, Ausgabe bytegleich; kein `sorry`, kein `native_decide`.
+  - `chatgpt-a10-basisstellen-hermite.md`: A₁₀ über allen Körpern, Sätze B, P, S, H. Dots Kopfzeile nannte ein Statuswort und ist ersetzt. Nachlauf: Rückgabecode 0, 31 s, gleich.
+- **`stand.yml`:** `f2-14-8-bueschel` und `f2-14-8-b-gleich-j` gegengelesen (Antigravity #2246). Neu: `f2-methodenpilot-hermite` (gerechnet) und `f2-methodenpilot-zertifikat` (Lean in der Erkundung).
+- **Neuer Auftrag:** `opus-gegenlesung-a10-basisstellen`.
+- **Offen für die 70:** Volllauf E51 (Opus, läuft) und Lesart Hopcroft–Kerr (Lean J9).

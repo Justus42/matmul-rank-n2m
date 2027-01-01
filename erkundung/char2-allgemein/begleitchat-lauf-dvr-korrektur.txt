@@ -1,0 +1,5 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Begleitchat, 01.01.2027: chatgpt-14-8-d-vier-rest/run.sh nach der Korrektur in h7/rank1-orbits.py.
+Lauf 1 mit MAKE_REF=1: Rückgabecode 0, 196 s; geändert nur die vier Referenzen rank1-point-input.txt, rank1-point.out, rank1-color.out, rank1-color-check.out.
+Lauf 2 ohne MAKE_REF gegen die neuen Referenzen: Rückgabecode 0, 186 s. Ausgabe:
+Referenzvergleich identisch; (2,2,3): h=6 und h=7 Rest leer.
