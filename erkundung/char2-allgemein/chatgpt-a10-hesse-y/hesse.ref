@@ -1,0 +1,18 @@
+F7: Hesse ordinary lines=8; quotient Theta rank=8; complete local ranks=9/11
+F13: Hesse ordinary lines=8; quotient Theta rank=8; complete local ranks=9/11
+F13: coupled Hesse local input, trial 1, pair/normal/Theta/Z/joint ranks=(9, 9, 11, 11, 11), 11 distinct a-points
+Data (a,b,hxy):
+((0, 7, 4), (0, 2, 11), (0, 1, 0, 0, 0))
+((5, 2, 5), (12, 12, 12), (0, 1, 0, 0, 0))
+((12, 0, 8), (7, 2, 3), (12, 3, 0, 5, 1))
+((12, 6, 2), (7, 7, 2), (10, 3, 0, 0, 4))
+((9, 8, 12), (5, 5, 6), (4, 3, 0, 12, 4))
+((9, 8, 0), (7, 8, 4), (4, 3, 0, 11, 6))
+((10, 3, 10), (12, 4, 3), (10, 3, 0, 4, 6))
+((7, 11, 4), (10, 4, 9), (12, 3, 0, 7, 5))
+((7, 4, 4), (2, 6, 2), (0, 0, 1, 0, 0))
+((0, 8, 3), (10, 3, 2), (0, 0, 1, 0, 0))
+((7, 12, 7), (12, 9, 4), (0, 0, 1, 0, 0))
+No Y decomposition or global Brent equations checked.
+F19: Hesse ordinary lines=8; quotient Theta rank=8; complete local ranks=9/11
+F3: standard affine grid local ranks (8, 10)

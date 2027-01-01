@@ -12946,3 +12946,27 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - Abgelegt: Dot-Lieferung ohne Auftrag, `chatgpt-m15-kernkosets.md` mit Ordner. Für 15.3, θ = 1, Rest 2 fallen 235 von 508 Paletten, keine Tupelzeile wird leer. Nachlauf: Rückgabecode 0, 48 s, gleich. Originalscanner und -referenz sind per cmp gleich mit `chatgpt-f2-x-drei-vier`. Neuer Eintrag `f2-m15-kernkosets` (Prosa).
 - Neuer Auftrag: `opus-wegdatei-siebzig-zwei`.
 - Für die 70 bleibt nach der Restliste die Lesart Hopcroft–Kerr (E9, Lean J9).
+
+## Begleitchat, tausendneunundsechzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- **#2251 gemergt** (Opus, `opus-wegdatei-siebzig-zwei`): Die Wegdatei steht jetzt beim 01.01.2027.
+  - Restliste R1–R8.
+  - Lean-Zuschnitt nach den Dot-Piloten: Umfang grob 50–110 Sitzungen für die Blätter [V], dazu die Eingänge 60 und 65.
+  - Schlusszeile: was bis zum Palomar-Eintrag fehlt.
+- **R7 erledigt:** `rahmen.py 17 --full` lief mit Rückgabecode 0 in 598 s und gibt dasselbe Ergebnis wie der reduzierte Lauf (80 s): maximale Kapazität 12, nötig 14. Lauf-Datei `erkundung/a10-a12/begleitchat-lauf-a13-rahmen-full.txt`.
+- **R8 erledigt** (Marken nach Wegdatei §3.4):
+  - auf gegengelesen gesetzt:
+    - `f2-14-3-theta`, `-theta-zwei`, `-kappa`, `-h3`, `-normalen-zweige` (Antigravity #2232);
+    - `f2-14-3-h6-codewort-inzidenz` (#2232);
+    - `f2-14-3-h6-fuenf` (Opus #2233);
+    - `f2-14-8-zwei-wege` (#2228, #2233).
+  - `gelesen_von` berichtigt bei `f2-14-3-h6-u-null-rest` und `-einbettung`; Volllaufe stehen nur im Hinweis.
+  - `f2-lean-ten-rank-50` hat jetzt die Marke lean.
+  - Widerspruch im Hinweis von `a13-f2-abstieg` behoben.
+  - Kein Gesamteintrag für die 70 angelegt, das gehört zum Status.
+- **Dot-Lieferung abgelegt:** `chatgpt-a10-hesse-y.md` mit Ordner (A₁₀, Hesse-Rest: Sätze O, T, I, D3, C, Q4). Nachlauf: Rückgabecode 0, 22 s, gleich.
+- **Neue Aufträge:**
+  - `antigravity-restliste-siebzig` (R2–R6);
+  - `opus-gegenlesung-a10-hesse-y`.

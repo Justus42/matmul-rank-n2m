@@ -1,0 +1,15 @@
+eight ordinary lines, incidences 4 doubles / 8 triples; nonzero triple determinants: 48
+omit (0, 1) det (20334926626632, -20334926626632) norm prime factors [2, 3] exceptional failures []
+omit (0, 2, 7) det (0, 516560652) norm prime factors [2, 3] exceptional failures []
+omit (0, 3, 5) det (516560652, 516560652) norm prime factors [2, 3] exceptional failures []
+omit (0, 4, 6) det (13947137604, 0) norm prime factors [2, 3] exceptional failures []
+omit (1, 2, 3) det (13947137604, 0) norm prime factors [2, 3] exceptional failures []
+omit (1, 4, 5) det (0, 516560652) norm prime factors [2, 3] exceptional failures []
+omit (1, 6, 7) det (-516560652, -516560652) norm prime factors [2, 3] exceptional failures []
+omit (2, 4) det (0, -1417176) norm prime factors [2, 3] exceptional failures []
+omit (2, 5, 6) det (-1594323, 0) norm prime factors [3] exceptional failures []
+omit (3, 4, 7) det (-1594323, -1594323) norm prime factors [3] exceptional failures []
+omit (3, 6) det (-1417176, -1417176) norm prime factors [2, 3] exceptional failures []
+omit (5, 7) det (0, -1417176) norm prime factors [2, 3] exceptional failures []
+arbitrary three omitted: [(12, 48), (13, 8)]
+loss of required line 2 at (0, 1) rank 12
