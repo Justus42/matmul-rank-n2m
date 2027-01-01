@@ -21,3 +21,4 @@ diff -u reference.txt "$tmp/result"
 diff -u before-dual.txt "$tmp/pre"
 diff -u rest.txt "$tmp/rest"
 cat "$tmp/result"
+sh ./windows.sh

@@ -8,6 +8,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 | Keine höheren Punktrelationen. Bei κ₀ = 12 keine Inaktivrelation. | 15.3, π′ = θ = 2 mit einer skalaren Karte von Normalenrang zwei oder mehr, alle u | H/N §§2–5 |
 | [132 Restzeilen](astra-gegenbeispiel-fuenfzehn/rest.txt) bei m = 15, davon genau eine bei u = 2 | derselbe Zweig mit generischer Auswertung, κ₀ ∈ {10,11,12} | H/N §§6–7 |
 | Bei κ₀ = m−3 ohne Inaktivrelation und u ≤ 1 bleiben für m = 12,13,14 jeweils 0,6,27 Zeilen | dieselben Strukturannahmen, für die letzte Kürzung muss die Karte aus der Auswertung kommen | H/N §§6–7 |
+| Sechs Fenster ohne n = 5, zwölf Geradentypen für fünf Paare aus Fenster und Transporterdimension | feste Außenteile der beiden Pilotschnitte unter IH₁₅ | H/N §9 |
 | Der Rangentscheid 74 oder 75 bleibt offen. Kein binäres Verfahren gefunden. | Insbesondere bleiben die anderen Zeilen der Karte, die Paletten und der Zweig mit fünf generischen Funktionalen | Ü/H §8 |
 
 [Ü] Stand von main `1b40159`. [H] hergeleitet, [N] nachgerechnet, [Ü] übernommen, [V] vermutet. Die Marke gilt für den Absatz samt abgesetzter Rechnung oder Tabelle. AK = [astra-lean-kuerzung](astra-lean-kuerzung.md), mit [Gegenlesung](opus-gegenlesung-astra-lean-kuerzung.md) #2260. SV = [astra-summenkern-vierzehn](astra-summenkern-vierzehn.md) #2267, **noch ohne Gegenlesung**. Ich verwende insbesondere die Maskenwahl, den Pivottest und die Überlegungen zum Summenkern aus SV. Die neue Rechnung ist keine unabhängige Gegenlesung davon. LB = [Lagebild](../lage-fuenfundsiebzig.md) #2265. Kurznamen weiterer Berichte beziehen sich auf `erkundung/char2-allgemein/`.
@@ -170,6 +171,63 @@ Die Quotientendimension ist m. Die Bilder der formalen Endpunkte ergeben alle re
 
 [Ü] Bei {15.9,15.10} bleibt die genaue Aufteilung aus [LB §2](../lage-fuenfundsiebzig.md#2-offene-zweige), mit den dortigen Vorbehalten für reine Rechen- und Prosaberichte. Die 34 offenen Nummern sind R3h 11,13,14,19,20,23,24, Qp 41,42,47,48,50, Q1c 2,3,25,27 und Qm 4,7,26,28–32,34,36–40,43,45,46,49. [H] Der Punktpreis aus §3 ist bei f(1) ≤ 1 unabhängig vom Profil. Für die 34 Zeilen fehlt jedoch die Reduktion auf die hier eingesetzte Paar- und Defektbasis mit ihren Zahlen. Insbesondere wäre die Untergrenze fünf für die binäre Koeffizientendimension bei fünf generischen Funktionalen keine Verschärfung. Kein Abzug von dieser Liste.
 
-## 9. Nachlauf
+## 9. Die neun offenen Fenster eines 74ers
 
-[N] [run.sh](astra-gegenbeispiel-fuenfzehn/run.sh) mit absolutem Pfad von `/` und `PYTHONSAFEPATH=1`, hier rund 96 Sekunden, ein Rechenprozess zur Zeit. Python 3.10 oder neuer, g++ mit C++17, sha256sum, mktemp und diff. Keine Netzabfragen. [SHA256SUMS](astra-gegenbeispiel-fuenfzehn/SHA256SUMS) nennt auch alle extern gelesenen Repo-Dateien, die vier AK-Module, zwei SV-Module und die Architektur-JSON. Das Skript vergleicht beide Listen und die [Referenz](astra-gegenbeispiel-fuenfzehn/reference.txt). Die Nullverschiebung in §3 zeigt als Gegenprobe, was ohne die Schnittgrenze f(3) übrig bliebe. Keine Subagenten, keine Fremdmodelle, kein Lean-Lauf.
+[Ü] Ausgangspunkt sind ausschließlich die neun Fenster aus LB §5, mit den Nummern aus [Fenstertest](3215-binaer/chatgpt-3215-fenster.md) und den Eingaben aus [Frobenius-Koszul](../char2-allgemein/chatgpt-m15-frobenius-koszul/). Die festen Produkte außerhalb bleiben unverändert. Im Fenster wird eine kürzere Zerlegung seines Teiltensors gesucht. Die linken Faktoren dürfen ins Fenster projiziert werden. Wie in §1 benutze ich IH₁₅ und die Profilreduktion. **Hier und nur hier** ist n die Dimension des generischen Transporterraums M über K = F₂(s). Nach [Verdrehung §§1–2](astra-verdrehung.md) hat jedes Nichtnullelement von M Rang drei. Die gemeinsamen Zeilen haben Rang mindestens 3n−1. Nach LB kommen n = 4,5 in Betracht.
+
+[H] Sei B₀ der Spann der festen Pfade. Auf einem Produkt lautet die Transporterbedingung
+
+    (p+s q) × G(x+s y) = 0.
+
+Sie ist für festes G linear im Pfad, denn der gemischte Term ist die Summe der drei Farbterme. Ein reiner Pfad an P mit rechtem Wert z verlangt in jeder der drei Farben Gz ∈ KP. Die Faktoren der drei Farbterme sind 1+s, s²+s, s. Spannen die reinen Pfade B₀, so folgt M ⊂ T_K für den binären Lösungsraum T dieser Punktbedingungen.
+
+[N] `frozen.py` stellt beide 75er über die vorhandenen Routinen wieder her, einschließlich Brent-Test. Die erste linke Spalte geht mit der hohen rechten Hälfte in den Pfad, da die Ausgabe die beiden gekreuzten Blöcke gleichsetzt. Für jeden Punkt und jede Farbe bestimme ich den Urbildraum von B₀ unter Einsetzen in diesen reinen Block. Die erzeugten Pfade haben überall Rang b = dim B₀. Die Tabelle gibt t = dim T, k = gemeinsamen Zeilenrang von T und h = Zahl seiner Rang-eins-Matrizen an. Sie haben die Form Pᵢ⊗ξᵢ mit unabhängigen ξᵢ und verschiedenen Pᵢ. Nach Wahl der ersten Farbe lautet das Fenster f(p) = 0 und stets gilt f(Pᵢ) = 1.
+
+| Fenster | b | t | k | h | n höchstens |
+|---|---:|---:|---:|---:|---:|
+| 0.1 | 19 | 7 | 15 | 3 | 5 |
+| 0.5 | 24 | 6 | 14 | 2 | 4 |
+| 0.6 | 22 | 7 | 13 | 4 | 4 |
+| 0.9 | 24 | 6 | 14 | 2 | 4 |
+| 2.1 | 22 | 6 | 14 | 2 | 4 |
+| 2.2 | 23 | 7 | 13 | 4 | 4 |
+| 2.7 | 22 | 8 | 14 | 4 | 5 |
+| 2.9 | 22 | 8 | 14 | 4 | 5 |
+| 2.10 | 22 | 6 | 14 | 2 | 4 |
+
+[H] Je zwei dieser Matrizen spannen auch über K nur Matrizen von Rang höchstens zwei. Also n ≤ t−2 und 3n−1 ≤ k. **In sechs Fenstern entfallen damit 15.9 und 15.10.** Für alle neun bleibt 15.3 zu untersuchen.
+
+### 9.1 Eine erzwungene Gerade
+
+[H] Sei C der Spann der h Rang-eins-Matrizen. In den Fällen (0.1,5), (0.6,4), (2.2,4), (2.7,5), (2.9,5) gilt n+h−t = 1. Damit enthält M ∩ C_K ein nichttriviales G = Σ λᵢ Pᵢ⊗ξᵢ. Ich erhalte für diesen Schnitt genau eine Dimension und folgende notwendige Liste. Bei h = 3 gelten nur die ersten zwei Typen, wobei die Null die ergänzte vierte Koordinate bezeichnet. Eine Ziffer kodiert ein Polynom in s mit dem konstanten Bit unten, etwa 6 = s+s².
+
+| Vertreter | Anzahl | Vertreter | Anzahl |
+|---|---:|---|---:|
+| 0111 | 4 | 0131 | 24 |
+| 1111 | 1 | 1121 | 8 |
+| 1131 | 8 | 3373 | 4 |
+| 3343 | 4 | 1231 | 24 |
+| 3613 | 24 | 1331 | 6 |
+| 3513 | 12 | 2351 | 48 |
+
+[H] Projiziere X durch die ξᵢ auf h Bits. Die projizierten Produkte müssen den gesamten gekreuzten Ausgaberaum τ(A⊗F₂ʰ) enthalten, wegen der Surjektivität. Wähle f als erstes Bit und die Punkte in Bitnotation 1,3,5,7. Für jedes projizierte Produkt mit rechten Bits xᵢ,yᵢ bilde den Gleichungsblock in λ
+
+    Σ λᵢ (xᵢ+s yᵢ) ((p+s q) × Pᵢ) = 0.
+
+Bei f(p) = 1 ist nur der Nullblock erlaubt, da die festen Produkte alle Elemente von C zulassen. Bei h = 3 ergänze eine vierte Koordinate und setze λ₄ = 0. Die Zusatzrichtung kann alle Ausgaben tragen. Für linke Punkte in ker f verwende die beiden gekreuzten Einzelprodukte mit rechter Zusatzrichtung, für P₄ ebenfalls, da dort beide Blöcke null sind. Die erste Wahl erzwingt λ₄ = 0 auch als Gleichung. Das erhält die Dimension des Lösungskerns.
+
+[H/N] `projected.py` bildet alle Blöcke. Für die Ränge genügen Rechnungen modulo s⁹+s+1. Das Programm findet für jedes Nichtnullelement ein Inverses. Jeder Minor hat Grad höchstens acht, also bleiben auch alle Inklusionen von Zeilenräumen erhalten. Die Produkte je Block werden als 48-Bit-Vektoren aufbewahrt. Der Nullblock allein spannt 16 Dimensionen. Es gibt 82 verschiedene Zeilenräume von Rang eins und 2317 von Rang zwei.
+
+[H/N] `lines.cpp` betrachtet die Summe der Gleichungsräume einer möglichen Auswahl. Für Rang bis zwei genügt der Nullraum, ein einzelner Block oder ein Paar einzelner Zeilen. Zu jedem solchen Raum kommen alle darin enthaltenen Blöcke hinzu. Bei einem Paar, das auch als Zweierblock vorkommt, wird der vollständige Test beim Zweierblock durchgeführt. Der Schnitt des Produktspanns mit τ hat höchstens Dimension zehn. Also muss die Gleichungssumme Rang drei haben, was die Behauptung über die Schnittdimension liefert.
+
+[H/N] Eine Summe von Rang drei mit einem Zweierblock entsteht schon aus diesem und einem weiteren Block. Andernfalls genügen drei einzelne Zeilen. Für jede so erhaltene Gerade sammle alle beteiligten Produkte und zusätzlich alle passenden Einzelzeilen und den Nullblock. Jeder passende Zweierblock kommt dabei vor, weil er sich innerhalb der Summe ergänzen lässt. Zwei Nullkoordinaten sind wegen Rang drei von G unmöglich. Von 50 833 Geraden erreichen 167 den Schnittwert zwölf. Die [vollständige Ausgabe](astra-gegenbeispiel-fuenfzehn/projection.txt) normiert den letzten Nichtnullwert auf eins.
+
+[H/N] Die vier affinen Punkte lassen sich beliebig permutieren, denn je drei bilden eine Basis und die Summe aller vier ist null. Der Wechsel (p,q) ↦ (p,p+q) und entsprechend rechts erhält das Fenster und entspricht s ↦ s/(1+s). Der Nachlauf erzeugt die disjunkten Bahnen der Tabelle mit diesen Operationen. Die Vertreter gelten schon über K. Nach Multiplikation mit (1+s)² bleiben die transformierten Koordinaten vom Grad höchstens zwei. Jede Blockgleichung daran hat Grad höchstens vier, ihr Verschwinden im endlichen Körper gilt daher identisch. Bei festem vierten Nullplatz bleiben sieben Geraden.
+
+[V] Für die Suche nach 74 würde ich jetzt 0.1 bei n = 5 vorziehen. Die beiden Typen lassen sich direkt in die Gleichungen der noch freien Faktoren einsetzen. Bei n = 4 bieten 0.6 und 2.2 denselben Zugang mit zwölf Typen. Für die Untergrenze hat der Einzelrest von §7 den Vorteil, dass er ohne Annahme eines festen Außenteils gilt. Die Projektion hier verliert die gemeinsamen rechten Hebungen und die Produktzahl. Kein ganzes Fenster entfällt durch diese Rechnung, und eine Zerlegung der Länge 74 ergibt sich daraus noch nicht.
+
+## 10. Nachlauf
+
+[N] Der zusätzliche Teil [windows.sh](astra-gegenbeispiel-fuenfzehn/windows.sh) läuft auch separat und vergleicht `frozen.txt` und `projection.txt`. Die Prüfsummen umfassen außerdem die vier Python-Module und sechs Eingabedateien aus Frobenius-Koszul.
+
+[N] [run.sh](astra-gegenbeispiel-fuenfzehn/run.sh) mit absolutem Pfad von `/` und `PYTHONSAFEPATH=1`, hier rund zwei Minuten, ein Rechenprozess zur Zeit. Python 3.10 oder neuer, g++ mit C++17, sha256sum, mktemp und diff. Keine Netzabfragen. [SHA256SUMS](astra-gegenbeispiel-fuenfzehn/SHA256SUMS) nennt neben den Fenstereingaben die vier AK-Module, zwei SV-Module und die Architektur-JSON. Das Skript vergleicht beide Listen und die [Referenz](astra-gegenbeispiel-fuenfzehn/reference.txt). Die Nullverschiebung in §3 zeigt als Gegenprobe, was ohne die Schnittgrenze f(3) übrig bliebe. Keine Subagenten, keine Fremdmodelle, kein Lean-Lauf.
