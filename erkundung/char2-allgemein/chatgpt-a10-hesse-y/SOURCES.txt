@@ -1,0 +1,11 @@
+Repository Justus42/matmul-rank-n2m, main 3efaceab19939019855daf8027ba594facd2da76
+8ff42f23bb5a88fdf1d750a7d03d31bca3ee5eea  erkundung/char2-allgemein/chatgpt-a-familie-9-11.md
+ab1f895c99754021a0faaa280af96ed8a69c5e9e  erkundung/char2-allgemein/chatgpt-a10-basisstellen-hermite.md
+7c4b00ef68270c9a5c82c594c6de978ef785a994  erkundung/char2-allgemein/opus-gegenlesung-a10-basisstellen.md
+e0714ccc05e7097d8700db7cd1e0c80eb884828a  erkundung/char2-allgemein/chatgpt-a10-ungerade.md
+6cca18a51e727a2333c13f9d75a013837d1eb5db  erkundung/char2-allgemein/chatgpt-a-profile-allgemein.md
+205cf3b5897cb7becaf4af1620be8106325c5f56  erkundung/char2-allgemein/chatgpt-a10-defekttraeger.md
+96aacf06edfd8166609848faf25623c3d75470a4  erkundung/char2-allgemein/chatgpt-a10-chart-landkarte.md
+f399b0a09f64bd343607e8e41e7f866b6c256f7d  erkundung/char2-allgemein/chatgpt-a10-basisstellen-hermite/check.py
+35624d47f3bf38be212d577fdad51fbee91f6eaf  erkundung/char2-allgemein/chatgpt-a10-basisstellen-hermite/hesse.py
+d04d2cf845641b7da92ef2f71dd27e6bf33b89c8  erkundung/char2-allgemein/chatgpt-a10-basisstellen-hermite/hesse.ref

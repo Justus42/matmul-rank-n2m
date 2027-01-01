@@ -1,0 +1,24 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Nachlauf des Begleitchats, 01.01.2027: chatgpt-a10-hesse-y/run.sh, Aufruf aus /, env -u PIP_TARGET PYTHONSAFEPATH=1, SHA256SUMS ok.
+Rückgabecode 0, Wandzeit 22 s. Ausgabe:
+SOURCES.txt: OK
+run.sh: OK
+uniform.py: OK
+uniform.ref: OK
+points.py: OK
+points.ref: OK
+u8.py: OK
+u8.ref: OK
+point_test.py: OK
+point_test.ref: OK
+point_cert.py: OK
+point_cert.ref: OK
+check.py: OK
+hesse.py: OK
+hesse.ref: OK
+uniform: OK
+points: OK
+u8: OK
+point_test: OK
+point_cert: OK
+All references identical.

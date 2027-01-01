@@ -1,0 +1,35 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Begleitchat, 01.01.2027 (Restpunkt R7 der Wegdatei): opus-moonshot-a13-f2/rahmen.py 17 und rahmen.py 17 --full, python3 -I, auf einer Kopie der Programme.
+rahmen.py 17: Rückgabecode 0, 80 s. rahmen.py 17 --full: Rückgabecode 0, 598 s. Beide: maximale Kapazität 12 bei S = 17, nötig 14, alle Budgets fallen.
+
+== rahmen.log
+types per cost {2: 21, 3: 42, 4: 30, 5: 9, 6: 1} reduced
+S=14 cost=(2, 2, 2, 2, 2, 2, 2) nodes=[1, 2, 42, 882, 18522, 26352, 740, 0] survivors=0 capacity={} needed>=11
+== S=14: maximal capacity none, needed 11
+S=15 cost=(2, 2, 2, 2, 2, 2, 3) nodes=[1, 2, 42, 882, 18522, 26352, 740, 28] survivors=28 capacity={11: 28} needed>=12
+== S=15: maximal capacity 11, needed 12
+S=16 cost=(2, 2, 2, 2, 2, 3, 3) nodes=[1, 2, 42, 882, 18522, 26352, 5464, 288] survivors=288 capacity={11: 288} needed>=13
+S=16 cost=(2, 2, 2, 2, 2, 2, 4) nodes=[1, 2, 42, 882, 18522, 26352, 740, 84] survivors=84 capacity={11: 84} needed>=13
+== S=16: maximal capacity 11, needed 13
+S=17 cost=(2, 2, 3, 2, 3, 3, 2) nodes=[1, 2, 42, 1764, 37044, 245873, 251990, 2736] survivors=2736 capacity={12: 468, 11: 2268} needed>=14
+S=17 cost=(2, 2, 2, 2, 3, 3, 3) nodes=[1, 2, 42, 882, 18522, 84527, 38413, 2708] survivors=2708 capacity={12: 364, 11: 2344} needed>=14
+S=17 cost=(2, 2, 2, 2, 2, 3, 4) nodes=[1, 2, 42, 882, 18522, 26352, 5464, 680] survivors=680 capacity={11: 624, 12: 56} needed>=14
+S=17 cost=(2, 2, 2, 2, 2, 2, 5) nodes=[1, 2, 42, 882, 18522, 26352, 740, 84] survivors=84 capacity={11: 84} needed>=14
+== S=17: maximal capacity 12, needed 14
+all budgets fail the capacity test
+
+== rahmen_full.log
+types per cost {2: 21, 3: 42, 4: 30, 5: 9, 6: 1} full
+S=14 cost=(2, 2, 2, 2, 2, 2, 2) nodes=[1, 21, 441, 9261, 194481, 195216, 4560, 0] survivors=0 capacity={} needed>=11
+== S=14: maximal capacity none, needed 11
+S=15 cost=(2, 2, 2, 2, 2, 2, 3) nodes=[1, 21, 441, 9261, 194481, 195216, 4560, 144] survivors=144 capacity={11: 144} needed>=12
+== S=15: maximal capacity 11, needed 12
+S=16 cost=(2, 2, 2, 2, 2, 3, 3) nodes=[1, 21, 441, 9261, 194481, 195216, 35352, 1584] survivors=1584 capacity={11: 1584} needed>=13
+S=16 cost=(2, 2, 2, 2, 2, 2, 4) nodes=[1, 21, 441, 9261, 194481, 195216, 4560, 432] survivors=432 capacity={11: 432} needed>=13
+== S=16: maximal capacity 11, needed 13
+S=17 cost=(2, 2, 3, 2, 3, 3, 2) nodes=[1, 21, 441, 18522, 388962, 1866294, 1752660, 13968] survivors=13968 capacity={12: 2304, 11: 11664} needed>=14
+S=17 cost=(2, 2, 2, 2, 3, 3, 3) nodes=[1, 21, 441, 9261, 194481, 635976, 259614, 14724] survivors=14724 capacity={12: 1872, 11: 12852} needed>=14
+S=17 cost=(2, 2, 2, 2, 2, 3, 4) nodes=[1, 21, 441, 9261, 194481, 195216, 35352, 3960] survivors=3960 capacity={11: 3672, 12: 288} needed>=14
+S=17 cost=(2, 2, 2, 2, 2, 2, 5) nodes=[1, 21, 441, 9261, 194481, 195216, 4560, 432] survivors=432 capacity={11: 432} needed>=14
+== S=17: maximal capacity 12, needed 14
+all budgets fail the capacity test

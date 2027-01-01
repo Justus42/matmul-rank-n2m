@@ -1,0 +1,14 @@
+field 4 incidence masks 21 off-point ranks [(13, 21)]
+K4 basis-point caps 30 quadratic closure checked
+counterprobe three collinear: fourth line point in square span
+triangles 4 [('D0 conflict', 4), ('D0 corner', 1116), ('D3 conflict', 96), ('D3 corner', 8864)] D3 min {} counterprobes {}
+field 7 incidence masks 21 off-point ranks [(13, 21)]
+K4 basis-point caps 30 quadratic closure checked
+counterprobe three collinear: fourth line point in square span
+triangles 7 [('D0 conflict', 946), ('D0 corner', 25122), ('D3 conflict', 18264), ('D3 corner', 189896), ('D3 count', 240), ('D3 opposite capacity', 144)] D3 min {'D3': 21} counterprobes {'omit defect dimensions': 240}
+field 13 incidence masks 21 off-point ranks [(13, 21)]
+K4 basis-point caps 30 quadratic closure checked
+counterprobe three collinear: fourth line point in square span
+field 25 incidence masks 21 off-point ranks [(13, 21)]
+K4 basis-point caps 30 quadratic closure checked
+counterprobe three collinear: fourth line point in square span
