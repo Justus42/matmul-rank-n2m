@@ -1,0 +1,12 @@
+Lauf des Begleitchats am 01.01.2027: von / aus mit env -u PIP_TARGET sh run.sh (mit PYTHONSAFEPATH=1 bricht two.py ab, weil der Skriptordner nicht im Pfad liegt); Referenz gleich.
+Imports: ../astra-lean-kuerzung/active.py, check.py, support.py, exact.py
+simple (groups, size) [(10, 9), (11, 10), (11, 10), (11, 11), (11, 12)] orbits [(11, 252), (12, 21)]
+two [('(13, (8, 7, 8))', 32), ('(13, (8, 8, 7))', 32), ('(14, (9, 7, 9))', 32), ('(14, (9, 9, 7))', 32), ('0', 96), ('1', 1272), ('2', 8268), ('3', 34608), ('4', 103236), ('5', 230664), ('extensions', 1408), ('masks', 96)]
+relation 0 single 3 [((2, 0), 16136), ((2, 14), 282), ((3, 0), 3276), ((3, 14), 94)]
+mutant without pivot test 376
+relation 1 single 2 [((2, 0), 3061), ((2, 14), 9), ((3, 0), 430), ((3, 14), 3)]
+mutant without pivot test 12
+
+real	0m20.240s
+user	0m20.116s
+sys	0m0.096s
