@@ -1,0 +1,8 @@
+Lesestand 3478d298585b53f9388b9715a6c1394cf87db686
+39f53a2b1b4e7b7d2558c538fdda54080ede7e51  erkundung/char2-allgemein/chatgpt-f2-x-drei-vier.md
+68388ec067f97a0fd13666aaec89edd211dec5aa  erkundung/char2-allgemein/chatgpt-f2-x-drei-vier/palette.cpp
+a443712c8e2d5f3db64a340a02052434298a194d  erkundung/char2-allgemein/chatgpt-f2-x-drei-vier/ref/aligned.txt
+1a8524227e2eccee69d4ada84838137261824d50  erkundung/char2-allgemein/chatgpt-f2-x-drei-satz.md
+9dad3fd773220625c00241612408266a33ea5a33  erkundung/char2-allgemein/chatgpt-m15-sk-eins.md
+bed4ea7fc4dd9292d689b8fe56b405f1ac509c51  erkundung/moonshots/claude/opus-satz-k-d-allgemein.md
+dadd13847ffc347c93da86b92e0f1b91162a2aef  erkundung/char2-allgemein/opus-m15-f2-lage.md

@@ -1,0 +1,11 @@
+GL3 affine lift representatives 66
+R=3 typ=0 counts 270336 30180 604 280 280 32
+ k,l 4,1 n=6 witness 513,3591
+ k,l 6,2 n=26 witness 678,2722
+R=3 typ=1 counts 8192 5922 6 6 6 6
+ k,l 2,2 n=6 witness 3591,1
+R=4 typ=0 counts 270336 43068 944 247 247 95
+ k,l 4,1 n=13 witness 513,574
+ k,l 6,2 n=82 witness 677,65
+R=4 typ=1 counts 8192 5922 6 6 6 6
+ k,l 2,2 n=6 witness 3591,1
