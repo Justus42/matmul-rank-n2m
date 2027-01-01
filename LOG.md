@@ -13026,3 +13026,16 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 Außerhalb der Stufen, ungeprüft, kein Status.
 
 - Dot arbeitet vorerst an anderem, deshalb wird nicht weiter gebündelt. Neuer Auftrag `opus-gegenlesung-a10-kegelschnitt` (RK, AK, F5-2 mit (P5) und `marks5.cpp`, ZG).
+
+## Begleitchat, tausendfünfundsiebzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gemergt:
+  - **#2260** (Opus, `opus-gegenlesung-astra-lean-kuerzung`): Alle sechs Punkte tragen, fünf mit Präzisierung. Die Schlusszeile dort: **R1 entfällt** (J9 binär gibt ⟨2,2,10⟩ ≥ 35, ⟨2,2,9⟩ ≥ 32 und über `tensorRank_transpose` R₂(2) ≥ 11 ohne die Lesart Hopcroft–Kerr). Damit stehen alle Blätter B1–B41 der Wegdatei auf gegengelesenen Eingängen; die Präzisierungen aus #2238 bis #2260 sind mitzuführen. Kein Status.
+  - **#2262** (Opus, `opus-gegenlesung-a10-kegelschnitt`): Kein Punkt trägt nicht. RK, AK (auch der tangierende Basispunkt, mit Präzisierung), F5-2 einschließlich (P5) und `marks5.cpp` sowie ZG tragen.
+- `stand.yml`:
+  - `f2-astra-lean-kuerzung` ist gegengelesen (Opus #2260).
+  - Neuer Sammeleintrag `f2-3214-siebzig-weg` für den Weg zur 70, gegengelesen, ohne Lean, kein Status.
+  - Zwei Aufträge zurück.
+- **Neuer Auftrag:** `astra-summenkern-vierzehn`. Er schließt die Grenze von Astras Teilsatz in der Fassung „kleinstes Gegenbeispiel bis 14“ (Lean-Hebel 44–92 Sitzungen).
