@@ -12991,3 +12991,21 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - Auf Wunsch von Justus: Auftrag `astra-lean-kuerzung` an Codex (Astra, Reasoning medium).
   - Teil A sucht Hebel, die den Lean-Aufwand für die 70 deutlich kürzen (Wegdatei §4; Dots Piloten Zertifikat und Hermite).
   - Teil B ist ein dritter Anlauf auf den Sechzehner-Satz. Er kommt nur, wenn die Ersparnis groß ist.
+
+## Begleitchat, tausendzweiundsiebzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gemergt:
+  - **#2256** (Antigravity, `antigravity-gegenlesung-a10-hesse-v4-kl`): Alle Abschnitte von V4 und KL/ZP tragen, etwa die Hälfte mit Präzisierung. Keiner trägt nicht.
+  - **#2257** (Astra, `astra-lean-kuerzung`):
+    - J9 binär über F₄, ohne die Lesart Hopcroft–Kerr;
+    - eine gemeinsame Reduktion mit starker Induktion;
+    - fünf einfache Träger für H6 in B40/B41 statt E51/E47;
+    - Grade eins und zwei für die φ-Räume;
+    - Schätzung 83–167 Sitzungen, auf vergleichbarer Basis 72–142 statt 106–216;
+    - Teilsatz bei m = 15.
+    
+    Nachlauf auf dem ganzen Baum `erkundung/`: Rückgabecode 0, 12 s, gleich. Isoliert schlug der Lauf fehl, weil das Skript `chatgpt-methodenpilot-hermite/phi-spaces.txt` liest. Neuer Eintrag `f2-astra-lean-kuerzung` (Prosa).
+- **Dot-Lieferung ohne Auftrag abgelegt:** `erkundung/moonshots/chatgpt-333-m13-schnittkern-verklebung.md` (Satz VK; für ⟨3,3,13⟩ fällt der Zweig Δ = 0, j = 18 mit gemeinsamem Nullschnittrang 9). Nur der N2M-Teil des ZIPs ist abgelegt. Nachlauf des ganzen ZIPs: Rückgabecode 0, 8 s, gleich.
+- **Neuer Auftrag:** `opus-gegenlesung-astra-lean-kuerzung`. Vorrang hat §1 J9, denn trägt es, entfällt R1.
