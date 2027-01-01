@@ -1,0 +1,5 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Nachlauf des Begleitchats, 01.01.2027: gemeinsames ZIP METHODENPILOT_N2M_CA_PRUEFER (CA- und N2M-Teil), run.sh aus /, env -u PIP_TARGET PYTHONSAFEPATH=1, SHA256SUMS ok. Rückgabecode 0, Wandzeit 8 s. Abgelegt ist nur der N2M-Teil (check.py, reference.txt, run.sh).
+CA MDS reference identical
+CA Lemma Z reference identical
+N2M reference identical
