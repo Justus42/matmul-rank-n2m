@@ -1,0 +1,32 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Nachlauf des Begleitchats, 01.01.2027: chatgpt-a10-hesse-bueschel-kegelschnitt/run.sh, Aufruf aus /, env -u PIP_TARGET PYTHONSAFEPATH=1, SHA256SUMS ok.
+Rückgabecode 0, Wandzeit 64 s. Ausgabe:
+SOURCES.txt: OK
+ring.py: OK
+points.py: OK
+finite_caps.py: OK
+markers.py: OK
+b3.py: OK
+cap5.py: OK
+conic_moments.py: OK
+conic_six.py: OK
+two_lines.py: OK
+active_check.py: OK
+marks5.cpp: OK
+b3.ref: OK
+cap5.ref: OK
+conic_moments.ref: OK
+conic_six.ref: OK
+two_lines.ref: OK
+active_check.ref: OK
+marks5.ref: OK
+marks5_base.ref: OK
+run.sh: OK
+b3: reference identical
+cap5: reference identical
+conic_moments: reference identical
+conic_six: reference identical
+two_lines: reference identical
+active_check: reference identical
+marks5: reference identical
+marks5_base: reference identical

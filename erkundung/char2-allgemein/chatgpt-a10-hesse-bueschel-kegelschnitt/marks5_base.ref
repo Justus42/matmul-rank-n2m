@@ -1,0 +1,15 @@
+profiles 96
+new min B=3 Kproject=8 cost=8 K=11,11 sides=7,0,4
+new min B=4 Kproject=9 cost=7 K=43,43 sides=7,0,6
+new min B=4 Kproject=9 cost=6 K=43,43 sides=7,0,3
+triangles 384048 feasible 327192
+B=8 price=7 count=4032
+B=8 price=8 count=36408
+B=8 price=9 count=116520
+B=8 price=10 count=102552
+B=8 price=11 count=33216
+B=8 price=12 count=3504
+B=9 price=6 count=2400
+B=9 price=7 count=15072
+B=9 price=8 count=11040
+B=9 price=9 count=2448

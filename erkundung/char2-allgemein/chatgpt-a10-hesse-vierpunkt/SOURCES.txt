@@ -1,0 +1,5 @@
+Read-only main: 1623d26c74609a3b78d7b7a4a56be92978b74945 (merge #2252).
+Published source for inherited point arithmetic: erkundung/char2-allgemein/chatgpt-a10-hesse-y/points.py (copied as points.py).
+Published source for ring.py arithmetic: erkundung/char2-allgemein/chatgpt-a10-hesse-y/uniform.py (arithmetic extracted).
+New scripts: uniform_caps.py, finite_caps.py, split_test.py, split_two.py, corners.py.
+No Lean run. No repository write. See report for precise inherited hypotheses.
