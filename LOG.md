@@ -13047,3 +13047,11 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - Entscheidung von Justus: Die 70 wird zuerst formalisiert; die Forschung an m = 15 läuft parallel. Offen ist dort beides: kein binärer 74er (untere Seite, 75) oder ein binärer 74er (obere Seite).
 - **Neuer Auftrag:** `opus-lagebild-fuenfundsiebzig` (`erkundung/auftrag-opus-lagebild-fuenfundsiebzig.md`). Lagebild für m = 15 in beide Richtungen, mit Übertrag der Werkzeuge vom Weg zur 70.
 - `stand.yml`: Auftrag eingetragen.
+
+## Begleitchat, tausendsiebenundsiebzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- #2264 gemergt (Auftrag `opus-lagebild-fuenfundsiebzig`).
+- **Neuer Auftrag:** `opus-projektion-lifts` (`erkundung/a10-a12/auftrag-opus-projektion-lifts.md`). Er soll die Vorbehalte V1 und V2 aus `opus-gegenlesung-m12-ohne-e11.md` ausräumen, auf denen die Eingänge E5 (60) und E6 (65) der Wegdatei stehen: unabhängiger Nachbau von `projection.cpp` und `trio.cpp`, Gegenlesung des Absatzes (11,21), u = 1, ℓ₀ = 1 in Hebel §3.
+- Hinweis für den F₂-Eintrag: Mit den Werten über F₂ sind die Ränge bei m = 13 und 14 (und bei m = 15, sobald F₂ entschieden ist) über jedem Körper bestimmt, weil die Werte über Körpern mit mindestens drei Elementen bereits feststehen (B-043).
