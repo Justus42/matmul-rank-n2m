@@ -1,0 +1,47 @@
+Außerhalb der Stufen, ungeprüft, kein Status.
+Nachlauf des Begleitchats, 01.01.2027: chatgpt-a10-basisstellen-hermite/run.sh, Aufruf aus /, env -u PIP_TARGET PYTHONSAFEPATH=1, SHA256SUMS ok.
+Rückgabecode 0, Wandzeit 31s. Ausgabe:
+check.py: OK
+check.ref: OK
+packing.py: OK
+packing.ref: OK
+hesse.py: OK
+hesse.ref: OK
+run.sh: OK
+F2: matrices=512, local basis rows=9144, nonzero residuals=448, rank increments=448, double-root cases=64, one-line ablations=896
+ first positive rank-increment A= (0, 0, 0, 0, 0, 0, 0, 0, 1)
+F3: matrices=19683, local basis rows=599913, nonzero residuals=37908, rank increments=18954, double-root cases=729, one-line ablations=56862
+ first positive rank-increment A= (0, 0, 0, 0, 0, 0, 0, 0, 1)
+F5: matrices=300, local basis rows=20472, nonzero residuals=1200, rank increments=300, double-root cases=0, one-line ablations=1500
+ first positive rank-increment A= (3, 4, 3, 0, 2, 2, 3, 3, 3)
+F7: matrices=300, local basis rows=36644, nonzero residuals=1776, rank increments=296, double-root cases=4, one-line ablations=2072
+ first positive rank-increment A= (2, 0, 3, 0, 5, 2, 0, 4, 6)
+F2: 100 common-line mutants max ranks=(9, 9), conic=(6, 6), radial=(9, 9)
+F3: 100 common-line mutants max ranks=(9, 9), conic=(6, 6), radial=(9, 9)
+F5: 100 common-line mutants max ranks=(9, 9), conic=(6, 6), radial=(9, 9)
+F7: 100 common-line mutants max ranks=(9, 9), conic=(6, 6), radial=(9, 9)
+AF GF7 P*: distinct special lines= 5 terms= 6
+AF GF7: normal/Theta ranks 9/11; nonbase common F7 zeros (point, lines, nonradial, Jacobian rank): [((1, 1, 5), 3, 2, 2), ((1, 5, 1), 4, 3, 2)]
+All actual quotient-support tests on AF GF7 passed; no Y completion asserted.
+5 points: no three pair-disjoint triples
+7 points: 6 triples, labelled packings=210, no admissible residual special pairs
+7 points: 7 triples, labelled packings=30, no admissible residual special pairs
+F7: Hesse ordinary lines=8; quotient Theta rank=8; complete local ranks=9/11
+F13: Hesse ordinary lines=8; quotient Theta rank=8; complete local ranks=9/11
+F13: coupled Hesse local input, trial 1, pair/normal/Theta/Z/joint ranks=(9, 9, 11, 11, 11), 11 distinct a-points
+Data (a,b,hxy):
+((0, 7, 4), (0, 2, 11), (0, 1, 0, 0, 0))
+((5, 2, 5), (12, 12, 12), (0, 1, 0, 0, 0))
+((12, 0, 8), (7, 2, 3), (12, 3, 0, 5, 1))
+((12, 6, 2), (7, 7, 2), (10, 3, 0, 0, 4))
+((9, 8, 12), (5, 5, 6), (4, 3, 0, 12, 4))
+((9, 8, 0), (7, 8, 4), (4, 3, 0, 11, 6))
+((10, 3, 10), (12, 4, 3), (10, 3, 0, 4, 6))
+((7, 11, 4), (10, 4, 9), (12, 3, 0, 7, 5))
+((7, 4, 4), (2, 6, 2), (0, 0, 1, 0, 0))
+((0, 8, 3), (10, 3, 2), (0, 0, 1, 0, 0))
+((7, 12, 7), (12, 9, 4), (0, 0, 1, 0, 0))
+No Y decomposition or global Brent equations checked.
+F19: Hesse ordinary lines=8; quotient Theta rank=8; complete local ranks=9/11
+F3: standard affine grid local ranks (8, 10)
+All references identical.

@@ -1,0 +1,15 @@
+F2: matrices=512, local basis rows=9144, nonzero residuals=448, rank increments=448, double-root cases=64, one-line ablations=896
+ first positive rank-increment A= (0, 0, 0, 0, 0, 0, 0, 0, 1)
+F3: matrices=19683, local basis rows=599913, nonzero residuals=37908, rank increments=18954, double-root cases=729, one-line ablations=56862
+ first positive rank-increment A= (0, 0, 0, 0, 0, 0, 0, 0, 1)
+F5: matrices=300, local basis rows=20472, nonzero residuals=1200, rank increments=300, double-root cases=0, one-line ablations=1500
+ first positive rank-increment A= (3, 4, 3, 0, 2, 2, 3, 3, 3)
+F7: matrices=300, local basis rows=36644, nonzero residuals=1776, rank increments=296, double-root cases=4, one-line ablations=2072
+ first positive rank-increment A= (2, 0, 3, 0, 5, 2, 0, 4, 6)
+F2: 100 common-line mutants max ranks=(9, 9), conic=(6, 6), radial=(9, 9)
+F3: 100 common-line mutants max ranks=(9, 9), conic=(6, 6), radial=(9, 9)
+F5: 100 common-line mutants max ranks=(9, 9), conic=(6, 6), radial=(9, 9)
+F7: 100 common-line mutants max ranks=(9, 9), conic=(6, 6), radial=(9, 9)
+AF GF7 P*: distinct special lines= 5 terms= 6
+AF GF7: normal/Theta ranks 9/11; nonbase common F7 zeros (point, lines, nonradial, Jacobian rank): [((1, 1, 5), 3, 2, 2), ((1, 5, 1), 4, 3, 2)]
+All actual quotient-support tests on AF GF7 passed; no Y completion asserted.
