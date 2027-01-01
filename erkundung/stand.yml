@@ -459,6 +459,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-gegenlesung-a10-kegelschnitt, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "A₁₀: Gegenlesung von Dots Kegelschnitt-Bericht (RK, AK, F5-2, ZG)", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-a10-kegelschnitt.md", status: abgelegt, seit: "2027-01-01" }
   - { id: opus-gegenlesung-astra-lean-kuerzung, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "F₂, 70: Gegenlesung von Astras Lean-Hebeln (binäres J9, H6-Träger, φ-Grade)", datei: "erkundung/moonshots/auftrag-opus-gegenlesung-astra-lean-kuerzung.md", status: abgelegt, seit: "2027-01-01" }
   - { id: astra-lean-kuerzung, an: Codex, modell: "GPT-6.2 Astra, Reasoning medium", gegenstand: "F₂, 70: Hebel zur Kürzung des Lean-Aufwands; dritter Anlauf auf den Sechzehner-Satz", datei: "erkundung/moonshots/auftrag-astra-lean-kuerzung.md", status: zurueck, seit: "2027-01-01" }
   - { id: antigravity-gegenlesung-a10-hesse-v4-kl, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "A₁₀: Gegenlesung von Dots Viererbogen- und Kollinear-Bericht (V4, EP, EK; RD, KL, ZP)", datei: "erkundung/char2-allgemein/auftrag-antigravity-gegenlesung-a10-hesse-v4-kl.md", status: zurueck, seit: "2027-01-01" }

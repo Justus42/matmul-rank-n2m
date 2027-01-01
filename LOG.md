@@ -13020,3 +13020,9 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - §5: offener Anschluss (Rang-eins-Fünferbogen, Nichtbogenfünfer, Stützen ab sechs Punkten).
 - Die Programme sind byte-gleich mit der ersten Lieferung. Nachlauf: Rückgabecode 0, 66 s, gleich. Das Ordner-`SHA256SUMS` bleibt das der ersten Lieferung.
 - Die Gegenlesung wird mit der nächsten A₁₀-Lieferung gebündelt.
+
+## Begleitchat, tausendvierundsiebzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Dot arbeitet vorerst an anderem, deshalb wird nicht weiter gebündelt. Neuer Auftrag `opus-gegenlesung-a10-kegelschnitt` (RK, AK, F5-2 mit (P5) und `marks5.cpp`, ZG).
