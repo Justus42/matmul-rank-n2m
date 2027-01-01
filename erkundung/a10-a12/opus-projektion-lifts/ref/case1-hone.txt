@@ -1,0 +1,12 @@
+h 1 orbits 3 subspaces 511
+h 2 orbits 17 subspaces 43435
+h 3 orbits 95 subspaces 788035
+h 4 orbits 239 subspaces 3309747
+h 5 orbits 239 subspaces 3309747
+case 1 spaces 39 regular 954 atoms 6255 trials 193905 rank 1342 compatible 6
+survivor space 1,160 h 2 x 1 y 161 left 3 sig 4  (planes 1)
+survivor space 1,160 h 2 x 1 y 161 left 5 sig 2  (planes 1)
+survivor space 1,160 h 2 x 1 y 161 left 7 sig 6  (planes 1)
+survivor space 1,160 h 2 x 160 y 161 left 3 sig 4  (planes 1)
+survivor space 1,160 h 2 x 160 y 161 left 5 sig 2  (planes 1)
+survivor space 1,160 h 2 x 160 y 161 left 7 sig 6  (planes 1)
