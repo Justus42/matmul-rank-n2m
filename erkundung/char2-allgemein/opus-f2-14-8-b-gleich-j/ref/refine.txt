@@ -1,0 +1,2 @@
+specialization [(('diff22', 32, 'pass'), 1984), (('diff23', 32, 'pass'), 5120), (('same', 32, 'pass'), 26496), (('same', 42, 'pass'), 27648)]
+survivors 61248

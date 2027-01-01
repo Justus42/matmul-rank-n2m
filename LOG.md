@@ -12893,3 +12893,20 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 Außerhalb der Stufen, ungeprüft, kein Status.
 
 - Der Auftrag zu den Fällen b = j(U) der 14.8-Kette geht statt an Dot (belegt) an Opus: `opus-f2-14-8-b-gleich-j` (`erkundung/char2-allgemein/auftrag-opus-f2-14-8-b-gleich-j.md`). Die unverteilte Dot-Fassung ist entfernt; `stand.yml` ist angepasst. Die Gegenlesung des Ergebnisses kommt danach aus einer anderen Modellfamilie.
+
+## Begleitchat, tausendsechsundsechzigster Teil (31.12.2026)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gemergt:
+  - #2241 (Antigravity, Ränge 1, 2, 5, 12 der Wegdatei): E11 FA, E17 GP, E36 K5 und E13 OA §§1–2. Kein Punkt trägt nicht. Danach stehen B3–B5, B24–B41 nicht mehr auf ungelesenen E11-Teilen, B4–B5 und B15–B23 nicht mehr auf ungelesenen E17-Teilen, B1–B3 nicht mehr auf ungelesenen Teilen von OA.
+  - #2242 (Antigravity, Ränge 3, 7, 8, 10): LÜ (zweite Lesung), E51, E45, E53. Alle tragen mit Präzisierung. Der Volllauf `FULL=1` zu E51 lief nicht (Schätzung dort: etwa elf Kernstunden auf der Antigravity-Maschine).
+  - #2244 (Opus, Ränge 4, 9, 11): E49 und E47 tragen, E15 trägt mit Präzisierung. Der Volllauf ktype 1, 2 hat Rückgabecode 0 und keine Fundzeile.
+  - #2243 (Opus, `opus-f2-14-8-b-gleich-j`): Die Vermutung aus #2238 Teil 2 Punkt 2 trifft nicht zu. Im LÜ-Register fallen nur D₃ und bei u = 4 die D₂-Modelle mit verschiedenen Außenpunkten. DV §§6.2, 7.1–7.3 und DVR §§5.2–7 bleiben als Eingänge nötig. Kein Gegenmodell. Gescheiterter Ansatz unter `versuche/`. Nachlauf des Begleitchats: Rückgabecode 0, 921 s, alle Vergleiche identisch (`begleitchat-lauf-b-gleich-j.txt`).
+- `stand.yml`: Marken von `f2-m13-produktspann`, `f2-m13-paarzahl`, `f2-14-3-h6-u-null-rest`, `-nichtbinaer`, `-fall-zwei`, `-einbettung` auf gegengelesen gesetzt. `gelesen_von` ergänzt bei `a13-f2-abstieg`, `f2-14-3-h6-endrest`, `f2-14-8-luecke`. Neuer Eintrag `f2-14-8-b-gleich-j` (gerechnet). Vier Aufträge zurück.
+- Offen aus der Restliste:
+  - die Naht B23 (DV §§6.2, 7.1–7.3, DVR §3.1, §§5.2–7);
+  - der Volllauf zu E51;
+  - die Lesart Hopcroft–Kerr (E9, Lean-Paket J9).
+- Der übrige Markenabgleich nach #2232/#2233 steht weiter aus.
+- Neue Aufträge: `antigravity-gegenlesung-naht-b-dreiundzwanzig` und `opus-volllauf-u-null-rest`.
