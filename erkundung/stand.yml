@@ -460,6 +460,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: opus-lagebild-fuenfundsiebzig, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Lagebild für ⟨3,2,15⟩ über F₂: offene Zweige der unteren Seite, Übertrag vom Weg zur 70, Stand der Suche nach einem binären 74er", datei: "erkundung/auftrag-opus-lagebild-fuenfundsiebzig.md", status: abgelegt, seit: "2027-01-01" }
   - { id: astra-summenkern-vierzehn, an: Codex, modell: "GPT-6.2 Astra, Reasoning medium", gegenstand: "F₂: Grenze des Teilsatzes (κ₀ = m − 3, u = 2, höhere Punktrelationen) für das kleinste Gegenbeispiel bis 14", datei: "erkundung/moonshots/auftrag-astra-summenkern-vierzehn.md", status: abgelegt, seit: "2027-01-01" }
   - { id: opus-gegenlesung-a10-kegelschnitt, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "A₁₀: Gegenlesung von Dots Kegelschnitt-Bericht (RK, AK, F5-2, ZG)", datei: "erkundung/char2-allgemein/auftrag-opus-gegenlesung-a10-kegelschnitt.md", status: zurueck, seit: "2027-01-01" }
   - { id: opus-gegenlesung-astra-lean-kuerzung, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "F₂, 70: Gegenlesung von Astras Lean-Hebeln (binäres J9, H6-Träger, φ-Grade)", datei: "erkundung/moonshots/auftrag-opus-gegenlesung-astra-lean-kuerzung.md", status: zurueck, seit: "2027-01-01" }
