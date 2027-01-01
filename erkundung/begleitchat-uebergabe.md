@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1074.**, der nächste der **1075.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1075.**, der nächste der **1076.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -660,3 +660,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 01.01.2027 (LOG 1072): #2256 (V4/KL tragen) und #2257 (Astra Lean-Hebel) gemergt; Dot VK (⟨3,3,13⟩) abgelegt; Auftrag opus-gegenlesung-astra-lean-kuerzung (J9 binär würde R1 ersetzen).
 - 01.01.2027 (LOG 1073): Kegelschnitt-Bericht von Dot vollständig ersetzt (r = 2 bei Fünferbögen fällt, Satz ZG). Gegenlesung offen, mit nächster A₁₀-Lieferung bündeln.
 - 01.01.2027 (LOG 1074): Auftrag opus-gegenlesung-a10-kegelschnitt (Dot vorerst anderweitig beschäftigt).
+- 01.01.2027 (LOG 1075): #2260 (R1 entfällt über J9 binär) und #2262 (Kegelschnitt trägt) gemergt. Die 70 steht auf gegengelesenen Eingängen, ohne Lean; Sammeleintrag f2-3214-siebzig-weg. Auftrag astra-summenkern-vierzehn.
