@@ -13055,3 +13055,14 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - #2264 gemergt (Auftrag `opus-lagebild-fuenfundsiebzig`).
 - **Neuer Auftrag:** `opus-projektion-lifts` (`erkundung/a10-a12/auftrag-opus-projektion-lifts.md`). Er soll die Vorbehalte V1 und V2 aus `opus-gegenlesung-m12-ohne-e11.md` ausräumen, auf denen die Eingänge E5 (60) und E6 (65) der Wegdatei stehen: unabhängiger Nachbau von `projection.cpp` und `trio.cpp`, Gegenlesung des Absatzes (11,21), u = 1, ℓ₀ = 1 in Hebel §3.
 - Hinweis für den F₂-Eintrag: Mit den Werten über F₂ sind die Ränge bei m = 13 und 14 (und bei m = 15, sobald F₂ entschieden ist) über jedem Körper bestimmt, weil die Werte über Körpern mit mindestens drei Elementen bereits feststehen (B-043).
+
+## Begleitchat, tausendachtundsiebzigster Teil (01.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- #2266 gemergt (Auftrag `opus-projektion-lifts`).
+- Gemergt:
+  - **#2265** (Opus, `opus-lagebild-fuenfundsiebzig`): Lagebild für m = 15. Offen auf der unteren Seite sind 15.3 bei θ = 1 (273 ausgerichtete und 484 verdrehte Paletten), 15.3 bei θ ≥ 2 (kein Bericht) und 34 der 51 Zeilen von {15.9, 15.10}. Auf der oberen Seite nennt das Lagebild 9 offene Fenster statt 13; der Widerspruch ist dort vermerkt und hier nicht aufgelöst.
+  - **#2267** (Astra, `astra-summenkern-vierzehn`): Die zusätzliche Richtung im Summenkern entfällt bei κ₀ = m − 3 mit Inaktivrelation; u = 2 fällt bei allen κ₀. Offen bleibt κ₀ = m − 3 ohne Inaktivrelation bei u = 0, 1. Vom Begleitchat nachgelaufen, gleich (`begleitchat-lauf-astra-summenkern-vierzehn.txt`; `run.sh` braucht den Skriptordner im Pfad). Nicht gegengelesen; die Gegenlesung wird mit dem Folgeauftrag gebündelt.
+- `stand.yml`: neuer Eintrag `f2-astra-summenkern-vierzehn` (gerechnet); zwei Aufträge zurück.
+- **Neuer Auftrag:** `astra-gegenbeispiel-fuenfzehn` (`erkundung/moonshots/auftrag-astra-gegenbeispiel-fuenfzehn.md`), Empfehlung Nr. 1 des Lagebilds.
