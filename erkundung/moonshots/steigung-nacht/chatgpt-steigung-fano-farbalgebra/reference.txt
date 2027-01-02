@@ -1,0 +1,40 @@
+
+-- line_tables --
+independent triple span ranks {0: 7, 8: 77}
+bilinear annihilator dimensions {4: 7, 1: 21}
+
+-- colour_rigidity --
+genuine79 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 5 0 1 1 0 1 1 0 4
+genuine86 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 5 1 14 16 0 2 1 1 3
+nonminimal121 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 0 0 0 0 0 0 0 0 0
+mixed aligned test 0 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 12 0 0 0 0 0 0 0 12
+mixed aligned test 1 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 12 0 0 0 0 0 0 0 12
+mixed aligned test 2 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 12 0 0 0 0 0 0 0 12
+mixed aligned test 3 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 12 0 0 0 0 0 0 0 12
+point-direct countermodel H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 2 2 2 0 2 2 0 2 0
+large colour-overlap 0 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 5 5 59 65 0 5 0 5 0
+large colour-overlap 1 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 5 5 60 61 0 5 0 5 0
+large colour-overlap 2 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 5 5 59 60 0 5 0 5 0
+large colour-overlap 3 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 5 5 59 63 0 5 0 5 0
+large colour-overlap 4 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 5 5 60 65 0 5 0 5 0
+large colour-overlap 5 H,common,Delta,point defects,common defect,error,closure,common killed,eigen quotient 5 5 60 62 0 5 0 5 0
+
+-- hilbert_transpose --
+actual79 transpose m,generators,deg1,deg2 16 3 17 15
+transpose exterior degree3 0
+nonminimal121 transpose m,generators,deg1,deg2 16 3 0 0
+transpose exterior degree3 0
+duplicate81 transpose m,generators,deg1,deg2 16 3 17 15
+transpose exterior degree3 0
+gadget86 transpose m,generators,deg1,deg2 16 3 16 15
+transpose exterior degree3 0
+span 54 target rank 18 liftable 18
+Brent algorithm 6 46
+exotic46 transpose m,generators,deg1,deg2 6 3 6 1
+transpose exterior degree3 0
+
+-- local_transporter --
+actual79 localized extra transporter dimensions, extra normal rows [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0)]
+gadget86 localized extra transporter dimensions, extra normal rows [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0)]
+nonminimal121 localized extra transporter dimensions, extra normal rows [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0)]
+cancel pair counter localized extra transporter dimensions, extra normal rows [(0, 0), (0, 0), (0, 0), (2, 2), (0, 0), (0, 0), (0, 0)]

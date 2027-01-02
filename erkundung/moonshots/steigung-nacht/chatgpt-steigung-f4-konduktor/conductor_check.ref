@@ -1,0 +1,11 @@
+42 labels: C dim 4, P dim 8, N*C=M dim 9; exactly 3 alternating relations
+counterprobe single-label 1 1 1 1 normal slack necessary
+counterprobe whole normal group 1 2 2 4 mixed deficit necessary
+binary multichannel random tests 2000
+actual Brent new conductor m,r,n,rho,K,u,L,M,t,eta,D,g,d,e,q 16 79 5 0 0 0 0 0 0 0 0 0 0 2 0
+normal conductor actual t,v,c,delta 0 0 0 0
+actual Brent new conductor m,r,n,rho,K,u,L,M,t,eta,D,g,d,e,q 16 121 3 1 3 1 3 6 0 0 57 34 25 67 0
+normal conductor actual t,v,c,delta 0 0 0 0
+corrupt Brent rejected
+actual Brent new conductor m,r,n,rho,K,u,L,M,t,eta,D,g,d,e,q 16 81 5 0 0 2 2 2 2 2 2 2 0 6 0
+normal conductor actual t,v,c,delta 2 2 2 28

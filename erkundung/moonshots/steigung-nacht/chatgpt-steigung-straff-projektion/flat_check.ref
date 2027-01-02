@@ -1,0 +1,13 @@
+flatten m,r,Omega,eps,uB,vB,epsilon-left 16 79 17 0 2 6 0
+square and linear Omega mismatch ranks 0 0 Y mismatch ranks 0 0 sigma1 0 square-lift dim 2
+exact square-lift mixed dim 2 moment rank 0 independent True
+flatten m,r,Omega,eps,uB,vB,epsilon-left 16 121 33 58 9 24 55
+square and linear Omega mismatch ranks 9 9 Y mismatch ranks 9 9 sigma1 33 square-lift dim 0
+exact square-lift mixed dim 0 moment rank 0 independent True
+flatten m,r,Omega,eps,uB,vB,epsilon-left 16 81 19 4 4 8 0
+square and linear Omega mismatch ranks 2 2 Y mismatch ranks 0 0 sigma1 2 square-lift dim 2
+exact square-lift mixed dim 2 moment rank 0 independent False
+flatten m,r,Omega,eps,uB,vB,epsilon-left 16 86 24 14 6 13 9
+square and linear Omega mismatch ranks 5 5 Y mismatch ranks 3 3 sigma1 8 square-lift dim 1
+exact square-lift mixed dim 1 moment rank 0 independent False
+corrupt Brent rejected

@@ -1,0 +1,51 @@
+
+-- projectors --
+cycles 8
+all 28 pairs of cycles: six rows rank 5, one rank 3; all row spans annihilate 1+delta_P
+first pair [[(1, 2, 4), (1, 4, 6), (1, 6, 2)], [(1, 2, 5), (1, 4, 7), (1, 6, 3)]]
+negative: one cycle has row rank 3 at all seven points
+
+-- seed --
+pair seed rank 15 quotient minima [0, 3, 6, 8, 11, 14, 15]
+pair annihilator: all seven nonzero matrices rank 3
+trace seed rank 11 quotient minima [0, 2, 4, 6, 8, 10, 11]
+negative: full six-coefficient trace seed violates 2j
+
+-- residual --
+local ranks [7, 7, 7, 7, 7, 7, 7] global span 15
+normal conductor dim 0 slot span rank 0
+negative: local line-integrability alone, abstract 15D coefficient space has full 45D normal span
+7 missing-point K4 configurations; every 3-rainbow assignment is 4-rainbow, six total per point; line-sum kernel = linear
+
+-- class_model --
+local ranks [7, 7, 7, 7, 7, 7, 7] global span 15
+normal conductor dim 0 slot span rank 0
+negative: local line-integrability alone, abstract 15D coefficient space has full 45D normal span
+7 missing-point K4 configurations; every 3-rainbow assignment is 4-rainbow, six total per point; line-sum kernel = linear
+universal class ranks 66 69 diff 3
+
+-- actual --
+Brent m,r,Omega,U_B,Lambda,T,24 moment kernel bounds 16 79 17 2 2 0 2 2
+Brent m,r,Omega,U_B,Lambda,T,24 moment kernel bounds 16 121 33 9 0 9 0 0
+negative: corrupted Brent rejected
+
+-- construct_pilot --
+local ranks [7, 7, 7, 7, 7, 7, 7] global span 15
+normal conductor dim 0 slot span rank 0
+negative: local line-integrability alone, abstract 15D coefficient space has full 45D normal span
+7 missing-point K4 configurations; every 3-rainbow assignment is 4-rainbow, six total per point; line-sum kernel = linear
+universal class ranks 66 69 diff 3
+heuristic recorded witness 7 class rank 18 target 24
+heuristic recorded witness 8 class rank 21 target 27
+heuristic recorded witness 9 class rank 24 target 30
+heuristic recorded witness 10 class rank 27 target 33
+
+-- diag_input --
+F4 diagonal input reproduced; ranks 6 5
+6 0
+7 0
+8 0
+9 126
+10 59703
+11 1534494
+min 9 mask 124228949

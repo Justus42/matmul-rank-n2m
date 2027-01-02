@@ -1,0 +1,18 @@
+triples among 14 scalar relation candidates Counter({(28, 13): 224, (27, 13): 84, (29, 13): 56})
+canonical flats 6437 Counter({6: 2212, 5: 1967, 4: 1001, 7: 786, 3: 364, 2: 91, 1: 14, 0: 1, 8: 1})
+by ranks Counter({(5, 5, 5): 1820, (6, 6, 6): 1386, (4, 4, 4): 987, (6, 6, 5): 742, (7, 7, 6): 616, (3, 3, 3): 364, (5, 5, 4): 140, (2, 2, 2): 91, (6, 7, 6): 84, (7, 8, 6): 84, (7, 7, 5): 56, (7, 6, 6): 16, (1, 1, 1): 14, (7, 9, 6): 14, (4, 4, 3): 14, (5, 5, 6): 7, (0, 0, 0): 1, (8, 9, 6): 1})
+through exceptional hyperplane 0 {'pairs': 136082, 'arithmetic & scalar pair': 121464, 'P rank <=13': 1008}
+through exceptional hyperplane 1 {'pairs': 260166, 'arithmetic & scalar pair': 242928, 'P rank <=13': 2016}
+through exceptional hyperplane 2 {'pairs': 376400, 'arithmetic & scalar pair': 355462, 'P rank <=13': 2856}
+through exceptional hyperplane 3 {'pairs': 480636, 'arithmetic & scalar pair': 467996, 'P rank <=13': 3696}
+through exceptional hyperplane 4 {'pairs': 577022, 'arithmetic & scalar pair': 571600, 'P rank <=13': 4368}
+through exceptional hyperplane 5 {'pairs': 661410, 'arithmetic & scalar pair': 675204, 'P rank <=13': 5040}
+through exceptional hyperplane 6 {'pairs': 737948, 'arithmetic & scalar pair': 769878, 'P rank <=13': 5544}
+through exceptional hyperplane 7 {'pairs': 804562, 'arithmetic & scalar pair': 860087, 'P rank <=13': 5964}
+through exceptional hyperplane 8 {'pairs': 861252, 'arithmetic & scalar pair': 945831, 'P rank <=13': 6300}
+through exceptional hyperplane 9 {'pairs': 908018, 'arithmetic & scalar pair': 1027110, 'P rank <=13': 6552}
+through exceptional hyperplane 10 {'pairs': 942786, 'arithmetic & scalar pair': 1108389, 'P rank <=13': 6804}
+through exceptional hyperplane 11 {'pairs': 967630, 'arithmetic & scalar pair': 1185203, 'P rank <=13': 6972}
+through exceptional hyperplane 12 {'pairs': 982550, 'arithmetic & scalar pair': 1257552, 'P rank <=13': 7056}
+through exceptional hyperplane 13 {'pairs': 987546, 'arithmetic & scalar pair': 1325436, 'P rank <=13': 7056}
+final {'pairs': 987546, 'arithmetic & scalar pair': 1325436, 'P rank <=13': 7056} witness None

@@ -1,0 +1,13 @@
+actual m,r,Omega,s,uB,sigma1,class-four-rank 16 79 17 2 2 0 8
+dual kernel full-relation dimension 2
+common H n,nc,cross-rank,defect bound 5 5 0 0
+actual m,r,Omega,s,uB,sigma1,class-four-rank 16 121 33 0 9 33 32
+dual kernel full-relation dimension 0
+common H n,nc,cross-rank,defect bound 3 0 0 27
+corrupt Brent rejected
+actual m,r,Omega,s,uB,sigma1,class-four-rank 16 81 19 2 4 2 10
+dual kernel full-relation dimension 4
+common H n,nc,cross-rank,defect bound 5 5 0 6
+actual m,r,Omega,s,uB,sigma1,class-four-rank 16 86 24 1 6 8 14
+dual kernel full-relation dimension 3
+common H n,nc,cross-rank,defect bound 5 5 3 15

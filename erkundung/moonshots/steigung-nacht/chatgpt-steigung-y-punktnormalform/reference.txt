@@ -1,0 +1,54 @@
+
+-- y_structure --
+actual79 g,d,q,dOm,δYh 0 0 0 0 0 local deficit 0 sig3,xi 0 0 Yslack 0 independent True L deficit (measured) 0 Wresidue [0, 0, 0] E dims [11, 11, 9]
+  exact point modes: pairs 31 triples 0 zero terms 0 width 31 Y indices1,2 31 0
+gadget86 g,d,q,dOm,δYh 6 1 0 1 0 local deficit 0 sig3,xi 8 12 Yslack 0 independent False L deficit (measured) 0 Wresidue [4, 4, 5] E dims [11, 11, 9]
+nonminimal121 g,d,q,dOm,δYh 34 25 0 23 2 local deficit 2 sig3,xi 49 34 Yslack 60 independent True L deficit (measured) 2 Wresidue [10, 34, 24] E dims [0, 0, 14]
+span 54 target rank 18 liftable 18
+Brent algorithm 6 46
+exotic46 g,d,q,dOm,δYh 16 6 0 6 0 local deficit 0 sig3,xi 22 16 Yslack 22 independent True L deficit (measured) 0 Wresidue [8, 8, 6] E dims [0, 0, 6]
+counter77 g,d,q,dOm,δYh 38 9 0 9 0 local deficit 0 sig3,xi 48 47 Yslack 28 independent True L deficit (measured) 0 Wresidue [23, 24, 18] E dims [0, 0, 6]
+q_example g,d,q,dOm,δYh 1 3 1 1 2 local deficit 6 sig3,xi 4 1 Yslack 14 independent False L deficit (measured) 3 Wresidue [2, 3, 3] E dims [9, 9, 7]
+
+-- inner_degree --
+actual79 I 0 theta 0 xi 0 eps 0
+ l1 0 U 0 sig3 0 sigma1 0 I-lower 0
+gadget86 I 1 theta 7 xi 12 eps 14
+ l1 0 U 7 sig3 8 sigma1 8 I-lower -25
+nonminimal121 I 0 theta 9 xi 34 eps 58
+ l1 9 U 1 sig3 49 sigma1 33 I-lower -116
+span 54 target rank 18 liftable 18
+Brent algorithm 6 46
+exotic46 I 0 theta 0 xi 16 eps 22
+ l1 0 U 0 sig3 22 sigma1 6 I-lower -54
+counter77 I 9 theta 18 xi 47 eps 66
+ l1 0 U 19 sig3 48 sigma1 37 I-lower -123
+index2 I 2 theta 6 xi 1 eps 12
+ l1 4 U 3 sig3 10 sigma1 13 I-lower -9
+q_example I 0 theta 1 xi 1 eps 4
+ l1 0 U 1 sig3 4 sigma1 3 I-lower -5
+
+-- outdegree --
+actual79 r,m,O 79 16 17 Wpoly [0, 31, 62, 93, 124] Ypoly [0, 31, 62, 93, 124] indices [0, 31, 31, 31, 31] Yinc [0, 31, 31, 31, 31]
+gadget86 r,m,O 86 16 24 Wpoly [0, 31, 62, 93, 124] Ypoly [0, 31, 62, 93, 124] indices [0, 31, 31, 31, 31] Yinc [0, 31, 31, 31, 31]
+nonminimal121 r,m,O 121 16 33 Wpoly [0, 14, 28, 42, 56] Ypoly [0, 14, 28, 42, 56] indices [0, 14, 14, 14, 14] Yinc [0, 14, 14, 14, 14]
+span 54 target rank 18 liftable 18
+Brent algorithm 6 46
+exotic46 r,m,O 46 6 12 Wpoly [0, 6, 12, 18, 24] Ypoly [0, 6, 12, 18, 24] indices [0, 6, 6, 6, 6] Yinc [0, 6, 6, 6, 6]
+counter77 r,m,O 77 8 37 Wpoly [0, 6, 12, 18, 24] Ypoly [0, 6, 12, 18, 24] indices [0, 6, 6, 6, 6] Yinc [0, 6, 6, 6, 6]
+q_example r,m,O 81 16 19 Wpoly [0, 25, 54, 83, 112] Ypoly [0, 23, 51, 79, 107] indices [0, 25, 29, 29, 29] Yinc [0, 23, 28, 28, 28]
+
+-- local_modes --
+local scalar triple q=3,s=1,e=1, D_c=1,1,1, direct right dim3, target coeff dim1, colour coupling1
+
+-- singer_universal --
+colored universal dim 64 path 105 class rank 42
+Rrank 231 D+R 1386 class survive 293 expected 294
+class relation dim 127 raw frame constraints 126
+frame zero dims before/after Counter({3: 42}) Counter({4: 42})
+0 rankClass 252 zeroDims Counter({4: 42}) totzero []
+saturated physical width 345 D 587 X_P [84, 84, 84, 84, 84, 84, 84] Tn [36, 36, 36, 36, 36, 36, 36] class span 252 target 448
+Singer error rank 26 of 27 distribution [(26, 1), (27, 47)]
+
+-- glue3 --
+glue3 30000 tests 2738 valid [(30, 1166), (31, 42)] best (30, (27, 51, 27, 27, 3, 30), [(1, (2, 4, 6), 1), (1, (2, 4, 6), 2), (1, (2, 6, 4), 2), (2, (1, 4, 5), 1), (2, (1, 4, 5), 2), (2, (1, 4, 5), 4), (2, (1, 5, 4), 1), (2, (5, 4, 1), 4), (3, (3, 4, 7), 1), (3, (3, 4, 7), 2), (3, (3, 4, 7), 4), (3, (3, 7, 4), 1), (3, (3, 7, 4), 2), (4, (1, 2, 3), 4), (4, (3, 2, 1), 4), (5, (2, 5, 7), 1), (5, (2, 7, 5), 1), (5, (2, 7, 5), 2), (5, (5, 2, 7), 4), (6, (1, 6, 7), 2), (6, (1, 6, 7), 4), (6, (1, 7, 6), 1), (6, (1, 7, 6), 2), (7, (3, 5, 6), 1), (7, (3, 6, 5), 2), (7, (3, 6, 5), 4), (7, (5, 6, 3), 4)])

@@ -1,0 +1,5 @@
+triples among 14 scalar relation candidates Counter({(28, 13): 224, (27, 13): 84, (29, 13): 56})
+all 14 compatibility global rank 16 global common 15
+classes [[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13]]
+all pair distinct? True
+nonconstant section verified, distinct 14 max density 13/9
