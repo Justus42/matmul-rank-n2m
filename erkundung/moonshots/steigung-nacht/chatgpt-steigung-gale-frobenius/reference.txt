@@ -1,0 +1,57 @@
+
+-- gale_tail --
+actual79 Gale quotient Hilbert [18, 20, 20, 20, 20, 20] L,common,σO,δcol overlap,ξ 20 0 0 0 0
+gadget86 Gale quotient Hilbert [32, 40, 45, 49, 52, 54] L,common,σO,δcol overlap,ξ 39 0 8 14 12
+nonminimal121 Gale quotient Hilbert [50, 52, 45, 48, 51, 54] L,common,σO,δcol overlap,ξ 40 0 33 8 34
+span 54 target rank 18 liftable 18
+Brent algorithm 6 46
+exotic46 Gale quotient Hilbert [18, 24, 30, 36, 42, 48] L,common,σO,δcol overlap,ξ 24 0 6 10 16
+counter77 Gale quotient Hilbert [66, 87, 100, 112, 128, 145] L,common,σO,δcol overlap,ξ 59 4 37 32 47
+direct sum 79+79 Gale quotient Hilbert [36, 40, 40, 40, 40, 40] L,common,σO,δcol overlap,ξ 40 0 0 0 0
+
+-- gale_formula --
+actual79 Ec [0, 0, 0] UB,lambda,lin syz surplus 2 2 0
+gadget86 Ec [1, 1, 1] UB,lambda,lin syz surplus 6 3 0
+nonminimal121 Ec [0, 24, 24] UB,lambda,lin syz surplus 9 0 0
+span 54 target rank 18 liftable 18
+Brent algorithm 6 46
+exotic46 Ec [0, 0, 0] UB,lambda,lin syz surplus 0 0 0
+actual79 o,κ,e,δ,a,ξ,θ,σO,σ1,τ,g2,h1,h2,L 17 1 2 0 0 0 0 0 0 0 2 20 20 20
+gadget86 o,κ,e,δ,a,ξ,θ,σO,σ1,τ,g2,h1,h2,L 24 0 5 1 0 12 6 8 8 6 2 40 45 39
+nonminimal121 o,κ,e,δ,a,ξ,θ,σO,σ1,τ,g2,h1,h2,L 33 -16 48 12 0 34 9 33 33 5 7 52 45 40
+span 54 target rank 18 liftable 18
+Brent algorithm 6 46
+exotic46 o,κ,e,δ,a,ξ,θ,σO,σ1,τ,g2,h1,h2,L 12 0 0 0 0 16 0 6 6 6 0 24 30 24
+counter77 o,κ,e,δ,a,ξ,θ,σO,σ1,τ,g2,h1,h2,L 37 -8 24 28 4 47 18 37 37 37 0 87 100 59
+
+-- moving_pencil10 --
+actual79 r,m,common 79 16 17 moving dims [0, 0, 0, 0, 0, 0] minimal index counts [0, 0, 0, 0, 0, 0]
+gadget86 r,m,common 86 16 16 moving dims [0, 0, 0, 0, 0, 0] minimal index counts [0, 0, 0, 0, 0, 0]
+nonminimal121 r,m,common 121 16 0 moving dims [0, 9, 18, 27, 36, 45] minimal index counts [0, 9, 0, 0, 0, 0]
+cancel pair 0 r,m,common 81 16 15 moving dims [0, 1, 2, 3, 4, 5] minimal index counts [0, 1, 0, 0, 0, 0]
+cancel pair 1 r,m,common 81 16 14 moving dims [0, 2, 4, 6, 8, 10] minimal index counts [0, 2, 0, 0, 0, 0]
+cancel pair 2 r,m,common 81 16 15 moving dims [0, 1, 2, 3, 4, 5] minimal index counts [0, 1, 0, 0, 0, 0]
+cancel pair 3 r,m,common 81 16 14 moving dims [0, 2, 4, 6, 8, 10] minimal index counts [0, 2, 0, 0, 0, 0]
+cancel pair 4 r,m,common 81 16 15 moving dims [0, 1, 2, 3, 4, 5] minimal index counts [0, 1, 0, 0, 0, 0]
+span 54 target rank 18 liftable 18
+Brent algorithm 6 46
+exotic46 r,m,common 46 6 6 moving dims [0, 0, 0, 0, 0, 0] minimal index counts [0, 0, 0, 0, 0, 0]
+moving index2 counter r,m,common 87 16 8 moving dims [0, 4, 9, 14, 19, 24] minimal index counts [0, 4, 1, 0, 0, 0]
+
+-- twist --
+actual79 Htw,Hcommon,twist,rowrank,normal twist rank 5 5 0 15 0
+gadget86 Htw,Hcommon,twist,rowrank,normal twist rank 5 5 0 15 0
+nonminimal121 Htw,Hcommon,twist,rowrank,normal twist rank 0 0 0 0 0
+cancel pair 0 Htw,Hcommon,twist,rowrank,normal twist rank 1 1 0 3 0
+cancel pair 1 Htw,Hcommon,twist,rowrank,normal twist rank 2 1 1 6 1
+cancel pair 2 Htw,Hcommon,twist,rowrank,normal twist rank 2 2 0 6 0
+cancel pair 3 Htw,Hcommon,twist,rowrank,normal twist rank 2 1 1 6 1
+cancel pair 4 Htw,Hcommon,twist,rowrank,normal twist rank 2 2 0 6 0
+cancel pair 5 Htw,Hcommon,twist,rowrank,normal twist rank 1 1 0 3 0
+span 54 target rank 18 liftable 18
+Brent algorithm 6 46
+exotic46 Htw,Hcommon,twist,rowrank,normal twist rank 0 0 0 0 0
+actual77 twist row defect Htw,Hcommon,twist,rowrank,normal twist rank 3 0 3 8 9
+
+-- twist_rebuild --
+reconstructed77 Htw,Hcommon,twist,rowrank,normal twist rank 3 0 3 8 9

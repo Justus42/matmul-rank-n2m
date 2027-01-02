@@ -1,0 +1,13 @@
+F4 all 42 labels: quad,mixed,total 6 9 15
+7 normal groups: each 6 orientations, quad/mixed rank 2/2; mixed quotient sum 0
+Fano 2D complete 78125 slack range 0 12
+Fano random 1 1000 normal product checks {'equal': 3, 'strict': 37}
+Fano random 3 1000 normal product checks {'strict': 40}
+Fano random 4 1000 normal product checks {'strict': 40}
+Fano random 5 1000 normal product checks {'strict': 40}
+sharp normal product model t,d,c,v,Qnorm (1, 7, 1, 3, 12)
+sharp normal product model t,d,c,v,Qnorm (1, 6, 0, 3, 12)
+counterprobe local lifting (3, 7, 0, 7) local/global 4 3
+actual Brent binary-79 m,r,n,rho,K,u,L,M,t,eta,D,g,d,e,q 16 79 5 0 0 0 0 0 0 0 0 0 0 2 0
+actual Brent single relation (not minimal) m,r,n,rho,K,u,L,M,t,eta,D,g,d,e,q 16 121 3 1 3 1 3 6 0 0 57 34 25 67 0
+corrupted Brent rejected

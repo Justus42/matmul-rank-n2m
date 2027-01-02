@@ -1,0 +1,45 @@
+
+-- hilbert_general2 --
+local/nonlocal residual, coefficient rank, residual syzygies 1 0 1 0
+actual79 m,r,Omega,kappa,n,e,z,d,a 16 79 17 1 5 2 1 1 0 Hilbert 16 17 5 0
+local/nonlocal residual, coefficient rank, residual syzygies 48 0 16 48
+nonminimal121 m,r,Omega,kappa,n,e,z,d,a 16 121 33 -16 0 48 16 48 0 Hilbert 16 0 0 0
+local/nonlocal residual, coefficient rank, residual syzygies 1 0 1 0
+duplicate81 m,r,Omega,kappa,n,e,z,d,a 16 81 19 1 5 2 1 1 0 Hilbert 16 17 5 0
+local/nonlocal residual, coefficient rank, residual syzygies 2 0 1 1
+gadget86 m,r,Omega,kappa,n,e,z,d,a 16 86 24 0 5 5 1 2 1 Hilbert 16 16 5 0
+local/nonlocal residual, coefficient rank, residual syzygies 2 0 2 0
+direct sum two79 m,r,Omega,kappa,n,e,z,d,a 32 158 34 2 10 4 2 2 0 Hilbert 32 34 10 0
+
+-- hilbert_transpose --
+actual79 transpose m,generators,deg1,deg2 16 3 17 15
+transpose exterior degree3 0
+nonminimal121 transpose m,generators,deg1,deg2 16 3 0 0
+transpose exterior degree3 0
+duplicate81 transpose m,generators,deg1,deg2 16 3 17 15
+transpose exterior degree3 0
+gadget86 transpose m,generators,deg1,deg2 16 3 16 15
+transpose exterior degree3 0
+
+-- syzygy_bridge --
+relation 9 syzygy direct N [False, False, False] class nonzero True
+relation 9 syzygy direct N [False, False, False] class nonzero True
+syzygy dim 2 full Lambda classes 2 intersection mod D 1
+0 universal spin solvable? False
+1 universal spin solvable? False
+2 universal spin solvable? False
+universal class multiplier syzygy code dim 0 support 0
+universal general representatives dim 60
+general representatives mod endpoint/point cancellations dim 0
+
+-- normal_transform --
+general color-transform full solution dim 10 T dimension 7
+nonparallel transformation rank 6
+actual Omega, Lambda, rank of normal base, transform quotient rank 17 2 17 0 max single 0
+
+-- equality_probe --
+local ranks [7, 7, 7, 7, 7, 7, 7] global span 15
+normal conductor dim 0 slot span rank 0
+universal class ranks 66 69 diff 3
+seven exceptional theta planes: dimension2 each, pairwise disjoint; theta kernel v parallel P
+formal normal relations: theta sum lies in diagonal 3-space and is linearly equivalent to summed residual class

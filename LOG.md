@@ -13084,3 +13084,14 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - Ein mitgeliefertes ZIP zur Stärke 5 (Flock-Transport) gehört nicht zu diesem Repo und ist nicht abgelegt.
 - `stand.yml`: neue Einträge `f2-steigung-singer-rangzertifikat`, `f2-steigung-projektor-zweifarben`, `f2-steigung-farbnullraum`, `steigung-palettenstabilitaet`, `f2-m15-astra-register` (alle gerechnet); `f2-m13-gesamt` gegengelesen; zwei Aufträge zurück.
 - **Neuer Auftrag:** `opus-gegenlesung-astra-fuenfzehn` (gebündelt: summenkern-vierzehn und gegenbeispiel-fuenfzehn).
+
+## Begleitchat, tausendachtzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- #2273 gemergt.
+- **Dot, Nachtangriffe I–VI und VIII–XIII** nachgereicht und unter `erkundung/moonshots/steigung-nacht/` abgelegt; damit liegen alle 15 Berichte mit Prüfern im Repo. Alle zwölf neuen Prüfer vom Begleitchat nachgelaufen, gleich (`begleitchat-lauf-steigung-nacht-zwei.txt`); Ganzzahlidentitäten von I und III nachgerechnet. Die Kopfzeile „Außerhalb der Stufen, ungeprüft, kein Status.“ hat der Begleitchat ergänzt.
+  - Zahlen: I 9163·R ≥ 44811·m, III 110693·R ≥ 541341·m, beide durch VII überholt.
+  - Strukturaussagen (ohne neue unbedingte Zahl): u. a. Hilbertmodul (VIII), Fano-Farbalgebra mit Korollar D0 (IX), Gale-Frobenius (X), Spur-null-Fluss (XI).
+- `stand.yml`: neue Einträge `f2-steigung-f4-fano`, `f2-steigung-f4-konduktor`, `f2-steigung-nacht-struktur` (gerechnet); Hinweise an `f2-steigung-singer-rangzertifikat` und `f2-steigung-projektor-zweifarben` nachgezogen.
+- **Neuer Auftrag:** `antigravity-gegenlesung-steigung-struktur` (VIII–XI, XIV, XV, Methodenpilot). Die Zahlenkette I, III, VII ist nicht Gegenstand.

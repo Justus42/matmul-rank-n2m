@@ -1,0 +1,7 @@
+valid pair [31, 17, 56] [55, 42, 56] ranks 5 3
+valid pair [3, 9, 21] [45, 30, 17] ranks 5 3
+valid pair [41, 56, 34] [57, 24, 31] ranks 5 3
+valid pair [34, 57, 27] [51, 22, 46] ranks 5 3
+valid pair [47, 63, 38] [30, 5, 28] ranks 5 3
+five-pair union phase ranks 9 13 mixed and conjugate quad intersections 5 5 total 10
+dependent pair rejected

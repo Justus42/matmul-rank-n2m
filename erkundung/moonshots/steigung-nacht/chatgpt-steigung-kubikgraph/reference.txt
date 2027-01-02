@@ -1,0 +1,43 @@
+
+-- graph --
+actual79 v,theta,sigma3,rankSumV_c 31 0 0 31 G indices1,2,3 [31, 0, 0] tauN,UB 0 2
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+generic-q v,theta,sigma3,rankSumV_c 50 34 24 44 G indices1,2,3 [22, 22, 6] tauN,UB 2 18
+q_degree3_seed13.json width 60 rank length 417 Omega seed 87 patterns 15
+degree3 v,theta,sigma3,rankSumV_c 237 82 62 227 G indices1,2,3 [165, 62, 10] tauN,UB 4 12
+
+-- q_models --
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+polynomial dims [0, 78, 156, 234, 312, 390, 468] Y-only [0, 78, 156, 234, 312, 390, 468] difference [0, 0, 0, 0, 0, 0, 0]
+nonzero F4 q witness checked
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+polynomial dims [0, 22, 44, 66, 88, 110, 132] Y-only [0, 21, 42, 63, 84, 105, 126] difference [0, 1, 2, 3, 4, 5, 6]
+nonzero F4 q witness checked
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+polynomial dims [0, 60, 121, 182, 243, 304, 365] Y-only [0, 60, 120, 180, 240, 300, 360] difference [0, 0, 1, 2, 3, 4, 5]
+nonzero F4 q witness checked
+q_degree3_seed13.json width 60 rank length 417 Omega seed 87 patterns 15
+polynomial dims [0, 165, 330, 496, 662, 828, 994] Y-only [0, 165, 330, 495, 660, 825, 990] difference [0, 0, 0, 1, 2, 3, 4]
+nonzero F4 q witness checked
+q_degree4_seed13.json width 102 rank length 696 Omega seed 120 patterns 18
+polynomial dims [0, 288, 576, 864, 1153, 1442, 1731] Y-only [0, 288, 576, 864, 1152, 1440, 1728] difference [0, 0, 0, 0, 1, 2, 3]
+nonzero F4 q witness checked
+
+-- q_pair --
+actual79 qF4 0 pair span/intersection 0 0 Y defect eY,hY 0 0 tauN 0 UB 2
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_seed13.json qF4 1 pair span/intersection 2 0 Y defect eY,hY 0 0 tauN 2 UB 6
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_generic_seed13.json qF4 1 pair span/intersection 2 0 Y defect eY,hY 0 0 tauN 2 UB 18
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+q_degree2_seed13.json qF4 1 pair span/intersection 2 0 Y defect eY,hY 0 0 tauN 3 UB 30
+q_degree3_seed13.json width 60 rank length 417 Omega seed 87 patterns 15
+q_degree3_seed13.json qF4 1 pair span/intersection 2 0 Y defect eY,hY 0 0 tauN 4 UB 12
+
+-- residue_probe --
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+F8 rank W 78 Y-only 78 generic q=0; F4 W 79 h_F4 31 h_generic 32 residues [32, 32, 5]
+
+-- merge --
+groups 30 ranks Counter({2: 10, 1: 7, 4: 6, 3: 4, 5: 2, 6: 1}) inter Counter({(0, 0): 435}) templates 0
+first []
