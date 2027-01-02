@@ -62,17 +62,18 @@ def orbits(filename):
     assert not remaining
 
 
-if len(argv) == 2:
-    orbits(argv[1])
-else:
-    groups = {}
-    for p, q in product(range(8), repeat=2):
-        if not (p | q):
-            continue
-        for v in range(1, 256):
-            B = reduce_rows(equations(p, q, v))
-            if not B or not p & 1:
-                word = sum(v << (8*k) for k in range(6) if (p | (q << 3)) >> k & 1)
-                groups.setdefault(B, []).append(word)
-    for B, words in groups.items():
-        print(len(B), *(x for b in B for x in b), len(words), *words)
+if __name__ == "__main__":
+    if len(argv) == 2:
+        orbits(argv[1])
+    else:
+        groups = {}
+        for p, q in product(range(8), repeat=2):
+            if not (p | q):
+                continue
+            for v in range(1, 256):
+                B = reduce_rows(equations(p, q, v))
+                if not B or not p & 1:
+                    word = sum(v << (8*k) for k in range(6) if (p | (q << 3)) >> k & 1)
+                    groups.setdefault(B, []).append(word)
+        for B, words in groups.items():
+            print(len(B), *(x for b in B for x in b), len(words), *words)

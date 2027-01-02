@@ -63,12 +63,13 @@ def check(F, fixed):
     return len(B), len(T), k, h, min(len(T)-2, (k+1)//3)
 
 
-open_ids = '0.1 0.5 0.6 0.9 2.1 2.2 2.7 2.9 2.10'.split()
-results = {}
-for name, source, l, d, F, *_ in windows():
-    if name in open_ids:
-        products = comp(induced(read(source), l, d), 0)
-        results[name] = check(F, [t for t in products if t[0] not in F])
-print('window b t k h n_max')
-for name in open_ids:
-    print(name, *results[name])
+if __name__ == "__main__":
+    open_ids = '0.1 0.5 0.6 0.9 2.1 2.2 2.7 2.9 2.10'.split()
+    results = {}
+    for name, source, l, d, F, *_ in windows():
+        if name in open_ids:
+            products = comp(induced(read(source), l, d), 0)
+            results[name] = check(F, [t for t in products if t[0] not in F])
+    print('window b t k h n_max')
+    for name in open_ids:
+        print(name, *results[name])

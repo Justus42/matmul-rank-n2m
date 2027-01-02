@@ -8,7 +8,8 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 | Keine höheren Punktrelationen. Bei κ₀ = 12 keine Inaktivrelation. | 15.3, π′ = θ = 2 mit einer skalaren Karte von Normalenrang zwei oder mehr, alle u | H/N §§2–5 |
 | [132 Restzeilen](astra-gegenbeispiel-fuenfzehn/rest.txt) bei m = 15, davon genau eine bei u = 2 | derselbe Zweig mit generischer Auswertung, κ₀ ∈ {10,11,12} | H/N §§6–7 |
 | Bei κ₀ = m−3 ohne Inaktivrelation und u ≤ 1 bleiben für m = 12,13,14 jeweils 0,6,27 Zeilen | dieselben Strukturannahmen, für die letzte Kürzung muss die Karte aus der Auswertung kommen | H/N §§6–7 |
-| Sechs Fenster ohne n = 5, zwölf Geradentypen für fünf Paare aus Fenster und Transporterdimension | feste Außenteile der beiden Pilotschnitte unter IH₁₅ | H/N §9 |
+| Vor dem Hebungstest sechs Fenster ohne n = 5, zwölf Geradentypen für fünf Paare aus Fenster und Transporterdimension | feste Außenteile der beiden Pilotschnitte unter IH₁₅ | H/N §9 |
+| Auch 0.1 ohne n = 5, maximaler Schiefrang 12 von 15 | unter denselben Annahmen, n = 5 nur noch in 2.7 und 2.9 offen | H/N §10 |
 | Der Rangentscheid 74 oder 75 bleibt offen. Kein binäres Verfahren gefunden. | Insbesondere bleiben die anderen Zeilen der Karte, die Paletten und der Zweig mit fünf generischen Funktionalen | Ü/H §8 |
 
 [Ü] Stand von main `1b40159`. [H] hergeleitet, [N] nachgerechnet, [Ü] übernommen, [V] vermutet. Die Marke gilt für den Absatz samt abgesetzter Rechnung oder Tabelle. AK = [astra-lean-kuerzung](astra-lean-kuerzung.md), mit [Gegenlesung](opus-gegenlesung-astra-lean-kuerzung.md) #2260. SV = [astra-summenkern-vierzehn](astra-summenkern-vierzehn.md) #2267, **noch ohne Gegenlesung**. Ich verwende insbesondere die Maskenwahl, den Pivottest und die Überlegungen zum Summenkern aus SV. Die neue Rechnung ist keine unabhängige Gegenlesung davon. LB = [Lagebild](../lage-fuenfundsiebzig.md) #2265. Kurznamen weiterer Berichte beziehen sich auf `erkundung/char2-allgemein/`.
@@ -173,7 +174,7 @@ Die Quotientendimension ist m. Die Bilder der formalen Endpunkte ergeben alle re
 
 ## 9. Die neun offenen Fenster eines 74ers
 
-[Ü] Ausgangspunkt sind ausschließlich die neun Fenster aus LB §5, mit den Nummern aus [Fenstertest](3215-binaer/chatgpt-3215-fenster.md) und den Eingaben aus [Frobenius-Koszul](../char2-allgemein/chatgpt-m15-frobenius-koszul/). Die festen Produkte außerhalb bleiben unverändert. Im Fenster wird eine kürzere Zerlegung seines Teiltensors gesucht. Die linken Faktoren dürfen ins Fenster projiziert werden. Wie in §1 benutze ich IH₁₅ und die Profilreduktion. **Hier und nur hier** ist n die Dimension des generischen Transporterraums M über K = F₂(s). Nach [Verdrehung §§1–2](astra-verdrehung.md) hat jedes Nichtnullelement von M Rang drei. Die gemeinsamen Zeilen haben Rang mindestens 3n−1. Nach LB kommen n = 4,5 in Betracht.
+[Ü] Ausgangspunkt sind ausschließlich die neun Fenster aus LB §5, mit den Nummern aus [Fenstertest](3215-binaer/chatgpt-3215-fenster.md) und den Eingaben aus [Frobenius-Koszul](../char2-allgemein/chatgpt-m15-frobenius-koszul/). Die festen Produkte außerhalb bleiben unverändert. Im Fenster wird eine kürzere Zerlegung seines Teiltensors gesucht. Die linken Faktoren dürfen ins Fenster projiziert werden. Wie in §1 benutze ich IH₁₅ und die Profilreduktion. **In §§9–10** ist n die Dimension des generischen Transporterraums M über K = F₂(s). Nach [Verdrehung §§1–2](astra-verdrehung.md) hat jedes Nichtnullelement von M Rang drei. Die gemeinsamen Zeilen haben Rang mindestens 3n−1. Nach LB kommen n = 4,5 in Betracht.
 
 [H] Sei B₀ der Spann der festen Pfade. Auf einem Produkt lautet die Transporterbedingung
 
@@ -224,10 +225,62 @@ Bei f(p) = 1 ist nur der Nullblock erlaubt, da die festen Produkte alle Elemente
 
 [H/N] Die vier affinen Punkte lassen sich beliebig permutieren, denn je drei bilden eine Basis und die Summe aller vier ist null. Der Wechsel (p,q) ↦ (p,p+q) und entsprechend rechts erhält das Fenster und entspricht s ↦ s/(1+s). Der Nachlauf erzeugt die disjunkten Bahnen der Tabelle mit diesen Operationen. Die Vertreter gelten schon über K. Nach Multiplikation mit (1+s)² bleiben die transformierten Koordinaten vom Grad höchstens zwei. Jede Blockgleichung daran hat Grad höchstens vier, ihr Verschwinden im endlichen Körper gilt daher identisch. Bei festem vierten Nullplatz bleiben sieben Geraden.
 
-[V] Für die Suche nach 74 würde ich jetzt 0.1 bei n = 5 vorziehen. Die beiden Typen lassen sich direkt in die Gleichungen der noch freien Faktoren einsetzen. Bei n = 4 bieten 0.6 und 2.2 denselben Zugang mit zwölf Typen. Für die Untergrenze hat der Einzelrest von §7 den Vorteil, dass er ohne Annahme eines festen Außenteils gilt. Die Projektion hier verliert die gemeinsamen rechten Hebungen und die Produktzahl. Kein ganzes Fenster entfällt durch diese Rechnung, und eine Zerlegung der Länge 74 ergibt sich daraus noch nicht.
+## 10. Fenster 0.1 bei Transporterdimension fünf
 
-## 10. Nachlauf
+[H/N] **Unter den Eingängen von §9 entfällt n = 5 auch in 0.1.** Beide Geradentypen scheitern am selben Test. Die Schiefanteile der gekreuzten Ausgaben müssten 15 Dimensionen erzeugen. Selbst nach Erweiterung der zulässigen Produktmenge entstehen höchstens zwölf. Damit bleiben in den neun Fenstern für n = 5 nur 2.7 und 2.9. Für 0.1 ist n = 4 weiterhin offen.
 
-[N] Der zusätzliche Teil [windows.sh](astra-gegenbeispiel-fuenfzehn/windows.sh) läuft auch separat und vergleicht `frozen.txt` und `projection.txt`. Die Prüfsummen umfassen außerdem die vier Python-Module und sechs Eingabedateien aus Frobenius-Koszul.
+### 10.1 Koordinaten und Spezialisierung
+
+[N] [lift.py](astra-gegenbeispiel-fuenfzehn/lift.py) rekonstruiert die 19 festen Produkte aus den Eingaben von §9. In den ursprünglichen Koordinaten ist f das höchste Bit. Alle festen Produkte haben x = 0. B₀ liegt in den letzten beiden Farben und hat an den Punkten 4,5,6,7 dort die Gruppenmaße (2,3), (3,2), (3,2), (2,2). Die drei Achsen Pᵢ der Rang-eins-Matrizen in T sind 4,5,6. Ergänze diese Matrizen in T um Z₁,…,Z₄. Die drei ξᵢ und die zwölf Zeilen der Z bilden eine Basis von X*. In der folgenden Rechnung sind die Pᵢ die drei Koordinatenvektoren, f ist also die Bitsumme. Ein Punkt heißt außen bei f = 1. Der vierte äußere Punkt ist die Summe der drei Achsen.
+
+[H] Schreibe ξ für die Abbildung mit den Zeilen ξᵢ. Nach §9.1 hat M eine Basis aus G = diag(λ)ξ und vier Hebungen
+
+    Hⱼ = Zⱼ + diag(aⱼ,bⱼ,0)ξ.
+
+Denn M trifft C in einer Geraden und bildet auf T/C ab. Die letzte Diagonalkoordinate lässt sich durch Addition eines Vielfachen von G beseitigen. Nach Umordnung und gegebenenfalls Farbwechsel ist λ = (1,1,1) oder (1,1,1+s). Beim zweiten Typ sind alle drei Wahlen der Sonderachse zu rechnen. Der Farbwechsel ersetzt (p,q,x,y) durch (p,p+q,x,x+y). Er erhält f(p) und vertauscht die beiden letzten festen Farben, was wir auch bei den Gruppentests berücksichtigen.
+
+[H] Bei p ≠ 0 gilt ξx ∈ ⟨p⟩ durch Einsetzen von s = 0 in die Kreuzgleichung für G. Bei p = 0 gilt ξx ∈ ⟨q⟩ nach Kürzen von s. Für einen Ausgabetensor N einer Pfadrelation gilt nach [AZ §1](astra-sechzehner-zwei.md) N = Σ q⊗x. Die N durchlaufen A⊗X. Schicke nun q⊗x auf
+
+    f(q) ξx + f(ξx) q  ∈ ker f.
+
+Das Bild ist ganz ker f, denn ξ ist surjektiv. Beiträge kommen ausschließlich aus dem Fenster mit p ≠ 0, q außen und ξx = p. Es müssen mindestens zwei verschiedene solche p auftreten.
+
+[H] Für jede Hebung wähle zwei solche Produkte mit verschiedenen p. Nimm jeweils die Kreuzgleichung zu den zwei gesetzten Bits von p. Ihre Koeffizientenzeile für a,b bei null ist je nach p eine der drei verschiedenen Zeilen (1,0),(0,1),(1,1). Die Determinante hat konstanten Term eins. Somit sind alle Hebungen bei null regulär. Die fünf Abbildungen bei null ergeben zusammen eine Isomorphie F von X nach A⊗H mit H = F₂⁵, da nur Vielfache der ξ-Zeilen zu den Z-Zeilen hinzukommen. Das Argument benötigt keine allgemeine Rangannahme über Spezialisierungen.
+
+### 10.2 Warum die beiden Seiten für jedes p denselben Pfadraum liefern
+
+[H] Für p ≠ 0 gilt jetzt Fx = p⊗α mit α ∈ H. Für p = 0 liegt Fx in q⊗H. Der Schiefanteil von N, also das Bild unter q⊗x ↦ q∧Fx, muss ganz ∧²A⊗H erzeugen. Kontraktion mit f liefert ganz ker f ⊗ H. Wie oben tragen dazu nur Fensterprodukte mit p ≠ 0 und q außen bei, jedes mit p⊗α. Wir nennen sie im Folgenden die äußeren Produkte bei p. Die inneren haben dasselbe p und f(q) = 0.
+
+[H] Die erste Pfadfarbe ist nach F gleich p⊗p⊗α. Die drei Quadrate der Nichtnullpunkte in ker f sind unabhängig, wie in einer Ebenenbasis an den beiden Diagonalen und dem gemischten Eintrag sichtbar. Der Rang der ersten Farbe ist daher die Summe der drei α-Spanndimensionen. Er ist höchstens 29−19 = 10, da B₀ in ihrem Kern liegt. Die äußeren Produkte allein brauchen wegen der Kontraktion schon zehn. Für jede Pfadrelation ist die Summe der äußeren α bei jedem p gleich der Summe der inneren α bei diesem p. Die inneren müssen also ebenfalls zehn Dimensionen liefern. Damit stimmt bei jedem p der innere α-Spann mit dem äußeren überein. Außerdem ist der Kern der ersten Farbe auf V genau B₀.
+
+[H] Folglich liegt jeder äußere Pfad im Spann der inneren desselben p plus B₀ und umgekehrt. Bei p = 0 liegt der Pfad in B₀. Diese Aussagen bleiben unter jeder gemeinsamen rechten Projektion gültig. Entscheidend ist hier die Gleichheit der Spannen. Sie verlangt keine Gleichheit einzelner Produkte.
+
+### 10.3 Endliche Liste der Hebungen
+
+[H/N] Für eine einzelne Hebung projiziere rechts auf (ξ,Zⱼ). `candidates` nimmt alle Möglichkeiten der beiden in §10.1 benutzten Zeilen. Die rechte Seite jeder Gleichung hat Grad höchstens zwei, also acht Möglichkeiten. Die beiden Unbekannten haben nach Cramer Zähler und gemeinsamen Nenner von Grad höchstens vier. Modulo s⁹+s+1 aus §9.1 bleiben die Werte unterscheidbar, da die Kreuzmultiplikation Grad höchstens acht hat. Eine weitere Produktgleichung hat nach Nennerbeseitigung Grad höchstens sechs. Die Werte bei null werden separat durch das binäre Zweiersystem ermittelt. Es entstehen 448 bzw. 176 Paare (a,b).
+
+[H/N] `lifts` bildet je Paar alle projizierten Fensterprodukte, die G und diese Hebung erfüllen. In `narrow` wird B₀ in den letzten zwei Farben erweitert. Auf ξ sind die drei Achsenquadrate frei, auf Zⱼ alle vier äußeren Quadrate. Die festen Gruppen erfüllen diese Bedingungen nach Definition von T. Entferne bis zum Stillstand jeden Pfad, der den wechselseitigen Spanntest aus §10.2 verfehlt. Verlange auch die neun gekreuzten Ziele auf ξ, wobei für die festen Produkte an jeder Achse alle vier Kombinationen der beiden linken und rechten Positionen erlaubt werden. Das reicht als Erweiterung, weil x = 0 und bei festem ξy ≠ 0 sowohl p als auch p+q, sofern nicht null, auf dieser Achse liegen müssen. Prüfe erneut die zwei verschiedenen p aus §10.1.
+
+[N] Es bleiben 28 bzw. 16 Möglichkeiten pro Hebung. In jeder Liste gilt für innere Produkte bei q ∉ {0,p}, dass beide projizierten rechten Werte null sind. Das Programm prüft diese Aussage ausdrücklich. Da die vier Projektionen zusammen injektiv sind, bleiben innen nur q = 0 oder q = p für nichtverschwindende Produkte. Insbesondere liefern alle inneren Produkte Schiefanteil null. Ihre letzten beiden Pfadfarben liegen jeweils in p⊗X.
+
+### 10.4 Rückkehr zu den festen Gruppen
+
+[H] Für jedes äußere Produkt müssen die beiden Matrizen q⊗y und (p+q)⊗(x+y) modulo p⊗X in den entsprechenden festen Gruppen liegen. Benutze hier die ursprünglichen fünf Komponenten ξ,Z₁,…,Z₄ und erst beim Schiefanteil F. Je Komponente sind die vier äußeren Quadrate auch modulo p⊗A unabhängig. Denn eine symmetrische Matrix in p⊗A ist ein Vielfaches von p⊗p, und unter den sieben binären Quadraten ist die einzige Relation die Gesamtsumme. Die drei Einheitsquadrate und die drei Quadrate der Paarsummen sind eine Basis. Damit sind die vier nötigen Bits pro Farbe eindeutig, sofern sie existieren.
+
+[H/N] `decompose` probiert alle 16 Bitmuster. Pro äußerem Produkt speichert `mask` die acht Gruppenbits und das Bit von α bei null. [lift.cpp](astra-gegenbeispiel-fuenfzehn/lift.cpp) kombiniert vier Hebungen bei gleichem p,q und gleicher ξ-Maske. Die acht Spalten mit je fünf Bits müssen in den tatsächlichen acht Gruppen liegen. Deren Koeffizienten stehen in `fixed_groups` direkt aus den reinen Rechten, ausgelesen am ursprünglichen höchsten Punktbit. Ein gemeinsames ξ-Urbild bei gleicher Maske wird nicht zusätzlich verlangt. Das erweitert den Test allenfalls. Für jeden Vierer zähle den Rang aller verbliebenen (q∧p)⊗α, zusätzlich durch Elimination der transponierten Matrix.
+
+[N] Die [Referenz](astra-gegenbeispiel-fuenfzehn/lift.txt) enthält die vollständigen Häufigkeiten. Die Punktnummern der Sonderachse beziehen sich wieder auf die Eingabe.
+
+| λ-Typ | Sonderachse | feste Farben | Vierer | Maximalrang | Anzahl am Maximum |
+|---|---|---|---:|---:|---:|
+| 111 | – | original | 614656 | 12 | 11 |
+| 113 | 6,5,4 | original | je 65536 | 12 | 2,4,1 |
+| 113 | 6,5,4 | vertauscht | je 65536 | 12 | 3,2,2 |
+
+[H] Damit verfehlen alle 1 007 872 Vierer die nötigen 15 Dimensionen. Das schließt die beiden Typen in diesem Fenster bei n = 5 unter den genannten Voraussetzungen aus. Bei n = 4 erzwingt die Dimensionsrechnung keine Gerade in C. Auch ein freier 74er ohne den festen Außenteil unterliegt diesem Ausschluss nicht.
+
+## 11. Nachlauf
+
+[N] Der zusätzliche Teil [windows.sh](astra-gegenbeispiel-fuenfzehn/windows.sh) läuft auch separat und vergleicht `frozen.txt`, `projection.txt` und `lift.txt`. Die Prüfsummen umfassen außerdem die vier Python-Module und sechs Eingabedateien aus Frobenius-Koszul.
 
 [N] [run.sh](astra-gegenbeispiel-fuenfzehn/run.sh) mit absolutem Pfad von `/` und `PYTHONSAFEPATH=1`, hier rund zwei Minuten, ein Rechenprozess zur Zeit. Python 3.10 oder neuer, g++ mit C++17, sha256sum, mktemp und diff. Keine Netzabfragen. [SHA256SUMS](astra-gegenbeispiel-fuenfzehn/SHA256SUMS) nennt neben den Fenstereingaben die vier AK-Module, zwei SV-Module und die Architektur-JSON. Das Skript vergleicht beide Listen und die [Referenz](astra-gegenbeispiel-fuenfzehn/reference.txt). Die Nullverschiebung in §3 zeigt als Gegenprobe, was ohne die Schnittgrenze f(3) übrig bliebe. Keine Subagenten, keine Fremdmodelle, kein Lean-Lauf.
