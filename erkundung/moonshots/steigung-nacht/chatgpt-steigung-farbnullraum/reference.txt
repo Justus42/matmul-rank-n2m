@@ -1,0 +1,15 @@
+actual79 three pure kernels [0, 0, 0] joint rank 0 residual theta 0
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_seed13.json three pure kernels [0, 0, 27] joint rank 27 residual theta 37
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_generic_seed13.json three pure kernels [1, 3, 20] joint rank 24 residual theta 34
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+q_degree2_seed13.json three pure kernels [9, 8, 33] joint rank 50 residual theta 40
+q_degree3_seed13.json width 60 rank length 417 Omega seed 87 patterns 15
+q_degree3_seed13.json three pure kernels [1, 1, 60] joint rank 62 residual theta 82
+q_degree4_seed13.json width 102 rank length 696 Omega seed 120 patterns 18
+q_degree4_seed13.json three pure kernels [1, 1, 84] joint rank 86 residual theta 118
+negative: duplicate products give a three-direction relation
+local pairing model frames [(1, 2), (1, 3), (2, 1), (2, 3), (3, 1), (3, 2)] B relation space [3, 13] C relation space [15, 38]
+eps,D,u,q 4 2 2 1 pure sigma3 1 pure vectors [[3], [], []] two F4 fibre bases [7] [6]
+tried local pairs 2020 full rank of pairing 4

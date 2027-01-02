@@ -1,0 +1,18 @@
+actual79 m,r 16 79 eps 0 D,u 0 0 q4,qgen 0 0 tau,loc 0 0 sigma3 0 pair 0 0 Yloss 0 slack 0 degree dims [0, 0, 0, 0]
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_seed13.json m,r 28 194 eps 64 D,u 32 32 q4,qgen 1 0 tau,loc 2 0 sigma3 27 pair 2 6 Yloss 58 slack 30 degree dims [0, 0, 0, 0]
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_generic_seed13.json m,r 10 80 eps 58 D,u 29 29 q4,qgen 1 1 tau,loc 2 0 sigma3 24 pair 2 6 Yloss 42 slack 27 degree dims [0, 1, 2, 3]
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+q_degree2_seed13.json m,r 24 177 eps 90 D,u 45 45 q4,qgen 1 1 tau,loc 3 0 sigma3 50 pair 2 6 Yloss 50 slack 43 degree dims [0, 0, 1, 2, 3]
+q_degree3_seed13.json width 60 rank length 417 Omega seed 87 patterns 15
+q_degree3_seed13.json m,r 60 417 eps 144 D,u 72 72 q4,qgen 1 1 tau,loc 4 0 sigma3 62 pair 2 6 Yloss 132 slack 70 degree dims [0, 0, 0, 1, 2, 3]
+q_degree4_seed13.json width 102 rank length 696 Omega seed 120 patterns 18
+q_degree4_seed13.json m,r 102 696 eps 204 D,u 102 102 q4,qgen 1 1 tau,loc 5 0 sigma3 86 pair 2 6 Yloss 189 slack 100 degree dims [0, 0, 0, 0, 1, 2]
+full two-fibre span: q4=3, qgen=2, all indices <=1
+missing two-fibre span: degree-three channel survives; q4=4 qgen=3 codim=2
+three binary rank sum >= 2 generic rank: sharp 1,1,2
+exact certificate: m + (19/236) sigma3 >= (3772/413) k
+at old equality sigma3/k >= 121501/3215142
+sigma3=0: 3772 R >= 18447 m
+negative certificate mutations rejected: 2

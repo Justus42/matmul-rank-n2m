@@ -1,0 +1,24 @@
+
+-- verify_lattice --
+weight ranks P,M,Q [[2, 1, 1, 1, 1, 1, 1], [0, 2, 2, 1, 2, 1, 1], [0, 1, 1, 1, 1, 1, 1]]
+best intersection (6, 4, 26) hist Counter({4: 369, 3: 60, 5: 9, 6: 3})
+actual scalar weights and orbit-swap invariance verified
+105 local diamonds/covers exactly give f(P)-f(M) <= 23/17 t
+negative: dropping first positive certificate term fails
+negative: corrupted coefficient fails
+
+-- scalar_block --
+weight ranks P,M,Q [[2, 1, 1, 1, 1, 1, 1], [0, 2, 2, 1, 2, 1, 1], [0, 1, 1, 1, 1, 1, 1]]
+best intersection (6, 4, 26) hist Counter({4: 369, 3: 60, 5: 9, 6: 3})
+H=M^perp: two orbit constants and three normal coordinates
+normal weights 1,2,4; distinct Q linking factors at 3,5,6 [28, 26, 6]
+
+-- verify_slope --
+integer certificate 96696 m >= 882847 k; equivalently 882847 R >= 4317539 m
+negative: removal of Singer row invalidates identity
+
+-- gl_pilot --
+weight ranks P,M,Q [[2, 1, 1, 1, 1, 1, 1], [0, 2, 2, 1, 2, 1, 1], [0, 1, 1, 1, 1, 1, 1]]
+best intersection (6, 4, 26) hist Counter({4: 369, 3: 60, 5: 9, 6: 3})
+optimal plane quotient groups 48 multiplicities Counter({1: 48})
+no witness exact pair search, min intersection 99

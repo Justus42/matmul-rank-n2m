@@ -1,0 +1,145 @@
+
+-- descent --
+F4 genuinely nonbinary width shear: 79/16 descends to 158/32; full binary Brent
+negative: nonbinary inner A-gauge preserves F4 Brent but unsafe restriction fails binary Brent
+
+-- pilot --
+naive1 width 1 cost 6 End dim saturated/raw 1 1 palette raw/saturated 6 14
+  Hom naive1 -> naive1 1
+  Hom 79 -> naive1 0
+naive2 width 2 cost 12 End dim saturated/raw 4 4 palette raw/saturated 12 28
+  Hom naive1 -> naive2 2
+  Hom 79 -> naive2 0
+  singular split 1 6 1 6
+actual79 width 16 cost 79 End dim saturated/raw 1 1 palette raw/saturated 79 79
+  Hom naive1 -> actual79 0
+  Hom 79 -> actual79 1
+79+6 width 17 cost 85 End dim saturated/raw 2 2 palette raw/saturated 85 93
+  Hom naive1 -> 79+6 1
+  Hom 79 -> 79+6 1
+  singular split 16 79 1 6
+79+79 width 32 cost 158 End dim saturated/raw 4 4 palette raw/saturated 158 158
+  Hom naive1 -> 79+79 0
+  Hom 79 -> 79+79 2
+  singular split 16 79 16 79
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_generic_seed13.json End sat/raw 1 1 Hom79 0 Homnaive 1
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_seed13.json End sat/raw 1 1 Hom79 0 Homnaive 22
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+q_degree2_seed13.json End sat/raw 8 8 Hom79 0 Homnaive 14
+  singular split 2 13 22 164
+
+-- dual --
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+naive End HomB / reverse HomC 1 1 exact True sourceAC True targetAB True
+naive naive-> HomB / reverse HomC 1 1 exact True sourceAC True targetAB True
+naive ->naive HomB / reverse HomC 1 1 exact True sourceAC True targetAB True
+79 End HomB / reverse HomC 1 1 exact True sourceAC True targetAB True
+79 naive-> HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+79 ->naive HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+79+6 End HomB / reverse HomC 2 2 exact True sourceAC True targetAB True
+79+6 naive-> HomB / reverse HomC 1 1 exact True sourceAC True targetAB True
+79+6 ->naive HomB / reverse HomC 1 1 exact True sourceAC True targetAB True
+79+79 End HomB / reverse HomC 4 4 exact True sourceAC True targetAB True
+79+79 naive-> HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+79+79 ->naive HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+q_generic_seed13.json End HomB / reverse HomC 1 1 exact True sourceAC True targetAB True
+q_generic_seed13.json naive-> HomB / reverse HomC 1 1 exact True sourceAC True targetAB True
+q_generic_seed13.json ->naive HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+q_seed13.json End HomB / reverse HomC 1 353 exact False sourceAC False targetAB True
+q_seed13.json naive-> HomB / reverse HomC 22 22 exact True sourceAC True targetAB True
+q_seed13.json ->naive HomB / reverse HomC 0 16 exact False sourceAC False targetAB True
+q_degree2_seed13.json End HomB / reverse HomC 8 197 exact False sourceAC False targetAB True
+q_degree2_seed13.json naive-> HomB / reverse HomC 14 14 exact True sourceAC True targetAB True
+q_degree2_seed13.json ->naive HomB / reverse HomC 0 14 exact False sourceAC False targetAB True
+
+-- controls --
+nilpotent not idempotent: square zero, split 158 into 79 + 79
+negative: rank-one column map of atomic79 is not a morphism
+sheared 79+6: both source blocks detected invariantly
+
+-- stable --
+naive2 binary line quotient dims ({3: 3}, 1) all lines True
+79 binary line quotient dims ({0: 65454, 1: 81}, None) all lines True
+79+6 binary line quotient dims ({0: 998, 1: 17, 3: 1}, 65536) all lines False
+79+79 binary line quotient dims ({0: 1000, 1: 32}, None) all lines False
+
+-- peel --
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+q_degree3_seed13.json width 60 rank length 417 Omega seed 87 patterns 15
+q_degree4_seed13.json width 102 rank length 696 Omega seed 120 patterns 18
+actual79 original (m,r,Omega,sigma3,q4) (16, 79, 17, 0, 0) standard 1D socle 0
+79+6 original (m,r,Omega,sigma3,q4) (17, 85, 17, 0, 0) standard 1D socle 1
+  quotient (m,r,Omega,sigma3,q4) (16, 79, 17, 0, 0) proj span 79 saved over naive lift 0
+q_generic_seed13.json original (m,r,Omega,sigma3,q4) (10, 80, 38, 24, 1) standard 1D socle 1
+  quotient (m,r,Omega,sigma3,q4) (9, 74, 38, 27, 1) proj span 74 saved over naive lift 0
+q_seed13.json original (m,r,Omega,sigma3,q4) (28, 194, 38, 27, 1) standard 1D socle 22
+  quotient (m,r,Omega,sigma3,q4) (6, 52, 28, 27, 1) proj span 52 saved over naive lift 10
+q_degree2_seed13.json original (m,r,Omega,sigma3,q4) (24, 177, 57, 50, 1) standard 1D socle 14
+  quotient (m,r,Omega,sigma3,q4) (10, 86, 50, 43, 1) proj span 86 saved over naive lift 7
+q_degree3_seed13.json original (m,r,Omega,sigma3,q4) (60, 417, 87, 62, 1) standard 1D socle 45
+  quotient (m,r,Omega,sigma3,q4) (15, 126, 66, 54, 1) proj span 126 saved over naive lift 21
+q_degree4_seed13.json original (m,r,Omega,sigma3,q4) (102, 696, 120, 86, 1) standard 1D socle 84
+  quotient (m,r,Omega,sigma3,q4) (18, 150, 78, 54, 1) proj span 150 saved over naive lift 42
+
+-- rebasis --
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+q_degree3_seed13.json width 60 rank length 417 Omega seed 87 patterns 15
+q_degree4_seed13.json width 102 rank length 696 Omega seed 120 patterns 18
+actual79 original (79, 17, 0, 0) rebased (79, 17, 0, 0) minimal Omega for full span 17
+q_generic_seed13.json original (80, 38, 24, 1) rebased (80, 38, 24, 1) minimal Omega for full span 38
+q_seed13.json original (194, 38, 27, 1) rebased (194, 38, 27, 1) minimal Omega for full span 38
+q_degree2_seed13.json original (177, 57, 50, 1) rebased (177, 57, 50, 1) minimal Omega for full span 57
+q_degree3_seed13.json original (417, 87, 62, 1) rebased (417, 87, 62, 1) minimal Omega for full span 87
+q_degree4_seed13.json original (696, 120, 86, 1) rebased (696, 120, 86, 1) minimal Omega for full span 120
+
+-- allpairs --
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+q_degree3_seed13.json width 60 rank length 417 Omega seed 87 patterns 15
+q_degree4_seed13.json width 102 rank length 696 Omega seed 120 patterns 18
+79 original (79, 17, 0, 0) pair ranks 79 79
+  compressed (79, 17, 0, 0) lengths [79, 79, 79]
+  standard Hom 0 0
+q_generic_seed13.json original (80, 38, 24, 1) pair ranks 80 80
+  compressed (80, 38, 24, 1) lengths [80, 80, 80]
+  standard Hom 1 0
+q_seed13.json original (194, 38, 27, 1) pair ranks 186 194
+  compressed (186, 30, 18, 1) lengths [194, 186, 186, 186, 186, 186]
+  standard Hom 22 16
+q_degree2_seed13.json original (177, 57, 50, 1) pair ranks 170 177
+  compressed (170, 50, 43, 1) lengths [177, 170, 170, 170, 170, 170]
+  standard Hom 14 14
+q_degree3_seed13.json original (417, 87, 62, 1) pair ranks 402 417
+  compressed (402, 72, 46, 1) lengths [417, 402, 402, 402, 402, 402]
+  standard Hom 45 30
+q_degree4_seed13.json original (696, 120, 86, 1) pair ranks 663 696
+  compressed (663, 87, 53, 1) lengths [696, 663, 663, 663, 663, 663]
+  standard Hom 84 66
+
+-- normal_exchange --
+scalar 6 frames, R dim2 {'pure positive': 410, 'independent': 237, 'rank1-exchange-free': 21} survivors [(7, 42, 45), (7, 51, 52), (11, 21, 30), (11, 51, 56), (13, 23, 26), (13, 49, 60), (14, 37, 43), (14, 50, 60), (15, 19, 28), (15, 35, 44)]
+XV witness rank-one direction total 1
+exchange-free full local pairing survivors 108 R count 21
+survivor ((7, 42, 45), (9, 38, 47)) pure [[], [], [47]]
+
+-- normal_price --
+all 6-slot relation spaces 87 hist [((2, 1), 21), ((3, 1), 60), ((3, 3), 6)] 2sigma>dim 6
+bad [((0, 7, 25, 30, 42, 45, 51, 52), 3, 3), ((0, 11, 21, 30, 38, 45, 51, 56), 3, 3), ((0, 13, 23, 26, 38, 43, 49, 60), 3, 3), ((0, 14, 23, 25, 37, 43, 50, 60), 3, 3)]
+
+-- pure_project --
+pure projection [((1, (1, 1, 1)), 81), ((3, (2, 3, 3)), 2), ((3, (3, 2, 3)), 2), ((3, (3, 3, 2)), 2)]
+
+-- multicheck --
+random accepted by width {3: 120, 4: 269, 5: 464, 6: 859, 7: 1247, 8: 1527, 9: 1749} no sigma>ell found
+
+-- actual_local --
+genuine local 2x2x1+one row, exchange-free [] positive sigma q Delta0 0
