@@ -1,0 +1,75 @@
+
+-- gale_profile2 --
+79 o,w,L 17 16 20 K dims [0, 17, 48, 95, 158, 237] gens [0, 17, 2, 2, 0, 0]
+generic evaluation ranks [12, 14, 16, 16]
+point Wp dims [3, 4, 4, 5, 6, 5, 4] kernel eval [[12, 12, 12, 11, 10, 11, 11], [13, 12, 12, 11, 10, 11, 12], [13, 12, 12, 11, 10, 11, 12], [13, 12, 12, 11, 10, 11, 12]]
+3x2x17-r84-gf2.json o,w,L 18 17 21 K dims [0, 18, 51, 101, 168, 252] gens [0, 18, 2, 2, 0, 0]
+generic evaluation ranks [13, 15, 17, 17]
+point Wp dims [4, 4, 4, 4, 5, 6, 6] kernel eval [[13, 13, 13, 13, 12, 11, 11], [13, 13, 13, 13, 12, 11, 11], [13, 13, 13, 13, 12, 11, 11], [13, 13, 13, 13, 12, 11, 11]]
+3x2x18-r89-gf2.json o,w,L 19 18 22 K dims [0, 19, 54, 107, 178, 267] gens [0, 19, 2, 2, 0, 0]
+generic evaluation ranks [14, 16, 18, 18]
+point Wp dims [5, 5, 3, 5, 5, 6, 6] kernel eval [[13, 13, 14, 13, 13, 12, 12], [13, 13, 15, 13, 13, 12, 12], [13, 13, 15, 13, 13, 12, 12], [13, 13, 15, 13, 13, 12, 12]]
+
+-- gale_sheaf --
+79 delta,L,soc 0 20 0 G [18, 20, 20, 20, 20, 20] gens [0, 17, 2, 2, 0, 0] formula 2
+3x2x17-r84-gf2.json delta,L,soc 0 21 0 G [19, 21, 21, 21, 21, 21] gens [0, 18, 2, 2, 0, 0] formula 2
+3x2x18-r89-gf2.json delta,L,soc 0 22 0 G [20, 22, 22, 22, 22, 22] gens [0, 19, 2, 2, 0, 0] formula 2
+
+-- normalbox --
+lambda 2 S,H,A 20 6 46 N [2, 2, 2, 0, 2, 2, 2] A_n [8, 8, 6, 0, 8, 6, 10] normal excess 10 labels [(1, [2, 0, 0]), (2, [2, 0, 0]), (3, [2, 0, 0]), (4, [0, 1, 2]), (5, [0, 2, 2]), (6, [0, 2, 2]), (7, [0, 1, 2])]
+lambda 2 S,H,A 20 8 48 N [2, 2, 2, 0, 2, 2, 2] A_n [6, 6, 6, 0, 10, 10, 10] normal excess 12 labels [(1, [2, 0, 0]), (2, [2, 0, 0]), (3, [2, 0, 0]), (4, [0, 0, 2]), (5, [0, 2, 2]), (6, [0, 2, 2]), (7, [0, 2, 2])]
+lambda 2 S,H,A 21 8 50 N [2, 2, 2, 0, 2, 2, 2] A_n [8, 8, 6, 0, 10, 10, 8] normal excess 14 labels [(1, [2, 0, 0]), (2, [2, 0, 0]), (3, [2, 0, 0]), (4, [0, 1, 2]), (5, [0, 2, 2]), (6, [0, 2, 2]), (7, [0, 2, 2])]
+
+-- k4_test --
+deficits [[], [], [], []] [[1], [2], [4], [7]] 3 model (29, (22, 42, 24, 24, 3, 29))
+deficits [[], [], [], []] [[1], [2], [3], []] 2 model (19, (13, 25, 15, 14, 2, 19))
+deficits [[], [], [], []] [[1], [2], [], []] 2 model (20, (18, 34, 18, 18, 2, 20))
+
+-- k4_complete --
+model 29 (22, 42, 24, 24, 3, 29)
+m,o,rD,Ds,cr,codim 22 24 42 [15, 12, 16] 24 24 R if direct 110 theta 1
+actual AB list 110 rank 109 target rank 109
+TRUE R 109 m 22 ratio 4.954545454545454 saving 1
+
+-- k4_theorem --
+circuit multiplicity 1 m,o,D0,xi,S,k 22 24 42 1 29 1 outer rectangle 0
+REAL CONSTRUCT 22 109 claimed cost 109 saving 1 rate 4.954545454545454
+circuit multiplicity 2 m,o,D0,xi,S,k 44 48 84 2 58 2 outer rectangle 0
+circuit multiplicity 3 m,o,D0,xi,S,k 66 72 126 3 87 3 outer rectangle 0
+actual hypothesis 22 lambda, S, xi, circuit rank 3 29 1 1 missing normal,central/outer full colours 4 0 1
+actual hypothesis 16 lambda, S, xi, circuit rank 2 20 0 0 missing normal,central/outer full colours 4 0 2
+actual hypothesis 17 lambda, S, xi, circuit rank 2 20 0 0 missing normal,central/outer full colours 4 0 2
+actual hypothesis 18 lambda, S, xi, circuit rank 2 21 0 0 missing normal,central/outer full colours 4 0 2
+Group price for 109: lambda=3, S=29, rho=26, xi=1; bare rank9lambda is false outside straff.
+Endomorphism dimensions 109: saturated 1 Hom naive 0
+
+-- matroid_colour --
+matroid orientation result: ('self-conflict', [0, 1, 0], Counter({0: 48, 1: 6, 2: 6, 3: 6, 4: 2, 5: 2, 6: 2}), [[0, 1, 0], [0, 1, 0], [0, 2, 0], [0, 2, 0], [0, 1, 0], [0, 1, 0], [0, 3, 0], [0, 3, 0], [0, 1, 0], [0, 1, 0], [0, 4, 0], [0, 5, 0], [0, 3, 0], [0, 3, 0], [0, 6, 0], [0, 5, 0], [0, 2, 0], [0, 2, 0], [0, 6, 0], [0, 4, 0], [0, 3, 0], [0, 3, 0], [0, 2, 0], [0, 2, 0]])
+
+-- colour_algebra --
+point def 1
+homogeneous colour projector system d,dim 42 7 constraints 2832
+109 affine 128 valid single colour projectors 27 valid triples 0
+point def 0
+point def 0
+homogeneous colour projector system d,dim 31 19 constraints 1479
+actual positive colour projectors verified [11, 11, 9]
+
+-- negative --
+negative mixed four-circuit: class rank 23 of 24 saturation 23 23
+109 exact independent products 109 109 109
+
+-- quotient_lines --
+D 43 22
+nonzero H directions 11 Counter({4: 4, 3: 4, 5: 3})
+line rank hist Counter({1: 181})
+bad lines []
+
+-- hyperplane --
+79 D,ranks point sums [11, 11, 9] [[3, 4, 4, 0, 0, 0, 0], [0, 0, 0, 2, 4, 3, 2], [0, 0, 0, 3, 2, 2, 2]]
+79 dims [11, 11, 9] point sum 31
+hyp tests 81 hist {(3, 78): 48, (4, 78): 29, (5, 78): 4}
+79+79 dims [22, 22, 18] point sum 62
+hyp tests 1029 hist {(3, 157): 186, (4, 157): 567, (5, 157): 276}
+109 dims [15, 12, 16] point sum 43
+hyp tests 181 hist {(2, 108): 30, (3, 108): 80, (4, 108): 50, (5, 108): 21}

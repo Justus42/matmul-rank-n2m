@@ -1,0 +1,35 @@
+start 22 24 42
+best 46 0 0 [3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+restart 0 best 46
+best 45 9 1038 [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 0, 5, 5, 5]
+best 43 9 1087 [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+restart 100 best 43
+restart 200 best 43
+restart 300 best 43
+restart 400 best 43
+restart 500 best 43
+restart 600 best 43
+restart 700 best 43
+restart 800 best 43
+restart 900 best 43
+restart 1000 best 43
+restart 1100 best 43
+restart 1200 best 43
+restart 1300 best 43
+restart 1400 best 43
+restart 1500 best 43
+restart 1600 best 43
+restart 1700 best 43
+restart 1800 best 43
+restart 1900 best 43
+restart 2000 best 43
+restart 2100 best 43
+restart 2200 best 43
+restart 2300 best 43
+restart 2400 best 43
+restart 2500 best 43
+restart 2600 best 43
+restart 2700 best 43
+restart 2800 best 43
+restart 2900 best 43
+not found 43

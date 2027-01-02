@@ -1,0 +1,55 @@
+Lauf des Begleitchats am 02.01.2027: von / aus mit env -u PIP_TARGET sh run.sh (ohne PYTHONSAFEPATH, weil run.sh den Prüfer von astra-summenkern-vierzehn aufruft, der den Skriptordner im Pfad braucht); alle Referenzen gleich.
+
+check.py: OK
+../astra-summenkern-vierzehn/local.py: OK
+../astra-summenkern-vierzehn/relation.py: OK
+../astra-summenkern-vierzehn/two.py: OK
+../astra-summenkern-vierzehn/run.sh: OK
+../astra-summenkern-vierzehn/reference.txt: OK
+../astra-gegenbeispiel-fuenfzehn/cores.py: OK
+../astra-gegenbeispiel-fuenfzehn/dual.py: OK
+../astra-gegenbeispiel-fuenfzehn/extras.py: OK
+../astra-gegenbeispiel-fuenfzehn/frozen.py: OK
+../astra-gegenbeispiel-fuenfzehn/lift.py: OK
+../astra-gegenbeispiel-fuenfzehn/masks.py: OK
+../astra-gegenbeispiel-fuenfzehn/projected.py: OK
+../astra-gegenbeispiel-fuenfzehn/register.py: OK
+../astra-gegenbeispiel-fuenfzehn/slots.py: OK
+../astra-gegenbeispiel-fuenfzehn/tree.py: OK
+../astra-gegenbeispiel-fuenfzehn/lift.cpp: OK
+../astra-gegenbeispiel-fuenfzehn/lines.cpp: OK
+../astra-gegenbeispiel-fuenfzehn/scan.cpp: OK
+../astra-gegenbeispiel-fuenfzehn/run.sh: OK
+../astra-gegenbeispiel-fuenfzehn/windows.sh: OK
+../astra-gegenbeispiel-fuenfzehn/before-dual.txt: OK
+../astra-gegenbeispiel-fuenfzehn/frozen.txt: OK
+../astra-gegenbeispiel-fuenfzehn/lift.txt: OK
+../astra-gegenbeispiel-fuenfzehn/projection.txt: OK
+../astra-gegenbeispiel-fuenfzehn/reference.txt: OK
+../astra-gegenbeispiel-fuenfzehn/rest.txt: OK
+../astra-lean-kuerzung/active.py: OK
+../astra-lean-kuerzung/binary.py: OK
+../astra-lean-kuerzung/check.py: OK
+../astra-lean-kuerzung/exact.py: OK
+../astra-lean-kuerzung/support.py: OK
+astra-summenkern-vierzehn/run.sh: ok
+astra-gegenbeispiel-fuenfzehn/run.sh: ok
+simple (groups, size) [(10, 9), (11, 10), (11, 10), (11, 11), (11, 12)] orbits [(11, 252), (12, 21)]
+twelve orbit 21 closed under swapping colors 1,2: True
+s^9+s+1 gives a field: True
+rank-one matrices counted without point keys, table unchanged:
+window b t k h n_max
+0.1 19 7 15 3 5
+0.5 24 6 14 2 4
+0.6 22 7 13 4 4
+0.9 24 6 14 2 4
+2.1 22 6 14 2 4
+2.2 23 7 13 4 4
+2.7 22 8 14 4 5
+2.9 22 8 14 4 5
+2.10 22 6 14 2 4
+dual without rank-one exclusion: dual (-1 dimension, -2 visibility) [((13, 0, -1), 1), ((13, 0, 6), 20), ((13, 1, 6), 1), ((14, 0, -1), 16), ((14, 0, 6), 33), ((14, 1, 6), 2), ((15, 0, -2), 22), ((15, 0, 6), 91), ((15, 0, 7), 19), ((15, 0, 8), 3), ((15, 1, -2), 6), ((15, 1, 6), 17), ((15, 1, 7), 1), ((15, 2, -2), 1), ((15, 2, 6), 1)]
+dual without separate: dual (-1 dimension, -2 visibility) [((13, 0, -1), 16), ((13, 0, 6), 5), ((13, 1, 6), 1), ((14, 0, -1), 24), ((14, 0, 6), 25), ((14, 1, 6), 2), ((15, 0, 6), 107), ((15, 0, 7), 24), ((15, 0, 8), 4), ((15, 1, 6), 22), ((15, 1, 7), 2), ((15, 2, 6), 2)]
+scan m<=14 rho>=0 [((12, 0, 5), 17), ((12, 0, 6), 2), ((13, 0, 5), 381), ((13, 0, 6), 81), ((13, 0, 7), 16), ((13, 0, 8), 2), ((13, 1, 5), 12), ((13, 1, 6), 2), ((13, 2, 5), 64), ((14, 0, 5), 906), ((14, 0, 6), 516), ((14, 0, 7), 161), ((14, 0, 8), 19), ((14, 1, 5), 259), ((14, 1, 6), 109), ((14, 1, 7), 15)]
+scan m<=14 rho>=1 [((13, 0, 5), 1)]
+rc=0 sek=75

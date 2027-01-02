@@ -1,0 +1,16 @@
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+circuit controls (full normal spans, exact deficits) [(2, 12), (3, 32), (4, 64), (5, 56), (6, 28), (7, 8), (8, 1)]
+wide K4 controls [(2, 49), (3, 42), (4, 45), (8, 47), (12, 47), (24, 62)]
+universal counterprobe mixed 2-circuit m,o,D0,class rank,defect (6, 7, 12, 6, 0)
+universal counterprobe pure 4-circuit m,o,D0,class rank,defect (22, 24, 42, 24, 1)
+universal counterprobe mixed 4-circuit m,o,D0,class rank,defect (22, 24, 43, 23, 0)
+two equal centres: rare colour incidence 1 at each outer point
+three distinct centres 1 S 15 normal excess 3
+three distinct centres 2 S 30 normal excess 6
+three distinct centres 4 S 60 normal excess 12
+three distinct centres 8 S 120 normal excess 24
+Brent control 79 m 16 r 79 b 2 S 20 normal excess 0 defect 0
+Brent control 109 m 22 r 109 b 3 S 29 normal excess 1 defect 1
+Brent control three colour-cycled 79ers m 48 r 237 b 6 S 60 normal excess 0 defect 0
+commuting-centre Brent positive: joint colour dimensions [2, 2, 2]

@@ -1,0 +1,8 @@
+done t 2 Counter() tested 0
+candidate 3 22 24 affine dim 7 [[], [], [], []] [[7], [5], [3], [1]]
+candidate affine 128 valid single colour projectors 27 valid triples 0
+done t 3 Counter({'uncolored candidates': 18, 'systems': 1}) tested 1
+done t 4 Counter({'uncolored candidates': 18, 'systems': 1}) tested 1
+done t 5 Counter({'uncolored candidates': 18, 'systems': 1}) tested 1
+done t 6 Counter({'uncolored candidates': 18, 'systems': 1}) tested 1
+done t 7 Counter({'uncolored candidates': 18, 'systems': 1}) tested 1
