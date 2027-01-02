@@ -1,0 +1,105 @@
+== orbits ==
+h 1 orbits 3 subspaces 511
+h 2 orbits 17 subspaces 43435
+h 3 orbits 95 subspaces 788035
+h 4 orbits 239 subspaces 3309747
+h 5 orbits 239 subspaces 3309747
+== case 1, raw counting ==
+case 1 spaces 65 regular 951 atoms 12510 trials 387810 rank 2684 compatible 12
+survivor space 1,160 h 2 x 1 y 161 left 3 sig 4  (planes 2)
+survivor space 1,160 h 2 x 1 y 161 left 5 sig 2  (planes 2)
+survivor space 1,160 h 2 x 1 y 161 left 7 sig 6  (planes 2)
+survivor space 1,160 h 2 x 160 y 161 left 3 sig 4  (planes 2)
+survivor space 1,160 h 2 x 160 y 161 left 5 sig 2  (planes 2)
+survivor space 1,160 h 2 x 160 y 161 left 7 sig 6  (planes 2)
+== case 1, reduced ==
+case 1 spaces 38 regular 951 atoms 6255 trials 193905 rank 1342 compatible 6
+survivor space 1,160 h 2 x 1 y 161 left 3 sig 4  (planes 1)
+survivor space 1,160 h 2 x 1 y 161 left 5 sig 2  (planes 1)
+survivor space 1,160 h 2 x 1 y 161 left 7 sig 6  (planes 1)
+survivor space 1,160 h 2 x 160 y 161 left 3 sig 4  (planes 1)
+survivor space 1,160 h 2 x 160 y 161 left 5 sig 2  (planes 1)
+survivor space 1,160 h 2 x 160 y 161 left 7 sig 6  (planes 1)
+== case 1 on the explicit space <160,1>, with planes ==
+explicit space h 2 sumLam 25 spanPD 3 (need >= 2) contraction rank 3
+space 160,1 h 2 x 160 y 161 left 3 sig 4  plane 0 2 4 6
+space 160,1 h 2 x 160 y 161 left 5 sig 2  plane 0 4 2 6
+space 160,1 h 2 x 160 y 161 left 7 sig 6  plane 0 2 6 4
+space 160,1 h 2 x 1 y 161 left 3 sig 4  plane 0 2 4 6
+space 160,1 h 2 x 1 y 161 left 5 sig 2  plane 0 4 2 6
+space 160,1 h 2 x 1 y 161 left 7 sig 6  plane 0 2 6 4
+case 1 spaces 1 regular 9 atoms 27 trials 837 rank 6 compatible 6
+survivor space 160,1 h 2 x 1 y 161 left 3 sig 4  (planes 1)
+survivor space 160,1 h 2 x 1 y 161 left 5 sig 2  (planes 1)
+survivor space 160,1 h 2 x 1 y 161 left 7 sig 6  (planes 1)
+survivor space 160,1 h 2 x 160 y 161 left 3 sig 4  (planes 1)
+survivor space 160,1 h 2 x 160 y 161 left 5 sig 2  (planes 1)
+survivor space 160,1 h 2 x 160 y 161 left 7 sig 6  (planes 1)
+== case 2, raw counting ==
+case 2 spaces 100 regular 3891 atoms 64782 trials 971730 rank 12360 compatible 36
+survivor space 1,160 h 2 x 1 y 160 left 3 delta 1  (planes 1)
+survivor space 1,160 h 2 x 1 y 160 left 3 delta 2  (planes 1)
+== case 2, reduced ==
+case 2 spaces 73 regular 3891 atoms 32391 trials 485865 rank 6180 compatible 18
+survivor space 1,160 h 2 x 1 y 160 left 3 delta 1  (planes 1)
+survivor space 1,160 h 2 x 1 y 160 left 5 delta 1  (planes 1)
+== h = 1 included (prose excludes it by an argument) ==
+case 1 spaces 39 regular 954 atoms 6255 trials 193905 rank 1342 compatible 6
+case 2 spaces 74 regular 3894 atoms 32391 trials 485865 rank 6180 compatible 18
+== normal forms ==
+pairs (g,k) fixing 1 and 160: 6
+distinct point changes k: 6
+orbit of the left point 3 under these k: [3, 5, 7]
+case 1: every survivor maps to (1,161), left 3: True
+case 1: d with 3 x d = 4: [1, 2]
+case 2: ordered bases of D: 6 (one GL2 orbit)
+case 2: delta values per left point: {3: [1, 2], 5: [1, 4], 7: [1, 6]}
+== <2,2,3> projection ==
+pairing J2-swapped
+inactive span 12 with targets 15
+split nonzero quadratics [1, 2, 3, 4, 5, 6] of 7 nonzero
+triples 343 (all nonzero quadratics), (active types, extra rank, missing targets): count
+  (0, 0, 3) 214
+  (1, 1, 3) 96
+  (2, 2, 2) 33
+max active types 2 ; no triple spans the targets
+max active types 2 ; no triple spans the targets
+== sensitivity (parallel) ==
+ref/sens-1_nobudget.txt
+      6    1,160
+      1 case 1 spaces 483 regular 205029 atoms 3436767 trials 106539777 rank 1774 compatible 6
+ref/sens-1_nospan.txt
+      6    1,160
+      1 case 1 spaces 41 regular 990 atoms 6420 trials 199020 rank 1342 compatible 6
+ref/sens-1_nospan_nobudget.txt
+      6    1,160
+      1 case 1 spaces 563 regular 216732 atoms 3643278 trials 112941618 rank 1774 compatible 6
+ref/sens-2_nobudget.txt
+     18    1,160
+      1 case 2 spaces 483 regular 205029 atoms 3436767 trials 51551505 rank 192292 compatible 18
+ref/sens-2_nospan.txt
+     18    1,160
+      1 case 2 spaces 78 regular 4026 atoms 33564 trials 503460 rank 6180 compatible 18
+ref/sens-2_nospan_nobudget.txt
+     18    1,160
+      1 case 2 spaces 563 regular 216732 atoms 3643278 trials 54649170 rank 192319 compatible 18
+== comparison with the filed outputs ==
+OK   ausgabe.txt line 1: h 1 spaces 511 orbits 3; rebuild (3, 511)
+OK   ausgabe.txt line 2: h 2 spaces 43435 orbits 17; rebuild (17, 43435)
+OK   ausgabe.txt line 3: h 3 spaces 788035 orbits 95; rebuild (95, 788035)
+OK   ausgabe.txt line 4: h 4 spaces 3309747 orbits 239; rebuild (239, 3309747)
+OK   ausgabe.txt line 5: h 5 spaces 3309747 orbits 239; rebuild (239, 3309747)
+OK   trio.txt line 1: h 1 spaces 511 orbits 3; rebuild (3, 511)
+OK   trio.txt line 2: h 2 spaces 43435 orbits 17; rebuild (17, 43435)
+OK   trio.txt line 3: h 3 spaces 788035 orbits 95; rebuild (95, 788035)
+OK   trio.txt line 4: h 4 spaces 3309747 orbits 239; rebuild (239, 3309747)
+OK   trio.txt line 5: h 5 spaces 3309747 orbits 239; rebuild (239, 3309747)
+OK   ausgabe.txt line 6: spaces 65 regular 951 trials 387810 rank 2684 compatible 12 ; rebuild (65, 951, 387810, 2684, 12)
+OK   trio.txt line 6: spaces 100 regular 3891 trials 971730 rank 12360 compatible 36 ; rebuild (100, 3891, 971730, 12360, 36)
+OK   ausgabe.txt lines 7-12: 6 survivors (x, y, left, sig); rebuild 6, other spaces 0
+OK   trio.txt lines 7-42: 36 survivors (x, y, left, delta); rebuild 36, other spaces 0
+comparison OK
+
+real	7m34.992s
+user	20m4.379s
+sys	0m0.860s

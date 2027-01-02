@@ -1,0 +1,14 @@
+explicit space h 2 sumLam 25 spanPD 3 (need >= 2) contraction rank 3
+space 160,1 h 2 x 160 y 161 left 3 sig 4  plane 0 2 4 6
+space 160,1 h 2 x 160 y 161 left 5 sig 2  plane 0 4 2 6
+space 160,1 h 2 x 160 y 161 left 7 sig 6  plane 0 2 6 4
+space 160,1 h 2 x 1 y 161 left 3 sig 4  plane 0 2 4 6
+space 160,1 h 2 x 1 y 161 left 5 sig 2  plane 0 4 2 6
+space 160,1 h 2 x 1 y 161 left 7 sig 6  plane 0 2 6 4
+case 1 spaces 1 regular 9 atoms 27 trials 837 rank 6 compatible 6
+survivor space 160,1 h 2 x 1 y 161 left 3 sig 4  (planes 1)
+survivor space 160,1 h 2 x 1 y 161 left 5 sig 2  (planes 1)
+survivor space 160,1 h 2 x 1 y 161 left 7 sig 6  (planes 1)
+survivor space 160,1 h 2 x 160 y 161 left 3 sig 4  (planes 1)
+survivor space 160,1 h 2 x 160 y 161 left 5 sig 2  (planes 1)
+survivor space 160,1 h 2 x 160 y 161 left 7 sig 6  (planes 1)

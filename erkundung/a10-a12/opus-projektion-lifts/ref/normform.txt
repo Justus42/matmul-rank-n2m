@@ -1,0 +1,7 @@
+pairs (g,k) fixing 1 and 160: 6
+distinct point changes k: 6
+orbit of the left point 3 under these k: [3, 5, 7]
+case 1: every survivor maps to (1,161), left 3: True
+case 1: d with 3 x d = 4: [1, 2]
+case 2: ordered bases of D: 6 (one GL2 orbit)
+case 2: delta values per left point: {3: [1, 2], 5: [1, 4], 7: [1, 6]}
