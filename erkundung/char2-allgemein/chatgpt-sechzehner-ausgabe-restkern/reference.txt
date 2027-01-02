@@ -1,0 +1,97 @@
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+1 1 0 r 63 width 0 rank 0 group nonzero 0
+1 1 1 r 63 width 2 rank 1 group nonzero 0
+1 1 2 r 63 width 0 rank 0 group nonzero 0
+1 1 3 r 63 width 0 rank 0 group nonzero 0
+1 1 4 r 63 width 0 rank 0 group nonzero 0
+1 1 5 r 63 width 2 rank 1 group nonzero 0
+1 1 6 r 63 width 0 rank 0 group nonzero 0
+1 1 7 r 63 width 0 rank 0 group nonzero 0
+1 2 0 r 84 width 18 rank 84 group nonzero 7
+FOUND [True, True, True, True, True, True] 6
+Brent full 18 174
+both actual output frames verified; genuinely positive group defect
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+79 sigma3 0 dim W,F {2} {2} pair right intersection ranks [2, 3] all rank 6
+109 sigma3 1 dim W,F {3} {2} pair right intersection ranks [2, 3] all rank 6
+actual pair model sigma3 87 W,F [2, 2, 2] [2, 2, 2] pair intersection 1 square ranks [4, 4, 4] 12
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+m,r,σ3,Delta,b,S,Hs,Hright,Htensor,Hcolors 16 79 0 0 2 20 20 6 16 [6, 6, 8]
+79 N,z,d,dl,ed,A,ac,g0,amb,r0,QB,b,t,dpure 5 1 1 1 0 0 0 0 0 2 2 2 0 0
+m,r,σ3,Delta,b,S,Hs,Hright,Htensor,Hcolors 22 109 1 1 3 29 29 8 23 [9, 12, 8]
+109 N,z,d,dl,ed,A,ac,g0,amb,r0,QB,b,t,dpure 7 1 0 0 0 0 0 0 0 3 4 3 0 0
+m,r,σ3,Delta,b,S,Hs,Hright,Htensor,Hcolors 18 174 87 83 0 0 0 0 0 [0, 0, 0]
+actual_pair N,z,d,dl,ed,A,ac,g0,amb,r0,QB,b,t,dpure 0 18 54 54 54 14 0 14 83 14 14 0 1 0
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+symbol [194, 474, 451, 255] kernel [4, 0, 1, 0] affine values [4, 5, 5, 4, 4, 5, 5]
+point rank tested all 128 and 78125 arrangements for widths 1,2
+higher width controls 2500; both inequalities hold
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+eq rank 50 vars 168
+group defect coeff rank 6 square output moment rank 4 intersection rank 0
+all normal weight moment rank 6 with group 12
+relations only B/M []
+target row rank 8 with B 14
+universal right 118 full path ranks [64, 64, 64]
+beta gamma width 6 D colors [5, 5, 5] D0 15 total density 2.5
+two square outputs width 4 D colors [0, 0, 0] D0 0 total density 0.0
+all normal moments width 6 D colors [0, 0, 0] D0 0 total density 0.0
+beta gamma & square width 10 D colors [5, 5, 5] D0 15 total density 1.5
+beta gamma & all normal width 12 D colors [5, 5, 5] D0 15 total density 1.25
+all target rows width 8 D colors [0, 0, 0] D0 0 total density 0.0
+beta gamma & target rows width 14 D colors [5, 5, 5] D0 15 total density 1.0714285714285714
+everything width 16 D colors [5, 5, 5] D0 15 total density 0.9375
+universal pair D0 192 class rank 42 o 42 complement 162
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+pair Bmom rank 6 with all square 14
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+shrunk witness 14 149 84 trial 7
+shrunk actual frame dimensions [2, 2, 2] pair intersection 1
+m,r,σ3,Delta,b,S,Hs,Hright,Htensor,Hcolors 14 149 98 89 0 0 0 0 0 [0, 0, 0]
+exact LP feasibility: 152 inequalities; m/k = 882847/96696 r/m = 4317539/882847
+theta 3502039/14794488
+sig 7220551/14794488
+xi 0
+lam 2523838/1849311
+ccls 0
+UB 1289743303/443834640
+dp 1068305/1643832
+dc 0
+a 299117/4931496
+ac 299117/4931496
+beta 4001081/14794488

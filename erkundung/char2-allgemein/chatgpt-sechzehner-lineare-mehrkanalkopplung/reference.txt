@@ -1,0 +1,52 @@
+F4 normal compatible class extraction 1008 504 228 228
+explicit F4 lift verified on every local state: 672
+class-kernel six-point extension: 7/7 exact
+GLOBAL rank price cl,ea,delta,res 0 0 0 0 raw lower 4 visible 4 visible lower 4 projection count loss 0
+raw kernel normal cuts [2, 2, 2, 0, 0, 0, 0]
+per-color D ranks [4, 4, 4]
+raw mask rank 6 joint compensator rank 4 raw weighted map rank 4 raw domain 6
+s0.json m,r,N,3b,w,sigma3 16 79 5 6 6 [0, 0, 0] common [0, 0, 0] gauge-rank 0 overlap/local 31 31 Y 62 B/D/quot/price 62 58 58 62 dual-excess 0 path lower/sum 62 62
+GLOBAL rank price cl,ea,delta,res 0 0 0 1 raw lower 4 visible 4 visible lower 3 projection count loss 2
+raw kernel normal cuts [2, 2, 2, 0, 0, 0, 0]
+per-color D ranks [4, 4, 4]
+raw mask rank 6 joint compensator rank 4 raw weighted map rank 4 raw domain 6
+3x2x17-r84-gf2.json m,r,N,3b,w,sigma3 17 84 5 6 6 [0, 0, 0] common [0, 0, 0] gauge-rank 0 overlap/local 32 32 Y 66 B/D/quot/price 64 61 59 66 dual-excess 2 path lower/sum 64 64
+GLOBAL rank price cl,ea,delta,res 0 0 0 1 raw lower 4 visible 4 visible lower 3 projection count loss 2
+raw kernel normal cuts [2, 2, 2, 0, 0, 0, 0]
+per-color D ranks [4, 4, 4]
+raw mask rank 6 joint compensator rank 4 raw weighted map rank 4 raw domain 6
+3x2x18-r89-gf2.json m,r,N,3b,w,sigma3 18 89 5 6 6 [0, 0, 0] common [0, 0, 0] gauge-rank 0 overlap/local 34 32 Y 70 B/D/quot/price 68 60 58 70 dual-excess 2 path lower/sum 64 68
+GLOBAL rank price cl,ea,delta,res 0 0 0 0 raw lower 6 visible 5 visible lower 5 projection count loss 0
+raw kernel normal cuts [3, 3, 3, 0, 0, 0, 0]
+per-color D ranks [5, 5, 5]
+raw mask rank 9 joint compensator rank 5 raw weighted map rank 6 raw domain 9
+k4-actual.json m,r,N,3b,w,sigma3 22 109 7 9 8 [0, 1, 0] common [0, 0, 0] gauge-rank 0 overlap/local 42 41 Y 85 B/D/quot/price 85 76 76 85 dual-excess 0 path lower/sum 82 85
+GLOBAL rank price cl,ea,delta,res 1 0 0 12 raw lower 2 visible 4 visible lower -10 projection count loss 27
+raw kernel normal cuts [2, 2, 2, 0, 0, 0, 0]
+per-color D ranks [4, 4, 4]
+raw mask rank 6 joint compensator rank 4 raw weighted map rank 4 raw domain 6
+c_positive.json m,r,N,3b,w,sigma3 16 81 2 6 6 [0, 0, 0] common [0, 0, 0] gauge-rank 0 overlap/local 19 19 Y 64 B/D/quot/price 40 58 38 60 dual-excess 20 path lower/sum 41 41
+GLOBAL rank price cl,ea,delta,res 1 5 38 36 raw lower -10 visible 0 visible lower -112 projection count loss 48
+raw kernel normal cuts [0, 1, 0, 1, 0, 1, 0]
+per-color D ranks [0, 0, 0]
+raw mask rank 3 joint compensator rank 0 raw weighted map rank 2 raw domain 3
+dual-shrink.json m,r,N,3b,w,sigma3 4 48 0 3 1 [22, 20, 24] common [0, 0, 0] gauge-rank 0 overlap/local 0 0 Y 6 B/D/quot/price 0 0 0 0 dual-excess 0 path lower/sum 0 0
+GLOBAL rank price cl,ea,delta,res 1 5 35 36 raw lower -10 visible 0 visible lower -112 projection count loss 48
+raw kernel normal cuts [0, 0, 0, 0, 0, 0, 0]
+per-color D ranks [0, 0, 0]
+raw mask rank 3 joint compensator rank 0 raw weighted map rank 3 raw domain 3
+normal-counter.json m,r,N,3b,w,sigma3 4 48 0 3 0 [24, 18, 24] common [0, 0, 0] gauge-rank 0 overlap/local 0 0 Y 6 B/D/quot/price 0 0 0 0 dual-excess 0 path lower/sum 0 0
+GLOBAL rank price cl,ea,delta,res 1 0 0 9 raw lower 0 visible 0 visible lower -19 projection count loss 29
+raw kernel normal cuts [1, 1, 1, 0, 0, 0, 0]
+per-color D ranks [0, 0, 0]
+raw mask rank 2 joint compensator rank 0 raw weighted map rank 2 raw domain 3
+normal-circuit.json m,r,N,3b,w,sigma3 4 29 0 3 1 [3, 2, 5] common [0, 0, 0] gauge-rank 0 overlap/local 0 0 Y 23 B/D/quot/price 0 0 0 0 dual-excess 0 path lower/sum 0 0
+GLOBAL rank price cl,ea,delta,res 1 0 0 8 raw lower 0 visible 0 visible lower -21 projection count loss 12
+raw kernel normal cuts [1, 1, 1, 1, 1, 1, 2]
+per-color D ranks [0, 0, 0]
+raw mask rank 3 joint compensator rank 0 raw weighted map rank 1 raw domain 3
+weight-counter.json m,r,N,3b,w,sigma3 1 12 0 3 2 [4, 4, 5] common [0, 0, 0] gauge-rank 0 overlap/local 0 0 Y 5 B/D/quot/price 0 0 0 0 dual-excess 0 path lower/sum 0 0
+one-normal actual 4 29 (1, 1, 0, 2, 2)
+random independent procedures 400 positive b 6 raw<2b 5
+first raw<2b 1 12 1 1 0 3 1
+redundant palette: width 3 terms 105 product rank 27 formal completions valid/invalid on actual C 15 219

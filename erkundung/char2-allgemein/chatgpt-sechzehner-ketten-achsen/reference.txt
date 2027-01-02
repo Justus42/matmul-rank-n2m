@@ -1,0 +1,37 @@
+2 6 1008 756 370 370
+polynomial solution verified
+2 1 1008 756 370 371
+l 3 b 13 equations 882 unknowns 819 target 6 rank 381 381
+explicit lift verified states 5376
+l 2 b 9 equations 630 unknowns 567 target 6 rank 267 268
+genuine left block actual 1 m,r,Ω,added gap,b 39 202 32 16 2 zero C factors 0
+replayed chain 1 m 31 o 32 gap 0 all possible further lines 0 pure spaces [8, 10, 9, 9, 8, 9, 9]
+genuine left block positive 1 m,r,Ω,added gap,b 31 155 32 0 2 zero C factors 0
+compressed k,theta,xi,sigma1,sigma3,ea,Delta 0 0 1 0 [0, 1, 0] 0 1
+genuine left block actual 2 m,r,Ω,added gap,b 45 231 39 15 3 zero C factors 0
+replayed chain 2 m 38 o 39 gap 1 all possible further lines 0 pure spaces [11, 11, 13, 9, 11, 11, 11]
+genuine left block positive 2 m,r,Ω,added gap,b 38 189 39 1 3 zero C factors 0
+compressed k,theta,xi,sigma1,sigma3,ea,Delta 1 0 0 0 [0, 0, 0] 0 0
+s0.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 16 79 2 0 4 2 2 0 0 0 pure eigen [0, 0, 0, 0, 2, 0, 0, 0]
+3x2x17-r84-gf2.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 17 84 2 0 4 2 2 0 0 0 pure eigen [0, 0, 0, 0, 2, 0, 0, 0]
+3x2x18-r89-gf2.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 18 89 2 0 4 2 2 0 0 0 pure eigen [0, 0, 0, 0, 2, 0, 0, 0]
+k4-actual.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 22 109 3 0 6 3 3 0 0 0 pure eigen [0, 0, 0, 0, 3, 0, 0, 0]
+c_positive.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 16 81 2 1 4 2 1 1 0 1 pure eigen []
+dual-shrink.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 4 48 1 1 2 0 0 0 1 0 pure eigen []
+normal-counter.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 4 48 1 1 3 0 0 0 1 0 pure eigen []
+normal-circuit.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 4 29 1 1 2 1 0 1 0 3 pure eigen []
+weight-counter.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 1 12 1 1 1 2 0 2 -1 4 pure eigen []
+left1-actual.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 39 202 2 0 5 1 0 1 1 0 pure eigen []
+left2-actual.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 45 231 3 0 7 2 0 2 1 0 pure eigen []
+left1-positive.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 31 155 2 0 5 1 0 1 1 0 pure eigen []
+left2-positive.json m,r,b,c,raw,Kprime,goodaxes,residual,gap,chain 38 189 3 0 7 2 0 2 1 0 pure eigen []
+s0.json m,r,w,δfull 16 79 6 [0, 0, 0] aff rank [0, 0, 0] const [0, 0, 0] joint err [0, 0, 0] cut 6 local rank 31 DP 62 62 cut L 31 real/quot 58 58 Y 62
+3x2x17-r84-gf2.json m,r,w,δfull 17 84 6 [0, 0, 0] aff rank [0, 0, 0] const [0, 0, 0] joint err [0, 0, 0] cut 6 local rank 33 DP 66 66 cut L 33 real/quot 61 61 Y 66
+3x2x18-r89-gf2.json m,r,w,δfull 18 89 6 [0, 0, 0] aff rank [0, 0, 0] const [0, 0, 0] joint err [0, 0, 0] cut 6 local rank 33 DP 66 70 cut L 33 real/quot 60 60 Y 70
+k4-actual.json m,r,w,δfull 22 109 8 [0, 0, 0] aff rank [0, 0, 0] const [0, 0, 0] joint err [0, 0, 0] cut 8 local rank 41 DP 82 85 cut L 41 real/quot 76 76 Y 85
+c_positive.json m,r,w,δfull 16 81 6 [0, 0, 0] aff rank [0, 0, 0] const [0, 0, 0] joint err [0, 0, 0] cut 6 local rank 31 DP 66 66 cut L 31 real/quot 58 58 Y 64
+dual-shrink.json m,r,w,δfull 4 48 1 [10, 15, 14] aff rank [1, 1, 1] const [0, 0, 0] joint err [1, 1, 1] cut 0 local rank 0 DP 1 5 cut L 0 real/quot 0 0 Y 6
+normal-counter.json m,r,w,δfull 4 48 0 [13, 11, 13] aff rank [0, 0, 0] const [0, 0, 0] joint err [0, 0, 0] cut 0 local rank 0 DP 2 6 cut L 0 real/quot 0 0 Y 6
+normal-circuit.json m,r,w,δfull 4 29 1 [0, 0, 1] aff rank [0, 0, 0] const [0, 0, 0] joint err [0, 0, 0] cut 1 local rank 0 DP 10 23 cut L 0 real/quot 0 0 Y 23
+weight-counter.json m,r,w,δfull 1 12 2 [0, 2, 1] aff rank [0, 0, 0] const [0, 0, 0] joint err [0, 0, 0] cut 2 local rank 0 DP 4 5 cut L 0 real/quot 0 0 Y 5
+left2-positive.json m,r,w,δfull 38 189 9 [0, 0, 0] aff rank [0, 0, 0] const [0, 0, 0] joint err [0, 0, 0] cut 9 local rank 70 DP 141 150 cut L 70 real/quot 117 117 Y 150

@@ -1,0 +1,46 @@
+22 cases exported
+10 h 6 target 8 circuits 0 union 0 pairs 0 EXCLUDED
+18 h 7 target 9 circuits 5 union 0 pairs 1699 EXCLUDED
+62 h 7 target 9 circuits 4 union 0 pairs 2077 EXCLUDED
+106 h 6 target 8 circuits 33 union 0 pairs 73711 EXCLUDED
+1674 h 6 target 8 circuits 32 union 0 pairs 120843 EXCLUDED
+1770 h 6 target 8 circuits 39 union 0 pairs 131054 EXCLUDED
+2179 h 6 target 8 circuits 33 union 0 pairs 73840 EXCLUDED
+2275 h 6 target 8 circuits 65 union 0 pairs 147011 EXCLUDED
+3587 h 6 target 8 circuits 64 union 0 pairs 242631 EXCLUDED
+3683 h 6 target 8 circuits 71 union 0 pairs 252029 EXCLUDED
+4480 h 7 target 9 circuits 7 union 0 pairs 6083 EXCLUDED
+5120 h 6 target 8 circuits 0 union 0 pairs 0 EXCLUDED
+5888 h 6 target 8 circuits 0 union 0 pairs 0 EXCLUDED
+9216 h 7 target 9 circuits 6 union 0 pairs 2849 EXCLUDED
+31744 h 7 target 9 circuits 5 union 0 pairs 3949 EXCLUDED
+33283 h 7 target 9 circuits 6 union 0 pairs 1544 EXCLUDED
+42499 h 7 target 9 circuits 150 union 0 pairs 6816155 EXCLUDED
+42513 h 7 target 9 circuits 4 union 0 pairs 552784 EXCLUDED
+52099 h 7 target 9 circuits 4 union 0 pairs 2077 EXCLUDED
+54272 h 6 target 8 circuits 0 union 0 pairs 0 EXCLUDED
+55040 h 6 target 8 circuits 0 union 0 pairs 0 EXCLUDED
+55811 h 7 target 9 circuits 5 union 0 pairs 6640 EXCLUDED
+control8
+0 h 6 target 8 circuits 2 union 1 pairs 5 TWO_RELATIONS
+1 1 0
+2 2 1
+4 4 2
+7 7 3
+8 8 4
+16 16 5
+32 32 6
+56 56 7
+control8-bad
+0 h 6 target 8 circuits 0 union 0 pairs 0 EXCLUDED
+control9
+0 h 7 target 9 circuits 3 union 1 pairs 9 TWO_RELATIONS
+1 1 0
+2 2 1
+4 4 2
+8 8 3
+16 16 4
+31 31 5
+32 32 6
+64 64 7
+103 103 8

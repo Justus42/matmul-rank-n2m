@@ -1,0 +1,17 @@
+full quotient intersection lattice 967 [(1, 63), (2, 771), (3, 96), (4, 35), (5, 2)]
+all saturated label dimensions sum 79
+nonempty labels 30 triple direct tests 4060
+exterior 5 subsets 142506 relation cases 192 kernel dimensions [(2, 185), (3, 6), (4, 1)] rank tests 960
+exterior 6 subsets 593775 relation cases 2530 kernel dimensions [(2, 2356), (3, 147), (4, 27)] rank tests 2530
+binary pair sum histogram [(1, 35145), (2, 144)]
+counterprobe dimension 5: 7 selected rows, span 5
+20 actual exchange lifts: rank/cost hist [((0, 79), 4), ((1, 81), 4), ((2, 82), 4), ((3, 83), 4), ((4, 84), 4)]
+counterprobe two new directions: added quotient dimensions 2 label gains 10 kernel 8
+counterprobe triple direct only: six vectors rank four
+s0.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 16 79 2 0 20 [0, 0, 0] [0, 0, 0] 16 [2, 2, 2] 2 4
+3x2x17-r84-gf2.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 17 84 2 0 20 [0, 0, 0] [0, 0, 0] 16 [2, 2, 2] 2 4
+3x2x18-r89-gf2.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 18 89 2 0 21 [0, 0, 0] [0, 0, 0] 17 [2, 2, 2] 2 4
+k4-actual.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 22 109 3 0 29 [0, 1, 0] [0, 1, 0] 22 [3, 3, 3] 3 6
+c_positive.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 16 81 2 0 20 [0, 0, 0] [0, 0, 0] 16 [2, 2, 2] 2 4
+dual-shrink.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 4 48 1 5 21 [22, 20, 24] [5, 5, 5] 3 [1, 1, 1] 1 3
+OK

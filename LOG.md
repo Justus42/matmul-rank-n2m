@@ -13115,3 +13115,50 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - **Dot, drei Berichte zum Sechzehner-Satz** (ohne Auftragsdatei) unter `erkundung/char2-allgemein/`: `chatgpt-sechzehner-fano-k4`, `-normalsyndrom`, `-fano-mrd`. Behauptet ist m ≥ 16k + 17l für alle straffen punktdirekten binären Verfahren, über den Gruppenpreis S + ΔΩ ≥ 10b mit festem MRD-Zertifikat, dazu die allgemeine Bilanz m ≥ 16k + 17l + 8(σ₂+σ₃) − 10(σ₁+ΔΩ). Offen bleiben Klassen- und Punkt-Farb-Defekt. Alle Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-dot.txt`). Kopfzeile und der Hinweis zu Dots Statuswörtern sind vom Begleitchat ergänzt. Die vier Logdateien im Prüferordner von fano-k4 sind trotz `.gitignore` mit aufgenommen, weil `SHA256SUMS` sie verlangt.
 - `stand.yml`: neue Einträge `f2-sechzehner-mrd`, `f2-steigung-stabilitaet` (gerechnet); `f2-astra-summenkern-vierzehn`, `f2-m15-astra-register` gegengelesen; drei Aufträge zurück.
 - **Neuer Auftrag:** `opus-gegenlesung-sechzehner-mrd` (Effort high wegen der Tragweite).
+
+## Begleitchat, tausenddreiundachtzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- #2278 gemergt.
+- **Dot, sechs weitere Berichte zum Sechzehner-Satz** (ohne Auftragsdatei, Fortsetzung von `chatgpt-sechzehner-fano-mrd`) unter `erkundung/char2-allgemein/`:
+  - `chatgpt-sechzehner-defektpreis`: GP4 und ST16⁺ (σ₁-Koeffizient −8 statt −10); alle straffen binären Verfahren m ≥ 11k; Gleichheitsrest beschrieben.
+  - `-farbausrichtung`: Am straffen Rand m = 11k ist die Farbausrichtung erzwungen, der Gleichheitsrest fällt. Dazu straff uniform m ≥ (11 + 1/2300000)k, also r/m strikt über 54/11 innerhalb der straffen Klasse.
+  - `-frobenius-gewichte`: Gruppenpreis ohne Klassenunabhängigkeit (GC, Kosten nur c = dim(Λ ∩ Klassenkern)); Frobenius-Gewichte über F₈.
+  - `-ausgabe-restkern`: YC, Punkt-Rangsätze, dualer Zielpunktlift; nichtminimales Gegenbeispiel zu pauschaler Ausgaberahmen-Direktheit.
+  - `-kopienreparatur` und `-produktspann`: Starrheit der 79er-Blöcke gegen eine neue Punktlinie bzw. eine neue Produktspannrichtung; dualer Dreifarbenpreis DH mit Gegenzeugen.
+  - Der allgemeine Sechzehner-Satz bleibt nach Dots eigener Aussage offen; die unbedingte Steigung (Nacht-LP-Ecke) ändert sich nicht.
+- Alle sechs Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-defektrunden.txt`). Kopfzeile und Hinweis zu Dots Statuswörtern vom Begleitchat ergänzt.
+- `stand.yml`: sechs neue Einträge `f2-sechzehner-*` (gerechnet). Mehrere Schritte bauen auf dem MRD-Zertifikat, dessen Gegenlesung (`opus-gegenlesung-sechzehner-mrd`) läuft; eine gebündelte Gegenlesung der Defektrunden folgt erst danach.
+
+## Begleitchat, tausendvierundachtzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gestapelt auf #2280 (noch nicht gemergt).
+- **Dot, fünf weitere Berichte zum Sechzehner-Satz** (ohne Auftragsdatei) unter `erkundung/char2-allgemein/`:
+  - `chatgpt-sechzehner-quotientennaehte` und `-quotientenreste`: Alle 65.535 binären Rechts-Einlinienquotienten des konkreten 79ers liefern keinen 74er, auch bei freier Neuwahl der Produkte im projizierten Spann. Die letzten 22 Geraden fallen durch ein Kurzrelationszertifikat (C++-Prüfer). Dazu die Sätze Q/P4 für Kopien und die Normalenpreise NM/YN. Keine Aussage über 74er außerhalb dieser Quotientenklasse.
+  - `-kubische-doppelkopplung`: gemeinsame Eichung der Y-Matrizen (CY), Rang-23-Zertifikat, Sichtbarkeitspreis.
+  - `-lineare-mehrkanalkopplung`: Kanalpreis YK über ein festes F₄-Zertifikat, Lokalität LT2, Minimalitätspreis ZP3; die Identifikation mit echten C-Faktoren braucht Produktunabhängigkeit (Gegenprobe, gilt auch für die kubische Lieferung).
+  - `-ketten-achsen`: K3 und AP (Achsen-/Rang-Dichotomie), dazu ein echter straffer punktdirekter 38/189-Algorithmus (nicht minimal) als Gegenprobe gegen das pauschale Streichen kurzer Linksblöcke.
+  - Der allgemeine Sechzehner-Satz bleibt nach Dots Aussage offen; keine neue unbedingte Steigung.
+- Alle fünf Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-quotienten-kanaele.txt`). Kopfzeile und Statuswort-Hinweis vom Begleitchat ergänzt.
+- `stand.yml`: fünf neue Einträge `f2-sechzehner-*` (gerechnet).
+
+## Begleitchat, tausendfünfundachtzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gestapelt auf #2281 (und damit #2280), beide noch nicht gemergt.
+- Gemergt: **#2279** (Opus, `opus-gegenlesung-sechzehner-mrd`):
+  - Dots Kette trägt bis m ≥ 16k + 17l im straffen punktdirekten Fall, mit Präzisierungen; ST16Δ trägt ebenfalls.
+  - Nach Opus' §1.7 hat jeder 69er und jeder 74er σ₁ + ΔΩ ≥ 1. Der punktdirekte Teil des straffen Zweigs fällt ohne Rangeingänge. Kein Zweig der Klasse θ ≥ 1 fällt; das Hindernis ist −10σ₁.
+  - Schneller Prüfer vom Begleitchat nachgelaufen, gleich (im vollständigen Baum `erkundung`, weil er Eingaben aus `steigung-fuenf/pappus` liest); der Modus „voll“ nicht.
+  - `f2-sechzehner-mrd` steht jetzt auf gegengelesen, der Auftrag auf zurück.
+- **Dot, Serie XV–XX und Übergabe** unter `erkundung/char2-allgemein/`:
+  - `chatgpt-sechzehner-exakter-gruppenpreis` (GP★/SG★/AX★), `-normaldefekt-leiter` (NL, GP_N), `-viermultiplikatoren-mischachsen` (echte 216/1068-Gegenprobe zur Vier-Multiplikatoren-Direktheit), `-universeller-defekt-rangbasis` (UD/VND, SG-U, RB, stabiler 109er-Farbabschluss), `-rangcode-matrixwechsel` (RC, RP, BF) und `-abspaltung-labelalgebra` (AQ/AK/APQ, BQ, AKF/IR).
+  - Dazu Dots Übergabe `chatgpt-sechzehner-uebergabe.md` mit Dateiwegweiser und fünf Gegenlesepaketen P1–P5.
+  - Nach Dots eigener Aussage ist der allgemeine Sechzehner-Satz weiter offen und die unbedingte Steigung unverändert. Dot pausiert bis zu einem neuen Auftrag.
+- Alle sechs Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-serienende.txt`). Kopfzeile und Statuswort-Hinweis vom Begleitchat ergänzt.
+- `stand.yml`: sechs neue Einträge `f2-sechzehner-*` (gerechnet).
+- **Neuer Auftrag:** `opus-gegenlesung-sechzehner-gruppenpreis-exakt` (Paket P1: XV und XVIII, Effort high wegen der Tragweite). P2 und P3 folgen nach dem Urteil zu P1.

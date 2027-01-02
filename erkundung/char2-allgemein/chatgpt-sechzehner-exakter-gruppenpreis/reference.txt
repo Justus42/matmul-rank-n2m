@@ -1,0 +1,32 @@
+normal L/range syndrome rank 39 8
+primary global gamma: state rank 16 gamma form 37496 z=0 equals sum common a_P
+silent row 0 rank 45 states independently checked 21504
+silent row 1 rank 45 states independently checked 21504
+silent row 2 rank 45 states independently checked 21504
+converse silent ℓ 1 32 scalar states checked
+converse silent ℓ 2 32 scalar states checked
+converse silent ℓ 4 32 scalar states checked
+s0.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 0 2 0 6 0 0 0 S 20 lower 20
+3x2x17-r84-gf2.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 0 2 0 6 0 0 0 S 20 lower 20
+3x2x18-r89-gf2.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 0 2 0 6 1 0 0 S 21 lower 21
+k4-actual.json b,c,δ,J,d,Csyn,eta,CP,bonus 3 0 1 3 0 10 0 0 0 S 29 lower 29
+c_positive.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 1 0 2 0 6 0 0 0 S 20 lower 19
+dual-shrink.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 1 62 0 1 0 8 0 3 S 21 lower -42
+normal-counter.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 1 59 0 1 0 8 0 3 S 21 lower -39
+normal-circuit.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 1 2 0 1 6 2 3 3 S 9 lower 9
+weight-counter.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 1 5 2 -1 7 0 0 -3 S 6 lower 1
+left1-actual.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 0 1 1 3 4 0 3 S 27 lower 27
+left2-actual.json b,c,δ,J,d,Csyn,eta,CP,bonus 3 0 0 2 1 6 3 0 3 S 36 lower 36
+left1-positive.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 1 1 1 3 4 0 3 S 27 lower 26
+left2-positive.json b,c,δ,J,d,Csyn,eta,CP,bonus 3 0 0 2 1 6 3 0 3 S 36 lower 36
+eta-scalar13.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 0 0 0 1 0 0 0 3 S 13 lower 13
+s0.json b,j,a,δsyn 2 2 2 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+3x2x17-r84-gf2.json b,j,a,δsyn 2 2 2 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+3x2x18-r89-gf2.json b,j,a,δsyn 2 2 2 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+k4-actual.json b,j,a,δsyn 3 3 3 1 axis sectors (dim,good,eigen by direction) [(0, 3, 3, [0, 0, 0, 0, 3, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+left2-positive.json b,j,a,δsyn 3 2 0 0 axis sectors (dim,good,eigen by direction) [(0, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+eta-scalar13.json b,j,a,δsyn 1 0 0 0 axis sectors (dim,good,eigen by direction) [(0, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+mixed 3×79 b,j,a,δsyn 6 6 6 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (2, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0])]
+mixed 2×79 plus left2 b,j,a,δsyn 7 6 4 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0])]
+genuine left block scalar13 0 m,r,Ω,added gap,b 12 60 12 1 1 zero C factors 0
+fresh scalar13 reconstruction b,c,δ,J,d,Csyn,eta,CP,bonus 1 0 0 0 1 0 0 0 3 S 13 lower 13

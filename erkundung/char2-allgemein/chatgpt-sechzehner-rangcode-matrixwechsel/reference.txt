@@ -1,0 +1,47 @@
+rank-one exact vs exhaustive 80 66 14
+rank formula randomized exact 800
+small arbitrary graph tests 160 generated, rank-code decision agrees
+s0.json side B kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+s0.json side C kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+k4-actual.json side B kernel 1 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 91
+k4-actual.json side C kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+left1-positive.json side B kernel 1 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 3
+left1-positive.json side C kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+left2-positive.json side B kernel 2 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 1330
+left2-positive.json side C kernel 1 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 3
+aug1.json side B kernel 1 intrinsic droppable 1
+compression certificate [(1, 1)] examined 1
+aug1.json side C old span already dependent
+aug3.json side B kernel 1 intrinsic droppable 3
+compression from free directions
+aug3.json side C old span already dependent
+mixed-mult.json side B kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+mixed-mult.json side C kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+s0.json relation rank 0 free 0 nonvertical pair intersections 0 explicit shortened rank None
+k4-actual.json relation rank 1 free 0 nonvertical pair intersections 0 explicit shortened rank None
+left2-positive.json relation rank 2 free 0 nonvertical pair intersections 0 explicit shortened rank None
+normal-circuit.json relation rank 36 free 0 nonvertical pair intersections 0 explicit shortened rank None
+aug1.json relation rank 1 free 1 nonvertical pair intersections 0 explicit shortened rank 109
+aug3.json relation rank 1 free 3 nonvertical pair intersections 0 explicit shortened rank 109
+mixed-mult.json relation rank 0 free 0 nonvertical pair intersections 0 explicit shortened rank None
+normal-circuit.json triple [(3, 1), (6, 1), (7, 1)] examined 1 shortened 24
+dual-shrink.json triple none; projected candidates 0
+weight-counter.json triple none; projected candidates 0
+s0.json maximum membership dimensions 1 1 negative rank-one move (False, 0)
+k4-actual.json maximum membership dimensions 1 1 negative rank-one move (False, 0)
+left1-positive.json maximum membership dimensions 2 1 negative rank-one move (False, 0)
+left2-positive.json maximum membership dimensions 2 2 negative rank-one move (False, 0)
+mixed-mult.json maximum membership dimensions 1 1 negative rank-one move (False, 0)
+s0.json two triangles flower {(False, False): 13842, (True, False): 108} examples []
+k4-actual.json two triangles flower {(False, False): 13839, (False, True): 3, (True, False): 108} examples []
+mixed-mult.json two triangles flower {(False, False): 18881, (True, False): 184} examples []
