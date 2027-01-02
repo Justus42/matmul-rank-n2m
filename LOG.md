@@ -13095,3 +13095,10 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - Strukturaussagen (ohne neue unbedingte Zahl): u. a. Hilbertmodul (VIII), Fano-Farbalgebra mit Korollar D0 (IX), Gale-Frobenius (X), Spur-null-Fluss (XI).
 - `stand.yml`: neue Einträge `f2-steigung-f4-fano`, `f2-steigung-f4-konduktor`, `f2-steigung-nacht-struktur` (gerechnet); Hinweise an `f2-steigung-singer-rangzertifikat` und `f2-steigung-projektor-zweifarben` nachgezogen.
 - **Neuer Auftrag:** `antigravity-gegenlesung-steigung-struktur` (VIII–XI, XIV, XV, Methodenpilot). Die Zahlenkette I, III, VII ist nicht Gegenstand.
+
+## Begleitchat, tausendeinundachtzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- #2274 gemergt.
+- **Neuer Auftrag an Dot:** `chatgpt-steigung-stabilitaet` (`erkundung/moonshots/steigung-nacht/auftrag-chatgpt-steigung-stabilitaet.md`), nach Dots eigener Empfehlung aus Methodenpilot §7 und Nachtbilanz §4. Läuft parallel zur Gegenlesung der Strukturaussagen; die ungegengelesenen Eingänge sind im Auftrag benannt.
