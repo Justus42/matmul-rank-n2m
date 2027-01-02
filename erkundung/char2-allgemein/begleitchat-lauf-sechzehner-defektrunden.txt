@@ -1,0 +1,364 @@
+Begleitchat, 2. Januar 2027. Nachlauf der sechs Dot-Prüfer zu den Sechzehner-Defektrunden (Defektpreis, Farbausrichtung, Frobenius-Gewichte, Ausgabe-Restkern, Kopienreparatur, Produktspann).
+Aufruf jeweils von / aus: env -u PIP_TARGET PYTHONSAFEPATH=1 sh <ordner>/POSIX-run.sh. SHA256SUMS vorab mit sha256sum -c geprüft, alle OK; keine Links, keine Netzaufrufe in Programmen.
+Alle Läufe rc=0, Ausgabe bytegenau gleich reference.txt.
+
+===== chatgpt-sechzehner-defektpreis (defektpreis rc=0 0s) =====
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+test MRD dimension 3 H [17, 34, 28] initial spaces {6: 42}
+  prune 0 global 12 slot dims {6: 42}
+  before lift: d 12 a-rank 9
+normal lift: d,S,rank,num extra,slot dims 12 189 339 3 {3: 42}
+  prune 0 global 0 slot dims {0: 42}
+  prune 1 global 0 slot dims {0: 42}
+  class-only result rank 0 slot dimension sum 0
+  pair-normal intersection already zero (NK not needed in final step)
+  prune 0 global 9 slot dims {0: 42}
+  prune 1 global 0 slot dims {0: 42}
+  after lift: d 0 a-rank 0
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+test rank-one direction H [1] initial spaces {4: 42}
+  prune 0 global 4 slot dims {2: 42}
+  prune 1 global 4 slot dims {2: 42}
+  before lift: d 4 a-rank 4
+normal lift: d,S,rank,num extra,slot dims 4 63 113 1 {2: 42}
+  prune 0 global 4 slot dims {2: 42}
+  class-only result rank 4 slot dimension sum 84
+  prune 0 global 7 slot dims {2: 42}
+  after lift: d 7 a-rank 4
+rank-one local model (m,o,D0,class rank,defect) (98, 84, 175, 84, 0) coverage gap 35
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+test rank-two direction H [17] initial spaces {4: 42}
+  prune 0 global 7 slot dims {3: 42}
+  prune 1 global 7 slot dims {3: 42}
+  before lift: d 7 a-rank 6
+normal lift: d,S,rank,num extra,slot dims 7 105 182 7 {0: 42}
+  prune 0 global 0 slot dims {0: 42}
+  class-only result rank 0 slot dimension sum 0
+  prune 0 global 0 slot dims {0: 42}
+  after lift: d 0 a-rank 0
+full rate control 79 sigmas (0, 0, 0) Delta 0 l 0 m 16 lower 16
+full rate control 109 sigmas (0, 1, 1) Delta 1 l 0 m 22 lower 22
+MRD certificate passed. General independent-class group price S+defect >= 10*b.
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+  prune 0 global 13 slot dims {7: 42}
+normal lift: d,S,rank,num extra,slot dims 13 210 380 1 {6: 42}
+  prune 0 global 15 slot dims {6: 42}
+H4: seven missing normal functionals; common slice dim 8 meets every frame trivially
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+normal lift: d,S,rank,num extra,slot dims 13 210 380 1 {6: 42}
+H4: quotient observable equals sum of seven normal functionals
+affine density: 3 copies -> 4 row sums; scalar kernel dim 2 detected by pure constants
+affine template a,m,rank 8 4 6
+affine template a,m,rank 1 3 5
+affine template a,m,rank 0 3 6
+full rate control 79 sigmas (0, 0, 0) Delta 0 l 0 m 16 lower 16
+full rate control 109 sigmas (0, 1, 1) Delta 1 l 0 m 22 lower 22
+
+Pruefer: Referenz und SHA256SUMS stimmen.
+
+===== chatgpt-sechzehner-farbausrichtung (farbausrichtung rc=0 0s) =====
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+test MRD dimension 3 H [17, 34, 28] initial spaces {6: 42}
+  prune 0 global 12 slot dims {6: 42}
+  before lift: d 12 a-rank 9
+normal lift: d,S,rank,num extra,slot dims 12 189 339 3 {3: 42}
+  prune 0 global 0 slot dims {0: 42}
+  prune 1 global 0 slot dims {0: 42}
+  class-only result rank 0 slot dimension sum 0
+  pair-normal intersection already zero (NK not needed in final step)
+  prune 0 global 9 slot dims {0: 42}
+  prune 1 global 0 slot dims {0: 42}
+  after lift: d 0 a-rank 0
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+test rank-one direction H [1] initial spaces {4: 42}
+  prune 0 global 4 slot dims {2: 42}
+  prune 1 global 4 slot dims {2: 42}
+  before lift: d 4 a-rank 4
+normal lift: d,S,rank,num extra,slot dims 4 63 113 1 {2: 42}
+  prune 0 global 4 slot dims {2: 42}
+  class-only result rank 4 slot dimension sum 84
+  prune 0 global 7 slot dims {2: 42}
+  after lift: d 7 a-rank 4
+rank-one local model (m,o,D0,class rank,defect) (98, 84, 175, 84, 0) coverage gap 35
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+test rank-two direction H [17] initial spaces {4: 42}
+  prune 0 global 7 slot dims {3: 42}
+  prune 1 global 7 slot dims {3: 42}
+  before lift: d 7 a-rank 6
+normal lift: d,S,rank,num extra,slot dims 7 105 182 7 {0: 42}
+  prune 0 global 0 slot dims {0: 42}
+  class-only result rank 0 slot dimension sum 0
+  prune 0 global 0 slot dims {0: 42}
+  after lift: d 0 a-rank 0
+full rate control 79 sigmas (0, 0, 0) Delta 0 l 0 m 16 lower 16
+full rate control 109 sigmas (0, 1, 1) Delta 1 l 0 m 22 lower 22
+MRD certificate passed. General independent-class group price S+defect >= 10*b.
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+  prune 0 global 13 slot dims {7: 42}
+normal lift: d,S,rank,num extra,slot dims 13 210 380 1 {6: 42}
+  prune 0 global 15 slot dims {6: 42}
+H4: seven missing normal functionals; common slice dim 8 meets every frame trivially
+full scalar L rank 39 syndrome rank 8 affine point kernel 3
+silent scalar code dimension 16 frame spaces {9: 42}
+normal lift: d,S,rank,num extra,slot dims 13 210 380 1 {6: 42}
+H4: quotient observable equals sum of seven normal functionals
+affine density: 3 copies -> 4 row sums; scalar kernel dim 2 detected by pure constants
+affine template a,m,rank 8 4 6
+affine template a,m,rank 1 3 5
+affine template a,m,rank 0 3 6
+full rate control 79 sigmas (0, 0, 0) Delta 0 l 0 m 16 lower 16
+full rate control 109 sigmas (0, 1, 1) Delta 1 l 0 m 22 lower 22
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+Fano squares rank6, every missing point four-normal plane has exactly 6 rainbow colourings
+negative control (only two lines rainbow, opposite pairs need not agree) (1, (0, 0, 0, 1, 2, 2))
+negative control: uncoloured graph compatibility normal span rank 54/54
+tau costs q, bad, alignment codim, full normal loss 1112/15 637/5 24184/3 339031
+exact reciprocal gap denominator 33903412/15 rounded up 2300000
+D_R=0 reciprocal gap denominator 44800/3
+
+Pruefer: Referenz und SHA256SUMS stimmen.
+
+===== chatgpt-sechzehner-frobenius-gewichte (frobenius_gewichte rc=0 6s) =====
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+primary: scalar dimension 13; 42 spaces dim 10; CF global; on z=0 equals sum common a_P
+secondary: scalar dimension 12; 42 spaces dim 6; 3 global CF forms; residual 9, all z=0, a-rank6
+missing-point: all seven four-line charts extend linearly; sum of seven squares zero
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+79 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 16 79 0 0 0 0 2 0 0 18 0 0 0 2 [2, 2, 2] 0 indep 1
+109 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 22 109 0 0 1 1 3 0 0 26 1 0 0 4 [3, 3, 3] 0 indep 1
+duplicate81 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 16 81 0 2 0 0 4 2 2 22 0 0 0 4 [4, 4, 4] 0 indep 0
+normal-circuit-completion m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 4 29 1 6 6 2 1 1 5 8 2 0 0 1 [1, 1, 1] 0 indep 1
+augmented79-0 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 16 81 3 6 0 0 2 0 1 18 0 0 0 2 [2, 2, 2] 0 indep 1
+augmented79-1 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 16 82 5 10 0 0 2 0 2 18 0 0 0 2 [2, 2, 2] 0 indep 1
+augmented79-2 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 16 83 7 14 0 0 2 0 3 18 0 0 0 2 [2, 2, 2] 0 indep 1
+augmented79-3 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 16 84 6 12 0 0 2 0 1 18 0 0 0 2 [2, 2, 2] 0 indep 1
+all-Omega-1 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 1 12 0 12 6 11 1 1 9 7 1 3 0 10 [4, 4, 4] 0 indep 1
+all-Omega-2 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 2 24 0 24 12 28 0 0 18 0 2 10 0 20 [8, 8, 8] 0 indep 1
+all-Omega-3 m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 3 36 0 36 18 46 0 0 27 0 3 19 2 30 [12, 12, 12] 0 indep 1
+all-palette-redundant m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 1 126 0 126 6 18 106 106 123 251 1 9 3 124 [118, 118, 118] 6 indep 0
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+independent pair witness width 42 terms 42 trial 0
+full completion 294
+positive pair model m,r,θ,σ1,ξ,Δ,b,c,u,ρ,β,h,a_col,QB,weighted,t 42 294 30 42 72 18 0 0 42 0 9 9 0 3 [2, 2, 2] 1 indep 1
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+actual pair universal coefficient identities 7
+compatible output scalar space dim 8
+slot projection dimensions [1, 2, 1, 1, 2, 1]
+first squared output pair parameter rank 2
+both squared pairs rank 4
+six Ω coefficient functions rank 6
+exact LP feasibility: 135 inequalities; m/k = 882847/96696 r/m = 4317539/882847
+theta 6563/27176
+sig 2049211/4157928
+xi 0
+lam 10289047/8315856
+ccls 0
+UB 30358/12087
+dp 6424531/8315856
+dc 0
+a 19507499/124737840
+ac 19507499/124737840
+beta 20613/67940
+
+===== chatgpt-sechzehner-ausgabe-restkern (ausgabe_restkern rc=0 12s) =====
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+1 1 0 r 63 width 0 rank 0 group nonzero 0
+1 1 1 r 63 width 2 rank 1 group nonzero 0
+1 1 2 r 63 width 0 rank 0 group nonzero 0
+1 1 3 r 63 width 0 rank 0 group nonzero 0
+1 1 4 r 63 width 0 rank 0 group nonzero 0
+1 1 5 r 63 width 2 rank 1 group nonzero 0
+1 1 6 r 63 width 0 rank 0 group nonzero 0
+1 1 7 r 63 width 0 rank 0 group nonzero 0
+1 2 0 r 84 width 18 rank 84 group nonzero 7
+FOUND [True, True, True, True, True, True] 6
+Brent full 18 174
+both actual output frames verified; genuinely positive group defect
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+79 sigma3 0 dim W,F {2} {2} pair right intersection ranks [2, 3] all rank 6
+109 sigma3 1 dim W,F {3} {2} pair right intersection ranks [2, 3] all rank 6
+actual pair model sigma3 87 W,F [2, 2, 2] [2, 2, 2] pair intersection 1 square ranks [4, 4, 4] 12
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+m,r,σ3,Delta,b,S,Hs,Hright,Htensor,Hcolors 16 79 0 0 2 20 20 6 16 [6, 6, 8]
+79 N,z,d,dl,ed,A,ac,g0,amb,r0,QB,b,t,dpure 5 1 1 1 0 0 0 0 0 2 2 2 0 0
+m,r,σ3,Delta,b,S,Hs,Hright,Htensor,Hcolors 22 109 1 1 3 29 29 8 23 [9, 12, 8]
+109 N,z,d,dl,ed,A,ac,g0,amb,r0,QB,b,t,dpure 7 1 0 0 0 0 0 0 0 3 4 3 0 0
+m,r,σ3,Delta,b,S,Hs,Hright,Htensor,Hcolors 18 174 87 83 0 0 0 0 0 [0, 0, 0]
+actual_pair N,z,d,dl,ed,A,ac,g0,amb,r0,QB,b,t,dpure 0 18 54 54 54 14 0 14 83 14 14 0 1 0
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+symbol [194, 474, 451, 255] kernel [4, 0, 1, 0] affine values [4, 5, 5, 4, 4, 5, 5]
+point rank tested all 128 and 78125 arrangements for widths 1,2
+higher width controls 2500; both inequalities hold
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+eq rank 50 vars 168
+group defect coeff rank 6 square output moment rank 4 intersection rank 0
+all normal weight moment rank 6 with group 12
+relations only B/M []
+target row rank 8 with B 14
+universal right 118 full path ranks [64, 64, 64]
+beta gamma width 6 D colors [5, 5, 5] D0 15 total density 2.5
+two square outputs width 4 D colors [0, 0, 0] D0 0 total density 0.0
+all normal moments width 6 D colors [0, 0, 0] D0 0 total density 0.0
+beta gamma & square width 10 D colors [5, 5, 5] D0 15 total density 1.5
+beta gamma & all normal width 12 D colors [5, 5, 5] D0 15 total density 1.25
+all target rows width 8 D colors [0, 0, 0] D0 0 total density 0.0
+beta gamma & target rows width 14 D colors [5, 5, 5] D0 15 total density 1.0714285714285714
+everything width 16 D colors [5, 5, 5] D0 15 total density 0.9375
+universal pair D0 192 class rank 42 o 42 complement 162
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+pair Bmom rank 6 with all square 14
+K4: normal matrix 24 33 rank 19 common syndrome 27
+syndrome representatives [(4, 1, '0x223'), (4, 2, '0x44c'), (5, 1, '0x2020c0'), (5, 2, '0x404030'), (6, 1, '0x82000c'), (6, 2, '0x140003'), (7, 1, '0x88c00'), (7, 2, '0x11300')]
+generic v 24 triple decomposition count 1688
+[(1, 2, 4), (1, 2, 5), (1, 3, 6)]
+GF8 pair-template rank 5
+Frobenius pair: 3 pair intersections direct; template codim1, rank2 annihilator; all 9 scalar right quotients full
+shrunk witness 14 149 84 trial 7
+shrunk actual frame dimensions [2, 2, 2] pair intersection 1
+m,r,σ3,Delta,b,S,Hs,Hright,Htensor,Hcolors 14 149 98 89 0 0 0 0 0 [0, 0, 0]
+exact LP feasibility: 152 inequalities; m/k = 882847/96696 r/m = 4317539/882847
+theta 3502039/14794488
+sig 7220551/14794488
+xi 0
+lam 2523838/1849311
+ccls 0
+UB 1289743303/443834640
+dp 1068305/1643832
+dc 0
+a 299117/4931496
+ac 299117/4931496
+beta 4001081/14794488
+
+===== chatgpt-sechzehner-kopienreparatur (kopienreparatur rc=0 1s) =====
+bericht.md: OK
+check.py: OK
+POSIX-run.sh: OK
+reference.txt: OK
+3x2x17-r84-gf2.json: OK
+3x2x18-r89-gf2.json: OK
+c_positive.json: OK
+s0.json: OK
+Brent m,r,d,frame dimension: 16 79 31 17
+deletion tests 126
+colour 0 intersection histogram [(1, 36)] max 1
+colour 1 intersection histogram [(1, 30), (2, 1)] max 2
+colour 2 intersection histogram [(1, 30), (2, 1), (3, 2)] max 3
+pairs with shared new quotient line [9, 12, 12]
+Brent m,r,d,frame dimension: 17 84 33 18
+deletion tests 126
+colour 0 intersection histogram [(1, 33), (2, 1)] max 2
+colour 1 intersection histogram [(1, 30), (2, 3)] max 2
+colour 2 intersection histogram [(1, 27), (3, 1)] max 3
+pairs with shared new quotient line [9, 9, 12]
+Brent m,r,d,frame dimension: 18 89 35 19
+deletion tests 126
+colour 0 intersection histogram [(1, 36), (2, 1)] max 2
+colour 1 intersection histogram [(1, 30), (2, 5)] max 2
+colour 2 intersection histogram [(1, 30), (2, 2), (3, 1)] max 3
+pairs with shared new quotient line [9, 12, 12]
+counterprobe arbitrary arrangement: gain 6
+counterprobe single frame: no robust deletion
+nonminimal Brent control m,r,sigma1,theta,sigma3,c 16 81 4 2 0 1
+OK
+
+===== chatgpt-sechzehner-produktspann (produktspann rc=0 4s) =====
+bericht.md: OK
+check.py: OK
+base.py: OK
+fast.py: OK
+dual_price.py: OK
+dual_universal.py: OK
+shrink_dual.py: OK
+POSIX-run.sh: OK
+reference.txt: OK
+3x2x17-r84-gf2.json: OK
+3x2x18-r89-gf2.json: OK
+c_positive.json: OK
+dual-shrink.json: OK
+dual-universal.json: OK
+k4-actual.json: OK
+s0.json: OK
+full quotient intersection lattice 967 [(1, 63), (2, 771), (3, 96), (4, 35), (5, 2)]
+all saturated label dimensions sum 79
+nonempty labels 30 triple direct tests 4060
+exterior 5 subsets 142506 relation cases 192 kernel dimensions [(2, 185), (3, 6), (4, 1)] rank tests 960
+exterior 6 subsets 593775 relation cases 2530 kernel dimensions [(2, 2356), (3, 147), (4, 27)] rank tests 2530
+binary pair sum histogram [(1, 35145), (2, 144)]
+counterprobe dimension 5: 7 selected rows, span 5
+20 actual exchange lifts: rank/cost hist [((0, 79), 4), ((1, 81), 4), ((2, 82), 4), ((3, 83), 4), ((4, 84), 4)]
+counterprobe two new directions: added quotient dimensions 2 label gains 10 kernel 8
+counterprobe triple direct only: six vectors rank four
+s0.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 16 79 2 0 20 [0, 0, 0] [0, 0, 0] 16 [2, 2, 2] 2 4
+3x2x17-r84-gf2.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 17 84 2 0 20 [0, 0, 0] [0, 0, 0] 16 [2, 2, 2] 2 4
+3x2x18-r89-gf2.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 18 89 2 0 21 [0, 0, 0] [0, 0, 0] 17 [2, 2, 2] 2 4
+k4-actual.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 22 109 3 0 29 [0, 1, 0] [0, 1, 0] 22 [3, 3, 3] 3 6
+c_positive.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 16 81 2 0 20 [0, 0, 0] [0, 0, 0] 16 [2, 2, 2] 2 4
+dual-shrink.json m,r,b,ea,S,sigma3,delta,H,pair,trip,kernel 4 48 1 5 21 [22, 20, 24] [5, 5, 5] 3 [1, 1, 1] 1 3
+OK
+

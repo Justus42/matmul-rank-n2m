@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1082.**, der nächste der **1083.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1083.**, der nächste der **1084.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -668,3 +668,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 02.01.2027 (LOG 1080): Dots Nachtangriffe I–VI, VIII–XIII nachgereicht und abgelegt, alle Prüfer gleich. Auftrag antigravity-gegenlesung-steigung-struktur; Zahlenkette I/III/VII bewusst ohne Gegenlesung.
 - 02.01.2027 (LOG 1081): Dot-Auftrag chatgpt-steigung-stabilitaet (Rand Δ = 0, ST2/TA/DH).
 - 02.01.2027 (LOG 1082): #2276, #2277 gemergt; Dots Sechzehner-Berichte (MRD-Gruppenpreis, straff punktdirekt m ≥ 16k + 17l) abgelegt, Auftrag opus-gegenlesung-sechzehner-mrd (high). Stabilitäts-Moonshot ohne neue Zahl.
+- 02.01.2027 (LOG 1083): #2278 gemergt; Dots sechs Defektrunden zum Sechzehner-Satz abgelegt (straff m ≥ 11k und strikt darüber, GC, YC, PS/R1, DH); Gegenlesung erst nach der MRD-Gegenlesung bündeln.

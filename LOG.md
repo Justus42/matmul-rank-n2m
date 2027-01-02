@@ -13115,3 +13115,18 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 - **Dot, drei Berichte zum Sechzehner-Satz** (ohne Auftragsdatei) unter `erkundung/char2-allgemein/`: `chatgpt-sechzehner-fano-k4`, `-normalsyndrom`, `-fano-mrd`. Behauptet ist m ≥ 16k + 17l für alle straffen punktdirekten binären Verfahren, über den Gruppenpreis S + ΔΩ ≥ 10b mit festem MRD-Zertifikat, dazu die allgemeine Bilanz m ≥ 16k + 17l + 8(σ₂+σ₃) − 10(σ₁+ΔΩ). Offen bleiben Klassen- und Punkt-Farb-Defekt. Alle Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-dot.txt`). Kopfzeile und der Hinweis zu Dots Statuswörtern sind vom Begleitchat ergänzt. Die vier Logdateien im Prüferordner von fano-k4 sind trotz `.gitignore` mit aufgenommen, weil `SHA256SUMS` sie verlangt.
 - `stand.yml`: neue Einträge `f2-sechzehner-mrd`, `f2-steigung-stabilitaet` (gerechnet); `f2-astra-summenkern-vierzehn`, `f2-m15-astra-register` gegengelesen; drei Aufträge zurück.
 - **Neuer Auftrag:** `opus-gegenlesung-sechzehner-mrd` (Effort high wegen der Tragweite).
+
+## Begleitchat, tausenddreiundachtzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- #2278 gemergt.
+- **Dot, sechs weitere Berichte zum Sechzehner-Satz** (ohne Auftragsdatei, Fortsetzung von `chatgpt-sechzehner-fano-mrd`) unter `erkundung/char2-allgemein/`:
+  - `chatgpt-sechzehner-defektpreis`: GP4 und ST16⁺ (σ₁-Koeffizient −8 statt −10); alle straffen binären Verfahren m ≥ 11k; Gleichheitsrest beschrieben.
+  - `-farbausrichtung`: Am straffen Rand m = 11k ist die Farbausrichtung erzwungen, der Gleichheitsrest fällt. Dazu straff uniform m ≥ (11 + 1/2300000)k, also r/m strikt über 54/11 innerhalb der straffen Klasse.
+  - `-frobenius-gewichte`: Gruppenpreis ohne Klassenunabhängigkeit (GC, Kosten nur c = dim(Λ ∩ Klassenkern)); Frobenius-Gewichte über F₈.
+  - `-ausgabe-restkern`: YC, Punkt-Rangsätze, dualer Zielpunktlift; nichtminimales Gegenbeispiel zu pauschaler Ausgaberahmen-Direktheit.
+  - `-kopienreparatur` und `-produktspann`: Starrheit der 79er-Blöcke gegen eine neue Punktlinie bzw. eine neue Produktspannrichtung; dualer Dreifarbenpreis DH mit Gegenzeugen.
+  - Der allgemeine Sechzehner-Satz bleibt nach Dots eigener Aussage offen; die unbedingte Steigung (Nacht-LP-Ecke) ändert sich nicht.
+- Alle sechs Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-defektrunden.txt`). Kopfzeile und Hinweis zu Dots Statuswörtern vom Begleitchat ergänzt.
+- `stand.yml`: sechs neue Einträge `f2-sechzehner-*` (gerechnet). Mehrere Schritte bauen auf dem MRD-Zertifikat, dessen Gegenlesung (`opus-gegenlesung-sechzehner-mrd`) läuft; eine gebündelte Gegenlesung der Defektrunden folgt erst danach.
