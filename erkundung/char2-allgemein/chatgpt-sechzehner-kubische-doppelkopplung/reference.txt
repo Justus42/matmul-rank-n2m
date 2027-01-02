@@ -1,0 +1,41 @@
+color 1 rank 23 kernel exactly 3 normal-linear rows
+color 2 rank 23 kernel exactly 3 normal-linear rows
+color 3 rank 23 kernel exactly 3 normal-linear rows
+counterprobe: seven nonzero invisible normal-linear arrays, support 24
+counterprobe scalar aligned assignments [((0, 0), 16216), ((1, 1), 168)]
+psi 1 Y actual 20 matrix rank sum 20 pair lower 14
+psi 2 Y actual 20 matrix rank sum 16 pair lower 12
+psi 3 Y actual 22 matrix rank sum 22 pair lower 14
+m,r,N,b_valid 16 79 5 2
+m,r,N,b,bvalid,e,c,xi,dR,xiF,Zrank,visible 16 79 5 2 2 2 0 0 1 1 2 2
+psi 1 Y actual 22 matrix rank sum 21 pair lower 14
+psi 2 Y actual 21 matrix rank sum 16 pair lower 12
+psi 3 Y actual 23 matrix rank sum 22 pair lower 14
+m,r,N,b_valid 17 84 5 2
+m,r,N,b,bvalid,e,c,xi,dR,xiF,Zrank,visible 17 84 5 2 2 3 0 0 3 2 2 2
+psi 1 Y actual 24 matrix rank sum 21 pair lower 13
+psi 2 Y actual 22 matrix rank sum 16 pair lower 12
+psi 3 Y actual 24 matrix rank sum 21 pair lower 13
+m,r,N,b_valid 18 89 5 2
+m,r,N,b,bvalid,e,c,xi,dR,xiF,Zrank,visible 18 89 5 2 2 4 0 0 5 4 2 2
+psi 1 Y actual 30 matrix rank sum 24 pair lower 14
+psi 2 Y actual 28 matrix rank sum 16 pair lower 12
+psi 3 Y actual 27 matrix rank sum 22 pair lower 14
+m,r,N,b_valid 22 109 7 2
+m,r,N,b,bvalid,e,c,xi,dR,xiF,Zrank,visible 22 109 7 3 2 3 0 1 0 1 2 2
+psi 1 Y actual 20 matrix rank sum 13 pair lower 10
+psi 2 Y actual 22 matrix rank sum 13 pair lower 9
+psi 3 Y actual 22 matrix rank sum 12 pair lower 9
+m,r,N,b_valid 16 81 2 2
+m,r,N,b,bvalid,e,c,xi,dR,xiF,Zrank,visible 16 81 2 2 2 11 1 0 23 10 2 2
+psi 1 Y actual 4 matrix rank sum 0 pair lower 0
+psi 2 Y actual 2 matrix rank sum 0 pair lower 0
+psi 3 Y actual 0 matrix rank sum 0 pair lower 0
+m,r,N,b_valid 4 48 0 0
+m,r,N,b,bvalid,e,c,xi,dR,xiF,Zrank,visible 4 48 0 1 0 42 1 24 12 0 0 0
+psi 1 Y actual 6 matrix rank sum 0 pair lower 0
+psi 2 Y actual 0 matrix rank sum 0 pair lower 0
+psi 3 Y actual 0 matrix rank sum 0 pair lower 0
+m,r,N,b_valid 4 48 0 0
+m,r,N,b,bvalid,e,c,xi,dR,xiF,Zrank,visible 4 48 0 1 0 42 1 24 12 0 0 0
+OK

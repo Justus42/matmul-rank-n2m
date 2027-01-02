@@ -13130,3 +13130,17 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - Der allgemeine Sechzehner-Satz bleibt nach Dots eigener Aussage offen; die unbedingte Steigung (Nacht-LP-Ecke) ändert sich nicht.
 - Alle sechs Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-defektrunden.txt`). Kopfzeile und Hinweis zu Dots Statuswörtern vom Begleitchat ergänzt.
 - `stand.yml`: sechs neue Einträge `f2-sechzehner-*` (gerechnet). Mehrere Schritte bauen auf dem MRD-Zertifikat, dessen Gegenlesung (`opus-gegenlesung-sechzehner-mrd`) läuft; eine gebündelte Gegenlesung der Defektrunden folgt erst danach.
+
+## Begleitchat, tausendvierundachtzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gestapelt auf #2280 (noch nicht gemergt).
+- **Dot, fünf weitere Berichte zum Sechzehner-Satz** (ohne Auftragsdatei) unter `erkundung/char2-allgemein/`:
+  - `chatgpt-sechzehner-quotientennaehte` und `-quotientenreste`: Alle 65.535 binären Rechts-Einlinienquotienten des konkreten 79ers liefern keinen 74er, auch bei freier Neuwahl der Produkte im projizierten Spann. Die letzten 22 Geraden fallen durch ein Kurzrelationszertifikat (C++-Prüfer). Dazu die Sätze Q/P4 für Kopien und die Normalenpreise NM/YN. Keine Aussage über 74er außerhalb dieser Quotientenklasse.
+  - `-kubische-doppelkopplung`: gemeinsame Eichung der Y-Matrizen (CY), Rang-23-Zertifikat, Sichtbarkeitspreis.
+  - `-lineare-mehrkanalkopplung`: Kanalpreis YK über ein festes F₄-Zertifikat, Lokalität LT2, Minimalitätspreis ZP3; die Identifikation mit echten C-Faktoren braucht Produktunabhängigkeit (Gegenprobe, gilt auch für die kubische Lieferung).
+  - `-ketten-achsen`: K3 und AP (Achsen-/Rang-Dichotomie), dazu ein echter straffer punktdirekter 38/189-Algorithmus (nicht minimal) als Gegenprobe gegen das pauschale Streichen kurzer Linksblöcke.
+  - Der allgemeine Sechzehner-Satz bleibt nach Dots Aussage offen; keine neue unbedingte Steigung.
+- Alle fünf Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-quotienten-kanaele.txt`). Kopfzeile und Statuswort-Hinweis vom Begleitchat ergänzt.
+- `stand.yml`: fünf neue Einträge `f2-sechzehner-*` (gerechnet).
