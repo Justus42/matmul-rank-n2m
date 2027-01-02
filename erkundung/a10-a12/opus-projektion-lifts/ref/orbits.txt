@@ -1,0 +1,5 @@
+h 1 orbits 3 subspaces 511
+h 2 orbits 17 subspaces 43435
+h 3 orbits 95 subspaces 788035
+h 4 orbits 239 subspaces 3309747
+h 5 orbits 239 subspaces 3309747
