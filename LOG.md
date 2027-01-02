@@ -13144,3 +13144,21 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - Der allgemeine Sechzehner-Satz bleibt nach Dots Aussage offen; keine neue unbedingte Steigung.
 - Alle fünf Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-quotienten-kanaele.txt`). Kopfzeile und Statuswort-Hinweis vom Begleitchat ergänzt.
 - `stand.yml`: fünf neue Einträge `f2-sechzehner-*` (gerechnet).
+
+## Begleitchat, tausendfünfundachtzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- Gestapelt auf #2281 (und damit #2280), beide noch nicht gemergt.
+- Gemergt: **#2279** (Opus, `opus-gegenlesung-sechzehner-mrd`):
+  - Dots Kette trägt bis m ≥ 16k + 17l im straffen punktdirekten Fall, mit Präzisierungen; ST16Δ trägt ebenfalls.
+  - Nach Opus' §1.7 hat jeder 69er und jeder 74er σ₁ + ΔΩ ≥ 1. Der punktdirekte Teil des straffen Zweigs fällt ohne Rangeingänge. Kein Zweig der Klasse θ ≥ 1 fällt; das Hindernis ist −10σ₁.
+  - Schneller Prüfer vom Begleitchat nachgelaufen, gleich (im vollständigen Baum `erkundung`, weil er Eingaben aus `steigung-fuenf/pappus` liest); der Modus „voll“ nicht.
+  - `f2-sechzehner-mrd` steht jetzt auf gegengelesen, der Auftrag auf zurück.
+- **Dot, Serie XV–XX und Übergabe** unter `erkundung/char2-allgemein/`:
+  - `chatgpt-sechzehner-exakter-gruppenpreis` (GP★/SG★/AX★), `-normaldefekt-leiter` (NL, GP_N), `-viermultiplikatoren-mischachsen` (echte 216/1068-Gegenprobe zur Vier-Multiplikatoren-Direktheit), `-universeller-defekt-rangbasis` (UD/VND, SG-U, RB, stabiler 109er-Farbabschluss), `-rangcode-matrixwechsel` (RC, RP, BF) und `-abspaltung-labelalgebra` (AQ/AK/APQ, BQ, AKF/IR).
+  - Dazu Dots Übergabe `chatgpt-sechzehner-uebergabe.md` mit Dateiwegweiser und fünf Gegenlesepaketen P1–P5.
+  - Nach Dots eigener Aussage ist der allgemeine Sechzehner-Satz weiter offen und die unbedingte Steigung unverändert. Dot pausiert bis zu einem neuen Auftrag.
+- Alle sechs Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-serienende.txt`). Kopfzeile und Statuswort-Hinweis vom Begleitchat ergänzt.
+- `stand.yml`: sechs neue Einträge `f2-sechzehner-*` (gerechnet).
+- **Neuer Auftrag:** `opus-gegenlesung-sechzehner-gruppenpreis-exakt` (Paket P1: XV und XVIII, Effort high wegen der Tragweite). P2 und P3 folgen nach dem Urteil zu P1.

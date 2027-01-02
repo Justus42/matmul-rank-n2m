@@ -1,0 +1,33 @@
+full ('a', 'b') [(42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('a', 'a2') [(42, 0, 1), (0, 0, 0)] remaining rank 0
+full ('a', 'b2') [(42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('b', 'a2') [(42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('b', 'b2') [(42, 0, 1), (0, 0, 0)] remaining rank 0
+full ('a2', 'b2') [(42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('a', 'b', 'a2') [(84, 42, 1), (42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('a', 'b', 'b2') [(84, 42, 1), (42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('a', 'a2', 'b2') [(84, 84, 0)] remaining rank 3
+full ('b', 'a2', 'b2') [(84, 84, 0)] remaining rank 3
+full ('a', 'b', 'a2', 'b2') [(126, 126, 0)] remaining rank 4
+single central color 0 [(294, 210, 2), (210, 0, 88), (0, 0, 0)]
+single central color 1 [(294, 210, 2), (210, 0, 88), (0, 0, 0)]
+single central color 2 [(294, 210, 2), (210, 0, 88), (0, 0, 0)]
+single direction 1 [(108, 0, 9), (0, 0, 0)]
+single direction 2 [(108, 0, 9), (0, 0, 0)]
+single direction 3 [(108, 0, 9), (0, 0, 0)]
+single direction 4 [(108, 0, 9), (0, 0, 0)]
+single direction 5 [(108, 0, 9), (0, 0, 0)]
+single direction 6 [(108, 0, 9), (0, 0, 0)]
+single direction 7 [(108, 0, 9), (0, 0, 0)]
+different colors and directions [(4, 0), (2, 1)] [(76, 76, 0)] remaining rank 8
+different colors and directions [(4, 0), (2, 1), (3, 2)] [(119, 119, 0)] remaining rank 12
+pure trace pair: 512 second coefficients tested, kernel exactly dimension one over F8
+genuine model mixed 2 m,r,Ω,added gap 216 1068 228 0
+class independent, pointdirect, straff, no zero factors; b 24 four rank 95 versus 96 k 12 gap 24
+right one-dimensional cuts: no path rank 2
+two-cut auxiliary spaces [(24, 12), (30, 12), (54, 12), (60, 48), (66, 24), (72, 6), (114, 12), (216, 15), (231, 24), (240, 6), (252, 6), (261, 12)]
+new best 1 node 1 space 66 closure ranks [0, 0, 1]
+new best 2 node 2 space 51 closure ranks [0, 0, 2]
+right two-dimensional cuts: exhaustive nodes 43 ranks with rank-two member [(1, 8), (2, 35)] no path rank 4
+genuine model mixed 3 m,r,Ω,added gap 354 1767 357 30
+class independent, pointdirect, straff, no zero factors; b 36 four rank 143 versus 144 k 3 gap 306

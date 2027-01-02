@@ -1,0 +1,258 @@
+Begleitchat, 2. Januar 2027. Nachlauf der sechs Dot-Prüfer XV–XX (exakter Gruppenpreis, Normaldefekt-Leiter, Viermultiplikatoren/Mischachsen, universeller Defekt/Rangbasis, Rangcode/Matrixwechsel, Abspaltung/Labelalgebra) und des schnellen Prüfers der Opus-Gegenlesung #2279.
+Dot: Aufruf jeweils von / aus: env -u PIP_TARGET PYTHONSAFEPATH=1 PYTHONDONTWRITEBYTECODE=1 sh <ordner>/POSIX-run.sh. SHA256SUMS vorab geprüft, alle OK; keine Links, keine Netzaufrufe. Alle Läufe rc=0, Ausgabe bytegenau gleich reference.txt. Abgelegt sind die Ordner frisch aus den ZIPs.
+Opus #2279: env -u PIP_TARGET sh run.sh im vollständig entpackten Baum erkundung des PR (der Prüfer liest Eingaben aus steigung-fuenf/pappus): „schnell: GLEICH“. Der Modus „voll“ (zwei Blöcke bis je 30 Minuten) wurde nicht nachgelaufen.
+
+===== chatgpt-sechzehner-exakter-gruppenpreis (exakter_gruppenpreis rc=0 0s) =====
+normal L/range syndrome rank 39 8
+primary global gamma: state rank 16 gamma form 37496 z=0 equals sum common a_P
+silent row 0 rank 45 states independently checked 21504
+silent row 1 rank 45 states independently checked 21504
+silent row 2 rank 45 states independently checked 21504
+converse silent ℓ 1 32 scalar states checked
+converse silent ℓ 2 32 scalar states checked
+converse silent ℓ 4 32 scalar states checked
+s0.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 0 2 0 6 0 0 0 S 20 lower 20
+3x2x17-r84-gf2.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 0 2 0 6 0 0 0 S 20 lower 20
+3x2x18-r89-gf2.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 0 2 0 6 1 0 0 S 21 lower 21
+k4-actual.json b,c,δ,J,d,Csyn,eta,CP,bonus 3 0 1 3 0 10 0 0 0 S 29 lower 29
+c_positive.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 1 0 2 0 6 0 0 0 S 20 lower 19
+dual-shrink.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 1 62 0 1 0 8 0 3 S 21 lower -42
+normal-counter.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 1 59 0 1 0 8 0 3 S 21 lower -39
+normal-circuit.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 1 2 0 1 6 2 3 3 S 9 lower 9
+weight-counter.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 1 5 2 -1 7 0 0 -3 S 6 lower 1
+left1-actual.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 0 1 1 3 4 0 3 S 27 lower 27
+left2-actual.json b,c,δ,J,d,Csyn,eta,CP,bonus 3 0 0 2 1 6 3 0 3 S 36 lower 36
+left1-positive.json b,c,δ,J,d,Csyn,eta,CP,bonus 2 0 1 1 1 3 4 0 3 S 27 lower 26
+left2-positive.json b,c,δ,J,d,Csyn,eta,CP,bonus 3 0 0 2 1 6 3 0 3 S 36 lower 36
+eta-scalar13.json b,c,δ,J,d,Csyn,eta,CP,bonus 1 0 0 0 1 0 0 0 3 S 13 lower 13
+s0.json b,j,a,δsyn 2 2 2 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+3x2x17-r84-gf2.json b,j,a,δsyn 2 2 2 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+3x2x18-r89-gf2.json b,j,a,δsyn 2 2 2 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+k4-actual.json b,j,a,δsyn 3 3 3 1 axis sectors (dim,good,eigen by direction) [(0, 3, 3, [0, 0, 0, 0, 3, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+left2-positive.json b,j,a,δsyn 3 2 0 0 axis sectors (dim,good,eigen by direction) [(0, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+eta-scalar13.json b,j,a,δsyn 1 0 0 0 axis sectors (dim,good,eigen by direction) [(0, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0])]
+mixed 3×79 b,j,a,δsyn 6 6 6 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (2, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0])]
+mixed 2×79 plus left2 b,j,a,δsyn 7 6 4 0 axis sectors (dim,good,eigen by direction) [(0, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0]), (1, 0, 0, [0, 0, 0, 0, 0, 0, 0, 0]), (2, 2, 2, [0, 0, 0, 0, 2, 0, 0, 0])]
+genuine left block scalar13 0 m,r,Ω,added gap,b 12 60 12 1 1 zero C factors 0
+fresh scalar13 reconstruction b,c,δ,J,d,Csyn,eta,CP,bonus 1 0 0 0 1 0 0 0 3 S 13 lower 13
+
+===== chatgpt-sechzehner-normaldefekt-leiter (normaldefekt_leiter rc=0 0s) =====
+scalar affine dimension 1 hist [(2, 7), (3, 8)] homogeneous [(3, 7)]
+scalar affine dimension 2 hist [(4, 21), (5, 14)] homogeneous [(5, 7)]
+scalar affine dimension 3 hist [(5, 7), (6, 8)] homogeneous [(6, 1)]
+scalar affine dimension 4 hist [(6, 1)] homogeneous []
+F8 two weights intersections 64 first constants identically zero
+affine multichannel exact controls 300
+augmentation controls: same Omega, independent classes on Lambda, appended rank-one A and zero C 2
+s0.json m,r,o,b,N 16 79 17 2 5 normal+H 15 e,e1,t,ea,a 0 0 0 0 0 K/inter 0 0 price 17 moment rank 0 eact 0 constant rank0 0 pure constant0 0
+3x2x17-r84-gf2.json m,r,o,b,N 17 84 18 2 5 normal+H 15 e,e1,t,ea,a 0 0 0 0 0 K/inter 0 0 price 17 moment rank 0 eact 0 constant rank0 0 pure constant0 0
+3x2x18-r89-gf2.json m,r,o,b,N 18 89 19 2 5 normal+H 16 e,e1,t,ea,a 0 0 0 0 0 K/inter 1 1 price 18 moment rank 0 eact 0 constant rank0 0 pure constant0 0
+k4-actual.json m,r,o,b,N 22 109 24 3 7 normal+H 21 e,e1,t,ea,a 1 3 1 1 1 K/inter 1 1 price 24 moment rank 3 eact 0 constant rank0 0 pure constant0 -1
+left1-positive.json m,r,o,b,N 31 155 32 2 6 normal+H 23 e,e1,t,ea,a 0 0 0 0 0 K/inter 5 5 price 25 moment rank 0 eact 0 constant rank0 0 pure constant0 0
+left2-positive.json m,r,o,b,N 38 189 39 3 8 normal+H 32 e,e1,t,ea,a 0 0 0 0 0 K/inter 8 8 price 35 moment rank 0 eact 0 constant rank0 0 pure constant0 0
+eta-scalar13.json m,r,o,b,N 12 60 12 1 3 normal+H 9 e,e1,t,ea,a 0 0 0 0 0 K/inter 0 0 price 10 moment rank 0 eact 0 constant rank0 0 pure constant0 0
+c_positive.json m,r,o,b,N 16 81 17 2 2 normal+H 8 e,e1,t,ea,a 0 0 0 0 0 K/inter 2 2 price 10 moment rank 0 eact 0 constant rank0 0 pure constant0 0
+dual-shrink.json m,r,o,b,N 4 48 42 1 0 normal+H 0 e,e1,t,ea,a 0 0 0 0 0 K/inter 0 0 price 1 moment rank 0 eact 5 constant rank0 0 pure constant0 0
+normal-counter.json m,r,o,b,N 4 48 42 1 0 normal+H 0 e,e1,t,ea,a 0 0 0 0 0 K/inter 0 0 price 1 moment rank 0 eact 5 constant rank0 0 pure constant0 0
+normal-circuit.json m,r,o,b,N 4 29 6 1 0 normal+H 0 e,e1,t,ea,a 2 4 0 2 2 K/inter 0 0 price 5 moment rank 4 eact 0 constant rank0 2 pure constant0 -1
+weight-counter.json m,r,o,b,N 1 12 7 1 0 normal+H 0 e,e1,t,ea,a 0 0 0 0 0 K/inter 0 0 price 1 moment rank 0 eact 0 constant rank0 0 pure constant0 0
+aug1.json m,r,o,b,N 22 110 24 3 3 normal+H 12 e,e1,t,ea,a 1 3 1 1 1 K/inter 3 3 price 15 moment rank 3 eact 0 constant rank0 0 pure constant0 -1
+aug3.json m,r,o,b,N 22 112 24 3 0 normal+H 0 e,e1,t,ea,a 1 3 0 1 1 K/inter 0 0 price 6 moment rank 3 eact 0 constant rank0 1 pure constant0 -1
+
+===== chatgpt-sechzehner-viermultiplikatoren-mischachsen (viermultiplikatoren_mischachsen rc=0 5s) =====
+full ('a', 'b') [(42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('a', 'a2') [(42, 0, 1), (0, 0, 0)] remaining rank 0
+full ('a', 'b2') [(42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('b', 'a2') [(42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('b', 'b2') [(42, 0, 1), (0, 0, 0)] remaining rank 0
+full ('a2', 'b2') [(42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('a', 'b', 'a2') [(84, 42, 1), (42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('a', 'b', 'b2') [(84, 42, 1), (42, 0, 3), (0, 0, 0)] remaining rank 0
+full ('a', 'a2', 'b2') [(84, 84, 0)] remaining rank 3
+full ('b', 'a2', 'b2') [(84, 84, 0)] remaining rank 3
+full ('a', 'b', 'a2', 'b2') [(126, 126, 0)] remaining rank 4
+single central color 0 [(294, 210, 2), (210, 0, 88), (0, 0, 0)]
+single central color 1 [(294, 210, 2), (210, 0, 88), (0, 0, 0)]
+single central color 2 [(294, 210, 2), (210, 0, 88), (0, 0, 0)]
+single direction 1 [(108, 0, 9), (0, 0, 0)]
+single direction 2 [(108, 0, 9), (0, 0, 0)]
+single direction 3 [(108, 0, 9), (0, 0, 0)]
+single direction 4 [(108, 0, 9), (0, 0, 0)]
+single direction 5 [(108, 0, 9), (0, 0, 0)]
+single direction 6 [(108, 0, 9), (0, 0, 0)]
+single direction 7 [(108, 0, 9), (0, 0, 0)]
+different colors and directions [(4, 0), (2, 1)] [(76, 76, 0)] remaining rank 8
+different colors and directions [(4, 0), (2, 1), (3, 2)] [(119, 119, 0)] remaining rank 12
+pure trace pair: 512 second coefficients tested, kernel exactly dimension one over F8
+genuine model mixed 2 m,r,Ω,added gap 216 1068 228 0
+class independent, pointdirect, straff, no zero factors; b 24 four rank 95 versus 96 k 12 gap 24
+right one-dimensional cuts: no path rank 2
+two-cut auxiliary spaces [(24, 12), (30, 12), (54, 12), (60, 48), (66, 24), (72, 6), (114, 12), (216, 15), (231, 24), (240, 6), (252, 6), (261, 12)]
+new best 1 node 1 space 66 closure ranks [0, 0, 1]
+new best 2 node 2 space 51 closure ranks [0, 0, 2]
+right two-dimensional cuts: exhaustive nodes 43 ranks with rank-two member [(1, 8), (2, 35)] no path rank 4
+genuine model mixed 3 m,r,Ω,added gap 354 1767 357 30
+class independent, pointdirect, straff, no zero factors; b 36 four rank 143 versus 144 k 3 gap 306
+
+===== chatgpt-sechzehner-universeller-defekt-rangbasis (universeller_defekt_rangbasis rc=0 12s) =====
+s0.json m,r,o,b 16 79 17 2 g,delta,econd,quot 31 0 0 0 c_u,c_x,gap_u,gap_x 0 0 0 0 trace,w0,J0 0 0 15 local normal rank, slack 34 0 class rank 0
+3x2x17-r84-gf2.json m,r,o,b 17 84 18 2 g,delta,econd,quot 33 0 0 0 c_u,c_x,gap_u,gap_x 0 0 0 0 trace,w0,J0 0 0 15 local normal rank, slack 36 0 class rank 0
+3x2x18-r89-gf2.json m,r,o,b 18 89 19 2 g,delta,econd,quot 35 0 0 0 c_u,c_x,gap_u,gap_x 0 0 0 0 trace,w0,J0 0 0 16 local normal rank, slack 38 0 class rank 0
+k4-actual.json m,r,o,b 22 109 24 3 g,delta,econd,quot 43 1 1 0 c_u,c_x,gap_u,gap_x 0 0 0 0 trace,w0,J0 1 0 21 local normal rank, slack 48 0 class rank 0
+left1-positive.json m,r,o,b 31 155 32 2 g,delta,econd,quot 62 1 0 1 c_u,c_x,gap_u,gap_x 0 0 2 0 trace,w0,J0 0 0 23 local normal rank, slack 62 2 class rank 0
+left2-positive.json m,r,o,b 38 189 39 3 g,delta,econd,quot 74 0 0 0 c_u,c_x,gap_u,gap_x 0 0 1 1 trace,w0,J0 0 0 32 local normal rank, slack 77 1 class rank 0
+eta-scalar13.json m,r,o,b 12 60 12 1 g,delta,econd,quot 23 0 0 0 c_u,c_x,gap_u,gap_x 0 0 1 1 trace,w0,J0 0 0 9 local normal rank, slack 23 1 class rank 0
+c_positive.json m,r,o,b 16 81 17 2 g,delta,econd,quot 31 0 0 0 c_u,c_x,gap_u,gap_x 0 0 0 0 trace,w0,J0 0 0 8 local normal rank, slack 34 0 class rank 0
+dual-shrink.json m,r,o,b 4 48 42 1 g,delta,econd,quot 74 62 0 29 c_u,c_x,gap_u,gap_x 17 42 0 0 trace,w0,J0 0 0 0 local normal rank, slack 84 0 class rank 17
+normal-counter.json m,r,o,b 4 48 42 1 g,delta,econd,quot 71 59 0 26 c_u,c_x,gap_u,gap_x 23 42 0 0 trace,w0,J0 0 0 0 local normal rank, slack 84 0 class rank 23
+normal-circuit.json m,r,o,b 4 29 6 1 g,delta,econd,quot 9 2 2 0 c_u,c_x,gap_u,gap_x 5 5 4 4 trace,w0,J0 0 4 0 local normal rank, slack 8 4 class rank 5
+weight-counter.json m,r,o,b 1 12 7 1 g,delta,econd,quot 8 5 3 1 c_u,c_x,gap_u,gap_x 7 7 1 0 trace,w0,J0 0 5 0 local normal rank, slack 13 1 class rank 7
+aug1.json m,r,o,b 22 110 24 3 g,delta,econd,quot 43 1 1 0 c_u,c_x,gap_u,gap_x 0 0 0 0 trace,w0,J0 1 0 12 local normal rank, slack 48 0 class rank 0
+aug3.json m,r,o,b 22 112 24 3 g,delta,econd,quot 43 1 1 0 c_u,c_x,gap_u,gap_x 0 0 0 0 trace,w0,J0 0 3 0 local normal rank, slack 48 0 class rank 0
+s0.json m,r,theta,old sigma,new sigma,L,local losses 16 79 0 0 0 0 [(0, 21)]
+k4-actual.json m,r,theta,old sigma,new sigma,L,local losses 22 109 0 0 0 0 [(0, 21)]
+left1-positive.json m,r,theta,old sigma,new sigma,L,local losses 31 155 0 0 0 0 [(0, 21)]
+left2-positive.json m,r,theta,old sigma,new sigma,L,local losses 38 189 0 0 0 0 [(0, 21)]
+c_positive.json m,r,theta,old sigma,new sigma,L,local losses 16 81 2 4 4 6 [(0, 15), (1, 6)]
+dual-shrink.json m,r,theta,old sigma,new sigma,L,local losses 4 48 0 42 0 0 [(0, 21)]
+normal-counter.json m,r,theta,old sigma,new sigma,L,local losses 4 48 0 42 0 0 [(0, 21)]
+normal-circuit.json m,r,theta,old sigma,new sigma,L,local losses 4 29 1 6 2 9 [(0, 12), (1, 9)]
+weight-counter.json m,r,theta,old sigma,new sigma,L,local losses 1 12 0 7 0 0 [(0, 21)]
+aug1.json m,r,theta,old sigma,new sigma,L,local losses 22 110 1 2 2 3 [(0, 18), (1, 3)]
+aug3.json m,r,theta,old sigma,new sigma,L,local losses 22 112 3 6 6 9 [(0, 12), (1, 9)]
+q-basis.json m,r,theta,old sigma,new sigma,L,local losses 1 9 3 9 8 41 [(1, 1), (2, 20)]
+q-basis2.json m,r,theta,old sigma,new sigma,L,local losses 2 20 4 14 13 77 [(2, 1), (3, 5), (4, 15)]
+projector base 42 hom dimension 7
+explicit 11-entry certificate on diagonal polynomial columns 11 211 nonconstant rank 78 full rank 79
+all relative outer gauges 168 hom dimension pairs [((2, 2), 144), ((7, 7), 24)] annihilated cross monomials 7008
+
+===== chatgpt-sechzehner-rangcode-matrixwechsel (rangcode_matrixwechsel rc=0 20s) =====
+rank-one exact vs exhaustive 80 66 14
+rank formula randomized exact 800
+small arbitrary graph tests 160 generated, rank-code decision agrees
+s0.json side B kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+s0.json side C kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+k4-actual.json side B kernel 1 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 91
+k4-actual.json side C kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+left1-positive.json side B kernel 1 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 3
+left1-positive.json side C kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+left2-positive.json side B kernel 2 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 1330
+left2-positive.json side C kernel 1 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 3
+aug1.json side B kernel 1 intrinsic droppable 1
+compression certificate [(1, 1)] examined 1
+aug1.json side C old span already dependent
+aug3.json side B kernel 1 intrinsic droppable 3
+compression from free directions
+aug3.json side C old span already dependent
+mixed-mult.json side B kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+mixed-mult.json side C kernel 0 intrinsic droppable 0
+fixed-span irreducible; candidate tuples 0
+s0.json relation rank 0 free 0 nonvertical pair intersections 0 explicit shortened rank None
+k4-actual.json relation rank 1 free 0 nonvertical pair intersections 0 explicit shortened rank None
+left2-positive.json relation rank 2 free 0 nonvertical pair intersections 0 explicit shortened rank None
+normal-circuit.json relation rank 36 free 0 nonvertical pair intersections 0 explicit shortened rank None
+aug1.json relation rank 1 free 1 nonvertical pair intersections 0 explicit shortened rank 109
+aug3.json relation rank 1 free 3 nonvertical pair intersections 0 explicit shortened rank 109
+mixed-mult.json relation rank 0 free 0 nonvertical pair intersections 0 explicit shortened rank None
+normal-circuit.json triple [(3, 1), (6, 1), (7, 1)] examined 1 shortened 24
+dual-shrink.json triple none; projected candidates 0
+weight-counter.json triple none; projected candidates 0
+s0.json maximum membership dimensions 1 1 negative rank-one move (False, 0)
+k4-actual.json maximum membership dimensions 1 1 negative rank-one move (False, 0)
+left1-positive.json maximum membership dimensions 2 1 negative rank-one move (False, 0)
+left2-positive.json maximum membership dimensions 2 2 negative rank-one move (False, 0)
+mixed-mult.json maximum membership dimensions 1 1 negative rank-one move (False, 0)
+s0.json two triangles flower {(False, False): 13842, (True, False): 108} examples []
+k4-actual.json two triangles flower {(False, False): 13839, (False, True): 3, (True, False): 108} examples []
+mixed-mult.json two triangles flower {(False, False): 18881, (True, False): 184} examples []
+
+===== chatgpt-sechzehner-abspaltung-labelalgebra (abspaltung_labelalgebra rc=0 15s) =====
+s0.json width,length,mode counts,lattice sizes 16 79 22 14 11 15
+B [((2, 2), 5), ((2, 3), 3), ((2, 4), 3)] C [((1, 1), 9), ((1, 2), 4), ((1, 3), 1), ((3, 1), 1)]
+sample 2 3 (2, 3, 1)
+sample 2 1 (2, 1, 0)
+s0.json best sampled paired cut 4 (15, 75, 75, (2, 3, 1))
+k4-actual.json width,length,mode counts,lattice sizes 22 109 22 25 12 24
+B [((1, 4), 1), ((2, 3), 5), ((2, 4), 3), ((2, 5), 3)] C [((1, 1), 21), ((1, 2), 2), ((3, 1), 1)]
+sample 2 1 (2, 1, 1)
+k4-actual.json best sampled paired cut 4 (21, 105, 105, (2, 3, 1))
+mixed-mult.json width,length,mode counts,lattice sizes 216 1068 32 44 16 44
+B [((2, 15), 8), ((2, 24), 2), ((2, 36), 2), ((2, 45), 4)] C [((1, 3), 28), ((1, 6), 16)]
+sample 2 1 (2, 1, 0)
+mixed-mult.json best sampled paired cut 3 (215, 1065, 1064, (2, 1, 0))
+new best 2 4 nodes 1 space 30
+new best 2 7 nodes 3 space 9
+216/1068 complete rank-two mode ledger 2 7 31 [(4, 11), (7, 20)] True
+new best 3 1 nodes 1 space 9
+new best 3 2 nodes 2 space 6
+new best 3 4 nodes 24 space 3
+nodes 3 100 todo 33 iterations 66996
+216/1068 complete rank-two mode ledger 3 4 144 [(1, 54), (2, 82), (3, 4), (4, 4)] True
+216/1068 valid paired 2-cut (214, 1061, 1059, (7, 0, 0))
+affine support rank 1 (rank L, evaluation rank) hist [((0, 3), 1), ((1, 2), 7), ((1, 3), 7)]
+affine support rank 2 (rank L, evaluation rank) hist [((1, 5), 7), ((2, 4), 21), ((2, 5), 7)]
+affine support rank 3 (rank L, evaluation rank) hist [((2, 6), 7), ((3, 5), 7), ((3, 6), 1)]
+affine support rank 4 (rank L, evaluation rank) hist [((3, 6), 1)]
+s0.json 16 79
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 0 0 [0, 0, 0] 0 [0, 0, 0] 0
+3x2x17-r84-gf2.json 17 84
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 0 0 [0, 0, 0] 0 [0, 0, 0] 0
+3x2x18-r89-gf2.json 18 89
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 0 0 [0, 0, 0] 0 [0, 0, 0] 0
+k4-actual.json 22 109
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 1 0 0 0 1 [0, 0, 0] 0 [0, 0, 0] 0
+left2-positive.json 38 189
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 0 0 [0, 0, 0] 0 [0, 0, 0] 0
+eta-scalar13.json 12 60
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 0 0 [0, 0, 0] 0 [0, 0, 0] 0
+c_positive.json 16 81
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 2 0 [0, 0, 0] 0 [0, 0, 0] 0
+dual-shrink.json 4 48
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 0 24 [0, 0, 0] 0 [0, 0, 0] 0
+normal-counter.json 4 48
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 0 24 [0, 0, 0] 0 [0, 0, 0] 0
+normal-circuit.json 4 29
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 2 0 0 1 6 [0, 0, 0] 0 [0, 0, 0] 0
+aug1.json 22 110
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 1 0 0 1 1 [0, 0, 0] 0 [0, 0, 0] 0
+aug3.json 22 112
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 1 0 0 3 1 [0, 0, 0] 0 [0, 0, 0] 0
+mixed-mult.json 216 1068
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 0 0 [0, 0, 0] 0 [0, 0, 0] 0
+basis-bad.json 2 15
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 0 0 0 1 4 [0, 0, 0] 0 [0, 0, 0] 0
+weight-counter.json 1 12
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 3 0 0 0 6 [0, 0, 0] 0 [0, 0, 0] 0
+homogeneous model selected Omega 16 product rank 16
+homogeneous model Brent 3 36
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 9 3 3 0 18 [3, 3, 3] 3 [6, 6, 6] 27
+projected genuine 0 0 saving 36
+genuine direct-sum control 19 115
+E,aff,h,theta,sig2,local right supports,j,S,Dcut 9 3 3 0 18 [3, 3, 3] 3 [6, 6, 6] 27
+projected genuine 16 79 saving 36
+s0.json blocks 147 transport 5 ker 1 hull (1, 16)
+s0.json rank one block forward/dual hull (1, 16) (1, 16)
+k4-actual.json blocks 147 transport 7 ker 1 hull (1, 22)
+k4-actual.json rank one block forward/dual hull (1, 22) (1, 22)
+left2-positive.json blocks 285 transport 8 ker 14 hull (14, 38)
+left2-positive.json rank one block forward/dual hull (1, 38) (1, 35)
+mixed-mult.json blocks 222 transport 63 ker 27 hull (27, 216)
+GF8 multiplication verified: every label block commutes 222
+all row and column spaces GF8 invariant
+new low algebra rank 6
+new low algebra rank 3
+low algebra rank achieved 3
+rank one over GF8 forward/dual hull (1, 216) (1, 216)
+GF8 width 72 side 2 mode spaces 32 lattice 16 ranks [(2, 16)] max 2
+GF8 width 72 side 3 mode spaces 44 lattice 44 ranks [(1, 44)] max 1
+GF8 exact tensor, binary left labels, width & rank 72 356 nonzero ranks [(3, 16), (5, 4), (7, 4), (8, 2), (10, 2), (15, 4), (16, 1), (17, 4), (20, 4)]
+
