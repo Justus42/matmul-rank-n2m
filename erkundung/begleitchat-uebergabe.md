@@ -49,7 +49,7 @@ Modelle, Bridge, Console und Gemini-App: `erkundung/begleitchat-werkzeuge.md`. E
 ## Neuester Stand (18.12.2026, 19:40) – zuerst lesen
 
 Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabei ist. Status setzt nur Justus. Der frühere Abschnitt „Neuester Stand (16.12.2026, 22:30)“ liegt unverändert in `erkundung/archiv-uebergabe/begleitchat-uebergabe-neuester-stand-16-12.md`.
-- **LOG:** Letzter Teil ist der **1080.**, der nächste der **1081.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
+- **LOG:** Letzter Teil ist der **1081.**, der nächste der **1082.** (Teil 722 fehlt im LOG; sein Inhalt steht in Teil 725.)
 - **Stand der Stränge:** `erkundung/LANDKARTE.md`, besonders der Nachtrag vom 18.12.
 - **Dashboard:** `erkundung/stand.yml`.
 
@@ -666,3 +666,4 @@ Alles steht außerhalb der Stufen und ist ungeprüft, soweit keine B-Nummer dabe
 - 01.01.2027 (LOG 1078): #2265 (Lagebild 75) und #2267 (summenkern-vierzehn) gemergt. Auftrag astra-gegenbeispiel-fuenfzehn. Gegenlesung von summenkern-vierzehn mit dem Folgebericht bündeln (Opus).
 - 02.01.2027 (LOG 1079): #2270 (C₁₂-Projektion trägt, 65 gegengelesen) und #2271 (Astra-Register m = 15) gemergt. Dots Nacht zur Steigung (VII, XIV, XV, Methodenpilot, Bilanz) unter moonshots/steigung-nacht/; I–VI und VIII–XIII fehlen, Gegenlesung wartet darauf. Auftrag opus-gegenlesung-astra-fuenfzehn.
 - 02.01.2027 (LOG 1080): Dots Nachtangriffe I–VI, VIII–XIII nachgereicht und abgelegt, alle Prüfer gleich. Auftrag antigravity-gegenlesung-steigung-struktur; Zahlenkette I/III/VII bewusst ohne Gegenlesung.
+- 02.01.2027 (LOG 1081): Dot-Auftrag chatgpt-steigung-stabilitaet (Rand Δ = 0, ST2/TA/DH).

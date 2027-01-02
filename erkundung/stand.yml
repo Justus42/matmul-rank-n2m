@@ -469,6 +469,7 @@ ketten:
       - { id: ab10,    name: "Gleichmäßiges Argument für m ≥ 10",                         marke: lean,         datei: "erkundung/n2n/lean/paket-n4/N4Large.lean" }
 
 auftraege:
+  - { id: chatgpt-steigung-stabilitaet, an: ChatGPT, modell: "Dot", gegenstand: "Moonshot Steigung: am Rand Δ = 0 über ST2, TA, DH σ₃ = 0 erzwingen oder σ₃-Preis, der die binäre Steigung hebt", datei: "erkundung/moonshots/steigung-nacht/auftrag-chatgpt-steigung-stabilitaet.md", status: abgelegt, seit: "2027-01-02" }
   - { id: antigravity-gegenlesung-steigung-struktur, an: Antigravity, modell: "Gemini 4 Helium, Reasoning high", gegenstand: "Gegenlesung der Strukturaussagen aus Dots Nacht zur binären Steigung (VIII–XI, XIV, XV, Methodenpilot)", datei: "erkundung/moonshots/steigung-nacht/auftrag-antigravity-gegenlesung-steigung-struktur.md", status: abgelegt, seit: "2027-01-02" }
   - { id: opus-gegenlesung-astra-fuenfzehn, an: "Claude Code", modell: "Opus 5.5, Effort medium", gegenstand: "Gegenlesung astra-summenkern-vierzehn (#2267) und astra-gegenbeispiel-fuenfzehn (#2271)", datei: "erkundung/moonshots/auftrag-opus-gegenlesung-astra-fuenfzehn.md", status: abgelegt, seit: "2027-01-02" }
   - { id: astra-gegenbeispiel-fuenfzehn, an: Codex, modell: "GPT-6.2 Astra, Reasoning medium", gegenstand: "F₂: kleinstes Gegenbeispiel bis m = 15 (Rest aus summenkern-vierzehn §6, Teilsatz bei m = 15, 15.3 bei θ ≥ 2)", datei: "erkundung/moonshots/auftrag-astra-gegenbeispiel-fuenfzehn.md", status: zurueck, seit: "2027-01-01" }
