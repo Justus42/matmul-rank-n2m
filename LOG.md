@@ -13102,3 +13102,16 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 
 - #2274 gemergt.
 - **Neuer Auftrag an Dot:** `chatgpt-steigung-stabilitaet` (`erkundung/moonshots/steigung-nacht/auftrag-chatgpt-steigung-stabilitaet.md`), nach Dots eigener Empfehlung aus Methodenpilot §7 und Nachtbilanz §4. Läuft parallel zur Gegenlesung der Strukturaussagen; die ungegengelesenen Eingänge sind im Auftrag benannt.
+
+## Begleitchat, tausendzweiundachtzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- #2275 gemergt.
+- Gemergt:
+  - **#2276** (Antigravity, `antigravity-gegenlesung-steigung-struktur`): Alle 23 geprüften Aussagen aus VIII–XI, XIV §§2–4, XV §§1–2 und dem Methodenpilot tragen, zehn davon mit Präzisierung; keine trägt nicht. `f2-steigung-farbnullraum` und `steigung-palettenstabilitaet` stehen jetzt auf gegengelesen, die übrigen Einträge mit Vermerk.
+  - **#2277** (Opus, `opus-gegenlesung-astra-fuenfzehn`): summenkern-vierzehn und gegenbeispiel-fuenfzehn tragen, mehrfach mit Präzisierung; die Restliste (132; 0, 6, 27) stimmt. Vom Begleitchat nachgelaufen, gleich (ohne `PYTHONSAFEPATH`, weil der Astra-Prüfer den Skriptordner im Pfad braucht).
+- **Dot, Moonshot `chatgpt-steigung-stabilitaet`** abgelegt (`steigung-nacht/chatgpt-steigung-stabilitaet.md`): Sätze SS, SF, SW, KP und ein streng stabiles Halbmodell der Dichte 39/8, das an der globalen Sättigung scheitert; kein neuer Zahlenwert.
+- **Dot, drei Berichte zum Sechzehner-Satz** (ohne Auftragsdatei) unter `erkundung/char2-allgemein/`: `chatgpt-sechzehner-fano-k4`, `-normalsyndrom`, `-fano-mrd`. Behauptet ist m ≥ 16k + 17l für alle straffen punktdirekten binären Verfahren, über den Gruppenpreis S + ΔΩ ≥ 10b mit festem MRD-Zertifikat, dazu die allgemeine Bilanz m ≥ 16k + 17l + 8(σ₂+σ₃) − 10(σ₁+ΔΩ). Offen bleiben Klassen- und Punkt-Farb-Defekt. Alle Prüfer nachgelaufen, gleich (`char2-allgemein/begleitchat-lauf-sechzehner-dot.txt`). Kopfzeile und der Hinweis zu Dots Statuswörtern sind vom Begleitchat ergänzt. Die vier Logdateien im Prüferordner von fano-k4 sind trotz `.gitignore` mit aufgenommen, weil `SHA256SUMS` sie verlangt.
+- `stand.yml`: neue Einträge `f2-sechzehner-mrd`, `f2-steigung-stabilitaet` (gerechnet); `f2-astra-summenkern-vierzehn`, `f2-m15-astra-register` gegengelesen; drei Aufträge zurück.
+- **Neuer Auftrag:** `opus-gegenlesung-sechzehner-mrd` (Effort high wegen der Tragweite).

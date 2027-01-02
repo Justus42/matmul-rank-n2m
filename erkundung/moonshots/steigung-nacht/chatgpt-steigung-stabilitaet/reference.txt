@@ -1,0 +1,171 @@
+
+-- projector_test --
+old XV (64, 64) (96, 96)
+local projector with C relations Counter({(96, 96): 108})
+local projector without C relations Counter({(64, 64): 108})
+
+-- all108 --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+checked existing R models 21
+existing 108 models full pencil / TA / DH End / naive {'pencil': 21, 'model': 108, 'TA row 0 absent': 108, 'DH End scalar': 84, 'Hom naive zero': 54, 'DH End other': 24, 'Hom naive nonzero': 54} simultaneous 50
+
+-- halfmodel --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+DL rank, support pencil: 6 (1, 8, [((0, 1, 2, 3, 4, 5), 6), ((0, 1, 2, 3, 4, 6), 0), ((0, 1, 2, 3, 4, 7), 54), ((0, 1, 2, 3, 5, 6), 0), ((0, 1, 2, 3, 5, 7), 34), ((0, 1, 2, 3, 6, 7), 0), ((0, 1, 2, 4, 5, 6), 0), ((0, 1, 2, 4, 5, 7), 2), ((0, 1, 2, 4, 6, 7), 0), ((0, 1, 2, 5, 6, 7), 0), ((0, 1, 3, 4, 5, 6), 3)])
+S dim 39 saturated products rank 19 target intersection 4
+row 0 intersection 0
+row 1 intersection 0
+row 2 intersection 4
+saturated labels Counter({48: 5, 16: 4, 32: 4, 6: 1, 7: 1, 9: 1, 11: 1, 13: 1, 14: 1})
+flat: slots 21 rank 17 kernel 4 projector rank 17
+local pairing R/U (11, 51, 56) (25, 38, 63) sigma pure [[59], [], []] pair True A×B/C independent True True
+C_O relation kernel [25, 38]
+standard 1 -> half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half -> standard 1 HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+standard 2 -> half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half -> standard 2 HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+standard 3 -> half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half -> standard 3 HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+standard 4 -> half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half -> standard 4 HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+standard 5 -> half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half -> standard 5 HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+standard 6 -> half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half -> standard 6 HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+standard 7 -> half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half -> standard 7 HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half End HomB / reverse HomC 1 1 exact True sourceAC True targetAB True
+
+-- dualcap --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+C augmented dim 31 C saturated products 15 target cap 0 row caps [0, 0]
+
+-- actual_tests --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+3x2x3-r15-z-hk3.json->half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half->3x2x3-r15-z-hk3.json HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+3x2x5-r25-hk71.json->half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half->3x2x5-r25-hk71.json HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+3x2x6-r30-hk71.json->half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half->3x2x6-r30-hk71.json HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+3x2x7-r35-hk71.json->half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half->3x2x7-r35-hk71.json HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+79->half HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+half->79 HomB / reverse HomC 0 0 exact True sourceAC True targetAB True
+
+-- gauge_full --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+naive all gauges reverse raw Hom B/C {(0, 0): 1008} examples []
+3x2x3-r15-z-hk3.json all gauges reverse raw Hom B/C {(0, 0): 1008} examples []
+3x2x5-r25-hk71.json all gauges reverse raw Hom B/C {(0, 0): 1008} examples []
+3x2x6-r30-hk71.json all gauges reverse raw Hom B/C {(0, 0): 1008} examples []
+3x2x7-r35-hk71.json all gauges reverse raw Hom B/C {(0, 0): 1008} examples []
+
+-- find_width1 --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+witness (11, 51, 56) (25, 34, 59)
+witness (11, 51, 56) (25, 38, 63)
+witness (11, 51, 56) (29, 34, 63)
+witness (11, 51, 56) (29, 38, 59)
+witness (14, 50, 60) (24, 38, 62)
+witness (14, 50, 60) (24, 39, 63)
+witness (14, 50, 60) (25, 38, 63)
+witness (14, 50, 60) (25, 39, 62)
+witness (26, 43, 49) (25, 34, 59)
+witness (26, 43, 49) (25, 38, 63)
+witness (26, 43, 49) (29, 34, 63)
+witness (26, 43, 49) (29, 38, 59)
+witness (30, 42, 52) (24, 38, 62)
+witness (30, 42, 52) (24, 39, 63)
+witness (30, 42, 52) (25, 38, 63)
+witness (30, 42, 52) (25, 39, 62)
+counts Counter({'scalar': 84}) all gauged naive pass 16
+(11, 51, 56) (25, 34, 59) C arbitrary width1 failures 5
+(11, 51, 56) (25, 38, 63) C arbitrary width1 failures 0
+(11, 51, 56) (29, 34, 63) C arbitrary width1 failures 0
+(11, 51, 56) (29, 38, 59) C arbitrary width1 failures 0
+(14, 50, 60) (24, 38, 62) C arbitrary width1 failures 3
+(14, 50, 60) (24, 39, 63) C arbitrary width1 failures 0
+(14, 50, 60) (25, 38, 63) C arbitrary width1 failures 0
+(14, 50, 60) (25, 39, 62) C arbitrary width1 failures 0
+(26, 43, 49) (25, 34, 59) C arbitrary width1 failures 5
+(26, 43, 49) (25, 38, 63) C arbitrary width1 failures 0
+(26, 43, 49) (29, 34, 63) C arbitrary width1 failures 0
+(26, 43, 49) (29, 38, 59) C arbitrary width1 failures 0
+(30, 42, 52) (24, 38, 62) C arbitrary width1 failures 3
+(30, 42, 52) (24, 39, 63) C arbitrary width1 failures 0
+(30, 42, 52) (25, 38, 63) C arbitrary width1 failures 0
+(30, 42, 52) (25, 39, 62) C arbitrary width1 failures 0
+arbitrary width1 pass [((11, 51, 56), (25, 38, 63)), ((11, 51, 56), (29, 34, 63)), ((11, 51, 56), (29, 38, 59)), ((14, 50, 60), (24, 39, 63)), ((14, 50, 60), (25, 38, 63)), ((14, 50, 60), (25, 39, 62)), ((26, 43, 49), (25, 38, 63)), ((26, 43, 49), (29, 34, 63)), ((26, 43, 49), (29, 38, 59)), ((30, 42, 52), (24, 39, 63)), ((30, 42, 52), (25, 38, 63)), ((30, 42, 52), (25, 39, 62))]
+
+-- all_width1 --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+rank6 arbitrary binary width1 C-morphism possible for f 0 []
+
+-- quotient_probe --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+all rank1 quotient ranks B/C [((7, 8), 3), ((7, 9), 1), ((8, 8), 8), ((8, 9), 4), ((8, 10), 2), ((9, 7), 8), ((9, 8), 15), ((9, 9), 15), ((9, 10), 2), ((10, 6), 1), ((10, 7), 11), ((10, 8), 46), ((10, 9), 22), ((10, 10), 6), ((11, 4), 3), ((11, 7), 7), ((11, 8), 42), ((11, 9), 33), ((11, 10), 14), ((12, 8), 6), ((12, 9), 6)] small [(25, 10, 6), (43, 11, 4), (146, 11, 4), (185, 11, 4)]
+
+-- fullc_test --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+local lift z 1482 ann constraints M [1, 3, 11, 2, 0, 0] raw C pencil (11, 2, 4)
+C virtual completion at trial 31 rankC,u,q (24, 2, 1) A/C independent True virtual [(53, 1312736), (28, 3454768), (36, 7222340), (33, 15486672), (30, 4883364), (39, 10192676), (30, 16762564), (51, 14098900), (21, 15534468), (42, 15805828), (2, 3381725), (32, 3620388), (12, 6567804), (20, 14555684), (10, 8567982), (60, 482464), (16, 15775104), (1, 12365705), (34, 12051760), (60, 5451732), (12, 11522864), (40, 7768804), (17, 5463780), (48, 502944)]
+full hypothetical V rank 48 K_C dimension 4
+C full target intersection 0
+full C/B fragment End HomB / reverse HomC 1 1 exact True sourceAC True targetAB False
+3x2x3-r15-z-hk3.json 3 8 hom B / reverse C 0 0
+3x2x3-r15-z-hk3.json 8 3 hom B / reverse C 0 0
+3x2x5-r25-hk71.json 5 8 hom B / reverse C 0 0
+3x2x5-r25-hk71.json 8 5 hom B / reverse C 0 0
+3x2x6-r30-hk71.json 6 8 hom B / reverse C 0 0
+3x2x6-r30-hk71.json 8 6 hom B / reverse C 0 0
+3x2x7-r35-hk71.json 7 8 hom B / reverse C 0 0
+3x2x7-r35-hk71.json 8 7 hom B / reverse C 0 0
+full C width1 maps to any rank6 0
+
+-- completion_gate --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+C complement admissible dims O/Y Counter({(True, 0): 42, (False, 8): 7, (False, 6): 7, (False, 5): 4, (False, 7): 3})
+span V new O/Y/all versus required 0 25 25 31
+new Omega label base dims nonzero []
+exact gate: rank Omega part below14
+
+-- reconstruct_gate --
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+local lift z 1482 ann constraints M [1, 3, 11, 2, 0, 0] raw C pencil (11, 2, 4)
+C virtual completion at trial 31 rankC,u,q (24, 2, 1) A/C independent True virtual [(53, 1312736), (28, 3454768), (36, 7222340), (33, 15486672), (30, 4883364), (39, 10192676), (30, 16762564), (51, 14098900), (21, 15534468), (42, 15805828), (2, 3381725), (32, 3620388), (12, 6567804), (20, 14555684), (10, 8567982), (60, 482464), (16, 15775104), (1, 12365705), (34, 12051760), (60, 5451732), (12, 11522864), (40, 7768804), (17, 5463780), (48, 502944)]
+unique U: pair rank4, UV=I, local kernel exact; A factorization good/bad [] [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38] old fragment not retained [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+
+-- price --
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+genuine price 79 samples 50 slack ranges [0, 0, 0, 0] [0, 0, 0, 0]
+genuine price q_generic_seed13.json samples 50 slack ranges [18, 0, 0, 48] [27, 18, 2, 72]
+genuine price q_seed13.json samples 50 slack ranges [12, 2, 0, 32] [18, 22, 1, 48]
+genuine price q_degree2_seed13.json samples 50 slack ranges [33, 0, 0, 88] [36, 32, 0, 96]
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+local lift z 1482 ann constraints M [1, 3, 11, 2, 0, 0] raw C pencil (11, 2, 4)
+C virtual completion at trial 31 rankC,u,q (24, 2, 1) A/C independent True virtual [(53, 1312736), (28, 3454768), (36, 7222340), (33, 15486672), (30, 4883364), (39, 10192676), (30, 16762564), (51, 14098900), (21, 15534468), (42, 15805828), (2, 3381725), (32, 3620388), (12, 6567804), (20, 14555684), (10, 8567982), (60, 482464), (16, 15775104), (1, 12365705), (34, 12051760), (60, 5451732), (12, 11522864), (40, 7768804), (17, 5463780), (48, 502944)]
+virtual C completion I/J h,e,dB,dC,u,eps,rank C_J (0, 14, 4, 2, 2, 4, 7)
+genuine extension retaining these I and J sizes must have eps >= 4+ceil(7/2)=8, at u=2,q=1 Delta>=4
+
+-- saturation_st --
+q_generic_seed13.json width 10 rank length 80 Omega seed 38 patterns 9
+q_seed13.json width 28 rank length 194 Omega seed 38 patterns 6
+q_degree2_seed13.json width 24 rank length 177 Omega seed 57 patterns 12
+q_degree3_seed13.json width 60 rank length 417 Omega seed 87 patterns 15
+q_degree4_seed13.json width 102 rank length 696 Omega seed 120 patterns 18
+defect-free Omega complement 79 m,J,h,g,v,W,dimD_I 16 17 17 0 0 16 31
+defect-free Omega complement q_generic_seed13.json m,J,h,g,v,W,dimD_I 10 0 0 0 0 10 50
+defect-free Omega complement q_seed13.json m,J,h,g,v,W,dimD_I 28 0 0 0 0 28 110
+defect-free Omega complement q_degree2_seed13.json m,J,h,g,v,W,dimD_I 24 0 0 0 0 24 105
+defect-free Omega complement q_degree3_seed13.json m,J,h,g,v,W,dimD_I 60 0 0 0 0 60 237
+defect-free Omega complement q_degree4_seed13.json m,J,h,g,v,W,dimD_I 102 0 0 0 0 102 390
+
+-- counterchecks --
+negative old XV: local rank-one exchange exists
+Y partial with exact diagonal pairing 17 C [24, 41, 220, 55, 53, 248, 110, 254, 82] B [37193, 13792, 6491, 47864, 31544, 57656, 11429, 56452, 18622] F/G 3 5 chain ([53, 78, 55, 163, 382, 169, 418, 435, 281], [136, 213, 104, 172, 7, 14, 173, 167])
+negative full DH on alternative U_C: exact width1 rank6 [(6, 1, 3), (32, 3, 4), (48, 1, 4), (5, 1, 1), (10, 2, 2), (2, 3, 3)] HomC/HomB 1 0 f 68
+negative ST2: direct double 79, dimensions 31 62 w/m 16 32 equality
