@@ -1,0 +1,97 @@
+H = all of GF(2)^6 (no restriction):
+  dim K                                            16
+  dim K_H                                          16
+  dims E_e (set)                                   [9]
+  dim W after normal-pair pruning                  15
+  dims E_e cap W (set)                             [9]
+  dim target span                                  15
+  round 1: sum dim W_B                             252
+  round 1: variables, equations, rank              (504, 756, 459)
+  round 1: solutions, global, extra                (45, 45, 0)
+  round 1: dims E_e after CF0 (set)                [9]
+  round 1: dim of final normal-pair intersection   15
+  round 2: sum dim W_B                             252
+  round 2: variables, equations, rank              (504, 756, 459)
+  round 2: solutions, global, extra                (45, 45, 0)
+  round 2: dims E_e after CF0 (set)                [9]
+  round 2: dim of final normal-pair intersection   15
+  round 3: sum dim W_B                             252
+  round 3: variables, equations, rank              (504, 756, 459)
+  round 3: solutions, global, extra                (45, 45, 0)
+  round 3: dims E_e after CF0 (set)                [9]
+  round 3: dim of final normal-pair intersection   15
+  => final 15
+H = <17,34,28,1> (dim 4):
+  dim K                                            16
+  dim K_H                                          14
+  dims E_e (set)                                   [7]
+  dim W after normal-pair pruning                  13
+  dims E_e cap W (set)                             [7]
+  dim target span                                  13
+  round 1: sum dim W_B                             210
+  round 1: variables, equations, rank              (420, 588, 380)
+  round 1: solutions, global, extra                (40, 39, 1)
+  round 1: dims E_e after CF0 (set)                [6]
+  round 1: dim of final normal-pair intersection   12
+  round 2: sum dim W_B                             189
+  round 2: variables, equations, rank              (378, 504, 339)
+  round 2: solutions, global, extra                (39, 36, 3)
+  round 2: dims E_e after CF0 (set)                [6]
+  round 2: dim of final normal-pair intersection   12
+  round 3: sum dim W_B                             189
+  round 3: variables, equations, rank              (378, 504, 339)
+  round 3: solutions, global, extra                (39, 36, 3)
+  round 3: dims E_e after CF0 (set)                [6]
+  round 3: dim of final normal-pair intersection   12
+  => final 12
+H = <1> (rank-one direction):
+  dim K                                            16
+  dim K_H                                          11
+  dims E_e (set)                                   [4]
+  dim W after normal-pair pruning                  4
+  dims E_e cap W (set)                             [2]
+  dim target span                                  4
+  round 1: sum dim W_B                             63
+  round 1: variables, equations, rank              (126, 168, 113)
+  round 1: solutions, global, extra                (13, 12, 1)
+  round 1: dims E_e after CF0 (set)                [2]
+  round 1: dim of final normal-pair intersection   4
+  round 2: sum dim W_B                             63
+  round 2: variables, equations, rank              (126, 168, 113)
+  round 2: solutions, global, extra                (13, 12, 1)
+  round 2: dims E_e after CF0 (set)                [2]
+  round 2: dim of final normal-pair intersection   4
+  round 3: sum dim W_B                             63
+  round 3: variables, equations, rank              (126, 168, 113)
+  round 3: solutions, global, extra                (13, 12, 1)
+  round 3: dims E_e after CF0 (set)                [2]
+  round 3: dim of final normal-pair intersection   4
+  => final 4
+H = <17> (one rank-two direction):
+  dim K                                            16
+  dim K_H                                          11
+  dims E_e (set)                                   [4]
+  dim W after normal-pair pruning                  7
+  dims E_e cap W (set)                             [3]
+  dim target span                                  7
+  round 1: sum dim W_B                             105
+  round 1: variables, equations, rank              (210, 252, 182)
+  round 1: solutions, global, extra                (28, 21, 7)
+  round 1: dims E_e after CF0 (set)                [0]
+  round 1: dim of final normal-pair intersection   0
+  => final 0
+Report masks without the optional line masks (MASK_C = 0):
+  dim K                                            7
+  dim K_H                                          4
+  dims E_e (set)                                   [0]
+  dim W after normal-pair pruning                  0
+  dims E_e cap W (set)                             [0]
+  dim target span                                  0
+  => final 0
+all 3-dim H in GF(2)^6: 1395
+  MRD     : closes 48, does not close 0
+  not MRD : closes 0, does not close 1347
+3-dim subspaces H: 1395
+H with dim C_H > Delta_Omega or a non-injective defect map on some real algorithm: 883
+of these, the certificate closes for: 0
+H = <17,34,28> among them: False
