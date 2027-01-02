@@ -13066,3 +13066,21 @@ Außerhalb der Stufen, ungeprüft, kein Status.
   - **#2267** (Astra, `astra-summenkern-vierzehn`): Die zusätzliche Richtung im Summenkern entfällt bei κ₀ = m − 3 mit Inaktivrelation; u = 2 fällt bei allen κ₀. Offen bleibt κ₀ = m − 3 ohne Inaktivrelation bei u = 0, 1. Vom Begleitchat nachgelaufen, gleich (`begleitchat-lauf-astra-summenkern-vierzehn.txt`; `run.sh` braucht den Skriptordner im Pfad). Nicht gegengelesen; die Gegenlesung wird mit dem Folgeauftrag gebündelt.
 - `stand.yml`: neuer Eintrag `f2-astra-summenkern-vierzehn` (gerechnet); zwei Aufträge zurück.
 - **Neuer Auftrag:** `astra-gegenbeispiel-fuenfzehn` (`erkundung/moonshots/auftrag-astra-gegenbeispiel-fuenfzehn.md`), Empfehlung Nr. 1 des Lagebilds.
+
+## Begleitchat, tausendneunundsiebzigster Teil (02.01.2027)
+
+Außerhalb der Stufen, ungeprüft, kein Status.
+
+- #2269 gemergt (Ablage Lagebild und Summenkern, Auftrag `astra-gegenbeispiel-fuenfzehn`).
+- Gemergt:
+  - **#2270** (Opus, `opus-projektion-lifts`): V2 und V1 tragen mit Präzisierung. Der unabhängige Nachbau trifft alle zehn Zahlen der beiden Ausgaben und die Überlebendenlisten (6 bzw. 36, alle in ⟨160, 1⟩). Der Absatz in Hebel §3 benutzt die Methode von E₁₁, nicht das Ergebnis. Vom Begleitchat nachgelaufen, Vergleich gleich (`a10-a12/begleitchat-lauf-opus-projektion-lifts.txt`). Damit entfällt der Vorbehalt an E5 (60) und E6 (65) der Wegdatei; `f2-m13-gesamt` ist gegengelesen.
+  - **#2271** (Astra, `astra-gegenbeispiel-fuenfzehn`): Register für 15.3 bei θ ≥ 2 im Zweig π′ = θ = 2 mit 132 Restzeilen bei m = 15; der Rest von summenkern-vierzehn §6 ist bei m = 12 leer, bei 13 und 14 bleiben 6 und 27 Zeilen; obere Seite: sechs der neun Fenster ohne n = 5. 74 oder 75 bleibt offen. Nachgelaufen, gleich (`moonshots/begleitchat-lauf-astra-gegenbeispiel-fuenfzehn.txt`). Nicht gegengelesen.
+- **Dot, Nacht zur Steigung** (ohne Auftragsdatei), abgelegt unter `erkundung/moonshots/steigung-nacht/`:
+  - Nachtangriff VII (Singer-Rangzertifikat): 882847·R ≥ 4317539·m über F₂, knapp über 16632/3401; Ganzzahlidentität vom Begleitchat nachgerechnet.
+  - Nachtangriffe XIV (Zweifarben-Projektordefekt) und XV (Farbnullraum): Defektstruktur, bedingte Zeile, kein neuer unbedingter Wert.
+  - Methodenpilot Palettenstabilität: Körpertransport KT, Stabilität ST, Teilalgorithmus TA, Dualität DH.
+  - Nachtbilanz (Bericht ohne Programme).
+  - Alle Prüfer nachgelaufen, gleich (`begleitchat-lauf-steigung-nacht.txt`). Die Kopfzeile „Außerhalb der Stufen, ungeprüft, kein Status.“ hat der Begleitchat ergänzt. Die Nachtangriffe I–VI und VIII–XIII liegen nicht im Repo; VII stützt sich auf Rahmenzeilen aus I–III, XIV auf V, XII und XIII. Die Gegenlesung wartet deshalb auf diese Berichte.
+  - Ein mitgeliefertes ZIP zur Stärke 5 (Flock-Transport) gehört nicht zu diesem Repo und ist nicht abgelegt.
+- `stand.yml`: neue Einträge `f2-steigung-singer-rangzertifikat`, `f2-steigung-projektor-zweifarben`, `f2-steigung-farbnullraum`, `steigung-palettenstabilitaet`, `f2-m15-astra-register` (alle gerechnet); `f2-m13-gesamt` gegengelesen; zwei Aufträge zurück.
+- **Neuer Auftrag:** `opus-gegenlesung-astra-fuenfzehn` (gebündelt: summenkern-vierzehn und gegenbeispiel-fuenfzehn).
